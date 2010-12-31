@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155.1"
 title: "Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/132702/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23641"
 format: "pdf"
 ---
@@ -15,11 +15,8 @@ VVO zur Taxordnung des Universitätsspitals Zürich
 
 Vollzugsverordnung
 zur Taxordnung des Universitätsspitals Zürich
-(vom 25. März 2009)1
-Die Spitaldirektion,
-gestützt auf § 29 der Taxordnung des Universitätsspitals Zürich vom
-25. März 2009 (TO USZ)2,
-beschliesst:
+(vom 30. Dezember 2010)1
+Die Spitaldirektion beschliesst:
 
 A. Allgemeine Bestimmungen
 a.
@@ -38,7 +35,7 @@ wenn eine Patientin oder ein Patient stirbt.
 2 Alle übrigen Behandlungen gelten als ambulante Behandlungen.
 
 § 2. Weitere Leistungen, soweit sie nicht bereits durch die Grund- Sondertaxe bzw. die Entschädigung für die Basisleistung abgegolten sind, wer- leistungen
-den gemäss § 9 der Taxordnung USZ wie folgt verrechnet:
+den gemäss § 9 der Taxordnung USZ2 wie folgt verrechnet:
 Leistung:
 
 Taxe:
@@ -47,52 +44,46 @@ Taxe:
 
 Einstandspreis, zuzüglich
 Bewirtschaftungszuschlag von 10%
-Einstandspreis, zuzüglich
-20%
-
-2.
-
-3.
-4.
 
 Prothesen, soweit es sich nicht um Implantate
 handelt, Materialien und andere Instrumente oder
 Gegenstände, die dem Patienten mitgegeben
-Bei Spitalaustritt mitgegebene Arzneimittel
+werden
+2. Bei Spitalaustritt mitgegebene Arzneimittel
 sowie von der Patientin oder vom Patienten
 gewünschte Arzneimittel, die nicht im
 Zusammenhang mit der Spitalbehandlung
 stehen
-Fremdtransport
-Transport und Transportbegleitung, soweit nicht
+3. Fremdtransport
+4. Transport und Transportbegleitung, soweit nicht
 bereits durch die Grundtaxe bzw. die Entschädigung für die Basisleistung abgegolten
+5.a Versäumte, unentschuldigte Konsultationen
 
-1. 10. 10 - 70
+1. 4. 11 - 72
+
+Einstandspreis, zuzüglich
+20%
 
 Rechnungsbetrag
 Fr. 60 pro Person
 und Stunde
-
+Fr. 80, zuzüglich Kosten
+von Substanzen, die nicht
+mehr verwendet werden
+können
 1
 
 813.155.1
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
-5.
-
-Versäumte, unentschuldigte Konsultationen
-
-6.
-
-Blutalkoholuntersuchung
+5.b Versäumte, unentschuldigte Konsultationen
+Gruppensitzungen
+6. Blutentnahme für Blutalkoholuntersuchung
 tagsüber 08.00–18.00 Uhr
-Blutalkoholuntersuchung
+7. Blutentnahme mit Blutalkoholuntersuchung
 nachts 18.00–08.00 Uhr
-Bereitstellung eines Geburtsscheins
-
-7.
-8.
+8. Bereitstellung eines Geburtsscheins
 
 9. Zeugnisse zuhanden des Arbeitgebers
 10. Zeugnisse und Gutachten, soweit nicht
@@ -110,11 +101,10 @@ an den Wohnort, zu Ämtern oder dergleichen
 
 2
 
-Fr. 80, zuzüglich Kosten
-von Substanzen, die nicht
-mehr verwendet werden
-können
+Fr. 40
+nach Analysenliste:
 Fr. 60
+nach Analysenliste:
 Fr. 120
 Gebühren gemäss
 Verordnung über die
@@ -168,7 +158,7 @@ Paare (11 Std.)
 15. Sitzwache
 16. Zusatzbett für Begleitperson
 17. Familienzimmer auf Geburtshilfe
-18.6 Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
+18. Alle weiteren Leistungen, für die keine Tarifpositionen in einem Tarifregelwerk vorhanden
 sind
 
 pro Kurs in Franken
@@ -201,7 +191,7 @@ wird sie oder er in der Regel nicht aufgenommen, ausgenommen in Patientinnen
 oder Patienten
 Notfällen.
 
-1. 10. 10 - 70
+1. 4. 11 - 72
 
 3
 
@@ -213,14 +203,14 @@ B. Ambulante Behandlungen
 Ambulant Basis
 
 § 6. Das Spital verrechnet Leistungen der Kategorie ambulant
-Basis nach § 10 der Taxordnung USZ. Für die Behandlung von schweizerischen und ausländischen Patienten werden Zuschläge von 20%
-erhoben.
+Basis nach § 10 der Taxordnung USZ2. Für die Behandlung von schweizerischen und ausländischen Patienten werden Zuschläge von 20% erhoben.
 
 Ambulant
 Privat
 
-§ 7. 1 Bei Zusatzleistungen nach § 6 Abs. 2 der Taxordnung erhebt das Spital einen Zuschlag von 20% für Patienten nach § 3 Abs. 1
-lit. c der Taxordnung:
+§ 7. 1 Bei Zusatzleistungen nach § 6 Abs. 2 der Taxordnung2 erhebt
+das Spital einen Zuschlag von 20% für Patienten nach § 3 Abs. 1 lit. c
+der Taxordnung2.
 2 Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich
 nach der von der Spitaldirektion erlassenen Honorarordnung.
 
@@ -228,8 +218,10 @@ Ambulante
 Fallpauschalen
 für ästhetische
 Chirurgie
+und weitere
+Leistungen
 
-§ 8. 1 In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen verrechnet (in Franken):5
+§ 8. 1 In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen verrechnet (in Franken):
 a. Face Lift partiell
 
 4 500
@@ -260,41 +252,58 @@ e. Laparoskopische Sterilisation
 
 f.
 
-2 800
+3 200
+2 900
 
 Eigenfettunterspritzung
+Celulite Single Procedure Set
 
-g. Botoxbehandlungen
+g. Botulinumtoxin Behandlungen
 Stirne
 Stirne und Augen
-Einzelne kleine Region / Nachspritzen
-Achseln
+einzelne kleine Region
+Hyperhidrosetherapie Achseln
+Hyperhidrosetherapie Hände und Füsse
 Filler
-Bei Kombination mehrerer Botoxbehandlungen
-Preisreduktion
-
+Bei Kombination mehrerer Botulinumtoxinbehandlungen Preisreduktion
+h. Xanthelasmen Entfernung einseitig
+Xanthelasmen Entfernung beidseitig
 4
 
-380
-420
+400
+450
 150
-600
+700
+1 200
 450
 100
+300
+500
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
-Pauschalen für ambulante Spiraleneinlage
-(ohne Operationssaalbenutzung)
-a. Einlage Kupferspirale
-b. Einlage Hormonspirale
-
 813.155.1
 
-350
-550
+i.
 
-Pauschale für die Pille danach (ambulante Beratung und Abgabe) 60
+SIRT Therapie
+
+32 000
+
+j.
+
+Vasektomie
+
+1 000
+
+k. Vaso Vasostomie
+
+6 500
+
+l.
+
+Hodenbiopsie
+1 600
 2 Für die Kombination mehrerer Eingriffe werden deren Taxen wie
 folgt verrechnet:
 a. Kombination mehrerer ästhetischer Eingriffe
@@ -311,17 +320,15 @@ erste zusätzliche Nichtpflichtleistung
 zu 50%
 zweite zusätzliche Nichtpflichtleistung
 zu 30%
-3 Für die Korrektur eines ästhetischen Eingriffs werden 40% der
-betreffenden Fallpauschale nach § 15 Abs. 1 lit. b verrechnet.
+3 Für die Korrektur eines ästhetischen Eingriffs wird 40% der betreffenden Fallpauschale nach § 15 Abs. 1 lit. b verrechnet.
 
 C. Stationäre Behandlungen
-§ 9. 1 Die Grundtaxe nach § 13 der Taxordnung USZ setzt sich Elemente
-der Grundtaxe
+§ 9. 1 Die Grundtaxe nach § 13 der Taxordnung USZ2 setzt sich Elemente der
+Grundtaxe
 zusammen aus
 a. Teilpauschale mit Fallbezug nach § 11 dieser Verordnung,
 b. Teilpauschale mit Tagesbezug nach § 12 dieser Verordnung,
-c. Zuschlag für Intensivpflege-, Verbrennungs- und Sterilpflegestation
-nach § 13 dieser Verordnung,
+c. Zuschlag für Intensivpflege-, Verbrennungs- und Sterilpflegestation nach § 13 dieser Verordnung,
 d. Implantatspauschale, Zuschläge für besondere Instrumente und
 Materialien nach § 14 dieser Verordnung,
 e. Arzneimittel, Röntgenkontrastmittel und Radionuklide, sofern die
@@ -329,122 +336,135 @@ Kosten über Fr. 1000 pro Abgabeeinheit liegen; massgebend ist der
 Publikumspreis.
 2 Bei Leistungen nach § 15 dieser Verordnung berechnet sich die
 Grundtaxe ausschliesslich nach den dort genannten Ansätzen.
-§ 10. Besondere diagnostische oder therapeutische Leistungen, Zusätzlich
-die im Bereich der obligatorischen Krankenpflegeversicherung im Sinne verrechenbare
-von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3 Grundleistungen
-nicht in den allgemeinen Pauschalen enthalten sind (z.B. Transplantationen, Dialysen usw.), werden gesondert in Rechnung gestellt.
-1. 10. 10 - 70
+
+1. 4. 11 - 72
 
 5
 
 813.155.1
-Teilpauschale
-mit Fallbezug
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
+Zusätzlich
+verrechenbare
+Grundleistungen
+
+§ 10. Besondere diagnostische oder therapeutische Leistungen, die
+im Bereich der obligatorischen Krankenpflegeversicherung im Sinne
+von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3
+nicht in den allgemeinen Pauschalen enthalten sind (z.B. Transplantationen, Dialysen usw.), werden gesondert in Rechnung gestellt.
+
+Teilpauschale
+mit Fallbezug
+
 § 11. Die Teilpauschale mit Fallbezug beträgt (in Franken pro
 Fall):
-Zürcherische
+Zürcherische Schweizerische
+Patientinnen
 Patientinnen
 und
+und
+Patienten
 Patienten
 
-01 Ophtamologie
+01 Ophthalmologie
 02 Dermatologie
-03 Innere Medizin
+03 Departement Innere Medizin
 04 Geburtshilfe
 05 Gynäkologie
-06 Herzchirurgie
+06 Herz- und Gefässchirurgie
 07 Kieferchirurgie
 08 Neurochirurgie
 09 Neonatologie
 10 Neurologie
-11 Medizinische Radiologie
-(einschliesslich Palliative Care)
-12 ORL
-13 Psychiatrie
-14 Rheumatologie
-15 Urologie
-16 Viszeralchirurgie
-17 Thoraxchirurgie
-18 Wiederherstellungschirurgie
-19 Unfallchirurgie
+11 Neuroradiologie
+12 Nuklearmedizin
+13 Ohren-, Nasen-, Halsklinik
+14 Psychiatrie
+15 Radio-Onkologie
+16 Rheumatologie
+17 Urologie
+18 Viszeralchirurgie
+19 Thoraxchirurgie
+20 Wiederherstellungschirurgie
+21 Unfallchirurgie
+22 Palliative Care
 
 6
 
-Schweizerische
-Patientinnen
-und
-Patienten
+6 152
+7 724
+6 700
+5 011
+5 919
+15 728
+7 166
+11 819
+11 137
+8 340
+8 421
+8 421
+7 263
+–
+8 421
+4 539
+4 355
+8 003
+12 471
+8 376
+8 474
+8 421
+
+6 768
+8 497
+7 371
+5 513
+6 511
+17 301
+7 882
+13 001
+12 251
+9 174
+9 262
+9 262
+7 989
+–
+9 262
+4 993
+4 790
+8 804
+13 718
+9 213
+9 322
+9 262
 
 Ausländische
 Patientinnen
 und
 Patienten
 
-6 010
-7 545
-6 545
-4 895
-5 782
-15 364
-7 000
-11 545
-10 879
-8 147
-8 226
-
-6 611
-8 300
-7 200
-5 385
-6 360
-16 900
-7 700
-12 700
-11 967
-8 962
-9 048
-
-7 212
-9 055
-7 855
-5 875
-6 938
-18 436
-8 400
-13 855
-13 055
-9 777
-9 871
-
-7 095
+7 383
+9 270
+8 041
+6 014
+7 102
+18 873
+8 599
+14 183
+13 364
+10 009
+10 105
+10 105
+8 715
 –
-4 434
-4 254
-7 818
-12 182
-8 182
-8 278
-
-7 804
-–
-4 877
-4 679
-8 600
-13 400
-9 000
-9 106
-
-8 513
-–
-5 320
-5 104
-9 382
-14 618
-9 818
-9 934
+10 105
+5 446
+5 225
+9 604
+14 964
+10 051
+10 169
+10 105
 
 813.155.1
 
@@ -458,26 +478,51 @@ Patientinnen
 und
 Patienten
 
-01 Ophtamologie
+01 Ophthalmologie
 02 Dermatologie
-03 Innere Medizin
+03 Departement Innere Medizin
 04 Geburtshilfe
 05 Gynäkologie
-06 Herzchirurgie
+06 Herz- und Gefässchirurgie
 07 Kieferchirurgie
 08 Neurochirurgie
 09 Neonatologie
 10 Neurologie
-11 Medizinische Radiologie
-(einschliesslich Palliative Care)
-12 ORL
-13 Psychiatrie
-14 Rheumatologie
-15 Urologie
-16 Viszeralchirurgie
-17 Thoraxchirurgie
-18 Wiederherstellungschirurgie
-19 Unfallchirurgie
+11 Neuroradiologie
+12 Nuklearmedizin
+13 Ohren-, Nasen-, Halsklinik
+14 Psychiatrie
+15 Radio-Onkologie
+16 Rheumaklinik
+17 Urologie
+18 Viszeralchirurgie
+19 Thoraxchirurgie
+20 Wiederherstellungschirurgie
+21 Unfallchirurgie
+22 Palliative Care
+
+783
+605
+1 163
+689
+999
+1 433
+1 203
+1 226
+1 078
+685
+1 242
+1 242
+969
+1 190
+1 242
+490
+698
+931
+1 461
+1 024
+1 148
+1 242
 
 Schweizerische
 Patientinnen
@@ -489,84 +534,63 @@ Patientinnen
 und
 Patienten
 
-765
-591
-1 136
-673
-976
-1 400
-1 175
-1 198
-1 053
-669
-1 213
+861
+665
+1 280
+758
+1 099
+1 576
+1 324
+1 349
+1 185
+753
+1 366
+1 366
+1 067
+1 308
+1 366
+539
+768
+1 024
+1 607
+1 126
+1 262
+1 366
 
-841
-650
-1 250
-740
-1 074
-1 540
-1 293
-1 318
-1 158
-736
-1 334
-
-917
-709
-1 364
-807
-1 172
-1 680
-1 411
-1 438
-1 263
-803
-1 455
-
-947
-1 162
-479
-682
-909
-1 427
-1 000
-1 121
-
-1 042
-1 278
-527
-750
-1 000
-1 570
-1 100
-1 233
-
-1 137
-1 394
-575
-818
-1 091
-1 713
+939
+726
+1 396
+826
 1 200
-1 345
+1 720
+1 444
+1 472
+1 293
+822
+1 489
+1 489
+1 164
+1 427
+1 489
+589
+837
+1 117
+1 754
+1 228
+1 377
+1 489
 
-§ 13. 1 Für Aufenthalte auf der Intensivpflege-, Verbrennungs- Zuschlag
-oder Sterilpflegestation werden folgende Zuschläge erhoben (in Fr. Intensivpflege-,
+§ 13. 1 Für Aufenthalte auf der Intensivpflege-, Verbrennungs- oder Zuschlag
+Sterilpflegestation werden folgende Zuschläge erhoben (in Fr. pro Tag): Intensivpflege-,
 Verbrennungs-,
-pro Tag):
-Sterilpflegea. Patientinnen und Patienten auf der Intensivpflegestation
-3 930 station
-b. Patientinnen und Patienten auf der Verbrennungsstation
-6 500
+a. Patientinnen und Patienten auf der Intensivpflegestation
+4 023 Sterilpflegeb. Patientinnen und Patienten auf der Verbrennungsstation
+6 654 station
 c. Patientinnen und Patienten auf der Sterilpflegestation
-2 540
-2 In Fällen von Abs. 1 lit. a und b werden die auftraggebenden
-Kantone oder weitere Taxgaranten mindestens alle vier Wochen um
-Erneuerung der Kostengutsprache angegangen.
+2 600
+2 In Fällen von Abs. 1 lit. a und b werden die auftraggebenden Kantone oder weitere Taxgaranten mindestens alle vier Wochen um Erneuerung der Kostengutsprache angegangen.
 
-1. 10. 10 - 70
+1. 4. 11 - 72
 
 7
 
@@ -579,7 +603,7 @@ und Materialien
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
-§ 14.4 1 Für Implantate werden folgende Pauschalen erhoben (in
+§ 14. 1 Für Implantate werden folgende Pauschalen erhoben (in
 Franken):
 1. Implantierbare Cardioverter-Defibrillator (ICD)
 53 900
@@ -614,7 +638,7 @@ Vorhofseptumdefekt (einschliesslich Einführungskatheter)
 4 200
 16. Aortenstent, thorakal, pro Stück
 14 800
-17. Transkatheterklappe, pro Stück
+17. Transkatheterklappe Pulmonalisklappe, pro Stück
 43 000
 18. Aortenklappenstent
 25 000
@@ -640,32 +664,31 @@ Vorhofseptumdefekt (einschliesslich Einführungskatheter)
 15 000
 29. Nervus Okzipitalis Stimulator
 40 000
-30. Stammhirnsimulator für tiefe Hirnstimulation
+30. Stammhirnstimulator für tiefe Hirnstimulation
 50 000
-31. Gehörimplantat einschliesslich Zubehör
+31. Gehörimplantat inkl. Zubehör
 28 000
-32. Speechprozessor zu Gehörimplantat
+32. Speechprozessor zu Gehörimplantat inkl. Zubehör
 10 200
-einschliesslich Zubehör
+33. Blase/Pumpe
+13 000
 8
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
 813.155.1
 
-33. Blase/Pumpe
-13 000
-34. Künstliche Haut (Sheet 20 × 25 cm)
+34. Künstliche Haut (Sheet 20҂ 25 cm)
 6 000
-35. Künstliche Haut (10 × 25 cm)
+35. Künstliche Haut (10҂ 25 cm)
 3 400
-36. Künstliche Haut (10 × 12,5 cm × 0,5–2 mm)
+36. Künstliche Haut (10҂ 12,5 cm)
 2 500
-37. Künstliche Haut (15 × 10,5 cm × 0,5–2 mm)
+37. Künstliche Haut (15҂ 10,5 cm ҂ 0,5–2mm)
 1 200
 38. Seedketten für Brachytherapie
 9 500
-39. Dual Mesh
+39. Netz zur Rekonstruktion von Gewebedefekten
 4 300
 40. Guglielmi Coil (Neuroradiologische Coils)
 1 300
@@ -680,7 +703,8 @@ VVO zur Taxordnung des Universitätsspitals Zürich
 2 Für andere Implantate, die einem der in Abs. 1 genannten in Art
 oder Verwendungszweck entsprechen, kann das Spital eine Pauschale
 zu kostendeckenden Preisen festlegen.
-3 Für besonders teure Instrumente und Materialien werden folgende Zuschläge erhoben:
+3 Für besonders teure Instrumente und Materialien werden folgende
+Zuschläge erhoben:
 System zur robotisch assistierten Operation
 3 300
 § 15. 1 Für die nachfolgenden Behandlungen und Eingriffe be- Sonderregelung
@@ -689,7 +713,7 @@ stimmt sich die Grundtaxe wie folgt:
 a. Transplantationen, Dialysen, soweit es sich nicht um Pflichtleistungen der Krankenversicherungsgesetzgebung des Bundes handelt,
 nach den Ansätzen (Gesamtkosten) gemäss den gesamtschweizerisch geltenden Verträgen über Transplantationen,
 b. weitere Eingriffe gemäss nachstehenden Fallpreispauschalen (in
-Franken):5
+Franken):
 1. Face Lift partiell
 4 500
 2. Rhinoplastik (einfach)
@@ -714,7 +738,9 @@ Franken):5
 7 800
 12. Liposuction eine Region
 4 500
-1. 10. 10 - 70
+13. Liposuction pro weitere Region
+800
+1. 4. 11 - 72
 
 9
 
@@ -722,8 +748,6 @@ Franken):5
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
-13. Liposuction pro weitere Region
-800
 14. Mastopexie
 6 600
 15. Oberarmlift (beidseits)
@@ -737,18 +761,25 @@ VVO zur Taxordnung des Universitätsspitals Zürich
 19. Narben-/Weichteilkorrektur gross
 6 400
 20. Eigenfettunterspritzung
-5 500
-21. Laparoskopische Sterilisation (Einzeleingriff)
+5 900
+21. Celulite Single Procedure Set
+2 900
+22. Laparoskopische Sterilisation (Einzeleingriff)
 1 900
-22. Laparoskopische Sterilisation (Zusatzeingriff)
+23. Laparoskopische Sterilisation (Zusatzeingriff)
 950
-23. Abdominale Sterilisation post Partum
-800
 24. Gelegenheitssterilisation (bei gynäkologischen
 200
 Laparoskopieeingriffen oder bei Kaiserschnitt)
-25. Subkutane Mastektomie (beidseits)
+25. Abdominale Sterilisation post partum
+800
+26. Subkutane Mastektomie (beidseits)
 5 700
+27. Einlage Kupferspirale (ohne Operationssaalbenutzung)
+350
+28. Einlage Hormonspirale (ohne Operationssaalbenutzung) 550
+29. ambulante Beratung und Abgabe Pille danach
+60
 2 Bei Eingriffen nach Abs. 1 mit Implantaten werden diese separat
 gemäss § 14 verrechnet.
 3 Für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten umfasst, werden 75% der Pauschale verrechnet.
@@ -757,16 +788,14 @@ gemäss § 14 verrechnet.
 dieser Verordnung.
 Zusatztaxe
 
-§ 16. 1 Die Zusatztaxen nach § 14 der Taxordnung USZ betragen
+§ 16. 1 Die Zusatztaxen nach § 14 der Taxordnung USZ2 betragen
 (in Franken pro Tag):
-Zürcherische
+Zürcherische Schweizerische
 Patientinnen
+Patientinnen
+und
 und
 Patienten
-
-Schweizerische
-Patientinnen
-und
 Patienten
 
 Ausländische
@@ -782,17 +811,8 @@ Privatabteilung
 900
 900
 945
-2 Wenn der Patient / die Patientin auf der Intensivpflege-, Verbrennungs- oder Sterilpflegestation liegt, wird während dieser Zeit die
+2 Wenn der Patient/die Patientin auf der Intensivpflege-, Verbrennungs- oder Sterilpflegestation liegt, wird während dieser Zeit die
 Zusatztaxe nicht verrechnet.
-Interne
-Verlegung
-
-§ 17. 1 Pauschalen mit Fallbezug werden pro Spitalaufenthalt
-einer Patientin oder eines Patienten nur einmal erhoben. Bei internen
-Verlegungen von Patientinnen und Patienten wird die Pauschale von
-derjenigen Fachabteilung verrechnet, auf der die Patientin oder der
-Patient am längsten liegt. Bei gleicher Aufenthaltsdauer kommt die
-höhere fallbezogene Pauschale zur Anwendung.
 
 10
 
@@ -800,35 +820,35 @@ VVO zur Taxordnung des Universitätsspitals Zürich
 
 813.155.1
 
+§ 17. 1 Pauschalen mit Fallbezug werden pro Spitalaufenthalt einer Interne
+Patientin oder eines Patienten nur einmal erhoben. Bei internen Ver- Verlegung
+legungen von Patientinnen und Patienten wird die Pauschale von derjenigen Fachabteilung verrechnet, auf der die Patientin oder der Patient
+am längsten liegt. Bei gleicher Aufenthaltsdauer kommt die höhere
+fallbezogene Pauschale zur Anwendung.
 2 Die tagesbezogenen Pauschalen werden nach den Ansätzen der
 jeweiligen Fachabteilung verrechnet. Am Verlegungstag wird der Ansatz der Abteilung mit der höheren Pauschale angewendet.
-
 § 18. Bei einer Überweisung in ein anderes Spital und bei einer Externe
 Aufnahme von einem anderen Spital stellt das Spital seine Leistungen Verlegung
 zu vollen stationären Ansätzen in Rechnung.
-§ 19. 1 Tritt eine Patientin der Geburtsabteilung innerhalb von Rehospitalifünf Tagen nach Spitalentlassung wieder in denselben Fachbereich des sationen
-auf der GeburtsSpitals ein, wird keine zweite Fallteilpauschale verrechnet.
+§ 19. 1 Tritt eine Patientin der Geburtsabteilung innerhalb von Rehospitalifünf Tagen nach Spitalentlassung wieder in denselben Fachbereich des sationen auf
+der GeburtsSpitals ein, wird keine zweite Fallteilpauschale verrechnet.
 abteilung
-2 Die Entlassung gilt als Urlaub nach § 21 der Taxordnung USZ.
+2 Die Entlassung gilt als Urlaub nach § 21 der Taxordnung USZ2.
 Für die zwischen dem Urlaubsantrittstag und dem Wiedereintrittstag
 liegenden Urlaubstage kann insgesamt eine Tagesteilpauschale verrechnet werden.
 
 D. Schlussbestimmung
-§ 20. Diese Verordnung tritt am 1. Juli 2009 in Kraft.
+§ 20. Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 Inkrafttreten
 
 1
 
-OS 64, 230.
+OS 66, 62; Begründung siehe ABl 2011, 168.
 LS 813.155.
 3 SR 832.10.
-4 Fassung gemäss B vom 9. Dezember 2009 (OS 65, 45). In Kraft seit 1. Januar
-2010.
-5 Fassung gemäss B vom 25. Juni 2010 (OS 65, 476). In Kraft seit 1. Juli 2010.
-6 Fassung gemäss B vom 25. Juni 2010 (OS 65, 513). In Kraft seit 1. Juli 2010.
 2
 
-1. 10. 10 - 70
+1. 4. 11 - 72
 
 11
