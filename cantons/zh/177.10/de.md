@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.10"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2009-08-17"
-source: "https://www.lexfind.ch/tolv/124405/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "pdf"
 ---
@@ -22,22 +22,21 @@ A. Geltungsbereich
 § 1. 1 Diesem Gesetz untersteht das Personal des Staates und Allgemeines
 seiner unselbstständigen Anstalten.
 2 Für die Lehrkräfte an Seminaren, Mittelschulen und Berufsschulen gilt das Gesetz, soweit nicht besondere Bestimmungen bestehen.
-3 Die Mitglieder des Regierungsrates, des Kassationsgerichts, des
-Obergerichts, des Sozialversicherungsgerichts und des Verwaltungsgerichts sowie die Ombudsperson sind dem Gesetz nicht unterstellt.
+3 Die Mitglieder des Regierungsrates, des Obergerichts, des Verwaltungsgerichts und des Sozialversicherungsgerichts sowie die Ombudsperson sind dem Gesetz nicht unterstellt.15
 § 2. Der Regierungsrat kann durch Verordnung die Mitglieder Behörden
-von Verwaltungs- und Gerichtsbehörden im Nebenamt sowie Per- im Nebenamt
-sonen mit weiteren nebenamtlichen Aufgaben diesem Gesetz unterstellen.
+von Verwaltungs- und Gerichtsbehörden im Nebenamt sowie Perso- im Nebenamt
+nen mit weiteren nebenamtlichen Aufgaben diesem Gesetz unterstellen.
 
 B. Begriffe
 § 3. Angestellte sind Personen, die unbefristet oder befristet mit Angestellte
-einem vollen oder teilweisen Pensum im Staatsdienst stehen, eingeschlossen die gemäss Verfassung oder Gesetz vom Volk auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter.
-§ 4. 1 Anstellungsbehörde ist die gemäss § 12 als für die Anstel- Anstellungslung zuständig bezeichnete Instanz, soweit nicht die Volkswahl vor- und Aufsichtsbehörde
-gesehen ist.
+einem vollen oder teilweisen Pensum im Staatsdienst stehen, eingeschlossen die gemäss Verfassung oder Gesetz vom Volk auf Amtsdauer
+gewählten Mitarbeiterinnen und Mitarbeiter.
+§ 4. 1 Anstellungsbehörde ist die gemäss § 12 als für die Anstel- Anstellungslung zuständig bezeichnete Instanz, soweit nicht die Volkswahl vorge- und Aufsichtsbehörde
+sehen ist.
 2 Aufsichtsbehörden sind der Regierungsrat und die Vorsteherinnen und Vorsteher seiner Direktionen, die Staatsschreiberin oder der
-Staatsschreiber, das Kassationsgericht, das Obergericht, das Sozialversicherungsgericht, das Verwaltungsgericht, die Ombudsperson, die
-Bezirksräte und die Bezirksgerichte sowie die weiteren für die Anstellung zuständigen Instanzen.
+Staatsschreiber, das Obergericht, das Verwaltungsgericht, das Sozialversicherungsgericht, die Ombudsperson, die Bezirksräte und die Bezirksgerichte sowie die weiteren für die Anstellung zuständigen Instanzen.15
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 1
 
@@ -76,8 +75,9 @@ Grundsätze
 § 6. 1 Der Regierungsrat kann in Bereichen, zu deren Regelung
 er abschliessend zuständig ist, mit den Personalverbänden Gesamtarbeitsverträge für das gesamte Personal oder für einzelne Personalgruppen abschliessen.
 2 Der Gesamtarbeitsvertrag wird Bestandteil der einzelnen Arbeitsverhältnisse.
-3 Gesamtarbeitsverträge für Personal der Rechtspflege werden
-vom Regierungsrat zusammen mit dem zuständigen obersten kantonalen Gericht abgeschlossen.
+3 Gesamtarbeitsverträge für Personal der Rechtspflege werden vom
+Regierungsrat zusammen mit dem zuständigen obersten kantonalen
+Gericht abgeschlossen.
 
 2
 
@@ -118,12 +118,11 @@ Entstehung
 2 Es kann in besondern Fällen mit öffentlichrechtlichem Vertrag des Arbeitsverhältnisses
 begründet werden. Dieser kann hinsichtlich des Lohnes, der Arbeitszeit, der Ferien sowie der Beendigung des Arbeitsverhältnisses von
 diesem Gesetz abweichen.
-3 Der Regierungsrat bezeichnet die Anstellungsbehörde, soweit
-sich diese nicht aus der Verfassung oder besondern gesetzlichen
-Bestimmungen ergibt. Er bezeichnet ferner die Fälle, in denen ein
-Vertrag zulässig ist, und regelt das Verfahren der Anstellung.
+3 Der Regierungsrat bezeichnet die Anstellungsbehörde, soweit sich
+diese nicht aus der Verfassung oder besondern gesetzlichen Bestimmungen ergibt. Er bezeichnet ferner die Fälle, in denen ein Vertrag
+zulässig ist, und regelt das Verfahren der Anstellung.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 3
 
@@ -142,9 +141,9 @@ Jahr zulässig und gelten nach dessen Ablauf als unbefristet. Wird das
 befristete Arbeitsverhältnis weiter verlängert, hat es die Wirkungen
 eines unbefristeten Arbeitsverhältnisses. Vorbehalten bleiben besondere Bestimmungen über die Anstellungsdauer und die Kündigungsfristen für Anstellungsverhältnisse mit Ausbildungscharakter oder mit
 aus andern Gründen zeitlich begrenzten Aufgaben.
-3 Alle diesem Gesetz unterstehenden Arbeitsverhältnisse, ungeachtet des Beschäftigungsgrades, werden für die Berechnung der
-Dienstjahre berücksichtigt. Unbezahlte Urlaube, soweit sie insgesamt
-sechs Monate übersteigen, sowie Verlängerungen der Arbeitsverhältnisse gemäss § 26 Abs. 6 werden nicht angerechnet.10
+3 Alle diesem Gesetz unterstehenden Arbeitsverhältnisse, ungeachtet des Beschäftigungsgrades, werden für die Berechnung der Dienstjahre berücksichtigt. Unbezahlte Urlaube, soweit sie insgesamt sechs
+Monate übersteigen, sowie Verlängerungen der Arbeitsverhältnisse
+gemäss § 26 Abs. 6 werden nicht angerechnet.10
 
 Probezeit
 
@@ -162,8 +161,8 @@ Amtsdauer
 a. die gemäss Verfassung oder Gesetz vom Volk gewählten Angestellten,
 b. die dem Gesetz unterstellten Mitglieder von Behörden im Nebenamt sowie Personen mit weiteren nebenamtlichen Aufgaben.
 2 Die Nichtwiederwahl ist nur aus einem sachlich zureichenden
-Grund zulässig und muss begründet werden, sofern nicht das Volk
-oder der Kantonsrat Wahlorgan sind.
+Grund zulässig und muss begründet werden, sofern nicht das Volk oder
+der Kantonsrat Wahlorgan sind.
 
 D. Beendigung
 Beendigungsgründe
@@ -214,19 +213,19 @@ setzungen der
 die Verwirkungsfolge hinzuweisen.
 Kündigung,
 2 Die Kündigung durch den Staat darf nicht missbräuchlich nach Entschädigung
-den Bestimmungen des Obligationenrechts6 sein und setzt einen sachlich zureichenden Grund voraus.
+den Bestimmungen des Obligationenrechts7 sein und setzt einen sachlich zureichenden Grund voraus.
 3 Erweist sich die Kündigung als missbräuchlich oder sachlich nicht
 gerechtfertigt, und wird der oder die Angestellte nicht wiedereingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des
-Obligationenrechts6 über die missbräuchliche Kündigung. Die Ausrichtung einer Abfindung nach § 26 bleibt vorbehalten.
+Obligationenrechts7 über die missbräuchliche Kündigung. Die Ausrichtung einer Abfindung nach § 26 bleibt vorbehalten.
 § 19.10 1 Bevor die Anstellungsbehörde eine Kündigung aufgrund 2. Kündigung im
 mangelnder Leistung oder unbefriedigenden Verhaltens ausspricht, Zusammenhang
 der Leistung
 räumt sie der oder dem Angestellten eine angemessene Bewährungs- mit
 oder mit dem
 frist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann Verhalten
-ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren
-Zweck nicht erfüllen kann.
-1. 10. 09 - 66
+ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren Zweck
+nicht erfüllen kann.
+1. 1. 11 - 71
 
 5
 
@@ -242,7 +241,7 @@ belegt werden.
 zur Unzeit
 
 § 20. 1 Tatbestand und Rechtsfolgen der Kündigung zur Unzeit
-richten sich nach den Bestimmungen des Obligationenrechts6. Keine
+richten sich nach den Bestimmungen des Obligationenrechts7. Keine
 Anwendung finden diese Bestimmungen auf Fälle der Verlängerung
 des Arbeitsverhältnisses gemäss § 26 Abs. 6.10
 2 Eine fortgesetzte Kündigungsfrist verlängert sich bis zum nächstfolgenden Monatsende.
@@ -252,9 +251,12 @@ aufgrund des
 Geschlechts
 
 § 21.10 Der Kündigungsschutz bei Diskriminierung aufgrund des
-Geschlechts richtet sich nach dem Gleichstellungsgesetz5.
+Geschlechts richtet sich nach dem Gleichstellungsgesetz6.
 
-Fristlose Auflösung aus wichtigen Gründen
+Fristlose
+Auflösung
+aus wichtigen
+Gründen
 
 § 22. 1 Das Arbeitsverhältnis kann aus wichtigen Gründen beidseitig ohne Einhaltung von Fristen jederzeit aufgelöst werden. Die
 Auflösung erfolgt schriftlich und mit Begründung.
@@ -262,15 +264,15 @@ Auflösung erfolgt schriftlich und mit Begründung.
 nicht zumutbar ist.
 3 Bei vom Volk gewählten Angestellten ist die Aufsichtsbehörde
 zuständig.
-4 Tatbestand und Rechtsfolgen der fristlosen Auflösung richten
-sich nach den Bestimmungen des Obligationenrechts6. Eine Abfindung nach § 26 bleibt vorbehalten.
+4 Tatbestand und Rechtsfolgen der fristlosen Auflösung richten sich
+nach den Bestimmungen des Obligationenrechts7. Eine Abfindung nach
+§ 26 bleibt vorbehalten.
 
 Beendigung im
 gegenseitigen
 Einvernehmen
 
-§ 23. 1 Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen abweichend von den Bestimmungen dieses Gesetzes beendet
-werden.
+§ 23. 1 Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen abweichend von den Bestimmungen dieses Gesetzes beendet werden.
 2 Eine Abfindung kann bis zum Höchstbetrag gemäss § 26 ausgerichtet werden.
 
 Entlassung
@@ -281,13 +283,12 @@ a. das Verfahren bei Entlassung invaliditäts- und altershalber,
 b. den Zeitpunkt der Entlassung altershalber und des Altersrücktritts.
 2 Die Leistungen bei Invalidität, bei der Entlassung altershalber
 sowie beim Altersrücktritt richten sich nach den Bestimmungen der
-Vorsorgeeinrichtung für das Staatspersonal4.
+Vorsorgeeinrichtung für das Staatspersonal5.
 
 Angestellte
 auf Amtsdauer
 
-§ 25. 1 Das Arbeitsverhältnis der auf Amtsdauer gewählten
-Angestellten endigt mit dem Tag des Ablaufs der Amtsdauer.
+§ 25. 1 Das Arbeitsverhältnis der auf Amtsdauer gewählten Angestellten endigt mit dem Tag des Ablaufs der Amtsdauer.
 
 6
 
@@ -317,18 +318,20 @@ bei Beendigung gemäss § 16 lit. b, d, e und g.
 bestimmt einen nach dem Alter abgestuften Rahmen als Richtlinie.
 Die Abfindung beträgt höchstens fünfzehn Monatslöhne.
 5 Die Abfindung wird nach den Umständen des Einzelfalles festgelegt. Angemessen berücksichtigt werden insbesondere die persönlichen Verhältnisse und die Arbeitsmarktchancen, die Dienstzeit und
-der Kündigungsgrund. Angestellten, die während der Abfindungsdauer neues Einkommen erzielen, wird die Abfindung angemessen
-gekürzt. Der Regierungsrat regelt die Grundsätze für die Kürzung.
-Leistungen der Vorsorgeeinrichtung für das Staatspersonal11 beginnen
-nach Ablauf der Abfindungsdauer.
+der Kündigungsgrund. Angestellten, die während der Abfindungsdauer
+neues Einkommen erzielen, wird die Abfindung angemessen gekürzt.
+Der Regierungsrat regelt die Grundsätze für die Kürzung. Leistungen
+der Vorsorgeeinrichtung für das Staatspersonal11 beginnen nach Ablauf der Abfindungsdauer.
 6 An Stelle einer Abfindung kann auf Verlangen der oder des
 Angestellten eine Verlängerung des Anstellungsverhältnisses für die
-Abfindungsdauer vereinbart werden. Die Angestellten sind vorbehältlich anders lautender Vereinbarung freigestellt. Bei Antritt einer
-neuen Stelle wird das Anstellungsverhältnis aufgelöst und eine reduzierte Abfindung gemäss Abs. 5 ausgerichtet.
+Abfindungsdauer vereinbart werden. Die Angestellten sind vorbehältlich anders lautender Vereinbarung freigestellt. Bei Antritt einer neuen
+Stelle wird das Anstellungsverhältnis aufgelöst und eine reduzierte
+Abfindung gemäss Abs. 5 ausgerichtet.
 7 Wer eine Abfindung zugesprochen erhalten hat, informiert die
-verfügende Stelle über das Einkommen während der Abfindungsdauer. Die verfügende Stelle fordert Abfindungen, die sich als ungerechtfertigt erweisen, zurück.
+verfügende Stelle über das Einkommen während der Abfindungsdauer.
+Die verfügende Stelle fordert Abfindungen, die sich als ungerechtfertigt erweisen, zurück.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 7
 
@@ -358,12 +361,11 @@ a. genügende Hinweise auf das Vorliegen eines wichtigen Grundes
 zur Auflösung des Arbeitsverhältnisses bestehen,
 b. wegen eines Verbrechens oder Vergehens ein Strafverfahren eingeleitet worden ist, oder
 c. zwingende öffentliche Interessen oder eine Administrativuntersuchung dies erfordern.
-2 Zur Anordnung unaufschiebbarer vorsorglicher Massnahmen
-sind alle Vorgesetzten zuständig. Die Anordnung ist unverzüglich der
-in Abs. 1 bezeichneten Instanz zur Genehmigung zu unterbreiten, die
-auch über Weiterausrichtung, Kürzung oder Entzug des Lohnes
-entscheidet. Über eine Nach- oder Rückzahlung wird spätestens mit
-dem Entscheid über die Fortsetzung des Arbeitsverhältnisses befunden.
+2 Zur Anordnung unaufschiebbarer vorsorglicher Massnahmen sind
+alle Vorgesetzten zuständig. Die Anordnung ist unverzüglich der in
+Abs. 1 bezeichneten Instanz zur Genehmigung zu unterbreiten, die
+auch über Weiterausrichtung, Kürzung oder Entzug des Lohnes entscheidet. Über eine Nach- oder Rückzahlung wird spätestens mit dem
+Entscheid über die Fortsetzung des Arbeitsverhältnisses befunden.
 
 Verweis
 
@@ -399,7 +401,7 @@ werden, oder wenn sich zur Wahrung ihrer Rechte gegenüber Dritten
 die Beschreitung des Rechtswegs als notwendig erweist.
 § 33. Soweit dieses Gesetz nichts Abweichendes regelt, richtet Weiterzug
 sich der Weiterzug von personalrechtlichen Entscheidungen durch das personalrechtlicher
-Staatspersonal nach dem Verwaltungsrechtspflegegesetz3.
+Staatspersonal nach dem Verwaltungsrechtspflegegesetz4.
 Entscheidungen
 G. Datenschutz
 § 34. 1 Der Staat bearbeitet nur Personendaten seiner Angestell- Bearbeiten von
@@ -420,11 +422,11 @@ daten
 a. wenn eine gesetzliche Grundlage es erlaubt, oder wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der Empfänger
 notwendig ist,
 b. wenn die betroffene Person im Einzelfall eingewilligt hat,
-c. für Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke im Sinne der Bestimmungen über den Datenschutz2.
+c. für Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke im Sinne der Bestimmungen über den Datenschutz3.
 2 Nach dem Austritt von Angestellten aus dem Staatsdienst ist die
 Bekanntgabe ihrer Personendaten nur nach Abs. 1 lit. a und b zulässig.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 9
 
@@ -456,8 +458,8 @@ Organisationen.
 
 2. Einschränkungen
 
-§ 38. Die Einsicht in Personendaten kann zur Wahrung überwiegender öffentlicher oder schützenswerter privater Interessen verweigert oder eingeschränkt werden. Eine Verweigerung oder Einschränkung ist zu begründen. In diesen Fällen ist der wesentliche
-Inhalt der oder dem Angestellten bekannt zu geben.
+§ 38. Die Einsicht in Personendaten kann zur Wahrung überwiegender öffentlicher oder schützenswerter privater Interessen verweigert oder eingeschränkt werden. Eine Verweigerung oder Einschränkung ist zu begründen. In diesen Fällen ist der wesentliche Inhalt der
+oder dem Angestellten bekannt zu geben.
 
 III. Rechte und Pflichten der Angestellten
 A. Rechte
@@ -521,7 +523,7 @@ Leistungen und ihr Verhalten Auskunft gibt.
 auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
 beschränken.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 11
 
@@ -536,8 +538,7 @@ Mitsprache
 des Personalwesens steht den betroffenen Personalverbänden das
 Recht zur Vernehmlassung zu.
 2 Der Regierungsrat anerkennt Personalverbände, die wesentliche
-Teile des Personals vertreten, als ständige Verhandlungspartner in
-personalpolitischen Fragen.
+Teile des Personals vertreten, als ständige Verhandlungspartner in personalpolitischen Fragen.
 
 2. Personalausschüsse,
 Information,
@@ -573,7 +574,7 @@ Amtsgeheimnis
 
 § 51. 1 Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein
 überwiegendes öffentliches oder privates Interesse gemäss § 23 des
-Gesetzes über die Information und den Datenschutz2 besteht oder
+Gesetzes über die Information und den Datenschutz3 besteht oder
 wenn eine besondere Vorschrift dies vorsieht.12
 2 Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
@@ -591,8 +592,9 @@ die Vergütung von Überzeit, Nacht-, Sonntags- und Pikettdienst.
 § 53. 1 Die Ausübung einer Nebenbeschäftigung ist nur zulässig, Nebenwenn sie die amtliche Aufgabenerfüllung nicht beeinträchtigt und mit beschäftigung
 der dienstlichen Stellung vereinbar ist.
 2 Eine Bewilligung ist erforderlich, sofern vereinbarte Arbeitszeit
-beansprucht wird. Die obersten kantonalen Gerichte können die
-Bewilligungspflicht auf zusätzliche Tatbestände ausdehnen. Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinnahmen verbunden werden.
+beansprucht wird. Die obersten kantonalen Gerichte können die Bewilligungspflicht auf zusätzliche Tatbestände ausdehnen. Die Bewilligung
+kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und
+zur Abgabe von Nebeneinnahmen verbunden werden.
 § 54. 1 Angestellte, die sich um ein öffentliches Amt bewerben Öffentliche
 wollen, melden dies der vorgesetzten Stelle. Eine Bewilligung ist erfor- Ämter
 derlich, sofern vereinbarte Arbeitszeit beansprucht wird. Vorbehalten
@@ -604,12 +606,11 @@ Untersuchung
 
 IV. Schlussbestimmungen
 § 56. 1 Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, Vollzug
-17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der
-Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an
+17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an
 höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.14
 2 Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 13
 
@@ -642,19 +643,18 @@ zum Ablauf der Amtsdauer für die Beendigung des Arbeitsverhältnisses das alte 
 
 Änderung bisherigen Rechts
 
-§ 58. Die nachstehenden Gesetze werden wie folgt geändert: . . .7
+§ 58. Die nachstehenden Gesetze werden wie folgt geändert: . . .8
 
 Inkrafttreten
 
 § 59. Dieses Gesetz untersteht der Volksabstimmung.
-Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der
-Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt8.
+Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt2.
 
 1
 
 OS 54, 752.
-LS 170.4.
-3 LS 175.2.
+In Kraft seit 1. Juli 1999 (OS 55, 62).
+3 LS 170.4.
 2
 
 14
@@ -665,11 +665,11 @@ Personalgesetz
 
 4
 
+LS 175.2.
 LS 177.21.
-SR 151.1.
-6 SR 220.
-7 Text siehe OS 54, 765.
-8 In Kraft seit 1. Juli 1999 (OS 55, 62).
+6 SR 151.1.
+7 SR 220.
+8 Text siehe OS 54, 765.
 9 Fassung gemäss G über die Teilrevision der Strafprozessgesetzgebung vom
 27. Januar 2003 (OS 59, 22; ABl 2001, 504). In Kraft seit 1. Januar 2005 (OS 59,
 302).
@@ -684,8 +684,11 @@ seit 1. Mai 2007 (OS 62, 152).
 1046). In Kraft seit 1. Juli 2009.
 14 Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153).
 In Kraft seit 17. August 2009 (OS 64, 389).
+15 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 572; ABl 2009, 1489).
+In Kraft seit 1. Januar 2011.
 5
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 15
