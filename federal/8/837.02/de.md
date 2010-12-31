@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsverordnung, AVIV)"
 short: "AVIV"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101201-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die Insolvenzentschädigung
 837.02
 
 (Arbeitslosenversicherungsverordnung, AVIV)
-vom 31. August 1983 (Stand am 1. Dezember 2010)
+vom 31. August 1983 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -4185,27 +4185,25 @@ dern sind, und belastet gleichzeitig der Kasse die entsprechenden Beträge.
 sie allfällige Schadenersatzansprüche gegenüber dem Träger geltend.
 Art. 114299
 
-Ersatzpflicht des Trägers
-(Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)300
+Ersatzpflicht des Kassenträgers oder des Kantons
+(Art. 82, 83 Abs. 1 Bst. f und 85g AVIG)
 
 1 Kann eine zu Unrecht erfolgte Auszahlung nicht eingebracht werden, so ist der
 
-Träger ersatzpflichtig.
-2 Die Ausgleichsstelle widerruft die Verfügung, wenn auf Beschwerde des Leis-
+haftende Kassenträger oder Kanton ersatzpflichtig.
+2 …300
+3 Die Ausgleichsstelle widerruft die Verfügung, wenn auf Beschwerde des Leis-
 
 tungsempfängers rechtskräftig entschieden ist, dass die Auszahlung rechtmässig
 oder nicht zweifellos unrichtig war.
 Art. 114a301
 
-Haftungsrisikovergütung
-(Art. 82 Abs. 5, 83, 85a und 85g Abs. 5 AVIG)
+Haftungsrisikovergütung an die Kassenträger und die Kantone
+(Art. 82 Abs. 5, 83 und 85g Abs. 5 AVIG)
 
-1 Die Ausgleichsstelle schreibt den Arbeitslosenkassen und den zuständigen Amts-
-
-stellen eine individuell festgesetzte Haftungsrisikovergütung gut.
-2 Der Bundesrat überträgt dem EVD die Kompetenz, den Satz der Haftungsrisiko-
-
-vergütung für Kassenträger und Kantone festzulegen.
+Das EVD legt die Grundlage für die Berechnung der Haftungsrisikovergütung des
+Ausgleichsfonds an die Kassenträger und die Kantone sowie die Vergütungssumme
+und deren Ausrichtung fest.
 Art. 115302
 
 Befreiung von der Ersatzpflicht
@@ -4223,14 +4221,13 @@ nur ein leichtes Verschulden trifft.
 
 62
 
-Aufgehoben durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss
-Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
-(AS 2003 1828).
-Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss
-Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1828).
-Aufgehoben durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Fassung gemäss
-Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3097).
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5529).
+In Kraft seit 1. April 2011 (AS 2010 5529).
+Eingefügt durch Ziff. I der V vom 15. Nov. 2000 (AS 2000 3097). Fassung gemäss Ziff. I
+der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5529).
+Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 3097).
 Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
 (AS 2003 1828).
 
@@ -4884,6 +4881,8 @@ Kosten der Bekanntgabe und Publikation von Daten
 die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
 Artikeln 14 und 16 der Verordnung vom 10. September 1969340 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+2 Für Publikationen nach Artikel 97a Absatz 3 AVIG wird eine kostendeckende
+Gebühr erhoben.
 
 335
 336
@@ -4909,8 +4908,6 @@ SR
 
 Verordnung
 
-2 Für Publikationen nach Artikel 97a Absatz 3 AVIG wird eine kostendeckende
-Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
@@ -4947,6 +4944,12 @@ Art. 128a343
 der kantonalen Amtsstelle und dem SECO zu eröffnen.
 2 Dem SECO sind überdies zu eröffnen:
 
+341
+342
+343
+344
+345
+
 a.
 
 Einstellungsverfügungen nach Artikel 30 Absatz 1 Buchstaben c und d
@@ -4962,23 +4965,6 @@ c.
 
 Einstellungsverfügungen nach Artikel 30 Absatz 4 AVIG;
 
-341
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3945).
-342 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3945).
-343 Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3945).
-344 Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
-(AS 2003 1828).
-
-73
-
-837.02
-
-Arbeitslosenversicherung
-
 d.
 
 …345
@@ -4986,6 +4972,22 @@ d.
 e.
 
 Verfügungen nach Artikel 36 Absatz 4 und Artikel 45 Absatz 4 AVIG;
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3945).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3945).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3945).
+Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 1. Juli 2003
+(AS 2003 1828).
+Aufgehoben durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828).
+
+73
+
+837.02
+
+Arbeitslosenversicherung
 
 f.
 
@@ -5032,16 +5034,19 @@ Art. 131
 1 Für Tatsachen, die vor dem Inkrafttreten des AVIG eingetreten sind, gilt das bishe-
 
 rige Recht.
-345
+2 Leistungen, die ein Versicherter aufgrund der Übergangsordnung (BB vom 8. Okt.
+
+1976351 über die Einführung der obligatorischen Arbeitslosenversicherung) bezogen
+hat, werden auf Höchstansprüche nach neuem Recht nicht angerechnet.
 346
 347
 348
 349
 350
+351
 
 74
 
-Aufgehoben durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1828).
 Aufgehoben durch Ziff. II 100 der V über die Anpassung von Bundesratsverordnungen an
 die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
 Eingefügt durch Ziff. I der V vom 24. März 2004, in Kraft seit 1. Mai 2004
@@ -5050,15 +5055,12 @@ SR 0.142.112.681
 Fassung gemäss Ziff. I der V vom 15. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3097).
 [AS 1986 507]
+[AS 1977 208, 1982 166 1894. AS 1982 2184 Art. 118 Bst. a]
 
 837.02
 
 Verordnung
 
-2 Leistungen, die ein Versicherter aufgrund der Übergangsordnung (BB vom 8. Okt.
-
-1976351 über die Einführung der obligatorischen Arbeitslosenversicherung) bezogen
-hat, werden auf Höchstansprüche nach neuem Recht nicht angerechnet.
 3 Einstellungstage
 
 (Art. 30 AVIG), die aufgrund der Übergangsordnung verfügt
@@ -5084,10 +5086,8 @@ am 1. Januar 1984 in Kraft.
 Schlussbestimmung der Änderung vom 25. April 1985354
 Schlussbestimmungen der Änderung vom 6. November 1996355
 
-351
 352
 
-[AS 1977 208, 1982 166 1894. AS 1982 2184 Art. 118 Bst. a]
 Eingefügt durch Ziff. I der V vom 29. Juni 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 3591).
 353 AS 2005 3591
@@ -5115,16 +5115,6 @@ Erhöhung
 
 Geltungsdauer
 
-Kanton Bern
-Region Moutier
-
-30 Jahre und älter
-
-120
-
-1. Okt 2010–
-31. Dezember 2010
-
 Kanton Tessin
 Region MS Lugano
 
@@ -5150,8 +5140,8 @@ Kanton Neuenburg
 
 120
 
-1. September 2010–
-31. Dezember 2010
+1. Januar 2011–
+31. März 2011
 
 Kanton Genf
 
@@ -5177,5 +5167,5 @@ Kanton Jura
 
 Eingefügt durch Ziff. I der V vom 6. Nov. 1996 (AS 1996 3071). Bereinigt gemäss
 Ziff. I der V vom 18. Aug. 2010 (AS 2010 3563), vom 17. Sept. 2010 (AS 2010 4129),
-vom 20. Okt. 2010 (AS 2010 4799) und vom 17. Nov. 2010, in Kraft seit 1. Dez. 2010
-(AS 2010 5245).
+vom 20. Okt. 2010 (AS 2010 4799), vom 17. Nov. 2010 (AS 2010 5245) und vom
+10. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6165).

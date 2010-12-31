@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205"
 title: "Ordonnance du 31 août 1983 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Ordonnance sur l'assurance-chômage, OACI)"
 short: "OACI"
 lang: "fr"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20101201-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1205_1205_1205/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1205_1205_1205-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et l’indemnité en cas d’insolvabilité
 837.02
 
 (Ordonnance sur l’assurance-chômage, OACI)
-du 31 août 1983 (Etat le 1er décembre 2010)
+du 31 août 1983 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -1510,8 +1510,7 @@ No 574/72118.119
 
 22
 
-Abrogé par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le ch. I
-de l’O du 11 déc. 1995 (RO 1996 295).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995 (RO 1996 295).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
 RS 210
@@ -1573,7 +1572,6 @@ l’assurance-accidents non professionnels obligatoire.125
 
 121
 122
-
 123
 124
 125
@@ -1583,9 +1581,7 @@ depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modifi
 tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
-Abrogé par l’art. 6 al. 3 de l’O du 24 mars 1993 concernant l’arrêté fédéral sur les
-mesures en matière d’assurance-chômage (RO 1993 1268). Nouvelle teneur selon le ch. I
-de l’O du 11 déc. 1995 (RO 1996 295).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 1995 (RO 1996 295).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
 RS 837.171
@@ -3315,8 +3311,8 @@ pour le matériel didactique auprès des participants.
 
 220
 
-Abrogé par le ch. I de l’O du 18 déc. 1996 (RO 1997 60). Nouvelle teneur selon le ch. I
-de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
+(RO 2003 1828).
 221 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4861).
 222 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
@@ -4339,37 +4335,38 @@ ficiaire et met du même coup les montants correspondants à la charge de la cai
 de compensation fait valoir envers le fondateur ses prétentions éventuelles en dommages-intérêts.
 Art. 114301
 
-Obligation du fondateur de réparer le dommage302
-(art. 82, 83, al. 1, let. f, et 85g, LACI)303
+Obligation du fondateur de la caisse et du canton de réparer
+le dommage
+(art. 82, 83, al. 1, let. f, et 85g LACI)
 
 1 Lorsqu’il n’est pas possible d’obtenir le remboursement d’un versement erroné, le
 
-fondateur est tenu de réparer le dommage.304
-2 L’organe de compensation annule la décision lorsque, sur recours du bénéficiaire
+fondateur de la caisse ou le canton responsable est tenu de réparer le dommage.
+2 ...302
+3 L’organe de compensation annule la décision lorsque, sur recours du bénéficiaire
 
 de prestations, il a été décidé définitivement que le versement était légal ou n’était
 pas indubitablement erroné.
-Art. 114a305
+Art. 114a303
 
-Bonification pour risque de responsabilité
-(art. 82, al. 5, 83, 85a et 85g, al. 5, LACI)
+Bonification pour risque de responsabilité octroyée aux fondateurs
+des caisses et aux cantons
+(art. 82, al. 5, 83 et 85g, al. 5, LACI)
 
-1 L’organe de compensation crédite aux caisses de chômage et aux offices compé-
+Le DFE fixe la base de calcul appliquée par l’organe de compensation pour la bonification pour risque de responsabilité octroyée aux fondateurs des caisses et aux
+cantons, ainsi que le montant de la bonification et les modalités de son versement.
+Art. 115304
 
-tents une bonification pour risque de responsabilité fixée individuellement.
-2 Le Conseil fédéral délègue au DFE la compétence de fixer le taux de calcul de la
-
-bonification pour risque de responsabilité versée aux fondateurs des caisses et aux
-cantons.
-Art. 115306
-
-Libération de l’obligation de réparer307
-(art. 82, 83, al. 1, let. f, et 85g, LACI)308
+Libération de l’obligation de réparer305
+(art. 82, 83, al. 1, let. f, et 85g, LACI)306
 
 1 A la demande du fondateur, l’organe de compensation peut le libérer de son obli-
 
 gation de réparer le dommage lorsqu’il rend plausible que la caisse n’a commis
-qu’une faute légère en effectuant le versement des prestations indues.309
+qu’une faute légère en effectuant le versement des prestations indues.307
+2 Le fondateur doit présenter la demande de libération dans les 90 jours après que la
+
+caisse a eu connaissance de l’inexigibilité du remboursement.
 
 301
 302
@@ -4378,23 +4375,16 @@ qu’une faute légère en effectuant le versement des prestations indues.309
 305
 306
 307
-308
-309
 
 64
 
-Abrogé par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I
-de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juillet 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juillet 2003 (RO 2003 1828).
-Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
-1er juillet 2003 (RO 2003 1828).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5529).
+En vigueur depuis le 1er avril 2011.
 Introduit par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097). Nouvelle teneur selon le
-ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
-Abrogé par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le ch. I
-de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
+ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5529).
+Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 3097).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
@@ -4406,17 +4396,14 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 
 OACI
 
-2 Le fondateur doit présenter la demande de libération dans les 90 jours après que la
-
-caisse a eu connaissance de l’inexigibilité du remboursement.
 3 La libération de l’obligation de réparer est exclue lorsque, contrairement aux ins-
 
 tructions de l’organe de compensation, la caisse n’a pas exigé du destinataire qu’il
-rembourse les prestations indues.310
+rembourse les prestations indues.308
 4 L’art. 114 ainsi que les al. 1 et 2 s’appliquent par analogie lorsque la caisse
 
 réclame d’elle-même le remboursement d’un versement erroné.
-Art. 115a311
+Art. 115a309
 Les art. 109 à 115 s’appliquent par analogie aux cantons s’agissant de leurs autorités
 compétentes.
 Art. 116
@@ -4439,7 +4426,7 @@ Attribution des ressources aux caisses
 
 En attribuant les ressources aux caisses, l’organe de compensation tient compte de
 l’état du fonds de roulement et des besoins probables.
-Art. 117a312
+Art. 117a310
 
 Engagement de personnel à charge du fonds de compensation
 (art. 92, al. 3, LACI)
@@ -4447,13 +4434,24 @@ Engagement de personnel à charge du fonds de compensation
 L’organe de compensation décide définitivement de l’engagement du personnel à
 charge du fonds de compensation de l’assurance.
 
-310
+Section 2
+Art. 118
+
+Fonds de compensation
+Révision
+(art. 84 LACI)
+
+1 Le Contrôle fédéral des finances est l’organe de contrôle du fonds de compensa-
+
+tion.
+
+308
 
 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
-311 Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+309 Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3097).
-312 Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
+310 Introduit par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3097).
 
 65
@@ -4462,18 +4460,6 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 
 Assurance-chômage
 
-Section 2
-
-Fonds de compensation
-
-Art. 118
-
-Révision
-(art. 84 LACI)
-
-1 Le Contrôle fédéral des finances est l’organe de contrôle du fonds de compensa-
-
-tion.
 2 Il examine les comptes annuels du fonds de compensation et communique les
 
 résultats de son contrôle au Conseil fédéral. Il n’est pas habilité à vérifier les décisions de la commission de surveillance.
@@ -4502,45 +4488,50 @@ c.
 
 d’après le lieu de travail, pour l’indemnité en cas d’intempéries;
 
-d.313 d’après le lieu de l’office des poursuites et des faillites compétent, pour l’indemnité en cas d’insolvabilité de l’employeur. Si l’employeur n’est pas soumis à l’exécution forcée en Suisse, le for de la poursuite est l’ancien lieu de
+d.311 d’après le lieu de l’office des poursuites et des faillites compétent, pour l’indemnité en cas d’insolvabilité de l’employeur. Si l’employeur n’est pas soumis à l’exécution forcée en Suisse, le for de la poursuite est l’ancien lieu de
 travail de l’assuré;
-e.314 d’après le siège de l’institution requérante, pour les subventions en faveur
+e.312 d’après le siège de l’institution requérante, pour les subventions en faveur
 d’institutions de reconversion et de perfectionnement professionnels ou de
 programmes d’emploi temporaire;
-f.315 d’après le canton dans lequel le demandeur d’emploi doit se soumettre aux
+f.313 d’après le canton dans lequel le demandeur d’emploi doit se soumettre aux
 prescriptions de contrôle, pour les personnes visées à l’art. 20a;
-g.316 d’après le lieu de domicile de l’assuré, pour tous les autres cas.
+g.314 d’après le lieu de domicile de l’assuré, pour tous les autres cas.
 2 Est déterminant le moment où la décision est prise.
+3 Est compétente pour statuer sur une demande de remise de l’obligation de restituer
 
+les prestations l’autorité cantonale du canton dans lequel l’assuré était domicilié
+lorsque la décision de restitution lui a été notifiée.315
+4 Lorsqu’une autorité doute de sa compétence, elle en discute avec l’autorité qui
+
+pourrait également être compétente. Si les deux autorités ne parviennent pas à tom311
+312
 313
+314
+315
+
+66
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3945).
-314 Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
-315 Nouvelle teneur selon l’art. 35 ch. 4 de l’O du 22 mai 2002 sur l’introduction de la libre
+Nouvelle teneur selon l’art. 35 ch. 4 de l’O du 22 mai 2002 sur l’introduction de la libre
 circulation des personnes (RO 2002 1741).
-316 Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er juin 2002
+Introduite par le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er juin 2002
 (RO 2002 1094).
-
-66
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 174).
 
 837.02
 
 OACI
 
-3 Est compétente pour statuer sur une demande de remise de l’obligation de restituer
-
-les prestations l’autorité cantonale du canton dans lequel l’assuré était domicilié
-lorsque la décision de restitution lui a été notifiée.317
-4 Lorsqu’une autorité doute de sa compétence, elle en discute avec l’autorité qui
-
-pourrait également être compétente. Si les deux autorités ne parviennent pas à tomber d’accord, elles s’adressent à l’organe de compensation; celui-ci désigne l’autorité compétente.318
-Art. 119a319
+ber d’accord, elles s’adressent à l’organe de compensation; celui-ci désigne l’autorité compétente.316
+Art. 119a317
 
 Institution et exploitation des ORP et des services de logistique des
-mesures relatives au marché du travail (LMMT)320
-(art. 85b, 85c et 85e LACI)321
+mesures relatives au marché du travail (LMMT)318
+(art. 85b, 85c et 85e LACI)319
 
 1 L’organe
 
@@ -4570,23 +4561,20 @@ le statut juridique de son directeur et de ses collaborateurs;
 d.
 
 la personne qui représentera l’ORP ou le service LMMT auprès de l’organe
-de compensation.322
+de compensation.320
 
 4 Tous les ORP et les services LMMT sont raccordés au système d’information
 
 PLASTA et traitent les données nécessaires à l’exécution de leurs tâches légales et à
-l’établissement de statistiques conformément à l’art. 83, al. 1, let. i, LACI.323
+l’établissement de statistiques conformément à l’art. 83, al. 1, let. i, LACI.321
 
+316
 317
 318
 319
 320
 321
-322
-323
 
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 2000 174).
 Introduit par le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
 (RO 2000 174).
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295).
@@ -4602,7 +4590,7 @@ Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er
 67
 
 837.02
-Art. 119b324
+Art. 119b322
 
 Assurance-chômage
 
@@ -4622,7 +4610,7 @@ d’une formation initiale spécifique et d’une formation continue adéquate.
 
 transparence de la formation. Dans les cas particuliers, il peut déclarer des cours
 obligatoires ou organiser lui-même des cours.
-Art. 119c325
+Art. 119c323
 
 Commissions tripartites
 (art. 85d et 113, al. 2, let. d, LACI)
@@ -4637,7 +4625,7 @@ l’organe de compensation. Celui-ci définit les exigences auxquelles le rappor
 
 sence et des indemnités de déplacement. L’organe de compensation fixe le montant
 de ces indemnités. Celles-ci sont remboursées aux cantons dans le cadre du financement des ORP.
-Art. 119cbis 326 Collaboration avec des placeurs privés
+Art. 119cbis 324 Collaboration avec des placeurs privés
 (art. 85, al. 1, let. a, et 85b, al. 2, LACI)
 1 Les ORP ne peuvent pas déléguer aux placeurs privés auxquels ils font appel pour
 
@@ -4648,13 +4636,13 @@ sanction.
 
 et les placeurs privés par contrat écrit. Dans ce contrat, les placeurs privés s’engagent:
 
-324
+322
 
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
 ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
-325 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
+323 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
 ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
-326 Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
+324 Introduit par le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4861).
 
 68
@@ -4681,7 +4669,7 @@ les prestations donnant droit à une indemnité et le montant de l’indemnité.
 
 mises à des placeurs privés ou à des tiers qu’avec l’assentiment des assurés ou des
 employeurs concernés.
-Art. 119d327
+Art. 119d325
 
 Collaboration interinstitutionnelle
 (art. 85f et 92, al. 7, LACI)
@@ -4717,7 +4705,7 @@ ponibles à l’organe de compensation de l’assurance-chômage.
 
 de l’année suivante, un décompte où apparaissent les recettes provenant des cotisations de l’exercice annuel, ventilées par caisse de compensation AVS.
 
-327
+325
 
 Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le
 ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
@@ -4732,15 +4720,15 @@ Assurance-chômage
 
 Commission de surveillance
 
-Art. 121328
-Art. 121a329
+Art. 121326
+Art. 121a327
 
 Sous-commission de la commission de surveillance
 (art. 89 LACI)
 
 La commission de surveillance peut déléguer à une sous-commission des tâches
 relevant de l’art. 89 LACI.
-Art. 121b330
+Art. 121b328
 
 Placement de la fortune du fonds de compensation
 (art. 89, al. 1, LACI)
@@ -4777,13 +4765,13 @@ ne couvre manifestement pas leurs frais de perception des cotisations peuvent ex
 une indemnité complémentaire équitable auprès de l’Office fédéral des assurances
 sociales. Cet office statue après entente avec le SECO.
 
-328
-329
+326
+327
 
 Abrogé par le ch. I de l’O du 15 nov. 2000 (RO 2000 3097).
 Introduit par le ch. I de l’O du 28 août 1991 (RO 1991 2132). Nouvelle teneur selon le
 ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
-330 Introduit par ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
+328 Introduit par ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
 (RO 2003 1828).
 
 70
@@ -4792,7 +4780,7 @@ ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 18
 
 OACI
 
-Art. 122a331
+Art. 122a329
 
 Frais à prendre en compte pour la gestion des ORP,
 du service LMMT et de l’autorité cantonale
@@ -4824,13 +4812,13 @@ suivants sont versés à intervalles réguliers.
 décompte détaillé des frais effectifs de l’année précédente.
 8 L’organe de compensation examine le décompte conformément à l’ordonnance du
 
-29 juin 2001 sur l’indemnisation des frais d’exécution de la LACI332.333
+29 juin 2001 sur l’indemnisation des frais d’exécution de la LACI330.331
 9 L’autorité cantonale tient un inventaire des objets achetés à l’aide des subventions
 
 de l’assurance-chômage. De tels objets ne peuvent être aliénés ou affectés à un autre
 usage qu’avec l’approbation de l’organe de compensation. Leur valeur résiduelle
 sera portée en déduction dans le décompte final.
-Art. 122b334
+Art. 122b332
 
 Accord de prestations avec les fondateurs des caisses de chômage
 (art. 92, al. 6, LACI)
@@ -4841,14 +4829,14 @@ Confédération et les fondateurs dans l’exécution de l’art. 81 LACI. Il en
 fondateurs, par des incitations axées sur les prestations, à conduire l’exécution de
 manière efficiente. Il définit en particulier:
 
-331
+329
 
 Introduit par le ch. I de l’O du 11 déc. 1995 (RO 1996 295). Nouvelle teneur selon le
 ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 3097).
-332 RS 837.023.3
-333 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
+330 RS 837.023.3
+331 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003
 (RO 2003 1828).
-334 Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le
+332 Introduit par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Nouvelle teneur selon le
 ch. I de l’O du 28 mai 2003, en vigueur depuis le 1er juillet 2003 (RO 2003 1828).
 
 71
@@ -4894,13 +4882,13 @@ caisses sont représentées.
 compte sont remboursés sur la base des prestations fournies. Les indicateurs de
 prestations sont mesurés conformément à l’accord de prestations visé à l’art. 92,
 al. 6, LACI que le DFE a conclu avec les autres fondateurs de caisses. Si les indicateurs de prestations d’une caisse se situent dans la zone neutre ou dans la zone de
-bonus, les frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des frais d’administration des caisses de chômage335 sont entièrement remboursés au fondateur. Si cet indice se trouve dans la zone de malus, le système de
+bonus, les frais pris en compte selon l’ordonnance du 12 février 1986 sur l’indemnisation des frais d’administration des caisses de chômage333 sont entièrement remboursés au fondateur. Si cet indice se trouve dans la zone de malus, le système de
 malus de l’accord de prestations conclu avec les autres fondateurs est appliqué.
 4 Le DFE définit la structure minimale propre à garantir le service minimal des cais-
 
 ses de chômage. Il fixe le coût de ce service minimal en tenant compte de la nécessité de préserver le niveau de qualification du personnel et de garantir un agrandissement rapide des structures en cas d’augmentation du nombre de demandeurs
 d’emploi.
-Art. 122c336
+Art. 122c334
 
 Accord de prestations pour la gestion des ORP, du service LMMT et
 de l’autorité cantonale
@@ -4911,8 +4899,8 @@ de l’autorité cantonale
 Confédération et les cantons dans l’exécution des art. 85, al. 1, et 85b LACI. Il
 encourage les cantons, par des incitations, à conduire l’exécution de manière efficace et économe. Il définit en particulier:
 
-335
-336
+333
+334
 
 72
 
@@ -4961,18 +4949,18 @@ fonction des résultats obtenus.
 5 Si un canton n’a pas signé l’accord, le DFE détermine par voie de décision dans
 
 quelle mesure l’accord doit être appliqué.
-Art. 123337
+Art. 123335
 
 Titre 4
 
 Dispositions diverses
 
-Art. 124338
-Art. 124a339
-Art. 125340
+Art. 124336
+Art. 124a337
+Art. 125338
 
 Conservation des documents
-(art. 46 LPGA, et 79, 81, al. 1, et 96b LACI)341
+(art. 46 LPGA, et 79, 81, al. 1, et 96b LACI)339
 
 1 Les caisses conservent leurs livres et pièces comptables pendant dix ans et les dos-
 
@@ -4987,17 +4975,17 @@ d’enregistrement sur des supports d’images ou de données prennent les mesur
 nécessaires pour protéger, de façon appropriée, les données personnelles contre la
 perte, l’utilisation abusive, la divulgation ou l’appropriation non autorisées. Les
 enregistrements doivent pouvoir être rendus lisibles en tout temps.
+335
+336
 337
-338
-339
 
 Abrogé par le ch. I de l’O du 11 déc. 1995 (RO 1996 295).
 Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3945).
 Introduit par le ch. I de l’O du 25 avril 1985 (RO 1985 648). Abrogé par le ch. I de l’O du
 11 sept. 2002 (RO 2002 3945).
-340 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+338 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2921).
-341 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
+339 Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le
 1er juillet 2003 (RO 2003 1828).
 
 73
@@ -5026,12 +5014,12 @@ fédérale sur la protection des données.
 Art. 126
 
 Droits des personnes concernées à la protection des données
-(art. 96b, 96c et 97a LACI)342
+(art. 96b, 96c et 97a LACI)340
 
 1 Au moment où les personnes concernées s’annoncent ou font valoir leurs droits,
 
 elles seront renseignées sur:
-a.343 le but des systèmes d’information;
+a.341 le but des systèmes d’information;
 b.
 
 les données traitées et leurs destinataires réguliers;
@@ -5057,20 +5045,20 @@ détruisent les données devenues inutiles.
 3 La personne concernée peut exiger, de surcroît, qu’une rectification, un complé-
 
 ment ou une destruction de données soit également communiqué aux services auxquels lesdites données avaient été transmises.
-4 …344
+4 …342
 5 Lorsque
 
 plusieurs organes d’exécution participent à un système d’information
-commun, l’un d’eux est désigné comme responsable de l’ensemble.345
+commun, l’un d’eux est désigné comme responsable de l’ensemble.343
 
-342
+340
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3945).
-343 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+341 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2921).
-344 Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2921).
-345 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+342 Abrogé par le ch. I de l’O du 22 nov. 2000 (RO 2000 2921).
+343 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2921).
 
 74
@@ -5079,7 +5067,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 
 OACI
 
-Art. 126a346
+Art. 126a344
 
 Frais de communication et de publication de données
 (art. 97a, al. 6, LACI)
@@ -5089,7 +5077,7 @@ Frais de communication et de publication de données
 communication de données nécessite de nombreuses copies ou autres reproductions
 ou des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative347.
+procédure administrative345.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -5098,7 +5086,7 @@ l’art. 97a, al. 3, LACI.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 
 pour d’autres justes motifs.
-Art. 127348
+Art. 127346
 
 Compétences en matière de traitement des oppositions
 (art. 100, al. 2, LACI)
@@ -5109,7 +5097,7 @@ décisions rendues dans le cadre de l’art. 85b LACI par les ORP.
 2 Dans les autres cas, l’autorité qui rend la décision est compétente pour traiter
 
 l’opposition.
-Art. 128349
+Art. 128347
 
 Compétence du tribunal cantonal des assurances
 (art. 100, al. 3, LACI)
@@ -5120,10 +5108,10 @@ contre les décisions des caisses est réglée par analogie à l’art. 119.
 2 Le tribunal cantonal des assurances est compétent pour connaître des recours con-
 
 tre les décisions d’une autorité du même canton.
-Art. 128a350
+Art. 128a348
 
 Autre procédure
-(art. 34 LPGA, et 102 LACI)351
+(art. 34 LPGA, et 102 LACI)349
 
 1 Les décisions prises par l’autorité cantonale de dernière instance seront notifiées
 
@@ -5132,12 +5120,12 @@ aux parties, à l’autorité inférieure, à l’autorité cantonale et au SECO
 
 a.
 
+344
+345
 346
 347
 348
 349
-350
-351
 
 les décisions de suspension en vertu de l’art. 30, al. 1, let. c et d, LACI, dans
 la mesure où elles ne sont pas rendues par un ORP (art. 85b, al. 1, LACI);
@@ -5170,7 +5158,7 @@ les décisions de suspension en vertu de l’art. 30, al. 4, LACI;
 
 d.
 
-…352
+…350
 
 e.
 
@@ -5197,8 +5185,8 @@ SECO conformément aux let. a à h, ainsi que les décisions sur opposition
 rendues par une autorité autre que celle qui a pris la décision (art. 100, al. 2,
 LACI).
 
-Art. 129353
-Art. 129a354
+Art. 129351
+Art. 129a352
 
 Relation avec le droit européen
 (art. 121 LACI)
@@ -5206,19 +5194,19 @@ Relation avec le droit européen
 Les Etats membres de la Communauté européenne au sens de l’art. 14, al. 3, LACI
 et des art. 11, al. 5, 20a, 25a, 33, al. 3, let. a, et 37, al. 5, OACI sont les Etats membres de la Communauté européenne auxquels s’applique l’accord du 21 juin 1999
 entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats
-membres, d’autre part, sur la libre circulation des personnes355 mentionné à
+membres, d’autre part, sur la libre circulation des personnes353 mentionné à
 l’art. 121 LACI.
 
-352
-353
+350
+351
 
 Abrogée par le ch. I de l’O du 28 mai 2003 (RO 2003 1828).
 Abrogé par le ch. II 100 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
-354 Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er mai 2004
+352 Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er mai 2004
 (RO 2004 1715).
-355 RS 0.142.112.681
+353 RS 0.142.112.681
 
 76
 
@@ -5230,12 +5218,12 @@ Titre 5
 
 Dispositions finales
 
-Art. 130356
+Art. 130354
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 25 février 1986 sur les décisions en cas de recours concernant
-l’indemnisation des frais d’administration de l’assurance-chômage357 est abrogée.
+l’indemnisation des frais d’administration de l’assurance-chômage355 est abrogée.
 Art. 131
 
 Dispositions transitoires
@@ -5245,15 +5233,15 @@ Dispositions transitoires
 LACI.
 2 Les prestations qu’un assuré a reçues en vertu du régime transitoire (AF du 8 oct.
 
-1976358 instituant l’assurance-chômage obligatoire) ne sont pas imputées sur les
+1976356 instituant l’assurance-chômage obligatoire) ne sont pas imputées sur les
 droits maximums selon le nouveau droit.
 3 Les jours de suspension (art. 30 LACI) qui ont fait l’objet d’une décision prise en
 
 vertu du régime transitoire et qui n’auront pas encore été subis au moment de l’entrée en vigueur de la LACI deviendront caducs le 30 juin 1984. Les jours de suspension que l’assuré aura à subir seulement après l’entrée en vigueur de la LACI seront
 imputés sur le nombre maximum des indemnités journalières selon l’art. 27 LACI.
-Art. 131a359
+Art. 131a357
 
-Disposition transitoire de la modification du 29 juin 2005360
+Disposition transitoire de la modification du 29 juin 2005358
 
 Pour les années 2006 et 2007, l’organe de compensation peut, sur demande des
 cantons, autoriser un dépassement de 20 % au plus du plafond de crédit calculé selon
@@ -5267,11 +5255,11 @@ Entrée en vigueur
 l’art. 76, al. 1, let. c, et al. 2.
 2 L’art. 76, al. 1, let. c, et al. 2, entre en vigueur le 1er janvier 1985.
 
+354
+355
 356
 357
 358
-359
-360
 
 Nouvelle teneur selon le ch. I de l’O du 15 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 3097).
@@ -5287,14 +5275,14 @@ RO 2005 3591
 
 Assurance-chômage
 
-Disposition finale de la modification du 25 avril 1985361
-Dispositions finales de la modification du 6 novembre 1996362
+Disposition finale de la modification du 25 avril 1985359
+Dispositions finales de la modification du 6 novembre 1996360
 
-361
+359
 
 RO 1985 648. Abrogée par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-362 RO 1996 3071. Abrogées par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour
+360 RO 1996 3071. Abrogées par le ch. IV 55 de l’O du 22 août 2007 relative à la mise à jour
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 78
@@ -5303,7 +5291,7 @@ formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
 OACI
 
-Annexe363
+Annexe361
 (art. 41c, al. 9)
 
 Augmentation du nombre d’indemnités journalières dans les
@@ -5315,16 +5303,6 @@ Classe d’âge
 Augmentation
 
 Durée de validité
-
-Canton de Berne
-Région de Moutier
-
-30 ans et plus
-
-120
-
-1er octobre 2010–
-31 décembre 2010
 
 Canton du Tessin
 Région MS Lugano
@@ -5351,8 +5329,8 @@ Canton de Neuchâtel
 
 120
 
-1er septembre 2010–
-31 décembre 2010
+1er janvier 2011–
+31 mars 2011
 
 Canton de Genève
 
@@ -5372,12 +5350,12 @@ Canton du Jura
 1er novembre 2010–
 31 mars 2011
 
-363
+361
 
 Introduite par le ch. I de l’O du 6 nov. 1996 (RO 1996 3071). Mise à jour selon
 le ch. I des O du 18 août 2010 (RO 2010 3563), du 17 sept. 2010 (RO 2010 4129),
-du 20 oct. 2010 (RO 2010 4799) et du 17 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5245).
+du 20 oct. 2010 (RO 2010 4799), du 17 nov. 2010 (RO 2010 5245) et du 10 déc. 2010,
+en vigueur depuis le 1er janv. 2011 (RO 2010 6165).
 
 79
 
