@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.53"
 title: "Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/23475/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5332"
 format: "pdf"
 ---
@@ -33,16 +33,17 @@ Moosboden, Gemeinde Cerniat;
 in Erwägung:
 Mit dem Beschluss vom 13. Februar 1989 wurde im Staatswald Höllbach
 auf dem Gebiet der Gemeinde Cerniat das Pilzreservat Moosboden
-errichtet, um wissenschaftliche Studien der Pilzökologie in einem
-typischen Waldtyp der Voralpen zu erlauben.
+errichtet, um wissenschaftliche Studien der Pilzökologie in einem typischen
+Waldtyp der Voralpen zu erlauben.
 Während der letzten 10 Jahre wurden die wissenschaftlichen Arbeiten von
 der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft
-(WSL) ausgeführt. Die WSL hat nun ein Folgeprogramm ausgearbeitet,
-das die Weiterführung der wertvollen langfristigen Datenreihe garantiert
-und aktuelle pilzökologische Fragestellungen untersucht. Dieses Programm
+(WSL) ausgeführt. Die WSL hat nun ein Folgeprogramm ausgearbeitet, das
+die Weiterführung der wertvollen langfristigen Datenreihe garantiert und
+aktuelle pilzökologische Fragestellungen untersucht. Dieses Programm
 verlangt, dass der Beschluss vom 13. Februar 1989 bis Ende 2009
 verlängert wird.
 Auf Antrag der Direktion des Innern und der Landwirtschaft,
+
 1
 
 721.1.53
@@ -65,9 +66,8 @@ anzuzeigen. Dieses Recht kann an Personen übertragen werden, die an den
 Studien im Reservat mitwirken; zu diesem Zweck wird ihnen vom Amt für
 Wald, Wild und Fischerei eine Legitimationskarte ausgestellt.
 Art. 5
-Wer gegen ein Verbot nach Artikel 2 verstösst, wird mit Busse bestraft.
-Die Strafe wird vom Oberamtmann nach der Strafprozessordnung
-ausgesprochen.
+Wer gegen ein Verbot nach Artikel 2 verstösst, wird mit Busse bestraft. Die
+Strafe wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 Art. 6
 1 Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses
 Beschlusses beauftragt.

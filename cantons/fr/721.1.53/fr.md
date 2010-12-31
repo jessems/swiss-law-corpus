@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.53"
 title: "Beschluss über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/23475/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5332"
 format: "pdf"
 ---
@@ -67,11 +67,12 @@ Ce droit peut être conféré aux personnes participant aux études dans la
 réserve, moyennant la délivrance d’une carte de légitimation par le Service
 des forêts et de la faune.
 Art. 5
-La personne qui contrevient à l’une des interdictions énoncées dans
-l’article 2 est passible d’une amende. La peine est prononcée par le préfet,
-conformément au code de procédure pénale.
+La personne qui contrevient à l’une des interdictions énoncées dans l’article
+2 est passible d’une amende. La peine est prononcée par le préfet,
+conformément à la loi sur la justice.
 Art. 6
 1 Le Service des forêts et de la faune est chargé de l’exécution du présent
+
 arrêté.
 2 Cet arrêté entre en vigueur le 1er janvier 2000.
 3 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
