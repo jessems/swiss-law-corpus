@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.01"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/173012/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31196"
 format: "pdf"
 ---
@@ -402,8 +402,8 @@ Art. 50 Emolument
 1 L'office perçoit un émolument de 200 F pour couvrir les frais administratifs (ouverture et constitution du dossier).
 2 L'émolument est versé par l'institution requérante au moment du dépôt de la demande.
 Art. 51 Recours
-1 Les décisions prises par le département en application du présent règlement peuvent faire l'objet d'un recours auprès du Tribunal administratif conformément à l'article 83, alinéa 1, de
-la loi.
+1 Les décisions prises par le département en application du présent règlement peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (4)
+conformément à l'article 83, alinéa 1, de la loi.
 2 Le délai de recours est de 30 jours à compter de la notification de la décision.
 
 Titre IX Financement et fondation(1) en faveur de la formation professionnelle et continue
@@ -913,21 +913,16 @@ C 2 05.01
 
 R d’application de la loi sur la formation professionnelle
 
-17.03.2008
-
-01.04.2008
+17.03.2008 01.04.2008
 
 Modifications :
 1. n.t. : 55, 67;
-Remplacement de « fonds » par « fondation » : 21/3, 23/2, 23/3, 24/1, 24/2, titre IX, chap. II du titre IX, 58 (note), 58/2, 60, section 2 du chap. II du titre IX, 61 (note), 61,
-62/1, 62/2b, 62/2e, 72/1, 73/1, section 4 du chap. II du titre IX, 74/1, 75/g, 75/h, 76 (note), 76, 78
+22.04.2009 01.05.2009
+Remplacement de « fonds » par « fondation » : 21/3, 23/2, 23/3, 24/1, 24/2, titre IX, chap. II du titre IX, 58 (note), 58/2, 60, section 2 du chap. II du titre IX, 61 (note), 61, 62/1,
+62/2b, 62/2e, 72/1, 73/1, section 4 du chap. II du titre IX, 74/1, 75/g, 75/h, 76 (note), 76, 78
 2. n.t. : 63/3, 82, 86/5; a. : 79/2, 79/3
+10.03.2010 01.06.2010
 3. n.t. : rectification selon 7C/1, B 2 05 (4/2, 45/2, 63/1a)
-
-22.04.200965 01.05.2009
-
-10.03.2010
-18.05.2010
-
-01.06.2010
-18.05.2010
+18.05.2010 18.05.2010
+4. n.t. : rectification selon 7C/1, B 2 05 (51/1)
+01.01.2011 01.01.2011
