@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115752/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/115759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -1214,12 +1214,13 @@ d
 la composition et les tâches des commissions cantonales des services psychologiques pour
 enfants.
 
-Art. 61a [Introduit le 16. 6. 1997]
-Exemption de l'obligation d'informer
+Art. 61a [Teneur du 11. 6. 2009]
+Exemption de l'obligation de dénoncer [Teneur du 11. 6. 2009]
 Lorsque le bien de l'enfant l'exige, les services de santé et les services de conseil ainsi que le corps
-enseignant [Teneur du 25. 9. 2005] et ses autorités de surveillance sont exemptés de l'obligation d'informer
-l'autorité d'instruction prévue par l'article 201 du Code de procédure pénale en cas de crimes poursuivis
-d'office.
+enseignant et ses autorités de surveillance sont exemptés de l'obligation de dénoncer à l'autorité de
+poursuite pénale compétente les crimes poursuivis d'office conformément à l'article 48 de la loi du 11 juin
+2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la
+procédure pénale applicable aux mineurs (LiCPM) [RSB 271.1].
 4. Actions de formation périscolaires
 Art. 62
 1 Le canton peut appuyer les actions de formation périscolaires telles que les manifestations culturelles
@@ -1620,8 +1621,8 @@ sur les Editions scolaires du canton de Berne (ESB).
 Article 49, 1er alinéa LEO; article 3 de la loi sur l'encouragement de la gymnastique et des sports.
 4. Entrée en vigueur ultérieure:
 Un arrêté distinct fixera l'entrée en vigueur des articles 55 et 55a LEO. [Les articles 55 et 55a de la
-modification du 16 juin 1997 de la loi du 19 mars 1992 sur l’école obligatoire n’entreront jamais en
-vigueur puisqu’ils sont abrogés par la présente loi. ROB 05–65 (art. 81)]
+modification du 16 juin 1997 de la loi du 19 mars 1992 sur l'école obligatoire n'entreront jamais en
+vigueur puisqu'ils sont abrogés par la présente loi. ROB 05–65 (art. 81)]
 
 16.3.1998 L
 ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
@@ -1661,44 +1662,48 @@ ROB 07–53 (II.); L sur le statut du corps enseignant (LSE); en vigueur dès le
 27.3.2007 L
 ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8. 2008
 29.1.2008 L
-ROB 08–74 (art. 10); L concernant l’adhésion à l’accord intercantonal sur les écoles offrant des formations
+ROB 08–74 (art. 10); L concernant l'adhésion à l'accord intercantonal sur les écoles offrant des formations
 spécifiques aux élèves surdoués; en vigueur dès le 1. 8. 2008
 29.1.2008 L
 ROB 08–75; en vigueur dès le 1. 8. 2008
 Dispositions transitoires
-1. La période de fonction des membres de la commission scolaire de l’Ecole cantonale de langue
-française prend fin le 31 juillet 2008. La Direction de l’instruction publique nomme pour la
+1. La période de fonction des membres de la commission scolaire de l'Ecole cantonale de langue
+française prend fin le 31 juillet 2008. La Direction de l'instruction publique nomme pour la
 première fois au 1er août 2008 la commission scolaire au sens de la présente modification.
-Les élèves qui, au 31 juillet 2008, fréquentent l’Ecole cantonale de langue française, peuvent
+Les élèves qui, au 31 juillet 2008, fréquentent l'Ecole cantonale de langue française, peuvent
 continuer de la fréquenter.
-2. La Direction de l’instruction publique fixe pour la première fois les dates des vacances pour
-l’année scolaire 2010/2011.
-3. Les communes instituent les horaires blocs au sens de la présente modification d’ici au 1er août
+2. La Direction de l'instruction publique fixe pour la première fois les dates des vacances pour
+l'année scolaire 2010/2011.
+3. Les communes instituent les horaires blocs au sens de la présente modification d'ici au 1er août
 2009.
-4. Les communes adaptent leurs dispositions à la présente modification d’ici au 1er août 2010 au
+4. Les communes adaptent leurs dispositions à la présente modification d'ici au 1er août 2010 au
 plus tard, sous réserve du chiffre 5.
-5. Les communes peuvent instituer des modules d’école à journée continue au sens de la
-législation sur l’école obligatoire dès l’entrée en vigueur de la présente modification. Les
-communes instituent les modules d’école à journée continue au sens de la législation sur l’école
-obligatoire au plus tard à partir du 1er août 2010. Les communes qui, lors de l’entrée en vigueur
+5. Les communes peuvent instituer des modules d'école à journée continue au sens de la
+législation sur l'école obligatoire dès l'entrée en vigueur de la présente modification. Les
+communes instituent les modules d'école à journée continue au sens de la législation sur l'école
+obligatoire au plus tard à partir du 1er août 2010. Les communes qui, lors de l'entrée en vigueur
 de la présente modification, gèrent une école à journée continue, une cantine ou une école
-gardienne à temps complet en vertu des dispositions de la législation sur l’aide sociale instaurent
-des modules d’école à journée continue au sens de la législation sur l’école obligatoire au début
-d’une année scolaire, mais au plus tôt au 1er août 2009. Les autorisations délivrées par la
-Direction de la santé publique et de la prévoyance sociale et valables à la date d’entrée en
-vigueur de la présente modification ne peuvent être dénoncées que pour la fin d’une année
-scolaire. La dénonciation doit être annoncée six mois à l’avance à la Direction de la santé
+gardienne à temps complet en vertu des dispositions de la législation sur l'aide sociale instaurent
+des modules d'école à journée continue au sens de la législation sur l'école obligatoire au début
+d'une année scolaire, mais au plus tôt au 1er août 2009. Les autorisations délivrées par la
+Direction de la santé publique et de la prévoyance sociale et valables à la date d'entrée en
+vigueur de la présente modification ne peuvent être dénoncées que pour la fin d'une année
+scolaire. La dénonciation doit être annoncée six mois à l'avance à la Direction de la santé
 publique et de la prévoyance sociale. Les autorisations non dénoncées arrivent à échéance le 31
 juillet 2010.
-L’ouverture ou l’extension d’écoles à journée continue, de cantines ou d’écoles gardiennes à
-temps complet en vertu de la législation sur l’aide sociale n’est plus autorisée dès l’entrée en
+L'ouverture ou l'extension d'écoles à journée continue, de cantines ou d'écoles gardiennes à
+temps complet en vertu de la législation sur l'aide sociale n'est plus autorisée dès l'entrée en
 vigueur de la présente modification.
-6. Les écoles privées au bénéfice d’une autorisation selon l’ancien droit présentent d’ici au 31 juillet
-2009 une demande d’autorisation au sens de la présente modification. Les subventions ne
-peuvent être versées qu’à partir du 1er août 2009 et seulement aux écoles privées autorisées au
+6. Les écoles privées au bénéfice d'une autorisation selon l'ancien droit présentent d'ici au 31 juillet
+2009 une demande d'autorisation au sens de la présente modification. Les subventions ne
+peuvent être versées qu'à partir du 1er août 2009 et seulement aux écoles privées autorisées au
 sens de la présente modification.
-7. Les procédures pendantes sont réglées par l’autorité compétente en vertu de l’ancien droit. Les
+7. Les procédures pendantes sont réglées par l'autorité compétente en vertu de l'ancien droit. Les
 voies de recours obéissent à la présente modification.
 8. Il est possible de former un recours administratif contre les décisions sur recours rendues par les
 inspections scolaires régionales avant le 1er janvier 2009 auprès du Conseil-exécutif, pour autant
-qu’un recours de droit administratif auprès du Tribunal administratif ne soit pas admis.
+qu'un recours de droit administratif auprès du Tribunal administratif ne soit pas admis.
+11.6.2009 L
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
+591 du 21. 4. 2010; ROB 10–44]]
