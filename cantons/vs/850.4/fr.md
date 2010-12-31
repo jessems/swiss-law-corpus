@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/95445/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/95446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -16,16 +16,15 @@ Loi
 en faveur de la jeunesse
 du 11 mai 2000
 ______________________________________________________________
-
 Le Grand Conseil du canton du Valais,
 vu les articles 11 et 67 de la Constitution fédérale;
 vu l’article 18 de la Constitution cantonale;
 vu la Convention des Nations Unies relative aux droits de l’enfant
 du 20 novembre 1989;
-vu les dispositions en la matière du Code civil suisse et de la loi fédérale régissant la condition pénale des mineurs du 20 juin 2003;1
+vu les dispositions en la matière du Code civil suisse et de la loi fédérale régissant la condition pénale des mineurs du 20 juin 2003; 1
 vu la loi fédérale concernant l’encouragement des activités de jeunesse extrascolaires du 6 octobre 1989;
 vu l’ordonnance fédérale réglant le placement d’enfants du 19 octobre 1977;
-vu les articles 35 et 39 de la loi sur l’organisation des Conseils et les rapport s
+vu les articles 35 et 39 de la loi sur l’organisation des Conseils et les rapports
 entre les pouvoirs du 28 mars 1996;
 sur proposition du Conseil d’Etat,
 ordonne:
@@ -47,12 +46,17 @@ l’enfant incombe en premier lieu à ses parents.
 2
 Toute décision prise en vertu de la présente loi doit l’être dans l’intérêt supérieur de l’enfant, dans le respect des droits fondamentaux de toutes les personnes concernées et du principe de subsidiarité.
 3
-L’enfant a le droit d’exp rimer librement son opinion sur toute question le
+L’enfant a le droit d’exprimer librement son opinion sur toute question le
 concernant; son avis est pris en considération en tenant compte de son âge et
-de son degré de maturité.
+1
+
+Nouvelle teneur selon l’art. 32 ch. 3 de la loi d’application de la loi fédérale régissant
+la condition pénal des mineurs du 14 sept. 2006. En vigueur depuis le 1er janv. 2007
+(RO/VS 2006, 46 et 321)
 
 850.4
--2Art. 3
+-2de son degré de maturité.
+Art. 3
 Buts
 La loi poursuit les buts suivants:
 a) la promotion de conditions favorisant un développement harmonieux des
@@ -152,13 +156,12 @@ Délégué à la jeunesse
 1
 Le Département exerce les tâches énumérées à l’article 10; leur exécution est
 confiée à un délégué à la jeunesse.
-
-850.4
--42
-
+2
 Le délégué est chargé de mettre en œuvre une politique de la jeunesse dans
 les domaines de la promotion, du soutien, de la prévention, notamment en
-stimulant les différents organismes de jeunesse ou s’occupant de la jeunesse
+
+850.4
+-4stimulant les différents organismes de jeunesse ou s’occupant de la jeunesse
 ainsi qu’en encourageant leur coordination et en soutenant leurs projets.
 Art. 13
 Coordination
@@ -257,14 +260,14 @@ b) saisir les autorités tutélaires des cas nécessitant leur intervention;
 c) procéder à l’audition de l’enfant.
 2
 Demeurent réservées les dispositions spéciales de droit fédéral et cantonal.
-Art. 201
+Art. 20
 Collaboration avec les autorités judiciaires
 L’office compétent collabore avec les tribunaux dans l’application des disp ositions relatives aux enfants et peut être appelé à:
 a) collaborer avec le Tribunal des mineurs dans l'application des dispositions
-pénales de la loi fédérale régissant la condition pénale des mineurs;
 
 850.4
--6b) évaluer dans le cadre de procédure de mesures protectrices de l’union
+-6pénales de la loi fédérale régissant la condition pénale des mineurs; 2
+b) évaluer dans le cadre de procédure de mesures protectrices de l’union
 conjugale, séparation de corps ou divorce, les capacités éducatives des parents et faire des propositions relatives à l’attribution de l’autorité parentale, à la garde et au maintien des relations personnelles;
 c) procéder à l’audition de l’enfant dans le cadre de procédures judiciaires.
 Art. 21
@@ -310,15 +313,19 @@ L’autorisation de fournir des prestations éducatives en milieu ouvert dans un
 cadre privé est donnée par le Conseil d’Etat qui en fixe les conditions par voie
 d'ordonnance.
 3
-L’office compétent collabore étroitement avec le service ou le tiers qui assume cette délégation.
+L’office compétent collabore étroitement avec le service ou le tiers qui as2
+
+Nouvelle teneur selon l’art. 32 ch. 3 de la loi d’application de la loi fédérale régissant
+la condition pénal des mineurs du 14 sept. 2006. En vigueur depuis le 1er janv. 2007
+(RO/VS 2006, 46 et 321)
+
+850.4
+-7sume cette délégation.
 Art. 26
 Autres tâches de l'office compétent
 1
 Il intervient lors de changements de nom concernant les enfants.
-
-850.4
--72
-
+2
 Il veille, lors de naissances hors mariage, à ce que les mesures nécessaires
 soient prises; il est tenu informé par le service compétent lorsqu’une telle
 naissance se produit.
@@ -359,17 +366,16 @@ Autorisation et surveillance
 Une ordonnance du Conseil d’Etat règle les questions touchant à l’autorisation
 et à la surveillance du placement d’enfants en structures d’accueil et en milieu
 familial à la journée.
-Art. 32
+
+850.4
+-8Art. 32
 Rôle des communes
 1
 Il appartient aux communes, ou aux groupements de communes, de prendre
 les mesures utiles afin que l'offre privée ou publique réponde au besoin de
 places d’accueil extra-familial pour les enfants, de la naissance jusqu’à la fin
 de la scolarité primaire.
-
-850.4
--82
-
+2
 Les communes sont chargées d'évaluer les besoins pour de telles structures,
 d’informer les usagers sur l'offre et sur les modalités d’utilisation de celles-ci
 et de coordonner l’affectation de l’ensemble des ressources dans ce domaine.
@@ -420,16 +426,16 @@ budget personnel sont supportés en premier lieu par les parents, subsidiairemen
 Le Conseil d’Etat édicte une ordonnance concernant la répartition des frais
 de placement d’un enfant auprès de parents nourriciers.
 
+850.4
+-9-
+
 c) Adoption
 Art. 37
 Autorisation et surveillance
 1
 Le Département informe et soutient les personnes qui souhaitent adopter un
 enfant.
-
-850.4
--92
-
+2
 Il effectue l’enquête (art. 27 LACCS) et exerce la surveillance sur le placement d’enfants en vue de leur adoption future.
 3
 Il délivre l’autorisation d’exercer l’activité d’intermédiaire en vue de
@@ -469,16 +475,16 @@ Sont dispensées de requérir l’autorisation officielle les institutions canto
 communales ou privées d’utilité publique soumises à une surveillance spéciale
 par la législation scolaire, sanitaire ou sociale.
 
+850.4
+- 10 -
+
 e) Placements institutionnels
 Art. 43
 Institutions d'éducation spécialisée
 1
 Les institutions d’éducation spécialisée sont soumises à l’autorisation et à la
 surveillance du Département, conformément à la législation fédérale y relative.
-
-850.4
-- 10 2
-
+2
 Toute nouvelle autorisation d’exploiter un tel établissement ne peut être octroyée que lorsqu’un besoin réel est avéré, notamment au regard de la planification cantonale.
 3
 Les conditions d’octroi de l’autorisation d’exploitation ainsi que le contrôle
@@ -519,21 +525,21 @@ Les modalités de participation du canton aux frais d’exploitation et de const
 d’une institution d’éducation spécialisée sont réglées par une ordonnance du
 Conseil d’Etat.
 
+850.4
+- 11 -
+
 Chapitre 6: Prestations spécialisées
-Art. 482
+Art. 48
 Attributions du Département
 1
-Lorsque le développement psychosocial d'un enfant est perturbé ou en danger de l'être, le département offre, soit lui-même, soit par le biais
-d’organisations ou d’intervenants privés, semi-privés ou publics, des prestations spécialisées ambulatoires sous forme de conseil éducatif, de psychologie
-scolaire, de logopédie, de psychomotricité ou de psychiatrie pour enfants et
-
-850.4
-- 11 adolescents. Ces tâches, dans les limites de ses compétences financières, sont
-fournies moyennant des mandats de prestations.
+Lorsque le développement psychosocial d'un enfant est perturbé ou en danger de l'être, le département offre des prestations spécialisées ambulatoires
+sous forme de conseil éducatif, de psychologie scolaire, de logopédie, de psychomotricité, ou de psychiatrie pour enfants et adolescents. Il peut, dans les
+limites de ses compétences financières, conclure des contrats de prestations
+pour certaines tâches avec des organisations ou des intervenants privés, semiprivés, ou publics.3
 2
 Lorsque le développement précoce d'un enfant est entravé par un handicap
-ou susceptible de l'être, le département offre, soit lui-même, soit par le biais
-d’organisations ou d’intervenants privés, semi-privés ou publics, des prestations d'éducation précoce spécialisée. Ces tâches, dans les limites de ses compétences financières, sont fournies moyennant des mandats de prestations.
+ou susceptible de l'être, le département offre des prestations d'éducation précoce spécialisée. Il peut, dans les limites de ses compétences financières,
+conclure des contrats de prestations pour certaines tâches avec des organisations privées, semi-privées, ou publiques.4
 3
 Les prestations spécialisées s’adressent à l’enfant et/ou à son entourage, en
 collaboration étroite avec les parents.
@@ -562,7 +568,19 @@ ainsi que des expertises.
 3
 Il peut fournir des prestations au-delà de la majorité légale lorsque les jeunes
 sont encore en formation.
+3
+
+Nouvelle teneur selon le ch. II/15 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
 4
+Nouvelle teneur selon le ch. II/15 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+
+850.4
+- 12 4
+
 Il offre également des prestations:
 a) aux parents et à leurs associations;
 b) aux autorités scolaires et aux enseignants, tant au niveau communal que
@@ -581,9 +599,6 @@ l’application de la présente loi.
 3
 L’organisation de l’office compétent est réglée par le Conseil d’Etat.
 
-850.4
-- 12 -
-
 Section 2: Education précoce spécialisée
 Art. 51
 Mission de l’office compétent
@@ -595,8 +610,7 @@ développement est entravé par un handicap ou qui risque de l’être.
 3
 Ces mesures s'appliquent dès la naissance et jusqu’à l'entrée dans une structure scolaire appropriée. Elles comprennent également le conseil et le soutien
 aux parents ainsi qu’aux personnes qui encadrent ces enfants.
-Art. 522
-Organisation
+Art. 52 5 Organisation
 Le Conseil d'Etat définit par voie d'ordonnance l'organisation de l'éducation
 précoce spécialisée dans le canton.
 
@@ -611,7 +625,14 @@ Toute personne qui, dans le cadre de l’exercice d’une profession, d’une
 charge ou d’une fonction en relation avec des enfants, qu’elle soit exercée à
 titre principal, accessoire ou auxiliaire, a connaissance d’une situation de mise
 en danger du développement d’un enfant, et qui ne peut y remédier par son
-action, doit aviser son supérieur ou, à défaut, l’autorité tutélaire.
+5
+
+Nouvelle teneur selon le ch. II/15 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+
+850.4
+- 13 action, doit aviser son supérieur ou, à défaut, l’autorité tutélaire.
 2
 En cas d’avis au supérieur, ce dernier est tenu d’agir dans les meilleurs délais, notamment pour faire cesser la situation de mise en danger, pour prendre
 toutes mesures utiles à l’intérêt de l’enfant et pour sauvegarder les preuves.
@@ -633,14 +654,9 @@ avoir obtenu l’autorisation des ou du parent(s) détenteur(s) de l’autorité
 2
 Si l’intérêt de l’enfant est gravement menacé, il est possible de passer outre
 cette autorisation.
-
-850.4
-- 13 Art. 56
-
+Art. 56
 Médiation
-
 1
-
 Toute personne qui estime que les droits qui lui sont reconnus par la présente
 loi n’ont pas été respectés peut s’adresser à un médiateur désigné par le
 Conseil d’Etat. Celui-ci entend les personnes et tente de les concilier.
@@ -657,7 +673,7 @@ Il est institué une Commission pour la protection des mineurs à l’égard des
 représentations cinématographiques et autres supports médiatiques lorsqu’ils
 sont proposés dans un lieu public. Cette commission aura pour mandat, notamment:
 a) la réglementation de la diffusion des représentations cinématographiques et
-autres supports médiatiques lorsque ceux-ci sont de nature à perturber leur
+autres supports médiatiques lorsque ceux-ci sont de nature à pert urber leur
 sensibilité ou leur jugement, soit en raison de leur caractère violent ou pornographique, soit parce qu'ils font l'apologie de comportements dégradants,
 contraires à la dignité humaine;
 b) la réglementation de l’âge d’admission des enfants aux représentations
@@ -669,7 +685,9 @@ Art. 58
 Concours des autorités
 1
 Le service compétent, dans le cadre de l’exécution de ses tâches et lorsque
-les intérêts d’un enfant sont menacés, peut avoir recours aux autorités de police.
+
+850.4
+- 14 les intérêts d’un enfant sont menacés, peut avoir recours aux autorités de police.
 2
 Les services administratifs cantonaux et communaux, les autorités scolaires
 ainsi que les collaborateurs des institutions privées et semi-privées s’occupant
@@ -689,29 +707,38 @@ Art. 60
 Emoluments
 Le Département peut percevoir des émoluments pour ses prestations. Un arrêté du Conseil d’Etat en fixe les montants.
 
-850.4
-- 14 -
-
 Chapitre 8: Dispositions finales
-Art. 612
+Art. 61
 Dispositions transitoires
 1
 Les procédures en cours lors de l’entrée en vigueur de la présente loi sont
 poursuivies selon le nouveau droit.
-Sur la base de l'article 197, chiffre 2 de la Constitution fédérale (dispositions
+2
+Sur la base de l'article 197 chiffre 2 de la Constitution fédérale (dispositions
 transitoires pour la RPT), le canton assume, dès l'entrée en vigueur de l'arrêté
-fédéral du 3 octobre 2003 concernant la RPT, les prestations actuelles de l'assurance-invalidité en matière de formation scolaire spéciale (y compris l'éducation pédago-thérapeutique précoce selon l'article 19 LAI) jusqu'à ce que la
+fédéral du 3 octobre 2003 concernant la RPT, les prestations actuelles de l'assurance invalidité en matière de formation scolaire spéciale (y compris l'éducation pédago-thérapeutique précoce selon l'article 19 LAI) jusqu'à ce que la
 stratégie cantonale en faveur de la formation scolaire spéciale soit approuvée,
-après consultation des milieux professionnels concernés, mais au minimum
-pendant trois ans.
+mais au minimum pendant trois ans, dès le 1er janvier 2008.6
 3
 Cette disposition transitoire s'applique aux dispositions concrètes de la loi
 fédérale sur l'assurance-invalidité du 19 juin 1959, dans sa teneur en vigueur
-au 31 décembre 2007 (art. 19, 73 al. 1 et al. 2 lit. a LAI). Le droit à l'offre de
+au 31 décembre 2007 (art. 19, 73 al. 1 et al. 2 let. a LAI). Le droit à l'offre de
 base dans le domaine de la pédagogie spécialisée est garanti, pour ce qui relève des modalités, de la quantité et de la qualité des prestations, de manière
 analogue au droit fédéral qui a prévalu jusqu'à l'introduction de la présente
-disposition transitoire.
-Art. 62
+disposition transitoire.7
+
+6
+
+Nouvelle teneur selon le ch. II/15 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+7
+Nouvelle teneur selon le ch. II/15 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+
+850.4
+- 15 Art. 62
 Dispositions d’exécution
 Le Conseil d’Etat édicte toutes dispositions utiles en vue de l’application uniforme de la présente loi.
 Art. 63
@@ -726,34 +753,11 @@ Votation populaire et entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d’Etat fixe la date de son entrée en vigueur.1
+Le Conseil d’Etat fixe la date de son entrée en vigueur. 8
 Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 11 mai 2000.
 Le président du Grand Conseil: Yves-Gérard Rebord
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
 
-850.4
-- 15 Intitulé et modifications
+8
 
-Publication
-
-L en faveur de la jeunesse du 11 mai 2000
-1
-Modification du 14 septembre 2006: n. t.: préambule; art. 20
-2
-Modification du 13 septembre 2007: art. 48, 52,
-61 (valable jusqu’au 31.12.2010)
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-
-RO/VS 2000, 1
-
-Entrée en
-vigueur
-1.6.2001
-
-RO/VS 2006, 46
-
-1.1.2007
-
-BO No 52/2007
-
-1.1.2008
+Entrée en vigueur le 1 er juin 2001 (RO/VS 2001, 1)
