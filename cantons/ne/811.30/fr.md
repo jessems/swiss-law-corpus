@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.30"
 title: "Règlement d'exécution de la loi fédérale sur le travail à domicile"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60770/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11502"
 format: "pdf"
 ---
@@ -18,10 +18,13 @@ Règlement d'exécution
 de la loi fédérale sur le travail à domicile
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le travail à domicile, du 20 mars 19811) et l'ordonnance
+1)
+
+vu la loi fédérale sur le travail à domicile, du 20 mars 1981 et l'ordonnance
 fédérale concernant le travail à domicile, du 20 décembre 19822);
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
 22 mars 19833);
@@ -35,7 +38,9 @@ est chargé de veiller à l'application de la loi fédérale sur le travail à d
 
 Pour l'accomplissement de sa tâche, le département dispose du service de
 l'inspection et de la santé au travail (ci-après: le service).
-Art. 25) Les autorités communales sont tenues de prêter leur concours au
+5)
+
+Art. 2 Les autorités communales sont tenues de prêter leur concours au
 service.
 Art. 36) Le département adresse un rapport annuel sur l'exécution de la loi
 fédérale au Secrétariat d’Etat à l’économie (seco) à Berne.
@@ -71,11 +76,14 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 811.30
 6. de prendre les décisions que requiert l'exécution de la loi fédérale.
-Art. 58) Toute décision du service peut faire l'objet d'un recours au
-département, puis au Tribunal administratif, conformément à la loi sur
+8)
+
+Art. 5 Toute décision du service peut faire l'objet d'un recours au
+département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
 1983 et à la loi sur la procédure et la juridiction administratives, du 27 juin
-19799).
+9)
+1979 .
 Art. 6 Est abrogé l'arrêté d'exécution des prescriptions fédérales concernant
 le travail à domicile pris par le Conseil d'Etat le 21 avril 194210).
 Art. 7
@@ -91,10 +99,12 @@ neuchâteloise.
 
 8)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°51)
+er
+avec effet au 1 janvier 2011
+9)
 RSN 152.130
 10)
 RLN I 779
-9)
 
 2
