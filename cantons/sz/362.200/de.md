@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81554/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/81555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16547"
 format: "pdf-layout"
 ---
@@ -53,13 +53,13 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 <sup>3</sup> Der Regierungsrat bestimmt die Ausnahmen von Abs. 1 und 2.
 
-###### § 5 b) in Alters- und Pflegeheimen oder in heimähnlichen Institutionen
+###### § 5[^4] b) in Alters- und Pflegeheimen oder in heimähnlichen Institutionen
 
 <sup>1</sup> Als anrechenbare Tagestaxen werden bei nicht pflegebedürftigen Personen höchstens 210 % und bei pflegebedürftigen Personen höchstens 600 % des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 
-<sup>2</sup> Als pflegebedürftig gilt, wer Leistungen nach dem Bundesgesetz über die Krankenversicherung für Pflegemassnahmen in einem Heim oder Spital erhält.
+<sup>2</sup> Der Regierungsrat kann im Rahmen von Abs. 1 für Grundleistungen und Pflegeaufwand unterschiedliche Begrenzungen festlegen.
 
-<sup>3</sup> Der Regierungsrat bestimmt die anrechenbaren Tagestaxen bei einem Aufenthalt in einer heimähnlichen Institution.
+<sup>3</sup> Er kann generell oder für bestimmte Pflegeangebote von Abs. 1 abweichende Tagestaxen festlegen, um zu vermeiden, dass pflegebedürftige Personen von der Sozialhilfe abhängig werden.
 
 ###### § 6 3. Persönliche Auslagen
 
@@ -132,7 +132,7 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 ###### § 15 4. Verfahren und Rechtsschutz
 
-<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und der Verordnung über die Verwaltungsrechtspflege.[^4]
+<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und der Verordnung über die Verwaltungsrechtspflege.[^5]
 
 <sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
 
@@ -154,7 +154,7 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 ###### § 19 2. Aufhebung bisherigen Rechts
 
-Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^5] wird aufgehoben.
+Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^6] wird aufgehoben.
 
 ###### § 20 3. Inkrafttreten
 
@@ -162,11 +162,13 @@ Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalide
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^6] am 1. Januar 2008 in Kraft.
+<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^7] am 1. Januar 2008 in Kraft.[^8]
 
-[^1]: GS 21-122.
+[^1]: GS 21-122 mit Änderung vom 20. Mai 2010 (KRB Neurodnung Pflegefinanzierung, GS 22-102a).
 [^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein (Abl 2007 1086).
 [^3]: SR 831.30.
-[^4]: SRSZ 234.110.
-[^5]: SRSZ 362.200; GS 15-169.
-[^6]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
+[^4]: Abs. 2 und 3 in der Fassung vom 20. Mai 2010.
+[^5]: SRSZ 234.110.
+[^6]: SRSZ 362.200; GS 15-169.
+[^7]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
+[^8]: Änderung vom 20. Mai 2010 ist am 1. Januar 2011 (Abl 2010 2418) in Kraft getreten.
