@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 55"
 title: "Loi encourageant l’accession à la propriété du logement par l’épargne-logement"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/176186/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31489"
 format: "pdf"
 ---
@@ -94,8 +94,8 @@ Chapitre V Cautionnement
 Art. 14 Caution de l’Etat
 1 Le Conseil d’Etat est autorisé à se porter caution simple pour une durée maximum de 10 ans et jusqu’à concurrence de 20% de la valeur de gage à dire d’experts, en faveur des
 créanciers de prêts hypothécaires en second rang consentis pour l’acquisition de la propriété de logement admis au bénéfice de la présente loi.
-
 2 Les taux d’intérêts et les conditions d’amortissement des prêts en second rang doivent être agréés par le Conseil d’Etat.
+
 Art. 15 Garantie de caution
 1 Si un office de cautionnement agréé assume la garantie de tout ou partie des capitaux empruntés pour l’acquisition du logement, le Conseil d’Etat est autorisé à garantir 50% des
 pertes que cet office pourrait être amené à subir à raison de sa caution pendant une durée maximum de 10 ans.
@@ -113,9 +113,9 @@ maximum.
 et les personnes visées à l’article 10, alinéa 3.
 
 Chapitre VII Dispositions financières et finales
-Art. 17(2) Hypothèque légale
-Les créances de l’Etat découlant de l’article 10, alinéa 2, sont au bénéfice d’une hypothèque légale assimilée à celles prévues à l’article 80, alinéa 1, lettre d, 3°, de la loi d’application du
-code civil et du code des obligations, du 7 mai 1981.
+Art. 17(5) Hypothèque légale
+Les créances de l’Etat découlant de l’article 10, alinéa 2, sont au bénéfice d’une hypothèque légale assimilée à celles prévues à l’article 160, alinéa 1, lettre d, chiffre 3, de la loi
+d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
 Art. 18 Maximum des engagements de l’Etat
 L’ensemble des montants que le Conseil d’Etat est autorisé à garantir par voie de cautionnement ne peut excéder 40 millions de francs.
 Art. 19(3) Couverture financière
@@ -143,14 +143,17 @@ Entrée en vigueur
 07.05.1981
 24.06.1982
 24.01.2008
+28.11.2010
 
 01.01.1972
 01.01.1982
 01.01.1983
 01.07.2008
+01.01.2011
 
 Modifications :
 1. n.t. : 4, 6/1
 2. n.t. : 17
 3. n.t. : 19
 4. n.t. : 10/3a
+5. n.t. : 17
