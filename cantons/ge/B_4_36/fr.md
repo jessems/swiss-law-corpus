@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 36"
 title: "Loi relative au système d’information du territoire à Genève"
 lang: "fr"
-version: "2008-11-25"
-source: "https://www.lexfind.ch/tolv/170547/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170549/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30957"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ Art. 9 Procédure
 1 Les déterminations prises en application de la présente loi ou de la charte ne sont des décisions administratives que si elles ont été prises par le Comité directeur sur demande de
 leur destinataire.
 2 Le Comité directeur applique la loi sur la procédure administrative, du 12 septembre 1985.
-3 La qualité pour recourir au Tribunal administratif appartient aussi à toute entité.
+3 La qualité pour recourir à la chambre administrative de la Cour de justice (2) appartient aussi à toute entité.
 Art. 10 Dispositions finales
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
@@ -92,8 +92,11 @@ Entrée en vigueur
 01.09.2001
 
 19.09.2008
+01.01.2011
 
 25.11.2008
+01.01.2011
 
 Modifications :
 1. n.t. : 5; a. : 8, 10/2, 10/3
+2 n.t. : rectification selon 7C/1, B 2 05 (9/3)
