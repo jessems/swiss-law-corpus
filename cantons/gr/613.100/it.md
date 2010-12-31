@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "it"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/44058/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44064/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ competenza
 2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4299; entrato in vigore il
 
 1° gen. 2007
-1.7.2007
+1.1.2011
 
 1
 
@@ -126,7 +126,7 @@ Effettivo, formazione e promozione
 Art. 8
 I presupposti per la promozione sono la capacità, la prestazione e il comportamento di servizio esemplare.
 
-1.7.2007
+1.1.2011
 
 Ordinanza sulla polizia (OPol)
 
@@ -180,7 +180,7 @@ Art. 12
 I collaboratori devono dare seguito a una chiamata anche fuori del loro Continuità del
 servizio
 orario di servizio.
-1.7.2007
+1.1.2011
 
 3
 
@@ -249,7 +249,7 @@ Art. 18
 In caso di decessi si tiene, premesso il consenso dei familiari, un funerale
 secondo le usanze cantonali della Polizia. Il comandante di polizia
 impartisce le necessarie disposizioni tenendo conto delle regole del protocollo stabilite dal Governo.
-1.7.2007
+1.1.2011
 
 Ordinanza sulla polizia (OPol)
 
@@ -312,7 +312,7 @@ formazione comparabile con una scuola di polizia e dell'attestato
 professionale federale di agente di polizia o se dispongono di conoscenze
 speciali in un settore specifico.
 
-1.7.2007
+1.1.2011
 
 5
 
@@ -387,7 +387,7 @@ reclutamento, la formazione e l'assunzione degli assistenti alla sicurezza.
 
 6
 
-1.7.2007
+1.1.2011
 
 Ordinanza sulla polizia (OPol)
 
@@ -439,79 +439,93 @@ all'articolo 22 capoverso 2 della legge sulla polizia;
 3) CSC 613.000
 4) CSC 613.000
 
-1.7.2007
+1.1.2011
 
 7
 
 613.100
 
 Ordinanza sulla polizia (OPol)
-1)sorveglianza della corrispondenza postale e del traffico delle
-telecomunicazioni al di fuori di un procedimento penale
-conformemente all'articolo 3a della legge federale sulla sorveglianza
-della corrispondenza postale e del traffico delle telecomunicazioni 2).
 
 f)
+g)
 
 2. Comandante di
 polizia
 
+Interrogatori di
+testimoni
+
 Rimborso delle
 spese
 
-Art. 33a 3)
-1
-Il comandante di polizia decide in merito alle seguenti misure di polizia
-della legge federale sulle misure per la salvaguardia della sicurezza
-interna (LMSI) 4):
-a) aree vietate conformemente all'articolo 24b LMSI;
-b) obbligo di presentarsi alla polizia conformemente all'articolo 24d
-LMSI;
-c) fermo preventivo di polizia conformemente all'articolo 24e LMSI.
+1)sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni al di fuori di un procedimento penale;
+2)proroga dell'arresto provvisorio in caso di contravvenzioni,
+conformemente all'articolo 219 capoverso 5 del Codice di diritto
+processuale penale svizzero 3).
+
+Art. 33a 4)
+1 5)
+ll comandante di polizia decide in merito alle seguenti misure di
+polizia del concordato sulle misure contro la violenza in occasione di
+manifestazioni sportive:
+a) aree vietate conformemente agli articoli 4 e 5 del concordato;
+b) obbligo di presentarsi alla polizia conformemente agli articoli 6 e 7
+del concordato;
+c) fermo preventivo di polizia conformemente agli articoli 8 e 9 del
+concordato.
 2
 Contro le aree vietate e contro l'obbligo di presentarsi alla polizia può
 essere presentato ricorso amministrativo.
 3
 Contro il fermo preventivo di polizia può essere presentato ricorso giudiziario.
+Art. 33b 6)
+La Polizia cantonale stabilisce quali agenti di polizia possono interrogare
+dei testimoni su incarico della Procura pubblica.
 Art. 34
 Le tasse per le prestazioni della Polizia cantonale vengono disciplinate in
-un'ordinanza sulle tasse separata 5).
+un'ordinanza sulle tasse separata 7).
+
+1) Testo giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815; entrato in
+
+vigore il 1° gennaio 2011
+2) Introduzione giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815;
+
+entrata in vigore il 1° gennaio 2011
+3) RS 312.0
+4) Introduzione giusta DG del 19 giugno 2007; entrata in vigore il 1° luglio 2007
+5) Testo giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815; entrato in
+
+vigore il 1° gennaio 2011
+6) Introduzione giusta numero 6 dell'appendice alla OLACPP, FUC 2010, 4815;
+
+entrata in vigore il 1° gennaio 2011
+7) CSC 613.140
+
+8
+
+1.1.2011
+
+Ordinanza sulla polizia (OPol)
 
 VI.
-Formazione
-adeguata
+
+613.100
 
 Compiti dei comuni
 
 Art. 35
 1
-Se gli organi di polizia comunale adempiono ai propri compiti in
-uniforme, devono seguire un corso sulle multe disciplinari presso la Polizia cantonale, nonché un corso sulla segnalazione manuale del traffico
+Se gli organi di polizia comunale adempiono ai propri compiti in Formazione
+uniforme, devono seguire un corso sulle multe disciplinari presso la Poli- adeguata
+zia cantonale, nonché un corso sulla segnalazione manuale del traffico
 presso un corpo di polizia comunale più grande.
 2
 Se il servizio si svolge armato, ciò richiede la formazione di agente di
 polizia con attestato professionale federale.
 3
 Fanno stato le stesse disposizioni transitorie valide per l'introduzione
-dell'esame federale di professione. 6)
-
-1) Introduzione giusta DG del 19 giu. 2007; entrata in vigore il 1° lug. 2007
-2) RS 780.1
-3) Introduzione giusta DG del 19 giu. 2007; entrata in vigore il 1° lug. 2007
-4) RS 120
-5) CSC 613.140
-6) Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia,
-
-approvato dal DFE
-
-8
-
-1.7.2007
-
-Ordinanza sulla polizia (OPol)
-
-613.100
-
+dell'esame federale di professione. 1)
 Art. 36
 Gli organi di polizia comunale devono essere definiti come tali e devono Definizione della
 essere chiaramente distinguibili dalla Polizia cantonale per quanto polizia comunale
@@ -529,7 +543,7 @@ della Polizia cantonale di dati personali, riferiti a un caso o a un tema, nel d
 caso in cui essa non sia attiva in veste di polizia giudiziaria.
 2
 L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla
-giustizia penale 1). Ciò riguarda tutti i dati che vengono rilevati per
+giustizia penale 2). Ciò riguarda tutti i dati che vengono rilevati per
 chiarire un reato.
 3
 Per i dati che vengono elaborati in sistemi della Confederazione, fanno
@@ -542,32 +556,37 @@ ufficiali.
 2
 Essa può accettare o richiedere nella procedura di richiamo dati di autorità di polizia, d'azione penale e amministrative estere, federali e
 cantonali.
-3
-Gli uffici o le autorità cantonali e comunali, nonché privati soggetti
-all'obbligo di notifica possono rendere accessibili, nella procedura di
-richiamo, dati rilevanti per la Polizia cantonale.
-Art. 39
-1
-I dati riguardo a persone pronte all'uso della violenza secondo l'articolo Dati riguardo a
-pronte
-28 della legge sulla polizia 2) vengono elaborati se esiste il sospetto di un persone
-all’uso della
-violenza
-reato.
-2
-L'esame della predisposizione alla violenza avviene secondo le vie di
-polizia giudiziaria.
 
-1) CSC 350.000
-2) CSC 613.000
+1) Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia,
 
-1.7.2007
+approvato dal DFE
+2) CSC 350.000
+
+1.1.2011
 
 9
 
 613.100
 
 Ordinanza sulla polizia (OPol)
+3
+Gli uffici o le autorità cantonali e comunali, nonché privati soggetti
+all'obbligo di notifica possono rendere accessibili, nella procedura di
+richiamo, dati rilevanti per la Polizia cantonale.
+
+Dati riguardo a
+persone pronte
+all’uso della
+violenza
+
+Art. 39
+1
+I dati riguardo a persone pronte all'uso della violenza secondo l'articolo
+28 della legge sulla polizia 1) vengono elaborati se esiste il sospetto di un
+reato.
+2
+L'esame della predisposizione alla violenza avviene secondo le vie di
+polizia giudiziaria.
 
 Accesso ai dati
 
@@ -597,7 +616,7 @@ Art. 42
 1
 Chiunque può prendere visione presso la Polizia cantonale dei dati che
 concernono la propria persona. Le restrizioni si conformano alla legge
-cantonale sulla protezione dei dati 1).
+cantonale sulla protezione dei dati 2).
 2
 Se sono salvati dati errati, la persona interessata può esigerne la correzione.
 3
@@ -609,23 +628,26 @@ la riguardano, se al diritto di presa in visione si oppongono interessi pubblici
 può anche venire negata la cancellazione anticipata dei dati.
 Art. 43
 Per la sicurezza dei dati valgono le prescrizioni dell'Ufficio d'informatica.
-2
+
+1
+
+1) CSC 613.000
+2) CSC 171.100
+
+10
+
+1.1.2011
+
+Ordinanza sulla polizia (OPol)
+
+613.100
+
 La Polizia cantonale è responsabile per la conservazione e la cura dei
 dati. Essa adotta le misure necessarie per proteggere i dati dall'accesso
 non autorizzato e dalla perdita.
 3
 La Polizia cantonale designa un incaricato della protezione dei dati.
-1
-
-1) CSC 171.100
-
-10
-
-1.7.2007
-
-Ordinanza sulla polizia (OPol)
-
-613.100
+2
 
 VIII. Disposizioni finali
 Art. 44
@@ -640,6 +662,6 @@ promozioni della Polizia cantonale dei Grigioni del 27 ottobre 1998 2).
 1) AGS 1987, 1827 e modifiche secondo indice AGS
 2) AGS 1998, 4270 e AGS 2000, 4582
 
-1.7.2007
+1.1.2011
 
 11

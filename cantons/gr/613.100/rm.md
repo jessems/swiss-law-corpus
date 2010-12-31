@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "rm"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/44058/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44064/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ cumandanta u il cumandant da polizia uffizieras u uffiziers da pichet.
 1. da schaner 2007
 3) versiun tenor CR dals 19 da zercladur 2007; entrà en vigur il 1. da fanadur 2007
 
-1-7-2007
+1-1-2011
 
 1
 
@@ -119,7 +119,7 @@ sergent (sgt), corporal cun incumbensas spezialas (cpl cis), corporal
 Cun excepziun dal sergent (sgt) na vegnan ils grads da la truppa betg attribuids a la structura da grads.
 1
 
-1-7-2007
+1-1-2011
 
 Ordinaziun da polizia (OPol)
 
@@ -163,7 +163,7 @@ Commembras e commembers dal corp ch'èn vegnids nominads da la cumandanta u dal 
 investigaders e che vegnan mess en acziun en questa funcziun survegnan
 l'indemnisaziun pauschala ch'è previsa per quest intent.
 
-1-7-2007
+1-1-2011
 
 3
 
@@ -231,7 +231,7 @@ survegn – empè da las parts da l'unifurma ch'ella u ch'el fiss autorisà da
 retrair – ina indemnisaziun per la vestgadira da circa 30 pertschient dal
 pretsch custant.
 
-1-7-2007
+1-1-2011
 
 Ordinaziun da polizia (OPol)
 
@@ -294,7 +294,7 @@ fr. 10 000.–
 3
 Cur ch'il 4. onn da servetsch è cumplenì, scada l'obligaziun da restituziun.
 
-1-7-2007
+1-1-2011
 
 5
 
@@ -352,7 +352,7 @@ La communicaziun a las aspirantas ed als aspirants suenter l'elecziun succeda tr
 
 6
 
-1-7-2007
+1-1-2011
 
 Ordinaziun da polizia (OPol)
 
@@ -401,7 +401,7 @@ vischnancas
 2) DG 613.000
 3) DG 613.000
 
-1-7-2007
+1-1-2011
 
 7
 
@@ -432,47 +432,58 @@ polizia e tenor l'artitgel 28b alinea 4 dal cudesch civil svizzer 4);
 d) perquirir localitads betg publicas tenor l'artitgel 20 da la lescha da polizia;
 e) diever da meds tecnics en il sectur secret tenor l'artitgel 22 alinea 2
 da la lescha da polizia;
-f) 5)survegliar la correspundenza per posta ed il traffic da telecommunicaziun ordaifer proceduras penalas tenor l'artitgel 3a da la lescha federala davart la surveglianza da la correspundenza per posta e dal
-traffic da telecommunicaziun 6).
-Art. 33a 7)
-1
-Davart las suandantas mesiras da polizia da la lescha federala davart mesiras per mantegnair la segirezza interna (LMSI) 8) decida la cumandanta
-u il cumandant da polizia:
-a) areals scumandads tenor l'artitgel 24b LMSI;
-b) obligaziun da sa preschentar a la polizia tenor l'artitgel 24d LMSI;
-c) fermanza da polizia tenor l'artitgel 24e LMSI.
+f) 5)survegliar la correspundenza per posta ed il traffic da telecommunicaziun ordaifer proceduras penalas;
+g) 6)prolungar l'arrestaziun provisorica en cas da surpassaments tenor
+l'artitgel 219 alinea 5 dal cudesch da procedura penala 7).
+Art. 33a 8)
+1 9)
+Davart las suandantas mesiras da polizia dal concordat davart las
+mesiras cunter la violenza a chaschun d'occurrenzas da sport decida la
+cumandanta u il cumandant da polizia:
+a) scumond d'entrar en in areal tenor l'artitgel 4 alinea 5 dal concordat;
+b) obligaziun da sa preschentar a la polizia tenor ils artitgels 6 e 7 dal
+concordat;
+c) fermanza da polizia tenor ils artitgels 8 e 9 dal concordat.
 2
-Cunter areals scumandads e cunter obligaziuns da sa preschentar a la polizia poi vegnir fatg recurs administrativ.
-3
-Cunter la fermanza da polizia poi vegnir fatg recurs da dretg administrativ.
-
+Cunter il scumond d'entrar en in areal e cunter obligaziuns da sa
+preschentar a la polizia poi vegnir fatg recurs administrativ.
 1) versiun tenor CR dals 19 da zercladur 2007; entrà en vigur il 1. da fanadur 2007
 2) DG 613.000
 3) versiun tenor l'art. 4 da l'ordinaziun per realisar l'artitgel 28b dal cudesch civil
 
 svizzer, DG 210.150; entrà en vigur il 1. da fanadur 2007
 4) CS 210
-5) integraziun tenor CR dals 19 da zercladur 2007; entrà en vigur il 1. da fanadur
+5) versiun tenor la cifra 6 da l'agiunta tar la ORtLItCPP, FUC 2010, 4815; entrà en
 
-2007
-6) CS 780.1
-7) integraziun tenor CR dals 19 da zercladur 2007; entrà en vigur il 1. da fanadur
+vigur il 1. da schaner 2011
+6) integrà tenor la cifra 6 da l'agiunta tar la ORtLItCPP, FUC 2010, 4815; entrà en
 
-2007
-8) CS 120
+vigur il 1. da schaner 2011
+7) CS 312.0
+8) integrà tenor CR dals 19 da zercladur 2007; entrà en vigur il 1. da fanadur 2007
+9) versiun tenor la cifra 6 da l'agiunta tar la ORtLItCPP, FUC 2010, 4815; entrà en
+
+vigur il 1. da schaner 2011
 
 8
 
-1-7-2007
+1-1-2011
 
 Ordinaziun da polizia (OPol)
 
 613.100
 
+Cunter la fermanza da polizia poi vegnir fatg recurs da dretg administrativ.
+3
+
+Art. 33b 1)
+La polizia chantunala fixescha, tge polizistas e tge polizists che dastgan Interrogaziun da
+perditgas
+interrogar perditgas per incumbensa da la procura publica.
 Art. 34
 Las taxas per las prestaziuns da la polizia chantunala vegnan regladas en Indemnisaziun
 da custs
-in'ordinaziun da taxas 1) separada.
+in'ordinaziun da taxas 2) separada.
 
 VI.
 
@@ -488,7 +499,7 @@ traffic tar in corp communal da polizia pli grond.
 Sch'il servetsch vegn fatg cun arma, basegna quai la scolaziun da polizista u da polizist cun certificat professiunal federal.
 3
 I valan las medemas disposiziuns transitoricas sco tar l'introducziun da
-l'examen professiunal federal 2).
+l'examen professiunal federal 3).
 Art. 36
 Organs da la polizia communala ston vegnir designads sco tals e ston sa Designaziun
 la polizia
@@ -506,36 +517,27 @@ Art. 37
 Las disposiziuns da questa part valan per datas che vegnan elavuradas da Champ
 la polizia chantunala e che sa refereschan a persunas, a cas ed a fatgs, d'applicaziun
 uschenavant che la polizia chantunala n'è betg activa sco polizia giudiziala.
-2
-L'elavuraziun da datas da la polizia giudiziala è suttamessa a la procedura penala 3). Quai pertutga tut las datas che vegnan retschertgadas per sclesclerir in act chastiabel.
-3
-Per datas che vegnan elavuradas en sistems da la confederaziun valan las
-disposiziuns federalas.
+1) integrà tenor la cifra 6 da l'agiunta tar la ORtLItCPP, FUC 2010, 4815; entrà en
 
-1) DG 613.140
-2) art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per il
+vigur il 1. da schaner 2011
+2) DG 613.140
+3) art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per il
 
 polizist, approvà dal DFE
-3) DG 350.000
-
-1-7-2007
+1-1-2011
 
 9
 
 613.100
 
-Retschertga da
-datas
-
-Datas davart
-persunas ch'èn
-prontas d'utilisar
-violenza
-
 Ordinaziun da polizia (OPol)
+L'elavuraziun da datas da la polizia giudiziala è suttamessa a la procedura penala 1). Quai pertutga tut las datas che vegnan retschertgadas per sclerir in act chastiabel.
+3
+Per datas che vegnan elavuradas en sistems da la confederaziun valan las
+disposiziuns federalas.
+2
 
 Art. 38
-1
 Per ademplir sia incumbensa legala po la polizia chantunala retschertgar
 u acceptar infurmaziuns e datas da funtaunas avertas, privatas ed uffizialas.
 2
@@ -544,14 +546,26 @@ da polizia, d'autoritads da persecuziun penala e d'autoritads administrativas es
 3
 En la procedura d'invista pon uffizis chantunals e communals u autoritads chantunalas e communalas sco er persunas privatas cun obligaziun
 d'annunzia render accessiblas datas ch'èn relevantas per la polizia chantunala.
+
+Retschertga da
+datas
+
+1
+
+Datas davart
+persunas ch'èn
+prontas d'utilisar
+violenza
+
+1
+
 Art. 39
 Datas davart persunas ch'èn prontas d'utilisar violenza tenor l'artitgel 28
-da la lescha da polizia 1) vegnan elavuradas, sch'igl exista in suspect d'in
+da la lescha da polizia 2) vegnan elavuradas, sch'igl exista in suspect d'in
 act chastiabel.
 2
 L'examinaziun da la prontezza d'utilisar violenza succeda tras la polizia
 giudiziala.
-1
 
 Art. 40
 Access a las datas Las collavuraturas ed ils collavuraturs da la polizia chantunala han access
@@ -562,43 +576,39 @@ Conservaziun ed
 extincziun da
 datas
 
-Dretg da prender
-invista
-
 Art. 41
 1
 Datas da la polizia da segirezza ston vegnir extinguidas, sch'i na pervegnan entaifer trais onns naginas enconuschientschas ch'èn relevantas per
 la segirezza.
 2
 Datas da la polizia administrativa n'èn betg suttamessas a termins d'extincziun.
-Art. 42
-Tar la polizia chantunala ha mintga persuna il dretg da prender invista da
-las datas che concernan sasezza. Las restricziuns sa drizzan tenor la lescha
-chantunala davart la protecziun da datas 2).
-2
-La persuna pertutgada po pretender che las datas vegnian rectifitgadas,
-sch'igl èn arcunadas datas faussas.
-3
-La persuna pertutgada po pretender che las datas che la concernan vegnian extinguidas, sch'ella po motivar, pertge che l'extincziun haja da succeder avant la scadenza dal termin da conservaziun regular.
-1
 
-1) DG 613.000
-2) DG 171.100
+1) DG 350.000
+2) DG 613.000
 
 10
 
-1-7-2007
+1-1-2011
 
 Ordinaziun da polizia (OPol)
 
 613.100
 
+Art. 42
+1
+Tar la polizia chantunala ha mintga persuna il dretg da prender invista da Dretg da prender
+las datas che concernan sasezza. Las restricziuns sa drizzan tenor la lescha invista
+chantunala davart la protecziun da datas 1).
+2
+La persuna pertutgada po pretender che las datas vegnian rectifitgadas,
+sch'igl èn arcunadas datas faussas.
+3
+La persuna pertutgada po pretender che las datas che la concernan vegnian extinguidas, sch'ella po motivar, pertge che l'extincziun haja da succeder avant la scadenza dal termin da conservaziun regular.
 4
 A la persuna pertutgada po vegnir refusà da dar invista da sias datas, sche
 interess publics, spezialmain la segirezza, u sche terzs interess s'opponan
 al dretg da prender invista. Per ils medems motivs po er vegnir refusà
 d'extinguer anticipadamain las datas.
-
 Art. 43
 1
 Per la segirezza da las datas valan las prescripziuns da l'uffizi d'informa- Organisaziun e
@@ -618,11 +628,13 @@ Questa ordinaziun entra en vigur il 1. da fanadur 2005. A medem temp ve- Entrada
 dal
 gnan abolids il reglament da servetsch e d'organisaziun da la polizia chan- aboliziun
 dretg vertent
-tunala dals 24 d'avust 1987 1) ed il reglament da recrutaziun e da promoziun da la polizia chantunala dal Grischun dals 27 d'october 1998 2).
+2) ed il reglament da recrutaziun e da promotunala dals 24 d'avust 1987
+ziun da la polizia chantunala dal Grischun dals 27 d'october 1998 3).
 
-1) CUL 1987, 1827 e midadas tenor il register da la CUL
-2) CUL 1998, 4270 e CUL 2000, 4582
+1) DG 171.100
+2) CUL 1987, 1827 e midadas tenor il register da la CUL
+3) CUL 1998, 4270 e CUL 2000, 4582
 
-1-7-2007
+1-1-2011
 
 11
