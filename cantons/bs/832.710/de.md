@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/13292/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/13293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "pdf"
 ---
@@ -42,17 +42,16 @@ SG 832.700.
 4)
 Titel I in der Fassung des RRB vom 25. 8. 1998 (wirksam seit 1. 1. 1999).
 5)
-§§ 1, 5, 6, 8 samt Titel, 10, 16, 17, 19 und 22 in der Fassung des RRB vom 18. 12.
-2007 (wirksam seit 1. 1. 2008).
+§ 1 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 6)
 Titel II in der Fassung des RRB vom 25. 8. 1998 (wirksam seit 1. 1. 1999).
 7)
-§§ 2 und 3 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+§ 2 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 8)
-§ 3: Siehe Fussnote 7.
+§ 3 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 
 1
-1. 1. 2009 81
+1. 1. 2011 86
 
 832.710
 
@@ -86,8 +85,8 @@ Kostenübernahmegarantie der Abteilung Behindertenhilfe des Departements für Wi
 2008); Abs. 4 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1.
 2003).
 10)
-§ 5: Siehe Fussnote 5. Abs. 1 und 2 geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
-SG 153.110).
+§ 5 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008). Abs. 1
+und 2 geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 2
 
@@ -121,19 +120,20 @@ Bleibt ein Heimplatz wegen vorübergehenden Spitalaufenthalts frei,
 wird während höchstens 60 Tagen die Reservationstaxe berücksichtigt.
 Längere Freihaltungen werden bei Bezügerinnen und Bezügern von
 AHV-Leistungen nur mit Zustimmung des Gesundheitsdepartements,
-Abteilung Langzeitpflege, bei Bezügerinnen und Bezügern von IV-Leistungen nur mit Zustimmung des Departements für Wirtschaft, Soziales und Umwelt, Abteilung Behindertenhilfe, anerkannt12).
+Abteilung Langzeitpflege, bei Bezügerinnen und Bezügern von IVLeistungen nur mit Zustimmung des Departements für Wirtschaft, Soziales und Umwelt, Abteilung Behindertenhilfe, anerkannt12).
 
 11)
 
-§ 6: Siehe Fussnote 5. Zweiter Satz geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
-SG 153.110).
+§ 6 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008). Zweiter
+Satz geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 12)
 § 7 Abs. 2 erster Satz in der Fassung des RRB vom 18. 12. 2007 (wirksam seit
 1. 1. 2008); Abs. 2 zweiter Satz in der Fassung von § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
 SG 153.110).
 
 3
-1. 1. 2009 81
+1. 1. 2011 86
 
 832.710
 
@@ -160,12 +160,13 @@ vii. taxe für ambulante pflege
 
 13)
 
-§ 8 samt Titel: Siehe Fussnote 5.
+§ 8 samt Titel in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1.
+2008).
 § 9 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 15)
-§ 10: Siehe Fussnote 5.
+§ 10 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 16)
-§§ 11 und 13 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+§ 11 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 14)
 
 4
@@ -177,22 +178,19 @@ Ergänzungsleistungen zur AHV/ IV: V
 viii. erhöhte beträge für den allgemeinen lebensbedarf
 für kantonale beihilfe an zu hause wohnende17)
 § 12.18) Personen, welche die Voraussetzungen der §§ 14ff. EG/ELG
-erfüllen, haben Anspruch auf kantonale Beihilfe an zu Hause Wohnende, soweit ihre anrechenbaren Einnahmen und allfällige
-Ergänzungsleistungen die anerkannten Ausgaben, unter Einbezug des
-nachstehenden, erhöhten Betrages für den allgemeinen Lebensbedarf,
-nicht zu decken vermögen:
+erfüllen, haben Anspruch auf kantonale Beihilfe an zu Hause Wohnende, soweit ihre anrechenbaren Einnahmen und allfällige Ergänzungsleistungen die anerkannten Ausgaben, unter Einbezug des nachstehenden, erhöhten Betrages für den allgemeinen Lebensbedarf, nicht
+zu decken vermögen:
 a) Alleinstehende
-ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 20 090.–
-1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 780.–
-3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 520.–
-5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . Fr. 3 260.–
+aa) ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 20'190
+ab) 1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 9'945
+ac) 3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 6'630
+ad) 5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . CHF 3'315
 b) Ehepaare und eingetragene Partnerschaften
-ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30 130.–
-1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 9 780.–
-3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 6 520.–
-5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . . . Fr. 3 260.–
-c) Waisen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-Fr. 10 490.–
+ba) ohne Kinder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 30'270
+bb) 1. und 2. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 9'945
+bc) 3. und 4. Kind je . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 6'630
+bd) 5. und weitere Kinder je . . . . . . . . . . . . . . . . . . . . CHF 3'315
+c) Waisen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 10'540
 
 ix. pflegebeihilfe
 § 13.19)
@@ -207,14 +205,12 @@ a) Der Eintritt in ein Pflegeheim oder in ein Wohnheim für Behinderte.
 b)
 c) Der Eintritt des Todes einer im gemeinsamen Haushalt lebenden
 Ehegattin oder eingetragenen Partnerin oder eines im gemeinsamen Haushalt lebenden Ehegatten oder eingetragenen Partners.
-3
-Die Mietzinsbeihilfe wird während längstens insgesamt sechs Monaten ausgerichtet. Auf begründetes Gesuch hin kann sie um höchstens
-weitere sechs Monate verlängert werden.
+
 17)
 
 Titel VIII in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-§ 12 in der Fassung des RRB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-§ 13: Siehe Fussnote 16.
+§ 12 in der Fassung des RRB vom 7. 12. 2010 (wirksam seit 1. 1. 2011).
+§ 13 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 20)
 § 14: Abs. 2 lit. b aufgehoben durch RRB vom 4. 5. 1993 (wirksam seit 1. 1.
 1993, publiziert am 8. 5. 1993); Abs. 2 lit. c in der Fassung des RRB vom 11. 7.
@@ -224,14 +220,17 @@ vom 11. 7. 2006.
 19)
 
 5
-1. 1. 2009 81
+1. 1. 2011 86
 
 832.710
 
 AHV und IV / Alters- und Invalidenhilfe
 
-4
+3
 
+Die Mietzinsbeihilfe wird während längstens insgesamt sechs Monaten ausgerichtet. Auf begründetes Gesuch hin kann sie um höchstens
+weitere sechs Monate verlängert werden.
+4
 Solange ein Anspruch auf Mietzinsbeihilfe besteht, erhöht sich der
 maximal anerkannte Mietzins einschliesslich Nebenkosten um höchstens Fr. 1800.– pro Jahr bei Alleinstehenden und um höchstens
 Fr. 3000.– pro Jahr bei Ehepaaren, in eingetragener Partnerschaft lebenden Paaren und Personen mit rentenberechtigten oder an der
@@ -251,6 +250,23 @@ betreffend Ergänzungsleistungen und Beihilfe betraut.
 2
 Zuständig für den Abschluss der durch den Regierungsrat zu genehmigenden Subventionsverträge sind für den Bereich der Alters- und
 Pflegeheime das Gesundheitsdepartement, für den Bereich der Behindertenheime das Departement für Wirtschaft, Soziales und Umwelt22).
+
+21)
+
+22)
+
+6
+
+Titel XI und § 14a eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1.
+2003, publiziert am 21. 6. 2003).
+§ 15 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008)
+und geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2009 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+
+Ergänzungsleistungen zur AHV/ IV: V
+
+832.710
+
 Aufsicht
 § 16.23) Das Gesundheitsdepartement überwacht die Leistungen für
 Pflege, Unterkunft und Verpflegung und die Einhaltung vertraglicher
@@ -258,25 +274,6 @@ Abmachungen; es kontrolliert die Voraussetzungen für Leistungen gemäss den Bes
 Pflegeheime, der Spitäler sowie der ambulanten Leistungen für
 Betagte. Das Departement für Wirtschaft, Soziales und Umwelt erfüllt
 dieselben Funktionen im Bereich der Behindertenheime und der ambulanten Leistungen für Behinderte.
-
-21)
-
-Titel XI und § 14a eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1.
-2003, publiziert am 21. 6. 2003).
-§ 15 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008)
-und geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2009 (wirksam
-seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-23)
-§ 16: Siehe Fussnote 5. Zweiter Satz geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
-SG 153.110).
-22)
-
-6
-
-Ergänzungsleistungen zur AHV/ IV: V
-
-832.710
-
 Pflegeberatung24)
 § 17.25) Die Pflegeberatung der Abteilung Langzeitpflege des Gesundheitsdepartements führt eine Bedarfsabklärung über die Pflegebedürftigkeit der Betagten durch und stellt einen Pflegebedarfsnachweis
 aus. Für Betagte mit Wohnsitz in den Gemeinden Riehen und Bettingen wird der Pflegebedarfsnachweis durch deren Pflegeberatungsstelle
@@ -295,6 +292,30 @@ AHVV27) genannten Personen und Stellen befugt.
 Personen mit Wohnsitz in der Stadt Basel melden sich beim Amt für
 Sozialbeiträge an, Personen mit Wohnsitz in den Gemeinden Riehen
 oder Bettingen bei der Gemeindekanzlei Riehen.
+
+23)
+
+§ 16 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008). Zweiter
+Satz geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam
+seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+24)
+§ 17 Titel in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
+25)
+§ 17 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+26)
+§ 18: Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008);
+Abs. 3 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
+27)
+VO über die Alters- und Hinterlassenenversicherung vom 31. 10. 1947
+(SR 831.101).
+
+7
+1. 1. 2011 86
+
+832.710
+
+AHV und IV / Alters- und Invalidenhilfe
+
 Fristen bei Heimtaxen
 § 19.28) Heimtaxen können rückwirkend ab dem Tag des Heimeintrittes als Ausgaben berücksichtigt werden.
 2
@@ -303,28 +324,6 @@ Pflegeabteilung oder Übertritt in ein Spital ändert sich der zu berücksichtig
 Akten
 § 20. Die Akten haben über die persönlichen und wirtschaftlichen
 Verhältnisse der Berechtigten sowie über die Berechnung der Ergänzungsleistungen/Beihilfe in übersichtlicher Weise Aufschluss zu geben.
-
-24)
-
-§ 17 Titel in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-§ 17: Siehe Fussnote 5.
-§ 18: Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008);
-Abs. 3 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-27)
-VO über die Alters- und Hinterlassenenversicherung vom 31. 10. 1947
-(SR 831.101).
-28)
-§ 19: Siehe Fussnote 5.
-25)
-26)
-
-7
-1. 1. 2009 81
-
-832.710
-
-AHV und IV / Alters- und Invalidenhilfe
-
 Überprüfung der Anspruchsberechtigung
 § 21. Das Amt für Sozialbeiträge überprüft periodisch die Anspruchsberechtigung der Ergänzungsleistungs- und Beihilfebezügerinnen und -bezüger. Die massgeblichen Einkommensverhältnisse werden jährlich gegebenenfalls unter Beizug der dafür notwendigen Steuerdaten überprüft; spätestens jedes vierte Jahr findet eine Gesamtüberprüfung statt.
 2
@@ -338,6 +337,18 @@ die materielle Rechtsanwendung, die Buchhaltung und die allgemeine
 Geschäftsführung zu erstrecken. Die Durchführung der Revision obliegt der Finanzkontrolle Basel-Stadt. Die Revisionsberichte sind dem
 Bundesamt für Sozialversicherungen in doppelter Ausfertigung zuzustellen.
 
+28)
+29)
+
+8
+
+§ 19 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+§ 22 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+
+Ergänzungsleistungen zur AHV/ IV: V
+
+832.710
+
 III. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 § 23. Diese Verordnung ersetzt die Verordnung betreffend Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (VELG) vom 16. Dezember 1986.
@@ -345,8 +356,5 @@ Publikation und Wirksamkeit
 § 24. Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar
 1990 wirksam.
 
-29)
-
-8
-
-§ 22: Siehe Fussnote 5.
+9
+1. 1. 2011 86
