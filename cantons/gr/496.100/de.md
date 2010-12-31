@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "1966-11-29"
-source: "https://www.lexfind.ch/tolv/46084/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Kanton;
 desrates vom 18. Februar 1947
 3) Vgl. dazu auch Gesetz über Schutz von Pflanzen und Pilzen, BR 498.100
 
-1.07.2008
+1.01.2011
 
 1
 
@@ -102,7 +102,7 @@ Die Regierung bestellt eine Natur- und Heimatschutzkommission.
 Die Kommission hat die Aufgabe, Fragen des Natur- und Heimatschutzes zuhanden der Regierung zu begutachten und der Regierung und den
 Gemeinden von sich aus Vorschläge für besondere Massnahmen zu unterbreiten.
 
-1.07.2008
+1.01.2011
 
 Verordnung über den Natur- und Heimatschutz
 
@@ -152,7 +152,7 @@ gemäss Art. 17 Abs. 2
 Natur- und Heimatschutzgesetz, BR
 
 496.000
-1.07.2008
+1.01.2011
 
 3
 
@@ -201,7 +201,7 @@ GRP 1966, 32, 101 (erste Lesung), 329, 405 (zweite Lesung)
 
 4
 
-1.07.2008
+1.01.2011
 
 Verordnung über den Natur- und Heimatschutz
 
@@ -242,7 +242,7 @@ Vorbehalten bleiben auch gegenüber Gemeinden und anderen Korporationen des öff
 1) Fassung gemäss GRB vom 29. November 1966; B vom 27. September 1966,
 
 371; GRP 1966, 384
-1.07.2008
+1.01.2011
 
 5
 
@@ -303,7 +303,7 @@ GRP 1966, 32, 101 (erste Lesung), 329, 405 (zweite Lesung)
 
 6
 
-1.07.2008
+1.01.2011
 
 Verordnung über den Natur- und Heimatschutz
 
@@ -341,13 +341,18 @@ passung grossrätlicher Erlasse an das VGG, AGS 1967, 358; B vom 10. März
 3) Fassung gemäss GRB vom 29. November 1966; B vom 27. September 1966,
 371; GRP 1966, 384
 
-1.07.2008
+1.01.2011
 
 7
 
 496.100
 
 Anzeigepflicht
+
+Verfügungsrecht
+und Vergütung
+
+Strafbestimmungen
 
 Verordnung über den Natur- und Heimatschutz
 
@@ -372,20 +377,15 @@ Benützungsmöglichkeit bieten (Art. 147 EG zum ZGB 3)). Jede Veräusserung solc
 3 4)
 Über die Vergütung gemäss Artikel 724 Absatz 3 ZGB 5) befindet die
 Regierung. Im Streitfalle entscheidet das Verwaltungsgericht.
-
-Verfügungsrecht
-und Vergütung
-
 1
 
-Strafbestimmungen
-
-1
-
-Art. 22
+Art. 22 6)
 Wer vorsätzlich die Vorschriften dieser Verordnung, die von den Gemeinden erlassenen Bestimmungen über den Natur- und Heimatschutz
 sowie die zu ihrer Ausführung erlassenen Verfügungen übertritt, indem er
 geschützte Landschaften, Örtlichkeiten oder andere Objekte beschädigt,
+verunreinigt oder verunstaltet, wird mit Busse bestraft.
+
+1
 
 1) Fassung gemäss GRB vom 29. November 1966; B vom 27. September 1966,
 
@@ -398,33 +398,30 @@ gemäss Revision durch Art. 1 Ziff. 8 GrV über die Anpassung
 grossrätlicher Erlasse an das VGG; B vom 10. März 1966, 1; GRP 1966, 32,
 101 (1. Lesung), 329, 405 (zweite Lesung)
 5) SR 210
+6) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
+Verordnungen im Zusammenhang mit dem Inkrafttreten der Strafprozessordnung und des kantonalen Einführungsgesetzes Artikel 2 Ziffer 2, AGS 2010, KA
+4804; am 1. Januar 2011 in Kraft getreten
 
 8
 
-1.07.2008
+1.01.2011
 
 Verordnung über den Natur- und Heimatschutz
 
 496.100
 
-verunreinigt oder verunstaltet, wird mit Haft oder mit Busse bestraft 1)
-(Art. 31 EG zum StGB 2)).
-2
 Die Regierung und die zuständige Behörde der Gemeinden sind befugt,
-Verfügungen, welche nicht unter Artikel 31 EG zum StGB 3) fallen, unter
-Hinweis auf die Strafandrohung des Artikels 292 StGB 4) zu erlassen.
+Verfügungen ausgenommen Strafverfügungen unter Hinweis auf die
+Strafandrohung des Artikels 292 StGB 1) zu erlassen.
+2
+
 Art. 23
 Diese Verordnung tritt mit ihrer Annahme durch den Grossen Rat in Kraft.
 
 Inkrafttreten
 
-1) Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000, (nur noch
+1) SR 312.0
 
-Busse)
-2) Nunmehr Art. 40 StPO, BR 350.000
-3) Nunmehr Art. 40 StPO, BR 350.000
-4) SR 311
-
-1.07.2008
+1.01.2011
 
 9

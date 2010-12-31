@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "496.100"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "it"
-version: "1966-11-29"
-source: "https://www.lexfind.ch/tolv/46084/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46087/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8615"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ Consiglio Federale il 18 feb. 1947
 2) Ora art. 111; CSC 210.100
 3) Cfr. anche la legge per la protezione delle piante e dei funghi, CSC 498.100
 
-1.1.2009
+1.1.2011
 
 1
 
@@ -118,7 +118,7 @@ l'ordinamento della Commissione. 1)
 
 2
 
-1.1.2009
+1.1.2011
 
 Ordinanza sulla protezione della natura e del patrimonio culturale
 
@@ -177,7 +177,7 @@ perdita e ad eseguire i necessari lavori di manutenzione.
 1) Abrogazione giusta art. 17 cpv. 2 della legge per l'incremento della protezione
 
 della natura e del patrimonio culturale nel Cantone dei Grigioni, CSC 496.000
-1.1.2009
+1.1.2011
 
 3
 
@@ -237,7 +237,7 @@ M 10 mar. 1966, 1; PGC 1966, 32 (1a lettura), 329, 405 (2a lettura)
 
 4
 
-1.1.2009
+1.1.2011
 
 Ordinanza sulla protezione della natura e del patrimonio culturale
 c)
@@ -290,7 +290,7 @@ un'iscrizione.
 
 1) Cpv. 2 riveduto con DGC 29 nov. 1966; M 27 set. 1966, 371; PGC 1966, 384
 
-1.1.2009
+1.1.2011
 
 5
 
@@ -346,7 +346,7 @@ per le fonti vedi la nota all'art. 10
 
 6
 
-1.1.2009
+1.1.2011
 
 Ordinanza sulla protezione della natura e del patrimonio culturale
 
@@ -398,7 +398,7 @@ per le fonti vedi la nota all'art. 10
 3) Testo giusta DGC 29 nov. 1966; M 27 set. 1966, 371; PGC 1966, 384
 4) Testo giusta DGC 29 nov. 1966; M 27 set. 1966, 371; PGC 1966, 384
 5) RS 210
-1.1.2009
+1.1.2011
 
 7
 
@@ -419,17 +419,16 @@ penali
 
 Entrata in vigore
 
-Art. 22
+Art. 22 4)
 1
 Chiunque contravviene intenzionalmente alle norme di questa ordinanza,
 alle disposizioni emanate dai comuni per la protezione della natura e del
-patrimonio culturale e alle decisioni in applicazione delle stesse danneggiando, insudiciando o guastando paesaggi e luoghi o altri oggetti
-sotto protezione, è punito con l'arresto o con la multa 4) (art. 31 legge
-d'introduzione al CP 5)).
+patrimonio culturale e alle decisioni in applicazione delle stesse danneggiando, insudiciando o guastando paesaggi e luoghi o altri oggetti sotto
+protezione, è punito con la multa.
 2
 Il Governo e l'autorità comunale competente hanno il potere di intimare
-decisioni, che non cadono sotto l'articolo 31 della legge d'introduzione al
-CP 6), citando la comminatoria di pena dell'articolo 292 CP. 7)
+decisioni, ad eccezione di decisioni penali, citando la comminatoria di
+pena dell'articolo 292 CP 5).
 Art. 23
 Questa ordinanza entra in vigore non appena approvata dal Gran Consiglio.
 
@@ -439,12 +438,12 @@ Questa ordinanza entra in vigore non appena approvata dal Gran Consiglio.
 3 riveduto giusta l'art. 1 cifra 8 ordinanza del Gran Consiglio sull'adeguamento di atti legislativi del Gran Consiglio alla LTA, RC 1967, 360; per
 le fonti vedi la nota all'art. 10
 3) RS 210
-4) La pena ammessa si conforma all'art. 4 cpv. 1 LGP, CSC 350.000 (soltanto
-multa)
-5) Ora l'art. 40 LGP, CSC 350.000
-6) Ora l'art. 40 LGP, CSC 350.000
-7) RS 311
+4) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
+Consiglio in relazione all'entrata in vigore del Codice di procedura penale e
+della legge cantonale d'applicazione articolo 2 numero 2, AGS 2010, FUC
+4804; entrato in vigore il 1° gennaio 2011
+5) RS 312.0
 
 8
 
-1.1.2009
+1.1.2011
