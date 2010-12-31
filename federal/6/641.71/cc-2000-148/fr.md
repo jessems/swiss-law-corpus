@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Loi fédérale du 8 octobre 1999 sur la réduction des émissions de CO<sub>2</sub> (Loi sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.71
 
 (Loi sur le CO2)
-du 8 octobre 1999 (Etat le 1er janvier 2010)
+du 8 octobre 1999 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 74 et 89 de la Constitution1,
@@ -73,7 +73,8 @@ quant aux objectifs postérieurs à l’an 2010. Il consulte au préalable les m
 7 Lors du calcul des émissions au sens de la présente loi, le Conseil fédéral peut tenir
 
 compte de manière appropriée des réductions d’émissions opérées à l’étranger et
-financées par la Confédération ou par des entreprises sises en Suisse. Il fixe les exigences en tenant compte des critères reconnus sur le plan international.
+financées par la Confédération ou par des entreprises sises en Suisse. Il fixe les exigences en tenant compte des critères reconnus sur le plan international. L’art. 11b,
+al. 2, est réservé.3
 Art. 3
 
 Moyens
@@ -111,6 +112,15 @@ l’évolution des principales conditions générales telles que les taux de cro
 la population, de l’économie et du trafic.
 2 Il se fonde sur des données statistiques pour son évaluation.
 
+3
+
+2
+
+Phrase introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2011 13; FF 2008 7873).
+
+Réduction des émissions de CO2 – LF
+
 Section 2
 
 Taxe sur le CO2
@@ -119,17 +129,12 @@ Art. 6
 
 Introduction de la taxe
 
+641.71
+
 1 S’il est prévisible que les mesures mentionnées à l’art. 3, al. 1, ne permettront pas,
 
 à elles seules, d’atteindre les objectifs fixés, le Conseil fédéral introduit la taxe sur le
 CO2.
-
-2
-
-Réduction des émissions de CO2 – LF
-
-641.71
-
 2 Il tient compte notamment:
 
 a.
@@ -159,7 +164,7 @@ Objet et montant de la taxe
 1 Sont soumises à la taxe sur le CO2 la fabrication, l’extraction et l’importation de
 
 charbon ainsi que des combustibles et des carburants fossiles énumérés à l’art. 2 de
-la loi du 21 juin 1996 sur l’imposition des huiles minérales3, dans la mesure où ils
+la loi du 21 juin 1996 sur l’imposition des huiles minérales4, dans la mesure où ils
 sont commercialisés à des fins d’utilisation énergétique.
 2 Le montant de la taxe n’excédera pas 210 francs par tonne de CO2.
 
@@ -174,25 +179,17 @@ Art. 8
 Assujettissement
 
 Sont assujetties à la taxe:
-a.4 pour la taxe sur le charbon: les personnes assujetties au paiement en vertu de
-la loi du 18 mars 2005 sur les douanes5 ainsi que les fabricants et les producteurs exerçant leur activité en Suisse;
+a.5 pour la taxe sur le charbon: les personnes assujetties au paiement en vertu de
+la loi du 18 mars 2005 sur les douanes6 ainsi que les fabricants et les producteurs exerçant leur activité en Suisse;
 b.
 
-Art. 9
-
-pour la taxe sur les autres agents fossiles: les personnes assujetties à l’impôt
-en vertu de la loi du 21 juin 1996 sur l’imposition des huiles minérales6.
-Exemption
-
-1 Quiconque consomme de grandes quantités de combustibles ou de carburants fos-
-
-siles, ou dont la compétitivité au niveau international serait entravée par
-l’introduction de la taxe sur le CO2 est exempté de la taxe s’il s’engage formellement envers la Confédération à limiter ses émissions de CO2.
-
-3
 4
 5
 6
+7
+
+pour la taxe sur les autres agents fossiles: les personnes assujetties à l’impôt
+en vertu de la loi du 21 juin 1996 sur l’imposition des huiles minérales7.
 
 RS 641.61
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 18 mars 2005 sur les douanes,
@@ -206,6 +203,14 @@ RS 641.61
 
 Impôts
 
+Art. 9
+
+Exemption
+
+1 Quiconque consomme de grandes quantités de combustibles ou de carburants fos-
+
+siles, ou dont la compétitivité au niveau international serait entravée par
+l’introduction de la taxe sur le CO2 est exempté de la taxe s’il s’engage formellement envers la Confédération à limiter ses émissions de CO2.
 2 Peuvent s’engager formellement à limiter leurs émissions:
 
 a.
@@ -283,7 +288,6 @@ y compris les intérêts, après déduction de tous les frais d’exécution.
 affecté au financement des mesures de réduction des émissions de CO2 dans le
 bâtiment. A cet effet, la Confédération accorde aux cantons des aides financières
 globales destinées à:
-
 4
 
 Réduction des émissions de CO2 – LF
@@ -298,18 +302,18 @@ b.
 
 encourager les énergies renouvelables, la récupération des rejets de chaleur
 et l’amélioration des installations techniques jusqu’à concurrence d’un tiers
-de la part affectée du produit de la taxe.7
+de la part affectée du produit de la taxe.8
 
 1ter Le montant des aides financières mentionnées à l’al. 1bis est déterminé selon
-l’efficacité des mesures. 8
+l’efficacité des mesures. 9
 1quater Le versement des aides financières aux cantons est limité à dix ans à compter
 de l’entrée en vigueur de la modification du 12 juin 2009 de la présente loi. Cinq ans
 après l’entrée en vigueur, le Conseil fédéral fait rapport au Parlement sur l’efficacité
-des aides financières. 9
+des aides financières. 10
 2 Le solde du produit de la taxe est réparti entre la population et les milieux écono-
 
-miques en fonction du montant qu’ils ont versé. 10
-2bis Le produit probable de la taxe perçu en 2009 et en 2010 est réparti en 2010.11
+miques en fonction du montant qu’ils ont versé. 11
+2bis Le produit probable de la taxe perçu en 2009 et en 2010 est réparti en 2010.12
 3 La part revenant à la population est répartie de façon égale entre toutes les personnes physiques. Le Conseil fédéral règle les modalités et la procédure de répartition.
 Il peut charger les cantons, des corporations de droit public ou des particuliers, en
 les indemnisant en conséquence, de procéder à la répartition.
@@ -317,20 +321,11 @@ les indemnisant en conséquence, de procéder à la répartition.
 
 part revenant aux milieux économiques est versée aux employeurs, par
 l’intermédiaire des caisses de compensation AVS, proportionnellement au salaire
-déterminant versé aux employés (art. 5 de la LF du 20 déc. 1946 sur l’assurancevieillesse et survivants12). Les caisses de compensation AVS sont indemnisées en
+déterminant versé aux employés (art. 5 de la LF du 20 déc. 1946 sur l’assurancevieillesse et survivants13). Les caisses de compensation AVS sont indemnisées en
 conséquence.
-5 Quiconque est exempté de la taxe sur le CO2 en vertu de l’art. 9 n’est pas rem-
+5 Quiconque est exempté de la taxe sur le CO2 en vertu des art. 9 ou 11a ne reçoit
 
-boursé en vertu de l’al. 4.
-Art. 11
-
-Procédure
-
-1 Le Conseil fédéral règle la procédure de perception et de remboursement de la taxe
-
-sur le charbon. Les dispositions de la législation douanière s’appliquent à
-l’importation et à l’exportation.
-7
+pas la part visée à l’al. 4.14
 
 8
 
@@ -342,23 +337,28 @@ l’importation et à l’exportation.
 
 12
 
+13
+14
+
 Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
-économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010 (RO 2010 951;
-FF 2009 995 1015).
-Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
-économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010 (RO 2010 951;
-FF 2009 995 1015).
-Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
-économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010 (RO 2010 951;
-FF 2009 995 1015).
-Nouvelle teneur selon le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à
-encourager les économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010
+économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010
 (RO 2010 951; FF 2009 995 1015).
+Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
+économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010
+(RO 2010 951; FF 2009 995 1015).
+Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
+économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010
+(RO 2010 951; FF 2009 995 1015).
+Nouvelle teneur selon le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à
+encourager les économies d’énergie dans le bâtiment), en vigueur depuis le
+1er janv. 2010 (RO 2010 951; FF 2009 995 1015).
 Introduit par l’art. 10 de la LF du 25 sept. 2009 sur des mesures de stabilisation
 conjoncturelle temporaires dans les domaines du marché du travail, des technologies
 de l’information et de la communication et du pouvoir d’achat, en vigueur du
 1er janv. 2010 au 31 déc. 2011 (RO 2009 5043; FF 2009 5167).
 RS 831.10
+Nouvelle teneur selon le ch. I de la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2011 13; FF 2008 7873).
 
 5
 
@@ -366,6 +366,14 @@ RS 831.10
 
 Impôts
 
+Art. 11
+
+Procédure
+
+1 Le Conseil fédéral règle la procédure de perception et de remboursement de la taxe
+
+sur le charbon. Les dispositions de la législation douanière s’appliquent à
+l’importation et à l’exportation.
 2 Les dispositions de la législation sur l’imposition des huiles minérales s’appliquent
 
 à la perception et au remboursement de la taxe sur les autres agents fossiles.
@@ -374,7 +382,77 @@ Impôts
 l’exemption de la taxe.
 4 Les voies de droit sont régies par les art. 34 ss de la loi du 21 juin 1996 sur
 
-l’imposition des huiles minérales13.
+l’imposition des huiles minérales15.
+
+Section 2a16
+Exemption de la taxe pour les centrales thermiques
+à combustibles fossiles
+Art. 11a
+
+Principe
+
+1 Les centrales thermiques à combustibles fossiles sont exemptées de la taxe.
+2 Sont considérées comme des centrales thermiques à combustibles fossiles (centra-
+
+les) les installations qui produisent soit uniquement du courant, soit du courant et de
+la chaleur, à partir d’agents énergétiques fossiles. Une installation de la seconde
+catégorie est prise en compte si elle remplit l’une des conditions suivantes:
+a.
+
+elle est exploitée essentiellement pour produire du courant;
+
+b.
+
+elle est exploitée essentiellement pour produire de la chaleur et présente une
+puissance supérieure à 100 MW.
+
+Art. 11b
+
+Conditions d’autorisation
+
+1 Une centrale ne peut être construite et exploitée que si son ou ses exploitants
+
+s’engagent envers la Confédération à remplir les exigences suivantes:
+a.
+
+compenser entièrement les émissions de CO2 qu’elle génère;
+
+b.
+
+exploiter la centrale selon l’état actuel de la technique; le Conseil fédéral
+détermine le rendement total minimal.
+
+2 Les émissions de CO2 peuvent être compensées par des réductions d’émissions à
+
+l’étranger à raison de 30 % au plus.
+
+15
+16
+
+6
+
+RS 641.61
+Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2011 13; FF 2008 7873).
+
+Réduction des émissions de CO2 – LF
+
+Art. 11c
+
+641.71
+
+Contrat de compensation
+
+1 Les exploitants de centrales et la Confédération passent un contrat qui fixe leurs
+
+engagements de manière détaillée. Ce contrat ne peut être révisé lors de la procédure
+d’autorisation.
+2 Les exploitants de centrales qui ne respectent pas leurs engagements de compensa-
+
+tion des émissions de CO2 sont redevables d’une peine conventionnelle dont le
+montant dépend des coûts auxquels sont estimées les prestations compensatoires non
+fournies.
+3 Le Conseil fédéral peut considérer un investissement fait en Suisse dans les énergies renouvelables comme une mesure compensatoire.
 
 Section 3
 
@@ -424,24 +502,19 @@ biens déterminants pour la perception de la taxe.
 francs ou la valeur de la taxe mise en péril, pour autant qu’il en résulte un montant
 plus élevé, pourra être prononcée.
 
-13
-
-6
-
-RS 641.61
-
-Réduction des émissions de CO2 – LF
-
-Art. 14
+7
 
 641.71
+Art. 14
+
+Impôts
 
 Relation avec la loi fédérale sur le droit pénal administratif
 
 1 Les
 
 infractions sont poursuivies et jugées conformément à la loi fédérale du
-22 mars 1974 sur le droit pénal administratif14.
+22 mars 1974 sur le droit pénal administratif17.
 
 2 La poursuite et le jugement de ces infractions incombent à l’Administration fédé-
 
@@ -462,7 +535,7 @@ d’exécution. Avant d’édicter celles-ci, il consulte les cantons et les mil
 3 Pour autant que la défense générale l’exige, le Conseil fédéral règle par voie
 d’ordonnance les dérogations aux dispositions de la présente loi.
 
-Art. 15bis15
+Art. 15bis18
 
 Versement de la part affectée du produit de la taxe
 
@@ -472,44 +545,51 @@ base de conventions-programmes conclues avec les cantons qui garantissent une
 mise en œuvre harmonisée.
 2 Les aides financières globales prévues à l’art. 10, al. 1bis, let. b, sont versées
 
-conformément à l’art. 15 de la loi du 26 juin 1998 sur l’énergie16.
+conformément à l’art. 15 de la loi du 26 juin 1998 sur l’énergie19.
 Art. 16
 
 Disposition transitoire
 
 Sont taxés tous les agents fossiles soumis à la loi du 21 juin 1996 sur l’imposition
-des huiles minérales17 ou aux droits de douane après l’entrée en vigueur de la taxe
+des huiles minérales20 ou aux droits de douane après l’entrée en vigueur de la taxe
 sur le CO2.
 
-14
-15
-
-16
 17
+18
+
+19
+20
+
+8
 
 RS 313.0
 Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
-économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010 (RO 2010 951;
-FF 2009 995 1015).
+économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010
+(RO 2010 951; FF 2009 995 1015).
 RS 730.0
 RS 641.61
 
-7
+Réduction des émissions de CO2 – LF
 
-641.71
 Art. 17
 
-Impôts
+641.71
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mai 200018
+Date de l’entrée en vigueur: 1er mai 200021
 
-18
-
-8
+21
 
 ACF du 5 avril 2000
+
+9
+
+641.71
+
+10
+
+Impôts

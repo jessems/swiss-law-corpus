@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Gesetz)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 641.71
 
 (CO2-Gesetz)
-vom 8. Oktober 1999 (Stand am 1. Januar 2010)
+vom 8. Oktober 1999 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74 und 89 der Bundesverfassung1,
@@ -72,7 +72,7 @@ Steuern
 
 von in der Schweiz ansässigen Unternehmen finanziert wurden, kann der Bundesrat
 bei der Berechnung der Emissionen nach diesem Gesetz angemessen berücksichtigen. Er regelt die Anforderungen und berücksichtigt dabei international anerkannte
-Kriterien.
+Kriterien. Vorbehalten bleibt Artikel 11b Absatz 2.3
 Art. 3
 
 Mittel
@@ -119,6 +119,8 @@ Einführung der Abgabe
 allein nicht erreicht wird, führt der Bundesrat die CO2-Abgabe ein.
 2 Er berücksichtigt dabei insbesondere:
 
+3
+
 2
 
 a.
@@ -129,6 +131,13 @@ b.
 
 die getroffenen Massnahmen anderer Staaten;
 
+Dritter Satz eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2011 13; BBl 2008 8741).
+
+641.71
+
+CO2-Gesetz
+
 c.
 
 die Preise der Brenn- und Treibstoffe in den Nachbarstaaten;
@@ -136,10 +145,6 @@ die Preise der Brenn- und Treibstoffe in den Nachbarstaaten;
 d.
 
 die Wettbewerbsfähigkeit der Wirtschaft und einzelner Branchen.
-
-641.71
-
-CO2-Gesetz
 
 3 Der Bundesrat kann die Abgabe frühestens im Jahr 2004 einführen.
 4 Er kann die Abgabe stufenweise einführen. Er legt den Zeitplan für die einzelnen
@@ -151,7 +156,7 @@ Abgabeobjekt und Abgabesatz
 
 1 Der CO2-Abgabe unterliegen die Herstellung oder Gewinnung und die Einfuhr von
 
-Kohle sowie von fossilen Brenn- und Treibstoffen nach Artikel 2 des Mineralölsteuergesetzes vom 21. Juni 19963, soweit diese zur energetischen Nutzung in Verkehr
+Kohle sowie von fossilen Brenn- und Treibstoffen nach Artikel 2 des Mineralölsteuergesetzes vom 21. Juni 19964, soweit diese zur energetischen Nutzung in Verkehr
 gebracht werden.
 2 Der Abgabesatz beträgt je Tonne CO2 höchstens 210 Franken.
 3 Der
@@ -167,14 +172,14 @@ Art. 8
 Abgabepflicht
 
 Abgabepflichtig sind:
-a.4 für die Abgabe auf Kohle: die bei der Einfuhr nach dem Zollgesetz vom
-18. März 20055 Zahlungspflichtigen sowie die Hersteller und Erzeuger im
+a.5 für die Abgabe auf Kohle: die bei der Einfuhr nach dem Zollgesetz vom
+18. März 20056 Zahlungspflichtigen sowie die Hersteller und Erzeuger im
 Inland;
 b.
 
 Art. 9
 
-für die Abgabe auf den übrigen fossilen Energieträgern: die nach dem Mineralölsteuergesetz vom 21. Juni 19966 steuerpflichtigen Personen.
+für die Abgabe auf den übrigen fossilen Energieträgern: die nach dem Mineralölsteuergesetz vom 21. Juni 19967 steuerpflichtigen Personen.
 Abgabebefreiung
 
 1 Wer grosse Mengen von fossilem Brenn- oder Treibstoff verbraucht oder wer
@@ -193,11 +198,10 @@ mehrere Verbraucher von fossilen Brenn- und Treibstoffen gemeinsam;
 
 c. energieintensive Unternehmen, wenn ihre Belastung durch die CO2-Abgabe
 mehr als 1 Prozent ihres Bruttoproduktionswertes beträgt.
-
-3
 4
 5
 6
+7
 
 SR 641.61
 Fassung gemäss Anhang Ziff. 10 des Zollgesetzes vom 18. März 2005, in Kraft seit
@@ -279,15 +283,15 @@ die energetische Sanierung bestehender Wohn- und Dienstleistungsgebäude;
 
 b.
 
-die Förderung der erneuerbaren Energien, der Abwärmenutzung und der Gebäudetechnik im Umfang von höchstens einem Drittel des zweckgebundenen Abgabeertrages pro Jahr.7
+die Förderung der erneuerbaren Energien, der Abwärmenutzung und der Gebäudetechnik im Umfang von höchstens einem Drittel des zweckgebundenen Abgabeertrages pro Jahr.8
 
 1ter Die Höhe der Finanzhilfen nach Absatz 1bis richtet sich nach der Wirksamkeit
 
-der Massnahmen.8
-
-7
+der Massnahmen.9
 
 8
+
+9
 
 4
 
@@ -302,13 +306,13 @@ CO2-Gesetz
 
 1quater Die Ausrichtung der Finanzhilfen an die Kantone ist auf 10 Jahre ab Inkrafttreten der Änderung vom 12. Juni 2009 dieses Gesetzes befristet. 5 Jahre nach dem
 Inkrafttreten erstellt der Bundesrat zuhanden des Parlaments einen Bericht zur
-Wirksamkeit der Finanzhilfen.9
+Wirksamkeit der Finanzhilfen.10
 2 Der übrige Abgabeertrag wird nach Massgabe der von Bevölkerung und Wirtschaft
 
-entrichteten Abgaben aufgeteilt.10
+entrichteten Abgaben aufgeteilt.11
 2bis Der voraussichtliche Abgabeertrag der Jahre 2009 und 2010 wird im Jahr 2010
 
-verteilt.11
+verteilt.12
 3 Der Anteil der Bevölkerung wird gleichmässig an alle natürlichen Personen ver-
 
 teilt. Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kantone,
@@ -316,9 +320,9 @@ teilt. Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kanton
 mit der Verteilung beauftragen.
 4 Der Anteil der Wirtschaft wird an die Arbeitgeber und Arbeitgeberinnen entspre-
 
-chend dem abgerechneten massgebenden Lohn der Arbeitnehmer und Arbeitnehmerinnen (Art. 5 des BG vom 20. Dez. 1946 über die Alters- und Hinterlassenenversicherung12) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
-5 Wer nach Artikel 9 von der CO2-Abgabe befreit ist, erhält keine Rückerstattung
-nach Absatz 4.
+chend dem abgerechneten massgebenden Lohn der Arbeitnehmer und Arbeitnehmerinnen (Art. 5 des BG vom 20. Dez. 1946 über die Alters- und Hinterlassenenversicherung13) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
+5 Wer nach Artikel 9 oder 11a von der Abgabe befreit ist, erhält keinen Anteil am
+Abgabeertrag nach Absatz 4.14
 
 Art. 11
 
@@ -336,16 +340,16 @@ Energieträgern gelten die Verfahrensbestimmungen der Mineralölsteuergesetzgebu
 Vollzugsaufgaben auf geeignete Organisationen übertragen.
 4 Der Rechtsmittelweg richtet sich nach Artikel 34 ff. des Mineralölsteuergesetzes
 
-vom 21. Juni 199613.
-
-9
-
+vom 21. Juni 199615.
 10
 
 11
 
 12
+
 13
+14
+15
 
 Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
 BBl 2009 1205 1225).
@@ -355,6 +359,8 @@ Eingefügt durch Art. 10 des BG vom 25. Sept. 2009 über befristete konjunkturel
 Stabilisierungsmassnahmen in den Bereichen des Arbeitsmarkts, der Informationsund Kommunikationstechnologien sowie der Kaufkraft, in Kraft vom 1. Jan. 2010
 bis 31. Dez. 2011 (AS 2007 1411; BBl 2004 567).
 SR 831.10
+Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2011 13;
+BBl 2008 8741).
 SR 641.61
 
 5
@@ -362,6 +368,59 @@ SR 641.61
 641.71
 
 Steuern
+
+2a. Abschnitt:16
+Abgabebefreiung von fossil-thermischen Kraftwerken
+Art. 11a
+
+Grundsatz
+
+1 Fossil-thermische Kraftwerke sind von der Abgabe befreit.
+2 Als fossil-thermische Kraftwerke (Kraftwerke) gelten Anlagen, die aus fossilen
+
+Energieträgern entweder nur Strom oder gleichzeitig auch Wärme produzieren.
+Anlagen der zweiten Kategorie sind erfasst, wenn sie:
+a.
+
+primär auf die Produktion von Strom ausgelegt sind; oder
+
+b.
+
+primär auf die Produktion von Wärme ausgelegt sind und eine Gesamtleistung von mehr als 100 MW aufweisen.
+
+Art. 11b
+
+Bewilligungsvoraussetzungen
+
+1 Kraftwerke dürfen nur erstellt und betrieben werden, wenn sich deren Betreiber
+
+dem Bund gegenüber verpflichten:
+a.
+
+die verursachten CO2-Emissionen vollumfänglich zu kompensieren; und
+
+b.
+
+das Kraftwerk nach dem aktuellen Stand der Technik zu betreiben; der Bundesrat legt den zu gewährleistenden minimalen Gesamtwirkungsgrad fest.
+
+2 Höchstens 30 Prozent der CO2-Emissionen dürfen durch Emissionsverminderungen im Ausland kompensiert werden.
+
+Art. 11c
+
+Kompensationsvertrag
+
+1 Die
+
+Einzelheiten der Kompensationsverpflichtung werden in einem Vertrag
+zwischen dem Kraftwerkbetreiber und dem Bund geregelt. Der Vertrag kann im
+Bewilligungsverfahren für Kraftwerke nicht überprüft werden.
+
+2 Hält ein Kraftwerkbetreiber die Verpflichtung nicht ein, so schuldet er eine im
+
+Vertrag festgesetzte Konventionalstrafe. Deren Höhe richtet sich nach den geschätzten Kosten der nicht erbrachten Kompensationsleistungen.
+3 Der Bundesrat kann Investitionen in erneuerbare Energien im Inland als Kompen-
+
+sationsmassnahmen anrechnen.
 
 3. Abschnitt: Straf- und Schlussbestimmungen
 Art. 12
@@ -371,6 +430,17 @@ Abgabenhinterziehung
 1 Wer vorsätzlich sich oder einem anderen einen unrechtmässigen Abgabevorteil
 
 verschafft, namentlich die CO2-Abgabe hinterzieht oder eine unrechtmässige
+16
+
+6
+
+Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2011 13;
+BBl 2008 8741).
+
+641.71
+
+CO2-Gesetz
+
 Befreiung, Vergütung oder Rückerstattung von Abgaben erwirkt, wird mit Busse bis
 zum Dreifachen des unrechtmässigen Vorteils bestraft.
 2 Versuch und Gehilfenschaft sind strafbar.
@@ -384,7 +454,7 @@ Abgabegefährdung
 
 1 Sofern die Tat nicht nach einer andern Bestimmung mit höherer Strafe bedroht ist,
 
-wird mit einer Busse bis zu 100 000 Franken bestraft, wer vorsätzlich oder fahrlässig:
+wird mit einer Busse bis zu 10 000 Franken bestraft, wer vorsätzlich oder fahrlässig:17
 a.
 
 sich gesetzeswidrig nicht als abgabepflichtige Person meldet;
@@ -408,7 +478,7 @@ Art. 14
 
 Verhältnis zum Verwaltungsstrafrechtsgesetz
 
-1 Widerhandlungen werden nach dem Bundesgesetz vom 22. März 197414 über das
+1 Widerhandlungen werden nach dem Bundesgesetz vom 22. März 197418 über das
 
 Verwaltungsstrafrecht verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
@@ -417,17 +487,6 @@ Verwaltungsstrafrecht verfolgt und beurteilt.
 und einer durch die Eidgenössische Zollverwaltung zu verfolgenden Widerhandlung
 gegen andere Abgabenerlasse des Bundes oder einer Zollwiderhandlung, so wird die
 für die schwerste Widerhandlung verwirkte Strafe verhängt und angemessen erhöht.
-
-14
-
-6
-
-SR 313.0
-
-641.71
-
-CO2-Gesetz
-
 Art. 15
 
 Vollzug
@@ -436,20 +495,34 @@ Vollzug
 
 Erlass der Ausführungsvorschriften hört er die Kantone und die interessierten Kreise
 an.
+
+17
+18
+
+Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2011 13;
+BBl 2008 8741).
+SR 313.0
+
+7
+
+641.71
+
+Steuern
+
 2 Er kann für bestimmte Aufgaben die Kantone und private Organisationen beizie-
 
 hen.
 3 Soweit die Gesamtverteidigung es erfordert, regelt der Bundesrat durch Verord-
 
 nung die Ausnahmen von Bestimmungen dieses Gesetzes.
-Art. 15bis15
+Art. 15bis19
 
 Ausrichtung des zweckgebundenen Abgabeertrages
 
 1 Die Ausrichtung der globalen Finanzhilfen gemäss Artikel 10 Absatz 1bis Buch-
 
 stabe a erfolgt durch eine Programmvereinbarung mit den Kantonen, die eine harmonisierte Umsetzung gewährleisten.
-2 Die Ausrichtung der globalen Finanzhilfen gemäss Artikel 10 Absatz 1bis Buchstabe b erfolgt gemäss Artikel 15 des Energiegesetzes vom 26. Juni 199816.
+2 Die Ausrichtung der globalen Finanzhilfen gemäss Artikel 10 Absatz 1bis Buchstabe b erfolgt gemäss Artikel 15 des Energiegesetzes vom 26. Juni 199820.
 
 Art. 16
 
@@ -463,22 +536,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 200017
+Datum des Inkrafttretens: 1. Mai 200021
 
-15
+19
 
-16
-17
+20
+21
+
+8
 
 Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
 BBl 2009 1205 1225).
 SR 730.0
 BRB vom 5. April 2000
-
-7
-
-641.71
-
-8
-
-Steuern
