@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.200"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/325/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/1416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1397"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz, VRPG)
 
-Vom 04.12.2007 (Stand 01.01.2010)
+Vom 04.12.2007 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -85,13 +85,13 @@ beschliesst:
 
 <sup>5</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-###### § 8 Zuständigkeit; Prüfung, Überweisung
+###### § 8 Zuständigkeit a) Prüfung, Überweisung \*
 
 <sup>1</sup> Jede Behörde prüft ihre Zuständigkeit von Amtes wegen.
 
 <sup>2</sup> Die Behörde, die ihre Zuständigkeit verneint, überweist die Sache unter Mitteilung an die Parteien unverzüglich derjenigen Behörde, die sie als zuständig erachtet. Sie pflegt in der Regel vorher einen Meinungsaustausch mit den in Betracht fallenden Behörden.
 
-###### § 9 Zuständigkeitskonflikte
+###### § 9 b) Zuständigkeitskonflikte
 
 <sup>1</sup> Zuständigkeitskonflikte zwischen Verwaltungsbehörden entscheidet die Aufsichtsbehörde.
 
@@ -135,7 +135,7 @@ beschliesst:
 <sup>2</sup> Im Beschwerdeverfahren sind Partei
 
 - a) die Beschwerdeführenden,
-- b) die Adressaten des erstinstanzlichen Entscheids gemäss Absatz 1 lit. a, b und d,
+- b) \* die Adressaten des erstinstanzlichen Entscheids gemäss Absatz 1 lit. a, b und d,
 - c) Dritte, die sich am Verfahren mit eigenen Anträgen beteiligen,
 - d) wer beigeladen ist,
 - e) die Vorinstanz,
@@ -143,17 +143,22 @@ beschliesst:
 
 <sup>3</sup> Verwaltungsjustizbehörden kommt keine Parteistellung zu; Partei im gerichtlichen Verfahren bleibt die letztinstanzlich entscheidende Verwaltungsbehörde.
 
-###### § 14 Verbeiständung, Vertretung; Zulässigkeit
+###### § 14 Verbeiständung, Vertretung a) Zulässigkeit
 
 <sup>1</sup> Die Parteien können sich durch eine handlungsfähige Person verbeiständen und, wenn nicht persönliches Erscheinen notwendig ist, vertreten lassen.
 
 <sup>2</sup> Auf Verlangen der Behörde haben sich Vertretende durch schriftliche Vollmacht auszuweisen.
 
-<sup>3</sup> Vor den Verwaltungsjustizbehörden, ausgenommen dem Versicherungsgericht, können nur Anwältinnen oder Anwälte eine Partei verbeiständen oder vertreten. Vorbehalten bleiben § 67 Abs. 2 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^1] und Sonderbestimmungen in anderen Erlassen.
+<sup>3</sup> Unter Vorbehalt von Sonderbestimmungen in anderen Erlassen können vor den Verwaltungsjustizbehörden, ausgenommen dem Versicherungsgericht, nur Anwältinnen oder Anwälte eine Partei verbeiständen oder vertreten. Hievon sind ausgenommen \*
+
+- a) \* das Handeln eines Ehegatten für den andern, von eingetragenen Partnern füreinander, von Eltern für mündige Kinder und umgekehrt sowie von Geschwistern füreinander,
+- b) \* bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften ausser dem Handeln von Organen auch das Handeln eines Mitglieds eines Organs in einer mündlichen Verhandlung,
+- c) \* das Handeln eines Prokuristen,
+- d) \* das Handeln von handlungsfähigen Personen im erst- und zweitinstanzlichen Verfahren in Schuldbetreibungs- und Konkurssachen gemäss § 20 Abs. 1 und 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005[^1].
 
 <sup>4</sup> Wer ordentliches Mitglied einer Behörde ist, kann vor dieser nicht als Beistand oder Vertretung handeln.
 
-###### § 15 bei Massenverfahren und Sitz im Ausland
+###### § 15 b) bei Massenverfahren und Sitz im Ausland
 
 <sup>1</sup> Sind an einem Verfahren mehr als 10 Parteien beteiligt, die eine kollektive Eingabe oder inhaltlich gleiche Eingaben eingereicht haben, kann die Behörde sie verpflichten, ein gemeinsames Zustellungsdomizil oder eine gemeinsame Vertretung zu bezeichnen.
 
@@ -201,13 +206,13 @@ beschliesst:
 
 <sup>2</sup> Bei Kollegialbehörden ist dazu in dringlichen Fällen das vorsitzende Mitglied zuständig.
 
-###### § 21 Rechtliches Gehör; Anhörung
+###### § 21 Rechtliches Gehör a) Anhörung
 
 <sup>1</sup> Die Behörde hört die Parteien an, bevor sie entscheidet.
 
 <sup>2</sup> Die Anhörung kann ausnahmsweise unterbleiben, wenn Gefahr im Verzug ist oder eine vorgängige Anhörung den Zweck der behördlichen Anordnung vereiteln würde. Die Anhörung ist umgehend nachzuholen und es ist ein neuer Entscheid zu erlassen.
 
-###### § 22 Akteneinsicht
+###### § 22 b) Akteneinsicht
 
 <sup>1</sup> Die Parteien haben das Recht, in die Verfahrensakten Einsicht zu nehmen. Nicht zu den Verfahrensakten gehören Notizen, Entwürfe, Referate und dergleichen, wenn sie nur dem internen Gebrauch dienen.
 
@@ -236,7 +241,7 @@ beschliesst:
 
 <sup>3</sup> Ist das persönliche Erscheinen einer Partei oder Dritter unerlässlich, kann die polizeiliche Vorführung angeordnet werden. Dies soll in der Regel erst nach unentschuldigtem Ausbleiben erfolgen und wenn die Vorführung zuvor angedroht wurde.
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen der Zivilprozessordnung, wenn die Unterschiede der beiden Verfahrensarten dies nicht ausschliessen.
+<sup>4</sup> Im Übrigen gilt das Zivilprozessrecht, wenn die Unterschiede der beiden Verfahrensarten dies nicht ausschliessen. Die Protokollierungsvorschriften des Zivilprozessrechts für die Zeugen- und Beweisaussagen sind nicht anwendbar. \*
 
 ###### § 25 Prozessualer Anstand
 
@@ -252,7 +257,7 @@ beschliesst:
 - b) gegen den Entscheid die Einsprache zulässig ist,
 - c) eine Allgemeinverfügung öffentlich bekannt gemacht wird.
 
-<sup>3</sup> Die schriftliche Eröffnung kann auf die Zustellung des Dispositivs beschränkt werden mit dem Hinweis, dass der Entscheid rechtskräftig wird, wenn innert 10 Tagen keine Partei eine schriftlich begründete Ausfertigung verlangt. Verzichten die Parteien auf eine vollständige Ausfertigung, ist eine kurze Begründung in die Akten aufzunehmen.
+<sup>3</sup> Die schriftliche Eröffnung kann auf die Zustellung des Dispositivs beschränkt werden mit dem Hinweis, dass der Entscheid rechtskräftig wird, wenn innert 10 Tagen keine Partei eine schriftlich begründete Ausfertigung verlangt. Verzichten die Parteien auf eine vollständige Ausfertigung, ist eine kurze Begründung in die Akten aufzunehmen. \*
 
 <sup>4</sup> Die Rechtsmittelbelehrung muss die Rechtsmittelinstanz, die Rechtsmittelfrist, die Erfordernisse von Schriftform, Antrag und Begründung der Beschwerdeschrift nennen sowie Auskunft über die Geltung von Rechtsstillstandsfristen geben.
 
@@ -276,11 +281,11 @@ beschliesst:
 
 <sup>4</sup> Behördlich bestimmte Fristen können aus zureichenden Gründen erstreckt werden, wenn vor Ablauf darum nachgesucht wird.
 
-###### § 29 Kosten; Begriff
+###### § 29 Kosten a) Begriff
 
 <sup>1</sup> Die Kosten bestehen aus Verfahrenskosten (Gebühren und Auslagen) und notwendigen Parteikosten (Kosten der Vertretung oder Verbeiständung durch Anwältinnen und Anwälte oder weitere vor Verwaltungsjustizbehörden zugelassene Vertretungen).
 
-###### § 30 Kostenvorschuss
+###### § 30 b) Kostenvorschuss
 
 <sup>1</sup> Die instruierende Behörde kann in Beschwerdeverfahren unter Ansetzung einer angemessenen Frist einen Anteil der mutmasslichen Verfahrenskosten als Kostenvorschuss erheben.
 
@@ -288,7 +293,7 @@ beschliesst:
 
 <sup>3</sup> Wird eine Expertise beantragt, kann die antragstellende Partei verpflichtet werden, für die mutmasslichen Kosten einen Vorschuss zu leisten.
 
-###### § 31 Verfahrenskosten
+###### § 31 c) Verfahrenskosten
 
 <sup>1</sup> Das erstinstanzliche Verwaltungsverfahren ist unentgeltlich; abweichende Bestimmungen sind vorbehalten.
 
@@ -298,7 +303,7 @@ beschliesst:
 
 <sup>4</sup> Zusatzaufwand, der durch das Verhalten einer Partei entstanden ist, kann dieser auferlegt werden. Die Kosten von Expertisen können in jeder Instanz den Parteien belastet werden, soweit ihr Interesse an der Sache dies rechtfertigt.
 
-###### § 32 Parteikosten
+###### § 32 d) Parteikosten
 
 <sup>1</sup> Im erstinstanzlichen Verwaltungsverfahren werden keine Parteikosten ersetzt; abweichende Bestimmungen bleiben vorbehalten.
 
@@ -306,7 +311,7 @@ beschliesst:
 
 <sup>3</sup> Wer sein Rechtsmittel zurückzieht oder auf andere Weise dafür sorgt, dass das Verfahren gegenstandslos wird, gilt als unterliegende Partei. Wird ein Verfahren ohne Zutun einer Partei gegenstandslos, sind die Parteikosten nach den abgeschätzten Prozessaussichten zu verlegen oder aus Billigkeitsgründen ganz oder teilweise dem Gemeinwesen zu belasten.
 
-###### § 33 Mehrere Parteien
+###### § 33 e) Mehrere Parteien
 
 <sup>1</sup> Haben mehrere Parteien dasselbe Begehren gestellt oder richtet sich dasselbe Verfahren gegen mehrere Parteien, tragen sie die ihnen auferlegten Verfahrens- und Parteikosten zu gleichen Teilen.
 
@@ -314,13 +319,15 @@ beschliesst:
 
 <sup>3</sup> Wo die Umstände es rechtfertigen, kann ganz oder teilweise die solidarische Haftbarkeit angeordnet werden.
 
-###### § 34 Unentgeltliche Rechtspflege
+###### § 34 f) Unentgeltliche Rechtspflege und Mediation \*
 
 <sup>1</sup> Auf Gesuch befreit die zuständige Behörde natürliche Personen von der Kosten- und Vorschusspflicht, wenn die Partei ihre Bedürftigkeit nachweist und das Begehren nicht aussichtslos erscheint.
 
 <sup>2</sup> Unter den gleichen Voraussetzungen kann einer Partei eine unentgeltliche Rechtsvertretung bestellt werden, wenn es die Schwere einer Massnahme oder die Rechtslage rechtfertigt und die Vertretung zur gehörigen Wahrung der Interessen der Partei notwendig ist.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen der Zivilprozessordnung.
+<sup>2<sup>bis</sup></sup> Auf gemeinsames Gesuch kann den Parteien nach den Bestimmungen des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EG ZPO) vom 23. März 2010[^2] eine unentgeltliche Mediation bewilligt werden. \*
+
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Zivilprozessrechts. \*
 
 ###### § 35 Erläuterung
 
@@ -522,7 +529,7 @@ beschliesst:
 
 <sup>1</sup> Die Beschwerde an das Versicherungsgericht ist in den vom Gesetz vorgesehenen Fällen zulässig.
 
-<sup>2</sup> Wenn das Verfahren nicht bundesrechtlich geregelt ist, richtet es sich nach den Art. 27–54 und 56–61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^2], im Übrigen nach den Regeln über das verwaltungsgerichtliche Beschwerdeverfahren. Sonderbestimmungen in anderen Erlassen bleiben vorbehalten.
+<sup>2</sup> Wenn das Verfahren nicht bundesrechtlich geregelt ist, richtet es sich nach den Art. 27–54 und 56–61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^3], im Übrigen nach den Regeln über das verwaltungsgerichtliche Beschwerdeverfahren. Sonderbestimmungen in anderen Erlassen bleiben vorbehalten.
 
 ## 4.3. Verwaltungsrechtliche Klagen
 
@@ -559,7 +566,7 @@ beschliesst:
 
 ###### § 63 Verweisung auf die Zivilprozessordnung
 
-<sup>1</sup> Im Übrigen kommen die Bestimmungen der Zivilprozessordnung sinngemäss zur Anwendung.
+<sup>1</sup> Im Übrigen kommen die Bestimmungen des Zivilprozessrechts sinngemäss zur Anwendung. \*
 
 ### 4.3.3. Klage an das Versicherungsgericht
 
@@ -569,7 +576,7 @@ beschliesst:
 
 <sup>2</sup> Das Versicherungsgericht kann der klagenden Partei mehr zusprechen, als sie verlangt hat.
 
-<sup>3</sup> Im Übrigen richtet sich das Verfahren unter Vorbehalt besonderer Bestimmungen nach der Zivilprozessordnung.
+<sup>3</sup> Im Übrigen richtet sich das Verfahren unter Vorbehalt besonderer Bestimmungen nach Zivilprozessrecht. \*
 
 ## 4.4. Wiederaufnahme
 
@@ -665,11 +672,11 @@ beschliesst:
 
 ###### § 78 Geld- und Sicherheitsleistungen
 
-<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide werden nach den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^3] vollstreckt. Sie stehen einschliesslich derjenigen der landeskirchlichen Organe gemäss Art. 80 Abs. 2 des Bundesgesetzes vollstreckbaren gerichtlichen Urteilen gleich.
+<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide werden nach den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^4] vollstreckt. Sie stehen einschliesslich derjenigen der landeskirchlichen Organe gemäss Art. 80 Abs. 2 des Bundesgesetzes vollstreckbaren gerichtlichen Urteilen gleich.
 
 ###### § 79 Vollstreckung von Klageentscheiden
 
-<sup>1</sup> Entscheide im verwaltungsrechtlichen Klageverfahren werden nach den Vorschriften der Zivilprozessordnung vollstreckt.
+<sup>1</sup> Entscheide im verwaltungsrechtlichen Klageverfahren werden nach den Vorschriften des Zivilprozessrechts vollstreckt. \*
 
 ###### § 80 Zwangsmittel
 
@@ -677,7 +684,7 @@ beschliesst:
 
 <sup>2</sup> Die Behörde hat sich bei der Vollstreckung des mildesten jeweils geeigneten Zwangsmittels zu bedienen; sie kann Dritte beauftragen und polizeiliche Hilfe in Anspruch nehmen.
 
-<sup>3</sup> Anstelle oder neben den in Absatz 1 genannten Zwangsmitteln kann die für den Fall des Ungehorsams vorgesehene Strafe angedroht werden. Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung gemäss Art. 292 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^4] angedroht werden.
+<sup>3</sup> Anstelle oder neben den in Absatz 1 genannten Zwangsmitteln kann die für den Fall des Ungehorsams vorgesehene Strafe angedroht werden. Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung gemäss Art. 292 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^5] angedroht werden.
 
 ###### § 81 Zwangsandrohung
 
@@ -723,7 +730,7 @@ i.V. Ommerli
 
 *Ablauf der Referendumsfrist: 9. Juni 2008*
 
-*Inkrafttreten: 1. Januar 2009*[^5]
+*Inkrafttreten: 1. Januar 2009*[^6]
 
 2008 S. 329
 
@@ -733,16 +740,47 @@ i.V. Ommerli
 |---|---|---|---|---|
 | 04.12.2007 | 01.01.2009 | Erlass | Erstfassung | 2008 S. 329 |
 | 10.03.2009 | 01.01.2010 | § 54 Abs. 2, lit. a) | geändert | 2009 S. 259 |
+| 23.03.2010 | 01.01.2011 | § 8 | Titel geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 13 Abs. 2, lit. b) | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 14 Abs. 3 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 14 Abs. 3, lit. a) | eingefügt | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 14 Abs. 3, lit. b) | eingefügt | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 14 Abs. 3, lit. c) | eingefügt | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 14 Abs. 3, lit. d) | eingefügt | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 24 Abs. 4 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 26 Abs. 3 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 34 | Titel geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 34 Abs. 2<sup>bis</sup> | eingefügt | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 34 Abs. 3 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 63 Abs. 1 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 64 Abs. 3 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 79 Abs. 1 | geändert | 2010/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2007 | 01.01.2009 | Erstfassung | 2008 S. 329 |
+| § 8 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
+| § 13 Abs. 2, lit. b) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 14 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 14 Abs. 3, lit. a) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 14 Abs. 3, lit. b) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 14 Abs. 3, lit. c) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 14 Abs. 3, lit. d) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 24 Abs. 4 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 26 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 34 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
+| § 34 Abs. 2<sup>bis</sup> | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 34 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 54 Abs. 2, lit. a) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 259 |
+| § 63 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 64 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 79 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 
-[^1]: SAR 221.100
-[^2]: SR 830.1
-[^3]: SR 281.1
-[^4]: SR 311.0
-[^5]: RRB vom 21. Mai 2008 (AGS 2008 S. 376)
+[^1]: SAR 231.200
+[^2]: SAR 221.200
+[^3]: SR 830.1
+[^4]: SR 281.1
+[^5]: SR 311.0
+[^6]: RRB vom 21. Mai 2008 (AGS 2008 S. 376)
