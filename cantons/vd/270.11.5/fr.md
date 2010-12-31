@@ -1,7636 +1,891 @@
 ---
 jurisdiction: "VD"
 number: "270.11.5"
-title: "TARIF des frais judiciaires en matière civile"
+title: "TARIF des frais judiciaires civils"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/105476/fr"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8661e62c-a24f-4eec-bd24-56618fb164f3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 04.12.1984, entrée en vigueur le 01.01.1985 - Etat au 01.04.2009 (en vigueur)
-
 TARIF
-des frais judiciaires en matière civile
+
+des frais judiciaires civils
+
 (TFJC)
 
-270.11.5
-
-du 4 décembre 1984
+du 28 septembre 2010
 
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
-vu l'article 8 de la loi d'organisation judiciaire du 12 décembre 1979
-vu l'article 90 du code de procédure civile du 14 décembre 1966
+vu l'article 96 du Code de procédure civile suisse[^1]
 
-A
+vu l'article 37 alinéa 1 du code de droit privé judiciaire vaudois[^2]
 
-B
+vu l'article 12 de la loi sur la juridiction en matière de bail[^3]
 
 arrête
 
-Partie I
-Art. 1
-1
+# Partie I Dispositions générales
 
-Objet du tarif
+###### Art. 1 Objet[^4]
 
-Le présent tarif détermine les frais dus pour l'administration de la justice civile.
+<sup>1</sup> Le présent tarif fixe les frais judiciaires dus pour l'administration de la justice civile et les émoluments de chancellerie.
 
-Art. 2
-1
-2
-3
+<sup>2</sup> Sont réservées les dispositions de droit fédéral et cantonal en matière de poursuite pour dettes et faillite et de registre du commerce.
 
-PRINCIPES GÉNÉRAUX
+###### Art. 2 Définitions
 
-Définitions
+<sup>1</sup> Les frais judiciaires comprennent les émoluments forfaitaires de conciliation et de décision, les frais d'administration des preuves, les frais de traduction et les frais de représentation de l'enfant (art. 95 al. 2 CPC[^1] ).
 
-Les frais comprennent les émoluments et les débours.
-Les émoluments couvrent les opérations des autorités et offices judiciaires.
-Les débours consistent dans les montants versés par ceux-ci à des tiers pour l'accomplissement de certaines opérations.
+<sup>2</sup> Les émoluments de chancellerie sont ceux perçus par les autorités judiciaires pour des opérations non comprises dans les frais judiciaires, qui sont requises à l'occasion ou en dehors d'une procédure.
 
-Art. 3
+###### Art. 3 Perception
 
-Dispositions réservées
+<sup>1</sup> Les autorités judiciaires prélèvent des frais judiciaires dans toutes les procédures dont la gratuité n'est pas prévue par la loi (art. 113, 114 et 119 al. 6 CPC[^1] ; art. 37 al. 3 CDPJ[^2] ; art. 12 LJB[^3] ).
 
-7, 17
+<sup>2</sup> La justice de paix est dispensée du paiement des frais judiciaires, de même que l'administration cantonale lorsqu'elle agit comme autorité cantonale compétente au sens de l'article 42 CC ou lorsqu'elle intervient dans les cas prévus à l'article 17 alinéa 1 CDPJ.
 
-1
+<sup>3</sup> Les émoluments de chancellerie sont perçus dans toutes les procédures, y compris dans les procédures gratuites.
 
-Sont réservées les dispositions fédérales et cantonales fixant les frais ou en exonérant le justiciable, notamment en matière
-de poursuite pour dettes et faillite, de contentieux des assurances-sociales, de litiges relatifs aux assurances
-complémentaires à l'assurance-maladie sociale, de conflits du travail ou relevant de la loi sur l'égalité, de registre des
-régimes matrimoniaux et de registre du commerce.
-Art. 4
+###### Art. 4 Fixation de l'émolument forfaitaire
 
-Charge des frais
+<sup>1</sup> L'émolument forfaitaire de conciliation et de décision est fixé en fonction de la valeur litigieuse, de la nature, de l'ampleur et de la difficulté de la cause. Il est arrondi au franc inférieur.
 
-22
+<sup>2</sup> La valeur litigieuse est calculée conformément aux articles 91 à 94 CPC[^1] .
 
-1
+<sup>3</sup> Il est tenu compte de l'augmentation des conclusions.
 
-Sauf disposition contraire, les frais sont dus par chaque partie pour les opérations qu'elle requiert ou qui sont ordonnées
-pour l'examen de sa cause.
-2
-3
+<sup>4</sup> La réduction des conclusions est prise en compte si elle intervient avant la première audience ou la décision de suppression de celle-ci.
 
-Est réservé le droit de la partie d'en obtenir le remboursement par sa partie adverse au titre de dépens.
-Le ministère public et la justice de paix sont dispensés du paiement des frais de justice.
+<sup>5</sup> Lorque plusieurs causes de réduction de l'émolument peuvent être appliquées, elles sont prises en compte selon l'ordre dans lequel elles interviennent au procès.
 
-4
+###### Art. 5 Jugement après annulation
 
-Les héritiers d’une partie décédée répondent solidairement des frais dus par celle-ci, dans la mesure où ces frais sont
-antérieurs au décès.
-Art. 5
+<sup>1</sup> Pour le jugement d'une cause renvoyée ensuite d'un arrêt du Tribunal fédéral ou du Tribunal cantonal, il n'est pas perçu de nouvel émolument forfaitaire de décision.
 
-Pluralité de personnes
+<sup>2</sup> Des frais sont perçus pour l'administration de nouvelles preuves.
 
-1
+###### Art. 6 Majoration et réduction de l'émolument
 
-Plusieurs personnes sont considérées comme une seule partie lorsqu'elles accomplissent ensemble un acte de procédure;
-elles répondent alors solidairement des frais de justice.
-2
+<sup>1</sup> Lorsqu'une cause impose un travail particulièrement important, le juge peut augmenter l'émolument forfaitaire de conciliation et de décision sans dépasser le triple du maximum prévu.
 
-En cas de jonction de causes, cette règle s'applique aux opérations qui lui sont postérieures. En cas de division de cause,
-elle reste applicable aux opérations antérieures.
-Art. 6
+<sup>2</sup> Lorsqu'une cause est introduite sur la base d'une clause attributive de for et qu'aucune des parties n'a son domicile ou son siège en Suisse ni n'est un citoyen suisse domicilié à l'étranger, les émoluments forfaitaires de conciliation et de décision sont doublés.
 
-1
+<sup>3</sup> L'émolument peut être réduit si des motifs d'équité l'exigent.
 
-Montant de l'émolument
-a) Selon la valeur
-aa) Principe
+###### Art. 7 Règle générale supplétive
 
-Lorsqu'un émolument est fixé d'après la valeur litigieuse, celle-ci se détermine, sous réserve de dispositions spéciales :
-
-
+<sup>1</sup> Pour les causes ou opérations non prévues par le présent tarif, le juge applique celui-ci par analogie.
 
-en première instance, pour toutes les parties, par l'addition de leurs conclusions, à moins que celles-ci ne
-s'excluent ;
-en seconde instance, pour chaque recourant, par le montant de ses prétentions qui restent litigieuses.
+<sup>2</sup> Il motive brièvement sa décision.
 
-270.11.5
+###### Art. 8 Notion de partie
 
-T. frais judiciaires en matière civile
+<sup>1</sup> Plusieurs personnes sont considérées comme une seule partie au sens du présent tarif lorsqu'elles accomplissent ensemble un acte de procédure.
 
-2
+###### Art. 9 Avance des frais judiciaires
 
-Lorsqu'un recours ne porte que sur des dépens, le montant des dépens contesté, le cas échéant supputé, tient lieu de valeur
-litigieuse.
-Art. 7
-1
+<sup>1</sup> La partie qui saisit l'autorité judiciaire par une requête, par une demande ou par une demande reconventionnelle doit fournir une avance d'un montant correspondant à la totalité de l'émolument de conciliation, respectivement de décision prévu pour ses conclusions.
 
-ab) Modification des conclusions
+<sup>2</sup> En cas d'admission d'une requête d'intervention principale ou d'appel en cause, la partie requérante avance l'émolument de décision au fond prévu pour ses conclusions, mais au minimum l'émolument de partie supplémentaire prévu pour ladite décision.
 
-Il est tenu compte de l'augmentation des conclusions.
+<sup>3</sup> En cas d'admission d'une requête d'intervention accessoire, la partie requérante avance l'émolument de partie supplémentaire prévu pour la décision au fond.
 
-2
+<sup>4</sup> L'avance des frais de l'administration des preuves est régie par l'article 102 CPC[^1] .
 
-Il n'est tenu compte de leur réduction que si celle-ci intervient avant l'audience préliminaire, la suppression de cette
-audience ou la première audience en procédure sommaire.
-Art. 8
+<sup>5</sup> Lorsque le juge applique la maxime inquisitoire limitée, il peut requérir l'avance des frais d'administration des preuves.
 
-ac) Appréciation de la valeur
+<sup>6</sup> La décision du juge accordant l'assistance judiciaire tient lieu d'avance pour les opérations et montants qui y sont indiqués.
 
-1
+<sup>7</sup> Lorsqu'un ou plusieurs consorts sont au bénéfice de l'assistance judiciaire, les autres doivent faire une avance de frais calculée en proportion du nombre total des consorts.
 
-Lorsque les conclusions ne sont pas chiffrées, ne le sont qu'en partie ou ne permettraient de déterminer la valeur litigieuse
-que moyennant des calculs trop complexes, le juge apprécie l'émolument dans les limites précisées par le tarif.
-2
+###### Art. 10 Réduction et dispense de l'avance de frais
 
-Lorsque l'émolument est fixé d'après la valeur d'un patrimoine, on se réfère à la valeur en compte à la fin de l'exercice ou,
-à défaut, au capital intéressé.
-Art. 9
+<sup>1</sup> Le juge peut renoncer à exiger tout ou partie de l'avance de frais si des motifs d'équité le justifient.
 
-b) Autres cas
+###### Art. 11 Fin de la procédure avant l'avance de frais
 
-1
+<sup>1</sup> Si une cause est rayée du rôle faute d'avance de frais ou avant qu'une avance de frais ait été effectuée, il n'est pas perçu d'émolument.
 
-Lorsque l'émolument n'est pas fixé d'après la valeur litigieuse, le juge en détermine le montant, dans les limites précisées
-par le tarif, en tenant compte des difficultés et de l'ampleur des opérations requises ainsi que de l'intérêt des parties à la
-cause.
-Art. 10
+###### Art. 12 Décision sur les frais
 
-Majoration de l'émolument
-a) Nature de la cause
+<sup>1</sup> Le tribunal statue sur les frais et leur répartition conformément au Code de procédure civile suisse[^1] (art. 104 à 112).
 
-6
+###### Art. 13 Liste de frais
 
-1
+<sup>1</sup> Le décompte définitif des frais judiciaires est porté sur une liste de frais indiquant le montant des avances, des émoluments et des frais, avec référence aux dispositions du présent tarif, ainsi que le solde dû par l'office ou la partie.
 
-Lorsqu'une cause impose un travail particulièrement important, et pour autant que la situation des parties le permette, le
-juge peut augmenter l'émolument, mais sans dépasser le triple du maximum prévu.
-Art. 11
+<sup>2</sup> Un exemplaire de la liste est joint au jugement ou à la décision.
 
-b) Parties à l'étranger
+###### Art. 14 Recouvrement des frais
 
-1
+<sup>1</sup> La liste de frais définitive est assimilée à une décision judiciaire (art. 80 LP[^5] ).
 
-Lorsque le for n'est pas dans le canton et qu'aucune des parties n'y a son domicile ou son siège ni n'est un citoyen suisse
-domicilié à l'étranger, le juge saisi détermine librement l'émolument sans être limité par les maximums fixés et tient compte
-notamment du coût effectif du travail imposé aux magistrats et fonctionnaires coopérant au règlement de l'affaire.
-Art. 12
+<sup>2</sup> Les greffiers des tribunaux et des justices de paix ont qualité pour poursuivre les débiteurs au nom de l'Etat.
 
-Réduction de l'émolument
+# Partie II Emoluments
 
-1
+## Titre I Conciliation
 
-Lorsque la procédure consécutive à l'introduction d'une cause manifestement mal fondée dans son principe ou dans le
-montant de ses conclusions entraînerait pour le défendeur le paiement d'émoluments disproportionnés avec l'ampleur des
-opérations, et que le recouvrement de dépens contre le demandeur apparaît incertain, le juge peut réduire l'émolument.
-Art. 12a
+###### Art. 15 Litiges patrimoniaux
 
-Restitution partielle de l'émolument
+<sup>1</sup> L'émolument forfaitaire de conciliation est fixé en principe comme il suit :
 
-1
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 2'000 francs : | 150 francs |
+| - de 2'001 à 5'000 francs : | 210 francs |
+| - de 5'001 à 10'000 francs : | 300 francs |
+| - de 10'001 à 30'000 francs : | 360 francs |
+| - de 30'001 à 100'000 francs : | 900 francs |
+| - 100'001 francs et plus : | 1'200 francs plus 0,25% de la valeur qui dépasse 500'000 francs, mais au maximum 5'000 francs. |
 
-9
-A
+###### Art. 16 Litiges non patrimoniaux
 
-Lorsque aucune partie ne requiert la motivation d'une décision (art. 117a OJV) , le tiers des émoluments perçus pour
-cette décision est restitué.
-Art. 13
+<sup>1</sup> Dans les litiges non patrimoniaux, l'émolument de conciliation est fixé entre 150 et 5'000 francs.
 
-Avance des frais
-a) Principe
+###### Art. 17 Réduction de l'émolument[^6]
 
-13
+<sup>1</sup> Si la procédure prend fin avant l'audience de conciliation, l'émolument forfaitaire est réduit d'un tiers.
 
-1
+## Titre II Procédure ordinaire
 
-La partie qui requiert une opération doit faire l'avance des frais dans le délai fixé, faute de quoi elle est déchue du droit à
-l'exécution de l'opération ou du droit d'en requérir d'autres.
-2
+###### Art. 18 Litiges patrimoniaux
 
-En particulier, la partie qui ne fait pas l'avance de frais requise pour une audience y sera considérée comme défaillante.
+<sup>1</sup> L'émolument forfaitaire de décision pour une contestation patrimoniale en procédure ordinaire est fixé en principe comme il suit :
 
-3
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 30'000 francs : | 3'750 francs |
+| - de 30'001 à 100'000 francs : | 7'000 francs |
+| - de 100'001 à 250'000 francs : | 9'500 francs |
+| - de 250'001 à 500'000 francs : | 11'500 francs |
+| - 500'001 francs et plus : | 15'500 francs, plus 1,5% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 300'000 francs. |
 
-La production d'une décision du Bureau de l'assistance judiciaire tient lieu d'avance pour les opérations et montants qui y
-sont indiqués.
-4
+###### Art. 19 Litiges patrimoniaux à plus de deux parties
 
-Lorsqu'un ou plusieurs consorts sont au bénéfice de l'assistance judiciaire, les autres doivent faire une avance de frais
-calculée en proportion du nombre total des consorts.
-Art. 14
-1
+<sup>1</sup> Lorsque le procès met en cause plus de deux parties, l'émolument forfaitaire de décision est majoré, par partie supplémentaire, comme il suit :
 
-b) Exception
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 30'000 francs : | 1'875 francs |
+| - de 30'001 à 100'000 francs : | 3'500 francs |
+| - de 100'001 à 250'000 francs : | 4'750 francs |
+| - de 250'001 à 500'000 francs : | 5'750 francs |
+| - 500'001 francs et plus : | 7'750 francs, plus 0,75% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 150'000 francs. |
 
-Il n'est pas demandé d'avance de frais dans les procédures ouvertes d'office ou sur dénonciation d'une autorité en matière
-de protection des enfants, d'interdiction civile et de privation de liberté à des fins d'assistance.
+###### Art. 20 Tribunal des baux
 
-270.11.5
+<sup>1</sup> L'émolument forfaitaire de décision pour une contestation en procédure ordinaire devant le Tribunal des baux en matière de bail commercial est fixé en principe comme il suit :
 
-Procédure civile en général
-2
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 30'000 à 100'000 francs : | 4'000 francs |
+| - de 100'001 à 250'000 francs : | 7'500 francs |
+| - de 250'001 à 500'000 francs : | 8'000 francs |
+| - 500'001 francs et plus : | 8'000 francs, plus 1,5% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 150'000 francs. |
 
-Pour les autres procédures de privation de liberté à des fins d'assistance et de mainlevée de cette mesure, il n'est pas non
-A
-plus demandé d'avance, sauf dans le cas de recours répétés et abusifs (art. 398 h, al. 3, CPC ).
-3
+<sup>2</sup> Lorsque le procès met en cause plus de deux parties, l'émolument forfaitaire de décision est majoré, par partie supplémentaire, comme il suit :
 
-En outre, le juge peut renoncer à demander une avance de frais lorsque des motifs d'équité ou d'autres circonstances
-particulières le justifient.
-Art. 15
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 30'000 à 100'000 francs : | 2'000 francs |
+| - de 100'001 à 250'000 francs : | 3'500 francs |
+| - de 250'001 à 500'000 francs : | 4'000 francs |
+| - 500'001 francs et plus : | 4'000 francs, plus 0,75% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 75'000 francs. |
 
-c) Après annulation
+<sup>3</sup> Lorsque la ou les audiences sont tenues par le président du Tribunal des baux siégeant seul en application de l'article 6 alinéa 3 LJB[^3] , l'émolument est réduit d'un tiers.
 
-2
+###### Art. 21 Litiges non patrimoniaux
 
-1
+<sup>1</sup> Dans les litiges non patrimoniaux, l'émolument forfaitaire de décision est fixé entre 3'750 et 300'000 francs.
 
-Pour le jugement d'une cause renvoyée ensuite d'un arrêt du Tribunal fédéral ou du Tribunal cantonal, il n'est pas perçu de
-nouvel émolument.
-2
+###### Art. 22 Réduction de l'émolument
 
-Des débours sont perçus pour l'administration de nouvelles preuves.
+<sup>1</sup> Si le procès prend fin pour une des causes prévues aux articles 241 et 242 CPC[^1] au plus tard à la première audience, l'émolument de décision est réduit des trois quarts.
 
-Art. 16
+<sup>2</sup> Si le procès prend fin pour une de ces causes après la première audience et au plus tard à l'audience des plaidoiries finales, l'émolument de décision est réduit d'un tiers.
 
-d) Montant
+<sup>3</sup> Si le procès prend fin par une décision au sens des articles 59 et 61 CPC, l'émolument de décision est réduit des deux tiers si la décision intervient avant la première audience, d'un tiers ensuite.
 
-1
+<sup>4</sup> Si le procès prend fin par une décision au sens de l'article 223 alinéa 2 CPC, l'émolument de décision est réduit des deux tiers.
 
-Le montant de l'avance de frais demandée est déterminé d'après les émoluments et débours qui paraissent devoir être
-perçus.
-2
+<sup>5</sup> Si le procès prend fin par une décision sur une question préjudicielle (art. 125 let. a CPC), l'émolument de décision est réduit d'un tiers.
 
-L'office indique par écrit ce montant et le délai de versement à la partie; cet avis peut figurer dans un exploit ou une autre
-communication de l'office.
-Art. 17
-1
+<sup>6</sup> Si les parties renoncent aux débats principaux (art. 233 CPC), l'émolument de décision est réduit de moitié.
 
-Si une cause est rayée du rôle faute d'avance de frais, il n'est pas perçu d'émolument de radiation.
+<sup>7</sup> Si la motivation du jugement n'est pas demandée, l'émolument est réduit d'un cinquième.
 
-Art. 18
-1
-2
+<sup>8</sup> Pour les causes dont la valeur litigieuse est supérieure à 500'000 francs, l'émolument peut être réduit en tenant compte de la complexité de l'affaire et des travaux accomplis par la cour et le greffe.
 
-e) Omission
+<sup>9</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
 
-Décision sur les frais
+<sup>10</sup> Sous réserve de réglementation contraire, cette disposition s'applique aux procédures des titres V et VII régies par la procédure ordinaire.
 
-La décision sur les frais est prise au moment de la décision au fond ou sur l'opération requise.
-Le juge l'indique dans ladite décision ou dans le dispositif de son jugement.
+## Titre III Procédure simplifiée
 
-3
+###### Art. 23 Litiges patrimoniaux
 
-Lorsqu'il applique une disposition spéciale permettant de majorer l'émolument ordinaire ou de s'en écarter, le juge
-l'indique et motive brièvement sa décision.
-Art. 19
+<sup>1</sup> L'émolument forfaitaire de décision pour une contestation patrimoniale en procédure simplifiée est fixé en principe comme il suit :
 
-Coupon ou liste
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 2'000 francs : | 360 francs |
+| - de 2'001 à 5'000 francs : | 750 francs |
+| - de 5'001 à 10'000 francs : | 900 francs |
+| - de 10'001 à 30'000 francs : | 2'100 francs |
+| - de 30'001 à 100'000 francs : | 5'000 francs |
+| - de 100'001 à 250'000 francs : | 7'000 francs |
+| - de 250'001 à 500'000 francs : | 8'500 francs |
+| - 500'001 francs et plus : | 11'500 francs, plus 1,5% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 200'000 francs. |
 
-1
+###### Art. 24 Litiges patrimoniaux à plus de deux parties
 
-Le décompte définitif des émoluments et des débours est porté sur un coupon ou sur une liste de frais établi en deux
-exemplaires, indiquant le montant des avances, des émoluments et des débours, avec référence aux dispositions du présent
-tarif, ainsi que le solde dû par l'office ou par la partie.
-2
+<sup>1</sup> Lorsque le procès met en cause plus de deux parties, l'émolument forfaitaire de décision est majoré, par partie supplémentaire, comme il suit:
 
-Les textes de ces coupons et listes sont arrêtés par le Tribunal cantonal.
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 2'000 francs : | 180 francs |
+| - de 2'001 à 5'000 francs : | 375 francs |
+| - de 5'001 à 10'000 francs : | 450 francs |
+| - de 10'001 à 30'000 francs : | 1'050 francs |
+| - de 30'001 à 100'000 francs : | 2'500 francs |
+| - de 100'001 à 250'000 francs : | 3'500 francs |
+| - de 250'001 à 500'000 francs : | 4'250 francs |
+| - 500'001 francs et plus : | 5'750 francs, plus 0,75% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 100'000 francs. |
 
-Art. 20
-1
+###### Art. 25 Tribunal des baux
 
-Un exemplaire du coupon ou de la liste est joint au jugement ou à la décision notifié ou communiqué à la partie.
+<sup>1</sup> L'émolument forfaitaire de décision pour une contestation en procédure simplifiée devant le Tribunal des baux en matière de bail commercial est fixé en principe comme il suit :
 
-2
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 2'000 francs : | 300 francs |
+| - de 2'001 à 5'000 francs : | 600 francs |
+| - de 5'001 à 10'000 francs : | 800 francs |
+| - de 10'001 à 30'000 francs : | 1'500 francs |
+| - de 30'001 à 100'000 francs : | 3'000 francs |
+| - de 100'001 à 250'000 francs : | 5'000 francs |
+| - de 250'001 à 500'000 francs : | 6'000 francs |
+| - 500'001 francs et plus : | 6'000 francs, plus 1,5% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 150'000 francs. |
 
-Cette disposition s'applique aussi dans les cas où les frais sont supportés par l'Etat sous réserve de son recours contre la
-partie.
-Art. 21
+<sup>2</sup> Lorsque le procès met en cause plus de deux parties, l'émolument forfaitaire de décision est majoré, par partie supplémentaire, comme il suit :
 
-17
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 2'000 francs : | 150 francs |
+| - de 2'001 à 5'000 francs : | 300 francs |
+| - de 5'001 à 10'000 francs : | 400 francs |
+| - de 10'001 à 30'000 francs : | 750 francs |
+| - de 30'001 à 100'000 francs : | 1'500 francs |
+| - de 100'001 à 250'000 francs : | 2'500 francs |
+| - de 250'001 à 500'000 francs : | 3'000 francs |
+| - 500'001 francs et plus : | 3'000 francs, plus 0,75% de la valeur litigieuse dépassant 500'000 francs, mais au maximum 75'000 francs. |
 
-Recours
-a) Principe
+<sup>3</sup> Dans les contestations relevant des chapitres II et III du Titre huitième du Code des obligations[^7] , l'émolument est réduit d'un cinquième, sauf à l'égard de la partie téméraire.
 
-1
+<sup>4</sup> Lorsque la ou les audiences sont tenues par le président du Tribunal des baux siégeant seul en application de l'article 6 alinéa 3 LJB[^3] , l'émolument est réduit d'un tiers.
 
-Toute décision de première instance sur les frais, y compris celle qui est prise en vertu de l'ordonnance sur les émoluments
-A
-perçus en application de la loi fédérale sur la poursuite pour dettes et la faillite ou en vertu de la législation sur les conflits
-B
-du travail , peut faire l'objet d'un recours au Tribunal cantonal.
-Art. 22
+###### Art. 26 Litiges non patrimoniaux
 
-b) Procédure
+<sup>1</sup> Dans les litiges non patrimoniaux, l'émolument forfaitaire de décision est fixé entre 360 et 200'000 francs.
 
-1
+###### Art. 27 Réduction de l'émolument
 
-Le recours sur les frais doit être formé avec le recours sur le fond ou sur les dépens si un tel recours est interjeté. L'arrêt
-sur les frais est alors rendu par la cour compétente sur le fond ou sur les dépens.
-Art. 23
-1
+<sup>1</sup> Si le procès prend fin pour une des causes prévues aux articles 241 et 242 CPC[^1] avant qu'une audience ait été tenue, l'émolument de décision est réduit des trois quarts.
 
-Lorsqu'il n'y a pas de recours sur le fond ou sur les dépens, le recours s'exerce dans les dix jours dès la communication du
-montant des frais, par déclaration écrite et signée indiquant les points sur lesquels la décision est critiquée.
-2
-3
+<sup>2</sup> Si le procès prend fin pour une de ces causes lors de l'audience de débats ou ultérieurement, l'émolument de décision est réduit d'un tiers.
 
-Il n'y a pas d'échange d'écriture ni de plaidoirie.
-Le président du Tribunal cantonal statue à huis clos.
+<sup>3</sup> Si le procès prend fin par une décision au sens des articles 59 et 61 CPC, l'émolument de décision est réduit des deux tiers si la décision intervient avant l'audience de débats, d'un tiers ensuite.
 
-270.11.5
+<sup>4</sup> Si le procès prend fin par une décision au sens de l'articles 223 alinéa 2 CPC, l'émolument de décision est réduit des deux tiers.
 
-T. frais judiciaires en matière civile
+<sup>5</sup> Si le procès prend fin par une décision sur une question préjudicielle (art.125 let. a CPC), l'émolument de décision est réduit d'un tiers.
 
-Art. 24
-1
+<sup>6</sup> Si la motivation du jugement n'est pas demandée, l'émolument est réduit d'un cinquième.
 
-La juridiction saisie du recours peut provoquer des explications de la partie ou du juge.
+<sup>7</sup> Pour les causes dont la valeur litigieuse est supérieure à 500'000 francs, l'émolument peut être réduit en tenant compte de la complexité de l'affaire et des travaux accomplis par la cour et le greffe.
 
-Art. 25
+<sup>8</sup> Sous réserve de réglementation contraire, cette disposition s'applique aux procédures des titres V et VII régies par la procédure simplifiée.
 
-c) Arrêt
+## Titre IV Procédure sommaire
 
-1
+###### Art. 28 Fixation de l'émolument
 
-La juridiction saisie maintient ou réforme la décision, ne statuant cependant que dans les limites de l'abus du pouvoir
-d'appréciation lorsque le juge ou l'office était fondé à fixer l'émolument selon son appréciation.
-Art. 26
+<sup>1</sup> L'émolument forfaitaire de décision pour les contestations en procédure sommaire est fixé en principe comme il suit :
 
-Modification d'office
+| Autorité compétente | Emolument |
+|---|---|
+| - Juge de paix : | de 150 à 800 francs |
+| - Président et tribunal d'arrondissement : | de 300 à 1'600 francs |
+| - Président et Tribunal des baux (bail commercial) : | de 300 à 1'600 francs |
+| - Chambre patrimoniale cantonale et Cour civile : | de 900 à 3'000 francs. |
 
-1
+###### Art. 29 Réduction de l'émolument
 
-Les cours du Tribunal cantonal saisies d'un recours sur le fond ou sur les dépens peuvent modifier d'office une décision
-sur les frais.
-2
+<sup>1</sup> Si le procès prend fin pour une des causes prévues aux articles 241 et 242 CPC[^1] , l'émolument est réduit des trois quarts si la fin du procès intervient avant l'audience et de la moitié si celle-ci intervient à l'audience.
 
-Elles ne peuvent cependant le faire au détriment d'une partie qu'après avoir donné à celle-ci l'occasion de se déterminer.
+<sup>2</sup> Si le procès prend fin par une décision au sens des articles 59 et 61 CPC, l'émolument de décision est réduit des deux tiers si la décision intervient avant l'audience, d'un tiers ensuite.
 
-Art. 27
-1
-2
+<sup>3</sup> En dehors de ces cas, l'émolument est réduit d'un tiers lorsque le juge statue sans audience.
 
-Recouvrement des frais
-A
+<sup>4</sup> Si la motivation de la décision n'est pas demandée, l'émolument est réduit d'un cinquième.
 
-Le coupon ou la liste de frais définitifs est assimilé à une décision judiciaire (art. 80 LP ).
-Les greffiers des tribunaux ont qualité pour poursuivre les débiteurs au nom de l'Etat.
+<sup>5</sup> Sous réserve de réglementation contraire, cette disposition s'applique aux procédures des titres V et VII régies par la procédure sommaire.
 
-3
+###### Art. 30 Mémoire préventif et mesures superprovisionnelles
 
-Les juges et les greffiers de paix sont légitimés à exercer des poursuites en paiement des frais dus aux juges, greffiers,
-huissiers et justices de paix.
+<sup>1</sup> L'émolument forfaitaire pour le dépôt d'un mémoire préventif ou des mesures superprovisionnelles est fixé comme il suit :
 
-Partie II
+| Autorité compétente | Emolument |
+|---|---|
+| - Juge de paix : | 100 francs |
+| - Président et tribunal d'arrondissement : | 200 francs |
+| - Président et Tribunal des baux (bail commercial) : | 200 francs |
+| - Chambre patrimoniale cantonale et Cour civile : | 350 francs. |
 
-ÉMOLUMENTS
+###### Art. 31 Mesures provisionnelles, preuve à futur
 
-TITRE I
+<sup>1</sup> En dérogation à l'article 6, lorsque la cause impose un travail particulièrement important, le juge peut augmenter l'émolument des mesures provisionnelles jusqu'à concurrence de 5'000 francs dans les causes de la compétence du président ou du tribunal d'arrondissement et du président ou du Tribunal des baux et jusqu'à concurrence de 30'000 francs dans les causes de la compétence de la Chambre patrimoniale cantonale ou de la Cour civile.
 
-ÉMOLUMENTS COMMUNS
+## Titre V Procédures spéciales
 
-Art. 28
+### Chapitre I Règle commune
 
-Interprétation
+###### Art. 32 Modération
 
-1
+<sup>1</sup> L'émolument forfaitaire pour la modération d'une note d'honoraires d'avocat ou d'agent d'affaires breveté est de 100 francs plus 2% du montant arrêté.
 
-Pour une demande d'interprétation d'un jugement ou d'un arrêt, il peut être perçu un émolument dont le maximum est celui
-qui est prévu pour le recours contre un tel jugement ou pour un tel arrêt.
-Art. 29
+### Chapitre II Procédures devant le tribunal d'arrondissement et le président du tribunal d'arrondissement
 
-Modération
+###### Art. 33 Tribunaux d'expropriation
 
-6
+<sup>1</sup> L'expropriant paie, quel que soit le nombre d'expropriés, un émolument de décision de 1'200 francs auquel s'ajoute 0,5% de la valeur litigieuse, mais au maximum 30'000 francs.
 
-1
+<sup>2</sup> La valeur litigieuse est la somme des montants alloués à titre d'indemnité ou de contribution de plus-value.
 
-Pour la modération d'une note d'honoraires d'avocat ou d'agent d'affaires breveté, la partie requérante paie un émolument
-de 20 francs augmenté de 1 % du montant arrêté.
-Art. 30
+<sup>3</sup> Le même émolument est dû lorsque le président statue seul.
 
-Garde de valeurs
+<sup>4</sup> Les rétributions versées aux assesseurs et au secrétaire s'ajoutent à l'émolument.
 
-6
+<sup>5</sup> Le juge arrête ces rétributions selon le tarif applicable aux juges suppléants du Tribunal cantonal. Les frais de transport s'y ajoutent, ainsi que, le cas échéant, une rétribution supplémentaire pour l'étude de la procédure ou des travaux spéciaux.
 
-1
+###### Art. 34 Réduction de l'émolument dans les procédures d'expropriation
 
-Pour la garde de numéraire, de titres et autres choses mobilières, la partie qui opère le dépôt doit, sans préjudice de ses
-prétentions récursoires contre des tiers, un émolument de 12 francs augmenté de 1°/oo de la valeur de l'objet déposé au
-moment où le dépôt est opéré.
-2
-3
-4
+<sup>1</sup> En cas de transaction, l'émolument est réduit des trois quarts, mais au minimum à 150 francs, si la transaction intervient avant l'audience de jugement et à la moitié, mais au minimum à 300 francs, si la transaction intervient ultérieurement.
 
-L'émolument est doublé si le dépôt dure plus de deux ans.
-Il ne peut toutefois dépasser 600 francs.
-La garde de titres produits comme moyens de preuve dans une procédure n'est pas soumise à cet émolument.
+<sup>2</sup> L'émolument est calculé pour chaque transaction d'après la somme des prétentions reconnues à titre d'indemnité ou de contribution de plus-value.
 
-Art. 31
-1
-2
+<sup>3</sup> En cas de renonciation à l'expropriation avant la clôture des débats, le président fixe librement l'émolument, qui ne peut dépasser 9'000 francs.
 
-Règle générale supplétive
+###### Art. 35 Président du tribunal assisté d'experts-arbitres
 
-Pour les causes ou opérations non prévues par le présent tarif, le juge applique celui-ci par analogie.
-Il motive brièvement sa décision.
+<sup>1</sup> L'émolument forfaitaire de décision est fixé à 900 francs plus 1% de la valeur litigieuse, mais au maximum 60'000 francs.
 
-TITRE II
+<sup>2</sup> Les rétributions versées aux experts-arbitres s'ajoutent à l'émolument.
 
-JURIDICTIONS DE PREMIÈRE INSTANCE
+<sup>3</sup> L'article 33 alinéa 5 est applicable.
 
-Chapitre I
+###### Art. 36 Procès en partage[^8]
 
-Juges et justices de paix
+<sup>1</sup> L'émolument forfaitaire de décision pour un procès en partage est celui qui est dû pour une contestation en procédure simplifiée, mais au maximum 25'000 francs.
 
-SECTION I
+<sup>2</sup> Il n'y a pas de majoration de l'émolument lorsque le procès met en cause plus de deux parties.
 
-RÈGLES GÉNÉRALES
+### Chapitre III Procédures devant le juge de paix
 
-Art. 32
-1
+###### Art. 37 Bornage
 
-Teneur de l'émolument
+<sup>1</sup> L'émolument forfaitaire de décision en matière de bornage est celui de la procédure sommaire.
 
-20
+<sup>2</sup> L'indemnisation des ingénieurs géomètres s'ajoute à l'émolument.
 
-Les émoluments du présent chapitre sont globaux et couvrent toutes les opérations de l'affaire, débours compris.
+<sup>3</sup> L'article 33 alinéa 5 est applicable.
 
-270.11.5
+###### Art. 38 Enchères publiques
 
-Procédure civile en général
-2
+<sup>1</sup> Pour un constat ou une ordonnance de vente aux enchères, le requérant paie un émolument de 100 francs.
 
-Toutefois, lorsque la communication ou la notification d'un acte doit être faite ou tentée plusieurs fois ou à plusieurs
-adresses, les débours supplémentaires de cette communication ou de cette notification sont ajoutés à l'émolument; il en est
-de même des frais de publication.
-Art. 33
+<sup>2</sup> L'émolument est de 50 francs par demi-heure ou fraction de demi-heure pour la tenue d'une vente aux enchères.
 
-20, 22
+###### Art. 39 Mise à ban, objets trouvés, testament oral
 
-1
+<sup>1</sup> Le requérant paie :
 
-Pour les causes et décisions non prévues dans le présent tarif, il est dû un émolument unique de 50 à 500 francs pour
-l’ensemble des opérations.
-Art. 34
-Art. 35
-Art. 36
-Art. 37
-Art. 38
+- a. pour un prononcé de mise à ban, un émolument de 100 à 300 francs ;
+- b. pour les ordonnances de publication, la remise ou la restitution d'un objet trouvé, un émolument de 300 à 1'000 francs ;
+- c. pour un prononcé en cas de contestation sur les frais et sur les gratifications, un émolument de 300 à 1'000 francs ;
+- d. pour recevoir le dépôt de l'écrit constatant la teneur d'un testament oral ou dresser procès-verbal de la déclaration des témoins, un émolument de 100 francs.
 
-2
+###### Art. 40 Inventaires
 
-…
+<sup>1</sup> Pour l'établissement des inventaires prévus aux articles 490, 534, 553, 763 et 776 CC , la partie requérante paie, le cas échéant les intéressés si la mesure est ordonnée d'office, un émolument de base de 200 francs augmenté de 1 o/oo de l'actif net inventorié de la succession ou de l'usufruit ou du droit d'habitation, mais 1'000 francs au maximum.
 
-20
+<sup>2</sup> Cette disposition n'est applicable que dans les cas où l'inventaire civil peut être facturé (art. 117 al. 3 CDPJ[^2] ).
 
-5, 8, 14, 15, 20
+<sup>3</sup> Pour la désignation et la mise en œuvre d'un expert chargé de l'estimation des biens successoraux, la partie requérante paie un émolument de 200 francs.
 
-…
+###### Art. 41 Succession ab intestat
 
-15, 20
+<sup>1</sup> Pour une procédure de dévolution successorale relative à des héritiers de la première parentèle, toutes opérations comprises à l'exception des mesures de sûreté et de la remise du certificat d'héritier, l'émolument est fixé entre 200 et 400 francs.
 
-5, 20
+<sup>2</sup> Pour des héritiers de la deuxième parentèle, l'émolument est fixé entre 400 et 700 francs.
 
-Art. 39
-1
+<sup>3</sup> Pour les héritiers de la troisième parentèle, l'émolument est fixé entre 700 et 1'000 francs.
 
-…
+<sup>4</sup> Si la succession est dénuée de biens, l'émolument est réduit à 100 francs.
 
-…
-…
-Défaut de toutes les parties
+###### Art. 42 Succession testamentaire
 
-20, 22
+<sup>1</sup> Pour une dévolution successorale testamentaire, toutes opérations comprises à l'exception des mesures de sûretés et de la remise du certificat d'héritier, l'émolument est fixé entre 400 et 1'200 francs.
 
-Lorsque toutes les parties font défaut à une audience, celles-ci sont condamnées solidairement à payer :
-
-
+###### Art. 43 Mesures successorales conservatoires
 
-en procédure sommaire ou de mesures provisionnelles : 80 francs
-en procédure ordinaire ou de conciliation hors compétence : 200 francs.
+<sup>1</sup> Pour le blocage d'un compte bancaire, postal ou de même nature, la partie requérante paie, le cas échéant la succession si la mesure est ordonnée d'office, un émolument de 100 francs.
 
-Art. 39a
+<sup>2</sup> Pour l'apposition de scellés, la partie requérante paie, le cas échéant la succession si la mesure est ordonnée d'office, un émolument de 250 francs.
 
-Cause perdant son objet
+<sup>3</sup> Pour toute autre mesure de sûreté, la partie requérante paie, le cas échéant la succession si la mesure est ordonnée d'office, un émolument de 200 francs par opération.
 
-20
+<sup>4</sup> Pour un prononcé sur la fourniture de sûretés (art. 546, 585 et 594 al. 2 CC ), la partie requérante paie, selon l'importance de l'actif, un émolument de 100 à 500 francs.
 
-1
+<sup>5</sup> Pour l'ordonnance, la nomination, la surveillance, la libération ou la révocation d'un administrateur d'office, la partie requérante paie, le cas échéant la succession si l'administration officielle est ordonnée d'office, suivant l'actif successoral supputé, un émolument de 1 franc par tranche ou fraction de 1'000 francs, mais 500 francs au moins et 2'000 francs au plus.
 
-Il n'est pas perçu d'émolument de radiation lorsqu'une cause perd son objet, notamment s'il s'agit d'une cause concernant
-l'état des personnes ou l'autorité parentale, par suite du décès d'une partie ou d'un enfant.
-Art. 39b
-1
+<sup>6</sup> Pour la surveillance, la suspension ou la révocation d'un exécuteur testamentaire, ainsi que pour trancher les difficultés entre celui-ci et les héritiers, la succession paie 1 franc par tranche ou fraction de 1'000 francs, mais 200 francs au moins et 2'000 francs au plus.
 
-Témoins
+<sup>7</sup> Pour une ordonnance d'inventaire en cas de pacte successoral avec transfert entre vifs et pour l'établissement du passif en cas de pacte successoral, il est dû un émolument de 60 à 240 francs.
 
-21
+<sup>8</sup> Pour un prononcé de mesures conservatoires requises par un légataire pour la sauvegarde de ses droits, il est dû un émolument de 100 francs.
 
-L'article 180 s'applique par analogie.
+###### Art. 44 Comptes de l'administration d'office
 
-SECTION II
-Art. 40
+<sup>1</sup> Pour l'examen et l'approbation des comptes d'une administration d'office, la succession paie 1 franc par tranche ou fraction de 1'000 francs, mais 200 francs au moins et 2'000 francs au plus.
 
-20
+###### Art. 45 Certificat d'héritier[^9]
 
-Art. 41
-1
+<sup>1</sup> Pour la délivrance d'un certificat d'héritier, il est dû un émolument de base de 100 francs augmenté de 1 o/oo de l'actif net inventorié de la succession, mais 10'000 francs au maximum. Si le défunt était marié, le taux est fixé à 0,5 o/oo.
 
-JUSTICES DE PAIX
+<sup>2</sup> En l'absence d'inventaire civil, l'émolument est calculé sur la base de la fortune nette imposable résultant de la dernière taxation du défunt passée en force.
 
-22
+<sup>3</sup> L'émolument pourra être reconsidéré en fonction d'autres éléments fournis par les héritiers.
 
-…
-Adoption
+<sup>4</sup> Le même émolument est dû pour la délivrance d'une attestation d'exécuteur testamentaire. Au cas où les héritiers ou l'exécuteur testamentaire demandent ultérieurement la délivrance d'un certificat d'héritier, l'émolument perçu en vertu de la présente disposition sera déduit.
 
-20
-A
+<sup>5</sup> Le même émolument est dû pour la délivrance d'une déclaration d'ayant droit après la révocation d'une faillite.
 
-Pour un préavis sur une demande d'adoption (art. 422, ch. 1 CC ) : 100 francs.
+###### Art. 46 Attestation d'héritier
 
-2
+<sup>1</sup> Pour la délivrance d'une attestation d'héritier en vue du transfert de propriété d'éléments d'un actif successoral, il est dû un émolument de 50 francs.
 
-Pour l'enregistrement d'un consentement à l'adoption ou pour une décision faisant abstraction de ce consentement (art.
-265a et 265c CC) : 50 francs.
-Art. 42
+###### Art. 47 Acceptation et répudiation
 
-Protection des mineurs et autorité parentale
-
+<sup>1</sup> Pour un prononcé sur une demande de prolongation du délai pour accepter ou répudier une succession, il est dû un émolument de 60 francs.
 
-1
+<sup>2</sup> Pour un prononcé sur une demande de restitution du délai pour accepter ou répudier une succession, il est dû un émolument de 150 francs.
 
-
-
-
+<sup>3</sup> Pour un prononcé constatant l'irrecevabilité d'une répudiation, il est dû un émolument de 150 francs.
 
-15, 20, 22
-A
+###### Art. 48 Absence
 
-Pour un prononcé en matière de protection de l’enfant (art. 307, 308, 310, al. 1 et 3, 313 et 325 CC ) ou
-proposant le retrait de l’autorité parentale (art. 311, al. 1 CC) : 200 à 500 francs ;
-pour
-un
-prononcé
-selon
-les
-articles
-147,
-309,
-310,
-alinéa
-2,
-311,
-alinéa 2, 312, 318, 320 à 322 et 324 CC : 200 à 500 francs ;
-pour la fixation, la modification ou la suppression d’un droit aux relations personnelles, à l’information et
-aux renseignements (art. 134, al. 4, 179, al. 1, 274, 274a et 275a CC) : 200 à 500 francs ;
-pour un prononcé relatif à l’approbation d’une convention conférant l’autorité parentale conjointe, y compris
-le cas échéant la fixation de la contribution d’entretien envers un enfant (art. 134, al. 3, 287 et 298a,
-al. 1 CC), ainsi que pour un prononcé transférant l’autorité parentale (art.134, al. 3 et 298,
-al. 2 CC) : 200 à 500 francs.
+<sup>1</sup> Pour requérir une déclaration d'absence, pour une décision relative aux biens d'un absent et pour la remise des biens d'un absent, l'émolument est fixé entre 30 et 200 francs par opération.
 
-1
+###### Art. 49 Bénéfice d'inventaire
 
-…
+<sup>1</sup> Pour une procédure de bénéfice d'inventaire, toutes opérations comprises, à l'exception de la remise du certificat d'héritier, l'émolument est fixé entre 800 et 3'500 francs.
 
-Art. 43
-1
+###### Art. 50 Liquidation officielle
 
-Contribution d'entretien
+<sup>1</sup> Pour l'ensemble des opérations relatives à une liquidation officielle, il est dû un émolument de 180 à 700 francs, qui est réduit à 100 francs si la liquidation officielle a lieu après bénéfice d'inventaire ou si le président du tribunal d'arrondissement ordonne la liquidation par l'office des faillites selon l'article 158 CDPJ[^2] .
 
-20
-A
+<sup>2</sup> Le juge de paix dont dépend le liquidateur officiel fixe le montant des honoraires et des frais de celui-ci.
 
-Pour l'approbation d'une convention concernant la contribution d'entretien envers un enfant (art. 287 CC ) : 150 francs.
+## Titre VI Décisions incidentes sur la recevabilité ou la compétence ; décisions sur incident
 
-270.11.5
-Art. 44
+###### Art. 51 Fixation de l'émolument
 
-T. frais judiciaires en matière civile
+<sup>1</sup> L'émolument forfaitaire pour une décision incidente sur la recevabilité (art. 59 CPC) ou la compétence (art. 61 CPC) ou pour une décision sur incident (art. 50, 75 al. 2, 82 al. 4, 103, 125, 126 al. 2, 127 al. 2 et 148 CPC) est fixé conformément aux articles 28 et 29 du tarif.
 
-Biens des mineurs
+###### Art. 52 Incident d'office
 
-20
+<sup>1</sup> Il n'est pas perçu de frais de décision sur incident lorsque le juge agit d'office ou déclare la demande irrecevable pour un des motifs de l'article 59 CPC[^1] ou décline sa compétence en application de l'article 61 CPC.
 
-1
+## Titre VII Procédures en droit matrimonial
 
-Pour l'examen et l'approbation des états de biens de mineurs établis par le détenteur de l'autorité parentale (art. 318, al. 2 et
-A
-3 CC ) ou pour l'examen des comptes et rapports fournis en application de l'article 325 CC : 50 francs.
-Art. 45
-Art. 46
-Art. 47
-Art. 48
-Art. 49
+### Chapitre I Procédures en divorce, en séparation de corps, en dissolution du partenariat enregistré, en modification de jugement dans de telles procédures et en annulation de mariage ou de partenariat enregistré
 
-20
+###### Art. 53 Requête commune en cas d'accord complet
 
-4
+<sup>1</sup> Pour les procédures sur requête commune avec accord complet, l'émolument forfaitaire de décision est fixé à 900 francs.
 
-…
+###### Art. 54 Requête commune avec accord partiel ou demande unilatérale
 
-4
+<sup>1</sup> Pour les procédures sur requête commune avec accord partiel ou sur demande unilatérale, l'émolument forfaitaire de décision est fixé à 3'000 francs.
 
-…
+<sup>2</sup> Il peut être réduit:
 
-4
+- a. jusqu'à 1'500 francs si le jugement peut être rendu à l'issue de la première audience ou si la cause est rayée du rôle en application de l'article 291 alinéa 3 CPC ;
+- b. jusqu'à 2'500 francs en cas de transaction, d'acquiesement ou de désistement d'action antérieur à l'audience à laquelle est rendue la décision finale.
 
-…
+<sup>3</sup> Il peut être augmenté:
 
-4
+- a. jusqu'à 6'000 francs si l'un au moins des montants figurant dans les conclusions ou fixé par convention ou alloué par jugement dépasse 1'200 francs par mois pour les contributions d'entretien en faveur d'une partie ou d'un enfant ou 120'000 francs pour une prétention en capital, y compris lorsqu'elle concerne le bénéfice de l'union conjugale ;
+- b. jusqu'à 35'000 francs si l'un au moins des montants figurant dans les conclusions ou fixé par convention ou alloué par jugement dépasse 2'400 francs par mois pour les contributions d'entretien en faveur d'une partie ou d'un enfant ou 240'000 francs pour une prétention en capital, y compris lorsqu'elle concerne le bénéfice de l'union conjugale.
 
-…
+### Chapitre II Procédures applicables aux enfants dans les affaires de droit de la famille
 
-Art. 50
+###### Art. 55 Procédures indépendantes
 
-Curatelle, conseil légal et interdiction
-
-
+<sup>1</sup> Pour les procédures indépendantes de l'article 295 CPC[^1] , l'émolument de conciliation est fixé à 300 francs et l'émolument forfaitaire de décision entre 500 et 2'500 francs.
 
-1
+###### Art. 56 Procédures applicables aux enfants soumises à la procédure sommaire
 
-…
+<sup>1</sup> Pour les procédures applicables aux enfants soumises à la procédure sommaire, l'émolument forfaitaire de décision est fixé entre 300 et 1'600 francs.
 
-
+###### Art. 57 Procédures de droit matrimonial
 
-20, 22, 25
-A
+<sup>1</sup> L'audition des parents et celle de l'enfant ne donnent pas lieu à émolument.
 
-Pour tout prononcé en matière de curatelle (art. 392 à 394, 397, 438 et 439 CC ) ;
-pour tout prononcé en matière d'interdiction volontaire, de dation volontaire d'un conseil légal ou de curatelle
-volontaire (art. 394, 395, 438 et 439 CC) ;
-pour tout prononcé en matière d'interdiction ou de dation d'un conseil légal (art. 385, 368 à 372, 395, 397,
-431 à 433, 436 et 437, 453 CC) : 300 à 2'000 francs.
+<sup>2</sup> Pour les décisions sur la représentation de l'enfant, il est dû un émolument forfaitaire de décision de 300 francs.
 
-1
+<sup>3</sup> La rémunération des curateurs s'ajoute à cet émolument.
 
-…
+### Chapitre III Autres procédures
 
-Art. 51
-1
+###### Art. 58 Procédure sommaire
 
-A
+<sup>1</sup> L'émolument forfaitaire de décision est fixé entre 300 et 1'600 francs.
 
-Art. 53
-Art. 54
+###### Art. 59 Procédure simplifiée
 
-20
+<sup>1</sup> L'émolument de conciliation est fixé à 300 francs et l'émolument forfaitaire de décision entre 500 et 2'500 francs.
 
-20
+### Chapitre IV Mesures provisionnelles, incident
 
-…
-…
+###### Art. 60 Mémoire préventif et mesures superprovisionnelles
 
-20
-A
+<sup>1</sup> L'émolument de décision pour le dépôt d'un mémoire préventif ou pour des mesures superprovisionnelles dans les procédures en droit matrimonial est fixé à 200 francs.
 
-Pour la nomination d'un curateur au créancier gagiste inconnu (art. 823 CC ) : 300 francs.
+###### Art. 61 Mesures provisionnelles, preuve à futur, incident
 
-Art. 55
-1
+<sup>1</sup> L'émolument forfaitaire de décision pour des mesures provisionnelles ou une preuve à futur dans les procédures en droit matrimonial s'élève à 400 francs.
 
-20
+<sup>2</sup> En dérogation à l'article 6, lorsque la cause impose un travail particulièrement important, le juge peut augmenter l'émolument jusqu'à concurrence de 3'000 francs.
 
-Pour toute mesure provisoire au sens de l'article 386 CC : 100 à 500 francs.
+<sup>3</sup> En cas de retrait de la requête ou de transaction avant l'audience, l'émolument est réduit de moitié.
 
-Art. 52
+<sup>4</sup> Pour une décision incidente ou sur incident, l'émolument est de 400 francs.
 
-1
+## Titre VIII Voies de recours
 
-Mesures provisoires
+### Chapitre I Appel
 
-Changement de représentant du pupille
+###### Art. 62 Affaires patrimoniales
 
-20, 22
+<sup>1</sup> L'émolument forfaitaire de décision pour un appel ou un appel joint est fixé en principe à 600 francs plus 1% de la valeur litigieuse pour une valeur litigieuse jusqu'à 30'000 francs et, pour une valeur litigieuse supérieure, à 1'000 francs plus 1% de la valeur litigieuse, mais au maximum 50'000 francs. Le taux précité est ramené à 0,5% en cas d'appel contre une décision d'un tribunal d'expropriation.
 
-Pour le changement d’un tuteur, d’un conseil légal ou d’un curateur : 150 francs.
+<sup>2</sup> La valeur litigieuse déterminante pour le calcul de l'émolument est celle des prétentions qui restent litigieuses.
 
-Art. 56
+<sup>3</sup> En matière d'expulsion de l'ancien locataire ou fermier dont le bail a été résilié faute de paiement du loyer ou du fermage, la valeur litigieuse déterminante pour la fixation de l'émolument est celle de l'arriéré réclamé ; si cette valeur litigieuse est inférieure à 10'000 francs, l'émolument de décision pour l'appel est équivalent à celui prévu pour le recours.
 
-Autorisations tutélaires
+###### Art. 63 Procédures en droit matrimonial, procédures indépendantes concernant les enfants, partenariat enregistré
 
-20
+<sup>1</sup> Dans les procédures en droit matrimonial, les procédures indépendantes concernant les enfants et les procédures en matière de partenariat enregistré, l'émolument forfaitaire de décision pour un appel ou un appel joint est fixé en principe à 600 francs.
 
-1
+<sup>2</sup> Lorsque l'appel porte sur des contributions d'entretien dont l'une dépasse 1'200 francs par mois ou sur une prétention en capital dépassant 120'000 francs, y compris lorsqu'elle concerne le bénéfice de l'union conjugale, l'émolument est fixé à 1'200 francs.
 
-Pour statuer sur une demande d'autorisation concernant la vente de biens pupillaires, y compris la fixation des conditions
-de la vente et de la publicité des avis d'enchères, ainsi que la ratification éventuelle, suivant le capital intéressé : 1 franc par
-tranche ou fraction de 1'000 francs, mais 100 francs au moins et 1'500 francs au plus.
-Art. 57
+<sup>3</sup> Lorsque l'appel porte sur des contributions d'entretien dont l'une dépasse 2'400 francs par mois ou sur une prétention en capital dépassant 240'000 francs, y compris lorsqu'elle concerne le bénéfice de l'union conjugale, ou encore lorsque les questions de droit sont particulièrement complexes, notamment en cas d'application d'un droit étranger, cet émolument est augmenté librement jusqu'à concurrence de 20'000 francs au maximum.
 
-20
+###### Art. 64 Autres affaires non patrimoniales
 
-1
+<sup>1</sup> L'émolument forfaitaire de décision pour un appel ou un appel joint dans les autres affaires non patrimoniales est fixé en principe entre 800 et 6'000 francs.
 
-A
+<sup>2</sup> En dérogation à l'article 6, lorsque la cause impose un travail particulièrement important ou lorsque l'opération autorisée ou empêchée par la décision attaquée a une valeur économique importante, l'émolument peut être augmenté jusqu'à concurrence de 30'000 francs au maximum.
 
-Pour l'autorisation du partage de biens soumis à tutelle ou curatelle (art. 421, ch. 9 CC ), suivant la part nette de
-l'intéressé aux biens partagés : 1 franc par tranche ou fraction de 1'000 francs, mais 100 francs au moins et 1'500 francs au
-plus.
-Art. 58
+###### Art. 65 Mesures provisionnelles et mesures protectrices de l'union conjugale[^10]
 
-20, 22
+<sup>1</sup> Pour un appel ou un appel joint contre une ordonnance de mesures provisionnelles, l'émolument est fixé à 800 francs.
 
-1
+<sup>2</sup> Dans les causes de l'article 63, l'émolument est de 600 francs. Il en va de même en cas d'appel d'un prononcé de mesures protectrices de l'union conjugale.
 
-Pour statuer sur une autre demande d’autorisation concernant la tutelle ou la curatelle, notamment dans les cas prévus aux
-A
-articles 421 et 422 CC : 100 à 500 francs.
-Art. 59
-1
+<sup>3</sup> En dérogation à l'article 6, lorsque la cause impose un travail particulièrement important, le tribunal peut augmenter l'émolument jusqu'à concurrence de 30'000 francs dans les causes de l'alinéa 1 et jusqu'à concurrence de 10'000 francs dans les causes de l'alinéa 2.
 
-Contrôle annuel
+###### Art. 66 Décisions incidentes[^11]
 
-20, 24
-A
+<sup>1</sup> L'émolument pour un appel contre une décision incidente est fixé conformément aux articles 61 à 63. La valeur litigieuse est celle des conclusions au fond.
 
-Pour le contrôle annuel de la tutelle ou de la curatelle, y compris du rapport prescrit à l'article 103, alinéa 2 LVCC , et
-pour l'examen et l'approbation des comptes de tutelle ou de curatelle : 1 franc par tranche ou fraction de 1'000 francs, mais
-100 francs au moins et 1'500 francs au plus.
+###### Art. 67 Réduction de l'émolument[^12]
 
-270.11.5
+<sup>1</sup> En cas de retrait de l'appel ou de l'appel joint, ou de transaction sur l'objet de l'appel avant que le dossier ait circulé auprès des membres de la cour, l'émolument de décision est réduit des deux tiers.
 
-Procédure civile en général
+<sup>2</sup> En cas de retrait de l'appel ou de l'appel joint ou en cas de transaction sur l'objet de l'appel lorsque le dossier a circulé auprès des membres de la cour, l'émolument de décision est réduit d'un tiers.
 
-Art. 60
+<sup>3</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^13] lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
 
-20, 24
+###### Art. 68 Appel privé d'objet
 
-…
+<sup>1</sup> Il n'est pas perçu d'émolument de décision pour l'appel joint lorsque celui-ci perd son objet en raison de la décision prise sur l'appel principal.
 
-Art. 61
+<sup>2</sup> Il n'est pas perçu d'émolument lorsque l'appel perd son objet, notamment s'il s'agit d'une cause en droit matrimonial, concernant les enfants ou en matière de partenariat enregistré, par suite du décès d'une partie ou d'un enfant.
 
-Privation de liberté
+### Chapitre II Recours
 
-20, 22
+###### Art. 69 Affaires patrimoniales (recours des art. 319 let. a et b CPC)[^14]
 
-1
+<sup>1</sup> L'émolument forfaitaire de décision pour un recours contre les décisions finales, incidentes et provisionnelles qui ne peuvent faire l'objet d'un appel (art. 319 let. a CPC[^1] ) et contre les autres décisions et ordonnances d'instruction de première instance (art. 319 let. b CPC) est fixé en principe comme il suit :
 
-A
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 2'000 francs : | 100 francs |
+| - de 2'001 à 5'000 francs : | 200 francs |
+| - de 5'001 à 10'000 francs : | 400 francs |
+| - 10'001 francs et plus : | 300 francs, plus 1% de la valeur litigieuse, mais au maximum 20'000 francs. |
 
-Pour une ordonnance de placement d'urgence à des fins d'assistance, y compris l'audition de l'intéressé (art. 398b CPC ) :
-150 francs.
-2
-3
+<sup>2</sup> Pour un recours contre une décision sanctionnant le refus injustifié du tiers de collaborer (art. 167 CPC), l'émolument forfaitaire de décision est fixé entre 100 et 300 francs.
 
-Pour une décision en matière de privation de liberté à des fins d'assistance (art.398a CPC) :150 à 500 francs.
-Pour le contrôle annuel de cette mesure (art.398g CPC) :100 à 500 francs.
+###### Art. 70 Valeur litigieuse déterminante pour le calcul de l'émolument[^15]
 
-Art. 62
+<sup>1</sup> La valeur litigieuse déterminante pour le calcul de l'émolument du recours selon l'article 319 lettre a CPC[^1] est celle des prétentions qui demeurent litigieuses.
 
-Succession
+<sup>2</sup> La valeur litigieuse déterminante pour le calcul de l'émolument du recours selon l'article 319 lettre b CPC est celle du litige au fond. Le principe d'équivalence est réservé.
 
-20
+<sup>3</sup> La valeur litigieuse déterminante pour le calcul de l'émolument pour les recours en matière de frais et d'assistance judiciaire est celle du montant des frais litigieux en deuxième instance.
 
-1
-A
+###### Art. 71 Procédures en droit matrimonial, procédures indépendantes concernant les enfants, partenariat enregistré (recours des art. 319 let. a et b CPC)
 
-Pour la nomination, la libération ou la révocation d'un administrateur d'office (art. 529 CPC ), suivant l'actif
-successoral supputé,
-pour la suspension ou la révocation d'un exécuteur testamentaire, ainsi que pour trancher les difficultés entre
-celui-ci et les héritiers (art. 530 CPC), suivant l'actif successoral supputé,
-pour statuer sur une demande d'autorisation ou de directive concernant l'administration d'office, suivant le
-capital intéressé
-1 franc par tranche ou fraction de 1'000 francs, mais 100 francs au moins et 1'500 francs au plus.
+<sup>1</sup> L'émolument forfaitaire de décision pour un recours selon l'article 319 lettres a et b CPC[^1] dans les procédures en droit matrimonial, dans les procédures indépendantes concernant les enfants et en matière de partenariat enregistré est de 300 francs.
 
-Art. 63
+<sup>2</sup> Lorsque le procès au fond porte sur des contributions d'entretien dont l'une dépasse 1'200 francs par mois ou sur une prétention en capital dépassant 120'000 francs, y compris lorsqu'elle concerne le bénéfice de l'union conjugale, l'émolument est fixé à 800 francs.
 
-20
+<sup>3</sup> Lorsque le procès au fond porte sur des contributions d'entretien dont l'une dépasse 2'400 francs par mois ou sur une prétention en capital dépassant 240'000 francs, y compris lorsqu'elle concerne le bénéfice de l'union conjugale, ou encore lorsque les questions de droit sont particulièrement complexes, cet émolument est augmenté librement jusqu'à concurrence de 20'000 francs.
 
-1
+<sup>4</sup> L'article 69 alinéa 2 est applicable.
 
-Pour l'examen et l'approbation des comptes d'une administration d'office : 1 franc par tranche ou fraction de 1'000 francs,
-mais 100 francs au moins et 1'500 francs au plus.
-Art. 64
+###### Art. 72 Autres affaires non patrimoniales (recours de l'art. 319 let. b CPC)
 
-20
+<sup>1</sup> L'émolument forfaitaire de décision pour un recours selon l'article 319 lettre b CPC[^1] dans les autres affaires non patrimoniales est fixé en principe entre 100 et 20'000 francs.
 
-Art. 64a
+<sup>2</sup> L'article 69 alinéa 2 est applicable.
 
-…
-Inventaire des dettes d'un pupille
+###### Art. 73 Retard injustifié (recours de l'art. 319 let. c CPC)
 
-20
+<sup>1</sup> L'émolument forfaitaire de décision pour un recours en matière de retard injustifié du tribunal est fixé entre 100 et 2'400 francs.
 
-1
+###### Art. 74 Affaires gracieuses de droit fédéral (art. 111 à 165 CDPJ)
 
-Pour une ordonnance d'inventaire, avec sommation, des dettes du pupille et l'établissement du passif (art. 2, ch. 8a LVCC
-A) : 300 francs.
-Art. 65
+<sup>1</sup> L'émolument forfaitaire de décision pour un recours ou un recours joint dans les matières régies par les articles 111 à 165 CDPJ[^2] est fixé entre 100 et 2'400 francs.
 
-8, 20
+<sup>2</sup> Lorsque l'opération autorisée ou empêchée par la décision attaquée a une valeur économique importante, l'émolument peut être porté à 20'000 francs au maximum.
 
-Art. 65a
+###### Art. 75 Modération
 
-…
+<sup>1</sup> L'émolument forfaitaire pour un recours en matière de modération d'une note d'honoraires est de 1% du montant des honoraires contesté, mais de 150 francs au moins et de 1'000 francs au plus.
 
-20
+###### Art. 76 Réduction de l'émolument[^16]
 
-1
+<sup>1</sup> En cas de retrait du recours ou de transaction sur l'objet de celui-ci avant que le dossier ait circulé auprès des membres de la cour, l'émolument est réduit des deux tiers.
 
-Les opérations relatives à l'enquête, ainsi que les décisions ou autorisations en matière tutélaire ou en matière de mesures
-de protection des mineurs concernant des personnes dont les ressources ne suffisent pas pour leur entretien ou celui de leur
-famille, sont exonérées d'émoluments.
-Art. 66
-Art. 67
-Art. 68
+<sup>2</sup> En cas de retrait du recours ou de transaction sur l'objet de celui-ci lorsque le dossier a circulé auprès des membres de la cour, l'émolument est réduit d'un tiers.
 
-8, 15, 20
+<sup>3</sup> En cas d'admission d'un recours pour retard injustifié, l'instance de recours peut réduire l'émolument ou y renoncer.
 
-8, 20
+<sup>4</sup> L'article 107 alinéa 2 CPC[^1] est réservé.
 
-20
+<sup>5</sup> Pour les litiges portant sur un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l'emploi et la location de services[^13] lorsque la valeur litigieuse n'excède pas 100'000 francs, l'émolument est réduit de moitié.
 
-…
-…
-…
+###### Art. 77 Recours privé d'objet
 
-SECTION III
+<sup>1</sup> Il n'est pas perçu d'émolument lorsque l'appel perd son objet, notamment s'il s'agit d'une cause en droit matrimonial, concernant les enfants ou en matière de partenariat enregistré, par suite du décès d'une partie ou d'un enfant.
 
-JUGES DE PAIX
+### Chapitre III Mesures provisionnelles devant l'instance d'appel ou de recours
 
-Sous-section I
+###### Art. 78 Fixation de l'émolument[^17]
 
-Affaires contentieuses
+<sup>1</sup> L'émolument forfaitaire de décision pour des mesures provisionnelles requises devant l'instance d'appel ou de recours, y compris les mesures préprovisionnelles, est fixé en principe à 750 francs. La majoration de l'article 31 du tarif est applicable.
 
-Art. 69
-Art. 70
-Art. 71
-1
+<sup>2</sup> Dans les procédures en droit matrimonial, les procédures indépendantes concernant les enfants et en matière de partenariat enregistré, l'émolument est fixé en principe à 600 francs. La majoration de l'article 61 alinéa 2 du tarif est applicable.
 
-1, 10, 20
+###### Art. 79 Réduction de l'émolument
 
-10, 20
+<sup>1</sup> L'article 29 alinéas 1, 3 et 4 du tarif est applicable.
 
-…
-…
-Conciliation hors compétence
+### Chapitre IV Révision, interprétation, rectification
 
-10, 20, 22
+###### Art. 80 Révision
 
-Pour un acte de non-conciliation ou de non-comparution dans une cause hors de la compétence du juge, le demandeur paie
-200 francs.
+<sup>1</sup> L'émolument forfaitaire de décision pour la révision d'une décision sujette à appel est le même que celui perçu pour un appel.
 
-270.11.5
-Art. 72
-1
+<sup>2</sup> L'émolument forfaitaire de décision pour la révision d'une décision sujette à recours est le même que celui perçu pour le recours.
 
-T. frais judiciaires en matière civile
+<sup>3</sup> Si le tribunal déclare la demande manifestement irrecevable ou infondée, l'émolument est réduit des deux tiers.
 
-10, 20, 22
+###### Art. 81 Interprétation, rectification
 
-En cas de conciliation dans une cause hors de la compétence du juge chaque partie paie : 300 francs.
+<sup>1</sup> Pour l'interprétation ou la rectification d'une décision, l'émolument forfaitaire de décision est au maximum celui prévu pour le recours selon l'article 319 lettre b CPC[^1] (art. 69 à 72).
 
-Art. 73
+## Titre IX Exécution
 
-1, 10, 16, 20
+###### Art. 82 Fixation de l'émolument
 
-…
+<sup>1</sup> L'émolument forfaitaire pour une décision d'exécution, y compris d'éventuelles mesures conservatoires, est fixé entre 150 et 1'800 francs.
 
-Art. 73a
+<sup>2</sup> L'article 29 du tarif est applicable.
 
-9, 16, 20
+<sup>3</sup> Si le juge applique l'article 345 CPC[^1] , l'émolument peut être augmenté dans les limites de l'article 6 du tarif.
 
-…
+<sup>4</sup> Les frais d'huissier et de tiers s'ajoutent à l'émolument. Les frais de tiers sont dus aussi dans les procédures gratuites.
 
-Art. 73b
-1
+# Partie III Arbitrage
 
-Audiences et jugement
+###### Art. 83 Recours, révision
 
-20
+<sup>1</sup> L'émolument forfaitaire de décision pour un recours contre une sentence arbitrale ou une demande de révision de celle-ci est fixé comme il suit, la valeur litigieuse déterminante pour le calcul de l'émolument étant celle des prétentions qui demeurent litigieuses :
 
-Dans les causes en procédure sommaire, chaque partie paie pour chaque audience : 60 francs.
+| Valeur litigieuse | Emolument |
+|---|---|
+| - de 0 à 2'000 francs : | 100 francs |
+| - de 2'001 à 5'000 francs : | 200 francs |
+| - de 5'001 à 10'000 francs : | 400 francs |
+| - 10'001 francs et plus : | 300 francs, plus 1% de la valeur litigieuse, mais au maximum 30'000 francs. |
 
-2
+<sup>2</sup> Pour les affaires non patrimoniales, l'émolument est fixé entre 100 et 30'000 francs.
 
-Pour le jugement : 90 francs.
+###### Art. 84 Nomination, récusation, destitution, remplacement d'arbitre
 
-3
+<sup>1</sup> L'émolument de décision pour la nomination, la récusation, la destitution ou le remplacement des arbitres, ainsi que pour la prolongation de la mission de ceux-ci est fixé entre 200 et 1'200 francs.
 
-L'article 12a est réservé.
+<sup>2</sup> Pour les procès à plus de deux parties, le maximum peut être augmenté jusqu'à 600 francs par partie supplémentaire.
 
-Art. 73c
-1
+###### Art. 85 Concours de l'autorité judiciaire
 
-20
+<sup>1</sup> L'émolument de décision pour le concours de l'autorité judiciaire au sens des articles 356 alinéa 2 lettre c, 374 et 375 CPC[^1] est fixé entre 100 et 600 francs. L'émolument prévu pour l'accomplissement de l'opération, calculé comme si elle avait lieu devant la Cour patrimoniale cantonale, s'y ajoute.
 
-Dans les causes en procédure ordinaire, chaque partie paie pour chaque audience : 150 francs.
+###### Art. 86 Dépôt d'une sentence
 
-2
+<sup>1</sup> L'émolument pour le dépôt d'une sentence est fixé entre 150 et 500 francs.
 
-Pour le jugement :
-si la valeur litigieuse est égale ou inférieure à 4'000 francs : 210 francs;
-si la valeur litigieuse est de 4'001 à 7'999 francs 300 francs.
+# Partie IV Frais d'administration des preuves
 
-3
+###### Art. 87 Témoins
 
-A
+<sup>1</sup> Pour l'audition de chaque témoin, l'émolument est fixé à 100 francs. Il est fixé à 150 francs si l'audition du témoin a lieu à une audience d'instruction.
 
-En cas d'instruction et de jugement séparé sur une question préjudicielle (art. 328, al. 3 CPC ), l'émolument de jugement
-est réduit à la moitié, le solde étant demandé, le cas échéant, au moment de la fixation de la seconde audience de jugement.
-4
+<sup>2</sup> Les frais d'indemnisation du témoin s'ajoutent à ces montants.
 
-L'article 12a est réservé.
+<sup>3</sup> L'émolument peut être augmenté jusqu'à concurrence du triple du montant fixé si l'audition du témoin nécessite un temps considérable.
 
-Art. 73d
-1
+<sup>4</sup> L'émolument est réduit de moitié si le témoin n'est pas entendu ou s'il est entendu par voie de commission rogatoire.
 
-Jugement par défaut
+###### Art. 88 Indemnisation des témoins
 
-20, 22
+<sup>1</sup> Le témoin assigné reçoit une indemnité de 50 à 100 francs.
 
-En cas de jugement par défaut, l’émolument de jugement dû par la partie qui a comparu est de :
-en procédure sommaire : 60 francs ;
-en procédure ordinaire :
+<sup>2</sup> Pour son déplacement en dehors de la localité de son domicile, il reçoit une indemnité de transport correpondant au coût du déplacement par les moyens de transport publics au tarif le plus bas et, s'il n'y a pas de transports publics, au tarif de 60 centimes par kilomètre.
 
-2
+<sup>3</sup> Le témoin amené par une partie n'est pas indemnisé.
 
-
+###### Art. 89 Titres
 
-jusqu’à 4'000 francs : 150 francs ;
+<sup>1</sup> Lorsque la production d'un titre par un tiers occasionne à celui-ci des frais, le juge peut lui allouer une indemnité dont il arrête le montant.
 
-
+<sup>2</sup> Il en est de même de l'indemnité pour perte de temps et, le cas échéant, des frais liés à l'audience fixée pour statuer sur le refus du tiers de produire un titre si le refus est admis.
 
-de 4'001 à 7'999 francs : 210 francs.
+<sup>3</sup> L'indemnité fixée selon les alinéas précédents, de même que les frais perçus par des services officiels requis de produire des renseignements écrits, constituent des frais d'administration des preuves.
 
-L'article 12a est réservé.
+###### Art. 90 Inspections
 
-Art. 74
-Art. 75
-1
+<sup>1</sup> Les inspections donnent lieu à un émolument fixé entre 100 et 300 francs.
 
-1, 10, 16, 20
+<sup>2</sup> Si l'inspection a lieu hors du canton, l'indemnité de déplacement et de transport des magistrats et fonctionnaires judiciaires s'ajoute à cet émolument.
 
-…
+###### Art. 91 Expert, interprète
 
-20, 21, 22
+<sup>1</sup> Le juge arrête le montant des honoraires et frais d'experts, d'interprètes, de traducteurs et de toute autre personne dont il requiert le concours, en appliquant, le cas échéant, les tarifs officiels.
 
-La partie qui retire sa requête avant la première audience paie :
-
-
-
+<sup>2</sup> Les intéressés peuvent être requis de fournir une note détaillée de leurs opérations, déplacements et débours.
 
-Art. 75a
-1
+<sup>3</sup> Les experts mis en oeuvre en qualité d'experts rattachés au Tribunal des baux (art. 6 al. 4 LJB[^3] ) sont indemnisés selon le tarif applicable aux juges suppléants du Tribunal cantonal, les frais de transport s'ajoutant à cette indemnité, ainsi que, le cas échéant, une rétribution supplémentaire pour l'étude de la procédure ou des travaux spéciaux.
 
-en procédure sommaire ou provisionnelle, ainsi qu'en procédure d'expulsion ou d'exécution forcée : 50 francs ;
-en procédure ordinaire : 100 francs ;
-pour une requête de conciliation hors compétence ou d'expertise hors procès : 100 francs.
-20, 22
+###### Art. 92 Entraide
 
-2
+<sup>1</sup> Les frais perçus par l'autorité extérieure au canton, requise d'exécuter une mesure d'entraide au sens des articles 194 à 196 CPC[^1] , constituent des frais d'administration des preuves.
 
-Pour homologuer une transaction ou prendre acte d'un passé expédient, chaque partie paie :
-en procédure sommaire ou provisionnelle : 40 francs;
-en procédure ordinaire :
- jusqu'à 4'000 francs : 100 francs;
- de 4'001 à 7'999 francs : 150 francs.
-L'émolument comprend le cas échéant la décision sur les dépens.
+# Partie V Emoluments de chancellerie
 
-3
+###### Art. 93 Garde des valeurs
 
-…
+<sup>1</sup> Pour la garde de numéraire, de titres et autres choses mobilières, la partie qui opère le dépôt doit, sans préjudice de ses prétentions récursoires contre des tiers, un émolument de 100 francs augmenté de 1 o/oo de la valeur de l'objet déposé au moment où le dépôt est opéré.
 
-Art. 76
+<sup>2</sup> L'émolument est doublé si le dépôt dure plus de deux ans.
 
-1, 10, 16, 20
+<sup>3</sup> Il ne peut toutefois dépasser 1'000 francs.
 
-Art. 76a
-1
+<sup>4</sup> La garde des titres produits comme moyens de preuve dans une procédure n'est pas facturée.
 
-…
-Péremption d'instance
+###### Art. 94 Attestations, copies certifiées conformes[^18]
 
-20
+<sup>1</sup> Pour toutes les opérations relatives à une déclaration d'exécuter ou à la rédaction d'une attestation ou déclaration qui n'est pas remise d'office, un émolument de 20 à 300 francs peut être perçu.
 
-Aucun émolument n'est perçu pour un prononcé constatant la péremption d'instance.
+<sup>2</sup> Pour les copies, photocopies, ou extraits d'actes, certifiés conformes, qui ne sont pas délivrés d'office, il est dû un émolument de 4 francs par page ou fraction de page, mais 20 francs au moins.
 
-270.11.5
+<sup>3</sup> S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées que 2 francs.
 
-Procédure civile en général
+###### Art. 95 Photocopies
 
-Art. 77
-Art. 78
+<sup>1</sup> Pour les photocopies non certifiées conformes effectuées à la demande d'une partie ou d'un tiers, il est dû 2 francs par page. S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées qu'un franc. Les photocopies effectuées par une partie, son conseil ou un tiers sur un appareil à la disposition du public sont comptées 30 centimes.
 
-10, 20
+###### Art. 96 Archives
 
-…
+<sup>1</sup> Pour les recherches dans les archives nécessitant plus d'une demi-heure, le requérant paie un émolument de 50 francs par demi-heure ou fraction de demi-heure.
 
-9, 10, 16, 20
+###### Art. 97 Huissier
 
-…
+<sup>1</sup> Pour toute mission spéciale d'un huisser notamment dans le cadre de l'administration des preuves, il est perçu un émolument de 100 francs par heure. Cet émolument est majoré de 50 francs par heure si l'opération comporte des risques ou des difficultés particulières. Si l'opération se déroule entre 20 heures et 6 heures, un samedi, un dimanche, ou un jour férié, l'émolument est doublé.
 
-Art. 79
-1
+<sup>2</sup> Les frais de déplacement et les autres débours de l'huissier s'ajoutent à l'émolument.
 
-Renvoi
+# Partie VI Dispositions transitoires et finales
 
-5, 10, 20
+###### Art. 98 Entrée en vigueur
 
-Pour un renvoi d'audience, la partie qui l'a demandé paie :
- en procédure sommaire ou provisionnelle : 40 francs;
- en procédure ordinaire : 60 francs.
+<sup>1</sup> Le présent tarif entre en vigueur le 1er janvier 2011.
 
-Art. 80
-Art. 81
-Art. 82
-Art. 83
+<sup>2</sup> Il remplace le tarif des frais judiciaires en matière civile du 4 décembre 1984.
 
-10, 20
+###### Art. 99 Disposition transitoire
 
-…
+<sup>1</sup> Les procédures en cours à l'entrée en vigueur du présent tarif restent soumises au tarif des frais judiciaires en matière civile du 4 décembre 1984 jusqu'à la clôture de l'instance.
 
-10, 20
+<sup>2</sup> Les recours, les appels, les demandes de révision et d'exécution régis par le Code de procédure civile suisse sont soumis au présent tarif.
 
-…
+###### Art. 100 Maintien transitoire
 
-10, 20
+<sup>1</sup> Le tarif des frais judiciaires en matière civile du 4 décembre 1984 continue à s'appliquer pour toutes les procédures visées à l'article 174 du code de droit privé judiciaire vaudois du 12 janvier 2010.
 
-…
-
-10, 20
-
-…
-
-Art. 84
-
-Mesures provisionnelles et incidents
-
-9, 20, 21
-
-1
-
-Pour des mesures provisionnelles, pour un incident ou pour toute autre question tranchée avant le jugement, le requérant
-paie audience comprise :
- en procédure sommaire : 120 francs;
- en procédure ordinaire : 300 francs.
-2
-3
-
-Cet émolument peut, le cas échéant, être cumulé avec celui de l'audience préliminaire.
-L'article 12a est réservé
-
-Art. 85
-1
-
-10, 16, 20
-
-Pour des mesures préprovisionnelles, le requérant paie :
- en procédure sommaire : 60 francs;
- en procédure ordinaire : 100 francs.
-
-Art. 86
-
-20
-
-Art. 86a
-
-…
-
-20
-
-1
-
-A
-
-Il n'est pas dû d'émolument pour les incidents jugés sans motifs, ni dépens, ni recours (art. 151 CPC ), ni pour les
-incidents soulevés d'office par le juge (art. 152 CPC), sous réserve du déclinatoire.
-Art. 86b
-1
-
-en procédure sommaire : 60 francs ;
-en procédure ordinaire : 100 francs.
-
-L'article 12a est réservé
-
-Art. 87
-1
-
-20, 21, 22
-
-Lorsque le juge prononce le déclinatoire d’office, la partie qui donne lieu au déclinatoire paie :
-
-
-
-2
-
-Déclinatoire d'office
-
-Expertise hors procès, constat
-
-5, 10, 20, 22
-
-Pour une ordonnance de constat d'urgence, le requérant paie : 150 francs.
-
-2
-
-Pour une ordonnance d’expertise hors procès, y compris l’audience en nomination d’expert, le requérant paie :
-de 300 à 1'500 francs.
-3
-
-Pour une ordonnance de complément d'expertise, le requérant paie : 150 francs.
-
-Art. 88
-1
-
-5, 10, 20, 22
-
-Pour la présidence d’un constat d’urgence, la partie requérante paie par demi-heure ou fraction de demi-heure : 50 francs.
-
-270.11.5
-Art. 89
-
-10, 20
-
-Art. 89a
-
-…
-
-7, 10, 16, 20
-
-Art. 90
-1
-
-T. frais judiciaires en matière civile
-
-…
-
-Exécution forcée
-
-10, 20
-
-Pour la sommation préalable d'exécution forcée, la partie requérante paie : 100 francs.
-
-Art. 91
-
-10, 20, 22
-
-1
-
-Pour une ordonnance ou un refus d’ouverture forcée, pour une ordonnance ou un avis d’exécution forcée, ou pour une
-ordonnance d’expulsion, la partie requérante paie de : 100 à 300 francs.
-Art. 92
-
-5, 10, 20, 22
-
-1
-
-Pour l’exécution d’une ordonnance d’exécution forcée, d’un jugement, d’une ordonnance de mesures provisionnelles ou
-d’une ordonnance de production, ou pour l’exécution d’une ouverture forcée par demi-heure ou fraction de
-demi-heure : 50 francs.
-2
-
-Pour l’exécution d’une ordonnance d’expulsion d’un locataire ou d’un fermier, par demi-heure ou fraction de
-demi-heure : 50 francs.
-Art. 93
-
-10, 20, 22
-
-1
-
-Pour une décision fixant les frais et les dépens après une expertise hors procès, une exécution forcée, ou un constat
-d’urgence : 80 francs.
-Art. 94
-1
-
-2
-
-10, 20
-
-Pour la constitution d'une commission de bornage : 250 francs.
-
-Art. 95
-1
-
-Bornage
-
-10, 20
-
-Pour une séance de bornage, procès-verbal compris : 200 francs.
-Les indemnités versées aux membres de la commission s'ajoutent à cet émolument.
-
-Art. 96
-Art. 97
-
-10, 20
-
-10, 20
-
-Art. 98
-
-…
-…
-Commerce de bétail. Garantie
-
-10, 20
-
-1
-
-Pour une ordonnance sur l'abattage, l'autopsie, la vente aux enchères de l'animal, la consignation du prix de vente ou le
-cautionnement remplaçant la vente : 150 francs.
-Art. 99
-
-20
-
-Art. 100
-
-…
-Assurances complémentaires à l'assurance-maladie sociale
-
-16, 17
-
-1
-
-Les émoluments et débours prévus par le présent tarif ne sont pas perçus auprès des parties dans les causes concernant les
-A
-assurances complémentaires à l'assurance-maladie sociale, sauf à l'égard de la partie téméraire (art. 47, al. 3, LSA ).
-Art. 101
-1
-
-Poursuite et séquestre
-
-9, 17, 20
-
-Les émoluments et débours relatifs aux opérations accomplies par le juge de paix comme juge en matière sommaire de
-A
-poursuite (art. 36 LVLP ) ou comme autorité de séquestre (art. 39 LVLP ) sont fixés par l'ordonnance sur les émoluments
-B
-perçus en application de la loi fédérale sur la poursuite pour dette et la faillite (OELP ) et par tarif cantonal des frais
-C
-judiciaires en matière de poursuite et faillite .
-
-270.11.5
-
-Procédure civile en général
-2
-
-…
-
-3
-
-…
-
-Art. 102
-Art. 103
-Art. 104
-Art. 105
-
-10, 20
-
-10, 20
-
-10, 20
-
-…
-…
-…
-
-4, 14, 20
-
-…
-
-14, 20
-
-Art. 105bis …
-
-Sous-section II
-Art. 106
-
-Affaires non contentieuses
-
-Inventaire - Vente aux enchères
-
-5, 8, 10, 20, 22
-
-1
-
-…
-
-2
-
-Pour présider une vente aux enchères des biens d’un pupille ou d’une chose trouvée, par demi-heure ou fraction de
-demi-heure : 50 francs.
-3
-
-…
-
-4
-
-…
-
-5
-
-…
-
-Art. 107
-
-Testament - Mise à ban - Choses trouvées - Vente et consignation
-
-5, 8, 10, 20, 22
-
-1
-
-…
-
-2
-
-Pour la conservation d'un testament, par an : 10 francs.
-
-3
-
-Pour recevoir le dépôt de l'écrit constatant la teneur d'un testament oral et dresser procès-verbal de la déclaration des
-A
-témoins (art. 507, al. 1 et 2 CC ) : 100 francs.
-4
-
-Pour prononcer la mise à ban d’une forêt ou d’un pâturage, pour ordonner une interdiction de passage ou d’usage abusif,
-le requérant : 100 à 300 francs.
-5
-
-Pour les ordonnances de publication, la remise ou la restitution d'un objet trouvé : 60 francs.
-
-6
-
-Pour une ordonnance de vente aux enchères de l'objet trouvé : 100 francs.
-
-7
-
-Pour un prononcé en cas de contestation sur les frais et sur la gratification : 100 francs.
-
-8
-
-Pour une ordonnance ou autorisation de vente, de consignation, de rétention ou de dépôt : 100 francs.
-
-9
-
-Pour une réception du produit de vente et l'envoi à l'ayant droit, celui-ci paie : 100 francs.
-
-Art. 108
-1
-
-Exécution d'un contrat - Rétention de meubles - Expertise sur bénéfice
-
-8, 10, 20, 22
-
-A
-
-Pour la fixation du délai d'exécution d'un contrat (art. 114, ch. 3, 8 et 9 OJV ) : 100 francs.
-
-2
-
-…
-
-3
-
-B
-
-Pour la nomination de l'expert prévue aux articles 322a et 322c CO (art. 114, ch. 7 OJV), par personne nommée,
-assermentation comprise : 150 francs.
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
-4
-
-…
-
-Art. 109
-Art. 110
-Art. 111
-Art. 112
-Art. 113
-Art. 114
-Art. 115
-Art. 116
-Art. 117
-Art. 118
-Art. 119
-
-8
-
-…
-
-5, 8
-
-8
-
-…
-
-8
-
-…
-
-8
-
-…
-
-8
-
-…
-
-8
-
-…
-
-8
-
-…
-
-8
-
-…
-
-8
-
-…
-
-8
-
-…
-
-Art. 120
-1
-2
-
-…
-
-Légalisation
-
-10, 16, 20, 22
-
-Pour la légalisation d’une ou plusieurs signatures sur le même acte : 50 francs.
-Pour un visa pour date certaine : 50 francs.
-
-3
-
-Si le juge doit se rendre à domicile, l’émolument ci-dessus est majoré de 50 francs par demi-heure ou fraction de
-demi-heure, ainsi que des frais de transport.
-Art. 121
-1
-2
-
-Déclaration d'ouverture d'action
-
-Pour une déclaration d’ouverture ou d’absence d’ouverture d’action : 50 francs.
-Pour toutes autres déclarations, attestations ou visas (notamment photo pour passeport) : 50 francs.
-
-Art. 122
-1
-
-10, 20, 22
-
-Recherches
-
-5, 10, 20, 22
-
-Pour des recherches aux archives par demi-heure ou fraction de demi-heure : 50 francs.
-
-Art. 122a
-
-20, 22
-
-…
-
-SECTION IV
-Art. 123
-
-20
-
-...
-…
-
-Sous-section III
-Art. 124
-
-5, 20
-
-Art. 124a
-
-20
-
-Affaires successorales
-
-20, 22
-
-…
-Succession ab intestat
-
-20, 22
-
-1
-
-Pour une procédure de dévolution successorale relative à des héritiers de la première parentèle, toutes les opérations
-comprises à l'exception des mesures de sûreté et de la remise du certificat d'héritier, l'émolument est de 200 à 400 francs.
-2
-3
-4
-
-Pour des héritiers de la deuxième parentèle, l'émolument est de 400 à 700 francs.
-Pour des héritiers de la troisième parentèle, l'émolument est de 700 à 1'000 francs.
-Si la succession est dénuée de biens, l’émolument est réduit à 100 francs.
-
-270.11.5
-
-Procédure civile en général
-
-Art. 124b
-
-Succession testamentaire
-
-20
-
-1
-
-Pour une dévolution successorale testamentaire, toutes les opérations comprises à l'exception des mesures de sûreté et de
-la remise du certificat d'héritier, l'émolument est de 400 à 1'200 francs.
-Art. 125
-
-5, 20
-
-Art. 125a
-
-5, 20
-
-Art. 125b
-1
-2
-3
-4
-5
-
-…
-…
-Mesures de sûretés
-
-20, 22
-
-Pour le blocage d’un compte bancaire, postal ou de même nature, il est dû un émolument de 100 francs.
-Pour l'apposition de scellés, il est dû un émolument de 150 francs.
-Pour une décision du juge de paix ordonnant l’administration officielle, il est dû un émolument de 200 francs.
-Pour toute autre mesure de sûreté, il est dû un émolument de 150 francs par opération.
-Pour un prononcé sur la fourniture de sûretés, il est dû, selon l’importance de l’actif, un émolument de 50 à 300 francs
-
-Art. 126
-
-Inventaire civil
-
-20
-
-1
-
-A
-
-Pour l'établissement de l'inventaire civil prévu à l'article 553 CC , il est dû un émolument de base de 100 francs augmenté
-d'un montant de 1°/oo de l'actif net inventorié de la succession, mais 1'000 francs au maximum. Cette disposition n'est
-B
-applicable que dans les cas où l'inventaire civil peut être facturé (art. 525 CPC ).
-2
-
-Pour la désignation et la mise en oeuvre d'un expert chargé de l'estimation des biens successoraux, il est dû un émolument
-de 100 francs.
-Art. 127
-Art. 128
-Art. 129
-Art. 130
-Art. 131
-
-20
-
-20
-
-5, 20
-
-20
-
-…
-…
-…
-…
-Certificat d'héritier
-
-5, 20, 21
-
-1
-
-Pour la délivrance d'un certificat d'héritier, il est dû un émolument de base de 100 francs augmenté d'un montant de 1°/oo
-de l'actif net inventorié de la succession, mais 10'000 francs au maximum.
-2
-
-En l'absence d'inventaire civil, l'émolument est calculé sur la base de la fortune nette imposable résultant de la dernière
-taxation du défunt passée en force. Si le défunt était marié, le taux est fixé à 0,5°/oo. L'émolument pourra être reconsidéré
-en fonction d'autres éléments fournis par les héritiers.
-3
-
-Le même émolument est dû pour la délivrance d'une attestation d'exécuteur testamentaire. Au cas où les héritiers ou
-l'exécuteur testamentaire demandent ultérieurement la délivrance d'un certificat d'héritier, l'émolument perçu en vertu de la
-présente disposition sera déduit.
-4
-
-Le même émolument est dû pour la délivrance d'une déclaration d'ayant droit après la révocation d'une faillite.
-
-Art. 132
-
-Attestation d'héritier
-
-20
-
-1
-
-Pour la délivrance d'une attestation d'héritier en vue du transfert de propriété d'éléments d'un actif successoral, il est dû un
-émolument de 50 francs.
-Art. 133
-
-Acceptation et répudiation
-
-4, 20
-
-1
-
-Pour un prononcé sur une demande de prolongation du délai pour accepter ou répudier une succession, il est dû un
-émolument de 60 francs.
-2
-
-Pour un prononcé sur une demande de restitution du délai pour accepter ou répudier une succession, il est dû un
-émolument de 150 francs.
-
-270.11.5
-Art. 134
-1
-
-T. frais judiciaires en matière civile
-
-20, 22
-A
-
-Pour un prononcé constatant l’irrecevabilité d’une répudiation (art. 543 CPC ) : 150 francs.
-
-Art. 135
-
-5, 20
-
-…
-
-Art. 136
-1
-
-En cas de répudiation, l'émolument est à la charge de la masse en faillite.
-
-Art. 136a
-
-Absence
-
-20
-
-1
-
-A
-
-Pour requérir une déclaration d'absence (art. 550 CC ), pour une décision relative aux biens d'un absent (art. 605 et 608
-B
-CPC ) et pour la remise des biens d'un absent, l'émolument est fixé entre 30 et 200 francs par opération.
-Art. 136b
-
-Bénéfice d'inventaire
-
-20
-
-1
-
-Pour une procédure de bénéfice d'inventaire, toutes opérations comprises, à l'exception de la remise du certificat d'héritier,
-l'émolument est de 800 à 3'500 francs.
-Art. 136c
-
-Liquidation officielle
-
-20
-
-1
-
-Pour l'ensemble des opérations relatives à une liquidation officielle, il est dû un émolument de 180 à 700 francs, qui est
-réduit à 100 francs si la liquidation officielle a lieu après bénéfice d'inventaire ou si le président du tribunal
-A
-d'arrondissement ordonne la liquidation par l'office des faillites selon l'article 560, alinéa 2 CPC .
-Art. 136d
-
-Pacte successoral
-
-20
-
-1
-
-Pour une ordonnance d'inventaire en cas de pacte successoral avec transfert entre vifs et pour l'établissement du passif en
-A
-cas de pacte successoral (art. 2, ch. 13 LVCC ), il est dû un émolument de 60 à 240 francs.
-Art. 136e
-
-Légataire
-
-20
-
-1
-
-Pour un prononcé de mesures conservatoires requises par un légataire pour la sauvegarde de ses droits (art. 2, ch. 20a
-A
-LVCC ), il est dû un émolument de 100 francs.
-
-Sous-section IV
-Art. 137
-
-Autres opérations
-
-Enquêtes civiles
-
-20
-
-5, 15, 20
-
-1
-
-Pour les enquêtes en matière civile de la compétence du juge ou de l'autorité tutélaire, y compris l'audition de l'enfant, il
-est perçu un émolument de 300 à 1'000 francs.
-Art. 137a
-
-Mesures d'urgences
-
-20
-
-1
-
-Pour des mesures provisionnelles en matière de protection des mineurs ou de majeurs, qu'elles soient de la compétence du
-juge ou de l'autorité tutélaire, y compris les mesures préprovisionnelles, il est dû un émolument de 300 francs.
-Art. 138
-Art. 139
-
-20
-
-10, 20
-
-…
-…
-
-SECTION V
-Art. 140
-
-GREFFIERS
-
-20
-
-5, 10, 20, 22
-
-1
-
-Pour toutes les opérations relatives à une déclaration d'exécuter ou à la rédaction d'une attestation ou déclaration qui n'est
-pas remise d'office, un émolument de 20 à 200 francs peut être perçu.
-2
-
-Pour les copies, photocopies, ou extraits d’actes, certifiés conformes, qui ne sont pas délivrés d’office, il est dû un
-émolument de 4 francs par page ou fraction de page, mais 20 francs au moins.
-3
-
-S’il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées
-que 2 francs
-4
-
-Pour des recherches dans les archives, nécessitant plus d’une demi-heure, il est perçu un émolument de 40 francs par
-demi-heure ou fraction ultérieure de demi-heure.
-
-270.11.5
-
-Procédure civile en général
-
-Art. 141
-Art. 142
-Art. 143
-Art. 144
-Art. 145
-Art. 146
-
-5, 20
-
-10, 20
-
-10, 20
-
-10, 20
-
-10, 20
-
-20
-
-…
-…
-…
-…
-…
-…
-
-SECTION VI
-Art. 147
-
-HUISSIERS
-
-20
-
-8, 20, 22
-
-1
-
-Pour une notification d’exploit par remise à la personne ou par affichage, ou pour une citation verbale, frais de
-déplacement non compris : 40 francs.
-2
-
-…
-
-Art. 148
-Art. 149
-
-5, 10, 20
-
-…
-
-5, 10, 20, 22
-
-1
-
-Pour l’assistance à une expertise, à un constat, à l’exécution forcée d’un jugement ou d’une ordonnance de mesures
-provisionnelles, à une ouverture forcée ou à une expulsion, à des mesures conservatoires, à l’apposition de scellés ou à la
-prise d’inventaire, par demi-heure ou fraction de demi-heure : 40 francs.
-Art. 150
-Art. 151
-Art. 152
-
-20
-
-20
-
-…
-…
-
-5, 10, 20
-
-…
-
-Chapitre II
-
-Cour civile, tribunaux d'arrondissement, présidents, tribunaux d'expropriation,
-7, 16
-Tribunal des baux
-
-SECTION I
-
-RÈGLES GÉNÉRALES
-
-Art. 153
-1
-
-Teneur de l'émolument
-
-Les émoluments du présent chapitre sont globaux et couvrent toutes les opérations de l'affaire, débours compris.
-
-2
-
-Toutefois, lorsque la communication ou la notification d'un acte doit être faite ou tentée plus de trois fois ou à plus de trois
-adresses, les débours supplémentaires de cette communication ou de cette notification sont ajoutés à l'émolument; il en est
-de même des frais de publication.
-Art. 154
-
-Suspension d'audience
-
-1
-
-Sous réserve des dispositions fixant l'émolument en fonction de la durée de l'audience, la suspension de l'audience et sa
-reprise ne modifient pas l'émolument.
-Art. 155
-
-Fin du procès avant l'audience préliminaire
-
-12, 16, 19
-
-1
-
-Lorsque le procès prend fin avant la fixation de l'audience préliminaire, notamment en cas de désistement, déclinatoire,
-transaction ou passé-expédient, les émoluments de demande et de réponse peuvent être réduits de moitié au maximum
-compte tenu des travaux effectués par le greffe. Le surplus des émoluments est restitué aux parties.
-2
-
-L'émolument pourra être réduit au maximum d'un quart lorsque l'audience préliminaire aura été fixée.
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
-12, 16
-
-Art. 156
-
-Transaction
-a) Sur le fond
-
-1
-
-En cas de transaction au fond avant l'audience préliminaire ou la première audience en procédure sommaire, il n'est pas dû
-d'émolument supplémentaire même si le juge est requis de rendre une décision sur les frais.
-2
-
-Si la transaction intervient à l'audience préliminaire, l'émolument est fixé à la moitié de l'émolument de cette audience.
-
-3
-
-Lorsque la transaction intervient entre l'audience préliminaire et l'audience de jugement, l'émolument est fixé au quart de
-l'émolument de jugement.
-4
-
-Si la transaction intervient à l'audience de jugement, l'émolument est fixé à la moitié de l'émolument de cette audience.
-
-Art. 156a
-
-b) Sur une autre question
-
-16
-
-1
-
-Lorsque, dans une procédure de mesures provisionnelles, dans une procédure incidente ou dans une procédure spéciale,
-les parties transigent sur l'objet de cette procédure, l'émolument est fixé au quart de l'émolument dû pour celle-ci si la
-transaction intervient avant l'audience et à la moitié si elle intervient à l'audience.
-Art. 156b
-
-c) Transaction partielle
-
-16
-
-1
-
-Les deux articles précédents ne s'appliquent pas si la transaction n'est que partielle à moins que reste seule à trancher la
-question des dépens et qu'elle puisse l'être par une décision non motivée.
-Art. 156c
-1
-
-d) Charge de l'émolument
-
-16
-
-L'émolument est payé :
- par chaque partie lorsque la transaction porte sur le fond ou sur des mesures provisionnelles requises dans un
-procès concernant l'état des personnes ou la modification d'un jugement de divorce;
- par la partie requérante pour les autres procédures provisionnelles et les procédures incidentes.
-
-Art. 157
-
-Audience préliminaire après réforme
-
-9, 12, 16, 19
-
-1
-
-Lorsqu'une nouvelle audience préliminaire est tenue après réforme, il est perçu de la (les) partie(s) qui a (ont) obtenu la
-réforme la moitié de l'émolument d'audience préliminaire.
-Art. 158
-1
-2
-
-Passé-expédient
-
-9, 16
-
-En cas de passé-expédient, l'émolument est le même que s'il y a transaction.
-Il est dû par la partie qui passe expédient.
-
-Art. 159
-
-Procédures incidentes
-
-16, 19
-
-1
-
-L'émolument prévu pour les incidents s'applique aux procédures introduites en la forme incidente, soit notamment au
-A
-déclinatoire (art. 59 CPC) , à la jonction et à la division de causes (art. 75 et 76 CPC), à l'intervention (art. 81 CPC), à
-l'appel en cause (art. 84 CPC), à la demande de sûretés (art. 96 CPC), à la suspension de l'instruction (art. 123 CPC), à
-l'exception de procédure (art. 142 CPC) et à la requête de preuve à futur (art. 248 CPC).
-2
-3
-
-En cas de requête de preuve à futur, l'indemnisation des témoins ou les honoraires de l'expert s'ajoutent à l'émolument.
-L'article 12a est réservé.
-
-Art. 160
-
-16
-
-1
-
-L'émolument prévu pour les mesures provisionnelles ou les incidents est dû aussi lorsque la procédure de mesures
-provisionnelles ou la procédure incidente est introduite à une audience préliminaire ou à une audience de jugement.
-2
-
-Un délai est fixé au requérant pour payer cet émolument.
-
-Art. 161
-1
-
-16, 20
-A
-
-Il n'est pas dû d'émolument pour les incidents jugés sans motifs, ni dépens, ni recours (art. 151 CPC ), ni pour les
-incidents soulevés d'office par le juge (art. 152 CPC), sous réserve du déclinatoire.
-
-270.11.5
-
-Procédure civile en général
-
-Art. 162
-
-12, 16, 19
-
-…
-
-Art. 163
-1
-
-2
-3
-4
-
-Déclinatoire d'office
-
-8, 9, 12, 16
-
-Lorsque le juge prononce le déclinatoire d'office,
-avant l'ouverture de l'audience de jugement, l'émolument est le même qu'en matière d'incident;
-après l'ouverture de l'audience de jugement, l'émolument est réduit à la moitié de celui qui est dû pour ladite
-audience.
-L'émolument est dû par la partie demanderesse.
-Le même émolument est dû par la partie défenderesse si celle-ci a procédé.
-Les articles 12a et 155 (fin du procès avant l'audience préliminaire) sont réservés.
-
-Art. 164
-
-Question préalable
-
-16
-
-1
-
-A
-
-Lorsqu'il y a eu une instruction séparée sur une question préalable (art. 285 CPC) , l'émolument d'audience de jugement
-est réduit à la moitié, le solde étant demandé, le cas échéant, au moment de l'appointement de la seconde audience de
-jugement.
-2
-
-L'article 12a est réservé.
-
-Art. 165
-1
-
-Jugements par défaut
-
-16
-
-L'émolument dû par la partie qui a comparu est réduit :
-de moitié, si le jugement est rendu par défaut à l'audience préliminaire,
-d'un quart, si le jugement est rendu par défaut à l'audience de jugement.
-
-2
-
-Cette règle ne s'applique pas aux causes concernant l'état des personnes, la modification de jugement de divorce et la
-demande d'entretien.
-3
-
-L'article 12a est réservé.
-
-Art. 166
-
-16
-
-1
-
-Lorsque toutes les parties font défaut à une audience préliminaire ou de jugement, le juge fixe le montant que les parties
-sont condamnées solidairement à payer comme frais d'audience, en tenant compte de l'importance de la cause et des
-mesures d'instruction ordonnées pour ladite audience.
-Art. 167
-1
-
-Péremption
-
-12, 16
-
-Aucun émolument n'est perçu pour un prononcé constatant la péremption de l'instance.
-
-Art. 168
-
-Cause perdant son objet
-
-9, 16
-
-1
-
-Il n'est pas perçu d'émolument de radiation lorsqu'une cause perd son objet, notamment s'il s'agit d'une cause concernant
-l'état des personnes, de prestations alimentaires ou l'autorité parentale, par suite du décès d'une partie ou d'un enfant.
-
-SECTION II
-Art. 169
-
-COUR CIVILE
-
-16
-
-Demande ou réponse
-
-16, 19
-
-1
-
-Pour le dépôt d'une demande ou d'une réponse, la partie paie, pour une valeur litigieuse déterminée par ses propres
-conclusions actives :
-- jusqu'à 250'000 francs :
-2'000 francs
-- au-delà de 250'000 francs et jusqu'à 500'000 francs :
-2'500 francs
-- au-delà de 500'000 francs : un émolument de base de 3'500 francs, plus 0,5%
-de la valeur litigieuse qui dépasse 500'000 francs, mais au maximum 50'000
-francs.
-2
-
-Lorsque la Cour civile est saisie en qualité de juridiction cantonale unique sans égard à la valeur litigieuse, la partie dont
-les conclusions actives sont inférieures à 100'000 francs paie :
-- jusqu'à 30'000 francs :
-750 francs
-- au-delà de 30'000 francs :
-1'500 francs
-3
-
-Dans tous les cas, la partie qui conclut uniquement à libération paie un émolument de 500 francs.
-
-270.11.5
-Art. 170
-1
-
-2
-
-Mesures préprovisionnelles
-
-16, 19
-
-Pour des mesures préprovisionnelles, le requérant paie un émolument de 350 francs.
-
-Art. 170a
-1
-
-T. frais judiciaires en matière civile
-
-Mesures provisionnelles, incident
-
-16, 19
-
-Pour des mesures provisionnelles ou pour un incident, le requérant paie 900 francs.
-Cet émolument est augmenté de 500 francs par demi-journée si l'audience dure plus d'une demi-journée.
-
-3
-
-En dérogation à l'article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
-des parties le permette, le juge peut augmenter l'émolument des mesures provisionnelles jusqu'à concurrence de 30'000
-francs.
-4
-5
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-L'article 12a est réservé.
-
-Art. 170b
-1
-2
-3
-4
-5
-
-2
-3
-4
-
-16, 19
-
-Pour un appel de mesures provisionnelles, l'appelant paie 1'500 francs.
-Cet émolument est augmenté de 800 francs par demi-journée si l'audience dure plus d'une demi-journée.
-L'article 170a, alinéa 3 est applicable.
-En cas de retrait de l'appel avant l'audience, l'émolument est réduit au quart.
-L'article 12a est réservé.
-
-Art. 171
-1
-
-Appel
-
-Témoins
-
-6, 16
-
-Pour l'audition de chaque témoin qu'elle requiert, la partie paie 80 francs.
-Les frais d'indemnisation du témoin s'ajoutent à ce montant.
-L'émolument est réduit à 40 francs si le témoin ne se présente pas.
-L'émolument peut être augmenté jusqu'à 250 francs au maximum si l'audition du témoin nécessite un temps considérable.
-
-Art. 172
-
-Audience préliminaire
-
-9, 12, 16
-
-1
-
-Pour l'audience préliminaire, chaque partie paie un émolument dont le montant est déterminé selon les règles fixées à
-l'article 169.
-2
-
-A
-
-Si l'audience préliminaire est supprimée en application des articles 288 ou 289 CPC , l'émolument est réduit de moitié.
-
-Art. 173
-
-Jugement
-
-9, 16
-
-1
-
-Pour l'audience de jugement, chaque partie paie un émolument dont le montant est déterminé selon les règles fixées à
-l'article 169.
-2
-
-Toutefois, l'émolument dû par la partie défenderesse qui conclut à libération ou, reconventionnellement, au paiement
-d'une somme n'excédant pas 30'000 francs, est augmenté du montant dû par la partie demanderesse lorsque les conclusions
-de cette dernière dépassent cette valeur litigieuse.
-Art. 174
-
-Contrat de travail
-
-6, 8, 11, 16
-
-1
-
-Les émoluments relatifs aux contestations relevant d'un contrat de travail sont réduits de moitié, sauf à l'égard de la partie
-A
-téméraire (art. 10, al. 2, LJT ).
-Art. 174a
-1
-
-Procédures gratuites
-
-12, 16, 17
-
-Est réservée la gratuité de la procédure dans les causes relevant de la loi fédérale du 24 mars 1995 sur l'égalité (art. 12, al.
-A
-B
-2, Leg ) ou concernant les assurances complémentaires à l'assurance-maladie sociale (art. 47, al. 3, LSA ), sauf à l'égard
-de la partie téméraire.
-
-270.11.5
-
-Procédure civile en général
-
-Art. 174b
-
-12, 16
-
-…
-
-Art. 175
-
-Suppression de l'audience de jugement
-
-6, 8, 12, 16, 22
-
-1
-
-En cas de suppression de l’audience de jugement à la requête commune des parties, l’émolument est réduit de moitié, mais
-au maximum de 2'000 francs.
-Art. 175a
-
-Transaction postérieure au jugement
-
-16
-
-1
-
-Si la transaction intervient dans les trente jours dès la notification du dispositif, le tiers de l'émolument d'audience de
-jugement est restitué.
-Art. 176
-
-Réduction des émoluments
-
-6, 8, 9, 16
-
-1
-
-Pour les causes dont la valeur litigieuse est supérieure à 500'000 francs, le total des émoluments peut être réduit en tenant
-compte de la complexité de l'affaire et des travaux accomplis par la cour et le greffe.
-Art. 177
-
-Recours au Tribunal fédéral
-
-6, 8, 9, 16
-
-1
-
-Pour le dépôt d'un recours au Tribunal fédéral et les opérations que cette démarche impose à l'autorité cantonale, il est
-perçu un émolument de 100 francs.
-Art. 177a
-Art. 177b
-
-8, 12, 16
-
-…
-
-12, 16
-
-…
-
-SECTION III
-Art. 178
-
-CHAMBRE DU CONTENTIEUX DES FONCTIONNAIRES
-
-16
-
-6, 8, 16
-
-1
-
-Pour les causes engagées devant la Chambre du contentieux des fonctionnaires sont perçus les mêmes émoluments que
-pour les causes relevant de la Cour civile, réduits de moitié.
-2
-
-Pour les causes engagées devant le président de ladite chambre, il n'est pas perçu d'émolument.
-
-Art. 178a
-Art. 178b
-Art. 178c
-Art. 178d
-
-8, 16
-
-8, 16
-
-…
-…
-
-8, 12, 16
-
-…
-
-12, 16
-
-…
-
-SECTION IV
-Art. 179
-
-PRÉSIDENT DE LA COUR CIVILE, EN MATIÈRE D'ARBITRAGE
-
-16
-
-6, 8, 16, 19
-
-1
-
-Pour la nomination, la révocation, la récusation, le remplacement d'arbitres et la prolongation de la durée de leur mission,
-chaque partie paie un émolument de 100 à 600 francs.
-2
-
-Pour statuer ou faire statuer sur des mesures provisionnelles ou pour procéder ou faire procéder par un magistrat judiciaire
-à l'exécution de mesures probatoires pour lesquelles le concours de l'autorité judiciaire est requis, la partie requérante paie
-un émolument de 100 à 600 francs. L'émolument prévu, le cas échéant, pour l'accomplissement de l'opération devant la
-Cour civile ou l'un de ses juges s'y ajoute.
-
-SECTION V
-Art. 180
-1
-2
-3
-
-RÈGLES COMMUNES AUX TRIBUNAUX D'ARRONDISSEMENT,16,TRIBUNAUX
-D'EXPROPRIATION ,
-18
-PRÉSIDENTS ET TRIBUNAL DES BAUX (BAIL COMMERCIAL)
-Témoins
-
-16, 18, 19, 22
-
-Pour l'audition de chaque témoin qu'elle requiert, la partie paie 50 francs.
-A
-
-Lorsque le témoin est entendu avant l'audience de jugement (art. 340, al. 2, CPC) , il est perçu 80 francs.
-Les frais d'indemnisation du témoin s'ajoutent à ce montant.
-
-270.11.5
-4
-5
-
-T. frais judiciaires en matière civile
-
-L'émolument est réduit de moitié si le témoin n'a pas été entendu après avoir été cité.
-L'émolument peut être augmenté jusqu'à 150 francs au maximum si l'audition du témoin nécessite un temps considérable.
-
-6
-
-Lorsque le témoin est cité d’office par le juge, l’émolument et les frais d’indemnisation sont répartis à parts égales entre
-les parties.
-
-SECTION VI
-
-TRIBUNAUX D'ARRONDISSEMENT
-
-Sous-section I
-
-Causes patrimoniales
-
-Art. 181
-1
-
-En général
-
-16
-
-16
-
-6, 7, 16, 19, 22
-
-Pour les causes patrimoniales d’une valeur litigieuse inférieure ou égale à 100'000 francs, chaque partie paie :
-un émolument de demande ou de réponse de 1'000 francs ;
-un émolument d’audience préliminaire de 1'000 francs ;
-un émolument d’audience de jugement de 1'500 francs, plus 750 francs par demi-journée supplémentaire si
-l’audience dure plus d’une demi-journée.
-
-2
-3
-
-Les émoluments dus par la partie dont les conclusions dépassent 100'000 francs sont ceux prévus devant la Cour civile.
-L’article 12a est réservé.
-
-Art. 181a
-
-Jugement sans assesseurs
-
-16, 19, 22
-
-1
-
-Lorsque le président statue sans assesseurs, dans une cause de la compétence du tribunal d'arrondissement, chaque partie
-paie un émolument d'audience de jugement de 1'000 francs, plus 500 francs par demi-journée supplémentaire, si l'audience
-dure plus d'une demi-journée.
-2
-3
-
-L'article 181, alinéa 2 est réservé.
-L’article 12a est réservé.
-
-Art. 182
-1
-
-2
-
-6, 15, 16, 19
-
-Pour des mesures préprovisionnelles, le requérant paie un émolument de 200 francs.
-
-Art. 182a
-1
-
-Mesures préprovisionnelles
-
-Mesures provisionnelles, incident
-
-16, 22
-
-Pour des mesures provisionnelles ou pour un incident, le requérant paie 600 francs.
-Cet émolument est augmenté de 300 francs par demi-journée si l’audience dure plus d’une demi-journée.
-
-2bis
-
-En dérogation à l’article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
-des parties le permette, le juge peut augmenter l’émolument des mesures provisionnelles jusqu’à concurrence
-de 5'000 francs.
-3
-4
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-L'article 12a est réservé.
-
-Art. 182b
-1
-2
-
-Appel
-
-16, 19, 22
-
-Pour un appel de mesures provisionnelles, l’appelant paie 1'000 francs.
-Cet émolument est augmenté de 500 francs par demi-journée si l’audience dure plus d’une demi-journée.
-
-2bis
-
-En dérogation à l’article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
-des parties le permette, le juge peut augmenter l’émolument des mesures provisionnelles jusqu’à concurrence
-de 5'000 francs.
-3
-4
-
-En cas de retrait de l'appel avant l'audience, l'émolument est réduit au quart.
-L'article 12a est réservé.
-
-Art. 183
-1
-
-Conflit du travail
-
-6, 16
-
-Les émoluments relatifs aux contestations relevant d'un contrat de travail sont réduits de moitié, sauf à l'égard de la partie
-A
-téméraire (art. 10, al. 2, LJT ).
-
-270.11.5
-
-Procédure civile en général
-
-Art. 183a
-
-Procédures gratuites
-
-17
-
-1
-
-Est réservée la gratuité de la procédure dans les causes relevant de la loi fédérale du 24 mars 1995 sur l'égalité (art. 12, al.
-A
-B
-2, LEg ) ou concernant les assurances complémentaires à l'assurance-maladie sociale (art. 47, al. 3, LSA ), sauf à l'égard
-de la partie téméraire.
-
-Sous-section II
-Art. 184
-
-Etat des personnes
-
-a) En général
-
-16
-
-16, 22
-
-1
-
-Dans les causes concernant l’état des personnes et dans les actions en modification de jugement de divorce ou de
-séparation de corps, chaque partie paie :
-un émolument de demande ou de réponse de 250 francs ;
-un émolument d’audience préliminaire de 250 francs ;
-un émolument d’audience de jugement de 500 francs, plus 250 francs par demi-journée si l’audience dure plus
-d’une demi-journée.
-2
-
-Si une nouvelle audience préliminaire est tenue après Réforme, il n'est pas perçu d'émolument pour cette audience.
-
-Art. 184a
-
-b) Majoration
-
-16, 19
-
-1
-
-Lorsque l'un au moins des montants figurant dans les conclusions ou fixé par convention dépasse 1'200 francs par mois
-pour les rentes ou pensions en faveur d'une partie ou d'un enfant ou 120'000 francs pour une prétention en capital, y
-compris lorsqu'elle concerne le bénéfice de l'union conjugale, l'émolument d'audience de jugement est porté à 1'000 francs,
-plus 400 francs par demi-journée si l'audience dure plus d'une demi-journée.
-2
-
-Lorsque l'un au moins des montants figurant dans les conclusions ou fixé par convention dépasse 2'400 francs par mois
-pour les rentes ou pensions en faveur d'une partie ou d'un enfant ou 240'000 francs pour une prétention en capital, y
-compris lorsqu'elle concerne le bénéfice de l'union conjugale, ou encore lorsque les questions de droit sont particulièrement
-complexes, notamment en raison de l'application du droit étranger, le juge fixe librement l'émolument d'audience de
-jugement, mais au minimum à 2'000 francs et au maximum à 18'000 francs.
-Art. 184b
-Art. 184c
-
-16, 19
-
-…
-d) Base de calcul
-
-16
-
-1
-
-Lorsque les conclusions ne sont pas chiffrées ou que le jugement fixe les pensions à un montant supérieur à celui des
-conclusions, l'émolument est calculé sur la base des montants alloués.
-Art. 185
-
-Mesures provisionnelles, incident
-
-16, 22
-
-1
-
-Pour des mesures provisionnelles, y compris les mesures préprovisionnelles, chaque partie paie 200 francs par
-demi-journée d’audience.
-2
-
-Pour un incident, le requérant paie 400 francs.
-
-2bis
-
-En dérogation à l’article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
-des parties le permette, le juge peut augmenter l’émolument des mesures provisionnelles jusqu’à concurrence
-de 3'000 francs.
-3
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-
-Art. 186
-
-Appel
-
-6, 16
-
-1
-
-Pour un appel de mesures provisionnelles, la partie appelante paie 500 francs. Cet émolument est augmenté de 300 francs
-par demi-journée d'audience supplémentaire, si l'audience dure plus d'une demi-journée.
-2
-3
-
-En cas de retrait de l'appel avant l'audience, l'émolument est réduit au quart.
-
-L'émolument prévu par cet article peut être perçu en cas d'appel d'un prononcé de mesures protectrices de l'union
-conjugale.
-
-270.11.5
-Art. 187
-
-T. frais judiciaires en matière civile
-
-6, 9, 16, 22
-
-…
-
-SECTION VII
-Art. 188
-1
-
-TRIBUNAUX D'EXPROPRIATION
-
-16
-
-6, 9, 15, 16, 19, 22
-
-L’expropriant paie :
-pour l’ouverture de la procédure : 600 francs ;
-pour l’audience de jugement, y compris les incidents, un émolument de base de 600 francs et un émolument de
-½ % de la valeur litigieuse mais au maximum 30'000 francs.
-
-2
-3
-4
-
-Ces émoluments sont dus quel que soit le nombre des expropriés.
-A
-
-Les mêmes émoluments sont dus lorsque le président statue seul (art. 31, al. 2, LE) .
-L'article 12a est réservé.
-
-Art. 188a
-1
-2
-
-La valeur litigieuse est la somme des montants alloués à titre d'indemnité ou de contribution de plus-value.
-Les rétributions versées aux assesseurs et au secrétaire et les débours s'ajoutent aux émoluments.
-
-Art. 188b
-1
-
-16
-
-16, 19
-
-En cas de transaction, l'émolument est fixé :
-au quart de l'émolument de jugement, mais au moins à 150 francs si la transaction intervient avant l'audience de
-jugement;
-à la moitié du même émolument, mais au moins à 300 francs si la transaction intervient ultérieurement.
-
-2
-
-L'émolument est calculé pour chaque transaction d'après la somme des prétentions reconnues à titre d'indemnité ou de
-contribution de plus-value.
-3
-
-L'émolument n'est dû que par l'expropriant.
-
-Art. 188c
-
-16
-
-1
-
-En cas de renonciation à l'expropriation avant la clôture des débats, le président fixe librement l'émolument, qui ne peut
-dépasser 9'000 francs.
-
-SECTION VIII
-Art. 189
-1
-
-2
-3
-
-PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT ASSISTÉ D'EXPERTS-ARBITRES
-
-6, 9, 15, 16, 19
-
-Chaque partie paie :
-un émolument de 150 francs pour le mémoire de demande ou de réponse;
-un émolument d'audience de jugement de 300 francs plus ½ % de la valeur litigieuse mais au maximum 30'000
-francs.
-Les rétributions versées aux experts-arbitres et les débours s'ajoutent à ces émoluments.
-L'article 12a est réservé.
-
-SECTION IX
-
-PRÉSIDENT DU TRIBUNAL D'ARRONDISSEMENT
-
-Sous-section I
-
-Causes patrimoniales
-
-Art. 190
-1
-
-16
-
-En général
-
-16
-
-16
-
-6, 9, 16, 22
-
-Pour les causes patrimoniales d’une valeur litigieuse inférieure à 30'000 francs, chaque partie paie :
-un émolument de demande ou de réponse de 300 francs ;
-un émolument d’audience préliminaire de 300 francs ;
-un émolument d’audience de jugement de 750 francs, plus 300 francs par demi-journée si l’audience dure plus
-d’une demi-journée.
-
-2
-
-L’article 12a est réservé.
-
-270.11.5
-
-Procédure civile en général
-
-Art. 190a
-1
-
-2
-
-Mesures préprovisionnelles
-
-16, 19
-
-Pour des mesures préprovisionnelles, le requérant paie 200 francs.
-
-Art. 191a
-1
-
-16
-
-Aucun émolument supplémentaire n'est perçu pour l'audience de jugement lorsque le président s'adjoint des assesseurs.
-
-Art. 191
-1
-
-Jugement avec assesseurs
-
-Mesures provisionnelles, incident
-
-16, 22
-
-Pour des mesures provisionnelles ou pour un incident, le requérant paie 600 francs.
-Cet émolument est augmenté de 300 francs par demi-journée si l’audience dure plus d’une demi-journée.
-
-2bis
-
-En dérogation à l’article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
-des parties le permette, le juge peut augmenter l’émolument des mesures provisionnelles jusqu’à concurrence
-de 3'000 francs.
-3
-4
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-L'article 12a est réservé.
-
-Sous-section II
-Art. 192
-1
-
-Causes matrimoniales
-
-16
-
-Modification de jugement de divorce
-
-6, 16, 22
-
-Pour la modification d’un jugement de divorce ou de séparation de corps (art. 376, al. 2, litt. a et b), chaque partie paie :
-un émolument de demande ou de réponse de 250 francs ;
-un émolument d’audience préliminaire de 250 francs ;
-un émolument d’audience de jugement de 500 francs, plus 250 francs par demi-journée d’audience si
-l’audience dure plus d’une demi-journée.
-
-2
-
-Si une nouvelle audience préliminaire est tenue après réforme, il n'est pas perçu d'émolument pour cette audience.
-
-Art. 193
-
-Mesures provisionnelles, incident
-
-6, 16, 22
-
-1
-
-Pour des mesures provisionnelles, y compris les mesures préprovisionnelles, chaque partie paie 200 francs par
-demi-journée d’audience.
-2
-
-Pour un incident, le requérant paie 400 francs.
-
-2bis
-
-En dérogation à l’article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
-des parties le permette, le juge peut augmenter l’émolument des mesures provisionnelles jusqu’à concurrence
-de 3'000 francs.
-3
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-
-Art. 194
-1
-
-Divorce et séparation de corps sur requête commune
-a) Fond
-
-6, 9, 16, 22
-
-A
-
-En cas d’accord complet au sens de l’article 111 CC , chaque partie paie :
-un émolument de requête de 150 francs ;
-un émolument d’audience de 200 francs.
-
-2
-
-En cas d'accord partiel au sens de l'article 112 CC, l'émolument d'audience est porté à 250 francs puis à 150 francs par
-audience supplémentaire.
-3
-
-S'il ne peut être passé au jugement, ces émoluments restent dus.
-
-Art. 195
-
-b) Mesures provisionnelles
-
-6, 9, 16, 22
-
-1
-
-Pour des mesures provisionnelles, y compris les mesures préprovisionnelles, chaque partie paie 200 francs par
-demi-journée d’audience.
-2
-
-Pour un incident, le requérant paie 400 francs.
-
-2bis
-
-En dérogation à l’article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
-des parties le permette, le juge peut augmenter l’émolument des mesures provisionnelles jusqu’à concurrence
-de 3'000 francs.
-
-270.11.5
-3
-
-T. frais judiciaires en matière civile
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-
-Sous-section III
-Art. 196
-
-Autres procédures contentieuses
-
-Poursuite pour dettes et faillite
-
-16
-
-15, 16, 17
-
-1
-
-Les émoluments et débours relatifs aux opérations accomplies par le président comme juge en matière sommaire de
-A
-poursuite et faillite (art. 37 LVLP ) , comme autorité de séquestre (art. 39 LVLP) ou comme autorité de surveillance en
-matière de poursuite et faillite sont fixés par l'ordonnance sur les émoluments perçus en application de la loi fédérale sur la
-B
-C
-poursuite pour dettes et la faillite (OELP ) et par le tarif cantonal des frais judiciaires en matière de poursuite et faillite .
-2
-
-L'article 12a est réservé.
-
-Art. 197
-
-Contestations sur les droits de réponse et de rectification
-
-6, 9, 15, 16
-
-1
-
-A
-
-Pour les contestations sur le droit de réponse et le droit de rectification (Titre III de la loi sur la presse ), l'émolument dû
-par le requérant est fixé entre 200 et 1'000 francs.
-2
-
-L'article 12a est réservé.
-
-Art. 197a
-
-Assurances complémentaires à l'assurance-maladie sociale
-
-4, 6, 15, 16, 17
-
-1
-
-Les émoluments et débours prévus par le présent tarif ne sont pas perçus auprès des parties dans les causes concernant les
-A
-assurances complémentaires à l'assurance-maladie sociale, sauf à l'égard de la partie téméraire (art. 47, al. 3, LSA ).
-Art. 197b
-Art. 198
-1
-
-4, 6, 15, 16
-
-…
-
-Autres procédures sommaires
-
-16
-
-Pour les autres causes en procédure sommaire, l'émolument dû par le requérant est fixé entre 200 et 1'000 francs.
-
-Sous-section IV
-Art. 199
-
-Procédures spéciales
-
-16
-
-Mesures protectrices de l'union conjugale
-
-9, 16, 22
-
-1
-
-A
-
-Pour des mesures protectrices de l’union conjugale, l’émolument exceptionnel de l’article 368 CPC est fixé à 600 francs
-au maximum.
-Art. 200
-1
-
-
-
-
-
-
-
-
-
-
-
-3
-
-1, 9, 16
-
-Pour
-
-
-2
-
-Droit des personnes et de la famille
-
-A
-
-la procédure d'absence, y compris la déclaration d'absence et l'envoi en possession (art. 4, ch. 1, LVCC , 606 et
-B
-ss, CPC );
-un jugement en modification d'acte d'état civil sans opposition (art. 4, ch. 2, LVCC, 16 de la loi sur l'état civil);
-une ordonnance sur une requête d'autoriser un époux à représenter l'union conjugale au-delà des besoins
-courants de la famille (art. 4, ch. 6, LVCC);
-une ordonnance sur une requête d'autoriser un époux à un acte concernant le logement de la famille (art. 4, ch.
-7, LVCC);
-une ordonnance sur une requête d'astreindre un époux ou un tiers à fournir des renseignements ou à produire
-des pièces (art. 4, ch. 8, LVCC);
-un prononcé sur une demande de séparation de biens judiciaire ou de rétablissement du régime matrimonial
-(art. 4, ch. 10, LVCC);
-une décision sur inventaire authentique des biens des époux (art. 4, ch. 11, LVCC);
-une ordonnance sur une requête de délai pour le règlement d'une dette ou la restitution d'une chose entre époux
-(art. 4, ch. 12, LVCC);
-une décision sur le consentement d'un époux à la répudiation d'une succession qui entrerait dans les biens
-communs ou sur l'acceptation d'une succession insolvable, dans le régime de la communauté de biens (art. 4,
-ch. 13, LVCC);
-la ratification d'une convention instituant, après divorce, des mesures nouvelles concernant l'attribution ou
-l'entretien des enfants (art. 376, al. 2, lettre c, CPC);
-
-l'émolument est fixé par le président entre 300 et 1'000 francs.
-
-L'émolument est avancé par les deux parties dans les causes prévues aux lettres h et j et par le requérant dans les autres
-causes.
-
-270.11.5
-
-Procédure civile en général
-
-Art. 201
-Art. 202
-Art. 203
-Art. 204
-
-16, 20
-
-…
-
-4, 6, 15, 16, 20
-
-…
-
-6, 16, 20
-
-…
-
-6, 16, 20
-
-…
-c) Administration d'office et représentation de la communauté héréditaire
-
-Art. 205
-
-6, 16, 22
-
-1
-
-Pour les directives, autorisations et décisions relevant du contrôle d’un administrateur d’office ou d’un représentant de la
-communauté héréditaire, il est dû un émolument de 40 à 300 francs par opération
-Art. 206
-Art. 207
-
-6, 16, 20
-
-…
-
-6, 16, 20
-
-…
-e) Action en partage
-
-Art. 208
-1
-
-6, 16, 22
-
-Dans une action en partage, chaque partie paie :
-pour l’audience préliminaire prévue à l’article 568 CPC
-partage, 250 francs ;
-
-A
-
-, y compris la décision sur l’opposition au
-
-pour l’audience au fond, y compris toutes les opérations et décisions prévues aux articles 574 et ss
-CPC, 250 francs plus un montant correspondant à 1 % de sa part, l’émolument de cette audience ne pouvant
-dépasser 18'000 francs.
-Art. 209
-
-6, 16
-
-1
-
-En cas de retrait de la requête de partage ou de transaction avant l'audience préliminaire, la partie requérante paie la moitié
-de l'émolument dû pour ladite audience.
-2
-
-L'émolument d'audience préliminaire est dû intégralement si une transaction intervient à cette audience ou ultérieurement,
-mais avant l'audience au fond.
-3
-4
-
-L'émolument d'audience au fond est réduit à la moitié si la transaction intervient à ladite audience.
-L'article 12a est réservé.
-
-Art. 210
-
-6, 16
-
-1
-
-Les émoluments relatifs à l'action en partage sont applicables, le cas échéant par analogie, aux procédures successorales
-A
-prévues à l'article 582 CPC .
-Art. 211
-
-Droits réels
-
-9, 16, 19
-
-1
-
-Pour une cause en radiation d'un droit ou en rectification d'une inscription du registre foncier, il est dû un émolument
-global de 100 à 1'000 francs.
-2
-
-L'article 12a est réservé.
-
-Art. 212
-
-Exequatur
-
-16
-
-1
-
-Pour l'instruction et la décision sur l'exequatur d'un jugement rendu dans un pays étranger, l'émolument dû par le
-requérant est de 150 francs plus 0,5 % de la valeur fixée dans le jugement mais au maximum de 6'000 francs.
-2
-
-Lorsque le jugement porte sur une cause concernant l'état des personnes, des contributions d'entretien, la situation d'un
-enfant ou un objet sans valeur chiffrée, l'émolument dû par le requérant est fixé entre 150 et 6'000 francs.
-Art. 213
-1
-
-Cautionnement
-
-6, 9, 16, 19
-
-Pour les opérations mentionnées à l'article 4 de la loi d'application de la loi fédérale révisant le titre vingtième du Code des
-A
-obligations , l'émolument dû par le requérant est fixé entre 100 et 1'000 francs.
-
-270.11.5
-Art. 213a
-
-T. frais judiciaires en matière civile
-
-7, 16
-
-Art. 214
-
-…
-Droit des sociétés
-
-6, 16, 19
-
-1
-
-A
-
-Pour les opérations mentionnées à l'article 1er, chiffres 1 à 8, 10, 12 à 17, LVCO , l'émolument dû par le requérant est
-fixé entre 300 et 5'000 francs.
-2
-
-L'article 12a est réservé.
-
-Art. 215
-
-6, 9, 12, 16, 19
-
-1
-
-A
-
-Pour les opérations mentionnées à l'article 1er, chiffres 18 à 23, LVCO , les articles 190, 191 et 191a sont applicables par
-analogie et en fonction de la valeur litigieuse.
-2
-
-Si la valeur litigieuse dépasse 100'000 francs, l'émolument d'audience de jugement est égal à 1 % de la valeur litigieuse,
-mais sans dépasser 30'000 francs.
-Art. 215a
-
-12, 16
-
-Art. 216
-
-…
-Perte et annulation de titres
-
-6, 19
-
-1
-
-A
-
-Pour une procédure d'annulation en cas de perte d'un titre nominatif ou au porteur (art.1, ch.11, LVCO , et 4, ch. 43,
-B
-LVCC ), le requérant doit un émolument de 100 francs et, si l'annulation est ordonnée, un émolument supplémentaire
-correspondant à 1 % de la valeur du titre mais 2'000 francs au plus.
-Art. 217
-
-Fonds de placement
-
-6, 19
-
-1
-
-A
-
-Pour les opérations mentionnées à l'article premier de la loi d'introduction de la loi fédérale sur les fonds de placement ,
-l'émolument dû par le requérant est fixé entre 300 et 5'000 francs.
-Art. 218
-
-Autres procédés
-
-6, 9, 16
-
-1
-
-Pour les autres causes et décisions non prévues dans le présent tarif, il est dû un émolument unique de 50 à 2'000 francs
-pour l'ensemble des opérations.
-2
-
-L'article 12a est réservé.
-
-SECTION X
-Art. 218a
-1
-
-Avance de frais
-
-7, 16
-
-7, 18
-
-Les frais des mesures d'instruction ordonnées d'office sont avancés par l'Etat, sous réserve de leur attribution définitive.
-
-Art. 218b
-1
-
-TRIBUNAL DES BAUX (BAIL COMMERCIAL)
-
-Requête
-
-7, 18, 22
-
-Pour le dépôt d’une requête, la partie paie un émolument de :
-250 francs lorsque la valeur litigieuse ne dépasse pas 8'000 francs ;
-500 francs lorsque la valeur litigieuse est supérieure à 8'000 francs et ne dépasse pas 30'000 francs ;
-1'000 francs lorsque la valeur litigieuse est supérieure à 30'000 francs et ne dépasse pas 100'000 francs ;
-2'000 francs lorsque la valeur litigieuse est supérieure à 100'000 francs et ne dépasse pas 500'000 francs ;
-
-un émolument de base de 2'000 francs, plus 0,5 % de la valeur litigieuse qui dépasse 500'000 francs, mais au
-maximum 50'000 francs lorsque la valeur litigieuse dépasse 500'000 francs.
-Art. 218c
-
-Déclinatoire d'office et irrecevabilité
-
-7, 18
-
-1
-
-Lorsque le juge prononce le déclinatoire d'office ou déclare la requête irrecevable avant l'ouverture de l'audience de
-jugement, l'émolument est le même que pour des mesures provisionnelles.
-2
-
-L'article 12a est réservé.
-
-Art. 218d
-1
-
-Mesures provisionnelles et incidents
-
-7, 16, 18
-
-Pour les mesures provisionnelles, y compris les mesures préprovisionnelles, ainsi que pour les procédures séparées de
-caractère incident, le requérant paie un émolument de 400 à 1'200 francs.
-
-270.11.5
-
-Procédure civile en général
-2
-
-Cet émolument est augmenté de 200 à 600 francs par demi-journée supplémentaire si l'audience dure plus d'une
-demi-journée.
-3
-4
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-L'article 12a est réservé
-
-Art. 218e
-1
-
-Appel
-
-7, 9, 18
-
-Pour un appel de mesures provisionnelles, l'appelant paie de 600 à 1'800 francs.
-
-2
-
-Cet émolument est augmenté de 300 à 900 francs par demi-journée supplémentaire si l'audience dure plus d'une
-demi-journée.
-3
-4
-
-En cas de retrait de l'appel avant l'audience, l'émolument est réduit au quart.
-L'article 12a est réservé.
-7, 9, 18
-
-Art. 218f
-
-Jugement
-a) en général
-
-1
-
-Pour l'audience de jugement, chaque partie paie un émolument dont le montant est déterminé selon les règles fixées à
-l'article 218b.
-2
-
-Cet émolument est augmenté de 200 à 2'000 francs par demi-journée supplémentaire si l'audience dure plus d'une
-demi-journée.
-3
-
-L'article 12a est réservé.
-b) réduction
-
-Art. 218g
-
-7, 9, 16, 18
-
-1
-
-A
-
-Dans les contestations relevant des chapitres II et III du Titre huitième du Code des obligations , l'émolument est réduit
-d'un tiers, sauf à l'égard de la partie téméraire.
-2
-
-L'article 12a est réservé.
-
-Art. 218h
-1
-
-7, 9, 16, 18
-A
-
-Lorsque le juge renonce au concours des assesseurs (art. 7, al. 3, LTB) , l'émolument est réduit de moitié.
-c) omission d'avance de frais
-
-Art. 218i
-1
-2
-
-7, 9, 16, 18
-
-Lorsque l'émolument lié au dépôt de la requête n'est pas versé dans le délai fixé, le juge raie la cause du rôle.
-Lorsque la partie n'a pas effectué l'avance des frais requise pour l'audience, elle y sera considérée comme défaillante.
-
-Art. 218j
-Art. 218k
-
-7, 9, 16, 18
-
-…
-
-7, 18
-
-…
-
-SECTION XI
-Art. 219
-
-OPÉRATIONS DU GREFFIER
-
-16
-
-3, 6, 15, 19, 22
-
-1
-
-Pour toutes les opérations relatives à une déclaration d'exécuter ou à la rédaction d'une attestation ou déclaration qui n'est
-pas remise d'office, un émolument de 20 à 300 francs peut être perçu.
-2
-
-Pour les copies, photocopies ou extraits d’actes, certifiés conformes, qui ne sont pas délivrés d’office, il est dû un
-émolument de 4 francs par page ou fraction de page, mais 20 francs au moins.
-3
-
-S’il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées
-que 2 francs.
-4
-
-Pour les recherches dans les archives nécessitant plus d'une demi-heure, il peut être perçu un émolument de 40 francs par
-demi-heure ou fraction ultérieure de demi-heure.
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
-SECTION XII
-Art. 219a
-
-OPÉRATIONS DE L'HUISSIER
-
-13, 16
-
-13, 19, 22
-
-1
-
-Pour l’exécution d’une ordonnance d’exécution forcée, pour un séquestre, pour un constat, pour une inspection locale ou
-pour toute autre mission spéciale d’un huissier, la partie requérante paie un émolument de 80 francs par heure. Cet
-émolument est majoré de 40 francs par heure si l’opération comporte des risques ou des difficultés particulières. Si
-l’opération se déroule entre 20 heures et 6 heures, un samedi, un dimanche, ou un jour férié, l’émolument est doublé.
-2
-
-Les frais de déplacement et les autres débours dus aux personnes chargées de l'opération s'ajoutent à cet émolument.
-
-TITRE III
-
-JURIDICTIONS DE RECOURS, D'APPEL OU DE SURVEILLANCE
-
-Chapitre I
-
-Règles générales
-
-Art. 220
-1
-
-Teneur de l'émolument
-
-Les émoluments du présent titre sont globaux et couvrent toutes les opérations de la cause, débours compris.
-
-2
-
-Toutefois, lorsque la communication ou la notification d'un acte doit être faite ou tentée plus de trois fois ou à plus de trois
-adresses, les débours supplémentaires de cette communication ou de cette notification sont ajoutés à l'émolument; il en est
-de même des frais de publication.
-Art. 221
-
-Omission de l'avance
-
-1
-
-Lorsqu'un recours ou un appel est rayé du rôle faute d'avance de frais, ou qu'il est retiré avant l'échéance du délai fixé pour
-opérer une avance de frais, il n'est pas perçu d'émolument.
-Art. 222
-
-Retrait du recours
-
-1
-
-En cas de retrait du recours ou de l'appel, l'émolument est réduit au quart si le dossier n'a pas circulé et à la moitié si le
-dossier a circulé auprès des membres de la cour.
-2
-
-Lorsque le retrait d'un recours est accompagné d'une transaction ou convention soumise à l'homologation du juge, il n'est
-perçu que l'émolument ci-dessus.
-3
-
-Lorsqu'un recours n'est retiré que par une des personnes qui l'avaient déposé ensemble, cet émolument est calculé d'après
-les conclusions du recourant qui renonce, s'il est possible de les isoler.
-Art. 223
-
-Recours irrecevable
-
-1
-
-A
-
-Lorsqu'un recours est déclaré irrecevable sans autre opération que l'application de l'article 17, 464 ou 495 CPC ,
-l'émolument est réduit au tiers.
-Art. 224
-
-Recours joint privé d'objet
-
-1
-
-Il n'est pas perçu d'émolument pour le recours joint lorsque celui-ci perd son objet en raison de la décision prise sur le
-recours principal.
-Art. 225
-
-Recours privé d'objet
-
-17
-
-1
-
-Il n'est pas perçu d'émolument lorsque le recours perd son objet, notamment, s'il s'agit d'une cause concernant l'état des
-personnes, des prestations alimentaires ou l'autorité parentale, par suite du décès d'une partie ou d'un enfant.
-Art. 226
-1
-
-Réduction de l'émolument
-
-Pour des motifs d'équité, notamment en cas d'admission d'un recours pour déni de justice, la juridiction de recours peut
-réduire l'émolument ou y renoncer.
-
-270.11.5
-
-Procédure civile en général
-
-Chapitre II
-Art. 227
-Art. 228
-
-6, 9
-
-Cour administrative
-…
-
-6, 17
-
-1
-
-Pour un arrêt sur une demande de récusation ou sur un recours contre une décision en matière de récusation d'un magistrat
-ou fonctionnaire, un émolument de 1'000 francs au maximum peut être perçu.
-2
-
-Aucun émolument n'est perçu lorsque la récusation est demandée spontanément par le magistrat ou le fonctionnaire
-intéressé.
-Art. 229
-
-6, 7
-
-1
-
-Pour un arrêt sur recours pour retard injustifié d'un tribunal arbitral, un émolument de 600 francs au maximum peut être
-perçu.
-
-Chapitre III
-
-Chambre des recours, Chambre des tutelles, Cour des poursuites et faillites
-
-SECTION I
-
-RECOURS CONTRE DES JUGEMENTS DE JUGES DE PAIX
-
-Art. 230
-
-En général
-
-17
-
-1
-
-Pour un arrêt sur un recours contre une décision d'un juge de paix, le cas échéant statuant avec le concours d'experts, le
-recourant paie un émolument de :
-80 francs pour une valeur litigieuse inférieure à 500 francs;
-150 francs de 500 à 1'000 francs non compris;
-200 francs de 1'000 à 2'000 francs non compris;
-250 francs de 2'000 à 3'000 francs non compris;
-300 francs de 3'000 à 4'000 francs non compris;
-350 francs de 4'000 à 8'000 francs non compris.
-2
-
-Si la valeur litigieuse est de 8'000 fr. ou plus, l'émolument est calculé selon l'article 232, alinéa 1er.
-
-3
-
-…
-
-4
-
-Est réservée la gratuité de la procédure dans les causes relatives aux assurances complémentaires à l'assurance-maladie
-A
-sociale, sauf à l'égard du recourant téméraire (art. 47, al. 3, LSA ).
-Art. 230a
-
-Cour des poursuites et faillites
-
-17
-
-1
-
-Les émoluments et débours relatifs aux opérations accomplies par la Cour des poursuites et faillites comme autorité de
-A
-recours en matière sommaire de poursuite et faillite (art. 38 LVLP ) ou comme autorité supérieure de surveillance en
-matière de poursuite et faillite (art. 14 LVLP) sont fixés par l'ordonnance sur les émoluments perçus en application de la loi
-B
-fédérale sur la poursuite pour dettes et la faillite (OELP ) et par le tarif cantonal des frais judiciaires en matière de
-C
-poursuite et faillite .
-Art. 231
-
-Prononcés en matière de passage et usage abusifs
-
-17
-
-1
-
-Pour un arrêt sur recours contre un prononcé du juge de paix en matière de passage ou d'usage abusifs, le recourant paie
-60 francs.
-2
-
-Il n'est pas perçu d'émolument si la procédure de recours perd son objet par suite du retrait de la dénonciation.
-
-SECTION II
-
-RECOURS CONTRE LES JUGEMENTS DES TRIBUNAUX D'ARRONDISSEMENT, DES PRÉSIDENTS, DU
-TRIBUNAL DES BAUX, DES TRIBUNAUX DE PRUD'HOMMES, DE LA COUR CIVILE, DE LA CHAMBRE
-DU CONTENTIEUX DES FONCTIONNAIRES ET DU PRÉSIDENT DE CELLE-CI. RECOURS CONTRE LES
-SENTENCES ARBITRALES
-
-Art. 232
-
-En général
-
-6, 17
-
-1
-
-Pour un arrêt, si la valeur litigieuse est de 8'000 francs ou plus, le recourant paie un émolument de 300 francs augmenté de
-1% de la valeur litigieuse mais de 30'000 francs au maximum.
-2
-
-Si la valeur litigieuse est inférieure à 8'000 francs, l'émolument est calculé selon l'article 230, alinéa 1er.
-
-270.11.5
-Art. 233
-
-T. frais judiciaires en matière civile
-
-Etat des personnes, etc.
-
-6, 17
-
-1
-
-Dans les causes concernant l'état des personnes, des contributions d'entretien ou la situation d'un enfant, le recourant paie
-un émolument de 300 francs.
-2
-
-Lorsque le recours porte sur des rentes ou pensions dont l'une dépasse 1'200 francs par mois ou sur une prétention en
-capital dépassant 120'000 francs, cet émolument est de 800 francs.
-3
-
-Lorsque le recours porte sur des rentes ou pensions dont l'une dépasse 2'400 francs par mois ou sur une prétention en
-capital dépassant 240'000 francs ou encore lorsque les questions de droit sont particulièrement complexes, notamment en
-raison de l'application d'un droit étranger, cet émolument est augmenté librement, mais à 20'000 francs au maximum.
-Art. 234
-
-17
-
-Art. 235
-
-…
-Conflits du travail
-
-17
-
-1
-
-Sont réservées la gratuité de la procédure ou la réduction des émoluments dans les causes relevant d'un contrat de travail,
-A
-B
-sauf à l'égard du recourant téméraire (art. 343 CO ; 10, al. 2, LJT ).
-Art. 235a
-
-Procédures gratuites
-
-17
-
-1
-
-Est réservée la gratuité de la procédure dans les causes relevant de la loi fédérale du 24 mars 1995 sur l'égalité (art. 12,
-A
-B
-al. 2, Leg ) ou concernant les assurances complémentaires à l'assurance-maladie sociale (art. 47, al. 3, LSA ), sauf à
-l'égard du recourant téméraire.
-Art. 235b
-
-Cour des poursuites et faillites
-
-17
-
-1
-
-Les émoluments et débours relatifs aux opérations accomplies par la Cour des poursuites et faillites comme autorité de
-A
-recours en matière sommaire de poursuite et faillite (art. 38 LVLP ) ou comme autorité supérieure de surveillance en
-matière de poursuite et faillite (art. 14 LVLP) sont fixés par l'ordonnance sur les émoluments perçus en application de la loi
-B
-fédérale sur la poursuite pour dettes et la faillite (OELP ) et par le tarif cantonal des frais judiciaires en matière de
-C
-poursuite et faillite .
-
-SECTION III
-Art. 236
-1
-2
-
-RECOURS NON CONTENTIEUX ET APPEL CONTRE
-DES DÉCISIONS DE TOUTES LES JURIDICTIONS.
-9
-ARRÊTS EN MATIÈRE DE REGISTRES PUBLICS
-En général
-
-6, 17
-
-Pour un arrêt sur un recours non contentieux ou sur un appel, l'émolument est fixé entre 100 et 2'400 francs
-Pour des motifs d'équité ou pour d'autres circonstances particulières, il peut être renoncé à la perception d'un émolument.
-
-3
-
-Lorsque l'opération autorisée ou empêchée par la décision attaquée a une valeur économique importante, l'émolument peut
-être porté à 20'000 francs au maximum.
-Art. 237
-
-Mesures protectrices
-
-6
-
-1
-
-Pour un arrêt sur un recours en nullité contre un prononcé ou un arrêt de mesures protectrices de l'union conjugale, un
-émolument de 300 francs au maximum peut être perçu.
-Art. 238
-
-Témoins défaillants - Défaut à une conciliation
-
-6, 17
-
-1
-
-A
-
-B
-
-Pour un arrêt sur un recours contre un prononcé condamnant un témoin défaillant (art. 191 et 192 CPC , 23 LTA ) ou
-une partie défaillante à l'audience de conciliation du juge de paix (art. 134 CPC), un émolument de 300 francs au maximum
-peut être perçu.
-Art. 238a
-1
-
-9, 17
-A
-
-Pour un arrêt ou une décision en matière de registres publics (art. 30, al. 2, ROTC ), un émolument de 700 francs au
-maximum peut être perçu.
-
-270.11.5
-
-Procédure civile en général
-
-SECTION IV
-Art. 239
-
-MESURES PROVISIONNELLES DEVANT LA JURIDICTION DE RECOURS
-En général
-
-6, 7, 9, 17, 22
-
-1
-
-Pour des mesures provisionnelles devant le président de la juridiction de recours, y compris les mesures
-préprovisionnelles, le requérant paie 700 francs. Cet émolument est augmenté de 350 francs par demi-journée
-supplémentaire si l’audience dure plus d’une demi-journée.
-2
-
-En dérogation à l'article 10, lorsque la cause impose un travail particulièrement important, et pour autant que la situation
-des parties le permette, le président peut augmenter l'émolument des mesures provisionnelles jusqu'à concurrence de 30'000
-francs.
-3
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-
-4
-
-L'article 12a est réservé.
-
-Art. 240
-
-Etat des personnes, tutelles, etc.
-
-6, 17, 22
-
-1
-
-Pour des mesures provisionnelles dans les causes concernant l’état des personnes, en modification de jugements de
-divorce ou pendantes devant la Chambre des tutelles, chaque partie paie 250 francs par demi-journée.
-2
-
-…
-
-3
-
-En cas de retrait de la requête avant l'audience, l'émolument est réduit au quart.
-
-SECTION V
-Art. 241
-
-RECOURS CONTRE LES JUGEMENTS DES TRIBUNAUX D'EXPROPRIATION
-
-6
-
-1
-
-Pour les arrêts sur un recours contre un jugement rendu par un tribunal d'expropriation, le recourant verse un émolument
-de 360 francs augmenté de ½ % de la valeur litigieuse, mais 30'000 francs au maximum.
-2
-3
-
-Il en est de même si le jugement a été rendu en cette matière par le président seul.
-Lorsque le recours ne porte que sur les dépens, l'émolument est calculé en application de l'article 232.
-
-SECTION VI
-
-RÉVISION DES SENTENCES ARBITRALES
-
-Art. 242
-1
-
-Pour les arrêts sur une demande de revision d'une sentence arbitrale, le requérant doit un émolument identique à celui qui
-serait perçu pour un recours.
-
-SECTION VII
-Art. 243
-Art. 244
-1
-
-Retrait de l'autorité parentale
-
-6
-
-Opposition d'un tuteur
-
-6, 17
-
-Pour un arrêt sur une opposition à la désignation d'un tuteur, il peut être perçu un émolument de 300 francs au maximum.
-
-Art. 246
-1
-
-…
-
-Pour une décision sur le retrait de l'autorité parentale, l'émolument est de 60 à 600 francs.
-
-Art. 245
-1
-
-6, 15
-
-DÉCISIONS ET CONSENTEMENTS DE LA CHAMBRE DES TUTELLES
-
-Répudiation d'une succession
-
-Pour le consentement à la répudiation d'une succession par un pupille, il n'est pas perçu d'émolument.
-
-Art. 247
-
-Autres consentements
-
-6, 17
-
-1
-
-Pour le consentement à une autre opération concernant un pupille, l'émolument est fixé à 1,5°/oo du capital intéressé, mais
-à 25 francs au moins et 1'000 francs au plus.
-2
-
-Lorsque l'opération envisagée n'a pas de valeur économique, l'émolument est fixé entre 25 et 200 francs.
-
-270.11.5
-
-T. frais judiciaires en matière civile
-
-25
-
-Chapitre IV
-
-...
-
-SECTION VIII
-
-RECOURS CONTRE
-UNE DÉCISION SUR L'EXEQUATUR D 'UN JUGEMENT RENDU DANS UN PAYS
-25
-ETRANGER
-
-Art. 248
-
-7
-
-1
-
-Pour un recours contre une décision sur l'exequatur d'un jugement rendu dans un pays étranger, le recourant paie un
-émolument égal à celui qui serait prélevé pour un recours contre un tel jugement s'il avait relevé d'une juridiction vaudoise.
-25
-
-Chapitre V
-
-...
-
-SECTION IX
-
-RECOURS EN MATIÈRE DE MODÉRATION
-
-Art. 249
-
-25
-
-6, 17
-
-1
-
-Pour un arrêt sur un recours contre la décision de modération d'une note d'honoraires, le recourant paie un émolument de
-1% du montant des honoraires contestés, mais de 150 francs au moins et de 1'000 francs au plus.
-
-Chapitre VI
-
-Chambre des révisions civiles et pénales
-
-Art. 250
-1
-
-Pour un arrêt sur une demande de revision, il est perçu le même émolument que pour un arrêt sur un recours.
-
-Chapitre VII
-Art. 251
-
-Président du Tribunal cantonal
-
-6, 9, 17
-
-1
-
-Pour une décision sur un recours contre la décision de toute juridiction autre que la Cour civile arrêtant le montant des
-A
-dépens (art. 94, al. 2, CPC ), contre la décision de toute juridiction de premier degré arrêtant le montant des frais et contre
-la décision du juge ou du président du Bureau de l'assistance judiciaire fixant les indemnités et les débours des avocats et
-des agents d'affaires brevetés, désignés d'office, ainsi que des fonctionnaires ne recevant pas de traitement fixe (art. 17a, al.
-B
-3, LAJ) , il peut être perçu un émolument de 1% du montant litigieux, mais de 100 francs au moins et de 500 francs au
-plus.
-2
-
-L'article 12a est réservé.
-
-Chapitre VIII
-Art. 252
-
-Greffier du Tribunal cantonal
-
-En général
-
-1
-
-L'article 219 est applicable aux déclarations, attestations, copies, extraits et recherches requis du greffier du Tribunal
-cantonal.
-Art. 253
-
-En matière d'arbitrage
-
-6, 17
-
-1
-
-Pour le dépôt d'une sentence arbitrale, chaque partie paie un émolument de 50 à 250 francs, frais de notification, le cas
-échéant, en sus.
-2
-
-Pour la déclaration du caractère exécutoire de la sentence, la partie requérante paie un émolument de 1°/oo de la valeur
-litigieuse, mais de 50 francs au moins et de 2'000 francs au plus.
-
-TITRE IV
-Art. 254
-
-6, 23
-
-Partie III
-Art. 255
-1
-
-...
-
-23
-
-…
-
-DÉBOURS
-21
-
-En général
-a) Justices de paix
-
-Sur le coupon ou la liste de frais sont portées comme débours :
-
-270.11.5
-
-Procédure civile en général
-
-
-
-
-
-Art. 256
-1
-
-les indemnités et émoluments que l'office paie à des tiers ou à d'autres offices (art. 257 et ss) ;
-les indemnités de déplacement et de transport des juges, assesseurs, greffiers et huissiers depuis le lieu ordinaire
-des séances jusqu'au lieu de l'opération ;
-...
-
-b) Autres juridictions
-
-13
-
-Sur le coupon ou la liste de frais sont portées comme débours :
- les indemnités et émoluments que l'office paie à des tiers ou à d'autres offices (art. 257 et ss);
- les indemnités de déplacement et de transport des magistrats et fonctionnaires judiciaires pour leurs
-déplacements à l'extérieur du canton.
-
-2
-
-Les autres frais de déplacement et de transport, ainsi que, sous réserve de l'article 153, alinéa 2, les taxes postales et
-téléphoniques, sont compris dans l'émolument.
-3
-
-L'article 219a est réservé.
-
-Art. 257
-
-Experts, etc.
-
-1
-
-Le juge arrête le montant des honoraires et frais d'experts, d'interprètes, de traducteurs et de toutes autres personnes dont il
-requiert le concours.
-2
-3
-
-Les intéressés peuvent être requis de fournir une note détaillée de leurs opérations, déplacements et débours.
-L'application de tarifs officiels est réservée.
-
-Art. 258
-
-Assesseurs, experts-arbitres ou experts du Tribunal des baux dans les causes relevant de l'article
-7
-14a LTB
-
-1
-
-Le juge arrête les indemnités dues aux experts siégeant avec lui dans les contestations relatives aux rapports de voisinage
-A
-B
-(art. 410 CPC ) ou aux prétentions pour expropriation matérielle (art. 116 LE ), aux géomètres membres des commissions
-de bornage (art. 412 CPC), aux assesseurs, au secrétaire des tribunaux d'expropriation (art. 29 et 31 LE), ainsi qu'aux
-C
-experts du Tribunal des baux (art. 7, al. 4, LTB ) selon le tarif applicable aux juges suppléants du Tribunal cantonal.
-2
-3
-
-Les frais de transport s'ajoutent à ces indemnités.
-Une rétribution supplémentaire peut être accordée pour l'étude de la procédure ou des travaux spéciaux.
-
-Art. 259
-
-Surveillance de successions
-
-1
-
-Le magistrat dont il dépend fixe le montant des honoraires et des frais de l'administrateur officiel, de l'exécuteur
-A
-testamentaire et du liquidateur officiel (art. 529, 530 et 536 CPC) .
-2
-
-Il peut exiger une note détaillée des opérations accomplies, déplacements et débours.
-
-Art. 260
-
-Production de titres
-
-1
-
-Lorsque la production d'un titre par un tiers occasionne à celui-ci des frais, le juge peut lui allouer une indemnité à la
-charge de la partie requérante et il en arrête le montant.
-2
-
-Il en est de même de l'indemnité pour perte de temps et du remboursement des frais liés à l'audience fixée pour statuer sur
-le refus du tiers de produire un titre si ce refus est admis par le juge.
-Art. 261
-1
-
-Témoins
-
-6
-
-Le témoin assigné reçoit une indemnité de 15 à 50 francs.
-
-2
-
-Pour son déplacement en dehors de la localité de son domicile, il reçoit une indemnité de transport correspondant au coût
-du déplacement par les moyens de transport publics au tarif le plus bas et, s'il n'y a pas de moyens publics, de 60 centimes
-par kilomètre parcouru.
-3
-4
-
-A
-
-Est réservé le droit du témoin d'obtenir en outre une pleine indemnité selon l'article 219, alinéa 2, CPC .
-Le témoin amené par une partie n'est pas indemnisé.
-
-270.11.5
-Art. 262
-
-T. frais judiciaires en matière civile
-
-Commissions rogatoires
-
-1
-
-Les frais perçus par l'autorité extérieure au canton requise d'exécuter une audition par commission rogatoire sont portés à
-la charge de la ou des parties pour qui l'opération a été ordonnée.
-Art. 263
-
-Déplacements
-
-1
-
-Le montant des indemnités de déplacement et de transport mises à la charge des parties est calculé conformément aux
-dispositions qui concernent les magistrats et fonctionnaires judiciaires.
-2
-3
-
-Le transport par la voie la plus économique est seul dû.
-Si l'indemnité est à la charge des parties, elle est répartie entre les différentes causes donnant lieu au déplacement.
-
-Art. 264
-
-Photocopies
-
-3, 15
-
-1
-
-Pour les photocopies non certifiées conformes effectuées à la demande d'une partie ou d'un tiers, il est dû 2 francs par
-page. S'il est demandé simultanément plus de cinquante photocopies, celles qui dépassent ce nombre ne sont comptées
-qu'un franc. Les photocopies effectuées par une partie, son conseil ou un tiers sur un appareil à la disposition du public sont
-comptées 30 centimes.
-
-Partie IV
-
-DISPOSITION FINALE
-
-Art. 265
-1
-2
-3
-
-Le présent tarif entrera en vigueur le 1er janvier 1985.
-Il s'applique à toutes les opérations accomplies dès cette date.
-
-Le présent tarif remplace le tarif des frais judiciaires civils du 16 juillet 1971 et abroge le règlement du 25 octobre 1983
-modifiant celui-ci.
-
-Tableau des modifications ( TFJC )
-
-270.11.5
-
-en vigueur
-Etat au 01.04.2009
-
-Tarif des frais judiciaires en matière civile (TFJC)
-
-270.11.5-01
-
-du 04.12.1984
-
-(RA/FAO 1984 458)
-
-ev le 01.01.1985
-
-(RA/FAO 1984 458)
-
-modif. en
-
-(RA/FAO 1985 645)
-
-ev le 01.02.1986
-
-(RA/FAO 1985 645)
-
-bloc le 24.12.1985
-Art.
-69
-73
-74
-76
-200
-
-Alinéa(s)
-
-270.11.5-02
-
-En vigueur le
-
-modif. en
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-
-(RA/FAO 1986 40)
-
-historique
-historique
-historique
-historique
-historique
-
-ev le 04.02.1986
-
-(RA/FAO 1986 40)
-
-bloc le 04.02.1986
-Art.
-15
-34
-
-Alinéa(s)
-2
-
-270.11.5-03
-
-En vigueur le
-
-modif. en
-
-Etat
-Introduction
-Abrogation
-
-(RA/FAO 1987 14)
-
-historique
-historique
-
-ev le 01.04.1987
-
-(RA/FAO 1987 14)
-
-bloc le 27.01.1987
-Art.
-219
-264
-
-Alinéa(s)
-
-270.11.5-04
-
-En vigueur le
-
-modif. en
-
-Etat
-Modification
-Modification
-
-(RA/FAO 1987 623)
-
-historique
-historique
-
-ev le 01.01.1988
-
-(RA/FAO 1987 632)
-
-bloc le 15.12.1987
-Art.
-46
-47
-48
-49
-105
-133
-197a
-197b
-202
-202
-
-Alinéa(s)
-
-En vigueur le
-
-1 c-i, 2
-1 j-l
-
-270.11.5-05
-
-modif. en
-
-Etat
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-
-(RA/FAO 1989 151)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.06.1989
-
-(RA/FAO 1989 151)
-
-bloc le 02.05.1989
-Art.
-36
-38
-79
-87
-88
-92
-106
-107
-110
-
-Alinéa(s)
-1
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-122
-124
-125
-125a
-129
-131
-135
-137
-140
-141
-148
-149
-152
-
-1
-
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-
-2
-
-1
-3,4
-1
-1a
-1 ch.1
-
-270.11.5-06
-
-modif. en
-
-(RA/FAO 1990 556)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.1991
-
-(RA/FAO 1990 556)
-
-bloc le 30.10.1990
-Art.
-10
-29
-30
-171
-174
-175
-176
-177
-178
-179
-181
-182
-183
-186
-187
-188
-189
-190
-192
-193
-194
-195
-197
-197a
-197b
-202
-203
-204
-205
-206
-207
-208
-209
-210
-213
-214
-215
-216
-217
-218
-219
-227
-228
-229
-232
-233
-236
-237
-238
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-239
-240
-241
-243
-244
-245
-247
-249
-251
-253
-254
-261
-
-270.11.5-07
-
-modif. en
-
-(RA/FAO 1991 184)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.07.1991
-
-(RA/FAO 1991 184)
-
-bloc le 28.05.1991
-Art.
-T2, P2, C2
-T2, P2, C2,
-S10
-3
-89a
-181
-213a
-218a
-218b
-218c
-218d
-218e
-218f
-218g
-218h
-218i
-218j
-218k
-229
-239
-248
-258
-
-Alinéa(s)
-
-270.11.5-08
-
-En vigueur le
-
-modif. en
-
-Etat
-Modification
-Modification
-
-historique
-historique
-
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-(RA/FAO 1993 152)
-
-ev le 01.07.1993
-
-(RA/FAO 1993 152)
-
-bloc le 01.06.1993
-Art.
-36
-36
-65
-66
-67
-68
-106
-107
-108
-109
-110
-111
-112
-113
-114
-115
-116
-117
-118
-119
-147
-163
-
-Alinéa(s)
-1,2
-3
-
-2
-
-En vigueur le
-
-Etat
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-174
-175
-176
-177
-177a
-178
-178a
-178b
-178c
-179
-
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-
-1,3
-1,2
-1,2
-
-270.11.5-09
-
-modif. en
-
-(RA/FAO 1993 271)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.09.1993
-
-(RA/FAO 1993 271)
-
-bloc le 27.07.1993
-Art.
-T3, P2, C3,
-S3
-12a
-73a
-78
-84
-101
-157
-158
-163
-168
-172
-173
-176
-177
-187
-188
-189
-190
-194
-195
-197
-199
-200
-211
-213
-215
-218
-218e
-218f
-218g
-218h
-218i
-218j
-227
-238a
-239
-251
-
-Alinéa(s)
-
-En vigueur le
-
-2
-4
-3
-3
-3
-4
-2
-4
-2
-4
-4
-2
-4
-4
-4
-3
-2
-4
-2
-2
-4
-2
-2
-2
-2
-2
-4
-4
-2
-2
-
-3
-2
-
-270.11.5-10
-
-modif. en
-
-Etat
-Modification
-
-historique
-
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Abrogation
-Introduction
-Introduction
-Introduction
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-(RA/FAO 1993 367)
-
-ev le 01.11.1993
-
-(RA/FAO 1993 367)
-
-bloc le 14.09.1993
-Art.
-69
-70
-71
-72
-73
-74
-76
-77
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-78
-79
-80
-81
-82
-83
-85
-87
-88
-89
-89a
-90
-91
-92
-93
-94
-95
-96
-97
-98
-102
-103
-104
-106
-107
-108
-120
-121
-122
-139
-140
-142
-143
-144
-145
-148
-149
-152
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-1 ch.1
-
-270.11.5-11
-
-modif. en
-
-(RA/FAO 1994 261)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.07.1993
-
-(RA/FAO 1994 261)
-
-bloc le 02.08.1994
-Art.
-174
-
-Alinéa(s)
-1
-
-270.11.5-12
-
-En vigueur le
-
-modif. en
-
-Etat
-Modification
-
-(RA/FAO 1994 381)
-
-historique
-
-ev le 01.01.1995
-
-(RA/FAO 1994 381)
-
-bloc le 06.12.1994
-Art.
-155
-156
-157
-162
-163
-163
-167
-172
-174a
-174b
-175
-177a
-177b
-178c
-178d
-215
-215a
-
-Alinéa(s)
-2
-3
-3
-2
-1,2
-4,5
-3
-4
-
-4
-2-4
-
-1
-
-En vigueur le
-
-Etat
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-270.11.5-13
-
-modif. en
-
-(RA/FAO 1996 284)
-
-ev le 13.08.1996
-
-(RA/FAO 1996 284)
-
-bloc le 13.08.1996
-Art.
-T2, P2, C2,
-S12
-13
-219a
-256
-
-Alinéa(s)
-
-En vigueur le
-
-4
-3
-
-270.11.5-14
-
-modif. en
-
-Etat
-Introduction
-
-historique
-
-Modification
-Modification
-Introduction
-
-historique
-historique
-historique
-
-(RA/FAO 1997 368)
-
-ev le 01.09.1997
-
-(RA/FAO 1997 368)
-
-bloc le 15.07.1997
-Art.
-36
-105
-105bis
-
-Alinéa(s)
-
-270.11.5-15
-
-En vigueur le
-
-modif. en
-
-Etat
-Modification
-Modification
-Introduction
-
-(RA/FAO 1999 711)
-
-historique
-historique
-historique
-
-ev le 01.01.2000
-
-(RA/FAO 1999 711)
-
-bloc le 23.11.1999
-Art.
-36
-37
-42
-66
-137
-182
-182
-188
-189
-196
-196
-197
-197a
-197b
-202
-219
-219
-243
-264
-
-Alinéa(s)
-
-En vigueur le
-
-1
-1,2
-1
-2
-3
-2bis
-1
-2
-3
-
-1 c-d
-1-3
-4
-
-270.11.5-16
-
-modif. en
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-
-(RA/FAO 2000 508)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.10.2000
-
-(RA/FAO 2000 508)
-
-bloc le 15.08.2000
-Art.
-T2, P2, C2
-T2, P2, C2,
-S5
-T2, P2, C2,
-S2
-T2, P2, C2,
-S3
-T2, P2, C2,
-S4
-T2, P2, C2,
-S5
-T2, P2, C2,
-S6
-T2, P2, C2,
-S6, Ss1
-T2, P2, C2,
-S6, Ss2
-T2, P2, C2,
-S7
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-Modification
-
-historique
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-T2, P2, C2,
-S8
-T2, P2, C2,
-S9
-T2, P2, C2,
-S9, Ss1
-T2, P2, C2,
-S9, Ss2
-T2, P2, C2,
-S9, Ss3
-T2, P2, C2,
-S9, Ss4
-T2, P2, C2,
-S10
-T2, P2, C2,
-S11
-T2, P2, C2,
-S12
-73
-73a
-74
-76
-78
-85
-89a
-100
-120
-155
-156
-156a
-156b
-156c
-157
-158
-159
-160
-161
-162
-163
-164
-165
-166
-167
-168
-169
-170
-170a
-170b
-171
-172
-173
-174
-174a
-174b
-175
-175a
-176
-177
-177a
-177b
-178
-178a
-178b
-178c
-178d
-179
-180
-181
-181a
-182
-
-1
-
-1-3
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Introduction
-
-historique
-
-Introduction
-
-historique
-
-Introduction
-
-historique
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-182a
-182b
-183
-184
-184a
-184b
-184c
-185
-186
-187
-188
-188a
-188b
-188c
-189
-190
-190a
-191
-191a
-192
-193
-194
-195
-196
-197
-197a
-197b
-198
-199
-200
-201
-202
-203
-
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-204
-205
-206
-207
-208
-209
-210
-211
-212
-213
-213a
-214
-215
-215a
-218
-218d
-218g
-218h
-218i
-218j
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-1,2
-1,2
-1
-1
-
-270.11.5-17
-
-modif. en
-
-(RA/FAO 2001 258)
-
-ev le 01.10.2001
-
-(RA/FAO 2001 258)
-
-bloc le 05.06.2001
-Art.
-3
-21
-100
-101
-174a
-183a
-196
-197a
-225
-
-Alinéa(s)
-
-1
-
-1
-t
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-228
-230
-230a
-230
-231
-232
-233
-234
-235
-235a
-235b
-236
-238
-238a
-239
-239
-240
-240
-245
-247
-249
-251
-253
-
-1
-1,2,4
-
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-
-3
-1
-2,3
-
-1,3
-
-1
-2bis
-1,3
-2
-
-1
-
-270.11.5-18
-
-modif. en
-
-(RA/FAO 2003 494)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 08.07.2003
-
-(RA/FAO 2003 494)
-
-bloc le 08.07.2003
-Art.
-T2, P2, C2,
-S5
-180
-218a
-218b
-218c
-218d
-218e
-218f
-218g
-218h
-218i
-218j
-218k
-
-Alinéa(s)
-
-En vigueur le
-
-t
-
-270.11.5-19
-
-modif. en
-
-Etat
-Modification
-
-historique
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-(RA/FAO 2003 669)
-
-ev le 01.01.2004
-
-(RA/FAO 2003 669)
-
-bloc le 04.11.2003
-Art.
-155
-157
-159
-162
-169
-170
-170a
-170b
-179
-180
-180
-181
-181a
-182
-182b
-184a
-184b
-188
-188b
-
-Alinéa(s)
-
-1,2
-1
-1
-4
-6
-1
-1
-1,2
-
-1
-1
-
-En vigueur le
-
-Etat
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-189
-191
-211
-213
-214
-215
-216
-217
-219
-219a
-
-1
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-1
-1
-1
-
-4
-1
-
-270.11.5-20
-
-modif. en
-
-(RA/FAO 2004 325)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.10.2004
-
-(RA/FAO 2004 325)
-
-bloc le 11.05.2004
-Art.
-T2, P2, C1,
-S4, Ss3
-T2, P2, C1,
-S4, Ss4
-T2, P2, C1,
-S5
-T2, P2, C1,
-S6
-T2, P2, C1,
-S4
-32
-33
-35
-36
-37
-38
-39
-39a
-40
-41
-42
-43
-44
-45
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64a
-64
-65a
-65
-66
-67
-68
-69
-70
-71
-72
-73b
-73c
-73d
-73
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-Abrogation
-
-historique
-
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-Abrogation
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Abrogation
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-73a
-74
-75
-75a
-76a
-76
-77
-78
-79
-80
-81
-82
-83
-84
-85
-86a
-86b
-86
-87
-88
-89
-89a
-90
-91
-92
-93
-94
-95
-96
-97
-98
-99
-101
-102
-103
-104
-105
-105bis
-106
-106
-107
-107
-107
-108
-108
-120
-121
-122
-122a
-123
-124a
-124b
-124
-125b
-125
-125a
-126
-127
-128
-129
-130
-131
-132
-133
-134
-135
-136a
-136b
-136c
-
-2,3
-
-1,2
-3-5
-2-8
-9
-1
-1-3
-4
-
-Abrogation
-Abrogation
-Modification
-Introduction
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Introduction
-Introduction
-Abrogation
-Introduction
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-Modification
-Modification
-Modification
-Abrogation
-Introduction
-Introduction
-Introduction
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-136d
-136e
-137
-137a
-138
-139
-140
-141
-142
-143
-144
-145
-146
-147
-147
-148
-149
-150
-151
-152
-161
-201
-202
-203
-204
-206
-207
-
-Introduction
-Introduction
-Modification
-Introduction
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-
-1
-2
-
-270.11.5-21
-
-modif. en
-
-(RA/FAO 15.03.2005)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.04.2005
-
-(RA/FAO 15.03.2005)
-
-bloc le 08.03.2005
-Art.
-39b
-75
-84
-86b
-131
-255
-255
-
-Alinéa(s)
-
-En vigueur le
-
-3
-2
-2
-t,1 ch.2
-1 ch.3
-
-270.11.5-22
-
-modif. en
-
-Etat
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Abrogation
-
-(RA/FAO 27.07.2007)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.09.2007
-
-(RA/FAO 27.07.2007)
-
-bloc le 10.07.2007
-Actes liés
-Art.
-T2, P2, C1,
-S2
-T2, P2, C1,
-S4, Ss3
-4
-33
-39
-42
-50
-55
-58
-61
-71
-72
-73d
-75
-75a
-
-Alinéa(s)
-
-86b
-87
-88
-91
-92
-
-1
-2
-
-4
-
-1
-1c
-1
-1
-2-3
-t
-1
-1
-1c
-3
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-
-93
-106
-106
-107
-108
-120
-121
-122
-122a
-124a
-125b
-134
-140
-147
-149
-175
-180
-181
-181
-181a
-182a
-182a
-182b
-182b
-184
-185
-185
-187
-188
-190
-190
-191a
-191a
-192
-193
-193
-194
-195
-195
-199
-205
-208
-218b
-219
-219a
-239
-240
-
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-1
-2
-4
-2
-
-4
-
-2-4
-1
-
-6
-1
-3
-3
-1-2
-2bis
-1-2
-2bis
-1
-1-2
-2bis
-1
-1
-2
-1-2
-2bis
-1
-1-2
-2bis
-1
-1-2
-2bis
-1
-1
-1
-1
-2-3
-1
-1
-1
-
-270.11.5-23
-
-modif. en
-
-(RA/FAO 06.06.2008)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 15.04.2008
-
-(RA/FAO 06.06.2008)
-
-bloc le 27.05.2008
-Actes liés
-Art.
-T4, P2
-254
-
-Alinéa(s)
-
-270.11.5-24
-
-En vigueur le
-
-caduc le 24.06.2008
-
-Etat
-Abrogation
-Abrogation
-
-(RA/FAO 04.07.2008)
-
-historique
-historique
-
-ev le 01.07.2008
-
-(RA/FAO 04.07.2008)
-Actes liés
-
-Cette modiﬁcation a été abrogée par arrêté du 12 août 2008 (FAO 19.08.2008). En conséquence, les abrogations des articles 59 et 60 prévues par
-cette modification sont annulées.
-Art.
-Alinéa(s)
-En vigueur le
-Etat
-Abrogation
-historique
-59
-Abrogation
-historique
-60
-
-270.11.5-25
-
-modif. en
-
-(RA/FAO 24.03.2009)
-
-ev le 01.04.2009
-
-(RA/FAO 24.03.2009)
-
-bloc le 10.03.2009
-Actes liés
-Art.
-T3, P2, C4
-T3, P2, C5
-T3, P2, C4,
-S8
-T3, P2, C5,
-S9
-50
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Abrogation
-Abrogation
-Introduction
-
-historique
-historique
-historique
-
-Introduction
-
-historique
-
-Modification
-
-historique
-
-270.11.5
-
-Tableau des commentaires (TFJC)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Tarif des frais judiciaires en matière civile (TFJC)
-du 04.12.1984
-Préambule
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 12a
-
-lien vers article
-
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-
-Art. 14
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 21
-
-lien vers article
-
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. B : Voir loi fédérale du 12.12.1949 concernant l’Oﬃce fédéral de conciliation en matière de conﬂits
-collectifs du travail (RS 821.42) et Règlement d’exécution du 02.09.1949 de la loi concernant
-l’Office fédéral de conciliation en matière de conflits collectifs du travail (RS 821.421)
-
-Art. 27
-
-lien vers article
-
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-
-Art. 41
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 42
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 43
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 44
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 50
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 51
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 54
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 57
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 58
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 59
-
-lien vers article
-
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-
-Art. 61
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 62
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 64a
-
-lien vers article
-
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-
-Art. 73c
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 86a
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 100
-
-lien vers article
-
-Comm. A : Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
-
-Art. 101
-
-lien vers article
-
-Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
-Comm. B : Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale du
-11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
-Comm. C : Tarif du 20.12.1983 des frais judiciaires en matière de poursuite et faillite ( RSV 280.31.1)
-
-Art. 107
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 108
-
-lien vers article
-
-Comm. A : Loi du 12.12.1979 d'organisation judiciaire ( RSV 173.01)
-Comm. B : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-
-Art. 126
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 134
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 136a
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 136c
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 136d lien vers article
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-
-Art. 136e
-
-lien vers article
-
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-
-Art. 159
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 161
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 164
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 172
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 174
-
-lien vers article
-
-Comm. A : Loi du 17.05.1999 sur la juridiction du travail ( RSV 173.61)
-
-Art. 174a
-
-lien vers article
-
-Comm. A : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
-
-Comm. B : Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
-
-Art. 180
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 183
-
-lien vers article
-
-Comm. A : Loi du 17.05.1999 sur la juridiction du travail ( RSV 173.61)
-
-Art. 183a
-
-lien vers article
-
-Comm. A : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
-Comm. B : Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
-
-Art. 188
-
-lien vers article
-
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
-
-Art. 194
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
-Art. 196
-
-lien vers article
-
-Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour
-dettes et la faillite ( RSV 280.05)
-Comm. B : Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale du
-11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
-Comm. C : Tarif du 20.12.1983 des frais judiciaires en matière de poursuite et faillite ( RSV 280.31.1)
-
-Art. 197
-
-lien vers article
-
-Comm. A : Loi du 14.12.1937 sur la presse ( RSV 449.11)
-
-Art. 197a
-
-lien vers article
-
-Comm. A : Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
-
-Art. 199
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 200
-
-lien vers article
-
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 208
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 210
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 213
-
-lien vers article
-
-Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-
-Art. 214
-
-lien vers article
-
-Comm. A : Loi du 07.12.1937 d'introduction dans le Canton de Vaud de la loi fédérale du 18.12.1936
-révisant les Titres XXIV à XXXIII du Code des obligations ( RSV 221.01)
-
-Art. 215
-
-lien vers article
-
-Comm. A : Loi du 07.12.1937 d'introduction dans le Canton de Vaud de la loi fédérale du 18.12.1936
-révisant les Titres XXIV à XXXIII du Code des obligations ( RSV 221.01)
-
-Art. 216
-
-lien vers article
-
-Comm. A : Loi du 07.12.1937 d'introduction dans le Canton de Vaud de la loi fédérale du 18.12.1936
-révisant les Titres XXIV à XXXIII du Code des obligations ( RSV 221.01)
-Comm. B : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-
-Art. 217
-
-lien vers article
-
-Comm. A : Loi du 04.03.1968 d’introduction dans le Canton de Vaud de la loi fédérale sur les fonds de
-placement ( RSV 952.21)
-
-Art. 218g lien vers article
-Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-
-Art. 218h lien vers article
-Comm. A : Loi du 13.12.1981 sur le Tribunal des baux ( RSV 173.655)
-
-Art. 223
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 230
-
-lien vers article
-
-Comm. A : Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
-
-Art. 230a
-
-lien vers article
-
-Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
-Comm. B : Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale du
-11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
-Comm. C : Tarif du 20.12.1983 des frais judiciaires en matière de poursuite et faillite ( RSV 280.31.1)
-
-Art. 235
-
-lien vers article
-
-Comm. A : Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-Comm. B : Loi du 17.05.1999 sur la juridiction du travail ( RSV 173.61)
-
-Art. 235a
-
-lien vers article
-
-Comm. A : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
-Comm. B : Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
-
-Art. 235b lien vers article
-Comm. A : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
-Comm. B : Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale du
-11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
-Comm. C : Tarif du 20.12.1983 des frais judiciaires en matière de poursuite et faillite ( RSV 280.31.1)
-
-Art. 238
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. B : Cette loi a été abrogée au 01.01.2009 par la loi du 28.10.2008 sur la procédure administrative (
-RSV 173.36)
-
-Art. 238a
-
-lien vers article
-
-Comm. A : Règlement organique du Tribunal cantonal du 13.11.2007 ( RSV 173.31.1)
-
-Art. 251
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. B : Loi du 24.11.1981 sur l'assistance judiciaire en matière civile ( RSV 173.81)
-
-Art. 258
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. B : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
-Comm. C : Loi du 13.12.1981 sur le Tribunal des baux ( RSV 173.655)
-
-Art. 259
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 261
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+[^1]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^2]: Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
+[^3]: Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
+[^4]: Historique: Modif. 5 du 25.06.2019 (Modification Al. 2; entrée en vigueur au 01.09.2019; Introduction Art. 87a; entrée en vigueur au 01.09.2019; Introduction Art. 97a; entrée en vigueur au 01.09.2019)
+[^5]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^6]: Historique: Modif. 1 du 11.09.2012 (Introduction Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Introduction Art. 65, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 69, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Art. 78, Al. 3; entrée en vigueur au 01.01.2013)
+[^7]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^8]: Historique: Modif. 3 du 09.12.2014 (Abrogation Art. 36; entrée en vigueur au 01.01.2015)
+[^9]: Historique: Modif. 6 du 25.04.2022 (Introduction Art. 39a; entrée en vigueur au 01.05.2022; Modification Al. 1-2; entrée en vigueur au 01.05.2022)
+[^10]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 17, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Modification Al. 3; entrée en vigueur au 01.01.2013; Introduction Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 69, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Art. 78, Al. 3; entrée en vigueur au 01.01.2013)
+[^11]: Historique: Modif. 3 du 09.12.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015)
+[^12]: Historique: Modif. 8 du 11.10.2024 (Introduction Al. 4; entrée en vigueur au 01.01.2025; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2025)
+[^13]: Loi fédérale du 06.10.1989 sur le service de l'emploi et la location de services (RS 823.11)
+[^14]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 17, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Introduction Art. 65, Al. 4; entrée en vigueur au 01.01.2013; Introduction Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Art. 78, Al. 3; entrée en vigueur au 01.01.2013)
+[^15]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 17, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Introduction Art. 65, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 69, Al. 3; entrée en vigueur au 01.01.2013; Introduction Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Art. 78, Al. 3; entrée en vigueur au 01.01.2013)
+[^16]: Historique: Modif. 8 du 11.10.2024 (Introduction Art. 67, Al. 4; entrée en vigueur au 01.01.2025; Introduction Al. 6; entrée en vigueur au 01.01.2025)
+[^17]: Historique: Modif. 1 du 11.09.2012 (Introduction Art. 17, Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 50a; entrée en vigueur au 01.01.2013; Introduction Art. 50b; entrée en vigueur au 01.01.2013; Introduction Art. 50c; entrée en vigueur au 01.01.2013; Introduction Art. 50d; entrée en vigueur au 01.01.2013; Introduction Art. 50e; entrée en vigueur au 01.01.2013; Introduction Art. 50f; entrée en vigueur au 01.01.2013; Introduction Art. 50g; entrée en vigueur au 01.01.2013; Introduction Art. 50h; entrée en vigueur au 01.01.2013; Introduction Art. 50i; entrée en vigueur au 01.01.2013; Introduction Art. 50j; entrée en vigueur au 01.01.2013; Introduction Art. 50k; entrée en vigueur au 01.01.2013; Introduction Art. 50l; entrée en vigueur au 01.01.2013; Introduction Art. 50m; entrée en vigueur au 01.01.2013; Introduction Art. 50n; entrée en vigueur au 01.01.2013; Introduction Art. 50o; entrée en vigueur au 01.01.2013; Introduction Art. 65, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 69, Al. 3; entrée en vigueur au 01.01.2013; Introduction Art. 70, Al. 4; entrée en vigueur au 01.01.2013; Introduction Art. 74a; entrée en vigueur au 01.01.2013; Introduction Al. 3; entrée en vigueur au 01.01.2013)
+[^18]: Historique: Modif. 4 du 19.03.2019 (Modification Al. 1-2; entrée en vigueur au 01.09.2019; Abrogation Al. 3; entrée en vigueur au 01.09.2019)
+[^19]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^20]: Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
+[^21]: Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
+[^22]: Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
+[^23]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^24]: Code des obligations du 30 mars 1911, RS 220
+[^25]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
+[^26]: Code civil suisse du 10 décembre 1907, RS 210
