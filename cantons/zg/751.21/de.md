@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.21"
 title: "Verordnung über den Strassenverkehr und die Strassensignalisation"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113004/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/113006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20910"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 297); in Krfat am 1. Jan. 20
 2)
 
 1
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 751.21
 Der Zuger Polizei obliegen insbesondere folgende Aufgaben:
@@ -136,7 +136,7 @@ Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 297); in Kraft am 1. Jan. 2002.
 
 3
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 751.21
 §9
@@ -218,7 +218,7 @@ Fassung gemäss Änderung vom 22. Dez.1998 (GS 26, 191).
 Fassung gemäss Änderung vom 11. Dez. 2001 (GS 27, 291); in Kraft am 1. Jan. 2002.
 
 5
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 751.21
 § 15
@@ -291,8 +291,7 @@ Signale auf Privatboden
 Zur Signalisation auf öffentlichen Strassen privater Eigentümer gemäss
 Art. 113 SSV4) sind die Gemeinderäte zuständig.
 2
-Zur Signalisation privater Strassen privater Eigentümer sowie von Privatwegen und anderem Privatareal ist der Kantonsgerichtspräsident gemäss
-den Bestimmungen der Zivilprozessordnung5) zuständig.
+Zur Signalisation privater Strassen privater Eigentümer sowie von Privatwegen und anderem Privatareal ist der Zivilweg zu beschreiten.5)
 3
 Auf Einmündungen von Privatstrassen und Wegen, die nur privater Benützung dienen, in öffentliche Strassen kann die für die Signalisation der öffentlichen Strassen zuständige Behörde die erforderlichen Anordnungen treffen.
 4
@@ -306,12 +305,12 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 297); in Kraft am 1. Jan. 20
 4)
 SR 741.21
 5)
-BGS 222.1
+Fassung gemäss V zum GOG vom 14. Dez. 2010 (GS 30, 801); in Kraft am 1. Jan. 2011.
 1)
 2)
 
 7
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
 
 751.21
 VII. Beschwerderecht
@@ -319,7 +318,7 @@ VII. Beschwerderecht
 Rechtspflege
 Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in
 Verwaltungssachen (Verwaltungsrechtspflegegesetz)2).
-§ 23 …3)
+§ 233)
 § 24
 Einsprachen gegen die Strassensignalisation
 1
@@ -370,4 +369,4 @@ GS 17, 139
 GS 13, 451
 
 9
-2. A. – 1. 1. 2009 – 6
+2. A. – 1. 1. 2011 – 12
