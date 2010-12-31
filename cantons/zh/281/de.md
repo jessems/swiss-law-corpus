@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/281-065.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/281-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -128,7 +128,11 @@ Zur Fähigkeitsprüfung wird zugelassen, wer
 
 ###### § 15[^4] Rechtsschutz
 
-Gegen Entscheide des Obergerichts im Zusammenhang mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises und gegen Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss §§ 41 ff. VRG[^8] erhoben werden.
+Gegen Entscheide des Obergerichts im Zusammenhang mit der Erteilung und dem Entzug des Wahlfähigkeitsausweises und gegen Entscheide der Prüfungskommission kann beim Verwaltungsgericht Beschwerde gemäss
+
+§§
+
+41 ff. VRG[^8] erhoben werden.
 
 # 2. Abschnitt: Konkurswesen
 
@@ -142,29 +146,33 @@ Die Einteilung des Kantons in Konkurskreise und die Organisation der Konkursämt
 
 <sup>1</sup> Die Bezirksgerichte sind untere Aufsichtsbehörden über die Betreibungs- und Konkursämter. Obere Aufsichtsbehörde ist das Obergericht.
 
-<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^7] und des GVG[^10] aus.
+<sup>2</sup> Die Bezirksgerichte und das Obergericht üben die Aufsicht nach Massgabe des SchKG[^7] und §§<sup>80</sup>
 
-###### § 18[^3] Beschwerdeverfahren nach Art. 17 und 18 SchKG
+- f. GOG[^10] aus.[^11]
 
-Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach §§ 109 und 110 GVG[^10].
+###### § 18[^11] Beschwerdeverfahren nach Art. 17 und 18 SchKG
+
+Soweit das Bundesrecht keine Regelung enthält, richten sich das Beschwerdeverfahren und der Weiterzug nach
+
+§§<sup>83</sup>
+
+- f. GOG[^10].
 
 ###### § 19[^3] Disziplinarverfahren
 
 <sup>1</sup> Die Einleitung eines Disziplinarverfahrens erfolgt auf Anzeige hin oder von Amtes wegen, wenn objektive Anhaltspunkte für eine Dienstpflichtverletzung vorliegen. Es kann eine vorsorgliche Einstellung im Amt angeordnet werden. Anzeigeerstattenden kommen keine Verfahrensrechte zu.
 
-<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 109 und 110 GVG[^10].
+<sup>2</sup> Im Übrigen richten sich das Verfahren und der Weiterzug nach §§ 83 f. GOG[^10].[^11]
 
 # 4. Abschnitt: Richterliche Behörden
 
-###### § 20[^3] Zuständigkeit
+###### § 20[^11] Zuständigkeit
 
-<sup>1</sup> Nachlassrichter ist die Einzelrichterin oder der Einzelrichter am Bezirksgericht. Oberes Nachlassgericht ist das Obergericht.
+Die Zuständigkeit für Entscheide, die das SchKG[^7] richterlichen Behörden zuweist, richtet sich nach dem GOG[^10].
 
-<sup>2</sup> Die Zuständigkeit für weitere Entscheide, die das SchKG[^7] richterlichen Behörden zuweist, richtet sich nach dem GVG[^10].
+###### § 21[^11] Verfahren
 
-###### § 21[^3] Verfahren
-
-Das ordentliche, das beschleunigte und das summarische Verfahren sowie der Weiterzug richten sich nach den Bestimmungen der ZPO[^11], soweit das SchKG[^7] keine abweichenden Vorschriften enthält.
+Verfahren und Weiterzug richten sich nach den Bestimmungen der ZPO[^12], soweit das SchKG[^7] keine abweichenden Vorschriften enthält.
 
 # 5. Abschnitt: Weitere Zuständigkeiten
 
@@ -304,14 +312,6 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 - Oberengstringen, Unterengstringen
 - Schlieren, Urdorf
 
-<sup>1</sup> Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (
-
-ABl 2009, 35 ), 25. März 2009 (
-
-ABl 2009, 507 ) und 27. Mai 2009 (
-
-ABl 2009, 789).
-
 [^1]: OS 63, 553.
 [^2]: ABl 2006, 1201.
 [^3]: Inkrafttreten: 1. Juli 2010.
@@ -322,7 +322,9 @@ ABl 2009, 789).
 [^8]: LS 175.2.
 [^9]: LS 242.
 [^10]: LS 211.1.
-[^11]: LS 271.
-[^12]: LS 131.1.
-[^13]: Vom Bund genehmigt am 18. Januar 2008.
-[^14]: Text siehe OS 63, 553.
+[^11]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 576; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^12]: SR 272.
+[^13]: LS 131.1.
+[^14]: Vom Bund genehmigt am 18. Januar 2008.
+[^15]: Text siehe OS 63, 553.
+[^16]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507) und 27. Mai 2009 (ABl 2009, 789).
