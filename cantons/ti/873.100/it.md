@@ -1,432 +1,309 @@
 ---
 jurisdiction: "TI"
 number: "873.100"
-title: "Legge concernente il promovimento, il coordinamento e il sussidiamento delle attività sociali a favore delle persone anziane"
+title: "Legge concernente il promovimento, il coordinamento e il finanziamento delle attività a favore delle persone anziane"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/106859/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/106870/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20281"
 format: "pdf"
 ---
 
-6.4.5.1: L concernente il promovimento, il coordinamento e il sussidiamento delle attività sociali a favore
-delle persone anziane - 25 giugno 1973
-
 6.4.5.1
 Legge
 concernente il promovimento, il coordinamento
-e il sussidiamento delle attività sociali a favore
-delle persone anziane
-(del 25 giugno 1973)
+e il finanziamento delle attività a favore delle persone anziane
+(LAnz)
+(del 30 novembre 2010)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 15 novembre 1972 n. 1868 del Consiglio di Stato,
+-
+
+visto il messaggio 24 agosto 2010 n. 6390 del Consiglio di Stato,
+visto il rapporto 16 novembre 2010 n. 6390 R della Commissione della gestione e delle
+finanze,
+visto l'art. 25a della Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal),
 d e c r e t a :
-Capitolo I
-Promovimento e coordinamento delle attività sociali e misura dei sussidi
-Scopo
-1Lo Stato promuove e coordina direttamente le attività sociali a favore delle persone anziane
+Capitolo primo
+Parte generale
+
+A. Scopo
+1La presente legge ha lo scopo di promuovere, coordinare e disciplinare le attività
 Art. 1
-nell’ambito della pianificazione cantonale in materia:
-a) con iniziative proprie;
-b) con la concessione di sussidi agli enti di diritto pubblico e di diritto privato che attuano queste attività
-nel quadro della presente legge.
-2La concessione degli aiuti a’sensi di questa legge può essere subordinata all’impegno del beneﬁciario,
-secondo modalità da stabilire caso per caso, ad assumere persone invalide al beneﬁcio di provvedimenti di
-[1]
-reintegrazione in virtù della legge sull’integrazione sociale e professionale degli invalidi .
-3
-Il Cantone può stabilire una quota minima di posti letto, riferita alla popolazione anziana, che i Comuni
-[2]
-devono garantire ai propri domiciliati.
-[3]
-Attività sociali a favore delle persone anziane
+degli enti che operano a favore delle persone anziane.
+2Il Cantone persegue tale scopo tramite:
+a)
+la concessione di contributi ad enti di diritto pubblico e di diritto privato che svolgono
+attività a favore delle persone anziane nel quadro della presente legge;
+b) iniziative proprie.
+B. Campo d'applicazione
 Art. 2
-Sono considerate attività sociali a favore delle persone anziane:
-a) la costruzione, la ricostruzione, l’ampliamento, l’ammodernamento di case di riposo e di appartamenti
-(qui denominati istituti);
-b) l’acquisto di edifici idonei all’attuazione degli istituti;
-c) il finanziamento delle spese di esercizio degli istituti;
-[4]
-d) …
-[5]
-e) …
-[6]
-f) …
-[7]
-g) la creazione di soluzioni collettive d’abitazione. .
+Sono considerate attività a favore delle persone anziane ai sensi della presente
+legge:
+a) la costruzione, l'acquisto, la ristrutturazione e l'ampliamento di strutture sociosanitarie;
+b) la gestione di strutture sociosanitarie;
+c) la realizzazione di progetti che perseguono lo scopo della presente legge;
+d) l'attività del Consiglio degli anziani.
+C. Definizioni
+I. Persone anziane
 Art. 3
-
-…
-
-[8]
-
-Case di riposo o di appartamento: nozione
-1Sono case di riposo o di appartamenti per anziani ai sensi di questa legge gli istituti, destinati ad
+Sono considerate persone anziane ai sensi della presente legge le persone che in
+base alla Legge federale sull'assicurazione per la vecchiaia e per i superstiti (LAVS) hanno
+l'età stabilita per il diritto alla rendita di vecchiaia.
+II. Strutture sociosanitarie
 Art. 4
-accogliere persone anziane, che:
-a) non perseguono scopo di lucro;
-b)
-garantiscono l’ospitazione, senza discriminazioni di confessioni, di nazionalità, o di altre, di persone
-anziane domiciliate nel Cantone;
-c)
-accolgono, nel limite delle possibilità logistiche, le persone indicate dal Dipartimento competente in
-conformità di quanto stabilito dal regolamento di applicazione;
-d) dispongono di attrezzature e di personale adeguati alle particolari esigenze dell’istituto e di un regolare
-servizio medico e infiermeristico per ospiti ammalati ma non necessitanti l’ospedalizzazione;
-e) si adeguano alle esigenze pianificatorie regionali e cantonali.
-2Il Dipartimento competente riconosce la conformità degli istituti, di cui al capoverso precedente, alle
-disposizioni di questa legge.
-
-3Per gli istituti di nuova creazione la domanda di riconoscimento deve essere preventivamente presentata
-
-al Dipartimento competente.
-4
-Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili
-[9]
-davanti al Tribunale cantonale amministrativo.
-Sussidi:
-a) per la costruzione
-1
+Sono considerate strutture sociosanitarie ai sensi della presente legge le strutture
+che accolgono di regola persone anziane, parzialmente o completamente non autosuﬃcienti,
+che manifestano un bisogno di cura, assistenza o sostegno in un ambiente protetto.
+D. Pianificazione cantonale
+1Al ﬁne di garantire un'adeguata risposta ai diﬀerenti bisogni e un'equa
 Art. 5
-Per la costruzione, la ricostruzione, l’ampliamento e l’ammodernamento di istituti è concesso un
-sussidio ﬁno ad un massimo del 70% della spesa preventivata da adeguare alle variazioni dell’indice medio
-dei costi di costruzione.
-2
-Un sussidio sino ad un massimo del 70% viene pure concesso per l’acquisto del terreno necessario alla
-[10] [11]
-costruzione o di edifici idonei all’attuazione di istituti, all’ampliamento e all’ammodernamento.
-3
-Nella commisurazione del sussidio si terrà conto della capacità ﬁnanziaria del beneﬁciario, di eventuali
-sussidi concessi da altri enti e delle esigenze pianificatorie regionali e cantonali.
-4
-La concessione del sussidio è di competenza del Consiglio di Stato ﬁno a fr. 100'000.-- e del Gran
-Consiglio per una somma superiore.
-b) per l’esercizio e l’acquisto di attrezzature,
-arredamento e simili
-[12]
-ba) Principio
-[13] [14] 1
+distribuzione dell'oﬀerta delle attività a favore delle persone anziane, il Consiglio di Stato,
+sentiti i Comuni e gli enti interessati, pubblici e privati, rileva i bisogni esistenti e ﬁssa l'ordine
+di priorità degli interventi da sostenere.
+2La pianificazione di questi interventi è sottoposta per approvazione al Gran Consiglio.
+Capitolo secondo
+Riconoscimento e finanziamento
+A. Riconoscimento
+1Ogni struttura sociosanitaria può essere riconosciuta ai sensi della presente legge
 Art. 6
-Il ﬁnanziamento del fabbisogno degli istituti riconosciuti ai sensi dell’art. 4 è assicurato da
-tutte le entrate d’esercizio e dal contributo globale composto dalla partecipazione dello Stato da una parte e
-da quella dei Comuni dall’altra.
-2
-Il contributo globale è calcolato annualmente sulla base dei compiti attribuiti all’ente sussidiato mediante
-contratto di prestazione e della relativa attività e nel rispetto delle disposizioni legali e degli accordi tariﬀali
-vigenti.
-3
-Il contributo globale è ﬁsso e rimane acquisito all’ente sussidiato. Esso viene versato a rate.
-4
-La determinazione del contributo globale e la stipulazione del contratto di prestazione è di competenza del
-Consiglio di Stato.
-5
-Il Consiglio di Stato designa un’istanza di compensazione che riceve in pagamento i contributi del Cantone
-e dei Comuni e versa all’istituto l’importo corrispondente al contributo globale stabilito dal Consiglio di Stato.
-6
-Le ulteriori modalità di pagamento, incluse quelle relative al versamento di acconti, sono stabilite dal
-regolamento.
-[15]
-bb) ripartizione del contributo globale
-[16] [17] 1
-Art. 6a
-I Comuni si assumono complessivamente i quattro quinti della somma dei contributi globali
-di cui all’art. 6 di tutti gli istituti riconosciuti dal Cantone.
-2
-La metà di questa quota viene ripartita tra i Comuni in base alle giornate di presenza di ciascun ospite
-domiciliato, fermo restando che per questa parte il contributo di ogni singolo Comune non può superare il
-6% del suo gettito d’imposta cantonale.
-3
-L’altra metà, maggiorata degli importi che superano il 6% del gettito d’imposta cantonale del Comune di cui
-al capoverso precedente, viene assunta dai Comuni nella misura corrispondente ad una percentuale
-uniforme del loro gettito d’imposta cantonale.
-4
-Il quinto rimanente viene assunto dal Cantone.
-5
-Le ulteriori modalità sono stabilite dal regolamento.
-[18]
-bc) determinazione del contributo globale
-[19] [20] 1
-Art. 6b
-Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle
-seguenti entrate:
-a) le rette praticate nei confronti degli ospiti secondo l’art. 6d;
-b) le prestazioni assicurative particolari (oltre alle rendite) previste dalle leggi sull’AVS, sull’AI e sulle PC;
-c) la partecipazione degli Assicuratori malattia per prestazioni speciali secondo la legislazione cantonale
-[21]
-sull’assicurazione obbligatoria contro le malattie;
-d) i redditi del patrimonio dell’istituto;
-e ) una quota parte delle elargizioni o donazioni di enti pubblici o di enti privati sull’importo che verrà
-stabilito annualmente dal Dipartimento, tenuto conto della necessità dell’istituto di costituire una riserva
+se adempie cumulativamente i seguenti requisiti:
+a) è in possesso di un'autorizzazione d'esercizio ai sensi dell'articolo 80 della Legge sanitaria
+del 18 aprile 1989;
+b) ﬁgura nel Decreto legislativo concernente l'elenco degli istituti autorizzati ad esercitare a
 
-ﬁnanziaria per nuove costruzioni o lavori di ristrutturazione o ampliamento di fabbricati e acquisto di
-attrezzature ed arredamenti.
-2
-Per quanto riguarda le spese computate, esso non può tener conto degli interessi e degli ammortamenti
-derivanti dagli investimenti a carico degli enti pubblici di cui all’art. 5.
-bd) partecipazione dei Comuni all’onere
-a carico dell’ente proprietario di un istituto
-[22]
-1
-Art. 6c
-Il Comune o Consorzio proprietario di un istituto sussidiato dallo Stato che accoglie un
-anziano domiciliato in un altro Comune è autorizzato, previo accordo ratiﬁcato dal Dipartimento competente,
-a chiedere al Comune di domicilio una quota parte degli interessi e degli ammortamenti ipotecari. Le
-[23]
-modalità di calcolo sono stabilite dal regolamento di applicazione.
-2
-L’accordo deve riferirsi esplicitamente alle disposizioni dell’art. 4 lett. c) ed e).
-be) rette
-[24] 1
-Art. 6d
-Ogni istituto riconosciuto è tenuto a prelevare rette commisurate alle condizioni di reddito e di
-sostanza degli anziani.
-2
-L’istituto percepisce inoltre le prestazioni delle assicurazioni sociali per cure ed assistenza particolari
-[25]
-offerte ed ospiti grandi invalidi.
-3
-Le rette degli istituti sono calcolate secondo le direttive del Dipartimento.
-4
-Nei casi al beneficio di prestazioni assistenziali in base alla legge sull’assistenza sociale dell’8 marzo 1971,
-è prelevata la retta minima.
-c) …
+carico dell'assicurazione obbligatoria contro le malattie (art. 39 LAMal cpv. 3);
+risponde ad un bisogno ai sensi della pianiﬁcazione cantonale prevista all'art. 5 della
+presente legge;
+d) garantisce l'accoglienza di persone anziane domiciliate nel Cantone senza discriminazione
+di alcun tipo;
+e)
+opera nel rispetto di criteri di economicità e di adeguatezza delle prestazioni ritenuti
+dall'autorità competente;
+f)
+dispone di attrezzature e di personale adeguati secondo parametri stabiliti dall'autorità
+competente;
+g) non persegue scopo di lucro.
+2Il Consiglio di Stato stabilisce la procedura e le competenze in ambito di riconoscimento.
+c)
+
+B. Finanziamento
+I. Finanziamento per l'acquisto di terreni,
+la costruzione, la ristrutturazione e l'ampliamento
+1. Principio
+1Un contributo ﬁno ad un massimo del 70% del costo stabilito a preventivo può
 Art. 7
-
-…
-
+essere concesso per l'acquisto di terreni o ediﬁci destinati alla realizzazione di strutture
+sociosanitarie, la costruzione, la ristrutturazione nonché l'ampliamento delle stesse.
+2I criteri per la commisurazione del contributo sono stabiliti dal Consiglio di Stato; nella
+commisurazione del contributo si tiene conto della capacità ﬁnanziaria dell'ente gestore della
+struttura sociosanitaria in questione e di eventuali partecipazioni ﬁnanziarie concesse da altri
+enti.
+3La concessione del contributo è di competenza del Consiglio di Stato ﬁno a fr. 500'000.- e del
+Gran Consiglio per una somma superiore.
+2. Partecipazione dei Comuni all'onere a
+carico dell'ente proprietario
+1Il Comune o Consorzio proprietario di una struttura sociosanitaria riconosciuta che
 Art. 8
-
-…
-
-[26]
-
-d) …
-[27]
-
-e) provvedimenti particolari
-[28]
-1
-Art. 8a
-Per i provvedimenti particolari previsti dall’art. 2 lett. g) di questa legge è concesso un
-sussidio fino ad un massimo del 75 % delle spese effettive, documentate e riconosciute.
-2
-Il sussidio è deciso dal Dipartimento competente.
-Capitolo II
-Vigilanza della gestione - commissione - requisiti delle domande di sussidio
-In generale
+accoglie una persona anziana domiciliata in un altro Comune è autorizzato, previo accordo
+ratiﬁcato dall'autorità competente, a chiedere al Comune di domicilio una quota parte degli
+interessi e degli ammortamenti ipotecari derivanti da un investimento ai sensi dell'art. 7 della
+presente legge.
+2Le modalità di calcolo sono stabilite dal Consiglio di Stato.
+II. Finanziamento per l'esercizio
+1. Principio
+1Il ﬁnanziamento delle strutture sociosanitarie riconosciute avviene attraverso la
 Art. 9
-
-Il Dipartimento competente esercita la vigilanza sulle attività sociali a favore degli anziani.
-
-Verifica dei bilanci; istruzioni contabili
-1I conti di esercizio e i bilanci patrimoniali degli enti sussidiati secondo questa legge devono
+concessione di un contributo globale da parte dello Stato.
+2Il contributo globale è stabilito annualmente dal Consiglio di Stato in un contratto di
+prestazione sulla base dei compiti attribuiti all'ente gestore della struttura sociosanitaria in
+questione.
+3Nel calcolare il contributo globale il Consiglio di Stato tiene in particolare conto delle seguenti
+entrate:
+a) i contributi a carico degli ospiti ai sensi dell'art. 11 della presente legge;
+b) le partecipazioni degli assicuratori malattia;
+c) le prestazioni assicurative particolari;
+d) ogni altro ricavo stabilito dal Regolamento d'applicazione della presente legge.
+4Nella determinazione del contributo globale è possibile tener conto della capacità ﬁnanziaria
+dell'ente gestore della struttura sociosanitaria.
+2. Ripartizione del contributo globale per l'esercizio
+1I Comuni si assumono complessivamente i quattro quinti della somma dei
 Art. 10
-essere sottoposti ogni anno al Dipartimento competente.
-2Il Dipartimento può ordinare le opportune verifiche e revisioni e dare istruzioni di ordine contabile.
-Approvazione delle rette
+contributi globali, il Cantone si assume il rimanente quinto.
+2La metà della quota a carico dei Comuni è ripartita tra gli stessi in base alle giornate di
+presenza di ciascun ospite domiciliato, considerato che il contributo di ogni singolo Comune
+non può superare il 6% del suo gettito d'imposta cantonale.
+3L'altra metà, maggiorata degli importi che superano il 6% del gettito d'imposta cantonale del
+Comune di cui al capoverso precedente, è assunta dai Comuni in una misura corrispondente
+ad una percentuale uniforme del loro gettito d'imposta cantonale.
+4Le ulteriori modalità di calcolo sono stabilite dal Consiglio di Stato.
+3. Contributi a carico degli ospiti nelle
+strutture sociosanitarie riconosciute
+1Ogni struttura sociosanitaria riconosciuta è tenuta a prelevare contributi
 Art. 11
-Le rette degli istituti sussidiati secondo questa legge devono essere preventivamente approvate
-dal Dipartimento competente.
-Altri obblighi:
-a) in generale
-[29] [30]
+
+commisurati alle condizioni di reddito e di sostanza così come al bisogno di cure della persona
+anziana; tali contributi devono rispettare il limite dell'importo massimo ﬁssato all'art. 25a cpv.
+5 della Legge federale sull'assicurazione malattie (LAMal).
+2Nel caso in cui la persona anziana beneﬁcia di prestazioni ai sensi della Legge sulle
+prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC) è
+prelevato il contributo minimo.
+3Nel caso di soggiorni temporanei è prelevato un contributo fisso.
+4I contributi sono calcolati secondo quanto stabilito dal Consiglio di Stato.
+5Ogni struttura sociosanitaria riconosciuta percepisce inoltre le prestazioni delle assicurazioni
+sociali per grandi invalidi, proporzionalmente ai giorni di presenza della persona anziana
+presso la struttura stessa.
+III. Finanziamento residuo delle cure
+1. Principio
+1Ogni struttura sociosanitaria che soddisfa cumulativamente i requisiti elencati
 Art. 12
-Nel decreto che concede i sussidi e nel contratto di prestazione, il Gran Consiglio,
-rispettivamente il Consiglio di Stato, possono stabilire misure speciali di vigilanza, in considerazione
-dell’ammontare del sussidio, dell’interesse pubblico e della natura giuridica dell’ente sussidiato.
-b) in particolare
-1Il Consiglio di Stato ha la facoltà di emanare norme concernenti i requisiti e l’organizzazione
+dalla lettera a) alla lettera f) dell'articolo 6 della presente legge, è ﬁnanziata unicamente per i
+costi delle cure non coperti dalle assicurazioni sociali e dall'assicurato, secondo quanto
+stabilito dall'art. 25a cpv. 5 della Legge federale sull'assicurazione malattie (LAMal).
+2Tale ﬁnanziamento avviene attraverso la concessione di un contributo globale stabilito in un
+contratto di prestazione.
+2. Ripartizione del contributo globale
+per il finanziamento residuo delle cure
+1I Comuni si assumono complessivamente i quattro quinti della somma dei
 Art. 13
-interna degli istituti sussidiati segnatamente per quanto previsto dall’art. 4 lettera d) di questa legge.
-
-2Esso ha la facoltà di subordinare i sussidi di sua competenza al rispetto di queste norme.
-
-Rappresentanza dello Stato negli istituti
-Art.
-14
-Allo Stato deve essere garantita una rappresentanza nell’organo amministrativo dellîstituto
-sussidiato.
-Commissione consultiva
-1Il Consiglio di Stato nomina ogni quadriennio una Commissione consultiva.
+contributi globali, il Cantone si assume il rimanente quinto.
+2La metà della quota a carico dei Comuni è ripartita tra gli stessi in base alle giornate di
+presenza di ciascun ospite domiciliato, considerato che il contributo di ogni singolo Comune
+non può superare il 6% del suo gettito d'imposta cantonale, tenuto anche conto del contributo
+ai sensi dell'art. 10 cpv. 2 della presente legge.
+3L'altra metà, maggiorata degli importi che superano il 6% del gettito d'imposta cantonale del
+Comune di cui al capoverso precedente, è assunta dai Comuni in una misura corrispondente
+ad una percentuale uniforme del loro gettito d'imposta cantonale.
+4Le ulteriori modalità di calcolo sono stabilite dal Consiglio di Stato.
+3. Determinazione del contributo globale
+per il finanziamento residuo delle cure
+1Nel calcolare il contributo globale per il ﬁnanziamento residuo delle cure, il
+Art. 14
+Consiglio di Stato tiene conto dei costi effettivi delle cure.
+2Nel calcolare il contributo globale, il Consiglio di Stato tiene in particolare conto delle
+seguenti entrate:
+a) i contributi a carico della persona anziana ai sensi dell'art. 16 della presente legge;
+b) le partecipazioni degli assicuratori malattia.
+3L'importo del contributo globale non può essere superiore a quanto concesso dal Consiglio di
+Stato per lo stesso tipo di cure erogate da parte di strutture sociosanitarie riconosciute ai sensi
+della presente legge.
+4. Partecipazione finanziaria per i collocamenti
+fuori Cantone
+1In caso di collocamento di una persona anziana in una struttura sociosanitaria
 Art. 15
-2La Commissione è in particolare chiamata a dare il suo avviso su ogni questione riguardante il
-sussidiamento e il coordinamento delle attività sociali a favore degli anziani.
-3Le competenze ed il funzionamento della Commissione sono ulteriormente disciplinati dal regolamento di
-applicazione.
-Consiglio degli anziani
-[31] 1
-Art. 15a
-Lo Stato favorisce la partecipazione degli anziani nell’ambito della politica che concerne i
-problemi dell’età anziana.
-2
-A questo proposito il Consiglio di Stato riconosce funzione consultiva in materia di politica degli anziani a
-un Consiglio costituito dagli anziani stessi, rispettivamente dalle loro organizzazioni rappresentative.
-3
-Il Consiglio degli anziani costituito e riconosciuto dal Consiglio di Stato beneﬁcia di un contributo cantonale
-annuo ﬁsso, stabilito a preventivo dal Consiglio di Stato e corrispondente al massimo a fr. 1.- per ogni
-anziano in età che dà diritto a una rendita di vecchiaia ai sensi della LAVS.
-Requisiti della domanda di sussidio
+riconosciuta da un altro Cantone, il Cantone di domicilio della persona anziana assume il
+ﬁnanziamento residuo delle cure non coperte dalle assicurazioni sociali e dall'assicurato
+secondo quanto stabilito dall'art. 25a cpv. 5 della LAMal.
+2Tale ﬁnanziamento non può essere superiore a quanto concesso dal Consiglio di Stato per lo
+stesso tipo di cure erogate da parte di strutture sociosanitarie riconosciute ai sensi della
+presente legge.
+5. Contributi a carico degli ospiti nelle
+strutture sociosanitarie con finanziamento
+residuo delle cure
 Art. 16
-Il regolamento di applicazione della legge stabilisce i modi di presentazione delle domande di
-sussidio e la documentazione necessaria.
-Capitolo III
-Garanzie - restituzione dei sussidi - norme finali
-Ipoteca legale
-1Per garantire la restituzione del sussidio, lo Stato ha il diritto reale di costituire sul fondo per il
+Ogni struttura sociosanitaria è tenuta a prelevare contributi commisurati al bisogno
+di cure della persona anziana, tenuto conto dell'importo massimo ﬁssato all'art. 25a cpv. 5
+della LAMal.
+IV. Contributi da parte degli assicuratori malattia
 Art. 17
-quale è stato accordato il sussidio, una ipoteca legale giusta l’art. 836 del Codice civile svizzero.
-2L’ipoteca ha la durata di 20 anni dal momento della concessione del sussidio; deve essere iscritta nel
-registro fondiario e il suo grado è determinato dalla data dell’iscrizione.
-Garanzie
-3Il Dipartimento competente può subordinare la concessione dei sussidi destinati al ﬁnanziamento dei
-provvedimenti particolari previsti dall’art. 2 lett. f) e lett. g), di questa legge, ad adeguate garanzie di
-[32]
-restituzione
-.
-Revoca del riconoscimento
+Ogni struttura sociosanitaria percepisce i contributi delle casse malati stabiliti
+
+secondo quanto previsto dall'art. 25a cpv. 4 della LAMal.
+V. Istanza di compensazione
+1Il Consiglio di Stato designa un'istanza di compensazione che riceve in pagamento
 Art. 18
-Il Consiglio di Stato può revocare il riconoscimento di un istituto qualora venissero a mancare le
-condizioni stabilite dalla legge, oppure in caso di grave irregolarità nella gestione.
-Restituzione di sussidi:
-[33]
-a) in generale
-1Il Consiglio di Stato, entro 20 anni dalla concessione, ordina la restituzione di tutti i sussidi,
+i contributi del Cantone e dei Comuni e versa alle strutture sociosanitarie l'importo
+corrispondente al contributo globale stabilito dal Consiglio di Stato.
+2Le ulteriori modalità di pagamento, incluse quelle relative al versamento di acconti, sono
+stabilite dal Consiglio di Stato.
+Capitolo terzo
+Vigilanza della gestione e requisiti delle domande di finanziamento
+A. Vigilanza
+1Il Consiglio di Stato designa l'autorità competente per esercitare la vigilanza sulle
 Art. 19
-dedotto il 5% della somma per ogni anno d’esercizio:
-a) quando il sussidio sia stato usato per uno scopo diverso da quello per cui fu concesso;
-b)
-quando il beneﬁciario non si attenga alle disposizioni di questa legge ed alle condizioni speciﬁche
-fissate in base ad essa;
-c) quando l’istituto sia destinato ad altro scopo o alienato;
-d) quando il sussidio sia stato ottenuto con motivazione infondata, inveritiera o con documentazione falsa.
-2 [34]
-…
-3È riservata l’azione penale.
-b) per i provvedimenti particolari
-[35] 1
-Art. 19a
-Il Dipartimento competente, entro 5 anni dalla concessione, ordina la restituzione parziale o
-totale dei sussidi previsti dall’art. 2 lett. f) [nella versione della legge antecedente la presente modiﬁca] e
-lett. g) nei casi specificati dall’art. 19 cpv. 1.
-2
-
-[36]
-…
-3
-È riservata l’azione penale.
-2
-
+attività delle strutture sociosanitarie a favore delle persone anziane.
+2L'autorità competente può ordinare alle strutture sociosanitarie le opportune veriﬁche e
+revisioni, nonché richiedere i dati che ritiene necessari.
+B. Approvazione dei contributi a carico della
+persona anziana
 Art. 20
-
-…
-
-[37]
-
-Applicazione della legge
+I contributi a carico delle persone anziane nelle strutture sociosanitarie
+riconosciute ai sensi della presente legge devono essere preventivamente approvati
+dall'autorità competente.
+C. Misure speciali
+1Nel decreto che concede i contributi e nel contratto di prestazione, il Gran
 Art. 21
-Il Consiglio di Stato stabilisce le norme di applicazione della legge, segnatamente designa il
-Dipartimento competente.
-Norma abrogativa
+Consiglio, rispettivamente il Consiglio di Stato, possono stabilire misure speciali di vigilanza, in
+considerazione dell'ammontare del contributo, dell'interesse pubblico e della natura giuridica
+dell'ente finanziato.
+2Il Consiglio di Stato ha la facoltà di emanare norme concernenti l'organizzazione interna delle
+strutture sociosanitarie riconosciute segnatamente per quanto previsto dall'art. 6 cpv. 1
+lettera f) della presente legge.
+D. Rappresentanza dello Stato nelle strutture
+socio-sanitarie
 Art. 22
-Il decreto legislativo concernente la concessione di sussidi per la costruzione delle case di riposo
-per persone anziane del 10 luglio 1963 è abrogato.
-Entrata in vigore
-1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata nel
+Ogni struttura sociosanitaria riconosciuta è tenuta a garantire allo Stato una
+rappresentanza nel suo organo amministrativo.
+E. Requisiti della domanda di finanziamento
 Art. 23
-Bollettino ufficiale delle leggi e degli atti esecutivi del Canton Ticino.
-2Il Consiglio di Stato ne stabilisce la data dell’entrata in vigore. [38]
+Il Consiglio di Stato stabilisce le modalità di presentazione delle domande di
+finanziamento e la documentazione necessaria.
+Capitolo quarto
+Consiglio degli anziani
+A. Principio
+1Al fine di favorire la partecipazione dei diretti interessati alla politica a favore delle
+Art. 24
+persone anziane, il Consiglio di Stato riconosce funzione consultiva a un Consiglio costituito
+dalle persone anziane stesse, rispettivamente dalle loro organizzazioni rappresentative, nella
+forma giuridica dell'associazione ai sensi del CC.
+2Il Consiglio degli anziani, i cui compiti sono deﬁniti dal Consiglio di Stato, deve soddisfare
+cumulativamente i seguenti requisiti:
+a) non perseguire scopo di lucro;
+b) essere apartitico e aconfessionale;
+c) rappresentare le persone anziane ai sensi della presente legge;
+d) perseguire gli obiettivi della presente legge.
+3Il Consiglio degli anziani beneﬁcia di un contributo cantonale annuo ﬁsso stabilito a
+preventivo dal Consiglio di Stato e corrispondente ad almeno Fr. 1.- per ogni persona anziana
+ai sensi della presente legge.
+Capitolo quinto
+Revoca del riconoscimento e restituzione dei contributi
+A. Revoca del riconoscimento
+Art. 25
+Il Consiglio di Stato può revocare il riconoscimento di una struttura sociosanitaria
 
-Pubblicato nel BU 1974, 21.
+qualora venissero a mancare le condizioni stabilite dalla presente legge, oppure in caso di
+grave irregolarità nella gestione.
+B. Restituzione di contributi
+1Il Consiglio di Stato, entro 20 anni dalla concessione, ordina la restituzione di tutti
+Art. 26
+i contributi, dedotto il 5% della somma per ogni anno d'esercizio:
+a)
+quando il contributo è stato usato per uno scopo diverso da quello per cui è stato
+concesso;
+b) quando il beneficiario non si attiene alle disposizioni della presente legge;
+c) quando la struttura sociosanitaria è destinata ad altro scopo o alienata;
+d)
+quando il contributo è stato ottenuto con motivazione infondata, non veritiera o con
+documentazione falsa.
+2È riservata l'azione penale.
+Capitolo sesto
+Rimedi di diritto e norme finali
+A. Rimedi di diritto
+1Contro le decisioni dell'autorità competente è dato ricorso al Consiglio di Stato nel
+Art. 27
+termine di 15 giorni.
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo
+nel termine di 15 giorni.
+3La procedura è retta dalla Legge di procedura per le cause amministrative del 19 aprile 1966.
+B. Norma abrogativa
+Art. 28
+La Legge concernente il promovimento, il coordinamento e il sussidiamento delle
+attività sociali a favore delle persone anziane del 25 giugno 1973 è abrogata.
+C. Entrata in vigore
+1Decorsi i termini per l'esercizio del diritto di referendum, la presente legge è
+Art. 29
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne stabilisce la data dell'entrata in vigore.[1]
+Pubblicata nel BU 2011, 55.
 
-[1]
-[2]
-[3]
-[4]
-[5]
-[6]
-
-Cpv. introdotto dalla L 14.3.1979; in vigore dal 1.7.1979 - BU 1979, 304.
-Cpv. introdotto dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34.
-Nota marginale modificata dalla L 21.10.1991; in vigore dal 1.1.1991 - BU 1991, 373.
-Lett. abrogata dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34.
-Lett. abrogata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-
-Lett. abrogata dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotta dalla L 21.10.1991 - BU
-1991, 373.
-[7]
-Lett. modiﬁcata dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotta dalla L 21.10.1991 - BU
-1991, 373.
-[8]
-Art. abrogato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 32.
-[9]
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-[10]
-Cpv. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260.
-[11]
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-[12]
-Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedente modiﬁca: BU
-1999, 34.
-[13]
-Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche: BU 1979, 46;
-BU 1991, 373; BU 1999, 34.
-[14]
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-[15]
-Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche: BU
-1991, 373; BU 1999, 34.
-[16]
-Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche: BU 1981, 33;
-BU 1986, 304; BU 1991, 373; BU 1999, 34.
-[17]
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-[18]
-Nota marginale modiﬁcata dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedente modiﬁca: BU
-1999, 34.
-[19]
-Art. modiﬁcato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260; precedenti modiﬁche: BU 1991, 373;
-
-BU 1994, 19; BU 1999, 34.
-[20]
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-[21]
-Lett. modificata dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-[22]
-Art. introdotto dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34.
-[23]
-Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-[24]
-Art. introdotto dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34.
-[25]
-Cpv. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-[26]
-Art. abrogato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 32; precedenti modiﬁche: BU 1982, 104;
-BU 1991, 373.
-[27]
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519.
-[28]
-Art. modiﬁcato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotto dalla L 21.10.1991 - BU
-1991, 373.
-[29]
-Art. modificato dalla L 5.6.2001; in vigore dal 3.8.2001 - BU 2001, 260.
-[30]
-Entrata in vigore generalizzata dal 1.1.2006 - BU 2005, 354.
-[31]
-Art. introdotto dalal L 10.3.2003, in vigore dal 16.5.2003 - BU 2003, 179.
-[32]
-Cpv. introdotto dalla L 21.10.1991; in vigore dal 1.1.1991 - BU 1991, 373.
-[33]
-Nota marginale modificata dalla L 21.10.1991; in vigore dal 1.1.1991 - BU 1991, 373.
-[34]
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-[35]
-Art. modiﬁcato dalla L 16.12.1997; in vigore dal 1.1.2000 - BU 1999, 34; introdotto dalla L 21.10.1991 - BU
-1991, 373.
-[36]
-Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31.
-[37]
-Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 519; precedenti modiﬁche: BU 1993,
-59; BU 1994¸19; BU 1995, 55; BU 1997, 519; BU 1999, 204.
-[38]
-Entrata in vigore: 1. gennaio 1974 - BU 1974, 25.
+[1] Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
