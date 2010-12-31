@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.11"
 title: "Kantonales Anwaltsgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/123296/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123325/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ vu les articles 14 et 34 de la loi fédérale du 23 juin 2000 sur la libre circu
 avocats, LLCA) [RS 935.61],
 sur proposition du Conseil-exécutif,
 arrête:
-1. Brevet d’avocat, examen d’avocat et entretien de vérification
+1. Brevet d'avocat, examen d'avocat et entretien de vérification
 Art. 1
 Octroi du brevet et titre professionnel
 1 La Cour suprême octroie le brevet d’avocat à toute peronne qui a passé avec succès l’examen d’avocat
@@ -127,39 +127,47 @@ avocats.
 sont réservées.
 Art. 8
 Stagiaires
-1 Les avocats et les avocates peuvent autoriser les stagiaires qu’ils forment conformément aux exigences
+1 Les avocats et les avocates peuvent autoriser les stagiaires qu'ils forment conformément aux exigences
 
-requises pour l’examen d’avocat à représenter des tiers en justice.
-2 Les autorisations émanant d’avocats ou d’avocates commis d’office requièrent l’approbation du tribunal
+requises pour l'examen d'avocat à représenter des tiers en justice.
+2 Les autorisations émanant d'avocats ou d'avocates commis d'office requièrent l'approbation du tribunal
 
-ou de l’autorité qui dirige la procédure.
+ou de l'autorité qui dirige la procédure.
 3 Les actes de procédure des stagiaires sont assimilés à ceux des avocats et des avocates ayant donné
 
 leur autorisation.
-4 L’autorisation est donnée par écrit pour chaque audience. Elle habilite le ou la stagiaire à représenter la
+4 L'autorisation est donnée par écrit pour chaque audience. Elle habilite le ou la stagiaire à représenter la
 
-partie intéressée et à exercer un moyen de recours à l’audience, mais ne lui confère pas le droit de signer
+partie intéressée et à exercer un moyen de recours à l'audience, mais ne lui confère pas le droit de signer
 des mémoires ou de déposer des recours écrits.
-5 Si le ou la stagiaire contrevient à ses devoirs professionnels, la Chambre des avocats peut lui retirer le
+5 Si le ou la stagiaire contrevient à ses devoirs professionnels, l'autorité de surveillance des avocats
 
-droit de représenter des tiers en justice.
+[Teneur du 9. 6. 2010] peut lui retirer le droit de représenter des tiers en justice.
+
 3. Règles professionnelles
 Art. 9
 Règles professionnelles, secret professionnel
 Les avocats et les avocates habilités à représenter des tiers en justice sont soumis aux règles et au
 secret professionnels au sens de la loi fédérale sur les avocats.
-Art. 10
+Art. 10 [Teneur du 9. 6. 2010]
 Assurance responsabilité civile professionnelle
-L’assurance responsabilité civile professionnelle doit satisfaire aux conditions suivantes:
+L'assurance responsabilité civile professionnelle doit satisfaire aux conditions suivantes:
 
 a
 
-le montant assuré est d’au moins un million de francs par dommage;
+la protection d'assurance s'étend aux dommages causés au cours de la pratique professionnelle,
+même s'ils ne sont connus qu'une fois que cette dernière a pris fin;
 
 b
 
-la protection d’assurance s’étend aux dommages causés au cours de la pratique professionnelle,
-même s’ils ne sont connus qu’une fois que cette dernière a pris fin.
+la compagnie d'assurance est tenue d'informer par écrit l'autorité de surveillance des avocats
+lorsque la protection d'assurance prend fin ou est suspendue, ou qu'elle ne satisfait plus aux
+conditions légales;
+
+c
+
+la somme couvrant les événements dommageables doit respecter au minimum les consignes
+énoncées à l'article 12, lettre f LLCA.
 
 Art. 11
 Conservation des dossiers
@@ -167,11 +175,11 @@ Les avocats et les avocates doivent conserver les dossiers pendant dix ans.
 4. Chambre des avocats
 Art. 12
 Compétences
-La Chambre des avocats
+L'autorité de surveillance des avocats [Teneur du 9. 6. 2010]
 a
 
 tient le registre des avocats et des avocates ainsi que le tableau des avocats et des avocates des
-Etats membres de l’UE ou de l’AELE;
+Etats membres de l'UE ou de l'AELE;
 
 b
 
@@ -183,14 +191,14 @@ statue sur les demandes en libération du secret professionnel.
 
 Art. 13
 Composition
-1 La Chambre des avocats se compose du président ou de la présidente, de huit membres et de huit
+1 L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] se compose du président ou de la
 
-membres-suppléants.
+présidente, de huit membres et de huit membres-suppléants.
 2 La présidence est exercée par un membre de la Cour suprême.
 3 Quatre membres sont des juges, et les quatre autres sont des avocats ou des avocates inscrits au
 
 registre. Un membre de la magistrature et un membre du barreau au moins doivent être de langue
-maternelle française. Les mêmes règles s’appliquent aux membres-suppléants.
+maternelle française. Les mêmes règles s'appliquent aux membres-suppléants.
 4 Le secrétariat est assuré par la Cour suprême.
 
 Art. 14
@@ -206,107 +214,116 @@ Nomination
 
 Art. 16
 Quorum
-1 Pour traiter des affaires, la Chambre des avocats se compose du président ou de la présidente ainsi que
+1 Pour traiter des affaires, l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] se compose du
 
-du nombre requis de membres, la magistrature et le barreau étant représentés à parts égales.
+président ou de la présidente ainsi que du nombre requis de membres, la magistrature et le barreau étant
+représentés à parts égales.
 2 Elle statue
 
 a
 
-dans la composition de sept membres sur les sanctions disciplinaires au sens de l’article 17,
+dans la composition de sept membres sur les sanctions disciplinaires au sens de l'article 17,
 alinéa 1, lettres d et e LLCA [RS 935.61];
 
 b
 
-dans la composition de cinq membres sur les sanctions disciplinaires au sens de l’article 17,
+dans la composition de cinq membres sur les sanctions disciplinaires au sens de l'article 17,
 alinéa 1, lettres a , b et c LLCA;
 
 c
 
 dans la composition de trois membres dans les autres cas.
 
-3 Le président ou la présidente détermine la composition de l’autorité appelée à statuer.
+3 Le président ou la présidente détermine la composition de l'autorité appelée à statuer.
 
 Art. 17
 Délibération et décision
-1 La Chambre des avocats délibère en l’absence des parties.
-2 Les décisions peuvent être rendues par voie de circulation, à moins qu’un membre ne demande une
+1 L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] délibère en l'absence des parties.
+2 Les décisions peuvent être rendues par voie de circulation, à moins qu'un membre ne demande une
 
 délibération en séance.
 Art. 18
 Secret de fonction
-Les membres de la Chambre des avocats sont tenus de garder le secret sur la procédure.
+Les membres de l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] sont tenus de garder le
+secret sur la procédure.
 Art. 19
 Information du public
-La Chambre des avocats peut, dans la mesure où l’intérêt public l’exige, publier des informations au sujet
-d’une procédure.
+L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] peut, dans la mesure où l'intérêt public
+l'exige, publier des informations au sujet d'une procédure.
 Art. 20
 Emoluments, remboursement des dépens
-1 Le Conseil-exécutif fixe les émoluments de la Chambre des avocats par voie d’ordonnance.
-2 Il existe un droit au remboursement des dépens en vertu de l’article 36. Le montant du remboursement
+1 Le Conseil-exécutif fixe les émoluments de l'autorité de surveillance des avocats [Teneur du 9. 6. 2010]
 
-est calculé en application de l’article 41.
+par voie d'ordonnance.
+2 Il existe un droit au remboursement des dépens en vertu de l'article 36. Le montant du remboursement
+
+est calculé en application de l'article 41.
 Art. 21
 Procédure
-Sauf prescription contraire de la présente loi, la procédure devant la Chambre des avocats est régie par
-les dispositions de la loi sur la procédure et la juridiction administratives.
+Sauf prescription contraire de la présente loi, la procédure devant l'autorité de surveillance des avocats
+[Teneur du 9. 6. 2010] est régie par les dispositions de la loi sur la procédure et la juridiction
+
+administratives.
 Art. 22
 Voies de droit
-Les décisions de la Chambre des avocats sont susceptibles de recours devant le Tribunal administratif.
-5. Registre des avocats et des avocates
+Les décisions de l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] sont susceptibles de recours
+devant le Tribunal administratif.
+4. Autorité de surveillance des avocats [Introduit le 9. 6. 2010]
 Art. 23
-Demande d’inscription
-1 Les demandes d’inscription au registre des avocats et des avocates doivent être adressées par écrit à la
+Demande d'inscription
+1 Les demandes d'inscription au registre des avocats et des avocates doivent être adressées par écrit à
 
-Chambre des avocats.
-2 La demande mentionne le nom, le prénom, la date de naissance, le lieu d’origine ou la nationalité et
+l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] .
+2 La demande mentionne le nom, le prénom, la date de naissance, le lieu d'origine ou la nationalité et
 
-l’adresse professionnelle de l’avocat ou de l’avocate ainsi que, le cas échéant, le nom de l’étude.
+l'adresse professionnelle de l'avocat ou de l'avocate ainsi que, le cas échéant, le nom de l'étude.
 3 La demande doit être accompagnée
 
 a
 
-d’une copie du brevet d’avocat;
+d'une copie du brevet d'avocat;
 
 b
 
-d’un document attestant que l’avocat ou l’avocate a l’exercice des droits civils;
+d'un document attestant que l'avocat ou l'avocate a l'exercice des droits civils;
 
 c
 
-d’un extrait du casier judiciaire;
+d'un extrait du casier judiciaire;
 
 d
 
-d’extraits des registres des poursuites de la commune de domicile et de celle du siège de l’étude;
+d'extraits des registres des poursuites de la commune de domicile et de celle du siège de l'étude;
 
 e
 
-d’une déclaration personnelle selon laquelle l’avocat ou l’avocate est en mesure d’exercer son
+d'une déclaration personnelle selon laquelle l'avocat ou l'avocate est en mesure d'exercer son
 activité professionnelle en toute indépendance;
 
 f
 
-de la preuve qu’une assurance responsabilité civile professionnelle a été conclue.
+de la preuve que l'assurance responsabilité civile professionnelle satisfait aux conditions
+énoncées à l'article 10. [Teneur du 9. 6. 2010]
 
-4 Les documents énumérés à l’alinéa 3, lettres b à d ne doivent pas dater de plus de trois mois.
+4 Les documents énumérés à l'alinéa 3, lettres b à d ne doivent pas dater de plus de trois mois.
 
+5. Registre des avocats et des avocates
 Art. 24
 Inscription
-1 La Chambre des avocats décide de l’inscription au registre des avocats et des avocates après avoir
+1 L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] décide de l'inscription au registre des
 
-constaté que
+avocats et des avocates après avoir constaté que
 a
 
-l’avocat ou l’avocate titulaire d’un brevet cantonal remplit les conditions énoncées aux articles 7
+l'avocat ou l'avocate titulaire d'un brevet cantonal remplit les conditions énoncées aux articles 7
 et 8 LLCA [RS 935.61];
 
 b
 
-l’avocat ou l’avocate ressortissant d’un Etat membre de l’UE ou de l’AELE remplit les conditions
-énoncées à l’article 30, alinéa 1 LLCA.
+l'avocat ou l'avocate ressortissant d'un Etat membre de l'UE ou de l'AELE remplit les conditions
+énoncées à l'article 30, alinéa 1 LLCA.
 
-2 Une copie de la décision d’inscription doit être communiquée pour information à l’Association des
+2 Une copie de la décision d'inscription doit être communiquée pour information à l'Association des
 
 avocats bernois.
 Art. 25
@@ -321,141 +338,150 @@ l’Association des avocats bernois ou de la Fédération suisse des avocats.
 
 durée d’une interdiction de pratiquer.
 Art. 26
-Devoir d’annoncer
-Les avocats et les avocates annoncent sans délai à la Chambre des avocats toute modification des
-données enregistrées.
+Devoir d'annoncer
+Les avocats et les avocates annoncent sans délai à l'autorité de surveillance des avocats [Teneur du 9. 6.
+2010] toute modification des données enregistrées.
+
 Art. 27
 Radiation
-1 Lorsqu’une des conditions à l’inscription au registre des avocats et des avocates n’est plus remplie, la
+1 Lorsqu'une des conditions à l'inscription au registre des avocats et des avocates n'est plus remplie,
 
-Chambre des avocats décide de la radiation de l’inscription.
-2 Les tribunaux, les autorités administratives et les autorités de poursuite pénale informent la Chambre
+l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] décide de la radiation de l'inscription.
+2 Les tribunaux, les autorités administratives et les autorités de poursuite pénale informent l'autorité de
 
-des avocats des faits susceptibles d'entraîner une radiation du registre des avocats et des avocates.
+surveillance des avocats [Teneur du 9. 6. 2010] des faits susceptibles d'entraîner une radiation du registre
+des avocats et des avocates.
 Art. 28
 Publication
-1 L’inscription d’une personne au registre des avocats et des avocates et sa radiation sont publiées dans
+1 L'inscription d'une personne au registre des avocats et des avocates et sa radiation sont publiées dans
 
-l’Amtsblatt des Kantons Bern et dans la Feuille officielle du Jura bernois.
+l'Amtsblatt des Kantons Bern et dans la Feuille officielle du Jura bernois.
 2 Les noms et les adresses commerciales des personnes inscrites au registre des avocats et des
 
-avocates sont publiés. La Chambre des avocats prend les mesures techniques et organisationnelles
-nécessaires pour assurer la sécurité de l'exploitation d'une publication sur Internet.
+avocates sont publiés. L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] prend les mesures
+techniques et organisationnelles nécessaires pour assurer la sécurité de l'exploitation d'une publication sur
+Internet.
 Art. 29
 Frais
-Les frais de la procédure devant la Chambre des avocats sont à la charge de l’avocat ou de l’avocate.
-6. Tableau des avocats et des avocates des Etats membres de l’UE ou de l’AELE
+Les frais de la procédure devant l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] sont à la
+
+charge de l'avocat ou de l'avocate.
+6. Tableau des avocats et des avocates des Etats membres de l'UE ou de l'AELE
 Art. 30
-1 Les demandes d’inscription au tableau des avocats et des avocates des Etats membres de l’UE ou de
+1 Les demandes d'inscription au tableau des avocats et des avocates des Etats membres de l'UE ou de
 
-l’AELE au sens de l’article 28 LLCA doivent être adressées à la Chambre des avocats.
-2 La Chambre des avocats décide de l’inscription au tableau des avocats et des avocates pour autant que
+l'AELE au sens de l'article 28 LLCA doivent être adressées à l'autorité de surveillance des avocats [Teneur
+du 9. 6. 2010].
+2 L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] décide de l'inscription au tableau des
 
-la personne concernée prouve son habilitation à exercer dans son Etat de provenance (art. 28, al. 2
-LLCA).
-3 Les articles 26 à 29 s’appliquent par analogie.
+avocats et des avocates pour autant que la personne concernée prouve son habilitation à exercer dans
+son Etat de provenance (art. 28, al. 2 LLCA).
+3 Les articles 26 à 29 s'appliquent par analogie.
 
 7. Surveillance disciplinaire
 Art. 31
-
 Surveillance
-1 Les avocats et les avocates habilités à représenter des tiers conformément à l’article 7, alinéa 1 sont
+1 Les avocats et les avocates habilités à représenter des tiers conformément à l'article 7, alinéa 1 sont
 
-soumis à la surveillance de la Chambre des avocats pour leurs activités dans le canton de Berne.
+soumis à la surveillance de l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] pour leurs activités
+dans le canton de Berne.
 2 Les personnes inscrites au registre des avocats et des avocates du canton de Berne sont également
 
-soumises à la surveillance de la Chambre des avocats pour les activités qu’elles exercent dans un autre
-canton si l’autorité de surveillance de ce canton décline sa compétence.
+soumises à la surveillance de l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] pour les activités
+qu'elles exercent dans un autre canton si l'autorité de surveillance de ce canton décline sa compétence.
 Art. 32
-Dénonciation, communication et ouverture d’office de la procédure
+Dénonciation, communication et ouverture d'office de la procédure
 1 Les faits qui semblent appeler une intervention contre un avocat ou une avocate peuvent être dénoncés
 
-à la Chambre des avocats.
-2 La personne qui dénonce n’a pas de droits de partie dans la procédure disciplinaire, mais peut
+à l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] .
+2 La personne qui dénonce n'a pas de droits de partie dans la procédure disciplinaire, mais peut
 
 demander que des informations sur la liquidation de sa dénonciation lui soient fournies.
-3 L’obligation imposée aux tribunaux, aux autorités administratives et aux autorités de poursuite pénale
+3 L'obligation imposée aux tribunaux, aux autorités administratives et aux autorités de poursuite pénale
 
-d’annoncer à la Chambre des avocats les faits susceptibles de constituer une violation des règles
-professionnelles est régie par l’article 15 LLCA.
-4 La Chambre des avocats peut également ouvrir la procédure d’office.
+d'annoncer à l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] les faits susceptibles de
+constituer une violation des règles professionnelles est régie par l'article 15 LLCA.
+4 L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] peut également ouvrir la procédure d'office.
 
 Art. 33
-Ouverture d’une procédure disciplinaire
-1 Avant d’ouvrir une procédure disciplinaire, le président ou la présidente de la Chambre des avocats
+Ouverture d'une procédure disciplinaire
+1 Avant d'ouvrir une procédure disciplinaire, le président ou la présidente de l'autorité de surveillance des
 
-invite en règle générale l’avocat ou l’avocate en cause à se prononcer sur les griefs formulés à son
-encontre.
-2 Si la communication ou la dénonciation est manifestement infondée ou que l’avocat ou l’avocate ne
+avocats [Teneur du 9. 6. 2010] invite en règle générale l'avocat ou l'avocate en cause à se prononcer sur
+les griefs formulés à son encontre.
+2 Si la communication ou la dénonciation est manifestement infondée ou que l'avocat ou l'avocate ne
 
-relève pas de la surveillance de la Chambre des avocats, il est possible de renoncer à ouvrir une
-procédure disciplinaire sans entendre l’avocat ou l’avocate en cause.
-3 La Chambre des avocats peut également renoncer à ouvrir une procédure disciplinaire si la prise de
+relève pas de la surveillance de l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] , il est possible
+de renoncer à ouvrir une procédure disciplinaire sans entendre l'avocat ou l'avocate en cause.
+3 L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] peut également renoncer à ouvrir une
 
-position de l’avocat ou de l’avocate montre à l’évidence l’absence de violation des règles professionnelles.
+procédure disciplinaire si la prise de position de l'avocat ou de l'avocate montre à l'évidence l'absence de
+violation des règles professionnelles.
 Art. 34
 Constatation des faits
 La constatation des faits est régie par les dispositions de la loi sur la procédure et la juridiction
-administratives. Le président ou la présidente peut confier l’administration des preuves à des membres de
-la Chambre des avocats.
+administratives. Le président ou la présidente peut confier l'administration des preuves à des membres de
+l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] .
 Art. 35
 Frais de procédure
-1 Les frais de procédure sont mis à la charge de l’avocat ou de l’avocate dans la mesure où une violation
+
+1 Les frais de procédure sont mis à la charge de l'avocat ou de l'avocate dans la mesure où une violation
 
 des règles professionnelles est constatée.
-2 Si la Chambre des avocats renonce à ouvrir une procédure disciplinaire ou en cas de non-lieu, les frais
+2 Si l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] renonce à ouvrir une procédure
 
-de procédure sont en règle générale supportés par le canton. Ils peuvent toutefois être mis, entièrement
-ou en partie, à la charge
+disciplinaire ou en cas de non-lieu, les frais de procédure sont en règle générale supportés par le canton.
+Ils peuvent toutefois être mis, entièrement ou en partie, à la charge
 a
 
-de l’avocat ou de l’avocate, s’il ou elle a provoqué la procédure en faisant preuve de mauvaise foi
-ou de négligence grave, ou en a entravé le déroulement d’une manière répréhensible au regard
+de l'avocat ou de l'avocate, s'il ou elle a provoqué la procédure en faisant preuve de mauvaise foi
+ou de négligence grave, ou en a entravé le déroulement d'une manière répréhensible au regard
 du droit;
 
 b
 
-de l’auteur de la dénonciation, s’il a agi de mauvaise foi ou fait preuve de négligence grave.
+de l'auteur de la dénonciation, s'il a agi de mauvaise foi ou fait preuve de négligence grave.
 
 Art. 36
 Remboursement des dépens et indemnité de partie
-1 Si une violation des règles professionnelles est constatée, l’avocat ou l’avocate n’a droit ni au
+1 Si une violation des règles professionnelles est constatée, l'avocat ou l'avocate n'a droit ni au
 
 remboursement de ses dépens ni à une indemnité de partie.
-2 Si la Chambre des avocats renonce à ouvrir une procédure disciplinaire, l’avocat ou l’avocate n’a en
+2 Si l'autorité de surveillance des avocats [Teneur du 9. 6. 2010] renonce à ouvrir une procédure
 
-règle générale droit ni au remboursement de ses dépens ni à une indemnité de partie.
-
-3 En cas de non-lieu, l’avocat ou l’avocate a droit à une indemnité de partie appropriée. Ses dépens ne
+disciplinaire, l'avocat ou l'avocate n'a en règle générale droit ni au remboursement de ses dépens ni à une
+indemnité de partie.
+3 En cas de non-lieu, l'avocat ou l'avocate a droit à une indemnité de partie appropriée. Ses dépens ne
 
 peuvent lui être remboursés que si la gravité des griefs formulés à son encontre a imposé une
 représentation par un avocat ou une avocate.
-4 Le remboursement des dépens ou l’indemnité de partie peuvent être refusés ou réduits si l’avocat ou
+4 Le remboursement des dépens ou l'indemnité de partie peuvent être refusés ou réduits si l'avocat ou
 
-l’avocate a provoqué la procédure en faisant preuve de mauvaise foi ou de négligence grave, ou en a
-entravé le déroulement d’une manière répréhensible au regard du droit.
-5 L’auteur de la dénonciation peut être condamné au remboursement des dépens ou au versement de
+l'avocate a provoqué la procédure en faisant preuve de mauvaise foi ou de négligence grave, ou en a
+entravé le déroulement d'une manière répréhensible au regard du droit.
+5 L'auteur de la dénonciation peut être condamné au remboursement des dépens ou au versement de
 
-l’indemnité de partie s’il a agi de mauvaise foi ou fait preuve de négligence grave.
+l'indemnité de partie s'il a agi de mauvaise foi ou fait preuve de négligence grave.
 8. Libération du secret professionnel
 Art. 37
 Requête
-L’avocat ou l’avocate peut adresser par écrit une requête de libération du secret professionnel à la
-Chambre des avocats lorsque son mandant ou sa mandante refuse de donner son accord ou qu’il n’est
-pas possible de le lui demander.
+L'avocat ou l'avocate peut adresser par écrit une requête de libération du secret professionnel à l'autorité
+de surveillance des avocats [Teneur du 9. 6. 2010] lorsque son mandant ou sa mandante refuse de donner
+son accord ou qu'il n'est pas possible de le lui demander.
 Art. 38
 Libération
-1 La Chambre des avocats libère du secret professionnel l’avocat ou l’avocate dont l’intérêt à la révélation
+1 L'autorité de surveillance des avocats [Teneur du 9. 6. 2010] libère du secret professionnel l'avocat ou
 
-d’un fait l’emporte nettement sur celui du mandant ou de la mandante au maintien du secret.
-2 L’intérêt de l’avocat ou de l’avocate à la révélation d’un fait l’emporte en particulier nettement lorsque le
+l'avocate dont l'intérêt à la révélation d'un fait l'emporte nettement sur celui du mandant ou de la mandante
+au maintien du secret.
+2 L'intérêt de l'avocat ou de l'avocate à la révélation d'un fait l'emporte en particulier nettement lorsque le
 
-secret professionnel l’empêche de se défendre dans une procédure pénale ou disciplinaire engagée à son
-encontre, de repousser des attaques contre son honneur ou d’éviter un préjudice matériel important et
+secret professionnel l'empêche de se défendre dans une procédure pénale ou disciplinaire engagée à son
+encontre, de repousser des attaques contre son honneur ou d'éviter un préjudice matériel important et
 injustifié.
-3 Lorsqu’il n’est pas possible de demander l’accord du mandant ou de la mandante, la Chambre des
+3 Lorsqu'il n'est pas possible de demander l'accord du mandant ou de la mandante, l'autorité de
 
-avocats statue compte tenu de sa volonté présumée.
+surveillance des avocats [Teneur du 9. 6. 2010] statue compte tenu de sa volonté présumée.
 Art. 39
 Frais
 Les frais de procédure sont mis à la charge de la partie qui succombe à moins que des circonstances
@@ -463,6 +489,7 @@ particulières ne justifient une répartition différente.
 9. Honoraires et remboursement des dépens
 Art. 40
 Honoraires
+
 1 Les honoraires de l’avocat ou de l’avocate sont déterminés par le biais d’une convention passée avec le
 
 mandant ou la mandante.
@@ -496,50 +523,42 @@ remboursement des dépens est déterminé en fonction de l’importance et de la
 tenir compte de la valeur litigieuse.
 5 Le remboursement des dépens peut s’écarter du montant des honoraires.
 
-10. Avocats et avocates commis d’office
-Art. 42
+10. Avocats et avocates commis d'office
+Art. 42 [Teneur du 9. 6. 2010]
 Rémunération
-1 Le canton rémunère les avocats et les avocates commis d’office à raison de deux tiers du montant du
+1 Le canton verse aux avocats et aux avocates commis d'office une rémunération équitable calculée en
 
-remboursement des dépens fixé conformément au tarif. La même règle s’applique dans le cas de
-démarches entreprises pour obtenir l’assistance judiciaire gratuite. Les débours et la taxe sur la valeur
-ajoutée sont remboursés en sus.
-2 Les communes rémunèrent selon les mêmes principes les avocats et les avocates commis d’office dans
+fonction du temps requis et n'excédant pas les honoraires fixés selon le tarif applicable au remboursement
+des dépens (art. 41). La détermination du temps requis tient compte de l'importance et de la complexité du
+litige. Les débours et la taxe sur la valeur ajoutée sont remboursés en sus.
+2 Dans les affaires civiles et les cas d'action de droit administratif pour lesquels la valeur litigieuse est
 
-les procédures engagées devant leurs propres autorités.
-3 La rémunération est fixée dans un jugement ou une décision.
-4 L’avocat ou l’avocate ne peut pas demander le versement d’honoraires de la part de sa clientèle. Son
+déterminée, de même que s'il y a lieu de sauvegarder des intérêts patrimoniaux importants, la
+rémunération peut être majorée d'un tiers au plus.
+3 Les mêmes règles s'appliquent à la rémunération des démarches entreprises pour obtenir l'assistance
 
-droit d’exiger le remboursement ultérieur du dernier tiers de ses honoraires selon les dispositions relatives
-à l’assistance judiciaire gratuite est réservé.
-Art. 43
+judiciaire.
+4 Le Conseil-exécutif fixe le montant horaire par voie d'ordonnance. Ce montant est de 190 francs au
+
+moins et de 260 francs au plus.
+5 La rémunération est fixée dans un jugement ou une décision.
+6 Les communes rémunèrent selon les mêmes principes les avocats et les avocates commis d'office dans
+
+les procédures engagées devant leurs propres autorités. [Ancien alinéa 2]
+Art. 42a [Introduit le 9. 6. 2010]
+Droit d'exiger le remboursement
+1 L'avocat ou l'avocate ne peut pas demander le versement d'honoraires de la part de sa clientèle.
+2 Il ou elle a toutefois le droit d'exiger un remboursement ultérieur conformément aux dispositions relatives
+
+à l'assistance judiciaire. Le montant exigible équivaut à la différence entre la rémunération et les
+honoraires fixés selon le tarif applicable au remboursement des dépens (art. 41).
+3 Les honoraires au sens de l'alinéa 2 sont fixés dans un jugement ou une décision.
+
+Art. 43 [Teneur du 9. 6. 2010]
 Voies de droit
-1 L’avocat ou l’avocate, la partie représentée et la Direction de la justice, des affaires communales et des
+La protection juridique en matière de fixation de la rémunération est régie par le droit procédural
+applicable au cas d'espèce.
 
-affaires ecclésiastiques peuvent attaquer la fixation de la rémunération au moyen
-a
-
-d’un recours devant la Cour d’appel en matière civile,
-
-b
-
-d’un recours devant la chambre pénale compétente en matière pénale,
-
-c
-
-d’un recours de droit administratif devant le Tribunal administratif en matière administrative.
-
-2 Le délai de recours est de 30 jours. Pour l’avocat ou l’avocate et pour la partie représentée, il court dès
-
-la notification de la fixation de la rémunération, et pour la Direction de la justice, des affaires communales
-et des affaires ecclésiastiques, dès la réception de la demande de paiement de l’avocat ou de l’avocate.
-3 La fixation de la rémunération par la Cour suprême ou par le Tribunal administratif n’est pas susceptible
-
-de recours sur le plan cantonal.
-4 La fixation de la rémunération par la commune est susceptible de recours [Teneur du 29. 10. 2008]
-
-devant le préfet ou la préfète. La décision préfectorale peut faire l’objet d’un recours de droit administratif
-devant le Tribunal administratif.
 11. Dispositions pénales
 Art. 44
 Sera punie d’une amende de 20 000 francs au plus la personne qui
@@ -568,28 +587,39 @@ Utilisation du titre professionnel
 Toute personne titulaire du brevet d’avocat (Fürsprecherpatent) bernois au moment de l’entrée en vigueur
 de la présente loi peut également se prévaloir, en allemand, des titres d’«Anwalt » ou «Anwältin», ou de
 «Rechtsanwalt» ou «Rechtsanwältin».
-
 Art. 46
 Admission des notaires à l’examen d’avocat
 Toute personne ayant obtenu le brevet de notaire bernois en application des dispositions en vigueur
 jusqu’au 31 décembre 1994 est admise à l’examen d’avocat.
 Art. 47
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Loi du 23 mai 1989 loi sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]:
-2. Loi du 14 mars 1995 sur l’organisation des juridictions civile et pénale (LOJ) [RSB 161.1]:
-3. Loi du 22 novembre 1989 sur la privation de liberté à des fins d’assistance et sur d’autres
-mesures de l’assistance personnelle (LPLA) [RSB 213.316]:
-4. Code de procédure civile du canton de Berne du 7 juillet 1918 (CPC) [RSB 271.1]:
-5. Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1]:
-6. Loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants (LRM) [RSB 322.1]:
+2. Loi du 14 mars 1995 sur l'organisation des juridictions civile et pénale (LOJ) [Abrogée par L du 11.
+6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1]:
+3. Loi du 22 novembre 1989 sur la privation de liberté à des fins d'assistance et sur d'autres
+mesures de l'assistance personnelle (LPLA) [Abrogée par L du 1. 2. 2012 sur la protection de
+l'enfant et de l'adulte (LPEA), RSB 213.316]:
+4. Code de procédure civile du canton de Berne du 7 juillet 1918 (CPC) [Abrogé par L du 11. 6. 2009
+portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la
+procédure pénale applicable aux mineurs (LiCPM); RSB 271.1]:
+
+5. Code de procédure pénale du 15 mars 1995 (CPP) [Abrogé par L du 11. 6. 2009 portant
+introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure
+pénale applicable aux mineurs (LiCPM); RSB 271.1]:
+
+6. Loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants (LRM) [Abrogée par L du
+11. 6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur
+la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1]:
+
 7. Loi du 16 septembre 1992 sur les subventions cantonales (LCSu) [RSB 641.1]:
-8. Loi du 3 octobre 1965 sur l’expropriation [RSB 711.0]:
+8. Loi du 3 octobre 1965 sur l'expropriation [RSB 711.0]:
 Art. 48
 Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 6 février 1984 sur les avocats (LA) (RSB 168.11),
 2. décret du 6 novembre 1973 sur les honoraires des avocats (RSB 168.81).
+
 Art. 49
 Entrée en vigueur
 La présente loi entre en vigueur le 1er janvier 2007.
@@ -600,7 +630,17 @@ le vice-chancelier: Krähenbühl
 Appendice
 28.3.2006 L
 ROB 06–94; en vigueur dès le 1. 1. 2007
-Modification
+Modifications
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+9.6.2010 L
+ROB 10–115; en vigueur dès le 1. 1. 2011
+Dispositions transitoires
+1. Les personnes inscrites au registre des avocats et des avocates à la date de l'entrée en vigueur
+de la présente modification et dont l'assurance responsabilité civile professionnelle ne satisfait
+pas à la condition énoncée à l'article 10, lettre b sont tenues de soumettre à l'autorité de
+surveillance des avocats, dans un délai d'un an, la preuve du respect de cette condition.
+2. La rémunération des avocats et avocates commis d'office avant la date de l'entrée en vigueur de
+la présente modification et dont le mandat s'achève après cette date est calculée en application
+du nouveau droit.

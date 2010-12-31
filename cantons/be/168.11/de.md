@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.11"
 title: "Kantonales Anwaltsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/123296/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22190"
 format: "pdf"
 ---
@@ -137,34 +137,40 @@ Anwältinnen und Anwälte.
 
 oder den Praktikanten, die Partei zu vertreten und an der Verhandlung ein Rechtsmittel zu erklären,
 schliesst aber aus, Rechtsschriften zu unterzeichnen oder Rechtsmittel schriftlich einzulegen.
-5 Bei Pflichtverletzung kann die Anwaltskammer der Praktikantin oder dem Praktikanten das Recht zur
+5 Bei Pflichtverletzung kann die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] der Praktikantin oder
 
-Parteivertretung entziehen.
+dem Praktikanten das Recht zur Parteivertretung entziehen.
 3. Berufsregeln
 Art. 9
 Berufsregeln, Berufsgeheimnis
 Für die zur Parteivertretung berechtigten Anwältinnen und Anwälte gelten die Berufsregeln und das
 Berufsgeheimnis nach dem BGFA.
-Art. 10
+Art. 10 [Fassung vom 9. 6. 2010]
 Berufshaftpflichtversicherung
 Die Berufshaftpflichtversicherung muss folgende Anforderungen erfüllen:
 a
 
-Die Versicherungssumme beträgt pro Schadenereignis mindestens eine Million Franken.
-
-b
-
 Der Versicherungsschutz besteht für Schäden, die während der Dauer der Berufsausübung
 verursacht werden, auch wenn sie erst nach deren Beendigung bekannt werden.
 
-Art. 11
+b
 
+Die Versicherungsgesellschaft ist verpflichtet, der Anwaltsaufsichtsbehörde schriftlich mitzuteilen,
+wenn der Versicherungsschutz beendet oder ausgesetzt wird oder nicht mehr den gesetzlichen
+Anforderungen entspricht.
+
+c
+
+Die Höhe der Versicherungssumme entspricht mindestens den Vorgaben von Artikel 12
+Buchstabe f BGFA.
+
+Art. 11
 Aufbewahrung der Akten
 Anwältinnen und Anwälte haben die Akten während zehn Jahren aufzubewahren.
-4. Anwaltskammer
+4. Anwaltsaufsichtsbehörde [Titel Fassung vom 9. 6. 2010]
 Art. 12
 Zuständigkeit
-Die Anwaltskammer ist zuständig für
+Die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] ist zuständig für
 a
 
 die Führung des Anwaltsregisters und der EU/EFTA-Anwaltsliste,
@@ -179,9 +185,9 @@ den Entscheid über die Befreiung vom Berufsgeheimnis.
 
 Art. 13
 Zusammensetzung
-1 Die Anwaltskammer besteht aus der oder dem Vorsitzenden sowie acht Mitgliedern und acht
+1 Die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] besteht aus der oder dem Vorsitzenden sowie
 
-Ersatzmitgliedern.
+acht Mitgliedern und acht Ersatzmitgliedern.
 2 Den Vorsitz hat ein Mitglied des Obergerichts.
 3 Vier Mitglieder sind Richterinnen und Richter, vier Mitglieder sind im Anwaltsregister eingetragene
 
@@ -202,10 +208,11 @@ Amtsdauer
 
 Art. 16
 Besetzung
-1 Zur Behandlung einzelner Geschäfte setzt sich die Anwaltskammer jeweils aus der oder dem
+1 Zur Behandlung einzelner Geschäfte setzt sich die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010]
 
-Vorsitzenden und der erforderlichen Anzahl Mitglieder zusammen, die in gleicher Zahl aus Richterinnen
-und Richtern und aus Vertreterinnen und Vertretern der Anwaltschaft bestellt werden.
+jeweils aus der oder dem Vorsitzenden und der erforderlichen Anzahl Mitglieder zusammen, die in gleicher
+Zahl aus Richterinnen und Richtern und aus Vertreterinnen und Vertretern der Anwaltschaft bestellt
+werden.
 2 Sie entscheidet
 
 a
@@ -226,34 +233,41 @@ in Dreierbesetzung in den übrigen Fällen.
 
 Art. 17
 Beratung, Beschlussfassung
-1 Die Anwaltskammer entscheidet in geheimer Beratung.
+1 Die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] entscheidet in geheimer Beratung.
 2 Sie kann Entscheide auf dem Zirkulationsweg fassen, sofern nicht ein Mitglied Beratung in einer Sitzung
 
 verlangt.
 Art. 18
 Schweigepflicht
-Die Mitglieder der Anwaltskammer haben über das Verfahren Stillschweigen zu bewahren.
+Die Mitglieder der Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] haben über das Verfahren
+Stillschweigen zu bewahren.
 Art. 19
 Information der Öffentlichkeit
-Die Anwaltskammer kann, sofern es das öffentliche Interesse gebietet, die Öffentlichkeit über ein
-Verfahren unterrichten.
+Die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] kann, sofern es das öffentliche Interesse gebietet,
+die Öffentlichkeit über ein Verfahren unterrichten.
 Art. 20
 Gebühren, Parteikostenersatz
-1 Der Regierungsrat regelt durch Verordnung die Gebühren der Anwaltskammer.
+1 Der Regierungsrat regelt durch Verordnung die Gebühren der Anwaltsaufsichtsbehörde [Fassung vom 9.
+
+6. 2010].
 2 Es besteht im Rahmen von Artikel 36 Anspruch auf Parteikostenersatz. Die Bemessung richtet sich nach
 
 Artikel 41.
 Art. 21
 Verfahren
-Soweit dieses Gesetz keine Vorschrift enthält, richtet sich das Verfahren vor der Anwaltskammer nach
-den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
+Soweit dieses Gesetz keine Vorschrift enthält, richtet sich das Verfahren vor der Anwaltsaufsichtsbehörde
+[Fassung vom 9. 6. 2010] nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
+
 Art. 22
 Rechtsmittel
-Gegen Verfügungen der Anwaltskammer kann Beschwerde beim Verwaltungsgericht geführt werden.
+Gegen Verfügungen der Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] kann Beschwerde beim
+Verwaltungsgericht geführt werden.
 5. Anwaltsregister
 Art. 23
 Gesuch um Eintragung
-1 Gesuche um Eintragung in das Anwaltsregister sind schriftlich an die Anwaltskammer zu richten.
+1 Gesuche um Eintragung in das Anwaltsregister sind schriftlich an die Anwaltsaufsichtsbehörde [Fassung
+
+vom 9. 6. 2010] zu richten.
 2 Das Gesuch enthält den Namen, den Vornamen, das Geburtsdatum, den Heimatort oder die
 
 Staatsangehörigkeit, die Geschäftsadressen sowie gegebenenfalls den Namen des Anwaltsbüros.
@@ -281,14 +295,17 @@ eine persönliche Erklärung über die Unabhängigkeit der Berufsausübung,
 
 f
 
-ein Nachweis über die abgeschlossene Berufshaftpflichtversicherung.
+ein Nachweis, dass die abgeschlossene Berufshaftpflichtversicherung die Anforderungen von
+Artikel 10 erfüllt. [Fassung vom 9. 6. 2010]
 
 4 Die Unterlagen gemäss Absatz 3 Buchstaben b bis d dürfen nicht älter als drei Monate sein.
 
 Art. 24
-Eintragung
-1 Die Anwaltskammer verfügt die Eintragung in das Anwaltsregister, wenn sie festgestellt hat, dass
 
+Eintragung
+1 Die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] verfügt die Eintragung in das Anwaltsregister,
+
+wenn sie festgestellt hat, dass
 a
 
 die Anwältin oder der Anwalt mit einem kantonalen Anwaltspatent die Voraussetzungen nach
@@ -302,7 +319,6 @@ Voraussetzungen nach Artikel 30 Absatz 1 BGFA erfüllt.
 2 Eine Kopie der Eintragungsverfügung ist dem Bernischen Anwaltsverband zur Kenntnisnahme
 
 zuzustellen.
-
 Art. 25
 Hinweis im Geschäftsverkehr
 1 Die im Anwaltsregister eingetragenen Anwältinnen und Anwälte verwenden im Geschäftsverkehr den
@@ -316,17 +332,17 @@ verwendet werden.
 Art. 26
 Meldepflicht
 Die Anwältinnen und Anwälte melden ohne Verzug jede Änderung der registrierten Daten der
-Anwaltskammer.
+Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] .
 Art. 27
 Löschung
-1 Wenn eine Voraussetzung für den Registereintrag nicht mehr erfüllt ist, verfügt die Anwaltskammer die
+1 Wenn eine Voraussetzung für den Registereintrag nicht mehr erfüllt ist, verfügt die
 
-Löschung.
-2 Gerichte, Verwaltungs- und Strafverfolgungsbehörden melden Vorfälle der Anwaltskammer, wenn diese
+Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] die Löschung.
+2 Gerichte, Verwaltungs- und Strafverfolgungsbehörden melden Vorfälle der Anwaltsaufsichtsbehörde
 
-die Löschung der Anwältin oder des Anwalts aus dem Anwaltsregister zur Folge haben könnten. [Fassung
-vom 17. 1. 2007; durch die Redaktionskommission in Anwendung von Artikel 25 des Publikationsgesetzes
-berichtigt.]
+[Fassung vom 9. 6. 2010] , wenn diese die Löschung der Anwältin oder des Anwalts aus dem
+Anwaltsregister zur Folge haben könnten. [Fassung vom 17. 1. 2007; durch die Redaktionskommission in
+Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.]
 
 Art. 28
 Veröffentlichung
@@ -335,64 +351,70 @@ Veröffentlichung
 Amtsblatt des Kantons Bern und im Feuille officielle du Jura bernois veröffentlicht.
 2 Die Namen und Geschäftsadressen der im Anwaltsregister eingetragenen Anwältinnen und Anwälte
 
-werden veröffentlicht. Für die Veröffentlichung im Internet trifft die Anwaltskammer die technischen und
-organisatorischen Massnahmen für den sicheren Betrieb.
+werden veröffentlicht. Für die Veröffentlichung im Internet trifft die Anwaltsaufsichtsbehörde [Fassung vom
+9. 6. 2010] die technischen und organisatorischen Massnahmen für den sicheren Betrieb.
 Art. 29
 Kosten
-Die Kosten für das Verfahren vor der Anwaltskammer trägt die Anwältin oder der Anwalt.
+Die Kosten für das Verfahren vor der Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] trägt die Anwältin
+oder der Anwalt.
 6. EU/EFTA-Anwaltsliste
 Art. 30
 1 Gesuche um Eintragung in die Liste der Anwältinnen und Anwälte aus Mitgliedstaaten der EU oder der
 
-EFTA nach Artikel 28 BGFA sind an die Anwaltskammer zu richten.
-2 Die Anwaltskammer verfügt die Eintragung in die Anwaltsliste, wenn die Anwältinnen und Anwälte ihre
+EFTA nach Artikel 28 BGFA sind an die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] zu richten.
+2 Die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] verfügt die Eintragung in die Anwaltsliste, wenn
 
-Berechtigung zur Ausübung des Anwaltsberufes in ihrem Herkunftsstaat nachweisen (Art. 28 Abs. 2
-BGFA).
+die Anwältinnen und Anwälte ihre Berechtigung zur Ausübung des Anwaltsberufes in ihrem Herkunftsstaat
+nachweisen (Art. 28 Abs. 2 BGFA).
+
 3 Die Artikel 26 bis 29 gelten sinngemäss.
 
 7. Disziplinaraufsicht
 Art. 31
 Aufsicht
-1 Der Aufsicht der Anwaltskammer unterstehen Anwältinnen und Anwälte für ihre Tätigkeit im Kanton
+1 Der Aufsicht der Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] unterstehen Anwältinnen und
 
-Bern, wenn sie zur Parteivertretung gemäss Artikel 7 Absatz 1 berechtigt sind.
-2 Der Aufsicht der Anwaltskammer unterstehen die im Anwaltsregister des Kantons Bern eingetragenen
+Anwälte für ihre Tätigkeit im Kanton Bern, wenn sie zur Parteivertretung gemäss Artikel 7 Absatz 1
+berechtigt sind.
+2 Der Aufsicht der Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] unterstehen die im Anwaltsregister
 
-Anwältinnen und Anwälte für ihre Tätigkeit in einem anderen Kanton, sofern dessen Aufsichtsbehörde ihre
-Zuständigkeit ablehnt.
-
+des Kantons Bern eingetragenen Anwältinnen und Anwälte für ihre Tätigkeit in einem anderen Kanton,
+sofern dessen Aufsichtsbehörde ihre Zuständigkeit ablehnt.
 Art. 32
 Anzeige, Meldung und Einleitung von Amtes wegen
 1 Vorfälle, die ein Einschreiten gegen eine Anwältin oder einen Anwalt als erforderlich erscheinen lassen,
 
-können der Anwaltskammer angezeigt werden.
+können der Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] angezeigt werden.
 2 Wer anzeigt, hat im Disziplinarverfahren keine Parteistellung, kann aber verlangen, dass ihm Auskunft
 
 über die Art der Erledigung der Anzeige erteilt wird.
-3 Die Pflicht der Gerichte, Verwaltungs- und Strafverfolgungsbehörden, der Anwaltskammer Vorfälle zu
+3 Die Pflicht der Gerichte, Verwaltungs- und Strafverfolgungsbehörden, der Anwaltsaufsichtsbehörde
 
-melden, welche die anwaltlichen Berufspflichten verletzen könnten, richtet sich nach Artikel 15 BGFA.
-4 Die Anwaltskammer kann das Verfahren auch von Amtes wegen einleiten.
+[Fassung vom 9. 6. 2010] Vorfälle zu melden, welche die anwaltlichen Berufspflichten verletzen könnten,
+richtet sich nach Artikel 15 BGFA.
+4 Die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] kann das Verfahren auch von Amtes wegen
 
+einleiten.
 Art. 33
 Eröffnung des Disziplinarverfahrens
-1 Vor der Eröffnung eines Disziplinarverfahrens holt die oder der Vorsitzende der Anwaltskammer in der
+1 Vor der Eröffnung eines Disziplinarverfahrens holt die oder der Vorsitzende der
 
-Regel eine Stellungnahme zu den Vorwürfen bei der Anwältin oder dem Anwalt ein.
+Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] in der Regel eine Stellungnahme zu den Vorwürfen bei
+der Anwältin oder dem Anwalt ein.
 2 Wenn die Meldung oder Anzeige offensichtlich unbegründet ist oder die Anwältin oder der Anwalt der
 
-Aufsicht der Anwaltskammer nicht untersteht, kann ohne Stellungnahme von der Eröffnung eines
-Disziplinarverfahrens abgesehen werden.
-3 Von der Eröffnung eines Disziplinarverfahrens kann die Anwaltskammer ebenfalls absehen, wenn
+Aufsicht der Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] nicht untersteht, kann ohne Stellungnahme
+von der Eröffnung eines Disziplinarverfahrens abgesehen werden.
+3 Von der Eröffnung eines Disziplinarverfahrens kann die Anwaltsaufsichtsbehörde [Fassung vom 9. 6.
 
-aufgrund der Stellungnahme der Anwältin oder des Anwalts offensichtlich ist, dass keine Verletzung von
-Berufsregeln vorliegt.
+2010] ebenfalls absehen, wenn aufgrund der Stellungnahme der Anwältin oder des Anwalts offensichtlich
+
+ist, dass keine Verletzung von Berufsregeln vorliegt.
 Art. 34
 Feststellung des Sachverhalts
 Die Feststellung des Sachverhalts erfolgt nach den Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege. Die oder der Vorsitzende kann die Beweisaufnahme Mitgliedern der Kammer
-übertragen.
+Verwaltungsrechtspflege. Die oder der Vorsitzende kann die Beweisaufnahme Mitgliedern der
+Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] übertragen.
 Art. 35
 Verfahrenskosten
 1 Die Verfahrenskosten werden der Anwältin oder dem Anwalt auferlegt, soweit eine Verletzung der
@@ -412,6 +434,7 @@ b
 der anzeigenden Person, sofern sie mutwillig oder grobfahrlässig gehandelt hat.
 
 Art. 36
+
 Parteikostenersatz und Parteientschädigung
 1 Wird eine Verletzung der Berufsregeln festgestellt, hat die Anwältin oder der Anwalt weder Anspruch auf
 
@@ -430,27 +453,27 @@ Durchführung in rechtlich vorwerfbarer Weise erschwert hat.
 5 Die anzeigende Person kann zur Bezahlung des Parteikostenersatzes oder der Parteientschädigung
 
 verpflichtet werden, wenn sie mutwillig oder grobfahrlässig gehandelt hat.
-
 8. Befreiung vom Berufsgeheimnis
 Art. 37
 Gesuch
-Die Anwältin oder der Anwalt kann die Anwaltskammer schriftlich um Befreiung vom Berufsgeheimnis
-ersuchen, wenn die Auftraggeberin oder der Auftraggeber die Einwilligung nicht erteilt oder diese nicht
-eingeholt werden kann.
+Die Anwältin oder der Anwalt kann die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] schriftlich um
+Befreiung vom Berufsgeheimnis ersuchen, wenn die Auftraggeberin oder der Auftraggeber die Einwilligung
+nicht erteilt oder diese nicht eingeholt werden kann.
 Art. 38
 Befreiung
-1 Die Anwaltskammer verfügt die Befreiung vom Berufsgeheimnis, wenn das Interesse der Anwältin oder
+1 Die Anwaltsaufsichtsbehörde [Fassung vom 9. 6. 2010] verfügt die Befreiung vom Berufsgeheimnis, wenn
 
-des Anwalts an der Offenbarung wesentlich höher ist als das Interesse der Auftraggeberin oder des
-Auftraggebers an der Geheimhaltung.
+das Interesse der Anwältin oder des Anwalts an der Offenbarung wesentlich höher ist als das Interesse
+der Auftraggeberin oder des Auftraggebers an der Geheimhaltung.
 2 Das Interesse an der Offenbarung ist insbesondere höher zu gewichten, wenn das Berufsgeheimnis die
 
 Anwältin oder den Anwalt daran hindert, sich in einem gegen sie oder ihn geführten Straf- oder
 Disziplinarverfahren zu verteidigen, Angriffe gegen die Ehre zurückzuweisen oder einen ungerechtfertigten
 erheblichen Vermögensnachteil abzuwenden.
-3 Kann die Einwilligung nicht eingeholt werden, entscheidet die Anwaltskammer unter Berücksichtigung
+3 Kann die Einwilligung nicht eingeholt werden, entscheidet die Anwaltsaufsichtsbehörde [Fassung vom 9.
 
-des mutmasslichen Willens der Auftraggeberin oder des Auftraggebers.
+6. 2010] unter Berücksichtigung des mutmasslichen Willens der Auftraggeberin oder des Auftraggebers.
+
 Art. 39
 Kosten
 Die Verfahrenskosten werden der unterliegenden Partei auferlegt, es sei denn, die besonderen Umstände
@@ -474,6 +497,7 @@ Parteikostenersatz
 1 Der Regierungsrat regelt durch Verordnung die Tarifordnung für die Bemessung des
 
 Parteikostenersatzes durch die Gerichte und Verwaltungsjustizbehörden.
+
 2 Die Tarifordnung besteht aus Rahmentarifen für die Zivilrechts-, Verwaltungsrechts- und
 
 Strafrechtssachen. In Zivilrechtssachen und verwaltungsrechtlichen Klageverfahren ist der Streitwert
@@ -495,50 +519,41 @@ Prozesses.
 5 Der Parteikostenersatz kann von der Höhe des Honorars abweichen.
 
 10. Amtlich bestellte Anwältinnen und Anwälte
-
-Art. 42
+Art. 42 [Fassung vom 9. 6. 2010]
 Entschädigung
-1 Der Kanton entschädigt die amtlich bestellten Anwältinnen und Anwälte mit zwei Dritteln des
+1 Der Kanton bezahlt den amtlich bestellten Anwältinnen und Anwälten eine angemessene
 
-tarifmässigen Parteikostenersatzes. Mit dem gleichen Ansatz sind die Aufwendungen für die Erlangung
-des Rechts auf unentgeltliche Prozessführung zu entschädigen. Auslagen und Mehrwertsteuer werden
-zusätzlich entschädigt.
-2 Die Gemeinden entschädigen die amtlich bestellten Anwältinnen und Anwälte in Verfahren vor den
+Entschädigung, die sich nach dem gebotenen Zeitaufwand bemisst und höchstens dem Honorar gemäss
+der Tarifordnung für den Parteikostenersatz (Art. 41) entspricht. Bei der Festsetzung des gebotenen
+Zeitaufwands sind die Bedeutung der Streitsache und die Schwierigkeit des Prozesses zu berücksichtigen.
+Auslagen und Mehrwertsteuer werden zusätzlich entschädigt.
+2 In Zivilrechtssachen und in verwaltungsrechtlichen Klageverfahren mit bestimmtem Streitwert sowie in
+
+Fällen, in denen bedeutende vermögensrechtliche Interessen zu wahren sind, kann die Entschädigung um
+höchstens einen Drittel erhöht werden.
+3 Die Aufwendungen für die Erlangung des Rechts auf unentgeltliche Prozessführung sind nach den
+
+gleichen Regeln zu entschädigen.
+4 Der Regierungsrat regelt den Stundenansatz durch Verordnung. Dieser beträgt mindestens 190
+
+Franken und höchstens 260 Franken.
+5 Die Entschädigung wird durch Urteil oder Verfügung festgesetzt.
+6 Die Gemeinden entschädigen die amtlich bestellten Anwältinnen und Anwälte in Verfahren vor den
 
 Gemeindebehörden nach den gleichen Grundsätzen.
-3 Die Entschädigung wird durch Urteil oder Verfügung festgesetzt.
-4 Die Anwältin oder der Anwalt darf von der Klientschaft kein Honorar fordern. Vorbehalten bleibt das
+Art. 42a [Eingefügt am 9. 6. 2010]
+Nachforderungsrecht
+1 Die Anwältin oder der Anwalt darf von der Klientschaft kein Honorar fordern.
+2 Sie oder er hat jedoch ein Nachforderungsrecht nach den Bestimmungen über die unentgeltliche
 
-Nachforderungsrecht nach den Bestimmungen über die unentgeltliche Prozessführung.
-Art. 43
+Prozessführung. Nachforderbar ist der Betrag, der sich aus der Differenz zwischen der Entschädigung und
+dem Honorar gemäss der Tarifordnung für den Parteikostenersatz (Art. 41) ergibt.
+3 Das Honorar gemäss Absatz 2 wird durch Urteil oder Verfügung festgesetzt.
+
+Art. 43 [Fassung vom 9. 6. 2010]
 Rechtsmittel
-1 Die Anwältin oder der Anwalt, die vertretene Partei und die Justiz-, Gemeinde- und Kirchendirektion
-
-können die Festsetzung der Entschädigung anfechten mit
-a
-
-Rekurs beim Appellationshof in Zivilrechtssachen,
-
-b
-
-Rekurs bei der Strafkammer in Strafrechtssachen,
-
-c
-
-Verwaltungsgerichtsbeschwerde beim Verwaltungsgericht in Verwaltungsrechtssachen.
-
-2 Die Rechtsmittelfrist beträgt 30 Tage. Sie beginnt für die Anwältin oder den Anwalt und für die vertretene
-
-Partei mit der Eröffnung der Festsetzung der Entschädigung und für die Justiz-, Gemeinde- und
-Kirchendirektion mit dem Erhalt des Auszahlungsbegehrens der Anwältin oder des Anwalts.
-3 Die Festsetzung der Entschädigung durch das Obergericht oder das Verwaltungsgericht kann mit
-
-keinem kantonalen Rechtsmittel angefochten werden.
-4 Die Festsetzung der Entschädigung durch die Gemeinde kann mit Beschwerde [Fassung vom 29. 10.
-
-2008] bei der Regierungsstatthalterin oder beim Regierungsstatthalter angefochten werden. Der Entscheid
-
-unterliegt der Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht.
+Der Rechtsschutz gegen Entscheide über die Höhe der Entschädigung richtet sich nach dem jeweils
+anwendbaren Prozessrecht.
 11. Strafbestimmungen
 Art. 44
 Mit Busse bis zu 20 000 Franken wird bestraft, wer
@@ -572,18 +587,24 @@ Art. 46
 Zulassung zur Anwaltsprüfung für Notarinnen und Notare
 Wer das bernische Notariatspatent nach den bis zum 31. Dezember 1994 geltenden Bestimmungen
 erworben hat, wird zur Anwaltsprüfung zugelassen.
-
 Art. 47
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]):
 2. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
-(GOG [BSG 161.1]):
+(GOG [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1]):
 3. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
-Massnahmen der persönlichen Fürsorge (FFEG [BSG 213.316]):
-4. Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [BSG 271.1]):
-5. Gesetz vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1]):
-6. Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG [BSG 322.1]):
+Massnahmen der persönlichen Fürsorge (FFEG [Aufgehoben durch G vom 1. 2. 2012 über den
+Kindes- und Erwachsenenschutz , BSG 213.316]):
+4. Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO [Aufgehoben durch EG vom 11. 6.
+2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG
+271.1] ):
+
+5. Gesetz vom 15. März 1995 über das Strafverfahren (StrV [Aufgehoben durch EG vom 11. 6. 2009
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG 271.1] ):
+6. Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG [Aufgehoben durch EG vom 11. 6. 2009 zur
+Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG 271.1] ):
 7. Staatsbeitragsgesetz vom 16. September 1992 (StBG [BSG 641.1]):
 8. Gesetz vom 3. Oktober 1965 über die Enteignung [BSG 711.0]:
 Art. 48
@@ -599,6 +620,7 @@ Im Namen des Grossen Rates
 Der Präsident: Koch
 Der Vizestaatsschreiber: Krähenbühl
 Anhang
+
 28.3.2006 G
 BAG 06–94, in Kraft am 1. 1. 2007
 Änderungen
@@ -606,3 +628,13 @@ BAG 06–94, in Kraft am 1. 1. 2007
 BAG 07–23, in Kraft am 1. 3. 2007
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+9.6.2010 G
+BAG 10–115, in Kraft am 1. 1. 2011
+Übergangsbestimmungen
+1. Anwältinnen und Anwälte, die bei Inkrafttreten dieser Änderung im Anwaltsregister eingetragen
+sind und deren Berufshaftpflichtversicherung die Anforderung von Artikel 10 Buchstabe b noch
+nicht erfüllt, haben innerhalb eines Jahres seit dem Zeitpunkt des Inkrafttretens der
+Anwaltsaufsichtsbehörde den Nachweis einzureichen, dass diese Anforderung erfüllt ist.
+2. Die Entschädigung der Anwältinnen und Anwälte, die vor dem Inkrafttreten dieser Änderung
+amtlich bestellt worden sind und deren Mandat nach diesem Zeitpunkt abgeschlossen wird,
+richtet sich nach dem neuem Recht.
