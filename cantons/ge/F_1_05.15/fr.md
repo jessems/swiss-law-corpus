@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177524/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -160,47 +160,7 @@ c) rapport de renseignements
 
 d) autres plans, croquis, rapports ou constats 100 à 500 F
 
-Art. 7 (16) Levées de corps, inhumations et exhumations
-a) levée de corps (sur ordre de l’officier de police)
-
-500 F
-
-b) constat de mise en bière avec apposition de scellés
-
-200 F
-
-c) laissez-passer pour transport d’un cadavre à l’étranger
-
-200 F
-
-d) laissez-passer pour transport d’un cadavre en Suisse
-
-150 F
-
-e) exhumation de cadavre en vue de transfert
-
-300 F
-
-en plus si constat de mise en bière
-
-50 F
-
-en plus si scellés
-
-50 F
-
-en plus si laissez-passer
-
-50 F
-
-f) apposition de scellés sur les urnes destinées à être transportées à l’étranger avec procès-verbal
-
-100 F
-
-g) autres constats, laissez-passer ou interventions
-
-200 F
-
+Art. 7 (19)
 Art. 8 (16) Travaux de services spécialisés
 1 Police technique et scientifique :
 a) photographie noir/blanc ou photocopie de photographie noir/blanc
@@ -322,6 +282,7 @@ Entrée en vigueur
 13.12.2006
 13.06.2007
 18.05.2010
+22.12.2010
 
 17.10.1985
 13.02.1986
@@ -341,6 +302,7 @@ Entrée en vigueur
 01.01.2007
 21.06.2007
 18.05.2010
+01.01.2011
 
 Modifications :
 1. a. : 3/e
@@ -361,3 +323,4 @@ Modifications :
 16. n.t. : 3, 4, 5, 5A, 6, 7, 8, 10, 11
 17. a. : 5A
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+19. a. : 7
