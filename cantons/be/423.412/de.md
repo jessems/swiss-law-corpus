@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/117596/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -127,16 +127,42 @@ Der Staatsschreiber: Nuspliger
 Anhang 1
 zu Artikel 1
 Der Teilkonferenz Kulturförderung Bern-Mittelland gehören die folgenden Gemeinden an:
-1. Bern (Zentrumsgemeinde)
-2. Aarberg
-3. Allmendingen
-4. Bäriswil
-5. Bätterkinden
-6. Belp
+1.
 
-7. Belpberg
-8. Biglen
-9. Bolligen
+Bern (Zentrumsgemeinde)
+
+2.
+
+Aarberg
+
+3.
+
+Allmendingen
+
+4.
+
+Bäriswil
+
+5.
+
+Bätterkinden
+
+6.
+
+Belp
+
+7.
+
+Belpberg
+
+8.
+
+Biglen
+
+9.
+
+Bolligen
+
 10. Bowil
 11. Bremgarten bei Bern
 12. Büren zum Hof
@@ -194,6 +220,7 @@ Der Teilkonferenz Kulturförderung Bern-Mittelland gehören die folgenden Gemein
 63. Schalunen
 64. Schlosswil
 65. Schüpfen
+65a. Schwarzenburg [Eingefügt am 1. 12. 2010]
 66. Seedorf
 67. Stettlen
 68. Tägertschi
@@ -201,7 +228,7 @@ Der Teilkonferenz Kulturförderung Bern-Mittelland gehören die folgenden Gemein
 70. Trimstein
 71. Urtenen-Schönbühl
 72. Vechigen
-73. Wahlern
+73. ... [Aufgehoben am 1. 12. 2010]
 74. Wald (BE)
 75. Walkringen
 76. Wichtrach
@@ -214,3 +241,7 @@ Der Teilkonferenz Kulturförderung Bern-Mittelland gehören die folgenden Gemein
 Anhang 2
 28.10.2009 V
 BAG 09–136, in Kraft am 1. 1. 2010
+Änderungen
+1.12.2010 V
+
+über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
