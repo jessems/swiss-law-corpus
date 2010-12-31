@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (Droit pénal des mineurs, DPMin)"
 short: "DPMin"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20070101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ régissant la condition pénale des mineurs
 311.1
 
 (Droit pénal des mineurs, DPMin)
-du 20 juin 2003 (Etat le 5 septembre 2006)
+du 20 juin 2003 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 123 de la Constitution1,
@@ -40,8 +40,7 @@ un acte punissable en vertu du code pénal (CP)3 ou d’une autre loi fédérale
 
 b.
 
-fixe également certains principes applicables à la procédure pénale des
-mineurs.
+...4
 
 2 Les dispositions ci-après du CP, applicables par analogie, complètent la présente
 
@@ -94,6 +93,10 @@ RS 101
 FF 1999 1787
 3
 RS 311.0
+4
+Abrogée par le ch. 1 de l'annexe à la Procédure pénale applicable aux mineurs du
+20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
 
 1
 
@@ -101,22 +104,17 @@ RS 311.0
 
 Code pénal suisse
 
-k.4 art. 103, 104 et 105, al. 2 (contraventions);
+k.5 art. 103, 104 et 105, al. 2 (contraventions);
 l.
 
 art. 110 (définitions);
 
 m. art. 111 à 332 (Livre 2: Dispositions spéciales);
-n.
-
-art. 333 à 392 (Livre 3: Entrée en vigueur et application du code pénal), à
-l’exception des art. 339 à 348 (autorités cantonales), 380 (frais), 387, al. 1,
-let. d, et al. 2 (dispositions complémentaires du Conseil fédéral), 388, al. 3
-(exécution des jugements antérieurs);
-
+n.6 art. 333 à 392 (Livre 3: Entrée en vigueur et application du code pénal), à
+l’exception des art. 380 (Frais), 387, al. 1, let. d, et 2 (Dispositions complémentaires du Conseil fédéral) et 388, al. 3 (Exécution des jugements antérieurs);
 o.
 
-ch. 3 des dispositions transitoires de la modification du 13 décembre 20025
+ch. 3 des dispositions transitoires de la modification du 13 décembre 20027
 (casier judiciaire).
 
 3 Lors de l’application de ces dispositions du CP, les principes définis à l’art. 2
@@ -142,14 +140,34 @@ Conditions personnelles
 18 ans.
 2 Lorsque plusieurs infractions commises avant et après l’âge de 18 ans doivent être
 
-jugées en même temps, le CP6 est seul applicable en ce qui concerne les peines. Il en
+jugées en même temps, le CP8 est seul applicable en ce qui concerne les peines. Il en
 va de même pour les peines complémentaires (art. 49, al. 2, CP) prononcées pour un
 acte commis avant l’âge de 18 ans. Lorsqu’une mesure est nécessaire, l’autorité de
 jugement ordonne celle qui est prévue par le code pénal ou par la présente loi, en
 fonction des circonstances. Lorsqu’une procédure pénale des mineurs est introduite
 avant la connaissance d’un acte commis après l’âge de 18 ans, cette procédure reste
 applicable. Dans les autres cas, la procédure pénale relative aux adultes est applicable.
+
+5
+6
+
+7
+8
+
+2
+
+RO 2009 6103
+Nouvelle teneur selon le ch. 1 de l'annexe à la Procédure pénale applicable aux mineurs
+du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+RS 311.0 in fine
+RS 311.0
+
+Droit pénal des mineurs
+
 Art. 4
+
+311.1
 
 Actes commis avant l’âge de dix ans
 
@@ -157,18 +175,6 @@ Si l’autorité compétente constate au cours d’une procédure qu’un acte a
 par un enfant de moins de 10 ans, elle avise ses représentants légaux. S’il apparaît
 que l’enfant a besoin d’une aide particulière, elle avise également l’autorité tutélaire
 ou le service d’aide à la jeunesse désigné par le droit cantonal.
-
-4
-5
-6
-
-2
-
-RO 2009 6103
-RS 311.0 in fine
-RS 311.0
-
-Droit pénal des mineurs
 
 Chapitre 2
 
@@ -178,85 +184,9 @@ Art. 5
 
 Mesures de protection ordonnées à titre provisionnel
 
-311.1
-
 Pendant l’instruction, l’autorité compétente peut ordonner, à titre provisionnel, les
 mesures de protection visées aux art. 12 à 15.
-Art. 6
-
-Détention avant jugement
-
-1 La détention avant jugement ne peut être ordonnée que si le but qu’elle vise ne
-
-peut être atteint par une mesure de protection ordonnée à titre provisionnel. La durée
-de la détention avant jugement est limitée autant que possible.
-2 Pendant la détention, les mineurs sont placés dans un établissement spécial ou dans
-
-une division particulière d’une maison d’arrêts, où ils sont séparés des détenus
-adultes. Une prise en charge appropriée est assurée.
-Art. 7
-
-Classement
-
-1 L’autorité compétente classe l’affaire lorsque:
-
-a.
-
-il n’y a pas lieu de prendre des mesures de protection ou que l’autorité civile
-a déjà ordonné les mesures appropriées; et que
-
-b.
-
-les conditions d’exemption de la peine fixées à l’art. 21, al. 1, sont remplies.
-
-2 L’autorité compétente peut en outre classer l’affaire si le mineur qui a commis
-
-l’acte a sa résidence habituelle dans un Etat étranger et que l’infraction y est déjà
-poursuivie ou si cet Etat s’est déclaré prêt à la poursuivre.
-3 Les dispositions cantonales qui autorisent le classement de l’affaire pour des motifs
-
-autres que ceux définis aux al. 1 et 2 restent applicables.
-Art. 8
-
-Suspension de la procédure aux fins de médiation
-
-1 L’autorité compétente peut suspendre la procédure et charger une organisation ou
-
-une personne reconnue et compétente en la matière d’engager une procédure de
-médiation lorsque:
-a.
-
-il n’y a pas lieu de prendre des mesures de protection ou que l’autorité civile
-a déjà ordonné les mesures appropriées;
-
-b.
-
-les conditions d’exemption de la peine fixées à l’art. 21, al. 1, ne sont pas
-remplies;
-
-c.
-
-les faits sont pour l’essentiel établis;
-
-d.
-
-l’on n’est pas en présence d’un crime vraisemblablement passible d’une privation de liberté ferme au sens de l’art. 25; et
-
-e.
-
-toutes les parties et leurs représentants légaux sont d’accord.
-
-3
-
-311.1
-
-Code pénal suisse
-
-2 L’autorité compétente classe la procédure si, grâce à la médiation, un arrangement
-est intervenu entre le lésé et le mineur.
-3 Les cantons édictent les dispositions d’exécution relatives à la procédure de média-
-
-tion.
+Art. 6 à 89
 Art. 9
 
 Enquête sur la situation personnelle du mineur,
@@ -290,6 +220,19 @@ Prononcé des mesures de protection
 1 Si le mineur a commis un acte punissable et que l’enquête sur sa situation person-
 
 nelle conclut à la nécessité d’une prise en charge éducative ou thérapeutique particulière, l’autorité de jugement ordonne les mesures de protection exigées par les circonstances, que le mineur ait agi de manière coupable ou non.
+
+9
+
+Abrogés par le ch. 1 de l'annexe à la Procédure pénale applicable aux mineurs du
+20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+
+3
+
+311.1
+
+Code pénal suisse
+
 2 Si le mineur n’a pas sa résidence habituelle en Suisse, l’autorité de jugement peut
 
 renoncer à ordonner une mesure de protection.
@@ -304,10 +247,6 @@ en plus d’une mesure de protection ou comme seule mesure. L’art. 21 sur l’
 
 cier le caractère illicite de son acte et de se déterminer d’après cette appréciation.
 
-4
-
-Droit pénal des mineurs
-
 Section 2
 
 Mesures de protection
@@ -315,8 +254,6 @@ Mesures de protection
 Art. 12
 
 Surveillance
-
-311.1
 
 1 S’il y a lieu de supposer que les détenteurs de l’autorité parentale ou les parents
 
@@ -341,13 +278,24 @@ une assistance personnelle au mineur.
 certains pouvoirs en rapport avec l’éducation, le traitement et la formation du mineur
 et limiter l’autorité parentale en conséquence. Elle peut confier à cette personne la
 gestion du revenu provenant du travail du mineur, en dérogation à l’art. 323, al. 1,
-du code civil (CC)7.
+du code civil (CC)10.
 3 Aucune assistance personnelle ne peut être ordonnée à l’égard du mineur sous
 tutelle.
 4 Aucune assistance personnelle ne peut être ordonnée après la majorité de l’inté-
 
 ressé sans son consentement.
+
+10
+
+4
+
+RS 210
+
+Droit pénal des mineurs
+
 Art. 14
+
+311.1
 
 Traitement ambulatoire
 
@@ -369,16 +317,6 @@ a. Contenu et conditions
 autrement, l’autorité de jugement ordonne son placement. Ce placement s’effectue
 chez des particuliers ou dans un établissement d’éducation ou de traitement en
 mesure de fournir la prise en charge éducative ou thérapeutique requise.
-7
-
-RS 210
-
-5
-
-311.1
-
-Code pénal suisse
-
 2 L’autorité de jugement ne peut ordonner le placement en établissement fermé que:
 
 a.
@@ -406,13 +344,31 @@ b. Exécution
 1 Pour la durée du placement, l’autorité d’exécution règle l’exercice du droit des
 
 parents et des tiers d’entretenir des relations personnelles avec le mineur en vertu
-des art. 273 ss CC8.
+des art. 273 ss CC11.
 2 Le mineur qui exécute une mesure disciplinaire ne peut être isolé qu’à titre excep-
 
 tionnel des autres pensionnaires, et pendant sept jours consécutifs au plus.
 3 Si le mineur a 17 ans, la mesure peut être exécutée ou poursuivie dans un établis-
 
-sement pour jeunes adultes (art. 61 CP9).
+sement pour jeunes adultes (art. 61 CP12).
+4 L’exécution des mesures peut être confiée à des établissements privés. 13
+
+11
+12
+13
+
+RS 210
+RS 311.0
+Introduit par le ch. 1 de l'annexe à la Procédure pénale applicable aux mineurs du
+20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+
+5
+
+311.1
+
+Code pénal suisse
+
 Art. 17
 
 Dispositions communes relatives à l’exécution des mesures
@@ -437,20 +393,7 @@ de jugement.
 2 Le changement de mesure peut être requis par le mineur ou par ses représentants
 
 légaux.
-
-8
-9
-
-6
-
-RS 210
-RS 311.0
-
-Droit pénal des mineurs
-
 Art. 19
-
-311.1
 
 Fin des mesures
 
@@ -483,6 +426,9 @@ changement de représentant légal.
 2 L’autorité pénale des mineurs peut transférer à l’autorité civile la compétence
 
 d’ordonner des mesures de protection si des raisons majeures le justifient, notamment:
+
+6
+
 a.
 
 s’il y a lieu de prendre des mesures en faveur de frères et sœurs qui n’ont pas
@@ -495,6 +441,10 @@ s’il paraît nécessaire de maintenir des mesures civiles ordonnées antérieu
 c.
 
 si une procédure de retrait de l’autorité parentale a été introduite.
+
+Droit pénal des mineurs
+
+311.1
 
 3 Si l’autorité civile renonce à ordonner elle-même des mesures afin d’assurer la
 
@@ -521,12 +471,6 @@ b.
 
 si la culpabilité du mineur et les conséquences de l’acte sont peu importants;
 
-7
-
-311.1
-
-Code pénal suisse
-
 c.
 
 si le mineur a réparé lui-même le dommage dans la mesure de ses moyens
@@ -551,12 +495,8 @@ si une période relativement longue s’est écoulée depuis l’acte, si le com
 
 tion est déjà poursuivie dans l’Etat étranger où le mineur a sa résidence habituelle ou
 si cet Etat s’est déclaré prêt à la poursuivre.
-3 S’il n’y a pas de motif d’exemption de peine au sens des al. 1 et 2, l’autorité de
+3 ... 14
 
-jugement peut suspendre la procédure et charger une organisation ou une personne
-reconnue et compétente en la matière d’engager une procédure de médiation si les
-conditions de l’art. 8 sont remplies. Si un arrangement entre le lésé et le mineur
-intervient, l’autorité de jugement classe la procédure.
 Art. 22
 
 Réprimande
@@ -566,6 +506,19 @@ Réprimande
 y a lieu de présumer que cette peine suffira à détourner le mineur de commettre de
 nouvelles infractions. La réprimande consiste en une réprobation formelle de l’acte
 commis.
+
+14
+
+Abrogé par le ch. 1 de l'annexe à la Procédure pénale applicable aux mineurs du
+20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+
+7
+
+311.1
+
+Code pénal suisse
+
 2 L’autorité de jugement peut en plus imposer au mineur un délai d’épreuve de six
 
 mois à deux ans assorti de règles de conduite. Si, pendant le délai d’épreuve, le
@@ -588,12 +541,6 @@ Elle n’est pas rémunérée.
 crime ou un délit et qu’il avait quinze ans le jour où il l’a commis, la prestation
 personnelle peut être ordonnée pour une durée de trois mois au plus et être assortie
 d’une obligation de résidence.
-8
-
-Droit pénal des mineurs
-
-311.1
-
 4 Si la prestation n’est pas accomplie dans le délai imparti ou si elle est insuffisante,
 
 l’autorité d’exécution adresse au mineur un avertissement et lui fixe un ultime délai.
@@ -627,6 +574,13 @@ tions de délai et autoriser le paiement par acomptes.
 
 l’amende en prestation personnelle, à moins qu’elle n’ait été prononcée en lieu et
 place d’une prestation personnelle non exécutée.
+
+8
+
+Droit pénal des mineurs
+
+311.1
+
 4 L’autorité de jugement peut réduire l’amende si la situation qui a déterminé la
 
 fixation de son montant s’est détériorée depuis le jugement sans qu’il y ait faute du
@@ -651,15 +605,9 @@ a.
 s’il a commis un crime pour lequel le droit applicable aux adultes prévoit
 une peine privative de liberté de trois ans au moins;
 
-9
-
-311.1
-
-Code pénal suisse
-
 b.
 
-s’il a commis une infraction prévue aux art. 122, 140, al. 3, ou 184 CP10 en
+s’il a commis une infraction prévue aux art. 122, 140, al. 3, ou 184 CP15 en
 faisant preuve d’une absence particulière de scrupules, notamment si son
 mobile, sa façon d’agir ou le but de l’acte révèlent des dispositions d’esprit
 hautement répréhensibles.
@@ -678,7 +626,7 @@ c. Exécution
 
 1 La privation de liberté qui ne dépasse pas un an peut être exécutée sous forme de
 
-semi-détention (art. 77b CP11). Celle qui ne dépasse pas un mois peut être exécutée
+semi-détention (art. 77b CP16). Celle qui ne dépasse pas un mois peut être exécutée
 sous forme de journées séparées (art. 79, al. 2, CP) ou sous forme de semi-détention.
 2 La privation de liberté est exécutée dans un établissement pour mineurs qui doit
 
@@ -690,6 +638,18 @@ du mineur. Ce dernier doit avoir la possibilité d’y entreprendre, d’y pours
 d’y terminer une formation ou d’y exercer une activité lucrative si la possibilité de
 fréquenter une école, de suivre un apprentissage ou d’exercer une activité lucrative
 en dehors de l’établissement ne peut être envisagée.
+15
+16
+
+RS 311.0
+RS 311.0
+
+9
+
+311.1
+
+Code pénal suisse
+
 4 Un traitement doit être prodigué au mineur pour autant que son état l’exige et qu’il
 
 y soit ouvert.
@@ -697,6 +657,8 @@ y soit ouvert.
 
 requises et indépendante de l’institution accompagne le mineur et l’aide à faire
 valoir ses intérêts.
+6 L’exécution des peines peut être confiée à des établissements privés. 17
+
 Art. 28
 
 Libération conditionnelle
@@ -711,22 +673,10 @@ craindre qu’il commette d’autres crimes ou délits.
 d’exécution examine d’office si le mineur peut être libéré conditionnellement. Elle demande un rapport à la direction de l’établissement et à la
 personne chargée d’accompagner le mineur. Si elle a l’intention de refuser la libération conditionnelle, le mineur doit être entendu.
 
-10
-11
-
-10
-
-RS 311.0
-RS 311.0
-
-Droit pénal des mineurs
-
-311.1
-
 3 Si la privation de liberté a été prononcée en vertu de l’art. 25, al. 2, l’autorité
 
 d’exécution statue après avoir entendu une commission constituée conformément à
-l’art. 62d, al. 2, CP12.
+l’art. 62d, al. 2, CP18.
 4 Si la libération conditionnelle a été refusée, l’autorité compétente doit réexaminer
 
 au moins une fois tous les six mois la possibilité de l’accorder.
@@ -755,7 +705,23 @@ c. Succès de la mise à l’épreuve
 
 Le mineur libéré conditionnellement est libéré définitivement s’il a subi la mise à
 l’épreuve avec succès.
+
+17
+
+18
+
+10
+
+Introduit par le ch. 1 de l'annexe à la Procédure pénale applicable aux mineurs du
+20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+RS 311.0
+
+Droit pénal des mineurs
+
 Art. 31
+
+311.1
 
 d. Echec de la mise à l’épreuve
 
@@ -777,24 +743,13 @@ pendant le délai d’épreuve mais qu’il n’y a pas lieu de s’attendre à 
 de nouvelles infractions, l’autorité de jugement, ou l’autorité d’exécution s’il y a
 violation de règles de conduites, renonce à ordonner la réintégration. Elle peut
 adresser un avertissement au mineur et prolonger le délai d’épreuve d’un an au plus.
-
-12
-
-RS 311.0
-
-11
-
-311.1
-
-Code pénal suisse
-
 Si la prolongation intervient après l’expiration du délai d’épreuve, elle court à compter du jour où elle est ordonnée.
 4 La réintégration ne peut être ordonnée que dans les deux ans qui suivent l’expi-
 
 ration du délai d’épreuve.
 5 Si une nouvelle infraction commise pendant la libération conditionnelle doit être
 
-jugée d’après le CP13, l’autorité de jugement applique l’art. 89 CP à la révocation.
+jugée d’après le CP19, l’autorité de jugement applique l’art. 89 CP à la révocation.
 Art. 32
 
 Concours entre une mesure de protection et une privation de liberté
@@ -817,6 +772,17 @@ avec une privation de liberté qui doit être exécutée en raison d’une révo
 d’une réintégration, l’autorité de jugement peut suspendre l’exécution de la privation
 de liberté. Si ces mesures de protection sont levées, les al. 2 et 3 s’appliquent par
 analogie.
+
+19
+
+RS 311.0
+
+11
+
+311.1
+
+Code pénal suisse
+
 Art. 33
 
 Cumul
@@ -840,18 +806,7 @@ pas dépasser le maximum légal du genre de la peine.
 
 pour des actes commis avant et après la limite d’âge déterminante pour la condamnation à une prestation personnelle d’une durée de trois mois au plus (art. 23, al. 3),
 à une amende (art. 24, al. 1) ou à une privation de liberté (art. 25, al. 1 et 2).
-
-13
-
-12
-
-RS 311.0
-
-Droit pénal des mineurs
-
 Art. 35
-
-311.1
 
 Sursis à l’exécution de la peine
 
@@ -877,6 +832,8 @@ Prescription de l’action pénale
 
 1 L’action pénale se prescrit:
 
+12
+
 a.
 
 par cinq ans si l’infraction est passible d’une peine privative de liberté de
@@ -892,7 +849,11 @@ c.
 par un an si l’infraction est passible d’une autre peine en vertu du droit
 applicable aux adultes.
 
-2 En cas d’infractions prévues aux art. 111 à 113, 122, 189 à 191, 195 et 196 CP14
+Droit pénal des mineurs
+
+311.1
+
+2 En cas d’infractions prévues aux art. 111 à 113, 122, 189 à 191, 195 et 196 CP20
 
 dirigées contre un enfant de moins de 16 ans, la prescription de l’action pénale court
 en tout cas jusqu’au jour où la victime a 25 ans. Il en va de même lorsqu’elles sont
@@ -916,196 +877,8 @@ par deux ans si une autre peine a été prononcée.
 
 la personne condamnée atteint l’âge de 25 ans.
 
-14
-
-RS 311.0. Actuellement «aux art. 111 à 113, 122, 182, 189 à 191 et 195».
-
-13
-
-311.1
-
-Code pénal suisse
-
-Chapitre 5
-
-Compétences, procédure et exécution
-
-Art. 38
-
-Compétence à raison du lieu
-
-1 La poursuite des infractions ressortit à l’autorité du lieu où le mineur a sa résidence
-
-habituelle lors de l’ouverture de la procédure.
-2 Si le mineur n’a pas de résidence habituelle en Suisse, est compétente:
-
-a.
-
-l’autorité du lieu où l’infraction a été commise, lorsqu’elle a été commise en
-Suisse;
-
-b.
-
-l’autorité du lieu d’origine du mineur ou, s’il est étranger, l’autorité du lieu
-où il a été appréhendé pour la première fois en raison de l’infraction, lorsque
-l’infraction a été commise à l’étranger.
-
-3 Les contraventions sont poursuivies au lieu où elles ont été commises. S’il
-convient d’ordonner ou de changer des mesures de protection, l’action pénale est
-transmise à l’autorité du lieu où le mineur a sa résidence habituelle.
-4 L’autorité suisse compétente peut se charger de la poursuite sur requête de l’auto-
-
-rité étrangère aux conditions suivantes:
-a.
-
-le mineur a sa résidence habituelle en Suisse ou est de nationalité suisse;
-
-b.
-
-le mineur a commis à l’étranger une infraction réprimée également par le
-droit suisse;
-
-c.
-
-les conditions d’une poursuite en vertu des art. 4 à 7 CP15 ne sont pas remplies.
-
-5 L’autorité
-
-compétente applique exclusivement le droit suisse si le mineur est
-poursuivi en vertu de l’al. 4 ou des art. 4 à 7 CP.
-
-6 L’exécution ressortit à l’autorité du lieu où le jugement a été rendu; les dispositions
-
-concordataires sont réservées.
-7 Le Tribunal pénal fédéral16 tranche s’il y a conflit de compétence entre les cantons.
-
-Art. 39
-
-Procédure
-
-1 Les cantons désignent les autorités compétentes et règlent la procédure d’après les
-
-principes de la présente loi.
-2 La procédure se déroule à huis clos. Les débats devant les instances judiciaires sont
-
-publics:
-a.
-
-si le mineur l’exige et qu’aucun intérêt prépondérant ne s’y oppose, ou
-
-b.
-
-si l’intérêt public le commande.
-
-3 Le
-
-mineur doit être entendu personnellement; les dispositions applicables aux
-procédures particulières sont réservées.
-
-15
-16
-
-14
-
-RS 311.0
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl RS 171.10).
-
-Droit pénal des mineurs
-
-Art. 40
-
-311.1
-
-Défense
-
-1 Pendant les procédures d’instruction et de jugement, le mineur ou ses représentants
-
-légaux ont en tout temps le droit de se pourvoir d’un défenseur.
-2 Lorsque le mineur ou ses représentants légaux n’ont pas choisi eux-mêmes de
-
-défenseur, l’autorité compétente commet d’office un défenseur lorsqu’une des
-conditions suivantes est remplie:
-a.
-
-la gravité de l’acte l’exige;
-
-b.
-
-le mineur et ses représentants légaux ne sont manifestement pas en mesure
-d’assurer eux-mêmes la défense;
-
-c.
-
-elle ordonne la détention avant jugement du mineur pour plus de 24 heures
-ou son placement à titre provisionnel.
-
-3 Les frais de la défense d’office peuvent être mis en tout ou en partie à la charge du
-
-mineur ou de ses parents s’ils sont en état de les payer.
-Art. 41
-
-Voie de recours
-
-1 Les cantons prévoient une voie de recours auprès d’une instance judiciaire contre
-
-les jugements et décisions fondés sur la présente loi.
-2 Le recours peut être formé par le mineur ou par ses représentants légaux.
-
-Art. 42
-
-Conservation et consultation des dossiers
-
-Le droit cantonal détermine:
-a.
-
-la durée de conservation des dossiers de police, d’instruction, de jugement et
-d’exécution liés à une infraction;
-
-b.
-
-les conditions de consultation de ces dossiers;
-
-c.
-
-les autorités habilitées à consulter ces dossiers.
-
-Art. 43
-
-Frais d’exécution
-
-1 Le canton dans lequel le mineur a son domicile lors de l’ouverture de la procédure
-
-supporte les frais de l’exécution des mesures de protection.
-2 Le canton de jugement supporte:
-
-a.
-
-les frais des mesures de protection d’un mineur qui n’a pas de domicile en
-Suisse;
-
-b.
-
-les frais de l’exécution des peines.
-
-3 Les réglementations contractuelles des cantons sur la répartition des frais sont
-
-réservées.
-4 Les parents participent aux frais des mesures de protection dans le cadre de leur
-
-obligation d’entretien (art. 276 ss CC17).
-17
-
-RS 210
-
-15
-
-311.1
-
-Code pénal suisse
-
-5 Si le mineur dispose d’un revenu régulier de par son travail ou d’une fortune, il
-
-peut être astreint à participer dans une juste proportion aux frais d’exécution.
+Chapitre 521
+Art. 38 à 43
 
 Chapitre 6
 Section 1
@@ -1114,42 +887,7 @@ Dispositions finales
 Modification du droit en vigueur
 
 Art. 44
-1. Le code pénal18 est modifié comme suit:
-Art. 9, al. 2
-...
-Art. 366, al. 3 et 4
-...
-Art. 369, al. 1, let. d, et 4, let. c
-...
-2. La loi fédérale du 22 mars 1974 sur le droit pénal administratif19
-est modifiée comme suit:
-Art. 4
-...
-Art. 23, al. 1 et 2
-...
-3. Le code pénal militaire20 est modifié comme suit:
-Art. 9
-...
-4. La loi fédérale du 24 juin 1970 sur les amendes d’ordre21
-est modifiée comme suit:
-Préambule
-...
-Art. 2, let. c
-...
-
-18
-19
-20
-21
-
-16
-
-RS 311.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-RS 313.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 321.0. La modification mentionnée ci-dessous est insérée dans ledit code.
-RS 741.03. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Droit pénal des mineurs
+...22
 
 Section 2
 
@@ -1159,24 +897,40 @@ Art. 45
 
 Enfants âgés de 7 à 10 ans
 
-311.1
-
 1 Si les mesures éducatives, les traitements spéciaux et les punitions disciplinaires
 
-ordonnées en vertu des anciens art. 84, 85 et 87 CP22 à l’égard d’enfants qui avaient
+ordonnées en vertu des anciens art. 84, 85 et 87 CP23 à l’égard d’enfants qui avaient
 moins de dix ans le jour de l’infraction n’ont pas été exécutés ou ne l’ont été que
 partiellement, ils ne sont plus exécutés après l’entrée en vigueur de la présente loi.
 2 S’il apparaît que l’enfant a besoin d’une aide particulière, l’autorité d’exécution en
 
 informe l’autorité tutélaire ou le service d’aide à la jeunesse désigné par le droit
 cantonal.
+20
+21
+
+22
+23
+
+RS 311.0. Actuellement «aux art. 111 à 113, 122, 182, 189 à 191 et 195».
+Abrogé par le ch. 1 de l'annexe à la Procédure pénale applicable aux mineurs du
+20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057,
+2008 2759).
+Les modifications peuvent être consultées au RO 2006 3545.
+RO 1971 777
+
+13
+
+311.1
 Art. 46
+
+Code pénal suisse
 
 Exécution de la privation de liberté
 
 1 Les dispositions ci-après s’appliquent au mineur condamné à la détention en vertu
 
-de l’ancien art. 95, ch. 1, al. 1, CP23:
+de l’ancien art. 95, ch. 1, al. 1, CP24:
 a.
 
 art. 26, en ce qui concerne l’exécution de la privation de liberté sous forme
@@ -1195,7 +949,7 @@ d.
 
 art. 28 à 31, en ce qui concerne la libération conditionnelle.
 
-2 L’ancien art. 95, ch. 3, al. 1, CP24 reste applicable jusqu’à ce que les cantons aient
+2 L’ancien art. 95, ch. 3, al. 1, CP25 reste applicable jusqu’à ce que les cantons aient
 
 mis en place les établissements destinés à l’exécution de la privation de liberté
 prévue à l’art. 27 de la présente loi (art. 48). La privation de liberté est exécutée dans
@@ -1210,27 +964,12 @@ cables également aux actes commis ou jugés avant l’entrée en vigueur de la 
 loi. Les mesures de protection ordonnées pour des actes commis avant l’entrée en
 vigueur de la présente loi par des mineurs de moins de 15 ans prennent fin au plus
 tard lorsqu’ils atteignent l’âge de 20 ans.
-2 Les traitements spéciaux visés aux anciens art. 85 et 92 CP25 sont poursuivis sous
+2 Les traitements spéciaux visés aux anciens art. 85 et 92 CP26 sont poursuivis sous
 forme de traitement ambulatoire (art. 14) ou de placement (art. 15). Si les conditions
 d’application de ces mesures ne sont pas remplies, l’autorité d’exécution avise
 l’autorité civile compétente du canton.
 
-22
-23
-24
-25
-
-RO 1971 777
-RO 1971 777
-RO 1971 777
-RO 1971 777
-
-17
-
-311.1
 Art. 48
-
-Code pénal suisse
 
 Etablissements d’exécution du placement et de la privation de liberté
 
@@ -1238,24 +977,44 @@ Les cantons créent les établissements nécessaires à l’exécution du placem
 (art. 15) et de la privation de liberté (art. 27) au plus tard dix ans après l’entrée en
 vigueur de la présente loi.
 
+24
+25
+26
+
+14
+
+RO 1971 777
+RO 1971 777
+RO 1971 777
+
+Droit pénal des mineurs
+
 Section 3
+
+311.1
 
 Référendum et entrée en vigueur
 
 Art. 49
 1 La présente loi est sujette au référendum.
 2 Elle entre en vigueur en même temps que les modifications du 13 décembre 2002
-du code pénal26 et du 21 mars 2003 du code pénal militaire27.
+du code pénal27 et du 21 mars 2003 du code pénal militaire28.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200728
+Date de l’entrée en vigueur: 1er janvier 200729
 
-26
 27
 28
-
-18
+29
 
 RO 2006 3459
 RO 2006 3389
 ACF du 5 juillet 2006 (RO 2006 3564)
+
+15
+
+311.1
+
+16
+
+Code pénal suisse
