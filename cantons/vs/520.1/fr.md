@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "520.1"
 title: "Ausführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/98566/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/98567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19310"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Loi d'application
 de la loi fédérale sur la protection de la population
 et sur la protection civile
 du 11 février 2005
-
+______________________________________________________________
 Le Grand Conseil du canton du Valais
 vu la loi fédérale sur la protection de la population et sur la protection civile
 du 4 octobre 2002 (LPPCi);
@@ -24,7 +24,7 @@ vu les articles 31 et 42 alinéas 1 et 2 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
 ordonne:
 
-Section 1 : Dispositions générales et autorités compétentes
+Section 1: Dispositions générales et autorités compétentes
 Article premier Champ d'application
 1
 La présente loi a pour but l'application des prescriptions fédérales en matière
@@ -88,11 +88,12 @@ constructions protégées (art. 52 al. 1 et 2 LPPCi).
 4
 Il peut, par voie de règlement, déléguer au commandant de la protection civile ou à l'office communal ou intercommunal de la protection civile, certaines compétences du conseil municipal, sous réserve d'une réglementation
 communale contraire.
-5
-Il adopte les dispositions d'exécution des ordonnances fédérales (art. 75
 
 520.1
--3LPPCi) et exerce les autres attributions que la législation cantonale place dans
+-35
+
+Il adopte les dispositions d'exécution des ordonnances fédérales (art. 75
+LPPCi) et exerce les autres attributions que la législation cantonale place dans
 sa compétence.
 Art. 3
 Département et office cantonal de la protection civile
@@ -137,10 +138,13 @@ Le Conseil d'Etat définit les effectifs, les tâches, la formation et l'équipe
 des détachements.
 
 520.1
--4Art. 6
+-41
+
+Art. 6
 Prétentions civiles
-Le code de procédure civile s'applique au traitement des actions civiles fondées sur la LPPCi (art. 60 à 65 et 67 LPPCi); demeure réservé l'article 33 de la
-présente loi.
+Le code de procédure civile suisse s'applique aux actions civiles fondées sur la
+LPPCi (art. 60 à 65 et 67 LPPCi); demeure réservé l'article 33 de la présente
+loi.
 Art. 7
 Procédure pénale
 1
@@ -150,7 +154,7 @@ infractions à la LPPCi sous réserve de la compétence du département de prono
 Les infractions sont dénoncées au département qui, sous réserve des cas entrant dans sa compétence, les transmet immédiatement à l'office central du
 juge d'instruction.
 
-Section 2 : Convention intercommunale
+Section 2: Convention intercommunale
 Art. 8
 Principe et forme juridique
 1
@@ -178,20 +182,24 @@ l'office communal pour les tâches de la commune.
 La convention intercommunale désigne la ou les communes devant abriter
 les constructions et installations de l'organisation intercommunale (communepilote) ainsi que les effectifs.
 
-Section 3 : Instruction
+Section 3: Instruction
 Art. 10
 Principes directeurs
 1
 Le canton assure l'instruction uniforme de base de tous les astreints, ainsi que
-la formation continue des détachements cantonal et régionaux, conformément
+1
+
+Nouvelle teneur selon l’art. 10 ch. 11 de la loi d’application du code de procédure
+civile suisse (LACPC) du 11 fév. 2009. En vigueur depuis le 1er jan. 2011 (BO No
+26/2010)
+
+520.1
+-5la formation continue des détachements cantonal et régionaux, conformément
 aux prescriptions fédérales.
 2
 Les communes assurent, par des cours de répétition, la formation continue de
 leurs astreints, conformément aux prescriptions fédérales et cantonales.
-
-520.1
--53
-
+3
 Le canton recherche la collaboration des membres des organisations partenaires (art. 3 LPPCi) et d'organisations privées.
 4
 Le Conseil d'Etat arrête les principes directeurs de l'instruction, en particulier
@@ -205,7 +213,7 @@ la charge du canton.
 2
 Les cours de répétition (art. 36 LPPCi) sont à la charge des communes.
 
-Section 4 : Constructions
+Section 4: Constructions
 Art. 12
 Abris privés obligatoires
 1
@@ -234,13 +242,14 @@ Lorsque la réunion d'abris privés en abris communs est décidée, la commune
 détermine qui, des propriétaires en cause ou de la commune elle-même, pourvoit à la construction, après avoir consulté les propriétaires et pris l'avis du
 département.
 3
-Les abris communs doivent être aménagés au plus tard trois ans après le début des travaux du premier projet de construction concerné. Des sûretés, équivalant à la contribution de remplacement (art. 19 al. 3 OPCi), doivent être
+Les abris communs doivent être aménagés au plus tard trois ans après le début des travaux du premier projet de construction concerné. Des sûretés, équi-
+
+520.1
+-6valant à la contribution de remplacement (art. 19 al. 3 OPCi), doivent être
 fournies avant le début de la construction de chaque bâtiment. Les sûretés sont
 libérées dès que l'abri commun a été construit conformément aux prescriptions
 techniques et administratives et que les organes de contrôle ont procédé à la
-
-520.1
--6réception des travaux.
+réception des travaux.
 4
 Lorsque la commune pourvoit à la construction d'un abri commun, les propriétaires lui versent une contribution, dite de rachat, destinée à couvrir les
 frais de construction. Son montant n'est toutefois pas supérieur à celui des
@@ -286,11 +295,13 @@ Art. 18
 Contribution de remplacement et de rachat a) quotité
 1
 Le montant de la contribution de remplacement correspond aux minima imposés par le droit fédéral.
-2
-Par voie d'arrêté, le Conseil d'Etat peut adapter ces montants.
 
 520.1
--7Art. 19
+-72
+
+Par voie d'arrêté, le Conseil d'Etat peut adapter ces montants.
+
+Art. 19
 b) comptabilité
 1
 Chaque commune tient une comptabilité détaillée des contributions de remplacement et de rachat encaissées, ou à percevoir ainsi que celles qui ont été
@@ -311,7 +322,7 @@ procédure d'autorisation de construire en matière d'abris, de la réception et
 l'entretien des abris et de l'enga gement éventuel de la procédure d'exécution
 forcée.
 
-Section 5 : Engagement
+Section 5: Engagement
 Art. 22
 Engagement cantonal
 1
@@ -334,11 +345,12 @@ b) lors de travaux de remise en état consécutifs à une catastrophe ou à une
 situation d'urgence, sous réserve de la compétence du Conseil d'Etat;
 c) lors de travaux de remise en état non consécutifs à une catastrophe ou à
 une situation d'urgence, avec l'accord préalable du Conseil d'Etat.
-2
-En cas d'engagement intercommunal, la direction de l'organisation intercommunale est compétente (art. 9 al. 2 lettre a).
 
 520.1
--8Art. 24
+-82
+
+En cas d'engagement intercommunal, la direction de l'organisation intercommunale est compétente (art. 9 al. 2 lettre a).
+Art. 24
 Mise en œuvre
 Est responsable de l'exécution de la convocation:
 a) au niveau cantonal, le chef du service de la sécurité civile et militaire à
@@ -385,12 +397,12 @@ situations extraordinaires et la présente loi, cette dernière est seule applic
 Art. 29
 Voies de droit
 1
-Sous réserve des dispositions spéciales de la législation fédérale, les décisions du commandant de la protection civile sont susceptibles de recours au
-conseil municipal, respectivement à la direction de l'organisation intercommunale.
+Sous réserve des dispositions spéciales de la législation fédérale, les déci-
 
 520.1
--92
-
+-9sions du commandant de la protection civile sont susceptibles de recours au
+conseil municipal, respectivement à la direction de l'organisation intercommunale.
+2
 Sous réserve des dispositions spéciales de la législation fédérale, les décisions du département, de l'office cantonal, du conseil municipal ou de la direction intercommunale sont susceptibles de recours au Conseil d'Etat.
 3
 La loi sur la procédure et la juridiction administratives et la loi sur les communes sont pour le surplus applicables.
@@ -434,11 +446,11 @@ c) l'article 30 de la loi sur l'organisation en cas de catastrophes et de situat
 extraordinaires du 2 octobre 1991;
 d) l'article 26 alinéa 2 du règlement d'exécution de la loi sur l'organisation en
 cas de catastrophes et de situations extraordinaires du 4 novembre 1992;
-e) l'article 85 chiffre 3 des normes et directives concernant les constructions
-scolaires du 30 juillet 1975.
 
 520.1
-- 10 Art. 35
+- 10 e) l'article 85 chiffre 3 des normes et directives concernant les constructions
+scolaires du 30 juillet 1975.
+Art. 35
 Dispositions transitoires
 1
 La présente loi est applicable aux procédures pendantes lors de son entrée en
@@ -455,11 +467,13 @@ Les articles 5, 8, 9, 11, 20, 22 à 25 de la présente loi sont soumis au réfé
 2
 Edictées en application d'une loi fédérale, les autres dispositions de la présente loi ne sont pas soumises au référendum facultatif.
 3
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.1
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.2
 Ainsi adopté en lecture unique (art. 101 RGC) en séance du Grand Conseil, à
 Sion, le 11 février 2005.
 Le président du Grand Conseil: Patrice Clivaz
 Le chef du Service parlementaire: Claude Bumann
-1
 
-Entrée en vigueur le 1er janvier 2006
+2
+
+Entrée en vigueur le 1er janv. 2006 selon l’arrêté du 7 déc. 2005 (RO/VS 2005, 53 et
+332)
