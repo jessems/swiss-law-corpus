@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.511"
 title: "Décret concernant la taxation en matière d'impôts directs de l'Etat et des communes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45960/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8587"
 format: "pdf"
 ---
@@ -110,8 +110,8 @@ commune de taxation à d'autres organes communaux (bureaux des
 impôts, teneurs des registres d'impôts, etc.).4)
 2
 
-Avec l'accord du Département des Finances, les communes d'une certaine
-importance peuvent déléguer au bureau communal des impôts
+Avec l'accord du Département des Finances, les communes d'une
+certaine importance peuvent déléguer au bureau communal des impôts
 l'établissement des préavis portant sur la déclaration d'impôt et sur une
 demande de remise d'impôt.4)6)
 
@@ -183,6 +183,7 @@ L'expertise comptable est gratuite. Sont réservés les cas dans lesquels le
 contribuable l'a rendue nécessaire par une violation coupable de ses
 obligations de procédure ou lorsque l'expertise révèle que la déclaration du
 contribuable était notablement inférieure à la réalité.
+
 c) Inspections4)
 
 Art. 14 1 Le Service des contributions peut procéder à des inspections.4)
@@ -190,6 +191,7 @@ Art. 14 1 Le Service des contributions peut procéder à des inspections.4)
 
 Les constatations faites au cours de l'inspection sont consignées dans un
 procès-verbal.
+
 2. Défaillance et
 insoumission
 
@@ -208,7 +210,6 @@ taxation.
 
 Les prescriptions relatives aux infractions demeurent réservées (art. 198
 à 212 LI).
-
 3. Information
 des employeurs
 
@@ -337,10 +338,10 @@ La réclamation déposée contre une décision de taxation déjà motivée peut
 des recours si le contribuable et les autres ayants droit y consentent.
 3
 
-Le contribuable qui a été taxé d'office peut déposer une réclamation contre
-cette taxation uniquement pour le motif qu'elle est manifestement inexacte.
-La réclamation doit être motivée et accompagnée des moyens de preuve.
-
+Le contribuable qui a été taxé d'office peut déposer une réclamation
+contre cette taxation uniquement pour le motif qu'elle est manifestement
+inexacte. La réclamation doit être motivée et accompagnée des moyens de
+preuve.
 b) Taxe
 immobilière
 
@@ -357,9 +358,9 @@ réclamation est rejetée; en cas d'admission partielle de la réclamation,
 l'autorité statue par appréciation.
 3
 
-Lorsque la taxation est arrêtée d'office, il peut être exigé du contribuable
-un émolument allant jusqu'à 500 francs pour la décision sur réclamation.
-
+Lorsque la taxation est arrêtée d'office, il peut être exigé du contribuable,
+pour la décision sur réclamation, un émolument conformément à la
+législation sur les émoluments.7)
 6
 
 641.511
@@ -421,6 +422,8 @@ Le secrétaire : Jean-Claude Montavon
 
 6)
 
+7)
+
 RSJU 641.11
 Introduit par le ch. I du décret du 6 décembre 2000, en vigueur depuis le 1er janvier 2001
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
@@ -432,5 +435,8 @@ Nouvelle teneur selon le ch. I du décret du 25 janvier 2006, en vigueur depuis 
 janvier 2006
 Nouvelle teneur selon le ch. I du décret du 25 mars 2009, en vigueur depuis le 1er
 janvier 2009
+Nouvelle teneur selon l'article 30, alinéa 2, lettre i, du décret du 24 mars 2010 fixant les
+émoluments de l'administration cantonale (RSJU 176.21), en vigueur depuis le
+1er janvier 2011
 
 8
