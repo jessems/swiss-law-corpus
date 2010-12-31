@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "J 7 15"
-title: "Loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité"
+title: "Loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité --> J 4 05"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/170509/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30952"
 format: "pdf"
 ---
@@ -239,9 +239,9 @@ l'exception des décisions d'ordonnancement de la procédure.
 3 La procédure d'opposition est gratuite. (40)
 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut
 être formé recours.(40)
-Art. 43(38) Recours
-Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales,
-dans un délai de 30 jours à partir de leur notification.
+Art. 43(47) Recours
+Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la
+Cour de justice, dans un délai de 30 jours à partir de leur notification.
 
 Art. 43A(40) Révision et reconsidération
 1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou le service (45) découvre subséquemment des faits nouveaux
@@ -257,8 +257,8 @@ c) du 18 décembre au 2 janvier inclusivement. (43)
 Art. 43C(40) Assistance juridique gratuite
 1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant le service (45).
 2 Les modalités d'octroi de cette assistance sont définies par le règlement.
-3 En cas de recours au sens de l'article 43 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation
-judiciaire, du 22 novembre 1941.
+3 En cas de recours au sens de l’article 43 de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure
+administrative, du 12 septembre 1985. (47)
 Art. 44(40)
 
 Titre V Dispositions pénales
@@ -421,8 +421,10 @@ vigueur
 11.11.2008
 
 27.09.2009
+26.09.2010
 
 01.01.2010
+01.01.2011
 
 Modifications :
 a. 81
@@ -500,3 +502,4 @@ a. : 3/6, 8, 9/2, 26, 35 phr. 2, 36 phr. 2
 45. n.t. : rectification selon 7C/1, B 2 05 (10/2, 10/4a, 10/4b, 11/1, 11/2, 11/3, 17/1, 17/3, 22/3, 23, 25/1, 25/2, 30, 32, 33, 34,
 37 (note), 37/1, 38 (note), 38/1, 38/2, 42/1, 43A/1, 43A/2, 43A/3, 43B, 43C/1)
 46. n.t. : 7/2 phr. 1
+47. n.t. : 43, 43C/3
