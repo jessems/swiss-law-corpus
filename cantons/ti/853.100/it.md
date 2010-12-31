@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.100"
 title: "Legge di applicazione della Legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/117958/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117966/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21434"
 format: "pdf"
 ---
@@ -507,8 +507,9 @@ Ammontare della riduzione di premio per figli
 
 [31]
 
-Importi
 [32]
+Importi
+[33]
 1
 Art. 48
 Per i primi ﬁgli di cui all’art. 45, i primi e i secondi ﬁgli di cui all’art. 46, l’ammontare della
@@ -541,7 +542,7 @@ l’aumento dei limiti di reddito previsti dall’Ordinanza speciale sulle prest
 seguito dell’entrata in vigore della LAMal.
 l)
 gli importi di sostanza lorda, di sostanza imponibile e il totale dei redditi, registrati nella tassazione, a
-[33]
+[34]
 partire dai quali la riduzione di premio decade.
 CAPITOLO VI
 Ripartizione degli oneri tra Cantone e Comuni
@@ -554,11 +555,10 @@ Comuni e dal Cantone.
 ottiene dividendo l’onere complessivo, relativamente all’anno di computo, per il numero degli abitanti
 residenti nel Cantone al 31 dicembre e moltiplicando il quoziente per il numero degli abitanti del Comune.
 II. In particolare
-[34]
+
+[35]
 Art. 51
-
 La partecipazione annua del singolo Comune agli oneri derivanti dall’applicazione della
-
 presente legge, della legge sul servizio medico nelle regioni di montagna e della legge concernente le
 prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, non può superare il
 9% del gettito d’imposta cantonale per i Comuni di forza ﬁnanziaria superiore; l’8.5% per quelli di forza
@@ -609,7 +609,7 @@ SEZIONE III
 Restituzione di sussidi e condono
 A. Restituzione dei sussidi indebitamente
 percepiti e condono
-[35]
+[36]
 1
 Art. 59
 Le riduzioni di premio indebitamente percepite devono essere restituite dal beneﬁciario
@@ -618,8 +618,8 @@ diretti all’assicurato giusta l’art. 39 cpv. 1 seconda frase, o nei casi di 
 2
 Per la restituzione o il condono dell’obbligo di restituzione, è applicabile per analogia la Legge sulla parte
 generale del diritto delle assicurazioni sociali (LPGA), del 6 ottobre 2000.
-B. Domanda di condono
 
+B. Domanda di condono
 Art. 60
 La domanda di condono dell’obbligo di restituzione di sussidi indebitamente percepiti è rivolta
 dall’assicurato, direttamente o tramite il proprio assicuratore, all’istanza designata dal Consiglio di Stato.
@@ -634,30 +634,30 @@ Art. 62
 2Il conteggio di cui al cpv. 1 si riferisce ad un anno civile.
 TITOLO V
 Pianificazione
-[36]
-A. Scopo e oggetto
 [37]
+A. Scopo e oggetto
+[38]
 Art. 63
 La pianiﬁcazione, ai sensi della legislazione federale in materia di assicurazione malattia,
 deﬁnisce il fabbisogno della popolazione nel settore sociosanitario e delle cure e promuove un utilizzo
 razionale e parsimonioso delle risorse.
-[38]
-B. Elaborazione
 [39]
+B. Elaborazione
+[40]
 Art. 64
 Il Consiglio di Stato elabora la pianiﬁcazione in collaborazione con la Commissione della
 pianiﬁcazione sanitaria, nella quale sono rappresentati tutti gli ambienti interessati, consultando le
 Conferenze regionali della sanità, nelle quali sono rappresentati tutti gli ambienti interessati di ogni regione.
-[40]
-C. Competenze del Gran Consiglio
 [41]
+C. Competenze del Gran Consiglio
+[42]
 Art. 65
 Il Consiglio di Stato trasmette con un messaggio la pianiﬁcazione al Gran Consiglio, il quale
 sulla base di un rapporto commissionale la approva o la respinge o la modiﬁca sentito il parere scritto del
 Consiglio di Stato e della Commissione della gestione e delle finanze.
-[42]
-D. Revisione
 [43]
+D. Revisione
+[44]
 1
 Art. 66
 La revisione della pianiﬁcazione avviene secondo la periodicità richiesta dalla legislazione
@@ -713,7 +713,7 @@ L’atto di approvazione è pubblicato nel Bollettino ufficiale.
 TITOLO VII
 Disposizioni varie
 A. Ricoveri ospedalieri fuori Cantone
-[44] 1
+[45] 1
 Art. 72
 Il Consiglio di Stato:
 a) stipula con gli ospedali situati fuori Cantone le convenzioni relative alla determinazione della tariﬀa a
@@ -747,11 +747,16 @@ Art. 75
 assicurazioni complementari all’assicurazione sociale contro le malattie o altri rami d’assicurazione, praticati
 da assicuratori autorizzati all’esercizio ai sensi della LAMal e delle relative Ordinanze, sono decise dal
 Tribunale cantonale delle assicurazioni.
-2È applicabile per analogia la Legge di procedura per le cause davanti al Tribunale cantonale delle
+2
 
-assicurazioni.
+2
+
+…
+
+[46]
+
 C. Altre contestazioni
-[45] 1
+[47] 1
 Art. 76
 Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo all’organo
 amministrativo che le ha emesse entro 30 giorni dalla notiﬁcazione. È applicabile la Legge di procedura per
@@ -770,12 +775,15 @@ Art. 77
 giurisdizione su tutto il Cantone.
 2Il Tribunale arbitrale si compone di un presidente neutrale e, in numero uguale, di una rappresentanza di
 ciascuno degli assicuratori e dei fornitori di prestazioni.
-3L’organizzazione e la procedura del Tribunale arbitrale sono regolate dal Consiglio di Stato.
+3
+L’organizzazione e la procedura del Tribunale arbitrale sono regolate dal Consiglio di Stato; per le
+[48]
+decisioni, oltre alle spese, è dovuta una tassa da 100.– a 10'000.– franchi.
 4
 Le convenzioni tariﬀali o relative al controllo della qualità delle prestazioni possono prevedere una
 Commissione cantonale paritetica per una procedura di conciliazione.
 In questo caso il Tribunale arbitrale può essere adito solo dopo aver esperito una procedura conciliativa,
-[46]
+[49]
 entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.
 CAPITOLO III
 Sentenze dei Tribunali
@@ -808,10 +816,11 @@ A. Contratti stipulati secondo il previgente diritto
 Art. 81
 Casse malati riconosciute per rischi coperti dall’assicurazione medico-sanitaria obbligatoria secondo la
 LAMal, decadono all’entrata in vigore di quest’ultima.
+
 2I premi pagati per il periodo posteriore l’entrata in vigore della LAMal devono essere restituiti.
 
 A1. Nuovi diritti e limiti dal 2010
-[47] 1
+[50] 1
 Art. 81a
 A partire dall’anno 2010, il sussidio minimo è garantito anche ai seguenti assicurati:
 a. le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 20’000.-- e fr. 22’000.--;
@@ -821,6 +830,18 @@ d. le altre famiglie il cui reddito (di cui all’art. 46 cpv. 1) è compreso tr
 2
 In deroga all’art. 28 cpv. 2, l’istanza di sussidio per l’anno 2010 degli assicurati di cui al cpv. 1 può essere
 presentata entro il 31 marzo 2010.
+[51] 1
+Art. 81b
+Per l’anno 2011, il sussidio minimo è garantito anche ai seguenti assicurati:
+a. le persone sole il cui reddito (di cui all’art. 29 cpv. 1 lett. a) è compreso tra fr. 22'000.-- e fr. 28'000.--;
+b. le famiglie il cui reddito (di cui all’art. 29 cpv. 1 lett. b) è compreso tra fr. 34'000.-- e fr. 40'000.--;
+c.
+le persone sole il cui reddito di riferimento (di cui all’art. 32 cpv. 2) è compreso tra fr. 55'000.-- e fr.
+60'000.--;
+d. le altre famiglie il cui reddito (di cui all’art. 46 cpv. 1 e 48) è compreso tra fr. 65'000.-- e fr. 70'000.--.
+2
+In deroga all’art. 28 cpv. 2, l’istanza di sussidio per l’anno 2011 degli assicurati di cui al cpv. 1 è presentata
+entro il 30 aprile 2011.
 B. Criteri di calcolo del sussidio
 Art. 82
 Con la deﬁnizione di nuove norme relative al criterio di sussidiamento in base al reddito
@@ -856,12 +877,14 @@ Pubblicato nel BU 1997, 379.
 [2]
 [3]
 
-Cpv. abrogato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
-Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Cpv. abrogato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 
 Art. sospeso dal DL 15.12.2008; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 98; precedenti modiﬁche:
 BU 1999, 41; BU 2007, 661.
+
 [4]
+
 Norma transitoria: Durante il periodo di vigenza del presente Decreto legislativo resta sospesa la validità
 degli art. 20, 21 e 22 della Legge cantonale di applicazione della legge federale sill’assicurazione malattie
 (LCAMal) del 26 giugno 1997 - BU 2010, 49 (9 febbraio 2010).
@@ -875,9 +898,7 @@ degli art. 20, 21 e 22 della Legge cantonale di applicazione della legge federal
 [7]
 Art. sospeso dal DL 15.12.2008; in vigore dal 1.1.2009 ﬁno al 31.12.2009 - BU 2009, 98; precedente modiﬁca:
 BU 2007, 661.
-
 [8]
-
 Norma transitoria: Durante il periodo di vigenza del presente Decreto legislativo resta sospesa la validità
 degli art. 20, 21 e 22 della Legge cantonale di applicazione della legge federale sill’assicurazione malattie
 (LCAMal) del 26 giugno 1997 - BU 2010, 49 (9 febbraio 2010).
@@ -906,15 +927,15 @@ Cpv. modificato dalla L 29.1.2007; in vigore dal 1.1.2007 - BU 2007, 110.
 [20]
 Cpv. modificato dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 109.
 [21]
-Nota marginale modificata dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Nota marginale modificata dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [22]
-Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [23]
-Nota marginale modificata dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
+Nota marginale modificata dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [24]
-Cpv. introdotto dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
+Cpv. introdotto dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [25]
-Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [26]
 Cpv. modificato dalla L 13.12.2006; in vigore dal 1.1.2007 - BU 2007, 48.
 [27]
@@ -926,39 +947,47 @@ Cpv. modificato dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 109.
 [30]
 Cpv. modificato dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 109.
 [31]
-Titolo modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
+Titolo modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [32]
-Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
+Nota marginale modificata dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [33]
-Lett. introdotta dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 109.
+Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [34]
+Lett. introdotta dalla L 19.12.2007; in vigore dal 1.1.2008 - BU 2008, 109.
+[35]
 Art. modiﬁcato dal DL 23.10.2007; in vigore dal 1.1.2008 - BU 2007, 710; precedente modiﬁca: BU 2002,
 420.
-[35]
-Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 [36]
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 [37]
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-[38]
 Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-[39]
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-[40]
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-[41]
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-[42]
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-[43]
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
-[44]
-Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
-[45]
-Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203; precedente modifica: BU 1999, 41.
 
+[38]
+[39]
+[40]
+[41]
+[42]
+[43]
+[44]
+[45]
 [46]
 [47]
+[48]
+[49]
+[50]
+[51]
 
-Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
+Cpv. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 326.
+Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201; precedente modifica: BU 1999, 41.
+Cpv. modificato dalla L 30.11.2010; in vigore dal 1.1.2011 - BU 2011, 42.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 201.
 Art. introdotto dalla L 15.12.2009; in vigore dal 1.1.2010 - BU 2010, 46.
+Art. introdotto dalla L 13.12.2010; in vigore dal 1.1.2011 - BU 2011, 95.
