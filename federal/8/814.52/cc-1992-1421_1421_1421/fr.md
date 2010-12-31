@@ -4,8 +4,8 @@ sr: "814.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421"
 title: "Ordonnance du 1<sup>er</sup> juillet 1992 sur la distribution de comprimés d'iode à la population (Ordonnance sur les comprimés d'iode)"
 lang: "fr"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1421_1421_1421-20080201-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1421_1421_1421/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1421_1421_1421-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la distribution de comprimés d’iode
 814.52
 
 (Ordonnance sur les comprimés d’iode)
-du 1er juillet 1992 (Etat le 1er février 2008)
+du 1er juillet 1992 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 20 et 47 de la loi du 22 mars 1991 sur la radioprotection1,2
@@ -68,79 +68,90 @@ Nouvelle expression selon le ch. I de l'O du 21 déc. 2007, en vigueur depuis
 le 1er fév. 2008 (RO 2008 121). Il a été tenu compte de cette modification dans tout le
 présent texte.
 
-2007-1773
+1
 
-121
-
-Ordonnance sur les comprimés d’iode
-
+814.52
 Art. 34
 
-RO 2008
+Protection de l'équilibre écologique
 
 Remise à titre préventif dans les zones 1 et 2
 
-1 Dans les zones 1 et 2 à proximité d’une installation nucléaire, la Pharmacie de
+1 Dans les zones 1 et 2 au sens de l’art. 3 de l’ordonnance du 20 octobre 2010 sur la
 
-l'armée veille à ce que les comprimés soient remis, dans l’emballage standard de sécurité pour les enfants, à titre préventif et en quantité suffisante pour toutes les personnes qui séjournent régulièrement dans ces zones, c’est-à-dire à tous les ménages
-ainsi qu’aux responsables des entreprises, des écoles, des administrations et autres
-institutions publiques et privées de ces zones.
+protection d’urgence5,6 la Pharmacie de l’armée veille à ce que les comprimés soient
+remis, dans l’emballage standard de sécurité pour les enfants, à titre préventif et en
+quantité suffisante pour toutes les personnes qui séjournent régulièrement dans ces
+zones, c’est-à-dire à tous les ménages ainsi qu’aux responsables des entreprises, des
+écoles, des administrations et autres institutions publiques et privées de ces zones.
 2 Sur demande de l’institut, les cantons et les communes lui communiquent les
-
 adresses des lieux de distribution énumérés à l’al. 1 nécessaires à la remise à titre
 préventif, en indiquant le nombre de personnes concernées.
-3 Les cantons et les communes des zones 1 et 2 veillent à ce que les nouveaux résidents soient pourvus en comprimés dans un délai de quatre semaines.
+3 Les cantons et les communes des zones 1 et 2 veillent à ce que les nouveaux rési-
 
-Art. 3a5
+dents soient pourvus en comprimés dans un délai de quatre semaines.
+Art. 3a7
 
 Distribution d’urgence en cas d’incident majeur
 dans les zones 1 et 2
 
 En complément à la remise à titre préventif selon l’art. 3, la Pharmacie de l’armée
-veille, dans les zones 1 et 2, à stocker des comprimés supplémentaires dans les
+veille, dans les zones 1 et 2 au sens de l’art. 3 de l’ordonnance du 20 octobre 2010
+sur la protection d’urgence8, à stocker des comprimés supplémentaires dans les
 pharmacies et les drogueries afin de garantir une remise d’urgence suivant l’ordre de
-distribution en cas d’incident majeur
+distribution en cas d’incident majeur.
 Art. 4
 
 Distribution et remise en cas d’incident majeur dans la zone 3
 
-1 Dans la zone 3 (zone éloignée), les cantons doivent assurer une distribution décen-
+1 Dans la zone 3 au sens de l’art. 3 de l’ordonnance du 20 octobre 2010 sur la pro-
 
-tralisée adéquate et l’entreposage en quantités suffisantes des comprimés en emballages standardisés, de manière à permettre l’approvisionnement de la totalité de leurs
-résidents.
+tection d’urgence9, les cantons doivent assurer une distribution décentralisée adéquate et l’entreposage en quantités suffisantes des comprimés en emballages standardisés, de manière à permettre l’approvisionnement de la totalité de leurs résidents.10
 2 Dans l’éventualité d’un incident majeur, ils prévoient la remise des comprimés à la
 
 population dans un délai de douze heures suivant l’ordre de distribution selon
-l’art. 10.6
+l’art. 10.11
 3 Ils se procurent les quantités nécessaires de comprimés auprès de la Pharmacie de
 
-l'armée.7
-Art. 58
+l'armée.12
+4
+5
+6
+7
+
+8
+9
+10
+11
+12
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+RS 732.33
+Nouvelle teneur du début de la phrase selon l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la
+protection d'urgence, en vigueur depuis le 1er janv. 2011 (RO 2010 5191).
+Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405). Nouvelle teneur selon
+l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence, en vigueur depuis le
+1er janv. 2011 (RO 2010 5191).
+RS 732.33
+RS 732.33
+Nouvelle teneur selon l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence, en
+vigueur depuis le 1er janv. 2011 (RO 2010 5191).
+Nouvelle teneur selon le ch. I de l'O du 21 déc. 2007, en vigueur depuis le 1er fév. 2008
+(RO 2008 121).
+Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+
+Distribution de comprimés d'iode à la population
+
+Art. 513
+
+814.52
 
 Déclarations des cantons
 
 Les cantons indiquent, à la demande de la Pharmacie de l'armée, les lieux
 d’entreposage et les réserves de comprimés stockés.
-
-4
-5
-6
-7
-8
-
-122
-
-Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
-Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405). Nouvelle teneur selon le ch. I
-de l'O du 21 déc. 2007, en vigueur depuis le 1er fév. 2008 (RO 2008 121).
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 2007, en vigueur depuis le 1er fév. 2008
-(RO 2008 121).
-Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
-Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
-
-Ordonnance sur les comprimés d’iode
-
-RO 2008
 
 Section 3
 
@@ -154,18 +165,20 @@ Les comprimés doivent être stockés de la même façon que des médicaments (�
 de la chaleur et de l’humidité, hors de portée des enfants).
 Art. 7
 
-Garantie de l'approvisionnement et de la qualité9
+Garantie de l'approvisionnement et de la qualité14
 
-1 Les communes des zones 1 et 2 doivent stocker une réserve suffisante de comprimés pour être en mesure de ravitailler les nouveaux résidents et les troupes stationnées temporairement en temps de paix et pour compenser les pertes.
+1 Les communes des zones 1 et 2 au sens de l’art. 3 de l’ordonnance du 20 octobre
+
+2010 sur la protection d’urgence15 doivent stocker une réserve suffisante de comprimés pour être en mesure de ravitailler les nouveaux résidents et les troupes stationnées temporairement en temps de paix et pour compenser les pertes. 16
 2
 
 La Pharmacie de l’armée veille à ce que l’état des comprimés entreposés par les
-cantons et les communes soit régulièrement contrôlé.10
+cantons et les communes soit régulièrement contrôlé.17
 
-3 La population habitant dans les zones 1 et 2 est invitée, dans le cadre de l’essai an-
+3 La population habitant dans les zones 1 et 2 est invitée, dans le cadre de l’essai
 
-nuel des sirènes d’alarme, à contrôler la disponibilité des comprimés distribués dans
-les ménages.11
+annuel des sirènes d’alarme, à contrôler la disponibilité des comprimés distribués
+dans les ménages.18
 
 Section 4
 Echange, remplacement et élimination des comprimés
@@ -178,48 +191,63 @@ veille à ce qu’ils soient remplacés à temps et que de nouveaux comprimés s
 
 qui sont devenus inutilisables.
 
+13
+14
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+RS 732.33
+Nouvelle teneur selon l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence, en
+vigueur depuis le 1er janv. 2011 (RO 2010 5191).
+Nouvelle teneur selon le ch. I de l'O du 21 déc. 2007, en vigueur depuis le 1er fév. 2008
+(RO 2008 121).
+Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405). Nouvelle teneur selon
+l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence, en vigueur depuis le
+1er janv. 2011 (RO 2010 5191).
+
+3
+
+814.52
+
+Protection de l'équilibre écologique
+
 Section 5
 Ordre de remise aux particuliers et d’ingestion des comprimés
-Art. 9
+Art. 919
 
 Seuil d’intervention
 
 Les critères de décision pour ordonner l’ingestion des comprimés sont fixés dans le
-concept des mesures à prendre en fonction des doses, conformément à l’ordonnance
-du 26 juin 199112 relative à l’organisation d’intervention en cas d’augmentation de
-la radioactivité.
-9
-10
-11
-12
-
-Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 2007, en vigueur depuis le 1er fév. 2008
-(RO 2008 121).
-Introduit par le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
-[RO 1991 1459, 1996 3027 art. 18 ch. 2, 1997 ch. II 42, 1999 ch. II 18. Voir actuellement
-l'O du 17 oct. 2007 (RS 520.17)].
-
-123
-
-Ordonnance sur les comprimés d’iode
-
+concept des mesures à prendre en fonction des doses, conformément à l’annexe 1 de
+l’ordonnance du 20 octobre 2010 sur l’organisation des interventions en cas
+d’événement ABC et d’événement naturel (ordonnance sur les interventions
+ABCN)20.
 Art. 10
-
-RO 2008
 
 Compétence de décision
 
-1 Lors d’un incident majeur, les organes compétents de l’organisation d’intervention
+1 En cas d’événement impliquant une augmentation de la radioactivité, l’état-major
 
-en cas d’augmentation de la radioactivité prescrivent:13
-a.14 dans quelles régions de la zone 3 les comprimés doivent être remis à la
-population;
-b.15 dans quelles régions des zones 1, 2 et 3 et pour quelle durée les comprimés
-doivent être disponibles et quand ils doivent être pris.
-2 Si la communication avec l’organisation d’intervention mentionnée au 1er alinéa est
+fédéral compétent en cas d’événement ABCN visé à l’art. 5 de l’ordonnance sur les
+interventions ABCN21 ordonne: 22
+a.
 
-perturbée, les gouvernements cantonaux sont compétents.
+dans quelles régions de la zone 3 au sens de l’art. 3 de l’ordonnance du
+20 octobre 2010 sur la protection d’urgence23 les comprimés doivent être
+remis à la population;
+
+b.
+
+dans quelles régions des zones 1, 2 et 3 et pour quelle durée les comprimés
+doivent être disponibles et quand ils doivent être pris.24
+
+2 Si la communication avec l’organisation d’intervention mentionnée au 1er alinéa
+est perturbée, les gouvernements cantonaux sont compétents.
+
 Art. 11
 
 Dosage
@@ -235,10 +263,34 @@ Art. 12
 
 Information
 
-1 La Pharmacie de l'armée met à la disposition des cantons et des communes les do-
+1 La Pharmacie de l'armée met à la disposition des cantons et des communes les
 
-cuments nécessaires à la planification et à la mise en oeuvre de la prévention par
+documents nécessaires à la planification et à la mise en oeuvre de la prévention par
 l’iode.
+
+19
+20
+21
+22
+23
+24
+
+4
+
+Nouvelle teneur selon le ch. II 4 de l'annexe 2 à l'O du 20 oct. 2010 sur les interventions
+ABCN, en vigueur depuis le 1er janv. 2011 (RO 2010 5395).
+RS 520.17
+RS 520.17
+Nouvelle teneur selon le ch. II 4 de l'annexe 2 à l'O du 20 oct. 2010 sur les interventions
+ABCN, en vigueur depuis le 1er janv. 2011 (RO 2010 5395).
+RS 732.33
+Nouvelle teneur selon l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence,
+en vigueur depuis le 1er janv. 2011 (RO 2010 5191).
+
+Distribution de comprimés d'iode à la population
+
+814.52
+
 2 Elle veille à l’information des spécialistes et de la population au sujet de la préven-
 
 tion. Le terme «spécialiste» désigne le personnel médical et pharmaceutique ainsi
@@ -249,37 +301,25 @@ Financement
 
 1 Les exploitants d’installations nucléaires assument la totalité des coûts dans les
 
-zones 1 et 2 et la moitié des coûts dans la zone 3, pour l’acquisition et la distribution
+zones 1 et 2 au sens de l’art. 3 de l’ordonnance du 20 octobre 2010 sur la protection
+d’urgence25 et la moitié des coûts dans la zone 3, pour l’acquisition et la distribution
 à titre préventif, les contrôles, le remplacement et l’élimination des comprimés qui
 ont atteint la date de péremption ainsi que pour l’information de la population et des
-spécialistes.16 Ils versent une indemnité forfaitaire aux cantons et aux communes
-pour les coûts de distribution, de stockage et de remise des comprimés dans les zones 1 et 2.
+spécialistes. Ils versent une indemnité forfaitaire aux cantons et aux communes pour
+les coûts de distribution, de stockage et de remise des comprimés dans les zones 1 et
+2. 26
 2 La Confédération assume les coûts relatifs à la zone 3 qui ne sont pas couverts par
 
-les exploitants d’installations nucléaires, en ce qui concerne l’acquisition à titre pré13
-14
-15
-16
+les exploitants d’installations nucléaires, en ce qui concerne l’acquisition à titre
+préventif, les contrôles, le remplacement et l’élimination des comprimés ainsi que
+l’information de la population et des spécialistes. 27
+3 Les cantons et les communes assument les coûts relatifs à la zone 3 pour la distri-
 
-124
-
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 2007, en vigueur depuis le 1er fév. 2008
-(RO 2008 121).
-Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 2007, en vigueur depuis le 1er fév. 2008
-(RO 2008 121).
-Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
-
-Ordonnance sur les comprimés d’iode
-
-RO 2008
-
-ventif, les contrôles, le remplacement et l’élimination des comprimés ainsi que
-l’information de la population et des spécialistes.17
-3 Les cantons et les communes assument les coûts relatifs à la zone 3 pour la distribution, le stockage et la remise des comprimés à titre préventif.
+bution, le stockage et la remise des comprimés à titre préventif. 28
 4 La Pharmacie de l'armée fixe les montants forfaitaires selon l'al. 1, en fonction des
 
-quantités de comprimés mis à disposition et du mode de distribution choisi; la solution adoptée doit être économique et les coûts de distribution, de stockage et de remise doivent être inférieurs au montant des coûts d’acquisition des comprimés. La
+quantités de comprimés mis à disposition et du mode de distribution choisi; la solution adoptée doit être économique et les coûts de distribution, de stockage et de
+remise doivent être inférieurs au montant des coûts d’acquisition des comprimés. La
 Pharmacie de l'armée règle les modalités de financement.
 
 Section 7
@@ -289,531 +329,30 @@ Entrée en vigueur
 Art. 14
 La présente ordonnance entre en vigueur le 1er août 1992.
 
-17
+25
+26
+27
+28
 
-Nouvelle teneur selon le ch. I de l'O du 26 fév. 2003 (RO 2003 405).
+RS 732.33
+Nouvelle teneur selon l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence,
+en vigueur depuis le 1er janv. 2011 (RO 2010 5191).
+Nouvelle teneur selon l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence,
+en vigueur depuis le 1er janv. 2011 (RO 2010 5191).
+Nouvelle teneur selon l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence,
+en vigueur depuis le 1er janv. 2011 (RO 2010 5191).
 
-125
+5
 
-Ordonnance sur les comprimés d’iode
+814.52
 
-RO 2008
+Protection de l'équilibre écologique
 
-Annexe18
-(art. 3)
+Annexe29
 
-Liste des communes situées dans la zone 1 ou 2 conformément
-à l’ordonnance du 28 novembre 1983 sur la protection en cas
-d’urgence au voisinage des installations nucléaires (RS 732.33)
+29
 
-Communes situées dans la zone 1
+6
 
-Obergösgen
-
-Canton d’Argovie
-Böttstein
-Döttingen
-Full-Reuenthal
-Klingnau
-Koblenz
-Leibstadt
-Leuggern
-Mandach
-Schwaderloch
-Villigen
-Wil
-Würenlingen
-Canton de Berne
-Ferenbalm (en partie)
-Golaten
-Mühleberg (en partie)
-Radelfingen (en partie)
-Seedorf (en partie)
-Wileroltigen
-Wohlen bei Bern (en partie)
-Canton de Soleure
-Däniken
-Dulliken
-Erlinsbach (en partie)
-Gretzenbach
-Lostorf
-Niedergösgen
-18
-
-126
-
-Rohr
-Schönenwerd
-Stüsslingen
-Winznau
-Communes situées dans la zone 2
-Canton d’Argovie
-Aarau
-Aarburg
-Ammerswil
-Attelwil
-Auenstein
-Baden
-Baldingen
-Biberstein
-Birmenstorf
-Birr
-Birrhard
-Birrwil
-Böbikon
-Boniswil
-Bottenwil
-Bözen
-Brittnau
-Brugg
-Brunegg
-Buchs
-
-Nouvelle teneur selon le ch. I de l'O du 21 déc. 2007, en vigueur depuis le 1er fév. 2008
-(RO 2008 121).
-
-Ordonnance sur les comprimés d’iode
-
-Densbüren
-Dürrenäsch
-Effingen
-Egliswil
-Ehrendingen
-Eiken
-Elfingen
-Endingen
-Ennetbaden
-Erlinsbach
-Etzgen
-Fisibach
-Fislisbach
-Freienwil
-Frick
-Gallenkirch
-Gansingen
-Gebenstorf
-Gipf-Oberfrick
-Gontenschwil
-Gränichen
-Habsburg
-Hallwil
-Hausen bei Brugg
-Hellikon
-Hendschiken
-Herznach
-Hirschthal
-Holderbank
-Holziken
-Hornussen
-Hottwil
-Hunzenschwil
-Ittenthal
-Kaiserstuhl
-Kaisten
-Killwangen
-Kirchleerau
-Kölliken
-Küttigen
-Laufenburg
-Leimbach
-Lengnau
-Lenzburg
-Leutwil
-Linn
-Lupfig
-
-RO 2008
-
-Mägenwil
-Mellikon
-Mellingen
-Mettau
-Moosleerau
-Mönthal
-Möriken-Wildegg
-Muhen
-Mülligen
-Münchwilen
-Murgenthal
-Neuenhof
-Niederlenz
-Niederrohrdorf
-Oberbözberg
-Oberentfelden
-Oberflachs
-Oberhof
-Oberhofen
-Oberkulm
-Obermumpf
-Oberrohrdorf
-Obersiggenthal
-Oeschgen
-Oftringen
-Othmarsingen
-Reitnau
-Rekingen
-Remigen
-Rietheim
-Riniken
-Rohr
-Rothrist
-Rüfenach
-Rümikon
-Rupperswil
-Safenwil
-Schafisheim
-Scherz
-Schinznach-Bad
-Schinznach-Dorf
-Schlossrued
-Schmiedrued
-Schneisingen
-Schöftland
-Schupfart
-Seengen
-
-127
-
-Ordonnance sur les comprimés d’iode
-
-RO 2008
-
-Seon
-Siglistorf
-Sisseln
-Staffelbach
-Staufen
-Stein
-Strengelbach
-Suhr
-Sulz
-Tegerfelden
-Teufenthal
-Thalheim
-Turgi
-Ueken
-Uerkheim
-Umiken
-Unterbözberg
-Unterendingen
-Unterentfelden
-Unterkulm
-Untersiggenthal
-Veltheim
-Villnachern
-Vordemwald
-Wegenstetten
-Wettingen
-Wiliberg
-Windisch
-Wislikofen
-Wittnau
-Wohlenschwil
-Wölflinswil
-Würenlos
-Zeihen
-Zetzwil
-Zofingen
-Zurzach
-Zuzgen
-
-Diegten
-Diepflingen
-Eptingen
-Gelterkinden
-Häfelfingen
-Hemmiken
-Hersberg
-Hölstein
-Itingen
-Känerkinden
-Kilchberg
-Lampenberg
-Langenbruck
-Läufelfingen
-Lausen
-Liedertswil
-Maisprach
-Niederdorf
-Nusshof
-Oberdorf
-Oltingen
-Ormalingen
-Ramlinsburg
-Rickenbach
-Rothenfluh
-Rümlingen
-Rünenberg
-Sissach
-Tecknau
-Tenniken
-Thürnen
-Titterten
-Waldenburg
-Wenslingen
-Wintersingen
-Wittinsburg
-Zeglingen
-Zunzgen
-
-Canton de Bâle-Campagne
-
-Canton de Berne
-
-Anwil
-Arboldswil
-Bennwil
-Böckten
-Bubendorf
-Buckten
-Buus
-
-Aarberg
-Aegerten
-Albligen
-Ballmoos
-Bangerten
-Bargen
-Bellmund
-
-128
-
-Ordonnance sur les comprimés d’iode
-
-Belp
-Bern
-Biel
-Bolligen
-Bremgarten bei Bern
-Brügg
-Brüttelen
-Büetigen
-Bühl
-Busswil bei Büren
-Clavaleyres (encl.)
-Deisswil bei Münchenbuchsee
-Diemerswil
-Diessbach bei Büren
-Dotzingen
-Epsach
-Erlach
-Evilard
-Ferenbalm (en partie)
-Finsterhennen
-Frauenkappelen
-Gals
-Gampelen
-Grossaffoltern
-Gurbrü
-Hagneck
-Hermrigen
-Iffwil
-Ins
-Ipsach
-Ittigen
-Jens
-Kallnach
-Kappelen
-Kehrsatz
-Kirchlindach
-Köniz
-Kriechenwil
-Laupen
-Ligerz
-Lüscherz
-Lyss
-Meienried
-Meikirch
-Merzlingen
-Moosseedorf
-Mörigen
-
-RO 2008
-
-Mühleberg (en partie)
-Münchenbuchsee
-Münchenwiler (encl.)
-Müntschemier
-Muri bei Bern
-Neuenegg
-La Neuveville
-Nidau
-Niedermuhlern
-Niederried bei Kallnach
-Oberbalm
-Orpund
-Ostermundigen
-Port
-Prêles
-Radelfingen (en partie)
-Rapperswil
-Roggwil
-Rüeggisberg
-Ruppoldsried
-Scheunen
-Scheuren
-Schüpfen
-Schwadernau
-Schwarzhäusern
-Seedorf (en partie)
-Siselen
-Stettlen
-Studen
-Sutz-Lattrigen
-Täuffelen
-Treiten
-Tschugg
-Tüscherz-Alfermée
-Twann
-Untersteckholz
-Urtenen
-Vinelz
-Wahlern
-Wald
-Walperswil
-Wengi
-Wiggiswil
-Wohlen bei Bern (en partie)
-Worben
-Wynau
-Zollikofen
-
-129
-
-Ordonnance sur les comprimés d’iode
-
-Zuzwil
-Canton de Fribourg
-Alterswil
-Barberêche
-Belfaux (en partie)
-Bösingen
-Büchslen
-Courgevaux
-Courlevon
-Courtepin
-Cressier
-Düdingen
-Fräschels
-Fribourg
-Galmiz
-Gempenach
-Granges-Paccot
-Greng
-Gurmels
-Heitenried
-Jeuss
-Kerzers
-Kleinbösingen
-Lurtigen
-Meyriez
-Misery-Courtion
-Muntelier
-Murten
-Ried bei Kerzers
-Salvenach
-Schmitten
-La Sonnaz
-St. Antoni
-Tafers
-Überstorf
-Ulmiz
-Villarepos
-Vully-le-Bas
-Vully-le-Haut
-Wallenried
-Wünnewil-Flamatt
-Canton de Lucerne
-Altishofen
-Büron
-Dagmersellen
-
-130
-
-RO 2008
-
-Knutwil
-Kulmerau
-Nebikon
-Pfaffnau
-Reiden
-Roggliswil
-Schlierbach
-Triengen
-Uffikon
-Wikon
-Wilihof
-Winikon
-Canton de Neuchâtel
-Cornaux
-Cressier
-Le Landeron
-Marin-Epargnier
-Thielle-Wavre
-Canton de Soleure
-Balm bei Messen
-Biezwil
-Boningen
-Brunnenthal
-Egerkingen
-Eppenberg-Wöschnau
-Fulenbach
-Gunzgen
-Hägendorf
-Härkingen
-Hauenstein-Ifenthal
-Holderbank
-Kappel
-Kestenholz
-Kienberg
-Messen
-Neuendorf
-Niederbuchsiten
-Oberbuchsiten
-Obererlinsbach
-Olten
-Rickenbach
-Schnottwil
-Starrkirch-Wil
-Trimbach
-Walterswil
-
-Ordonnance sur les comprimés d’iode
-
-RO 2008
-
-Wangen bei Olten
-Wisen
-Wolfwil
-Canton de Vaud
-Avenches
-Bellerive
-Chabrey
-Constantine
-
-Cudrefin
-Faoug
-Montmagny
-Mur
-Oleyres
-Villars-le-Grand
-Vallamand
-Canton de Zurich
-Bachs
-Boppelsen
-Dielsdorf
-
-Neerach
-Niederweningen
-Oberweningen
-Otelfingen
-Regensberg
-Schleinikon
-Schöfflisdorf
-Stadel
-Steinmaur
-Weiach
-
-131
-
-132
+Abrogée par l'art. 20 ch. 5 de l'O du 20 oct. 2010 sur la protection d'urgence,
+avec effet au 1er janv. 2011 (RO 2010 5191).
