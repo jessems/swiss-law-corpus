@@ -3,16 +3,18 @@ jurisdiction: "LU"
 number: "207"
 title: "Verordnung über die fürsorgerische Freiheitsentziehung"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/56050/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10558"
 format: "pdf"
 ---
 
-SRLNummer
-Titel
+SRL-Nummer
 
 207
+
+Titel
+
 Verordnung über die fürsorgerische Freiheitsentziehung
 
 Abkürzung
@@ -29,13 +31,17 @@ Fundstelle
 G 2001 461
 
 Änderungen
+
+Tabelle (76KB)
+
 Rechtstext
 
-Tabelle (23KB)
+HTML
 
-HTML PDF (96KB)
+PDF (138KB)
 
-Tabelle der Änderungen der Verordnung über die fürsorgerische Freiheitsentziehung vom 25. September 2001 (G 2001 461)
+Tabelle der Änderungen der Verordnung über die fürsorgerische Freiheitsentziehung
+vom 25. September 2001 (G 2001 461)
 Nr. der
 Änderung
 
@@ -57,20 +63,25 @@ Art der
 Änderung
 
 1.
+2.
 
+Änderung
 Änderung
 
 14. 12. 04
+14. 12. 10
 
+—
 —
 
 G 2004 608
+G 2010 358
 
 §3
+§5
 
 geändert
-
-1
+geändert
 
 SRL Nr. 207
 Verordnung
@@ -97,11 +108,12 @@ betroffenen oder einer ihr nahe stehenden Person.
 §2
 
 Überprüfung der Notwendigkeit der angeordneten Massnahme
+
 Die Leitung der stationären Einrichtung stellt der zuständigen Behörde spätestens 30
 Tage vor Ablauf der sechsmonatigen Frist einen Antrag, ob die angeordnete Massnahme
 weiterzuführen sei. Die nötigen Unterlagen sind dem Antrag beizulegen.
 
-* G 2001 461
+* G 2001 461; Abkürzung VoFFE
 1
 SRL Nr. 200
 
@@ -128,13 +140,12 @@ kantonsärztlichen Dienst bezogen werden.
 §4
 
 Entscheide über Entlassungsgesuche
-
-1
-
 Über Entlassungsgesuche nach vorsorglichen Einweisungen entscheidet die Leitung
 der stationären Einrichtung. Sie ist zuständig, bis ein Entscheid über die Weiterführung
 der Massnahme vorliegt, längstens jedoch bis am 30. Tag seit der vorsorglichen Einweisung (§ 53 Abs. 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom
 20. November 2000, EGZGB3).
+1
+
 2
 
 Die Leitung der stationären Einrichtung eröffnet der betroffenen Person den schriftlichen Entscheid mit Rechtsmittelbelehrung und erläutert ihn.
@@ -142,26 +153,29 @@ Die Leitung der stationären Einrichtung eröffnet der betroffenen Person den sc
 §5
 
 Schriftliches Einverständnis
-
-1
-
 Die Leitung der stationären Einrichtung kann einer mündigen Person Gelegenheit geben, sich nach einer vorsorglichen Einweisung schriftlich mit dem weiteren Verbleib
 einverstanden zu erklären. Liegt ein Entscheid über die Weiterführung der Massnahme
 vor oder sind seit der Einweisung mehr als 30 Tage vergangen, ist ein schriftliches Einverständnis nicht mehr möglich.
+1
+
 2
+
 Die Leitung der stationären Einrichtung bleibt für die Entlassung zuständig, wenn ein
 schriftliches Einverständnis vorliegt und nicht die Weiterführung der Massnahme angeordnet worden ist.
 3
 
 Weist die Leitung der stationären Einrichtung ein Entlassungsgesuch einer betroffenen
 Person ab, so gilt dies als Zurückbehaltung. Gegen den Zurückbehaltungsentscheid kann
-die Amtsgerichtspräsidentin oder der Amtsgerichtspräsident am Ort der stationären Einrichtung angerufen werden (§ 64 EGZGB).
+das Bezirksgericht am Ort der stationären Einrichtung angerufen werden (§ 64
+EGZGB).4
 
 2
 3
+4
 
 Fassung gemäss Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
 SRL Nr. 200. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 
 Nr. 207
 
@@ -177,20 +191,21 @@ für notwendig und liegt kein schriftliches Einverständnis der betroffenen Pers
 stellt sie bei der zuständigen Behörde einen Antrag auf Weiterführung der Massnahme
 (§ 53 Abs. 3 EGZGB).
 2
+
 Der Antrag ist spätestens 8 Tage vor Ablauf der 30-tägigen Frist einzureichen. Die nötigen Unterlagen sind dem Antrag beizulegen.
 
 III. Schlussbestimmungen
 §7
 
 Aufhebung eines Erlasses
-Die Verordnung über die fürsorgerische Freiheitsentziehung vom 28. August 20014 wird
+
+Die Verordnung über die fürsorgerische Freiheitsentziehung vom 28. August 20015 wird
 aufgehoben.
 
 §8
 
 Inkrafttreten
-
-Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund5 am
+Die Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund6 am
 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 25. September 2001
@@ -198,8 +213,8 @@ Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-4
 5
+6
 
 G 2001 268 (SRL Nr. 209a)
 Vom Bund genehmigt am 4. Dezember 2001.
