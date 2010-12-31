@@ -1,20 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2010"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2011"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/24565/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/24567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Ordonnance
-du 22 décembre 2009
+du 21 décembre 2010
 
-relative à la fixation des échelles de traitement du
-personnel de l’Etat pour l'année 2010
+relative à la fixation des échelles de traitement du personnel
+de l’Etat pour l’année 2011
 
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 81 et 137 de la loi du 17 octobre 2001 sur le personnel de
@@ -24,24 +24,26 @@ Vu l’article 155 du règlement du 17 décembre 2002 du personnel de l’Etat
 Considérant :
 L’indice suisse des prix à la consommation servant de référence au calcul
 du renchérissement des traitements du personnel de l’Etat s’élève, à la fin
-de novembre 2009, à 109,3 points (base mai 2000 = 100 pts). Par rapport
-au mois de novembre 2008 (109,3 pts), il est resté identique et ne justifie
-pas une adaptation des échelles au renchérissement.
-Cependant, compte tenu de la situation financière actuelle de l’Etat, de
-l’adaptation obligatoire périodique des échelles à l’évolution des salaires
-réels sur le marché du travail, il a été décidé une augmentation réelle des
-échelles, égale à 0,5 %. Par ailleurs, le principe de l’intégration progressive
-de la prime de fidélité dans le traitement de base doit être appliqué.
+de novembre 2010, à 109,6 points (base mai 2000 = 100 pts). Par rapport au
+mois de novembre 2009 (109,3 pts), il a progressé de 0,3 point, ce qui
+correspond à une augmentation de 0,27 %. Les salaires du personnel de
+l’Etat seront donc adaptés au coût de la vie, au 1er janvier 2011, à hauteur
+d’environ 0,3 %. Le Conseil d’Etat a décidé d’accorder en outre une
+augmentation réelle supplémentaire de 0,4 %. Chaque membre du
+personnel de l’Etat bénéficiera ainsi d’une augmentation d’environ 0,7 %
+au 1er janvier 2011.
+A ces mesures s’ajoute, pour 2011, une revalorisation réelle
+complémentaire décidée par le Conseil d’Etat en faveur du personnel
+exerçant des fonctions cadres et ayant atteint le maximum de leur classe de
+traitement. En pourcentage de la masse salariale, cette augmentation
+représente globalement 0,2 %. Avec cette mesure exceptionnelle, le Conseil
+d’Etat permet à l’Etat-employeur de rester compétitif et attrayant sur le
+marché du travail.
+Par ailleurs, le principe de l’intégration progressive de la prime de fidélité
+dans le traitement de base doit être appliqué.
 Sur la proposition de la Direction des finances,
 
 Arrête :
-Art. 1
-Adaptation des échelles de traitement
-1 L’échelle générale des traitements et l’échelle spéciale des traitements du
-personnel de l’Etat (échelles de traitement) sont adaptées à l’évolution des
-salaires réels, à raison de 0,5 %.
-2 Il sera tenu compte de cette adaptation lors des prochaines adaptations
-réelles des échelles de traitement selon l’article 81 al. 2 let. b LPers.
 
 1
 
@@ -49,22 +51,38 @@ réelles des échelles de traitement selon l’article 81 al. 2 let. b LPers.
 
 Personnel de l'Etat, échelles de traitement – O
 
-3 Les échelles de traitement 2010 correspondent à l’indice de 109,3 points
+Art. 1
 
-de novembre 2009 (mai 2000 = 100 pts).
+Adaptation des échelles de traitement
+
+1 L’échelle générale des traitements et l’échelle spéciale des traitements du
+
+personnel de l’Etat (échelles de traitement) sont adaptées à raison d’environ
+0,3 % pour la compensation intégrale du renchérissement et de 0,4 % pour
+la revalorisation réelle.
+2 Il sera tenu compte de la revalorisation réelle prévue à l’alinéa 1 lors des
+prochaines adaptations réelles des échelles de traitement selon l’article 81
+al. 2 let. b LPers.
+3 Dès la classe 21 de l’échelle générale, une adaptation réelle progressive et
+linéaire est en outre octroyée, y compris pour les classes figurant dans
+l’échelle spéciale. L’augmentation est portée sur le maximum de chaque
+classe et, proportionnellement, sur les paliers.
 Art. 2
 
 Augmentation du maximum des classes et diminution de la
 prime de fidélité
 1 A la suite de l’adaptation des échelles selon l’article 1, le maximum de
-chaque classe de traitement est augmenté de 300 francs (treizième salaire
-compris).
+chaque classe de traitement est augmenté de 300 francs, treizième salaire
+compris.
 2 Conformément à l’article 155 al. 3 RPers, la prime de fidélité est
 diminuée de 150 francs.
 Art. 3
-Echelle générale au 1er janvier 2010
+
+Echelle générale au 1er janvier 2011
+
 1 L’échelle générale déterminante pour la fixation du traitement de base du
-personnel de l’Etat au 1er janvier 2010 est consignée dans le tableau
+
+personnel de l’Etat au 1er janvier 2011 est consignée dans le tableau
 suivant :
 Echelle
 
@@ -80,153 +98,83 @@ Maximum
 
 01
 
-40 194.00
+40 465.80
 
-43 543.50
+43 837.95
 
-57 087.60
+57 774.00
 
-61 844.90
+62 588.50
 
 02
 
-41 022.00
+41 299.80
 
-44 440.50
+44 741.45
 
-58 965.00
+59 660.40
 
-63 878.75
+64 632.10
 
 03
 
-41 950.20
+42 234.00
 
-45 446.05
+45 753.50
 
-60 994.80
+61 698.60
 
-66 077.70
+66 840.15
 
 04
 
-42 994.80
+43 285.80
 
-46 577.70
+46 892.95
 
-63 088.80
+63 802.80
 
-68 346.20
+69 119.70
 
 05
 
-44 161.20
+44 459.40
 
-47 841.30
+48 164.35
 
-65 304.00
+66 028.80
 
-70 746.00
+71 531.20
 
 06
 
-45 432.00
+45 739.20
 
-49 218.00
+49 550.80
 
-67 597.80
+68 334.60
 
-73 230.95
+74 029.15
 
 07
 
-46 807.80
+47 124.00
 
-50 708.45
+51 051.00
 
-70 023.00
+70 797.60
 
-75 858.25
+76 697.40
 
 08
 
-48 290.40
+48 616.80
 
-52 314.60
+52 668.20
 
-72 581.40
+73 369.20
 
-78 629.85
-
-09
-
-49 888.80
-
-54 046.20
-
-75 176.40
-
-81 441.10
-
-10
-
-51 604.20
-
-55 904.55
-
-77 862.60
-
-84 351.15
-
-11
-
-53 439.60
-
-57 892.90
-
-80 747.40
-
-87 476.35
-
-12
-
-55 384.20
-
-59 999.55
-
-83 793.60
-
-90 776.40
-
-13
-
-57 436.20
-
-62 222.55
-
-86 842.20
-
-94 079.05
-
-14
-
-59 614.20
-
-64 582.05
-
-90 043.20
-
-97 546.80
-
-15
-
-61 908.60
-
-67 067.65
-
-93 308.40
-
-101 084.10
+79 483.30
 
 2
 
@@ -246,227 +194,256 @@ Maximum
 Maximum
 (y c. 13e salaire)
 
+09
+
+50 226.00
+
+54 411.50
+
+75 978.00
+
+82 309.50
+
+10
+
+51 952.80
+
+56 282.20
+
+78 678.00
+
+85 234.50
+
+11
+
+53 800.80
+
+58 284.20
+
+81 577.80
+
+88 375.95
+
+12
+
+55 758.60
+
+60 405.15
+
+84 640.20
+
+91 693.55
+
+13
+
+57 825.00
+
+62 643.75
+
+87 732.60
+
+95 043.65
+
+14
+
+60 017.40
+
+65 018.85
+
+90 950.40
+
+98 529.60
+
+15
+
+62 327.40
+
+67 521.35
+
+94 234.20
+
+102 087.05
+
 16
 
-64 329.60
+64 764.60
 
-69 690.40
+70 161.65
 
-96 752.40
+97 696.80
 
-104 815.10
+105 838.20
 
 17
 
-66 872.40
+67 324.20
 
-72 445.10
+72 934.55
 
-100 266.00
+101 230.20
 
-108 621.50
+109 666.05
 
 18
 
-69 534.00
+70 004.40
 
-75 328.50
+75 838.10
 
-103 924.20
+104 909.40
 
-112 584.55
+113 651.85
 
 19
 
-72 307.80
+72 796.80
 
-78 333.45
+78 863.20
 
-107 721.00
+108 728.40
 
-116 697.75
+117 789.10
 
 20
 
-75 215.40
+75 724.20
 
-81 483.35
+82 034.55
 
-111 652.20
+112 707.60
 
-120 956.55
+122 099.90
 
 21
 
-78 247.80
+78 777.00
 
-84 768.45
+85 341.75
 
-115 654.80
+116 865.60
 
-125 292.70
+126 604.40
 
 22
 
-81 411.60
+81 961.80
 
-88 195.90
+88 791.95
 
-119 841.60
+121 207.80
 
-129 828.40
+131 308.45
 
 23
 
-84 705.60
+85 278.00
 
-91 764.40
+92 384.50
 
-124 158.60
+125 707.20
 
-134 505.15
+136 182.80
 
 24
 
-88 112.40
+88 708.20
 
-95 455.10
+96 100.55
 
-128 562.60
+130 294.80
 
-139 276.15
+141 152.70
 
 25
 
-91 663.80
+92 283.60
 
-99 302.45
+99 973.90
 
-133 084.20
+135 027.60
 
-144 174.55
+146 279.90
 
 26
 
-95 341.80
+95 986.20
 
-103 286.95
+103 985.05
 
-137 811.00
+139 966.20
 
-149 295.25
+151 630.05
 
 27
 
-99 155.40
+99 825.60
 
-107 418.35
+108 144.40
 
-142 621.80
+145 015.80
 
-154 506.95
+157 100.45
 
 28
 
-103 101.00
+103 797.60
 
-111 692.75
+112 447.40
 
-147 616.80
+150 250.20
 
-159 918.20
+162 771.05
 
 29
 
-107 166.00
+107 890.20
 
-116 096.50
+116 881.05
 
-152 679.00
+155 553.60
 
-165 402.25
+168 516.40
 
 30
 
-111 381.00
+112 134.00
 
-120 662.75
+121 478.50
 
-157 969.20
+161 112.00
 
-171 133.30
+174 538.00
 
 31
 
-115 729.80
+116 511.60
 
-125 373.95
+126 220.90
 
-163 366.80
+166 804.80
 
-176 980.70
+180 705.20
 
 32
 
-120 225.00
+121 038.00
 
-130 243.75
+131 124.50
 
-168 859.20
+172 593.60
 
-182 930.80
+186 976.40
 
 33
 
-124 855.20
+125 698.80
 
-135 259.80
+136 173.70
 
-174 538.80
+178 570.20
 
-189 083.70
+193 451.05
 
-34
-
-129 610.80
-
-140 411.70
-
-180 396.00
-
-195 429.00
-
-35
-
-134 522.40
-
-145 732.60
-
-186 357.00
-
-201 886.75
-
-36
-
-139 570.20
-
-151 201.05
-
-192 480.00
-
-208 520.00
-
-2 L’échelle correspond à l’indice des prix à la consommation de 109,3
-
-points (mai 2000 = 100 pts).
-Art. 4
-
-Echelle spéciale au 1er janvier 2010
-
-1 L’échelle spéciale déterminante pour la fixation du traitement de base de
-
-certaines catégories de personnel de l’Etat au 1er janvier 2010 est
-consignée dans le tableau suivant :
 3
 
 122.72.31
@@ -485,61 +462,117 @@ Maximum
 Maximum
 (y c. 13e salaire)
 
+34
+
+130 486.80
+
+141 360.70
+
+184 778.40
+
+200 176.60
+
+35
+
+135 431.40
+
+146 717.35
+
+191 064.60
+
+206 986.65
+
+36
+
+140 513.40
+
+152 222.85
+
+197 566.80
+
+214 030.70
+
+2
+
+L’échelle correspond à l’indice des prix à la consommation de 109,6
+points (mai 2000 = 100 pts).
+Art. 4
+
+Echelle spéciale au 1er janvier 2011
+
+1 L’échelle spéciale déterminante pour la fixation du traitement de base de
+
+certaines catégories de personnel de l’Etat au 1er janvier 2011 est consignée
+dans le tableau suivant :
+Echelle
+
+Minimum
+
+Minimum
+(y c. 13e salaire)
+
+Maximum
+
+Maximum
+(y c. 13e salaire)
+
 H01
 
-144 759.60
+145 737.60
 
-156 822.90
+157 882.40
 
-198 718.80
+204 184.80
 
-215 278.70
+221 200.20
 
 H02
 
-150 112.80
+151 126.80
 
-162 622.20
+163 720.70
 
-205 225.80
+211 100.40
 
-222 327.95
+228 692.10
 
 H03
 
-155 587.80
+156 639.00
 
-168 553.45
+169 692.25
 
-211 750.80
+218 032.80
 
-229 396.70
+236 202.20
 
 H04
 
-161 220.60
+162 310.20
 
-174 655.65
+175 836.05
 
-218 485.20
+225 202.80
 
-236 692.30
+243 969.70
 
-2 L’échelle correspond à l’indice des prix à la consommation de 109,3
+2
 
+L’échelle correspond à l’indice des prix à la consommation de 109,6
 points (mai 2000 = 100 pts).
 Art. 5
+
 Secteurs subventionnés
+
 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
 subventions y relatives sont adaptées dans la même proportion que les
 traitements du personnel de l’Etat.
 Art. 6
 Abrogation
-L’ordonnance du 9 décembre 2008 relative à l’adaptation au
-renchérissement et à la fixation des échelles de traitement du personnel de
-l’Etat pour 2009 (RSF 122.72.31) est abrogée.
+L’ordonnance du 22 décembre 2009 relative à la fixation des échelles de
+traitement du personnel de l’Etat pour 2010 (RSF 122.72.31) est abrogée.
 Art. 7
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2010.
+La présente ordonnance entre en vigueur le 1er janvier 2011.
 
 4
