@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er janvier 2010)
+(Etat le 1er janvier 2011)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -491,11 +491,8 @@ Le Secrétaire Général du Conseil de l’Europe notifie aux Parties, aux autre
 membres du Conseil de l’Europe, aux autres Etats parties à la Convention culturelle
 européenne, aux Etats ayant participé à l’élaboration de la présente Convention et à
 tout Etat qui y a adhéré ou qui a été invité à y adhérer:
-a)
 
 3
-
-toute signature conformément à l’article 14;
 
 RS 0.192.030
 
@@ -504,6 +501,10 @@ RS 0.192.030
 0.812.122.1
 
 Substances thérapeutiques. Matériel médical et de laboratoire
+
+a)
+
+toute signature conformément à l’article 14;
 
 b)
 
@@ -551,15 +552,27 @@ adhérer à celle-ci.
 
 10
 
-0.812.122.1
-
 Dopage - conv.
 
+0.812.122.1
 Annexe4
 
-La liste des interdictions 2010/Code mondial antidopage:
+La liste des interdictions 2011/Code mondial antidopage:
 substances et méthodes interdites en permanence
 (en et hors compétition)
+
+4
+
+Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Elle peut être
+obtenue auprès de l’Office fédéral du sport, 2532 Macolin
+(voir RO 2011 339).
+
+11
+
+0.812.122.1
+
+Substances thérapeutiques. Matériel médical et de laboratoire
+
 Champ d’application le 1er mars 20095
 Etats parties
 
@@ -572,61 +585,61 @@ réserve de ratification
 (Si)
 
 Albanie
-15 novembre
 Allemagne
-28 avril
 Andorre
-19 septembre
 Arménie
-23 mars
 Australie
-5 octobre
 Autriche
-10 juillet
 Azerbaïdjan
-4 novembre
 Bélarus
-15 mars
 Belgique
-30 novembre
 Bosnie et Herzégovine
-29 décembre
 Bulgarie
-1er juin
 Canada
-6 mars
 Chypre
-2 février
 Croatie
-27 janvier
 Danemark a
-16 novembre
 Espagne
-20 mai
 Estonie
-20 novembre
 Finlande
-26 avril
 France*
-21 janvier
-Départements européens, départements d’outre-mer, territoires
-d’outre-mer
-21 janvier
+Départements européens,
+départements d’outre-mer,
+territoires d’outre-mer
 Géorgie
-22 mai
 Grèce
-6 mars
 Hongrie
-29 janvier
 Irlande
-29 janvier
 Islande
-25 mars
-4
+Italie
+Lettonie
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Moldova*
+Monaco
+Monténégro
 
-5
-
-Entrée en vigueur
+15 novembre
+28 avril
+19 septembre
+23 mars
+5 octobre
+10 juillet
+4 novembre
+15 mars
+30 novembre
+29 décembre
+1er juin
+6 mars
+2 février
+27 janvier
+16 novembre
+20 mai
+20 novembre
+26 avril
+21 janvier
 
 2004
 1994
@@ -684,12 +697,37 @@ Entrée en vigueur
 1er mars
 1991
 
+21 janvier
+22 mai
+6 mars
+29 janvier
+29 janvier
+25 mars
+12 février
+23 janvier
+22 mai
+17 mai
+21 juin
+30 mars
+27 janvier
+28 novembre
+6 juin
+
 1991
 2003
 1996
 1990 Si
 2003
 1991 Si
+1996
+1997
+2000
+1996
+1996
+1994 A
+2009
+2003
+2006 S
 
 1er mars
 1er juillet
@@ -697,6 +735,21 @@ Entrée en vigueur
 1er mars
 1er mars
 1er mai
+1er avril
+1er mars
+1er juillet
+1er juillet
+1er août
+1er mai
+1er mars
+1er janvier
+6 juin
+
+5
+
+12
+
+Entrée en vigueur
 
 1991
 2003
@@ -704,18 +757,22 @@ Entrée en vigueur
 1990
 2003
 1991
+1996
+1997
+2000
+1996
+1996
+1994
+2009
+2004
+2006
 
-Non publiée au RO, cette annexe ne figure pas dans le présent recueil. Elle peut être
-obtenue auprès de l’Office fédéral du sport, 2532 Macolin
-(voir RO 2010 1447).
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.eda.admin.ch/traites).
 
-11
-
 0.812.122.1
 
-Substances thérapeutiques. Matériel médical et de laboratoire
+Dopage - conv.
 
 Etats parties
 
@@ -727,15 +784,6 @@ Signature sans
 réserve de ratification
 (Si)
 
-Italie
-Lettonie
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Moldova*
-Monaco
-Monténégro
 Norvège
 Pays-Bas b
 Antilles néerlandaises
@@ -756,15 +804,6 @@ Tunisie
 Turquie
 Ukraine
 
-12 février
-23 janvier
-22 mai
-17 mai
-21 juin
-30 mars
-27 janvier
-28 novembre
-6 juin
 16 novembre
 11 avril
 1er janvier
@@ -790,19 +829,8 @@ Ukraine
 a
 b
 
-12
-
 Entrée en vigueur
 
-1996
-1997
-2000
-1996
-1996
-1994 A
-2009
-2003
-2006 S
 1989 Si
 1995
 2009
@@ -823,24 +851,6 @@ Entrée en vigueur
 1993
 2001
 
-1er avril
-1996
-1er mars
-1997
-1er juillet
-2000
-1er juillet
-1996
-1er août
-1996
-1er mai
-1994
-1er mars
-2009
-1er janvier
-2004
-6 juin
-2006
 1er mars
 1990
 1er juin
@@ -884,3 +894,11 @@ http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas au Grœnland, ni aux Iles Féroé
 Pour le Royaume en Europe
+
+13
+
+0.812.122.1
+
+14
+
+Substances thérapeutiques. Matériel médical et de laboratoire
