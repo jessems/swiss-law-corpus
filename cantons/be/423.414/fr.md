@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.414"
 title: "Verordnung über die regionale Kulturkonferenz Biel"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/117489/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21374"
 format: "pdf"
 ---
@@ -101,9 +101,10 @@ Commune de l'agglomération
 
 statistique a désignées comme communes de l'agglomération de Bienne, à l'issue du recensement de
 1990.
-2 Les communes de l’agglomération mentionnées à l’alinéa 1 sont Aegerten, Bellmund, Brügg, Busswil
+2 Les communes de l'agglomération mentionnées à l'alinéa 1 sont Aegerten, Bellmund, Brügg, Evilard,
 
-bei Büren, Evilard, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen, SutzLattrigen et Worben. [Teneur du 11. 11. 2009]
+Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen, Sutz-Lattrigen et
+Worben. [Teneur du 22. 12. 2010]
 Art. 8
 Autres communes
 1 Les autres communes périphériques tenues de verser des subventions sont Büetigen, Bühl, Büren an
@@ -135,7 +136,9 @@ le chancelier: Nuspliger
 Appendice
 29.4.1998 O
 ROB 98–29; en vigueur dès le 1. 8. 1998
-Modification
+Modifications
 
 11.11.2009 O
 ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
+22.12.2010 O
+ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011

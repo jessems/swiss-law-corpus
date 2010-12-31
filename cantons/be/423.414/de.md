@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.414"
 title: "Verordnung über die regionale Kulturkonferenz Biel"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/117489/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21374"
 format: "pdf"
 ---
@@ -104,10 +104,11 @@ Agglomerationsgemeinden
 1 Beitragspflichtige umliegende Gemeinden sind die nach der Volkszählung 1990 vom Bundesamt für
 
 Statistik ermittelten bernischen Gemeinden der Agglomeration Biel.
-2 Agglomerationsgemeinden im Sinne von Absatz 1 sind Aegerten, Bellmund, Brügg, Busswil bei Büren,
+2 Agglomerationsgemeinden im Sinne von Absatz 1 sind Aegerten, Bellmund, Brügg, Evilard, Ipsach,
 
-Evilard, Ipsach, Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen, Sutz-Lattrigen
-und Worben. [Fassung vom 11. 11. 2009]
+Mörigen, Nidau, Orpund, Port, Safnern, Scheuren, Schwadernau, Studen, Sutz-Lattrigen und Worben.
+[Fassung vom 22. 12. 2010]
+
 Art. 8
 Weitere Gemeinden
 1 Weitere beitragspflichtige umliegende Gemeinden sind Büetigen, Bühl, Büren an der Aare, Diessbach,
@@ -145,3 +146,5 @@ BAG 98–29, in Kraft am 1. 8. 1998
 Änderungen
 11.11.2009 V
 über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
+22.12.2010 V
+über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
