@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.011.2"
 title: "Stellenvermittlungsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126143/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126147/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22577"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ b
 Verlust der angestammten Stelle als Folge von veränderten Anforderungen oder
 Stellenaufhebungen im Rahmen von Restrukturierungen.
 
-2 Die Direktionen und die Staatskanzlei streben in erster Linie an, den betroffenen Personen eine Stelle
+2 Die Direktionen, die Staatskanzlei und die Justizleitung streben in erster Linie an, den betroffenen
 
-innerhalb der Direktion bzw. der Staatskanzlei zu vermitteln.
+Personen eine Stelle innerhalb ihres Zuständigkeitsbereichs zu vermitteln. [Fassung vom 18. 8. 2010]
 Art. 2
 Geltungsbereich
 1 Diese Verordnung gilt für alle Angestelltenverhältnisse des Kantons sowie das technisch-administrative
@@ -98,13 +98,14 @@ Sie ist dem Personalamt unterstellt.
 insbesondere ein Verzeichnis der zu vermittelnden Personen.
 Art. 4
 Zuständigkeit, ZPS-Koordination
-1 Die Umsetzung dieser Verordnung ist Aufgabe der Direktionen und der Staatskanzlei. Sie werden durch
+1 Die Umsetzung dieser Verordnung ist Aufgabe der Direktionen, der Staatskanzlei und der Justizleitung.
 
-die ZPS unterstützt.
-2 Die Direktionen und die Staatskanzlei bezeichnen für ihren Zuständigkeitsbereich eine ZPS-
+[Fassung vom 18. 8. 2010] Sie werden durch die ZPS unterstützt.
+2 Die Direktionen und die Staatskanzlei sowie die Justizleitung bezeichnen für ihren Zuständigkeitsbereich
 
-Koordinationsperson. Diese ist verantwortlich für die Umsetzung der durch diese Verordnung den
-Direktionen und der Staatskanzlei übertragenen Aufgaben und stellt die Schnittstelle zur ZPS sicher.
+eine ZPS-Koordinationsperson. Diese ist verantwortlich für die Umsetzung der durch diese Verordnung
+den Direktionen und der Staatskanzlei sowie den Gerichtsbehörden und der Staatsanwaltschaft
+übertragenen Aufgaben und stellt die Schnittstelle zur ZPS sicher. [Fassung vom 18. 8. 2010]
 Art. 5
 Vorrang von Bewerbungen aus der Kantonsverwaltung
 1 Alle Dienststellen der Kantonsverwaltung, die eine Stelle zu besetzen haben, berücksichtigen in erster
@@ -156,7 +157,6 @@ Pflicht zur Meldung und Publikation von vakanten Stellen
 1 Wieder zu besetzende und neu geschaffene Stellen sind der ZPS mit den nötigen Angaben zu melden,
 
 sobald die Vakanz erkennbar wird. Die Meldepflicht entfällt, wenn die Stellen direktionsintern wieder
-
 besetzt werden (Art. 1 Abs. 2).
 2 Wieder zu besetzende und neu geschaffene Stellen sind durch die zuständige Ernennungsbehörde
 
@@ -365,13 +365,14 @@ Art. 14
 Weiterversicherung des bisherigen Gehalts
 1 Ist der Antritt einer neuen Stelle mit einer zumutbaren Herabsetzung des Gehalts verbunden, wird der
 
-bei der zuständigen Vorsorgeeinrichtung versicherte Verdienst beibehalten. Arbeitgeber und Arbeitnehmer
-entrichten die gesetzlich vorgeschriebenen Beiträge auf dem bisherigen versicherten Verdienst.
+versicherte Verdienst beibehalten, soweit es die Reglemente der zuständigen Vorsorgeeinrichtung
+zulassen. Bei unverändert versichertem Verdienst entrichten Arbeitgeber und Arbeitnehmer die gesetzlich
+vorgeschriebenen Beiträge auf dem bisherigen versicherten Verdienst. [Fassung vom 18. 8. 2010]
 2 Auf Gesuch der betroffenen Person hin wird der versicherte Verdienst an die neuen Verhältnisse
 
 angepasst.
-Art. 15
 
+Art. 15
 Arbeitsweg
 1 Zur Erreichung des Arbeitsplatzes gilt eine Reisezeit zwischen dem Domizil der betroffenen Person und
 
@@ -432,7 +433,6 @@ nach Artikel 31 PG an. Das Stellenangebot wird der betroffenen Person in beweisb
 2 Ein Stellenangebot ist auch verbindlich, wenn es der betroffenen Person vor Beginn des ZPS-
 
 Verfahrens unterbreitet wird (Art. 8 Abs. 3).
-
 3 Wird es nicht innert zehn Tagen nach Zustellung schriftlich angenommen, gilt das Angebot als
 
 abgelehnt.
@@ -488,20 +488,22 @@ nicht berührt werden. Das Arbeitsverhältnis wird somit beim Kanton weitergefü
 Arbeitseinsatz bereits zu Gunsten des verwaltungsexternen Arbeitgebers erfolgt.
 4 Die angestammte Dienststelle schliesst mit dem verwaltungsexternen Arbeitgeber unter Beizug der
 
-Finanzdirektion (Personalamt) einen Vertrag über die Abgeltung der Arbeitsleistung der vermittelten
-Person ab. Nach Möglichkeit ist die Abgeltung in einem Pauschalbetrag festzulegen, der dem Gehalt
-entspricht, das die vermittelte Person gemäss Absatz 3 vom Kanton bezieht. Der Vertrag ist nach einem
-Muster auszugestalten, welches die Finanzdirektion (Personalamt) bereitstellt.
-7. Schlussbestimmungen
+Finanzdirektion (Personalamt) oder Justizleitung [Fassung vom 18. 8. 2010] einen Vertrag über die
+Abgeltung der Arbeitsleistung der vermittelten Person ab. Nach Möglichkeit ist die Abgeltung in einem
+Pauschalbetrag festzulegen, der dem Gehalt entspricht, das die vermittelte Person gemäss Absatz 3 vom
+Kanton bezieht. Der Vertrag ist nach einem Muster auszugestalten, welches die Finanzdirektion
 
+(Personalamt) bereitstellt.
+7. Schlussbestimmungen
 Art. 27
 Sistierung einzelner Bestimmungen
-1 Die ZPS teilt den Direktionen und der Staatskanzlei mit, wenn keine Personen zur Vermittlung
+1 Die ZPS teilt den Direktionen, der Staatskanzlei und der Justizleitung [Fassung vom 18. 8. 2010] mit,
 
-angemeldet sind. In diesem Fall ist die Anwendung von Artikel 9 Absatz 1 und Artikel 23 sistiert.
-2 Die Sistierung dauert bis zur entsprechenden Mitteilung der ZPS an die Direktionen und die
+wenn keine Personen zur Vermittlung angemeldet sind. In diesem Fall ist die Anwendung von Artikel 9
+Absatz 1 und Artikel 23 sistiert.
+2 Die Sistierung dauert bis zur entsprechenden Mitteilung der ZPS an die Direktionen, die Staatskanzlei
 
-Staatskanzlei.
+und die Justizleitung [Fassung vom 18. 8. 2010] .
 Art. 28
 Inkrafttreten
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
@@ -517,3 +519,5 @@ BAG 05–41, in Kraft am 1. 7. 2005
 über die Universität, BAG 06–76 (II.), in Kraft am 1. 9. 2006
 15.10.2008 V
 Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
+18.8.2010 V
+Personalverordnung, BAG 10–65 (II.), in Kraft am 1. 1. 2011
