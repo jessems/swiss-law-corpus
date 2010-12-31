@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.200"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer"
 lang: "de"
-version: "2008-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/729/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/781.200/versions/979/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewäs
 
 (EG Umweltrecht, EG UWR)
 
-Vom 04.09.2007 (Stand 01.09.2008)
+Vom 04.09.2007 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -321,7 +321,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat kann in seinem Zuständigkeitsbereich Bussen im Anwendungsbereich der Umwelt- und Gewässerschutzgesetzgebung bis Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung.
 
-<sup>2</sup> Kommt eine Busse über Fr. 2'000.– in Frage, erstattet die Behörde Strafanzeige beim Bezirksamt.
+<sup>2</sup> Kommt eine Busse über Fr. 2'000.– in Frage, erstattet die Behörde Strafanzeige bei der Staatsanwaltschaft für die Bezirke. \*
 
 # 14. Übergangs- und Schlussbestimmungen
 
@@ -380,12 +380,14 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 04.09.2007 | 01.09.2008 | Erlass | Erstfassung | 2008 S. 187 |
+| 16.03.2010 | 01.01.2011 | § 39 Abs. 2 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.09.2007 | 01.09.2008 | Erstfassung | 2008 S. 187 |
+| § 39 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 
 [^1]: SR 814.01
 [^2]: SR 814.20
