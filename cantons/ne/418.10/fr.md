@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.10"
 title: "Loi sur les bourses d'études et de formation"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55973/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10541"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les bourses d'études et de formation
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 23 décembre 1992, et d'une
@@ -74,7 +74,9 @@ Définition
 Art. 4 1La bourse est une prestation périodique accordée à fonds perdu et
 destinée à permettre aux bénéficiaires d'entreprendre, de poursuivre ou de
 terminer des études ou un apprentissage.
-FO 1994 No 12
+o
+
+FO 1994 N 12
 
 1
 
@@ -82,8 +84,8 @@ FO 1994 No 12
 2
 
 En règle générale, elle est attribuée et renouvelée pour la durée d'une année,
-sur demande de l'ayant droit. Si ce dernier est mineur, l'accord du représentant
-légal est requis.
+sur demande de l'ayant droit. Si ce dernier est mineur, l'accord du
+représentant légal est requis.
 3
 
 La bourse peut être allouée pour la durée normale de formation, telle qu'elle
@@ -94,7 +96,9 @@ Section 2
 Des bénéficiaires
 Domicile
 
-Art. 51)
+1)
+
+Art. 5
 
 1
 
@@ -124,7 +128,12 @@ un partenariat enregistré fédéral ou cantonal.
 Situation
 financière
 
-Art. 62) 1L'attribution d'une bourse suppose que le requérant et sa famille ne
+2)
+
+1
+
+Art. 6
+L'attribution d'une bourse suppose que le requérant et sa famille ne
 disposent pas de ressources financières suffisantes pour subvenir seuls aux
 frais d'études et d'apprentissage.
 2
@@ -166,7 +175,9 @@ Art. 83) L'attribution des bourses d'études et d'apprentissage incombe à l'Eta
 
 Ecoles reconnues
 
-Art. 94)
+Art. 9
+
+4)
 
 1
 
@@ -197,8 +208,8 @@ Section 4
 De l'information
 Organisation
 
-Art. 116) Sont chargés d'informer, pendant et après la scolarité obligatoire, les
-élèves, étudiants et apprentis, ainsi que les autres intéressés, sur l'aide
+Art. 116) Sont chargés d'informer, pendant et après la scolarité obligatoire,
+les élèves, étudiants et apprentis, ainsi que les autres intéressés, sur l'aide
 financière qui peut leur être accordée dans leur formation:
 a) le département compétent qui veille à ce que cette information soit
 complète, générale et qui la coordonne au besoin;
@@ -221,6 +232,7 @@ Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 3
 
 418.10
+
 Section 5
 Du montant des bourses
 Barème
@@ -232,10 +244,12 @@ Section 6
 De la procédure
 Demande
 
-Art. 13 1Chaque demande de bourse d'études et d'apprentissage doit être
-présentée par écrit à l'autorité compétente. Elle doit être accompagnée de tous
-les documents requis et comporter toutes les indications nécessaires à son
-examen.
+1
+
+Art. 13 Chaque demande de bourse d'études et d'apprentissage doit être
+présentée par écrit à l'autorité compétente. Elle doit être accompagnée de
+tous les documents requis et comporter toutes les indications nécessaires à
+son examen.
 2
 
 Si le requérant est mineur ou interdit, la demande doit être contresignée par
@@ -251,18 +265,21 @@ Art. 147)
 
 1
 
-Enquête
-
-Art. 158) 1Les demandes de bourses d'études et d'apprentissage sont
-instruites sans délai.
-
 La demande doit être adressée au département compétent.
 
 2
 
 Les directions des écoles publiques peuvent se voir confier la tâche de
 recueillir les demandes de bourses.
+Enquête
 
+8)
+
+1
+
+Art. 15
+Les demandes de bourses d'études et d'apprentissage sont
+instruites sans délai.
 2
 
 Elles peuvent faire l'objet d'une enquête au cours de laquelle le requérant
@@ -311,26 +328,32 @@ Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 418.10
 Recours
 
-Art. 2010) Les décisions prises par le département compétent en matière de
+10)
+
+Art. 20
+Les décisions prises par le département compétent en matière de
 bourses d'études et d'apprentissage peuvent faire l'objet d'un recours au
-Tribunal administratif, selon la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197911).
+Tribunal cantonal, selon la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 197911).
 
 Section 7
 Des obligations du boursier
 Renseignements
 initiaux
 
-Art. 21 Tout requérant doit fournir, à la demande de l'autorité compétente, les
-renseignements nécessaires à l'attribution d'une bourse et à la fixation de son
-montant.
+Art. 21 Tout requérant doit fournir, à la demande de l'autorité compétente,
+les renseignements nécessaires à l'attribution d'une bourse et à la fixation de
+son montant.
 
 Avis de
 changement de
 situation
 
-Art. 22 1Tout changement dans la situation du bénéficiaire et de sa famille
+Art. 22 Tout changement dans la situation du bénéficiaire et de sa famille
 doit être annoncé à l'autorité compétente.
+
+1
+
 2
 
 Les faits nouveaux peuvent notamment concerner les études, l'état civil, le
@@ -363,7 +386,6 @@ cours;
 d) en cas de retard injustifié dans la présentation aux examens;
 e) en cas d'échec répété aux mêmes examens;
 f) en cas de rupture du contrat d'apprentissage.
-
 2
 
 Lorsque des prestations ont été touchées indûment, l'autorité compétente
@@ -376,17 +398,19 @@ Discrétion
 Art. 25 1Les membres des autorités et les fonctionnaires chargés de la
 gestion des dossiers de bourses sont tenus à la discrétion:
 a) sur les constatations faites dans l'exercice de leurs fonctions;
-b) sur les renseignements fournis par les requérants;
-c) sur les décisions et mesures prises.
 10)
-11)
 
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49) et L du 27 janvier 2010 (FO 2010 N° 5)
+er
+avec effet au 1 janvier 2011
+11)
 RSN 152.130
 
 5
 
 418.10
+b) sur les renseignements fournis par les requérants;
+c) sur les décisions et mesures prises.
 2
 
 Demeurent réservées les communications prévues par la présente loi.
@@ -450,17 +474,18 @@ familiales ou d'autres motifs reconnus.
 
 Modalités
 
+6
+
 Art. 32 1La bourse de reconversion professionnelle ne peut être accordée
 que pour une seule formation et pour autant que les frais inhérents à celle-ci
 ne soient pas couverts par une assurance.
+
+418.10
 2
 
 Pour le surplus, la procédure et les modalités de calcul relatives aux bourses
 d'étude et d'apprentissage sont applicables.
 
-6
-
-418.10
 CHAPITRE 5
 Des prêts d'études, d'apprentissage, de perfectionnement et de
 reconversion professionnels
@@ -521,7 +546,6 @@ Celui-ci décide de l'attribution des bourses et des prêts qui incombent à l'E
 selon les articles 9 et 33 de la présente loi.
 Art. 3815)
 Art. 3916)
-
 12)
 
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
@@ -530,13 +554,12 @@ Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 15)
 Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-16)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 13)
 
 7
 
 418.10
+
 CHAPITRE 7
 Répartition des charges
 Art. 4017)
@@ -551,9 +574,13 @@ subventions fédérales acquises.
 
 Prêts
 
-Art. 4219) Les prêts accordés par l'Etat en vertu de la présente loi sont
+Art. 42
+Les prêts accordés par l'Etat en vertu de la présente loi sont
 prélevés sur le fonds pour l'encouragement des études et de la formation
 professionnelle.
+
+19)
+
 Art. 4320)
 
 CHAPITRE 9
@@ -579,7 +606,8 @@ application des barèmes en vigueur.
 Les élèves de l'Ecole normale qui, avant l'entrée en vigueur de la présente loi,
 ont été mis au bénéfice de subsides particuliers pour les frais de
 déplacements, de repas ou de logement en vertu de l'article 31 de la loi sur la
-formation du personnel enseignant, du 18 décembre 198522), conserveront leur
+22)
+formation du personnel enseignant, du 18 décembre 1985 , conserveront leur
 droit à ces subsides jusqu'à la fin de leur formation, en application des
 barèmes en vigueur.
 3
@@ -588,11 +616,11 @@ Les élèves de l'Ecole d'ingénieurs du canton de Neuchâtel, ETS, Le Locle, qu
 avant l'entrée en vigueur de la présente loi, ont été mis au bénéfice de
 subsides particuliers pour les frais de déplacements, de repas ou de logement
 en vertu de l'article 36 de la loi sur la formation professionnelle, du 23 juin
-1981, conserveront leur droit à ces subsides jusqu'à la fin de leur formation, en
-application des barèmes en vigueur.
-17)
+16)
 
 Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+18)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 19)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
@@ -602,20 +630,29 @@ Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 22)
 RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
-18)
+17)
 
 8
 
 418.10
+1981, conserveront leur droit à ces subsides jusqu'à la fin de leur formation,
+en application des barèmes en vigueur.
+
 CHAPITRE 10
 Dispositions finales
 Dispositions
 abrogées
 
+Art. 45 Sont abrogés à partir de l'entrée en vigueur de la présente loi:
+
 Dispositions
 modifiées
 
-Art. 45 Sont abrogés à partir de l'entrée en vigueur de la présente loi:
+Art. 46 Les articles 31 et 32 de la loi sur la formation du personnel
+28)
+enseignant, du 18 décembre 1985 , sont abrogés et remplacés par les
+dispositions suivantes:
+
 – la loi sur les bourses d'études et d'apprentissage, du 24 février 196923);
 – le décret sur le fonds cantonal des apprentissages, du 29 juillet 189624),
 dont l'appellation a été modifiée par décision du 24 février 196925) en "fonds
@@ -623,23 +660,21 @@ pour l'encouragement du perfectionnement professionnel";
 – le décret sur le fonds pour l'encouragement des études, du 24 février
 196926);
 – l'article 36 de la loi sur la formation professionnelle, du 23 juin 198127).
-Art. 46 Les articles 31 et 32 de la loi sur la formation du personnel
-enseignant, du 18 décembre 198528), sont abrogés et remplacés par les
-dispositions suivantes:
-Art. 3129)
-Art. 3230)
 
+Art. 3129)
+30)
+Art. 32
 Entrée en vigueur
 
 Art. 47
+2
 
 1
 
 La présente loi est soumise au référendum facultatif.
+er
 
-2
-
-Elle entrera en vigueur avec effet au 1er août 1994.
+Elle entrera en vigueur avec effet au 1 août 1994.
 
 3
 
@@ -674,48 +709,48 @@ TABLE DES MATIERES
 Loi sur les bourses d'études et de formation
 CHAPITRE PREMIER
 Dispositions générales
-But ....................................................................................................
-Nature de l'aide ................................................................................
-Autres formes d'aide .........................................................................
+But ..................................................................................................
+Nature de l'aide ...............................................................................
+Autres formes d'aide .......................................................................
 CHAPITRE 2
 Des bourses d'études et d'apprentissage
 Section 1
-Définition .........................................................................................
+Définition .......................................................................................
 Section 2
 Des bénéficiaires
-Domicile ............................................................................................
-Situation financière ...........................................................................
-Aptitudes ..........................................................................................
+Domicile ..........................................................................................
+Situation financière .........................................................................
+Aptitudes .........................................................................................
 Section 3
 Des bourses cantonales et communales
-Principe ............................................................................................
-Ecoles reconnues .............................................................................
-Abrogé ..............................................................................................
+Principe ...........................................................................................
+Ecoles reconnues ...........................................................................
+Abrogé ............................................................................................
 Section 4
 De l'information
-Organisation .....................................................................................
+Organisation ...................................................................................
 Section 5
 Du montant des bourses
-Barème .............................................................................................
+Barème ...........................................................................................
 Section 6
 De la procédure
-Demande ..........................................................................................
-Autorité compétente .........................................................................
-Enquête ............................................................................................
-Décision ............................................................................................
-Plan de versement ............................................................................
-Modifications ....................................................................................
-Examen automatique ........................................................................
-Recours ............................................................................................
+Demande ........................................................................................
+Autorité compétente ........................................................................
+Enquête ..........................................................................................
+Décision ..........................................................................................
+Plan de versement ..........................................................................
+Modifications ...................................................................................
+Examen automatique ......................................................................
+Recours ..........................................................................................
 Section 7
 Des obligations du boursier
-Renseignements initiaux ..................................................................
-Avis de changement de situation ......................................................
-Rapport d'études ..............................................................................
-Refus de la bourse ou sanction ........................................................
+Renseignements initiaux .................................................................
+Avis de changement de situation ....................................................
+Rapport d'études .............................................................................
+Refus de la bourse ou sanction .......................................................
 Section 8
 Des obligations des autorités et des fonctionnaires
-Discrétion .........................................................................................
+Discrétion ........................................................................................
 10
 
 Article
@@ -754,43 +789,43 @@ Article
 25
 
 418.10
-Gratuité .............................................................................................
+Gratuité ...........................................................................................
 CHAPITRE 3
 Des bourses de perfectionnement
-Principe ............................................................................................
-Modalités ..........................................................................................
-Barème particulier ............................................................................
+Principe ...........................................................................................
+Modalités ........................................................................................
+Barème particulier ...........................................................................
 CHAPITRE 4
 Des bourses de reconversion professionnelle
-Principe ............................................................................................
-Définition ..........................................................................................
-Modalités ..........................................................................................
+Principe ...........................................................................................
+Définition .........................................................................................
+Modalités ........................................................................................
 CHAPITRE 5
 Des prêts d'études, d'apprentissage, de perfectionnement et de
 reconversion professionnels
-Bénéficiaires .....................................................................................
-Modalités ..........................................................................................
-Remboursement ...............................................................................
+Bénéficiaires ...................................................................................
+Modalités ........................................................................................
+Remboursement .............................................................................
 CHAPITRE 6
 De l'organisation de l'office des bourses
-Office de bourse ...............................................................................
-Département compétent ...................................................................
-Abrogés ............................................................................................
+Office de bourse .............................................................................
+Département compétent .................................................................
+Abrogés ..........................................................................................
 CHAPITRE 7
 Répartition des charges
-Abrogé ..............................................................................................
+Abrogé ............................................................................................
 CHAPITRE 8
 Couverture des charges
-Bourses ............................................................................................
-Prêts .................................................................................................
-Abrogé ..............................................................................................
+Bourses ...........................................................................................
+Prêts ...............................................................................................
+Abrogé ............................................................................................
 CHAPITRE 9
 Dispositions transitoires
 CHAPITRE 10
 Dispositions finales
-Dispositions abrogées ......................................................................
-Dispositions modifiées ......................................................................
-Entrée en vigueur .............................................................................
+Dispositions abrogées .....................................................................
+Dispositions modifiées ....................................................................
+Entrée en vigueur ............................................................................
 
 26
 
