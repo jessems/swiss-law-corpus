@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.133"
 title: "Verordnung über die Prüfungen für Notare und urkundsberechtigte Gemeindeschreiber"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2155/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/766"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Prüfungen für Notare und urkundsberechtigte
 Gemeindeschreiber
-Vom 14. Juni 1982 (Stand 1. Januar 2009)
+Vom 14. Juni 1982 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 12 der Notariatsordnung vom 28. Dezember 1911 1),
@@ -23,18 +23,12 @@ beschliesst:
 1. Organisation
 § 1
 1
-Die Notariatskommission wählt auf eine Amtsdauer von vier Jahren zwei
-Prüfungskommissionen, die eine zur Prüfung der Notare (Notariatsprüfungskommission), die andere zur Prüfung der urkundsberechtigten
-Gemeindeschreiber (Gemeindeschreiberprüfungskommission).
+Die Notariatskommission wählt auf eine Amtsdauer von vier Jahren zwei Prüfungskommissionen, die eine zur Prüfung der Notare (Notariatsprüfungskommission), die andere zur Prüfung der urkundsberechtigten Gemeindeschreiber (Gemeindeschreiberprüfungskommission).
 § 2
 Die Prüfungskommissionen setzen sich aus drei Mitgliedern der Notariatskommission und zwei weiteren Experten zusammen.
 2
 Der Notariatsprüfungskommission müssen ein praktizierender Notar und ein
-Grundbuchverwalter,
-der
-Gemeindeschreiberprüfungskommission
-ein
-praktizierender urkundsberechtigter Gemeindeschreiber und ein Grundbuchverwalter angehören.
+Grundbuchverwalter, der Gemeindeschreiberprüfungskommission ein praktizierender urkundsberechtigter Gemeindeschreiber und ein Grundbuchverwalter angehören.
 1
 
 § 3
@@ -47,6 +41,7 @@ Die Notariatskommission wählt die Präsidenten der Prüfungskommissionen. Im
 
 SAR 295.110
 
+* Änderungstabellen am Schluss des Erlasses
 AGS Bd. 10 S. 673
 
 1
@@ -56,12 +51,12 @@ AGS Bd. 10 S. 673
 1
 Bei Bedarf ernennen die Präsidenten der Prüfungskommissionen Ersatzexperten, in
 der Regel Mitglieder der anderen Prüfungskommission.
-§ 5 1)
+§ 5*
 § 6
 1
 In der Regel finden jährlich zwei Prüfungen statt.
 § 7
-Das Departement Volkswirtschaft und Inneres 2)
+Das Departement Volkswirtschaft und Inneres *
 a)
 führt das Sekretariat der Prüfungskommissionen,
 b)
@@ -76,32 +71,20 @@ e)
 eröffnet die Prüfungsergebnisse und
 f)
 bewahrt die Prüfungsakten auf.
+
 1
 
 2. Zulassung
 § 8
 1
-Die Bewerber haben in der schriftlichen Anmeldung ihren Bildungsgang
-(Schulbildung, praktische und theoretische Vorbildung) genau anzugeben und die
-entsprechenden Zeugnisse und Ausweise im Original oder in beglaubigter Kopie
-beizulegen.
+Die Bewerber haben in der schriftlichen Anmeldung ihren Bildungsgang (Schulbildung, praktische und theoretische Vorbildung) genau anzugeben und die entsprechenden Zeugnisse und Ausweise im Original oder in beglaubigter Kopie beizulegen.
 § 9
 Der Präsident der zuständigen Prüfungskommission prüft die Anmeldeakten und
 überweist diese mit Bericht und Antrag der Notariatskommission zum Entscheid.
 
 1
 
-1)
-
-2)
-
 2
-
-Aufgehoben durch § 3 Abs. 1 der Verordnung über Prüfungsentschädigungen vom
-20. Dezember 2000, in Kraft seit 1. April 2001 (AGS 2001 S. 6).
-Fassung des Einleitungssatzes gemäss Ziff. 27 der Verordnung 1 über die Umsetzung der
-Regierungsreform vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005
-S. 372).
 
 295.133
 3. Gegenstand der Prüfung
@@ -110,24 +93,14 @@ S. 372).
 1
 Die Prüfung umfasst:
 1.
-Grundzüge des öffentlichen Rechts (Bundesverfassung, Aargauische
-Kantonsverfassung,
-Gemeinderecht,
-Steuerrecht,
-Aargauisches
-Verwaltungsrecht),
+Grundzüge des öffentlichen Rechts (Bundesverfassung, Aargauische Kantonsverfassung, Gemeinderecht, Steuerrecht, Aargauisches Verwaltungsrecht),
 2.
-Privatrecht (Schweizerisches Zivilgesetzbuch und Obligationenrecht mit
-Ergänzungs- und Ausführungserlassen, Aargauische Einführungserlasse
-hiezu),
+Privatrecht (Schweizerisches Zivilgesetzbuch und Obligationenrecht mit Ergänzungs- und Ausführungserlassen, Aargauische Einführungserlasse hiezu),
 3.
 Grundbuch- und Beurkundungsrecht,
-4.
-Grundzüge des aargauischen Zivilprozessrechtes (Organisation und
-Verfahren),
+4. * Grundzüge des Zivilprozessrechts (Organisation und Verfahren),
 5.
-Schuldbetreibungs- und Konkursrecht (Bundesgesetz und Aargauisches
-Einführungsgesetz),
+Schuldbetreibungs- und Konkursrecht (Bundesgesetz und Aargauisches Einführungsgesetz),
 6.
 Abfassung notarieller Akte.
 § 11
@@ -136,8 +109,7 @@ a)
 einen schriftlichen Teil von zwei ganzen Tagen zur Abfassung notarieller
 Akte unter Aufsicht,
 b)
-einen schriftlichen Teil von zwei ganzen Tagen zur Lösung theoretischer
-Aufgaben unter Aufsicht,
+einen schriftlichen Teil von zwei ganzen Tagen zur Lösung theoretischer Aufgaben unter Aufsicht,
 c)
 einen öffentlichen mündlichen Teil von zwei bis drei Stunden.
 
@@ -154,28 +126,20 @@ schriftliche Teilprüfung (§ 11 lit. a).
 1
 Die Prüfung umfasst:
 1.
-Grundzüge des öffentlichen Rechts (Bundesverfassung, Aargauische
-Kantonsverfassung, Gemeinderecht, Aargauisches Verwaltungsrecht),
+Grundzüge des öffentlichen Rechts (Bundesverfassung, Aargauische Kantonsverfassung, Gemeinderecht, Aargauisches Verwaltungsrecht),
+2.
+Privatrecht (Schweizerisches Zivilgesetzbuch mit Ergänzungs- und Ausführungserlassen und aargauischen Einführungserlassen; vom Obligationenrecht:
+allgemeiner Teil, Kauf, Tausch, Schenkung, Miete und Pacht, Bürgschaft und
+die übrigen Titel in den Grundzügen),
 
 3
 
 295.133
-2.
-
 3.
 4.
 
-Privatrecht (Schweizerisches Zivilgesetzbuch mit Ergänzungs- und
-Ausführungserlassen
-und
-aargauischen
-Einführungserlassen;
-vom
-Obligationenrecht: allgemeiner Teil, Kauf, Tausch, Schenkung, Miete und
-Pacht, Bürgschaft und die übrigen Titel in den Grundzügen),
 Grundbuch- und Beurkundungsrecht,
-Abfassung von Urkunden, zu deren Beurkundung urkundsberechtigte
-Gemeindeschreiber befugt sind.
+Abfassung von Urkunden, zu deren Beurkundung urkundsberechtigte Gemeindeschreiber befugt sind.
 
 § 14
 Die Prüfung gliedert sich in
@@ -183,8 +147,7 @@ a)
 einen schriftlichen Teil von einem und einem halben Tag zur Abfassung von
 Urkunden unter Aufsicht,
 b)
-einen schriftlichen Teil von einem und einem halben Tag zur Lösung
-theoretischer Aufgaben unter Aufsicht,
+einen schriftlichen Teil von einem und einem halben Tag zur Lösung theoretischer Aufgaben unter Aufsicht,
 c)
 einen öffentlichen mündlichen Teil von zwei bis drei Stunden.
 
@@ -193,8 +156,7 @@ einen öffentlichen mündlichen Teil von zwei bis drei Stunden.
 4. Verfahren
 § 15
 1
-Die Bewerber legen die drei Teilprüfungen in der in § 11 bzw. in § 14
-festgehaltenen Reihenfolge ab.
+Die Bewerber legen die drei Teilprüfungen in der in § 11 bzw. in § 14 festgehaltenen Reihenfolge ab.
 2
 Die zuständige Prüfungskommission beurteilt jede Teilprüfung für sich.
 § 16
@@ -206,12 +168,10 @@ Ist auch die dritte Teilprüfung bestanden, so ist die Gesamtprüfung bestanden.
 1
 
 § 17
-Eine nicht bestandene Teilprüfung ist in der Regel anlässlich der folgenden
-Prüfung (§ 6) zu wiederholen.
+Eine nicht bestandene Teilprüfung ist in der Regel anlässlich der folgenden Prüfung (§ 6) zu wiederholen.
 2
 Ist eine Teilprüfung zum dritten Mal nicht bestanden, so ist die Gesamtprüfung
-nicht bestanden und eine erneute Zulassung des Bewerbers zur Prüfung
-ausgeschlossen.
+nicht bestanden und eine erneute Zulassung des Bewerbers zur Prüfung ausgeschlossen.
 1
 
 4
@@ -220,8 +180,7 @@ ausgeschlossen.
 
 § 18
 1
-Die schriftlichen Arbeiten und die mündlichen Leistungen werden wie folgt
-bewertet:
+Die schriftlichen Arbeiten und die mündlichen Leistungen werden wie folgt bewertet:
 Note
 
 Leistung
@@ -252,93 +211,59 @@ unbrauchbar
 
 § 19
 1
-Eine Teilprüfung gilt als bestanden, wenn die Durchschnittsnote den Wert 4
-erreicht. Dabei sind die schriftlichen Arbeiten entsprechend ihrer Dauer zu
-gewichten.
+Eine Teilprüfung gilt als bestanden, wenn die Durchschnittsnote den Wert 4 erreicht. Dabei sind die schriftlichen Arbeiten entsprechend ihrer Dauer zu gewichten.
 2
-Unabhängig von der Durchschnittsnote gilt jedoch eine Teilprüfung nicht als
-bestanden, wenn eine Note 1 oder zwei Noten 2 vorkommen.
-§ 20 1)
-Gegen Entscheide der Prüfungskommissionen betreffend Nichtbestehen einer
-Teilprüfung oder der Gesamtprüfung kann innert 30 Tagen beim Regierungsrat
-Beschwerde geführt werden.
-
+Unabhängig von der Durchschnittsnote gilt jedoch eine Teilprüfung nicht als bestanden, wenn eine Note 1 oder zwei Noten 2 vorkommen.
+§ 20 *
+Gegen Entscheide der Prüfungskommissionen betreffend Nichtbestehen einer Teilprüfung oder der Gesamtprüfung kann innert 30 Tagen beim Regierungsrat Beschwerde geführt werden.
 1
 
 5. Diplom und Berufsausübungsbewilligung
 § 21
 1
-Die Notariatskommission stellt dem Bewerber nach bestandener Prüfung das
-entsprechende Diplom aus.
+Die Notariatskommission stellt dem Bewerber nach bestandener Prüfung das entsprechende Diplom aus.
 § 22
 Der Regierungsrat erteilt die Berufsausübungsbewilligung.
 
 1
 
-1)
-
-Fassung gemäss Ziff. 10. der Verordnung über die Anpassung der kantonalen
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
-1. Januar 2009 (AGS 2008 S. 456).
-
 5
 
 295.133
-§ 23 1)
+§ 23 *
 1
 Wer den Beruf des Notars ausüben will, hat dem Departement Volkswirtschaft und
 Inneres zuhanden des Regierungsrates das entsprechende Gesuch einzureichen unter
 Vorlage der Ausweise über bestandene Prüfung und Kautionierung.
 § 24
 1
-Wer als urkundsberechtigter Gemeindeschreiber tätig werden will, hat beim
-zuständigen Bezirksamt das entsprechende Gesuch einzureichen unter Vorlage der
-Ausweise über bestandene Prüfung und Wahl als urkundsberechtigter
-Gemeindeschreiber bzw. Urkundsperson gemäss § 3 Abs. 2 des Einführungsgesetzes
-zum Schweizerischen Zivilgesetzbuch.
+Wer als urkundsberechtigter Gemeindeschreiber tätig werden will, hat beim zuständigen Bezirksamt das entsprechende Gesuch einzureichen unter Vorlage der
+Ausweise über bestandene Prüfung und Wahl als urkundsberechtigter Gemeindeschreiber bzw. Urkundsperson gemäss § 3 Abs. 2 des Einführungsgesetzes zum
+Schweizerischen Zivilgesetzbuch.
 2
 Die vom Bezirksamt geprüften Akten werden nach Erlegung der Kaution an das
-Departement Volkswirtschaft und Inneres zuhanden des Regierungsrates
-weitergeleitet. 2)
+Departement Volkswirtschaft und Inneres zuhanden des Regierungsrates weitergeleitet. *
 § 25
-1
-Die Inpflichtnahme des Notars durch den Regierungsrat und diejenige des
-urkundsberechtigten Gemeindeschreibers durch das zuständige Bezirksamt darf erst
+Die Inpflichtnahme des Notars durch den Regierungsrat und diejenige des urkundsberechtigten Gemeindeschreibers durch das zuständige Bezirksamt darf erst
 im Anschluss an die Erteilung der Berufsausübungsbewilligung erfolgen.
+
+1
 
 6. Gebühren
 § 26
 1
-Die Notariatskommission erhebt für ihren Entscheid über die Zulassung zur
-Prüfung je nach Aufwand eine Gebühr zwischen Fr. 100.– und Fr. 200.–.
+Die Notariatskommission erhebt für ihren Entscheid über die Zulassung zur Prüfung je nach Aufwand eine Gebühr zwischen Fr. 100.– und Fr. 200.–.
 § 27
 Die Prüfungsgebühren betragen pro Teilprüfung der Notariatsprüfung Fr. 450.–
-und pro Teilprüfung der Gemeindeschreiberprüfung Fr. 360.–. 3)
+und pro Teilprüfung der Gemeindeschreiberprüfung Fr. 360.–. *
 2
 Die Gebühren für alle drei Teilprüfungen sind vor Beginn der ersten Teilprüfung
 zu entrichten.
 3
 Für die Wiederholung von Teilprüfungen gelten die Gebühren gemäss Absatz 1.
-Vorausbezahlte Gebühren für nicht absolvierte Teilprüfungen werden
-zurückerstattet.
+Vorausbezahlte Gebühren für nicht absolvierte Teilprüfungen werden zurückerstattet.
 1
 
-1)
-
-2)
-
-3)
-
-6
-
-Fassung gemäss Ziff. 27 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 372).
-Fassung gemäss Ziff. 27 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 372).
-Fassung gemäss Verordnung vom 1. Juni 1992 in Kraft seit 1. Juli 1992 (AGS Bd. 14
-S. 81).
-
-295.133
 § 28
 1
 Bei der erstmaligen Erteilung der Berufsausübungsbewilligung beträgt die Gebühr
@@ -346,7 +271,9 @@ für Notare Fr. 400.– und für urkundsberechtigte Gemeindeschreiber Fr. 300.�
 2
 Bei der Wiedererteilung der Berufsausübungsbewilligung beträgt die Gebühr für
 Notare Fr. 200.– und für urkundsberechtigte Gemeindeschreiber Fr. 150.–.
+6
 
+295.133
 7. Schlussbestimmungen
 § 29
 1
@@ -373,3 +300,103 @@ SIEBER
 AGS Bd. 2 S. 422; Bd. 5 S. 224; Bd. 7 S. 503
 
 7
+
+295.133
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+01.06.1992
+20.12.2000
+10.08.2005
+10.08.2005
+10.08.2005
+21.05.2008
+23.06.2010
+
+8
+
+Inkrafttreten
+01.07.1992
+01.04.2001
+01.09.2005
+01.09.2005
+01.09.2005
+01.01.2009
+01.01.2011
+
+Element
+§ 27 Abs. 1
+§5
+§ 7 Abs. 1
+§ 23
+§ 24 Abs. 2
+§ 20
+§ 10 Abs. 1, lit. 4.
+
+Änderung
+geändert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+
+AGS Fundstelle
+AGS Bd. 14 S. 81
+AGS 2001 S. 6
+AGS 2005 S. 372
+AGS 2005 S. 372
+AGS 2005 S. 372
+AGS 2008 S. 456
+AGS 2010/5-11
+
+295.133
+
+Änderungstabelle - Nach Paragraph
+Element
+§5
+§ 7 Abs. 1
+§ 10 Abs. 1, lit. 4.
+§ 20
+§ 23
+§ 24 Abs. 2
+§ 27 Abs. 1
+
+Beschluss
+20.12.2000
+10.08.2005
+23.06.2010
+21.05.2008
+10.08.2005
+10.08.2005
+01.06.1992
+
+Inkrafttreten
+01.04.2001
+01.09.2005
+01.01.2011
+01.01.2009
+01.09.2005
+01.09.2005
+01.07.1992
+
+Änderung
+aufgehoben
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2001 S. 6
+AGS 2005 S. 372
+AGS 2010/5-11
+AGS 2008 S. 456
+AGS 2005 S. 372
+AGS 2005 S. 372
+AGS Bd. 14 S. 81
+
+9
