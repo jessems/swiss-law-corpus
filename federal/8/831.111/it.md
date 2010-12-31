@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordinanza del 26 maggio 1961 concernente l'assicurazione facoltativa per la vecchiaia, i superstiti e l'invalidità (OAF)"
 short: "OAF"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.111
 
 (OAF)1
-del 26 maggio 1961 (Stato 1° gennaio 2009)
+del 26 maggio 1961 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -64,7 +64,7 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 200
 (RU 2000 2828).
 8
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 1359). Vedi tuttavia le disp. fin di detta modifica alla fine del presente testo.
+(RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
 
 1
 
@@ -114,35 +114,39 @@ Condizioni
 dizioni di cui all’articolo 2 capoverso 1 LAVS, comprese le persone che sono assoggettate all’assicurazione obbligatoria per una parte del loro reddito.
 2 …13
 
-9
-10
-11
-12
-13
-
-2
-
-Abrogato dal n. I dell’O del 16 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 1359).
-Vedi tuttavia le disp. fin di detta modifica alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 1359). Vedi tuttavia le disp. fin di detta modifica alla fine del presente testo.
-Abrogato dal n. III dell’O dell’11 ott. 1972 (RU 1972 2338).
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001
-(RU 2000 2828).
-Introdotto dal n. I dell’O del 7 apr. 2004 (RU 2004 2027). Abrogato dal n. II 1 dell’O del
-2 nov. 2005, con effetto dal 1° apr. 2006 (RU 2006 923).
-
-Assicurazione facoltativa degli Svizzeri dell’estero. OAF
-
 Art. 814
-
-831.111
 
 Termini e modalità
 
 1 La dichiarazione di partecipazione deve essere inoltrata per scritto alla Cassa di
 
 compensazione o sussidiariamente alla competente rappresentanza all’estero entro
+
+9
+10
+11
+12
+13
+14
+
+2
+
+Abrogato dal n. I dell’O del 16 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 1359).
+Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
+Abrogato dal n. III dell’O dell’11 ott. 1972 (RU 1972 2338).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001
+(RU 2000 2828).
+Introdotto dal n. I dell’O del 7 apr. 2004 (RU 2004 2027). Abrogato dal n. II 1 dell’O del
+2 nov. 2005, con effetto dal 1° apr. 2006 (RU 2006 923).
+Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001
+(RU 2000 2828).
+
+Assicurazione facoltativa degli Svizzeri dell’estero. OAF
+
+831.111
+
 un anno dall’uscita dall’assicurazione obbligatoria. Alla scadenza di tale termine, la
 partecipazione all’assicurazione facoltativa non è più possibile.15
 2 L’assicurazione inizia con l’uscita dall’assicurazione obbligatoria.
@@ -170,14 +174,6 @@ Esclusione
 
 1 Sono esclusi dall’assicurazione facoltativa gli assicurati:
 
-14
-15
-16
-17
-18
-19
-20
-
 a.
 
 che non versano la totalità dei contributi dovuti entro il 31 dicembre
@@ -189,8 +185,21 @@ che non pagano gli interessi di mora (art. 18) entro il 31 dicembre dell’anno
 successivo a quello in cui ne è stato fissato l’importo mediante una decisione
 passata in giudicato;
 
-Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° apr. 2001
-(RU 2000 2828).
+c.
+
+che non inoltrano i giustificativi richiesti entro il 31 dicembre dell’anno che
+segue l’anno contributivo.21
+
+2 Prima della scadenza del termine, la Cassa di compensazione notifica per racco-
+
+mandata all’assicurato una diffida con la comminatoria dell’esclusione. Tale com15
+16
+17
+18
+19
+20
+21
+
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 1359).
 Abrogato dal n. I dell’O del 29 nov. 1995 (RU 1996 686).
@@ -201,20 +210,16 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 200
 (RU 2000 2828).
 Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964
 (RU 1964 329).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
 
 3
 
 831.111
-c.
 
 Assicurazione per la vecchiaia e per i superstiti
 
-che non inoltrano i giustificativi richiesti entro il 31 dicembre dell’anno che
-segue l’anno contributivo.21
-
-2 Prima della scadenza del termine, la Cassa di compensazione notifica per racco-
-
-mandata all’assicurato una diffida con la comminatoria dell’esclusione. Tale comminatoria può essere inviata con l’intimazione di cui all’articolo 17 capoverso 2
+minatoria può essere inviata con l’intimazione di cui all’articolo 17 capoverso 2
 secondo periodo.22
 3 L’esclusione ha effetto retroattivo al primo giorno dell’anno per cui non sono stati
 
@@ -239,7 +244,6 @@ cessa alla fine del mese nel quale le donne compiono 64 e gli uomini 65 anni.26
 buti dal 1° gennaio successivo al compimento del 20° anno; l’obbligo di contribuzione cessa alla fine del mese nel quale le donne compiono 64 e gli uomini 65 anni.27
 3 Sono reputati aver pagato contributi propri, a condizione che il coniuge abbia versato contributi pari almeno al doppio del contributo minimo di cui all’articolo 13b:
 
-21
 22
 23
 24
@@ -258,8 +262,6 @@ b.
 gli assicurati che collaborano nell’azienda del coniuge, se non percepiscono
 un salario in contanti.
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 1359). Vedi tuttavia le disp. fin di detta modifica alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2828).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
@@ -283,29 +285,28 @@ Aliquota di contribuzione per l’AVS/AI
 
 contributi degli assicurati che esercitano un’attività lucrativa ammontano al
 9,8 per cento del reddito determinante. Gli assicurati devono versare almeno il
-contributo minimo di 892 franchi annui.
+contributo minimo di 904 franchi annui.
 
 2 Gli assicurati che non esercitano un’attività lucrativa pagano, sulla base della loro
 
-sostanza e del reddito conseguito in forma di rendite, un contributo compreso fra 892
+sostanza e del reddito conseguito in forma di rendite, un contributo compreso fra 904
 e 9800 franchi annui. Il contributo è calcolato nel modo seguente:
-Sostanza o reddito annuo conseguito in forma di
-rendite moltiplicato per 20
+Sostanza o reddito annuo conseguito in forma
+di rendita moltiplicato per 20
 
 Contributo annuo
-(AVS+AI)
+
+Franchi
+
+Franchi
 
 Supplemento per ogni 50 000 franchi
-ulteriori di sostanza o di reddito in forma
-di rendite moltiplicato per 20
+ulteriori di sostanza o di reddito
+conseguito in forma di rendita
+moltiplicato per 20
+Franchi
 
-fr.
-
-fr.
-
-fr.
-
-892
+904
 980
 3332
 9800
@@ -347,7 +348,7 @@ Cassa di compensazione.
 31
 
 Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2828). Nuovo testo giusta il n. I
-dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4719).
+dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4581).
 Abrogato dal n. I dell’O del 18 ott. 2000 (RU 2000 2828).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 1359).
@@ -486,7 +487,7 @@ Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 1359).
 Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2828).
-RS 831.143.41
+[RU 1972 2290. RU 2009 5333 art. 2]. Vedi ora: l’O del 21 ott. 2009 (RS 831.143.41).
 Nuovo testo giusta il n. IV del DCF del 15 gen. 1968 (RU 1968 43).
 Nuovo testo giusta il n. IV del DCF del 15 gen. 1968 (RU 1968 43).
 
@@ -545,7 +546,7 @@ Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986
 (RU 1985 922).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 1359). Vedi tuttavia le disp. fin di detta modifica alla fine del presente testo.
+(RU 2007 1359). Vedi tuttavia le disp. fin di detta mod. alla fine del presente testo.
 Abrogato dal n. I dell’O del 18 ott. 2000 (RU 2000 2828).
 Abrogati dal n. I dell’O del 18 ott. 2000 (RU 2000 2828).
 
