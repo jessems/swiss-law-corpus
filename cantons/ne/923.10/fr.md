@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "923.10"
 title: "Loi sur la faune aquatique"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/55594/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10475"
 format: "pdf"
 ---
@@ -15,14 +15,16 @@ août
 1996
 
 Loi
-sur la faune aquatique (FLAq)
+sur la faune aquatique (LFAq)
 
 Etat au
 er
-1 janvier 2008
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la pêche, du 21 juin 19911);
+1)
+
+vu la loi fédérale sur la pêche, du 21 juin 1991 ;
 sur la proposition du Conseil d'Etat, du 20 mai 1996,
 décrète:
 
@@ -70,7 +72,9 @@ régis par:
 a) le concordat intercantonal sur la pêche, du 24 avril 19682);
 b) le concordat sur la pêche dans le lac de Neuchâtel, du 21 mars 19803);
 
-FO 1996 No 66
+o
+
+FO 1996 N 66
 1)
 RS 923.0
 2)
@@ -113,10 +117,10 @@ c) sur les repeuplements des eaux du canton.
 Elle propose en outre les mesures qui lui paraissent nécessaires.
 
 Définitions
-Art. 4
-a) faune aquatique
+a) faune
+aquatique
 
-Par faune aquatique, on entend l'ensemble des espèces animales
+Art. 4 Par faune aquatique, on entend l'ensemble des espèces animales
 vivant à l'état sauvage dans les cours d'eau, les lacs et les étangs du canton, y
 compris le lac de Neuchâtel et les eaux frontières.
 
@@ -133,7 +137,6 @@ et menacées
 
 Le Conseil d'Etat établit la liste des espèces indigènes de poissons et
 d'écrevisses.
-
 2
 
 Il désigne les espèces animales appartenant à la faune aquatique qui sont
@@ -174,11 +177,12 @@ protection
 
 Art. 8 1Le Conseil d'Etat fixe le début et la fin des périodes de protection
 prévues à l'article premier de l'ordonnance relative à la loi fédérale sur la
-pêche (OFLP), du 24 novembre 19935).
+5)
+pêche (OFLP), du 24 novembre 1993 .
 2
 
-Il peut en étendre la durée et prévoir de telles périodes pour d'autres espèces.
-
+Il peut en étendre la durée et prévoir de telles périodes pour d'autres
+espèces.
 3
 
 Il est tenu de le faire lorsque le maintien de l'exploitation à long terme des
@@ -221,7 +225,9 @@ Les compétences de la Confédération en la matière demeurent réservées.
 
 Repeuplements
 
-Art. 12 1Le département désigné par le Conseil d'Etat peut autoriser des
+1
+
+Art. 12 Le département désigné par le Conseil d'Etat peut autoriser des
 mesures de repeuplement destinées à renforcer ou à recréer des populations
 de poissons ou d'écrevisses, en particulier celles qui sont menacées ou ont
 disparu.
@@ -244,7 +250,6 @@ Mesures
 conservatoires
 
 Art. 13
-
 5)
 
 1
@@ -302,15 +307,17 @@ Selon les circonstances, ces mesures seront limitées dans l'espace et dans le
 temps.
 Circulation
 
-Art. 17 1Sauf autorisation spéciale de l'autorité désignée par le Conseil d'Etat,
-il est interdit d'entrer dans le lit d'un cours d'eau, un lac ou un étang au moyen
-d'un véhicule à moteur non destiné à la navigation.
+Art. 17 1Sauf autorisation spéciale de l'autorité désignée par le Conseil
+d'Etat, il est interdit d'entrer dans le lit d'un cours d'eau, un lac ou un étang au
+moyen d'un véhicule à moteur non destiné à la navigation.
 2
 
 Le franchissement d'un cours
 perpendiculairement à la rive.
 Animaux
 domestiques
+
+7)
 
 d'eau
 
@@ -324,24 +331,33 @@ admis
 
 que
 
-Art. 18 1Il est interdit de laisser errer des animaux domestiques dans les
+1
+
+Art. 18
+Il est interdit de laisser errer des animaux domestiques dans les
 cours d'eau, les lacs et les étangs.
 2
 
 En cas de contravention, les animaux peuvent être capturés et retenus aux
-frais de leur propriétaire. Ils sont au besoin confisqués et vendus au profit de
-l'Etat.
+frais de leur propriétaire.
+3
+
+Ces animaux sont séquestrés et, au besoin, confisqués.
+
 Autres dispositions Art. 19
 
 Les dispositions de la loi sur la protection de la nature, du 22 juin
-19947), sont applicables pour le surplus.
+19948), sont applicables pour le surplus.
 
 6)
 7)
+8)
 
 4
 
 RS 814.20
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RSN 461.10
 
 923.10
@@ -351,7 +367,7 @@ Section 1: Droit de pêche
 Régime
 
 Art. 20 1Le droit de pêche dans l'ensemble des eaux de l'Etat, au sens de la
-loi sur les eaux, du 24 mars 19538), constitue une régale de l'Etat qui ne peut
+loi sur les eaux, du 24 mars 19539), constitue une régale de l'Etat qui ne peut
 être affermée.
 2
 
@@ -391,8 +407,8 @@ Art. 25
 Ne peuvent obtenir un permis de pêche les personnes qui:
 
 a) n'ont pas atteint l'âge de 12 ans révolus;
-b) sont privées du droit de pêche en vertu d'une décision prise par une autorité
-administrative ou judiciaire suisse;
+b) sont privées du droit de pêche en vertu d'une décision prise par une
+autorité administrative ou judiciaire suisse;
 c) n'ont pas retourné, dûment rempli et signé, leur carnet de contrôle de la
 pêche de l'année précédente, bien qu'ayant reçu de l'autorité compétente
 un avertissement donné au moins quinze jours à l'avance.
@@ -416,7 +432,7 @@ personne qui les accompagne.
 Au bord des lacs des Taillères, des Brenets et de Moron, ils peuvent
 cependant pêcher, seuls, le poisson blanc avec le matériel autorisé.
 
-8)
+9)
 
 RSN 731.101
 
@@ -449,11 +465,11 @@ Art. 28
 Le prix des permis est le suivant:
 Fr.
 
-a) permis annuel .............................................................................
-b permis mensuel ..........................................................................
-c) permis hebdomadaire .................................................................
-d) permis journalier .........................................................................
-e) permis de 10 jours à la carte ......................................................
+a) permis annuel ............................................................................
+b permis mensuel .........................................................................
+c) permis hebdomadaire ................................................................
+d) permis journalier ........................................................................
+e) permis de 10 jours à la carte .....................................................
 
 150.–
 75.–
@@ -479,7 +495,9 @@ pour cent.
 Retrait
 a) motifs
 
-Art. 29 1Le permis de pêche est retiré lorsque les conditions de son octroi ne
+1
+
+Art. 29 Le permis de pêche est retiré lorsque les conditions de son octroi ne
 sont plus remplies ou qu'il survient un motif de refus.
 2
 
@@ -508,8 +526,8 @@ Le permis et le droit de pêche sont retirés pour une durée d'un à cinq
 
 La durée du retrait est de trois ans au minimum:
 
-a) en cas d'atteinte ou de mise en danger intentionnelle de l'intégrité corporelle
-des personnes;
+a) en cas d'atteinte ou de mise en danger intentionnelle de l'intégrité
+corporelle des personnes;
 b) en cas de violation grave des dispositions régissant l'exercice de la pêche;
 
 6
@@ -527,10 +545,15 @@ Dans les cas de très peu de gravité, le retrait du permis peut être remplacé
 par un avertissement.
 Poursuite pénale
 
-Art. 31 1En cas de poursuite pénale pour une infraction en relation avec
+10)
+
+1
+
+Art. 31
+En cas de poursuite pénale pour une infraction en relation avec
 l'exercice de la pêche, toute décision concernant l'octroi ou le retrait du permis
 ou du droit de pêche est différée jusqu'au prononcé définitif de l'autorité
-judiciaire.
+pénale.
 2
 
 Sont réservés les cas où le retrait du permis et du droit de pêche s'impose
@@ -545,15 +568,13 @@ présenter sur réquisition d'un agent chargé de la police de la pêche, d'un a
 pêcheur ou du propriétaire ou ayant droit du bien-fonds sur lequel ils pêchent
 ou passent.
 
-Carnet de contrôle
-
-Art. 33
-officiel.
+Carnet de contrôle Art. 33
 
 1
 
 Nul ne peut pêcher sans être porteur de son carnet de contrôle
 
+officiel.
 2
 
 Chaque pêcheur est tenu:
@@ -569,8 +590,7 @@ Droit de circulation Art. 34
 Le droit de passage des pêcheurs le long des rives des eaux de
 l'Etat s'exerce conformément aux dispositions de la loi d'introduction de la loi
 fédérale sur les chemins pour piétons et les chemins de randonnée pédestre,
-du 25 janvier 19899), et de la loi sur les eaux, du 24 mars 195310).
-
+du 25 janvier 198911), et de la loi sur les eaux, du 24 mars 195312).
 2
 
 Les pêcheurs ont le droit de pêcher là où ils ont le droit de passer.
@@ -598,11 +618,15 @@ c) durant les périodes de protection (art. 8).
 
 Les dispositions des concordats sont en outre réservées.
 
-9)
 10)
 
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RSN 701.6
+12)
 RSN 731.101
+11)
 
 7
 
@@ -668,35 +692,33 @@ Celle-ci peut accorder des dérogations aux dispositions légales et
 réglementaires en vigueur, à condition que ces dérogations ne mettent pas en
 péril des espèces d'animaux ou de plantes, ou leur espace vital.
 
+8
+
+923.10
 CHAPITRE 4
 Surveillance
-Agents chargés de Art. 4111) Ont qualité d'agents chargés de la police de la pêche:
+Agents chargés de Art. 4113) Ont qualité d'agents chargés de la police de la pêche:
 la police de la
 pêche
 a) le chef de l’unité administrative responsable de la faune et les gardes-faune
 a) en général
 permanents;
 
-11)
-
-8
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 et L du
-7 novembre 2007 (FO 2007 N° 86)
-
-923.10
 b) les gardes-faune auxiliaires;
 c) les agents de la police neuchâteloise et les employés chargés de tâches de
 police communale;
 d) les gardes-frontière fédéraux, dans la mesure prévue par la législation
 fédérale.
+14)
+
 b) sur le lac de
 Neuchâtel
 
-Art. 4212) Le chef de l’unité administrative responsable de la faune, les
+Art. 42
+Le chef de l’unité administrative responsable de la faune, les
 gardes-faune permanents et les agents de la police neuchâteloise ont en outre
 qualité d'agents chargés de la surveillance de la pêche dans le lac, au sens de
-l'article 41 du concordat sur la pêche dans le lac de Neuchâtel13).
+l'article 41 du concordat sur la pêche dans le lac de Neuchâtel15).
 
 Tâches, droits et
 obligations des
@@ -704,43 +726,73 @@ agents
 
 Art. 43 Les agents chargés de la police de la pêche ont les tâches, les droits
 et les obligations des agents de la police de la faune, selon les articles 64 à 70
-de la loi sur la faune sauvage, du 7 février 199514).
+de la loi sur la faune sauvage, du 7 février 199516).
 
 CHAPITRE 5
 Dispositions pénales
 Contraventions
-cantonales
 
-Art. 4415) 1A moins qu'elles ne soient visées par les dispositions pénales de la
-loi fédérale sur la pêche, les infractions à la présente loi et à ses dispositions
-d'exécution sont passibles de l'amende.
+17)
+
+1
+
+Art. 44
+Celui qui, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution, sera passible de l'amende
+jusqu'à 40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
 Confiscation
 
-Art. 45
+Art. 4518)
 
 1
 
-Le juge ordonne la confiscation:
+La confiscation:
 
 a) des objets et valeurs, notamment des engins et des bateaux, ayant servi ou
 devant servir à commettre une infraction, ou qui en sont le produit;
-b) des poissons et des écrevisses tués ou capturés de manière illicite.
+b) des poissons et des écrevisses tués ou capturés de manière illicite;
+est régie par le code de procédure pénale suisse (CPP), du 5 octobre 2007.
 2
 
-Pour autant qu'ils puissent servir à un usage licite, les biens confisqués sont
-vendus au profit de l'Etat.
+En cas de vente, le produit des biens confisqués est versé à l'Etat.
+
 3
 
-Sinon, ils sont détruits ou mis hors d'usage.
+Abrogé
 
+13)
+
+er
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du
+7 novembre 2007 (FO 2007 N° 86)
+14)
+er
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du
+7 novembre 2007 (FO 2007 N° 86
+15)
+RSN 923.520
+16)
+RSN 922.10
+17)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
+18)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+9
+
+923.10
 Dommagesintérêts
 
-Art. 46 1A la requête de l'autorité désignée par le Conseil d'Etat, le juge fixe le
-montant des dommages-intérêts dus à l'Etat pour les poissons et les
+Art. 46 1A la requête de l'autorité désignée par le Conseil d'Etat, le juge fixe
+le montant des dommages-intérêts dus à l'Etat pour les poissons et les
 écrevisses tués ou capturés de manière illicite.
 2
 
@@ -755,20 +807,6 @@ d'exécution est communiquée à l'autorité désignée par le Conseil d'Etat.
 
 Si celle-ci en fait la demande, le dossier doit lui être soumis.
 
-12)
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 et L du
-7 novembre 2007 (FO 2007 N° 86
-13)
-RSN 923.520
-14)
-RSN 922.10
-15)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-
-9
-
-923.10
 CHAPITRE 6
 Exécution
 Dispositions
@@ -780,21 +818,26 @@ dispositions nécessaires à l'exécution de la présente loi.
 
 Il pourvoit à l'exécution des prescriptions fédérales en matière de statistique.
 
-Procédure et voies Art. 49
+Procédure et voies Art. 4919)
 de droit
 
-Sous réserve des prescriptions particulières de la présente loi et de
-ses dispositions d'exécution, la procédure et les voies de droit sont régies par
-la loi sur la procédure et la juridiction administratives, du 27 juin 197916), et par
-la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 22
-mars 198317).
+1
+
+La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197920).
+2
+
+Les décisions du département peuvent faire l'objet d'un recours auprès du
+Tribunal cantonal.
 
 CHAPITRE 7
 Dispositions finales
-Abrogation du droit Art. 50
-antérieur
+21)
 
-La loi cantonale sur la pêche, du 14 mars 197818), est abrogée.
+Abrogation du
+droit antérieur
+
+Art. 50 La loi cantonale sur la pêche, du 14 mars 1978 , est abrogée.
 
 Référendum
 
@@ -811,13 +854,15 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 23 octobre 1996.
 L'entrée en vigueur est fixée au 1er janvier 1998.
 
-16)
+19)
 
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RSN 152.130
-RSN 152.100
-18)
+21)
 RLN VI 879
-17)
+20)
 
 10
 
@@ -830,13 +875,13 @@ CHAPITRE PREMIER
 Article
 
 Dispositions générales
-But ...................................................................................................
-Champ d'application ........................................................................
-Commission consultative de la faune aquatique .............................
-Définitions ........................................................................................
-a) faune aquatique ..........................................................................
-b) pêche ..........................................................................................
-Espèces indigènes et menacées .....................................................
+But .................................................................................................
+Champ d'application .......................................................................
+Commission consultative de la faune aquatique ............................
+Définitions ......................................................................................
+a) faune aquatique ........................................................................
+b) pêche ........................................................................................
+Espèces indigènes et menacées ....................................................
 
 1
 2
@@ -849,12 +894,12 @@ Espèces indigènes et menacées ...............................................
 CHAPITRE 2
 Mesures de protection
 Section 1: Protection des espèces
-Espèces menacées .........................................................................
-Périodes de protection ....................................................................
-Longueurs minimales ......................................................................
-Périmètres de protection .................................................................
-Introduction d'espèces .....................................................................
-Repeuplements ...............................................................................
+Espèces menacées ........................................................................
+Périodes de protection ...................................................................
+Longueurs minimales .....................................................................
+Périmètres de protection ................................................................
+Introduction d'espèces ...................................................................
+Repeuplements ..............................................................................
 
 7
 8
@@ -864,13 +909,13 @@ Repeuplements ..................................................................
 12
 
 Section 2: Protection des biotopes
-Mesures conservatoires ..................................................................
-Interventions techniques .................................................................
-Prélèvements d'eau .........................................................................
-Navigation ........................................................................................
-Circulation .......................................................................................
-Animaux domestiques .....................................................................
-Autres dispositions ..........................................................................
+Mesures conservatoires .................................................................
+Interventions techniques ................................................................
+Prélèvements d'eau .......................................................................
+Navigation ......................................................................................
+Circulation ......................................................................................
+Animaux domestiques ....................................................................
+Autres dispositions .........................................................................
 
 13
 14
@@ -883,24 +928,24 @@ Autres dispositions ............................................................
 CHAPITRE 3
 Pêche
 Section 1: Droit de pêche
-Régime ............................................................................................
-Pêche professionnelle .....................................................................
+Régime ..........................................................................................
+Pêche professionnelle ....................................................................
 
 20
 21
 
 Section 2: Permis de pêche
-Principe ...........................................................................................
-Régime de la pêche dans le lac de Neuchâtel ................................
-Nature du permis .............................................................................
-Motifs de refus .................................................................................
-Enfants ............................................................................................
-Catégories .......................................................................................
-Prix ..................................................................................................
-Retrait ..............................................................................................
-a) motifs ..........................................................................................
-b) durée ...........................................................................................
-Poursuite pénale .............................................................................
+Principe ..........................................................................................
+Régime de la pêche dans le lac de Neuchâtel ...............................
+Nature du permis ...........................................................................
+Motifs de refus ...............................................................................
+Enfants ..........................................................................................
+Catégories .....................................................................................
+Prix ................................................................................................
+Retrait ............................................................................................
+a) motifs ........................................................................................
+b) durée .........................................................................................
+Poursuite pénale ............................................................................
 
 22
 23
@@ -918,16 +963,16 @@ Poursuite pénale ..............................................................
 
 923.10
 Section 3: Exercice de la pêche
-Port et présentation du permis ........................................................
-Carnet de contrôle ...........................................................................
-Droit de circulation ...........................................................................
-Interdiction de la pêche ...................................................................
-a) dans le temps .............................................................................
-b) dans l'espace ..............................................................................
-c) espèces protégées .....................................................................
-Engins et modes de pêche ..............................................................
-Viviers flottants ................................................................................
-Concours de pêche .........................................................................
+Port et présentation du permis .......................................................
+Carnet de contrôle .........................................................................
+Droit de circulation .........................................................................
+Interdiction de la pêche ..................................................................
+a) dans le temps ............................................................................
+b) dans l'espace ............................................................................
+c) espèces protégées ....................................................................
+Engins et modes de pêche .............................................................
+Viviers flottants ..............................................................................
+Concours de pêche ........................................................................
 
 32
 33
@@ -942,10 +987,10 @@ Concours de pêche .............................................................
 
 CHAPITRE 4
 Surveillance
-Agents chargés de la police de la pêche .........................................
-a) en général ...................................................................................
-b) sur le lac de Neuchâtel ...............................................................
-Tâches, droits et obligations des agents .........................................
+Agents chargés de la police de la pêche ........................................
+a) en général .................................................................................
+b) sur le lac de Neuchâtel ..............................................................
+Tâches, droits et obligations des agents ........................................
 
 41
 41
@@ -954,10 +999,10 @@ Tâches, droits et obligations des agents ......................................
 
 CHAPITRE 5
 Dispositions pénales
-Contraventions cantonales ..............................................................
-Confiscation .....................................................................................
-Dommages-intérêts .........................................................................
-Communication des décisions .........................................................
+Contraventions cantonales .............................................................
+Confiscation ...................................................................................
+Dommages-intérêts ........................................................................
+Communication des décisions ........................................................
 
 44
 45
@@ -966,17 +1011,17 @@ Communication des décisions ...................................................
 
 CHAPITRE 6
 Exécution
-Dispositions d'exécution ..................................................................
-Procédure et voies de droit ..............................................................
+Dispositions d'exécution .................................................................
+Procédure et voies de droit ............................................................
 
 48
 49
 
 CHAPITRE 7
 Dispositions finales
-Abrogation du droit antérieur ...........................................................
-Référendum .....................................................................................
-Promulgation ...................................................................................
+Abrogation du droit antérieur ..........................................................
+Référendum ...................................................................................
+Promulgation ..................................................................................
 
 12
 
