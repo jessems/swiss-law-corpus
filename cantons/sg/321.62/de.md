@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "321.62"
 title: "Taxordnung der kantonalen Psychiatrischen Dienste"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/74296/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/74298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14708"
 format: "pdf"
 ---
@@ -16,7 +16,8 @@ der kantonalen Psychiatrischen Dienste1
 vom 9. September 2003 2
 Die Regierung des Kantons St.Gallen
 erlässt
-in Anwendung von Art. 36 Abs. 2 des Gesundheitsgesetzes vom 28. Juni 1979 3
+in Anwendung von Art. 36 Abs. 2 des Gesundheitsgesetzes vom 28. Juni
+19793
 als Taxordnung:
 
 I. Allgemeine Bestimmungen
@@ -27,7 +28,8 @@ Vereinbarungen
 Art. 2.
 1 Die Taxen für stationäre Patientinnen und Patienten der Allgemeinen
 Abteilung, für teilstationäre und für ambulante Patientinnen und Patienten, die
-bei folgenden Versicherern versichert sind, werden durch Vereinbarung geregelt:
+bei folgenden Versicherern versichert sind, werden durch Vereinbarung
+geregelt:
 a) Krankenversicherer nach Art. 11 des Bundesgesetzes über die
 Krankenversicherung vom 18. März 19945;
 b) Unfallversicherer nach Art. 58 und 61 ff. des Bundesgesetzes über die
@@ -46,50 +48,53 @@ Patientinnen und Patienten
 a) steuerlicher Wohnsitz9
 1. Grundsatz
 Art. 4.
-1 Für die Taxen werden unterschieden:
+1
+Für die Taxen werden unterschieden:
 a) Personen mit steuerlichem Wohnsitz im Kanton St.Gallen;
 b) Personen mit steuerlichem Wohnsitz in einem anderen Kanton oder im
-Fürstentum Liechtenstein10 und Schweizerbürger mit steuerlichem Wohnsitz
-im Ausland;
+Fürstentum Liechtenstein10 und Schweizerbürger mit steuerlichem
+Wohnsitz im Ausland;
 c) Personen mit steuerlichem Wohnsitz im Ausland.
 2. Ausnahmen
 Art. 5.11
-1 Den Personen mit steuerlichem Wohnsitz im Kanton St.Gallen gleichgestellt
-sind Personen ohne steuerlichen Wohnsitz im Kanton St.Gallen, die einer
-unaufschiebbaren Behandlung bedürfen und deren Kosten von einer st.gallischen
-politischen Gemeinde als Notfallgemeinde übernommen werden.
+1 Den Personen mit steuerlichem Wohnsitz im Kanton St.Gallen
+gleichgestellt sind Personen ohne steuerlichen Wohnsitz im Kanton St.Gallen,
+die einer unaufschiebbaren Behandlung bedürfen und deren Kosten von einer
+st.gallischen politischen Gemeinde als Notfallgemeinde übernommen werden.
 b) stationäre, teilstationäre und ambulante Patientinnen und Patienten
 Art. 6.12
 1 Als stationäre Patientin oder stationärer Patient gilt:
 a) wer sich länger als 24 Stunden in den kantonalen Psychiatrischen Diensten
 aufhält;
-b) wer vor Ablauf von 24 Stunden Aufenthalt in den kantonalen Psychiatrischen
-Diensten stirbt;
+b) wer vor Ablauf von 24 Stunden Aufenthalt in den kantonalen
+Psychiatrischen Diensten stirbt;
 c) wer vor Ablauf von 24 Stunden Aufenthalt in eine andere stationäre
-Einrichtung verlegt wird.
-2 Als teilstationäre Patientin oder teilstationärer Patient gilt, wer in einer Tages-
 
-oder Nachtklinik behandelt wird.
-3 Die übrigen Patientinnen und Patienten gelten als ambulante Patientinnen und
-Patienten.
+Einrichtung verlegt wird.
+2 Als teilstationäre Patientin oder teilstationärer Patient gilt, wer in einer
+
+Tages- oder Nachtklinik behandelt wird.
+3
+Die übrigen Patientinnen und Patienten gelten als ambulante Patientinnen
+und Patienten.
 
 Art. 7.13
 Art. 8.14
 Selbstkosten
 Art. 9.15
-1
-Als Selbstkosten gelten:
+1 Als Selbstkosten gelten:
 a) die in den kantonalen Psychiatrischen Diensten entstandenen Kosten;
-b) die den kantonalen Psychiatrischen Diensten in Rechnung gestellten Kosten
-zuzüglich eines angemessenen Zuschlags (höchstens 10 Prozent).
+b) die den kantonalen Psychiatrischen Diensten in Rechnung gestellten
+Kosten zuzüglich eines angemessenen Zuschlags (höchstens 10 Prozent).
 Zahlung
 Art. 10.
 1 Die Rechnung wird innert 45 Tagen beglichen.
-2 Nach Ablauf dieser Frist werden ein Verzugszins von 5 Prozent und der Ersatz
-der Selbstkosten für die Zahlungsaufforderung verrechnet.
+2
+Nach Ablauf dieser Frist werden ein Verzugszins von 5 Prozent und der
+Ersatz der Selbstkosten für die Zahlungsaufforderung verrechnet.
 3
-Wird eine Rechnung trotz zweimaliger Aufforderung nicht bezahlt, erlässt die
-Klinikverwaltung eine Verfügung.
+Wird eine Rechnung trotz zweimaliger Aufforderung nicht bezahlt, erlässt
+die Klinikverwaltung eine Verfügung.
 4
 Bei unverschuldeten Zahlungsschwierigkeiten kann die Klinikverwaltung
 Zahlungserleichterungen gewähren.
@@ -104,74 +109,75 @@ umgehend den Eintritt von stationären Patientinnen und Patienten auf der
 Allgemeinen Abteilung. Besteht kein Leistungsanspruch, meldet dies der
 Krankenversicherer umgehend der Klinik.
 2 Stationäre Patientinnen und Patienten, für deren Kosten ein anderer Garant
-aufkommt, bringen beim Eintritt, spätestens aber bis zum fünften Aufenthaltstag,
-eine Kostengutsprache bei.
+aufkommt, bringen beim Eintritt, spätestens aber bis zum fünften
+Aufenthaltstag, eine Kostengutsprache bei.
 3
 Wird die Kostengutsprache nicht rechtzeitig beigebracht oder lehnt der
-Kostenträger nachträglich eine Übernahme der Kosten ab, darf die Patientin oder
-der Patient als Selbstzahler betrachtet werden.
-4
-Die kantonalen Psychiatrischen Dienste teilen dem Krankenversicherer vor
-Ablauf von 40 Tagen Aufenthalt unaufgefordert und begründet mit, ob und wie
-lange die Spitalbedürftigkeit einer Patientin oder eines Patienten voraussichtlich
-andauern wird. Für Suchtpatientinnen und -patienten erfolgt die Mitteilung vor
-Ablauf von 20 Tagen, für Psychotherapiepatientinnen und -patienten sowie für
-gerontopsychiatrische Patientinnen und Patienten vor Ablauf von 90 Tagen
-Aufenthalt.
+Kostenträger nachträglich eine Übernahme der Kosten ab, darf die Patientin
+oder der Patient als Selbstzahler betrachtet werden.
+4 Die kantonalen Psychiatrischen Dienste teilen dem Krankenversicherer vor
+Ablauf von 40 Tagen Aufenthalt unaufgefordert und begründet mit, ob und
+wie lange die Spitalbedürftigkeit einer Patientin oder eines Patienten
+voraussichtlich andauern wird. Für Suchtpatientinnen und -patienten erfolgt
+die Mitteilung vor Ablauf von 20 Tagen, für Psychotherapiepatientinnen und patienten sowie für gerontopsychiatrische Patientinnen und Patienten vor
+Ablauf von 90 Tagen Aufenthalt.
 b) Vorschuss
 Art. 12.17
 1
 Selbstzahlerinnen und Selbstzahler leisten den von der Verwaltung der
 kantonalen Psychiatrischen Dienste festgesetzten Kostenvorschuss, der die
 voraussichtlichen Kosten deckt.
-2
-Bei Wahleintritt wird der Kostenvorschuss spätestens am Eintrittstag geleistet.
+2 Bei Wahleintritt wird der Kostenvorschuss spätestens am Eintrittstag
+geleistet.
 Ambulante Patientinnen und Patienten
 Art. 13.18
-1 Ambulante Patientinnen und Patienten bringen auf Verlangen der Verwaltung
-der kantonalen Psychiatrischen Dienste eine Kostengutsprache bei.
+1
+Ambulante Patientinnen und Patienten bringen auf Verlangen der
+Verwaltung der kantonalen Psychiatrischen Dienste eine Kostengutsprache
+bei.
 
 III. Stationäre Patientinnen und Patienten
 Grundsatz
 Art. 14.19
-1 Für stationäre Patientinnen und Patienten erheben die kantonalen
+1
+Für stationäre Patientinnen und Patienten erheben die kantonalen
 Psychiatrischen Dienste Tagestaxen und Taxen für besondere Leistungen.
-2
-Die Taxen werden nach den im Anhang zu dieser Taxordnung festgesetzten
+
+2 Die Taxen werden nach den im Anhang zu dieser Taxordnung festgesetzten
+
 Ansätzen erhoben.
 3
 Für Personen im Straf- oder Massnahmenvollzug ohne Wohnsitz im Kanton
-
-St.Gallen wird der einweisenden Behörde des Urteilskantons die Differenz nach
-Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung vom 18. März
-199420 in Rechnung gestellt.
+St.Gallen wird der einweisenden Behörde des Urteilskantons die Differenz
+nach Art. 41 Abs. 3 des Bundesgesetzes über die Krankenversicherung vom
+18. März 199420 in Rechnung gestellt.
 
 Tagestaxen
 a) Ein- und Austritt sowie interne Verlegung
 Art. 15.
 1
 Für den Ein- und den Austrittstag wird die volle Tagestaxe entrichtet.
-2
-Bei interner Verlegung wird am Verlegungstag die Tagestaxe der
+2 Bei interner Verlegung wird am Verlegungstag die Tagestaxe der
 aufnehmenden Abteilung entrichtet.
 b) Urlaub
 Art. 16.
 1
-Wird der Patientin oder dem Patienten von der Ärztin oder vom Arzt ein Urlaub
-bewilligt, wird für den Tag des Weggangs und für den Tag der Rückkehr die
-volle Tagestaxe erhoben.
+Wird der Patientin oder dem Patienten von der Ärztin oder vom Arzt ein
+Urlaub bewilligt, wird für den Tag des Weggangs und für den Tag der
+Rückkehr die volle Tagestaxe erhoben.
 Taxen für besondere Leistungen
 a) Allgemeine Abteilung
 1. Vergütung durch Versicherer
 Art. 17.
-1 Medikamente, die beim Austritt abgegeben werden, und in Auftrag gegebene
-Zeugnisse, Berichte und Gutachten werden zusätzlich in Rechnung gestellt.
+1
+Medikamente, die beim Austritt abgegeben werden, und in Auftrag
+gegebene Zeugnisse, Berichte und Gutachten werden zusätzlich in Rechnung
+gestellt.
 2. Vergütung durch Patientin oder Patient
 Art. 18.
-1
-Die Patientin oder der Patient trägt die Kosten für:
-a) Anschaffungen, Reparaturen und Reinigung von Kleidern, Wäsche, Schuhen,
-Toilettengegenständen und dergleichen;
+1 Die Patientin oder der Patient trägt die Kosten für:
+a) Anschaffungen, Reparaturen und Reinigung von Kleidern, Wäsche,
+Schuhen, Toilettengegenständen und dergleichen;
 b) Aufwendungen bei Urlaub oder Flucht;
 c) Begleitungen;
 d) Coiffeur, Telefon, private Porti, Zulagen zur ordentlichen Verpflegung auf
@@ -187,8 +193,8 @@ g) besondere Leistungen im Todesfall.
 Patientinnen und Patienten, die eine Hilflosenentschädigung nach dem
 Bundesgesetz über die Alters- und Hinterlassenenversicherung vom
 20. Dezember 194621 oder nach dem Bundesgesetz über die
-Invalidenversicherung vom 19. Juni 195922 erhalten, wird diese Entschädigung
-zusätzlich in Rechnung gestellt.
+Invalidenversicherung vom 19. Juni 195922 erhalten, wird diese
+Entschädigung zusätzlich in Rechnung gestellt.
 b) Privatabteilung
 Art. 19.
 1
@@ -197,8 +203,8 @@ a) Zuschlag für freie Arztwahl;
 b) Hotelleriezuschlag für Einzel- oder Zweibettzimmer;
 c) Zuschlag für sonstige Leistungen;
 d) Zuschlag für Investitionskosten;
-e) Zuschlag für ungedeckte Betriebskosten bei krankenversicherten Patientinnen
-und Patienten aus dem Kanton St.Gallen.
+e) Zuschlag für ungedeckte Betriebskosten bei krankenversicherten
+Patientinnen und Patienten aus dem Kanton St.Gallen.
 2
 Patientinnen und Patienten der Allgemeinen Abteilung, die in die
 Privatabteilung übertreten, haben nur für die Zeit des Aufenthaltes in der
@@ -207,34 +213,36 @@ Privatabteilung die Zuschläge nach Abs. 1 dieser Bestimmung zu entrichten.
 IV. Teilstationäre Patientinnen und Patienten
 Grundsatz
 Art. 20.23
-1
-Für teilstationäre Patientinnen und Patienten erheben die kantonalen
+1 Für teilstationäre Patientinnen und Patienten erheben die kantonalen
 Psychiatrischen Dienste Tagestaxen und Verpflegungstaxen.
 2
 Die Taxen werden nach den im Anhang zu dieser Taxordnung festgesetzten
 Ansätzen erhoben.
-3 Die Patientin oder der Patient trägt die Kosten für die Verpflegung.
+
+3
+
+Die Patientin oder der Patient trägt die Kosten für die Verpflegung.
 
 V. Ambulante Patientinnen und Patienten
-
 Grundsatz
 Art. 21.
 1
-Für ambulante Patientinnen und Patienten gilt die Einzelleistungsverrechnung.
+Für ambulante Patientinnen und Patienten gilt die
+Einzelleistungsverrechnung.
 Selbstkosten
 Art. 22.
 1
-Für Leistungen, die weder im Anhang zu dieser Taxordnung noch in einem der
-angeführten Tarife erwähnt sind, werden die Selbstkosten in Rechnung gestellt.
+Für Leistungen, die weder im Anhang zu dieser Taxordnung noch in einem
+der angeführten Tarife erwähnt sind, werden die Selbstkosten in Rechnung
+gestellt.
 2
 Die Selbstkosten können nach pauschalen Ansätzen erhoben werden.
 
 VI. Schlussbestimmungen
 Aufhebung bisherigen Rechts
 Art. 23.
-1
-Die Taxordnung der Spitäler und Psychiatrischen Kliniken vom 5. Dezember
-198924 wird aufgehoben.
+1 Die Taxordnung der Spitäler und Psychiatrischen Kliniken vom
+5. Dezember 198924 wird aufgehoben.
 Vollzugsbeginn
 Art. 24.
 1
@@ -248,171 +256,122 @@ Taxen der kantonalen Psychiatrischen Dienste
 101 Tagesvollpauschalen der Allgemeinen Abteilung
 Nr.
 
-Allgemeinpsychiatrie Psychotherapie/ Gerontopsychiatrie Sucht
-(inkl. Geronto akut) Psychosomatik (Reha)
 Fr.
 
-101.1 Personen mit
-steuerlichem Wohnsitz
-im Kanton St.Gallen
-101.11 Krankenversicherer, 218.60
-Behörden und private
-Fürsorgeeinrichtungen
-101.12 übrige
-412.Sozialversicherer (UV,
-IV, MV, SUVA)
-101.13 übrige Garanten und 475.Selbstzahler
-101.2 Personen mit
-steuerlichem Wohnsitz
-in einem anderen
-Kanton oder im
-Fürstentum
-Liechtenstein
-101.21 übrige
-412.Sozialversicherer (UV,
-IV, MV, SUVA)
-101.22 Krankenversicherer, 528.Behörden, private
-Fürsorgeeinrichtungen,
-übrige Garanten und
-Selbstzahler
-101.3 Personen mit
-steuerlichem Wohnsitz
-im Ausland
-101.31 Personen aus den
-528.deutschen
-Bundesländern BadenWürttemberg und
-Bayern und dem
-österreichischen
-Bundesland Vorarlberg
-101.32 übrige Personen
-554.-
-
-Fr.
-
-Fr.
-
-Fr.
-
-224.60
-
-156.70
-
-210.40
-
-412.-
-
-412.-
-
-412.-
-
-488.-
-
-341.-
-
-457.-
-
-412.-
-
-412.-
-
-412.-
-
-543.-
-
-377.-
-
-507.-
-
-543.-
-
-377.-
-
-507.-
-
-570.-
-
-386.-
-
-532.-
+101.1 Personen mit steuerlichem Wohnsitz im Kanton St.Gallen
+101.11 Krankenversicherer, Behörden und private Fürsorgeeinrichtungen
+101.12 übrige Sozialversicherer (UV, IV, MV, SUVA)
+101.121 St.Gallische kantonale Psychiatrische Dienste Sektor Nord
+101.122 St.Gallische Psychiatrie-Dienste Süd
+101.13 übrige Garanten und Selbstzahler
+101.2 Personen mit steuerlichem Wohnsitz in einem anderen Kanton
+101.21 übrige Sozialversicherer (UV, IV, MV, SUVA)
+101.211 St.Gallische kantonale Psychiatrische Dienste Sektor Nord
+101.212 St.Gallische Psychiatrie-Dienste Süd
+101.22 Krankenversicherer, Behörden, private Fürsorgeeinrichtungen, übrige
+Garanten und Selbstzahler (Kantone ausserhalb Ostschweizer
+Krankenhausvereinbarung
+101.23 Krankenversicherer, Behörden, private Fürsorgeeinrichtungen, übrige
+Garanten und Selbstzahler (Kantone innerhalb Ostschweizer
+Krankenhausvereinbarung)
+101.3 Personen mit steuerlichem Wohnsitz im Ausland
+101.31 Personen mit steuerlichem Wohnsitz im Fürstentum Liechtenstein
+101.32 Personen aus den deutschen Bundesländern Baden-Württemberg und
+Bayern und dem österreichischen Bundesland Vorarlberg
+101.33 übrige Personen
 
 102 Taxen für besondere Leistungen
 102.1 Leistungen nach Art. 17
 102.11 Medikamente
+
+102.12 Zeugnisse, Berichte und
+Gutachten
+102.2 Leistungen nach Art. 18
+Bst. a bis g
+102.21 Anschaffungen,
+Wäschereinigung usw.
+(Bst. a)
 
 Preise gemäss neuster gedruckter
 Fassung der Spezialitätenliste des
 Bundesamtes für
 Sozialversicherung abzüglich 10
 Prozent
-
-102.12 Zeugnisse, Berichte und
-Gutachten
-
 gemäss TARMED zu dem
 massgebenden Taxpunktwert
 
-102.2 Leistungen nach Art. 18
-Bst. a bis g
-102.21 Anschaffungen,
-Wäschereinigung usw.
-(Bst. a)
-102.22 Aufwendungen bei Urlaub,
+Selbstkosten
+
+226.50
+397.405.502.-
+
+397.405.592.-
+
+575.-
+
+543.60
+615.646.-
+
+102.22 Aufwendungen bei Urlaub, Selbstkosten
 Flucht (Bst. b)
 102.23 Begleitungen (Bst. c)
-
-Selbstkosten
-
-Selbstkosten
-120.- (halber Tag)
-180.- (ganzer Tag)
-Selbstkosten
-
 102.24 Coiffeur, Telefon, Porti,
-Verpflegungszulagen (Bst. d)
+Verpflegungszulagen
+(Bst. d)
 102.25 Einweisungstransporte,
-Selbstkosten
 Entlassungstransporte,
 private Transporte,
 Beförderung von
 Privatpersonen (Bst. e)
 102.26 Hilfsmittel, Utensilien
-Selbstkosten
 (Bst. f)
 102.27 Leistungen im Todesfall
-Selbstkosten
 (Bst. g)
 102.3 Begleitpersonen
-Selbstkosten
 102.4 Gesprächstherapie für
 Angehörige oder andere
 Bezugspersonen
 102.41 Einzelperson (je Stunde)
-100.102.42 mehrere Personen (je
-130.Stunde)
+102.42 mehrere Personen (je
+Stunde)
 
-2 Teilstationäre Patientinnen und Patienten (Tages-/Nachtklinik)
+120.- (halber Tag)
+180.- (ganzer Tag)
+Selbstkosten
+
+Selbstkosten
+
+Selbstkosten
+Selbstkosten
+Selbstkosten
+
+100.130.-
+
+2 Teilstationäre Patientinnen und Patienten (Tages- / Nachtklinik) 26
 
 20Kantonale Psychiatrische Dienste
-20.1 Personen mit steuerlichem Wohnsitz im Kanton St.Gallen (Krankenversicherer,
-Behörden und private Fürsorgeeinrichtungen)
-(davon Anteil Patientin oder Patient für Verpflegung Fr. 20.-)
-20.2 Personen mit steuerlichem Wohnsitz im Kanton St.Gallen (andere Garanten und
-Selbstzahler)
-(davon Anteil Patientin oder Patient für Verpflegung Fr. 20.-)
-20.3 Personen mit steuerlichem Wohnsitz in einem anderen Kanton oder im
-Fürstentum Liechtenstein (Krankenversicherer, Behörden, private
-Fürsorgeeinrichtungen, übrige Garanten und Selbstzahler)
-(davon Anteil Patientin oder Patient für Verpflegung Fr. 20.-)
-
-120.-
-
-240.-
-
-300.-
+20.1 Personen mit steuerlichem Wohnsitz im Kanton St.Gallen
+165.(Krankenversicherer, Behörden und private Fürsorgeeinrichtungen)
+(davon Anteil Patientin oder Patient für Verpflegung Fr. 15.-)
+20.2 Personen mit steuerlichem Wohnsitz im Kanton St.Gallen (andere Garanten 362.und Selbstzahler)
+(davon Anteil Patientin oder Patient für Verpflegung Fr. 15.-)
+20.3 Personen mit steuerlichem Wohnsitz in einem Kanton ausserhalb
+403.Ostschweizer Krankenhausvereinbarung (Krankenversicherer, Behörden und
+private Fürsorgeeinrichtungen, übrige Garanten und Selbstzahler)
+(davon Anteil Patientin oder Patient für Verpflegung Fr. 15.-)
+20.4. Personen mit steuerlichem Wohnsitz in einem Kanton innerhalb
+392.Ostschweizer Krankenhausvereinbarung (Krankenversicherer, Behörden und
+private Fürsorgeeinrichtungen, übrige Garanten und Selbstzahler).
+(davon Anteil Patientin oder Patient für Verpflegung Fr. 15.-)
+20.5. Personen mit steuerlichem Wohnsitz im Fürstentum Liechtenstein
+375.(Krankenversicherer, Behörden und private Fürsorgeeinrichtungen, übrige
+Garanten und Selbstzahler)
+(davon Anteil Patientin oder Patient für Verpflegung Fr. 15.-)
 
 3 Ambulante Patientinnen und Patienten
 
-31Ärztliche Leistungen (inkl. histologische und zytologische Untersuchungen)
+31Ärztliche Leistungen (inkl. histologische und zytologische
+Untersuchungen)
 31.1 Krankenversicherer für
 Personen mit steuerlichem
 Wohnsitz in der Schweiz
@@ -426,67 +385,66 @@ Personen mit steuerlichem
 Wohnsitz in der Schweiz
 32 Laborleistungen
 
-gemäss TARMED zu dem massgebenden Taxpunktwert
-
+gemäss TARMED zu dem massgebenden
+Taxpunktwert
 gemäss TARMED zum Taxpunktwert von Fr. 1.-
 
 gemäss Vertrag zwischen H+ Die Spitäler der Schweiz,
 santésuisse, der Medizinaltarifkommission UVG, der
 Invalidenversicherung und dem Bundesamt für
 Militärversicherung zum Taxpunktwert von Fr. 1.Analysen-Liste mit Tarif des Bundesamtes für
-Sozialversicherung bzw. Tarife des Instituts für klinische
-Mikro-Biologie und Immunologie sowie des Instituts für
-klinische Chemie und Hämatologie
+Sozialversicherung bzw. Tarife des Instituts für
+klinische Mikro-Biologie und Immunologie sowie des
+Instituts für klinische Chemie und Hämatologie
 
 33Physiotherapeutische Leistungen
-33.1 Krankenversicherer
+33.1 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler
 für Personen mit
+der Schweiz, santésuisse, der
 steuerlichem
-Wohnsitz im Kanton
+Medizinaltarifkommission UVG, der
+Wohnsitz im Kanton Invalidenversicherung und dem Bundesamt
 St.Gallen
+für Militärversicherung zum Taxpunktwert
+von Fr. -.86
+
+33.2 Krankenversicherer
+für andere Personen
+sowie übrige
+Garanten und
+Selbstzahler
 
 gemäss Vertrag zwischen H+ Die Spitäler
 der Schweiz, santésuisse, der
 Medizinaltarifkommission UVG, der
 Invalidenversicherung und dem Bundesamt
 für Militärversicherung zum Taxpunktwert
-von Fr. -.86
-33.2 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler
-für andere Personen der Schweiz, santésuisse, der
-sowie übrige Garanten Medizinaltarifkommission UVG, der
-und Selbstzahler
-Invalidenversicherung und dem Bundesamt
-für Militärversicherung zum Taxpunktwert
 von Fr. -.95
-
 33.3 übrige
 gemäss Vertrag zwischen H+ Die Spitäler
 Sozialversicherer
 der Schweiz, santésuisse, der
-(UV, IV, MV, SUVA) Medizinaltarifkommission UVG, der
-für Personen mit
-Invalidenversicherung und dem Bundesamt
-steuerlichem
+(UV, IV, MV,
+Medizinaltarifkommission UVG, der
+SUVA) für Personen Invalidenversicherung und dem Bundesamt
+mit steuerlichem
 für Militärversicherung zum Taxpunktwert
 Wohnsitz in der
 von Fr. -.95
 Schweiz
 
 34Ergotherapeutische Leistungen
-34.1 Krankenversicherer
+34.1 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler
 für Personen mit
+der Schweiz, santésuisse, der
 steuerlichem
-Wohnsitz im Kanton
-St.Gallen
-
-gemäss Vertrag zwischen H+ Die Spitäler der
-Schweiz, santésuisse, der
 Medizinaltarifkommission UVG, der
-Invalidenversicherung und dem Bundesamt
+Wohnsitz im Kanton Invalidenversicherung und dem Bundesamt
+St.Gallen
 für Militärversicherung zum Taxpunktwert
 von Fr. 1.05
-34.2 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler der
-für andere Personen Schweiz, santésuisse, der
+34.2 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler
+für andere Personen der Schweiz, santésuisse, der
 sowie übrige
 Medizinaltarifkommission UVG, der
 Garanten und
@@ -495,74 +453,72 @@ Selbstzahler
 für Militärversicherung zum Taxpunktwert
 von Fr. 1.10
 34.3 übrige
-gemäss Vertrag zwischen H+ Die Spitäler der
+gemäss Vertrag zwischen H+ Die Spitäler
 Sozialversicherer
-Schweiz, santésuisse, der
-(UV, IV, MV, SUVA) Medizinaltarifkommission UVG, der
-für Personen mit
-Invalidenversicherung und dem Bundesamt
-steuerlichem
+der Schweiz, santésuisse, der
+(UV, IV, MV,
+Medizinaltarifkommission UVG, der
+SUVA) für Personen Invalidenversicherung und dem Bundesamt
+mit steuerlichem
 für Militärversicherung zum Taxpunktwert
 Wohnsitz in der
 von Fr. 1.10
 Schweiz
 
 35Logopädische Leistungen
-35.1 Krankenversicherer
+35.1 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler
 für Personen mit
-steuerlichem
-Wohnsitz im Kanton
-St.Gallen
-
-gemäss Vertrag zwischen H+ Die Spitäler
 der Schweiz, santésuisse, der
+steuerlichem
 Medizinaltarifkommission UVG, der
-Invalidenversicherung und dem Bundesamt
+Wohnsitz im Kanton Invalidenversicherung und dem Bundesamt
+St.Gallen
 für Militärversicherung zum Taxpunktwert
 von Fr. 1.35.2 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler
 für andere Personen der Schweiz, santésuisse, der
-sowie übrige Garanten Medizinaltarifkommission UVG, der
-und Selbstzahler
+sowie übrige
+Medizinaltarifkommission UVG, der
+Garanten und
 Invalidenversicherung und dem Bundesamt
+Selbstzahler
 für Militärversicherung zum Taxpunktwert
 von Fr. 1.35.3 übrige
 gemäss Vertrag zwischen H+ Die Spitäler
 Sozialversicherer
 der Schweiz, santésuisse, der
-(UV, IV, MV, SUVA) Medizinaltarifkommission UVG, der
-für Personen mit
-Invalidenversicherung und dem Bundesamt
-steuerlichem
+(UV, IV, MV,
+Medizinaltarifkommission UVG, der
+SUVA) für Personen Invalidenversicherung und dem Bundesamt
+mit steuerlichem
 für Militärversicherung zum Taxpunktwert
 Wohnsitz in der
 von Fr. 1.Schweiz
 
 36Ernährungs-/Diabetesberatung
-36.1 Krankenversicherer
+36.1 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler
 für Personen mit
-steuerlichem
-Wohnsitz im Kanton
-St.Gallen
-
-gemäss Vertrag zwischen H+ Die Spitäler
 der Schweiz, santésuisse, der
+steuerlichem
 Medizinaltarifkommission UVG, der
-Invalidenversicherung und dem Bundesamt
+Wohnsitz im Kanton Invalidenversicherung und dem Bundesamt
+St.Gallen
 für Militärversicherung zum Taxpunktwert
 von Fr. 1.36.2 Krankenversicherer gemäss Vertrag zwischen H+ Die Spitäler
 für andere Personen der Schweiz, santésuisse, der
-sowie übrige Garanten Medizinaltarifkommission UVG, der
-und Selbstzahler
+sowie übrige
+Medizinaltarifkommission UVG, der
+Garanten und
 Invalidenversicherung und dem Bundesamt
+Selbstzahler
 für Militärversicherung zum Taxpunktwert
 von Fr. 1.36.3 übrige
 gemäss Vertrag zwischen H+ Die Spitäler
 Sozialversicherer
 der Schweiz, santésuisse, der
-(UV, IV, MV, SUVA) Medizinaltarifkommission UVG, der
-für Personen mit
-Invalidenversicherung und dem Bundesamt
-steuerlichem
+(UV, IV, MV,
+Medizinaltarifkommission UVG, der
+SUVA) für Personen Invalidenversicherung und dem Bundesamt
+mit steuerlichem
 für Militärversicherung zum Taxpunktwert
 Wohnsitz in der
 von Fr. 1.Schweiz
@@ -573,22 +529,29 @@ steuerlichem Wohnsitz im Kanton
 Spezialitätenliste des Bundesamtes für
 St.Gallen
 Sozialversicherung abzüglich 10 Prozent
+
 37.2 Krankenversicherer für andere
 Preise gemäss neuster gedruckter Fassung der
 Personen sowie übrige Garanten und Spezialitätenliste des Bundesamtes für
 Selbstzahler
 Sozialversicherung abzüglich 10 Prozent
-37.3 übrige Sozialversicherer (UV, IV, MV, Preise gemäss neuster gedruckter Fassung der
-SUVA) für Personen mit steuerlichem Spezialitätenliste des Bundesamtes für
-Wohnsitz in der Schweiz
+37.3 übrige Sozialversicherer (UV, IV,
+MV, SUVA) für Personen mit
+steuerlichem Wohnsitz in der
+Schweiz
+
+Preise gemäss neuster gedruckter Fassung der
+Spezialitätenliste des Bundesamtes für
 Sozialversicherung abzüglich 10 Prozent
 
 1 Geändert durch VIII. Nachtrag.
-2 nGS 38-84. In Vollzug ab 1. Juli 2003. Geändert durch Nachtrag vom
-6. Januar 2004, nGS 39-13; II. Nachtrag vom 28. September 2004, nGS 39-112;
-III. Nachtrag vom 22. Februar 2005, nGS 40-41; IV. Nachtrag vom 16. August
-2005, nGS 40-71; V. Nachtrag vom 22. August 2006, nGS 41-72; VI. Nachtrag
-vom 21. November 2006, nGS 42-10; VII. Nachtrag vom 26. Juni 2007, nGS 4291; VIII. Nachtrag vom 22. Januar 2008, nGS 43-58.
+2 nGS 38-84; nGS 42-92. In Vollzug ab 1. Juli2003. Geändert durch
+Nachtrag vom 6. Januar 2004, nGS 39-13; II. Nachtrag vom 28. September
+2004, nGS 39-112; III. Nachtrag vom 22. Februar 2005, nGS 40-41;
+IV. Nachtrag vom 16. August 2005, nGS 40-71; V. Nachtrag vom 22. August
+2006, nGS 41-72; VI. Nachtrag vom 21. November 2006, nGS 42-10; VII.
+Nachtrag vom 26. Juni 2007, nGS 42-91; VIII. Nachtrag vom 22. Januar
+2008, nGS 43-58; IX. Nachtrag vom 1. Februar 2011, nGS 46-69.
 3 sGS 311.1.
 4 Fassung gemäss VIII. Nachtrag.
 5 SR 832.10.
@@ -596,8 +559,8 @@ vom 21. November 2006, nGS 42-10; VII. Nachtrag vom 26. Juni 2007, nGS 4291; VII
 7 SR 833.1.
 8 SR 831.20.
 9 Art. 13 StG, sGS 811.1.
-10 Art. 2 Abs. 2 der Vereinbarung über die Aufnahme von Patienten aus dem
-Fürstentum Liechtenstein in den st.gallischen Heil- und Pflegeanstalten
+10 Art. 2 Abs. 2 der Vereinbarung über die Aufnahme von Patienten aus
+dem Fürstentum Liechtenstein in den st.gallischen Heil- und Pflegeanstalten
 St.Pirminsberg und Wil, sGS 322.51.
 11 Fassung gemäss VI. Nachtrag.
 12 Fassung gemäss VIII. Nachtrag.
@@ -613,4 +576,5 @@ St.Pirminsberg und Wil, sGS 322.51.
 22 SR 831.20.
 23 Fassung gemäss VIII. Nachtrag.
 24 nGS 37-70 (sGS 321.61.
-25 Fassung gemäss VIII. Nachtrag.
+25 Fassung gemäss IX. Nachtrag.
+26 Fassung gemäss IX. Nachtrag.
