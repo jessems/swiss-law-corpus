@@ -3,88 +3,18 @@ jurisdiction: "LU"
 number: "402"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/53965/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10148"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-402
-
-Titel
-
+Nr. 402
 Kulturförderungsgesetz
-
-Abkürzung
-Datum
-
-13. September 1994
-
-Inkrafttreten
-
-1. Januar 1995
-
-Fundstelle
-
-K 1994 2591 und G 1994 405
-
-Änderungen
-
-Tabelle (18KB)
-
-Rechtstext
-
-HTML
-
-PDF (101KB)
-
-Tabelle der Änderungen des Kulturförderungsgesetzes vom 13. September 1994 (G 1994 405)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-10. 9. 07
-
-K 2007 2468
-
-G 2007 342
-
-§§ 4, 8, 9
-§ 7a
-
-geändert
-eingefügt
-
-1
-
-SRL Nr. 402
-Kulturförderungsgesetz
-vom 13. September 1994*
+vom 13. September 1994* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 4. Februar 19941,
+nach Einsicht in die Botschaft des Regierungsrates vom 4. Februar 1994 1,
 beschliesst:
 
 §1
@@ -106,13 +36,12 @@ Sie achten dabei die Freiheit der Kulturschaffenden.
 §2
 
 Kriterien
-
-1
-
 Der Kanton fördert das kulturelle und künstlerische Schaffen vor allem nach den Kriterien
 a. Qualität,
 b. Bedeutung für den Kanton Luzern,
 c. Vermittlung an möglichst viele und verschiedene Bevölkerungsgruppen.
+1
+
 2
 
 Er berücksichtigt angemessen die verschiedenen kulturellen und regionalen Interessen.
@@ -120,14 +49,14 @@ Er berücksichtigt angemessen die verschiedenen kulturellen und regionalen Inter
 §3
 
 Arten
-
-1
-
 Der Kanton fördert das kulturelle Leben insbesondere durch
 a. Beiträge an Kulturschaffende und -vermittler auf Gesuch hin,
 b. Werkbeiträge, die im Rahmen von Wettbewerben vergeben werden,
 c. Auszeichnung besonderer Leistungen,
 d. Vergabe von Aufträgen,
+e. Ankäufe von Werken,
+1
+
 * K 1994 2591 und G 1994 405
 1
 GR 1994 384
@@ -136,14 +65,15 @@ GR 1994 384
 
 Nr. 402
 
-e. Ankäufe von Werken,
 f. fachliche Beratung,
 g. Zurverfügungstellen von kantonseigenen Räumlichkeiten, Einrichtungen und Anlagen,
 h. Unterstützung von Kulturbetrieben und -organisationen,
 i. Beteiligung an Kulturbetrieben.
 2
+
 Der Kanton führt das Historische Museum und das Natur-Museum. Er kann weitere
 Anstalten errichten oder eigene kulturelle Sammlungen unterhalten.
+
 3
 
 Der Kanton bemüht sich um gute Rahmenbedingungen für das Kulturschaffen und die
@@ -158,28 +88,23 @@ Zur Koordination der Kulturförderung arbeitet der Kanton mit Gemeinden, Gemeind
 2
 
 Er regt zur Zusammenarbeit unter Kulturträgern an und fördert den Kulturkontakt und
-den Kulturaustausch.2
+den Kulturaustausch. 2
 3
-
-Die Förderung lokal und regional bedeutender Kultur ist Sache der Gemeinden. Sie arbeiten zu diesem Zwecke zusammen.3
+Die Förderung lokal und regional bedeutender Kultur ist Sache der Gemeinden. Sie arbeiten zu diesem Zwecke zusammen. 3
 4
 
 …4
 
 §5
-
 Subsidiarität
-
 Die kantonale Kulturförderung ist gegenüber Leistungen von Privaten, Gemeinden und
 Gemeindeverbänden grundsätzlich subsidiär.
-
 §6
 
 Zuständigkeiten
-
+Der Regierungsrat erlässt die für die Anwendung dieses Gesetzes notwendigen Verordnungen.
 1
 
-Der Regierungsrat erlässt die für die Anwendung dieses Gesetzes notwendigen Verordnungen.
 2
 Er wählt zur fachlichen Beratung der zuständigen Behörden eine kantonale Kulturförderungskommission auf eine ordentliche Amtsdauer von vier Jahren und beruft bei Bedarf weitere Fachkommissionen und Jurys. Er kann der Kulturförderungskommission
 und allfälligen weiteren Fachkommissionen für besondere Bereiche oder Gegenstände
@@ -200,7 +125,8 @@ Nr. 402
 3
 
 3
-Das Bildungs- und Kulturdepartement5 vollzieht das Gesetz und die Verordnungen des
+
+Das Bildungs- und Kulturdepartement 5 vollzieht das Gesetz und die Verordnungen des
 Regierungsrates.
 
 §7
@@ -234,10 +160,11 @@ dem Kunstmuseum Luzern Leistungsaufträge und richtet ihnen Beiträge aus. Die B
 4
 
 Die Ausgaben des Zweckverbands werden von den Mitgliedern im Verhältnis ihrer Beteiligungen getragen. Beitragserhöhungen, die über eine Anpassung an die Teuerung hinausgehen, bedürfen der Genehmigung des Kantonsrates und der Stadt Luzern.
+
 5
-Die festen Finanzierungsanteile gemäss Absatz 4 binden die Ausgaben im Sinn von § 6
-des Finanzhaushaltgesetzes vom 13. September 19778. Die Verbandsmitglieder sind zur
-Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet.
+Die festen Finanzierungsanteile gemäss Absatz 4 binden die Ausgaben im Sinn von
+§ 26 des Gesetzes über die Steuerung der Finanzen und Leistungen vom 13. September
+20108. Die Verbandsmitglieder sind zur Bezahlung der von der Delegiertenversammlung beschlossenen ordentlichen und ausserordentlichen Beiträge verpflichtet. 9
 6
 
 Das Nähere wird nach den Vorgaben des Gemeindegesetzes vom 4. Mai 2004 in den
@@ -252,50 +179,52 @@ Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2
 7
 SRL Nr. 150
 8
-SRL Nr. 600
+SRL Nr. 600 (G 2010 252)
+9
+Fassung gemäss Gesetz über die Steuerung der Finanzen und Leistungen vom 13. September 2010, in
+Kraft seit dem 1. Januar 2011 (G 2010 252).
 
 4
 
-§ 89
-
 Nr. 402
-Ausschluss eines Rechtsanspruchs
 
+§ 810
+
+Ausschluss eines Rechtsanspruchs
 Mit Ausnahme der Leistungen nach § 7a besteht kein Rechtsanspruch auf Leistungen
 des Kantons und der Gemeinden.
 
-§ 910
+§ 911
 
 Übergangsbestimmung zur Änderung vom 10. September 2007
-
-1
-
 Der Zweckverband beschliesst über die Beiträge ab 2009. Die Finanzierungsanteile
 von Kanton und Stadt Luzern gemäss § 7a kommen ab 2012 zur Anwendung.
+1
+
 2
+
 Bei der Finanzierung des Kunstmuseums Luzern kommen für die Jahre 2009 bis 2011
 die heutigen Finanzierungsanteile von Kanton und Stadt zur Anwendung.
+
 3
 
 Bei der Finanzierung des Luzerner Sinfonieorchesters und des Luzerner Theaters werden die Beitragssätze für die Jahre 2009 bis 2011, ausgehend von einer hälftigen Kostentragung von Kanton und Stadt im Jahre 2008, schrittweise den Beitragssätzen gemäss
 § 7a Absatz 2 angepasst.
 
 § 10
-
 Inkrafttreten
-
-Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum11.
+Das Gesetz tritt am 1. Januar 1995 in Kraft. Es unterliegt dem fakultativen Referendum 12.
 
 Luzern, 13. September 1994
 Im Namen des Grossen Rates
 Der Präsident: Anton F. Steffen
 Der Staatsschreiber: Viktor Baumeler
 
-9
-
-Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+10
 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 342).
 11
+Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
+(G 2007 342).
+12
 Die Referendumsfrist lief am 18. November 1994 unbenützt ab (K 1994 3278).
-10
