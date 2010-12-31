@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.3"
 title: "Loi sur le contrôle des finances"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63100/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12006"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ octobre
 
 Loi
 sur le contrôle des finances (LCCF)
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 69 et 77 de la Constitution de la République et Canton de
@@ -79,7 +83,9 @@ Le CCF traite avec le Conseil d'Etat.
 
 Le Conseil d'Etat définit ses relations avec le CCF.
 
-FO 2006 No 79
+o
+
+FO 2006 N 79
 1)
 RSN 101
 
@@ -98,7 +104,6 @@ Organe de révision Art. 7
 Une fois par législature, un réviseur externe vérifie les comptes de
 fonctionnement du CCF et procède au contrôle de la qualité et à l'évaluation
 des prestations.
-
 2
 
 Le Conseil d'Etat désigne le réviseur externe et lui attribue un mandat. Le
@@ -192,7 +197,6 @@ comptable;
 f) de procéder à la révision des comptes annuels des entités prévues à
 l'article 12, alinéa 2;
 g) de remplir les mandats de contrôle attribués par la Confédération.
-
 Surveillance en
 dehors de
 l'administration
@@ -363,13 +367,7 @@ Modification du
 droit en vigueur
 
 Art. 25 Les modifications du droit en vigueur figurent en annexe.
-
-Disposition
-transitoire
-
-Art. 26 Jusqu'à la création du Conseil de la magistrature, le CCF peut
-assister le Tribunal cantonal, dans l'exercice de la surveillance financière qui
-lui incombe.
+Art. 262)
 
 Entrée en vigueur
 
@@ -390,6 +388,12 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d’Etat le 4 décembre 2006.
 L’entrée en vigueur est fixée avec effet au 1er janvier 2007.
 
+2)
+
+er
+
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+
 5
 
 601.3
@@ -398,28 +402,28 @@ Annexe
 
 Modification du droit en vigueur
 Le droit en vigueur est modifié comme suit:
-1. Loi sur les finances, du 21 octobre 19802)
+1. Loi sur les finances, du 21 octobre 19803)
 Art. 48 à 57
 Abrogés
 2. Le terme "inspection des finances" est remplacé par celui de "contrôle
 cantonal des finances" dans les textes suivants:
-a) article 33, alinéa 2, de la loi sur la viticulture (LVit), du 30 juin 19763);
+a) article 33, alinéa 2, de la loi sur la viticulture (LVit), du 30 juin 19764);
 b) chiffre 3 de l'annexe intitulée "Liste des fonctions de l'administration
 cantonale incompatibles avec le mandat de député au Grand Conseil" à
-la loi sur les droits politiques (LDP), du 17 octobre 19844);
+la loi sur les droits politiques (LDP), du 17 octobre 19845);
 c) article 7, alinéa 1, lettre b, de la loi sur la haute surveillance de la gestion
 du Tribunal cantonal et l'exercice des autres compétences du Grand
 Conseil en matière judiciaire (loi sur la haute surveillance, LHS), du 27
-janvier 20045);
+janvier 20046);
 d) article 38, alinéa 2, du décret portant adhésion du canton de Neuchâtel à
 la convention visant à la création de la Haute école ARC NeuchâtelBerne-Jura et portant abrogation des dispositions légales relatives à la
-Haute école neuchâteloise (HEN), du 28 janvier 20046).
+Haute école neuchâteloise (HEN), du 28 janvier 20047).
 
-2)
 3)
 4)
 5)
 6)
+7)
 
 6
 
