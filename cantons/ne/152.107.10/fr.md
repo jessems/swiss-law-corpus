@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.107.10"
 title: "Arrêté concernant le service juridique de l'Etat"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57138/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10818"
 format: "pdf"
 ---
@@ -18,10 +18,13 @@ Arrêté
 concernant le service juridique de l'Etat
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat, du 23 juin 19241);
+1)
+
+vu la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924 ;
 sur la proposition du conseiller d'Etat, chef du département des Finances,
 arrête:
 
@@ -31,8 +34,8 @@ l'ensemble des problèmes de droit qui se posent à l'Etat et à ses
 spécialisés travaillant dans un autre service de l'administration cantonale.
 2
 
-Il est placé sous l'autorité du chef du Département de la justice, de la sécurité
-et des finances.
+Il est placé sous l'autorité du chef du Département de la justice, de la
+sécurité et des finances.
 3
 
 Il travaille en étroite collaboration avec l'ensemble des départements de
@@ -42,7 +45,12 @@ a) d'un chef de service;
 b) d'un adjoint;
 c) d'un certain nombre de juristes;
 d) du personnel administratif nécessaire.
-Art. 33) 1Le Conseil d'Etat, les chefs de départements de l'administration
+3)
+
+1
+
+Art. 3
+Le Conseil d'Etat, les chefs de départements de l'administration
 cantonale et les directions des établissements de l'Etat soumettent pour
 examen au service juridique, en s'adressant en principe à son chef, tous les
 problèmes de droit importants qui se posent à l'Etat et qui ne sont pas confiés
@@ -84,7 +92,9 @@ Il veille à ce qu'une certaine spécialisation s'établisse entre les intéress
 En cas de besoin, et après s'être assuré l'accord de l'autorité qui l'a saisi, il
 peut confier l'étude d'un problème déterminé à un juriste ou à plusieurs juristes
 qui ne sont pas rattachés à l'administration cantonale.
-Art. 5 1Chaque juriste examine de manière indépendante les problèmes qui
+1
+
+Art. 5 Chaque juriste examine de manière indépendante les problèmes qui
 lui sont soumis et il prend en particulier librement les contacts nécessaires
 avec les services de l'administration cantonale et avec toute autre autorité ou
 personne intéressée.
@@ -118,30 +128,42 @@ La conférence s'organise librement.
 
 Elle est convoquée par son président, agissant d'office ou à la demande d'un
 autre de ses membres.
-Art. 7 1Toutes les décisions prises sur recours par le Conseil d'Etat, par les
+4)
+
+1
+
+Art. 7
+Toutes les décisions prises sur recours par le Conseil d'Etat, par les
 chefs de départements de l'administration cantonale et par les directions des
 établissements de l'Etat en matière de droit constitutionnel, public ou
 administratif sont communiquées d'office au service juridique.
 2
 
 Le service juridique procède au classement de ces décisions et des décisions
-qui sont prises par le Tribunal administratif ou par une autre autorité
-neuchâteloise en matière de droit constitutionnel, public ou administratif et qui
-parviennent à sa connaissance.
+qui sont prises par le Tribunal cantonal ou par une autre autorité neuchâteloise
+en matière de droit constitutionnel, public ou administratif et qui parviennent à
+sa connaissance.
 3
 
 Les décisions en question peuvent être consultées en tout temps par tous les
 services de l'administration cantonale et par tous les établissements de l'Etat.
-Art. 84) 1Une bibliothèque juridique centrale est créée et administrée par le
-service juridique.
 
 4)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 152.107.10
+5)
+
+1
+
+Art. 8
+Une bibliothèque juridique centrale est créée et administrée par le
+service juridique.
 2
 
 Tous les juristes travaillant au service de l'administration cantonale y ont libre
@@ -151,18 +173,25 @@ accès.
 Les autres fonctionnaires de l'Etat et des établissements de l'Etat y ont accès
 aux conditions fixées par le Département de la justice, de la sécurité et des
 finances.
+6)
+
 Art. 9 La conférence instituée à l'article 6 du présent arrêté choisit au début
 de chaque année civile les décisions de principe rendues l'année précédente
 en matière de droit constitutionnel, public ou administratif par le Conseil d'Etat
-ou par une autorité cantonale autre que le Tribunal administratif et destinées à
+ou par une autorité cantonale autre que le Tribunal cantonal et destinées à
 être publiées dans le Recueil de jurisprudence neuchâteloise.
-Art. 105) Le Département de la justice, de la sécurité et des finances est
+Art. 107) Le Département de la justice, de la sécurité et des finances est
 chargé de l'application du présent arrêté, qui entre immédiatement en vigueur,
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
+il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 5)
+6)
+7)
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
