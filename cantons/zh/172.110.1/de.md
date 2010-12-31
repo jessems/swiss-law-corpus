@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2009-11-01"
-source: "https://zh.odat.ch/cc/172.110.1-067.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/172.110.1-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -29,7 +29,7 @@ verfügt:
 - a. Bereiche:
   - 1. Amt für Justizvollzug (JuV),
   - 2. Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene [SVE]),
-  - 3. Jugendstaatsanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege [JSP]),
+  - 3. [^3] Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege [JSP]),
   - 4. Gemeindeamt (GAZ),
 - b. Fachämter:
   - 1. Handelsregisteramt (HRA),
@@ -44,16 +44,11 @@ verfügt:
 
 <sup>2</sup> Die Gliederung der Bereiche und der Fachämter richtet sich nach Anhang 1 dieser Verordnung.
 
-###### § 2 Administrativ angegliederte Bereiche
+###### § 2[^3] Administrativ angegliederte Bereiche
 
-<sup>1</sup> Der Direktion sind folgende Bereiche administrativ angegliedert:
+<sup>1</sup> Der Direktion sind die Bezirksratskanzleien angegliedert.
 
-- a. Baurekurskommissionen,
-- b. Steuerrekurskommissionen,
-- c. Bezirksratskanzleien,
-- d. Schlichtungsstelle für Streitigkeiten über Diskriminierungen im Erwerbsleben.
-
-<sup>2</sup> Für die administrativ angegliederten Bereiche gilt diese Verordnung direkt, wo es ausdrücklich erwähnt ist, und sinngemäss, soweit dies mit deren Funktion und Aufgaben vereinbar ist.
+<sup>2</sup> Für diese gilt die Verordnung direkt, wo es ausdrücklich erwähnt ist, und sinngemäss, soweit dies mit deren Funktion und Aufgaben vereinbar ist.
 
 # 2. Abschnitt: Organisation
 
@@ -73,16 +68,13 @@ verfügt:
 - f. gewährleistet die Vollzugs- und Rechtspflegeaufgaben der Direktion,
 - g. führt die ihm direkt Unterstellten und legt die Führungsinstrumente der Direktion fest.
 
-###### § 4 Unterstellungen
+###### § 4[^3] Unterstellungen
 
 Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 
 - a. die Generalsekretärin oder der Generalsekretär,
 - b. die Leiterinnen und Leiter der Verwaltungseinheiten,
-- c. bei den administrativ angegliederten Bereichen:
-  - 1. die Präsidentinnen und Präsidenten der Steuerrekurskommissionen,
-  - 2. die Kanzleichefin oder der Kanzleichef der Baurekurskommissionen,
-- d. die Direktionsassistenz.
+- c. die Direktionsassistenz.
 
 ## B. Generalsekretariat
 
@@ -139,9 +131,9 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 - b. Rechtspflege namens der Direktion (Rechtsmitteldienst),
 - c. Juristische und fachliche Unterstützung der Verwaltungseinheiten,
 - d. Leitung von oder Mitwirkung bei Rechtsetzungsvorhaben und anderen Projekten,
-- e. Aufgaben des Gesetzgebungsdienstes gemäss Rechtsetzungsverordnung vom 29. November 2000[^3],
+- e. Aufgaben des Gesetzgebungsdienstes gemäss Rechtsetzungsverordnung vom 29. November 2000[^4],
 - f. Unterstützung und Koordination der Prävention und Intervention gegen häusliche Gewalt,
-- g. Vollzug des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^4] auf Stufe Direktion.
+- g. Vollzug des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 (IDG)[^5] auf Stufe Direktion.
 
 <sup>3</sup> Die Leitung des Rechtsmitteldienstes unterzeichnet im Namen der Direktion Rechtsmittelentscheide sowie Eingaben an Rechtsmittelinstanzen. Prozessleitende Entscheide von untergeordneter Bedeutung unterzeichnen die Sachbearbeitenden im Namen der Direktion.
 
@@ -151,7 +143,7 @@ Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
 
 <sup>2</sup> Die Hauptabteilung nimmt insbesondere folgende Aufgaben wahr:
 
-- a. Durchführung und Koordination der Prozesse gemäss Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^5] einschliesslich Ressourcen- und Investitionsplanung aus Sicht der Direktion,
+- a. Durchführung und Koordination der Prozesse gemäss Gesetz über Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)[^6] einschliesslich Ressourcen- und Investitionsplanung aus Sicht der Direktion,
 - b. Finanzbuchungen für die Verwaltungseinheiten der Direktion und deren fachliche Beratung im Finanzwesen,
 - c. Unterstützungsleistungen für das Direktionscontrolling,
 - d. Durchführung und Begleitung von Submissionsverfahren,
@@ -218,7 +210,7 @@ Die Verwaltungseinheiten
 - b. regelt schriftlich ihre oder seine Stellvertretung sowie die Stellvertretung der Direktunterstellten,
 - c. bezeichnet Ansprechpersonen für die Zusammenarbeit mit dem Generalsekretariat, andern Verwaltungseinheiten und Dritten,
 - d. legt die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen fest,
-- e. trifft die nach IDG[^4] erforderlichen Regelungen für die Verwaltungseinheit.
+- e. trifft die nach IDG[^5] erforderlichen Regelungen für die Verwaltungseinheit.
 
 <sup>2</sup> Die Leiterin oder der Leiter eines Bereichs oder eines Fachamts legt überdies schriftlich fest:
 
@@ -253,7 +245,7 @@ Die Verwaltungseinheiten
 - a. in eigenem Namen: in Fällen gemäss § 66 Abs. 1 VOG RR[^2],
 - b. im Namen der Direktion: in den Aufgabenbereichen gemäss Anhang 2.
 
-<sup>2</sup> Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a Abs. 2 lit. b des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^6] erheben können.
+<sup>2</sup> Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a Abs. 2 lit. b des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^7] erheben können.
 
 <sup>3</sup> Wird Einsprache erhoben, entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher.
 
@@ -286,7 +278,7 @@ Die Verwaltungseinheiten nehmen die in den Querschnittbereichen Planung und Steu
 <sup>1</sup> Die Verwaltungseinheiten und das Generalsekretariat beschliessen über
 
 - a. neue und gebundene Ausgaben bis zu den in Anhang 3 genannten Beträgen,
-- b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der Direktion (§ 39 Finanzcontrollingverordnung[^7]), wenn sie sich aus dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4 aufgeführt ist,
+- b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der Direktion ( § 39 Finanzcontrollingverordnung[^8]), wenn sie sich aus dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4 aufgeführt ist,
 - c. Ausgaben gemäss Spezialbestimmungen in einzelnen Sacherlassen.
 
 <sup>2</sup> Eine Ausgabe bedarf unabhängig ihrer Höhe der Zustimmung der Direktionsvorsteherin oder des Direktionsvorstehers, wenn sie
@@ -484,7 +476,39 @@ Führungskräfte und Mitarbeitende kommunizieren aktiv und holen sich die für i
 
 <sup>2</sup> Die Anfragen werden vertraulich behandelt.
 
-# 4. Abschnitt: Aussenkontakte und Medien
+# 4. Abschnitt: Elektronischer Rechtsverkehr[^9]
+
+###### § 40a[^9] Geltungsbereich
+
+Die Bestimmungen dieses Abschnitts gelten für Verwaltungseinheiten, die Verfahren durchführen, auf welche die Schweizerische Zivilprozessordnung vom 19. Dezember 2008[^10] oder die Schweizerische Strafprozessordnung vom 5. Oktober 2007[^11]
+
+Anwendung findet.
+
+###### § 40b[^9] Behördenadressen
+
+<sup>1</sup> Das Generalsekretariat legt nach Rücksprache mit der betreffenden Verwaltungseinheit deren Behördenadresse gemäss Art. 5 der Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSchK)[^12] fest.
+
+<sup>2</sup> Die Hauptabteilung LFC führt ein Verzeichnis der Behördenadressen. Sie meldet die Adressen und ihre Änderungen umgehend der Bundeskanzlei.
+
+###### § 40c[^9] Signaturberechtigte Person
+
+<sup>1</sup> In jeder Verwaltungseinheit verfügen mindestens eine Person und eine Stellvertretung über eine qualifizierte elektronische Signatur nach Art. 7 VeÜ-ZSSchK[^12] (signaturberechtigte Personen).
+
+<sup>2</sup> Die Verwaltungseinheiten melden die signaturberechtigten Personen der Hauptabteilung LFC. Sie führt eine Liste über diese Personen.
+
+###### § 40d[^9] Elektronische Eingabe an die Verwaltung
+
+<sup>1</sup> Die signaturberechtigte Person prüft regelmässig, ob elektronische Eingaben eingegangen sind.
+
+<sup>2</sup> Erfolgt eine elektronische Eingabe, führt sie den Trägerwandel nach Art. 13 VeÜ-ZSSchK[^12] durch und stellt den Papierausdruck der zuständigen Person auf dem üblichen Postweg zu.
+
+###### § 40e[^9] Elektronische Zustellung durch die Verwaltung
+
+<sup>1</sup> Verlangt eine Person die elektronische Zustellung von Mitteilungen gemäss Art. 9 Abs. 3 oder Art. 12 Abs. 1 VeÜ-ZSSchK[^12], bestätigt die signaturberechtigte Person mit einem Vermerk in der elektronischen Version der Mitteilung, dass diese mit der Originalversion der Mitteilung übereinstimmt. Sie übermittelt die elektronische Version der Mitteilung im Format PDF/A.
+
+<sup>2</sup> Personen, die in allen Verfahren die Mitteilungen auf elektronischem Weg wünschen (Art. 9 Abs. 3 VeÜ-ZSSchK[^12]), werden in der Geschäftskontrolle entsprechend gekennzeichnet.
+
+# 5. Abschnitt: Aussenkontakte und Medien[^3]
 
 ###### § 41 Zuständigkeiten
 
@@ -492,7 +516,7 @@ Führungskräfte und Mitarbeitende kommunizieren aktiv und holen sich die für i
 
 <sup>2</sup> Die Verwaltungseinheiten äussern sich gegenüber Medien und Dritten zu Geschäften und Vorkommnissen aus ihrem Aufgabenbereich. Sie können auf in der Öffentlichkeit bereits geäusserte politische Standpunkte der Direktion Bezug nehmen.
 
-<sup>3</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss IDG[^4] in ihrem Aufgabenbereich. Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen.
+<sup>3</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss IDG[^5] in ihrem Aufgabenbereich. Betrifft ein Gesuch Belange der gesamten Direktion oder den Aufgabenbereich mehrerer Verwaltungseinheiten der Direktion, ist es dem Generalsekretariat zu überweisen.
 
 <sup>4</sup> In Zweifelsfällen nehmen die Verwaltungseinheiten vor der Erteilung von Auskünften an Medien und Dritte auf dem Dienstweg Rücksprache mit der Direktion.
 
@@ -520,7 +544,7 @@ Führungskräfte und Mitarbeitende kommunizieren aktiv und holen sich die für i
 
 <sup>4</sup> Treten Mitarbeitende der Direktion in der Öffentlichkeit auf, haben Inhalt und Erscheinung ihres Auftritts der Bedeutung der Angelegenheit und der Funktion der oder des Mitarbeitenden zu entsprechen.
 
-# 5. Abschnitt: Schlussbestimmungen
+# 6. Abschnitt: Schlussbestimmungen[^3]
 
 ###### § 45 Umsetzung
 
@@ -530,8 +554,6 @@ Die Verwaltungseinheiten erlassen die Organisationsregelungen gemäss § 15 bis 
 
 Diese Verordnung tritt am 1. November 2009 in Kraft.
 
-Direktion der Justiz und des Innern Notter
-
 # Anhang 1: Gliederung der Bereiche und Fachämter
 
 (§ 1)
@@ -539,9 +561,9 @@ Direktion der Justiz und des Innern Notter
 | Verwaltungseinheit | Gliederung |
 |---|---|
 | 1. Bereiche |  |
-| 1.1 Amt für Justizvollzug | a. Stabsdienst b. Bewährungs- und Vollzugsdienste c. Psychiatrisch-Psychologischer Dienst d. Strafanstalt Pöschwies e. Massnahmenzentrum Uitikon f. Gefängnisse Kanton Zürich |
+| 1.1 Amt für Justizvollzug | a. Stabsdienst b. Bewährungs- und Vollzugsdienste c. Psychiatrisch-Psychologischer Dienst d.<sup>[^3]</sup> Justizvollzugsanstalt Pöschwies e. Massnahmenzentrum Uitikon f. Gefängnisse Kanton Zürich |
 | 1.2 Strafverfolgung Erwachsene | a. Oberstaatsanwaltschaft (OSTA) b. Allgemeine Staatsanwaltschaften (ASTA): I. Zürich-Limmat II. Zürich-Sihl III. Winterthur/Unterland IV. See/Oberland V. Limmattal/Albis c. Besondere Staatsanwaltschaften (BSTA): I. Besondere Untersuchungen und Rechtshilfe II. Betäubungsmitteldelikte und organisierte Kriminalität III. Wirtschaftsdelikte IV. Gewaltdelikte |
-| 1.3 Jugendstrafrechtspflege | a. Jugendstaatsanwaltschaft (JStA) b. Jugendanwaltschaften (JugA): I. Stadt Zürich II. Winterthur III. Unterland IV. See/Oberland V. Limmattal/Albis |
+| 1.3 Jugendstrafrechtspflege | a.<sup>[^3]</sup> Oberjugendanwaltschaft (OJUGA) b.<sup>[^3]</sup> Jugendanwaltschaften (JugA): I.<sup>[^3]</sup> Zürich-Stadt II. Winterthur III. Unterland IV. See/Oberland V. Limmattal/Albis |
 | 1.4 Gemeindeamt | a. Stabsdienst b. Gemeindefinanzen c. Revisionsdienste d. Gemeinderecht e. Einbürgerungen f. Zivilstandswesen |
 
 ## 2. Fachämter
@@ -556,9 +578,9 @@ Direktion der Justiz und des Innern Notter
 
 (§ 17 Abs. 1 lit. b)
 
-| Verwaltungseinheit | Sachbereiche mit Entscheidbefugnis im Namen der Direktion |
-|---|---|
-| Gemeindeamt | a. Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung, b. Namensänderungen gemäss Art. 30 Zivilgesetzbuch<sup>[^8]</sup>, c. Geschäfte als vormundschaftliche Aufsichtsbehörde zweiter Instanz, soweit nicht der Rekurs an das Obergericht gegeben ist. |
+| Verwaltungseinheit Sachbereiche mit Entscheidbefugnis im Namen der Direktion |  |  |
+|---|---|---|
+| Gemeindeamt | a. b.<sup>[^3]</sup> c. | Antragstellung an das Eidgenössische Justiz- und Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung, Beschwerdeentscheide gemäss Art. 90 Abs. 1 der eidgenössischen Zivilstandsverordnung vom 28. April 2004<sup>[^13]</sup> bei Rechtsmitteln gegen Anordnungen kommunaler Zivilstandsämter, Geschäfte als vormundschaftliche Aufsichtsbehörde zweiter Instanz, soweit nicht der Rekurs an das Obergericht gegeben ist. |
 
 ## Anhang 3: Allgemeine Ausgabenkompetenzen
 
@@ -584,16 +606,22 @@ Direktion der Justiz und des Innern Notter
 | LS 132.1 | Finanzausgleichsgesetz – Steuerkraftausgleich – Investitionsbeiträge – Steuerfussausgleich | § 11 Abs. 2 § 20 § 26 | unbegrenzt einmalig bis 2 Mio. unbegrenzt |
 | LS 161 | Gesetz über die politischen Rechte – Druck von Wahl- und Abstimmungsunterlagen | §§ 60 f.; § 95 | – einmalig bis 1 Mio. – wiederkehrend bis 200 000 |
 | LS 321 | Kantonale Strafprozessordnung – Kosten einer Strafuntersuchung | §§ 20 ff. | unbegrenzt |
-| Schweizerische Strafprozessordnung – Kosten einer Strafuntersuchung | Art. 299 ff.; Art. 308 ff. | unbegrenzt |  |
+| SR 312.0 | Schweizerische Strafprozessordnung – Kosten einer Strafuntersuchung | Art. 299 ff.; Art. 308 ff. | unbegrenzt |
 | LS 331 | Straf- und Justizvollzugsgesetz – Kosten des Vollzugs einer strafrechtlichen Sanktion gegenüber einer erwachsenen Person – Kosten des Vollzugs von Schutzmassnahmen und Strafen gemäss Jugendstrafrecht | §§ 14 ff. §§ 33 ff. | unbegrenzt unbegrenzt |
 | LS 341 | Einführungsgesetz zum Opferhilfegesetz – Entschädigung und Genugtuung an Opfer | §§ 8 ff. | – einmalig bis 1 Mio. – wiederkehrend bis 200 000 |
 | SR 312.5 | Opferhilfegesetz – Beiträge für Hilfeleistungen Dritter | Art. 16 | – einmalig bis 1 Mio. – wiederkehrend bis 200 000 |
 
 [^1]: OS 64, 576.
 [^2]: LS 172.11.
-[^3]: LS 172.16.
-[^4]: LS 170.4.
-[^5]: LS 611.
-[^6]: LS 175.2.
-[^7]: LS 611.2.
-[^8]: SR 210.
+[^3]: Fassung gemäss Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
+[^4]: LS 172.16.
+[^5]: LS 170.4.
+[^6]: LS 611.
+[^7]: LS 175.2.
+[^8]: LS 611.2.
+[^9]: Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In Kraft seit 1. Januar 2011.
+[^10]: SR 272.
+[^11]: SR 312.0.
+[^12]: SR 272.1.
+[^13]: SR 211.112.2.
+[^14]: SR 210.
