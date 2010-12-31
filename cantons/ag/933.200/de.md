@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/5323/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1424"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Einführungsgesetz zum Bundesgesetz über die Jagd und
 den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz
 des Kantons Aargau, AJSG)
-Vom 24. Februar 2009 (Stand 1. Januar 2010)
+Vom 24. Februar 2009 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 25 des Bundesgesetzes über die Jagd und den Schutz wildlebender
@@ -364,28 +364,27 @@ nicht ausbreiten und vermehren können.
 Verhütung von Schäden
 1
 Wildschäden sind zum Schutz von Wald, landwirtschaftlichen Kulturen und
-Nutztieren zu verhüten. 2)
+Nutztieren zu verhüten. 1)
 2
 Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die
 Bewirtschaftung des Grundeigentums zuständigen Personen treffen die zumutbaren
 Verhütungsmassnahmen und sprechen diese mit der zuständigen Jagdgesellschaft
-ab. 3)
+ab. 1)
 § 22
 Selbsthilfemassnahmen
 1
 Der Regierungsrat regelt, unter welchen Voraussetzungen gegen welche Wildtiere
-und mit welchen Mitteln Selbsthilfemassnahmen zulässig sind. 4)
+und mit welchen Mitteln Selbsthilfemassnahmen zulässig sind. 1)
 § 23
 Abgeltung von Schäden; Grundsatz
 1
 Schäden an Wald, landwirtschaftlichen Kulturen und Nutztieren, welche jagdbare
-oder bestimmte geschützte Wildtiere verursachen, werden angemessen
-abgegolten. 5)
+oder bestimmte geschützte Wildtiere verursachen, werden angemessen abgegolten. 1)
 2
 An Stelle einer Schadenabgeltung können auch Beiträge an Verhütungsmassnahmen geleistet werden, wenn diese eine gute Wirkung erzielen und die
-Kosten in einem angemessenen Verhältnis zur möglichen Schadensumme stehen. 6)
+Kosten in einem angemessenen Verhältnis zur möglichen Schadensumme stehen. 1)
 3
-Kein Anspruch auf Schadenabgeltung besteht, wenn 7)
+Kein Anspruch auf Schadenabgeltung besteht, wenn 1)
 a)
 die Geschädigten die zumutbaren Verhütungsmassnahmen nicht getroffen
 haben,
@@ -396,42 +395,31 @@ c)
 Selbsthilfemassnahmen zulässig gewesen wären,
 d)
 die Jagd nicht oder nur eingeschränkt ausgeübt werden darf.
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-
-7
-
-933.200
 § 24
 Abgeltung und Beiträge durch die Jagdgesellschaft
 1
 Die zuständige Jagdgesellschaft gilt Schäden ab, die jagdbare Wildtiere an Wald
 und landwirtschaftlichen Kulturen anrichten. 1)
+
+1)
+
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
+
+7
+
+933.200
 2
+
 Sie leistet Beiträge an Verhütungsmassnahmen im Wald, wenn diese zum Schutz
 von Verjüngungen mit standortgerechten Baumarten nötig sind. Diese Beiträge, die
 auch in Form von Arbeitsleistungen erbracht werden können, belaufen sich auf
-einen Drittel der Kosten der Verhütungsmassnahmen. 2)
+einen Drittel der Kosten der Verhütungsmassnahmen. 1)
 3
-Das zuständige Departement kann für diese Kosten Pauschalansätze festlegen. 3)
+Das zuständige Departement kann für diese Kosten Pauschalansätze festlegen. 1)
 § 25
 Abgeltung und Beiträge durch den Kanton
 1
-Der Kanton leistet Abgeltungen für Schäden, die 4)
+Der Kanton leistet Abgeltungen für Schäden, die 1)
 a)
 bestimmte geschützte Wildtiere an Wald, landwirtschaftlichen Kulturen und
 Nutztieren anrichten,
@@ -444,66 +432,51 @@ jagdbare Wildtiere an Nutztieren anrichten.
 2
 Er kann Beiträge leisten an Verhütungsmassnahmen für spezielle, durch
 Verordnung bezeichnete landwirtschaftliche Kulturen und für spezielle waldbauliche
-Massnahmen. 5)
+Massnahmen. 1)
 3
 Er kann in ausserordentlichen Schadensituationen weitere Abgeltungen und
-Beiträge an Massnahmen zur Schadenreduktion leisten. 6)
+Beiträge an Massnahmen zur Schadenreduktion leisten. 1)
 § 26
 Entlastung der Jagdgesellschaften
 1
 Sobald die Summe geleisteter Abgeltungen und Beiträge an Verhütungsmassnahmen im Wald einen Viertel des Jahrespachtzinses einer
 Jagdgesellschaft übersteigt, übernimmt der Kanton für den Rest des Jahrs die
-Abgeltungen und Beiträge. 7)
+Abgeltungen und Beiträge. 1)
 2
 Überschreiten die gesamten Abgeltungen und Beiträge in einem Revier drei Viertel
 des Jahrespachtzinses, zeigt die betroffene Jagdgesellschaft auf, welche
 Massnahmen zur Schadenminderung sie bisher getroffen hat und welche
 zusätzlichen Massnahmen in Absprache mit den Geschädigten getroffen werden
-sollen. 8)
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-8
-
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-
-933.200
+sollen. 1)
 3
-
 Erfüllt die Jagdgesellschaft ihre jagdlichen Verpflichtungen nachweislich nicht, hat
 sie die drei Viertel des Jahrespachtzinses übersteigenden Kosten bis zum vollen
 Betrag zu übernehmen. 1)
-
 § 27
 Schadenabschätzung; Beurteilung von Verhütungsmassnahmen
 1
 Wildschäden, die den festgelegten Bagatellbetrag überschreiten, werden durch
-Fachpersonen des zuständigen Departements vor Ort abgeschätzt. 2)
+Fachpersonen des zuständigen Departements vor Ort abgeschätzt. 1)
+
+1)
+
+8
+
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
+
+933.200
 2
+
 Auf den Beizug der zuständigen Fachpersonen kann bei Schäden bis höchstens
 Fr. 500.– verzichtet werden, wenn sich Jagdgesellschaft und Geschädigte darüber
-einigen. 3)
+einigen. 1)
 3
 Für die Beurteilung der Zweckmässigkeit von Verhütungsmassnahmen können
 betroffene Jagdgesellschaften sowie Grundeigentümerinnen und Grundeigentümer
-vom zuständigen Departement beauftragte Fachpersonen beiziehen. 4)
+vom zuständigen Departement beauftragte Fachpersonen beiziehen. 1)
 4
 Wird die Abschätzung oder die Beurteilung einer Verhütungsmassnahme
-bestritten, erlässt das zuständige Departement eine beschwerdefähige Verfügung. 5)
+bestritten, erlässt das zuständige Departement eine beschwerdefähige Verfügung. 1)
 
 5. Jagdbehörden
 § 28
@@ -528,38 +501,10 @@ und Verordnung keine abweichende Regelung vorsehen.
 Fachkommissionen
 Der Regierungsrat bestellt eine Jagdprüfungskommission für die Abnahme der
 Jagdprüfungen sowie eine beratende Jagdkommission.
-
-1
-
-1)
-2)
-3)
-4)
-5)
-
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
-
-9
-
-933.200
 2
-
-Das zuständige Departement
+Das zuständige Departement kann für bestimmte Aufgaben weitere
 Fachkommissionen einsetzen.
-
-kann
-
-für
-
-bestimmte
-
-Aufgaben
-
-weitere
+1
 
 6. Jagdaufsicht
 § 31
@@ -567,7 +512,16 @@ Jagdaufsicht
 1
 Die Jagdaufsicht im Jagdrevier wird durch die betreffende Jagdgesellschaft
 sichergestellt.
+
+1)
+
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 234)
+
+9
+
+933.200
 2
+
 Jede Jagdgesellschaft bestimmt eine Jagdaufseherin oder einen Jagdaufseher sowie
 eine Stellvertretung und holt die Zustimmung der betroffenen Gemeinden ein.
 Jagdaufseherinnen und Jagdaufseher sowie ihre Stellvertretung werden vom
@@ -608,15 +562,13 @@ Information
 Der Kanton und die betroffenen Verbände informieren die Bevölkerung über die
 Jagd sowie über die Lebensweise und die Bedürfnisse der Wildtiere und deren
 Schutz.
+2
+Die Jagdgesellschaften informieren die Gemeinden im Revier periodisch über ihre
+jagdlichen Tätigkeiten und die geplanten Massnahmen.
 
 10
 
 933.200
-2
-
-Die Jagdgesellschaften informieren die Gemeinden im Revier periodisch über ihre
-jagdlichen Tätigkeiten und die geplanten Massnahmen.
-
 8. Strafbestimmungen
 § 35
 Widerhandlungen gegen kantonales Recht
@@ -662,7 +614,12 @@ Im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehende Pachtverhältnisse
 laufen nach bisherigem Recht weiter, bis sie durch nach neuem Recht
 abgeschlossene Pachtverträge abgelöst werden. Altrechtliche Pachtverhältnisse
 laufen spätestens am 31. Dezember 2012 aus.
-
+2
+Im Zeitpunkt des Inkrafttretens dieses Gesetzes hängige Verfahren werden von den
+nach bisherigem Recht zuständigen Behörden nach neuem Recht zu Ende geführt.
+3
+Wer die Ausbildung zur Jägerin beziehungsweise zum Jäger nach bisherigem
+Recht begonnen hat, kann sie nach bisherigem Recht beenden.
 1)
 
 SR 311.0
@@ -670,21 +627,13 @@ SR 311.0
 11
 
 933.200
-2
-
-Im Zeitpunkt des Inkrafttretens dieses Gesetzes hängige Verfahren werden von den
-nach bisherigem Recht zuständigen Behörden nach neuem Recht zu Ende geführt.
-3
-Wer die Ausbildung zur Jägerin beziehungsweise zum Jäger nach bisherigem
-Recht begonnen hat, kann sie nach bisherigem Recht beenden.
 § 39
 Publikation und Inkrafttreten
+1
 Dieses Gesetz ist nach Genehmigung durch den Bund und nach unbenütztem
 Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk in der
 Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des
 Inkrafttretens.
-
-1
 
 Aarau, 24. Februar 2009
 
