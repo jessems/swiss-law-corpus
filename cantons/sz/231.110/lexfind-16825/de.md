@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Justizverordnung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/83096/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf-layout"
 ---
@@ -1808,7 +1808,7 @@ Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen
 [^18]: SR 351.1.
 [^19]: SR 313.0.
 [^20]: SR 220.
-[^21]: Inkraftsetzung der §§ 23, 24, 34, 47, 48 Bst. h und i, 50, 53 bis 55, 59, 63, 64, 114, Anhang Ziffer 4/§ 77 Bst. e am 1. April 2010 (Abl 2010 643) und die übrigen Bestimmungen am 1. Januar 2011 (Abl 2010 1508). Änderung vom 17. März 2010 ist am 1. Januar 2010 in Kraft getreten (Abl 2010 2291).
+[^21]: Inkraftsetzung der §§ 23, 24, 34, 47, 48 Bst. h und i, 50, 53 bis 55, 59, 63, 64, 114, Anhang Ziffer 4/§ 77 Bst. e am 1. April 2010 (Abl 2010 643) und die übrigen Bestimmungen am 1. Januar 2011 (Abl 2010 1508). Änderung vom 17. März 2010 ist am 1. Januar 2011 in Kraft getreten (Abl 2010 2291).
 [^22]: SRSZ 231.110; GS 16-427.
 [^23]: SRSZ 232.110; GS 16-563
 [^24]: SRSZ 232.210; GS 4-348.
