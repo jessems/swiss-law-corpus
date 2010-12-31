@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/84875/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84877/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -192,12 +192,12 @@ Im Gebäude anfallende Abwärme, insbesondere jene aus Kälteerzeugung sowie aus
 
 <sup>4</sup> Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht überschreiten:
 
-| bis 1000 m<sup>3</sup>/h | 3 m/s, |
-|---|---|
-| bis 2000 m<sup>3</sup>/h | 4 m/s, |
-| bis 4000 m<sup>3</sup>/h | 5 m/s, |
-| bis 10 000 m<sup>3</sup>/h | 6 m/s, |
-| über 10 000 m<sup>3</sup>/h | 7 m/s. |
+| bis | 1000 m<sup>3</sup>/h | 3 m/s, |
+|---|---|---|
+| bis | 2000 m<sup>3</sup>/h | 4 m/s, |
+| bis | 4000 m<sup>3</sup>/h | 5 m/s, |
+| bis | 10 000 m<sup>3</sup>/h | 6 m/s, |
+| über | 10 000 m<sup>3</sup>/h | 7 m/s. |
 
 <sup>5</sup> Grössere Luftgeschwindigkeiten sind zulässig, wenn mit einer fachgerechten Energieverbrauchsrechnung nachgewiesen wird, dass:
 
@@ -339,30 +339,46 @@ Als massgebenden Stand der Technik gelten:
 
 U-Wert-Grenzwerte bei Neubauten gemäss § 7 Abs. 3
 
-| Uli in Grenzwerte li in W/(m<sup>2</sup>K) mit Wärme-W/(m<sup>2</sup>K) ohne Wärmebrückennachweis brückennachweis |
-|---|
-| Bauteil gegen Bauteil Aussenkliunbeheizte Aussenkliunbeheizte ma oder Räume ma oder Räume weniger als oder mehr weniger als oder mehr 2 m im als 2 m im 2 m im als 2 m im Erdreich Erdreich Erdreich Erdreich |
-| opake Bauteile Decke, Dach, 0,20 0,25 0,17 0,25 Boden Wand, 0,20 0,28 0,17 0,25 opake Bauteile mit Flächenheizung 0,20 0,25 0,17 0,25 Fenster, Fenstertüren und Türen 1,30 1,60 1,30 1,60 Fenster mit vorgelagerten Heizkörpern 1,00 1,30 1,00 1,30 Tore (Türen grösser als 6 m<sup>2</sup>) 1,70 2,00 1,70 2,00 Storenkasten 0,50 0,50 0,50 0,50 |
-| Längenbezogener Wärmedurchgangskoeffizient ψ Grenzwerte W/(m K) Typ 1: Auskragungen in Form von Platten oder 0,30 Riegel Typ 2: Unterbrechung der Wärmedämmschicht 0,20 durch Wände, Böden oder Decken Typ 3: Unterbrechung der Wärmedämmschicht an 0,20 horizontalen oder vertikalen Gebäudekanten Typ 5: Fensteranschlag 0,10 |
-| Punktbezogener Wärmedurchgangskoeffizient χ Grenzwerte W/K Punktuelle Durchdringung der Wärmedämmung 0,30 |
+| Grenzwerte Uli in | Grenzwerte Uli in |
+|---|---|
+| W/(m<sup>2</sup>K) mit Wärme- | W/(m<sup>2</sup>K) ohne Wärme- |
+| brückennachweis | brückennachweis |
+| Bauteil gegen Bauteil Aussenkliunbeheizte | Aussenkliunbeheizte |
+| ma oder Räume | ma oder Räume |
+| weniger als oder mehr | weniger als oder mehr |
+| 2 m im als 2 m im | 2 m im als 2 m im |
+| Erdreich Erdreich | Erdreich Erdreich |
+| opake Bauteile Dach, Decke, 0,20 0,25 | 0,17 0,25 |
+| Wand, Boden 0,20 0,28 opake Bauteile mit | 0,17 0,25 |
+| Flächenheizung 0,20 0,25 | 0,17 0,25 |
+| Fenster, Fenstertüren und Türen 1,30 1,60 | 1,30 1,60 |
+| Fenster mit vorgelagerten Heizkörpern 1,00 1,30 | 1,00 1,30 |
+| Tore (Türen grösser als 6 m<sup>2</sup>) 1,70 2,00 | 1,70 2,00 |
+| Storenkasten 0,50 0,50 | 0,50 0,50 |
+| Längenbezogener Wärmedurchgangskoeffizient ψ | Grenzwerte W/(m K) |
+| Typ 1: Auskragungen in Form von Platten oder | 0,30 |
+| Riegel Typ 2: Unterbrechung der Wärmedämmschicht durch Wände, Böden oder Decken | 0,20 |
+| Typ 3: Unterbrechung der Wärmedämmschicht an horizontalen oder vertikalen Gebäudekanten | 0,20 |
+| Typ 5: Fensteranschlag | 0,10 |
+| Punktbezogener Wärmedurchgangskoeffizient χ | Grenzwerte W/K |
+| Punktuelle Durchdringung der Wärmedämmung | 0,30 |
 
 # Anhang 3
 
 U-Wert-Grenzwerte bei Umbauten und Umnutzungen gemäss § 7 Abs. 3
 
-Uli in W/(m<sup>2</sup>K) Grenzwerte
+Grenzwerte Uli in W/(m<sup>2</sup>K)
 
 | Bauteil gegen Bauteil opake Bauteile | Aussenklima oder weniger als 2 m im Erdreich | unbeheizte Räume oder mehr als 2 m im Erdreich |
 |---|---|---|
-| Decke, Dach, | 0,25 | 0,28 |
-| Boden Wand, | 0,25 | 0,30 |
+| Dach, Decke, | 0,25 | 0,28 |
+| Wand, Boden | 0,25 | 0,30 |
 | opake Bauteile mit | 0,25 | 0,28 |
 | Flächenheizung |  |  |
 | Fenster, Fenstertüren und Türen | 1,30 | 1,60 |
 | Fenster mit vorgelagerten Heizkörpern | 1,00 | 1,30 |
 | Tore (Türen grösser als 6 m<sup>2</sup>) | 1,70 | 2,00 |
-
-Storenkasten 0,50 0,50
+| Storenkasten | 0,50 | 0,50 |
 
 # Anhang 4
 
@@ -370,21 +386,21 @@ Grenzwerte für den Heizwärmebedarf von Neubauten, Umbauten und Umnutzungen gem
 
 Grenzwerte für Grenzwerte für Umbauten und
 
-|  | Neubauten | Umnutzungen |
-|---|---|---|
-| Gebäudekategorie Qh,li0 | ∆Qh,li MJ/m<sup>2</sup> MJ/m<sup>2</sup> | Qh,li_Umbauten/Umnutzungen MJ/m<sup>2</sup> |
-| I Wohnen MFH | 55 65 |  |
-| II Wohnen EFH | 65 65 |  |
-| III Verwaltung | 65 85 |  |
-| IV Schulen | 70 70 |  |
-| V Verkauf | 50 65 |  |
-| VI Restaurants | 95 75 | 1,25 \* Qh,li_Neubauten |
-| VII Versammlungslokale | 95 75 |  |
-| VIII Spitäler | 80 80 |  |
-| IX Industrie | 60 70 |  |
-| X Lager | 60 70 |  |
-| XI Sportbauten | 75 70 |  |
-| XII Hallenbäder | 70 90 |  |
+|  | Neubauten |  | Umnutzungen |
+|---|---|---|---|
+| Gebäudekategorie | Qh,li0 MJ/m<sup>2</sup> | ∆Qh,li MJ/m<sup>2</sup> | Qh,li_Umbauten/Umnutzungen MJ/m<sup>2</sup> |
+| I Wohnen MFH | 55 | 65 |  |
+| II Wohnen EFH | 65 | 65 |  |
+| III Verwaltung | 65 | 85 |  |
+| IV Schulen | 70 | 70 |  |
+| V Verkauf | 50 | 65 |  |
+| VI Restaurants | 95 | 75 | 1,25 \* Qh,li_Neubauten |
+| VII Versammlungslokale | 95 | 75 |  |
+| VIII Spitäler | 80 | 80 |  |
+| IX Industrie | 60 | 70 |  |
+| X Lager | 60 | 70 |  |
+| XI Sportbauten | 75 | 70 |  |
+| XII Hallenbäder | 70 | 90 |  |
 
 Grenzwerte für den Heizwärmebedarf pro Jahr (bei 8,5°C Jahresmitteltemperatur)
 
@@ -501,7 +517,9 @@ Die angegebenen Werte gelten für Betriebstemperaturen bis 90°C, bei höheren B
 
 UR-Werte für erdverlegte Leitungen gemäss § 19 Abs. 2
 
-Durchmesser 20 25 32 40 50 65 80 100 125 150 175 200 3/4’’ 1’’ 5/4’’ 1,5’’ 2’’ 2,5’’ 3’’ 4’’ 5’’ 6’’ 7’’ 8’’
+| Durchmesser 20 | 25 32 40 50 65 80 100 125 150 175 200 |
+|---|---|
+| 3/4’’ | 1’’ 5/4’’ 1,5’’ 2’’ 2,5’’ 3’’ 4’’ 5’’ 6’’ 7’’ 8’’ |
 
 Für starre Rohre [W/mK] 0,14 0,17 0,18 0,21 0,22 0,25 0,27 0,28 0,31 0,34 0,36 0,37
 
@@ -515,19 +533,31 @@ Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanla
 |---|---|---|---|
 | Dämmstärke in mm bei λ > 0,03 W/mK bis λ ≤ 0,05 W/mK | 30 | 60 | 100 |
 
-# Anhang 11
+# Anhang 11[^5]
 
 Förderbeiträge erneuerbare Energie und Abwärme gemäss § 32
 
-Solarthermische Anlagen (Sonnenkollektoren) Fr. 2000.-- Grundpauschale + Fr. 200.--/m<sup>2</sup> für Flachkollektoren + Fr. 260.--/m<sup>2</sup> für Röhrenkollektoren
+Solarthermische Anlagen (Sonnenkollektoren) Fr. 2 000.-- Grundpauschale + Fr. 200.-- /m<sup>2</sup> für Flachkollektoren + Fr. 260.-- /m<sup>2</sup> für Röhrenkollektoren
 
 Beitragberechtigt ist die Neuinstallation von Sonnenkollektorenanlagen in bestehenden Gebäuden für Warmwasser oder für Warmwasser und Heizungsunterstützung. Gebäude gelten als bestehend, wenn sie mindestens 5 Jahre alt sind (ab Datum rechtskräftige Baubewilligung).
 
-Holzheizungen Fr. 2000.-- Grundpauschale + Fr. 30.--/m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
+Holzheizungen Fr. 2000.-- Grundpauschale + Fr. 20.-- /m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
 
-Energie aus Umgebungswärme oder Abwärme (Wärmepumpen) Fr. 2000.-- Grundpauschale + Fr. 20.--/m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
+Energie aus Umgebungswärme oder Abwärme (Wärmepumpen)
 
-Fernwärme Fr. 2000.-- Grundpauschale + Fr. 20.--/m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
+Erdsonden- und Grundwasserwärmepumpen Fr. 2000.-- Grundpauschale + Fr. 10.-- /m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
+
+Luft-Wasserwärmepumpen für EFH/DEFH oder Gewerbebauten bis maximal 200 m<sup>2</sup>
+
+| EBF | Fr. 1500.-- Grundpauschale |
+|---|---|
+
+Luft-Wasserwärmepumpen für MFH oder Gewerbebauten mit mehr als 200 m2
+
+| EBF | Fr. 2500.-- Grundpauschale |
+|---|---|
+
+Fernwärme Fr. 2000.-- Grundpauschale + Fr. 10.--/m<sup>2</sup> beheizte Energiebezugsfläche (EBF)
 
 # Anhang 12
 
@@ -549,7 +579,8 @@ Inhalt Bericht:
 - - Information über Fördermöglichkeiten und Förderbeiträge;
 - - Empfehlung zum weiteren Vorgehen.
 
-[^1]: GS 22-94.
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128).
 [^2]: SRSZ 420.100.
 [^3]: SRSZ 420.111.
-[^4]: Abl 2010 443.
+[^4]: Abl 2010 443. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2720) in Kraft getreten.
+[^5]: Fassung vom 7. Dezember 2010.
