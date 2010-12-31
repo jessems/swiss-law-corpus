@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu)"
 short: "OENu"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur l’énergie nucléaire
 732.11
 
 (OENu)
-du 10 décembre 2004 (Etat le 1er janvier 2010)
+du 10 décembre 2004 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
-vu l’art. 101 al. 1 de la loi du 21 mars 2003 sur l’énergie nucléaire (LENu)1,
+vu l’art. 101, al. 1, de la loi du 21 mars 2003 sur l’énergie nucléaire (LENu)1,
 arrête:
 
 Chapitre 1
@@ -109,7 +109,7 @@ Art. 3
 
 Courtage
 
-Ne sont pas réputées courtage les activités définies l’art. 3 let. k LENu lorsque les
+Ne sont pas réputées courtage les activités définies l’art. 3, let. k, LENu lorsque les
 articles nucléaires concernés servent aux besoins propres en Suisse.
 Art. 4
 
@@ -198,7 +198,7 @@ d’un composant, la détérioration d’une gaine lors de la manipulation d’u
 2
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 3
 
@@ -214,16 +214,16 @@ la chute accidentelle d’un aéronef civil ou militaire sur l’installation, p
 de vent, par la foudre, par une onde de choc, par l’incendie, par la perte de
 l’alimentation externe en électricité et par l’entrave ou une coupure de l’alimentation
 externe en eau de refroidissement.
-4 En concevant une installation nucléaire conformément à l’art. 7 let. c on devra
+4 En concevant une installation nucléaire conformément à l’art. 7, let. c, on devra
 
 classer les défaillances visées aux al. 2 et 3 selon la fréquence indiquée à l’art. 94 de
 l’ordonnance du 22 juin 1994 sur la radioprotection (ORaP)3. Les hypothèses devront prévoir une erreur isolée qui viendra s’ajouter à l’événement déclencheur. On
-devra démontrer que les limites des doses visées à l’art. 94 al. 2 à 5 ORaP peuvent
+devra démontrer que les limites des doses visées à l’art. 94, al. 2 à 5, ORaP peuvent
 être respectées.
-5 Par une analyse probabiliste, on devra montrer que le critère énoncé à l’art. 24 al. 1
+5 Par une analyse probabiliste, on devra montrer que le critère énoncé à l’art. 24, al.
 
-let. b peut être respecté. Les mesures préventives ou destinées à atténuer les effets
-néfastes visés à l’art. 7 let. d pourront alors être prises en compte.
+1, let. b, peut être respecté. Les mesures préventives ou destinées à atténuer les effets
+néfastes visés à l’art. 7, let. d, pourront alors être prises en compte.
 6 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication (département) fixe dans une ordonnance les hypothèses spécifiques
@@ -323,8 +323,9 @@ conduite et de maintenance de l’installation;
 
 k.
 
-à gain égal en termes de sécurité, il faut préférer les mesures visées à l’art. 7
-let. d qui sont propres à empêcher les défaillances à celles qui seraient de nature à en atténuer les conséquences.
+à gain égal en termes de sécurité, il faut préférer les mesures visées à l’art. 7,
+let. d, qui sont propres à empêcher les défaillances à celles qui seraient de
+nature à en atténuer les conséquences.
 
 2 L’IFSN est chargée de régler dans des directives les principes de la conception et
 
@@ -333,7 +334,7 @@ qui sont spécifiques aux réacteurs à eau légère.4
 4
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 5
 
@@ -365,7 +366,7 @@ une stabilité géologique à long terme.
 
 a.
 
-que les principes énoncés à l’art. 10 al. 1 soient respectés par analogie;
+que les principes énoncés à l’art. 10, al. 1, soient respectés par analogie;
 
 b.
 
@@ -388,7 +389,7 @@ Art. 12
 
 Principes régissant la conception des autres installations nucléaires
 
-1 L’art. 10 al. 1 est applicable par analogie au dimensionnement des installations
+1 L’art. 10, al. 1, est applicable par analogie au dimensionnement des installations
 
 nucléaires autres que les centrales nucléaires et les dépôts en couches géologiques
 profondes.
@@ -412,9 +413,9 @@ conception et du dimensionnement qui sont spécifiques à certains types d’ins
 6
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -585,7 +586,7 @@ l’office en décide, après avoir obtenu l’accord des services compétents d
 8
 
 Nouvelle teneur selon le ch. 31 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 O sur l’énergie nucléaire
 
@@ -659,13 +660,13 @@ sûreté doivent être présentés dans les 30 jours et classifiés.11
 11
 
 Nouvelle teneur selon le ch. II 21 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 9
 
@@ -685,8 +686,8 @@ Installations nucléaires à faible potentiel de risque
 
 1 Une autorisation générale n’est pas nécessaire pour une installation nucléaire si la
 
-fréquence des défaillances qui sont visées l’art. 8 al. 2 et 3 dont il résulte une dose de
-plus de 1 mSv pour les personnes non exposées aux radiations dans l’exercice de
+fréquence des défaillances qui sont visées l’art. 8, al. 2 et 3, dont il résulte une dose
+de plus de 1 mSv pour les personnes non exposées aux radiations dans l’exercice de
 leur profession, ne dépasse pas 10–6 par année; de plus, dans un entrepôt ou dans un
 dépôt en couches géologiques profondes, la somme des activités des nucléides à
 stocker ne doit pas dépasser 1013LE au sens de l’annexe 3, colonne 9, ORaP12.
@@ -751,7 +752,7 @@ l’art. 8 ne dépasse pas 10-5 par année;
 
 RS 814.501
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -800,7 +801,7 @@ Art. 25
 
 Programme de gestion de la qualité
 
-1 Dans le programme de gestion de la qualité visé à l’art 24, al 2, let d, le requérant
+1 Dans le programme de gestion de la qualité visé à l’art. 24, al. 2, let. d, le requérant
 
 doit décrire l’organisation et les déroulements du projet, y compris les mécanismes
 de sa collaboration avec les entreprises mandataires et avec les autorités qui
@@ -830,11 +831,11 @@ a.
 
 l’édification des éléments de construction, y compris des fixations noyées
 dans le béton, l’armature ou le montage d’éléments de la charpente métalliNouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 11
 
@@ -906,11 +907,11 @@ c.
 
 le justificatif de la couverture d’assurance;
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -1012,9 +1013,9 @@ i.
 
 l’assurance de la qualité des prestations fournies par des mandataires;
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 13
 
@@ -1098,7 +1099,7 @@ les essais de fonctionnement récurrents.
 14
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -1192,7 +1193,7 @@ f.
 
 l’organisation et le personnel.
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 15
 
@@ -1270,11 +1271,11 @@ de l’exploitation de l’installation, conformément à l’annexe 5.26
 16
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -1362,11 +1363,11 @@ exécuter en particulier les activités suivantes:
 29
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 17
 
@@ -1518,11 +1519,11 @@ les documents et leur conservation.32
 32
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 19
 
@@ -1774,7 +1775,7 @@ Déchets de haute activité:
 2. solutions vitrifiées de produits de fission, issues du retraitement d’éléments combustibles usés;
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -1857,9 +1858,9 @@ devront lui être remis en même temps.35
 35
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 23
 
@@ -1939,11 +1940,11 @@ l’approbation de la convention réglant la reprise de déchets radioactifs, vi
 à l’art. 34, al. 3, let. d et al. 4, LENu.
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -2370,7 +2371,7 @@ qui sont visées aux art. 49 à 63 LENu.
 39
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 29
 
@@ -2449,11 +2450,11 @@ voire nulles aux alentours (événements et constats d’échelon 2 de l’éche
 INES au sens de l’annexe 6);
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Abrogé par le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de la
-sécurité nucléaire, avec effet au 1er janv. 2009 (RS 732.21).
+sécurité nucléaire, avec effet au 1er janv. 2009 (RO 2008 5747).
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -2484,8 +2485,8 @@ Art. 78
 
 Disposition pénale
 
-En vertu de l’art. 93, LENu, sera puni celui qui, intentionnellement ou par négligence, contrevient à l’obligation de conserver des documents au sens des art. 20, 27
-al. 2 et 41, al. 3.
+En vertu de l’art. 93 LENu, sera puni celui qui, intentionnellement ou par négligence, contrevient à l’obligation de conserver des documents au sens des art. 20, 27,
+al. 2, et 41, al. 3.
 Art. 79
 
 Modification des annexes 2 et 6
@@ -2522,7 +2523,7 @@ l’ordonnance atomique du 18 janvier 198446;
 l’ordonnance du 14 mars 1983 sur la surveillance des installations nucléaires47.
 
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 [RO 1979 972]
 [RO 1989 2476]
 [RO 1984 209, 1987 546 1484, 1991 1450, 1993 901 annexe ch. 10, 1994 140,
@@ -2693,7 +2694,7 @@ plus on va de l’extérieur à l’intérieur. Elles entourent et protègent ch
 des zones dotées de systèmes et d’équipements de sûreté spécifiques.
 
 Mise à jour selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de
-la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 732.11
 
@@ -2929,7 +2930,7 @@ critères techniques d’arrêt de l’installation.
 38
 
 Mise à jour selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de
-la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 O sur l’énergie nucléaire
 
@@ -3118,38 +3119,47 @@ D1
 
 P1
 
-B2 et B3
-pour le
-
-S2 pour SA
-
-M2 pour E2
-MA
-
-U2
-
 Demande
 
 Autorisation de G1
 construire resp.
 permis du concept (en cas de
 modifications)
-Premier permis G2
-de construire
 
 40
-
-P2
 
 732.11
 
 O sur l’énergie nucléaire
 
+Domaines G
+
+R
+
+B
+
+S
+
+M
+
+E
+
+U
+
+Premier permis G2
+de construire
 resp. permis
 pour les spécifications du dimensionnement
 
+B2 et B3
+pour le
 1er élément de
 bâtiment
+
+S2 pour SA
+
+M2 pour E2
+MA
 
 Autres permis
 de construire
@@ -3165,15 +3175,15 @@ pour constr.
 éléments de
 bât.
 
-Permis de fabrication
+D
 
-M2 pour
-MB M3
+P
+
+Demande
+
+Permis de fabrication
 S2 pour SB
 S3 pour SA
-
-Permis de
-montage
 G3
 
 R3
@@ -3186,10 +3196,19 @@ continue
 
 R4
 
+P2
+
+D2
+
+M2 pour
+MB M3
+
+Permis de
+montage
 Autorisation
 d’exploiter
 
-D2
+U2
 
 D3
 E3
@@ -3210,12 +3229,6 @@ U4
 D4
 
 P4
-
-41
-
-732.11
-
-Energie
 
 2. Documents à présenter, par domaine
 G Installation complète
@@ -3249,9 +3262,6 @@ Spécifications du
 risque
 Plans d’implantation
 de l’installation complète
-Ensembles de réglementation applicables
-Concept maintenance
-et surveillance vieillissement
 
 Plans de construction Programmes de mise
 et d’implantation des en service
@@ -3269,6 +3279,34 @@ Résultats des essais de
 réception et des tests
 nucléaires de mise en
 service
+
+41
+
+732.11
+
+Energie
+
+G Installation complète
+G1
+
+G2
+
+G3
+
+G4
+
+Concepts d’installation/
+bases de conception
+
+Conception et implantation
+générale
+
+Dossier requis pour
+l’autorisation d’exploiter
+
+Dossiers de mise en service
+et pour l’exploitation
+continue
 
 R1
 
@@ -3320,15 +3358,6 @@ Evaluation des essais
 de mise en service et
 des résultats
 
-R Technique des réacteurs
-
-42
-
-732.11
-
-O sur l’énergie nucléaire
-
-B Technique du bâtiment
 B1
 
 B2
@@ -3368,9 +3397,6 @@ Spectres de comportement par étage
 Exigences: imperméabilité, protection
 eaux souterraines,
 drainage, protection/
-foudre, protection/
-incendie
-Concept d’attache
 
 Mesurages détaillés
 statique et justificatif
@@ -3394,14 +3420,51 @@ Rapports/surveillance
 chantier
 Programmes maintenance
 
+Ensembles de réglementation applicables
+Concept maintenance
+et surveillance vieillissement
+R Technique des réacteurs
+
+B Technique du bâtiment
+
+42
+
+732.11
+
+O sur l’énergie nucléaire
+
+B Technique du bâtiment
+B1
+
+B2
+
+B3
+
+B4
+
+Bases de conception
+
+Dimensionnement des
+bâtiments
+
+Dimensionnement et
+exécution des éléments
+de bâtiments
+
+Dossier de construction
+
+foudre, protection/
+incendie
+Concept d’attache
+S Technique des systèmes
+S1
+
 S2
 
 S3
 
 S4
 
-S Technique des systèmes
-S1
 Concepts des systèmes
 
 Conception
@@ -3447,12 +3510,6 @@ Plans définitifs de
 connexion des
 systèmes et schémas
 de fonctionnement
-
-43
-
-732.11
-
-Energie
 
 M Mécanique
 M1
@@ -3507,6 +3564,12 @@ Rapport surveillance
 construction
 Programmes maintenance
 
+43
+
+732.11
+
+Energie
+
 E Electrotechnique et contrôle-commande
 E1
 
@@ -3551,12 +3614,6 @@ Résultats des tests,
 Dossier technique,
 Rapport sur l’assurance de la qualité
 Programmes maintenance
-
-44
-
-732.11
-
-O sur l’énergie nucléaire
 
 U Radioprotection, déchets et protection en cas d’urgence
 U1
@@ -3633,6 +3690,57 @@ Dossier projet (plan
 situation, plans construction, programme
 construction, etc.)
 Bases pour zones de
+
+Spécifications (plans
+constr. et disposition
+bâtiments, pénétrations emplacement
+des conduites et des
+câbles, aération,
+moyens de communi-
+
+Plans d’exécution
+Prescriptions pour
+mise en service
+
+Vérification fonctionnement puis réception
+des équipements de
+sûreté
+PV de contrôle et de
+réception
+Formation de la garde
+
+D Sûreté
+
+44
+
+732.11
+
+O sur l’énergie nucléaire
+
+D Sûreté
+D1
+
+D2
+
+D3
+
+D4
+
+Bases de conception
+(Concept sûreté)
+
+Spécifications
+dimensionnement (pour
+constructions, systèmes,
+composants)
+
+Documents exécution
+(pour équipements de
+sûreté)
+
+Dossier exploitation
+(pour la mise en service)
+
 sûreté, emplacement
 des barrières de sûreté, itinéraires accès
 et fuite, mesures de
@@ -3644,13 +3752,7 @@ communication, équipement et armement)
 Concept formation et
 perfectionnement.
 
-Spécifications (plans Plans d’exécution
-constr. et disposition Prescriptions pour
-bâtiments, pénétramise en service
-tions emplacement
-des conduites et des
-câbles, aération,
-moyens de communication, schémas de
+cation, schémas de
 fonctionnement et
 déroulements, alimentation en énergie,
 certificats contrôle)
@@ -3658,23 +3760,9 @@ Règlement de sûreté
 Cahiers des charges
 du personnel de sûreté
 
-D Sûreté
-
-Vérification fonctionnement puis réception
-des équipements de
-sûreté
-PV de contrôle et de
-réception
-Formation de la garde
 d’entreprise
 Intégration rapport
 sûreté
-
-45
-
-732.11
-
-Energie
 
 P Organisation de l’exploitation (personnel)
 P1
@@ -3738,6 +3826,11 @@ b.
 
 Classe de sécurité 2: équipements des systèmes exerçant une fonction de sécurité ou qui sont importants pour la sécurité, mais qui ne sont pas attribués
 à la classe de sécurité 1;
+45
+
+732.11
+
+Energie
 
 c.
 
@@ -3755,9 +3848,6 @@ classes 1 à 4.
 
 Les équipements électriques sont répartis en deux classes de sécurité selon leur
 importance pour la sécurité nucléaire:
-
-46
-
 a.
 
 Equipements classés 1E: équipements électriques des systèmes mécaniques
@@ -3768,10 +3858,6 @@ b.
 
 Equipements classés 0E: autres équipements et systèmes électriques pouvant
 aussi exercer des fonctions ayant de l’importance pour la sécurité.
-
-O sur l’énergie nucléaire
-
-732.11
 
 3.2 Classes sismiques (EK)
 Les équipements mécaniques et électriques sont répartis en 2 classes sismiques selon
@@ -3795,6 +3881,9 @@ Les équipements et les constructions non attribués à l’une de ces deux clas
 3.3 Classes de structures nucléaires (BK)
 Les structures sont réparties en deux classes de structures nucléaires selon leur
 importance pour la sécurité nucléaire et la radioprotection:
+
+46
+
 a.
 
 Classe I: structures comportant des équipements mécaniques ou électriques
@@ -3805,11 +3894,9 @@ b.
 Classe II: structures comportant des équipements mécaniques de la classe
 sismique II ou non classifiés par rapport au séisme.
 
-47
-
 732.11
 
-Energie
+O sur l’énergie nucléaire
 
 Annexe 551
 (art. 37)
@@ -3878,20 +3965,18 @@ trimestre.
 
 51
 
-48
-
 Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection
-fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+fédérale de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
+
+47
 
 732.11
 
-O sur l’énergie nucléaire
+Energie
 
 Rapport
 
 Contenu/délai de remise
-
-Périodicité
 
 Rapport mensuel
 
@@ -3964,17 +4049,21 @@ doses, les doses personnelles et les doses collectives
 spécifiques d’une activité.
 A rendre au plus tard le 1er mars de l’année suivante.
 
-Année civile
+48
 
-49
+Périodicité
+
+Année civile
 
 732.11
 
-Energie
+O sur l’énergie nucléaire
 
 Rapport
 
 Contenu/délai de remise
+
+Périodicité
 
 Rapport sur la
 surveillance des
@@ -4039,15 +4128,13 @@ jouer un rôle dans l’APS mais n’ont pas encore été
 prises en compte dans le modèle d’APS.
 A rendre au plus tard le 1er mars de l’année suivante.
 
-50
-
-Périodicité
-
 Année civile
+
+49
 
 732.11
 
-O sur l’énergie nucléaire
+Energie
 
 Annexe 652
 (art. 21 et 38)
@@ -4100,28 +4187,25 @@ Classification des événements et des constats
 Il convient de classer les événements et les constats d’après l’échelle d’appréciation
 internationale INES de l’AIEA, en fonction de leurs conséquences en termes de
 sécurité. L’échelle prévoit 7 échelons de gravité décroissante allant de 7 à 1.
-L’échelon 0 est réservé aux défaillances sans effet sur la sécurité (mais néanmoins
-dignes d’être notées à ce titre). Les défaillances sans signification nucléaire ne sont
-pas classifiées (voir INES User’s Manual, AIEA, Vienne 2001). Les événements et
-les constats d’intérêt public, perceptibles en-dehors de l’installation sont attribués à
-la classe Ö en plus de leur classification du point de vue de la sécurité (échelle
-INES).
+L’échelon 0 est réservé aux événements et aux constats sans effet sur la sécurité
+(mais néanmoins dignes d’être notés à ce titre). Les événements et les constats sans
+signification nucléaire ne sont pas classifiés (voir INES User’s Manual 2008, AIEA,
+Vienne 2009). Les événements et les constats d’intérêt public, perceptibles endehors de l’installation sont attribués à la classe Ö en plus de leur classification du
+point de vue de la sécurité (échelle INES).
 1. …
-2. Echelle d’appréciation internationale selon l’AIEA-INES
-On a fixé 7 échelons de gravité décroissante allant de 7 à 1. L’échelon 0 est réservé
-aux défaillances sans effet sur la sécurité (mais néanmoins dignes d’être notés à ce
-titre). Les défaillances sans signification radiologique ou nucléaire ne sont pas classifiées (voir INES User’s Manual, AIEA, Vienne 2001)
+
 52
 
-Mise à jour selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de
-la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RS 732.21).
+50
 
-51
+Mise à jour selon le ch. 12 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de
+la sécurité nucléaire (RO 2008 5747) et l'art. 20 ch. 3 de l'O du 20 oct. 2010 sur la protection d'urgence, en vigueur depuis le 1er janv. 2011 (RO 2010 5191).
 
 732.11
 
-Energie
+O sur l’énergie nucléaire
 
+2. Echelle d’appréciation internationale selon l’AIEA-INES
 Niveau
 
 Description
@@ -4208,13 +4292,13 @@ niveau 1, mais avec des carences non
 négligeables dans l’organisation ou sur le plan
 de la culture de la sécurité.
 
-52
+51
 
 732.11
 
-O sur l’énergie nucléaire
-
 Niveau
+
+Energie
 
 Description
 
@@ -4255,11 +4339,11 @@ d’exploitation.
 Tous ces exemples sont sans lien direct avec la
 culture de la sécurité.
 
-53
+52
 
 732.11
 
-Energie
+O sur l’énergie nucléaire
 
 Délais de notification des événements et les constats dans le domaine
 de la sécurité
@@ -4319,8 +4403,6 @@ besoins
 1
 2
 
-54
-
 dans les 2 h.
 après la
 1re information
@@ -4331,142 +4413,21 @@ mensuel2
 Dans les 24 heures entre 08 h et 17 h.
 Si un rapport mensuel n’est pas requis, le notifier dans le rapport trimestriel ou annuel.
 
-O sur l’énergie nucléaire
+53
 
 732.11
+
+Energie
+
 Annexe 7
 (art. 81)
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
+...53
 
-1. Ordonnance du 14 mars 1983 concernant la Commission fédérale
-de la sécurité des installations nucléaires53
-Préambule
-…
-Art. 1, al. 1
-…
-Art. 2
-…
-Art. 3
-…
-Art. 6
-…
-Art. 6a
-…
-Art. 8, al. 3
-Abrogé
-Art. 9, al. 1
-…
-Art. 11, al. 1
-…
 53
 
-[RO 1983 278, 2005 601 annexe 7 ch. 1. RO 2008 5741 art. 19].
-
-55
-
-732.11
-Art. 12, al. 2
-…
-Art. 15
-…
-Art. 16, al. 3
-Abrogé
-Art. 17
-…
-Art. 18
-Abrogé
-Art. 19
-…
-
-2. Ordonnance du 19 octobre 1988 sur l’étude de l’impact
-sur l’environnement54
-Annexe
-Ch. 21.1
-…
-Ch. 40.1 et 40.2
-…
-
-3. Ordonnance du 22 juin 1994 sur la radioprotection55
-Art. 2, al. 3
-…
 54
-55
 
-56
-
-RS 814.011. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 814.501. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-Energie
-
-O sur l’énergie nucléaire
-
-732.11
-
-Art. 6, al. 1, let. c
-…
-Art. 85, al. 2 à 4
-…
-Art. 87
-…
-Art. 87a
-…
-Section 4 (art. 88 à 92) et section 5 (art. 93)
-Abrogées
-Art. 94, al. 4 à 8
-…
-Art. 96, al. 5bis
-…
-Art. 101, al. 3
-…
-Art. 125, al. 3, let. c et d
-…
-Art. 127, al. 1, phrase introductive, let. b et d
-…
-b.
-
-Abrogée
-
-d.
-
-…
-
-Art. 128, al.1, let. b
-…
-Art. 130, al. 2, let. b
-…
-57
-
-732.11
-
-Energie
-
-Art. 136, al. 4, let. b et d
-b.
-
-…
-
-d.
-
-Abrogée
-
-Art. 138, al. 1 et 4
-…
-Annexe 1
-Définitions
-…
-
-4. Ordonnance du 25 juin 1997 sur le contrôle des biens56
-Art. 11, al. 1, let. b, ch. 2
-…
-
-56
-
-58
-
-RS 946.202.1. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2005 601.

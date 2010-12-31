@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Ordinanza del 10 dicembre 2004 sull'energia nucleare (OENu)"
 short: "OENu"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’energia nucleare
 732.11
 
 (OENu)
-del 10 dicembre 2004 (Stato 1° gennaio 2010)
+del 10 dicembre 2004 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 101 capoverso 1 della legge federale del 21 marzo 20031 sull’energia
@@ -123,7 +123,7 @@ depositi in strati geologici profondi.
 
 2
 
-O sull’energia nucleare
+Energia nucleare. O
 
 Art. 62
 
@@ -192,7 +192,7 @@ zioni a livello di reattività, fuoriuscite del liquido di raffreddamento, perdi
 pozzi di calore, incendi, inondazioni, influssi meccanici in seguito al mancato fun2
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 3
 
@@ -259,7 +259,7 @@ considerato fallimento singolo il fallimento casuale di un componente laddove il
 
 RS 814.501
 
-O sull’energia nucleare
+Energia nucleare. O
 
 732.11
 
@@ -323,7 +323,7 @@ progettazione di reattori ad acqua leggera.4
 4
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 5
 
@@ -404,11 +404,11 @@ specifici per la progettazione di altri tipi di impianti nucleari.6
 6
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 732.11
 
@@ -573,9 +573,9 @@ prorogate di sei mesi al massimo.
 8
 
 Nuovo testo giusta il n. 31 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 Art. 19
 
@@ -651,11 +651,11 @@ sugli eventi e riscontri attinenti al settore della sicurezza dev’essere alles
 10
 
 Nuovo testo giusta il n. II 21 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 9
 
@@ -721,12 +721,12 @@ e.
 la prova dello smaltimento delle scorie radioattive prodotte.
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 RS 814.501
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 732.11
 
@@ -808,9 +808,9 @@ adempiere il programma di gestione della qualità.15
 15
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 11
 
@@ -872,15 +872,15 @@ di sorveglianza al Dipartimento.18
 12
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 732.11
 
@@ -969,9 +969,9 @@ a.
 esercizio dell’impianto in tutte le condizioni d’esercizio;
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 13
 
@@ -1060,9 +1060,9 @@ c.
 esso deve corrispondere allo stato attuale della tecnica in materia di sicurezza nucleare interna ed esterna.
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 732.11
 
@@ -1149,7 +1149,7 @@ alle valutazioni sistematiche della sicurezza interna ed esterna.23
 23
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 15
 
@@ -1229,11 +1229,11 @@ del suo impianto.
 16
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 732.11
 
@@ -1320,11 +1320,11 @@ a.
 modifiche dell’impianto, che non sono soggette ad autorizzazione o nullaosta;
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 17
 
@@ -1420,9 +1420,9 @@ esterna.
 18
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 Art. 40
 
@@ -1479,7 +1479,7 @@ forma e il numero di esemplari della necessaria documentazione.30
 30
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 19
 
@@ -1549,11 +1549,11 @@ una volta adottate le misure necessarie.
 20
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 Art. 44
 
@@ -1720,9 +1720,9 @@ articoli 38 e 39.
 22
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 732.11
 
@@ -1799,21 +1799,25 @@ e.
 la durata e la capacità richiesta del deposito intermedio centralizzato e di
 quello decentralizzato;
 
+f.
+
+il piano di finanziamento per i lavori di smaltimento delle scorie sino alla
+messa fuori servizio dell’impianto nucleare, con informazioni circa:
+
 23
 
 732.11
 
 Energia
 
-f.
-
-il piano di finanziamento per i lavori di smaltimento delle scorie sino alla
-messa fuori servizio dell’impianto nucleare, con informazioni circa:
-1. i lavori da effettuare;
-2. l’ammontare dei costi;
-3. il modo di finanziamento;
-
+1.
+2.
+3.
 g.
+
+i lavori da effettuare;
+l’ammontare dei costi;
+il modo di finanziamento;
 
 la concezione in materia d’informazione.
 
@@ -1834,6 +1838,7 @@ Declassamento di materiali
 materiali inattivi deve eseguire e documentare un declassamento qualitativamente
 garantito.
 2 Quantitativi di materiale superiori a 1000 kg o a 1 m3 devono essere notificati
+
 all’IFSN almeno dieci giorni prima della prevista evacuazione dall’impianto nucleare. I documenti probatori devono essere allegati alla notifica.35
 3 L’IFSN è incaricato di disciplinare mediante direttive i requisiti dettagliati per il
 
@@ -1854,27 +1859,29 @@ in depositi intermedi e allo stoccaggio definitivo.
 ne indichi la fabbricazione, la composizione e le caratteristiche. La documentazione
 dev’essere conservata e consegnata all’impresa incaricata di attuare le successive
 operazioni di smaltimento.
+4 Per la produzione di un fusto di scorie condizionate occorre presentare all’IFSN
 
+una domanda d’approvazione singola o d’approvazione per tipo.37
 34
 35
 36
+37
 
 24
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
-O sull’energia nucleare
+Energia nucleare. O
 
 732.11
 
-4 Per la produzione di un fusto di scorie condizionate occorre presentare all’IFSN
-
-una domanda d’approvazione singola o d’approvazione per tipo.37
 5 La domanda dev’essere corredata della documentazione necessaria alla valutazione
 
 e contenere in particolare informazioni circa:
@@ -1923,10 +1930,6 @@ dal destinatario, dal trasportatore e dall’organizzatore del trasporto.
 2 La documentazione deve contenere tutti i dati necessari alla valutazione della
 
 domanda, in particolare:
-
-37
-38
-
 a.
 
 la composizione e le proprietà delle scorie radioattive;
@@ -1944,23 +1947,24 @@ d.
 il trasporto, in particolare la prova che i requisiti in materia di trasporto di
 merci pericolose sono rispettati.
 
-Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-
-25
-
-732.11
 Art. 57
-
-Energia
 
 Accertamenti preliminari, durata di validità, conservazione
 della documentazione e obbligo di notifica
 
 Per la manipolazione di scorie radioattive si applicano per analogia gli articoli 16,
 18, 20 e 21.
+
+38
+
+Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+
+25
+
+732.11
+
+Energia
 
 Sezione 4: Indagini geologiche
 Art. 58
@@ -2033,13 +2037,7 @@ Eccezione all’obbligo della licenza
 
 a.
 
-26
-
 rilevamenti sismici e altri rilevamenti geofisici quali misurazioni gravimetriche, geoelettriche ed elettromagnetiche;
-
-O sull’energia nucleare
-
-732.11
 
 b.
 
@@ -2058,6 +2056,11 @@ misurazioni dei gas al suolo.
 2 Sono fatte salve eventuali licenze necessarie per l’esecuzione di queste attività
 
 secondo il diritto cantonale o federale.
+26
+
+Energia nucleare. O
+
+732.11
 
 Sezione 5: Disposizioni speciali per depositi in strati geologici profondi
 Art. 62
@@ -2117,12 +2120,6 @@ a.
 
 l’apporto del materiale di riempimento;
 
-27
-
-732.11
-
-Energia
-
 b.
 
 la rimozione del materiale di riempimento ai fini di un eventuale recupero di
@@ -2135,7 +2132,13 @@ la tecnica per il recupero di fusti di scorie.
 3 Durante l’esercizio del deposito in strati geologici profondi è necessario sperimen-
 
 tare la sigillatura di caverne e gallerie e provarne il funzionamento.
+
+27
+
+732.11
 Art. 66
+
+Energia
 
 Deposito pilota
 
@@ -2189,14 +2192,7 @@ osservazione.
 2 Il Dipartimento predispone la sorveglianza e fissa la durata della fase di osserva-
 
 zione. Può all’occorrenza prolungarla.
-
-28
-
-O sull’energia nucleare
-
 Art. 69
-
-732.11
 
 Chiusura
 
@@ -2204,6 +2200,8 @@ Chiusura
 
 di deve riempire tutte le parti ancora aperte del deposito e sigillare le parti determinanti per la sicurezza interna a lungo termine e la sicurezza esterna.
 2 Nel piano per la chiusura deve descrivere in particolare:
+
+28
 
 a.
 
@@ -2213,6 +2211,10 @@ b.
 
 la trasformazione del deposito pilota necessaria a garantirne la sicurezza a
 lungo termine;
+
+Energia nucleare. O
+
+732.11
 
 c.
 
@@ -2274,13 +2276,6 @@ menzione.
 4 Il Dipartimento rilascia licenze per l’esecuzione di progetti che riguardano l’area di
 
 protezione. Condizione per il rilascio di una simile licenza è che non venga pregiudicata la sicurezza a lungo termine del deposito in strati geologici profondi.
-
-29
-
-732.11
-
-Energia
-
 Art. 71
 
 Documentazione
@@ -2303,8 +2298,12 @@ c.
 
 progettazione delle barriere tecniche di sicurezza, compresa la sigillatura
 degli accessi;
+29
 
+732.11
 d.
+
+Energia
 
 basi e risultati dell’analisi definitiva della sicurezza a lungo termine.
 
@@ -2335,11 +2334,6 @@ Art. 74
 Termini di trattazione
 
 Per la trattazione di domande per il rilascio di licenze e per l’approvazione di progetti secondo gli articoli 49–63 LENu si applicano di regola i seguenti termini:
-
-39
-
-30
-
 a.
 
 un mese a partire dal ricevimento della domanda completa fino alla trasmissione ai Cantoni e ai servizi federali interessati o fino alla pubblicazione e
@@ -2349,14 +2343,7 @@ b.
 
 sei mesi dalla conclusione della procedura di istruzione fino alla decisione.
 
-Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-
-O sull’energia nucleare
-
 Art. 75
-
-732.11
 
 Procedura in caso di nullaosta e approvazione individuale o
 approvazione del tipo
@@ -2375,6 +2362,20 @@ la domanda di approvazione singola o approvazione del tipo secondo l’articolo 
 2 L’IFSN sottopone, per parere, la domanda di nullaosta o approvazione ai servizi
 specializzati della Confederazione. Esse fissano a questo proposito un adeguato
 termine.40
+39
+40
+
+30
+
+Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+
+Energia nucleare. O
+
+732.11
+
 3 Il nullaosta è rilasciato se le condizioni dell’autorizzazione o della decisione su cui
 
 si fonda il nullaosta sono come sempre rispettate e gli oneri previsti dall’autorizzazione o dalla decisione sono considerati.
@@ -2411,24 +2412,6 @@ Promozione della ricerca, dell’insegnamento e della formazione
 ricerca applicata, l’insegnamento e la formazione di specialisti nei settori della
 sicurezza interna ed esterna degli impianti nucleari nonché dello smaltimento di
 scorie nucleari.
-
-40
-41
-42
-
-Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-Abrogato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, con effetto dal 1° gen. 2009 (RS 732.21).
-Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-
-31
-
-732.11
-
-Energia
-
 2 Il sostegno avviene in forma di aiuti finanziari o attraverso la partecipazione di
 
 collaboratori dell’Ufficio federale o dell’IFSN.43
@@ -2439,7 +2422,24 @@ Art. 78
 Disposizioni penali
 
 Secondo l’articolo 93 LENu è punito chiunque viola, intenzionalmente o per negligenza, l’obbligo di custodia di cui agli articoli 20, 27 capoverso 2 e 41 capoverso 3.
+
+41
+42
+43
+
+Abrogato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, con effetto dal 1° gen. 2009 (RU 2008 5747).
+Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+
+31
+
+732.11
 Art. 79
+
+Energia
 
 Modifica degli allegati 2 e 6
 
@@ -2479,8 +2479,12 @@ Disposizione transitoria
 Nel definire la portata del riequipaggiamento di impianti nucleari che sono stati
 messi in servizio prima dell’entrata in vigore della LENu, occorre adempiere i
 requisiti e principi previsti negli articoli 7–12 tenuto conto dell’articolo 22 capoverso 2 lettera g LENu.
+Art. 83
 
-43
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° febbraio 2005.
+
 44
 45
 46
@@ -2488,30 +2492,15 @@ requisiti e principi previsti negli articoli 7–12 tenuto conto dell’articolo
 
 32
 
-Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
 [RU 1979 972]
 [RU 1989 2476]
 [RU 1984 209, 1987 546 1484, 1991 1450, 1993 901 all. n. 10, 1994 140, 1995 4959,
 1996 208 art. 2 lett. g 2243 n. I 65, 1997 2128, 2002 349 n. I art. 29]
 [RU 1983 283]
 
-O sull’energia nucleare
-
-Art. 83
+Energia nucleare. O
 
 732.11
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° febbraio 2005.
-
-33
-
-732.11
-
-Energia
-
 Allegato 1
 (art. 4)
 
@@ -2519,8 +2508,6 @@ Definizioni
 Nella presente ordinanza, s’intende per:
 
 48
-
-34
 
 a.
 
@@ -2580,9 +2567,11 @@ dati tecnici o di assistenza tecnica, necessarie allo sviluppo, alla fabbricazio
 
 RS 814.501
 
+33
+
 732.11
 
-O sull’energia nucleare
+Energia
 
 Allegato 249
 (art. 9 cpv. 2)
@@ -2623,6 +2612,8 @@ Le diverse barriere di sicurezza esterna assolvono le seguenti funzioni:
 
 49
 
+34
+
 –
 
 la protezione antiveicoli protegge dagli attacchi portati da veicoli e ostacola
@@ -2634,14 +2625,13 @@ alla barriera perimetrale.
 La barriera perimetrale delimita l’area di sicurezza esterna. Serve a individuare aggressori, a localizzare il luogo dell’attacco e a fare scattare l’allarme.
 
 Aggiornato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-
-35
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 732.11
-–
 
-Energia
+Energia nucleare. O
+
+–
 
 Le barriere di sicurezza esterna D, C e B offrono una resistenza spaziale
 sempre maggiore dall’esterno verso l’interno. Esse proteggono e delimitano
@@ -2686,8 +2676,6 @@ al tenore naturale, ma inferiore al 10 %
 
 3. Uranio-233
 
-36
-
 Non irradiato2
 
 Categoria
@@ -2721,11 +2709,13 @@ meno di 2 kg, ma 500 g o meno,
 oltre 500 g
 ma oltre 15 g
 
+35
+
 732.11
 
-O sull’energia nucleare
-
 Materiale
+
+Energia
 
 Forma
 
@@ -2782,11 +2772,11 @@ un accordo prestabilito tra soggetti di diritto che sottostanno alla sovranità 
 competenza normativa degli Stati mittenti e destinatari specificante l’ora, il luogo, la
 procedura di trasferimento della responsabilità del trasporto.
 
-37
+36
+
+Energia nucleare. O
 
 732.11
-
-Energia
 
 Categoria III
 Utilizzazione e immagazzinamento all’interno di una zona il cui accesso è controllato.
@@ -2795,11 +2785,11 @@ mittente, il destinatario e il trasportatore, nonché, nel caso di un trasporto 
 alla competenza normativa degli Stati mittenti e destinatari specificante l’ora, il
 luogo e la procedura di trasferimento della responsabilità del trasporto.
 
-38
+37
 
 732.11
 
-O sull’energia nucleare
+Energia
 
 Allegato 350
 (art. 28 e 41)
@@ -2874,14 +2864,14 @@ archiviato.
 
 50
 
-Aggiornato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+38
 
-39
+Aggiornato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+
+Energia nucleare. O
 
 732.11
-
-Energia
 
 Specifiche tecniche
 
@@ -2956,11 +2946,11 @@ Nel diario di guardia vengono riportati i nomi e le ripartizioni dei compiti dei
 l’attività di pattugliamento, le osservazioni e gli eventi straordinari,
 nonché i contatti con i servizi esterni.
 
-40
+39
 
 732.11
 
-O sull’energia nucleare
+Energia
 
 Allegato 4
 (art. 24, 26, 28, 29, 40)
@@ -3066,19 +3056,19 @@ P1
 Domanda
 per
 
-G1
 Licenza di
+G1
 costruzione
 rispettivamente
 nullaosta relativo al concetto
 (in caso di
 modifiche)
 
-41
+40
 
 732.11
 
-Energia
+Energia nucleare. O
 
 Primo nullaosta G2
 di costruzione
@@ -3111,7 +3101,13 @@ dell’edificio)
 Nullaosta di
 fabbricazione
 
+E2
+
 U2
+
+S2 per SB
+S3 per SA
+G3
 
 R3
 
@@ -3128,14 +3124,6 @@ R4
 P2
 
 D2
-
-S2 per SB
-S3 per SA
-G3
-
-42
-
-E2
 
 M2
 per MB
@@ -3170,9 +3158,11 @@ D4
 
 P4
 
+41
+
 732.11
 
-O sull’energia nucleare
+Energia
 
 2. Documenti secondo i settori specialistici
 G
@@ -3263,6 +3253,8 @@ loro ripercussioni
 sull’impianto e sui
 dintorni
 
+42
+
 R3
 
 R4
@@ -3280,13 +3272,11 @@ Programmi di messa
 in esercizio
 Progettazione definitiva del nocciolo
 
-43
-
 732.11
 
-B
+Energia nucleare. O
 
-Energia
+B
 
 Tecnica delle costruzioni
 
@@ -3296,14 +3286,14 @@ B2
 
 B3
 
-B4
-
 Basi di progettazione
 
 Progettazione dell’edificio
 
 Progettazione ed esecuzione Documentazione edilizia
 di parti di edificio
+
+B4
 
 Classificazione degli
 edifici
@@ -3422,13 +3412,13 @@ connessione dei
 sistemi e schemi di
 funzionamento
 
-44
+43
 
 732.11
 
-O sull’energia nucleare
-
 M
+
+Energia
 
 Ingegneria meccanica
 
@@ -3533,6 +3523,8 @@ Elettrotecnica e strumentazione di controllo
 
 E1
 
+44
+
 E2
 
 Specifiche e schede
@@ -3540,13 +3532,11 @@ dati
 Prescrizioni per le
 qualifiche
 
-45
-
 732.11
 
-U
+Energia nucleare. O
 
-Energia
+U
 
 Radioprotezione, gestione delle scorie, protezione in caso d’emergenza
 
@@ -3655,8 +3645,6 @@ Elenchi degli obblighi del personale
 addetto alla sicurezza
 esterna
 
-46
-
 Test di funzionamento e collaudo degli
 equipaggiamenti
 della sicurezza
@@ -3668,11 +3656,13 @@ guardia d’esercizio
 Integrazione nel
 rapporto sulla sicurezza esterna
 
+45
+
 732.11
 
-O sull’energia nucleare
-
 P
+
+Energia
 
 Organizzazione d’esercizio a livello di personale
 
@@ -3752,6 +3742,9 @@ di sicurezza 1–4.
 
 Gli equipaggiamenti elettrici vengono suddivisi in due classi di sicurezza in funzione
 della loro importanza per la sicurezza nucleare:
+
+46
+
 a.
 
 equipaggiamenti classificati 1E: equipaggiamenti elettrici relativi ai componenti e ai sistemi meccanici assegnati alle classi di sicurezza 1–3 nonché
@@ -3762,11 +3755,9 @@ b.
 equipaggiamenti classificati 0E: altri equipaggiamenti e sistemi elettrici che
 possono anche svolgere funzioni importanti per la sicurezza.
 
-47
+Energia nucleare. O
 
 732.11
-
-Energia
 
 3.2. Classi di terremoti (EK)
 Gli equipaggiamenti elettrici e meccanici vengono suddivisi in 2 classi di terremoti
@@ -3790,9 +3781,6 @@ sono considerati come non classificati per i terremoti.
 
 3.3. Classi di fabbricati nucleari (BK)
 Le costruzioni vengono suddivise in due classi di fabbricati nucleari (BK) in funzione della loro importanza per la sicurezza nucleare e per la radioprotezione:
-
-48
-
 a.
 
 BK I: fabbricati in cui sono integrati equipaggiamenti elettrici e meccanici
@@ -3803,9 +3791,11 @@ b.
 BK II: fabbricati in cui sono integrati equipaggiamenti elettrici e meccanici
 della CT II o non classificati per i terremoti.
 
+47
+
 732.11
 
-O sull’energia nucleare
+Energia
 
 Allegato 551
 (art. 37)
@@ -3873,20 +3863,22 @@ successivo al trimestre.
 
 51
 
+48
+
 Trimestrale
 
 Nuovo testo giusta il n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-
-49
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 732.11
 
-Energia
+Energia nucleare. O
 
 Rapporto
 
 Contenuto/termine d’inoltro
+
+Periodicità
 
 Rapporto mensile
 
@@ -3954,13 +3946,11 @@ successivo.
 
 Anno civile
 
-50
-
-Periodicità
+49
 
 732.11
 
-O sull’energia nucleare
+Energia
 
 Rapporto
 
@@ -4029,11 +4019,11 @@ successivo.
 
 Anno civile
 
-51
+50
 
 732.11
 
-Energia
+Energia nucleare. O
 
 Allegato 652
 (art. 21 e 38)
@@ -4081,28 +4071,27 @@ Classificazione di eventi e riscontri
 Eventi e riscontri vanno classificati secondo le loro conseguenze per la sicurezza
 nucleare secondo la scala di valutazione internazionale (INES) dell’AIEA. Questa
 scala conta 7 livelli con importanza decrescente da 7 a 1. Il livello 0 viene attribuito
-ad incidenti non significativi per la sicurezza (ma che sono tuttavia degni di nota).
-La scala di valutazione non considera gli incidenti non significativi per la sicurezza
-nucleare (cfr. INES User’s Manual, AIEA, Vienna 2001). Oltre ad essere classificati
-conformemente alla classificazione dell’INES dal punto di vista della sicurezza
-nucleare, gli eventi e i riscontri di interesse pubblico constatabili al di fuori dell’impianto vengono classificati anche quali eventi o riscontri Ö.
+a eventi e riscontri non significativi per la sicurezza (ma che sono tuttavia degni di
+nota). La scala di valutazione non considera gli eventi e i riscontri non significativi
+per la sicurezza nucleare (cfr. INES User’s Manual edizione 2008, AIEA, Vienna
+2009). Oltre ad essere classificati conformemente alla scala INES dal punto di vista
+della sicurezza nucleare, gli eventi e i riscontri di interesse pubblico constatabili al di
+fuori dell’impianto vengono classificati anche quali eventi o riscontri Ö.
 1. …
-2. Scala di valutazione internazionale AIEA-INES
-Questa scala conta 7 livelli con importanza decrescente da 7 a 1. Il livello 0 viene
-attribuito ad incidenti non significativi per la sicurezza (ma che sono tuttavia
-degni di nota). La scala di valutazione non considera gli incidenti non significativi
-dal punto di vista radiologico o nucleare (cfr. INES User’s Manual, AIEA, Vienna 2001).
-52
 
 52
 
 Aggiornato dal n. 12 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
+sicurezza nucleare (RU 2008 5747) e dall'art. 20 n. 3 dell'O del 20 ott. 2010 sulla
+protezione d’emergenza, in vigore dal 1° gen. 2011 (RU 2010 5191).
+
+51
 
 732.11
 
-O sull’energia nucleare
+Energia
 
+2. Scala di valutazione internazionale AIEA-INES
 Livello
 
 Denominazione
@@ -4190,11 +4179,11 @@ significativa di radioattività all’interno
 dell’impianto non prevedibile in base alla
 progettazione.
 
-53
+52
 
 732.11
 
-Energia
+Energia nucleare. O
 
 Livello
 
@@ -4230,11 +4219,11 @@ previsti.
 Tutti gli esempi sono da considerarsi senza grosse
 implicazioni per la cultura della sicurezza.
 
-54
+53
 
 732.11
 
-O sull’energia nucleare
+Energia
 
 Scadenze per la notifica di eventi e riscontri nell’ambito della sicurezza interna
 Eventi o
@@ -4305,161 +4294,37 @@ le esigenze
 1
 2
 
+54
+
 entro 2 ore
 dopo la prima
 informazione
 30 giorni
-rapporto
-mensile2
 
 Entro 24 ore, fra le 08.00 e le 17.00
 Nel rapporto trimestrale o annuo, se non è necessario un rapporto mensile
 
-55
+rapporto
+mensile2
+
+Energia nucleare. O
 
 732.11
-
-Energia
-
 Allegato 7
 (art. 81)
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
+...53
 
-1. Ordinanza del 14 marzo 198353 concernente la Commissione federale
-per la sicurezza degli impianti nucleari
-Ingresso
-…
-Art. 1 cpv. 1
-…
-Art. 2
-…
-Art. 3
-…
-Art. 6
-…
-Art. 6a
-…
-Art. 8 cpv. 3
-Abrogato
-Art. 9 cpv. 1
-…
-Art. 11 cpv. 1
-…
 53
 
-56
-
-[RU 1983 278, 2005 601 all. 7 n. 1. RU 2008 5741 art. 19]
-
-O sull’energia nucleare
-
-732.11
-
-Art. 12 cpv. 2
-…
-Art. 15
-…
-Art. 16 cpv. 3
-Abrogato
-Art. 17
-…
-Art. 18
-Abrogato
-Art. 19
-…
-
-2. Ordinanza del 19 ottobre 198854 concernente l’esame dell’impatto
-sull’ambiente
-Allegato
-n. 21.1
-…
-
-54
-
-RS 814.011. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-57
-
-732.11
-
-Energia
-
-3. Ordinanza del 22 giugno 199455 sulla radioprotezione
-Art. 2 cpv. 3
-…
-Art. 6 cpv. 1 lett. c
-…
-Art. 85 cpv. 2–4
-…
-Art. 87
-…
-Art. 87a
-…
-Sezione 4 (art. 88–92) e sezione 5 (art. 93)
-Abrogate
-Art. 94 cpv. 4–8
-…
-Art. 96 cpv. 5bis
-…
-Art. 101 cpv. 3
-…
-Art. 125 cpv. 3 lett. c e d
-…
-Art. 127 cpv. 1 frase introduttiva, lett. b e d
-…
+Le modifiche possono essere consultate alla RU 2005 601.
 
 55
 
-58
-
-b.
-
-Abrogato
-
-d.
-
-…
-
-RS 814.501. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-O sull’energia nucleare
-
 732.11
-
-Art. 128 cpv. 1 lett. b
-…
-Art. 130 cpv. 2 lett. b
-…
-Art. 136 cpv. 4 lett. b e d
-b.
-
-…
-
-d.
-
-Abrogata
-
-Art. 138 cpv. 1 e 4
-…
-Appendice 1
-Definizioni
-…
-
-4. Ordinanza del 25 giugno 199756 sul controllo dei beni
-a duplice impiego
-Art. 11 cpv. 1 lett. b n. 2
-…
 
 56
-
-RS 946.202.1. La modifica qui appresso é inserita nell’O menzionata.
-
-59
-
-732.11
-
-60
 
 Energia
