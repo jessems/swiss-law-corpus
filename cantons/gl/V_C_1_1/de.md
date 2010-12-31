@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V C/1/1"
 title: "Gesetz über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/35733/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/35736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7162"
 format: "pdf"
 ---
@@ -28,17 +28,13 @@ Funktionsbezeichnung
 Die in diesem Gesetz genannten Funktionen (Eigentümer, Vertreter, Verursacher, Kaminfeger, Feuerwehrinspektor, Feuerwehrinstruktor, Einsatzleiter usw.) beziehen sich stets auf beide Geschlechter.
 Art. 3 *
 Fachstelle für Brandschutz und Feuerwehr
-1
-
-Der Kanton führt eine Fachstelle für Brandschutz und Feuerwehr, die mit
+1 Der Kanton führt eine Fachstelle für Brandschutz und Feuerwehr, die mit
 dem Vollzug der Massnahmen gemäss diesem Gesetz betraut ist.
-2
-Der Regierungsrat bestimmt die organisatorische Zuordnung der Fachstelle und die Aufsicht. Er kann die Führung der Fachstelle der Kantonalen
-Sachversicherung übertragen.
+2 Die Fachstelle Brandschutz und Feuerwehr wird von der Kantonalen Sachversicherung geführt.
+
 Art. 4
 Grundsatz
-1
-Die Fachstelle sorgt zusammen mit den Gemeinden dafür, dass eine wirksame Schadenverhütung und -bekämpfung gewährleistet ist.
+1 Die Fachstelle sorgt zusammen mit den Gemeinden dafür, dass eine wirksame Schadenverhütung und -bekämpfung gewährleistet ist.
 2
 Sie sorgt für die entsprechende Ausbildung der zuständigen Organe.
 
@@ -48,9 +44,10 @@ Art. 6
 Zuständigkeit der Gemeinden
 Im Rahmen dieses Gesetzes obliegen den Gemeinden alle Massnahmen,
 die nicht vom Kanton wahrgenommen werden.
+
 ** Aufgehoben LG 7. Mai 2006 per sofort
 
-7. 5. 2006 – 30/31
+1. 1. 2011– 35
 
 1
 
@@ -60,8 +57,9 @@ Brandschutz – G
 
 Art. 7
 Sorgfaltspflicht
-1 Jedermann hat im Umgang mit Wärme, Licht und anderen Energiearten,
+1
 
+Jedermann hat im Umgang mit Wärme, Licht und anderen Energiearten,
 ganz besonders im Umgang mit Feuer, offenen Flammen und Raucherwaren
 sowie mit feuergefährlichen Stoffen und Waren und deren Lagerung die notwendige Sorgfalt walten zu lassen. Die Sorgfaltspflicht umfasst auch den
 Unterhalt von Gebäuden, Anlagen und Geräten, um sie vor Schaden zu
@@ -461,20 +459,28 @@ Brandschutz – G
 
 V C/1/1
 
-Art. 45 *
+Art. 45*
 Mittelverwendung durch die Fachstelle
 1 Die Fachstelle verwendet ihre Mittel für:
-a. Personal- und Verwaltungskosten;
-b. Anschaffung von kantonalen Feuerwehrmitteln;
-c. die zentrale Aus- und Weiterbildung von Feuerwehrdienstleistenden;
-d. den Solidaritätsausgleich;
-e. besondere Aufwendungen, die der Schadenverhütung und -bekämpfung
+
+a.
+b.
+c.
+d.
+e.
+
+Personal- und Verwaltungskosten;
+Anschaffung von kantonalen Feuerwehrmitteln;
+die zentrale Aus- und Weiterbildung von Feuerwehrdienstleistenden;
+den Solidaritätsausgleich;
+besondere Aufwendungen, die der Schadenverhütung und -bekämpfung
 dienen.
 2 Betriebs- und Unterhaltskosten von kantonalen Feuerwehrmitteln können
 den Feuerwehren nach Verursacherprinzip in Rechnung gestellt werden.
 Verbleibende Betriebsdefizite werden durch die Fachstelle ausgeglichen.
 Die Fachstelle erlässt ein Reglement.
-3 Die Fachstelle richtet Beiträge aus an:
+3
+Die Fachstelle richtet Beiträge aus an:
 a. die Anschaffung von Feuerwehrausrüstungen, -geräten und -fahrzeugen;
 b. den Bau von Feuerwehrmagazinen;
 c. den Ausbau und die Verbesserung von Löschwasserversorgungen;
@@ -483,24 +489,22 @@ e. Institutionen und Personen, die auf dem Gebiet der Schadenverhütung
 und -bekämpfung tätig sind.
 4 Die für die Aufsicht über die Fachstelle zuständige Behörde regelt die
 Anspruchsberechtigung.
-
-Art. 46 *
+Art. 46*
 Mittelverwendung durch die Feuerwehr
-1
-Die Gemeinden betreiben mit ihren Mitteln die Feuerwehren. Sie führen
+1 Die Gemeinden betreiben mit ihren Mitteln die Feuerwehren. Sie führen
 dazu eine Spezialfinanzierung.
-2
-Finanzierungsüberschüsse sind für die Verzinsung und Rückzahlung von
+2 Finanzierungsüberschüsse sind für die Verzinsung und Rückzahlung von
 getätigten Investitionen zu verwenden oder der Reserve Verpflichtung
 Spezialfinanzierung Feuerwehr zuzuführen.
-3 Finanzierungsdefizite werden gemäss folgender Reihenfolge ausgeglichen:
+3
+Finanzierungsdefizite werden gemäss folgender Reihenfolge ausgeglichen:
 a. durch die Reserve Verpflichtung Spezialfinanzierung Feuerwehr;
 b. durch den Solidaritätsausgleich;
 c. durch die Laufende Rechnung der Gemeinden.
-4 Die Reserve Verpflichtung Spezialfinanzierung Feuerwehr darf nur für
+4
+Die Reserve Verpflichtung Spezialfinanzierung Feuerwehr darf nur für
 Finanzierungsdefizite und Investitionen verwendet werden.
-5
-Die Gemeinden erstellen Budget und Rechnung für die Feuerwehr nach
+5 Die Gemeinden erstellen Budget und Rechnung für die Feuerwehr nach
 Massgabe der Vorschriften des Gemeindehaushaltgesetzes1) sowie nach
 den Vorgaben des Feuerwehrinspektorates.
 
@@ -508,7 +512,7 @@ den Vorgaben des Feuerwehrinspektorates.
 
 GS VI A/1/3
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 11
 
@@ -521,44 +525,50 @@ Art. 47*
 Rechtsschutz
 1
 
-Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und
-seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz.
-2 Ist die Führung der Fachstelle oder der Einzug der Brandschutzabgabe der
-Kantonalen Sachversicherung übertragen, so ist deren Verwaltungskommission die Beschwerdeinstanz gegen die Verfügungen der Fachstelle, des
-Feuerwehrinspektorates und der Geschäftsleitung der Kantonalen Sachversicherung im übertragenen Bereich. Die Beschwerdeentscheide der
-Verwaltungskommission unterliegen der Beschwerde an das Verwaltungsgericht.
-Art. 48 *
+Gegen Verfügungen der Kantonalen Sachversicherung bzw. der Fachstelle
+oder des Feuerwehrinspektorates, die gestützt auf dieses Gesetz ergehen,
+kann bei dieser innert 30 Tagen nach Zustellung Einsprache erhoben werden. Die Einsprache muss schriftlich erfolgen und einen Antrag mit kurzer
+Begründung enthalten. Allfällige Beweismittel sind beizulegen oder zu
+bezeichnen. Im Übrigen richtet sich das Verfahren nach Artikel 82 des Verwaltungsrechtspflegegesetzes.
+2 Gegen den Einspracheentscheid kann innert 30 Tagen nach Zustellung
+Beschwerde beim Verwaltungsgericht geführt werden.
+3 Die Einspracheentscheide betreffend Beiträge gemäss Artikel 45 Absatz 3
+sind nicht an das Verwaltungsgericht weiterziehbar.
+Art. 48*
 Strafbestimmungen
 1
-
 Widerhandlungen gegen die Vorschriften dieses Gesetzes und der dazugehörenden Ausführungsbestimmungen sowie gegen Einzelverfügungen
 werden durch den zuständigen Richter mit Busse oder Haft bestraft, soweit
 nicht andere Strafbestimmungen anwendbar sind.
-2
-Disziplinarische Massnahmen der zuständigen Behörde bleiben vorbehalten.
+2 Disziplinarische Massnahmen der zuständigen Behörde bleiben vorbehalten.
 
 Vl. Übergangs- und Schlussbestimmungen
 Art. 49
 Übergangsbestimmung
-1 Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder
+1
+
+Werden Bauten, Anlagen und Einrichtungen erweitert, geändert oder
 einem neuen Zweck zugeführt, müssen sie, soweit zumutbar, den neuen Vorschriften angepasst werden.
 2 Bauten, Anlagen und Einrichtungen, die vor dem Inkrafttreten dieses
 Gesetzes erstellt wurden, sind den neuen Bestimmungen innert nützlicher
 Frist anzupassen, wenn die Schadengefahr besonders gross ist.
-3
-Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund
+3 Von der Feuerwehrpflicht befreit sind diejenigen Personen, die aufgrund
 des bisherigen Rechtes aus der Feuerwehrpflicht entlassen wurden.
 
-Art. 50 *
-Aufhebung bisherigen Rechts
-Das Gesetz vom 6. Mai 1979 über den Brandschutz und die Feuerwehr wird
-aufgehoben.
+1)
+
+GS VII B/1/1
+
 12
 
 Brandschutz – G
 
 V C/1/1
 
+Art. 50 *
+Aufhebung bisherigen Rechts
+Das Gesetz vom 6. Mai 1979 über den Brandschutz und die Feuerwehr wird
+aufgehoben.
 Art. 51*
 Inkrafttreten
 Dieses Gesetz tritt auf den 1. Januar 1996 in Kraft.
@@ -572,13 +582,19 @@ zu (47), 41 bisher zu 48, 42 bisher zu 49, 43 bisher zu 50, 44 bisher
 zu 51 in Kraft ab 1. Januar 2004
 LG 7. Mai 2006
 (SBE 10. Bd. Heft 1 S. 44)
-Art. 3, 5 (+), 16 Abs. 1 und 3, 20, 22 Abs. 3, 32, 33, 40 Abs. 2, 45
+Art. (3), 5 (+), 16 Abs. 1 und 3, 20, 22 Abs. 3, 32, 33, 40 Abs. 2, 45
 Abs. 4, (47) in Kraft ab sofort (RVO)
 LG 4. Mai 2008
 (SBE 10. Bd. Heft 7 S. 516)
-Art. 47 in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
+Art. (47) in Kraft ab 1. Januar 2009 (Rechtsweggarantie); Übergangsbestimmung für laufende Verfahren s. SBE 10. Bd. Heft 7 S. 521
 Ziff. III
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 379)
+Art. (47 Abs. 1 und 3 [n]) in Kraft ab 1. Juli 2011 (Raumentwicklungsund Baugesetz)
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 7 S. 459)
+Art. 3 Abs. 2, 47 in Kraft ab 1. Januar 2011 (Sachversicherungsgesetz)
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 13
