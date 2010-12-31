@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "636.20"
 title: "Loi sur la taxe et la police des chiens"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/60270/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11404"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ février
 1997
 
 Loi
-sur la taxe et la police des chiens
+sur la taxe et la police des chiens (LTPC)1)
 
 Etat au
 er
-1 septembre 2007
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 14 août 1996,
@@ -29,7 +29,7 @@ CHAPITRE PREMIER
 Taxe
 Principe
 
-Article premier1) 1Pour chaque chien détenu sur leur territoire, les
+Article premier2) 1Pour chaque chien détenu sur leur territoire, les
 communes perçoivent auprès du détenteur de l'animal une taxe annuelle dont
 le montant ne peut excéder 120 francs, y compris la part de la taxe due à l'Etat
 ainsi que les frais d'enregistrement et de marque au collier.
@@ -47,7 +47,7 @@ Exonération du
 paiement de la
 taxe
 
-Art. 22)
+Art. 23)
 
 1
 
@@ -68,19 +68,27 @@ exonérer les catégories de chiens suivantes:
 a) les chiens de garde des habitations isolées;
 b) les chiens dont le détenteur est une personne qui s'occupe à titre
 professionnel de la garde, de l'élevage ou du commerce de chiens.
-3
 
-Pour les chiens mentionnés au deuxième alinéa, le montant annuel défini à
-l'article premier, alinéa 2, reste dû à l'Etat.
-FO 1997 No 15
 1)
-Teneur selon L du 7 décembre 2004 (FO 2004 N° 96)
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+o
+FO 1997 N 15
 2)
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+Teneur selon L du 7 décembre 2004 (FO 2004 N° 96)
+3)
+er
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
 
 1
 
 636.20
+3
+
+Pour les chiens mentionnés au deuxième alinéa, le montant annuel défini à
+l'article premier, alinéa 2, reste dû à l'Etat.
 Calcul de la taxe
 
 Art. 3 1La taxe est annuelle et indivisible; elle est calculée sur la base de la
@@ -117,9 +125,9 @@ CHAPITRE 2
 Identification
 Identification
 
-Art. 5 1Tout chien âgé de plus de cinq mois et détenu sur le territoire cantonal
-depuis plus de trois mois doit être muni d'une marque d'identification indélébile
-autorisée par le Conseil d'Etat.
+Art. 5 1Tout chien âgé de plus de cinq mois et détenu sur le territoire
+cantonal depuis plus de trois mois doit être muni d'une marque d'identification
+indélébile autorisée par le Conseil d'Etat.
 2
 
 Les frais relatifs aux marques d'identification sont à la charge du détenteur de
@@ -148,8 +156,8 @@ Le numéro d'identification sera porté sur le carnet de vaccination du chien.
 3
 
 Le service vétérinaire tient un registre des numéros d'identification et
-communique chaque année aux communes la liste des chiens détenus sur leur
-territoire.
+communique chaque année aux communes la liste des chiens détenus sur
+leur territoire.
 
 2
 
@@ -211,7 +219,7 @@ mesures de police.
 Mesures en cas
 d'agression
 
-Art. 12a3) 1L’autorité communale, la police neuchâteloise et le service
+Art. 12a4) 1L’autorité communale, la police neuchâteloise et le service
 vétérinaire peuvent intervenir immédiatement en cas d’agression d’un chien
 sur une personne. Ils peuvent séquestrer l’animal préventivement et le placer
 en fourrière. Les intervenants s’informent mutuellement et immédiatement de
@@ -230,10 +238,13 @@ des mesures mentionnées dans le présent article.
 Les frais découlant des mesures susmentionnées sont à la charge du
 détenteur.
 
-3)
+4)
 
-Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1er septembre
-2001 et modifié par L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+er
+
+Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1 septembre
+er
+2001 et modifié par L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007
 
 3
 
@@ -241,41 +252,49 @@ Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1er 
 Annonce de
 morsures
 
-Art. 12b4) 1Les médecins constatant une blessure due à une morsure de
+5)
+
+1
+
+Art. 12b
+Les médecins constatant une blessure due à une morsure de
 chien dans le cadre de leur activité professionnelle sont tenus de l'annoncer au
 moyen du formulaire officiel et sans délai au service vétérinaire.
 2
 
-Après examen des annonces, le service vétérinaire peut prendre des mesures
-à l'encontre du détenteur et du chien concernés, des éventuels détenteurs
-précédents et de l'éleveur du chien. En cas d'agression, il procède
+Après examen des annonces, le service vétérinaire peut prendre des
+mesures à l'encontre du détenteur et du chien concernés, des éventuels
+détenteurs précédents et de l'éleveur du chien. En cas d'agression, il procède
 conformément à l'article 12a.
 
 CHAPITRE 4
 Voies de droit
+6)
+
 Dispositions
 pénales
 
-Art. 135) Toute infraction à la présente loi et aux dispositions d'exécution
+Art. 13 Toute infraction à la présente loi et aux dispositions d'exécution
 édictées par le Conseil d'Etat est passible de l'amende.
 
 Recours
 
-Art. 14 1Les décisions des communes et des services cantonaux chargés de
-l'application de la présente loi peuvent faire l'objet d'un recours auprès du
-département désigné par le Conseil d'Etat, puis au Tribunal administratif.
+Art. 147) 1Les décisions des communes et des services cantonaux chargés
+de l'application de la présente loi peuvent faire l'objet d'un recours auprès du
+département désigné par le Conseil d'Etat, puis au Tribunal cantonal.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19796).
+8)
+administratives (LPJA), du 27 juin 1979 .
 
 CHAPITRE 5
 Dispositions finales
-La loi sur la taxe et la police des chiens, du 3 février 19597), est
-abrogée.
+Abrogation du
+droit antérieur
 
-Abrogation du droit Art. 15
-antérieur
+Art. 15 La loi sur la taxe et la police des chiens, du 3 février 19599), est
+abrogée.
 
 Promulgation
 
@@ -296,15 +315,20 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 29 octobre 1997.
 L'entrée en vigueur est fixée le 1er janvier 1998.
 
-4)
 5)
 6)
 7)
+8)
+9)
 
 4
 
-Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1er septembre
+er
+
+Introduit par L du 26 mars 2001 (FO 2001 N° 26) avec entrée en vigueur au 1 septembre
 2001
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.130
 RLN II 754
