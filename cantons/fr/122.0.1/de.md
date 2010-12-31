@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.1"
 title: "Gesetz über die Organisation des Staatsrates und der Verwaltung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/27540/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/27544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5914"
 format: "pdf"
 ---
@@ -29,8 +29,11 @@ Der Staatsrat
 1. KAPITEL
 Stellung und Funktionen
 Art. 1
+
 Stellung
+
 1 Der Staatsrat ist die oberste vollziehende und verwaltende Behörde des
+
 Kantons.
 2 Er ist ein Kollegialorgan, das aus sieben Mitgliedern besteht.
 3 Er wird durch die Kantonsverwaltung unterstützt.
@@ -43,6 +46,7 @@ Funktionen im Allgemeinen
 folgende Funktionen:
 a) Er regiert den Kanton.
 b) Er leitet die Kantonsverwaltung.
+c) Er erfüllt Rechtsetzungsaufgaben.
 
 1
 
@@ -50,13 +54,13 @@ Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
-c) Er erfüllt Rechtsetzungsaufgaben.
 d) Er verrichtet die Vollzugs- und Rechtspflegehandlungen, für die er
 zuständig ist.
 e) Er nimmt die übrigen Befugnisse wahr, die ihm durch die Verfassung
 und das Gesetz übertragen werden.
-2 Er erstattet dem Grossen Rat Bericht über seine Tätigkeit und stellt die
-Information der Öffentlichkeit sicher.
+2 Er erstattet dem Grossen Rat Bericht über seine Tätigkeit, stellt die
+Information der Öffentlichkeit sicher und sorgt für die Umsetzung des
+Rechts auf Zugang zu amtlichen Dokumenten.
 3
 Seine Handlungsweise entspricht den Kriterien einer guten
 Geschäftsführung und ermöglicht, die gesetzten Ziele zu erreichen.
@@ -73,25 +77,27 @@ b) die staatliche Tätigkeit plant, insbesondere indem er für jede
 Legislaturperiode gleichzeitig ein Regierungsprogramm und einen
 Finanzplan verabschiedet, die er dem Grossen Rat zur Kenntnisnahme
 unterbreitet;
-c) gemäss der einschlägigen Gesetzgebung den Finanzhaushalt des
-Staates führt;
+c) gemäss der einschlägigen Gesetzgebung den Finanzhaushalt des Staates
+führt;
 d) für die Aufrechterhaltung der öffentlichen Ordnung und Sicherheit
 sorgt;
 e) für die Zusammenarbeit und die Koordination mit dem Bund, den
-anderen Kantonen, den Nachbarregionen und den Gemeinden sowie
-mit dem Ausland sorgt;
+anderen Kantonen, den Nachbarregionen und den Gemeinden sowie mit
+dem Ausland sorgt;
 f) den Staat nach innen und nach aussen vertritt.
 2 Die Regierungstätigkeit hat den Vorrang vor allen anderen Aufgaben des
 Staatsrates.
 Art. 4
+
 Leitung der Kantonsverwaltung
+
+1
+
 Mit Hilfe moderner Organisations- und Führungsinstrumente, die er
 regelmässig aktualisieren lässt, leitet der Staatsrat die Kantonsverwaltung,
 indem er insbesondere:
 a) die allgemeinen Ziele der Verwaltung bestimmt und ihre Prioritäten
 festlegt;
-
-1
 
 2
 
@@ -112,11 +118,8 @@ Zweckmässigkeit einer geografischen Dezentralisierung prüft.
 2 Er beaufsichtigt die Träger von Verwaltungsaufgaben, die nicht der
 Verwaltung angehören.
 Art. 5
-
 Rechtsetzung
-
-1 Der Staatsrat wirkt bei der Rechtsetzung durch den Grossen Rat mit;
-
+Der Staatsrat wirkt bei der Rechtsetzung durch den Grossen Rat mit;
 insbesondere:
 a) leitet er in der Regel das Vorverfahren der Gesetzgebung;
 b) kann er von sich aus Verfassungsrevisionsentwürfe und
@@ -128,6 +131,8 @@ Delegation zusteht; er kann diese Kompetenz für nebensächliche oder
 vorwiegend technische Fragen an eine seiner Direktionen delegieren.
 3 Er verfasst die Vernehmlassungen an die Bundesbehörden; er kann diese
 Zuständigkeit unter den Voraussetzungen von Absatz 2 delegieren.
+1
+
 Art. 6
 Vollziehung und Rechtspflege
 1 Der Staatsrat sorgt für den Vollzug der Gesetzgebung.
@@ -137,25 +142,21 @@ zugewiesen oder an sie delegiert werden können.
 3 Er entscheidet über Verwaltungsbeschwerden, wenn ein Gesetz dies
 vorsieht.
 Art. 6a
+
 Programmvereinbarungen
+
 1 Der Staatsrat schliesst mit dem Bund Programmvereinbarungen ab; er
-kann diese Kompetenz auf dem Verordnungsweg und für einen
+
+kann diese Kompetenz auf dem Verordnungsweg und für einen bestimmten
+Bereich einer Direktion übertragen. Die Bestimmungen des Gesetzes über
 3
 
 Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
-bestimmten Bereich einer Direktion übertragen. Die Bestimmungen des
-Gesetzes
-über
-den
-Finanzhaushalt
-des
-Staates
-über
-die
-Verpflichtungskredite bleiben vorbehalten.
+den Finanzhaushalt des Staates über die Verpflichtungskredite bleiben
+vorbehalten.
 2 Die Programmvereinbarungen, die die Interessen der Gemeinden
 berühren, werden den Gemeinden zur Stellungnahme unterbreitet. Die
 Interessen der Gemeinden werden berührt, wenn diese im betreffenden
@@ -166,34 +167,38 @@ Information des Grossen Rates
 
 1 Der Staatsrat unterbreitet dem Grossen Rat alljährlich einen Bericht über
 
-seine Tätigkeit und die Tätigkeit der Kantonsverwaltung zur
-Genehmigung; er legt darin Rechenschaft ab über den Stand des
-Legislaturprogramms und der allgemeinen Ziele der Verwaltung sowie
-über die Folge, die er den parlamentarischen Vorstössen gegeben hat.
+seine Tätigkeit und die Tätigkeit der Kantonsverwaltung zur Genehmigung;
+er legt darin Rechenschaft ab über den Stand des Legislaturprogramms und
+der allgemeinen Ziele der Verwaltung sowie über die Folge, die er den
+parlamentarischen Vorstössen gegeben hat.
 2 In der Zwischenzeit gibt er dem Grossen Rat, so oft dieser es verlangt,
 über diese Aspekte Auskunft und sorgt allgemein für dessen Information;
 die Grossratsgesetzgebung ist anwendbar.
 Art. 8
-
 Information der Öffentlichkeit
-a) Grundsätze
-1 Sofern keine überwiegenden Interessen entgegenstehen, informiert der
-Staatsrat die Öffentlichkeit regelmässig über seine Absichten und
-Beschlüsse sowie über die bedeutenden Arbeiten der Kantonsverwaltung.
-2 Die Information erfolgt rasch und ist vollständig, zutreffend und klar.
-3 Wird die Information über die Medien verbreitet, so muss deren
-Gleichbehandlung gewährleistet werden; es kann ein System der
-Akkreditierung von Medienschaffenden eingerichtet werden.
-Art. 9
-b) Ausführungsbestimmungen
-Der Staatsrat erlässt Bestimmungen über die Information der
-Öffentlichkeit, die insbesondere folgende Punkte regeln:
+1 Der Staatsrat stellt gemäss der Gesetzgebung über die Information und
+den Zugang zu Dokumenten sowie den Bestimmungen dieses Gesetzes die
+Information der Öffentlichkeit über seine Absichten und Beschlüsse sowie
+über die bedeutenden Arbeiten der Kantonsverwaltung sicher.
+2 Er gibt seine wichtigen Beschlüsse von Amtes wegen bekannt und gibt
+dabei die zu ihrem Verständnis unentbehrlichen Dokumente ab; ein
+überwiegendes öffentliches oder privates Interesse bleibt vorbehalten.
+3 Er erlässt die nötigen Ausführungsbestimmungen, die insbesondere
+folgende Punkte regeln:
 a) die Befugnis zu informieren und die Koordination der
 Informationstätigkeit;
 b) wenn nötig das System für die Akkreditierung der Medienschaffenden;
-c) die Möglichkeiten, direkt zu informieren, insbesondere mit den neuen
-Infomationstechnologien;
+c) die Möglichkeiten, direkt zu informieren, insbesondere mit den
+modernen Kommunikationstechnologien;
 d) die Behandlung der Informationsgesuche.
+Art. 9
+
+Umsetzung des Rechts auf Zugang zu amtlichen Dokumenten
+
+1 Der Staatsrat trifft die erforderlichen Vollzugsmassnahmen, um das Recht
+
+auf Zugang zu Dokumenten der Regierung und der Kantonsverwaltung
+sicherzustellen.
 
 4
 
@@ -201,15 +206,23 @@ Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
+2
+
+Der Umfang und die Modalitäten dieses Rechts werden in der
+Gesetzgebung über die Information und den Zugang zu Dokumenten
+festgelegt.
 2. KAPITEL
 Mitglieder
+
 Art. 10
 Funktionen
-1 Die Mitglieder des Staatsrates beteiligen sich an der Tätigkeit des
+Die Mitglieder des Staatsrates beteiligen sich an der Tätigkeit des
 Kollegiums und führen die Direktion, die ihnen zugeteilt ist.
 2 Sie geben den Geschäften des Kollegiums den Vorrang.
 3 Sie informieren den Staatsrat über die bedeutenden Geschäfte ihrer
 Direktion.
+1
+
 Art. 11
 Beginn und Ende der Funktionen
 Die Mitglieder des Staatsrates werden nach den Bestimmungen der
@@ -233,62 +246,78 @@ b) in einer wirtschaftlich tätigen Organisation eine Leitungs-, Aufsichtsoder B
 Staat (Art. 54) oder andere kantonale Interessen vertreten;
 c) der Bundesversammlung angehören; ausgenommen ist die Beendigung
 der laufenden kantonalen Amtszeit.
-2 Die Unvereinbarkeiten auf Grund der Verwandtschaft sind diejenigen,
-die für die Mitglieder der Gerichtsbehörden vorgesehen sind; die
-entsprechende Regelung gilt sinngemäss.
-Art. 13
-Persönliche Unterstützung
-Den Mitgliedern des Staatsrates steht ein Kredit, dessen Höhe im
-Voranschlag festgesetzt wird, zur freien Verfügung, damit sie eine
-persönliche Unterstützung, insbesondere die Erteilung von Aufträgen,
-finanzieren können.
+2 Die Unvereinbarkeiten auf Grund der Verwandtschaft sind diejenigen, die
+für die Mitglieder der Gerichtsbehörden vorgesehen sind; die entsprechende
+Regelung gilt sinngemäss.
 
 5
 
 Organisation des Staatsrates und der Verwaltung – G
 
+Art. 12a
+
 122.0.1
 
+Register der Interessenbindungen
+
+Die Offenlegung der Verbindungen der Mitglieder des Staatsrates zu
+privaten oder öffentlichen Interessen richtet sich nach der Gesetzgebung
+über die Information und den Zugang zu Dokumenten.
+Art. 13
+
+Persönliche Unterstützung
+
+Den Mitgliedern des Staatsrates steht ein Kredit, dessen Höhe im
+Voranschlag festgesetzt wird, zur freien Verfügung, damit sie eine
+persönliche Unterstützung, insbesondere die Erteilung von Aufträgen,
+finanzieren können.
 Art. 14
+
 Besoldungen und Pensionen
+
 Die Besoldungen und die Pensionen der Mitglieder des Staatsrates werden
 in einem eigenen Gesetz festgesetzt.
 Art. 15
+
 Ausstand
-1 Der Ausstand der Mitglieder des Staatsrates bestimmt sich nach dem
+
+1 Der
+
+Ausstand der Mitglieder des Staatsrates bestimmt sich nach dem
 Gesetz über die Verwaltungsrechtspflege sowie nach Artikel 32 Abs. 2
 dieses Gesetzes.
 2 Bei Entscheiden, die nicht in den Geltungsbereich des Gesetzes über die
-Verwaltungsrechtspflege fallen, beschränken sich jedoch die
+Verwaltungsrechtspflege
+fallen,
+beschränken
+sich
+jedoch
+die
 Ausstandsgründe auf die Fälle, in denen die Mitglieder des Staatsrates, ihre
 Ehegattin oder ihr Ehegatte, ihre eingetragene Partnerin oder ihr
 eingetragener Partner oder eine andere Person, mit der sie in einem engen
 Verwandtschafts-, Schwägerschafts-, Pflicht- oder Abhängigkeitsverhältnis
 stehen, an einem Geschäft ein unmittelbares persönliches Interesse haben.
 Art. 16
+
 Rangfolge
+
 Unter Vorbehalt des Vorrangs auf Grund der Präsidentschaft und der
 Vizepräsidentschaft bestimmt sich die Rangfolge der Mitglieder des
 Staatsrates nach der Anzahl Amtsjahre. Bei gleicher Amtsdauer hat das
 älteste Mitglied den Vorrang.
 Art. 17
+
 Amtsgeheimnis
-1 Die Mitglieder des Staatsrates sind verpflichtet, Stillschweigen über
+
+1
+
+Die Mitglieder des Staatsrates sind verpflichtet, Stillschweigen über
 Tatsachen zu bewahren, von denen sie in Ausübung ihres Amtes Kenntnis
 erhalten und die ihrer Natur oder den Umständen nach oder gemäss
 besonderer Vorschriften geheim zu halten sind.
 2 Die Mitglieder des Staatsrates bleiben nach Ausscheiden aus ihrem Amt
 an das Amtsgeheimnis gebunden.
-3 Der Staatsrat kann das Amtsgeheimnis aufheben, insbesondere wenn ein
-amtierendes oder ein ehemaliges Mitglied vor einem Organ der
-Rechtspflege aussagen muss; die Erteilung von Auskünften an den Grossen
-Rat und seine Organe nach der Gesetzgebung über den Grossen Rat bleibt
-vorbehalten.
-Art. 18
-Strafrechtliche Verantwortlichkeit
-1 Die strafrechtliche Verfolgung eines Mitglieds des Staatsrates wegen
-eines im Amt begangenen Verbrechens oder Vergehens bedarf der
-Ermächtigung durch den Grossen Rat.
 
 6
 
@@ -296,19 +325,33 @@ Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
-2 Das Ermächtigungsgesuch der zuständigen richterlichen Behörde wird an
+3 Der Staatsrat kann das Amtsgeheimnis aufheben, insbesondere wenn ein
 
+amtierendes oder ein ehemaliges Mitglied vor einem Organ der
+Rechtspflege aussagen muss; die Erteilung von Auskünften an den Grossen
+Rat und seine Organe nach der Gesetzgebung über den Grossen Rat bleibt
+vorbehalten.
+Art. 18
+
+Strafrechtliche Verantwortlichkeit
+
+1 Die
+
+strafrechtliche Verfolgung eines Mitglieds des Staatsrates wegen
+eines im Amt begangenen Verbrechens oder Vergehens bedarf der
+Ermächtigung durch den Grossen Rat.
+2 Das Ermächtigungsgesuch der zuständigen richterlichen Behörde wird an
 eine nicht ständige Kommission überwiesen; diese erstattet schriftlich
-Bericht, nachdem sie die betroffene Person angehört und die Auskünfte,
-die sie für nötig erachtet, eingeholt hat.
+Bericht, nachdem sie die betroffene Person angehört und die Auskünfte, die
+sie für nötig erachtet, eingeholt hat.
 3 Nach der Beratung auf Grund des Kommissionsberichts stimmt der
 Grosse Rat geheim ab. Die Ermächtigung wird erteilt, wenn sie von der
 Mehrheit der Mitglieder des Grossen Rates beschlossen wurde.
 4 Der Staatsrat wird vom Grossen Rat sofort über die Einreichung des
 Ermächtigungsgesuchs informiert; nach Abschluss der Arbeiten der
 Kommission erhält er deren Bericht zur Information.
-5 Die Immunität für Äusserungen vor dem Grossen Rat und seinen
-Organen bleibt vorbehalten.
+5 Die Immunität für Äusserungen vor dem Grossen Rat und seinen Organen
+bleibt vorbehalten.
 Art. 19
 
 Zivilrechtliche Verantwortlichkeit und Verantwortlichkeit
@@ -327,31 +370,33 @@ Den Vorsitz des Staatsrates führt eines seiner Mitglieder; das
 Ratssekretariat leitet die Staatskanzlerin oder der Staatskanzler.
 2 Die Präsidentin oder der Präsident und die Kanzlerin oder der Kanzler
 arbeiten zusammen, um eine einwandfreie Ratsarbeit zu gewährleisten.
-3 Sie sind berechtigt, gemeinsam im Namen des Staatsrates zu zeichnen;
-der Staatsrat kann jedoch die Kanzlerin oder den Kanzler ermächtigen,
-bestimmte Schriftstücke allein zu unterzeichnen.
 1
 
-Art. 21
-
-Präsidentschaft
-a) Wahl
-1 Die Präsidentin oder der Präsident wird nach der Verfassung und der
-Gesetzgebung über den Grossen Rat alljährlich vom Grossen Rat gewählt.
 7
 
 Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
-2 Bei einer ausserordentlichen Vakanz gilt die Wahl nur bis zum Ende des
+3 Sie sind berechtigt, gemeinsam im Namen des Staatsrates zu zeichnen; der
 
+Staatsrat kann jedoch die Kanzlerin oder den Kanzler ermächtigen,
+bestimmte Schriftstücke allein zu unterzeichnen.
+Art. 21
+
+Präsidentschaft
+a) Wahl
+1 Die Präsidentin oder der Präsident wird nach der Verfassung und der
+Gesetzgebung über den Grossen Rat alljährlich vom Grossen Rat gewählt.
+2 Bei einer ausserordentlichen Vakanz gilt die Wahl nur bis zum Ende des
 laufenden Jahres; dauert die Präsidentschaft weniger als ein halbes Jahr, so
 ist die Wiederwahl nicht ausgeschlossen.
-
 Art. 22
+
 b) Leitung des Kollegiums
+
 1 Die Präsidentin oder der Präsident leitet die Tätigkeit des Kollegiums,
+
 insbesondere indem sie oder er:
 a) für die Planung und die Organisation der Ratsarbeiten sorgt;
 b) die Sitzungen einberuft und die Traktandenliste vorschlägt;
@@ -361,13 +406,15 @@ d) den Bereitschaftsdienst nach Artikel 34 Abs. 2 organisiert.
 2 Die Präsidentin oder der Präsident sorgt dafür, dass der Staatsrat seine
 Aufgaben rechtzeitig und zweckmässig ausführt.
 Art. 23
+
 c) Übrige Funktionen
+
 Die Präsidentin oder der Präsident hat ferner folgende Aufgaben:
-a) die Vertretung der Staatsratsgeschäfte vor dem Grossen Rat, wenn
-diese Aufgabe nicht einem bestimmten Mitglied zufällt;
+a) die Vertretung der Staatsratsgeschäfte vor dem Grossen Rat, wenn diese
+Aufgabe nicht einem bestimmten Mitglied zufällt;
 b) die allgemeine Aufsicht über die Staatskanzlei;
-c) die Vertretung des Staatsrates, wenn diese Aufgabe nicht an eine
-andere Person delegiert wird.
+c) die Vertretung des Staatsrates, wenn diese Aufgabe nicht an eine andere
+Person delegiert wird.
 Art. 24
 
 d) Stellvertretung
@@ -376,6 +423,13 @@ d) Stellvertretung
 
 die oder der vom Staatsrat auf ein Jahr gewählt wird.
 2 Wenn nötig wird sie vom rangältesten Mitglied des Staatsrates ausgeübt.
+
+8
+
+Organisation des Staatsrates und der Verwaltung – G
+
+122.0.1
+
 Art. 25
 
 Sekretariat
@@ -384,16 +438,9 @@ a) Kanzlerin oder Kanzler
 Staatsrates; sie oder er wird von diesem angestellt.
 2 Die Stellvertretung hat eine Vizekanzlerin oder ein Vizekanzler inne, die
 oder der ebenfalls vom Staatsrat angestellt wird.
-
-8
-
-Organisation des Staatsrates und der Verwaltung – G
-
-122.0.1
-
 Art. 26
 b) Aufgaben
-1 Das Sekretariat unterstützt den Staatsrat bei der Erfüllung seiner
+Das Sekretariat unterstützt den Staatsrat bei der Erfüllung seiner
 Aufgaben und steht dem Präsidium bei der Leitung des Kollegiums zur
 Seite.
 2 Es sorgt für die Führung des Protokolls der Ratssitzungen, achtet auf die
@@ -403,6 +450,8 @@ Beglaubigung der Schriftstücke des Staatsrates.
 Staatsrates sicher.
 4 Es gewährleistet in Zusammenarbeit mit dem Sekretariat des Grossen
 Rates die Beziehungen zwischen dem Staatsrat und dem Grossen Rat.
+1
+
 Art. 27-28
 …
 4. KAPITEL
@@ -419,14 +468,12 @@ bleiben die Artikel 31 Abs. 2 und 61 Abs. 1 Bst. a vorbehalten.
 3 Die Anträge müssen den Mitgliedern des Staatsrates frühzeitig vor der
 Ratssitzung übermittelt werden; dringliche Fälle bleiben vorbehalten.
 Art. 30
+
 b) Mitberichtsverfahren
-1 Rechtfertigt es die Bedeutung oder die Natur des Geschäftes, so wird
-über einen Antrag ein Mitberichtsverfahren durchgeführt.
-2 Ziel des Mitberichtsverfahrens ist es, dass sich der Staatsrat in den
-Verhandlungen auf grundsätzliche Aspekte des Geschäfts konzentrieren
-kann.
-3 Der Staatsrat bestimmt die Fälle, in denen ein Mitberichtsverfahren
-durchgeführt wird, und regelt das Verfahren im Einzelnen.
+
+1 Rechtfertigt es die Bedeutung oder die Natur des Geschäftes, so wird über
+
+einen Antrag ein Mitberichtsverfahren durchgeführt.
 
 9
 
@@ -434,9 +481,21 @@ Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
+2
+
+Ziel des Mitberichtsverfahrens ist es, dass sich der Staatsrat in den
+Verhandlungen auf grundsätzliche Aspekte des Geschäfts konzentrieren
+kann.
+3 Der Staatsrat bestimmt die Fälle, in denen ein Mitberichtsverfahren
+durchgeführt wird, und regelt das Verfahren im Einzelnen; die Dokumente
+dieses Verfahrens sind nicht öffentlich zugänglich.
 Art. 31
+
 c) Staatsratsdelegationen
-1 Um bei gewissen Geschäften die Verhandlungen und die Beschlüsse
+
+1 Um
+
+bei gewissen Geschäften die Verhandlungen und die Beschlüsse
 vorzubereiten, kann der Staatsrat ständige oder befristete Delegationen aus
 höchstens drei seiner Mitglieder bilden.
 2 Die Delegationen informieren den Staatsrat regelmässig über den Stand
@@ -454,27 +513,23 @@ erledigen.
 Erklärungen erforderlich; Artikel 97 Abs. 2 des Gesetzes über die
 Verwaltungsrechtspflege bleibt zudem vorbehalten.
 Art. 33
+
 b) Sitzungen
+
 1 Der Staatsrat versammelt sich in der Regel einmal in der Woche; er tritt
+
 zudem zusammen, wenn ein Mitglied dies verlangt.
-2 Die Mitglieder des Staatsrates sind verpflichtet, an allen Sitzungen
+Die Mitglieder des Staatsrates sind verpflichtet, an allen Sitzungen
 teilzunehmen, ausser wenn ein wichtiger Hinderungsgrund vorliegt.
 3 Die Kanzlerin oder der Kanzler nimmt an den Sitzungen mit beratender
 Stimme teil; die Vizekanzlerin oder der Vizekanzler nimmt an den
 Sitzungen ebenfalls teil.
 3bis Die Generalsekretärin oder der Generalsekretär des Grossen Rates wird
 zu den Sitzungen des Staatsrates eingeladen, wenn dies nötig ist, um die
-Koordination zwischen dem Staatsrat und dem Grossen Rat
-sicherzustellen. In den Einladungen zu den Sitzungen des Staatsrates
-werden die betreffenden Geschäfte besonders erwähnt.
-4 Die Sitzungen des Staatsrates sind nicht öffentlich; die Anwesenden sind
-zum Stillschweigen über die Verhandlungen verpflichtet, es sei denn, der
-Staatsrat entbinde sie von der Schweigepflicht.
-Art. 34
-c) Besondere Lagen
-In dringenden Fällen kann ein Beschluss auf dem Zirkulationsweg,
-telefonisch oder auf ähnliche Art gefasst werden, falls es nicht möglich ist,
-1
+Koordination zwischen dem Staatsrat und dem Grossen Rat sicherzustellen.
+In den Einladungen zu den Sitzungen des Staatsrates werden die
+betreffenden Geschäfte besonders erwähnt.
+2
 
 10
 
@@ -482,6 +537,18 @@ Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
+4 Die Sitzungen des Staatsrates sind nicht öffentlich; die Anwesenden sind
+
+zum Stillschweigen über die Verhandlungen verpflichtet, es sei denn, der
+Staatsrat entbinde sie von der Schweigepflicht.
+Art. 34
+
+c) Besondere Lagen
+
+1
+
+In dringenden Fällen kann ein Beschluss auf dem Zirkulationsweg,
+telefonisch oder auf ähnliche Art gefasst werden, falls es nicht möglich ist,
 eine Sitzung abzuhalten; soweit möglich, muss die Meinung aller
 Mitglieder des Staatsrates eingeholt werden.
 2 In den Ferienzeiten müssen ständig vier Mitglieder des Staatsrates
@@ -499,7 +566,9 @@ anwesend ist.
 damit beauftragt ist, es vorzulegen, es sei denn, dieses Mitglied sei
 einverstanden oder das Geschäft sei dringlich.
 Art. 36
+
 b) Stillschweigende Annahme
+
 Bleibt ein Antrag unbestritten, so gilt er als angenommen.
 Art. 37
 c) Ordentliches Abstimmungsverfahren
@@ -511,13 +580,12 @@ Fall die Stimmen von wenigstens drei Mitgliedern erforderlich sind.
 4 Bei Stimmengleichheit hat die Präsidentin oder der Präsident den
 Stichentscheid.
 Art. 38
+
 d) Wahlen und Anstellungen
+
 Die Stimmabgabe bei Wahlen und Anstellungen richtet sich nach dem
 ordentlichen Verfahren. Es gelten jedoch folgende Sonderregeln:
 a) Auf Verlangen eines Mitglieds wird geheim abgestimmt.
-b) Bei Stimmengleichheit hat die Vorsteherin oder der Vorsteher der
-federführenden Direktion den Stichentscheid; ist keine Direktion
-federführend, so entscheidet das Los.
 
 11
 
@@ -525,15 +593,23 @@ Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
+b) Bei Stimmengleichheit hat die Vorsteherin oder der Vorsteher der
+federführenden Direktion den Stichentscheid; ist keine Direktion
+federführend, so entscheidet das Los.
 Art. 39
+
 e) Zusätzliche Bestimmungen
+
 Der Staatsrat erlässt wenn nötig ergänzende Bestimmungen über das
 Abstimmungsverfahren; fehlen entsprechende Regeln, so gelten die
 Bestimmungen der Gesetzgebung über den Grossen Rat sinngemäss,
 insbesondere diejenigen über die Reihenfolge der Abstimmungen.
 Art. 40
+
 f) Zurücknahme eines Beschlusses
+
 1 Ein Beschluss kann nur zurückgenommen werden, solange er noch nicht
+
 angefangen hat, Wirkungen zu entfalten; insbesondere können Entscheide
 im Sinne des Gesetzes über die Verwaltungsrechtspflege nur
 zurückgenommen werden, sofern sie den Empfängerinnen oder
@@ -541,23 +617,26 @@ Empfängern noch nicht eröffnet worden sind.
 2 Der Antrag, einen Beschluss zurückzunehmen, muss die Stimmen von
 mindestens vier Mitgliedern auf sich vereinigen.
 Art. 41
+
 Protokoll
+
+1
+
 Die Beschlüsse und eine Zusammenfassung der Verhandlungen des
 Staatsrates werden in einem Protokoll festgehalten.
 2 Ein Mitglied des Staatsrates, das einem Beschluss nicht zustimmt, hat das
 Recht, seine abweichende Meinung zu Protokoll zu geben, sofern es sie in
 der Beratung begründet hat.
-3 Das Sitzungsprotokoll ist nicht öffentlich; der Staatsrat regelt die
-Mitteilung seiner Beschlüsse.
-1
-
+3 Das Sitzungsprotokoll ist nicht öffentlich zugänglich; der Staatsrat regelt
+die Mitteilung seiner Beschlüsse.
 Art. 42
 
 Kollegialentscheide
 
 1 Die Beschlüsse werden vom Staatsrat als Kollegium gefasst.
-2 Die Mitglieder des Staatsrates müssen die Beschlüsse des Kollegiums
+2 Die
 
+Mitglieder des Staatsrates müssen die Beschlüsse des Kollegiums
 mittragen; ist ein Mitglied mit einem Beschluss nicht einverstanden, so
 muss es zumindest davon absehen, diesen in Frage zu stellen.
 
@@ -580,11 +659,14 @@ oder administrativ zugewiesen sind.
 3 Die Zuweisung von Aufgaben an Kommissionen sowie an Personen oder
 Institutionen, die nicht der Verwaltung angehören, bleibt vorbehalten.
 Art. 44
+
 Allgemeine Grundsätze
-1 Die Kantonsverwaltung muss rationell, leistungsfähig und transparent
+
+1
+
+Die Kantonsverwaltung muss rationell, leistungsfähig und transparent
 organisiert werden.
-2 Die Zahl der Verwaltungseinheiten muss möglichst klein gehalten
-werden.
+2 Die Zahl der Verwaltungseinheiten muss möglichst klein gehalten werden.
 3 Die Verwaltungsorganisation wird angepasst, wenn immer die Umstände
 es rechtfertigen.
 Art. 45
@@ -601,49 +683,49 @@ administrativ zugewiesen sind, gemäss den Artikeln 60 und 61.
 4 Sie stellen die Information der Öffentlichkeit über die sie betreffenden
 Geschäfte sicher.
 Art. 46
+
 b) Zuständigkeitsbereich
-1 Zuständigkeitsbereich und Benennung der Direktionen werden vom
+
+1
+
+Zuständigkeitsbereich und Benennung der Direktionen werden vom
 Staatsrat durch Verordnung festgelegt.
+2 Die Aufteilung der Zuständigkeitsbereiche trägt folgenden Kriterien
+Rechnung:
 13
 
 Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
-2
-
-Die Aufteilung der Zuständigkeitsbereiche trägt folgenden Kriterien
-Rechnung:
 a) Zusammenhang der Aufgaben und Führbarkeit;
 b) sachliche und politische Ausgewogenheit unter den Direktionen;
 c) Beziehungen mit den anderen Kantonen und dem Bund.
 Art. 47
-
 c) Zuteilung
-
 1 Der Staatsrat verteilt die Direktionen zu Beginn jeder Legislaturperiode
-
 und jedesmal, wenn es die Umstände rechtfertigen, auf seine Mitglieder,
 insbesondere nach Ersatzwahlen.
-2 Er bezeichnet für jede Direktion aus seiner Mitte eine Stellvertreterin
-oder einen Stellvertreter der Vorsteherin oder des Vorstehers.
+2 Er bezeichnet für jede Direktion aus seiner Mitte eine Stellvertreterin oder
+einen Stellvertreter der Vorsteherin oder des Vorstehers.
 3 Bei der Aufteilung trägt der Staatsrat soweit möglich den Wünschen
 seiner Mitglieder Rechnung; diese sind jedoch verpflichtet, die Direktion
 und die Stellvertretung, die ihnen übertragen werden, zu übernehmen.
-
 Art. 48
+
 Staatskanzlei
+
+1
+
 Die Staatskanzlei ist die Stabsstelle des Staatsrates; sie führt dessen
 Sekretariat gemäss Artikel 26.
-2 Der Kanzlei können in der Verordnung nach Artikel 46 Abs. 1
-zusätzliche Befugnisse übertragen werden.
+2 Der Kanzlei können in der Verordnung nach Artikel 46 Abs. 1 zusätzliche
+Befugnisse übertragen werden.
 3 Mit Ausnahme von Artikel 50 gelten die Bestimmungen über
 Organisation und Geschäftsführung der Direktionen für die Staatskanzlei
 sinngemäss; die Staatskanzlerin oder der Staatskanzler übt der Kanzlei
-gegenüber dieselben Befugnisse aus wie die Vorsteherin oder der
-Vorsteher einer Direktion dieser gegenüber.
-1
-
+gegenüber dieselben Befugnisse aus wie die Vorsteherin oder der Vorsteher
+einer Direktion dieser gegenüber.
 Art. 49
 
 Verwaltungseinheiten
@@ -657,20 +739,22 @@ Art. 50
 b) Generalsekretariate
 1 Jede Direktion verfügt über ein Generalsekretariat, dem eine
 Generalsekretärin oder ein Generalsekretär vorsteht.
+2 Die Generalsekretariate erfüllen Unterstützungsaufgaben bei der Leitung
+und der Geschäftsführung der Direktionen; es können ihnen auch andere
+Aufgaben zugewiesen oder an sie delegiert werden, insbesondere in den
+Bereichen logistische Unterstützung und Repräsentation.
 14
 
 Organisation des Staatsrates und der Verwaltung – G
 
+Art. 51
+
 122.0.1
 
-2 Die Generalsekretariate erfüllen Unterstützungsaufgaben bei der Leitung
-
-und der Geschäftsführung der Direktionen; es können ihnen auch andere
-Aufgaben zugewiesen oder an sie delegiert werden, insbesondere in den
-Bereichen logistische Unterstützung und Repräsentation.
-
-Art. 51
 c) Zentrale Dienste
+
+1
+
 Die Verwaltungseinheiten, die die Funktion von zentralen Diensten
 haben, stehen dem Staatsrat und allen seinen Direktionen zur Verfügung.
 2 Bei der Erfüllung der Aufgaben, die sie für die gesamte Verwaltung
@@ -682,8 +766,6 @@ vorbringen kann. Im Übrigen unterstehen sie ihrer Direktion.
 bestimmt ihre Aufgaben und regelt ihre Beziehungen mit den anderen
 Einheiten und trägt dabei den Besonderheiten der Anstalten mit eigener
 Rechtspersönlichkeit Rechnung.
-1
-
 Art. 52
 
 d) Anstalten mit eigener Rechtspersönlichkeit
@@ -716,31 +798,42 @@ der Gesetzgebung ausdrücklich vorgesehen sein.
 er kann die Kommissionsmitglieder dem Amtsgeheimnis unterstellen.
 4 Die Amtsdauer der Kommissionsmitglieder richtet sich nach dem Gesetz
 betreffend die Dauer der öffentlichen Nebenämter.
+Art. 54
+Vertretung des Staates
+1 Der Staat wird in öffentlich-rechtlichen oder privatrechtlichen externen
+Institutionen vertreten, wenn die Spezialgesetzgebung dies vorsieht oder
+der Staatsrat dies im Einzelfall beschliesst.
+
 15
 
 Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
-Art. 54
-Vertretung des Staates
-1 Der Staat wird in öffentlich-rechtlichen oder privatrechtlichen externen
-Institutionen vertreten, wenn die Spezialgesetzgebung dies vorsieht oder
-der Staatsrat dies im Einzelfall beschliesst.
-2 Die Vertreterinnen und Vertreter des Staates informieren den Staatsrat
-auf geeignete Weise über die Ausübung ihres Mandats.
+2 Die Vertreterinnen und Vertreter des Staates informieren den Staatsrat auf
+
+geeignete Weise über die Ausübung ihres Mandats.
 6. KAPITEL
 Geschäftsführung
 Art. 55
+
 Grundsätze
-1 Die Direktionen und Verwaltungseinheiten handeln zweckmässig und
+
+1
+
+Die Direktionen und Verwaltungseinheiten handeln zweckmässig und
 rationell; sie beachten die Grundsätze des öffentlichen Interesses, der
 Gesetzmässigkeit, der Gleichbehandlung, der Verhältnismässigkeit, von
 Treu und Glauben sowie des Willkürverbots.
-2 Sie werden so geführt, dass sie ihre Ziele erreichen, und nutzen zu
-diesem Zweck ihre Mittel optimal; zudem richten sie ihre Leistungen auf
-die Erwartungen der Empfängerinnen und Empfänger aus.
-Art. 55a Leistungskatalog
+2 Sie werden so geführt, dass sie ihre Ziele erreichen, und nutzen zu diesem
+Zweck ihre Mittel optimal; zudem richten sie ihre Leistungen auf die
+Erwartungen der Empfängerinnen und Empfänger aus.
+Art. 55a
+
+Leistungskatalog
+
+1
+
 Die Direktionen und die Verwaltungseinheiten erstellen einen
 Leistungskatalog und sind für seine Nachführung zuständig.
 2 Die Leistungskataloge werden dem Staatsrat periodisch zur Überprüfung
@@ -749,30 +842,32 @@ unterbreitet.
 Erstellung und die Nachführung des Leistungskatalogs. Er beantragt dem
 Grossen Rat wenn nötig Änderungen der betreffenden gesetzlichen
 Bestimmungen.
-1
-
 Art. 56
 
 Führung der Verwaltungseinheiten
 a) Führen mit Zielen
-Auf der Grundlage der von Staatsrat und Direktionen gesetzten
-allgemeinen Ziele und Prioritäten führen die Chefinnen und Chefs der
+Auf der Grundlage der von Staatsrat und Direktionen gesetzten allgemeinen
+Ziele und Prioritäten führen die Chefinnen und Chefs der
 Verwaltungseinheiten mit Zielen, indem sie:
 a) periodisch die Ziele und die Prioritäten festlegen;
 b) die Tätigkeit ihrer Einheit planen;
 c) regelmässig die Tätigkeit ihrer Einheit evaluieren und die Ergebnisse
 den Zielen gegenüberstellen;
+d) die Schlussfolgerungen aus ihren Evaluationen ziehen und die nötigen
+Verbesserungen vornehmen.
+
 16
 
 Organisation des Staatsrates und der Verwaltung – G
 
+Art. 57
+
 122.0.1
 
-d) die Schlussfolgerungen aus ihren Evaluationen ziehen und die nötigen
-Verbesserungen vornehmen.
-Art. 57
 b) Übrige Führungsaufgaben
+
 1 Die Chefinnen und Chefs der Verwaltungseinheiten nehmen zudem die
+
 übrigen Führungsaufgaben innerhalb ihrer Einheit wahr; insbesondere:
 a) achten sie auf eine rationelle Aufteilung der Aufgaben und
 Verantwortlichkeiten;
@@ -791,7 +886,11 @@ Unterstützung ihres Generalsekretariats sinngemäss die Führungsaufgaben
 wahr, die die Artikel 56 und 57 den Chefinnen und Chefs der
 Verwaltungseinheiten übertragen.
 Art. 59
+
 Leistungsorientierte Führung
+
+1
+
 Der
 Staatsrat
 kann
@@ -811,7 +910,6 @@ der Bewilligungserteilung.
 Grenzen des Gesetzes Entscheidungsbefugnisse übertragen; dies gilt
 namentlich für die Bereiche Organisation, Finanzverwaltung,
 Personalverwaltung und Beschaffung von Gütern und Dienstleistungen.
-1
 
 17
 
@@ -827,8 +925,8 @@ a) Inhalt
 Der Staatsrat kann einzelnen Verwaltungseinheiten einen
 Leistungsauftrag erteilen oder auferlegen.
 2 Der Leistungsauftrag legt für einen bestimmten Zeitraum die von der
-Verwaltungseinheit zu erbringenden Leistungen, die gewährten Kredite
-und die zu erreichenden Ziele fest.
+Verwaltungseinheit zu erbringenden Leistungen, die gewährten Kredite und
+die zu erreichenden Ziele fest.
 3 Insbesondere:
 a) legt er den Auftrag der Verwaltungseinheit fest;
 b) beschreibt er die von der Verwaltungseinheit zu erbringenden
@@ -843,13 +941,20 @@ betreffende Verwaltungseinheit untersteht, und gestützt auf die
 Stellungnahme der für die Finanzen zuständigen Direktion 1) beschlossen.
 1) Heute: Finanzdirektion.
 
-Art. 59c c) Rechtswirkungen
+Art. 59c
+
+c) Rechtswirkungen
+
 1 Der Leistungsauftrag ist für den Staatsrat und für die Verwaltungseinheit
+
 verbindlich.
-2 Er kann jedoch auf Betreiben der einen oder anderen Partei geändert
+Er kann jedoch auf Betreiben der einen oder anderen Partei geändert
 werden, wenn ausserordentliche Umstände, insbesondere die Finanzlage
 des Staates, dies erfordern. Das Verfahren ist dasselbe wie für die
 Beschlussfassung über den Leistungsauftrag.
+
+2
+
 Art. 60
 
 Beziehungen zwischen den Direktionen und den
@@ -860,6 +965,7 @@ allgemeines Weisungsrecht und das Recht, in eine bestimmte Sache
 einzugreifen.
 2 Sie üben über diese Einheiten eine umfassende Aufsicht aus, die sich
 ebenso auf die Aufgabenerfüllung wie auf die Geschäftsführung erstreckt.
+
 18
 
 Organisation des Staatsrates und der Verwaltung – G
@@ -873,10 +979,12 @@ spezialgesetzlichen Bestimmungen Rechnung, die diesen Einheiten eine
 Autonomie in der Geschäftsführung oder Entscheidungsbefugnisse
 übertragen; zudem bleibt Artikel 51 Abs. 2 vorbehalten.
 Art. 61
+
 b) Zugewiesene Einheiten
+
 1 Die Verwaltungseinheiten, die einer Direktion administrativ zugewiesen
-sind, sind unter Vorbehalt folgender Bestimmungen von dieser
-unabhängig:
+
+sind, sind unter Vorbehalt folgender Bestimmungen von dieser unabhängig:
 a) Die Geschäfte, die sie dem Staatsrat unterbreiten, werden von der
 Direktion vorgelegt, die dabei aber ihren Standpunkt vorbringen kann.
 b) Ihre Geschäftsführung unterliegt der Aufsicht der Direktion.
@@ -889,15 +997,18 @@ Zusammenarbeit
 a) Im Allgemeinen
 1 Die Direktionen und die Verwaltungseinheiten arbeiten bei der Erfüllung
 ihrer Aufgaben zusammen.
-2 Sie erteilen einander von Amtes wegen oder auf Verlangen die
-Auskünfte, die sie zur Erfüllung ihrer Aufgaben benötigen.
+2 Sie erteilen einander von Amtes wegen oder auf Verlangen die Auskünfte,
+die sie zur Erfüllung ihrer Aufgaben benötigen.
 3 Keine Auskunft wird erteilt, wenn ein überwiegendes öffentliches oder
 privates Interesse entgegensteht; vorbehalten bleiben insbesondere die
 Regeln über die Bekanntgabe von Personendaten und die besonderen
 Geheimhaltungspflichten.
-
 Art. 63
+
 b) Koordination
+
+1
+
 Die Direktionen und die Verwaltungseinheiten sorgen für die
 Koordination ihrer Tätigkeit.
 2 Bevor sie einen Entscheid treffen oder der übergeordneten Ebene einen
@@ -907,21 +1018,23 @@ betroffenen Direktionen und Einheiten um ihre Mitwirkung; das
 Mitberichtsverfahren bleibt zudem vorbehalten.
 3 Betrifft ein Geschäft mehrere Direktionen, so bezeichnet der Staatsrat die
 hauptverantwortliche Direktion.
+Art. 64
+
+Projektführung
+
 1
 
+Zur Sicherstellung von Planung, Steuerung und Ausführung von
+bestimmten Projekten können in der Verwaltung Arbeitsgruppen und
 19
 
 Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
 
-Art. 64
-Projektführung
-1 Zur Sicherstellung von Planung, Steuerung und Ausführung von
-bestimmten Projekten können in der Verwaltung Arbeitsgruppen und
 andere geeignete Gremien oder Stellen gebildet werden; externe
-Sachverständige können darin Einsitz nehmen und die betroffenen
-externen Kreise können darin vertreten sein.
+Sachverständige können darin Einsitz nehmen und die betroffenen externen
+Kreise können darin vertreten sein.
 2 Der Staatsrat sorgt dafür, dass bedeutende Projekte auf geeignete Weise
 organisiert werden und über die nötigen materiellen und personellen Mittel
 verfügen; diese Projekte müssen bei den interessierten Kreisen in die
@@ -937,43 +1050,45 @@ Staatsrat diese Zuweisung in der Regel durch Verordnung fest.
 Zuständigkeiten Rechnung.
 3 Wenn Direktionen und Verwaltungseinheiten gestützt auf diese
 Zuweisung handeln, tun sie dies im eigenen Namen.
-
 Art. 66
+
 b) Delegation
-Der Staatsrat kann die Befugnis, in seinem Namen zu handeln,
-delegieren:
+
+1 Der Staatsrat kann die Befugnis, in seinem Namen zu handeln, delegieren:
+
 a) wenn das Gesetz ihn dazu ermächtigt;
 b) oder wenn die Zuständigkeiten weder in einem Gesetz noch in einer
 Verordnung festgelegt sind.
 2 Die Direktionen können die Befugnis, in ihrem Namen zu handeln, an die
 ihnen unterstellten Verwaltungseinheiten delegieren.
-1
-
 Art. 67
+
 c) Unterschriftsberechtigung
+
 Der Staatsrat erlässt allgemeine Regeln über die Erteilung der
 Unterschriftsberechtigung innerhalb der Verwaltungseinheiten.
 Art. 68
+
 d) Finanz- und Rechtsetzungskompetenzen
+
 1 Die Zuweisung und die Delegation von Finanzkompetenzen sowie die
+
 Erteilung der Unterschriftsberechtigung in Finanzsachen richten sich nach
 der Gesetzgebung über den Finanzhaushalt des Staates.
+2
+Die Delegation von Rechtsetzungskompetenzen richtet sich
+ausschliesslich nach Artikel 5 Abs. 2.
 
 20
 
 Organisation des Staatsrates und der Verwaltung – G
-2
-
-Die Delegation von Rechtsetzungskompetenzen
-ausschliesslich nach Artikel 5 Abs. 2.
-
-122.0.1
-richtet
-
-sich
 
 Art. 69
+
+122.0.1
+
 Zuständigkeitskonflikte
+
 Zuständigkeitskonflikte innerhalb der Kantonsverwaltung werden in jedem
 Fall nach den Regeln des Gesetzes über die Verwaltungsrechtspflege
 beigelegt.
@@ -981,8 +1096,8 @@ beigelegt.
 Vollzugsmassnahmen
 Art. 70
 Ergänzende Bestimmungen
-1 Der Staatsrat erlässt ergänzende allgemeine Regeln über Organisation
-und Geschäftsführung der Verwaltung.
+1 Der Staatsrat erlässt ergänzende allgemeine Regeln über Organisation und
+Geschäftsführung der Verwaltung.
 2 Er achtet darauf, dass diese Bestimmungen und diejenigen über die
 Personalführung aufeinander abgestimmt werden.
 Art. 71
@@ -1005,26 +1120,28 @@ festgelegt ist.
 1
 
 Art. 72
+
 Fachstellen
+
 Der Staatsrat setzt für die Umsetzung der Organisations- und
 Geschäftsführungsregeln Fachstellen oder -gremien ein, insbesondere für
 folgende Bereiche:
-21
-
-Organisation des Staatsrates und der Verwaltung – G
-
 a) Ausarbeitung
 und
 regelmässige
 Aktualisierung
+der
 Ausführungsbestimmungen;
 b) Unterstützung und Beratung;
-c) Zusammenarbeit und Koordination;
-d) Verwaltungskontrolle und Prüfung der Geschäftsführung.
+
+21
+
+Organisation des Staatsrates und der Verwaltung – G
 
 122.0.1
-der
 
+c) Zusammenarbeit und Koordination;
+d) Verwaltungskontrolle und Prüfung der Geschäftsführung.
 III. TITEL
 Schluss- und Übergangsbestimmungen
 Art. 73
@@ -1035,11 +1152,13 @@ Art. 74
 
 Änderung bisherigen Rechts
 a) Reglement des Grossen Rates
-Das Gesetz vom 15. Mai 1979 über das Reglement des Grossen Rates
-(SGF 121.1) wird wie folgt geändert:
+Das Gesetz vom 15. Mai 1979 über das Reglement des Grossen Rates (SGF
+121.1) wird wie folgt geändert:
 ...
 Art. 75
+
 b) Übrige Änderungen
+
 Die übrigen Änderungen der kantonalen Gesetzgebung, die dieses Gesetz
 erfordert,
 werden
@@ -1054,31 +1173,41 @@ Art. 76
 Übergangsrecht
 a) Vollzugsmassnahmen
 Die Ausführungsbestimmungen müssen innert drei Jahren nach
-Inkrafttreten dieses Gesetzes erlassen werden; in derselben Frist müssen
-die Fachstellen und -gremien geschaffen werden.
+Inkrafttreten dieses Gesetzes erlassen werden; in derselben Frist müssen die
+Fachstellen und -gremien geschaffen werden.
 Art. 77
+
 b) Kompetenzen der Departemente
+
 1 Überträgt die Spezialgesetzgebung einem «Departement» Kompetenzen,
+
 so werden diese bis zur Anpassung der betreffenden Gesetzgebung durch
 die Direktion, der das Departement angehörte, ausgeübt.
 2 Das Gebäudedepartement und das Strassen- und Brückendepartement
 üben jedoch die ihnen übertragenen Kompetenzen selbst aus.
-
-22
-
-Organisation des Staatsrates und der Verwaltung – G
-
-122.0.1
-
 Art. 78
 c) Erteilung von Leistungsaufträgen
 Bis zum Ablauf der Geltungsdauer des Dekrets vom 8. Februar 2000 über
 die versuchsweise Einführung der Führung mit Leistungsauftrag in der
 Kantonsverwaltung richtet sich die Erteilung von Leistungsaufträgen an
-Verwaltungseinheiten nach diesem Dekret sowie nach der
+Verwaltungseinheiten
+nach
+diesem Dekret
+sowie
+nach
+der
 Spezialgesetzgebung.
+
+22
+
+Organisation des Staatsrates und der Verwaltung – G
+
 Art. 79
+
+122.0.1
+
 Inkrafttreten
+
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 2002 (StRB 11.12.2001).
