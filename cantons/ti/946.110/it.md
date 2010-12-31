@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "946.110"
 title: "Regolamento sulla metrologia"
 lang: "it"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/114369/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/114371/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21049"
 format: "pdf"
 ---
@@ -25,8 +25,9 @@ Norme generali
 Autorità competente
 1
 Art. 1
-Il Dipartimento delle istituzioni, Sezione dei permessi e dell’immigrazione, Uﬃcio dei permessi
-(in seguito: Ufficio) è l’autorità competente ad applicare la Legge.
+Il Dipartimento delle istituzioni, Sezione della popolazione, Uﬃcio del commercio e dei
+[1]
+passaporti (in seguito: Ufficio) è l’autorità competente ad applicare la Legge.
 2
 Esso procede di regola per il tramite dei verificatori.
 TITOLO II
@@ -47,7 +48,7 @@ b) 2° circondario: Sottoceneri, eccettuato Circolo di Taverne, sponda destra de
 2
 Gli uffici di verificazione hanno sede nei rispettivi circondari.
 
-[1]
+[2]
 
 TITOLO III
 Bilance pubbliche (pese a ponte)
@@ -125,7 +126,7 @@ i verificatori percepiscono dal Cantone un’indennità globale giornaliera di f
 I verificatori eseguono le attività di spettanza cantonale entro i seguenti limiti annuali:
 a) per il controllo dei prodotti preimballati dei produttori industriali massimo 15 giorni;
 b) per il controllo dei prodotti preimballati dei produttori con punti di vendita massimo 15 giorni;
-[2]
+[3]
 c) per l’ispezione generale massimo 15 giorni.
 Rapporti
 1
@@ -165,7 +166,7 @@ giugno 1977 sulla metrologia e il Regolamento del 10 marzo 1993 sulle pese pubbl
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi del
-[3]
+[4]
 Cantone Ticino ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2001, 82.
@@ -173,7 +174,9 @@ Pubblicato nel BU 2001, 82.
 [1]
 [2]
 [3]
+[4]
 
+Cpv. modificato dal R 25.1.2011; in vigore dal 1.1.2011 - BU 2011. 76.
 Cpv. modificato dal R 25.1.2005; in vigore dal 1.4.2005 - BU 2005, 45.
 Cpv. modificato dal R 25.1.2005; in vigore dal 1.4.2005 - BU 2005, 45.
 Entrata in vigore: 13 aprile 2001 - BU 2001, 79.
