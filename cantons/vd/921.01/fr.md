@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126425/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126438/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "pdf"
 ---
 
-Adopté le 19.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2009 (en vigueur)
+Adopté le 19.06.1996, entrée en vigueur le 01.01.1997 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 forestière
@@ -883,11 +883,11 @@ pour dettes et la faillite A.
 L. forestière
 
 Art. 70
-Hypothèque légale (Art. 50 LFo)
+Hypothèque légale (Art. 50 LFo) 8
 1
-La créance de l'Etat ou de la Commune pour les frais d'exécution par substitution d'une décision d'application de la
-présente loi est garantie par une hypothèque légale conformément aux dispositions de la loi vaudoise d'introduction du
-Code civil A.
+La créance de l'Etat ou de la commune pour les frais d'exécution par substitution d'une décision d'application de la
+présente loi est garantie par une hypothèque légale conformément aux dispositions du code de droit privé judiciaire vaudois
+A.
 2
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur réquisition de l'autorité
@@ -935,7 +935,7 @@ Tableau des modifications ( LVLFo )
 921.01
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.01.2011
 
 Loi forestière (LVLFo)
 du 19.06.1996
@@ -1278,21 +1278,21 @@ Art. 10
 
 lien vers article
 
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 11
 
 lien vers article
 
-Comm. A : Code rural et foncier du 08.12.1987 ( RSV 211.41)
+Comm. A : Code rural et foncier du 08.12.1987 (RSV 211.41)
 
 Art. 16
 
 lien vers article
 
 Comm. A : Loi du 28.02.1989 sur la faune ( RSV 922.03) et règlement du 07.07.2004 d'exécution de la loi
-du 28.02.1989 sur la faune ( RSV 922.03.1)
-Comm. B : Loi du 10.09.1974 sur l'usage des véhicules à chenilles pendant l'hiver ( RSV 743.05)
+du 28.02.1989 sur la faune (RSV 922.03.1)
+Comm. B : Loi du 10.09.1974 sur l'usage des véhicules à chenilles pendant l'hiver (RSV 743.05)
 
 Art. 21
 
@@ -1304,7 +1304,7 @@ Art. 24
 
 lien vers article
 
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 25
 
@@ -1331,14 +1331,14 @@ Art. 48
 lien vers article
 
 Comm. A : Voir arrêté du 10.05.1926 abrogeant et remplaçant celui du 13.03.1925 concernant la division
-du canton en arrondissements forestiers ( RSV 921.01.2)
+du canton en arrondissements forestiers (RSV 921.01.2)
 
 Art. 56
 
 lien vers article
 
 Comm. A : Arrêté du 22.11.2006 ﬁxant les critères applicables pour la classiﬁcation provisoire des
-communes pour 2007 (péréquation intercommunale et facture sociale) ( RSV 175.515.5)
+communes pour 2007 (péréquation intercommunale et facture sociale) (RSV 175.515.5)
 
 Art. 58
 
@@ -1357,7 +1357,7 @@ Art. 68
 lien vers article
 
 Comm. A : Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
-Comm. B : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. B : Actuellement loi du 19.05.2009 sur les contraventions (RSV 312.11)
 
 Art. 69
 
@@ -1369,10 +1369,10 @@ Art. 70
 
 lien vers article
 
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 
 Art. 72
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
