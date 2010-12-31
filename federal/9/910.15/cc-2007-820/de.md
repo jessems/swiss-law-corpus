@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/820"
 title: "Verordnung vom 14. November 2007 über die Koordination der Inspektionen auf Landwirtschaftsbetrieben (Inspektionskoordinationsverordnung, VKIL)"
 short: "VKIL"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/820/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-820-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/820/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-820-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Landwirtschaftsbetrieben
 910.15
 
 (Inspektionskoordinationsverordnung, VKIL)
-vom 14. November 2007 (Stand am 1. Januar 2009)
+vom 14. November 2007 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 20051,
@@ -99,24 +99,21 @@ SR 916.020
 
 Landwirtschaft
 
-i.
-
-Milchqualitätsverordnung vom 23. November 200514;
-
+i.14 Milchprüfungsverordnung vom 20. Oktober 201015;
 j.
 
-Verordnung des EVD vom 23. November 200515 über die Hygiene bei der
+Verordnung des EVD vom 23. November 200516 über die Hygiene bei der
 Milchproduktion;
 
 k.
 
-Tierseuchenverordnung vom 27. Juni 199516;
+Tierseuchenverordnung vom 27. Juni 199517;
 
 l.
 
-TVD-Verordnung vom 23. November 200517;
+TVD-Verordnung vom 23. November 200518;
 
-m.18 die Tierzuchtverordnung vom 14. November 200719.
+m.19 die Tierzuchtverordnung vom 14. November 200720.
 2 Sie gilt für Inspektionen:
 
 a.
@@ -137,7 +134,7 @@ d.
 der Bestimmungen im Geltungsbereich der Verordnungen nach Artikel 1,
 welche die Anwesenheit des Bewirtschafters oder der Bewirtschafterin erfordern;
 
-e.20 über die Anbindehaltung bei den Freibergerpferden.
+e.21 über die Anbindehaltung bei den Freibergerpferden.
 Art. 2
 
 Inspektionsfrequenz
@@ -155,6 +152,7 @@ zweimal pro Jahr inspiziert werden.
 18
 19
 20
+21
 
 2
 
@@ -176,6 +174,8 @@ d.
 
 aufgrund ausserordentlicher Ereignisse wie Krankheiten oder Seuchen.
 
+Fassung gemäss Art. 18 Ziff. 2 der Milchprüfungsverordnung vom 20. Okt. 2010, in Kraft
+seit 1. Jan. 2011 (AS 2010 5019).
 SR 916.351.0
 SR 916.351.021.1
 SR 916.401
@@ -192,17 +192,17 @@ Inspektionskoordinationsverordnung
 
 3 Der Abstand zwischen zwei Inspektionen darf höchstens betragen:
 
-a.21 vier Jahre bei Inspektionen nach der Tierschutzverordnung vom 23. April
-200822, der Gewässerschutzverordnung vom 28. Oktober 199823, der Direktzahlungsverordnung vom 7. Dezember 199824 (ökologischer Leistungsnachweis, Öko- und Ethobeiträge), der Ackerbaubeitragsverordnung vom
-7. Dezember 199825, der Verordnung vom 23. November 200526 über die
-Primärproduktion, der Tierzuchtverordnung vom 14. November 200727, der
-Verordnung des EVD vom 23. November 200528 über die Hygiene bei der
+a.22 vier Jahre bei Inspektionen nach der Tierschutzverordnung vom 23. April
+200823, der Gewässerschutzverordnung vom 28. Oktober 199824, der Direktzahlungsverordnung vom 7. Dezember 199825 (ökologischer Leistungsnachweis, Öko- und Ethobeiträge), der Ackerbaubeitragsverordnung vom
+7. Dezember 199826, der Verordnung vom 23. November 200527 über die
+Primärproduktion, der Tierzuchtverordnung vom 14. November 200728, der
+Verordnung des EVD vom 23. November 200529 über die Hygiene bei der
 Milchproduktion;
-b.
-
-12 Jahre bei Inspektionen nach der Tierarzneimittelverordnung vom 18. August 200429, der Direktzahlungsverordnung vom 7. Dezember 1998 (Strukturdaten), der Sömmerungsbeitragsverordnung vom 14. November 200730,
-der Milchqualitätsverordnung vom 23. November 200531, der Tierseuchenverordnung vom 27. Juni 199532 und der TVD-Verordnung vom 23. November 200533.
-
+b.30 12 Jahre bei Inspektionen nach der Tierarzneimittelverordnung vom
+18. August 200431, der Direktzahlungsverordnung vom 7. Dezember 199832
+(Strukturdaten), der Sömmerungsbeitragsverordnung vom 14. November
+200733, der Milchprüfungsverordnung vom 20. Oktober 201034, der Tierseuchenverordnung vom 27. Juni 199535 und der TVD-Verordnung vom
+23. November 200536.
 4 Bis zum 31. Dezember 2009 werden jährlich mindestens 2 Prozent der Betriebe
 
 stichprobenweise überprüft. Ab dem 1. Januar 2010 werden jährlich mindestens
@@ -213,12 +213,12 @@ Inspektionsqualität und -anerkennung
 
 1 Privatrechtliche Inspektionsstellen müssen für ihre Tätigkeit nach Artikel 1 der
 
-europäischen Norm ISO/IEC 1702034 «Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199635 akkreditiert sein.
-2 Die Inspektionsresultate einer Inspektionsstelle sind für alle für den Vollzug zu-
+europäischen Norm ISO/IEC 1702037 «Allgemeine Kriterien für den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen» und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199638 akkreditiert sein.
+2 Die
 
-ständigen Behörden verbindlich. Die zuständigen Behörden überprüfen die Auftragserledigung der von ihnen beigezogenen privatrechtlichen Inspektionsstellen.
+Inspektionsresultate einer Inspektionsstelle sind für alle für den Vollzug
+zuständigen Behörden verbindlich. Die zuständigen Behörden überprüfen die Auftragserledigung der von ihnen beigezogenen privatrechtlichen Inspektionsstellen.
 
-21
 22
 23
 24
@@ -232,8 +232,10 @@ ständigen Behörden verbindlich. Die zuständigen Behörden überprüfen die Au
 32
 33
 34
-
 35
+36
+37
+38
 
 Fassung gemäss Ziff. II der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5871).
@@ -244,14 +246,16 @@ SR 910.17
 SR 916.020
 SR 916.310
 SR 916.351.021.1
+Fassung gemäss Art. 18 Ziff. 2 der Milchprüfungsverordnung vom 20. Okt. 2010, in Kraft
+seit 1. Jan. 2011 (AS 2010 5019).
 SR 812.212.27
+SR 910.13
 SR 910.133
 SR 916.351.0
 SR 916.401
 SR 916.404
 Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung,
-Bürglistrasse 29, 8400 Winterthur (www.snv.ch), Telefon: 052 224 54 82,
-Fax: 052 224 54 74, E-Mail: verkauf@snv.ch bezogen werden.
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch), verkauf@snv.ch bezogen werden.
 SR 946.512
 
 3
@@ -326,34 +330,11 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
+…39
 
-1. Tierseuchenverordnung vom 27. Juni 199536
-Art. 292a
-…
-
-2. Milchqualitätsverordnung vom 23. November 200537
-Art. 12 Abs. 4 und 5
-…
-
-3. TVD-Verordnung vom 23. November 200538
-Art. 16 Abs. 2–4
-…
-
-4. Tierarzneimittelverordnung vom 18. August 200439
-Art. 30 Abs. 1 Bst. c
-…
-Art. 31
-…
-
-36
-37
-38
 39
 
-SR 916.401. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 916.351.0. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 916.404. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 812.212.27. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2007 6167 konsultiert werden.
 
 5
 
