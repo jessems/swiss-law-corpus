@@ -1,621 +1,1043 @@
 ---
 jurisdiction: "FR"
 number: "812.1"
-title: "Ausführungsgesetz zum Bundesgesetz vom 8. Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung"
+title: "Gewässergesetz"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/20014/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4612"
 format: "pdf"
 ---
 
 812.1
 Loi
-du 22 mai 1974
+du 18 décembre 2009
 
-d’application de la loi fédérale du 8 octobre 1971 sur la
-protection des eaux contre la pollution
+sur les eaux (LCEaux)
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 8 octobre 1971 sur la protection des eaux contre la
-pollution ;
-Vu les ordonnances du Conseil fédéral en matière de protection des eaux ;
-Vu la loi du 23 février 1984 sur l’expropriation ;
-Vu la loi du 10 mai 1963 sur les impôts communaux et paroissiaux ;
-Vu la loi du 7 mai 1963 complétant la loi du 19 mai 1894 sur les
-communes et paroisses (associations à but déterminé) ;
-Vu la loi du 24 mai 1961 fixant la procédure sur les recours administratifs ;
-Vu le message du Conseil d’Etat du 28 septembre 1973 ;
+Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) et
+son ordonnance d’exécution du 28 octobre 1998 (OEaux) ;
+Vu la loi fédérale du 21 juin 1991 sur l’aménagement des cours d’eau
+(LACE) et son ordonnance d’exécution du 2 novembre 1994 (OACE) ;
+Vu les articles 71 al. 1, 73 al. 1 et 2, 75 et 77 de la Constitution du canton
+de Fribourg du 16 mai 2004 ;
+Vu le message du Conseil d’Etat du 7 juillet 2009 ;
 Sur la proposition de cette autorité,
 
 Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-But
-La présente loi détermine les compétences des organes du canton chargés
-de l’exécution de la législation fédérale concernant la protection des eaux
-et fixe les mesures destinées à protéger les eaux contre la pollution ainsi
-que contre toute autre altération tant qualitative que quantitative.
+Objet
+1 La présente loi fixe les modalités d’application de la législation fédérale
+sur la protection des eaux et sur l’aménagement des cours d’eau ainsi que
+les dispositions cantonales sur la gestion des eaux.
+2 Le contrôle et la distribution de l’eau potable ainsi que l’utilisation de la
+force hydraulique des cours d’eau, sous réserve des articles 10 et 11, sont
+régis par la législation spéciale.
 Art. 2
-Organes
-Les organes d’application sont :
-a) le Conseil d’Etat ;
+
+Gestion des eaux
+
+1 Par gestion des eaux, on entend toutes les mesures liées à la protection des
+
+eaux superficielles et souterraines, à la protection des ressources en eau, à
+l’utilisation des eaux ainsi qu’à l’aménagement des cours d’eau et des lacs.
+2 Elle doit être effectuée de manière globale, économique et efficace ; elle
+doit assurer la protection des eaux à long terme.
+
 1
 
-Protection des eaux contre la pollution – L
-
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-
 812.1
 
-la Direction en charge de la protection des eaux ;
-le Service de l’environnement ;
-la Commission cantonale pour la protection des eaux ;
-les préfectures ;
-les communes ;
-les centres d’intervention ;
-...
+Eaux – L
 
-CHAPITRE II
-Compétences
+3 Elle s’opère en fonction de bassins versants. Les périmètres des bassins
+
+versants sont fixés par le Conseil d’Etat après discussion avec les autorités
+concernées, notamment celles des cantons voisins lorsque le bassin versant
+s’étend au-delà du territoire cantonal.
 Art. 3
-Conseil d’Etat
-1 Le Conseil d’Etat exerce la haute surveillance en matière de protection
-des eaux sous réserve des compétences dévolues à la Confédération en
-vertu de la législation fédérale en la matière.
-2 Il a notamment les attributions suivantes :
-a) il édicte, par voie d’arrêtés, les prescriptions nécessaires à l’application
-de la loi fédérale (LF) dans les cas non prévus par la présente loi et qui
-ont une portée générale ;
-b) il est seul compétent pour user des mesures coercitives prévues à
-l’article 7 LF ;
-c) il exerce lui-même le droit d’exproprier ou le délègue, conformément à
-l’article 9 al. 1 LF ; la procédure d’expropriation est régie par la loi
-cantonale sur l’expropriation ;
-d) il conclut les conventions intercantonales relatives aux eaux
-superficielles ou souterraines qui touchent le territoire de plusieurs
-cantons ;
-e) il approuve les statuts des corporations de droit public qui se sont fixé
-pour but l’épuration des eaux ou l’assainissement du territoire ;
-f) il approuve les plans directeurs d’égouts communaux et les projets
-d’installations d’épuration ;
-g) il peut obliger une ou plusieurs communes à procéder à des études
-régionales en vue d’épurer les eaux et d’assainir le territoire ;
-h) il nomme les membres de la Commission cantonale pour la protection
-des eaux ;
-i) ...
-2
-
-Protection des eaux contre la pollution – L
-
-812.1
+Planification cantonale
+Pour assurer une gestion coordonnée des eaux, l’Etat établit,
+conformément à la loi sur l’aménagement du territoire et les constructions
+(LATeC), les études de base et plans sectoriels de la gestion des eaux,
+portant sur :
+a) l’évacuation et l’épuration des eaux ;
+b) la protection des eaux superficielles ;
+c) la protection des eaux souterraines et la protection des ressources en
+eau ;
+d) les prélèvements d’eaux publiques et les autres utilisations de l’eau ;
+e) l’aménagement et l’entretien des cours d’eau et des lacs.
+2 Les études de base et plans sectoriels déterminent :
+a) les objectifs et principes généraux de la gestion des eaux pour
+l’ensemble du canton et par bassin versant ;
+b) les priorités d’action ;
+c) les moyens à mettre en œuvre sur les plans régional et local.
+3 Le contenu contraignant des études de base et plans sectoriels, notamment
+celui qui résulte de l’alinéa 2, est intégré au plan directeur cantonal et suit
+la procédure relative à ce plan.
+4 La planification est réexaminée lorsque les circonstances se sont
+notablement modifiées, mais au moins tous les dix ans.
+1
 
 Art. 4
-Direction
-1 La Direction en charge de la protection des eaux 1) (en abrégé : la
-Direction) surveille l’activité du Service et prend toutes les mesures
-prévues par la législation fédérale qui ne sont pas placées, par la présente
-loi, dans la compétence d’une autre autorité.
-2 Elle requiert la collaboration des communes et des préfectures dans tous
-les domaines où celles-ci sont intéressées.
-3 Elle approuve, sur préavis du Service des communes, les règlements
-communaux en matière de canalisations et d’épuration des eaux, de
-traitement et d’évacuation des ordures.
+
+Plan directeur de bassin versant
+
+1 Le plan directeur de bassin versant concrétise à l’échelle du bassin versant
+
+les objectifs et les principes généraux fixés par le plan directeur cantonal. Il
+définit et coordonne les mesures à prendre.
+2 Le plan indique les délais d’exécution, les moyens financiers nécessaires
+et les responsables de l’exécution.
+3 Le plan est établi par les communes comprises dans le périmètre du bassin
+versant. A défaut, il est établi par la Direction désignée à l’article 7, aux
+frais des communes concernées.
+
+2
+
+812.1
+
+Eaux – L
+4
+
+La procédure d’approbation du plan directeur régional en matière
+d’aménagement du territoire est applicable par analogie au plan directeur
+de bassin versant.
+5 Le plan est réexaminé lorsque les circonstances se sont notablement
+modifiées, mais au moins tous les dix ans.
+6 Il intègre le plan régional de l’évacuation des eaux (PREE), au sens de
+l’article 4 OEaux.
+Art. 5
+
+Surveillance
+
+L’Etat s’assure de l’efficacité des mesures d’exécution du plan directeur de
+bassin versant en procédant à une surveillance régulière de l’état qualitatif
+et quantitatif des eaux. Si les objectifs ne sont pas atteints, l’Etat détermine,
+après avoir consulté les communes concernées, les mesures
+complémentaires nécessaires.
+CHAPITRE 2
+Organes d’exécution
+Art. 6
+
+Conseil d’Etat
+
+Le Conseil d’Etat a les attributions suivantes :
+a) il exerce la haute surveillance sur les eaux et la police des eaux ;
+b) il édicte le règlement d’exécution ;
+c) il répartit les tâches entre les organes d’exécution de l’Etat ;
+d) il prend toute mesure utile pour assurer la collaboration intercantonale ;
+e) il nomme la Commission pour la gestion des eaux et fixe son
+organisation ;
+f) il exerce les autres attributions qui lui sont confiées par la présente loi
+et par la réglementation d’exécution.
+Art. 7
+
+Direction compétente
+
+La Direction chargée de la gestion des eaux 1) (ci-après : la Direction)
+accomplit toutes les tâches découlant de la législation fédérale ou cantonale
+qui ne sont pas expressément confiées à un autre organe d’exécution.
 1) Actuellement :
 
 Direction de l’aménagement, de l’environnement et des
 
 constructions.
 
-Art. 5
-Service
-1 Le Service de l’environnement (en abrégé : le Service) est le service
-technique prévu par la législation fédérale.
-2 Il étudie et propose les mesures à prendre pour lutter contre la pollution
-et assainir le territoire.
-3 Il prend toutes les mesures que la présente loi place dans sa compétence
-en vue d’appliquer la législation fédérale.
-4 Il est habilité à procéder en tout temps et en tout lieu à des prélèvements
-et des analyses d’eaux ou de déchets. Il applique le tarif fixé par le Conseil
-d’Etat.
-5 Il est chargé de la tenue des registres prévus par la législation fédérale.
-6 Il accomplit les tâches spéciales notamment administratives qui lui sont
-confiées par la Direction.
-7 Il requiert le concours des communes, lorsque celles-ci sont concernées,
-pour des tâches de surveillance ou d’exécution qui lui incombent en vertu
-de la présente loi ou d’une décision de l’autorité fédérale ou cantonale.
-Art. 6
-Commission cantonale
-La Commission cantonale pour la protection des eaux, présidée par le
-conseiller d’Etat-Directeur, donne son préavis sur les questions qui lui sont
-soumises en matière de protection des eaux et d’assainissement du
-territoire.
+Art. 8
+Commission consultative pour la gestion des eaux
+1 Une commission est instituée pour la gestion des eaux.
 
 3
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-Art. 7
-Préfectures
-Les préfectures prêtent leur concours à la Direction, notamment pour
-surveiller l’exécution des mesures ordonnées, pour promouvoir des travaux
-régionaux d’épuration ou d’assainissement et pour dénoncer les infractions
-aux dispositions de la législation fédérale et de la présente loi.
-Art. 8
-Communes
-1 Les communes participent notamment aux travaux de planification et
-d’étude qui les concernent.
-2 Elles accomplissent les tâches qui leur incombent en vertu de la présente
-loi et prêtent leur concours à la Direction ou au Service chaque fois qu’ils
-le requièrent.
-3 Elles se conforment aux directives émises par les services compétents
-dans le cadre de la lutte contre la pollution et de l’assainissement du
-territoire.
-Art. 9
-Centres d’intervention
-Les centres d’intervention sont créés et équipés du matériel nécessaire pour
-intervenir en cas d’accident, notamment de pollution par hydrocarbures et
-autres liquides polluants.
-CHAPITRE III
-Prévention des pollutions
-Art. 10
-Devoir de diligence
-1 Chacun est tenu de faire diligence pour empêcher toute pollution des
-eaux superficielles et souterraines.
-2 L’auteur ou le témoin d’une pollution sont tenus d’en informer, sans
-délai, le service du feu ou la police.
-3 L’article 40 LF n’est pas applicable à l’auteur pénalement responsable ni
-aux témoins qui peuvent refuser de témoigner s’ils n’ont pas donné l’avis
-prévu à l’alinéa 2.
-Art. 11
-Frais d’intervention
-1 La personne ou l’entreprise civilement responsables d’une pollution ou
-de tout fait créant un risque imminent de pollution supportent les frais
-d’intervention des services compétents.
+Eaux – L
 
+2 Elle examine les problèmes généraux concernant la gestion des eaux et la
+
+coordination y relative ; elle donne son avis et fait des propositions sur les
+objets qui lui sont soumis.
+3 Elle est composée de personnes représentant l’Etat, l’association des
+communes fribourgeoises, des associations intercommunales d’épuration
+des eaux et les milieux intéressés à la gestion des eaux.
+Art. 9
+
+Communes
+
+1 Les communes ont les attributions suivantes :
+
+a) elles exécutent les tâches qui leur sont confiées par la présente loi, la
+réglementation d’exécution et le plan directeur de bassin versant ;
+b) elles collaborent entre elles en matière de gestion des eaux ;
+c) elles exercent la surveillance des cours d’eau sur leur territoire ;
+d) elles ont l’obligation de veiller à la protection adéquate des ressources
+en eau ;
+e) elles se dotent de règlements relatifs à la gestion des eaux ;
+f) elles prêtent leur concours aux autorités cantonales chaque fois que
+celles-ci le requièrent ;
+g) elles surveillent l’application de la loi sur leur territoire et dénoncent
+toute infraction à l’autorité pénale compétente.
+2 Pour l’exécution de leurs tâches, les communes comprises dans le
+périmètre d’un bassin versant se groupent, selon les formes de la
+collaboration intercommunale instituées par la législation sur les
+communes.
+3 Les communes consultent le service compétent avant d’entreprendre des
+études ou des travaux ; elles peuvent lui demander conseil en tout temps.
+CHAPITRE 3
+Protection des eaux
+Art. 10
+Ressources en eau et prélèvements d’eaux publiques
+La protection des ressources en eau et les prélèvements d’eaux publiques
+sont régis par les principes suivants :
+a) assurer une utilisation rationnelle et coordonnée des eaux publiques en
+accordant la priorité à l’alimentation en eau potable ;
+b) privilégier l’usage en commun de ressources déjà exploitées ;
+c) maintenir un régime hydrologique aussi naturel que possible ;
 4
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-2
+Eaux – L
 
-La procédure d’encaissement des frais d’intervention et le tarif font
-l’objet d’un arrêté du Conseil d’Etat.
+d) garantir un régime de charriage équilibré dans les cours d’eau ;
+e) préserver à long terme les ressources en eaux publiques.
+Art. 11
+Plan sectoriel des prélèvements d’eaux publiques
+L’Etat établit un plan sectoriel des prélèvements d’eaux publiques (art. 3 al.
+1 let. d), qui comprend notamment :
+a) un inventaire des ressources en eaux publiques et des installations
+servant à l’approvisionnement en eau (art. 58 al. 2 LEaux et art. 13 al. 1
+de la loi du 4 février 1972 sur le domaine public) ;
+b) des prescriptions sur les prélèvements possibles, en particulier sur leur
+gestion, leur destination et leur usage en commun.
 Art. 12
-Interdiction des dépôts
-Tout dépôt de matières solides, liquides ou gazeuses, qui seraient de nature
-à polluer les eaux, est interdit, en n’importe quel lieu, sans une autorisation
-expresse du Service.
+Plan général d’évacuation des eaux (PGEE)
+1 Chaque commune établit pour son territoire un plan général d’évacuation
+des eaux (art. 5 OEaux) en conformité avec le plan directeur de bassin
+versant. Elle veille à ce qu’il soit coordonné avec le plan d’aménagement
+local.
+2 Le PGEE définit notamment les installations d’évacuation et d’épuration
+des eaux à réaliser et les priorités de mise en œuvre. La commune les
+reprend dans son programme d’équipement.
+3 La procédure d’approbation des plans directeurs communaux est
+applicable par analogie au PGEE. Avant la mise en consultation du plan, la
+commune le soumet à l’examen préalable du service compétent.
+4 Lors de son exécution, le PGEE peut faire l’objet de modifications
+secondaires, sans nouvelle procédure d’approbation.
 Art. 13
-Restitution des eaux usées
-Les matières liquides ou gazeuses, notamment les eaux usées qui
-proviennent de canalisations, de localités, d’habitations, de chantiers,
-d’entreprises industrielles et artisanales, d’exploitations agricoles, de
-bateaux ou d’ailleurs, ne peuvent être déversées dans les eaux que si elles
-ont été traitées selon les directives que le Service établit dans chaque cas
-particulier.
+
+Substances de nature à polluer les eaux
+
+1
+
+L’Etat veille à ce que les installations servant à l’entreposage, au
+transvasement et au transport de substances de nature à polluer les eaux,
+ainsi que les autres citernes enterrées, soient construites, contrôlées,
+entretenues et exploitées selon les règles de la technique.
+2 Le règlement d’exécution définit les modalités d’application.
 Art. 14
-Dépôt de fumier
-Les communes ont l’obligation de veiller à ce que les liquides s’écoulant
-des tas de fumier ou des silos agricoles soient recueillis dans des fosses à
-purin. Ces liquides ne devront en aucun cas être en contact avec des eaux
-superficielles ou souterraines.
-Art. 15
-Installations individuelles et séparateurs
-Les propriétaires d’installations individuelles d’épuration et de séparateurs
-d’huile minérale, de dissolvants ou autres liquides pouvant altérer les eaux
-sont tenus de vidanger régulièrement la chambre d’accumulation et la
-chambre des boues, afin d’éviter tout écoulement de ces liquides.
-Art. 16
-Plan directeur des égouts
-1 Les communes ont l’obligation d’établir un plan directeur des égouts.
-2 La procédure d’approbation des plans directeurs communaux en matière
-d’aménagement du territoire (art. 74 à 77 LATeC) est applicable par
-analogie.
-Art. 17
-Constructions
-1 Le préavis du Service est nécessaire pour autoriser la construction dans
-les zones de construction ou, lorsque celles-ci font défaut, dans le
-périmètre du plan directeur des égouts, de petits bâtiments ou installations
-qui ne peuvent, momentanément, être raccordés à un réseau de
-canalisations publiques ou privées.
+
+Assainissement des installations et des équipements
+(art. 15 LEaux)
+1 Les installations et équipements dont les eaux à évacuer ne satisfont pas
+aux prescriptions de la législation fédérale sur la protection des eaux (art.
+16 LEaux) doivent être assainis.
+2 L’Etat peut ordonner l’assainissement d’installations et d’équipements
+chaque fois que les eaux à évacuer risquent de polluer l’émissaire ou
 5
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-2 Le permis de construire hors des zones à bâtir, ou, lorsqu’il n’en existe
+Eaux – L
 
-pas, hors du périmètre du plan directeur des égouts, ne peut être délivré par
-l’autorité compétente que sur préavis du Service et seulement après qu’un
-système approprié d’évacuation et d’épuration ou un autre mode
-d’élimination aura été déterminé.
+qu’elles représentent une charge importante pour les stations centrales vers
+lesquelles elles sont dirigées.
+3 La procédure est fixée par le règlement d’exécution.
+Art. 15
+
+Secteurs de protection des eaux
+a) Délimitation
+L’Etat établit et tient à jour la subdivision du territoire cantonal en secteurs
+de protection des eaux (art. 19 LEaux).
+Art. 16
+
+b) Mesures prises par l’agriculture et indemnité
+
+1 Les mesures de protection des eaux que doit prendre l’agriculture sont
+
+définies dans le règlement d’exécution et font l’objet de conventions (art.
+62a LEaux). En cas de refus de conclure une convention, l’Etat peut
+imposer les mesures par voie de décision aux mêmes conditions.
+2 Le montant de l’indemnité pour les coûts imputables aux mesures prises
+par l’agriculture est fixé par le droit fédéral (art. 62a LEaux).
+3 La différence entre les coûts imputables et l’indemnité fédérale est prise
+en charge par l’Etat et le détenteur ou la détentrice du captage, à raison de
+la moitié chacun. La part de l’Etat n’est due que dans la mesure où
+l’indemnisation fédérale est garantie.
+Art. 17
+
+Zones de protection des eaux souterraines
+a) Délimitation et restrictions
+1 Le détenteur ou la détentrice de captages d’eaux souterraines ou
+d’installations d’alimentation artificielle des eaux souterraines qui sont
+d’intérêt public établit le plan et le règlement des zones de protection des
+eaux souterraines (art. 20 LEaux).
+2 Sont notamment interdites dans les zones de protection des eaux
+souterraines les sondes géothermiques prélevant la chaleur du sol.
+3 Aucune nouvelle zone d’activité ne peut être créée en zone de protection
+des eaux souterraines.
 Art. 18
-Matières pouvant altérer les eaux
-Une autorisation du Service est nécessaire pour construire, transformer,
-agrandir ou exploiter des installations servant à l’entreposage, au
-transvasement ou au traitement de matières qui peuvent altérer les eaux.
-Art. 19
-Contrôle de la révision des installations
-Le Service est chargé de contrôler les révisions des réservoirs servant à
-l’entreposage de liquides pouvant altérer les eaux ainsi que leurs
-installations annexes. Il veillera à ce que les anciennes installations soient
-inventoriées et adaptées ; il peut, à cet effet, faire appel au concours des
-communes et des entreprises de révision. Au besoin, le Service donne aux
-propriétaires et aux entreprises chargées des révisions les instructions
-nécessaires.
-Art. 20
-Protection des eaux souterraines
-La Direction veille à ce que les mesures nécessaires soient prises en vue de
-protéger les nappes d’eaux souterraines exploitables.
-Art. 21
 
-Zones de protection
+b) Procédure
 
-1 Le Service est chargé d’étudier et de proposer la création de secteurs de
+1 La procédure d’approbation des plans d’affectation des zones et de leur
 
-protection et la réservation de zones destinées à la réalimentation de
-nappes souterraines, conformément aux directives fédérales.
-2 Le Conseil d’Etat décide de l’étendue des secteurs de protection et des
-zones réservées à la réalimentation selon la procédure de la mise à
-l’enquête publique.
-3 Aucune construction ni aucune fouille ne peuvent être faites dans les
-secteurs protégés ou les zones réservées sans l’approbation du Service.
-Art. 22
-Protection des captages
-Le Service définit les zones de protection qui doivent être établies autour
-des captages d’eaux souterraines, conformément à l’article 30 LF.
+réglementation est applicable par analogie au plan et au règlement des
+zones de protection des eaux souterraines.
+2 Au terme de la procédure, les zones de protection sont reportées à titre
+indicatif sur le plan d’affectation des zones.
 
 6
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-Art. 23
-Extraction de matériaux
-1 Aucune autorisation, même provisoire, d’exploiter du gravier, du sable
-ou d’autres matériaux dans des carrières ou des eaux superficielles ne peut
-être délivrée par l’autorité compétente sans le préavis du Service.
-2 Les conditions d’exploitation d’une gravière ainsi que les propositions en
-vue de la restitution du terrain doivent être soumises au Service pour
-préavis.
-3 Le Service peut requérir, de l’autorité compétente, le retrait de
-l’autorisation d’exploiter une carrière lorsque les conditions d’exploitation
-ne satisfont pas aux exigences de la législation fédérale ou cantonale en
-matière de protection des eaux.
-CHAPITRE IV
-Traitement des eaux usées
-Art. 24
-Plan d’assainissement
-1 Le Service est chargé d’étudier et de mettre sur pied le plan cantonal
-d’assainissement prévu par l’article 16 de la LF.
-2 Dans ce but, il doit requérir le concours des communes et confier des
-travaux à des bureaux d’ingénieurs privés, en collaboration avec les
-communes.
-3 Le Service est compétent pour apporter au plan cantonal d’assainissement
-les modifications exigées par les circonstances.
-Art. 25
-Installations d’épuration
-Le Service se prononce sur les projets de construction des installations
-nécessaires à épurer les eaux. Il propose au Conseil d’Etat des solutions
-régionales en tenant compte des conditions particulières à chaque
-commune, dans les limites de la législation fédérale.
-Art. 26
-Exploitation et entretien
-Les communes ou associations de communes assurent l’exploitation et
-l’entretien des installations d’épuration suivant les directives du Service.
-Elles ont l’obligation d’entretenir et de maintenir en bon état les
-canalisations et les stations d’épuration.
+Eaux – L
+
+Art. 19
+
+c) Contrôle
+
+Le détenteur ou la détentrice de captages d’eaux souterraines ou
+d’installations d’alimentation artificielle des eaux souterraines s’assure que
+le plan et le règlement des zones de protection des eaux souterraines sont
+respectés.
+Art. 20
+Périmètres de protection des eaux souterraines
+1 L’Etat établit les plans des périmètres de protection des eaux souterraines
+(art. 21 al. 1 LEaux).
+2 La procédure d’approbation des plans d’affectation cantonaux selon
+l’article 22 LATeC est applicable par analogie. Au terme de la procédure,
+les périmètres sont reportés à titre indicatif sur le plan d’affectation des
+zones.
+3 Les frais engagés par l’Etat pour l’établissement du plan ainsi que les
+éventuelles indemnités à verser en cas de restriction du droit de propriété
+sont à la charge des futurs détenteurs ou détentrices de captages d’eaux
+souterraines ou d’installations d’alimentation artificielle des eaux
+souterraines (art. 21 al. 2 LEaux).
+4 Aucune nouvelle zone d’activité ne peut être créée dans un périmètre de
+protection des eaux souterraines.
+Art. 21
+
+Intervention en cas d’accident et police de la protection des
+eaux (art. 49 LEaux)
+L’intervention en cas d’accident par hydrocarbures ou autres substances
+polluantes et la police de la protection des eaux sont assurées par les
+organismes désignés par le règlement d’exécution. Celui-ci fixe les
+modalités d’intervention.
+CHAPITRE 4
+Aménagement des cours d’eau et des lacs
+SECTION 1
+Planification et travaux
+Art. 22
+
+Principes
+
+1 L’aménagement des cours d’eau et des lacs a pour but la protection contre
+
+les crues et la revitalisation.
 
 7
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-Art. 27
-Installations privées
-1 La Direction peut, sur proposition du Service, ou d’une commune,
-contraindre des particuliers à construire des installations d’épuration
-privées chaque fois que les eaux rejetées risquent de polluer l’émissaire ou
-qu’elles représentent une charge importante pour les stations centrales vers
-lesquelles elles sont dirigées.
-2 Le Service surveille la construction de telles installations et donne, dans
-chaque cas, les directives nécessaires.
-3 Les frais de construction, d’exploitation et d’entretien des installations
-privées sont à la charge de leur propriétaire.
-Art. 28
-Procédure – Initiative des communes
-Lorsqu’une commune prend l’initiative d’entreprendre une étude
-technique ou économique en vue de construire les installations servant à
-l’évacuation et à l’épuration des eaux usées, seule ou en collaboration avec
-d’autres communes, elle en avise le Service avant de confier un mandat à
-un ingénieur de son choix.
-2 Le Service peut proposer au Conseil d’Etat de contraindre une ou
-plusieurs communes à se joindre à la commune requérante lorsque les
-conditions d’ordre économique et technique favorables à une telle solution
-sont réunies.
-3 L’Administration des finances peut faire l’avance des frais d’une étude
-lorsqu’elle a un caractère intercommunal.
-1
+Eaux – L
 
-Art. 29
-Initiative du Service
-1 Dans les régions où la construction des installations servant à
-l’évacuation et à l’épuration des eaux usées présente un caractère
-d’urgence, le Conseil d’Etat peut, sur proposition du Service, inviter une
-ou plusieurs communes à entreprendre les études et les travaux nécessaires.
-2 L’Administration des finances peut faire l’avance des frais d’études.
-Art. 30
-Examen des projets
-Les projets de construction des installations nécessaires à l’évacuation et à
-l’épuration des eaux sont soumis au Service pour examen. Chaque projet
-soumis au Service en vue de l’obtention des subventions prévues par la loi
-fédérale sera transmis à l’Office fédéral de la protection de
-l’environnement, accompagné d’un rapport d’expertise établi par le
-Service. La Direction et l’ingénieur mandaté par la ou les communes sont
+2 La priorité est accordée aux mesures d’entretien et de planification ; des
 
+mesures constructives ne sont réalisées que subsidiairement, conformément
+à l’article 37 LEaux et aux articles 3 et 4 LACE.
+Art. 23
+
+Revitalisation
+
+Les mesures de revitalisation consistent notamment à :
+a) laisser libre de toute intervention le tracé encore naturel ou proche de
+l’état naturel des cours d’eau ;
+b) protéger les tronçons de cours d’eau dont le tracé est encore naturel ou
+proche de l’état naturel ;
+c) reconstituer les conditions permettant aux cours d’eau de s’écouler dans
+un tracé naturel et de retrouver des biotopes proches de l’état naturel,
+chaque fois que cela est techniquement possible et économiquement
+supportable, notamment par leur remise à ciel ouvert ;
+d) réaménager les rives afin qu’elles puissent, chaque fois que cela est
+techniquement possible et économiquement supportable, retrouver leurs
+fonctions naturelles, en réservant l’espace minimal nécessaire au cours
+d’eau.
+Art. 24
+Cours d’eau, lacs et rives
+Les cours d’eau, les lacs et leurs rives sont classés en zone protégée au sens
+de la législation sur l’aménagement du territoire par le plan d’affectation
+des zones.
+Art. 25
+
+Espace minimal nécessaire aux cours d’eau
+
+1 L’espace minimal nécessaire aux cours d’eau sert à la protection contre
+
+les crues et à la préservation des fonctions écologiques. Il est délimité par
+l’Etat.
+2 Si l’espace minimal nécessaire d’un cours d’eau n’est pas délimité, le
+service compétent le détermine localement pour les projets qui lui sont
+soumis. A défaut d’une telle détermination, l’espace minimal nécessaire est
+fixé à 20 mètres à partir de la ligne moyenne des hautes eaux.
+3 La distance d’une construction à la limite de l’espace minimal nécessaire
+est de 4 mètres au minimum.
+4 L’espace minimal nécessaire est classé en zone protégée par le plan
+d’affectation des zones ; à défaut, il fait l’objet d’une mesure particulière de
+protection. La procédure d’approbation des plans d’affectation des zones et
+de leur réglementation est applicable.
+5 Tout dépôt de matériaux et toute modification du terrain naturel sont
+interdits dans l’espace minimal nécessaire.
 8
 
-Protection des eaux contre la pollution – L
+Eaux – L
 
 812.1
 
-informés, au préalable, de la teneur du rapport d’expertise. Les autres
-dispositions légales sur les constructions demeurent réservées.
-Art. 31
-Relations avec l’Office fédéral – Subventions
-1 Le Service est chargé des relations avec l’Office fédéral en ce qui
-concerne le subventionnement des installations servant à l’évacuation et à
-l’épuration des eaux usées.
-2 Il est chargé de soumettre les demandes présentées par les communes ou
-associations de communes en vue d’obtenir les subventions fédérales.
-Art. 32
-Début des travaux
-Les communes communiquent au Service la date à laquelle débutent les
-travaux de construction des installations servant à l’évacuation et à
-l’épuration des eaux usées.
-Art. 33
-Règlement communal
-1 Les communes adoptent un règlement relatif à l’épuration des eaux. Ce
-règlement est soumis pour approbation à la Direction, qui décide sur
-préavis du Service des communes.
-2 Le règlement peut prévoir la perception d’une taxe dont le produit doit
-être affecté exclusivement à l’épuration des eaux. La taxe est perçue auprès
-des propriétaires ou des usufruitiers d’immeubles bâtis ou non bâtis. Pour
-fixer le montant de la taxe, il doit être tenu équitablement compte de
-l’affectation des immeubles et des bâtiments.
-2bis Lorsqu’un propriétaire ou un usufruitier d’un immeuble bâti est
-temporairement dispensé de construire une installation privée de traitement
-des eaux usées, la commune peut percevoir auprès de lui une taxe unique
-qu’elle affecte à la construction d’une installation publique de traitement.
-Le montant de la taxe est fixé selon un barème qui ne peut pas excéder
-75 % du prix de l’installation qui fait l’objet de la dispense.
-3 ...
-Art. 34
-Association de communes
-1 Lorsque plusieurs communes construisent ensemble des installations
-servant à l’épuration de leurs eaux, elles se constituent en association. Les
-articles 109 et suivants de la loi sur les communes sont applicables.
-2 Si la constitution de l’association se révèle impossible dans les délais
-raisonnables, le Conseil d’Etat détermine par voie d’arrêté la nature
+6 L’implantation de chemins pédestres ou de dessertes agricoles est possible
+
+dans l’espace minimal nécessaire.
+7 Des aménagements extérieurs légers sont permis entre l’espace minimal
+
+nécessaire et la distance de construction à la condition que la circulation
+puisse s’y effectuer librement.
+Art. 26
+Service d’alerte
+Les communes exposées à un danger organisent un service d’alerte pour
+assurer la sécurité des personnes et des biens importants face aux dangers
+de l’eau (art. 24 OACE).
+Art. 27
+
+Travaux
+a) Exécution
+1 Les travaux d’aménagement, de réfection et d’entretien prévus par le plan
+directeur de bassin versant sont exécutés par les communes dans le
+périmètre du bassin versant. Celles-ci peuvent les confier à une association
+intercommunale, ou à un syndicat s’ils se situent dans un périmètre
+d’améliorations foncières.
+2 Les bois flottants sur les lacs naturels, susceptibles de mettre en danger la
+navigation, sont éliminés par l’Etat.
+3 Les travaux relatifs aux rives des lacs artificiels sont exécutés par leur
+exploitant ou exploitante.
+4 Les travaux nécessités par la présence d’ouvrages ou d’installations sur
+les cours d’eau et les lacs sont exécutés par le ou la propriétaire de ces
+ouvrages ou installations.
+Art. 28
+b) Surveillance
+La surveillance générale des travaux qui sont au bénéfice de subventions
+fédérales ou cantonales est assumée par le service compétent.
+Art. 29
+c) Procédure
+Les aménagements de cours d’eau sont soumis à la procédure de permis de
+construire.
+Art. 30
+d) Mesures urgentes
+En cas de danger immédiat, la commune prend les mesures urgentes
+commandées par les circonstances. Elle en informe immédiatement le
+service compétent et, le cas échéant, l’association de communes concernée.
+2 Les frais pour les mesures urgentes sont réglés par la commune, qui peut
+les répartir, en tout ou partie, entre les propriétaires concernés.
+1
 
 9
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-juridique des rapports devant exister entre les communes. Il charge le
-préfet de l’exécution de l’arrêté.
-Art. 35
-Frais de construction
-Sous réserve des subventions fédérales et cantonales, les communes
-supportent elles-mêmes les frais d’études et de construction des
-installations servant à l’évacuation et au traitement des eaux usées. Elles
-sont propriétaires de ces installations.
-CHAPITRE V
-Elimination des déchets
-Art. 36 à 51
-...
-CHAPITRE VI
-Dépenses et subventions
-Art. 52
-Droit à la subvention
-1 Le droit à une subvention cantonale pour la construction d’ouvrages et
-d’installations servant à l’évacuation et à l’épuration des eaux usées ainsi
-qu’à l’élimination et au recyclage des déchets solides est reconnu lorsque
-le projet respecte les critères donnant droit aux subventions fédérales.
-2 Le droit à une subvention cantonale est également reconnu pour la
-réalisation d’ouvrages d’évacuation des eaux en système séparatif se
-substituant à des collecteurs en système unitaire devenus désuets. pour
-avoir droit à la subvention cantonale, le critère de la surface requise prévu
-par le droit fédéral devra être satisfait.
-Art. 53
+Eaux – L
 
-Taux
+Art. 31
 
-1 Les ouvrages servant à l’évacuation et à l’épuration des eaux usées sont
+e) Utilisation du fonds d’autrui
 
-subventionnés sur la base :
-a) d’un taux fédéral attribué au canton de Fribourg, auquel s’ajoute le
-taux cantonal ;
-b) d’un taux cantonal qui couvre en moyenne 19 % du coût des ouvrages
-et qui se répartit comme il suit :
-– communes de classe 1
-4%
+1 Les propriétaires des fonds riverains et autres personnes intéressées sont
+
+tenus de laisser leur fonds disponible, dans la mesure où les travaux
+l’exigent, notamment pour l’acheminement, l’enlèvement et le dépôt
+provisoire de matériaux.
+2 En cas de litige, la Direction statue, après avoir entendu les parties.
+3 A la fin des travaux, les lieux sont rétablis autant que possible dans leur
+état primitif.
+4 Les personnes lésées peuvent requérir, dans les six mois dès la fin des
+travaux sur le fonds concerné, la réparation de leur dommage. A défaut
+d’entente, l’indemnité est fixée par le ou la juge de l’expropriation.
+Art. 32
+
+Acquisition de terrain
+a) Forme
+1 Les actes authentiques relatifs aux transferts de propriété nécessaires à
+l’aménagement de cours d’eau peuvent être reçus par un ou une géomètre
+officiel-le dans les formes prévues par la législation sur la mensuration
+officielle.
+2 Les transferts opérés en application du présent article sont exonérés des
+émoluments du registre foncier et des droits de mutation.
+Art. 33
+
+b) Mention
+
+1
+
+La convention écrite provisoire passée entre les propriétaires et la
+collectivité publique en vue de l’acquisition de terrain pour l’aménagement
+d’un cours d’eau peut faire l’objet d’une mention au registre foncier.
+2 La mention est opérée sur réquisition de la collectivité publique ; une
+copie de la convention est jointe à la réquisition.
+3 La mention est radiée d’office par le conservateur ou la conservatrice au
+moment de l’inscription du transfert de propriété.
+SECTION 2
+Police des eaux
+Art. 34
+
+Interdictions
+
+Il est interdit :
+a) de déposer des matériaux et de quelconques objets dans le lit et sur les
+rives de lacs et cours d’eau, ainsi que de gêner de toute autre façon le
+libre écoulement de l’eau ;
 
 10
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-– communes de classe 2
-9%
-– communes de classe 3
-18 %
-– communes de classe 4
-22 %
-– communes de classe 5
-27 %
-– communes de classe 6
-31 %
-2 Pour la décharge bioactive et les installations de compostage régionales
-conformes au plan de gestion des déchets, la subvention cantonale est de
-13,5 %.
-3 Le taux cantonal applicable est celui qui est en vigueur :
-a) à la date de l’octroi fédéral ou à celle du décompte final des travaux
-pour les ouvrages répondant aux critères de l’article 52 al. 1 ;
-b) à la date du décompte final des travaux pour les ouvrages répondant
-aux critères de l’article 52 al. 2.
-Art. 54
-Paiement
-1 Dans les limites des crédits budgétaires, la subvention cantonale peut être
-payée par tranches, jusqu’à concurrence de 90 %, au fur et à mesure de
-l’avancement des travaux. Le solde est versé :
-a) après l’approbation du décompte final par l’Office fédéral de
-l’environnement, des forêts et du paysage pour les ouvrages bénéficiant
-d’une subvention fédérale ;
-b) après l’approbation du décompte final par le Service lorsque les
-ouvrages ne bénéficient que de l’aide financière cantonale.
-2 Les tranches sont payées sur la base des décomptes provisoires ou
-définitifs approuvés par le Service. Les conditions définitives liées à une
-décision fédérale demeurent réservées.
-3 Le Conseil d’Etat peut, dans des cas exceptionnels, différer certains
-paiements lorsque les ouvrages construits ne représentent pas une priorité
-du point de vue de la protection des eaux.
-Art. 55
-Solde de la dépense
-Le solde de la dépense occasionnée par des travaux effectués dans le cadre
-de la protection des eaux ou de l’assainissement du territoire, déduction
-faite des subventions fédérales et cantonales, est à la charge des
-communes.
+Eaux – L
+
+b) d’endommager les ouvrages, les repères d’implantation et de contrôle et
+les installations de mesures ;
+c) de dégrader les rives et de nuire à la végétation riveraine ;
+d) de circuler au moyen d’un véhicule sur la berge ou dans le lit d’un
+cours d’eau lorsque ce fait n’est pas nécessaire à son aménagement ou à
+son entretien ;
+e) d’entraver ou de gêner la navigation et le libre passage sur le domaine
+public par des travaux ou de quelque façon que ce soit.
+Art. 35
+
+Mesures d’intervention
+
+1 L’Etat peut ordonner l’enlèvement, aux frais du contrevenant ou de la
+
+contrevenante, de tout ouvrage, installation ou dépôt exécuté sans
+autorisation ainsi que la remise des lieux en l’état antérieur.
+2 Il peut ordonner, aux frais du ou de la propriétaire, la démolition ou la
+réparation d’ouvrages et installations désaffectés ou dont l’entretien
+défectueux risque de porter préjudice au cours d’eau.
+3 Il peut également ordonner la suppression de dérivations partielles ou
+totales de cours d’eau qui ne sont plus utilisées à leurs fins, la remise en
+état des lieux et le rétablissement du cours d’eau, selon les nécessités, en
+son emplacement antérieur.
+Art. 36
+
+Extraction de matériaux du domaine public des eaux
+
+1 L’extraction de matériaux du domaine public nécessite une autorisation
+
+conforme aux conditions des articles 44 LEaux et 21 al. 1 de la loi du 4
+février 1972 sur le domaine public.
+2
+L’autorisation est limitée dans le temps. Il n’y a pas de droit à
+l’extraction.
+3 L’extraction doit être justifiée par un intérêt public majeur, notamment
+pour :
+a) assurer un écoulement normal des eaux, la protection des terrains
+riverains, le maintien de bassins d’accumulation ou la sauvegarde de
+nappes phréatiques exploitables ;
+b) permettre aux collectivités publiques d’exécuter des travaux d’utilité
+publique.
+4 L’Etat veille à garantir un régime de charriage équilibré dans les cours
+d’eau.
+5 Les matériaux extraits doivent en priorité être réintroduits dans les
+tronçons de cours d’eau présentant un déficit de matériaux charriés, à la
 
 11
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-Art. 56
-Participation de l’industrie
-1 Lorsque les dépenses prises en considération pour le calcul de la
-subvention fédérale sont réduites en raison de la charge polluante
-prépondérante de l’industrie, celle-ci prend en charge le montant non
-subventionnable. Si la réduction est le fait de plusieurs entreprises, la
-dépense est répartie entre elles proportionnellement à leur charge
-polluante.
-2 Les dépenses mises à la charge de l’industrie ne peuvent pas être
-remboursées, même si, pour une raison quelconque, la charge polluante
-vient à disparaître.
-Art. 57
-Dommages commis aux installations
-Lorsque des dommages sont causés à des installations publiques par le fait
-d’une personne ou d’une entreprise qui ne se seraient pas conformées aux
-prescriptions fédérales et cantonales en matière de protection des eaux ou
-qui auraient enfreint des directives relatives à l’exploitation de telles
-installations, les frais de remise en état peuvent être mis à la charge du
-responsable.
-CHAPITRE VII
-Dispositions pénales
-Art. 58
-La poursuite des infractions pénales prévues par la législation fédérale a
-lieu conformément au code de procédure pénale.
-CHAPITRE VIII
-Recours
-Art. 59
-1 Les décisions prises en application de la présente loi sont sujettes à
-recours conformément au code de procédure et de juridiction
-administrative.
-2 Le Service a qualité pour recourir contre les décisions qui violeraient la
-législation fédérale ou cantonale sur la protection des eaux, à l’exception
-des décisions rendues par la Direction et le Conseil d’Etat.
-3 Les décisions pour lesquelles le Service doit donner son avis lui sont
-notifiées.
+Eaux – L
+
+condition que cela soit techniquement possible et économiquement
+supportable.
+6 Le Conseil d’Etat fixe la taxe pour l’extraction de matériaux du domaine
+public des eaux.
+7 L’éventuel bénéfice de la vente des matériaux, après déduction des taxes
+et des frais d’extraction, est destiné aux travaux d’aménagement, de
+revitalisation et d’entretien des cours d’eau prévus par le plan directeur du
+bassin versant concerné.
+SECTION 3
+Ouvrages pour la navigation concessionnée
+Art. 37
+
+Obligation de construire et de conserver
+
+1 L’obligation de construire, de reconstruire et de conserver les ports et
+
+débarcadères utilisés par les bateaux d’une entreprise de navigation
+concessionnée incombe à la commune du lieu de situation du port.
+2 Les môles, digues, ouvrages et travaux destinés à assurer le maintien de la
+navigabilité des voies d’eau sont assimilés aux ports.
+3 Les conventions intercantonales concernant la reconstruction et la
+conservation des ouvrages de la IIe correction des eaux du Jura sont
+réservées.
+4 La législation fédérale sur la navigation intérieure est réservée.
+CHAPITRE 5
+Financement
+SECTION 1
+Protection des eaux et ressources en eau
+Art. 38
+Tâches cantonales
+L’Etat finance les tâches de gestion des eaux au niveau cantonal,
+notamment :
+a) les études scientifiques, financières et techniques nécessaires à la
+gestion des eaux ;
+b) les études nécessaires à la délimitation des périmètres de protection des
+eaux souterraines et les mesures qui en découlent ;
+
 12
 
-Protection des eaux contre la pollution – L
-
 812.1
 
-Art. 60 à 63
-...
-CHAPITRE IX
-Dispositions finales et transitoires
-Art. 64 et 65
-...
-Art. 66
-Exécution d’office
-1 Lorsque des mesures ordonnées en application de la présente loi ou de
-décisions se fondant sur elle ne sont pas exécutées, l’autorité compétente y
-pourvoit aux frais du responsable.
-2 Les préfectures veillent à l’exécution par les communes, des mesures les
-concernant. Au besoin, elles y pourvoient aux frais des communes.
-3 Les communes veillent à l’exécution par des particuliers ou des
-entreprises, des mesures les concernant. Au besoin, elles y pourvoient aux
-frais des intéressés.
-Art. 67
-Droit d’accès
-Les fonctionnaires désignés par le Service ont libre accès à toutes les
-constructions et installations servant à la protection des eaux
-conformément à l’article 6 de la loi fédérale, à la condition qu’ils fassent la
-preuve de leur identité.
-Art. 68
-Hypothèque légale
-Les taxes, redevances, impôts, contributions et frais prévus par la présente
-loi ou par un règlement communal, sont garantis par une hypothèque
-légale, sans inscription et de même rang, qui prime tous les gages
-immobiliers inscrits, conformément au chiffre 5 de l’article 324 de la loi
-d’application du code civil suisse.
-Art. 69
-...
+Eaux – L
 
-Titre exécutoire
+c) les études nécessaires à la délimitation des secteurs Ao et Au et des
+aires d’alimentation Zo et Zu de la protection des eaux et la part
+cantonale des mesures qui en découlent ;
+d) la surveillance de l’état des eaux superficielles et souterraines ;
+e) les tâches d’information, de formation et de conseil.
+Art. 39
 
-Art. 70
-Abrogation
-Sont abrogés dès l’entrée en vigueur de la présente loi :
+Tâches du bassin versant
+
+1 Les communes du bassin versant financent les tâches suivantes :
+
+a) l’élaboration du plan directeur de bassin versant ;
+b) la constitution des structures nécessaires à la gestion du plan directeur
+de bassin versant ;
+c) la formation de personnel spécialisé chargé de la gestion des eaux (au
+niveau intercommunal, communal ou industriel) ;
+d) les campagnes de mesures destinées à vérifier dans les eaux l’efficacité
+des mesures de protection réalisées selon le plan directeur de bassin
+versant.
+2 Elles peuvent créer à cet effet un fonds alimenté par une redevance
+maximale de 5 centimes par mètre cube d’eau consommée.
+3 La redevance est prélevée auprès des consommateurs et consommatrices
+d’eau potable.
+Art. 40
+
+Taxes communales
+a) Principe
+1 Les communes prélèvent des taxes auprès des propriétaires, des
+superficiaires ou des usufruitiers ou usufruitières des fonds bâtis ou non
+bâtis, en tenant compte équitablement de l’affectation des immeubles et des
+bâtiments ainsi que du type et de la quantité d’eaux usées produites.
+2 Les taxes communales couvrent les coûts des installations communales
+d’évacuation et d’épuration ; pour les installations de ce type à caractère
+intercommunal, elles couvrent aussi la part qui incombe à la commune.
+3 Les taxes sont les suivantes :
+a) taxe de raccordement et charge de préférence ;
+b) taxe de base annuelle ;
+c) taxe d’exploitation.
+Art. 41
+b) Taxe de raccordement et charge de préférence
+La taxe de raccordement sert à couvrir les coûts de construction des
+installations publiques d’évacuation et d’épuration des eaux existantes.
+
+1
 
 13
 
-Protection des eaux contre la pollution – L
+812.1
+
+Eaux – L
+2 Pour les fonds bâtis, la taxe est perçue en entier.
+
+3 Pour des terrains en zone à bâtir partiellement construits et exploités à des
+
+fins agricoles, les communes peuvent calculer la taxe de raccordement des
+bâtiments faisant partie du domaine agricole en fonction d’une surface
+théorique, lorsque la prise en compte de l’ensemble du terrain constituerait
+une charge financière excessive.
+4 Pour les fonds non construits mais raccordables, une charge de préférence,
+correspondant au maximum à 70 % de la taxe de raccordement, est perçue.
+Art. 42
+
+c) Taxe de base annuelle
+
+1 La taxe de base annuelle sert à couvrir :
+
+a) les frais fixes (amortissement des dettes, intérêts) et ensuite le maintien
+de la valeur des installations d’évacuation et d’épuration des eaux ;
+b) les coûts pour les installations d’évacuation et d’épuration des eaux
+(équipement de base) à réaliser selon le PGEE.
+2 Pour les installations d’évacuation et d’épuration des eaux existantes, elle
+est calculée en fonction de leur durée de vie et de leur valeur actuelle de
+remplacement fondées sur le PGEE.
+3 Pour les installations d’évacuation et d’épuration des eaux à réaliser, elle
+est calculée sur la base de la planification prévue par le PGEE, de manière à
+permettre une couverture des coûts de construction.
+4 Elle est destinée exclusivement à couvrir les charges prévues à l’alinéa 1
+et correspond au moins à 60 % de la somme des valeurs définies aux
+alinéas 2 et 3.
+Art. 43
+d) Taxe d’exploitation
+La taxe d’exploitation sert au financement des frais d’exploitation et
+d’entretien des installations publiques d’évacuation et d’épuration des eaux.
+Art. 44
+Règlement
+Les modalités de calcul et de perception de la redevance (art. 39 al. 2 et 3)
+et des taxes (art. 40 à 43) sont fixées dans le règlement communal (art. 9 al.
+1 let. e).
+
+14
 
 812.1
 
-a) la loi d’application du 4 février 1964 de la loi fédérale du 16 mars 1955
-sur la protection des eaux et la loi du 7 février 1968 modifiant l’article
-10 de cette loi ;
-b) l’arrêté d’exécution du 7 juillet 1959 de la loi fédérale du 16 mars 1955
-sur la protection des eaux contre la pollution ;
-c) l’arrêté du 27 janvier 1967 concernant les subventions cantonales pour
-la construction de stations d’épuration des eaux usées ;
-d) l’arrêté du 19 juin 1972 concernant l’élimination des véhicules
-automobiles et autres objets abandonnés ;
-e) les articles 121 à 125 du règlement d’exécution du 16 mars 1948 de la
-loi sur la police de santé du 6 mai 1943.
-Art. 71
-Exécution – Entrée en vigueur
-Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe la
-date d’entrée en vigueur. 1)
-1) Date d'entrée en vigueur : 1er octobre 1974 (ACE 16.9.1974).
+Eaux – L
 
-Approbation
-Cette loi a été approuvée par le Conseil fédéral le 5.9.1974.
-La modification du 24.11.1978 a été approuvée par le Conseil fédéral le
-2.3.1979.
+SECTION 2
+Aménagement des cours d’eau et des lacs
+Art. 45
+Coûts
+1 Le coût des études de base, au sens de l’article 27 OACE, est à la charge
+de l’Etat.
+2 Le coût des travaux d’aménagement, de réfection et d’entretien est à la
+charge de la commune concernée. Celle-ci peut demander une participation
+aux tiers concernés.
+3 Le coût des travaux prévus à l’article 27 al. 3 et 4 est à la charge de ceux à
+qui en incombe l’exécution.
+Art. 46
 
-14
+Participation de tiers
+
+1
+
+Une participation financière peut être exigée d’un tiers lorsque des
+travaux d’aménagement, de réfection ou d’entretien :
+a) lui procurent un avantage particulier, ou
+b) sont nécessités ou rendus plus onéreux par la présence d’ouvrages ou
+d’installations à distance irrégulière d’un cours d’eau ou d’un lac, ou
+c) sont nécessités par une modification du régime d’écoulement résultant
+d’un terrain, d’une construction ou d’une installation.
+2 La procédure fixée aux articles 102 et 103 LATeC est applicable par
+analogie.
+Art. 47
+
+Subventions : principes
+
+1 Les travaux d’aménagement, de réfection et d’entretien prévus dans le
+
+plan directeur de bassin versant ou consécutifs aux forces de la nature
+peuvent être subventionnés. Le Conseil d’Etat règle les conditions de
+l’octroi et fixe les taux maximaux des subventions. La subvention
+comprend la part de l’Etat et les montants qu’il reçoit en vertu des
+conventions-programmes conclues avec la Confédération.
+2 Le montant total des subventions octroyées par des collectivités publiques
+pour un objet donné ne peut pas dépasser 80 % des dépenses
+subventionnables, sous réserve de la législation spéciale et de l’article 23
+al. 2 de la loi du 17 novembre 1999 sur les subventions (LSub).
+3 Toute subvention est refusée si le coût des travaux d’aménagement ou de
+réfection, à l’exclusion des travaux de revitalisation et des mesures
+d’urgence, est disproportionné par rapport à la valeur des biens à protéger.
+4 La compétence du Conseil d’Etat en matière de subvention est limitée à
+500 000 francs par projet.
+15
+
+812.1
+
+Eaux – L
+
+Art. 48
+
+Subventions complémentaires
+a) en montagne ou lors de travaux d’améliorations foncières
+Une subvention complémentaire peut être accordée pour les travaux
+d’aménagement et de réfection :
+a) lorsqu’ils concernent des torrents ou des cours d’eau en montagne ;
+b) lorsque les terrains sont acquis et répartis dans le cadre d’un projet
+d’améliorations foncières.
+Art. 49
+b) pour les travaux de revitalisation ou d’entretien
+Une subvention complémentaire peut être accordée :
+a) pour les travaux de revitalisation, lorsqu’ils sont prioritaires et prévus
+dans le plan directeur de bassin versant. Le taux est fixé selon leur
+intérêt écologique ;
+b) pour les travaux d’entretien de cours d’eau naturels ou revitalisés, à
+condition qu’ils soient exécutés selon un plan d’entretien approuvé par
+le service compétent.
+Art. 50
+Coût minimal
+Le coût minimal des travaux subventionnables est fixé par le règlement
+d’exécution.
+Art. 51
+Dépenses prises en considération
+1 Les dépenses à prendre en considération pour le calcul de la subvention
+sont notamment les coûts de l’étude de projet, de l’acquisition de terrain, de
+l’exécution des travaux, de la mensuration et du bornage.
+2 Les participations de tiers selon l’article 46 sont déduites du montant
+subventionnable.
+Art. 52
+
+Travaux urgents
+
+1 En cas de force majeure, le Conseil d’Etat peut octroyer une avance de
+
+fonds pour le financement des travaux urgents.
+2 Cette aide financière ne doit pas excéder le montant de la subvention
+
+cantonale prévisible.
+
+16
+
+812.1
+
+Eaux – L
+
+SECTION 3
+Ouvrages pour la navigation concessionnée
+Art. 53
+Coût
+1 Le coût des travaux des ouvrages pour la navigation concessionnée (art.
+37) est à la charge de la commune.
+2 Lorsqu’un port ou débarcadère représente un avantage particulier pour
+d’autres communes ou des tiers, une participation financière est exigée.
+Cette participation est fixée selon le degré d’intérêt. Le règlement
+d’exécution définit le périmètre et les critères applicables.
+Art. 54
+
+Subvention
+
+L’Etat peut subventionner les travaux de construction, de reconstruction et
+de réfection. Le taux est fixé par le règlement d’exécution.
+CHAPITRE 6
+Exécution
+Art. 55
+
+Frais d’intervention en cas d’atteinte nuisible aux eaux
+
+1 Les frais d’intervention résultant d’une atteinte nuisible (art. 59 de la loi
+
+fédérale du 7 octobre 1983 sur la protection de l’environnement) sont mis à
+la charge de celui ou celle qui a provoqué l’intervention (le perturbateur ou
+la perturbatrice).
+2 Lorsqu’il y a plusieurs perturbateurs ou perturbatrices, les frais sont
+répartis dans une proportion correspondant à la part de responsabilité de
+chacun ou chacune.
+3 Lorsque le perturbateur ou la perturbatrice est inconnu-e ou insolvable, les
+frais sont pris en charge à parts égales par l’Etat et par la commune sur le
+territoire de laquelle l’atteinte a été causée.
+4 La procédure d’avance de frais et de recouvrement est précisée dans le
+règlement d’exécution.
+5 Les frais sont calculés sur la base du tarif fixé par le Conseil d’Etat.
+Art. 56
+Hypothèque légale
+Les taxes, redevances, impôts, contributions et frais prévus par la présente
+loi ou par un règlement communal sont garantis par une hypothèque légale,
+sans inscription et de même rang, qui prime tous les gages immobiliers
+inscrits, conformément à l’article 324 ch. 5 de la loi du 22 novembre 1911
+d’application du code civil suisse pour le canton de Fribourg.
+17
+
+812.1
+
+Eaux – L
+
+Art. 57
+
+Emoluments
+
+1
+
+Les autorisations, les mesures de contrôle, les analyses et les autres
+prestations prévues par la présente loi et ses dispositions d’exécution
+donnent lieu à la perception d’émoluments.
+2 Le tarif des émoluments cantonaux est fixé par le Conseil d’Etat et celui
+des émoluments communaux, par la commune.
+Art. 58
+
+Accès aux données
+
+1 Les données personnelles nécessaires à la mise en œuvre de la présente loi
+
+doivent être rendues accessibles au service compétent. Si ces données sont
+traitées par système informatique, elles peuvent être rendues accessibles au
+moyen d’une procédure d’appel électronique.
+2 Le règlement d’exécution précise notamment les données accessibles ainsi
+que les instances chargées de leur transmission.
+Art. 59
+Expropriation
+Sont reconnus cas d’utilité publique au sens de la loi sur l’expropriation :
+a) les installations et les équipements servant à la protection, à
+l’évacuation et à l’épuration des eaux ;
+b) les périmètres et les zones de protection des eaux souterraines ainsi que
+les secteurs de protection des eaux particulièrement menacés ;
+c) l’aménagement et la revitalisation de cours d’eau.
+Art. 60
+
+Règlement d’exécution
+
+1 Le règlement d’exécution fixe les prescriptions nécessaires à l’application
+
+de la présente loi et de la législation fédérale.
+2 Il peut prescrire l’application de normes, directives ou recommandations
+
+édictées en matière de protection et d’aménagement des eaux par des
+organismes spécialisés tels que :
+a) l’Association suisse des professionnels de la protection des eaux
+(VSA) ;
+b) la Société suisse des ingénieurs et architectes (SIA).
+3 Il peut déléguer l’édiction de directives ou recommandations au service
+compétent.
+
+18
+
+812.1
+
+Eaux – L
+
+CHAPITRE 7
+Dispositions pénales
+Art. 61
+1 Sera puni-e de l’amende celui ou celle qui :
+a) contrevient aux prescriptions des plans et règlements des zones de
+protection des eaux souterraines (art. 17) ;
+b) n’exécute pas les travaux relatifs aux rives des lacs artificiels (art. 27 al.
+3) ;
+c) n’exécute pas les travaux nécessités par la présence d’ouvrages ou
+installations sur les cours d’eau et les lacs (art. 27 al. 4) ;
+d) enfreint les interdictions de police (art. 34) ;
+e) extrait sans autorisation des matériaux du domaine public des eaux (art.
+36 al. 1) ;
+f) contrevient à une décision d’application de la présente loi, à lui ou à
+elle communiquée sous commination des peines prévues par le présent
+article.
+2 La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice.
+3 Les dispositions pénales fédérales sont réservées.
+CHAPITRE 8
+Dispositions transitoires et finales
+Art. 62
+
+Délais
+
+1 La planification cantonale (art. 3) est établie dans le délai de quatre ans
+
+suivant l’entrée en vigueur de la présente loi. Dans le même délai, les
+périmètres des bassins versants sont fixés par le Conseil d’Etat, et les
+communes se groupent conformément à l’article 9 al. 2.
+2 Le plan directeur de bassin versant (art. 4) doit être mis en consultation
+dans le délai de cinq ans dès l’approbation de la planification cantonale.
+3 Les règlements communaux (art. 9 al. 1 let. e) sont établis dans le délai de
+trois ans dès l’entrée en vigueur de la présente loi.
+4 Le PGEE (art. 12) doit être établi dans le délai de deux ans dès l’entrée en
+vigueur de la présente loi.
+5 Le plan et le règlement des zones de protection des eaux souterraines (art.
+17) doivent être établis dans le délai de trois ans dès l’entrée en vigueur de
+19
+
+812.1
+
+Eaux – L
+
+la présente loi. Passé ce délai, la Direction les établit aux frais du détenteur
+ou de la détentrice.
+Art. 63
+
+Subventions
+
+1 Seuls sont subventionnés par l’Etat les plans généraux d’évacuation des
+
+eaux (PGEE) et les installations d’évacuation et d’épuration des eaux
+subventionnées par la Confédération.
+2 Le taux de subvention est celui qui était en vigueur à la date du dépôt de
+la demande de subvention fédérale.
+3 Les décisions de subventionnement des projets d’aménagement des cours
+d’eau prises sous l’ancien droit restent valables ; cependant, les travaux
+doivent se terminer dans les délais fixés par la décision.
+Art. 64
+
+Entreprises d’endiguement
+
+1
+
+Les entreprises d’endiguement au sens de l’ancien droit doivent être
+dissoutes ou transformées en associations de communes. Leurs droits et
+obligations sont repris par les communes concernées.
+2 Les entreprises d’endiguement qui mènent d’importants travaux
+d’aménagement seront dissoutes au terme de ces travaux.
+3 Dans tous les cas, les entreprises d’endiguement sont dissoutes de plein
+droit dix ans après l’entrée en vigueur de la présente loi.
+4 Les communes peuvent reprendre ces tâches dans le cadre d’une
+association intercommunale lorsque l’entreprise d’endiguement concernait
+un périmètre intercommunal. Le tableau des taux de contributions de
+l’entreprise
+d’endiguement
+reste
+valable
+pour
+l’association
+intercommunale. Le règlement fixe les modalités concernant les
+contributions des propriétaires.
+Art. 65
+
+Modifications
+a) Application du code civil
+La loi du 22 novembre 1911 d’application du code civil suisse pour le
+canton de Fribourg (RSF 210.1) est modifiée comme il suit :
+…
+Art. 66
+
+b) Aménagement du territoire et constructions
+
+La loi du 2 décembre 2008 sur l’aménagement du territoire et les
+constructions (LATeC) (RSF 710.1) est modifiée comme il suit :
+…
+
+20
+
+812.1
+
+Eaux – L
+
+Art. 67
+
+c) Domaine public
+
+La loi du 4 février 1972 sur le domaine public (RSF 750.1) est modifiée
+comme il suit :
+…
+Art. 68
+
+d) Pêche
+
+La loi du 15 mai 1979 sur la pêche (RSF 923.1) est modifiée comme il
+suit :
+…
+Art. 69
+
+Abrogations
+
+Sont abrogés :
+a) la loi du 22 mai 1974 d’application de la loi fédérale du 8 octobre 1971
+sur la protection des eaux contre la pollution (RSF 812.1) ;
+b) la loi du 26 novembre 1975 sur l’aménagement des eaux (RSF
+743.0.1) ;
+c) le décret du 4 novembre 1976 relatif à l’application de l’article 42 de la
+loi du 26 novembre 1975 sur l’aménagement des eaux (RSF 743.0.14).
+Art. 70
+Entrée en vigueur et referendum
+1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
+2 La présente loi est soumise au referendum législatif. Elle n’est pas
+soumise au referendum financier.
+1) Date d’entrée en vigueur : 1er janvier 2011 (ACE 23.2.2010).
+
+21
