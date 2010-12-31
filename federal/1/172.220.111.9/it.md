@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordinanza del 2 dicembre 2005 sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell'uomo e l'aiuto umanitario (OPers-PRA)"
 short: "OPers-PRA"
 lang: "it"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20100715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20100715-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul personale impiegato per la promozione
 della pace, il rafforzamento dei diritti dell’uomo
 e l’aiuto umanitario
 (OPers-PRA)
-del 2 dicembre 2005 (Stato 15 luglio 2010)
+del 2 dicembre 2005 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 capoverso 1 della legge del 24 marzo 20001 sul personale
@@ -38,19 +38,11 @@ Art. 1
 Oggetto
 
 La presente ordinanza disciplina:
-a.
-
-il rapporto di lavoro del personale impiegato per la promozione civile della
-pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario della Confederazione;
-
+a.7 il rapporto di lavoro del personale impiegato per la promozione civile della
+pace, il rafforzamento dei diritti dell’uomo, l’aiuto umanitario della Confederazione e l’istruzione di truppe straniere all’estero;
 b.
 
 la preparazione degli impieghi e la formazione del personale;
-
-c.
-
-le competenze relative alla conclusione di convenzioni nel settore della promozione civile della pace, del rafforzamento dei diritti dell’uomo e
-dell’aiuto umanitario.
 
 RU 2005 5607
 1
@@ -66,20 +58,27 @@ RS 974.0
 24 mar. 2006 sulla cooperazione con gli Stati dell’Europa dell’Est (RS 974.1).
 6
 RS 193.9
+7
+Nuovo testo giusta il n. I 1 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
 1
 
 172.220.111.9
-Art. 27
+c.
 
 Personale federale
 
+le competenze relative alla conclusione di convenzioni nel settore della promozione civile della pace, del rafforzamento dei diritti dell’uomo e
+dell’aiuto umanitario.
 Diritto applicabile
+
+Art. 28
 
 1 Oltre alle presenti disposizioni si applicano per analogia gli articoli 3, 9, 25, 27,
 
 29–31, 36, 44, 51, 56–63, 77, 88a, 88b, 91–103, 110, 112 e 113 dell’ordinanza del
-3 luglio 20018 sul personale della Confederazione (OPers).
+3 luglio 20019 sul personale della Confederazione (OPers).
 2 Se il rapporto di lavoro del personale messo a disposizione è disciplinato da un’or-
 
 ganizzazione internazionale o da terzi, il servizio competente precisa nel contratto di
@@ -103,8 +102,17 @@ Competenze
 1 I servizi competenti per decidere in qualità di datori di lavoro e assistere le persone
 
 occupate negli impieghi vengono designati dai seguenti dipartimenti:
-a.9 il Dipartimento federale degli affari esteri (DFAE) per gli impieghi civili,
+a.10 il Dipartimento federale degli affari esteri (DFAE) per gli impieghi civili,
 inclusi gli impieghi di personale di polizia, e per la parte civile degli impieghi civili-militari;
+
+8
+
+9
+10
+11
+
+2
+
 b.
 
 il Dipartimento federale della difesa, della protezione della popolazione e
@@ -115,25 +123,12 @@ capoverso 1 della legge militare del 3 febbraio 1995;
 
 c.
 
-...10
+...11
 
 d.
 
 il Dipartimento federale delle finanze (DFF), d’intesa con il DFAE, per gli
 impieghi delle guardie di confine e del personale doganale.
-
-2 Il DFAE coordina le questioni di politica estera connesse con gli impieghi e parte-
-
-cipa al trattamento delle questioni relative alla situazione internazionale e al diritto
-internazionale.
-
-7
-
-8
-9
-10
-
-2
 
 Nuovo testo giusta il n. II 4 dell’O del 21 mag. 2008 concernente modifiche del diritto
 federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
@@ -146,9 +141,13 @@ Abrogata dal n. I dell'O del 30 giu. 2010, con effetto dal 15 lug. 2010 (RU 2010
 Promozione della pace, rafforzamento dei diritti dell’uomo
 e aiuto umanitario
 
-Art. 5
-
 172.220.111.9
+
+2 Il DFAE coordina le questioni di politica estera connesse con gli impieghi e parte-
+
+cipa al trattamento delle questioni relative alla situazione internazionale e al diritto
+internazionale.
+Art. 5
 
 Delega di compiti
 
@@ -165,13 +164,13 @@ crediti quadro.
 2 I seguenti uffici sono autorizzati a concludere trattati internazionali in merito a
 questioni tecniche e amministrative inerenti al proprio settore di attività:
 
-a.11 la Direzione politica del DFAE nell’ambito della promozione civile della
+a.12 la Direzione politica del DFAE nell’ambito della promozione civile della
 pace e del rafforzamento dei diritti dell’uomo, incluso l’invio di specialisti
 nell’ambito degli impieghi di polizia a carattere internazionale;
 b.
 
 la Direzione dello sviluppo e della cooperazione del DFAE in virtù
-dell’articolo 21 dell’ordinanza del 12 dicembre 197712 sulla cooperazione
+dell’articolo 21 dell’ordinanza del 12 dicembre 197713 sulla cooperazione
 allo sviluppo e l’aiuto umanitario internazionali e dell’articolo 11 del decreto
 federale del 24 dicembre 1995 concernente la cooperazione con gli Stati
 dell’Europa dell’Est;
@@ -188,7 +187,7 @@ del DFF per l’impiego di guardie di confine e di personale doganale;
 
 e.
 
-...13
+...14
 
 Capitolo 2: Politica del personale
 Art. 7
@@ -198,15 +197,10 @@ Formazione
 1 Il servizio competente prepara il personale all’impiego. Secondo i contenuti, la
 
 natura e l’urgenza dell’impiego, tale preparazione può consistere in misure d’introduzione o di formazione continua.
-2 La
 
-formazione procura le conoscenze necessarie sull’impiego, sul mandato e
-sull’organizzazione partner. Deve essere seguita dai candidati a meno che posseggano già le conoscenze richieste. La formazione ultimata con successo costituisce il
-presupposto a un’assunzione definitiva.
-
-11
 12
 13
+14
 
 Nuovo testo giusta il n. I dell'O del 30 giu. 2010, in vigore dal 15 lug. 2010
 (RU 2010 2945).
@@ -218,6 +212,12 @@ Abrogata dal n. I dell'O del 30 giu. 2010, con effetto dal 15 lug. 2010 (RU 2010
 172.220.111.9
 
 Personale federale
+
+2 La
+
+formazione procura le conoscenze necessarie sull’impiego, sul mandato e
+sull’organizzazione partner. Deve essere seguita dai candidati a meno che posseggano già le conoscenze richieste. La formazione ultimata con successo costituisce il
+presupposto a un’assunzione definitiva.
 
 3 Qualora la formazione del personale sia impartita da altri dipartimenti, il DFAE vi
 
@@ -292,20 +292,16 @@ parte a un impiego.
 
 di sistema chiuso non collegato ad altre collezioni o sistemi, oppure può prevedere
 un collegamento con il sistema BV Plus ai sensi dell’articolo 29 capoverso 3
-dell’ordinanza del 3 luglio 200114 concernente la protezione dei dati personali
-nell’Amministrazione federale.
-
-14
 
 4
-
-RS 172.220.111.4
 
 Promozione della pace, rafforzamento dei diritti dell’uomo
 e aiuto umanitario
 
 172.220.111.9
 
+dell’ordinanza del 3 luglio 200115 concernente la protezione dei dati personali
+nell’Amministrazione federale.
 4 Tranne i dati personali e i profili di personalità degni di particolare protezione, il
 
 servizio competente può inoltre rendere noti agli altri servizi competenti dati personali mediante procedura di richiamo, nonché concedere loro il diritto di immettere
@@ -320,7 +316,7 @@ Art. 11
 Visita medica
 
 La persona in via d’assunzione deve compilare un questionario medico. Deve sottoporsi alle visite mediche e ai trattamenti profilattici e terapeutici ritenuti necessari
-dal servizio medico dell’Amministrazione federale15 o dal servizio competente per
+dal servizio medico dell’Amministrazione federale16 o dal servizio competente per
 l’impiego.
 
 Capitolo 3: Inizio del rapporto di lavoro
@@ -349,7 +345,9 @@ bambini nel luogo d’impiego. La possibilità di operare un ricongiungimento fa
 petente può riservare l’assunzione alle persone di nazionalità svizzera.
 
 15
+16
 
+RS 172.220.111.4
 MedicalService (AeD)
 
 5
@@ -406,12 +404,12 @@ un anno d’impiego oppure se la persona assume una funzione attribuita a una cl
 di stipendio superiore.
 2 Gli aumenti di stipendio non possono superare l’evoluzione prevista dall’artico-
 
-lo 39 capoverso 3 OPers16 per il livello di valutazione 3. Quando la persona assume
+lo 39 capoverso 3 OPers17 per il livello di valutazione 3. Quando la persona assume
 una funzione attribuita a una classe di stipendio superiore, il servizio competente
 può derogare a questa regola se lo stipendio non corrisponde al valore effettivo della
-funzione.17
-16
+funzione.18
 17
+18
 
 6
 
@@ -476,9 +474,9 @@ Art. 20
 Indennità versate da terzi
 
 Le indennità versate da un Paese, da un’organizzazione internazionale o da terzi
-devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44 e 51 OPers18.
+devono essere comunicate senza indugio al servizio competente e vengono computate con quelle previste dalla presente ordinanza e dagli articoli 44 e 51 OPers19.
 
-18
+19
 
 RS 172.220.111.3
 
@@ -491,11 +489,11 @@ Personale federale
 Sezione 3: Prestazioni sociali
 Art. 21
 
-Cassa pensione19
+Cassa pensione20
 
 1 Per la durata del rapporto di lavoro, il personale è assicurato presso la Cassa pen-
 
-sioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 200720 per gli impiegati e gli aventi diritto alle
+sioni della Confederazione PUBLICA conformemente alle disposizioni del regolamento previdenziale del 15 giugno 200721 per gli impiegati e gli aventi diritto alle
 rendite della cassa di previdenza della Confederazione.
 2 Se il salario annuo determinante di un dipendente della Confederazione subisce
 
@@ -516,7 +514,7 @@ Assicurazione
 
 1 Il personale è assicurato contro le malattie e gli incidenti secondo la legge federale
 
-del 19 giugno 199221 sull’assicurazione militare.
+del 19 giugno 199222 sull’assicurazione militare.
 2 Il DFAE coordina, d’intesa con il DFF, la conclusione di eventuali assicurazioni
 
 complementari adeguate per i rischi relativi ai costi di cura, invalidità e morte non
@@ -538,10 +536,10 @@ Vacanze
 sentono, il servizio competente può concedere eccezionalmente una settimana di
 vacanza supplementare a partire dal compimento del 50° anno di età.
 
-19
-
 20
+
 21
+22
 
 8
 
@@ -678,7 +676,7 @@ Spese di viaggio
 1 Il servizio competente assume i costi del viaggio diretto andata e ritorno, calcolati
 
 in conformità degli articoli 45, 46 e 47 capoverso 1 dell’ordinanza del DFF del
-6 dicembre 200122 concernente l’ordinanza sul personale federale (O-OPers).
+6 dicembre 200123 concernente l’ordinanza sul personale federale (O-OPers).
 2 Se i costi effettivi di un viaggio autorizzato con il proprio veicolo superano, per-
 
 nottamenti e pasti compresi, i costi del volo diretto, il servizio competente versa al
@@ -687,7 +685,7 @@ capoverso 1.
 3 Il servizio competente non assume costi di viaggio quando è data la possibilità di
 
 viaggiare gratuitamente.
-22
+23
 
 10
 
@@ -747,13 +745,13 @@ Costi di formazione dei figli
 
 massimo di 24 000 franchi all’anno per figlio se il contratto di lavoro prevede
 espressamente il ricongiungimento familiare sul luogo d’impiego ed è versato un
-assegno di custodia conformemente all’articolo 51 OPers23.
+assegno di custodia conformemente all’articolo 51 OPers24.
 2 Si applicano per analogia gli articoli 128 e 129 dell’ordinanza del DFAE del
 
-20 settembre 200224 concernente l’ordinanza sul personale federale (O-OPersDFAE).
+20 settembre 200225 concernente l’ordinanza sul personale federale (O-OPersDFAE).
 
-23
 24
+25
 
 RS 172.220.111.3
 RS 172.220.111.343.3
@@ -802,8 +800,8 @@ Art. 37
 Responsabilità
 
 La responsabilità per danni e quella penale sono rette dalla legge del 14 marzo
-195825 sulla responsabilità nonché, per le persone attive in un impiego militare, dalla
-legge militare del 3 febbraio 1995 e dal codice penale militare del 13 giugno 192726.
+195826 sulla responsabilità nonché, per le persone attive in un impiego militare, dalla
+legge militare del 3 febbraio 1995 e dal codice penale militare del 13 giugno 192727.
 Art. 38
 
 Segreto d’ufficio
@@ -813,8 +811,8 @@ Segreto d’ufficio
 partecipato a un impiego a divulgare esperienze di servizio. Gli interessi della Confederazione e di altri Paesi o organizzazioni coinvolti nell’impiego devono essere
 salvaguardati all’atto del rilascio dell’autorizzazione nonché dal resoconto da parte
 del personale.
-25
 26
+27
 
 12
 
@@ -855,12 +853,12 @@ Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 24 aprile 199627 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
+L’ordinanza del 24 aprile 199628 sull’impiego di personale in azioni di preservazione della pace e di buoni uffici è abrogata.
 Art. 42
 
 Modifica del diritto vigente
 
-…28
+…29
 Art. 43
 
 Disposizioni transitorie
@@ -880,8 +878,8 @@ capoverso 6 LPers il fatto che i collaboratori ai sensi del capoverso 2 non acce
 la nuova occupazione o rifiutino di firmare il nuovo contratto di lavoro, se la nuova
 occupazione o il nuovo contratto di lavoro sono ragionevolmente accettabili.
 
-27
 28
+29
 
 [RU 1996 1343, 1999 2449, 2001 121]
 Le modifiche possono essere consultate alla RU 2005 5607.
