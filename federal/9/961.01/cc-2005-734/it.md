@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Legge federale del 17 dicembre 2004 sulla sorveglianza delle imprese di assicurazione (Legge sulla sorveglianza degli assicuratori, LSA)"
 short: "LSA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla sorveglianza delle imprese di assicurazione
 961.01
 
 (Legge sulla sorveglianza degli assicuratori, LSA)
-del 17 dicembre 2004 (Stato 1° gennaio 2009)
+del 17 dicembre 2004 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 82 capoverso 1, 98 capoverso 3, 117 capoverso 1 e 122 capoverso 1
@@ -43,14 +43,12 @@ Campo d’applicazione
 
 a.
 
-le imprese di assicurazione svizzere che esercitano l’attività assicurativa
-diretta o riassicurativa;
+le imprese di assicurazione svizzere che esercitano l’attività assicurativa diretta o riassicurativa;
 
 b.
 
 le imprese di assicurazione con sede all’estero per la loro attività assicurativa
-esercitata in Svizzera o a partire dalla Svizzera, fatte salve le disposizioni
-derogatorie contenute in trattati internazionali;
+esercitata in Svizzera o a partire dalla Svizzera, fatte salve le disposizioni derogatorie contenute in trattati internazionali;
 
 c.
 
@@ -144,10 +142,10 @@ il conto annuale dei tre esercizi precedenti o il bilancio d’apertura se si tr
 di una nuova impresa di assicurazione;
 
 Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 Nuova espressione giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1). Di detta modifica è tenuto conto
-in tutto il presente testo.
+mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625). Di detta
+modifica è tenuto conto in tutto il presente testo.
 
 Legge sulla sorveglianza degli assicuratori
 
@@ -155,8 +153,7 @@ Legge sulla sorveglianza degli assicuratori
 
 f.
 
-indicazioni sulle persone che detengono, direttamente o indirettamente,
-almeno il 10 per cento del capitale o dei voti dell’impresa di assicurazione o
+indicazioni sulle persone che detengono, direttamente o indirettamente, almeno il 10 per cento del capitale o dei voti dell’impresa di assicurazione o
 che in altro modo possono influenzarne notevolmente la gestione;
 
 g.
@@ -220,8 +217,8 @@ in merito alla domanda d’autorizzazione.
 5
 
 Nuova espressione giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1). Di detta modifica è tenuto conto
-in tutto il presente testo.
+mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625). Di detta
+modifica è tenuto conto in tutto il presente testo.
 
 3
 
@@ -284,7 +281,7 @@ singoli rami assicurativi.
 4
 
 Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 
 Legge sulla sorveglianza degli assicuratori
 
@@ -556,9 +553,9 @@ responsabile e il contenuto del rapporto.
 8
 
 Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 Introdotto dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.1).
+in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 
 Legge sulla sorveglianza degli assicuratori
 
@@ -683,15 +680,15 @@ b.
 gravi irregolarità;
 
 Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 Nuovo testo del per. giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 Abrogato dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
+con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 Abrogato dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
+con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 
 Legge sulla sorveglianza degli assicuratori
 
@@ -723,15 +720,13 @@ giuridica contemporaneamente ad altri rami assicurativi deve:
 a.
 
 affidare la liquidazione dei sinistri del ramo assicurativo della protezione
-giuridica a un’impresa giuridicamente autonoma (impresa di gestione dei
-sinistri); oppure
+giuridica a un’impresa giuridicamente autonoma (impresa di gestione dei sinistri); oppure
 
 b.
 
 concedere agli assicurati, non appena il contratto d’assicurazione permette
-loro di chiedere l’intervento dell’impresa di assicurazione, il diritto di affidare la difesa dei loro interessi a un avvocato indipendente di loro scelta
-oppure, per quanto la normativa procedurale applicabile lo consenta, a
-un’altra persona che adempie le qualifiche richieste da tale normativa.
+loro di chiedere l’intervento dell’impresa di assicurazione, il diritto di affidare la difesa dei loro interessi a un avvocato indipendente di loro scelta oppure, per quanto la normativa procedurale applicabile lo consenta, a un’altra
+persona che adempie le qualifiche richieste da tale normativa.
 
 2 Il Consiglio federale disciplina i rapporti tra l’impresa di assicurazione e l’impresa
 
@@ -774,8 +769,7 @@ limiti della garanzia;
 
 c.
 
-il genere e l’estensione delle statistiche che le imprese di assicurazione
-devono allestire.
+il genere e l’estensione delle statistiche che le imprese di assicurazione devono allestire.
 
 5 Il Consiglio federale può:
 
@@ -824,30 +818,31 @@ principi siano state distribuite.
 3 Per le imprese di assicurazione secondo il capoverso 2, il Consiglio federale può
 
 emanare prescrizioni concernenti:
+a.
 
 16
 
 12
 
-a.
-
 le modalità di presentazione delle informazioni che devono essere desumibili
 dal conteggio;
-
-b.
-
-le basi per il calcolo delle eccedenze;
 
 RS 741.01
 
 Legge sulla sorveglianza degli assicuratori
 
+b.
+
+le basi per il calcolo delle eccedenze;
+
 c.
+
+le basi e l’entità della distribuzione delle eccedenze.
+
 Art. 37
 
 961.01
 
-le basi e l’entità della distribuzione delle eccedenze.
 Disciplinamento particolare per la previdenza professionale
 
 1 Le imprese di assicurazione sulla vita che operano nel settore della previdenza
@@ -923,17 +918,17 @@ lettera b.
 5 Se il conto d’esercizio presenta una perdita, per l’esercizio corrispondente non è
 
 versata alcuna partecipazione alle eccedenze. La perdita attestata è riportata all’esercizio successivo e va quindi presa in considerazione per determinare la nuova partecipazione alle eccedenze.
+
+13
+
+961.01
 Art. 38
+
+Assicurazione privata
 
 Esame delle tariffe soggette ad approvazione
 
 Nella procedura d’approvazione la FINMA esamina in base ai calcoli tariffali presentatile dagli istituti d’assicurazione se i premi previsti sono stabiliti entro limiti tali
-13
-
-961.01
-
-Assicurazione privata
-
 da garantire, da un lato, la solvibilità dei singoli istituti d’assicurazione e, dall’altro,
 la protezione degli assicurati contro gli abusi. È fatto salvo l’articolo 33 capoverso 3.
 Art. 39
@@ -982,20 +977,20 @@ Condizioni per l’iscrizione a registro
 
 1 Nel registro è iscritto soltanto chi:
 
-14
-
 a.
+
+14
 
 dimostra di avere qualifiche professionali sufficienti o, se si tratta di una persona giuridica, dimostra di disporre di un numero sufficiente di collaboratori
 in possesso di tali qualifiche; e
 
-b.
-
-ha stipulato un’assicurazione di responsabilità civile professionale o ha fornito garanzie finanziarie equivalenti.
-
 Legge sulla sorveglianza degli assicuratori
 
+b.
+
 961.01
+
+ha stipulato un’assicurazione di responsabilità civile professionale o ha fornito garanzie finanziarie equivalenti.
 
 2 Il Consiglio federale definisce le qualifiche professionali necessarie e fissa l’am-
 
@@ -1027,8 +1022,7 @@ la persona che può essere resa responsabile di negligenze, errori o informazion
 
 e.
 
-il trattamento dei dati personali, in particolare lo scopo, l’estensione e i
-destinatari dei dati nonché la loro conservazione.
+il trattamento dei dati personali, in particolare lo scopo, l’estensione e i destinatari dei dati nonché la loro conservazione.
 
 2 Le informazioni di cui al capoverso 1 devono essere fornite su un supporto durevo-
 
@@ -1042,8 +1036,6 @@ Art. 46
 Compiti
 
 1 La FINMA:
-
-17
 
 a.
 
@@ -1063,17 +1055,16 @@ vigila affinché le imprese di assicurazione siano solvibili, costituiscano le
 riserve tecniche nel rispetto delle prescrizioni e amministrino e investano gli
 elementi patrimoniali in modo regolare;
 
-e.
-
-vigila sull’esecuzione regolare della liquidazione dei sinistri disciplinata nelle disposizioni della legge del 19 dicembre 195817 sulla circolazione stradale
-concernenti l’assicurazione di responsabilità civile per i veicoli a motore;
-RS 741.01
-
 15
 
 961.01
 
 Assicurazione privata
+
+e.
+
+vigila sull’esecuzione regolare della liquidazione dei sinistri disciplinata nelle disposizioni della legge del 19 dicembre 195817 sulla circolazione stradale
+concernenti l’assicurazione di responsabilità civile per i veicoli a motore;
 
 f.
 
@@ -1114,6 +1105,27 @@ razioni.
 sentenze concernenti disposizioni del diritto in materia di contratto d’assicurazione.
 Art. 5021
 
+17
+18
+19
+20
+21
+
+16
+
+RS 741.01
+Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+RS 956.1
+Abrogato dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+Abrogato dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+
+Legge sulla sorveglianza degli assicuratori
+
+961.01
+
 Sezione 2: Provvedimenti conservativi
 Art. 51
 
@@ -1123,31 +1135,11 @@ Principio
 
 presente legge o di un’ordinanza o gli ordini della FINMA oppure se gli interessi
 degli assicurati paiono altrimenti messi in pericolo, la FINMA adotta i provvedimenti conservativi che ritiene necessari per tutelare gli interessi degli assicurati.
-18
-19
-20
-21
-
-16
-
-Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-RS 956.1
-Abrogato dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
-Abrogato dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
-
-Legge sulla sorveglianza degli assicuratori
-
-961.01
-
 2 La FINMA può in particolare:
 
 a.
 
-vietare la libera disposizione degli elementi patrimoniali dell’impresa di
-assicurazione;
+vietare la libera disposizione degli elementi patrimoniali dell’impresa di assicurazione;
 
 b.
 
@@ -1201,6 +1193,16 @@ Liquidazione del fallimento
 fallimento e conferirle tutte le attribuzioni spettanti all’assemblea dei creditori; può
 inoltre designare un mandatario per rappresentare il portafoglio nei confronti
 dell’amministrazione del fallimento.
+22
+
+RS 281.1
+
+17
+
+961.01
+
+Assicurazione privata
+
 2 Per quanto concerne la grida ai creditori, la FINMA può prendere disposizioni
 
 speciali deroganti alla LEF23.
@@ -1210,17 +1212,6 @@ assicurazione sono considerati insinuati.
 4 Il ricavato della realizzazione del patrimonio vincolato serve in primo luogo a
 
 coprire i crediti derivanti dai contratti d’assicurazione garantiti in virtù dell’articolo 17. L’eccedenza è versata alla massa fallimentare.
-22
-23
-
-RS 281.1
-RS 281.1
-
-17
-
-961.01
-
-Assicurazione privata
 
 Sezione 3:
 Provvedimenti conservativi supplementari applicabili all’assicurazione
@@ -1260,6 +1251,20 @@ pretese contemplate nell’articolo 36 capoverso 3 della legge federale del 2 ap
 190825 sul contratto d’assicurazione, come pure le pretese sulle assicurazioni scadute
 e sulle quote di partecipazione agli utili accreditate.
 
+23
+24
+25
+
+18
+
+RS 281.1
+RS 221.229.1
+RS 221.229.1
+
+Legge sulla sorveglianza degli assicuratori
+
+961.01
+
 Sezione 4:
 Provvedimenti conservativi supplementari applicabili alle imprese
 di assicurazione estere
@@ -1268,21 +1273,11 @@ Art. 57
 Esclusione dei crediti di terzi
 
 Per le imprese estere, gli elementi del patrimonio vincolato e delle cauzioni sono
-gravati per legge da un diritto di pegno per i crediti derivanti dai contratti d’assiurazione del portafoglio garantito in virtù della presente legge. Tali elementi possono essere utilizzati per coprire i crediti di terzi soltanto se le pretese degli assicurati sono state completamente soddisfatte.
-
-24
-25
-
-18
-
-RS 221.229.1
-RS 221.229.1
-
-Legge sulla sorveglianza degli assicuratori
-
+gravati per legge da un diritto di pegno per i crediti derivanti dai contratti
+d’assicurazione del portafoglio garantito in virtù della presente legge. Tali elementi
+possono essere utilizzati per coprire i crediti di terzi soltanto se le pretese degli
+assicurati sono state completamente soddisfatte.
 Art. 58
-
-961.01
 
 Foro dell’esecuzione e realizzazione forzata
 
@@ -1320,7 +1315,16 @@ FINMA, per approvazione, un piano di liquidazione.
 
 a.
 
+26
+
 la liquidazione degli impegni finanziari risultanti dai contratti d’assicurazione;
+RS 281.1
+
+19
+
+961.01
+
+Assicurazione privata
 
 b.
 
@@ -1341,16 +1345,7 @@ essere prorogati e le coperture contrattuali non possono essere estese.
 
 materia di sorveglianza è liberata dalla sorveglianza e riottiene le cauzioni da essa
 depositate.
-26
-
-RS 281.1
-
-19
-
-961.01
 Art. 6127
-
-Assicurazione privata
 
 Revoca dell’autorizzazione
 
@@ -1385,7 +1380,21 @@ recedere dal contratto d’assicurazione entro tre mesi dall’informazione indi
 4 La FINMA può decidere l’esclusione del diritto di disdetta se il trasferimento del
 
 portafoglio non implica, dal profilo economico, un cambiamento del partner contrattuale dello stipulante.
+
+27
+28
+
+20
+
+Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+RS 956.1
+
+Legge sulla sorveglianza degli assicuratori
+
 Art. 63
+
+961.01
 
 Pubblicazione
 
@@ -1398,19 +1407,6 @@ all’autorizzazione a esercitare l’attività o la revoca della stessa.
 
 FINMA pubblica, a spese dell’impresa assuntrice del portafoglio,
 l’approvazione di un trasferimento di portafoglio.
-
-27
-28
-
-20
-
-Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-RS 956.1
-
-Legge sulla sorveglianza degli assicuratori
-
-961.01
 
 Capitolo 6:
 Disposizioni particolari concernenti la sorveglianza dei gruppi
@@ -1467,19 +1463,19 @@ Garanzia di un’attività irreprensibile
 Gli articoli 14 e 22 si applicano per analogia alle persone incaricate della direzione
 generale, della sorveglianza, del controllo e della gestione del gruppo assicurativo
 nonché alla gestione dei rischi del gruppo assicurativo.
+
+21
+
+961.01
 Art. 68
+
+Assicurazione privata
 
 Vigilanza sui rischi
 
 La FINMA può emanare prescrizioni concernenti la vigilanza su processi interni ai
 gruppi e sulla concentrazione dei rischi a livello di gruppo.
-
-21
-
-961.01
 Art. 69
-
-Assicurazione privata
 
 Fondi propri
 
@@ -1544,20 +1540,16 @@ b.
 
 ziale del conglomerato assicurativo, la FINMA, salvaguardando le sue competenze e
 tenendo conto di un’eventuale sorveglianza di gruppi, si accorda con tali autorità
-sulle competenze, le modalità e l’oggetto della sorveglianza. Prima di pronunciarsi,
-essa consulta le imprese del conglomerato assicurativo che hanno sede in Svizzera.29
-29
 
 22
 
-Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
 Legge sulla sorveglianza degli assicuratori
 
-Art. 74
-
 961.01
+
+sulle competenze, le modalità e l’oggetto della sorveglianza. Prima di pronunciarsi,
+essa consulta le imprese del conglomerato assicurativo che hanno sede in Svizzera.29
+Art. 74
 
 Relazione con la sorveglianza individuale e di gruppi
 
@@ -1598,6 +1590,17 @@ Obbligo d’informare
 
 L’obbligo d’informare di cui all’articolo 47 incombe a tutte le imprese del conglomerato assicurativo.
 
+29
+
+Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+
+23
+
+961.01
+
+Assicurazione privata
+
 Capitolo 7: Cooperazione e procedura
 Art. 8030
 
@@ -1606,18 +1609,6 @@ Scambio di informazioni a livello nazionale
 La FINMA è autorizzata a trasmettere ad altre autorità svizzere di sorveglianza e alla
 Banca nazionale svizzera le informazioni e i documenti non accessibili al pubblico
 di cui esse necessitano per adempiere i loro compiti.
-
-30
-
-Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
-23
-
-961.01
-
-Assicurazione privata
-
 Art. 81 a 8331
 Art. 84
 
@@ -1638,15 +1629,7 @@ Contenzioso giudiziario
 1 Il giudice decide le controversie di diritto privato che sorgono fra le imprese di
 
 assicurazione o fra queste e gli assicurati.
-2 Per
-
-le controversie relative alle assicurazioni complementari all’assicurazione
-sociale malattie secondo la legge federale del 18 marzo 199433 sull’assicurazione
-malattie, i Cantoni prevedono una procedura semplice e spedita, nella quale il giudice accerta d’ufficio i fatti e valuta liberamente le prove.
-3 Nelle controversie di cui al capoverso 2 non possono essere addossate spese proce-
-
-durali alle parti; tuttavia il giudice può mettere tutte o parte di queste spese a carico
-della parte temeraria.
+2 e 3 ...33
 
 Capitolo 8: Disposizioni penali
 Art. 8634
@@ -1655,6 +1638,7 @@ Contravvenzioni
 
 1 È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente:
 
+30
 31
 32
 33
@@ -1674,27 +1658,29 @@ c.
 
 non presenta entro il termine legale il rapporto di gestione e il rapporto di
 sorveglianza di cui all’articolo 25;
+Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+Abrogati dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+RS 172.021
+Abrogati dal n. II 31 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+
+Legge sulla sorveglianza degli assicuratori
 
 d.
 
-non costituisce le riserve tecniche prescritte dal diritto di sorveglianza o
-approvate nel singolo caso;
+961.01
+
+non costituisce le riserve tecniche prescritte dal diritto di sorveglianza o approvate nel singolo caso;
 
 e.
 
 viola uno degli obblighi di informare secondo l’articolo 45;
-Abrogati dal n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.1).
-RS 172.021
-RS 832.10
-Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
-
-Legge sulla sorveglianza degli assicuratori
 
 f.
-
-961.01
 
 viola le disposizioni dell’articolo 79c capoverso 1 della legge federale del
 19 dicembre 195835 sulla circolazione stradale relative alla liquidazione dei
@@ -1730,8 +1716,7 @@ non risulta più coperto;
 
 d.
 
-compie qualsiasi altro atto che diminuisca la sicurezza degli elementi del
-patrimonio vincolato.
+compie qualsiasi altro atto che diminuisca la sicurezza degli elementi del patrimonio vincolato.
 
 2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
@@ -1747,20 +1732,16 @@ Esecuzione
 2 Prima di emanare prescrizioni, il Consiglio federale consulta le organizzazioni
 
 interessate.
-3 È fatto salvo il diritto dei Cantoni di emanare prescrizioni di polizia sull’assicu-
 
-razione contro l’incendio. Per il portafoglio svizzero, essi possono imporre alle
-imprese di assicurazione contro l’incendio modici contributi destinati alla protezione
-contro il fuoco e alla prevenzione dei danni causati dagli elementi naturali ed esigere
 35
 36
 37
 
 RS 741.01
 Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 Nuovo testo giusta il n. 18 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 
 25
 
@@ -1768,6 +1749,11 @@ finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
 
 Assicurazione privata
 
+3 È fatto salvo il diritto dei Cantoni di emanare prescrizioni di polizia sull’assicu-
+
+razione contro l’incendio. Per il portafoglio svizzero, essi possono imporre alle
+imprese di assicurazione contro l’incendio modici contributi destinati alla protezione
+contro il fuoco e alla prevenzione dei danni causati dagli elementi naturali ed esigere
 che a tale scopo forniscano indicazioni sulle somme dell’assicurazione contro l’incendio relative al loro territorio.
 Art. 89
 
@@ -1811,27 +1797,32 @@ alle nuove prescrizioni entro due anni dall’entrata in vigore della presente l
 8 Su domanda motivata, la FINMA può prorogare i termini di cui ai capoversi 5, 6,
 
 7.
+
+26
+
+Legge sulla sorveglianza degli assicuratori
+
 Art. 91
+
+961.01
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:38
-Articolo 2 cpv. 2 lett. c della modifica della legge sul riciclaggio di denaro (cifra II n. 8
-dell’all.), entra in vigore ulteriormente.
-Tutte le rimanenti disposizioni: 1° gennaio 2006
+Data dell’entrata in vigore:1° gennaio 200638
 
 38
 
-26
+DF del 9 nov. 2005.
 
-DF del 9 nov. 2005 (RU 2005 5298)
-
-Legge sulla sorveglianza degli assicuratori
+27
 
 961.01
+
+Assicurazione privata
+
 Allegato
 (art. 89)
 
@@ -1861,15 +1852,7 @@ legge del 18 giugno 199343 sull’assicurazione vita.
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-
-1. Codice delle obbligazioni44
-Art. 671 cpv. 6 e 860 cpv. 4
-Abrogati
-
-2. Legge del 25 giugno 197645 sul contributo alla prevenzione
-degli infortuni
-Art. 10
-...
+...44
 
 39
 40
@@ -1878,7 +1861,8 @@ Art. 10
 42
 43
 44
-45
+
+28
 
 [CS 10 290; RU 1978 1836 art. 51 e all. n. 1, 1992 2363 all. n. 3, 1993 3209,
 1995 1227 all. n. 18]
@@ -1889,94 +1873,4 @@ Art. 10
 2004 1677 all. n. 4 2617 all. n. 12]
 [RU 1992 2363, 1993 3247]
 [RU 1993 3221, 2004 1677 all. n. 6]
-RS 220
-RS 741.81. La modifica qui appresso é stata inserita nella L menzionata.
-
-27
-
-961.01
-
-Assicurazione privata
-
-3. Legge federale del 25 giugno 198246 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità
-Art. 68 cpv. 2
-Abrogato
-
-4. Legge federale del 18 marzo 199447 sull’assicurazione malattie
-Art. 11 lett. b
-...
-
-5. Legge federale del 20 marzo 198148 sull’assicurazione
-contro gli infortuni
-Art. 68 cpv. 1 lett. a
-...
-
-6. Legge dell’8 novembre 193449 sulle banche
-Art. 3b a 3h
-...
-Art. 3bis cpv. 1bis
-...
-Disposizioni transitorie della modifica del 17 dicembre 2004
-...
-
-7. Legge del 24 marzo 199550 sulle borse
-Art. 10 cpv. 5
-...
-46
-47
-48
-49
-50
-
-28
-
-RS 831.40
-RS 832.10. La modifica qui appresso é stata inserita nella L menzionata.
-RS 832.20. La modifica qui appresso é stata inserita nella L menzionata.
-RS 952.0. Le modifiche qui appresso sono state inserite nella L menzionata.
-RS 954.1. Le modifiche qui appresso sono state inserite nella L menzionata.
-
-Legge sulla sorveglianza degli assicuratori
-
-961.01
-
-Art. 14
-...
-
-8. Legge del 10 ottobre 199751 sul riciclaggio di denaro
-Art. 2 cpv. 2 lett. c e 3 lett. d
-2 Sono intermediari finanziari:
-
-gli istituti di assicurazione secondo la legge del 17 dicembre 200452 sulla
-sorveglianza degli assicuratori (LSA) che praticano l’assicurazione diretta
-sulla vita oppure offrono o distribuiscono quote di fondi di investimento,
-nonché gli intermediari assicurativi secondo l’articolo 43 capoverso 1 LSA.
-
-c.
-
-3 ...
-
-d.
-
-abrogata
-
-Art. 13 cpv. 2
-...
-Art. 14 cpv. 1
-...
-
-51
-52
-
-RS 955.0. Le modifiche qui appresso, ad eccezione dell’art. 2 cpv. 2 lett. c e 3 lett. d,
-sono state inserite nella L menzionata.
-RS 961.01
-
-29
-
-961.01
-
-30
-
-Assicurazione privata
+Le modifiche possono essere consultate alla RU 2005 5269.

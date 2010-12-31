@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/734"
 title: "Loi fédérale du 17 décembre 2004 sur la surveillance des entreprises d'assurance (Loi sur la surveillance des assurances, LSA)"
 short: "LSA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/734/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-734-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-sur la surveillance des entreprises d’assurance∗
+sur la surveillance des entreprises d’assurance
 
 961.01
 
 (Loi sur la surveillance des assurances, LSA)
-du 17 décembre 2004 (Etat le 1er janvier 2009)
+du 17 décembre 2004 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 82, al. 1, 98, al. 3, 117, al. 1, et 122, al. 1, de la Constitution1,
@@ -74,7 +74,7 @@ les entreprises d’assurance dont l’activité en matière d’assurance est s
 surveillance exercée sur cette activité; sont réputées telles notamment les
 
 RO 2005 5269
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -127,6 +127,7 @@ agrément pour accéder à l’activité d’assurance doit présenter à la FIN
 2 Le plan d’exploitation doit contenir les informations et documents suivants:
 
 3
+
 4
 
 2
@@ -151,10 +152,11 @@ d.
 des indications relatives à la dotation financière et à la constitution des réserves;
 
 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207;
+FF 2006 2741).
 Nouvelle expression selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la
-surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-Il a été tenu compte de cette modification dans tout le présent texte.
+surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207;
+FF 2006 2741). Il a été tenu compte de cette modification dans tout le présent texte.
 
 Loi sur la surveillance des assurances
 
@@ -235,8 +237,8 @@ saires pour statuer sur la demande d’agrément.
 5
 
 Nouvelle expression selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la
-surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-Il a été tenu compte de cette modification dans tout le présent texte.
+surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207;
+FF 2006 2741). Il a été tenu compte de cette modification dans tout le présent texte.
 
 3
 
@@ -301,7 +303,7 @@ branches d’assurance.
 4
 
 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 Loi sur la surveillance des assurances
 
@@ -549,22 +551,7 @@ de l’entreprise d’assurance. Le Conseil fédéral fixe les qualifications pr
 3 L’entreprise doit communiquer sans délai à la FINMA la révocation ou la démis-
 
 sion de l’actuaire responsable.
-
-8
-9
-
-8
-
-Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-Introduit par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-
-Loi sur la surveillance des assurances
-
 Art. 24
-
-961.01
 
 Tâches
 
@@ -572,8 +559,20 @@ Tâches
 
 a.
 
+8
+9
+
+8
+
 la marge de solvabilité est calculée correctement et la fortune liée est
 conforme aux dispositions du droit de surveillance;
+
+Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Introduit par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+
+Loi sur la surveillance des assurances
 
 b.
 
@@ -582,6 +581,8 @@ les bases techniques utilisées sont adéquates;
 c.
 
 les provisions techniques constituées sont suffisantes.
+
+961.01
 
 2 S’il constate des insuffisances, il en informe immédiatement la direction de l’entre-
 
@@ -625,13 +626,7 @@ exercice.
 6 La FINMA peut exiger des rapports intermédiaires. Elle peut également fixer des
 
 exigences spéciales pour le rapport de gestion.
-
-9
-
-961.01
 Art. 26
-
-Assurance privée
 
 Dispositions spéciales concernant la comptabilité
 
@@ -639,6 +634,16 @@ Dispositions spéciales concernant la comptabilité
 
 code des obligations (CO)10 conformément à leur plan d’exploitation. Les dispositions du droit des sociétés anonymes sur la constitution et la dissolution de réserves
 latentes ne s’appliquent pas aux provisions techniques. La transparence et la protection des assurés sont garanties.
+10
+
+RS 220
+
+9
+
+961.01
+
+Assurance privée
+
 2 Les frais de fondation, d’augmentation de capital et d’organisation sont à mettre à
 
 la charge du fonds d’organisation pour l’année à laquelle ils se rapportent.
@@ -685,29 +690,30 @@ Tâches de la société d’audit
 qu’au fond, conformément aux dispositions des lois, des statuts et des règlements.
 Elle examine aussi, sur la base des instructions de la FINMA, si les dispositions de
 la présente loi et des ordonnances d’exécution sont observées.
+2 … 13
+3 La FINMA peut confier des mandats complémentaires à la société d’audit et or-
 
-10
+donner des contrôles particuliers. Les frais sont à la charge de l’entreprise
+d’assurance.
+
 11
 12
+13
 
 10
 
-RS 220
 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Abrogé par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 Loi sur la surveillance des assurances
 
 961.01
 
-2 ... 13
-3 La FINMA peut confier des mandats complémentaires à la société d’audit et or-
-
-donner des contrôles particuliers. Les frais sont à la charge de l’entreprise
-d’assurance.
-4 ... 14
+4 … 14
 
 Art. 30
 
@@ -746,10 +752,6 @@ Assurance de la protection juridique
 1 Une entreprise d’assurance qui entend pratiquer l’assurance de la protection juridi-
 
 que en même temps que d’autres branches d’assurance doit:
-
-13
-14
-
 a.
 
 confier le règlement des sinistres de l’assurance de la protection juridique à
@@ -764,17 +766,6 @@ titre du contrat, à un avocat indépendant de leur choix ou, dans la mesure où
 la loi applicable à la procédure le permet, à toute autre personne ayant les
 qualifications requises par ladite loi.
 
-Abrogé par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-Abrogé par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-
-11
-
-961.01
-
-Assurance privée
-
 2 Le Conseil fédéral règle les relations entre l’entreprise d’assurance et l’entreprise
 
 gestionnaire de sinistres. Il édicte en outre des dispositions relatives à la forme et au
@@ -782,6 +773,18 @@ contenu du contrat d’assurance de la protection juridique, notamment en ce qui
 concerne la procédure en cas de divergence d’opinion entre l’entreprise d’assurance
 ou l’entreprise gestionnaire des sinistres et l’assuré quant aux mesures à prendre
 pour régler le sinistre.
+
+14
+
+Abrogé par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+
+11
+
+961.01
+
+Assurance privée
+
 Art. 33
 
 Assurance contre les dommages dus à des événements naturels
@@ -833,18 +836,7 @@ L’entreprise d’assurance qui exploite la branche de l’assurance-responsabi
 pour véhicules automobiles doit indiquer à la FINMA le nom et l’adresse du représentant chargé du règlement des sinistres qu’elle désigne dans chaque Etat de
 l’Espace économique européen au sens de l’art. 79b de la loi du 19 décembre 1958
 sur la circulation routière15.
-
-15
-
-12
-
-RS 741.01
-
-Loi sur la surveillance des assurances
-
 Art. 35
-
-961.01
 
 Réassurance
 
@@ -859,7 +851,18 @@ Assurance sur la vie
 
 1 Le Conseil fédéral édicte des dispositions relatives au niveau maximal du taux
 
-technique d’intérêt pour les entreprises d’assurance qui pratiquent l’assurance directe individuelle ou collective sur la vie et doivent exécuter des contrats d’assurance sur la vie avec une garantie du taux d’intérêt.
+technique d’intérêt pour les entreprises d’assurance qui pratiquent l’assurance directe individuelle ou collective sur la vie et doivent exécuter des contrats d’assurance
+sur la vie avec une garantie du taux d’intérêt.
+15
+
+12
+
+RS 741.01
+
+Loi sur la surveillance des assurances
+
+961.01
+
 2 Les entreprises d’assurance qui pratiquent l’assurance directe individuelle ou col-
 
 lective sur la vie et doivent exécuter des contrats d’assurance sur la vie avec une
@@ -922,11 +925,6 @@ les frais et les rendements liés à l’utilisation des instruments financiers 
 g.
 
 les frais d’acquisition et d’administration vérifiés;
-13
-
-961.01
-
-Assurance privée
 
 h.
 
@@ -950,8 +948,12 @@ la manière dont sont émises les informations émanant de la comptabilité sép
 b.
 
 les bases du calcul de la participation aux excédents;
+13
 
+961.01
 c.
+
+Assurance privée
 
 les principes de la répartition de la participation aux excédents calculée.
 
@@ -989,14 +991,7 @@ Définition
 
 On entend par intermédiaire d’assurance toute personne qui, quelle que soit sa désignation, agit pour des entreprises d’assurance ou d’autres personnes en vue de la
 conclusion de contrats d’assurance ou conclut de tels contrats.
-
-14
-
-Loi sur la surveillance des assurances
-
 Art. 41
-
-961.01
 
 Activités d’intermédiaire prohibées
 
@@ -1011,7 +1006,13 @@ Registre
 2 Le registre est public.
 3 Le Conseil fédéral fixe les modalités d’application.
 
+14
+
+Loi sur la surveillance des assurances
+
 Art. 43
+
+961.01
 
 Enregistrement
 
@@ -1068,16 +1069,17 @@ e.
 
 la façon dont les données personnelles sont traitées, y compris le but,
 l’étendue et le destinataire des données et leur conservation.
-15
-
-961.01
-
-Assurance privée
 
 2 Les informations mentionnées à l’al. 1 doivent être fournies sur un support durable
 
 et accessible à l’assuré.
 3 Le Conseil fédéral fixe les modalités d’application.
+
+15
+
+961.01
+
+Assurance privée
 
 Chapitre 5
 Section 1
@@ -1127,17 +1129,7 @@ aux assurés ou aux consommateurs.
 est respectée. Les frais sont à la charge de l’entreprise d’assurance. Les tiers mandatés ne sont pas tenus au secret à l’égard de la FINMA.
 3 Le Conseil fédéral fixe les modalités d’exécution des diverses tâches.
 
-16
-
-16
-
-RS 741.01
-
-Loi sur la surveillance des assurances
-
 Art. 4717
-
-961.01
 
 Droit de contrôle et obligation de renseigner en cas de délégation
 de fonctions
@@ -1148,6 +1140,22 @@ de fonctions
 personnes physiques ou morales, l’obligation de renseigner et d’annoncer prévue à
 l’art. 29 de la loi du 22 juin 2007 sur la surveillance des marchés financiers18
 s’applique aussi à ces personnes.
+
+16
+17
+18
+
+16
+
+RS 741.01
+Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+RS 956.1
+
+Loi sur la surveillance des assurances
+
+961.01
+
 Art. 4819
 Art. 49
 
@@ -1176,11 +1184,6 @@ si les intérêts des assurés paraissent menacés d’une autre manière, la FI
 les mesures conservatoires qui lui paraissent nécessaires pour sauvegarder les intérêts des assurés.
 2 Elle peut notamment:
 
-17
-18
-19
-20
-
 a.
 
 interdire la libre disposition des actifs de l’entreprise d’assurance;
@@ -1198,20 +1201,6 @@ d.
 
 transférer le portefeuille d’assurance et la fortune liée afférente à une autre
 entreprise d’assurance avec son accord;
-
-Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-RS 956.1
-Abrogé par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-Abrogé par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-
-17
-
-961.01
-
-Assurance privée
 
 e.
 
@@ -1232,6 +1221,20 @@ Liquidation
 
 Si une entreprise d’assurance est mise en liquidation, la FINMA peut nommer le
 liquidateur.
+19
+20
+
+Abrogé par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Abrogé par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+
+17
+
+961.01
+
+Assurance privée
+
 Art. 53
 
 Ouverture de la faillite
@@ -1265,18 +1268,6 @@ l’entreprise d’assurance sont réputées produites.
 découlant des contrats d’assurance garantis en vertu de l’art. 17. Le solde éventuel
 est versé à la masse.
 
-21
-22
-
-18
-
-RS 281.1
-RS 281.1
-
-Loi sur la surveillance des assurances
-
-961.01
-
 Section 3
 Mesures conservatoires supplémentaires applicables à l’assurance
 sur la vie
@@ -1304,7 +1295,21 @@ obligations et aux preneurs d’assurance pour le paiement de leurs primes.
 
 formée en une assurance libérée du paiement des primes qu’à la demande écrite du
 preneur d’assurance.
+21
+22
+23
+
+18
+
+RS 281.1
+RS 281.1
+RS 221.229.1
+
+Loi sur la surveillance des assurances
+
 Art. 56
+
+961.01
 
 Réalisation de la fortune liée
 
@@ -1325,19 +1330,6 @@ Exclusion des créances de tiers
 Pour une entreprise étrangère, un droit de gage est constitué, de par la loi, sur les
 biens affectés à la fortune liée et au cautionnement pour garantir les créances découlant des contrats d’assurance devant être garantis en vertu de la présente loi. Ces
 biens ne peuvent servir à couvrir les créances de tiers que si les prétentions des assurés ont été entièrement satisfaites.
-
-23
-24
-
-RS 221.229.1
-RS 221.229.1
-
-19
-
-961.01
-
-Assurance privée
-
 Art. 58
 
 For de la poursuite et réalisation forcée
@@ -1363,6 +1355,18 @@ Si l’autorité de surveillance du pays où l’entreprise d’assurance a son 
 ou interdit la libre disposition des actifs de celle-ci, la FINMA, à sa demande, peut
 prendre les mêmes mesures pour l’ensemble des affaires suisses de l’entreprise
 d’assurance.
+
+24
+25
+
+RS 221.229.1
+RS 281.1
+
+19
+
+961.01
+
+Assurance privée
 
 Section 5
 
@@ -1400,18 +1404,7 @@ peuvent pas être prolongés, ni les couvertures étendues.
 
 droit de surveillance est libérée de la surveillance et les cautionnements qu’elle a
 constitués lui sont restitués.
-
-25
-
-20
-
-RS 281.1
-
-Loi sur la surveillance des assurances
-
 Art. 6126
-
-961.01
 
 Retrait de l’agrément
 
@@ -1439,6 +1432,20 @@ transfert doit être approuvé par la FINMA. La FINMA n’approuve le transfert 
 les intérêts des assurés sont sauvegardés dans leur ensemble.
 2 Si le transfert de portefeuille est ordonné par la FINMA, elle en détermine les
 conditions.
+
+26
+27
+
+20
+
+Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+RS 956.1
+
+Loi sur la surveillance des assurances
+
+961.01
+
 3 L’entreprise
 
 d’assurance reprenante est tenue d’informer individuellement du
@@ -1461,19 +1468,6 @@ l’entreprise d’assurance concernée.
 2 L’approbation d’un transfert de portefeuille est publiée, aux frais de l’entreprise
 
 d’assurance qui reprend ce portefeuille.
-
-26
-27
-
-Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-RS 956.1
-
-21
-
-961.01
-
-Assurance privée
 
 Chapitre 6
 Dispositions spéciales concernant la surveillance des groupes
@@ -1519,6 +1513,13 @@ b.
 
 surveillance de tout ou partie du groupe d’assurance, la FINMA s’entend avec elles
 au sujet des compétences, des modalités et de l’objet de la surveillance, en veillant
+
+21
+
+961.01
+
+Assurance privée
+
 au respect de ses propres compétences et en tenant compte d’une éventuelle surveillance des conglomérats. Avant de rendre sa décision, la FINMA consulte les entreprises du groupe d’assurance ayant leur siège en Suisse.
 Art. 66
 
@@ -1538,14 +1539,7 @@ Surveillance des risques
 
 La FINMA peut édicter des dispositions concernant la surveillance des opérations
 internes des groupes et du cumul de risques au sein des groupes.
-
-22
-
-Loi sur la surveillance des assurances
-
 Art. 69
-
-961.01
 
 Fonds propres
 
@@ -1577,6 +1571,13 @@ Art. 72
 Conglomérat d’assurance
 
 Deux entreprises ou plus forment un conglomérat d’assurance si les conditions suivantes sont remplies:
+
+22
+
+Loi sur la surveillance des assurances
+
+961.01
+
 a.
 
 l’une d’entre elles au moins est une entreprise d’assurance;
@@ -1610,12 +1611,6 @@ a.
 b.
 
 à partir de l’étranger sans y être assujetti à une surveillance équivalente.
-
-23
-
-961.01
-
-Assurance privée
 
 2 Si,
 
@@ -1651,6 +1646,17 @@ Fonds propres
 1 Le Conseil fédéral détermine les fonds propres pouvant être pris en compte dans le
 
 conglomérat.
+28
+
+Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+
+23
+
+961.01
+
+Assurance privée
+
 2 La FINMA fixe les fonds propres requis. Elle se fonde sur les principes reconnus
 
 internationalement dans le secteur de l’assurance et dans le secteur financier et prend
@@ -1669,15 +1675,6 @@ Obligation de renseigner
 Les entreprises d’assurance qui font partie d’un conglomérat d’assurance sont toutes
 soumises à l’obligation de renseigner au sens de l’art. 47.
 
-28
-
-24
-
-Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-
-Loi sur la surveillance des assurances
-
 Chapitre 7
 
 Entraide et procédure
@@ -1685,8 +1682,6 @@ Entraide et procédure
 Art. 8029
 
 Echange d’informations en Suisse
-
-961.01
 
 La FINMA est autorisée à transmettre aux autres autorités suisses de surveillance
 ainsi qu’à la Banque nationale suisse les informations et les documents non accessibles au public dont ces autorités ont besoin pour exécuter leur tâche.
@@ -1712,33 +1707,24 @@ Tribunaux
 1 Le juge statue sur les contestations de droit privé qui s’élèvent entre les entreprises
 
 d’assurance ou entre celles-ci et les assurés.
-2 Pour les contestations relatives aux assurances complémentaires à l’assurance-
-
-maladie sociale au sens de la loi fédérale du 18 mars 1994 sur l’assurance-maladie32,
-les cantons prévoient une procédure simple et rapide dans laquelle le juge établit
-d’office les faits et apprécie librement les preuves.
-3 Dans les contestations au sens de l’al. 2, les parties ne supportent pas de frais de
-
-procédure; toutefois, le juge peut mettre à la charge de la partie téméraire tout ou
-partie de ces frais.
 
 29
 30
 31
-32
+
+24
 
 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Abrogés par le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 172.021
-RS 832.10
 
-25
+Loi sur la surveillance des assurances
 
 961.01
 
-Assurance privée
+2 et 3 …32
 
 Chapitre 8
 
@@ -1787,6 +1773,12 @@ Délits
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
 niaire quiconque, intentionnellement:
+
+32
+33
+34
+35
+
 a.
 
 conclut des contrats d’assurance pour une entreprise d’assurance non autorisée à opérer en Suisse ou agit comme intermédiaire en vue de la conclusion
@@ -1807,24 +1799,24 @@ d.
 commet tous autres actes ayant pour effet de diminuer la sécurité des biens
 affectés à la fortune liée.
 
+Abrogés par le ch. II 31 de l’annexe 1 au code de procédure civile du 19 déc. 2008,
+avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+RS 741.01
+Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+
+25
+
+961.01
+
+Assurance privée
+
 2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force, la
 
 peine pécuniaire est de 45 jours-amende au moins.
-
-33
-34
-35
-
-26
-
-Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-RS 741.01
-Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-
-Loi sur la surveillance des assurances
 
 Chapitre 9
 
@@ -1833,8 +1825,6 @@ Dispositions finales
 Art. 88
 
 Exécution
-
-961.01
 
 1 Le Conseil fédéral est chargé de l’exécution de la présente loi. 36
 2 Lorsqu’il édicte des dispositions, le Conseil fédéral consulte au préalable les organisations intéressées.
@@ -1874,23 +1864,24 @@ aux art. 23, 28 et 44 doivent remplir les exigences requises de qualification pr
 
 disposer en vertu de l’art. 8 doivent l’augmenter dans un délai de deux ans à compter
 de la date d’entrée en vigueur de la présente loi.
+
+36
+
+26
+
+Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+
+Loi sur la surveillance des assurances
+
+961.01
+
 6 Quiconque
 
 dirige effectivement un groupe d’assurance ou un conglomérat
 d’assurance à partir de la Suisse sans exercer d’activité d’assurance en Suisse est
 tenu de s’annoncer à la FINMA dans un délai de trois mois à compter de l’entrée en
 vigueur de la présente loi.
-
-36
-
-Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-
-27
-
-961.01
-
-Assurance privée
 
 7 Les
 
@@ -1907,19 +1898,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:37 1er janvier 2006
-art. 2, al. 2, let. c de la modification de la loi sur le blanchiment d’argent (ch. II 8 de l’annexe):
-ultérieurement
+Date de l’entrée en vigueur: 1er janvier 200637
 
 37
 
-28
+ACF du 9 nov. 2005
 
-ACF du 9 nov. 2005 (RO 2005 5298).
-
-Loi sur la surveillance des assurances
+27
 
 961.01
+
+Assurance privée
+
 Annexe
 (art. 89)
 
@@ -1949,15 +1939,7 @@ loi du 18 juin 1993 sur l’assurance-vie42.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-
-1. Code des obligations43
-Art. 671, al. 6, et 860, al. 4
-Abrogés
-
-2. Loi du 25 juin 1976 sur une contribution à la prévention
-des accidents44
-Art. 10
-...
+… 43
 
 38
 39
@@ -1966,7 +1948,8 @@ Art. 10
 41
 42
 43
-44
+
+28
 
 [RS 10 286; RO 1978 1836, 1992 2363, 1993 3209, 1995 1227]
 [RS 10 293; RO 1978 1836, 1992 288 2363, 1993 3211, 1995 1227]
@@ -1975,91 +1958,4 @@ ch. 2, 1993 3204, 1995 1328 annexe ch. 2 3517 ch. I 12 5679, 2000 2355 annexe
 ch. 28, 2003 232, 2004 1677 annexe ch. 4 2617 annexe ch. 12]
 [RO 1992 2363, 1993 3247]
 [RO 1993 3221, 2004 1677]
-RS 220
-RS 741.81. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-29
-
-961.01
-
-Assurance privée
-
-3. Loi fédérale du 25 juin 1982 sur la prévoyance professionnelle
-vieillesse, survivants et invalidité45
-Art. 68, al. 2
-Abrogé
-
-4. Loi fédérale du 18 mars 1994 sur l’assurance-maladie46
-Art. 11, let. b
-...
-
-5. Loi fédérale du 20 mars 1981 sur l’assurance-accidents47
-Art. 68, al. 1, let. a
-...
-
-6. Loi du 8 novembre 1934 sur les banques48
-Art. 3b à 3h
-...
-Art. 3bis, al. 1bis
-...
-Dispositions transitoires de la modification du 17 décembre 2004
-...
-
-45
-46
-47
-48
-
-30
-
-RS 831.40
-RS 832.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 832.20. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 952.0. Les modification mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi sur la surveillance des assurances
-
-961.01
-
-7. Loi du 24 mars 1995 sur les bourses49
-Art. 10, al. 5
-...
-Art. 14
-...
-
-8. Loi du 10 octobre 1997 sur le blanchiment d’argent50
-Art. 2, al. 2, let. c et al. 3, let. d
-2 Sont réputés intermédiaires financiers:
-
-c.
-
-les entreprises d’assurance au sens de la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)51 qui pratiquent l’assurance directe sur la vie
-ou offrent ou distribuent des parts d’un fonds de placement, ainsi que les intermédiaires au sens de l’art. 43, al. 1, LSA.
-
-3 ...
-
-d.
-
-abrogée
-
-Art. 13, al. 2
-...
-Art. 14, al. 1
-...
-
-49
-50
-51
-
-RS 954.1. Les modification mentionnées ci-dessous sont insérées dans ladite loi.
-RS 955.0. Les modification mentionnées ci-dessous sont insérées dans ladite loi,
-à l’exception de l’art. 2, al. 2, let. c dont l’entrée en vigueur sera fixée ultérieurement.
-RS 961.01
-
-31
-
-961.01
-
-32
-
-Assurance privée
+Les modifications peuvent être consultées au RO 2005 5269.
