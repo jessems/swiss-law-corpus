@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/172717/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -312,9 +312,9 @@ b) attribution d'une note ou appréciation insuffisante, annuelle ou de promotio
 recours court dès la communication de la note ou de l'appréciation.
 4 Lorsque le recours porte sur le résultat de travaux écrits, les requérantes et requérants peuvent consulter les travaux qui font l'objet du recours.
 5 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
-Art. 30(14) Recours au Tribunal administratif
-Le recours au Tribunal administratif est ouvert contre les décisions de la direction générale de l’enseignement secondaire postobligatoire. Le délai de recours est de 30 jours pour les
-décisions finales et de 10 jours pour les décisions incidentes.
+Art. 30(14) Recours à la chambre administrative de la Cour de justice (15)
+Le recours à la chambre administrative de la Cour de justice (15) est ouvert contre les décisions de la direction générale de l’enseignement secondaire postobligatoire. Le délai de
+recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 
 Titre III Comportement des élèves
 Art. 31(14) Principes
@@ -356,8 +356,8 @@ b) une activité d'intérêt général hors du temps scolaire et dans le cadre d
 c) l'exclusion d'un ou de plusieurs cours, d'une durée d'une demi-journée à un maximum de 30 jours scolaires d'affilée.
 2 Est de la compétence de la direction d'un établissement l'exclusion de l'établissement, d'une durée maximum de 30 jours scolaires d'affilée.
 3 Est de la compétence de la direction d'une école (ou d'un centre si celui-ci ne comporte pas de direction d'école) l'exclusion de l'école, d'une durée maximum de 5 jours.
-4 Est de la compétence de la direction du centre l'exclusion, d'une durée de plus de 5 jours jusqu'à un maximum de 30 jours scolaires d'affilée.
 
+4 Est de la compétence de la direction du centre l'exclusion, d'une durée de plus de 5 jours jusqu'à un maximum de 30 jours scolaires d'affilée.
 5 Sont de la compétence du conseil de discipline :
 a) l'exclusion d'un établissement, d'une école ou d'un centre, de plus de 30 jours scolaires d'affilée;
 b) l'exclusion, pour 1 année au plus, de toute filière à plein temps d'une école ou d'un centre de formation professionnelle;
@@ -384,10 +384,10 @@ Recours hiérarchique
 de la direction générale de l'enseignement secondaire postobligatoire, dans un délai de 10 jours dès leur communication.
 2 La direction générale de l'enseignement secondaire postobligatoire statue dans un délai de 10 jours dès réception du recours.
 3 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative, du 12 septembre 1985.
-Recours au Tribunal administratif
+Recours à la chambre administrative de la Cour de justice (15)
 
 4 Les décisions prises en première instance par la direction générale de l'enseignement secondaire postobligatoire ainsi que les décisions du conseil de discipline peuvent faire l'objet
-d’un recours auprès du Tribunal administratif. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
+d’un recours auprès de la chambre administrative de la Cour de justice(15). Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
 
 Titre IV Gratuité des études, taxes et fournitures scolaires, fonds spéciaux, prix et concours
 Art. 35 Enseignement secondaire, gratuité des études, taxes
@@ -443,6 +443,7 @@ par la direction générale des services administratifs et financiers du départ
 Art. 43 Prix occasionnels
 1 Ces dispositions ne concernent pas les sociétés ou entreprises qui offrent occasionnellement un livre, un objet, un bon d’achat ou un prix en espèces attribués selon les dispositions
 du règlement interne de l’école.
+
 2 La direction de l’école est autorisée à accepter ces prix occasionnels, sous réserve d’en référer au département dans des cas spéciaux.
 
 Titre V Classes d’accueil et d’insertion de la scolarité obligatoire
@@ -482,7 +483,7 @@ Art. 49 Formations subséquentes, règlements d’études
 la direction générale.
 2 Le règlement d’études précise au minimum les conditions d’admission, les conditions d’évaluation des travaux et examens, les conditions relatives à la promotion et celles relatives à
 l’obtention du diplôme.
-3 Les règlements d’études sont préalablement approuvés par le conseiller ou la conseillère d’Etat chargé du département.
+3 Les règlements d’études sont préalablement approuvés par la conseillère ou le conseiller d’Etat chargé du département.
 4 Ils ne peuvent être modifiés que si l’évolution de la formation l’exige. Dans ce cas, les modifications doivent être portées à la connaissance des élèves au plus tard au début de
 l’année scolaire au cours de laquelle intervient le changement.
 Art. 50 Règlement interne commun aux écoles d’une même filière
@@ -544,6 +545,10 @@ Entrée en vigueur
 30.08.2010
 30.08.2010
 
+01.01.2011
+
+01.01.2011
+
 Modifications :
 1. n.t. : 29-30, 33/6-7
 2. n.t. : 48
@@ -562,3 +567,4 @@ a. :16/5-6
 13. n.t. : 12
 14. n. : 34A, 34B, 34C, 34D, 34E;
 n.t. : 20, 28/1, 29, 30, 31, 32/2, 32/3, 33, 34
+15. n.t. : rectification selon 7C/1, B 2 05 (30 (note), 30, 34E/4)
