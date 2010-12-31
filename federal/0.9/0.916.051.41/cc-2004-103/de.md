@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/103"
 title: "Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anlage und Anhängen)"
 lang: "de"
-version: "2003-12-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20031223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20031223-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ der schweizerischen Landwirtschaftspolitik
 Von der Bundesversammlung genehmigt am 11. Dezember 20031
 In Kraft getreten durch Notenaustausch am 23. Dezember 2003
 
-(Stand am 17. Februar 2004)
+(Stand am 1. Januar 2011)
 
 Botschaft des
 Fürstentums Liechtenstein
@@ -40,9 +40,8 @@ Botschaft des Fürstentums Liechtenstein seine Hochachtung und beehrt sich, der
 Botschaft die folgende Angelegenheit zu unterbreiten:
 Unter Hinweis auf die in Liechtenstein aufgrund des Vertrages vom 29. März 19232
 zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (Zollvertrag) anwendbare schweizerische
-Landwirtschaftsgesetzgebung und unter Berücksichtigung insbesondere von Artikel
-4 Absatz 2 des Zollvertrages schlägt das Departement den Abschluss einer Vereinbarung zwischen der Schweiz und dem Fürstentum Liechtenstein zur Regelung der
-Beteiligung Liechtensteins an Massnahmen der schweizerischen Landwirtschaftspolitik wie folgt vor.
+Landwirtschaftsgesetzgebung und unter Berücksichtigung insbesondere von Artikel 4 Absatz 2 des Zollvertrages schlägt das Departement den Abschluss einer
+Vereinbarung zwischen der Schweiz und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Massnahmen der schweizerischen Landwirtschaftspolitik wie folgt vor.
 1. Zweck/Grundsätzliches
 Ziel dieser Vereinbarung ist die Regelung der Beteiligung Liechtensteins an den
 Markt- und Preisstützungsmassnahmen der schweizerischen Agrarpolitik, einschliesslich der einheitlichen Anwendung flankierender Massnahmen zur Sicherung
@@ -98,7 +97,8 @@ Beitragsverfügungen sowie die Weiterleitung an die zuständigen schweizerischen
 
 b)
 
-die Auszahlung allfälliger Beiträge an liechtensteinische Antragsteller erfolgt direkt durch das Bundesamt für Landwirtschaft;
+die Auszahlung allfälliger Beiträge an liechtensteinische Antragsteller
+erfolgt direkt durch das Bundesamt für Landwirtschaft;
 
 c)
 
@@ -131,26 +131,28 @@ die jährlich bewilligten Zahlungskredite des Bundes gemäss Anhang. Die Bemessu
 direkten oder indirekten Förderung der Ausfuhr ausschliesslich schweizerischer
 Erzeugnisse dienen.
 Der Anteil Liechtensteins an den einzelnen Budgetrubriken ist im Anhang aufgeführt.
-2.7 Eigene Massnahmen Liechtensteins
+2.74 Eigene Massnahmen Liechtensteins
 Die Beteiligung Liechtensteins an den schweizerischen Massnahmen schliesst
 zusätzliche liechtensteinische Massnahmen zur Gewährleistung gleicher Wettbewerbsbedingungen nicht aus.
-Im Bereich der Milchwirtschaft ergreift Liechtenstein zusätzliche Stützungsmassnahmen
+Im Bereich der Milchwirtschaft ergreift Liechtenstein zusätzliche nicht mengenmässige Stützungsmassnahmen:
 a)
 
-zur Kompensation substantieller Milchpreisdifferenzen zwischen der Region
-Ostschweiz und Liechtenstein;
+zur Kompensation substantieller Milchpreisdifferenzen zwischen der
+Region Ostschweiz und Liechtenstein;
 
 b)
 
 zur Förderung der Vorwärtsintegration seiner Milchwirtschaft.
 
-Das Förderprogramm gemäss Buchstabe b erstreckt sich über einen Zeitraum von
-längstens sechs Jahren ab dessen Inkraftsetzung. Über eine allfällige Verlängerung
-dieser Massnahme finden rechtzeitig bilaterale Verhandlungen statt.
+Das Förderprogramm gemäss Buchstabe b wird bis Ende 2017 weitergeführt. Eine
+allfällige Verlängerung kann im Einvernehmen beider Vertragsparteien basierend
 
 3
+4
 
 SR 910.1
+Fassung gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
+(AS 2011 6541).
 
 3
 
@@ -158,7 +160,9 @@ SR 910.1
 
 Landwirtschaft
 
-Das Förderprogramm darf nach einer allfälligen Aufhebung der Milchkontingentierung in der Schweiz keine mengenbezogenen Massnahmen, wie beispielsweise Verarbeitungsprämien, beinhalten.
+auf einer Überprüfung von deren Notwendigkeit und von möglichen Wettbewerbsverzerrungen geschehen.5
+Das Förderprogramm darf nach einer allfälligen Aufhebung der Milchkontingentierung in der Schweiz keine mengenbezogenen Massnahmen, wie beispielsweise
+Verarbeitungsprämien, beinhalten.
 2.8 Milchkontingentierung
 Die liechtensteinischen Stützungsmassnahmen und die Befreiung Liechtensteins von
 den exportbezogenen Stützungskosten setzen ein Festhalten an der Kontingentierung
@@ -173,9 +177,28 @@ Organisationen oder öffentliche Verwaltungen gleichgestellt.
 Basis für die Bemessung des auf Liechtenstein jeweils entfallenden Betrages bilden
 die jährlich bewilligten Zahlungskredite des Bundes gemäss Anhang. Das Bundesamt für Landwirtschaft stellt zu diesem Zweck die jeweiligen Budget- und Abrechnungsdaten mit höchstmöglichem Detaillierungsgrad zur Verfügung.
 Der Anteil Liechtensteins an den einzelnen Budgetpositionen ist im Anhang aufgeführt.
-3.3 Verwaltungskostenpauschale
+3.36 Verwaltungskostenpauschale
 Liechtenstein entrichtet im Zusammenhang mit der Umsetzung dieser Vereinbarung
-eine Verwaltungskostenpauschale in der Höhe von 3 % des effektiv von Liechtenstein zu leistenden jährlichen Anteilsbetreffnisses gemäss Ziffern 5.1 und 5.2.
+eine jährliche Verwaltungskostenpauschale, die im Anhang aufgeführt ist.
+Die Höhe der Verwaltungskostenpauschale wird von den zuständigen schweizerischen und liechtensteinischen Behörden periodisch, in der Regel alle vier Jahre,
+überprüft und gemäss dem tatsächlichen Aufwand neu festgelegt. Sie ist durch den
+Austausch diplomatischer Noten zu bestätigen.
+
+5
+6
+
+4
+
+Fassung gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
+(AS 2011 6541).
+Fassung gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
+(AS 2011 6541).
+
+Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik - Vereinb. mit Liechtenstein
+
+0.916.051.41
+
 4. Beteiligung Liechtensteins an bestimmten Einnahmen des Bundesamtes
 für Landwirtschaft
 4.1 Grundsatz
@@ -186,13 +209,6 @@ Basis für die Bemessung des auf Liechtenstein entfallenden Betrages bilden die
 jährlich bewilligten Zahlungskredite des Bundes gemäss Anhang. Das Bundesamt
 für Landwirtschaft stellt zu diesem Zweck die jeweiligen Budget- und Abrechnungsdaten mit höchstmöglichem Detaillierungsgrad zur Verfügung.
 Der Anteil Liechtensteins an den einzelnen Budgetpositionen ist im Anhang aufgeführt.
-4
-
-Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
-Landwirtschaftspolitik - Vereinb. mit Liechtenstein
-
-0.916.051.41
-
 5. Anteilsbetreffnis, Zahlweise
 5.1 Anteilsbetreffnis
 Das auf Liechtenstein entfallende Anteilsbetreffnis am Saldo aus den Ausgaben
@@ -214,6 +230,13 @@ Liechtensteinischen Landesgesetzblatt kundgemacht.
 Budgetrubriken ergeben, werden dem liechtensteinischen Landwirtschaftsamt durch
 das Bundesamt für Landwirtschaft schriftlich mitgeteilt und durch das liechtensteinische Landwirtschaftsamt bestätigt, nachdem über deren Aufnahme in den Anhang
 Einvernehmen erzielt worden ist. Der bereinigte Anhang wird jeweils im Liechtensteinischen Landesgesetzblatt kundgemacht.
+
+5
+
+0.916.051.41
+
+Landwirtschaft
+
 6.3 Konsultationen
 Vorlagen zur Änderung von schweizerischen Rechtsvorschriften, die gemäss dieser
 Vereinbarung anwendbar sind und auf deren Grundlage sich Liechtenstein beteiligt,
@@ -224,13 +247,6 @@ Liechtensteinische Vorlagen in diesem Bereich werden der Schweiz zur Stellungnah
 Liechtenstein wird sich grundsätzlich auch an zukünftigen Massnahmen der schweizerischen Landwirtschaftspolitik beteiligen. Die Vertragsparteien kommen überein,
 im Rahmen der Entwicklung der schweizerischen Landwirtschaftspolitik die Art und
 den Umfang einer allfälligen liechtensteinischen Beteiligung periodisch zu prüfen.
-
-5
-
-0.916.051.41
-
-Landwirtschaft
-
 7.2 Informationsaustausch
 Die Vertragsparteien pflegen im Zusammenhang mit den Bestimmungen des vorliegenden Notenaustausches einen regelmässigen Informationsaustausch, namentlich
 bezüglich der Ergreifung jeweils eigener Massnahmen im Bereich der Vorwärtsintegration.
@@ -250,6 +266,14 @@ Die Vereinbarung wird ab dem 1. Februar 2003 vorläufig angewendet. Sie tritt in
 Kraft, sobald sich die Vertragsparteien den Abschluss der für das Inkrafttreten
 erforderlichen innerstaatlichen Verfahren mitgeteilt haben.
 Gerne benützt das Departement auch diesen Anlass, um die Botschaft des Fürstentums Liechtenstein seiner ausgezeichneten Hochachtung zu versichern.»
+
+6
+
+Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik - Vereinb. mit Liechtenstein
+
+0.916.051.41
+
 Die Botschaft des Fürstentums Liechtenstein beehrt sich, dem Eidgenössischen
 Departement für auswärtige Angelegenheiten die Zustimmung der Regierung des
 Fürstentums Liechtenstein bekannt zu geben. Die Note des Eidgenössischen Departements für auswärtige Angelegenheiten und die vorliegende Antwortnote bilden
@@ -260,12 +284,11 @@ Verfahren mitgeteilt haben.
 Gerne benützt die Botschaft des Fürstentums Liechtenstein auch diesen Anlass, um
 das Eidgenössische Departement für auswärtige Angelegenheiten ihrer ausgezeichneten Hochachtung zu versichern.
 
-6
-
-Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
-Landwirtschaftspolitik - Vereinb. mit Liechtenstein
+7
 
 0.916.051.41
+
+Landwirtschaft
 
 Anlage
 SR Nr.
@@ -354,11 +377,12 @@ Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)
 
 anwendbar sind Art. 7–13
 
-7
+8
+
+Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik - Vereinb. mit Liechtenstein
 
 0.916.051.41
-
-Landwirtschaft
 
 SR Nr.
 
@@ -414,25 +438,25 @@ anwendbar sind Art. 13, 13a und 15
 
 Bundesgesetz vom 29. April 1998 über die
 Landwirtschaft (Landwirtschaftsgesetz, LwG)
+
+1998 3033
+2001 1539
+
 anwendbar sind Art. 12, 38–40, 166 Abs. 1 und 2,
 168–171, 173 Abs. 1 Bst. c, d, e und o, Abs. 2, Abs. 3
 Bst. b, Abs. 4 und 5, Art. 174–176, 178 Abs. 1–3, 180,
 181 Abs. 1 und 2, 183 und 187 Abs. 2 und 3
 
-8
-
-1998 3033
-2001 1539
-
-Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
-Landwirtschaftspolitik - Vereinb. mit Liechtenstein
+9
 
 0.916.051.41
 
-Anhang
+Landwirtschaft
+
+Anhang7
 Rubrik/Bezeichnung
 
-Liechtensteinischer
+Liechten-steinischer
 Beteiligungsansatz
 in Prozent
 
@@ -493,15 +517,21 @@ Viehwirtschaft
 100
 40
 
-9
+7
+
+10
+
+Bereinigt gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
+(AS 2011 6541).
+
+Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik - Vereinb. mit Liechtenstein
 
 0.916.051.41
 
-Landwirtschaft
-
 Rubrik/Bezeichnung
 
-Liechtensteinischer
+Liechten-steinischer
 Beteiligungsansatz
 in Prozent
 
@@ -535,4 +565,18 @@ Einnahmen
 84
 100
 
-10
+Verwaltungskostenpauschale gemäss Ziff. 3.3 der Vereinbarung
+Die von Liechtenstein im Zusammenhang mit der Umsetzung dieser Vereinbarung
+zu entrichtende jährliche Verwaltungskostenpauschale beträgt ab dem Kalenderjahr
+2012 50 000 Franken.
+Die nächste Überprüfung der Verwaltungskostenpauschale durch die zuständigen
+schweizerischen und liechtensteinischen Behörden wird für das Kalenderjahr 2016
+erfolgen.
+
+11
+
+0.916.051.41
+
+12
+
+Landwirtschaft
