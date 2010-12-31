@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "652.31.1"
 title: "RÈGLEMENT concernant la perception de l'impôt cantonal sur les chiens"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c5e57112-5761-4466-a387-190f93f382b8/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f1f9ba8a-eed9-4f1a-811a-f393c18f7574/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19058"
 format: "portal-html"
 ---
@@ -108,13 +108,13 @@ arrête
 
 <sup>1</sup> Les organes de la Police cantonale et des polices communales sont chargés de veiller à l'application du présent règlement.
 
-###### Art. 14 Voie de recours[^7]
+###### Art. 14 Réclamation[^7]
 
-<sup>1</sup> Le contribuable peut recourir au Département des finances contre les décisions prises en application du présent règlement.
+<sup>1</sup> Le contribuable peut former une réclamation contre les décisions prises en application du présent règlement.
 
-<sup>2</sup> Le recours, écrit et motivé, doit être déposé dans les trente jours dès la notification de la décision.
+<sup>2</sup> Les articles 185 à 188 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^8] sont applicables.
 
-<sup>3</sup> La décision du Département des finances est définitive.
+<sup>3</sup> …
 
 ###### Art. 15 Terme général d'échéance
 
