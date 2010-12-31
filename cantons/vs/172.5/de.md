@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.5"
 title: "Gesetz über die staatlichen Vorsorgeeinrichtungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/98871/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/98873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19356"
 format: "pdf"
 ---
@@ -276,12 +276,10 @@ der finanziellen Möglichkeiten der PKWAL. 15
 Art. 15
 Ordentliches Rücktrittsalter
 1
-Das ordentliche Rücktrittsalter wird für alle Versicherten auf 62 Jahre festgelegt, mit Ausnahme des Personals der Strafanstalten und der Kantonspolizei,
-der Strafuntersuchungsrichter und der Jugendrichter, deren Rücktrittsalter auf
-60 Jahre festgelegt wird.
+Das ordentliche Rücktrittsalter wird für alle Versicherten auf 62 Jahre festgelegt. Davon ausgenommen bleibt das Personal der Strafanstalten und der Kantonspolizei, für welches das Rücktrittsalter auf 60 Jahre festgelegt wird.16
 2
 Die Modalitäten des flexiblen Rücktritts werden im Grundreglement der
-PKWAL geregelt.16
+PKWAL geregelt.17
 Art. 16
 Versicherungsjahre
 Die Zahl der vollständigen Versicherungsjahre beträgt 40 bei einem ordentlichen Rücktrittsalter von 62 Jahren und 37.5 bei einem ordentlichen Rücktrittsalter von 60 Jahren.
@@ -290,9 +288,8 @@ Beiträge der Arbeitgeber
 1
 Die ordentlichen Beitragssätze der Arbeitgeber werden wie folgt festgelegt:
 a) ordentliches Rücktrittsalter von 62 Jahren: 11.7 Prozent bzw. 11.1 Prozent
-für die Magistraten der Justiz und der Staatsanwaltschaft;
-b) ordentliches Rücktrittsalter von 60 Jahren: 13.3 Prozent bzw. 12.7 Prozent
-für die Magistraten der Justiz.
+für die Kantonsrichter und den Generalstaatsanwalt;
+b) ordentliches Rücktrittsalter von 60 Jahren: 13.3 Prozent.18
 2
 Die angeschlossenen Institutionen entrichten einen zusätzlichen Beitrag von
 1.5 Prozent des beitragspflichtigen Gehaltes als Beitrag zur Sanierung. Von
@@ -301,25 +298,29 @@ Art. 18
 Beiträge der Versicherten
 Die Beitragssätze der Versicherten werden wie folgt festgelegt.
 a) ordentliches Rücktrittsalter von 62 Jahren: 8.8 Prozent bzw. 8.4 Prozent für
-die Magistraten der Justiz und der Staatsanwaltschaft;
-b) ordentliches Rücktrittsalter von 60 Jahren: 9.8 Prozent bzw. 9.4 Prozent für
-die Magistraten der Justiz.
-
+die Kantonsrichter und den Generalstaatsanwalt;
 15
 
 Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
 (Abl. Nr. 38/2009; 53/2009)
 16
+Fassung gemäss Art. 16 Ziff. 2 des Gesetzes betreffend die Gehälter der Gerichtsbehörden und der Vertreter der Staatsanwaltschaft vom 10. Sept. 2010. In Kraft seit 1. Jan.
+2011. (Abl. Nr. 38 und 52/2010)
+17
 Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
 (Abl. Nr. 38/2009; 53/2009)
+18
+Fassung gemäss Art. 16 Ziff. 2 des Gesetzes betreffend die Gehälter der Gerichtsbehörden und der Vertreter der Staatsanwaltschaft vom 10. Sept. 2010. In Kraft seit 1. Jan.
+2011. (Abl. Nr. 38 und 52/2010)
 
 172.5
--7Art. 19
+-7b) ordentliches Rücktrittsalter von 60 Jahren: 9.8 Prozent.19
+Art. 19
 Beitragsnachzahlung
 1
 Bei einer Erhöhung des versicherten Gehalts, die im Zusammenhang mit
 einer Beförderung oder einem Lohnklassenwechsel steht, erhebt die PKWAL
-beim Arbeitgeber und beim Arbeitnehmer eine Beitragsnachzahlung entsprechend den ihr entstandenen Kosten.17
+beim Arbeitgeber und beim Arbeitnehmer eine Beitragsnachzahlung entsprechend den ihr entstandenen Kosten.20
 2
 Dieser Beitrag wird zwischen Arbeitgeber und Versicherten im gleichen
 Verhältnis aufgeteilt wie die ordentlichen Beiträge.
@@ -337,7 +338,7 @@ Prozent durch den Arbeitgeber und 50 Prozent durch den Versicherten sichergestel
 4. Kapitel: Organisation, Kontrolle und Aufsicht
 Art. 21
 Organe
-Die jeweiligen Organe der PKWAL sind: 18
+Die jeweiligen Organe der PKWAL sind: 21
 a) der Vorstand;
 b) die Delegiertenversammlung;
 c) die Direktion;
@@ -345,7 +346,7 @@ d) das Kontrollorgan.
 Art. 22
 Vorstand a) Zusammensetzung und Wahl
 1
-Der Vorstand wird in paritätischer Weise aus zehn Mitgliedern gebildet.19
+Der Vorstand wird in paritätischer Weise aus zehn Mitgliedern gebildet.22
 2
 Die Mitglieder müssen über die notwendigen Kenntnisse und Kompetenzen
 verfügen. Zudem gewährleistet die Kasse im Sinne von Artikel 51 Absatz 6
@@ -354,24 +355,27 @@ BVG ihre Erst- und Weiterbildung.
 Die Dauer des Mandates beträgt vier Jahre. Das Mandat von Mitgliedern, die
 im Verlaufe einer Periode gewählt werden, läuft bis zum Ende dieser Periode.
 4
-Der Vorstand konstituiert sich selbst und wählt insbesondere seinen Präsidenten. Er kann sich von Experten verbeiständen lassen und Kommissionen
-einsetzen, deren Mitglieder nicht dem Vorstand angehören müssen.
-Art. 23
-b) Aufgaben und Befugnisse
-Der Vorstand übt die Oberleitung sowie die Aufsicht und die Kontrolle der
-17
+Der Vorstand konstituiert sich selbst und wählt insbesondere seinen Präsi19
 
+Fassung gemäss Art. 16 Ziff. 2 des Gesetzes betreffend die Gehälter der Gerichtsbehörden und der Vertreter der Staatsanwaltschaft vom 10. Sept. 2010. In Kraft seit 1. Jan.
+2011. (Abl. Nr. 38 und 52/2010)
+20
 Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
 (Abl. Nr. 38/2009; 53/2009)
-18
+21
 Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
 (Abl. Nr. 38/2009; 53/2009)
-19
+22
 Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
 (Abl. Nr. 38/2009; 53/2009)
 
 172.5
--8Geschäftsführung aus. Er hat im Übrigen folgende unübertragbare Aufgaben:
+-8denten. Er kann sich von Experten verbeiständen lassen und Kommissionen
+einsetzen, deren Mitglieder nicht dem Vorstand angehören müssen.
+Art. 23
+b) Aufgaben und Befugnisse
+Der Vorstand übt die Oberleitung sowie die Aufsicht und die Kontrolle der
+Geschäftsführung aus. Er hat im Übrigen folgende unübertragbare Aufgaben:
 a) Ernennung der Direktion;
 b) Bezeichnung des anerkannten Experten für berufliche Vorsorge;
 c) Annahme des Jahresberichtes und der Jahresrechnung;
@@ -419,13 +423,13 @@ Die Direktion und das Personal werden gemäss den Bestimmungen des Obligationenr
 ihrer jeweiligen Kasse versichert.
 3
 Ein Reglement legt die anderen Aufgaben und Befugnisse der Direktion fest.
-Art. 27
+
+172.5
+-9Art. 27
 Kontrollorgan
 Das kantonale Finanzinspektorat amtet als Kontrollorgan, das beauftragt ist,
 die Geschäftsführung, die Buchhaltung und die Vermögensanlage zu überprüfen.
-
-172.5
--9Art. 28
+Art. 28
 Experte
 Ein anerkannter Experte für berufliche Vorsorge, der vom Vorstand bezeichnet wird, nimmt die periodische Überprüfung im Sinne der Bestimmungen des
 BVG vor.
@@ -467,13 +471,13 @@ im ordentlichen Voranschlag 2007 des Staates enthalten sind.
 Art. 32
 Besondere Kompetenzen des Staatsrates
 Der Staatsrat ist zum vorübergehenden Erlass der nötigen Bestimmungen für
-die Tätigkeit der Kassen zuständig, bis die Reglemente gemäss dem ordentlichen, im vorliegenden Gesetz vorgesehenen Verfahren genehmigt sind.
+
+172.5
+- 10 die Tätigkeit der Kassen zuständig, bis die Reglemente gemäss dem ordentlichen, im vorliegenden Gesetz vorgesehenen Verfahren genehmigt sind.
 Art. 33
 Organe
 Die zum Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes amtierenden
-
-172.5
-- 10 Organe der Kassen bleiben bis zu ihrer Erneuerung im Rahmen der neuen
+Organe der Kassen bleiben bis zu ihrer Erneuerung im Rahmen der neuen
 Bestimmungen im Amt, höchstens jedoch während eines Jahres.
 Art. 34
 
@@ -481,7 +485,7 @@ Erhöhung des ordentlichen Rücktrittalters und Änderung
 betreffend AHV-Überbrückungsrente
 1
 Die Grundreglemente der alten Kassen sehen gemäss den nachfolgend genannten Grundsätzen eine Übergangsregelung zur Erhöhung des ordentlichen
-Rücktrittsalters und zur Änderung im Zusammenhang mit der AHVÜberbrückungsrente vor. 20
+Rücktrittsalters und zur Änderung im Zusammenhang mit der AHVÜberbrückungsrente vor. 23
 2
 Die Übergangsmassnahmen werden den Begünstigten während einer Zeitspanne von fünf Jahren ab Inkrafttreten des vorliegenden Gesetzes gewährt.
 Sie betreffen die Erhöhung des ordentlichen Rücktrittsalters und die Änderungen betreffend die AHV-Überbrückungsrente.
@@ -502,39 +506,36 @@ Anpassung der Renten an die Teuerung
 Während fünf Jahren ab Inkrafttreten des vorliegenden Gesetzes werden die
 Renten bis zu einem Maximum von zwei Prozent pro Jahr und sechs Prozent
 insgesamt eingefroren (keine Anpassung an die Teuerung).
-Art. 37 21
-Art. 38 22
-Art. 39
+Art. 37 24
+Art. 38 25
+
+23
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+24
+Aufgehoben durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+25
+Aufgehoben durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+
+172.5
+- 11 Art. 39
 Leistungsprimat – Beitragsprimat
 1
 Nach Inkrafttreten des vorliegenden Gesetzes prüfen die alten Kassen bzw.
 die PKWAL in Zusammenarbeit mit den zuständigen Dienststellen des Staates
-Wallis den Wechsel vom Leistungsprimat zum Beitragsprimat.23
-20
-
-Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
-(Abl. Nr. 38/2009; 53/2009)
-21
-Aufgehoben durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
-(Abl. Nr. 38/2009; 53/2009)
-22
-Aufgehoben durch Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
-(Abl. Nr. 38/2009; 53/2009)
-23
-Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
-(Abl. Nr. 38/2009; 53/2009)
-
-172.5
-- 11 2
-
+Wallis den Wechsel vom Leistungsprimat zum Beitragsprimat.26
+2
 Der Übergang vom Leistungs- zum Beitragsprimat muss bis spätestens
 1. Januar 2012 abgeschlossen sein.
 3
 Die Grundsätze und Modalitäten bezüglich des Übergangs vom Leistungszum Beitragsprimat werden in einer neuen Gesetzgebung festgelegt.
-Art. 40 24 Änderung der Beiträge
+Art. 40 27 Änderung der Beiträge
 Nach dem 1. Januar 2010 kann die PKWAL die Beitragssätze der Versicherten und des Arbeitgebers durch reglementarische Änderungen, die dem Staatsrat zur Genehmigung zu unterbreiten sind, abändern, wenn die Entwicklung
 der finanziellen Situation dies ermöglicht oder erfordert.
-Art. 41 25 Andere Massnahmen
+Art. 41 28 Andere Massnahmen
 Ab 2010 prüft die PKWAL in Zusammenarbeit mit den zuständigen Dienststellen des Staates Wallis, ob es in Anbetracht der Entwicklung der erwähnten
 Kasse, der Finanzmärkte und der Bundesgesetzgebung zweckmässig oder
 notwendig ist, ergänzende Massnahmen vorzuschlagen oder zu beschliessen.
@@ -554,7 +555,19 @@ Die Magistraten der Justiz und der Staatsanwaltschaft sowie der Staatskanzler si
 (VPSW) angeschlossen und ihren Bestimmungen unterworfen.
 b) Das Gesetz über das Dienstverhältnis der Beamten und Angestellten des
 Staates Wallis vom 11. Mai 1983 wird wie folgt geändert:
-Art. 29
+26
+
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+27
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+28
+Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
+(Abl. Nr. 38/2009; 53/2009)
+
+172.5
+- 12 Art. 29
 Aufnahme in die Vorsorgekasse – Krankenkasse
 1
 Unter Vorbehalt der gesetzlichen Spezialbestimmungen ist der Beamte
@@ -562,19 +575,8 @@ gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der
 Vorsorgekasse für das Personal des Staates Wallis (VPSW) versichert.
 2
 Aufgehoben.
-24
-
-Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
-(Abl. Nr. 38/2009; 53/2009)
-25
-Fassung gemäss Ziff. I der Änderung vom 20. Sept. 2009, in Kraft seit 1. Jan. 2010
-(Abl. Nr. 38/2009; 53/2009)
-
-172.5
-- 12 3
-
+3
 Aufgehoben.
-
 Art. 32
 Rücktritt aus Alters- und Gesundheitsgründen
 1
@@ -615,16 +617,17 @@ Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
 Der Staatsrat legt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes
 fest, nachdem er für die VPSW die Einhaltung der zwingenden Bestimmungen des Bundesrechts im Zusammenhang mit der Anpassung der rechtlichen
-Strukturen der juristischen Personen überprüft hat. Er kann eine rückwirkende
-Inkraftsetzung der Bestimmungen zum Spezialfonds zur Finanzierung sowie –
-jedoch in beschränkter Weise – eine rückwirkende Inkraftsetzung der übrigen
-Bestimmungen vorsehen. 26
-26
-
-In Kraft seit 1. Jan. 2007 (GS/VS 2007, 435)
 
 172.5
-- 13 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 12. Oktober
+- 13 Strukturen der juristischen Personen überprüft hat. Er kann eine rückwirkende
+Inkraftsetzung der Bestimmungen zum Spezialfonds zur Finanzierung sowie –
+jedoch in beschränkter Weise – eine rückwirkende Inkraftsetzung der übrigen
+Bestimmungen vorsehen. 29
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 12. Oktober
 2006.
 Der Präsident des Grossen Rates: Albert Bétrisey
 Der Chef des Parlamentsdienstes: Claude Bumann
+
+29
+
+In Kraft seit 1. Jan. 2007 (GS/VS 2007, 435)

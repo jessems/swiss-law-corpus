@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.5"
 title: "Gesetz über die staatlichen Vorsorgeeinrichtungen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/98871/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/98873/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19356"
 format: "pdf"
 ---
@@ -104,7 +104,7 @@ passage et les rachats, par les libéralités ainsi que par le rendement des pla
 Introduit par le ch. I de la modification du 10 sept. 2009, en vigueur depuis le 1 er janv.
 2010 (BO No 38/2009; 53/2009)
 3
-Nouv elle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis le
 1 er janv. 2010 (BO No 38/2009; 53/2009)
 4
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis le
@@ -214,7 +214,7 @@ Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur d
 Introduit par le ch. I de la modification du 10 sept. 2009, en vigueur depuis le 1 er janv.
 2010 (BO No 38/2009; 53/2009)
 11
-Nouv elle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
+Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
 
 172.5
@@ -275,12 +275,11 @@ L'adaptation au renchérissement des rentes en cours intervient dans les limites
 Art. 15
 Age ordinaire de la retraite
 1
-L'âge ordinaire de la retraite est fixé à 62 ans pour tous les assurés, à l'exception du personnel des établissements pénitentiaires et de la police cantonale,
-des juges d'instruction pénale, et des juges des mineurs, pour lesquels l'âge de
-la retraite est fixé à 60 ans.
+L'âge ordinaire de la retraite est fixé à 62 ans pour tous les assurés, à l'exception du personnel des établis sements pénitentiaires et de la police cantonale,
+pour lequel l'âge de la retraite est fixé à 60 ans. 16
 2
 Les modalités de la retraite flexible sont fixées dans le règlement de base de
-CPVAL.16
+CPVAL.17
 Art. 16
 Années d'assurance
 Le nombre complet d'années d'assurance est de 40 pour un âge ordinaire de
@@ -289,9 +288,8 @@ Art. 17 Cotisations des employeurs
 1
 Les taux des cotisations ordinaires des employeurs sont fixés comme suit:
 a) âge ordinaire de retraite de 62 ans: 11,7 pour cent, respectivement 11,1
-pour cent pour les magistrats de l'ordre judiciaire et du ministère public;
-b) âge ordinaire de retraite de 60 ans: 13,3 pour cent, respectivement 12,7
-pour cent pour les magistrats de l'ordre judiciaire.
+pour cent pour les juges cantonaux et le procureur général;
+b) âge ordinaire de retraite de 60 ans: 13,3 pour cent.18
 2
 S'y ajoute, pour les institutions affiliées, une cotisation supplémentaire de 1,5
 pour cent du traitement cotisant au titre de contribution d'assainissement. Sont
@@ -300,30 +298,36 @@ Art. 18
 Cotisations des assurés
 Les taux des cotisations des assurés sont fixés comme suit:
 a) âge ordinaire de retraite de 62 ans: 8,8 pour cent, respectivement 8,4 pour
-cent pour les magistrats de l'ordre judiciaire et du ministère public;
-b) âge ordinaire de retraite de 60 ans: 9,8 pour cent, respectivement 9,4 pour
-cent pour les magistrats de l'ordre judiciaire.
+cent pour les juges cantonaux et le procureur général;
+b) âge ordinaire de retraite de 60 ans: 9,8 pour cent.19
 Art. 19
 Cotisations de rappel
 1
 En cas d'augmentation du traitement assuré liée à une promotion de carrière
-ou à un changement de classe, CPVAL perçoit auprès de l'employeur et de
-l'employé une cotisation de rappel correspondant au coût engendré pour ellemême par cette augmentation. 17
-
 15
 
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
 16
-Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
-le 1er janv. 2010 (BO No 38/2009; 53/2009)
+Nouvelle teneur selon l’art. 16 ch. 2 de la loi concernant le traitement des autorités
+judiciaires et des représentants du ministère public du 10 sept. 2010. En vigueur depuis
+le 1er janv. 2011. (BO Nos 38 et 52/2010)
 17
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
+18
+Nouvelle teneur selon l’art. 16 ch. 2 de la loi concernant le traitement des autorités
+judiciaires et des représentants du ministère public du 10 sept. 2010. En vigueur depuis
+le 1er janv. 2011. (BO Nos 38 et 52/2010)
+19
+Nouvelle teneur selon l’art. 16 ch. 2 de la loi concernant le traitement des autorités
+judiciaires et des représentants du ministère public du 10 sept. 2010. En vigueur depuis
+le 1er janv. 2011. (BO Nos 38 et 52/2010)
 
 172.5
--72
-
+-7ou à un changement de classe, CPVAL perçoit auprès de l'employeur et de
+l'employé une cotisation de rappel correspondant au coût engendré pour ellemême par cette augmentation. 20
+2
 Cette cotisation est répartie entre l'employeur et l'assuré selon la même proportion que celle concernant les cotisations ordinaires.
 Art. 20
 Rente pont AVS
@@ -337,7 +341,7 @@ pour cent par l'employeur et de 50 pour cent par l'assuré.
 Chapitre 4: Organisation, contrôle et surveillance
 Art. 21
 Organes
-Les organes de CPVAL sont: 18
+Les organes de CPVAL sont: 21
 a) le comité;
 b) l'assemblée des délégués;
 c) la direction;
@@ -345,7 +349,7 @@ d) l'organe de contrôle.
 Art. 22
 Comité a) Composition et constitution
 1
-Le comité est composé de manière paritaire de dix membres. 19
+Le comité est composé de manière paritaire de dix membres. 22
 2
 Ces membres doivent disposer des connaissances et compétences nécessaires. De plus, la caisse garantit la formation initiale et continue de ceux-ci
 conformément à l'article 51 alinéa 6 LPP.
@@ -362,20 +366,23 @@ la gestion. Il a, par ailleurs, les tâches inaliénables suivantes:
 a) nomination de la direction;
 b) désignation de l'expert agréé en matière de prévoyance professionnelle;
 c) adoption du rapport et des comptes annuels;
-d) édiction des règlements sous réserve des compétences du Conseil d'Etat;
-e) engagement, décision, proposition de mesures permettant de respecter les
-objectifs, sous réserve des compétences du Conseil d'Etat;
-f) conclusion, résiliation des contrats d'affiliation, sous réserve des compétences du Conseil d'Etat.
-18
+20
 
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
-19
+21
+Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
+le 1er janv. 2010 (BO No 38/2009; 53/2009)
+22
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
 
 172.5
--8Art. 24
+-8d) édiction des règlements sous réserve des compétences du Conseil d'Etat;
+e) engagement, décision, proposition de mesures permettant de respecter les
+objectifs, sous réserve des compétences du Conseil d'Etat;
+f) conclusion, résiliation des contrats d'affiliation, sous réserve des compétences du Conseil d'Etat.
+Art. 24
 Assemblée des délégués a) Composition et élection
 1
 L'assemblée des délégués se compose des représentants des assurés (actifs et
@@ -423,15 +430,16 @@ Surveillance et autres compétences du Conseil d'Etat
 1
 En sus de la surveillance exercée par l'autorité de surveillance LPP, les caisses sont soumises à la surveillance du Conseil d'Etat qui exerce celle-ci par le
 département en charge des finances.
-2
+
+172.5
+-92
+
 Le Conseil d'Etat est compétent notamment pour:
 a) approuver le règlement de base et le règlement concernant l'assemblée des
 délégués ainsi que les modifications de ces textes;
 b) désigner les représentants de l'Etat au sein du comité;
 c) donner des instructions aux représentants précités, dans le cadre des limites
-
-172.5
--9posées par la présente loi et la législation fédérale en matière de prévoyance professionnelle;
+posées par la présente loi et la législation fédérale en matière de prévoyance professionnelle;
 d) surveiller le respect de l'équilibre financier ainsi que des objectifs et des
 mesures fixés par la présente loi;
 e) approuver la conclusion, la modification et la résiliation des contrats d'affiliation;
@@ -469,21 +477,21 @@ Elévation de l'âge ordinaire de la retraite et modification
 concernant le pont AVS
 1
 Les règlements de base des anciennes caisses prévoient un régime transitoire
-concernant l'augmentation de l'âge ordinaire de20la retraite et la modification du
+concernant l'augmentation de l'âge ordinaire de23la retraite et la modification du
 pont AVS selon les principes exposés ci-après.
-2
-Les mesures transitoires sont octroyées aux bénéficiaires durant une période
-de cinq ans dès l'entrée en vigueur de la présente loi. Elles concernent
-l’augmentation de l’âge ordinaire de la retraite et les modifications du pont
-AVS.
-20
+23
 
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
 
 172.5
-- 10 3
+- 10 2
 
+Les mesures transitoires sont octroyées aux bénéficiaires durant une période
+de cinq ans dès l'entrée en vigueur de la présente loi. Elles concernent
+l’augmentation de l’âge ordinaire de la retraite et les modifications du pont
+AVS.
+3
 S’agissant de l’augmentation de l’âge ordinaire de la retraite, le régime transitoire sera basé sur une réduction progressive des prestations en fonction de
 l’année de prise de retraite en cas de retraite anticipée.
 4
@@ -498,40 +506,39 @@ Art. 36
 Adaptation des rentes au renchérissement
 Durant les cinq années suivant l'entrée en vigueur de la présente loi, il est procédé à un gel des rentes (non adaptation au renchérissement), à concurrence
 d'un maximum de deux pour cent par année et de six pour cent au total.
-Art. 37 21
-Art. 38 22
+Art. 37 24
+Art. 38 25
 Art. 39
 Primauté des prestations – Primauté des cotisations
 1
 Dès l'entrée en vigueur de la présente loi, les anciennes caisses, respectivement CPVAL, en collaboration avec les services compétents de l'Etat du Valais, entreprennent des études en vue du passage du système de la primauté
-des prestations à celui de la primauté des cotisations.23
+des prestations à celui de la primauté des cotisations.26
 2
 Le passage du système de la primauté des prestations à celui de la primauté
 des cotisations doit être réalisé au plus tard le 1er janvier 2012.
 3
 Les principes et les modalités du passage à la primauté des cotisations seront
 fixés dans une nouvelle législation.
-Art. 40 24 Modification des cotisations
+Art. 40 27 Modification des cotisations
 A partir du 1er janvier 2010, CPVAL, par modifications réglementaires soumises à l'approbation du Conseil d'Etat, peut modifier les taux de cotisations des
-assurés et des employeurs si l'évolution de la situation financière le permet ou
-l'exige.
-
-21
+24
 
 Abrogé par le ch. I de la modification du 10 sept. 2009, en vigueur depuis le 1 er janv.
 2010 (BO No 38/2009; 53/2009)
-22
+25
 Abrogé par le ch. I de la modification du 10 sept. 2009, en vigueur depuis le 1 er janv.
 2010 (BO No 38/2009; 53/2009)
-23
+26
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
-24
+27
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
 
 172.5
-- 11 Art. 41 25 Autres mesures
+- 11 assurés et des employeurs si l'évolution de la situation financière le permet ou
+l'exige.
+Art. 41 28 Autres mesures
 Dès 2010, CPVAL, en collaboration avec les services compétents de l'Etat du
 Valais, examine, au regard de l'évolution de la situation de ladite caisse, de
 celle des marchés financiers et de la législation fédérale, s'il s'avère utile ou
@@ -542,7 +549,7 @@ Sont garantis à titre de droits acquis la fortune déjà accumulée à des fins
 prévoyance et le taux de rente au jour de l'entrée en vigueur de la présente loi,
 ainsi que le droit aux prestations dont les conditions sont déjà réalisées.
 Art. 43
-Modifications
+M odifications
 a) La loi sur la prévoyance professionnelle des magistrats de l'ordre exécutif,
 judiciaire et du ministère public du 23 juin 1999 est modifiée comme suit:
 Art. 2, al. 1
@@ -575,15 +582,15 @@ Le Conseil d'Etat peut résilier les rapports de service d'un fonctionnaire
 atteint d'une incapacité durable d'exercer sa fonction. Demeurent réservées
 les dispositions régissant la caisse de prévoyance du personnel de l'Etat du
 Valais.
-c) La loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais du 12 novembre 1982 est modifiée comme suit:
 
-25
+28
 
 Nouvelle teneur selon le ch. I de la modification du 10 sept. 2009, en vigueur depuis
 le 1er janv. 2010 (BO No 38/2009; 53/2009)
 
 172.5
-- 12 Art. 17
+- 12 c) La loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais du 12 novembre 1982 est modifiée comme suit:
+Art. 17
 
 Droit au traitement du personnel retraité appelé en remplacement
 
@@ -616,12 +623,12 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi, après vérific
 concernant l'adaptation des structures juridiques des personnes morales. Il
 peut prévoir un effet rétroactif pour l’entrée en vigueur des dispositions
 concernant le fonds spécial de financement et également, mais de manière
-plus limitée, un effet rétroactif pour l’entrée en vigueur des autres dispositions.26
+plus limitée, un effet rétroactif pour l’entrée en vigueur des autres dispositions.29
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 12
 octobre 2006.
 Le président du Grand Conseil: Albert Bétrisey
 Le chef du Service parlementaire: Claude Bumann
 
-26
+29
 
 Entrée en vigueur le 1 er janv. 2007 selon l’arrêté du 7 févr. 2007 (RO/VS 2007, 423)
