@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Beschluss über die Planung und die Anwendung der Informatik in der Kantonsverwaltung, im Unterrichtswesen und in den kantonalen Anstalten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/22779/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -29,8 +29,7 @@ und «Informatikplan» genannt. Andererseits müssen im Hinblick auf die
 neuen Anforderungen die Rollen des Rechenzentrums als auch der
 Konsultativ-Kommission neu definiert werden.
 Die Bestimmungen des vorliegenden Beschlusses gelten ebenfalls für die
-so genannte Büroautomatisierung (Informatik im Bereich der
-Bürotätigkeit)
+so genannte Büroautomatisierung (Informatik im Bereich der Bürotätigkeit)
 und
 Telematik
 (Telekommunikation
@@ -43,10 +42,10 @@ Art. 1
 Ziel und Objekt
 1 Dieser Beschluss hat zum Ziel, durch die Schaffung von besonderen
 Organen und die Festlegung von geeigneten Instrumenten eine rationelle
-Planung und Anwendung der Informatik in der Kantonsverwaltung und
-den kantonalen Anstalten zu sichern.
-2 Unter Informatik sind hierbei die eigentliche Datenverarbeitung sowie
-die Büroautomatisierung und die Telematik zu verstehen.
+Planung und Anwendung der Informatik in der Kantonsverwaltung und den
+kantonalen Anstalten zu sichern.
+2 Unter Informatik sind hierbei die eigentliche Datenverarbeitung sowie die
+Büroautomatisierung und die Telematik zu verstehen.
 
 1
 
@@ -83,9 +82,9 @@ Bestimmungen über die Sicherheit der Personendaten zuständig ist;
 f) es sorgt für die Ausbildung, Beratung und Unterstützung des Personals
 der kantonalen Anstalten und Dienststellen und stellt die nötigen
 Richtlinien und Anleitungen zur Verfügung;
-g) es sorgt für die Koordination sowohl innerhalb der Verwaltung als
-auch im Umgang mit dem Bund, den Kantonen, den Gemeinden und
-anderen öffentlichen oder privaten Organen.
+g) es sorgt für die Koordination sowohl innerhalb der Verwaltung als auch
+im Umgang mit dem Bund, den Kantonen, den Gemeinden und anderen
+öffentlichen oder privaten Organen.
 2 Diese Aufgaben erfüllt das Amt in enger Zusammenarbeit mit den
 Direktionen, Anstalten, Dienststellen und Schulen. Diese übermitteln ihm
 ungeachtet ihrer eigenen Kompetenzen und Planungs- und
@@ -151,6 +150,7 @@ Unterrichtswesen.
 werden. Der Direktor des Amtes und der Leiter der Fachstelle fri-tic sind
 aufgrund ihrer Funktion Mitglied, der Leiter der Fachstelle allerdings mit
 beratender Stimme. Das Sekretariat wird von der Fachstelle fri-tic besorgt.
+
 3
 
 Staatsverwaltung, Planung und Anwendung der Informatik – B
@@ -174,11 +174,11 @@ in
 ihren
 direktionsübergreifenden
 Koordinationsaufgaben unterstützen;
-c) Stellung nehmen zu den Berichten der Schulen der Sekundarstufe 2,
-der Berufsschulen, der Lehrwerkstätten und der Praktikumsschulen,
-der Bildungszentren des Landwirtschaftlichen Instituts des Kantons
-Freiburg, der Pädagogischen Hochschule und des Konservatoriums
-über Bedürfnisse und künftige Projekte;
+c) Stellung nehmen zu den Berichten der Schulen der Sekundarstufe 2, der
+Berufsschulen, der Lehrwerkstätten und der Praktikumsschulen, der
+Bildungszentren des Landwirtschaftlichen Instituts des Kantons
+Freiburg, der Pädagogischen Hochschule und des Konservatoriums über
+Bedürfnisse und künftige Projekte;
 d) die Voranschläge für die Informatik an den Schulen prüfen und dazu
 Stellung nehmen.
 Art. 5b
@@ -191,10 +191,9 @@ zugewiesenes ständiges Organ, das die organisatorische und technische
 Informatikstrategie der Schulen definiert.
 1bis Das Amt und die Kommission für Informatik im Unterrichtswesen
 legen in gegenseitigem Einvernehmen die Zusammensetzung der
-Steuerungsgruppe fest. Die Steuerungsgruppe vertritt die Institutionen
-nach Absatz 2 Bst. a. Sie wird vom Direktor des Amts präsidiert. Der
-Leiter der Fachstelle fri-tic ist aufgrund seiner Funktion stimmberechtigtes
-Mitglied.
+Steuerungsgruppe fest. Die Steuerungsgruppe vertritt die Institutionen nach
+Absatz 2 Bst. a. Sie wird vom Direktor des Amts präsidiert. Der Leiter der
+Fachstelle fri-tic ist aufgrund seiner Funktion stimmberechtigtes Mitglied.
 2 Die Befugnisse der Steuerungsgruppe erstrecken sich auf:
 a) die Schulen der Sekundarstufe 2, die Berufsschulen, die
 Lehrwerkstätten und die Praktikumsschulen, die Bildungszentren des
@@ -213,15 +212,14 @@ die
 Informationssysteme der Schulen benutzen.
 3 Die Steuerungsgruppe hat folgende Aufgaben:
 a) technische und organisatorische Weisungen erlassen;
-
+b) die Nachkontrolle der technischen Realisierungen und Wartung
+sicherstellen;
 4
 
 Staatsverwaltung, Planung und Anwendung der Informatik – B
 
 122.96.11
 
-b) die Nachkontrolle der technischen Realisierungen und Wartung
-sicherstellen;
 c) die Budgetplanung und die technische Planung erstellen und die
 diesbezügliche qualitative und finanzielle Nachkontrolle sicherstellen;
 d) die für das reibungslose Funktionieren der Informationssysteme der
@@ -237,8 +235,7 @@ Art. 6
 Informatikpolitik
 a) Im Allgemeinen
 1 Die Informatikpolitik legt die allgemeine Zielsetzung und die Grundsätze
-fest, welche die Planung und Anwendung der Informatik bestimmen
-sollen.
+fest, welche die Planung und Anwendung der Informatik bestimmen sollen.
 2 Sie umfasst ein Grundkonzept sowie detaillierte Teilkonzepte,
 insbesondere im Bereich der Organisation und der Verfahren, der Planung
 und Ausnützung der Systeme, der Ausbildung und des Personals sowie der
@@ -265,28 +262,33 @@ die
 Identifikationsverfahren, die Verwaltung von Passwörtern, die
 Datenverschlüsselung, die Verwaltung von Protokolldateien und die
 Vernichtung der Daten.
+2 Es berücksichtigt die Sicherheitsanforderungen für den Schutz der
+Personendaten und wird der kantonale Öffentlichkeits- und
+Datenschutzkommission zur Stellungnahme vorgelegt.
+3 Es wird regelmässig nachgeführt und den Benutzern in geeigneter Form
+zur Kenntnis gebracht.
 
 5
 
 Staatsverwaltung, Planung und Anwendung der Informatik – B
 
+Art. 7
+
 122.96.11
 
-2
-
-Es berücksichtigt die Sicherheitsanforderungen für den Schutz der
-Personendaten und wird der kantonalen Datenschutzkommission zur
-Stellungnahme vorgelegt.
-3 Es wird regelmässig nachgeführt und den Benutzern in geeigneter Form
-zur Kenntnis gebracht.
-Art. 7
 Informatikplan
+
 1 Der Informatikplan setzt für einen Zeitraum von drei Jahren die Ziele der
+
 Informatikverwaltung und die nötigen Mittel zu deren Verwirklichung fest.
 2 Er stützt sich auf die Informatikpolitik und ist mit dem Finanzplan des
+
 Kantons koordiniert.
-3 Er wird, gestützt auf das Gutachten der Informatikkommission, vom
+Er wird, gestützt auf das Gutachten der Informatikkommission, vom
 Staatsrat genehmigt.
+
+3
+
 Art. 8
 
 Schlussbestimmungen
