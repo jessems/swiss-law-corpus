@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/21872/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "pdf"
 ---
@@ -2144,8 +2144,8 @@ a) aura contrevenu à l’interdiction de fumer prévue à l’article 35a ;
 b) aura mis à la disposition des fumeurs des locaux qui ne remplissent pas
 les conditions de l’article 35a al. 3.
 2 La tentative est punissable.
-3 La poursuite et le jugement des infractions ont lieu conformément au
-code de procédure pénale.
+3 La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice.
 CHAPITRE 9a
 Traitement de données et émoluments
 Art. 129 Traitement de données personnelles
