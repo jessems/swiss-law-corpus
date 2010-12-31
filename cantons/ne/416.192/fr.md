@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.192"
 title: "Règlement de la Cité des étudiants"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61881/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11694"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 de la Cité universitaire
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 74 de la loi sur l'Université, du 5 novembre 20021);
@@ -61,7 +62,9 @@ b) un représentant du service des bâtiments;
 c) un représentant du service financier;
 d) un représentant du service de la gérance des immeubles;
 e) un représentant du rectorat désigné par le recteur;
-FO 2004 No 36
+o
+
+FO 2004 N 36
 1)
 RSN 416.10
 2)
@@ -163,7 +166,7 @@ devant la commission.
 
 Les décisions de la commission peuvent faire l'objet d'un recours auprès
 du Département de l'éducation, de la culture et des sports puis au Tribunal
-administratif, selon la loi sur la procédure et la juridiction administratives.
+cantonal, selon la loi sur la procédure et la juridiction administratives.
 Entrée en vigueur
 
 Art. 8
@@ -183,6 +186,8 @@ officielle et sera inséré au Recueil de la législation neuchâteloise.
 
 4)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 
 3
