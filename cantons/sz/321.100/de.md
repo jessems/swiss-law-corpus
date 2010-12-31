@@ -3,349 +3,374 @@ jurisdiction: "SZ"
 number: "321.100"
 title: "Gesetz über die Schwyzer Kantonalbank"
 lang: "de"
-version: "1997-02-01"
-source: "https://www.lexfind.ch/tolv/83639/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16936"
 format: "pdf"
 ---
 
 321.100
 Gesetz über die Schwyzer Kantonalbank
-(Vom 26. März 1980)
-
-1 2
-
-3
-
-Der Kantonsrat des Kantons Schwyz,
-nach Einsicht einer Vorlage des Regierungsrates und der kantonsrätlichen Spezialkommission,
-
-beschliesst:
-I. Allgemeines
-§1
-
-4
-
-Name und Sitz
-
-Unter der Bezeichnung Schwyzer Kantonalbank besteht ein kantonales Bankinstitut mit Sitz in Schwyz und Zweigstellen im Kanton.
-§2
-
-Stellung gegenüber dem Staat
 
 1
 
-Die Kantonalbank ist eine selbständige Anstalt des kantonalen öffentlichen
-Rechts mit eigener Rechtspersönlichkeit.
-2
-Vorbehalten bleiben die Bestimmungen von Abschnitt IV.
+(Vom 17. Februar 2010) 2
+
+Der Kantonsrat des Kantons Schwyz,
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
+
+beschliesst:
+
+I. Allgemeines
+§1
+
+Gleichstellung
+
+Sämtliche Personenbezeichnungen beziehen sich gleichermassen auf Frauen
+und Männer.
+§2
+
+Firma, Rechtsform und Sitz
+
+Unter der Firma "Schwyzer Kantonalbank" besteht eine selbstständige Anstalt
+des kantonalen öffentlichen Rechts mit Sitz in Schwyz.
 §3
 
 Zweck
 
+Die Kantonalbank tätigt die Geschäfte einer Universalbank.
+Sie trägt unter besonderer Berücksichtigung der Bedürfnisse der Bevölkerung,
+der Wirtschaft und der öffentlichen Hand zu einer ausgewogenen und nachhaltigen Entwicklung des Kantons bei.
+3
+Die Kantonalbank kann in der Schweiz Zweigstellen errichten, Tochtergesellschaften gründen und sich an anderen Unternehmen beteiligen.
 1
-
-Die Kantonalbank fördert unter Beachtung gesunder bankbetrieblicher und
-kaufmännischer Grundsätze die volkswirtschaftliche und soziale Entwicklung des
-Kantons.
 2
-In Erfüllung dieser Aufgabe hat die Bank namentlich
-- die sichere und zinstragende Anlage von Ersparnissen zu marktüblichen
-Zinssätzen zu ermöglichen;
-- nach Massgabe ihrer Mittel den öffentlichen und den privaten Kreditbedarf
-zu günstigen Bedingungen vorab im Kantonsgebiet zu decken;
-- ihre Dienste bei der Vermittlung des Zahlungsverkehrs und der Vermögensverwaltung zur Verfügung zu stellen;
-- eine breite Vermögensstreuung nach Möglichkeit zu fördern.
+
 §4
 
-5
+Führung nach kaufmännischen Grundsätzen
+
+Die Kantonalbank wird nach kaufmännischen Grundsätzen geführt und strebt
+einen angemessenen Gewinn an.
+
+II. Eigene Mittel und Staatsgarantie
+§5
 
 Grundkapital
 
+Das Grundkapital besteht aus dem Dotationskapital.
+Das Dotationskapital wird der Kantonalbank vom Kanton zur Verfügung gestellt
+und von ihr zu marktüblichen Konditionen verzinst.
 1
-
-Das Grundkapital besteht aus dem Dotations- und dem Partizipationskapital.
-Das Dotationskapital wird der Kantonalbank vom Kanton zur Verfügung gestellt.
-3
-Die Kantonalbank kann durch die Ausgabe von Partizipationsscheinen, die vor
-allem im Kanton Schwyz breit gestreut werden, Partizipationskapital erwerben.
-Es darf 25 Prozent des Dotationskapitals nicht übersteigen.
 2
 
-SRSZ 31.1.2000
+SRSZ 1.2.2011
 
 1
 
 321.100
-§5
+Die Höhe des Dotationskapitals wird vom Kantonsrat festgesetzt. Er legt dafür
+eine Minimal- und eine Maximallimite fest, innerhalb welcher die Kantonalbank
+die effektive Höhe des Dotationskapitals selber bestimmt.
+3
+
+§6
+
+Weitere eigene Mittel
+
+Weitere eigene Mittel bildet die Kantonalbank durch die Äufnung von Reserven
+sowie die Aufnahme von nachrangigen Verbindlichkeiten.
+§7
 
 Staatsgarantie
 
-Für die Verbindlichkeiten der Kantonalbank haftet, soweit ihre Mittel nicht ausreichen, der Kanton Schwyz.
-II. Geschäftskreis
-§6
+1
+Der Kanton haftet für alle Verbindlichkeiten der Kantonalbank, soweit deren
+eigene Mittel nicht ausreichen. Ausgenommen von der Staatshaftung sind nachrangige Verbindlichkeiten der Kantonalbank.
+2
+Die Bank leistet dem Kanton für die Staatsgarantie eine Abgeltung. Diese
+beträgt ein Prozent der bundesrechtlich erforderlichen eigenen Mittel.
 
-Umfang der Bankgeschäfte
-
-Die Bank betreibt im Rahmen ihres Zweckes sämtliche Bankgeschäfte. Der
-Geschäftskreis umfasst in erster Linie den Kanton Schwyz, es können auch
-Geschäfte in der übrigen Schweiz und im Ausland getätigt werden. Die Einzelheiten werden durch die Vollziehungsverordnung geregelt.
-§7
-
-Spekulationsverbot
-
-Geschäfte spekulativer Art auf eigene Rechnung sind der Bank untersagt.
-III. Organisation
+III. Geschäftsbereich
 §8
 
-6
+Sachlicher Geschäftsbereich
+
+Die Kantonalbank betreibt im Rahmen ihres Zweckes alle Bankgeschäfte.
+Sie tätigt keine Eigengeschäfte, bei denen unverhältnismässige Risiken eingegangen werden.
+1
+2
+
+§9
+
+Geographischer Geschäftsbereich
+
+Der geographische Geschäftsbereich umfasst in erster Linie den Kanton
+Schwyz.
+2
+Geschäfte in der übrigen Schweiz und im Ausland sind zulässig, soweit der
+Bank daraus keine unverhältnismässigen Risiken erwachsen und dadurch die
+Befriedigung der Geld- und Kreditbedürfnisse im Kanton nicht beeinträchtigt
+wird.
+3
+Die Auslandaktiven der Bank dürfen in der Regel 5 % der Bilanzsumme nicht
+übersteigen.
+1
+
+IV. Organisation
+§ 10
 
 Organe
 
 Organe der Kantonalbank sind:
 a) der Bankrat;
-b) die Bankkommission;
-c) die Direktion;
-d) die Revisionsorgane.
-§9
-
-Bankrat
-
-1
-
-Der Bankrat besteht aus neun Mitgliedern. Die Amtsdauer beträgt vier Jahre
-und stimmt mit jener des Kantonsrates überein.
-2
-Bei der Bestellung des Bankrates ist auf eine angemessene Vertretung der
-verschiedenen Landesteile, Wirtschaftszweige und Berufsgruppen zu achten.
-3
-Dem Bankrat steht unter Vorbehalt der Oberaufsicht des Kantonsrates die
-oberste Leitung und Aufsicht der Bank zu. Er legt die Richtlinien für die Geschäftsführung fest. Seine Aufgaben werden durch die Vollziehungsverordnung
-geregelt.
-§ 10
-1
-
-Bankkommission
-
-Die Bankkommission setzt sich aus dem Bankpräsidenten und zwei weiteren
-Bankratsmitgliedern zusammen. Ausserdem bezeichnet der Kantonsrat zwei
-Mitglieder des Bankrates als Ersatzleute der Kommission.
-2
-Die Bankkommission bereitet die dem Bankrat zustehenden Geschäfte vor,
-sorgt für den Vollzug seiner Beschlüsse und entscheidet in den ihr durch Verordnung oder Reglemente zugewiesenen Fällen.
+b) die Geschäftsleitung;
+c) die Revisionsstelle.
 2
 
 321.100
 § 11
 
-Direktion
+Bankrat
+a) Allgemeines
 
-Die Direktion leitet unmittelbar den gesamten Bankbetrieb. Sie vertritt die Bank
-nach aussen.
+Der Bankrat besteht aus dem Bankpräsidenten und acht weiteren Mitgliedern,
+die vom Kantonsrat gewählt werden. Der Bankrat konstituiert sich im Übrigen
+selbst.
+2
+Die Amtsdauer beträgt vier Jahre und stimmt mit jener des Kantonsrates überein.
+3
+Die Mitglieder des Bankrates müssen einen guten Ruf geniessen und Gewähr
+für eine einwandfreie Geschäftsführung bieten. Die Mehrheit der Mitglieder
+muss im Kanton Schwyz wohnhaft sein.
+4
+In den Bankrat nicht wählbar sind:
+a) Mitglieder des Kantonsrates, des Regierungsrates und der kantonalen Steuerkommission;
+b) Mitglieder und Angestellte aller Gerichte im Kanton;
+c) Angestellte von mit steuerlichen Aufgaben betrauten Amtsstellen;
+d) Personen, die für dem eidgenössischen Bankengesetz unterstehende Finanzinstitute tätig sind, soweit es sich hierbei nicht um Tochter- oder Beteiligungsgesellschaften der Kantonalbank handelt.
+5
+Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft
+leben, im ersten oder zweiten Grad verwandt oder verschwägert sind, dürfen
+nicht gleichzeitig den Bankorganen angehören.
+6
+Der Bankrat regelt die weiteren Einzelheiten wie Geschäftsführung, Organisation, Beschlussfähigkeit und Beschlussfassung im Organisationsreglement.
+1
+
 § 12
 
-7
+b) Funktion
 
-Revisionsorgane
-a) Revisionsstelle
-
-1
-
-Die Revisionsstelle ist das ausserhalb der Kantonalbank stehende Revisionsorgan im Sinne des Bundesgesetzes über die Banken und Sparkassen. Als Revisionsstelle ist eine von der Eidgenössischen Bankenkommission anerkannte Revisionsgesellschaft zu bestimmen.
-2
-Die Revisionsstelle unterbreitet dem Kantonsrat zum Geschäftsbericht und zur
-Jahresrechnung schriftlich Bericht und Antrag.
-§ 12a
-
-8
-
-b) Inspektorat
-
-1
-
-Das Inspektorat ist ein von der Direktion unabhängiges, internes Revisionsorgan.
-2
-Das Inspektorat ist dem Bankrat verantwortlich. Es untersteht dem Bankpräsidenten.
-3
-Die Revisionsstelle arbeitet mit dem Inspektorat zusammen und koordiniert die
-Revisionsarbeiten.
+Dem Bankrat steht im Rahmen der bundesrechtlichen Bestimmungen und unter
+Vorbehalt der Oberaufsicht des Kantonsrates die Oberleitung der Kantonalbank
+und die Aufsicht und Kontrolle der Geschäftsführung zu. Er besorgt alle Angelegenheiten und kann in allen Angelegenheiten Beschluss fassen, die nicht nach
+Gesetz oder Reglement einem anderen Organ übertragen sind.
 § 13
 
-9
-
-Bankgeheimnis
+c) Oberleitung
 
 1
+Dem Bankrat obliegen folgende unübertragbare und unentziehbare Oberleitungsaufgaben:
+a) die Oberleitung der Kantonalbank und die Erteilung der dafür erforderlichen
+Weisungen;
+b) die Festlegung der Organisation;
+c) der Erlass des Organisationsreglements und weiterer Spezialreglemente;
+d) die Errichtung und Aufhebung von Zweigstellen;
+e) die Gründung, der Erwerb und die Veräusserung von Tochtergesellschaften
+und anderer wesentlicher Beteiligungen sowie die Errichtung von Stiftungen;
+f) die Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der
+Finanzplanung;
+g) die Verabschiedung des Geschäftsberichtes (Jahresbericht, Jahresrechnung);
+h) die Bestimmung des Dotationskapitals im Rahmen der vom Kantonsrat
+festgelegten Limiten;
 
-Die Mitglieder der Organe, die kantonsrätliche Aufsichtskommission und das
-Personal der Kantonalbank sind zu strenger Verschwiegenheit über die Geschäftsbeziehungen der Bank zu den Bankkunden und über deren Verhältnisse
-verpflichtet. Diese Schweigepflicht gilt auch nach dem Amtsaustritt, beziehungsweise nach dem Ausscheiden aus dem Dienst der Bank.
-2
-Im Falle von Verletzungen bleiben die Vorschriften des Bundesgesetzes über
-die Banken und Sparkassen vorbehalten.
-§ 14
-
-Haftung
-
-1
-
-Die zivilrechtliche Verantwortlichkeit der Bank richtet sich nach Art. 55 Abs. 2
-ZGB und nach dem Obligationenrecht.
-2
-Die Mitglieder des Bankrates haften der Bank und dem Kanton für den Schaden, den sie durch absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen. Die Art. 44 und 45 des Bundesgesetzes vom 8. November 1934 über
-die Banken und Sparkassen sind anwendbar. Ansprüche aus dieser Haftung
-werden vom Kantonsrat nach Massgabe der §§ 13 bis 15 des Gesetzes vom 20.
-Februar 1970 über die Haftung des Gemeinwesens und die Verantwortlichkeit
-seiner Funktionäre geltend gemacht.
-3
-Für die Haftung des Personals gegenüber der Bank und dem Kanton gilt Art.
-321 e des Obligationenrechts.
-SRSZ 31.1.2000
+SRSZ 1.2.2011
 
 3
 
 321.100
-IV. Oberaufsicht
-§ 15
+i)
+j)
+k)
+l)
 
-10
+die Ernennung und Abberufung der Mitglieder der Geschäftsleitung;
+die Ernennung und Abberufung der Mitglieder der zweiten Führungsebene;
+die Ernennung und Abberufung des Leiters des Inspektorates;
+die Ernennung und Abberufung der Revisionsstelle, unter Vorbehalt der
+Genehmigung durch den Kantonsrat;
+m) die Ernennung und Abberufung des Sekretärs;
+n) die Festlegung des Entschädigungsmodells für den Bankrat, unter Vorbehalt
+der Genehmigung durch die kantonsrätliche Aufsichtskommission.
+2
+Der Bankrat hat zusätzlich die ihm im Organisationsreglement zugewiesenen
+weiteren Oberleitungsaufgaben und Kompetenzen.
+§ 14
 
-Befugnisse des Kantonsrates
+d) Aufsicht und Kontrolle
 
-Der Kantonsrat übt die Oberaufsicht über die Kantonalbank aus. Ihm stehen
-folgende Befugnisse zu:
-a) Wahl des Bankrates, der Bankkommission und deren Ersatzleute, des Bankpräsidenten und der kantonsrätlichen Aufsichtskommission;
-b) Genehmigung der Wahl der Revisionsstelle;
-c) Genehmigung des Geschäftsberichtes und der Jahresrechnung auf Antrag
-der Revisionsstelle und der kantonsrätlichen Aufsichtskommission;
-d) Festsetzung der Höhe des Dotations- und des Partizipationskapitals auf
-Antrag des Bankrates;
-e) Erlass der Vollzugsverordnung unter Vorbehalt des fakultativen Referendums
-gemäss § 31 Abs. 1 der Kantonsverfassung.
-§ 16
-
-11
-
-Kantonsrätliche Aufsichtskommission
-
+Dem Bankrat obliegen folgende unübertragbare und unentziehbare Aufsichtsund Kontrollaufgaben:
+a) die Oberaufsicht über die mit der Geschäftsführung betrauten Personen,
+namentlich im Hinblick auf die Befolgung der Gesetze, Reglemente und
+Weisungen;
+b) die Entgegennahme der periodischen Berichterstattung der Geschäftsleitung
+über die Lage der Kantonalbank und den laufenden Geschäftsgang;
+c) die Entgegennahme der Berichte des Inspektorates und die Oberaufsicht
+über die Umsetzung seiner Verbesserungsvorschläge;
+d) die Entgegennahme der Berichte der Revisionsstelle und die Oberaufsicht
+über die Umsetzung ihrer Verbesserungsvorschläge.
+2
+Der Bankrat hat zusätzlich die ihm im Organisationsreglement zugewiesenen
+weiteren Aufsichts- und Kontrollaufgaben.
 1
 
-Die kantonsrätliche Aufsichtskommission besteht aus fünf Mitgliedern, die auf
-eine Amtsdauer von vier Jahren gewählt werden. In bezug auf die Wählbarkeit
-sind die in Gesetz und Verordnung genannten Ausschlussgründe sinngemäss
-anwendbar.
+§ 15
+
+e) Ausschüsse
+
+Der Bankrat kann die Vorbereitung und die Ausführung seiner Beschlüsse oder
+die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen.
+§ 16
+
+Geschäftsleitung
+
+Der Geschäftsleitung obliegt die Geschäftsführung der Kantonalbank.
+Die Zusammensetzung und die Organisation der Geschäftsleitung sowie deren
+Aufgaben und Kompetenzen legt der Bankrat im Organisationsreglement fest.
+1
 2
-Die Kommission nimmt Kenntnis von den Berichten der Revisionsstelle an die
-Eidgenössische Bankenkommission und an den Kantonsrat. Sie behandelt diese
-Berichte sowie den Geschäftsbericht und die Jahresrechnung. Sie kann dazu von
-den Bankorganen die erforderlichen Auskünfte verlangen und der Revisionsstelle
-besondere Prüfungsaufträge erteilen.
-3
-Die Kommission erstattet dem Kantonsrat Bericht und unterbreitet ihm alle
-Anträge, die zur Wahrnehmung seiner Oberaufsicht erforderlich sind.
-4
-In bezug auf die Wählbarkeit sind die in Gesetz und Verordnung genannten
-Ausschliessungsgründe sinngemäss anwendbar.
-§ 16a
 
-12
-
-Aufsicht gemäss Bundesrecht
-
-Die bankengesetzliche Aufsicht über die Kantonalbank wird im Sinne des Bundesgesetzes über die Banken und Sparkassen der Eidgenössischen Bankenkommission übertragen.
-V. Jahresrechnung und Gewinnverteilung
 § 17
 
-Jahresrechnung
+Revisionsstelle
 
-Die Gewinn- und Verlustrechnung und die Jahresbilanz sind nach den Vorschriften des Bundesgesetzes über die Banken und Sparkassen zu erstellen. Sie sind
-zusammen mit dem Geschäftsbericht in geeigneter Form zu veröffentlichen. Das
-Rechnungsjahr umfasst das Kalenderjahr.
+Als Revisionsstelle ist eine von der Eidgenössischen Finanzmarktaufsicht anerkannte Revisionsgesellschaft zu bestimmen. Sie ist gleichzeitig Prüfgesellschaft
+im Sinne des Bundesgesetzes über die Banken und Sparkassen. Die Amtsdauer
+der Revisionsstelle beträgt zwei Jahre. Wiederwahl ist möglich.
+2
+Die Revisionsstelle arbeitet mit dem Inspektorat zusammen und koordiniert die
+Revisionsarbeiten.
+3
+Die Revisionsstelle unterbreitet dem Kantonsrat zur Jahresrechnung Bericht
+und Antrag.
+1
+
 4
 
 321.100
 § 18
 
-13
-
-Reingewinn und Gewinnverteilung
+Inspektorat
 
 1
-
-Der verfügbare Reingewinn eines Geschäftsjahres ergibt sich nach Deckung
-aller Unkosten und allfälliger Verluste sowie nach Vornahme der im Bankwesen
-üblichen Abschreibungen und Rückstellungen.
+Das Inspektorat ist die von der Geschäftsleitung unabhängige, interne Revisionsstelle.
 2
-Aus dem Reingewinn wird zunächst das Dotationskapital zu den Selbstkosten
-des Kantons verzinst und anschliessend auf dem Partizipationskapital eine
-Dividende entrichtet. Die Dividende entspricht der durchschnittlichen Verzinsung des Dotationskapitals unter Einbezug der Gewinnablieferung an den Kanton. Nach Abzug eines angemessenen Saldovortrages werden vom verbliebenen
-Reingewinn 50 Prozent den offenen Reserven und 50 Prozent dem Kanton
-zugewiesen.
-VI. Übergangs- und Schlussbestimmungen
+Das Inspektorat ist dem Bankrat verantwortlich. Es untersteht dem Bankpräsidenten.
+
 § 19
 
-14
+Geschäfts- und Bankgeheimnis
 
+Die Mitglieder der Organe, die kantonsrätliche Aufsichtskommission und die
+Angestellten der Kantonalbank sind zu strenger Verschwiegenheit über alle
+Verhältnisse der Kantonalbank und ihrer Kunden verpflichtet. Diese Schweigepflicht gilt auch nach dem Amtsaustritt beziehungsweise nach der Auflösung des
+Arbeitsverhältnisses mit der Kantonalbank.
 § 20
 
-Aufhebung bisherigen Rechts
+Haftung
 
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere das Gesetz über die Errichtung einer
-15
-Kantonalbank vom 29. November 1878.
+Die Haftung der Kantonalbank, ihrer Organe und Angestellten richtet sich nach
+den Bestimmungen des Bundesgesetzes über die Banken und Sparkassen und
+des übrigen Bundesrechts.
+V. Oberaufsicht
 § 21
 
-Vollzugsgesetzgebung
+Kantonsrat
 
-Weitere bankpolitische und organisatorische Grundsätze sind durch die Vollziehungsverordnung und durch Reglemente zu regeln.
+Der Kantonsrat übt die Oberaufsicht über die Kantonalbank aus. Ihm stehen
+folgende Befugnisse zu:
+a) Ernennung und Abberufung des Bankrates, des Bankpräsidenten und der
+kantonsrätlichen Aufsichtskommission;
+b) Genehmigung der Revisionsstelle;
+c) Genehmigung des Jahresberichtes;
+d) Genehmigung der Jahresrechnung nach Entgegennahme der Berichte der
+Revisionsstelle und der kantonsrätlichen Aufsichtskommission sowie des Antrages auf Gewinnverwendung;
+e) Entlastung der Bankorgane;
+f) Festsetzung der Minimal- und Maximallimite des Dotationskapitals auf Antrag des Bankrates.
 § 22
 
-Inkrafttreten
-
-Dieses Gesetz wird der Volksabstimmung unterbreitet, im Amtsblatt veröffent16
-licht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Kantonsrätliche Aufsichtskommission
 
 1
-
-GS 17-242, mit Änderung vom 26. Oktober 1989 (GS 17-849), angenommen in der Volksabstimmung vom 23. September 1990 mit 12 063 Ja gegen 9979 Nein (Abl 1990 1106) und vom
-6. September 1995 (Abl 1995 1497), angenommen in der Volksabstimmung vom 17. Dezember
-1995 mit 13 311 Ja gegen 6848 Nein (Abl 1995 1806).
+Die kantonsrätliche Aufsichtskommission besteht aus fünf Mitgliedern, die auf
+eine Amtsdauer von vier Jahren gewählt werden. In Bezug auf die Wählbarkeit
+sind die in § 10 genannten Ausschlussgründe mit Ausnahme der Zugehörigkeit
+zum Kantonsrat anwendbar.
 2
-Fassung vom 6. September 1995; in Kraft getreten am 1. Januar 1997 (Abl 1997 69).
-3
-Angenommen in der Volksabstimmung vom 28. September 1980 mit 8836 Ja gegen 4709
-Nein (Abl 1980 899).
-4
-Fassung vom 6. September 1995; in Kraft getreten am 1. Januar 1997 (Abl 1997 69).
-5
-Fassung vom 26. Oktober 1989; in Kraft getreten am 1. Februar 1991 (GS 17-850).
-6
-Fassung vom 6. September 1995.
-7
-Fassung vom 6. September 1995.
-8
-Neu eingefügt am 6. September 1995.
-9
-Abs. 1 in der Fassung vom 6. September 1995.
-10
-Fassung vom 6. September 1995.
-SRSZ 31.1.2000
+Die Kommission nimmt Kenntnis von den Berichten der Revisionsstelle an die
+Eidgenössische Finanzmarktaufsicht und an den Kantonsrat. Sie behandelt
+diese Berichte sowie den Jahresbericht und die Jahresrechnung. Sie kann dazu
+
+SRSZ 1.2.2011
 
 5
 
 321.100
-11
+von den Bankorganen die erforderlichen Auskünfte verlangen und der Revisionsstelle besondere Prüfungsaufträge erteilen.
+3
+Die Kommission erstattet dem Kantonsrat Bericht und unterbreitet ihm alle
+Anträge, die zur Wahrnehmung seiner Oberaufsicht erforderlich sind.
+VI. Jahresrechnung und Gewinnverwendung
+§ 23
 
-Randtitel und Abs. 1, 2 und 3 in der Fassung vom 6. September 1995.
-Neu eingefügt am 6. September 1995.
-13
-Abs. 2 in der Fassung vom 26. Oktober 1989.
-14
-Aufgehoben am 6. September 1995.
-15
-RGS II 41 mit Abänderungen vom 8. Juli 1919 (GS 9-535) und vom 16. Horner 1937 (GS 11457).
-16
-Am 1. Dezember 1980 in Kraft getreten (GS 17-245).
-12
+Jahresrechnung
+
+1
+Die Jahresrechnung besteht aus der Erfolgsrechnung, der Bilanz und dem
+Anhang. Sie ist nach den Bestimmungen des Bundesgesetzes über die Banken
+und Sparkassen und des Obligationenrechts zu erstellen.
+2
+Das Rechnungsjahr entspricht dem Kalenderjahr.
+
+§ 24
+
+Reingewinn und Gewinnverwendung
+
+Der ausgewiesene Jahresgewinn ist nach Berücksichtigung eines angemessenen
+Gewinnvortrages wie folgt zu verwenden:
+1. Verzinsung des Dotationskapitals;
+2. Abgeltung der Staatsgarantie;
+3. maximal 50% des verbleibenden Jahresgewinns werden der allgemeinen
+gesetzlichen Reserve der Kantonalbank zugewiesen;
+4. der Rest wird dem Kanton zugeteilt.
+VII. Schlussbestimmungen
+§ 25
+
+Aufhebung bisherigen Rechts
+
+Mit dem Inkrafttreten dieses Gesetzes werden das Gesetz über die Schwyzer
+Kantonalbank vom 26. März 1980,3 die Vollzugsverordnung zum Gesetz über die
+Schwyzer Kantonalbank vom 23. Oktober 19964 sowie alle weiteren ihm widersprechenden Bestimmungen aufgehoben.
+§ 26
+
+Volksabstimmung, Veröffentlichung und Inkrafttreten
+
+Dieses Gesetz wird der Volksabstimmung unterbreitet.
+Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+3
+Es tritt nach Annahme in der Volksabstimmung am 1. Januar 2011 in Kraft.
+1
+2
+
+1
+
+SRSZ 321.100.
+Angenommen in der Volksabstimmung vom 26. September 2010 mit 26 023 Ja gegen 3611
+Nein (Abl 2010 2147).
+3
+GS 17-242.
+4
+GS 19-155.
+2
 
 6
