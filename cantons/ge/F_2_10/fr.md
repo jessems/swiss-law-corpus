@@ -3,15 +3,15 @@ jurisdiction: "GE"
 number: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175508/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31431"
 format: "pdf"
 ---
 
 Loi d'application de la loi fédérale sur les
-étrangers
-(LaLEtr)(13)
+étrangers(13)
+(LaLEtr)
 
 F 2 10
 
@@ -25,7 +25,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 (3) Compétences(6)
-1 Le département de la sécurité, de la police et de l’environnement (16) (ci‑après : département) est l’autorité cantonale de police des étrangers.
+1 Le département de la sécurité, de la police et de l’environnement (17) (ci‑après : département) est l’autorité cantonale de police des étrangers.
 2 Il exerce à ce titre toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue pas à une autre
 autorité (art. 97 et 98 de la loi fédérale). (13)
 3 Sont réservées les compétences du département de la solidarité et de l'emploi :
@@ -38,14 +38,14 @@ Art. 2 (3) Délégation de compétence
 l'exception des décisions de révocation de permis d'établissement.(13)
 2 Le département de la solidarité et de l’emploi peut déléguer tout ou partie de ses compétences à l'office cantonal de l'inspection et des relations du travail. (11)
 Art. 3 (14) Recours
-1 Les décisions que le département ou l'office cantonal de la population prennent en matière de police des étrangers peuvent faire l'objet d'un recours auprès de la commission
-cantonale de recours en matière administrative.
-2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès de la commission cantonale de recours en
-matière administrative pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à
-reconsidérer la décision entreprise.
-Art. 4 (14) Autorité de recours
-Lorsqu’elle est compétente pour statuer en matière de police des étrangers, la commission cantonale de recours en matière administrative est composée d’un juge du Tribunal de
-première instance, qui la préside, et de deux juges assesseurs de formation juridique.
+1 Les décisions que le département ou l'office cantonal de la population prennent en matière de police des étrangers peuvent faire l'objet d'un recours auprès du Tribunal administratif
+de première instance(19).
+2 Les décisions du département de la solidarité et de l'emploi en matière de marché du travail, peuvent faire l'objet d'un recours auprès du Tribunal administratif de première
+instance(19) pour contrôle de la légalité de la décision attaquée. Le Conseil d'Etat reçoit copie du recours et, le cas échéant, peut inviter l'autorité de première instance à reconsidérer la
+décision entreprise.
+Art. 4 (18) Autorité de recours
+Lorsqu’il est compétent en matière de police des étrangers, le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de deux juges
+assesseurs de formation juridique.
 
 Chapitre II(4) Dispositions particulières
 Art. 5 (13) Mesures d’éloignement
@@ -70,7 +70,6 @@ Art. 6A (4) Fouille et perquisition
 1998.(13)
 2 La perquisition d'un appartement ou d'autres locaux peut être ordonnée lorsqu'il est présumé qu'un étranger faisant l'objet d'une décision de renvoi ou d'expulsion de première
 instance s'y trouve caché (art. 70, al. 2, de la loi fédérale).(13)
-3 Les modalités d’exécution de la fouille au domicile de l’intéressé et de la perquisition sont régies par analogie par les articles 178 à 181 du code de procédure pénale.
 Art. 7 (4) Autorités compétentes
 1 L'office cantonal de la population est compétent pour :
 a) proposer à l'officier de police d'ordonner l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale) pour une durée de 6
@@ -144,11 +143,12 @@ de police; le cas échéant, elle ordonne la mise en liberté de l'étranger.(13
 faites par l’étranger. Le cas échéant, elle ordonne la mise en liberté de l’étranger.
 5 Elle statue au terme d’une procédure orale.
 6 Elle notifie sa décision motivée à l’étranger, à son mandataire, ainsi qu’aux autorités concernées.
-Art. 10(4) Recours au Tribunal administratif
-1 Le recours au Tribunal administratif doit être formé par écrit dans les 10 jours qui suivent la notification de la décision attaquée. Il n’a pas d’effet suspensif.
-2 Le Tribunal administratif statue dans les 10 jours qui suivent sa saisine. Il est compétent pour apprécier l’opportunité des décisions portées devant lui.
-3 Il peut confirmer, réformer ou annuler la décision attaquée; le cas échéant, il ordonne la mise en liberté de l’étranger. Il notifie sa décision motivée à l’étranger, à son mandataire, ainsi
-qu’aux autorités concernées.
+Art. 10(4) Recours à la chambre administrative de la Cour de justice (19)
+1 Le recours à la chambre administrative de la Cour de justice (19) doit être formé par écrit dans les 10 jours qui suivent la notification de la décision attaquée. Il n’a pas d’effet
+suspensif.
+2 La chambre administrative de la Cour de justice (19) statue dans les 10 jours qui suivent sa saisine. Elle est compétente pour apprécier l’opportunité des décisions portées devant elle.
+3 Elle peut confirmer, réformer ou annuler la décision attaquée; le cas échéant, elle ordonne la mise en liberté de l’étranger. Elle notifie sa décision motivée à l’étranger, à son
+mandataire, ainsi qu’aux autorités concernées.
 Art. 11(4) Information
 1 A chaque phase de la procédure, l’étranger doit être informé, dans une langue qu’il comprend, de ses droits, ainsi que de la portée et de la motivation des décisions prises à son
 égard.
@@ -157,7 +157,7 @@ Art. 12(4) Assistance et représentation
 1 Dès son assignation territoriale, sa mise en rétention ou sa mise en détention, l'étranger a le droit d'être assisté ou représenté par un avocat, ou un autre mandataire
 professionnellement qualifié, avec lesquels il doit pouvoir prendre contact, s'entretenir et correspondre librement et sans témoin.(13)
 2 Au cas où l’étranger ne dispose pas d’un avocat ou d’un mandataire, un avocat est mis d’office à sa disposition pour les procédures prévues aux articles 9 et 10.
-3 La possibilité d’obtenir l’assistance juridique, au sens de l’article 143A de la loi sur l’organisation judiciaire, du 22 novembre 1941, demeure réservée.
+3 La possibilité d’obtenir l’assistance juridique au sens de l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985, demeure réservée. (18)
 Art. 12A(4) Exécution de la rétention et de la détention (13)
 1 La rétention et la détention sont exécutées dans un établissement fermé, à l'intérieur duquel la liberté de circulation est garantie dans les limites imposées par la gestion d'une
 structure communautaire.(13)
@@ -169,12 +169,12 @@ conditions de séjour jusqu'à l'exécution de son renvoi ou de son expulsion.
 Chapitre IIA(11) Dispositions pénales
 Art. 12C(13)
 Art. 12D(11) Compétences
-1 Le département (16) et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par l'article 120 de la
+1 Le département (17) et le département de la solidarité et de l'emploi prononcent, dans leurs domaines de compétences respectifs, les sanctions pénales prévues par l'article 120 de la
 loi fédérale et ses ordonnances d'exécution.(13)
-2 (13)
 
+2 (13)
 3 Ils peuvent déléguer ces compétences à l'un de leurs services.
-4 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (15)
 
 Chapitre III(4) Dispositions finales et transitoires
 Art. 13 Règlements d’exécution
@@ -183,7 +183,7 @@ Art. 13A(4) Adhésion au concordat
 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au Concordat sur l’exécution de la détention administrative à l’égard des étrangers, du 4 juillet
 1996, approuvé par le Conseil fédéral le 10 septembre 1996.
 Art. 13B(4) Relation avec les cantons concordataires
-Le département(16) est chargé des relations avec les cantons concordataires.
+Le département(17) est chargé des relations avec les cantons concordataires.
 Art. 14 Clause abrogatoire
 La loi d’application dans le canton de Genève de la loi fédérale sur le séjour et l’établissement des étrangers, du 21 février 1934, est abrogée.
 Art. 15 Entrée en vigueur
@@ -248,12 +248,18 @@ vigueur
 24.06.2008
 
 18.09.2008
+27.08.2009
 09.10.2009
 18.05.2010
+26.09.2010
+01.01.2011
 
 01.01.2009
+01.01.2011
 15.12.2009
 18.05.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 6/2
@@ -277,5 +283,8 @@ n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/
 12A/1, 12B, 12D/1;
 a. : 12C, 12D/2
 14. n.t. : 3, 4; a. : 7/5
-15. a. : 3/3
-16. n.t. : rectification selon 7C/1, B 2 05 (1/1, 12D/1, 13B)
+15. n.t. : 12D/4; a. : 6A/3
+16. a. : 3/3
+17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 12D/1, 13B)
+18. n.t. : 4, 12/3; a. : 3/3
+19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/2, 10 (note), 10/1, 10/2)
