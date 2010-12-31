@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/1104/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/1105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Entschädigung von nebenamtlich tätigen Personen
 im Gesundheitswesen (DEPG)
-Vom 15. März 2005 (Stand 1. September 2007)
+Vom 15. März 2005 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung,
@@ -102,13 +102,7 @@ an Sonn- und Feiertagen, wird ein Zuschlag von 50 % ausgerichtet.
 Kontrolltierärztinnen und -tierärzte
 Es werden folgende Entschädigungen ausgerichtet:
 a)
-Grundtaxe
-je
-Bestand
-und
-Besuch
-(inkl.
-Berichterstattung, Porto, Versand und MwSt)
+Grundtaxe je Bestand und Besuch (inkl. Berichterstattung, Porto, Versand und MwSt)
 b)
 Tuberkulinisierung, einschliesslich Kontrolle, je Tier
 c)
@@ -145,11 +139,7 @@ Vorbeugende oder therapeutische Behandlung der
 Hypodermose, je Tier
 Fr. 5.–
 j)
-Ausstellen eines Zeugnisses, namentlich von
-Begleitdokumenten
-bei
-tierseuchenpolizeilichen
-Massnahmen
+Ausstellen eines Zeugnisses, namentlich von Begleitdokumenten bei tierseuchenpolizeilichen Massnahmen
 Fr. 10.–
 2
 Zeitaufwändige Probenahmen können im Einverständnis mit dem Kantonalen
@@ -160,19 +150,19 @@ Fleischkontrolleurinnen und -kontrolleure mit tierärztlichem Abschluss
 Es werden folgende Entschädigungen ausgerichtet:
 a)
 Grundtaxe pro Besuch des Schlachtbetriebs
-Fr. 25. –
-b) 2) ...
-c) 3) Grossvieh (Rinder älter als 6 Monate, Pferde)
+Fr. 25.–
+b) 2) …
+c) 3) Grossvieh (Tiere der Rindergattung älter als 6 Wochen, Pferde)
 1.
 Schlachttieruntersuchung je Tier
-Fr. 9. –
+Fr. 9.–
 2.
 Fleischuntersuchung je Tier
-Fr. 9. –
-d) 4) Kleinvieh (Rinder bis 6 Monate, Schweine, Schafe, Ziegen)
+Fr. 9.–
+d) 3) Kleinvieh (Tiere der Rindergattung bis und mit 6 Wochen, Schafe, Ziegen)
 1.
 Schlachttieruntersuchung je Tier
-Fr. 5. –
+Fr. 5.–
 2.
 Fleischuntersuchung je Tier
 Fr. 5.50
@@ -180,85 +170,83 @@ Fr. 5.50
 Schlachttieruntersuchung:
 Gruppentarif ab 5 Tiere je Tier
 Fr. 2.50
-e) 5) anderes Schlachtvieh
+e) 4) anderes Schlachtvieh
 1.
 Schlachttieruntersuchung je Tier
-Fr. 5. –
+Fr. 5.–
 2.
 Fleischuntersuchung je Tier
 Fr. 5.50
-f) 6) Zuchtschalenwild
+f) 4) Zuchtschalenwild
 1.
 Schlachttieruntersuchung je Tier
-Fr. 5. –
+Fr. 5.–
 2.
 Fleischuntersuchung je Tier
 Fr. 5.50
+g) 3) Trichinenuntersuchung
+bei
+Schlachttieren
+und
+Wildschweinen (inkl. Materialentnahme sowie Versand
+ohne Porto)
+Fr. 15.–
+h) 5) …
 1
 
 1)
 2)
 
 3)
-
 4)
 
 5)
-
-6)
 
 Heute: Amt für Verbraucherschutz
 Aufgehoben durch Ziff. II 1. der Verordnung über die Gebühren in den Bereichen
 Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007
 (AGS 2007 S. 136).
+Fassung vom 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-31)
 Fassung gemäss Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
 Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
 S. 136).
-Fassung gemäss Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
-Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
-S. 136).
-Fassung gemäss Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
-Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
-S. 136).
-Fassung gemäss Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
-Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
-S. 136).
+Aufgehoben am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-31)
 
 3
 
 313.320
-g) 1) Trichinenuntersuchung bei Schlachttieren (inkl.
-Materialentnahme sowie Versand ohne Porto)
-Fr. 15. –
-h)
-Wildschweine
-(inkl.
-Materialentnahme
+i) 1) Mikrobiologische
+Fleischuntersuchungen
 und
-Trichinenuntersuch)
-Fr. 45. –
-i) 2) Mikrobiologische Fleischuntersuchungen und Fremdstoffuntersuchungen (inkl. Materialent-nahme, Versand
-ohne Porto, abschliessende Beurteilung inklusive Weg)
-Fr. 65. –
+Fremdstoffuntersuchungen (inkl. Materialentnahme,
+Versand ohne Porto, abschliessende Beurteilung
+inklusive Weg)
+Fr. 65.–
+j) 1) Fische,
 Federwild,
 Hasen,
 anderes
 Wild
-j) 3) Fische,
 (Schlachttieruntersuchung und Fleischuntersuchung)
 pro Stunde
-Fr. 130. –
-k)
-Spezialaufträge des Kantonalen Veterinäramtes 4)
+Fr. 130.–
 gemäss § 6
+k)
+Spezialaufträge des Kantonalen Veterinäramtes 2)
 l)
 schriftliche Meldung bezüglich Tierschutz- und
-Tierseuchenüberwachung gemäss Art. 53 der FleischFr. 8. –
-hygieneverordnung (FHyV) vom 1. März 1995 5)
+Tierseuchenüberwachung gemäss Art. 53 der Fleischhygieneverordnung (FHyV) vom 1. März 1995 3)
+Fr. 8.–
+4)
 Hauskaninchen
-(Schlachttierunterm) 6) Hausgeflügel,
+(Schlachttierunterm) Hausgeflügel,
 suchung und Fleischuntersuchung) je Tier
 Fr. 0.08
+n) 5) Entnahme von Gehirnmaterial für BSE-Beprobung
+Fr. 30.–
+o) 5) Entnahme von Lungenmaterial für die Beprobung auf
+EP/APP der Schweine
+Fr. 15.–
 2
 Die monatliche Berichterstattung (statistische Meldungen) ist durch die Grundtaxe
 abgegolten.
@@ -267,28 +255,29 @@ Vorbehalten bleiben Festanstellungen von Fleischkontrolleurinnen und
 -kontrolleuren in Grossbetrieben im Sinne von Art. 4 Abs. 5 FHyV.
 4
 Die Schlachttieruntersuchung im Herkunftsbestand inklusive Anfahrts- und
-Rückfahrtsweg wird mit Fr. 150.– pro Stunde entschädigt. 7)
+Rückfahrtsweg wird mit Fr. 150.– pro Stunde entschädigt. 4)
+5
+Bei Schlachttier- und Fleischuntersuchungen in der Zeit zwischen 20.00 und
+07.00 Uhr sowie an Sonn- und Feiertagen wird eine zusätzliche Pauschale von
+Fr. 50.– ausgerichtet. 4)
+6
+Die Schlachttier- und Fleischuntersuchung, die ausserhalb der vereinbarten
+Termine stattfindet, wird mit Fr. 150.– pro Stunde entschädigt. 4)
+§ 9 6)
 
 1)
 
 2)
-
 3)
-
 4)
+
 5)
 6)
 
-7)
-
 4
 
-Fassung gemäss Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
-Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
-S. 136).
-Fassung gemäss Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
-Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
-S. 136).
+…
+
 Fassung gemäss Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
 Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
 S. 136).
@@ -297,23 +286,12 @@ AS 1995 1666; aufgehoben (AS 2005 5493)
 Eingefügt durch Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
 Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
 S. 136).
-Eingefügt durch Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
-Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
-S. 137).
+Eingefügt am 17. November 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-31)
+Aufgehoben durch Ziff. II 1. der Verordnung über die Gebühren in den Bereichen
+Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007
+(AGS 2007 S. 137).
 
 313.320
-5
-
-Bei Schlachttier- und Fleischuntersuchungen in der Zeit zwischen 20.00 und
-07.00 Uhr sowie an Sonn- und Feiertagen wird eine zusätzliche Pauschale von
-Fr. 50.– ausgerichtet. 1)
-6
-Die Schlachttier- und Fleischuntersuchung, die ausserhalb der vereinbarten
-Termine stattfindet, wird mit Fr. 150.– pro Stunde entschädigt. 2)
-§ 9 3)
-
-...
-
 § 10
 
 Bieneninspektorinnen und -inspektoren;
@@ -336,6 +314,7 @@ Koordinationsfunktion im Seuchenfall;
 e)
 nicht einzelfallbezogene administrative Tätigkeiten.
 3
+
 Die Jahresentschädigung der Kreisinspektorinnen und Kreisinspektoren ist das
 Entgelt für:
 a)
@@ -344,7 +323,7 @@ b)
 Rekrutierung von Hilfskräften im Bedarfsfall;
 c)
 Führung des Verzeichnisses über die Standorte der Bienenvölker gemäss
-Art. 309 der Tierseuchenverordnung (TSV) vom 27. Juni 1995 4);
+Art.309 der Tierseuchenverordnung (TSV) vom 27. Juni 1995 1);
 d)
 nicht einzelfallbezogene administrative Tätigkeiten.
 § 11
@@ -354,35 +333,15 @@ Die übrigen Verrichtungen im Auftrag des Kantons werden mit Fr. 35.– pro Stun
 entschädigt.
 2
 Hilfskräfte werden mit Fr. 25.– pro Stunde entschädigt.
-1)
-
-2)
-
-3)
-
-4)
-
-Eingefügt durch Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
-Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
-S. 137).
-Eingefügt durch Ziff. II 1. der Verordnung über die Gebühren in den Bereichen Gesundheit,
-Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007 (AGS 2007
-S. 137).
-Aufgehoben durch Ziff. II 1. der Verordnung über die Gebühren in den Bereichen
-Gesundheit, Soziales und Zivilschutz vom 4. Juli 2007, in Kraft seit 1. September 2007
-(AGS 2007 S. 137).
-SR 916.401
-
-5
-
-313.320
 § 12
 Apothekenvisitatorinnen und -visitatoren
-1
 Für Visitationen (inkl. Vorbereitung, Fahrzeit und das Abfassen von Berichten)
 sowie für andere Verrichtungen im Auftrag der Kantonsapothekerin
 beziehungsweise des Kantonsapothekers wird eine Entschädigung von Fr. 150.– pro
 Stunde ausgerichtet.
+
+1
+
 § 13
 Drogerienvisitatorinnen und -visitatoren
 Für Visitationen (inkl. Vorbereitung, Fahrzeit und das Abfassen von Berichten)
@@ -392,6 +351,13 @@ Stunde ausgerichtet.
 
 1
 
+1)
+
+SR 916.401
+
+5
+
+313.320
 3. Weitere Entschädigungen
 § 14
 Spesen
@@ -424,15 +390,6 @@ Bezirksärztinnen und -ärzte sowie deren Stellvertreterinnen und Stellvertreter
 werden für Dienstfahrten gemäss Tarmed zu dem gemäss § 3 des Dekrets
 anwendbaren Taxpunktwert entschädigt.
 
-1)
-2)
-
-6
-
-SAR 165.170
-SAR 165.171
-
-313.320
 4. Schlussbestimmungen
 § 17
 Anpassung der Entschädigungen
@@ -444,13 +401,24 @@ allfällige Veränderungen im Aufgabenbereich angemessen berücksichtigen.
 Aufhebung bisherigen Rechts
 1
 Das Dekret über die Entschädigung der Medizinalpersonen für amtliche
-Verrichtungen vom 6. Dezember 1988 1) wird aufgehoben.
+Verrichtungen vom 6. Dezember 1988 3) wird aufgehoben.
+
+1)
+2)
+3)
+
+6
+
+SAR 165.170
+SAR 165.171
+AGS Bd. 12 S. 711; Bd. 13 S. 671
+
+313.320
 § 19
 Publikation und Inkrafttreten
+1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Mai 2005
 in Kraft.
-
-1
 
 Aarau, 15. März 2005
 
@@ -458,9 +426,5 @@ Präsident des Grossen Rats
 LÜPOLD
 Staatsschreiber
 i.V. MEIER
-
-1)
-
-AGS Bd. 12 S. 711; Bd. 13 S. 671
 
 7
