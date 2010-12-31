@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.335"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/68807/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/68811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13435"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 415.335
 Studien- und Prüfungsreglement
 der Pädagogischen Hochschule Zentralschweiz
-(PHZ-Prüfungsreglement)1
-vom 3. Juli 20062
+(PHZ-Prüfungsreglement) 1
+vom 3. Juli 2006 2
 
 Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
 gestützt auf Art. 11 des Konkordats über die Pädagogische Hochschule
-Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20003 sowie auf das
+Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 2000 3 sowie auf das
 Statut der Pädagogischen Hochschule Zentralschweiz (PHZ-Statut) vom
-13. September 20024,
+13. September 2002 4,
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -33,6 +33,7 @@ Das Reglement regelt die Voraussetzungen für den Abschluss der
 Ausbildungen an der Pädagogischen Hochschule Zentralschweiz (PHZ), die
 Zuständigkeiten für Studienentscheide sowie die Modalitäten von
 Promotions- und Prüfungsverfahren.
+
 2
 
 Das Reglement gilt für die folgenden Ausbildungsgänge:
@@ -41,25 +42,37 @@ Primarschule,
 b. Ausbildung zur Lehrperson für die Primarschule,
 c. Ausbildung zur Lehrperson für die Sekundarstufe I,
 d. Ausbildung zum Lehrdiplom in Schulischer Heilpädagogik.
-e. Studienprogramm Sekundarstufe II.5
-Art. 26
+e. Studienprogramm Sekundarstufe II. 5
+Art. 2 6
 
 Anerkennung von Studienleistungen
 
 1
 
-Der Direktor oder die Direktorin entscheidet über die Anerkennung bereits
-erbrachter Studienleistungen an anderen in- und ausländischen
-Hochschulen unter Berücksichtigung internationalen und nationalen Rechts,
-in Zweifelsfällen unter Anhörung der Verantwortlichen der betreffenden
-Teilschule. Mindestens 60 ECTS-Punkte eines Studiengangs müssen in
-jedem Fall an der PHZ absolviert werden.
+Die Rektorin oder der Rektor der Teilschule entscheidet über die
+Anerkennung bereits erbrachter Studienleistungen an anderen in- und
+ausländischen Hochschulen unter Berücksichtigung internationalen und
+nationalen Rechts. Mindestens 60 ECTS-Punkte eines Studiengangs
+müssen in jedem Fall an der PHZ absolviert werden. 7
+
 2
 
 Der Entscheid über die Anerkennung von Vorleistungen bereits
 immatrikulierter Studierender kann an die Leitung des Studiengangs
 delegiert werden.
+
 3
+
+Die Direktionskonferenz erlässt entsprechende Richtlinien.
+
+Art. 3
+
+Leistungsbeurteilungen und -bewertungen
+
+1
+
+Die Studienleistungen werden unter Vorbehalt von Abs. 2 mit den
+Qualifikationen “bestanden“ oder "nicht bestanden" beurteilt. Sie können
 
 1
 2
@@ -68,30 +81,24 @@ delegiert werden.
 4
 5
 6
-
-Die Direktionskonferenz erlässt entsprechende Richtlinien.
+7
 
 Geändert durch Nachtrag vom 4. Juli 2007
 ABl 2006, 1246; geändert durch Nachtrag vom 4. Juli 2007, in Kraft seit 1. August 2007
 (ABl 2007, 1282), Nachtrag vom 18. Dezember 2008, in Kraft seit 1. Januar 2009
-(ABl 2009, 224), und Nachtrag vom 2. Juli 2010, in Kraft seit 1. August 2010 (ABl 2010,
-1594)
+(ABl 2009, 224), Nachtrag vom 2. Juli 2010, in Kraft seit 1. August 2010 (ABl 2010,
+1594), und Nachtrag vom 16. Dezember 2010, in Kraft seit 1. Januar 2011 (ABl 2011,
+47)
 GDB 415.33
 GDB 415.332
 Fassung gemäss Nachtrag vom 2. Juli 2010
 Fassung gemäss Nachtrag vom 4. Juli 2007
+Geändert durch Nachtrag vom 16. Dezember 2010
 
 PHZ-Prüfungsreglement
 
-Art. 3
-
 415.335
 
-Leistungsbeurteilungen und -bewertungen
-
-1
-Die Studienleistungen werden unter Vorbehalt von Abs. 2 mit den
-Qualifikationen “bestanden“ oder "nicht bestanden" beurteilt. Sie können
 nach der Bewertungsskala im European Credit Transfer System (ECTS)
 bewertet werden.
 2
@@ -99,7 +106,9 @@ bewertet werden.
 Die Bachelor- und die Masterprüfung sowie die Bachelor- und die
 Masterarbeit sind in jedem Fall nach der Bewertungsskala im ECTS zu
 bewerten.
+
 3
+
 Die Bewertung nach der Bewertungsskala im ECTS bemisst sich nach
 folgenden Standards:
 
@@ -185,19 +194,23 @@ d. beschliesst sie über eine Verteilung der Bachelor- und Masterprüfung auf
 verschiedene Zeitpunkte während der Ausbildung und
 e. erlässt sie Richtlinien in Fällen, wo der einheitliche Vollzug des
 Prüfungsreglements eine Koordination unter den Teilschulen erfordert.
-
-PHZ-Prüfungsreglement
-
 Art. 6
-
-415.335
 
 Rektorat
 
 Im Rahmen der operativen Leitung trägt die Rektorin oder der Rektor einer
 Teilschule die Gesamtverantwortung über die an der Teilschule
-angebotenen Ausbildungen.7
+angebotenen Ausbildungen. 8
+
+8
+
+Geändert durch Nachtrag vom 4. Juli 2007
+
+PHZ-Prüfungsreglement
+
 Art. 7
+
+415.335
 
 Leiterinnen und Leiter eines Studiengangs
 
@@ -232,7 +245,7 @@ Das Rektorat jeder Teilschule setzt eine Prüfungskommission ein, die aus
 vier bis acht Mitgliedern besteht und sich aus der Rektorin oder dem Rektor
 der Teilschule, Vertreterinnen und Vertretern der verschiedenen
 Ausbildungsbereiche sowie mindestens einer Vertreterin oder einem
-Vertreter einer anderen Teilschule zusammensetzt.8
+Vertreter einer anderen Teilschule zusammensetzt. 9
 2
 
 Sie entscheidet
@@ -253,21 +266,8 @@ Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelorund die Master
 
 Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen
 und -experten die von den Studierenden erbrachten Leistungen. Bei
-Uneinigkeit entscheiden die Fachexpertinnen und -experten.9
-
-7
-8
-9
-
-Geändert durch Nachtrag vom 4. Juli 2007
-Geändert durch Nachtrag vom 2. Juli 2010
-Geändert durch Nachtrag vom 18. Dezember 2008
-
-PHZ-Prüfungsreglement
-
+Uneinigkeit entscheiden die Fachexpertinnen und -experten. 10
 Art. 11
-
-415.335
 
 Fachexpertinnen und -experten
 
@@ -275,10 +275,24 @@ Fachexpertinnen und -experten
 
 Die jeweilige Prüfungskommission setzt Fachexpertinnen und -experten
 ein, die bei der Bachelor- und der Masterprüfung mitwirken und den
-ordnungsgemässen Verlauf der Prüfungen überwachen.10
+ordnungsgemässen Verlauf der Prüfungen überwachen. 11
+
 2
+
 Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig
 erfolgen.
+
+9
+10
+11
+
+Geändert durch Nachtrag vom 2. Juli 2010
+Geändert durch Nachtrag vom 18. Dezember 2008
+Geändert durch Nachtrag vom 18. Dezember 2008
+
+PHZ-Prüfungsreglement
+
+415.335
 
 III. Ausbildungen
 1. Allgemeine Bestimmungen
@@ -299,11 +313,12 @@ Die Dozentin oder der Dozent eines Moduls legt die für das Modul
 geltenden Anforderungen sowie die Voraussetzungen für dessen
 erfolgreichen Abschluss fest und gibt sie den Studierenden im Voraus
 bekannt.
+
 3
 
 Die Studierenden führen eine Lern- und Leistungsdokumentation.
 
-Art. 1311
+Art. 13 12
 
 Grundstudium
 
@@ -312,8 +327,8 @@ a. die berufsspezifische Eignung für das Studium und für den Beruf
 abgeklärt (Eignungsabklärung) und,
 b. im Rahmen der Akzessmodule die richtige Stufen- und Fachwahl
 bezüglich des Hauptstudiums sichergestellt.
-...12
-Art. 1413
+... 13
+Art. 14 14
 
 Bestehen von Modulen und Eignungsabklärung
 
@@ -321,17 +336,19 @@ Bestehen von Modulen und Eignungsabklärung
 
 Module und Eignungsabklärung sind bestanden, wenn die für die einzelnen
 Module und die Eignungsabklärung festgelegten Anforderungen erfüllt sind.
+
 2
 
 Die Direktionskonferenz erlässt Richtlinien betreffend die Wiederholung
 nicht bestandener Module, die vom Konkordatsrat zu genehmigen sind. Die
 Prüfungskommission legt auf der Grundlage der Richtlinien die
 Wiederholungsauflagen für jede Studierende und jeden Studierenden fest.
+
 3
 
 Wird die Eignungsabklärung nicht bestanden, muss das Mentorat des
 Grundjahrs wiederholt werden.
-Art. 1514
+Art. 15 15
 
 Schlussprüfungen der Studiengänge
 
@@ -339,14 +356,25 @@ Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die
 Primarstufe werden mit der Bachelorprüfung, die Ausbildungen zur
 Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer
 Heilpädagogik mit der Masterprüfung abgeschlossen.
+2. Bachelorprüfung bei der Ausbildung zur Lehrperson der
+Sekundarstufe I
+Art. 16
 
-10
-11
+Grundsatz
+
+1
+
+Studierende der Ausbildung zur Lehrperson der Sekundarstufe I
+absolvieren nach dem dritten Studienjahr eine Bachelorprüfung, die aus
+schriftlichen und/oder mündlichen Teilprüfungen in den vier Fächern des
+Studienbereichs „Fach und Unterricht“ und in einem Fach des
+Studienbereichs „Kind, Jugend und Erziehung“ besteht.
+
 12
 13
 14
+15
 
-Geändert durch Nachtrag vom 18. Dezember 2008
 Geändert durch Nachtrag vom 2. Juli 2010
 Titel aufgehoben durch Nachtrag vom 4. Juli 2007
 Fassung gemäss Nachtrag vom 2. Juli 2010
@@ -356,18 +384,6 @@ PHZ-Prüfungsreglement
 
 415.335
 
-2. Bachelorprüfung bei der Ausbildung zur Lehrperson der
-Sekundarstufe I
-Art. 16
-
-Grundsatz
-
-1
-Studierende der Ausbildung zur Lehrperson der Sekundarstufe I
-absolvieren nach dem dritten Studienjahr eine Bachelorprüfung, die aus
-schriftlichen und/oder mündlichen Teilprüfungen in den vier Fächern des
-Studienbereichs „Fach und Unterricht“ und in einem Fach des
-Studienbereichs „Kind, Jugend und Erziehung“ besteht.
 2
 
 Das Bestehen der Bachelorprüfung ist Voraussetzung für den Übertritt ins
@@ -396,18 +412,21 @@ Art. 19
 Bachelor- oder Masterarbeit
 
 1
+
 Mit der Bachelor- oder Masterarbeit zeigen Studierende, dass sie eine
 Fragestellung eigenständig und nach wissenschaftlichen Regeln bearbeiten
 und in schriftlicher Form dokumentieren sowie die Ergebnisse präsentieren
 und in einem kritischen Diskurs begründen können. Die Bachelor- oder
 Masterarbeit ist Bestandteil der Bachelor- oder Masterprüfung.
 2
+
 Die Bachelor- oder Masterarbeit kann als Einzel- oder Gruppenarbeit
-verfasst werden.15
+verfasst werden. 16
 3
+
 Die Bachelor- und die Masterarbeit werden von der oder dem betreuenden
 Dozierenden unter Beizug einer weiteren Fachexpertin oder einem weiteren
-Fachexperten bewertet.16
+Fachexperten bewertet. 17
 4
 
 Eine nicht bestandene Bachelor- oder Masterarbeit kann einmal
@@ -425,30 +444,31 @@ a. in den vier Fächern des Studienbereichs „Fach und Unterricht“ für die
 Sekundarstufe I,
 b. im Fach Deutsch sowie in den drei Fächern des Studienbereichs „Fach
 und Unterricht“ mit Vertiefung für die Primarstufe,
-
-15
-16
-
-Geändert durch Nachtrag vom 4. Juli 2007
-Geändert durch Nachtrag vom 4. Juli 2007
-
-PHZ-Prüfungsreglement
-
-415.335
-
 c. im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs
 „Fach und Unterricht“ gemäss Vorgaben der Schulleitung für die
 Kindergarten/Unterstufe,
 d. in zwei frei wählbaren Studienbereichen gemäss Studienplan des
 Masterstudiengangs Schulische Heilpädagogik,
 e. in Berufspraxis und
-f. in einem Bereich der Bildungs- und Sozialwissenschaften.17
+f. in einem Bereich der Bildungs- und Sozialwissenschaften. 18
 2
 
 Die Direktionskonferenz kann beschliessen, die Prüfungen
 verschiedene Zeitpunkte während der Ausbildung zu verteilen.
 
+16
+17
+18
+
+Geändert durch Nachtrag vom 4. Juli 2007
+Geändert durch Nachtrag vom 4. Juli 2007
+Fassung von Abs. 1 gemäss Nachtrag vom 4. Juli 2007
+
 auf
+
+PHZ-Prüfungsreglement
+
+415.335
 
 3
 
@@ -475,11 +495,12 @@ und für die Primarstufe, für die Sekundarstufe I oder in Schulischer
 Heilpädagogik. Die Urkunde wird von der PHZ ausgestellt und von der
 Präsidentin oder dem Präsidenten des Konkordatsrats, der Direktorin oder
 dem Direktor der PHZ und von der Rektorin oder dem Rektor der Teilschule
-unterzeichnet.18
+unterzeichnet. 19
+
 2
 
 Der mit dem Diplom verliehene Titel richtet sich nach den massgebenden
-Anerkennungsreglementen19 sowie dem Titelreglement20 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+Anerkennungsreglementen 20 sowie dem Titelreglement 21 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
 3
 
 Zusätzlich zum Diplom werden folgende Dokumente ausgestellt:
@@ -491,14 +512,35 @@ beschreibt und mit Bezug auf die Lern- und Leistungsdokumentation eine
 Fremd- und Selbstevaluation im Hinblick auf die Ausbildungsziele enthält
 und
 c. eine Bescheinigung über das absolvierte Spezialisierungsstudium.
+4. Studienprogramm Sekundarstufe II 22
 
-17
-18
+IV. Schlussbestimmungen
+Art. 22bis 23
+1
+
+Im Rahmen des Studienprogramms Sekundarstufe II führt die PHZ auf der
+Basis einer Vereinbarung für Hochschulen, welche Ausbildungen von
+Lehrpersonen für die Sekundarstufe II anbieten, bestimmte pädagogischdidaktische Teilmodule zu Handen der Gesamtausbildung durch.
+
+2
+
+Die übertragenen Module werden von der PHZ in eigener Verantwortung
+und gestützt auf das für die PHZ geltende Ausbildungsrecht durchgeführt
+und bewertet.
+
+3
+
+Das Studienprogramm Sekundarstufe II ist organisatorisch der Leitung des
+Studiengangs Sekundarstufe I zugeordnet.
+
 19
-
 20
 
-Fassung von Abs. 1 gemäss Nachtrag vom 4. Juli 2007
+21
+
+22
+23
+
 Geändert durch Nachtrag vom 4. Juli 2007
 Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der
 Vorschulstufe und der Primarstufe vom 10. Juni 1999 (Ziffer 4.3.2.3. Erlasssammlung
@@ -507,30 +549,14 @@ Sekundarstufe I vom 26. August 1999 (Ziffer 4.3.2.4. Erlasssammlung der EDK)
 Reglement über die Benennung der Diplome sowie der Weiterbildungsmaster im
 Bereich der Lehrerinnen- und Lehrerbildung im Rahmen der Bologna-Reform
 (Titelreglement) vom 28. Oktober 2005 (Ziffer 4.3.2.6. Erlasssammlung der EDK)
+Eingefügt durch Nachtrag vom 2. Juli 2010
+Eingefügt durch Nachtrag vom 2. Juli 2010
 
 PHZ-Prüfungsreglement
 
-415.335
-
-4. Studienprogramm Sekundarstufe II21
-
-IV. Schlussbestimmungen
-Art. 22bis22
-1
-
-Im Rahmen des Studienprogramms Sekundarstufe II führt die PHZ auf der
-Basis einer Vereinbarung für Hochschulen, welche Ausbildungen von
-Lehrpersonen für die Sekundarstufe II anbieten, bestimmte pädagogischdidaktische Teilmodule zu Handen der Gesamtausbildung durch.
-2
-
-Die übertragenen Module werden von der PHZ in eigener Verantwortung
-und gestützt auf das für die PHZ geltende Ausbildungsrecht durchgeführt
-und bewertet.
-3
-
-Das Studienprogramm Sekundarstufe II ist organisatorisch der Leitung des
-Studiengangs Sekundarstufe I zugeordnet.
 Art. 23
+
+415.335
 
 Wiederholung
 
@@ -539,6 +565,7 @@ Wiederholung
 Jedes Modul sowie jede Bachelor- und Masterprüfung können in der Regel
 innerhalb eines Jahres an einem nächsten ordentlichen Prüfungstermin
 einmal wiederholt werden.
+
 2
 
 Die Prüfungskommission kann die Wiederholung auf einzelne Elemente
@@ -548,14 +575,13 @@ Art. 24
 Ausschluss
 
 1
-
 Die Rektorin oder der Rektor einer Teilschule kann Studierende, bei denen
 sich während der Ausbildung herausstellt, dass die persönliche Eignung für
 die Berufsausübung fehlt, von der Ausbildung ausschliessen.
 2
+
 Der Ausschluss ist mündlich zu eröffnen und zu begründen und im Sinn
 eines Entscheids schriftlich zu bestätigen.
-
 Art. 25
 
 Unredlichkeiten
@@ -569,68 +595,66 @@ Art. 26
 Verhinderung
 
 1
+
 Wer die Eignungsabklärung, die Bachelor- oder Masterarbeit sowie die
 Bachelor- oder Masterprüfung aus wichtigen Gründen nicht antreten oder
 vollenden kann, hat die Prüfungskommission umgehend zu informieren und
 gegebenenfalls ein Arztzeugnis beizubringen.
-2
 
+2
 Wer eine andere Prüfung, einen Qualifikationsschritt oder ein Praktikum
 aus wichtigen Gründen nicht antreten oder vollenden kann, hat die
 verantwortliche Dozentin oder den verantwortlichen Dozenten des Moduls
 umgehend zu informieren und gegebenenfalls ein Arztzeugnis beizubringen.
+
 Art. 27
 
 Rechtsmittel
 
 1
+
 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach
 den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli
-
-21
-22
-
-Eingefügt durch Nachtrag vom 2. Juli 2010
-Eingefügt durch Nachtrag vom 2. Juli 2010
-
-PHZ-Prüfungsreglement
-
-415.335
-
 1972 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich
 und begründet Verwaltungsbeschwerde geführt werden.
+
 2
 
 Die Rechtsmittelbefugnis gegen Entscheide in Modulen, die gestützt auf
 Artikel 22bis für die Universität Luzern durchgeführt werden, richtet sich
 nach § 24 der Studien- und Prüfungsordnung (SPO) der Universität Luzern
 für den Studiengang Master of Arts in Religionslehre mit Lehrdiplom für
-Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre).23
+Maturitätsschulen im Schulfach Religionslehre (MA Religionslehre). 24
+
 3
 
-Die Beschwerdefrist beträgt 30 Tage.24
+Die Beschwerdefrist beträgt 30 Tage. 25
 
-Art. 27bis25 Übergangsregelung
+Art. 27bis 26 Übergangsregelung
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt
 bis und mit denjenigen Ausbildungen, die im Studienjahr 2007/2008
 beginnen, kantonal luzernisches Recht.
+
+24
+25
+26
+
+Geändert durch Nachtrag vom 2. Juli 2010
+Eingefügt durch Nachtrag vom 2. Juli 2010
+Eingefügt durch Nachtrag vom 4. Juli 2007
+
+PHZ-Prüfungsreglement
+
 Art. 28
 1
+2
+
+415.335
 
 Inkrafttreten
 
 Dieses Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
 
-2
-
 Mit dem Inkrafttreten dieses Reglements wird das Prüfungsreglement der
 Pädagogischen Hochschule Zentralschweiz vom 6. Februar 2004
 aufgehoben.
-
-23
-24
-25
-
-Geändert durch Nachtrag vom 2. Juli 2010
-Eingefügt durch Nachtrag vom 2. Juli 2010
-Eingefügt durch Nachtrag vom 4. Juli 2007
