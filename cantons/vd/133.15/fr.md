@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.15"
 title: "LOI sur la police judiciaire"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/93620/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/93623/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18609"
 format: "pdf"
 ---
 
-Adopté le 03.12.1940, entrée en vigueur le 01.01.1942 - Etat au 01.01.2007 (en vigueur)
+Adopté le 03.12.1940, entrée en vigueur le 01.01.1942 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur la police judiciaire
@@ -28,29 +28,24 @@ Chapitre I
 
 Police judiciaire
 
-Art. 1
+Art. 1 4
 1
 
-La police judiciaire recherche les infractions, rassemble les moyens de preuve et livre au juge les personnes présumées
-auteurs, instigateurs ou complices.
+La police judiciaire enquête sur des infractions de sa propre initiative, sur dénonciation de particuliers ou d'autorités ainsi
+que sur mandat du Ministère public.
 2
 
-A
+L'étendue de ses droits et de ses obligations est déterminée par le Code de procédure pénale suisse A et par la présente loi.
 
-L'étendue de ses droits et de ses obligations est déterminée par le Code de procédure pénale (art. 85 et 93) et par la
-présente loi.
-Art. 2
+Art. 2 3
 1
 
-3
-
 La police judiciaire est exercée:
- par la police de sûreté;
- par la gendarmerie;
- par la police locale dans les cas prévus à l'article suivant;
- par les surveillants permanents de la faune et par les gardes-pêche permanents, dans le cadre de leurs
-A
-compétences fixées dans la législation sur la faune et sur la pêche .
+a. par la police de sûreté;
+b. par la gendarmerie;
+c. par la police locale dans les cas prévus à l'article suivant;
+d. par les surveillants permanents de la faune et par les gardes-pêche permanents, dans le cadre de leurs
+compétences fixées dans la législation sur la faune et sur la pêche A.
 
 Art. 3
 1
@@ -73,65 +68,59 @@ Les dispositions légales attribuant à la police de sûreté, à la gendarmerie
 administrative demeurent réservées.
 Art. 6
 1
-2
 
 Le chef du service chargé de la police cantonale est chef de la police judiciaire.
+
+2
+
 La police de sûreté et la gendarmerie lui sont directement subordonnées.
 
 3
 
 Il en est de même de la police locale lorsqu'elle intervient dans une enquête en vertu des pouvoirs qui lui sont conférés en
 application de l'article 3, alinéa1 ou 2.
-Art. 7
+Art. 7 4
+
+…
+
+Art. 7a 4
 1
+
+Les mesures de contrainte prévues par le Code de procédure pénale A, à l'exclusion de l'appréhension, du droit de suite et
+du mandat de comparution, ne peuvent être ordonnées que par les agents de police désignés par le Conseil d'Etat, sur
+proposition du chef de la police judiciaire.
 2
 
-La police judiciaire agit spontanément lorsque les circonstances ne lui permettent pas d'en référer au juge.
-Dans tous les autres cas, et notamment lorsqu'une enquête judiciaire est ouverte, elle n'agit que sur réquisition.
+L'arrestation provisoire d'une personne prise en flagrant délit de contravention ou interceptée immédiatement après un tel
+acte doit être approuvée, si elle excède trois heures, par un fonctionnaire supérieur de police spécialement désigné par le
+Conseil d'Etat.
 
 133.15
-Art. 8
-1
 
 L. police judiciaire
 
+Art. 8 1, 4
+
+…
+
+Art. 9 4
+
+…
+
+Art. 10 4
 1
 
-Le droit de réquisition appartient :
-au chef du Département de la justice, de la police et des affaires militaires,
-au ministère public,
-aux juges instructeurs (juge d'instruction cantonal et ses substituts, juges d'instruction),
-aux présidents des tribunaux pénaux,
-aux préfets.
-
+Les mandats confiés par le Ministère public ou le tribunal à la police sont adressés au chef de la police judiciaire. Celui-ci
+décide qui l'exécutera et le transmet au plus tôt à l'agent qu'il désigne.
 2
 
-Les dispositions du droit fédéral attribuant à d'autres magistrats ou fonctionnaires le droit de réquisition demeurent
-réservées.
-Art. 9
-1
-
-La réquisition est écrite ou verbale; lorsqu'elle est verbale, elle est confirmée par écrit dans le plus bref délai.
-
-2
-
-Elle est spéciale ou générale ; lorsqu'elle est spéciale, l'agent requis exécute les opérations dont il a été chargé ; lorsqu'elle
-est générale, il procède, dans les limites de sa compétence, à toutes les opérations qui peuvent être utiles à l'enquête. Les
-articles 91 à 93 du Code de procédure pénale demeurent réservés.
-Art. 10
-1
-
-La réquisition est adressée au chef de la police judiciaire ; il décide qui l'exécutera et la transmet au plus tôt à l'agent qu'il
-désigne.
-2
-
-L'agent requis fait rapport directement au magistrat requérant et adresse sans délai un double de son rapport au chef de la
-police judiciaire.
-Art. 11
+L'agent désigné fait rapport directement au mandant et adresse sans délai un double de son rapport au chef de la police
+judiciaire.
+Art. 11 4
 1
 
 En cas d'urgence, tout agent de la police judiciaire peut être requis directement. Le chef de la police judiciaire en est
-informé immédiatement par le magistrat requérant.
+informé par le procureur requérant.
 
 Chapitre II
 
@@ -147,10 +136,10 @@ Art. 13
 
 Lorsque l'exercice de ses fonctions, même administratives, l'amène à découvrir des faits propres à intéresser la police
 judiciaire, la police locale est tenue de les lui communiquer.
-Art. 14
+Art. 14 4
 1
 
-La police locale est autorisée à recevoir les plaintes ; elle les transmet immédiatement au juge.
+La police locale reçoit les plaintes ; elle les transmet immédiatement à la police judiciaire.
 
 Art. 15
 1
@@ -159,32 +148,32 @@ La police locale est tenue de signaler immédiatement à l'autorité compétente
 parviennent à sa connaissance.
 Art. 16
 1
-2
 
 Dans les cas suspects, la police locale fait immédiatement rapport à la police judiciaire.
-Elle prend au besoin les mesures prévues à l'article 18, alinéa 2.
 
-Art. 17
-1
 2
 
-La police locale a le droit d'appréhender le délinquant surpris en flagrant délit.
-Elle remet sans délai au juge ou à la police judiciaire la personne appréhendée.
+Elle prend au besoin les mesures prévues à l'article 18, alinéa 2.
 
-133.15
-
-Police
-
-Art. 18
+Art. 17 4
 1
 
-Dans les cas prévus aux articles 14, 15 et 16, la police locale se conforme aux instructions qui lui sont données par le juge
-ou par la police judiciaire.
+La police locale a le droit d'appréhender toute personne surprise en flagrant délit.
+
+2
+
+Elle remet sans délai au Ministère public ou à la police judiciaire la personne appréhendée.
+
+Art. 18 4
+1
+
+Dans les cas prévus aux articles 14, 15 et 16, la police locale se conforme aux instructions qui lui sont données par le
+Ministère public ou par la police judiciaire.
 2
 
 A défaut d'instructions ou en attendant celles-ci, elle prend les mesures d'ordre nécessaires pour maintenir les lieux en
-l'état et s'il y a lieu garde à la disposition du juge et de la police judiciaire les auteurs présumés de l'infraction, les lésés et
-les témoins.
+l'état et s'il y a lieu garde à la dispositions du Ministère public et de la police judiciaire les auteurs présumés de l'infraction,
+les lésés et les témoins.
 3
 
 Elle fait rapport sur les constatations qu'elle a faites et sur les mesures qu'elle a prises.
@@ -194,15 +183,24 @@ Art. 19
 
 La police locale est tenue de prêter main-forte aux agents de la police judiciaire lorsqu'ils l'en requièrent.
 
-Art. 20
+Art. 20 4
 1
 
-Les magistrats ayant droit de réquisition peuvent faire appel à la police locale :
-lorsqu'ils ont besoin de la force publique pour certaines opérations urgentes, pour notifier les mandats,
-pour exécuter des mandats d'amener,
-pour établir des rapports de renseignements ; la police locale transmet un double de ces rapports à la police
-cantonale.
+Le Ministère public, les autorités pénales compétentes en matière de contraventions et les tribunaux peuvent faire appel à
+la police locale :
+–
+–
+–
 
+lorsqu'ils ont besoin de la force publique pour certaines opérations urgentes, pour notifier les mandats ;
+pour exécuter des mandats d'amener ;
+pour établir des rapports de renseignements ; la police locale transmet un double de ces rapports à la police
+
+133.15
+
+Police
+
+cantonale.
 Art. 21
 1
 
@@ -210,11 +208,7 @@ Les gardes-champêtres et gardes-forestiers sont tenus de signaler immédiatemen
 infractions poursuivables d'office dont ils ont connaissance dans l'exercice de leurs fonctions.
 2
 
-A
-
-B
-
-Les dispositions de police du Code rural et de la loi forestière demeurent réservées.
+Les dispositions de police du Code rural Aet de la loi forestière Bdemeurent réservées.
 
 Chapitre III
 
@@ -223,9 +217,7 @@ Instruction et discipline
 Art. 22
 1
 
-A
-
-Le Département de justice et police peut appeler la police locale à suivre des cours d'instruction. Il organise et dirige ces
+Le Département de justice et police Apeut appeler la police locale à suivre des cours d'instruction. Il organise et dirige ces
 cours.
 Art. 23
 1
@@ -257,7 +249,7 @@ Tableau des modifications ( LPJu )
 133.15
 
 en vigueur
-Etat au 01.01.2007
+Etat au 01.01.2011
 
 Loi sur la police judiciaire (LPJu)
 du 03.12.1940
@@ -434,55 +426,28 @@ historique
 historique
 historique
 
+133.15
+
 Tableau des commentaires (LPJu)
 
-133.15
+en vigueur
+
 lien vers acte en vigueur
 
 Loi sur la police judiciaire (LPJu)
 du 03.12.1940
-Art. 1
+Art. 1 lien vers article
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
 
-lien vers article
+Art. 2 lien vers article
+Comm. A : RSV sections 922.01 et 922.03
 
-Comm. A :
+Art. 7a lien vers article
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
 
-Art. 2
+Art. 21 lien vers article
+Comm. A : Code rural et foncier du 08.12.1987 ( RSV 211.41)
+Comm. B : Loi forestière du 19.06.1996 ( RSV 921.01)
 
-lien vers article
-
-Comm. A :
-
-Art. 7a
-
-Art. 22
-
-RSV sections 922.01 et 922.03
-
-lien vers article
-
-Comm. A :
-
-Art. 21
-
-Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-lien vers article
-
-Comm. A :
-
-Code rural et foncier du 08.12.1987 ( RSV 211.41)
-
-Comm. B :
-
-Loi forestière du 19.06.1996 ( RSV 921.01)
-
-lien vers article
-
-Comm. A :
-
-Actuellement Département de la sécurité et de l'environnement
-
-en vigueur
+Art. 22 lien vers article
+Comm. A : Actuellement Département de la sécurité et de l'environnement
