@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.210"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115752/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/115759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21173"
 format: "pdf"
 ---
@@ -1174,12 +1174,13 @@ d
 
 die Zusammensetzung und Aufgaben der kantonalen Erziehungsberatungskommissionen.
 
-Art. 61a [Eingefügt am 16. 6. 1997]
-Befreiung von der Mitteilungspflicht
+Art. 61a [Fassung vom 11. 6. 2009]
+Befreiung von der Anzeigepflicht
 Die Gesundheits- und Beratungsdienste sowie die Lehrkräfte und ihre Aufsichtsbehörden sind von der
-Mitteilungspflicht für von Amtes wegen zu verfolgende Verbrechen an die Untersuchungsbehörde gemäss
-Artikel 201 des Gesetzes über das Strafverfahren [BSG 321.1] befreit, soweit das Wohl des Kindes dies
-erfordert.
+Anzeigepflicht für von Amtes wegen zu verfolgende Verbrechen an die zuständige
+Strafverfolgungsbehörde gemäss Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur
+Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1]
+befreit, soweit das Wohl des Kindes dies erfordert.
 4. Allgemeine Bildungsbestrebungen
 Art. 62
 1 Der Kanton kann allgemeine Bildungsbestrebungen wie kulturelle Veranstaltungen von und für Schulen,
@@ -1652,3 +1653,6 @@ Rechtsmittel richten sich nach dieser Änderung.
 8. Gegen Beschwerdeentscheide der regionalen Schulinspektorate, die vor dem 1. Januar 2009
 ergehen, kann beim Regierungsrat Verwaltungsbeschwerde geführt werden, soweit nicht die
 Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht möglich ist.
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97),[BAG 10–5], in Kraft am 1. 1. 2011
