@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "514.52"
 title: "Verordnung des Regierungsrates über den Vollzug der eidgenössischen Waffengesetzgebung"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/92637/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/92638/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18493"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Waffenzubehör und Munition 1) sowie der Verordnung des Bundesrates
 über Waffen, Waffenzubehör und Munition 2).
 2
 Vorbehalten bleiben die Bestimmungen des eidgenössischen und kantonalen Jagdrechts.
-§ 2
+§ 2 3)
 Der Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und
 Munition obliegt den Bezirksämtern und dem Polizeikommando unter
 Aufsicht des Departementes für Justiz und Sicherheit.
@@ -34,32 +34,29 @@ Zuständigkeiten
 
 II. Bewilligungen
 1. Waffenerwerbsschein
-§ 3
-3)1 Schweizerische Staatsangehörige mit Wohnsitz in der Schweiz und
-ausländische Staatsangehörige mit Niederlassungsbewilligung haben das
-Gesuch um Erteilung einer Bewilligung für den Erwerb einer Waffe oder
-eines wesentlichen Waffenbestandteils auf dem dafür vorgesehenen Formular mit den erforderlichen Beilagen beim zuständigen Bezirksamt einzureichen.
-
-Gesuch
+§ 3 3)
+Gesuche um Erteilung einer Bewilligung für den Erwerb einer Waffe oder
+eines wesentlichen Waffenbestandteils sind auf dem dafür vorgesehenen
+Formular mit den erforderlichen Beilagen beim Polizeikommando
+einzureichen.
 
 1) SR 514.54
 2) SR 514.541
-3) Fassung gemäss RRV vom 25. März 2008, in Kraft gesetzt auf den 1. November
+3) Fassung gemäss
 
-2008.
+1. Januar 2011.
 
-1/2009
+1/2011
+
+Gesuch
+
+RRV vom 21. September 2010, in Kraft gesetzt auf den
 
 1
 
 514.52
 
 Vollzug der eidgenössischen Waffengesetzgebung - RRV
-
-Schweizerische Staatsangehörige mit Wohnsitz im Ausland und ausländische Staatsangehörige ohne Niederlassungsbewilligung haben das Gesuch um Erteilung einer Bewilligung für den Erwerb einer Waffe oder
-eines wesentlichen Waffenbestandteils auf dem Formular mit den erforderlichen Beilagen beim Polizeikommando einzureichen.
-1)3 ...
-2
 
 2. Europäischer Feuerwaffenpass 1)
 Gesuch
@@ -92,6 +89,13 @@ Die Prüfungen finden zentral und in regelmässigen Abständen beim Polizeikomma
 3
 In dringenden Fällen kann ausnahmsweise und gegen Entrichtung einer
 zusätzlichen, kostendeckenden Gebühr eine ausserterminliche Prüfung absolviert werden.
+4
+Zur Prüfung wird zugelassen, wer die Voraussetzungen für den Erwerb
+einer Waffe sowie die übrigen Voraussetzungen für das Tragen einer Waffe erfüllt.
+5
+Das Polizeikommando prüft die Kenntnis der rechtlichen Voraussetzungen des Waffengebrauchs (theoretische Prüfung) und die Handhabung von
+Waffen (praktische Prüfung) gemäss den Bestimmungen des Prüfungsreglementes des Bundes.
+1)6 ...
 
 1) Fassung gemäss RRV vom 25. März 2008, in Kraft gesetzt auf den 1. November
 
@@ -99,19 +103,11 @@ zusätzlichen, kostendeckenden Gebühr eine ausserterminliche Prüfung absolvier
 
 2
 
-1/2009
+1/2011
 
 Vollzug der eidgenössischen Waffengesetzgebung - RRV
 
 514.52
-
-Zur Prüfung wird zugelassen, wer die Voraussetzungen für den Erwerb
-einer Waffe sowie die übrigen Voraussetzungen für das Tragen einer Waffe erfüllt.
-5
-Das Polizeikommando prüft die Kenntnis der rechtlichen Voraussetzungen des Waffengebrauchs (theoretische Prüfung) und die Handhabung von
-Waffen (praktische Prüfung) gemäss den Bestimmungen des Prüfungsreglementes des Bundes.
-1)6 ...
-4
 
 §§ 7 - 8 1)
 
@@ -133,22 +129,23 @@ Gesuch
 
 Prüfung
 
+§§ 11 - 12 1)
+
+5. Ausnahmebewilligungen
+§ 13 1)
+Das Polizeikommando ist zuständig für die Ausstellung von Ausnahmebewilligungen.
+
+Zuständigkeit
+
 1) Fassung gemäss RRV vom 25. März 2008, in Kraft gesetzt auf den 1. November
 
 2008.
 
-1/2009
+1/2011
 
 3
 
 514.52
-
-Vollzug der eidgenössischen Waffengesetzgebung - RRV
-
-§§ 11 - 12 1)
-
-5. Ausnahmebewilligungen
-Zuständigkeit
 
 Erwerb von verbotenen Waffen
 und Waffenzubehör
@@ -161,8 +158,8 @@ Waffenzubehör
 Tragen von verbotenen Waffen
 und Waffenzubehör
 
-§ 13 1)
-Das Polizeikommando ist zuständig für die Ausstellung von Ausnahmebewilligungen.
+Vollzug der eidgenössischen Waffengesetzgebung - RRV
+
 § 14
 1)1 Der Erwerb einer verbotenen Waffe und von Waffenzubehör im Sinne
 von Artikel 5 Absatz 1 des Waffengesetzes 2) zu Sammelzwecken wird
@@ -194,7 +191,7 @@ zur Ausübung des Berufes oder eines Gewerbes zwingend erforderlich ist.
 
 4
 
-1/2009
+1/2011
 
 Vollzug der eidgenössischen Waffengesetzgebung - RRV
 
@@ -230,35 +227,32 @@ und Umbau
 
 Änderungen
 
-III. Kontrolle und Massnahmen
-§ 20
-1
-Das Polizeikommando kontrolliert den Umgang mit Waffen, Waffenzubehör, Munition und Munitionsbestandteilen.
-2
-Die Zuständigkeit für Beschlagnahmungen nach Massgabe des Bundesrechts richtet sich nach den Bestimmungen des Gesetzes über die Strafrechtspflege 2).
-
-Kontrollbehörde
-
 1) Fassung gemäss RRV vom 25. März 2008, in Kraft gesetzt auf den 1. November
 
 2008.
 
-2) 312.1
-
-1/2009
+1/2011
 
 5
 
 514.52
 
+Vollzug der eidgenössischen Waffengesetzgebung - RRV
+
+III. Kontrolle und Massnahmen
+Kontrollbehörde
+
 Entzug von
 Bewilligungen
 
-Vollzug der eidgenössischen Waffengesetzgebung - RRV
-
-§ 21
-Die Behörde, welche eine Bewilligung erteilt hat, ist auch zuständig für
-deren Entzug.
+§ 20
+1
+Das Polizeikommando kontrolliert den Umgang mit Waffen, Waffenzubehör, Munition und Munitionsbestandteilen.
+1)2 Die Zuständigkeit für die Beschlagnahmung nach Massgabe des
+Bundesrechts richtet sich nach den Bestimmungen der Schweizerischen
+Strafprozessordnung 2) und des Gesetzes über die Zivil- und Strafrechtspflege 3).
+§ 21 1)
+Das Polizeikommando ist zuständig für den Bewilligungsentzug.
 
 IV. Administration und Gebühren
 Registerführung
@@ -267,27 +261,37 @@ Meldepflicht
 
 Datenschutz
 
-Gebühren und
-Aufwendungen
-
 § 22
 1
 Das Polizeikommando führt ein Register über die von den kantonalen
 Behörden erteilten Bewilligungen im Bereich des Waffenrechts.
 2
 Das Register enthält die anhand der eidgenössischen Formulare erhobenen Personendaten.
-§ 23
-1
-Das Bezirksamt orientiert das Polizeikommando über erteilte Waffenerwerbsscheine.
-1)2 Dem Polizeikommando obliegt die Meldepflicht gemäss Artikel 32a
-des Waffengesetzes 2).
+§ 23 1)
+Dem Polizeikommando obliegt die Meldepflicht gemäss Artikel 32a des
+Waffengesetzes 4).
 § 24
 Die Daten von gesuchstellenden Personen oder Bewilligungsnehmerinnen
 und Bewilligungsnehmern können bei Nachweis eines rechtlichen oder
 tatsächlichen Interesses bekannt gegeben werden:
 1. den zuständigen Bundesbehörden;
 2. den Untersuchungs- und Gerichtsbehörden;
-3. 1) den Behörden gemäss Artikel 32d und 32e des Waffengesetzes 2).
+3. 1) den Behörden gemäss Artikel 32d und 32e des Waffengesetzes 4).
+
+1) Fassung
+
+gemäss RRV vom 21. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+2) SR 312.0
+3) 271.1
+4) SR 514.54
+
+6
+
+1/2011
+
+Vollzug der eidgenössischen Waffengesetzgebung - RRV
+
 § 25
 1
 Für die Abnahme von Prüfungen, die Erteilung von Bewilligungen und
@@ -296,19 +300,10 @@ erhoben.
 2
 Besondere Aufwendungen werden separat in Rechnung gestellt.
 
-1) Fassung gemäss RRV vom 25. März 2008, in Kraft gesetzt auf den 1. November
-
-2008.
-
-2) SR 514.54
-
-6
-
-1/2009
-
-Vollzug der eidgenössischen Waffengesetzgebung - RRV
-
 514.52
+
+Gebühren und
+Aufwendungen
 
 V. Übergangs- und Schlussbestimmungen
 § 26
@@ -329,8 +324,6 @@ erlischt die nach bisherigem Recht erteilte Bewilligung per 31. Dezember
 § 28
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-1/2009
-
 Aufhebung
 bisherigen
 Rechtes
@@ -338,5 +331,11 @@ Rechtes
 Übergangsbestimmungen
 
 Inkraftsetzung
+
+1) Fassung gemäss RRV vom 25. März 2008, in Kraft gesetzt auf den 1. November
+
+2008.
+
+1/2011
 
 7
