@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.1"
 title: "Gesetz über die Feuerpolizei und das Feuerwehrwesen"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/125056/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/125059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22426"
 format: "pdf"
 ---
@@ -26,15 +26,15 @@ den Brandschutz beziehen, sofern nicht etwas anderes bestimmt ist.
 3 Behörden, die mit dem Vollzug nicht oder nicht ausschliesslich
 feuerpolizeilicher Vorschriften betraut sind, verständigen sich mit den
 zuständigen Feuerpolizeiorganen, wenn wesentliche Belange des Brandschutzes betroffen sind.
-§ 2. 1 Die feuerpolizeilichen Aufgaben werden von den poli- Gemeindetischen Gemeinden besorgt, soweit nicht die Kantonale Feuerpolizei feuerpolizei
+§ 2. 1 Die feuerpolizeilichen Aufgaben werden von den politischen GemeindeGemeinden besorgt, soweit nicht die Kantonale Feuerpolizei zustän- feuerpolizei
 a. Zuständigkeit
-zuständig ist.
+dig ist.
 2 Die Gemeinden bestellen hiefür fachkundige Organe.
 § 3. 1 Die Gemeindefeuerpolizei prüft die Baugesuche in Bezug b. Obliegenauf den Brandschutz und beantragt der Baubehörde die notwendigen heiten
 Brandschutzmassnahmen. Diese bilden Bestandteil der Baubewilligung. Die Gemeindefeuerpolizei kontrolliert die Einhaltung der feuerpolizeilichen Anordnungen.
-2 Sie erteilt die in die Zuständigkeit der Gemeinde fallenden feuerpolizeilichen Bewilligungen. Sie führt in den Gebäuden periodisch
-oder von Fall zu Fall feuerpolizeiliche Kontrollen durch und sorgt für
-die Behebung allfälliger Mängel, nötigenfalls durch Benützungsbeschränkung oder Ersatzvornahme.
+2 Sie erteilt die in die Zuständigkeit der Gemeinde fallenden feuerpolizeilichen Bewilligungen. Sie führt in den Gebäuden periodisch oder
+von Fall zu Fall feuerpolizeiliche Kontrollen durch und sorgt für die
+Behebung allfälliger Mängel, nötigenfalls durch Benützungsbeschränkung oder Ersatzvornahme.
 § 4. 1 Der Statthalter beaufsichtigt die Gemeindefeuerpolizei. Statthalter
 Diese erstattet dem Statthalter jährlich Bericht über ihre Tätigkeit.
 2 Der Statthalter leitet die Berichte mit seinen Bemerkungen und
@@ -45,7 +45,7 @@ Feuerpolizei
 sicherungsanstalt ausgeübt.
 Organisation
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -131,7 +131,7 @@ schutz, soweit sie sich nicht aus andern Gesetzen und deren Ausführungsbestimmu
 den Feuerpolizeivorschriften erlassen und dabei Richtlinien anerkannter Fachverbände ganz oder teilweise verbindlich erklären. Sie sorgt
 für geeignete Publikation.
 § 15.19 Gegen Anordnungen, die in Anwendung der Bestimmun- Rechtsschutz
-gen des Abschnitts «I. Feuerpolizei» ergangen sind, kann bei den Baurekurskommissionen Rekurs erhoben werden. Die Gebäudeversicherungsanstalt wird im Rekursverfahren angehört.
+gen des Abschnitts «I. Feuerpolizei» ergangen sind, kann beim Baurekursgericht20 Rekurs erhoben werden. Die Gebäudeversicherungsanstalt wird im Rekursverfahren angehört.
 
 II. Feuerwehrwesen
 § 16.16
@@ -148,7 +148,7 @@ durch die direkt Betroffenen nicht bewältigt werden können,
 c. B-Ereignis
 Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von gentechnisch veränderten oder pathogenen Organismen, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können,
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -235,7 +235,7 @@ durchführen.16
 4 Sie trifft die erforderlichen Anordnungen, wenn in einer Gemeinde
 oder in einem Betrieb die Einsatzbereitschaft gemäss Leistungsvorgaben der Gebäudeversicherungsanstalt nicht gewährleistet ist.16
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -299,24 +299,25 @@ c. die Ausbildung im ABC-Schutz.
 2 Sind mehrere Verursacher beteiligt, tragen sie die Kosten entsprechend ihren Anteilen an der Verursachung.
 3 Die Gebäudeversicherungsanstalt führt eine zentrale Inkassostelle und erlässt eine Verfügung über den Kostenersatz.
 4 Die Gebäudeversicherungsanstalt und das Amt für Abfall, Wasser,
-Energie und Luft erlassen einen Tarif über die zu verrechnenden
-Kosten.
-5 Bei fehlendem, unbekanntem oder zahlungsunfähigem Verursacher kann die Gebäudeversicherungsanstalt den Gemeinden, die
-einen Stützpunkt für den ABC-Schutz betreiben, angemessenen Ersatz für die Kosten des Feuerwehreinsatzes leisten.
+Energie und Luft erlassen einen Tarif über die zu verrechnenden Kosten.
+5 Bei fehlendem, unbekanntem oder zahlungsunfähigem Verursacher
+kann die Gebäudeversicherungsanstalt den Gemeinden, die einen Stützpunkt für den ABC-Schutz betreiben, angemessenen Ersatz für die
+Kosten des Feuerwehreinsatzes leisten.
 § 30.15 Die Gemeinden und die Gebäudeversicherungsanstalt Hoheitliche
 nehmen die ihnen durch dieses Gesetz und die kantonale Feuerwehr- Tätigkeit
 verordnung6 übertragenen Aufgaben im Feuerwehrwesen mit hoheitlichen Befugnissen wahr.
 § 31.16 1 Die Gebäudeversicherungsanstalt kann Gemeinden und Subventionen
-Betrieben, die eine anerkannte Betriebsfeuerwehr oder einen Betriebslöschzug unterhalten, Subventionen für Bauten und Anschaffungen
-der Feuerwehr gewähren.
-2 Gemeinden mit Stützpunktfeuerwehr kann die Gebäudeversicherungsanstalt auch Subventionen an die Unterhalts- und Betriebskosten leisten. Sie kann die Kosten für die zusätzliche Stützpunktausrüstung sowie für Einsätze ausserhalb der Standortgemeinde
-übernehmen.
+Betrieben, die eine anerkannte Betriebsfeuerwehr oder einen Betriebslöschzug unterhalten, Subventionen für Bauten und Anschaffungen der
+Feuerwehr gewähren.
+2 Gemeinden mit Stützpunktfeuerwehr kann die Gebäudeversicherungsanstalt auch Subventionen an die Unterhalts- und Betriebskosten
+leisten. Sie kann die Kosten für die zusätzliche Stützpunktausrüstung
+sowie für Einsätze ausserhalb der Standortgemeinde übernehmen.
 3 Die Gebäudeversicherungsanstalt kann Gemeinden, Genossenschaften, Korporationen und Privaten Subventionen an die Erstellung,
 Erneuerung und den Unterhalt von Hydranten gewähren, soweit diese
 dem Feuerlöschwesen dienen.
 4 Die Subventionen richten sich nach der Finanzlage der Gebäudeversicherungsanstalt. Der Regierungsrat regelt die Einzelheiten.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
 
@@ -341,8 +342,7 @@ Pflichten
 Privater
 a. Alarmpflicht
 
-§ 33. Wer einen Brandausbruch, eine Explosion oder ein schadenstiftendes Elementarereignis beobachtet, hat die Feuerwehr zu
-alarmieren.
+§ 33. Wer einen Brandausbruch, eine Explosion oder ein schadenstiftendes Elementarereignis beobachtet, hat die Feuerwehr zu alarmieren.
 
 b. Hilfeleistungspflicht
 
@@ -424,7 +424,7 @@ seit 1. Januar 1991 (OS 51, 350).
 1. Januar 1998 (OS 54, 460).
 2
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 9
 
@@ -450,5 +450,7 @@ In Kraft seit 1. Juni 2009.
 2010.
 19 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010 (OS 65, 463).
+20 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
+der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 
 10
