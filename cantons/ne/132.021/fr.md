@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.021"
 title: "Arrêté temporaire d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63532/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12113"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ janvier
 
 Arrêté temporaire d'application
 de la loi fédérale sur les étrangers (ALEtr)
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les étrangers (LEtr), du 16 décembre 20051);
@@ -67,7 +71,9 @@ Art. 5 Le service des migrations est l'autorité compétente pour ordonner:
 a) la détention en vue du renvoi ou de l'expulsion en cas de non-collaboration
 à l'obtention de documents de voyage (art. 77 LEtr);
 b) la détention pour insoumission (art. 78 LEtr).
-FO 2008 No 9
+o
+
+FO 2008 N 9
 1)
 RS 142.20
 2)
@@ -78,20 +84,19 @@ RS 142.201
 132.021
 Contrôle judiciaire
 
-Art. 6 Le président du Tribunal de district dans lequel l'étranger a son lieu de
-séjour habituel, ou, à défaut, le président du Tribunal du district dans lequel
-l'intéressé a été interpellé, est l’autorité judiciaire compétente pour contrôler la
-légalité et l'adéquation des mises en détention en vue du renvoi ou de
-l'expulsion en cas de non-collaboration à l'obtention de documents de voyage
-(art. 77 LEtr) et pour insoumission (art. 78 LEtr) ainsi que, a posteriori et sur
-requête, de la légalité de la mise en rétention (art. 73 LEtr).
+Art. 63) Le Tribunal des mesures de contrainte est l'autorité judiciaire
+compétente pour contrôler la légalité et l'adéquation des mises en détention en
+vue du renvoi ou de l'expulsion en cas de non-collaboration à l'obtention de
+documents de voyage (art. 77 LEtr) et pour insoumission (art. 78 LEtr) ainsi
+que, a posteriori et sur requête, de la légalité de la mise en rétention (art. 73
+LEtr).
 
 Dispositions
 applicables
 
 Art. 7 Pour le surplus, la loi fédérale sur les étrangers, du 16 décembre 2005,
 et la loi d'introduction de la loi fédérale sur le séjour et l'établissement des
-étrangers (LILSEE), du 12 novembre 19963), sont applicables.
+étrangers (LILSEE), du 12 novembre 19964), sont applicables.
 
 Entrée en vigueur
 et validité
@@ -104,7 +109,11 @@ Publication
 Art. 9 Le présent arrêté sera publié dans la Feuille officielle.
 
 3)
+4)
 
 2
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 132.02
