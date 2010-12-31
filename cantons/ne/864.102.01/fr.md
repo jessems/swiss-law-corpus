@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.102.01"
 title: "Arrêté concernant le financement des mesures de prévention contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/57629/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10909"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant le financement des mesures de prévention
 contre l'incendie et les éléments naturels
 
 Etat au
-1er mars 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961), et son règlement
@@ -60,7 +61,9 @@ Art. 2 Les mesures de prévention constructives exigées par la commune lors
 de la demande d’un permis de construire (nouvelles constructions,
 transformations, changements d’affectation) ne sont pas subventionnées.
 
-FO 2001 No 32
+o
+
+FO 2001 N 32
 1)
 RSN 861.10
 2)
@@ -139,9 +142,9 @@ décide de la promesse et de l’octroi de la subvention.
 2
 
 Ses décisions peuvent faire l’objet d’un recours auprès de la Chambre
-d’assurance, puis d’un recours au Tribunal administratif. La procédure de
-recours est régie par la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19797).
+d’assurance, puis d’un recours au Tribunal cantonal. La procédure de recours
+est régie par la loi sur la procédure et la juridiction administratives (LPJA), du
+27 juin 19797).
 Procédure
 
 Art. 6 1La demande de subvention doit être présentée par écrit à l'ECAI,
@@ -198,31 +201,33 @@ Art. 11 La subvention ne peut être accordée que si le matériel acheté,
 l’équipement acquis ou les matériaux utilisés pour la réalisation de l’installation
 ont fait l’objet d’une homologation officielle reconnue.
 
+6)
+
+7)
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
+RSN 152.130
+
+3
+
+864.102.01
 Nouvelle
 subvention
 
 Art. 12 La subvention ne peut être répétée pour le remplacement ou
 l’assainissement d’une installation, de matériel et d’équipement, avant un délai
 de dix ans.
-6)
-7)
 
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
-RSN 152.130
-
-3
-
-864.102.01
 CHAPITRE 2
 Dispositions transitoires et finales
-Abrogation du droit Art. 13
+Abrogation du droit Art. 13 L’arrêté concernant le financement des mesures de défense et de
 antérieur
-
-L’arrêté concernant le financement des mesures de défense et de
 prévention contre l’incendie et les éléments naturels, de lutte contre les
+
 hydrocarbures, les produits chimiques et la radioactivité, du 24 mars 19978),
 est abrogé.
-
 Promulgation et
 entrée en vigueur
 
