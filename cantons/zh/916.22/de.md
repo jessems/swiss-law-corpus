@@ -3,50 +3,44 @@ jurisdiction: "ZH"
 number: "916.22"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/126820/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22668"
 format: "pdf"
 ---
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)
 
 916.22
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)12
 (vom 26. Juli 2000)1
 Der Regierungsrat beschliesst:
 
 I. Tierseuchenbekämpfung
-§ 1. Die Gesundheitsdirektion vollzieht unter Mithilfe der Voll- Grundsatz
-zugsorgane die Tierseuchengesetzgebung.
+§ 1.12 Das Veterinäramt vollzieht unter Mithilfe der Vollzugsorgane Zuständigkeit
+die Tierseuchengesetzgebung.
 § 2. 1 Vollzugsorgane sind:
 Vollzugsorgane
 1. Die Kantonstierärztin oder der Kantonstierarzt als Leiterin oder
 als Leiter des Veterinäramtes,
 2. Die Bezirkstierärztinnen und -tierärzte,
 3.8 Die amtlichen Tierärztinnen und Tierärzte,
-4. Die kantonalen Bieneninspektorinnen und -inspektoren sowie
-die Bezirksbieneninspektorinnen und -inspektoren,
+4. Die kantonalen Bieneninspektorinnen und -inspektoren sowie die
+Bezirksbieneninspektorinnen und -inspektoren,
 5. Die Schätzungsexpertinnen und -experten,
 6. Die Wasenmeisterinnen und Wasenmeister,
-7. Behörden, Organe und Personen, welche seuchenpolizeiliche
-Spezialaufgaben erfüllen.
-2 Das Veterinäramt kann die Bezirkstierärztinnen und -tierärzte,
-die Bieneninspektorinnen und -inspektoren sowie deren Stellvertreterinnen und Stellvertreter zur Weiterbildung verpflichten.
-§ 3. 1 Der Regierungsrat wählt die Kantonstierärztin oder den Wahl
-Kantonstierarzt sowie die Bezirkstierärztinnen und -tierärzte und deren
-Stellvertretungen.
-2 Das Veterinäramt wählt die kantonalen Bieneninspektorinnen
-und -inspektoren sowie die Bezirksbieneninspektorinnen und -inspektoren und deren Stellvertretungen, die amtlichen Tierärztinnen und
-Tierärzte sowie die Schätzungsexpertinnen und -experten. Es setzt bei
-Bedarf Personen und Organe für Spezialaufgaben ein.8
-3 Die Gemeinden wählen die Wasenmeisterin oder den Wasenmeister unter Meldung an das Veterinäramt.
-§ 4. Das Veterinäramt vollzieht unter Mitwirkung der weiteren Veterinäramt
-tierseuchenpolizeilichen Organe die Tierseuchengesetzgebung. Es kann
-den Bezirkstierärztinnen und -tierärzten sowie den Bieneninspektorinnen und -inspektoren Weisungen erteilen.
+7. Behörden, Organe und Personen, welche seuchenpolizeiliche Spezialaufgaben erfüllen.
+2 Das Veterinäramt kann den Bezirkstierärztinnen und -tierärzten,
+den Bieneninspektorinnen und -inspektoren sowie deren Stellvertreterinnen und Stellvertretern Weisungen erteilen und sie zur Weiterbildung verpflichten.12
+§ 3.12 1 Das Veterinäramt wählt die kantonalen Bieneninspek- Wahl
+torinnen und -inspektoren sowie die Bezirksbieneninspektorinnen
+und -inspektoren und deren Stellvertretungen, die amtlichen Tierärztinnen und Tierärzte sowie die Schätzungsexpertinnen und -experten.
+Es setzt bei Bedarf Personen und Organe für Spezialaufgaben ein.8
+2 Die Gemeinden wählen die Wasenmeisterin oder den Wasenmeister unter Meldung an das Veterinäramt.
+§ 4.13
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 1
 
@@ -54,7 +48,7 @@ den Bezirkstierärztinnen und -tierärzten sowie den Bieneninspektorinnen und -i
 Bezirkstierärztinnen
 und -tierärzte
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)
 
 § 5.8 Die Bezirkstierärztinnen und -tierärzte sowie ihre Stellvertreterinnen und Stellvertreter sind amtliche Tierärzte im Sinne von
 Art. 302 der Eidgenössischen Tierseuchenverordnung (TSV)3. Das Veterinäramt kann ihnen insbesondere im Bereich des Tierschutzes weitere
@@ -79,8 +73,8 @@ und
 Anordnung der notwendigen seuchenpolizeilichen Massnahmen und
 können den Bezirksbieneninspektorinnen und -inspektoren Weisungen erteilen.
 2 Die Bezirksbieneninspektorinnen und -inspektoren sowie ihre
-Stellvertreterinnen und Stellvertreter sind Bieneninspektoren im
-Sinne von Art. 309 TSV3.
+Stellvertreterinnen und Stellvertreter sind Bieneninspektoren im Sinne
+von Art. 309 TSV3.
 
 Mitwirkung
 von Behörden
@@ -97,12 +91,11 @@ die Küchen- und Speiseabfälle als Tierfutter an Betriebe ohne gültige
 Bewilligung des Veterinäramtes abgeben.
 4 Die im Amt für Landschaft und Natur zuständige Stelle für die
 Fischerei informiert das Veterinäramt umgehend, falls bei ihr Meldungen über den Verdacht oder Ausbruch einer Fischseuche eingehen.
-5 Die Strafuntersuchungs- und Gerichtsinstanzen melden dem
-Veterinäramt Erledigungsentscheide aus Verfahren wegen Verstössen
-gegen die Tierseuchengesetzgebung.
+5 Die Strafuntersuchungs- und Gerichtsinstanzen melden dem Veterinäramt Erledigungsentscheide aus Verfahren wegen Verstössen gegen
+die Tierseuchengesetzgebung.
 2
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)
 
 916.22
 
@@ -114,14 +107,14 @@ von wenigen Tieren, sofern die Tiere einer Art aus dem gleichen Betrieb stammen.
 § 11.9
 
 II. Sömmerungsvorschriften5
-§ 11 a. 1 Alle Klauentiere, die zum Zweck der Sömmerung auf GesundheitsHirten- und Sömmerungsbetriebe (Alpen) getrieben werden, müssen zustand und
+§ 11 a.5 1 Alle Klauentiere, die zum Zweck der Sömmerung auf GesundheitsHirten- und Sömmerungsbetriebe (Alpen) getrieben werden, müssen zustand und
 Impfungen
 gesund und frei von ansteckenden Krankheiten sein.8
 2 Wiederkäuer müssen vor dem Auftrieb gegen Blauzungenkrankheit geimpft werden, sofern das Bundesrecht in diesem Jahr eine Impfung vorschreibt.10
 3 Schafe sind insbesondere daraufhin zu prüfen, ob sie hinken oder
 klinische Anzeichen von infektiöser Augenentzündung aufweisen.
 Herden mit hinkenden Schafen sind in den Herkunftsbestand zurückzuweisen, bevor sie sich mit anderen Herden mischen können.
-§ 11 b. 1 Die auf der Alp verantwortliche Tierhalterin oder der Krankheitsauf der Alp verantwortliche Tierhalter (Alptierhalterin bzw. Alptier- verdacht
+§ 11 b.5 1 Die auf der Alp verantwortliche Tierhalterin oder der Krankheitsauf der Alp verantwortliche Tierhalter (Alptierhalterin bzw. Alptier- verdacht
 halter) sowie das weitere Alppersonal sind verpflichtet, die Sömmerungstiere gewissenhaft zu beobachten und bei Krankheitsverdacht
 die für den Betrieb zuständige Tierärztin oder den für den Betrieb
 zuständigen Tierarzt beizuziehen.8
@@ -135,13 +128,13 @@ gebiet gebracht, dürfen sie nicht mit Schlacht- oder Handelsvieh aus
 anderen Betrieben zusammen befördert werden. Der Transport darf
 nur in gereinigten und desinfizierten Tiertransportfahrzeugen erfolgen.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 3
 
 916.22
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)
 
 Begleitdokumente
 und Tierlisten
@@ -155,7 +148,7 @@ den Tieren an den Herkunftsbetrieb zurückgegeben.
 
 Tierverkehrsdatenbank
 
-§ 11 f. 1 Tierbewegungen zum und vom Hirten- und Sömmerungsbetrieb müssen an die Tierverkehrsdatenbank nach Art. 14 TSV3
+§ 11 f.5 1 Tierbewegungen zum und vom Hirten- und Sömmerungsbetrieb müssen an die Tierverkehrsdatenbank nach Art. 14 TSV3
 gemeldet werden. Davon ausgenommen ist der Abgang in den Herkunftsbetrieb.8
 2 Diese Meldepflichten gelten auch für die Sömmerung von Tieren
 im Ausland.
@@ -190,7 +183,7 @@ Wasenmeisterin oder einen Wasenmeister zur Betreuung zu. Sie können einen Samme
 
 4
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)
 
 916.22
 
@@ -226,13 +219,13 @@ ordnete Untersuchungen sowie für Verdachtsabklärungen im Rahmen der Kosten fü
 von bekämpfungspflichtigen Tierseuchen. Es bestimmt im Einzelfall Laboruntersuchungen
 oder für einzelne Seuchen generell, ob auch die Kosten für die Untersuchung von zu überwachenden Tierseuchen übernommen werden.
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 5
 
 916.22
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)
 
 2 Das Veterinäramt bestimmt die Laboratorien, in welche die Proben
 zur Untersuchung auf Tierseuchenerreger einzusenden sind, soweit es
@@ -287,7 +280,7 @@ diejenigen gemäss Ziff. 5 um Fr. 1.10.11
 3 Der Mindestbetrag pro Klauentierbetrieb beträgt Fr. 20.
 6
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)
 
 916.22
 
@@ -321,7 +314,7 @@ LS 916.21.
 seit 1. August 2007.
 2
 
-1. 7. 09 - 65
+1. 1. 11 - 71
 
 7
 
@@ -329,7 +322,7 @@ seit 1. August 2007.
 
 6
 
-Kantonale Tierseuchenverordnung
+Kantonale Tierseuchenverordnung (KTSV)
 
 Fassung gemäss RRB vom 13. Juni 2007 (OS 62, 184; ABl 2007, 1056). In Kraft
 seit 1. August 2007.
@@ -343,5 +336,9 @@ Kraft seit 1. April 2008.
 seit 1. Mai 2009.
 11 Fassung gemäss RRB vom 31. März 2009 (OS 64, 126; ABl 2009, 547). In Kraft
 seit 1. Mai 2009.
+12 Fassung gemäss RRB vom 6. Okober 2010 (OS 65, 755; ABl 2010, 2181). In
+Kraft seit 1. Januar 2011.
+13 Aufgehoben durch RRB vom 6. Okober 2010 (OS 65, 755; ABl 2010, 2181). In
+Kraft seit 1. Januar 2011.
 
 8
