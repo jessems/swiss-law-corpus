@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "160.310.1"
 title: "Verfassung der Evangelisch-reformierten Kantonalkirche Schwyz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85584/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17402"
 format: "pdf-layout"
 ---
@@ -164,19 +164,21 @@ In den Aufgabenbereich der Kirchgemeindeversammlung fallen:
 
 ## C. Kirchgemeinderat
 
-###### § 18 Zusammensetzung
+###### § 18[^4] Organisation
 
 <sup>1</sup> Der Kirchgemeinderat besteht aus dem Kirchgemeindepräsidenten und vier bis acht weiteren Mitgliedern. Er konstituiert sich selbst, sofern die Gemeindeordnung nichts anderes vorsieht.
 
-<sup>2</sup> Der Kirchgemeindepräsident führt zusammen mit einem anderen Mitglied des Kirchgemeinderates die rechtsverbindliche Unterschrift. Er vereidigt die Kirchgemeinderäte.
+<sup>2</sup> Die Unterschriftsberechtigung wird durch den Kirchgemeinderat geregelt.
 
-<sup>3</sup> Der Kirchgemeinderat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+<sup>3</sup> Der Kirchgemeindepräsident vereidigt die Kirchgemeinderäte.
 
-<sup>4</sup> Pfarrer sind verpflichtet, an den Sitzungen des Kirchgemeinderates teilzunehmen. Sie haben beratende Stimme und Antragsrecht.
+<sup>4</sup> Der Kirchgemeinderat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
-<sup>5</sup> Weitere Mitarbeiter der Kirchgemeinde können bei Bedarf beigezogen werden.
+<sup>5</sup> Pfarrer sind verpflichtet, an den Sitzungen des Kirchgemeinderates teilzunehmen. Sie haben beratende Stimme und Antragsrecht.
 
-<sup>6</sup> Die Kirchgemeinderatssitzungen sind nicht öffentlich. Die Teilnehmer unterstehen der Schweigepflicht.
+<sup>6</sup> Weitere Mitarbeiter der Kirchgemeinde können bei Bedarf beigezogen werden.
+
+<sup>7</sup> Die Kirchgemeinderatssitzungen sind nicht öffentlich. Die Teilnehmer unterstehen der Schweigepflicht.
 
 ###### § 19 Aufgaben
 
@@ -218,7 +220,7 @@ Die Evangelisch-reformierte Kantonalkirche und die Kirchgemeinden sind auf die M
 
 <sup>2</sup> Pfarrer versehen ihre Aufgaben nach den Grundsätzen dieser Verfassung.
 
-###### § 25[^4] Wählbarkeit
+###### § 25[^5] Wählbarkeit
 
 <sup>1</sup> Ins Pfarramt ist wählbar, wer die folgenden Voraussetzungen erfüllt:
 
@@ -314,7 +316,7 @@ Alle Verfassungsänderungen, Gesetze und Verordnungen der Synode sowie deren Bes
 
 <sup>3</sup> Die Mitglieder des Kirchenrates der Kantonalkirche nehmen an der Synode mit beratender Stimme teil.
 
-###### § 37[^5] Aufgaben
+###### § 37[^6] Aufgaben
 
 In den Aufgabenbereich der Synode fallen:
 
@@ -371,7 +373,7 @@ In den Aufgabenbereich der Synode fallen:
 
 ## D. Kirchenrat
 
-###### § 41[^6] Zusammensetzung
+###### § 41[^7] Zusammensetzung
 
 <sup>1</sup> Der Kirchenrat der Kantonalkirche besteht aus dem Präsidenten, dem Finanzverwalter und drei bis fünf weiteren Mitgliedern. Er konstituiert sich selbst.
 
@@ -379,7 +381,7 @@ In den Aufgabenbereich der Synode fallen:
 
 <sup>3</sup> Der Kirchenratspräsident führt zusammen mit einem anderen Kirchenratsmitglied die rechtsverbindliche Unterschrift.
 
-###### § 42[^7] Aufgaben
+###### § 42[^8] Aufgaben
 
 <sup>1</sup> Der Kirchenrat leitet die Evangelisch-reformierte Kantonalkirche, vollzieht die Beschlüsse der Synode und vertritt die Kantonalkirche nach aussen.
 
@@ -434,7 +436,7 @@ Die Geschäftsprüfungskommission der Kantonalkirche besteht aus dem Präsidente
 
 # VI. Gemeinsame Bestimmungen
 
-###### § 49[^8] Amtsdauer – Beginn und Beendigung
+###### § 49[^9] Amtsdauer – Beginn und Beendigung
 
 <sup>1</sup> Die Amtsdauer der Synodalen und aller Kirchenbehörden beträgt vier Jahre, eine Wiederwahl ist möglich.
 
@@ -476,13 +478,13 @@ Sofern das kirchliche Recht keine entsprechende Vorschrift enthält, kommt sinng
 
 ###### § 55 Inkrafttreten
 
-<sup>1</sup> Diese Verfassung bedarf der Zustimmung der stimmberechtigten Mitglieder der Kirchgemeinden[^9] und der Genehmigung durch den Kantonsrat.
+<sup>1</sup> Diese Verfassung bedarf der Zustimmung der stimmberechtigten Mitglieder der Kirchgemeinden[^10] und der Genehmigung durch den Kantonsrat.
 
 <sup>2</sup> Die Verfassung tritt auf den 1. Januar des nach der Genehmigung durch den Kantonsrat folgenden Jahres in Kraft.
 
 ###### § 56 Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verfassung[^10] werden alle bisher geltenden kirchlichen Erlasse aufgehoben, soweit sie der Verfassung widersprechen.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verfassung[^11] werden alle bisher geltenden kirchlichen Erlasse aufgehoben, soweit sie der Verfassung widersprechen.
 
 <sup>2</sup> Davon ausgenommen sind die Statuten und Reglemente der Kirchgemeinden, welche innert 5 Jahren der Verfassung anzupassen sind.
 
@@ -492,13 +494,14 @@ Sofern das kirchliche Recht keine entsprechende Vorschrift enthält, kommt sinng
 
 <sup>2</sup> Die Neuwahlen haben spätestens an der ersten Kirchgemeindeversammlung nach Inkrafttreten dieser Verfassung bzw. an der ersten Synode stattzufinden. Bis dahin bleiben die bisherigen Amtsträger im Amt.
 
-[^1]: Nicht im Abl veröffentlicht. Mit Änderungen vom 10. November 2001 (GS 20-330) und vom 21. April 2007 (GS 21-165).
+[^1]: Nicht im Abl veröffentlicht. Mit Änderungen vom 10. November 2001 (GS 20-330), vom 21. April 2007 (GS 21-165) und vom 17. April 2010 (GS 22-109).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 2 in der Fassung vom 10. November 2001.
-[^4]: Abs. 1 Bst. a in der Fassung vom 10. November 2001.
-[^5]: Bst. c und k in der Fassung vom 10. November 2001.
-[^6]: Abs. 1 und 2 in der Fassung vom 10. November 2001.
-[^7]: Abs. 2 Bst. f, g und h (neu) in der Fassung vom 21. April 2007.
-[^8]: Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 21. April 2007.
-[^9]: Angenommen in der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein (Abl 1996 1672).
-[^10]: 1. Januar 1998 (Abl 1997 1862); Inkrafttreten der Änderungen: vom 10. November 2001 am 1. Januar 2003 und vom 21. April 2007 am 1. Januar 2008 (Abl 2007 2424).
+[^4]: Überschrift sowie Abs. 2 und 3 (neu) in der Fassung vom 17. April 2010. Bisherige Abs. 3 bis 6 werden zu Abs. 3 bis 7.
+[^5]: Abs. 1 Bst. a in der Fassung vom 10. November 2001.
+[^6]: Bst. c und k in der Fassung vom 10. November 2001.
+[^7]: Abs. 1 und 2 in der Fassung vom 10. November 2001.
+[^8]: Abs. 2 Bst. f, g und h (neu) in der Fassung vom 21. April 2007.
+[^9]: Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 21. April 2007.
+[^10]: Angenommen in der Volksabstimmung vom 1. Dezember 1996 mit 1116 Ja gegen 169 Nein (Abl 1996 1672).
+[^11]: 1. Januar 1998 (Abl 1997 1862); Inkrafttreten der Änderungen: vom 10. November 2001 am 1. Januar 2003, vom 21. April 2007 am 1. Januar 2008 (Abl 2007 2424) und vom 17. April 2010 am 1. Januar 2011 (Abl 2010 2848).
