@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/352"
 title: "Ordinanza del DFI del 16 maggio 2007 sui controlli nell'ambito della convenzione sulla conservazione delle specie (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20100715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20100715-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sulla conservazione delle specie
 453.1
 
 (Ordinanza sui controlli CITES)
-del 16 maggio 2007 (Stato 15 luglio 2010)
+del 16 maggio 2007 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale dell’economia,
-visti gli articoli 1 capoverso 2, 8 capoverso 2 lettera b e 30 capoverso 1
-dell’ordinanza del 18 aprile 20071 sulla conservazione delle specie (OCS),
+visti gli articoli 1 capoverso 2, 8 capoverso 2 lettera b, 21 capoverso 2 e 30
+dell’ordinanza del 18 aprile 20071 sulla conservazione delle specie (OCS),2
 ordina:
 Art. 1
 
@@ -34,7 +34,7 @@ Art. 2
 Dichiarazione di animali, piante e prodotti
 (art. 1 cpv. 2 e 22 OCS)
 
-1 Gli animali, le piante e i prodotti elencati nell’allegato devono essere dichiarati
+1 Gli animali, le piante e i prodotti elencati nell’allegato 13 devono essere dichiarati
 
 all’ufficio doganale in caso di importazione o esportazione.
 2 Fanno eccezione i prodotti di cui all’articolo 4 e all’articolo 9 capoverso 1 OCS.
@@ -62,13 +62,20 @@ articoli in pelle di rettili.
 RU 2007 2677
 1
 RS 453
+2
+Nuovo testo giusta il n. II dell'O del DFE del 14 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5389).
+3
+Nuova espr. giusta il n. II dell'O del DFE del 14 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5389). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
 453.1
-Art. 4
 
 Protezione della natura e del paesaggio
+
+Art. 4
 
 Traffico turistico
 (art. 9 cpv. 2 OCS)
@@ -77,7 +84,7 @@ Traffico turistico
 
 do le quantità massime indicate non sono richiesti i documenti di cui all’articolo 7
 OCS, né i permessi di cui all’articolo 8 OCS, né le dichiarazioni di cui all’articolo 22 OCS:
-a.2 caviale delle specie di storione (Acipenseriformes spp.): 125 grammi;
+a.4 caviale delle specie di storione (Acipenseriformes spp.): 125 grammi;
 b.
 
 «bastoni della pioggia» (Trichocereus = Echinopsis spp., Eulychnia spp.):
@@ -85,7 +92,7 @@ b.
 
 c.
 
-prodotti delle specie di coccodrillo menzionate nell’allegato II della Convenzione del 3 marzo 19733 sul commercio internazionale di specie di fauna
+prodotti delle specie di coccodrillo menzionate nell’allegato II della Convenzione del 3 marzo 19735 sul commercio internazionale di specie di fauna
 e di flora selvatiche minacciate di estinzione (CITES): 2 esemplari;
 
 d.
@@ -99,12 +106,20 @@ conchiglie Tridacne, esemplari singoli o a coppie (Tridacnidae spp.): fino a
 
 2 Le quantità indicate si intendono al giorno e per persona.
 
+Art. 4a6
+
+Divieti di importazione temporanei
+(art. 21 cpv. 2 OCS)
+
+L’importazione di animali, piante e prodotti di cui all’allegato 2 provenienti dai
+Paesi menzionati in detto allegato è temporaneamente vietata.
 Art. 5
 
 Controlli obbligatori in caso di importazione
 (art. 29 cpv. 1 OCS)
 
-1 Per gli animali e i prodotti di origine animale elencati nell’allegato sono sempre
+1 Per gli animali e i prodotti di origine animale elencati nell’allegato 1 sono sempre
+
 previsti un controllo documentale, un controllo d’identità e un controllo fisico.
 2 Fanno eccezione:
 
@@ -122,21 +137,21 @@ Art. 6
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 16 giugno 19754 sui controlli nell’ambito della convenzione sulla
+L’ordinanza del 16 giugno 19757 sui controlli nell’ambito della convenzione sulla
 conservazione delle specie è abrogata.
-
-2
-3
 4
+5
+6
 
 2
 
 Nuovo testo giusta il n. I dell'O del DFE del 2 giu. 2008, in vigore dal 15 giu. 2008
 (RU 2008 2433).
 RS 0.453
-[RU 1975 1072, 1982 948, 1987 2603, 1988 1540, 1996 2804, 2000 317, 2001 976]
+Introdotto dal n. I dell'O del DFE del 14 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5389).
 
-O sui controlli CITES
+Ordinanza sui controlli CITES
 
 Art. 7
 
@@ -146,13 +161,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
+7
+
+[RU 1975 1072, 1982 948, 1987 2603, 1988 1540, 1996 2804, 2000 317, 2001 976]
+
 3
 
 453.1
 
 Protezione della natura e del paesaggio
 
-Allegato5
+Allegato 18
 (art. 2 cpv. 1 e 5 cpv. 1)
 
 Animali, piante e prodotti da dichiarare all’ufficio doganale
@@ -178,9 +197,9 @@ ex 0301.9980
 ex 0307.9100
 ex 9508.1000/9000
 
-5
+8
 
-6
+9
 
 4
 
@@ -192,7 +211,7 @@ Balene, delfini e marsovini (mammiferi della specie dei
 cetacei); lamantini e dugonghi (mammiferi della specie dei
 sireni)
 Tutti gli altri mammiferi non addomesticati, esclusi i furetti, i
-roditori non soggetti alle disposizioni CITES6 e i cincillà da
+roditori non soggetti alle disposizioni CITES9 e i cincillà da
 allevamento
 Tutti i rettili
 Tutti gli uccelli rapaci
@@ -216,14 +235,14 @@ C.konjoi, C.secundum)
 Animali selvatici vivi per circhi e serragli; animali menzionati
 negli allegati CITES
 
-Aggiornato dal n. II dell’O del DFE del 2 giu. 2008 (RU 2008 2433), dai n. I delle O del
-DFE del 6 mag. 2009 (RU 2009 1831) e del 18 giu. 2010, in vigore dal 15 lug. 2010
-(RU 2010 2955).
+Originario allegato. Aggiornato dal n. II dell’O del DFE del 2 giu. 2008 (RU 2008 2433),
+dai n. I delle O del DFE del 6 mag. 2009 (RU 2009 1831) e del 18 giu. 2010, in vigore dal
+15 lug. 2010 (RU 2010 2955).
 RS 0.453
 
 453.1
 
-O sui controlli CITES
+Ordinanza sui controlli CITES
 
 Voce di tariffa
 
@@ -377,7 +396,7 @@ renna
 
 453.1
 
-O sui controlli CITES
+Ordinanza sui controlli CITES
 
 Voce di tariffa
 
@@ -555,7 +574,7 @@ in scaglia di tartaruga o con parti di questa
 
 453.1
 
-O sui controlli CITES
+Ordinanza sui controlli CITES
 
 Voce di tariffa
 
@@ -694,7 +713,7 @@ sandalo rosso (Pterocarpus santalinus)
 
 453.1
 
-O sui controlli CITES
+Ordinanza sui controlli CITES
 
 Voce di tariffa
 
@@ -814,7 +833,7 @@ palissandro (Aniba rosaeodora), Magnolia liliifera var. obovata
 
 453.1
 
-O sui controlli CITES
+Ordinanza sui controlli CITES
 
 Voce di tariffa
 
@@ -934,7 +953,7 @@ nacchere (castagnette) con palissandro di Rio o jacaranda
 
 453.1
 
-O sui controlli CITES
+Ordinanza sui controlli CITES
 
 Voce di tariffa
 
@@ -981,6 +1000,216 @@ disposizioni CITES
 
 453.1
 
+Protezione della natura e del paesaggio
+
+Allegato 210
+(art. 4a)
+
+Animali, piante e prodotti la cui importazione
+è temporaneamente vietata
+Paese
+
+Animale, pianta, prodotto
+
+Notifica11
+
+Armenia
+Bahrein
+(Stato non contraente)
+Comore
+
+Falco cherrug
+Falco cherrug
+
+N. 2009/032 (27 lug. 2009)
+N. 2009/032 (27 lug. 2009)
+
+Phelsuma comorensis;
+Phelsuma v-nigra
+Poicephalus robustus;
+Stigmochelys (in passato
+Geochelone) pardalis
+Prunus africana
+Tutte le importazioni,
+esportazioni e riesportazioni
+commerciali
+Tutte le importazioni,
+esportazioni e riesportazioni
+commerciali
+Strombus gigas
+Psittacus erithacus
+Prunus africana
+Strombus gigas
+
+N. 2009/032 (27 lug. 2009)
+
+Falco cherrug
+
+N. 2009/032 (27 lug. 2009)
+
+Corucia zebrata
+Ornithoptera urvillianus
+Ornithoptera victoriae
+Saiga tatarica
+È consentita l’importazione di
+esemplari vivi provenienti da
+stabilimenti di allevamento per
+la conservazione delle specie.
+Cuora galbinifrons
+Naja spp. (= N. atra,
+N. kaouthia, N. siamensis)
+Dendrobium nobile
+
+N. 2009/032 (27 lug. 2009)
+
+Congo
+(Repubblica democratica)
+
+Gabon
+Gibuti
+Grenada
+Guinea Equatoriale
+Haiti
+(Stato non contraente)
+Iraq
+(Stato non contraente)
+Isole Salomone
+
+Kazakistan
+
+Laos
+
+10
+11
+
 16
 
+N. 2009/032 (27 lug. 2009)
+
+N. 2008/041 (7 lug. 2008)
+N. 2006/073 (14 dic. 2006)
+N. 2009/032 (27 lug. 2009)
+N. 2009/032 (27 lug. 2009)
+N. 2009/032 (27 lug. 2009)
+
+N. 2009/032 (27 lug. 2009)
+
+N. 2009/032 (27 lug. 2009)
+N. 2009/032 (27 lug. 2009)
+
+Introdotto dal n. II cpv. 2 dell'O del DFE del 14 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5389).
+Le notifiche sono consultabili sul sito Internet del Segretariato CITES (www.cites.org)
+
+453.1
+
+Ordinanza sui controlli CITES
+
+Paese
+
+Animale, pianta, prodotto
+
+Madagascar
+
+Mali
+Mauritania
+
+Mozambico
+
+Nigeria
+Ruanda
+Russia
+
+Somalia
+
+Tagikistan
+(Stato non contraente)
+Tanzania
+
+Notifica
+
+Coracopsis vasa;
+N. 2009/032 (27 lug. 2009)
+Calumma spp. e Furcifer spp. (in
+passato Chamaeleo spp.) (fanno
+eccezione F. lateralis, F. oustaleti, F.pardalis e F. verrucosus);
+Phelsuma spp. (fanno eccezione
+P. laticauda, P. lineata,
+P. madagascariensis,
+P. quadriocellata)
+Cycadaceae, Stangeriaceae e
+Zamiaceae
+Poicephalus robustus
+N. 2009/032 (27 lug. 2009)
+Uromastyx dispar
+Falco cherrug
+N. 2009/032 (27 lug. 2009)
+Tutte le importazioni,
+N. 2004/055 (30 lug. 2004)
+esportazioni e riesportazioni
+commerciali
+N. 2009/032 (27 lug. 2009)
+Cordylus tropidosternum
+Cycadaceae, Stangeriaceae e
+Zamiaceae
+Tutte le importazioni,
+N. 2005/038 (19 giu. 2005)
+esportazioni e riesportazioni
+Tutte le importazioni, esportazio- N. 2006/073 (14 dic. 2006)
+ni e riesportazioni commerciali
+N. 2009/032 (27 lug. 2009)
+Saiga tatarica
+È consentita l’importazione di
+esemplari vivi provenienti da
+stabilimenti di allevamento per
+la conservazione delle specie.
+Tutte le importazioni,
+N. 2008/041 (3 lug. 2004)
+esportazioni e riesportazioni
+commerciali
+N. 2006/074 (14 dic. 2006)
+Tutte le importazioni,
+esportazioni e riesportazioni
+commerciali
+N. 2008/041 (3 lug. 2008)
+Tutte le importazioni,
+esportazioni e riesportazioni
+Falco cherrug
+N. 2009/032 (27 lug. 2009)
+Agapornis fischeri
+N. 2009/032 (27 lug. 2009)
+Malacochersus tornieri
+È consentito il commercio di
+esemplari prodotti in stabilimenti
+per i quali è fissata una quota
+annua di esportazione tra l’organo
+di gestione CITES e il Segretariato CITES.
+Prunus africana
+
+17
+
+453.1
+
 Protezione della natura e del paesaggio
+
+Paese
+
+Animale, pianta, prodotto
+
+Notifica
+
+Togo
+Vietnam
+
+Poicephalus robustus
+Cuora amboinensis;
+Cuora galbinifrons
+Cycadaceae, Stangeriaceae e
+Zamiaceae
+
+N. 2009/032 (27 lug. 2009)
+N. 2009/032 (27 lug. 2009)
+
+18
+
+N. 2009/032 (27 lug. 2009)
