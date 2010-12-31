@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "it"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/50831/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50836/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ del cancelliere.
 1) CSC 110.100
 2) CSC 170.300
 
-1.1.2010
+1.1.2011
 
 1
 
@@ -120,7 +120,7 @@ d) Dipartimento delle finanze e dei comuni
 e) Dipartimento costruzioni, trasporti e foreste
 f) Cancelleria dello Stato quale organo di coordinamento
 
-1.1.2010
+1.1.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -183,7 +183,7 @@ In casi particolari, segnatamente in caso di urgenza o se decisioni singole deci
 vengono emanate in gran numero, la firma può essere apposta con timbro ricorso
 fac-simile o con modello elettronico.
 
-1.1.2010
+1.1.2011
 
 3
 
@@ -226,7 +226,7 @@ La presente ordinanza entra in vigore 4) insieme alla legge sull'organizzazione 
 
 4
 
-1.1.2010
+1.1.2011
 
 170.310
 Appendice 1
@@ -277,7 +277,7 @@ g) Sviluppo del territorio
 – costruire fuori dalle zone edificabili
 h) Costruzione di abitazioni e locazione
 
-1.1.2010
+1.1.2011
 
 5
 
@@ -317,10 +317,9 @@ a) Giustizia
 b) Diritto ed esecuzione penali
 – diritto penale generale
 – esecuzione pene e misure
-c) Diritto di cittadinanza e diritto civile
+c) 1)Diritto di cittadinanza e diritto civile
 – naturalizzazioni
 – stato civile
-– 1)gratuito patrocinio (presa di posizione in procedure civili)
 d) Avvocatura e notariato
 
 B.
@@ -330,17 +329,18 @@ a) Polizia cantonale
 – compiti generali di polizia
 – polizia stradale
 – polizia criminale
+– polizia di pubblica sicurezza
 
-1) Introduzione giusta art. 8 n. 1 dell'ordinanza sull'onorario degli avvocati; CSC
+1) Testo giusta numero 1 dell'appendice OLACPC, CSC 320.110; entrato in vigore
 
-310.250; entrata in vigore il 1° aprile 2009
+il 1° gennaio 2011
 
 6
 
-1.1.2010
+1.1.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
-–
+
 b)
 
 c)
@@ -359,10 +359,7 @@ C.
 
 170.310
 
-polizia di pubblica sicurezza
-
 1)Diritto degli stranieri
-
 – polizia degli stranieri
 – integrazione
 – asilo
@@ -402,19 +399,19 @@ e) Polizia sanitaria
 – vigilanza
 – autorizzazioni
 f) Tutela della salute
+g) Medicamenti
 
 1) Testo giusta l'art. 49 n. 1 dell'ordinanza relativa alla legge d'applicazione della
 
 legislazione federale sugli stranieri e sull'asilo; CSC 618.110; entrato in vigore
 il 1° agosto 2009
-1.1.2010
+1.1.2011
 
 7
 
 170.310
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
-g) Medicamenti
 h) Assicurazione malattia
 – riduzione dei premi
 – obbligo di assicurazione
@@ -475,7 +472,7 @@ Acque e acque di scarico
 Rifiuti e ghiaia
 Aria, rumore, radiazioni
 
-1.1.2010
+1.1.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
 
@@ -503,8 +500,7 @@ f) Imposte
 – esecuzione dell'imposta federale diretta
 – legislazione (imposte generali)
 – imposte comunali
-– 1)gratuito patrocinio (obbligo di rimborso in procedure
-amministrative, civili e penali)
+– 1)gratuito patrocinio (presa di posizione prima della concessione, nonché obbligo di rimborso in procedure amministrative, civili e penali)
 g) Informatica
 h) Stime
 
@@ -530,20 +526,22 @@ a) Costruzione e manutenzione strade
 b) Arginature fiumi e torrenti
 c) Edilizia
 – progetti di costruzione
-– gestione di immobili
 
-1) Introduzione giusta art. 8 n. 1 dell'ordinanza sull'onorario degli avvocati; CSC
+1) Testo giusta numero 1 dell'appendice OLACPC, CSC 320.110; entrato in vigore
 
-310.250; entrata in vigore il 1° aprile 2009
-1.1.2010
+il 1° gennaio 2011
+1.1.2011
 
 9
 
 170.310
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
+–
 
 B.
+
+gestione di immobili
 
 Acqua ed energia
 a) Sfruttamento della forza idrica
@@ -598,10 +596,6 @@ d)
 e)
 f)
 g)
-h)
-i)
-j)
-k)
 
 Servizi generali di stato maggiore per il Governo
 Sostegno al Governo nella direzione
@@ -610,19 +604,22 @@ Coordinamento delle relazioni esterne
 Coordinamento electronic government
 Diritti politici
 Servizio traduzioni per il Governo e l'Amministrazione cantonale
-Legislazione formale
-Protezione dei dati
-Servizi centrali (servizio postale, servizio stampati e materiale,
-legalizzazioni)
-Servizio protocollare per incontri del Governo
+h) Legislazione formale
+i) Protezione dei dati
 
 1) Nuova denominazione "Efficienza energetica", cfr. DG n. 630 del 22 mag. 2007
 
 10
 
-1.1.2010
+1.1.2011
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
+
+170.310
+
+j) Servizi centrali (servizio postale, servizio stampati e materiale,
+legalizzazioni)
+k) Servizio protocollare per incontri del Governo
 
 II.
 
@@ -633,8 +630,6 @@ Stato
 
 DIPARTIMENTO DELL'ECONOMIA PUBBLICA E
 SOCIALITÀ
-
-170.310
 
 Il Dipartimento dell'economia pubblica e socialità si articola 1) come
 segue:
@@ -667,20 +662,21 @@ g) Ufficio dell'igiene pubblica
 h) Procura pubblica
 Al Dipartimento di giustizia, sicurezza e sanità sono attribuiti:
 a) Servizi psichiatrici dei Grigioni
-b) Assicurazione fabbricati
-
 1) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 2) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
-1.1.2010
+1.1.2011
 
 11
 
 170.310
 
 Ordinanza sull'organizzazione del Governo e dell'Amministrazione
+b)
 
 3.
+
+Assicurazione fabbricati
 
 DIPARTIMENTO DELL'EDUCAZIONE, CULTURA E
 PROTEZIONE DELL'AMBIENTE
@@ -716,27 +712,26 @@ h) Controllo delle finanze
 Al Dipartimento delle finanze e dei comuni è attribuita:
 – Cassa cantonale pensioni
 
+1) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+2) Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+3) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+
+12
+
+1.1.2011
+
+Ordinanza sull'organizzazione del Governo e dell'Amministrazione
+
 5.
+
+170.310
 
 DIPARTIMENTO COSTRUZIONI, TRASPORTI E
 FORESTE
 
-Il Dipartimento costruzioni, trasporti e foreste si articola 4) come segue:
+Il Dipartimento costruzioni, trasporti e foreste si articola 1) come segue:
 a) Segretariato del Dipartimento
 b) Ufficio edile
-1) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
-2) Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
-3) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
-4) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
-
-12
-
-1.1.2010
-
-Ordinanza sull'organizzazione del Governo e dell'Amministrazione
-
-170.310
-
 c) Ufficio dell'energia e dei trasporti
 d) Ufficio tecnico
 e) Ufficio forestale
@@ -751,13 +746,14 @@ CANCELLERIA DELLO STATO
 La Cancelleria dello Stato si articola come segue:
 a) Sostegno alla direzione
 b) Servizi generali
-c) 1)Segreteria Direzione della Cancelleria
+c) 2)Segreteria Direzione della Cancelleria
 d) Segreteria del Gran Consiglio
 Alla Cancelleria dello Stato è attribuito:
 – Servizio di vigilanza sulla protezione dei dati
 
-1) Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+1) Ordine giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
+2) Testo giusta DG del 27 mag. 2008; entrato in vigore il 1° giu. 2008
 
-1.1.2010
+1.1.2011
 
 13
