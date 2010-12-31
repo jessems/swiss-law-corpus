@@ -4,8 +4,8 @@ sr: "817.022.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/803"
 title: "Verordnung des EDI vom 23. November 2005 über alkoholische Getränke"
 lang: "de"
-version: "2009-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20090525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20090525-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/803/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-803-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.110
 
-vom 23. November 2005 (Stand am 25. Mai 2009)
+vom 23. November 2005 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 sowie 27 Absatz 3
@@ -82,10 +82,10 @@ Fassung gemäss Ziff. I der V des EDI vom 26. Nov. 2008, in Kraft seit 1. Jan. 2
 
 Lebensmittel und Gebrauchsgegenstände
 
-2 Bei süssen alkoholischen Getränken mit beliebiger Zusammensetzung, die organo-
+2 Bei süssen alkoholischen Getränken mit beliebiger Zusammensetzung, die orga-
 
-leptisch mit alkoholfreien Süssgetränken wie Limonaden, Tafelgetränken, Nektaren,
-Fruchtsäften oder Eistee verwechselt werden können (z.B. «Alcopops»), sind folgende Hinweise anzubringen:
+noleptisch mit alkoholfreien Süssgetränken wie Limonaden, Tafelgetränken, Nektaren, Fruchtsäften oder Eistee verwechselt werden können (z.B. «Alcopops»), sind
+folgende Hinweise anzubringen:
 a.
 
 «alkoholhaltiges Süssgetränk»; und
@@ -875,7 +875,7 @@ Sachbezeichnung
 Kohlendioxidgehalt mindestens 4 g pro Liter beträgt.
 2 Wurde Fruchtwein Kohlendioxid zugegeben und beträgt der gesamte Kohlendi-
 
-oxidgehalt 4 g pro Liter oder mehr, so lautet die Sachbezeichnung «…27Schaumwein mit zugegebener Kohlensäure».
+oxidgehalt 4 g pro Liter oder mehr, so lautet die Sachbezeichnung «…27-Schaumwein mit zugegebener Kohlensäure».
 Art. 35
 
 Übrige Kennzeichnung
@@ -1257,9 +1257,9 @@ andere natürliche Zuckerstoffe, die eine ähnliche Wirkung wie die vorstehend g
 2 Zur Abrundung des Geschmacks von Spirituosen dürfen Bonificateure eingesetzt
 
 werden. Ausgenommen ist Obstbrand.
-3 Als Bonificateure gelten Mischungen aus süssenden Erzeugnissen, Pflanzenextrak-
+3 Als Bonificateure gelten Mischungen aus süssenden Erzeugnissen, Pflanzenex-
 
-ten, färbenden Stoffen und natürlichen oder naturidentischen Aromastoffen.
+trakten, färbenden Stoffen und natürlichen oder naturidentischen Aromastoffen.
 4 Der Gesamtextrakt der Süssung oder der Zugabe von Bonificateuren darf höchs-
 
 tens 10 g pro Liter betragen.30
@@ -1606,10 +1606,9 @@ Kümmel, Aquavit
 
 Ethylalkohol landwirtschaftlichen Ursprungs mit Kümmel (Carum carvi L.) gewonnen wird. Es dürfen andere natürliche oder naturidentische Aromastoffe oder Aromaextrakte zugesetzt werden. Der Kümmelgeschmack muss jedoch vorherrschend
 bleiben.
-2 Aquavit (Akvavit) ist Kümmel, bei dem die Aromatisierung mit einem Kräuterdes-
+2 Aquavit (Akvavit) ist Kümmel, bei dem die Aromatisierung mit einem Kräuter-
 
-tillat oder Gewürzdestillat vorgenommen wurde. Bezüglich der Zusammensetzung
-gilt:
+destillat oder Gewürzdestillat vorgenommen wurde. Bezüglich der Zusammensetzung gilt:
 
 22
 
@@ -1713,8 +1712,8 @@ enthalten.39
 
 Aufgehoben durch Ziff. I der V des EDI vom 15. Nov. 2006, mit Wirkung seit
 1. Jan. 2007(AS 2006 4967).
-Bezeichnung der verwendeten Frucht oder des verwendeten Ausgangsstoffes,
-mit Ausnahme von Milcherzeugnissen.
+Bezeichnung der verwendeten Frucht oder des verwendeten Ausgangsstoffes, mit
+Ausnahme von Milcherzeugnissen.
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4967).
 Fassung gemäss Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
@@ -1971,7 +1970,6 @@ Art. 83
 alkoholische Bestandteil massgebend. Untersagt sind die Bezeichnung «alt» für
 Destillationsprodukte, deren jüngster alkoholischer Bestandteil weniger als ein Jahr
 alt ist, sowie sich widersprechende oder sonst irreführende Altersangaben.
-
 26
 
 Alkoholische Getränke
@@ -2167,7 +2165,9 @@ dürfen noch nach bisherigem Recht hergestellt und gekennzeichnet werden. Sie
 dürfen noch bis zur Erschöpfung der Bestände an die Konsumentinnen und Konsumenten abgegeben werden.
 
 Übergangsbestimmung zur Änderung vom 11. Mai 200956
-Weine, die den Änderungen vom 11. Mai 2009 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Dezember 2010 nach bisherigem Recht gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände an die Konsumentinnen und Konsumenten abgegeben werden.
+Weine, die den Änderungen vom 11. Mai 2009 dieser Verordnung nicht entsprechen, dürfen noch bis zum 30. Juni 2012 nach bisherigem Recht gekennzeichnet
+werden. Sie dürfen noch bis zur Erschöpfung der Bestände an die Konsumentinnen
+und Konsumenten abgegeben werden.
 
 54
 55
@@ -2177,7 +2177,7 @@ Weine, die den Änderungen vom 11. Mai 2009 dieser Verordnung nicht entsprechen,
 
 AS 2006 4967
 AS 2008 1017
-AS 2009 2021
+AS 2010 6391
 
 Alkoholische Getränke
 
@@ -2432,14 +2432,15 @@ g.
 Maiwein: Für ein aromatisiertes weinhaltiges Getränk, das aus Wein unter
 Zusatz von Waldmeister (asperula odorata) oder dessen Extrakten gewonnen wurde, wobei der Geschmack des Waldmeisters vorherrschen muss.
 
-Alkoholische Getränke
-
 h.
-
-817.022.110
 
 Maitrank: Für ein aromatisiertes weinhaltiges Getränk, das gewonnen wurde
 aus trockenem Weisswein, in den Waldmeister (asperula odorata) oder dessen Extrakte eingemischt wurde, unter Zusatz von Orangen oder anderen
+
+Alkoholische Getränke
+
+817.022.110
+
 Früchten und höchstens 5 Prozent Zucker. Die Früchte können auch in Form
 von Saft, Konzentraten oder Extrakten zugegeben werden.
 
@@ -2497,8 +2498,7 @@ Bitterer aromatisierter Wein: Für einen aromatisierten Wein mit einem charakter
 Wein» kann durch die Angabe des verwendeten bitteren Aromastoffs ergänzt werden sie kann durch eine der folgenden Bezeichnungen ersetzt werden:
 1. «Wein mit Chinarinde», wenn für die Aromatisierung im Wesentlichen
 natürliches Chinarindearoma verwendet wurde,
-2. «Bitter vino», wenn für die Aromatisierung im Wesentlichen natürliches Enzianaroma verwendet wurde und eine Gelb- oder Rotfärbung
-erfolgte,
+2. «Bitter vino», wenn für die Aromatisierung im Wesentlichen natürliches Enzianaroma verwendet wurde und eine Gelb- oder Rotfärbung erfolgte,
 3. «Americano», wenn die Aromatisierung von aus Beifuss und Enzian
 gewonnenen natürlichen Aromen herrührt und eine Gelb- oder Rotfärbung erfolgte.
 
