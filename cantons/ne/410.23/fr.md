@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.23"
 title: "Loi concernant les autorités scolaires"
 lang: "fr"
-version: "2008-08-13"
-source: "https://www.lexfind.ch/tolv/53869/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/53870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10129"
 format: "pdf"
 ---
@@ -18,12 +18,16 @@ Loi
 concernant les autorités scolaires (LAS)
 
 Etat au
-13 août 2008
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l'article 27 de la Constitution fédérale1);
+1)
+
+vu l'article 27 de la Constitution fédérale ;
 vu les articles 74 à 79 de la Constitution cantonale2);
-vu le concordat sur la coordination scolaire, du 29 octobre 19703);
+3)
+vu le concordat sur la coordination scolaire, du 29 octobre 1970 ;
 vu la loi sur les communes, du 21 décembre 19644);
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
 du 4 février 19815);
@@ -71,8 +75,8 @@ RSN 171.1
 5)
 RSN 152.510; actuellement L du 28 juin 1995
 6)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 25 juin
-2008 (FO 2008 N° 33)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 25
+juin 2008 (FO 2008 N° 33)
 
 1
 
@@ -90,8 +94,8 @@ communales;
 b) l'organisation générale des horaires des écoles après consultation des
 autorités communales;
 c) les modalités d'appréciation du travail des élèves;
-d) les conditions de promotion, d'admission, de transfert et de passage au sein
-des écoles;
+d) les conditions de promotion, d'admission, de transfert et de passage au
+sein des écoles;
 e) les mesures collectives d'orientation scolaire destinées
 l'appartenance des élèves aux sections de l'école secondaire.
 
@@ -197,8 +201,8 @@ nomination et
 compétence
 
 Art. 1211) 1Le mode de nomination du comité scolaire ou du comité scolaire
-régional, sa composition et les incompatibilités qui sont les siennes sont définis
-par la loi sur les communes (LCo).
+régional, sa composition et les incompatibilités qui sont les siennes sont
+définis par la loi sur les communes (LCo).
 
 Voix consultative
 
@@ -206,17 +210,18 @@ Art. 1312) Les directeurs d’écoles et un ou plusieurs délégués du personne
 enseignant du ressort scolaire assistent, avec voix consultative, aux séances
 du comité scolaire ou du comité scolaire régional.
 
-Compétences du
-Conseil communal
-
-Art. 1413) 1Le Conseil communal assume la responsabilité de la gestion de
-l’école publique communale, dans le cadre de la présente loi.
-
 2
 
 Les compétences du comité scolaire et du comité scolaire régional sont celles
 prévues à l’article 14 appliqué par analogie.
 
+Compétences du Art. 1413)
+Conseil communal
+
+1
+
+Le Conseil communal assume la responsabilité de la gestion de
+l’école publique communale, dans le cadre de la présente loi.
 2
 
 Il a notamment les compétences suivantes:
@@ -233,7 +238,6 @@ e) présenter au Conseil général un rapport annuel de gestion;
 f) se préoccuper des questions d’ordre social concernant les élèves;
 g) prendre toutes les mesures utiles en matière d’hygiène (médecine scolaire
 et dentaire);
-
 11)
 
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
@@ -289,12 +293,15 @@ propose leur nomination au département désigné par le Conseil d'Etat.
 Les communes et le Conseil d’Etat coordonnent leurs procédures
 d’engagement et de nomination pour assurer la mobilité du personnel
 enseignant.
+17)
+
 Compétences du
 comité scolaire et
 du comité scolaire
 régional
 
-Art. 1817) Le comité scolaire ou le comité scolaire régional a les compétences
+Art. 18
+Le comité scolaire ou le comité scolaire régional a les compétences
 d’un comité de syndicat intercommunal ou régional.
 
 Recours
@@ -305,7 +312,7 @@ l’objet d’un recours au département.
 2
 
 Les décisions du département peuvent faire l’objet d’un recours auprès du
-Tribunal administratif.
+Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -320,17 +327,19 @@ organiser, conformément à la présente loi, les écoles secondaires.
 
 14)
 
-Teneur selon l du 25 juin 2008 (FO 2008 N° 33)
-Teneur selon l du 25 juin 2008 (FO 2008 N° 33)
-16)
-Teneur selon l du 25 juin 2008 (FO 2008 N° 33)
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 17)
-Teneur selon l du 25 juin 2008 (FO 2008 N° 33)
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
 18)
-Teneur selon l du 25 juin 2008 (FO 2008 N° 33)
+Teneur selon L du 25 juin 2008 (FO 2008 N° 33) et L du 27 janvier 2010 (FO 2010 N° 5)
+er
+avec effet au 1 janvier 2011
 19)
 RSN 152.130
 15)
+16)
 
 4
 
@@ -341,7 +350,9 @@ dispositions contraires, notamment:
 sur l'enseignement primaire, du 18 novembre 190820);
 – les articles 4, 5, 6, 7, 8 et 9 de la loi sur l'enseignement secondaire, du 22
 avril 191921);
-– la loi sur l'enseignement ménager, du 3 décembre 194222).
+22)
+
+– la loi sur l'enseignement ménager, du 3 décembre 1942 .
 Art. 22
 
 1
