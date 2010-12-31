@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.22"
 title: "Verordnung über das Strassenunterhaltspersonal"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/18103/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4235"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ Art. 1
 Diese Verordnung gilt für das Unterhaltspersonal der Nationalstrassen
 (Unterhaltspersonal der NS), der Kantonstrassen (Unterhaltspersonal der
 KS) und des Werkhofs der Kantonsstrassen (WKS-Personal). *
-* Alle in dieser Verordnung verwendeten Funktionsbezeichnungen gelten
-sowohl für das weibliche wie für das männliche Geschlecht.
+* Alle in dieser Verordnung verwendeten Funktionsbezeichnungen gelten sowohl
+für das weibliche wie für das männliche Geschlecht.
 
 2. KAPITEL
 Zuweisung
@@ -39,6 +39,7 @@ Art. 2
 zugewiesen.
 2 Das Unterhaltspersonal der KS ist den Kreisen und den unterstellten
 Depots zugewiesen.
+3 Das WKS-Personal ist dem Werkhof der Kantonsstrassen zugewiesen.
 
 1
 
@@ -46,19 +47,13 @@ Strassenunterhaltspersonal – V
 
 741.22
 
-3 Das WKS-Personal ist dem Werkhof der Kantonsstrassen zugewiesen.
-
 3. KAPITEL
 Arbeitszeit
 Art. 3
-
 Wöchentliche Arbeitszeit
-
 1 Die wöchentliche Arbeitszeit kann saisonal variieren. Im Jahresschnitt
-
 entspricht sie 42 Stunden pro Woche.
 2 Zu Beginn der Wintersaison wird ein Arbeitsplan mit den Arbeitszeiten
-
 und
 den
 besonderen
@@ -90,15 +85,19 @@ Urlaubsstunden pro Arbeitsstunde ausgeglichen. Können die Überstunden
 nicht ausgeglichen werden, so geben sie Anrecht auf eine Vergütung zu
 150 % des Stundenansatzes.
 Art. 5
+
 Zeitpunkt der Ferien und des Überstundenausgleichs
+
+1
+
 Der Zeitpunkt der Ferien und des Überstundenausgleichs wird nach
 Stellungnahme der Leiter der Werkhöfe oder der Strassenkontrolleure
 bestimmt, wobei den Wünschen des Personals Rechnung getragen wird.
 Unter Berücksichtigung der Bedürfnisse der Arbeitsorganisation können
 der Chef des Sektors Unterhalt der Nationalstrassen, die Leiter der
 Werkhöfe oder die Strassenkontrolleure den Zeitpunkt vorschreiben.
-
-1
+2 Zur Einhaltung der Ruhezeiten kompensieren die Fahrer ihre Überstunden
+fortlaufend.
 
 2
 
@@ -106,10 +105,6 @@ Strassenunterhaltspersonal – V
 
 741.22
 
-2
-
-Zur Einhaltung der Ruhezeiten kompensieren die Fahrer ihre
-Überstunden fortlaufend.
 Art. 6
 
 Besondere Dienstzeiten
@@ -121,22 +116,25 @@ in Folge zu leisten.
 3 Wird ein Mitarbeiter zum Einsatz aufgerufen, so zählt die Einsatzdauer,
 einschliesslich Fahrt, als Arbeitsüberstunden.
 Art. 7
+
 b) Bereitschaftsdienst am Tag
+
 Das Unterhaltspersonal der NS kann verpflichtet werden, einen Teil seiner
 ordentlichen Arbeitszeit am Samstag, am Sonntag oder an einem
 dienstfreien Tag als Bereitschaftsdienst im Werkhof zu leisten.
 Art. 8
+
 c) Bereitschaftsdienst während der Nacht
-Das Unterhaltspersonal der NS kann verpflichtet werden, einen Teil
-seiner ordentlichen Arbeitszeit während der Nacht als Bereitschaftsdienst
-im Werkhof zu leisten.
+
+1 Das Unterhaltspersonal der NS kann verpflichtet werden, einen Teil seiner
+
+ordentlichen Arbeitszeit während der Nacht als Bereitschaftsdienst im
+Werkhof zu leisten.
 2 Erfüllt das Unterhaltspersonal der NS eine Nachtdienstperiode (vom
 Montagabend bis zum darauf folgenden Montagmorgen), so fällt sein
 wöchentlicher Urlaub auf den unmittelbar darauf folgenden Montag und
 Dienstag. Falls der Montag ein dienstfreier Tag ist, hat es Anrecht auf den
 freien Dienstag und Mittwoch.
-1
-
 Art. 9
 
 d) Winterüberwachungsdienst
@@ -149,23 +147,27 @@ ordentlichen Arbeitszeit einen Winterüberwachungsdienst zu leisten.
 Strassenabschnitte.
 3 Nötigenfalls veranlasst es den Einsatz der angemessenen Mittel.
 4 Der am Samstag, am Sonntag oder an einem dienstfreien Tag geleistete
+
 Überwachungsdienst wird durch Urlaubstage ausgeglichen.
-
-3
-
-Strassenunterhaltspersonal – V
-
-741.22
-
 4. KAPITEL
 Weitere Pflichten
 Art. 10
 Allgemeine Pflicht
 Das Personal hat die im Pflichtenheft vorgesehenen Richtlinien zu
 befolgen.
+3
+
+741.22
+
+Strassenunterhaltspersonal – V
+
 Art. 11
+
 Wohnort
-1 Gemäss den Richtlinien des Bundesamtes für Strassen müssen die
+
+1
+
+Gemäss den Richtlinien des Bundesamtes für Strassen müssen die
 Equipenchefs der NS, die Chauffeur-Strassenwärter und das
 Unterhaltspersonal der NS, das spezifische Tätigkeiten ausübt, im Umkreis
 von 10 Kilometern vom Werkhof wohnen, dem sie zugewiesen sind, damit
@@ -179,11 +181,15 @@ oder dem Strassenkontrolleur einen entsprechenden Antrag stellen. Diese
 Verantwortlichen unterbreiten den Antrag mit ihrer Stellungnahme dem
 Sektionschef, der über die Erteilung der Bewilligung entscheidet.
 Art. 12
+
 Einsatzort
+
 Aus Gründen der Arbeitsorganisation kann ein anderer Einsatzort als der
 Werkhof oder das Depot vorgeschrieben werden.
 Art. 13
+
 Mahlzeiten im Werkhof
+
 Die Equipenchefs der NS, die Chauffeur-Strassenwärter und das vom Chef
 des Sektors Unterhalt der Nationalstrassen bezeichnete Personal ist
 grundsätzlich verpflichtet, das Mittagessen in einem der Werkhöfe
@@ -197,8 +203,28 @@ Dienstfahrzeug
 und die Dienstanweisungen zu halten.
 2 Die Führer und Benützer von Maschinen und Geräten (z.B. Schneepflug,
 
-Salzstreuer) haben die Weisungen und Benützungsnormen strikte
+Salzstreuer) haben
 einzuhalten.
+Art. 15
+
+die Weisungen
+
+und
+
+Benützungsnormen
+
+strikte
+
+Kleider und Material
+
+1
+
+Das Personal ist verpflichtet, die vom Staat zur Verfügung gestellten
+Arbeitskleider und Ausrüstungen zu tragen bzw. zu benutzen. Die
+Arbeitskleider, die Ausrüstung und das zur Ausübung der Aufgaben
+verwendete Material sind ihrem Zweck gemäss und mit Sorgfalt zu
+gebrauchen.
+2 Defekte Kleider oder Ausrüstungen werden bei Rückgabe ersetzt.
 
 4
 
@@ -206,18 +232,14 @@ Strassenunterhaltspersonal – V
 
 741.22
 
-Art. 15
-Kleider und Material
-1 Das Personal ist verpflichtet, die vom Staat zur Verfügung gestellten
-Arbeitskleider und Ausrüstungen zu tragen bzw. zu benutzen. Die
-Arbeitskleider, die Ausrüstung und das zur Ausübung der Aufgaben
-verwendete Material sind ihrem Zweck gemäss und mit Sorgfalt zu
-gebrauchen.
-2 Defekte Kleider oder Ausrüstungen werden bei Rückgabe ersetzt.
-3 Bei Beendigung des Arbeitsverhältnisses sind Kleider und Material
+3
+
+Bei Beendigung des Arbeitsverhältnisses sind Kleider und Material
 zurückzugeben.
 Art. 16
+
 Unfall
+
 Bei Unfällen oder Verkehrsschwierigkeiten während der Arbeitszeit muss
 das Unterhaltspersonal den Strassenbenützern Hilfe und Beistand leisten,
 sofern seine Arbeit nicht vorrangig ist. Das Personal vermeidet eine
@@ -226,29 +248,39 @@ Pannendienst.
 5. KAPITEL
 Entschädigungen
 Art. 17
+
 Beträge
+
 Die Entschädigungen sind in den Anhängen dieser Verordnung festgelegt.
 Sie werden regelmässig nach Artikel 132 StPR angepasst.
 Art. 18
+
 Kilometerentschädigung
-Arbeitnehmer, die auf Anordnung ihres Vorgesetzten ihr Privatfahrzeug
-für Dienstfahrten benützen, haben Anrecht auf Kilometerentschädigungen
-nach Artikel 126 StPR. Das Gleiche gilt für das Unterhaltspersonal der NS,
-das
-ausserhalb
-der
-ordentlichen
-Arbeitszeit
-oder
-eines
-Bereitschaftsdienstes eine zusätzliche Fahrt zum Werkhof unternimmt.
+
+Arbeitnehmer, die auf Anordnung ihres Vorgesetzten ihr Privatfahrzeug für
+Dienstfahrten benützen, haben Anrecht auf Kilometerentschädigungen nach
+Artikel 126 StPR. Das Gleiche gilt für das Unterhaltspersonal der NS, das
+ausserhalb der ordentlichen Arbeitszeit oder eines Bereitschaftsdienstes
+eine zusätzliche Fahrt zum Werkhof unternimmt.
 Art. 19
+
 Mittagessen für das Unterhaltspersonal der KS
+
 Das Unterhaltspersonal der KS, welches ausserhalb des Umkreises seines
 Depots oder seines Anstellungsortes im Einsatz ist, hat Anrecht auf eine
 Verpflegungsentschädigung für das Mittagessen. Wenn es die Umstände
 und der Arbeitsort jedoch gestatten, das Mittagessen zu Hause
 einzunehmen, wird keine Verpflegungsentschädigung gewährt.
+6. KAPITEL
+Schlussbestimmungen
+Art. 20
+
+Aufhebung bisherigen Rechts
+
+1 Die Dienstreglemente vom 23. Februar 1988 für das Unterhaltspersonal
+
+der Nationalstrassen, der Strassenwärter der Kantonsstrassen und des
+Werkhof-Personals von Tour-Rouge werden aufgehoben.
 
 5
 
@@ -256,14 +288,8 @@ Strassenunterhaltspersonal – V
 
 741.22
 
-6. KAPITEL
-Schlussbestimmungen
-Art. 20
-Aufhebung bisherigen Rechts
-1 Die Dienstreglemente vom 23. Februar 1988 für das Unterhaltspersonal
-der Nationalstrassen, der Strassenwärter der Kantonsstrassen und des
-Werkhof-Personals von Tour-Rouge werden aufgehoben.
 2 Die interne Richtlinie vom 12. Juli 2000 über die Entschädigungen der
+
 Strassenwärter der Kantonsstrassen und des Werkhof-Personals von TourRouge (i1) wird aufgehoben.
 3 Die Richtlinie vom 8. Mai 2000 über die Entschädigung des
 Unterhaltspersonals der Nationalstrassen wird aufgehoben.
@@ -275,8 +301,10 @@ ANHANG 1
 Entschädigungen für das Unterhaltspersonal der Kantonsstrassen und
 des Werkhofs der Kantonsstrassen
 1. Entschädigungen für Haupt- und Zwischenmahlzeiten:
+Fr.
 – nicht als Arbeitszeit zählendes Mittagessen (Art. 19
 der Verordnung)
+20.–
 – nicht als Arbeitszeit zählende Verpflegung im
 Restaurant
 auf
@@ -284,48 +312,35 @@ Anweisung
 der
 direkten
 Vorgesetzten
+23.–
 – als Arbeitszeit zählende Zwischenmahlzeit bei
 Nachtarbeit (bei Arbeitsdauer von mindestens drei
 aufeinanderfolgenden Stunden und weniger als
 sieben Stunden)
+4.–
 – als Arbeitszeit zählende Hauptmahlzeit bei
 Nachtarbeit (bei Arbeitsdauer von mindestens
 sieben Stunden)
-
-Fr.
-
-20.–
-
-23.–
-
-4.–
-
 11.50
-
 2. Fahrten:
-
+– Fahrten auf Anordnung (Art. 18
+der Verordnung und Art. 126 StPR)
+0.74/km (degressiv)
+3. Pikettdienst zu Hause:
+– pro Tag oder pro Nacht
+15.–
+4. Winterüberwachungsdienst:
+– pro Nacht
+38.60
+– pro Nacht von Samstag auf Sonntag
+52.90
+– pro Tag
+15.–
 6
-
-741.22
 
 Strassenunterhaltspersonal – V
 
-–
-
-Fahrten auf Anordnung (Art. 18
-der Verordnung und Art. 126 StPR)
-3. Pikettdienst zu Hause:
-– pro Tag oder pro Nacht
-4. Winterüberwachungsdienst:
-– pro Nacht
-– pro Nacht von Samstag auf Sonntag
-– pro Tag
-
-0.70/km (degressiv)
-15.–
-38.60
-52.90
-15.–
+741.22
 
 5. Unannehmlichkeitsentschädigung für Überstunden
 während der Nacht, an Sonntagen oder dienstfreien
@@ -351,6 +366,21 @@ Nacht vor einem Sonntag oder dienstfreien Tag:
 Total
 4. Entschädigung für Pikettdienst zu Hause (Tag oder
 Nacht)
+5. Unannehmlichkeitsentschädigung für Überstunden
+während der Nacht zwischen 20 Uhr und 6 Uhr
+(einschliesslich Samstag ab 20 Uhr bis Montag 6 Uhr
+sowie
+an
+dienstfreien
+Tagen),
+ausgenommen
+Bereitschaftsdienst
+6. Obligatorische Verpflegung im Werkhof:
+– ausschliesslich Mittagessen (nicht auf Arbeitszeit)
+– Frühstück im Werkhof (nicht auf Arbeitszeit) für
+das Personal, das Pikettdienst zu Hause leistet,
+dessen Arbeit mindestens drei Stunden vor 6.30 Uhr
+beginnt und das im Werkhof frühstückt
 
 57.20
 11.50
@@ -364,33 +394,21 @@ Nacht)
 90.20
 15.–
 
-7
-
-741.22
-
-Strassenunterhaltspersonal – V
-
-5. Unannehmlichkeitsentschädigung für Überstunden
-während der Nacht zwischen 20 Uhr und 6 Uhr
-(einschliesslich Samstag ab 20 Uhr bis Montag 6 Uhr
-sowie an dienstfreien Tagen), ausgenommen
-Bereitschaftsdienst
-6. Obligatorische Verpflegung im Werkhof:
-– ausschliesslich Mittagessen (nicht auf Arbeitszeit)
-– Frühstück im Werkhof (nicht auf Arbeitszeit) für
-das Personal, das Pikettdienst zu Hause leistet,
-dessen Arbeit mindestens drei Stunden vor 6.30 Uhr
-beginnt und das im Werkhof frühstückt
-7. Nicht als Arbeitszeit zählende Verpflegung ausserhalb
-des Werkhofs auf Anordnung (im Restaurant)
-8. Fahrten auf Anordnung
-
 7.30
 15.80
 
 7.90
-23.–
 
-0.70/km (degressiv)
+7
+
+Strassenunterhaltspersonal – V
+
+741.22
+
+7. Nicht als Arbeitszeit zählende Verpflegung ausserhalb
+des Werkhofs auf Anordnung (im Restaurant)
+23.–
+8. Fahrten auf Anordnung
+0.74/km (degressiv)
 
 8
