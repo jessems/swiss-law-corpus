@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 46.03"
 title: "Règlement relatif aux traducteurs-jurés"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/175550/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31435"
 format: "pdf"
 ---
@@ -168,8 +168,8 @@ Elle peut en particulier proposer au Conseil d'Etat la suspension de son autoris
 4 Les litiges entre les traducteurs-jurés d'une part et leurs clients d'autre part relèvent des tribunaux civils ordinaires.
 Art. 16 Réclamation et recours
 1 Les décisions de la chancellerie d'Etat peuvent faire l'objet d'une réclamation dans un délai de 30 jours dès leur notification.
-2 Le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du
-12 septembre 1985.
+2 Le recours à la chambre administrative de la Cour de justice (6) est régi par l’article 132 de la loi sur l’organisation judiciaire, du 26 septembre 2010 (6), et par la loi sur la procédure
+administrative, du 12 septembre 1985.
 
 Chapitre V Dispositions finales et transitoires
 Art. 17 Clause abrogatoire
@@ -202,12 +202,14 @@ Entrée en vigueur
 27.08.2008
 10.03.2010
 18.05.2010
+01.01.2011
 
 28.02.2006
 01.07.2007
 04.09.2008
 01.06.2010
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 14)
@@ -215,3 +217,4 @@ Modifications :
 3. n.t. : 12/3
 4. n.t. : 14/4; a. : 14/5
 5. n.t. : rectification selon 7C/1, B 2 05 (4/1, 4/2, 14/2b)
+6. n.t. : rectification selon 7C/1, B 2 05 (16/2)
