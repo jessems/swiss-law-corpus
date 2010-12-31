@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "342.11"
 title: "Empfehlung über die Bedingungen und die Modalitäten des Vollzugsplans für Strafen und Massnahmen im ordentlichen und im vorzeitigen Vollzug"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/29881/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6245"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ vom 25. September 2008
 über die Bedingungen und die Modalitäten des
 Vollzugsplans für Strafen und Massnahmen im
 ordentlichen und im vorzeitigen Vollzug
-
 Die
 lateinische
 Konferenz
@@ -30,6 +29,8 @@ gestützt auf die Artikel 58, 74, 75, 84, 90, 372 Abs. 3, 378 und 380 des
 Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937 (StGB);
 gestützt auf die Verordnung vom 19. September 2006 zum Schweizerischen
 Strafgesetzbuch und zum Militärstrafgesetz (V-StGB-MStG);
+gestützt auf Artikel 236 der Schweizerischen Strafprozessordnung vom 5.
+Oktober 2007 (StPO);
 gestützt auf Artikel 4 Bst. c des Konkordats vom 10. April 2006 über den
 Vollzug der Freiheitsstrafen und Massnahmen an Erwachsenen und jungen
 Erwachsenen in den Kantonen der lateinischen Schweiz;
@@ -50,15 +51,15 @@ Kantonen der lateinischen Schweiz ist am 1. November 2007 in Kraft
 getreten. Um mit dem Bundesrecht in Einklang zu stehen, hat das oberste
 Organ des Konkordats per 1. Januar 2007 Empfehlungen erlassen, die die
 Bestimmungen des Konkordats von 1984 ersetzen. Diese Empfehlungen
-werden aufgrund der Änderungen des Bundesrechts, der Praxis und der
-bisherigen Erfahrungen sowie der Normen und Empfehlungen des
-internationalen, insbesondere des europäischen Rechts, jeweils angepasst.
 1
 
 Strafen und Massnahmen – Empfehlung
 
 342.11
 
+werden aufgrund der Änderungen des Bundesrechts, der Praxis und der
+bisherigen Erfahrungen sowie der Normen und Empfehlungen des
+internationalen, insbesondere des europäischen Rechts, jeweils angepasst.
 Gemäss Artikel 75 StGB hat der Strafvollzug das soziale Verhalten der
 Gefangenen und insbesondere deren Fähigkeit, straffrei zu leben, zu
 fördern.
@@ -106,15 +107,14 @@ Suchtmittelabhängigkeit
 oder
 der
 Entwicklungsstörung sowie die notwendigen Mittel, um die Gefährdung
-Dritter zu vermeiden. Für die Massnahmen an jungen Erwachsenen werden
-hingegen in einem späteren Zeitpunkt spezifische Bestimmungen erlassen.
-
 2
 
 Strafen und Massnahmen – Empfehlung
 
 342.11
 
+Dritter zu vermeiden. Für die Massnahmen an jungen Erwachsenen werden
+hingegen in einem späteren Zeitpunkt spezifische Bestimmungen erlassen.
 Damit diese neuen Instrumente die gewünschte Wirkung erzielen können,
 muss eine systematische Zusammenarbeit und Koordination zwischen den
 Vollzugsbehörden oder den vom Kanton bezeichneten Behörden und den
@@ -130,8 +130,10 @@ Westschweizer
 
 empfiehlt:
 Art. 1
+
 Grundsätze
-1 Der Vollzug der rechtskräftigen freiheitsentziehenden Strafen und
+
+Der Vollzug der rechtskräftigen freiheitsentziehenden Strafen und
 Massnahmen oder der vorzeitige Vollzug dieser Sanktionen erfolgt gemäss
 einem Prozess der Sozialisierung und der Entwicklung des Sozialverhaltens
 der gefangenen Person und verfolgt zudem den Zweck der
@@ -148,7 +150,10 @@ berücksichtigen sind. Es gewährleistet die Individualisierung des Vollzugs
 oder des vorzeitigen Vollzugs der Strafen und Massnahmen und trägt auch
 der Zweckbestimmung der Anstalt, den vorhandenen Mitteln und der
 Personaldotation gebührend Rechnung.
-2 Die Planung des Vollzugs der rechtskräftigen Freiheitsstrafe oder
+
+1
+
+Die Planung des Vollzugs der rechtskräftigen Freiheitsstrafe oder
 Massnahme oder des vorzeitigen Vollzugs dieser Sanktion fällt in die
 Zuständigkeit der Einweisungsbehörde oder der vom Kanton bezeichneten
 Behörde. Diese stützt sich hierfür auf die ihr verfügbaren Akten und
@@ -156,8 +161,7 @@ Informationen.
 3 Der Vollzugsplan wird sowohl für den ordentlichen als auch für den
 vorzeitigen Vollzug der Sanktion von der Anstaltsleitung erstellt. Dabei
 werden unter anderem die Art des Delikts, das Strafdossier, die Bedürfnisse
-der gefangenen Person und diejenigen der Allgemeinheit, des Personals und
-der Mitgefangenen berücksichtigt. Die Anstaltsleitung integriert zudem die
+2
 
 3
 
@@ -165,6 +169,8 @@ Strafen und Massnahmen – Empfehlung
 
 342.11
 
+der gefangenen Person und diejenigen der Allgemeinheit, des Personals und
+der Mitgefangenen berücksichtigt. Die Anstaltsleitung integriert zudem die
 von internen und externen Akteuren (insbesondere medizinische Dienste,
 Sozial- und sozialpädagogische Dienste, Bildungseinrichtungen und Ämter
 für Bewährungshilfe) gelieferten Angaben in den Vollzugsplan. Die
@@ -181,10 +187,9 @@ gilt auch, wenn die betroffene Person im Fall einer bedingten Entlassung
 eine begleitende ambulante Massnahme vollziehen muss.
 Art. 2
 
-Planung des Straf- oder Massnahmenvollzugs
-
+Offene Anstalten oder geschlossene Anstalten mit einer offenen
+Abteilung für den Strafvollzug
 1
-
 Die Planung des ordentlichen oder vorzeitigen Straf- und
 Massnahmenvollzugs ist Sache der Einweisungsbehörde oder der vom
 Kanton bezeichneten Behörde. Ihr Gegenstand ist der Vollzug des
@@ -200,25 +205,27 @@ entscheidet über:
 a) die Wahl der Anstalt, in die die gefangene Person bei Antritt der Strafe
 oder Massnahme eingewiesen oder später überwiesen wird;
 b) das Datum des Antritts und die verschiedenen Phasen des ordentlichen
-oder vorzeitigen Vollzugs der Strafe oder Massnahme;
+oder vorzeitigen Vollzugs der Strafe oder Massnahme (Art. 236 CPP);
 c) die Fälle, die einer Fachkommission zu unterbreiten sind (Art. 64c Abs.
 1 und 75a StGB);
 d) die vollständige oder teilweise Delegation der Kompetenz zur
 Gewährung von Urlauben und Freigängen;
-e) Erleichterungen des Haftregimes, sofern diese nicht in die
-Zuständigkeit der Anstalt fallen;
-f) die Einweisung in eine Hochsicherheits-Abteilung bzw. den Unterbruch
-oder die Beendigung dieses Sonderregimes. Vorbehalten bleibt der
+
 4
 
 Strafen und Massnahmen – Empfehlung
 
 342.11
 
+e) Vollzugsöffnungen, sofern diese nicht in die Zuständigkeit der Anstalt
+fallen;
+f) die Einweisung in eine Hochsicherheits-Abteilung bzw. den Unterbruch
+oder die Beendigung dieses Sonderregimes. Vorbehalten bleibt der
 Entscheid des Anstaltsleiters in dringenden Fällen, wobei die
 Einweisungsbehörde unverzüglich zu informieren ist; diese nimmt
 innert 10 Tagen Stellung.
 3 Sie berücksichtigt dabei:
+
 a) die Situation der gefangenen Person, insbesondere:
 aa) ihr Vorleben (Strafregister usw.);
 ab) ihren Gesundheitszustand (nötigenfalls mit Zustellung des
@@ -240,7 +247,7 @@ zwischen der Straf- und Zivilgerichtsbehörde, den beteiligten Anstalten,
 Diensten und Ämtern, insbesondere den Kommissionen, der
 Bewährungshilfe, den Sozialdiensten, der Polizei und dem Migrationsamt
 übermittelt werden. Dies gilt auch für die Vorbereitung der Entscheide über
-die Planung des ordentlichen oder vorzeitigen Vollzugs.
+die Planung des ordentlichen oder vorzeitigen Vollzugs (Art. 236 StPO).
 Art. 3
 
 Vollzugsplan für den ordentlichen oder vorzeitigen Vollzug von
@@ -249,10 +256,6 @@ rechtskräftigen Strafen oder Massnahmen
 voraussichtliche Aufenthaltsdauer 6 Monate oder mehr beträgt, einen
 Vollzugsplan. Für die Halbgefangenschaft und für Aufenthalte von weniger
 als 6 Monaten wird ein vereinfachter Vollzugsplan erstellt.
-2 Beträgt der Aufenthalt weniger als 6 Monate, so bereitet die Anstalt die
-Freilassung vor und trägt dabei den Bedürfnissen der betroffenen Person
-Rechnung (Wohnungs- und Arbeitsplatzsuche, Förderung der sozialen
-Integration, ev. Gewährung einer therapeutischen Folgebetreuung).
 
 5
 
@@ -260,19 +263,22 @@ Strafen und Massnahmen – Empfehlung
 
 342.11
 
-3 In der Regel erstellt die Anstalt diesen Vollzugsplan innert einer Frist von
+2 Beträgt der Aufenthalt weniger als 6 Monate, so bereitet die Anstalt die
 
+Freilassung vor und trägt dabei den Bedürfnissen der betroffenen Person
+Rechnung (Wohnungs- und Arbeitsplatzsuche, Förderung der sozialen
+Integration, ev. Gewährung einer therapeutischen Folgebetreuung).
+3 In der Regel erstellt die Anstalt diesen Vollzugsplan innert einer Frist von
 6 Wochen.
-In allen Fällen muss die gefangene Person an der Erstellung des
+4 In allen Fällen muss die gefangene Person an der Erstellung des
 Vollzugsplans mitwirken oder mindestens dazu angehalten werden.
 5 Der Vollzugsplan wird der Einweisungsbehörde zur Genehmigung
 unterbreitet.
-4
-
 Art. 4
 
-Inhalt des Vollzugsplans für den ordentlichen oder vorzeitigen
-Vollzug von rechtskräftigen Strafen oder Massnahmen
+Inhalt des Vollzugsplans für den Vollzug von rechtskräftigen
+Strafen oder Massnahmen bzw. für deren vorzeitigen Vollzug
+
 Je nach Aufenthaltsdauer enthält dieser Plan die folgenden Elemente:
 a) die Eckdaten des Straf- oder Massnahmenvollzugs;
 b) die persönlichen Daten der verurteilten Person (Zivilstand, Familie,
@@ -297,20 +303,21 @@ g) der anstaltsinterne, stufenweise Vollzug;
 h) die einzelnen Punkte, die der Erstellung der Berichte dienen, sowie
 deren Validierung;
 i) die Bedingungen, die die gefangene Person erfüllen muss, um in den
-Genuss einer bedingten Entlassung zu kommen;
+Genuss einer Vollzugsöffnung in Form der bedingten Entlassung zu
+kommen;
 j) die Modalitäten für die Wiedergutmachung des Schadens (OHG usw.);
-k) die persönlichen Beziehungen (Partnerschaft und andere Beziehungen
-zur Aussenwelt);
-l) die Verwaltung seines Arbeitsentgelts und seine finanzielle Situation;
-m) die angemessene Bezahlung der Gerichtskosten.
 
 6
 
 Strafen und Massnahmen – Empfehlung
 
-Art. 5
-
 342.11
+
+k) die persönlichen Beziehungen (Partnerschaft und andere Beziehungen
+zur Aussenwelt);
+l) die Verwaltung seines Arbeitsentgelts und seine finanzielle Situation;
+m) die angemessene Bezahlung der Gerichtskosten.
+Art. 5
 
 Pflichten der gefangenen Person
 
@@ -350,11 +357,6 @@ diesem Gespräch vertreten.
 4 Die Anstalt erwähnt insbesondere, ob der Vollzugsplan für den
 ordentlichen oder vorzeitigen Straf- oder Massnahmenvollzug befolgt
 wurde und ob die gefangene Person dabei mitgewirkt hat. Verweigert diese
-ihre Mitwirkung, so teilt die Anstalt dies der Einweisungsbehörde oder der
-vom Kanton bezeichneten Behörde mit.
-5 Weigert sich die gefangene Person, an der Erstellung oder Umsetzung
-ihres Vollzugsplans mitzuwirken, so kann die Behörde diesen Umstand bei
-der Beurteilung des Falles berücksichtigen.
 
 7
 
@@ -362,8 +364,12 @@ Strafen und Massnahmen – Empfehlung
 
 342.11
 
+ihre Mitwirkung, so teilt die Anstalt dies der Einweisungsbehörde oder der
+vom Kanton bezeichneten Behörde mit.
+5 Weigert sich die gefangene Person, an der Erstellung oder Umsetzung
+ihres Vollzugsplans mitzuwirken, so kann die Behörde diesen Umstand bei
+der Beurteilung des Falles berücksichtigen.
 6 Wechselt die gefangene Person das Haftregime innerhalb der Anstalt, so
-
 muss die Einweisungsbehörde über die internen Änderungen des
 Vollzugsplans informiert werden. Für die übrigen Änderungen des
 Vollzugsplans unterbreitet die Anstalt der Einweisungsbehörde oder der
