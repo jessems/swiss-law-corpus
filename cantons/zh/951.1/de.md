@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.1"
 title: "Kantonalbankgesetz"
 lang: "de"
-version: "2007-05-20"
-source: "https://zh.odat.ch/cc/951.1-058.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/951.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22175"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -129,11 +129,11 @@ Die Bank untersteht der umfassenden Aufsicht der Eidgenössischen Bankenkommissi
 - c. die Generaldirektion
 - d. die Revisionsstelle
 
-<sup>2</sup> Die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts, des Verwaltungsgerichts, des Sozialversicherungsgerichts und des Kassationsgerichts sowie Mitglieder von Steuerbehörden, Steuerbeamte und für andere Banken tätige Personen dürfen dem Bankrat und dem Bankpräsidium nicht angehören. Vereinbar mit der Zugehörigkeit zu einem Bankorgan ist dagegen die Tätigkeit in Finanzinstituten, an denen die Bank beteiligt ist.
+<sup>2</sup> Die Mitglieder des Kantonsrates, des Regierungsrates und der obersten kantonalen Gerichte sowie Mitglieder von Steuerbehörden, Steuerbeamte und für andere Banken tätige Personen dürfen dem Bankrat und dem Bankpräsidium nicht angehören. Vereinbar mit der Zugehörigkeit zu einem Bankorgan ist dagegen die Tätigkeit in Finanzinstituten, an denen die Bank beteiligt ist.[^5]
 
-<sup>3</sup> Im Übrigen werden die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^5] sinngemäss angewendet.
+<sup>3</sup> Im Übrigen werden die Unvereinbarkeitsbestimmungen des Gesetzes über die politischen Rechte[^6] sinngemäss angewendet.
 
-###### § 15[^6] Bankrat
+###### § 15[^7] Bankrat
 
 <sup>1</sup> Der Bankrat besteht aus 13 Mitgliedern, einschliesslich der drei Mitglieder des Bankpräsidiums.
 
@@ -158,7 +158,7 @@ Die Bank untersteht der umfassenden Aufsicht der Eidgenössischen Bankenkommissi
 - 13. der Entscheid über die dem Bankrat gemäss Organisationsreglement vorbehaltenen Gegenstände,
 - 14. der Entscheid über die dem Bankrat gemäss Bundesrecht vorbehaltenen Gegenstände.
 
-###### § 15a[^7] Ausschüsse
+###### § 15a[^8] Ausschüsse
 
 <sup>1</sup> Der Bankrat bildet Ausschüsse, welchen er Aufgaben im Bereich der Oberleitung und der Oberaufsicht überträgt. Die Aufgaben und Befugnisse werden im Organisationsreglement umschrieben.
 
@@ -174,14 +174,14 @@ Die Bank untersteht der umfassenden Aufsicht der Eidgenössischen Bankenkommissi
 
 <sup>1</sup> Das Bankpräsidium besteht aus der Präsidentin oder dem Präsidenten und den beiden Vizepräsidentinnen oder Vizepräsidenten des Bankrates.[^3]
 
-<sup>2</sup> Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Vollendet ein Mitglied des Bankpräsidiums während einer Amtsdauer das 65. Altersjahr, so endet seine Amtszeit mit Ablauf der Amtsdauer. Im Übrigen besteht für die Mitglieder des Bankpräsidiums keine Amtszeitbeschränkung.[^8]
+<sup>2</sup> Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Vollendet ein Mitglied des Bankpräsidiums während einer Amtsdauer das 65. Altersjahr, so endet seine Amtszeit mit Ablauf der Amtsdauer. Im Übrigen besteht für die Mitglieder des Bankpräsidiums keine Amtszeitbeschränkung.[^9]
 
-<sup>3</sup> Die Mitglieder müssen einen guten Ruf haben und Gewähr für eine einwandfreie Geschäftsführung bieten.[^8]
+<sup>3</sup> Die Mitglieder müssen einen guten Ruf haben und Gewähr für eine einwandfreie Geschäftsführung bieten.[^9]
 
 <sup>4</sup> Dem Bankpräsidium steht zu:
 
 - 1. die unmittelbare Aufsicht über die Geschäftsführung,
-- 2. [^9] . . .
+- 2. [^10] . . .
 - 3. die Überwachung des Vollzugs der Bankratsbeschlüsse,
 - 4. der Erlass von Spezialreglementen,
 - 5. [^3] die Ernennung und Entlassung der nicht vom Bankrat gewählten Mitglieder des Direktionskaders,
@@ -200,9 +200,9 @@ Die Bank untersteht der umfassenden Aufsicht der Eidgenössischen Bankenkommissi
 
 ###### § 18[^3] Revisionsstelle
 
-<sup>1</sup> Als Revisionsstelle amtet eine von der eidgenössischen Bankenkommission anerkannte Revisionsgesellschaft; sie ist gleichzeitig Revisionsstelle im Sinne des Bankengesetzes[^10]. Die Amtsdauer der Revisionsstelle beträgt zwei Jahre und beginnt mit dem auf die Wahl folgenden Geschäftsjahr. Wiederwahl ist möglich.
+<sup>1</sup> Als Revisionsstelle amtet eine von der eidgenössischen Bankenkommission anerkannte Revisionsgesellschaft; sie ist gleichzeitig Revisionsstelle im Sinne des Bankengesetzes[^11]. Die Amtsdauer der Revisionsstelle beträgt zwei Jahre und beginnt mit dem auf die Wahl folgenden Geschäftsjahr. Wiederwahl ist möglich.
 
-<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung, die Jahresrechnung und die Gewinnverteilung den gesetzlichen Vorschriften entsprechen. Sie berichtet zuhanden des Kantonsrates schriftlich über das Ergebnis ihrer Prüfung und empfiehlt Abnahme, mit oder ohne Einschränkung, oder Rückweisung der Jahresrechnung. Sie erstattet den Spezialbericht im Sinne von § 12 Abs. 3 Ziffer 5 zuhanden der kantonsrätlichen Kommission. Als bankengesetzliche Revisionsstelle führt sie die gemäss Bankengesetz[^10] vorgeschriebenen Prüfungen durch.
+<sup>2</sup> Die Revisionsstelle prüft, ob die Buchführung, die Jahresrechnung und die Gewinnverteilung den gesetzlichen Vorschriften entsprechen. Sie berichtet zuhanden des Kantonsrates schriftlich über das Ergebnis ihrer Prüfung und empfiehlt Abnahme, mit oder ohne Einschränkung, oder Rückweisung der Jahresrechnung. Sie erstattet den Spezialbericht im Sinne von § 12 Abs. 3 Ziff. 5 zuhanden der kantonsrätlichen Kommission. Als bankengesetzliche Revisionsstelle führt sie die gemäss Bankengesetz[^11] vorgeschriebenen Prüfungen durch.
 
 ###### § 19[^3] Inspektorat
 
@@ -224,7 +224,7 @@ Den Mitgliedern der Organe und den Angestellten der Bank sind Geschäfte untersa
 
 ###### § 23[^3] Weitere Bestimmungen
 
-Weitere Bestimmungen über die Organisation enthält das Organisationsreglement[^11].
+Weitere Bestimmungen über die Organisation enthält das Organisationsreglement[^12].
 
 # Sechster Abschnitt: Zweigstellen
 
@@ -260,7 +260,7 @@ Aus dem Reingewinn wird zunächst das Dotationskapital verzinst und anschliessen
 
 ###### § 28
 
-<sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung. Es tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung in Kraft[^12].
+<sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung. Es tritt nach der amtlichen Veröffentlichung des Kantonsratsbeschlusses über die Erwahrung in Kraft[^13].
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird das Gesetz über die Zürcher Kantonalbank vom 28. Mai 1978 (teilrevidiert am 4. Juni 1989) aufgehoben.
 
@@ -268,11 +268,12 @@ Aus dem Reingewinn wird zunächst das Dotationskapital verzinst und anschliessen
 [^2]: OS 54, 353.
 [^3]: Fassung gemäss G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
 [^4]: LS 171.1.
-[^5]: Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^6]: Fassung gemäss G vom 14. März 2005 (OS 60, 295). In Kraft seit 1. Oktober 2005.
-[^7]: Eingefügt durch G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
-[^8]: Eingefügt durch G vom 14. März 2005 (OS 60, 295). In Kraft seit 1. Oktober 2005.
-[^9]: Aufgehoben durch G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
-[^10]: SR 952.0.
-[^11]: LS 951.11.
-[^12]: In Kraft seit 1. Januar 1998 (OS 54, 416).
+[^5]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 588; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^6]: Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58, 289). In Kraft seit 1. Januar 2005 (OS 59, 194).
+[^7]: Fassung gemäss G vom 14. März 2005 (OS 60, 295). In Kraft seit 1. Oktober 2005.
+[^8]: Eingefügt durch G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
+[^9]: Eingefügt durch G vom 14. März 2005 (OS 60, 295). In Kraft seit 1. Oktober 2005.
+[^10]: Aufgehoben durch G vom 30. Juni 2003 (OS 58, 244). In Kraft seit 1. Januar 2005 (OS 59, 141).
+[^11]: SR 952.0.
+[^12]: Nicht in LS.
+[^13]: In Kraft seit 1. Januar 1998 (OS 54, 416).
