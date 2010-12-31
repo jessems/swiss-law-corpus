@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/44058/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ Zur Sicherstellung der permanenten Polizeiführung setzt die Polizeikommandantin
 Kraft getreten
 3) Fassung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
 
-1.07.2007
+1.01.2011
 
 1
 
@@ -121,7 +121,7 @@ Die Mannschaftsgrade mit Ausnahme des Wachtmeisters (Wm) werden
 nicht der Gradstruktur zugeordnet.
 1
 
-1.07.2007
+1.01.2011
 
 Polizeiverordnung (PolV)
 
@@ -164,7 +164,7 @@ Durch die Polizeikommandantin oder den Polizeikommandanten zur
 Fahnderin oder zum Fahnder ernannte Korpsangehörige, die in dieser
 Funktion eingesetzt werden, erhalten die dafür vorgesehene Pauschalentschädigung.
 
-1.07.2007
+1.01.2011
 
 3
 
@@ -231,7 +231,7 @@ Wer über genügende und zeitgemässe persönliche Uniformen verfügt, erhält a
 Uniformstücke und die Dienstwaffe können den Mitarbeitenden beim
 Ausscheiden aus dem Polizeikorps überlassen werden.
 
-1.07.2007
+1.01.2011
 
 Polizeiverordnung (PolV)
 
@@ -287,7 +287,7 @@ Fr. 10 000.–
 3
 Mit der Vollendung des 4. Dienstjahres erlischt die Rückerstattungspflicht.
 
-1.07.2007
+1.01.2011
 
 5
 
@@ -345,7 +345,7 @@ durch die Polizeikommandantin oder den Polizeikommandanten.
 
 6
 
-1.07.2007
+1.01.2011
 
 Polizeiverordnung (PolV)
 
@@ -395,7 +395,7 @@ Gemeinden
 2) BR 613.000
 3) BR 613.000
 
-1.07.2007
+1.01.2011
 
 7
 
@@ -424,43 +424,53 @@ d) Durchsuchen von nicht öffentlichen Räumlichkeiten gemäss Artikel
 20 des Polizeigesetzes;
 e) Einsatz technischer Mittel im Geheimbereich gemäss Artikel 22 Absatz 2 des Polizeigesetzes;
 f) 5)Überwachungen des Post- und Fernmeldeverkehrs ausserhalb von
-Strafverfahren gemäss Artikel 3a des Bundesgesetzes betreffend die
-Überwachung des Post- und Fernmeldeverkehrs 6).
-Art. 33a 7)
-1
-Über die folgenden polizeilichen Massnahmen des Bundesgesetzes über
-Massnahmen zur Wahrung der inneren Sicherheit (BWIS) 8) entscheidet
-die Polizeikommandantin oder der Polizeikommandant:
-a) Rayonverbot gemäss Artikel 24b BWIS;
-b) Meldeauflage gemäss Artikel 24d BWIS;
-c) Polizeigewahrsam gemäss Artikel 24e BWIS.
+Strafverfahren;
+g) 6)Verlängerung der vorläufigen Festnahme bei Übertretungen gemäss
+Artikel 219 Absatz 5 der Strafprozessordnung 7).
+Art. 33a 8)
+1 9)
+Über die folgenden polizeilichen Massnahmen des Konkordats über
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+entscheidet die Polizeikommandantin oder der Polizeikommandant:
+a) Rayonverbot gemäss Artikel 4 und 5 des Konkordats;
+b) Meldeauflage gemäss Artikel 6 und 7 des Konkordats;
+c) Polizeigewahrsam gemäss Artikel 8 und 9 des Konkordats.
 2
 Gegen Rayonverbote und gegen Meldeauflagen kann Verwaltungsbeschwerde geführt werden.
-3
-Gegen Polizeigewahrsam kann verwaltungsgerichtliche Beschwerde geführt werden.
-
 1) Fassung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
 2) BR 613.000
 3) Fassung gemäss Art. 4 der VO zur Umsetzung von Artikel 28b des ZGB, BR
 
 210.150; am 1. Juli 2007 in Kraft getreten
 4) SR 210
-5) Einfügung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
-6) SR 780.1
-7) Einfügung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
-8) SR 120
+5) Fassung
+
+gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1.
+Januar 2011 in Kraft getreten
+6) Einfügung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1.
+Januar 2011 in Kraft getreten
+7) SR 312.0
+8) Einfügung gemäss RB vom 19. Juni 2007; am 1. Juli 2007 in Kraft getreten
+9) Fassung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1.
+Januar 2011 in Kraft getreten
 
 8
 
-1.07.2007
+1.01.2011
 
 Polizeiverordnung (PolV)
 
 613.100
 
+Gegen Polizeigewahrsam kann verwaltungsgerichtliche Beschwerde geführt werden.
+3
+
+Art. 33b 1)
+Die Kantonspolizei bestimmt, welche Polizistinnen und Polizisten Zeu- Zeugenginnen und Zeugen im Auftrag der Staatsanwaltschaft einvernehmen einvernahmen
+dürfen.
 Art. 34
 Die Gebühren für die Leistungen der Kantonspolizei werden in einer Kostenersatz
-separaten Gebührenverordnung 1) geregelt.
+separaten Gebührenverordnung 2) geregelt.
 
 VI.
 
@@ -477,7 +487,7 @@ Erfolgt der Dienst bewaffnet, erfordert dies die Ausbildung zur Polizistin
 oder zum Polizisten mit eidgenössischem Fachausweis.
 3
 Es gelten die gleichen Übergangsbestimmungen wie bei der Einführung
-der eidgenössischen Berufsprüfung. 2)
+der eidgenössischen Berufsprüfung. 3)
 Art. 36
 Gemeindepolizeiorgane sind als solche zu bezeichnen und müssen sich Bezeichnung
 hinsichtlich der Beschriftung von Fahrzeugen und der Uniform von der Gemeindepolizei
@@ -493,32 +503,34 @@ Art. 37
 Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung perso- Geltungsbereich
 nen-, fall- und sachbezogener Daten durch die Kantonspolizei soweit sie
 nicht als Gerichtspolizei tätig ist.
-2
-Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung 3). Dies betrifft sämtliche Daten, welche zur Abklärung einer
-strafbaren Handlung erhoben werden.
-3
-Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die
-bundesrechtlichen Bestimmungen.
+1) Einfügung gemäss Anhang Ziffer 6 RVzEGzStPO, KA 2010, S. 4815; am 1.
 
-1) BR 613.140
-2) Art. 30
+Januar 2011 in Kraft getreten
+2) BR 613.140
+3) Art. 30
 
 Regelement des SPI über die Berufsprüfung für Polizist/Polizistin,
 genehmigt vom EVD
-3) BR 350.000
-1.07.2007
+
+1.01.2011
 
 9
 
 613.100
+
+Polizeiverordnung (PolV)
+Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung 1). Dies betrifft sämtliche Daten, welche zur Abklärung einer
+strafbaren Handlung erhoben werden.
+3
+Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die
+bundesrechtlichen Bestimmungen.
+2
 
 Datenerhebung
 
 Daten über
 gewaltbereite
 Personen
-
-Polizeiverordnung (PolV)
 
 Art. 38
 1
@@ -530,7 +542,7 @@ Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren
 3
 Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich machen.
 Art. 39
-Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes 1)
+Daten über gewaltbereite Personen nach Artikel 28 des Polizeigesetzes 2)
 werden bearbeitet, wenn der Verdacht auf eine strafbare Handlung besteht.
 2
 Die Prüfung der Gewaltbereitschaft erfolgt auf gerichtspolizeilichem
@@ -557,30 +569,31 @@ Art. 42
 1
 Jedermann kann bei der Kantonspolizei Einsicht über die seine Person
 betreffenden Daten verlangen. Die Einschränkungen richten sich nach
-dem kantonalen Datenschutzgesetz 2).
+dem kantonalen Datenschutzgesetz 3).
 2
 Die betroffene Person kann deren Berichtigung verlangen, sofern unrichtige Daten gespeichert sind.
-3
-Die betroffene Person kann die Löschung der Daten, die sie betreffen,
-beantragen, wenn sie begründen kann, weshalb die Löschung vor Ablauf
-der ordentlichen Aufbewahrungsfrist zu erfolgen hat.
-4
-Der betroffenen Person kann die Einsicht in ihre Daten verweigert werden, wenn öffentliche Interessen, namentlich der Sicherheit, oder Drittin-
-
-1) BR 613.000
-2) BR 171.100
+1) BR 350.000
+2) BR 613.000
+3) BR 171.100
 
 10
 
-1.07.2007
+1.01.2011
 
 Polizeiverordnung (PolV)
 
 613.100
 
-teressen dem Einsichtsrecht entgegenstehen. Aus denselben Gründen kann
+Die betroffene Person kann die Löschung der Daten, die sie betreffen,
+beantragen, wenn sie begründen kann, weshalb die Löschung vor Ablauf
+der ordentlichen Aufbewahrungsfrist zu erfolgen hat.
+4
+Der betroffenen Person kann die Einsicht in ihre Daten verweigert werden, wenn öffentliche Interessen, namentlich der Sicherheit, oder Drittinteressen dem Einsichtsrecht entgegenstehen. Aus denselben Gründen kann
 auch die vorzeitige Löschung der Daten verweigert werden.
+3
+
 Art. 43
+1
 Für die Datensicherheit gelten die Vorschriften des Amtes für Informatik. Organisation und
 Aufsicht
 2
@@ -589,18 +602,18 @@ unberechtigtem Zugriff und Verlust.
 3
 Die Kantonspolizei bestimmt eine Datenschutzbeauftragte oder einen
 Datenschutzbeauftragten.
-1
 
 VIII. Schlussbestimmungen
 Art. 44
 Diese Verordnung tritt auf den 1. Juli 2005 in Kraft. Gleichzeitig werden In-Kraft-Treten,
 bisheridas Dienst- und Organisationsreglement der Kantonspolizei vom 24. Au- Aufheben
 gen Rechts
-gust 1987 1) und das Rekrutierungs- und Beförderungsreglement der Kantonspolizei Graubünden vom 27. Oktober 1998 2) aufgehoben.
+1) und das Rekrutierungs- und Beförderungsreglement der Kangust 1987
+tonspolizei Graubünden vom 27. Oktober 1998 2) aufgehoben.
 
 1) AGS 1987, 1827 und Änderungen gemäss Register AGS
 2) AGS 1998, 4270 und AGS 2000, 4582
 
-1.07.2007
+1.01.2011
 
 11
