@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.300"
 title: "Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/85868/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85870/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17465"
 format: "pdf-layout"
 ---
@@ -166,7 +166,7 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Einrichtungen f
 
 <sup>2</sup> Die Betriebsbeiträge sind Leistungspauschalen und werden zusammen mit einer Leistungsvereinbarung als Globalkredite oder -budgets gesprochen.
 
-###### § 19 3. Einrichtungen für Betagte und Pflegebedürftige
+###### § 19[^6] 3. Einrichtungen für Betagte und Pflegebedürftige – a) Baubeiträge
 
 <sup>1</sup> Der Kanton fördert den Neu- und Umbau von Alters- und Pflegeheimen durch Gewährung von Beiträgen an die Gemeinden sowie an private gemeinnützige Einrichtungen.
 
@@ -177,6 +177,19 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Einrichtungen f
 <sup>4</sup> Der Regierungsrat regelt die Höhe der anrechenbaren Baukosten und entscheidet endgültig über den Kantonsbeitrag.
 
 <sup>5</sup> Der Regierungsrat kann die Beitragsgewährung auf Alterswohnungen mit Pflegeleistungen, Pflegewohngruppen oder ähnliche Formen des betreuten Wohnens ausdehnen.
+
+###### § 19a[^7] b) Finanzierung der Pflegeleistungen
+
+<sup>1</sup> Soweit Pflegekosten in Alters- und Pflegeheimen nicht durch die versicherte Person oder durch gesetzliche Verpflichtungen Dritter gedeckt werden, tragen die Gemeinden diese Aufwendungen für Personen mit Wohnsitz im Kanton Schwyz.
+
+<sup>2</sup> Die ungedeckten Pflegekosten werden von den Gemeinden nach ihrer Einwohnerzahl getragen.
+
+<sup>3</sup> Der Regierungsrat erlässt insbesondere Bestimmungen über:
+
+- a) die Berechnung und Festlegung der Höchsttaxen in den Alters- und Pflegeheimen,
+- b) die Kostenbeteiligung der versicherten Person,
+- c) die vorrangige Anrechnung von Leistungen gemäss dem Versicherungsvertragsgesetz[^8] und Ergänzungsleistungen gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,[^9]
+- d) das Durchführungs- und Abrechnungsverfahren.
 
 ###### § 20 4. Weitere Einrichtungen
 
@@ -192,7 +205,7 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Einrichtungen f
 
 ###### § 21 1. Verfahrensrecht
 
-<sup>1</sup> Soweit Bundesrecht und dieses Gesetz nichts anderes bestimmen, findet auf das Verfahren die Verordnung über die Verwaltungsrechtspflege[^6] Anwendung.
+<sup>1</sup> Soweit Bundesrecht und dieses Gesetz nichts anderes bestimmen, findet auf das Verfahren die Verordnung über die Verwaltungsrechtspflege[^10] Anwendung.
 
 <sup>2</sup> Der Regierungsrat regelt die Zuständigkeit und das Schlichtungsverfahren bei Streitigkeiten zwischen invaliden Personen und Institutionen.
 
@@ -231,9 +244,9 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Einrichtungen f
 
 ###### § 26 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Das Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte[^7] wird aufgehoben.
+<sup>1</sup> Das Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte[^11] wird aufgehoben.
 
-<sup>2</sup> Das Gesetz über die Sozialhilfe vom 18. Mai 1983[^8] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Sozialhilfe vom 18. Mai 1983[^12] wird wie folgt geändert:
 
 § 12 Abs. 2 (neu)
 
@@ -255,14 +268,18 @@ Sind Baubeiträge nach diesem Gesetz geleistet worden, so sind bei Zweckentfremd
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^9]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^13]
 
-[^1]: GS 21-124.
+[^1]: GS 21-124 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102b).
 [^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 20 537 Ja gegen 9004 Nein (Abl 2007 1088).
 [^3]: Art. 13 Abs. 1 Bst. b der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977 (SR 211.222.338).
 [^4]: Art. 13 Abs. 1 Bst. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977 (SR 211.222.338).
 [^5]: Bundesgesetz über die Krankenversicherung vom 18. März 1994 (SR 832.10).
-[^6]: SRSZ 234.110.
-[^7]: SRSZ 362.400; GS 17-240.
-[^8]: SRSZ 380.100.
-[^9]: 1. Januar 2008 (Abl 2007 2051).
+[^6]: Überschrift in der Fassung vom 20. Mai 2010.
+[^7]: Neu eingefügt am 20. Mai 2010.
+[^8]: Bundesgesetz über den Versicherungsvertrag vom 2. April 1908, SR 221.229.1.
+[^9]: SR 831.30.
+[^10]: SRSZ 234.110.
+[^11]: SRSZ 362.400; GS 17-240.
+[^12]: SRSZ 380.100.
+[^13]: 1. Januar 2008 (Abl 2007 2051). Änderung vom 20. Mai 2010 ist am 1. Januar 2011 (Abl 2010 2418) in Kraft getreten.
