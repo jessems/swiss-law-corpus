@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "913.11"
 title: "LOI sur les améliorations foncières"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/122573/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22093"
 format: "pdf"
 ---
 
-Adopté le 29.11.1961, entrée en vigueur le 01.01.1962 - Etat au 01.05.2010 (en vigueur)
+Adopté le 29.11.1961, entrée en vigueur le 01.01.1962 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur les améliorations foncières
@@ -28,10 +28,9 @@ décrète
 Chapitre I
 
 Dispositions générales
-12, 14, 20
 
 Art. 1
-But
+But 12, 14
 1
 La présente loi régit les entreprises individuelles ou collectives dont le but consiste à améliorer les conditions
 d'exploitation ou d'utilisation du sol, en vue de mettre celui-ci rationnellement en valeur.
@@ -45,6 +44,7 @@ Elle vise notamment, en tenant compte des orientations de la politique agricole,
 a.
 b.
 c.
+
 d.
 e.
 
@@ -90,18 +90,18 @@ modification d'un plan d'affectation ou d'un plan de quartier de compétence mun
 
 Il peut également prononcer le raccordement d'entreprises d'améliorations foncières exécutées à l'aide de contributions
 publiques avec d'autres entreprises de ce genre si les conditions naturelles et techniques le permettent et le recommandent.
-Art. 5
-Coordination avec d'autres intérêts 6, 12, 20
-1
-Dans la perspective d'un développement durable, les projets d'améliorations foncières prennent en compte les intérêts de
-l'agriculture et de la protection de l'environnement, de la nature et du paysage. Ils prennent en considération les intérêts de
-la région, en particulier le maintien des eaux souterraines et les possibilités qu'elles offrent pour l'alimentation en eau
-potable.
 
 913.11
 
 L. améliorations foncières
 
+Art. 5
+Coordination avec d'autres intérêts 6, 12
+1
+Dans la perspective d'un développement durable, les projets d'améliorations foncières prennent en compte les intérêts de
+l'agriculture et de la protection de l'environnement, de la nature et du paysage. Ils prennent en considération les intérêts de
+la région, en particulier le maintien des eaux souterraines et les possibilités qu'elles offrent pour l'alimentation en eau
+potable.
 2
 
 Les atteintes qui ne peuvent être évitées doivent faire l'objet de compensations adéquates. Pour le surplus, le Conseil
@@ -118,7 +118,7 @@ l'avant-projet des travaux collectifs et privés et publie sa décision qui int�
 autorisation spéciale ne peut être délivrée que sur la base d'un projet d'exécution, un préavis liant accompagnera
 l'approbation de l'avant-projet.
 Art. 6
-Entreprises collectives et particulières 20
+Entreprises collectives et particulières
 1
 Les améliorations foncières peuvent être entreprises par des corporations de droit public, par des particuliers, ainsi que,
 dans le cadre de projets de développement régional agricole au sens de l'article 93, alinéa 1, lettre c) LAgr A, par des
@@ -129,7 +129,7 @@ agricole.
 Les remaniements parcellaires ne peuvent toutefois être entrepris que par des corporations de droit public.
 
 Art. 7
-Entreprises intercantonales 20
+Entreprises intercantonales
 1
 Lorsqu'une entreprise collective d'améliorations foncières d'un autre canton empiète sur le territoire vaudois, le Conseil
 d'Etat est compétent pour décréter que la loi du canton intéressé est applicable sur la portion de territoire vaudois.
@@ -138,11 +138,9 @@ d'Etat est compétent pour décréter que la loi du canton intéressé est appli
 …
 
 Chapitre II
-
-Financement
-
 SECTION I
 
+Financement
 SUBVENTIONNEMENT
 
 Art. 8
@@ -158,7 +156,7 @@ subventions cantonales en vertu de la présente loi.
 Il peut subordonner l'octroi de subventions à d'autres conditions que celles prévues par la présente loi.
 
 Art. 9
-Bénéficiaires de la subvention 6, 20
+Bénéficiaires de la subvention 6
 1
 Les subventions pour des travaux collectifs ne peuvent être versées qu'à des syndicats d'améliorations foncières, à des
 communes agissant en qualité de représentantes de l'intérêt public, ainsi que, dans le cadre de projets de développement
@@ -169,7 +167,7 @@ majoritairement des agriculteurs ou porteurs d'un projet à prépondérance agri
 S'agissant de travaux privés subventionnés, les subventions sont versées directement aux intéressés.
 
 Art. 10
-Taux des subventions cantonales 6, 12, 14, 20
+Taux des subventions cantonales 6, 12, 14
 1
 Le Conseil d'Etat fixe par voie de règlement Ale taux maximum de subventions pour chaque catégorie de travaux. Il
 applique un taux différencié suivant la zone telle que définie par le cadastre fédéral de la production agricole.
@@ -184,6 +182,10 @@ supérieurs, mais au maximum de 90 %.
 4
 
 Le montant de la subvention est calculé sur la base du coût subventionnable.
+
+Améliorations et remembrements fonciers agricoles
+
+913.11
 
 5
 
@@ -202,11 +204,6 @@ Les mesures et ouvrages d'améliorations foncières peuvent être subventionnés
 développement durable et rationnels du point de vue de la politique agricole, répondent aux exigences techniques,
 économiques et de sécurité, respectent les objectifs de la protection de l'environnement, de la nature et du paysage, et
 prennent en compte les besoins de l'aménagement du territoire et du développement régional.
-
-Améliorations et remembrements fonciers agricoles
-
-913.11
-
 2
 
 Pour bénéficier de subsides, les travaux ne doivent pas être entrepris avant l'autorisation de mise en chantier donnée par le
@@ -275,7 +272,10 @@ des tiers.
 Il verse le solde des subventions cantonales; le cas échéant, après présentation du compte à la Confédération, il transmet le
 solde des subventions fédérales au bénéficiaire.
 
+913.11
 SECTION IV
+
+L. améliorations foncières
 
 ETUDES TECHNIQUES ET RECHERCHES DANS LE DOMAINE DU GÉNIE RURAL
 
@@ -287,21 +287,15 @@ de recherches scientifiques et économiques dans le domaine du génie rural, don
 par le canton.
 
 Chapitre III
-
-Syndicat d'améliorations foncières
-
 SECTION I
 
+Syndicat d'améliorations foncières
 ETUDE PRÉLIMINAIRE
 
 Art. 19a 12, 14
 1
 
 Préalablement à la constitution d'un syndicat, les initiateurs font procéder à une étude préliminaire.
-
-913.11
-
-L. améliorations foncières
 
 2
 
@@ -323,11 +317,11 @@ A l'issue de l'étude préliminaire, le Conseil d'Etat se détermine sur le prin
 Cette détermination fait l'objet d'une décision.
 
 SECTION II
-Sous-section I
 
 CONSTITUTION DU SYNDICAT
-Constitution par les propriétaires
 
+Sous-section I
+Constitution par les propriétaires
 Art. 20
 Notion
 1
@@ -368,6 +362,11 @@ Art. 25 12, 15
 L'assemblée générale constitutive est convoquée par lettre signature par le ou les initiateurs de l'entreprise. Elle comprend
 tous les propriétaires d'immeubles intéressés à l'amélioration foncière projetée, à l'exclusion des titulaires d'autres droits
 réels ou personnels sur ces immeubles.
+
+Améliorations et remembrements fonciers agricoles
+
+913.11
+
 2
 
 Elle délibère valablement quel que soit le nombre des propriétaires présents ou représentés. Elle prend ses décisions à la
@@ -390,12 +389,7 @@ tous les autres titulaires de droits réels ou personnels sur ces fonds.
 
 Le département Avérifie si les statuts sont conformes à la présente loi et publie la constitution du syndicat dans la «Feuille
 des avis officiels».
-
-Améliorations et remembrements fonciers agricoles
-
-913.11
-
-Art. 26a 20
+Art. 26a
 1
 
 Afin d'assurer la bonne marche du syndicat en cas de défaillance de ses organes, et pour sauvegarder des intérêts publics
@@ -403,10 +397,10 @@ ou privés importants, le département peut ordonner toutes les mesures nécessa
 but.
 
 Sous-section II
+Art. 27 6, 12
 
 Constitution par l'Etat ou la commune
 
-Art. 27 6, 12
 1
 
 Le département Apeut créer d'office et organiser des syndicats d'améliorations foncières, sur tout ou partie du territoire
@@ -443,12 +437,14 @@ celui-ci, le département ordonne toutes les mesures nécessaires pour que l'ent
 La municipalité exerce les compétences attribuées au département lorsqu'elle ordonne la constitution du syndicat.
 
 SECTION III
-Sous-section I
 
 ORGANISATION DU SYNDICAT
+
+Sous-section I
+Art. 29
+
 Statuts
 
-Art. 29
 1
 
 Les statuts du syndicat doivent notamment contenir des dispositions relatives au but et au siège du syndicat, à la
@@ -457,10 +453,12 @@ de représentation du syndicat, à la manière de voter, au quorum nécessaire p
 générale extraordinaire, à la forme à observer pour la convocation des assemblées générales, aux conditions à remplir pour
 la révision des statuts et pour la dissolution du syndicat.
 
+913.11
+
+L. améliorations foncières
+
 Sous-section II
-
 Organes
-
 Art. 30
 Assemblée générale
 1
@@ -496,11 +494,6 @@ Commission de classification
 La commission de classification est composée de trois membres, en règle générale, et d'un suppléant, choisis en dehors
 des membres du syndicat et non intéressés à l'entreprise. Le technicien de l'entreprise ne fait pas partie de cette
 commission; il en assure le secrétariat, sauf décision contraire de l'assemblée générale.
-
-913.11
-
-L. améliorations foncières
-
 2
 
 La commission de classification prend les mesures permettant d'atteindre le but du syndicat, en préparant l'exécution des
@@ -511,11 +504,9 @@ Elle statue, en première instance, sur les réclamations formulées lors des en
 objets dont l'examen relève de sa compétence en vertu de la loi, du règlement ou des statuts.
 
 Sous-section III
-Art. 34
+Art. 34 14
 
 Techniciens
-
-14
 
 1
 
@@ -530,11 +521,12 @@ syndicat et aux administrations publiques.
 Le contrat entre le ou les techniciens et le syndicat doit être approuvé par le département A.
 
 SECTION IV
+Art. 35
+1
 
 DÉROULEMENT DES OPÉRATIONS
 
-Art. 35 6
-1
+6
 
 Les articles 54 à 73 s'appliquent par analogie à toutes les entreprises d'améliorations foncières.
 
@@ -565,7 +557,11 @@ En cas de contestation, le département définit le périmètre des biens-fonds 
 intéressés n'acceptent pas la part de frais qui leur est demandée par la commission de classification, la plus-value due au
 syndicat est fixée conformément à la loi sur l'expropriation A.
 
+Améliorations et remembrements fonciers agricoles
+
 SECTION VI
+
+913.11
 
 EXÉCUTION DES TRAVAUX
 
@@ -590,25 +586,25 @@ Les propriétaires sont tenus de supporter l'exécution des travaux sur leur pro
 pour l'indemnité en cas de dommages importants.
 
 SECTION VII
+Art. 40
 
 VÉRIFICATION DES OUVRAGES
 
-Art. 40 6
+6
+
 1
 
 Sitôt les travaux terminés, le comité de direction fait procéder à leur vérification, en présence de l'entrepreneur, de l'auteur
 du projet et des représentants de l'Etat et de la commune; à l'échéance des délais de garantie, il fait procéder à la vérification
 finale.
 
-Améliorations et remembrements fonciers agricoles
-
 SECTION VIII
-
-913.11
+Art. 41
 
 TRANSFERT DE PROPRIÉTÉ DES OUVRAGES
 
-Art. 41 6, 12, 20
+6, 12
+
 1
 
 La commission de classification opère graphiquement sur un plan la distinction entre les ouvrages collectifs et les
@@ -628,12 +624,10 @@ modifications de surfaces provoquées par ces adaptations font l'objet d'une com
 d'estimation. Ces soultes sont exigibles le jour du dépôt du dossier au registre foncier.
 
 SECTION IX
-Art. 42
 
 OBLIGATION D'ENTRETIEN
 
-6
-
+Art. 42 6
 1
 
 Les communes territoriales sont chargées de l'entretien des ouvrages collectifs d'améliorations foncières.
@@ -647,7 +641,7 @@ SECTION X
 PERCEPTION DES CONTRIBUTIONS
 
 Art. 43
-Versements anticipés 6, 12, 20
+Versements anticipés 6, 12
 1
 Dès la constitution du syndicat, l'assemblée générale peut décider que les propriétaires sont tenus de verser annuellement
 une certaine somme à l'unité de surface, à titre d'avance sur leurs contributions aux frais de l'entreprise.
@@ -660,14 +654,18 @@ sur le bail à ferme agricole As'appliquant par analogie.
 Un barème différencié peut être introduit en fonction de la nature des terrains, du programme d'exécution des travaux ou
 d'une éventuelle répartition provisoire des frais définie par la commission de classification.
 4
+5
 
 L'assemblée générale fixe les montants et les modalités de paiement des versements anticipés.
-
-5
 
 Tant qu'ils restent membres du syndicat, les propriétaires ne peuvent retirer les avances ainsi faites. Dès que le tableau de
 la répartition des frais est devenu exécutoire, le décompte de chacun est établi et, le cas échéant, l'excédent ristourné aux
 ayants droit.
+
+913.11
+
+L. améliorations foncières
+
 6
 
 Lors d'une mutation de propriété, l'acte de vente doit mentionner la part des versements anticipés transférée au compte de
@@ -703,10 +701,7 @@ Pour l'entretien et l'exploitation d'ouvrages privés, les propriétaires intér
 constituer un syndicat d'entretien sur le modèle des syndicats prévus aux articles 20 et suivants. Les règles de l'article 44,
 alinéa 1, sont applicables par analogie pour la répartition des frais d'entretien.
 
-913.11
 SECTION XI
-
-L. améliorations foncières
 
 EXÉCUTION FORCÉE DES CONTRIBUTIONS
 
@@ -717,24 +712,20 @@ Les décisions définitives relatives aux versements anticipés, aux frais d'ex�
 exécutoire, au sens de l'article 80, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite A.
 
 SECTION XII
-Art. 47
 
 INDEMNITÉ POUR DOMMAGES CAUSÉS PAR L'EXÉCUTION DES TRAVAUX
 
-6
-
+Art. 47 6
 1
 
 Le syndicat est tenu d'indemniser les propriétaires pour les dommages importants causés aux immeubles, récoltes ou
 cultures par l'exécution des travaux. Le montant de l'indemnité est fixé par la commission de classification.
 
 SECTION XIII
-Art. 48
 
 CHANGEMENT DE BUT
 
-12
-
+Art. 48 12
 1
 
 Le but du syndicat ne peut être modifié qu'avec l'accord de la majorité des propriétaires. Dans le cas d'un syndicat
@@ -773,6 +764,11 @@ moitié par tête, moitié à raison de la surface.
 Sitôt que le syndicat s'est acquitté de ses dettes et que les propriétaires ont versé leur quote-part, mais au plus tard deux
 ans après la décision de renonciation, le comité avise le département qui ratifie la dissolution du syndicat et la fait publier.
 Si ce délai n'est pas respecté, le département Aprend d'office les mesures nécessaires.
+
+Améliorations et remembrements fonciers agricoles
+
+913.11
+
 Art. 51
 Par l'Etat ou la commune 12
 1
@@ -787,40 +783,35 @@ En principe, le reliquat doit être partagé entre les communes ou les syndicats
 La décision de dissolution relève de la municipalité lorsqu'elle a ordonné la constitution du syndicat.
 
 Chapitre IV
+SECTION I
 
 Remaniement parcellaire
-
-SECTION I
-Sous-section I
-
 REMANIEMENT PARCELLAIRE EN GÉNÉRAL
+
+Sous-section I
+Art. 52 6, 15
+
 Notion
 
-Art. 52 6, 15
 1
 
 Le remaniement parcellaire consiste en une répartition rationnelle, entre les mêmes propriétaires, de tous les immeubles
 compris dans un périmètre formant un tout économique ou géographique en vue d'une meilleure utilisation du sol,
 conformément aux règles de la présente loi.
 2
-3
 
 Il peut comporter l'exécution des travaux nécessaires tels que chemins, ouvrages d'assainissement et conduites.
+
+3
 
 Le remaniement parcellaire doit tenir compte des projets de travaux publics prévus dans le périmètre, qui peuvent être
 réalisés simultanément, les règles des articles 94 et suivants étant applicables, par analogie, pour l'acquisition du terrain
 d'emprise nécessaire à ces travaux.
 
-Améliorations et remembrements fonciers agricoles
-
 Sous-section II
-Art. 53
-
-913.11
+Art. 53 6, 12
 
 Périmètres, secteurs et aires de colonisation
-
-6, 12
 
 1
 
@@ -836,11 +827,9 @@ Lorsqu'une colonisation est envisagée et qu'elle influe favorablement sur le no
 est mise à l'enquête. Le colon bénéficie d'un droit préférentiel à l'attribution de sa prétention.
 
 Sous-section III
-Art. 54
+Art. 54 6, 8
 
 Restrictions du droit de disposer
-
-6, 8
 
 1
 
@@ -854,12 +843,14 @@ La commission de classification refuse l'autorisation lorsque la construction pr
 constitue un obstacle incompatible avec le but poursuivi par le syndicat.
 
 SECTION II
-Sous-section I
 
 REMANIEMENT PARCELLAIRE AGRICOLE
+
+Sous-section I
+Art. 55 6, 15
+
 Répartition des immeubles 15
 
-Art. 55 6, 15
 1
 
 Les règles suivantes sont applicables pour la répartition des immeubles :
@@ -873,12 +864,16 @@ d. Si, exceptionnellement, après remaniement parcellaire, un domaine subit une 
 classification offre à son propriétaire une compensation en terrain ou alloue à celui-ci une indemnité équitable
 en argent.
 
+913.11
+
+L. améliorations foncières
+
 2
 
 Cette nouvelle répartition des immeubles se fonde en général sur une nouvelle mensuration technique de tout ou partie du
 périmètre. Les surfaces obtenues résultent des documents techniques du remaniement parcellaire; elles pourront subir des
 modifications lors de l'introduction de la nouvelle mensuration parcellaire qui doit suivre le remaniement parcellaire.
-Art. 56 15, 20
+Art. 56 15
 1
 
 La commission de classification procède à la nouvelle répartition des immeubles sur la base de l'état de propriété existant
@@ -887,10 +882,10 @@ la publie dans la Feuille des avis officiels. Les mutations intervenant ultérie
 de classification à revoir la conception générale de son projet de répartition.
 
 Sous-section II
+Art. 57 6, 12, 15
 
 Estimation des immeubles 15
 
-Art. 57 6, 12, 15
 1
 
 La commission de classification procède à l'estimation de tous les immeubles compris dans le périmètre, en tenant compte
@@ -911,21 +906,16 @@ pierreux, sont exclus du remaniement parcellaire. Lors de l'enquête sur le pér
 bien-fonds a un sous-sol se prêtant à l'exploitation industrielle peut demander que celui-ci ne soit pas soumis aux opérations
 de remaniement parcellaire. La commission de classification fait, si nécessaire, procéder à une expertise géologique et
 détermine, en fonction des résultats de cette expertise, l'étendue de la zone soustraite aux opérations.
-
-913.11
-
-L. améliorations foncières
-
 2
 
 Toutefois, une majorité de propriétaires peut demander à la commission de classification qu'il soit procédé à un
 remaniement parcellaire dans ce périmètre restreint en tenant compte de la valeur supputée du sous-sol.
 
 Sous-section III
+Art. 59 15
 
 Valeurs passagères
 
-Art. 59 15
 1
 
 Les arbres, les semences, les constructions ou installations légères, les poteaux, les pylônes et les servitudes sont
@@ -939,11 +929,9 @@ Celles-ci font l'objet d'une estimation spéciale et d'une compensation en argen
 La distance des immeubles par rapport à leur centre d'exploitation peut aussi être estimée comme une valeur passagère.
 
 Sous-section IV
-Art. 60
+Art. 60 6, 8, 12
 
 Ouvrages collectifs et privés
-
-6, 8, 12
 
 1
 
@@ -970,12 +958,14 @@ quote-part est fixée par la commission de classification pour chaque parcelle. 
 remaniement parcellaire peuvent aussi acquérir les terrains et les droits nécessaires à l'exécution des ouvrages. Les
 conditions d'acquisition sont mises à l'enquête en même temps que le projet d'exécution des travaux.
 
+Améliorations et remembrements fonciers agricoles
+
 Sous-section V
-Art. 61
+Art. 61 3
+
+913.11
 
 Protection de la nature; expropriation
-
-3
 
 1
 
@@ -991,10 +981,10 @@ fixé, par analogie, selon la règle de l'article 97, alinéa 3.
 Les articles 114 et 115 de la loi sur l'expropriation Asont applicables.
 
 Sous-section VI
+Art. 62 6
 
 Adaptation des servitudes et des autres droits, et des lignes aériennes
 
-Art. 62 6
 1
 
 La commission de classification supprime, maintient, modifie ou crée les servitudes de passage en fonction du nouvel état
@@ -1009,11 +999,10 @@ Le projet doit inclure l'étude de l'adaptation des lignes aériennes téléphon
 l'agriculture ou du développement urbain et au nouvel aménagement de la propriété foncière.
 
 Sous-section VII
-
 Enquêtes
-
+6, 12, 15
 Art. 63
-Objet 6, 12, 15
+Objet
 1
 Sont soumis à l'enquête publique, en principe dans l'ordre suivant :
 a.
@@ -1023,6 +1012,7 @@ d.
 e.
 f.
 g.
+2
 
 le périmètre général de l'entreprise et les sous-périmètres ;
 l'avant-projet des travaux collectifs et privés, les aires de colonisation éventuelles ;
@@ -1032,11 +1022,6 @@ le projet d'exécution des travaux collectifs et privés ;
 la répartition des frais d'exécution ;
 le plan des ouvrages exécutés, collectifs et privés ;
 la répartition des frais d'entretien, lorsque celui-ci est assumé par un syndicat d'entretien.
-
-Améliorations et remembrements fonciers agricoles
-2
-
-913.11
 
 Dans toute la mesure du possible, plusieurs objets seront regroupés dans le cadre d'une même enquête.
 
@@ -1068,11 +1053,14 @@ De même, si l'admission de recours apporte des modifications importantes au pro
 l'autorité de recours peut annuler l'enquête sur tout ou partie du périmètre et ordonner à la commission de classification de
 revoir son projet pour une nouvelle mise à l'enquête.
 
+913.11
 Sous-section VIII
+Art. 67 6, 15
+
+L. améliorations foncières
 
 Mise en culture des nouveaux immeubles 15
 
-Art. 67 6, 15
 1
 
 Dès que l'attribution des nouveaux immeubles est définitive, l'assemblée générale du syndicat, peut avec l'accord du
@@ -1085,9 +1073,7 @@ syndicat.
 En cas de besoin, le département ordonne toutes mesures utiles pour assurer l'exécution effective de la mise en culture.
 
 Sous-section IX
-
 Transfert de propriété et des autres droits
-
 Art. 68
 Principe
 1
@@ -1107,10 +1093,10 @@ Jusqu'à son inscription au registre foncier, le nouvel état de propriété y e
 propriété; les créanciers hypothécaires sont garantis par les nouveaux biens-fonds dans leur ensemble.
 
 Sous-section X
+Art. 71 6, 15
 
 Mutation des droits réels et des autres droits
 
-Art. 71 6, 15
 1
 
 Le conservateur du registre foncier procède à l'inscription du nouvel état de propriété sur la base du dossier du transfert de
@@ -1132,24 +1118,17 @@ relatives aux gages immobiliers.
 Pour le surplus, les formalités de l'inscription sont régies par les dispositions de la loi sur le registre foncier B, appliquées
 par analogie.
 
-913.11
-
-L. améliorations foncières
-
 Sous-section XI
-Art. 72
-
-6
+Art. 72 6
+…
 
 Mensuration parcellaire
 
-…
-
 Sous-section XII
+Art. 73 6, 15
 
 Paiement des soultes et des indemnités
 
-Art. 73 6, 15
 1
 
 Les soultes résultant de l'échange des immeubles et les indemnités dues par le syndicat ou par les propriétaires sont
@@ -1164,7 +1143,11 @@ importantes ne doivent être payées qu'après consultation du conservateur du r
 propriétaires doivent s'acquitter des soultes et indemnités dues au syndicat, ainsi que le taux de l'intérêt qui sera perçu dès
 leur exigibilité.
 
+Améliorations et remembrements fonciers agricoles
+
 SECTION III
+
+913.11
 
 REMANIEMENT PARCELLAIRE VITICOLE
 
@@ -1233,11 +1216,6 @@ Droit de disposer 5, 15
 D'entente avec les autorités forestières, la commission de classification notifie aux propriétaires de l'ancien état la date à
 partir de laquelle il ne leur est plus délivré de permis de coupe. En cas de nécessité impérieuse, l'octroi du permis est
 subordonné à l'accord de la commission de classification.
-
-Améliorations et remembrements fonciers agricoles
-
-913.11
-
 2
 
 En lieu et place de la mise en culture des nouveaux immeubles prévue à l'article 67, le nouvel état forestier fait l'objet
@@ -1245,22 +1223,26 @@ d'une mise en exploitation des nouveaux immeubles. La commission de classificati
 état la date de la mise en exploitation.
 3
 
+4
+
 Préalablement, les conditions suivantes doivent être remplies :
 – les nouveaux immeubles sont piquetés sur le terrain;
 – l'enquête sur l'estimation des immeubles et des valeurs passagères, la répartition des nouveaux immeubles et le
 tableau des soultes provisoires sont liquidés.
 
-4
-
 L'adaptation des servitudes et des autres droits, les surfaces et soultes définitives, font l'objet d'une enquête ultérieure
 organisée avant le transfert de propriété en application de la présente loi.
 
+913.11
+
+L. améliorations foncières
+
 SECTION V
-Sous-section I
 
 REMANIEMENT DE TERRAINS À BÂTIR ET CORRECTION DE LIMITES
-Champ d'application
 
+Sous-section I
+Champ d'application
 Art. 81
 Terrains régis par les présentes dispositions 4, 6, 12, 13
 1
@@ -1297,14 +1279,14 @@ Art. 84 12
 
 …
 
-Art. 85 12
+12
 
 …
 
+Art. 85
+
 Sous-section II
-
 Etudes préliminaires
-
 Art. 85a
 Obligation 12
 1
@@ -1345,11 +1327,7 @@ Initiative 12, 18
 1
 Le département Aou la municipalité (ci-après: l'autorité compétente) peuvent de leur propre initiative engager des études
 préliminaires.
-
-913.11
 2
-
-L. améliorations foncières
 
 Un seul propriétaire peut déclencher les études préliminaires par une requête écrite et motivée adressée à la municipalité.
 
@@ -1361,6 +1339,11 @@ trois mois dès réception de la requête du propriétaire.
 
 En cas de décision favorable, la municipalité peut exiger une avance de frais du requérant destinée à financer tout ou
 partie des études préliminaires. Le montant maximal est défini par le règlement.
+
+Améliorations et remembrements fonciers agricoles
+
+913.11
+
 Art. 85e
 Elaboration du projet 12
 1
@@ -1442,15 +1425,15 @@ prévue à l'article 85h, alinéa 1, par le ou les initiateurs, par lettre signa
 
 L'article 25 est au surplus applicable.
 
-Améliorations et remembrements fonciers agricoles
-
-913.11
-
 Sous-sous-section II Renvoi
 Art. 85m 12
 1
 
 Les règles contenues dans le chapitre III sont au surplus applicables.
+
+913.11
+
+L. améliorations foncières
 
 Sous-section IV
 Remaniement parcellaire
@@ -1467,7 +1450,7 @@ Elaboration du projet de remaniement parcellaire 12
 Au plus tard six mois après l'assemblée générale constitutive, la commission de classification soumet à l'enquête publique
 les objets mentionnés à l'article 85p, après avoir consulté les services intéressés de l'Etat.
 Art. 85p
-{12} 15, 20
+{12} 15
 1
 Sont soumis à l'enquête publique, en règle générale de manière simultanée et pendant un délai de trente jours :
 – le périmètre général de l'entreprise et des sous-périmètres;
@@ -1522,18 +1505,18 @@ Expropriation 3, 6
 Lorsqu'un remaniement parcellaire est exécuté en corrélation avec un plan d'affectation prévu par la LATC B, le syndicat
 peut exproprier un propriétaire dont la prétention est si minime qu'il n'est pas possible de lui attribuer une parcelle
 constructible dans le nouvel état de propriété.
-
-913.11
-
-L. améliorations foncières
-
 2
 
 Le syndicat peut également recourir à l'expropriation pour permettre à l'Etat ou à la commune d'obtenir les terrains
 réservés à des fins d'intérêt public, selon un plan d'affectation prévu par la LATC, par une imputation proportionnelle à la
 valeur de l'ancien état de propriété de chacun des membres du syndicat; cette imputation donne droit à une indemnité en
 argent.
+
+Améliorations et remembrements fonciers agricoles
+
 3
+
+913.11
 
 Les articles 114 et 115 de la loi sur l'expropriation Bsont applicables.
 
@@ -1562,7 +1545,7 @@ Art. 92 6, 12
 …
 
 Art. 93
-Transfert de propriété et des autres droits 4, 20
+Transfert de propriété et des autres droits 4
 1
 Les dispositions de l'article 67 ne sont pas applicables aux terrains à bâtir.
 2
@@ -1577,11 +1560,9 @@ envers tous les membres du syndicat. Les nouveaux immeubles doivent être balis�
 En cas de besoin, le département ordonne toutes mesures utiles pour assurer l'exécution effective du transfert de propriété.
 
 Sous-section V
-Art. 93a
+Art. 93a 12, 15, 16, 18
 
 Correction de limites
-
-12, 15, 16, 18
 
 1
 
@@ -1620,11 +1601,11 @@ L'inscription au registre foncier est requise par la commission de classificatio
 
 L'exigibilité des soultes et des frais de l'opération intervient simultanément à l'inscription au registre foncier.
 
-Améliorations et remembrements fonciers agricoles
+913.11
+
+L. améliorations foncières
 
 SECTION VI
-
-913.11
 
 REMANIEMENT EN CORRÉLATION AVEC DE GRANDS TRAVAUX
 
@@ -1665,7 +1646,7 @@ Les coefficients respectifs de participation sont publiés.
 
 Les frais restant à la charge du syndicat sont répartis conformément à l'article 44.
 
-Art. 97 15, 20
+Art. 97 15
 1
 
 Les terrains nécessaires à l'emprise de grands travaux sont acquis de gré à gré, par expropriation, par voie d'échanges ou
@@ -1673,7 +1654,7 @@ par prélèvement d'un certain pour-cent de la surface et de la valeur des immeu
 application de l'article 95, alinéas 1 et 2.
 2
 
-Le département en charge des améliorations foncières Afixe le choix de la procédure qu'il entend appliquer, les différents
+Le département en charge des améliorations foncières A fixe le choix de la procédure qu'il entend appliquer, les différents
 modes d'acquisition pouvant s'exercer concurremment dans une même entreprise.
 3
 
@@ -1697,10 +1678,12 @@ installations de chantiers ainsi que pour le déplacement des canalisations sout
 les grands travaux.
 
 SECTION VII
+Art. 98b
 
 REMANIEMENT PARCELLAIRE SOUMIS À PÉRÉQUATION RÉELLE
 
-Art. 98b 4, 6, 12
+4, 6, 12
+
 1
 
 Lorsqu'une commune, en relation avec un plan d'affectation, procède à un remaniement parcellaire soumis à péréquation
@@ -1711,17 +1694,16 @@ soumis aux dispositions de la LATC qui s'appliquent aux plans d'affectation.
 
 Les règles relatives au remaniement de terrains à bâtir sont applicables par analogie, sous réserve des articles 98c et 98d.
 
+Améliorations et remembrements fonciers agricoles
+
+913.11
+
 Art. 98c 4, 6
 1
 
 Les enquêtes publiques portent sur le périmètre et les sous-périmètres du syndicat, ainsi que sur la double estimation
 prévue à l'article 86, laquelle peut également tenir compte de critères d'estimation agricoles tels que le rendement et la
 nature des terres.
-
-913.11
-
-L. améliorations foncières
-
 Art. 98d 4, 6, 12, 15
 1
 
@@ -1736,11 +1718,9 @@ importante dans l'une ou l'autre zone.
 …
 
 Chapitre V
-
-Réclamations et recours
-
 SECTION I
 
+Réclamations et recours
 RÉCLAMATION
 
 Art. 99 15
@@ -1759,17 +1739,16 @@ La réclamation s'exerce par écrit. Elle est datée et motivée. Elle est sign�
 doit prouver sa qualité à première réquisition.
 2
 
-Lorsque la validité d'une réclamation est subordonnée à l'observation d'un délai, la réclamation est réputée déposée en
-temps utile si elle est remise à un bureau de poste suisse avant l'expiration du délai.
+…
+
 3
 
-Pour le surplus, les articles 32, 33, 38, alinéas 1, 2 et 4 du Code de procédure civile Asont applicables par analogie à la
-computation des délais et aux jours fériés.
+Pour le surplus, les articles 142 et 143 du Code de procédure civile suisseA sont applicables.
+
 4
 
-Les réclamations qui parviennent à une autorité cantonale ou communale ou au comité de direction sont transmises
-d'office à la commission de classification. Elles sont réputées déposées en temps utile si elles ont été adressées à ces
-autorités dans les délais.
+…
+
 Art. 101
 Décision de la commission de classification 6, 15, 17
 1
@@ -1783,9 +1762,9 @@ pour prendre une décision.
 La commission de classification convoque le réclamant et les tiers intéressés par la réclamation et procède, au besoin, à
 une inspection locale.
 
-Améliorations et remembrements fonciers agricoles
-
 913.11
+
+L. améliorations foncières
 
 4
 
@@ -1800,11 +1779,15 @@ Art. 103 6, 8
 
 …
 
-Art. 104 6, 8
+Art. 104
+
+6, 8
 
 …
 
-Art. 105 6, 8
+Art. 105
+
+6, 8
 
 …
 
@@ -1817,19 +1800,15 @@ Art. 107 6, 8
 …
 
 SECTION III
-Art. 108
-
-8
+Art. 108 8
 
 RECOURS AU CONSEIL D'ETAT
 …
 
 Chapitre VI
-
-Morcellement du sol. Changement de destination. Restitution de subventions
-
 SECTION I
 
+Morcellement du sol. Changement de destination. Restitution de subventions
 INTERDICTION DE MORCELLEMENT
 
 Art. 109
@@ -1837,28 +1816,33 @@ Principe général
 1
 Sous réserve des dispositions qui suivent, le fractionnement de biens-fonds est interdit d'une manière générale, sur
 l'ensemble du territoire cantonal, sans limite dans le temps et quelle que soit la surface des parcelles à créer.
-Dérogation 6, 20
+Dérogation 6
 a) En faveur d'immeubles non agricoles
+
+Art. 110
 1
+
 Cette interdiction ne frappe pas les terrains compris dans une zone réservée à la construction ou à l'industrie selon un plan
 d'affectation prévu par la LATC A, ou soustraite à l'application du droit foncier rural B. L'interdiction est toutefois
 maintenue pour les parcelles grevées d'une mention "améliorations foncières".
-Art. 110
+Art. 111
 
 b) En faveur de biens-fonds agricoles qui n'ont pas bénéficié de subventions à titre d'améliorations
 foncières
+
 1
+
 Les biens-fonds agricoles, viticoles et forestiers qui n'ont pas bénéficié de subventions à titre d'améliorations foncières
 peuvent être librement fractionnés, à condition que la contenance des nouvelles parcelles soit de 9 ares au moins pour les
 vignes et de 45 ares au moins pour les autres fonds.
-Art. 111
 
 SECTION II
+Art. 112
+1
 
 AUTORISATION DE MORCELLEMENT
 
-Art. 112 6, 20
-1
+6
 
 Le département Aest compétent pour autoriser des dérogations aux règles interdisant le morcellement du sol.
 
@@ -1895,11 +1879,11 @@ d'affectation prévu par la LATC B.
 
 Les dispositions de la LATC sont réservées.
 
-913.11
-
-L. améliorations foncières
+Améliorations et remembrements fonciers agricoles
 
 SECTION IV
+
+913.11
 
 RESTITUTION DES SUBVENTIONS
 
@@ -1916,21 +1900,19 @@ c. lorsqu'un bâtiment est revendu avec bénéfice;
 d. en cas de non-respect d'une condition de subventionnement.
 
 Chapitre VII
+SECTION I
+Sous-section I
+Art. 115 1, 6, 19
 
 Hypothèque légale, charge foncière de droit public et mention «améliorations
 foncières»
-
-SECTION I
-Sous-section I
-
 ENTREPRISES COLLECTIVES
 Hypothèque légale
 
-Art. 115 1, 6, 19
 1
 
-Le paiement des frais d'exécution et des soultes est garanti par une hypothèque légale privilégiée, conformément aux
-articles 188 à 190 de la loi d'introduction du Code civil A.
+Le paiement des frais d'exécution est des soultes est garanti par une hypothèque légale privilégiée, conformément au code
+de droit privé judiciaire vaudois A.
 2
 
 Cette hypothèque légale a une durée de cinq ans. La créance garantie est cessible avec son privilège.
@@ -1943,25 +1925,20 @@ réquisition est accompagnée d'un extrait du titre exécutoire certifié confor
 décisions prises par l'autorité de recours.
 
 Sous-section II
-Art. 116
+Art. 116 12, 19
 
 Charge foncière de droit public
-
-12, 19
 
 1
 
 Le remboursement des subsides fédéraux, cantonaux et communaux est garanti par une charge foncière de droit public,
-dispensée d'inscription au registre foncier et primant les autres charges.
+conformément au code de droit privé judiciaire vaudois A.
 2
 
-La charge foncière fait l'objet d'une mention améliorations foncières au registre foncier ; sa durée est de vingt ans à partir
-de la date du versement du solde de la subvention cantonale ou fédérale.
+La durée de la charge est de vingt ans à partir de la date du versement du solde de la subvention cantonale ou fédérale.
 
 Sous-section III
-
 Mention «améliorations foncières»
-
 Art. 117
 Inscription et contenu 1, 6
 1
@@ -1989,6 +1966,10 @@ grevant le bien-fonds ou la partie du bien-fonds intéressé.
 A l'expiration du délai de vingt ans fixé pour la restitution des subventions, le département requiert d'office la radiation de
 la mention «améliorations foncières».
 
+913.11
+
+L. améliorations foncières
+
 SECTION II
 
 ENTREPRISES INDIVIDUELLES
@@ -1998,11 +1979,6 @@ Charge foncière de droit public 12
 1
 Pour se garantir du remboursement des subventions, le département Arequiert l'inscription au registre foncier d'une charge
 foncière de droit public, en indiquant l'immeuble grevé, le montant de la charge et sa durée.
-
-Améliorations et remembrements fonciers agricoles
-
-913.11
-
 2
 
 La charge n'existe qu'après son inscription. Les créanciers hypothécaires sont avisés conformément à l'article 969 du Code
@@ -2017,10 +1993,12 @@ Le département requiert la radiation pure et simple de la charge, lorsque vingt
 dernier acompte sur les subventions cantonales ou fédérales.
 
 Chapitre VIII
+Art. 120
 
 Dispositions finales et transitoires
 
-Art. 120 6, 15
+6, 15
+
 1
 
 Les droits de mutation sur les échanges d'immeubles et de valeurs passagères, résultant du remaniement parcellaire, sont
@@ -2031,7 +2009,7 @@ Emoluments du registre foncier
 1
 Il n'est perçu aucun émolument pour l'inscription au registre foncier des opérations exécutées en application de la présente
 loi.
-Art. 122 15, 20
+Art. 122 15
 1
 
 Le département, par son service en charge des améliorations foncières, exerce la haute surveillance du déroulement des
@@ -2044,9 +2022,14 @@ fédérales à titre d'améliorations foncières.
 
 Dans le cadre d'opérations menées par un syndicat de terrain à bâtir ou lors de correction de limites en zone à bâtir, il peut
 percevoir du syndicat un émolument :
-– pour les décisions ou approbations qu'il délivre dans le cadre de leurs opérations ;
-– pour les autres activités menées par le Service dans l'intérêt du syndicat.
+–
+–
+
+pour les décisions ou approbations qu'il délivre dans le cadre de leurs opérations ;
+pour les autres activités menées par le Service dans l'intérêt du syndicat.
+
 4
+
 Le Conseil d'Etat fixe les modalités de perception des émoluments en tenant compte principalement de la difficulté et de
 l'ampleur de l'affaire, ainsi que du travail nécessaire. Il peut tenir compte de la valeur des terrains et ouvrages concernés.
 Art. 123
@@ -2070,13 +2053,15 @@ Art. 127 6
 
 …
 
-Art. 128 6
+6
 
 …
 
 Art. 129 6
 
 …
+
+Art. 128
 
 Art. 130
 1
@@ -2085,12 +2070,12 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 
 Approbation du Conseil fédéral : 21.12.1961.
 
+en vigueur
+Etat au 01.01.2011
+
 Tableau des modifications ( LAF )
 
 913.11
-
-en vigueur
-Etat au 01.05.2010
 
 Loi sur les améliorations foncières (LAF)
 du 29.11.1961
@@ -2120,12 +2105,6 @@ ev le 01.04.1963
 
 (RA/FAO 1963 128)
 
-EMPL :
-18.02.1963 pm 925, 934
-
-1er débat :
-18.02.1963 pm 952, 953
-
 2ème débat :
 26.02.1963 am 1353, 1354
 
@@ -2133,24 +2112,37 @@ EMPL :
 27.02.1963 am 1412
 
 bloc le 27.02.1963
+EMPL :
+18.02.1963 pm 925, 934
+
+1er débat :
+18.02.1963 pm 952, 953
 
 Modiﬁé par la loi du 27.02.1963 révisant la loi d'introduction du Code civil et diverses lois en ce qui concerne les hypothèques légales du droit public
 cantonal
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-Modification
-historique
 115
-2 ch.4
-Abrogation
-historique
+
+Alinéa(s)
+
 117
+
+2 ch.4
 
 913.11-02
 
+En vigueur le
+
 modif. en
+
+Etat
+Modification
+
+historique
+
+Abrogation
+
+historique
 
 (RA/FAO 1972 71)
 
@@ -2168,59 +2160,71 @@ EMPL :
 
 Révision liée au transfert de pouvoir de décision du Conseil d'Etat aux Départements intéressés
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-Modification
 12
+
+Alinéa(s)
 
 913.11-03
 
+En vigueur le
+
 modif. en
 
+Etat
+Modification
+
+(RA/FAO 1974 241)
+
+historique
+
+ev le 01.01.1975
+
+(RA/FAO 1974 241)
+
+bloc le 25.11.1974
 EMPL :
 19.11.1974 pm 196, 265
 
 1er débat :
 19.11.1974 pm 284, 289
 
-(RA/FAO 1974 241)
-
-ev le 01.01.1975
-
-historique
-
-(RA/FAO 1974 241)
-
-bloc le 25.11.1974
 2ème débat :
 25.11.1974 pm 313, 315
 
 Modifiés par la loi du 25.11.1974 sur l'expropriation
 Art.
-Alinéa(s)
-En vigueur le
-2
 36
-3
+
+Alinéa(s)
+2
+
 61
-3
 88
 
 Etat
 Modification
+
+historique
+
+3
+
 Modification
+
+historique
+
+3
+
 Modification
+
+historique
 
 913.11-04
 
-(RA/FAO 1976 176)
+En vigueur le
 
 modif. en
 
-historique
-historique
-historique
+(RA/FAO 1976 176)
 
 ev le 01.01.1977
 
@@ -2235,74 +2239,106 @@ EMPL :
 1171
 Révision liée à la loi sur les mesures de compensation liées à la création de zones agricoles
 Art.
+81
+
 Alinéa(s)
-En vigueur le
-Etat
 2
-Modification
+
 81
+
 3
+
+Etat
+Modification
+
+historique
+
 Abrogation
-81
+
+historique
+
 Modification
-86
-1,2
+
+historique
+
 Modification
-93
-Introduction
+
+historique
+
 98b
+
 Introduction
+
+historique
+
 98c
+
 Introduction
+
+historique
+
 98d
+
+Introduction
+
+historique
+
+86
+93
+
+1,2
+
+En vigueur le
 
 913.11-05
 
 modif. en
 
+(RA/FAO 1977 446)
+
+ev le 01.01.1978
+
+(RA/FAO 1977 446)
+
+bloc le 28.11.1977
 EMPL :
 21.11.1977 pm 265
 
 1er débat :
 21.11.1977 pm 272
 
-(RA/FAO 1977 446)
-
-bloc le 28.11.1977
 2ème débat :
 28.11.1977 pm 668
 
-ev le 01.01.1978
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-(RA/FAO 1977 446)
-
 Art.
-
-Alinéa(s)
+79
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
 
-79
-80
+historique
 
-(RA/FAO 1987 179)
+Alinéa(s)
+
+80
 
 913.11-06
 
 modif. en
 
+(RA/FAO 1987 179)
+
+ev le 04.08.1987
+
+(RA/FAO 1987 179)
+
+bloc le 27.05.1987
 EMPL :
 19.05.1987 am 635
 
@@ -2314,228 +2350,411 @@ EMPL :
 
 Art.
 4
-5
-8
-9
-10
-18
-23
-27
-35
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-52
-53
-54
-55
-57
-58
-60
-62
-63
-67
-69
-70
-71
-72
-73
-81
-82
-86
-87
-88
-92
-96
-98
-98b
-98c
-98d
-100
-101
-102
-103
-104
-105
-107
-110
-112
-113
-114
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+5
+
 Modification
+
+historique
+
+8
+
 Modification
+
+historique
+
+9
+
 Modification
+
+historique
+
+10
+
 Modification
+
+historique
+
+18
+
 Modification
+
+historique
+
+23
+
 Modification
+
+historique
+
+27
+
 Modification
+
+historique
+
+35
+
 Modification
+
+historique
+
+37
+
 Modification
+
+historique
+
+38
+
 Modification
+
+historique
+
+39
+
 Modification
+
+historique
+
+40
+
 Modification
+
+historique
+
+41
+
 Modification
+
+historique
+
+42
+
 Modification
+
+historique
+
+43
+
 Modification
+
+historique
+
+44
+
 Modification
+
+historique
+
+45
+
 Modification
+
+historique
+
+46
+
 Modification
+
+historique
+
+47
+
 Modification
+
+historique
+
+52
+
 Modification
+
+historique
+
+53
+
 Modification
+
+historique
+
+54
+
 Modification
+
+historique
+
+55
+
 Modification
+
+historique
+
+57
+
 Modification
+
+historique
+
+58
+
 Modification
+
+historique
+
+60
+
 Modification
+
+historique
+
+62
+
 Modification
+
+historique
+
+63
+
 Modification
+
+historique
+
+67
+
 Modification
+
+historique
+
+69
+
 Modification
+
+historique
+
+70
+
 Modification
+
+historique
+
+71
+
 Modification
+
+historique
+
+72
+
 Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+
+historique
+
+73
+
 Modification
 
 historique
+
+81
+
+Modification
+
 historique
 
-ev le 04.08.1987
+82
 
-(RA/FAO 1987 179)
+Modification
 
-bloc le 27.05.1987
+historique
+
+86
+
+Modification
+
+historique
+
+87
+
+Modification
+
+historique
+
+88
+
+Modification
+
+historique
+
+92
+
+Modification
+
+historique
+
+96
+
+Modification
+
+historique
+
+98
+
+Modification
+
+historique
+
+98b
+
+Modification
+
+historique
+
+98c
+
+Modification
+
+historique
+
+98d
+
+Modification
+
+historique
+
+100
+
+Modification
+
+historique
+
+101
+
+Modification
+
+historique
 
 Alinéa(s)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+102
 
 Modification
+
+historique
+
+103
+
 Modification
+
+historique
+
+104
+
 Modification
+
+historique
+
+105
+
 Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
+
+historique
+
+107
+
+Modification
+
+historique
+
+110
+
+Modification
+
+historique
+
+112
+
+Modification
+
+historique
+
+113
+
+Modification
+
+historique
+
+114
+
+Modification
+
+historique
 
 115
+
+Modification
+
+historique
+
 117
+
+Modification
+
+historique
+
 120
+
+Modification
+
+historique
+
 124
+
+Modification
+
+historique
+
 125
+
+Abrogation
+
+historique
+
 126
+
+Abrogation
+
+historique
+
 127
+
+Abrogation
+
+historique
+
 128
+
+Abrogation
+
+historique
+
 129
+
+Abrogation
+
+historique
 
 913.11-07
 
 modif. en
 
 (RA/FAO 1989 382)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.1990
 
@@ -2587,36 +2806,74 @@ EMPL :
 
 Art.
 54
-60
-66
-102
-103
-104
-105
-106
-107
-108
+
+Alinéa(s)
+2
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
 
-Alinéa(s)
-2
+historique
+
+60
+
 4
+
+Modification
+
+historique
+
+66
+
 2
 
-(RA/FAO 1990 607)
+Modification
+
+historique
+
+102
+
+Abrogation
+
+historique
+
+103
+
+Abrogation
+
+historique
+
+104
+
+Abrogation
+
+historique
+
+105
+
+Abrogation
+
+historique
+
+106
+
+Abrogation
+
+historique
+
+107
+
+Abrogation
+
+historique
+
+108
+
+Abrogation
+
+historique
 
 913.11-09
 
@@ -2639,16 +2896,7 @@ En vigueur le
 Etat
 Modification
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+(RA/FAO 1990 607)
 
 ev le 01.03.1991
 
@@ -2675,13 +2923,17 @@ bloc le 09.02.1994
 Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
 de l'art.6 paragraphe 1 CEDH
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-4
-Modification
-historique
 28
+
+Alinéa(s)
+4
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 913.11-11
 
@@ -2711,13 +2963,12 @@ En vigueur le
 Etat
 Modification
 
-913.11-12
-
 Alinéa(s)
 4
 
+913.11-12
+
 modif. en
-bloc le 05.11.1997
 
 (RA/FAO 1997 589)
 
@@ -2727,6 +2978,7 @@ ev le 07.04.1998
 
 (RA/FAO 1997 589)
 
+bloc le 05.11.1997
 EMPL :
 28.10.1997 pm 4033
 
@@ -2739,237 +2991,449 @@ EMPL :
 
 Art.
 1
-3a
-4
-4
-5
-5
-10
-12
-19a
-24
-25
-27
-28
-28
-37
-39
-41
-43
-43
-44
-48
-50
-51
-51
-53
-57
-58a
-60
-63
-63
-65
-78
-81
-83
-84
-85a
-85b
-85c
-85d
-85e
-85f
-85g
-85h
-85i
-85j
-85k
-85l
-85m
-85n
-85o
-85p
-85q
-85
-87
-90
-91
-92
-93a
-95
-98b
-98d
-114
-116
-119
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
 Introduction
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Modification
-Abrogation
-Introduction
-Modification
-Modification
+
+historique
 
 Alinéa(s)
 3
+
+3a
+4
+
 1bis,1ter
+
+Introduction
+
+historique
+
+4
+
 1
+
+Modification
+
+historique
+
+5
+
 1-3
+
+Modification
+
+historique
+
+5
+
 1bis
+
+Introduction
+
+historique
+
+10
+
 2bis
 
+Introduction
+
+historique
+
+12
+
+Modification
+
+historique
+
+19a
+
+Introduction
+
+historique
+
+24
+
+Modification
+
+historique
+
+25
+
+Modification
+
+historique
+
+27
+
 1 d,e,2
+
+Introduction
+
+historique
+
+28
+
 1,3
+
+Modification
+
+historique
+
+28
+
 5
+
+Introduction
+
+historique
+
+37
+
 2
+
+Modification
+
+historique
+
+39
+
 1
+
+Modification
+
+historique
+
+41
+
 2
+
+Modification
+
+historique
+
+43
+
 1bis
+
+Introduction
+
+historique
+
+43
+
 2
+
+Modification
+
+historique
+
+44
+
 1
+
+Modification
+
+historique
+
+48
+
 1
+
+Modification
+
+historique
+
+50
+
 1,3
+
+Modification
+
+historique
+
+51
+
 1,2
+
+Modification
+
+historique
+
+51
+
 3
+
+Introduction
+
+historique
+
+53
+
 1
 
+Modification
+
+historique
+
+57
+
+Modification
+
+historique
+
+58a
+
+Introduction
+
+historique
+
+60
+
 2
+
+Modification
+
+historique
+
+63
+
 1,2
+
+Modification
+
+historique
+
+63
+
 1bis
-1
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+81
+
+Modification
+
+historique
+
+83
+
+Abrogation
+
+historique
+
+84
+
+Abrogation
+
+historique
+
+85a
+
+Introduction
+
+historique
+
+85b
+
+Introduction
+
+historique
+
+85c
+
+Introduction
+
+historique
+
+85d
+
+Introduction
+
+historique
+
+85e
+
+Introduction
+
+historique
+
+85f
+
+Introduction
+
+historique
+
+85g
+
+Introduction
+
+historique
+
+85h
+
+Introduction
+
+historique
+
+85i
+
+Introduction
+
+historique
+
+85j
+
+Introduction
+
+historique
+
+85k
+
+Introduction
+
+historique
+
+85l
+
+Introduction
+
+historique
+
+85m
+
+Introduction
+
+historique
+
+65
+78
 
 1
+
+85n
+
+Introduction
+
+historique
+
+85o
+
+Introduction
+
+historique
+
+85p
+
+Introduction
+
+historique
+
+85q
+
+Introduction
+
+historique
+
+85
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+90
+
+Modification
+
+historique
+
+91
+
+Modification
+
+historique
+
+92
+
+Abrogation
+
+historique
+
+93a
+
+Introduction
+
+historique
+
+95
+
+Modification
+
+historique
+
+87
+
+1
+
+98b
 
 2
+
+Modification
+
+historique
+
+98d
+
 3
+
+Abrogation
+
+historique
+
+114
+
 1d
+
+Introduction
+
+historique
+
+116
+
 2
+
+Modification
+
+historique
+
+119
+
 1,4
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+Modification
+
 historique
 
 913.11-13
@@ -3003,11 +3467,23 @@ Introduction
 Alinéa(s)
 4
 
+913.11-14
+
+modif. en
+
 historique
 
 (RA/FAO 2003 550)
 
 ev le 01.12.2003
+3ème débat :
+09.09.2003 am 2060
+
+(RA/FAO 2003 550)
+
+bloc le 09.09.2003
+EMPL :
+02.09.2003 am 1775
 
 1er débat :
 02.09.2003 am 1847, 1849
@@ -3015,78 +3491,104 @@ ev le 01.12.2003
 2ème débat :
 09.09.2003 am 2058, 2059
 
-3ème débat :
-09.09.2003 am 2060
+Art.
+1
+
+Alinéa(s)
+3c
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+1
+
+2
+
 Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
+
+historique
+
 Modification
 
-913.11-14
+historique
 
-modif. en
-
-EMPL :
-02.09.2003 am 1775
-Art.
-1
-1
 2
 8
+
+1-3
+
+Modification
+
+historique
+
 10
+
+4
+
+Modification
+
+historique
+
 10
+
+5,6
+
+Introduction
+
+historique
+
 11
+
+1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
 12
 16
-19a
-34
-69
 
-(RA/FAO 2003 550)
-
-bloc le 09.09.2003
-
-Alinéa(s)
-3c
-2
-1-3
-4
-5,6
-1
 1 ch.1
+
+Modification
+
+historique
+
+19a
+
 5
+
+Introduction
+
+historique
+
+34
+
 1,2
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+69
 
 913.11-15
 
 modif. en
 
 (RA/FAO 28.04.2006)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.10.2006
 
@@ -3102,151 +3604,272 @@ EMPL :
 
 Art.
 C4, S2, Ss1
-C4, S2, Ss2
-C4, S2, Ss8
-3a
-23
-25
-52
-55
-56
-57
-58
-59
-63
-65
-67
-71
-73
-80
-85c
-85f
-85h
-85l
-85p
-86
-87
-93a
-93a
-95
-
-Alinéa(s)
 
 En vigueur le
 
-96
-97
-98
-98d
-99
-101
-
-1-4
-3bis
-1
+Alinéa(s)
 
 Etat
 Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
+
+historique
+
+C4, S2, Ss2
+
 Modification
 
 historique
+
+C4, S2, Ss8
+
+Modification
+
 historique
+
+3a
+
+Modification
+
 historique
+
+23
+
+1
+
+Modification
+
 historique
+
+25
+
+1
+
+Modification
+
 historique
+
+52
+
+1
+
+Modification
+
 historique
+
+55
+
+1 a-b,2
+
+Modification
+
 historique
+
+56
+
+Modification
+
 historique
+
+57
+
+Modification
+
 historique
+
+58
+
+Modification
+
 historique
+
+Modification
+
 historique
+
+59
+
+3
+
+63
+
+1c
+
+65
+
+Modification
+
 historique
+
+Modification
+
 historique
+
+67
+
+1
+
+Modification
+
 historique
+
+71
+
+3-4
+
+Modification
+
 historique
+
+73
+
+1
+
+Modification
+
 historique
+
+80
+
+2-3
+
+Modification
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+85c
 
 2
+
+Modification
+
+historique
+
+85f
+
 1
+
+Modification
+
+historique
+
+85h
+
+2
+
+Modification
+
+historique
+
+85l
+
 1
+
+Modification
+
+historique
+
+85p
+
 1
+
+Modification
+
+historique
+
+86
+
+Modification
+
+historique
+
+87
+
+Modification
+
+historique
+
+93a
+
+1-4
+
+Modification
+
+historique
+
+93a
+
+3bis
+
+Introduction
+
+historique
+
+95
+
 1
+
+Modification
+
+historique
+
+96
+
+2
+
+Modification
+
+historique
+
+97
+
+1
+
+Modification
+
+historique
+
+98
+
+1
+
+Modification
+
+historique
+
+98d
+
+1
+
+Modification
+
+historique
+
+99
+
+1
+
+Modification
+
+historique
+
+101
+
 4
 
 Modification
-Modification
-Modification
-Modification
-Modification
+
+historique
+
 Modification
 
 historique
-historique
-historique
-historique
-historique
-historique
 
-1
-1
-1
-1 a-b,2
+Modification
 
-3
-1c
-1
-3-4
-1
-2-3
-2
-1
-2
-1
-1
+historique
 
 120
 122
-
-Modification
-Modification
 
 1
 
@@ -3255,9 +3878,6 @@ Modification
 modif. en
 
 (RA/FAO 29.06.2007)
-
-historique
-historique
 
 ev le 01.01.2008
 
@@ -3284,7 +3904,7 @@ Modification
 
 historique
 
-ev le 01.01.2009
+ev le 31.12.2008
 
 (RA/FAO 12.09.2008)
 
@@ -3292,26 +3912,33 @@ bloc le 06.05.2008
 Actes liés
 Art.
 98
-101
 
 Alinéa(s)
 1
-4
-
-913.11-18
 
 En vigueur le
-
-modif. en
+01.01.2009
 
 Etat
 Modification
+
+historique
+
+101
+
+4
+
+01.01.2009
+
 Abrogation
+
+historique
+
+modif. en
 
 (RA/FAO 11.11.2008)
 
-historique
-historique
+913.11-18
 
 ev le 01.01.2009
 
@@ -3319,12 +3946,16 @@ ev le 01.01.2009
 
 bloc le 28.10.2008
 Actes liés
+Les modiﬁcations 17 et 18 entrent en vigueur au 1er janvier 2009. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
 Art.
 85d
-93a
 
 Alinéa(s)
 3
+
+93a
+
 2
 
 913.11-19
@@ -3335,12 +3966,14 @@ modif. en
 
 Etat
 Modification
+
+historique
+
 Modification
 
-(RA/FAO 26.01.2010)
+historique
 
-historique
-historique
+(RA/FAO 26.01.2010)
 
 ev le 01.01.2011
 
@@ -3350,33 +3983,42 @@ bloc le 16.12.2009
 Actes liés
 Art.
 100
+
+Alinéa(s)
+2,4
+
 100
 115
 116
 
-Alinéa(s)
-2,4
-3
-1
-
-913.11-20
-
 En vigueur le
-
-modif. en
 
 Etat
 Abrogation
+
+historique
+
+3
+
 Modification
+
+historique
+
+1
+
 Modification
+
+historique
+
 Modification
+
+historique
+
+913.11-20
+
+modif. en
 
 (RA/FAO 16.03.2010)
-
-historique
-historique
-historique
-historique
 
 ev le 01.05.2010
 
@@ -3386,76 +4028,135 @@ bloc le 02.03.2010
 Actes liés
 Art.
 1
-5
-6
-7
-9
-10
-26a
-41
-43
-56
-85p
-93
-93
-97
-110
-112
-122
 
 Alinéa(s)
 3
-4
-1
-2
-1
-1
-1
-6
-3
-1,2
-3
-2
-4
-3,4
 
-En vigueur le
+5
 
 Etat
 Modification
+
+historique
+
+4
+
 Modification
+
+historique
+
+6
+
+1
+
 Modification
+
+historique
+
+7
+
+2
+
 Abrogation
+
+historique
+
+9
+
+1
+
 Modification
+
+historique
+
+10
+
+1
+
 Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
+
+historique
+
 Introduction
 
 historique
+
+26a
+
+En vigueur le
+
+41
+
+1
+
+Modification
+
 historique
+
+43
+
+6
+
+Introduction
+
 historique
+
+Modification
+
 historique
+
+56
+85p
+
+3
+
+Modification
+
 historique
+
+93
+
+1,2
+
+Modification
+
 historique
+
+93
+
+3
+
+Introduction
+
 historique
+
+97
+
+2
+
+Modification
+
 historique
+
+Modification
+
 historique
+
+110
+112
+
+4
+
+Introduction
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+122
+
+3,4
+
+Introduction
+
 historique
 
 Tableau des commentaires (LAF)
@@ -3468,6 +4169,7 @@ lien vers acte en vigueur
 
 Loi sur les améliorations foncières (LAF)
 du 29.11.1961
+
 Préambule
 Comm. A : Actuellement loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
 
@@ -3481,7 +4183,7 @@ Art. 4
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 Comm. B : Modifié par l'art.2 de la loi du 28.05.2002 (R 2002 249)
 
 Art. 6
@@ -3494,8 +4196,8 @@ Art. 8
 
 lien vers article
 
-Comm. A : Règlement du 13.01.1988 d'application de la loi du 29.11.1961 sur les améliorations foncières (
-RSV 913.11.1)
+Comm. A : Règlement du 13.01.1988 d'application de la loi du 29.11.1961 sur les améliorations foncières
+(RSV 913.11.1)
 
 Art. 9
 
@@ -3508,8 +4210,7 @@ Art. 10
 lien vers article
 
 Comm. A : Règlement du 18.11.1988 ﬁxant les mesures ﬁnancières en faveur des améliorations foncières
-( RSV 913.11.2)
-
+(RSV 913.11.2)
 Art. 11
 
 lien vers article
@@ -3534,7 +4235,7 @@ lien vers article
 
 Comm. A : Voir ordonnance du 07.12.1998 sur les améliorations structurelles dans l’agriculture (RS 913.1)
 et règlement du 13.01.1988 d'application de la loi du 29.11.1961 sur les améliorations foncières
-( RSV 913.11.1)
+(RSV 913.11.1)
 
 Art. 16
 
@@ -3559,7 +4260,7 @@ Art. 19
 lien vers article
 
 Comm. A : Voir art.4 du règlement du 18.11.1988 ﬁxant les mesures ﬁnancières en faveur des
-améliorations foncières ( RSV 913.11.2)
+améliorations foncières (RSV 913.11.2)
 
 Art. 19a
 
@@ -3590,7 +4291,7 @@ Art. 27
 lien vers article
 
 Comm. A : Modifié par l'art.2 de la loi du 28.05.2002 (R 2002 249)
-Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 28
 
@@ -3620,14 +4321,13 @@ Art. 36
 
 lien vers article
 
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 37
 
 lien vers article
 
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
-
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 Art. 38
 
 lien vers article
@@ -3647,7 +4347,7 @@ Art. 41
 
 lien vers article
 
-Comm. A : Actuellement Département de la sécurité et de l’environnement
+Comm. A : Actuellement Département du territoire et de l’environnement
 Comm. B : Loi du 03.12.1957 sur la police des eaux dépendant du domaine public ( RSV 721.01)
 Comm. B : Loi du 03.12.1957 sur la police des eaux dépendant du domaine public ( RSV 721.01)
 
@@ -3709,7 +4409,7 @@ Art. 61
 
 lien vers article
 
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 63
 
@@ -3740,8 +4440,7 @@ Art. 71
 lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Loi du 23.05.1972 sur le registre foncier, le cadastre et le système d'information sur le territoire
-( RSV 211.61)
+Comm. B : Actuellement loi du 09.10.2012 sur le registre foncier ( RSV 211.61)
 
 Art. 73
 
@@ -3754,19 +4453,19 @@ Art. 76
 
 lien vers article
 
-Comm. A : Loi du 21.11.1973 sur la viticulture ( RSV 916.125)
+Comm. A : Loi du 21.11.1973 sur la viticulture (RSV 916.125)
 
 Art. 77
 
 lien vers article
 
-Comm. A : Loi forestière du 19.06.1996 ( RSV 921.01)
+Comm. A : Loi forestière du 08.05.2012 (RSV 921.01)
 
 Art. 81
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 85c
 
@@ -3790,32 +4489,32 @@ Art. 88
 
 lien vers article
 
-Comm. B : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. B : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 97
 
 lien vers article
 
-Comm. A : Actuellement Département de l'économie
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
+Comm. A : Actuellement Département des institutions et de la sécurité
 
 Art. 98b
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 100
 
 lien vers article
 
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
+Comm. A : Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 110
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 Comm. B : Loi du 13.09.1993 d'application de la loi fédérale du 04.10.1991 sur le droit foncier rural (
 RSV 211.42)
 
@@ -3824,14 +4523,14 @@ Art. 112
 lien vers article
 
 Comm. A : Modifié par l'art.2 de la loi du 28.05.2002 (R 2002 249)
-Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 113
 
 lien vers article
 
 Comm. A : Modifié par l'art.2 de la loi du 28.05.2002 (R 2002 249)
-Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 114
 
@@ -3843,10 +4542,16 @@ Art. 115
 
 lien vers article
 
-Comm. A : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-Comm. B : Voir ordonnance du 22.02.1910 sur le registre foncier (RS 211.432.1) et loi du 23.05.1972 sur
-le registre foncier, le cadastre et le système d'information sur le territoire ( RSV 211.61)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
+Comm. B : Voir ordonnance du 22.09.2011 sur le registre foncier (RS 211.432.1) et loi du 09.10.2012 sur
+le registre foncier ( RSV 211.61)
 Comm. C : Modifié par l'art.2 de la loi du 28.05.2002 (R 2002 249)
+
+Art. 116
+
+lien vers article
+
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 
 Art. 119
 
@@ -3859,5 +4564,5 @@ Art. 124
 
 lien vers article
 
-Comm. A : Règlement du 13.01.1988 d'application de la loi du 29.11.1961 sur les améliorations foncières (
-RSV 913.11.1)
+Comm. A : Règlement du 13.01.1988 d'application de la loi du 29.11.1961 sur les améliorations foncières
+(RSV 913.11.1)
