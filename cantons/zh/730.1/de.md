@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "730.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2010-09-01"
-source: "https://zh.odat.ch/cc/730.1-070.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/730.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22687"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -123,7 +123,7 @@ Kompostierbare Abfälle, die nicht dezentral kompostiert werden können, sind un
 
 ###### § 14 Rechtsschutz
 
-Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13 werden gemäss § 329 des Planungs- und Baugesetzes[^11] in erster Instanz durch die Baurekurskommission, in zweiter Instanz durch das Verwaltungsgericht entschieden.
+Streitigkeiten über die Anwendung der §§ 9, 11, 12 und 13 werden gemäss § 329 des Planungs- und Baugesetzes[^11] in erster Instanz durch das Baurekursgericht[^12], in zweiter Instanz durch das Verwaltungsgericht entschieden.
 
 ## 2. Förderung[^10]
 
@@ -151,24 +151,24 @@ Die Gemeinden fördern die Information und die Beratung in Energiefragen.
 
 <sup>2</sup> Die Verordnung bedarf der Genehmigung durch den Kantonsrat.
 
-###### § 18[^12] Strafbestimmung
+###### § 18[^13] Strafbestimmung
 
 Wer den Bestimmungen der §§ 10, 11, 12 und 13 sowie ausführenden Erlassen zu § 9 zuwiderhandelt, wird mit Busse bestraft.
 
 ###### § 19 Änderung bisherigen Rechts
 
-Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^13]
+Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz) vom 7. September 1975 wird wie folgt geändert: . . .[^14]
 
 ###### § 20 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^14].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^15].
 
 # Übergangsbestimmungen[^7]
 
 - 1.11
-- 2. [^5] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^15] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
+- 2. [^5] Während der Geltungsdauer des Energienutzungsbeschlusses vom 14. Dezember 1990[^16] finden die §§ 12 Abs. 2 und 13 Abs. 2 des Energiegesetzes keine Anwendung.
 - 3. Bestehende lüftungstechnische Anlagen sind spätestens fünf Jahre nach Inkrafttreten dieser Gesetzesänderung mit Wärmerückgewinnungseinrichtungen auszurüsten, soweit dies im Einzelfall wirtschaftlich ist.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
@@ -182,8 +182,9 @@ Das Gesetz über die Raumplanung und das öffentliche Baurecht (Planungs- und Ba
 [^9]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Oktober 1997 (OS 54, 120).
 [^10]: Eingefügt durch G vom 25. Juni 1995 (OS 53, 222). In Kraft seit 1. Januar 1996 (OS 53, 302).
 [^11]: LS 700.1.
-[^12]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^13]: Text siehe OS 48, 757.
-[^14]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
-[^15]: Aufgehoben per 1. Januar 1999.
-[^16]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
+[^12]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
+[^13]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^14]: Text siehe OS 48, 757.
+[^15]: In Kraft gesetzt auf 1. Juli 1986 (OS 49, 589).
+[^16]: Aufgehoben per 1. Januar 1999.
+[^17]: Aufgehoben durch G vom 2. Juli 2001 (OS 57, 51). In Kraft seit 1. Mai 2002 (OS 57, 157).
