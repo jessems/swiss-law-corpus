@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "634.1.11"
 title: "Ausführungsbeschluss zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/21605/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21607/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4927"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ gestützt auf das Bundesgesetz vom 14 Dezember 1990 über die direkte
 Bundessteuer (DBG);
 in Erwägung:
 Gemäss Artikel 104 Abs. 4 DBG regelt das kantonale Recht die
-Organisation und die Amtsführung der kantonalen Vollzugsbehörde für
-das DBG, soweit das Bundesrecht nichts anderes bestimmt.
+Organisation und die Amtsführung der kantonalen Vollzugsbehörde für das
+DBG, soweit das Bundesrecht nichts anderes bestimmt.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
@@ -32,22 +32,28 @@ direkte Bundessteuer bestimmt.
 2 Sie leitet und überwacht die Anwendung des Bundesgesetzes über die
 direkte Bundessteuer.
 Art. 2
+
 Veranlagung
+
+1
+
 Die Kantonale Steuerverwaltung ist die Veranlagungsbehörde für die
 natürlichen und die juristischen Personen.
 2 Sie eröffnet der steuerpflichtigen Person das Ergebnis der Veranlagung.
-1
-
 Art. 3
+
 Einsprache
+
 Unter Vorbehalt anderslautender Bestimmungen des Bundesrechts gelten
-für
-das
-Einspracheverfahren
-sinngemäss
-die
-entsprechenden
-Bestimmungen des kantonalen Rechts.
+für das Einspracheverfahren sinngemäss die entsprechenden Bestimmungen
+des kantonalen Rechts.
+Art. 4
+
+Beschwerde
+
+1 Das Kantonsgericht ist Beschwerdeinstanz im Sinne von Artikel 104 Abs.
+
+3 DBG.
 
 1
 
@@ -55,11 +61,8 @@ Direkte Bundessteuer – B
 
 634.1.11
 
-Art. 4
-Beschwerde
-1 Das Kantonsgericht ist Beschwerdeinstanz im Sinne von Artikel 104 Abs.
-3 DBG.
 2 Unter Vorbehalt anderslautender Bestimmungen des Bundesrechts gelten
+
 für das Beschwerdeverfahren sinngemäss die entsprechenden
 Bestimmungen des kantonalen Rechts.
 3 Die Kosten des Verfahrens (Art. 144 Abs. 5 DBG) vor dem
@@ -74,19 +77,25 @@ Quellensteuer
 89 und 101 DBG) über die Steueranteile des Bundes, des Kantons, der
 Gemeinden und Pfarreien.
 2 Unter Vorbehalt anderslautender Bestimmungen des Bundesrechts gelten
-für das Rechtsmittelverfahren bei der Erhebung der Quellensteuer (Art.
-139 Abs. 2 DBG) sinngemäss die entsprechenden Bestimmungen des
+für das Rechtsmittelverfahren bei der Erhebung der Quellensteuer (Art. 139
+Abs. 2 DBG) sinngemäss die entsprechenden Bestimmungen des
 kantonalen Rechts.
 Art. 6
+
 Inventar
+
+1
+
 Der Friedensrichter ist die zuständige kantonale Behörde für die
 Inventaraufnahme und die Siegelung (Art. 159 Abs. 1 DBG).
 2…
+Art. 7
+
+Bezug
+
 1
 
-Art. 7
-Bezug
-1 Die von den natürlichen und den juristischen Personen geschuldete
+Die von den natürlichen und den juristischen Personen geschuldete
 direkte Bundessteuer wird jährlich bezogen (Art. 161 Abs. 1 DBG).
 2 Die Steuer muss innert dreissig Tagen nach Fälligkeit entrichtet werden
 (Art. 163 Abs. 1 DBG).
@@ -95,26 +104,28 @@ die direkte Bundessteuer (Art. 163 Abs. 3 DBG).
 4 Die allgemeinen Fälligkeits- und Zahlungstermine für die direkte
 Bundessteuer werden im Amtsblatt veröffentlicht.
 Art. 8
+
 Löschung im Handelsregister
+
 Das Handelsregisteramt teilt der Kantonalen Steuerverwaltung alle
 Löschungsbegehren juristischer Personen mit. Es führt die Löschung erst
+durch, wenn die Kantonale Steuerverwaltung ihm angezeigt hat, dass die
+geschuldete Steuer bezahlt oder sichergestellt ist (Art. 171 DBG).
+Art. 9
 
+Eintrag im Grundbuch
+
+1 Veräussert eine ausschliesslich aufgrund von Grundbesitz steuerpflichtige
+
+natürliche oder juristische Person ein im Kanton gelegenes Grundstück, so
 2
 
 Direkte Bundessteuer – B
 
 634.1.11
 
-durch, wenn die Kantonale Steuerverwaltung ihm angezeigt hat, dass die
-geschuldete Steuer bezahlt oder sichergestellt ist (Art. 171 DBG).
-Art. 9
-Eintrag im Grundbuch
-1
-Veräussert eine ausschliesslich aufgrund von Grundbesitz
-steuerpflichtige natürliche oder juristische Person ein im Kanton gelegenes
-Grundstück, so darf der Erwerber im Grundbuch nur mit schriftlicher
-Zustimmung der Kantonalen Steuerverwaltung als Eigentümer eingetragen
-werden.
+darf der Erwerber im Grundbuch nur mit schriftlicher Zustimmung der
+Kantonalen Steuerverwaltung als Eigentümer eingetragen werden.
 2 Die Kantonale Steuerverwaltung bescheinigt dem Veräusserer zuhanden
 des Grundbuchamtes ihre Zustimmung zum Eintrag, wenn die mit dem
 Besitz und der Veräusserung des Grundstücks in Zusammenhang stehende
@@ -131,8 +142,8 @@ der Kanton zuständig ist (Art. 167 Abs. 3 DBG).
 1
 
 Art. 10a
-Die durchschnittliche Summe der ausserordentlichen Aufwendungen, die
-in den Jahren 1999 und 2000 angefallen sind, wird von den für die
+Die durchschnittliche Summe der ausserordentlichen Aufwendungen, die in
+den Jahren 1999 und 2000 angefallen sind, wird von den für die
 Steuerperiode 1999/2000 zugrunde gelegten steuerbaren Einkommen
 abgezogen.
 Art. 11
@@ -143,18 +154,12 @@ Steuerstrafrecht
 
 von Steuerhinterziehungen und von Verletzungen von Verfahrenspflichten
 obliegt (Art. 182 Abs. 4 DBG).
-2 Steuervergehen (Art. 188 DBG) werden nach der Strafprozessordnung
-verfolgt und beurteilt.
+2 Steuervergehen (Art. 188 DBG) werden nach dem Justizgesetz verfolgt
+und beurteilt.
 Art. 12
 Schlussbestimmungen
 1 Die Finanzdirektion wird mit dem Vollzug dieses Beschlusses beauftragt.
 2 Es werden aufgehoben:
-3
-
-Direkte Bundessteuer – B
-
-634.1.11
-
 a) der Beschluss vom 21 Dezember 1982 betreffend den Vollzug des
 Bundesratsbeschlusses vom 9. Dezember 1940 über die Erhebung einer
 direkten Bundessteuer (BdBSt); (SGF 634.1.11);
@@ -163,7 +168,14 @@ Gebühren der Friedensrichter für die Siegelung und Inventaraufnahme
 bei Todesfall (SGF 634.1.61).
 3 Dieser Beschluss wird rückwirkend auf den 1. Januar 1995 in Kraft
 gesetzt.
+3
+
+Direkte Bundessteuer – B
+
+634.1.11
+
 4 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 
 4
