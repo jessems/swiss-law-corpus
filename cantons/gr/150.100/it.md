@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "150.100"
 title: "Gesetz über die politischen Rechte im Kanton Graubünden"
 lang: "it"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/50417/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50423/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9525"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ Sono elezioni distrettuali le elezioni dei membri dei tribunali distrettuali.
 2) CSC 110.100
 3) Pagina 3
 
-1.7.2007
+1.1.2011
 
 1
 
@@ -114,7 +114,7 @@ Il catalogo elettorale può essere consultato dagli aventi diritto di voto.
 
 2
 
-1.7.2007
+1.1.2011
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
@@ -170,7 +170,7 @@ Chiunque senza motivo importante rifiuti di accettare o di esercitare la
 funzione, può essere punito dalla sovrastanza comunale rispettivamente
 dal consiglio di circolo con una multa da 50 a 400 franchi.
 
-1.7.2007
+1.1.2011
 
 3
 
@@ -233,7 +233,7 @@ entrato in vigore il 1° apr. 2007.
 
 4
 
-1.7.2007
+1.1.2011
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
@@ -282,7 +282,7 @@ Art. 19
 Per ragioni importanti il Governo può decretare nel singolo caso deroghe Eccezioni
 ai termini suddetti.
 
-1.7.2007
+1.1.2011
 
 5
 
@@ -290,17 +290,159 @@ ai termini suddetti.
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
+2.a
+
+Campo
+d'applicazione
+
+Elezioni di
+rinnovo
+1. Invito
+
+2. Procedura di
+annuncio
+a. Proposte di
+candidatura
+
+ELEZIONE TACITA DEI MEMBRI DEI TRIBUNALI
+DISTRETTUALI 1)
+
+Art. 19a 2)
+Per le elezioni di rinnovo e per le elezioni suppletive per i membri dei
+tribunali distrettuali è possibile un'elezione tacita nel primo e in un eventuale secondo turno elettorale.
+Art. 19b 3)
+1
+La commissione amministrativa del tribunale distrettuale competente
+pubblica l'invito all'inoltro di proposte di candidatura nei mezzi di
+pubblicazione usuali del luogo entro il quattordicesimo lunedì precedente
+il giorno dell'elezione.
+2
+Questo contiene segnatamente:
+a) il luogo e il termine per l'inoltro di proposte di candidatura;
+b) la data di un eventuale secondo turno elettorale;
+c) il luogo e il termine per l'inoltro di proposte di candidatura per un
+secondo turno elettorale.
+Art. 19c 4)
+1
+La proposta di candidatura può contenere al massimo un numero di nomi
+di persone eleggibili pari al numero di seggi da assegnare e non può contenere lo stesso nome più di una volta.
+2
+La proposta di candidatura deve indicare il cognome e il nome, la data di
+nascita e l'indirizzo della persona proposta.
+3
+Ogni persona proposta deve confermare di accettare la candidatura apponendo la propria firma sulla proposta di candidatura. In assenza di una tale
+conferma, il nome viene cancellato.
+
+1) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+2) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+3) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+4) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+
+6
+
+1.1.2011
+
+Legge sui diritti politici nel Cantone dei Grigioni
+
+150.100
+
+Art. 19d 1)
+1
+Ogni proposta di candidatura deve essere firmata di proprio pugno da Sottoscrizione
+cinque aventi diritto di voto domiciliati nel circondario elettorale.
+2
+Una persona avente diritto di voto non è autorizzata a firmare più di una
+proposta di candidatura. Una volta inoltrata la proposta di candidatura, la
+firma non può più essere ritirata.
+3
+I firmatari devono designare una persona quale rappresentante della proposta di candidatura e una quale suo supplente. Se vi rinunciano, il primo
+firmatario è considerato il rappresentante, il secondo il suo supplente.
+Art. 19e 2)
+1
+Le proposte di candidatura devono pervenire all'ufficio distrettuale com- c. Inoltro
+petente entro l'ottavo lunedì precedente il giorno dell'elezione.
+2
+Le proposte di candidatura inoltrate dopo questo termine non entrano in
+considerazione.
+Art. 19f 3)
+1
+La commissione amministrativa del tribunale distrettuale competente d. Correzione
+verifica progressivamente le proposte di candidatura pervenute riguardo ai
+requisiti formali, all'eleggibilità dei candidati e alla validità delle firme.
+2
+In caso di vizi, al rappresentante della proposta di candidatura viene
+fissato immediatamente un breve termine per l'eliminazione degli stessi.
+3
+Se un vizio non viene eliminato entro il termine fissato, la proposta di
+candidatura è nulla. Se il vizio concerne una sola persona proposta, viene
+cancellato soltanto il nome di questa persona.
+4
+Una volta scaduto il termine di annuncio, non è più possibile eliminare
+vizi.
+Art. 19g 4)
+La commissione amministrativa del tribunale distrettuale competente pub- e. Pubblicazione
+blica i nomi dei candidati nei mezzi di pubblicazione usuali del luogo.
+1) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+2) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+3) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+4) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+1.1.2011
+
+7
+
+150.100
+
+3. Applicazione
+
+4. Secondo turno
+elettorale
+
+Elezioni
+suppletive
+
+Legge sui diritti politici nel Cantone dei Grigioni
+
+Art. 19h 1)
+1
+Si procede a un'elezione tacita quando il numero delle persone validamente proposte corrisponde al numero di seggi da assegnare. In caso contrario si procede a un'elezione pubblica aperta.
+2
+La commissione amministrativa del tribunale distrettuale competente decide senza indugio in merito all'applicazione dell'elezione tacita e
+pubblica la decisione nel Foglio ufficiale cantonale e nei mezzi di
+pubblicazione usuali del luogo.
+Art. 19i 2)
+1
+Le proposte di candidatura possono essere inoltrate all'ufficio distrettuale
+entro tre giorni dopo il primo turno elettorale. Il secondo turno elettorale è
+aperto.
+2
+Per l'ulteriore procedura fanno stato gli articoli 19c-19h.
+Art. 19j 3)
+In caso di elezione suppletiva, la commissione amministrativa del tribunale distrettuale competente fissa, in osservanza dell'articolo 17 capoverso 1, il termine per l'inoltro delle proposte di candidatura.
+2
+Per l'ulteriore procedura fanno stato gli articoli 19b-19i.
+1
+
 3.
 Messa a
 disposizione
-
-Documentazione
-
-Contenuto
-
-Lingua
-
-6
 
 MATERIALE ELETTORALE E DI VOTO
 
@@ -312,7 +454,27 @@ cantonali;
 b) dall'ufficio distrettuale in caso di elezioni e votazioni relative ai tribunali distrettuali;
 c) dall'ufficio di circolo in caso di elezioni e votazioni di circolo;
 d) dall'autorità competente della corporazione regionale in caso di elezione del presidente.
+1) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+2) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+3) Introduzione giusta DGC del 27 agosto 2010; M del 4 maggio 2010, 5; PGC
+2010/2011, 145; posta in vigore il 1° gennaio 2011 con DG del 21 dicembre
+2010
+
+8
+
+1.1.2011
+
+Legge sui diritti politici nel Cantone dei Grigioni
+
+150.100
+
 Art. 21
+Documentazione
 Il materiale elettorale e di voto comprende:
 a) in caso di elezioni federali (elezioni del Consiglio nazionale) le
 schede elettorali e il libretto della votazione federale, in caso di votazioni su oggetti federali le schede di voto, i testi in votazione e le
@@ -326,24 +488,27 @@ amministrativa rispettivamente del consiglio di circolo;
 d) in caso di elezione dei presidenti delle corporazioni regionali le
 schede elettorali.
 Art. 22
-Le spiegazioni del Gran Consiglio contengono una proposta motivata.
+Le spiegazioni del Gran Consiglio contengono una proposta motivata. Contenuto
 Nella motivazione devono essere adeguatamente riportate le considerazioni di una importante minoranza del Gran Consiglio. In caso di iniziative e di referendum si deve tenere conto delle opinioni principali dei promotori.
 Art. 23
-Il materiale per le votazioni cantonali viene pubblicato in lingua tedesca,
+Il materiale per le votazioni cantonali viene pubblicato in lingua tedesca, Lingua
 romancia e italiana e spedito ai comuni a seconda della loro appartenenza
 linguistica. Gli aventi diritto di voto possono comunicare alla sovrastanza
 comunale in quale lingua desiderano ricevere il materiale di voto.
 
-1.7.2007
+1.1.2011
 
-Legge sui diritti politici nel Cantone dei Grigioni
+9
 
 150.100
 
+Invio
+
+Legge sui diritti politici nel Cantone dei Grigioni
+
 Art. 24
 1
-I comuni provvedono affinché ogni avente diritto di voto riceva il mate- Invio
-riale di voto (testi in votazione, spiegazioni, schede di voto, carta di legittimazione, materiale per il voto per corrispondenza) al più presto quattro e
+I comuni provvedono affinché ogni avente diritto di voto riceva il materiale di voto (testi in votazione, spiegazioni, schede di voto, carta di legittimazione, materiale per il voto per corrispondenza) al più presto quattro e
 al più tardi tre settimane prima del giorno della votazione.
 2
 Per le elezioni le schede elettorali, la carta di legittimazione e il
@@ -352,19 +517,17 @@ avente diritto di voto al più presto quattro settimane e al più tardi dieci
 giorni prima del giorno dell'elezione.
 
 4.
-
-ESERCIZIO DEL DIRITTO DI VOTO
+Modalità
+1. In affari
+federali,
+cantonali,
+regionali e
+distrettuali
 
 Art. 25
 1
-Consegnando la carta di legittimazione, gli aventi diritto di voto possono Modalità
-In affari
-deporre il proprio voto personalmente nell'urna, per tempo presso un uffi- 1.
-federali,
-cio designato dal comune o votare per corrispondenza. Il voto per corri- cantonali,
-regionali e
-spondenza è ammesso a partire dalla ricezione del materiale di voto.
-distrettuali
+Consegnando la carta di legittimazione, gli aventi diritto di voto possono
+deporre il proprio voto personalmente nell'urna, per tempo presso un ufficio designato dal comune o votare per corrispondenza. Il voto per corrispondenza è ammesso a partire dalla ricezione del materiale di voto.
 2
 Gli aventi diritto di voto che per invalidità o altre ragioni sono durevolmente impossibilitati a svolgere personalmente le necessarie operazioni di
 voto, possono autorizzare una persona avente diritto di voto a loro scelta.
@@ -372,84 +535,76 @@ voto, possono autorizzare una persona avente diritto di voto a loro scelta.
 Il Governo può autorizzare totalmente o parzialmente il voto elettronico
 nella misura in cui siano soddisfatte le condizioni necessarie per il rilevamento di tutti i voti, nonché per la garanzia del segreto di voto e l'esclusione di abusi.
 Art. 26
-Qualora la legislazione dei circoli preveda la votazione alle urne, 2. In affari di
-circolo
+Qualora la legislazione dei circoli preveda la votazione alle urne,
 l'esercizio del diritto di voto si conforma all'articolo 25.
 2
 In caso contrario l'esercizio del diritto di voto avviene nell'assemblea di
 circolo o nei comuni.
+
+2. In affari di
+circolo
+
 1
 
-Art. 27
-1
-Per l'esercizio del diritto di voto devono essere utilizzate le schede Schede elettorali
+Schede elettorali
 e di voto
+
+1
+
+10
+
+ESERCIZIO DEL DIRITTO DI VOTO
+
+Art. 27
+Per l'esercizio del diritto di voto devono essere utilizzate le schede
 elettorali e di voto ufficiali.
 2
 Le schede elettorali e di voto devono essere compilate rispettivamente
 modificate personalmente e a mano. E' fatto salvo l'articolo 25 capoverso
 2.
 
-1.7.2007
-
-7
-
-150.100
+1.1.2011
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
-Votazione alle
-urne
-1. Orari di
-apertura dei
-seggi, voto
-anticipato
+150.100
 
 Art. 28
 1
-Il giorno della votazione o dell'elezione i seggi devono rimanere aperti
+Il giorno della votazione o dell'elezione i seggi devono rimanere aperti Votazione alle
+urne
 almeno mezz'ora e venire chiusi al più tardi alle ore 12.
+1. Orari di
 2
-I comuni devono inoltre permettere agli aventi diritto di voto l'esercizio
-del diritto di voto, tramite busta chiusa, nell'urna oppure presso un ufficio
+I comuni devono inoltre permettere agli aventi diritto di voto l'esercizio apertura dei
+seggi, voto
+del diritto di voto, tramite busta chiusa, nell'urna oppure presso un ufficio anticipato
 durante le ore d'ufficio, almeno in due dei quattro giorni precedenti quello
 della votazione o dell'elezione.
-
-2. Controllo delle
-urne
-
-Locali di voto
-
 Art. 29
-Per ogni urna due membri dell'ufficio elettorale o due persone designate
+1
+Per ogni urna due membri dell'ufficio elettorale o due persone designate 2. Controllo delle
+urne
 da questo provvedono ad un regolare svolgimento delle votazioni.
 2
 Le urne devono essere tenute sotto chiave al di fuori degli orari di apertura e possono venire aperte e svuotate solo immediatamente prima
 dell'inizio dello spoglio.
-1
-
 Art. 30
-Il locale di voto non può essere utilizzato contemporaneamente per altri
+Il locale di voto non può essere utilizzato contemporaneamente per altri Locali di voto
 scopi. Anche gli accessi al locale di voto non possono essere ostacolati da
 altre operazioni o altri eventi. In particolare è vietata la raccolta di firme.
 
 5.
-
-Spoglio
-1. Momento,
-mezzi
-
-2. Valori da
-rilevare
-
-8
 
 DETERMINAZIONE DEL RISULTATO
 DELL'ELEZIONE E DELLA VOTAZIONE
 
 Art. 31
 1
-Dopo la chiusura dei seggi si deve iniziare immediatamente con lo spoglio dei voti. Vengono prese in considerazione le schede elettorali e di
+Dopo la chiusura dei seggi si deve iniziare immediatamente con lo spo- Spoglio
+Momento,
+glio dei voti. Vengono prese in considerazione le schede elettorali e di 1.
+mezzi
 voto che si trovano nelle urne o che sono pervenute fino a quel momento.
 2
 Le schede elettorali e di voto pervenute prima del giorno della votazione
@@ -464,30 +619,42 @@ a) il numero degli aventi diritto di voto;
 b) il numero dei votanti (delle schede elettorali o di voto pervenute);
 c) il numero delle schede elettorali o di voto in bianco, nulle e valide;
 
-1.7.2007
+1.1.2011
+
+2. Valori da
+rilevare
+
+11
+
+150.100
 
 Legge sui diritti politici nel Cantone dei Grigioni
 d)
 e)
 
-150.100
+3. Schede
+elettorali o di
+voto bianche
+
+4. Schede
+elettorali o di
+voto nulle
+
+5. Suffragi nulli
+in caso di elezioni
+
+12
 
 in caso di votazioni su oggetti: il numero dei sì e dei no, nonché il risultato di una eventuale domanda sussidiaria;
 in caso di elezioni: il numero dei suffragi ottenuti da ciascun candidato.
 
 Art. 33
-Le schede elettorali o di voto sono considerate bianche se non riportano 3. Schede
-o di
-alcun nome rispettivamente alcuna risposta alla domanda posta in vota- elettorali
-voto bianche
-zione. Se una scheda di voto contiene più domande, le domande senza risposta sono considerate come voti in bianco.
+Le schede elettorali o di voto sono considerate bianche se non riportano
+alcun nome rispettivamente alcuna risposta alla domanda posta in votazione. Se una scheda di voto contiene più domande, le domande senza risposta sono considerate come voti in bianco.
 Art. 34
 1
-4. Schede
 Le schede elettorali o di voto sono nulle se:
-elettorali o di
 a) non sono quelle ufficiali;
-voto nulle
 b) non sono compilate a mano;
 c) contengono espressioni ingiuriose o contrassegni manifesti;
 d) sono illeggibili o comunque non esprimono chiaramente la volontà
@@ -508,40 +675,26 @@ f) in caso di rappresentanza di persone portatrici di handicap (invalidi)
 il voto per corrispondenza non è avvenuto tramite la persona di fiducia autorizzata.
 Art. 35
 1
-5. Suffragi nulli
 Un suffragio è nullo se:
-in caso di elezioni
 a) viene dato ad una persona non eleggibile;
 b) viene dato ad una persona già figurante sulla stessa scheda (cumulazione);
 c) permangono dubbi riguardo alla sua attribuzione.
 
-1.7.2007
+1.1.2011
 
-9
+Legge sui diritti politici nel Cantone dei Grigioni
 
 150.100
 
-Legge sui diritti politici nel Cantone dei Grigioni
+2
 Se una scheda elettorale contiene più nomi validi rispetto al numero di
 persone da eleggere, i suffragi eccedenti sono nulli. I nomi vengono cancellati dal basso verso l'alto e da destra verso sinistra.
-2
-
-Comunicazione
-dei risultati
-
-Somma dei
-risultati comunali
-
-Valutazione dei
-risultati
-1. Votazioni su
-oggetti
-
-10
 
 Art. 36
 1
-L'ufficio elettorale comunica immediatamente per telefono i risultati comunali:
+L'ufficio elettorale comunica immediatamente per telefono i risultati co- Comunicazione
+dei risultati
+munali:
 a) alla Cancelleria dello Stato in caso di elezioni e votazioni federali e
 cantonali;
 b) all'ufficio distrettuale in caso di elezioni e votazioni relative ai tribunali distrettuali;
@@ -558,46 +711,56 @@ Il giorno seguente all'elezione gli uffici distrettuali comunicano per
 iscritto alla Cancelleria dello Stato i risultati delle elezioni dei tribunali distrettuali. Lo stesso vale per le autorità competenti delle corporazioni regionali in caso di elezione dei presidenti delle corporazioni.
 Art. 37
 1
-La Cancelleria dello Stato determina il risultato cantonale delle elezioni
-e votazioni federali e cantonali addizionando i risultati comunali e redige
+La Cancelleria dello Stato determina il risultato cantonale delle elezioni Somma dei
+e votazioni federali e cantonali addizionando i risultati comunali e redige risultati comunali
 un verbale.
 2
 In caso di elezioni e votazioni nel distretto il compito spetta all'ufficio
 distrettuale, in caso di elezioni e votazioni nel circolo all'ufficio di circolo
 e in caso di elezione del presidente della corporazione regionale all'autorità competente della corporazione.
 Art. 38
-Una proposta in votazione è accolta se il numero dei sì supera quello dei
+Una proposta in votazione è accolta se il numero dei sì supera quello dei Valutazione dei
+risultati
 no. Suffragi in bianco e nulli non entrano in considerazione.
+1. Votazioni su
 2
-Se il testo in votazione permette di accettare due proposte alternative ed
+Se il testo in votazione permette di accettare due proposte alternative ed oggetti
 entrambe ottengono più sì rispetto ai no, è determinante una domanda sussidiaria.
 1
 
-1.7.2007
+1.1.2011
 
-Legge sui diritti politici nel Cantone dei Grigioni
+13
 
 150.100
 
+2. Elezioni
+a. Maggioranza
+richiesta
+
+b. Secondo turno
+elettorale
+
+c. Sorteggio
+
+Legge sui diritti politici nel Cantone dei Grigioni
+
 Art. 39
 1
-Risulta eletto chi ottiene la maggioranza assoluta nel primo turno eletto- 2. Elezioni
-Maggioranza
-rale. Il totale di tutti i suffragi validi ottenuti dai candidati viene diviso per a.
-richiesta
+Risulta eletto chi ottiene la maggioranza assoluta nel primo turno elettorale. Il totale di tutti i suffragi validi ottenuti dai candidati viene diviso per
 il doppio dei seggi vacanti. Il numero intero immediatamente superiore è
 la maggioranza assoluta.
 2
 Se più persone ottengono la maggioranza assoluta rispetto ai seggi da occupare, vengono eletti i candidati con il numero di voti più alto.
 Art. 40
-Se in un'elezione individuale non viene eletto nessun candidato o se in b. Secondo turno
-elezioni collettive vengono eletti meno candidati rispetto al numero di elettorale
+Se in un'elezione individuale non viene eletto nessun candidato o se in
+elezioni collettive vengono eletti meno candidati rispetto al numero di
 seggi da occupare, si effettua un secondo turno elettorale libero. Vengono
 eletti quei candidati che hanno raccolto il maggior numero di suffragi
 (maggioranza relativa).
 Art. 41
 1
-Se più persone ottengono lo stesso numero di voti, la sorte decide c. Sorteggio
+Se più persone ottengono lo stesso numero di voti, la sorte decide
 sull'elezione oppure sulla successione nella graduatoria elettorale. Il sorteggio è effettuato:
 a) dal Governo in caso di elezioni cantonali;
 b) dalla commissione amministrativa in caso di elezioni dei tribunali distrettuali;
@@ -609,63 +772,59 @@ Per quanto possibile gli interessati vengono invitati al sorteggio. Per il
 resto l'autorità competente stabilisce la procedura.
 
 6.
+Pubblicazione
+1. Risultato
+provvisorio
+
+2. Secondo
+conteggio
+
+14
 
 CONCLUSIONE DELLA PROCEDURA
 
 Art. 42
-I risultati provvisori delle elezioni e delle votazioni cantonali vengono Pubblicazione
-Risultato
-pubblicati immediatamente dalla Cancelleria dello Stato, quelli delle ele- 1.
-provvisorio
-zioni e votazioni a livello distrettuale e di circolo dall'ufficio distrettuale
+I risultati provvisori delle elezioni e delle votazioni cantonali vengono
+pubblicati immediatamente dalla Cancelleria dello Stato, quelli delle elezioni e votazioni a livello distrettuale e di circolo dall'ufficio distrettuale
 rispettivamente dall'ufficio di circolo e quelli dell'elezione del presidente
 della corporazione regionale dall'autorità competente della corporazione.
 Art. 43
 1
-Se la differenza dei voti ottenuti dall'ultima persona eletta e dalla prima 2. Secondo
-non eletta rispettivamente tra i sì e i no nel risultato complessivo conteggio
+Se la differenza dei voti ottenuti dall'ultima persona eletta e dalla prima
+non eletta rispettivamente tra i sì e i no nel risultato complessivo
 provvisorio di una elezione o votazione ammonta a meno dello 0,3
 percento delle schede di voto valide consegnate, deve essere eseguito
 d'ufficio un secondo conteggio.
-1.7.2007
+1.1.2011
 
-11
+Legge sui diritti politici nel Cantone dei Grigioni
 
 150.100
 
-Legge sui diritti politici nel Cantone dei Grigioni
+2
 Per il resto se sussistono indizi concreti di irregolarità, un secondo conteggio viene ordinato dal Governo in caso di elezioni e votazioni cantonali, dalla commissione amministrativa rispettivamente dal consiglio di
 circolo in caso di elezioni e votazioni a livello distrettuale e di circolo e
 dall'autorità competente della corporazione in caso di elezione del presidente della corporazione regionale.
 3
 Il secondo conteggio può venire eseguito a livello centrale dalla Cancelleria dello Stato in caso di elezioni e votazioni cantonali, dall'ufficio distrettuale rispettivamente dall'ufficio di circolo in caso di elezioni e votazioni a livello distrettuale e di circolo e dall'autorità competente della corporazione in caso di elezione del presidente della corporazione regionale,
 oppure nei comuni su disposizione di questi uffici.
-2
-
-3. Risultato
-consolidato
-
-Accertamento
-
-Accettazione
-della nomina
-
-12
 
 Art. 44
-In base ai verbali dei comuni o ad un eventuale secondo conteggio i risultati consolidati delle elezioni e delle votazioni cantonali vengono pubblicati dalla Cancelleria dello Stato nel Foglio ufficiale cantonale con l'indicazione relativa al diritto di ricorso.
+1
+In base ai verbali dei comuni o ad un eventuale secondo conteggio i ri- 3. Risultato
+sultati consolidati delle elezioni e delle votazioni cantonali vengono pub- consolidato
+blicati dalla Cancelleria dello Stato nel Foglio ufficiale cantonale con l'indicazione relativa al diritto di ricorso.
 2
 In caso di elezioni e votazioni a livello distrettuale e di circolo la pubblicazione compete all'ufficio distrettuale rispettivamente all'ufficio di circolo, in caso di elezione del presidente della corporazione regionale all'autorità competente della corporazione, nel rispettivo organo di pubblicazione.
-1
-
 Art. 45
-Scaduto il termine d'impugnazione o evasi i ricorsi, il Governo accerta in
+Scaduto il termine d'impugnazione o evasi i ricorsi, il Governo accerta in Accertamento
 modo vincolante il risultato delle elezioni del Consiglio degli Stati e delle
 votazioni cantonali e il Gran Consiglio quello delle elezioni dei Consiglieri di Stato.
 Art. 46
 1
-Ha accettato la nomina chi entro otto giorni dalla pubblicazione ufficiale
-del risultato non la declina con comunicazione scritta al Governo rispettivamente alla commissione amministrativa, al consiglio di circolo o all'autorità competente della corporazione.
+Ha accettato la nomina chi entro otto giorni dalla pubblicazione ufficiale Accettazione
+del risultato non la declina con comunicazione scritta al Governo rispetti- della nomina
+vamente alla commissione amministrativa, al consiglio di circolo o all'autorità competente della corporazione.
 2
 In caso di incompatibilità fra due cariche l'accettazione della nomina implica la rinuncia alla carica precedente incompatibile con la nuova.
 3
@@ -673,71 +832,78 @@ Se più persone vengono nominate contemporaneamente in un'autorità,
 della quale non possono far parte allo stesso tempo, è valida la nomina
 della persona che era finora in carica o, in caso di nuova nomina contemporanea, della persona che ha ottenuto più voti. In caso di elezione suppletiva la persona già in carica ha la precedenza su quella neoeletta.
 
-1.7.2007
+1.1.2011
 
-Legge sui diritti politici nel Cantone dei Grigioni
+15
 
 150.100
 
-Art. 47
-Un seggio divenuto vacante in seguito a rinuncia della persona eletta Elezione
+Elezione
 complementare
+
+Legge sui diritti politici nel Cantone dei Grigioni
+
+Art. 47
+Un seggio divenuto vacante in seguito a rinuncia della persona eletta
 viene attribuito secondo le disposizioni valide per le elezioni suppletive.
 
 III.
+Competenza,
+motivi
+
+Procedura
+1. Avvio,
+istruzione
+
+2. Istruttoria
+
+3. Sospensione
+
+4. Decisione
 
 Sospensione e destituzione
 
 Art. 48
-Con una maggioranza di tre quarti dei membri, il Gran Consiglio può de- Competenza,
-stituire un membro del Gran Consiglio o del Governo prima della sca- motivi
-denza del suo mandato se:
+Con una maggioranza di tre quarti dei membri, il Gran Consiglio può destituire un membro del Gran Consiglio o del Governo prima della scadenza del suo mandato se:
 a) intenzionalmente o per negligenza grave, ha violato in modo grave i
 suoi doveri d'ufficio;
 b) ha durevolmente perso la capacità di esercitare il suo ufficio o
 c) è stato condannato con sentenza definitiva a causa di un crimine.
 Art. 49
 1
-Il Gran Consiglio avvia d'ufficio o su denuncia una procedura di destitu- Procedura
-1. Avvio,
-zione se viene a conoscenza di un motivo di destituzione.
-istruzione
+Il Gran Consiglio avvia d'ufficio o su denuncia una procedura di destituzione se viene a conoscenza di un motivo di destituzione.
 2
 L'istruzione del decreto d'avvio, lo svolgimento dell'istruttoria e l'istruzione della decisione finale competono alla Commissione di giustizia e
 sicurezza.
 Art. 50
 1
-2. Istruttoria
 La fattispecie deve essere rilevata d'ufficio.
 2 1)
 Vengono applicate per analogia le disposizioni sui mezzi d'istruttoria,
 sull'obbligo di collaborazione degli interessati, sul diritto di essere ascoltato e di prendere visione degli atti, contenute nella legge sulla giustizia
 amministrativa.
 Art. 51
-Se vi sono indizi sufficienti per un motivo di destituzione ai sensi dell'arti- 3. Sospensione
-colo 48, il Gran Consiglio può decidere con la maggioranza di tre quarti
+Se vi sono indizi sufficienti per un motivo di destituzione ai sensi dell'articolo 48, il Gran Consiglio può decidere con la maggioranza di tre quarti
 dei membri una sospensione cautelativa con o senza riduzione o soppressione del versamento del salario.
 Art. 52
-Le decisioni vanno motivate e comunicate per iscritto agli interessati con 4. Decisione
+Le decisioni vanno motivate e comunicate per iscritto agli interessati con
 un avvertimento circa i mezzi d'impugnazione.
 
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3402; entrato in vigore il 1° gen. 2007
-1.7.2007
 
-13
+16
 
-150.100
+1.1.2011
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
-5. Rimedi
-giuridici
+150.100
 
 Art. 53 1)
-Le decisioni del Gran Consiglio concernenti la sospensione e la
-destituzione possono venire impugnate presso il Tribunale amministrativo
+Le decisioni del Gran Consiglio concernenti la sospensione e la 5. Rimedi
+destituzione possono venire impugnate presso il Tribunale amministrativo giuridici
 entro 30 giorni dalla comunicazione.
 
 IV.
@@ -753,11 +919,9 @@ A.
 Inoltro e riuscita
 
 a. Iniziativa popolare
-Lista delle firme
-
 Art. 54
 1
-L'iniziativa si basa sulla raccolta di singole firme su liste appositamente
+L'iniziativa si basa sulla raccolta di singole firme su liste appositamente Lista delle firme
 concepite.
 2
 Ogni lista delle firme deve contenere le seguenti indicazioni:
@@ -786,43 +950,55 @@ Il titolo dell'iniziativa non può trarre in inganno, essere ingiurioso o eccess
 adito a confusione.
 Art.
 
-Esame
-preliminare
-
 55
+Esame
 
-Prima della raccolta delle firme il comitato d'iniziativa inoltra alla Cancelleria dello Stato la lista per le firme, per l'esame preliminare formale.
-
+Prima della raccolta delle firme il comitato d'iniziativa inoltra alla Can- preliminare
+celleria dello Stato la lista per le firme, per l'esame preliminare formale.
 1
 
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 2)
 
-14
-
 2006, FUC 3402; entrato in vigore il 1° gen. 2007
 RS 311.0
-1.7.2007
 
-Legge sui diritti politici nel Cantone dei Grigioni
+1.1.2011
+
+17
 
 150.100
 
+Legge sui diritti politici nel Cantone dei Grigioni
 Se il titolo dell'iniziativa o la forma della lista per le firme non è conforme alle prescrizioni legali, la Cancelleria dello Stato decide le modifiche necessarie dopo aver sentito il comitato d'iniziativa.
+
 2
 
 Art. 56
-1
-Prima della raccolta delle firme la lista definitiva per le firme deve essere Deposito della
-lista delle firme,
+Prima della raccolta delle firme la lista definitiva per le firme deve essere
 depositata presso la Cancelleria dello Stato.
-pubblicazione
 2
 La Cancelleria dello Stato pubblica il titolo, il testo e il nome dei promotori dell'iniziativa nel Foglio ufficiale cantonale.
-Art. 57
+
+Deposito della
+lista delle firme,
+pubblicazione
+
 1
-L'avente diritto di voto deve apporre a mano e in modo leggibile il pro- Firma
-prio nome sulla lista delle firme ed aggiungere la firma autografa.
+
+Firma
+
+1
+
+Attestazione del
+diritto di voto
+
+1
+
+18
+
+Art. 57
+L'avente diritto di voto deve apporre a mano e in modo leggibile il proprio nome sulla lista delle firme ed aggiungere la firma autografa.
 2
 Gli aventi diritto di voto incapaci di scrivere possono far apporre il proprio nome da una persona avente diritto di voto a loro scelta. Questa appone la propria firma accanto al nome della persona incapace di scrivere e
 serba il silenzio sul contenuto delle istruzioni ricevute.
@@ -831,9 +1007,8 @@ L'avente diritto di voto deve fornire tutti gli ulteriori dati necessari all'acc
 4
 L'avente diritto di voto può firmare l'iniziativa una volta soltanto.
 Art. 58
-1
-Le liste delle firme vanno inoltrate in tempo utile prima della decorrenza Attestazione del
-del termine di raccolta al responsabile del catalogo elettorale del comune diritto di voto
+Le liste delle firme vanno inoltrate in tempo utile prima della decorrenza
+del termine di raccolta al responsabile del catalogo elettorale del comune
 in cui i firmatari hanno il diritto di voto.
 2
 Il responsabile del catalogo elettorale attesta che i firmatari del comune
@@ -853,45 +1028,34 @@ catalogo elettorale. L'attestazione può essere eseguita in blocco per più list
 Le attestazioni rilasciate prima della pubblicazione dell'iniziativa nel
 Foglio ufficiale cantonale sono nulle.
 
-1.7.2007
-
-15
-
-150.100
-
-Diniego
-dell'attestazione
-del diritto di voto
-
-Inoltro
-
-Riuscita
-
-Ritiro
-
-16
+1.1.2011
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
+150.100
+
 Art. 59
 1
-L'attestazione del diritto di voto è negata se non sono adempiuti i presupposti di cui agli articoli 57 e 58 capoversi 1 e 4.
+L'attestazione del diritto di voto è negata se non sono adempiuti i presup- Diniego
+dell'attestazione
+posti di cui agli articoli 57 e 58 capoversi 1 e 4.
+del diritto di voto
 2
 Se gli aventi diritto di voto hanno firmato più volte, viene convalidata
 una sola firma.
 3
 Il motivo del diniego va indicato sulla lista delle firme.
 Art. 60
-Le liste delle firme devono essere inoltrate in blocco alla Cancelleria
+1
+Le liste delle firme devono essere inoltrate in blocco alla Cancelleria Inoltro
 dello Stato al più tardi un anno dopo la pubblicazione del testo dell'iniziativa nel Foglio ufficiale cantonale. Con l'inoltro si conclude la raccolta
 delle firme.
 2
 Le liste delle firme inoltrate non vengono restituite e non possono essere
 consultate.
-1
-
 Art. 61
-La Cancelleria dello Stato esamina se le liste delle firme corrispondono a
+1
+La Cancelleria dello Stato esamina se le liste delle firme corrispondono a Riuscita
 quella depositata, sono state inoltrate nei termini e soddisfano le prescrizioni formali.
 2
 Essa accerta il numero totale delle firme valide.
@@ -905,11 +1069,10 @@ dell'esame e presenta l'istanza sulla riuscita dell'iniziativa.
 5
 Il Governo decide sulla riuscita dell'iniziativa. La decisione deve essere
 pubblicata nel Foglio ufficiale cantonale.
-1
-
 Art. 62
 1
-Ogni iniziativa può essere ritirata dal comitato d'iniziativa. La dichiarazione di ritiro è vincolante se è firmata dalla maggioranza assoluta dei
+Ogni iniziativa può essere ritirata dal comitato d'iniziativa. La dichiara- Ritiro
+zione di ritiro è vincolante se è firmata dalla maggioranza assoluta dei
 membri aventi diritto di voto del comitato d'iniziativa.
 2
 Il ritiro è ammesso fino al momento in cui viene fissata la data della votazione popolare. In caso di iniziativa in forma generica, approvata dal
@@ -918,20 +1081,25 @@ Gran Consiglio, il ritiro è ammesso sino all'emanazione del decreto di approvaz
 Il ritiro deve essere notificato alla Cancelleria dello Stato all'attenzione
 del Gran Consiglio.
 
-1.7.2007
+1.1.2011
+
+19
+
+150.100
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
 b.
+Competenza,
+requisiti formali
 
-150.100
-
-Iniziativa dei comuni
+Esame
+preliminare
 
 Art. 63
 1
-Le iniziative dei comuni vengono realizzate con decisioni concordi da Competenza,
-parte delle sovrastanze comunali, nella misura in cui il diritto comunale requisiti formali
+Le iniziative dei comuni vengono realizzate con decisioni concordi da
+parte delle sovrastanze comunali, nella misura in cui il diritto comunale
 non preveda una regolamentazione diversa. Queste decisioni non sono
 soggette a referendum.
 2
@@ -943,13 +1111,20 @@ c) il nome del comune responsabile.
 Il titolo dell'iniziativa non può trarre in inganno, essere ingiurioso o eccessivamente lungo, contenere pubblicità commerciale o personale e dare
 adito a confusione.
 Art. 64
-1
-Il comune responsabile inoltra alla Cancelleria dello Stato il titolo Esame
-preliminare
+Il comune responsabile inoltra alla Cancelleria dello Stato il titolo
 dell'iniziativa per l'esame preliminare formale.
 2
 Se il titolo dell'iniziativa non è conforme alle prescrizioni legali, la Cancelleria dello Stato decide le modifiche necessarie dopo aver sentito il comune responsabile.
+1
+
 Art.
+Pubblicazione
+
+Inoltro e riuscita
+
+20
+
+Iniziativa dei comuni
 
 65
 
@@ -964,11 +1139,9 @@ Le decisioni comunali prese prima della pubblicazione dell'iniziativa nel
 Foglio ufficiale cantonale sono nulle.
 1
 
-Pubblicazione
-
 Art. 66
 1
-Il comune responsabile deve inoltrare in blocco alla Cancelleria dello Inoltro e riuscita
+Il comune responsabile deve inoltrare in blocco alla Cancelleria dello
 Stato l'iniziativa, le decisioni comunali ed i relativi estratti dei verbali al
 più tardi un anno dopo la pubblicazione del testo dell'iniziativa nel Foglio
 ufficiale cantonale.
@@ -978,44 +1151,40 @@ La Cancelleria dello Stato esamina se l'iniziativa è stata inoltrata nei termin
 Essa presenta rapporto al Governo sull'esito dell'esame e presenta
 l'istanza sulla riuscita dell'iniziativa.
 
-1.7.2007
+1.1.2011
 
-17
+Legge sui diritti politici nel Cantone dei Grigioni
 
 150.100
 
-Legge sui diritti politici nel Cantone dei Grigioni
 Il Governo accerta la riuscita dell'iniziativa e pubblica la sua decisione
 nel Foglio ufficiale cantonale.
-
 4
 
-Ritiro
-dell'iniziativa
-
 Art. 67
+1
+Ritiro
 Ogni iniziativa dei comuni può essere ritirata.
+dell'iniziativa
 2
 Il ritiro dell'iniziativa dei comuni è deciso se la relativa decisione viene
 ritirata da così tanti comuni da non essere più soddisfatto il quorum necessario ai sensi dell'articolo 12 capoverso 1 rispettivamente 2 della Costituzione cantonale 1).
 3
 Si applica per analogia l'articolo 62 capoversi 2 e 3.
-1
 
 B.
-Trattazione in
-Gran Consiglio
-
-Iniziative in
-forma elaborata
 
 Trattazione e votazione
 
 Art. 68
-Entro un anno dall'inoltro il Governo sottopone al Gran Consiglio le iniziative riuscite, unitamente al proprio messaggio.
+Entro un anno dall'inoltro il Governo sottopone al Gran Consiglio le ini- Trattazione in
+Gran Consiglio
+ziative riuscite, unitamente al proprio messaggio.
 Art. 69
 1
-Se il Gran Consiglio approva un'iniziativa in forma elaborata senza controprogetto, l'iniziativa viene considerata come una decisione propria soggetta a referendum.
+Se il Gran Consiglio approva un'iniziativa in forma elaborata senza con- Iniziative in
+troprogetto, l'iniziativa viene considerata come una decisione propria sog- forma elaborata
+getta a referendum.
 2
 Se il Gran Consiglio approva l'iniziativa e presenta un controprogetto, si
 tiene una votazione popolare. Nelle spiegazioni viene esposto che il Gran
@@ -1024,40 +1193,31 @@ Consiglio predilige il controprogetto.
 Se il Gran Consiglio respinge l'iniziativa con o senza controprogetto, si
 tiene una votazione popolare.
 Art. 70
-Se il Gran Consiglio respinge un'iniziativa in forma generica con o senza
+1
+Se il Gran Consiglio respinge un'iniziativa in forma generica con o senza Iniziative in
+forma generica
 controprogetto, si tiene una votazione popolare.
+1. Votazione
 2
-Se il Gran Consiglio approva un'iniziativa in forma generica e presenta
+Se il Gran Consiglio approva un'iniziativa in forma generica e presenta popolare
 un controprogetto, si tiene una votazione popolare. Nelle spiegazioni
 viene esposto che il Gran Consiglio predilige il controprogetto.
 3
 Se il Gran Consiglio approva un'iniziativa in forma generica senza controprogetto, non si tiene una votazione popolare.
-
-Iniziative in
-forma generica
-1. Votazione
-popolare
-
-1
-
-2. Esecuzione
-
-1
-
 Art. 71
-Se il Popolo o il Gran Consiglio approva un'iniziativa in forma generica,
+1
+Se il Popolo o il Gran Consiglio approva un'iniziativa in forma generica, 2. Esecuzione
 il Governo sottopone al Gran Consiglio un progetto elaborato entro un
 anno dall'approvazione.
 1) CSC 110.100
 
-18
+1.1.2011
 
-1.7.2007
-
-Legge sui diritti politici nel Cantone dei Grigioni
+21
 
 150.100
 
+Legge sui diritti politici nel Cantone dei Grigioni
 Se il Gran Consiglio approva il progetto senza controprogetto, questo
 viene considerato come una decisione propria soggetta a referendum.
 3
@@ -1069,12 +1229,14 @@ Se il Gran Consiglio respinge il progetto con o senza controprogetto, si
 tiene una votazione popolare.
 2
 
+Procedura in caso
+di doppia
+votazione
+
 Art. 72
 1
-Se il Gran Consiglio contrappone un controprogetto a un'iniziativa o a un Procedura in caso
-doppia
-progetto elaborato in esecuzione di una proposta generica, sulla stessa di
-votazione
+Se il Gran Consiglio contrappone un controprogetto a un'iniziativa o a un
+progetto elaborato in esecuzione di una proposta generica, sulla stessa
 scheda di voto si porranno agli aventi diritto di voto le seguenti domande:
 1. Accettate l'iniziativa/il progetto?
 2. Accettate il controprogetto del Gran Consiglio?
@@ -1097,46 +1259,36 @@ Se sia la differenza di voti che il numero dei no sono uguali, decide il
 sorteggio effettuato dal Governo.
 
 2.
+Principio
+
+Iniziativa in affari
+di circolo
+
+22
 
 INIZIATIVA IN AFFARI DI CIRCOLO E COMUNALI
 
 Art. 73
-I circoli e i comuni garantiscono l'esercizio del diritto d'iniziativa ai sensi Principio
+I circoli e i comuni garantiscono l'esercizio del diritto d'iniziativa ai sensi
 delle disposizioni seguenti. Essi possono ampliarlo, in particolare riducendo il numero di firme necessarie o permettendo l'iniziativa sotto forma
 di progetto elaborato.
 Art. 74
-Le disposizioni sul diritto di iniziativa nei comuni valgono analogamente Iniziativa in affari
-per i circoli. I circoli in cui per le votazioni su oggetti non è competente di circolo
+Le disposizioni sul diritto di iniziativa nei comuni valgono analogamente
+per i circoli. I circoli in cui per le votazioni su oggetti non è competente
 
-1.7.2007
+1.1.2011
 
-19
+Legge sui diritti politici nel Cantone dei Grigioni
 
 150.100
 
-Legge sui diritti politici nel Cantone dei Grigioni
 l'assemblea di circolo sono equiparati ai comuni senza assemblea comunale.
-
-Iniziativa in
-comuni con
-assemblea
-comunale
-
-Iniziativa in
-comuni senza
-assemblea
-comunale
-
-Iniziative non
-conformi al
-diritto
-
-20
-
 Art. 75
-1
+Iniziativa in
 Una iniziativa sotto forma di proposta generica può:
-a) venire inoltrata alla sovrastanza comunale da almeno un quarto degli
+comuni con
+a) venire inoltrata alla sovrastanza comunale da almeno un quarto degli assemblea
+comunale
 aventi diritto di voto oppure
 b) venire dichiarata rilevante come mozione dall'assemblea comunale su
 proposta di un avente diritto di voto.
@@ -1144,11 +1296,16 @@ proposta di un avente diritto di voto.
 Entro un anno al massimo, la sovrastanza comunale deve presentare alla
 prossima assemblea comunale ordinaria un progetto elaborato, una perizia
 ed eventualmente un controprogetto per un oggetto di sua competenza.
+1
+
 Art. 76
 1
-Nei comuni senza assemblea comunale l'iniziativa può essere inoltrata
-alla sovrastanza comunale da almeno il 15 percento degli aventi diritto di
+Nei comuni senza assemblea comunale l'iniziativa può essere inoltrata Iniziativa in
+senza
+alla sovrastanza comunale da almeno il 15 percento degli aventi diritto di comuni
+assemblea
 voto.
+comunale
 2
 Se l'iniziativa contiene una proposta generica su un oggetto di competenza del Popolo, la sovrastanza comunale deve sottoporre l'iniziativa a
 votazione popolare entro un anno dall'inoltro, unitamente ad una perizia
@@ -1164,13 +1321,30 @@ dall'accettazione dell'iniziativa o entro un anno e mezzo, se il dibattito
 preliminare spetta al consiglio comunale.
 Art. 77
 1
-Le iniziative di contenuto non conforme al diritto non vengono sottoposte a votazione popolare.
+Le iniziative di contenuto non conforme al diritto non vengono sottopo- Iniziative non
+conformi al
+ste a votazione popolare.
+diritto
 2
 La sovrastanza comunale o il consiglio comunale, qualora il dibattito
 preliminare spetti a quest'ultimo, comunicano per iscritto la loro decisione
 motivata ai promotori.
 
-1.7.2007
+1.1.2011
+
+23
+
+150.100
+
+Pubblicazione
+
+Lista delle firme
+
+Norme
+complementari
+
+Inoltro,
+esclusione, ritiro
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
@@ -1183,17 +1357,14 @@ cantonali
 
 REFERENDUM POPOLARE
 
-150.100
-
 Art. 78
-Le leggi ed i decreti del Gran Consiglio che sottostanno al referendum fa- Pubblicazione
-coltativo devono essere pubblicati nel Foglio ufficiale cantonale al
+Le leggi ed i decreti del Gran Consiglio che sottostanno al referendum facoltativo devono essere pubblicati nel Foglio ufficiale cantonale al
 termine della sessione del Gran Consiglio. La pubblicazione indica la
 possibilità del referendum facoltativo e la scadenza del termine di
 referendum.
 Art. 79
 1
-L'adesione al referendum avviene mediante firme singole sulle relative Lista delle firme
+L'adesione al referendum avviene mediante firme singole sulle relative
 liste.
 2
 Le liste delle firme possono avere per oggetto solo una legge o un decreto.
@@ -1208,13 +1379,12 @@ ad un referendum o alteri il risultato di una raccolta di firme per un
 referendum (art. 282 CP) 1) oppure chiunque si renda colpevole di
 corruzione attiva o passiva nell'ambito della medesima (art. 281 CP).
 Art. 80
-Le disposizioni sulla firma (art. 57), sulle attestazioni del diritto di voto Norme
-(art. 58) e sul diniego delle attestazioni (art. 59), valide per l'iniziativa po- complementari
-polare, fanno stato per analogia anche per il referendum popolare.
+Le disposizioni sulla firma (art. 57), sulle attestazioni del diritto di voto
+(art. 58) e sul diniego delle attestazioni (art. 59), valide per l'iniziativa popolare, fanno stato per analogia anche per il referendum popolare.
 Art. 81
 1
-Le liste delle firme devono essere inoltrate in blocco alla Cancelleria Inoltro,
-dello Stato entro 90 giorni dalla pubblicazione della legge o del decreto esclusione, ritiro
+Le liste delle firme devono essere inoltrate in blocco alla Cancelleria
+dello Stato entro 90 giorni dalla pubblicazione della legge o del decreto
 nel Foglio ufficiale cantonale. Con l'inoltro si conclude la raccolta delle
 firme.
 2
@@ -1223,28 +1393,22 @@ consultate.
 
 1) RS 311.0
 
-1.7.2007
+24
 
-21
-
-150.100
+1.1.2011
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
 3
 
-Riuscita
-
-Votazione
-popolare
-
-Mancata
-realizzazione
+150.100
 
 Non è ammesso il ritiro di un referendum.
 
 Art. 82
-La Cancelleria dello Stato esamina se le liste delle firme sono state inoltrate nei termini e soddisfano le prescrizioni formali.
+1
+La Cancelleria dello Stato esamina se le liste delle firme sono state inol- Riuscita
+trate nei termini e soddisfano le prescrizioni formali.
 2
 Essa accerta il numero totale delle firme valide.
 3
@@ -1257,81 +1421,88 @@ La Cancelleria dello Stato presenta rapporto al Governo sull'esito
 dell'esame e presenta l'istanza sulla riuscita del referendum.
 5
 Il Governo decide sulla riuscita del referendum.
-1
-
 Art. 83
-Se il referendum è riuscito, il Governo indice la votazione popolare e pubblica la sua decisione nel Foglio ufficiale cantonale.
+Se il referendum è riuscito, il Governo indice la votazione popolare e pub- Votazione
+popolare
+blica la sua decisione nel Foglio ufficiale cantonale.
 Art. 84
-Se non viene presentato un referendum oppure esso non è valido, il Governo dichiara che la legge o il decreto ha acquistato effetto esecutivo.
+Se non viene presentato un referendum oppure esso non è valido, il Go- Mancata
+verno dichiara che la legge o il decreto ha acquistato effetto esecutivo. realizzazione
 Questa decisione deve essere pubblicata nel Foglio ufficiale cantonale.
 
 2.
-Pubblicazione
-
-Competenza,
-requisiti formali
-
-Inoltro,
-ritiro
-
-22
 
 REFERENDUM DEI COMUNI
 
 Art. 85
-La disposizione valida per il referendum popolare sulla pubblicazione
+La disposizione valida per il referendum popolare sulla pubblicazione Pubblicazione
 ufficiale delle leggi e dei decreti del Gran Consiglio (art. 78) si applica per
 analogia anche al referendum dei comuni.
 Art. 86
 1
-I referendum dei comuni ai sensi dell'articolo 17 della Costituzione cantonale vengono realizzati con decisioni concordi da parte delle
+I referendum dei comuni ai sensi dell'articolo 17 della Costituzione can- Competenza,
+tonale vengono realizzati con decisioni concordi da parte delle requisiti formali
 sovrastanze comunali, nella misura in cui il diritto comunale non preveda
 una regolamentazione diversa.
 2
 La decisione della sovrastanza comunale deve contenere la legge o il decreto del Gran Consiglio contro la quale o il quale viene presentato il referendum, nonché il nome del comune responsabile.
 Art. 87
 1
-Il referendum, le decisioni comunali ed i relativi estratti dei verbali devono essere inoltrati dal comune responsabile alla Cancelleria dello Stato
+Il referendum, le decisioni comunali ed i relativi estratti dei verbali de- Inoltro,
+vono essere inoltrati dal comune responsabile alla Cancelleria dello Stato ritiro
 
-1.7.2007
+1.1.2011
 
-Legge sui diritti politici nel Cantone dei Grigioni
+25
 
 150.100
 
+Legge sui diritti politici nel Cantone dei Grigioni
 entro 90 giorni dalla pubblicazione ufficiale della legge o del decreto del
 Gran Consiglio.
 2
 Un referendum non può essere ritirato.
 Art. 88
-1
-Allo scadere del termine di referendum la Cancelleria dello Stato esa- Riuscita
-mina se il referendum è stato presentato nei termini e se soddisfa le prescrizioni formali.
+Allo scadere del termine di referendum la Cancelleria dello Stato esamina se il referendum è stato presentato nei termini e se soddisfa le prescrizioni formali.
 2
 Essa presenta rapporto al Governo sull'esito dell'esame e presenta
 l'istanza sulla riuscita del referendum.
 3
 Il Governo decide sulla riuscita del referendum.
+
+Riuscita
+
+1
+
+Votazione
+popolare
+
 Art. 89
-Se il referendum è riuscito, si applicano per analogia le disposizioni valide Votazione
-per il referendum popolare sulla indizione e sullo svolgimento della vota- popolare
-zione popolare (art. 83).
+Se il referendum è riuscito, si applicano per analogia le disposizioni valide
+per il referendum popolare sulla indizione e sullo svolgimento della votazione popolare (art. 83).
+
+Mancata
+realizzazione
+
 Art. 90
-Se non viene presentato un referendum oppure esso non è valido, l'ulte- Mancata
-riore procedura si conforma alle disposizioni valide per il referendum po- realizzazione
-polare (art. 84).
+Se non viene presentato un referendum oppure esso non è valido, l'ulteriore procedura si conforma alle disposizioni valide per il referendum popolare (art. 84).
 
 3.
+Procedura
+
+Votazione
+popolare
+
+26
 
 REFERENDUM A POSTERIORI PER LEGGI URGENTI
 
 Art. 91
-La pubblicazione ufficiale delle leggi urgenti, i requisiti formali del refe- Procedura
-rendum, nonché la presentazione, l'esclusione del ritiro e la riuscita del referendum si conformano alle disposizioni valide per il referendum popolare rispettivamente dei comuni (art. 78 – art. 90).
+La pubblicazione ufficiale delle leggi urgenti, i requisiti formali del referendum, nonché la presentazione, l'esclusione del ritiro e la riuscita del referendum si conformano alle disposizioni valide per il referendum popolare rispettivamente dei comuni (art. 78 – art. 90).
 Art. 92
 1
-Se il referendum sulla legge dichiarata urgente riesce, il Governo indice Votazione
-la votazione popolare. Questa decisione deve essere pubblicata nel Foglio popolare
+Se il referendum sulla legge dichiarata urgente riesce, il Governo indice
+la votazione popolare. Questa decisione deve essere pubblicata nel Foglio
 ufficiale cantonale.
 2
 Se la legge dichiarata urgente viene respinta dal Popolo, essa viene subito abrogata.
@@ -1339,26 +1510,23 @@ Se la legge dichiarata urgente viene respinta dal Popolo, essa viene subito abro
 Una legge dichiarata urgente, non approvata in votazione popolare, non
 può più essere riproposta.
 
-1.7.2007
-
-23
-
-150.100
+1.1.2011
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
-Mancata riuscita
+150.100
 
 Art. 93
-Se non viene presentato un referendum oppure esso non è valido, la legge
+Se non viene presentato un referendum oppure esso non è valido, la legge Mancata riuscita
 dichiarata urgente rimane in vigore ed avviene una pubblicazione ufficiale.
 
 VI.
+
 Petizione
 
 Art. 94
 1
-Le petizioni ai sensi dell'articolo 33 della Costituzione federale 1) devono
+Le petizioni ai sensi dell'articolo 33 della Costituzione federale 1) devono Petizione
 essere inoltrate per iscritto.
 2
 Se l'inoltro non presenta irregolarità di forma o di contenuto, l'autorità
@@ -1369,16 +1537,12 @@ Coloro che hanno inoltrato una petizione devono essere informati in
 modo adeguato sulla trattazione dell'istanza.
 
 VII.
-Ricorso
-
-Legittimazione
-
-Petizione
 
 Rimedi giuridici e disposizioni penali
 
 Art. 95
 1
+Ricorso
 Può essere presentato ricorso al Governo:
 a) per violazione del diritto di voto giusta gli articoli 3 e 5 e gli articoli
 58, 59 e 80 (ricorso di diritto di voto);
@@ -1395,35 +1559,50 @@ del Gran Consiglio.
 Può essere presentato ricorso alla commissione competente del Gran
 Consiglio per violazione del diritto di voto e irregolarità nella preparazione o nello svolgimento delle elezioni del Governo.
 Art. 96
-Ogni avente diritto di voto del relativo circolo di elezione o votazione può
+Ogni avente diritto di voto del relativo circolo di elezione o votazione può Legittimazione
 presentare ricorso di diritto di voto, di elezione o di votazione.
 
 1) RS 101
 
-24
+1.1.2011
 
-1.7.2007
-
-Legge sui diritti politici nel Cantone dei Grigioni
+27
 
 150.100
 
+Termine
+
+Atto di ricorso
+
+Effetto
+sospensivo
+
+Decisione
+
+Ulteriori
+prescrizioni
+procedurali
+
+Impugnazione
+dinanzi al
+Tribunale
+amministrativo
+
+Legge sui diritti politici nel Cantone dei Grigioni
+
 Art. 97
-I ricorsi alle autorità giusta l'articolo 95 devono essere presentati alla Can- Termine
-celleria dello Stato entro tre giorni dalla rilevazione del motivo d'impugnazione, tuttavia non oltre il terzo giorno seguente la pubblicazione ufficiale dei risultati di un'elezione o votazione.
+I ricorsi alle autorità giusta l'articolo 95 devono essere presentati alla Cancelleria dello Stato entro tre giorni dalla rilevazione del motivo d'impugnazione, tuttavia non oltre il terzo giorno seguente la pubblicazione ufficiale dei risultati di un'elezione o votazione.
 Art. 98
 1
-Atto di ricorso
 L'atto di ricorso deve contenere un'istanza e una breve motivazione.
 2
 L'atto di ricorso deve essere firmato dal ricorrente o dal suo rappresentante.
 Art. 99
-Al ricorso viene attribuito effetto sospensivo soltanto se questo è ordinato, Effetto
-sospensivo
+Al ricorso viene attribuito effetto sospensivo soltanto se questo è ordinato,
 d'ufficio o su proposta, dall'autorità di ricorso.
 Art. 100
 1
-Se l'autorità di ricorso accerta d'ufficio o su ricorso irregolarità, essa Decisione
+Se l'autorità di ricorso accerta d'ufficio o su ricorso irregolarità, essa
 adotta, se possibile prima della conclusione della procedura di elezione o
 votazione, le disposizioni necessarie per la loro eliminazione.
 2
@@ -1435,80 +1614,64 @@ L'autorità di ricorso respinge ricorsi senza ulteriore esame, se accerta che
 il genere o l'entità delle irregolarità contestate non potevano influire sul
 risultato dell'elezione o votazione.
 Art. 101
-1
-In caso di procedure di ricorso di diritto di voto, elezione e votazione Ulteriori
-non sono riscosse né spese procedurali né assegnate indennità alle parti. prescrizioni
-procedurali
+In caso di procedure di ricorso di diritto di voto, elezione e votazione
+non sono riscosse né spese procedurali né assegnate indennità alle parti.
 Sono esclusi dall'esonero delle spese i ricorsi temerari e sconsiderati.
 2 1)
 Per il resto sono applicabili le disposizioni della legge sulla giustizia
 amministrativa, nella misura in cui ciò sia conciliabile con la natura
 particolare della procedura di elezione e votazione.
+1
+
 Art. 102
 1
-Le decisioni del Governo, del Gran Consiglio e della Commissione com- Impugnazione
-al
-petente del Gran Consiglio, nonché delle autorità delle corporazioni regio- dinanzi
-Tribunale
-nali, dei distretti, dei circoli e dei comuni sono soggette al ricorso dinanzi amministrativo
+Le decisioni del Governo, del Gran Consiglio e della Commissione competente del Gran Consiglio, nonché delle autorità delle corporazioni regionali, dei distretti, dei circoli e dei comuni sono soggette al ricorso dinanzi
 al Tribunale amministrativo per violazione dei diritti politici.
 
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3402; entrato in vigore il 1° gen. 2007
-1.7.2007
 
-25
+28
 
-150.100
+1.1.2011
 
 Legge sui diritti politici nel Cantone dei Grigioni
 
 2
 
-Disposizioni
-penali
+150.100
 
 1)La procedura si conforma alla legge sulla giustizia amministrativa 2).
 
 Art. 103
 1
-I membri di autorità o uffici elettorali, nonché persone ausiliarie che violano obblighi intenzionalmente o per negligenza grave, che competono
+I membri di autorità o uffici elettorali, nonché persone ausiliarie che vio- Disposizioni
+lano obblighi intenzionalmente o per negligenza grave, che competono penali
 loro in base alla presente legge o alle disposizioni esecutive, vengono puniti con una multa.
 2
 Il perseguimento e la valutazione delle infrazioni si conformano alla
 legge sulla giustizia penale 3).
 
 VIII. Disposizioni finali
-Esecuzione
-1. Governo
-
-2. Circoli
-
 Art. 104
-Il Governo emana le necessarie disposizioni esecutive, in particolare sulla
-tenuta del catalogo elettorale, l'indizione e lo svolgimento (esercizio del
+Il Governo emana le necessarie disposizioni esecutive, in particolare sulla Esecuzione
+tenuta del catalogo elettorale, l'indizione e lo svolgimento (esercizio del 1. Governo
 diritto di voto, spoglio, comunicazione dei risultati) delle elezioni e delle
 votazioni, nonché sul diritto di iniziativa e di referendum.
 Art. 105
 1
-I circoli disciplinano la procedura delle elezioni e votazioni in affari di
+I circoli disciplinano la procedura delle elezioni e votazioni in affari di 2. Circoli
 circolo, per quanto la presente legge e il Governo non prevedano norme.
 2
 I circoli, composti da un solo comune, possono stabilire che le competenze, spettanti secondo la presente legge alle autorità comunali nella procedura per le votazioni alle urne, in affari di circolo siano svolte interamente o parzialmente dalle autorità di circolo.
-
-3. Comuni
-
 Art. 106
-I comuni emanano per il loro territorio le disposizioni complementari necessarie sulla procedura delle elezioni e votazioni in affari cantonali e di
+I comuni emanano per il loro territorio le disposizioni complementari ne- 3. Comuni
+cessarie sulla procedura delle elezioni e votazioni in affari cantonali e di
 circolo.
-
-4. Corporazioni
-regionali
-
 Art. 107
-Le corporazioni regionali emanano per il loro territorio le disposizioni
-complementari necessarie sulla procedura dell'elezione del presidente
+Le corporazioni regionali emanano per il loro territorio le disposizioni 4. Corporazioni
+complementari necessarie sulla procedura dell'elezione del presidente regionali
 della corporazione.
 
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
@@ -1517,31 +1680,38 @@ della corporazione.
 2) CSC 370.100
 3) CSC 350.000
 
-26
+1.1.2011
 
-1.7.2007
-
-Legge sui diritti politici nel Cantone dei Grigioni
+29
 
 150.100
 
+Legge sui diritti politici nel Cantone dei Grigioni
+
+Abrogazione del
+diritto previgente
+
 Art. 108
-Al momento dell'entrata in vigore della presente legge viene abrogata la Abrogazione del
-legge sull'esercizio dei diritti politici nel Cantone dei Grigioni del 7 otto- diritto previgente
-bre 1962 1).
+Al momento dell'entrata in vigore della presente legge viene abrogata la
+legge sull'esercizio dei diritti politici nel Cantone dei Grigioni del 7 ottobre 1962 1).
+
+Disposizioni
+transitorie
+
 Art. 109
-La presente legge è valida anche per procedure pendenti. Nella misura in Disposizioni
-cui l'autorità o l'ufficio amministrativo stia già trattando un affare, la loro transitorie
+La presente legge è valida anche per procedure pendenti. Nella misura in
+cui l'autorità o l'ufficio amministrativo stia già trattando un affare, la loro
 competenza permane.
+
+Referendum ed
+entrata in vigore
+
 Art. 110
 1
-Referendum ed
 La presente legge è soggetta a referendum facoltativo.
-entrata in vigore
 2
 Essa viene posta in vigore 2) dal Governo dopo l'accettazione da parte
-3)
-della Confederazione .
+della Confederazione 3).
 
 1) AGS 1962, 185 e modifiche secondo indici AGS
 2) Il termine di referendum è scaduto inutilizzato il 21 set. 2005. Posta in vigore il
@@ -1549,6 +1719,6 @@ della Confederazione .
 1° gen. 2006 con DG del 25 ott. 2005.
 3) Approvata dalla Cancelleria federale il 5 ott. 2005
 
-1.7.2007
+30
 
-27
+1.1.2011
