@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/102075/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/102091/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -57,9 +57,10 @@ la répartition des tâches entre le personnel spécialisé et le personnel admi
 Art. 3
 2. Taille minimale
 1 Le service social dispose d'au moins 150 pour cent de postes de personnel spécialisé.
-2 Un service social peut, à titre exceptionnel, disposer d'un pourcentage de postes inférieur, si l'organe
+2 Un service social peut, à titre exceptionnel, disposer d'un pourcentage de postes inférieur, si l'organisme
 
-responsable prouve que
+[Teneur du 27. 10. 2010] responsable prouve que
+
 a
 
 la création d'un service social plus important ne serait pas raisonnable pour des raisons
@@ -130,49 +131,52 @@ normes CSIAS peuvent être obtenues auprès de la Conférence suisse des institu
 3, case postale, 3000 Berne 13.] ont force obligatoire, pour autant que la LASoc et la présente ordonnance
 
 n’en disposent pas autrement.
-Art. 8a [Teneur du 17. 1. 2007]
-Suppléments d’intégration
-1 Un supplément d’intégration est accordé aux personnes dans le besoin sans activité lucrative ayant
+Art. 8a [Teneur du 27. 10. 2010]
+Suppléments d'intégration
+1 Les personnes dans le besoin sans activité lucrative ayant achevé l'école obligatoire ou ayant 16 ans
 
-achevé l’école obligatoire ou ayant 16 ans révolus. Ce supplément s’élève à
+révolus ont droit à un supplément minimal d'intégration de 100 francs par mois dès lors qu'elles prouvent
+ne pas être en mesure de fournir une prestation d'intégration.
+2 Les personnes dans le besoin sans activité lucrative ayant achevé l'école obligatoire ou ayant 16 ans
+
+révolus ont droit à un supplément d'intégration pour personnes sans activité lucrative de
 a
 
-100 francs par mois pour les personnes qui ne sont pas en mesure de fournir une prestation
-d’intégration (supplément minimal d’intégration);
+100 francs par mois si elles font des efforts manifestes en vue de leur insertion sociale et
+professionnelle ou assument des tâches de soins ou d'éducation dans le cadre d'un mariage ou
+d'un partenariat;
 
 b
 
-100 francs par mois pour les personnes qui font des efforts manifestes en vue de leur insertion
-sociale et professionnelle ou qui assument des tâches de soins ou d’éducation dans le cadre
-d’un mariage ou d’un partenariat (supplément d’intégration pour personnes sans activité
-lucrative);
+200 à 300 francs par mois si elles élèvent seules un enfant de moins de quatre ans, un enfant
+handicapé ou plusieurs enfants et ne peuvent exercer d'activité lucrative en raison de leurs
+tâches de soins ou d'éducation,
 
 c
 
-200 à 300 francs par mois pour les personnes élevant seules un enfant de moins de quatre ans,
-un enfant handicapé ou plusieurs enfants et ne pouvant exercer d’activité lucrative en raison de
-leurs tâches de soins ou d’éducation;
+300 francs par mois si elles suivent une formation reconnue de degré secondaire ou tertiaire.
 
-d
+3 Les personnes dans le besoin sans activité lucrative ayant achevé l'école obligatoire ou ayant 16 ans
 
-150 à 300 francs par mois selon le taux d’occupation ou l’importance de la prestation pour les
-personnes qui exercent une activité d’intégration au sens du chapitre C.2 des normes CSIAS.
+révolus, mais moins de 25 ans, ont droit à un supplément d'intégration pour personnes sans activité
+lucrative de 150 francs par mois si elles exercent une activité d'intégration au sens du chapitre C.2 des
+normes CSIAS à un taux d'occupation d'au moins 50 pour cent.
+4 Les personnes dans le besoin sans activité lucrative âgées de 25 ans au moins ont droit à un
 
-2 Si les conditions de l’alinéa 1 sont réunies, les suppléments d’intégration sont inclus dans le calcul opéré
+supplément d'intégration pour personnes sans activité lucrative de 150 à 300 francs par mois selon le taux
+d'occupation ou l'importance de la prestation si elles exercent une activité d'intégration au sens du chapitre
+C.2 des normes CSIAS.
+Art. 8b [Teneur du 27. 10. 2010]
+Prise en compte des suppléments d'intégration [Teneur du 27. 10. 2010]
+1 Si les conditions requises pour l'octroi d'un supplément d'intégration énumérées à l'article 8a sont
 
-pour déterminer le besoin d’aide sociale en tant que dépenses à prendre en compte.
-Art. 8b [Introduit le 21. 9. 2005]
-Réduction des prestations
-1 Le service social décide si les conditions d’octroi d’un supplément d’intégration sont remplies en principe
+réunies, celui-ci est inclus dans le calcul opéré pour déterminer le besoin d'aide sociale en tant que
+dépense à prendre en compte.
+2 Si une personne remplit les conditions fixées pour plusieurs suppléments, le calcul est opéré sur la base
 
-dans les trois mois à compter du premier versement de l’aide matérielle ou dans les six mois au plus tard
-dans des cas exceptionnels dûment motivés.
-2 Lorsque les conditions d’octroi d’un supplément d’intégration au sens de l’article 8a ne sont pas réunies,
+du plus élevé.
+3 ... [Abrogé le 27. 10. 2010]
 
-il réduit le forfait pour l’entretien.
-3 La réduction ne peut s’appliquer qu’à la personne fautive. L’aide matérielle ne doit pas être restreinte
-
-pour les enfants en âge de scolarité obligatoire.
 Art. 8c [Introduit le 21. 9. 2005]
 Examen des conditions
 1 Les conditions d’octroi du supplément d’intégration doivent être examinées sur demande ou d’office,
@@ -184,40 +188,50 @@ fournis diffère du précédent.
 Art. 8d [Introduit le 21. 9. 2005]
 Franchise sur les revenus
 1. Principe
-1 Toute personne dans le besoin ayant achevé l’école obligatoire ou ayant 16 ans révolus qui exerce ou
+1 Toute personne dans le besoin ayant achevé l'école obligatoire ou ayant 16 ans révolus qui exerce ou
 
 prend un emploi ou qui élargit son activité professionnelle a droit à une franchise sur les revenus
 provenant de son activité lucrative. [Teneur du 17. 1. 2007]
 2 Les personnes en formation ont droit, en lieu et place de la franchise sur les revenus, à un supplément
 
-d’intégration au sens de l’article 8a, lettre d.
-3 Dans le calcul opéré pour déterminer le besoin d’aide sociale, la franchise sur les revenus est déduite du
+d'intégration au sens de l'article 8a, alinéa 2, lettre c. [Teneur du 27. 10. 2010]
+3 Dans le calcul opéré pour déterminer le besoin d'aide sociale, la franchise sur les revenus est déduite du
 
 revenu à prendre en compte. [Introduit le 17. 1. 2007]
 Art. 8e [Introduit le 21. 9. 2005]
 2. Montant
-1 La franchise s’élève à 200 francs par mois jusqu’à un taux d’occupation de 20 pour cent et augmente de
+1 La franchise s'élève à 200 francs par mois jusqu'à un taux d'occupation de 20 pour cent et augmente de
 
 50 francs par 10 pour cent supplémentaire pour atteindre 600 francs par mois au maximum pour un plein
 temps.
-2 Lorsque l’activité professionnelle concernée a été entamée avant le premier versement de l’aide
+2 Elle s'élève à 200 francs par mois jusqu'à un taux d'occupation de 20 pour cent et augmente de 25
 
-matérielle, la franchise s’élève à 200 francs par mois jusqu’à un taux d’occupation de 20 pour cent et
-augmente de 25 francs par 10 pour cent supplémentaire pour atteindre 400 francs par mois au maximum
-pour un plein temps.
+francs par 10 pour cent supplémentaire pour atteindre 400 francs par mois au maximum, lorsque [Teneur
+du 27. 10. 2010]
+
+a
+
+l'activité professionnelle concernée a été entamée avant le premier versement de l'aide
+matérielle, ou
+
+b
+
+l'ayant droit a achevé l'école obligatoire ou est âgé de 16 ans révolus, mais de moins de 25 ans
+et n'assume pas de tâches de soins ou d'éducation pour les enfants dont il a la charge.
+
 3 Les personnes élevant seules un ou plusieurs enfants de moins de 16 ans ont droit à un montant
 
 supplémentaire de 100 francs par mois.
-4 Six mois après le début de l’octroi d’une franchise au sens de l’alinéa 1, celle-ci est limitée à un montant
+4 Six mois après le début de l'octroi d'une franchise au sens de l'alinéa 1, celle-ci est limitée à un montant
 
-de 200 à 400 francs par mois, selon le taux d’occupation.
+de 200 à 400 francs par mois, selon le taux d'occupation.
+
 Art. 8f [Introduit le 21. 9. 2005]
 Plafond
 Les suppléments d’intégration et franchises cu-mulés ne doivent pas dépasser 850 francs par mois pour
 un ménage comptant jusqu’à cinq personnes et 1000 francs par mois pour un ménage de six personnes et
 plus.
 Art. 8g [Introduit le 21. 9. 2005]
-
 Travail convenable
 1 Les personnes sans activité lucrative sollicitant l’aide matérielle sont tenues, conformément aux
 
@@ -265,6 +279,7 @@ Commune de séjour
 1 Est considérée comme commune de séjour compétente au sens de l'article 46, alinéa 2 LASoc [RSB
 
 860.1] la commune dans laquelle la personne s'est trouvée en situation de dénuement.
+
 2 La commune de séjour reste compétente jusqu'à ce que la personne ait un domicile ou un nouveau lieu
 
 de séjour ou jusqu'à ce que la commune de domicile soit en mesure de prendre le relais. Le placement
@@ -274,7 +289,6 @@ dans un établissement, un foyer ou un hôpital ne constitue pas un nouveau lieu
 comme commune de séjour au sens de l'article 46, alinéa 2 LASoc pour les personnes qui y sont placées.
 Art. 13
 Exécution de la LAS
-
 1. Assistance
 L'aide matérielle au sens des articles 30ss LASoc [RSB 860.1] est considérée comme assistance au sens
 de la LAS.
@@ -325,6 +339,7 @@ si, en dépit d'avertissements, celle-ci manque à ses devoirs ou ne satisfait p
 2 Le retrait entraîne les mêmes conséquences que la renonciation.
 
 Art. 20 [Teneur du 21. 9. 2005]
+
 Contributions des biens de bourgeoisie
 1. Période de contribution et période de calcul [Teneur du 21. 9. 2005]
 1 L’OAS fixe le montant des contributions des biens de bourgeoisie pour une période de quatre ans.
@@ -332,7 +347,6 @@ Contributions des biens de bourgeoisie
 
 précédant le début de la période de contribution.
 Art. 21 [Teneur du 21. 9. 2005]
-
 2. Montant des contributions [Teneur du 21. 9. 2005]
 1 Sont déterminants pour la fixation des contributions le revenu et la fortune imposables des communes et
 
@@ -391,7 +405,6 @@ l’article 152 de l’ordonnance du 3 décembre 2003 sur le pilotage des financ
 
 d’autorisation de dépenses.
 Art. 27
-
 Montant des contributions
 1 Les contributions allouées aux fournisseurs de prestations sont essentiellement orientées sur les
 
@@ -449,6 +462,7 @@ rétribution des prestations de la présente ordonnance (art. 25ss).
 2 Sont considérées comme dépenses admises à la compensation des charges pour d'autres mesures les
 
 dépenses consenties pour les organes de médiation au sens de l'article 21 LASoc [RSB 860.1] et pour des
+
 mesures particulières au sens de l'article 73 LASoc.
 3 Sont considérées comme dépenses admises à la compensation des charges découlant de la législation
 
@@ -456,7 +470,6 @@ spéciale les dépenses engagées dans le cadre de la compétence cantonale en m
 sens de l'article 46, alinéa 4 LASoc, à l'exception des éventuels remboursements de tiers.
 4.2 Charges des communes
 Art. 33
-
 Aide matérielle
 1 Les prestations de l'aide sociale matérielle allouées aux personnes dans le besoin sont admises à la
 
@@ -521,9 +534,9 @@ Frais de traitement et de perfectionnement
 
 personnel spécialisé ainsi que pour les frais de traitement du personnel administratif employés par les
 services sociaux sont portées à la compensation des charges sur une base forfaitaire.
-2 Le forfait par poste de personnel spécialisé approuvé est de 178 300 francs [Teneur du 27. 4. 2010] . Il est
+2 Le forfait par poste de personnel spécialisé approuvé est de 181 500 francs [Teneur du 1. 3. 2011] . Il est
 
-réduit de 22 200 francs [Teneur du 18. 1. 2010] pour le personnel spécialisé suivant une formation en cours
+réduit de 22 600 francs [Teneur du 1. 3. 2011] pour le personnel spécialisé suivant une formation en cours
 d'emploi. [Teneur du 4. 3. 2009]
 3 La SAP adapte les forfaits le 1er janvier en fonction de l'évolution des salaires du personnel cantonal
 
@@ -531,6 +544,7 @@ arrêtée annuellement par le Conseil-exécutif. [Teneur du 21. 9. 2005]
 4 Le forfait couvre les frais de traitement et de perfectionnement du personnel spécialisé ainsi que les
 
 frais de traitement du personnel administratif qui lui est subordonné. [Teneur du 21. 9. 2005]
+
 5 Les montants effectivement versés au personnel spécialisé au titre d'allocations pour enfants et
 
 d'allocations d'entretien sont admis à la compensation des charges en sus des forfaits.
@@ -539,7 +553,6 @@ Stagiaires
 Les dépenses effectives consenties pour les frais de traitement des personnes accomplissant un stage
 dans un service social dans le cadre d'une formation sociale spécialisée sont admis à la compensation des
 charges.
-
 Art. 36
 Personnel spécialisé
 1 Sont considérées comme personnel spécialisé les personnes qui, dans un service social, conseillent ou
@@ -548,9 +561,18 @@ encadrent la clientèle et disposent d'une formation en travail social ou en pé
 dans une université, une école spécialisée, une école supérieure spécialisée ou une haute école
 spécialisée, ainsi que les personnes qui suivent une telle formation en cours d'emploi. Le personnel
 spécialisé d'un service de tutelle est assimilé à celui d'un service social.
-2 Sont également considérées comme personnel spécialisé les personnes ne bénéficiant pas de la
+2 Dans des cas particuliers justifiés, sont également considérées comme personnel spécialisé les
 
-formation requise qui
+personnes titulaires d'un autre diplôme de niveau tertiaire, à condition que le contenu de la formation soit
+en lien manifeste avec le travail social et qu'elle soit reconnue comme équivalente par l'OAS. Celui-ci peut
+lier la reconnaissance à des exigences en matière de formation continue. [Teneur du 27. 10. 2010]
+3 La connaissance de la méthodologie du travail social, du droit de l'aide sociale, du droit des assurances
+
+sociales et du droit de la protection de l'adulte et de l'enfant ainsi que les stages effectués sont notamment
+des critères d'appréciation. [Teneur du 27. 10. 2010]
+4 Sont également considérées comme personnel spécialisé les personnes ne bénéficiant pas de la
+
+formation requise qui [Ancien alinéa 2]
 a
 
 sont employées par une commune au 1er janvier 2002 et
@@ -591,31 +613,28 @@ du besoin.
 sur demande de la commune concernée et après examen de la situation globale, accorder une
 augmentation du nombre de postes. S'il est inférieur, l'OAS peut réduire le nombre de postes déterminant
 pour l'admission à la compensation des charges.
+
 5 La détermination de l’effectif en personnel spécialisé dépend du pourcentage de postes de personnel
 
 administratif dont dispose le service social. Un minimum de 50 pour cent de postes de personnel
 administratif est attribué à chaque poste de personnel spécialisé. [Teneur du 4. 3. 2009]
 Art. 39
 ... [Abrogé le 20. 10. 2004]
-Art. 40
+Art. 40 [Teneur du 27. 10. 2010]
 Suppression ou réduction du forfait
-Les forfaits sont supprimés ou réduits dès lors que
+1 Les forfaits sont réduits au prorata des frais des traitements versés au personnel spécialisé ou au
+
+personnel administratif dès lors que les postes approuvés ou attribués ne sont pas ou que partiellement
+occupés. Les réductions sont opérées en proportion des pourcentages de postes non occupés.
+2 Les forfaits peuvent également être réduits si
+
 a
 
-les postes approuvés ne sont pas occupés;
+le personnel spécialisé ne satisfait pas aux qualifications requises, ou si
 
 b
 
-le personnel spécialisé ne satisfait pas aux qualifications requises;
-
-c
-
-les postes sont financés par des fonds de tiers;
-
-d
-
-le service social dispose de moins de 50 pour cent de postes de personnel administratif par
-poste de personnel spécialisé. [Introduite le 4. 3. 2009]
+les postes sont financés par des fonds de tiers.
 
 Art. 41
 Autres charges
@@ -643,22 +662,25 @@ recouvrement et l'avance de contributions d'entretien.
 Art. 42 [Teneur du 20. 10. 2004]
 Décompte avec l'Office des affaires sociales [Teneur du 20. 10. 2004]
 1 Chaque commune procède à un décompte de compensation des charges séparé avec l'OAS.
-2 Les communes ayant un service social conjoint peuvent charger la commune-siège ou l'organe
+2 Les communes ayant un service social conjoint peuvent charger la commune siège ou l'organisme
 
-responsable du service social de procéder avec l'OAS au décompte des dépenses d'aide sociale
-individuelle ainsi que des frais de traitement admis à la compensation des charges et des dépenses
-découlant de la législation spéciale pour toutes les communes affiliées.
-3 Si les communes sont affiliées à un service social dont l'organe responsable est une association, elles
-
-assument la responsabilité solidaire pour les engagements de cette dernière envers la SAP découlant du
-décompte de compensation des charges.
-4 Les communes offrant conjointement des prestations institutionnelles à l'échelle de leur région doivent
+responsable du service social de procéder seul avec l'OAS au décompte des dépenses de l'aide sociale
+individuelle, des frais de traitement admis à la compensation des charges ou des dépenses découlant de
+la législation spéciale pour toutes les communes affiliées. Si la commune siège ou l'organisme
+responsable du service social est déclaré seul compétent pour procéder au décompte de dépenses
+déterminées, les dépenses concernées sont exclusivement décomptées par la commune siège ou
+l'organisme responsable. [Teneur du 27. 10. 2010]
+3 Les communes offrant conjointement des prestations institutionnelles à l'échelle de leur région doivent
 
 indiquer dans leur demande d'admission à la compensation des charges un seul bureau désigné pour
 procéder au décompte. Cette tâche est généralement assurée par la commune-siège de l'organe
 responsable de l'institution. Si les communes sont affiliées à un service social conjoint, le décompte peut
 être confié à son organe responsable à condition que les compétences des différents organes soient
-clairement réglées.
+clairement réglées. [Ancien alinéa 4]
+4 Si les communes sont affiliées à un service social dont l'organe responsable est une association, elles
+
+assument la responsabilité solidaire pour les engagements de cette dernière envers la SAP découlant du
+décompte de compensation des charges. [Ancien alinéa 3]
 Art. 43
 Comptabilité
 1 Les communes comptabilisent les charges et les revenus de l'aide sociale conformément aux directives
@@ -674,7 +696,6 @@ Données à fournir
 
 données statistiques des cas relevant de l'aide sociale et les dépenses d'aide sociale de l'exercice écoulé
 qui sont nécessaires pour procéder au décompte de compensation des charges et rédiger les rapports à
-
 remettre aux services fédéraux sur l'utilisation des subventions fédérales.
 2 L'OAS peut exiger que les communes lui soumettent le budget de leurs dépenses d'aide sociale ainsi
 
@@ -719,6 +740,7 @@ Financement des hautes écoles spécialisées dans les domaines sanitaire et soc
 Conformément au chiffre 4 du contrat de prestations des 8 et 12 novembre 1999 ainsi qu'à la Convention
 romande pour l'exploitation de l'Ecole d'études sociales et pédagogiques de Lausanne du 1er juillet 1972
 et à son avenant des 7 et 27 janvier 1997, le canton octroie des subventions respectivement à
+
 l'Association des centres de formation au travail social de Berne et à la Fondation de l'Ecole d'études
 sociales et pédagogiques de Lausanne.
 Art. 48
@@ -731,7 +753,6 @@ Les actes législatifs suivants sont abrogés:
 sociales (tarif médical social; RSB 811.923),
 2. ordonnance du 28 juin 1978 portant exécution de la loi fédérale sur la compétence en matière
 d'assistance des personnes dans le besoin (ordonnance LAS, OLAS; RSB 860.121),
-
 3. ordonnance du 20 septembre 2000 sur le calcul de l'aide sociale matérielle (ordonnance sur
 l'aide matérielle, OAM; RSB 860.131),
 4. ordonnance du 27 octobre 1999 sur l'admission des frais de traitement à la répartition des
@@ -767,6 +788,7 @@ matérielle avant le 1er janvier 2006 et redéfinissent les prestations dues sur
 nouvelles dispositions jusqu'au 30 juin 2006 au plus tard.
 2. Les contributions des biens de bourgeoisie seront calculées la première fois selon le nouveau
 droit pour la période 2007 à 2010, sur la base des données de la période de calcul 2001 à 2004.
+
 3. En 2006, les contributions des biens de bourgeoisie seront encore facturées conformément aux
 dispositions actuelles de l'article 22, sur la base des montants fixés pour la période 2002 à 2005.
 15.1.2007 O
@@ -782,7 +804,6 @@ ROB 08–68; en vigueur dès le 1. 7. 2008
 Disposition transitoire
 Pour les personnes admises à titre provisoire séjournant depuis plus de sept ans en Suisse, le passage du
 calcul de l'aide matérielle allouée selon les directives mentionnées à l'article 11, alinéa 1 au calcul
-
 ordinaire au sens des articles 8 ss de l'ordonnance sur l'aide sociale est introduit de manière échelonnée
 comme suit:
 a
@@ -811,3 +832,7 @@ ROB 09–123 (art. 16); O portant introduction de la loi fédérale sur l'asile 
 ROB 10–18; en vigueur dès le 1. 1. 2010
 27.4.2010 O
 ROB 10–37; en vigueur dès le 1. 1. 2010
+27.10.2010 O
+ROB 10–100; en vigueur dès le 1. 1. 2011
+1.3.2011 O
+ROB 11–26; en vigueur dès le 1. 1. 2011
