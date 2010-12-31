@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/504/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz 
 
 (EG ZGB)
 
-Vom 27.03.1911 (Stand 01.01.2010)
+Vom 27.03.1911 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Wo das Schweizerische Zivilgesetzbuch die Tätigkeit des Richters vorsieht, werden dessen Zuständigkeit und das gerichtliche Verfahren durch die Aargauische Zivilprozessordnung geregelt, soweit nicht andere gesetzliche Bestimmungen darüber bestehen.
+<sup>1</sup> Wo das Schweizerische Zivilgesetzbuch die Tätigkeit des Richters vorsieht, werden das Verfahren und die Zuständigkeit durch das Zivilprozessrecht geregelt, wenn nicht andere gesetzliche Bestimmungen darüber bestehen. \*
 
 ###### § 2
 
@@ -40,7 +40,7 @@ beschliesst:
 - a) Verfügungen der Vormundschaftsbehörde beim Bezirksamt innert 10 Tagen seit Zustellung,
 - b) Verfügungen des Gemeinderates beim Bezirksamt innert 20 Tagen seit Zustellung,
 - c) Verfügungen des Bezirksamtes in Vormundschaftssachen beim Obergericht innert 20 Tagen seit Zustellung,
-- d) alle übrigen Verfügungen des Bezirksamtes beim Regierungsrat innert 20 Tagen seit Zustellung;
+- d) \* alle übrigen Verfügungen des Bezirksamtes beim Regierungsrat innert 20 Tagen seit Zustellung;
 - e) \* Entscheide des Regierungsrates über Namensänderungsgesuche, der Adoptionsbehörde und der kantonalen Aufsichtsbehörde im Zivilstandswesen, soweit sie nicht Disziplinarmassnahmen zum Gegenstand haben, beim Obergericht innert 20 Tagen seit Zustellung.
 
 ###### § 2a \*
@@ -137,9 +137,7 @@ beschliesst:
 
 ## 0.5. Fristansetzungen und Zustellungen
 
-###### § 20
-
-<sup>1</sup> Wo das Gesetz die Ansetzung einer Frist durch den Richter vorsieht und die Prozessordnung dafür nicht das Bezirksgericht bezeichnet, erfolgt sie durch den Gerichtspräsidenten.
+###### § 20 \* …
 
 ###### § 21
 
@@ -153,13 +151,7 @@ beschliesst:
 
 ### 1.1.1. Schutz der Persönlichkeit \*
 
-###### § 22 \*
-
-<sup>1</sup> Über eine Klage auf Erfüllung des Anspruches auf Gegendarstellung (28g Abs. 1) wird im summarischen Verfahren entschieden.
-
-<sup>2</sup> Der Beklagte hat keinen Anspruch auf Sicherheitsleistungen (§§ 105 ff., 306 ZPO).
-
-<sup>3</sup> Die Beschwerde gegen den Entscheid hat keine aufschiebende Wirkung.
+###### § 22 \* …
 
 ###### § 22a \*
 
@@ -169,11 +161,7 @@ beschliesst:
 
 ### 1.1.1<sup>bis</sup>. Die Verschollenerklärung \*
 
-###### § 22<sup>bis</sup> \*
-
-<sup>1</sup> Die Verschollenerklärung (35–38, 548, 550) erfolgt im summarischen Verfahren.
-
-<sup>2</sup> Der Sachverhalt wird von Amtes wegen festgestellt. \*
+###### § 22<sup>bis</sup> \* …
 
 ###### § 23
 
@@ -183,11 +171,7 @@ beschliesst:
 
 <sup>1</sup> Das Ergebnis des Verfahrens ist von Amtes wegen in das Gerichtsprotokoll einzutragen, öffentlich bekannt zu machen und dem Gesuchsteller mitzuteilen.
 
-###### § 25 \*
-
-<sup>1</sup> Über Klagen auf Umstossung der Verschollenerklärung (42, 547)[^3] wird am Ort, wo die Verschollenerklärung ausgesprochen worden ist, im summarischen Verfahren entschieden.
-
-<sup>2</sup> Der Sachverhalt wird von Amtes wegen festgestellt.
+###### § 25 \* …
 
 ### 1.1.2. \*
 
@@ -203,7 +187,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden tragen die Kosten für die Errichtung und den Betrieb der Zivilstandsämter.
 
-<sup>2</sup> Die Gemeinden, die einen Zivilstandskreis bilden, regeln durch Vertrag die Art des Zusammenwirkens, die Kostentragung und die Organisation des Zivilstandsamtes. Zuständig für den Vertragsabschluss sind die Gemeinderäte. Kommt kein Vertrag zu Stande, entscheidet der Regierungsrat gemäss § 72 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^4].
+<sup>2</sup> Die Gemeinden, die einen Zivilstandskreis bilden, regeln durch Vertrag die Art des Zusammenwirkens, die Kostentragung und die Organisation des Zivilstandsamtes. Zuständig für den Vertragsabschluss sind die Gemeinderäte. Kommt kein Vertrag zu Stande, entscheidet der Regierungsrat gemäss § 72 Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^3].
 
 <sup>3</sup> Der Kanton belastet den Zivilstandsämtern die Kosten des informatisierten Standesregisters im Verhältnis zur Einwohnerzahl des Zivilstandskreises.
 
@@ -215,11 +199,7 @@ beschliesst:
 
 <sup>2</sup> Die Bürger- und Ortsbürgergemeinden erhalten aus dem informatisierten Standesregister auf Verlangen eine Liste ihrer Bürgerinnen und Bürger.
 
-###### § 30 \*
-
-<sup>1</sup> Über Klagen auf Eintragung von streitigen Angaben über den Personenstand, auf Berichtigung oder auf Löschung einer Eintragung (42) wird im summarischen Verfahren entschieden.
-
-<sup>2</sup> Der Sachverhalt wird von Amtes wegen festgestellt.
+###### § 30 \* …
 
 ###### § 31 \* …
 
@@ -231,17 +211,13 @@ beschliesst:
 
 ### 1.2.1. Vereine
 
-###### § 34
-
-<sup>1</sup> Klagen auf Aufhebung von Vereinsbeschlüssen (75) sind im beschleunigten Verfahren zu behandeln.
-
-<sup>2</sup> Vorbehalten bleibt bei den im Handelsregister eingetragenen Vereinen die Anhebung der Klage beim Handelsgericht, wenn der erforderliche Streitwert vorhanden ist.[^5]
+###### § 34 \* …
 
 ###### § 35
 
-<sup>1</sup> Über die Klage auf Aufhebung eines Vereins wegen Widerrechtlichkeit oder Unsittlichkeit seines Zweckes (78) wird im ordentlichen Verfahren verhandelt.
+<sup>1</sup> … \*
 
-<sup>2</sup> Zur Anhebung der Klage ist ausser den Beteiligten der Regierungsrat zuständig.
+<sup>2</sup> Zur Anhebung der Klage auf Aufhebung eines Vereins wegen Widerrechtlichkeit oder Unsittlichkeit seines Zweckes (78) ist ausser den Beteiligten der Regierungsrat zuständig. \*
 
 ### 1.2.2. Stiftungen
 
@@ -266,17 +242,15 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>3</sup> Die Aufsichtsbehörden treffen die zur Behebung festgestellter Mängel erforderlichen Massnahmen.
 
-<sup>4</sup> Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und legt im Rahmen der massgebenden Dekrete[^6] kostendeckende Gebühren fest.
+<sup>4</sup> Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und legt im Rahmen der massgebenden Dekrete[^4] kostendeckende Gebühren fest.
 
 ###### § 38 \*
 
-<sup>1</sup> Der Regierungsrat bezeichnet die Aufsichtsbehörde über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG[^7], Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen.
+<sup>1</sup> Der Regierungsrat bezeichnet die Aufsichtsbehörde über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG[^5], Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen.
 
-<sup>2</sup> Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und legt im Rahmen der massgebenden Dekrete[^8] kostendeckende Gebühren fest.
+<sup>2</sup> Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und legt im Rahmen der massgebenden Dekrete[^6] kostendeckende Gebühren fest.
 
-###### § 39 \*
-
-<sup>1</sup> Über die Klage auf Aufhebung einer Stiftung (88 Abs. 2, 89 Abs. 1) entscheidet das Bezirksgericht im ordentlichen Verfahren.
+###### § 39 \* …
 
 # 2. Ausführungsvorschriften zum Familienrecht und Partnerschaftsrecht \*
 
@@ -284,39 +258,17 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ### 2.1.1. Das Eherecht \*
 
-###### § 40
-
-<sup>1</sup> Bei eherechtlichen Streitigkeiten soll der Richter Tatumstände, die ihm massgebend erscheinen, nötigenfalls von Amtes wegen untersuchen.
+###### § 40 \* …
 
 ###### § 41 \* …
 
-###### § 42 \*
-
-<sup>1</sup> Im summarischen Verfahren entscheidet
-
-- 1. \* …
-- 1<sup>bis</sup>. \* das Gericht am Wohnsitz der entmündigten Person über Klagen gegen die Verweigerung der Zustimmung des gesetzlichen Vertreters zur Eheschliessung (94 Abs. 2);
-- 2. \* das gemäss Bundesgesetz über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG) vom 24. März 2000[^9] zuständige Gericht über
-  -  Erweiterung der Vertretungsbefugnis eines Ehegatten (166 Abs. 2 Ziff. 1),
-  -  Ermächtigung eines Ehegatten zum Verkauf oder zur Kündigung der Familienwohnung oder zur anderweitigen Beschränkung der Rechte an den Wohnräumen der Familie (169 Abs. 2),
-  -  selbstständige Begehren über die Verpflichtung eines Ehegatten oder Dritter zur Auskunfterteilung und Urkundenvorlage (170 Abs. 2),
-  -  Massnahmen zum Schutz der ehelichen Gemeinschaft und deren Anpassung und Aufhebung (172 – 179),
-  -  Wiederherstellung des früheren Güterstandes (187 Abs. 2) bzw. der Gütergemeinschaft (191 Abs. 1),
-  -  Aufnahme eines Inventars (195a Abs. 1),
-  -  selbstständige Begehren über die Einräumung von Zahlungsfristen (203 Abs. 2, 218, 235 Abs. 2, 250 Abs. 2; 11 des Schlusstitels),
-  -  Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme einer Erbschaft (230 Abs. 2);
-- 3. \* das gemäss Gerichtsstandsgesetz zuständige Gericht über Anordnung der Gütertrennung auf Begehren eines Ehegatten oder des gesetzlichen Vertreters eines Ehegatten (185);
-- 4. \* das gemäss Gerichtsstandsgesetz zuständige Gericht über Anordnung der Gütertrennung auf Begehren der Aufsichtsbehörde in Betreibungssachen (189).
+###### § 42 \* …
 
 ###### § 42<sup>bis</sup> \* …
 
-###### § 42a \*
+###### § 42a \* …
 
-<sup>1</sup> Über das Begehren auf Erlass vorsorglicher Massnahmen für die Dauer des Ehescheidungs- oder Ehetrennungsprozesses (137 Abs. 2) entscheidet der Präsident des für den Hauptprozess erstinstanzlich zuständigen Bezirksgerichts im summarischen Verfahren.
-
-###### § 42b \*
-
-<sup>1</sup> Über Anweisungen an die Schuldner (132 Abs. 1) und über Sicherstellungen (124 Abs. 2 und 132 Abs. 2) wird im summarischen Verfahren entschieden.
+###### § 42b \* …
 
 ###### § 43
 
@@ -332,26 +284,13 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ### 2.1.2. Das Recht der eingetragenen Partnerschaft \*
 
-###### § 45a \*
-
-<sup>1</sup> Das Gericht am Wohnsitz der entmündigten Person entscheidet im summarischen Verfahren über Klagen gegen die Verweigerung der Zustimmung des gesetzlichen Vertreters oder der gesetzlichen Vertreterin zur Eintragung der Partnerschaft (Art. 3 Abs. 2 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004[^10]).
+###### § 45a \* …
 
 ###### § 45b \*
 
 <sup>1</sup> Die Staatsanwaltschaft ist zuständig zur Erhebung von Klagen auf Ungültigkeit der eingetragenen Partnerschaft von Amtes wegen (Art. 9 Abs. 2 PartG).
 
-###### § 45c \*
-
-<sup>1</sup> Im summarischen Verfahren entscheidet das gemäss Bundesgesetz über den Gerichtsstand in Zivilsachen (Gerichtsstandsgesetz, GestG) vom 24. März 2000[^11] zuständige Gericht über
-
-- a) Festlegung von Unterhaltsbeiträgen (Art. 13 Abs. 2 PartG) und Anweisung an die Schuldner (Art. 13 Abs. 3 PartG),
-- b) Uneinigkeit bei Rechtsgeschäften betreffend die gemeinsame Wohnung (Art. 14 Abs. 2 PartG),
-- c) Erweiterung und Beschränkung der Vertretungsbefugnis (Art. 15 Abs. 2 und 4 PartG),
-- d) Auskunftspflicht (Art. 16 Abs. 2 PartG),
-- e) Regelung der Aufhebung des Zusammenlebens (Art. 17 Abs. 2 und 4 PartG),
-- f) Aufnahme eines Inventars (Art. 20 Abs. 1 PartG),
-- g) Beschränkung der Verfügungsbefugnis (Art. 22 PartG),
-- h) Einräumung von Fristen bei Schulden zwischen eingetragenen Partnern (Art. 23 PartG).
+###### § 45c \* …
 
 ###### § 45d \*
 
@@ -361,14 +300,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ### 2.2.1. Die Entstehung des Kindesverhältnisses \*
 
-###### § 46 \*
-
-<sup>1</sup> Über folgende Klagen entscheidet das Bezirksgericht im beschleunigten Verfahren:
-
-- a) Anfechtung der Vermutung der Vaterschaft des Ehemannes (256),
-- b) Anfechtung der Anerkennung (259 Abs. 2 und 3, 260a),
-- c) Vaterschaftsklage (261),
-- d) Anfechtung der Adoption (269 und 269a).
+###### § 46 \* …
 
 ###### § 47 \*
 
@@ -396,33 +328,19 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ### 2.2.2. Die Wirkungen des Kindesverhältnisses \*
 
-###### § 51 \*
+###### § 51 \* …
 
-<sup>1</sup> Über folgende Klagen wird durch das Bezirksgericht im beschleunigten Verfahren entschieden:
+###### § 52 \* …
 
-- a) Unterhaltsklage (279),
-- b) Änderung des Unterhaltsbeitrages (286),
-- c) Ansprüche der unverheirateten Mutter (295).
-
-###### § 52 \*
-
-<sup>1</sup> Über vorsorgliche Massregeln gemäss Art. 281 – 284 ZGB entscheidet der Präsident des für die Beurteilung der Unterhaltsklage zuständigen Bezirksgerichtes im summarischen Verfahren[^12].
-
-.
-
-###### § 53 \*
-
-<sup>1</sup> Die Hinterlegung gemäss Art. 281 und 282 ZGB erfolgt auf Anordnung des Bezirksgerichtspräsidenten bei einer zur Annahme von Mündelgeldern zugelassenen Kasse.
+###### § 53 \* …
 
 ###### § 54
 
-<sup>1</sup> Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März 2001[^13]. \*
+<sup>1</sup> Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März 2001[^7]. \*
 
 <sup>2</sup> Soweit gerichtliche Verfahren eingeleitet werden müssen, fällt die Vertretung durch die Vormundschaftsbehörde, eine von ihr bezeichnete Amtsstelle oder gemeinnützige private Institution nicht unter die den Anwälten vorbehaltene Tätigkeit. \*
 
-###### § 55 \*
-
-<sup>1</sup> Über Anweisungen an die Schuldner (291) und die Verpflichtung der Eltern zur Sicherstellung von künftigen Unterhaltsbeiträgen (292) wird im summarischen Verfahren entschieden.
+###### § 55 \* …
 
 ###### § 55a \*
 
@@ -450,13 +368,19 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 55e \*
 
-<sup>1</sup> Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^14]) ist das vom Regierungsrat bezeichnete Departement.
+<sup>1</sup> Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) vom 19. Oktober 1977[^8]) ist das vom Regierungsrat bezeichnete Departement.
+
+###### § 55f \*
+
+<sup>1</sup> Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^9] ist das Departement Volkswirtschaft und Inneres.
+
+<sup>2</sup> Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE ist das Departement Volkswirtschaft und Inneres.
 
 ### 2.2.3. Familiengemeinschaft
 
 ###### § 56
 
-<sup>1</sup> Über den Anspruch auf Unterstützung durch die Blutsverwandten (329 Abs. 3), sowie über das Verlangen eines Gemeinders um Eintritt in die Wirtschaft des Übernehmers (348 Abs. 2) wird im beschleunigten Verfahren entschieden.
+<sup>1</sup> … \*
 
 <sup>2</sup> … \*
 
@@ -498,10 +422,12 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 62
 
-<sup>1</sup> Das gerichtliche Verfahren für die Entmündigung und deren Aufhebung ist das beschleunigte, unter Vorbehalt nachfolgender Bestimmungen:
+<sup>1</sup> Zur Klageanhebung sind die Verwandten und Verschwägerten, der Gemeinderat des Heimatorts und die Vormundschaftsbehörde berechtigt. Die letztere ist dazu verpflichtet, wenn ihr durch eigene Wahrnehmung oder durch eine glaubhafte Anzeige Gründe zur Entmündigung bekannt werden. Um Aufhebung der Entmündigung kann auch der Bevormundete sowie jedermann, der ein Interesse hat, beim Gericht nachsuchen. \*
 
-- a) Zur Klageanhebung sind die Verwandten und Verschwägerten, der heimatliche Gemeinderat und die Vormundschaftsbehörde berechtigt. Die letztere ist hiezu verpflichtet, wenn ihr durch eigene Wahrnehmung oder durch eine glaubhafte Anzeige Gründe zur Entmündigung bekannt werden. Um Aufhebung der Entmündigung kann auch der Bevormundete sowie jedermann, der ein Interesse hat, beim Gerichte nachsuchen.
-- b) Das Gericht trifft von Amtes wegen die erforderlichen Massnahmen, um die Gründe zur Entmündigung oder deren Aufhebung festzustellen (369, 370, 374, 436, 437).
+- a) \* …
+- b) \* …
+
+<sup>2</sup> Das Gericht trifft von Amtes wegen die erforderlichen Massnahmen, um die Gründe zur Entmündigung oder deren Aufhebung festzustellen (369, 370, 374, 436, 437). \*
 
 ###### § 63
 
@@ -566,7 +492,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>1</sup> Im Rahmen einer fürsorgerischen Freiheitsentziehung in der Psychiatrischen Klinik in Königsfelden dürfen Behandlungen und andere Vorkehrungen, die nach Massgabe des Einweisungsgrundes medizinisch indiziert sind, auch gegen den Willen der betroffenen Person vorgenommen werden, wenn die notwendige Fürsorge auf andere Weise nicht gewährleistet werden kann. Beim Entscheid über den Einsatz von Zwangsmassnahmen kann auch das Schutzbedürfnis Dritter in die Beurteilung miteinbezogen werden.
 
-<sup>2</sup> Der Entscheid über den Einsatz von Zwangsmassnahmen obliegt ausschliesslich Fachärzten in leitender Stellung. Die ermächtigten Personen sind vom Vorsteher des Gesundheitsdepartementes[^15] namentlich zu bezeichnen.
+<sup>2</sup> Der Entscheid über den Einsatz von Zwangsmassnahmen obliegt ausschliesslich Fachärzten in leitender Stellung. Die ermächtigten Personen sind vom Vorsteher des Gesundheitsdepartementes[^10] namentlich zu bezeichnen.
 
 <sup>3</sup> Vor dem Entscheid sind die Patienten vom zuständigen entscheidungsberechtigten Arzt anzuhören. Der Entscheid ist der betroffenen Person auch nach mündlicher Mitteilung mit Begründung und mit Rechtsmittelbelehrung schriftlich zu eröffnen, unter Mitteilung an den Kantonsarzt. Dieser führt ein entsprechendes Verzeichnis.
 
@@ -628,15 +554,15 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 67p \*
 
-<sup>1</sup> Für die Frist zur Anrufung des Richters und für das gerichtliche Verfahren gelten die Gerichtsferien nicht.
+<sup>1</sup> Für die Frist zur Anrufung des Richters und das gerichtliche Verfahren gilt der Stillstand der Fristen gemäss Zivilprozessrecht nicht. \*
 
 <sup>2</sup> Das Begehren um gerichtliche Beurteilung hat nur aufschiebende Wirkung, wenn die Einweisungsbehörde oder das Verwaltungsgericht sie verfügt.
 
-<sup>3</sup> Entscheidet das Verwaltungsgericht nicht innert Monatsfrist, so hat es von Amtes wegen unverzüglich darüber zu befinden, ob der in der Anstalt Untergebrachte oder Zurückbehaltene für die Dauer des Verfahrens aus der Anstalt entlassen werden kann (§ 44 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege[^16]).
+<sup>3</sup> Entscheidet das Verwaltungsgericht nicht innert Monatsfrist, so hat es von Amtes wegen unverzüglich darüber zu befinden, ob der in der Anstalt Untergebrachte oder Zurückbehaltene für die Dauer des Verfahrens aus der Anstalt entlassen werden kann (§ 44 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege[^11]).
 
 ###### § 67q \*
 
-<sup>1</sup> Im Übrigen gelten für das gesamte Verfahren der fürsorgerischen Freiheitsentziehung unter Vorbehalt des Bundesrechts die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^17].
+<sup>1</sup> Im Übrigen gelten für das gesamte Verfahren der fürsorgerischen Freiheitsentziehung unter Vorbehalt des Bundesrechts die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^12].
 
 ###### § 67r \*
 
@@ -646,7 +572,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>1</sup> Für die Beurteilung von Ansprüchen gemäss Art. 429a ZGB ist der Zivilrichter zuständig.
 
-<sup>2</sup> Es gelten sinngemäss die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Beamten und Angestellten und über die Haftung des Staates und der Gemeinden für ihre Beamten[^18].
+<sup>2</sup> Es gelten sinngemäss die Bestimmungen des Gesetzes über die Verantwortlichkeit der öffentlichen Beamten und Angestellten und über die Haftung des Staates und der Gemeinden für ihre Beamten[^13].
 
 # 3. Ausführungsvorschriften zum Erbrecht
 
@@ -674,7 +600,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 73
 
-<sup>1</sup> Die Gemeinderäte haben dem Gerichtspräsidenten[^19] von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
+<sup>1</sup> Die Gemeinderäte haben dem Gerichtspräsidenten[^14] von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
 
 ###### § 74
 
@@ -686,7 +612,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 75
 
-<sup>1</sup> Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident[^20] in allen Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
+<sup>1</sup> Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident[^15] in allen Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
 
 ###### § 76
 
@@ -706,27 +632,9 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ## 3.4. Besondere Streitfälle
 
-###### § 79
+###### § 79 \* …
 
-<sup>1</sup> Im summarischen Verfahren[^21] sind geltend zu machen die Begehren betreffend:
-
-- 1. Sicherstellung der in eine Rente umgewandelten Nutzniessung des überlebenden Ehegatten (463 Abs. 2),
-- 2. Sicherstellung der Miterben gegenüber dem überlebenden Ehegatten (464),
-- 3. Sicherstellung der Vermächtnisnehmer (594 Abs. 2),
-- 4. Sicherung des Erbschaftsklägers (598 Abs. 2),
-- 5. Bestellung eines Vertreters der Erbengemeinschaft (602 Abs. 3),
-- 6. Sicherung der Miterben gegenüber einem zahlungsunfähigen Erben (604 Abs. 3).
-
-###### § 80
-
-<sup>1</sup> Im beschleunigten Verfahren werden entschieden die Streitigkeiten über:
-
-- 1. Verschiebung der Teilung der Erbschaft wegen Unzeit (604 Abs. 2),
-- 2. Bildung der Teilungslose (611 Abs. 2),
-- 3. Zuweisung einer schwer teilbaren Erbschaftssache an einen Erben oder deren Versteigerung (612),
-- 4. Zuweisung zusammengehörender Sachen und Familienschriften (613),
-- 5. Bestellung von Sachverständigen für die Schätzung der Grundstücke zum Anrechnungswert (618),[^22]
-- 6. Zuweisung, Veräusserung oder Teilung eines landwirtschaftlichen Gewerbes (621, 625).
+###### § 80 \* …
 
 ## 3.5. Besondere Vorschrift über Teilungen
 
@@ -764,9 +672,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 #### 4.1.2.1. Grenzstreitigkeiten
 
-###### § 85 \*
-
-<sup>1</sup> Die Feststellung einer ungewissen Grenze (669) erfolgt im beschleunigten Verfahren.
+###### § 85 \* …
 
 #### 4.1.2.2. Ableitung von Quellen
 
@@ -906,27 +812,19 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ### 4.2.2. Nutzniessung und Wohnrecht
 
-###### § 120
+###### § 120 \* …
 
-<sup>1</sup> Über das Begehren des Eigentümers gegen den Nutzniesser, dass er ihm Sicherheit leiste (760 und 762), ferner über Streitigkeiten zwischen Eigentümer und Nutzniesser wegen Aufnahme des Inventars (763), wegen gemeinsam zu ergreifender Massregeln (773) oder wegen der Abtretung von Forderungen und Wertpapieren (775) wird im summarischen Verfahren[^23] entschieden.
-
-###### § 121
-
-<sup>1</sup> Im beschleunigten Verfahren wird entschieden, welche Ausdehnung einem Wohnungsrechte zukommt (777 Abs. 2 und 3).
+###### § 121 \* …
 
 ### 4.2.3. Grundpfandrecht
 
-###### § 122 \*
-
-<sup>1</sup> Gerichtliche Massregeln wegen Wertverminderung der Pfandsache (808–810) sowie die Pfandentlassungen wegen Abtrennung kleiner Stücke (811) werden vom Gerichtspräsidenten im summarischen Verfahren angeordnet. Er entscheidet auch über das Mass einer vom Schuldner zu leistenden Abzahlung (809 Abs. 3 und 811).
+###### § 122 \* …
 
 ###### § 123
 
 <sup>1</sup> Ein gesetzliches Grundpfandrecht besteht zu Gunsten der Gebäudeversicherungsanstalt auf dem versicherten Gebäude für einen verfallenen und den laufenden Versicherungsbeitrag. Dieses Pfandrecht besteht ohne Eintragung in das Grundbuch und geht allen eingetragenen Belastungen vor.
 
-###### § 124 \*
-
-<sup>1</sup> Entsteht wegen des Handwerker- oder Unternehmerpfandrechtes mit dem Eigentümer des Pfandgrundstückes über den Bestand oder Umfang der Forderung und des Pfandrechtes Streit (839), ist dieser im beschleunigten Verfahren durchzuführen.
+###### § 124 \* …
 
 ###### § 125
 
@@ -952,9 +850,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>2</sup> Es hat vorher dem Schuldner und Pfandeigentümer Anzeige zu machen.
 
-###### § 129
-
-<sup>1</sup> Ist in einem Schuldbrief oder einer Gült ein Bevollmächtigter genannt und fällt seine Vollmacht dahin (860 Abs. 3), so trifft auf Verlangen eines Beteiligten der Gerichtspräsident des Bezirks, in dem das Pfand liegt, die nötigen Anordnungen im Befehlsverfahren.
+###### § 129 \* …
 
 ###### § 130
 
@@ -984,9 +880,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ### 4.3.1. Besitzesklagen
 
-###### § 135 \*
-
-<sup>1</sup> Die Klagen wegen Besitzesstörungen oder Besitzesentziehung durch verbotene Eigenmacht (927 und 928) werden im beschleunigten Verfahren behandelt.
+###### § 135 \* …
 
 ### 4.3.2. Grundbuch
 
@@ -1018,7 +912,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>2</sup> Der Regierungsrat regelt die Abgabe und Nutzung der Daten der amtlichen Vermessung und setzt die Verkaufspreise nach Massgabe der Fläche, der Datendichte und der Bestellmenge fest.
 
-<sup>3</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 2 Abs. 2 der Verordnung der Bundesversammlung über die Finanzierung der amtlichen Vermessung (FVAV)[^24]. \*
+<sup>3</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 2 Abs. 2 der Verordnung der Bundesversammlung über die Finanzierung der amtlichen Vermessung (FVAV)[^16]. \*
 
 ###### § 142
 
@@ -1046,13 +940,9 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>2</sup> Für die Feststellung des Eigentümers sind die in diesem Gesetze enthaltenen Bestimmungen über das öffentliche Gut und das herrenlose Land massgebend.
 
-###### § 147 \*
+###### § 147 \* …
 
-<sup>1</sup> Vorläufige Eintragungen (961 und 966) können vom Gerichtspräsidenten im summarischen Verfahren angeordnet werden.
-
-###### § 148 \*
-
-<sup>1</sup> Das Begehren um Löschung oder Abänderung ungerechtfertigter Eintragungen oder um Löschung und Berichtigung fehlerhafter Eintragungen (975 und 977) ist wie das Begehren um Löschung wegen Untergang des dinglichen Rechtes (976), wenn darüber Streit entsteht, im beschleunigten Verfahren zu erledigen.
+###### § 148 \* …
 
 # 5. Anwendungs- und Einführungsbestimmungen
 
@@ -1062,18 +952,11 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 149 \*
 
-<sup>1</sup> Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern[^25].
+<sup>1</sup> Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern[^17].
 
-###### § 150 \*
+###### § 150 \* …
 
-<sup>1</sup> Stehen Ehegatten, die vor dem 1. Januar 1988 geheiratet haben, unter einem Güterstand gemäss dem Zivilgesetzbuch in der Fassung vom 10. Dezember 1907 (Art. 9e und 10 des Schlusstitels ZGB), kommen folgende Vorschriften zur Anwendung:
-
-- 1. \* Über Begehren eines Gläubigers auf Anordnung der Gütertrennung (Art. 185 ZGB, Fassung vom 10. Dezember 1907) wird im summarischen Verfahren entschieden.
-- 2. Der gemäss Art. 180 des Zivilgesetzbuches zuständige Richter entscheidet im summarischen Verfahren über Begehren um Wiederherstellung des früheren Güterstandes (Art. 187 Abs. 2 ZGB, Fassung vom 10. Dezember 1907) und über Begehren der Ehefrau um Sicherstellung ihres eingebrachten Gutes (Art. 189 Abs. 3 und 205 ZGB, Fassung vom 10. Dezember 1907).
-
-###### § 151 \*
-
-<sup>1</sup> Über die Aufhebung einer vor dem 1. Januar 1988 begründeten fortgesetzten Gütergemeinschaft und über die Ausscheidung eines Kindes aus derselben (Art. 233–235 ZGB, Fassung vom 10. Dezember 1907) wird im summarischen Verfahren entschieden.
+###### § 151 \* …
 
 ###### § 151a \*
 
@@ -1149,7 +1032,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 161a \*
 
-<sup>1</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^26] wird wie folgt geändert:
+<sup>1</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^18] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1179,7 +1062,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 165a \*
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht vom 27. Dezember 1911[^27] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht vom 27. Dezember 1911[^19] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1196,7 +1079,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 - 1. das Allgemeine Bürgerliche Gesetzbuch des Kantons Aargau,
 - 2. das Gesetz vom 23. Mai 1867 zu teilweiser Abänderung des Allgemeinen Bürgerlichen Gesetzbuches betreffend die Legitimation unehelicher Kinder,
 - 3. das Gesetz vom 29. Wintermonat 1867 betreffend Abänderung der Bestimmungen des Allgemeinen Bürgerlichen Gesetzbuches über Bevormundung wegen Verschwendung und Verbeiständung der Weibspersonen und die Vollziehungsverordnung hiezu vom 17. Heumonat 1868,
-- 4. die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz vom 24. Christmonat 1874,
+- 4. \* die Vollziehungsverordnung zum eidgenössischen Zivilstandsgesetz vom 24. Christmonat 1874,
 - 5. die zwei Gesetze vom 16. Wintermonat 1880 als Grundlage zu einer Hypothekarordnung,
 - 6. das Gesetz über Aufstellung von Bauvorschriften für Erweiterung von Ortschaften vom 24. Hornung 1875,
 - 7. die §§ 45 lit. a und 58 Abs. 2 des Forstgesetzes vom 29. Hornung 1860,
@@ -1206,7 +1089,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>1</sup> Durch nachfolgende Erlasse werden aufgehoben:
 
-- 1. die Notariatsordnung vom 8. Mai 1811 und die beiden Gesetze vom 5. Wintermonat 1849, soweit sie die Prüfung und die Beaufsichtigung der Notare betreffen, ferner die Verordnung über Prüfung der Fertigungsaktuare vom 11. Juli 1887, mit dem Inkrafttreten der in diesem Einführungsgesetz vorgesehenen grossrätlichen Verordnung betreffend Patentierung der Notare und der zur öffentlichen Beurkundung von Liegenschaftsverträgen berechtigten Gemeindeschreiber,
+- 1. \* die Notariatsordnung vom 8. Mai 1811 und die beiden Gesetze vom 5. Wintermonat 1849, soweit sie die Prüfung und die Beaufsichtigung der Notare betreffen, ferner die Verordnung über Prüfung der Fertigungsaktuare vom 11. Juli 1887, mit dem Inkrafttreten der in diesem Einführungsgesetz vorgesehenen grossrätlichen Verordnung betreffend Patentierung der Notare und der zur öffentlichen Beurkundung von Liegenschaftsverträgen berechtigten Gemeindeschreiber,
 - 2. die Regierungsverordnung vom 16. Wintermonat 1846 betreffend Versiegelung, gerichtliche Vermögensverzeichnisse und erbschaftliche Schuldenrüfe mit dem Inkrafttreten der in diesem Einführungsgesetz vorgesehenen regierungsrätlichen Verordnung betreffend Siegelung und Inventare,
 - 3. die Hypothekarordnung vom 1. März 1888, ferner die §§ 98–109 und 115 des Gemeindeorganisationsgesetzes vom 26. Wintermonat 1841 sowie die Bestimmung des Art. 47 lit. c der Staatsverfassung, wonach dem Gemeinderat das Fertigungs- und Hypothekarwesen zusteht, nach Massgabe der grossrätlichen Verordnung über die Einführung des Grundbuches.
 
@@ -1406,6 +1289,51 @@ Bd. 1 S. 603
 | 10.03.2009 | 01.01.2010 | § 160a | eingefügt | 2009 S. 258 |
 | 17.03.2009 | 01.01.2010 | § 117 | totalrevidiert | 2009 S. 272 |
 | 31.03.2009 | 01.01.2010 | § 117a | eingefügt | 2009 S. 302 |
+| 23.03.2010 | 01.01.2011 | § 1 Abs. 1 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 2 Abs. 2, lit. d) | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 20 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 22 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 22<sup>bis</sup> | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 25 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 30 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 34 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 35 Abs. 1 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 35 Abs. 2 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 39 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 40 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 42 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 42a | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 42b | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 45a | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 45c | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 46 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 51 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 52 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 53 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 55 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 55f | eingefügt | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 56 Abs. 1 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 59 Abs. 2 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 62 Abs. 1 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 62 Abs. 1, lit. a) | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 62 Abs. 1, lit. b) | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 62 Abs. 2 | eingefügt | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 67p Abs. 1 | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 79 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 80 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 85 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 120 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 121 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 122 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 124 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 129 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 135 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 147 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 148 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 150 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 151 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 167 Abs. 1, lit. 4. | geändert | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 168 Abs. 1, lit. 1. | geändert | 2010/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1413,36 +1341,49 @@ Bd. 1 S. 603
 |---|---|---|---|---|
 | Erlass | 27.03.1911 | 01.01.1912 | Erstfassung | Bd. 1 S. 603 |
 | Erlasstitel | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 318 |
+| § 1 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 2 Abs. 2 | 27.09.1977 | 01.01.1978 | geändert | Bd. 9 S. 511 |
+| § 2 Abs. 2, lit. d) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 2 Abs. 2, lit. e) | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 2a | 09.03.1999 | 01.08.1999 | eingefügt | 1999 S. 116 |
 | § 11 | 20.03.2007 | 01.01.2008 | totalrevidiert | 2007 S. 319 |
+| § 20 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 21 Abs. 2 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | Titel 1.1.1. | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 390 |
 | § 22 | 18.12.1984 | 01.01.1988 | totalrevidiert | Bd. 12 S. 390 |
+| § 22 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 22a | 11.11.2008 | 01.05.2009 | eingefügt | 2009 S. 47 |
 | Titel 1.1.1<sup>bis</sup>. | 18.12.1984 | 01.01.1988 | eingefügt | Bd. 12 S. 390 |
 | § 22<sup>bis</sup> | 18.12.1984 | 01.01.1988 | eingefügt | Bd. 12 S. 390 |
+| § 22<sup>bis</sup> | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 22<sup>bis</sup> Abs. 2 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 25 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 25 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | Titel 1.1.2. | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 26 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 27 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
 | § 28 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
 | § 29 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
 | § 30 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 30 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 31 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 32 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 33 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
+| § 34 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 35 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 35 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 36 | 18.09.1984 | 01.05.1985 | totalrevidiert | Bd. 11 S. 479 |
 | § 37 | 02.07.2002 | 01.01.2003 | totalrevidiert | 2002 S. 386 |
 | § 38 | 02.07.2002 | 01.01.2003 | totalrevidiert | 2002 S. 386 |
 | § 39 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 39 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | Titel 2. | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 319 |
 | Titel 2.1. | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 319 |
 | Titel 2.1.1. | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 319 |
+| § 40 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 41 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 42 | 23.06.1987 | 01.01.1988 | totalrevidiert | Bd. 12 S. 499 |
+| § 42 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 42 Abs. 1, lit. 1. | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 42 Abs. 1, lit. 1<sup>bis</sup>. | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 42 Abs. 1, lit. 2. | 25.02.2003 | 01.09.2003 | geändert | 2003 S. 165 |
@@ -1450,18 +1391,23 @@ Bd. 1 S. 603
 | § 42 Abs. 1, lit. 4. | 25.02.2003 | 01.09.2003 | geändert | 2003 S. 165 |
 | § 42<sup>bis</sup> | 23.06.1987 | 01.01.1988 | aufgehoben | Bd. 12 S. 499 |
 | § 42a | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 42a | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 42b | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
+| § 42b | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 43 Abs. 1 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | § 43 Abs. 2 | 25.02.2003 | 01.09.2003 | geändert | 2003 S. 165 |
 | § 44 | 23.06.1987 | 01.01.1988 | totalrevidiert | Bd. 12 S. 499 |
 | § 45 | 23.06.1987 | 01.01.1988 | aufgehoben | Bd. 12 S. 499 |
 | Titel 2.1.2. | 20.03.2007 | 01.01.2008 | eingefügt | 2007 S. 319 |
 | § 45a | 20.03.2007 | 01.01.2008 | eingefügt | 2007 S. 319 |
+| § 45a | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 45b | 20.03.2007 | 01.01.2008 | eingefügt | 2007 S. 320 |
 | § 45c | 20.03.2007 | 01.01.2008 | eingefügt | 2007 S. 320 |
+| § 45c | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 45d | 20.03.2007 | 01.01.2008 | eingefügt | 2007 S. 320 |
 | Titel 2.2.1. | 27.09.1977 | 01.01.1978 | geändert | Bd. 9 S. 511 |
 | § 46 | 27.09.1977 | 01.01.1978 | totalrevidiert | Bd. 9 S. 511 |
+| § 46 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 47 | 27.09.1977 | 01.01.1978 | totalrevidiert | Bd. 9 S. 511 |
 | § 47 Abs. 2 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 48 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
@@ -1470,22 +1416,33 @@ Bd. 1 S. 603
 | § 50 | 27.09.1977 | 01.01.1978 | totalrevidiert | Bd. 9 S. 511 |
 | Titel 2.2.2. | 27.09.1977 | 01.01.1978 | eingefügt | Bd. 9 S. 511 |
 | § 51 | 27.09.1977 | 01.01.1978 | totalrevidiert | Bd. 9 S. 511 |
+| § 51 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 52 | 27.09.1977 | 01.01.1978 | totalrevidiert | Bd. 9 S. 511 |
+| § 52 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 53 | 27.09.1977 | 01.01.1978 | totalrevidiert | Bd. 9 S. 511 |
+| § 53 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 54 Abs. 1 | 06.03.2001 | 01.01.2003 | geändert | 2002 S. 274 |
 | § 54 Abs. 2 | 18.12.1984 | 01.01.1988 | eingefügt | Bd. 12 S. 390 |
 | § 55 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 55 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 55a | 27.09.1977 | 01.01.1978 | eingefügt | Bd. 9 S. 511 |
 | § 55b | 27.09.1977 | 01.01.1978 | eingefügt | Bd. 9 S. 511 |
 | § 55c | 27.09.1977 | 01.01.1978 | eingefügt | Bd. 9 S. 511 |
 | § 55d | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 55e | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 130 |
+| § 55f | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 56 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 56 Abs. 2 | 02.03.1982 | 01.07.1983 | aufgehoben | Bd. 11 S. 27 |
 | § 57 Abs. 2 | 28.10.1980 | 01.03.1981 | aufgehoben | Bd. 10 S. 305 |
 | § 58 | 25.02.2003 | 01.09.2003 | aufgehoben | 2003 S. 165 |
 | Titel 2.3.1. | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 59 | 19.12.1978 | 01.07.1981 | totalrevidiert | Bd. 10 S. 201 |
 | § 59 Abs. 2 | 02.07.2002 | 01.01.2003 | geändert | 2002 S. 386 |
+| § 59 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 62 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 62 Abs. 1, lit. a) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 62 Abs. 1, lit. b) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 62 Abs. 2 | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 64a | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 66 Abs. 2 | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | Titel 2.3.2. | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
@@ -1505,6 +1462,7 @@ Bd. 1 S. 603
 | § 67n | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 67o | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 67p | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
+| § 67p Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 67q | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 67r | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 67s | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
@@ -1515,9 +1473,12 @@ Bd. 1 S. 603
 | § 77 Abs. 1 | 25.02.2003 | 01.09.2003 | geändert | 2003 S. 165 |
 | § 77 Abs. 2 | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 390 |
 | § 78 | 18.12.1984 | 01.01.1988 | aufgehoben | Bd. 12 S. 390 |
+| § 79 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 80 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 82 Abs. 2 | 02.02.1971 | 01.05.1972 | aufgehoben | Bd. 8 S. 196 |
 | § 84a | 04.09.2007 | 01.09.2008 | eingefügt | 2008 S. 200 |
 | § 85 | 18.12.1984 | 01.01.1988 | totalrevidiert | Bd. 12 S. 390 |
+| § 85 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 86 | 11.03.2008 | 01.09.2008 | aufgehoben | 2008 S. 222 |
 | § 87 | 02.02.1971 | 01.05.1972 | aufgehoben | Bd. 8 S. 196 |
 | § 88 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 258 |
@@ -1553,10 +1514,16 @@ Bd. 1 S. 603
 | § 117 | 17.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 272 |
 | § 117a | 31.03.2009 | 01.01.2010 | eingefügt | 2009 S. 302 |
 | § 119 | 18.12.1984 | 01.01.1988 | aufgehoben | Bd. 12 S. 390 |
+| § 120 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 121 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 122 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 122 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 124 | 18.12.1984 | 01.01.1988 | totalrevidiert | Bd. 12 S. 390 |
+| § 124 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 129 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 134 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 377 |
 | § 135 | 18.12.1984 | 01.01.1988 | totalrevidiert | Bd. 12 S. 390 |
+| § 135 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 136 | 09.03.1999 | 01.08.1999 | totalrevidiert | 1999 S. 116 |
 | § 137 | 09.03.1999 | 01.08.1999 | aufgehoben | 1999 S. 116 |
 | § 139 | 09.03.1999 | 01.08.1999 | aufgehoben | 1999 S. 116 |
@@ -1565,11 +1532,15 @@ Bd. 1 S. 603
 | § 141a Abs. 3 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 331 |
 | § 143 | 18.11.2008 | 01.05.2009 | totalrevidiert | 2009 S. 58 |
 | § 147 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 147 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 148 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 148 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 149 | 23.06.1987 | 01.01.1988 | totalrevidiert | Bd. 12 S. 499 |
 | § 150 | 23.06.1987 | 01.01.1988 | totalrevidiert | Bd. 12 S. 499 |
+| § 150 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 150 Abs. 1, lit. 1. | 25.02.2003 | 01.09.2003 | geändert | 2003 S. 165 |
 | § 151 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
+| § 151 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | § 151a | 23.06.1987 | 01.01.1988 | eingefügt | Bd. 12 S. 499 |
 | § 151b | 23.06.1987 | 01.01.1988 | eingefügt | Bd. 12 S. 499 |
 | § 152 | 02.02.1971 | 01.05.1972 | aufgehoben | Bd. 8 S. 196 |
@@ -1578,32 +1549,26 @@ Bd. 1 S. 603
 | § 161a | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | Titel 5.2.5. | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
 | § 165a | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 165 |
+| § 167 Abs. 1, lit. 4. | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 168 Abs. 1, lit. 1. | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 170 | 09.03.1999 | 01.08.1999 | eingefügt | 1999 S. 116 |
 
 [^1]: SR 210. Die eingeklammerten Ziffern sind Artikel des Schweizerischen Zivilgesetzbuches, wenn keine andere Bezeichnung dabei enthalten ist.
 [^2]: SAR 531.200
-[^3]: Die in diesem Erlass eingeklammerten Ziffern sind Artikel des Schweizerischen Zivilgesetzbuches (SR 210), wenn keine Bezeichnung dabei enthalten ist.
-[^4]: SAR 171.100
-[^5]: Dahingefallen; § 11 des Gesetzes über die Abänderung des Zivilprozessrechtes vom 20. März 1941.
+[^3]: SAR 171.100
+[^4]: Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
+[^5]: Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 (SR 831.40)
 [^6]: Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
-[^7]: Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 (SR 831.40)
-[^8]: Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
-[^9]: SR 272
-[^10]: SR 211.231
-[^11]: SR 272
-[^12]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^13]: SAR 851.200
-[^14]: SR 211.222.338
-[^15]: Heute: Departement Gesundheit und Soziales
-[^16]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^17]: SAR 271.200
-[^18]: AGS Bd. 3 S. 29; aufgehoben (AGS 2010 S. 18)
-[^19]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^20]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^21]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^22]: Dahingefallen; § 9 des Gesetzes über die Abänderung des Zivilprozessrechtes vom 20. März 1941.
-[^23]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^24]: BBI 2005 S. 6029
-[^25]: Heute: Departement Volkswirtschaft und Inneres
-[^26]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378 (SAR 221.100)
-[^27]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387 (SAR 210.200)
+[^7]: SAR 851.200
+[^8]: SR 211.222.338
+[^9]: SR 211.222.32
+[^10]: Heute: Departement Gesundheit und Soziales
+[^11]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+[^12]: SAR 271.200
+[^13]: AGS Bd. 3 S. 29; aufgehoben (AGS 2010 S. 18)
+[^14]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+[^15]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+[^16]: BBI 2005 S. 6029
+[^17]: Heute: Departement Volkswirtschaft und Inneres
+[^18]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378 (SAR 221.100)
+[^19]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387 (SAR 210.200)
