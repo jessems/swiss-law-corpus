@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.12"
 title: "Contrat-type de travail pour les travailleurs au pair"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/174157/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174158/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31306"
 format: "pdf"
 ---
@@ -567,6 +567,10 @@ CT de travail pour les travailleurs au pair
 01.01.2008
 01.01.2010
 
+01.01.2011
+
+01.01.2011
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 14/1g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -579,3 +583,4 @@ n.t. : 16/1, 16/3, 16/5, 17/1, 18/3, 23/1, chap. VII, 32, note
 5. n. : 1/3, 18/4;
 n.t. : 1/1, 16/1, 18/2, 18/3;
 a. : 5/2
+6. n.t. : rectification selon 7C/1, B 2 05 (33)
