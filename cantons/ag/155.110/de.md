@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.110"
 title: "Dekret über die Organisation des Obergerichts, des Handelsgerichts, des Versicherungsgerichts und des Verwaltungsgerichts"
 lang: "de"
-version: "2008-08-25"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.110/versions/315/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.110/versions/914/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/519"
 format: "lexwork"
 ---
@@ -15,13 +15,11 @@ Dekret<br>über die Organisation des Obergerichts, des Handelsgerichts, des Vers
 
 (Gerichtsorganisationsdekret, GOD)
 
-Vom 23.06.1987 (Stand 25.08.2008)
+Vom 23.06.1987 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 78 Abs. 2 der Kantonsverfassung, §§ 49 Abs. 2, 50 Abs. 2 und 51 Abs. 1 des Gesetzes über die Organisation der ordentlichen richterlichen Behörden (Gerichtsorganisationsgesetz, GOG) vom
-
-vom 11. Dezember 1984[^1], § 398 Abs. 2 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^2] sowie §§ 1 Abs. 3, 9 Abs. 2 und 12 Abs. 1 des Gesetzes über die Verwaltungsrechtspflege (VRPG) vom 9. Juli 1968[^3],
+gestützt auf § 78 Abs. 2 der Kantonsverfassung und §§ 49 Abs. 2, 50 Abs. 2, 51 Abs. 1, 66a Abs. 2, 67b Abs. 2 und 67e Abs. 1 des Gesetzes über die Organisation der ordentlichen richterlichen Behörden (Gerichtsorganisationsgesetzes, GOG) vom 11. Dezember 1984[^1], \*
 
 beschliesst:
 
@@ -31,7 +29,7 @@ beschliesst:
 
 ###### § 1 \* a) Bestand
 
-<sup>1</sup> Am Obergericht bestehen insgesamt 21 vollamtliche Oberrichterinnen- und Oberrichterstellen, die in teilamtliche Stellen mit einem Beschäftigungsgrad von mindestens 40 % aufgeteilt werden können. Die Zahl der Ersatzrichterinnen und Ersatzrichter beträgt acht bis elf. \*
+<sup>1</sup> Das Obergericht verfügt über 23,5 Oberrichterinnen- und Oberrichterstellen. Teilamtliche Stellen haben einen Beschäftigungsgrad von mindestens 40 % aufzuweisen. Die Zahl der Ersatzrichterinnen und Ersatzrichter beträgt acht bis elf. \*
 
 <sup>2</sup> Die in diesem Dekret verwendeten Funktions-, Berufs- und Personenbezeichnungen beziehen sich auf beide Geschlechter.
 
@@ -106,9 +104,9 @@ besetzt.
 
 ###### § 18 \* b) Zuständigkeit
 
-<sup>1</sup> Die Zivilkammern entscheiden über die dem Obergericht gemäss Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984 zugewiesenen Geschäfte.
+<sup>1</sup> Die Zivilkammern entscheiden über die dem Obergericht gemäss Einführungsgesetz zur Schweizerischen Zivilprozessordnung (EG ZPO) vom 23. März 2010[^2] zugewiesenen Geschäfte. \*
 
-<sup>2</sup> Sie entscheiden ausserdem als einzige kantonale Instanz über Klagen gemäss Art. 23 des eidgenössischen Kernenergiehaftpflichtgesetzes vom 18. März 1983[^4].
+<sup>2</sup> … \*
 
 ## 1.4. Die Strafabteilung
 
@@ -130,7 +128,7 @@ besetzt.
 
 ###### § 23 Zuständigkeit
 
-<sup>1</sup> Die aus drei Richtern bestehende Jugendstrafkammer beurteilt die Beschwerden und Berufungen, für die sie gemäss der Verordnung über die Jugendstrafrechtspflege vom 27. Oktober 1959[^5] zuständig ist.
+<sup>1</sup> Die aus drei Richtern bestehende Jugendstrafkammer beurteilt die Beschwerden und Berufungen, für die sie gemäss der Verordnung über die Jugendstrafrechtspflege vom 27. Oktober 1959[^3] zuständig ist.
 
 ## 1.7. Die Beschwerdekammer in Strafsachen
 
@@ -140,7 +138,7 @@ besetzt.
 
 ###### § 25 b) Zuständigkeit
 
-<sup>1</sup> Die Beschwerdekammer in Strafsachen kann die Zuständigkeit im innerkantonalen Verhältnis abweichend von Art. 343 und 344 des Schweizerischen Strafgesetzbuches[^6] regeln (§ 32 Abs. 2 StPO). \*
+<sup>1</sup> Die Beschwerdekammer in Strafsachen kann die Zuständigkeit im innerkantonalen Verhältnis abweichend von Art. 343 und 344 des Schweizerischen Strafgesetzbuches[^4] regeln (§ 32 Abs. 2 StPO). \*
 
 <sup>2</sup> Sie beurteilt Beschwerden gemäss § 213 StPO, namentlich gegen eine durchgeführte Überwachung des Post-, Telegramm- und Telefonverkehrs (§ 88 Abs. 5 StPO) und gegen eine Einstellung des Verfahrens (§ 141 StPO), soweit nicht die Jugendstrafkammer zuständig ist.
 
@@ -154,7 +152,7 @@ besetzt.
 
 ###### § 27 b) Zuständigkeit
 
-<sup>1</sup> Die Kammer für Vormundschaftswesen ist die Aufsichtsbehörde zweiter Instanz in Vormundschaftssachen (§ 59 Abs. 4 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch [EG ZGB] vom 27. März 1911[^7] und entscheidet über Beschwerden gegen Verfügungen des Bezirksamtes in Vormundschaftssachen (§ 2 Abs. 2 lit. c EG ZGB), namentlich auch gegen Entscheide über die Entziehung der elterlichen Gewalt (§ 55c Abs. 4 EG ZGB).
+<sup>1</sup> Die Kammer für Vormundschaftswesen ist die Aufsichtsbehörde zweiter Instanz in Vormundschaftssachen (§ 59 Abs. 4 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz [EG ZGB] vom 27. März 1911[^5]) und entscheidet über Beschwerden gegen Verfügungen des Bezirksamts in Vormundschaftssachen (§ 2 Abs. 2 lit. c EG ZGB), namentlich auch gegen Entscheide über die Entziehung der elterlichen Sorge (§ 55c Abs. 4 EG ZGB) sowie über Streitigkeiten gemäss § 10 lit. b EG ZPO. \*
 
 ## 1.9. Die Schuldbetreibungs- und Konkurskommission
 
@@ -164,7 +162,7 @@ besetzt.
 
 ###### § 29 b) Zuständigkeit
 
-<sup>1</sup> Die Schuldbetreibungs- und Konkurskommission ist die obere Aufsichtsbehörde über die Betreibungs- und Konkursämter und wählt die Konkursbeamten und ihre Stellvertreter (§§ 7 Abs. 1 und 10 Abs. 2 AGSchKG[^8]).
+<sup>1</sup> Die Schuldbetreibungs- und Konkurskommission ist die obere Aufsichtsbehörde über die Betreibungs- und Konkursämter und wählt die Konkursbeamten und ihre Stellvertreter (§§ 7 Abs. 1 und 10 Abs. 2 AGSchKG[^6]).
 
 ## 1.10. Die Geschäftsagentenkommission
 
@@ -192,23 +190,26 @@ besetzt.
 
 ###### § 33 b) Besondere Geschäfte
 
-<sup>1</sup> Die Inspektionskommission entscheidet mit drei Richtern
+<sup>1</sup> Die Inspektionskommission entscheidet mit drei Richterninnen oder Richtern \*
 
 - a) über das Gesuch eines Gerichtspräsidenten oder Bezirksrichters um Beurlaubung (§ 10 Abs. 1 GOG);
 - b) über die Entbindung der Gerichtspräsidenten, Richter, Gerichtsschreiber und des Kanzleipersonals der Bezirksgerichte vom Amtsgeheimnis (§ 17 GOG, Art. 320 Ziff. 2 StGB);
 - c) \* über Disziplinarmassnahmen gegen Gerichtspräsidenten und Richter, soweit nicht die Verwaltungskommission zuständig ist (§ 81 GOG);
-- d) über den Ausstand eines Gerichtspräsidenten und des Präsidenten eines Arbeitsgerichts oder seines Stellvertreters sowie von Bezirksrichtern, wenn die Mehrheit der Richter betroffen ist (§ 7 Abs. 1 lit. c ZPO, § 43 Abs. 3 Ziff. 3 StPO);
+- d) \* …
 - e) über die Übertragung eines Geschäfts auf ein anderes Bezirksgericht (§ 39 GOG);
-- f) über Aufsichtsbeschwerden, insbesondere wegen Rechtsverweigerung, Rechtsverzögerung und Amtspflichtverletzung;
+- f) \* über Aufsichtsbeschwerden, insbesondere wegen Amtspflichtverletzung;
 - g) über Kostenbeschwerden gemäss § 94 Abs. 1 GOG.
 
 <sup>2</sup> Der Präsident der Inspektionskommission regelt die Vertretung verhinderter Gerichtspräsidenten, Richter und Gerichtsschreiber eines Bezirksgerichts, soweit das Obergericht dafür zuständig ist (§§ 28 Abs. 2, 29 Abs. 1, 38 und 42 Abs. 1 GOG).
 
-###### § 34 c) Schiedsgerichtssachen
+###### § 34 c) Mitteilungen an die Inspektionskommission \*
 
-<sup>1</sup> Die Inspektionskommission entscheidet mit drei Richtern über die Ablehnung und Abberufung von Schiedsrichtern und über Beschwerden gegen ein Schiedsgericht wegen Rechtsverzögerung sowie über die Wiederholung von Prozesshandlungen eines Schiedsgerichts (§ 420 Abs. 1 ZPO; Art. 3 lit. b, 17 und 23 Abs. 3 des Konkordates über die Schiedsgerichtsbarkeit).
+<sup>1</sup> Das Obergericht stellt der Inspektionskommission nach Rechtskraft zu: \*
 
-<sup>2</sup> Der Präsident der Inspektionskommission ernennt nötigenfalls die erforderlichen Schiedsrichter, sorgt für die Ersetzung abberufener und abgelehnter Schiedsrichter und ist für die Verlängerung der Amtsdauer der Schiedsrichter zuständig (§ 420 Abs. 1 ZPO; Art. 3 lit. a, b und c des Konkordates über die Schiedsgerichtsbarkeit).
+- a) \* Beschwerdeentscheide in Rechtsverzögerungssachen;
+- b) \* gutheissende Entscheide über den Ausstand eines Bezirksgerichts oder gutheissende Beschwerdeentscheide über den Ausstand einer Bezirksgerichtspräsidentin beziehungsweise eines Bezirksgerichtspräsidenten.
+
+<sup>2</sup> … \*
 
 ## 1.12. Die Verwaltungskommission
 
@@ -224,16 +225,16 @@ besetzt.
 
 <sup>2</sup> Sie entscheidet
 
-- a) über den Ausstand des Präsidenten oder des Vizepräsidenten des Handelsgerichts oder eines ihrer Stellvertreter (§ 403 lit. a ZPO) sowie von Oberrichtern, wenn die Mehrzahl einer Kammer oder Kommission betroffen ist (§ 7 Abs. 1 lit. c ZPO, § 43 Abs. 3 Ziff. 3 StPO);
+- a) \* …
 - b) über die Entbindung der Oberrichter sowie der Gerichtsschreiber und des Kanzleipersonals des Obergerichts vom Amtsgeheimnis (§ 17 GOG, Art. 320 Ziff. 2 StGB);
-- c) im Streitfall, ob eine Zivilprozesssache vorliegt (§ 9 Abs. 2 ZPO);
+- c) \* …
 - d) über den Ausschluss von Gerichtsberichterstattern (§ 15 Abs. 3 GOG);
 - e) über Beschwerden gegen Entscheide eines Bezirksgerichts, die auf Einstellung im Amt oder Amtsenthebung lauten (§ 74 Abs. 3 GOG);
 - f) über Zuständigkeitsstreitigkeiten zwischen Kammern und Kommissionen.
 
 <sup>3</sup> Sie ist insbesondere zuständig für
 
-- a) den Erlass des Reglements über die Abwesenheit der Anwälte (§ 89 Abs. 3 ZPO);
+- a) \* …
 - b) den Erlass des Reglements über die Verteilung der Geschäfte (§ 51 Abs. 2 GOG), das der Justizkommission des Grossen Rates zur Kenntnisnahme zuzustellen ist;
 - c) die Bestimmung der Anzahl Zivil- und Strafkammern;
 - d) die Zuweisung der Richter zu den Kammern und Kommissionen;
@@ -246,10 +247,10 @@ besetzt.
 - l) \* die Aufsicht über das Personal (§ 67 GOG);
 - m) den Erlass von verbindlichen Weisungen für die Geschäftsführung der richterlichen Behörden (§ 78 GOG);
 - n) \* die vorübergehende Einstellung im Amt sowie die Amtsenthebung von Gerichtspräsidenten und Richtern (§ 81 GOG);
-- o) die Berichterstattung an den Grossen Rat über den Gang der Rechtspflege (§ 83 GOG);
+- o) \* die Berichterstattung an den Grossen Rat über den Gang der Rechtspflege (§ 83 GOG);
 - p) die Erstellung des Voranschlages aller richterlichen Behörden und der Konkursämter (§ 88 GOG);
 - q) die Prüfung der vom Rechnungsführer vorgelegten Jahresrechnungen (§ 92 Abs. 1 GOG);
-- r) die Wahl der Mitglieder und der Ersatzmitglieder der Anwaltskommission auf eine Amtsdauer von vier Jahren (§ 3 des Anwaltsgesetzes [AnwG] vom 18. Dezember 1984[^9]);
+- r) \* die Wahl der Mitglieder und der Ersatzmitglieder der Anwaltskommission auf eine Amtsdauer von vier Jahren (§ 3 des Anwaltsgesetzes [AnwG] vom 18. Dezember 1984[^7]);
 - s) die regelmässige Veröffentlichung der wichtigsten Entscheide in der Sammlung der aargauischen Gerichts- und Verwaltungsentscheide;
 - t) \* die Festlegung der Aufgaben und Zuständigkeiten der Anstellungsbehörden für sämtliches Personal der Gerichte.
 
@@ -267,11 +268,7 @@ besetzt.
 
 # 2. Das Handelsgericht
 
-###### § 38 Stellvertreter des Präsidenten und des Vizepräsidenten
-
-<sup>1</sup> Die Organisation des Handelsgerichts richtet sich nach den §§ 397 ff. ZPO.
-
-<sup>2</sup> Dem Handelsgericht gehören vier Ersatzrichter als Stellvertreter des Präsidenten und des Vizepräsidenten an (§ 398 Abs. 2 ZPO). \*
+###### § 38 \* …
 
 # 3. Das Versicherungsgericht
 
@@ -337,7 +334,7 @@ besetzt.
 
 ###### § 52 a) Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Rechtspflege in Sozialversicherungssachen vom 22. Dezember 1964[^10] wird wie folgt geändert:
+<sup>1</sup> Die Verordnung über die Rechtspflege in Sozialversicherungssachen vom 22. Dezember 1964[^8] wird wie folgt geändert:
 
 *§2*
 
@@ -351,14 +348,14 @@ besetzt.
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Dekretes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere
 
-- a) das Reglement über die Geschäftsverteilung beim Obergericht vom 30. Mai 1972[^11],
-- b) das Dekret über die Festsetzung der Zahl der Richter und Ersatzrichter des Verwaltungsgerichts vom 16. Januar 1973[^12],
-- c) das Reglement über die Bildung von Kammern und die Geschäftsverteilung beim Verwaltungsgericht vom 7. Juni 1977[^13],
-- d) das Dekret über die Festsetzung der Zahl der Mitglieder und Ersatzmitglieder des Obergerichts vom 10. Juni 1986[^14].
+- a) das Reglement über die Geschäftsverteilung beim Obergericht vom 30. Mai 1972[^9],
+- b) das Dekret über die Festsetzung der Zahl der Richter und Ersatzrichter des Verwaltungsgerichts vom 16. Januar 1973[^10],
+- c) das Reglement über die Bildung von Kammern und die Geschäftsverteilung beim Verwaltungsgericht vom 7. Juni 1977[^11],
+- d) das Dekret über die Festsetzung der Zahl der Mitglieder und Ersatzmitglieder des Obergerichts vom 10. Juni 1986[^12].
 
 ###### § 53a \* b<sup>bis</sup>) Übergangsbestimmung
 
-<sup>1</sup> Für die Amtsperiode 2005/2009 finden Ergänzungswahlen statt.
+<sup>1</sup> Für die laufende Amtsperiode finden Ergänzungswahlen statt. \*
 
 ###### § 54 c) Inkrafttreten
 
@@ -374,7 +371,7 @@ Staatsschreiber
 
 i.V. Salm
 
-*Inkrafttreten: 1. Januar 1988*[^15]
+*Inkrafttreten: 1. Januar 1988*[^13]
 
 Bd. 12 S. 433
 
@@ -427,14 +424,36 @@ Bd. 12 S. 433
 | 14.11.2006 | 01.01.2007 | § 25 Abs. 1 | geändert | 2006 S. 254 |
 | 17.06.2008 | 25.08.2008 | § 1 Abs. 1 | geändert | 2008 S. 282 |
 | 17.06.2008 | 25.08.2008 | § 53a | eingefügt | 2008 S. 282 |
+| 23.03.2010 | 01.01.2011 | Ingress | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 1 Abs. 1 | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 18 Abs. 1 | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 18 Abs. 2 | aufgehoben | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 27 Abs. 1 | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 33 Abs. 1 | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 33 Abs. 1, lit. d) | aufgehoben | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 33 Abs. 1, lit. f) | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 34 | Titel geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 34 Abs. 1 | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 34 Abs. 1, lit. a) | eingefügt | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 34 Abs. 1, lit. b) | eingefügt | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 34 Abs. 2 | aufgehoben | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 36 Abs. 2, lit. a) | aufgehoben | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 36 Abs. 2, lit. c) | aufgehoben | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 36 Abs. 3, lit. a) | aufgehoben | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 36 Abs. 3, lit. o) | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 36 Abs. 3, lit. r) | geändert | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 38 | aufgehoben | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 53a Abs. 1 | geändert | 2010/5-08 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.06.1987 | 01.01.1988 | Erstfassung | Bd. 12 S. 433 |
+| Ingress | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 | § 1 | 26.03.1996 | 11.05.1996 | totalrevidiert | 1996 S. 76 |
 | § 1 Abs. 1 | 17.06.2008 | 25.08.2008 | geändert | 2008 S. 282 |
+| § 1 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 | § 2 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
 | § 3 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
 | § 4 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
@@ -450,18 +469,35 @@ Bd. 12 S. 433
 | § 15 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 366 |
 | § 16 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 366 |
 | § 18 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
+| § 18 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
+| § 18 Abs. 2 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 19 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 366 |
 | § 20 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 366 |
 | § 25 Abs. 1 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 254 |
+| § 27 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 | § 30 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 366 |
 | § 31 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 366 |
+| § 33 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 | § 33 Abs. 1, lit. c) | 27.03.2001 | 01.04.2001 | geändert | 2001 S. 133 |
+| § 33 Abs. 1, lit. d) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
+| § 33 Abs. 1, lit. f) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
+| § 34 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-08 |
+| § 34 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
+| § 34 Abs. 1, lit. a) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-08 |
+| § 34 Abs. 1, lit. b) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-08 |
+| § 34 Abs. 2 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 35 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
 | § 36 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
+| § 36 Abs. 2, lit. a) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
+| § 36 Abs. 2, lit. c) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
+| § 36 Abs. 3, lit. a) | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 36 Abs. 3, lit. l) | 27.03.2001 | 01.04.2001 | geändert | 2001 S. 133 |
 | § 36 Abs. 3, lit. n) | 27.03.2001 | 01.04.2001 | geändert | 2001 S. 133 |
+| § 36 Abs. 3, lit. o) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
+| § 36 Abs. 3, lit. r) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 | § 36 Abs. 3, lit. t) | 27.03.2001 | 01.04.2001 | eingefügt | 2001 S. 133 |
 | § 37 Abs. 3 | 11.11.1997 | 01.03.1998 | geändert | 1997 S. 366 |
+| § 38 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 38 Abs. 2 | 11.11.1997 | 01.03.1998 | geändert | 1997 S. 366 |
 | § 39 | 11.11.1997 | 01.03.1998 | totalrevidiert | 1997 S. 366 |
 | § 41 Abs. 1 | 18.03.1997 | 01.04.1997 | geändert | 1997 S. 87 |
@@ -477,19 +513,18 @@ Bd. 12 S. 433
 | § 50 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 366 |
 | § 51 | 11.11.1997 | 01.03.1998 | aufgehoben | 1997 S. 366 |
 | § 53a | 17.06.2008 | 25.08.2008 | eingefügt | 2008 S. 282 |
+| § 53a Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 
 [^1]: SAR 155.100
-[^2]: SAR 221.100
-[^3]: AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
-[^4]: SR 732.44
-[^5]: Heute: Dekret über die Jugendstrafrechtspflege vom 27. Oktober 1959 (SAR 251.130).
-[^6]: SR 311.0
-[^7]: SAR 210.100
-[^8]: SAR 231.100
-[^9]: SAR 291.100
-[^10]: SAR 271.131
-[^11]: AGS Bd. 8 S. 285
-[^12]: AGS Bd. 8 S. 484
-[^13]: AGS Bd. 10 S. 67
-[^14]: AGS Bd. 12 S. 63
-[^15]: RRB vom 23. November 1987 (AGS Bd. 12 S. 401).
+[^2]: SAR 221.200
+[^3]: Heute: Dekret über die Jugendstrafrechtspflege vom 27. Oktober 1959 (SAR 251.130).
+[^4]: SR 311.0
+[^5]: SAR 210.100
+[^6]: SAR 231.100
+[^7]: SAR 291.100
+[^8]: SAR 271.131
+[^9]: AGS Bd. 8 S. 285
+[^10]: AGS Bd. 8 S. 484
+[^11]: AGS Bd. 10 S. 67
+[^12]: AGS Bd. 12 S. 63
+[^13]: RRB vom 23. November 1987 (AGS Bd. 12 S. 401).
