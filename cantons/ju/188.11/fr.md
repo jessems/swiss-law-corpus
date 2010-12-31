@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.11"
 title: "Loi concernant la profession d'avocat"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/50161/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9476"
 format: "pdf"
 ---
@@ -627,8 +627,8 @@ Les dispositions du Code de procédure administrative6) sont applicables
 pour le surplus.
 Emoluments
 
-Art. 40 Le Gouvernement fixe le tarif des émoluments perçus par le Tribunal
-cantonal, la Chambre des avocats et la commission des examens d'avocat.
+Art. 40 Les émoluments perçus en application de la présente loi sont fixés
+par la législation sur les émoluments.17)
 CHAPITRE VI : Honoraires
 
 Tarif
@@ -732,6 +732,9 @@ administrative, en vigueur depuis le 1er septembre 2009
 16)
 Nouvelle teneur selon le ch. XII de la loi du 1er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+17)
+Nouvelle teneur selon le ch. V de la loi du 24 mars 2010 modifiant des actes législatifs liés
+à la révision de la législation sur les émoluments, en vigueur depuis le 1er janvier 2011
 2)
 
 14
