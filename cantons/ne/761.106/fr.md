@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.106"
 title: "Arrêté concernant les accès aux voies publiques ouvertes à la circulation"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56645/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10705"
 format: "pdf"
 ---
@@ -19,11 +19,13 @@ concernant les accès aux voies publiques
 ouvertes à la circulation
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions, du 12 février 19571);
-vu la loi sur les routes et voies publiques, du 21 août 18492);
+2)
+vu la loi sur les routes et voies publiques, du 21 août 1849 ;
 sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
@@ -35,7 +37,8 @@ pour fixer les accès aux voies publiques ouvertes à la circulation automobile.
 2
 
 Le département fixe les endroits où les accès aux routes de grand transit, au
-sens de l'Ordonnance concernant les routes de grand transit, du 6 juin 19834),
+4)
+sens de l'Ordonnance concernant les routes de grand transit, du 6 juin 1983 ,
 peuvent être autorisés.
 3
 
@@ -54,7 +57,8 @@ Etendue
 
 Art. 2 Les mesures prises aux termes de l'article premier s'étendent à toutes
 les routes où il est nécessaires de favoriser la circulation longitudinale au
-détriment de la circulation transversale et de préserver la sécurité des usagers.
+détriment de la circulation transversale et de préserver la sécurité des
+usagers.
 
 Autorisation
 
@@ -111,7 +115,12 @@ la gestion du territoire avec son préavis et, le cas échéant, avec son
 assentiment si l'accès entraîne une modification du domaine public communal.
 Exception
 
-Art. 67) 1Le Conseil d'Etat peut dispenser de l'autorisation du Département de
+7)
+
+1
+
+Art. 6
+Le Conseil d'Etat peut dispenser de l'autorisation du Département de
 la gestion du territoire les Conseils communaux qui disposent de moyens de
 contrôle suffisants en technique de circulation. Dans ce cas, l'autorisation
 d'accès est accordée par le Conseil communal.
@@ -123,7 +132,9 @@ charge d'une manière sensible une route cantonale à proximité.
 Permis de
 construire
 
-Art. 7 1L'autorisation d'accès est indispensable pour obtenir le permis de
+1
+
+Art. 7 L'autorisation d'accès est indispensable pour obtenir le permis de
 construire. Si celui-ci est refusé, l'autorisation d'accès devient caduque.
 2
 
@@ -139,8 +150,8 @@ Recours
 
 Art. 98) Les décisions rendues par les autorités communales (art. 6) en
 application du présent arrêté peuvent faire l'objet de recours au Département
-de la gestion du territoire, puis au Tribunal administratif, conformément à la loi
-sur la procédure et la juridiction administratives.
+de la gestion du territoire, puis au Tribunal cantonal, conformément à la loi sur
+la procédure et la juridiction administratives.
 
 Pénalités
 
@@ -158,7 +169,9 @@ circulation automobile, du 2 août 197410), est abrogé.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 8)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 9)
 RSN 720.0
 10)
