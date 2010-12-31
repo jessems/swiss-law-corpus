@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Tierseuchen"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/27130/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/27132/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
@@ -19,15 +19,15 @@ d’application de la législation fédérale sur les épizooties
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 1er juillet 1966 sur les mesures à prendre pour
 combattre les épizooties (ci-après : loi sur les épizooties) ;
-Vu l’ordonnance fédérale d’exécution du 15 décembre 1967 relative à la
-loi fédérale sur les mesures à prendre pour combattre les épizooties du 1 er
+Vu l’ordonnance fédérale d’exécution du 15 décembre 1967 relative à la loi
+fédérale sur les mesures à prendre pour combattre les épizooties du 1er
 juillet 1966 (ci-après : ordonnance fédérale) ;
 Vu la loi cantonale du 14 mai 1964 sur l’assurance contre la mortalité des
 espèces bovine et porcine ;
 Considérant :
 Suivant l’article 62.3 de l’ordonnance fédérale, les cantons sont tenus
-d’édicter les dispositions nécessaires pour la mise en application de la loi
-et de l’ordonnance fédérales précitées ;
+d’édicter les dispositions nécessaires pour la mise en application de la loi et
+de l’ordonnance fédérales précitées ;
 Sur la proposition de la Direction des affaires militaires, de l’agriculture,
 des forêts et des vignes, ainsi que de la Direction de la police et de la santé
 publique.
@@ -38,6 +38,8 @@ I. Autorités cantonales
 Art. 1
 Le Conseil d’Etat, par la Direction des institutions, de l’agriculture et des
 forêts (ci-après : la Direction), exerce la haute surveillance en matière de
+lutte contre les épizooties et de trafic d’animaux, de produits animaux et
+d’autres objets, au sens de la législation fédérale sur les épizooties.
 
 1
 
@@ -45,8 +47,6 @@ Epizooties – A
 
 914.10.11
 
-lutte contre les épizooties et de trafic d’animaux, de produits animaux et
-d’autres objets, au sens de la législation fédérale sur les épizooties.
 Art. 2
 Les organes d’exécution sont :
 a) le Service vétérinaire et le vétérinaire cantonal en ce qui concerne la
@@ -74,25 +74,25 @@ III. Vétérinaires officiels
 Art. 6
 Les vétérinaires officiels et leurs suppléants sont nommés par le Conseil
 d’Etat et sont placés sous la surveillance du vétérinaire cantonal.
+Art. 7
+1 Chaque vétérinaire officiel se voit confier un cercle d’activité. Le nombre
 
+et l’étendue des cercles d’activité sont définis dans une ordonnance
+particulière.
+2 Les tâches des vétérinaires officiels sont celles qui ressortent de la
+législation fédérale sur les épizooties.
 2
 
 Epizooties – A
 
 914.10.11
 
-Art. 7
-1 Chaque vétérinaire officiel se voit confier un cercle d’activité. Le nombre
-et l’étendue des cercles d’activité sont définis dans une ordonnance
-particulière.
-2 Les tâches des vétérinaires officiels sont celles qui ressortent de la
-législation fédérale sur les épizooties.
 3 Les vétérinaires officiels exécutent en outre les mandats qui leur sont
+
 confiés par le Service vétérinaire dans le domaine :
 a) de la protection des animaux ;
-b) de la surveillance du relevé des antibiotiques administrés
-conformément à l’article 160 al. 8 de la loi fédérale du 29 avril 1998
-sur l’agriculture.
+b) de la surveillance du relevé des antibiotiques administrés conformément
+à l’article 160 al. 8 de la loi fédérale du 29 avril 1998 sur l’agriculture.
 IV. Inspecteurs du bétail
 Art. 8 à 10
 ...
@@ -101,15 +101,20 @@ Art. 11
 1 Le territoire du canton est divisé en cercles d’inspection des ruchers ; le
 
 nombre et la délimitation de ces cercles sont arrêtés par le Conseil d’Etat.
-2 Les inspecteurs des ruchers et leurs suppléants sont nommés par le
+Les inspecteurs des ruchers et leurs suppléants sont nommés par le
 Conseil d’Etat sur proposition de la Fédération cantonale d’apiculture.
-Leurs tâches sont celles qui ressortent de la législation fédérale ainsi que
-de leur cahier des charges.
+Leurs tâches sont celles qui ressortent de la législation fédérale ainsi que de
+leur cahier des charges.
 3 ...
 4 Les inspecteurs des ruchers sont indemnisés par l’Etablissement
 d’assurance des animaux de rente.
+2
+
 VI. Destruction des cadavres
 Art. 12 et 13
+...
+VII. Professions para-vétérinaires
+Art. 14
 ...
 
 3
@@ -118,9 +123,6 @@ Epizooties – A
 
 914.10.11
 
-VII. Professions para-vétérinaires
-Art. 14
-...
 Trafic d’animaux, de produits d’animaux et d’autres objets
 VIII. Identification
 Art. 15
@@ -131,9 +133,9 @@ Art. 16 à 19
 ...
 X. Transport d’animaux
 Art. 20
-La Police cantonale exerce, à l’occasion des contrôles routiers ordinaires,
-la surveillance du transport des animaux au sens de l’ordonnance fédérale
-sur les épizooties.
+La Police cantonale exerce, à l’occasion des contrôles routiers ordinaires, la
+surveillance du transport des animaux au sens de l’ordonnance fédérale sur
+les épizooties.
 XI. Foires, marchés, expositions de bétail et autres manifestations
 Art. 21
 ...
@@ -142,22 +144,23 @@ XII. Transhumance
 Art. 22
 ...
 
+XIII. Viandes et déchets destinés à l’affouragement
+Art. 23
+...
+
 4
 
 Epizooties – A
 
 914.10.11
 
-XIII. Viandes et déchets destinés à l’affouragement
-Art. 23
-...
 XIV. Indemnités pour pertes de bétail
 Art. 24
 ...
 XV. Dispositions pénales et voies de recours
 Art. 25
-La poursuite et le jugement des infractions à la législation sur la lutte
-contre les épizooties ont lieu conformément au code de procédure pénale.
+La poursuite et le jugement des infractions à la législation sur la lutte contre
+les épizooties ont lieu conformément à la loi sur la justice.
 Art. 26
 Les décisions prises en application du présent arrêté sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
@@ -171,13 +174,7 @@ après avoir été approuvé par le Conseil fédéral.
 Art. 29
 ...
 
-5
-
-Epizooties – A
-
-914.10.11
-
 Approbation
 Cet arrêté a été approuvé par le Conseil fédéral le 17.5.1971.
 
-6
+5
