@@ -3,147 +3,122 @@ jurisdiction: "NW"
 number: "741.3"
 title: "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/64276/de"
+version: "2011-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/741.3/versions/734/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12305"
-format: "pdf"
+format: "lexwork"
 ---
 
-741.3 Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (Ergänzungsleistungsgesetz)
-vom 24. Oktober 2007 1
+741.3
+
+Einführungsgesetz<br>zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
+
+(Ergänzungsleistungsgesetz, kELG)
+
+vom 24.10.2007 (Stand 01.01.2011)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 2006 über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) 2 ,
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^1],
+
 beschliesst:
-I.
 
-ERGÄNZUNGSLEISTUNGEN
+# 1 Ergänzungsleistungen
 
-Art. 1
+###### Art. 1 Grundsatz
 
-Grundsatz
+<sup>1</sup> Die Gewährung von Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung und den Bestimmungen dieses Gesetzes.
 
-Die Gewährung von Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung und den Bestimmungen dieses
-Gesetzes.
-Art. 2
+###### Art. 2 Jährliche Ergänzungsleistungen 1. Bewertung von Liegenschaften
 
-Jährliche Ergänzungsleistungen
-1. Bewertung von Liegenschaften
+<sup>1</sup> Für die Bewertung von Liegenschaften werden die für die interkantonale Steuerausscheidung massgebenden Repartitionswerte verwendet, sofern das Bundesrecht nicht zwingend die Anwendung anderer Werte verlangt.
 
-Für die Bewertung von Liegenschaften werden die für die interkantonale Steuerausscheidung massgebenden
-Repartitionswerte verwendet, sofern das Bundesrecht nicht zwingend die Anwendung anderer Werte verlangt.
-Art. 3
+###### Art. 3 2. Vermögensverzehr
 
-2. Vermögensverzehr
+<sup>1</sup> Die Anrechnung des Vermögens als Einnahme richtet sich nach Art. 11 Abs. 1 lit. c ELG.
 
-1 Die Anrechnung des Vermögens als Einnahme richtet sich nach Art. 11 Abs. 1 lit. c ELG.
-2 Bei Altersrentnerinnen und Altersrentnern, die in einem Heim oder Spital leben, wird das Vermögen, das den
-bundesrechtlichen Freibetrag übersteigt, zu einem Fünftel als Einnahme angerechnet.
-3 Bei den übrigen Personen, die in einem Heim oder Spital leben, wird das Vermögen, das den bundesrechtlichen
-Freibetrag übersteigt, zu einem Fünfzehntel als Einnahme angerechnet.
+<sup>2</sup> Bei Altersrentnerinnen und Altersrentnern, die in einem Heim oder Spital leben, wird das Vermögen, das den bundesrechtlichen Freibetrag übersteigt, zu einem Fünftel als Einnahme angerechnet.
 
-Art. 4
+<sup>3</sup> Bei den übrigen Personen, die in einem Heim oder Spital leben, wird das Vermögen, das den bundesrechtlichen Freibetrag übersteigt, zu einem Fünfzehntel als Einnahme angerechnet.
 
-3. Begrenzung der anrechenbaren Heim- oder Spitalkosten
+###### Art. 4 3. Begrenzung der anrechenbaren Heim- oder Spitalkosten
 
-Die anrechenbaren Kosten bei Aufenthalt in einem Heim oder Spital werden bezogen auf den Betrag für den
-allgemeinen Lebensbedarf für alleinstehende Personen gemäss Art. 10 Abs. 1 lit. a ELG begrenzt auf höchstens:
-1.
+<sup>1</sup> Die anrechenbaren Kosten bei Aufenthalt in einem Heim oder Spital werden bezogen auf den Betrag für den allgemeinen Lebensbedarf für alleinstehende Personen gemäss Art. 10 Abs. 1 lit. a ELG begrenzt auf höchstens:
 
-190 Prozent bei Heimaufenthalt;
+- 1. 190 Prozent bei Heimaufenthalt;
+- 2. \* 500 Prozent bei Aufenthalt in einem vom Kanton anerkannten Spital;
+- 2a. \* den vom Regierungsrat je Kalenderjahr festgelegten Prozentsatz von höchstens 700 Prozent bei Aufenthalt in einem vom Kanton anerkannten Pflegeheim;
+- 3. 250 Prozent für Menschen mit Behinderung bei Aufenthalt in einem Wohnheim.
 
-2.
+###### Art. 5 4. Betrag für persönliche Auslagen
 
-500 Prozent bei Aufenthalt in einem vom Kanton anerkannten Pflegeheim oder Spital;
+<sup>1</sup> Als Betrag für persönliche Auslagen von in einem Heim oder Spital lebenden Personen werden folgende Anteile des Betrages für den allgemeinen Lebensbedarf für alleinstehende Personen gemäss Art. 10 Abs. 1 lit. a ELG berücksichtigt:
 
-3.
+- 1. allgemein 27 Prozent;
+- 2. für Pflegebedürftige 22 Prozent.
 
-250 Prozent für Menschen mit Behinderung bei Aufenthalt in einem Wohnheim.
+<sup>2</sup> Eine Pflegebedürftigkeit liegt vor, wenn die Voraussetzungen gemäss der kantonalen Sozialhilfegesetzgebung sinngemäss erfüllt sind.
 
-Art. 5
+###### Art. 6 Krankheits- und Behinderungskosten
 
-4. Betrag für persönliche Auslagen
+<sup>1</sup> Der Regierungsrat bezeichnet in der Vollzugsverordnung die Krankheits- und Behinderungskosten gemäss Art. 14 Abs. 1 ELG, die vergütet werden, sofern sie nicht durch Versicherungen oder Dritte übernommen werden.
 
-1 Als Betrag für persönliche Auslagen von in einem Heim oder Spital lebenden Personen werden folgende Anteile des
-Betrages für den allgemeinen Lebensbedarf für alleinstehende Personen gemäss Art. 10 Abs. 1 lit. a ELG berücksichtigt:
+<sup>2</sup> Die Krankheits- und Behinderungskosten werden im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung vergütet. Die Ausgleichskasse kann dies im Einzelfall durch Fachstellen abklären lassen. Leistungen, die von Sozialversicherungen vergütet werden, gelten als wirtschaftlich und zweckmässig.
 
-1.
+<sup>3</sup> Die Kostenvergütung ist auf die bundesrechtlichen Mindestbeträge gemäss Art. 14 Abs. 3–5 ELG begrenzt.
 
-allgemein 27 Prozent;
+###### Art. 7 Finanzierung
 
-2.
+<sup>1</sup> Die dem Kanton zufallenden Anteile der Leistungen gemäss Art. 13 ELG sowie die Kosten gemäss Art. 16 ELG werden vom Kanton getragen.
 
-für Pflegebedürftige 22 Prozent.
+# 2 Organisation
 
-2 Eine Pflegebedürftigkeit liegt vor, wenn die Voraussetzungen gemäss der kantonalen Sozialhilfegesetzgebung
-sinngemäss erfüllt sind.
+###### Art. 8 Durchführung
 
-Art. 6
+<sup>1</sup> Die Ausgleichskasse Nidwalden ist zuständig für die Durchführung der Bestimmungen über die Ergänzungsleistungen.
 
-Krankheits- und Behinderungskosten
+<sup>2</sup> Sie kann zur Bekämpfung eines ungerechtfertigten Leistungsbezugs spezialisierte Fachpersonen beiziehen.
 
-1 Der Regierungsrat bezeichnet in der Vollzugsverordnung die Krankheits- und Behinderungskosten gemäss Art. 14
-Abs. 1 ELG, die vergütet werden, sofern sie nicht durch Versicherungen oder Dritte übernommen werden.
-2 Die Krankheits- und Behinderungskosten werden im Rahmen einer wirtschaftlichen und zweckmässigen
-Leistungserbringung vergütet. Die Ausgleichskasse kann dies im Einzelfall durch Fachstellen abklären lassen.
-Leistungen, die von Sozialversicherungen vergütet werden, gelten als wirtschaftlich und zweckmässig.
-3 Die Kostenvergütung ist auf die bundesrechtlichen Mindestbeträge gemäss Art. 14 Abs. 3–5 ELG begrenzt.
+###### Art. 9 Verwaltungskosten
 
-Art. 7
+<sup>1</sup> Die nach Abzug des Bundesbeitrages verbleibenden Verwaltungskosten gehen zu Lasten des Kantons.
 
-Finanzierung
+# 3 Schlussbestimmungen
 
-Die dem Kanton zufallenden Anteile der Leistungen gemäss Art. 13 ELG sowie die Kosten gemäss Art. 16 ELG werden
-vom Kanton getragen.
-II.
+###### Art. 10 Vollzug
 
-ORGANISATION
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Art. 8
+###### Art. 11 Aufhebung bisherigen Rechts
 
-Durchführung
+<sup>1</sup> Das Gesetz vom 6. Mai 1998 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^2] wird aufgehoben.
 
-1 Die Ausgleichskasse Nidwalden ist zuständig für die Durchführung der Bestimmungen über die
-Ergänzungsleistungen.
-2 Sie kann zur Bekämpfung eines ungerechtfertigten Leistungsbezugs spezialisierte Fachpersonen beiziehen.
+###### Art. 12 Inkrafttreten
 
-Art. 9
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Verwaltungskosten
+<sup>2</sup> Der Regierungsrat legt unter Vorbehalt der Genehmigung durch den Bund den Zeitpunkt des Inkrafttretens fest[^3].
 
-Die nach Abzug des Bundesbeitrages verbleibenden Verwaltungskosten gehen zu Lasten des Kantons.
-III.
+A 2007, 1742; A 2008, 92
 
-SCHLUSSBESTIMMUNGEN
+# Änderungstabelle - Nach Beschluss
 
-Art. 10
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.10.2007 | 01.01.2008 | Erlass | Erstfassung | A 2007, 1742; A 2008, 92 |
+| 09.06.2010 | 01.01.2011 | Erlasstitel | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 4 Abs. 1, 2. | geändert | A 2010, 1093, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 4 Abs. 1, 2a. | eingefügt | A 2010, 1093, 1575 |
 
-Vollzug
+# Änderungstabelle - Nach Artikel
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 11
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.10.2007 | 01.01.2008 | Erstfassung | A 2007, 1742; A 2008, 92 |
+| Erlasstitel | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 4 Abs. 1, 2. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 4 Abs. 1, 2a. | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
 
-Aufhebung bisherigen Rechts
-
-Das Gesetz vom 6. Mai 1998 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 3
-wird aufgehoben.
-Art. 12
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt unter Vorbehalt der Genehmigung durch den Bund den Zeitpunkt des Inkrafttretens fest.
-
-Endnoten
-1
-
-A 2007, 1742, A 2008, 92; vom Bund genehmigt am 27. November 2007; in Kraft seit 1. Januar 2008
-
-2
-
-SR 831.30
-
-3
-
-A 1998, 831, 1530
+[^1]: SR 831.30
+[^2]: A 1998, 831, 1530
+[^3]: Vom Bund genehmigt am 27. November 2007; in Kraft seit 1. Januar 2008
