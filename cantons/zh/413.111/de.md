@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "413.111"
-title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen an Mittel- und Berufsschulen"
+title: "Mittel- und Berufsschullehrerverordnung"
 lang: "de"
-version: "1999-08-01"
-source: "https://zh.odat.ch/cc/413.111-063.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/413.111-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über das Anstellungsverhältnis der Lehrpersonen an Mittel- und Berufsschulen (Mittel- und Berufsschullehrerverordnung)
+Mittel- und Berufsschullehrerverordnung (MBVO)[^1]
 
-(vom 7. April 1999)[^1]
+(vom 7. April 1999)[^2]
 
 Der Regierungsrat beschliesst:
 
@@ -20,11 +20,11 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Geltungsbereich
 
-Diese Verordnung regelt den Vollzug des Personalgesetzes[^2] für die Lehrpersonen der kantonalen Mittel- und Berufsschulen sowie der Lehrwerkstätten.
+Diese Verordnung regelt den Vollzug des Personalgesetzes[^3] für die Lehrpersonen der kantonalen Mittel- und Berufsschulen sowie der Lehrwerkstätten.
 
 ###### § 2 Anwendbarkeit des allgemeinen Personalrechts
 
-Soweit diese Verordnung nichts anderes bestimmt, gelten die Personalverordnung[^3] und die Vollzugsverordnung[^4] zum Personalgesetz[^2].
+Soweit diese Verordnung nichts anderes bestimmt, gelten die Personalverordnung[^4] und die Vollzugsverordnung[^5] zum Personalgesetz[^3].
 
 # II. Arbeitsverhältnis
 
@@ -56,21 +56,32 @@ Der Regierungsrat regelt das Arbeitsverhältnis der Lehrpersonen an Hauswirtscha
 
 # III. Lohn
 
-###### § 6 Einreihung und Lohnklassen
+###### § 6[^1] Lohnklassen und -stufen
 
-<sup>1</sup> Die Einreihung der Lehrpersonen in die Lohnklassen erfolgt gemäss dem Anhang zu dieser Verordnung.
+<sup>1</sup> Der Einreihungsplan für die Entlöhnung der Lehrpersonen weist sechs Lohnklassen auf.
 
-<sup>2</sup> Für jede Lohnklasse bestehen 19 Stufen.
+<sup>2</sup> In jeder Lohnklasse bestehen 27 Lohnstufen.
 
-###### § 7 Anfangslohn und Anrechnung von Dienstjahren
+<sup>3</sup> Die Lohnstufe 3 einer Lohnklasse bildet das Lohnminimum, die Lohnstufe 23 das erste und die Lohnstufe 27 das zweite Lohnmaximum. Bei den Lohnstufen 1 und 2 handelt es sich um Anlaufstufen.
 
-<sup>1</sup> Für die Anrechnung von Dienstjahren gelten entsprechend dem Beschäftigungsgrad folgende Grundsätze:
+<sup>4</sup> Die Lohnhöhe pro Lohnklasse und Lohnstufe ist in Teil B des Anhanges festgelegt.
 
-- a. Voll angerechnet wird der nach Abschluss der Fachausbildung an einer öffentlichen Mittel- oder Berufsschule des Kantons Zürich oder einer andern gleichwertigen Schule als Lehrperson geleistete Schuldienst.
+###### § 6a[^6] Einreihung
+
+Die Lehrpersonen werden gemäss Teil A des Anhangs in die Lohnklasse eingereiht.
+
+###### § 7[^1] Einstufung
+
+<sup>1</sup> Hat eine Lehrperson keine Unterrichts- und Berufserfahrung, wird sie in der Regel in der Lohnstufe 3 (Lohnminimum) eingestuft. Ist die Lehrperson in einer Anlaufstufe eingestuft worden, ist sie innerhalb von zwei Jahren in die Lohnstufe 3 zu führen.
+
+<sup>2</sup> Unterrichts- und andere Berufstätigkeit werden wie folgt angerechnet:
+
+- a. Voll angerechnet wird unabhängig vom tatsächlichen Beschäftigungsgrad der Schuldienst, den die Person nach Abschluss der Fachausbildung an einer öffentlichen Mittel- oder Berufsschule des Kantons Zürich oder einer andern gleichwertigen Schule als Lehrperson geleistet hat.
 - b. Angemessen angerechnet werden namentlich Unterricht auf einer unteren Schulstufe oder Assistenztätigkeit an Hochschulen, anderweitige Berufserfahrungen, die im unmittelbaren Zusammenhang mit der Unterrichtstätigkeit stehen, Erfahrungen in Erziehungs- und Betreuungsarbeit sowie die praktische Berufstätigkeit nach abgeschlossener Ausbildung in wissenschaftlichen, technischen, kaufmännischen oder künstlerischen Berufen.
-- c. Nicht anrechenbar sind Jahre, in denen kein Stufenaufstieg gewährt wurde.
 
-<sup>2</sup> Die Bildungsdirektion regelt die Einzelheiten.
+<sup>3</sup> Beim Wechsel der Schule oder beim Wiedereintritt an einer Mittel- und Berufsschule innert zwei Jahren wird die bisherige Einstufung übernommen. Bei einem späteren Wiedereintritt wird mindestens die bisherige Einstufung gewährt.
+
+<sup>4</sup> Die Bildungsdirektion regelt die Einzelheiten.
 
 ###### § 8 Erwerb eines Diploms
 
@@ -99,9 +110,7 @@ Nach dem Erwerb eines Diploms erfolgt auf Beginn des folgenden Monats die Umteil
 - ohne Fachabschluss: Lohnklasse 17, Stufe 3
 - mit Fachabschluss: an Berufsmittelschulen Lohnklasse 20, Stufe 3 an Berufsschulen Lohnklasse 19, Stufe 3
 
-###### § 11 Mitarbeiterbeurteilung
-
-Der Regierungsrat erlässt besondere Bestimmungen über Stufenaufstieg, Beförderung und Rückstufung.
+###### § 11[^7]
 
 # IV. Zulagen
 
@@ -139,7 +148,7 @@ Der Regierungsrat erlässt besondere Bestimmungen über Stufenaufstieg, Beförde
 
 <sup>5</sup> Die Schulkommission bzw. Aufsichtskommission kann in Härtefällen Ausnahmeregelungen treffen.
 
-<sup>6</sup> Die Überführung erfolgt auf Grund der bisher angerechneten Dienstjahre. Der heutige Besitzstand bezüglich des Lohns bleibt gewahrt, sofern keine Reduktion der Zusatzaufgaben gemäss § 4 Abs. 1 erfolgt.
+<sup>6</sup> Die Überführung erfolgt aufgrund der bisher angerechneten Dienstjahre. Der heutige Besitzstand bezüglich des Lohns bleibt gewahrt, sofern keine Reduktion der Zusatzaufgaben gemäss § 4 Abs. 1 erfolgt.
 
 ###### § 16 Dienstaltersgeschenk
 
@@ -147,23 +156,25 @@ Die Vollendung der für die Dienstaltersgeschenke der semesterweise ernannten Le
 
 ###### § 17 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Kantonsrat[^5] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Kantonsrat[^8] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
 
-<sup>2</sup> Für die Seminarien und das Technikum Winterthur Ingenieurschule bleibt die Mittelschullehrerverordnung vom 7. Dezember 1988[^6] und das Mittelschullehrerreglement vom 13. September 1989[^7] in Kraft. Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
+<sup>2</sup> Für die Seminarien und das Technikum Winterthur Ingenieurschule bleibt die Mittelschullehrerverordnung vom 7. Dezember 1988[^9] und das Mittelschullehrerreglement vom 13. September 1989[^10] in Kraft. Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 
-<sup>3</sup> Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986[^8] in Kraft.
+<sup>3</sup> Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 1986[^11] in Kraft.
 
 <sup>4</sup> Der Regierungsrat bestimmt den Zeitpunkt der Aufhebung der folgenden Erlasse:
 
-- a. Mittelschullehrerverordnung vom 7. Dezember 1988[^6],
-- b. Berufsschullehrerverordnung vom 1. Oktober 1986[^8],
-- c. Mittelschullehrerreglement vom 13. September 1989[^7].
+- a. Mittelschullehrerverordnung vom 7. Dezember 1988[^9],
+- b. Berufsschullehrerverordnung vom 1. Oktober 1986[^11],
+- c. Mittelschullehrerreglement vom 13. September 1989[^10].
 
 # Anhang zur Mittel- und Berufsschullehrerverordnung
 
 ## A. Einreihungsplan
 
-Folgende Lohnklassen der Personalverordnung (PVO)[^3] ergeben die Basis für den Jahresgrundlohn von Lehrpersonen am Mittelschulen, Berufsschulen und Berufsmittelschulen:
+(§ 6 a)[^1]
+
+Folgende Lohnklassen der Personalverordnung (PVO)[^4] ergeben die Basis für den Jahresgrundlohn von Lehrpersonen am Mittelschulen, Berufsschulen und Berufsmittelschulen:
 
 - I. Lehrpersonen gemäss § 3 Abs. 1 lit. a und b
 
@@ -190,34 +201,59 @@ Folgende Lohnklassen der Personalverordnung (PVO)[^3] ergeben die Basis für den
 - II. Lehrpersonen gemäss § 3 Abs. 1 lit. c Klasse 19
 - b. an Berufsschulen für Lehrpersonen mit Fachabschluss
   - für die Fächer Textverarbeitung und Bürokommunikation
-  - Instruktoren und Instruktorinnen für die praktische Ausbildung an Lehrwerkstätten
-  - Turnlehrer I Klasse 21
-- a. an Mittelschulen
-  - Lehrpersonen mit Lehrdiplom in einem Instrument oder in Sologesang
-- b. an Berufsschulen
-  - für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweiz. Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung
-  - mit Diplom der Universität Zürich für das Höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen
-  - mit dem Fähigkeitsausweis der Universität Zürich als Sekundarlehrer sprachlich-historischer bzw. mathematisch-naturwissenschaftlicher Richtung für Sprach- bzw. Mathematikunterricht
-  - mit dem Eidgenössischen Turn- und Sportlehrerdiplom II
-  - Leitung von Lehrwerkstätten Klasse 22
-- a. an Mittelschulen
-  - mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL)
-  - mit Eidgenössischem Turn- und Sportlehrerdiplom II, Schulmusik II oder Zeichnen II
-- b. an Berufsmittelschulen und kaufmännischen Berufsschulen
-  - für Fächer, bei denen ein abgeschlossenes Hochschulstudium mit Diplom für das Höhere Lehramt Voraussetzung bildet
+
+|  | – Instruktoren und Instruktorinnen für die praktische Ausbildung an Lehrwerkstätten – Turnlehrer I |
+|---|---|
+| Klasse 21 | a. an Mittelschulen – Lehrpersonen mit Lehrdiplom in einem Instrument oder in Sologesang b. an Berufsschulen – für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweiz. Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung – mit Diplom der Universität Zürich für das Höhere Lehramt im allgemein bildenden Unterricht der Berufsschulen – mit dem Fähigkeitsausweis der Universität Zürich als Sekundarlehrer sprachlich-historischer bzw. mathematisch-naturwissenschaftlicher Richtung für Sprach- bzw. Mathematikunterricht – mit dem Eidgenössischen Turn- und Sportlehrerdiplom II – Leitung von Lehrwerkstätten |
+| Klasse 22 | a. an Mittelschulen – mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL) – mit Eidgenössischem Turn- und Sportlehrerdiplom II, Schulmusik II oder Zeichnen II b. an Berufsmittelschulen und kaufmännischen Berufsschulen – für Fächer, bei denen ein abgeschlossenes Hochschulstudium mit Diplom für das Höhere Lehramt Voraussetzung bildet |
+
   - mit Eidgenössischem Turn- und Sportlehrerdiplom II, für Lehrpersonen, die zusätzlich für ein Fach mit abgeschlossenem Hochschulstudium und Diplom für das Höhere Lehramt ausgebildet sind und dieses unterrichten
 - c. Schulleitungsmitglieder
-- III. Besondere Bestimmungen Die Einreihung der Lehrpersonen mit Diplom II (Turnen, Schulmusik, Zeichnen) erfolgt bis und mit dem Kalenderjahr, in dem sie das 25. Altersjahr vollenden, in die Lohnklasse 20, Stufe 1, im 26. Altersjahr Stufe 2, ab 27. Altersjahr Lohnklasse 21, Stufe 1.
+- III. [^7]
 
-## B. Lohnskalen
+## B. Lohnskala
 
-## Jahres-Klasse 17 Klasse 18 Klasse 19 Klasse 20 Klasse 21 Klasse 22 stufen Fr. Fr. Fr. Fr. Fr. Fr. 19 126 839 135 319 144 576 154 641 165 565 177 379 18 124 334 132 648 141 722 151 591 162 295 173 881 17 121 833 129 980 138 867 148 539 159 027 170 378 16 119 329 127 309 136 016 145 486 155 762 166 877 15 116 827 124 636 133 161 142 432 152 492 163 375 14 114 323 121 968 130 307 139 381 149 225 159 876 13 111 819 119 296 127 453 136 329 145 957 156 375 12 110 102 116 624 124 601 133 278 142 690 152 875 11 107 601 113 955 121 747 130 226 139 421 149 373 10 104 680 111 627 118 417 126 665 135 610 145 288 9 101 759 108 510 115 088 123 103 131 796 141 202 8 98 836 105 395 111 760 119 540 127 985 137 119 7 95 918 102 277 109 219 115 981 124 173 133 037 6 93 785 99 162 105 890 112 421 120 360 128 952 5 90 866 96 048 102 560 109 648 116 548 124 865 4 87 943 93 718 99 232 106 086 112 738 120 781 3 85 024 90 601 95 903 102 528 109 711 116 698 2 82 102 87 484 93 361 98 965 105 900 112 614 1 79 180 84 371 90 032 95 404 102 087 109 317
+(§ 6)[^12]
 
-[^1]: OS 55, 318.
-[^2]: LS 177.10.
-[^3]: LS 177.11.
-[^4]: LS 177.111.
-[^5]: Genehmigt am 7. Juni 1999.
-[^6]: Aufgehoben; OS 50, 602.
-[^7]: Aufgehoben; OS 50, 690.
-[^8]: LS 413.305.
+|  | Lohnstufen | Klasse<br>17 | Klasse<br>18 | Klasse<br>19 | Klasse<br>20 | Klasse<br>21 | Klasse<br>22 |
+|---|---|---|---|---|---|---|---|
+| 2. Maximum | 27 | 127 220 | 135 725 | 145 010 | 155 105 | 166 062 | 177 911 |
+|  | 26 | 125 964 | 134 386 | 143 578 | 153 575 | 164 422 | 176 157 |
+|  | 25 | 124 707 | 133 046 | 142 147 | 152 046 | 162 782 | 174 403 |
+|  | 24 | 123 453 | 131 708 | 140 716 | 150 515 | 161 143 | 172 646 |
+| 1. Maximum | 23 | 122 198 | 130 370 | 139 284 | 148 985 | 159 504 | 170 889 |
+|  | 22 | 120 943 | 129 031 | 137 854 | 147 454 | 157 867 | 169 134 |
+|  | 21 | 119 687 | 127 691 | 136 424 | 145 922 | 156 229 | 167 378 |
+|  | 20 | 118 432 | 126 351 | 134 993 | 144 391 | 154 589 | 165 621 |
+|  | 19 | 117 177 | 125 010 | 133 560 | 142 859 | 152 949 | 163 865 |
+|  | 18 | 115 922 | 123 672 | 132 129 | 141 330 | 151 312 | 162 111 |
+|  | 17 | 114 666 | 122 334 | 130 698 | 139 799 | 149 673 | 160 356 |
+|  | 16 | 113 410 | 120 994 | 129 267 | 138 269 | 148 034 | 158 600 |
+|  | 15 | 112 154 | 119 654 | 127 835 | 136 738 | 146 395 | 156 844 |
+|  | 14 | 111 294 | 118 314 | 126 405 | 135 208 | 144 757 | 155 089 |
+|  | 13 | 110 432 | 116 974 | 124 975 | 133 678 | 143 118 | 153 334 |
+|  | 12 | 109 179 | 115 636 | 123 544 | 132 147 | 141 479 | 151 577 |
+|  | 11 | 107 924 | 114 297 | 122 112 | 130 617 | 139 839 | 149 821 |
+|  | 10 | 104 994 | 111 962 | 118 772 | 127 045 | 136 017 | 145 724 |
+|  | 9 | 102 064 | 108 836 | 115 433 | 123 472 | 132 191 | 141 626 |
+|  | 8 | 99 133 | 105 711 | 112 095 | 119 899 | 128 369 | 137 530 |
+|  | 7 | 96 206 | 102 584 | 109 547 | 116 329 | 124 546 | 133 436 |
+|  | 6 | 94 066 | 99 459 | 106 208 | 112 758 | 120 721 | 129 339 |
+|  | 5 | 91 139 | 96 336 | 102 868 | 109 977 | 116 898 | 125 240 |
+|  | 4 | 88 207 | 93 999 | 99 530 | 106 404 | 113 076 | 121 143 |
+| Minimum | 3 | 85 279 | 90 873 | 96 191 | 102 836 | 110 040 | 117 048 |
+| Anlaufstufen | 2 | 82 348 | 87 746 | 93 641 | 99 262 | 106 218 | 112 952 |
+|  | 1 | 79 418 | 84 624 | 90 302 | 95 690 | 102 393 | 109 645 |
+
+[^1]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^2]: OS 55, 318.
+[^3]: LS 177.10.
+[^4]: LS 177.11.
+[^5]: LS 177.111.
+[^6]: Eingefügt durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^7]: Aufgehoben durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^8]: Genehmigt am 7. Juni 1999.
+[^9]: Aufgehoben; OS 50, 602.
+[^10]: Aufgehoben; OS 50, 690.
+[^11]: LS 413.305.
+[^12]: Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610). In Kraft seit 1. Januar 2011.
