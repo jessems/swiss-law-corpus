@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "841.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2008-06-15"
-source: "https://www.lexfind.ch/tolv/63654/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12146"
 format: "pdf"
 ---
 
-841.1 Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz
-wildlebender Säugetiere und Vögel (Kantonales Jagdgesetz, kJSG)
+841.1 Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender
+Säugetiere und Vögel (Kantonales Jagdgesetz, kJSG)
 vom 17. Januar 2007 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 20. Juni 1986 über die Jagd und
@@ -239,21 +239,18 @@ Hochjagd
 
 1.1
 
-Grundtaxe für Kantonseinwohnerinnen und
-Kantonseinwohner:
+Grundtaxe für Kantonseinwohnerinnen und Kantonseinwohner:
 
 Fr.
 
 350.–
 
-Grundtaxe für Personen mit zivilrechtlichem
-Wohnsitz ausserhalb des Kantons:
+1.2
 
-Fr.
+Grundtaxe für Personen mit zivilrechtlichem Wohnsitz ausserhalb des Fr.
+Kantons:
 
 1800.–
-
-1.2
 
 Zusatzabgaben
 1.3
@@ -278,22 +275,23 @@ Niederjagd
 
 2.1
 
-Grundtaxe für Kantonseinwohnerinnen und
-Kantonseinwohner:
+Grundtaxe für Kantonseinwohnerinnen und Kantonseinwohner:
 
 Fr.
 
 200.–
 
-Grundtaxe für Personen mit zivilrechtlichem
-Wohnsitz ausserhalb des Kantons:
+2.2
 
-Fr.
+Grundtaxe für Personen mit zivilrechtlichem Wohnsitz ausserhalb des Fr.
+Kantons:
 
 1800.–
 
-je zum Abschuss freigegebenes,
-adultes Reh:
+Zusatzabgaben
+2.3
+
+je zum Abschuss freigegebenes, adultes Reh:
 
 Fr.
 
@@ -319,24 +317,21 @@ Fr.
 
 Hege- und Regulationsjagd:
 
+Fr.
+
+120.–
+
 bis
 
 1000.–
-
-5.
-
-Gästekarte:
 
 Fr.
 
 180.–
 
-2.2
+5.
 
-Zusatzabgaben
-2.3
-
-Fr. 120
+Gästekarte:
 
 2 Der Regierungsrat kann diese Patentabgaben und Tarife der Teuerung anpassen.
 
@@ -358,7 +353,6 @@ das Patent vor Beginn der Jagd entzogen wird;
 
 die Jagd behördlich vor ihrem Beginn untersagt worden ist.
 2 Kann die Jagd nur zeitweise ausgeübt werden, werden die Patentabgaben nicht zurückerstattet.
-
 3 Wird auf die Jagdberechtigung vor Jagdbeginn verzichtet, ist eine Gebühr von Fr. 50.– zu entrichten.
 
 Art. 15
@@ -440,8 +434,8 @@ und Raubzeug sind Kleinkalibergewehre mit einem Kaliber von mindestens 5,6 mm ge
 3 Der Schrotkorndurchmeser für die Jagd auf Rehe muss 3,7 mm bis höchstens 4,5 mm betragen.
 4 Faustfeuerwaffen, Reduzierläufe und Reduzierhülsen dürfen nur für den Fangschuss auf kurze Distanz verwendet
 werden. Die Jägerin oder der Jäger ist berechtigt, während der Jagdausübung eine Faustfeuerwaffe auf sich zu tragen.
-
 5 Alle auf der Jagd zur Verwendung gelangenden Waffen müssen eine Sicherungsmöglichkeit aufweisen.
+
 6 Ordonnanzwaffen sind bei der Jagdausübung verboten.
 
 Art. 20
@@ -544,6 +538,7 @@ Art. 30
 Entschädigung von Wildschäden
 
 1 Der Kanton leistet gemäss Art. 13 JSG 2 angemessene Entschädigungen für den Schaden, den jagdbare Tiere an
+
 Wald, landwirtschaftlichen Kulturen und Nutztieren anrichten.
 2 Der Kanton entschädigt den durch geschütztes Wild verursachten Schaden im Rahmen der Bundesgesetzgebung 2 .
 
@@ -695,7 +690,7 @@ der Jagdaufsicht.
 3 Sie beachten dabei den Grundsatz der Verhältnismässigkeit gemäss Art. 44 des Polizeigesetzes 5 .
 4 Die Anordnung und Durchführung weiterer Massnahmen richtet sich nach der Gesetzgebung über das Polizeiwesen
 
-6 , der Strafprozessordnung 7 sowie nach dem Gerichtsgesetz 8 .
+6 , der Schweizerischen Strafprozessordnung (StPO) 11 sowie nach dem Gerichtsgesetz 8 . 12
 
 Art. 39
 
@@ -727,7 +722,6 @@ Art. 41
 
 Die Wildschutzorgane sind unter Vorbehalt des Ordnungsbussenverfahrens verpflichtet, bei Widerhandlungen
 Strafanzeige einzureichen.
-
 Art. 42
 
 3.
@@ -880,3 +874,11 @@ A 1972, 780
 10
 
 A 1992, 1921; 2000, 681
+
+11
+
+SR 312.0
+
+12
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575, in Kraft seit 1. Januar 2011
