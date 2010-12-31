@@ -3,222 +3,159 @@ jurisdiction: "TG"
 number: "708.12"
 title: "Verordnung des Regierungsrates über Betriebsfeuerwehren"
 lang: "de"
-version: "1978-01-01"
-source: "https://www.lexfind.ch/tolv/91864/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/708.12/versions/1300/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18418"
-format: "pdf"
+format: "lexwork"
 ---
 
 708.12
 
-Verordnung des Regierungsrates über
-Betriebsfeuerwehren
-vom 8. November 1977
+Verordnung des Regierungsrates über Betriebsfeuerwehren
 
-I. Allgemeines
-§ 1
-Für die Betriebsfeuerwehr sind die Bestimmungen des Feuerschutzgesetzes mit der zugehörigen Verordnung 1) sinngemäss anwendbar. Vorbehalten bleiben folgende Sonderbestimmungen.
-§ 2
-1 Die Betriebsfeuerwehr bezweckt eine unverzügliche und geordnete
-Hilfeleistung im Betriebsareal bei Feuer- und Elementarschäden,
-Unglücksfällen und dergleichen. Sie besorgt ferner den Ölwehrdienst
-und weitere allgemeine den Feuerwehren übertragene Aufgaben.
-2 Die Betriebsfeuerwehr wirkt ausserdem im vorbeugenden Brandschutz
-des Betriebes nach den Weisungen der Betriebsleitung mit.
-§ 3
-Die Betriebsfeuerwehr kann vom Feuerwehrkommando der Gemeinde zu
-Hilfeleistungen ausserhalb des Betriebsareals aufgeboten werden. Insbesondere ist sie verpflichtet, in der Nachbarschaft erste Hilfe zu leisten.
+vom 08.11.1977 (Stand 01.01.2011)
 
-Rechtsgrundlage
+# 1. Allgemeines
 
-Zweck
+###### § 1 Rechtsgrundlage
 
-Hilfeleistung
+<sup>1</sup> Für die Betriebsfeuerwehr sind die Bestimmungen des Feuerschutzgesetzes mit der zugehörigen Verordnung[^1] sinngemäss anwendbar. Vorbehalten bleiben folgende Sonderbestimmungen.
 
-II. Betriebsfeuerwehr
-§ 4
-1 Eine Betriebsfeuerwehr wird im Einvernehmen mit der Gemeinde
-bewilligt, wenn dadurch die Gemeindefeuerwehr nicht beeinträchtigt
-wird.
-2 In die Betriebsfeuerwehr sind im Betrieb arbeitende, ortsansässige
-Einwohner einzuteilen. Über Ausnahmen entscheidet das kantonale
-Feuerschutzamt.
-1)
+###### § 2 Zweck
 
-Voraussetzung
+<sup>1</sup> Die Betriebsfeuerwehr bezweckt eine unverzügliche und geordnete Hilfeleistung im Betriebsareal bei Feuer- und Elementarschäden, Unglücksfällen und dergleichen. Sie besorgt ferner den Ölwehrdienst und weitere allgemeine den Feuerwehren übertragene Aufgaben.
 
-708.1 und 708.11
+<sup>2</sup> Die Betriebsfeuerwehr wirkt ausserdem im vorbeugenden Brandschutz des Betriebes nach den Weisungen der Betriebsleitung mit.
 
-1/1999
+###### § 3 Hilfeleistung
 
-1
+<sup>1</sup> Die Betriebsfeuerwehr kann vom Feuerwehrkommando der Gemeinde zu Hilfeleistungen ausserhalb des Betriebsareals aufgeboten werden. Insbesondere ist sie verpflichtet, in der Nachbarschaft erste Hilfe zu leisten.
 
-708.12
+# 2. Betriebsfeuerwehr
 
-Betriebsfeuerwehren – RRV
+###### § 4 Voraussetzung
 
-Meinungsverschiedenheiten
+<sup>1</sup> Eine Betriebsfeuerwehr wird im Einvernehmen mit der Gemeinde bewilligt, wenn dadurch die Gemeindefeuerwehr nicht beeinträchtigt wird.
 
-§ 5
-Bei Meinungsverschiedenheiten über die Einteilung in die Gemeindeoder Betriebsfeuerwehr entscheidet das kantonale Feuerschutzamt, falls
-sich Gemeinde und Betrieb nicht einigen können.
+<sup>2</sup> In die Betriebsfeuerwehr sind im Betrieb arbeitende, ortsansässige Einwohner einzuteilen. Über Ausnahmen entscheidet das kantonale Feuerschutzamt.
 
-III. Bestand
+###### § 5 Meinungsverschiedenheiten
 
-Bestand
+<sup>1</sup> Bei Meinungsverschiedenheiten über die Einteilung in die Gemeinde- oder Betriebsfeuerwehr entscheidet das kantonale Feuerschutzamt, falls sich Gemeinde und Betrieb nicht einigen können.
 
-Beginn und Ende
-der Dienstpflicht
+# 3. Bestand
 
-§ 6
-1 Eine Betriebsfeuerwehr wird anerkannt, wenn sie mindestens 20 Feuerwehrleute umfasst.
-2 Eine Betriebsfeuerwehr unterhält ausserdem einen technischen Dienst
-(z.B. Betriebselektriker), der nicht aus Feuerwehrleuten zu bestehen
-braucht.
-§ 7
-Beginn und Ende der Betriebsfeuerwehrpflicht decken sich mit derjenigen der Gemeindefeuerwehr. Betriebsangehörige können von der
-Betriebsleitung darüber hinaus, längstens bis zum 60. Altersjahr, dienstpflichtig erklärt werden.
+###### § 6 Bestand
 
-IV. Organisation
+<sup>1</sup> Eine Betriebsfeuerwehr wird anerkannt, wenn sie mindestens 20 Feuerwehrleute umfasst.
 
-Innerbetriebliche
-Unterstellung
+<sup>2</sup> Eine Betriebsfeuerwehr unterhält ausserdem einen technischen Dienst (z.B. Betriebselektriker), der nicht aus Feuerwehrleuten zu bestehen braucht.
 
-Gliederung
+###### § 7 Beginn und Ende der Dienstpflicht
 
-Aufsicht und
-Ausbildung
+<sup>1</sup> Beginn und Ende der Betriebsfeuerwehrpflicht decken sich mit derjenigen der Gemeindefeuerwehr. Betriebsangehörige können von der Betriebsleitung darüber hinaus, längstens bis zum 60. Altersjahr, dienstpflichtig erklärt werden.
 
-2
+# 4. Organisation
 
-§ 8
-Die Betriebsfeuerwehr untersteht innerhalb des Betriebes der Betriebsleitung, wenn keine anderen Anordnungen getroffen werden.
-§ 9
-Die Betriebsfeuerwehr gliedert sich in den Stab, einen oder mehrere
-Züge mit zwei oder mehr Gruppen und die Spezialdienste.
-§ 10
-1 Die Aufsicht und Ausbildung der Betriebsfeuerwehr untersteht dem
-Feuerwehrkommandanten der Gemeinde.
-2 Die Betriebsfeuerwehr unterliegt der Inspektion des kantonalen Feuerwehrinspektors und den ihm unterstellten Feuerwehrexperten.
-3 Jährlich ist mindestens eine Übung mit der Gemeindefeuerwehr durchzuführen. Kaderübungen finden zusammen mit der Gemeindefeuerwehr
-statt.
+###### § 8 Innerbetriebliche Unterstellung
 
-1/1999
+<sup>1</sup> Die Betriebsfeuerwehr untersteht innerhalb des Betriebes der Betriebsleitung, wenn keine anderen Anordnungen getroffen werden.
 
-Betriebsfeuerwehren – RRV
+###### § 9 Gliederung
 
-708.12
+<sup>1</sup> Die Betriebsfeuerwehr gliedert sich in den Stab, einen oder mehrere Züge mit zwei oder mehr Gruppen und die Spezialdienste.
 
-V. Ausrüstung
-§ 11
-1 Der Kommandant der Betriebsfeuerwehr ist für die Anschaffung, den
-Unterhalt und die dauernde Einsatzbereitschaft der Löscheinrichtungen
-verantwortlich.
-2 Die Ausrüstung der Betriebsfeuerwehr richtet sich nach der Art und den
-Gefahren des Betriebes. Es ist ein Inventar zu führen.
-§ 12
-Für eine Gasschutzabteilung müssen in der Regel mindestens sechs Gasschutzgeräte samt Zubehör und mindestens 12 ausgebildete Gasschutzleute vorhanden sein. Bei Neuanschaffungen sind die gleichen Gasschutzgeräte wie bei der Gemeindefeuerwehr zu wählen.
+###### § 10 Aufsicht und Ausbildung
 
-Grundsatz
+<sup>1</sup> Die Aufsicht und Ausbildung der Betriebsfeuerwehr untersteht dem Feuerwehrkommandanten der Gemeinde.
 
-Gasschutz
+<sup>2</sup> Die Betriebsfeuerwehr unterliegt der Inspektion des kantonalen Feuerwehrinspektors und den ihm unterstellten Feuerwehrexperten.
 
-VI. Alarm
-§ 13
-1 Die gleichzeitige Alarmierung aller Angehörigen der Betriebsfeuerwehr
-während der Arbeitszeit muss sichergestellt sein. Ausserhalb der
-Arbeitszeit muss mindestens die Hälfte und bei Schichtbetrieb 2/3 des
-Bestandes gleichzeitig aufgeboten werden können. Die mit der Alarmierung beauftragten Leute sind regelmässig über die Verpflichtungen
-zu orientieren.
-2 Bei jedem Schadenfall ist die Feuermeldestelle der Gemeinde unverzüglich zu alarmieren. Diese bietet je nach Schadenlage die Gemeindefeuerwehr oder Teile davon auf.
-3 Die Benachrichtigung des Bezirksamtes, der Zuzug des zugeteilten
-Stützpunktes und die Orientierung des kantonalen Feuerschutzamtes ist
-Sache des Feuerwehrkommandos der Gemeinde.
-§ 14
-Mit dem Eintreffen eines ranghöheren Vorgesetzten der Gemeindefeuerwehr übernimmt dieser das Kommando.
+<sup>3</sup> Jährlich ist mindestens eine Übung mit der Gemeindefeuerwehr durchzuführen. Kaderübungen finden zusammen mit der Gemeindefeuerwehr statt.
 
-Alarm
+# 5. Ausrüstung
 
-Kommando im
-Schadenfall
+###### § 11 Grundsatz
 
-VII. Finanzielles
-§ 15
-1 Die Kosten der Betriebsfeuerwehr gehen zulasten des Betriebes. Ernstfalleinsätze der Betriebsfeuerwehr ausserhalb des Betriebes trägt
-1/1999
+<sup>1</sup> Der Kommandant der Betriebsfeuerwehr ist für die Anschaffung, den Unterhalt und die dauernde Einsatzbereitschaft der Löscheinrichtungen verantwortlich.
 
-Kosten
+<sup>2</sup> Die Ausrüstung der Betriebsfeuerwehr richtet sich nach der Art und den Gefahren des Betriebes. Es ist ein Inventar zu führen.
 
-3
+###### § 12 Gasschutz
 
-708.12
+<sup>1</sup> Für eine Gasschutzabteilung müssen in der Regel mindestens sechs Gasschutzgeräte samt Zubehör und mindestens 12 ausgebildete Gasschutzleute vorhanden sein. Bei Neuanschaffungen sind die gleichen Gasschutzgeräte wie bei der Gemeindefeuerwehr zu wählen.
 
-Betriebsfeuerwehren – RRV
+# 6. Alarm
 
-dagegen die Gemeinde. Die Besoldungen richten sich dabei nach den
-Ansätzen der Gemeinde. Besondere Vereinbarungen bleiben vorbehalten.
-2 Die Angehörigen der Betriebsfeuerwehren sind ergänzend bis zum
-Deckungsumfang der Hilfskasse des Schweizerischen Feuerwehrverbandes bei dieser zu versichern.
+###### § 13 Alarm
 
-Besoldung
+<sup>1</sup> Die gleichzeitige Alarmierung aller Angehörigen der Betriebsfeuerwehr während der Arbeitszeit muss sichergestellt sein. Ausserhalb der Arbeitszeit muss mindestens die Hälfte und bei Schichtbetrieb 2/3 des Bestandes gleichzeitig aufgeboten werden können. Die mit der Alarmierung beauftragten Leute sind regelmässig über die Verpflichtungen zu orientieren.
 
-§ 16
-Die Besoldung der Angehörigen der Betriebsfeuerwehr soll von derjenigen der Gemeindefeuerwehr nicht wesentlich abweichen.
+<sup>2</sup> Bei jedem Schadenfall ist die Feuermeldestelle der Gemeinde unverzüglich zu alarmieren. Diese bietet je nach Schadenlage die Gemeindefeuerwehr oder Teile davon auf.
 
-Ersatzabgabe
+<sup>3</sup> Der Zuzug des zugeteilten Stützpunktes und die Orientierung des kantonalen Feuerschutzamtes ist Sache des Feuerwehrkommandos der Gemeinde. \*
 
-§ 17
-Angehörige einer Betriebsfeuerwehr sind von der Dienst- und Ersatzabgabepflicht bei der Gemeindefeuerwehr befreit.
+###### § 14 Kommando im Schadenfall
 
-VIII. Betriebsleitung
+<sup>1</sup> Mit dem Eintreffen eines ranghöheren Vorgesetzten der Gemeindefeuerwehr übernimmt dieser das Kommando.
 
-Verbindlichkeiten
+# 7. Finanzielles
 
-Aufgaben der
-Betriebsleitung
+###### § 15 Kosten
 
-Meldepflicht
+<sup>1</sup> Die Kosten der Betriebsfeuerwehr gehen zulasten des Betriebes. Ernstfalleinsätze der Betriebsfeuerwehr ausserhalb des Betriebes trägt dagegen die Gemeinde. Die Besoldungen richten sich dabei nach den Ansätzen der Gemeinde. Besondere Vereinbarungen bleiben vorbehalten.
 
-4
+<sup>2</sup> Die Angehörigen der Betriebsfeuerwehren sind ergänzend bis zum Deckungsumfang der Hilfskasse des Schweizerischen Feuerwehrverbandes bei dieser zu versichern.
 
-§ 18
-1 Die Betriebsleitung erstellt ein Pflichtenheft, das dem Feuerschutzreglement der Gemeinde anzupassen ist. Es ist von der Gemeinde und
-vom Regierungsrat zu genehmigen.
-2 Die Betriebsleitung hat der Gemeinde Vorschläge für Weiterbildung
-und Beförderung einzureichen.
-§ 19
-Die Betriebsleitung nimmt die Einteilung vor und erstellt jährlich einen
-Voranschlag. Dem Feuerwehrkommandanten der Gemeinde ist bis zum
-Jahresende für das kommende Jahr ein Ausbildungsprogramm einzureichen.
-§ 20
-1 Die Betriebsleitung hat die Betriebszeiten, deren Änderungen sowie die
-Betriebsferien dem Feuerwehrkommandanten der Gemeinde zu melden.
-2 Die Betriebsleitung meldet zu Beginn eines jeden Jahres der Standortgemeinde diejenigen Leute, die in die Betriebsfeuerwehr eingeteilt sind
-und die sie einzuteilen wünscht. Veränderungen sind der Gemeinde laufend zu melden.
+###### § 16 Besoldung
 
-1/1999
+<sup>1</sup> Die Besoldung der Angehörigen der Betriebsfeuerwehr soll von derjenigen der Gemeindefeuerwehr nicht wesentlich abweichen.
 
-Betriebsfeuerwehren – RRV
+###### § 17 Ersatzabgabe
 
-708.12
+<sup>1</sup> Angehörige einer Betriebsfeuerwehr sind von der Dienst- und Ersatzabgabepflicht bei der Gemeindefeuerwehr befreit.
 
-IX. Löschgruppe
-§ 21
-1 Löschgruppen sind betriebliche Schutzorganisationen mit weniger als
-20 Mann. In Löschgruppen Dienstleistende versehen keinen Feuerwehrdienst im Sinne der Feuerschutzgesetzgebung.
-2 In Löschgruppen sind nach Möglichkeit Leute der Gemeindefeuerwehren, Orts- oder Betriebsschutzorganisationen des Zivilschutzes, von
-Luftschutztruppen oder andere geeignete Betriebsangehörige einzuteilen.
-3 Die Löschgruppen handhaben betriebseigene Löscheinrichtungen und
-alarmieren im Schadenfall sofort die Gemeindefeuerwehr.
+# 8. Betriebsleitung
 
-Löschgruppe
+###### § 18 Verbindlichkeiten
 
-X. Inkrafttreten
-§ 22
-Diese Verordnung tritt am 1. Januar 1978 in Kraft.
+<sup>1</sup> Die Betriebsleitung erstellt ein Pflichtenheft, das dem Feuerschutzreglement der Gemeinde anzupassen ist. Es ist von der Gemeinde und vom Regierungsrat zu genehmigen.
 
-1/1999
+<sup>2</sup> Die Betriebsleitung hat der Gemeinde Vorschläge für Weiterbildung und Beförderung einzureichen.
 
-Inkrafttreten
+###### § 19 Aufgaben der Betriebsleitung
 
-5
+<sup>1</sup> Die Betriebsleitung nimmt die Einteilung vor und erstellt jährlich einen Voranschlag. Dem Feuerwehrkommandanten der Gemeinde ist bis zum Jahresende für das kommende Jahr ein Ausbildungsprogramm einzureichen.
+
+###### § 20 Meldepflicht
+
+<sup>1</sup> Die Betriebsleitung hat die Betriebszeiten, deren Änderungen sowie die Betriebsferien dem Feuerwehrkommandanten der Gemeinde zu melden.
+
+<sup>2</sup> Die Betriebsleitung meldet zu Beginn eines jeden Jahres der Standortgemeinde diejenigen Leute, die in die Betriebsfeuerwehr eingeteilt sind und die sie einzuteilen wünscht. Veränderungen sind der Gemeinde laufend zu melden.
+
+# 9. Löschgruppe
+
+###### § 21 Löschgruppe
+
+<sup>1</sup> Löschgruppen sind betriebliche Schutzorganisationen mit weniger als 20 Mann. In Löschgruppen Dienstleistende versehen keinen Feuerwehrdienst im Sinne der Feuerschutzgesetzgebung.
+
+<sup>2</sup> In Löschgruppen sind nach Möglichkeit Leute der Gemeindefeuerwehren, Orts- oder Betriebsschutzorganisationen des Zivilschutzes, von Luftschutztruppen oder andere geeignete Betriebsangehörige einzuteilen.
+
+<sup>3</sup> Die Löschgruppen handhaben betriebseigene Löscheinrichtungen und alarmieren im Schadenfall sofort die Gemeindefeuerwehr.
+
+# 10. Inkrafttreten
+
+###### § 22 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1978 in Kraft.
+
+45/1977
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 08.11.1977 | 01.01.1978 | Erstfassung | 45/1977 |
+| § 13 Abs. 3 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
+
+[^1]: 708.1 und 708.11
