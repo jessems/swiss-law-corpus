@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/176074/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31475"
 format: "pdf"
 ---
@@ -31,28 +31,24 @@ prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire
 Art. 2 (25) Traitements
 1 Les traitements sont fixés comme suit :
 a) procureur général : classe 33, position 17; (35)
-b) juges à la Cour de justice, juges au Tribunal administratif, juges au Tribunal cantonal des assurances sociales, juges à la commission de surveillance des offices des
-poursuites et des faillites, procureurs, juges d’instruction, juges au Tribunal de première instance et de police, juges juristes au Tribunal de la jeunesse, juges de paix, substituts
-du procureur général : classe 31.(32)
+b) premiers procureurs, procureurs, juges titulaires au Tribunal civil, juges titulaires au Tribunal pénal, juges titulaires au Tribunal tutélaire et Justice de paix, juges titulaires au
+Tribunal des mineurs, juges titulaires au Tribunal administratif de première instance, juges titulaires à la Cour de justice : classe 31.(37)
 2 L'article 11, alinéa 2, phrase 2, de la loi sur les traitements s'applique. (33)
 3 L'article 13 de la loi sur les traitements s'applique pour les magistrats issus de la fonction publique. (33)
 Art. 3 (31)
 Art. 4 (22) Indemnités
 1 Les magistrats qui exercent une des charges désignées ci-après ont droit, en plus de leur traitement, à une indemnité annuelle fixée à :
-a) 5% du minimum de la classe 31, à l'exclusion du 13 e salaire, pour le président de la Cour de justice, le président du Tribunal administratif, le président du Tribunal cantonal
-des assurances sociales, le président du Tribunal de première instance et de police, le président du collège des juges d'instruction et le président du Tribunal tutélaire et de la
-Justice de paix;
-b) 3% du minimum de la classe 31, à l'exclusion du 13 e salaire, pour le président du Tribunal de la jeunesse, le président de la commission de surveillance des offices des
-poursuites et des faillites, le vice-président de la Cour de justice, le vice-président du Tribunal administratif, le vice-président du Tribunal cantonal des assurances sociales, le
-vice-président du Tribunal de première instance, le vice-président du collège des juges d'instruction et le vice-président du Tribunal tutélaire et de la Justice de paix.(35)
+a) 5% du minimum de la classe 31, à l’exclusion du 13 e salaire, pour le président du Tribunal civil, du Tribunal pénal, du Tribunal tutélaire et Justice de paix, du Tribunal des
+mineurs, du Tribunal administratif de première instance, de la Cour de justice;(37)
+b) 3% du minimum de la classe 31, à l’exclusion du 13 e salaire, pour les premiers procureurs, pour les vice-présidents du Tribunal civil, du Tribunal pénal, du Tribunal tutélaire et
+Justice de paix, du Tribunal des mineurs, de la Cour de justice.(37)
 2 Il n’est pas tenu compte de ces indemnités dans le calcul de la pension de retraite.
-Art. 5 (22) Indemnités aux membres de la Cour de cassation, au président du Tribunal des conflits, aux suppléants des divers tribunaux, aux juges assesseurs et à leurs
-suppléants
+Art. 5 (37) Autres indemnités
 Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent :
-a) les membres de la Cour de cassation;
-b) les membres du Tribunal des conflits;
-c) les suppléants des divers tribunaux et des juges de paix;
-d) les juges assesseurs et leurs suppléants.
+a) (38)
+b) les juges de la Cour d’appel du pouvoir judiciaire;
+c) les juges assesseurs;
+d) les juges suppléants.
 
 Chapitre II(26) Caisse de prévoyance
 Art. 6 (26) Statut
@@ -90,10 +86,10 @@ Art. 10(26) Pension de retraite
 traitement déterminant. (30)
 2 Le taux de pension de retraite est fixé à 2,25% par année de magistrature, mais sans pouvoir excéder 64%.
 3 Si, au moment de toucher sa pension de retraite, le bénéficiaire n’a pas atteint l’âge de 50 ans, il peut demander de la transformer en capital pour autant qu’il jouisse d’un état de
-
 santé satisfaisant. Les conditions de la transformation sont fixées par la commission.
 4 Lorsqu’un magistrat qui a été mis au bénéfice d’une pension en vertu de la présente loi ou de la loi concernant le traitement et la retraite des conseillers d’Etat et du chancelier d’Etat,
 du 17 décembre 1976, est réélu, sa pension de retraite est supprimée. Pour le calcul de la future pension de retraite, les années et fractions d’années afférentes à la précédente
+
 magistrature sont prises en considération.
 5 Le magistrat qui ne peut obtenir un taux de rente de 64% à l’âge de 65 ans peut présenter une demande de rachat d’années d’assurance jusqu’à l’âge de 55 ans ou dans un délai de
 6 mois à dater de son élection. En cas de rachat, l’âge de retraite est fixé à 65 ans sauf lorsque le rachat résulte du transfert de la prestation de libre passage d’une autre institution de
@@ -171,10 +167,10 @@ réservataires éventuels sont sauvegardés ou que ceux-ci renoncent à les fair
 reste acquis à la caisse de prévoyance.(28)
 8 Lorsqu’un magistrat pensionné décède, un capital est dû dans les mêmes conditions que pour le magistrat actif; toutefois, les aréages de pensions versés jusqu’au moment du décès
 sont déduits du capital. Le solde éventuel est soumis aux dispositions des alinéas 3 à 7.(28)
-
 Art. 17(26) Dispositions communes
 1 Dans le calcul des pensions de retraite ou d’invalidité prévues par la présente loi, les années de magistrature sont comptées à partir de la date d’entrée en fonction, une année
 entamée étant comptée pour une année entière.
+
 2 Les pensions et indemnités doivent être au moins équivalentes aux prestations prévues par la loi fédérale. L’administration de la caisse de prévoyance tient compte des avoirs de
 vieillesse au sens de cette loi et communique leur montant aux bénéficiaires lors de l’attribution d’une prestation.
 3 Lorsque le bénéficiaire d’une pension de retraite ou d’invalidité reçoit également une pension d’une corporation de droit public autre que l’Etat de Genève ou d’une institution de
@@ -301,8 +297,12 @@ Entrée en vigueur
 01.01.2009
 
 31.08.2010
+26.09.2010
+28.11.2010
 
 31.08.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 1/7°
@@ -347,3 +347,5 @@ n. : 2/3; n.t. : 2/1b, 2/2; a. : 2/1c, 3
 35. n. : 18/5, 18/6, 18/7;
 n.t. : 2/1a, 4/1, 9/2, 16/1, 16A/2
 36. n.t. : rectification selon 7C/1, B 2 05 (1/1, 15/1)
+37. n.t. : 2/1b, 4/1a, 4/1b, 5
+38. a. : 5/a
