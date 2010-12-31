@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.11"
 title: "Ausführungsbeschluss zum Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22257/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22258/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5079"
 format: "pdf"
 ---
@@ -67,12 +67,22 @@ du moteur thermique est retenue pour la détermination du montant des
 impôts à payer.
 3 Une réduction spéciale de 30 % sur le tarif est octroyée aux véhicules
 mentionnés aux alinéas 1 et 2 ainsi qu’aux véhicules fonctionnant au gaz.
+Toutefois, les voitures de tourisme hybrides et celles qui fonctionnent au
+gaz ne bénéficient de cette réduction spéciale que si leur première mise en
+circulation a eu lieu avant le 1er janvier 2011.
 4 Les cyclomoteurs à assistance électrique au pédalage sont exemptés
 d’impôt.
+Art. 1c
+Le Conseil d’Etat fixe à 2,2 % la majoration tarifaire applicable en 2011
+aux voitures de tourisme des catégories d’efficience D, E, F, G et sans
+étiquette.
 Art. 2
 Les organes de police cantonale et communale ont l’obligation de signaler
 à l’OCN les véhicules non immatriculés dans le canton et qui y stationnent
 depuis un mois. L’avis mentionnera le nom, le prénom, l’adresse du
+2
+
+635.4.11
 détenteur, la date à laquelle le stationnement a débuté, la marque du
 véhicule et le numéro des plaques de contrôle de l’Etat ou du canton qui
 les a délivrées.
@@ -80,9 +90,6 @@ Art. 3
 L’arrêté du 22 décembre 1967 d’exécution de la loi du 14 décembre 1967
 sur l’imposition des véhicules automobiles, des remorques et des cycles
 (RSF 635.4.11) est abrogé.
-2
-
-635.4.11
 Art. 4
 1 Le présent arrêté entre en vigueur le 1er mai 1997.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
