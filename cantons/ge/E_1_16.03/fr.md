@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 16.03"
 title: "Règlement relatif à la surveillance des fondations de droit civil et des institutions de prévoyance"
 lang: "fr"
-version: "2006-06-15"
-source: "https://www.lexfind.ch/tolv/173607/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31256"
 format: "pdf"
 ---
@@ -19,14 +19,14 @@ Tableau historique
 du 7 juin 2006
 (Entrée en vigueur : 15 juin 2006)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 80 à 89 bis et 52 du titre final du code civil;
-vu la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982 (ci-après : loi sur la prévoyance professionnelle);
-vu la loi fédérale sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité, du 17 décembre 1993 (ci-après : loi sur le libre passage);
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 80 à 89bis et 52 du titre final du code civil;
+vu la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982 (ci-après : la loi sur la prévoyance professionnelle);
+vu la loi fédérale sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité, du 17 décembre 1993 (ci-après : la loi sur le libre passage);
 vu les articles 78 à 98 de la loi fédérale sur la fusion, la scission, la transformation et le transfert de patrimoine, du 3 octobre 2003;
-vu les articles 101 à 104 a et 109 à 109 d de l’ordonnance sur le registre du commerce, du 7 juin 1937;
+vu les articles 101 à 104a et 109 à 109d de l’ordonnance sur le registre du commerce, du 7 juin 1937;
 vu l’ordonnance concernant l’organe de révision des fondations, du 24 août 2005;
-vu les articles 11A et 11B de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
+vu les articles 96 et 97 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (1),
 arrête :
 
 Chapitre I Dispositions générales
@@ -49,7 +49,7 @@ f) prendre toutes mesures conservatoires ou provisionnelles, destituer les membr
 nommer d'autres, en cas de carence, d'incapacité, d'infidélité ou de refus de se conformer aux prescriptions légales ou réglementaires ainsi qu'aux prescriptions de l'autorité de
 surveillance ou de l'autorité de recours;
 g) signifier ses décisions sous la menace des peines prévues à l’article 292 du code pénal ou de l’article 79 de la loi sur la prévoyance professionnelle, dénoncer les cas
-d’insoumission au procureur général ou prononcer la réprimande ou l’amende prévue par l’article 79 de la loi sur la prévoyance professionnelle.
+d’insoumission au Ministère public(1) ou prononcer la réprimande ou l’amende prévue par l’article 79 de la loi sur la prévoyance professionnelle.
 2 L'autorité de surveillance peut intervenir d'office ou sur plainte de tout intéressé.
 Art. 3 Contrôle annuel
 1 Les fondations et les institutions de prévoyance sont tenues de remettre à l’autorité de surveillance dans les 6 mois qui suivent la clôture de chaque exercice :
@@ -104,8 +104,8 @@ Art. 8 Modification du but d’une fondation
 Autorité compétente
 
 1 Le conseiller d’Etat est l’autorité compétente pour modifier le but d’une fondation en application des articles 86 et 86 a du code civil.
-2 Lorsque la fondation est une institution de prévoyance, cette compétence appartient à l’autorité de surveillance.
 
+2 Lorsque la fondation est une institution de prévoyance, cette compétence appartient à l’autorité de surveillance.
 Procédure
 
 3 La requête de l’organe suprême ou du fondateur, de même que la communication de l’autorité qui procède à l’ouverture de la disposition pour cause de mort, est adressée à l’autorité
@@ -269,10 +269,17 @@ E 1 16.03
 
 R relatif à la surveillance des fondations de droit civil et des institutions de prévoyance
 
-Modification : néant
-
 Date d'adoption
-07.06.2006
 
 Entrée en vigueur
+
+07.06.2006
+
 15.06.2006
+
+01.01.2011
+
+01.01.2011
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 2/1g)
