@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "175.2"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/175.2-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/175.2-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22111"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -462,7 +462,7 @@ Die Wiederholung einer Volkswahl oder Volksabstimmung wird nur dann angeordnet, 
 
 ###### § 34a[^20] Offenlegung von Interessenbindungen
 
-Für die Offenlegung von Interessenbindungen gilt § 3 a des Gerichtsverfassungsgesetzes[^21].
+Für die Offenlegung von Interessenbindungen gilt § 7 GOG[^21].
 
 ###### § 35 Stellung des Verwaltungsgerichts
 
@@ -596,7 +596,9 @@ Die Beschwerde ist unzulässig gegen
 
 <sup>2</sup> Weitere gesetzliche Regelungen, welche die Beschwerde an das Verwaltungsgericht für unzulässig erklären, bleiben vorbehalten.
 
-<sup>3</sup> Ist die Beschwerde in der Hauptsache unzulässig, so ist sie es auch gegen Teil-, Vor- und Zwischenentscheide sowie gegen Anordnungen über Verfahrenskosten und über Entschädigungen. §§ 45–47.39
+<sup>3</sup> Ist die Beschwerde in der Hauptsache unzulässig, so ist sie es auch gegen Teil-, Vor- und Zwischenentscheide sowie gegen Anordnungen über Verfahrenskosten und über Entschädigungen.
+
+§§ 45–47.[^13]
 
 ###### § 48[^15]
 
@@ -660,7 +662,7 @@ Die Vorinstanz und die am Verfahren Beteiligten erhalten Gelegenheit zur schrift
 
 ###### § 60 e. Beweiserhebungen
 
-Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung oder einem Mitglied des Gerichtes übertragen werden. Die Bestimmungen der Zivilprozessordnung über das Beweisverfahren[^33] sind sinngemäss anzuwenden.
+Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens kann ganz oder teilweise einer Abordnung oder einem Mitglied des Gerichtes übertragen werden. Die Bestimmungen der Zivilprozessordnung[^33] über das Beweisverfahren sind sinngemäss anzuwenden.
 
 ###### § 61 f. Schlussverhandlung
 
@@ -698,11 +700,13 @@ Sind Beweise erhoben worden, so erhalten die am Beschwerdeverfahren Beteiligten 
 
 <sup>3</sup> Der Entscheid kann vor der schriftlichen Mitteilung mündlich oder durch Zustellung des Dispositives eröffnet werden.
 
-###### § 65a[^10] d. Kosten
+###### § 65a[^34] d. Kosten
 
-<sup>1</sup> Die Kostenerhebung richtet sich nach §§ 13–16 und nach der Verordnung des Verwaltungsgerichts.
+<sup>1</sup> Das Verwaltungsgericht legt die Gerichtsgebühr nach seinem Zeitaufwand, nach der Schwierigkeit des Falls und nach dem Streitwert oder dem tatsächlichen Streitinteresse fest. Die Gebühr beträgt in der Regel Fr. 500 bis Fr. 50 000.
 
-<sup>2</sup> Bei personalrechtlichen Streitigkeiten mit einem Streitwert bis Fr. 30 000 werden keine Gerichtskosten erhoben. Vorbehalten bleibt die Kostenauflage an die unterliegende Partei, wenn sie durch ihre Prozessführung einen unangemessenen Aufwand verursacht hat.
+<sup>2</sup> Im Übrigen richtet sich die Gebührenerhebung nach §§ 13–16 und nach der Verordnung des Verwaltungsgerichts[^27].
+
+<sup>3</sup> Bei personalrechtlichen Streitigkeiten mit einem Streitwert bis Fr. 30 000 werden keine Gebühren auferlegt. Vorbehalten bleibt die Kostenauflage an die unterliegende Partei, wenn sie durch ihre Prozessführung einen unangemessenen Aufwand verursacht hat.
 
 ###### § 66[^3] e. Vollstreckung
 
@@ -714,9 +718,9 @@ Entscheide des Verwaltungsgerichts sind mit Eintritt der Rechtskraft vollstreckb
 
 Soweit keine besonderen Bestimmungen für das Verfahren bestehen, sind die Vorschriften über das Verwaltungsverfahren entsprechend anwendbar.
 
-###### § 71[^3] b. Gerichtsverfassungsgesetz
+###### § 71[^20] b. Zivilprozessordnung
 
-Die für Zivilsachen geltenden allgemeinen Vorschriften des Gerichtsverfassungsgesetzes[^34] betreffend das Verfahren finden ergänzend Anwendung.
+Die Vorschriften der ZPO[^33] betreffend die Prozessleitung, das prozessuale Handeln und die Fristen (1. Teil, 9. Titel) sowie die für den Zivilprozess geltenden Verfahrensbestimmungen des GOG[^21] (6. Teil, 1. und 2. Abschnitt) finden ergänzend Anwendung.
 
 ## C. Rekurs und Beschwerde in Steuersachen[^7]
 
@@ -875,9 +879,9 @@ Die Ombudsperson[^22] ist nicht befugt, Anordnungen zu treffen. Aufgrund ihrer �
 
 <sup>4</sup> Verzichtet eine Gemeinde wieder auf die Tätigkeit der Ombudsperson, bleibt die finanzielle Verpflichtung gemäss Abs. 3 noch während eines Jahres nach Inkrafttreten der entsprechenden Bestimmung der Gemeindeordnung bestehen.[^39]
 
-###### § 94a[^39] e. Schweigepflicht
+###### § 94a e. Schweigepflicht
 
-<sup>1</sup> Die Ombudsperson und ihr Personal haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Vorbehalten bleibt § 21 StPO[^42].
+<sup>1</sup> Die Ombudsperson und ihr Personal haben über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen. Vorbehalten bleibt § 167 GOG[^21].[^20]
 
 <sup>2</sup> Die Schweigepflicht entfällt, wenn
 
@@ -892,15 +896,17 @@ Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften früherer Gese
 
 ###### § 96 b. Gesetz über die Streitigkeiten im Verwaltungsfach und über die Konflikte
 
-Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom 23. Juni 1831 werden aufgehoben.
+Das Gesetz über die Streitigkeiten im Verwaltungsfach vom 23. Juni 1831 sowie die §§ 8–10 des Gesetzes über die Konflikte vom
+
+-
 
 ###### § 97 c. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 
-Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^43]
+Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 2. April 1911 wird wie folgt abgeändert: . . .[^42]
 
 ###### § 98 d. Armenfürsorgegesetz
 
-Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^43]
+Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeändert und ergänzt: . . .[^42]
 
 ###### § 99 e. Steuergesetze
 
@@ -910,7 +916,7 @@ Das Gesetz über die Armenfürsorge vom 23. Oktober 1927 wird wie folgt abgeänd
 
 ###### § 100 f. Verschiedene Gesetze
 
-Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^43]
+Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^42]
 
 ###### § 101 Übergangsbestimmungen – a. Anhängige Verfahren
 
@@ -941,7 +947,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 <sup>2</sup> Die Zuständigkeit und die Zusammensetzung des Organs, bei dem ein Verfahren im Zeitpunkt des Inkrafttretens rechtshängig ist, richtet sich nach bisherigem Recht.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
-[^2]: OS 40, 546 und GS I, 342. Inkrafttreten: 1. Mai 1960 (OS 40, 593).
+[^2]: OS 40, 546 und GS I, 342.
 [^3]: Fassung gemäss G vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
 [^4]: Eingefügt durch G vom 8. Juni 1997 (OS 54, 268). In Kraft seit 1. Januar 1998 (OS 54, 290).
 [^5]: LS 170.4.
@@ -959,7 +965,7 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^17]: LS 175.213.
 [^18]: LS 161.
 [^19]: Fassung gemäss G über die politischen Rechte vom 1. September 2003 (OS 58, 289; ABl 2002, 1507). In Kraft seit 1. Januar 2005 (OS 59, 194).
-[^20]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
+[^20]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 572; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^21]: LS 211.1.
 [^22]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^23]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
@@ -972,8 +978,8 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^30]: SR 142.20.
 [^31]: LS 551.19.
 [^32]: LS 131.1.
-[^33]: §§ 133 ff. der Zivilprozessordnung vom 13. Juni 1976 (LS 271).
-[^34]: §§ 95–103 und 121–200 des Gerichtsverfassungsgesetzes vom 13. Juni 1976 (LS 211.1).
+[^33]: SR 272.
+[^34]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 [^35]: LS 631.1; LS 632.1.
 [^36]: Aufgehoben durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
 [^37]: Eingefügt durch G über Controlling und Rechnungslegung vom 9. Januar 2006 (OS 62, 354; ABl 2004, 89). In Kraft seit 1. April 2008 (OS 63, 134).
@@ -981,34 +987,16 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^39]: Eingefügt durch G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
 [^40]: Fassung gemäss G vom 9. Juli 2007 (OS 62, 446; ABl 2006, 1313). In Kraft seit 1. Januar 2008.
 [^41]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
-[^42]: LS 321.
-[^43]: Text siehe OS 40, 566 ff.
+[^42]: Text siehe OS 40, 566 ff.
+[^43]: Inkrafttreten: 1. Mai 1960 (OS 40, 593).
 [^44]: LS 151.
 [^45]: LS 230.
-[^46]: LS 271.
-[^47]: LS 413.30.
-[^48]: LS 700.1.
-[^49]: LS 711.1.
-[^50]: LS 712.1.
-[^51]: LS 732.1.
-[^52]: SR 721.80.
-[^53]: SR 832.10.
-[^54]: Fassung gemäss G über die Bezirksverwaltung vom 10. März 1985 (OS 49, 363). In Kraft seit 1. Juli 1985 (OS 49, 369).
-[^55]: Eingefügt durch EKZ-Gesetz vom 19. Juni 1983 (OS 48, 753). In Kraft seit 1. Oktober 1985 (OS 49, 435).
-[^56]: Eingefügt durch G Aufgabenteilung und Lastenausgleich (Trägerschaft der Berufsschulen) vom 2. Dezember 1984 (OS 49, 232). In Kraft seit 1. Januar 1986 (OS 49, 404).
-[^57]: Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In Kraft seit 1. Januar 1993 (OS 52, 255).
-[^58]: Fassung gemäss Abfallgesetz vom 25. September 1994 (OS 52, 950). In Kraft seit 1. Januar 1996 (OS 53, 46).
-[^59]: Fassung gemäss G vom 15. März 1998 (OS 54, 502). In Kraft seit 1. Oktober 1998 (OS 54, 672).
-[^60]: Fassung gemäss G vom 29. November 1998 (OS 55, 71). In Kraft seit 1. Juli 1999 (OS 55, 231).
-[^61]: Aufgehoben durch Gesetz über die Gebäudeversicherung vom 7. Februar 1999 (OS 55, 183). In Kraft seit 1. Januar 2000 (OS 55, 338).
-[^62]: Eingefügt durch EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57, 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
-[^63]: Fassung gemäss EG zum Gleichstellungsgesetz vom 29. Oktober 2001 (OS 57, 126; ABl 2000, 519). In Kraft seit 1. Juli 2002 (OS 57, 156).
-[^64]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^65]: Eingefügt durch Anwaltsgesetz vom 17. November 2003 (; OS 59, 72ABl 2002, 1977). In Kraft seit 1. Januar 2005 (OS 59, 144).
-[^66]: Fassung gemäss G über das Sozialversicherungsgericht vom 30. August 2004 (OS 59, 398; ABl 2003, 969). In Kraft seit 1. Januar 2005 (OS 59, 410).
-[^67]: Fassung gemäss Gesetz über die Schaffung rechtlicher Grundlagen für Kostenbeiträge vom 7. März 2005 (OS 60, 277; ABl 2003, 2317). In Kraft seit 1. Januar 2006.
-[^68]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
-[^69]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007, mit Übergangsregelung (OS 62, 271).
-[^70]: Fassung gemäss Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 26. November 2007 (OS 63, 553; ABl 2006, 1201). In Kraft seit 1. Januar 2009.
-[^71]: Aufgehoben durch EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153). In Kraft seit 17. August 2009 (OS 64, 389).
-[^72]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^46]: LS 413.30.
+[^47]: LS 700.1.
+[^48]: LS 711.1.
+[^49]: LS 712.1.
+[^50]: LS 732.1.
+[^51]: SR 721.80.
+[^52]: SR 832.10.
+[^53]: Eingefügt durch Gesetz über die Offenlegung von Interessenbindungen von Richterinnen und Richtern vom 13. Juni 1999 (OS 55, 434). In Kraft seit 1. Januar 2000 (OS 55, 496).
+[^54]: Formale Anpassung der Marginalien gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
