@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2008-04-27"
-source: "https://www.lexfind.ch/tolv/4203/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 101.000
@@ -62,7 +62,7 @@ März 2001 (BBl 2001 1374);
 29. April 2001 (Art. 37 Ziff. 2), Gewährleistungsbeschluss vom 23. September 2002 (BBl 2002 6596);
 28. April 2002 (Art. 7ter Abs. 1), Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887);
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 101.000
 
@@ -109,10 +109,11 @@ ist, dem Kanton zu.
 30. April 2006 (Art. 30 Abs. 9), Gewährleistungsbeschluss vom 18. Juni 2007 (BBI 2007 4933);
 29. April 2007 (Art. 19 Abs. 3, Art. 27 Abs. 2, Art. 30 Abs. 9, Art. 33 Abs. 8 und Art. 46 Abs. 3). Gewährleistungsbeschluss vom 6. März 2008 (BBI 2008 2493);
 27. April 2008 (Art. 46 Abs. 6), Gewährleistungsbeschluss vom 28. Mai 2009 (BBI 2009 4801).
+25. April 2010 (Art. 30 Abs. 3)
 1 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3).
 2 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 101.000
@@ -164,7 +165,7 @@ Abs. 6) und LdsgB vom 29. April 1979 (Art. 7ter Abs. 1). Revision durch LdsgB vo
 Abs. 1 bzw. neu Art. 7 keine Änderung; Abs. 2 aufgehoben, neue Fassung Art. 7bis Abs. 3–8; neue
 Art. Nr. Art. 7ter Abs. 1–6 keine Änderung.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 101.000
 
@@ -218,7 +219,7 @@ von wenigstens Fr. 200’000.— unterstehen dem obligatorischen Referendum.
 2 Abgeändert (Abs. 2) durch LdsgB vom 26. April 1992. Aufgehoben (Abs. 6) durch LdsgB vom
 30. April 1995 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1) durch LdsgB vom 28. April 2002.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
 101.000
@@ -269,7 +270,7 @@ Die Verwaltung des Staatshaushaltes ist insoweit öffentlich, dass die Amtsrechn
 3 Aufgehoben (Abs. 4) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Aufgehoben
 (Abs. 2) und abgeändert (Abs. 3 wird Abs. 2) durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 101.000
 
@@ -315,7 +316,7 @@ An Landsgemeinden und an Gemeindeversammlungen sind alle im Kanton wohnhaften Sc
 3 Abgeändert durch LdsgB vom 25. April 1971. Neue Fassung durch LdsgB vom 29. April 1979. Gemäss Entscheid des Bundesgerichtes vom 27. November 1990 stehen den Frauen die politischen
 Rechte im Kanton gestützt auf Art. 16 KV in Verbindung mit den Art. 8 Abs. 3 und Art. 51 BV zu. Abgeändert durch LdsgB vom 26. April 1992.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
 101.000
@@ -366,7 +367,7 @@ Sonntag im Mai statt.
 LdsgB vom 27. April 2003 (Abs. 1 und 3).
 2 Eingefügt (Abs. 3) durch LdsgB vom 29. April 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 101.000
 
@@ -411,7 +412,7 @@ vom 30. April 1995 (Inkrafttreten gemäss Art. 2 Abs. 3 Üb.).
 3 Abgeändert durch LdsgB vom 27. April 2003.
 4 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 9
 
 101.000
@@ -467,7 +468,7 @@ eine Ausnahme beschliessen.
 3 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 4 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 101.000
 
@@ -536,7 +537,7 @@ und 5) durch LdsgB vom 27. April 2003.
 4 Eingefügt durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert durch LdsgB
 vom 24. April 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 11
 
 101.000
@@ -558,8 +559,7 @@ Sie verteilt die Regierungsgeschäfte unter ihre Mitglieder.
 
 3
 
-Sie vollzieht die Gesetze und Beschlüsse der Landsgemeinde, ebenso die Verordnungen und Beschlüsse des Grossen Rates und die richterlichen Urteile; letztere
-nach Massgabe der Gesetzgebung.
+Sie vollzieht die Gesetze und Beschlüsse der Landsgemeinde sowie die Verordnungen und Beschlüsse des Grossen Rates.
 4
 
 Sie besorgt den diplomatischen Verkehr.
@@ -588,19 +588,18 @@ Fällen in die Verhandlungen miteinzubeziehen.
 10
 
 In die Standeskommission und die Gerichte können nicht zugleich Einsitz nehmen:
-Zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft
+– Zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft
 leben oder eine faktische Lebensgemeinschaft führen. Die Auflösung der Ehe
 bzw. der eingetragenen Partnerschaft hebt den Ausschliessungsgrund nicht
 auf;
 – Verwandte in gerader Linie oder bis zum zweiten Grade in der Seitenlinie;
-–
-
 1 Abgeändert (Abs. 9 -11) durch LdsgB vom 24. April 1949. Abgeändert (Abs. 9) durch LdsgB vom 26.
 April 1992. Ergänzt (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 8) durch LdsgB vom 30. April 1995 (Inkrafttreten: 1. Januar 1997). Abgeändert (Abs. 1, 3
 und 7 - 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vom 30. April 2006
-(Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007.
+(Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007. Abgeändert (Abs. 3)
+durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 101.000
 
@@ -660,7 +659,7 @@ die sechs Mitglieder des Bezirksgerichtes Oberegg. Im inneren Landesteil wählen
 April 1979. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Ergänzt mit
 Abs. 7 durch LdsgB vom 30. April 1995. Abgeändert (Abs. 1) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005. Eingefügt (Abs. 8) durch LdsgB vom 29. April 2007.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 13
 
 101.000
@@ -708,7 +707,7 @@ Vollstreckung der durch die Bezirksgemeinde ergangenen Beschlüsse sowie die
 2 Aufgehoben durch LdsgB vom 30. April 1995 (Ziff. 1; Inkrafttreten: 1. Januar 1997) und 29. April 2001
 (Ziff. 2). Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 101.000
 
@@ -755,7 +754,7 @@ Gesetzgebung nichts anderes bestimmt.
 4 Ergänzt durch LdsgB vom 24. April 1949. Aufgehoben durch LdsgB vom 26. April 1998.
 5 Ergänzt durch LdsgB vom 29. April 1949. Abgeändert (Abs. 1) durch LdsgB vom 27. April 1986.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 15
 
 101.000
@@ -813,7 +812,7 @@ Die Kirchen- und Schulräte bestehen aus fünf bis neun Mitgliedern.
 3 Ergänzt durch LdsgB vom 30. April 1967 (Abs. 3). Abgeändert durch LdsgB vom 29. April 1979. Aufgehoben (Abs. 4, zweiter Teilsatz) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch
 LdsgB vom 29. April 2007. Abgeändert (Abs. 6) durch LdsgB vom 27. April 2008.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 101.000
 
@@ -862,7 +861,7 @@ zu behandeln.
 1 Abgeändert durch LdsgB vom 27. April 2003 und 25. April 2004.
 2 Abgeändert durch LdsgB vom 25. April 1982.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 17
 
 101.000
