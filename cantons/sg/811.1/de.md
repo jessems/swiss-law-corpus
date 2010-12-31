@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/80949/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/80955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16389"
 format: "pdf"
 ---
@@ -3741,8 +3741,8 @@ Unterlassung hin. Es werden keine Kosten berechnet.
 3
 Die Bussenverfügung wird rechtskräftig, wenn der Fehlbare nicht innert
 dreissig Tagen bei der verfügenden Behörde schriftlich Einsprache erhebt
-oder die Einsprache vor Erlass eines Strafbescheides zurückzieht.
-c) Untersuchung und Strafbescheid
+oder die Einsprache vor Erlass eines Strafbefehls zurückzieht.
+c) Untersuchung und Strafbefehl
 1. Eröffnung der Untersuchung
 Art. 257.152
 1
@@ -3753,15 +3753,15 @@ eröffnet.
 2
 Dem Angeschuldigten wird Gelegenheit gegeben, sich zu der gegen ihn
 erhobenen Anschuldigung zu äussern. Er wird auf sein Recht hingewiesen,
-die Aussage und seine Mitwirkung zu verweigern.
-3 Das Untersuchungsverfahren wegen Verletzung von Verfahrenspflichten
+die Aussage und seine Mitwirkung zu verweigern.153
+3
+Das Untersuchungsverfahren wegen Verletzung von Verfahrenspflichten
 wird eröffnet, wenn der Angeschuldigte gegen die Bussenverfügung
 Einsprache erhebt.
 
 2. Verteidigung und Übersetzung
 Art. 258.
-1
-Der Angeschuldigte kann jederzeit einen Verteidiger beiziehen.
+1 Der Angeschuldigte kann jederzeit einen Verteidiger beiziehen.
 2
 In Fällen, in denen die Sach- oder Rechtslage erhebliche Schwierigkeiten
 bietet, wird dem Angeschuldigten auf sein Begehren hin ein amtlicher
@@ -3773,9 +3773,8 @@ Kann der Angeschuldigte dem Strafverfahren wegen Steuerhinterziehung
 nicht folgen, weil er die deutsche Sprache nicht versteht, wird, soweit nötig,
 ein Dolmetscher beigezogen.
 3. Untersuchung
-Art. 259.153
-1
-Das kantonale Steueramt oder die zuständige Gemeindestelle untersucht den
+Art. 259.154
+1 Das kantonale Steueramt oder die zuständige Gemeindestelle untersucht den
 Sachverhalt. Die untersuchende Person kann insbesondere den
 Angeschuldigten befragen und Zeugen einvernehmen.
 2
@@ -3791,36 +3790,36 @@ Gefährdung des Untersuchungszwecks möglich ist. Im Übrigen gelten die im
 Veranlagungsverfahren anwendbaren Bestimmungen über die
 Verfahrensrechte des Steuerpflichtigen und die Mitwirkungspflichten von
 Drittpersonen und Amtsstellen sachgemäss.
-4
-Über die wesentlichen Verhandlungen und die Verfügungen werden
+4 Über die wesentlichen Verhandlungen und die Verfügungen werden
 fortlaufend Protokolle geführt, welche über Inhalt, Ort und Zeit der
 Handlungen und die Namen der anwesenden Personen Auskunft geben.
 4. Zeugeneinvernahme
-Art. 260.154
+Art. 260.155
 1
-Die Zeugeneinvernahme richtet sich nach den Bestimmungen des
-Strafprozessgesetzes155.
-2 Das Bankgeheimnis bleibt zusätzlich vorbehalten.
+Die Zeugeneinvernahme richtet sich nach den Bestimmungen der
+Schweizerischen Strafprozessordnung vom 5. Oktober 2007156.
+2
+Das Bankgeheimnis bleibt zusätzlich vorbehalten.
 5. Abschluss der Untersuchung
-Art. 261.
+Art. 261.157
 1
 Nach Abschluss der Untersuchung wird das Strafverfahren aufgehoben oder
-ein Strafbescheid erlassen.
-2 Vor Erlass eines Strafbescheids wird dem Angeschuldigten Gelegenheit zur
-Stellungnahme eingeräumt.
-6. Strafbescheid
-Art. 262.
-1 Der Strafbescheid bezeichnet den Angeschuldigten, die dem
-Angeschuldigten zur Last gelegte Handlung, die angewendeten
-Gesetzesbestimmungen, die Beweismittel, die Strafe und weist auf die
-Möglichkeit der Einsprache sowie die Folgen der Unterlassung hin. Zudem
-werden Kosten berechnet.
+ein Strafbefehl erlassen.
 2
-Der Strafbescheid wird kurz begründet.
+Vor Erlass eines Strafbefehls wird dem Angeschuldigten Gelegenheit zur
+Stellungnahme eingeräumt.
+6. Strafbefehl
+Art. 262.158
+1
+Der Strafbefehl bezeichnet den Angeschuldigten, die dem Angeschuldigten
+zur Last gelegte Handlung, die angewendeten Gesetzesbestimmungen, die
+Beweismittel, die Strafe und weist auf die Möglichkeit der Einsprache sowie
+die Folgen der Unterlassung hin. Zudem werden Kosten berechnet.
+2
+Der Strafbefehl wird kurz begründet.
 Verjährung der Strafverfolgung
 Art. 263.
-1
-Die Strafverfolgung verjährt:
+1 Die Strafverfolgung verjährt:
 a) bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter
 Steuerhinterziehung vier Jahre nach dem rechtskräftigen Abschluss des
 Verfahrens, in dem die Verfahrenspflichten verletzt oder die versuchte
@@ -3844,25 +3843,24 @@ verlängert werden.
 
 Gerichtliche Beurteilung durch die Verwaltungsrekurskommission
 a) Einsprache
-Art. 264.
+Art. 264.159
 1
-Der Angeschuldigte kann gegen den Strafbescheid innert 30 Tagen seit der
-Eröffnung schriftlich Einsprache beim kantonalen Steueramt oder, wenn
+Der Angeschuldigte kann gegen den Strafbefehl innert dreissig Tagen seit
+der Eröffnung schriftlich Einsprache beim kantonalen Steueramt oder, wenn
 dieser Straftatbestand in Gemeindesteuersachen betrifft, beim Gemeinderat
 erheben.
 2
 Ist Einsprache erhoben worden, erfolgt die Überweisung zur gerichtlichen
 Beurteilung.
-3
-Der Strafbescheid wird rechtskräftig, wenn keine Einsprache erhoben oder
-die Einsprache vor Beginn der Gerichtsverhandlung zurückgezogen wird.
+3 Der Strafbefehl wird rechtskräftig, wenn keine Einsprache erhoben oder die
+Einsprache vor Beginn der Gerichtsverhandlung zurückgezogen wird.
 b) Überweisung der Akten und Anklage
-Art. 265.
+Art. 265.160
 1
 Die Einsprache wird mit den Akten unverzüglich an die
 Verwaltungsrekurskommission überwiesen.
 2
-Der Strafbescheid gilt als Anklage.
+Der Strafbefehl gilt als Anklage.
 c) Vorbereitung der Hauptverhandlung
 Art. 266.
 1
@@ -3881,7 +3879,8 @@ Beweisverfahren durch.
 3
 Die Verwaltungsrekurskommission würdigt die Beweise frei. Sie ist an die
 Veranlagung einer Nachsteuer nicht gebunden.
-4 Die Urteilsverkündung ist öffentlich.
+4
+Die Urteilsverkündung ist öffentlich.
 e) Erscheinungspflicht des Angeschuldigten
 Art. 268.
 1
@@ -3892,7 +3891,8 @@ Gründen erlassen.
 Bleibt der Angeschuldigte der Verhandlung fern, ohne dass ihm das
 persönliche Erscheinen erlassen worden ist, wird Rückzug seines Begehrens
 um gerichtliche Beurteilung angenommen.
-3 War der Angeschuldigte unverschuldet verhindert, an der Hauptverhandlung
+3
+War der Angeschuldigte unverschuldet verhindert, an der Hauptverhandlung
 teilzunehmen, kann er innert zehn Tagen seit der Urteilszustellung eine
 Neubeurteilung verlangen.
 f) Verweisung auf das Rekursverfahren
@@ -3903,7 +3903,8 @@ Vorschriften über das Rekursverfahren bei der Veranlagung für die
 Staatssteuer sachgemäss.
 Beschwerde
 Art. 270.
-1 Gegen den Entscheid der Verwaltungsrekurskommission können der
+1
+Gegen den Entscheid der Verwaltungsrekurskommission können der
 Verurteilte, das kantonale Steueramt und, wenn dieser Straftatbestände in
 Gemeindesteuersachen betrifft, der Gemeinderat innert 14 Tagen Beschwerde
 
@@ -3925,7 +3926,7 @@ Die Bestimmungen über den Steuerbezug gelten sachgemäss.
 
 Zweiter Abschnitt: Steuervergehen
 Steuerbetrug
-Art. 272.156
+Art. 272.161
 1
 Wer zum Zweck der Steuerhinterziehung nach Art. 248 bis 250 dieses
 Erlasses gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie
@@ -3940,7 +3941,7 @@ Straftaten abgesehen, die zum Zweck dieser Steuerhinterziehung begangen
 wurden. Diese Bestimmung wird auch in den Fällen nach Art. 250 Abs. 4 und
 Art. 254bis Abs. 3 und 4 dieses Erlasses angewendet.
 Veruntreuung von Quellensteuern
-Art. 273.157
+Art. 273.162
 1
 Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene
 Steuern zu seinem oder eines andern Nutzen verwendet, wird mit Gefängnis
@@ -3958,10 +3959,10 @@ Quellensteuern begangen wurden, abgesehen. Diese Bestimmung wird auch
 in den Fällen nach Art. 250 Abs. 4 und Art. 254bis Abs. 3 und 4 dieses
 Erlasses angewendet.
 Verfahren
-Art. 274.158
+Art. 274.163
 1
-Das Verfahren richtet sich nach den Bestimmungen des
-Strafprozessgesetzes159.
+Das Verfahren richtet sich nach den Bestimmungen der Schweizerischen
+Strafprozessordnung vom 5. Oktober 2007164.
 Verjährung der Strafverfolgung
 Art. 275.
 1 Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von zehn
@@ -3977,14 +3978,14 @@ FÜNFTER TEIL: SCHLUSSBESTIMMUNGEN
 Änderung bisherigen Rechts
 a) Finanzausgleichsgesetz
 Art. 276.
-Das Finanzausgleichsgesetz vom 9. Juni 1985 160 wird wie folgt geändert:
+Das Finanzausgleichsgesetz vom 9. Juni 1985 165 wird wie folgt geändert:
 
 Art. 28bis.
 1
 Erhebt eine politische Gemeinde einen Gesamtsteuerfuss von
 weniger als 75 Prozent des Maximalsteuerfusses, so werden ihre
 
-Anteile nach Art. 8 und 10 des Steuergesetzes161 um höchstens
+Anteile nach Art. 8 und 10 des Steuergesetzes166 um höchstens
 drei Fünftel gekürzt.
 2
 Der Regierungsrat bestimmt das Ausmass der Kürzung durch
@@ -3993,19 +3994,19 @@ Verordnung.
 b) EG zum Schweizerischen Zivilgesetzbuch
 Art. 277.
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 3. Juli
-1911 / 22. Juni 1942162 wird wie folgt geändert:
+1911 / 22. Juni 1942167 wird wie folgt geändert:
 
 Art. 167. Abs. 2.
 1
 Ein gesetzliches Grundpfandrecht, das allen eingetragenen
 Grundpfandrechten vorgeht, besteht besonders für:
 5.die Grundstückgewinnsteuern, Grundsteuern und
-Handänderungssteuern nach dem Steuergesetz 163. Das
+Handänderungssteuern nach dem Steuergesetz 168. Das
 Pfandrecht erlöscht drei Jahre nach Entstehen des
 Steueranspruchs.
 c) Verwaltungsrechtspflege
 Art. 278.
-Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 164 wird wie
+Das Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965 169 wird wie
 folgt geändert:
 a)Art. 16 Abs. 3 wird aufgehoben.
 b)Art. 28 Abs. 3 zweiter Satz wird wie folgt geändert:
@@ -4013,7 +4014,7 @@ Vorbehalten bleiben Änderungen der Verfügung bei
 schuldhafter Nichtentrichtung einer Abgabe oder in
 Wiederaufnahmeverfahren gemäss Art. 81 ff. dieses Gesetzes
 und in Revisionsverfahren gemäss Art. 197 des
-Steuergesetzes165.
+Steuergesetzes170.
 c)Art. 41 lit. f Ziff. 1bis wird wie folgt geändert:
 Einspracheentscheide des kantonalen Steueramtes betreffend
 Steuerbezug sowie Ausgleichs-, Verzugs- und
@@ -4022,17 +4023,17 @@ Rückerstattungszinsen;
 Aufhebung bisherigen Rechts
 Art. 279.
 1
-Das Steuergesetz vom 23. Juni 1970 166 wird aufgehoben.
+Das Steuergesetz vom 23. Juni 1970 171 wird aufgehoben.
 Übergangsbestimmungen
 a) Leistungen aus beruflicher Vorsorge und aus obligatorischer
 Unfallversicherung
 Art. 280.
 1
-Von den Leistungen aus beruflicher Vorsorge 167, die vor dem 1. Januar
+Von den Leistungen aus beruflicher Vorsorge 172, die vor dem 1. Januar
 1987 erstmals fällig wurden, von den Leistungen, die auf einem vor dem 1.
 Januar 1985 begründeten Vorsorgeverhältnis beruhen und vor dem 1. Januar
 2002 erstmals fällig werden, sowie von den gesetzlichen Renten und
-Abfindungen für Nichtberufsunfälle168, die sich vor dem 1. Januar 1987
+Abfindungen für Nichtberufsunfälle173, die sich vor dem 1. Januar 1987
 ereignet haben, sind steuerfrei:
 a) 40 Prozent der Einkünfte, wenn die Leistungen, auf denen der Anspruch
 des Steuerpflichtigen beruht, ausschliesslich vom Steuerpflichtigen
@@ -4055,7 +4056,7 @@ Versicherte das 60. Altersjahr vollendet hat.
 c) Beiträge für den Einkauf von Beitragsjahren
 Art. 282.
 1
-Beiträge für den Einkauf von Beitragsjahren in der beruflichen Vorsorge 169
+Beiträge für den Einkauf von Beitragsjahren in der beruflichen Vorsorge 174
 
 können nicht abgezogen werden, wenn das Vorsorgeverhältnis vor dem 1.
 Januar 1985 begründet wurde und ein Anspruch auf Altersleistungen vor dem
@@ -4063,12 +4064,12 @@ Januar 1985 begründet wurde und ein Anspruch auf Altersleistungen vor dem
 
 d) Ergänzende Vermögenssteuer
 1. Beginn für die Berechnung
-Art. 283.170
+Art. 283.175
 1
 Für die Berechnung der ergänzenden Vermögenssteuer nach Art. 61 dieses
 Gesetzes gilt als frühester Zeitpunkt der 1. Januar 1987.
 2. Grundlage für die Berechnung
-Art. 283bis.171
+Art. 283bis.176
 1
 Fällt der Anfang der massgebenden Dauer für die Berechnung der
 ergänzenden Vermögenssteuer gemäss Art. 61 Abs. 1 dieses Gesetzes in die
@@ -4198,7 +4199,7 @@ der Veränderung betroffenen Vermögensteile der Zeitpunkt des die
 Zwischenveranlagung auslösenden Ereignisses massgebend.
 d) Steuerberechnung
 1. Sozialabzüge beim Einkommen
-Art. 290.172
+Art. 290.177
 1 Vom Reineinkommen werden für die Steuerberechnung abgezogen:
 a) als allgemeiner Abzug Fr. 2200.- für jeden Steuerpflichtigen;
 b) als Kinderabzug Fr. 5000.- für jedes minderjährige, unter der elterlichen
@@ -4234,7 +4235,7 @@ Die Sozialabzüge werden nach den Verhältnissen bei Beginn der
 Steuerperiode 1999 oder der Steuerpflicht festgelegt.
 
 2. Sozialabzüge beim Vermögen
-Art. 291.173
+Art. 291.178
 1
 Vom Reinvermögen werden für die Steuerberechnung abgezogen:
 a) für jeden Steuerpflichtigen Fr. 50 000.-;
@@ -4458,7 +4459,7 @@ Steuerpflichtigen, ermässigt sich der Abzug je Fr. 1000.- Mehreinkommen
 um Fr. 200.-.
 b) Berechnung der Vermögenssteuer
 1. Sozialabzüge
-Art. 301.174
+Art. 301.179
 1
 Vom Reinvermögen werden für die Steuerberechnung abgezogen:
 a) für jeden Steuerpflichtigen Fr. 50 000.-;
@@ -4494,9 +4495,9 @@ und 2000 enden
 a) Beginn und Ende der Steuerpflicht
 Art. 304.
 1
-Im Verhältnis zu Kantonen, welche Art. 22 StHG 175 noch nicht umgesetzt
+Im Verhältnis zu Kantonen, welche Art. 22 StHG 180 noch nicht umgesetzt
 haben, werden Art. 77 Abs. 1 zweiter Satz und Abs. 2 zweiter Satz dieses
-Gesetzes bis zum Ablauf der Anpassungsfrist von Art. 72 StHG176nicht
+Gesetzes bis zum Ablauf der Anpassungsfrist von Art. 72 StHG181nicht
 angewendet.
 b) Berechnung der Gewinnsteuer
 Art. 305.
@@ -4522,7 +4523,7 @@ Art. 307.
 Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit
 beschränkter Haftung und Genossenschaften, die bereits vor dem 1. Januar
 1999 als Holding- oder Sitzgesellschaft gemäss Art. 76 des Steuergesetzes
-vom 23. Juni 1970177 besteuert wurden, entrichten keine Steuer vom Gewinn,
+vom 23. Juni 1970182 besteuert wurden, entrichten keine Steuer vom Gewinn,
 wenn:
 a) ihre Aktiven oder Erträgnisse wenigstens zu 70 Prozent aus Beteiligungen
 an anderen Gesellschaften gemäss Art. 90 Abs. 1 dieses Gesetzes bestehen
@@ -4602,7 +4603,7 @@ Vergangenheitsbemessung ausgefüllte Steuererklärung eingereicht werden.
 Sie kann zur Ermittlung des mutmasslichen Steuerbetrages für die vorläufige
 Steuerrechnung gemäss Art. 210 dieses Gesetzes berücksichtigt werden.
 b) Ausserordentliche Einkünfte
-Art. 314.178
+Art. 314.183
 1
 Ausserordentliche Einkünfte, die in den Jahren 1999 und 2000 oder in
 einem Geschäftsjahr erzielt werden, das in diesen Jahren abgeschlossen wird,
@@ -4621,7 +4622,7 @@ begründeter Abschreibungen und Rückstellungen zurückzuführen sind.
 Der Steueranspruch entsteht mit Beginn der Steuerperiode 2001.
 Ausgleichszinsen gemäss Art. 212 dieses Gesetzes werden nicht berechnet.
 c) Ausserordentliche Aufwendungen
-Art. 315.179
+Art. 315.184
 1
 Von dem der Hauptveranlagung und allfälligen Zwischenveranlagungen für
 die Steuerperioden 1999 und 2000 zugrundegelegten steuerbaren Einkommen
@@ -4653,17 +4654,17 @@ Art. 316.
 notwendige rechtsetzende Erlass angewendet werden kann, längstens bis 31.
 Dezember 2000.
 Rückwirkung neuen Rechts
-Art. 316bis.180
+Art. 316bis.185
 1
 Art. 48 Abs. 1 Bst. c und Art. 50 Abs. 4 dieses Erlasses in der Fassung
-gemäss II. Nachtrag vom 24. September 2006181 sowie Art. 52 dieses Erlasses
+gemäss II. Nachtrag vom 24. September 2006186 sowie Art. 52 dieses Erlasses
 in der Fassung gemäss Verordnung über die Änderung des Steuergesetzes
-vom 22. November 2005182 werden rückwirkend auf alle rechtskräftigen und
+vom 22. November 2005187 werden rückwirkend auf alle rechtskräftigen und
 noch nicht rechtskräftigen Veranlagungen der Steuerperioden 2001 bis 2006
 angewendet. Die Anwendung bisherigen Rechts bleibt vorbehalten, wenn
 dieses für den Steuerpflichtigen eine tiefere Steuerbelastung zur Folge hat.
 Anpassung an veränderte Verhältnisse
-Art. 317.183
+Art. 317.188
 1
 Wenn sich der Landesindex der Konsumentenpreise gegenüber dem Index
 des Monats Dezember 2010 um wenigstens 3 Prozent verändert, unterbreitet
@@ -4694,7 +4695,7 @@ Art. 319.
 1
 Dieses Gesetz wird ab 1. Januar 1999 angewendet.
 
-Schlussbestimmungen des III. Nachtrags vom 28. September 2008184
+Schlussbestimmungen des III. Nachtrags vom 28. September 2008189
 II.
 Verluste gelten nach Art. 86 Abs. 1 dieses Erlasses als berücksichtigt, wenn
 für eine Steuerperiode die Minimalsteuer nach Art. 100 dieses Erlasses nach
@@ -4707,12 +4708,12 @@ b) Art. 32bis, Art. 33 Abs. 1 Bst. c, Art. 43, Art. 45 Abs. 1 Bst. a, Art. 52bis
 Art. 55, Art. 87 Abs. 1 und 4, Art. 90 Abs. 1 und Art. 91 Abs. 1 bis 3
 dieses Erlasses ab der Inkraftsetzung des Bundesgesetzes über die
 Verbesserungen der steuerlichen Rahmenbedingungen für
-unternehmerische Tätigkeiten und Investitionen vom 23. März 2007185;
+unternehmerische Tätigkeiten und Investitionen vom 23. März 2007190;
 c) die übrigen Bestimmungen dieses Erlasses ab 1. Januar 2009.
 
-Schlussbestimmungen des VI. Nachtrags vom 28. Juli 2009186
+Schlussbestimmungen des VI. Nachtrags vom 28. Juli 2009191
 II.
-Abschnitt IV des III. Nachtrags zum Steuergesetz vom 28. September 2008 187
+Abschnitt IV des III. Nachtrags zum Steuergesetz vom 28. September 2008 192
 wird wie folgt geändert:
 Angewendet werden:
 a) Abschnitt I Art. 8 Abs. 1 Bst. a und Art. 50 Abs. 1 und 2 sowie Abschnitt
@@ -4721,7 +4722,7 @@ b) Art. 32bis, Art. 33 Abs. 1 Bst. c, Art. 43, Art. 45 Abs. 1 Bst. a, Art. 52bis
 Art. 55, Art. 87 Abs. 1 und 4, Art. 90 Abs. 1 und Art. 91 Abs. 1 bis 3
 dieses Erlasses ab der Inkraftsetzung des Bundesgesetzes über die
 Verbesserungen der steuerlichen Rahmenbedingungen für
-unternehmerische Tätigkeiten und Investitionen vom 23. März 2007188;
+unternehmerische Tätigkeiten und Investitionen vom 23. März 2007193;
 c) die übrigen Bestimmungen dieses Erlasses ab 1. Januar 2009.
 III.
 Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, wird Art. 203bis
@@ -4736,7 +4737,8 @@ am 9. April 1998; in Vollzug ab 1. Januar 1999. Geändert durch NG vom
 24. September 2006, nGS 41-85; Art. 61 FAG vom 23. September 2007, nGS
 43-38 (sGS 813.1); IV. Nachtrag vom 10. Juni 2008, nGS 43-140; III.
 Nachtrag vom 28. September 2008, nGS 43-159; VI. Nachtrag vom 28. Juli
-2009, nGS 44-119; VII. Nachtrag vom 16. Juni 2009, nGS 44-120.
+2009, nGS 44-119; VII. Nachtrag vom 16. Juni 2009, nGS 44-120; Art. 80
+EG-StPO vom 3. August 2010, nGS 45-102 (sGS 962.1).
 2 ABl 1997, 937.
 3 ABl 1997, 1405.
 4 ABl 1998, 87.
@@ -4772,8 +4774,8 @@ angewendet.
 27 Fassung gemäss III. Nachtrag. Die Änderung wird ab der Inkraftsetzung
 (AS 2008, 2902: 1. Januar 2011) des Bundesgesetzes über die
 Verbesserungen der steuerlichen Rahmenbedingungen für unternehmerische
-Tätigkeiten und Investitionen vom 23. März 2007 (BBl 2007, 2321 ff.)
 
+Tätigkeiten und Investitionen vom 23. März 2007 (BBl 2007, 2321 ff.)
 angewendet. Für den bis 31. Dezember 2010 geltenden Wortlaut siehe nGS
 42-73 (sGS 811.1).
 28 SR 642.21.
@@ -4845,8 +4847,8 @@ angewendet. Für den bis 31. Dezember 2010 geltenden Wortlaut siehe nGS
 Verbesserungen der steuerlichen Rahmenbedingungen für unternehmerische
 Tätigkeiten und Investitionen vom 23. März 2007 (BBl 2007, 2321 ff.)
 angewendet. Für den bis 31. Dezember 2010 geltenden Wortlaut siehe nGS
-42-73 (sGS 811.1).
 
+42-73 (sGS 811.1).
 70 Fassung gemäss III. Nachtrag. Die Änderung wird ab der Inkraftsetzung
 (AS 2008, 2902: 1. Januar 2011) des Bundesgesetzes über die
 Verbesserungen der steuerlichen Rahmenbedingungen für unternehmerische
@@ -4918,8 +4920,8 @@ Schwarzarbeit, SR 822.411.
 128 Fassung gemäss III. Nachtrag.
 129 Fassung gemäss II. Nachtrag.
 130 Fassung gemäss II. Nachtrag.
-131 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
 
+131 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
 132 Fassung gemäss II. Nachtrag.
 133 Fassung gemäss III. Nachtrag.
 134 BG über Schuldbetreibung und Konkurs vom 11. April 1889, SR 281.1.
@@ -4940,44 +4942,53 @@ Gemeinden vom 14. Dezember 1990, SR 642.14.
 148 Eingefügt durch VI. Nachtrag.
 149 SR 221.301.
 150 SR 221.301.
-151 Fassung gemäss II. Nachtrag.
-152 Fassung gemäss III. Nachtrag.
-153 Fassung gemäss III. Nachtrag.
-154 Fassung gemäss NG.
-155 sGS 962.1.
-156 Fassung gemäss VI. Nachtrag.
-157 Fassung gemäss VI. Nachtrag.
-158 Fassung gemäss NG.
-159 sGS 962.1.
-160 sGS 813.1.
-161 nGS 29-70 (sGS 811.1).
-162 sGS 911.1.
-163 nGS 29-70 (sGS 811.1).
-164 sGS 951.1.
-165 nGS 29-70 (sGS 811.1).
-166 nGS 29-70.
-167 Vgl. Art. 83 des BG über die berufliche Alters-, Hinterlassenen- und
+151 Geändert durch EG-StPO, sGS 962.1).
+152 Geändert durch EG-StPO, sGS 962.1).
+153 Der unveränderte Abs. 2 wurde im Rahmen der Änderung durch das
+EG-StPO irrtümlicherweise nicht mitgeführt. Der Fehler wird bei der
+nächsten Änderung des StG im ordentlichen Verfahren berichtigt.
+154 Fassung gemäss III. Nachtrag.
+155 Geändert durch EG-StPO, sGS 962.1).
+156 Schweizerische Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+abgekürzt StPO).
+157 Geändert durch EG-StPO, sGS 962.1).
+158 Geändert durch EG-StPO, sGS 962.1).
+159 Geändert durch EG-StPO, sGS 962.1).
+160 Geändert durch EG-StPO, sGS 962.1).
+161 Fassung gemäss VI. Nachtrag.
+162 Fassung gemäss VI. Nachtrag.
+163 Geändert durch EG-StPO, sGS 962.1).
+164 Schweizerische Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+abgekürzt StPO).
+165 sGS 813.1.
+166 nGS 29-70 (sGS 811.1).
+167 sGS 911.1.
+168 nGS 29-70 (sGS 811.1).
+169 sGS 951.1.
+170 nGS 29-70 (sGS 811.1).
+171 nGS 29-70.
+172 Vgl. Art. 83 des BG über die berufliche Alters-, Hinterlassenen- und
 Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
-168 Vgl. BG über die Unfallversicherung vom 20. März 1981, SR 832.20.
-169 Vgl. Art. 81 Abs. 2 des BG über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
-170 Geändert durch GGS.
-171 Eingefügt durch GGS.
-172 Fassung gemäss NG; Art. 290 Abs. 2 in Vollzug ab 1. Januar 1999.
-173 Fassung gemäss NG; Art. 291 Abs. 2 in Vollzug ab 1. Januar 1999.
-174 Fassung gemäss NG.
-175 BG über die Harmonisierung der direkten Steuern der Kantone und
+173 Vgl. BG über die Unfallversicherung vom 20. März 1981, SR 832.20.
+174 Vgl. Art. 81 Abs. 2 des BG über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge vom 25. Juni 1982, SR 831.40.
+175 Geändert durch GGS.
+176 Eingefügt durch GGS.
+177 Fassung gemäss NG; Art. 290 Abs. 2 in Vollzug ab 1. Januar 1999.
+178 Fassung gemäss NG; Art. 291 Abs. 2 in Vollzug ab 1. Januar 1999.
+179 Fassung gemäss NG.
+180 BG über die Harmonisierung der direkten Steuern der Kantone und
 Gemeinden vom 14. Dezember 1990, SR 642.14.
-176 BG über die Harmonisierung der direkten Steuern der Kantone und
+181 BG über die Harmonisierung der direkten Steuern der Kantone und
 Gemeinden vom 14. Dezember 1990, SR 642.14.
-177 nGS 29-70.
-178 Fassung gemäss NG; Art. 314 Abs. 1 in Vollzug ab 1. Januar 1999.
-179 Fassung gemäss NG; Art. 315 in Vollzug ab 1. Januar 1999.
-180 Eingefügt durch IV. Nachtrag.
-181 nGS 41-85 (sGS 811.1).
-182 nGS 41-18 (sGS 811.110).
-183 Fassung gemäss VI. Nachtrag.
-184 nGS 43-159.
-185 BBl 2007, 2321 ff. (AS 2008,2902: in Vollzug ab 1. Januar 2011).
-186 nGS 44-119.
-187 nGS 43-159 (sGS 811.1).
-188 BBl 2007, 2321 ff. (AS 2008, 2902: in Vollzug ab 1. Januar 2011).
+182 nGS 29-70.
+183 Fassung gemäss NG; Art. 314 Abs. 1 in Vollzug ab 1. Januar 1999.
+184 Fassung gemäss NG; Art. 315 in Vollzug ab 1. Januar 1999.
+185 Eingefügt durch IV. Nachtrag.
+186 nGS 41-85 (sGS 811.1).
+187 nGS 41-18 (sGS 811.110).
+188 Fassung gemäss VI. Nachtrag.
+189 nGS 43-159.
+190 BBl 2007, 2321 ff. (AS 2008,2902: in Vollzug ab 1. Januar 2011).
+191 nGS 44-119.
+192 nGS 43-159 (sGS 811.1).
+193 BBl 2007, 2321 ff. (AS 2008, 2902: in Vollzug ab 1. Januar 2011).
