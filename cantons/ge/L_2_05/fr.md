@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177997/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177998/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -704,20 +704,18 @@ du département de la sécurité, de la police et de l’environnement(28).
 6 Pour les participations aux travaux, l’inscription d’une hypothèque légale peut être requise dès l’approbation du projet définitif par le Conseil d’Etat.
 
 Chapitre IV Voies de recours
-Section 1 Recours à la commission cantonale de recours en matière administrative (27)
+Section 1 Recours au Tribunal administratif de première instance (30)
 Art. 130 (27) Recours
 A l'exception des cas où la loi prévoit une procédure d'opposition, toute décision ou sanction prise par le département de l’intérieur et de la mobilité ou le département de la sécurité, de
-la police et de l’environnement(28) ou une commune en application de la présente loi ou de ses règlements d'exécution peut faire l'objet d'un recours à la commission cantonale de
-recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+la police et de l’environnement(28) ou une commune en application de la présente loi ou de ses règlements d'exécution peut faire l'objet d'un recours au Tribunal administratif de
+première instance(30), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 [Art. 131, 132] (2)
 Art. 133 (18)
 [Art. 134, 135] (2)
 Art. 136 (18)
 
-Section 2(4) Recours au Tribunal administratif
-Art. 137 (18) Principe
-Le recours au Tribunal administratif contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi par les articles 56A et suivants de la loi sur
-l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+Section 2(30)
+Art. 137 (29)
 [Art. 138, 139, 140, 141, 142](2)
 Art. 143 (4)
 [Art. 144, 145, 146, 147](2)
@@ -729,9 +727,9 @@ Titre VII Dispositions transitoires et finales
 Chapitre I Dispositions transitoires
 Art. 151 Rétroactivité
 Les contributions d’écoulement et d’épuration sont applicables avec effet rétroactif aux immeubles raccordés au réseau public d’égouts sans épuration préalable et dont :
-
 a) les propriétaires se sont engagés lors de ce raccordement à payer les contributions concernant l’épuration collective des eaux usées;
 b) l’autorisation de construire a été délivrée à leur propriétaire sous réserve du paiement de ces contributions.
+
 Art. 152 Taxe provisoire
 Les immeubles qui ont été soumis au paiement des taxes prévues par le règlement du 18 novembre 1958 autorisant le département de l’intérieur et de la mobilité (28) à percevoir une
 taxe provisoire d’épuration des eaux restent soumis à ce même règlement et sont, par conséquent, exonérés du paiement de la contribution d’épuration.
@@ -833,6 +831,9 @@ a. : 34/5, 55/3f, 85, 86, 87, 96, 98
 27. n.t. : section 1 du chap. IV du titre VI, 130
 28. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/4, 15/6, 19/1, 33/5, 38, 39/1 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1,
 66/2, 67/1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 152, 154A)
+29. a. : 137
+30. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. IV du titre VI, 130);
+a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 
 19.04.1963 31.05.1963
 06.12.1968 01.03.1969
@@ -867,3 +868,5 @@ a. : 34/5, 55/3f, 85, 86, 87, 96, 98
 23.03.2007 01.01.2008
 18.09.2008 01.01.2009
 18.05.2010 18.05.2010
+26.09.2010 01.01.2011
+01.01.2011 01.01.2011
