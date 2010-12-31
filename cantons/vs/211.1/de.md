@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2008-11-07"
-source: "https://www.lexfind.ch/tolv/96204/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/96207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18982"
 format: "pdf"
 ---
@@ -21,18 +21,18 @@ eingesehen den Artikel 52 des Schlusstitels des Zivilgesetzbuches;
 eingesehen die Artikel 31 und 42, Absätze 1 und 2 der Verfassung des Kantons Wallis;
 auf Vorschlag des Staatsrates,
 verordnet:
-Art. 1
+Art. 19
 Gegenstand des Gesetzes
 1
-Unter Vorbehalt gegenteiliger Bestimmungen des Bundesrechts bestimmt
-das vorliegende Gesetz die Zuständigkeit der mit der Anwendung des Bundesprivatrechts beauftragten Behörden sowie das vor diesen Behörden anwendbare Verfahren.
+Das vorliegende Gesetz bestimmt die Zuständigkeit der mit der Anwendung
+des Bundesprivatrechts beauftragten Behörden.
 2
 Es enthält ausserdem die ergänzenden kantonalen Bestimmungen zum Bundesprivatrecht.
 3
-Die kantonale Spezialgesetzgebung bleibt vorbehalten.
+Die Bestimmungen des Gesetzes über die Rechtspflege, des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung, des kantonalen Arbeitsgesetzes und der Spezialgesetzgebung bleiben vorbehalten.
 4
-Jede im vorliegenden Gesetz benutzte Bezeichnung einer Person, eines Status, einer Funktion oder eines Berufes wird für Frau und Mann im gleichen
-Sinne verwendet.
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann oder Frau.
 
 1. Titel: Anwendung des Bundesprivatrechts
 1. Kapitel: Allgemeines
@@ -44,26 +44,20 @@ Titels) anvertraut.
 2
 Überlässt das vorliegende Gesetz oder die Ausführungsgesetzgebung die
 Entscheide nicht den Verwaltungsbehörden, so sind, unter Vorbehalt gegenteiliger Bestimmungen des Bundesrechts, die Gerichtsbehörden zuständig.
-Art. 3
-Streitige und nichtstreitige Sachen
-1
-Die Zuständigkeit der Gerichtsbehörden umfasst die streitigen und die nichtstreitigen Sachen.
-
-211.1
--22
-
-Streitig im Sinne des vorliegenden Gesetzes sind zivile Streitigkeiten, wie sie
-im Bundesgesetz über die Organisation der Bundesrechtspflege definiert werden.
+Art. 39
+Aufgehoben
 Art. 4
 Revision des Bundesrechts
 Soweit eine Anpassung an neue Bestimmungen des Bundesrechts notwendig
 ist, wird das vorliegende Gesetz durch ein Einführungsgesetz im Sinne der
-Kantonsverfassung vom Grossen Rat aufgehoben oder abgeändert.
+
+211.1
+-2Kantonsverfassung vom Grossen Rat aufgehoben oder abgeändert.
 
 2. Kapitel: Zivile Verwaltungssachen
 1. Zuständigkeit und Verfahren im Allgemeinen
 a) Allgemeine Bestimmungen
-Art. 55
+Art. 55,9
 Anwendbares Recht
 1
 Unter Vorbehalt der Bestimmungen des Bundesrechts ist das Gesetz über das
@@ -72,8 +66,9 @@ Entscheide der Verwaltungsbehörden anwendbar.
 2
 Unter Vorbehalt des Bundesrechts und der folgenden Bestimmungen kann
 jeder durch eine Verwaltungsbehörde in erster Instanz oder auf Beschwerde
-hin gefällte Entscheid in Bezug auf eine Streitigkeit über zivilrechtliche Ansprüche und Verpflichtungen, sofern weder die Verwaltungsgerichtsbeschwerde an die öffenlichrechtliche Abteilung des Kantonsgerichts noch die
-Beschwerde an das kantonale Versicherungsgericht zulässig ist, an die zivilrechtliche Abteilung des Kantonsgerichts weitergezogen werden. Die Beschwerde folgt den Regeln der Berufung. Der Gerichtsstand wird durch Artikel 88 des vorliegenden Gesetzes bestimmt.
+hin gefällte Entscheid in Bezug auf eine Streitigkeit über zivilrechtliche Ansprüche und Verpflichtungen an die zivilrechtliche Abteilung des Kantonsgerichts weiter gezogen werden, sofern weder die Verwaltungsgerichtsbeschwerde an die öffentlichrechtliche Abteilung des Kantonsgerichts noch die
+Beschwerde an die Sozialversicherungsabteilung des Kantonsgerichts zulässig
+ist.
 
 b) Besondere Zuständigkeiten
 Art. 6
@@ -91,15 +86,15 @@ Gemeinderat
 Der Gemeinderat ist die zuständige Behörde für:
 1. die Aufsicht über Stiftungen, die nach ihrer Bestimmung der Gemeinde
 angehören (Art. 84 ZGB); vorbehalten bleiben Entscheide, die ausschliesslich vom zuständigen Departement zu treffen sind;
-
-211.1
--32. Aufgehoben
+2. Aufgehoben
 3. die Erhebung der Klage zur Anfechtung der Anerkennung gemäss den
 Artikeln 259, Absatz 2 und 260a, Absatz 1 ZGB oder jene zur Anfechtung
 der Adoption (Art. 269a ZGB) sowie die Verteidigung gegen die Vaterschaftsklage im Sinne von Artikel 261, Absatz 2 ZGB;
 4. das Verbot des Betretens von Wald und Weide im Interesse der Kulturen
 (Art. 699 Abs. 1 ZGB), ohne Beeinträchtigung der durch die Forstdienste
-in Anwendung der Forstgesetzgebung des Bundes und des Kantons getroffenen Entscheide;
+
+211.1
+-3in Anwendung der Forstgesetzgebung des Bundes und des Kantons getroffenen Entscheide;
 5. die Durchsetzung der Vollziehung von Auflagen, welche in unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen enthalten sind,
 wenn die Vollziehung dieser Auflagen im Interesse der Gemeinde liegt (Art.
 482 ZGB, 246 Abs. 2 OR).
@@ -116,7 +111,7 @@ wenn die Vollziehung dieser Auflagen im Interesse des Bezirkes oder mehrerer Gem
 3. die Überwachung der Auslosung der in Serie herausgegebenen Gülten
 (Art. 882 ZGB);
 2
-Im übrigen kann er die Unterschrift einer Person beglaubigen, die in einer
+Im Übrigen kann er die Unterschrift einer Person beglaubigen, die in einer
 der Gemeinden seines Bezirkes wohnsässig ist (Art. 195).
 Art. 101
 Zuständiges Departement
@@ -136,15 +131,15 @@ Abs. 1, 1. Satz ZGB);
 6. die Bewilligung zur Adoption (Art. 268 ZGB);
 7. die Mitteilung der Strafen und Massnahmen an die Vormundschaftsbehörde, welche zur Bevormundung eines Verurteilten führen können
 (Art. 371 Abs. 2 ZGB);
-
-211.1
--48. die Durchsetzung der Vollziehung von Auflagen, welche in unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen enthalten
+8. die Durchsetzung der Vollziehung von Auflagen, welche in unentgeltlichen Zuwendungen unter Lebenden oder von Todes wegen enthalten
 sind, wenn die Vollziehung dieser Auflagen im Interesse des Kantons
 oder mehrerer Bezirke liegt (Art. 482 ZGB, 246 Abs. 2 OR);
 9. die Ermächtigung an Geldinstitute und Genossenschaften zur Annahme
 der Viehverpfändung (Art. 885 ZGB);
 10. das Erstellen von Normalarbeitsverträgen (Art. 359 bis 360 OR) und die
-Ausdehnung eines Gesamtarbeitsvertrages (Art. 7 Abs. 2 des Bundesgesetzes vom 28. September 1956, welcher die Ausdehnung des Anwendungsbereiches des Gesamtarbeitsvertrages erlaubt);
+
+211.1
+-4Ausdehnung eines Gesamtarbeitsvertrages (Art. 7 Abs. 2 des Bundesgesetzes vom 28. September 1956, welcher die Ausdehnung des Anwendungsbereiches des Gesamtarbeitsvertrages erlaubt);
 10bis die Entscheide und die Aufsicht betreffend die berufliche Ehe- oder
 Partnerschaftsvermittlung, sofern diese Tätigkeit Personen betrifft, welche aus den Ausland stammen (Art. 406c Abs. 1 OR);
 11. die Bewilligung an Lagerhalter zur Ausgabe von Wertpapieren für die
@@ -185,20 +180,19 @@ Art. 131
 Vormundschaftsbehörde
 1
 Die Vormundschaftsbehörde ist das Vormundschaftsamt.
-
-211.1
--52
-
+2
 Es besteht ein Vormundschaftsamt pro Vormundschaftskreis.
-Das Vormundschaftsamt ist ausserdem zuständig für die Anzeige ans Zivilstandsamt über das Auffinden eines Kindes unbekannter Abstammung.
 3
-
+Das Vormundschaftsamt ist ausserdem zuständig für die Anzeige ans Zivilstandsamt über das Auffinden eines Kindes unbekannter Abstammung.
 Art. 14
 Vormundschaftskreise
 1
 Grundsätzlich bildet jede Gemeinde einen Vormundschaftskreis.
 2
-Die Gemeinden können gemeinsam die Schaffung eines einzigen Vormundschaftskreises in einer der im Gemeindegesetz vorgesehenen Formen der Gemeindevereinigungen vereinbaren.
+Die Gemeinden können gemeinsam die Schaffung eines einzigen Vormund-
+
+211.1
+-5schaftskreises in einer der im Gemeindegesetz vorgesehenen Formen der Gemeindevereinigungen vereinbaren.
 3
 Der Staatsrat kann die Schaffung einer solchen Vereinigung verlangen, wenn
 die rationelle Verwaltung der vormundschaftlichen Angelegenheiten dies erfordert.
@@ -233,10 +227,7 @@ Der Präsident kann in dringenden Fällen allein einen Entscheid treffen, der in
 der nächsten Vollversammlung bestätigt oder widerrufen wird.
 3
 Wenn das Vormundschaftsamt in einem besonderen Fall nicht bestellt werden kann, so wird es durch Mitglieder ad hoc vervollständigt, die vom Präsidenten des Gemeinderates oder nach den Grundsätzen, die die Gemeindevereinigung regeln, bezeichnet werden.
-
-211.1
--64
-
+4
 Jedes Mitglied des Vormundschaftsamtes, das bei einem Entscheid in der
 Minderheit ist, kann verlangen, dass sein Einspruch als solcher im Protokoll
 aufgenommen wird.
@@ -247,7 +238,10 @@ a) Vormundschaftskammer
 1
 Vorbehältlich der Zuständigkeit des Bezirksgerichts ist die vormundschaftliche Aufsichtsbehörde die Vormundschaftskammer. Es besteht eine Aufsichtsbehörde pro Bezirk.
 2
-Die Vormundschaftskammer setzt sich aus drei Mitgliedern und zwei Stellvertretern zusammen.
+Die Vormundschaftskammer setzt sich aus drei Mitgliedern und zwei Stell-
+
+211.1
+-6vertretern zusammen.
 3
 Der Regierungsstatthalter ist von Rechts wegen Mitglied der Vormundschaftskammer und führt den Vorsitz. Die zwei anderen Mitglieder und ihre
 Stellvertreter werden von der Konferenz der Gemeindepräsidenten des Bezirks für eine Periode von vier Jahren ernannt.
@@ -280,10 +274,7 @@ Die Gemeinden oder Gemeindevereinigungen können für ihren Vormundschaftskreis 
 2
 Die Amtsvormunde haben die Aufgaben des Vormundes, des Beirates oder
 des Beistands zu übernehmen, die ihnen durch die Vormundschaftsämter anvertraut wurden.
-
-211.1
--73
-
+3
 Sie haben ausserdem die Verpflichtungen eines ordentlichen Vormundes.
 Ihre Leistungen sind entschädigungspflichtig (Art. 43 Abs. 2).
 
@@ -296,7 +287,10 @@ von öffentlichen Urkunden betraut.
 2
 Sie sind auch zuständig zur Beglaubigung von Unterschriften; sie allein sind
 zuständig zur Beglaubigung von Buchhaltungsauszügen.
-3
+
+211.1
+-73
+
 Die Notare sind mit der Aufbewahrung von letztwilligen Verfügungen, die
 sie errichtet haben, betraut (Art. 504 ZGB) sowie von eigenhändigen letztwilligen Verfügungen, die sie zur Aufbewahrung erhalten haben (Art. 505 ZGB).
 Die letztwilligen Verfügungen sowie die Erbverträge werden einerseits der
@@ -333,9 +327,7 @@ Die im Handelsregister noch nicht eingetragenen eintragungspflichtigen Stiftunge
 3
 Der Gemeinderichter benachrichtigt unverzüglich die zuständige Aufsichtsbehörde, wenn in einer durch ihn eröffneten Verfügung von Todes wegen eine
 Stiftung errichtet wurde.
-
-211.1
--8Art. 24
+Art. 24
 Meldepflicht
 1
 Die Organe der juristischen Personen, die der Aufsicht unterstellt sind, haben
@@ -343,6 +335,9 @@ den Aufsichtsbehörden alle nützlichen Auskünfte zu erteilen.
 2
 Bei Nichterfüllung nach erfolgloser Mahnung können sie, gemäss den Bestimmungen über die administrativen Strafentscheide, mit Haft oder Busse
 bestraft werden.
+
+211.1
+-8-
 
 c) Aufnahme von Kindern und Adoption
 Art. 25
@@ -383,10 +378,7 @@ Familienrat des kantonalen Rechts
 1
 Bei allen wichtigen Vormundschaftshandlungen muss das Vormundschaftsamt einen Familienrat kantonalen Rechts einberufen, um seine Meinung anzuhören.
 2
-Der Familienrat setzt sich zusammen aus dem Ehegatten und den volljähri-
-
-211.1
--9gen nicht entmündigten Verwandten und Verschwägerten der bevormundeten
+Der Familienrat setzt sich zusammen aus dem Ehegatten und den volljährigen nicht entmündigten Verwandten und Verschwägerten der bevormundeten
 Person, bis zum zweiten Grad eingeschlossen.
 3
 Dieser Familienrat muss nicht einberufen werden, wenn die Familienvormundschaft bewilligt worden ist.
@@ -395,7 +387,9 @@ Ablehnungsgründe
 Nebst den in Artikel 383, Ziffern 1 bis 5 ZGB bezeichneten Personen können
 die Übernahme des Amtes ablehnen:
 1. die Mitglieder des Staatsrates;
-2. der Staatskanzler;
+
+211.1
+-92. der Staatskanzler;
 3. die Mitglieder des Kantonsgerichtes, die Bezirksrichter, die Strafuntersuchungsrichter und die Jugendrichter;
 4. die Vertreter der Staatsanwaltschaft;
 5. die Mitglieder der Vormundschaftsbehörden.
@@ -437,10 +431,7 @@ Der Verkauf von beweglichen Sachen oder Rechten, die auf 5000 Franken
 oder mehr geschätzt werden, erfolgt in Form einer öffentlichen Versteigerung,
 wenn die Behörde den Freihandverkauf nicht gestattet. Der Staatsrat kann
 mittels Verordnung diesen Betrag dem Index des schweizerischen Konsumentenpreises anpassen.
-
-211.1
-- 10 2
-
+2
 Die öffentliche Versteigerung der beweglichen Gegenstände des Mündels
 erfolgt gemäss Artikel 189 des vorliegenden Gesetzes.
 3
@@ -450,7 +441,9 @@ Schätzung des bei Amtsantritt errichteten Inventars nicht mehr zutreffend ersch
 4
 Dem Verkauf muss eine Ankündigung vorausgehen, die den Ort, den Tag
 und die Stunde der Versteigerung angibt.
-Art. 35
+
+211.1
+- 10 Art. 35
 Versteigerung von Grundstücken
 1
 Die öffentliche Versteigerung von Grundstücken erfolgt gemäss Artikel 189
@@ -488,10 +481,7 @@ Das Vormundschaftsamt genehmigt die vorgelegte Rechnung mit den notwendigen Beri
 2
 Ist es selber nicht in der Lage, die notwendigen Berichtigungen vorzunehmen, so kann das Vormundschaftsamt eine Prüfung der lückenhaften oder mit
 Unregelmässigkeiten behafteten Rechnung anordnen und/oder deren Wiederherstellung verlangen. In der Zwischenzeit trifft es die im Interesse des Mündels notwendigen Massnahmen.
-
-211.1
-- 11 3
-
+3
 Der Staatsrat regelt mittels Verordnung das Verfahren und die diesbezüglichen Kosten.
 Art. 39
 Einschreiten der Aufsichtsbehörde
@@ -500,7 +490,9 @@ Die Revision und die Genehmigung der Rechnung erfolgt durch die Vormundschaftska
 Artikel 420 ZGB, auf Gesuch des Mündels, des Vormundschaftsamtsinspektors oder jedes anderen Interessierten, mit der Sache zu befassen hat.
 2
 Das Vormundschaftsamt verlangt alljährlich die Rechnungen der Familienvormundschaften, die ihm unterstehen.
-Art. 40
+
+211.1
+- 11 Art. 40
 Rechnungsablegung
 1
 Die Rechnungsablegung am Ende der vormundschaftlichen Tätigkeit bildet
@@ -541,9 +533,7 @@ Art. 43
 Entschädigung der Vormunde und Beistände
 1
 Das Vormundschaftsamt bestimmt die Entschädigung des Vormundes, des
-
-211.1
-- 12 Beirates oder des Beistandes in der Regel anlässlich der Hinterlegung der
+Beirates oder des Beistandes in der Regel anlässlich der Hinterlegung der
 Rechnung.
 2
 Die Entschädigung der Amtsvormunde kommt den Gemeinden und Gemeindevereinigungen, denen sie unterstellt sind, zu.
@@ -552,7 +542,9 @@ Wenn das Mündel bedürftig ist, so wird die Vormundschaft oder Beistandschaft v
 den Beirat oder den Beistand befreit. Letzterer wird aufgrund eines vom
 Staatsrat auf dem Verordnungsweg erlassenen Tarifs durch die Gemeinde
 oder Gemeindevereinigung angemessen entschädigt.
-Art. 44
+
+211.1
+- 12 Art. 44
 Reglementarische Bestimmungen
 Der Staatsrat erlässt auf dem Verordnungswege die zusätzlichen Bestimmungen betreffend die Zusammenarbeit der Vormundschaftsbehörden und den
 Tarif der durch sie zu erhebenden Gebühren.
@@ -594,9 +586,7 @@ eine Delegation geschehen.
 2
 Die Anhörung ist nicht erforderlich, wenn aufgrund sämtlicher medizinischer
 Angaben, bestätigt durch eine Zusammenkunft mit dem Betroffenen, dieser
-
-211.1
-- 13 offensichtlich nicht urteilsfähig ist.
+offensichtlich nicht urteilsfähig ist.
 3
 Das Vormundschaftsamt kann den Betroffenen zum Erscheinen zwingen,
 nötigenfalls mit Polizeigewalt.
@@ -607,7 +597,10 @@ Der Präsident des Vormundschaftsamtes nimmt die notwendigen oder nützlichen Un
 2
 Wenn die Untersuchung auf eine Geisteskrankheit oder Geistesschwäche im
 Sinne von Artikel 369 ZGB schliessen lässt, so ordnet er eine ärztliche Expertise an, deren Ergebnis in einem schriftlichen Bericht festgehalten wird.
-3
+
+211.1
+- 13 3
+
 Die Parteien können unter Leistung des Kostenvorschusses eine zweite Expertise verlangen.
 4
 Die Rechte und Pflichten der Parteien sowie des Experten werden zudem
@@ -648,10 +641,7 @@ Art. 51
 Entmündigung
 1
 Die Entmündigung oder die Aufhebung der Entmündigung werden im Anschluss an die öffentliche Sitzung nach der unter Ausschluss der Öffentlichkeit erfolgten Beratung ausgesprochen.
-
-211.1
-- 14 2
-
+2
 Der begründete Entscheid wird den Parteien innert 20 Tagen seit der Urteilsberatung zugestellt. Die Parteien können ausserdem die mündliche Mitteilung
 des Entscheiddispositivs 3 Tage nach der Urteilsberatung verlangen.
 3
@@ -661,7 +651,10 @@ Wenn die Entmündigung ausgesprochen ist, ordnet das Vormundschaftsamt
 die Veröffentlichung an und ernennt den Vormund im selben Entscheid. Die
 auf Artikel 369 ZGB gestützte Entmündigung wird zudem der Wohnsitzgemeinde mitgeteilt.
 5
-Anlässlich der Zustellung der Erwägungen werden die Parteien auf ihr Berufungsrecht gemäss den Artikeln 115 und folgende des vorliegenden Gesetzes
+Anlässlich der Zustellung der Erwägungen werden die Parteien auf ihr Beru-
+
+211.1
+- 14 fungsrecht gemäss den Artikeln 115 und folgende des vorliegenden Gesetzes
 aufmerksam gemacht.
 Art. 52
 Aufhebung der Entmündigung
@@ -696,9 +689,6 @@ Die Gemeindekasse übernimmt die Kosten und Honorare des amtlichen Beistandes, s
 ihrerseits vom letzteren die Rückerstattung der von ihr erbrachten Leistungen
 während einer Frist von 10 Jahren verlangen.
 
-211.1
-- 15 -
-
 f) Massnahmen zum Kindesschutz und Kindesvermögen
 Art. 551
 Schutz des Kindes im Allgemeinen
@@ -714,7 +704,9 @@ Es kann bei Notwendigkeit die Hilfe der Polizeigewalt anfordern.
 4
 Es übergibt von Amtes wegen oder auf Gesuch hin die Akten dem Richter,
 wenn bereits ein Scheidungs- oder Trennungsverfahren hängig ist, ausser
-wenn es noch in Anwendung des Bundesrechts entscheiden muss (Art. 315a,
+
+211.1
+- 15 wenn es noch in Anwendung des Bundesrechts entscheiden muss (Art. 315a,
 Abs. 3 ZGB).
 Art. 56
 Dringliche Massnahmen
@@ -732,6 +724,7 @@ Art. 574
 
 Aufhebung der elterlichen Obhut und Entziehung der elterlichen
 Sorge
+1
 Der Präsident des Vormundschaftsamtes untersucht, von Amtes wegen oder
 auf Gesuch hin, die Massnahmen betreffend Aufhebung der elterlichen Obhut
 und Entziehung der elterlichen Sorge.
@@ -747,16 +740,11 @@ Akte mit Vormeinung des Vormundschaftsamtes zur Verhandlung und zum
 Beschluss an die Vormundschaftskammer übermittelt. In den Fällen von Artikel 312 ZGB ist das Verfahren von Absatz 3 anwendbar.
 5
 Die Beschwerde ans Bezirksgericht bleibt vorbehalten (Art. 118).
-1
-
 Art. 58
 Aufhebung der Massnahmen und Wiederherstellung
 1
 Die zur Anordnung von Schutzmassnahmen des Kindes zuständigen Behörden sind auch für deren Abänderung und Widerruf zuständig.
-
-211.1
-- 16 2
-
+2
 Die Artikel 55 bis 57 sind analog anwendbar.
 
 g) Fürsorgerischer Freiheitsentzug
@@ -768,7 +756,10 @@ einer Anstalt fällt in die Zuständigkeit des Vormundschaftsamtes am Wohnsitz o
 Abs. 1 ZGB).
 2
 Ausserdem, in Fällen von psychischen Krankheiten oder wenn Gefahr in
-Verzug ist, kann jeder Arzt, der zum Praktizieren befugt ist, dieselbe Massnahme anordnen. Der Ausstand des Arztes wird durch das Gesetz über das
+Verzug ist, kann jeder Arzt, der zum Praktizieren befugt ist, dieselbe Mass-
+
+211.1
+- 16 nahme anordnen. Der Ausstand des Arztes wird durch das Gesetz über das
 Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt (Art. 397b
 Abs. 2 ZGB).
 3
@@ -802,9 +793,7 @@ Beschwerderecht an den Richter gemäss Artikel 111 und folgende des vorliegenden
 5
 Vorbehalten bleiben die Bestimmungen des Gesundheitsgesetzes über die
 Rechte der Patienten und die Pflichten der Gesundheitsfachpersonen, insbesondere wenn der Patient unzurechnungsfähig ist.
-
-211.1
-- 17 Art. 61
+Art. 61
 
 Ambulante Behandlung und Kontrolle nach Hospitalisierung einer
 drogenabhängigen Person
@@ -819,10 +808,12 @@ Artikel 46, 48, 50 und 54 des vorliegenden Gesetzes, die analog anwendbar
 sind.
 2
 Das Vormundschaftsamt hört die Person an, deren Unterbringung bestritten
-ist, wenn es ihr Zustand nicht ausschliesst sowie ihren Vormund oder Inhaber
+
+211.1
+- 17 ist, wenn es ihr Zustand nicht ausschliesst sowie ihren Vormund oder Inhaber
 der elterlichen Gewalt, wenn sie bevormundet oder minderjährig ist; die Personen, welche den Unterhalt für den Betroffenen gewährleisten oder die Gesuchsteller zur Unterbringung werden ebenfalls angehört.
 3
-Im weiteren wird der Entscheid gemäss den Vorschriften von Artikel 397e
+Im Weiteren wird der Entscheid gemäss den Vorschriften von Artikel 397e
 ZGB erlassen. Anlässlich der Eröffnung des Entscheides werden die Interessierten über ihr Beschwerderecht an den Richter gemäss Artikel 111 und folgende des vorliegenden Gesetzes benachrichtigt.
 Art. 63
 Aufsicht
@@ -854,10 +845,7 @@ Der Betreibungsbeamte führt für jeden Bezirk ein öffentliches Register für
 die Viehverpfändung.
 2
 Jeder Bezirk bildet einen Amtskreis.
-
-211.1
-- 18 3
-
+3
 Bezüglich der Führung dieses Registers stehen die Betreibungsbeamten unter
 der Aufsicht des Bezirksrichters.
 4
@@ -871,7 +859,9 @@ Kreise
 Der Kanton Wallis wird in folgende sechs Grundbuchkreise eingeteilt:
 – der erste, bestehend aus den Bezirken Goms, Östlich-Raron, Brig und Visp,
 mit Sitz in Brig;
-– der zweite, bestehend aus den Bezirken Westlich-Raron und Leuk, mit Sitz
+
+211.1
+- 18 – der zweite, bestehend aus den Bezirken Westlich-Raron und Leuk, mit Sitz
 in Leuk;
 – der dritte, bestehend aus dem Bezirk Siders, mit Sitz in Siders;
 – der vierte, bestehend aus den Bezirken Sitten, Ering und Gundis, mit Sitz in
@@ -913,9 +903,7 @@ Beschwerden gegen die Entscheide des Grundbuchverwalters sind innert 30
 Tagen an den Staatsrat zu richten.
 2
 Die Beschwerde gegen einen Entscheid des Staatsrates ist innert 30 Tagen an
-
-211.1
-- 19 die öffentlich-rechtliche Abteilung des Kantonsgerichtes zu richten.
+die öffentlich-rechtliche Abteilung des Kantonsgerichtes zu richten.
 3
 Der Staatsrat beurteilt Beschwerden im disziplinarischen Bereich (Art. 68
 Abs. 1).
@@ -927,7 +915,9 @@ Ingenieur-Geometer
 1
 Einzig Ingenieur-Geometer, die das eidgenössische Geometerpatent besitzen,
 sind berechtigt, Vermessungs- und Vermarkungsarbeiten auszuführen, sofern
-es das Gesetz nicht anders bestimmt.
+
+211.1
+- 19 es das Gesetz nicht anders bestimmt.
 2
 Der Staatsrat erlässt mittels Verordnung Vorschriften über die Entschädigung der Ingenieur-Geometer, welche mit öffentlichen Aufgaben beauftragt
 sind.
@@ -965,336 +955,80 @@ Verfahrens erstellt werden (Art. 703 Abs. 3 ZGB).
 Art. 76
 Andere Bestimmungen über die Führung des Registers
 1
-Der Staatsrat regelt mittels Verordnung die Führung des Grundbuches, einschliesslich der Katasterpläne, insofern diese nicht Gegenstand von Bestim-
-
-211.1
-- 20 mungen des Bundes oder speziellen kantonalen Bestimmungen sind.
+Der Staatsrat regelt mittels Verordnung die Führung des Grundbuches, einschliesslich der Katasterpläne, insofern diese nicht Gegenstand von Bestimmungen des Bundes oder speziellen kantonalen Bestimmungen sind.
 2
 Er bestimmt insbesondere die technischen Hilfsmittel zur Führung des
 Grundbuches, unter Vorbehalt der Genehmigung durch die zuständige Bundesbehörde.
 
+211.1
+- 20 -
+
 3. Kapitel: Zivile Gerichtssachen
 1. Streitige Zivilgerichtsbarkeit
 1.1 Allgemeine Bestimmungen
-Art. 77
-Grundsatz
-Die Zuständigkeit und das gerichtliche Verfahren in zivilen Streitigkeiten sind
-unter Vorbehalt des Bundesrechts, im Gesetz über die Gerichtsbehörden und
-in der Zivilprozessordnung geregelt.
-Art. 781,5,7 Ausnahmen: 1. Bezirksrichter
-1
-Unabhängig vom Streitwert entscheidet der Bezirksrichter über folgende
-Zivilstreitigkeiten:
-1. die Anfechtung einer Namensänderung (Art. 30 Abs. 3 ZGB);
-2. die Feststellung des Zivilstandes, des Lebens oder des Todes einer Person
-(Art. 42 ZGB);
-3. die Anfechtung von Vereinsbeschlüssen (Art. 75 ZGB);
-4. die Ausübung des Einsichtsrechts in die persönlichen Daten (Art. 8 bis 10
-des Bundesgesetzes vom 19. Juni 1992 über den Datenschutz);
-5. alle Entscheide im Zusammenhang mit den Wirkungen der Ehe im Allgemeinen, mit Ausnahme der Festsetzung des ausserordentlichen Beitrages eines Ehegatten (Art. 163 bis 165, 169 Abs. 2, 170 Abs. 2, 173 bis
-176, 178, 179 ZGB, inbegriffen der Fall von Art. 40 Abs. 2 des Bundesgesetzes über das bäuerliche Bodenrecht);
-6. die Anordnung des ausserordentlichen Güterstandes und dessen Aufhebung (Art. 185 bis 187 ZGB, 189 bis 191 ZGB);
-7. die Gewährung von Fristen für die Zahlung von Schulden des einen Ehegatten an den anderen oder dessen Erben (Art. 203 Abs. 2, 218, 235 Abs.
-2, 250 Abs. 2 ZGB, 11 Schlusstitel ZGB), wenn diese Forderung unabhängig von einem die Schuld betreffenden Prozessverfahren oder der güterrechtlichen Auseinandersetzung erhoben wird;
-8. die Zustimmung zur Annahme oder Ausschlagung einer Erbschaft in der
-Gütergemeinschaft, wenn der Ehegatte die Zustimmung verweigert (Art.
-230 ZGB);
-9. die Klage des Kindes auf Leistung des Unterhalts (Art. 279 ff. und 291
-ZGB);
-10. die Klage auf Neufestsetzung oder Aufhebung des Unterhaltsbeitrages
-(Art. 286 ZGB);
-11. der Anspruch auf Unterstützung (Art. 328 ff. ZGB);
-12. die Absetzung des Willensvollstreckers sowie die Streitigkeiten betreffend dessen Rechte und Pflichten (Art. 518 ZGB);
-13. die Streitigkeiten betreffend das Bestehen, den Umfang und die Erfüllung
-der Verpflichtung eines Erben, seinen Miterben Auskunft zu erteilen
-
-211.1
-- 21 (Art. 607 Abs. 3, 610 Abs. 2 ZGB), sofern nur dies bestritten ist;
-14. die vorzugsweise Zuweisung bei Auflösung von ge meinschaftlichem
-Eigentum (Art. 36 ff. des Bundesgesetzes über das bäuerliche Bodenrecht);
-15. die Anordnung der notwendigen Verwaltungshandlungen zur Erhaltung
-des Wertes und der Gebrauchsfähigkeit der Sache (Art. 647 ZGB);
-16. die Abgrenzungspflicht (Art. 669 ZGB);
-17. die Klagen auf notwendige Durchleitung (Art. 691 ZGB), Notweg (Art.
-694 ZGB) und Notbrunnen (Art. 710 ZGB);
-18. die Einsprache gegen die Veräusserung, die Belastung mit einer Nutzniessung oder einem Wohnrecht sowie die Vermietung eines Stockwerkes (Art. 712c Abs. 2 und 3 ZGB);
-19. die Berichtigung der Wertquoten des Stockwerkeigentums (Art. 712e
-Abs. 2 ZGB);
-20. die Aufstellung eines Reglementes über die Verwaltung und Benutzung
-(Art. 712g ZGB);
-21. die Anfechtungen von Versammlungsbeschlüssen der Stockwerkeigentümer (Art. 712m ZGB);
-22. die Ernennung und die Abberufung des Verwalters (Art. 712q, r ZGB);
-23. die Streitigkeiten betreffend die durch den Nutzniesser zu leistende Sicherheit und die Folgen der Nichtleistung der Sicherheit (Art. 760 bis 762
-ZGB);
-24. die Befreiung von der Schuldzinspflicht bei Nutzniessung an einem Vermögen (Art. 766 ZGB);
-25. der Anspruch auf Abtretung der einer Nutzniessung unterstellten Forderungen und Wertpapiere (Art. 775 ZGB);
-26. die Sicherungsklage des Grundpfandgläubigers (Art. 809 Abs. 1 und 2
-ZGB);
-27. die Ansprüche auf Grundbuchberichtigung in den Fällen von Artikel 976
-und 977 des Zivilgesetzbuches, inbegriffen die Rückführung eines im
-Stockwerkeigentum eingetragenen Gebäudes ins gewöhnliche Miteigentum (Art. 33c der eidg. Grundbuchverordnung);
-28. der provisorische Entzug der Geschäftsführungsbefugnis in einer Kollektivgesellschaft, einer Kommanditgesellschaft, einer Kommanditaktiengesellschaft, einer Gesellschaft mit beschränkter Haftung und der Genossenschaft (Art. 565 Abs. 2, 603, 767, 815 Abs. 2, 890 OR), wenn diese
-streitiger Natur ist;
-29. die Ernennung und Abberufung der Liquidatoren von Handelsgesellschaften und der Genossenschaft, wenn diese streitiger Natur sind (Art.
-583 Abs. 2, 619 Abs. 1, 741 Abs. 2, 770 Abs. 2, 826 Abs. 2, 908, 913
-Abs. 1 OR);
-30. die Ausübung des Kontrollrechts der Aktionäre, der Genossenschafter
-oder Gesellschafter einer Akteingesellschaft, einer Kommanditaktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder einer Genossenschaft (Art. 697 Abs. 4, 764 Abs. 2, 802 Abs. 4, 857 Abs. 3 OR);
-31. die Ausübung des Einsichtsrechts der Gesellschaftsgläubiger (Art. 697h
-Abs. 2 und 801 OR);
-32. die gerichtlichen Entscheide im Bereich der Sonderprüfung der Aktiengesellschaft (Art. 697a Abs. 2, 697b, 697c, 697d Abs. 2, 697e, 697g Abs. 1
-
-211.1
-- 22 OR);
-33. die Mängel in der Organisation des Vereins, der Aktiengesellschaft, der
-Kommanditaktiengesellschaft, der Gesellschaft mit beschränkter Haftung
-und der Genossenschaft, wenn diese streitiger Natur sind (Art. 69c ZGB,
-Art. 731b, 764 Abs. 2, 819, 831 Abs. 2, 908 OR);
-33.bis die Aufrechterhaltung der Eintragung der Gesellschaft im Handelsregister (Art. 938a Abs. 2 OR);
-34. die gerichtlichen Entscheide, welche in den Schlussbestimmungen des
-Bundesgesetzes vom 4. Oktober 1991 über die Revision des Aktienrechts
-vorgesehen sind.
-2
-Die in Absatz 1 aufgeführten Streitigkeiten werden entschieden:
-a) im summarischen Verfahren, soweit es sich um die in den Ziffern 3 bis 8,
-12, 13, 15, 18, 20 bis 26 und 28 bis 33bis aufgeführten Fälle handelt;
-b) im beschleunigten Verfahren, soweit es sich um die in den Ziffern 9 bis 11
-aufgeführten Fälle handelt;
-c) nach den ordentlichen Regeln, welche das anwendbare Verfahren bestimmen, soweit es sich um die in den Ziffern 1, 2, 14, 16, 17, 19, 27 und 34
-vorgesehenen Fälle handelt.
-3
-Die Urteile können mit Berufung oder Nichtigkeitsklage entsprechend den
-Artikeln 22 und 23 der Zivilprozessordnung angefochten werden.
-Art. 79
-2. Kantonsgericht
-Das Kantonsgericht entscheidet im summarischen Verfahren gemäss Zivilprozessordnung Streitigkeiten betreffend das Gegendarstellungsrecht (Art. 28l
-ZGB).
-Art. 80
-Arbeitsrecht
-Für Streitigkeiten aus dem Arbeitsrecht werden die Zuständigkeit und das
-anwendbare Verfahren in einem Spezialgesetz geregelt.
-Art. 81
-Vormerkung im Grundbuch
-1
-Die Vormerkung einer vorläufigen Eintragung im Grundbuch im Sinne von
-Artikel 961, Absatz 3 ZGB erfolgt in Form der vorsorglichen Massnahmen.
-2
-Dasselbe gilt für die Vormerkung einer Verfügungsbeschränkung im Sinne
-von Artikel 960, Absatz 1, Ziffer 1 ZGB, wenn streitige oder vollziehbare
-Ansprüche ohne die Intervention des Richters ernsthaft gefährdet wären.
-3
-Wenn die Vormerkung angeordnet wird, bevor die für den dadurch gesicherten streitigen oder behaupteten Anspruch zuständige Instanz mit der Sache
-befasst ist, setzt der Richter eine den Umständen angemessene Verwirkungsfrist zur Einleitung des Prozesses in der Sache selber an.
+Art. 77 bis 819
+Aufgehoben
 
 1.2 Von der Schlichtung im Bereich des Miet- und Pachtrechtes
-Art. 82
+Art. 829
 Schlichtungsbehörde
-Es wird eine für den ganzen Kanton zuständige Kommission eingesetzt, zum
-Vollzug der Aufgaben, welche der Schlichtungsbehörde durch die Artikel 253
-und folgende OR übertragen werden.
-
-211.1
-- 23 Art. 83
+1
+Es wird eine für den ganzen Kanton zuständige Kommission zum Vollzug
+der in den Artikeln 201, 210 Absatz 1 Buchstabe b und 212 der Schweizerischen Zivilprozessordnung vorgesehenen Aufgaben eingesetzt.
+2
+Die Kommission hat ihren Sitz in Sitten. Sie kann ihre Sitzungen in irgendeinem Ort des Kantons abhalten.
+3
+Die Kommission ist ebenfalls zuständig für:
+a) die Erstellung der offiziellen Formulare für die Kündigung, für die Begründung von Mieterhöhungen und für einseitige Abänderungen des Vertrages;
+b) die Auflage dieser Formulare auf den Gemeindekanzleien und Kontrolle,
+dass sie dort in ausreichender Zahl zur Verfügung stehen;
+c) die jährliche Veröffentlichung der Zusammensetzung der Kommission;
+d) die Verfassung des Berichtes für das Eidgenössische Volkswirtschaftsdepartement.
+Art. 839
 Organisation
 1
-Die Kommission besteht aus einem Präsidenten, zwei Stellvertretern und
-zwölf Mitgliedern, welche vom Staatsrat ernannt werden. Sie wird vom Sekretär der Kommission verbeiständet.
+Die Kommission besteht aus einem Präsidenten, zwei PräsidentenStellvertretern, die grundsätzlich einen Universitätstitel der Rechtswissenschaft besitzen, und zwölf Beisitzern. Sie werden vom Staatsrat ernannt.
 2
-Vermieter und Mieter sind durch ihre Verbände oder anderen Organisationen, die ähnliche Interessen wahrnehmen, in der Kommission paritätisch vertreten.
+Vermieter und Mieter sind durch ihre Verbände oder andere Organisationen,
+die ähnliche Interessen wahrnehmen, in der Kommission paritätisch vertreten.
 3
-Der Präsident und seine zwei Stellvertreter sind ausserhalb dieser Organisationen zu wählen.
+Die Beisitzer werden im Turnus aufgeboten.
 4
-Die Mitglieder der Kommission werden im Turnus durch das Sekretariat der
-Kommission aufgeboten.
+Die Kommission berät und entscheidet rechtsgültig, wenn fünf Mitglieder
+anwesend sind, eingeschlossen der Präsident oder ein PräsidentenStellvertreter. Mehrere Kammern können gleichzeitig tagen.
 5
-Die Schlichtungskommission berät und entscheidet gültig, wenn fünf Mitglieder anwesend sind, eingeschlossen der Präsident oder der Präsidentstellvertreter. Mehrere Kammern können gleichzeitig tagen.
+Der Präsident oder ein Präsidenten-Stellvertreter und mindestens vier Beisitzer müssen deutscher Sprache sein.
 6
-Ein Präsident und wenigstens vier Mitglieder müssen deutscher Sprache
-sein.
+Die Kommission kann dem Präsidenten oder einem der PräsidentenStellvertreter die Befugnis übertragen, Untersuchungsentscheide zu fällen
+oder die Beweisabnahme vorzunehmen.
 7
-Die Untersuchung und das Sekretariat werden vom zuständigen Departement
-gewährleistet.
-Art. 84
-Aufgaben nach kantonalem Recht
+Das Sekretariat und die Kanzlei der Kommission werden vom zuständigen
+Department gewährleistet.
+Art. 849
+Verfahrenssprache
 1
-Zusätzlich zu den in Artikel 274a OR angeführten Pflichten erfüllt die kantonale Schlichtungskommission durch ihr Sekretariat folgende Aufgaben:
-a) Erstellung der Formulare für die Kündigung, für die Begründung von
-Mieterhöhungen und für einseitige Abänderungen des Vertrages;
-b) Auflage dieser Formulare auf den Gemeindekanzleien und Kontrolle, dass
-sie dort in ausreichender Zahl zur Verfügung stehen;
-c) Die jährliche Veröffentlichung der Kommissionszusammensetzung;
-d) Verfassung des Halbjahresberichtes für das Eidgenössische Volkswirtschaftsdepartement.
-2
-Die Beratung der Parteien im Sinne von Artikel 21 Absatz 3 der Verordnung
-über die Miete und Pacht von Wohn- und Geschäftsräumen obliegt in erster
-Linie dem Sekretariat, daneben den Mitgliedern der Kommission.
-Art. 85
-Verfahren
-Für das Verfahren gelten folgende Vorschriften:
-a) Die Parteien sind verpflichtet, persönlich vor der Kommission zu erscheinen. Sie können sich verbeiständen lassen. Eine Stellvertretung ist ausgeschlossen, ausser in besonderen Fällen, über die der Kommissionspräsident
-befindet.
-b) Der Streitfall wird selbst bei Abwesenheit der Parteien untersucht. Handelt
-es sich um eine trölerische Klage oder erscheint eine Partei ohne wichtige
-Gründe nicht, können dieser die Kosten sowie eine Parteientschädigung
-auferlegt werden.
-c) Die Kommission entscheidet aufgrund der eingereichten Belege und der im
-Protokoll zusammengefassten Erklärungen der Parteien; ergänzende Beweismittel, namentlich Parteiverhöre, Zeugeneinvernahmen, neue Belege
+Der Schriftenwechsel und die mündlichen Anträge der Parteien oder ihrer
+Beauftragten können in deutscher oder französischer Sprache erfolgen.
 
 211.1
-- 24 und eine Ortsschau der vermieteten Räumlichkeiten können von Amtes
-wegen oder auf Antrag angeordnet werden.
-d) Der Entscheid führt kurz den Untersuchungsverlauf, den Tatbestand und
-die Begründung an; er wird den Parteien unverzüglich mit eingeschriebenem Brief zugestellt unter Angabe der gegebenen Rechtsmittel.
-e) Kommt im Schlichtungsverfahren eine Einigung zustande, dann wird sie
-im Wortlaut als gerichtlicher Vergleich unverzüglich den Parteien entweder in der Sitzung oder mit eingeschriebenem Brief mitgeteilt.
-f) Amtet die Kommission als Schiedsgericht im Sinne von Artikel 274a, Absatz 1, Buchstabe e OR, sind die Bestimmungen des Schweizerischen
-Konkordats über die Schiedsgerichtsbarkeit und die kantonalen Ausführungsbestimmungen anwendbar.
-Art. 86
-Anrufung des Zivilrichters
-Die Entscheide der Schlichtungskommission können nur beim Zivilrichter
-angefochten werden.
+- 21 2
+
+Die Kommission eröffnet ihre Mitteilungen, Entscheide oder Urteile in der
+gemeinsamen Sprache der Parteien, sofern es sich dabei um die deutsche oder
+französische Sprache handelt. Beim Fehlen einer ge meinsamen Sprache hat
+die Sprache des Mieters oder Pächters Vorrang, sofern es sich bei dieser Sprache um eine der beiden Amtssprachen handelt. In den übrigen Fällen entscheidet die Kommission.
+Art. 859
+Vertragliche Vertretung
+Die gewerbsmässig qualifizierten Vertreter sind befugt, die Parteien vor der
+Schlichtungsbehörde zu vertreten.
+Art. 869
+Aufgehoben
 
 2. Nichtstreitige Zivilgerichtsbarkeit
 2.1 Allgemeine Bestimmungen
-Art. 87
-Grundsätze
-1
-Das vorliegende Gesetz ordnet die Zuständigkeit und das gerichtliche Verfahren in nicht streitigen Zivilsachen unter Vorbehalt spezieller Bestimmungen des Bundesrechts.
-2
-Die Zwangsvollstreckung wird unter Vorbehalt des Bundesrechts durch die
-Zivilprozessordnung geregelt.
-3
-Der Staatsrat beschliesst den Gebührentarif im Bereich der nichtstreitigen
-Sachen.
-4
-Die Bestimmungen der nachfolgenden Materien der Zivilprozessordnung
-sind im Bereich der nichtstreitigen Sachen anwendbar:
-a) der obligatorische oder fakultative Ausstand;
-b) die allgemeinen Verfahrensgrundsätze;
-c) die Parteien, mit Ausnahme der Streitverkündung, der Intervention und der
-Aufforderung zur Teilnahme am Prozess;
-d) die Aussetzung des Handels, die Streithängigkeit und die Rechte der Parteien;
-e) die Mitteilungen, Vorladungen und Zustellungsfristen;
-f) die Beweismittel und die Beweissicherung;
-g) die Kosten, die Entschädigungen und die Sicherheitsleistungen;
-h) die vorsorglichen Massnahmen;
-i) die Revision und die Erläuterung.
-Art. 88
-Gerichtsstand
-Bei Fehlen von bundesrechtlichen oder speziellen kantonalen Vorschriften
-befindet sich der Gerichtsstand:
-a) bei Vormundschaftssachen, am vormundschaftlichen Gerichtsstand;
-b) bei unbeweglichen Sachen, am Ort der gelegenen Sache;
-
-211.1
-- 25 c) bei beweglichen Sachen, am Ort der gelegenen Sache oder der Gegenstände eines Vermögens, die den grössten Wert ausmachen;
-d) andernfalls, am Wohnsitz des Klägers.
-Art. 891,7 Allgemeine sachliche Zuständigkeit
-1
-Der Bezirksrichter entscheidet jede nichtstreitige Zivilsache, die nicht einer
-anderen Behörde zugewiesen wurde.
-2
-Er ist insbesondere zuständig im Bereich:
-1. der Verschollenerklärung (Art. 35 ff. ZGB);
-2. der Berichtigung der Zivilstandsregister (Art. 42 ZGB);
-3. der Einberufung der Generalversammlung einer juristischen Person (Art.
-64 ZGB, 699 Abs. 4, 764 Abs. 2, 809 Abs. 3, 881 Abs. 3 OR);
-4. der Beschwerde gegen die Verweigerung der Zustimmung zum Eheabschluss durch den gesetzlichen Vertreter des Entmündigten (Art. 94 Abs.
-2 ZGB);
-5. der Anweisung an den Schuldner, die Zahlung an den Gläubiger der Unterhaltsforderung zu richten, wenn der Scheidungsrichter nicht mit der
-Sache befasst ist (Art. 132 Abs. 1 ZGB);
-6. der Ausdehnung des Rechts zur Vertretung der ehelichen Gemeinschaft
-(Art. 166 Abs. 2 Ziff. 1 ZGB);
-7. der Anweisung an den Schuldner die Zahlung dem anderen Ehegatten zu
-leisten (Art. 177 ZGB);
-8. der Errichtung eines öffentlich verurkundeten Inventars (Art. 195 a
-ZGB);
-9. der Stellvertretung bei fehlender Zustimmung des Ehegatten (Art. 169
-Abs. 2, 230 ZGB, 40 Abs. 2 des BG über das bäuerliche Bodenrecht);
-10. der Anweisung an den Schuldner, die Zahlung an den gesetzlichen Vertreter des Kindes zu leisten oder der Verpflichtung zur Sicherstellung
-(Art. 291, 292 ZGB), wenn diese Massnahmen nicht im Rahmen eines
-Prozesses auf Leistung des Unterhalts angeordnet werden;
-11. des Eintritts in die Wirtschaft des Übernehmers in der Gemeinderschaft
-(Art. 348 Abs. 2 ZGB);
-12. der gerichtlichen Beurteilung der fürsorgerischen Freiheitsentziehung
-(Art. 397d ZGB);
-13. der Aufforderung der Erben (Art. 555 ZGB);
-14. der Entgegennahme der Ausschlagungserklärung (Art. 570 ZGB), der
-damit verbundenen Anzeige (Art. 574 ZGB) und der eventuellen Fristverlängerung zur Ausschlagung (Art. 576 ZGB);
-15. des öffentlichen Inventars (Art. 580 ff. ZGB);
-16. der amtlichen Liquidation (Art. 593 ff. ZGB);
-17. der Bestellung eines Vertreters der Erbengemeinschaft (Art. 602 Abs. 3
-ZGB);
-18. der Übertragung des Eigentums oder eines anderen beschränkten dingl ichen Rechts nach Eintritt der ausserordentlichen Ersitzung (Art. 662 Abs.
-3 ZGB);
-19. der Annahme eines Reglements im Stockwerkeigentum (Art. 712g Abs. 3
-ZGB);
-20. der Bestellung und der Abberufung eines Verwalters im Stockwerkeigentum (Art. 712q, 712r ZGB);
-
-211.1
-- 26 21. des Inventars über die Gegenstände der Nutzniessung (Art. 763 ZGB);
-22. der Sicherungsmassnahmen zugunsten des Grundpfandgläubigers (Art.
-808 Abs. 2, 809 Abs. 3, 810 Abs. 1 ZGB);
-23.der notwendigen Anordnungen zum Ersatz des Bevollmächtigten eines
-Schuldbriefes oder einer Gült (Art. 860 Abs. 3 ZGB);
-24. der Hinterlegung der Zahlungen des Schuldners eines Schuldbriefes oder
-einer Gült (Art. 861 Abs. 2 ZGB);
-25. der Kraftloserklärung von Wertpapieren (Art. 864, 870, 871 ZGB, 971,
-972, 977, 981 ff., 1072 ff., 1098, 1143 Ziff. 19, 1152 Abs. 2 OR);
-26. der Annahme der Sicherstellung, wenn bei einem zweiseitigen Vertrag
-der Anspruch der einen Partei gefährdet ist (Art. 83 Abs. 2 OR);
-27. der Hinterlegung, wenn sich der Gläubiger im Verzug befindet, inbegriffen die Bewilligung, die Sache verkaufen zu lassen (Art. 92 Abs. 2, 93
-Abs. 1 OR);
-28. der Festsetzung einer angemessenen Frist zur nachträglichen Erfüllung
-(Art. 107 Abs. 1 OR);
-29. des Vorverfahrens betreffend die Gewährleistung im Viehhandel (Art.
-202 Abs. 1 OR, 5 ff. der Verordnung vom 14.11.1911 betreffend das Verfahren bei der Gewährleistung im Viehhandel);
-30. der Feststellung und der Bewilligung zum Verkauf einer von einem anderen Orte übersandten beanstandeten Sache (Art. 204 OR), wenn deren
-Wert die Zuständigkeit des Gemeinderichters in streitigen Sachen überschreitet;
-31. der Bezeichnung eines Experten zur Nachprüfung der Bücher und Belege
-eines Arbeitgebers, der Provisionen schuldet (Art. 322c Abs. 2 OR),
-wenn die durch das Arbeitsgesetz geschaffenen Gerichte nicht bereits
-damit befasst sind;
-32. der Hinterlegung der Kaution des Arbeitnehmers (Art. 330 Abs. 3 OR);
-33. der Festsetzung einer angemessenen Frist für den Unternehmer zur Abhilfe (Art. 366 Abs. 2 OR);
-34. der Bezeichnung von Experten, welche ihre Feststellung betreffend
-Werkmängel schriftlich festzulegen haben (Art. 367 Abs. 2 OR);
-35. der Festsetzung einer Frist zur Herstellung einer neuen Auflage (Art. 383
-Abs. 3 OR);
-36. der Feststellung und des Verkaufs des zugesandten Kommissionsgutes
-(Art. 427 Abs. 1 und 3 OR);
-37. der Feststellung und des Verkaufs des Frachtgutes (Art. 444 Abs. 2, 445
-OR);
-38. der Beurteilung der Deckung durch Faustpfand- und Forderungspfandrechte, einer durch Solidarbürgschaft gesicherten Schuld (Art. 496 Abs. 2
-OR);
-39. der Einstellung der Betreibung gegen den Bürgen (Art. 501 Abs. 2 OR);
-40. der Festlegung der Liquidationsmodalitäten der Kollektiv- und Kommanditgesellschaft (Art. 585 Abs. 3, 619 Abs. 1 OR);
-41. der Ernennung und der Abberufung der Liquidatoren der Handelsgesellschaften und der Genossenschaft, wenn diese nichtstreitiger Natur sind
-(Art. 583 Abs. 2, 619 Abs. 1, 741 Abs. 2, 770 Abs. 2, 826 Abs. 2, 913
-Abs. 1 OR);
-42. des Entzugs der Geschäftsführungsbefugnis in der Kollektivgesellschaft,
-
-211.1
-- 27 der Kommanditgesellschaft, der Kommanditaktiengesellschaft, der Gesellschaft mit beschränkter Haftung und der Genossenschaft, wenn diese
-nichtstreitiger Natur ist (Art. 565 Abs. 2, 603, 767, 815 Abs. 2, 890 OR);
-43. der Bezeichnung des Sachverständigen, der die Ausübung der dem Kommanditär zustehenden Kontrollrechte sicherstellt (Art. 600 Abs. 3 OR);
-44. der Anordnungen bei Anzeige der Überschuldung der Aktiengesellschaft,
-der Kommanditaktiengesellschaft, der Gesellschaft mit beschränkter Haftung oder der Genossenschaft (Art. 725, 725a, 728c Abs. 3, 729c, 743
-Abs. 2, 764 Abs. 2, 820, 903 OR);
-45. die Mängel in der Organisation des Vereins, der Aktiengesellschaft, der
-Kommanditaktiengesellschaft, der Gesellschaft mit beschränkter Haftung
-und der Genossenschaft, wenn diese nichtstreitiger Natur sind (Art. 69c
-ZGB, Art. 731b, 764 Abs. 2, 819, 831 Abs. 2, 908, 941a Abs. 1 und 3
-OR);
-46. der Hinterlegung der Wechselsumme des Wechsels oder des eigenen
-Wechsels (Art. 1032, 1098 OR);
-47. der Anordnungen beim Wegfall der Vollmacht eines Vertreters der Gläubigergemeinschaft einer Anleihensobligation, oder deren Widerruf (Art.
-1162 OR);
-48. der Einberufung der Gläubigerversammlung einer Anleihensobligation
-(Art. 1165 OR);
-49. der Bewilligung zur Wiedereintragung im Handelsregister einer gelöschten Personengesellschaft oder juristischen Person und der Bezeichnung
-eines Liquidators.
-Art. 90
+Art. 87 bis 899
+Aufgehoben
+Art. 909
 Gemeinderichter
 1
 In die Zuständigkeit des Gemeinderichters fallen:
@@ -1313,40 +1047,16 @@ von Erbenbescheinigungen, nach Konsultation der Zivilstandsregister
 8. die amtliche Bezeichnung von Sachverständigen zur Bestimmung des
 Anrechnungswertes von Grundstücken (Art. 618 ZGB);
 9. die Bewilligungserteilung zur öffentlichen Versteigerung von Fundgegenständen in den Fällen von Artikel 721 Absatz 2 ZGB;
-10. die Feststellung und die Bewilligung zum Verkauf einer beanstandeten
-Sache aus einem Distanzkauf (Art. 204 OR), wenn deren Wert seine Zuständigkeit in streitigen Sachen nicht überschreitet.
+10. das Bekanntmachungsverfahren (Art. 258 bis 260 ZPO).
 2
 Im Weiteren nimmt der Gemeinderichter am Verfahren zur Ablösung von
+Grundpfandrechten (Art. 828 ff. ZGB) und an den öffentlichen Versteigerungen (Art. 236, 435 OR) gemäss den Bestimmungen des vorliegenden Gesetzes
+teil (Art. 176, 188).
+Art. 91 bis 939
+Aufgehoben
 
 211.1
-- 28 Grundpfandrechten (Art. 828 ff. ZGB) und an den öffentlichen Versteigerungen (Art. 236, 435 OR) gemäss den Bestimmungen des vorliegenden Gesetzes
-teil (Art. 176, 188).
-Art. 91
-Gesuch und Verfahren
-1
-Das Gesuch kann schriftlich oder ausnahmsweise mündlich eingereicht werden; das mündlich eingereichte Gesuch wird durch die Unterschrift auf dem
-Protokoll der ersten Anhörung des Gesuchstellers bestätigt.
-2
-Der Richter erforscht nach Anhörung der Parteien den rechtserheblichen
-Sachverhalt von Amtes wegen und legt die Beweismittel fest.
-3
-Ausser bei Gefahr im Verzuge werden die Parteien kurzfristig vorgeladen
-und angehört.
-4
-Im Falle ungerechtfertigter Säumnis des Gesuchstellers gilt sein Gesuch als
-zurückgezogen; vorbehalten bleibt die durch das Bundesrecht vorgeschriebene
-amtliche Untersuchung.
-Art. 92
-Einsprache oder Zustimmung eines Dritten
-Wer ein rechtmässiges Interesse am Erfolg oder Nichterfolg des vom Gesuchsteller eingereichten Gesuches hat, kann diesbezügliche Begehren stellen
-und erlangt auf diese Weise die Rechte und Pflichten einer Partei.
-Art. 93
-Urteil und Rechtsmittel
-1
-Das Urteil wird den Parteien unverzüglich in den für die Urkunden der Zivilprozessordnung vorgesehenen Form zugestellt.
-2
-Die Berufung und die Nichtigkeitsklage stehen gemäss den Bestimmungen
-der Zivilprozessordnung offen.
+- 22 -
 
 2.2 Spezielle Verfahren
 a) Verschollenerklärung
@@ -1365,10 +1075,7 @@ Dieser Entscheid wird am letzten Wohnsitz des Verschwundenen oder wenn
 er keinen Wohnsitz in der Schweiz hat, in seiner Heimatgemeinde veröffentlicht. Die Aufforderung wird ebenfalls dreimal in einem Abstand von je drei
 Monaten im Amtsblatt des Kantons Wallis veröffentlicht. Die in Artikel 36
 Absatz 3 des Zivilgesetzbuches vorgesehene Frist beginnt mit der ersten dieser Veröffentlichungen zu laufen.
-
-211.1
-- 29 4
-
+4
 Der Bezirksrichter trifft während des Verfahrens die notwendigen Vorkehren
 zur Sicherung des Vermögens des Verschwundenen und sucht nach möglichen Verfügungen von Todes wegen.
 Art. 95
@@ -1391,85 +1098,26 @@ Sicherheiten.
 Die Aufnahme des geschätzten Vermögensinventars des Verschollenen geht
 der Besitzesübertragung voraus.
 
+211.1
+- 23 -
+
 abis ) Scheidung auf gemeinsames Begehren
-Art. 96a1 Verfahren vor erster Instanz
-1
-Der Bezirksrichter beurteilt die Scheidungen auf gemeinsames Begehren, mit
-umfassender oder teilweiser Einigung über die Scheidungsfolgen (Art. 111,
-112 Abs. 1 und 2 ZGB); gegebenenfalls entscheidet er über die Scheidungsfolgen, die nicht Gegenstand einer Einigung bilden (Art. 112 Abs. 3 ZGB)
-und hinsichtlich der Kinder (Art. 133f. und 144 ff. ZGB).
-2
-Er ist zuständig für die Anordnung der nötigen vorsorglichen Massnahmen
-(Art. 137 ZGB).
-3
-Neben den durch das Bundesrecht gestellten Anforderungen muss das Begehren schriftlich eingereicht werden und enthalten:
-a) die Identität und den Wohnort der Ehegatten;
-b) die genaue Aufzählung der Tatsachen, welche die Feststellung erlauben,
-dass die Ehegatten das Begehren nach reiflicher Überlegung und in freiem
-Willen hinterlegt haben;
-c) die Anträge;
-d) das Datum und die Unterschrift der Parteien.
-Wenn dieses Begehren einen formellen Mangel aufweist oder unklar ist, setzt
-der Richter von Amtes wegen eine einzige Frist zur Verbesserung an und
-macht die Ehegatten darauf aufmerksam, dass im Unterlassungsfalle auf die
-Sache nicht eingetreten wird. Wird das verbesserte Begehren innert der ange-
+Art. 96a und 96b9
+Aufgehoben
 
-211.1
-- 30 setzten Frist eingereicht, bleibt die Streithängigkeit bestehen.
-4
-Ohne vorgängigen Entscheid des Richters müssen die Parteien persönlich zu
-den vom Richter angesetzten Anhörungen erscheinen.
-5
-Wenn die Ehegatten erklären, dass der Richter eine Scheidungsfolge beurteilen soll, über die sie sich nicht einig sind (Art. 112 ZGB):
-a) sind die Bestimmungen der Zivilprozessordnung betreffend den Schriftenwechsel sinngemäss auf die Hinterlegung der Rechtsbegehren anwendbar;
-b) werden neue Tatsachen und Beweismittel sowie neue Rechtsbegehren unter den in Artikel 138 ZGB vorgesehenen Bedingungen bis zum Ablauf der
-Bedenkzeit nach der ersten Anhörung (Art. 111 Abs. 1 ZGB) oder bei der
-zweiten Anhörung (Art. 111 Abs. 3 ZGB) zugelassen.
-6
-Wenn er feststellt, dass die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht erfüllt sind, setzt der Bezirksrichter jedem Ehegatten
-eine einzige Frist, um das gemeinsame Scheidungsbegehren durch eine Klage
-zu ersetzen (Art. 113 ZGB) und
-a) im Falle der Ersetzung bleibt er mit dem Begehren befasst, welches streitig
-wird; die Zivilprozessordnung ist anwendbar; der Kläger muss eine Klageschrift hinterlegen;
-b) bei fehlender Ersetzung erlässt er ein Urteil, welches die Scheidung auf
-gemeinsames Begehren abweist.
-Art. 96b1 Beschwerdeverfahren
+ater) Vertretung des Kindes im Scheidungsverfahren
+Art. 96c1,9 Grundsätze
 1
-Das Urteil, welches die Scheidung auf gemeinsames Begehren gutheisst oder
-abweist, ist mit Berufung beim Kantonsgericht anfechtbar.
+Der Scheidungsrichter errichtet in den vom Bundesrecht vorgesehenen Fällen eine Vertretungsbeistandschaft (Art. 299 ZPO).
 2
-Erachtet das Kantonsgericht vorfrageweise, dass der angefochtene Teil des
-Urteils abgeändert werden muss, so setzt der Präsident des Gerichtshofes dem
-Beschwerdebeklagten eine Frist von 30 Tagen, um sein Widerrufsrecht im
-Sinne von Artikel 149 Absatz 2 ZGB geltend zu machen.
+Er übermittelt seinen Entscheid nach dessen Rechtskraft an die zuständige
+Vormundschaftsbehörde zur Ernennung eines Beistandes.
 3
-Der Beschwerdebeklagte, der sein Widerrufsrecht geltend machen will, muss
-dies in schriftlicher Form innert offener Frist tun.
-4
-Wenn das Widerrufsrecht korrekt ausgeübt wurde, setzt das Kantonsgericht
-jedem Ehegatten eine Frist, um das gemeinsame Begehren durch eine Klage
-zu ersetzen (Art. 113 ZGB). Im Falle der Ersetzung wird das Verfahren streitig; der Fall wird dem ursprünglich mit dem gemeinsamen Begehren befassten
-Bezirksrichter übermittelt.
-
-ater) Vertretung des Kindes
-Art. 96c1 Grundsätze
-1
-Der Scheidungsrichter errichtet in den vom Bundesrecht vorgesehenen Fällen eine Vertretungsbeistandschaft (Art. 146 ZGB). Er verfährt dabei gemäss
-den Bestimmungen über das nichtstreitige Zivilverfahren; die Bestimmungen
-des Zwischenverfahrens der Zivilprozessordnung sind im Übrigen sinngemäss
-auf die Vertretung des Kindes anwendbar.
-2
-Der Gerichtsentscheid ist mit Nichtigkeitsklage anfechtbar; die Kassationsbehörde besitzt volle Kognitionsbefugnis.
-3
-Der Scheidungsrichter übermittelt seinen Entscheid nach dessen Rechtskraft
-
-211.1
-- 31 an die Vormundschaftsbehörde zur Ernennung eines Beistandes.
-4
-Der Scheidungsrichter legt in seinem Urteil analog den Bestimmungen über
-die Gewährung von Entschädigungen die Entlöhnung des Beistandes fest;
-wenn eine der Parteien den Rechtsbeistand erhalten hat, kann er die Entlöhnung des Beistandes höchstens um 40 % kürzen. Er entscheidet über die Auferlegung dieser Kosten; im Falle der Zahlungsunfähigkeit des Schuldners
-leistet die Staatskasse den Vorschuss der Kosten und sorgt für deren Inkasso.
+Er legt in seinem Urteil analog den Bestimmungen über die Gewährung von
+Entschädigungen die Entlöhnung des Beistandes fest; wenn eine der Parteien
+den Rechtsbeistand erhalten hat, kann er die Entlöhnung des Beistandes
+höchstens um 30 Prozent kürzen. Er entscheidet über die Auferlegung dieser
+Kosten; im Falle der Zahlungsunfähigkeit des Schuldners leistet die Staatskasse den Vorschuss der Kosten und sorgt für deren Inkasso.
 
 b) Inventar im Allgemeinen
 Art. 97
@@ -1501,22 +1149,21 @@ vorbehalten (Art. 105 ff.).
 Art. 99
 Schätzung
 Wenn es notwendig ist, wird die Schätzung der Gegenstände in Zusammenarbeit mit einem oder mehreren Sachverständigen vorgenommen.
-Art. 100 Sicherungsinventar der Erbschaft
+
+211.1
+- 24 Art. 100 Sicherungsinventar der Erbschaft
 1
 Der Gemeinderichter ist zuständig zur Erstellung des in den Artikeln 490
 und 553 ZGB vorgesehenen Inventars.
 2
 Das Inventar enthält die Liste der Aktiven und Passiven der Erbschaft.
 3
-Es wird summarisch entsprechend den Grundsätzen von Artikel 97 Absatz 2
+Es wird summarisch entsp rechend den Grundsätzen von Artikel 97 Absatz 2
 erstellt.
 4
 Der durch einen Notaren verbeiständete Gemeinderichter erstellt das Inventar, wenn möglich in Gegenwart der Beteiligten.
 5
-Das Inventar wird den zuständigen Behörden und den Erben oder den Ver-
-
-211.1
-- 32 mächtnisnehmern, die dies verlangen, zuge stellt.
+Das Inventar wird den zuständigen Behörden und den Erben oder den Vermächtnisnehmern, die dies verlangen, zuge stellt.
 Art. 101 Andere Fälle des Sicherungsinventars der Erbschaft
 Das Erbschaftsinventar wird erstellt in den vom Bundesrecht vorgesehenen
 Fällen (Art. 490 und 553 ZGB) sowie:
@@ -1551,7 +1198,10 @@ Die Handlungen werden in einem Protokoll festgehalten.
 3
 Die Siegel werden ungeachtet von jeglichen Einwendungen angebracht. Die
 Eigentumsansprüche Dritter werden im Protokoll verzeichnet.
-4
+
+211.1
+- 25 4
+
 Die Schlüssel der versiegelten Schlösser bleiben bis zur Entsiegelung in der
 Hand des Richters.
 Art. 104 Entsiegelung
@@ -1563,9 +1213,6 @@ die Umstände erlauben, von Amtes wegen oder auf Gesuch hin, statt.
 3
 Stellt der Richter anlässlich der Entsiegelung Anzeichen von Betrug oder
 Siegelbruch fest, erstellt er darüber ein Protokoll und informiert die Strafgerichtsbehörde.
-
-211.1
-- 33 -
 
 d) Öffentliches Inventar und amtliche Liquidation
 Art. 105 Grundsätze und sichernde Massnahmen
@@ -1604,7 +1251,10 @@ Person zur Aufbewahrung anvertraut.
 Die Gegenstände deren Aufbewahrung kostspielig, für die Berechtigten
 nachteilig oder die raschem Verderben oder schneller Entwertung ausgesetzt
 sind, werden mit ausdrücklicher Zustimmung des Bezirksrichters durch den
-Verwalter oder den Notaren, welche das Inventar erstellten, öffentlich versteigert, freihändig verkauft oder liquidiert.
+Verwalter oder den Notaren, welche das Inventar erstellten, öffentlich verstei-
+
+211.1
+- 26 gert, freihändig verkauft oder liquidiert.
 4
 In Anbetracht der Umstände trifft der Bezirksrichter die notwendigen Vorkehren zur Erhaltung der Unternehmung des Erblassers; er trägt dabei der
 Anzahl und der Befähigung der einzelnen Erben sowie dem Interesse der
@@ -1614,10 +1264,7 @@ Art. 108 Rechnungsruf
 Der Rechnungsruf der Artikel 582 und 595 des Zivilgesetzbuches zeigt an,
 dass die Gläubiger die Art und Höhe ihrer Forderungen samt eventuellen Belegen innert bestimmter Frist anzumelden haben. Er fordert ebenfalls die
 Schuldner des Erblassers auf, innert derselben Frist ihre Schulden anzumelden.
-
-211.1
-- 34 2
-
+2
 Er wird gleichzeitig in drei aufeinanderfolgenden Ausgaben des Amtsblattes
 des Kantons Wallis veröffentlicht.
 3
@@ -1651,16 +1298,18 @@ angeordnet wird; die bereits bestehenden Inventare werden lediglich ergänzt.
 Die Artikel 98, 105, 106 und 108 des vorliegenden Gesetzes sind im Bereich
 der amtlichen Liquidation anwendbar.
 
+211.1
+- 27 -
+
 e) Beschwerde an den Richter im Bereich der fürsorgerischen
 Freiheitsentziehung
-Art. 111 Zuständigkeit des Richters
+Art. 11110 Zuständigkeit des Richters
 1
 Die Zuständigkeit und das Verfahren im Bereich der fürsorgerischen Freiheitsentziehung sind in den Artikeln 59 bis 64 des vorliegenden Gesetzes geregelt.
 2
-Der Bezirksrichter kann angerufen werden:
-
-211.1
-- 35 a) bei einem Unterbringungsentscheid oder bei einer Verweigerung der Entlassung, durch die betroffene oder eine ihr nahestehende Person entsprechend dem Bundesrecht;
+Der vom Kantonsgericht ernannte spezialisierte Richter (der Richter) kann
+angerufen werden:
+a) bei einem Unterbringungsentscheid oder bei einer Verweigerung der Entlassung, durch die betroffene oder eine ihr nahestehende Person entsprechend dem Bundesrecht;
 b) bei einer Verweigerung der Unterbringung oder einer Entlassung durch die
 dem Betroffenen nahestehenden Personen im Sinne von Artikel 397a, Absatz 2 ZGB, durch den Vormund oder den Inhaber der elterlichen Gewalt,
 innert 10 Tagen, seit Kenntnis des angefochtenen Entscheides;
@@ -1669,10 +1318,10 @@ ihm nahestehende Person, wenn diese ge gen den Willen des Untergebrachten oder E
 und dauernde Verbesserung seines Zustandes zwingend gerechtfertigt ist
 oder wenn die Behandlung einer nicht urteilsfähigen Person vorgenommen
 wird und diese nicht ihrer persönlichen Situation angepasst ist.
-Art. 1127 Verfahren
+Art. 1127,10 Verfahren
 1
-Der Bezirksrichter prüft von Amtes wegen, ob der umstrittenen Massnahme
-die aufschiebende Wirkung zu erteilen ist.
+Der Richter prüft von Amtes wegen, ob der umstrittenen Massnahme die
+aufschiebende Wirkung zu erteilen ist.
 2
 Er erstellt von Amtes wegen, formlos und ohne Frist, den rechtserheblichen
 Sachverhalt.
@@ -1696,75 +1345,59 @@ Ausserdem sind die Regeln der Zivilprozessordnung für die Zustellung des
 richterlichen Entscheides anwendbar.
 9
 Der Entscheid nennt das Rechtsmittel und die Beschwerdefrist.
-Art. 113 Berufung
+Art. 11310 Berufung
 1
-Gegen den Entscheid des Bezirksrichters kann innert 30 Tagen beim Kantonsgericht Berufung eingereicht werden.
-2
+Gegen den Entscheid des Richters kann innert 30 Tagen beim Kantonsgericht Berufung eingereicht werden.
+
+211.1
+- 28 2
+
 Der Präsident der Abteilung entscheidet nach dem Eingang der Akten, ob die
-aufschiebende Wirkung zu erteilen ist; im Falle eines psychisch Kranken ordnet er eine psychiatrische Expertise an oder verzichtet drauf unter Vorbehalt
-eines gegenteiligen Entscheides der Abteilung während den Verhandlungen.
+aufschiebende Wirkung zu erteilen ist; im Falle einer psychischen Krankheit
+ordnet er eine psychiatrische Expertise an oder verzichtet darauf unter Vorbehalt eines gegenteiligen Entscheids der Abteilung während der Verhandlungen.
 3
 Die Behandlung der Berufung und die Zustellung des Urteils erfolgen innert
 kürzester Frist.
 4
-Das Urteil enthält das Rechtsmittel und die Beschwerdefrist ans Bundesgericht (Art. 44 Bst. f des Bundesrechtspflege gesetzes).
-
-211.1
-- 36 Art. 114 Gebühren und Stempel
+Das Urteil enthält das Rechtsmittel und die Beschwerdefrist ans Bundesgericht.
+Art. 114 Gebühren und Stempel
 Für die Verfahren vor den Gerichtsbehörden werden weder Gebühren noch
 Stempelabgaben berechnet.
 
-f) Berufung ans Bezirksgericht im Bereich der Entmündigung,
-Beirat- oder Beistandschaft
-Art. 1154 Grundsatz
+f) Berufung im Bereich der Entmündigung, Beirat- oder Beistandschaft
+Art. 1154,10 Grundsatz
 1
 Der Beschluss des Vormundschaftsamtes, welcher auf ein Gesuch hin die
 Entmündigung, Beirat- oder Beistandschaft anordnet oder verweigert, sowie
-die Zwischenentscheide können beim Bezirksgericht angefochten werden.
+die Zwischenentscheide können beim Kantonsgericht angefochten werden.
 Anfechtungsberechtigt ist die von der Massnahme betroffene Person sowie
 jede Behörde oder Person, welche berechtigt ist, ein entsprechendes Gesuch
 zu stellen.
 2
 Absatz 1 gilt auch für Gesuche um Aufhebung vormundschaftlicher Massnahmen.
-Art. 1164 Form und Frist
-Der Beschluss ist innert zehn Tagen nach dessen Zustellung mittels Einreichung einer Denkschrift beim Bezirksgericht anzufechten.
-Art. 1174 Appellatorischer Charakter
-1
-Die Einreichung der Denkschrift hat die Wirkung einer Berufung.
-2
-Der Berufungskläger und die anderen Parteien des Verfahrens werden angehört und können neue Untersuchungsmassnahmen beantragen. Es gibt keine
-Anschlussberufung.
-3
-Das Vormundschaftsamt nimmt Stellung zu den Begehren des Berufungsklägers.
-4
-Das Bezirksgericht ist an die Anträge der Parteien nicht gebunden und kann
-andere Untersuchungsmassnahmen anordnen.
-5
-Es trifft die notwendigen vorsorglichen Massnahmen während der Dauer des
-Verfahrens.
-6
-Nach Abschluss der Untersuchung entscheidet das Bezirksgericht als letzte
-kantonale Instanz. Das Urteil erwähnt das Rechtsmittel und die Beschwerdefrist ans Bundesgericht (Art. 44 lit. d und e des Bundesrechtspflegegesetzes).
-7
-Im übrigen sind die Artikel 52 bis 54 dieses Gesetzes anwendbar.
+Art. 1164,10 Anwendbares Recht
+Die allgemeinen Bestimmungen der Schweizerischen Zivilprozessordnung
+und diejenigen über die Rechtsmittel sind anwendbar.
+Art. 11710
+Aufgehoben
 
-g) Berufung ans Bezirksgericht im Bereich der Kindesschutzmassnahmen, der Abänderung eines Ehescheidungsurteils und
-anderer vormundschaftlicher Massnahmen
-Art. 1184 Berufung ans Bezirksgericht
+g) Berufung im Bereich des Kindesschutzes, der Abänderung ei nes Ehescheidungsurteils und anderer vormundschaftlicher
+Massnahmen
+Art. 1184,10 Berufung
 1
-Die Entscheide des Vormundschaftsamtes im Bereich des Kindesschutzes
-(Art. 55) oder auf Begehren um Abänderung eines Ehescheidungsurteils (Art.
-134 und 315b ZGB) können beim Bezirksgericht angefochten werden, wel-
-
-211.1
-- 37 ches als letzte kantonale Instanz entscheidet.
+Die Entscheide des Vormundschaftsamtes im Bereich des Kindesschutzes (Art.
+55) oder auf Begehren um Abänderung eines Ehescheidungsurteils (Art. 134
+und 315b ZGB) können beim Kantonsgericht angefochten werden.
 2
 Dasselbe gilt für alle Entscheide der Vormundschaftskammer.
 3
-Die Artikel 116 und 117 sind auf das Verfahren anwendbar.
+Die allgemeinen Bestimmungen der Schweizerischen Zivilprozessordnung
+und diejenigen über die Rechtsmittel sind anwendbar.
 4
-Das Vormundschaftsamt und gegebenenfalls die Vormundschaftskammer
-werden aufgefordert, zur Berufung Stellung zu nehmen.
+Aufgehoben
+
+211.1
+- 29 -
 
 h) Anerkennung der Vaterschaft
 Art. 119 Anerkennung der Vaterschaft
@@ -1776,14 +1409,13 @@ es gestorben ist, dessen Nachkommen sowie den Heimatgemeinden und derjenigen des
 Dieselben Mitteilungen sind durch den Gemeinderichter vorzunehmen, anlässlich der Eröffnung einer Verfügung von Todes wegen, welche eine Vaterschaftsanerkennung enthält.
 
 i) Gerichtliche Hinterlegung
-Art. 120 Grundsatz
+Art. 1209 Grundsatz
 1
 Die gerichtliche Hinterlegung wird auf Gesuch hin angeordnet, wenn es das
 Gesetz erlaubt. Das Gesuch enthält eine summarische Darstellung des Sachverhalts sowie die Gründe der Hinterlegung.
 2
-Angeordnet wird sie im laufenden Gerichtsverfahren durch den mit der Sache betrauten Richter, allenfalls durch den gemäss Spezialbestimmungen zuständigen Richter. In den anderen Fällen wird die Hinterlegung durch den
-Gemeinderichter angeordnet, wenn der Wert des zu hinterlegenden Gegenstandes seine Zuständigkeit im streitigen Bereich nicht überschreitet und bei
-Überschreitung dieses Betrages durch den Bezirksrichter.
+Angeordnet wird sie im laufenden Gerichtsverfahren durch den mit der Sache betrauten Richter, allenfalls durch den gemäss Spezialbestimmungen zuständigen Richter. In den anderen Fällen wird die Hinterlegung durch das
+Bezirksgericht angeordnet.
 Art. 1211 Verfahren
 1
 Die Hinterlegung wird der anderen am Rechtsverhältnis beteiligten Partei
@@ -1795,32 +1427,24 @@ Art. 122 Verkauf
 Unter den vom Gesetz vorgesehenen Umständen ist der Richter, der die Hinterlegung angeordnet hat, auch für den Verkauf des Gegenstandes zuständig.
 2
 Er benachrichtigt vorgängig die andere am Rechtsverhältnis beteiligte Partei.
-
-211.1
-- 38 Art. 123 Hinterlegung durch den Mieter
+Art. 123 Hinterlegung durch den Mieter
 Die kantonale Hinterlegungsstelle für Mieten ist die Walliser Kantonalbank.
 
 j) Besitzesschutz hinsichtlich eines Parkplatzes
-Art. 123bis6 Entfernungsgenehmigung
-1
+Art. 123bis9
+Aufgehoben
 
-Auf mündliches Gesuch des Berechtigten kann ein Polizeibeamter die Entfernung eines Fahrzeuges, das sich widerrechtlich auf einem Privatparkplatz
-befindet, genehmigen.
-2
-Der Entscheid wird dem Berechtigten und dem bekannten, unrechtmässigen
-Benutzer unmittelbar mitgeteilt.
-3
-Die Entfernungs-, Aufbewahrungs- und Entscheidkosten sind vom unrechtmässigen Benutzer zu tragen.
+211.1
+- 30 -
 
 2. Titel : Ergänzendes und organisatorisches kantonales Recht
 1. Kapitel: Bestimmungen des ergänzenden kantonalen Rechts
 a) Allgemeine Bestimmungen
-Art. 124 Allgemeiner Teil
+Art. 1249 Allgemeiner Teil
 1
-Soweit das vorliegende Gesetz es nicht anders bestimmt, sind die Allgemeinen Grundsätze des Schweizerischen Zivilgesetzbuches und des Obligationenrechts als ergänzendes Walliser Zivilrecht anwendbar.
+Soweit das vorliegende Gesetz es nicht anders bestimmt, sind die allgemeinen Grundsätze des Schweizerischen Zivilgesetzbuches und des Obligationenrechts als ergänzendes Walliser Zivilrecht anwendbar.
 2
-Insofern das vorliegende Gesetz es nicht anders bestimmt, sind die Zuständigkeit und das Gerichtsverfahren im Bereich der Streitsachen des kantonalen
-Zivilrechts durch die Zivilprozessordnung und das Gesetz über die Gerichtsbehörden geregelt.
+Aufgehoben
 Art. 125 Gewohnheitsrecht und örtliche Gebräuche
 1
 Wenn das vorliegende Gesetz eine Rechtsfrage, die das Bundesrecht dem
@@ -1839,9 +1463,7 @@ b) Körperschaften des kantonalen Rechts
 Art. 126 Anwendbares Recht
 1
 Die Allmendgenossenschaften, wie Alp-, Wald-, Brunnen- und Wasser- oder
-
-211.1
-- 39 Flurgeteilschaften und ähnliche Körperschaften sind dem kantonalen Zivilrecht unterstellt, soweit sie nicht aus dem Gesetz über die Landwirtschaft oder
+Flurgeteilschaften und ähnliche Körperschaften sind dem kantonalen Zivilrecht unterstellt, soweit sie nicht aus dem Gesetz über die Landwirtschaft oder
 die Burgerschaften hervorgehen.
 2
 Diese Körperschaften werden geregelt:
@@ -1856,7 +1478,10 @@ durch den Staatsrat. Die Genehmigung erfolgt nur, wenn der Gesellschaftszweck ni
 2
 Dasselbe gilt für neue durch Fusion oder Absorption entstehende Gesellschaften oder Geteilschaften.
 3
-Die Zustimmung kann nur aus wichtigen Gründen verweigert werden, insbesondere wenn die Statuten und Reglemente die zur Verwaltung der Körperschaft notwendigen Bestimmungen nicht enthalten. Die Verweigerung der
+Die Zustimmung kann nur aus wichtigen Gründen verweigert werden, insbe-
+
+211.1
+- 31 sondere wenn die Statuten und Reglemente die zur Verwaltung der Körperschaft notwendigen Bestimmungen nicht enthalten. Die Verweigerung der
 Zustimmung kann nicht auf dem Zivil- oder Verwaltungsweg angefochten
 werden.
 4
@@ -1882,9 +1507,7 @@ Wasserleiten kann nicht abgeändert werden.
 Die Gesellschaftsgüter, welche Gegenstand dieser Nutzung bilden, können
 nicht veräussert oder derart belastet werden, dass die Nutzung behindert oder
 übermässig erschwert wird.
-
-211.1
-- 40 Art. 130 Recht der Genossenschafter
+Art. 130 Recht der Genossenschafter
 1
 Jeder Gesellschafter besitzt unter Vorbehalt gegenteiliger Bestimmungen der
 Statuten ein Mitgliedschaftsrecht, welches einen Nutzungsanteil an den Gesellschaftsgütern beinhaltet.
@@ -1892,7 +1515,7 @@ Statuten ein Mitgliedschaftsrecht, welches einen Nutzungsanteil an den Gesellsch
 Jede Gesellschaft führt ein Register der Gesellschafter.
 3
 Wenn sich die Rechte der Gesellschafter auf die Nutzung von Alpweiden
-oder Wasser oder andere vergleichbare Rechte beziehen, so steht das Stimmrecht an der Generalversammlung unter Vorbehalt einer gegenteiligen statutarischen Bestimmung im Verhältnis zum Wert der Anteile.
+oder Wasser oder andere vergleichbare Rechte beziehen, so steht das Stimmrecht an der Generalversammlung unter Vorbehalt einer gegenteiligen statut arischen Bestimmung im Verhältnis zum Wert der Anteile.
 4
 Die Statuten können nur bestimmten Gesellschaftern das Recht zur Teilnahme an der Generalversammlung und andere Gesellschaftsrechte zusprechen
 (Geteilen). Die Nicht-Geteilen behalten ihr Recht, über die Verwaltung unterrichtet zu werden.
@@ -1903,7 +1526,9 @@ nicht durch einen Gesellschaftsentscheid beeinträchtigt werden.
 Jeder Geteile oder Nicht-Geteile hat das Recht, gesetzes-, gebrauchs- oder
 statutenwidrige Beschlüsse der Gesellschaft innert zwei Monaten nach deren
 Mitteilung gerichtlich anzufechten.
-Art. 131 Verfügungsrecht
+
+211.1
+- 32 Art. 131 Verfügungsrecht
 1
 Jeder Gesellschafter verfügt frei über seinen Anteil im Rahmen des Gesetzes
 und der Statuten.
@@ -1927,9 +1552,7 @@ Art. 133 Im Bereich des Zivilstandswesens und des Handelsregisters
 Der Kanton haftet direkt für unrechtmässige Handlungen und Unterlassungen
 der Zivilstandsämter und des Handelsregisters ohne Beeinträchtigung der
 Möglichkeit der direkten Klage gegen den verantwortlichen Beamten aufgrund des Bundesrechts.
-
-211.1
-- 41 Art. 134 Im Vormundschaftsbereich
+Art. 134 Im Vormundschaftsbereich
 1
 Der Kanton haftet für unrechtmässige Handlungen und Unterlassungen der
 Mitglieder und des Schreibers der Vormundschaftskammer.
@@ -1944,6 +1567,9 @@ Herbsttermin, auf welchen ein als Gesamtgut geführter Landwirtschafts- oder
 Weinbaubetrieb gekündigt werden kann.
 Art. 1361 Familienheimstätte
 Aufgehoben.
+
+211.1
+- 33 -
 
 e) Erbrecht
 Art. 137 Erbschaft des Staates und der Gemeinde
@@ -1963,9 +1589,7 @@ f) Eigentum im Allgemeinen
 Art. 139 Bestandteile
 Als Bestandteile gelten gemäss dem Walliser Ortsgebrauch im Rahmen des
 Schweizerischen Zivilgesetzbuches:
-
-211.1
-- 42 1. die auf irgendeine Art mit einem Gebäude verbundenen Gegenstände, die
+1. die auf irgendeine Art mit einem Gebäude verbundenen Gegenstände, die
 nicht entfernt werden können, ohne dass sie selbst oder der Teil des Gebäudes, woran sie befestigt sind, zerbrochen oder beschädigt werden;
 2. eingelegte, eingesenkte, eingezimmerte oder eingemauerte oder sonst mit
 Grund und Boden in dauernde Verbindung gebrachte Brunnen, Wasserbehälter, Wasserleitungsröhren, Jauchekästen, Einfriedungen und dergleichen
@@ -1979,7 +1603,9 @@ Als Zugehör gelten gemäss dem Walliser Ortsgebrauch im Rahmen des
 Schweizerischen Zivilgesetzbuches:
 1. die Mobiliargegenstände, die der Eigentümer mit einem Gebäudegrundstück für immer in Verbindung gebracht hat, wie zum Beispiel Schlüssel,
 Spiegel, Gemälde und andere Verzierungen einer Wohnung;
-2. Statuen, auch nicht befestigte, wenn sie in einer zu deren Aufnahme besonders angelegten Nische aufgestellt sind;
+
+211.1
+- 34 2. Statuen, auch nicht befestigte, wenn sie in einer zu deren Aufnahme besonders angelegten Nische aufgestellt sind;
 3. auf industriellem Grund alle dem Betrieb dienenden Geräte, wie Hotelmobiliar, Motoren und andere Maschinen, wenn sie nicht schon Bestandteil
 des Gebäudes sind;
 4. der auf einem landwirtschaftlichen Gute vorhandene und zu dessen Bebauung bestimmte Dünger sowie die Baum- und Rebpfähle, sobald sie einmal
@@ -2003,10 +1629,7 @@ ungeachtet, ob diese gemeinschaftlich ist oder ganz dem Nachbarn gehört.
 Der Grundeigentümer, der den Boden ganz oder teilweise ausgraben will, hat
 bis zur Grenze des Nachbargrundstückes einen Abstand zu lassen, welcher der
 Tiefe der Ausgrabung entspricht, es sei denn, dass der Grundbesitzer die nötigen Vorkehren trifft, um jeden Schaden von der Nachbarschaft abzuwenden.
-
-211.1
-- 43 3
-
+3
 Vorbehalten bleiben die Verwaltungsvorschriften der Feuer- und Baupolizei
 sowie der Gesetzgebung über den Umwelt schutz.
 Art. 142 2. Grenzgemeinschaft: a) Vermutung der Mittelmauer
@@ -2025,7 +1648,9 @@ Sind die Grundgüter von ungleicher Höhe, und unterstützt eine Mauer das
 höhere Erdreich, so wird die Mauer als ausschliessliches Eigentum desjenigen angesehen, dessen Grundstück sie unterstützt.
 Art. 494
 Es ist ein Merkmal, dass die Mauer nicht gemeinschaftlich sei:
-a) wenn wirklich bestehende Öffnungen, wie Türen und Fenster, oder Kennzeichen alter Öffnungen dieser Art, wie Wandbretter, Rahmen und Karniese sich vorfinden;
+
+211.1
+- 35 a) wenn wirklich bestehende Öffnungen, wie Türen und Fenster, oder Kennzeichen alter Öffnungen dieser Art, wie Wandbretter, Rahmen und Karniese sich vorfinden;
 b) wenn eine Traufe besteht;
 c) desgleichen, wenn nur auf einer Seite entweder eine Mauerkappe oder
 Steinleisten und Kragsteine, die bei Errichtung der Mauer daselbst angebracht wurden, sich befinden.
@@ -2045,9 +1670,7 @@ Art. 143 b) Mittelmauerrecht
 Das Mittelmauerrecht wird weiterhin durch die Bestimmungen des Walliser
 Zivilgesetzbuches geordnet.
 Dieselben lauten:
-
-211.1
-- 44 Art. 495
+Art. 495
 Die Ausbesserung und Wiedereinführung einer gemeinschaftlichen Mauer
 liegen allen jenen zur Last, welche ein Recht daran haben, und nach Verhältnis der Rechte eines jeden.
 Art. 496
@@ -2065,7 +1688,9 @@ Jedoch kann er in derselben keine Einbrechungen machen, weder irgend ein
 Werk daran anlegen oder darauf stützen, ohne vorher die Einwilligung des
 Miteigentümers einzuholen, oder, auf dessen Verweigerung, vor dem Bezirksrichter die erforderlichen Mittel bestimmen zu lassen, wie das neue Werk
 gemacht werden könne, ohne den Rechten des andern schädlich zu sein.
-Art. 498
+
+211.1
+- 36 Art. 498
 Jeder Miteigentümer kann die Mittelmauer erhöhen lassen, doch hat er die
 Erhöhungskosten und die Unterhaltsausbesserungen des erhöhten Teiles sowie die Arbeiten allein zu bezahlen, zu welchen er auf Gesuch seines Nachbarn oder fehlendenfalls durch Entscheid des Bezirksrichters veranlasst würde, damit die Mittelmauer die von der Erhöhung her rührende grössere Last,
 ohne etwas an ihrer Festigkeit zu verlieren, ertragen könne.
@@ -2080,9 +1705,7 @@ Der Nachbar, welcher zur Erhöhung nichts beigetragen hat, kann die Gemeinschaft
 den Wert der Hälfte des Bodens ersetzt, der für den allfälligen Zusatz an Dicke angewendet worden ist.
 Art. 501
 Jeder Eigentümer dessen Grundstück unmittelbar an die Mauer des Nachbars
-
-211.1
-- 45 anstösst, hat ebenfalls das Recht, sie ganz oder zum Teil gemeinschaftlich zu
+anstösst, hat ebenfalls das Recht, sie ganz oder zum Teil gemeinschaftlich zu
 machen, wenn er dem Eigentümer der Mauer die Hälfte ihres Werts, oder die
 Hälfte des Werts desjenigen Teils, welchen er gemeinschaftlich machen will,
 und die Hälfte des Werts des Bodens, worauf die Mauer gebaut ist, bezahlt,
@@ -2103,7 +1726,9 @@ berechnen sich vom Zentrum des Fusses der Pflanze rechtwinklig zum
 nächstgelegenen Grenzpunkt des Nachbargrundstückes.
 2
 Die durch die nachfolgenden Bestimmungen vorgeschriebenen Höhen berechnen sich ab der Mitte des Pflanzenfusses. Wenn der Fuss der Pflanzung
-höher ist als der Boden an der Grenze, wird die gesetzlich erlaubte Höhe ab
+
+211.1
+- 37 höher ist als der Boden an der Grenze, wird die gesetzlich erlaubte Höhe ab
 dem natürlich gewachsenen Terrain am Fusse der Pflanze berechnet.
 3
 Veränderungen der Standorte oder Grenzberichtigungen können, ausser bei
@@ -2126,10 +1751,7 @@ d) bis zu einer Distanz von 50 Zentimetern Zwerg- oder Spalierbäume, Sträucher
 In allen Fällen darf die Höhe die doppelte Distanz zur Grenze nicht überschreiten.
 3
 Es ist nicht notwendig, diese Distanzen einzuhalten, wenn das Grundstück
-von jenem des Nachbarn durch eine Grenzmauer, eine Palisade oder eine He-
-
-211.1
-- 46 cke getrennt ist und soweit die Pflanzen die Höhe der Mauer nicht überschreiten.
+von jenem des Nachbarn durch eine Grenzmauer, eine Palisade oder eine Hecke getrennt ist und soweit die Pflanzen die Höhe der Mauer nicht überschreiten.
 Art. 147 c) Spezialregeln
 1
 Die Abstände zwischen den Weinbergen werden durch die Gesetzgebung
@@ -2148,7 +1770,9 @@ Jahres, wo die Pflanzung die gesetzliche Höhe übersteigt.
 3
 Wenn zwischen aneinanderliegenden Grundstücken ein Zaun besteht, kann
 die Klage nur für Pflanzungen, die diesen übersteigen eingereicht werden und
-zwar nur in diesem Ausmass.
+
+211.1
+- 38 zwar nur in diesem Ausmass.
 Art. 149 e) Äste, Wurzeln und Früchte
 1
 Der Eigentümer eines Grundstücks muss nicht dulden, dass die Äste oder
@@ -2172,9 +1796,7 @@ Territorium im festgesetzten Rahmen.
 Wenn diese Massnahme einer Enteignung gleichkommt, kann der Entscheid
 nur mittels einer vorab zu bezahlenden angemessenen Entschädigung an die
 Anspruchsberechtigten getroffen werden.
-
-211.1
-- 47 Art. 151 b) Freiheit nicht zu umzäunen und Verpflichtung zu umzäunen
+Art. 151 b) Freiheit nicht zu umzäunen und Verpflichtung zu umzäunen
 1
 Jeder ist frei sein Grundstück nicht zu umzäunen.
 2
@@ -2196,7 +1818,9 @@ des vorliegenden Gesetzes unterstellt.
 Die Mauern, Pfahlzäune und andere nicht verschiebbare Umzäunungen, welche nicht in einem Gebäude integriert sind, dürfen an der Grenze die Höhe
 von 1,5 Metern nicht übersteigen. Soll die Umzäunung höher sein, so muss sie
 die Hälfte dieser Überhöhe entsprechend weiter von der Grenze entfernt sein.
-Art. 153 d) Gerichtliche Klage
+
+211.1
+- 39 Art. 153 d) Gerichtliche Klage
 1
 Für die Streitsachen im Bereich der Pflicht und des Verbots der Umzäunung
 sowie deren Beschaffenheit, ist der Bezirksrichter zuständig.
@@ -2222,9 +1846,6 @@ Zuständigkeit des Bezirksrichters. Die Klage zur Entfernung verwirkt in 5
 Jahren seit Eintritt der widerrechtlichen Situation.
 1
 
-211.1
-- 48 -
-
 h) Wegrechte
 Art. 155 Betretung des nachbarlichen Grundstückes
 1
@@ -2247,7 +1868,9 @@ Art. 156 Landwirtschaftliche und forstwirtschaftliche Wegrechte
 Betreffend das Tretrecht, den Tränkweg, den Unterhalt der Weinberge, das
 Einbringen der Weinernte, die Feld- und Waldausgänge, den Winterweg, die
 Reistrechte und dergleichen gelten die in den verschiedenen Landesteilen oder
-Ortschaften bestehenden Gewohnheitsrechte und Gebräuche.
+
+211.1
+- 40 Ortschaften bestehenden Gewohnheitsrechte und Gebräuche.
 2
 In allen Fällen sind folgende Bestimmungen auf dem ganzen Kantonsgebiet
 zu beachten:
@@ -2268,9 +1891,7 @@ Entsteht dadurch dem Eigentümer eines Grundstückes Schaden, so muss
 derselbe ersetzt werden;
 d) unter derselben Entschädigungspflicht kann der Eigentümer, der seinen
 Grund und Boden durch Auftragung oder Zufuhr von Erde, Kies, Sand und
-
-211.1
-- 49 dergleichen aufbessern will, während der toten Jahreszeit über die nachbarlichen Grundstücke einen Fussweg oder Fahrweg beanspruchen;
+dergleichen aufbessern will, während der toten Jahreszeit über die nachbarlichen Grundstücke einen Fussweg oder Fahrweg beanspruchen;
 e) wenn infolge von Winterkälte und Schnee der Eigentümer eines Grundstückes seine gewöhnliche Tränke nicht benutzen kann, so ist er befugt, gegen
 angemessene Entschädigung sein Vieh auf dem für den Nachbarn unschädlichsten Weg zur Tränke zu treiben.
 Art. 157 Freies Zutrittsrecht
@@ -2290,7 +1911,9 @@ Während der Jagdzeit ist der Jäger berechtigt, Grundstücke anderer zu Fuss
 zu betreten. Dieses Betretungsrecht gilt nicht:
 a) in einem Umkreis von 100 Metern von bewohnten Gebäuden;
 b) in Gemüsekulturen, Gärten, Baumschulen, Baumgärten, sowie in Weinbergen vor der Lese;
-c) in Friedhöfen und Erholungspärken.
+
+211.1
+- 41 c) in Friedhöfen und Erholungspärken.
 2
 Die rechtmässige Ausübung der Fischerei erlaubt es dem Fischer entlang der
 Ufer der Wasserläufe, die dem Staatsregal unterstellt sind, zu gehen, sich dort
@@ -2311,9 +1934,6 @@ zum Ufer zum Flössen, zum Unterhalt oder zur Reinigung von privaten sowie
 3
 Der Kanton und die Gemeinden schützen und fördern, nötigenfalls durch
 Enteignung, den Zutritt zu Orten wo sich Altertümer, Naturdenkmäler, Naturschönheiten und Aussichtspunkte befinden.
-
-211.1
-- 50 -
 
 i) Quellen und Privatgewässer
 Art. 160 Ableitung und Zuschüttung
@@ -2341,6 +1961,9 @@ die Ausübung dieses Rechts für den Eigentümer nicht nachteilig auswirkt.
 Vorbehalten bleiben zu den Gewohnheitsrechten und Gebräuchen der verschiedenen Teile des Kantons die übrigen Rechte der Nachbarn oder Bewohner von Weilern und Dörfern, zur Benutzung von privatem Wasser Dritter, zu
 häuslichen, landwirtschaftlichen oder forstwirtschaftlichen Zwecken.
 
+211.1
+- 42 -
+
 j) Öffentliches Eigentum und herrenlose Grundstücke
 Art. 162 Herrenlose Grundstücke
 1
@@ -2362,9 +1985,7 @@ Schutthalden, Schneefelder und Gletscher, Seen, alle Wasserläufe, ab demjenigen
 Ebenfalls in den Bereich des öffentlichen Gemeindeeigentums gehören die
 unterirdischen Gewässer mit einer mittleren Wassermenge von mehr als 300
 Liter/Minute, unter Vorbehalt bestehender privater Nutzungen, welche bereits
-
-211.1
-- 51 vor dem Inkrafttreten dieses Gesetzes bestanden, und den Entnahmen an der
+vor dem Inkrafttreten dieses Gesetzes bestanden, und den Entnahmen an der
 Oberfläche durch den Eigentümer bis höchstens 50 Liter/ Minute.
 5
 Vorbehalten bleiben ausserdem alle gültig geschaffenen Privatrechte auf ein
@@ -2391,7 +2012,9 @@ hat, dieses zur Bewässerung seines Grundstücks benutzen, wenn kein öffentlich
 Art. 166 Neues Land
 1
 Die Anschwemmungen, die sich entlang der Wasserläufe bilden, kommen
-dem Ufereigentümer zu Gute unter Vorbehalt von Absatz 2 und mit der Verpflichtung auf dem neugebildeten Land einen Leinpfad zum allgemeinen Gebrauch sowie das nötige Land zur Errichtung von Dämmen zu belassen.
+
+211.1
+- 43 dem Ufereigentümer zu Gute unter Vorbehalt von Absatz 2 und mit der Verpflichtung auf dem neugebildeten Land einen Leinpfad zum allgemeinen Gebrauch sowie das nötige Land zur Errichtung von Dämmen zu belassen.
 2
 Die nachfolgenden Bestimmungen des Zivilgesetzbuches des Kantons Wallis
 bleiben zudem in Kraft:
@@ -2406,9 +2029,7 @@ Art. 401
 Die Anschwemmung kommt den Ufereigentümern nicht zu Gute, wenn die
 Eigentume längs dem Strome oder Flusse abgemarkt sind; in diesem Falle
 gehört die Anschwemmung der Gemeinde zu, auf deren Gebiete sich solche
-
-211.1
-- 52 gebildet hat.
+gebildet hat.
 Art. 402
 Die Anschwemmung hat in Betreff der Teiche nicht statt, deren Eigentümer
 den Boden immer behält, den das Wasser bedeckt, wenn es zur Höhe des Abflusses des Teiches angestiegen ist; wenn auch schon die Masse des Wassers
@@ -2428,7 +2049,9 @@ Insel sich gebildet hat; ist die Insel, nicht auf einer Seite allein gebildet, s
 gehört sie den Ufereigentümern der beiden Seiten zu, nach Massgabe der
 Linie, die man als mitten in dem Strome, Flusse oder Bache gezogen annimmt,
 ausgenommen die am Ufer gelegenen Grundgüter seien angemarkt, in welchem Falle die Inseln und Anschwemmungen den Ufergemeinden anheimfallen.
-Art. 406
+
+211.1
+- 44 Art. 406
 Wenn die Rhone, ein Fluss oder ein Bach, durch Bildung eines neuen Armes,
 das Grundstück eines Eigentümers durchschneidet, und solcher Gestalt umfasst, dass dadurch eine Insel gebildet wird, so behält dieser das Eigentum
 seines Grundstücks.
@@ -2441,9 +2064,6 @@ Art. 408
 Die Verfügungen des gegenwärtigen Abschnittes beeinträchtigen keineswegs
 das Recht, den Strom und die Flüsse innerhalb ihrer Schranken zu halten oder
 zurück zu versetzen.
-
-211.1
-- 53 -
 
 k) Aneignung gewisser beweglicher oder Teile von unbeweglichen
 Sachen
@@ -2475,7 +2095,9 @@ Der Weidgang im Wald untersteht den Einschränkungen der Forstgesetzgebung.
 Art. 173 Grundlasten des öffentlichen Rechts
 1
 Die Grundlasten des kantonalen öffentlichen Rechts bedürfen, ausser bei
-spezieller Bestimmung des Gesetzes, das sie einführt, keiner Eintragung im
+
+211.1
+- 45 spezieller Bestimmung des Gesetzes, das sie einführt, keiner Eintragung im
 Grundbuch.
 2
 Auf Antrag der zuständigen Behörde können sie im Grundbuch angemerkt
@@ -2491,10 +2113,7 @@ wird, eingeschränkt werden.
 Der Satz ist diesfalls auch anwendbar auf die Verpfändung von Hypothekartiteln oder gleichartige Übertragungshandlungen.
 Art. 175 Einschränkungen der Verpfändung
 1
-Der im Finanz- und Verwaltungsvermögen stehende kantonale und kommu-
-
-211.1
-- 54 nale Grund und Boden kann nicht verpfändet werden.
+Der im Finanz- und Verwaltungsvermögen stehende kantonale und kommunale Grund und Boden kann nicht verpfändet werden.
 2
 Die Verpfändung von öffentlichem Grund und Boden, der nicht dem Finanzund Verwaltungsvermögen angehört, ist nur mit der Zustimmung des Grossen
 Rates gültig.
@@ -2503,18 +2122,18 @@ Die Verpfändung der Güter von Allmendgenossenschaften, Geteilschaften
 und anderen Körperschaften des kantonalen Privatrechts wird durch Artikel
 129 des vorliegenden Gesetzes geregelt. Der Anteil des Gesellschafters kann
 frei verpfändet werden, ausser bei gegenteiliger Bestimmung der Statuten.
-Art. 176 Einseitige Ablösung
+Art. 1769 Einseitige Ablösung
 1
-Die Bestimmungen bezüglich die Ablösung von Grundpfandrechten sind im
+Die Bestimmungen bezüglich der Ablösung von Grundpfandrechten sind im
 Kanton anwendbar.
 2
 Das Ablösungsangebot wird den Gläubigern durch Vermittlung des Grundbuchverwalters desjenigen Kreises, in dem der grösste Teil des belasteten
 Grundstückes liegt, mitgeteilt.
 3
-Die öffentliche Versteigerung des Artikels 829 ZGB wird im Wallis ersetzt
-durch die amtliche Schätzung, vorgenommen in analoger Anwendung von
-Artikel 180 des vorliegenden Gesetzes, ausser wenn der Eigentümer des
-Grundpfands selber die Versteigerung spätestens einen Monat nach der amtlichen Schätzung verlangt.
+Die öffentliche Versteigerung des Artikels 829 ZGB wird ersetzt durch die
+amtliche Schätzung, vorgenommen in analoger Anwendung von Artikel 180
+des vorliegenden Gesetzes, ausser wenn der Eigentümer des Grundpfands
+selber die Versteigerung spätestens einen Monat nach der amtlichen Schätzung verlangt .
 4
 Die Gläubiger, die das Ablösungsangebot ablehnen, müssen im folgenden
 Monat dem Grundbuchverwalter davon Mitteilung machen und den Kostenvorschuss für die amtliche Schätzung leisten.
@@ -2524,12 +2143,12 @@ bestimmte Preis, wenn eine solche vorgenommen wurde, muss unverzüglich
 beim Gemeinderichter hinterlegt werden.
 6
 Sind mehrere Gläubiger vorhanden, so lässt der Gemeinderichter durch den
-Grundbuchverwalter einen Verteilungs plan aufstellen und bringt denselben
-den Interessenten zur Kenntnis unter gleichzeitiger Mitteilung an dieselben,
-dass, sofern keine Einsprache erfolge, nach Ablauf von 10 Tagen die Verteilung in Gemässheit des Verteilungsplanes stattfinden werde. Die fristgerecht
-eingegangene Einsprache wird unverzüglich dem Bezirksrichter des gleichen
-Gerichtsstandes übermittelt, um im beschleunigten Verfahren beurteilt zu
-werden.
+Grundbuchverwalter einen Verteilungsplan aufstellen und bringt diesen den
+Interessenten unter gleichzeitiger Mitteilung zur Kenntnis, dass die Verteilung, sofern keine Einsprache erfolgt, nach Ablauf von 10 Tagen durchgeführt
+wird. Die fristgerecht eingegangene Einsprache wird unverzüglich dem Be-
+
+211.1
+- 46 zirksgericht übermittelt, welches darüber entscheidet.
 7
 Bei Erhalt des angebotenen Preises und nach Erledigung der Einsprachen,
 von welchen die Zahlung abhängig ist, ermächtigt der Gemeinderichter den
@@ -2539,9 +2158,6 @@ bezahlt den Gläubigern die geschuldeten Summen aus.
 Wenn die öffentliche Versteigerung durch den belasteten Eigentümer verlangt wird, so erfolgt sie unter der Amtsgewalt des Gemeinderichters gemäss
 Artikel 189 des vorliegenden Gesetzes. Die Aufteilung und die Bezahlung
 erfolgen ge mäss den Absätzen 6 und 7.
-
-211.1
-- 55 -
 
 n) Gesetzliche Grundpfandrechte des öffentlichen Rechts
 Art. 177 Allgemeines
@@ -2578,6 +2194,9 @@ Ablauf dieser Frist eröffnet wurden.
 3
 Das Recht die Vorausverwertung allfälliger Pfänder zu verlangen (Beneficium excussionis realis), kann im Bereich des gesetzlichen Grundpfandrechts des öffentlichen Rechts nicht geltend gemacht werden.
 
+211.1
+- 47 -
+
 o) Gült und Schuldbrief
 Art. 180 Gült
 1
@@ -2590,9 +2209,7 @@ Brandversicherung können dabei als Parameter verwendet werden.
 3
 Die amtliche Schätzung von landwirtschaftlichen Grundstücken, die mit
 einer Gült belastet werden, erfolgt in Übereinstimmung mit der Gesetzgebung
-
-211.1
-- 56 über das bäuerliche Bodenrecht.
+über das bäuerliche Bodenrecht.
 4
 Die selbständigen und dauernden Rechte und die als Grundstück eingetragenen Konzessionen werden entsprechend ihrem kapitalisierten Wert geschätzt.
 5
@@ -2628,7 +2245,10 @@ Art. 185 Register der Alp- und Wasserrechte
 Die Alprechte, Wasserrechte und andere ähnliche Rechte können auf Antrag
 der Berechtigten als Grundstücke ins Grundbuch eingetragen werden, soweit
 dieser Eintrag nicht durch die Statuten ausgeschlossen wird.
-2
+
+211.1
+- 48 2
+
 Diese Eintragung erfolgt in den Nebenregistern, welche einen integrierenden
 Bestandteil des Grundbuches bilden. Diesen Nebenregistern kommt wie dem
 Grundbuch selber der öffentliche Glaube zu.
@@ -2640,9 +2260,7 @@ Eintragung von Grundstücken analog anwendbar.
 Die eingetragenen Rechte können nicht in kleinere Teile unterteilt werden als
 ein Viertel des Alprechts, ein Viertel des Kuhrechts oder eine Viertelstunde
 Wasseranspruch. Die Anwendung des Gesetzes über das bäuerliche Bodenrecht bleibt einzig für den Fall, wo das Alprecht Teil eines landwirtschaftlichen Gewerbes bildet, vorbehalten.
-
-211.1
-- 57 Art. 186 Stockwerkeigentum
+Art. 186 Stockwerkeigentum
 1
 Jeder Anteil des Stockwerkeigentums ist auf einem Dokument klar abzugrenzen und von allen Miteigentümern zu unterzeichnen. Dieses ist gleichzeitig mit dem Begehren um Eintragung ins Grundbuch vorzulegen.
 2
@@ -2677,7 +2295,9 @@ Die freiwillige öffentliche Versteigerung von Grundstücken wird durch einen
 Notar geleitet.
 3
 Die Spezialbestimmungen betreffend die öffentlichen Versteigerungen des
-Kantons, der Gemeinden und der Burgerschaften bleiben vorbehalten.
+
+211.1
+- 49 Kantons, der Gemeinden und der Burgerschaften bleiben vorbehalten.
 Art. 189 Versteigerungsverfahren
 1
 Der Richter oder Notar errichtet ein Protokoll der Versteigerungshandlungen
@@ -2687,9 +2307,7 @@ Angebot und der Zuschlag aufgeführt sind.
 Das Protokoll wird vom Verkäufer und Erwerber unterzeichnet. Die Bestimmungen des Gesetzes über das Notariat sind nicht anwendbar.
 3
 Bei Liegenschaften enthält das Protokoll alle notwendigen Angaben zur Eintragung im Grundbuch. Die Versteige rungsbedingungen, der Grundbuchauszug oder der Katasterauszug mit Lastenverzeichnis sind vor dem Beginn der
-
-211.1
-- 58 Versteigerung öffentlich zu verlesen; dies wird im Protokoll angemerkt.
+Versteigerung öffentlich zu verlesen; dies wird im Protokoll angemerkt.
 4
 Die Versteigerungen von Mündelgut (Art. 34, 35) werden durch einen vom
 Vormundschaftsamt bezeichneten Notaren ausgeführt.
@@ -2723,6 +2341,9 @@ Teil des Kantonsgebietes, zum Abschluss von Mietverträgen für Wohnungen
 oder Geschäftsräume, das amtliche Formular von Artikel 270 Absatz 2 OR als
 obligatorisch zu erklären.
 
+211.1
+- 50 -
+
 s) Versicherungsvertrag
 Art. 193 Rechte des Pfandgläubigers
 1
@@ -2734,9 +2355,7 @@ Die Pfandgläubiger, welche den angebotenen Entschädigungsbetrag bestreiten, ha
 3
 Fehlt eine entsprechende Anzeige, so kann jeder Pfandgläubiger im Rahmen
 des Versicherungsvertrages den ausbezahlten Entschädigungsbetrag bestreiten
-
-211.1
-- 59 und vom Versicherer die Auszahlung des Restbetrages bis zur Höhe seines
+und vom Versicherer die Auszahlung des Restbetrages bis zur Höhe seines
 Anspruchs und gemäss seinem Rang verlangen.
 
 2. Kapitel: Organisatorische Vorschriften des kantonalen Rechts
@@ -2766,6 +2385,9 @@ Schweizerischen Handelsamtsblatt.
 4
 Aufgehoben
 
+211.1
+- 51 -
+
 b) Beglaubigung
 Art. 195 Beglaubigung von Unterschriften
 1
@@ -2780,10 +2402,7 @@ die Referenz-Unterschrift in einer öffentlichen Urkunde oder einem amtlichen
 Schriftstück enthalten ist.
 4
 Die beglaubigende Person muss angeben, wie sie die Identität des Unterzeichners und wie sie die Echtheit der Unterschrift festgestellt hat. Die Bestätigung muss den Ort und das Datum der Abgabe enthalten.
-
-211.1
-- 60 5
-
+5
 Die vorangehenden Bestimmungen sind für die Beglaubigung von Handzeichen von Personen, die nicht unterzeichnen können, anwendbar; die Verhinderung wird mit dem Handzeichen beurkundet.
 
 c) Öffentliche Urkunden
@@ -2808,7 +2427,9 @@ Art. 198 Anwendbares Recht
 Die Bestimmungen des Schlusstitels des Schweizerischen Zivilgesetzbuches
 sind auf das kantonale Übergangsrecht anwendbar soweit das gegenwärtige
 Gesetz nichts anderes bestimmt.
-Art. 199 Beibehaltung des früheren Übergangsrechts
+
+211.1
+- 52 Art. 199 Beibehaltung des früheren Übergangsrechts
 Die Rechtsverhältnisse zwischen dem alten kantonalen Zivilrecht und dem
 Bundesprivatrecht zum Zeitpunkt des Inkrafttretens des Zivilgesetzbuches
 bleiben den Artikeln 264 und folgende des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 15. Mai 1912 insbesondere den Artikeln 264,
@@ -2820,9 +2441,7 @@ Die Allmendgenossenschaften und andere Geteilschaften, welche bereits
 bereits unter altem Recht waren.
 2
 Diese Gesellschaften müssen jedoch unter Androhung von Busse bis zu
-
-211.1
-- 61 3000.-- Franken, welche gemäss den Bestimmungen über administrative
+3000.-- Franken, welche gemäss den Bestimmungen über administrative
 Strafentscheide verhängt wird, ihre Statuten dem Staatsrat innert 5 Jahren seit
 Inkrafttreten des gegenwärtigen Gesetzes unterbreiten.
 3
@@ -2850,22 +2469,23 @@ Vorbehalten bleibt der Fall, wo das Recht zur Pflanzung an einen Anteil an
 einer Geteilschaft oder Allmendgenossenschaft gebunden ist.
 3
 Die Forstgesetzgebung bleibt vorbehalten.
-Art. 203
+
+211.1
+- 53 Art. 203
 
 Ursprüngliches und umgewandeltes Stockwerkeigentum:
 a) Grundsätze
-1
 Das Stockwerkeigentum des alten kantonalen Rechts ist mit deren Inkrafttreten den Artikeln 712a und folgende ZGB unterstellt, ob es im Grundbuch angemerkt ist oder nicht.
 2
 Das Stockwerkeigentum, welches seit 1912 in Form des Miteigentums mit
 persönlichen Nutzungsrechten errichtet oder umgewandelt wurde, untersteht
 den Bestimmungen der Artikel 712a und folgende ZGB, sobald die Eintragungen im Grundbuch entsprechend den Artikeln 204 bis 207 des vorliegenden Gesetzes abgeändert sind.
+1
+
 Art. 204 b) Anpassung der Eintragungen: aa) im Allgemeinen
 1
 Die Anpassung an die neue gesetzliche Eigentumsordnung gemäss Artikel
-
-211.1
-- 62 203 erfolgt in der Regel aufgrund eines Begründungsaktes im Sinne von Artikel 712d ZGB.
+203 erfolgt in der Regel aufgrund eines Begründungsaktes im Sinne von Artikel 712d ZGB.
 2
 Diese berechtigt nicht zum Bezug der verhältnismässigen Stempelgebühr
 und der Grundbuchgebühren.
@@ -2884,34 +2504,34 @@ Die Berechtigten bestimmen selber ihren Anteil in Hundertsteln oder Tausendsteln
 4
 Es sind eine Lageskizze und eine Beschreibung der Räume zu erstellen und
 von den am Grundstück oder den Anteilen Berechtigten zu unterzeichnen.
-Art. 206 2. Bestreitung
+Art. 2069 2. Bestreitung
 1
-Derjenige, der die Pflicht zur Anpassung der ihn betreffenden Rechte bestreitet, hat den Richter anzurufen, welcher im beschleunigten Verfahren innert 30
-Tagen seit Zustellung des Entscheides urteilt.
+Derjenige, der die Pflicht zur Anpassung der ihn betreffenden Rechte innert
+30 Tagen seit Zustellung des Entscheides bestreitet, hat das Bezirksgericht
+anzurufen.
 2
 Wird keine Klage eingereicht oder wird diese abgewiesen, so wird bei fehlendem Einvernehmen gemäss den Bestimmungen von Artikel 207 verfahren.
-Art. 207 3. Anpassung von Amtes wegen
+Art. 2079 3. Anpassung von Amtes wegen
 1
 Können sich die Berechtigten über die Festsetzung ihrer Anteile nicht einigen, so hat der Grundbuchverwalter oder die von ihm bezeichnete Person einen Augenschein durchzuführen und die Parteien wenn möglich anzuhören.
 Er erstellt hierauf einen Verteilungsplan mit einer Beschreibung der Räume
 und einer Planskizze der Stockwerke unter Angabe der Anteile. Zur Festsetzung der Wertquoten hat der Grundbuchverwalter die Gebäudeteile zu berücksichtigen, die dem Sonderrecht unterliegen. Zu diesem Zweck kann er
-einen Sachverständigen beiziehen.
+
+211.1
+- 54 einen Sachverständigen beiziehen.
 2
 Soweit notwendig werden die Rechte, welche nicht in ein Sonderrecht integriert werden können, als Dienstbarkeiten, Grundlasten oder Benutzungsregeln
 ausgestaltet.
 3
-Der Grundbuchverwalter stellt jedem Miteigentümer mit eingeschriebenem
-Brief den Verteilungsplan zu, mit dem Vermerk, dass er innerhalb 30 Tagen
-Klage einreichen könne, und dass, falls diese Frist unbenutzt abläuft, der Verteilungsplan rechtskräftig werde. Diese Klage untersteht dem beschleunigten
-Verfahren.
+Der Grundbuchverwalter stellt jedem Berechtigten mit eingeschriebenem
+Brief den Verteilungsplan mit dem Vermerk zu, dass er innert 30 Tagen Klage
+einreichen könne, ansonsten der Verteilungsplan rechtskräftig werde.
 4
 Der erstellte und rechtskräftig gewordene Verteilungsplan gilt als öffentliche
 Urkunde.
 5
 Der Staatsrat erlässt die notwendigen Vorschriften mittels Verordnung.
-
-211.1
-- 63 Art. 208 Grundpfandrechte
+Art. 208 Grundpfandrechte
 1
 Die Artikel 272 bis 274 des Einführungsgesetzes zum Zivilgesetzbuch vom
 15. Mai 1912 sind auf die vor dem 1. Januar 1912 errichteten Pfandrechte
@@ -2941,7 +2561,10 @@ Das Grundbuch wird in den durch das zuständige Departement bezeichneten
 Gemeinden oder Teilen von Gemeinden eingeführt, wenn diese über Pläne
 und Parzellenvermessungen verfügen, welche den Anforderungen des Bundesrechts und jenen der Gesetzgebung über die amtliche Vermessung entsprechen.
 2
-Der Staatsrat beschliesst mittels Verordnung die notwendigen Bestimmungen zur Einführung des Grundbuches im Kanton, namentlich jene zur provisorischen Einführung in den Gemeinden oder Teilen von Gemeinden, welche
+Der Staatsrat beschliesst mittels Verordnung die notwendigen Bestimmungen zur Einführung des Grundbuches im Kanton, namentlich jene zur proviso-
+
+211.1
+- 55 rischen Einführung in den Gemeinden oder Teilen von Gemeinden, welche
 noch nicht über Pläne, die den Anforderungen von Absatz 1 entsprechen, aber
 über genügend genaue Pläne verfügen.
 Art. 211 Öffentliche Aufbewahrung und Aufforderung zur Eingabe
@@ -2950,10 +2573,7 @@ Der definitiven Einführung des Grundbuches geht ein Verfahren zur Aufbewahrung 
 2
 Diese öffentliche Aufbewahrung wird begleitet von einer Aufforderung, mit
 welcher alle Personen eingeladen werden, innert einer Frist von 30 Tagen seit
-der letzten Publikation im Amtsblatt, die behaupteten dinglichen oder persönlichen vorgemerkten Rechte an den betroffenen Grundstücken geltend zu ma-
-
-211.1
-- 64 chen, unter Angabe der Folgen, die im Falle der Nichtanmeldung eintreten.
+der letzten Publikation im Amtsblatt, die behaupteten dinglichen oder persönlichen vorgemerkten Rechte an den betroffenen Grundstücken geltend zu machen, unter Angabe der Folgen, die im Falle der Nichtanmeldung eintreten.
 3
 Diese Aufforderung wird dreimal im Amtsblatt publiziert und die Gemeindeverwaltung gibt ihr die angemessene Publizität.
 4
@@ -2986,16 +2606,16 @@ Art. 214 Abänderung des geltenden Rechts
 Art. 38 Abs. 2 (neuer Wortlaut):
 Die in diesem Artikel vorgeschriebenen Anmeldungen und Gesuche haben in
 der von den Gesetzen vorgeschriebenen Frist und beim Fehlen einer besonderen Vorschrift binnen 60 Tagen zu erfolgen.
-Art. 42 (neuer Wortlaut):
-Die Beglaubigung wird durch das Einführungs gesetz zum Schweizerischen
+
+211.1
+- 56 Art. 42 (neuer Wortlaut):
+Die Beglaubigung wird durch das Einführungsgesetz zum Schweizerischen
 Zivilgesetzbuch geregelt.
 2. Das Stempelgesetz vom 14. November 1953 wird durch einen neuen Artikel 16bis ersetzt, welcher folgenden Wortlaut hat:
 Art. 16bis neu
 Die Gründung von Stockwerkeigentum durch einen Begründungsvertrag im
 Sinne von Artikel 712d des Zivilgesetzbuches unterliegt einer festen Stempelgebühr in Höhe von 100 Franken.
-
-211.1
-- 65 Art. 2152 Aufhebungen
+Art. 2152 Aufhebungen
 1
 Mit dem Inkrafttreten des gegenwärtigen Gesetzes sind alle ihm widersprechenden Bestimmungen aufgehoben, namentlich:
 a) das Einführungsgesetz vom 15. Mai 1912 zum Schweizerischen Zivilgesetzbuch, unter Vorbehalt der im gegenwärtigen Gesetz vorgesehenen Anwendung;
@@ -3024,7 +2644,9 @@ k) das Dekret vom 25. März 1988 betreffend die Bezeichnung der zuständigen Beh
 l) die Ausführungsverordnung vom 7. Oktober 1987 betreffend die Anwendung des Bundesgesetzes vom 5. Oktober 1984 über die Änderung des
 Schweizerischen Zivilgesetzbuches (Wirkungen der Ehe im Allgemeinen,
 Ehegüterrecht und Erbrecht);
-m) die Vollzugsverordnung vom 15. Juni 1978 betreffend die Einführung des
+
+211.1
+- 57 m) die Vollzugsverordnung vom 15. Juni 1978 betreffend die Einführung des
 neuen Kindesrechts;
 n) die Verordnung vom 29. März 1973 über die Adoption;
 o) die Vollziehungsverordnung vom 7. Oktober 1981 zum Bundesgesetz vom
@@ -3035,9 +2657,7 @@ Bis zum Erlass der im gegenwärtigen Gesetz vorgesehenen Verordnungen
 und Reglemente bleiben die vom Staatsrat angenommenen Verordnungen und
 Reglemente, soweit sie den vorgenannten Bestimmungen nicht widersprechen, in Kraft.
 Diese Verordnungen und Reglemente wurden angenommen:
-
-211.1
-- 66 a) in Ausführung des Einführungsgesetzes vom 15. Mai 1912 zum Schweizerischen Zivilgesetzbuch;
+a) in Ausführung des Einführungsgesetzes vom 15. Mai 1912 zum Schweizerischen Zivilgesetzbuch;
 b) aufgrund von Artikel 52 Schlusstitel des Zivilgesetzbuches;
 c) in Ausführung von Bundesgesetzen, welche das Zivilgesetzbuch und das
 Obligationenrecht abänderten.
@@ -3050,43 +2670,68 @@ gleichzeitig mit jenem der Zivilprozessordnung fest.
 So angenommen in zweiter Lesung in der Sitzung des Grossen Rates, in Sitten, am 24. März 1998.
 Der Präsident des Grossen Rates : Daniel Perruchoud
 Die Sekretäre: Hans-Peter Constantin, Grégoire Dayer
-Titel und Änderungen
 
-Publikation
-
-In Kraft
-
+211.1
+- 58 Titel und Änderungen
 EG zum Schweizerischen Zivilgesetzbuch
-GS/VS 1998, 28
-1.1.1999
 1
 Änderung vom 22. September 1999: a.: Art. 8 Ziff.
 2, 136; n.: Art. 96a, 96b, 96c; n.W.: Art. 10 Abs. 1
 Ziff. 5 und 10bis und Abs. 3, 13 Abs. 3, 22 Abs. 2, 55
 Abs. 4, 78 Abs. 1 Ziff. 2, 89 Abs. 2 Ziff 2, 4 und 5,
 121 Abs. 1
-GS/VS 1999, 47 1.1.2000
 2
 G über den Natur- und Heimatschutz vom 13. November 1998: a.: Art. 167 bis 169; n.W.: Art. 215
-GS/VS 2000, 3 1.10.2000
 3
 Änderung vom 12. September 2002: Art. 181
-GS/VS 2003, 1 1.3.2003
 4
 Änderung vom 6. März 2003: n.: Art. 17a; n.W.:
 Art. 12, 17, 57, 115 bis 118
-GS/VS 2003, 13 1.9.2003
 5
 Änderung vom 11. Oktober 2006: n.W.: Art. 5, 78
-GS/VS 2006, 66 1.1.2007
 6
 Änderung vom 9. November 2006: n.: Art. 123bis
-GS/VS 2007, 64 1.7.2007
 7
 Änderung vom 14. September 2006: n.W.: Art. 59,
 60, 78, 89, 112, 194
-GS/VS 2007, 9 1.1.2008
 8
 Änderung vom 9. Oktober 2008: n.W.: Art. 17
-Abl. Nr. 45/2008 7.11.2008
+9
+Änderung vom 11. Februar 2009: a.: Art . 3, 77-81,
+86-89, 91-93, 96a, 96b, 123bis; n.W.: Art. 1, 5, 8285, 90, 96c, 120, 124, 176, 206, 207
+10
+Änderung vom 6. Mai 2010: n.W.: Art. 111-113,
+115-118
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Publikation
+
+In Kraft
+
+GS/VS 1998, 28
+
+1.1.1999
+
+GS/VS 1999, 47
+
+1.1.2000
+
+GS/VS 2000, 3 1.10.2000
+GS/VS 2003, 1 1.3.2003
+GS/VS 2003, 13
+GS/VS 2006, 66
+GS/VS 2007, 64
+
+1.9.2003
+1.1.2007
+1.7.2007
+
+GS/VS 2007, 9 1.1.2008
+Abl. Nr. 45/2008 7.11.2008
+Abl. Nr. 13/2009
+
+1.1.2011
+
+Abl. Nr. 26/2010
+
+1.1.2011
