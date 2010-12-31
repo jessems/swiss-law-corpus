@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 04.01"
 title: "Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/171084/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31005"
 format: "pdf"
 ---
@@ -113,7 +113,8 @@ et les PC.
 a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
-3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
+3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès de la chambre des assurances sociales de la Cour de
+justice(4).
 
 Chapitre V Dispositions finales et transitoires
 Art. 20 Clause abrogatoire
@@ -146,12 +147,15 @@ Entrée en vigueur
 04.10.2006
 30.05.2007
 19.11.2008
+01.01.2011
 
 01.01.2007
 07.06.2007
 01.01.2009
+01.01.2011
 
 Modifications :
 1. n.t.: 10/1-2
 2. n.t. : 16, 17/2, 18
 3. n. : 10A
+4. n.t. : rectification selon 7C/1, B 2 05 (19/3)
