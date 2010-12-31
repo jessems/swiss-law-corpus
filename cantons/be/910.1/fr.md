@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101300/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -246,9 +246,11 @@ Protection des animaux
 2 L'organisation faîtière des organisations bernoises de protection des animaux a qualité pour former
 
 recours contre les décisions et décisions sur recours concernant la protection des animaux.
-3 En procédure pénale, elle dispose des droits fixés à l'article 47, 2e alinéa, chiffre 1 du Code de
+3 Le Conseil-exécutif désigne une organisation ou une personne en tant qu'autorité au sens de l'article
 
-procédure pénale [RSB 321.1] du 15 mars 1995.
+104, alinéa 2 du code de procédure pénale suisse du 5 octobre 2007 (CPP) [RS 312.0; FF2007 6583] , à
+laquelle est reconnue la qualité de partie, avec tous les droits, dans les procédures pénales concernant
+des infractions aux prescriptions relatives à la protection des animaux. [Teneur du 11. 6. 2009]
 4 Elle ne peut exercer les droits définis au 2e et 3e alinéa lorsqu'il est question d'expérimentation animale.
 5 Le Conseil-exécutif désigne une commission de la protection des animaux et une commission de
 
@@ -299,10 +301,10 @@ Protection de l'air et des eaux
 1 Le canton peut prendre ou soutenir des mesures propres à réduire la pollution de l'air et des eaux due
 
 aux émissions de l'agriculture.
+
 2 Il peut prendre des mesures propres à favoriser l'entreposage et l'emploi des engrais de ferme selon des
 
 méthodes respectueuses de l'environnement.
-
 Art. 20
 Méthodes d'exploitation proches des processus naturels
 Le canton encourage les méthodes d'exploitation proches des processus naturels, telles que la production
@@ -352,6 +354,7 @@ Principe
 
 Art. 27 [Teneur du 14. 6. 2005]
 Mandat des centres
+
 1 Les centres assurent la vulgarisation dans les régions.
 2 En cas de besoin, ils fournissent des prestations conformes à la législation sur la formation
 
@@ -405,8 +408,8 @@ disponibilité de crédits suffisants permettant de réaliser le projet en temps
 Art. 32
 Définitions
 1. Améliorations structurelles
-Sont réputés améliorations structurelles
 
+Sont réputés améliorations structurelles
 a
 
 les améliorations foncières,
@@ -487,7 +490,6 @@ Cadre
 1 Sous réserve des alinéas 3 et 4, les aides financières sont calculées en proportion de la surface
 
 exploitée, de l'importance de l'objet en soi, du nombre de têtes de bétail par exploitation agricole ou par
-
 membre de la famille.
 2 Sous réserve des alinéas 3 et 4, ces aides ajoutées à d'autres subventions ne doivent pas dépasser le
 
@@ -548,8 +550,8 @@ Exécution
 La Direction de l'économie publique assure l'exécution de la législation de la Confédération et du canton,
 à moins que la législation n'attribue la compétence à d'autres unités administratives.
 Art. 44
-Devoir de participation
 
+Devoir de participation
 1 Le Conseil-exécutif peut par voie d'ordonnance obliger les communes à prendre part à la saisie et au
 
 contrôle des données nécessaires au versement des paiements directs.
@@ -615,7 +617,6 @@ Responsabilité des sociétés commerciales
 1 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou
 
 d'une société en commandite, celle-ci répond solidairement de l'amende, des gains à confisquer et des
-
 frais.
 2 Elle peut exercer les droits de partie en procédure pénale.
 
@@ -685,8 +686,8 @@ Art. 55
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. Loi du 13 septembre 1995 sur la viticulture [RSB 916.141.1] (LVit):
-2. Loi du 21 juin 1995 sur le droit foncier rural et le bail à ferme agricole [RSB 215.124.1] :
 
+2. Loi du 21 juin 1995 sur le droit foncier rural et le bail à ferme agricole [RSB 215.124.1] :
 Art. 56
 Abrogation de textes législatifs
 Les actes législatifs suivants sont abrogés:
@@ -729,3 +730,8 @@ ROB 05–142 (art. 61); L sur la formation professionnelle, la formation continu
 professionnelle (LFOP); en vigueur dès le 1. 1. 2006
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+11.6.2009 L
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
+591 du 21. 4. 2010; ROB 10–44]]
