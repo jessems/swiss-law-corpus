@@ -4,8 +4,8 @@ sr: "363"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
 title: "Legge federale del 20 giugno 2003 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Legge sui profili del DNA)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-811-20050101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/811/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-811-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Legge federale
 sull’utilizzo di profili del DNA nel procedimento penale
 e per l’identificazione di persone sconosciute o scomparse
 (Legge sui profili del DNA)
-del 20 giugno 2003 (Stato 28 dicembre 2004)
+del 20 giugno 2003 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 119 e 123 capoverso 1 della Costituzione federale1;
@@ -26,15 +26,20 @@ Art. 1
 
 Oggetto e scopo
 
-1 La presente legge determina a quali condizioni profili del DNA:
+1 La presente legge disciplina:
 
 a.
 
-possono essere utilizzati nel procedimento penale;
+l’utilizzazione di profili del DNA nel procedimento penale;
 
 b.
 
-possono essere trattati in un sistema d’informazione della Confederazione.
+il trattamento di profili del DNA in un sistema d’informazione della Confederazione;
+
+c.
+
+l’identificazione al di fuori del procedimento penale, mediante il confronto di
+profili del DNA, di persone sconosciute, scomparse o decedute.3
 
 2 La presente legge ha in particolare lo scopo di accrescere l’efficacia del persegui-
 
@@ -52,10 +57,33 @@ b.
 
 i profili del DNA possano essere confrontati nell’ambito dell’assistenza giudiziaria e dell’assistenza amministrativa in materia di polizia.
 
-3 La presente legge disciplina inoltre l’identificazione al di fuori del procedimento
+3 ...4
 
-penale, mediante il confronto di profili del DNA, di persone sconosciute, scomparse o
-decedute.
+RU 2004 5269
+1
+RS 101
+2
+FF 2001 11
+3
+Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore
+dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+4
+Abrogato dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
+1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+
+1
+
+363
+
+Coordinamento e prestazioni di servizio della polizia
+
+Art. 1a5
+
+Campo d’applicazione
+
+Le disposizioni della sezione 2 della presente legge concernenti il procedimento
+penale non sono applicabili laddove il perseguimento o il giudizio di un reato sia
+disciplinato dal Codice di procedura penale del 5 ottobre 20076.
 Art. 2
 
 Profilo del DNA e uso previsto
@@ -64,18 +92,6 @@ Profilo del DNA e uso previsto
 
 mediante tecniche di biologia molecolare a partire da sequenze non codificanti del
 patrimonio genetico DNA.
-RU 2004 5269
-1
-RS 101
-2
-FF 2001 11
-
-1
-
-363
-
-Coordinamento e prestazioni di servizio della polizia
-
 2 L’analisi del DNA non può essere utilizzata per accertare né lo stato di salute, né
 
 altre caratteristiche individuali della persona implicata, ad eccezione del sesso.
@@ -118,33 +134,36 @@ Rilevamento di tracce e prelievo di campioni su persone decedute
 Un profilo del DNA può essere allestito a partire da materiale biologico pertinente al
 reato (tracce) e da campioni prelevati su persone decedute se indizi concreti fanno
 supporre che in tal modo si possa far luce su un crimine o su un delitto.
+
+5
+6
+
+2
+
+Introdotto dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1°
+gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+RS 312.0;
+
+Legge sui profili del DNA
+
 Art. 5
+
+363
 
 Prelievo di campioni e analisi del DNA in caso di condannati
 
 Immediatamente dopo il passaggio in giudicato della sentenza, ai fini dell’allestimento di un profilo del DNA si può prelevare un campione su persone:
-
-2
-
-a.
-
-che sono state condannate a una pena detentiva superiore a un anno per aver
-commesso intenzionalmente un crimine;
-
+a.7 che sono state condannate a una pena detentiva o a una privazione della libertà
+superiore a un anno per aver commesso intenzionalmente un crimine;
 b.
 
 che sono state condannate per un crimine o delitto intenzionale contro la vita o
 l’integrità della persona o contro l’integrità sessuale; oppure
 
-c.
-
-nei cui confronti è stata ordinata una misura o l’internamento.
-
-Legge sui profili del DNA
-
+c.8 nei cui confronti sono stati ordinati una misura terapeutica (art. 59–63 CP9),
+l’internamento (art. 64 CP) o un collocamento (art. 15 della L del 20 giu.
+200310 sul diritto penale minorile, DPMin).
 Art. 6
-
-363
 
 Identificazione al di fuori del procedimento penale
 
@@ -190,6 +209,24 @@ di un profilo del DNA (art. 4).
 diritto di impugnare questa decisione presso l’autorità d’istruzione penale. In caso di
 impugnazione, si procede al prelievo soltanto se l’autorità d’istruzione conferma la
 decisione.
+7
+8
+9
+10
+
+Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore
+dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore
+dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+RS 311.0
+RS 311.1
+
+3
+
+363
+
+Coordinamento e prestazioni di servizio della polizia
+
 3 Le autorità giudiziarie decidono in merito a:
 
 a.
@@ -207,12 +244,6 @@ stimento dei profili del DNA di persone condannate (art. 5).
 
 anche questa autorità può ordinare il prelievo del campione e l’analisi ai fini
 dell’allestimento di un profilo del DNA.
-
-3
-
-363
-
-Coordinamento e prestazioni di servizio della polizia
 
 Sezione 3: Organizzazione dell’analisi del DNA
 Art. 8
@@ -262,6 +293,12 @@ del DNA che ne è stato ricavato soddisfa alle esigenze qualitative per essere r
 nel sistema d’informazione dei profili DNA (art. 10–13), il più tardi però dopo tre
 mesi dopo averlo ricevuto.
 
+4
+
+Legge sui profili del DNA
+
+363
+
 Sezione 4: Sistema d’informazione basato sui profili del DNA
 Art. 10
 
@@ -281,12 +318,8 @@ Registrazione nel sistema d’informazione
 
 a.
 
-4
-
 persone sospettate di essere gli autori di crimini o delitti oppure di avervi
 partecipato (art. 3);
-
-Legge sui profili del DNA
 
 b.
 
@@ -295,8 +328,6 @@ persone condannate (art. 5);
 c.
 
 tracce e persone defunte (art. 4).
-
-363
 
 2 Nel sistema d’informazione sono inoltre registrati i profili del DNA di:
 
@@ -347,10 +378,21 @@ Autorità federale responsabile
 
 1 Il Consiglio federale designa l’ufficio federale responsabile del sistema d’informa-
 
-zione (Ufficio federale) ai sensi della legge federale del 19 giugno 19923 sulla protezione dei dati.
+zione (Ufficio federale) ai sensi della legge federale del 19 giugno 1992 11 sulla
+protezione dei dati.
 2 I laboratori riconosciuti possono essere collegati online al sistema d’informazione.
 
 La decisione in merito al collegamento spetta al Dipartimento.
+11
+
+RS 235.1
+
+5
+
+363
+
+Coordinamento e prestazioni di servizio della polizia
+
 Art. 13
 
 Collaborazione internazionale
@@ -358,23 +400,11 @@ Collaborazione internazionale
 1 Nell’ambito
 
 della collaborazione con Interpol ai sensi degli articoli 351ter e
-351quinquies del Codice penale (CP)4, l’Ufficio federale può trasmettere richieste estere
-di esame di profili del DNA e presentare richieste svizzere.
+351quinquies del Codice penale (CP) 12 , l’Ufficio federale può trasmettere richieste
+estere di esame di profili del DNA e presentare richieste svizzere.
 2 La collaborazione internazionale presuppone che siano soddisfatte le condizioni del
 prelievo dei campioni giusta la presente legge e che sia garantita la possibilità di
 confrontare i profili del DNA.
-
-3
-4
-
-RS 235.1
-RS 311.0
-
-5
-
-363
-
-Coordinamento e prestazioni di servizio della polizia
 
 Sezione 5: Trattamento di altri dati
 Art. 14
@@ -401,7 +431,7 @@ all’informazione e delle condizioni di cancellazione.
 d’informazione è registrato sotto il suo nome un profilo del DNA.
 3 Il diritto all’informazione nonché il rifiuto, la limitazione o il differimento della
 
-stessa sono disciplinati dagli articoli 8 e 9 della legge federale del 19 giugno 19925
+stessa sono disciplinati dagli articoli 8 e 9 della legge federale del 19 giugno 199213
 sulla protezione dei dati.
 Art. 16
 
@@ -411,7 +441,8 @@ Cancellazione dei profili del DNA di persone
 
 e 5:
 
-5
+12
+13
 
 6
 
@@ -424,6 +455,13 @@ b.
 
 dopo la morte della persona implicata;
 
+RS 311.0
+RS 235.1
+
+Legge sui profili del DNA
+
+363
+
 c.
 
 non appena il procedimento in corso si è concluso con una sentenza
@@ -433,21 +471,18 @@ d.
 
 un anno dopo l’abbandono definitivo del procedimento;
 
-e.
-
-cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale della pena;
-
-f.
-
-cinque anni dopo il pagamento di una pena pecuniaria o dopo la fine di un
-lavoro di pubblica utilità.
-
-RS 235.1
-
-Legge sui profili del DNA
-
-363
-
+e.14 cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
+f.15 cinque anni dopo il pagamento di una pena pecuniaria, dopo la fine di un
+lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da
+commutazione;
+g.16 cinque anni dopo un’ammonizione, dopo il pagamento di una multa o dopo la
+fine di una prestazione personale ai sensi degli articoli 22–24 DPMin17;
+h.18 cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della
+libertà ai sensi dell’articolo 35 DPMin;
+i.19 cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli
+12–14 DPMin;
+j.20 dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
+k.21 dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin.
 2 Nei casi di cui al capoverso 1 lettere c e d, il profilo del DNA non viene cancellato se
 
 l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità
@@ -459,13 +494,45 @@ capoverso 4.
 
 che, l’Ufficio federale cancella il profilo del DNA 20 anni dopo la liberazione dalla
 pena detentiva o dall’internamento o dopo l’esecuzione della misura.
+
+14
+15
+16
+17
+18
+19
+20
+21
+
+Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore
+dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore
+dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1°
+gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+RS 311.1
+Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1°
+gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1°
+gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1°
+gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+Introdotta dal n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal 1°
+gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+
+7
+
+363
+
+Coordinamento e prestazioni di servizio della polizia
+
 Art. 17
 
 Cancellazioni subordinate a consenso
 
-1 Nei casi di cui all’articolo 16 capoversi 1, lettere e ed f, e 4, l’Ufficio federale chiede
+1 Nei casi di cui all’articolo 16 capoversi 1 lettere e–k e 4, l’Ufficio federale chiede il
 
-il consenso dell’autorità giudiziaria competente. Questa può negare il consenso se
+consenso dell’autorità giudiziaria competente.22 Questa può negare il consenso se
 sussiste il sospetto concreto di un crimine o delitto non caduto in prescrizione o si
 teme una recidiva.
 2 Si può prescindere dal chiedere il consenso a un’autorità estera.
@@ -505,19 +572,25 @@ d’informazione.
 
 sione dei campioni nonché a quelle di analisi e di valutazione.
 
-7
-
-363
-
-Coordinamento e prestazioni di servizio della polizia
-
 Sezione 8: Disposizioni finali
 Art. 21
 
 Esecuzione cantonale
 
 I Cantoni provvedono all’esecuzione della presente legge negli ambiti di loro competenza.
+
+22
+
+8
+
+Nuovo testo giusta il n. 4 dell'all. alla Procedura penale minorile del 20 mar. 2009, in vigore
+dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+
+Legge sui profili del DNA
+
 Art. 22
+
+363
 
 Esecuzione federale
 
@@ -553,7 +626,7 @@ Disposizioni transitorie
 
 1 La presente legge è parimenti applicabile ai profili del DNA già registrati nel
 
-sistema d’informazione in virtù dell’ordinanza del 31 maggio 20006 concernente il
+sistema d’informazione in virtù dell’ordinanza del 31 maggio 200023 concernente il
 sistema d’informazione basato sui profili di DNA (ordinanza SIDNA).
 2 Il riconoscimento provvisorio dei laboratori secondo l’articolo 20 dell’ordinanza
 
@@ -561,36 +634,27 @@ SIDNA permane valido per due anni dopo l’entrata in vigore della presente legg
 3 Nei confronti di persone che, prima dell’entrata in vigore della presente legge, sono
 
 state condannate senza condizionale a una pena detentiva superiore a un anno o contro
-le quali è stata ordinata una misura privativa della libertà secondo gli articoli 42, 43 o
-100bis CP7, può essere prelevato un campione, nonché allestito e registrato nel sistema
-d’informazione un profilo del DNA, fintanto che dura la pena o la misura, ma
-comunque non oltre un anno dopo l’entrata in vigore della presente legge.
-
-6
-7
-
-8
-
-RS 361.1
-RS 311.0; con l’entrata in vigore della mod. del 13 dic. 2002 del CP (FF 2002 7351) l’espr.
-«secondo gli articoli 42, 43 o 100bis» sarà sostituita da «secondo gli articoli 59, 61 o 64».
-
-Legge sui profili del DNA
-
+le quali è stata ordinata una misura privativa della libertà secondo gli articoli secondo
+gli articoli 59, 61 o 64 CP24, può essere prelevato un campione, nonché allestito e
+registrato nel sistema d’informazione un profilo del DNA, fintanto che dura la pena o
+la misura, ma comunque non oltre un anno dopo l’entrata in vigore della presente
+legge.
 Art. 24
-
-363
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1 gennaio 20058
+Data dell’entrata in vigore: 1° gennaio 200525
 
-8
+23
+24
+25
 
-DCF del 3 dic. 2004 (RU 2004 5277).
+RS 361.1
+RS 311.0
+DCF del 3 dic. 2004.
 
 9
 
