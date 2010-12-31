@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05.37"
 title: "Règlement concernant la formation en emploi menant au diplôme cantonal de conceptrice ou concepteur en communication WEB"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174612/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31345"
 format: "pdf"
 ---
@@ -146,8 +146,8 @@ enseignant ayant participé à la formation de conceptrice ou concepteur en comm
 l'institution.
 Art. 16 Obtention du diplôme cantonal
 1 Le diplôme cantonal de conceptrice ou concepteur en communication WEB est délivré par l'école à la candidate ou au candidat qui remplit toutes les conditions définies à l’article 13.
-2 Le diplôme cantonal est signé conjointement par le président ou la présidente du département de l’instruction publique, de la culture et du sport (1), par le président ou la présidente
-du Conseil de fondation et par le directeur ou la directrice de l’école.
+2 Le diplôme cantonal est signé conjointement par la conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (1), par le président ou
+la présidente du conseil de fondation et par le directeur ou la directrice de l’école.
 Mention
 
 3 Le diplôme cantonal porte la mention :
@@ -162,10 +162,11 @@ Art. 17 Recours interne
 1 Conformément à l'article 6, lettre i, des statuts de la Fondation de la haute école de gestion et d'information documentaire, du 19 mars 1998, les décisions de la direction de l'école
 peuvent faire l'objet d'un recours au conseil de fondation dans les 30 jours dès leur communication.
 2 L'évaluation des examens selon un système de notes ou par toute autre méthode n'est cependant susceptible de recours qu'en cas de non-promotion ou de refus d'un diplôme.
-Art. 18 Recours au Tribunal administratif
-1 La décision du conseil de fondation est susceptible de recours dans les limites de l'article précédent devant le Tribunal administratif.
+Art. 18 Recours à la chambre administrative de la Cour de justice (2)
+1 La décision du conseil de fondation est susceptible de recours dans les limites de l'article précédent devant la chambre administrative de la Cour de justice (2).
 2 Le délai de recours est de 30 jours dès la notification de la décision attaquée.
-3 Le recours n'emporte pas effet suspensif. A la requête du recourant, le président du Tribunal administratif peut toutefois octroyer l'effet suspensif au recours.
+3 Le recours n'emporte pas effet suspensif. A la requête du recourant, le président de la chambre administrative de la Cour de justice (2) peut toutefois octroyer l'effet suspensif au
+recours.
 
 Chapitre VII Dispositions finales et transitoires
 Art. 19 Dispositions transitoires
@@ -189,13 +190,16 @@ C 2 05.37
 R concernant la formation en emploi menant au diplôme cantonal de conceptrice ou concepteur en
 communication WEB
 
-19.03.200343
+19.03.2003
 
 27.03.2003
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (16/2)
+2. n.t. : rectification selon 7C/1, B 2 05 (18 (note), 18/1, 18/3)
