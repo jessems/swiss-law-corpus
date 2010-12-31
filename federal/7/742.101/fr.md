@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Loi fédérale du 20 décembre 1957 sur les chemins de fer (LCdF)"
 short: "LCdF"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les chemins de fer
 742.101
 
 (LCdF1)
-du 20 décembre 1957 (Etat le 1er janvier 2010)
+du 20 décembre 1957 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 23, 24ter, 26, 34, al. 2, 36 et 64 de la constitution2,3
@@ -45,27 +45,27 @@ présente loi.
 RO 1958 341
 1
 Abréviation introduite par le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
 2
 [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 81, 87, 92, 98
 al. 3 et 122 de la Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. 18 de l’annexe à la loi du 24 mars 2000 sur les fors,
-en vigueur depuis le 1er janv. 2001 (RS 272).
+en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 4
 FF 1956 I 205
 5
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 6
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 7
 Selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en
 vigueur depuis le 1er janv. 2010, les titres marginaux sont transformés en titres médians et
-les chiffres et les lettres ne sont pas repris (RO 2009 5597 5628; FF 2005 2269,
+les chiffres et les lettres ne sont pas repris (RO 2009 5597; FF 2005 2269,
 2007 2517).
 
 1
@@ -111,37 +111,31 @@ et à la concession.
 
 8
 9
-
 10
 11
 12
-
 13
 14
-
 15
 
 2
 
 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-Abrogé par le ch. 18 de l’annexe à la loi du 24 mars 2000 sur les fors (RS 272).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+Abrogé par le ch. 18 de l’annexe à la loi du 24 mars 2000 sur les fors (RO 2000 2355;
+FF 1999 2591).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er oct. 2000 (RO 1998 2835 2844; FF 1997 I 853).
+1er oct. 2000 (RO 1998 2835; FF 1997 I 853).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 742.101
 
@@ -205,25 +199,22 @@ Transfert
 1 A la demande du concessionnaire, le Département fédéral de l’environnement, des
 
 transports, de l’énergie et de la communication (DETEC) peut transférer la concession à une autre entreprise. Les cantons intéressés sont consultés au préalable.
+2 S’il est prévu de ne transférer que certains droits ou obligations fondés par la loi ou
+la concession, le concessionnaire transmet à l’Office fédéral des transports (OFT)
 16
 17
-
 18
-
 19
 20
 
 RS 745.1
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 RS 745.1
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 3
 
@@ -231,12 +222,9 @@ fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 
 Chemins de fer
 
-2 S’il est prévu de ne transférer que certains droits ou obligations fondés par la loi ou
-la concession, le concessionnaire transmet à l’Office fédéral des transports (OFT)
 pour information les contrats d’exploitation conclus à cet effet. Le concessionnaire
 continue de répondre envers la Confédération de l’exécution des obligations prévues
 par la loi et la concession.
-
 Art. 8
 
 Annulation et extinction
@@ -290,25 +278,14 @@ Autorisation d’utiliser l’infrastructure
 l’autorisation de l’OFT.
 2 L’autorisation est délivrée aux conditions suivantes:
 
-a.
-
 21
-
 22
 
 4
 
+a.
+
 l’entreprise requérante est organisée de façon à garantir le bon fonctionnement et la sécurité de son exploitation;
-
-Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-
-742.101
-
-Loi fédérale
 
 b.
 
@@ -317,6 +294,14 @@ le personnel a les qualifications requises pour garantir la sécurité de l’ex
 c.
 
 le matériel roulant répond aux exigences de la sécurité de l’exploitation;
+Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+
+742.101
+
+Loi fédérale
 
 d.
 
@@ -374,7 +359,8 @@ d’arbitrage (art. 40a) statue.
 au moins les coûts marginaux occasionnés normalement par un tronçon moderne et
 calculés par l’OFT pour la catégorie de tronçon concernée. La redevance prend en
 compte en particulier les différents coûts liés au réseau et à l’impact des véhicules
-sur l’environnement, ainsi que la demande. S’agissant du transport régulier de voya-
+sur l’environnement, ainsi que la demande. S’agissant du transport régulier de voyageurs, la redevance doit couvrir les coûts marginaux calculés par l’OFT et la part des
+recettes déterminée par l’autorité concédante qui doit être versée à l’exploitant.
 
 5
 
@@ -382,8 +368,6 @@ sur l’environnement, ainsi que la demande. S’agissant du transport régulier
 
 Chemins de fer
 
-geurs, la redevance doit couvrir les coûts marginaux calculés par l’OFT et la part des
-recettes déterminée par l’autorité concédante qui doit être versée à l’exploitant.
 4 Le Conseil fédéral définit les principes applicables au calcul et en règle la publica-
 
 tion. Lors de la définition de ces principes, il veille à ce que les prix du sillon soient
@@ -416,9 +400,7 @@ lèsent d’importants intérêts nationaux.
 
 23
 24
-
 25
-
 26
 
 27
@@ -427,21 +409,18 @@ lèsent d’importants intérêts nationaux.
 6
 
 Nouvelle teneur selon le ch. I 1 de la LF du 19 déc. 2008 sur les modifications du droit
-des transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973 5980; FF 2007 4147).
+des transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Abrogé par le ch. 75 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 742.101
 
@@ -463,16 +442,15 @@ des personnes appelées à fournir des renseignements, ou encore les entendre.
 3 Le
 
 Conseil fédéral règle les modalités, notamment la composition du service
-d’enquête, la procédure et la publication des résultats. Pour le reste, la loi fédérale du
-15 juin 1934 sur la procédure pénale32 est applicable, à condition que les particularités de la procédure n’exigent aucune dérogation. La compétence juridictionnelle des
-cantons est réservée.
-
+d’enquête, la procédure et la publication des résultats. Pour le reste, le code de
+procédure pénale du 5 octobre 200732 est applicable, à condition que les particularités de la procédure n’exigent aucune dérogation.33 La compétence juridictionnelle
+des cantons est réservée.
 4 La Confédération prend en charge les coûts de l’enquête. Elle se retourne contre
 
 les personnes qui ont causé un accident de manière intentionnelle ou par négligence
 grave. Elle peut aussi mettre à contribution d’autres parties qui auraient provoqué la
-procédure ou l’auraient considérablement étendue.33
-Art. 1634
+procédure ou l’auraient considérablement étendue.34
+Art. 1635
 
 Traitement des données par l’OFT
 
@@ -489,29 +467,29 @@ peut publier ces données dans la mesure où cette publication est nécessaire p
 atteindre les objectifs fixés et répond à un intérêt public majeur.
 29
 30
-
 31
 
 32
 33
-
 34
+
+35
 
 Abrogé par le ch. I de la LF du 18 juin 1993 (RO 1993 3199; FF 1993 I 757).
 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628;
-FF 2005 2269, 2007 2517).
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Abrogé par le ch. I 8 de la LF du 24 mars 1995 sur les mesures d’assainissement 1994
 (RO 1995 3517; FF 1995 I 85). Nouvelle teneur selon le ch. I de la LF du 20 mars 1998,
 en vigueur depuis le 1er oct. 2000 (RO 1998 2835; RO 2000 2103 annexe ch. II 6;
 FF 1997 I 853).
 RS 312.0
+Nouvelle teneur de la phrase selon le ch. II 22 de l'annexe 1 au code de procédure pénale
+du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Nouvelle teneur selon le ch. I 10 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
 l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
 sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 7
 
@@ -535,14 +513,14 @@ conditions de travail.
 
 5 Le Conseil fédéral règle les modalités, notamment la forme de la publication.
 
-Art. 16a35
+Art. 16a36
 
 Traitement des données par les concessionnaires
 
 1 Pour leurs activités relevant de la concession et de l’autorisation, les entreprises
 
 sont soumises aux art. 16 à 25bis de la loi fédérale du 19 juin 1992 sur la protection
-des données (LPD)36. Si elles agissent selon le droit privé, elles sont assujetties aux
+des données (LPD)37. Si elles agissent selon le droit privé, elles sont assujetties aux
 art. 12 à 15 LPD.
 2 Les entreprises peuvent traiter des données sensibles et des profils de la personna-
 
@@ -551,7 +529,7 @@ au détenteur de la concession. Ce dernier répond du respect de la législation
 protection des données.
 3 La surveillance est régie par l’art. 27 LPD.
 
-Art. 16b37
+Art. 16b38
 
 Vidéosurveillance
 
@@ -572,17 +550,17 @@ le vol. Ils doivent être protégés contre les abus et détruits au plus tard a
 
 pénale ou aux autorités devant lesquelles les entreprises portent plainte ou font
 valoir des droits.
-35
 36
 37
+38
 
 8
 
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 RS 235.1
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 742.101
 
@@ -595,13 +573,13 @@ vidéo doivent être conservés et protégés des abus.
 Chapitre 4
 Section 1
 
-Planification, construction et exploitation38
-Principes39
+Planification, construction et exploitation39
+Principes40
 
-Art. 1740
+Art. 1741
 
 Exigences des transports, de la protection de l’environnement et de
-la sécurité41
+la sécurité42
 
 1 Les installations ferroviaires et les véhicules doivent être construits, exploités,
 
@@ -613,39 +591,32 @@ Conseil fédéral édicte les prescriptions nécessaires sur la construction et
 l’exploitation, ainsi que sur l’unité technique et l’admission à la circulation ferroviaire, compte tenu de l’interopérabilité et des normes de sécurité afférentes à chaque tronçon. Il veille à ce que les prescriptions techniques ne soient pas utilisées
 abusivement pour entraver la concurrence.
 
-3 L’OFT réglemente la circulation des trains.42
+3 L’OFT réglemente la circulation des trains.43
 4 Les entreprises ferroviaires sont responsables de la sécurité de l’exploitation des
 
 installations ferroviaires et des véhicules, dans les limites de la réglementation. Elles
 élaborent les prescriptions nécessaires à une exploitation sûre et les soumettent à
-l’OFT.43
-
-38
+l’OFT.44
 
 39
 40
 41
-
 42
-
 43
+44
 
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en
-vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 9
 
@@ -653,7 +624,7 @@ fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 
 Chemins de fer
 
-Art. 17a44
+Art. 17a45
 
 Registre des véhicules admis
 
@@ -670,7 +641,7 @@ inscrites au registre.
 4 Il peut déterminer que les données nécessaires à la surveillance ou à l’exploitation
 
 soient transmises aux autorités et aux entreprises ferroviaires étrangères.
-Art. 17b45
+Art. 17b46
 
 Evaluation des aspects liés à la sécurité
 
@@ -683,9 +654,9 @@ de sécurité.
 
 Section 2
 
-Procédure d’approbation des plans46
+Procédure d’approbation des plans47
 
-Art. 1847
+Art. 1848
 
 Principe
 
@@ -708,22 +679,22 @@ pour les grands projets cités en annexe, le DETEC.
 
 ral.
 
-44
 45
 46
 47
+48
 
 10
 
 Introduit par le ch. I 1 de la LF du 19 déc. 2008 sur les modifications du droit des
-transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973 5980; FF 2007 4147).
+transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 
 742.101
 
@@ -736,26 +707,26 @@ disproportionnée l’accomplissement des tâches de l’entreprise ferroviaire.
 5 En règle générale, l’approbation des plans des projets ayant des effets considéra-
 
 bles sur l’aménagement du territoire et sur l’environnement présuppose qu’un plan
-sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire48 ait été
+sectoriel conforme à la loi du 22 juin 1979 sur l’aménagement du territoire49 ait été
 établi.
 6 Font également partie des installations ferroviaires, lorsqu’ils sont situés à proximi-
 
 té immédiate de l’installation projetée et qu’ils lui sont directement utiles, les chantiers ferroviaires, les installations nécessaires à la desserte des chantiers en rapport
 avec la construction ou l’exploitation d’un chemin de fer ainsi que les sites destinés
 au recyclage et à l’entreposage des matériaux produits par la construction.
-Art. 18a49
+Art. 18a50
 
 Droit applicable
 
-La procédure d’approbation des plans est régie par la présente loi et, subsidiairement, par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)50.
-Art. 18b51
+La procédure d’approbation des plans est régie par la présente loi et, subsidiairement, par la loi fédérale du 20 juin 1930 sur l’expropriation (LEx)51.
+Art. 18b52
 
-Ouverture de la procédure52
+Ouverture de la procédure53
 
 La demande d’approbation des plans doit être adressée avec les documents requis à
 l’autorité compétente. Cette dernière vérifie si le dossier est complet et, au besoin, le
 fait compléter.
-Art. 18c53
+Art. 18c54
 
 Actes préparatoires
 
@@ -767,32 +738,32 @@ requises par l’ouvrage projeté.
 
 sées sans retard à l’autorité chargée de l’approbation des plans, mais au plus tard à
 l’expiration du délai de mise à l’enquête.
-48
 49
-
 50
-51
 
+51
 52
 
 53
 
+54
+
 RS 700
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 711
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 
 11
@@ -801,10 +772,10 @@ FF 1998 2221).
 
 Chemins de fer
 
-3 La procédure visée à l’art. 15 LEx54 s’applique aux autres actes préparatoires, à la
+3 La procédure visée à l’art. 15 LEx55 s’applique aux autres actes préparatoires, à la
 mise au point du projet et à la consolidation des bases de décision. L’autorité chargée de l’approbation des plans statue sur les objections de tiers.
 
-Art. 18d55
+Art. 18d56
 
 Consultation, publication et mise à l’enquête
 
@@ -815,53 +786,53 @@ elle peut exceptionnellement prolonger ce délai.
 2 La demande doit être publiée dans les organes officiels des cantons et des commu-
 
 nes concernés et mise à l’enquête pendant 30 jours.
-3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à 44 LEx56.
+3 La mise à l’enquête institue le ban d’expropriation visé aux art. 42 à 44 LEx57.
 
-Art. 18e57
+Art. 18e58
 
 Avis personnel
 
 L’entreprise ferroviaire adresse aux intéressés, au plus tard lors de la mise à
 l’enquête de la demande, un avis personnel les informant des droits à exproprier,
-conformément à l’art. 31 LEx58.
-Art. 18f59
+conformément à l’art. 31 LEx59.
+Art. 18f60
 
 Opposition
 
 1 Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur
 
-la procédure administrative60 ou de la LEx61 peut faire opposition auprès de
+la procédure administrative61 ou de la LEx62 peut faire opposition auprès de
 l’autorité d’approbation pendant le délai de mise à l’enquête. Toute personne qui n’a
 pas fait opposition est exclue de la suite de la procédure.
 
-54
 55
-
 56
+
 57
-
 58
-59
 
+59
 60
+
 61
+62
 
 12
 
 RS 711
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 711
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 711
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 172.021
 RS 711
@@ -877,16 +848,16 @@ les demandes déposées ultérieurement en vertu des art. 39 à 41 LEx doivent �
 adressées à l’autorité chargée de l’approbation des plans.
 3 Les communes font valoir leurs intérêts par voie d’opposition.
 
-Art. 18g62
+Art. 18g63
 
-Elimination des divergences63
+Elimination des divergences64
 
 La procédure d’élimination des divergences au sein de l’administration fédérale est
 régie par l’art. 62b de la loi du 21 mars 1997 sur l’organisation du gouvernement et
-de l’administration64.
-Art. 18h65
+de l’administration65.
+Art. 18h66
 
-Durée de validité66
+Durée de validité67
 
 1 Lorsqu’elle
 
@@ -903,36 +874,36 @@ pas commencé dans les cinq ans qui suivent l’entrée en force de la décision
 
 peut prolonger de trois ans au plus la durée de validité de sa décision. Toute prolongation est exclue si les conditions déterminantes de fait ou de droit ont changé
 sensiblement depuis l’entrée en force de la décision.
-5 …67
-
-62
+5 …68
 
 63
 
 64
-65
 
+65
 66
 
 67
 
+68
+
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 RS 172.010
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Abrogé par le ch. 75 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 13
 
@@ -940,7 +911,7 @@ fédéral, avec effet au 1er janv. 2007 (RS 173.32).
 
 Chemins de fer
 
-Art. 18i68
+Art. 18i69
 
 Procédure simplifiée
 
@@ -977,14 +948,14 @@ prononcer.
 4 Au surplus, la procédure ordinaire est applicable. En cas de doute, cette dernière
 
 est appliquée.
-Art. 18k69
+Art. 18k70
 
 Procédure d’estimation. Envoi en possession anticipé
 
 1 Après clôture de la procédure d’approbation des plans, une procédure d’estimation
 
 est ouverte, au besoin, devant la commission d’estimation, conformément à la
-LEx70. Seules les prétentions qui ont été produites sont prises en considération.
+LEx71. Seules les prétentions qui ont été produites sont prises en considération.
 2 L’autorité chargée de l’approbation des plans transmet au président de la commis-
 
 sion d’estimation les plans approuvés, le plan d’expropriation, le tableau des droits
@@ -995,21 +966,21 @@ anticipé lorsque la décision d’approbation des plans est exécutoire. L’ex
 présumé subir un préjudice sérieux s’il ne bénéficie pas de l’entrée en possession
 anticipée. Au surplus, l’art. 76 LEx est applicable.
 
-68
-
 69
 
 70
+
+71
 
 14
 
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429; FF 1981 I 349). Nouvelle
 teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 RS 711
 
@@ -1017,7 +988,7 @@ RS 711
 
 Loi fédérale
 
-Art. 18l71
+Art. 18l72
 
 Participation des cantons
 
@@ -1035,7 +1006,7 @@ cas, les dispositions sur la procédure relative aux installations ferroviaires 
 applicables. Le canton désigne les sites nécessaires à l’élimination des matériaux
 dans un délai de cinq ans.
 
-Art. 18m72
+Art. 18m73
 
 Installations annexes
 
@@ -1074,15 +1045,15 @@ alignement déterminés par la législation ferroviaire.
 
 fédéral et cantonal contre les décisions rendues par les autorités cantonales en application de la présente loi ou de ses dispositions d’exécution.
 
-71
-
 72
 
+73
+
 Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 
 15
@@ -1093,11 +1064,11 @@ Chemins de fer
 
 Section 3
 
-Zones réservées73
+Zones réservées74
 
-Art. 18n74
+Art. 18n75
 
-Détermination75
+Détermination76
 
 1 En vue d’assurer la libre disposition des terrains nécessaires à des constructions et
 
@@ -1109,9 +1080,9 @@ cantons.
 
 communes concernées, avec mention du délai de recours. Le recours n’a pas d’effet
 suspensif.
-Art. 18o76
+Art. 18o77
 
-Effets77
+Effets78
 
 1 Dans les zones réservées, aucune transformation contraire à l’affectation de la zone
 
@@ -1120,8 +1091,8 @@ l’entretien ou à prévenir des dangers et des effets dommageables. Dans certa
 exceptionnels, des mesures supplémentaires peuvent être autorisées, si le propriétaire renonce à toute indemnisation future pour la plus-value qui en résulte.
 2 Des mesures préparatoires peuvent être exécutées dans les zones réservées qui sont
 
-déterminées ou prévues. L’art. 15 de la LEx78 s’applique par analogie.
-Art. 18p79
+déterminées ou prévues. L’art. 15 de la LEx79 s’applique par analogie.
+Art. 18p80
 
 Suppression
 
@@ -1129,42 +1100,39 @@ Suppression
 
 décision fixant les alignements, mais au plus tard après cinq ans; ce délai peut être
 prolongé de trois ans au plus. La caducité d’une zone réservée n’empêche pas la
-
-73
+création d’une nouvelle zone couvrant en tout ou en partie le périmètre de
+l’ancienne.
 74
 75
-
 76
 77
-
 78
+
 79
+80
 
 16
 
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Anciennement art. 18b. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429;
 FF 1981 I 349).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Anciennement art. 18c. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429;
 FF 1981 I 349).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 RS 711
 Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 
 742.101
 
 Loi fédérale
 
-création d’une nouvelle zone couvrant en tout ou en partie le périmètre de
-l’ancienne.
 2 L’OFT supprime la zone réservée, d’office ou sur requête de l’entreprise ferroviai-
 
 re, d’un canton ou d’une commune, s’il est établi que l’installation ferroviaire projetée ne sera pas réalisée.
@@ -1174,11 +1142,11 @@ délai de recours.
 
 Section 4
 
-Alignements80
+Alignements81
 
-Art. 18q81
+Art. 18q82
 
-Détermination82
+Détermination83
 
 1 En vue d’assurer la libre disposition des terrains nécessaires à des constructions et
 
@@ -1189,9 +1157,9 @@ satisfaire aux exigences de l’exécution finale prévisible de ces travaux et 
 3 Les décisions sur les alignements sont publiées dans les communes concernées,
 
 avec mention du délai de recours.
-Art. 18r83
+Art. 18r84
 
-Effets84
+Effets85
 
 1 Entre les alignements de même qu’entre un alignement et une installation ferroviai-
 
@@ -1202,35 +1170,37 @@ exceptionnels, des mesures supplémentaires peuvent être autorisées si le prop
 renonce à toute indemnisation future pour la plus-value qui en résulte.
 2 Des mesures préparatoires peuvent être exécutées à l’intérieur des alignements
 
-déterminés ou prévus. L’art. 15 de la LEx85 s’applique par analogie.
-80
+déterminés ou prévus. L’art. 15 de la LEx86 s’applique par analogie.
+
 81
 82
-
 83
 84
+85
+
+86
 
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Anciennement art. 18e. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429;
 FF 1981 I 349).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Anciennement art. 18f. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429;
 FF 1981 I 349).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
+RS 711
 
 17
 
 742.101
-Art. 18s86
+Art. 18s87
 
 Chemins de fer
 
-Suppression87
+Suppression88
 
 1 L’OFT supprime les alignements devenus sans objet, d’office ou sur requête d’une
 entreprise de chemin de fer, d’un canton ou d’une commune.
@@ -1242,62 +1212,60 @@ communes concernées, avec mention du délai de recours.
 3 Les dispositions relatives à l’enrichissement illégitime s’appliquent par analogie
 
 aux cas où une indemnité a été versée. En cas d’aliénation, c’est le nouveau propriétaire qui est tenu à restitution. Les litiges sont tranchés par la commission
-d’estimation. …88
-Art. 18t89
+d’estimation. …89
+Art. 18t90
 
-Droit cantonal. Réserve90
+Droit cantonal. Réserve91
 
 Outre les alignements prévus par la présente loi, des alignements peuvent être également déterminés selon le droit cantonal, en accord avec l’OFT, pour autant qu’ils
 déploient des effets juridiques plus étendus.
 
 Section 5
 
-Indemnité pour les limitations de la propriété91
+Indemnité pour les limitations de la propriété92
 
-Art. 18u92
+Art. 18u93
 
-…93
+…94
 
 1 Les restrictions à la propriété fondées sur les art. 18n à 18t donnent droit à une
 
 indemnité pleine et entière si elles ont les mêmes effets qu’une expropriation.
 L’art. 21 est réservé. Les conditions existant au moment où la restriction à la propriété déploie ses effets sont déterminantes pour le calcul de l’indemnité.
 
-85
-86
 87
-
 88
+
 89
 90
-
 91
-92
 
+92
 93
+
+94
 
 18
 
-RS 711
 Anciennement art. 18g. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429;
 FF 1981 I 349).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Phrase abrogée par le ch. 75 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Anciennement art. 18h. Introduit par le ch. I de la LF du 8 oct. 1982 (RO 1984 1429;
 FF 1981 I 349).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628;
+avec effet au 1er janv. 2010 (RO 2009 5597;
 FF 2005 2269, 2007 2517).
 
 742.101
@@ -1311,7 +1279,7 @@ l’origine de la restriction à la propriété.
 
 dix ans qui suivent la date à laquelle la restriction à la propriété prend effet. Si les
 prétentions sont entièrement ou partiellement contestées, la procédure prévue aux
-art. 57 à 75 LEx94 est ouverte.
+art. 57 à 75 LEx95 est ouverte.
 4 Cette procédure ne porte que sur les prétentions qui ont été produites. Sont exclues
 les oppositions à la restriction de la propriété foncière faites ultérieurement, ainsi
 que les requêtes tendant à modifier les autorisations délivrées pour des installations
@@ -1322,11 +1290,11 @@ effet.
 
 Section 6
 
-Remembrement95
+Remembrement96
 
-Art. 18v96
+Art. 18v97
 
-…97
+…98
 
 1 Si les droits réels nécessaires à la réalisation d’un projet peuvent être obtenus par
 
@@ -1360,24 +1328,21 @@ autres mesures prévues par le droit cantonal.
 3 La valeur vénale du terrain obtenu par des réductions de surface pour les besoins
 
 de l’entreprise ferroviaire est créditée à l’entreprise de remembrement.
-4 Si le droit cantonal ne prévoit pas de procédure spéciale, la procédure relative aux
 
-remaniements parcellaires de terrains agricoles, de forêts ou de terrains à bâtir est
-applicable; l’étendue de la zone à inclure et l’ampleur du remaniement peuvent être
-94
 95
 96
-
 97
+
+98
 
 RS 711
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628;
+avec effet au 1er janv. 2010 (RO 2009 5597;
 FF 2005 2269, 2007 2517).
 
 19
@@ -1386,6 +1351,10 @@ FF 2005 2269, 2007 2517).
 
 Chemins de fer
 
+4 Si le droit cantonal ne prévoit pas de procédure spéciale, la procédure relative aux
+
+remaniements parcellaires de terrains agricoles, de forêts ou de terrains à bâtir est
+applicable; l’étendue de la zone à inclure et l’ampleur du remaniement peuvent être
 limités au remembrement nécessaire à la réalisation du projet de l’entreprise ferroviaire.
 5 Les frais supplémentaires de remembrement occasionnés par le projet de construc-
 
@@ -1394,9 +1363,9 @@ ferroviaire supporte la totalité des frais.
 
 Section 7
 
-Sécurité98
+Sécurité99
 
-Art. 18w99
+Art. 18w100
 
 Autorisation d’exploiter
 
@@ -1409,7 +1378,7 @@ dossier de sécurité et que le projet répond aux exigences.
 3 Il peut procéder à d’autres vérifications. L’entreprise ferroviaire met gratuitement à
 
 sa disposition le personnel et le matériel nécessaires, ainsi que les documents indispensables; elle fournit aussi les renseignements nécessaires.
-Art. 18x100
+Art. 18x101
 
 Homologation de série
 
@@ -1423,21 +1392,17 @@ Mesures de sécurité
 1 L’entreprise de chemin de fer est tenue de prendre, conformément aux prescrip-
 
 tions du Conseil fédéral et aux conditions liées à l’approbation des plans, les mesures nécessaires pour assurer la sécurité de la construction et de l’exploitation, ainsi
-que pour empêcher que des personnes ou des choses ne soient exposées à des dangers. Si des travaux de construction affectent des installations publiques telles que
-routes ou chemins, conduites et ouvrages similaires, l’entreprise prendra, en tant que
-l’intérêt public l’exige, toutes mesures pour assurer l’utilisation de ces ouvrages.
 
-98
+99
 
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-99
-Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+100 Introduit par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision (RO 1999 3071; FF 1998 2221). Nouvelle teneur selon le
 ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2, en vigueur depuis
-le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-100 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+101 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 20
 
@@ -1445,6 +1410,9 @@ en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517)
 
 Loi fédérale
 
+que pour empêcher que des personnes ou des choses ne soient exposées à des dangers. Si des travaux de construction affectent des installations publiques telles que
+routes ou chemins, conduites et ouvrages similaires, l’entreprise prendra, en tant que
+l’intérêt public l’exige, toutes mesures pour assurer l’utilisation de ces ouvrages.
 2 L’entreprise de chemin de fer supporte les frais de ces mesures. Les frais des
 
 mesures nécessitées par des travaux entrepris par des tiers ou qui ont dû être prises
@@ -1463,11 +1431,11 @@ chemin de fer
 1 Si les travaux, les installations, les arbres ou les entreprises de tiers portent atteinte
 
 à la sécurité du chemin de fer, ces tiers ont l’obligation de remédier à la situation
-lorsque l’entreprise de chemins de fer le demande.101 Si les intéressés ne peuvent
+lorsque l’entreprise de chemins de fer le demande.102 Si les intéressés ne peuvent
 s’entendre au sujet des mesures à prendre, celles-ci seront déterminées par l’OFT sur
 la proposition du chemin de fer et après consultation des intéressés. Entre-temps, les
 tiers devront s’abstenir de toute atteinte à la sécurité du chemin de fer. En cas
-d’extrême urgence, l’entreprise de chemins de fer peut prendre elle-même les mesures nécessaires afin d’écarter le danger102.
+d’extrême urgence, l’entreprise de chemins de fer peut prendre elle-même les mesures nécessaires afin d’écarter le danger103.
 2 Si les installations ou les entreprises de tiers existaient déjà avant la mise en
 
 vigueur de la présente loi ou avant l’établissement des installations ferroviaires, le
@@ -1477,33 +1445,32 @@ mise en vigueur de la présente loi ou l’établissement du chemin de fer, les 
 mesures à prendre en vertu de l’al. 1 seront à la charge de ce tiers, et celui-ci n’aura
 pas droit à un dédommagement. Le coût des mesures prises en vertu de l’al. 1 pour
 remédier aux atteintes causées par les arbres sont à la charge de l’entreprise de
-chemins de fer, à moins qu’elle ne prouve que le tiers responsable ne se soit comporté de manière fautive103.
+chemins de fer, à moins qu’elle ne prouve que le tiers responsable ne se soit comporté de manière fautive104.
+
+102
+
+Nouvelle teneur de la phrase selon l’art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts,
+en vigueur depuis le 1er janv. 1993 (RO 1992 2521; FF 1988 III 157).
+103 Phrase introduite par l’art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts, en vigueur
+depuis le 1er janv. 1993 (RO 1992 2521; FF 1988 III 157).
+104 Phrase introduite par l’art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts, en vigueur
+depuis le 1er janv. 1993 (RO 1992 2521; FF 1988 III 157).
+
+21
+
+742.101
 Art. 22
+
+Chemins de fer
 
 Installations de signalisation et de télécommunication
 
 Les entreprises de chemins de fer peuvent établir et exploiter les installations et
 appareils électriques et radioélectriques nécessaires à leurs services. Le DETEC
 désigne ces installations et appareils et en règle l’utilisation. Les installations de
-
-101
-
-Nouvelle teneur de la phrase selon l’art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts,
-en vigueur depuis le 1er janv. 1993 (RS 921.0).
-102 Phrase introduite par l’art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts, en vigueur
-depuis le 1er janv. 1993 (RS 921.0).
-103 Phrase introduite par l’art. 55 ch. 2 de la LF du 4 oct. 1991 sur les forêts, en vigueur
-depuis le 1er janv. 1993 (RS 921.0).
-
-21
-
-742.101
-
-Chemins de fer
-
 télécommunication doivent être soumises dans tous les cas à la procédure
-d’approbation des plans visée aux art. 18 à 18i.104
-Art. 23105
+d’approbation des plans visée aux art. 18 à 18i.105
+Art. 23106
 
 Prescriptions d’utilisation
 
@@ -1511,15 +1478,15 @@ Afin de garantir une exploitation régulière, l’entreprise ferroviaire est ha
 édicter des prescriptions sur l’utilisation du périmètre de la gare.
 
 Section 8
-Croisements entre des routes publiques et des chemins de fer106
+Croisements entre des routes publiques et des chemins de fer107
 Art. 24
 
-Autorisation107
+Autorisation108
 
 1 L’établissement, le déplacement et la modification de croisements entre routes ou
 
 chemins publics ou privés et voie ferrée sont soumis à l’approbation de l’OFT. Les
-art. 18 à 18i et 18m sont applicables.108
+art. 18 à 18i et 18m sont applicables.109
 2 Les croisements avec des routes publiques affectées à l’usage commun doivent être
 
 approuvés si, pendant et après leur établissement, les mesures de sécurité et les
@@ -1532,31 +1499,31 @@ nouveaux croisements avec des routes publiques doivent en principe être
 intéressées, l’OFT devra, dans la procédure d’approbation des plans, consulter des
 experts en matière de construction et de circulation routières.
 
-104
-
 105
 
 106
-107
 
+107
 108
+
+109
 
 22
 
 Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination
 et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Nouvelle teneur de la phrase selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination
 et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
 
 742.101
 
@@ -1564,7 +1531,7 @@ Loi fédérale
 
 Art. 25
 
-Frais109
+Frais110
 
 1 Lorsqu’un croisement doit être établi entre une nouvelle voie de chemin de fer
 
@@ -1576,7 +1543,7 @@ gratuitement.
 
 Art. 26
 
-Modifications aux croisements existants110
+Modifications aux croisements existants111
 
 1 Lorsqu’un passage à niveau doit être remplacé par un passage inférieur ou supé-
 
@@ -1589,7 +1556,7 @@ besoins du trafic ferroviaire;
 b.
 
 le propriétaire de la route, si la modification est provoquée surtout par les
-besoins du trafic routier.111
+besoins du trafic routier.112
 
 2 Dans tous les autres cas de changements apportés à un croisement, y compris
 
@@ -1613,16 +1580,16 @@ l’une des parties présente des exigences spéciales dans l’intérêt de
 l’amélioration durable de ses propres installations ou de leur aménagement ultérieur,
 elle devra supporter seule les frais qui en découlent au point de croisement.
 
-109
+110
 
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-110 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 111 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
+2007 2517).
+112 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 
 23
@@ -1632,7 +1599,7 @@ Art. 28
 
 Chemins de fer
 
-Nouvelles routes privées112
+Nouvelles routes privées113
 
 L’art. 25 s’applique par analogie aux croisements des chemins de fer avec de nouveaux chemins privés. L’entreprise de chemin de fer peut demander l’avance des
 frais ou des sûretés ainsi qu’une indemnité équitable pour l’usage du domaine du
@@ -1677,22 +1644,23 @@ Conventions contraires relatives aux frais
 Les art. 25 à 31 ne s’appliquent pas dans la mesure où les intéressés ont conclu ou
 concluent des conventions réglant différemment la répartition des frais.
 
-Section 9
-112
+113
 
 24
 
-Collaboration entre les chemins de fer113
-
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 
 742.101
 
 Loi fédérale
 
-Art. 33114
+Section 9
+
+Collaboration entre les chemins de fer114
+
+Art. 33115
 
 Gares de raccordement
 
@@ -1712,7 +1680,7 @@ trafic en provenance ou à destination de l’infrastructure propre.
 
 entreprises rédigent une convention sur les prestations réciproques pour
 l’exploitation du nœud ferroviaire et des tronçons adjacents.
-Art. 34115
+Art. 34116
 
 Raccordement technique et d’exploitation
 
@@ -1741,29 +1709,27 @@ la voie.
 entreprises règlent dans une convention écrite l’utilisation commune des
 bâtiments, des installations et des équipements ainsi que les prestations réciproques
 qui ne relèvent pas de l’accès au réseau.
-Art. 35116
+Art. 35117
 
 Raccordement avec d’autres entreprises des transports publics
 
 L’art. 34, al. 1, let. a, et 2, s’applique par analogie au raccordement entre les chemins de fer et les autres entreprises de transports publics.
-113
+114
 
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-114 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 115 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 116 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+117 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 
 25
 
 742.101
-Art. 36117
+Art. 36118
 
 Chemins de fer
 
@@ -1778,15 +1744,15 @@ l’OFT tranche.
 2 Si, lors de travaux de développement, y compris lors de la définition de normes, il
 
 est nécessaire de consulter des entreprises de transport ferroviaire, toutes les entreprises concernées doivent être consultées sans discrimination.
-Art. 37118
+Art. 37119
 
 Section 10
 
-Interruption de l’exploitation119
+Interruption de l’exploitation120
 
-Art. 38120
+Art. 38121
 
-…121
+…122
 
 1 L’entreprise qui constate ou cause une interruption de l’exploitation doit en aviser
 
@@ -1798,25 +1764,23 @@ des voyageurs ou qui, aux termes de leur concession, n’ont pas l’obligation 
 leur exploitation durant toute l’année ne sont pas tenus d’organiser un service de
 remplacement. Il en est de même pendant les suspensions de l’exploitation nécessitées par la révision obligatoire des installations.
 
-117
-
 118
 119
 120
 121
+122
 
 26
 
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 742.101
 
@@ -1824,9 +1788,9 @@ Loi fédérale
 
 Section 11
 
-Entreprises accessoires122
+Entreprises accessoires123
 
-Art. 39123
+Art. 39124
 1 L’entreprise ferroviaire qui gère l’infrastructure est autorisée à installer des entre-
 
 prises accessoires à but commercial dans le périmètre des gares, pour autant que ces
@@ -1843,16 +1807,16 @@ sur les rapports de travail déclarées obligatoires par les autorités compéte
 
 Section 12
 
-Litiges124
+Litiges125
 
-Art. 40125
+Art. 40126
 
-Compétence de l’OFT126
+Compétence de l’OFT127
 
 1 Après avoir entendu les intéressés, l’OFT règle les litiges relatifs aux questions
 
-suivantes: 127
-a.128 exigences en matière de construction et d’exploitation ferroviaires (art. 18 et
+suivantes: 128
+a.129 exigences en matière de construction et d’exploitation ferroviaires (art. 18 et
 18m);
 b.
 
@@ -1865,36 +1829,34 @@ c.
 installation et exploitation d’appareils électriques et radioélectriques de
 signalisation et de télécommunication (art. 22);
 
-d.129 refus de se prêter au raccordement ou entrave à celui-ci (art. 33 à 35);
-122
+d.130 refus de se prêter au raccordement ou entrave à celui-ci (art. 33 à 35);
 123
-
 124
 125
 126
-
 127
-
 128
+129
+
+130
 
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
+1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
-(RO 1999 3071 3124; FF 1998 2221).
+(RO 1999 3071; FF 1998 2221).
+Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 27
 
@@ -1909,8 +1871,8 @@ nécessité d’installer des services accessoires et heures d’ouverture de ce
 2 Il statue également sur les litiges relatifs à l’application des dispositions du présent
 
 chapitre concernant les frais et leur répartition ainsi que les indemnités (art. 19, al. 2,
-21, al. 2, et 25 à 35).130
-Art. 40a131
+21, al. 2, et 25 à 35).131
+Art. 40a132
 
 Commission d’arbitrage
 
@@ -1918,7 +1880,7 @@ Le Conseil fédéral institue une Commission d’arbitrage qui statue sur les li
 concernant l’accès au réseau et le calcul de la redevance d’utilisation de
 l’infrastructure.
 
-Section 13132 Responsabilité133
+Section 13133 Responsabilité134
 Art. 40b
 
 Principes
@@ -1929,45 +1891,40 @@ téristiques liés à l’exploitation du chemin de fer ont pour effet qu’un �
 tué ou blessé ou qu’un dommage est causé à une chose.
 2 Il répond des dommages causés:
 
-a.134 aux choses se trouvant sous la garde du voyageur exclusivement en vertu de
-la loi du 20 mars 2009 sur le transport de voyageurs135;
+a.135 aux choses se trouvant sous la garde du voyageur exclusivement en vertu de
+la loi du 20 mars 2009 sur le transport de voyageurs136;
 b.
-
-129
-
-130
 
 131
 
 132
-133
 
+133
 134
 
 135
+
 136
+137
 
 28
 
 à une chose transportée exclusivement en fonction de la loi du 19 décembre
-2008 sur le transport de marchandises136.
+2008 sur le transport de marchandises137.
 
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Introduit par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
 Nouvelle teneur selon le ch. 75 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Introduit par le ch. I 1 de la LF du 19 déc. 2008 sur les modifications du droit des
-transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973 5980; FF 2007 4147).
+transports, en vigueur depuis le 1er janv. 2010 (RO 2009 5973; FF 2007 4147).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins
-de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins
-de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 RS 745.1
 RS 742.41
@@ -1979,8 +1936,8 @@ Loi fédérale
 3 Dans la mesure où la responsabilité visée par l’al. 2 n’est pas réglée dans la loi du
 
 20 mars 2009 sur le transport de voyageurs ou dans la loi du 19 décembre 2008 sur
-le transport de marchandises, seules les dispositions du code des obligations137 en
-matière de droit de contrats sont applicables. 138
+le transport de marchandises, seules les dispositions du code des obligations138 en
+matière de droit de contrats sont applicables. 139
 Art. 40c
 
 Exonération
@@ -2027,16 +1984,16 @@ Art. 40f
 Application du code des obligations
 
 A moins que la présente loi n’en dispose autrement, la responsabilité est régie par les
-dispositions du code des obligations139 concernant les actes illicites.
+dispositions du code des obligations140 concernant les actes illicites.
 
-137
 138
+139
 
 RS 220
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins
-de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
-139 RS 220
+140 RS 220
 
 29
 
@@ -2045,7 +2002,7 @@ de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 Chemins de fer
 
 Chapitre 5
-Prestations particulières en faveur des administrations publiques140
+Prestations particulières en faveur des administrations publiques141
 Art. 41
 
 Principe
@@ -2057,13 +2014,13 @@ public, ainsi que de leurs établissements et services, donnent droit à une ind
 d’après les principes généralement admis dans le commerce.
 Art. 42
 
-Défense nationale141
+Défense nationale142
 
 1 A la demande du Conseil fédéral, les installations du chemin de fer, les véhicules
 
 ainsi que le parc du matériel roulant dans son ensemble doivent être construits,
 complétés et tenus prêts au service, conformément aux besoins de la défense nationale militaire et économique du pays. L’art. 18 est applicable.
-2 La Confédération supporte les frais des mesures requises.142
+2 La Confédération supporte les frais des mesures requises.143
 
 Art. 43
 
@@ -2074,7 +2031,7 @@ Transports militaires
 d’exécuter pour l’armée et l’administration militaire les transports ordonnés par les
 organes militaires compétents. Sont réservées les exceptions et restrictions décidées
 par le Conseil fédéral.
-2 …143
+2 …144
 3 Si des mesures extraordinaires de sûreté doivent être prises pour l’exécution de
 
 transports militaires, les frais en seront à la charge de la Confédération.
@@ -2087,19 +2044,16 @@ Responsabilité de la Confédération
 que leur causent les transports militaires lorsque aucune faute n’est imputable à
 l’entreprise ou à son personnel.
 
-140
+141
 
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-141 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 142 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-143 Abrogé par l’art. 53 ch. 4 de la LF du 4 oct. 1985 sur les transports publics
-[RO 1986 1974].
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+143 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+144 Abrogé par l’art. 53 ch. 4 de la LF du 4 oct. 1985 sur les transports publics
+(RO 1986 1974; FF 1983 II 187).
 
 30
 
@@ -2112,8 +2066,8 @@ Loi fédérale
 du droit civil, de tout dommage que leur causent la construction, l’existence ou
 l’usage d’ouvrages et d’installations militaires se trouvant sur le domaine du chemin
 de fer ou à proximité.
-Art. 45144
-Art. 46145
+Art. 45145
+Art. 46146
 Art. 47
 
 Hygiène publique
@@ -2122,7 +2076,7 @@ La législation fédérale concernant la santé de l’homme et des animaux, la 
 contre les parasites et le commerce de marchandises fixe les prestations que les
 entreprises de chemins de fer ont à fournir en vue de son application. Pour ces
 prestations, les entreprises ont droit à une indemnité équitable.
-Art. 48146
+Art. 48147
 
 Litiges
 
@@ -2132,45 +2086,40 @@ Litiges
 décisions de l’OFT peuvent faire l’objet d’un recours conformément aux
 dispositions générales de la procédure fédérale.
 
-Chapitre 6147
+Chapitre 6148
 Art. 49
 
-Financement de l’infrastructure148
+Financement de l’infrastructure149
 Principe
 
 1 La Confédération et les cantons financent en commun l’infrastructure ferroviai-
 
-re.149
+re.150
 2 Les lignes servant exclusivement au trafic local ou touristique sont exclues des
 
-prestations fédérales.150
-3 La Confédération finance seule les lignes d’importance nationale.151
-144
+prestations fédérales.151
+
 145
 146
 147
 148
-
 149
-
 150
+151
 
 Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
 Abrogé par le ch. 15 de l’annexe à la loi du 18 mars 2005 sur les douanes, avec effet au
-1er mai 2007 (RS 631.0).
+1er mai 2007 (RO 2007 1411; FF 2004 517).
 Nouvelle teneur selon le ch. 75 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 31
 
@@ -2178,10 +2127,11 @@ fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 
 Chemins de fer
 
+3 La Confédération finance seule les lignes d’importance nationale.152
 4 Les fonds d’amortissement ne pouvant pas être réinvestis peuvent être utilisés pour
 
-rembourser les prêts conditionnellement remboursables.152
-Art. 50153
+rembourser les prêts conditionnellement remboursables.153
+Art. 50154
 
 Conditions
 
@@ -2202,7 +2152,7 @@ le transport régional de voyageurs et, le cas échéant, l’infrastructure fer
 2 La Confédération peut accorder des allègements aux entreprises étrangères qui
 
 exploitent peu de lignes en Suisse.
-Art. 51154
+Art. 51155
 
 Offre de prestations et procédure de commande
 
@@ -2215,9 +2165,6 @@ prévisionnels des entreprises.
 
 son adaptation aux besoins du trafic ainsi qu’à l’état de la technique. En outre, les
 éléments suivants sont notamment pris en considération:
-
-151
-
 a.
 
 une desserte de base appropriée;
@@ -2238,17 +2185,20 @@ e.
 
 les intérêts des personnes handicapées.
 
+3 La signature de la convention confère à l’entreprise ferroviaire concernée un droit
+
+propre à des indemnités de la part de chacun des commanditaires (Confédération,
+cantons, tiers).
+152
+
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-152 Introduit par le ch. I de la LF du 17 juin 2005, en vigueur depuis le 1er janv. 2005
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+153 Introduit par le ch. I de la LF du 17 juin 2005, en vigueur depuis le 1er janv. 2005
 (RO 2005 4775; FF 2004 4977).
-153 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
 154 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+155 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 32
 
@@ -2256,10 +2206,6 @@ fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 
 Loi fédérale
 
-3 La signature de la convention confère à l’entreprise ferroviaire concernée un droit
-
-propre à des indemnités de la part de chacun des commanditaires (Confédération,
-cantons, tiers).
 4 Si les autorités fédérales, les cantons et l’entreprise ferroviaire ne parviennent pas à
 
 un accord lors de la négociation ou de l’exécution d’une convention sur les indemnités selon l’art. 49, al. 1, l’OFT statue compte tenu des principes de l’al. 2.
@@ -2278,14 +2224,14 @@ b.
 
 la constatation inexacte ou incomplète des faits pertinents.
 
-Art. 52155
+Art. 52156
 
 Réduction de l’indemnité
 
 Après avoir entendu les cantons intéressés, la Confédération peut réduire l’indemnité
 demandée lors de la procédure de commande par l’entreprise, si sa gestion n’est pas
 rationnelle.
-Art. 53156
+Art. 53157
 Art. 54
 
 Imputation
@@ -2294,7 +2240,7 @@ Les montants de l’indemnité calculés selon l’art. 51 ne sont pas pris en c
 de la détermination de la valeur commerciale d’une entreprise de transport (art. 77).
 Art. 55
 Abrogé
-Art. 56157
+Art. 56158
 
 Améliorations techniques
 
@@ -2303,19 +2249,19 @@ capacité ou la sécurité de son exploitation ou prendre des mesures en faveur 
 handicapés, la Confédération peut octroyer ou cautionner des prêts avec ou sans
 intérêts ou accorder des contributions.
 
-155
+156
 
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er janv. 1999 (RO 1998 2835 2844; FF 1997 I 853).
-156 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-157 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
+1er janv. 1999 (RO 1998 2835; FF 1997 I 853).
+157 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+158 Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
 
 33
 
 742.101
-Art. 57158
+Art. 57159
 
 Chemins de fer
 
@@ -2339,29 +2285,27 @@ l’indemnité.
 
 entreprise n’entraîne pas de changement dans les parts de la Confédération ni des
 cantons.
-Art. 58159
+Art. 58160
 
 Chapitre 7
 
-Aide en cas de grandes catastrophes naturelles160
+Aide en cas de grandes catastrophes naturelles161
 
-Art. 59161
+Art. 59162
 En cas de graves dommages causés par les forces naturelles, la Confédération peut
 accorder aux entreprises ferroviaires des aides financières pour la remise en état ou
 le remplacement d’installations endommagées ou démolies, ainsi que pour les travaux de déblaiement.
 
-158
+159
 
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-159 Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
-160 Anciennement avant l’art. 56. Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009
-sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597
-5628; FF 2005 2269, 2007 2517).
-161 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+160 Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
+161 Anciennement avant l’art. 56. Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009
+sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597;
+FF 2005 2269, 2007 2517).
+162 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 34
 
@@ -2369,10 +2313,10 @@ fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 
 Loi fédérale
 
-Art. 60 et 61162
-Art. 61a 163
+Art. 60 et 61163
+Art. 61a 164
 
-Chapitre 8164
+Chapitre 8165
 Séparation du secteur des transports et du secteur de l’infrastructure
 Art. 62
 
@@ -2442,16 +2386,16 @@ g.
 
 des véhicules moteurs de manœuvre en dehors des gares de triage.
 
-162
+163
 
 Abrogés par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-163 Anciennement art. 60a. Introduit par le ch. 16 de l’annexe à la loi du 5 oct. 1990 sur les
-subventions (RS 616.1). Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme
-des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-164 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+164 Anciennement art. 60a. Introduit par le ch. 16 de l’annexe à la loi du 5 oct. 1990 sur les
+subventions (RO 1991 857; FF 1987 I 369). Abrogé par le ch. II 13 de la loi du 20 mars
+2009 sur la réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597;
+FF 2005 2269, 2007 2517).
+165 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
 
 35
@@ -2488,16 +2432,16 @@ immobilier communal et cantonal.
 
 Chapitre 9
 
-Comptabilité165
+Comptabilité166
 
-Art. 66166
+Art. 66167
 
 Principes
 
 1 Sous réserve des dispositions de la présente loi, la comptabilité des entreprises
 
 ferroviaires est régie par la section 7 de la loi du 20 mars 2009 sur le transport de
-voyageurs167.
+voyageurs168.
 2 L’entreprise ferroviaire sépare le secteur de l’infrastructure des autres activités
 
 dans le bilan et dans les comptes des immobilisations.
@@ -2505,15 +2449,14 @@ dans le bilan et dans les comptes des immobilisations.
 
 tat.
 
-165
+166
 
 Anciennement avant l'art. 63. Nouvelle teneur le ch. II 13 de la loi du 20 mars 2009 sur la
-réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628;
+réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597;
 FF 2005 2269, 2007 2517).
-166 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-167 RS 745.1
+167 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+168 RS 745.1
 
 36
 
@@ -2521,7 +2464,7 @@ fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 
 Loi fédérale
 
-Art. 67168
+Art. 67169
 
 Utilisation des bénéfices et rémunération du capital propre
 
@@ -2529,13 +2472,13 @@ La distribution des bénéfices et la rémunération du capital propre à la cha
 compte de résultats du secteur de l’infrastructure ne sont pas autorisées. Le bénéfice
 doit toujours être affecté à la réserve spéciale pour les découverts du secteur de
 l’infrastructure.
-Art. 68 et 69169
-Art. 70 à 72170
-Art. 73171
-Art. 74172
+Art. 68 et 69170
+Art. 70 à 72171
+Art. 73172
+Art. 74173
 
-Chapitre 10 Droit d’achat des collectivités173
-Art. 75174
+Chapitre 10 Droit d’achat des collectivités174
+Art. 75175
 
 Droit d’achat dans l’intérêt national
 
@@ -2549,31 +2492,26 @@ quels il est réservé en vertu de la concession. Si des cantons ou des communes
 acquis une infrastructure ferroviaire, la Confédération peut exiger qu’elle lui soit
 cédée aux conditions prévues par la présente loi.
 
-168
-
 169
 170
 171
 172
 173
-
 174
+175
 
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Abrogés par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
 Abrogés par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 3680; FF 1994 I 485).
 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 37
 
@@ -2581,14 +2519,14 @@ fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
 
 Chemins de fer
 
-Art. 76 à 78175
-Art. 79176
+Art. 76 à 78176
+Art. 79177
 
 Contestations
 
 L’OFT statue sur les contestations relatives à la détermination du prix d’achat.
 
-Chapitre 11177
+Chapitre 11178
 Activités impliquant la sécurité dans le domaine ferroviaire
 Art. 80
 
@@ -2627,16 +2565,15 @@ Constatation de l’inaptitude au service
 
 domaine ferroviaire peuvent être soumises à un alcootest.
 
-175
+176
 
 Abrogés par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-176 Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+177 Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 [RO 1993 901].
-177 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+en vigueur depuis le 1er janv. 1994 (RO 1993 901).
+178 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 38
 
@@ -2739,8 +2676,8 @@ l’art. 84, let. a.
 
 2 Il définit les activités déterminantes pour la sécurité dans le domaine ferroviaire.
 
-Chapitre 12 Dispositions pénales et mesures administratives178
-Art. 86179
+Chapitre 12 Dispositions pénales et mesures administratives179
+Art. 86180
 
 Infractions
 
@@ -2748,13 +2685,13 @@ Quiconque pénètre ou circule intentionnellement sans autorisation dans une zon
 d’exploitation ferroviaire, la perturbe d’une quelconque manière ou enfreint les
 dispositions sur l’utilisation du périmètre de la gare est, sur plainte, puni d’une
 amende de 10 000 francs au plus.
-Art. 86a180
+Art. 86a181
 
 Infractions aux dispositions sur la construction et l’exploitation
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement ou par négligence:
 
-178
+179
 
 a.
 
@@ -2778,12 +2715,12 @@ pénales du présent article;
 
 Anciennement avant l'art. 88. Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009
 sur la réforme des chemins de fer 2, en vigueur depuis le 1er janv. 2010
-(RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-179 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
+(RO 2009 5597; FF 2005 2269, 2007 2517).
+180 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269,
 2007 2517).
-180 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+181 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 40
 
@@ -2801,7 +2738,7 @@ f.
 enregistre, conserve, utilise ou publie des signaux vidéo en violation de
 l’art. 16b.
 
-Art. 87181
+Art. 87182
 
 Exercice d’une activité déterminante pour la sécurité dans un état
 d’inaptitude au service
@@ -2819,7 +2756,7 @@ peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 3 Tout supérieur qui provoque intentionnellement un des actes visés aux al. 1 et 2 ou
 
 ne fait pas tout son possible pour l’empêcher est puni des mêmes peines.
-Art. 87a182
+Art. 87a183
 
 Entrave aux mesures de constatation de l’inaptitude au service
 
@@ -2835,33 +2772,30 @@ peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Tout supérieur qui provoque intentionnellement un des actes visés à l’al. 1 ou ne
 
 fait pas tout son possible pour l’empêcher est puni des mêmes peines.
-Art. 88183
+Art. 88184
 
 Poursuite d’office
 
-Les actes punissables en vertu du code pénal184 sont poursuivis d’office lorsqu’ils
+Les actes punissables en vertu du code pénal185 sont poursuivis d’office lorsqu’ils
 sont commis contre les personnes suivantes dans l’exercice de leurs fonctions:
 a.
 
-181
-
 182
 183
-
 184
 185
+186
 
 les employés des entreprises ferroviaires concessionnaires selon l’art. 5 de la
 présente loi ou disposant d’une concession ou d’une autorisation selon les
-art. 6 à 8 de la loi du 20 mars 2009 sur le transport de voyageurs185;
+art. 6 à 8 de la loi du 20 mars 2009 sur le transport de voyageurs186;
+
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 RS 311.0
 RS 745.1
 
@@ -2875,7 +2809,7 @@ Chemins de fer
 les personnes qui sont chargées d’une tâche à la place des employés visés à
 la let. a.
 
-Art. 88a186
+Art. 88a187
 
 Compétence
 
@@ -2886,7 +2820,7 @@ pétence des cantons.
 
 sans tarder, dans leur forme intégrale, au Ministère public de la Confédération, à
 l’attention de l’OFT.
-Art. 89187
+Art. 89188
 
 Mesures administratives
 
@@ -2909,29 +2843,28 @@ octroi ne sont plus remplies.
 
 ferroviaire concessionnaire au sens de l’art. 5 de la présente loi ou disposant d’une
 concession ou d’une autorisation au sens des art. 6 à 8 de la loi du 20 mars 2009 sur
-le transport de voyageurs188 qui, dans l’exercice de leurs fonctions, ont donné lieu à
+le transport de voyageurs189 qui, dans l’exercice de leurs fonctions, ont donné lieu à
 plusieurs reprises à des plaintes fondées doivent être relevés de ces fonctions lorsque
 l’OFT le requiert.
 4 Les mesures visées aux al. 1 à 3 peuvent être prononcées indépendamment de
 
 l’ouverture et de l’issue d’une procédure pénale.
-Art. 89a189
+Art. 89a190
 
 Obligation de signaler
 
 Les autorités pénales et policières signalent aux autorités compétentes toutes les
 infractions qui pourraient entraîner une mesure mentionnée à l’art. 89.
 
-186
+187
 
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
-187 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
-188 RS 745.1
-189 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+188 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
+189 RS 745.1
+190 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 
 42
 
@@ -2939,12 +2872,12 @@ en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517)
 
 Loi fédérale
 
-Art. 90190
+Art. 90191
 
-Chapitre 13 Dispositions finales191
+Chapitre 13 Dispositions finales192
 Art. 91
 
-Validité des anciennes concessions192
+Validité des anciennes concessions193
 
 1 Les dispositions des concessions, qui sont contraires à la présente loi, sont abro-
 
@@ -2959,46 +2892,40 @@ jusqu’à l’expiration de la durée desdites concessions.
 
 valable jusqu’à sa date d’expiration aussi bien en ce qui concerne la construction et
 l’exploitation de l’infrastructure que pour le transport régulier de voyageurs au sens
-de l’art. 6 de la loi du 20 mars 2009 sur le transport de voyageurs193.194
+de l’art. 6 de la loi du 20 mars 2009 sur le transport de voyageurs194.195
 4 Les concessions d’infrastructure qui ont été octroyées avant l’entrée en vigueur de
 
 la présente disposition sont réputées présentant un intérêt public au sens de l’art. 6,
 al. 1, let. a, de la présente loi lorsqu’elles bénéficient d’indemnités versées au titre de
-l’infrastructure.195
-Art. 92196
+l’infrastructure.196
+Art. 92197
 Art. 93
 
 Liquidation forcée et concordat après l’annulation
 de la concession
 
 1 Lorsque la concession est annulée en vertu de l’art. 8 de la présente loi, la liquidation forcée de l’entreprise ferroviaire a lieu d’après les dispositions de la loi fédérale
-du 11 avril 1889 sur la poursuite pour dettes et la faillite197. En revanche, les biens
-constitués en gage conformément à l’art. 9 de la loi fédérale du 25 septembre 1917
-concernant la constitution de gages sur les entreprises de chemins de fer et de navi-
+du 11 avril 1889 sur la poursuite pour dettes et la faillite198. En revanche, les biens
 
-190
 191
-
 192
-
 193
 194
 195
 196
 197
+198
 
 Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 RS 745.1
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Introduit par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Abrogé par le ch. I de la LF du 20 mars 1998 (RO 1998 2835; FF 1997 I 853).
 RS 281.1
 
@@ -3008,13 +2935,14 @@ RS 281.1
 
 Chemins de fer
 
-gation et la liquidation forcée de ces entreprises198 sont réalisés et répartis selon les
-dispositions de cette loi. En outre, l’art. 15 de cette loi est applicable.199
+constitués en gage conformément à l’art. 9 de la loi fédérale du 25 septembre 1917
+concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises199 sont réalisés et répartis selon les
+dispositions de cette loi. En outre, l’art. 15 de cette loi est applicable.200
 2 Il en est de même pour le concordat. Est applicable l’art. 52, ch. 1 et 3 à 7, de la loi
 fédérale du 25 septembre 1917 concernant la constitution de gages sur les entreprises de chemins de fer et de navigation et la liquidation forcée de ces entreprises.
 
-Art. 94200
-Art. 95201
+Art. 94201
+Art. 95202
 
 Application de la législation ferroviaire à d’autres entreprises
 
@@ -3031,46 +2959,42 @@ Clause abrogatoire
 
 ment:
 
-198
 199
-
 200
 201
-
 202
 203
 204
 205
+206
 
 44
 
 1.
 
 La loi fédérale du 23 décembre 1872 concernant l’établissement et
-l’exploitation des chemins de fer sur le territoire de la Confédération suisse202;
+l’exploitation des chemins de fer sur le territoire de la Confédération suisse203;
 
 2.
 
-La loi fédérale du 28 juin 1889 concernant les caisses de secours des compagnies de chemins de fer et de bateaux à vapeur203;
+La loi fédérale du 28 juin 1889 concernant les caisses de secours des compagnies de chemins de fer et de bateaux à vapeur204;
 
 3.
 
 La loi fédérale du 28 juin 1895 concernant le droit de vote des actionnaires
-des compagnies de chemins de fer et la participation de l’Etat à l’administration de ces dernières204;
+des compagnies de chemins de fer et la participation de l’Etat à l’administration de ces dernières205;
 
 4.
 
-La loi fédérale du 27 mars 1896 sur la comptabilité des chemins de fer205;
+La loi fédérale du 27 mars 1896 sur la comptabilité des chemins de fer206;
 
 RS 742.211
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Abrogé par le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de fer 2,
-avec effet au 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269, 2007 2517).
+avec effet au 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 Nouvelle teneur selon le ch. II 13 de la loi du 20 mars 2009 sur la réforme des chemins de
-fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597 5628; FF 2005 2269,
-2007 2517).
+fer 2, en vigueur depuis le 1er janv. 2010 (RO 2009 5597; FF 2005 2269, 2007 2517).
 [RS 7 3; RO 1949 I 569 art. 55 let. b]
 [RS 8 597]
 [RS 7 219]
@@ -3083,46 +3007,45 @@ Loi fédérale
 5.
 
 La loi fédérale du 21 décembre 1899 concernant l’établissement et
-l’exploitation des chemins de fer secondaires206, sous réserve de l’art. 92 de
+l’exploitation des chemins de fer secondaires207, sous réserve de l’art. 92 de
 la présente loi;
 
 6.
 
 La loi fédérale du 18 juin 1914 concernant les émoluments à payer pour les
-concessions d’entreprises de transport207;
+concessions d’entreprises de transport208;
 
 7.
 
-L’art. 111, let. c à e de la loi fédérale d’organisation judiciaire du 16 décembre 1943208;
+L’art. 111, let. c à e de la loi fédérale d’organisation judiciaire du 16 décembre 1943209;
 
 8.
 
 L’art. 9 et la dernière phrase de l’art. 11 de la loi fédérale du 18 février 1878
-concernant la police des chemins de fer209;
+concernant la police des chemins de fer210;
 
 9.
 
-L’art. 17, al. 1, de la loi fédérale du 29 mars 1950 sur les entreprises de trolleybus210;
+L’art. 17, al. 1, de la loi fédérale du 29 mars 1950 sur les entreprises de trolleybus211;
 
 10. L’arrêté fédéral du 23 décembre 1904 donnant pouvoir au Conseil fédéral
 d’autoriser les modifications du système d’exploitation des chemins de
-fer211;
+fer212;
 11. L’arrêté fédéral du 14 décembre 1921 concernant le calcul du produit net des
-chemins de fer privés212, sous réserve de l’art. 92 de la présente loi;
+chemins de fer privés213, sous réserve de l’art. 92 de la présente loi;
 12. L’arrêté fédéral du 21 juin 1907 appliquant aux entreprises de navigation
 concédées la législation fédérale en matière d’expropriation pour cause
-d’utilité publique213.
+d’utilité publique214.
 2 Sont abrogés les actes législatifs suivants, sous réserve des droits et créances qui en
 découlent pour la Confédération, les cantons, les communes et les particuliers:
 
-13. La loi fédérale du 2 octobre 1919214 concernant l’appui financier à accorder
+13. La loi fédérale du 2 octobre 1919215 concernant l’appui financier à accorder
 aux chemins de fer et entreprises de navigation privés désireux d’introduire
 la traction électrique;
-14. La loi fédérale du 6 avril 1939215 sur l’aide aux entreprises privées de chemins de fer et de navigation;
-15. La loi fédérale du 21 décembre 1949216 complétant la loi sur l’aide aux
+14. La loi fédérale du 6 avril 1939216 sur l’aide aux entreprises privées de chemins de fer et de navigation;
+15. La loi fédérale du 21 décembre 1949217 complétant la loi sur l’aide aux
 entreprises privées de chemins de fer et de navigation;
-16. L’arrêté fédéral du 18 juin 1907217 accordant une subvention de cinq millions de francs au canton des Grisons pour la construction de lignes de chemin de fer de Bevers à Schuls et d’Ilanz à Disentis;
-206
+16. L’arrêté fédéral du 18 juin 1907218 accordant une subvention de cinq millions de francs au canton des Grisons pour la construction de lignes de chemin de fer de Bevers à Schuls et d’Ilanz à Disentis;
 207
 208
 209
@@ -3134,6 +3057,7 @@ entreprises privées de chemins de fer et de navigation;
 215
 216
 217
+218
 
 [RS 7 118; RO 1949 500 art. 55 let. c 1997 2465 appendice ch. 17. RO 1998 2835
 ch. II al. 1]
@@ -3156,53 +3080,55 @@ RS 744.21
 Chemins de fer
 
 17. L’arrêté fédéral du 18 décembre 1918 concernant le secours aux entreprises
-de transport en souffrance218;
-18. L’arrêté fédéral du 22 octobre 1937 instituant une aide en faveur des entreprises privées de chemin de fer et de navigation dont l’exploitation est compromise par la crise219.
+de transport en souffrance219;
+18. L’arrêté fédéral du 22 octobre 1937 instituant une aide en faveur des entreprises privées de chemin de fer et de navigation dont l’exploitation est compromise par la crise220.
 3 L’art. 8 de la loi fédérale du 18 février 1878 concernant la police des chemins de
 
-fer220 reçoit la teneur suivante:
-…
+fer221 reçoit la teneur suivante:
+…222
 Art. 97
 
 Entrée en vigueur et exécution
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi et arrête les
 prescriptions d’exécution. Les cantons édictent les dispositions d’exécution requises
-pour les tâches que la loi leur attribue.221
-Date de l’entrée en vigueur: 1er juillet 1958222
+pour les tâches que la loi leur attribue.223
+Date de l’entrée en vigueur: 1er juillet 1958224
 
-Dispositions transitoires de la modification du 24 mars 1995223
-Dispositions finales de la modification du 20 mars 1998224
-Dispositions finales de la modification du 18 juin 1999225
+Dispositions transitoires de la modification du 24 mars 1995225
+Dispositions finales de la modification du 20 mars 1998226
+Dispositions finales de la modification du 18 juin 1999227
 1 L’arrêté fédéral du 21 juin 1991 sur la procédure d’approbation des plans pour les
 
-grands projets de chemin de fer226 est abrogé.
+grands projets de chemin de fer228 est abrogé.
 
-218
 219
 220
 221
 222
 223
-
 224
-
 225
+
 226
+
+227
+228
 
 46
 
 [RS 7 246]
 [RS 7 247]
-RS 742.147.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
+RS 742.147.1
+La modification peut être consultée au RO 1958 341.
 Phrase introduite par le ch. I de la LF du 24 mars 1995, en vigueur depuis le
 1er janv. 1996 (RO 1995 3680; FF 1994 I 485).
 ACF du 24 juin 1958 (RO 1958 370)
 RO 1995 3680; FF 1994 I 485. Abrogées par le ch. II 13 de la loi du 20 mars 2009 sur la
-réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597 5628;
+réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597;
 FF 2005 2269, 2007 2517).
 RO 1998 2835; FF 1997 I 853 Abrogées par le ch. II 13 de la loi du 20 mars 2009 sur la
-réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597 5628;
+réforme des chemins de fer 2, avec effet au 1er janv. 2010 (RO 2009 5597;
 FF 2005 2269, 2007 2517).
 RO 1999 3071; FF 1998 2221
 [RO 1991 1319]
@@ -3216,13 +3142,13 @@ Loi fédérale
 vigueur de la présente modification sont régies par les nouvelles règles de procédure.
 3 Les recours pendants sont régis par les anciennes règles de procédure.
 
-Disposition transitoire de la modification du 20 mars 2009227
+Disposition transitoire de la modification du 20 mars 2009229
 L’infrastructure ferroviaire des CFF à la date de l’entrée en vigueur du ch. 13 de la
-loi du 20 mars 2009 sur la réforme des chemins de fer 2228 (révision des actes normatifs relatifs aux transports publics) est soumise au régime de la concession jusqu’au 31 décembre 2020. Toutes les modifications et tous les renouvellements sont
+loi du 20 mars 2009 sur la réforme des chemins de fer 2230 (révision des actes normatifs relatifs aux transports publics) est soumise au régime de la concession jusqu’au 31 décembre 2020. Toutes les modifications et tous les renouvellements sont
 régis par les dispositions de la présente loi.
 
-227
-228
+229
+230
 
 RO 2009 5597; FF 2005 2269, 2007 2517).
 RO 2009 5602
@@ -3233,7 +3159,7 @@ RO 2009 5602
 
 Chemins de fer
 
-Annexe229
+Annexe231
 (art. 18, al. 2, let. b)
 
 1. Projets des Chemins de fer fédéraux suisses
@@ -3287,13 +3213,13 @@ Coire–Arosa dans la gare de Coire
 Introduction souterraine du BD à Dietikon
 
 3. Projets mis à l’enquête conformément à l’art. 12 de l’arrêté
-du 4 octobre 1991 sur le transit alpin230
+du 4 octobre 1991 sur le transit alpin232
 
-229
+231
 
 Introduite par le ch. I 9 de la LF du 18 juin 1999 sur la coordination et la simplification
-des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
+des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
-230 RS 742.104. Actuellement «loi».
+232 RS 742.104. Actuellement «loi».
 
 48
