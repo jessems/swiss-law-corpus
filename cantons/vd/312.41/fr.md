@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.41"
 title: "LOI d'application de la loi fédérale du 23 mars 2007 sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2009-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/237ff1d9-0e89-4d25-b28d-c7545063d4ab/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/43cbab39-5e26-4bc6-92fb-af52e1a9d8b0/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22535"
 format: "portal-html"
 ---
@@ -99,13 +99,7 @@ décrète
 
 <sup>3</sup> La loi sur la procédure administrative[^3] est applicable à la procédure de réclamation et de recours.
 
-###### Art. 12 Désignation d'un avocat d'office[^4]
-
-<sup>1</sup> Dans le cadre de la procédure pénale, le centre de consultation ou la victime peut demander la désignation d'un avocat d'office lorsque la défense des intérêts de la victime et la situation personnelle de celle-ci le justifient.
-
-<sup>2</sup> La demande est adressée au juge d'instruction qui la transmet immédiatement, avec son préavis, au président du for ; elle est présentée directement au président lorsque le tribunal est saisi.
-
-<sup>3</sup> Le président statue à bref délai. Sa décision est susceptible d'un recours au Tribunal d'accusation conformément aux articles 301 ss CPP.
+###### Art. 12 …[^4]
 
 ###### Art. 13 Financement
 
