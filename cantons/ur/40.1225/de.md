@@ -1,178 +1,141 @@
 ---
 jurisdiction: "UR"
 number: "40.1225"
-title: "GESETZ über das Reussdelta"
+title: "Gesetz über das Reussdelta"
 lang: "de"
-version: "1986-01-01"
-source: "https://www.lexfind.ch/tolv/86986/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.1225/versions/842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17662"
-format: "pdf"
+format: "lexwork"
 ---
 
 40.1225
-GESETZ
-über das Reussdelta
-(vom 1. Dezember 1985 1 ; Stand am 1. Januar 2007)
+
+Gesetz<br>über das Reussdelta
+
+Vom 01.12.1985 (Stand 01.01.2011)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 24 Buchstabe b der Kantonsverfassung 2 ,
+
+gestützt auf Artikel 24 Buchstabe b der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
 
-Zweck und Geltungsbereich
+# 1 Zweck und Geltungsbereich
 
-Artikel 1
+###### Artikel 1 Zweck
 
-Zweck
+<sup>1</sup> Dieses Gesetz bezweckt:
 
-Dieses Gesetz bezweckt,
-a) die Interessen des Natur- und Landschaftsschutzes einerseits und der
-Wirtschaft anderseits im Gebiet der Reussmündung und im Seeuferbereich zwischen Flüelen und Seedorf in Einklang zu bringen;
-b) dieses Gebiet als Lebensraum für Tiere und Pflanzen sowie der Landwirtschaft und dem Erholungssuchenden bestmöglich zu erhalten;
-c) die Entwicklung eines naturnahen Deltas an der Reussmündung zu fördern.
-Artikel 2
+- a) die Interessen des Natur- und Landschaftsschutzes einerseits und der Wirtschaft anderseits im Gebiet der Reussmündung und im Seeuferbereich zwischen Flüelen und Seedorf in Einklang zu bringen
+- b) dieses Gebiet als Lebensraum für Tiere und Pflanzen sowie der Landwirtschaft und dem Erholungssuchenden bestmöglich zu erhalten
+- c) die Entwicklung eines naturnahen Deltas an der Reussmündung zu fördern
 
-Geltungsbereich
+###### Artikel 2 Geltungsbereich
 
-Das Gesetz erfasst das Gebiet der Reussmündung gemäss dem Plan im
-Anhang. Dieser Plan ist Bestandteil dieses Gesetzes.
-2. Abschnitt:
+<sup>1</sup> Das Gesetz erfasst das Gebiet der Reussmündung gemäss dem Plan im Anhang. Dieser Plan ist Bestandteil dieses Gesetzes.
 
-Schutz- und Förderungsmassnahmen
+# 2 Schutz- und Förderungsmassnahmen
 
-Artikel 3
+###### Artikel 3 Inhalt und Anforderungen
 
-Inhalt und Anforderungen
+<sup>1</sup> Im Rahmen der verfügbaren Mittel trifft der Regierungsrat alle Massnahmen, die erforderlich sind, um den Zweck des Gesetzes zu erreichen.
 
-1 Im Rahmen der verfügbaren Mittel trifft der Regierungsrat alle Massnah-
+<sup>2</sup> Insbesondere sorgt er dafür, dass:
 
-men, die erforderlich sind, um den Zweck des Gesetzes zu erreichen.
-2 Insbesondere sorgt er dafür, dass
+- a) Schutzmassnahmen zur Erhaltung des Seeufers erstellt und unterhalten werden
+- b) die Interessen der Fischerei gewahrt bleiben
+- c) die landwirtschaftliche Bewirtschaftung im Rahmen des Gesetzeszweckes ermöglicht bleibt
+- d) Erholungsanlagen samt deren Nebeneinrichtungen geschaffen und unterhalten werden
 
-a) Schutzmassnahmen zur Erhaltung des Seeufers erstellt und unterhalten
-werden;
-b) die Interessen der Fischerei gewahrt bleiben;
-___________
-1
-2
+<sup>3</sup> Die Gemeinden treffen jene Massnahmen im Sinne dieses Gesetzes, für die sie zuständig sind.
 
-AB vom 4. September 1985
-RB 1.1101
+<sup>4</sup> Bei allen Massnahmen ist dem Natur- und Landschaftsschutz besondere Beachtung zu schenken.
 
-1
+###### Artikel 4 Verfahren
 
-40.1225
-c) die landwirtschaftliche Bewirtschaftung im Rahmen des Gesetzeszweckes ermöglicht bleibt;
-d) Erholungsanlagen samt deren Nebeneinrichtungen geschaffen und unterhalten werden.
-3 Die Gemeinden treffen jene Massnahmen im Sinne dieses Gesetzes, für
-die sie zuständig sind.
-4 Bei allen Massnahmen ist dem Natur- und Landschaftsschutz besondere
-Beachtung zu schenken.
-Artikel 4
+<sup>1</sup> Schutz- und Förderungsmassnahmen sind nach den Bestimmungen des Gesetzes über die Enteignung (RB 3.2211) zu treffen, sofern sie nicht auf freiwilligem Weg verwirklicht werden können.
 
-Verfahren
+<sup>2</sup> Besondere Verfahrensvorschriften bleiben vorbehalten, sofern sie nicht mit dem Enteignungsverfahren erfüllt werden.
 
-1 Schutz- und Förderungsmassnahmen sind nach den Bestimmungen des
+# 3 Finanzielle Bestimmungen
 
-Gesetzes über die Enteignung 3 zu treffen, sofern sie nicht auf freiwilligem
-Weg verwirklicht werden können.
-2 Besondere Verfahrensvorschriften bleiben vorbehalten, sofern sie nicht mit
-dem Enteignungsverfahren erfüllt werden.
-3. Abschnitt:
+###### Artikel 5 \* Zweckbindung und Ausgabenkompetenz
 
-Finanzielle Bestimmungen
+<sup>1</sup> Um die Schutz- und Förderungsmassnahmen im Sinne dieses Gesetzes zu finanzieren, wird unter der Bezeichnung «Reussdeltafonds» ein Spezialfonds geführt.
 
-Artikel 5
+<sup>2</sup> Der Spezialfonds wird aus allgemeinen Mitteln des Kantonshaushalts gespiesen. Der Landrat bestimmt im Rahmen des jährlichen Kantonsvoranschlags oder mehrjähriger Verpflichtungskredite den Betrag, der in den Spezialfonds eingelegt wird.
 
-Zweckbindung und Ausgabenkompetenz
+<sup>3</sup> Der Regierungsrat beschliesst über die Verwendung der Fondsmittel. Er kann diese Befugnis im Reglement der zuständigen Direktion[^1] oder der Reussdeltakommission übertragen.
 
-1 Ein Viertel der Einnahmen des Kantons und der Korporation Uri aus der
+# 4 Vollzug und Organisation
 
-Konzession für die Kiesausbeutung im Urnersee ist für Schutz- und Förderungsmassnahmen im Sinne dieses Gesetzes zu verwenden.
-2 Diese zweckgebundenen finanziellen Mittel fallen in die Spezialfinanzierung «Reussdelta». Der Regierungsrat verfügt darüber. Der Landrat kann im
-Budget verzinsliche Vorschüsse aus allgemeinen Staatsmitteln beschliessen.
-3 Weitere Ausgaben, die notwendig sind, um den Zweck des Gesetzes zu
-erreichen, unterstehen den Bestimmungen der Kantonsverfassung und der
-Verordnung über den Finanzhaushalt des Kantons 4 .
-Übergangsbestimmung
-Soweit die Absätze 1 und 2 Konzessionseinnahmen der Korporation Uri betreffen, gelten sie für diese nur, wenn die Korporation Uri diesen ausdrücklich zustimmt.Der Regierungsrat trifft eine entsprechende Vereinbarung mit der Korporation Uri.
+###### Artikel 6 Vollzug
 
-4. Abschnitt:
+<sup>1</sup> Der Regierungsrat vollzieht dieses Gesetz.
 
-Vollzug und Organisation
+<sup>2</sup> Er trifft mit den Grundeigentümern Vereinbarungen, um die Schutz- und Förderungsmassnahmen nach Artikel 3 verwirklichen und erhalten zu können. Vorbehalten bleibt das Enteignungsrecht nach Artikel 4.
 
-Artikel 6
+<sup>3</sup> Der Regierungsrat kann Befugnisse, die ihm nach Absatz 1 und 2 zustehen, in einem Reglement der zuständigen Direktion[^2] oder der Kommission für das Reussdelta nach Artikel 7 übertragen.
 
-Vollzug
+###### Artikel 7 Kommission für das Reussdelta: Zusammensetzung und Wahl
 
-1 Der Regierungsrat vollzieht dieses Gesetz.
+<sup>1</sup> Die Kommission für das Reussdelta besteht aus neun Mitgliedern, nämlich dem Präsidenten, dem Vizepräsidenten, je einem Vertreter der Gemeinden Flüelen und Seedorf sowie aus fünf weiteren Mitgliedern.
 
-___________
-3
-4
+<sup>2</sup> Der Vorsteher der zuständigen Direktion[^3] ist von Amtes wegen Präsident der Kommission, ein Vertreter der Korporation Uri Vizepräsident.
 
-RB 3.2211
-RB 3.2111
+<sup>3</sup> Der Regierungsrat wählt drei Mitglieder. Er sorgt dabei für eine angemessene Vertretung der interessierten Kreise.
 
-2
+<sup>4</sup> Die Korporation Uri wählt die restlichen zwei Mitglieder.
 
-40.1225
-2 Er trifft mit den Grundeigentümern Vereinbarungen, um die Schutz- und
+###### Artikel 8 Kommission für das Reussdelta: Aufgaben
 
-Förderungsmassnahmen nach Artikel 3 verwirklichen und erhalten zu können. Vorbehalten bleibt das Enteignungsrecht nach Artikel 4.
-3 Der Regierungsrat kann Befugnisse, die ihm nach Absatz 1 und 2 zustehen, in einem Reglement der zuständigen Direktion 5 oder der Kommission
-für das Reussdelta nach Artikel 7 übertragen.
-Artikel 7
+<sup>1</sup> Die Kommission für das Reussdelta berät den Regierungsrat beim Vollzug dieses Gesetzes.
 
-Kommission für das Reussdelta
-a) Zusammensetzung und Wahl
+<sup>2</sup> Sie übernimmt zudem die Aufgaben, die ihr der Regierungsrat im Reglement nach Artikel 6 Absatz 3 überträgt.
 
-1 Die Kommission für das Reussdelta besteht aus neun Mitgliedern, nämlich
+# 5 Schluss- und Übergangsbestimmungen
 
-dem Präsidenten, dem Vizepräsidenten, je einem Vertreter der Gemeinden
-Flüelen und Seedorf sowie aus fünf weiteren Mitgliedern.
-2 Der Vorsteher der zuständigen Direktion 6 ist von Amtes wegen Präsident
-der Kommission, ein Vertreter der Korporation Uri Vizepräsident.
-3 Der Regierungsrat wählt drei Mitglieder. Er sorgt dabei für eine angemessene Vertretung der interessierten Kreise.
-4 Die Korporation Uri wählt die restlichen zwei Mitglieder.
-Artikel 8
+###### Artikel 8a \* Übergangsbestimmung
 
-b) Aufgaben
+<sup>1</sup> Die Gelder, die sich bereits in der Spezialfinanzierung Reussdelta befinden, werden per 1. Januar 2011 in den Spezialfonds eingelegt.
 
-1 Die Kommission für das Reussdelta berät den Regierungsrat beim Vollzug
+###### Artikel 9 Inkrafttreten \*
 
-dieses Gesetzes.
-2 Sie übernimmt zudem die Aufgaben, die ihr der Regierungsrat im Regle-
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1986 in Kraft.
 
-ment nach Artikel 6 Absatz 3 überträgt.
-5. Abschnitt:
+<sup>2</sup> … \*
 
-Schluss- und Übergangsbestimmungen
+# A1 Anhang 1 Plan gemäss Artikel 2 des Gesetzes
 
-Artikel 9
+###### Artikel A1-1
 
-Inkrafttreten und Befristung
+<sup>1</sup> Plan:
 
-1 Dieses Gesetz tritt am 1. Januar 1986 in Kraft.
-2 Artikel 5 dieses Gesetzes gilt bis zum 31. Dezember 2010.
+[Bild]
 
-Im Namen des Volkes
-Der Landammann: Josef Brücker
-Der Kanzleidirektor-Stellvertreter: Antonio Camenzind
+AB 04.09.1985
 
-Anhang: Plan
-___________
-5
-6
+# Änderungstabelle - Nach Beschluss
 
-Volkswirtschaftsdirektion, siehe Organisationsreglement (RB 3.3322).
-Volkswirtschaftsdirektion, siehe Organisationsreglement (RB 3.3322).
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 01.12.1985 | 01.01.1986 | Erlass | Erstfassung | AB 04.09.1985 |
+| 26.09.2010 | 01.01.2011 | Artikel 5 | totalrevidiert | AB 02.07.2010 |
+| 26.09.2010 | 01.01.2011 | Artikel 8a | eingefügt | AB 02.07.2010 |
+| 26.09.2010 | 01.01.2011 | Artikel 9 | Titel geändert | AB 02.07.2010 |
+| 26.09.2010 | 01.01.2011 | Artikel 9 Abs. 2 | aufgehoben | AB 02.07.2010 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-40.1225
-Plan gemäss Artikel 2 des Gesetzes
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.12.1985 | 01.01.1986 | Erstfassung | AB 04.09.1985 |
+| Artikel 5 | 26.09.2010 | 01.01.2011 | totalrevidiert | AB 02.07.2010 |
+| Artikel 8a | 26.09.2010 | 01.01.2011 | eingefügt | AB 02.07.2010 |
+| Artikel 9 | 26.09.2010 | 01.01.2011 | Titel geändert | AB 02.07.2010 |
+| Artikel 9 Abs. 2 | 26.09.2010 | 01.01.2011 | aufgehoben | AB 02.07.2010 |
 
-4
-
-Anhang
+[^1]: Justizdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
