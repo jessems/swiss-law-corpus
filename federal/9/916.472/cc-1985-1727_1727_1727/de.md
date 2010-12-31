@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20081001-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,17 @@ für Veterinärwesen
 
 916.472
 
-(GebV-BVET)1
-vom 30. Oktober 1985 (Stand am 1. Oktober 2008)
+(Gebührenverordnung BVET)1
+vom 30. Oktober 1985 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 5 des Tierschutzgesetzes vom 9. März 19782,
+gestützt auf Artikel 7 Absatz 2 des Tierschutzgesetzes vom 16. Dezember 20052,
 Artikel 45 Absatz 2 des Lebensmittelgesetzes vom 9. Oktober 19923,
 Artikel 56 des Tierseuchengesetzes vom 1. Juli 19664,
 Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
 vom 21. März 19975,
-Artikel 65 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20006
-und Anhang 11 des Abkommens vom 21. Juni 19997 zwischen der Europäischen
+Artikel 65 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20006 und
+Anhang 11 des Abkommens vom 21. Juni 19997 zwischen der Europäischen
 Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit
 landwirtschaftlichen Erzeugnissen,8
 verordnet:
@@ -41,12 +41,10 @@ Lebensmittel, Tierschutz sowie Artenschutz im internationalen Handel.
 
 AS 1985 1727
 1
-Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2709).
+Kurztitel eingefügt gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011
+(AS 2010 3953).
 2
-[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
-2003 4181, 2006 2197 Anhang Ziff. 45. 2008 2965 Art. 43]. Siehe heute: das BG vom
-16. Dez. 2005 (SR 455).
+SR 455
 3
 SR 817.0
 4
@@ -58,8 +56,9 @@ SR 812.21
 7
 SR 0.916.026.81
 8
-Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2709).
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische
+Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011
+(AS 2010 3953).
 9
 Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2709).
@@ -146,14 +145,10 @@ Gebühren für grenztierärztliche Untersuchungen
 
 1 Das Zollamt setzt die Gebühr für die grenztierärztliche Untersuchung (Art. 15–18)
 
-nach den für den Zoll geltenden Vorschriften fest. Die Artikel 12 und 14
-AllgGebV18 sind nicht anwendbar.
-2 Für
+nach den für den Zoll geltenden Vorschriften fest. Die Artikel 12 und 14 AllgGebV18 sind nicht anwendbar.
+2 Für die Abfertigung ausserhalb der ordentlichen Abfertigungszeiten werden zusätz-
 
-die Abfertigung ausserhalb der ordentlichen Abfertigungszeiten werden
-zusätzlich zur Pauschalgebühr nach den Ansätzen im 2. Kapitel die Gebühr nach
-Zeitaufwand und die Reisekosten erhoben.
-
+lich zur Pauschalgebühr nach den Ansätzen im 2. Kapitel die Gebühr nach Zeitaufwand und die Reisekosten erhoben.
 3 Die
 
 Gebühr für die grenztierärztliche Untersuchung wird für jede zur Untersuchung angenommene Sendung erhoben, unabhängig davon, ob diese zur Einfuhr
@@ -372,13 +367,13 @@ der Beamtenordnung (1) vom 10. November 195934;
 
 b.
 
-die Auslagen für Material:
+die Auslagen für Material;
 
-c.
+c.35
 
-die Auslagen für die allfällige praktische Prüfung (Art. 28 Abs. 2 der Tierschutzverordnung vom 27. Mai 198135).
+die Auslagen für die praktische Prüfung (Art. 82 Abs. 2 der Tierschutzverordnung vom 23. April 200836).
 
-3a. Abschnitt:36 Genehmigung der Pläne für Schlachtanlagen
+3a. Abschnitt:37 Genehmigung der Pläne für Schlachtanlagen
 Art. 20a
 1 Das Bundesamt erhebt für die Genehmigung der Pläne von Schlachtanlagen die
 
@@ -414,6 +409,7 @@ ausserhalb des Genehmigungsverfahrens.
 35
 
 36
+37
 
 6
 
@@ -423,20 +419,21 @@ ausserhalb des Genehmigungsverfahrens.
 1380 1642, 1992 3, 1993 820 Anhang Ziff. 1 1565 Art. 13 Abs. 1 2812, 1994 2 269 364,
 1995 3 3867 Anhang Ziff. 8 5067, 1997 230 299, 1998 726, 2000 419 Anhang
 Ziff. 1 2953. AS 2001 2197 Anhang Ziff. I 2]
-[AS 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 Anhang Ziff. 1
-2063, 2006 1427 5217 Anhang Ziff. 2, 2007 1847 Anhang 3 Ziff. 1. AS 2008 2985
-Anhang 6 Ziff. I]. Siehe heute: die V vom 23. April 2008 (SR 455.1).
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische
+Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011
+(AS 2010 3953).
+SR 455.1
 Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995, in Kraft seit
-1. Juli 1995 [AS 1995 1666].
+1. Juli 1995 (AS 1995 1666).
 
 916.472
 
 Gebühren des Bundesamtes für Veterinärwesen
 
 4. Abschnitt:
-Kontrollen für die Ausfuhr von Tieren und tierischen Erzeugnissen37
-Art. 2138
-Art. 21a39
+Kontrollen für die Ausfuhr von Tieren und tierischen Erzeugnissen38
+Art. 2139
+Art. 21a40
 
 Dienstleistungen des Bundesamtes
 
@@ -461,7 +458,7 @@ Gebühr nach Zeitaufwand zuzüglich Auslagen für:
 1. Prüfen von Bauplänen,
 2. Übersichtsuntersuchungen.
 
-5. Abschnitt:40 Prüfung immunologischer Erzeugnisse
+5. Abschnitt:41 Prüfung immunologischer Erzeugnisse
 Art. 22
 1 Die Gebühren für die Prüfungen und Kontrollen immunologischer Erzeugnisse
 
@@ -491,16 +488,16 @@ die Kontrolle eines Herstellungssatzes
 
 dert in Rechnung gestellt.
 
-37
 38
 39
 40
+41
 
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1422).
 Aufgehoben durch Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007
 (AS 2007 2785).
-Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988 [AS 1988 800]. Fassung
+Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988 (AS 1988 800). Fassung
 gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007 (AS 2007 2785).
 Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 (AS 2002 1422).
@@ -511,13 +508,13 @@ Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
 
 Landwirtschaft
 
-6. Abschnitt:41 …
+6. Abschnitt:42 …
 Art. 23
 
-7. Abschnitt:42 …
+7. Abschnitt:43 …
 Art. 24
 
-8. Abschnitt:43
+8. Abschnitt:44
 Weiterbildung und Prüfungen für Funktionen im öffentlichen
 Veterinärdienst
 Art. 24a
@@ -587,19 +584,19 @@ die nur Trichinellenkontrollen machen
 
 eine Gebühr von 50 Franken.
 
-41
 42
 43
+44
 
 8
 
 Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 1. Okt. 2008
 (AS 2008 4193).
 Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1422).
-Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 [AS 1995 1666].
+Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666).
 Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
 Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
-(SR 916.402).
+(AS 2007 561).
 
 Gebühren des Bundesamtes für Veterinärwesen
 
@@ -614,28 +611,27 @@ Es werden aufgehoben:
 1.
 
 die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni
-197744;
+197745;
 
 2.
 
-der Gebührentarif vom 1. April 197245 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach
-Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
+der Gebührentarif vom 1. April 197246 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
 
 Art. 26
 
 Übergangsbestimmung
 
 Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden
-sind, gilt die bisherige Gebührenverordnung46.
+sind, gilt die bisherige Gebührenverordnung47.
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
-44
 45
 46
+47
 
 [AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
 1986 1408 Art. 72 Ziff. 5]
@@ -649,9 +645,9 @@ Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
 Landwirtschaft
 
-Anhang47
+Anhang48
 
-47
+48
 
 10
 
