@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.11"
 title: "Schifffahrtsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/747.11-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/747.11-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21752"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -247,8 +247,7 @@ Wenn besondere Verhältnisse, namentlich öffentliche Interessen es rechtfertige
 | Segelschiffe ohne Maschinenantrieb je nach Länge | Fr. 30 bis Fr. 120 |
 | Segelschiffe mit Maschinenantrieb je nach Länge | Fr. 50 bis Fr. 180 |
 | Güterschiffe und schwimmende Geräte | Fr. 70 bis Fr. 250 |
-| Zuschlag für die erstmalige Zulassung |  |
-| nicht typengeprüfter Schiffe | Fr. 30 bis Fr. 140 |
+| Zuschlag für die erstmalige Zulassung nicht typengeprüfter Schiffe | Fr. 30 bis Fr. 140 |
 | Nachkontrollen oder Teilprüfungen | Fr. 20 bis Fr. 140 |
 
 <sup>2</sup> Wer einem Aufgebot zur Schiffsführer- oder Schiffsprüfung auf den festgesetzten Termin nicht Folge leisten kann und dies der aufbietenden Amtsstelle nicht eine Woche zuvor mitteilt, hat die volle Gebühr zu entrichten.
@@ -282,7 +281,7 @@ Die Bewilligung zur Inbetriebnahme von Schiffen mit ausländischem Standort auf 
 Zur Untersuchung und Beurteilung von Übertretungen der eidgenössischen, interkantonalen und kantonalen Vorschriften über die Schifffahrt auf zürcherischen Gewässern sind zuständig:
 
 - a. für das Gebiet der Stadt Zürich das Stadtrichteramt[^1] im Rahmen seiner Strafbefugnis,
-- b. in allen übrigen Fällen die Statthalterämter unter Vorbehalt von § 335 der Strafprozessordnung[^16].
+- b. [^16] in den übrigen Fällen die Statthalterämter.
 
 # IX. Schlussbestimmungen
 
@@ -318,7 +317,8 @@ Die Verordnung über die Schifffahrt auf dem Rhein vom 10. Juni 1971 wird wie fo
 [^13]: Fassung gemäss RRB vom 18. Dezember 2002 (OS 57, 399). In Kraft seit 1. April 2003.
 [^14]: SR 747.201.1.
 [^15]: Fassung gemäss RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
-[^16]: LS 321.
+[^16]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 817; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^17]: Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf 18. September 1991 (OS 51, 804).
-[^18]: Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
-[^19]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^18]: Obsolet.
+[^19]: Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
+[^20]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
