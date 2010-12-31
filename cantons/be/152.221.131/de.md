@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/127252/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/127253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -85,7 +85,7 @@ der Aufsicht über die Grundbuch- und Handelsregisterämter,
 
 p
 
-der Handänderungs- und Pfandrechtssteuern.
+der Handänderungssteuern. [Fassung vom 27. 10. 2010]
 
 2 Sie ist die zuständige Behörde in folgenden vom Schweizerischen Zivilgesetzbuch [SR 210] (ZGB) vorgesehenen Fällen:
 
@@ -98,35 +98,7 @@ b
 Art. 885. Ermächtigung von Geldinstituten oder Genossenschaften zum Abschluss von Viehverpfändungen.
 
 Art. 2
-Gerichtsbehörden
-1 Die Justiz-, Gemeinde- und Kirchendirektion wirkt bei der Verwaltung folgender Gerichtsbehörden mit:
-
-a
-
-Obergericht,
-
-b
-
-Verwaltungsgericht,
-
-c
-
-Gerichte erster Instanz,
-
-d
-
-Kantonale Steuerrekurskommission,
-
-e
-
-Enteignungsschätzungskommissionen,
-
-f
-
-Staatsanwaltschaft.
-
-2 Das Nähere regelt die Gesetzgebung
-
+... [Aufgehoben am 27. 10. 2010]
 II. Gliederung
 Art. 3
 Generalsekretariat und Ämter
@@ -341,6 +313,7 @@ e
 bereitet die Gesetzgebung in ihrem oder seinem Aufgabenbereich vor.
 
 Art. 10
+
 Amt für Betriebswirtschaft und Aufsicht (ABA)
 1. Ämterübergreifende Aufgaben
 1 Das Amt für Betriebswirtschaft und Aufsicht betreut die Bereiche Finanz und Rechnungswesen, Personal, Organisation und
@@ -364,7 +337,7 @@ b
 
 c
 
-betreut das Notariatswesen; [Die Buchstaben c bis e entsprechen den bisherigen Buchstaben b bis d]
+betreut das Notariatswesen; [Entspricht dem bisherigen Buchstaben b]
 
 d
 
@@ -372,8 +345,7 @@ d
 
 e
 
-bearbeitet das Gebiet der Handänderungs- und Pfandrechtssteuern; [Die Buchstaben c bis e entsprechen den bisherigen
-Buchstaben b bis d]
+bearbeitet das Gebiet der Handänderungssteuern; [Fassung vom 27. 10. 2010]
 
 f
 
@@ -389,8 +361,7 @@ besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreff
 
 i
 
-führt die kantonale Koordinationsstelle für das automatisierte Strafregister VOSTRA gemäss Artikel 6 der Verordnung des
-Bundesrates vom 1. Dezember 1999 über das automatisierte Strafregister [SR 331]. [Fassung vom 1. 12. 1999]
+... [Aufgehoben am 27. 10. 2010]
 
 2 Greift die Abteilung Informatik auf Daten der Gerichtsverwaltung zu, sind ihre Zugriffe dem Obergericht mit einer Begründung
 
@@ -453,6 +424,7 @@ vom 21. März 1994 (KoG [BSG 724.1]) vor. [Die Buchstaben i bis l entsprechen de
 
 Art. 13
 Kantonales Jugendamt (KJA)
+
 Das Kantonale Jugendamt
 a
 
@@ -477,8 +449,7 @@ ihren leiblichen Eltern gemäss Artikel 268c ZGB; [Fassung vom 9. 4. 2008]
 
 e
 
-führt die Aufsicht über die Geschäftsführung der Jugendgerichte sowie über den Vollzug jugendgerichtlicher Sanktionen;
-[Fassung vom 9. 4. 2008]
+... [Aufgehoben am 27. 10. 2010]
 
 f
 
@@ -567,6 +538,7 @@ h
 Art. 15 [Fassung vom 22. 10 .2008]
 2. Koordinationsstelle für Gesetzgebung
 1 Die Koordinationsstelle für Gesetzgebung ist administrativ dem Rechtsamt angegliedert.
+
 2 Sie erfüllt die ihr obliegenden Aufgaben fachlich selbstständig und unabhängig.
 
 Art. 16
@@ -665,6 +637,7 @@ Aufhebung bisherigen Rechts
 
 Die Verordnung vom 18. März 1987 über die Aufsichtskommision der Kantonalen Beobachtungsstation Bolligen wird aufgehoben
 Art. 19
+
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 Bern, 18. Oktober 1995
@@ -676,7 +649,6 @@ Organigramm
 
 Anhang II
 18.10.1995 V
-
 BAG 95–92, in Kraft am 1. 1. 1996
 Änderungen
 27.8.1997 V
@@ -690,6 +662,7 @@ BAG 00–8, in Kraft am 1. 4. 2000
 18.10.2000 V
 BAG 00–90, in Kraft am 1. 1. 2001
 18.9.2002 V
+
 BAG 02–57, in Kraft am 22. 8. 2002
 II.
 Art. 12 lit. e ist auf 5 Jahre befristet
@@ -719,3 +692,5 @@ BAG 09–119, in Kraft am 1. 1. 2010
 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 09–127 (Art. 21), in Kraft am 1. 1. 2010
 25.8.2010 V
 Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
