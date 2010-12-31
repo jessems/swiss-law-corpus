@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Accord de libre-échange du 15 décembre 2005 entre les États de l'AELE et la République de Corée (avec annexes et prot. d'entente)"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20101101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 19 juin 20062
 Instrument de ratification déposé par la Suisse le 30 juin 2006
 Entré en vigueur pour la Suisse le 1er septembre 2006
 
-(Etat le 1er novembre 2010)
+(Etat le 1er janvier 2011)
 
 Préambule
 La République d’Islande, la Principauté du Liechtenstein, le Royaume de Norvège et
@@ -1850,15 +1850,15 @@ Korea
 
 Joint
 Declaration
-
 22
 
 38
 
-Ces documents et leurs modifications (à l’exeption du protocole d’entente) ne sont
-publiés ni au RO ni au RS (voir RO 2010 5373 5437). Ils ne sont disponibles qu’en
-anglais et peuvent être consultés sur le site Internet de l’AELE à l’adresse suivante:
-http://www.efta.int/legal-texts/free-trade-relations/the-republic-of-korea/
+Ces documents et leurs modifications (à l’exception du protocole d’entente) ne sont
+publiés ni au RO ni au RS (voir RO 2010 5373 5437 6361 6363 6365).
+Ils ne sont disponibles qu’en anglais et peuvent être consultés sur le site Internet de
+l’AELE à l’adresse suivante:
+http://www.efta.int/free-trade/free-trade-agreements/korea/
 
 Ac. entre les Etats de l’AELE et la République de Corée
 

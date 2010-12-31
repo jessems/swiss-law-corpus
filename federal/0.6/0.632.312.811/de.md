@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Freihandelsabkommen vom 15. Dezember 2005 zwischen den EFTA-Staaten und der Republik Korea (mit Anhängen und Verständigungsprotokoll)"
 lang: "de"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20101101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Juni 2006
 In Kraft getreten für die Schweiz am 1. September 2006
 
-(Stand am 1. November 2010)
+(Stand am 1. Januar 2011)
 
 Präambel
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen
@@ -1803,10 +1803,9 @@ to the Free Trade Agreement between the EFTA States and the Republic of
 Korea
 
 Diese Dokumente und ihre Änderungen (mit Ausnahme des Verständigungsprotokolls)
-werden weder in der AS noch der SR veröffentlicht (siehe AS 2010 5373 5437). Sie sind
-nur in englischer Originalsprache verfügbar und können eingesehen werden auf der
-Internetseite der EFTA unter folgender Adresse:
-http://www.efta.int/legal-texts/free-trade-relations/the-republic-of-korea/
+werden weder in der AS noch der SR veröffentlicht (siehe AS 2010 5373 5437 6361 6363
+6365). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
+http://www.efta.int/free-trade/free-trade-agreements/korea/
 
 39
 
