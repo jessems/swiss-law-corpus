@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/22435/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
@@ -776,11 +776,14 @@ Untersuchungshandlungen vor und erstellt ein Einvernahmeprotokoll.
 Massnahme wird eine Gebühr von 80 bis 200 Franken erhoben, je nach
 Zeit- und Arbeitaufwand. Im Übrigen gelten die Bestimmungen des
 Gesetzes über die Verwaltungsrechtspflege.
-3
-Das Untersuchungsrichteramt informiert das Amt über die
-ausgesprochenen Strafurteile. Das Amt hat gemäss den Bestimmungen der
-Strafprozessordnung Zugang zu den Strafakten der verurteilten
-schutzdienstpflichtigen Personen.
+3 Die Staatsanwaltschaft informiert das Amt über die ausgesprochenen
+Strafurteile. Das Amt hat Zugang zu den Strafakten der verurteilten
+schutzdienstpflichtigen
+Personen.
+Die
+Bestimmungen
+der
+Strafprozessordnung gelten sinngemäss.
 10. KAPITEL
 Schlussbestimmungen
 Art. 51

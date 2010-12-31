@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/22435/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
@@ -754,10 +754,10 @@ de peu de gravité. Cette mesure donne lieu à la perception d’un émolument
 de 80 à 200 francs, fixé selon le temps et le travail requis. Les dispositions
 du code de procédure et de juridiction administrative s’appliquent au
 surplus.
-3 L’Office des juges d’instruction informe le Service des condamnations
-pénales prononcées. Le Service a accès aux dossiers pénaux des personnes
-astreintes condamnées, conformément aux dispositions du code de
-procédure pénale.
+3 Le Ministère public informe le Service des condamnations pénales
+prononcées. Le Service a accès aux dossiers pénaux des personnes
+astreintes condamnées. Les dispositions du code de procédure pénale sont
+applicables par analogie.
 CHAPITRE 10
 Dispositions finales
 Art. 51
