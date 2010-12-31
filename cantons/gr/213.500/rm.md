@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/49004/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49009/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ Jenaz, da Küblis, da Luzein, da Schiers e da Seewis;
 2) DG 210.100
 3) versiun tenor CR dals 23 da favrer 2010; entrà en vigur il 1. d'avrigl 2010
 
-1-7-2010
+1-1-2011
 
 1
 
@@ -114,7 +114,7 @@ La participaziun è obligatorica per tut las uffizialas e per tut ils uffizials
 da stadi civil.
 1
 
-1-7-2010
+1-1-2011
 
 Ordinaziun davart il stadi civil dal chantun Grischun
 
@@ -133,6 +133,15 @@ uras, durant las qualas ils spus vegnan maridads ed ils partenadis registrads ve
 Ellas ed els fixeschan ina sonda per mais, nua ch'i pon vegnir celebradas maridaglias e documentads partenadis registrads. En quest connex
 ston las localitads designadas vegnir resguardadas confurm als basegns.
 En cas da dispitas decida l'autoritad da surveglianza.
+Art. 6a 2)
+Las vischnancas politicas ed ils circuls politics che furman in circul da Exemziun
+stadi civil pon prevair da relaschar dal tuttafatg u per part la taxa per la da taxas
+maridaglia u per la documentaziun d'in partenadi registrà e per il viadi da
+servetsch ch'è vegnì fatg en quest connex.
+2
+L'exemziun da taxas sto vegnir reglada en la cunvegna.
+1
+
 Art. 7
 Las vischnancas politicas ed ils circuls politics che furman in circul da Segirada da datas
 stadi civil procuran ch'ils registers, ch'ils mussaments e ch'ils purtaders da
@@ -149,24 +158,10 @@ d'inscripziuns en
 en il register dal stadi civil informatisà importa 60 francs.
 registers
 
-II.
-
-Funcziun uffiziala
-
-Art. 10
-Cumpetent per documentar publicamain midadas dal stadi civil d'ina per- Documentaziun
-1. cumpetenza
-suna è:
-a) l'uffizi da stadi civil ch'è cumpetent per il lieu d'origin per:
-– decisiuns estras,
-– documents esters,
-– decisiuns administrativas da la confederaziun,
-– midadas da num en cas da domicil a l'exteriur,
-– natiralisaziuns (en il lieu d'origin nov),
-– relaschadas or dal dretg da burgais (al lieu d'origin d'enfin ussa),
 1) integrà tenor CR dals 23 da favrer 2010; entrà en vigur il 1. d'avrigl 2010
+2) integrà tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
 
-1-7-2010
+1-1-2011
 
 3
 
@@ -174,80 +169,96 @@ a) l'uffizi da stadi civil ch'è cumpetent per il lieu d'origin per:
 
 Ordinaziun davart il stadi civil dal chantun Grischun
 
-b)
+II.
+Documentaziun
+1. cumpetenza
 
-2. communicaziun da decisiuns
-da la dretgira e da
-l'administraziun
+Funcziun uffiziala
 
-Cooperaziun da
-l'autoritad chantunala da surveglianza
-1. cas da stadi civil en Svizra che
-tangheschan l'exteriur
-
-2. cas da stadi
-civil da l'exteriur
-
-Publicaziun da
-cas da stadi civil
-
-Procedura da
-recurs
-
+Art. 10
+Cumpetent per documentar publicamain midadas dal stadi civil d'ina persuna è:
+a) l'uffizi da stadi civil ch'è cumpetent per il lieu d'origin per:
+– decisiuns estras,
+– documents esters,
+– decisiuns administrativas da la confederaziun,
+– midadas da num en cas da domicil a l'exteriur,
+– natiralisaziuns (en il lieu d'origin nov),
+– relaschadas or dal dretg da burgais (al lieu d'origin d'enfin ussa),
 – avugadaziuns e lur aboliziuns;
-l'uffizi da stadi civil ch'è cumpetent al lieu da la decisiun per:
+b) l'uffizi da stadi civil ch'è cumpetent al lieu da la decisiun per:
 – sentenzias giudizialas svizras (a la sedia uffiziala da la dretgira
 d'emprima instanza),
 – midadas da num en cas da domicil en il chantun,
 – renconuschientschas testamentaras d'uffants.
 
+2. communicaziun da decisiuns
+da la dretgira e da
+l'administraziun
+
 Art. 11 1)
 Las dretgiras e las autoritads administrativas communitgeschan immediatamain a l'uffizi da stadi civil ch'è cumpetent tenor l'artitgel 10 lur decisiuns legalmain valaivlas che chaschunan ina midada dal stadi civil (art.
 43 al. 5 OSC 2)).
+
+Cooperaziun
+da l'autoritad
+chantunala
+da surveglianza
+1. cas da stadi
+civil en Svizra
+che tangheschan
+l'exteriur
+
 Art. 12
-1
-L'uffizi da stadi civil suttametta a l'autoritad chantunala da surveglianza
-las actas per l'examinaziun, sch'ina documentaziun dal stadi civil d'ina
-persuna, sch'ina procedura da maridaglia u sch'ina procedura per registrar
-il partenadi tanghescha l'exteriur.
+1 3)
+L'uffizi da stadi civil suttametta a l'autoritad chantunala da surveglianza las actas per l'examinaziun, sch'ina persuna estra vegn integrada en il
+register da stadi civil. L'autoritad da surveglianza po:
+a) fixar excepziuns da l'obligaziun da controllar las actas;
+b) suttametter ulteriurs cas a l'obligaziun da controllar las actas.
 2
 L'autoritad chantunala da surveglianza po deliberar dal tuttafatg u per
 part in uffizi da stadi civil da l'obligaziun da suttametter las actas.
+
+2. cas da stadi
+civil da l'exteriur
+
 Art. 13
 L'autoritad da surveglianza trametta ils documents esters che cuntegnan
 fatgs dal stadi civil – munids cun la disposiziun da documentaziun – a l'uffizi da stadi civil cumpetent.
-2
-Ils documents originals vegnan archivads da l'uffizi da stadi civil cumpetent.
-1
 
-Art. 14
-La publicaziun da cas da stadi civil è admissibla en il rom da l'artitgel 57
-OSC 3).
-Art. 15
-La procedura da recurs sa drizza tenor las disposiziuns da la lescha davart
-la giurisdicziun administrativa 4) concernent il recurs administrativ.
+1
 
 1) versiun tenor CR dals 23 da favrer 2010; entrà en vigur il 1. d'avrigl 2010
 2) CS 211.112.2
-3) CS 211.112.2
-4) DG 370.100
+3) versiun tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
 
 4
 
-1-7-2010
+1-1-2011
 
 Ordinaziun davart il stadi civil dal chantun Grischun
 
-III.
-
 213.500
+
+Ils documents originals vegnan archivads da l'uffizi da stadi civil cumpetent.
+2
+
+Art. 14
+La publicaziun da cas da stadi civil è admissibla en il rom da l'artitgel 57 Publicaziun da
+cas da stadi civil
+OSC 1).
+Art. 15
+La procedura da recurs sa drizza tenor las disposiziuns da la lescha davart Procedura
+da recurs
+la giurisdicziun administrativa 2) concernent il recurs administrativ.
+
+III.
 
 Disposiziuns finalas
 
 Art. 16
-L'ordinaziun davart la delegaziun da cumpetenzas da la regenza als depar- Midada dal dretg
-vertent
-taments dals 22 da december 1969 1) vegn midada sco suonda:
+L'ordinaziun davart la delegaziun da cumpetenzas da la regenza als depar- Midada dal
+dretg vertent
+taments dals 22 da december 1969 3) vegn midada sco suonda:
 Titel
 Ordinaziun davart la delegaziun da cumpetenzas da la regenza als departaments ed als uffizis
 Art. 1 al. 1
@@ -261,13 +272,14 @@ Questa ordinaziun entra en vigur il 1. d'avrigl 2007.
 aboliziun dal
 2
 Cun quest termin vegn abolida l'ordinaziun davart il stadi civil (OSCC) dretg vertent
-2)
-dal 1. da favrer 2005 .
+dal 1. da favrer 2005 4).
 1
 
-1) DG 170.340
-2) CUL 2005, FUC 354
+1) CS 211.112.2
+2) DG 370.100
+3) DG 170.340
+4) CUL 2005, FUC 354
 
-1-7-2010
+1-1-2011
 
 5

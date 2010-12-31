@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "213.500"
 title: "Zivilstandsverordnung des Kantons Graubünden"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/49004/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9247"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Küblis, Luzein, Schiers und Seewis;
 2) BR 210.100
 3) Fassung gemäss RB vom 23. Februar 2010; am 1. April 2010 in Kraft getreten.
 
-1.07.2010
+1.01.2011
 
 1
 
@@ -106,7 +106,7 @@ Sie kann diese Aufgabe auch einer andern Institution übertragen.
 2
 Die Teilnahme ist für alle Zivilstandsbeamtinnen und Zivilstandsbeamten obligatorisch.
 
-1.07.2010
+1.01.2011
 
 Zivilstandsverordnung
 
@@ -124,6 +124,15 @@ während denen Brautleute getraut und eingetragene Partnerschaften beurkundet we
 Sie bestimmen einen Samstag pro Monat, an dem Trauungen und Beurkundungen von eingetragenen Partnerschaften durchgeführt werden können. Dabei sind die bezeichneten Lokale bedarfsgerecht zu berücksichtigen. Bei Streitigkeiten entscheidet die Aufsichtsbehörde.
 1
 
+Art. 6a 2)
+Die einen Zivilstandskreis bildenden politischen Gemeinden und Kreise Gebühren-freiheit
+können vorsehen, dass die Gebühr für die Trauung oder die Beurkundung
+einer eingetragenen Partnerschaft und für die in diesem Zusammenhang
+erfolgte Dienstreise ganz oder teilweise erlassen wird.
+2
+Die Gebührenfreiheit ist in der Vereinbarung zu regeln.
+1
+
 Art. 7
 Die einen Zivilstandskreis bildenden politischen Gemeinden und Kreise Datensicherung
 sorgen für eine sichere Aufbewahrung der Register, Belege und elektronischen Datenträger.
@@ -136,13 +145,41 @@ Der Stundenansatz für die Überführung grob fehlerhafter Registerein- 2. Über
 von Registertragungen in das informatisierte Standesregister beträgt 60 Franken.
 eintragungen
 
+1) Einfügung gemäss RB vom 23. Februar 2010; am 1. April 2010 in Kraft getre-
+
+ten.
+2) Einfügung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft ge-
+
+treten.
+1.01.2011
+
+3
+
+213.500
+
+Zivilstandsverordnung
+
 II.
+Beurkundung
+1. Zuständigkeit
+
+2. Mitteilung von
+Gerichts- und
+Verwaltungsentscheiden
+
+Mitwirkung der
+kantonalen Aufsichtsbehörde
+1. Inländische
+Zivilstandsfälle
+mit Auslandberührung
+
+2. Ausländische
+Zivilstandsfälle
 
 Amtstätigkeit
 
 Art. 10
-Zuständig für die Beurkundung von Änderungen des Personenstandes Beurkundung
-1. Zuständigkeit
+Zuständig für die Beurkundung von Änderungen des Personenstandes
 sind:
 a) das für den Heimatort zuständige Zivilstandsamt für:
 – Ausländische Entscheidungen,
@@ -151,87 +188,60 @@ a) das für den Heimatort zuständige Zivilstandsamt für:
 – Namensänderungen bei Wohnsitz im Ausland,
 – Einbürgerungen (am neuen Heimatort),
 – Bürgerrechtsentlassungen (am bisherigen Heimatort),
-1) Einfügung gemäss RB vom 23. Februar 2010; am 1. April 2010 in Kraft getre-
-
-ten.
-1.07.2010
-
-3
-
-213.500
-
-Zivilstandsverordnung
-
-b)
-
 – Entmündigungen und deren Aufhebungen;
-das am Ort der Entscheidung zuständige Zivilstandsamt für:
+b) das am Ort der Entscheidung zuständige Zivilstandsamt für:
 – Inländische Gerichtsurteile (am Amtssitz des erstinstanzlichen
 Gerichtes),
 – Namensänderungen bei Wohnsitz im Kanton,
 – Testamentarische Anerkennungen von Kindern.
-
-2. Mitteilung von
-Gerichts- und
-Verwaltungsentscheiden
-
 Art. 11 1)
 Gerichte und Verwaltungsbehörden teilen ihre rechtskräftigen Entscheide,
 die eine Änderung des Personenstandes zur Folge haben, unverzüglich
 dem gemäss Artikel 10 zuständigen Zivilstandsamt mit (Art. 43 Abs. 3
 und 5 ZStV 2)).
-
-Mitwirkung der
-kantonalen Aufsichtsbehörde
-1. Inländische
-Zivilstandsfälle
-mit Auslandberührung
-
 Art. 12
-1
-Das Zivilstandsamt unterbreitet der kantonalen Aufsichtsbehörde die Akten zur Prüfung, wenn bei der Beurkundung des Personenstandes, in einem Eheschliessungsverfahren oder in einem Verfahren zur Eintragung
-einer Partnerschaft ein Bezug zum Ausland besteht.
+1 3)
+Das Zivilstandsamt unterbreitet der kantonalen Aufsichtsbehörde die
+Akten zur Prüfung, wenn eine ausländische Person in das Personenstandsregister aufgenommen wird. Die Aufsichtsbehörde kann:
+a) Ausnahmen von der Aktenprüfungspflicht festlegen;
+b) zusätzliche Fälle der Aktenprüfungspflicht unterstellen.
 2
 Die kantonale Aufsichtbehörde kann ein Zivilstandsamt von der Vorlegungspflicht ganz oder teilweise befreien.
-
-2. Ausländische
-Zivilstandsfälle
-
-Veröffentlichung
-von Zivilstandsfällen
-
-Beschwerdeverfahren
-
 Art. 13
 1
 Die kantonale Aufsichtsbehörde stellt die ausländischen Urkunden, welche Zivilstandstatsachen enthalten, versehen mit der Beurkundungsverfügung dem zuständigen Zivilstandsamt zu.
-2
-Die Originalurkunden werden vom zuständigen Zivilstandsamt archiviert.
-Art. 14
-Die Veröffentlichung von Zivilstandsfällen ist im Rahmen von Artikel 57
-ZStV 3) zulässig.
-Art. 15
-Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes 4) über die Verwaltungsbeschwerde.
 
 1) Fassung gemäss RB vom 23. Februar 2010; am 1. April 2010 in Kraft getreten.
 2) SR 211.112.2
-3) SR 211.112.2
-4) BR 370.100
+3) Fassung gemäss RB vom 21. Dezember 2010; am 1. Januar 2011 in Kraft getre-
+
+ten.
 
 4
 
-1.07.2010
+1.01.2011
 
 Zivilstandsverordnung
 
-III.
-
 213.500
+
+2
+Die Originalurkunden werden vom zuständigen Zivilstandsamt archiviert.
+
+Art. 14
+Die Veröffentlichung von Zivilstandsfällen ist im Rahmen von Artikel 57 Veröffentlichung
+von ZivilstandsZStV 1) zulässig.
+fällen
+Art. 15
+Das Beschwerdeverfahren richtet sich nach den Bestimmungen des Ver- Beschwerdeverfahren
+waltungsrechtspflegegesetzes 2) über die Verwaltungsbeschwerde.
+
+III.
 
 Schlussbestimmungen
 
 Art. 16
-Die Verordnung betreffend die Übertragung von Befugnissen der Regie- Änderung bisherung auf die Departemente vom 22. Dezember 1969 1) wird wie folgt ge- rigen Rechts
+Die Verordnung betreffend die Übertragung von Befugnissen der Regie- Änderung bisherung auf die Departemente vom 22. Dezember 1969 3) wird wie folgt ge- rigen Rechts
 ändert:
 Titel
 Verordnung betreffend die Übertragung von Befugnissen der
@@ -245,12 +255,13 @@ Inkrafttreten,
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 Aufhebung bis2
 Auf diesen Zeitpunkt wird die Verordnung über das Zivilstandswesen herigen Rechts
-2)
-(kZStV) vom 1. Februar 2005 aufgehoben.
+(kZStV) vom 1. Februar 2005 4) aufgehoben.
 
-1) BR 170.340
-2) AGS 2005, KA 354
+1) SR 211.112.2
+2) BR 370.100
+3) BR 170.340
+4) AGS 2005, KA 354
 
-1.07.2010
+1.01.2011
 
 5
