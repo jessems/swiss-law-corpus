@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.121.2"
 title: "Studien- und Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/66097/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66100/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12815"
 format: "pdf"
 ---
@@ -54,10 +54,9 @@ Art. 2
 
 Anerkennung von Studienleistungen 8
 
-1 Der Direktor oder die Direktorin entscheidet über die Anerkennung bereits erbrachter Studienleistungen an anderen
-in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts, in Zweifelsfällen unter
-Anhörung der Verantwortlichen der betreffenden Teilschule. Mindestens 60 ECTS-Punkte eines Studiengangs müssen
-in jedem Fall an der PHZ absolviert werden.
+1 Die Rektorin oder der Rektor der Teilschule entscheidet über die Anerkennung bereits erbrachter Studienleistungen
+an anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts.
+Mindestens 60 ECTS-Punkte eines Studiengangs müssen in jedem Fall an der PHZ absolviert werden. 11
 2 Der Entscheid über die Anerkennung von Vorleistungen bereits immatrikulierter Studierender kann an die Leitung des
 Studiengangs delegiert werden.
 3 Die Direktionskonferenz erlässt entsprechende Richtlinien.
@@ -76,7 +75,7 @@ A
 
 Hervorragend:
 
-ausgezeichnete Leistungen, nur wenig unbe-deutende Fehler
+ausgezeichnete Leistungen, nur wenig unbedeutende Fehler
 
 B
 
@@ -114,13 +113,13 @@ F
 
 Nicht bestanden:
 
+es sind erhebliche Verbesserungen erforderlich
+
 Art. 4
 
 ECTS-Punkte
 
-es sind erhebliche Verbesserungen erforderlich
-
-Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Ba-chelor- und Masterprüfungselement sowie für die
+Die Anzahl ECTS-Punkte für jedes Qualifikationselement, für jedes Bachelor- und Masterprüfungselement sowie für die
 Bachelor- und die Masterarbeit ist im jeweiligen Studienplan festgelegt.
 II.
 
@@ -227,13 +226,14 @@ Examinierende
 
 1 Die Dozentinnen und Dozenten nehmen als Examinierende die Bachelor- und die Masterprüfung ab.
 2 Sie beurteilen oder bewerten im Einvernehmen mit den Fachexpertinnen und -experten die von den Studierenden
-erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und –experten. 9
 
+erbrachten Leistungen. Bei Uneinigkeit entscheiden die Fachexpertinnen und -experten. 9
 Art. 11
 
 Fachexpertinnen und -experten
 
 1 Die jeweilige Prüfungskommission setzt Fachexpertinnen und -experten ein, die bei der Bachelor- und der
+
 Masterprüfung mitwirken und den ordnungsgemässen Verlauf der Prüfungen überwachen. 9
 2 Die Überwachung der verschiedenen Prüfungsteile kann stichprobenartig erfolgen.
 
@@ -286,8 +286,10 @@ Schlussprüfungen der Studiengänge 10
 Die Ausbildungen zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe werden mit der Bachelorprüfung,
 die Ausbildungen zur Lehrperson für die Sekundarstufe I und zur Lehrperson in Schulischer Heilpädagogik mit der
 Masterprüfung abgeschlossen.
-2. Bachelorprüfung bei der Ausbildung zur Lehrperson der
-Sekundarstufe I
+2.
+
+Bachelorprüfung bei der Ausbildung zur Lehrperson der Sekundarstufe I
+
 Art. 16
 
 Grundsatz
@@ -304,7 +306,6 @@ Bestehen der Bachelorprüfung
 Die Bachelorprüfung in der Ausbildung zum Lehrdiplom für die Sekundarstufe I ist bestanden, wenn sämtliche Prüfungen
 mindestens mit dem Leistungswert E gemäss der ECTS-Skala bewertet werden. In Zweifelsfällen können bei der
 Bewertung die Leistungen in den einzelnen Modulen während der Ausbildung berücksichtigt werden.
-
 3.
 
 Bachelor- und Masterprüfung bei Studienabschluss
@@ -359,13 +360,12 @@ Primarstufe,
 
 c.
 
-im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs "Fach und Unterricht" gemäss Vorgaben
-der Schulleitung für die Kindergarten/Unterstufe,
+im Fach Deutsch sowie in drei weiteren Fächern des Studienbereichs "Fach und Unterricht" gemäss Vorgaben der
+Schulleitung für die Kindergarten/Unterstufe,
 
 d.
 
-in zwei frei wählbaren Studienbereichen gemäss Studienplan des Masterstudiengangs Schulische
-Heilpädagogik,
+in zwei frei wählbaren Studienbereichen gemäss Studienplan des Masterstudiengangs Schulische Heilpädagogik,
 
 e.
 
@@ -469,11 +469,9 @@ Art. 27
 Rechtsmittel
 
 1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die
-
 Verwaltungsrechtspflege vom 3. Juli 1972 6 beim Bildungs- und Kulturdepartement des Kantons Luzern schriftlich und
 begründet Verwaltungsbeschwerde geführt werden.
 3 Die Rechtsmittelbefugnis gegen Entscheide in Modulen, die gestützt auf Artikel 22bis für die Universität Luzern
-
 durchgeführt werden, richtet sich nach § 24 der Studien- und Prüfungsordnung (SPO) der Universität Luzern für den
 Studiengang Master of Arts in Religionslehre mit Lehrdiplom für Maturitätsschulen im Schulfach Religionslehre (MA
 Religionslehre). 10
@@ -484,7 +482,6 @@ Art. 27 bis
 Übergangsregelung 8
 
 Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis und mit denjenigen Ausbildungen, die im
-
 Studienjahr 2007/2008 beginnen, kantonal luzernisches Recht.
 Art. 28
 
@@ -492,8 +489,8 @@ Inkrafttreten
 
 1 Dieses Reglement tritt am 1. August 2006 in Kraft. Es ist zu veröffentlichen.
 2 Mit dem Inkrafttreten dieses Reglements wird das Prüfungsreglement der Pädagogischen Hochschule
-Zentralschweiz vom 6. Februar 2004 7 aufgehoben.
 
+Zentralschweiz vom 6. Februar 2004 7 aufgehoben.
 Endnoten
 1
 
@@ -538,3 +535,7 @@ Fassung gemäss Konkordatsratsbeschluss vom 18. Dezember 2008, A 2009, 311; in K
 10
 
 Fassung gemäss Konkordatsratsbeschluss vom 2. Juli 2010, A 2010, 1779; in Kraft seit 1. August 2010
+
+11
+
+Fassung gemäss Konkordatsratsbeschluss vom 16. Dezember 2010, A 2011, 108; in Kraft seit 1. Januar 2011
