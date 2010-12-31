@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/125686/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/125688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ lichen Bedürfnissen der anspruchsberechtigten Person bemessen und persönliche
 beträgt mindestens einen Drittel des Höchstbetrages nach § 11 Abs. 2 Auslagen
 ZLG4.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -142,7 +142,7 @@ a. Im
 Tagesheim, Tagesspital oder Ambulatorium erbracht werden.
 Allgemeinen
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -233,7 +233,7 @@ niedriger ist.
 Ausführung einfach und zweckmässig ist, hat die oder der Versicherte
 eine entsprechende Bescheinigung einer Ärztin oder eines Arztes, einer
 Spezialstelle für Invalidenhilfe oder einer Beschäftigungstherapiestelle beizubringen.
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -271,27 +271,27 @@ Anspruch
 ELG10 sowie von § 13 ZLG4 erfüllen und deren tatsächlicher Aufenthalt und zivilrechtlicher Wohnsitz sich im Kanton Zürich befinden.
 2 Das Kantonale Sozialamt kann Weisungen über Ausnahmen und
 zur Anrechenbarkeit von Kosten erlassen.
-3 Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von
+3 Bei Zuschüssen an in anerkannten Heimen oder Spitälern lebende
+Personen gemäss Art. 10 Abs. 2 ELG10 sind die Karenzfrist von § 13
+ZLG4 betreffend die Wohnsitzdauer im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.15
+4 Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von
 invaliden Personen vom 6. Oktober 2006 (IFEG)9 sind die Karenzfristen von Art. 5 ELG10 und § 13 ZLG4 betreffend die Wohnsitzdauer in
 der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
-
-Verzicht auf
-Einkommen
-und Vermögen
-
-§ 21. Auf Einkommens- und Vermögensverzichte sind Art. 11
-Abs. 1 lit. g ELG10 und Art. 17 a ELV11 anwendbar.
-
-Rückerstattung
-
-§ 22. Die Rückerstattung von Zuschüssen richtet sich nach den
-Bestimmungen für die Beihilfen.
 
 6
 
 Zusatzleistungsverordnung (ZLV)
 
 831.31
+
+§ 21. Auf Einkommens- und Vermögensverzichte sind Art. 11 Verzicht auf
+Einkommen
+Abs. 1 lit. g ELG10 und Art. 17 a ELV11 anwendbar.
+
+und Vermögen
+
+§ 22. Die Rückerstattung von Zuschüssen richtet sich nach den Rückerstattung
+Bestimmungen für die Beihilfen.
 
 E. Finanzierung
 § 23. 1 Die Gemeinden melden dem Kantonalen Sozialamt auf Festsetzung der
@@ -321,8 +321,10 @@ LS 412.100.
 13 SR 832.102.
 14 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
+15 Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In
+Kraft seit 1. Januar 2011.
 2
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
