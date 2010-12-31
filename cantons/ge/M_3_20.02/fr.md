@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170245/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -417,7 +417,7 @@ Art. 98B(6) Frais pour examens
 
 Chapitre X Recours et dispositions pénales
 Art. 108 Recours
-Il peut être recouru dans les 5 jours au Tribunal administratif (2) contre toute décision prise par un organe de la police des épizooties.
+Il peut être recouru dans les 5 jours à la chambre administrative de la Cour de justice (26) contre toute décision prise par un organe de la police des épizooties.
 Art. 109 Sanctions
 1 Les contrevenants aux dispositions du présent règlement, ainsi qu'aux prescriptions de l'autorité fédérale et aux décisions d'exécution qui sont prises par les autorités compétentes,
 sont passibles des dispositions pénales de la loi fédérale sur les épizooties, du 1 er juillet 1966, et de son ordonnance d'exécution, du 27 juin 1995. (23)
@@ -493,6 +493,7 @@ section 7 du chap. IX (103, 104), section 8 du chap. IX (105), section 9 du chap
 chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107J, 107K, 107L)
 24. n.t. : rectification selon 7C/1, B 2 05 (31/2)
 25. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 27/2, 32)
+26. n.t. : rectification selon 7C/1, B 2 05 (108)
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -523,3 +524,4 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 
 11.11.2008 11.11.2008
 18.05.2010 18.05.2010
+01.01.2011 01.01.2011
