@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/170864/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -851,8 +851,7 @@ d) les codicilles.
 Art. 175 Droit fixe de 1 F
 Sont soumis au droit fixe de 1 F :
 a) les contrats de mariage soumis à l’inscription dans un registre des régimes matrimoniaux suisses;
-b) les inventaires faits par les notaires, les greffiers de la justice de paix, les autorités tutélaires et les maires (art. 197, lettre h).
-Le droit est perçu sur chaque vacation;
+b) les inventaires faits par les notaires, les greffiers de la Justice de paix et les autorités tutélaires (art. 197, lettre h). Le droit est perçu sur chaque vacation; (235)
 c) les polices d’assurances visées dans l’article 174;
 d) tous titres, pièces et autres actes civils, qui, par une disposition spéciale, ne sont pas soumis à un autre droit ou exemptés de tous droits.
 
@@ -876,8 +875,8 @@ fermages;
 c) à un droit de 5 F, tous les autres jugements.
 Art. 179 Jugements sur appel
 Les jugements sur appel non compris dans les dispositions de l’article 176 sont soumis aux droits suivants, savoir :
-
 a) à un droit de 5 F :
+
 1° ceux sur requête en matière civile;
 2° ceux sur les jugements en dernier ressort des tribunaux civils et des justices de paix dans les cas où la loi en permet l’appel;
 3° ceux sur les jugements compris sous la lettre b de l’article 178;
@@ -908,8 +907,7 @@ Lorsque l’expédition d’un jugement sur défaut rendu en première instance 
 l’espèce, par voie d’opposition, est enregistré au droit de 1 F.
 
 § 18 Actes judiciaires
-Art. 189 Ordonnances préparatoires
-Sont soumises à un droit fixe de 1 F, les ordonnances préparatoires rendues par la Cour de justice, le Tribunal de première instance ou par des arbitres.
+Art. 189 (235)
 Art. 190 Ordonnances rendues par un seul juge
 Sont soumises à un droit fixe de 50 centimes, les ordonnances rendues sur requête par un président ou un juge seul.
 Art. 191 Actes d’huissiers
@@ -930,8 +928,8 @@ Tous autres actes judiciaires ou extrajudiciaires qui, par une disposition spéc
 Sous-section 2 Actes à enregistrer gratis
 Art. 197 Cas
 Sont soumis à l’enregistrement gratuit :
-a) tous actes d’huissiers faits à la requête du ministère public, dans les cas où il poursuit d’office en matière civile;
-b) les citations de prévenus, ainsi que les significations de jugements rendus par défaut en matière criminelle et de police, faites à la requête du ministère public;
+a) tous actes d’huissiers faits à la requête du Ministère public, dans les cas où il poursuit d’office en matière civile;
+b) les citations de prévenus, ainsi que les significations de jugements rendus par défaut en matière criminelle et de police, faites à la requête du Ministère public;
 c) les exploits et les actes faits pour le recouvrement des sommes dues au trésor public, à quelque titre que ce soit;
 d) les actes dont les frais d’enregistrement sont à la charge de l’Etat;
 e) les contrats d’apprentissage donnés par les établissements de bienfaisance;
@@ -944,9 +942,9 @@ Sous-section 3 Actes exemptés de l’enregistrement
 Art. 198 Cas
 Sont exemptés de la formalité de l’enregistrement, les actes, titres et pièces dont l’énoncé suit :
 a) les sommations faites par les juges de paix, tant en matière civile qu’en matière pénale;
-b) les actes, les procès-verbaux et les citations autres que celles mentionnées à la lettre b de l’article 197, ainsi que les jugements et copies de pièces délivrées au ministère
+b) les actes, les procès-verbaux et les citations autres que celles mentionnées à la lettre b de l’article 197, ainsi que les jugements et copies de pièces délivrées au Ministère
 public, en matière criminelle et de police, et toutes pièces concernant la poursuite des crimes et délits;
-c) les actes, procès-verbaux, autres que ceux des huissiers, les jugements, ainsi que les copies de pièces délivrées au ministère public dans tous les cas où il poursuit d’office en
+c) les actes, procès-verbaux, autres que ceux des huissiers, les jugements, ainsi que les copies de pièces délivrées au Ministère public dans tous les cas où il poursuit d’office en
 matière civile;
 d) les expéditions des jugements déclaratifs de faillite, le concordat et la soumission de cautions, soit pour représenter le failli, soit pour garantir les engagements stipulés dans le
 concordat;
@@ -963,10 +961,11 @@ n) les certificats de vie, même ceux délivrés par les notaires;
 o) les procès-verbaux de non-conciliation délivrés par les juges;
 p) les reconnaissances et les quittances délivrées par la caisse des consignations;
 q) les cautionnements pour mise en liberté provisoire de prévenus;
-r) les procès-verbaux d’apposition d’affiches mentionnés à l’article 508, alinéa 2, de la loi de procédure civile; (157)
+r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 84, alinéa 2, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28
+novembre 2010;(235)
 s) les certificats délivrés par les greffiers constatant le dépôt au greffe d’actes, extraits d’actes ou autres pièces dans les cas prévus par la loi;
-
 t) les pièces officielles concernant la poursuite pour dettes et la faillite;
+
 u) les actes de signification, actes d’ajournement et d’appel, citations et assignations, faits par le ministère d’un huissier ou par voie postale;
 v) tous les autres cas spécialement prévus par des lois ou des règlements.
 
@@ -1026,8 +1025,8 @@ Art. 212 Inventaire
 1 A l’ouverture de toute succession, l’officier d’état civil en avise le département et le juge de paix.
 2 Le département fait procéder, par un juge de paix ou par un notaire commis par ce dernier, dans les huit jours du décès, à l’inventaire de la succession. Si un inventaire est requis par
 les héritiers ou s’il est exigé par la loi civile, l’inventaire est valable pour le département, à la condition que ce département soit appelé à son ouverture et à toutes vacations ultérieures.
-3 Le juge de paix ou le notaire procèdent conformément au titre XXXIII de la loi de procédure civile et consignent toutes observations faites par le représentant du département. L’Etat
-peut toujours faire compléter l’inventaire.
+3 Le juge de paix ou le notaire procèdent conformément aux articles 70 à 73 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010,
+et consignent toutes observations faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire.(235)
 4 La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession.
 5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix.
 6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui décèdent à l’étranger.
@@ -1081,8 +1080,9 @@ recommandé, ne remet pas sa déclaration dans le délai imparti.
 2 (226)
 3 L’administration de l’enregistrement et du timbre procède à la taxation d’office d’après les renseignements et indications dont elle dispose.
 Art. 220 Mesures conservatoires
-1 Dans toute succession dont les héritiers sont domiciliés à l’étranger, le directeur de l’enregistrement peut, en tout temps, recourir aux mesures prévues par la loi de procédure civile
-(art. 481 à 497) et par la loi fédérale sur la poursuite pour dettes et la faillite.(157)
+1 Dans toute succession dont les héritiers sont domiciliés à l'étranger, le directeur de l'enregistrement peut, en tout temps, recourir aux mesures prévues par les articles 58 à 73 de la loi
+d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, ainsi que par la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril
+1889.(235)
 2 Il peut agir de même, malgré le domicile des héritiers dans le canton, lorsqu’il y a lieu de craindre le non-paiement des droits, ainsi que dans les cas prévus par l’article précédent.
 3 Il peut arrêter en mains de toutes personnes et de tous établissements les fonds et valeurs appartenant ou ayant appartenu au défunt. Tout paiement fait au mépris de ces retenues
 n’est pas opposable à l’administration de l’enregistrement et engage la responsabilité de ceux qui l’ont fait.
@@ -1371,13 +1371,13 @@ b) les originaux des procès-verbaux de saisie provisionnelle, ainsi que ceux d�
 Art. 276 Exemptions
 Sont exemptés du droit et de la formalité du timbre prescrits par le présent chapitre :
 a) les pétitions adressées au Grand Conseil;
-b) les actes et registres des tribunaux, des juges et du ministère public, en matière criminelle et de police;
+b) les actes et registres des tribunaux, des juges et du Ministère public, en matière criminelle et de police;
 c) les registres des arrêts et jugements rendus par les tribunaux du canton;
 d) les pièces officielles concernant la poursuite pour dettes et la faillite;
 e) les divers registres employés dans le bureau du registre foncier et les extraits relatifs à la propriété des immeubles;
 f) les conclusions, écritures et mémoires produits par les avocats;
 g) les registres destinés à l’inscription des actes de l’état civil;
-h) les registres originaux des transactions conciliatoires tenus par les tribunaux et par les maires;
+h) les registres originaux des transactions conciliatoires tenus par les tribunaux; (235)
 i) les divers livres et les factures des commerçants, les carnets des agents de change, des courtiers de commerce et du vérificateur des poids et mesures;
 j) les quittances pour paiement de contributions;
 k) les requêtes pour secours et charité, et celles pour dégrèvement en matière de contribution ou pour objets militaires;
@@ -1565,7 +1565,7 @@ immeubles, locaux et terrains qu’il occupe professionnellement et à l’effec
 Art. 303 (150) Répartition des éléments de taxation
 1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles.
 2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. La décision du département peut
-faire l’objet d’un recours à la commission cantonale de recours en matière administrative, conformément à l’article 315.(226)
+faire l’objet d’un recours au Tribunal administratif de première instance(236), conformément à l’article 315. (226)
 Art. 303A(150) Double imposition
 Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une commune genevoise exerce également son activité dans d’autres cantons ou à l’étranger, par
 l’intermédiaire d’un siège, d’un établissement stable ou d’une autre forme de base d’activité, telle que décrite à l’article 301, alinéa 1, lettre e, les éléments de taxation directement
@@ -1733,17 +1733,17 @@ des bordereaux de taxe professionnelle communale, sous peine de forclusion.
 3 L’autorité de taxation soumet les réclamations à la commission qui se prononce à la majorité absolue des membres présents. Ses décisions sont immédiatement transmises au
 département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale.
 4 Il doit être tenu un procès-verbal des délibérations et des décisions prises lors de chaque séance.
-Art. 315 (226) Recours à la commission cantonale de recours en matière
-administrative
-1 Le contribuable ou l’autorité de taxation peuvent recourir à la commission cantonale de recours en matière administrative contre la décision de la commission de réclamation, dans les
-30 jours dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001.
-2 Sur leur demande, la commission cantonale de recours en matière administrative doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la
-commune intéressée.
-3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis à la commission cantonale de recours en matière administrative, ils ne peuvent
-être communiqués au contribuable recourant.
-Art. 316 (226) Recours au Tribunal administratif
-En cas de recours du contribuable ou de l’autorité de taxation au Tribunal administratif contre la décision de la commission cantonale de recours en matière administrative, les
-dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
+Art. 315 (226) Recours au Tribunal administratif de première instance (236)
+1 Le contribuable ou l’autorité de taxation peuvent recourir au Tribunal administratif de première instance (236) contre la décision de la commission de réclamation, dans les 30 jours
+dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001.
+2 Sur leur demande, le Tribunal administratif de première instance (236) doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune
+intéressée.
+3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal administratif de première instance (236), ils ne peuvent être
+communiqués au contribuable recourant.
+Art. 316 (226) Recours à la chambre administrative
+de la Cour de justice (236)
+En cas de recours du contribuable ou de l’autorité de taxation à la chambre administrative de la Cour de justice (236) contre la décision du Tribunal administratif de première
+instance(236), les dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
 Art. 317 (150) Remises
 1 L’autorité communale de taxation peut accorder des remises partielles ou totales de taxe aux contribuables qui se trouvent, par suite de circonstances indépendantes de leur volonté,
 dans une situation telle que le paiement intégral de la somme due aurait pour eux des conséquences particulièrement dures ou qui ont eu recours à des mesures d’assainissement
@@ -1851,7 +1851,7 @@ a) les enfants mineurs;
 b) (161)
 c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne
 dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
-les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (219)
+d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (219)
 e) (103)
 f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 h) les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1867,8 +1867,8 @@ Titre III(159)
 Titre IV Impôt sur les chiens et assurance-responsabilité civile
 Chapitre I Impôt sur les chiens
 Art. 391 Principe
-1 Tout propriétaire ou détenteur de chiens dans le canton est soumis à un impôt dont les montants sont les suivants :
 
+1 Tout propriétaire ou détenteur de chiens dans le canton est soumis à un impôt dont les montants sont les suivants :
 a) 50 F pour le premier chien;
 b) 70 F pour le deuxième chien;
 c) 100 F dès le troisième chien. (220)
@@ -1954,9 +1954,9 @@ Le montant de l’impôt est réduit de moitié lorsque le signe distinctif et l
 Art. 407 (166) Exonération
 L’impôt n’est pas perçu :
 a) pour les cyclomoteurs de la Confédération qui sont munis du signe distinctif spécial;
+
 b) pour les cyclomoteurs munis d’un signe distinctif valable délivré par un autre canton;
 c) pour les cyclomoteurs étrangers qui ne sont pas employés régulièrement pour se rendre en Suisse.
-
 Art. 408 (159) Assurance collective
 Le Conseil d’Etat est chargé de conclure l’assurance collective prévue à l’article 35 de l’ordonnance du Conseil fédéral sur l’assurance des véhicules, du 20 novembre 1959.
 Art. 409 (225) Autres dispositions applicables
@@ -2099,7 +2099,6 @@ en sus, par tranche ou fraction de tranche de 5 kW
 4F
 
 3 Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance,
-
 charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
 Art. 419 (209) Tracteurs
 1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 F.
@@ -2161,8 +2160,8 @@ police, sans préjudice des sanctions pénales prévues par la loi.
 11 avril 1889.
 Art. 430 (209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification.
-2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la
-commission cantonale de recours en matière administrative. (226)
+2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal
+administratif de première instance(236).(226)
 Art. 430A(209) Prescription
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 431 Dispositions d’exécution
@@ -2175,10 +2174,10 @@ Art. 432 (228) Assiette
 Il est perçu un impôt annuel sur les bateaux qui sont immatriculés ou auraient dû être immatriculés dans le canton de Genève.
 Art. 433 (115) Débiteur
 L’impôt est dû par le détenteur du bateau.
+
 Art. 433A(115) Paiement de l’impôt
 1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228)
 2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année
-
 suivante.(228)
 3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur. Le montant
 remboursé est calculé dès le premier jour du mois où la restitution du permis est intervenue. Cependant, l’impôt perçu ne peut être inférieur au montant dû pour 30 jours. Les montants
@@ -2250,8 +2249,8 @@ saisir par la police, sans préjudice des sanctions pénales prévues par la loi
 Art. 437 (228)
 Art. 437A(209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification.
-2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la
-commission cantonale de recours en matière administrative. (226)
+2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal
+administratif de première instance(236).(226)
 Art. 437B(209) Prescription
 La perception et le remboursement d’impôt se prescrivent dans un délai de 5 ans, non compris l’année courante.
 Art. 437C(209) Dispositions d’exécution
@@ -2276,9 +2275,9 @@ constituées, en principe, depuis 2 ans. Le règlement d’application fixe le d
 5 Elle n’est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
 Art. 445 (215) Taux
 La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs ou autres participants.
+
 [Art. 446, 447] (208)
 Art. 448 (159) Autorisation
-
 1 Quiconque organise pour son compte ou pour le compte d’autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d’une autorisation du département des
 affaires régionales, de l'économie et de la santé(233), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment
 en ce qui concerne les requêtes, de percevoir le droit des pauvres légalement dû et d’en opérer le versement au département des affaires régionales, de l'économie et de la santé (233)
@@ -2325,7 +2324,7 @@ certaines d’entre elles.
 3 L’adaptation ne peut dépasser en quotité le rapport entre le dernier indice genevois des prix à la consommation et celui du mois de janvier 1991, ou du mois de l’entrée en vigueur de
 la dernière augmentation légale ultérieure du montant de la contribution en cause.
 
-Titre XII(234) Dispositions finales et transitoires
+5e partie(234) Dispositions finales et transitoires
 Art. 459 (234) Dispositions transitoires
 Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai
 2011. Le mandat suivant court du 1er juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce qui est prévu par l’article 2, alinéa
@@ -2939,8 +2938,11 @@ a. : 425/2, 437
 n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c
 232. n.t. : 78
 233. n.t. : rectification selon 7C/1, B 2 05 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452)
-234. n. : titre XII de la 4 e partie, 459;
+234. n. : 5 e partie, 459;
 n.t. : 312/6
+235. n.t. : 175/b, 198/r, 212/3. 220/1, 276/h;
+a. : 189
+236. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2)
 
 17.11.1993 01.01.1994
 28.04.1994 25.06.1994
@@ -3000,3 +3002,5 @@ n.t. : 312/6
 07.03.2010 05.08.2010
 18.05.2010 18.05.2010
 02.07.2010 31.08.2010
+28.11.2010 01.01.2011
+01.01.2011 01.01.2011
