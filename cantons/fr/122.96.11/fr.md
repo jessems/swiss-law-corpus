@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Beschluss über die Planung und die Anwendung der Informatik in der Kantonsverwaltung, im Unterrichtswesen und in den kantonalen Anstalten"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/22779/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -19,13 +19,13 @@ l’administration cantonale, l’enseignement et les
 
 Le Conseil d’Etat du canton de Fribourg
 Considérant :
-L’importance croissante de l’informatique dans tous les domaines
-d’activité de l’Etat, y compris dans l’enseignement, exige le
-développement d’instruments et de structures permettant d’en assurer une
-gestion rationnelle.
-Il s’agit, d’une part, d’adopter des instruments de planification et de
-gestion de l’informatique, dénommés ci-après « Politique informatique » et
-« Plan informatique » ; d’autre part, de redéfinir, en fonction des exigences
+L’importance croissante de l’informatique dans tous les domaines d’activité
+de l’Etat, y compris dans l’enseignement, exige le développement
+d’instruments et de structures permettant d’en assurer une gestion
+rationnelle.
+Il s’agit, d’une part, d’adopter des instruments de planification et de gestion
+de l’informatique, dénommés ci-après « Politique informatique » et « Plan
+informatique » ; d’autre part, de redéfinir, en fonction des exigences
 nouvelles, le rôle du Centre de calcul et celui de la Commission
 consultative.
 Les dispositions du présent arrêté s’appliquent également en matière de
@@ -35,8 +35,12 @@ Sur la proposition de la Direction des finances,
 
 Arrête :
 Art. 1
+
 But et objet
-1 Le présent arrêté a pour but d’assurer, par l’institution d’organes
+
+1
+
+Le présent arrêté a pour but d’assurer, par l’institution d’organes
 spécialisés et la définition d’instruments spécifiques, une gestion
 rationnelle de l’informatique dans l’administration cantonale et les
 établissements de l’Etat.
@@ -67,8 +71,8 @@ informatique, et de veiller à leur application ;
 b) de fournir des prestations informatiques (étude, développement,
 production et maintenance) et d’exploiter à cet effet un centre de calcul
 et des réseaux ;
-c) de conseiller les organes de décision et de les assister dans la
-définition, l’organisation et la conduite de projets ;
+c) de conseiller les organes de décision et de les assister dans la définition,
+l’organisation et la conduite de projets ;
 d) de procéder à l’acquisition de matériel et de logiciels, de négocier les
 contrats de service et de proposer l’engagement de personnel
 informatique, en accord avec les services et établissements concernés ;
@@ -106,8 +110,8 @@ d’informatique.
 2 Elle comprend neuf membres, à savoir :
 a) le conseiller d’Etat-Directeur des finances, qui la préside ;
 b) trois membres choisis à raison de leurs connaissances dans les
-domaines de la gestion de l’informatique, de l’informatique ainsi que
-de l’organisation et de la gestion administrative ;
+domaines de la gestion de l’informatique, de l’informatique ainsi que de
+l’organisation et de la gestion administrative ;
 c) un représentant de l’administration, un représentant de la Commission
 informatique des écoles et un représentant de l’Université ;
 d) un représentant d’une entreprise dotée de moyens informatiques
@@ -147,8 +151,8 @@ Administration de l'Etat, gestion de l'informatique – A
 122.96.11
 
 a) préaviser le concept général se rapportant aux technologies de
-l’information et de la communication dans l’enseignement, en veillant
-à supprimer les incompatibilités et à promouvoir toutes les synergies
+l’information et de la communication dans l’enseignement, en veillant à
+supprimer les incompatibilités et à promouvoir toutes les synergies
 possibles, et veiller à sa mise en œuvre ;
 b) soutenir le Centre fri-tic dans ses tâches de coordination
 interdirectionnelles ;
@@ -161,7 +165,7 @@ d) examiner et donner son préavis sur les budgets dans le domaine de
 l’informatique des écoles.
 Art. 5b
 Groupe de pilotage de l’informatique dans l’enseignement
-1 Le groupe de pilotage de l’informatique dans l’enseignement est un
+Le groupe de pilotage de l’informatique dans l’enseignement est un
 organe permanent rattaché au Service. Il définit la stratégie informatique
 des écoles concernant l’organisation et les aspects techniques.
 1bis Sa composition est déterminée d’entente entre le Service et la
@@ -183,6 +187,7 @@ a) édicter des directives techniques et d’organisation ;
 b) assurer le suivi des réalisations techniques et la maintenance ;
 c) établir la planification budgétaire et technique et en assurer le suivi
 qualitatif et financier ;
+1
 
 4
 
@@ -201,8 +206,8 @@ Art. 6
 
 Politique informatique
 a) En général
-1 La politique informatique détermine les objectifs généraux et les
-principes devant régir la gestion de l’informatique.
+1 La politique informatique détermine les objectifs généraux et les principes
+devant régir la gestion de l’informatique.
 2 Elle comprend un concept de base ainsi que des concepts détaillés portant
 notamment sur l’organisation et les procédures, la planification et
 l’exploitation des systèmes, la formation et le personnel, la sécurité
@@ -218,8 +223,8 @@ b) Concept de sécurité informatique
 matière. Il contient notamment :
 a) une définition des responsabilités en matière de sécurité des systèmes,
 des applications et des réseaux informatiques ;
-b) un catalogue général des mesures nécessaires à la sécurité des
-systèmes, des réseaux, des applications et des données ;
+b) un catalogue général des mesures nécessaires à la sécurité des systèmes,
+des réseaux, des applications et des données ;
 c) des instructions relatives aux différentes procédures en matière de
 sécurité, notamment en matière de gestion des autorisations d’accès, de
 procédures d’identification, de gestion des mots de passe, de cryptage
@@ -227,7 +232,7 @@ des données, de gestion des fichiers de journalisation et de destruction
 des données.
 2 Il tient compte des exigences de sécurité liées à la protection des données
 personnelles et est soumis pour avis à la Commission cantonale de la
-protection des données.
+transparence et de la protection des données.
 3 Il est régulièrement mis à jour et porté à la connaissance des utilisateurs
 sous une forme appropriée.
 
@@ -235,13 +240,16 @@ sous une forme appropriée.
 
 Administration de l'Etat, gestion de l'informatique – A
 
+Art. 7
+
 122.96.11
 
-Art. 7
 Plan informatique
+
 1 Le plan informatique détermine, pour une période minimale de trois ans,
-les objectifs de la gestion de l’informatique et les moyens nécessaires à
-leur réalisation.
+
+les objectifs de la gestion de l’informatique et les moyens nécessaires à leur
+réalisation.
 2 Il est fondé sur la politique informatique et coordonné avec le plan
 financier de l’Etat.
 3 Il est adopté par le Conseil d’Etat, sur préavis de la Commission
