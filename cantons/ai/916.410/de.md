@@ -3,19 +3,19 @@ jurisdiction: "AI"
 number: "916.410"
 title: "Tierseuchenverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2120/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/759"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 916.410
 
 Tierseuchenverordnung
-vom 9. Februar 2009
+vom 9. Februar 20091
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 in Ausführung des Tierseuchengesetzes vom 1. Juli 1966 (TSG) und der gestützt
@@ -54,9 +54,11 @@ die Vorschriften der Tierseuchengesetzgebung mit Einschluss der Entschädigungsp
 
 Sie kann Weisungen zur Bekämpfung und Überwachung von Tierkrankheiten erlassen.
 
+1 Mit Revision vom 8. Februar 2010.
+
 Standeskommission
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 916.410
 
@@ -90,12 +92,12 @@ d) erteilt die Viehhandelspatente;
 e) erteilt die Bewilligung zur Entsorgung von tierischen Nebenprodukten;
 f) erteilt die Bewilligung für die künstliche Besamung von Tieren;
 g) teilt den Bieneninspektoren und amtlichen Tierärzten ihre Aufgaben zu.
-Art. 5
 
 Tierärzte
 
 1
 
+Art. 5
 Jeder im Kanton praktizierende Tierarzt ist verpflichtet, seuchenpolizeiliche Aufträge gegen angemessene Entschädigung zu übernehmen.
 2
 
@@ -108,7 +110,7 @@ Bieneninspektor
 
 Den Bieneninspektoren obliegen die Aufgaben gemäss Art. 309 TSV.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 916.410
@@ -160,27 +162,21 @@ Der Kantonstierarzt erteilt Bewilligungen nach Art. 27 TSV. Er legt die Auffuhrb
 
 Die Kosten der Überwachungsmassnahmen gehen zu Lasten des Veranstalters.
 III. Tierkörperbeseitigung
-Art. 11
+Art. 111
 
-1
+Der Kanton betreibt eine Sammelstelle für tierische Nebenprodukte oder sorgt vertraglich für den Zugang zu einer Sammelstelle.
 
-Die Bezirke betreiben eine Sammelstelle für tierische Abfälle oder sorgen vertraglich für den Zugang zu einer Sammelstelle.
+1 Neue Fassung durch GrRB vom 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
 
 Sammelstellen
-für tierische
-Abfälle
+für tierische Nebenprodukte
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 916.410
 
 4
 
-2
-
-Die Aufteilung der Kosten erfolgt zur Hälfte gestützt auf die Wohnbevölkerung und
-zur Hälfte auf die Tierbestände in den Bezirken; massgeblich für die Berechnung ist
-Art. 26. Abs. 2.
 Art. 12
 Entsorgungsnachweis und
 Abgabe in der
@@ -236,21 +232,16 @@ Einnahmen
 In die Tierseuchenkasse fliessen folgende Einnahmen:
 a) Beiträge der Tierhalter, der Bezirke und des Kantons;
 b) Gebühren aus dem Vollzug der Tierseuchengesetzgebung;
+c) Beiträge für ausserkantonales Sömmerungsvieh;
+d) Schlachtabgaben gemäss Art. 56a TSG;
+e) Zinsen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
-
-c)
-d)
-e)
 
 916.410
 
-Beiträge für ausserkantonales Sömmerungsvieh;
-Schlachtabgaben gemäss Art. 56a TSG;
-Zinsen.
 Art. 17
-
 1
 
 Die Tierseuchenkasse übernimmt folgende Ausgaben:
@@ -306,7 +297,7 @@ und bereits vor der Durchführung der Impfung oder Behandlung eingezogen werden.
 Beteiligung der
 Tierhalter
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 916.410
 
@@ -374,7 +365,7 @@ Diagnose fehlen oder für die Schätzung des Tieres notwendige Ausweispapiere
 über Abstammung, Milchleistung, Trächtigkeit sowie Verwertungsbelege nicht
 oder nur teilweise vorliegen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 916.410
 
@@ -453,7 +444,7 @@ nach Bundesrecht, insbesondere nach der Verordnung über landwirtschaftliche
 
 Veranlagungsgrundlagen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 916.410
 
@@ -497,7 +488,7 @@ Inkrafttreten
 Diese Verordnung tritt nach Annahme durch den Grossen Rat rückwirkend auf den
 1. Januar 2009 in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 9
 
 916.410
