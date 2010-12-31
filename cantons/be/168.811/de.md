@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.811"
 title: "Verordnung über die Bemessung des Parteikostenersatzes"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130427/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23182"
 format: "pdf"
 ---
@@ -27,25 +27,21 @@ Verwaltungsjustizbehörden.
 Art. 2
 Parteikostenersatz
 Der Parteikostenersatz besteht aus dem Honorar und den notwendigen Auslagen.
-Art. 3
+Art. 3 [Fassung vom 27. 10. 2010]
 Ermittlung des Streitwerts
-1 Der Streitwert wird nach den Regeln der Artikel 137 bis 139 des Gesetzes vom 7. Juli 1918 über die
-
-Zivilprozessordnung (ZPO [BSG 271.1]) ermittelt.
-2 Wird von der beklagten Partei ein selbstständiger Gegenanspruch erhoben, sei es in Form der
-
-Widerklage oder der Verrechnung, wird der Streitwert durch Zusammenzählen der beiden den
-Streitgegenstand bildenden Ansprüche bestimmt.
+Der Streitwert wird nach den Regeln der Artikel 91 bis 94 der Schweizerischen Zivilprozessordnung vom
+19. Dezember 2008 (ZPO [SR 272; BBl 2009 21] ) ermittelt.
 Art. 4
 Anpassung an die Teuerung
 Der Regierungsrat passt die Honorartarife auf Vorschlag des Bernischen Anwaltsverbandes periodisch
 der Teuerung an.
 2. Tarif in Zivilrechtssachen
 Art. 5
-Ordentliche Verfahren
-1 Ist der Streitwert bestimmbar, wird das Honorar im ordentlichen Verfahren (Art. 144 ff. ZPO) wie folgt
+Erstinstanzliche Verfahren [Fassung vom 27. 10. 2010]
+1 Ist der Streitwert bestimmbar, wird das Honorar in erstinstanzlichen Verfahren [Fassung vom 27. 10.
 
-bemessen:
+2010] wie folgt bemessen:
+
 Streitwert in Franken
 
 Honorar in Franken
@@ -90,30 +86,19 @@ bis zu 3,8%.
 
 Sind bedeutende vermögensrechtliche Interessen zu wahren, wird auf dem Honorar ein Zuschlag von bis
 zu 200 Prozent gewährt.
+3 In summarischen Verfahren (Art. 248 ff. ZPO) beträgt das Honorar 30 bis 60 Prozent des Honorars
+
+gemäss den Absätzen 1 und 2. [Eingefügt am 27. 10. 2010]
 Art. 6
 Vorsorgliche Beweisführung
-Für vorsorgliche Beweisführungen (Art. 222 ff. ZPO) beträgt das Honorar 30 bis 60 Prozent des Honorars
-gemäss Artikel 5.
-Art. 7
-Übrige Verfahren
-In den übrigen Verfahren wird das Honorar wie folgt bemessen:
-a
-
-in summarischen Verfahren (Art. 305 ff. ZPO), soweit nicht bundesrechtliche Vorschriften
-anwendbar sind, 30 bis 60 Prozent des Honorars gemäss Artikel 5,
-
-b
-
-für Rechtsmittelverfahren (Art. 333 ff. ZPO), soweit sie von der bisherigen Anwältin oder vom
-bisherigen Anwalt geführt werden, 30 bis 50 Prozent des Honorars gemäss Artikel 5 bzw.
-gemäss Buchstabe a; bis zu 20 Prozent des Honorars, sofern die oberinstanzliche Beurteilung
-nur aufgrund der Akten ohne Parteiverhandlung und ohne Einreichung neuer Rechtsschriften
-erfolgt,
-
-c
-
-für Beschwerdeverfahren gemäss Artikel 374 ZPO 200 bis 2000 Franken.
-
+Für vorsorgliche Beweisführungen (Art. 158 ZPO) [Fassung vom 27. 10. 2010] beträgt das Honorar 30 bis
+60 Prozent des Honorars gemäss Artikel 5.
+Art. 7 [Fassung vom 27. 10. 2010]
+Rechtsmittelverfahren
+In Rechtsmittelverfahren (Art. 308 ff. ZPO), soweit sie von der bisherigen Anwältin oder vom bisherigen
+Anwalt geführt werden, beträgt das Honorar 30 bis 50 Prozent des Honorars gemäss Artikel 5; bis zu 20
+Prozent des Honorars, sofern die oberinstanzliche Beurteilung nur aufgrund der Akten ohne
+Parteiverhandlung und ohne Einreichung neuer Rechtsschriften erfolgt.
 Art. 8
 Erledigung ohne Urteil
 Bei Erledigung des Rechtsstreits ohne Urteil (Vergleich, Abstand, Klagerückzug usw.) beträgt das Honorar
@@ -143,12 +128,12 @@ Artikel 7 Buchstabe b . Bei Enteignungsverfahren ist die untere Grenze der Ansä
 2 Kann der Streitwert zahlenmässig nicht bestimmt werden, beträgt das Honorar 400 bis 11 800 Franken.
 
 Sind bedeutende vermögensrechtliche Interessen zu wahren, wird auf dem Honorar ein Zuschlag von bis
-
 zu 200 Prozent gewährt.
 Art. 13
 Sozialversicherungsrechtliche Verfahren
 In sozialversicherungsrechtlichen Klage- und Beschwerdeverfahren beträgt das Honorar 400 bis 11 800
 Franken pro Instanz.
+
 Art. 14
 Vorsorgliche Beweisführung
 Für vorsorgliche Beweisführungen beträgt das Honorar 30 bis 60 Prozent des Honorars gemäss den
@@ -166,16 +151,18 @@ Honorar
 In Strafrechtssachen wird das Honorar wie folgt bemessen:
 a
 
-in Verfahren vor dem Haftgericht 250 bis 450 Franken,
+in Verfahren vor dem Zwangsmassnahmengericht [Fassung vom 27. 10. 2010] 250 bis 450
+Franken,
 
 b
 
-in Strafmandatsverfahren und in Verfahren vor der Gerichtspräsidentin oder dem
-Gerichtspräsidenten 400 bis 7900 Franken,
+in Strafbefehlsverfahren und in Verfahren vor dem Einzelgericht des Regionalgerichts 400 bis
+7900 Franken, [Fassung vom 27. 10. 2010]
 
 c
 
-in Verfahren vor dem Kreisgericht 2000 bis 50 000 Franken,
+in Verfahren vor dem Kollegialgericht des Regionalgerichts [Fassung vom 27. 10. 2010] 2000 bis
+50 000 Franken,
 
 d
 
@@ -192,13 +179,13 @@ in Rechtsmittelverfahren 10 bis 50 Prozent des Honorars gemäss Buchstaben a bis
 
 g
 
-in Beschwerdeverfahren 400 bis 2000 Franken,
+... [Aufgehoben am 27. 10. 2010]
 
 h
 
-für nachträgliche richterliche Entscheide und Widerrufsverfahren gemäss den Artikeln 316 bis
-321 des Gesetzes vom 15. März 1995 über das Strafverfahren (StrV [BSG 321.1]) 10 bis 40
-Prozent des Honorars gemäss Buchstaben b bis d sowie f.
+für selbstständige nachträgliche Entscheide gemäss Artikel 363 ff. der Schweizerischen
+Strafprozessordnung vom 5. Oktober 2007 (StPO [SR 312.0; BBl 2007 6977] ) ) 10 bis 40 Prozent
+des Honorars gemäss Buchstaben b bis f. [Fassung vom 27. 10. 2010]
 
 Art. 18
 Zuschläge
@@ -212,13 +199,17 @@ Art. 19
 Für den Aufwand, den die Anwältinnen und Anwälte vor Inkrafttreten dieser Verordnung geleistet haben,
 wird der Parteikostenersatz nach bisherigem Recht bemessen.
 Art. 20
-
 Inkrafttreten
 Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
 Bern, 17. Mai 2006
+
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
+
 Anhang
 17.5.2006 V
 BAG 06–67, in Kraft am 1. 1. 2007
+Änderungen
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
