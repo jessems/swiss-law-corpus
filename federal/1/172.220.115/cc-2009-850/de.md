@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Reglement der Kassenkommission PUBLICA vom 6. November 2009 für das Personal der Pensionskasse des Bundes PUBLICA (PUBLICA-Personalreglement)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Reglement
 der Kassenkommission PUBLICA
 für das Personal der Pensionskasse des Bundes PUBLICA
 (PUBLICA-Personalreglement)
-vom 6. November 2009 (Stand am 1. Januar 2010)
+vom 6. November 2009 (Stand am 1. Januar 2011)
 vom Bundesrat genehmigt am 16. Dezember 2009
 
 Die Kassenkommission PUBLICA,
@@ -368,11 +368,9 @@ Art. 12
 Elemente der Lohngestaltung
 
 1 Der Lohn bemisst sich nach Funktion, Erfahrung und Leistung.
-2 Bei
+2 Bei der Festlegung des Basislohns werden die Ausbildung, die Berufs- und Le-
 
-der Festlegung des Basislohns werden die Ausbildung, die Berufs- und
-Lebenserfahrung sowie die Lage auf dem Arbeitsmarkt angemessen berücksichtigt.
-
+benserfahrung sowie die Lage auf dem Arbeitsmarkt angemessen berücksichtigt.
 3 Für die Einordnung der Funktionen bestehen 24 Lohnbänder. Die Lohnbänder,
 
 einschliesslich ihrer Mittelwerte sowie der Bandbreiten, sind im Anhang 1 aufgeführt.
@@ -531,12 +529,10 @@ Urlaube von mehr als einem Monat nicht mitgezählt werden.
 
 ten Person ganz oder teilweise, jedoch nur wochenweise, als bezahlten Urlaub
 beziehen.
-4 Der
+4 Der bezahlte Urlaub muss innerhalb von zwei Jahren seit Entstehung des An-
 
-bezahlte Urlaub muss innerhalb von zwei Jahren seit Entstehung des
-Anspruchs bezogen werden. Nicht bezogene Urlaubstage verfallen nach Ablauf
-dieser Frist entschädigungslos.
-
+spruchs bezogen werden. Nicht bezogene Urlaubstage verfallen nach Ablauf dieser
+Frist entschädigungslos.
 5 Betrug der Beschäftigungsgrad der Mitarbeiterin oder des Mitarbeiters während
 
 der letzten fünf Dienstjahre mindestens zeitweise weniger als 100 Prozent, so ist für
@@ -640,8 +636,7 @@ die Arbeit aussetzen.
 
 schaftsentschädigung nach den Artikeln 16b–16h des Erwerbsersatzgesetzes vom
 25. September 19529, weil diese Entschädigung aufgeschoben wurde, so wird der
-Mitarbeiterin zwischen dem Ende des Lohnanspruchs und dem Ablauf des
-Anspruchs auf Mutterschaftsentschädigung nur diese ausbezahlt.
+Mitarbeiterin zwischen dem Ende des Lohnanspruchs und dem Ablauf des Anspruchs auf Mutterschaftsentschädigung nur diese ausbezahlt.
 9
 
 SR 834.1
@@ -824,11 +819,7 @@ Ferien
 1 Die Mitarbeitenden haben Anspruch auf fünf Wochen Ferien pro Kalenderjahr.
 
 Anspruch auf sechs Wochen Ferien haben Mitarbeitende vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden, und Jugendliche unter 20 Jahren.
-2 Die
-
-Ferien sind im Kalenderjahr zu beziehen, in dem der Anspruch entsteht.
-Wenigstens zwei Ferienwochen müssen zusammenhängen.
-
+2 Die Ferien sind im Kalenderjahr zu beziehen, in dem der Anspruch entsteht. Wenigstens zwei Ferienwochen müssen zusammenhängen.
 3 Die Mitarbeitenden legen die Ferien nach Rücksprache mit der direkt vorgesetzten
 
 Person und unter Berücksichtigung der betrieblichen Interessen fest.
@@ -951,8 +942,7 @@ Testresultaten in Kenntnis gesetzt wird.
 
 a.
 
-für die allgemeinen Personaldossiers: zehn Jahre nach Beendigung des
-Arbeitsverhältnisses;
+für die allgemeinen Personaldossiers: zehn Jahre nach Beendigung des Arbeitsverhältnisses;
 
 b.
 
@@ -1210,11 +1200,9 @@ andere geringfügige, sozial übliche Vorteile.
 3 Die Annahme von Geschenken, Vergünstigungen oder Vorteilen nach Absatz 2 ist
 
 der vorgesetzten Person zu melden.
-4 Die
+4 Die Mitarbeitenden haben Einkommen aus Tätigkeiten, die sie aufgrund des Ar-
 
-Mitarbeitenden haben Einkommen aus Tätigkeiten, die sie aufgrund des
-Arbeitsverhältnisses mit PUBLICA zugunsten Dritter ausüben, an PUBLICA abzuliefern, sofern das erzielte Einkommen mehr als 10 Prozent des individuellen Bruttolohnes nach den Artikeln 13–15 beträgt.
-
+beitsverhältnisses mit PUBLICA zugunsten Dritter ausüben, an PUBLICA abzuliefern, sofern das erzielte Einkommen mehr als 10 Prozent des individuellen Bruttolohnes nach den Artikeln 13–15 beträgt.
 5 Hat PUBLICA an der Ausübung der Tätigkeit zugunsten Dritter ein wesentliches
 
 Interesse, so können die Mitarbeitenden von der Ablieferungspflicht ganz oder
@@ -1232,19 +1220,42 @@ Die Mitarbeitenden unterstehen dem Berufs-, Geschäfts- und Amtsgeheimnis. Sie
 sind verpflichtet, über alles, was sie bei der Ausübung ihrer Tätigkeit erfahren,
 Stillschweigen zu bewahren. Diese Verpflichtung besteht auch nach Auflösung des
 Arbeitsverhältnisses weiter.
+Art. 50a16
+
+Unabhängigkeit
+
+Mitarbeitende treten in den Ausstand, wenn sie einen Entscheid zu treffen oder als
+Entscheidträger oder Entscheidträgerin bei einem Entscheid mitzuwirken haben, der:
+
+16
+
+18
+
+Eingefügt durch Ziff. I des Reglements der Kassenkommission PUBLICA vom
+26. Aug. 2010, vom Bundesrat genehmigt am 24. Nov. 2010 und in Kraft seit 1. Jan. 2011
+(AS 2010 5987).
+
+PUBLICA-Personalreglement
+
+172.220.115
+
+a.
+
+die Rechtsstellung eines Arbeitgebers betrifft, wenn sie vom betreffenden
+Arbeitgeber ein aktuelles Stellenangebot erhalten oder angenommen haben;
+oder
+
+b.
+
+eine Partei betrifft, die von einer Person vertreten wird, die innerhalb der
+letzten zwei Jahre bei PUBLICA tätig gewesen ist.
+
 Art. 51
 
 Informatiksicherheit
 
 Mitarbeitende sind verpflichtet, die von der Direktion erlassenen Informatiksicherheitsvorschriften einzuhalten.
-
-18
-
-PUBLICA-Personalreglement
-
 Art. 52
-
-172.220.115
 
 Aussagen in Verfahren
 
@@ -1293,6 +1304,13 @@ Disziplinarverfahren bis zur Beendigung des Strafverfahrens sistiert werden.
 
 Pflichten, spätestens jedoch drei Jahre nach der letzten Pflichtverletzung, können
 keine Massnahmen mehr angeordnet werden. Die Verjährung ruht, solange wegen
+
+19
+
+172.220.115
+
+Bundespersonal
+
 des gleichen Sachverhalts ein Strafverfahren durchgeführt wird oder solange über
 Rechtsmittel im Straf- oder Disziplinarverfahren noch nicht entschieden ist.
 6 Die Haftung für Schaden und die strafrechtliche Verantwortlichkeit werden durch
@@ -1303,19 +1321,8 @@ Art. 54
 Vermögensrechtliche Verantwortlichkeit
 
 Die vermögensrechtliche Haftung von PUBLICA und ihren Mitarbeitenden für
-Schäden richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195816 und
-
-16
-
-SR 170.32
-
-19
-
-172.220.115
-
-Bundespersonal
-
-nach Artikel 52 des Bundesgesetzes vom 25. Juni 198217 über die berufliche Alters-,
+Schäden richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195817 und
+nach Artikel 52 des Bundesgesetzes vom 25. Juni 198218 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge.
 Art. 55
 
@@ -1356,7 +1363,19 @@ Anregungen zu Gesundheits- und Ausbildungsfragen.
 
 5 Sie wirkt bei der Überarbeitung des PUBLICA-Leitbildes mit.
 
+17
+18
+
+20
+
+SR 170.32
+SR 831.40
+
+PUBLICA-Personalreglement
+
 Art. 57
+
+172.220.115
 
 Verbände des Bundespersonals
 
@@ -1367,16 +1386,6 @@ Verbände des Bundespersonals
 
 Bundespersonals mindestens einmal jährlich zu einem Informationsaustausch.
 
-17
-
-20
-
-SR 831.40
-
-PUBLICA-Personalreglement
-
-172.220.115
-
 13. Abschnitt: Rechtspflege
 Art. 58
 
@@ -1385,7 +1394,7 @@ Rechtsschutz und Verfahren
 1 Arbeitsrechtliche
 
 Verfügungen von PUBLICA unterliegen der Beschwerde an
-die nach Artikel 11 Absatz 2 Buchstabe h des PUBLICA-Gesetzes vom 20. Dezember 200618 von der Kassenkommission bestimmte interne Beschwerdeinstanz.
+die nach Artikel 11 Absatz 2 Buchstabe h des PUBLICA-Gesetzes vom 20. Dezember 200619 von der Kassenkommission bestimmte interne Beschwerdeinstanz.
 
 2 Die Beschwerdeentscheide der internen Beschwerdeinstanz können mit Beschwer-
 
@@ -1420,6 +1429,8 @@ der oberen Bandbreite nach Anhang 1 liegt, haben während eines Jahres Anspruch
 auf den bisherigen Lohn.
 3 Die Direktion kann diese Frist verlängern:
 
+19
+
 a.
 
 für Personen, die ein bestimmtes Alter erreicht haben;
@@ -1427,6 +1438,14 @@ für Personen, die ein bestimmtes Alter erreicht haben;
 b.
 
 um Härtefälle zu vermeiden.
+
+SR 172.222.1
+
+21
+
+172.220.115
+
+Bundespersonal
 
 4 Die nach bisherigem Recht entstandenen Saldi an Ferien-, Bandbreiten- und Aus-
 
@@ -1439,15 +1458,11 @@ Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2010 in Kraft.
 
-18
-
-SR 172.222.1
-
-21
+22
 
 172.220.115
 
-Bundespersonal
+PUBLICA-Personalreglement
 
 Anhang 1
 (Art. 12 Abs. 3)
@@ -1560,11 +1575,11 @@ Obere Bandbreite
 292 375
 330 000
 
-22
+23
 
 172.220.115
 
-PUBLICA-Personalreglement
+Bundespersonal
 
 Anhang 2
 (Art. 18 Abs. 2)
@@ -1586,11 +1601,11 @@ Für jedes zulagenberechtigte Kind, welches das
 
 360
 
-23
+24
 
 172.220.115
 
-Bundespersonal
+PUBLICA-Personalreglement
 
 Anhang 3
 (Art. 26 Abs. 2)
@@ -1640,4 +1655,10 @@ Lohnbänder
 50 %
 50 %
 
-24
+25
+
+172.220.115
+
+26
+
+Bundespersonal
