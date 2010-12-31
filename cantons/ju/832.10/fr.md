@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.10"
 title: "Loi portant introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/46268/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8657"
 format: "pdf"
 ---
@@ -340,22 +340,7 @@ rapide et gratuite.
 
 Elle est soumise aux règles posées par l'article 87 LAMal et, à titre
 subsidiaire, par le Code de procédure administrative8).
-Compétence
-en matière
-d’assurances
-complémentaires
-
-Art. 28 1 La Chambre des assurances connaît également des litiges liés
-aux assurances complémentaires.
-2
-
-La procédure est régie par la maxime d'office; elle est simple, rapide et
-gratuite9).
-3
-
-Lorsque le contentieux est intrinsèquement lié au litige relevant de
-l'assurance sociale et porté simultanément devant la Chambre des
-assurances, les procédures sont conduites en parallèle.
+Art. 2814)
 SECTION 10 : Tribunal arbitral
 Organisation
 (art. 89 LAMal)
@@ -368,17 +353,17 @@ Le tribunal arbitral se compose d'un président, d'un vice-président et d'un
 nombre égal de représentants des assureurs et des fournisseurs de
 prestations. Le président et le vice-président sont choisis parmi les juges
 permanents du Tribunal cantonal.
-
-6
-
-832.10
-
 3
 
 Le Gouvernement désigne le président et le vice-président du tribunal
 arbitral; il en nomme les membres sur proposition des associations des
 assureurs et des fournisseurs de prestations. Ils font la promesse
 solennelle devant le chef du Département de la Justice.
+
+6
+
+832.10
+
 Composition
 
 Art. 30 Le tribunal arbitral siège dans une composition de trois membres :
@@ -455,6 +440,9 @@ Nouvelle teneur selon le ch. l de la loi du 26 septembre 2007, en vigueur depuis
 1er janvier 2008
 13)
 RSJU 651
+14)
+Abrogé par l'article 17, chiffre 6, de la loi d'introduction du Code de procédure civile
+suisse du 16 juin 2010 (RSJU 271.1), en vigueur depuis le 1er janvier 2011
 2)
 
 8
