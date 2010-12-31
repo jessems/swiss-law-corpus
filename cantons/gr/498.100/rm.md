@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "498.100"
 title: "Gesetz über den Schutz von Pflanzen und Pilzen"
 lang: "rm"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/46014/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46018/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8596"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ orchidea masculina
 1) M dals 10 da zercladur 1974, 158; PCG 1974/75, 47 e 96 (emprima lectura),
 
 205 (segunda lectura)
-1-7-2008
+1-1-2011
 
 1
 
@@ -168,7 +168,7 @@ ciclama europeana
 
 2
 
-1-7-2008
+1-1-2011
 
 Lescha davart la protecziun da las plantas e dals bulieus
 
@@ -251,7 +251,7 @@ rivas da lais che n'èn betg vegnidas menziunadas spezialmain en l'artitgel
 2 na dastgan ni vegnir cletgas en massas ni chavadas ora, stgarpadas ora,
 allontanadas, offridas, vendidas, cumpradas u disfatgas. Exceptadas da
 quai èn las crestas-cot cotschnas.
-1-7-2008
+1-1-2011
 
 3
 
@@ -320,7 +320,7 @@ ch'èn protegidas tenor ils artitgels 2 e 3 per meglierar pistas da skis.
 
 4
 
-1-7-2008
+1-1-2011
 
 Lescha davart la protecziun da las plantas e dals bulieus
 
@@ -372,22 +372,31 @@ Ils organs da surveglianza vegnan preparads per lur incumbensa.
 1) ussa DECA
 2) DG 498.250
 
-1-7-2008
+1-1-2011
 
 5
 
 498.100
 
+Lescha davart la protecziun da las plantas e dals bulieus
+
+Art.
 Disposiziuns
 penalas
 
-Lescha davart la protecziun da las plantas e dals bulieus
+Procedura
 
-Art. 16
-1
-Tgi che cuntrafa a questa lescha u a prescripziuns u a disposiziuns
-relaschadas sin quella, vegn chastià cun arrest u cun multa 1). En cas levs
-po vegnir pronunzià in avertiment.
+Execuziun
+
+Entrada en vigur
+
+16
+
+1 1)
+
+Tgi che cuntrafa a questa lescha ubain a prescripziuns u a disposiziuns
+relaschadas sin basa da quella, vegn chastià cun multa. En cas levs po
+vegnir pronunzià in avertiment.
 2
 Tar la fixaziun dal chastì sto vegnir tegnì quint da la valur dals avantatgs
 da facultad illegals ch'èn eventualmain vegnids cuntanschids.
@@ -398,43 +407,37 @@ chantunal da contabilitad.
 4
 Plantas e bulieus rimnads, offerts u acquistads illegalmain ston vegnir
 confiscads.
-2)Art.
-
-Procedura
-
-Execuziun
-
-Entrada en vigur
-
-17
-La procedura en cas da surpassaments da questa lescha e da las
-prescripziuns da la confederaziun davart la protecziun da las plantas sa
-drizza tenor las disposiziuns da la lescha davart la procedura penala 3)
-concernent la procedura penala davant autoritads administrativas.
-2
-L'autoritad administrativa cumpetenta è l'uffizi da polizia.
+Art. 17 2)
 1
-
+La procedura en cas da surpassaments tenor l'artitgel 16 da questa lescha
+e da las prescripziuns da la confederaziun davart la protecziun da las
+plantas sa drizza tenor las disposiziuns da la procedura penala davant
+autoritads administrativas.
+2
+L'autoritad administrativa cumpetenta è il departament ch'è cumpetent
+per la protecziun da l'ambient.
+3
+Surpassaments tenor l'artitgel 16 da questa lescha pon er vegnir
+chastiads en la procedura da multas disciplinaras tenor il dretg chantunal.
 Art. 18
 La regenza exequescha questa lescha e relascha las disposiziuns
-executivas necessarias 4). En cunvegnientscha cun las vischnancas e cun
+executivas necessarias 3). En cunvegnientscha cun las vischnancas e cun
 las organisaziuns interessadas procura ella en spezial che l'idea da la
 protecziun da las plantas e dals bulieus vegnia derasada e che las
 prescripziuns vegnian rendidas enconuschentas tras mesiras adattadas.
 Art. 19
 Questa lescha entra en vigur cun l'acceptaziun dal pievel. Ella abolescha
-la lescha davart la protecziun da las plantas dals 17 da mars 1963 5).
+la lescha davart la protecziun da las plantas dals 17 da mars 1963 4).
 
-1) il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000 (mo pli multa)
-2) versiun tenor la revisiun tras l'art. 1 cifra 8 da la lescha davart l'adattaziun da
+1) versiun tenor la cifra 7 da l'agiunta tar la LItCPP, FUC 2010, 2434; entrà en
 
-leschas a l'art. 6 cifra 1 CEDU ed a l'art. 98a OG; CUL 1995, 3408
-3) DG 350.000, cf. latiers OCG davart la procedura penala administrativa, DG
+vigur il 1. da schaner 2011
+2) versiun tenor la cifra 7 da l'agiunta tar la LItCPP, FUC 2010, 2434; entrà en
 
-350.490
-4) DG 498.150
-5) CUL 1963, 325, e 1970, 204 (register nov da las plantas protegidas)
+vigur il 1. da schaner 2011
+3) DG 498.150
+4) CUL 1963, 325 e 1970, 204 (register nov da las plantas protegidas)
 
 6
 
-1-7-2008
+1-1-2011

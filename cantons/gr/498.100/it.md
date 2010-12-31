@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "498.100"
 title: "Gesetz über den Schutz von Pflanzen und Pilzen"
 lang: "it"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/46014/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46018/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8596"
 format: "pdf"
 ---
@@ -78,7 +78,7 @@ Piante protette
 
 1) M 10 giu. 1974, 158; PGC 1974/75, 47 e 96 (1. lettura), 205 (2. lettura)
 
-1.7.2008
+1.1.2011
 
 1
 
@@ -174,7 +174,7 @@ la Scilla
 
 2
 
-1.7.2008
+1.1.2011
 
 Legge per la protezione delle piante e dei funghi
 
@@ -247,7 +247,7 @@ Art. 4
 Il Governo può modificare l'elenco delle piante protette per tutto il territo- Modifiche
 rio cantonale o per parti di esso.
 
-1.7.2008
+1.1.2011
 
 3
 
@@ -314,7 +314,7 @@ Art. 11
 
 4
 
-1.7.2008
+1.1.2011
 
 Legge per la protezione delle piante e dei funghi
 
@@ -346,10 +346,10 @@ sorveglianti ausiliari. Il Governo emana un regolamento circa la loro attività.
 3
 Gli organi di sorveglianza saranno iniziati al loro compito.
 Art. 16
-1
+1 1)
 Chiunque trasgredisce la seguente legge o le norme e provvedimenti Disposizioni
-emanati in base ad essa viene punito con l'arresto o con la multa 1). In casi penali
-lievi può bastare una diffida.
+emanati in base ad essa viene punito con la multa. In casi lievi può essere penali
+pronunciato un ammonimento.
 2
 Fissando la pena si terrà conto del vantaggio economico eventualmente
 realizzato con la trasgressione.
@@ -360,10 +360,10 @@ Stato.
 4
 Le piante e i funghi colti, offerti in vendita o comprati illecitamente sono
 da confiscare.
-1) La pena ammessa si conforma all'art. 4 cpv. 1 LGP, CSC 350.000 (soltanto
+1) Testo giusta numero 7 dell'appendice LACPP, FUC 2010, 2463; entrato in
 
-multa)
-1.7.2008
+vigore il 1° gennaio 2011
+1.1.2011
 
 5
 
@@ -379,29 +379,31 @@ Legge per la protezione delle piante e dei funghi
 
 Art. 17 1)
 1
-La procedura nei casi di contravvenzione alla presente legge e alle prescrizioni della Confederazione sulla protezione dei vegetali si conforma
-alle disposizioni della legge sulla giustizia penale 2) sulla procedura penale
-dinanzi ad autorità amministrative.
+La procedura nei casi di contravvenzione conformemente all'articolo 16
+della presente legge e alle prescrizioni della Confederazione sulla protezione dei vegetali si conforma alle disposizioni concernenti la procedura
+penale dinanzi ad autorità amministrative.
 2
-L'Ufficio di polizia è l'autorità amministrativa competente.
+Il Dipartimento competente per la protezione dell'ambiente è l'autorità
+amministrativa competente.
+3
+Contravvenzioni conformemente all'articolo 16 della presente legge
+possono essere punite anche nella procedura di multa disciplinare secondo
+il diritto cantonale.
 Art. 18
 L'esecuzione della presente legge è compito del Governo, che emana le
-relative disposizioni di attuazione. 3) D'intesa con i comuni e le organizzazioni interessate esso provvede specialmente con misure adatte a propagare l'idea della protezione delle piante e dei funghi e a render note le
+relative disposizioni di attuazione. 2) D'intesa con i comuni e le organizzazioni interessate esso provvede specialmente con misure adatte a propagare l'idea della protezione delle piante e dei funghi e a render note le
 norme legali.
 Art. 19
 La presente legge entra in vigore con la sua accettazione da parte del
 Popolo e abroga la legge per la protezione della flora del 17 marzo
-1963. 4)
+1963. 3)
 
-1) Testo giusta revisione tramite art. 1 cif. 8 legge sull'adeguamento di leggi all'art.
+1) Testo giusta numero 6 dell'appendice LACPP, FUC 2010, 2463; entrato in
 
-6 cif. 1 CEDU e art. 98a OG
-2) CSC 350.000; cfr. anche l'ordinanza del Gran Consiglio sulla procedura penale
-
-amministrativa, CSC 350.490
-3) CSC 498.150
-4) RC 1963, 325, e RC 1970, 204 (nuovo elenco delle piante protette)
+vigore il 1° gennaio 2011
+2) CSC 498.150
+3) RC 1963, 325, e RC 1970, 204 (nuovo elenco delle piante protette)
 
 6
 
-1.7.2008
+1.1.2011
