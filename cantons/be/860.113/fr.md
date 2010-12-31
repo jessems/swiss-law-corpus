@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/102536/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/102541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -21,13 +21,13 @@ arrête:
 1. Généralités
 Art. 1
 Objet
-1 La présente ordonnance règle la mise sur pied des prestations d’insertion sociale relevant de l’aide
+1 La présente ordonnance règle la mise sur pied des prestations d'insertion sociale relevant de l'aide
 
 sociale institutionnelle.
-2 Elle fixe les conditions requises pour l’admission à la compensation des charges des prestations mises
+2 Elle fixe les conditions requises pour l'admission à la compensation des charges des prestations mises
 
 sur pied par les communes.
-3 Il n’existe pas de droit à l’admission à la compensation des charges d’une prestation ni au recours à une
+3 Il n'existe pas de droit à l'admission à la compensation des charges d'une prestation ni au recours à une
 
 prestation imputable à la compensation des charges.
 Art. 2
@@ -593,12 +593,12 @@ Coûts normatifs
 
 a
 
-11,20 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
-année,
+11,40 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
+année, [Teneur du 23. 3. 2011]
 
 b à ... [Abrogées le 28. 5. 2008]
 d
-e 8,60 francs chez les parents de jour.
+e 8,75 francs chez les parents de jour. [Teneur du 23. 3. 2011]
 2 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les heures d'ouverture
 
 soient au minimum de 11,5 heures par jour pendant au moins 235 jours par année pour les garderies.
@@ -843,3 +843,5 @@ l'aide sociale selon l'article 19 de l'ordonnance du 28 mai 2008 sur les écoles
 11,30 francs dans les écoles à journée continue et les écoles gardiennes,
 5,40 francs dans les unités d'accueil de l'après-midi,
 4,40 francs dans les cantines.
+23.3.2011 O
+ROB 11–36; en vigueur dès le 1. 1. 2011
