@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.281.3"
 title: "Direktionsverordnung über die Entschädigung der Transporte von invaliden Kindern und Jugendlichen im Bereich Sonderschulung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/131214/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/131217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23334"
 format: "pdf"
 ---
@@ -30,22 +30,20 @@ Von den Sorgeberechtigten durchgeführte Transporte
 Die von den Sorgeberechtigten mit privaten Motorfahrzeugen durchgeführten Transporte der invaliden
 Kinder und Jugendlichen zum Ort der Durchführung der Massnahmen der Sonderschulung oder zum
 Besuch der Volksschule werden mit einem Kilometertarif von 45 Rappen entschädigt.
-Art. 3
+Art. 3 [Fassung vom 23. 3. 2011]
 Von der Sonderschule organisierte Transporte
-1 Die Kosten für von der Sonderschule organisierte Transporte werden nach dem Kilometertarif
+1 Die Kilometertarife für von Sonderschulen durchgeführte Transporte orientieren sich an den
 
-entschädigt, der sich aufgrund der Berechnung gemäss dem bisherigen Berechnungstool des
-Bundesamtes für Sozialversicherung (BSV) über die Kostenvergütungen für Sammeltransporte von
-Sonderschülerinnen und Sonderschülern ergibt.
-2 Der Kilometertarif inkl. Mehrwertsteuer beträgt maximal:
+marktüblichen Preisen vergleichbarer regionaler Angebote.
+2 Der Kilometertarif inklusive Mehrwertsteuer beträgt maximal:
 
 a
 
-2.30 Franken für Transportemit Personenwagen bis zu 4 Plätzen,
+2.50 Franken für Transporte mit Personenwagen bis zu 4 Plätzen,
 
 b
 
-2.50 Franken für Transporte mit Fahrzeugen mit mehr als 4 Plätzen sowie für Fahrzeuge mit
+3.00 Franken für Transporte mit Fahrzeugen mit mehr als 4 Plätzen sowie für Fahrzeuge mit
 Spezialeinrichtungen.
 
 Art. 4
@@ -54,7 +52,10 @@ Inkrafttreten
 2 Sie gilt längstens bis am 31. Dezember 2012.
 
 Bern, 20. Februar 2008
-Der Gesundheits- und Fürsorgedirektor:Perrenoud
+Der Gesundheits- und Fürsorgedirektor: Perrenoud
 Anhang
 20.2.2008 DV
 BAG 08–34, in Kraft am 1. 1. 2008
+Änderungen
+23.3.2011 DV
+BAG 11–34, in Kraft am 1. 1. 2011
