@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.56"
 title: "Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/211.56-060.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/211.56-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21727"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -27,9 +27,7 @@ Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht[^1]
 
 <sup>3</sup> Die Polizeiorgane wirken beim Vollzug mit.
 
-###### § 2[^3] Richterliche Behörde
-
-Der Haftrichter des Bezirksgerichts Zürich ist die richterliche Behörde im Sinne des AuG[^4].
+###### § 2[^5]
 
 # B. Verfahren
 
@@ -37,7 +35,7 @@ Der Haftrichter des Bezirksgerichts Zürich ist die richterliche Behörde im Sin
 
 ###### § 3[^3] Anwendbares Recht
 
-Das Verfahren richtet sich nach dem AuG[^4] und dem Verwaltungsrechtspflegegesetz[^5].
+Das Verfahren richtet sich nach dem AuG[^4] und dem Verwaltungsrechtspflegegesetz[^6].
 
 ###### § 4[^3] Rechtliches Gehör
 
@@ -108,4 +106,5 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 [^2]: OS 54, 3.
 [^3]: Fassung gemäss RRB vom 19. Dezember 2007 (OS 63, 8; ABl 2007, 2394). In Kraft seit 1. Januar 2008.
 [^4]: SR 142.20.
-[^5]: LS 175.2.
+[^5]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 769; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^6]: LS 175.2.
