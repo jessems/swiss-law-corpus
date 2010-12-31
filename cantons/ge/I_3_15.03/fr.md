@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d’exécution de la loi fédérale sur les loteries et les paris professionnels, ainsi que sur la perception du droit des pauvres"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174013/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -169,7 +169,7 @@ générale sur les contributions publiques, du 9 novembre 1887).
 
 Chapitre VII(13) Dispositions finales et transitoires
 Art. 30(13) Recours
-Les décisions prises en application du présent règlement, peuvent faire l'objet d'un recours au Tribunal administratif dans les 30 jours.
+Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (15) dans les 30 jours.
 
 Art. 31(13) Dispositions pénales (12)
 1 Lorsque la loi fédérale n'en dispose pas autrement (art. 38 à 52) et sans préjudice des poursuites en cas de crimes ou délits, les contrevenants au présent règlement sont passibles
@@ -231,8 +231,10 @@ du droit des pauvres
 01.12.2007
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : chap. V
@@ -254,3 +256,4 @@ a. : 8
 13. n. : 2° cons., ( d. : chap. VI >> chap. VII) chap. VI, ( d. : 22A-24 >> 30-32) 23, 24, 25, 26, 27, 28, 29;
 n.t. : intitulé du règlement, 2, 3, 7, 11/2, 11/3, 12/2, 13/1, 14, 15/1b 5°, 18, 20, 31/1
 14. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+15. n.t. : rectification selon 7C/1, B 2 05 (30)
