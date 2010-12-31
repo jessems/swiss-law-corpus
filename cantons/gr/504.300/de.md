@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "504.300"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45510/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8485"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ d) der Bewilligung zur Behandlung betäubungsmittelabhängiger Personen mit Bet�
 2) SR 812.121
 3) SR 812.121
 
-1.01.2007
+1.01.2011
 
 1
 
@@ -74,9 +74,10 @@ Untersuchungsorgane
 
 Art. 3
 Der Kantonsarzt nimmt die Meldungen über Fälle von Betäubungsmittelmissbrauch entgegen (Art. 15 Abs. 1 BetMG 1)) und berät das Sanitätsdepartement bei der Anordnung von Massnahmen.
-Art. 4
-Für die Beschlagnahme, Sicherstellung und Aufbewahrung von Betäubungsmitteln im Rahmen einer Strafverfolgung im Sinne von Artikel 66
-ff. der Strafprozessordnung 2) sind die Untersuchungsrichter bzw. die Organe der Kantonspolizei zuständig.
+Art. 4 2)
+Die Zuständigkeit für die Beschlagnahme, Sicherstellung und Aufbewahrung von Betäubungsmitteln im Rahmen einer Strafverfolgung
+richtet sich nach den Bestimmungen der Strafprozessordnung 3) und der
+kantonalen Einführungsgesetzgebung.
 
 II.
 Befreiung von
@@ -97,20 +98,25 @@ Art. 6
 1
 Für alle Betäubungsmittelverschreibungen sind spezielle Betäubungsmittel-Rezeptblöcke zu verwenden, welche beim Sanitätsdepartement zu
 beziehen sind.
-2
-Verlust oder Diebstahl von Rezeptformularen sind dem Sanitätsdepartement unter Angabe der Rezeptnummer unverzüglich zu melden.
-3
-Betäubungsmittelrezepte sind 10 Jahre lang aufzubewahren.
 1) SR 812.121
-2) BR 350.000
+2) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
+
+Verordnungen im Zusammenhang mit dem Inkrafttreten der Strafprozessordnung und des kantonalen Einführungsgesetzes Artikel 2 Ziffer 5, AGS 2010,
+KA 4805; am 1. Januar 2011 in Kraft getreten
+3) SR 312.0
 
 2
 
-1.01.2007
+1.01.2011
 
 Vollziehungsverordnung zum BG über die Betäubungsmittel
 
 504.300
+
+Verlust oder Diebstahl von Rezeptformularen sind dem Sanitätsdepartement unter Angabe der Rezeptnummer unverzüglich zu melden.
+3
+Betäubungsmittelrezepte sind 10 Jahre lang aufzubewahren.
+2
 
 Art. 7
 1
@@ -142,22 +148,21 @@ Selbstdispensierende Ärzte, Zahnärzte, Tierärzte, die verantwortlichen Lagerk
 Apotheker von öffentlichen Apotheken und die verantwortlichen Leiter
 von Privatapotheken in Spitälern, Kliniken, Sanatorien und Pflegeheimen
 haben für sämtliche Betäubungsmittel eine laufende Lagerkontrolle zu
-führen. Der am 1. Juli jedes Jahres festgestellte Bestand an Betäubungsmitteln ist innert Monatsfrist dem Sanitätsdepartement auf besonderem
-Formular zu melden.
-
-1) SR 812.121
+führen. Der am 1. Juli jedes Jahres festgestellte Bestand an Betäubungs1) SR 812.121
 2) SR 210
 3) BR 210.100, Art. 85a ff.
 
-1.01.2007
+1.01.2011
 
 3
 
 504.300
 
-Kontrollorgane
-
 Vollziehungsverordnung zum BG über die Betäubungsmittel
+mitteln ist innert Monatsfrist dem Sanitätsdepartement auf besonderem
+Formular zu melden.
+
+Kontrollorgane
 
 Art. 11
 Das Sanitätsdepartement bezeichnet die zur Kontrolle im Sinne der Artikel 16–18 BetMG 1) befugten Organe und erteilt die nötigen Instruktionen.
@@ -167,60 +172,70 @@ Gebühren
 
 Strafbestimmungen
 
-Bestehende
-Bewilligungen
-
 Gebühren, Strafen 2)
 
 Art. 12
 Für die Bewilligung, für besondere Verfügungen und Kontrollen werden
 Gebühren nach der Gebührenordnung des Sanitätsdepartementes 3) erhoben.
-Art. 13
+Art. 13 4)
 1
-Übertretungen der Artikel 6, 7, 9 und 10 werden mit Haft oder Busse bestraft.
+Übertretungen der Artikel 6, 7, 9 und 10 werden vom Amt mit Busse
+bestraft. Das Verfahren richtet sich nach den Bestimmungen über das
+Strafverfahren vor Verwaltungsbehörden.
 2
 Die Zuständigkeit und das Verfahren bei Widerhandlungen gegen das
-BetMG 4), die bundesrätliche oder die grossrätliche Vollziehungsverordnung richten sich nach den Bestimmungen des Gesetzes über die Strafrechtspflege. 5)
-Art.
-
-14 6)
-
-IV.
-
-Schlussbestimmungen
-
-Art. 15
-Die bei Inkrafttreten dieser Verordnung bestehenden Bewilligungen können erneuert und dem BetMG 7) angepasst werden.
+BetMG 5) oder die bundesrätliche Vollziehungsverordnung 6) richten sich
+nach den Bestimmungen der Strafprozessordnung 7) und des kantonalen
+Einführungsgesetzes 8).
 
 1) SR 812.121
 2) Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher
 
 Verordnungen im Zusammenhang mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5017; am 1. Januar 2007 in Kraft getreten.
 3) BR 500.100
-4) SR 812.121
-5) BR 350.000
-6) Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5017; am 1. Januar 2007 in Kraft getreten.
-7) SR 812.121
+4) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
+Verordnungen im Zusammenhang mit dem Inkrafttreten der Strafprozessordnung und des kantonalen Einführungsgesetzes Artikel 2 Ziffer 5, AGS 2010,
+KA 4805; am 1. Januar 2011 in Kraft getreten
+5) SR 812.121
+6) SR 812.121.1
+7) SR 312.0
+8) BR 350.100
 
 4
 
-1.01.2007
+1.01.2011
 
 Vollziehungsverordnung zum BG über die Betäubungsmittel
 
+Art.
+
+14 1)
+
+IV.
+
+Schlussbestimmungen
+
 504.300
 
+Art. 15
+Die bei Inkrafttreten dieser Verordnung bestehenden Bewilligungen kön- Bestehende
+Bewilligungen
+nen erneuert und dem BetMG 2) angepasst werden.
 Art. 16
 Diese Vollziehungsverordnung wird nach der Genehmigung durch den Inkrafttreten,
-Bundesrat 1) von der Regierung in Kraft gesetzt. 2) Auf diesen Zeitpunkt Aufhebung
+Bundesrat 3) von der Regierung in Kraft gesetzt. 4) Auf diesen Zeitpunkt Aufhebung
 bisheriger
 wird die grossrätliche Vollziehungsverordnung zum BetMG vom 24. No- Verordnung
-vember 1952 3) aufgehoben.
+5)
+vember 1952 aufgehoben.
 
-1) Vom Bundesrat genehmigt am 27. November 1980
-2) Mit RB vom 29. Dezember 1980 auf den 1. Februar 1981 in Kraft gesetzt
-3) aRB 862
+1)
 
-1.01.2007
+Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrätlicher Verordnungen im Zusammenhang mit dem Erlass des Verwaltungsrechtspflegegesetzes; AGS 2006, KA 2006_5017; am 1. Januar 2007 in Kraft getreten.
+2) SR 812.121
+3) Vom Bundesrat genehmigt am 27. November 1980
+4) Mit RB vom 29. Dezember 1980 auf den 1. Februar 1981 in Kraft gesetzt
+5) aRB 862
+1.01.2011
 
 5
