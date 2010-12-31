@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "326"
 title: "Reglement für das Kriminalistische Institut des Kantons Zürich"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/122959/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/122962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22142"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Fachleuten und Vertretern interessierter Amtsstellen bis auf höchstens
 elf Mitglieder ergänzen.5
 4 . . .6
 
-1. 10. 08 - 62
+1. 1. 11 - 71
 
 1
 
@@ -67,7 +67,7 @@ Direktion der Justiz und des Innern angefochten werden.4
 
 C. Teilnahme an den Kursen
 9. Zur Teilnahme an den Kursen des Institutes sind berechtigt:
-a.2 die zürcherischen Staats-, Jugend-, Oberstaats- und Jugendstaatsanwälte sowie die von der Direktion der Justiz und des Innern
+a.2 die zürcherischen Staats-, Jugend-, Oberstaats- und Oberjugendanwälte7 sowie die von der Direktion der Justiz und des Innern
 bezeichneten Funktionäre des Strafvollzuges,
 b.5 die von der Sicherheitsdirektion und den Polizeidepartementen
 der Städte Zürich und Winterthur bezeichneten Funktionäre ihrer
@@ -107,8 +107,10 @@ Kraft seit 1. Oktober 2008.
 Kraft seit 1. Oktober 2008.
 6 Aufgehoben durch RRB vom 13. August 2008 (OS 63, 476; ABl 2008, 1419).
 In Kraft seit 1. Oktober 2008.
+7 Fassung gemäss RRB vom 3. November 2010 (OS 65, 788; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
-1. 10. 08 - 62
+1. 1. 11 - 71
 
 3
