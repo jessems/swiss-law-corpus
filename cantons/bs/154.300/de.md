@@ -3,15 +3,15 @@ jurisdiction: "BS"
 number: "154.300"
 title: "Verordnung betreffend Richterentschädigungen"
 lang: "de"
-version: "2008-11-30"
-source: "https://www.lexfind.ch/tolv/14497/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/14498/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3467"
 format: "pdf"
 ---
 
-Richterentschädigungen: V
-
 154.300
+
+Richterentschädigungen: V
 
 Verordnung betreffend Richterentschädigungen
 Vom 6. Februar 1973
@@ -19,77 +19,100 @@ Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 82 Abs. 2
 des Gesetzes betreffend Wahl und Organisation der Gerichte und der
 richterlichen Beamtungen vom 27. Juni 1895, in der Fassung vom
 14. Dezember 1972, erlässt im Einvernehmen mit dem Appellationsgericht folgende Verordnung betreffend die Richterentschädigungen:
-§ 1.1) Die Richterbesoldungen werden wie folgt festgesetzt:
-1. Appellationsgericht:
+§ 1. 1) Die Richterbesoldungen werden einheitlich für ordentliche
+Richterinnen und Richter sowie für Ersatzrichterinnen und Ersatzrichter wie folgt festgesetzt:
 unselbständig selbständig
 erwerbend
 erwerbend
-a) ordentliche Richter:
-Jahresentschädigung . . . . . . . . . . . . . . Fr. 6600.–
-Fr. 8200.–
-Sitzungsgeld pro halbtägige Sitzung . . Fr. 220.–
-Fr. 280.–
-b) Ersatzrichter:
-Sitzungsgeld pro halbtägige Sitzung . . Fr. 220.–
-Fr. 280.–
-Vergütung für Aktenstudium pro Sitzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 220.–
-Fr. 280.–
+1. Appellationsgericht:
+1.1. Sitzungsgeld pro halbtägige Sitzung
+1.2. Vergütung für Aktenstudium pro
+halbtägige Sitzung . . . . . . . . . . . . . .
 2. Zivilgericht:
-a) ordentliche Richter:
-Jahresentschädigung . . . . . . . . . . . . . . Fr. 3300.–
-Fr. 4200.–
-Sitzungsgeld pro halbtägige Sitzung . . Fr. 130.–
-Fr. 170.–
-b) Ersatzrichter:
-Sitzungsgeld pro halbtägige Sitzung . . Fr. 130.–
-Fr. 170.–
-Vergütung für Aktenstudium pro Sitzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 170.–
-Fr. 220.–
-3. Gericht für Strafsachen:
-a) ordentliche Richter:
-Jahresentschädigung . . . . . . . . . . . . . . Fr. 1110.–
-Fr. 1400.–
-Sitzungsgeld pro halbtägige Sitzung . . Fr. 130.–
-Fr. 170.–
-b) Ersatzrichter:
-Sitzungsgeld pro halbtägige Sitzung . . Fr. 130.–
-Fr. 170.–
-4. Gewerbliche Schiedsgerichte:
-Richter: Sitzungsgeld pro Sitzung . . . . . . Fr. 130.–
-Fr. 170.–
+2.1. Sitzungsgeld pro halbtägige Sitzung
+2.2. Vergütung für Aktenstudium pro
+halbtägige Sitzung . . . . . . . . . . . . . .
+3. Strafgericht:
+3.1. Sitzungsgeld pro halbtägige Sitzung
+3.2. Vergütung für halbtägiges Aktenstudium . . . . . . . . . . . . . . . . . . . . . . . . . .
+4. Arbeitsgericht:
+4.1. Sitzungsgeld pro halbtägige Sitzung
+4.2. Vergütung für halbtägiges Aktenstudium . . . . . . . . . . . . . . . . . . . . . . . . . .
 5. Sozialversicherungsgericht:
-a) ordentliche Richter:
-Jahresentschädigung . . . . . . . . . . . . . . Fr. 3300.–
-Fr. 4200.–
-Sitzungsgeld pro halbtägige Sitzung . . Fr. 130.–
-Fr. 170.–
-b) Ersatzrichter:
-Sitzungsgeld pro halbtägige Sitzung . . Fr. 130.–
-Fr. 170.–
-Vergütung für Aktenstudium pro Sitzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 170.–
-Fr. 220.–
+5.1. Sitzungsgeld pro halbtägige Sitzung
+5.2. Vergütung für Aktenstudium pro
+halbtägige Sitzung . . . . . . . . . . . . . .
+
+CHF 330
+
+CHF 420
+
+CHF 330
+
+CHF 420
+
+CHF 210
+
+CHF 260
+
+CHF 210
+
+CHF 260
+
+CHF 210
+
+CHF 260
+
+CHF 210
+
+CHF 260
+
+CHF 210
+
+CHF 260
+
+CHF 210
+
+CHF 260
+
+CHF 210
+
+CHF 260
+
+CHF 210
+
+CHF 260
+
+2
+Beim Strafgericht sowie beim Arbeitsgericht bestimmt die Verfahrensleitung, welcher Zeitaufwand für das Aktenstudium einer Sitzung
+jeweils erforderlich war. Der für das Aktenstudium zu entschädigende
+Zeitaufwand soll in der Regel die Verhandlungsdauer nicht übersteigen.
 
 1)
 
-§ 1: Abs. 1 Ziff. 1–3 in der Fassung des RRB vom 26. 6. 2001 (wirksam seit 1. 7.
-2001); Abs. 1 Ziff. 4 in der Fassung des RRB vom 11. 3. 2002 (wirksam seit 1. 7.
-2003); Abs. 1 Ziff. 5 beigefügt durch RRB vom 11. 3. 2002 (wirksam seit 1. 4.
-2002); Abs. 2 beigefügt durch RRB vom 25. 11. 2008 (wirksam seit 30. 11. 2008).
+§ 1 in der Fassung des RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
 
 1
-1. 1. 2009 81
+1. 1. 2011 86
 
 154.300
 
 Gerichte / Staatsanwaltschaft / Strafverfolgungsbehörden
 
+§ 2.2) Für die Mitwirkung an Zirkulationsentscheiden des Appellationsgerichts werden pro Fall Entschädigungen von CHF 220 für unselbständig erwerbende Richterinnern und Richter sowie von CHF 280
+für selbständig erwerbende Richterinnen und Richter ausbezahlt.
+§ 3.3) Für ausserordentlich umfangreiche oder komplexe Vorbereitungen kann die vorsitzende Präsidentin bzw. der vorsitzende Präsident
+des jeweiligen Gerichts ausnahmsweise eine zusätzliche einmalige Entschädigung festsetzen. Für die Bemessung ist der Aufwand massgebend.
 2
-
-Für ausserordentlich umfangreiche oder komplexe Vorbereitungen
-kann die vorsitzende Präsidentin bzw. der vorsitzende Präsident des jeweiligen Gerichts ausnahmsweise eine zusätzliche einmalige Entschädigung festsetzen. Für die Bemessung ist der Aufwand massgebend.
-§ 2. Für Plenarsitzungen erhalten die zugezogenen Ersatzrichter ein
-Sitzungsgeld in halber Höhe der vorgenannten Ansätze.
+Für ausserordentlich geringe oder unkomplizierte Vorbereitungen
+setzt die vorsitzende Präsidentin bzw. der vorsitzende Präsident des jeweiligen Gerichts die Entschädigung für die Vorbereitung fest.
 Diese Verordnung ist zu publizieren; sie tritt sofort in Kraft und
 Wirksamkeit.
 
+2)
+3)
+
 2
+
+§ 2 in der Fassung des RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
+§ 3 eingefügt durch RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
