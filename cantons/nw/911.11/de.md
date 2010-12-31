@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "911.11"
 title: "Vollziehungsverordnung zum Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/63116/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63118/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12010"
 format: "pdf"
 ---
 
 911.11 Vollziehungsverordnung zum Gesetz über das Polizeiwesen
-(Polizeiverordnung)
+(Polizeiverordnung, PolV) 21
 vom 28. Oktober 1987 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 100 des Gesetzes vom 26. April 1987 über das
@@ -384,16 +384,17 @@ b) Kriminalpolizei und Staatsschutz
 1 Die Kriminalpolizei ist zuständig für die präventiven und repressiven Massnahmen zur Bekämpfung von strafbaren
 Handlungen im Kantonsgebiet, und sie besorgt auf Anordnung des Polizeikommandos auch Aufgaben des
 Staatsschutzes.
-2 Der Kriminalpolizei und dem Staatsschutz obligen insbesondere:
+2 Der Kriminalpolizei und dem Staatsschutz obliegen insbesondere:
 
 1.
 
 die erkennungsdienstliche Behandlung von Personen;
 
-2.
+2. 21
 
 die Personen- und Sachfahndung im Zusammenhang mit strafbaren Handlungen nach Massgabe der
-Strafprozessordnung 3 und der Polizeigesetzgebung, unter Vorbehalt von § 14 Absatz 3 Ziffern 6 und 7;
+Schweizerischen Strafprozessordnung (StPO) 22 und der Polizeigesetzgebung, unter Vorbehalt von § 14 Absatz 3
+Ziffern 6 und 7;
 
 3.
 
@@ -414,9 +415,7 @@ der Transportdienst;
 7.
 
 die weiteren ihr vom Polizeikommando übertragenen Aufgaben.
-
-3 Die Kriminalpolizei arbeitet eng mit den andern Dienstabteilungen und mit dem Verhöramt beziehungsweise dem
-Jugendanwalt zusammen.
+3 Die Kriminalpolizei arbeitet eng mit den andern Dienstabteilungen und der Staatsanwaltschaft zusammen. 21
 
 § 14
 
@@ -488,8 +487,8 @@ Wartung des polizeieigenen Fahrzeug- und Bootsparkes;
 
 die weiteren ihr vom Polizeikommando übertragenen Aufgaben.
 
-4 Die Verkehrs- und Sicherheitspolizei arbeitet eng mit den anderen Dienstabteilungen und mit dem Verhöramt
-beziehungsweise dem Jugendanwalt zusammen.
+4 Die Verkehrs- und Sicherheitspolizei arbeitet eng mit den andern Dienstabteilungen und der Staatsanwaltschaft
+zusammen. 21
 
 § 15
 
@@ -572,6 +571,7 @@ Bildung;
 3.
 
 einer Sportprüfung.
+
 2 Die Bewerber können in zusätzlichen Tests geprüft werden.
 
 § 20
@@ -580,9 +580,9 @@ Aufnahme
 
 Der Regierungsrat verfügt auf Antrag der Polizeidirektion die Aufnahme als Polizeianwärter und setzt die Besoldung
 während der Ausbildungszeit fest.
-Ausbildung 18
-
 § 21
+
+Ausbildung 18
 
 1 Polizeianwärterinnen und Polizeianwärter werden an der Polizeischule zu Polizistinnen und Polizisten ausgebildet.
 2 Das Polizeikommando bestimmt:
@@ -606,12 +606,11 @@ Praktischer Einsatz
 
 Beim praktischen Einsatz bei der Kantonspolizei untersteht der Polizeianwärter den gleichen Dienstvorschriften wie der
 Polizeibeamte.
-Auflösung des Dienstverhältnisses 18
-
 § 23
 
-1 Während der Ausbildung kann das Dienstverhältnis beidseitig gemäss Art. 56 des Personalgesetzes 6 aufgelöst
+Auflösung des Dienstverhältnisses 18
 
+1 Während der Ausbildung kann das Dienstverhältnis beidseitig gemäss Art. 56 des Personalgesetzes 6 aufgelöst
 werden.
 2 Das Nichtbestehen der Berufsprüfung gilt als wesentlicher Kündigungsgrund im Sinne von Art. 59 des
 Personalgesetzes.
@@ -671,9 +670,9 @@ Der Polizeikommandant nimmt die Zuteilung zu einer Dienstabteilung vor.
 Offene Stellen
 
 1 Die im Polizeikorps offenen Stellen werden korpsintern zur freien Bewerbung ausgeschrieben.
+
 2 Das Polizeikommando weist die Stellen zu, soweit sie mit Dienstgraden gemäss § 7 Abs. 1 Ziff. 5 bis 8 zu besetzen
 sind.
-
 3 Mit höheren Dienstgraden zu besetzende Stellen teilt der Regierungsrat zu unter Vorbehalt der Wahlrechte des
 Landrates.
 
@@ -717,8 +716,8 @@ polizeilichen Aufgaben zu befassen.
 2 Jeder Polizeibeamte hat auch unabhängig von dem ihm zugeteilten Aufgabenbereich tätig zu werden, wenn er eine
 strafbare Handlung verhindern kann oder wenn ihm eine begangene Straftat bekannt wird.
 3 Die Polizeibeamten haben ihre Tätigkeit nach den Grundsätzen polizeilichen Handelns und nach den Vorschriften
-über die Massnahmen der Polizei auszurichten, wie sie im Polizeigesetz und in der Strafprozessordnung umschrieben
-sind.
+über die Massnahmen der Polizei auszurichten, wie sie im Polizeigesetz, der StPO 22 und der
+Jugendstrafprozessordnung (JStPO) 23 umschrieben sind. 21
 
 § 30
 
@@ -748,10 +747,9 @@ Strafverfahren vor ausländischen Behörden.
 § 32
 
 Arbeitszeit
+
 1. allgemein
-
 1 Die Mindestarbeitszeit der Polizeibeamten richtet sich stundenmässig nach der Beamtengesetzgebung.
-
 2 Das Polizeikommando setzt für die Polizeibeamten in Dienstplänen die Arbeitszeit sowie den Pikett- und
 Bereitschaftsdienst fest.
 3 Überzeitarbeit ist, soweit sie nicht kompensiert wird, nach den vom Regierungsrat festgesetzten Ansätzen zu
@@ -892,14 +890,13 @@ Gesamtbeurteilung zu enthalten; der Bericht ist dem Betroffenen in einem Gesprä
 4 Zeigt die Qualifikation eines Polizeibeamten Mängel auf, die der Aufgabenerfüllung entgegenlaufen, trifft der
 Polizeikommandant die notwendigen Massnahmen.
 5 Gestützt auf die Qualifikationen und den Stellenplan (Organigramm) erstellt das Polizeikommando individuelle
-Laufbahnplanungen; die Polizeibeamten sind anzuhören.
 
+Laufbahnplanungen; die Polizeibeamten sind anzuhören.
 § 48
 
 Stellenplan
 
 1 Der Stellenplan ist ein verbindlicher Richtplan über den gesamten Mannschaftsbestand, die Personalzuteilung an die
-
 einzelnen Dienstabteilungen und Dienststellen und die für die einzelnen Funktionen vorgesehenen Dienstgrade.
 2 Der Stellenplan wird vom Regierungsrat im Dienstreglement festgesetzt, wobei er sich an die Zahl der geschaffenen
 Stellen zu halten hat.
@@ -970,14 +967,13 @@ durch einen Vorgesetzten oder einen Mitarbeiter beim Polizeikommandanten Dienstb
 2 Gemeinsame Beschwerden mehrerer Polizeibeamten sind nicht zulässig.
 3 Dienstbeschwerden gegen den Polizeikommandanten sind bei der Polizeidirektion einzureichen.
 4 Der Polizeikommandant beziehungsweise die Polizeidirektion klärt den Sachverhalt ab und verfügt die nötigen
-Massnahmen.
 
+Massnahmen.
 § 57
 
 2. persönliche Aussprache
 
 1 Vor der Einreichung einer Dienstbeschwerde hat eine persönliche Aussprache mit dem Beschwerdegegner
-
 stattzufinden, um die mündlich oder schriftlich nachzusuchen ist.
 2 Der Beschwerdegegner ist verpflichtet, dem Gesuch um eine persönliche Aussprache so rasch als möglich zu
 entsprechen.
@@ -1044,17 +1040,14 @@ und ausreichend zu motorisieren.
 3 Der Einsatz der Hilfsmittel ist im Dienstreglement zu ordnen.
 
 7.
-
-Beförderung
-
 § 64
 
+Beförderung
 Voraussetzungen
 
 1 Die Beförderung ist eine Anerkennung für gutes dienstliches Verhalten und gute berufliche Leistung; Dienstjahre
 allein bilden keinen Grund zur Beförderung.
 2 Die Beförderungsmöglichkeit richtet sich nach dem Stellenplan gemäss § 48.
-
 3 Weitere Voraussetzungen für eine Beförderung sind:
 
 1.
@@ -1151,7 +1144,6 @@ und der mitgeführten Gegenstände zu verlangen.
 Unbegleiteter Transport
 
 1 Mit der Bahn beförderte Personen werden in der Zelle des Gepäckwagens eingeschlossen.
-
 2 Dem Personal werden der Transportgutschein, der Transportbefehl und die mitzuführenden Gegenstände
 übergeben.
 
@@ -1232,19 +1224,21 @@ Entschädigung an Dritte
 1 Erleidet eine Privatperson bei aufgeforderter oder freiwilliger Hilfeleistung bei Polizeiaktionen einen Schaden, den sie
 nicht selbst verschuldet hat, leistet der Kanton Schadenersatz.
 2 Der Kanton hat eine entsprechende Versicherung (Unfall und die Folgen der Haftpflicht) abzuschliessen.
-3 Die Aussetzung einer Belohnung für Angaben, die zur Ermittlung oder Festnahme eines Straftäters führen, richtet
-sich nach § 59 Absatz 3 der Strafprozessordnung 3 .
+3 … 21
 
 § 80
 
 Haftpflichtversicherung bei Gefahrenabwehr durch Private
 
 Bewilligungsinhaber für die gewerbsmässige Ausübung einer Tätigkeit gemäss Art. 31 Absatz 1 des Polizeigesetzes 2
-haben eine Haftpflichtversicherung nachzuweisen, deren Deckungssumme je Schadenfall mindestens Fr. 2'000’000.beträgt.
+haben eine Haftpflichtversicherung nachzuweisen, deren Deckungssumme je Schadenfall mindestens Fr. 2'000’000.–
+beträgt.
 V.
-§ 81
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+§ 81
+
 Anpassung bisherigen Rechts
 1. Beamtenverordnung
 
@@ -1343,3 +1337,15 @@ NG 912.4
 20
 
 NG 165.114
+
+21
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+22
+
+SR 312.0
+
+23
+
+SR 312.1
