@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.3"
 title: "Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den Kantonsrat"
 lang: "de"
-version: "2005-03-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/141.3/versions/2928/show_as_json"
+version: "2011-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/141.3/versions/2929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19785"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss über die Behandlung von Oberaufsichtsbeschwerden durch den Kantonsrat
 
-Vom 24. Februar 2005 (Stand 5. März 2005)
+Vom 24. Februar 2005 (Stand 1. Januar 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>4</sup> Aufsichtsbeschwerden gegenüber dem Verwaltungsgericht als Gesamtheit beurteilt der Kantonsrat unter vorgängiger Prüfung durch die Justizprüfungskommission auf deren Bericht und Antrag hin.
 
-<sup>5</sup> Aufsichtsbeschwerden gegen einzelne Mitglieder der Gerichte (inkl. Obergericht) sowie der gerichtlichen Behörden wie Untersuchungsrichteramt, Staatsanwaltschaft usw. werden vom Kantonsrat nicht entgegengenommen, sondern sind der Justizkommission des Obergerichtes zur Erledigung zuzuweisen.
+<sup>5</sup> Aufsichtsbeschwerden gegen einzelne Mitglieder der Gerichte (inkl.Obergericht) sowie der gerichtlichen Behörden wie Staatsanwaltschaft usw. werden vom Kantonsrat nicht entgegen genommen, sondern sind der Beschwerdeabteilung des Obergerichtes zur Erledigung zuzuweisen. \*
 
 <sup>6</sup> Aufsichtsbeschwerden gegenüber dem Obergericht als Gesamtheit beurteilt der Kantonsrat unter vorgängiger Prüfung durch die Justizprüfungskommission auf deren Bericht und Antrag hin.
 
@@ -56,12 +56,14 @@ GS 28, 317
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 24.02.2005 | 05.03.2005 | Erlass | Erstfassung | GS 28, 317 |
+| 26.08.2010 | 01.01.2011 | Ziff. 1 Abs. 5 | geändert | GS 30, 619 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.02.2005 | 05.03.2005 | Erstfassung | GS 28, 317 |
+| Ziff. 1 Abs. 5 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 619 |
 
 [^1]: BGS 111.1
 [^2]: BGS 141.1
