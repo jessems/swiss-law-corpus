@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/445/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/893/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Berufs- und Weiterbildung
 
 (GBW)
 
-Vom 06.03.2007 (Stand 01.01.2008)
+Vom 06.03.2007 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -570,7 +570,7 @@ beschliesst:
 
 ###### § 68 Strafverfolgung
 
-<sup>1</sup> Für die Verfolgung der strafbaren Handlungen gemäss Berufsbildungsgesetz ist das Gesetz über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^8] anwendbar.
+<sup>1</sup> Für die Verfolgung der strafbaren Handlungen gemäss Berufsbildungsgesetz gelten die Vorschriften des Strafprozessrechts. \*
 
 # 10. Schluss- und Übergangsbestimmungen
 
@@ -620,7 +620,7 @@ i.V. Ommerli
 
 *Ablauf der Referendumsfrist: 16. Juli 2007*
 
-*Inkrafttreten: 1. Januar 2008*[^9]
+*Inkrafttreten: 1. Januar 2008*[^8]
 
 2007 S. 289
 
@@ -634,6 +634,7 @@ i.V. Ommerli
 | 26.06.2007 | 01.01.2008 | § 49 Abs. 7 | eingefügt | 2007 S. 332 |
 | 26.06.2007 | 01.01.2008 | § 50 Abs. 2 | geändert | 2007 S. 333 |
 | 26.06.2007 | 01.01.2008 | § 69 Abs. 1 | geändert | 2007 S. 333 |
+| 16.03.2010 | 01.01.2011 | § 68 Abs. 1 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -644,6 +645,7 @@ i.V. Ommerli
 | § 49 Abs. 6 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 332 |
 | § 49 Abs. 7 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 332 |
 | § 50 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 68 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 69 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
 
 [^1]: SR 412.10
@@ -653,5 +655,4 @@ i.V. Ommerli
 [^5]: SAR 405.110
 [^6]: SAR 411.210
 [^7]: SAR 331.210
-[^8]: SAR 251.100
-[^9]: RRB vom 7. November 2007
+[^8]: RRB vom 7. November 2007
