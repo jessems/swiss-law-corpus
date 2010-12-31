@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.10"
 title: "Loi sur l'emploi et l'assurance-chômage"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/62126/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11742"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'emploi et l'assurance-chômage (LEmpl)
 
 Etat au
 er
-1 août 2008
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 8, 13, 26, 27 et 34 de la Constitution de la République et
@@ -56,7 +56,9 @@ octobre 19892);
 b) loi fédérale permettant d'étendre le champ d'application de la convention
 collective de travail, du 28 septembre 19563);
 c) articles 335d à 335g et articles 359 à 360f du code des obligations (CO)4);
-FO 2004 No 42
+o
+
+FO 2004 N 42
 1)
 RSN 101
 2)
@@ -156,14 +158,13 @@ professionnelles intéressées.
 4
 
 Il peut recourir à d'autres structures ou organismes publics ou privés.
-
-Service de l'emploi Art. 4
-
 1
 
 Le service de l’emploi est chargé de la mise en oeuvre des mesures
 relevant de la politique de l'emploi, sous réserve des attributions d'autres
 services.
+
+Service de l'emploi Art. 4
 
 2
 
@@ -198,7 +199,6 @@ Il exerce les pouvoirs dévolus aux offices cantonaux de l'emploi et aux
 autorités cantonales du marché du travail en vertu de l'OLE et de l'OLCP. Il est
 également l'autorité cantonale compétente au sens de la législation sur les
 travailleurs détachés.
-
 4
 
 Le Conseil d'Etat fixe les compétences respectives des entités rattachées au
@@ -280,8 +280,7 @@ pouvoirs publics.
 
 Commission
 Art. 11 1Conformément à l'article 360b CO, le Conseil d'Etat désigne une
-tripartite chargée
-commission tripartite chargée d'observer le marché du travail et de proposer
+tripartite chargée commission tripartite chargée d'observer le marché du travail et de proposer
 de l'observation du
 marché du travail les mesures appropriées pour lutter contre les situations de sous-enchère dans
 
@@ -347,14 +346,8 @@ ou de contrôle du marché de l'emploi.
 CHAPITRE 4
 Politique de l'emploi
 Section 1: Dialogue et partenariat social
-Encouragement du Art. 16
-partenariat social
-
-1
-
-Le Conseil d'Etat soutient le dialogue et la concertation entre les
-partenaires sociaux.
-
+Encouragement du Art. 16 1Le Conseil d'Etat soutient le dialogue et la concertation entre les
+partenariat social partenaires sociaux.
 2
 
 Il les encourage en particulier à conclure des conventions collectives
@@ -413,15 +406,10 @@ de charges.
 
 Section 2: Employeurs et bailleurs de services
 Conditions de
-Art. 21
-travail et de salaire
+Art. 21 1Les employeurs appliquent des conditions de travail et de salaire
+travail et de salaire conformes aux usages de la profession et de la région et veillent ainsi à ne pas
 
-1
-
-Les employeurs appliquent des conditions de travail et de salaire
-conformes aux usages de la profession et de la région et veillent ainsi à ne pas
 provoquer de sous-enchère.
-
 2
 
 Ils fixent les conditions de travail et de salaire de façon à exclure toute
@@ -845,68 +833,57 @@ dénomination impropre afin d'éluder les dispositions légales pertinentes
 (faux indépendants);
 f) l'emploi de travailleurs non déclarés aux autorités fiscales ou qui ne
 déclarent pas leur salaire à ces autorités.
-Contrôles
-
-Art. 51 1Le service de l'emploi effectue les contrôles nécessaires et constate
-les infractions en relation avec le travail illicite.
 
 11
 
 813.10
+Contrôles
+
+Art. 5116) 1Le service de l'emploi effectue les contrôles nécessaires et
+constate les infractions en relation avec le travail illicite.
 2
 
 Il collabore avec d'autres autorités compétentes en matière de travail illicite, y
 compris celles de la Confédération.
 3
 
-Il peut, au besoin, se faire assister par les polices cantonale ou communales.
+Il peut, au besoin, se faire assister par la police neuchâteloise.
 
 Collaborateurs du
 service de l'emploi
 chargés des
 contrôles
 
-Art. 52 1Dans l'exercice de leurs fonctions, les collaborateurs du service de
+Art. 5217) 1Dans l'exercice de leurs fonctions, les collaborateurs du service de
 l'emploi chargés du contrôle au sens de l'article 51 ont qualité d'agents de la
-police judiciaire au sens du code de procédure pénale neuchâtelois.
+police judiciaire.
 2
 
-Dans l'accomplissement de leurs tâches, ils peuvent procéder à toutes
-investigations et opérations que les agents de la police judiciaire sont habilités
-à effectuer en vertu du code de procédure pénale neuchâtelois. Ils peuvent
-notamment:
-a) obtenir les renseignements et documents nécessaires auprès de toutes
-autorités, administrations, sociétés ou personnes physiques qui les
-détiennent;
-b) avoir accès aux locaux de travail, ateliers et chantiers;
-c) exiger des personnes interpellées qu'elles justifient de leur identité, permis
-de séjour ou permis de travail;
-d) demander toutes justifications de nature à établir l'affiliation et le paiement
-auprès des assurances sociales.
+Abrogé
+
 3
 
-Ils constatent les infractions dans les formes prévues par le code de
-procédure pénale neuchâtelois.
-Dénonciation et
-transaction
+Abrogé
 
-Art. 53 1En dérogation à l'article 6 du code de procédure pénale neuchâtelois,
-les infractions en lien avec le travail illicite constatées par d'autres services de
-l'administration ou d'autres institutions compétentes sont communiquées au
-service de l'emploi lorsqu'elles peuvent révéler d'autres formes de travail
-illicite.
+Communication et
+dénonciation
+
+Art. 5318) 1Les infractions en lien avec le travail illicite constatées par d'autres
+services de l'administration ou d'autres institutions compétentes sont
+communiquées au service de l'emploi lorsqu'elles peuvent révéler d'autres
+formes de travail illicite.
 2
 
 Le service de l'emploi examine si d'autres formes de travail illicite doivent être
 poursuivies et effectue au besoin les actes d'enquête nécessaires.
 3
 
-Il dénonce les infractions constatées au ministère public selon les formes
-prévues par le code de procédure pénale neuchâtelois.
+Il dénonce les infractions constatées au ministère public.
+
 4
 
-Lorsque les conditions sont réalisées, les collaborateurs du service de l'emploi
-chargés du contrôle peuvent passer transaction avec les contrevenants.
+Abrogé
+
 Collaboration avec Art. 54 1Le service de l'emploi communique les dénonciations qu'il adresse
 les instances
 au ministère public aux instances concernées par les faits constatés.
@@ -931,17 +908,12 @@ Les instances que le service de l'emploi a avisées informent celui-ci au moins
 
 Les instances judiciaires communiquent au service de l'emploi les décisions
 qu'elles rendent en matière de travail illicite.
-
-12
-
-813.10
 Collaboration avec Art. 55 1L'Etat collabore dans le cadre des activités de lutte contre le travail
 les commissions
 illicite avec les commissions paritaires créées conformément à une convention
 paritaires
 
 collective de travail.
-
 2
 
 Il veille notamment à assurer la coordination entre les activités de contrôle des
@@ -950,6 +922,22 @@ commissions paritaires et celles du service de l'emploi.
 
 Il accorde une carte de légitimation aux personnes chargées du contrôle par
 les commissions paritaires.
+
+16)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+18)
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+17)
+
+12
+
+813.10
 4
 
 Sous réserve de dispositions impératives de la législation, le Conseil d'Etat
@@ -974,10 +962,10 @@ est alors informée du résultat de ces contrôles.
 
 Base de données
 
-Art. 57 1Le service de l'emploi tient un registre des dénonciations reçues
-conformément à l'article 53, des contrôles effectués, des transactions passées
-ainsi que des infractions et des personnes dénoncées au ministère public. Il y
-enregistre également les jugements prononcés par les instances judiciaires.
+Art. 5719) 1Le service de l'emploi tient un registre des dénonciations reçues
+conformément à l'article 53, des contrôles effectués ainsi que des infractions et
+des personnes dénoncées au ministère public. Il y enregistre également les
+jugements prononcés par les instances judiciaires.
 2
 
 Les dénonciations reçues d'autres sources que celles prévues à l'article 53 ne
@@ -1012,10 +1000,6 @@ pays tiers
 Art. 60 1Le service des étrangers gère les contingents attribués au canton par
 la Confédération conformément à l'OLE pour le recrutement de ressortissants
 de pays tiers.
-
-13
-
-813.10
 2
 
 Dans ce cadre, il veille à ce que les employeurs puissent disposer des
@@ -1027,6 +1011,15 @@ conformes aux usages de la profession et de la région.
 Il s'appuie au besoin sur les avis de la commission d'experts prévue à l'article
 14. Il peut également consulter les commissions paritaires constituées ou
 d'autres autorités compétentes en matière de marché du travail.
+19)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+13
+
+813.10
 Procédure
 
 Art. 61 1Le Conseil d’Etat détermine les autorités compétentes en vertu de
@@ -1052,7 +1045,7 @@ sont prioritairement couvertes par les contributions prévues par les législati
 fédérales.
 
 Exécution de la
-Art. 6316) 1La participation financière du canton prévue par la LACI à
+Art. 6320) 1La participation financière du canton prévue par la LACI à
 LACI et des
 l'exécution, aux mesures et, cas échéant, aux indemnités de l'assurancemesures
 chômage, ainsi que les dépenses entraînées par les mesures cantonales
@@ -1092,14 +1085,6 @@ Communes
 
 Art. 66 1Les communes supportent les coûts relatifs à l'exploitation de leurs
 offices communaux du travail.
-
-16)
-
-14
-
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-
-813.10
 2
 
 Les encouragements visés à l'article 8, alinéa 2, peuvent prendre la forme de
@@ -1113,6 +1098,15 @@ d'Etat détermine le financement des commissions qu'il a nommées en
 application de la présente loi ainsi que le mode d'indemnisation de leurs
 membres.
 
+20)
+
+14
+
+er
+
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+
+813.10
 Commissions
 paritaires
 
@@ -1171,37 +1165,40 @@ Voies de droit en
 matière
 d'assurancechômage
 
-Art. 7317) 1Sous réserve des dérogations prévues par la LACI, les décisions
+Art. 7321) 1Sous réserve des dérogations prévues par la LACI, les décisions
 en matière d'assurance-chômage rendues par le service de l'emploi, la
 CCNAC et les autres caisses de chômage peuvent faire l'objet d'une
 opposition écrite dans les 30 jours dès leur notification.
-17)
-
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 28 mai 2008 (FO 2008 N° 29)
-
-15
-
-813.10
 2
 
 Les décisions sur opposition peuvent faire l'objet d'un recours dans les 30
-jours dès leur notification auprès du Tribunal administratif.
+jours dès leur notification auprès du Tribunal cantonal.
 3
 
 Les décisions contre lesquelles la voie de l'opposition n'est pas ouverte
 peuvent faire l'objet d'un recours dans les 30 jours dès leur notification auprès
-du Tribunal administratif; il en est de même pour les décisions incidentes.
+du Tribunal cantonal; il en est de même pour les décisions incidentes.
+
+21)
+
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 28 mai 2008 (FO 2008 N° 29) et
+er
+L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+15
+
+813.10
 4
 
 La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du
-27 juin 197918), s'appliquent pour le surplus.
+27 juin 197922), s'appliquent pour le surplus.
 Voies de droit
 dans les autres
 domaines
 
-Art. 7419) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
+Art. 7423) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
 que les décisions du service des migrations, peuvent faire l'objet d'un recours
-auprès du département, puis auprès du Tribunal administratif.
+auprès du département, puis auprès du Tribunal cantonal.
 2
 
 La procédure en matière de mesures cantonales d'intégration professionnelle
@@ -1216,7 +1213,7 @@ Dispositions pénales
 Dispositions
 pénales
 
-Art. 7520) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
+Art. 7524) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
 violation des dispositions de la présente loi,
 a) étant astreint à donner des renseignements ou à produire des documents,
 en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
@@ -1247,54 +1244,38 @@ représentant de ses obligations envers les personnes chargées du contrôle du
 marché de l'emploi ou pour faire cesser l'empêchement répond
 personnellement de cette infraction.
 
-18)
+CHAPITRE 8
+Dispositions finales
+Art. 76 à 7725)
+22)
 
 RSN 152.130
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
-20)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
+24)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-19)
+25)
+er
+Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+23)
 
 16
 
 813.10
-CHAPITRE 8
-Dispositions finales
-Modification de
-lois
-a) loi sur la
-procédure et la
-juridiction
-administratives
-
-Art. 76 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197921), est modifiée comme suit:
-Art. 31, let. c
-Abrogé
-
-b) loi d'introduction Art. 77 La loi d'introduction de la loi fédérale sur le travail dans l'industrie,
-de la loi
-l'artisanat et le commerce, du 22 février 196622), est modifiée comme suit:
-fédérale sur le
-travail dans
-Art. 4
-l'industrie,
-l'artisanat et le
-Abrogé
-commerce
 Abrogation
 
 Art. 78 Sont abrogés:
-a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199623);
+a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199626);
 b) le décret concernant le contrôle du marché cantonal de l'emploi, du
-24 octobre 200024);
-c) la loi concernant les contrats collectifs de travail, du 17 mai 193925);
+24 octobre 200027);
+c) la loi concernant les contrats collectifs de travail, du 17 mai 193928);
 d) le décret concernant le financement des mesures de crise destinées à lutter
 contre le chômage et à apporter un soutien aux personnes physiques
-victimes du chômage, du 25 mars 199226);
+victimes du chômage, du 25 mars 199229);
 e) le décret chargeant le Conseil d'Etat d'exécuter les dispositions de la loi
 fédérale permettant d'étendre le champ d'application de la convention
-collective de travail du 28 septembre 1956, du 15 avril 196927).
+collective de travail du 28 septembre 1956, du 15 avril 196930).
 
 Référendum et
 entrée en vigueur
@@ -1316,21 +1297,17 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 30 août 2004.
 L'entrée en vigueur est fixée avec effet au 1er septembre 2004.
 
-21)
-
-RSN 152.130
-RSN 811.10
-23)
-FO 1996 N° 75
-24)
-FO 2000 N° 84
-25)
-RLN I 734
 26)
+
+FO 1996 N° 75
+FO 2000 N° 84
+28)
+RLN I 734
+29)
 RLN XVI 394
-27)
+30)
 RLN IV 251
-22)
+27)
 
 17
 
@@ -1354,49 +1331,49 @@ Section 3:
 18
 
 But
-But .......................................................................
+But ......................................................................
 Organisation et autorités
-Conseil d'Etat .......................................................
-Département ........................................................
-Service de l'emploi ...............................................
-Service des étrangers ..........................................
-Caisse cantonale neuchâteloise d'assurancechômage ..............................................................
-Communes ...........................................................
+Conseil d'Etat ......................................................
+Département .......................................................
+Service de l'emploi ..............................................
+Service des étrangers .........................................
+Caisse cantonale neuchâteloise d'assurancechômage .............................................................
+Communes .........................................................
 Répartition des compétences entre les
-communes ...........................................................
+communes ..........................................................
 Office cantonal de conciliation en matière de
-conflits du travail ..................................................
+conflits du travail .................................................
 Commissions
-Conseil de l'emploi ...............................................
+Conseil de l'emploi ..............................................
 Commission tripartite chargée de l'observation
 du marché du travail ............................................
 Commission tripartite de l'assurance-chômage
-Commissions techniques .....................................
-Commission d'experts ..........................................
-Commissions paritaires ........................................
+Commissions techniques ....................................
+Commission d'experts .........................................
+Commissions paritaires .......................................
 Politique de l'emploi
 Dialogue et partenariat social
 Encouragement du partenariat social ..................
 Lien entre conventions collectives et législation
-publique ...............................................................
+publique ..............................................................
 Extension des conventions collectives et
-adoption de contrats-types ...................................
+adoption de contrats-types ..................................
 Contrôles liés à l'extension ..................................
 Délégation de tâches aux partenaires sociaux ....
 Employeurs et bailleurs de services
-Conditions de travail et de salaire ........................
+Conditions de travail et de salaire .......................
 Licenciements collectifs et importants .................
 Participation à l'observation du marché de
-l'emploi .................................................................
-Contribution au placement public .........................
+l'emploi ................................................................
+Contribution au placement public ........................
 Participation aux mesures de réinsertion .............
 Contribution à la lutte contre le travail illicite ........
 Priorité à la main-d'œuvre résidente ....................
-Sociétés de location de services ..........................
+Sociétés de location de services .........................
 Observation du marché de l'emploi
-Observation en général ........................................
+Observation en général .......................................
 Orientation du placement et des mesures
-actives ..................................................................
+actives .................................................................
 Salaires et conditions de travail ...........................
 Répertoire des conventions collectives et des
 
@@ -1451,33 +1428,33 @@ Section 10
 
 CHAPITRE 5
 
-contrats-types ......................................................
+contrats-types .....................................................
 
 32
 
 Placement public
 Placement
-a) en général.........................................................
+a) en général ........................................................
 b) à l'égard des demandeurs d'emploi .................
-c) à l'égard des employeurs .................................
+c) à l'égard des employeurs ................................
 
 33
 34
 35
 
 Assurance-chômage
-Accès aux prestations ..........................................
-Exécution .............................................................
-Organismes ..........................................................
+Accès aux prestations .........................................
+Exécution ............................................................
+Organismes ........................................................
 
 36
 37
 38
 
 Mesures du marché du travail
-Organisation .........................................................
-Délégation ............................................................
-Contrôles et qualité ..............................................
+Organisation ........................................................
+Délégation ...........................................................
+Contrôles et qualité .............................................
 
 39
 40
@@ -1485,13 +1462,13 @@ Contrôles et qualité ..............................................
 
 Mesures cantonales d'intégration
 professionnelle
-Définition ..............................................................
-Enumération des mesures ...................................
-Projets-pilotes ......................................................
-Conditions ............................................................
-Registre ...............................................................
+Définition .............................................................
+Enumération des mesures ..................................
+Projets-pilotes .....................................................
+Conditions ...........................................................
+Registre ..............................................................
 Echange d'informations .......................................
-Autres dispositions applicables ............................
+Autres dispositions applicables ...........................
 
 42
 43
@@ -1509,24 +1486,24 @@ Exercice de la surveillance ..................................
 
 Lutte contre le travail illicite
 Prévention et lutte contre le travail illicite .............
-Contrôles .............................................................
+Contrôles ............................................................
 Collaborateurs du service de l'emploi chargés
 des contrôles .......................................................
 Dénonciation et transaction .................................
 Collaboration avec les instances judiciaires et
-les autres instances compétentes ........................
+les autres instances compétentes .......................
 Collaboration avec les commissions paritaires ....
 Collaboration avec la commission tripartite
 chargée de l'observation du marché du travail ....
-Base de données .................................................
+Base de données ................................................
 Main-d'œuvre étrangère
-Principes ..............................................................
+Principes .............................................................
 Ressortissants de l'Union européenne et de
-l'AELE ..................................................................
-Ressortissants de pays tiers ................................
-Procédure ............................................................
+l'AELE .................................................................
+Ressortissants de pays tiers ...............................
+Procédure ...........................................................
 Financement
-Contributions fédérales ........................................
+Contributions fédérales .......................................
 Exécution de la LACI et des mesures cantonales
 d'intégration professionnelle
 a) répartition entre l'Etat et les communes ..........
@@ -1550,15 +1527,15 @@ a) répartition entre l'Etat et les communes ..........
 19
 
 813.10
-b) part de l'Etat .....................................................
+b) part de l'Etat ....................................................
 c) part des communes .........................................
-Communes ...........................................................
-Commissions nommées par le Conseil d'Etat ......
-Commissions paritaires ........................................
-Emoluments .........................................................
-Frais de contrôle ..................................................
-Budget de l'Etat ....................................................
-Subventions .........................................................
+Communes .........................................................
+Commissions nommées par le Conseil d'Etat .....
+Commissions paritaires .......................................
+Emoluments ........................................................
+Frais de contrôle .................................................
+Budget de l'Etat ...................................................
+Subventions ........................................................
 
 CHAPITRE 6
 
@@ -1573,18 +1550,15 @@ Voies de droit dans les autres domaines .............
 74
 
 Dispositions pénales
-Dispositions pénales ............................................
+Dispositions pénales ...........................................
 
 75
 
 Dispositions finales
 Modification de lois ..............................................
-a) loi sur la procédure et la juridiction
-administratives ................................................
-b) loi d'introduction de la loi fédérale sur le
-travail dans l'industrie, l'artisanat et le
-commerce .......................................................
-Abrogation ...........................................................
+Abrogé ................................................................
+Abrogé ................................................................
+Abrogation ..........................................................
 Référendum et entrée en vigueur ........................
 
 20
