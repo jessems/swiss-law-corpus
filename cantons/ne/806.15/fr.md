@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/55390/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ consommation et des affaires vétérinaires (SCAV)
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -36,36 +36,19 @@ vu la loi d'introduction sur la législation fédérale sur la protection des an
 du 26 mars 19847);
 vu le règlement concernant la police sanitaire des animaux, du 31 mars 19998);
 vu la loi sur la taxe et la police des chiens, du 11 février 19979);
+vu l'ordonnance sur les émoluments de vérification et de contrôle en
+métrologie (Ordonnance sur les émoluments de vérification, OEmV), du 23
+novembre 200510);
+vu la loi fédérale sur la concurrence déloyale (LCD), du 19 décembre 198611);
+vu l'ordonnance sur l'indication des prix (OIP), du 11 décembre 197812);
+vu la loi sur la police du commerce (LPCom), du 30 septembre 199113);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
 Tarif horaire
 
-Article premier10) Les prestations des collaborateurs sont fixées selon le tarif
+Article premier14) Les prestations des collaborateurs sont fixées selon le tarif
 suivant:
-–
-–
-–
-–
-
-chimiste cantonal, vétérinaire cantonal et leurs adjoints
-vétérinaire officiel et collaborateurs scientifiques
-inspecteurs, contrôleurs et autres collaborateurs
-vérificateurs en métrologie
-
-Fr.
-Fr.
-Fr.
-
-180.– / heure
-170.– / heure
-110.– / heure
-
-selon l'ordonnance
-sur les émoluments
-de vérification, du
-23 novembre 2005
-
 o
 
 FO 2007 N 8
@@ -88,14 +71,41 @@ RSN 916.421
 9)
 RSN 636.20
 10)
+RS 941.298.1
+11)
+RS 241
+12)
+RS 942.211
+13)
+RSN 941.01
+14)
 Teneur selon A du 22 avril 2009 (FO 2009 N° 16)
 
 1
 
 806.15
-Emoluments
+–
+–
+–
+–
 
-Art. 211) Le service de la consommation et des affaires vétérinaires (SCAV)
+Émoluments
+
+chimiste cantonal, vétérinaire cantonal et leurs adjoints
+vétérinaire officiel et collaborateurs scientifiques
+inspecteurs, contrôleurs et autres collaborateurs
+vérificateurs en métrologie
+
+180.– / heure
+170.– / heure
+110.– / heure
+
+selon l'ordonnance
+sur les émoluments
+de vérification, du
+23 novembre 2005
+
+Art. 215) Le service de la consommation et des affaires vétérinaires (SCAV)
 perçoit les émoluments suivants:
 1.
 
@@ -119,6 +129,8 @@ selon les tarifs pour le contrôle officiel
 
 1.3
 
+selon arrêté spécial
+
 des denrées alimentaires de
 l’Association des chimistes cantonaux
 de Suisse et selon le tarif spécial pour
@@ -139,13 +151,13 @@ maximum 4000 francs par inspection
 Fr.
 Fr.
 
-30.–
-1.– / km
-
 Autorisations
 – autorisation d'exploitation d'un abattoir
 
 Fr. 300.– à 1000.–
+
+30.–
+1.– / km
 
 2.
 
@@ -173,28 +185,18 @@ Fr.
 2.2.
 
 Autorisations:
-– autorisation pour l'affouragement de déchets
-au bétail
 – autorisation de pratiquer l'insémination
 artificielle
 – autorisation pour pareur d'onglons
 – renouvellement annuel
-– autorisation d'organiser une exposition ou un
-marché de bétail
-– autorisation de pratiquer la transhumance
-– autorisation d'exploitation d'un centre
-collecteur de sous-produits animaux
-– autres autorisations
 
-11)
+15)
 
 2
 
-selon arrêté spécial
-
 Fr.
-
-150.–
+Fr.
+Fr.
 
 Fr.
 Fr.
@@ -204,23 +206,19 @@ Fr.
 60.–
 20.–
 
-Fr.
-Fr.
-
-60.– à 200.–
-100.–
-
-Fr.
-Fr.
-
-300.– à 600.–
-60.– à 200.–
-
-Teneur selon A du 18 avril 2007 (FO 2007 N° 30) et A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon A du 18 avril 2007 (FO 2007 N° 30), A du 22 février 2010 (FO 2010 N° 8) avec
 er
-avec effet rétroactif au 1 janvier 2010
+effet rétroactif au 1 janvier 2010 et A du 17 novembre 2010 (FO 2010 N° 46) avec effet au
+er
+1 janvier 2011
 
 806.15
+– autorisation d'organiser une exposition ou un
+marché de bétail
+– autorisation de pratiquer la transhumance
+– autorisation d'exploitation d'un centre
+collecteur de sous-produits animaux
+– autres autorisations
 2.3.
 
 Elimination de sous-produits animaux:
@@ -242,6 +240,18 @@ animaux
 l'expérimentation animale
 
 Fr.
+Fr.
+
+60.– à 200.–
+100.–
+
+Fr.
+Fr.
+
+300.– à 600.–
+60.– à 200.–
+
+Fr.
 
 400.– / tonne
 
@@ -258,6 +268,8 @@ SCAV VD
 3.4
 
 3.5.
+
+4.
 
 Rédaction d'une décision administrative:
 – frais d'enquête et de traitement
@@ -295,14 +307,6 @@ Animaux trouvés:
 – frais administratifs
 – frais de déplacement
 – émolument téléphonique
-
-4.
-
-Vérifications métrologiques
-
-4.1.
-
-Émoluments de vérification
 
 tarif spécial
 
@@ -351,13 +355,14 @@ Fr.
 1.– / km
 Fr.
 2,30 / minute
-selon l'ordonnance sur les
-émoluments de vérification,
-du 23 novembre 2005
+
+Vérifications métrologiques
 
 3
 
 806.15
+Émoluments de vérification
+
 4.2.
 4.2.1.
 
@@ -371,29 +376,29 @@ grande capacité fait référence pour l'application
 du tarif):
 – jusqu'à 5 kg
 Fr.
-12.– plus de 5 kg jusqu'à 20 kg
+14.– plus de 5 kg jusqu'à 20 kg
 Fr.
-15.– plus de 20 kg jusqu'à 50 kg
+17.– plus de 20 kg jusqu'à 50 kg
 Fr.
-25.– plus de 50 kg jusqu'à 100 kg
+28.– plus de 50 kg jusqu'à 100 kg
 Fr.
-30.– plus de 100 kg jusqu'à 200 kg
+33.– plus de 100 kg jusqu'à 200 kg
 Fr.
-40.– plus de 200 kg jusqu'à 500 kg
+50.– plus de 200 kg jusqu'à 500 kg
 Fr.
-50.– plus de 500 kg jusqu'à 1000 kg
+65.– plus de 500 kg jusqu'à 1000 kg
 Fr.
-75.– plus de 1000 kg jusqu'à 2000 kg
+90.– plus de 1000 kg jusqu'à 2000 kg
 Fr.
-90.– plus de 2000 kg jusqu'à 3000 kg
+110.– plus de 2000 kg jusqu'à 3000 kg
 Fr.
-110.– plus de 3000 kg
+140.– plus de 3000 kg
 selon le tarif horaire (art. 1)
 et pour chaque balance supplémentaire:
-– jusqu'à 200 kg
-6.– plus de 200 kg jusqu'à 1000 kg
-20.– plus de 1000 kg jusqu'à 3000 kg
-40.– plus de 3000 kg
+– jusqu'à 100 kg
+8.– plus de 100 kg jusqu'à 1000 kg
+40.– plus de 1000 kg jusqu'à 3000 kg
+70.– plus de 3000 kg
 selon le tarif horaire (art. 1)
 
 4.2.2.
@@ -404,36 +409,7 @@ lors du contrôle des stations essence:
 – par pistolet
 – pour une colonne 2 temps
 
-4.3.3
-
-50.5.18.-
-
-Fr.
-Fr.
-Fr.
-
-50.20.45.-
-
-selon le tarif METAS
-
-4.3.4.
-
-Pour l'utilisation de la jauge étalon de 2000 litres:
-– par vérification
-Fr.
-120.– pour son déplacement
-selon le tarif horaire (art. 1)
-
-4.3.5.
-
-Pour l'utilisation de la jauge étalon de 60 litres:
-– par vérification
-
-4.3.6.
-
-4.3.7
-
-4
+4.2.3
 
 Pour le déplacement, le transport du matériel et
 l'emploi des gaz de référence et d'étalonnage
@@ -450,11 +426,43 @@ Fr.
 Fr.
 Fr.
 
+55.6.20.-
+
+Fr.
+Fr.
+Fr.
+
+55.25.45.-
+
+selon le tarif METAS
+
+4.2.4.
+
+Pour l'utilisation de la jauge étalon de 2000 litres:
+– par vérification
+Fr.
+150.– pour son déplacement
+selon le tarif horaire (art. 1)
+
+4.2.5.
+
+Pour l'utilisation de la jauge étalon de 60 litres:
+– par vérification
+
+4.2.6.
+
+4
+
+selon l'ordonnance sur les
+émoluments de vérification,
+du 23 novembre 2005
+
+4.1.
+
 Pour tous autres travaux, instruments et
 matériels nécessaires à la vérification:
 a. travaux
-b. frais de déplacement
-Certificats de vérification et de contrôle
+b. frais de déplacement (véhicule léger)
 
 Fr.
 
@@ -463,11 +471,22 @@ Fr.
 selon le tarif horaire (art. 1)
 Fr.
 1.– / km
+
+806.15
+c. frais de déplacement (véhicule lourd)
+
+Fr.
+
+3.– / km
+
+4.2.7
+
+Certificats de vérification et de contrôle
+
 Fr.
 
 60.-
 
-806.15
 5.
 
 Police des chiens
@@ -585,8 +604,6 @@ Autorisations:
 médecin-vétérinaire
 – autorisation de pratiquer en qualité d'assistant
 avec diplôme étranger non reconnu équivalent
-– autorisation de pratiquer en qualité de
-professionnel paravétérinaire
 
 Fr.
 
@@ -596,13 +613,11 @@ Fr.
 
 150.–
 
-Fr.
-
-100.– à 300.–
-
 5
 
 806.15
+– autorisation de pratiquer en qualité de
+professionnel paravétérinaire
 – prolongation ou renouvellement d'une
 autorisation de pratiquer
 – autorisation de pratiquer plus de deux ans en
@@ -613,6 +628,8 @@ vétérinaire
 pharmacie privée de vétérinaire
 – autorisation de remise de médicaments
 vétérinaires à des apiculteurs
+
+100.– à 300.–
 
 Fr.
 
@@ -632,13 +649,13 @@ Fr.
 
 100.– à 300.–
 
-7.4.
-
-Blocs d'ordonnances vétérinaires:
-
 Fr.
 
 15.– la pièce
+
+7.4.
+
+Blocs d'ordonnances vétérinaires:
 
 8.
 
@@ -684,6 +701,8 @@ Fr.
 8.3.
 
 6
+
+Fr.
 
 8.4.
 
@@ -759,24 +778,42 @@ selon tarif spécial
 10.
 
 Divers mandats pour tiers
+
+806.15
 – frais d'analyse
+
+– frais d'expertise
+– frais administratifs
+– frais de déplacement
+
+Réductions
 
 selon les tarifs pour le contrôle officiel des
 denrées alimentaires de l’Association des
 chimistes cantonaux de Suisse et selon le
 tarif spécial pour les analyses vétérinaires
 
-806.15
-– frais d'expertise
-– frais administratifs
-– frais de déplacement
-Réductions
-
 selon le tarif horaire (art. 1)
 Fr.
 30.–
 Fr.
 1.– / km
+
+11.
+
+Contrôle de l'indication des prix
+
+11.1.
+
+Contrôles ayant donné lieu à contestation,
+prestations
+spéciales et autres contrôles qui ne sont pas
+effectués d'office et qui occasionnent un
+surcroît de travail dépassant le cadre des
+contrôles ordinaires
+
+selon chiffre
+1.2
 
 Art. 3 Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon les
 règles suivantes:
@@ -795,11 +832,11 @@ en vigueur
 Sont abrogées les dispositions légales suivantes:
 
 - l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
-cantonal, du 22 janvier 200312);
+cantonal, du 22 janvier 200316);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire
-cantonal, du 12 novembre 200313);
+cantonal, du 12 novembre 200317);
 - le règlement concernant l'office de vérification en métrologie, du 23
-décembre 199814).
+décembre 199818).
 Entrée en vigueur
 
 Art. 5
@@ -813,12 +850,12 @@ Le présent arrêté entre en vigueur le 1er janvier 2007.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-12)
+16)
 
 FO 2003 N° 8
 FO 2003 N° 88
-14)
+18)
 FO 1999 N° 1
-13)
+17)
 
 7
