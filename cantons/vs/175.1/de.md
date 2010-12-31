@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/98113/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/98114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "pdf"
 ---
@@ -99,16 +99,19 @@ o) der Entscheid von Massnahmen in eventuellen Notfällen für die Versorgung mi
 
 2. Abschnitt: Organe
 1. Unterabschnitt: Urversammlung
-Art. 72
+Art. 7 1
 Ordentliche Einberufung
 1
 Jedes Jahr finden zwei Urversammlungen statt, eine vor dem 20. Dezember
-für die Globalgenehmigung des Voranschlags und eine vor dem 30. Juni für
-die Genehmigung der Rechnung.
+1
+
+Fassung gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1. Febr.
+2006 (GS/VS 2006, 3 und 206)
 
 175.1
--32
-
+-3für die Globalgenehmigung des Voranschlags und eine vor dem 30. Juni für
+die Genehmigung der Rechnung.
+2
 Im Falle der Ablehnung des Voranschlags oder der Rechnung werden diese
 an den Gemeinderat zur erneuten Prüfung zurückgewiesen. Eine zweite Urversammlung muss innert 60 Tagen anberaumt werden, um sich erneut auszusprechen. Bei einer zweiten Ablehnung entscheidet der Staatsrat innert 60
 Tagen.
@@ -230,13 +233,13 @@ Für die in Artikel 68 des vorliegenden Gesetzes sowie in andern im kommunalen O
 obligatorisch.
 8
 Das kommunale Organisationsreglement kann auch vorsehen, dass Vorschläge zur Reglementsänderung, die der Urversammlung unterbreitet werden, fünf Tage vor der Versammlung bei der Gemeindekanzlei hinterlegt werden müssen.
-Art. 172
+Art. 17
 Unveräusserliche Befugnisse
 1
 Die Urversammlung berät und beschliesst:
 a) die Annahme und die Abänderung aller kommunalen Reglemente, mit
 Ausnahme jener von rein interner Tragweite;
-b) die Annahme des Voranschlags und der Rechnung;
+b) die Annahme des Voranschlags und der Rechnung; 2
 c) den Beschluss einer neuen nichtgebundenen Ausgabe, deren Betrag höher
 ist als 5% der Bruttoeinnahmen des letzten Verwaltungsjahres, mindestens
 aber 10'000 Franken beträgt;
@@ -252,11 +255,15 @@ f) die Gewährung von Darlehen, Bürgschaften und analogen Garantien zu
 Lasten der Gemeinde, deren Betrag 5% der Bruttoeinnahmen des letzten
 Verwaltungsjahres übersteigt;
 g) den Verkauf, Tausch, die Teilung von Immobilien, die Gewährung von
-beschränkten dinglichen Rechten, die Vermietung von Gütern, die Veräusserung von Kapitalien, deren Wert 5% der Bruttoeinnahmen des letzten
-Verwaltungsjahres übersteigt;
+beschränkten dinglichen Rechten, die Vermietung von Gütern, die Veräus2
+
+Fassung gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1. Febr.
+2006 (GS/VS 2006, 3 und 206)
 
 175.1
--6h) die Fusion oder Trennung von Gemeinden und die kommunalen Grenzbereinigungen, unter Vorbehalt der Befugnisse des Grossen Rates;
+-6serung von Kapitalien, deren Wert 5% der Bruttoeinnahmen des letzten
+Verwaltungsjahres übersteigt;
+h) die Fusion oder Trennung von Gemeinden und die kommunalen Grenzbereinigungen, unter Vorbehalt der Befugnisse des Grossen Rates;
 i) den Beitritt zu einem Gemeindeverband und die Übertragung öffentlicher
 Aufgaben an gemischtwirtschaftliche oder private Organisationen;
 j) die Verleihung oder die Übertragung von Wasserkraftkonzessionen;
@@ -298,10 +305,10 @@ c) von 5’001 bis 10’000 Einwohner: 45 Mitglieder;
 d) ab 10’001 Einwohner: 60 Mitglieder.
 2
 Das kommunale Organisationsreglement kann die Zahl der Mitglieder des
-Generalrats frei zwischen 20 und 80 festlegen.
 
 175.1
--7Art. 22
+-7Generalrats frei zwischen 20 und 80 festlegen.
+Art. 22
 Einberufung
 1
 Der Generalrat kann sich nur versammeln, wenn er gesetzesgemäss einberufen worden ist. Er versammelt sich wenigstens zwei Mal pro Jahr für die Annahme des Voranschlages und der Rechnung.
@@ -371,13 +378,13 @@ a) die zweckmässige Verwendung der veranschlagten Kredite;
 b) die Nachtragskredite.
 2
 Die Kommission erstattet dem Generalrat anlässlich der Budget- und Rechnungsversammlungen sowie der zur Gewährung von Nachtragskrediten einberufenen Versammlungen Bericht.
-Art. 312
+Art. 31
 Befugnisse
 1
 Der Generalrat hat die gleichen Befugnisse, die vom Artikel 17 des vorliegenden Gesetzes und durch die Spezialgesetzgebung der Urversammlung übertragen werden.
 2
 Er ist überdies für die Genehmigung des Steuerkoeffizienten und der Nachtragskredite zuständig, sofern diese letzteren die in der budgetierten Rubrik
-vorgesehene Ausgabe um 10% übersteigen.
+vorgesehene Ausgabe um 10% übersteigen. 3
 3
 Das kommunale Organisationsreglement kann die rubrikweise Abstimmung
 über den Voranschlag vorsehen, mit Ausnahme der gebundenen Ausgaben.
@@ -394,12 +401,17 @@ wenigstens zwei Mitunterzeichnern unterstützt werden. Der Vorschlag muss
 den Anforderungen entsprechen, welche das Initiativrecht auf Gemeindeebene
 regeln. Im Falle der Annahme durch den Generalrat verpflichtet die Motion
 den Gemeinderat, die entsprechenden reglementarischen Vorschläge zu unterbreiten.
-2
-Überdies kann jedes Mitglied des Generalrats den Gemeinderat über seine
-Verwaltung befragen und Postulate einreichen. Werden diese letzteren vom
+3
+
+Fassung gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1. Febr.
+2006 (GS/VS 2006, 3 und 206)
 
 175.1
--9Generalrat angenommen, verpflichten sie den Gemeinderat, eine bestimmte
+-92
+
+Überdies kann jedes Mitglied des Generalrats den Gemeinderat über seine
+Verwaltung befragen und Postulate einreichen. Werden diese letzteren vom
+Generalrat angenommen, verpflichten sie den Gemeinderat, eine bestimmte
 Frage zu prüfen und einen Bericht mit Schlussfolgerungen zu erstatten.
 
 3. Unterabschnitt: Gemeinderat
@@ -415,7 +427,7 @@ Art. 34
 Anzahl Mitglieder
 Der Gemeinderat besteht aus mindestens drei und höchstens 15 Mitgliedern,
 wobei diese Zahl immer ungerade sein muss.
-Art. 352
+Art. 35
 Befugnisse
 1
 Die Befugnisse des Gemeinderats werden in den von der Gesetzgebung bestimmten Grenzen ausgeübt.
@@ -424,11 +436,11 @@ Sie betreffen namentlich:
 a) die Verwaltung der öffentlichen Dienste;
 b) die Verwaltung des Gemeindevermögens, diejenige des öffentlichen
 Eigentums und der für die öffentlichen Dienste bestimmten
-Vermögenswerte;
 c) die
+Vermögenswerte;
 Ernennung der Beamten und der Angestellten der Gemeinde, die Festsetzung ihres Dienstverhältnisses und die Ausübung der Disziplinargewalt;
 d) die Ausarbeitung des Voranschlags, die Finanzhaushaltführung und die
-Erstellung der Rechnung;
+Erstellung der Rechnung; 4
 e) die Führung der laufenden Geschäfte;
 f) die ihm durch das Gesetz direkt übertragenen Befugnisse.
 Art. 36
@@ -448,13 +460,17 @@ der anderen Ratsmitglieder ein.
 Weigert sich der Präsident, eine Einberufung vorzunehmen, müssen sich die
 Beteiligten an das mit der Aufsicht über die Gemeinden betraute Departement
 wenden. In diesem Fall können sie, ohne dessen Einverständnis, keine gültige
-Sitzung abhalten.
+4
+
+Fassung gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1. Febr.
+2006 (GS/VS 2006, 3 und 206)
+
+175.1
+- 10 Sitzung abhalten.
 4
 Ausser in Dringlichkeitsfällen wird der Gemeinderat wenigstens fünf Tage
 vor dem Sitzungsdatum einberufen. Zwischen wöchentlich wiederkehrenden
-
-175.1
-- 10 Sitzungen kann diese Frist drei Tage betragen. Durch einstimmigen Beschluss
+Sitzungen kann diese Frist drei Tage betragen. Durch einstimmigen Beschluss
 des Gemeinderats können diese Fristen herabgesetzt werden.
 Art. 38
 Tagesordnung
@@ -506,12 +522,12 @@ Befugnisse
 Der Präsident hat die ihm von Gesetzes wegen zugeteilten Befugnisse.
 2
 Er vertritt generell die Gemeinde und er hat das Aufsichts- und Kontrollrecht
-über alle Bereiche der Gemeindeverwaltung.
-3
-Er ist namentlich in folgenden Fällen zuständig:
 
 175.1
-- 11 a) er präsidiert den Gemeinderat und die Urversammlung;
+- 11 über alle Bereiche der Gemeindeverwaltung.
+3
+Er ist namentlich in folgenden Fällen zuständig:
+a) er präsidiert den Gemeinderat und die Urversammlung;
 b) er ordnet den Vollzug der Beschlüsse des Gemeinderats an;
 c) er bewirtschaftet die Post der Gemeinde;
 d) er überwacht die Redaktion und Führung des Protokolls;
@@ -553,14 +569,14 @@ hat keine verpflichtende Tragweite.
 Wenn es die Gesetzgebung nicht ausschliesst, können die kommunalen Organisationsreglemente die Delegation von Kompetenzen an Kommissionen
 vorsehen.
 
+175.1
+- 12 -
+
 6. Unterabschnitt: Revisionsinstanzen
 Art. 47
 Grundsatz
 Die Revisionsinstanzen sind diejenigen, die in Artikel 83 des vorliegenden
 Gesetzes vorgesehen sind.
-
-175.1
-- 12 -
 
 2. Kapitel: Burgergemeinden
 Art. 48
@@ -580,12 +596,12 @@ a) die Verleihung des Burgerrechts im Sinne der Gesetzgebung über das Burgerrec
 b) die Verleihung des Ehrenburgerrechts;
 c) die Nachführung des Verzeichnisses der Burger;
 d) die Verwaltung ihres Vermögens;
-e) die Erbringung von Dienstleistungen und die Entrichtung der von den Sp ezialgesetzen festgesetzten Beiträge ;
+e) die Erbringung von Dienstleistungen und die Entrichtung der von den Sp ezialgesetzen festgesetzten Beiträge;
 f) die Verwirklichung, im Rahmen ihrer Möglichkeiten, von Werken öffentlichen Nutzens.
 2
 Die Grundsätze der Verwaltung und Nutzung des Burgervermögens werden
 durch das Gesetz festgesetzt.
-Art. 502
+Art. 50
 Organisation
 1
 Die Organe der Burgergemeinden sind:
@@ -594,22 +610,26 @@ b) der Burgerrat, als Vollzugsorgan, von drei bis höchstens neun Mitgliedern,
 wobei diese Zahl immer ungerade ist.
 2
 Die Burgerversammlung tritt wenigstens einmal im Jahr zusammen. Die
-Genehmigung des Voranschlags und der Rechnung kann in der gleichen Versammlung erfolgen, die aber vor dem 31. März abgehalten werden muss.
+Genehmigung des Voranschlags und der Rechnung kann in der gleichen Versammlung erfolgen, die aber vor dem 31. März abgehalten werden muss.5
 Art. 51
 Fehlen eines Burgerrates
 1
 Sofern die Burgerversammlung keinen Burgerrat gewählt hat, wird die Burgergemeinde vom Rat der Einwohnergemeinde verwaltet.
 2
 In diesem Fall ernennt die Burgerversammlung zu Beginn der Verwaltungsperiode eine aus Burgern zusammengesetzte Kommission.
-Art. 521,3 Getrennter Burgerrat
+5
+
+Fassung gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1. Febr.
+2006 (GS/VS 2006, 3 und 206)
+
+175.1
+- 13 Art. 52 6 Getrennter Burgerrat
 Im Jahre der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai
 des Wahljahres, kann ein Fünftel der in Burgerangelegenheiten Stimmberechtigten bei der Gemeindekanzlei ein Begehren einreichen, welches die Bildung
 eines getrennten Burgerrates verlangt. Der Gemeinderat lässt die Stimmliste
 der Burger erstellen und bereitet gemäss der Gesetzgebung über die Wahlen
 und Abstimmungen die Abstimmung und die darauf folgenden Wahlen vor.
-
-175.1
-- 13 Art. 53
+Art. 53
 Fusion
 Zwei oder mehrere Burgergemeinden können fusionieren, selbst wenn die
 betreffenden Einwohnergemeinden nicht fusionieren.
@@ -617,11 +637,12 @@ Art. 54
 
 Mehrheit von Burgergemeinden auf dem Gebiet einer einzigen
 Einwohnergemeinde
-1
 Bestehen auf dem Gebiet einer einzigen Einwohnergemeinde zwei oder
 mehrere Burgergemeinden, so erfüllt jede Burgergemeinde bei der Einwohnergemeinde die Aufgaben und entrichtet die Beiträge, zu denen sie von Gesetzes wegen verpflichtet ist.
 2
 Bestehen zwei oder mehrere Einwohnergemeinden in einer einzigen Burgergemeinde, wird sinngemäss verfahren.
+1
+
 Art. 55
 Anzeige einer Fusion
 Liegt ein Projekt zur Fusion von Burgergemeinden ohne Fusion der betreffenden Einwohnergemeinden vor, benachrichtigen die Burgerräte davon unverzüglich die Einwohnerräte.
@@ -638,6 +659,14 @@ Das Burgervermögen, das vor der Organisation der Einwohnergemeinde dem
 öffentlichen Dienst zugeteilt war und das nachher in das Eigentum oder das
 Nutzungsrecht der Einwohnergemeinde überging, wird durch die Spezialgesetzgebung bestimmt.
 
+6
+
+Fassung gemäss Ziff. II der Änderung des Gesetzes über die politischen Rechte vom
+12. Dez. 2007. In Kraft seit dem 1. April 2008 (GS/VS 2008, 23 und 417)
+
+175.1
+- 14 -
+
 2. Titel: Politische Rechte
 1. Kapitel: Initiative
 Art. 59
@@ -651,10 +680,7 @@ Jedes Begehren um Einführung des Initiativrechtes muss vom Gemeinderat
 oder wenigstens von einem Zehntel der Stimmberechtigten eingereicht werden.
 2
 Stammt das Gesuch von den Bürgern, muss es schriftlich bei der Gemeindekanzlei eingereicht werden.
-
-175.1
-- 14 Art. 61
-Veröffentlichung des Begehrens und Abstimmung
+Art. 61 Veröffentlichung des Begehrens und Abstimmung
 1
 Das Begehren ist 20 Tage vor der Volksabstimmung durch öffentlichen Anschlag bekannt zu geben.
 2
@@ -687,7 +713,9 @@ Die Stimmfähigkeit der Unterzeichner muss vom Gemeindepräsidenten bescheinigt 
 Unterschriften überzeugen muss.
 3
 Die Initiative muss ein Komitee aus drei bis sieben Mitgliedern enthalten.
-Art. 65
+
+175.1
+- 15 Art. 65
 Rückzug
 1
 Die Initiative kann von der Mehrheit der Mitglieder des Initiativkomitees bis
@@ -706,10 +734,7 @@ angefochten werden.
 Im Falle der Genehmigung erstellt der Gemeinderat den Entwurf in dem von
 den Initianten angegebenen Sinne und unterbreitet der Urversammlung oder
 gegebenenfalls dem Generalrat das neue oder abgeänderte Reglement.
-
-175.1
-- 15 4
-
+4
 Genehmigt er dagegen die Initiative nicht, schlägt er der Urversammlung
 oder gegebenenfalls dem Generalrat, mit Angabe der Gründe, deren Verwerfung vor.
 5
@@ -720,7 +745,7 @@ Die zulässigen Initiativen müssen innert sechs Monaten nach Inkrafttreten des
 Zulässigkeitsentscheids gemäss Artikel 66 der Abstimmung unterbreitet werden.
 
 2. Kapitel: Referendum
-Art. 682
+Art. 68
 Obligatorisches Referendum
 1
 Dem geheimen Urnengang in der von der Gesetzgebung über die Wahlen
@@ -732,13 +757,20 @@ d) die Vormeinung zur Fusion, beziehungsweise zum Fusionsvertrag, oder
 Trennung von Gemeinden;
 e) die Abänderung des Namens und des Wappens der Gemeinden.
 2
-Das kommunale Organisationsreglement kann weitere in Artikel 17 vorgesehene Geschäfte dem obligatorischen Referendum unterstellen, mit Ausnahme des Voranschlags und der Rechnung.
+Das kommunale Organisationsreglement kann weitere in Artikel 17 vorgesehene Geschäfte dem obligatorischen Referendum unterstellen, mit Ausnahme des Voranschlags und der Rechnung. 7
 Art. 69
 Fakultatives Referendum
 1
 Unter Vorbehalt der Genehmigung des Voranschlags und der Rechnung
 unterliegen die anstelle der Urversammlung gefassten Beschlüsse des Generalrats dem fakultativen Referendum.
-2
+7
+
+Fassung gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1. Febr.
+2006 (GS/VS 2006, 3 und 206)
+
+175.1
+- 16 2
+
 Die dem Referendum unterworfenen Geschäfte sind durch öffentlichen Anschlag zu publizieren, gegebenenfalls mit Angabe der Referendumsfrist.
 3
 Das Referendumsbegehren kann nur Gegenstände betreffen, die vom Generalrat genehmigt worden sind.
@@ -757,10 +789,7 @@ Ein Fünftel der Stimmberechtigten der Gemeinde können verlangen, dass ein
 referendumsfähiger Beschluss in der von der Gesetzgebung über die Wahlen
 und Abstimmungen vorgesehenen Form der Volksabstimmung unterbreitet
 wird.
-
-175.1
-- 16 4
-
+4
 Die Gemeinden können diesen Ansatz durch das kommunale Organisationsreglement bis auf einen Zehntel der Stimmberechtigten herabsetzen.
 5
 Das Referendum muss in schriftlicher Form innert 60 Tagen, welche dem
@@ -797,7 +826,9 @@ Die Petition muss die Behörde, an die sie sich richtet, sowie die zur Entgegenn
 3
 Anonyme Petitionen oder solche mit ehrverletzenden Ausdrücken werden
 als unzulässig erklärt.
-Art. 73
+
+175.1
+- 17 Art. 73
 Behandlung
 1
 Die Behörde prüft die Petition unverzüglich und gibt ihr die als nötig erachtete Folge, es sei denn, sie müsse diese als unzulässig erklären.
@@ -816,9 +847,7 @@ Grundsätze der Finanzhaushaltsführung
 1
 Die Gemeindefinanzen müssen nach den Grundsätzen der Gesetzmässigkeit,
 der wirtschaftlichen und zweckmässigen Verwendung der öffentlichen Gelder,
-
-175.1
-- 17 des Finanzhaushaltsgleichgewichts auf Dauer, sowie der Verursacherfinanzierung geführt werden.
+des Finanzhaushaltsgleichgewichts auf Dauer, sowie der Verursacherfinanzierung geführt werden.
 2
 Die Führung des Finanzhaushalts umfasst das Rechnungswesen, die Bestimmungen über die finanzrechtlichen Zuständigkeiten, die Organisation des
 internen Kontrollsystems und die Rechnungsprüfung.
@@ -853,7 +882,10 @@ Kreditarten
 Ausgaben werden als Verpflichtungs- oder Voranschlagskredite beschlossen.
 2
 Ein Verpflichtungskredit wird beschlossen für Investitionen, für Investitionsbeiträge an Dritte, deren Wirkungen sich auf mehr als ein Jahr ausdehnen,
-sowie für die bedingten Verbindlichkeiten. Sobald sich ein Verpflichtungskredit als ungenügend erweist, muss von der zuständigen Behörde ein Zusatzkredit verlangt werden. Ein Verpflichtungskredit verfällt, sobald der Zweck
+sowie für die bedingten Verbindlichkeiten. Sobald sich ein Verpflichtungskredit als ungenügend erweist, muss von der zuständigen Behörde ein Zusatz-
+
+175.1
+- 18 kredit verlangt werden. Ein Verpflichtungskredit verfällt, sobald der Zweck
 erreicht oder gegenstandslos geworden ist.
 3
 Ein Voranschlagskredit ist jener, welcher von der zuständigen Behörde für
@@ -867,9 +899,7 @@ Die interne Kontrolle wird im Verhältnis zum Volumen der Einnahmen und
 Ausgaben organisiert. Sie wird unter der Verantwortung des Gemeinderats
 ausgeübt, der sich vergewissern muss, dass die bereitgestellten Verfahren eine
 zweckmässige Prüfung der Einnahmen und Ausgaben sicherstellen.
-
-175.1
-- 18 Art. 79
+Art. 79
 Finanzplanung
 1
 Der Gemeinderat erstellt für eine Dauer von mindestens vier Jahren eine
@@ -902,7 +932,10 @@ Grundsatz
 Die Rechnung ist jährlich durch einen oder mehrere besonders befähigte
 Revisoren zu prüfen.
 2
-Die Revisoren werden auf Vorschlag des Gemeinderates von der Urversammlung oder vom Generalrat für vier Jahre gewählt. Sie sind wieder wählbar.
+Die Revisoren werden auf Vorschlag des Gemeinderates von der Urversammlung oder vom Generalrat für vier Jahre gewählt. Sie sind wieder wähl-
+
+175.1
+- 19 bar.
 3
 Die Revisoren sind von den Gemeindebehörden unabhängig.
 4
@@ -917,10 +950,7 @@ Die Revisoren vergewissern sich namentlich über die Richtigkeit der Rechnung un
 2
 Die Revisoren kontrollieren die Bewertung von Beteiligungen an anderen
 öffentlichrechtlichen oder privatrechtlichen Gesellschaften, sowie von anderen Teilen des Finanzvermögens und ihren Ertrag.
-
-175.1
-- 19 3
-
+3
 Die Revisoren beurteilen die Verschuldung der Gemeinde und ihre Fähigkeit, den Verpflichtungen nachzukommen.
 Art. 85
 Revisionsbericht
@@ -952,6 +982,9 @@ g) die Veröffentlichung der Statistik der Gemeindefinanzen;
 h) die Vorschriften bezüglich der von der Aufsichtsbehörde zu treffenden
 Massnahmen, falls das Finanzgleichgewicht gefährdet ist oder Versäumnisse in der Führung der Buchhaltung auftreten.
 
+175.1
+- 20 -
+
 3. Kapitel: Amtspflichten
 Art. 87
 Grundsatz
@@ -962,9 +995,7 @@ ihrer Kommissionen haben ihre Aufgaben und Pflichten gewissenhaft zu erfüllen.
 Das Reglement des Generalrats oder ein internes Reglement des Gemeinderates können Sanktionen in Form von Bussen bis zu 1'000 Franken gegen die
 in Absatz 1 bezeichneten Mitglieder vorsehen, die trotz einer Ermahnung ihre
 Pflichten vernachlässigen. Der Betroffene ist vor der Aussprechung der Sanktion anzuhören.
-
-175.1
-- 20 Art. 88
+Art. 88
 Amtsgeheimnis
 Die im vorangehenden Artikel erwähnten Personen sind an das Amtsgeheimnis gebunden. Diese Pflicht bleibt auch nach der Auflösung des Dienstverhältnisses bestehen.
 Art. 89
@@ -996,7 +1027,9 @@ Art. 92
 Auskünfte
 Jedes Behördemitglied und jeder Beamte einer öffentlichrechtlichen Körperschaft muss am Ende der Amtstätigkeit den Nachfolger über die laufenden
 Geschäfte orientieren.
-Art. 93
+
+175.1
+- 21 Art. 93
 Sanktion
 Die Verletzung der in den Artikeln 91 und 92 erwähnten Verpflichtungen
 wird durch das mit der Aufsicht über die Gemeinden betraute Departement
@@ -1008,10 +1041,7 @@ Ernennung
 1
 Die Ernennung von Beamten und die Wahl der Angestellten sind Sache des
 ausführenden Organs der öffentlichrechtlichen Körperschaft.
-
-175.1
-- 21 2
-
+2
 Unter Vorbehalt der Beförderungsfälle und der zeitweiligen Anstellung hat
 jeder Ernennung oder Wahl eine öffentliche Ausschreibung der zu besetzenden Stelle voranzugehen. Die Ernennungsbehörde kann von den Ausschreibebedingungen nicht abweichen, ohne die Ausschreibung mit den neuen Anforderungen zu wiederholen.
 Art. 95
@@ -1044,7 +1074,9 @@ Art. 98
 Protokolle
 Über die Beratungen der Organe der öffentlichrechtlichen Körperschaften
 wird ein Protokoll geführt, das vom Präsidenten und vom Sekretär zu unterzeichnen ist.
-Art. 99
+
+175.1
+- 22 Art. 99
 Inhalt
 Dieses Protokoll muss mindestens enthalten:
 a) die Zahl der anwesenden Personen und für die Vollzugsorgane, die Namen
@@ -1052,9 +1084,7 @@ der anwesenden Mitglieder;
 b) die Tagesordnung;
 c) die gestellten Anträge;
 d) die gefassten Beschlüsse.
-
-175.1
-- 22 Art. 100 Genehmigung
+Art. 100 Genehmigung
 1
 Das Protokoll wird grundsätzlich in der nächstfolgenden Sitzung den Beteiligten durch Verlesen oder in anderer Form zur Kenntnis gebracht.
 2
@@ -1093,15 +1123,14 @@ aufbewahren, Archive einrichten und Register davon erstellen.
 Im Archiv sind namentlich zu klassieren:
 a) die Rechnungen und Voranschläge, die Buchhaltungsbelege und die Steuerrodel;
 b) die Sitzungsprotokolle der Organe der öffentlichrechtlichen Körperschaften;
-c) die Urkunden und Verträge der öffentlichrechtlichen Körperschaften;
+
+175.1
+- 23 c) die Urkunden und Verträge der öffentlichrechtlichen Körperschaften;
 d) die von der Gesetzgebung vorgesehenen Register;
 e) die in Kraft stehenden und aufgehobenen Regl emente.
 3
 Die Modalitäten der Archivierung werden durch die Spezialgesetzgebung
 geregelt.
-
-175.1
-- 23 -
 
 6. Kapitel: Gebühren
 Art. 105 Grundsatz
@@ -1144,11 +1173,10 @@ Der Übertragungsbeschluss muss mindestens beinhalten:
 a) die Natur und den Umfang der zu erbringenden Leistung;
 b) die Finanzierungsmittel;
 c) die Feststellung, dass die Übertragung von der zuständigen Behörde genehmigt wurde;
-d) die Verpflichtungen des Beauftragten bezüglich der zu erbringenden Auskünfte;
-e) die Dauer der Übertragung und die Modalitäten der Aufsicht und der Kündigung.
 
 175.1
-- 24 -
+- 24 d) die Verpflichtungen des Beauftragten bezüglich der zu erbringenden Auskünfte;
+e) die Dauer der Übertragung und die Modalitäten der Aufsicht und der Kündigung.
 
 2. Kapitel: Zusammenarbeit
 Art. 108 Grundsatz
@@ -1191,15 +1219,11 @@ Wird innert der gesetzten Frist dem Staatsrat keine Zusammenarbeit unterbreitet,
 3
 Der Kanton kann seine Beiträge zur Erfüllung gewisser Gemeindeaufgaben
 von einer interkommunalen Zusammenarbeit abhängig machen, wenn letztere
-eine erhöhte Wirkung oder Einsparungen erlaubt, und wenn sie im öffentlichen Interesse liegt.
 
 175.1
-- 25 Art. 112
-
-Interkommunale Vereinbarung
-
+- 25 eine erhöhte Wirkung oder Einsparungen erlaubt, und wenn sie im öffentlichen Interesse liegt.
+Art. 112 Interkommunale Vereinbarung
 1
-
 Zwei oder mehrere Gemeinden können für den Betrieb eines öffentlichen
 Dienstes ohne Rechtspersönlichkeit oder eines Verwaltungsdienstes eine Vereinbarung abschliessen.
 2
@@ -1209,16 +1233,12 @@ die Verantwortlichkeiten und gegenseitigen Verpflichtungen der Verwaltung
 des gemeinsamen Dienstes gegenüber jenen der beteiligten Gemeindeverwaltungen ab. Sie sehen überdies eine Auflösungsklausel vor.
 3
 Die sich im Rahmen der Vereinbarung zwischen den Gemeinden ergebenden
-Streitigkeiten werden im Rahmen ihrer Zuständigkeit entweder vom Kantonsgericht oder vom Staatsrat oder von einem Schiedsgericht entschieden. Letzteres wird gemäss den Regeln der Zivilprozessordnung gebildet.
+Streitigkeiten werden im Rahmen ihrer Zuständigkeit entweder vom Kantonsgericht oder vom Staatsrat oder von einem Schiedsgericht entschieden. Letzteres wird gemäss den analog anwendbaren Bestimmungen der Schweizerischen
+Zivilprozessordnung konstituiert.8
 4
-Falls sich die Parteien über die Wahl der Schiedsrichter nicht einigen können, werden diese durch den Präsidenten des Kantonsgerichts innert einer
-Frist von drei Monaten bezeichnet.
-Art. 113
-
-Überkantonale Zusammenarbeit
-
+…9
+Art. 113 Überkantonale Zusammenarbeit
 1
-
 Der Staatsrat fördert die interkommunale Zusammenarbeit mit Gemeinden
 anderer Kantone oder Länder.
 2
@@ -1226,33 +1246,35 @@ Er vereinbart mit den interessierten Kantonen oder Ländern die Anwendungsbestim
 
 2. Abschnitt: Zusammenarbeit auf der Grundlage des
 Privatrechts
-Art. 1142
-
-Vertrag
-
+Art. 114 Vertrag
 1
-
 Auf der Grundlage eines privatrechtlichen Vertrages können die Gemeinden
 unter sich oder mit Dritten zusammenarbeiten.
 2
 Dieser Vertrag fällt in die Zuständigkeit des Gemeinderats. Er wird im Rahmen der in Artikel 17 des vorliegenden Gesetzes festgelegten Befugnisse von
-der Urversammlung genehmigt .
-Art. 115
+der Urversammlung genehmigt .10
+Art. 115 Juristische Person des Privatrechts
 1
-
-Juristische Person des Privatrechts
-
 Die Gemeinden können einer juristischen Person des Privatrechts (Stiftung,
-Verein im Sinne der Artikel 60 ff. des Zivilgesetzbuches oder Gesellschaft im
+8
+
+Fassung gemäss Art. 10 Ziff. 4 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr.
+26/2010)
+9
+Aufgehoben durch Art. 10 Ziff. 2 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr.
+26/2010)
+10
+Fassung gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1. Febr.
+2006 (GS/VS 2006, 3 und 206)
+
+175.1
+- 26 Verein im Sinne der Artikel 60 ff. des Zivilgesetzbuches oder Gesellschaft im
 Sinne des Obligationsrechts) beitreten oder selbst solche gründen.
 2
 Die Gründung einer solchen juristischen Person oder der Beitritt in eine bestehende juristische Person erfordert im Rahmen der Befugnisse von Artikel
 17 die Genehmigung der Urversammlung.
 3
 Die Artikel 75 und 84 dieses Gesetzes sind anwendbar.
-
-175.1
-- 26 -
 
 3. Abschnitt Gemeindeverband
 Art. 116 Grundsatz
@@ -1291,15 +1313,15 @@ j) die Vermögensaufteilung bei Auflösung des Verbandes für den Fall, dass
 diese von der Verteilung des Reingewinnes verschieden ist;
 k) die Beitrittsbedingungen einer neuen Gemeinde;
 l) die Art der Information der Mitgliedergemeinden und der Bürger: Voranschlag, jährlicher Bericht, Veröffentlichung der Beschlüsse, öffentlicher
-Zugang zu den Protokollen des gesetzgebenden Organs des Gemeindeverbandes;
+
+175.1
+- 27 Zugang zu den Protokollen des gesetzgebenden Organs des Gemeindeverbandes;
 m) die wesentlichen Vorschriften und den Betrag, ab welchem eine Ausgabe
 dem fakultativen Referendum untersteht.
 3
 Die Statutenänderung fällt in die Zuständigkeit der Delegiertenversammlung.
 Vorbehalten bleibt das fakultative Referendum gegen die Änderung von wesentlichen Vorschriften, die von den Statuten bestimmt werden.
-
-175.1
-- 27 Art. 118 Genehmigung durch den Staatsrat
+Art. 118 Genehmigung durch den Staatsrat
 1
 Sobald die beitretenden Gemeinden den Statuten zugestimmt haben, werden
 diese dem Staatsrat zur Genehmigung unterbreitet. Eine solche ist auch für
@@ -1321,7 +1343,7 @@ Beschlussfassungsorgan in der Gemeinde.
 Unter Vorbehalt gegenteiliger Bestimmung in den Statuten, werden die Beschlüsse mit einfachem Mehr der anwesenden Mitglieder gefasst.
 Art. 121 Dauer der Mandate
 1
-Die Delegi erten werden für die Dauer der Verwaltungsperiode bezeichnet.
+Die Delegierten werden für die Dauer der Verwaltungsperiode bezeichnet.
 2
 Die Delegierten können von der Behörde, die sie ernannt hat, abberufen werden.
 Art. 122 Fakultatives Referendum
@@ -1336,52 +1358,36 @@ Art. 123 Verfahren
 1
 Ein Fünftel der Mitgliedergemeinden, die sich über ihre Vollzugsorgane
 aussprechen, oder ein Fünftel der Gesamtheit der Stimmberechtigten der
-betreffenden Gemeinden, können verlangen, dass die in Artikel 122 erwähnten Geschäfte in der von der Gesetzgebung über die Wahlen und Abstimmungen vorgesehenen Form der Volksabstimmung unterbreitet werden.
+
+175.1
+- 28 betreffenden Gemeinden, können verlangen, dass die in Artikel 122 erwähnten Geschäfte in der von der Gesetzgebung über die Wahlen und Abstimmungen vorgesehenen Form der Volksabstimmung unterbreitet werden.
 2
 Die Statuten können diesen Ansatz bis auf einen Zehntel der Stimmberechtigten oder auf 1’000 Stimmberechtigte herabsetzen.
 3
 Im Übrigen gilt analog Artikel 70 Absätze 5 bis 7.
-
-175.1
-- 28 4
-
+4
 Der der Abstimmung unterstellte Gegenstand ist nur dann angenommen,
 wenn er von der Mehrheit der Stimmenden und der Mitgliedergemeinden genehmigt wird.
-Art. 124
-
-Ausschuss
-
+Art. 124 Ausschuss
 1
-
 Ein Ausschuss von wenigstens drei Mitgliedern übt die Befugnisse aus, die
 ihm von den Statuten übertragen werden. Er vertritt den Verband gegenüber
 Dritten.
 2
 Der Verband wird rechtsgültig durch die Kollektivunterschrift des Präsidenten oder des Vizepräsidenten und eines anderen Ausschussmitglieds verpflichtet.
-Art. 125
-
-Revisoren
-
+Art. 125 Revisoren
 Die Revisoren werden gemäss den Statuten ernannt. Diese können vorsehen,
 dass die Revisoren jeder Mitgliedergemeinde sich im Turnus abwechseln. Die
 Artikel 84 und 85 sind sinngemäss anwendbar.
-Art. 126
-
-Einkünfte
-
+Art. 126 Einkünfte
 1
-
 Der Verband hat kein Recht, Steuern zu erheben. Dagegen kann er von den
 Mitgliedergemeinden und, sofern es die Statuten vorsehen, von den Benützern
 der von ihr geführten Dienste Beiträge erheben.
 2
 Die Lasten werden entsprechend den in den Statuten festgesetzten Bestimmungen aufgeteilt.
-Art. 127
-
-Verbandsaustritt
-
+Art. 127 Verbandsaustritt
 1
-
 Eine Gemeinde ist grundsätzlich berechtigt, durch statutengemässe Kündigung aus dem Verband auszutreten. Die Statuten bestimmen die Austrittsbedingungen. Sie können die Ausübung dieses Rechts während einer bestimmten Dauer ab der Gründung des Verbandes untersagen.
 2
 Mangels Einigung werden die Rechte und Pflichten der ausscheidenden Gemeinde gegenüber dem Verband von einem gemäss Artikel 112 des vorliegenden Gesetzes ernannten Schiedsgericht geregelt.
@@ -1397,12 +1403,11 @@ aufgelöst. Der Auflösungsbeschluss unterliegt der Genehmigung durch den
 Staatsrat.
 2
 Falls nur eine Gemeinde sich widersetzt, unterliegt der Auflösungsbeschluss
-dem Schiedsentscheid des Staatsrates.
-3
-Die Liquidation obliegt den Organen des Verbandes.
 
 175.1
-- 29 -
+- 29 dem Schiedsentscheid des Staatsrates.
+3
+Die Liquidation obliegt den Organen des Verbandes.
 
 3. Kapitel: Fusion oder Trennung von Gemeinden
 1. Abschnitt: Förderungsmassnahmen
@@ -1438,15 +1443,14 @@ Die Gemeindepräsidentenkonferenz bestellt eine Kommission aus den
 betreffenden Vertretern zur Ausarbeitung eines Projekts; gestützt darauf erstellt die Präsidentenkonferenz ein Fusionskonzept der Gemeinden sowie ein
 Inventar anderer zu fördernden Formen des interkommunalen Zusammenwirkens.
 2
-Das Fusionskonzept bringt Vorschläge zur Fusion zwischen zwei oder mehreren Gemeinden zum Ausdruck, namentlich wenn diese oder eine von ihnen
+Das Fusionskonzep t bringt Vorschläge zur Fusion zwischen zwei oder mehreren Gemeinden zum Ausdruck, namentlich wenn diese oder eine von ihnen
 nicht mehr in der Lage sind, ihre wesentlichen Aufgaben wahrzunehmen,
 noch andere Formen der Zusammenarbeit anstreben, oder deren Vereinigung
 sich aufdrängt aus Gründen der Entwicklung, der guten Verwaltung, oder falls
-eine dieser Gemeinden nicht mehr in der Lage ist, alle vom Gesetz vorgeschriebenen Behörden zu ernennen.
 
 175.1
-- 30 3
-
+- 30 eine dieser Gemeinden nicht mehr in der Lage ist, alle vom Gesetz vorgeschriebenen Behörden zu ernennen.
+3
 Das Fusionskonzept muss innert drei Jahren nach Inkrafttreten des vorliegenden Gesetzes dem Staatsrat zur Genehmigung vorgelegt werden.
 Art. 133 Umsetzung
 1
@@ -1560,10 +1564,10 @@ Art. 145 Organe
 Die Aufsicht über die öffentlichrechtlichen Körperschaften wird ausgeübt
 durch den Staatsrat selbst oder durch die Instanzen, die von ihm oder vom
 Gesetz benannt sind.
-Art. 1462 Genehmigungspflichtige Gegenstände
+Art. 146 Genehmigungspflichtige Gegenstände
 Dem Staatsrat müssen zur Genehmigung unterbreitet werden:
 a) alle Reglemente mit Ausnahme jener von rein interner Tragweite;
-b) bis d): aufgehoben;
+b) bis d)…11
 e) die Verleihung oder die Übertragung von Wasserkraftkonzessionen.
 Art. 147 Kontrolle der Reglemente
 1
@@ -1576,11 +1580,15 @@ abhängig.
 3
 Die Aufsichtsbehörde kann eine Bestimmung nur abändern, wenn die Gemeinde nicht selber innert angemessener Frist eine gesetzeskonforme oder
 zweckmässige Bestimmung erlassen hat.
-Art. 1482
-Aufgehoben
+11
+
+Aufgehoben gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1.
+Febr. 2006 (GS/VS 2006, 3 und 206)
 
 175.1
-- 33 Art. 149 Unterstützung durch einen Experten
+- 33 Art. 148 12
+…
+Art. 149 Unterstützung durch einen Experten
 Begegnet eine Gemeinde in einem Bereich bedeutenden Schwierigkeiten,
 kann der Staatsrat, grundsätzlich auf Kosten der Gemeinde, einen oder mehrere Experten ernennen, um sie in der Erfüllung ihrer Aufgaben zu unterstützen.
 Er setzt die Anstellungsbedingungen fest. Die Gemeinde muss angehört werden.
@@ -1612,7 +1620,13 @@ Jeder Interessierte kann bei der Aufsichtsbehörde gegen eine Verwaltung
 oder ein Organ einer öffentlichrechtlichen Körperschaft eine Aufsichtsbeschwerde einreichen. Die Beschwerde muss begründet werden.
 2
 Der Beschwerdeführer hat Anspruch auf eine Antwort der Aufsichtsbehörde.
-Art. 154 Verwaltungsstreitsachen
+12
+
+Aufgehoben gemäss Ziff. I der Änderung vom 14. Sept. 2005. In Kraft seit dem 1.
+Febr. 2006 (GS/VS 2006, 3 und 206)
+
+175.1
+- 34 Art. 154 Verwaltungsstreitsachen
 1
 Der Rechtsschutz in Verwaltungsstreitsachen wird durch das Gesetz über das
 Verwaltungsverfahren und die Verwaltungsrechtspflege gewährleistet.
@@ -1621,9 +1635,7 @@ Unter Vorbehalt anders lautender Bestimmungen können Entscheide, die
 von Kommissionen oder Inhabern eines Amts mit Entscheidungsbefugnissen
 im Rahmen ihrer Kompetenzen gefällt werden, bei der Ernennungsbehörde
 angefochten werden.
-
-175.1
-- 34 Art. 155 Wahl- und Abstimmungsbeschwerden
+Art. 155 Wahl- und Abstimmungsbeschwerden
 Beschwerden gegen die Gesetzmässigkeit oder die Gültigkeit einer Abstimmung oder Wahl richten sich nach den Vorschriften der einschlägigen kantonalen Gesetzgebung.
 Art. 156 Rechtsschutz der öffentlichrechtlichen Körperschaften
 1
@@ -1659,17 +1671,16 @@ c) den Prozentsatz des Vergütungszinses (Art. 193).
 2
 In den Gemeinden mit einem Generalrat wird der Steuerkoeffizient durch
 diesen im Rahmen des Voranschlags festgesetzt.
-Art. 159 Übergangsbestimmungen
+
+175.1
+- 35 Art. 159 Übergangsbestimmungen
 1
 Im Falle eines Bilanzfehlbetrages im Zeitpunkt des Inkrafttretens dieses Gesetzes beschliesst die Gemeinde einen Finanzplan, der Sanierungsmassnahmen sowie die Amortisierung des Fehlbetrages innert einer Frist von zehn
 Jahren vorsieht.
 2
 Dieser Plan wird der Urversammlung oder dem Generalrat und dem zuständigen kantonalen Departement innert sechs Monaten seit dem Inkrafttreten
 des vorliegenden Gesetzes zur Kenntnis gebracht.
-
-175.1
-- 35 3
-
+3
 Wenn sich sogleich zeigt, dass die Gemeinde die Frist von Absatz 1 nicht
 einhalten kann, muss ein Finanzplan mit durchführbaren Sanierungsmassnahmen dem Staatsrat zur Genehmigung vorgelegt werden.
 4
@@ -1682,38 +1693,12 @@ Art. 161 Referendum und Inkrafttreten
 1
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
-Der Staatsrat bestimmt das Datum des Inkrafttretens des vorliegenden Gesetzes.
+Der Staatsrat bestimmt das Datum des Inkrafttretens des vorliegenden Gesetzes.13
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 5. Februar
 2004.
 Der Präsident des Grossen Rates: Jean-Paul Duroux
 Der Chef des Parlamentsdienstes: Claude Bumann
-Titel und Änderungen
 
-Publikation
+13
 
-In Kraft
-
-Gemeindegesetz vom 5. Februar 2004
-1
-G über die politischen Rechte vom 13. Mai 2004:
-n.W.: Art. 52
-2
-Änderung vom 14. September 2005: a.: Art. 148;
-n.W.: Art. 7, 17, 31, 35, 50, 68, 114, 146
-3
-Änderung vom 12. Dezember 2007: n.W.: Art. 52
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
-
-GS/VS 2004, 25
-
-1.7.2004
-
-GS/VS 2004, 74
-
-1.1.2005
-
-GS/VS 2006, 3
-Abl. Nr. 51/2007
-
-1.2.2006
-1.4.2008
+Inkrafttreten am 1. Juli 2004 gemäss Beschluss vom 16. Juni 2004 (GS/VS 2004 376)
