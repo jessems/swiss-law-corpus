@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170958/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -199,10 +199,15 @@ b) l’importance de l’examen et du suivi du dossier.
 4 Exceptionnellement, l'émolument peut être réduit jusqu'à 50% pour des projets d'intérêt général, en particulier lorsque ceux-ci sont présentés par la Confédération, le canton ou les
 communes, ou par des établissements publics qui en dépendent, ainsi que pour les projets de constructions de logements subventionnés par les pouvoirs publics; sont notamment
 considérés d'intérêt général, les écoles, les garderies d'enfants, les églises, les cliniques, les hôpitaux, les centres sportifs et les installations techniques des services publics.(2)
+5 Ne sont pas soumises à un émolument les requêtes présentées par la Confédération, le canton ou les communes, dans le cadre de la gestion de leur patrimoine arboré. (5)
+6 Toute modification d'une facture établie en vertu de l'alinéa 1, après l'envoi d'un rappel au débiteur, peut être soumise à un émolument supplémentaire de 50 F. (5)
 
 Chapitre V Mesures, sanctions et recours
 Art. 22 Mesures administratives et sanctions
 Les articles 50 à 61 de la loi sont applicables en cas de violation des dispositions du présent règlement ou des directives du département.
+Art. 22A(5) Surveillance et accès
+Dans la mesure nécessaire à l'accomplissement des tâches prévues par le présent règlement, ainsi que pour constater les infractions, les agents du département ont le droit, après
+information écrite préalable, d'accéder aux biens-fonds privés.
 Art. 23 Voies de recours
 Les articles 62 et 63 de la loi sont applicables aux décisions du département prises en application du présent règlement.
 Art. 24 Clause abrogatoire
@@ -232,9 +237,11 @@ Entrée en vigueur
 
 11.11.2008
 18.05.2010
+12.10.2011
 
 11.11.2008
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8, 9)
@@ -243,3 +250,4 @@ n.t. : 5/1, 8/1, 11/1, 12/4, 15/3, 21/1;
 a. : 18/3
 3. n.t. : rectification selon 7C/1, B 2 05 (6, 8/1, 8/4)
 4. n.t. : rectification selon 7C/1, B 2 05 (3/1)
+5. n. : 21/5, 21/6, 22A
