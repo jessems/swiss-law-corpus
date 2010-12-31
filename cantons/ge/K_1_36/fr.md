@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/174975/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31374"
 format: "pdf"
 ---
@@ -196,9 +196,10 @@ lorsque le nombre de places se réduit de manière significative, ainsi qu'en ca
 de sa durée d'utilisation pour déterminer le montant à restituer.(8)
 3 Si la subvention a été obtenue sur la base d'allégations inexactes ou si elle n'a pas été utilisée conformément à la destination pour laquelle elle a été accordée, elle doit être
 remboursée immédiatement.
-4 En garantie des restitutions prévues ci-dessus, l'Etat est au bénéfice d'une hypothèque légale prévue à l'article 80, alinéa 1, lettre d, chiffre 16, de la loi d'application du code civil et du
-code des obligations, du 7 mai 1981. Cette hypothèque prend naissance sans inscription dès l'exigibilité des créances. Elle suit immédiatement les gages immobiliers conventionnels
-dont le montant ne doit toutefois pas excéder 80% de la valeur de l'immeuble à dire d'expert. Elle peut être inscrite au registre foncier à titre déclaratif.
+4 En garantie des restitutions prévues ci-dessus, l’Etat est au bénéfice d’une hypothèque légale prévue à l’article 160, alinéa 1, lettre d, chiffre 16, de la loi d’application du code civil
+suisse et autres lois fédérales en matière civile, du 28 novembre 2010. Cette hypothèque prend naissance sans inscription dès l’exigibilité des créances. Elle suit immédiatement les
+gages immobiliers conventionnels dont le montant ne doit toutefois pas excéder 80% de la valeur de l’immeuble à dire d’expert. Elle peut être inscrite au registre foncier à titre
+déclaratif.(13)
 5 Toute constitution, pendant la durée mentionnée à l'alinéa 2, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le
 département.(8)
 Art. 25 Procédure
@@ -220,7 +221,10 @@ Chapitre V(4) Etablissements publics pour l’intégration
 Art. 28(4) Désignation
 Sous l’appellation Etablissements publics pour l’intégration, il est institué un établissement de droit public, doté de la personnalité juridique, dont le siège est à Genève.
 Art. 29(4) Buts
-1 Les EPI ont pour but l’intégration et la réinsertion professionnelle des personnes handicapées, l’augmentation de leur autonomie et l’amélioration de leurs conditions de vie en tenant
+1 Les EPI ont pour but l’intégration et la réinsertion professionnelle des personnes handicapées, l’augmentation de leur autonomie et l’amélioration de leurs conditions de vie
+
+en tenant
+
 compte de leurs besoins particuliers.
 2 Ils exploitent également des lieux d’activités de jour et des lieux de vie accueillant des personnes handicapées, ayant pour buts :
 a) l’épanouissement de l’individu en lui offrant une qualité de vie favorable à son développement;
@@ -261,9 +265,9 @@ Art. 32(4) Surveillance
 2 Elle porte sur le respect des lois par les EPI, ainsi que sur l’accomplissement de ses activités de manière conforme à ses buts.
 Art. 33(4) Organes
 Les organes des EPI sont :
+
 a) le conseil d’administration;
 b) la direction;
-
 c) l’organe de révision.
 Art. 34(4) Composition du conseil d’administration
 1 Le conseil d’administration se compose de :
@@ -341,17 +345,17 @@ Art. 43(4) Statut du personnel
 fixées par le conseil d’administration en application du droit privé.
 Art. 44(4) Secret de fonction
 1 Les membres du conseil d’administration, la direction et les membres du personnel des EPI sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance
-dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(11), du 5 octobre 2001, ne leur
+dans l’exercice de leurs fonctions, dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(12), du 5 octobre 2001, ne leur
 permet pas de les communiquer à autrui.
+
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 Les membres du personnel qui sont cités à comparaître dans un procès civil, pénal ou administratif, pour y être entendus comme témoins sur des informations parvenues à leur
-
 connaissance dans l’exercice de leurs fonctions, doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction, l’autorisation écrite de témoigner. Ils ne
 peuvent témoigner que dans le cadre de l’autorisation reçue.
 4 L’autorité supérieure habilitée à lever le secret de fonction, au sens de l’article 320, chiffre 2, du code pénal, est le conseil d’administration, soit pour lui son président, et, en ce qui
 concerne ce dernier, le Conseil d’Etat.
 5 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-6 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+6 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (10)
 Art. 45(4) Biens et revenus
 1 Les biens des EPI sont notamment :
 a) les actifs repris du centre d’intégration professionnelle et des établissements publics socio-éducatifs pour personnes handicapées mentales, conformément à l’article 59 de la
@@ -393,7 +397,7 @@ c) 1 représentant des personnes handicapées;
 d) 3 représentants responsables de l'accueil ou de l'hébergement au sein des établissements représentatifs des différents types de handicaps;
 e) 2 représentants des services d'aide, de soins et d'accompagnement à domicile;
 f) 2 personnes dont les compétences sont utiles au travail de la commission.
-2 Les membres de la commission sont nommés par le Conseil d’Etat. (10)
+2 Les membres de la commission sont nommés par le Conseil d’Etat. (11)
 3 Le secrétariat de la commission est assuré par le département.
 Art. 49(6) Compétences de la commission d'indication
 1 La commission d'indication examine :
@@ -427,9 +431,9 @@ a) l'avertissement;
 b) l'amende jusqu'à 60 000 F;
 c) la limitation de l'autorisation d'exploiter;
 d) le retrait temporaire ou définitif de l'autorisation.
+
 Art. 52(4) Réclamation et recours
 1 Les décisions prises en application de la présente loi peuvent faire l'objet d'une réclamation adressée par écrit au département dans les 30 jours qui suivent la notification. (6)
-
 2 Les décisions du département sur réclamation sont écrites et motivées. Elles sont rendues dans le délai d'un mois au maximum à partir de la réception de la réclamation. Elles
 mentionnent expressément dans quel délai, sous quelle forme et auprès de quelle autorité il peut être formé recours.
 [Art. 53, 54] (4)
@@ -445,7 +449,7 @@ c) les dispositions des conventions et directives intercantonales.
 Art. 57(4) Evaluation
 1 Les effets de la présente loi sont évalués par une instance extérieure désignée par le Conseil d'Etat :
 a) pour la première fois en 2006;
-b) par la suite tous les cinq ans. (1)
+b) par la suite tous les 5 ans. (1)
 2 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 Art. 58(4) Entrée en vigueur
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
@@ -528,14 +532,18 @@ vigueur
 11.11.2008
 14.11.2008
 14.11.2008
+27.08.2009
 02.07.2010
 31.08.2010
+28.11.2010
 
 11.11.2008
 13.01.2009
 01.01.2010
+01.01.2011
 31.08.2010
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 39/1
@@ -551,5 +559,7 @@ a. : 10/1b (d. : 10/1c >> 10/1b), 21/g
 7. n.t. : rectification selon 7C/1, B 2 05 (49/1b, 49/2b)
 8. n. : 24/5, 59C; n.t. : 24/2
 9. n.t. : 8/2
-10. n.t. : 48A/2; a. : 49A/5
-11. n.t. : rectification selon 7C/1, B 2 05 (44/1)
+10. n.t. : 44/6
+11. n.t. : 48A/2; a. : 49A/5
+12. n.t. : rectification selon 7C/1, B 2 05 (44/1)
+13. n.t. : 24/4
