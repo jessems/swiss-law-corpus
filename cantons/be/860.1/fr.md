@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/102747/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/102764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -107,9 +107,12 @@ disposition spéciale, doivent être gardés secrets.
 les personnes concernées donnent leur consentement expresse ou si ces informations sont
 indispensables à l'exécution des tâches relevant de l'aide sociale.
 3 Les obligations et les droits d'informer prévus par la législation spéciale sont réservés.
-4 Les personnes chargées de l'exécution de la présente loi sont libérées de l'obligation d'informer l'autorité
+4 Les personnes chargées de l'exécution de la présente loi sont libérées de l'obligation de dénoncer au
 
-d'instruction au sens de l'article 201 du Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1].
+Ministère public les crimes poursuivis d'office qui est inscrite à l'article 48 alinéa 1 de la loi du 11 juin 2009
+portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure
+pénale applicable aux mineurs (LiCPM) [RSB 271.1], pour autant qu'il ne s'agisse pas de crimes en
+relation avec la perception de prestations d'aide sociale. [Teneur du 11. 6. 2009]
 Art. 9
 Subsidiarité
 1 L'aide sociale respecte le principe de subsidiarité.
@@ -136,9 +139,9 @@ Canton
 2 Il veille à ce que les prestations requises soient mises sur pied, financées, coordonnées et contrôlées.
 
 Art. 13
+
 Conseil-exécutif
 Le Conseil-exécutif
-
 a
 
 définit les axes et objectifs stratégiques de l'aide sociale;
@@ -315,8 +318,8 @@ Art. 22
 Prestations
 L'aide sociale individuelle comprend des prestations d'aide personnelle et d'aide matérielle.
 Art. 23
-Droit aux prestations
 
+Droit aux prestations
 1 Toutes les personnes dans le besoin ont droit à l'aide sociale personnelle et matérielle.
 2 Sont considérées comme telles les personnes qui ne peuvent pas subvenir à leurs besoins, que ce soit
 
@@ -378,6 +381,7 @@ L'aide personnelle est octroyée sous forme de conseil, d'encadrement, de média
 3. Aide matérielle
 Art. 30
 Principe
+
 1 L'aide matérielle couvre les besoins de première nécessité des bénéficiaires et leur permet de participer
 
 à la vie sociale.
@@ -463,8 +467,8 @@ de la demande.
 2 L'octroi de l'aide peut être subordonné à la cession de créances à la commune.
 
 Art. 35
-Aide en cas de mesures d'insertion
 
+Aide en cas de mesures d'insertion
 1 Le service social examine avec les bénéficiaires de l'aide sociale les mesures qui peuvent contribuer à
 
 leur insertion professionnelle ou sociale.
@@ -529,7 +533,6 @@ demander à l'assureur de lui verser directement le montant dû.
 4 Les personnes s'étant trouvées dans le dénuement par une faute grave de leur part doivent rembourser
 
 l'aide matérielle dont elles ont bénéficié dès qu'elles sont en mesure de le faire.
-
 5 Les personnes ayant indûment bénéficié de l'aide matérielle sont tenues de la rembourser avec intérêts.
 
 Art. 41 [Teneur du 8. 9. 2005]
@@ -597,8 +600,8 @@ de l'aide matérielle.
 5 Le remboursement garanti par un gage immobilier est imprescriptible.
 
 5. Compétence
-Art. 46
 
+Art. 46
 Commune de domicile et commune de séjour
 1. Généralités [Teneur du 20. 1. 2009]
 1 L'octroi de l'aide sociale aux personnes séjournant dans le canton de Berne incombe à la commune
@@ -670,8 +673,8 @@ titre des recettes.
 biens de bourgeoisie, la procédure à suivre ainsi que la libération de l'obligation de verser une
 contribution.
 6. Procédure
-Art. 49
 
+Art. 49
 Demande
 1 Sauf cas exceptionnels où la procédure d'octroi de l'aide sociale est ouverte d'office, il est nécessaire de
 
@@ -725,10 +728,10 @@ IV. Aide sociale institutionnelle
 1. Dispositions générales
 Art. 58
 Prestations
+
 1 L'aide sociale institutionnelle désigne les prestations fournies en mode résidentiel ou ambulatoire,
 
 notamment dans les domaines de la prévention, des conseils et de l'encadrement, des soins et de la
-
 thérapie, de l'hébergement, de l'éducation et de la formation, de l'occupation et de l'insertion.
 2 Les prestations sont fournies par des organes publics ou privés (fournisseurs de prestations).
 3 Sous réserve de la preuve du besoin, les prestations de l'aide sociale institutionnelle sont accessibles à
@@ -789,9 +792,9 @@ nécessaires.
 4 Dans la mesure du possible, ils fixent des objectifs qualitatifs et quantitatifs susceptibles de permettre un
 
 contrôle ultérieur des résultats.
+
 Art. 64
 Contrôles de résultats
-
 1 L'efficacité des prestations de l'aide sociale institutionnelle et des prestations fournies fait l'objet de
 
 contrôles réguliers.
@@ -851,11 +854,11 @@ d'aide et de soins à domicile, les foyers pour personnes âgées, les foyers m�
 malades chroniques et les divisions de soins des hôpitaux.
 Art. 69
 Promotion de la santé et aide aux toxicomanes
+
 1. Prestations
 1 En collaboration avec les communes, la Direction de la santé publique et de la prévoyance sociale
 
 assure les prestations requises pour la promotion de la santé, la prévention de la toxicomanie et l'aide aux
-
 toxicomanes.
 2 Il s'agit notamment des prestations fournies par les institutions de prévention, de consultation et
 
@@ -923,9 +926,9 @@ des contributions à des organisations sociales.
 
 sur le développement et la mise en œuvre de nouveaux modèles de prévention et d'insertion, systèmes
 d'incitation et modes de rétribution.
+
 4. Rétribution des prestations
 Art. 74
-
 Octroi de contributions
 1 Les prestations des fournisseurs de prestations sont rétribuées par le canton ou les communes sous
 
@@ -992,7 +995,6 @@ les dépenses découlant de la législation spéciale.
 2 Le Conseil-exécutif règle les modalités de détail concernant les dépenses admissibles.
 
 Art. 80
-
 Charges des communes
 1 Les charges suivantes des communes sont admises à la compensation des charges:
 
@@ -1066,6 +1068,7 @@ d'avances aux communes ou au canton.
 VI. Dispositions transitoires et dispositions finales
 Art. 84
 Dispositions d'exécution
+
 1 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 2 Il peut déléguer tout ou partie de cette compétence à la Direction de la santé publique et de la
 
@@ -1118,13 +1121,16 @@ Les actes législatifs suivants sont modifiés:
 enfants [RSB 213.22]
 3. Loi du 22 novembre 1989 sur la privation de liberté à des fins d'assistance et sur d'autres
 mesures de l'assistance personnelle (LPLA) [RSB 213.316]
-4. Loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants (LRM) [RSB 322.1]
+4. Loi du 21 janvier 1993 sur le régime applicable aux mineurs délinquants (LRM) [Abrogée par L du
+11. 6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur
+la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1]
+
 5. Loi du 8 juin 1997 sur la police (LPol) [RSB 551.1]
 Art. 89
+
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 3 décembre 1961 sur les œuvres sociales (LOS) (RSB 860.1),
-
 2. décret du 17 septembre 1968 concernant les dépenses de l'Etat et des communes pour les
 foyers, hospices et asiles (RSB 862.1),
 3. ordonnance du 29 juin 1962 concernant les prestations de l'Etat et des communes à des
@@ -1163,3 +1169,7 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 20.1.2009 Li
 ROB 09–78 (art. 15); L portant introduction de la loi fédérale sur l'asile et de la loi fédérale sur les
 étrangers (LiLFAE), en vigueur dès le 1. 1. 2010
+11.6.2009 L
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
+591 du 21. 4. 2010; ROB 10–44]]
