@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.111"
 title: "Dienstreglement für das kantonale Polizeikorps"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/123493/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22224"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Dienstreglement für das kantonale Polizeikorps
 551.111
 
 Dienstreglement
-für das kantonale Polizeikorps16
+für das kantonale Polizeikorps15
 (vom 8. März 1951)1
 I. Grundlagen
 § 1. Die Kantonspolizei ist Kriminalpolizei. Zudem hat sie die
@@ -40,7 +40,7 @@ der Ehre und dem Ansehen des Korps zum Nachteil gereichen könnte.
 sonstige Vergünstigungen für sich oder für andere anzunehmen oder
 sich versprechen zu lassen.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -53,9 +53,9 @@ Polizeikommando zu verweisen. Die Zuteilung von Belohnungen und
 von Geschenken für Dienstleistungen geschieht durch das Polizeikommando.
 
 § 10. 1 Den Korpsangehörigen ist die Ausübung einer bezahlten
-oder zeitraubenden Nebenbeschäftigung untersagt. Der Regierungsrat oder die Sicherheitsdirektion15 können zeitlich begrenzte Ausnahmen bewilligen. Erteilte Bewilligungen können jederzeit entzogen
+oder zeitraubenden Nebenbeschäftigung untersagt. Der Regierungsrat oder die Sicherheitsdirektion14 können zeitlich begrenzte Ausnahmen bewilligen. Erteilte Bewilligungen können jederzeit entzogen
 werden, wenn die Ausübung der Nebengeschäfte den Dienst beeinträchtigt.
-2 . . .12
+2 . . .11
 § 11. 1 Über dienstliche Angelegenheiten sind die Korpsangehörigen zur Verschwiegenheit verpflichtet. Die Pflicht zur Amtsverschwiegenheit bleibt auch nach Auflösung des Dienstverhältnisses bestehen.
 2 Leumundsberichte dürfen nur auf Ersuchen einer zuständigen
 Behörde erstellt werden.
@@ -87,7 +87,7 @@ zu schenken.
 § 15. Wirtschaftsbetriebe, die Gäste beherbergen, sind regelmässig durch Einsichtnahme in die Fremdenbücher und Meldezettel zu
 kontrollieren. Verdächtige Gäste sind einer Kontrolle zu unterziehen.
 § 16. Bettler und Landstreicher sind nach den Vorschriften von
-Bund und Kanton7 zu behandeln.
+Bund und Kanton6 zu behandeln.
 § 17. Nach Tunlichkeit sind Passantenkontrollen durchzuführen.
 Dabei sind die Ausweispapiere auf ihre Echtheit zu prüfen.
 § 18. Die benachbarten Stationierten sind zu gegenseitiger Hilfeleistung verpflichtet. Dies gilt auch gegenüber der Polizei benachbarter Kantone.
@@ -98,7 +98,7 @@ werden.
 2 Werden Ausgeschriebene und Gesuchte in einer anderen Station
 ermittelt, so ist dem betreffenden Stationierten unverzüglich Kenntnis
 zu geben.
-§ 20.16 Werden unberechtigte Amtshandlungen anderer Polizeiorgane oder Behörden im Stationskreis festgestellt, ist dem Polizeikommando unverzüglich Meldung zu erstatten.
+§ 20.15 Werden unberechtigte Amtshandlungen anderer Polizeiorgane oder Behörden im Stationskreis festgestellt, ist dem Polizeikommando unverzüglich Meldung zu erstatten.
 § 21. Der direkte Verkehr mit ausländischen und ausserkantonalen Amtsstellen ist untersagt.
 
 b. Der Spezialdienst
@@ -109,7 +109,7 @@ Gerichtsbehörden.
 2 Dem Spezialdienst ist je eine Gruppe für Leumundsberichte und
 Einbürgerungsgesuche angeschlossen.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -173,7 +173,7 @@ sowie eine Kontrolle der im Kanton Zürich verhafteten Personen.
 3. Wachtdienst
 § 32. Die Wachtmannschaft ist eingeteilt in Tag-, Nacht-, Transport- und Pikettwache. Sie versieht den Wachtdienst in der Polizeikaserne, in den Polizeiposten und in den kantonalen Verwaltungsgebäuden. Im Weiteren führt sie die ihr zugeteilten Aufträge aus.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
 
@@ -227,7 +227,7 @@ dem Polizeikommando zu verzeigen.
 2. administrativpolizeilichen Gefangenen,
 3. Bedürftigen.
 § 44. Die Polizeitransporte erfolgen nach den Bestimmungen von
-Bund und Kanton10.
+Bund und Kanton9.
 § 45. Für jeden Transport ist ein Transportbefehl auszufertigen.
 Die Transportbefehle werden von den Statthalterämtern oder vom
 Polizeikommando ausgestellt.
@@ -244,12 +244,12 @@ transportiert, ebenso Personen, deren Zustand (Jugend, Alter, Gebrechlichkeit, K
 angeführten Amtsstelle abzuliefern und dafür eine Bescheinigung zu
 verlangen. Sofern kein anderer Befehl vorliegt, sind Transporte in
 Zivilkleidung auszuführen.
-3 In der Regel erfolgt der Transport in der dritten Wagenklasse11.
+3 In der Regel erfolgt der Transport in der dritten Wagenklasse10.
 Beim Transport in der Zelle des Gepäckwagens hat sich der Begleiter
 in diesem aufzuhalten. Er ist für die sichere Unterbringung der zu
 transportierenden Person verantwortlich.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 7
 
@@ -272,7 +272,7 @@ begründete Aussicht für deren Einbringung besteht.
 Polizeiposten und das Polizeikommando zu verständigen.
 
 5. Abkommandierungen
-§ 52.16 Über die Zuteilung von Korpsangehörigen an andere
+§ 52.15 Über die Zuteilung von Korpsangehörigen an andere
 Strafverfolgungsbehörden und an Verwaltungsbehörden befindet das
 Polizeikommando.
 
@@ -313,11 +313,11 @@ werden kann.
 3. ein Angehöriger des Spezialdienstes,
 4. erforderlichenfalls ein Diensthundeführer mit Spurenhund.
 Die Untersuchungsbehörde ist zu verständigen.
-§ 59.14 Bei Verbrechen gegen Leib und Leben und bei aussergewöhnlichen Todesfällen ist auf Weisung des Staatsanwaltes oder des
+§ 59.13 Bei Verbrechen gegen Leib und Leben und bei aussergewöhnlichen Todesfällen ist auf Weisung des Staatsanwaltes oder des
 Polizeioffiziers der Bezirksarzt oder ein Vertreter des Institutes für
 Rechtsmedizin der Universität Zürich beizuziehen.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 9
 
@@ -329,20 +329,19 @@ Dienstreglement für das kantonale Polizeikorps
 Anordnung aussergewöhnlicher Fahndungsmassnahmen angezeigt, so
 hat dies der Stationierte sofort dem Polizeikommando zu melden.
 2 Bei schweren Verbrechen hat das Polizeikommando sofort die
-Sicherheitsdirektion15 und die Oberstaatsanwaltschaft zu benachrichtigen. Bei Ereignissen von besonderer Bedeutung (Naturkatastrophen,
+Sicherheitsdirektion14 und die Oberstaatsanwaltschaft zu benachrichtigen. Bei Ereignissen von besonderer Bedeutung (Naturkatastrophen,
 schwere Eisenbahnunglücke usw.) sind ausserdem die Mitglieder des
-Regierungsrates zu orientieren.14
+Regierungsrates zu orientieren.13
 § 61. Die Ausübung der Kriminalpolizei in den Städten Zürich
 und Winterthur erfolgt nach den vom Kantonsrat genehmigten Vereinbarungen zwischen dem Regierungsrat und den Stadträten von Zürich
-und Winterthur6.
+und Winterthur5.
 
 2. Verhaftung, Hausdurchsuchung und Leibesvisitation
-§ 62. Bei Verhaftungen und Hausdurchsuchungen sind die Bestimmungen des Gesetzes betreffend den Strafprozess2 zu beachten.
-Vorbehalten bleiben Untersuchungen, welche in Anwendung des Bundesgesetzes über die Bundesstrafrechtspflege9 durchzuführen sind.
+§ 62.17 Bei Verhaftungen und Hausdurchsuchungen sind die Bestimmungen der Schweizerischen Strafprozessordnung8 zu beachten.
 § 63. Die persönliche Freiheit ist gewährleistet. Niemand darf
 verhaftet werden ausser in den vom Gesetz bezeichneten Fällen und
 unter den vom Gesetz vorgeschriebenen Formen.
-§ 64.14 In der Regel darf eine Verhaftung nur aufgrund eines von
+§ 64.13 In der Regel darf eine Verhaftung nur aufgrund eines von
 einer zuständigen Behörde (Untersuchungsbehörde, Offiziere der Kantonspolizei und der Stadtpolizei Zürich, Gerichte, Vollzugsbehörde)
 erlassenen Haftbefehls vorgenommen werden.
 § 65. Ohne Haftbefehl sind zu verhaften:
@@ -351,6 +350,10 @@ erlassenen Haftbefehls vorgenommen werden.
 betroffen werden,
 3. Personen, die eines Verbrechens oder Vergehens überwiesen oder
 dringend verdächtigt sind, sofern die Verhaftung wegen Verdunkelungs- oder Fluchtgefahr als geboten erscheint.
+§ 66. Der bei einer Übertretung Betroffene ist nur dann zu verhaften, wenn er im Kanton keinen festen Wohnsitz hat oder wenn er
+über Namen, Herkunft und Wohnort sich nicht ausweisen und nicht
+sofort für Busse und allfällige Kosten Sicherheit leisten kann oder
+wenn er trotz Aufforderung von der Übertretung nicht absteht.
 
 10
 
@@ -358,10 +361,6 @@ Dienstreglement für das kantonale Polizeikorps
 
 551.111
 
-§ 66. Der bei einer Übertretung Betroffene ist nur dann zu verhaften, wenn er im Kanton keinen festen Wohnsitz hat oder wenn er
-über Namen, Herkunft und Wohnort sich nicht ausweisen und nicht
-sofort für Busse und allfällige Kosten Sicherheit leisten kann oder
-wenn er trotz Aufforderung von der Übertretung nicht absteht.
 § 67. Vorübergehend sind in Gewahrsam zu nehmen Geisteskranke, die sich oder anderen gefährlich werden können, Betrunkene,
 die durch ihren Zustand Ärgernis erregen, sowie Personen, welche die
 öffentliche Ruhe und Sicherheit gefährden (Bettler, Landstreicher
@@ -388,19 +387,18 @@ Wahrung der vorgeschriebenen Form vorgenommen werden.
 Untersuchungsbehörde zu verständigen, damit diese selbst das Erforderliche anordnen kann.
 3 Ist Gefahr im Verzug, so ist die Polizei berechtigt, selbst eine
 Hausdurchsuchung vorzunehmen.
+4 Hausdurchsuchungen zum Zwecke der Feststellung oder der Verhinderung einer Übertretung dürfen gegen den Willen der Bewohner
+nur ausnahmsweise vorgenommen werden. Sofern nicht Gefahr im
+Verzug ist, muss der Gemeindeammann, in Zürich und Winterthur ein
+weiterer Polizeifunktionär, zugezogen werden.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 11
 
 551.111
 
 Dienstreglement für das kantonale Polizeikorps
-
-4 Hausdurchsuchungen zum Zwecke der Feststellung oder der Verhinderung einer Übertretung dürfen gegen den Willen der Bewohner
-nur ausnahmsweise vorgenommen werden. Sofern nicht Gefahr im
-Verzug ist, muss der Gemeindeammann, in Zürich und Winterthur ein
-weiterer Polizeifunktionär, zugezogen werden.
 
 § 73. Zur Hausdurchsuchung ist die Person, deren Räumlichkeiten durchsucht werden, oder wenn sie sich nicht zur Stelle befindet, ein
 Verwandter, Hausgenosse oder eine andere Urkundsperson beizuziehen.
@@ -460,7 +458,7 @@ die Wirkung eines Warnrufes vereiteln.
 nötigen Beistand zu leisten.
 2 In jedem Fall von Waffengebrauch ist dem Vorgesetzten unverzüglich Meldung zu erstatten.
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 13
 
@@ -504,52 +502,53 @@ Dienstreglement für das kantonale Polizeikorps
 VII. Ferien, Urlaub und Krankheit
 § 88. Die Ferien sind auf das ganze Jahr so zu verteilen, dass sich
 die Korpsangehörigen gegenseitig vertreten können und der Dienstbetrieb keine Einbusse erleidet.
-§§ 89 und 90.17
+§§ 89 und 90.16
 § 91. Die Stationierten haben ihre Urlaubsgesuche dem Bezirkschef, die übrigen Korpsangehörigen dem Polizeikommando einzureichen.
 § 92. Für die Meldepflicht bei Krankheit und Unfall gilt das Reglement des Regierungsrates über die Kostentragung bei Krankheit und
-Unfall der Angehörigen des Polizeikorps5.
-§§ 93–96.17
+Unfall der Angehörigen des Polizeikorps4.
+§§ 93–96.16
 
-VIII. Schlussbestimmung16
+VIII. Schlussbestimmung15
 § 97. Dieses Reglement hebt das Dienstreglement vom 15. März
 1911 auf. Es tritt am 1. April 1951 in Kraft.
 
 1
 
 OS 38, 596 und GS IV, 78. Vom Regierungsrat erlassen.
-LS 321.
-3 LS 551.1.
-4 LS 551.11.
-5 LS 551.137.
-6 LS 551.151.
-7 LS 331, § 11.
-8 SR 311.0.
-9 SR 312.0.
-10 SR 354.1.
-11 Heute zweite Wagenklasse.
-12 Aufgehoben durch RRB vom 24. Januar 1996 (OS 53, 326). In Kraft seit
+LS 551.1.
+3 LS 551.11.
+4 LS 551.137.
+5 LS 551.151.
+6 LS 331, § 11.
+7 SR 311.0.
+8 SR 312.0.
+9 SR 354.1.
+10 Heute zweite Wagenklasse.
+11 Aufgehoben durch RRB vom 24. Januar 1996 (OS 53, 326). In Kraft seit
 24. Januar 1996.
 2
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 15
 
 551.111
 
-13
+12
 
 Dienstreglement für das kantonale Polizeikorps
 
 Fassung gemäss RRB vom 22. April 1998 (OS 54, 553). In Kraft seit 1. Januar
 1998.
-14 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 470). In Kraft seit
+13 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 470). In Kraft seit
 1. Januar 2005.
-15 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
+14 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
-16 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In Kraft
+15 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
-17 Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In
+16 Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 373; ABl 2010, 1242). In
 Kraft seit 1. Juli 2010.
+17 Fassung gemäss RRB vom 3. November 2010 (OS 65, 800; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 
 16
