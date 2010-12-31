@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.17"
 title: "Dolmetscherverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/211.17-067.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/211.17-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22390"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Dolmetscherverordnung
 
 Der Regierungsrat und der Plenarausschuss der obersten kantonalen Gerichte,
 
-gestützt auf §§ 130 Abs. 3 und 215 Abs. 2 des Gerichtsverfassungsgesetzes[^2] und § 13 des Verwaltungsrechtspflegegesetzes[^3],
+gestützt auf § 199 GOG[^2] und § 13 VRG[^3][^4]
 
 beschliessen:
 
@@ -33,7 +33,7 @@ Diese Verordnung gilt für sämtliche Aufträge zur mündlichen Übersetzung (Do
 <sup>1</sup> Die Fachgruppe besteht aus
 
 - a. je einer Vertreterin oder einem Vertreter des Obergerichts, der Bezirksgerichte und der Finanzdirektion,
-- b. je zwei Vertreterinnen oder Vertretern der Direktion der Justiz und des Innern sowie der Direktion für Soziales und Sicherheit[^4]. Die Direktionen können auch nur eine Person delegieren.
+- b. je zwei Vertreterinnen oder Vertretern der Direktion der Justiz und des Innern sowie der Direktion für Soziales und Sicherheit[^5]. Die Direktionen können auch nur eine Person delegieren.
 
 <sup>2</sup> Die Fachgruppe konstituiert sich selbst unter dem Vorsitz der Vertreterin oder des Vertreters des Obergerichts.
 
@@ -160,17 +160,17 @@ Einsicht in das Verzeichnis erhalten:
 
 <sup>1</sup> Mit der gegenseitigen Zustimmung zu einem Dolmetscher- oder Übersetzungseinsatz entsteht in diesem Umfang ein öffentlichrechtliches Vertragsverhältnis zwischen der Gerichts- oder Verwaltungsbehörde einerseits und der dolmetschenden oder übersetzenden Person anderseits.
 
-<sup>2</sup> Die Bestimmungen des OR[^5] über den einfachen Auftrag finden darauf sinngemäss Anwendung.
+<sup>2</sup> Die Bestimmungen des OR[^6] über den einfachen Auftrag finden darauf sinngemäss Anwendung.
 
 ###### § 17 Pflichten der Beauftragten
 
 <sup>1</sup> Die Beauftragten übertragen die Aussagen und Texte vollständig und möglichst wortgetreu in der direkten Rede. Sie enthalten sich dabei jeglicher eigenen Deutung und Parteinahme.
 
-<sup>2</sup> Die Beauftragten sind zur wahrheitsgemässen Übersetzung (Art. 307 StGB[^6]) und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB[^6]) verpflichtet.
+<sup>2</sup> Die Beauftragten sind zur wahrheitsgemässen Übersetzung (Art. 307 StGB[^7]) und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB[^7]) verpflichtet.
 
 <sup>3</sup> Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängiger Zustimmung der auftraggebenden Behörde zulässig.
 
-<sup>4</sup> Sie informieren die auftraggebende Behörde, wenn Ausschluss-, Ablehnungs- oder Ausstandsgründe im Sinne des Gerichtsverfassungsgesetzes[^2] oder Verwaltungsrechtspflegegesetzes[^3] vorliegen.
+<sup>4</sup> Sie informieren die auftraggebende Behörde, wenn Ausstandsgründe im Sinne der ZPO[^8], der StPO[^9] oder des VRG[^3] vorliegen.[^4]
 
 ###### § 18 Entschädigung
 
@@ -196,13 +196,13 @@ Für ihre Tätigkeit im Auftrag von Gerichts- und Verwaltungsbehörden gelten do
 
 # E. Schluss- und Übergangsbestimmungen
 
-###### § 21 Rechtsschutz
+###### § 21[^4] Rechtsschutz
 
-Gegen Entscheide der Fachgruppe oder deren Ausschuss ist der Rekurs an die Verwaltungskommission des Obergerichts zulässig. Der Rekurs ist innert 30 Tagen seit der Mitteilung des Entscheides schriftlich und begründet einzureichen. Er richtet sich nach den §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^3].
+Gegen Entscheide der Fachgruppe oder deren Ausschuss ist der Rekurs an die Verwaltungskommission des Obergerichts zulässig. Er richtet sich nach §§ 19ff. VRG[^3].
 
 ###### § 22 Weitergeltung von Sonderregelungen
 
-Vorbehalten bleiben die Vereinbarungen der Direktion für Soziales und Sicherheit[^4] mit Personalvermittlungsgesellschaften über den Einsatz und die Entschädigung von Dolmetscherinnen und Dolmetschern im Aufgabenbereich des Migrationsamtes.
+Vorbehalten bleiben die Vereinbarungen der Direktion für Soziales und Sicherheit[^5] mit Personalvermittlungsgesellschaften über den Einsatz und die Entschädigung von Dolmetscherinnen und Dolmetschern im Aufgabenbereich des Migrationsamtes.
 
 ###### § 23 Inkrafttreten
 
@@ -211,16 +211,16 @@ Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
 # Anhang: Entschädigungstarif
 
 - 1. Ansätze für Dolmetschen (einschliesslich Wartezeit)
-  - a. [^7] Werktage zwischen 06.00 Uhr und 20.00 Uhr Fr. 75/Std.
+  - a. [^10] Werktage zwischen 06.00 Uhr und 20.00 Uhr Fr. 75/Std.
 - b. Reisezeit höchstens 30 Min. pro Weg
-- c. [^7] Ausserordentlich schwierige Übersetzungen (besondere Gerichtsverfahren, komplexe Fachsprachen) Fr. 95/Std.
+- c. [^10] Ausserordentlich schwierige Übersetzungen (besondere Gerichtsverfahren, komplexe Fachsprachen) Fr. 95/Std.
 - d. Einsatz zwischen 20.00 Uhr und 06.00 Uhr oder an Samstagen, Sonntagen und Feiertagen Zuschlag von insgesamt 25%
-- e. [^7] Übersetzung besonders seltener Sprachen Fr. 95/Std. oder nach Vereinbarung
+- e. [^10] Übersetzung besonders seltener Sprachen Fr. 95/Std. oder nach Vereinbarung
 - f. Übersetzung auf Dienstreisen nach Vereinbarung
 - g. Bei länger dauernden Einsätzen, insbesondere dauerhaften Überwachungsmassnahmen nach Vereinbarung
-- 2. Ansätze für schriftliche Übersetzungen
-  - a. [^7] Entschädigung pro produzierte A4-Seite (mittleres Schriftbild; Aufrundung auf halbe bzw. ganze Seite) Fr. 75
-- b. [^7] Ausserordentlich schwierige Übersetzungen Fr. 95/Seite
+  - 2. Ansätze für schriftliche Übersetzungen
+- a. [^10] Entschädigung pro produzierte A4-Seite (mittleres Schriftbild; Aufrundung auf halbe bzw. ganze Seite) Fr. 75
+- b. [^10] Ausserordentlich schwierige Übersetzungen Fr. 95/Seite
 - c. Angeordnete Übersetzungen zwischen 20.00 Uhr und 06.00 Uhr oder an Samstagen, Sonntagen und Feiertagen Zuschlag von insgesamt 25%
 - d. Übersetzung besonders seltener Sprachen oder Gross-aufträge nach Vereinbarung
 - e. Bei länger dauernden Einsätzen, insbesondere dauerhaften Überwachungsmassnahmen nach Vereinbarung Die Ansätze verstehen sich ohne Mehrwertsteuer.
@@ -228,7 +228,10 @@ Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
 [^1]: OS 58, 260.
 [^2]: LS 211.1.
 [^3]: LS 175.2.
-[^4]: Heute: Sicherheitsdirektion (OS 61, 112).
-[^5]: SR 220.
-[^6]: SR 311.0.
-[^7]: Fassung gemäss Änderung vom 11. November 2009 (OS 64, 653; ABl 2009, 2277). In Kraft seit 1. Januar 2010.
+[^4]: Fassung gemäss Änderung vom 3./11. November 2010 (OS 65, 871; ABl 2010, 2512). In Kraft seit 1. Januar 2011.
+[^5]: Heute: Sicherheitsdirektion (OS 61, 112).
+[^6]: SR 220.
+[^7]: SR 311.0.
+[^8]: SR 272.
+[^9]: SR 312.0.
+[^10]: Fassung gemäss Änderung vom 11. November 2009 (OS 64, 653; ABl 2009, 2277). In Kraft seit 1. Januar 2010.
