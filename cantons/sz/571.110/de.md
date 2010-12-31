@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.110"
 title: "Gesundheitsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83802/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16971"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ a) die Zulassung und die Tätigkeit der Berufe, Organisationen und Einrichtungen
 1
 2
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 1
 
@@ -174,7 +174,7 @@ Im Übrigen vollziehen die Gemeinden die Bestimmungen zum Schutz vor
 Passivrauchen. Das zuständige Departement kann Weisungen erlassen.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 3
 
@@ -255,6 +255,13 @@ Angehörige sicher. Sie kann weitere Dienstleistungen anbieten.
 Die Gemeinden finanzieren die Angebote, soweit die Aufwendungen nicht
 durch gesetzliche Verpflichtungen Dritter oder die Person, die die Leistung
 beansprucht, gedeckt werden.
+3
+Für die Hauskrankenpflege erlässt der Regierungsrat insbesondere Bestimmungen über:
+a) das Leistungsangebot,
+b) die Berechnung und Festlegung der anrechenbaren Höchsttaxen,
+c) die Kostenbeteiligung der versicherten Person, wobei 10% des höchsten vom
+Bundesrat festgelegten Pflegebeitrages nicht überschritten werden darf,
+d) das Durchführungs- und Abrechnungsverfahren.
 
 § 16
 
@@ -293,21 +300,21 @@ a) wer in eigener fachlicher Verantwortung Krankheiten, Verletzungen und
 andere Störungen der körperlichen und seelischen Gesundheit an Menschen
 nach den Erkenntnissen der anerkannten Wissenschaften oder im Rahmen
 der wissenschaftlichen Forschung feststellt oder behandelt;
+
+1
+
+SRSZ 1.2.2011
+
+5
+
+571.110
 b) wer die Geburtshilfe ausübt;
 c) wer sich als Leistungserbringer in einem Beruf betätigt, der in der Gesetzgebung über die Krankenversicherung10 vorgesehen ist.
 2
 Der Regierungsrat bestimmt die einzelnen bewilligungspflichtigen Berufe und
 umschreibt das zulässige Tätigkeitsgebiet.
-1
-
-SRSZ 1.2.2010
-
-5
-
-571.110
-Er kann unter Berücksichtigung des Gefährdungspotenzials weitere bewilligungspflichtige Berufe bestimmen und deren zulässiges Tätigkeitsgebiet umschreiben.
 3
-
+Er kann unter Berücksichtigung des Gefährdungspotenzials weitere bewilligungspflichtige Berufe bestimmen und deren zulässiges Tätigkeitsgebiet umschreiben.
 § 19
 
 2. Vorbehaltene Tätigkeiten
@@ -353,22 +360,21 @@ im ganzen Kantonsgebiet frei ausgeübt werden.
 Die Bewilligung wird erteilt, wenn die Fachperson:
 a) einen nach Staatsvertrag, Bundesrecht, interkantonalem oder kantonalem
 Recht anerkannten Fähigkeitsausweis besitzt;
-b) über die erforderliche praktische Erfahrung verfügt;
-c) handlungsfähig ist und einen unbescholtenen Leumund geniesst;
-d) nicht an einer Krankheit leidet, die mit der beruflichen Tätigkeit unvereinbar
-ist.
 
 1
 
 6
 
 571.110
+b) über die erforderliche praktische Erfahrung verfügt;
+c) handlungsfähig ist und einen unbescholtenen Leumund geniesst;
+d) nicht an einer Krankheit leidet, die mit der beruflichen Tätigkeit unvereinbar
+ist.
+2
 Die Bewilligung kann mit Auflagen und Bedingungen verbunden sowie befristet
 werden.
 3
 Der Regierungsrat regelt das Bewilligungsverfahren.
-2
-
 § 23
 
 6. Erlöschen der Bewilligung
@@ -386,7 +392,6 @@ veröffentlichen.
 
 7. Bewilligungsentzug
 
-1
 Die Bewilligung kann durch das zuständige Amt auf bestimmte oder unbestimmte Zeit ganz oder teilweise entzogen werden:
 a) sofern eine Voraussetzung für die Erteilung der Bewilligung nicht mehr besteht;
 b) bei schwerwiegenden oder trotz Ermahnung wiederholten Verletzungen der
@@ -394,10 +399,12 @@ beruflichen Sorgfaltspflicht;
 c) bei schwerwiegenden oder trotz Ermahnung wiederholten Verstössen gegen
 diese Verordnung oder andere Vorschriften der Gesundheitsgesetzgebung;
 d) sofern die Inhaberin oder der Inhaber einer Bewilligung wegen eines Delikts
-bestraft wurde oder ein Strafverfahren wegen eines Verbrechens oder Vergehens eröffnet wurde, das im Zusammenhang mit der Berufsausübung steht.
+bestraft wurde oder ein Strafverfahren wegen eines Verbrechens oder Vergehens eröffnet wurde, das im Zusammenhang mit der Berufsausübung
+steht.
 2
 Vorbehalten bleiben ein durch den Richter ausgesprochenes Berufsverbot
 gemäss dem Schweizerischen Strafgesetzbuch12 und die übrigen Verwaltungsmassnahmen.
+1
 
 2. Bestimmungen zur Berufsausübung
 § 25
@@ -413,6 +420,11 @@ und Verantwortung delegieren, wenn diese dafür hinreichend qualifiziert sind
 und die erforderlichen Fähigkeitsausweise besitzen.
 1
 
+SRSZ 1.2.2011
+
+7
+
+571.110
 § 26 13
 
 2. Stellvertretung
@@ -423,17 +435,12 @@ Die Fachperson kann sich durch eine andere Fachperson vertreten lassen, die
 Eine Stellvertretung ist vor deren Beginn dem zuständigen Amt zu melden.
 1
 
-SRSZ 1.2.2010
-
-7
-
-571.110
-
 3. Rechte und Pflichten der Gesundheitsberufe
 § 27 14
 
 1. Sorgfalts- und Beistandspflicht
 
+1
 Wer einen bewilligungspflichtigen Gesundheitsberuf ausübt, hat bei seiner
 Tätigkeit alle Sorgfalt anzuwenden.
 2
@@ -443,12 +450,12 @@ abzuschliessen oder andere, gleichwertige Sicherheiten zu erbringen.
 3
 Sie sind verpflichtet, in dringenden Fällen sowie bei schweren Unglücksfällen
 und Katastrophen Hilfe zu leisten.
-1
 
 § 28
 
 2. Aufzeichnungspflicht
 
+1
 Wer einen bewilligungspflichtigen Gesundheitsberuf ausübt, hat die für seinen
 Beruf notwendigen Aufzeichnungen zu machen.
 2
@@ -459,7 +466,6 @@ zehn Jahren. Der Regierungsrat kann für bestimmte Tätigkeiten längere Aufbewa
 Wird eine selbstständige Praxistätigkeit aufgegeben, so ist für eine sichere
 Aufbewahrung der Aufzeichnungen zu sorgen, sofern diese nicht mit Einverständnis der Patientinnen oder Patienten der Nachfolgerin oder dem Nachfolger
 übergeben werden können.
-1
 
 § 29
 
@@ -479,18 +485,19 @@ das zuständige Amt aufgehoben werden.
 
 4. Anzeigepflicht
 
+1
 Wer einen bewilligungspflichtigen Gesundheitsberuf ausübt, ist verpflichtet,
 aussergewöhnliche Todesfälle unverzüglich den Polizeiorganen oder dem zuständigen Amt anzuzeigen.
-2
-Ohne Rücksicht auf das Berufsgeheimnis sind Wahrnehmungen, die auf ein
-Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit
-oder die Sittlichkeit schliessen lassen, den Polizeiorganen oder dem zuständigen
-Amt zu melden.
-1
 
 8
 
 571.110
+Ohne Rücksicht auf das Berufsgeheimnis sind Wahrnehmungen, die auf ein
+Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit
+oder die Sittlichkeit schliessen lassen, den Polizeiorganen oder dem zuständigen
+Amt zu melden.
+2
+
 § 31
 
 5. Notfalldienst
@@ -530,14 +537,19 @@ ist.
 
 3. Übrige Ausnahmen
 
+1
 Drogistinnen und Drogisten mit einer Berufsausübungsbewilligung ist die Abgabe von Arzneimitteln im Rahmen ihrer Abgabekompetenz erlaubt.
 2
 Den übrigen Inhaberinnen und Inhabern einer Berufsausübungsbewilligung ist
 nur die unmittelbare Anwendung der für die Behandlung notwendigen Arzneimittel erlaubt.
 3
 Spitäler dürfen für ihre Patientinnen und Patienten eine Spitalapotheke führen.
-1
 
+SRSZ 1.2.2011
+
+9
+
+571.110
 § 35
 
 4. Rezeptbefugnis
@@ -545,33 +557,29 @@ Spitäler dürfen für ihre Patientinnen und Patienten eine Spitalapotheke führ
 Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte,
 Zahnärztinnen und Zahnärzte und ausnahmsweise durch Apothekerinnen und
 Apotheker verordnet werden.
-SRSZ 1.2.2010
 
-9
-
-571.110
 V. Medizinische Organisationen und Einrichtungen
 § 36
 
 1. Zulassung
 
+1
 Als medizinische Organisationen und Einrichtungen gelten die Leistungserbringer gemäss der Gesetzgebung über die Krankenversicherung.
 2
 Der Regierungsrat kann weitere Organisationen und Einrichtungen zulassen,
 sofern eine Regelung aus Gründen der Qualitätssicherung für den Gesundheitsschutz erforderlich ist.
-1
 
 § 37
 
 2. Voraussetzungen
 
-1
 Die Zulassung setzt voraus, dass diese Institutionen den angebotenen Leistungen entsprechend eingerichtet sind und über das für eine fachgerechte Versorgung der Patientinnen und Patienten notwendige Personal verfügen.
 2
 Gegenüber dem zuständigen Amt ist die Inhaberin oder der Inhaber einer
 kantonalen Bewilligung als gesamtverantwortliche Person zu bezeichnen.
 3
 Die Bestimmungen über das Erlöschen einer Bewilligung gelten sinngemäss.
+1
 
 VI. Rechte und Pflichten der Patientinnen und Patienten
 
@@ -580,7 +588,6 @@ VI. Rechte und Pflichten der Patientinnen und Patienten
 
 1. Behandlungsgrundsätze
 
-1
 Jeder Person ist die ihrem Krankheitszustand entsprechende Behandlung zu
 gewähren. Sie hat Anspruch auf Achtung ihrer persönlichen Freiheit und Würde.
 2
@@ -588,6 +595,7 @@ Die Behandlung hat sich nach den anerkannten Berufsgrundsätzen, der Verhältnis
 3
 Unheilbar kranke und sterbende Menschen haben Anspruch auf eine angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den
 Grundsätzen der Palliativmedizin und -pflege.
+1
 
 § 39
 
@@ -596,7 +604,10 @@ a) Grundsatz
 
 1
 Sämtliche medizinischen und pflegerischen Massnahmen bedürfen der Zustimmung der Patientin oder des Patienten, bei Urteilsunfähigen der gesetzlichen Vertretung.
-2
+
+10
+
+571.110
 Bei Urteilsunfähigen, die keine gesetzliche Vertretung haben oder von deren
 gesetzlichen Vertretung die Zustimmung nicht zeitgerecht eingeholt werden
 kann, wird die Zustimmung zu den nach anerkannten Berufsregeln indizierten
@@ -605,10 +616,8 @@ Massnahmen vermutet.
 Patientenverfügungen sind im Rahmen der Rechtsordnung zu beachten. Der
 Regierungsrat kann darüber nähere Bestimmungen erlassen, insbesondere über
 die Gültigkeit der Patientenverfügungen sowie die Informations- und Anhörungsrechte im Falle einer Urteilsunfähigkeit.
+2
 
-10
-
-571.110
 § 40
 
 b) Ausnahme
@@ -656,7 +665,14 @@ Vorbehalten bleiben die gesetzlichen Auskunftspflichten.
 
 Die Patientin oder der Patient kann Einsicht in die Krankengeschichte und die
 dazu gehörenden Unterlagen nehmen oder Kopien davon verlangen.
-2
+
+1
+
+SRSZ 1.2.2011
+
+11
+
+571.110
 Dieses Recht steht bei unmündigen oder entmündigten Personen auch der
 gesetzlichen Vertretung zu, soweit urteilsfähige Patientinnen oder Patienten dem
 nicht widersprechen.
@@ -665,13 +681,8 @@ Nicht dem Einsichtsrecht unterliegen persönliche Notizen der behandelnden
 Personen sowie Angaben, die diesen von aussenstehenden Dritten anvertraut
 worden sind und die unter dem Schutz des Berufs- oder Amtsgeheimnisses
 stehen.
-1
+2
 
-SRSZ 1.2.2010
-
-11
-
-571.110
 § 44
 
 5. Mitwirkungspflicht
@@ -716,20 +727,21 @@ werden, wenn besondere gesetzliche Voraussetzungen vorliegen.
 2
 Besteht eine Patientin oder ein Patient gegen den ärztlichen Rat auf Entlassung, kann eine schriftliche Bestätigung verlangt werden.
 
-§ 48
+§ 48 16
 
 4. Obduktion
 
 Eine Obduktion darf vorgenommen werden, sofern die Zustimmung der Verstorbenen oder des Verstorbenen vorliegt oder an deren Stelle nächste Angehörige,
 die Lebenspartnerin oder der Lebenspartner zustimmen.
-2
-Vorbehalten bleibt die Obduktion nach den Bestimmungen der Strafprozessordnung16 und aus wichtigen Gründen, namentlich bei schweren Unglücksfällen
-und beim Verdacht auf übertragbare Krankheiten.
+
 1
 
 12
 
 571.110
+Vorbehalten bleibt die Obduktion nach den Bestimmungen der Schweizerischen Strafprozessordnung und aus wichtigen Gründen, namentlich bei schweren Unglücksfällen und beim Verdacht auf übertragbare Krankheiten.
+2
+
 VII. Verfahren und Rechtsschutz
 § 49
 
@@ -741,11 +753,10 @@ Abweichende Bestimmungen dieser Verordnung und des Bundesrechts bleiben
 vorbehalten.
 1
 
-§ 50
+§ 50 18
 
 2. Verwaltungsmassnahmen
 
-1
 Das zuständige Amt kann alle Verwaltungsmassnahmen treffen, die zum Vollzug dieser Verordnung sowie der Ausführungserlasse erforderlich sind, und dafür
 polizeiliche Hilfe in Anspruch nehmen.
 2
@@ -760,7 +771,8 @@ Verwertung oder Vernichtung anordnen, wenn mit einer dauernden Gefährdung zu re
 d) die Anpassung oder Schliessung von Räumen anordnen, die für die Ausübung der beruflichen Tätigkeit nicht geeignet oder für Patientinnen und
 Patienten nicht zumutbar sind.
 3
-Vorbehalten bleiben die Bestimmungen der Strafprozessordnung.18
+Vorbehalten bleiben die Bestimmungen der Schweizerischen Strafprozessordnung.19
+1
 
 § 51
 
@@ -768,7 +780,7 @@ Vorbehalten bleiben die Bestimmungen der Strafprozessordnung.18
 
 Für die Behandlung von Gesuchen und den Erlass von Verfügungen werden
 Gebühren nach der Gebührenordnung für die Verwaltung und die Rechtspflege
-im Kanton Schwyz19 erhoben
+im Kanton Schwyz20 erhoben
 § 52
 
 4. Kantonales Schiedsgericht
@@ -782,33 +794,31 @@ Das Schiedsgericht ist beschlussfähig, wenn neben den Vertretern der Beteiligte
 1
 2
 
+SRSZ 1.2.2011
+
+13
+
+571.110
 § 53
 
 b) Wahl der Vertreter
 
 1
 Der Regierungsrat wählt auf die Dauer von vier Jahren als Vertreter der Beteiligten je eine Vertreterin oder einen Vertreter sowie ein Ersatzmitglied der Versicherer und der Hauptgruppen der Leistungserbringer.
-
-SRSZ 1.2.2010
-
-13
-
-571.110
+2
 Kann infolge Ausstands von Vertretern nach Abs. 1 das Gericht nicht ordentlich
 besetzt werden, ergänzt es das Verwaltungsgericht durch ausserordentliche
 Mitglieder.
 3
 Die Schiedsrichterinnen und Schiedsrichter werden durch die Präsidentin oder
 den Präsidenten des Verwaltungsgerichts in ihr Amt eingewiesen und vereidigt.
-2
 
-§ 54
+§ 54 21
 
 c) Verfahren
 
 Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach
-den Bestimmungen für die verwaltungsgerichtliche Klage gemäss der Verordnung über die Verwaltungsrechtspflege20 und nach den Bestimmungen der Gerichtsordnung.21
-
+den Bestimmungen für die verwaltungsgerichtliche Klage gemäss der Verordnung über die Verwaltungsrechtspflege und nach den Bestimmungen der Justizverordnung.
 VIII. Straf-, Übergangs- und Schlussbestimmungen
 § 55 22
 
@@ -841,15 +851,16 @@ a) Allgemeines
 Mit Inkrafttreten dieser Verordnung endet die Amtsdauer des Sanitätsrates.
 Bestehende Sanitätskasten dürfen noch während sechs Monaten weitergeführt
 werden.
-3
-Hängige Verfahren werden von der nach bisherigem Recht zuständigen Instanz
-zu Ende geführt.
 1
 2
 
 14
 
 571.110
+Hängige Verfahren werden von der nach bisherigem Recht zuständigen Instanz
+zu Ende geführt.
+3
+
 § 57
 
 b) Bewilligungen zur Berufsausübung
@@ -900,14 +911,15 @@ a) Verordnung über die Volksschulen vom 25. Januar 197323
 
 § 61 Abs. 3
 Der Regierungsrat ist befugt, Vereinbarungen über den Besuch von Schulen und
-Heimen, über die Weiter- und Fortbildung der Lehrer, über gemeinsame Lehrmittel und weitere dem Vollzug dieser Verordnung dienende Massnahmen abzuschliessen und finanzielle Verpflichtungen einzugehen. Vorbehalten bleibt die
-Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die
-Beteiligung an interkantonalen Trägerschaften vorsehen.
-SRSZ 1.2.2010
+Heimen, über die Weiter- und Fortbildung der Lehrer, über gemeinsame Lehrmittel und weitere dem Vollzug dieser Verordnung dienende Massnahmen abzuSRSZ 1.2.2011
 
 15
 
 571.110
+
+schliessen und finanzielle Verpflichtungen einzugehen. Vorbehalten bleibt die
+Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die
+Beteiligung an interkantonalen Trägerschaften vorsehen.
 b) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai
 198324
 
@@ -938,14 +950,16 @@ d) Gesetz über die Landwirtschaft vom 5. Februar 197626
 § 4 Abs. 2 und 3 (neu)
 2
 Er kann hiezu eigene Schulen führen.
-3
+16
+
+571.110
+
 Der Regierungsrat kann mit Dritten hierüber auch Vereinbarungen abschliessen
 und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit
 des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an
 interkantonalen Trägerschaften vorsehen.
-16
+3
 
-571.110
 e) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom
 18. Oktober 197827
 
@@ -982,7 +996,6 @@ und Bestimmungen des kantonalen Rechts aufzuheben.
 
 5. Referendum, Vollzug, Inkrafttreten
 
-1
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
@@ -990,20 +1003,21 @@ Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlu
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
 des Inkrafttretens.32
-
 1
-GS 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l) und vom
-18. November 2009 (GS 22-80).
-2
-SRSZ 100.000.
-3
-Abs. 2 Bst. b und g (neu) in der Fassung vom 18. November 2009.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 17
 
 571.110
+1
+GS 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l), vom 18.
+November 2009 (JV, GS 22-82aj sowie GS 22-80) und vom 20. Mai 2010 (KRB Neuordnung
+Pflegefinanzierung, GS 22-102c).
+2
+SRSZ 100.000.
+3
+Abs. 2 Bst. b und g (neu) in der Fassung vom 18. November 2009.
 4
 Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21;
 Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe vom 3. Oktober 1951, SR
@@ -1017,7 +1031,7 @@ Abs. 4 aufgehoben am 18. November 2009.
 8
 Neu eingefügt am 18. November 2009.
 9
-Fassung vom 18. November 2009; Abs. 3 aufgehoben.
+Fassung vom 20. Mai 2010.
 10
 Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994, SR 832.10; Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995, SR 832.102.
 11
@@ -1031,17 +1045,17 @@ Fassung vom 18. November 2009 (Abs. 3 neu).
 15
 Abs. 3 neu eingefügt am 18. November 2009.
 16
-SRSZ 233.110.
+Abs. 2 in der Fassung vom 18. November 2009.
 17
 SRSZ 234.110.
 18
-SRSZ 233.110.
+Abs. 3 in der Fassung vom 18. November 2010.
 19
-SRSZ 173.111.
+SRSZ 233.110.
 20
-SRSZ 234.110.
+SRSZ 173.111.
 21
-SRSZ 231.110.
+Fassung vom 18. November 2010.
 22
 Abs. 1 in der Fassung vom 15. Februar 2006.
 23
@@ -1064,7 +1078,8 @@ GS 15-117.
 SRSZ 573.210.
 32
 In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderungen vom 15. Februar 2006 am
-1. Januar 2007 (Abl 2006 2090) und vom 18. November 2009 am 1. Januar 2010 und 1. Mai
-2010 (§ 9a) (Abl 2010 67).
+1. Januar 2007 (Abl 2006 2090), vom 18. November 2009 am 1. Januar 2010 und 1. Mai
+2010 (§ 9a) (Abl 2010 67) sowie am 1. Januar 2011 (Änderungen JV) und vom 20. Mai 2010
+am 1. Januar 2011 (Abl 2010 2418).
 
 18
