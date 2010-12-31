@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/119125/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/119131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -46,35 +46,7 @@ Falls das Gericht bei der Urteilsfällung den Verurteilten den sofortigen Antrit
 gewährt oder sie im vorzeitigen Straf- bzw. Massnahmenvollzug belässt, werden sie in eine
 Vollzugseinrichtung des FB überführt.
 Art. 5
-Übermittlung der Urteile und Strafakten
-Die Untersuchungsbehörden sowie die Gerichte teilen dem FB die Urteils- oder Beschlussformel
-unabhängig von der Rechtskraft unverzüglich mit, wenn
-a
-
-die sich im vorzeitigen oder ordentlichen Straf- bzw. Massnahmenvollzug befindenden Personen
-freigesprochen oder zu einer Geldstrafe, zu gemeinnütziger Arbeit oder zu einer bedingten oder
-teilbedingten Freiheitsstrafe verurteilt worden sind, [Fassung vom 13. 12. 2006]
-
-b
-
-die sich im vorzeitigen oder ordentlichen Straf- bzw. Massnahmenvollzug befindenden Personen
-zu einer unbedingten oder teilbedingten Freiheitsstrafe oder zu einer Massnahme verurteilt
-worden sind und in den vorzeitigen oder ordentlichen Straf- bzw. Massnahmenvollzug
-zurückkehren, [Fassung vom 13. 12. 2006]
-
-c
-
-die Verurteilten in Haft belassen oder neu in Haft gesetzt werden,
-
-d
-
-das Gericht den Verurteilten mit deren Einwilligung den sofortigen Antritt der Freiheitsstrafe
-[Fassung vom 13. 12. 2006] oder Massnahme bewilligt hat oder
-
-e
-
-die zu einer ambulanten oder stationären Massnahme Verurteilten in Freiheit weilen.
-
+... [Aufgehoben am 14. 10. 2009]
 Art. 6
 Vollzugsort
 1 Die Einweisungs- und Vollzugsbehörde [Fassung vom 14. 10. 2009] bestimmt den Vollzugsort.
@@ -85,6 +57,7 @@ Art. 7 [Fassung vom 14. 10. 2009]
 Einweisung
 Die Einweisungs- und Vollzugsbehörde prüft den Vollzugsfall anhand der zur Verfügung stehenden Akten
 und weist die Verurteilten mit Einweisungsverfügung in den Straf- oder Massnahmenvollzug ein.
+
 Art. 8
 Verlegung
 Die Einweisungs- und Vollzugsbehörde [Fassung vom 14. 10. 2009] kann Eingewiesene zur Fortsetzung
@@ -96,23 +69,12 @@ ihre Behandlung dies erfordert oder ihre Eingliederung dadurch eher erreicht wir
 
 Art. 9 [Fassung vom 14. 10. 2009]
 Aufschub des Straf- und Massnahmenantritts
-1 Die Einweisungs- und Vollzugsbehörde entscheidet über Gesuche um Aufschub des Straf- und
-
+Die Einweisungs- und Vollzugsbehörde entscheidet über Gesuche um Aufschub des Straf- und
 Massnahmenantritts.
-2 Artikel 242 des Bundesgesetzes vom 15. Juni 1934 über die Bundesstrafrechtspflege (BStP [SR 312.0])
-
-bleibt vorbehalten.
 Art. 10
 ... [Aufgehoben am 14. 10. 2009]
-Art. 11 [Fassung vom 13. 12. 2006]
-Vollstreckungsverjährung
-1 Ist der Eintritt der Vollstreckungsverjährung bei gemeinnütziger Arbeit ungewiss, ruft das FB den
-
-Entscheid der Anklagekammer des Obergerichts an.
-2 Beim Vollzug von Freiheitsstrafen und Massnahmen ruft die Regierungsstatthalterin oder der
-
-Regierungsstatthalter den Entscheid an. Bei Verurteilten ohne Wohnsitz im Kanton Bern erfolgt dies durch
-das FB.
+Art. 11
+... [Aufgehoben am 14. 10. 2009]
 2a. Einweisungs- und Vollzugsbehörde [Eingefügt am 14. 10. 2009]
 Art. 11a [Eingefügt am 14. 10. 2009]
 1 Die Abteilung Straf- und Massnahmenvollzug (ASMV) des FB mit ihren Dienststellen übt unter Vorbehalt
@@ -124,7 +86,6 @@ alle Aufgaben und Befugnisse als Vollzugsbehörde beim Vollzug von gemeinnützig
 3. Vollzugseinrichtungen
 3.1 Allgemein
 Art. 12
-
 Geschlossene Vollzugseinrichtungen [Fassung vom 13. 12. 2006]
 1 Geschlossene Vollzugseinrichtungen oder geschlossene Abteilungen einer offenen [Fassung vom 13. 12.
 
@@ -235,6 +196,7 @@ Massnahmenvollzug
 1 Zum Vollzug strafrechtlicher Massnahmen an Erwachsenen stehen im Kanton Bern folgende
 
 Einrichtungen zur Verfügung:
+
 1. Anstalten Thorberg:
 a
 
@@ -291,7 +253,6 @@ männlichen jungen Erwachsenen im konkordatlichen Massnahmenzentrum für junge E
 Artikel 61 StGB in den Anstalten Hindelbank durchgeführt werden.
 Art. 19
 Administrative und fürsorgerische Freiheitsentziehung
-
 1 Unter Berücksichtigung der Trennungsvorschriften kann die Freiheitsentziehung im besonderen Regime
 
 der Durchsetzungs-, Vorbereitungs- und Ausschaffungshaft [Fassung vom 14. 10 .2009] in bernischen
@@ -315,6 +276,7 @@ ein Vollzugsauftrag oder eine Einweisungsverfügung erforderlich.
 Art. 22
 Vollzugseinrichtung
 Die Bewachungsstation am Inselspital ist eine Gefängnisabteilung des FB.
+
 Art. 23
 Aufnahme
 1 Die Bewachungsstation am Inselspital dient der Unterbringung verunfallter, somatisch und/oder
@@ -381,6 +343,7 @@ Organisation
 
 Art. 29
 Jahresbericht
+
 Die Fachkommissionen berichten der Amtsleitung FB jährlich über ihre Tätigkeit.
 Art. 30
 Entschädigung
@@ -480,12 +443,18 @@ Eintragsberechtigung
 Eintragsberechtigt ist das FB.
 Art. 36
 Leseberechtigung
-1 Leseberechtigungen haben die Mitarbeiterinnen und Mitarbeiter des FB [Fassung vom 14.10.2009] , wenn
+1 Leseberechtigungen haben die Mitarbeiterinnen und Mitarbeiter des FB [Fassung vom 14. 10. 2009] ,
 
-und soweit sie diese für die Erfüllung ihrer Aufgaben benötigen.
-2 Das FB erteilt den inner- und ausserkantonalen Strafverfolgungs- und Justizbehörden Auskunft über die
+wenn und soweit sie diese für die Erfüllung ihrer Aufgaben benötigen.
+2 Das FB kann innerkantonalen Strafverfolgungs- und Justizbehörden Leseberechtigungen einräumen,
 
-Registerdaten, soweit die anfragende Stelle ein begründetes Interesse nachweisen kann.
+wenn und soweit sie diese zur Aufenthaltsnachforschung oder im Zusammenhang mit einer Verurteilung
+zu gemeinnütziger Arbeit benötigen. [Fassung vom 14. 10. 2009]
+3 Das FB erteilt den inner- und ausserkantonalen Strafverfolgungs- und Justizbehörden Auskunft über die
+
+Registerdaten, soweit die anfragende Stelle ein begründetes Interesse nachweisen kann. [Entspricht dem
+bisherigen Absatz 2]
+
 Art. 37
 Verantwortung
 1 Jede zugriffsberechtigte Behörde sorgt für die Einhaltung des Datenschutzes.
@@ -502,7 +471,6 @@ Sicherheit der Informatiksysteme und –anwendungen des Bundes massgeblichen Vor
 Weisungen sinngemäss anwendbar.
 Art. 40
 Auskunftsrecht
-
 1. Grundsatz
 1 Jede Person kann beim FB [Fassung vom 14. 10. 2009] Auskunft verlangen, ob über sie Daten gemäss
 
@@ -579,7 +547,6 @@ für die Gesundheit oder das Leben der Eingewiesenen besteht.
 
 und eingelagert worden sind, sind die Eingewiesenen selbst verantwortlich.
 6.2 Betreuung und Seelsorge
-
 Art. 45
 Betreuung
 Sämtliche Tätigkeiten der Mitarbeiterinnen und Mitarbeiter einer Vollzugseinrichtung orientieren sich am
@@ -601,6 +568,7 @@ und -seelsorger [Fassung vom 14. 10. 2009] .
 5 Die Gefängnisseelsorgerinnen [Fassung vom 14. 10. 2009] und -seelsorger müssen dem bernischen
 
 Kirchendienst angehören. Im Übrigen gelten die Richtlinien über den Dienst der Kirchen in den Heimen
+
 und Anstalten des Straf- und Massnahmenvollzugs sowie in den Gefängnissen des Kantons Bern.
 6 Die Leitung der Vollzugseinrichtung regelt Einsatz und gegenseitige Information mit den
 
@@ -653,6 +621,7 @@ Art. 54
 Therapie
 Therapeutische Massnahmen sind auf das Vollzugsziel auszurichten; sie haben auf die Bedürfnisse und
 Möglichkeiten der Eingewiesenen Rücksicht zu nehmen.
+
 6.4 Aus- und Weiterbildung, Arbeitsentgelt
 Art. 55
 Berufliche und schulische Aus- und Weiterbildung
@@ -690,7 +659,6 @@ Das Arbeitsentgelt wird nicht gekürzt bei amtlichen Besuchen, Therapiesitzungen
 Ausbildungen, die während der ordentlichen Arbeitszeiten stattfinden. Die Hausordnung der
 Vollzugseinrichtung regelt das Nähere.
 Art. 59
-
 4. Reduziertes Arbeitsentgelt
 Bei Krankheit, Unfall, unabsichtlich herbeigeführter Arbeitsunfähigkeit oder fehlender
 Beschäftigungsmöglichkeit wird ein durch die Leitung der Vollzugseinrichtung festzusetzender Teil des
@@ -710,6 +678,7 @@ eröffnet wird. Er dient zur Deckung der persönlichen Bedürfnisse, insbesonder
 Gesellschaft und für Zahlungen, die in einem direkten Zusammenhang mit dem Vollzugsziel stehen. Auf
 begründeten Antrag der Eingewiesenen kann die Leitung der Vollzugseinrichtung Zahlungen aus dem
 Sperrkonto auch für andere Zwecke bewilligen.
+
 3 Die Leitung der Vollzugseinrichtung sorgt mit einem Bestellsystem oder mit einer Lagerhaltung dafür,
 
 dass die Eingewiesenen die gebräuchlichsten Gegenstände des täglichen Bedarfs einkaufen können.
@@ -750,7 +719,6 @@ Freizeitverhalten zu fördern.
 2 Die Vollzugseinrichtung stellt im Rahmen ihrer Möglichkeiten geeignete Räumlichkeiten und
 
 Einrichtungen für eine aktive und zeitgemässe Freizeitgestaltung zur Verfügung. Die Leitung der
-
 Vollzugseinrichtung sorgt durch ausgebildetes Personal für die Leitung und Überwachung der Aktivitäten.
 3 Die Eingewiesenen beteiligen sich im Rahmen ihrer Möglichkeiten an den Kosten für das
 
@@ -811,7 +779,6 @@ werden.
 2 Lehnt das Opfer den Kontakt zum Täter ab oder lehnt es jegliche Art von direkter Wiedergutmachung
 
 ab, so kann lediglich substitutive Wiedergutmachung geleistet werden.
-
 8. Progressionsstufen und Beendigung des Vollzugs
 Art. 72 [Fassung vom 13. 12. 2006]
 Progressionsstufen
@@ -830,6 +797,7 @@ Art. 74
 Individuelle Vereinbarungen
 Die Detailbestimmungen der Progressionsstufe werden zwischen der Leitung der Vollzugseinrichtung und
 den Eingewiesenen individuell vereinbart und schriftlich festgehalten.
+
 Art. 75
 Widerruf
 Die Einweisungs- und Vollzugsbehörde kann eine bewilligte Progressionsstufe widerrufen, wenn sich die
@@ -869,7 +837,6 @@ Anwendungsbereich
 1. Tageweiser Vollzug
 Freiheitsstrafen von nicht mehr als vier [Fassung vom 13. 12. 2006] Wochen können im tageweisen Vollzug
 vollzogen werden.
-
 Art. 80 [Fassung vom 13. 12. 2006]
 2. Halbgefangenschaft
 1 Freiheitsstrafen von nicht mehr als zwölf Monaten werden in der Regel in der Form der
@@ -888,6 +855,7 @@ Treffen mehrere Freiheitsstrafen im Vollzug zusammen, werden diese entsprechend 
 vollzogen.
 Art. 83
 Voraussetzungen [Fassung vom 13. 12. 2006]
+
 Der Freiheitsentzug in der Form des tageweisen Vollzugs oder der Halbgefangenschaft setzt voraus, dass
 a
 
@@ -931,7 +899,6 @@ Art. 86
 Für den Vollzug der Strafe in der Form des tageweisen Vollzugs oder der Halbgefangenschaft haben die
 Verurteilten eine Arbeits- oder Ausbildungsbestätigung [Fassung vom 13. 12. 2006] oder einen
 entsprechenden Nachweis zu erbringen.
-
 Art. 87
 ... [Aufgehoben am 13. 12. 2006]
 Art. 88
@@ -950,6 +917,7 @@ Betreuung.
 Art. 90
 3. Gemeinnützige Arbeit
 ... [Aufgehoben am 13. 12. 2006]
+
 9.2 Sonderbestimmungen für die Halbgefangenschaft
 Art. 91
 1 Verurteilten kann während des Vollzugs in der Form der Halbgefangenschaft im Rahmen der
@@ -1009,7 +977,6 @@ Die Vollzugsbehörde [Fassung vom 14. 10. 2009] stellt für die Durchführung de
 erforderlichen Arbeitsplätze zur Verfügung und stellt sicher, dass genügend geeignete Arbeitsplätze für
 schwervermittelbare Verurteilte zur Verfügung stehen. Es schliesst dazu mit geeigneten Institutionen
 Vereinbarungen ab.
-
 Art. 92
 Pflichten der Verurteilten
 1 Die Verurteilten haben die Weisungen der Vollzugsbehörde [Fassung vom 14. 10. 2009] sowie,
@@ -1023,11 +990,11 @@ wenn das Fernbleiben entschuldigt ist.
 
 2009]unverzüglich jeden Wohnsitzwechsel.
 
-Art. 93
-Antrag auf Umwandlung, Zuweisung eines anderen Arbeitsplatzes [Fassung vom 13. 12. 2006]
-1 Das FB beantragt dem Gericht, welches das rechtskräftige Urteil gefällt hat, die Umwandlung in eine
+Art. 93 [Fassung vom 14. 10. 2009]
+Antrag auf Umwandlung, Zuweisung eines anderen Arbeitsplatzes
+1 Die Vollzugsbehörde beantragt dem Gericht, welches das erstinstanzliche Urteil gefällt hat, die
 
-Geld- oder Freiheitsstrafe, wenn die Verurteilten trotz Mahnung [Einleitungssatz Fassung vom 13. 12. 2006]
+Umwandlung in eine Geld- oder Freiheitsstrafe, wenn die Verurteilten trotz Mahnung
 a
 
 ohne genügende Entschuldigung wiederholt der Arbeit fernbleiben oder die Arbeit abbrechen,
@@ -1035,7 +1002,7 @@ ohne genügende Entschuldigung wiederholt der Arbeit fernbleiben oder die Arbeit
 b
 
 mit der Arbeitsleistung hinter den Anforderungen zurückbleiben, die billigerweise an sie gestellt
-werden können, [Fassung vom 13. 12. 2006]
+werden können,
 
 c
 
@@ -1052,13 +1019,15 @@ unzumutbar machen oder
 
 f
 
-im Verlauf des Vollzugs die Zustimmung zur Leistung gemeinnütziger Arbeit widerrufen. [Fassung
-vom 13. 12. 2006]
+im Verlauf des Vollzugs die Zustimmung zur Leistung gemeinnütziger Arbeit widerrufen.
 
-2 Den Verurteilten ist, sofern nicht die Voraussetzungen für einen Antrag auf Umwandlung [Fassung vom
+2 Befinden sich die Verurteilten länger als drei Monate in Untersuchungshaft, im Freiheitsstraf- oder
 
-13. 12. 2006] nach Absatz 1 vorliegen, ein anderer Arbeitsplatz zuzuweisen, namentlich wenn
+stationären Massnahmevollzug, beantragt die Vollzugsbehörde die Umwandlung ohne vorgängige
+Mahnung.
+3 Den Verurteilten ist, sofern nicht die Voraussetzungen für einen Antrag auf Umwandlung nach Absatz 1
 
+vorliegen, ein anderer Arbeitsplatz zuzuweisen, namentlich wenn
 a
 
 die Begünstigten die Weiterbeschäftigung ohne Verschulden der Verurteilten ablehnen,
@@ -1087,7 +1056,6 @@ Art. 97 bis 103
 Art. 104
 Durchgehende Betreuung
 Während der Untersuchungshaft erfolgt die Betreuung in Absprache mit der zuständigen
-
 Verfahrensleitung, während des Straf- und Massnahmenvollzugs in Zusammenarbeit mit der
 Vollzugsbehörde und der Vollzugseinrichtung.
 Art. 105
@@ -1106,6 +1074,7 @@ Mitwirkungspflichten
 Die betroffenen Personen sind verpflichtet, den ihnen im Urteil bzw. in der Verfügung auferlegten
 Weisungen sowie den Absprachen mit den Bewährungshelferinnen und Bewährungshelfern gewissenhaft
 nachzukommen.
+
 Art. 107
 Mitteilungspflicht
 Entziehen sich die betroffenen Personen beharrlich der angeordneten Bewährungshilfe, hat das FB der
@@ -1137,7 +1106,6 @@ Vormundschaftsorganen zusammen.
 2 Das FB kann zur Beschaffung von Unterkünften und Arbeitsplätzen mit sozialen Institutionen
 
 Zusammenarbeitsvereinbarungen abschliessen.
-
 Art. 114
 Entschädigung an Dritte
 Werden Aufgaben im Bereich der Bewährungshilfe oder der gemeinnützigen Arbeit [Fassung vom 14. 10.
@@ -1154,6 +1122,7 @@ Reglement.
 Art. 116 bis 121
 ... [Aufgehoben am 14. 10. 2009]
 12a. Bestimmungen über den Vollzug an Gemeingefährlichen [Eingefügt am 14. 10. 2009]
+
 Art. 122
 Gestützt auf die konkordatlichen Richtlinien erlässt das FB Bestimmungen über den Vollzug an als
 gemeingefährlich beurteilten Personen.
@@ -1187,7 +1156,6 @@ Disziplinarentscheid, Abklärung und Eröffnung
 4 Der Entscheid wird den Eingewiesenen mit einer kurzen Begründung schriftlich eröffnet. Der
 
 Disziplinarentscheid hat eine Rechtsmittelbelehrung zu enthalten.
-
 Art. 127
 Einschluss
 Der Einschluss wird ausserhalb der Arbeitszeit in der eigenen oder einer leer stehenden Unterkunft oder
@@ -1206,6 +1174,7 @@ verschaffen.
 beizuziehen.
 Art. 129
 Disziplinarraum
+
 1 Der Disziplinarraum muss eine genügende Frischluftzufuhr und über Tag eine genügende natürliche
 
 Belichtung gewährleisten. Er verfügt über einen eigenen Sanitärbereich.
@@ -1260,7 +1229,6 @@ Sicherheit
 Die Leitung der Vollzugseinrichtung trifft Vorkehrungen für die betriebliche Sicherheit und erlässt die dafür
 notwendigen Weisungen, insbesondere in den Bereichen Wohnen, Arbeit und Freizeit.
 Art. 133
-
 Einsatzmittel
 Zur Gewährleistung der betrieblichen Sicherheit stehen der Leitung der Vollzugseinrichtung eigenes
 Personal und technische Hilfsmittel zur Verfügung. Bei Bedarf können Polizeieinheiten, Sanität und
@@ -1334,7 +1302,6 @@ vorfinanziert. Das zur Gewährung von Sozialhilfe zuständige Gemeinwesen prüft
 Rückerstattungsansprüche gegenüber Dritten und übernimmt das Inkasso.
 Art. 139
 Übrige Vollzugskosten
-
 Übrige Vollzugskosten sind
 a
 
@@ -1361,6 +1328,7 @@ Das zur Gewährung von Sozialhilfe zuständige Gemeinwesen ist die Gemeinde, in 
 Vollzugseinrichtung Eingewiesene ihren zivilrechtlichen Wohnsitz haben.
 Art. 141
 Einnahmen bei Eingewiesenen mit Wohnsitz im Kanton Bern
+
 1 Das zur Gewährung von Sozialhilfe zuständige Gemeinwesen führt die Einnahmen aus dem Verfahren
 
 auf Rückerstattungsansprüche gegenüber Dritten dem Lastenausgleich Sozialhilfe zu.
@@ -1405,16 +1373,16 @@ geleisteten Aufwands in Rechnung gestellt.
 Kostengutsprache ein.
 Art. 145
 Kosten während der Dauer der Untersuchungshaft
-
 1 Die Vollzugseinrichtung stellt der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion die
 
 ordentlichen Vollzugskosten der Untersuchungshaft periodisch in Rechnung.
 2 Die ausserordentlichen Vollzugskosten der Untersuchungshaft werden der zuständigen Stelle der Justiz-
 
 , Gemeinde- und Kirchendirektion laufend in Rechnung gestellt.
-3 In der Regel holt die Vollzugseinrichtung vorgängig bei den zuständigen Untersuchungsrichterämtern
+3 In der Regel holt die Vollzugseinrichtung vorgängig bei den zuständigen Staatsanwaltschaften [Fassung
 
-eine Kostengutsprache ein.
+vom 14. 10. 2009] eine Kostengutsprache ein.
+
 15.2 Kostenbeteiligung
 Art. 146
 Ausserordentliche Vollzugskosten [Fassung vom 13. 12. 2006]
@@ -1426,6 +1394,7 @@ mitfinanzieren müssen.
 3 Ohne Zustimmung der Eingewiesenen dürfen keine Belastungen auf dem Sperrkonto erfolgen, wenn
 
 dadurch der Saldo unter 2 500 Franken fallen würde.
+
 Art. 147
 Vollzugskosten von Freiheitsstrafen [Fassung vom 13. 12. 2006]
 1 Erzielen die Verurteilten während des Vollzugs der Strafe in der Form von Halbgefangenschaft oder der
@@ -1465,7 +1434,6 @@ Folgende Erlasse werden aufgehoben:
 1. Verordnung vom 3. Juli 1991 über den Vollzug von Freiheitsstrafen in der Form der
 gemeinnützigen Arbeit (BSG 341.15),
 2. Verordnung vom 25. April 1946 über das Bussenabverdienen (BSG 341.22),
-
 3. Regierungsratsbeschluss Nr. 3293 vom 19. Oktober 1994.
 Art. 151
 Inkrafttreten
@@ -1480,6 +1448,7 @@ Anhang
 5.5.2004 V
 BAG 04–31, in Kraft am 1. 7. 2004
 Änderungen
+
 13.12.2006 V
 BAG 07–19, in Kraft am 1. 1. 2007
 Übergangsbestimmungen
@@ -1501,7 +1470,6 @@ Strafdauer nach Abzug der Untersuchungshaft weniger als sechs Monate, wird sie i
 der Regel in der Form der Halbgefangenschaft vollzogen.
 Treffen mehrere Freiheitsstrafen im Vollzug zusammen, werden diese als Einheit
 betrachtet und wird zum Vollzug auf die Gesamtdauer abgestellt.
-
 2.2 Voraussetzungen
 2.2.1 Tageweiser Vollzug und Halbgefangenschaft Die Voraussetzungen für den
 Vollzug der Freiheitsstrafe im tageweisen Vollzug und in der
@@ -1542,6 +1510,7 @@ Das Gesuch für den Vollzug einer Freiheitsstrafe in der Form der
 gemeinnützigen Arbeit ist innerhalb von zehn Tagen nach der Aufforderung
 zum Strafantritt bei der Vollzugsbehörde einzureichen. Der Entscheid erfolgt
 mittels Verfügung. [Fassung vom 14. 10. 2009]
+
 2.4 Durchführung
 2.4.1 Gemeinsame Bestimmungen
 Die Durchführung des Vollzugs in der Form des tageweisen Vollzugs, der
@@ -1551,57 +1520,25 @@ Artikeln 88, 89, 91, 91 b und 92.
 Die Verurteilten haben die gemeinnützige Arbeit neben der bisherigen Arbeit
 oder Ausbildung zu leisten. Arbeitslosigkeit schliesst den Vollzug von
 Freiheitsstrafen in der Form der gemeinnützigen Arbeit nicht aus.
-3. Dieses Übergangsbestimmungen finden bis zum 31. Dezember 2011 Anwendung.
 2.5 Widerruf, Zuweisung eines anderen Arbeitsplatzes
-14.10.2009
-V
-Verzichten
-die Verurteilten auf den Vollzug der Freiheitsstrafe in der Form der
-gemeinnützigen
-oder ist ein Abbruch der Verbüssung in der Form der
-BAG 09–124,
-in Kraft am Arbeit
-1. 1. 2010
+Verzichten die Verurteilten auf den Vollzug der Freiheitsstrafe in der Form der
+gemeinnützigen Arbeit oder ist ein Abbruch der Verbüssung in der Form der
 gemeinnützigen Arbeit angezeigt, widerruft das FB bei Vorliegen eines Grundes im
-Übergangsbestimmungen
-Sinne von
-Artikelfür
-93den
-Absatz
-1 die
-Verfügung.
-Unter den
-Voraussetzungen
-von Artikel
-93
-Diese Änderung
-ist auch
-Vollzug
-von
-gemeinnütziger
-Arbeit,
-von Freiheitsstrafen
-und von
-Absatz
-2 weist das
-den
-Verurteilten
-einenausgesprochen
-anderen Arbeitsplatz
-Massnahmen
-anwendbar,
-dieFB
-vor
-deren
-Inkrafttreten
-wordenzu.
-und noch nicht oder noch
-Wird
-die Bewilligung
-widerrufen, ordnet das FB den Vollzug der noch zu verbüssenden
-nicht ganz
-vollzogen
-sind.
+Sinne von Artikel 93 Absatz 1 die Verfügung. Unter den Voraussetzungen von Artikel 93
+Absatz 2 weist das FB den Verurteilten einen anderen Arbeitsplatz zu.
+Wird die Bewilligung widerrufen, ordnet das FB den Vollzug der noch zu verbüssenden
 Freiheitsstrafen an.
 Der Vollzug der Reststrafe richtet sich nach den Artikeln 78, 79, 80 und 82. [Fassung
 vom 14. 10. 2009]
+
+3. Dieses Übergangsbestimmungen finden bis zum 31. Dezember 2011 Anwendung.
+14.10.2009 V
+BAG 09–124, in Kraft am 1. 1. 2010
+Übergangsbestimmungen
+Diese Änderung ist auch für den Vollzug von gemeinnütziger Arbeit, von Freiheitsstrafen und von
+Massnahmen anwendbar, die vor deren Inkrafttreten ausgesprochen worden und noch nicht oder noch
+nicht ganz vollzogen sind.
+Inkrafttreten
+Die Artikel 5, 11, 36 Absatz 2, 93 und 145 treten gleichzeitig mit dem Einführungsgesetz vom 11. Juni
+2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) in
+Kraft [1. 1. 2011.]
