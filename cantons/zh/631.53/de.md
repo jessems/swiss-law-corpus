@@ -1,334 +1,337 @@
 ---
 jurisdiction: "ZH"
 number: "631.53"
-title: "Verordnung über die Organisation und das Verfahren der Steuerrekurskommissionen"
+title: "Organisationsverordnung des Steuerrekursgerichts"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/123241/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22184"
 format: "pdf"
 ---
 
-Organisation und Verfahren der Steuerrekurskommissionen – V
+Organisationsverordnung des Steuerrekursgerichts (OV StRG)
 
 631.53
 
-Verordnung
-über die Organisation und das Verfahren
-der Steuerrekurskommissionen
-(vom 29. April 1998)1
-Der Regierungsrat beschliesst:
+Organisationsverordnung
+des Steuerrekursgerichts (OV StRG)
+(vom 12. November 2010)1, 2
+Das Verwaltungsgericht,
+gestützt auf § 118 lit. a des Steuergesetzes vom 8. Juni 19973,
+beschliesst:
 
-A. Organisation
-§ 1. Der Regierungsrat bestellt auf Antrag der Direktion der Steuerrekurskommissionen
-Justiz und des Innern3 drei Steuerrekurskommissionen.
-A. Wahl, Anzahl
+A. Zentrale Organe
+§ 1. 1 Das Plenum besteht aus der Gerichtspräsidentin oder dem Plenum
+Gerichtspräsidenten und den weiteren Mitgliedern gemäss § 113 Abs. 2 a. ZusammenStG. Die Gerichtspräsidentin oder der Gerichtspräsident führt den setzung und
+BeschlussVorsitz.
+fassung
+2 Das Plenum ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist.
+3 Jedes Mitglied ist zur Stimmabgabe verpflichtet. Bei Stimmengleichheit zählt die Stimme der bzw. des Vorsitzenden doppelt.
+§ 2. 1 Das Plenum konstituiert sich jeweils bei Beginn und auf Mitte b. Konstituieeiner Amtsperiode. Bei Bedarf kann es sich auch in der Zwischenzeit rung
+neu konstituieren.
+2 Das Plenum beschliesst bei seiner Konstituierung über:
+a. die Zahl der Abteilungen,
+b. die Zuständigkeit für die Geschäftsbehandlung sowie den weiteren
+Aufgabenbereich jeder Abteilung,
+c. die Zuweisung seiner Mitglieder an die Abteilungen.
+3 Es wählt bei seiner Konstituierung:
+a. die Gerichtspräsidentin oder den Gerichtspräsidenten als Abteilungspräsidentin oder Abteilungspräsidenten und die weiteren
+Abteilungspräsidentinnen und Abteilungspräsidenten,
+b. aus dem Kreis der weiteren Abteilungspräsidentinnen und Abteilungspräsidenten die Stellvertreterin oder den Stellvertreter der
+Gerichtspräsidentin oder des Gerichtspräsidenten,
+c. bei einer geraden Anzahl von Abteilungen aus dem Kreis seiner
+Mitglieder ein zusätzliches Geschäftsleitungsmitglied.
 
-§ 2. Die Aufsicht über den Geschäftsgang der Rekurskommissio- B. Aufsicht
-nen obliegt der Direktion der Justiz und des Innern3.
-§ 3. Zuständig sind für
-C. Zuständigkeit
-a) Streitigkeiten über Grundsteuern die Rekurskommission III;
-3
-b) die übrigen Streitigkeiten einschliesslich Geschäfte betreffend
-direkte Bundessteuer und Wehrpflichtersatz die Rekurskommissionen I und II.
-Aus wichtigen Gründen kann die Präsidentenkonferenz eine
-abweichende Zuständigkeit anordnen.
-§ 4. Jede Rekurskommission besteht aus einer vollamtlichen Prä- D. Bestand
-sidentin oder einem vollamtlichen Präsidenten, aus zwei vollamtlichen
-und vier nebenamtlichen Mitgliedern sowie aus der erforderlichen
-Zahl von nebenamtlichen Ersatzmitgliedern.
-§ 5. Die Präsidentinnen oder Präsidenten der Rekurskommis- Organe
-sionen bilden die Präsidentenkonferenz.
-A. Präsidentenkonferenz
-
-Der Präsidentenkonferenz obliegt
-a) die interne Aufsicht;
-b) die gegenseitige Information über wichtige Entscheide;
-c) die Koordination der Rechtsprechung;
-d) die Beratung grundsätzlicher Rechtsfragen auf Ersuchen eines
-Mitglieds der Präsidentenkonferenz;
-e) die Ordnung der Geschäftsverteilung der Rekurskommissionen;
-
-1. 10. 04 - 46
+1. 1. 11 - 71
 
 1
 
 631.53
 
-Organisation und Verfahren der Steuerrekurskommissionen – V
+Organisationsverordnung des Steuerrekursgerichts (OV StRG)
 
-f) der Einsatz einer juristischen Sekretärin oder eines juristischen
-Sekretärs ausserhalb seiner Stamm-Rekurskommission bei fehlender Einigung der betroffenen Präsidien;
-g) die Vorbereitung von Anträgen an die Direktion der Justiz und des
-Innern3;
-h) die Verabschiedung des Geschäftsberichts;
-i) die Antragstellung oder Erledigung der zugewiesenen Personalgeschäfte;
-k) die Wahl der Stellvertreterin oder des Stellvertreters der Geschäftsleiterin oder des Geschäftsleiters.
-Die Konferenz fasst ihre Beschlüsse mit Mehrheitsentscheid. Bei
-Stimmengleichheit zählt die Stimme des vorsitzenden Mitglieds doppelt.
-B. Geschäftsleiterin/Geschäftsleiter
-1. Wahl
+c. Geschäftsordnung
 
-§ 6. Der Regierungsrat wählt aus dem Kreis der Präsidentinnen
-oder Präsidenten die Geschäftsleiterin bzw. den Geschäftsleiter auf
-eine Amtsdauer.
+§ 3. 1 Das Plenum erlässt die Geschäftsordnung des Steuerrekursgerichts.
+2 Die Geschäftsordnung regelt insbesondere die Zuständigkeit zur
+Vornahme von Mitarbeitendenbeurteilungen und kann dabei von § 7
+dieser Verordnung abweichen
 
-2. Aufgaben
+d. Weitere
+Kompetenzen
 
-§ 7. Der Geschäftsleiterin oder dem Geschäftsleiter obliegt
-a) die Vertretung der Rekurskommissionen nach aussen;
-b) die Leitung der Präsidentenkonferenz;
-c) die Umsetzung der Beschlüsse der Präsidentenkonferenz;
-d) die Erledigung der Geschäfte, die nicht in die Zuständigkeit der
-Präsidentenkonferenz fallen;
-e) die Überwachung des Geschäftsgangs;
-f) die Erledigung der Personalgeschäfte des administrativen Sekretariates im zugewiesenen Rahmen.
+§ 4. 1 Das Plenum beschliesst über:
+a. Stellungnahmen an das Verwaltungsgericht und andere Behörden,
+soweit es um Angelegenheiten geht, welche für die Organisation
+und den Geschäftsgang des Gerichts von grundlegender Bedeutung
+sind,
+b. den Vorschlag von Ersatzmitgliedern gemäss § 113 Abs. 2 Satz 2
+StG3,
+c. den Einsatz von Ersatzmitgliedern mit zeitlich bestimmtem Pensum unter Vorbehalt der Genehmigung durch das Verwaltungsgericht,
+d. Justizverwaltungsgeschäfte, welche die Geschäftsleitung überwiesen
+hat.
+2 Es ernennt die Leitende Gerichtsschreiberin oder den Leitenden
+Gerichtsschreiber sowie deren bzw. dessen Stellvertreterin oder Stellvertreter.
 
-Rekurskommission
-A. Präsidentin/
-Präsident
+Geschäftsleitung
+a. Zusammensetzung
 
-§ 8. Der Präsidentin oder dem Präsidenten obliegt
-a) die Verantwortung für den ordnungsgemässen Geschäftsgang der
-Rekurskommission;
-b) die Überwachung der Pflichterfüllung der Mitglieder und der
-Ersatzmitglieder;
-c) die Bestimmung der Referentin oder des Referenten.
+§ 5. 1 Die Geschäftsleitung besteht aus:
+a. der Gerichtspräsidentin oder dem Gerichtspräsidenten,
+b. den weiteren Abteilungspräsidentinnen und Abteilungspräsidenten,
+c. dem nach § 2 Abs. 3 lit. c gewählten zusätzlichen Mitglied.
+2 Die Gerichtspräsidentin oder der Gerichtspräsident führt den
+Vorsitz.
 
-B. Vizepräsidentin/
-Vizepräsident
+b. Kompetenzen
+und Aufgaben
 
-§ 9. Jede Rekurskommission wählt ein vollamtliches Mitglied zur
-Vizepräsidentin oder zum Vizepräsidenten.
-. . .4
+§ 6. 1 Die Geschäftsleitung bildet das zentrale Führungs- und
+Aufsichtsorgan. Sie behandelt alle Justizverwaltungsgeschäfte, soweit
+kein anderes Organ dieses Gerichts und keine andere Behörde zuständig ist.
+2 Die Geschäftsleitung beschliesst insbesondere über
+a. die Verabschiedung des Rechenschaftsberichts an das Verwaltungsgericht,
+b. Stellungnahmen an das Verwaltungsgericht betreffend den Stellenplan,
+c. andere wichtige Stellungnahmen an das Verwaltungsgericht und
+weitere Behörden,
+d. Richtlinien betreffend den Einsatz der Ersatzmitglieder,
 
-Sekretariat
-A. Juristisches
-Sekretariat
-
-§ 10. Das juristische Sekretariat umfasst die Gerichtsschreiberin
-oder den Gerichtsschreiber sowie die juristischen Sekretärinnen und
-Sekretäre.
 2
 
-Organisation und Verfahren der Steuerrekurskommissionen – V
+Organisationsverordnung des Steuerrekursgerichts (OV StRG)
 
 631.53
 
-Die Gerichtsschreiberin oder der Gerichtsschreiber ist der Präsidentenkonferenz unterstellt.
-Die juristischen Sekretärinnen oder Sekretäre unterstehen der
-Präsidentin oder dem Präsidenten.
-Juristische Sekretärinnen und Sekretäre der Rekurskommissionen
-sind als Ersatzmitglieder wählbar.
-§ 11. Das administrative Sekretariat umfasst die Rechnungs- B. Administratives
-führerin oder den Rechnungsführer und die Kanzleiangestellten.
-
-Sekretariat
-
-§ 12. Der Gerichtsschreiberin oder dem Gerichtsschreiber ob- C. Gerichtsschreiberin/Geliegt namentlich
-richtsschreiber
-a) die Leitung des administrativen Sekretariats;
-b) die Überwachung des Rechnungswesens;
-c) der Entscheid über Erlass und Abschreibung von Gerichtskosten.
-Im übrigen erfüllt sie oder er die gleichen Aufgaben wie eine
-juristische Sekretärin oder ein juristischer Sekretär.
-§ 13. Jede Rekurskommission verfügt über eine Stammsekretärin D. Stammsekretärin/Stammoder einen Stammsekretär.
-sekretär
-Ihr oder ihm obliegt in Absprache mit der Präsidentin oder dem
-Präsidenten namentlich
-a) die Organisation der Sitzung;
-b) der Einsatz der juristischen Sekretärinnen und Sekretäre;
-c) die Massnahmen gemäss § 15 Abs. 2 lit. a.
-Im Übrigen erfüllt sie oder er die gleichen Aufgaben wie eine juristische Sekretärin oder ein juristischer Sekretär.
-§ 14. Der juristischen Sekretärin oder dem juristischen Sekretär E. Juristische
-Sekretärin/
-obliegt namentlich
-juristischer
-a) die Redaktion von Verfügungen, Entscheiden, Vernehmlassungen Sekretär
-und Mitteilungen an Parteien und Behörden;
-b) die Protokollführung.
-Sie oder er hat beratende Stimme.
-
-B. Geschäftsgang
-§ 15. Die Prozessleitung obliegt der Präsidentin bzw. dem Präsi- Prozessleitung
-denten, einer anderen Referentin oder einem anderen Referenten.
-
-1. 10. 04 - 46
+e. die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber
+und des Kanzleipersonals.
+3 Die Geschäftsleitung kann in ihre Kompetenz fallende Geschäfte
+von besonderer Tragweite dem Plenum überweisen.
+§ 7. 1 Die Gerichtspräsidentin oder der Gerichtspräsident vertritt Gerichtsdas Gericht gegen aussen und gewährleistet die Zusammenarbeit mit präsident/in
+anderen Behörden. Sie oder er kann diese Befugnis fall- oder bereichsweise einer Abteilungspräsidentin oder einem Abteilungspräsidenten
+oder der Leitenden Gerichtsschreiberin oder dem Leitenden Gerichtsschreiber übertragen.
+2 Der Gerichtspräsidentin oder dem Gerichtspräsidenten unterstehen die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber sowie die Zentralkanzlei.
+3 Sie oder er entscheidet über Justizverwaltungsgeschäfte von geringer Bedeutung. Sie oder er kann diese Befugnis in Einzelfällen der Leitenden Gerichtsschreiberin oder dem Leitenden Gerichtsschreiber
+übertragen.
+§ 8. 1 Die Leitende Gerichtsschreiberin oder der Leitende Gerichts- Leitende
+Gerichtsschreiber hat folgende Aufgaben:
+schreiberin oder
+a. Vorbereitung der Geschäfte der Gerichtspräsidentin oder des Leitender
+GerichtsGerichtspräsidenten,
+schreiber
+b. Unterstützung der Gerichtspräsidentin oder des Gerichtspräsidenten bei der Vorbereitung der Geschäfte des Plenums und der
+Geschäftsleitung,
+c. Teilnahme an den Sitzungen des Plenums und der Geschäftsleitung
+mit Antragsrecht und beratender Stimme,
+d. Leitung der Kanzlei, wobei sie oder er insbesondere für die Personaladministration, die Finanzplanung und das Rechnungswesen, die
+EDV, die Dokumentation und die Archivierung verantwortlich ist,
+e. Koordination der Arbeit der Gerichtsschreiberinnen und Gerichtsschreiber und der Kanzleiangestellten,
+f. Unterstützung der Geschäftsleitung bei der Personalrekrutierung.
+2 Im Übrigen erfüllt sie oder er die gleichen Aufgaben wie eine
+Gerichtsschreiberin oder ein Gerichtsschreiber.
+3 Die Stellvertretung der Leitenden Gerichtsschreiberin oder des
+Leitenden Gerichtsschreibers vertritt diese oder diesen bei Abwesenheit. Die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber kann der Stellvertretung übertragen:
+a. ausnahmsweise einzelne Geschäfte,
+b. mit Zustimmung der Geschäftsleitung ganze Geschäftsbereiche.
+1. 1. 11 - 71
 
 3
 
 631.53
 
-Organisation und Verfahren der Steuerrekurskommissionen – V
+Organisationsverordnung des Steuerrekursgerichts (OV StRG)
 
-Die Prozessleitung umfasst namentlich
-a) die Prüfung des eingegangenen Rekurses und die Anordnung der
-Massnahmen zur Verbesserung von Mängeln;
-b) die Durchführung des Schriftenwechsels;
-c) die Durchführung des Beweisverfahrens, soweit dieses nicht einer
-Abordnung der Rekurskommission übertragen wird;
-d) die Anordnung des Zirkularverfahrens.
-Die Prozessleitung bis zum Abschluss des ersten Schriftenwechsels
-kann an die Stammsekretärin oder den Stammsekretär delegiert werden.
-Beweisverfahren
+B. Abteilungen und Ersatzmitglieder
+Abteilungen
+a. Kammergeschäfte und
+Einzelrichtergeschäfte
 
-§ 16. Sind Beweise erhoben worden, erhalten die am Verfahren
-Beteiligten Gelegenheit, sich hiezu schriftlich zu äussern; ausnahmsweise kann die Äusserung mündlich vor der Rekurskommission erfolgen.
+§ 9. 1 Die Abteilungen behandeln die in Dreierbesetzung zu erledigenden Geschäfte in einer Kammer.
+2 Die übrigen Geschäfte werden durch Einzelrichterinnen und Einzelrichter behandelt.
 
-Referentin/
-Referent
+b. Präsident/in
 
-§ 17. Die Referentin oder der Referent unterbreitet der Rekurskommission schriftlich einen begründeten Antrag für die Erledigung
-des Geschäfts.
-Sie oder er kann der Präsidentin bzw. dem Präsidenten die Durchführung des Zirkularverfahrens beantragen.
+§ 10. Jeder Abteilung steht die Gerichtspräsidentin oder der
+Gerichtspräsident oder ein anderes gemäss § 2 Abs. 3 lit. a gewähltes
+Mitglied des Steuerrekursgerichts vor.
 
-Entscheid
+c. Vizepräsident/in
 
-§ 18. Über den Antrag entscheidet die Rekurskommission in
-Dreierbesetzung.
-Die Präsidentin bzw. der Präsident oder die Vizepräsidentin bzw.
-der Vizepräsident führt den Vorsitz.
-Es gilt Stimmzwang.
-Der Entscheid auf dem Zirkularweg setzt Einstimmigkeit voraus.
+§ 11. 1 Jede Abteilung wählt zu Beginn und auf Mitte jeder Amtsperiode sowie bei Bedarf auch in der Zwischenzeit eine Abteilungsvizepräsidentin oder einen Abteilungsvizepräsidenten.
+2 Sie oder er vertritt die Abteilungspräsidentin oder den Abteilungspräsidenten bei deren oder dessen Abwesenheit.
 
-Redaktion
+Ersatzmitglieder
 
-§ 19. Die Redaktion der Beschlüsse und Entscheide erfolgt durch
-eine juristische Sekretärin oder einen juristischen Sekretär.
-Im Rekursentscheid kann auf die Sachdarstellung und die Entscheidgründe der Vorinstanz verwiesen werden, soweit die Rekurskommission ihnen beipflichtet.
+§ 12. 1 Ersatzmitglieder werden für die Mitwirkung bei einzelnen
+Fällen beigezogen.
+2 Sie können in allen Abteilungen zum Einsatz kommen.
+3 Bei Bedarf kann ein Ersatzmitglied ausnahmsweise für eine befristete Dauer zu einem bestimmten Beschäftigungsgrad eingesetzt werden.
 
-Unterzeichnung
+C. Verfahren
+Bestimmung
+der zuständigen
+Abteilung
 
-§ 20. Entscheide und Erledigungsbeschlüsse werden vom vorsitzenden Mitglied oder von der Einzelrichterin bzw. dem Einzelrichter
-und einer juristischen Sekretärin oder einem juristischen Sekretär unterzeichnet.
-Die eigenhändige Unterzeichnung erfolgt in einem Exemplar,
-welches in das Spruchbuch Eingang findet. Auf den weiteren Ausfertigungen genügt eine mechanische oder fototechnische Wiedergabe der
-erfolgten Unterschrift.
+§ 13. 1 Die Abteilungen behandeln die in ihren Zuständigkeitsbereich fallenden Geschäfte
+2 In Zweifelsfällen verständigen sich die Abteilungspräsidentinnen
+und Abteilungspräsidenten. Können sie sich nicht einigen, entscheidet
+die Gerichtspräsidentin oder der Gerichtspräsident.
+
+Prozessleitung
+bis zur
+Zuteilung
+
+§ 14. 1 Die Leitende Gerichtsschreiberin oder der Leitende Gerichtsschreiber bestimmt beim Eingang des Geschäfts die Gerichtsschreiberin oder den Gerichtsschreiber. Vorbehalten bleibt die abweichende Anordnung der zuständigen Abteilungspräsidentin oder des
+zuständigen Abteilungspräsidenten.
+2 Die Abteilungspräsidentin oder der Abteilungspräsident leitet den
+Prozess und erlässt die dazu erforderlichen prozessleitenden Anordnungen.
 
 4
 
-Organisation und Verfahren der Steuerrekurskommissionen – V
+Organisationsverordnung des Steuerrekursgerichts (OV StRG)
 
 631.53
 
-§ 21. Für die Entschädigung von Zeuginnen, Zeugen und Sach- Entschädigung
-verständigen ist die Regelung des Verwaltungsgerichts sinngemäss von Zeuginnen,
-Zeugen und
-anwendbar.
-Sachverständigen
+3
 
-§ 22. Unleserliche, ungebührliche und übermässig weitschweifige VerfahrensEingaben werden zur Verbesserung zurückgewiesen. Die Rückwei- disziplin
-sung ist mit der Androhung des Nichteintretens bei Säumnis verbunden.
+Sie oder er sorgt für eine speditive Behandlung des Prozesses.
+Sie oder er kann die Prozessleitung ganz oder teilweise der Gerichtsschreiberin oder dem Gerichtsschreiber übertragen.
+4
 
-C. Verfahrenskosten
-§ 23. Zu den Verfahrenskosten gehören
-Zusammensetzung
-a) die Staatsgebühr;
-b) die Schreibgebühren, die Barauslagen, wie Telefongebühren, Zeugen-, Sachverständigen- und Augenscheinkosten, sowie die Zustellungskosten.
-§ 24.3
+§ 15. 1 Die Abteilungspräsidentin oder der Abteilungspräsident Zuteilung
+bestimmt
+a. den Spruchkörper,
+b. die Gerichtsschreiberin oder den Gerichtsschreiber,
+c. aus dem Kreis von lit. a und b eine Referentin oder einen Referenten.
+2 Den Spruchkörper besetzt sie oder er
+a. bei in Dreierbesetzung zu erledigenden Geschäften (Kammergeschäfte) mit Mitgliedern der Abteilung und Ersatzmitgliedern,
+b. bei Einzelrichtergeschäften mit einem Mitglied der Abteilung.
+3 Bei Bedarf kann sie oder er auch Mitglieder anderer Abteilungen
+beiziehen.
+§ 16. 1 Ist bei Kammergeschäften die Abteilungspräsidentin oder Prozess- und
+der Abteilungspräsident oder die Vizepräsidentin oder der Vizepräsi- Verhandlungsnach der
+dent als Referentin oder Referent eingesetzt, ist sie oder er für die wei- leitung
+Zuteilung
+tere Prozess- und Verhandlungsleitung zuständig.
+2 In den übrigen Fällen bestimmt die Abteilungspräsidentin oder
+der Abteilungspräsident, wem die Prozess- und Verhandlungsleitung
+obliegt.
+3 In Geschäften mit Dreierbesetzung kann die mit der Prozess- und
+Verhandlungsleitung betraute Person das Beweisverfahren ganz oder
+teilweise einer Abordnung oder einem einzelnen Mitglied des Spruchkörpers übertragen.
+4 Die Einzelrichterin oder der Einzelrichter oder in Kammergeschäften die mit der Prozess- und Verfahrensleitung betraute Person
+sorgt für eine speditive Erledigung des Prozesses.
+§ 17. 1 Die Referentin oder der Referent stellt ihren oder seinen Urteilsfindung
+Antrag auf Erledigung des Geschäfts schriftlich und mit Begründung.
+2 Der Spruchkörper fasst seine Beschlüsse und Entscheide nach
+mündlicher Beratung in einer Sitzung. Die Gerichtsschreiberin oder
+der Gerichtsschreiber wirkt mit beratender Stimme und Antragsrecht
+mit.
+3 Über offensichtlich unzulässige, offensichtlich unbegründete oder
+offensichtlich begründete Rechtsmittel kann bei Kammergeschäften
+auf dem Zirkulationsweg entschieden werden.
 
-Die Staatsgebühr beträgt bei Streitwerten
-Staatsgebühr
-bis
-10 000
-Fr. 100 bis 800
-von mehr als Fr.
-10 000 »
-20 000
-»
-800 » 1 500
-von mehr als Fr.
-20 000 »
-50 000
-» 1 500 » 3 500
-von mehr als Fr.
-50 000 » 100 000
-» 3 500 » 5 000
-von mehr als Fr. 100 000 » 250 000
-» 5 000 » 8 000
-von mehr als Fr. 250 000 » 500 000
-» 8 000 » 12 000
-von mehr als Fr. 500 000 » 1 000 000
-» 12 000 » 16 000
-von mehr als Fr. 1 000 000
-» 16 000 » 40 000
-Bei Verfahren ohne bestimmbaren Streitwert beträgt die Staatsgebühr Fr. 700 bis Fr. 40 000.
-Die Bemessung der Staatsgebühr im Einzelfall erfolgt unter Zugrundelegung des vorstehenden Kostenrahmens entsprechend der
-Schwierigkeit der Streitsache und dem Umfang der erbrachten Leistungen. Der Höchstansatz kann bei besonders aufwendigen Verfahren
-sowie bei mutwilliger Prozessführung bis auf das Doppelte erhöht werden.
-Bei Rückzug, Anerkennung oder formeller Erledigung der Streitsache beträgt die Staatsgebühr in der Regel einen Viertel des ordentlichen Ansatzes.
-
-1. 10. 04 - 46
+1. 1. 11 - 71
 
 5
 
 631.53
 
-Organisation und Verfahren der Steuerrekurskommissionen – V
+Organisationsverordnung des Steuerrekursgerichts (OV StRG)
 
-Wird der Entscheid oder Beschluss ohne Begründung eröffnet,
-wird die Staatsgebühr bis auf die Hälfte des ordentlichen Ansatzes
-herabgesetzt, wenn binnen Frist keine Partei eine Begründung verlangt. Die Mehrkosten an Ausfertigungsgebühren und Porti trägt jene
-Partei, welche eine Begründung verlangt. Im Dispositiv des Urteils
-oder Beschlusses sind entsprechende Hinweise anzubringen.
-Schreibkosten
+4 Die Gerichtsschreiberin oder der Gerichtsschreiber und bei Kammergeschäften auch die Minderheit des Spruchkörpers sind berechtigt,
+eine abweichende Ansicht mit Begründung in das Protokoll aufnehmen
+zu lassen. Den Parteien wird von der Aufnahme eines Minderheitsantrages in das Protokoll Kenntnis gegeben.
 
-§ 25. Die Schreibgebühren richten sich nach dem jeweiligen Ansatz der Gebührenordnung für die Verwaltungsbehörden, die Barauslagen und Zustellungskosten nach den tatsächlich entstandenen
-Aufwendungen.
-Bei nachträglicher Begründung erhöhen sich die Schreibgebühren
-um den Mehraufwand.
+Urteilsredaktion
 
-Kostenvorschuss
+§ 18. 1 Die Verantwortung für die fachkundige Redaktion trägt:
+a. die Einzelrichterin oder der Einzelrichter,
+b. die Vizepräsidentin oder der Vizepräsident, sofern sie oder er bei
+Kammergeschäften als Referentin oder Referent eingesetzt wurde,
+c. die Abteilungspräsidentin oder der Abteilungspräsident in allen
+übrigen Fällen.
+2 Die Redaktion der Entscheide, Beschlüsse und Verfügungen erfolgt
+durch die Gerichtsschreiberin oder den Gerichtsschreiber auf Grundlage des Referats und der mündlichen Beratung.
 
-§ 26. Entstehen aus der im Interesse des Steuerpflichtigen veranlassten Untersuchung erhebliche Barauslagen, kann die Durchführung
-der Untersuchung von der Leistung eines angemessenen Barvorschusses abhängig gemacht werden.
-Der Steuerpflichtige kann überdies unter Androhung, dass auf sein
-Begehren sonst nicht eingetreten werde, zur Sicherstellung der Verfahrenskosten angehalten werden, wenn er
-a) in der Schweiz keinen Wohnsitz oder Sitz hat;
-b) aus einem erledigten und nicht mehr weiterziehbaren Verfahren
-vor einer zürcherischen Verwaltungs- oder Gerichtsbehörde Kosten schuldet;
-c) als zahlungsunfähig erscheint.
-Eine juristische Person kann sodann unter der nämlichen Androhung kautioniert werden, wenn zu befürchten ist, dass sie nach
-Rechtskraft des Urteils für sie treffende Verfahrenskosten nicht aufkommt.2
+Unterzeichnung
 
-Erlass von
-Kosten und
-Vorschüssen
+§ 19. 1 Entscheide und Erledigungsbeschlüsse werden unterzeichnet:
+a. durch die für die fachkundige Redaktion verantwortliche Person,
+und
+b. die Gerichtsschreiberin oder den Gerichtsschreiber.
+2 Prozessleitende Verfügungen werden durch die Gerichtsschreiberin
+oder den Gerichtsschreiber unterzeichnet. Die Unterzeichnung kann
+dem Personal des Administrativsekretariats übertragen werden.
+3 Für die den Parteien und Dritten zuzustellenden Urteilsexemplare und anderen gerichtlichen Entscheiden genügt die fotomechanische Wiedergabe der erforderlichen Unterschriften.
 
-§ 27. Bedürftigen können auf Gesuch hin Gebühren und Kostenvorschüsse ganz oder teilweise erlassen werden, wenn ihr Begehren
-nicht als offensichtlich aussichtslos erscheint. Kann dem innert Frist
-gestellten Gesuch nicht entsprochen werden, wird eine kurze, nicht
-erstreckbare Nachfrist angesetzt.
-Juristischen Personen wird die unentgeltliche Rechtspflege nicht
-gewährt.
+Protokoll
+
+§ 20. 1 Das Protokoll wird von der Gerichtsschreiberin oder dem
+Gerichtsschreiber geführt. Ausnahmsweise kann die Protokollführung
+dem Kanzleipersonal übertragen werden.
+2 Im Protokoll werden in chronologischer Reihenfolge und unter
+Angabe von Besetzung, Zeitpunkt und allenfalls besonderem Ort die
+Prozesshandlungen festgehalten. Auf den Inhalt von Entscheiden kann
+verwiesen werden. Mündlich durchgeführte Untersuchungshandlungen werden mit ihrem wesentlichen Inhalt (auch als Zeichnung, fotografische Aufnahme und dergleichen), Referentenaudienzen nur im
+Ergebnis aufgenommen.
+3 Die Richtigkeit der Protokolleinträge wird in der Regel von der
+Gerichtsschreiberin oder vom Gerichtsschreiber, ausnahmsweise vom
+Kanzleipersonal, durch Unterschrift beglaubigt.
 
 6
 
-Organisation und Verfahren der Steuerrekurskommissionen – V
+Organisationsverordnung des Steuerrekursgerichts (OV StRG)
 
 631.53
 
-D. Übergangs- und Schlussbestimmungen
-§ 28. Für Rekurse, die am 31. Dezember 1998 vor den Rekurs- Anhängige
-kommissionen oder der Rechtsabteilung in Steuersachen bei der Verfahren
-Finanzdirektion hängig sind, richtet sich das weitere Verfahren nach
-neuem Recht.
-§ 29. Diese Verordnung tritt am 1. Januar 1999 in Kraft.
-Inkrafttreten
-Auf denselben Zeitpunkt wird der Beschluss des Regierungsrates
-über die Organisation der Steuer-Rekurskommissionen vom 20. Mai
-1992 aufgehoben.
+D. Behandlung von Ausstandsbegehren
+§ 21. Über Ausstandsbegehren entscheidet ohne Mitwirkung der
+oder des Betroffenen
+a. das Plenum, bei Begehren gegen
+1. die Mitwirkung einzelner Mitglieder oder der leitenden Gerichtsschreiberin oder des leitenden Gerichtsschreibers bei Geschäften des Plenums,
+2. die Mitwirkung sämtlicher Mitglieder und Ersatzmitglieder einer
+Abteilung im Spruchkörper;
+b. die Abteilung, bei Begehren gegen die Mitwirkung von einzelnen
+oder allen gemäss § 15 bestimmten Mitgliedern oder Ersatzmitgliedern einer Abteilung oder der zuständigen Gerichtsschreiberin oder
+des zuständigen Gerichtsschreibers.
+
+E. Justizverwaltung
+§ 22. 1 Das Steuerrekursgericht stellt sein Personal an (§ 117 Abs. 2
+StG3). Die Verwaltungskommission des Verwaltungsgerichts kann dem
+Steuerrekursgericht weitere personalrechtliche Kompetenzen übertragen.
+2 Das Verwaltungsgericht überlässt dem Steuerrekursgericht die
+folgenden Geschäfte zur selbstständigen Besorgung:
+a. Verfügung über die dem Steuerrekursgericht mit dem Budget bewilligten Kredite;
+b. Änderung und Bearbeitung des Stellenplans für das Personal des
+juristischen Sekretariats und der Kanzlei innerhalb der von der
+Verwaltungskommission des Verwaltungsgerichts vorgegebenen
+Richtlinien.
+
+1. 1. 11 - 71
+
+7
+
+631.53
+
+Organisationsverordnung des Steuerrekursgerichts (OV StRG)
+
+Übergangsbestimmung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das
+Verwaltungsgericht vom 13. September 2010 (OS 65, 960)
+Bisherige
+Mitglieder der
+Steuerrekurskommissionen
+
+§ 1. 1 Die bisherigen Mitglieder der Steuerrekurskommissionen
+bleiben bis zum Ablauf der Amtsdauer nach bisherigem Recht im
+Amt.
+2 Der Lohn und die übrigen Anstellungsbedingungen richten sich
+nach bisherigem Recht.
 
 1
 
-OS 54, 571.
-Eingefügt durch RRB vom 23. Juni 2004 (OS 59, 168). In Kraft seit 1. Juli 2004.
-3 Fassung gemäss RRB vom 23. Juni 2004 (OS 59, 168). In Kraft seit 1. Juli 2004.
-4 Aufgehoben durch RRB vom 23. Juni 2004 (OS 59, 168). In Kraft seit 1. Juli
-2004.
+OS 65, 921. Begründung siehe ABl 2010, 2681.
+Inkrafttreten: 1. Januar 2011.
+3 LS 631.1.
 2
 
-1. 10. 04 - 46
-
-7
+8
