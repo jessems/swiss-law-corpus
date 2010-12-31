@@ -3,275 +3,177 @@ jurisdiction: "GR"
 number: "507.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45248/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/263148/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8433"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-507.100
+Ordinanza d'esecuzione della legge federale sulle derrate alimentari e gli oggetti d'uso (Ordinanza sulle derrate alimentari)
 
-Ordinanza d'esecuzione della legge federale sulle
-derrate alimentari e gli oggetti d'uso (Ordinanza
-sulle derrate alimentari)
-emanata dal Gran Consiglio il 28 febbraio 1995 1)
-ai sensi dell'art. 39 della legge federale sulle derrate alimentari e gli
-oggetti d'uso del 9 ottobre 1992 2)
+del 28 febbraio 1995 (stato 1 gennaio 2011)
 
-I.
+emanata dal Gran Consiglio il 28 febbraio 1995[^1]
 
-Organizzazione
+ai sensi dell'art. 39 della legge federale sulle derrate alimentari e gli oggetti d'uso del 9 ottobre 1992[^2]
 
-Art. 1
-L'esecuzione del controllo delle derrate alimentari spetta al Cantone. Sono Autorità
-considerate autorità esecutive il Laboratorio cantonale 3) e l'Ufficio esecutive
-veterinario cantonale 4).
-Art. 2
-Denominazioni di persona, funzione e professione contenute nella pre- Parità dei sessi
-sente ordinanza si riferiscono ad entrambi i sessi, per quanto dal senso
-dell'ordinanza non risulti altrimenti.
-Art. 3
-1
-Il Laboratorio cantonale 5) preleva e analizza campioni. Esso assolve il Laboratorio
-controllo nel servizio esterno avvalendosi di ispettori e di controllori delle cantonale
-derrate alimentari.
-2
-Per controlli particolari, quali il controllo dell'acqua potabile e dei funghi, il Laboratorio cantonale può istituire ulteriori organi di controllo.
-3
-Esso provvede alla formazione e al perfezionamento degli ispettori e dei
-controllori delle derrate alimentari.
+# 1. Organizzazione
 
-1) RS 817.0
-2) M del 13 giu. 1994, 175, PGC 1994/95, 452 (1a lettura), 859 (2a lettura)
-3) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-4) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-5) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
+###### Art. 1 Autorità esecutive
 
-1.1.2009
+<sup>1</sup> L'esecuzione del controllo delle derrate alimentari spetta al Cantone. Sono considerate autorità esecutive il Laboratorio cantonale[^3] e l'Ufficio veterinario cantonale[^4].
 
-1
+###### Art. 2 Parità dei sessi
 
-507.100
+<sup>1</sup> Denominazioni di persona, funzione e professione contenute nella presente ordinanza si riferiscono ad entrambi i sessi, per quanto dal senso dell'ordinanza non risulti altrimenti.
 
-Ordinanza sulle derrate alimentari
+###### Art. 3 Laboratorio cantonale
 
-Ufficio
-veterinario
-cantonale
+<sup>1</sup> Il Laboratorio cantonale[^5] preleva e analizza campioni. Esso assolve il controllo nel servizio esterno avvalendosi di ispettori e di controllori delle derrate alimentari.
 
-Art. 4
-1
-L'Ufficio veterinario cantonale 1) preleva e analizza campioni. Esso
-assolve il controllo avvalendosi di ispettori e di controllori delle carni.
-2
-Esso provvede alla formazione e al perfezionamento degli ispettori e dei
-controllori delle carni.
-Art. 5
-Gli ispettori delle derrate alimentari sottostanno al Laboratorio cantonale 2).
-2
-Essi sorvegliano l'attività dei controllori delle derrate alimentari. Essi
-possono emanare delle istruzioni all'indirizzo dei suddetti controllori.
-3
-Gli ispettori delle derrate alimentari possono anche eseguire controlli in
-modo autonomo. In casi difficili essi sostengono i controllori delle derrate
-alimentari.
+<sup>2</sup> Per controlli particolari, quali il controllo dell'acqua potabile e dei funghi, il Laboratorio cantonale può istituire ulteriori organi di controllo.
 
-Ispettori delle
-derrate alimentari
+<sup>3</sup> Esso provvede alla formazione e al perfezionamento degli ispettori e dei controllori delle derrate alimentari.
 
-1
+###### Art. 4 Ufficio veterinario cantonale
 
-Controllori delle
-derrate alimentari
+<sup>1</sup> L'Ufficio veterinario cantonale[^6] preleva e analizza campioni. Esso assolve il controllo avvalendosi di ispettori e di controllori delle carni.
 
-1
+<sup>2</sup> Esso provvede alla formazione e al perfezionamento degli ispettori e dei controllori delle carni.
 
-Indennizzo dei
-campioni
+###### Art. 5 Ispettori delle derrate alimentari
 
-1
+<sup>1</sup> Gli ispettori delle derrate alimentari sottostanno al Laboratorio cantonale[^7].
 
-Ispettori /
-controllori delle
-carni
+<sup>2</sup> Essi sorvegliano l'attività dei controllori delle derrate alimentari. Essi possono emanare delle istruzioni all'indirizzo dei suddetti controllori.
 
-Art. 6
-I controllori delle derrate alimentari sottostanno al Laboratorio cantonale 3).
-2
-Essi eseguono il controllo delle derrate alimentari nelle aziende che soggiacciono all'obbligo del controllo.
-3
-Senza una particolare istruzione le aziende che soggiacciono all'obbligo
-del controllo devono essere ispezionate almeno una volta per stagione, gli
-esercizi annuali almeno due volte all'anno.
-4
-Il risultato essere comunicato per iscritto agli interessati.
-Art. 7
-I campioni non contestati vengono, su richiesta, indennizzati dal Cantone
-al prezzo d'acquisto, per quanto questo raggiunga il valore minimo fissato
-dal Consiglio federale.
-2
-Il diritto all'indennizzo si esaurisce un anno dopo aver ricevuto il rapporto dell'ispezione.
-Art. 8
-L'organizzazione del controllo delle carni viene disciplinata nell'ordinanza
-cantonale sull'ispezione delle carni 4).
+<sup>3</sup> Gli ispettori delle derrate alimentari possono anche eseguire controlli in modo autonomo. In casi difficili essi sostengono i controllori delle derrate alimentari.
 
-1) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-2) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-3) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-4) Corretto: ordinanza cantonale sull'igiene delle carni, CSC 507.400
+###### Art. 6 Controllori delle derrate alimentari
 
-2
+<sup>1</sup> I controllori delle derrate alimentari sottostanno al Laboratorio cantonale[^8].
 
-1.1.2009
+<sup>2</sup> Essi eseguono il controllo delle derrate alimentari nelle aziende che soggiacciono all'obbligo del controllo.
 
-Ordinanza sulle derrate alimentari
+<sup>3</sup> Senza una particolare istruzione le aziende che soggiacciono all'obbligo del controllo devono essere ispezionate almeno una volta per stagione, gli esercizi annuali almeno due volte all'anno.
 
-507.100
+<sup>4</sup> Il risultato essere comunicato per iscritto agli interessati.
 
-Art. 9
-1
-Il Governo stabilisce le tariffe entro i limiti fissati dal Consiglio federale. Tariffe
-2
-Le tariffe in caso di ispezioni di animali da macello e delle carni si conformano all'ordinanza cantonale sull'ispezione delle carni 1).
-Art. 10
-Decisioni ai sensi della legge sulle derrate alimentari vengono emanate Emanazione e
-di
-dal Laboratorio cantonale 2) e dall'Ufficio veterinario cantonale 3). Esse comunicazione
-decisioni
-vanno comunicate all'autorità sanitaria del luogo.
+###### Art. 7 Indennizzo dei campioni
 
-II.
+<sup>1</sup> I campioni non contestati vengono, su richiesta, indennizzati dal Cantone al prezzo d'acquisto, per quanto questo raggiunga il valore minimo fissato dal Consiglio federale.
 
-Competenza
+<sup>2</sup> Il diritto all'indennizzo si esaurisce un anno dopo aver ricevuto il rapporto dell'ispezione.
 
-Art. 11
-Il Laboratorio cantonale 4) è competente per l'esecuzione della legge sulle Laboratorio
-derrate alimentari, per quanto non sia data la competenza dell'Ufficio cantonale
-veterinario cantonale 5) sulla base della legge sulle derrate alimentari o
-della presente ordinanza.
-Art. 12
-1
-Ufficio
-L'Ufficio veterinario cantonale 6) è competente per:
-veterinario
-a) la sorveglianza della produzione animale;
-cantonale
-b) il rilascio di autorizzazioni per l'esercizio di macelli;
-c) il controllo generale dei macelli;
-d) il controllo delle ispezioni degli animali da macello e delle carni dopo
-la macellazione;
-e) il controllo delle aziende di trinciatura e di lavorazione delle carni.
-2
-Il Laboratorio cantonale 7) e l'Ufficio veterinario cantonale 8) elaborano
-un elenco delle aziende di trinciatura e di lavorazione che devono essere
-controllate dall'Ufficio veterinario cantonale.
+###### Art. 8 Ispettori / controllori delle carni
 
-1) Corretto: ordinanza cantonale sull'igiene delle carni, CSC 507.400
-2) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-3) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-4) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-5) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-6) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-7) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-8) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
+<sup>1</sup> L'organizzazione del controllo delle carni viene disciplinata nell'ordinanza cantonale sull'ispezione delle carni[^9].
 
-1.1.2009
+###### Art. 9 Tariffe
 
-3
+<sup>1</sup> Il Governo stabilisce le tariffe entro i limiti fissati dal Consiglio federale.
 
-507.100
+<sup>2</sup> Le tariffe in caso di ispezioni di animali da macello e delle carni si conformano all'ordinanza cantonale sull'ispezione delle carni[^10].
 
-Ordinanza sulle derrate alimentari
+###### Art. 10 Emanazione e comunicazione di decisioni
 
-III.
+<sup>1</sup> Decisioni ai sensi della legge sulle derrate alimentari vengono emanate dal Laboratorio cantonale[^11] e dall'Ufficio veterinario cantonale[^12]. Esse vanno comunicate all'autorità sanitaria del luogo.
 
-… 1)
+# 2. Competenza
 
-Art.
+###### Art. 11 Laboratorio cantonale
 
-13
+<sup>1</sup> Il Laboratorio cantonale[^13] è competente per l'esecuzione della legge sulle derrate alimentari, per quanto non sia data la competenza dell'Ufficio veterinario cantonale[^14] sulla base della legge sulle derrate alimentari o della presente ordinanza.
 
-… 2)
+###### Art. 12 Ufficio veterinario cantonale
 
-Art.
-… 3)
+<sup>1</sup> L'Ufficio veterinario cantonale[^15] è competente per:
 
-14
+- a) la sorveglianza della produzione animale;
+- b) il rilascio di autorizzazioni per l'esercizio di macelli;
+- c) il controllo generale dei macelli;
+- d) il controllo delle ispezioni degli animali da macello e delle carni dopo la macellazione;
+- e) il controllo delle aziende di trinciatura e di lavorazione delle carni.
 
-III. 4) Procedura penale
-Azione penale
+<sup>2</sup> Il Laboratorio cantonale[^16] e l'Ufficio veterinario cantonale[^17] elaborano un elenco delle aziende di trinciatura e di lavorazione che devono essere controllate dall'Ufficio veterinario cantonale[^18].
 
-Art. 15
-Gli organi del controllo delle derrate alimentari hanno carattere di funzionari di polizia giudiziaria.
+###### Art. 13 \*…
 
-Competenza in
-caso di multe
+###### Art. 14 \*…
 
-Art. 16
-1
-Le multe vengono emesse dal dipartimento competente.
-2
-Per la procedura fanno stato le disposizioni della legge sulla giustizia
-penale 5).
+# 3. Procedura penale \*
 
-Sentenze penali
+###### Art. 15 Azione penale
 
-Art. 17
-I tribunali devono trasmettere al Laboratorio cantonale 6) rispettivamente
-all'Ufficio veterinario cantonale 7) le sentenze in merito a violazioni della
-legislazione sulle derrate alimentari.
+<sup>1</sup> Gli organi del controllo delle derrate alimentari hanno carattere di funzionari di polizia giudiziaria.
 
-1) Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
+###### Art. 16 Competenza in caso di multe
 
-del Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
-2) Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
-del Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
-3) Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
-del Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
-4) Numerazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
-del Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
-5) CSC 350.000
-6) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
-7) Ora Ufficio per la sicurezza delle derrate alimentari e la salute degli animali
+<sup>1</sup> Le multe vengono emesse dal dipartimento competente.
 
-4
+<sup>2</sup> Per la procedura fanno stato le disposizioni concernenti la procedura penale dinanzi ad autorità amministrative. \*
 
-1.1.2009
+###### Art. 17 Sentenze penali
 
-Ordinanza sulle derrate alimentari
+<sup>1</sup> I tribunali devono trasmettere al Laboratorio cantonale[^19] rispettivamente all'Ufficio veterinario cantonale[^20] le sentenze in merito a violazioni della legislazione sulle derrate alimentari.
 
-507.100
+# 4. Disposizioni finali \*
 
-IV. 1) Disposizioni finali
-Art. 18
-Il Governo emana le necessarie disposizioni di attuazione.
+###### Art. 18 Disposizioni di attuazione
 
-Disposizioni di
-attuazione
+<sup>1</sup> Il Governo emana le necessarie disposizioni di attuazione.
 
-Art. 19
-Con l'entrata in vigore della presente ordinanza vengono abrogati tutti gli Abrogazione di
-atti legislativi in contraddizione con essa, in particolare l'ordinanza canto- atti legislativi
-nale sulla derrate alimentari del 30 maggio 1941 2), il regolamento sul
-commercio dei funghi mangerecci del 30 maggio 1934 3) nonché l'articolo
-l'articolo 9 capoverso 2 cifra 1 dell'ordinanza sulla procedura penale
-amministrativa del 28 maggio 1975 4).
-Art. 20
-Il Governo determina la data dell'entrata in vigore 5) della presente ordi- Entrata in vigore
-nanza.
+###### Art. 19 Abrogazione di atti legislativi
 
-1) Numerazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
+<sup>1</sup> Con l'entrata in vigore della presente ordinanza vengono abrogati tutti gli atti legislativi in contraddizione con essa, in particolare l'ordinanza cantonale sulla derrate alimentari del 30 maggio 1941[^21], il regolamento sul commercio dei funghi mangerecci del 30 maggio 1934[^22] nonché l'articolo 9 capoverso 2 cifra 1 dell'ordinanza sulla procedura penale amministrativa del 28 maggio 1975[^23].
 
-del Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5018; entrata in vigore il 1° gen. 2007
-2) DG 932; AGS 1958, 196
-3) CSC 507.300
-4) CSC 350.490
-5) Entrata in vigore il 1o lug. 1996 con DG del 12 mar. 1996
-1.1.2009
+###### Art. 20 Entrata in vigore
 
-5
+<sup>1</sup> Il Governo determina la data dell'entrata in vigore[^24] della presente ordinanza.
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 28.02.1995 | 01.07.1996 | atto normativo | prima versione | - |
+| 31.08.2006 | 01.01.2007 | Art. 13 | abrogazione | 2006, 5018 |
+| 31.08.2006 | 01.01.2007 | Art. 14 | abrogazione | 2006, 5018 |
+| 31.08.2006 | 01.01.2007 | Titolo 3. | modifica | 2006, 5018 |
+| 31.08.2006 | 01.01.2007 | Titolo 4. | modifica | 2006, 5018 |
+| 16.06.2010 | 01.01.2011 | Art. 16 cpv. 2 | modifica | 2010, 4806 |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 28.02.1995 | 01.07.1996 | prima versione | - |
+| Art. 13 | 31.08.2006 | 01.01.2007 | abrogazione | 2006, 5018 |
+| Art. 14 | 31.08.2006 | 01.01.2007 | abrogazione | 2006, 5018 |
+| Titolo 3. | 31.08.2006 | 01.01.2007 | modifica | 2006, 5018 |
+| Art. 16 cpv. 2 | 16.06.2010 | 01.01.2011 | modifica | 2010, 4806 |
+| Titolo 4. | 31.08.2006 | 01.01.2007 | modifica | 2006, 5018 |
+
+[^1]: M del 13 giu. 1994, 175, PGC 1994/95, 452 (1a lettura), 859 (2a lettura)
+[^2]: RS 817.0
+[^3]: Ora Ufficio veterinario e alimentare
+[^4]: Ora Ufficio veterinario e alimentare
+[^5]: Ora Ufficio veterinario e alimentare
+[^6]: Ora Ufficio veterinario e alimentare
+[^7]: Ora Ufficio veterinario e alimentare
+[^8]: Ora Ufficio veterinario e alimentare
+[^9]: Corretto: ordinanza cantonale sull'igiene delle carni, CSC 507.400
+[^10]: Corretto: ordinanza cantonale sull'igiene delle carni, CSC 507.400
+[^11]: Ora Ufficio veterinario e alimentare
+[^12]: Ora Ufficio veterinario e alimentare
+[^13]: Ora Ufficio veterinario e alimentare
+[^14]: Ora Ufficio veterinario e alimentare
+[^15]: Ora Ufficio veterinario e alimentare
+[^16]: Ora Ufficio veterinario e alimentare
+[^17]: Ora Ufficio veterinario e alimentare
+[^18]: Ora Ufficio veterinario e alimentare
+[^19]: Ora Ufficio veterinario e alimentare
+[^20]: Ora Ufficio veterinario e alimentare
+[^21]: DG 932; AGS 1958, 196
+[^22]: CSC 507.300
+[^23]: CSC 350.490
+[^24]: Entrata in vigore il 1° lug. 1996 con DG del 12 mar. 1996
