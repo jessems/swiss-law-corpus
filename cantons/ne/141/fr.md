@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2007-10-05"
-source: "https://www.lexfind.ch/tolv/62692/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11869"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur les droits politiques (LDP)
 
 Etat au
-5 octobre 2007
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission
@@ -60,19 +61,26 @@ sont domiciliés dans le canton depuis au moins cinq ans.
 En matière
 communale
 
-Art. 33) Sont électrices et électeurs en matière communale, s'ils sont âgés de
+3)
+
+Art. 3 Sont électrices et électeurs en matière communale, s'ils sont âgés de
 18 ans révolus:
 a) les Suissesses et les Suisses domiciliés dans la commune;
 
 RLN XI 90
 1)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4
-septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 4
+er
+septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 2)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 3)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, et L du 25
-mars 2003 (FO 2003 No 27)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002, et L du 25
+o
+mars 2003 (FO 2003 N 27)
 
 1
 
@@ -86,7 +94,12 @@ moins un an.
 Perte de la qualité
 d'électeur
 
-Art. 44) 1Les personnes interdites pour cause de maladie mentale ou de
+4)
+
+1
+
+Art. 4
+Les personnes interdites pour cause de maladie mentale ou de
 faiblesse d'esprit ne sont pas électrices.
 2
 
@@ -113,8 +126,8 @@ Peuvent se constituer un domicile politique qui ne correspond pas au domicile
 tel que le définit le droit civil:
 a) les personnes sous tutelle;
 b) les époux qui, avec l'accord de leur conjoint, parce que le juge le leur a
-ordonné ou que la loi les y autorise directement, résident, avec l'intention de
-s'y établir, ailleurs qu'au domicile du ménage commun;
+ordonné ou que la loi les y autorise directement, résident, avec l'intention
+de s'y établir, ailleurs qu'au domicile du ménage commun;
 c) les partenaires enregistrés au sens de la loi fédérale sur le partenariat, qui,
 avec l’accord de leur partenaire, parce que le juge le leur a ordonné ou que
 la loi les y autorise directement, résident, avec l’intention de s’y établir,
@@ -146,24 +159,29 @@ Le registre peut être consulté par les électrices et électeurs.
 
 4)
 5)
-
 6)
 
 2
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 31
-octobre 2006 (FO 2006 N° 85)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et L du
+31 octobre 2006 (FO 2006 N° 85)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 
 141
+7)
+
 Registre électoral
 communal:
 1. Création
 
-Art. 6a7) Avant chaque élection ou votation, la chancellerie d'Etat demande
-par écrit à chaque commune d'établir un registre électoral spécifique au scrutin
-par extraction du registre des électrices et des électeurs.
+Art. 6a Avant chaque élection ou votation, la chancellerie d'Etat demande
+par écrit à chaque commune d'établir un registre électoral spécifique au
+scrutin par extraction du registre des électrices et des électeurs.
 
 2. Contenu
 
@@ -188,7 +206,12 @@ depuis au moins un an.
 
 3. Etablissement
 
-Art. 6c9) 1Le registre électoral doit être établi trente jours ouvrables avant la
+9)
+
+1
+
+Art. 6c
+Le registre électoral doit être établi trente jours ouvrables avant la
 date du scrutin pour les élections et les votations fédérales, cantonales et
 communales.
 2
@@ -198,15 +221,7 @@ immédiatement sur le plan fédéral.
 
 sur
 
-le
-
-registre
-
-électoral
-
-peut
-
-voter
+le registre électoral peut voter
 
 3
 
@@ -233,13 +248,17 @@ des électeurs faites par l'administration communale sont prises en compte
 jusqu'au mardi qui précède le scrutin à 17 heures.
 7)
 8)
-
 9)
 
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié
-par L du 25 mars 2003 (FO 2003 No 27)
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+er
+
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+er
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et modifié
+o
+par L du 25 mars 2003 (FO 2003 N 27)
+er
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 
 3
 
@@ -266,8 +285,14 @@ chancellerie d'Etat pour former le registre central des électrices et des
 
 Carte de vote
 
-Art. 6f12) 1L'électrice ou l'électeur reçoit lors de chaque scrutin une carte de
+Art. 6f
+L'électrice ou l'électeur reçoit lors de chaque scrutin une carte de
 vote lui permettant d'exercer son droit de vote.
+
+12)
+
+1
+
 2
 
 La chancellerie d'Etat procède pour chaque scrutin à l'impression des cartes
@@ -283,7 +308,10 @@ Le Conseil d'Etat fixe les conditions de délivrance du duplicata.
 Votation
 communale
 
-Art. 6g13) La commune qui veut organiser une votation communale en même
+13)
+
+Art. 6g
+La commune qui veut organiser une votation communale en même
 temps qu'une votation fédérale et/ou cantonale doit l'annoncer par écrit à la
 chancellerie d'Etat au moins deux mois avant la date du scrutin.
 
@@ -318,15 +346,21 @@ Ils comportent à la suite de la liste des candidats un espace libre équivalant
 au cinquième de leur surface.
 10)
 
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+er
+
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+er
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 12)
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+er
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 13)
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+er
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 14)
 Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002 (FO 2002 N° 68)
-avec effet au 1er mars 2003
+er
+avec effet au 1 mars 2003
 11)
 
 4
@@ -336,18 +370,24 @@ Matériel de vote
 
 Art. 915) Le matériel de vote se compose d'une enveloppe de transmission
 contenant les bulletins électoraux ou de vote, les enveloppes de vote, la
-documentation relative au scrutin ainsi qu'une carte de vote indiquant les noms
-et prénoms de l'électrice ou de l'électeur, son adresse, la date du scrutin et les
-emplacements nécessaires pour l'apposition de sa signature et l'indication de
-sa date de naissance.
+documentation relative au scrutin ainsi qu'une carte de vote indiquant les
+noms et prénoms de l'électrice ou de l'électeur, son adresse, la date du scrutin
+et les emplacements nécessaires pour l'apposition de sa signature et
+l'indication de sa date de naissance.
 
 Envoi du matériel
 de vote
 
-Art. 9a16) 1La chancellerie d'Etat, pour le compte des communes et de
+Art. 9a
+La chancellerie d'Etat, pour le compte des communes et de
 manière individualisée, fait parvenir simultanément aux électrices et électeurs
 de chacune d'entre elles, le matériel de vote nécessaire pour exercer leur droit
 de vote au bureau de vote ou par correspondance.
+
+16)
+
+1
+
 2
 
 Le matériel de vote doit parvenir aux électrices et électeurs des communes:
@@ -371,7 +411,12 @@ Les bulletins électoraux ou de vote fournis par la chancellerie d'Etat sont
 dans les administrations communales et les locaux de vote.
 Frais du scrutin
 
-Art. 1017) 1Les communes supportent les frais relatifs au fonctionnement des
+17)
+
+1
+
+Art. 10
+Les communes supportent les frais relatifs au fonctionnement des
 bureaux électoraux et de dépouillement.
 2
 
@@ -400,17 +445,19 @@ Convocation des
 Art. 1118) 1Huit semaines au moins avant chaque scrutin, l'autorité
 compétente convoque les électrices et électeurs par arrêté publié dans la
 Feuille officielle et sur le site Internet de l'Etat.
+
 15)
 
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié
+er
+
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+er
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et modifié
 par L du 4 septembre 2007 (FO 2007 N° 68)
 17)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30
-mai 2006 (FO 2006 N° 42)
-18)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30
-mai 2006 (FO 2006 N° 42)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et L du
+30 mai 2006 (FO 2006 N° 42)
 16)
 
 5
@@ -418,8 +465,8 @@ mai 2006 (FO 2006 N° 42)
 141
 2
 
-Lors de scrutins communaux, les communes peuvent également, à leurs frais,
-procéder à une convocation par voie d'affiches.
+Lors de scrutins communaux, les communes peuvent également, à leurs
+frais, procéder à une convocation par voie d'affiches.
 3
 
 Toutefois, le Conseil d'Etat convoque les électrices et les électeurs pour
@@ -447,12 +494,15 @@ membres présents. En cas d'égalité, la voix du président est prépondérante
 
 Le public est admis dans les locaux de dépouillement dans la mesure où le
 déroulement des opérations le permet.
+20)
+
 Vote par
 correspondance:
 travaux de
 dépouillement
 
-Art. 12a20) Les travaux de dépouillement peuvent commencer le dimanche
+Art. 12a
+Les travaux de dépouillement peuvent commencer le dimanche
 matin à condition que toutes les mesures soient prises pour garantir la
 confidentialité du scrutin et exclure toute manœuvre pouvant l'influencer.
 
@@ -474,9 +524,9 @@ Convocation des
 bureaux
 
 Art. 1421) 1La chancellerie d'Etat convoque les membres des bureaux deux
-semaines avant le jour du scrutin en matière fédérale, cantonale ainsi que pour
-l'élection générale des Conseils généraux et celle des Conseils communaux
-par le peuple.
+semaines avant le jour du scrutin en matière fédérale, cantonale ainsi que
+pour l'élection générale des Conseils généraux et celle des Conseils
+communaux par le peuple.
 2
 
 En matière de scrutins communaux, cette compétence appartient au Conseil
@@ -493,21 +543,28 @@ de dépouillement
 
 Art. 16 1La commune met à la disposition des électeurs les locaux de vote et
 de dépouillement.
-2
 
-Il peut y avoir plusieurs locaux de vote dans une commune.
+18)
 
+er
+
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et L du
+30 mai 2006 (FO 2006 N° 42)
 19)
-
 Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+20)
+er
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
 21)
 Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-20)
 
 6
 
 141
+2
+
+Il peut y avoir plusieurs locaux de vote dans une commune.
+
 CHAPITRE 3
 Exercice du droit de vote
 Lieu du scrutin
@@ -526,8 +583,11 @@ Jour du scrutin
 
 Art. 1822) Le jour officiel du scrutin est le dimanche.
 
-Heures d'ouverture Art. 1923)
-du scrutin
+Heures
+d'ouverture du
+scrutin
+
+Art. 1923)
 
 1
 
@@ -537,9 +597,11 @@ Le Conseil d'Etat fixe les heures d'ouverture du scrutin.
 
 Celui-ci est clos le dimanche à douze heures.
 
-Formalités du vote
+Formalités du vote Art. 2024)
 
-Art. 2024) 1L'électrice ou l'électeur peut voter au bureau de vote ou par
+1
+
+L'électrice ou l'électeur peut voter au bureau de vote ou par
 correspondance.
 2
 
@@ -549,10 +611,12 @@ introduits dans les enveloppes de vote reçues par l'électrice ou l'électeur.
 
 Le vote par procuration est interdit.
 
-Vote au bureau de
+Vote au bureau de Art. 2125)
 vote
 
-Art. 2125) 1Pour voter, l'électrice ou l'électeur doit présenter la carte de vote
+1
+
+Pour voter, l'électrice ou l'électeur doit présenter la carte de vote
 relative au scrutin ou, à défaut, son duplicata, au bureau électoral, après l'avoir
 signée et y avoir inscrit sa date de naissance.
 2
@@ -575,37 +639,41 @@ vote
 Art. 2226) Un membre du bureau contrôle le dépôt par l'électrice ou l'électeur
 de l'enveloppe de vote dans l'urne.
 
+22)
+
+Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002
+er
+(FO 2002 N° 68) avec effet au 1 mars 2003
+25)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et L du 4
+novembre 2003 (FO 2003 N° 87)
+26)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+23)
+24)
+
+7
+
+141
 Vote par
 correspondance
 
-Art. 2327) 1L'électrice ou l'électeur signe la carte de vote du scrutin et y inscrit
+27)
+
+1
+
+Art. 23
+L'électrice ou l'électeur signe la carte de vote du scrutin et y inscrit
 sa date de naissance.
 2
 
 L'électrice ou l'électeur introduit les bulletins électoraux ou de vote dans les
 enveloppes de vote correspondantes et les met, avec la carte de vote, dans
 l'enveloppe de transmission.
-
-22)
-
-Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
-24)
-Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002
-(FO 2002 N° 68) avec effet au 1er mars 2003
-25)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 4
-novembre 2003 (FO 2003 N° 87)
-26)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-27)
-Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 30 mai 2006 (FO 2006 N° 42) et
-L du 4 septembre 2007 (FO 2007 N° 68)
-23)
-
-7
-
-141
 3
 
 L'enveloppe de transmission est adressée au bureau communal, qui met à la
@@ -636,14 +704,17 @@ handicapés
 
 leur lieu de résidence, pour autant que celui-ci se trouve dans leur commune
 politique, jusqu’au dimanche matin à 11 heures.
-
 2
 
 Les enveloppes de vote recueillies à domicile doivent être timbrées et
 introduites dans l'urne du local de vote avant la clôture du scrutin.
 Secret du vote
 
-Art. 2529) Le secret du vote doit être assuré.
+29)
+
+Art. 25
+
+Le secret du vote doit être assuré.
 
 CHAPITRE 4
 Résultats
@@ -662,24 +733,30 @@ chancellerie d'Etat ou le Conseil communal, sous réserve des bulletins
 b) ceux qui sont remplis ou modifiés autrement qu'à la main;
 c) ceux qui n'expriment pas clairement la volonté de l'électeur;
 d) ceux qui portent des signes permettant d'en reconnaître l'auteur;
+27)
+
+Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 30 mai 2006 (FO 2006 N° 42) et
+L du 4 septembre 2007 (FO 2007 N° 68)
+28)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+29)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+30)
+o
+Teneur selon L du 27 mars 1995 (FO 1995 N 27), L du 19 juin 2000 (FO 2000 N° 49) et L
+er
+du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+
+8
+
+141
 e) ceux qui contiennent des mentions injurieuses ou étrangères au scrutin;
 f) ceux qui, sur le même objet, figurent à plusieurs exemplaires dans une
 enveloppe, à moins qu'ils ne soient identiques. Dans cette dernière
 éventualité, un seul bulletin est considéré comme valable. Les dispositions
 sur l'élection du Conseil d'Etat demeurent réservées.
-
-28)
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-30)
-Teneur selon L du 27 mars 1995 (FO 1995 No 27), L du 19 juin 2000 (FO 2000 N° 49) et L du
-4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-29)
-
-8
-
-141
 Non-prise en
 compte d'un vote
 1. En général
@@ -689,10 +766,10 @@ contenus dans une enveloppe et tous autres documents étrangers au vote
 trouvés dans les urnes.
 
 2. Dans le vote
-Art. 26b32) Ne sont pas prises en compte:
-par
-correspondance a) les enveloppes de vote qui ne sont pas accompagnées d'une carte de vote;
+par correspondance
 
+Art. 26b32) Ne sont pas prises en compte:
+a) les enveloppes de vote qui ne sont pas accompagnées d'une carte de vote;
 b) les enveloppes de vote accompagnées d'une carte de vote ne contenant
 pas la signature et/ou la date de naissance;
 c) les enveloppes de vote contenues dans une enveloppe de transmission
@@ -701,20 +778,26 @@ date de naissance) inférieur au nombre d'enveloppes de vote
 correspondantes;
 d) les enveloppes de transmission qui parviennent au bureau communal après
 l'ouverture du bureau de vote.
-3. Dans le vote au
+
+3. Dans le vote au Art. 26c33)
 bureau de vote
 
-Art. 26c33) Ne sont pas prises en compte les enveloppes de vote non
+Ne sont pas prises en compte les enveloppes de vote non
 timbrées découvertes dans l'urne du bureau de vote.
 
 Procès-verbal du
 scrutin
 
-Art. 2734) 1Après la clôture du scrutin d'une votation, les bureaux de
+34)
+
+1
+
+Art. 27
+Après la clôture du scrutin d'une votation, les bureaux de
 dépouillement établissent et la chancellerie d'Etat récapitule pour chaque
 circonscription électorale:
-a) le nombre des électrices et électeurs, y compris celui des Suissesses et des
-Suisses de l'étranger;
+a) le nombre des électrices et électeurs, y compris celui des Suissesses et
+des Suisses de l'étranger;
 b) le nombre total des bulletins déposés dans les urnes;
 c) le nombre des bulletins blancs, celui des bulletins nuls et celui des bulletins
 valables;
@@ -730,6 +813,24 @@ l'article 79, si le scrutin a lieu selon le système majoritaire.
 
 Les bulletins blancs et les bulletins nuls ne sont pas pris en compte pour
 l'établissement du résultat d'une votation et d'une élection.
+
+31)
+
+er
+
+Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et modifié
+par L du 4 septembre 2007 (FO 2007 N° 68)
+32)
+Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
+33)
+Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
+34)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+
+9
+
+141
 Publication du
 résultat des
 scrutins
@@ -741,25 +842,14 @@ Validation du
 résultat des
 scrutins
 
-Art. 2935) 1Le Grand Conseil valide le résultat de son élection et celui de
+Art. 29
+Le Grand Conseil valide le résultat de son élection et celui de
 l'élection des membres du Conseil d'Etat.
 
-31)
-
-Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié
-par L du 4 septembre 2007 (FO 2007 N° 68)
-32)
-Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
-33)
-Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
-34)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 35)
-Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
 
-9
+1
 
-141
 2
 
 Le Conseil d'Etat valide le résultat de l'élection des députés au Conseil des
@@ -816,12 +906,29 @@ Conseil d'Etat ou d'une autorité judiciaire. Toutefois, les membres non
 a) généralités
 
 permanents d'une autorité judiciaire peuvent être membres du Grand Conseil.
-
 2
 
 Les membres du personnel de l'administration cantonale ne peuvent être
 membres simultanément ni du Conseil d'Etat ni, sous réserve d'exceptions
 fixées par la loi, d'aucune autorité judiciaire.
+35)
+
+Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
+Teneur selon L du 21 février 2007 (FO 2007 N° 18)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002, L du 31
+janvier 2007 (FO 2007 N° 11) avec effet au 15 août 2007 et L du 4 septembre 2007 (FO
+2007 N° 68)
+38)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 25
+janvier 2005 (FO 2005 N° 10)
+36)
+37)
+
+10
+
+141
 3
 
 Les fonctions de l'administration cantonale qui sont incompatibles avec la
@@ -832,24 +939,13 @@ mentionnées dans une annexe à la présente loi.
 En cas d'incompatibilités de fonction autres que celles propres au Grand
 Conseil, le délai d'option est de dix jours. En l'absence de choix, la nouvelle
 fonction l'emporte.
-36)
-
-Teneur selon L du 21 février 2007 (FO 2007 N° 18)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, L du 31
-janvier 2007 (FO 2007 N° 11) avec effet au 15 août 2007 et L du 4 septembre 2007 (FO
-2007 N° 68)
-38)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 25
-janvier 2005 (FO 2005 N° 10)
-37)
-
-10
-
-141
 b) propres au
 Grand Conseil
 
-Art. 33a39) Le traitement des cas d'incompatibilités de fonction propres au
+39)
+
+Art. 33a
+Le traitement des cas d'incompatibilités de fonction propres au
 Grand Conseil relève de la loi d'organisation du Grand Conseil (OGC), du
 22 mars 1993.
 
@@ -863,7 +959,6 @@ Les époux, partenaires enregistrés au sens de la loi fédérale ou
 cantonale sur le partenariat, personnes menant de fait une vie de couple,
 parents ou alliés jusqu’au troisième degré ne peuvent appartenir
 simultanément au Conseil d’Etat.
-
 2
 
 Sauf accord différent intervenu dans les dix jours entre les élus, reste seul au
@@ -871,8 +966,8 @@ bénéfice de son élection dans l'ordre des critères suivants:
 a) le conseiller d'Etat le plus anciennement élu au gouvernement;
 b) le conseiller d'Etat qui a obtenu le plus grand nombre de suffrages lors de
 l'élection entraînant l'incompatibilité;
-c) en cas d'égalité de suffrages ou d'élection tacite, le conseiller d'Etat désigné
-par le sort;
+c) en cas d'égalité de suffrages ou d'élection tacite, le conseiller d'Etat
+désigné par le sort;
 d) en cas d'égalité de suffrages ou d'élection tacite au second tour, le
 conseiller d'Etat qui a obtenu le plus de suffrages au premier tour.
 Membre du
@@ -880,7 +975,9 @@ Conseil d'Etat à
 l'Assemblée
 fédérale
 
-Art. 35 1Seuls deux membres du Conseil d'Etat peuvent siéger à l'Assemblée
+1
+
+Art. 35 Seuls deux membres du Conseil d'Etat peuvent siéger à l'Assemblée
 fédérale, dont un seulement au Conseil des Etats.
 2
 
@@ -900,6 +997,15 @@ conseiller d'Etat désigné par le sort;
 f) en cas d'égalité de suffrages ou d'élection tacite au second tour, le
 conseiller d'Etat qui a obtenu le plus de suffrages au premier tour.
 
+39)
+40)
+
+Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+
+11
+
+141
 Incompatibilités en Art. 36 La loi
 matière
 communale.
@@ -907,23 +1013,15 @@ communale
 Calendrier des
 élections
 
+41)
+
 sur les communes fixe les incompatibilités en matière
 
-Art. 3741) 1L'élection du Grand Conseil et celle du Conseil d'Etat ont lieu
+1
+
+Art. 37
+L'élection du Grand Conseil et celle du Conseil d'Etat ont lieu
 simultanément en principe dans le courant du mois d'avril.
-
-39)
-
-Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-41)
-Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 21 février 2007 (FO 2007 N°
-18)
-40)
-
-11
-
-141
 2
 
 L'élection des conseillers aux Etats a lieu le même jour que celle des
@@ -954,9 +1052,9 @@ b) la commune pour l'élection du Conseil général et du Conseil communal.
 Dénomination des
 groupes politiques
 
-Art. 3943) 1Les partis politiques et groupements d'électeurs peuvent demander
-par écrit à la chancellerie d'Etat l'usage exclusif et durable d'une dénomination
-pour leurs bulletins électoraux.
+Art. 3943) 1Les partis politiques et groupements d'électeurs peuvent
+demander par écrit à la chancellerie d'Etat l'usage exclusif et durable d'une
+dénomination pour leurs bulletins électoraux.
 2
 
 Ce droit à l'usage exclusif s'éteint s'il n'a pas été utilisé pendant quatre ans.
@@ -968,16 +1066,39 @@ En cas de conflit, le Conseil d'Etat statue.
 Armoiries et couleurs des collectivités publiques
 Tirage au sort
 
+Art. 4044)
+
 Affichage
 
-Art. 4044)
-Art. 4145) Lorsque la loi prévoit le tirage au sort, l'opération incombe à une
-commission de trois membres au moins désignés par l'autorité qui organise le
-scrutin, sauf dispositions contraires.
 Art. 42 Le Conseil communal met à disposition des panneaux d'affichage où
 chaque parti ou groupement d'électeurs ayant déposé une liste peut placarder
 gratuitement ses affiches pendant toute la période électorale.
 
+45)
+
+Art. 41
+Lorsque la loi prévoit le tirage au sort, l'opération incombe à une
+commission de trois membres au moins désignés par l'autorité qui organise le
+scrutin, sauf dispositions contraires.
+
+41)
+
+Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 21 février 2007 (FO 2007 N°
+18)
+42)
+Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+43)
+Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
+44)
+er
+Abrogé par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+45)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+
+12
+
+141
 CHAPITRE 2
 Election du Grand Conseil
 Système électoral
@@ -995,27 +1116,13 @@ districts
 Art. 4447) La chancellerie d'Etat répartit les sièges du Grand Conseil entre les
 districts sur la base du recensement cantonal qui précède immédiatement
 l'élection, selon les règles suivantes:
-42)
-
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
-44)
-Abrogé par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-45)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-46)
-Teneur selon L du 23 janvier 2001 (FO 2001 N° 9)
-43)
-
-12
-
-141
 a) Le chiffre de la population de résidence du canton est divisé par 116. Le
 nombre entier immédiatement supérieur au résultat obtenu constitue le
 premier quotient. Chaque district reçoit autant de sièges que le chiffre de sa
-population de résidence contient de fois ce premier quotient. Chaque district
-dont le chiffre de la population est inférieur à 8 fois ce premier quotient,
-obtient 8 sièges et ne participe plus à la répartition des sièges restants;
+population de résidence contient de fois ce premier quotient. Chaque
+district dont le chiffre de la population est inférieur à 8 fois ce premier
+quotient, obtient 8 sièges et ne participe plus à la répartition des sièges
+restants;
 b) Si tous les sièges ne sont pas répartis, le chiffre de la population de
 résidence de chaque district est divisé par le nombre plus un des sièges
 qu'il a déjà obtenus. Un siège est attribué au district qui a obtenu le plus fort
@@ -1027,6 +1134,7 @@ qu'il a déjà obtenus. Un siège est retiré à celui des districts possédant 
 de huit députés qui a obtenu le plus faible quotient. L'opération est répétée
 tant que le nombre de sièges attribués dépassent 115. En cas d'égalité de
 quotient pour le dernier siège à retrancher, le sort décide.
+
 Dépôt des listes
 des candidates et
 des candidats
@@ -1044,7 +1152,6 @@ Contenu de la liste Art. 4649)
 
 Une liste ne peut porter plus de noms qu'il y a de sièges à pourvoir
 ni plus d'une fois le nom d'un candidat.
-
 2
 
 Chaque liste doit contenir la signature manuscrite d'au moins trois électrices
@@ -1055,7 +1162,23 @@ comme suppléante.
 
 Elle doit comporter au moins deux candidats, lorsque le nombre des sièges à
 pourvoir est compris entre quinze et vingt-quatre, au moins trois candidats
-lorsque le nombre des sièges à pourvoir est compris entre vingt-cinq et trentequatre, au moins quatre candidats lorsqu'il y a trente-cinq sièges ou plus à
+lorsque le nombre des sièges à pourvoir est compris entre vingt-cinq et trente-
+
+46)
+
+Teneur selon L du 23 janvier 2001 (FO 2001 N° 9)
+Teneur selon L du 23 janvier 2001 (FO 2001 N° 9) et L du 30 mai 2006 (FO 2006 N° 42)
+48)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+49)
+Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
+47)
+
+13
+
+141
+quatre, au moins quatre candidats lorsqu'il y a trente-cinq sièges ou plus à
 pourvoir.
 Signatures
 multiples
@@ -1085,17 +1208,6 @@ listes
 Art. 49 Les électeurs peuvent prendre connaissance des listes des candidats
 et des noms des signataires auprès de la chancellerie d'Etat.
 
-47)
-
-Teneur selon L du 23 janvier 2001 (FO 2001 N° 9) et L du 30 mai 2006 (FO 2006 N° 42)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-49)
-Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
-48)
-
-13
-
-141
 Apparentement
 
 Art. 5050) 1Deux ou plusieurs listes peuvent être apparentées par une
@@ -1151,21 +1263,43 @@ listes définitives
 
 Art. 5454) La chancellerie d'Etat publie dans la Feuille officielle et sur le site
 Internet de l'Etat les listes définitives, pourvues de leur dénomination et du
+50)
+
+er
+
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+52)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+53)
+o
+Teneur selon L du 30 septembre 1996 (FO 1996 N 75) et L du 4 septembre 2002 (FO 2002
+er
+N° 68) avec effet au 1 mars 2003
+54)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+51)
+
+14
+
+141
 numéro d'ordre qu'elle leur attribue, au plus tard le lundi de la quatrième
 semaine qui précède l'élection.
-
 Forme des
 bulletins
 électoraux
 
 Art. 5555)
 
+1
+
 Manière de voter
 
 Art. 56 1Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à
 pourvoir dans son collège électoral. Le cumul des suffrages n'est pas admis.
-
-1
 
 Les bulletins électoraux sont imprimés ou manuscrits.
 
@@ -1179,27 +1313,9 @@ imprimés pour l'élection par la chancellerie d'Etat.
 Chaque électeur vote en utilisant, à son choix:
 
 a) un bulletin imprimé sans le modifier;
-50)
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-52)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-53)
-Teneur selon L du 30 septembre 1996 (FO 1996 No 75) et L du 4 septembre 2002 (FO 2002
-N° 68) avec effet au 1er mars 2003
-54)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-55)
-Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002
-(FO 2002 N° 68) avec effet au 1er mars 2003
-51)
-
-14
-
-141
 b) un bulletin imprimé qu'il a modifié de sa main en biffant le nom de candidats
-(latoisage) ou en inscrivant le nom de candidats d'autres listes (panachage);
+(latoisage) ou en inscrivant le nom de candidats d'autres listes
+(panachage);
 c) un bulletin manuscrit sur lequel il a inscrit le nom de candidats et, le cas
 échéant, attribué les suffrages restants à la liste de son choix.
 Suffrages de liste
@@ -1246,10 +1362,25 @@ inscrits.
 Procès-verbal du
 scrutin
 
-Art. 5957) Après la clôture du scrutin, les bureaux de dépouillement
+57)
+
+Art. 59
+Après la clôture du scrutin, les bureaux de dépouillement
 établissent et communiquent à la chancellerie d'Etat:
-a) le nombre des électrices et électeurs, y compris celui des Suissesses et des
-Suisses de l'étranger;
+55)
+
+Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002
+er
+(FO 2002 N° 68) avec effet au 1 mars 2003
+56)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+
+15
+
+141
+a) le nombre des électrices et électeurs, y compris celui des Suissesses et
+des Suisses de l'étranger;
 b) le nombre total des bulletins déposés dans les urnes, celui des bulletins
 blancs, celui des bulletins nuls et celui des bulletins valables;
 c) le nombre de suffrages obtenus par chaque candidat de chaque liste
@@ -1261,15 +1392,6 @@ par chacune des listes (suffrages de liste);
 f) pour les listes apparentées le nombre total des suffrages de liste obtenus
 par les groupes de listes;
 g) le nombre de suffrages blancs;
-56)
-57)
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-
-15
-
-141
 h) les causes principales d'annulation des bulletins;
 i) l'ensemble des données statistiques requises par la chancellerie d'Etat.
 Répartition des
@@ -1307,10 +1429,29 @@ mandataires des listes intéressées peuvent assister au tirage au sort.
 
 La chancellerie d'Etat tient à disposition des mandataires des listes le détail
 des opérations.
+
+57)
+58)
+
+16
+
+er
+
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003 et L du
+30 mai 2006 (FO 2006 N° 42)
+
+141
 Désignation des
 élu-e-s
 
-Art. 6159) 1Sont élus, à concurrence du nombre de sièges attribués à chaque
+59)
+
+1
+
+Art. 61
+Sont élus, à concurrence du nombre de sièges attribués à chaque
 liste, les candidats qui ont obtenu le plus grand nombre de suffrages
 nominatifs.
 2
@@ -1335,19 +1476,6 @@ suppléant-e-s:
 
 Art. 63a60) 1Les député-e-s suppléant-e-s sont élu-e-s en même temps et sur
 la même liste que les député-e-s du Grand Conseil.
-
-58)
-
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30
-mai 2006 (FO 2006 N° 42)
-59)
-Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
-60)
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-
-16
-
-141
 2
 
 Les député-e-s suppléant-e-s et les suppléant-e-s viennent sur la liste après
@@ -1357,10 +1485,12 @@ obtenus.
 
 En cas d'égalité de suffrages nominatifs, le sort décide.
 
-2. Désignation des Art. 63b61) 1La liste qui obtient six sièges au plus a droit à un ou une député-e
-député-e-s
-suppléant-e.
+2. Désignation
+des député-e-s
 suppléant-e-s
+
+Art. 63b61) 1La liste qui obtient six sièges au plus a droit à un ou une député-e
+suppléant-e.
 2
 
 Celle qui obtient plus de six sièges a droit à deux député-e-s suppléant-e-s.
@@ -1379,11 +1509,17 @@ Vacance de siège
 pendant la
 législature
 
-Art. 6464) 1En cas de vacance de siège pendant la législature, le député ou la
+Art. 64
+En cas de vacance de siège pendant la législature, le député ou la
 députée qui quitte le Grand Conseil est remplacé-e par le premier ou la
 première des député-e-s suppléant-e-s de la même liste. Si ce dernier ou cette
 dernière refuse le siège, elle ou il perd définitivement son statut de député-e
 suppléant-e et le ou la député-e suppléant-e qui suit prend sa place.
+
+64)
+
+1
+
 2
 
 S'il n'y a plus de député-e suppléant-e, il est procédé à une élection
@@ -1397,6 +1533,24 @@ désigner un candidat supplémentaire qui est élu sans vote.
 
 Faute de désignation dans le délai de trois semaines imparti par le Conseil
 d'Etat, celui-ci convoque les électeurs.
+
+59)
+
+Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+61)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+62)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+63)
+Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+64)
+Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
+60)
+
+17
+
+141
 3
 
 L'élection se fait à la majorité relative, si un seul siège est vacant; elle se fait
@@ -1414,38 +1568,23 @@ Système
 majoritaire à deux
 tours
 
-Art. 67 Le Conseil d'Etat est composé de cinq membres élus par le peuple au
-premier tour à la majorité absolue, au second à la majorité relative.
+Art. 67 Le Conseil d'Etat est composé de cinq membres élus par le peuple
+au premier tour à la majorité absolue, au second à la majorité relative.
 
 Dépôt des listes
 de candidats
 
 Art. 6865) Les listes des candidates et des candidats doivent être déposées à
 la chancellerie d'Etat au plus tard à midi le lundi de la septième semaine qui
-61)
-
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-63)
-Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-64)
-Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
-65)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-62)
-
-17
-
-141
 précède l'élection. La chancellerie d'Etat publie sans délai dans la Feuille
 officielle et sur le site Internet de l'Etat les listes déposées.
+
 Contenu de la liste Art. 6966)
 
 1
 
 Une liste ne peut porter plus de cinq noms ni plus d'une fois le nom
 d'un candidat.
-
 2
 
 Chaque liste doit contenir la signature manuscrite d'au moins trois électrices
@@ -1483,19 +1622,45 @@ candidats et des noms des signataires auprès de la chancellerie d'Etat.
 Candidature
 déclinée
 
-Art. 7367) L'électrice ou l'électeur proposé comme candidate ou candidat peut
+Art. 73
+L'électrice ou l'électeur proposé comme candidate ou candidat peut
 décliner sa candidature par une déclaration écrite, adressée à la chancellerie
 d'Etat jusqu'au vendredi à midi de la septième semaine qui précède l'élection.
 
 Mise au point des
 listes
 
-Art. 7468) 1La chancellerie d'Etat biffe d'office les candidatures contraires à la
+Art. 74
+La chancellerie d'Etat biffe d'office les candidatures contraires à la
 loi ou celles en surnombre à la fin de la liste.
+
+67)
+
+68)
+
+1
+
 2
 
 La ou le mandataire de la liste peut la corriger jusqu'au lundi à midi de la
 cinquième semaine qui précède l'élection.
+65)
+
+er
+
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
+67)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+68)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+66)
+
+18
+
+141
 3
 
 La ou le mandataire de la liste ne peut la compléter que si une candidate ou
@@ -1511,7 +1676,8 @@ nécessaires et fixe les délais.
 Publication des
 listes définitives
 
-Art. 7670) La chancellerie d'Etat publie dans la Feuille officielle et sur le site
+Art. 76
+La chancellerie d'Etat publie dans la Feuille officielle et sur le site
 Internet de l'Etat les listes définitives, pourvues de leur dénomination et d'un
 numéro d'ordre qu'elle leur attribue, au plus tard le lundi de la quatrième
 semaine qui précède l'élection.
@@ -1519,6 +1685,8 @@ semaine qui précède l'élection.
 Bulletin
 
 Art. 77
+
+70)
 
 1
 
@@ -1528,21 +1696,6 @@ Un bulletin électoral ne peut porter plus de cinq noms.
 
 Un parti politique ou un groupement d'électeurs peut faire figurer sur un
 bulletin électoral les noms de candidats d'autres listes.
-66)
-
-Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-68)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-69)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-70)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-67)
-
-18
-
-141
 3
 
 L'accord des mandataires des listes et des candidats est requis.
@@ -1557,7 +1710,7 @@ Art. 77a71)
 
 Manière de voter
 
-Art. 78 1Chaque électeur dispose de cinq suffrages qu'il exprime en utilisant
+Art. 78 Chaque électeur dispose de cinq suffrages qu'il exprime en utilisant
 un ou plusieurs bulletins:
 
 Les bulletins électoraux sont imprimés ou manuscrits.
@@ -1566,6 +1719,7 @@ Les bulletins électoraux sont imprimés ou manuscrits.
 
 Les seuls bulletins imprimés valables sont ceux qui ont été imprimés par la
 chancellerie d'Etat.
+1
 
 a) imprimé sans modification;
 b) imprimé qu'il a modifié de sa main en:
@@ -1594,8 +1748,25 @@ scrutin
 Art. 7972) 1Après la clôture du scrutin, les bureaux de dépouillement
 établissent et communiquent à la chancellerie d'Etat qui récapitule pour le
 canton:
-a) le nombre des électrices et électeurs, y compris celui des Suissesses et des
-Suisses de l'étranger;
+a) le nombre des électrices et électeurs, y compris celui des Suissesses et
+des Suisses de l'étranger;
+69)
+
+er
+
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+71)
+Introduit par L du 19 juin 2000 (FO 2000 N° 49)
+72)
+er
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+70)
+
+19
+
+141
 b) le nombre total des bulletins déposés dans les urnes;
 c) le nombre des bulletins valables; celui des bulletins blancs et celui des
 bulletins nuls;
@@ -1619,17 +1790,6 @@ semaines au plus tard après le premier, départage les candidats.
 
 En cas de nouvelle égalité des suffrages, le sort décide.
 
-71)
-
-Introduit par L du 19 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-73)
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-72)
-
-19
-
-141
 Ballottage
 
 Art. 8174) 1Si des sièges restent à pourvoir, il est procédé à un second tour de
@@ -1667,8 +1827,14 @@ Désignation des
 élus au second
 tour
 
-Art. 8476) 1Sont élus, pour les sièges à pourvoir, les candidats qui ont obtenu
+Art. 84
+Sont élus, pour les sièges à pourvoir, les candidats qui ont obtenu
 le plus grand nombre de suffrages (majorité relative).
+
+76)
+
+1
+
 2
 
 En cas d'égalité des suffrages pour le dernier siège, un nouveau scrutin, trois
@@ -1677,6 +1843,20 @@ semaines au plus tard après le premier, départage les candidats.
 
 En cas de nouvelle égalité des suffrages, le sort décide.
 
+73)
+
+Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
+75)
+Teneur selon L du 19 juin 2000 (FO 2000 N° 49), L du 30 mai 2006 (FO 2006 N° 42) et L du
+26 juin 2007 (FO 2007 N° 49)
+76)
+Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+74)
+
+20
+
+141
 Election tacite
 
 Art. 85 Si les candidats, au premier ou au second tour, ne sont pas plus
@@ -1688,7 +1868,6 @@ procédé à une élection complémentaire dans un délai de six mois, selon le
 législative
 
 système majoritaire à deux tours.
-
 2
 
 Le remplaçant est élu pour la fin de la période législative.
@@ -1707,18 +1886,6 @@ Renvoi
 Art. 88 Les dispositions qui régissent l'élection du Conseil d'Etat sont
 applicables par analogie.
 
-74)
-
-Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 19 juin 2000 (FO 2000 N° 49), L du 30 mai 2006 (FO 2006 N° 42) et L du
-26 juin 2007 (FO 2007 N° 49)
-76)
-Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-75)
-
-20
-
-141
 Indemnités
 
 Art. 8977)
@@ -1759,8 +1926,18 @@ jusqu'au 31 décembre de l'année précédant les élections communales.
 En dérogation aux dispositions des alinéas 3 et 4, les communes de moins de
 875 habitants peuvent réduire par nombre pair jusqu'à 13, celles de moins de
 775 habitants jusqu'à 11, et celles de moins de trois cents habitants jusqu'à
-neuf, le nombre de sièges au Conseil général. La procédure prévue à l'alinéa 5
-est applicable.
+neuf, le nombre de sièges au Conseil général. La procédure prévue à l'alinéa
+5 est applicable.
+77)
+78)
+
+Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
+Teneur selon L du 28 septembre 1999 (FO 1999 N° 80), L du 31 janvier 2000 (FO 2000 N°
+10) et L du 4 novembre 2003 (FO 2003 N° 87)
+
+21
+
+141
 Système électoral
 
 Art. 9179) 1Dans les communes de 750 habitants et plus, l'élection du Conseil
@@ -1781,20 +1958,6 @@ obligatoire.
 Le système électoral peut être changé jusqu'à la fin du mois de décembre
 précédant les élections communales, la votation sur cet objet devant intervenir
 au plus tard jusqu'au 31 décembre.
-
-77)
-
-Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
-Teneur selon L du 28 septembre 1999 (FO 1999 N° 80), L du 31 janvier 2000 (FO 2000 N°
-10) et L du 4 novembre 2003 (FO 2003 N° 87)
-79)
-Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001
-(FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87)
-78)
-
-21
-
-141
 Système de la
 représentation
 proportionnelle
@@ -1845,6 +2008,26 @@ Suppléants
 
 Art. 9583) 1Dans les deux systèmes électoraux, les candidats non élus sont
 réputés suppléants pour leur liste dans l'ordre du nombre de suffrages
+79)
+
+Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin
+er
+2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 4 novembre 2003 (FO 2003 N°
+87)
+80)
+Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
+81)
+Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
+82)
+Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 30
+o
+septembre 1996 (FO 1996 N 75), L du 3 décembre 2001 (FO 2001 N° 94) et L du 4
+er
+septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+
+22
+
+141
 nominatifs obtenus. Au surplus, les articles 64 et 65 de la présente loi
 s'appliquent.
 2
@@ -1857,35 +2040,18 @@ l'élection principale si plusieurs sièges sont vacants.
 Le Conseil communal publie le nom du nouveau conseiller général dans la
 Feuille officielle.
 Election du
+Art. 95a84)
 Conseil communal
 
-Art. 95a84) 1Le Conseil général fixe le mode d'élection des membres du
+1
+
+Le Conseil général fixe le mode d'élection des membres du
 Conseil communal.
 2
 
 L'élection du Conseil communal par le peuple a lieu selon le système de la
 représentation proportionnelle ou le système du scrutin majoritaire à deux
 tours.
-
-80)
-
-Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
-Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991
-82)
-Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 30
-septembre 1996 (FO 1996 No 75), L du 3 décembre 2001 (FO 2001 N° 94) et L du 4
-septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-83)
-Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991 et L du 30
-septembre 1996 (FO 1996 No 75)
-84)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et teneur selon
-L du 4 novembre 2003 (FO 2003 N° 87)
-81)
-
-22
-
-141
 3
 
 Tout changement du mode d'élection des membres du Conseil communal est
@@ -1896,7 +2062,12 @@ Système de la
 représentation
 proportionnelle
 
-Art. 95b85) 1Les dispositions qui régissent l'élection du Grand Conseil
+85)
+
+1
+
+Art. 95b
+Les dispositions qui régissent l'élection du Grand Conseil
 s'appliquent par analogie à l'élection du Conseil communal selon le système
 de la représentation proportionnelle.
 2
@@ -1904,19 +2075,25 @@ de la représentation proportionnelle.
 L'article 65, alinéa 1, de la présente loi n'est toutefois pas applicable. En cas
 de vacance de siège pendant la législature, lorsqu'il n'y a pas de suppléant, il
 est toujours procédé à une élection complémentaire.
+86)
+
 Système
 majoritaire à deux
 tours
 
-Art. 95c86) Les dispositions qui régissent l'élection du Conseil d'Etat
+Art. 95c
+Les dispositions qui régissent l'élection du Conseil d'Etat
 s'appliquent par analogie à l'élection du Conseil communal selon le système
 du scrutin majoritaire à deux tours.
 
 Dispositions
 communes
 
-Art. 95d87) Les dispositions communes prévues à l'article 94 de la présente
+Art. 95d
+Les dispositions communes prévues à l'article 94 de la présente
 loi s'appliquent par analogie à l'élection du Conseil communal par le peuple.
+
+87)
 
 CHAPITRE 6
 Elections dans les communes issues d'une fusion
@@ -1929,14 +2106,39 @@ réserve de l'article 37, alinéa 4.
 
 Les personnes candidates représentent l'ancienne commune sur le territoire
 de laquelle elles résident.
+83)
+
+Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991 et L du 30
+o
+septembre 1996 (FO 1996 N 75)
+84)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et teneur selon
+L du 4 novembre 2003 (FO 2003 N° 87)
+85)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+86)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+87)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+88)
+Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 février 2007 (FO
+2007 N° 18)
+
+23
+
+141
 3
 
 La personne élue qui, en cours de législature, déménage à l'intérieur de la
 commune issue de la fusion ne perd pas le bénéfice de son élection.
 4
 
-Les dispositions qui régissent les élections communales sont applicables sous
-réserve des dispositions particulières du présent chapitre.
+Les dispositions qui régissent les élections communales sont applicables
+sous réserve des dispositions particulières du présent chapitre.
 Garantie d'un
 siège aux
 anciennes
@@ -1954,23 +2156,6 @@ l'élection au Conseil général ne bénéficie pas de cette garantie.
 La garantie devient caduque à la fin de la législature au cours de laquelle la
 fusion prend effet. Elle peut toutefois être prolongée par la convention de
 fusion jusqu'à la fin de la législature suivante.
-
-85)
-
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-87)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-88)
-Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 février 2007 (FO 2007
-N° 18)
-89)
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
-86)
-
-23
-
-141
 Attribution des
 sièges garantis
 1. Système de la
@@ -1984,7 +2169,8 @@ suffrages dans cette commune qui est élue. L'article 95h est réservé.
 
 b) cas particulier
 
-Art. 95h91) 1La personne qui a obtenu le plus grand nombre de suffrages
+Art. 95h
+La personne qui a obtenu le plus grand nombre de suffrages
 dans l'ancienne commune mais qui est portée sur une liste n'ayant pas obtenu
 de siège est évincée de l'élection.
 
@@ -1997,6 +2183,9 @@ représentante d'une ancienne commune, c'est la personne élue qui la précède
 immédiatement sur la liste qui cède sa place, pour autant que celle-ci ne soit
 pas la seule représentante d'une ancienne commune. L'opération est répétée
 jusqu'à attribution du siège garanti.
+91)
+
+1
 
 2
 
@@ -2008,7 +2197,12 @@ siège garanti.
 majoritaire à un
 tour
 
-Art. 95i92) 1Si une ancienne commune n'est représentée par aucune des
+92)
+
+1
+
+Art. 95i
+Si une ancienne commune n'est représentée par aucune des
 personnes élues, c'est la personne qui a obtenu le plus grand nombre de
 suffrages dans cette commune qui est élue.
 2
@@ -2024,6 +2218,19 @@ deux systèmes
 
 Art. 95j93) 1Dans le système de la représentation proportionnelle, si une
 vacance entraîne la perte du siège garanti à une ancienne commune, est
+89)
+
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+91)
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+92)
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+90)
+
+24
+
+141
 proclamé élu le premier des suppléants de la même liste qui réside sur le
 territoire de cette commune. A défaut, ou si ce dernier refuse le siège, le
 premier des suppléants de la même liste prend sa place.
@@ -2036,23 +2243,10 @@ dernier refuse le siège, le premier des suppléants prend sa place.
 3
 
 Dans les deux systèmes, s'il n'y a plus de suppléant pouvant prétendre au
-siège garanti, il est procédé à une élection complémentaire, conformément aux
-règles générales de l'article 95 mais également aux règles particulières des
-articles 95g à 95i.
+siège garanti, il est procédé à une élection complémentaire, conformément
+aux règles générales de l'article 95 mais également aux règles particulières
+des articles 95g à 95i.
 
-90)
-
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
-92)
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
-93)
-Introduit par L du 30 août 2005 (FO 2005 N° 70)
-91)
-
-24
-
-141
 TITRE III
 Initiative
 CHAPITRE PREMIER
@@ -2090,6 +2284,20 @@ fédérale.
 La demande d'initiative revêt la forme d'un projet rédigé ou celle d'une
 proposition générale. Elle doit respecter le principe de l'unité de la matière.
 
+93)
+
+Introduit par L du 30 août 2005 (FO 2005 N° 70)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+95)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 20
+février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+94)
+
+25
+
+141
 Section 3: Procédure
 Annonce de
 l'initiative
@@ -2104,8 +2312,8 @@ par la chancellerie d'Etat. Le comité d'initiative est préalablement entendu.
 3
 
 Si la liste satisfait aux conditions légales et réglementaires, la chancellerie
-d'Etat publie sans retard dans la Feuille officielle le titre et le texte de l'initiative,
-ainsi que la liste des membres du comité d'initiative.
+d'Etat publie sans retard dans la Feuille officielle le titre et le texte de
+l'initiative, ainsi que la liste des membres du comité d'initiative.
 Listes de
 signatures
 
@@ -2113,23 +2321,19 @@ Art. 100 Les listes de signatures de l'initiative doivent être établies par
 commune et contenir les indications suivantes:
 a) la commune politique où les signataires sont inscrits au registre des
 électeurs;
-94)
-95)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 20
-février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-
-25
-
-141
 b) le texte de l'initiative et l'échéance du délai pour son dépôt;
 c) les nom, prénoms et adresse d'au moins cinq membres du comité
 d'initiative;
 d) le texte de l'article 101 de la loi.
+
 Manière de signer
 
-Art. 10196) 1L'électeur doit apposer de sa main lisiblement sur la liste ses
+96)
+
+1
+
+Art. 101
+L'électeur doit apposer de sa main lisiblement sur la liste ses
 nom, prénoms, date de naissance et adresse, et signer.
 2
 
@@ -2168,10 +2372,19 @@ liste des signatures.
 
 Le motif du refus doit être indiqué sur la liste de signatures.
 
+96)
+
+26
+
+Teneur selon L du 4 septembre 2007 (FO 2007 N° 68)
+
+141
 Défauts de
 l'attestation
 
-Art. 104 1La chancellerie d'Etat charge le Conseil communal de remédier aux
+1
+
+Art. 104 La chancellerie d'Etat charge le Conseil communal de remédier aux
 défauts affectant l'attestation, si l'aboutissement de l'initiative en dépend. Elle
 peut le faire elle-même s'il s'y refuse.
 2
@@ -2196,19 +2409,12 @@ heures.
 Signatures nulles
 
 Art. 106 Sont nulles:
-
-96)
-
-26
-
-Teneur selon L du 4 septembre 2007 (FO 2007 N° 68)
-
-141
 a) les signatures qui figurent sur des listes qui ne contiennent pas les
 indications légales;
 b) les signatures qui n'ont pas été données à attester aux Conseils
 communaux dans le délai fixé pour le dépôt de l'initiative;
 c) les signatures qui ont fait l'objet d'un refus d'attestation.
+
 Validation de
 l'initiative
 
@@ -2233,11 +2439,13 @@ Si l'initiative est déclarée recevable par le Grand Conseil, le Conseil d'Etat
 lui transmet accompagnée d'un rapport dans les deux ans qui suivent la
 publication des résultats.
 Traitement de
+l'initiative tendant
+à la révision totale
+de la Constitution
+
 Art. 10897) 1Le principe de la révision totale de la Constitution fait l'objet d'une
-l'initiative tendant à
 votation populaire au plus tard dix-huit mois après la transmission de l'initiative
-la révision totale
-de la Constitution au Grand Conseil.
+au Grand Conseil.
 2
 
 Le Grand Conseil peut en proposer le rejet ou l'acceptation.
@@ -2248,12 +2456,30 @@ La Constitution révisée est soumise à la sanction populaire dans un délai
 maximum de six mois à partir de la décision définitive du Grand Conseil ou de
 l'assemblée constituante et doit, pour être acceptée, réunir la majorité absolue
 des électeurs ayant valablement pris part à la votation.
+
+97)
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+
+27
+
+141
 Traitement de
-Art. 10998) 1Le Grand Conseil doit se prononcer sur l'initiative tendant à la
-l'initiative tendant à
+l'initiative tendant
+à la révision
+partielle de la
+Constitution
+
+98)
+
+1
+
+Art. 109
+Le Grand Conseil doit se prononcer sur l'initiative tendant à la
 révision partielle de la Constitution au plus tard douze mois après qu'elle lui a
-la révision partielle
-de la Constitution été transmise.
+été transmise.
 2
 
 Saisi d'une proposition générale, le Grand Conseil peut:
@@ -2273,22 +2499,18 @@ proposition de rejet et, le cas échéant, d'un contre-projet.
 
 La partie révisée de la Constitution est soumise à la sanction populaire dans
 un délai maximum de six mois à partir de la décision définitive du Grand
-97)
-98)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-
-27
-
-141
 Conseil et doit, pour être acceptée, réunir la majorité absolue des électeurs
 ayant valablement pris part à la votation.
 Traitement de
 l'initiative
 législative
 
-Art. 11099) 1Le Grand Conseil doit se prononcer sur l'initiative législative au
+99)
+
+1
+
+Art. 110
+Le Grand Conseil doit se prononcer sur l'initiative législative au
 plus tard douze mois après qu'elle lui a été transmise.
 2
 
@@ -2330,6 +2552,19 @@ Le retrait est décidé par le comité d'initiative.
 
 La déclaration de retrait doit être signée par la majorité des membres du
 comité.
+
+98)
+99)
+
+28
+
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+
+141
 4
 
 Elle est communiquée à la chancellerie d'Etat et fait l'objet d'une publication
@@ -2354,16 +2589,6 @@ même bulletin de vote:
 1. Acceptez-vous l'initiative populaire?
 2. Acceptez-vous le contre-projet du Grand Conseil?
 Question subsidiaire:
-99)
-100)
-
-28
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991, L du 4
-novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
-
-141
 Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou
 le contre-projet qui doit entrer en vigueur?
 2
@@ -2405,6 +2630,23 @@ communal, accompagnée d'un exemplaire des listes de signatures.
 Si la liste satisfait aux conditions légales, le Conseil communal publie sans
 retard dans la Feuille officielle le titre et le texte de l'initiative, ainsi que la liste
 des membres du comité d'initiative.
+
+100)
+
+er
+
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991, L du 4
+novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
+101)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 28
+mars 2006 (FO 2006 N° 26)
+102)
+Teneur selon L du 28 mars 2006 (FO 2006 N° 26) et L du 30 mai 2006 (FO 2006 N° 42)
+
+29
+
+141
 3
 
 Les listes de signatures doivent être déposées en une seule fois au Conseil
@@ -2420,7 +2662,12 @@ Le Conseil communal contrôle si l'initiative a recueilli dans le délai le nomb
 de signatures valables; le Conseil général décide de sa recevabilité matérielle.
 Renvoi
 
-Art. 117103) 1Les dispositions sur l'initiative législative en matière cantonale
+103)
+
+1
+
+Art. 117
+Les dispositions sur l'initiative législative en matière cantonale
 sont applicables par analogie.
 2
 
@@ -2431,18 +2678,6 @@ résultats et lorsque l'initiative revêt la forme d'une proposition générale 
 qu'elle est soumise au vote du peuple, le Conseil général a un an pour y
 satisfaire si elle est acceptée.
 
-101)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 28
-mars 2006 (FO 2006 N° 26)
-102)
-Teneur selon L du 28 mars 2006 (FO 2006 N° 26) et L du 30 mai 2006 (FO 2006 N° 42)
-103)
-Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-
-29
-
-141
 CHAPITRE 3
 Motion populaire
 Principe et objet
@@ -2460,13 +2695,17 @@ Elle peut demander l'urgence.
 Listes de
 signatures
 
-Art. 117b105) Les listes de signatures de la motion populaire doivent indiquer:
+Art. 117b
+
+105)
+
+Les listes de signatures de la motion populaire doivent indiquer:
+
 a) la commune politique où les signataires sont inscrits au registre des
 électeurs;
 b) le texte de la motion avec une brève motivation;
 c) les nom, prénom et adresse du premier signataire;
 d) le texte de l'article 101 de la présente loi adapté à la motion populaire.
-
 Renvoi
 
 Art. 117c106) Les dispositions relatives à l'initiative populaire et concernant la
@@ -2478,8 +2717,31 @@ Dépôt et validation Art. 117d107)
 
 1
 
-Les listes de signatures attestées par le Conseil communal sont
-déposées à la chancellerie d'Etat.
+Les listes de signatures attestées par le Conseil communal
+sont déposées à la chancellerie d'Etat.
+
+103)
+
+er
+
+Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1 mars 2003
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002; et modifié par
+L du 28 mars 2006 (FO 2006 N° 26)
+105)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+106)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+107)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+104)
+
+30
+
+141
 2
 
 Celle-ci détermine si la motion a recueilli le nombre prescrit de signatures
@@ -2501,26 +2763,6 @@ Art. 117f110) La motion populaire peut être retirée par son premier signataire
 jusqu'au début de la délibération au Grand Conseil par une déclaration écrite
 adressée au président.
 
-104)
-
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002; et modifié par
-L du 28 mars 2006 (FO 2006 N° 26)
-105)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-106)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-107)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-108)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-109)
-RSN 151.10
-110)
-Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-
-30
-
-141
 TITRE IV
 Référendum
 CHAPITRE PREMIER
@@ -2550,7 +2792,26 @@ f) un décret d'approbation d'un concordat conclu avec une Eglise ou une
 autre communauté religieuse reconnue;
 g) d'autres actes du Grand Conseil si trente-cinq de ses membres en ont
 décidé ainsi.
+108)
 
+er
+
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+RSN 151.10
+110)
+er
+Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+111)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+112)
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+109)
+
+31
+
+141
 Annonce préalable Art. 119a113)
 
 1
@@ -2575,19 +2836,6 @@ délai imparti ou si l'annonce préalable de référendum ne comporte pas cinq
 signatures valables d'électrices ou d'électeurs, le Conseil d'Etat pourvoit à la
 promulgation de la loi ou du décret.
 
-111)
-
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-113)
-Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-114)
-Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
-112)
-
-31
-
-141
 Délai pour la
 demande de
 référendum
@@ -2631,9 +2879,24 @@ retrait
 
 Art. 123 La demande de référendum ne peut être retirée.
 
+113)
+
+Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+115)
+er
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et L du 20
+février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
+114)
+
+32
+
+141
 Aboutissement
 
-Art. 124 1La chancellerie d'Etat contrôle si la demande de référendum est
+1
+
+Art. 124 La chancellerie d'Etat contrôle si la demande de référendum est
 faite en temps utile et si elle a recueilli le nombre prescrit de signatures
 valables.
 2
@@ -2660,17 +2923,7 @@ publicité objective suffisante. L'avis du comité référendaire doit être exp
 
 Le texte de l'acte soumis au vote populaire est envoyé aux électrices et
 électeurs avec le matériel de vote.
-115)
 
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et L du 20 février
-2007 (FO 2007 N° 18) avec effet au 15 août 2007
-116)
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991, L du 4
-novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
-
-32
-
-141
 CHAPITRE 2
 Référendum en matière communale
 Section 1: Référendum obligatoire
@@ -2684,7 +2937,12 @@ mois dès l'adoption par le Conseil général.
 Section 2: Référendum facultatif
 Principe et objet
 
-Art. 128117) 1Dix pour-cent des électeurs ou des électrices de la commune
+117)
+
+1
+
+Art. 128
+Dix pour-cent des électeurs ou des électrices de la commune
 peuvent demander que soit soumis au vote populaire:
 a) tout arrêté ou règlement d'un Conseil général contenant des dispositions
 générales et intéressant la commune dans son ensemble;
@@ -2697,18 +2955,35 @@ Ne peuvent pas faire l'objet d'une demande de référendum:
 
 a) le budget et les comptes;
 b) les décisions et arrêtés ayant un caractère d'urgence; la clause décrétant
-l'urgence doit figurer dans l'acte lui-même et être prononcé à la majorité des
-deux tiers des membres du Conseil général qui prennent part à la votation.
+l'urgence doit figurer dans l'acte lui-même et être prononcé à la majorité
+des deux tiers des membres du Conseil général qui prennent part à la
+votation.
+
+116)
+
+er
+
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991, L du 4
+novembre 2003 (FO 2003 N° 87) et L du 4 septembre 2007 (FO 2007 N° 68)
+117)
+o
+Teneur selon L du 28 mars 2006 (FO 2006 N 26)
+
+33
+
+141
 Publication
 
-Art. 129 1Tout arrêté ou décision d'un Conseil général susceptible d'une
+1
+
+Art. 129 Tout arrêté ou décision d'un Conseil général susceptible d'une
 demande de référendum doit faire l'objet, dans les meilleurs délais, d'une
 publication officielle par le Conseil communal.
 2
 
-Si le texte n'est pas susceptible d'une publication intégrale, il suffit d'en publier
-l'intitulé, accompagné de la mention que le texte intégral peut être consulté au
-bureau communal.
+Si le texte n'est pas susceptible d'une publication intégrale, il suffit d'en
+publier l'intitulé, accompagné de la mention que le texte intégral peut être
+consulté au bureau communal.
 Délai pour la
 demande de
 référendum
@@ -2725,15 +3000,6 @@ Renvoi
 Art. 131 Pour le surplus, les dispositions relatives au référendum facultatif
 cantonal sont applicables par analogie.
 
-117)
-118)
-
-Teneur selon L du 28 mars 2006 (FO 2006 No 26)
-Teneur selon L du 28 mars 2006 (FO 2006 No 26)
-
-33
-
-141
 CHAPITRE 3
 Référendum en matière intercommunale
 Principe et objet
@@ -2772,11 +3038,26 @@ Dans les syndicats régionaux et pour une décision relative à une tâche
 secondaire, les règles figurant sous lettres b et c ci-devant ne s'adressent qu'aux
 communes membres participant à ladite tâche.
 
+118)
+
+o
+
+Teneur selon L du 28 mars 2006 (FO 2006 N 26)
+o
+Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+120)
+o
+Teneur selon L du 24 juin 1996 (FO 1996 N 49)
+119)
+
+34
+
+141
 TITRE V
 Voies de droit
 Objet et autorités
 
-Art. 134 1Toutes contestations relatives à l'organisation du scrutin, aux
+Art. 134121) 1Toutes contestations relatives à l'organisation du scrutin, aux
 élections et votations populaires, ainsi qu'aux initiatives populaires et aux
 demandes de référendum dans le canton et les communes, peuvent être
 portées devant la chancellerie d'Etat:
@@ -2786,35 +3067,40 @@ chancellerie d'Etat;
 2
 
 Les décisions sur recours ou réclamation de la chancellerie d'Etat sont
-sujettes à recours au Tribunal administratif.
+sujettes à recours au Tribunal cantonal.
 3
 
-Le recours au Tribunal administratif contre les décisions du Grand Conseil ou
-du Conseil d'Etat n'est pas recevable.
-
-119)
-120)
-
-34
-
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-Teneur selon L du 24 juin 1996 (FO 1996 No 49)
-
-141
+Le recours au Tribunal cantonal contre les décisions du Grand Conseil ou du
+Conseil d'Etat n'est pas recevable.
 Qualité pour
 recourir ou
 déposer une
 réclamation
 
-Art. 135 1Le droit de recourir appartient à tout électeur de la circonscription
-électorale.
+Art. 135122) 1Le droit de
+circonscription électorale.
+
+recourir
+
+appartient
+
+à
+
+tout
+
+électeur
+
+de
+
+la
+
 2
 
 Lorsqu'un Conseil communal refuse d'inscrire une personne dans le registre
 des électeurs, le droit de recourir est réservé à cette personne.
 3
 
-Le droit de recourir au Tribunal administratif est reconnu aux autorités qui ont
+Le droit de recourir au Tribunal cantonal est reconnu aux autorités qui ont
 participé à la procédure de première instance.
 4
 
@@ -2823,13 +3109,13 @@ Le droit de déposer une réclamation obéit à la règle de l'alinéa 1.
 Délai de recours
 ou de réclamation
 
-Art. 136 1Le recours ou la réclamation à la chancellerie d'Etat doivent être
+Art. 136123) 1Le recours ou la réclamation à la chancellerie d'Etat doivent être
 interjetés dans les six jours qui suivent la découverte des motifs du recours ou
 de la réclamation mais au plus tard six jours après la publication des résultats
 de la votation ou de l'élection.
 2
 
-Devant le Tribunal administratif, le délai de recours est de dix jours.
+Devant le Tribunal cantonal, le délai de recours est de dix jours.
 
 Décision sur
 recours ou
@@ -2857,6 +3143,21 @@ Dispositions pénales
 Art. 138 Sont applicables les articles 279 à 283 du code pénal suisse et 53 à
 55 du code pénal neuchâtelois.
 
+121)
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+123)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+122)
+
+35
+
+141
 TITRE VII
 Dispositions finales
 CHAPITRE PREMIER
@@ -2864,135 +3165,80 @@ Modification du droit antérieur
 Code pénal
 neuchâtelois
 
-Art. 139 Le code pénal neuchâtelois, du 20 novembre 1940121), est modifié
-comme il suit:
-Art. 53122)
-
-Code de
-procédure pénale
-neuchâtelois
-
-Art. 140 Le code de procédure pénale neuchâtelois, du 19 avril 1945123), est
-modifié comme il suit:
-Art. 34124)
-
-121)
-
-RSN 312.0
-Texte inséré dans ledit code
-123)
-RSN 322.0
 124)
-Texte inséré dans ledit code
-122)
 
-35
+Art. 139 Le code pénal neuchâtelois, du 20 novembre 1940
+comme il suit:
 
-141
-Loi sur la
-juridiction des
-prud'hommes
+, est modifié
 
-Art. 141 La loi sur la juridiction des prud'hommes, du 23 mai 1951125), est
-modifiée comme il suit:
-TITRE de la loi126)
-Art. 2a127)
-Art. 2b128)
-Art. 2c129)
-Art. 2d130)
+Art. 53125)
+Art. 140126)
 
+Art. 141
 Loi sur les
 communes
 
-Art. 142 La loi sur les communes, du 21 décembre 1964131), est modifiée
+127)
+
+Art. 142 La loi sur les communes, du 21 décembre 1964128), est modifiée
 comme il suit:
-Art. 17, al. 2132)
+129)
+
+Art. 17, al. 2
+
 Art. 20 – Abrogé.
 Art. 21 – Abrogé.
+Art. 143130)
+Art. 144
 
-Règlement du
-Grand Conseil
-
-Art. 143 Le règlement du Grand Conseil, du 6 novembre 1967133), est modifié
-comme il suit:
-TITRE Ia134)
-Art. 10a135)
-Art. 10b136)
-Art. 10c137)
-Art. 10d138)
-
-Loi d'organisation
-judiciaire
-neuchâteloise
-(OJN)
-
-Art. 144 La loi d'organisation judiciaire neuchâteloise, du 27 juin 1979139), est
-modifiée comme il suit:
-TITRE II140)
-Art. 25, al. 1141)
-Art. 25a142)
-Art. 44a143)
-Art. 44b144)
-125)
-
-RSN 162.221
-Titre inséré dans ladite loi
-127)
-Texte inséré dans ladite loi
-128)
-Texte inséré dans ladite loi
-129)
-Texte inséré dans ladite loi
-130)
-Texte inséré dans ladite loi
 131)
-RSN 171.1
-132)
-Texte inséré dans ladite loi
-133)
-RLN III 642, actuellement L du 22 mars 1993 (RSN 151.10)
-134)
-Titre inséré dans ledit règlement
-135)
-Texte inséré dans ledit règlement
-136)
-Texte inséré dans ledit règlement
-137)
-Texte inséré dans ledit règlement
-138)
-Texte inséré dans ledit règlement
-139)
-RSN 161.1
-140)
-Titre inséré dans ladite loi
-141)
-Texte inséré dans ladite loi
-142)
-Texte inséré dans ladite loi
-143)
-Texte inséré dans ladite loi
-126)
-
-36
-
-141
-Art. 44c145)
-Art. 44d146)
-Art. 44e147)
-Art. 44f148)
 
 CHAPITRE 2
 Abrogation du droit antérieur
 Art. 145 Sont abrogées toutes les dispositions contraires à la présente loi,
-notamment la loi sur l'exercice des droits politiques, du 21 novembre 1944149),
-et la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924150).
+notamment la loi sur l'exercice des droits politiques, du 21 novembre 1944132),
+et la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924133).
 
 CHAPITRE 3
 Entrée en vigueur
 Art. 146 1La présente loi ne peut être publiée dans la Feuille officielle et
 entrer en vigueur qu'après l'adoption par le peuple des décrets du 19
-décembre 1984151) portant révision des articles 30, 31 et 33 de la Constitution
-cantonale, du 21 novembre 1858152).
+
+124)
+
+RSN 312.0
+Texte inséré dans ledit code
+126)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
+127)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
+128)
+RSN 171.1
+129)
+Texte inséré dans ladite loi
+130)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
+131)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1 janvier 2011
+132)
+RLN I 862
+133)
+RLN I 453
+125)
+
+36
+
+141
+134)
+
+décembre 1984
+portant révision des articles 30, 31 et 33 de la Constitution
+cantonale, du 21 novembre 1858135).
 2
 
 Le Conseil d'Etat fixe la date de son entrée en vigueur.
@@ -3013,35 +3259,22 @@ Loi promulguée par arrêté du 15 mai 1985.
 L'entrée en vigueur est fixée avec effet au 1er octobre 1985.
 Loi approuvée par le Conseil fédéral le 2 août 1985.
 
-144)
+134)
+135)
 
-Texte inséré dans ladite loi
-Texte inséré dans ladite loi
-146)
-Texte inséré dans ladite loi
-147)
-Texte inséré dans ladite loi
-148)
-Texte inséré dans ladite loi
-149)
-RLN I 862
-150)
-RLN I 453
-151)
 RLN XI 34, 35, 36
-152)
 RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
-145)
 
 37
 
 141
+
 Annexe
 (art. 33, al. 3)
 
 Liste des fonctions de l'administration cantonale incompatibles
 avec la qualité de député-e ou de député-e suppléant-e du Grand
-Conseil153)
+Conseil136)
 1.
 
 Les chef-fe-s de service, les chef-fe-s d'office, leurs adjoint-e-s, ainsi que
@@ -3087,12 +3320,13 @@ Le personnel de direction des établissements de détention.
 
 10. Les juristes du service juridique.
 
-153)
+136)
 
 38
 
-Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1) avec
-effet au 1er septembre 2007
+Teneur selon L du 3 octobre 2006 (FO 2006 N° 79) et L du 20 février 2007 (RSN 561.1)
+er
+avec effet au 1 septembre 2007
 
 141
 
@@ -3199,13 +3433,13 @@ CHAPITRE 3
 Résultats
 
 Bulletins blancs et bulletins nuls
-Non-prise en compte d'un vote
 
 26
 
 39
 
 141
+Non-prise en compte d'un vote
 1. En général
 2. Dans le vote par correspondance
 3. Dans le vote au bureau de vote
@@ -3282,8 +3516,6 @@ Election des député-e-s suppléant-e-s
 2. Désignation des député-e-s suppléant-e-s
 3. Renonciation
 4. Renvoi
-Vacance de siège pendant la législature
-
 40
 
 26a
@@ -3318,9 +3550,9 @@ Vacance de siège pendant la législature
 63b
 63c
 63d
-64
 
 141
+Vacance de siège pendant la législature
 Election complémentaire
 Publication
 
@@ -3401,6 +3633,7 @@ Abrogé
 
 CHAPITRE 5
 
+64
 65
 66
 
@@ -3424,19 +3657,18 @@ Attribution des sièges garantis
 1. Système de la représentation proportionnelle
 a) en général
 b) cas particulier
-2. Système majoritaire à un tour
-Vacance dans les deux systèmes
 
 95e
 95f
 
 95g
 95h
-95i
-95j
 41
 
 141
+2. Système majoritaire à un tour
+Vacance dans les deux systèmes
+
 TITRE III
 
 Initiative
@@ -3444,6 +3676,9 @@ Initiative
 CHAPITRE 1
 
 Initiative populaire en matière cantonale
+
+95i
+95j
 
 Section 1: Initiative constitutionnelle
 Révision totale
@@ -3533,17 +3768,14 @@ Référendum en matière cantonale
 Section 1: Référendum obligatoire
 Délai
 
+42
+
 118
 
+141
 Section 2: Référendum facultatif
 Principe et objet
 Annonce préalable
-42
-
-119
-119a
-
-141
 Promulgation de la loi ou du décret
 Délai pour la demande de référendum
 Listes de signatures
@@ -3555,6 +3787,8 @@ Mesures de publicité
 
 CHAPITRE 2
 
+119
+119a
 119b
 120
 121
@@ -3621,24 +3855,10 @@ CHAPITRE 1
 Modification du droit antérieur
 
 Code pénal neuchâtelois
-Code de procédure pénale neuchâtelois
-Loi sur la juridiction des prud'hommes
 Loi sur les communes
-Règlement du Grand Conseil
-Loi d'organisation judiciaire neuchâteloise (OJN)
 
 139
-140
-141
 142
-143
-144
-
-43
-
-141
-
-44
 
 CHAPITRE 2
 
@@ -3664,3 +3884,5 @@ Liste des fonctions de l'administration
 cantonale incompatibles avec la qualité de
 député-e ou de député-e suppléant-e du Grand
 Conseil (art. 33, al. 3)
+
+43
