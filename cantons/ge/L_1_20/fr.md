@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20"
 title: "Loi sur la gestion des déchets"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/172108/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31108"
 format: "pdf"
 ---
@@ -388,12 +388,10 @@ Art. 49(1) Qualité pour recourir
 La commune du lieu de situation et les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de
 questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir contre les
 décisions prises en application de la présente loi ou des règlements qu’elle prévoit.
-Art. 50(6) Recours à la commission cantonale de recours en matière administrative
-Toute décision ou sanction prise par le département ou les communes en application de la présente loi ou des règlements qu'elle prévoit peut être portée devant la commission
-cantonale de recours en matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
-Art. 51(1) Recours au Tribunal administratif
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
-administrative, du 12 septembre 1985.
+Art. 50(6) Recours au Tribunal administratif de première instance (10)
+Toute décision ou sanction prise par le département ou les communes en application de la présente loi ou des règlements qu'elle prévoit peut être portée devant le Tribunal
+administratif de première instance(10), dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+Art. 51(9)
 
 Chapitre VII Dispositions finales et transitoires
 Art. 52 Délai pour l’octroi de l’autorisation d’exploiter
@@ -427,13 +425,25 @@ L 1 20
 
 L sur la gestion des déchets
 
+20.05.1999
+
 Date d'adoption
+05.08.1999
 
 Entrée en vigueur
 
-20.05.1999
-
-05.08.1999
+1. n.t. : 49-51
+2. n. : chap. IV A, 32A-32I
+3. n.t. : 35/1
+4. n.t. : 43/2; a. : 43/3-4
+5. n. : 32B/5, (d. : 32E/2 >> 32E/3) 32E/2;
+n.t. : 32A, 32B/2a, 32D/2, 32D/3;
+a. : 32F, 32H
+6. n.t. : 50
+7. n.t. : 43/1 phr. 1
+8. n.t. : 5/1
+9. a. : 51
+10. n.t. : rectification selon 7C/1, B 2 05 (50 (note), 50)
 
 11.06.1999
 31.08.2000
@@ -450,19 +460,13 @@ Entrée en vigueur
 18.09.2008
 25.06.2009
 02.07.2010
+26.09.2010
+01.01.2011
 
 01.01.2009
 25.08.2009
 31.08.2010
+01.01.2011
+01.01.2011
 
 Modifications :
-1. n.t. : 49-51
-2. n. : chap. IV A, 32A-32I
-3. n.t. : 35/1
-4. n.t. : 43/2; a. : 43/3-4
-5. n. : 32B/5, (d. : 32E/2 >> 32E/3) 32E/2;
-n.t. : 32A, 32B/2a, 32D/2, 32D/3;
-a. : 32F, 32H
-6. n.t. : 50
-7. n.t. : 43/1 phr. 1
-8. n.t. : 5/1
