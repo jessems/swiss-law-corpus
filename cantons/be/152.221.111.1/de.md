@@ -3,184 +3,392 @@ jurisdiction: "BE"
 number: "152.221.111.1"
 title: "Verordnung über die Volkswirtschaftskommission"
 lang: "de"
-version: "2005-11-01"
-source: "https://www.lexfind.ch/tolv/127613/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/127620/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22776"
 format: "pdf"
 ---
 
+1
+
 152.221.111.1
-18. November 1992
 
 Verordnung
 über die Volkswirtschaftskommission
-Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 37 Absatz 2 des Gesetzes vom 20. Juni 1995 über die Organisation des
-Regierungsrates und der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]), [Ingress Fassung vom 3. 8.
-2005]
+vom 18.11.1992 (Stand 01.01.2011)
 
-auf Antrag der Volkswirtschaftsdirektion,
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 37 Absatz 2 des Gesetzes vom 20. Juni 1995 über die Or ganisation des Regierungsrates und der Verwaltung (Organisationsgesetz,
+OrG1)),
+auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
 Art. 1
 Volkswirtschaftskommission
-1 Die Volkswirtschaftskommission (VWK) ist die beratende Kommission der Volkswirtschaftsdirektion für
+1
+Die Volkswirtschaftskommission (VWK) ist die beratende Kommission der
+Volkswirtschaftsdirektion für die Beurteilung grundsätzlicher Fragen aus allen
+Gebieten, die wirtschaftlich von Bedeutung sind.
+2
 
-die Beurteilung grundsätzlicher Fragen aus allen Gebieten, die wirtschaftlich von Bedeutung sind.
-2 Sie dient dem Informationsaustausch zwischen Wirtschaft und Verwaltung.
+Sie dient dem Informationsaustausch zwischen Wirtschaft und Verwaltung.
 
-Art. 2 [Fassung vom 3. 8. 2005]
+Art. 2 *
 Aufgaben
-1 Der VWK obliegen die
-
+1
+Der VWK obliegen die
 a
+b
+c*
 
 Beratung der Volkswirtschaftsdirektion in wichtigen Wirtschaftsfragen,
-
-b
-
 Stellungnahme zu wichtigen Geschäften der Volkswirtschaftsdirektion,
-
-c
-
-Anträge zu Handelsrichterwahlen.
-
-2 Ferner kann die VWK insbesondere Stellung nehmen zu
-
+Abgabe von Empfehlungen zuhanden der Justizkommission zur Wahl von
+Fachrichterinnen und Fachrichtern des Handelsgerichts.
+2
+Ferner kann die VWK insbesondere Stellung nehmen zu
 a
-
-wichtigen Vernehmlassungsvorlagen des Bundes und des Kantons mit wirtschaftlich
-bedeutenden Auswirkungen,
-
 b
-
-wichtigen direktionsübergreifenden Fragen,
-
 c
 
+wichtigen Vernehmlassungsvorlagen des Bundes und des Kantons mit
+wirtschaftlich bedeutenden Auswirkungen,
+wichtigen direktionsübergreifenden Fragen,
 geplanten wirtschaftlichen Massnahmen.
 
 Art. 3
 Zusammensetzung
-1 Die VWK besteht aus 17–21 Mitgliedern.
-2 Folgende Organisationen haben Anspruch auf zwei Mitglieder sowie zwei Stellvertreterinnen oder
+1
+Die VWK besteht aus 17–21 Mitgliedern.
 
-Stellvertreter: [Fassung vom 3. 8. 2005]
-a
+1)
 
-Berner KMU Kantonal-Bernischer Gewerbeverband, [Fassung vom 3. 8. 2005]
+BSG 152.01
+* Änderungstabellen am Schluss des Erlasses
+1992 d 428 | f 449
 
+152.221.111.1
+
+2
+
+2
+
+Folgende Organisationen haben Anspruch auf zwei Mitglieder sowie zwei
+Stellvertreterinnen oder Stellvertreter: *
+a * Berner KMU Kantonal-Bernischer Gewerbeverband,
 b
-
 der Handels- und Industrieverein des Kantons Bern,
-
 c
-
 der Kantonalverband Bernischer Arbeitgeber-Organisationen,
-
 d
-
 der Gewerkschaftsbund des Kantons Bern,
-
-e
-
-angestellte bern, [Fassung vom 3. 8. 2005]
-
-f
-
-die Wirtschafts- und Sozialwissenschaftliche Fakultät der Universität Bern. [Fassung vom 3. 8.
-2005]
-
-3 Folgende Organisationen haben Anspruch auf ein Mitglied sowie zwei Stellvertreterinnen oder
-
-Stellvertreter: [Fassung vom 3. 8. 2005]
+e * angestellte bern,
+f * die Wirtschafts- und Sozialwissenschaftliche Fakultät der Universität Bern.
+3
+Folgende Organisationen haben Anspruch auf ein Mitglied sowie zwei Stellvertreterinnen oder Stellvertreter: *
 a
-
 der Kantonalbernische Kaufmännische Verband,
-
-b
-
-die Landwirtschaftliche Organisation Bern und angrenzende Gebiete, [Fassung vom 3. 8. 2005]
-
-c
-
-Travail.Suisse – Region Bern, [Fassung vom 3. 8. 2005]
-
+b * die Landwirtschaftliche Organisation Bern und angrenzende Gebiete,
+c * Travail.Suisse – Region Bern,
 d
-
 der Verband bernischer Waldbesitzer,
-
-e
-
-Pro Natura Bern. [Fassung vom 3. 8. 2005]
-
-4 Weitere Mitglieder sowie Stellvertreterinnen oder Stellvertreter [Fassung vom 3. 8. 2005] werden auf
-
-Antrag von mindestens der Hälfte der Mitglieder der VWK oder der Volkswirtschaftsdirektion gewählt.
+e * Pro Natura Bern.
+4
+Weitere Mitglieder sowie Stellvertreterinnen oder Stellvertreter werden auf Antrag von mindestens der Hälfte der Mitglieder der VWK oder der Volkswirtschaftsdirektion gewählt. *
 Art. 4
 Wahl
-1 Der Regierungsrat wählt gestützt auf die Anträge der betroffenen Organisationen bzw. der
+1
+Der Regierungsrat wählt gestützt auf die Anträge der betroffenen Organisationen bzw. der Volkswirtschaftsdirektion die Präsidentin oder den Präsidenten,
+die Mitglieder der VWK sowie die Stellvertreterinnen und Stellvertreter auf vier
+Jahre. *
+2
 
-Volkswirtschaftsdirektion die Präsidentin oder den Präsidenten, die Mitglieder der VWK sowie die
-Stellvertreterinnen und Stellvertreter [Fassung vom 3. 8. 2005] auf vier Jahre.
-2 Die Wiederwahl ist zulässig.
-3 Die Vizepräsidentin oder der Vizepräsident wird durch die VWK bezeichnet.
+Die Wiederwahl ist zulässig.
+
+3
+
+Die Vizepräsidentin oder der Vizepräsident wird durch die VWK bezeichnet.
 
 Art. 5
 Einberufung
-1 Die VWK tritt auf Einladung der Präsidentin oder des Präsidenten oder auf Antrag der
+1
+Die VWK tritt auf Einladung der Präsidentin oder des Präsidenten oder auf
+Antrag der Volkswirtschaftsdirektion oder von mindestens fünf Mitgliedern zusammen.
+2
 
-Volkswirtschaftsdirektion oder von mindestens fünf Mitgliedern zusammen.
-2 Ist ein Mitglied verhindert, an einer Kommissionssitzung teilzunehmen, hat es rechtzeitig seine
+Ist ein Mitglied verhindert, an einer Kommissionssitzung teilzunehmen, hat es
+rechtzeitig seine Stellvertreterin oder seinen Stellvertreter aufzubieten. *
+3
 
-Stellvertreterin oder seinen Stellvertreter [Fassung vom 3. 8. 2005] aufzubieten.
-3 Die Volkswirtschaftsdirektion kann zur Vorberatung dringender Fragen einzelne Mitglieder der VWK
+Die Volkswirtschaftsdirektion kann zur Vorberatung dringender Fragen einzelne Mitglieder der VWK beiziehen.
 
-beiziehen.
+3
+
+152.221.111.1
+
 Art. 6
 Beizug Dritter
-Die Präsidentin oder der Präsident der VWK und die Volkswirtschaftsdirektion können für Sitzungen
-Mitarbeiterinnen und Mitarbeiter aus der Verwaltung oder weitere Personen beiziehen.
+1
+Die Präsidentin oder der Präsident der VWK und die Volkswirtschaftsdirektion
+können für Sitzungen Mitarbeiterinnen und Mitarbeiter aus der Verwaltung oder
+weitere Personen beiziehen.
 Art. 7
 Sitzungsunterlagen
-Die Sitzungsunterlagen werden den Mitgliedern sowie den Stellvertreterinnen und Stellvertretern [Fassung
-vom 3. 8. 2005] grundsätzlich frühzeitig und für Routinegeschäfte mindestens zehn Tage vor der Sitzung
-zugestellt.
+1
+Die Sitzungsunterlagen werden den Mitgliedern sowie den Stellvertreterinnen
+und Stellvertretern grundsätzlich frühzeitig und für Routinegeschäfte mindestens zehn Tage vor der Sitzung zugestellt. *
 Art. 8
 Ausschüsse
-1 Die VWK kann für besondere Fragen Ausschüsse einsetzen.
-2 Der Gesamtkommission ist Bericht zu erstatten.
+1
+Die VWK kann für besondere Fragen Ausschüsse einsetzen.
+2
+
+Der Gesamtkommission ist Bericht zu erstatten.
 
 Art. 9
 Entschädigungen
-1 Die Entschädigung der verwaltungsexternen Mitglieder sowie der Stellvertreterinnen und Stellvertreter
+1
+Die Entschädigung der verwaltungsexternen Mitglieder sowie der Stellvertreterinnen und Stellvertreter richtet sich nach der Verordnung vom 2. Juli 1990
+über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1). *
+2
 
-[Fassung vom 3. 8. 2005] richtet sich nach der Verordnung vom 2. Juli 1990 über die Taggelder und
-Reiseentschädigungen der Mitglieder staatlicher Kommissionen [BSG 152.256].
-2 Die Tätigkeit in einem Ausschuss wird wie Sitzungen entschädigt.
+Die Tätigkeit in einem Ausschuss wird wie Sitzungen entschädigt.
 
 Art. 10
 Sekretariat
-Das Generalsekretariat [Fassung vom 18. 10. 1995] der Volkswirtschaftsdirektion führt das Sekretariat der
-VWK.
-
+1
+Das Generalsekretariat der Volkswirtschaftsdirektion führt das Sekretariat der
+VWK. *
 Art. 11
 Reglement
-1 Einzelheiten können durch ein Reglement der Volkswirtschaftsdirektion festgelegt werden.
-2 Die VWK ist vorgängig anzuhören.
+1
+Einzelheiten können durch ein Reglement der Volkswirtschaftsdirektion festgelegt werden.
+2
+
+Die VWK ist vorgängig anzuhören.
 
 Art. 12
 Inkrafttreten
+1
 Diese Verordnung tritt auf den 1. Januar 1993 in Kraft.
+
+1)
+
+BSG 152.256
+
+152.221.111.1
 Bern, 18. November 1992
+
+4
 Im Namen des Regierungsrates
 Der Präsident: Widmer
 Der Staatsschreiber: Nuspliger
-Anhang
-18.11.1992 V
-GS 1992/428, in Kraft am 1. 1. 1993
+
+5
+
+152.221.111.1
+
+Änderungstabelle - nach Beschluss
+Beschluss
+18.11.1992
+18.10.1995
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+27.10.2010
+
+Inkrafttreten
+01.01.1993
+01.01.1996
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.01.2011
+
+Element
+Erlass
+Art. 10 Abs. 1
+Ingress
+Art. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 2, a
+Art. 3 Abs. 2, e
+Art. 3 Abs. 2, f
+Art. 3 Abs. 3
+Art. 3 Abs. 3, b
+Art. 3 Abs. 3, c
+Art. 3 Abs. 3, e
+Art. 3 Abs. 4
+Art. 4 Abs. 1
+Art. 5 Abs. 2
+Art. 7 Abs. 1
+Art. 9 Abs. 1
+Art. 2 Abs. 1, c
+
 Änderung
-18.10.1995 V
-über die Organisation und die Aufgaben der Volkswirtschaftsdirektion, BAG 95–93 (Art. 13), in Kraft am 1.
-1. 1996
-3.8.2005 V
-BAG 05–72, in Kraft am 1. 11. 2005
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+1992 d 428 | f 449
+95-93
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+10-108
+
+152.221.111.1
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Ingress
+Art. 2
+Art. 2 Abs. 1, c
+Art. 3 Abs. 2
+Art. 3 Abs. 2, a
+Art. 3 Abs. 2, e
+Art. 3 Abs. 2, f
+Art. 3 Abs. 3
+Art. 3 Abs. 3, b
+Art. 3 Abs. 3, c
+Art. 3 Abs. 3, e
+Art. 3 Abs. 4
+Art. 4 Abs. 1
+Art. 5 Abs. 2
+Art. 7 Abs. 1
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+
+Beschluss
+18.11.1992
+03.08.2005
+03.08.2005
+27.10.2010
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+03.08.2005
+18.10.1995
+
+Inkrafttreten
+01.01.1993
+01.11.2005
+01.11.2005
+01.01.2011
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.11.2005
+01.01.1996
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+1992 d 428 | f 449
+05-72
+05-72
+10-108
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+05-72
+95-93
