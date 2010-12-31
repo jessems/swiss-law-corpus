@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148"
 title: "Loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger (LFAIE)"
 short: "LFAIE"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20080101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1148_1148_1148/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1148_1148_1148-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par des personnes à l’étranger
 211.412.41
 
 (LFAIE)
-du 16 décembre 1983 (Etat le 1er janvier 2008)
+du 16 décembre 1983 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de politique étrangère1,
@@ -68,12 +68,13 @@ Cette compétence correspond à l’art. 54, al. 1 de la Constitution du 18 avri
 Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur des 1ère et 2e lignes selon le ch. 4 de l’annexe à la loi du
-24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RS 272).
+24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355;
+FF 1999 2591).
 4
 FF 1981 III 553
 5
 Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
-(RO 1997 2086 2089; FF 1997 II 1115).
+(RO 1997 2086; FF 1997 II 1115).
 
 1
 
@@ -121,8 +122,8 @@ d.
 
 e.9
 
-l’acquisition d’un droit de propriété ou d’usufruit sur une part d’une personne morale dont le but réel est l’acquisition d’immeubles, si les parts de
-cette personne morale ne sont pas cotées auprès d’une bourse en Suisse;
+l’acquisition d’un droit de propriété ou d’usufruit sur une part d’une personne morale dont le but réel est l’acquisition d’immeubles, si les parts de cette
+personne morale ne sont pas cotées auprès d’une bourse en Suisse;
 
 f.10 la constitution et l’exercice d’un droit d’emption, de préemption ou de réméré sur un immeuble ou une part au sens des let. b, c et e;
 g.
@@ -138,14 +139,14 @@ g.
 l’acquisition d’autres droits, qui confèrent à leur titulaire une position analogue à celle du propriétaire d’un immeuble.
 
 Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
-(RO 1997 2086 2089; FF 1997 II 1115).
+(RO 1997 2086; FF 1997 II 1115).
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
 Abrogée par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005
-(RO 2005 1337 1339; FF 2003 3900).
+(RO 2005 1337; FF 2003 3900).
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
 
 Acquisition d’immeubles par des personnes domiciliées
 à l’étranger – LF
@@ -204,16 +205,16 @@ influence prépondérante sur l’administration ou la gestion.
 16
 
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
 Nouvelle teneur selon le ch. I 2 de la LF du 14 déc. 2001 relative aux dispositions
 concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant
-l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685 700; FF 2001 4729).
+l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
 Introduite par le ch. I 2 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
 la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
 Nouvelle teneur selon le ch. I 2 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part, la
 Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
-des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
+des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 Abrogé par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
 
@@ -286,13 +287,13 @@ les titulaires d’un droit de propriété par étages pour l’échange, dans l
 immeuble, de leurs parts de propriété;
 
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005
-(RO 2005 1337 1339; FF 2003 3900).
+(RO 2005 1337; FF 2003 3900).
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005
-(RO 2005 1337 1339; FF 2003 3900).
+(RO 2005 1337; FF 2003 3900).
 
 Acquisition d’immeubles par des personnes domiciliées
 à l’étranger – LF
@@ -342,17 +343,17 @@ précitée.
 25
 
 Nouvelle teneur selon le ch. II 3 de la loi du 22 juin 2007 sur l’Etat hôte, en vigueur
-depuis le 1er janv. 2008 (RS 192.12).
+depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 Introduite par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
-(RO 1997 2086 2089; FF 1997 II 1115).
+(RO 1997 2086; FF 1997 II 1115).
 Introduite par le ch. I 2 de la LF du 8 oct. 1999 sur l’Accord entre d’une part,
 la Confédération suisse et, d’autre part, la Communauté Européenne et ses Etats membres
 sur la libre circulation des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur
 selon le ch. I 2 de la LF du 14 déc. 2001 relative aux dispositions concernant la libre
 circulation des personnes de l’Ac. du 21 juin 2001 amendant la Conv. du 4 janv. 1960
-instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685 700; FF 2001 4729).
+instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
 Introduit par le ch. II 3 de la loi du 22 juin 2007 sur l’Etat hôte, en vigueur depuis
-le 1er janv. 2008 (RS 192.12).
+le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 RS 192.12
 
 5
@@ -395,8 +396,7 @@ d’institutions d’assurance étrangères ou sous domination étrangère autor
 
 pour obtenir celle-ci, est autorisé cependant à acquérir l’immeuble, à charge pour lui
 de l’aliéner dans les deux ans. S’il apporte la preuve qu’il a des liens étroits et dignes
-d’être protégés avec l’immeuble, l’autorisation peut être accordée sans cette
-charge.28
+d’être protégés avec l’immeuble, l’autorisation peut être accordée sans cette charge.28
 3 En cas de rigueur, une personne physique qui n’a pas de motif d’autorisation, faute
 
 de dispositions cantonales ou par suite d’un blocage local des autorisations, est
@@ -422,13 +422,13 @@ dée lorsque l’immeuble:
 
 Abrogée par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
 Phrase introduite par le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005
-(RO 2005 1337 1339; FF 2003 3900).
+(RO 2005 1337; FF 2003 3900).
 Phrase abrogée par le ch. I de la LF du 22 mars 2002 (RO 2002 2467;
 FF 2002 1012 2509).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er sept. 2002 (RO 2002 2467 2468; FF 2002 1012 2509).
+1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
 
 Acquisition d’immeubles par des personnes domiciliées
 à l’étranger – LF
@@ -492,8 +492,7 @@ les installations nécessaires à l’exploitation hôtelière et les appartemen
 
 b.
 
-l’exploitation durable de 65 % au moins des quote-parts afférentes aux logements y compris ceux qui appartiennent à l’hôtelier, est assurée en la
-forme hôtelière;
+l’exploitation durable de 65 % au moins des quote-parts afférentes aux logements y compris ceux qui appartiennent à l’hôtelier, est assurée en la forme hôtelière;
 
 c.
 
@@ -503,9 +502,9 @@ d’expertise de la Société suisse de crédit hôtelier.
 
 Abrogée par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005
-(RO 2005 1337 1339; FF 2003 3900).
+(RO 2005 1337; FF 2003 3900).
 Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er sept. 2002
-(RO 2002 2467 2468; FF 2002 1012 2509).
+(RO 2002 2467; FF 2002 1012 2509).
 
 7
 
@@ -584,9 +583,9 @@ b.
 n’autoriser l’acquisition de logements de vacances que sous forme de la propriété par étages ou dans le cadre d’un autre ensemble de logements de vacances;
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er sept. 2002 (RO 2002 2467 2468; FF 2002 1012 2509).
+1er sept. 2002 (RO 2002 2467; FF 2002 1012 2509).
 Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur depuis le 1er janv. 2007 (RS 211.231).
+en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Abrogée par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
 
 Acquisition d’immeubles par des personnes domiciliées
@@ -719,9 +718,6 @@ foncier; toutefois, lorsqu’une personne morale ou une société sans personnal
 juridique, mais ayant la capacité d’acquérir, transfère son siège de Suisse à
 l’étranger, il la renvoie dans tous les cas devant l’autorité de première instance avant
 de la radier.
-3 La décision d’écarter la réquisition prise par le conservateur du registre foncier ou
-
-par le préposé au registre du commerce peut faire l’objet d’un recours devant l’autorité cantonale de recours compétente au sens de la présente loi; ce recours rem-
 
 37
 38
@@ -729,7 +725,7 @@ par le préposé au registre du commerce peut faire l’objet d’un recours dev
 10
 
 Abrogé par le ch. II 3 de la loi du 22 juin 2007 sur l’Etat hôte, avec effet au
-1er janv. 2008 (RS 192.12).
+1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 Abrogé par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
 
 Acquisition d’immeubles par des personnes domiciliées
@@ -737,7 +733,9 @@ Acquisition d’immeubles par des personnes domiciliées
 
 211.412.41
 
-place le recours devant l’autorité de surveillance du registre foncier ou du registre du
+3 La décision d’écarter la réquisition prise par le conservateur du registre foncier ou
+
+par le préposé au registre du commerce peut faire l’objet d’un recours devant l’autorité cantonale de recours compétente au sens de la présente loi; ce recours remplace le recours devant l’autorité de surveillance du registre foncier ou du registre du
 commerce.
 4 ...39
 
@@ -787,14 +785,9 @@ Recours devant l’autorité cantonale
 
 cier, du préposé au registre du commerce ou de l’autorité chargée des enchères sont
 sujettes à recours devant l’autorité cantonale de recours.
-2 Ont qualité pour recourir:
-
-a.
 
 39
 
-l’acquéreur, l’aliénateur et toute autre personne ayant un intérêt digne de
-protection à ce que la décision soit annulée ou modifiée;
 Abrogé par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
 
 11
@@ -802,6 +795,13 @@ Abrogé par le ch. I de la LF du 30 avril 1997 (RO 1997 2086; FF 1997 II 1115).
 211.412.41
 
 Dispositions complémentaires et d'exécution du CC
+
+2 Ont qualité pour recourir:
+
+a.
+
+l’acquéreur, l’aliénateur et toute autre personne ayant un intérêt digne de
+protection à ce que la décision soit annulée ou modifiée;
 
 b.
 
@@ -851,9 +851,6 @@ fonctions, à titre professionnel, par contrat, en tant qu’organe d’une pers
 par le financement ou de toute autre manière à la préparation, à la conclusion ou à
 l’exécution d’un acte juridique ayant pour objet l’acquisition d’un immeuble; sur
 demande, il doit aussi permettre à l’autorité de consulter les livres d’affaires, la correspondance ou autres documents et produire ceux-ci.
-4 L’autorité peut statuer au détriment de l’acquéreur lorsqu’une personne tenue de
-
-fournir des renseignements refuse de prêter le concours nécessaire qu’on peut attendre d’elle.
 
 40
 41
@@ -861,16 +858,19 @@ fournir des renseignements refuse de prêter le concours nécessaire qu’on peu
 12
 
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. 17 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Acquisition d’immeubles par des personnes domiciliées
 à l’étranger – LF
 
-Art. 23
-
 211.412.41
+
+4 L’autorité peut statuer au détriment de l’acquéreur lorsqu’une personne tenue de
+
+fournir des renseignements refuse de prêter le concours nécessaire qu’on peut attendre d’elle.
+Art. 23
 
 Mesures provisionnelles
 
@@ -919,9 +919,9 @@ incomplètes sur des faits dont pourrait dépendre cet assujettissement.43
 43
 
 Nouvelle teneur selon le ch. I de la LF du 30 avril 1997, en vigueur depuis le
-1er oct. 1997 (RO 1997 2086 2089; FF 1997 II 1115).
+1er oct. 1997 (RO 1997 2086; FF 1997 II 1115).
 Introduit par le ch. I de la LF du 30 avril 1997, en vigueur depuis le 1er oct. 1997
-(RO 1997 2086 2089; FF 1997 II 1115).
+(RO 1997 2086; FF 1997 II 1115).
 
 13
 
@@ -1008,7 +1008,7 @@ de revient; l’excédent revient au canton.
 14
 
 Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 24 mars 2000 sur les fors,
-en vigueur depuis le 1er janv. 2001 (RS 272).
+en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 RS 210
 
 Acquisition d’immeubles par des personnes domiciliées
@@ -1074,12 +1074,12 @@ puni de l’amende jusqu’à 50 000 francs.
 47
 48
 
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13
-déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13
-déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13
-déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 15
 
@@ -1151,14 +1151,14 @@ pénal52.53
 
 16
 
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13
-déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du 13
-déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 RS 311.0
 RS 311.0
-Nouvelle teneur selon l’art. 334 du code pénal (RS 311.0), dans la teneur de la LF du 13
-déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 334 du code pénal, dans la teneur de la LF du 13 déc. 2002,
+en vigueur depuis le 1er janv. 2007 (RO 2006 3459). ; FF 1999 1787
 
 Acquisition d’immeubles par des personnes domiciliées
 à l’étranger – LF
@@ -1183,8 +1183,7 @@ pénale, ou les ordonnances de non-lieu, les prononcés administratifs et les ju
 pénaux doivent être communiqués immédiatement et gratuitement au Ministère
 public de la Confédération; celui-ci peut en tout temps exiger d’être renseigné sur
 l’état d’une procédure.
-3 Les art. 258 et 259 de la loi fédérale du 15 juin 1934 sur la procédure pénale55 sont
-applicables.
+3 ...55
 
 Chapitre 6
 
@@ -1210,9 +1209,7 @@ Abrogation et modification d’autres dispositions
 1 L’arrêté fédéral du 23 mars 196157 sur l’acquisition d’immeubles par des person-
 
 nes domiciliées à l’étranger est abrogé.
-2 La loi fédérale du 23 juin 195058 concernant la protection des ouvrages militaires
-
-est modifiée comme il suit:
+2 ...58
 
 54
 55
@@ -1221,26 +1218,24 @@ est modifiée comme il suit:
 58
 
 RS 313.0
-RS 312.0
+Abrogé par le ch. II 6 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, avec effet
+au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2005
-(RO 2005 1337 1339; FF 2003 3900).
+(RO 2005 1337; FF 2003 3900).
 [RO 1961 209, 1965 1252, 1970 1195, 1974 83, 1977 1689 ch. II, 1982 1914]
-RS 510.518
+La modification peut être consultée au RO 1984 1148.
 
 17
 
 211.412.41
+Art. 38
 
 Dispositions complémentaires et d'exécution du CC
-
-Art. 3, al. 1bis59
-...
-Art. 38
 
 Dispositions transitoires
 
 La présente loi et ses dispositions d’exécution s’appliquent aux autorisations accordées en première instance après l’entrée en vigueur de la présente loi, dans la mesure
-où elles ne reposent pas sur des autorisations de principe entrées en force conformément au droit antérieur60.
+où elles ne reposent pas sur des autorisations de principe entrées en force conformément au droit antérieur59.
 Art. 39
 
 Contingents d’autorisations
@@ -1257,9 +1252,9 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur le 1er janvier 1985 si, avant cette date, l’initiative populaire
 
-«contre le bradage du sol national» est retirée ou rejetée61. Dans la négative, le Conseil fédéral fixe la date de l’entrée en vigueur
+«contre le bradage du sol national» est retirée ou rejetée60. Dans la négative, le Conseil fédéral fixe la date de l’entrée en vigueur
 
-Dispositions finales de la modification du 30 avril 199762
+Dispositions finales de la modification du 30 avril 199761
 1 La présente modification s’applique aux actes juridiques qui ont été conclus avant
 
 son entrée en vigueur, mais qui n’ont pas encore été exécutés ou n’ont pas encore
@@ -1273,40 +1268,37 @@ l’autorisation; leur radiation au registre foncier intervient sur requête de 
 charge est ou non caduque de par la loi, il renvoie le requérant devant l’autorité de
 première instance; l’art. 18, al. 1, est applicable par analogie.
 
+Dispositions finales de la modification du 8 octobre 199962
+Les dispositions finales de la modification du 30 avril 199763 sont applicables par
+analogie à la présente modification.
 59
-60
 
+60
 61
 62
 
 18
 
-Cet alinéa est abrogé.
 [RO 1972 1074. RO 1974 94 art. 26]
 [RO 1974 109, 1975 1303, 1976 607. RO 1976 2389 art. 5 al. 3]
 [RO 1976 2389, 1979 806, 1980 1875, 1981 2070, 1982 2235, 1983 1614]
 L’initiative a été rejetée le 20 mai 1984 (FF 1984 II 1019).
 RO 1997 2086; FF 1997 II 1115
+RO 2002 701; FF 1999 5440
 
 Acquisition d’immeubles par des personnes domiciliées
 à l’étranger – LF
 
 211.412.41
 
-Dispositions finales de la modification du 8 octobre 199963
-Les dispositions finales de la modification du 30 avril 199764 sont applicables par
-analogie à la présente modification.
-
-Dispositions finales de la modification du 14 décembre 200165
+Dispositions finales de la modification du 14 décembre 200164
 La présente modification s’applique aussi aux actes juridiques qui ont été conclus
 avant son entrée en vigueur, mais qui n’ont pas encore été exécutés ou n’ont pas
 encore fait l’objet d’une décision entrée en force.
 
 63
 64
-65
 
-RO 2002 701; FF 1999 5440
 RO 1997 2086
 RO 2002 685; FF 2001 4729
 
