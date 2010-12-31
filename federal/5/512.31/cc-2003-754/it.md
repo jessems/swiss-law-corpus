@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Ordinanza del 5 dicembre 2003 sul tiro fuori del servizio (Ordinanza sul tiro)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul tiro fuori del servizio
 512.31
 
 (Ordinanza sul tiro)
-del 5 dicembre 2003 (Stato 1° gennaio 2010)
+del 5 dicembre 2003 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 63 capoversi 3 e 4, 125 capoverso 3 e 150 capoverso 1 della
@@ -1101,9 +1101,10 @@ Istruzione
 2 Le autorità della Confederazione, dei Cantoni e dei Comuni nonché i medici e gli
 
 psicologi curanti o incaricati di una perizia che vengono a conoscenza di segni o
-indizi giusta il capoverso 1 ne informano senza indugio lo Stato maggiore di condotta dell’esercito o il Servizio medico militare. I tiratori possono comunicare le
-pertinenti informazioni al comitato della loro società di tiro. In casi giustificati,
-quest’ultimo avvia immediatamente i provvedimenti necessari.
+indizi giusta il capoverso 1, possono informare lo Stato maggiore di condotta
+dell’esercito o il Servizio medico militare. I tiratori possono comunicare le pertinenti
+informazioni al comitato della loro società di tiro. In casi giustificati, quest’ultimo
+avvia immediatamente i provvedimenti necessari.22
 3 Se viene a conoscenza di segni o indizi giusta il capoverso 1, lo Stato maggiore di
 
 condotta dell’esercito, indicando per scritto i motivi, può incaricare il comandante di
@@ -1136,32 +1137,35 @@ Art. 56
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 27 febbraio 199122 sul tiro fuori del servizio è abrogata.
-Art. 57
+L’ordinanza del 27 febbraio 199123 sul tiro fuori del servizio è abrogata.
 
-Modifica del diritto vigente
-
-L’ordinanza del 10 novembre 199323 sull’assicurazione militare è modificata come
-segue:
-Art. 4
-...
 22
 23
 
 16
 
+Nuovo testo giusta il n. I 11 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 [RU 1991 662, 1996 759, 1997 2624]
-RS 833.11. La modifica qui appresso è inserita nell’O menzionata.
 
 Tiro fuori del servizio – O
 
-Art. 58
+Art. 57
 
 512.31
+
+Modifica del diritto vigente
+
+...24
+Art. 58
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
+
+24
+
+La modifica può esser consultata alla RU 2003 5119.
 
 17
 
