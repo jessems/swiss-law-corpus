@@ -3,262 +3,130 @@ jurisdiction: "AR"
 number: "213.113"
 title: "Verordnung zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/8229/de"
+version: "2011-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/213.113/versions/606/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2265"
-format: "pdf"
+format: "lexwork"
 ---
 
-465
-
-Ausserrhodische Gesetzessammlung
-
 213.113
 
-Verordnung
-zum Bundesgesetz über das
-bäuerliche Bodenrecht
-vom 6. Dezember 1993
+Verordnung<br>zum Bundesgesetz über das bäuerliche Bodenrecht
+
+vom 06.12.1993 (Stand 01.01.2011)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 90 des Bundesgesetzes vom 4. Oktober 1991 über das
-bäuerliche Bodenrecht (BGBB)1) sowie auf Art. 48 Ziff. 4 der Kantonsverfassung2),
+
+gestützt auf Art. 90 des Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht[^1] sowie auf Art. 48 Ziff. 4 der Kantonsverfassung[^2],
+
 verordnet:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das
-bäuerliche Bodenrecht3).
-Art. 2
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das bäuerliche Bodenrecht[^3].
 
-Bodenrechtskommission
+###### Art. 2 Bodenrechtskommission
 
-1
+<sup>1</sup> Die Bodenrechtskommission besteht aus fünf bis sieben Mitgliedern. Der Kommission gehören der Landwirtschaftsdirektor als Präsident sowie die Vorsitzenden der Pachtkommission und der landwirtschaftlichen Schätzungskommission an. Die weiteren Mitglieder werden vom Regierungsrat gewählt.
 
-Die Bodenrechtskommission besteht aus fünf bis sieben Mitgliedern. Der
-Kommission gehören der Landwirtschaftsdirektor als Präsident sowie die
-Vorsitzenden der Pachtkommission und der landwirtschaftlichen Schätzungskommission an. Die weiteren Mitglieder werden vom Regierungsrat
-gewählt.
+<sup>2</sup> Die Bodenrechtskommission ist zuständig für:
 
-2
+- a) die Bewilligung von Ausnahmen vom Realteilungs- und Zerstückelungsverbot[^4].
+- b) die Bewilligung des Erwerbs von landwirtschaftlichen Gewerben und Grundstücken[^5],
+- c) Feststellungsverfügungen[^6].
 
-Die Bodenrechtskommission ist zuständig für:
+<sup>3</sup> Die Bodenrechtskommission veranlasst ausserdem Anmerkungen im Grundbuch[^7].
 
-a) die Bewilligung von Ausnahmen vom Realteilungs- und Zerstückelungsverbot4).
-b) die Bewilligung des Erwerbs von landwirtschaftlichen Gewerben und
-Grundstücken5),
-c) Feststellungsverfügungen6).
-3
+###### Art. 3 Überschreitung der Belastungsgrenze
 
-Die Bodenrechtskommission veranlasst ausserdem Anmerkungen im
-Grundbuch7).
+<sup>1</sup> Pfandgesicherte Darlehen, bei denen die Belastungsgrenze überschritten wird, bedürfen einer Bewilligung des Landwirtschaftssekretariates[^8].
 
-————————————
-1)
+###### Art. 4 Schätzung des Ertragswertes
 
-SR 211.412.11
-bGS 111
-3)
-Bundesgesetz über das bäuerliche Bodenrecht und zugehörige bundesrätliche Verordnung
-4)
-Art. 90 lit. a, Art. 60 BGBB
-5)
-Art. 90 lit. a, Art. 61–65 BGBB
-6)
-Art. 84 BGBB
-7)
-Art. 90 lit. d, Art. 86 BGBB
-2)
+<sup>1</sup> Die Schätzung des Ertragswertes oder deren Genehmigung[^9] erfolgt durch die landwirtschaftliche Schätzungskommission.
 
-1
+###### Art. 5 Aufsichtsbehörde
 
-213.113
-Art. 3
+<sup>1</sup> Aufsichtsbehörde, die gegen Entscheide der Bodenrechtskommission Beschwerde führen kann[^10], ist das Obergerichtspräsidium.
 
-Bäuerliches Bodenrecht
+###### Art. 6 Beschwerdeinstanz
 
-465
+<sup>1</sup> Beschwerdeinstanz[^11] ist der Regierungsrat.
 
-Überschreitung der Belastungsgrenze
+###### Art. 7 Zivilrechtliche Ansprüche
 
-Pfandgesicherte Darlehen, bei denen die Belastungsgrenze überschritten
-wird, bedürfen einer Bewilligung des Landwirtschaftssekretariates1).
-Art. 4
+<sup>1</sup> Über die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke sowie über Kaufsrechte und Gewinnansprüche aufgrund der erbrechtlichen Bestimmungen[^12] entscheidet im Streitfall der Gemeinderat.
 
-Schätzung des Ertragswertes
+###### Art. 7a \*
 
-Die Schätzung des Ertragswertes oder deren Genehmigung2) erfolgt durch
-die landwirtschaftliche Schätzungskommission.
-Art. 5
+<sup>1</sup> Der Einzelrichter oder die Einzelrichterin des Kantonsgerichts beurteilt Begehren betreffend Ermächtigung zur Veräusserung eines landwirtschaftlichen Gewerbes oder eines Miteigentumsanteils davon (Art. 40 Abs. 2 BGBB).
 
-Aufsichtsbehörde
+###### Art. 8 Verfahren
 
-Aufsichtsbehörde, die gegen Entscheide der Bodenrechtskommission Beschwerde führen kann3), ist das Obergerichtspräsidium.
-Art. 6
+<sup>1</sup> Soweit das Bundesrecht und diese Verordnung nichts anderes vorschreiben, richtet sich das Verfahren nach den Bestimmungen des Gesetzes über das Verwaltungsverfahren[^13]. Für das Schätzungsverfahren gelten die Bestimmungen der Verordnung über die amtlichen Grundstückschätzungen[^14].
 
-Beschwerdeinstanz
+<sup>2</sup> Im Verfahren um Bewilligung von Ausnahmen vom Realteilungs- und Zerstückelungsverbot holt die Bodenrechtskommission eine verbindliche Stellungnahme der zuständigen Baubewilligungsbehörde betreffend die zulässige Nutzung der aufzuteilenden Grundstückflächen ein. Die entsprechenden Gesuche werden ausserdem der Standortgemeinde zur Stellungnahme unterbreitet.
 
-Beschwerdeinstanz4) ist der Regierungsrat.
-Art. 7
+###### Art. 9 Preisstatistik
 
-Zivilrechtliche Ansprüche
+<sup>1</sup> Die Grundbuchämter führen zuhanden der Bodenrechtskommission eine Statistik[^15] über die Verkaufspreise der landwirtschaftlichen Grundstücke.
 
-Über die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke sowie
-über Kaufsrechte und Gewinnansprüche aufgrund der erbrechtlichen Bestimmungen5) entscheidet im Streitfall der Gemeinderat.
-Art. 8
+###### Art. 10 Änderung bisherigen Rechts
 
-Verfahren
+<sup>1</sup> Die Verordnung des Regierungsrates vom 3. Januar 1984 über die amtlichen Grundstückschätzungen (Steuer- und Pfandschätzungen)[^16] wird wie folgt geändert:
 
-1
+*Die Änderungen wurden im betreffenden Erlass eingefügt.*
 
-Soweit das Bundesrecht und diese Verordnung nichts anderes vorschreiben, richtet sich das Verfahren nach den Bestimmungen des Gesetzes über
-das Verwaltungsverfahren6). Für das Schätzungsverfahren gelten die Bestimmungen der Verordnung über die amtlichen Grundstückschätzungen7).
+<sup>2</sup> Die Zivilprozessordnung vom 27. April 1980[^17] wird wie folgt geändert:
 
-2
+*Die Änderungen wurden im betreffenden Erlass eingefügt.*
 
-Im Verfahren um Bewilligung von Ausnahmen vom Realteilungs- und
-Zerstückelungsverbot holt die Bodenrechtskommission eine verbindliche
-Stellungnahme der zuständigen Baubewilligungsbehörde betreffend die
-zulässige Nutzung der aufzuteilenden Grundstückflächen ein. Die entsprechenden Gesuche werden ausserdem der Standortgemeinde zur Stellungnahme unterbreitet.
+###### Art. 11 Aufhebung bisherigen Rechts
 
-————————————
-1)
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-Art. 90 lit. c, Art. 76 Abs. 2 BGBB
-Art. 90 lit. e, Art. 87 BGBB
-3)
-Art. 90 lit. b, Art. 83 Abs. 3 BGBB
-4)
-Art. 90 lit. f BGBB
-5)
-Art. 11–35 BGBB
-6)
-bGS 143.5
-7)
-bGS 621.21
-2)
+- a) die Verordnung vom 24. März 1952 zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des bäuerlichen Grundbesitzes[^18];
+- b) die Verordnung vom 29. Mai 1947 zum Bundesgesetz vom 12. Dezember 1940 über die Entschuldung landwirtschaftlicher Heimwesen[^19];
+- c) die Verordnung vom 17. November 1953 über die gewerbsmässige Vermittlung von landwirtschaftlichen Liegenschaften[^20].
 
-2
+###### Art. 12 Inkrafttreten
 
-465
-Art. 9
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch das Eidg. Justiz- und Polizeidepartement[^21] am 1. Januar 1994 in Kraft.
 
-Bäuerliches Bodenrecht
+Lf. Nr. / Abl. 465
 
-213.113
+# Änderungstabelle - Nach Beschluss
 
-Preisstatistik
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 06.12.1993 | 01.01.1994 | Erlass | Erstfassung | 465 |
+| 06.12.2010 | 01.01.2011 | Art. 7a | eingefügt | 1178 / 2010, S. 1501 |
 
-Die Grundbuchämter führen zuhanden der Bodenrechtskommission eine
-Statistik1) über die Verkaufspreise der landwirtschaftlichen Grundstücke.
-Art. 10
+# Änderungstabelle - Nach Artikel
 
-Änderung bisherigen Rechts
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 06.12.1993 | 01.01.1994 | Erstfassung | 465 |
+| Art. 7a | 06.12.2010 | 01.01.2011 | eingefügt | 1178 / 2010, S. 1501 |
 
-1. Die Verordnung des Regierungsrates vom 3. Januar 1984 über die amtlichen Grundstückschätzungen (Steuer- und Pfandschätzungen)2) wird wie
-folgt geändert:
-Ingress
-Der Regierungsrat des Kantons Appenzell A.Rh., gestützt auf … sowie
-Art. 8 Abs. 1 der Verordnung vom …3) zum Bundesgesetz vom 4. Oktober 1991 über das bäuerliche Bodenrecht, verordnet …
-Art. 1
-
-Geltungsbereich
-
-Diese Verordnung findet Anwendung auf die Grundstückschätzungen für
-die Steuerveranlagung die Errichtung von Gülten und Schuldbriefen sowie auf die Schätzungen nach dem Bundesgesetz über das bäuerliche
-Bodenrecht4).
-Art. 10
-
-Landwirtschaftliche Grundstücke
-
-2
-
-Die dem Bundesgesetz über das bäuerliche Bodenrecht4) unterstellten
-Grundstücke gelten als landwirtschaftliche Grundstücke.
-Art. 12
-
-Wertgrössen
-
-Buchstabe b, Satz 2, aufgehoben.
-Art. 15
-
-Ertragswert der landwirtschaftlichen Grundstücke
-
-2
-
-Der Ertragswert wird nach den Bestimmungen des Bundesgesetzes
-über das bäuerliche Bodenrecht4) geschätzt.
-
-Art. 16
-
-Schätzungswert nach LEG
-
-Aufgehoben.
-————————————
-1)
-
-vgl. Art. 63 lit. b, Art. 64 Abs. 1 lit. f und Art. 66 BGBB
-bGS 621.21
-3)
-bGS 213.113
-4)
-SR 211.412.11
-2)
-
-3
-
-213.113
-
-Bäuerliches Bodenrecht
-
-465
-
-Art. 44 Eröffnung des Schätzungsergebnisses
-Absatz 2:
-b) bei landwirtschaftlichen Grundstücken:
-den Ertragswert, zuzüglich allfälliger Verkehrswertzuschläge, die Belastungsgrenze und den Verkehrswert.
-2. Die Zivilprozessordnung vom 27. April 19801) wird wie folgt geändert:
-Art. 12
-
-Sachliche Zuständigkeit
-
-Ziffer 4 aufgehoben.
-Art. 14
-5bis (neu)
-
-Art. 11
-
-Begehren betreffend Ermächtigung zur Veräusserung eines
-landwirtschaftlichen Gewerbes oder eines Miteigentumsanteils daran nach Art. 40 Abs. 2 des Bundesgesetzes
-über das bäuerliche Bodenrecht.
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a) die Verordnung vom 24. März 1952 zum Bundesgesetz vom 12. Juni
-1951 über die Erhaltung des bäuerlichen Grundbesitzes2);
-b) die Verordnung vom 29. Mai 1947 zum Bundesgesetz vom 12. Dezember
-1940 über die Entschuldung landwirtschaftlicher Heimwesen3);
-c) die Verordnung vom 17. November 1953 über die gewerbsmässige Vermittlung von landwirtschaftlichen Liegenschaften4).
-Art. 12
-
-Inkrafttreten
-
-Diese Verordnung tritt nach der Genehmigung durch das Eidg. Justiz- und
-Polizeidepartement5) am 1. Januar 1994 in Kraft.
-
-————————————
-1)
-
-bGS 231.1
-bGS 213.111
-3)
-bGS 213.112
-4)
-bGS 921.2
-5)
-Vom Eidg. Justiz- und Polizeidepartement genehmigt am 21. Dezember 1993
-2)
-
-4
+[^1]: BGBB (SR 211.412.11)
+[^2]: bGS 111.1
+[^3]: BG über das bäuerliche Bodenrecht und zugehörige bundesrätliche V
+[^4]: Art. 90 lit. a, Art. 60 BGBB
+[^5]: Art. 90 lit. a, Art. 61–65 BGBB
+[^6]: Art. 84 BGBB
+[^7]: Art. 90 lit. d, Art. 86 BGBB
+[^8]: Art. 90 lit. c, Art. 76 Abs. 2 BGBB
+[^9]: Art. 90 lit. e, Art. 87 BGBB
+[^10]: Art. 90 lit. b, Art. 83 Abs. 3 BGBB
+[^11]: Art. 90 lit. f BGBB
+[^12]: Art. 11–35 BGBB
+[^13]: bGS 143.5 (vgl. heute G über die Verwaltungsrechtspflege; VRPG; bGS 143.1)
+[^14]: bGS 621.21
+[^15]: vgl. Art. 63 lit. b, Art. 64 Abs. 1 lit. f und Art. 66 BGBB
+[^16]: bGS 621.21; aufgehoben
+[^17]: bGS 231.1; aufgehoben
+[^18]: bGS 213.111
+[^19]: bGS 213.112
+[^20]: bGS 921.2
+[^21]: Vom Eidg. Justiz- und Polizeidepartement genehmigt am 21. Dezember 1993
