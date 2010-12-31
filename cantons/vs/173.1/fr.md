@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "173.1"
-title: "Gesetz über die Gerichtsbehörden"
+title: "Gesetz über die Rechtspflege"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/97252/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/97256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -13,107 +13,127 @@ format: "pdf"
 -1-
 
 Loi
-d'organisation judiciaire
-du 27 juin 2000
-______________________________________________________________
+sur l'organisation de la Justice (LOJ)
+du 11 février 2009
 Le Grand Conseil du canton du Valais
-vu les articles 122, alinéa 2 et 123, alinéa 2 de la Constitution fédérale;
-vu les articles 31, alinéa 1, chiffre 1 et 42, alinéa 1 et 60 et suivants de la
-Constitution cantonale;
+vu les articles 122 alinéa 2 et 123 alinéa 2 de la Constitution fédérale;
+vu les articles 31 alinéa 1 chiffre 1, 42 alinéa 1 et 60ss de la Constitution
+cantonale;
 sur la proposition du Conseil d'Etat,
 ordonne:
 
-Chapitre 1 : Des autorités judiciaires
-Article premier Justice civile
-1
-La justice civile est administrée par:
-a) les juges de commune;
-b) les juges de district;
-c) le Tribunal cantonal.
-2
-La compétence des autorités administratives est réservée.
-Art. 24
-Justice pénale
-1
-La justice pénale est administrée par:
-a) les tribunaux de police;
-b) les juges d'instruction;
-c) le juge d'instruction cantonal;
-d) les juges de district;
-e) les juges de l'application des peines et mesures;
-f) les juges des mineurs et le tribunal des mineurs;
-g) les tribunaux d'arrondissement;
-h) le Tribunal cantonal,
-avec la collaboration de la police judiciaire, du service cantonal de la jeunesse,
-des juges de commune et des représentants du ministère public.
-2
-La compétence des autorités administratives est réservée.
+Chapitre 1: Objet de la loi
+Art. 1
+But
+La présente loi a pour but de définir :
+a) l'organisation des autorités judiciaires et du ministère public;
+b) les attributions du Tribunal cantonal et du ministère public dans
+l'organisation interne des autorités judiciaires et de poursuite pénale;
+c) les conditions d'exercice des fonctions de juge et de procureur.
+Art. 2
+Compétences des autorités judiciaires et du ministère public
+Les compétences des autorités judiciaires et du ministère public sont définies
+par la législation spéciale, en particulier par:
+a) le droit judiciaire fédéral;
+b) les lois d'application du droit judiciaire fédéral;
+c) la loi sur la procédure et la juridiction administratives.
 Art. 3
-Justice administrative
+Compétence des autorités administratives
+La compétence des autorités administratives pour l'administration de la justice
+civile, de la justice pénale, de la justice administrative et des assurances
+sociales est réservée.
+Art. 4
+Egalité entre hommes et femmes
+Dans la présente loi, toute désignation de personne, de statut ou de fonction
+vise indifféremment l'homme ou la femme.
+
+Chapitre 2: Organisation judiciaire - Généralités
+1. Administration de la justice
+Art. 5
+Administration de la justice en matière civile
+1
+La justice civile est rendue par:
+a) les juges de commune;
+b) les tribunaux de district;
+c) le Tribunal cantonal.
+
+173.1
+-2Demeurent réservées les attributions:
+a) du tribunal du travail et de la commission cantonale de conciliation pour
+les litiges relevant de la loi fédérale sur l'égalité, dont l'organisation est
+arrêtée par la loi cantonale sur le travail;
+b) de la commission de conciliation en matière de baux, dont l'organisation
+est arrêtée par la loi d'application du code civil suisse;
+c) de l'autorité de protection de l'enfant et de l'adulte.
+2
+
+Art. 6
+Administration de la justice en matière pénale
+1
+La justice pénale est rendue par:
+a) les tribunaux de police;
+b) les tribunaux de district;
+c) les tribunaux d'arrondissement;
+d) le tribunal des mesures de contrainte;
+e) le tribunal de l'application des peines et mesures;
+f) les juges des mineurs et le tribunal des mineurs;
+g) le Tribunal cantonal,
+avec la collaboration de la police judiciaire et du service cantonal de la
+jeunesse.
+2
+Les compétences du ministère public sont réservées.
+Art. 7
+Administration de la justice en matière de droit public
 1
 La justice administrative est exercée par:
 a) le Tribunal cantonal;
 b) les commissions spéciales de recours.
 2
-La compétence des autorités administratives est réservée.
+La justice en matière d'assurances sociales est exercée par le Tribunal
+cantonal. Si une cour du Tribunal cantonal a été saisie comme juridiction de
+première instance dans une matière qui ne relève pas de l'article 86 alinéa 2 de
+la loi fédérale sur le Tribunal fédéral, un recours peut être formé, selon les
+règles de la procédure administrative, auprès d'une autre cour du Tribunal
+cantonal.
 
-173.1
--2Art. 3bis4 Assurances sociales
+2. Autorités judiciaires
+Art. 8
+Juge de commune
 1
-La justice en matière d'assurances sociales est exercée par le Tribunal cantonal. Celui-ci connaît des causes que le droit fédéral et le droit cantonal mettent
-dans sa compétence.
-2
-La compétence des autorités administratives est réservée.
-Art. 4
-Egalité entre hommes et femmes
-Toute désignation de personne, de statut, de fonction ou de profession utilisée
-dans la présenta loi s'applique indifféremment aux hommes et aux femmes.
-Art. 4bis1 Application du droit
-1
-Les autorités judiciaires appliquent d’office le droit déterminant.
-2
-Elles peuvent requérir la collaboration des parties pour établir le droit étranger.
-
-Chapitre 2 : Des tribunaux
-Art. 5
-Juges de commune
-1
-Il y a, par commune, un juge et un juge substitut. Toutefois, deux ou plusieurs communes peuvent avoir le même juge et/ou juge substitut.
+Il y a, par commune, un juge et un vice-juge. Toutefois, deux ou plusieurs
+communes peuvent avoir le même juge et/ou vice-juge.
 2
 Le mode de nomination est fixé par la Constitution cantonale et par la loi sur
-les élections et les votations.
+les droits politiques.
 3
-Les juges et les juges substituts sont assermentés par le juge de district qui en
-est l'autorité de surveillance.
+Les juges et les vice-juges sont assermentés par le juge de district du siège
+dont ils relèvent, qui en est l'autorité de surveillance.
 4
-Si le juge de commune et son substitut sont empêchés ou récusés, ils sont
-remplacés par le juge de commune et son substitut désignés par le juge de
-district du siège dont ils relèvent.
+Si le juge de commune et le vice-juge sont empêchés ou récusés, ils sont
+remplacés par le juge de commune et le vice-juge désignés par le juge de
+district.
 5
-Pour l'instruction et le jugement des contestations civiles, le juge de commune doit se faire assister d'un greffier-juriste requis par lui.
+Le juge de commune doit se faire assister d'un greffier titulaire d'un titre
+universitaire en droit requis par lui et qui dispose d'une voix consultative.
 6
-Les contestations relatives à la récusation du juge de commune ou de son
-greffier sont tranchées définitivement par le juge de district.
-7
 L'autorité de surveillance des juges de commune veille à coordonner leur
 formation, notamment par voie de circulaires et de directives ainsi que, selon
-les besoins, par l'aménagement de conférences.
-Art. 6
-1
 
+173.1
+-3les besoins, par l'aménagement de conférences.
+Art. 9
 Tribunaux de police
-
-Il y a dans chaque commune un tribunal de police composé de trois membres
-au moins et de trois suppléants, tous nommés par le conseil municipal, lequel
+1
+Il y a dans chaque commune un tribunal de police composé au moins de trois
+membres et de trois suppléants, tous nommés par le conseil municipal, lequel
 désigne le président.
 2
 Le tribunal de police peut compter au plus un membre du conseil municipal.
 3
-Le tribunal de police doit se faire assister d'un greffier-juriste requis par le
-président.
-
-173.1
--3Art. 74
+Le tribunal de police doit se faire assister d'un greffier titulaire d'un titre
+universitaire en droit requis par le président et qui dispose d'une voix
+consultative.
+Art. 10
 Tribunaux de district
 1
 Il y a neuf tribunaux de district, dont le siège est fixé comme il suit:
@@ -129,131 +149,77 @@ i) à Monthey, pour le district de Monthey.
 2
 Il y a dans chaque tribunal un ou plusieurs juges de district.
 3
-Les juges de district ont chacun un suppléant qui les remplace en cas d'empêchement, de surcharge de travail ou de récusation. Dans les tribunaux pourvus de plusieurs juges, ceux-ci se suppléent d'office.
-Le Tribunal cantonal fixe dans un règlement les attributions du juge suppléant.
+Les juges de district ont chacun un suppléant qui les remplace en cas
+d'empêchement, de surcharge de travail ou de récusation. Dans les tribunaux
+pourvus de plusieurs juges, ceux-ci se suppléent d'office.
 4
 Les juges de district et leurs suppléants sont nommés et assermentés par le
-Tribunal cantonal pour la durée de la légis lature.
-5
-Abrogé
-6
-Abrogé
-Art. 84
-Abrogé
-Art. 9
+Tribunal cantonal pour la durée de la législature.
+Art. 11
 Tribunaux d'arrondissement
 1
-Pour l'administration de la justice pénale, il y a trois tribunaux d'arrondissement:
+Il y a trois tribunaux d'arrondissement:
 a) le tribunal du premier arrondissement, pour les districts du Haut-Valais:
 Conches, Rarogne oriental et occidental, Brigue, Viège et Loèche;
-b) le tribunal du deuxième arrondissement, pour les districts du Centre:
-Sierre, Sion, Hérens et Conthey;
+b) le tribunal du deuxième arrondissement, pour les districts du Valais
+central: Sierre, Sion, Hérens et Conthey;
 c) le tribunal du troisième arrondissement, pour les districts du Bas-Valais:
 Martigny, Entremont, St-Maurice et Monthey.
 2
-Le tribunal d'arrondissement est formé du juge de district du for de l'infraction qui préside et des deux autres juges de district du même arrondissement,
-venant en principe de districts différents.
+Le tribunal d'arrondissement est formé du juge de district du for de
+l'infraction qui préside et des deux autres juges de district du même
+arrondissement, venant en principe de districts différents.
 3
 Il se réunit, en règle générale, au siège du président.
-Art. 104
-Offices du juge d'instruction: a) Organisation
+Art. 12
+
+Tribunal des mesures de contrainte - Tribunal de l'application des
+peines et mesures
 1
-Il y a un office central et trois offices régionaux du juge d'instruction, placés
-sous la direction administrative et financière du Tribunal cantonal.
+Le tribunal des mesures de contrainte est un tribunal centralisé de première
+instance, composé de plusieurs juges, et dont le siège est à Sion. Il statue dans
+la composition du juge unique. Le juge des mesures de contrainte peut être
+
+173.1
+-4saisi en permanence; il peut tenir séance en tout lieu qui lui paraît opportun.
 2
-Il y a un ou plusieurs juges à l'office central et dans les trois offices régionaux du juge d'instruction.
+Le tribunal de l'application des peines et mesures est un tribunal centralisé de
+première instance, composé de plusieurs juges, et dont le siège est à Sion. Il
+statue dans la composition du juge unique.
 3
-Le juge d'instruction cantonal et les juges d'instruction sont nommés et assermentés par le Tribunal cantonal pour la durée de la législature.
+Le juge des mesures de contrainte et le juge de l'application des peines et
+mesures peuvent être affectés à un autre tribunal ou au traitement d'autres
+affaires déterminées (art. 15 al. 2).
 4
-Abrogé
-
-173.1
--44
-
-Art. 11
-b) Office central et juge d'instruction cantonal
+Le tribunal des mesures de contrainte et le tribunal de l'application des peines
+et mesures sont réunis en une seule structure administrative. Un même
+magistrat peut exercer les deux fonctions. Pour le surplus, le Tribunal cantonal
+fixe dans un règlement l'organisation interne.
+Art. 13
+Tribunal des mineurs
 1
-L'office central du juge d'instruction, dirigé par le juge d'instruction cantonal,
-a les attributions suivantes:
-a) il instruit les affaires importantes de criminalité économique, de stupéfiants
-et de crime organisé;
-b) il traite les affaires de détermination de la juridiction pénale au point de
-vue intercantonal;
-c) en matière d'entraide:
-– il reçoit et exécute ou fait exécuter les actes d'entraide en matière intercantonale et internationale;
-– il a les compétences pour présenter les demandes d'entraide internationale auprès de l'autorité fédérale compétente, notamment l'extradition;
-– il est l'autorité compétente au sens de l'article 24 du concordat sur l'entraide judiciaire et la coopération intercantonale en matière pénale;
-d) il est l'autorité compétente au sens de l'article 23 de la loi fédérale concernant la lutte contre le blanchiment d'argent dans le secteur financier.
+La juridiction des mineurs se compose de juges, de juges suppléants et
+d'assesseurs.
 2
-Le juge d'instruction cantonal assure, en outre, la direction opérationnelle des
-enquêtes; à ce titre, il a la compétence:
-a) de veiller à la bonne marche des offices régionaux du juge d'instruction et à
-une répartition équitable de la charge de travail; de surveiller et, au besoin,
-de diriger les procédures instruites par les juges d'instruction en s'assurant
-notamment du principe de célérité; de donner des instructions à ces fins;
-b) d'édicter des directives aux juges d'instruction, à la police et aux autorités
-dans les domaines touchant l'instruction pénale;
-c) de prendre position lors des procédures de consultation touchant à l'instruction pénale;
-d) de saisir un juge d'instruction pour instruire une cause;
-e) de dessaisir un juge d'instruction d'un dossier pour l'instruire lui-même ou
-en charger un autre du même office ou d'un autre office.
+Les juges des mineurs, les juges suppléants et les assesseurs sont nommés et
+assermentés par le Tribunal cantonal pour la durée de la législature.
 3
-L'article 12bis demeure réservé.
-Art. 11bis2,4 Offices du juge de l'application des peines et mesures
-1
-Il y a trois offices régionaux du juge de l'application des peines et mesures.
-Le Tribunal cantonal peut les rattacher à un tribunal de district ou à un office
-du juge d'instruction.
-2
-Il y a un ou plusieurs juge(s) dans les offices régionaux du juge de l'application des peines et mesures.
-3
-Les juges de l'application des peines et mesures sont nommés et assermentés
-par le Tribunal cantonal pour la durée de la législature.
-Art. 123,4 Tribunal des mineurs
-1
-La juridiction des mineurs se compose de juges, de juges suppléants et d'assesseurs.
-2
-Abrogé.
-3
-Les juges des mineurs, les juges suppléants, les assesseurs et les greffiers
-sont nommés et assermentés par le Tribunal cantonal pour la durée de la législature.
-
-173.1
--54
-
 Le Tribunal cantonal exerce la surveillance sur la juridiction des mineurs,
 fixe son siège administratif et en désigne le doyen.
-5
-Les causes et la procédure de récusation du juge des mineurs ou d'un assesseur sont celles des articles 33 à 36 du code de procédure pénale. Toutefois, le
-juge des mineurs qui a ordonné la mise en détention au cours de l'instruction
-doit, sur requête, se récuser lors du jugement. Les juges suppléants remplacent
-le juge des mineurs en cas d'empêchement, de récusation ou de surcharge. Le
-Tribunal cantonal décide si cette dernière condition est remplie et fixe dans un
-règlement les attributions des juges suppléants.
-Art. 12bis4 Juges, juges suppléants et assesseurs de première instance
-1
-Le Tribunal cantonal arrête le nombre de juges engagés pour les besoins de
-l'instruction pénale, d'une part, et ceux engagés auprès des tribunaux de district, du tribunal des mineurs et des offices du juge de l'application des peines
-et mesures, d'autre part.
-2
-Le juge d'instruction cantonal affecte les juges d'instruction dans les offices.
-3
-Le Tribunal cantonal, respectivement le juge d'instruction cantonal, peut en
-outre:
-a) affecter un ou plusieurs juge(s) dans plusieurs tribunaux ou offices;
-b) affecter un ou plusieurs juge(s), à plein temps ou à temps partiel, au traitement d'affaires déterminées.
 4
-Les décisions du Tribunal cantonal et du juge d'instruction cantonal en matière d'organisation judiciaire sont publiées dans le Bulletin Officiel.
+La réglementation traitant de la récusation du juge pénal de première
+instance s'applique à la récusation d'un juge des mineurs et d'un assesseur.
+Toutefois, le juge des mineurs qui a mené l'instruction doit, sur demande et
+dans les conditions prévues par la loi fédérale sur la procédure pénale
+applicable aux mineurs, se récuser lors du jugement. Les juges suppléants
+remplacent les juges des mineurs en cas d'empêchement, de récusation ou de
+surcharge. Le Tribunal cantonal décide si cette dernière condition est remplie
+et fixe dans un règlement les attributions des juges suppléants.1
 5
-Pour le surplus, le Tribunal cantonal fixe dans un règlement l'organisation
-interne des tribunaux de district, des offices du juge d'instruction, du tribunal
-des mineurs et des offices du juge de l'application des peines et mesures.
-Art. 12ter4 Juge extraordinaire
-En cas d'empêchement ou de récusation, ou s'il existe un autre motif important, le Tribunal cantonal peut nommer, pour traiter d'une cause, un juge de
-district, un juge d'instruction, un juge des mineurs ou un juge de l'application
-des peines et mesures extraordinaire choisi hors du corps judiciaire. Dans ce
-cas, le juge extraordinaire doit satisfaire aux conditions de l'article 17.
-Art. 134
+Le tribunal siège à trois membres, soit le juge des mineurs fonctionnant
+comme président et deux assesseurs. Le président fixe la composition du
+tribunal pour chaque affaire.2
+Art. 14
 Tribunal cantonal
 1
 Le Tribunal cantonal est la juridiction suprême du canton.
@@ -265,366 +231,521 @@ Il élit et assermente les juges cantonaux et les juges cantonaux suppléants
 pour la durée de la législature.
 4
 Le Tribunal cantonal a son siège à Sion.
-5
-Si, par suite d'empêchement ou de récusation de ses membres et de ses suppléants, le Tribunal cantonal est incomplet, il se complète lui-même en faisant
-appel à un ou plusieurs juges de district ou à un ou plusieurs de leurs sup pléants.
-6
-Une demande de récusation formée contre tous les membres du Tribunal
+
+Chapitre 3: Organisation des autorités judiciaires de première
+instance
+Art. 15
+Juges et juges suppléants de première instance
+1
+Le Tribunal cantonal arrête le nombre de juges engagés auprès des tribunaux
+de district, du tribunal des mineurs, du tribunal des mesures de contrainte et
+du tribunal de l'application des peines et mesures.
+1
+
+Nouvelle teneur selon l'art. 14 ch. 2 de la loi d'application de la loi fédérale sur la procédure pénale applicable aux
+mineurs (LAPPMin) du 12 novembre 2009. En vigueur depuis le 1er janv. 2011 (BO No 49/2009 et 26/2010)
+2
+Introduit par l'art. 14 ch. 2 de la loi d'application de la loi fédérale sur la procédure pénale applicable aux mineurs
+(LAPPMin) du 12 novembre 2009. En vigueur depuis le 1er janv. 2011 (BO No 49/2009 et 26/2010)
 
 173.1
--6cantonal est examinée par un Tribunal extraordinaire composé de trois membres tirés au sort par le Conseil d'Etat parmi les juges cantonaux suppléants et
-les juges de première instance. Au besoin, le Conseil d'Etat fait appel à d'autres juges; dans ce cas, ces derniers doivent satisfaire aux exigences de l'article
-17. Si la récusation est fondée, le Tribunal extraordinaire connaît de la cause.
-7
-Pour l'administration de la justice, et sous réserve de la législation spéciale
-attribuant une compétence juridictionnelle à un juge cantonal unique, le Tribunal cantonal est composé de cours civiles, pénales, de droit public, des assurances sociales et de sections ou chambres. Le nombre de juges par cour, section ou chambre ainsi que leurs attributions sont fixés dans le règlement d'organisation des tribunaux valaisans ou dans la législation spéciale.
-8
+-5Le Tribunal cantonal peut en outre:
+a) affecter un ou plusieurs juges dans plusieurs tribunaux;
+b) affecter un ou plusieurs juges, à plein temps ou à temps partiel, au
+traitement d'affaires déterminées.
+3
+Les décisions du Tribunal cantonal en matière d'organisation judiciaire sont
+publiées dans le Bulletin Officiel.
+4
+Pour le surplus, le Tribunal cantonal fixe dans un règlement l'organisation
+interne des tribunaux de district, du tribunal des mineurs, du tribunal des
+mesures de contrainte et de l'application des peines et mesures.
+2
+
+Art. 16
+Juge extraordinaire
+En cas d'empêchement ou de récusation, ou s'il existe un autre motif
+important, le Tribunal cantonal peut nommer, pour traiter d'une cause, un juge
+de district, un juge des mineurs, un juge des mesures de contrainte ou un juge
+de l'application des peines et mesures extraordinaire choisi hors du corps
+judiciaire. Dans ce cas, le juge extraordinaire doit satisfaire aux conditions de
+l'article 27.
+Art. 17
+Greffiers
+1
+Le Tribunal cantonal nomme les greffiers. Il requiert le préavis du doyen
+d'un tribunal de district ou du tribunal des mineurs, du tribunal des mesures de
+contrainte et de l'application des peines et mesures, pour les greffiers qui les
+assistent.
+2
+L'affectation et le cahier des charges des greffiers relèvent du Tribunal
+cantonal.
+3
+Sauf en matière pénale, le tribunal peut siéger valablement sans l'assistance
+d'un greffier.
+4
+Un greffier peut suppléer un juge de district, un juge des mineurs, un juge
+des mesures de contrainte et un juge de l'application des peines et mesures. Il
+ne peut toutefois siéger au tribunal d'arrondissement avec le juge dont il est le
+greffier.
+5
+Les obligations des greffiers sont définies par la présente loi et ses
+dispositions d'exécution, dans les lois de procédure ainsi que dans les autres
+dispositions du droit judiciaire. Toutefois, et sous réserve du droit fédéral, la
+tenue du procès-verbal des séances d'instruction doit, en règle générale, être
+assumée par le personnel administratif sous la responsabilité du président du
+tribunal. Exceptionnellement, il peut être fait usage de moyens techniques
+d'enregistrement et de reproduction, selon règlement à édicter par le Tribunal
+cantonal.
+Art. 18
+Unités juristes
+1
+Sur proposition du Tribunal cantonal et rapport du Conseil d'Etat, le Grand
+Conseil fixe un nombre maximal d'unités juristes en arrêtant, par voie de
+décision, le nombre de juges de première instance et de greffiers de l'ensemble
+des tribunaux.
+2
+Dans les limites du nombre maximal d'unités juristes et du budget, le
+Tribunal cantonal peut réduire le nombre de greffiers et augmenter
+
+173.1
+-6proportionnellement le nombre de juges de première instance, puis décider de
+leur affectation conformément à l'article 15.
+3
+L'article 41 alinéa 2 demeure réservé.
+
+Chapitre 4: Organisation du Tribunal cantonal
+Art. 19
+Autorité collégiale
+1
+Pour l'administration de la justice, et sous réserve de l'article 20 de la
+présente loi, le Tribunal cantonal est composé de cours civiles, pénales, de
+droit public, des assurances sociales, et de sections ou chambres. Le nombre
+de juges par cour, section ou chambre ainsi que leurs attributions sont fixés
+dans le règlement d'organisation des tribunaux valaisans ou dans la législation
+spéciale.
+2
 Dans tous les cas où la loi n'exige pas expressément des délibérations orales,
 les causes peuvent être jugées par voie de circulation sur la base du rapport et
 du dossier, sauf si un juge demande la délibération. Les décisions par voie de
-circulation ne peuvent être prises qu'à l'unanimité. Chacun des juges doit apposer sa signature sur le rapport.
-9
+circulation ne peuvent être prises qu'à l'unanimité. Chacun des juges doit
+apposer sa signature sur le rapport.
+3
+Lorsqu'une cour entend déroger à la jurisprudence suivie par une autre cour
+ou par le tribunal en séance plénière, elle ne peut le faire qu'avec le
+consentement de l'autre cour ou du tribunal. Cette décision est prise sans débat
+et à huis clos; elle lie la cour qui doit statuer sur la cause.
+Art. 20
+Juridiction du juge unique
+1
 Le président d'un tribunal collégial ou un juge délégué peut, sans débat ni
 échange d'écritures, statuer comme juge unique:
 a) lorsqu'une affaire devient sans objet;
 b) en cas d'irrecevabilité manifeste;
-c) en cas de conclusions manifestement infondées ou bien fondées;
-d) en cas de recours contre une amende d'ordre.
-10
-Lorsqu'une cour entend déroger à la jurisprudence suivie par une autre cour
-ou par le tribunal en séance plénière, elle ne peut le faire qu'avec le consentement de l'autre cour ou du tribunal. Cette décision est prise sans débat et
-à huis clos; elle lie la cour qui doit statuer sur la cause.
-Art. 13bis4 Greffiers
-1
-Le Tribunal cantonal nomme les greffiers. Il requiert le préavis du juge d'instruction cantonal, du doyen d'un tribunal de district ou du tribunal des mineurs
-ainsi que des juges de l'application des peines et mesures, pour les greffiers
-qui les assistent.
+c) en cas de conclusions manifestement infondées.
 2
-L'affectation et le cahier des charges des greffiers relèvent du Tribunal cantonal, respectivement du juge d'instruction cantonal pour les collaborateurs des
-offices du juge d'instruction.
+Le président d'un tribunal collégial ou un juge délégué est compétent pour
+instruire les recours relevant du Tribunal cantonal.
 3
-Le tribunal peut siéger valablement sans l'assistance d'un greffier.
-4
-Un greffier peut suppléer un juge de district, un juge d'instruction, un juge
-des mineurs et un juge de l'application des peines et mesures.
-5
-Les obligations des greffiers sont définies par la présente loi et ses dispositions d'exécution, dans les codes de procédure ainsi que dans les autres dispositions du droit judiciaire cantonal. Toutefois, la tenue du procès-verbal des
-séances d'instruction doit, en règle générale, être assumée par le personnel de
-chancellerie sous la responsabilité du président du tribunal. Exceptionnellement, il peut être fait usage de moyens techniques d'enregis trement et
-de reproduction, selon règlement à édicter par le Tribunal cantonal.
+La loi peut attribuer une compétence pour statuer à un juge cantonal unique.
+Art. 21
+Organisation en cas d'empêchement ou de récusation
+1
+Si, par suite d'empêchement ou de récusation de ses membres et de ses
+suppléants, le Tribunal cantonal est incomplet, il se complète lui-même en
+faisant appel à un ou plusieurs juges de première instance ou à un ou plusieurs
+de leurs suppléants.
+2
+Une demande de récusation formée contre tous les membres ordinaires du
+Tribunal cantonal est examinée par un tribunal extraordinaire composé de
+trois membres tirés au sort par le Conseil d'Etat parmi les juges cantonaux
+suppléants et les juges de première instance. Au besoin, le Conseil d'Etat fait
+appel à d'autres juges; dans ce cas, ces derniers doivent satisfaire aux
+exigences de l'article 27. Si la récusation est fondée, le tribunal extraordinaire
+connaît de la cause.
+3
+En cas de recours contre une décision statuant sur la demande de récusation,
+la procédure suivante est applicable:
 
 173.1
--7Art. 13ter4 Unités juristes
-1
-Sur proposition du Tribunal cantonal et rapport du Conseil d'Etat, le Grand
-Conseil fixe un nombre maximal d'unités juristes en arrêtant, par voie de décision, le nombre de juges de première instance et de gr effiers de l’ensemble des
-tribunaux.
-2
-Dans les limites du nombre maximal d'unités juristes et du budget, le Tribunal cantonal peut réduire le nombre de greffiers et augmenter proportionnellement le nombre de juges de première instance, puis décider de leur affectation conformément à l'article 12bis.
-3
-L'article 26 alinéa 2 demeure réservé.
-Art. 14
-Cour des conflits de compétence
-L'organisation et les attributions de la cour des conflits de compétence prévue
-à l'article 65 de la Constitution cantonale sont réglées par la loi spéciale.
+-7a) le recours, adressé au Conseil d'Etat, est régi, selon la matière entrant en
+considération, par les règles de la procédure civile, pénale ou
+administrative;
+b) le Conseil d'Etat procède à la désignation d'un second tribunal
+extraordinaire en appliquant l'alinéa 2 par analogie.
+Art. 22
+Tribunal supérieur - Cas particuliers
+Si, devant une juridiction de recours en dernière instance cantonale ou devant
+une juridiction cantonale devant statuer en unique instance, une décision
+incidente ou une ordonnance d'instruction doit être rendue, la procédure
+suivante est applicable:
+a) un juge de cette juridiction statue;
+b) un recours, selon les règles de la procédure civile, pénale ou
+administrative, peut être formé devant un autre juge de la même
+juridiction.
 
-Chapitre 3: De l'autorité d'accusation
-Art. 154
-Ministère public. a) Organisation
+Chapitre 5: Organisation du ministère public
+Art. 23
+Ministère public indépendant, hiérarchisé et décentralisé
 1
-Il est institué pour l'ensemble du canton un ministère public indépendant.
+Il est institué pour l'ensemble du canton un ministère public indépendant
+dans l'application du droit.
 2
-Le ministère public cantonal comprend un office central, dont le siège est à
-Sion, et trois offices régionaux sis au siège des offices régionaux du juge
-d'instruction.
+Le ministère public cantonal comprend un office central dont le siège est à
+Sion, et trois offices régionaux dont le siège est respectivement à Viège, Sion
+et St-Maurice.
 3
-Sur proposition du procureur général et rapport du Conseil d'Etat, le Grand
-Conseil fixe, par voie de décision, le nombre de procureurs. Il les élit et les
-assermente pour la durée de la législature; il désigne l'un d'eux comme procureur général.
+L'office central est dirigé par le procureur général, assisté d'un procureur
+général adjoint; chaque office régional est dirigé par un premier procureur
+sous réserve des compétences du procureur général.
 4
-Le procureur général arrête l'organisation de l'office central et des offices
-régionaux du ministère public. Il y a au moins un procureur dans chaque office.
+Le Grand Conseil élit le procureur général, le procureur général adjoint, les
+premiers procureurs, les procureurs, les substituts et, le cas échéant, un
+procureur extraordinaire.
 5
-L'office central du ministère public est chargé en priorité de l'accusation dans
-les affaires de la compétence de l'office central du juge d'instruction. Il peut
-soutenir l'accusation dans les affaires d'un office régional du juge d'instruction, notamment lorsque le procureur en fonction est récusé, empêché ou
-surchargé.
-Les procureurs des offices régionaux soutiennent l'accusation dans les causes
-de la compétence des offices régionaux du juge d'instruction. Ils sont habilités
-à déposer tous les recours qu'ils jugent utiles.
+Il assermente le procureur général, le procureur général adjoint et les
+premiers procureurs qui forment le bureau du ministère public.
+Art. 24
+Contrôle - Surveillance
+1
+Le secret de l'instruction est garanti.
+2
+Le Conseil d'Etat exerce un contrôle administratif et financier sur l'activité du
+ministère public.
+3
+Il peut lui donner des instructions de portée générale en matière
+d'administration ou de finances.
+4
+L'activité du ministère public dans des cas d'espèce n'est pas soumise au
+contrôle du Conseil d'Etat. Celui-ci ne peut pas lui donner d'instructions
+relatives à l'ouverture, au déroulement ou à la clôture de la procédure, à la
+représentation de l'accusation devant le tribunal ou au dépôt de recours.
+5
+Le Conseil d'Etat n'a pas accès aux dossiers du ministère public.
 6
-Abrogé.
-7
-Si tous les représentants du ministère public sont récusés, empêchés ou temporairement surchargés, le Conseil d'Etat désigne un procureur extraordinaire.
-8
-Le ministère public est placé sous la haute surveillance du Grand Conseil
-auquel il adresse chaque année son rapport d'activité.
-9
-Le Conseil d'Etat nomme le personnel auxiliaire du ministère public.
+La haute surveillance du Grand Conseil sur le ministère public demeure
+réservée.
 
 173.1
--8Art. 16
-b) Missions du procureur général
+-8Art. 25
+Relations avec le Grand Conseil
 1
-Le procureur général organise et dirige l'activité du ministère public sur le
-territoire cantonal, et assure une politique criminelle uniforme.
+Par l'intermédiaire du Conseil d'Etat, le procureur général adresse au Grand
+Conseil chaque année un rapport sur l'activité du ministère public. Le rapport
+contient notamment des informations sur:
+a) l'organisation interne;
+b) les instructions de portée générale;
+c) le nombre et le type d'affaires closes et d'affaires pendantes, et la charge de
+travail des différentes unités;
+d) la durée de traitement des affaires;
+e) l'utilisation des ressources humaines, des moyens financiers et de
+l'infrastructure;
+f) le nombre et l'issue des recours déposés contre les ordonnances et les actes
+de procédure du ministère public.
 2
-Il veille à la bonne marche des offices régionaux du ministère public et, au
-besoin, dirige les procédures qui leur sont confiées, en veillant notamment au
-principe de célérité.
+Le Conseil d'Etat remet le rapport tel quel au Grand Conseil. Il peut y
+adjoindre ses remarques, en particulier si ses instructions de portée générale
+en matière d'administration et de finances ne sont pas respectées.
 3
-Il tient le contrôle des procédures en cours et veille à une répartition équitable de la charge de travail entre les représentants du ministère public.
-4
-Il a la compétence de:
-a) veiller à l'unité du ministère public;
-b) donner des instructions et édicter des directives aux procureurs dans les
-domaines touchant le ministère public;
-c) prendre position lors des procédures de consultation;
-d) saisir un procureur d'une cause;
-e) dessaisir d'un dossier un procureur, pour s'en charger lui-même ou en charger un autre procureur.
+Si l'indépendance du ministère public est menacée, le procureur général peut
+saisir directement le Grand Conseil.
+Art. 26
+Organisation interne
+1
+Sur proposition du procureur général et rapport du Conseil d'Etat, le Grand
+Conseil fixe, par voie de décision, le nombre de procureurs et de substituts.
+2
+Le bureau du ministère public:
+a) assermente les procureurs et les substituts;
+b) nomme le personnel administratif;
+c) décide de l'affectation des procureurs, des substituts et du personnel
+administratif dans les offices.
+3
+Les décisions du bureau du ministère public en matière d'organisation sont
+publiées dans le Bulletin Officiel.
+Art. 26bis Ministère public des mineurs3
+1
+Les tâches confiées au ministère public des mineurs par la loi fédérale sur la
+procédure pénale applicable aux mineurs sont de la compétence du ministère
+public ordinaire.
+2
+Le bureau du ministère public peut affecter un ou plusieurs procureurs au
+traitement des affaires relevant de la juridiction pénale des mineurs.
 
-Chapitre 4: Dispositions relatives à l'exercice des fonctions
-judiciaires
-Art. 174
+Chapitre 6: Exercice des fonctions de juge ou procureur
+Art. 27
 Conditions d'éligibilité
 1
-Pour être nommé juge cantonal, procureur, juge de district, juge d'instruction, juge des mineurs, juge de l'application des peines et mesures, suppléant
-de ces magistrats ou greffier, il faut être porteur du brevet d'avocat ou de notaire.
+Pour être nommé juge cantonal, juge de district, juge des mineurs, juge des
+mesures de contrainte, juge de l'application des peines et mesures, procureur
+général, procureur général adjoint, premier procureur, procureur, substitut,
+suppléant de ces magistrats ou greffier, il faut être titulaire du brevet d'avocat.
 2
-Les titulaires d'un doctorat, d'une licence en droit ou encore d'un titre universitaire équivalent sont éligibles à condition de justifier d'une formation pratique suffisante.
-Art. 18
-Election des juges cantonaux et des procureurs
-L'élection d'un juge cantonal, d'un juge cantonal suppléant et d'un procureur se
-déroule de manière séparée pour chaque poste à repourvoir.
-Art. 19
-Conditions de représentativité
+Les titulaires d'une licence, master ou doctorat en droit, ou d'un titre
+universitaire équivalent sont éligibles à condition de justifier d'une formation
+pratique suffisante.
+3
+
+Introduit par l'art. 14 ch. 2 de la loi d'application de la loi fédérale sur la procédure pénale applicable aux mineurs
+(LAPPMin) du 12 novembre 2009. En vigueur depuis le 1er janv. 2011 (BO No 49/2009 et 26/2010)
+
+173.1
+-9Art. 28
+Election des juges cantonaux et des membres du ministère public
+Le mode d'élection des juges cantonaux, des juges cantonaux suppléants et
+des membres du ministère public est fixé par le règlement du Grand Conseil.
+Art. 29
+Exigences de représentativité
 1
 Les langues, les régions et les forces politiques doivent être équitablement
 représentées au sein des autorités judiciaires cantonales, de première et de
-deuxième instances, d'instruction pénale et du ministère public.
+deuxième instances, et du ministère public.
 2
 En outre, l'autorité de nomination prend en compte le principe de l'égalité des
 sexes.
-Art. 20
+Art. 30
 Assermentation - Promesse solennelle
 1
-Les magistrats de l'ordre judiciaire et les greffiers doivent prêter serment ou
-promettre solennellement de remplir leur fonction en toute conscience.
+Les membres des autorités judiciaires à assermenter, les membres du
+ministère public ainsi que les greffiers doivent prêter serment ou promettre
+solennellement de remplir leur fonction en toute conscience.
 2
-Le magistrat ou le greffier qui entend être assermenté prête le serment suivant: "Je jure de remplir en toute conscience les fonctions qui me sont
-confiées, je le jure par le nom de Dieu comme je désire qu'il m'assiste à mon
-
-173.1
--9dernier jour".
+S'ils entendent être assermentés, ils prêtent le serment suivant: «Je jure de
+remplir en toute conscience les fonctions qui me sont confiées, je le jure par le
+nom de Dieu comme je désire qu'il m'assiste à mon dernier jour.»
 3
-Le magistrat ou le greffier qui entend faire la promesse solennelle prononce
-les paroles suivantes: "Je promets solennellement de remplir en toute conscience les fonctions qui me sont confiées".
-Art. 20bis4 Statut du personnel
+S'ils entendent faire la promesse solennelle, ils prononcent les paroles
+suivantes: «Je promets solennellement de remplir en toute conscience les
+fonctions qui me sont confiées.»
+Art. 31
+Statut des greffiers
 Sauf disposition contraire, la réglementation sur le statut des fonctionnaires et
-employés de l'Etat s'applique par analogie aux greffiers, aux huissiers et au
-personnel de chancellerie.
-Art. 214
+employés de l'Etat s'applique par analogie aux greffiers.
+Art. 32
 Surveillance
 1
-Le Tribunal cantonal exerce la surveillance sur les juges de district, les juges
-d'instruction, les juges des mineurs, les juges de l'application des peines et
-mesures, leurs suppléants, les greffiers et le personnel de chancellerie.
+Le Tribunal cantonal exerce la surveillance sur les magistrats de l'ordre
+judiciaire, leurs suppléants, les greffiers et le personnel administratif. Il est
+compétent pour prononcer des mesures disciplinaires en première instance et
+sur recours, conformément au règlement d'organisation des tribunaux
+valaisans.
 2
-Il est compétent pour prononcer des mesures disciplinaires.
-Art. 22
+Le bureau du ministère public exerce de la même manière la surveillance sur
+les procureurs, les substituts et le personnel administratif. Le Tribunal
+cantonal connaît des recours contre les décisions en matière disciplinaire
+prononcées à l'endroit d'un procureur.
+Art. 33
 Procédure disciplinaire
 1
 Sont applicables les mesures disciplinaires suivantes:
 a) la réprimande;
 b) l'amende jusqu'à 1'000 francs;
 c) la mise au provisoire pour une durée maximale d'un an;
-d) la diminution du traitement jusqu'à concurrence de la moitié pour une durée maximale de trois mois;
+d) la diminution du traitement jusqu'à concurrence de la moitié pour une
+durée maximale de trois mois;
 e) la suspension temporaire d'emploi jusqu'à six mois, le cas échéant avec
 diminution ou suspension du traitement;
 f) le transfert dans une fonction inférieure avec traitement correspondant;
-g) le renvoi sans délai et, le cas échéant, sans indemnité.
+
+173.1
+- 10 g) le renvoi sans délai et, le cas échéant, sans indemnité.
 2
 La mesure disciplinaire est fixée selon la gravité du manquement et selon la
-conduite antérieure du magis trat ou de l'intéressé. Plusieurs mesures disciplinaires peuvent être cumulées.
+conduite antérieure du magistrat ou de l'intéressé. Plusieurs mesures
+disciplinaires peuvent être cumulées.
 3
-En ordonnant l'ouverture d'une enquête disciplinaire, le Tribunal cantonal
-peut ordonner la suspension provisoire avec ou sans suppression du traitement.
+En ordonnant l'ouverture d'une enquête disciplinaire, l'autorité compétente
+peut ordonner la suspension provisoire avec ou sans suppression du
+traitement.
 4
 Le droit d'ouvrir une action disciplinaire se prescrit par une année dès la
 connaissance des faits. Dans tous les cas, la mesure doit avoir été prononcée
-dans les cinq ans dès la commis sion des faits.
-Art. 234
-Fin des fonctions judiciaires
+dans les cinq ans dès la commission des faits.
+Art. 34
+Fin des fonctions de juge, procureur ou substitut
 1
-Les juges, les juges suppléants et les procureurs peuvent présenter leur démission en tout temps auprès de l'autorité d'élection ou de nomination en respectant un préavis de six mois; celui-ci peut être abrégé avec l'accord de l'autorité compétente.
+Les juges, les juges suppléants, le procureur général, le procureur général
+adjoint, les premiers procureurs, les procureurs et les substituts peuvent
+présenter leur démission en tout temps auprès de l'autorité d'élection ou de
+nomination en respectant un préavis de six mois pour la fin d'un mois. La
+durée du préavis peut être abrégée avec l'accord de l'autorité compétente.
 2
 L'autorité d'élection ou de nomination peut en tout temps mettre fin aux
 fonctions d'un magistrat pour de justes motifs.
-Art. 24
-Prestations des communes
-Le Conseil d'Etat arrête les prestations à fournir par les communes où siègent
+Art. 35
+Récusation
+1
+Est compétent pour statuer sur une demande de récusation lorsque la requête
+est dirigée:
+a) contre un juge de commune: le vice-juge de commune ou un autre juge de
+commune désigné par le juge de district du siège dont il relève;
+b) contre un juge de première instance ou un juge de première instance
+suppléant: un autre juge de première instance ou un juge de première
+instance suppléant désigné par le président du Tribunal cantonal;
+c) contre un juge cantonal: le président du Tribunal cantonal;
+d) contre le président du Tribunal cantonal: le vice-président du Tribunal
+cantonal;
+e) contre le président et le vice-président du Tribunal cantonal: le juge
+cantonal doyen de fonction qui n'est pas concerné par le motif de
+récusation.
+2
+La décision de récusation concernant un juge de commune ou un juge de
+première instance est sujette à recours auprès du président du Tribunal
+cantonal qui statue, selon la matière entrant en considération, conformément
+aux règles de la procédure civile, de la procédure pénale ou de la procédure
+administrative.
+3
+Demeurent réservés:
+a) l'article 59 du code de procédure pénale suisse lorsque la récusation est
+dirigée contre une autorité pénale;
+b) l'article 21 alinéas 2 et 3 de la présente loi lorsque la récusation est dirigée
+contre tous les membres du Tribunal cantonal;
+c) l'article 22 de la présente loi lorsque le recours est dirigé contre la décision
+de récusation concernant un juge cantonal, le président ou le vice-président
+du Tribunal cantonal.
 
 173.1
-- 10 les autorités judiciaires et le ministère public, et éventuellement par les autres
-communes des districts intéressés.
-Art. 25
-Comptes
-1
-Le Tribunal cantonal dispose, dans le cadre du budget, des crédits qui lui
-sont alloués par le Grand Conseil pour l'administration de la Justice en première et en seconde instances.
-2
-Les comptes des greffes sont soumis au contrôle de l'inspection des finances,
-dans la mesure que requiert la haute surveillance exercée par le Grand
-Conseil.
+- 11 Lorsque la récusation est dirigée contre tous les membres du tribunal de
+police, l'article 21 alinéas 2 et 3 s'applique par analogie.
+4
 
-Chapitre 5: Dispositions diverses, finales et transitoires
-Art. 264
-Personnel de chancellerie
+Chapitre 7: Dispositions diverses, finales et transitoires
+Art. 36
+Secrétariat
 1
-Le personnel de chancellerie des tribunaux est nommé par le Tribunal cantonal; il est soumis à la réglementation fixant le statut des fonctionnaires d'Etat.
-Les juges de district, les juges d'instruction, les juges des mineurs et les juges
-de l'application des peines et mesures proposent le personnel à nommer pour
-leur siège.
+Le Tribunal cantonal dispose d'un secrétariat général qui lui apporte un appui
+administratif général, notamment en matière de personnel, de locaux,
+d'équipements, d'informatique, de comptabilité et de préparation du budget.
+2
+Le Tribunal cantonal arrête dans un règlement l'organisation du secrétariat
+général et ses compétences.
+3
+Le ministère public dispose de son propre secrétariat.
+Art. 37
+Computation des délais
+Pour les délais légaux ou les délais fixés par une autorité au sens de la
+présente loi, sont considérés comme fériés:
+a) les jours fixés par le droit fédéral;
+b) les jours fixés par la loi cantonale sur le repos du dimanche et des jours de
+fête et par son règlement d'exécution;
+c) le 2 janvier, le lundi de Pâques, le lundi de Pentecôte et le 26 décembre.
+Art. 38
+Information
+1
+Sous réserve des dispositions impératives du droit fédéral, les décisions et
+jugements importants pour la connaissance du droit des juridictions de
+première instance et du Tribunal cantonal sont publiés sur un site Internet géré
+par le Tribunal cantonal; ils sont en outre publiés dans la Revue valaisanne de
+jurisprudence.
+2
+Le Tribunal cantonal prend les dispositions nécessaires pour protéger la
+sphère privée des justiciables et des tiers.
+3
+Il arrête dans un règlement les relations entre les tribunaux et les médias.
+4
+Le ministère public arrête dans un règlement ses relations avec les médias.
+Art. 39
+Crédits budgétaires
+1
+Le Tribunal cantonal, respectivement le ministère public disposent des
+crédits qui leur sont alloués par le Grand Conseil pour l'administration de la
+justice.
+2
+Les comptes sont soumis au contrôle de l'inspection des finances, dans la
+mesure que requiert la haute surveillance exercée par le Grand Conseil.
+Art. 40
+Prestations des communes
+Le Conseil d'Etat arrête les prestations à fournir par les communes où siègent
+les autorités judiciaires et le ministère public, et éventuellement par les autres
+communes des districts ou des arrondissements intéressés.
+Art. 41
+Personnel administratif
+1
+Le personnel administratif des tribunaux est nommé par le Tribunal cantonal;
+celui du ministère public par son bureau. Le personnel administratif est
+
+173.1
+- 12 soumis à la réglementation fixant le statut des fonctionnaires et employés de
+l'Etat. Les juges de district, les juges des mineurs, les juges du tribunal des
+mesures de contrainte et de l'application des peines et mesures ainsi que les
+premiers procureurs proposent le personnel à nommer pour leur siège.
 2
 Dans le cadre du budget, le Tribunal cantonal peut transformer un poste de
-l'organigramme attribué au personnel de chancellerie en un poste de greffier
-ou de juge de première instance.
-Art. 27
+l'organigramme attribué au personnel administratif en un poste de greffier ou
+de juge de première instance.
+Art. 42
 Huissiers
 1
-Le Tribunal cantonal, les tribunaux d'arrondissement, les juges de district, les
-juges des mineurs et les juges d’instruction peuvent être assistés par un ou
-plusieurs huissiers nommés pour la durée de la législature et assermentés par
-ces autorités.
+Le Tribunal cantonal, le ministère public, les tribunaux d'arrondissement et
+les juges de première instance peuvent être assistés par un ou plusieurs
+huissiers nommés pour la durée de la législature et assermentés par ces
+autorités.
 2
 Le procès-verbal fait mention de la nomination et de l'assermentation.
 3
 Les nominations des huissiers sont rendues publiques par la voie du Bulletin
-officiel.
-Art. 28
-Police judiciaire
-Les autorités judiciaires disposent du personnel de police nécessaire en vue
-des recherches et pour l'exécution des mesures conservatoires en cas d'infraction.
-Art. 29
-Archives
-Le Tribunal cantonal fixe, par voie de règlement, l'organisation et la tenue des
-archives judiciaires.
-Art. 30
-Compétence spéciale à raison de l'objet du litige
-En cas de contestation au sujet des honoraires et frais dus par une partie à son
-mandataire, le tribunal qui a jugé l'affaire ou qui en était saisi lorsque le procès a pris fin, les fixe sans débat en procédure sommaire.
-
-173.1
-- 11 Art. 31
-Règlements du Tribunal cantonal
-1
-Le Tribunal cantonal arrête, par voie de règlement soumis à l'approbation du
-Grand Conseil, les dispositions relatives à son organisation interne, à celle des
-tribunaux de district, des tribunaux d'instruction et du tribunal des mineurs.
-2
-Les règlements arrêtés par le Tribunal cantonal en application de la présente
-loi sont soumis, accompagnés d'un message, à l'approbation du Grand Conseil
-avec un rapport du Conseil d'Etat et le préavis de la commission de justice.
-Art. 32
-Supputation des délais
-Pour les délais légaux de droit cantonal et pour les délais fixés par des autorités conformément au droit cantonal, le samedi est assimilé à un jour férié reconnu officiellement, de même que le 2 janvier, le lundi de Pâques, le lundi de
-Pentecôte et le 26 décembre.
-Art. 33
-Abrogations
-Sont abrogées toutes les dispositions contraires à la présente loi, notamment:
-a) la loi d'organisation judiciaire du 13 mai 1960;
-b) la loi du 22 novembre 1927 abrogeant diverses procédures spéciales;
-c) la loi du 16 novembre 1938 destinée à réduire les frais de justice;
-d) la loi du 11 novembre 1974 concernant la supputation des délais;
-e) le décret d'exécution du 28 mai 1980 de la loi d'organisation judiciaire du
-13 mai 1960;
-f) le décret organisant le tribunal des assurances et déterminant les autorités
-judiciaires compétentes prévues par la loi fédérale sur les assurances en cas
-de maladie et d'accidents du 19 mai 1915;
-g) le décret concernant l'application des articles 25 et 30bis de la loi fédérale
-modifiant le premier titre de la loi sur l'assurance en cas de maladie et d'accident du 18 novembre 1966.
-Art. 34
-Modification du droit en vigueur
-1. La loi fixant le traitement des autorités judiciaires du 28 mai 1980 est modifiée comme il suit:
-Art. 2 Juges cantonaux et juge d'instruction cantonal
-1
-Le traitement annuel des juges cantonaux est de 162'263 francs.
-2
-Le traitement annuel du président du Tribunal cantonal est de 165'049
-francs.
-3
-Le président du Tribunal cantonal reçoit, à titre de frais de représentation,
-une indemnité annuelle de 2'000 francs. Les autres membres, une indemnité annuelle de 1'200 francs.
+Officiel.
 4
-Le juge d'instruction cantonal perçoit le traitement et l'indemnité annuelle alloués à un juge cantonal.
-Art. 3 Juges de district, juges des mineurs et juges d'instruction
+Sauf disposition contraire, la réglementation sur le statut des fonctionnaires
+et employés de l'Etat s'applique par analogie.
+Art. 43
+Police
+Les autorités judiciaires et le ministère public peuvent requérir les services de
+la police.
+Art. 44
+Archives
 1
-Le traitement annuel des juges de district, des juges des mineurs et des
-juges d'instruction est de 145'543 francs.
+Le Tribunal cantonal fixe, par voie de règlement, l'organisation et la tenue
+des archives judiciaires.
 2
-Ces juges reçoivent, à titre de frais de représentation, une indemnité annuelle de 1'000 francs.
+Le bureau du ministère public fixe, par voie de règlement, l'organisation et la
+tenue des archives du ministère public.
+Art. 45
+Règlements du Tribunal cantonal et du bureau du ministère public
+1
+Le Tribunal cantonal arrête, par voie de règlement, les dispositions relatives
+à son organisation interne, à celle des tribunaux de district, du tribunal des
+mineurs, du tribunal des mesures de contrainte et de l'application des peines et
+mesures.
+2
+Le bureau du ministère public arrête, par voie de règlement, les dispositions
+relatives à son organisation interne.
+Art. 46
+Abrogation et modification du droit en vigueur
+1. Toute disposition contraire à la présente loi est abrogée, en particulier la
+loi d'organisation judiciaire du 27 juin 2000.
+2. La loi sur la procédure et la juridiction administratives du 6 octobre 1976
+est modifiée comme il suit:
+Art. 15 al. 2 Computation
+2
+Sont considérés comme jours fériés:
+a) les jours fixés par le droit fédéral;
+b) les jours fixés par la loi cantonale sur le repos du dimanche et des jours
+de fête et par son règlement d'exécution;
 
 173.1
-- 12 Art. 6 Ministère public
-1
-Le traitement annuel du procureur général est de 151'116 francs.
-2
-Le traitement annuel des procureurs est de 145'543 francs.
-Le procureur général reçoit, à titre de frais de représentation, une indemnité annuelle de 1'200 francs; les procureurs une indemnité de 1'000 francs.
-2. La loi sur l'organisation des Conseils et les rapports entre les Pouvoirs du
-28 mars 1996 est modifiée comme il suit:
+- 13 c) le 2 janvier, le lundi de Pâques, le lundi de Pentecôte et le 26 décembre.
+3. La loi sur l'organisation des Conseils et les rapports entre les pouvoirs est
+modifiée comme il suit:
 Art. 129 Règlement interne
-Le règlement d'organisation interne du Tribunal cantonal, accompagné
-d'un message, est soumis à l'approbation du Grand Conseil avec un rapport
-du Conseil d'Etat et le préavis de la commission de justice.
-3. La loi d'adhésion du canton du Valais du 11 novembre 1993 au concordat
-du 5 novembre 1992 sur l'entraide judiciaire et la coopération intercantonale en matière pénale est modifiée comme il suit:
-Art. 4
-Autorité judiciaire compétente
 Abrogé.
-Art. 35
+Art. 47
 Droit transitoire
-La présente loi s'applique aux procédures pendantes lors de son entrée en vigueur.
-Art. 36
+La présente loi s'applique aux procédures pendantes lors de son entrée en
+vigueur, sous réserve des dispositions transitoires du droit fédéral.
+Art. 48
 Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat est chargé de l'exécution de la présente loi et fixe la date de
-son entrée en vigueur.
-Ainsi adopté en seconds débats en séance du Grand Conseil à Sion, le 27 juin
-2000
-Le président du Grand Conseil: Yves-Gérard Rebord
-Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
-Intitulé et modifications
+Le Conseil d'Etat fixe la date de l'entrée en vigueur de la présente loi.4
+Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 11
+février 2009.
+Le président du Grand Conseil: Paul-André Roux
+Le chef du Service parlementaire: Claude Bumann
 
-Publication
-
-Loi d'organisation judiciaire du 27 juin 2000
-1
-modification du 11 octobre 2006: n.: art. 4bis
-2
-modification du 14 septembre 2006: n.: art. 11bis
-3
-modification du 14 septembre 2006: n.t.: art. 12
 4
-modification du 9 novembre 2006: a: art. 8; n.: art.
-3bis, 12bis, 12ter, 13bis, 13ter, 20bis; n.t.: art. 2, 7,
-10-13, 15, 17, 21, 23, 26
-a.: abrogé; n .: nouveau; n.t.: nouvelle teneur
 
-RO/VS 2000, 44
-BO No 43/2006
-BO No 38/2006
-BO No 38/2006
+Powered by TCPDF (www.tcpdf.org)
 
-Entrée en
-vigueur
-1.1.2001
-1.1.2007
-1.1.2007
-1.1.2007
-
-BO No 48/2006
-
-1.7.2007
+Entrée en vigueur le 1er janvier 2011 selon l'arrêté du 23 juin 2010 (BO No 26/2010)
