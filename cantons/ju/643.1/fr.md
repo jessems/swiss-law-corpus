@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "643.1"
 title: "Décret concernant les taxes perçues en matière de patentes d'auberge, de licences d'alcool et d'autorisations de spectacle"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/45926/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8580"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ Terminologie
 
 Art. 2 Les termes désignant des personnes s'appliquent indifféremment
 aux femmes et aux hommes.
-SECTION 2 : Assujettissement aux taxes, barèmes
+SECTION 2 : Assujettissement aux taxes, barèmes7)
 
 Assujettissement
 
@@ -51,134 +51,57 @@ LSD).
 
 643.1
 
-Barèmes des
+Montant des
 taxes
 
-Art. 44) Par catégories d'établissement, les barèmes suivants sont
+Dépassement de
+l'horaire légal,
+licences d'alcool
+et autorisations
+de spectacle
+
+Art. 44)7) Par catégorie d'établissement, les barèmes suivants sont
 appliqués :
-
-a) Patentes
-d'auberge
-
-1.
-
-2.
-
-3.
-
-4.
-
-b) Dépassement
-de l'horaire légal
+Exploitation d'un hôtel : 2,5 % de la valeur locative :
+ Taxe minimale
+ Taxe maximale
 
 400 francs
 2 500 francs
 
-Exploitation d'un restaurant : 2,75 % de la valeur
-locative :
-Taxe minimale
-Taxe maximale
+Exploitation d'un restaurant : 2,75 % de la valeur locative :
+ Taxe minimale
+ Taxe maximale
 
 300 francs
 2 000 francs
 
-Exploitation d'un restaurant sans alcool : 2,25 % de
-la valeur locative :
-Taxe minimale
-Taxe maximale
+Exploitation d'un restaurant sans alcool : 2,25 % de la
+valeur locative :
+ Taxe minimale
+ Taxe maximale
 
 200 francs
 1 000 francs
 
-Exploitation d'un établissement de divertissement :
-3 % de la valeur locative :
-Taxe minimale
-Taxe maximale
+Exploitation d'un établissement de divertissement : 3 %
+de la valeur locative :
+ Taxe minimale
+ Taxe maximale
 
 1 500 francs
 7 000 francs
 
-Art. 5 Le dépassement de l'horaire légal de fermeture est soumis au
-paiement des taxes suivantes :
-1.
-2.
-
-c) Licences
-d'alcool
-
-Exploitation d'un hôtel : 2,5 % de la valeur locative :
-Taxe minimale
-Taxe maximale
-
-par heure de dépassement, l'heure entamée étant
-taxée pleinement (art. 66, al. 1, LAub)
-nuit libre (art. 66, al. 2, LAub)
-
-50 francs
-300 francs
-
-Art. 6 1 La taxe annuelle pour les licences d'alcool est calculée selon les
-barèmes suivants :
-Montant de la
-taxe annuelle
-1.
-
-2.
-
-Exploitation d'une licence de vente au détail de
-boissons alcooliques distillées et non distillées ainsi
-que de spiritueux :
-par tranche de 50 m2 de surface commerciale
-taxe maximale
-
-200 francs
-4 000 francs
-
-Exploitation d'une licence de vente au détail de
-boissons alcooliques non distillées :
-par tranche de 50 m2 de surface commerciale
-taxe maximale
-
-100 francs
-2 000 francs
-
-2
-
-643.1
-
-2
-
-La surface commerciale au sens de l'alinéa 1 comprend les surfaces
-accessibles au public et affectées au commerce de détail.
-d) Autorisations
-de spectacle
-
-Art. 7 La taxe annuelle pour les autorisations d'organiser des spectacles
-à titre professionnel est calculée selon le barème suivant :
-1.
-2.
-
-3.
-
-Taxe de base
-Supplément par spectacle, selon la capacité d'accueil
-des lieux :
-moins de 200 personnes
-par tranche de 200 personnes supplémentaires
-Taxe maximale
-
-500 francs
-
-50 francs
-50 francs
-2 000 francs
+Art. 55) Le montant des taxes relatives au dépassement de l'horaire
+légal, aux licences d'alcool et aux autorisations de spectacle au sens du
+présent décret est fixé par la législation sur les émoluments.
+Art. 6 et 76)
 
 Indexation
 
-Art. 8 Le Gouvernement adapte les montants des taxes minimales et
-maximales prévues aux articles 4, 6 et 7 au renchérissement dès que la
-variation de l'indice du coût de la vie atteint 5 points (base : 1er janvier
-1998 : 104.0).
+Art. 85) Le Gouvernement adapte, par voie d'arrêté, le montant de la taxe
+minimale et maximale prévue à l'article 4 en fonction de l'indice suisse
+des prix à la consommation.
 
 Réduction
 
@@ -195,6 +118,10 @@ des taxes
 Art. 10 1 Les taxes pour les patentes d'auberge et les licences d'alcool
 ainsi que la taxe de base pour les autorisations de spectacle sont
 prélevées chaque année.
+
+2
+
+643.1
 2
 
 Les suppléments de taxe pour les autorisations de spectacle sont
@@ -206,23 +133,17 @@ chaque dépassement.
 Décision
 
 Art. 11 1 Le montant de la taxe est fixé par décision.
-2
+2 La
 
-La décision qui détermine la taxe peut être intégrée dans la patente
+décision qui détermine la taxe peut être intégrée dans la patente
 d'auberge, la licence d'alcool ou l'autorisation du spectacle.
-
-3
-
-643.1
-
 Opposition et
 recours
 
 Art. 12 1 Les décisions fixant les taxes sont susceptibles d'opposition et
 de recours.
-2
+2 Les procédures d'opposition et de recours sont régies par le Code de
 
-Les procédures d'opposition et de recours sont régies par le Code de
 procédure administrative3).
 Droit supplétif
 
@@ -242,9 +163,8 @@ d'auberge, les dépassements de l'horaire légal et les licences d'alcool sert
 et commerces assujettis à la taxe.
 2
 
-Le Gouvernement affecte annuellement l'autre moitié aux fins suivantes
-
-:
+Le Gouvernement affecte annuellement l'autre moitié aux fins
+suivantes :
 a) améliorer la qualité des services offerts par les établissements;
 b) améliorer l'offre touristique;
 c) lutter contre les dépendances.
@@ -253,23 +173,22 @@ b) Répartition
 Art. 15 1 Le Département de l'Economie arrête la répartition du produit
 des taxes affecté à l'amélioration de la qualité des services et l'offre
 touristique, conformément à l'article 14, alinéa 2, lettres a et b.
-2
+2 Le Département de la Santé et des Affaires sociales arrête la répartition
 
-Le Département de la Santé et des Affaires sociales arrête la répartition
 du produit des taxes affecté à la lutte contre les dépendances,
 conformément à l'article 14, alinéa 2, lettre c.
+3
+
+643.1
+
 Taxe pour les
 autorisations
 de spectacle
 
 Art. 16 Le produit des taxes pour les autorisations de spectacle prévues
 à l'article 7 est acquis à l'Etat.
-
-4
-
-643.1
-
 SECTION 5 : Disposition finale
+
 Entrée en
 vigueur
 
@@ -286,14 +205,24 @@ Le vice-chancelier : Jean-Claude Montavon
 3)
 4)
 
+5)
+
+6)
+
+7)
+
 RSJU 935.11
 RSJU 935.41
 RSJU 175.1
 Nouvelle teneur selon le ch. I du décret du 18 décembre 2009, en vigueur depuis le
 1er janvier 2010
+Nouvelle teneur selon l'article 30, alinéa 2, lettre j, du décret du 24 mars 2010 fixant
+les émoluments de l'administration cantonale, en vigueur depuis le 1 er janvier 2011
+(RSJU 176.21)
+Abrogés par l'article 30, alinéa 2, lettre j, du décret du 24 mars 2010 fixant les
+émoluments de l'administration cantonale, en vigueur depuis le 1 er janvier 2011
+(RSJU 176.21)
+Nouvelle teneur selon le ch. I du décret du 1er février 2012, en vigueur depuis le 1er
+janvier 2011
 
-5
-
-643.1
-
-6
+4
