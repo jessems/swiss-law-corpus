@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 02.04"
 title: "Règlement relatif au commerce du bétail"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169649/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/169650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30872"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ Le nom des détenteurs de patentes est publié chaque année dans la Feuille d�
 Art. 8 (11) Surveillance
 Le vétérinaire cantonal est chargé de la surveillance du commerce du bétail.
 Art. 9 (6) Droit de recours (11)
-En cas de refus d’octroi de la patente ou de retrait, l’intéressé a droit de recours au Tribunal administratif.
+En cas de refus d’octroi de la patente ou de retrait, l’intéressé a droit de recours à la chambre administrative de la Cour de justice (13).
 Art. 10 Dispositions pénales (11)
 Les contrevenants sont passibles des dispositions pénales des articles 26, 27 et 28 de la convention intercantonale sur le commerce du bétail, du 13 septembre 1943.
 Art. 11 Clause abrogatoire (11)
@@ -126,8 +126,10 @@ Entrée en vigueur
 01.01.2008
 
 18.05.2010
+01.01.2011
 
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 3°cons., 5/1d; a. : 5°cons.
@@ -144,3 +146,4 @@ Création du RSG
 11. n. : 1 (note), 2 (note), 3 (note), 4 (note), 5 (note), 6 (note), 7 (note), 8 (note), 9 (note), 10 (note), 11 (note), 12 (note);
 n.t. : cons., 3, 4, 5/2, 6, 8, 12
 12. n.t. : rectification selon 7C/1, B 2 05 (12)
+13. n.t. : rectification selon 7C/1, B 2 05 (9)
