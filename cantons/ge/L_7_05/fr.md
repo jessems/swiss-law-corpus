@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/177713/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31630"
 format: "pdf"
 ---
@@ -160,8 +160,8 @@ Art. 22A(10) Contribution différée
 d’équipement, à céder tout ou partie des droits expropriés, les indemnités allouées de ce chef sont sujettes à restitution.
 2 La créance en restitution s’éteint à l’échéance d’un délai de 20 années dès le paiement des indemnités. Elle est dégressive, à raison de 10% par an, de la onzième à la vingtième
 année.
-3 Cette créance est mentionnée au registre foncier. Son paiement est garanti par une hypothèque légale, conformément aux articles 836 du code civil et 80 de la loi d’application du
-code civil et du code des obligations, du 7 mai 1981.(12)
+3 Cette créance est mentionnée au registre foncier. Son paiement est garanti par une hypothèque légale, conformément aux articles 836 du code civil et 160 de la loi d’application du
+code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. (23)
 4 Le droit à la restitution s’exerce par requête à la commission cantonale de conciliation et d’estimation en matière d’expropriation, selon la procédure prévue au titre V. La demande
 doit être présentée dans un délai d’un an à compter de l’exigibilité de la contribution aux frais d’équipement.
 5 A l’extinction de la créance ou en cas de péremption du droit, la mention est radiée à la requête de l’expropriant.
@@ -219,12 +219,12 @@ Art. 31 Notification
 1 L’arrêté du Conseil d’Etat est notifié par le département, par lettre recommandée, à toutes les personnes dont les immeubles ou les droits sont atteints par l’expropriation (art. 24,
 lettre d).
 2 Cette notification mentionne :
-a) que l’arrêté du Conseil d’Etat peut être déféré au Tribunal administratif;
+a) que l’arrêté du Conseil d’Etat peut être déféré à la chambre administrative de la Cour de justice (24);
 b) que le destinataire sera cité à comparaître par la commission cantonale de conciliation et d’estimation, à laquelle le dossier doit être transmis. (18)
 Art. 32 Publications
 1 Un extrait de l’arrêté du Conseil d’Etat est, en outre, publié deux fois, à huit jours d’intervalle, dans la Feuille d’avis officielle, invitant toute personne dont les immeubles ou les droits
 sont atteints par l’expropriation et qui n’a pas reçu d’avis personnel à intervenir dans la procédure devant la commission cantonale de conciliation et d’estimation.
-2 Ces publications mentionnent le droit de recours au Tribunal administratif (7) (art. 31, al. 2, lettre a).
+2 Ces publications mentionnent le droit de recours à la chambre administrative de la Cour de justice (24) (art. 31, al. 2, lettre a).
 3 Elles mentionnent aussi que les titulaires de droits de gage, de charges foncières et d’usufruits peuvent prendre part à l’instruction et aux débats sur la fixation de l’indemnité et que,
 s’ils n’interviennent pas, ils sont liés par les accords que le propriétaire peut conclure à l’audience au sujet de l’indemnité.
 Art. 33 Indisponibilité
@@ -237,9 +237,9 @@ sans le consentement de l’expropriant, des actes de disposition, de droit ou d
 Art. 34 Obligation de réparer les dommages
 1 L’expropriant est tenu de réparer intégralement le dommage résultant de l’indisponibilité.
 2 Il est statué sur l’existence et l’importance du dommage en même temps que sur l’indemnité d’expropriation, à moins que l’annulation de l’arrêté du Conseil d’Etat n’ait été prononcée
-par le Tribunal administratif; dans ce dernier cas, la demande d’indemnité doit être introduite devant la commission cantonale de conciliation et d’estimation dans le délai de vingt jours à
-compter de la communication de l’arrêt du Tribunal administratif, sous peine de forclusion.(7)
-3 Lorsqu’il s’est écoulé plus de deux ans depuis l’ouverture de la procédure d’expropriation sans que celle-ci ait abouti à une entente entre parties ou à la fixation de l’indemnité
+par la chambre administrative de la Cour de justice (24); dans ce dernier cas, la demande d’indemnité doit être introduite devant la commission cantonale de conciliation et d’estimation
+dans le délai de 20 jours à compter de la communication de l’arrêt de la chambre administrative de la Cour de justice(24), sous peine de forclusion.(7)
+3 Lorsqu’il s’est écoulé plus de 2 ans depuis l’ouverture de la procédure d’expropriation sans que celle-ci ait abouti à une entente entre parties ou à la fixation de l’indemnité
 d’expropriation, l’exproprié peut exiger que le dommage soit déterminé préalablement par une procédure spéciale.
 
 Titre IV Commission cantonale de conciliation et d’estimation
@@ -260,30 +260,30 @@ Art. 37 Durée des fonctions et éligibilité
 2 En cas de vacance, la nomination n’est faite que pour le reste de la période en cours.
 3 Sont éligibles les citoyens suisses laïques, jouissant de leurs droits civiques.
 Art. 38(8) Nomination du président
-1 Le président de la commission est nommé par le Tribunal administratif, siégeant à huis clos.
-2 Le Tribunal administratif désigne un membre de la commission cantonale de recours en matière administrative pour remplir cette fonction. (21)
+1 Le président de la commission est nommé par la chambre administrative de la Cour de justice (24), siégeant à huis clos.
+2 La chambre administrative de la Cour de justice (24) désigne un membre du Tribunal administratif de première instance (24) pour remplir cette fonction. (21)
 3 Il nomme aussi, dans les mêmes conditions, un ou plusieurs suppléants du président, qui le remplacent en cas d’empêchement ou de récusation.
 Art. 39 Nomination des autres membres
-1 Pour chaque arrondissement, le Tribunal administratif siégeant à huis clos, d’une part, et le Conseil d’Etat d’autre part, nomment, chacun, un membre choisi en raison de sa
-connaissance des affaires immobilières.(8)
+1 Pour chaque arrondissement, la chambre administrative de la Cour de justice (24) siégeant à huis clos, d’une part, et le Conseil d’Etat, d’autre part, nomment, chacun, un membre
+choisi en raison de sa connaissance des affaires immobilières.(8)
 2 Ils nomment, en outre, chacun :
 a) 2 membres suppléants au moins pour le 1 er arrondissement;
 b) un membre suppléant au moins pour chacun des 2 autres arrondissements. (4)
-3 Les membres suppléants, en cas d’empêchement ou de récusation des titulaires, sont appelés à siéger par le président, mais la commission doit toujours comprendre un membre
 
-nommé par le Tribunal administratif(8) et un membre nommé par le Conseil d’Etat.
+3 Les membres suppléants, en cas d’empêchement ou de récusation des titulaires, sont appelés à siéger par le président, mais la commission doit toujours comprendre un membre
+nommé par la chambre administrative de la Cour de justice (24) et un membre nommé par le Conseil d’Etat.
 4 Dans le cas où aucun membre suppléant n’est à même de siéger, il est procédé à la nomination d’un suppléant ad hoc.
 Art. 40 Serment et récusations
-1 Les membres titulaires et les membres suppléants de la commission font, avant d’entrer en fonctions, devant le Tribunal administratif (8) siégeant en audience publique, la promesse
-prévue par l’article 73 de la loi sur l’organisation judiciaire.
+1 Les membres titulaires et les membres suppléants de la commission font, avant d'entrer en fonctions, devant la chambre administrative de la Cour de justice siégeant en audience
+publique, le serment ou la promesse prévue par l'article 12 de la loi sur l'organisation judiciaire, du 26 septembre 2010.(23)
 2 Les causes de récusation sont les mêmes que pour les magistrats de l’ordre judiciaire.
-3 Le président du Tribunal administratif (8) statue sur la récusation du président ou des autres membres.
+3 Le président de la chambre administrative de la Cour de justice (24) statue sur la récusation du président ou des autres membres.
 Art. 41 Honoraires
 1 Les membres titulaires et suppléants de la commission ont droit à une indemnité par audience, séance de délibération ou transport sur place, dont le montant est fixé par un règlement
 du Conseil d’Etat.
 2 Une somme suffisante est portée chaque année au budget.
 Art. 42(21) Secrétariat
-Le secrétariat de la commission est assuré par le greffe de la commission cantonale de recours en matière administrative.
+Le secrétariat de la commission est assuré par le greffe du Tribunal administratif de première instance (24).
 Art. 43 Compétence
 1 Sous réserve des décisions qui relèvent des autorités chargées de constater l’utilité publique ou de décréter l’expropriation, la commission est l’autorité compétente pour fixer les
 indemnités d’expropriation, pour statuer sur toute demande de l’expropriant ou de l’exproprié relative à l’expropriation et, d’une manière générale, pour statuer sur toute contestation
@@ -297,8 +297,8 @@ D’office
 1 Le département transmet le dossier de l’affaire à la commission, dès qu’ont été faites les notifications et publications prévues par les articles 31 et 32.
 2 Dès réception du dossier, la commission est saisie, d’une manière générale, de toutes les contestations relatives à cette affaire et doit les examiner d’office.
 Art. 45(21) A la requête d’une partie
-L’expropriant, l’exproprié ou tout autre ayant droit peut, par requête déposée au greffe de la commission cantonale de recours en matière administrative, saisir la commission de toute
-réclamation ou demande non comprise dans la procédure générale, ou distincte de celle-ci.
+L’expropriant, l’exproprié ou tout autre ayant droit peut, par requête déposée au greffe du Tribunal administratif de première instance (24), saisir la commission de toute réclamation ou
+demande non comprise dans la procédure générale, ou distincte de celle-ci.
 Art. 45A(10) Parties
 1 L’Etat n’est pas partie à la procédure d’estimation des droits expropriés dans l’intérêt d’autrui. Il peut cependant assister aux audiences à titre consultatif.
 2 Le greffe de la commission communique au département copie des décisions finales rendues.
@@ -343,8 +343,6 @@ Art. 53 Expertises
 Art. 54 Audition de témoins
 1 La commission procède, dans la mesure où elle estime qu’il y a intérêt à le faire, à l’audition des personnes dont le témoignage est requis par les parties.
 2 Les convocations adressées aux témoins se font par lettres recommandées.
-3 Les dispositions du titre XIII, chapitre III, section 2 (témoins) et 3 (audition des témoins) de la loi de procédure civile sont applicables dans la mesure où elles ne sont pas en
-contradiction avec celles de la présente loi.(13)
 Art. 55 Clôture de l’instruction et des débats
 1 Lorsque toutes les mesures d’instruction ordonnées par la commission ont été exécutées, le président prononce la clôture de l’instruction.
 2 A la demande de l’une des parties, le président peut, s’il le juge utile en raison de la complexité des questions à résoudre, décider que les parties sont admises à plaider.
@@ -372,26 +370,28 @@ Art. 60 Frais
 3 La commission peut allouer aux expropriés, auxquels la procédure d’expropriation a occasionné des frais (entre autres honoraires d’avocats), une indemnité équitable à titre de
 dépens, dont le montant est déterminé dans la décision.
 Art. 61 Communication
-1 Le dispositif de la décision est communiqué aux parties par le greffe de la commission cantonale de recours en matière administrative sous pli recommandé, avec l’indication que le
-texte complet de la décision est tenu à leur disposition au greffe.(21)
+1 Le dispositif de la décision est communiqué aux parties par le greffe du Tribunal administratif de première instance (24) sous pli recommandé, avec l’indication que le texte complet de
+la décision est tenu à leur disposition au greffe.(21)
 2 La communication indique aussi le délai de recours.
+Art. 61A(23) Procédure
+Au surplus, la loi sur la procédure administrative, du 12 septembre 1985, s’applique.
 
-Titre VI(8) Recours au Tribunal administratif
+Titre VI(8) Recours à la chambre administrative de la Cour de justice(24)
 Art. 62(18) Principe
-1 Le recoursau Tribunal administratif contre les décisions prises en vertu de la présente loi est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre
-1941, et par la loi sur la procédure administrative, du 12 septembre 1985.
+1 Le recoursà la chambre administrative de la Cour de justice (24) contre les décisions prises en vertu de la présente loi est régi par l’article 132 de la loi sur l’organisation judiciaire, du
+26 septembre 2010(24), et par la loi sur la procédure administrative, du 12 septembre 1985.
 2 Lorsque le recours est interjeté contre un arrêté du Conseil d’Etat au sens de l’article 30 de la présente loi, le recourant peut faire valoir des griefs portant sur l’utilité publique du
 projet.
 Art. 63(10) Parties
 1 Lorsque l’expropriation n’est pas décrétée dans l’intérêt de l’Etat, celui-ci n’est partie qu’aux recours contre les actes du Conseil d’Etat. L’Etat peut cependant assister aux audiences à
 titre consultatif. Le bénéficiaire du droit d’expropriation a qualité de partie opposante aux recours.
-2 Le greffe du Tribunal administratif donne avis au département des procédures ouvertes et lui communique copies des décisions finales rendues.
+2 Le greffe de la chambre administrative de la Cour de justice (24) donne avis au département des procédures ouvertes et lui communique copies des décisions finales rendues.
 [Art. 64, 65, 66, 67, 68, 69, 70] (5)
 Art. 71(7) Conséquence
-1 Dans tous les cas où le Tribunal administratif prononce l’annulation d’un arrêté du Conseil d’Etat décrétant l’expropriation, cette annulation entraîne celle de toutes les conséquences
-de cet arrêté.
+1 Dans tous les cas où la chambre administrative de la Cour de justice (24) prononce l’annulation d’un arrêté du Conseil d’Etat décrétant l’expropriation, cette annulation entraîne celle
+de toutes les conséquences de cet arrêté.
 2 Si l’annulation n’est demandée que par un recourant ou si l’arrêté du Conseil d’Etat ne vise qu’un recourant, alors que la même opération comprend plusieurs immeubles appartenant
-à des propriétaires différents, l’annulation prononcée par le Tribunal administratif s’étend néanmoins à l’ensemble de l’opération.
+à des propriétaires différents, l’annulation prononcée par la chambre administrative de la Cour de justice(24) s’étend néanmoins à l’ensemble de l’opération.
 [Art. 72, 73] (5)
 Art. 74(7)
 
@@ -404,8 +404,8 @@ chargé de la répartition, conformément aux articles 82 et 83.
 2 L’expropriant remet en même temps au conservateur les actes par lesquels les indemnités ont été définitivement fixées.
 3 Le conservateur dépose sans délai les fonds à la caisse de l'Etat. (19)
 Art. 76 Constatation
-Après vérification, le conservateur du registre foncier remet au greffier du Tribunal administratif (9) une attestation constatant que le paiement des indemnités a été dûment opéré en ses
-mains.
+Après vérification, le conservateur du registre foncier remet au greffier de la chambre administrative de la Cour de justice (24) une attestation constatant que le paiement des indemnités
+a été dûment opéré en ses mains.
 Art. 77 Transfert de la propriété
 Propriété
 
@@ -424,33 +424,33 @@ Moment
 Sauf convention contraire avec les intéressés, l’expropriant n’est autorisé à prendre possession des immeubles expropriés ou à exercer les droits que lui procure l’expropriation qu’à
 partir du moment où a eu lieu, conformément aux articles 77 et 78, le transfert de propriété ou la cession de droits.
 Art. 81 Exécution forcée
-1 Sur le vu de la décision définitive de la commission cantonale de conciliation et d’estimation ou de la décision du Tribunal administratif, et sur le vu de l’attestation du conservateur du
-registre foncier prévue à l’article 76, le président du Tribunal administratif autorise la prise de possession, laquelle est assimilée, quant à ses effets, aux jugements exécutoires rendus
-par les tribunaux. (8)
+1 Sur le vu de la décision définitive de la commission cantonale de conciliation et d’estimation ou de la décision de la chambre administrative de la Cour de justice (24), et sur le vu de
+l’attestation du conservateur du registre foncier prévue à l’article 76, le président de la chambre administrative de la Cour de justice(24) autorise la prise de possession, laquelle est
+assimilée, quant à ses effets, aux jugements exécutoires rendus par les tribunaux.(8)
 2 Elle est exécutée par les mêmes voies.
 Art. 81A(1) Prise de possession anticipée
+
 Principe
 
 1 Lorsqu’il y a urgence pour des motifs d’utilité publique de passer à l’exécution du projet qui donne lieu à expropriation, l’expropriant peut être autorisé à prendre possession de tout ou
 partie des biens expropriés ou à exercer par anticipation, avant le moment du transfert de propriété, les droits que l’expropriation a pour but de lui conférer.
-
 2 La constatation de l’urgence est de la compétence du Conseil d’Etat. Toutes les personnes dont les immeubles ou les droits sont atteints par l’expropriation sont entendues au
 préalable. L’arrêté leur est notifié par le département par lettre recommandée.
 Art. 81B(1) Conditions
 La prise de possession ne peut avoir lieu que lorsque :
 a) la loi déclarant d’utilité publique l’expropriation des terrains ou des droits nécessaires à l’exécution du projet est entrée en vigueur;
 b) la commission cantonale de conciliation et d’estimation a fait les constatations nécessaires à l’estimation de l’indemnité d’expropriation et à la révision éventuelle de cette
-estimation par le Tribunal administratif;(8)
+estimation par la chambre administrative de la Cour de justice(24);(8)
 c) l’expropriant a fourni des sûretés d’un montant convenable garantissant le paiement des indemnités d’expropriation.
 Art. 81C(1) Procédure
 1 La commission cantonale de conciliation et d’estimation fixe, à la requête de l’expropriant, le montant et la nature des sûretés que celui-ci doit fournir; si l’équité l’exige, elle peut
-ordonner le versement d’acomptes ou, le cas échéant, de la totalité de l’indemnité d’expropriation arrêtée par la commission cantonale de conciliation et d’estimation ou par le Tribunal
-administratif. (8)
+ordonner le versement d’acomptes ou, le cas échéant, de la totalité de l’indemnité d’expropriation arrêtée par la commission cantonale de conciliation et d’estimation ou par la chambre
+administrative de la Cour de justice(24).(8)
 2 Le président de la commission cantonale de conciliation et d’estimation, à la requête de l’expropriant, après avoir constaté que les conditions prévues à l’article 81B de la présente loi
 sont remplies, délivre l’autorisation de prise de possession anticipée.
-3 Si un recours a été introduit conformément à l’article 62, lettre b, de la présente loi, au moment où la procédure de prise de possession anticipée est ouverte, le Tribunal administratif,
-ou le président de celui-ci prend les décisions prévues au présent article; au besoin le Tribunal administratif fait lui-même les constatations prévues à l’article 81B, lettre a, de la
-présente loi.(8)
+3 Si un recours a été introduit conformément à l’article 62, lettre b, de la présente loi, au moment où la procédure de prise de possession anticipée est ouverte, la chambre
+administrative de la Cour de justice(24), ou le président de celle-ci, prend les décisions prévues au présent article; au besoin, la chambre administrative de la Cour de justice (24) fait
+elle-même les constatations prévues à l’article 81B, lettre a, de la présente loi.(8)
 Art. 81D(1) Effets
 1 L’autorisation de prise de possession anticipée est assimilée quant à ses effets aux jugements exécutoires rendus par les tribunaux.
 2 Les décisions prises en application des dispositions de l’article 81C de la présente loi sont rendues en dernier ressort.
@@ -487,8 +487,7 @@ Notifications
 2 Les propriétaires d’immeubles ou titulaires de droits domiciliés en dehors du canton ne peuvent invoquer le défaut de réception de l’avis s’ils n’ont pas un mandataire à Genève.
 Art. 86 Publications
 Les publications sont insérées dans la Feuille d’avis officielle du canton de Genève.
-Art. 87(13) Délais
-Les articles 29 à 31 de la loi de procédure civile, relatifs à la computation des délais, sont applicables.
+Art. 87(23)
 Art. 88 Dispense des droits de timbre et d’enregistrement
 Tous les actes ou pièces, de quelque nature qu’ils soient, et toutes les opérations à exécuter au registre foncier relatifs à une expropriation sont exemptés des droits de timbre et
 d’enregistrement ainsi que des émoluments du registre foncier.
@@ -501,13 +500,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 L 7 05
 
 L sur l’expropriation pour cause d’utilité publique
-
-Date d'adoption
-
-Entrée en vigueur
 
 10.06.1933
 
@@ -550,6 +547,9 @@ Entrée en vigueur
 29.11.2002
 30.05.2006
 18.09.2008
+26.09.2010
+28.11.2010
+01.01.2011
 
 29.04.1972
 29.06.1974
@@ -564,6 +564,9 @@ Entrée en vigueur
 25.01.2003
 30.05.2006
 01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n. : 81A-81E
@@ -594,3 +597,7 @@ a. : 43/2
 19. n.t. : 75/3
 20. n.t. : rectification selon 7C/1, B 2 05 (25)
 21. n.t. : 38/2, 42, 45, 61/1
+22. n.t. : 40/1
+23. n. : 61A; n.t. : 22A/3, 40/1; a. : 54/3, 87
+24. n.t. : rectification selon 7C/1, B 2 05 (31/2a, 32/2, 34/2, 38/1, 38/2, 39/1, 39/3, 40/3, 42, 45, 61/1, titre VI, 62/1, 63/2, 71/1, 71/2, 76, 81/1, 81B/b, 81C/1,
+81C/3)
