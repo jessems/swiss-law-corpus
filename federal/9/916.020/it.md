@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordinanza del 23 novembre 2005 concernente la produzione primaria (OPPrim)"
 short: "OPPrim"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la produzione primaria
 916.020
 
 (OPPrim)
-del 23 novembre 2005 (Stato 1° gennaio 2009)
+del 23 novembre 2005 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 capoverso 3 e 37 della legge del 9 ottobre 19921
@@ -222,11 +222,11 @@ il funzionamento di vari tipi di organismi che effettuano attività di ispezione
 un’altra norma più pertinente ai fini dei compiti delegati in materia e che diano
 garanzie di competenza e d’indipendenza; l’attività di controllo degli organismi
 coinvolti è sorvegliata per campionatura.
+
 7
 
-Il testo della presente norma può essere richiesto all’Associazione svizzera di
-normazione, Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono: 052 224 54 82,
-fax 052 224 54 74, e-mail: verkauf@snv.ch
+Il testo della presente norma può essere ottenuto presso il Centro svizzero d’informazione
+sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 
 3
 
@@ -273,9 +273,8 @@ federale dell’agricoltura, in collaborazione con l’Ufficio federale di
 veterinaria e con l’Ufficio federale della sanità pubblica, vigila sull’esecuzione delle
 prescrizioni relative alla produzione primaria nei Cantoni. Può emanare istruzioni
 sul controllo dopo aver consultato le competenti autorità cantonali. Sono fatte salve
-le disposizioni dell’articolo 16 dell’ordinanza del 23 novembre 20059 sulla qualità
-del latte.
-
+le disposizioni dell’articolo 16 dell’ordinanza del 20 ottobre 20109 sul controllo del
+latte.10
 2 L’Ufficio federale dell’agricoltura, dopo aver sentito le competenti autorità canto-
 
 nali e d’intesa con l’Ufficio federale di veterinaria e con l’Ufficio federale della
@@ -291,6 +290,7 @@ per la gestione delle situazioni di crisi. Questi piani contengono in particolar
 
 8
 9
+10
 
 4
 
@@ -302,29 +302,32 @@ b.
 
 i rispettivi compiti in situazioni di crisi;
 
-c.
-
-le procedure per lo scambio delle informazioni tra i servizi ufficiali e le
-organizzazioni coinvolti.
 RS 172.021
 RS 916.351.0
+Nuovo testo giusta l'art. 18 n. 1 dell' O del 20 ott. 2010 sul controllo del latte, in vigore
+dal 1° gen. 2011 (RU 2010 5019).
 
 Produzione primaria
 
+c.
+
 916.020
+
+le procedure per lo scambio delle informazioni tra i servizi ufficiali e le
+organizzazioni coinvolti.
 
 2 I piani d’emergenza devono essere se necessario adeguati, in particolare in caso di
 
 riorganizzazione delle competenti autorità o sulla base delle conoscenze acquisite fra
 l’altro nell’ambito di esercitazioni in preparazione a situazioni di crisi.
-Art. 1110
+Art. 1111
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-10
+11
 
 Abrogato dal n. IV 63 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
