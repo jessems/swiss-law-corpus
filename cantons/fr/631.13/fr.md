@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.13"
 title: "Beschluss über die Fälligkeit und den Bezug der Steuerforderungen"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/21964/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5015"
 format: "pdf"
 ---
@@ -30,8 +30,7 @@ Autorité de perception
 1 Le Service cantonal des contributions (SCC) est chargé de la perception
 auprès des personnes physiques et des personnes morales :
 a) de l’impôt cantonal ;
-b) des impôts des communes et des paroisses qui lui ont confié ce
-mandat ;
+b) des impôts des communes et des paroisses qui lui ont confié ce mandat ;
 c) de l’impôt ecclésiastique des personnes morales.
 2 Il est également chargé de la perception des impôts non périodiques, des
 amendes, des intérêts et des frais.
@@ -43,17 +42,21 @@ trentième jour qui suit l’échéance.
 2 Les acomptes dus par les personnes morales sont échus le 30 de chaque
 mois, dès le quatrième mois qui suit la clôture de la période fiscale
 précédente. Ils doivent être payés le trentième jour qui suit l’échéance.
+3 Les acomptes non échus à la date de fin d’assujettissement sont annulés.
+
 1
 
 Echéance et perception des créances fiscales – A
 
+Art. 3
+
 631.13
 
-3 Les acomptes non échus à la date de fin d’assujettissement sont annulés.
-
-Art. 3
 Terme général d’échéance
-1 La différence entre le montant de l’impôt dû selon la taxation et le
+
+1 La
+
+différence entre le montant de l’impôt dû selon la taxation et le
 montant provisoire facturé au titre d’acomptes est échue au terme général
 d’échéance. Elle doit être payée le trentième jour qui suit la date de
 notification du décompte.
@@ -64,11 +67,15 @@ du quatrième mois qui suit la clôture de la période fiscale.
 4 Pour les contribuables en fin d’assujettissement, le terme général
 d’échéance est fixé à la date de notification du décompte si ce dernier est
 établi avant la date retenue dans les alinéas 1 ou 2.
-5 Le SCC fixe le terme général d’échéance pour le contribuable qui
-présente un assujettissement partiel ou particulier.
+5 Le SCC fixe le terme général d’échéance pour le contribuable qui présente
+un assujettissement partiel ou particulier.
 Art. 4
+
 Facturation des acomptes
-1 En règle générale, neuf acomptes sont facturés avant l’échéance du
+
+1
+
+En règle générale, neuf acomptes sont facturés avant l’échéance du
 premier acompte.
 2 Lorsque la facturation n’a pu intervenir dans le délai prévu à l’alinéa 1,
 elle s’effectue à un rythme mensuel pour la fin des mois suivants. Dans ce
@@ -80,13 +87,24 @@ que le SCC fixe l’impôt probable.
 acompte est inférieur à 20 francs. Le nombre d’acomptes est adapté en
 conséquence.
 Art. 5
+
 Montant des acomptes
-1 Le montant à percevoir au moyen d’acomptes comprend toutes les
-créances probables prévues à l’article premier al. 1 et il est déterminé par
-le SCC. Il tient compte provisoirement du dernier montant de l’impôt
-anticipé comptabilisé ou connu.
+
+1
+
+Le montant à percevoir au moyen d’acomptes comprend toutes les
+créances probables prévues à l’article premier al. 1 et il est déterminé par le
+SCC. Il tient compte provisoirement du dernier montant de l’impôt anticipé
+comptabilisé ou connu.
 2 Le montant d’un acompte est calculé en divisant la somme globale par le
 nombre d’acomptes.
+Art. 6
+
+Réduction du montant des acomptes
+
+1 En raison de la taxation annuelle postnumerando, l’impôt prévisible n’est
+
+connu qu’après la fin de la période de perception des acomptes. Aussi
 
 2
 
@@ -94,10 +112,6 @@ Echéance et perception des créances fiscales – A
 
 631.13
 
-Art. 6
-Réduction du montant des acomptes
-1 En raison de la taxation annuelle postnumerando, l’impôt prévisible n’est
-connu qu’après la fin de la période de perception des acomptes. Aussi
 l’adaptation du montant des acomptes ne peut-elle en principe s’effectuer
 que selon le système des arrangements de paiement.
 2 Le système des arrangements de paiement prévoit que, si la diminution
@@ -110,8 +124,12 @@ acompte, que son impôt annuel définitif sera sensiblement inférieur à celui
 de l’année précédente en raison d’une modification importante du montant
 de l’impôt anticipé provisoirement déduit.
 Art. 7
+
 Intérêts sur le paiement des acomptes
-1 Lorsque l’échéance moyenne du paiement des acomptes précède
+
+1
+
+Lorsque l’échéance moyenne du paiement des acomptes précède
 l’échéance moyenne de la facturation des acomptes, il est bonifié un intérêt
 rémunératoire, selon les conditions fixées par la Direction des finances.
 2 Après taxation, un intérêt moratoire est facturé sur les acomptes impayés
@@ -121,7 +139,7 @@ remboursement, selon les conditions fixées par la Direction des finances.
 montant excédentaire peut être remboursé sans intérêt rémunératoire.
 Art. 8
 Imputation de l’impôt anticipé
-1 L’impôt anticipé de l’année fiscale en cours, dont la demande de
+L’impôt anticipé de l’année fiscale en cours, dont la demande de
 remboursement a été déposée dans les délais prescrits, est imputé à la date
 du terme général d’échéance de l’année fiscale suivante. Toutefois, lors de
 la fixation des acomptes, il est tenu compte, à titre provisoire, du dernier
@@ -134,23 +152,29 @@ terme général d’échéance retenu aux alinéas 1 ou 2.
 4 Dans des cas exceptionnels, en particulier lorsque l’on est en présence
 d’importants gains de loterie ou de distribution de dividendes
 extraordinaires, le montant de l’impôt anticipé retenu couvre en premier
+lieu l’impôt ordinaire de l’année fiscale suivante. A la demande du
+contribuable, le solde présumé peut servir à couvrir l’impôt de l’année
+d’imposition du revenu exceptionnel ; dans ce cas, la date-valeur du
+1
+
 3
 
 Echéance et perception des créances fiscales – A
 
 631.13
 
-lieu l’impôt ordinaire de l’année fiscale suivante. A la demande du
-contribuable, le solde présumé peut servir à couvrir l’impôt de l’année
-d’imposition du revenu exceptionnel ; dans ce cas, la date-valeur du
-transfert est fixée à la fin du mois qui suit la date du dépôt de la
-déclaration, mais au plus tôt à la date du terme général d’échéance.
+transfert est fixée à la fin du mois qui suit la date du dépôt de la déclaration,
+mais au plus tôt à la date du terme général d’échéance.
 Art. 9
+
 Imputation forfaitaire d’impôt
+
 Le traitement de l’imputation forfaitaire d’impôt est assimilé au traitement
 de l’imputation de l’impôt anticipé.
 Art. 10
+
 Intérêt compensatoire
+
 L’intérêt compensatoire est calculé à partir du terme général d’échéance
 jusqu’à la date de notification du dernier décompte sur la différence entre
 l’impôt dû selon la taxation et l’impôt facturé au titre d’acomptes. L’impôt
@@ -164,12 +188,15 @@ final.
 3 Le décompte final est payable dans les trente jours qui suivent sa
 notification.
 Art. 12
+
 Exécution forcée
-1 La perception des créances fiscales impayées dans les délais a lieu
-conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour
-dettes et la faillite (LP) et à ses dispositions d’exécution.
-2 Les taxations et décisions définitives des autorités fiscales sont assimilées
-aux jugements exécutoires au sens de l’article 80 LP.
+
+1 La
+
+perception des créances fiscales impayées dans les délais a lieu
+conformément à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes
+et la faillite (LP) et à ses dispositions d’exécution.
+2…
 Art. 13
 Abrogation
 L’arrêté du 17 décembre 1996 concernant l’échéance et la perception des
@@ -179,14 +206,13 @@ Dispositions finales
 1 La Direction des finances est chargée de l’exécution du présent arrêté qui
 entre en vigueur avec effet rétroactif au 1er janvier 2001 et qui s’applique
 pour la première fois à la perception des créances fiscales de l’année 2001.
+2 Cet arrêté est publié dans la Feuille officielle et inséré dans le Bulletin des
+lois.
+
 4
 
 Echéance et perception des créances fiscales – A
 
 631.13
-
-2 Cet arrêté est publié dans la Feuille officielle et inséré dans le Bulletin
-
-des lois.
 
 5

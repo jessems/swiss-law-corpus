@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.13"
 title: "Beschluss über die Fälligkeit und den Bezug der Steuerforderungen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/21964/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5015"
 format: "pdf"
 ---
@@ -43,25 +43,22 @@ Dezember). Sie müssen am 30. Tag nach der Fälligkeit bezahlt sein.
 jeweils am 30. jeden Monats ab dem vierten Monat nach Abschluss der
 vorhergehenden Steuerperiode fällig. Sie müssen am 30. Tag nach der
 Fälligkeit bezahlt sein.
+3
+Bei Beendigung der Steuerpflicht nicht fällig gewordene
+Akontozahlungen werden annulliert.
 1
+
+Fälligkeit und Bezug der Steuerforderungen – B
+
+Art. 3
 
 631.13
 
-Fälligkeit und Bezug der Steuerforderungen – B
-3
-
-Bei Beendigung der Steuerpflicht
-Akontozahlungen werden annulliert.
-
-nicht
-
-fällig
-
-gewordene
-
-Art. 3
 Allgemeiner Fälligkeitstermin
-1 Die Differenz zwischen dem gemäss Veranlagung geschuldeten
+
+1
+
+Die Differenz zwischen dem gemäss Veranlagung geschuldeten
 Steuerbetrag und dem provisorisch als Akontozahlungen fakturierten
 Betrag wird am allgemeinen Fälligkeitstermin fällig. Sie muss am 30. Tag
 nach der Eröffnung der Schlussabrechnung bezahlt sein.
@@ -76,38 +73,49 @@ vor den in den Absätzen 1 oder 2 festgelegten Daten erstellt wird.
 Person fest, die einer beschränkten oder besonderen Steuerpflicht
 unterliegt.
 Art. 4
+
 Fakturierung der Akontozahlungen
+
 1 In der Regel werden vor der Fälligkeit der ersten Akontozahlung neun
+
 Akontozahlungen fakturiert.
-2 Konnte die Fakturierung nicht in der Frist gemäss Absatz 1
-vorgenommen werden, so werden die Akontozahlungen monatlich, auf das
-Ende der folgenden Monate, fakturiert. In diesem Fall verringert sich die
-Anzahl der Akontozahlungen dementsprechend, und die letzte
-Fakturierung darf nicht weniger als zwei Akontozahlungen umfassen.
+2 Konnte die Fakturierung nicht in der Frist gemäss Absatz 1 vorgenommen
+werden, so werden die Akontozahlungen monatlich, auf das Ende der
+folgenden Monate, fakturiert. In diesem Fall verringert sich die Anzahl der
+Akontozahlungen dementsprechend, und die letzte Fakturierung darf nicht
+weniger als zwei Akontozahlungen umfassen.
 3 Für neue Steuerpflichtige erfolgt die Fakturierung von Akontozahlungen,
 sobald die KSTV die voraussichtliche Steuer festgelegt hat.
 4 Es werden keine Akontozahlungen erhoben, wenn der Betrag einer
 Akontozahlung unter 20 Franken liegt. Die Anzahl der Akontozahlungen
 wird entsprechend angepasst.
 Art. 5
+
 Betrag der Akontozahlungen
-1 Der durch Akontozahlungen zu erhebende Betrag umfasst alle
+
+1
+
+Der durch Akontozahlungen zu erhebende Betrag umfasst alle
 voraussichtlichen Forderungen gemäss Artikel 1 Abs. 1 und wird von der
-KSTV festgelegt. In den Akontozahlungen ist provisorisch der letzte
-Betrag der Verrechnungssteuer berücksichtigt, der verbucht wurde oder
-bekannt ist.
+KSTV festgelegt. In den Akontozahlungen ist provisorisch der letzte Betrag
+der Verrechnungssteuer berücksichtigt, der verbucht wurde oder bekannt
+ist.
+2 Der Betrag pro Akontozahlung wird ermittelt, indem die Gesamtsumme
+durch die Anzahl Akontozahlungen geteilt wird.
+
 2
 
 Fälligkeit und Bezug der Steuerforderungen – B
 
+Art. 6
+
 631.13
 
-2 Der Betrag pro Akontozahlung wird ermittelt, indem die Gesamtsumme
-
-durch die Anzahl Akontozahlungen geteilt wird.
-Art. 6
 Ermässigung des Akontozahlungsbetrages
-1 Wegen der jährlichen Gegenwartsveranlagung ist die voraussichtliche
+
+1 Wegen
+
+der jährlichen Gegenwartsveranlagung ist die voraussichtliche
 Steuer erst nach Ablauf der Periode bekannt, in der die Akontozahlungen
 bezogen werden. Daher kann die Anpassung der Akontozahlungsbeträge
 grundsätzlich nur gemäss dem System für Zahlungsvereinbarungen
@@ -119,14 +127,14 @@ bis zur Höhe der geschuldeten Steuer, Verzugszinsen fakturiert werden.
 3 Eine Ermässigung des fakturierten Akontozahlungsbetrages kann jedoch
 nur vor dem Ablauf der Zahlungsfrist der ersten Akontozahlung gewährt
 werden, sofern die steuerpflichtige Person nachweist, dass ihre definitive
-jährliche Steuer auf Grund einer bedeutenden Änderung des provisorisch
-in Abzug gebrachten Verrechnungssteuerbetrages erheblich tiefer ausfallen
+jährliche Steuer auf Grund einer bedeutenden Änderung des provisorisch in
+Abzug gebrachten Verrechnungssteuerbetrages erheblich tiefer ausfallen
 wird als die Steuer des Vorjahres.
 Art. 7
 Zinsen auf den Akontozahlungen
-1 Wenn der mittlere Verfalltag für die Entrichtung der Akontozahlungen
-vor dem mittleren Verfalltag der Fakturierung der Akontozahlungen liegt,
-wird ein Vergütungszins gutgeschrieben, dessen Bedingungen von der
+1 Wenn der mittlere Verfalltag für die Entrichtung der Akontozahlungen vor
+dem mittleren Verfalltag der Fakturierung der Akontozahlungen liegt, wird
+ein Vergütungszins gutgeschrieben, dessen Bedingungen von der
 Finanzdirektion festgelegt werden.
 2 Nach erfolgter Veranlagung wird ein Verzugszins für nicht bezahlte oder
 zu spät bezahlte Akontozahlungen erhoben sowie ein Vergütungszins bei
@@ -136,25 +144,29 @@ Finanzdirektion festgelegt.
 Zahlungen, so kann der Mehrbetrag ohne Vergütungszins zurückerstattet
 werden.
 Art. 8
+
 Anrechnung der Verrechnungssteuer
-1 Die Verrechnungssteuer des laufenden Steuerjahres, für die der
+
+1
+
+Die Verrechnungssteuer des laufenden Steuerjahres, für die der
 Rückerstattungsantrag in den vorgeschriebenen Fristen eingereicht wurde,
 wird auf das Datum des allgemeinen Fälligkeitstermins des folgenden
 Steuerjahres angerechnet. Bei der Festlegung der Akontozahlungen wird
 jedoch provisorisch der letzte Betrag der Verrechnungssteuer
 berücksichtigt, der verbucht wurde oder bekannt ist.
+2 Wird der Rückerstattungsantrag nicht fristgerecht eingereicht, so kann die
+Verrechnungssteuer frühestens auf das Datum des allgemeinen
+Fälligkeitstermins der Steuer des Jahres, das dem Rückerstattungsantrag
+folgt, angerechnet werden.
 3
 
 Fälligkeit und Bezug der Steuerforderungen – B
 
 631.13
 
-2 Wird der Rückerstattungsantrag nicht fristgerecht eingereicht, so kann die
-
-Verrechnungssteuer frühestens auf das Datum des allgemeinen
-Fälligkeitstermins der Steuer des Jahres, das dem Rückerstattungsantrag
-folgt, angerechnet werden.
 3 Die zurückzuerstattende Verrechnungssteuer trägt keinen Vergütungszins
+
 vor dem in den Absätzen 1 oder 2 festgelegten allgemeinen
 Fälligkeitstermin.
 4 In Ausnahmefällen, insbesondere bei bedeutenden Einkünften aus
@@ -167,20 +179,26 @@ das Valutadatum der Übertragung das Monatsende, das dem Datum der
 Einreichung der Steuererklärung folgt, frühestens aber das Datum des
 allgemeinen Fälligkeitstermins.
 Art. 9
+
 Pauschale Steueranrechnung
+
 Das Verfahren der pauschalen Steueranrechnung ist dem Verfahren für die
 Anrechnung der Verrechnungssteuer gleichgestellt.
 Art. 10
+
 Ausgleichszins
+
 Der Ausgleichszins berechnet sich ab dem allgemeinen Fälligkeitstermin
 bis zum Eröffnungsdatum der letzten Abrechnung auf der Differenz
 zwischen der gemäss Veranlagung geschuldeten Steuer und der als
 Akontozahlungen fakturierten Steuer. Die Verrechnungssteuer, die
-Einzahlungen und die Übertragungen von Guthaben werden
-berücksichtigt.
+Einzahlungen und die Übertragungen von Guthaben werden berücksichtigt.
 Art. 11
+
 Fälligkeit der Schlussabrechnung
+
 1 Der Saldo der nach einer Veranlagung geschuldeten Steuerforderung wird
+
 in der Schlussabrechnung eröffnet, die am allgemeinen Fälligkeitstermin
 fällig wird.
 2 Die
@@ -188,28 +206,34 @@ Zinsen und die Kosten sind am Eröffnungsdatum der
 Schlussabrechnung fällig.
 3 Der Betrag der Schlussabrechnung ist innert dreissig Tagen nach der
 Fälligkeit zu entrichten.
+Art. 12
+
+Zwangsvollstreckung
+
+1 Der Bezug der nicht fristgerecht entrichteten Steuern erfolgt gemäss dem
+
+Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs
+(SchKG) und dessen Vollzugsbestimmungen.
+2…
 
 4
 
 Fälligkeit und Bezug der Steuerforderungen – B
 
+Art. 13
+
 631.13
 
-Art. 12
-Zwangsvollstreckung
-1 Der Bezug der nicht fristgerecht entrichteten Steuern erfolgt gemäss dem
-Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs
-(SchKG) und dessen Vollzugsbestimmungen.
-2 Rechtskräftige Veranlagungen und Entscheide der Steuerbehörden sind
-vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 SchKG
-gleichgestellt.
-Art. 13
 Aufhebung
+
 Der Beschluss vom 17. Dezember 1996 über die Fälligkeit und den Bezug
 der Steuerforderungen (SGF 631.13) wird aufgehoben.
 Art. 14
+
 Schlussbestimmungen
+
 1 Die Finanzdirektion wird mit dem Vollzug dieses Beschlusses beauftragt.
+
 Er wird rückwirkend auf den 1. Januar 2001 in Kraft gesetzt und gilt
 erstmals für den Bezug der Steuerforderungen des Jahres 2001.
 2 Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Amtliche
