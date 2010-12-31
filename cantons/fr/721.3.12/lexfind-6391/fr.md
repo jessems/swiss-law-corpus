@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.12"
 title: "Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/191385/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/30854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6391"
 format: "pdf"
 ---
@@ -33,28 +33,30 @@ La commune d’Estavannens, sur le territoire de laquelle s’étend la réserve
 et dont les propriétés sont touchées par celle-ci, a été entendue et a donné
 son accord.
 L’inspection cantonale des forêts et la commission cantonale pour la
-protection de la nature et du paysage ont préavisé favorablement la
-création de cette réserve ainsi que les mesures de protection qui s’y
-rapportent.
+protection de la nature et du paysage ont préavisé favorablement la création
+de cette réserve ainsi que les mesures de protection qui s’y rapportent.
 Sur la proposition de la Direction de l’intérieur et de l’agriculture,
 
 Arrête :
+Art. 1
+1 Est déclaré réserve forestière des Vanils du Paradis et de la Fayère le
 
+territoire situé sur la commune d’Estavannens compris dans les périmètres
+A et B figurant sur le plan 1 :10 000 établi le 20 octobre 1994 par le
+Service des forêts et de la faune.
 1
 
 Réserve forestière des Vanils du Paradis et de la Fayère – A
 
 721.3.12
 
-Art. 1
-1 Est déclaré réserve forestière des Vanils du Paradis et de la Fayère le
-territoire situé sur la commune d’Estavannens compris dans les périmètres
-A et B figurant sur le plan 1 :10 000 établi le 20 octobre 1994 par le
-Service des forêts et de la faune.
 2 Le plan des périmètres fait partie intégrante du présent arrêté et peut être
+
 consulté au Service des forêts et de la faune et au secrétariat communal
 d’Estavannens.
 Art. 2
+1
+
 A l’intérieur du périmètre A, les mesures de protection ci-après sont
 applicables :
 a) toute coupe de bois et toute intervention culturale sont interdites ;
@@ -66,8 +68,6 @@ d) l’interdiction de faire du feu.
 2 L’exercice de la chasse demeure réservé.
 3 En cas de catastrophe forestière, les éventuelles mesures visant à garantir
 les fonctions protectrices de la forêt restent possibles.
-1
-
 Art. 3
 A l’intérieur du périmètre B, les mesures de protection ci-après sont
 applicables :
@@ -76,18 +76,11 @@ qui n’a pas pour but d’augmenter la valeur biologique et écologique du
 milieu est interdite ;
 b) tout projet d’intervention doit être soumis à l’approbation préalable du
 Service des forêts et de la faune ;
-c) les interventions qui visent à obtenir une forêt naturelle sont inscrites
-au plan d’aménagement forestier ;
+c) les interventions qui visent à obtenir une forêt naturelle sont inscrites au
+plan d’aménagement forestier ;
 d) dans ce secteur, aucune intervention ne sera prévue pendant la durée du
 plan d’aménagement forestier de 1987 ;
 e) l’interdiction de faire du feu.
-
-2
-
-Réserve forestière des Vanils du Paradis et de la Fayère – A
-
-721.3.12
-
 Art. 4
 La signalisation de la réserve forestière est effectuée et entretenue par la
 commune d’Estavannens, laquelle se charge également du maintien et de
@@ -95,6 +88,12 @@ l’entretien du sentier pédestre.
 Art. 5
 Le personnel forestier et les gardes-faune sont tenus, en vertu de leurs
 fonctions, de dénoncer les contrevenants aux dispositions du présent arrêté.
+2
+
+Réserve forestière des Vanils du Paradis et de la Fayère – A
+
+721.3.12
+
 Ce droit peut être conféré aux personnes participant aux études dans la
 réserve, moyennant la délivrance d’une carte de légitimation par le Service
 des forêts et de la faune.
@@ -102,7 +101,7 @@ Art. 6
 1 La personne qui contrevient à l’une des interdictions énoncées dans les
 
 articles 2 et 3 est passible d’une amende. La peine est prononcée par le
-préfet, conformément au code de procédure pénale.
+préfet, conformément à la loi sur la justice.
 2 L’application des dispositions pénales prévues par la loi fédérale sur les
 forêts et par la loi sur les forêts et la protection contre les catastrophes
 naturelles est réservée.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.3.12"
 title: "Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/191385/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/30854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6391"
 format: "pdf"
 ---
@@ -38,8 +38,10 @@ Auf Antrag der Direktion des Innern und der Landwirtschaft,
 
 beschliesst:
 Art. 1
-1 Das Gebiet der Gemeinde Estavannens, das innerhalb der Perimeter A
-und B des am 20. Oktober 1994 vom Amt für Wald, Wild und Fischerei
+1 Das Gebiet der Gemeinde Estavannens, das innerhalb der Perimeter A und
+B des am 20. Oktober 1994 vom Amt für Wald, Wild und Fischerei
+erstellten Plans im Massstab 1: 10 000 liegt, wird zum Waldreservat Vanil
+du Paradis und Vanil de la Fayère erklärt.
 
 1
 
@@ -47,9 +49,8 @@ Waldreservat Vanil du Paradis und Vanil de la Fayère – B
 
 721.3.12
 
-erstellten Plans im Massstab 1: 10 000 liegt, wird zum Waldreservat Vanil
-du Paradis und Vanil de la Fayère erklärt.
 2 Der Plan der Perimeter ist integrierender Bestandteil dieses Beschlusses
+
 und kann beim Amt für Wald, Wild und Fischerei und auf der
 Gemeindeschreiberei von Estavannens eingesehen werden.
 Art. 2
@@ -79,34 +80,37 @@ Art. 4
 Die Signalisation des Waldreservats wird von der Gemeinde Estavannens
 aufgestellt und unterhalten; diese übernimmt auch den Unterhalt des
 Fusswegs.
-
+Art. 5
+Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich
+verpflichtet, Widerhandlungen gegen die Bestimmungen dieses Beschlusses
+anzuzeigen. Dieses Recht kann an Personen übertragen werden, die an den
+Studien im Reservat mitwirken; zu diesem Zweck wird ihnen vom Amt für
+Wald, Wild und Fischerei eine Legitimationskarte ausgestellt.
 2
 
 Waldreservat Vanil du Paradis und Vanil de la Fayère – B
 
 721.3.12
 
-Art. 5
-Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich
-verpflichtet, Widerhandlungen gegen die Bestimmungen dieses
-Beschlusses anzuzeigen. Dieses Recht kann an Personen übertragen
-werden, die an den Studien im Reservat mitwirken; zu diesem Zweck wird
-ihnen vom Amt für Wald, Wild und Fischerei eine Legitimationskarte
-ausgestellt.
 Art. 6
-1 Wer gegen ein Verbot nach den Artikeln 2 und 3 verstösst, wird mit
-Busse bestraft. Die Strafe wird vom Oberamtmann nach der
-Strafprozessordnung ausgesprochen.
+1 Wer gegen ein Verbot nach den Artikeln 2 und 3 verstösst, wird mit Busse
+
+bestraft. Die Strafe wird vom Oberamtmann nach dem Justizgesetz
+ausgesprochen.
 2 Die Strafbestimmungen des Bundesgesetzes über den Wald und des
 Gesetzes über den Wald und den Schutz vor Naturereignissen bleiben
 vorbehalten.
 Art. 7
 1 Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses
+
 Beschlusses beauftragt, der am 1. Mai 1995 in Kraft tritt.
-2 Dieser Beschluss wird im Amtsblatt veröffentlicht, in die Amtliche
+Dieser Beschluss wird im Amtsblatt veröffentlicht, in die Amtliche
 Gesetzessammlung aufgenommen und im Sonderdruck herausgegeben.
+
+2
+
 [Der Plan der Perimeter vom 20. Oktober 1994 wird hier nicht
-wiedergegeben. Er kann beim Amt für Wald, Wild und Fischerei
-eingesehen werden.]
+wiedergegeben. Er kann beim Amt für Wald, Wild und Fischerei eingesehen
+werden.]
 
 3
