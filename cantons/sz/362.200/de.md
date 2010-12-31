@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/81554/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/81555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16547"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ II. Ergänzungsleistungen
 1. Anspruchsberechtigte Personen
 
 Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, soweit dieses Gesetz nichts anderes bestimmt.
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 1
 
@@ -64,7 +64,6 @@ SRSZ 1.2.2008
 2. Aufenthalts- und Pflegekosten
 a) in Einrichtungen für Menschen mit Behinderungen
 
-1
 Als anrechenbare Tagestaxe werden in Einrichtungen für Menschen mit Behinderungen (Invalidenwohnheime) oder in einer ähnlichen Institution höchstens
 210 % des auf den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 2
@@ -72,8 +71,9 @@ Als Invalidenwohnheime gelten Einrichtungen, die in der Heimliste der Interkanto
 mit denen eine Finanzierungsvereinbarung besteht.
 3
 Der Regierungsrat bestimmt die Ausnahmen von Abs. 1 und 2.
+1
 
-§5
+§54
 
 b) in Alters- und Pflegeheimen oder in heimähnlichen Institutionen
 
@@ -82,43 +82,44 @@ Als anrechenbare Tagestaxen werden bei nicht pflegebedürftigen Personen
 höchstens 210 % und bei pflegebedürftigen Personen höchstens 600 % des auf
 den Tag umgerechneten Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 2
-Als pflegebedürftig gilt, wer Leistungen nach dem Bundesgesetz über die
-Krankenversicherung für Pflegemassnahmen in einem Heim oder Spital erhält.
+Der Regierungsrat kann im Rahmen von Abs. 1 für Grundleistungen und Pflegeaufwand unterschiedliche Begrenzungen festlegen.
 3
-Der Regierungsrat bestimmt die anrechenbaren Tagestaxen bei einem Aufenthalt in einer heimähnlichen Institution.
+Er kann generell oder für bestimmte Pflegeangebote von Abs. 1 abweichende
+Tagestaxen festlegen, um zu vermeiden, dass pflegebedürftige Personen von der
+Sozialhilfe abhängig werden.
 
 §6
 
 3. Persönliche Auslagen
 
-1
 Als Betrag für persönliche Auslagen von Personen, die in einem Heim oder
 einem Spital leben, werden 27 % des Betrages für den allgemeinen Lebensbedarf für Alleinstehende berücksichtigt.
 2
 Der Regierungsrat bestimmt die Höhe des Betrages für persönliche Auslagen
 für Personen, welche in einer heimähnlichen Institution leben.
+1
 
 §7
 
 4. Vermögensverzehr
 
-1
 Bei Altersrentnern, die in einem Heim oder Spital leben, werden zwei Fünfzehntel des den Freibetrag übersteigenden Reinvermögens als Einnahmen angerechnet (Art. 11 Abs. 2 ELG).
 2
 Bei allen übrigen Heimbewohnern wird ein Fünfzehntel des den Freibetrag
 übersteigenden Reinvermögens als Einnahmen angerechnet.
+1
 
 §8
 
 5. Krankheits- und Behinderungskosten
 
+1
 Den Bezügerinnen und Bezügern einer jährlichen Ergänzungsleistung werden
 ausgewiesene, im laufenden Jahr entstandene Krankheits- und Behinderungskosten im Rahmen des Bundesgesetzes vergütet.
 2
 Die Vergütung von Krankheits- und Behinderungskosten umfasst Ausgaben, die
 im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung
 entstanden sind und nicht von Versicherungen oder Dritten gedeckt werden.
-1
 
 2
 
@@ -176,7 +177,7 @@ c) den Anspruch in Sonderfällen.
 1
 2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 3
 
@@ -205,7 +206,7 @@ Die AHV-Zweigstellen nehmen die von der Ausgleichskasse übertragenen Aufgaben n
 4. Verfahren und Rechtsschutz
 
 Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und der
-Verordnung über die Verwaltungsrechtspflege.4
+Verordnung über die Verwaltungsrechtspflege.5
 2
 Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
 1
@@ -237,7 +238,7 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 2. Aufhebung bisherigen Rechts
 
-Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 19655 wird aufgehoben.
+Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 19656 wird aufgehoben.
 4
 
 362.200
@@ -248,26 +249,29 @@ Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalide
 Dieses Gesetz wird der Volksabstimmung unterbreitet.
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund6 am
-1. Januar 2008 in Kraft.
+Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund7 am
+1. Januar 2008 in Kraft.8
 1
 2
 
 1
-
-GS 21-122.
+GS 21-122 mit Änderung vom 20. Mai 2010 (KRB Neurodnung Pflegefinanzierung, GS 22102a).
+2
 Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein
 (Abl 2007 1086).
 3
 SR 831.30.
 4
-SRSZ 234.110.
+Abs. 2 und 3 in der Fassung vom 20. Mai 2010.
 5
-SRSZ 362.200; GS 15-169.
+SRSZ 234.110.
 6
+SRSZ 362.200; GS 15-169.
+7
 Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
-2
+8
+Änderung vom 20. Mai 2010 ist am 1. Januar 2011 (Abl 2010 2418) in Kraft getreten.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2011
 
 5
