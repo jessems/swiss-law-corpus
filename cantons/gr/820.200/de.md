@@ -3,327 +3,508 @@ jurisdiction: "GR"
 number: "820.200"
 title: "Energiegesetz des Kantons Graubünden"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/41412/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7911"
 format: "pdf"
 ---
 
 820.200
 
-Energiegesetz des Kantons Graubünden (BEG) 1)
-Gestützt auf Art. 42 Abs. 3 der Kantonsverfassung 2)
-vom Volke angenommen am 7. März 1993 3)
+Energiegesetz des Kantons Graubünden (BEG)
+Vom 20. April 2010 (Stand 1. Januar 2011)
 
-I.
+Der Grosse Rat des Kantons Graubünden1),
+gestützt auf Art. 9 des eidgenössischen Energiegesetzes 2) sowie Art. 31 Abs. 1 und
+Art. 82 Abs. 2 der Kantonsverfassung3),
+nach Einsicht in die Botschaft der Regierung vom 12. Januar 20104),
+beschliesst:
 
-Allgemeines
-
+1. Allgemeine Bestimmungen
 Art. 1
-Dieses Gesetz ordnet die Tätigkeiten und die Befugnisse des Kantons auf Geltungsbereich
-dem Gebiet seiner Energiepolitik.
+Geltungsbereich
+1
+Dieses Gesetz ordnet die dem Kanton obliegenden Aufgaben und Tätigkeiten auf
+dem Gebiete der Energiepolitik.
+2
+Spezialgesetzliche Regelungen im Bereich der Stromversorgung 5) und Wasserkraftnutzung6) gehen diesem Gesetz vor.
+3
+Kanton und Gemeinden berücksichtigen bei ihrem Handeln die Erreichung der Ziele dieses Gesetzes. Sie ergreifen hierzu auch Massnahmen nach anderen Gesetzge bungen, namentlich in den Bereichen Raumplanung, Bau, Umwelt, Verkehr und Abgaben.
 Art. 2
+Zweck
 1
-Dieses Gesetz fördert eine rationelle, ausreichende und wirtschaftliche Zweck
-Energieversorgung und eine sparsame Energieverwendung, die genügenden Schutz für Mensch und Umwelt gewährleisten.
-2
-Der Förderung einheimischer, erneuerbarer Energieträger ist besondere
-Beachtung zu schenken.
-Art. 2a 4)
-Personen-, Funktions- und Berufsbezeichnungen in diesem Gesetz und der Gleichstellung
-dazugehörigen Verordnung beziehen sich auf beide Geschlechter, soweit der Geschlechter
-sich aus dem Sinn dieses Erlasses nicht etwas anderes ergibt.
-Art. 3 5)
-Kanton, Gemeinden und regionale Organisationen berücksichtigen in ih- Aufgaben
-rer ganzen Tätigkeit, namentlich auch mit Bezug auf Erstellung und Be- a) im allgemeinen
-trieb eigener Anlagen und Bauten, bei der Erteilung von Konzessionen
-und Bewilligungen die Erfordernisse der Energieversorgung und Energieverwendung im Sinne von Artikel 2 dieses Gesetzes.
+Dieses Gesetz bezweckt:
+a)
+eine effiziente und nachhaltige Energienutzung;
+b)
+eine wirtschaftliche und umweltschonende Energieversorgung;
+1)
+2)
+3)
+4)
+5)
+6)
 
-1) Fassung gemäss Volksbeschluss vom 24. September 2000; B vom 14. Dezem-
+GRP 2009/2010, 498
+SR 730.0
+BR 110.100
+Seite 283
+Stromversorgungsgesetz des Kantons Graubünden, BR 812.100
+Wasserrechtsgesetz des Kantons Graubünden, BR 810.100
 
-ber, 793; GRP 1999/2000, 1068
-2) In der neuen KV Art. 82 Abs. 2; BR 110.100
-3) B vom 16. Juni 1992; 243; GRP 1992/93, 382
-4) Einfügung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-5) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-
-1.7.2007
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 820.200
-
-b) des Grossen
-Rates
-
-c) der Gemeinden
-
-Energiegesetz
-
+c)
+die Substitution von fossilen Energieträgern;
+d)
+eine verstärkte Nutzung einheimischer und erneuerbarer Energien.
+2
+Es regelt die Aufgabenteilung zwischen Kanton, Gemeinden und Dritten.
+Art. 3
+Ziele
+1
+Der Kanton leistet einen Beitrag an die langfristigen Reduktions- und Substitutionsziele einer "2000-Watt-Gesellschaft" im Bestreben, den CO2-Ausstoss auf eine
+Tonne pro Einwohner und Jahr zu senken.
+2
+Diese Ziele sollen in Zwischenschritten erreicht werden, namentlich in dem der
+Verbrauch fossiler Energien für die Beheizung von Gebäuden und die Aufbereitung
+von Warmwasser gegenüber dem Stand im Jahr 2008:
+a)
+für Neubauten
+1.
+ab dem Jahr 2011 um 40 Prozent reduziert wird;
+2.
+ab dem Jahr 2015 um 50 Prozent reduziert wird;
+3.
+ab dem Jahr 2020 um 60 Prozent reduziert wird;
+4.
+ab dem Jahr 2035 um 80 Prozent reduziert wird;
+b)
+für alle Wohnbauten
+1.
+bis zum Jahr 2015 um 5 Prozent reduziert und zusätzlich um 5 Prozent
+mit erneuerbaren Energien substituiert wird;
+2.
+bis zum Jahr 2020 um 10 Prozent reduziert und zusätzlich um 10 Prozent mit erneuerbaren Energien substituiert wird;
+3.
+bis zum Jahr 2035 um 25 Prozent reduziert und zusätzlich um 40 Prozent mit erneuerbaren Energien substituiert wird.
 Art. 4
-Der Grosse Rat erlässt Mindestvorschriften bezüglich des Energiebedarfes, des Nutzungsgrades, der Messung des Energieverbrauches der Gebäude sowie der Erfassung und Bemessung der Wärmekosten der einzelnen Verbraucher.
+Ausnahmen
+1
+Liegen ausserordentliche Verhältnisse vor und bedeutet die Einhaltung der Bestimmungen dieses Gesetzes eine unverhältnismässige Härte, so kann die zuständige Behörde Ausnahmen gewähren, wenn keine überwiegenden öffentlichen Interessen entgegenstehen.
+2
+Ausnahmebewilligungen können mit Bedingungen und Auflagen verknüpft sowie
+befristet werden. Von den Gesuchstellenden kann namentlich die Einreichung spezieller Nachweise verlangt werden.
+
+2. Energiekonzepte
 Art. 5
+Kantonales Energiekonzept
 1
-Bei der Behandlung von Baugesuchen haben die Gemeinden die grossrätlichen Mindestvorschriften zu beachten.
+Die Regierung sorgt für die Erreichung der Ziele dieses Gesetzes. Hierzu erarbeitet
+sie ein Energiekonzept für den Zeitraum von jeweils vier Jahren.
 2
-Zum Zwecke der sparsamen Energieverwendung können die Gemeinden
-weitergehende Vorschriften erlassen.
-Art.
-
-Beteiligung des
-Kantons an
-Energieanlagen
-
-Unabhängige
-Produzenten
-
-6 1)
-
-Art. 7
-1
-Der Kanton kann im Interesse der Energieversorgung und im Rahmen
-der Finanzkompetenz gemäss Kantonsverfassung Anlagen für die Erzeugung, Umwandlung, Speicherung, den Transport und die Verteilung von
-Energie erwerben, erstellen, sich daran beteiligen und betreiben. Zu diesem Zweck strebt er eine zweckmässige Zusammenarbeit an mit Privaten,
-Gemeinden und regionalen Organisationen.
-2 2)
-Vorbehalten bleibt Artikel 22 des Wasserrechtsgesetzes des Kantons
-Graubünden vom 12. März 1995 3).
-Art. 8 4)
-Die Unternehmungen der öffentlichen Energieversorgung sind verpflichtet, die von unabhängigen Produzenten angebotene Energie gemäss den
-eidgenössischen Bestimmungen abzunehmen.
-2
-Das Departement entscheidet im Streitfall unter Vorbehalt des Weiterzuges ans Verwaltungsgericht über die Abnahmeverpflichtung sowie über
-eine allfällige Reduktion der Vergütung im Sinne der eidgenössischen Bestimmungen.
-1
-
-1) Aufgehoben gemäss Volksbeschluss vom 24. September 2000; siehe FN zum
-
-Titel
-2) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-3) BR 810.100
-4) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
+Das Energiekonzept bestimmt, welche Massnahmen zu treffen sind, damit die Ziele
+dieses Gesetzes erreicht werden, und beziffert die notwendigen staatlichen Mittel.
 
 2
-
-1.7.2007
-
-Energiegesetz
-
-II.
 
 820.200
+Art. 6
+Inhalt und Massnahmen
+1
+Das Energiekonzept bildet den aktuellen Stand der Zielerreichung ab. Es umfasst
+eine Beurteilung des künftigen Bedarfs und des Angebots an Energie im Kanton und
+legt die anzustrebende Entwicklung der Energieversorgung und Energienutzung fest.
+2
+Zeichnet sich anhand der Erfolgskontrolle eine Zielverfehlung ab, kann die Regierung in den ihr übertragenen Bereichen die energetischen Anforderungen und die
+Förderung anpassen.
+3
+Die Regierung unterbreitet dem Grossen Rat das Energiekonzept in Form eines Berichts.
+Art. 7
+Datengrundlage
+1
+Behörden und Private stellen dem Kanton die zur Erarbeitung des Energiekonzeptes erforderlichen Daten, insbesondere über den Energieverbrauch und den Gebäudebestand, zur Verfügung.
+Art. 8
+Kommunales Energiekonzept
+1
+Die Gemeinden können nach Vorgabe der Regierung eigene Energiekonzepte erstellen. Diese dienen den Gemeinden als Grundlage für die Umsetzung der gesetzli chen Ziele auf kommunaler Ebene.
+2
+Die kommunalen Energiekonzepte legen insbesondere fest:
+a)
+Ziele;
+b)
+Zuständigkeiten;
+c)
+räumlich und zeitlich abgestufte Massnahmen;
+d)
+Mitteleinsatz.
+3
+Die Gemeinden können zum Zwecke der effizienten Energienutzung im Rahmen
+ihrer Energiekonzepte Bestimmungen erlassen, die über die kantonalen Massnahmen
+hinausgehen.
 
-Kantonale Massnahmen
-
+3. Kantonale Massnahmen
+3.1. ENERGETISCHE ANFORDERUNGEN
 Art. 9
-Der Kanton fördert in Zusammenarbeit mit den Gemeinden, den regiona- Information,
-und
-len Organisationen, dem Bund, mit Unternehmen der Energieversorgung Beratung
-Ausbildung
-und Privaten die Information und Beratung der Öffentlichkeit sowie die
-Aus- und Weiterbildung von Fachkräften.
-Art.
-
-10 1)
-
-Art.
-
-11 2)
-
-Art. 12
-Der Kanton gewährt Beiträge an Anlagen zur Erforschung, Nutzung und BeitragsErprobung erneuerbarer Energien oder energiesparender Systeme, insbe- leistungen
-a) Pilot- und
-sondere mit Bezug auf das Holz.
-Demonstrationsanlagen
-2
-Beiträge werden nur gewährt, wenn
-a) die Anlage zur Lösung von Aufgaben oder zur Ausführung von Projekten dient, die für den Kanton Graubünden von besonderem Interesse sind,
-b) die Finanzierung der Anlage zu mindestens 60 % durch Dritte sichergestellt ist und
-c) 3) die Finanzierung des Betriebes der Anlage ohne Kantonsbeiträge gewährleistet ist.
+Höchstanteil nicht erneuerbarer Energie
 1
-
-Art. 13
-1
-Der Kanton kann Beiträge an Studien gewähren, wenn damit neue Er- b) Studien und
-kenntnisse im Sinne der Zielsetzungen dieses Gesetzes zu erwarten sind. Untersuchungen
+In neuen Gebäuden oder bei Erweiterung von bestehenden Gebäuden darf nur ein
+Teil des gesamten zulässigen Wärmebedarfs mit nicht erneuerbaren Energien gedeckt werden.
 2
-... 4)
-
-1) Aufgehoben gemäss Volksbeschluss vom 24. September 2000; siehe FN zum
-
-Titel
-2) Aufgehoben gemäss Volksbeschluss vom 24. September 2000; siehe FN zum
-
-Titel
-3) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-4) Aufgehoben gemäss Volksbeschluss vom 24. September 2000; siehe FN zum
-
-Titel
-1.7.2007
+Die Regierung legt den Höchstanteil an nicht erneuerbaren Energien fest.
 
 3
 
 820.200
-
-c) Beiträge 2)
-
-d) Bemessung
-
-Energiegesetz
-Art. 14 1)
+Art. 10
+Ortsfeste elektrische Widerstandsheizungen
 1
-Der Kanton gewährt Beiträge für Massnahmen an bestehenden Bauten
-und haustechnischen Anlagen, wenn damit ein bedeutend kleinerer Energiebedarf oder ein wesentlich besserer Nutzungsgrad erzielt wird, als die
-vom Grossen Rat erlassenen Mindestvorschriften verlangen. 3)
-2 4)
-Werden in Bauten Anlagen zur Gewinnung von Energie aus erneuerbaren Energieträgern installiert, kann sich der Kanton auch unabhängig von
-einer Sanierung der Gebäudehülle an den Kosten beteiligen.
-3 5)
-Beiträge an energetische Massnahmen aus Finanzmitteln des Bundes
-oder eines nationalen Förderprogramms werden nach Massgabe der
-entsprechenden Beitragsvoraussetzungen gewährt.
-Art. 15 6)
-1
-Die Bemessung der Beiträge gemäss Art. 14 BEG erfolgt projektbezogen
-anhand folgender Kriterien:
-a) Energiebedarf;
-b) Umfang der Nutzung einheimischer, erneuerbarer Energieträger;
-c) Mass der Umweltschonung;
-d) Eigendeckungsgrad;
-e) Nutzungsgrad;
-f) Gebäudetyp und dessen Grösse;
-g) Anlagentyp und dessen Grösse;
-h) Investitions- und Energiekosten;
-i) Gesamt-Energieeffizienz.
+Nicht zulässig sind:
+a)
+die Installation von neuen ortsfesten elektrischen Widerstandsheizungen zur
+Gebäudebeheizung und der Ersatz des elektrischen Teils einer ortsfesten elektrischen Widerstandsheizung mit Wasserverteilsystem;
+b)
+der Einsatz einer ortsfesten elektrischen Widerstandsheizung als Zusatzheizung;
+c)
+die Installation einer neuen direkt-elektrischen Anlage zur Erwärmung des
+Brauchwarmwassers in Wohnbauten.
 2
-Die Gewichtung der anwendbaren Kriterien kann je nach Kategorie von
-Förderungsmassnahmen unterschiedlich ausfallen.
+Die Regierung legt die Ausnahmen fest.
+Art. 11
+Heizungen im Freien
+1
+Die Installation neuer und der Ersatz bestehender ortsfester Heizungen im Freien,
+namentlich für Terrassen, Rampen, Rinnen und Sitzplätze sind nur zulässig, wenn
+sie ausschliesslich mit erneuerbarer Energie oder nicht anderweitig nutzbarer Abwärme betrieben werden.
+2
+Der Betrieb mobiler Heizungen im Freien zu gewerblichen Zwecken, insbesondere
+Wärmestrahler, ist zulässig, wenn der verursachte CO2-Ausstoss kompensiert wird.
+Der Nachweis gilt als erbracht, wenn der Betreiber den Einsatz erneuerbarer Energie
+oder den Erwerb eines Zertifikats für die Kompensation des CO2-Ausstosses belegt.
+3
+Die Regierung legt die Ausnahmen fest.
+Art. 12
+Beheizte Freiluftbäder
+1
+Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder sowie der
+Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn sie ausschliesslich mit erneuerbarer Energie oder mit
+nicht anderweitig nutzbarer Abwärme betrieben werden.
+2
+Die Regierung legt die Ausnahmen fest.
+Art. 13
 
-1) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-2) Fassung gemäss GRB vom 6. Dezember 2006; B vom 5. September 2006,
-
-1469; GRP2006/2007, 692; mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in
-Kraft gesetzt.
-3) Art. 8, 15, und 16 BEV (BR 820.210)
-4) Fassung gemäss GRB vom 6. Dezember 2006; B vom 5. September 2006,
-1469; GRP2006/2007, 692; mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in
-Kraft gesetzt.
-5) Fassung gemäss GRB vom 6. Dezember 2006; B vom 5. September 2006,
-1469; GRP2006/2007, 692; mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in
-Kraft gesetzt.
-6) Fassung gemäss GRB vom 6. Dezember 2006; B vom 5. September 2006,
-1469; GRP2006/2007, 692; mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in
-Kraft gesetzt.
+Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+(VHKA)
+1
+Neue Gebäude und Gebäudegruppen mit zentraler Wärmeversorgung für zehn oder
+mehr Nutzeinheiten sind mit Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten. Gleiches gilt bei wesentlichen
+Erneuerungen bestehender Gebäude.
+2
+Die Regierung legt die Ausnahmen fest.
 
 4
 
-1.7.2007
-
-Energiegesetz
-
 820.200
-
-Art. 16
-Beginnt ein Gesuchsteller mit der Ausführung des Vorhabens oder tätigt er e) Verwirkung
-BeitragsanAnschaffungen, bevor eine Beitragsverfügung an ihn ergangen ist, so wer- des
-spruches
-den ihm keine Beiträge gewährt.
-Art. 16a 1)
-Bei Nichtbeachtung von Bestimmungen über das energie- und umweltge- Baubeiträge
-rechte Bauen kann die Regierung die kantonalen Beiträge an das Bauvorhaben kürzen oder streichen.
-Art. 17
-Der Grosse Rat setzt jährlich in eigener Kompetenz die Kredite für die Kreditfestsetzung
-Aufwendungen fest, die im Zusammenhang mit dem Vollzug dieses Gesetzes stehen.
-
-III.
-
-Vollzug 2)
-
-Art. 18 3)
-1 4)
-Die Regierung beschliesst die Beitragsleistungen und andere Förde- Vollzug
-rungsmassnahmen im Rahmen dieses Gesetzes und der im Budget vorgesehenen Kredite.
+Art. 14
+Grossverbraucher
+1
+Grossverbraucher mit einem jährlichen Wärmebedarf von mehr als 5 GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0,5 GWh können verpflichtet
+werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur
+Verbrauchsoptimierung zu realisieren.
 2
-Die Regierung kann Entscheide über Beitragsleistungen dem zuständigen Departement übertragen.
+Mit Grossverbrauchern können anstelle von Verpflichtungen gemäss Absatz 1 Verbrauchsziele vereinbart werden. Solche Verbraucher können zugunsten einer Gesamtoptimierung von der Einhaltung energietechnischer Vorschriften entbunden
+werden.
 3
-... 5)
-Art.
+Die Regierung kann Ausnahmen und Zielvorgaben festlegen.
+Art. 15
+Übertragene Bereiche
+1
+Die Regierung legt in eigener Kompetenz die energetischen Anforderungen in folgenden Bereichen fest:
+a)
+Wärmeschutz von Gebäuden (winterlicher und sommerlicher Wärmeschutz
+sowie Heizwärmebedarf von Neubauten, Umbauten und Umnutzungen, Kühlräumen, Gewächshäusern, Traglufthallen);
+b)
+haustechnische Anlagen (Wärmeerzeugungsanlagen, Wasserwärmer und Wärmespeicher, Wärmeverteilung und -abgabe, Abwärmenutzung, lüftungstechnische Anlagen, Anlagen zum Kühlen, Be- und Entfeuchten);
+c)
+Wärmenutzung bei Anlagen für die Elektrizitätserzeugung;
+d)
+elektrische Energie in Hochbauten;
+e)
+zeitweise belegte Gebäude und Wohnungen.
+Art. 16
+Vorbild Kanton
+1
+Kantonseigene Bauten müssen sich durch eine vorbildliche und effiziente Energie nutzung auszeichnen.
+2
+Die Regierung legt die energetischen Anforderungen fest.
+Art. 17
+Erlass und Anpassung der energetischen Anforderungen
+1
+Bei der Festlegung der energetischen Anforderungen sind insbesondere die unter
+den Kantonen harmonisierten Mustervorschriften 1) und der Stand der Technik zu berücksichtigen.
 
-19 6)
+3.2. FÖRDERUNG
+Art. 18
+Neubauten mit Vorbildcharakter
+1
+Der Kanton kann für Neubauten und Ersatzneubauten mit Vorbildcharakter Beiträge gewähren.
+1)
 
-Art. 20
-Die Regierung kann Vollzugsaufgaben des Kantons gemäss diesem Gesetz Übertragung von
-Aufgaben
-auch Privaten übertragen.
-
-1) Einfügung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-2) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-3) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-4) Fassung gemäss GRB vom 6. Dezember 2006; B vom 5. September 2006,
-
-1469; GRP2006/2007, 692; mit RB vom 22. Mai 2007 auf den 1. Juli 2007 in
-Kraft gesetzt.
-5) Aufgehoben gemäss Volksbeschluss vom 24. September 2000; siehe FN zum
-Titel
-6) Aufgehoben gemäss Volksbeschluss vom 24. September 2000; siehe FN zum
-Titel
-1.7.2007
+Mustervorschriften der Kantone im Energiebereich (MuKEn), Stand aktuell: 4. April 2008
 
 5
 
 820.200
+2
 
-Energiegesetz
-
-Gebühren
-
-Art. 21
-Der Kanton erhebt für Arbeiten (Gutachten, Prüfungen von Projekten
-usw.) im Interesse Dritter kostendeckende Gebühren, sofern diese Tätigkeiten über den Rahmen einer allgemeinen Auskunft hinausgehen.
-
-IV.
-Widerhandlungen 2)
-
-Art. 22
+Der Vorbildcharakter setzt namentlich voraus, dass die jeweiligen energetischen
+Anforderungen erheblich unterschritten werden.
+Art. 19
+Gebäudehülle
 1
-Widerhandlungen gegen Bestimmungen dieses Gesetzes und der dazugehörigen Vollziehungsverordnung 3) sowie namentlich die Zweckentfremdung von Förderungsbeiträgen werden mit Haft oder Busse bis zu Fr.
-40 000.– bestraft. 4)
-2
-Die eidgenössischen 5) und kommunalen Strafbestimmungen bleiben
-vorbehalten.
-
-V.
-Übergangsbestimmungen
-
-Inkrafttreten
-
-Strafbestimmungen 1)
-
-Schlussbestimmungen 6)
-
+Der Kanton kann Beiträge für Massnahmen an bestehenden Bauten gewähren,
+wenn damit ein kleinerer Energiebedarf erzielt wird, als die energetischen Anforde rungen verlangen.
+Art. 20
+Haustechnik in bestehenden Bauten
+1
+Werden in bestehenden Bauten Anlagen zur Gewinnung von Energie aus erneuerbaren Energieträgern installiert oder Massnahmen zur Steigerung der Energieeffizienz getroffen, kann sich der Kanton an den Kosten beteiligen.
+Art. 21
+Nutzungsgradverbesserungen
+1
+Der Kanton kann Beiträge für Massnahmen an Anlagen in gewerblichen und industriellen Prozessen gewähren, wenn damit ein wesentlich besserer Nutzungsgrad erzielt wird als die energetischen Anforderungen verlangen.
+Art. 22
+Umrüstung elektrischer Heizungen
+1
+Werden in bestehenden Bauten elektrische Widerstandsheizungen durch Anlagen
+zur Gewinnung von Energie aus erneuerbaren Energieträgern ersetzt, kann sich der
+Kanton an den Kosten beteiligen.
 Art. 23
-1 7)
-Der Grosse Rat erlässt Übergangsbestimmungen.
-2
-... 8)
+Pilot- und Demonstrationsanlagen
+1
+Der Kanton kann an Anlagen zur Erforschung, Nutzung und Erprobung erneuerbarer Energien oder energiesparender Systeme Beiträge gewähren.
 Art. 24
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 9) dieser Gesetzesrevision.
-
-1) Einfügung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-2) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-3) BR 820.210
-4) Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000, (nur noch
-
-Busse)
-5) Art. 20 und 21 ENB (SR 730.0) sowie Art. 31 ENV (SR 730.1)
-6) Einfügung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-7) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-8) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-9) Mit RB vom 8. Juni 1993 wurden die Art. 14 Abs. 2 und Art. 16 EnG auf den 1.
-
-Juli 1993 und die restlichen Bestimmungen auf den 1. Januar 1994 in Kraft
-gesetzt
-
+Bemessung
+1
+Die Bemessung der Beiträge gemäss den Artikeln 18 bis 23 erfolgt projektbezogen
+anhand folgender Kriterien:
+a)
+Gesamt-Energieeffizienz;
+b)
+Energiebedarf;
+c)
+Nachhaltigkeit;
+d)
+Umfang der Nutzung einheimischer und erneuerbarer Energieträger;
+e)
+Eigendeckungsgrad;
+f)
+Gebäudetyp und dessen Grösse;
+g)
+Anlagentyp und dessen Grösse;
+h)
+Nutzungsgrad;
+i)
+Investitions- und Energiekosten.
+2
+Der Beitragsrahmen beträgt 1000 Franken bis 200 000 Franken. Die Regierung legt
+die Einzelheiten fest.
 6
 
-1.7.2007
+820.200
+Art. 25
+Grossanlagen
+1
+Der Kanton kann im Interesse der nachhaltigen Energieversorgung und der effizi enten Energienutzung im Rahmen der Finanzkompetenz gemäss Kantonsverfassung
+Grossanlagen von kantonaler oder regionaler Bedeutung für die Erzeugung, Umwandlung, Speicherung, den Transport und die Verteilung von Energie erwerben, erstellen oder betreiben.
+2
+Er kann sich an solchen Anlagen auch beteiligen oder dafür Beiträge gewähren.
+Art. 26
+Studien
+1
+Der Kanton kann Beiträge bis 50 000 Franken an Studien gewähren, wenn damit
+neue Erkenntnisse im Sinne der Zielsetzungen dieses Gesetzes zu erwarten sind.
+Art. 27
+Verhältnis unter den verschiedenen Förderbeiträgen
+1
+Beiträge an energetische Massnahmen aus Finanzmitteln des Bundes oder eines nationalen Förderprogramms werden nach Massgabe der entsprechenden Beitragsvoraussetzungen gewährt.
+2
+Die Beitragsberechtigung aus Förderprogrammen nach Absatz 1 hat für die kantonale Förderung keine bindende Wirkung.
+3
+Die Förderbeiträge nach diesem Gesetz können kumuliert werden. Sie dürfen insgesamt sowie zusammen mit anderen Beiträgen der öffentlichen Hand oder aus nationalen Förderprogrammen 50 Prozent der Aufwendungen für das einzelne Projekt
+nicht übersteigen.
+Art. 28
+Verwirkung des Beitragsanspruchs
+1
+Beginnt ein Gesuchsteller mit der Ausführung des Vorhabens oder tätigt er Anschaffungen vor der Beitragszusicherung, so werden ihm keine Beiträge gewährt, es
+sei denn, dass ihm der vorzeitige Baubeginn bewilligt wurde. Die vorzeitige Bewilligung verleiht keinen Anspruch auf eine Beitragsgewährung.
+2
+Die Gültigkeitsdauer der Förderbeiträge beträgt zwei Jahre ab dem Datum der Zusicherung, mit der Möglichkeit der Verlängerung um höchstens ein Jahr.
+Art. 29
+Projektabweichungen
+1
+Weicht die realisierte Baute oder Anlage von der Projekteingabe ab, die der Bei tragsverfügung zugrunde liegt, kann die Regierung die Beiträge an das Vorhaben
+kürzen, streichen oder zurückfordern.
+
+7
+
+820.200
+3.3. FREIWILLIGE MASSNAHMEN
+Art. 30
+Gebäudeenergieausweis (GEAK)
+1
+Der Kanton führt auf freiwilliger Basis den Gebäudeenergieausweis der Kantone
+(GEAK) ein.
+2
+Der Kanton kann Beiträge im Umfang von bis zu 50 Prozent der Kosten für den
+GEAK leisten.
+Art. 31
+Förderung freiwilliger Massnahmen
+1
+Der Kanton kann freiwillige Massnahmen namentlich im Rahmen von zeitlich befristeten Energiesparaktionen fördern oder sich daran beteiligen.
+
+3.4. INFORMATION, BERATUNG, WEITERBILDUNG
+Art. 32
+Zusammenarbeit
+1
+Der Kanton fördert in Zusammenarbeit mit dem Bund und den Gemeinden sowie
+mit Unternehmen der Energieversorgung und Privaten die Information und Beratung
+der Öffentlichkeit sowie die Aus- und Weiterbildung von Fachkräften.
+
+4. Vollzug
+Art. 33
+Zuständigkeiten
+1
+Soweit nicht die Gemeinden als zuständig erklärt werden, vollzieht die Regierung
+dieses Gesetz.
+Art. 34
+Vollzug Bauvorschriften
+1
+Bei der Behandlung von Baugesuchen haben die Gemeinden namentlich folgende
+Aufgaben zu vollziehen:
+a)
+prüfen, ob die energetischen Anforderungen eingehalten sind;
+b)
+durchführen von Baukontrollen und Schlussabnahmen;
+c)
+erheben der relevanten energetischen Daten zur Ermittlung des erwarteten
+Energiebedarfs und dessen Veränderung;
+d)
+durchführen von Verfahren nach dem 5. Titel dieses Gesetzes in kommunalen
+Angelegenheiten.
+Art. 35
+Übertragung von Vollzugsaufgaben auf Private
+1
+Der Kanton und die Gemeinden können Private zum Vollzug beiziehen und diesen
+namentlich Prüf-, Kontroll-, Überwachungs-, Informations- und Beratungsaufgaben
+übertragen.
+8
+
+820.200
+2
+
+Sie erteilen entsprechende Aufträge anhand von Leistungsvereinbarungen.
+
+5. Strafbestimmungen und Vollstreckung
+Art. 36
+Strafbestimmungen
+1
+Wer vorsätzlich dieses Gesetz verletzt, wird mit Busse bis zu 40 000 Franken bestraft. Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 10 000 Franken.
+2
+In leichten Fällen kann von einer Strafe abgesehen werden.
+3
+Vertretungsverhältnisse beurteilen sich nach Artikel 29 des schweizerischen Strafgesetzbuches1). Für Bussen und Kosten haftet die juristische Person, die Gesellschaft
+oder die Personengesamtheit solidarisch.
+4
+Das Verfahren richtet sich nach den Bestimmungen über das Strafverfahren vor
+Verwaltungsbehörden.
+Art. 37
+Vollstreckung
+1
+Zur Durchsetzung von Pflichten nach diesem Gesetz oder darauf beruhender Erlasse und Verfügungen können verwaltungsrechtliche Sanktionen, insbesondere die
+Nachbesserung durch den Pflichtigen selber, die Ersatzvornahme auf Kosten des
+Pflichtigen und die Wiederherstellung des rechtmässigen Zustandes, angeordnet
+werden.
+
+1)
+
+SR 311.0
+
+9
+
+820.200
+6. Schlussbestimmungen
+Art. 38
+Aufhebung bisherigen Rechts
+1
+Das Energiegesetz des Kantons Graubünden vom 7. März 1993 wird aufgehoben.
+Art. 39
+Übergangsbestimmungen
+1
+Bei Inkrafttreten dieses Gesetzes hängige Verfahren werden nach bisherigem Recht
+zu Ende geführt.
+2
+Verfahren, die vier Jahre nach Inkrafttreten dieses Gesetzes noch nicht rechtskräftig
+abgeschlossen wurden, sind nach neuem Recht zu beurteilen.
+3
+Streitfälle über die Anschlussbedingungen für unabhängige Produzenten nach Artikel 7 des eidgenössischen Energiegesetzes 1) in der Fassung vom 26. Juni 19982) entscheidet das Departement unter Vorbehalt des Weiterzuges ans Verwaltungsgericht.
+Art. 40
+Referendum, Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum 3).
+2
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes 4).
+
+1)
+2)
+3)
+4)
+
+10
+
+SR 730.0
+AS 1999, 197
+Die Referendumsfrist ist am 28. Juli 2010 unbenutzt abgelaufen.
+Mit RB vom 12. Oktober 2010 auf den 1. Januar 2011 in Kraft gesetzt.
+
+820.200
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.04.2010
+
+Inkrafttreten
+01.01.2011
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
+
+11
+
+820.200
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+12
+
+Beschluss
+20.04.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
