@@ -3,369 +3,268 @@ jurisdiction: "AI"
 number: "814.000"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/2744/de"
+version: "2011-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/814.000/versions/1472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/892"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-1
-
 814.000
 
-Einführungsgesetz
-zum Bundesgesetz über den Umweltschutz (EG USG)
-vom 25. April 1993 1
+Einführungsgesetz zum Bundesgesetz über den Umweltschutz
+
+(EG USG)
+
+vom 25.04.1993 (Stand 01.01.2011)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 36 des Bundesgesetzes über den Umweltschutz vom 7. Oktober
-1983 und auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
+gestützt auf Art. 36 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983 und auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
 
-l. Allgemeine Zuständigkeiten
-Art. 1
-1
+# l. Allgemeine Zuständigkeiten
 
-Soweit nichts anderes festgelegt ist, liegt der Vollzug der Bundesgesetzgebung
-beim Kanton.
+###### Art. 1 Vollzug durch den Kanton
 
-Vollzug
-durch
-den Kanton
+<sup>1</sup> Soweit nichts anderes festgelegt ist, liegt der Vollzug der Bundesgesetzgebung beim Kanton.
 
-2
+<sup>2</sup> Die Standeskommission bezeichnet das zuständige Departement.
 
-Die Standeskommission bezeichnet das zuständige Departement.
-Art. 2 2
-Art. 3
+###### Art. 2 \* …
 
-Die Vollzugsbehörden können für bestimmte Aufgaben öffentlich-rechtliche Körperschaften oder fachlich ausgewiesene Private beiziehen.
+###### Art. 3 Vollzug durch Dritte
 
-Vollzug
-Dritte
+<sup>1</sup> Die Vollzugsbehörden können für bestimmte Aufgaben öffentlich-rechtliche Körperschaften oder fachlich ausgewiesene Private beiziehen.
 
-durch
+###### Art. 4 Amt für Umweltschutz
 
-Art. 4
-1
+<sup>1</sup> Der Kanton schafft ein Amt für Umweltschutz, das dem Departement unterstellt ist.
 
-Der Kanton schafft ein Amt für Umweltschutz, das dem Departement unterstellt ist.
+<sup>2</sup> Das Amt ist die Umweltschutzfachstelle des Kantons.
 
-2
+# II. Kostentragung, Beiträge und Gebühren
 
-Das Amt ist die Umweltschutzfachstelle des Kantons.
+###### Art. 5 \* Verursacherprinzip
 
-Amt für Umweltschutz
+<sup>1</sup> Wer Umweltschutzmassnahmen verursacht, trägt die Kosten dafür. Art. 6 dieses Gesetzes bleibt vorbehalten.
 
-II. Kostentragung, Beiträge und Gebühren
-Art. 5 3
-Wer Umweltschutzmassnahmen verursacht, trägt die Kosten dafür. Art. 6 dieses
-Gesetzes bleibt vorbehalten.
+###### Art. 6 Beiträge
 
-1 Mit Revisionen vom 28. April 1996 (Inkrafttreten: 1. Januar 1997), 30. April 2000, 29. April 2001,
-25. April 2004 und 24. April 2005.
-2 Aufgehoben durch LdsgB vom 28. April 1996.
-3 Abgeändert durch LdsgB vom 25. April 2004.
+<sup>1</sup> Der Kanton kann an Massnahmen des Umweltschutzes Beiträge leisten.
 
-Verursacherprinzip
+<sup>2</sup> Kantonsbeiträge können an die Bedingung geknüpft werden, dass sich die Bezirke daran angemessen beteiligen.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+<sup>3</sup> Einzelheiten regelt der Grosse Rat.
 
-814.000
+###### Art. 7 Gebühren
 
-2
+<sup>1</sup> Für die Bewilligungen, Kontrollen und besondere Dienstleistungen nach eidgenössischem oder kantonalem Umweltschutzrecht werden Gebühren bis höchstens Fr. 5’000.-- erhoben. Die Kosten für die öffentliche Auflage bzw. Publikation, für Kontrollen und für allfällige Gutachten etc. hat der Gesuchsteller[^1] zu tragen.
 
-Art. 6
-Beiträge
+# III. Umweltverträglichkeitsprüfung
 
-1
+###### Art. 8 \* Beratung / Beurteilung
 
-Der Kanton kann an Massnahmen des Umweltschutzes Beiträge leisten.
+<sup>1</sup> Die Umweltschutzfachstelle berät die für die Umweltverträglichkeitsprüfung (UVP) zuständige Behörde und beurteilt UVP-Berichte für Projekte, die vom Kanton geprüft werden müssen.
 
-2
+###### Art. 9 Massgebliches Verfahren
 
-Kantonsbeiträge können an die Bedingung geknüpft werden, dass sich die Bezirke
-daran angemessen beteiligen.
-3
+<sup>1</sup> Die Umweltverträglichkeitsprüfung erfolgt vor der erstmaligen öffentlichen Auflage der Projektunterlagen.
 
-Einzelheiten regelt der Grosse Rat.
-Art. 7
+# IV. Abfallbewirtschaftung
 
-Gebühren
+###### Art. 10 Grundsätze
 
-Für die Bewilligungen, Kontrollen und besondere Dienstleistungen nach eidgenössischem oder kantonalem Umweltschutzrecht werden Gebühren bis höchstens
-Fr. 5’000.— erhoben. Die Kosten für die öffentliche Auflage bzw. Publikation, für
-Kontrollen und für allfällige Gutachten etc. hat der Gesuchsteller * zu tragen.
-III. Umweltverträglichkeitsprüfung
-Art. 8 1
+<sup>1</sup> Das Entstehen von Abfällen ist möglichst zu vermeiden.
 
-Beratung/
-Beurteilung
+<sup>2</sup> Nicht vermeidbare Abfälle sind zu verwerten, wenn dabei die Umweltbelastung geringer ist als bei der Beseitigung. Verwertbare Abfälle sind getrennt zu sammeln und abzugeben.
 
-Die Umweltschutzfachstelle berät die für die Umweltverträglichkeitsprüfung (UVP)
-zuständige Behörde und beurteilt UVP-Berichte für Projekte, die vom Kanton geprüft
-werden müssen.
-Art. 9
+<sup>3</sup> Nicht verwertbare Abfälle sind vorschriftsgemäss zu beseitigen.
 
-Massgebliches
-Verfahren
+<sup>4</sup> Das vorschriftswidrige Deponieren und Bereitstellen sowie das Ein- und Zuführen von Abfällen ist verboten.
 
-Die Umweltverträglichkeitsprüfung erfolgt vor der erstmaligen öffentlichen Auflage
-der Projektunterlagen.
-IV. Abfallbewirtschaftung
+###### Art. 11 Siedlungsabfälle
 
-Art. 10
-Grundsätze
+<sup>1</sup> Für die Sammlung, Verwertung und Beseitigung der Siedlungsabfälle ist das Departement zuständig. Es erhebt dafür Gebühren. \*
 
-1
+<sup>2</sup> Die Standeskommission regelt die Höhe der Gebühren sowie das Verfahren zu deren Erhebung und weitere Einzelheiten der Abfallbewirtschaftung. Sie kann die Bezirke zur Mitarbeit verpflichten. \*
 
-Das Entstehen von Abfällen ist möglichst zu vermeiden.
+<sup>3</sup> … \*
 
-2
+###### Art. 12 Übrige Abfälle
 
-Nicht vermeidbare Abfälle sind zu verwerten, wenn dabei die Umweltbelastung geringer ist als bei der Beseitigung. Verwertbare Abfälle sind getrennt zu sammeln und
-abzugeben.
-3
+<sup>1</sup> Bei den übrigen Abfällen ist für den Vollzug der eidgenössischen und kantonalen Vorschriften ebenfalls das Departement zuständig. Ihm obliegen insbesondere folgende Aufgaben: \*
 
-Nicht verwertbare Abfälle sind vorschriftsgemäss zu beseitigen.
+- a) Erarbeitung und periodische Nachführung der Abfallplanung gemäss der Technischen Verordnung über Abfälle, in Zusammenarbeit mit den Bezirken;
+- b) rechtzeitige Erarbeitung der Unterlagen für die Sicherstellung der gemäss Abfallplanung erforderlichen Anlagen in den Richt- und Nutzungsplänen;
+- c) Sicherstellung der Mitbenützung von ausserkantonalen Abfallanlagen, wenn der Betrieb einer solchen Anlage im Kanton nicht möglich oder nicht sinnvoll ist;
+- d) Erteilung von Bewilligungen für die Errichtung und den Betrieb von Abfallanlagen und von Bewilligungen für den Verkehr mit Sonderabfällen.
+- e) \* Betrieb und Unterhalt einer Sammelstelle für tierische Nebenprodukte.
 
-4
+###### Art. 13 Annahmepflicht und Zuweisungsrecht
 
-Das vorschriftswidrige Deponieren und Bereitstellen sowie das Ein- und Zuführen
-von Abfällen ist verboten.
+<sup>1</sup> Das Departement kann Betreiber von Abfallanlagen dazu verpflichten, die für die Anlage bewilligten Abfälle aus einem bestimmten Einzugsgebiet anzunehmen.
 
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-1 Abgeändert durch LdsgB vom 25. April 2004.
+<sup>2</sup> Inhaber von Abfällen können vom Departement zur Abgabe an eine bestimmte Abfallanlage verpflichtet werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-3
+###### Art. 14 Verbrennen von Abfällen
 
-814.000
+<sup>1</sup> Das Verbrennen von Abfällen im Freien und in nicht geeigneten Anlagen ist verboten.
 
-Art. 11 1
-1
+<sup>2</sup> Vom Verbot ausgenommen ist das Verbrennen von natürlichen Wald-, Feld- und Gartenabfällen, sofern dadurch keine Belästigungen entstehen und die Kompostierung nicht möglich oder nicht zumutbar ist. Über Ausnahmen an besonderen traditionellen Anlässen (insbesondere Funkensonntag und 1. August) sowie für Abbrandübungen der Feuerwehren, der Rettungstruppen und dergleichen entscheidet das Departement. \*
 
-Für die Sammlung, Verwertung und Beseitigung der Siedlungsabfälle ist das Departement zuständig. Es erhebt dafür Gebühren.
+<sup>3</sup> Das Departement kann in begründeten Einzelfällen weitere Ausnahmen bewilligen, wenn sichergestellt ist, dass die Umwelt im Vergleich mit der vorschriftsgemässen Verbrennung nicht übermässig belastet wird.
 
-Siedlungsabfälle
+# V. Schutz des Bodens
 
-2
+###### Art. 15 \* Zuständigkeit
 
-Die Standeskommission regelt die Höhe der Gebühren sowie das Verfahren zu
-deren Erhebung und weitere Einzelheiten der Abfallbewirtschaftung. Sie kann die
-Bezirke zur Mitarbeit verpflichten.
-Art. 12 2
-Bei den übrigen Abfällen ist für den Vollzug der eidgenössischen und kantonalen
-Vorschriften ebenfalls das Departement zuständig. Ihm obliegen insbesondere folgende Aufgaben:
-a) Erarbeitung und periodische Nachführung der Abfallplanung gemäss der Technischen Verordnung über Abfälle, in Zusammenarbeit mit den Bezirken;
-b) rechtzeitige Erarbeitung der Unterlagen für die Sicherstellung der gemäss Abfallplanung erforderlichen Anlagen in den Richt- und Nutzungsplänen;
-c) Sicherstellung der Mitbenützung von ausserkantonalen Abfallanlagen, wenn der
-Betrieb einer solchen Anlage im Kanton nicht möglich oder nicht sinnvoll ist;
-d) Erteilung von Bewilligungen für die Errichtung und den Betrieb von Abfallanlagen und von Bewilligungen für den Verkehr mit Sonderabfällen.
+<sup>1</sup> Für den Vollzug der Verordnung über Belastungen des Bodens ist das Departement zuständig.
 
-Übrige Abfälle
+# VI. Luftreinhaltung
 
-Art. 13
-1
+###### Art. 16 \* Massnahmenplan
 
-Das Departement kann Betreiber von Abfallanlagen dazu verpflichten, die für die
-Anlage bewilligten Abfälle aus einem bestimmten Einzugsgebiet anzunehmen.
-2
+<sup>1</sup> Das Departement erstellt in Zusammenarbeit mit den Bezirken den Massnahmenplan im Sinne der Luftreinhalte-Verordnung (LRV), welcher von der Standeskommission erlassen wird.
 
-Inhaber von Abfällen können vom Departement zur Abgabe an eine bestimmte Abfallanlage verpflichtet werden.
+###### Art. 17 Luftreinhaltemassnahmen
 
-Annahmepflicht
-und Zuweisungsrecht
+<sup>1</sup> Luftreinhaltemassnahmen bei neuen und bei bestehenden stationären Anlagen werden vom Departement verfügt.
 
-Art. 14 3
-1
+<sup>2</sup> Massnahmen gegenüber übermässigen Immissionen aus dem Verkehr werden vom Justiz-, Polizei- und Militärdepartement verfügt. \*
 
-Das Verbrennen von Abfällen im Freien und in nicht geeigneten Anlagen ist verboten.
-2
+###### Art. 18 Emissionskontrollen
 
-Vom Verbot ausgenommen ist das Verbrennen von natürlichen Wald-, Feld- und
-Gartenabfällen, sofern dadurch keine Belästigungen entstehen und die Kompostierung nicht möglich oder nicht zumutbar ist. Über Ausnahmen an besonderen traditionellen Anlässen (insbesondere Funkensonntag und 1. August) sowie für Abbrandübungen der Feuerwehren, der Rettungstruppen und dergleichen entscheidet das
-Departement.
-3
+<sup>1</sup> Zuständig für Feuerungs- und andere Emissionskontrollen sowie für die Beurteilung der Messwerte ist das Amt für Umweltschutz.
 
-Das Departement kann in begründeten Einzelfällen weitere Ausnahmen bewilligen,
-wenn sichergestellt ist, dass die Umwelt im Vergleich mit der vorschriftsgemässen
-Verbrennung nicht übermässig belastet wird.
-1 Abgeändert (Abs. 1 und 2) und aufgehoben (Abs. 3) durch LdsgB vom 28. April 1996. Abgeändert
-(Abs. 2) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Ingress) durch LdsgB vom 28. April 1996.
-3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+###### Art. 19 \* …
 
-Verbrennen von
-Abfällen
+# VII. Lärmschutz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+###### Art. 20 \* Allgemeine Zuständigkeit
 
-814.000
+<sup>1</sup> Soweit nachstehend nichts anderes festgelegt ist, vollzieht das Departement die Lärmschutz-Verordnung (LSV).
 
-4
+###### Art. 21 \* Fahrzeuge, bewegliche Geräte und Maschinen
 
-V. Schutz des Bodens
-Art. 15 1
-Für den Vollzug der Verordnung über Belastungen des Bodens ist das Departement
-zuständig.
+<sup>1</sup> Lärmschutzmassnahmen bei Fahrzeugen sowie beweglichen Geräten und Maschinen werden vom Justiz-, Polizei- und Militärdepartement verfügt.
 
-Zuständigkeit
+###### Art. 22 Bestehende ortsfeste Anlagen
 
-VI. Luftreinhaltung
-Art. 16 2
-Massnahmenplan
+<sup>1</sup> Sanierungen bei bestehenden ortsfesten Anlagen und Schallschutzmassnahmen an bestehenden Gebäuden werden vom Departement verfügt.
 
-Das Departement erstellt in Zusammenarbeit mit den Bezirken den Massnahmenplan im Sinne der Luftreinhalte-Verordnung (LRV), welcher von der Standeskommission erlassen wird.
-Art. 17 3
-1
+<sup>2</sup> Gleichzeitig mit der Verfügung einer Schallschutzmassnahme ist auch eine Verfügung über die Kostentragung zu erlassen.
 
-Luftreinhaltemassnahmen bei neuen und bei bestehenden stationären Anlagen
-werden vom Departement verfügt.
+###### Art. 23 Sanierungsprogramme
 
-Luftreinhaltemassnahmen
+<sup>1</sup> Die Sanierungsprogramme und Mehrjahrespläne bedürfen der Genehmigung durch die Standeskommission.
 
-2
+###### Art. 24 \* Empfindlichkeitsstufen
 
-Massnahmen gegenüber übermässigen Immissionen aus dem Verkehr werden
-vom Justiz-, Polizei- und Militärdepartement verfügt.
-Art. 18
-Zuständig für Feuerungs- und andere Emissionskontrollen sowie für die Beurteilung
-der Messwerte ist das Amt für Umweltschutz.
+<sup>1</sup> Die Bezirke ordnen den Nutzungszonen im Sinne der Baugesetzgebung die Empfindlichkeitsstufen gemäss LSV zu.
 
-Emissionskontrollen
+# VIII. Katastrophenschutz, Störfälle und umweltgefährdende Stoffe
 
-Art. 19 4
+###### Art. 25 \* Zuständigkeit Störfälle
 
-VII. Lärmschutz
-Art. 20 5
-Allgemeine
-ständigkeit
+<sup>1</sup> Zuständig für den Vollzug der Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV) ist das Departement.
 
-Zu-
+###### Art. 26 Alarmorganisation und Meldestelle
 
-Soweit nachstehend nichts anderes festgelegt ist, vollzieht das Departement die
-Lärmschutz-Verordnung (LSV).
+<sup>1</sup> Die Standeskommission regelt die Alarmierung, die Koordination und den Einsatz der Ereignisdienste (Feuer-, Öl-, Chemie-, Strahlenwehr) sowie die Information der Bevölkerung bei Störfällen oder anderen ausserordentlichen Ereignissen und bezeichnet die Meldestelle.
 
-1 Abgeändert durch LdsgB vom 25. April 2004.
-2 Abgeändert durch LdsgB vom 25. April 2004.
-3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-4 Aufgehoben durch Energiegesetz vom 29. April 2001 (Inkrafttreten: 24. Juni 2002)
-5 Abgeändert durch LdsgB vom 25. April 2004.
+###### Art. 27 \* Vollzug Stoffverordnung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
-5
+<sup>1</sup> Für den Vollzug der Verordnung über umweltgefährdende Stoffe (Stoffverordnung, StoV) ist das Departement zuständig.
 
-814.000
+# IX. Verschiedene Bestimmungen
 
-Art. 21 1
-Lärmschutzmassnahmen bei Fahrzeugen sowie beweglichen Geräten und Maschinen werden vom Justiz-, Polizei- und Militärdepartement verfügt.
+###### Art. 28 Ausführungsbestimmungen
 
-Fahrzeuge, bewegliche Geräte
-und Maschinen
+<sup>1</sup> Der Grosse Rat erlässt auf dem Verordnungsweg die erforderlichen Ausführungsbestimmungen. Er kann allgemein anerkannte technische Richtlinien verbindlich erklären.
 
-Art. 22
-1
+###### Art. 29 \* …
 
-Sanierungen bei bestehenden ortsfesten Anlagen und Schallschutzmassnahmen
-an bestehenden Gebäuden werden vom Departement verfügt.
+###### Art. 30 Strafbestimmungen
 
-Bestehende ortsfeste Anlagen
+<sup>1</sup> Widerhandlungen gegen Vorschriften des kantonalen Umweltrechtes und der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung. \*
 
-2
+<sup>2</sup> Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder der Gesellschaft.
 
-Gleichzeitig mit der Verfügung einer Schallschutzmassnahme ist auch eine Verfügung über die Kostentragung zu erlassen.
-Art. 23
-Die Sanierungsprogramme und Mehrjahrespläne bedürfen der Genehmigung durch
-die Standeskommission.
+<sup>3</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
-Sanierungsprogramme
+###### Art. 31 Ersatzvornahme
 
-Art. 24 2
-Die Bezirke ordnen den Nutzungszonen im Sinne der Baugesetzgebung die Empfindlichkeitsstufen gemäss LSV zu.
+<sup>1</sup> Wird eine gestützt auf eidgenössisches oder kantonales Umweltrecht erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen Massnahmen auf Kosten des Pflichtigen ergreifen oder von einem Dritten durchführen lassen.
 
-Empfindlichkeitsstufen
+<sup>2</sup> Für die Kosten der Ersatzvornahme besteht ein gesetzliches Grundpfandrecht ohne Eintragung im Grundbuch.
 
-VIII. Katastrophenschutz, Störfälle und umweltgefährdende Stoffe
-Art. 25 3
-Zuständig für den Vollzug der Verordnung über den Schutz vor Störfällen (Störfallverordnung, StFV) ist das Departement.
+<sup>3</sup> Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung einer angemessenen Frist und unter Angabe der zu erwartenden Kosten angedroht werden.
 
-Zuständigkeit
-Störfälle
+###### Art. 32 \* Inkrafttreten
 
-Art. 26
-Die Standeskommission regelt die Alarmierung, die Koordination und den Einsatz
-der Ereignisdienste (Feuer-, Öl-, Chemie-, Strahlenwehr) sowie die Information der
-Bevölkerung bei Störfällen oder anderen ausserordentlichen Ereignissen und bezeichnet die Meldestelle.
+<sup>1</sup> Der Grosse Rat bestimmt unter Vorbehalt der Genehmigung des Bundesrates[^2] das Inkrafttreten dieses Gesetzes.[^3]
 
-Alarmorganisation und
-Meldestelle
+cGS -
 
-Art. 27 4
-Für den Vollzug der Verordnung über umweltgefährdende Stoffe (Stoffverordnung,
-StoV) ist das Departement zuständig.
+# Änderungstabelle – Nach Beschluss
 
-1 Abgeändert durch LdsgB vom 25. April 2004.
-2 Abgeändert durch LdsgB vom 25. April 2004.
-3 Abgeändert durch LdsgB vom 25. April 2004.
-4 Abgeändert durch LdsgB vom 25. April 2004.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.04.1993 | 01.01.1994 | Erlass | Erstfassung | - |
+| 28.04.1996 | 28.04.1996 | Art. 2 | aufgehoben | - |
+| 28.04.1996 | 28.04.1996 | Art. 11 Abs. 1 | geändert | - |
+| 28.04.1996 | 28.04.1996 | Art. 11 Abs. 2 | geändert | - |
+| 28.04.1996 | 28.04.1996 | Art. 11 Abs. 3 | aufgehoben | - |
+| 28.04.1996 | 28.04.1996 | Art. 12 Abs. 1 | geändert | - |
+| 30.04.2000 | 30.04.2000 | Art. 29 | aufgehoben | - |
+| 29.04.2001 | 24.06.2002 | Art. 19 | aufgehoben | - |
+| 25.04.2004 | 25.04.2004 | Art. 5 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 8 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 11 Abs. 2 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 14 Abs. 2 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 15 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 16 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 17 Abs. 2 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 20 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 21 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 24 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 25 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 27 | geändert | - |
+| 25.04.2004 | 25.04.2004 | Art. 32 | geändert | - |
+| 24.04.2005 | 01.01.2007 | Art. 30 Abs. 1 | geändert | - |
+| 26.04.2009 | 01.01.2011 | Art. 30 Abs. 1 | geändert | - |
+| 25.04.2010 | 01.01.2011 | Art. 12 Abs. 1, e) | eingefügt | - |
 
-Vollzug Stoffverordnung
+# Änderungstabelle – Nach Artikel
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.04.1993 | 01.01.1994 | Erstfassung | - |
+| Art. 2 | 28.04.1996 | 28.04.1996 | aufgehoben | - |
+| Art. 5 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 8 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 11 Abs. 1 | 28.04.1996 | 28.04.1996 | geändert | - |
+| Art. 11 Abs. 2 | 28.04.1996 | 28.04.1996 | geändert | - |
+| Art. 11 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 11 Abs. 3 | 28.04.1996 | 28.04.1996 | aufgehoben | - |
+| Art. 12 Abs. 1 | 28.04.1996 | 28.04.1996 | geändert | - |
+| Art. 12 Abs. 1, e) | 25.04.2010 | 01.01.2011 | eingefügt | - |
+| Art. 14 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 15 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 16 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 17 Abs. 2 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 19 | 29.04.2001 | 24.06.2002 | aufgehoben | - |
+| Art. 20 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 21 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 24 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 25 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 27 | 25.04.2004 | 25.04.2004 | geändert | - |
+| Art. 29 | 30.04.2000 | 30.04.2000 | aufgehoben | - |
+| Art. 30 Abs. 1 | 24.04.2005 | 01.01.2007 | geändert | - |
+| Art. 30 Abs. 1 | 26.04.2009 | 01.01.2011 | geändert | - |
+| Art. 32 | 25.04.2004 | 25.04.2004 | geändert | - |
 
-814.000
-
-6
-
-IX. Verschiedene Bestimmungen
-Art. 28
-Ausführungsbestimmungen
-
-Der Grosse Rat erlässt auf dem Verordnungsweg die erforderlichen Ausführungsbestimmungen. Er kann allgemein anerkannte technische Richtlinien verbindlich
-erklären.
-Art. 29 1
-Art. 30 2
-
-Strafbestimmungen
-
-1
-
-Widerhandlungen gegen Vorschriften des kantonalen Umweltrechtes und der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach den Bestimmungen der kantonalen Strafprozessordnung.
-2
-
-Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben
-oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder der Gesellschaft.
-3
-
-Vorbehalten bleiben die Strafbestimmungen des Bundes.
-Art. 31
-
-Ersatzvornahme
-
-1
-
-Wird eine gestützt auf eidgenössisches oder kantonales Umweltrecht erlassene
-Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen Massnahmen auf Kosten des Pflichtigen ergreifen oder von einem Dritten durchführen lassen.
-2
-
-Für die Kosten der Ersatzvornahme besteht ein gesetzliches Grundpfandrecht ohne
-Eintragung im Grundbuch.
-3
-
-Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung
-einer angemessenen Frist und unter Angabe der zu erwartenden Kosten angedroht
-werden.
-Art. 32 3
-Inkrafttreten
-
-Der Grosse Rat bestimmt unter Vorbehalt der Genehmigung des Bundesrates das
-Inkrafttreten dieses Gesetzes.
-Inkrafttreten: 1. Januar 1994 (Beschluss des Grossen Rates vom 22. November
-1993).
-Vom Bundesrat genehmigt am: 23. November 1993.
-
-1 Aufgehoben durch VerwVG vom 30. April 2000.
-2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005 (Inkrafttreten: 1. Januar 2007).
-3 Abgeändert durch LdsgB vom 25. April 2004.
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Vom Bundesrat genehmigt am: 23. November 1993.
+[^3]: Inkrafttreten: 1. Januar 1994 (Beschluss des Grossen Rates vom 22. November 1993).
