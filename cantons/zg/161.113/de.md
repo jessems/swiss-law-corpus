@@ -3,160 +3,278 @@ jurisdiction: "ZG"
 number: "161.113"
 title: "Geschäftsordnung des Strafgerichts"
 lang: "de"
-version: "2008-02-09"
-source: "https://www.lexfind.ch/tolv/103036/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/243637/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19908"
 format: "pdf"
 ---
 
+Kanton Zug
+
 161.113
 
 Geschäftsordnung des Strafgerichts
-vom 5. Dezember 20071)
+Vom 2. September 2010 (Stand 1. Januar 2011)
+
 Das Strafgericht des Kantons Zug,
-gestützt auf § 60 des Gesetzes über die Organisation der Gerichtsbehörden
-vom 3. Oktober 1940 (GOG)2),
+gestützt auf § 55 i.V.m. § 30 Abs. 4 des Gesetzes über die Organisation der
+Zivil- und Strafrechtspflege vom 26. August 2010 (Gerichtsorganisationsgesetz, GOG)1),
 beschliesst:
-§1
+§ 1
 Amtseid und Amtsgelöbnis
 1
-Die Mitglieder des Strafgerichts leisten den Amtseid bzw. das Amtsgelöbnis in der ersten Sitzung der Amtsperiode nach folgender Formel:
+Die vom Volk gewählten Mitglieder und Ersatzmitglieder des Gerichts
+leisten bei Amtsantritt den Amtseid bzw. das Amtsgelöbnis nach folgender
+Formel:
 2
 Eidesformel: «Ich schwöre, die Verfassung und die Gesetze des Bundes
-und des Kantons getreu zu befolgen, die Rechte und Freiheiten des Volkes zu
-achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu fördern und
-allen amtlichen Pflichten so nachzukommen, dass ich es vor Gott verantworten kann.»
+und des Kantons getreu zu befolgen, die Rechte und Freiheiten des Volkes
+zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu fördern
+und überhaupt allen amtlichen Pflichten so nachzukommen, dass ich es vor
+Gott verantworten kann.»
 3
-Gelöbnisformel: «Ich gelobe, die Verfassung und die Gesetze des
-Bundes und des Kantons getreu zu befolgen, die Rechte und Freiheiten des
-Volkes zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu
-fördern und allen amtlichen Pflichten gewissenhaft nachzukommen.»
-4
-Die Ersatzmitglieder des Strafgerichts (gleichzeitig Ersatzmitglieder des
-Kantonsgerichts) werden vor dem Kantonsgericht vereidigt.
-
+Gelöbnisformel: «Ich gelobe, die Verfassung und die Gesetze des Bundes
+und des Kantons getreu zu befolgen, die Rechte und Freiheiten des Volkes
+zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu fördern
+und überhaupt allen amtlichen Pflichten gewissenhaft nachzukommen.»
+§ 2
+Plenum
+1
+Das Gericht erledigt unter Mitwirkung aller Mitglieder und unter Beizug
+der Kanzleivorsteherin bzw. des Kanzleivorstehers neben den ihm gesetzlich zugewiesenen Geschäften alle administrativen Aufgaben, namentlich:
+a) Erlass der Geschäftsordnung;
+b) Wahl der Vizepräsidentin bzw. des Vizepräsidenten;
+c) Erstattung des Rechenschaftsberichts an das Obergericht;
+d) Antragstellung an das Obergericht gemäss § 64 Abs. 2 GOG.
 1)
-2)
 
-GS 29, 645
 BGS 161.1
 
+GS 30, 729
+
 1
-2. A. – 10. 4. 2008 – 4
 
 161.113
-§2
-Gesamtgericht
-1
-Das Strafgericht erledigt unter Mitwirkung aller ordentlichen Richterinnen und Richter und unter Beizug einer Gerichtsschreiberin oder eines Gerichtsschreibers folgende Aufgaben:
-a) Behandlung aller administrativen Geschäfte, soweit sich nicht aus Gesetz
-oder Verordnung eine andere Zuständigkeit ergibt, namentlich:
-b) Erlass der Geschäftsordnung;
-c) Wahl der Vizepräsidentin bzw. des Vizepräsidenten;
-d) Beurteilung grundsätzlicher Rechtsfragen;
-e) Erstattung des Rechenschaftsberichts an das Obergericht;
-f) Unterbreitung von Wahlvorschlägen an das Obergericht.
 2
-Bei Stimmengleichheit entscheidet die Stimme der Präsidentin bzw. des
-Präsidenten.
+
+Das Plenum kann bestimmte administrative Geschäfte einzelnen Mitgliedern übertragen.
 3
-Das Strafgericht kann bestimmte administrative Geschäfte einzelnen
-Mitgliedern übertragen.
+Zur Fassung eines gültigen Beschlusses des Plenums ist die Anwesenheit
+aller Mitglieder erforderlich. Für die Behandlung von dringlichen Verwaltungsgeschäften ist das Plenum bei längerer Verhinderung eines Mitgliedes
+mit mindestens drei Mitgliedern beschlussfähig.
+§ 3
+Präsidium
+1
+Die Präsidentin bzw. der Präsident erledigt neben den gesetzlich zugewiesenen Geschäften namentlich auch die folgenden Aufgaben:
+a) Vereidigung der Mitglieder und Ersatzmitglieder;
+b) Leitung der Geschäfte des Gerichts;
+c) Führung der Mitglieder des Gerichts und der Kanzleivorsteherin bzw.
+des Kanzleivorstehers;
+d) Erstellung der Pikett-Liste für die Einzelrichterinnen und Einzelrichter
+in ihrer Funktion als Zwangsmassnahmengericht;
+e) Entgegennahme der Eingaben;
+f)
+Führung des Geschäftsverzeichnisses;
+g) Zuweisung der Geschäftsfälle;
+h) Bestimmung des Spruchkörpers des Kollegialgerichts;
+i)
+Vertretung des Strafgerichts nach aussen.
+2
+Die Präsidentin bzw. der Präsident wird bei Verhinderung durch die Vizepräsidentin bzw. den Vizepräsidenten, und falls auch diese bzw. dieser verhindert ist, durch das amtsälteste Mitglied des Gerichts vertreten.
+3
+Bei Abwesenheit der Präsidentin bzw. des Präsidenten kommen der Vertreterin bzw. dem Vertreter alle präsidialen Aufgaben und Kompetenzen zu.
+§ 4
+
+Kollegialgericht als Spruchkörper mit drei Richterinnen oder
+Richtern
+1
+Die Verfahrensleitung obliegt der bzw. dem vom Präsidium bestimmten
+Einzelrichterin bzw. Einzelrichter (§ 32 Abs. 2 GOG). Sie bzw. er stellt dem
+Kollegialgericht bei der Beratung Antrag.
+2
+Bei kurzfristiger Abwesenheit oder anderweitiger Verhinderung der zuständigen Einzelrichterin bzw. des zuständigen Einzelrichters wird die Verfahrensleitung vom Präsidium wahrgenommen.
+3
+Das Präsidium bestimmt die beiden weiteren Mitglieder des Spruchkörpers.
+
+2
+
+161.113
 4
-Für die Behandlung von dringlichen Verwaltungsgeschäften ist das
-Strafgericht bei längerer Verhinderung eines Mitgliedes mit mindestens drei
-Mitgliedern unter Beizug einer Gerichtsschreiberin oder eines Gerichtsschreibers beschlussfähig.
-§3
-Spruchkörper
-1
-Das Strafgericht beurteilt die ihm unterbreiteten Strafsachen in Dreierbesetzung.
-2
-Die Referentin oder der Referent leitet das Verfahren. Die Strafgerichtspräsidentin bzw. der Strafgerichtspräsident bestimmt die beiden weiteren
-Mitglieder des Spruchkörpers aus der Mitte des Strafgerichtes nach Massgabe
-eines Zuteilungssystems. Soweit notwendig, namentlich bei Ausstand oder
-anderweitiger Verhinderung der ordentlichen Mitglieder, werden Ersatzmitglieder nach den Grundsätzen des Gesetzes beigezogen.
 
-§4
-Zirkulationsbeschlüsse
+Beschlüsse können auf dem Zirkulationsweg gefasst werden, sofern nicht
+ein Mitglied des Gerichtes die Beratung und Beschlussfassung an einer Sitzung verlangt. Zirkulationsbeschlüsse können nur einstimmig gefasst werden.
+§ 5
+Einzelrichterinnen und Einzelrichter
 1
-Beschlüsse über nicht streitige Gegenstände können auf dem Zirkulationsweg gefasst werden, sofern nicht ein Mitglied des Gerichtes die Beratung und Beschlussfassung an einer Sitzung verlangt.
+Die Einzelrichterinnen und Einzelrichter nehmen die Verfahrensleitung in
+den ihnen zugewiesenen Verfahren des Kollegialgerichts wahr (§ 32 Abs. 2
+GOG).
 2
-Zirkulationsbeschlüsse können nur einstimmig gefasst werden.
-2
-
-161.113
-§5
-Strafgerichtspräsidentin/Strafgerichtspräsident
-1
-Die Strafgerichtspräsidentin bzw. der Strafgerichtspräsident hat folgende Aufgaben:
-a) Vereidigung der Richterinnen und Richter;
-b) Leitung der Geschäfte des Gesamtgerichtes;
-c) Führung der Mitglieder des Strafgerichts und des Kanzleipersonals;
-d) Entgegennahme der Eingaben;
-e) Führung des Geschäftsverzeichnisses;
-f) Zuweisung der Geschäfte an die Referentinnen und Referenten, an die
-Einzelrichterinnen und Einzelrichter und an die Haftrichterinnen und
-Haftrichter nach Massgabe eines Zuteilungssystems;
-g) Bestimmung des Spruchkörpers;
-h) Erledigung von Verwaltungsgeschäften, die gemäss Gesetz, Verordnung
-oder vom Strafgericht ihr bzw. ihm zugewiesen sind;
-i) Vertretung des Strafgerichts nach aussen.
-2
-Die Präsidentin bzw. der Präsident wird bei Verhinderung durch die
-Vizepräsidentin bzw. den Vizepräsidenten, und falls auch diese bzw. dieser
-verhindert ist, durch das amtsälteste Mitglied des Strafgerichts vertreten.
+Sie beurteilen als Einzelgericht Fälle im Rahmen ihrer Zuständigkeit
+(§ 32 Abs. 3 GOG).
 3
-Bei Abwesenheit der Präsidentin bzw. des Präsidenten kommen der
-Vertreterin bzw. dem Vertreter alle präsidialen Aufgaben und Kompetenzen
-gemäss den Bestimmungen des Gesetzes über die Organisation der Gerichtsbehörden (GOG) zu.
-§6
-Referentinnen/Referenten
-1
-Die Referentinnen und Referenten betreuen die ihnen zugewiesenen
-Geschäfte und stellen dem Strafgericht bei der Beratung Antrag.
-2
-Sie treffen anstelle der Präsidentin bzw. des Präsidenten alle erforderlichen prozessualen Anordnungen und Massnahmen.
-§7
-Gerichtsschreiberinnen/Gerichtsschreiber
-Die Gerichtsschreiberinnen und Gerichtsschreiber haben insbesondere
-folgende Aufgaben:
-a) Protokollführung bei den Verhandlungen und Sitzungen;
-b) Redaktion der Urteile, Beschlüsse und Verfügungen, bei deren Erlass sie
-mitgewirkt haben;
-3
-2. A. – 10. 4. 2008 – 4
-
-161.113
-c) Ausarbeitung von Urteils-, Beschluss- und Verfügungsentwürfen im Auftrag der Richterinnen und Richter;
-d) Überwachung der Ausfertigung und Zustellung der Entscheide;
-e) Aufgaben, die ihnen zusätzlich übertragen werden, namentlich die Unterstützung der Präsidentin bzw. des Präsidenten bei der Führung des Geschäftsverzeichnisses und bei der Erledigung der Verwaltungsgeschäfte.
-§8
+Sie üben die Funktion des Zwangsmassnahmengerichts aus (§ 33
+GOG)und leisten dabei Pikett-Dienst.
+4
+Die Stellvertretung der Einzelrichterinnen und Einzelrichter bei kurzfristiger Abwesenheit oder anderweitiger Verhinderung wird vom Präsidium
+wahrgenommen.
+§ 6
 Kanzlei
 1
-Die Kanzlei des Strafgerichts besteht aus:
-a) den Gerichtsschreiberinnen und Gerichtsschreibern;
-b) dem Sekretariatspersonal;
-c) den Auditorinnen und Auditoren, die dem Strafgericht zugeteilt sind.
+Die Kanzlei besteht aus:
+a) der Kanzleivorsteherin bzw. dem Kanzleivorsteher;
+b) den Gerichtsschreiberinnen und Gerichtsschreibern;
+c) dem Sekretariatspersonal;
+d) den Auditorinnen und Auditoren, die dem Strafgericht zugeteilt sind.
 2
-Das Sekretariatspersonal sowie die Auditorinnen und Auditoren können
-zur Protokollführung bei den Verhandlungen der Einzelrichterinnen und
-Einzelrichter sowie der Haftrichterinnen und Haftrichter beigezogen werden.
+Das Sekretariatspersonal sowie die Auditorinnen und Auditoren leisten für
+das Zwangsmassnahmengericht Pikett-Dienst.
 3
-Die Kanzlei wird von der Vorsteherin bzw. vom Vorsteher der Strafgerichtskanzlei geleitet.
-§9
-Inkrafttreten
+Das Sekretariatspersonal vertritt sich bei kurzfristiger Abwesenheit oder
+anderweitiger Verhinderung gegenseitig.
+§ 7
+Kanzleivorsteherin bzw. Kanzleivorsteher
 1
-Diese Geschäftsordnung tritt unter dem Vorbehalt der Genehmigung
-durch den Kantonsrat am Tag nach der Veröffentlichung im Amtsblatt in
-Kraft1). Sie gilt auch für die bereits hängigen Verfahren.
+Die Kanzlei wird von einer Gerichtsschreiberin oder einem Gerichtsschreiber als Kanzleivorsteherin oder Kanzleivorsteher geleitet.
 2
-Mit dem Inkrafttreten dieser Geschäftsordnung wird die Geschäftsordnung des Strafgerichtes vom 27. Februar 20012) aufgehoben.
-Vom Kantonsrat genehmigt am 31. Januar 2008
+Sie bzw. er ist insbesondere zuständig für folgende Aufgaben:
+a) Führung der Kanzlei;
+b) Aufgaben, die ihr bzw. ihm zusätzlich übertragen werden, namentlich
+die Unterstützung des Präsidiums bei der Führung des Geschäftsverzeichnisses und der Erledigung der Verwaltungsgeschäfte.
+3
+Die Kanzleivorsteherin bzw. der Kanzleivorsteher wird bei Verhinderung
+durch eine Gerichtsschreiberin oder einen Gerichtsschreiber vertreten.
+3
 
-1)
-2)
+161.113
+§ 8
+Gerichtsschreiberinnen und Gerichtsschreiber
+1
+Die Gerichtsschreiberinnen und Gerichtsschreiber erledigen die ihnen zugewiesenen Aufgaben, namentlich:
+a) Protokollführung bei den Verhandlungen und Sitzungen;
+b) Redaktion der Urteile, Beschlüsse und Verfügungen, bei deren Erlass
+sie mitgewirkt haben;
+c) Ausarbeitung von Urteils-, Beschluss- und Verfügungsentwürfen;
+d) Überwachung der Ausfertigung und Zustellung der Entscheide;
+2
+Sie leisten für das Zwangsmassnahmengericht Pikett-Dienst.
+3
+Sie vertreten sich bei kurzfristiger Abwesenheit oder anderweitiger Verhinderung gegenseitig.
+§ 9
+Zuweisung der Fälle
+1
+Das Präsidium nimmt die Zuteilung aller eingehenden, in die Zuständigkeit des Kollegialgerichtes und der Einzelrichterinnen und Einzelrichter fallenden Geschäftsfälle nach Massgabe folgender Kriterien vor:
+a) Die Zuweisung der Geschäftsfälle an die Einzelrichterinnen und Einzelrichter als Verfahrensleitung beim Kollegialgericht sowie als Einzelgericht bestimmt sich nach Beachtung allfälliger Ausstands- oder
+Ablehnungsgründe in chronologischer Reihenfolge, wobei eine ausgeglichene Belastung aller Gerichtsmitglieder anzustreben ist.
+b) Die Zuweisung der Geschäftsfälle an die Einzelrichterinnen und Einzelrichter als Zwangsmassnahmengericht bestimmt sich nach der vom
+Präsidium erstellten Pikett-Liste, welche für jeden Tag des Jahres festlegt, welches Gerichtsmitglied Pikett-Dienst leistet. Eingehende Geschäftsfälle werden dem am Tag des Eingangs Pikett-Dienst leistenden Mitglied zugeteilt. Liegt bei diesem ein Ausstands- oder Ablehnungsgrund vor, oder ist dieses aus anderen Gründen kurzfristig verhindert, so wird der Fall nach Massgabe von Buchstabe a einem anderen Mitglied zugeteilt. Sind in einem Verfahren mehrere Zwangsmassnahmen zu beurteilen, so bleibt das beim ersten Geschäftsfall zuständige Mitglied in der Regel auch für die später eingehenden Geschäftsfälle zuständig.
+c) Kann ein Geschäftsfall nach Massgabe der unter den Buchstaben a
+und b genannten Kriterien keinem Mitglied zugeteilt werden, wird ein
+Ersatzmitglied beigezogen.
 
 4
 
-Inkrafttreten am 9. Februar 2008
-GS 27, 77
+161.113
+d)
+
+Bei nachträglichen richterlichen Verfahren bleiben die im ursprünglichen Verfahren als Verfahrensleitung beim Kollegialgericht bzw. als
+Einzelgericht bestimmten Einzelrichterinnen und Einzelrichter zuständig. Im Falle ihrer Verhinderung erfolgt eine Umteilung des Geschäftsfalles nach Massgabe der Buchstaben a bis c.
+2
+Die den Einzelrichterinnen und Einzelrichter als Verfahrensleitung beim
+Kollegialgericht bzw. als Einzelgericht zugeteilten Geschäftsfälle können
+ausnahmsweise nachträglich umgeteilt werden, wenn dies aufgrund von Abwesenheiten oder anderweitiger Verhinderung oder für eine ausgeglichene
+Belastung aller Gerichtsmitglieder notwendig ist.
+3
+Die Zuweisung der Geschäftsfälle ist in geeigneter Weise am Protokoll
+festzuhalten.
+4
+Die Parteien werden in der Regel mit der Zustellung der ersten verfahrensleitenden Verfügung über die als Verfahrensleitung beim Kollegialgericht
+bzw. als Einzelgericht zuständigen Einzelrichterinnen und Einzelrichter orientiert.
+§ 10
+Besetzung des Spruchkörpers des Kollegialgerichts
+1
+Der Spruchkörper des Kollegialgerichts setzt sich zusammen aus der Verfahrensleitung und zwei weiteren Gerichtsmitgliedern. Diese werden nach
+Massgabe folgender Kriterien bestimmt:
+a) Liegen keine Ausstands- oder Ablehnungsgründe vor, wird der
+Spruchkörper nach Festsetzung des Hauptverhandlungstermins durch
+die Verfahrensleitung primär mit denjenigen Gerichtsmitgliedern ergänzt, die im Zeitpunkt der Verhandlung keinen Pikett-Dienst versehen, wobei eine ausgeglichene Belastung aller Gerichtsmitglieder anzustreben ist. Soweit der Spruchkörper nicht mit Gerichtsmitgliedern
+gebildet werden kann, werden Ersatzmitglieder beigezogen.
+b) Wird in einem Verfahren eine Verschiebung der Hauptverhandlung
+notwendig, so bleiben die ursprünglich nach Massgabe von Buchstabe
+a bestimmten Mitglieder des Spruchkörpers eingesetzt.
+c) Bei nachträglichen richterlichen Verfahren bleibt der im ursprünglichen Verfahren bestimmte Spruchkörper zuständig. Im Falle der Verhinderung eines Gerichtsmitglieds bestimmt sich dessen Ersatz nach
+Massgabe von Buchstabe a.
+d) Die nach Massgabe von Buchstabe a zur Bildung des Spruchkörpers
+eingesetzten Gerichtsmitglieder können ausnahmsweise nachträglich
+ausgewechselt werden, wenn dies aufgrund von Abwesenheiten oder
+anderweitiger Verhinderung oder für eine ausgeglichene Belastung aller Gerichtsmitglieder notwendig ist.
+5
+
+161.113
+2
+
+Die Besetzung des Spruchkörpers des Kollegialgerichts ist in geeigneter
+Weise am Protokoll festzuhalten.
+3
+Den Parteien wird die Zusammensetzung des Spruchkörpers in der Regel
+durch Zustellung der Sitzungsliste angezeigt.
+§ 11
+Unterschriftenregelung
+1
+Die Unterschriftenregelung richtet sich nach den Prozessordnungen, dem
+Gerichtsorganisationsgesetz und den einschlägigen Gesetzen und Verordnungen.
+§ 12
+In-Kraft-Treten
+1
+Diese Geschäftsordnung tritt unter dem Vorbehalt der Genehmigung durch
+den Kantonsrat am 1. Januar 2011 in Kraft.
+2
+Mit dem In-Kraft-Treten dieser Geschäftsordnung wird die Geschäftsordnung des Strafgerichts vom 5. Dezember 20072) aufgehoben.
+
+Vom Kantonsrat genehmigt am 25. November 2010.
+
+2)
+
+6
+
+GS 29, 645
+
+161.113
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+02.09.2010
+
+Inkrafttreten
+01.01.2011
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 30, 729
+
+7
+
+161.113
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+8
+
+Beschluss
+02.09.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 30, 729
