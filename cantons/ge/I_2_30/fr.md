@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170088/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170089/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30909"
 format: "pdf"
 ---
@@ -124,7 +124,7 @@ L’huissier répond à titre personnel de toute faute commise dans l’exercice
 Art. 20 Sanctions pénales et disciplinaires (3)
 1 Les contrevenants à la présente loi sont passibles de l'amende. (3)
 2 Ceux qui ont entravé ou faussé le libre jeu des enchères sont également passibles de l'amende. (3)
-3 Les sanctions disciplinaires prévues par la loi sur l’organisation judiciaire, du 22 novembre 1941, sont réservées.
+3 Les sanctions disciplinaires prévues par la loi sur la profession d’huissier judiciaire, du 19 mars 2010, sont réservées. (5)
 
 Chapitre V Dispositions finales et transitoires
 Art. 21 Dispositions d’application
@@ -154,14 +154,17 @@ Entrée en vigueur
 30.05.2006
 17.11.2006
 18.05.2010
+26.09.2010
 
 25.06.1994
 30.05.2006
 27.01.2007
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : dénomination du département (1/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (1)
 3. n.t. : 20 (note), 20/1-2
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+5. n.t. : 20/3
