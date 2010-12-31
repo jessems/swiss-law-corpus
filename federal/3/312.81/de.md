@@ -5,247 +5,146 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/702"
 title: "Verordnung vom 10. November 2004 über die verdeckte Ermittlung (VVE)"
 short: "VVE"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/702/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-702-20050101-de-pdf-a.pdf"
-format: "pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/702/20110101/de/xml/fedlex-data-admin-ch-eli-cc-2004-702-20110101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über die verdeckte Ermittlung
-
 312.81
+
+Verordnung <br>über die verdeckte Ermittlung
 
 (VVE)
-vom 10. November 2004 (Stand am 23. November 2004)
+
+vom 10. November 2004 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 9 Absatz 3 des Bundesgesetzes vom 20. Juni 20031
-über die verdeckte Ermittlung (Gesetz),
+
+gestützt auf Artikel 445 der Strafprozessordnung[^1] (StPO),[^2]
+
 verordnet:
 
-1. Abschnitt: Geltungsbereich
-Art. 1
-1 Diese Verordnung gilt für Strafverfahren des Bundes und der Kantone.
-2 Vorbehalten bleiben die Bestimmungen des 4. und 5. Abschnittes, die nur für
+# 1. Abschnitt:[^3] Gegenstand und Geltungsbereich
 
-Strafverfahren des Bundes gelten.
+###### Art. 1
 
-2. Abschnitt: Akten über den Einsatz
-Art. 2
-1 Die Akten über den Einsatz nach Artikel 9 Absatz 2 des Gesetzes sind so zu füh-
+<sup>1</sup> Diese Verordnung enthält die Ausführungsbestimmungen zur verdeckten Ermittlung nach den Artikeln 286–298 StPO.
 
-ren, dass sie jederzeit eine vollständige und genaue Übersicht über die Tätigkeit der
-verdeckten Ermittlerin oder des verdeckten Ermittlers ermöglichen.
-2 Die Akten enthalten insbesondere:
+<sup>2</sup> Die Bestimmungen des 4. und des 5. Abschnittes gelten nur für die Strafverfahren des Bundes.
 
-a.
+# 2. Abschnitt:[^4] Akten
 
-Ernennung, Legende, richterliche Genehmigung;
+###### Art. 2
 
-b.
+<sup>1</sup> Die Akten über den Einsatz nach Artikel 291 Absatz 2 Buchstabe c StPO sind getrennt von den Verfahrensakten so zu führen, dass sie jederzeit eine vollständige und genaue Übersicht über die Tätigkeit der verdeckten Ermittlerin oder des verdeckten Ermittlers ermöglichen. Sie werden bei der Polizei aufbewahrt.
 
-Instruktionen der Führungsperson;
+<sup>2</sup> Wurden verdeckte Ermittlerinnen oder verdeckte Ermittler mit einer Legende ausgestattet oder wurde ihnen Anonymität zugesichert, so sind diejenigen Akten gesondert von den Verfahrensakten aufzubewahren, die über ihre Legendierung oder ihre wahre Identität Auskunft geben könnten.
 
-c.
+<sup>3</sup> Die Berichte nach Artikel 291 Absatz 2 Buchstabe d StPO und das Protokoll über die Instruktionen nach Artikel 290 StPO gehören zu den Verfahrensakten.
 
-Einsatzberichte der verdeckten Ermittlerin oder des verdeckten Ermittlers;
+# 3. Abschnitt: Vorzeigegeld
 
-d.
+###### Art. 3 Antrag der Staatsanwaltschaft[^5]
 
-Protokolle und Aktennotizen von Sitzungen betreffend den Einsatz der verdeckten Ermittlerin oder des verdeckten Ermittlers;
+Der Antrag der Staatsanwaltschaft an das Bundesamt für Polizei nach Artikel 295 Absätze 1 und 2 StPO umfasst insbesondere folgende Punkte:[^6]
 
-e.
+- a. Darstellung des Sachverhalts;
+- b. gewünschter Geldbetrag und Stückelung;
+- c. verantwortlicher Sachbearbeiter;
+- d. Unterschrift der zeichnungsberechtigten Person.
 
-Journal des laufenden Einsatzes (Aufzeichnungen über Feststellungen,
-Erkenntnisse, eigene Beurteilungen, Kontakte).
+###### Art. 4[^7] Unterschriftenregelung
 
-AS 2004 4589
-1
-SR 312.8
+<sup>1</sup> Die Staatsanwaltschaft teilt die Namen der zeichnungsberechtigten Personen dem Bundesamt für Polizei mit.
 
-1
+<sup>2</sup> Fehlt eine vorgängige Mitteilung, so ist der Antrag von der Staatsanwältin oder dem Staatsanwalt zu unterzeichnen.
 
-312.81
+###### Art. 5 Währung und Betrag
 
-Bundesstrafprozess
+<sup>1</sup> Die Nationalbank stellt ausschliesslich Beträge in Schweizer Franken zur Verfügung. Die Rückgabe hat in gleicher Währung und im gleichen Betrag zu erfolgen.
 
-3. Abschnitt: Vorzeigegeld
-Art. 3
+<sup>2</sup> Bezieht die Staatsanwaltschaft das Geld über das Bundesamt für Polizei, so muss es in Schweizerfranken und im gleichen Betrag an das Bundesamt oder die Nationalbank zurückgegeben werden.[^8]
 
-Antrag der Kantone
+<sup>3</sup> Die Staatsanwaltschaft sorgt selber für den Geldwechsel in die von ihr benötigte Währung.[^9]
 
-Der Antrag der Kantone an das Bundesamt für Polizei nach Artikel 20 Absatz 2 des
-Gesetzes umfasst insbesondere folgende Punkte:
-a.
+###### Art. 6[^10] Kosten
 
-Darstellung des Sachverhalts;
+Die Kosten für die Präparierung des Geldes sowie weitere mit dem Bezug zusammenhängende Aufwendungen trägt die ersuchende Staatsanwaltschaft.
 
-b.
+# 4. Abschnitt: Arbeitsrechtliche Bestimmungen
 
-gewünschter Geldbetrag und Stückelung;
+###### Art. 7 Gegenstand und Geltungsbereich
 
-c.
+Auf das Arbeitsverhältnis der beim Bund angestellten verdeckten Ermittlerinnen und Ermittler und Führungspersonen ist Bundespersonalrecht anwendbar. Vorbehalten bleiben die Bestimmungen dieses Abschnitts.
 
-verantwortlicher Sachbearbeiter;
+###### Art. 8 Entschädigung von Mehrauslagen
 
-d.
+<sup>1</sup> Mehrauslagen der verdeckten Ermittlerinnen und Ermittler sowie der Führungspersonen, welche durch die im Bundespersonalrecht vorgesehenen Vergütungen nicht gedeckt sind, werden entschädigt, sofern sie für die Führung oder das rollenadäquate Verhalten der verdeckten Ermittlerinnen und Ermittler erforderlich sind.
 
-Unterschrift der zeichnungsberechtigten Person.
+<sup>2</sup> Die Mehrauslagen sind zu begründen und nach Möglichkeit zu belegen.
 
-Art. 4
+###### Art. 9 Leistungen bei Sachschaden
 
-Unterschriftenregelung
+Der Bund leistet Ersatz für Sachschäden, die verdeckte Ermittlerinnen und Ermittler sowie Führungspersonen im Zusammenhang mit ihrer beruflichen Tätigkeit ohne eigenes Verschulden erleiden.
 
-1 Das Polizeikommando teilt die Namen der zeichnungsberechtigten Personen dem
+###### Art. 10 Berufsunfälle
 
-Bundesamt für Polizei mit.
-2 Fehlt eine vorgängige Mitteilung, so ist der Antrag von der Kommandantin oder
+Als Berufsunfälle der verdeckten Ermittlerinnen und Ermittler und der Führungspersonen gelten auch Unfälle infolge einer wegen ihrer Funktion gegen sie gerichteten Handlung.
 
-vom Kommandanten zu unterzeichnen.
-Art. 5
+###### Art. 11 Schutz der wahren Identität
 
-Währung und Betrag
+Tritt der Arbeitgeber auf Grund einer erbrachten Leistung in die Rechte der verdeckten Ermittlerin oder des verdeckten Ermittlers oder ihrer Hinterbliebenen gegenüber Dritten ein, so hat er von der Geltendmachung des Schadens abzusehen, sofern:
 
-1 Die Nationalbank stellt ausschliesslich Beträge in Schweizer Franken zur Verfü-
+- a. die Geheimhaltung der wahren Identität der verdeckten Ermittlerin oder des verdeckten Ermittlers nicht gewährleistet werden könnte; und
+- b. die verdeckte Ermittlerin oder der verdeckte Ermittler oder deren Angehörigen damit einer ernsthaften Gefahr für Leib und Leben ausgesetzt würden.
 
-gung. Die Rückgabe hat in gleicher Währung und im gleichen Betrag zu erfolgen.
-2 Beziehen die Kantone das Geld über das Bundesamt für Polizei, so muss es in
+###### Art. 12[^11] Weitere Leistungen
 
-Schweizer Franken und im gleichen Betrag an das Bundesamt oder die Nationalbank
-zurückgegeben werden.
-3 Die Polizeikorps sorgen selber für den Geldwechsel in die von ihnen benötigte
+<sup>1</sup> Sind während oder nach Beendigung des Einsatzes Massnahmen zum Schutz von Leib und Leben der verdeckten Ermittlerinnen und Ermittler, der Führungspersonen oder ihrer Angehörigen unerlässlich, so erbringt das Bundesamt für Polizei angemessene Leistungen oder übernimmt die Kosten ganz oder teilweise.
 
-Währung.
-Art. 6
+<sup>2</sup> Hat die anspruchsberechtigte Person die Gefährdung an Leib und Leben durch absichtliches oder grob fahrlässiges Fehlverhalten herbeigeführt oder erhöht, so kann das Bundesamt für Polizei seine Leistungen angemessen kürzen oder ganz verweigern.
 
-Kosten
+<sup>3</sup> Die Kostenübernahme ist grundsätzlich nur möglich für Massnahmen, denen das Bundesamt für Polizei vorgängig zugestimmt hat. Besteht dringender Handlungsbedarf, so kann auf eine vorgängige Zustimmung verzichtet werden.
 
-Die Kosten für die Präparierung des Geldes sowie weitere mit dem Bezug zusammenhängende Aufwendungen trägt das ersuchende Polizeikorps.
+# 5. Abschnitt: Angestellte eines anderen Polizeikorps des In- oder Auslandes
 
-4. Abschnitt: Arbeitsrechtliche Bestimmungen
-Art. 7
+###### Art. 13 Abschluss eines Vertrages
 
-Gegenstand und Geltungsbereich
+<sup>1</sup> Für den Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers eines anderen schweizerischen oder ausländischen Polizeikorps gemäss Artikel 287 StPO schliesst das Bundesamt für Polizei einen öffentlich-rechtlichen Vertrag mit der zuständigen Stelle des In- oder Auslandes ab.[^12]
 
-Auf das Arbeitsverhältnis der beim Bund angestellten verdeckten Ermittlerinnen und
-Ermittler und Führungspersonen ist Bundespersonalrecht anwendbar. Vorbehalten
-bleiben die Bestimmungen dieses Abschnitts.
+<sup>2</sup> Dieser Vertrag untersteht dem schweizerischen Recht. Vorbehalten bleiben Vereinbarungen mit einer Dienststelle des Auslands gestützt auf einen Staatsvertrag.
 
-2
+<sup>3</sup> …[^13]
 
-Verdeckte Ermittlung - V
+###### Art. 14 Angestellte eines ausländischen Polizeikorps
 
-Art. 8
+<sup>1</sup>
 
-312.81
+Im Rahmen der Versicherungspolitik des Bundes kann das Bundesamt für Polizei für verdeckte Ermittlerinnen oder Ermittler eines Polizeikorps des Auslandes im Einzelfall insbesondere folgende Versicherungen abschliessen:[^14]
 
-Entschädigung von Mehrauslagen
+- a. für das Unfallrisiko, wenn die eingesetzte Person gemäss anwendbarem Recht nicht oder nicht genügend versichert ist;
+- b. für das Risiko eines Schadens, den die eingesetzte Person im Zusammenhang mit der Durchführung ihres dienstlichen Auftrags verursacht.
 
-1 Mehrauslagen der verdeckten Ermittlerinnen und Ermittler sowie der Führungsper-
+<sup>2</sup> Das Bundesamt für Polizei kann die Kosten für den Abschluss einer Krankenversicherung übernehmen, wenn nach anwendbarem Recht die eingesetzte Person der Versicherungspflicht in der Schweiz untersteht.[^15]
 
-sonen, welche durch die im Bundespersonalrecht vorgesehenen Vergütungen nicht
-gedeckt sind, werden entschädigt, sofern sie für die Führung oder das rollenadäquate
-Verhalten der verdeckten Ermittlerinnen und Ermittler erforderlich sind.
-2 Die Mehrauslagen sind zu begründen und nach Möglichkeit zu belegen.
+# 6. Abschnitt: Inkrafttreten
 
-Art. 9
+###### Art. 15
 
-Leistungen bei Sachschaden
-
-Der Bund leistet Ersatz für Sachschäden, die verdeckte Ermittlerinnen und Ermittler
-sowie Führungspersonen im Zusammenhang mit ihrer beruflichen Tätigkeit ohne
-eigenes Verschulden erleiden.
-Art. 10
-
-Berufsunfälle
-
-Als Berufsunfälle der verdeckten Ermittlerinnen und Ermittler und der Führungspersonen gelten auch Unfälle infolge einer wegen ihrer Funktion gegen sie gerichteten
-Handlung.
-Art. 11
-
-Schutz der wahren Identität
-
-Tritt der Arbeitgeber auf Grund einer erbrachten Leistung in die Rechte der verdeckten Ermittlerin oder des verdeckten Ermittlers oder ihrer Hinterbliebenen gegenüber
-Dritten ein, so hat er von der Geltendmachung des Schadens abzusehen, sofern:
-a.
-
-die Geheimhaltung der wahren Identität der verdeckten Ermittlerin oder des
-verdeckten Ermittlers nicht gewährleistet werden könnte; und
-
-b.
-
-die verdeckte Ermittlerin oder der verdeckte Ermittler oder deren Angehörigen damit einer ernsthaften Gefahr für Leib und Leben ausgesetzt würden.
-
-Art. 12
-
-Weitere Leistungen
-
-1 Sind während oder nach Beendigung des Einsatzes Massnahmen zum Schutz von
-
-Leib und Leben der verdeckten Ermittlerinnen und Ermittler, der Führungspersonen
-oder ihrer Angehörigen unerlässlich, so erbringt die zuständige Polizeibehörde
-angemessene Leistungen oder übernimmt die Kosten ganz oder teilweise.
-2 Sofern die Gefährdung an Leib und Leben durch absichtliches oder grob fahrlässi-
-
-ges Fehlverhalten der anspruchsberechtigten Person herbeigeführt oder erhöht worden ist, kann die zuständige Polizeibehörde ihre Leistungen angemessen kürzen oder
-ganz verweigern.
-3 Die Kostenübernahme ist grundsätzlich nur möglich für Massnahmen, denen die
-
-zuständige Polizeibehörde vorgängig zugestimmt hat. Besteht dringender Handlungsbedarf kann auf eine vorgängige Zustimmung verzichtet werden.
-
-3
-
-312.81
-
-Bundesstrafprozess
-
-5. Abschnitt:
-Angestellte eines anderen Polizeikorps des In- oder Auslandes
-Art. 13
-
-Abschluss eines Vertrages
-
-1 Für den Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers eines
-
-anderen Polizeikorps des In- oder Auslandes gemäss Artikel 15 des Gesetzes wird
-ein öffentlichrechtlicher Vertrag mit der zuständigen Stelle des In- oder Auslandes
-geschlossen.
-2 Dieser Vertrag untersteht dem schweizerischen Recht. Vorbehalten bleiben Ver-
-
-einbarungen mit einer Dienststelle des Auslands gestützt auf einen Staatsvertrag.
-3 Zum Abschluss des Vertrages sind befugt:
-
-a.
-
-das Bundesamt für Polizei;
-
-b.
-
-in Militärstrafverfahren: das Oberauditorat.
-
-Art. 14
-
-Angestellte eines ausländischen Polizeikorps
-
-1 Im Rahmen der Versicherungspolitik des Bundes kann die zuständige Polizei-
-
-behörde für verdeckte Ermittlerinnen oder Ermittler eines Polizeikorps des Auslandes im Einzelfall insbesondere folgende Versicherungen abschliessen:
-a.
-
-für das Unfallrisiko, wenn die eingesetzte Person gemäss anwendbarem
-Recht nicht oder nicht genügend versichert ist;
-
-b.
-
-für das Risiko eines Schadens, den die eingesetzte Person im Zusammenhang mit der Durchführung ihres dienstlichen Auftrags verursacht.
-
-2 Die zuständige Polizeibehörde kann die Kosten für den Abschluss einer Kranken-
-
-versicherung übernehmen, wenn nach anwendbarem Recht die eingesetzte Person
-der Versicherungspflicht in der Schweiz untersteht.
-
-6. Abschnitt: Inkrafttreten
-Art. 15
 Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
-4
+[^1]: SR 312.0
+[^2]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^3]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^4]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^5]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^6]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^7]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^8]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^9]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^10]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^11]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^12]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^13]: Aufgehoben durch Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, mit Wirkung seit 1. Jan. 2011 (AS 2010 5999).
+[^14]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
+[^15]: Fassung gemäss Ziff. II 2 der V vom 3. Dez. 2010 über die Anpassung des Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 5999).
