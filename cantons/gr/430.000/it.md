@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.000"
 title: "Gesetz über die Berufsbildung und weiterführende Bildungsangebote"
 lang: "it"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/46766/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46772/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8788"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ scuola universitaria.
 2) Pagina 1937
 3) PGC 2006/2007, 981
 
-1.1.2009
+1.1.2011
 
 1
 
@@ -121,7 +121,7 @@ competenza diversa. Per le scuole sovvenzionate l'organo competente
 della scuola emana un regolamento scolastico e disciplinare.
 1
 
-1.1.2009
+1.1.2011
 
 L sulla formazione professionale e sulle offerte di formazione continua
 
@@ -174,7 +174,7 @@ Il Dipartimento nomina la Commissione della formazione professionale, Commission
 le commissioni d'esame, nonché altre commissioni necessarie e stabilisce i
 loro compiti.
 
-1.1.2009
+1.1.2011
 
 3
 
@@ -246,7 +246,7 @@ di base.
 Il Governo può obbligare i comuni politici a gestire e mantenere scuole
 professionali di base o singoli cicli di studio.
 
-1.1.2009
+1.1.2011
 
 L sulla formazione professionale e sulle offerte di formazione continua
 
@@ -308,7 +308,7 @@ Le organizzazioni del mondo del lavoro offrono corsi interaziendali e Corsi
 corsi di formazione equivalenti organizzati fuori sede. L'Ufficio sostiene interaziendali
 le organizzazioni nell'adempimento di questo compito e provvede affinché
 
-1.1.2009
+1.1.2011
 
 5
 
@@ -374,7 +374,7 @@ Il Cantone promuove un'offerta di formazione continua decentrale adeguata alle e
 Il Dipartimento decide quali offerte di formazione continua il Cantone
 gestisce direttamente o sostiene tramite contributi. Vengono sostenute tramite contributi offerte di particolare interesse pubblico e che non potreb-
 
-1.1.2009
+1.1.2011
 
 L sulla formazione professionale e sulle offerte di formazione continua
 
@@ -426,7 +426,7 @@ cato si delinea uno squilibrio per la formazione professionale di base.
 Il Governo può promuovere tramite contributi altri provvedimenti e progetti nell'interesse della formazione professionale. Tra questi rientrano in
 particolare
 
-1.1.2009
+1.1.2011
 
 7
 
@@ -500,7 +500,7 @@ spese e sui ricavi computabili, sui contratti quadro e annuali, sul resoconto, s
 valutazione della sostanza, sull'utilizzazione di eventuali eccedenze dei
 ricavi, nonché sul versamento di pagamenti parziali o di anticipi.
 
-1.1.2009
+1.1.2011
 
 L sulla formazione professionale e sulle offerte di formazione continua
 
@@ -558,7 +558,7 @@ Il Cantone si fa carico delle spese che risultano da accordi di diritto Assunzio
 spese da parte del
 amministrativo dopo deduzione di eventuali contributi comunali.
 Cantone
-1.1.2009
+1.1.2011
 
 9
 
@@ -625,7 +625,7 @@ I contributi del Cantone a nuove costruzioni, trasformazioni, ampliamenti, risan
 presente legge ammontano al massimo all'80 percento delle spese
 1
 
-1.1.2009
+1.1.2011
 
 L sulla formazione professionale e sulle offerte di formazione continua
 
@@ -679,7 +679,7 @@ l'affitto dei locali.
 La totalità delle spese delle procedure di qualificazione per candidati di
 scuole private non sovvenzionate vengono fatturate alla scuola.
 
-1.1.2009
+1.1.2011
 
 11
 
@@ -719,10 +719,11 @@ impugnate entro dieci giorni tramite ricorso amministrativo al
 Dipartimento.
 3
 Le decisioni di offerenti con mandato cantonale possono essere impugnate dinanzi al Dipartimento tramite ricorso amministrativo.
-Art. 51
+Art. 51 3)
 Contravvenzioni alle prescrizioni della legge federale sulla formazione
-professionale 3) vengono punite dal Dipartimento. La procedura si conforma alle disposizioni della legge sulla giustizia penale 4) concernenti la
-procedura penale dinanzi ad autorità amministrative.
+professionale 4) vengono punite dal Dipartimento. La procedura si
+conforma alle disposizioni concernenti la procedura penale dinanzi ad
+autorità amministrative.
 Art. 52
 1
 Il Dipartimento può revocare l'autorizzazione all'insegnamento e annotare la revoca nel diploma di insegnante, se manca l'idoneità all'insegnamento. In caso di sostanziali modifiche della situazione, il Dipartimento
@@ -731,22 +732,24 @@ insegnante senza annotazione.
 2
 Il Dipartimento può rendere note alle autorità scolastiche cantonali di
 assunzione la revoca e la nuova concessione dell'autorizzazione
-all'insegnamento e le notifica all'ufficio incaricato della gestione di una
 1) CSC 170.420
 2) Testo giusta art. 19bis n. 4 della legge sulle scuole medie, CSC 425.000, entrato
 
 in vigore il 1° settembre 2008
-3) RS 412.10
-4) CSC 350.000
+3) Testo giusta numero 6 dell'appendice LACPP, FUC 2010, 2463; entrato in
+
+vigore il 1° gennaio 2011
+4) RS 412.10
 
 12
 
-1.1.2009
+1.1.2011
 
 L sulla formazione professionale e sulle offerte di formazione continua
 
 430.000
 
+all'insegnamento e le notifica all'ufficio incaricato della gestione di una
 lista nazionale degli insegnanti ai quali è stata ritirata l'autorizzazione
 all'insegnamento.
 
@@ -784,20 +787,21 @@ Abrogato
 Art. 55
 1
 Riconoscimenti cantonali di formazioni e di diplomi scolastici e Diritto transitorio
-professionali, nonché riconoscimenti dal punto di vista del diritto a contributi secondo il diritto previgente rimangono validi anche dopo l'entrata in
-vigore della presente legge.
+professionali, nonché riconoscimenti dal punto di vista del diritto a contri-
+
 1) AGS 1982, 966 e modifiche secondo indice AGS
 
-1.1.2009
+1.1.2011
 
 13
 
 430.000
 
 L sulla formazione professionale e sulle offerte di formazione continua
-Per le procedure pendenti al momento dell'entrata in vigore della presente legge vengono applicate le disposizioni della presente legge.
-
+buti secondo il diritto previgente rimangono validi anche dopo l'entrata in
+vigore della presente legge.
 2
+Per le procedure pendenti al momento dell'entrata in vigore della presente legge vengono applicate le disposizioni della presente legge.
 
 Referendum,
 entrata in vigore
@@ -812,4 +816,4 @@ Il Governo stabilisce la data dell'entrata in vigore della presente legge 1).
 
 14
 
-1.1.2009
+1.1.2011
