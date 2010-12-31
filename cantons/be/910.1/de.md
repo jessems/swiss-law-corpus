@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101300/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -235,7 +235,7 @@ die Zinsvergütungen aus dem Vermögen und
 
 f
 
->sonstige Einnahmen der Tierseuchenpolizei.
+sonstige Einnahmen der Tierseuchenpolizei.
 
 3 Der Regierungsrat regelt die Höhe der Beiträge und Einlagen durch Verordnung. Die Einlagen dürfen
 
@@ -246,9 +246,11 @@ Tierschutz
 2 Die Dachorganisation der bernischen Tierschutzorganisationen ist befugt, gegen Verfügungen und
 
 Entscheide im Bereich des Tierschutzes Beschwerde zu führen.
-3 Im Strafverfahren stehen ihr die Rechte gemäss Artikel 47 Absatz 2 Ziffer 1 des Gesetzes vom 15. März
+3 Der Regierungsrat bezeichnet eine Organisation oder eine Person, der in Strafverfahren betreffend
 
-1995 über das Strafverfahren [BSG 321.1] zu.
+Tierschutzdelikte als Behörde im Sinne von Artikel 104 Absatz 2 der Schweizerischen
+Strafprozessordnung vom 5. Oktober 2007 (StPO) [SR 312.0; BBl 2007 6977] volle Parteirechte zukommen.
+[Fassung vom 11. 6. 2009]
 4 Die Rechte gemäss Absatz 2 und 3 stehen ihr nicht zu, soweit es um Tierversuche geht.
 5 Der Regierungsrat wählt je eine Kommission für Tierschutz und für Tierversuche. Er regelt deren
 
@@ -301,7 +303,6 @@ Emissionen aus der Landwirtschaft treffen oder unterstützen.
 2 Er kann Massnahmen für eine umweltgerechte Lagerung und Verwendung des Hofdüngers fördern.
 
 Art. 20
-
 Naturnahe Bewirtschaftungsmethoden
 Der Kanton fördert naturnahe Bewirtschaftungsweisen wie den integrierten und den biologischen
 Landbau.
@@ -353,8 +354,8 @@ Auftrag der Zentren
 2 Sie erbringen bei Bedarf Leistungsangebote gemäss der Berufsbildungsgesetzgebung.
 
 Art. 27a und 28
-... [Aufgehoben am 14. 6. 2005]
 
+... [Aufgehoben am 14. 6. 2005]
 Art. 29
 Zusammenarbeit
 1 Der Regierungsrat ist befugt, für die landwirtschaftliche Beratung mit anderen Kantonen, Institutionen
@@ -418,8 +419,8 @@ Massnahmen, die den Erwerb eines landwirtschaftlichen Gewerbes nach langjährige
 die Aufnahme der landwirtschaftlichen Erwerbstätigkeit erleichtern.
 
 Art. 33
-2. Bodenverbesserungen
 
+2. Bodenverbesserungen
 1 Landwirtschaftliche Bodenverbesserungen sind Massnahmen oder Werke, die bezwecken,
 
 a
@@ -492,6 +493,7 @@ verbundenen Kosten nicht übersteigen. In Härtefällen dürfen höhere Beiträg
 4 Starthilfebeiträge für die Förderung innovativer Projekte dürfen 50 Prozent der anrechenbaren Kosten
 
 nicht übersteigen.
+
 5 Bei Darlehen ist eine Tilgungsdauer von höchstens 20 Jahren vorzusehen.
 
 Art. 39
@@ -551,10 +553,10 @@ der für die Ausrichtung der Direktzahlungen erforderlichen Erhebungsdaten mitzu
 notwendigen Angaben und Daten kostenlos beizubringen.
 Art. 45
 Beizug Dritter
+
 1 Der Regierungsrat kann geeigneten Dritten durch Verordnung Vollzugsaufgaben im Bereich des
 
 Landwirtschaftsrechts übertragen.
-
 2 Er kann der Bernischen Stiftung für Agrarkredite (BAK) den Vollzug der
 
 Strukturverbesserungsmassnahmen sowie der sozialen Begleitmassnahme übertragen.
@@ -617,6 +619,7 @@ und Kosten.
 Art. 51
 Ausführungsbestimmungen und ergänzendes Recht
 1 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsvorschriften.
+
 2 Er kann durch Verordnung ergänzende Vorschriften erlassen betreffend [Fassung vom 14. 6. 2005]
 
 a
@@ -684,8 +687,8 @@ Folgende Erlasse werden aufgehoben:
 2. Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge,
 3. Einführungsgesetz vom 8. Dezember 1963 zum Bundesgesetz über Investitionskredite und
 Betriebshilfe in der Landwirtschaft,
-4. Gesetz vom 20. Januar 1994 über die Tierseuchenkasse,
 
+4. Gesetz vom 20. Januar 1994 über die Tierseuchenkasse,
 5. Viehversicherungsgesetz vom 5. Februar 1974,
 6. Dekret über den Naturschadenfonds,
 7. Dekret vom 14. September 1989 über Beiträge für die Umstellung auf biologischen Landbau,
@@ -718,3 +721,6 @@ BAG 01–43, in Kraft am 1. 8. 2001
 2006
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97),[BAG 10–5], in Kraft am 1. 1. 2011
