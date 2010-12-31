@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.211"
 title: "Vollzugsverordnung zum Steuergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83306/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16868"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Selbstständig besteuerte Personengemeinschaften haben gegenüber der Veranlagun
 handlungsfähigen Gesellschafter bzw. Erben zugestellt wurden.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 1
 
@@ -175,7 +175,7 @@ Buchstabe b StG)
 Mehrkosten für Verpflegung können nach den für die direkte Bundessteuer
 massgebenden Pauschalansätzen abgezogen werden:
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 3
 
@@ -289,7 +289,7 @@ Der prozentuale Umfang von Beteiligungsrechten gemäss § 36 Abs. 3 StG
 berechnet sich nach den Ausführungsvorschriften des Bundessteuerrechts.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 5
 
@@ -398,7 +398,7 @@ und 85 StG);
 d) Umstrukturierungen sowie Ersatzbeschaffungen von Beteiligungen (§§ 67
 und 68 Abs. 1a StG).
 § 31 15
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 7
 
@@ -506,7 +506,7 @@ der grösste Teil der steuerbaren Werte befand. Im Übrigen erlässt die kantona
 Steuerverwaltung die notwendigen Weisungen.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 9
 
@@ -627,7 +627,7 @@ die Folgen der Unterlassung eine eingeschriebene Mahnung. Die Mahnfrist ist
 nicht erstreckbar.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 11
 
@@ -732,17 +732,17 @@ Bundesgesetzes über die direkte Bundessteuer.27
 1
 
 V. Steuerstrafrecht
-§ 59
+§ 59 28
 
 1. Beurteilung durch das Verwaltungsgericht (§§ 216 ff. StG)
 
 Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im
-Hinblick auf die Anforderungen von § 74 der Strafprozessordnung.28 Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
+Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozessordnung.29 Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
 2
 Die angeklagte Person hat ihre Beweisanträge innert zehn Tagen seit Aufforderung durch das Verwaltungsgericht zu stellen und zu begründen.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 13
 
@@ -760,7 +760,7 @@ eines Anklagerückzugs innert der Frist zur Anklageergänzung nach § 59 Abs. 1
 eingestellt oder wird die Busse auf Grund eines innert derselben Frist gestellten
 Antrages der Steuerverwaltung herabgesetzt, wird hiefür keine Parteientschädigung ausgerichtet.
 3
-Im Übrigen findet § 74 Abs. 1 der Verordnung über die Verwaltungsrechtspflege29 sinngemäss Anwendung.
+Im Übrigen findet § 74 Abs. 1 der Verordnung über die Verwaltungsrechtspflege30 sinngemäss Anwendung.
 1
 
 § 61
@@ -768,10 +768,10 @@ Im Übrigen findet § 74 Abs. 1 der Verordnung über die Verwaltungsrechtspflege
 3. Revisionsverfahren
 
 Ein rechtskräftig erledigtes Steuerstrafverfahren betreffend Verfahrenspflichtverletzung oder Steuerhinterziehung kann in sinngemässer Anwendung der §§ 61 ff.
-der Verordnung über die Verwaltungsrechtspflege30 in Revision gezogen werden.
+der Verordnung über die Verwaltungsrechtspflege31 in Revision gezogen werden.
 Das weitere Verfahren richtet sich nach den Bestimmungen über das
 Steuerstrafverfahren.
-§ 62 31
+§ 62 32
 
 4. Vertretung bei Steuervergehen und weiteren Delikten
 
@@ -788,7 +788,7 @@ Ende gehende Steuerperiode. Veranlagungen bis und mit Steuerjahr 2000 werden nac
 2
 Ausschliesslich neues Recht gilt hinsichtlich Organisation der kantonalen Steuerkommission (§ 33), Steuerausweis (§ 35), Akteneinsicht (§ 38) und Haftungsverfügungen (§ 56).
 
-§ 64 32
+§ 64 33
 § 65
 
 c) Strafuntersuchungen
@@ -804,7 +804,7 @@ Auf Strafuntersuchungen, die nach dem 31. Dezember 2000 eingeleitet werden, ist 
 14
 
 172.211
-§ 65a 33
+§ 65a 34
 
 d) Teilrevision 2006
 
@@ -824,7 +824,7 @@ nach bisherigem Recht.
 § 53 Abs. 2 findet Anwendung für den Versand von Veranlagungsverfügungen
 ab dem 1. Januar 2008.
 
-§ 65b 34
+§ 65b 35
 
 e) Teilrevision 2009
 
@@ -840,12 +840,12 @@ Die übrigen Bestimmungen finden periodenunabhängig ab sofort Anwendung.
 
 2. Inkrafttreten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.35
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.36
 Auf den gleichen Zeitpunkt werden aufgehoben:
-a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;36
-b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979;37
+a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;37
+b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979;38
 c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom
-23. April 1958.38
+23. April 1958.39
 1
 2
 
@@ -858,7 +858,8 @@ aufgenommen.
 
 1
 GS 20-77 mit Änderungen vom 16. Dezember 2003 (GS 20-478), vom 21. Dezember 2004
-(GS 20-637), vom 21. November 2006 (GS 21-97) und vom 15. Dezember 2009 (GS 22-85a).
+(GS 20-637), vom 21. November 2006 (GS 21-97), vom 15. Dezember 2009 (GS 22-85a) und
+vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131i).
 2
 SRSZ 172.200.
 3
@@ -871,17 +872,17 @@ SR 642.123.
 Überschrift in der Fassung vom 21. November 2006.
 7
 Bst. e neu eingefügt am 21. November 2006 und Bst. f am 15. Dezember 2009.
-8
-SR 642.118.3.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 15
 
 172.211
-9
+8
 
+SR 642.118.3.
 Fassung vom 21. November 2006; bisherige Abs. 2 und 3 aufgehoben.
+10
 Fassung vom 21. November 2006; Abs. 2 neu.
 11
 Abs. 2 in der Fassung vom 15. Dezember 2009; Abs. 3 aufgehoben.
@@ -919,29 +920,31 @@ SR 642.113.
 27
 SR 642.11.
 28
-SRSZ 233.110.
+Abs. 1 in der Fassung vom 7. Dezember 2010.
 29
-SRSZ 234.110.
+SR 312.
 30
 SRSZ 234.110.
 31
-Fassung vom 15. Dezember 2009.
+SRSZ 234.110.
 32
-Aufgehoben am 15. Dezember 2009.
+Fassung vom 15. Dezember 2009.
 33
-Neu eingefügt am 21. November 2006.
+Aufgehoben am 15. Dezember 2009.
 34
-Neu eingefügt am 15. Dezember 2009.
+Neu eingefügt am 21. November 2006.
 35
-Änderungen vom 16. Dezember 2003 sind am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar
-2007 (Abl 2006 2047) und vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933) in
-Kraft getreten.
+Neu eingefügt am 15. Dezember 2009.
 36
-GS 17-281.
+Änderungen vom 16. Dezember 2003 sind am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar
+2007 (Abl 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933) und vom
+7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
 37
-GS 17-132.
+GS 17-281.
 38
+GS 17-132.
+39
 GS 14-117.
-10
+9
 
 16
