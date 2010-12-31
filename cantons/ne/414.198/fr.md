@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.198"
 title: "Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de caviste"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/56210/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10581"
 format: "pdf"
 ---
@@ -20,11 +20,12 @@ de fin d'apprentissage de la profession de caviste
 
 Etat au
 er
-1 mars 2008
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
-vu la loi fédérale sur l'agriculture, du 29 avril 19982);
+2)
+vu la loi fédérale sur l'agriculture, du 29 avril 1998 ;
 vu l'ordonnance fédérale sur la formation professionnelle agricole, du 13
 décembre 19933);
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19814);
@@ -65,10 +66,11 @@ Pour le titulaire du certificat fédéral de capacité de tonnelier, la durée d
 l’apprentissage complémentaire est d’un an et demi. Pour le titulaire d’un
 certificat fédéral de capacité d’une autre profession, le service de la formation
 professionnelle peut, sur préavis du service de la viticulture et de la
-commission, et en tenant compte des aptitudes de l’apprenti, réduire la période
-de l’apprentissage.
+commission, et en tenant compte des aptitudes de l’apprenti, réduire la
+période de l’apprentissage.
+o
 
-FO 1999 No 30
+FO 1999 N 30
 1)
 RS 412.10
 2)
@@ -151,7 +153,6 @@ L’exploitation d’apprentissage doit être principalement vinicole. Elle doit
 des conditions d’entretien et de prévention des accidents satisfaisantes et être
 structurée, équipée et dirigée de telle façon que l’apprenti puisse acquérir le
 degré de formation requis par le programme d’apprentissage.
-
 6)
 
 2
@@ -206,10 +207,12 @@ notamment, aux cours pour maîtres d'apprentissage.
 Les autres obligations du maître d'apprentissage sont consignées dans le
 contrat d'apprentissage.
 Devoirs de
+l’apprenti et de
+son représentant
+légal
+
 Art. 9 1L'apprenti est tenu de faire tout son possible pour assurer le succès
-l’apprenti et de son
 de l'apprentissage.
-représentant légal
 2
 
 Il doit notamment:
@@ -229,13 +232,14 @@ e) se présenter à l'examen de fin d'apprentissage.
 
 Les autres obligations de l'apprenti sont consignées dans le contrat
 d'apprentissage.
+
+3
+
+414.198
 4
 
 Le représentant légal de l'apprenti soutient le maître d'apprentissage dans sa
 tâche et favorise la bonne entente entre celui-ci et l'apprenti.
-3
-
-414.198
 Maladie et
 accidents
 
@@ -266,9 +270,9 @@ du contrat et le service de la viticulture en conserve un dans ses dossiers. Un
 Programme
 d'apprentissage
 
-Art. 12 Le programme d'apprentissage est décrit dans des directives édictées
-par le service de la formation professionnelle, sur préavis du service de la
-viticulture et de la commission.
+Art. 12 Le programme d'apprentissage est décrit dans des directives
+édictées par le service de la formation professionnelle, sur préavis du service
+de la viticulture et de la commission.
 
 ll. Examen de fin d'apprentissage
 But
@@ -279,8 +283,11 @@ de la formation sont atteints.
 Compétences et
 organisation
 
-Art. 14 1L'examen est organisé d'entente avec l'école qui a organisé les cours
-professionnels.
+Art. 14 L'examen est organisé d'entente avec l'école qui a organisé les
+cours professionnels.
+
+1
+
 2
 
 Il a lieu à l'école professionnelle ou dans un établissement approprié. Le
@@ -296,8 +303,8 @@ d'examen ne peut être exigée de l'apprenti.
 
 Est en outre admis à se présenter à l'examen le candidat qui, sans avoir
 accompli l'apprentissage régulier de la profession, l'a exercée pendant au
-moins quatre ans et demi et prouve avoir suivi l'enseignement professionnel ou
-acquis les connaissances professionnelles d'une autre manière.
+moins quatre ans et demi et prouve avoir suivi l'enseignement professionnel
+ou acquis les connaissances professionnelles d'une autre manière.
 Experts
 
 Art. 16 1Les experts neuchâtelois désignés par la commission participent aux
@@ -306,19 +313,17 @@ examens de l'école.
 
 Ils sont tenus de suivre les cours d'experts organisés à leur attention.
 
+4
+
+414.198
 3
 
 Ni les proches parents d'un apprenti, ni le maître d'apprentissage ne peuvent
 fonctionner comme experts.
-
-4
-
-414.198
 4
 
 Deux experts au moins procèdent à l'appréciation des travaux exécutés, ainsi
 qu'aux interrogations orales.
-
 Durée de l’examen Art. 17
 
 L’examen dure environ trois jours, soit:
@@ -334,8 +339,9 @@ un demi-jour
 un jour.
 
 Art. 18 1L’examen a pour but non seulement de vérifier le savoir de l’apprenti,
-mais aussi de contrôler sa conception des problèmes de vinification, sa volonté
-de travailler correctement en respectant les règles économiques et légales.
+mais aussi de contrôler sa conception des problèmes de vinification, sa
+volonté de travailler correctement en respectant les règles économiques et
+légales.
 2
 
 Le programme d’examen est annexé aux directives mentionnées à l'article 12
@@ -398,15 +404,18 @@ c) moyenne de la branche "culture générale".
 La note finale de chaque branche d'examen s'obtient en calculant la moyenne
 des notes finales des disciplines d'examens; elle est arrondie à la décimale
 près.
-Réussite de
-l’examen
 
-Art. 21 1L’examen est réussi lorsque les trois conditions cumulatives
-suivantes sont réunies:
-a) la note globale est égale ou supérieure à 4.0;
 5
 
 414.198
+Réussite de
+l’examen
+
+1
+
+Art. 21 L’examen est réussi lorsque les trois conditions cumulatives
+suivantes sont réunies:
+a) la note globale est égale ou supérieure à 4.0;
 b) la note attribuée aux travaux pratiques est égale ou supérieure à 4.0;
 c) la note attribuée au cahier d’exploitation est égale ou supérieure à 4.0.
 2
@@ -448,7 +457,7 @@ lll. Dispositions finales
 Recours
 
 Art. 248) Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours au département, puis auprès du Tribunal administratif,
+faire l'objet d'un recours au département, puis auprès du Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives, du 27
 juin 19799).
 
@@ -470,7 +479,9 @@ neuchâteloise.
 7)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 9)
 RSN 152.130
 10)
