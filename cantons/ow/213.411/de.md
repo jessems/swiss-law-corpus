@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.411"
 title: "Stichwortverzeichnis der Dienstbarkeiten, Grundlasten, Vormerkungen und Anmerkungen mit Erläuterungen"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/68537/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/68542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13370"
 format: "pdf"
 ---
@@ -13,14 +13,12 @@ format: "pdf"
 Stichwortverzeichnis
 der Dienstbarkeiten, Grundlasten, Vormerkungen
 und Anmerkungen mit Erläuterungen
-vom 9. Dezember 19861
-
+vom 9. Dezember 1986 1
 Der Regierungsrat des Kantons Obwalden
 erlässt,
-gestützt auf Artikel 17 der Verordnung über das Grundbuch vom 29. Februar
-19802,
+gestützt auf Artikel 17 der Verordnung über das Grundbuch vom
+29. Februar 1980 2,
 als Anleitung für die Grundbuchführung 3:
-
 Inhalt
 1.
 2.
@@ -56,9 +54,27 @@ Allgemeine Bestimmungen
 1.1
 
 Nach Art. 35 Abs. 2 der Verordnung des Bundesrates betreffend
-das Grundbuch (GBV) vom 22. Februar 19104 erfolgen die Eintragungen der Dienstbarkeiten und Grundlasten im Grundbuch
-durch ein den Inhalt des Rechtes kurz umschreibendes Stichwort.
 
+1
+
+2
+3
+
+ABl 1987, 141; geändert durch die Ausführungsbestimmungen über die Bereinigung
+des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
+2007 (OGS 2007, 26 und 35), und die Ausführungsbestimmungen über die
+Anpassung des Verordnungsrechts des Regierungsrats an die Justizreform im
+Bereich der Zivil- und Strafrechtspflege (Ausführungsbestimmungen zur
+Justizreform) vom 6. Dezember 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 86)
+GDB 213.41
+Den Notaren soll diese Anleitung als Arbeitshilfe für das Abfassen von öffentlichen
+Urkunden und Verträgen dienen
+
+ABl 1987, 141
+
+213.411
+das Grundbuch (GBV) vom 22. Februar 1910 4 erfolgen die Eintragungen der Dienstbarkeiten und Grundlasten im Grundbuch
+durch ein den Inhalt des Rechtes kurz umschreibendes Stichwort.
 1.2
 
 Der Wahl des Stichwortes ist besondere Sorgfalt zu widmen, weil
@@ -81,11 +97,6 @@ verwenden. Der Hinweis «nördlich», «südlich», «westlich»,
 Recht, das nur zu gewissen Zeiten ausgeübt werden darf oder für
 bestimmte Zwecke oder sonstwie eingeschränkt wird, ist als
 beschränktes Recht einzutragen (z.B. beschr. Fusswegrecht).
-
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
-
-213.411
 
 1.4
 
@@ -111,11 +122,17 @@ begründet und eingetragen, doch können sie auch auf bestimmte
 Dauer begründet und eingetragen werden. Die Befristung ist beim
 Eintrag anzugeben (z.B. Baurecht ..., bis 31.12.2036). Mit dem
 Ablauf der Frist erlischt die Dienstbarkeit und der Eintrag ist auf
+
+4
+
+2
+
+GBV: SR 211.432.1
+
 Anmeldung des dienstbarkeitsbelasteten Eigentümers hin im
 Grundbuch zu löschen.
 Eine Löschung «von Amtes wegen» durch den Grundbuchverwalter darf nur dann erfolgen, wenn dies bei der Dienstbarkeitserrichtung von den Vertragsparteien ausdrücklich vereinbart
 worden ist.
-
 1.7
 
 Die Grundbuchanmeldung bei vertraglicher Übertragung (Abtretung) von übertragbaren Personaldienstbarkeiten durch den bisherigen Berechtigten auf einen Dritten (neuen Berechtigten) mit
@@ -123,7 +140,7 @@ Eintragung desselben bedarf stets der Zustimmung des Grundeigentümers.
 
 2
 
-Dienstbarkeiten (Art. 730 bis 781 ZGB5)
+Dienstbarkeiten (Art. 730 bis 781 ZGB 5)
 
 2.1
 
@@ -149,24 +166,28 @@ Jahre (Art. 779 l ZGB).
 2.1.3
 
 Rechtsgeschäfte über die Aufhebung oder Abänderung von gesetzlichen Eigentumsbeschränkungen (z.B. Näherbaurecht, Grenzbaurecht) bedürfen zu ihrer Gültigkeit der öffentlichen Beurkundung
-(Art. 680 Abs. 2 ZGB), ebenso die schenkungsweise (unentgeltliche) Einräumung von Dienstbarkeiten (Art. 243 Abs. 2 OR6).
+(Art. 680 Abs. 2 ZGB), ebenso die schenkungsweise (unentgeltliche) Einräumung von Dienstbarkeiten (Art. 243 Abs. 2 OR 6).
 Bei der Errichtung von Eigentümerdienstbarkeiten aller Art (Art. 733
 ZGB) genügt einfache Schriftlichkeit (Art. 20 Abs. 1 GBV).
 
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
 2.1.4
+5
+6
+
+Dienstbarkeiten nach Art. 781 ZGB können zugunsten einer be-
+
+ZGB: SR 210
+OR: SR 220
+3
 
 213.411
-
-Dienstbarkeiten nach Art. 781 ZGB können zugunsten einer bestimmten Person oder Gemeinschaft an Grundstücken bestellt werden, wenn diese in bestimmter Hinsicht jemandem zum Gebrauch
+stimmten Person oder Gemeinschaft an Grundstücken bestellt werden, wenn diese in bestimmter Hinsicht jemandem zum Gebrauch
 dienen können.
 Sie können auf unbestimmte Zeit und als übertragbar bestellt werden, wenn sie inhaltlich beschränkt sind und dem Grundeigentümer
 (Dienstbarkeitsbelasteten) wesentliche Gebrauchs- und Nutzungsrechte belassen. Verleihen solche Rechte aber dem Berechtigten
 umfassende Befugnisse, sodass dem Grundeigentümer nur das
 nackte Eigentum bleibt, so müssen sie in ihrer zeitlichen Dauer
 beschränkt werden (maximal 100 Jahre analog zu Art. 749 ZGB).
-
 2.2
 
 Bauverhältnisse
@@ -212,6 +233,8 @@ Recht, näher zu bauen. Unterschreitung des gesetzlichen Grenzabstandes (Art. 68
 Grenzabstandserweiterung, Bauabstandserweiterung
 Recht auf einen grösseren Abstand als den gesetzlichen. Verpflichtung, für eine Baute einen grösseren als den gesetzlichen Grenzoder Bauabstand einzuhalten.
 
+4
+
 2.2.8
 
 Bauverbot
@@ -232,8 +255,6 @@ Aussichtsrecht
 Der Belastete darf nur so bauen oder das Grundstück bepflanzen,
 dass dem Berechtigten der Ausblick auf einen bestimmten Landschaftsabschnitt nicht beeinträchtigt wird (z.B. Blick auf See).
 
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
 2.3
 
 Wege, Strassen, Plätze
@@ -241,9 +262,6 @@ Wege, Strassen, Plätze
 2.3.1
 
 Fusswegrecht, Fahrwegrecht
-
-213.411
-
 Recht zu gehen bzw. zu fahren. Das Fahrwegrecht schliesst das
 Fusswegrecht ein, nicht aber umgekehrt. Ebenfalls ist das Parkierungsrecht im Fahrwegrecht nicht eingeschlossen. Das kurze
 Anhalten zum Güter- und Personenumschlag ist jedoch im Fahrwegrecht enthalten. Es empfiehlt sich, dies im Errichtungsvertrag
@@ -255,15 +273,18 @@ speziell in Abweisung von Art. 741 ZGB geregelt wird, kommt der
 Zusatz betreffend Unterhalt zum Stichwort hinzu, da die Unterhaltspflicht eine Leistung bildet, die mit der Dienstbarkeit nebensächlich
 verbunden ist (Art. 730 Abs. 2 ZGB). Z.B.: Fahrwegrecht mit
 speziell geregeltem Unterhalt.
+
 2.3.2
 
 Öffentliches Fusswegrecht, öffentliches Fahrwegrecht
 Es handelt sich um Wege oder Strassen auf einem belasteten
 Grundstück, die von jedermann benutzt werden dürfen (Popularservitut, Gemeindedienstbarkeit im Sinne von Art. 781 ZGB).
-Das Publikum oder die Öffentlichkeit ist wegberechtigt. Die Anmeldung zum Grundbucheintrag hat mit Zustimmung des Grundeigentümers zu erfolgen. Ist über die Unterhaltspflicht nichts
+Das Publikum oder die Öffentlichkeit ist wegberechtigt. Die An5
+
+213.411
+meldung zum Grundbucheintrag hat mit Zustimmung des Grundeigentümers zu erfolgen. Ist über die Unterhaltspflicht nichts
 anderes vereinbart, so ist das dienstbarkeitsberechtigte Gemeinwesen allein als Werkeigentümer unterhaltspflichtig (Art. 741 ZGB;
 vgl. auch Art. 58 OR).
-
 2.3.3
 
 Beschränktes Fusswegrecht, beschränktes Fahrwegrecht
@@ -286,7 +307,7 @@ Fahrzeug-Kehrrecht.
 Winterwegrecht
 Winterwege stehen, Sonderrechte vorbehalten, während der
 Monate Dezember, Januar und Februar offen (Art. 110 EG zum
-ZGB7).
+ZGB 7).
 
 2.3.7
 
@@ -305,11 +326,7 @@ Recht zum Reisten oder Schleifen von Holz, meistens aus Waldungen durch bestehen
 zum nachherigen Abtransport (vgl. Art. 695 und 740 ZGB, Art. 110
 EG zum ZGB).
 
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
 2.3.10
-
-213.411
 
 Parkierungsrecht
 Recht, eine bestimmte Fläche eines Grundstückes als Abstellplatz
@@ -322,6 +339,12 @@ Grundstückfläche betroffen ist.
 Ablagerungsrecht
 Recht zur Ablagerung von Kies, Holz, Steinen usw. auf einem
 fremden Grundstück.
+
+7
+
+6
+
+EG zum ZGB: GDB 210.1
 
 2.3.12
 
@@ -382,6 +405,9 @@ Drainagedurchleitungsrecht
 2.4.7
 
 Dolenbenutzungsrecht
+7
+
+213.411
 
 2.4.8
 
@@ -396,11 +422,6 @@ Kabeldurchleitungsrecht
 Elektr. Freileitungsrecht
 Die Leitung besteht noch nicht, das Durchleitungsrecht soll aber
 gesichert werden.
-
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
-
-213.411
 
 2.4.11
 
@@ -446,6 +467,8 @@ waschen usw.
 
 2.5.4
 
+8
+
 Viehtränkerecht
 
 2.5.5
@@ -455,7 +478,7 @@ Privates Wasserrecht, im Unterschied zur Wasserrechtskonzession
 (vgl. Art. 8 und 23 GBV).
 Bezüglich Wasserrechtsverleihungen siehe Art. 56 SchlT ZGB und
 Art. 59 BG über die Nutzbarmachung der Wasserkräfte vom
-22. Dezember 19168 (selbständige und dauernde Rechte).
+22. Dezember 1916 8 (selbständige und dauernde Rechte).
 
 2.5.6
 
@@ -492,12 +515,6 @@ Gewässern
 Personaldienstbarkeit nach Art. 745 ff. ZGB. Unübertragbares und
 unvererbliches Recht auf den vollen Genuss eines Grundstückes.
 Für Dauer und Dienstbarkeitsberechtigte siehe Art. 749 ZGB.
-
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
-
-213.411
-
 Der Berechtigte ist unselbständiger Besitzer (Art. 920 ZGB). Er
 kann die Rechtsobjekte während der Nutzniessungsdauer
 weitervermieten oder weiterverpachten.
@@ -515,6 +532,14 @@ Wohnrecht
 Personaldienstbarkeit nach Art. 776 ff. ZGB.
 Unübertragbares und unvererbliches Recht, ein Haus oder einen
 Hausteil mit oder ohne Ausschluss des Eigentümers zu bewohnen.
+
+8
+
+SR 721.80
+9
+
+213.411
+
 Das Recht gilt nur für den Eigengebrauch im Sinne von Art. 777
 ZGB. Keine Vermietung an Dritte.
 Form der Errichtung: öffentliche Beurkundung.
@@ -541,7 +566,6 @@ Kleine Nebenleistungen, wie unentgeltliche Abgabe von Obst,
 Milch, Holz usw. an die Wohnrechtsnehmer können im Rahmen
 des Wohnrechtsvertrages in der Form der öffentlichen Beurkundung ohne die zusätzlichen Erfordernisse der öffentlichen Beurkundung des Erbvertrags vereinbart werden, haben jedoch keine
 dingliche Wirkung.
-
 2.6.4
 
 Kellerbenutzungsrecht, Kellermitbenützungsrecht
@@ -559,13 +583,11 @@ Gartenbenutzungsrecht, Gartenmitbenützungsrecht
 Nutzungsrecht
 (Grünstreifen u.a.)
 Recht zur Benützung von Grundstücksteilflächen zu Lasten Dritter
+
+10
+
 (z.B. Grünstreifen, Trottoir, Garagevorplatz usw.). Als Personaloder Grunddienstbarkeit bestellbar (vgl. auch 2.3.12).
-
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
 2.6.8
-
-213.411
 
 Benutzungsvorschrift
 Spezielle Benutzungsvorschrift für bestimmte Räume oder Flächen,
@@ -616,6 +638,9 @@ Auf dem belasteten Grundstück darf keine Wirtschaft, kein lärmendes oder übel
 betrieben werden.
 Ein Konkurrenzverbot als solches kann nicht als Dienstbarkeit
 eingetragen werden.
+11
+
+213.411
 
 2.7.2
 
@@ -642,11 +667,7 @@ Beschränkungen unterstellt sein, z.B. Duldung übermässiger
 Immissionen für den Betrieb einer Schweinemästerei.
 Form der Errichtung: öffentliche Beurkundung.
 
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
 2.7.5
-
-213.411
 
 Düngverbot
 Spezielles Immissionsverbot (z.B. in der Nähe von Quellen).
@@ -674,11 +695,11 @@ Bepflanzungsverbot, Bepflanzungsvorschrift
 Benützungsbeschränkung, Nutzungsbeschränkung
 Z.B. Ablagerungsverbot für Baumaterialien.
 
+12
+
 3
 
 Grundlasten
-
-(Art. 782 ff. ZGB)
 
 3.1
 
@@ -688,13 +709,15 @@ Vorbemerkung
 
 Durch die Grundlast wird ein Grundstück mit der dinglichen Verpflichtung belastet, dass der jeweilige Eigentümer einem Berechtigten bestimmte Leistungen erbringt. Berechtigter kann eine Person
 oder Gemeinschaft (Personalgrundlast) oder der jeweilige Eigentümer eines andern Grundstückes (Realgrundlast) sein.
+
+(Art. 782 ff. ZGB)
+
 Die Realgrundlasten werden im Grundbuchblatt des berechtigten
 Grundstückes unter «Anmerkungen» eingetragen (Art. 39 und 82
 GBV).
 Im Grundbuchblatt des belasteten Grundstückes werden die
 Grundlasten unter «Dienstbarkeiten und Grundlasten» eingetragen
 (sowohl die Real- wie auch die Personal-Grundlast).
-
 3.1.2
 
 Die Begründung bedarf eines öffentlich beurkundeten Vertrages
@@ -724,14 +747,11 @@ Bei der Personalgrundlast muss sich die Leistung immer aus der
 wirtschaftlichen Natur des belasteten Grundstücks ergeben, z.B.
 Lieferung von Holz aus einem Wald, von Milch, Abgabe von Wasser, von Lehm. Bei der Realgrundlast kann die Leistung ausserdem
 für die wirtschaftlichen Bedürfnisse des berechtigten Grundstücks
-
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
-
-213.411
-
 bestimmt sein, z.B. Leistung von Arbeit, Geld oder Material zum
 Unterhalt eines Weges, einer Brücke, einer Leitung, Kanalisation
+13
+
+213.411
 oder zur Erstellung einer Strasse. Leistungen, die nur persönlichen
 Verhältnissen oder Bedürfnissen dienen, können nicht Gegenstand
 einer Grundlast sein.
@@ -798,6 +818,8 @@ Recht, ein Grundstück zu einem bestimmten Preis zu kaufen oder
 zurückzukaufen.
 Form der Errichtung: öffentliche Beurkundung. Siehe auch 4.3.
 
+14
+
 4.3
 
 Vorkaufsrecht
@@ -809,17 +831,14 @@ Kaufrecht, Rückkaufsrecht und Vorkaufsrecht können als Personaloder Realrechte
 werden auf dem berechtigten Grundstück angemerkt.
 Maximale Vormerkungsdauer (Vormerkungsschutz): 10 Jahre.
 Dieser Maximalfrist von 10 Jahren unterliegen nicht die Vormerkungen betreffend:
-- Vorkaufs- und Einspracherecht
+- Vorkaufs- und
 (Art. 712c ZGB),
+
+Einspracherecht
 
 der
 
 Stockwerkeigentümer
-
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
-
-213.411
 
 - Aufhebung oder Abänderung des Miteigentümervorkaufsrechtes
 oder des Vorkaufsrechts beim Baurecht (Art. 682 Abs.3 ZGB).
@@ -837,7 +856,7 @@ Bei Schenkungen (Art. 959 ZGB und 247 OR).
 4.6
 
 Gewinnanteilsrecht
-Nach Art. 53 BGBB9. 10
+Nach Art. 53 BGBB 9. 10
 
 4.7
 
@@ -851,6 +870,16 @@ Vereinbarungen über das Nachrücken von Grundpfandgläubigern
 mit Vormerkung nach Art. 814 Abs. 3 ZGB, z.B. Nachrückungsrecht
 zG lit. F (zugunsten Pfandrecht lit. F).
 Form der Errichtung: öffentliche Beurkundung.
+
+9
+10
+
+SR 211.412.11
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 3.)
+15
+
+213.411
 
 4.9
 
@@ -868,8 +897,9 @@ Vorläufige Eintragungen nach Art. 961 ZGB; z.B.:
 
 Verfügungsbeschränkung
 Verfügungsbeschränkungen nach Art. 960 ZGB. In Klammer kann
-die Art der Beschränkung angezeigt werden, wie Pfändung, Konkurs, Pfandverwertung, Arrest, Nachlassstundung usw.; dazu
-gehören auch solche nach kantonalem Zivilprozessrecht.
+die Art der Beschränkung angezeigt werden, wie Pfändung,
+Konkurs, Pfandverwertung, Arrest, Nachlassstundung usw.; dazu
+gehören auch solche nach Zivilprozessrecht. 11
 
 5
 
@@ -898,16 +928,20 @@ Wertangaben (mindestens Gesamtwert) als integrierender
 Bestandteil beizulegen (Art. 644, 645 und 946 ZGB, Art. 78 GBV).
 Bezüglich der Art von Zugehör vgl. Art. 645 ZGB.
 
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
 5.4
 
-213.411
-
 Öffentlich-rechtliche Eigentumsbeschränkung
-Z.B. Baubewilligung: Auflagen lt. Beleg. Art. 24 Abs. 4 Wohnbauund Eigentumsförderungsgesetz vom 4. Oktober 197411; Denkmalschutz, Baulinienplan (Art. 32 Abs. 3 Verordnung zum Baugesetz
-vom 7. Juli 199412). 13
+Z.B. Baubewilligung: Auflagen lt. Beleg. Art. 24 Abs. 4 Wohnbauund Eigentumsförderungsgesetz vom 4. Oktober 1974 12; Denkmalschutz, Baulinienplan (Art. 32 Abs. 3 Verordnung zum Baugesetz
 
+11
+12
+
+16
+
+Geändert durch AB zur Justizreform vom 6. Dezember 2010
+SR 843
+
+vom 7. Juli 1994 13). 14
 5.5
 
 Reglement der Stockwerkeigentümergemeinschaft
@@ -946,13 +980,30 @@ Bodenverbesserung
 (20 Jahre), z.B. landwirtschaftliche Hochbaute, Stallsanierung,
 Flurstrasse Hofzufahrt, Zweckentfremdungsverbot, Rückerstattungspflicht für Beiträge.
 (Vgl. Art. 93 ff. Bundesgesetz über die Landwirtschaft vom 29. April
-199814). 15
+1998 15). 16
 
 5.11
 
 Vorpachtrecht der Nachkommen
 Art. 5 Abs. 2 Bundesgesetz über die landwirtschaftliche Pacht
-(LPG) vom 4. Oktober 198516.
+(LPG) vom 4. Oktober 1985 17.
+
+13
+14
+15
+16
+17
+
+GDB 710.11
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 3.)
+SR 910.1
+Geändert durch die Ausführungsbestimmungen über die Bereinigung des
+Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 3.)
+SR 221.213.2
+17
+
+213.411
 
 5.12
 
@@ -962,7 +1013,7 @@ Vermessungspunkt. Das Zugangsrecht für die Wartung ist inbegriffen.
 5.13
 
 Auflagen gemäss BewG vom 16. Dezember 1983
-Auflagen gemäss Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 16. Dezember 198317.
+Auflagen gemäss Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland vom 16. Dezember 1983 18.
 
 5.14
 
@@ -978,50 +1029,8 @@ Quartierplanvorschriften
 Nachzahlungspflicht
 Z.B. zugunsten öffentlich-rechtlicher Körperschaften wie Korporationen usw. bei Veräusserung des Grundstückes an einen Nichtbürger.
 
-Stichwortverzeichnis der Dienstbarkeiten, Grundlasten,
-Vormerkungen und Anmerkungen mit Erläuterungen
+18
 
-1
+18
 
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-
-213.411
-
-ABl 1987, 141; geändert durch die Ausführungsbestimmungen über die Bereinigung
-des Verordnungsrechts des Regierungsrats vom 1. Mai 2007, in Kraft seit 1. August
-2007 (ABl 2007, 810 und 1003)
-GDB 213.41
-Den Notaren soll diese Anleitung als Arbeitshilfe für das Abfassen von öffentlichen
-Urkunden und Verträgen dienen
-GBV: SR 211.432.1
-ZGB: SR 210
-OR: SR 220
-EG zum ZGB: GDB 210.1
-SR 721.80
-SR 211.412.11
-Geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 3.)
-SR 843
-GDB 710.11
-Geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 3.)
-SR 910.1
-Geändert durch die Ausführungsbestimmungen über die Bereinigung des
-Verordnungsrechts des Regierungsrats (Ziff. II., Ausführungsbestimmungen, 3.)
-SR 221.213.2
 SR 211.412.41
