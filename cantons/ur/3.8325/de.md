@@ -1,98 +1,62 @@
 ---
 jurisdiction: "UR"
 number: "3.8325"
-title: "REGLEMENT zur Umsetzung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
+title: "Reglement zur Umsetzung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/90304/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.8325/versions/442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18192"
-format: "pdf"
+format: "lexwork"
 ---
 
 3.8325
-REGLEMENT
-zur Umsetzung des Bundesgesetzes über Massnahmen zur Wahrung
-der inneren Sicherheit und des Konkordats über Massnahmen gegen
-Gewalt anlässlich von Sportveranstaltungen
-(vom 9. März 2010 1 ; Stand am 1. April 2010)
+
+Reglement<br>zur Umsetzung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+
+Vom 09.03.2010 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf das Bundesgesetz vom 21. März 1997 über Massnahmen zur
-Wahrung der inneren Sicherheit (BWIS) 2 , das Konkordat vom 15. November
-2007 über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen 3 und auf Artikel 94 Absatz 1 der Kantonsverfassung 4 ,
+
+gestützt auf das Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS, SR 120), das Konkordat vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (RB 3.8319) und auf Artikel 94 Absatz 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-Artikel 1
 
-Gegenstand
+###### Artikel 1 Gegenstand
 
-Dieses Reglement vollzieht das Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit und das Konkordat über Massnahmen gegen
-Gewalt anlässlich von Sportveranstaltungen.
-Artikel 2
+<sup>1</sup> Dieses Reglement vollzieht das Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit und das Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen.
 
-Zuständige kantonale Behörde
+###### Artikel 2 Zuständige kantonale Behörde
 
-Das Amt für Kantonspolizei ist die zuständige kantonale Behörde im Sinne
-des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt anlässlich von
-Sportveranstaltungen.
-Artikel 3
+<sup>1</sup> Das Amt für Kantonspolizei ist die zuständige kantonale Behörde im Sinne des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen.
 
-Gerichtliche Überprüfung des Polizeigewahrsams
+###### Artikel 3 Gerichtliche Überprüfung des Polizeigewahrsams
 
-1 Die betroffene Person kann die Rechtmässigkeit des Polizeigewahrsams
+<sup>1</sup> Die betroffene Person kann die Rechtmässigkeit des Polizeigewahrsams beim Zwangsmassnahmengericht nach Artikel 19e, für Jugendliche nach Artikel 19f des Gesetzes über die Organisation der richterlichen Behörden (RB 2.3221) anfechten.
 
-beim Haftrichter nach Artikel 117, für Jugendliche nach Artikel 272 der
-Strafprozessordnung 5 anfechten.
-2 Die Vorschriften der Strafprozessordnung 6 über die gerichtliche Überprüfung der Untersuchungshaft sind sinngemäss anzuwenden.
+<sup>2</sup> Die Vorschriften der Strafprozessordnung über die gerichtliche Überprüfung der Untersuchungshaft sind sinngemäss anzuwenden.
 
-___________
-1
+###### Artikel 4 Gerichtliche Überprüfung des Polizeigewahrsams
 
-AB vom 26. März 2010
-SR 120
-RB 3.8319
-4
-RB 1.1101
-5
-RB 3.9222
-6
-RB 3.9222
-2
-3
+<sup>1</sup> Soweit nicht die Bestimmungen der Strafprozessordnung anzuwenden sind, richtet sich das Verfahren zum Vollzug des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen nach der Verordnung über die Verwaltungsrechtspflege(RB 2.2345).
 
-1
+###### Artikel 5 Aufhebung bisherigen Rechts
 
-3.8325
-Artikel 4
+<sup>1</sup> Das Reglement vom 23. Januar 2007 zur Umsetzung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit wird aufgehoben.
 
-Gerichtliche Überprüfung des Polizeigewahrsams
+###### Artikel 6 Inkrafttreten
 
-Soweit nicht die Bestimmungen der Strafprozessordnung 7 anzuwenden
-sind, richtet sich das Verfahren zum Vollzug des Bundesgesetzes über
-Massnahmen zur Wahrung der inneren Sicherheit und des Konkordats über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen nach der
-Verordnung über die Verwaltungsrechtspflege 8 .
-Artikel 5
+<sup>1</sup> Dieses Reglement tritt am 1. April 2010 in Kraft.
 
-Aufhebung bisherigen Rechts
+AB 26.03.2010
 
-Das Reglement vom 23. Januar 2007 zur Umsetzung des Bundesgesetzes
-über Massnahmen zur Wahrung der inneren Sicherheit 9 wird aufgehoben.
-Artikel 6
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 09.03.2010 | 01.01.2011 | Erlass | Erstfassung | AB 26.03.2010 |
 
-Dieses Reglement tritt am 1. April 2010 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Isidor Baumann
-Der Kanzleidirektor: Dr. Peter Huber
+# Änderungstabelle - Nach Artikel
 
-___________
-7
-8
-9
-
-RB 3.9222
-RB 2.2345
-RB 3.8325
-
-2
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.03.2010 | 01.01.2011 | Erstfassung | AB 26.03.2010 |
