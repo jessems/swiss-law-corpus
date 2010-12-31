@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.12"
 title: "Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/171634/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31054"
 format: "pdf"
 ---
@@ -55,9 +55,9 @@ pour la délivrance des autorisations citées à l'article 2. Ces émoluments fi
 Art. 7 Mesures, sanctions et voie de recours
 1 Les autorités visées à l'article 1 sont compétentes pour prendre les mesures prévues à l'article 42 de la loi sur les produits chimiques.
 2 Le pharmacien cantonal est l'autorité compétente pour prendre les sanctions prévues à l'article 11 de l'ordonnance.
-3 Les décisions prises par les autorités en application du présent règlement ainsi que les refus d'autorisations mentionnées à l'article 2 peuvent faire l'objet d'un recours auprès du
-Tribunal administratif. Le recours est régi par les articles 56A et suivants de la loi sur l'organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure administrative, du
-12 septembre 1985.
+3 Les décisions prises par les autorités en application du présent règlement ainsi que les refus d'autorisations mentionnées à l'article 2 peuvent faire l'objet d'un recours auprès de la
+chambre administrative de la Cour de justice(3). Le recours est régi par l’article 132 de la loi sur l'organisation judiciaire, du 26 septembre 2010 (3), et par la loi sur la procédure
+administrative, du 12 septembre 1985.
 
 Chapitre II Dispositions finales et transitoires
 Art. 8 Clause abrogatoire
@@ -77,16 +77,19 @@ Date d'adoption
 
 Entrée en vigueur
 
-27.06.200757
+27.06.2007
 
 05.07.2007
 
 16.01.2008
 11.11.2008
+01.01.2011
 
 01.01.2008
 11.11.2008
+01.01.2011
 
 Modifications :
 1. n.t. : 1/3
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1, 2/2a, 2/2b, 2/3, 3/2, 5)
+3. n.t. : rectification selon 7C/1, B 2 05 (7/3)
