@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.1"
 title: "Gesetz über die Jugendhilfe"
 lang: "de"
-version: "2009-08-17"
-source: "https://www.lexfind.ch/tolv/128488/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22899"
 format: "pdf"
 ---
@@ -33,12 +33,13 @@ die Errichtung und den Weiterbestand der notwendigen Einrichtungen.
 § 3. Behörden und Institutionen des Staates, der Bezirke und der ZusammenGemeinden im Dienst der Jugend und der Familie sind zur Zusammen- arbeit
 arbeit verpflichtet. Sie können die Erfüllung der Aufgaben andern, insbesondere privaten Organisationen überlassen.
 § 3 a.16 1 Der Regierungsrat kann zur Beschaffung von Entschei- Versuche
-dungsgrundlagen für die Weiterentwicklung der Familien-, Kinderund Jugendhilfe Versuche anordnen.
+dungsgrundlagen für die Weiterentwicklung der Familien-, Kinder- und
+Jugendhilfe Versuche anordnen.
 2 Im Rahmen der Versuche kann von der ordentlichen Gesetzgebung
 abgewichen werden, soweit der Grundanspruch auf Hilfeleistung
 gewährleistet bleibt. Die Versuche werden befristet und evaluiert.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 1
 
@@ -64,17 +65,17 @@ g.
 
 § 4. 1 Das Jugendamt ist die Zentralstelle für die Jugendhilfe.
 2 Das Jugendamt
-unterstützt und koordiniert die Bestrebungen in der Hilfe an Kinder und Jugendliche sowie an ihre Familien;
-übt in Verbindung mit den Bezirksjugendkommissionen die Aufsicht über die Bezirksjugendsekretariate aus;
+unterstützt und koordiniert die Bestrebungen in der Hilfe an Kinder und Jugendliche sowie an ihre Familien,
+übt in Verbindung mit den Bezirksjugendkommissionen die Aufsicht über die Bezirksjugendsekretariate aus,
 fördert die Fortbildung des in den Bezirksjugendsekretariaten
-tätigen Personals;
+tätigen Personals,
 berät Behörden sowie öffentliche und private Organisationen der
-Jugend- und Familienhilfe in fachlicher Hinsicht und erlässt Richtlinien für die Erfüllung der Aufgaben der Jugend- und Familienhilfe;
+Jugend- und Familienhilfe in fachlicher Hinsicht und erlässt Richtlinien für die Erfüllung der Aufgaben der Jugend- und Familienhilfe,
 sichert im Sinne von Art. 317 ZGB5 die Zusammenarbeit auf dem
 Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts
-sowie der übrigen Jugendhilfe;
+sowie der übrigen Jugendhilfe,
 erfüllt die Aufgaben nach besondern Bestimmungen im Bereich
-der Berufsbildung, der ausserfamiliären Unterbringung von Kindern und Jugendlichen sowie der Jugendstrafrechtspflege;
+der Berufsbildung, der ausserfamiliären Unterbringung von Kindern und Jugendlichen sowie der Jugendstrafrechtspflege,
 erfüllt weitere Aufgaben im Bereich der Jugendhilfe.
 
 II. Bezirksjugendkommissionen
@@ -107,10 +108,10 @@ Jugendhilfegesetz
 2
 
 Die Bezirksjugendkommission
-a. legt die Aufgaben des Bezirksjugendsekretariats fest;
-b. übt die Aufsicht über das Bezirksjugendsekretariat aus;
-c. kann im Einverständnis mit der zuständigen Direktion6 Zweigstellen eröffnen;
-d. gewährleistet die Zusammenarbeit zwischen dem Bezirksjugendsekretariat und Organisationen sowie Behörden in den Gemeinden und im Bezirk und führt periodisch Zusammenkünfte mit Vertretern der Gemeinden über Fach- und Finanzfragen durch;
+a. legt die Aufgaben des Bezirksjugendsekretariats fest,
+b. übt die Aufsicht über das Bezirksjugendsekretariat aus,
+c. kann im Einverständnis mit der zuständigen Direktion6 Zweigstellen eröffnen,
+d. gewährleistet die Zusammenarbeit zwischen dem Bezirksjugendsekretariat und Organisationen sowie Behörden in den Gemeinden und im Bezirk und führt periodisch Zusammenkünfte mit Vertretern der Gemeinden über Fach- und Finanzfragen durch,
 e. kann weitere Aufgaben im Bereich der Jugendhilfe erfüllen.
 § 8. Die Aufteilung der Kosten der Bezirksjugendkommissionen Finanzierung
 richtet sich nach § 14.
@@ -122,23 +123,21 @@ Organisation
 dem Bezirksjugendsekretariat eines angrenzenden Bezirks anschliessen.
 § 10. 1 Das Personal der Bezirksjugendsekretariate wird im Ein- Personal
 verständnis mit der zuständigen Direktion6 im Rahmen der durch den
-Regierungsrat bewilligten Stellenpläne durch die Bezirksjugendkommission angestellt. Sie kann damit eines ihrer Organe oder den
-Bezirksjugendsekretär betrauen.
+Regierungsrat bewilligten Stellenpläne durch die Bezirksjugendkommission angestellt. Sie kann damit eines ihrer Organe oder den Bezirksjugendsekretär betrauen.
 2 Das Arbeitsverhältnis des Personals ist öffentlichrechtlich.14 Die
 Bestimmungen für das Staatspersonal sind sinngemäss anwendbar.
 3 Das Personal ist zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein schützenswertes
 öffentliches oder privates Interesse besteht. Diese Pflicht bleibt nach
-Auflösung des Arbeitsverhältnisses bestehen. Die Bezirksjugendkommission oder das von ihr als zuständig bezeichnete Organ kann im
-Einzelfall von der Schweigepflicht entbinden.
-§ 11. 1 Das Bezirksjugendsekretariat ist im Bezirk das ausführen- Allgemeine
-de Organ für die Erfüllung der generellen und der individuellen Hilfe Aufgaben
-an Kinder und Jugendliche sowie an ihre Familien.
+Auflösung des Arbeitsverhältnisses bestehen. Die Bezirksjugendkommission oder das von ihr als zuständig bezeichnete Organ kann im Einzelfall von der Schweigepflicht entbinden.
+§ 11. 1 Das Bezirksjugendsekretariat ist im Bezirk das ausführende Allgemeine
+Organ für die Erfüllung der generellen und der individuellen Hilfe an Aufgaben
+Kinder und Jugendliche sowie an ihre Familien.
 2 Das Bezirksjugendsekretariat
-a. leistet auf Ersuchen Beratung und Hilfe im Einzelfall;
+a. leistet auf Ersuchen Beratung und Hilfe im Einzelfall,
 b. übernimmt im Auftrag von Behörden die Betreuung von Kindern
-und Jugendlichen;
+und Jugendlichen,
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 3
 
@@ -147,24 +146,24 @@ und Jugendlichen;
 Jugendhilfegesetz
 
 c. unterstützt vorbeugende Massnahmen und fördert Selbsthilfe und
-private Initiative;
+private Initiative,
 d. informiert und berät Behörden und Privatpersonen in allen Fragen
-der Jugend- und Familienhilfe;
+der Jugend- und Familienhilfe,
 e. erfüllt weitere ihm übertragene Aufgaben.
 Zusätzliche
 Aufgaben
 
 § 12. Der Regierungsrat kann dem Bezirksjugendsekretariat
 schulische, ärztliche und weitere öffentliche oder private gemeinnützige Einrichtungen im Dienst der Jugend und der Familie angliedern.
-Der Anschluss kann von einem angemessenen finanziellen Beitrag abhängig gemacht werden.
+Der Anschluss kann von einem angemessenen finanziellen Beitrag
+abhängig gemacht werden.
 
 Erwachsenenhilfe
 
 § 13. 1 Dem Bezirksjugendsekretariat können aus wichtigen Gründen durch Vereinbarung zwischen der Bezirksjugendkommission und
 der betroffenen Gemeinde zu deren Lasten Aufgaben der persönlichen Hilfe an Erwachsene gemäss Sozialhilfegesetz3 übertragen werden. Dadurch darf die Erfüllung der Aufgaben der Jugendhilfe nicht
 beeinträchtigt werden.
-2 Die Vereinbarung bedarf der Zustimmung der zuständigen
-Direktion6.
+2 Die Vereinbarung bedarf der Zustimmung der zuständigen Direktion6.
 
 Finanzierung
 
@@ -180,10 +179,12 @@ Massnahmen
 
 § 15. Die Gemeinden ergänzen bei gemeindespezifischen Anliegen das Hilfeangebot des Bezirksjugendsekretariats.
 
-Jugendschutz
+Familienergänzende
+Betreuung
 
-§ 16. Die Gemeinden können Einrichtungen und Veranstaltungen für Kinder und Jugendliche, welche die Jugend ernsthaft gefährden, verbieten, bei Einrichtungen und Veranstaltungen für Erwachsene den Zutritt für Kinder und Jugendliche untersagen oder den
-Trägern und Veranstaltern Auflagen erteilen.
+§ 15 a.19 1 Die Gemeinden sorgen für ein bedarfsgerechtes Angebot an familienergänzender Betreuung von Kindern im Vorschulalter.
+2 Die Finanzierung der Betreuungsangebote erfolgt durch Elternbeiträge und Beiträge der Gemeinden.
+3 Die Gemeinden können bei der Festlegung der Gebühren die wirtschaftliche Leistungsfähigkeit der Eltern berücksichtigen. Die Gebühren dürfen höchstens kostendeckend sein.
 
 4
 
@@ -191,6 +192,10 @@ Jugendhilfegesetz
 
 852.1
 
+§ 16. Die Gemeinden können Einrichtungen und Veranstaltun- Jugendschutz
+gen für Kinder und Jugendliche, welche die Jugend ernsthaft gefährden, verbieten, bei Einrichtungen und Veranstaltungen für Erwachsene
+den Zutritt für Kinder und Jugendliche untersagen oder den Trägern
+und Veranstaltern Auflagen erteilen.
 § 17. Eine Gemeinde kann die Aufgaben eines Bezirksjugend- Besorgung der
 sekretariats mit Bewilligung des Regierungsrates selbst besorgen, wenn Aufgaben eines
 sie in der Lage ist, einen umfassenden Dienst zur Erfüllung der Auf- Bezirksjugendsekretariats
@@ -217,7 +222,7 @@ einer zürcherischen Gemeinde zivilrechtlichen Wohnsitz hat.
 4 Lebt der Pflichtige mit dem andern Elternteil oder mit dem Kind
 im gleichen Haushalt, werden die Unterhaltsbeiträge nicht bevorschusst.
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 5
 
@@ -278,11 +283,11 @@ Jugendhilfegesetz
 Vorausa. die Erwerbstätigkeit beim allein erziehenden Elternteil ein halbes setzungen
 Arbeitspensum nicht übersteigt oder bei zusammenlebenden Eltern
 mindestens ein volles Arbeitspensum und höchstens eineinhalb
-Arbeitspensen beträgt;
+Arbeitspensen beträgt,
 b. die Betreuung durch Dritte gesamthaft 21/2 Tage in der Woche nicht
-übersteigt;
+übersteigt,
 c. der antragstellende Elternteil seit mindestens einem Jahr in einer
-zürcherischen Gemeinde Wohnsitz hat;
+zürcherischen Gemeinde Wohnsitz hat,
 d. durch Verordnung bestimmte Einkommens- und Vermögensgrenzen nicht überschritten werden.
 § 26 c.12 1 Die Beiträge entsprechen der Differenz zwischen Le- Umfang
 bensbedarf und anrechenbarem Einkommen. Sie betragen pro Monat und Dauer
@@ -310,7 +315,7 @@ Verhalten des Empfängers, werden die Beiträge samt Zins von jährlich
 mit Busse bis zu Fr. 3000 bestraft.
 § 26 h.17
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 7
 
@@ -335,12 +340,19 @@ Organisationen, welche einen wesentlichen Beitrag zur Erfüllung der
 Aufgaben der Jugend- und Familienhilfe leisten, nach ihrer finanziellen Leistungsfähigkeit Subventionen an den Betrieb bis zur Hälfte der
 beitragsberechtigten Ausgaben gewähren.
 
+Finanzielle
+Unterstützung
+der familienergänzenden
+Betreuung
+
+§ 28 a.19 Der Staat kann an Angebote zur gezielten Förderung von
+Kindern sowie die Erprobung besonderer Angebots- und Betreuungsformen Subventionen ausrichten.
+
 Voraussetzungen
 für Beiträge
 
 § 29. 1 Beiträge im Sinne der §§ 27 und 28 setzen insbesondere
-voraus, dass die betreffende Organisation eine angemessene Eigenleistung erbringt, politisch neutral und bezüglich Aktivitäten und
-Benützung ihrer Einrichtungen konfessionell offen ist.
+voraus, dass die betreffende Organisation eine angemessene Eigenleistung erbringt, politisch neutral und bezüglich Aktivitäten und Benützung ihrer Einrichtungen konfessionell offen ist.
 2 Die Ausrichtung setzt ferner voraus, dass sich die Gemeinde, in
 deren Gebiet ein Jugendhaus oder eine Freizeitanlage liegt, an der
 Finanzierung der Betriebskosten beteiligt.
@@ -382,6 +394,10 @@ Jugendhilfegesetz
 
 Inkrafttreten
 
+Übergangsordnung zur Änderung vom 7. Dezember 2009 (OS 65, 823)
+Bedarfsgerechte Angebote an familienergänzender Betreuung
+gemäss § 15 a des Jugendhilfegesetzes stehen spätestens bis 31. Dezember 2013 zur Verfügung.
+
 1
 
 OS 48, 210.
@@ -412,8 +428,10 @@ Familienrecht vom 27. März 2000 (OS 56, 187). Vom Bund genehmigt am
 2005 (OS 59, 500).
 18 Fassung gemäss EG BBG vom 14. Januar 2008 (OS 64, 195; ABl 2006, 1153).
 In Kraft seit 17. August 2009 (OS 64, 389).
+19 Eingefügt durch G vom 7. Dezember 2009 (OS 65, 823; ABl 2008, 1900). In
+Kraft seit 1. Januar 2011.
 2
 
-1. 10. 09 - 66
+1. 1. 11 - 71
 
 9
