@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "176.421"
-title: "Décret fixant les émoluments des autorités de tutelle"
+title: "Décret concernant les émoluments des autorités de tutelle"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/45683/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8527"
 format: "pdf"
 ---
@@ -12,408 +12,352 @@ format: "pdf"
 176.421
 
 Décret
-fixant les émoluments des autorités de tutelle1)
-du 6 décembre 1978
+concernant les émoluments des autorités de tutelle
+du 24 mars 2010
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
-vu la loi du 9 novembre 1978 sur les émoluments2),
-vu les articles 28 et suivants de la loi3) du 9 novembre 1978 sur
-l'introduction du Code civil suisse,
+Le Parlement de la République et Canton du Jura,
+vu la loi du 9 novembre 1978 sur les émoluments1),
 arrête :
 
 SECTION 1 : Dispositions générales
-Article premier 1 Pour les opérations en matière de tutelle, il sera perçu
-les émoluments fixés ci-après.
+Principe de la
+perception
+
+Article premier 1 Les autorités tutélaires et le Département de la Justice,
+en sa qualité d'autorité tutélaire de surveillance, perçoivent, sauf
+dispositions légales contraires, les émoluments fixés dans le présent décret.
 2
 
-Il ne peut être exigé ni des émoluments plus élevés ni d'autres
-émoluments que ceux fixés dans le présent décret.
+La Cour administrative du Tribunal cantonal, en sa qualité d'autorité
+tutélaire de surveillance de seconde instance, perçoit des émoluments
+conformément à la législation sur les émoluments judiciaires.
+Terminologie
 
-3
+Art. 2 Les termes utilisés dans le présent décret pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Demeurent réservés les émoluments et indemnités pour les travaux
-effectués par les fonctionnaires et autorités de l'Etat.
-4
+Prise en compte
+de revenus
+périodiques
 
-La procédure se déroule sans frais lorsqu'il s'agit de personnes
-incapables de gagner, dont la fortune nette n'excède pas 10 000 francs,
-ou de personnes nécessiteuses au sens de la législation sur les oeuvres
-sociales.
-Art. 2 Les dispositions du présent décret s'appliquent par analogie aux
-opérations en matière de curatelle et de conseil légal.
-Art. 3 La rémunération due en vertu de l'article 416 du Code civil
-suisse4) au tuteur, au curateur et au conseil légal est fixée par l'autorité
-tutélaire.
+Art. 3 1 Si la fortune à gérer consiste en un droit à des rendements, à des
+jouissances ou à d'autres revenus périodiques, dans les cas où il y a lieu de
+se baser sur la fortune nette, la valeur prise en compte correspond à vingtcinq fois le rendement annuel moyen.
+2
+
+Dans les cas de gestion de salaires, l'émolument est calculé sur la base
+du revenu annuel brut sans les prestations en nature.
+Gestion
+commune
+de plusieurs
+fortunes
+
+Art. 4 Lorsque les fortunes de plusieurs personnes protégées sont gérées
+en commun et qu'il est rendu compte pour toutes à la fois, les émoluments
+sont calculés sur le montant de chaque fortune séparément.
 
 1
 
 176.421
 
-Art. 4 1 Lorsque l'émolument comporte un maximum et un minimum, il y
-a lieu de le fixer en tenant compte du temps employé, du travail fourni,
-de l'importance de l'acte accompli ou de l'affaire, de l'intérêt à y procéder,
-ainsi que de la situation pécuniaire de l'assujetti.
+Exonération
+
+Art. 5 Il n'est pas perçu d'émolument lorsque l'assujetti n'est pas en mesure
+d'exercer une activité lucrative et dispose d'une fortune nette inférieure à
+10 000 francs ou lorsqu'il bénéficie de prestations de l'aide sociale.
+
+Débours
+
+Art. 6 1 Les débours ne sont pas comptés dans les émoluments. Ils sont
+portés en compte séparément et, sous réserve de l'alinéa 3, supportés par
+l'assujetti ou la personne tenue de pourvoir à son entretien.
 2
 
-L'assujetti peut recourir contre la décision fixant l'émolument
-conformément aux dispositions du Code de procédure administrative5).
-Art. 5 1 Si la fortune à gérer consiste en un droit à des rendements, à
-des jouissances ou autres revenus périodiques, on comptera comme
-valeur, dans les cas où il y a lieu de se baser sur la fortune nette, un
-montant égal à vingt-cinq fois le rendement moyen.
+Les débours comportent notamment les frais de déplacement, de
+subsistance, de logement, de port, de communication, de publication,
+d'expertises, de confection d'inventaire par un notaire et autres nécessaires
+à l'accomplissement des tâches de l'autorité.
+3
+
+Lorsque l'assujetti et la personne tenue de pourvoir à son entretien ne
+disposent ni d'une fortune, ni de revenus suffisants, les débours sont
+supportés par la collectivité dont relève l'autorité.
+
+Frais de
+déplacement,
+de subsistance
+et de logement
+
+Art. 7 1 Les frais de déplacement, de subsistance et de logement doivent
+être limités au strict nécessaire.
 2
 
-Dans les gérances de salaires, on se basera sur le revenu brut annuel
-sans les prestations en nature.
+Ils sont pris en considération à raison du montant en vigueur pour les
+agents publics qui relèvent de la collectivité dont dépend l'autorité. Des
+montants supérieurs ne sont admissibles que dans les cas dûment justifiés.
+Renvoi
 
-Art. 6 Lorsque les fortunes de plusieurs pupilles sont gérées en
-commun et qu'il est rendu compte pour toutes à la fois, c'est sur le
-montant de chaque fortune que se calculeront les émoluments.
-Art. 7 Par l'expression de page de tarif utilisée ci-après, on entend la
-page normale (format A4) pleine ou commencée.
-Art. 8 Les communes décident si les émoluments perçus pour les
-opérations de l'autorité tutélaire ou d'autres organes communaux seront
-versés dans la caisse communale ou reviendront aux fonctionnaires
-intéressés.
-Art. 9 Les débours ne sont pas compris dans les émoluments; ils
-peuvent être portés en compte séparément. Lorsqu'il n'y a ni fortune ni
-revenu suffisant, ils sont supportés par la commune.
-Art. 10 1 Le tuteur, les membres ou mandataires des autorités tutélaires
-peuvent porter en compte, comme indemnité de déplacement pour toute
-distance supérieure à un kilomètre, 50 centimes par kilomètre aller et
-retour. Le calcul se fera sur la base du chemin le plus court.
-2
+Art. 8 Pour le surplus, les dispositions du décret fixant les émoluments de
+l'administration cantonale s'appliquent, y compris aux autorités tutélaires, en
+particulier les chapitres premier et V.
+SECTION 2 : Emoluments
 
-Si l'intéressé doit prendre sa subsistance au dehors, l'autorité tutélaire
-peut en outre lui accorder une indemnité en rapport avec la situation
-financière du pupille, mais au maximum 30 francs pour la journée
-entière.
+Valeur des
+émoluments
+
+Art. 9 1 Les autorités de tutelle perçoivent les émoluments suivants :
+Points
+1.
+
+Pour le relevé des éléments d'un inventaire, par demijournée
+
+100 à 250
 
 2
 
 176.421
+2.
 
-3
+3.
 
-On limitera les déplacements au strict nécessaire; s'ils excèdent la
-mesure normale, leur justification sera fournie dans le rapport introductif
-du compte.
-Art. 11 Tous les émoluments et débours figureront séparément dans les
-comptes sous une rubrique spéciale.
-Art. 12 Tous les inventaires de tutelle, rapports et comptes doivent être
-établis sur format A4.
-SECTION 2 : Confection des inventaires
-Art. 13 1 Pour dresser un inventaire de tutelle et concourir à la
-confection d'un inventaire officiel, le tuteur et le secrétaire qui lui aura été
-adjoint peuvent porter en compte 15 à 50 francs par demi-journée.
-2
+4.
 
-Il peut être fait appel à un notaire pour la confection d'un inventaire de
-tutelle lorsque des conditions spéciales de fortune justifient pareille
-mesure. Pour le calcul des émoluments, le décret concernant les
-émoluments des notaires6) est applicable.
-Art. 14 Pour le concours des représentants des autorités tutélaires à la
-confection d'un inventaire de tutelle ou officiel, on peut porter en compte
-15 à 50 francs par demi-journée.
-Art. 15 Pour l'établissement de l'inventaire de tutelle, on peut compter
-par page de tarif :
-Pour une fortune nette
-inférieure à 20 000 francs
-de 20 000 à 50 000 francs
-de 50 000 à 100 000 francs
-supérieure à 100 000 francs
+Pour :
+a) l'établissement des inventaires;
+b) l'établissement des comptes et des rapports de tutelle,
+de curatelle et de conseil légal;
+c) la tenue du registre des comptes de tutelle, curatelle
+ou conseil légal au sens de l'article 48 de la loi
+d'introduction du Code civil suisse2) :
 
-Fr.
-4.5.6.8.-
+20 à 100
 
-SECTION 3 : Comptes et rapports
-Art. 16 1 Pour l'établissement des comptes et rapports de tutelle, il peut
-être porté en compte par page de tarif :
+Si la fortune nette excède 100 000 francs
+
+jusqu'à 300
+
+Pour l'examen des comptes et rapports de tutelle, conseil
+légal ou curatelle, l'apurement et la transcription
+3.1. Emolument de base
+3.2. Supplément lorsque la fortune est :
+de
+20 000 francs à
+50 000 francs
+de
+50 000 francs à
+100 000 francs
+de
+100 000 francs à
+250 000 francs
+de
+250 000 francs à
+500 000 francs
+de
+500 000 francs à
+750 000 francs
+de
+750 000 francs à 1 000 000 francs
+de 1 000 000 francs et plus, par tranche
+complète de 250 000
+francs
+Pour la présence des délégués de l'autorité tutélaire à
+l'apurement des comptes, à répartir, le cas échéant, entre
+les comptes concernés, par demi-journée
+
+50
+50
+100
+150
+200
+450
+500
+
+250
+
+100 à 250
+
+5.
+
+Pour la garde d’objets de valeur, de titres et autres, au
+maximum 5 ‰ par an de la valeur au cours du jour, cette
+valeur étant arrondie aux 1 000 francs supérieurs, les
+émoluments déjà versés concernant les dépôts bancaires
+devant être déduits
+
+6.
+
+Pour la garde de biens de fortune dont la valeur n’est pas
+déterminable, ainsi que de documents importants, par an
+
+10 à 50
+
+Pour la prise de mesures provisoires (art. 386 CC et art.
+32 LiCC)
+
+50 à 250
+
+Pour une demande d'interdiction ou de privation partielle
+de l'exercice des droits civils, ainsi que pour la levée
+d'une telle mesure, y compris les démarches que cela
+implique et la représentation en justice
+
+50 à 500
+
+Pour l’institution d'une tutelle, d'un conseil légal ou d’une
+curatelle, ainsi que pour la levée d'une telle mesure, y
+compris les démarches que cela implique
+
+50 à 500
+
+7.
+8.
+
+9.
 
 3
 
 176.421
-Pour une fortune nette
-inférieure à 20 000 francs
-de 20 000 à 50 000 francs
-de 50 000 à 100 000 francs
-supérieure à 100 000 francs
+10. Pour la publication d'interdictions, de tutelles, ou de
+conseils légaux institués par le juge, de la levée de telles
+mesures et de changements de domicile
 
-Fr.
-4.5.6.8.-
+50
 
-2
+11. Pour la nomination d’un tuteur, curateur ou conseil légal
+reprenant l’exécution d’une mesure déjà en cours; aucun
+émolument n’est perçu en cas de reconduction
+incontestée dans ses fonctions de la même personne à la
+fin de sa période de fonction
 
-Il ne pourra être exigé aucun autre émolument pour des travaux tels
-que le classement et le numérotage des annexes, la réception et la
-réexpédition de pièces concernant le compte de tutelle, pour la
-recherche de signatures et autres.
+50 à 300
 
-Art. 17 Pour la tenue du registre des comptes prévu à l'article 48 de la
-loi sur l'introduction du Code civil suisse ou un exemplaire des comptes,
-il peut être porté en compte par page de tarif :
-Pour une fortune nette
-inférieure à 20 000 francs
-de 20 000 à 50 000 francs
-de 50 000 à 100 000
-supérieure à 100 000 francs
+12. Pour l’examen et le jugement de recours formés contre le
+tuteur, curateur ou conseil légal et contre l'autorité
+tutélaire (art. 420 CC)
 
-Fr.
-2.50
-3.4.5.-
+50 à 500
 
-SECTION 4 : Apurement des comptes
-Art. 18 1 Pour l'examen d'un compte ou d'un rapport de
-tutelle, l'apurement et la transcription, il est perçu de chaque
-pupille capable d'exercer une activité lucrative un
-émolument de
+13. Pour les mesures prises et les ordonnances rendues en
+droit de l’adoption et de la filiation (art. 264 à 327 CC) à
+titre exceptionnel, si les circonstances le justifient
 
-Fr.
+50 à 500
 
-10.-
+14. Pour les rapports concernant l’attribution des enfants
+dans les procédures de divorce et de protection de l’union
+conjugale
+100 à 1 000
+15. Pour la représentation en justice de l’enfant au sens de
+l’article 146 du Code civil suisse3), par heure, sous
+réserve de dispositions légales spéciales
 
-2
+75 à 150
 
-En outre, chaque pupille paiera, lorsque
-la fortune est
+16. Pour l’inventaire de la fortune de l’enfant et l’autorisation
+de prélèvements sur les biens de l’enfant
 
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
-de plus de
+20 à 500
 
-10 000 à
-20 000 à
-30 000 à
-50 000 à
-100 000 à
-200 000 à
-300 000 à
-400 000 à
-500 000 à
-600 000 à
-700 000 à
-800 000 à
-900 000 à
+17. Pour l’attribution de l’autorité parentale conjointe (art.
+298a CC), l'élaboration et l'approbation de la convention
+incluses
 
-20 000
-30 000
-50 000
-100 000
-200 000
-300 000
-400 000
-500 000
-600 000
-700 000
-800 000
-900 000
-1 000 000
+50 à 750
 
-francs
-francs
-francs
-francs
-francs
-francs
-francs
-francs
-francs
-francs
-francs
-francs
-francs
+18. Pour l’établissement de la paternité et la détermination
+des contributions d’entretien
 
-un supplément de
-Fr.
-8.15.23.45.70.90.120.150.180.210.240.270.300.-
+50 à 750
+
+19. Pour la réglementation des relations personnelles
+
+50 à 750
+
+20. Pour la modification de jugements relevant du droit du
+mariage (art. 134 CC)
+
+50 à 750
+
+21. Pour les consentements relatifs aux actes juridiques
+mentionnés aux chiffres 1 à 9 et 11 de l’article 421 du
+Code civil suisse et pour les décisions préalables
+relatives aux actes juridiques mentionnés à l'article 422
+du Code civil suisse3)
+
+50 à 500
+
+22. Pour les consentements relatifs aux actes juridiques
+mentionnés aux articles 404, alinéa 3, et 422 du Code
+civil suisse3)
+
+50 à 500
 
 4
 
 176.421
 
-par tranche supplémentaire de 1 000 000 de francs, 80 francs de plus,
-toutefois pas au-delà de 800 francs, toute fraction de plus de 500 000
-francs étant comptée pour un million.
-3
-
-Lorsque les fortunes de plusieurs pupilles sont gérées en commun et
-qu'elles ne font l'objet que d'un seul compte de tutelle, l'émolument se
-calcule pour chaque fortune particulière.
-
-Art. 19 1 Pour le concours des délégués des autorités de tutelle à
-l'examen des comptes et rapports par le Département de la Justice et de
-l'Intérieur7) (art. 46 LiCC), il peut être porté en compte les émoluments
-prévus à l'article 13.
 2
 
-Si le délégué concourt le même jour à l'examen de plusieurs comptes
-et rapports, l'émolument doit être fixé pour chaque compte séparément. Il
-n'excédera pas au total 50 francs par demi-journée.
+Il ne peut être perçu d'émolument pour des travaux administratifs usuels
+tels que le classement et le numérotage des annexes, la réception et la
+réexpédition de pièces concernant le compte de tutelle, ainsi que pour la
+recherche de signatures.
+3
 
-SECTION 5 : Travaux spéciaux
-Art. 20 Les émoluments suivants peuvent être perçus pour les
-opérations mentionnées ci-après :
-Fr.
-a)
+Les débours, notamment ceux liés à des publications, sont facturés en
+plus des émoluments au sens de l'alinéa 1.
+SECTION 3 : Voies de droit
+Voies de droit
 
-b)
+Art. 10 1 Les décisions des autorités tutélaires relatives à la fixation des
+émoluments et des débours sont sujettes, dans les dix jours, à opposition et
+à recours auprès du Département de la Justice.
+2
 
-c)
-d)
+Les décisions du Département de la Justice, agissant en qualité d'autorité
+tutélaire de surveillance, relatives à la fixation des émoluments et des
+débours sont sujettes, dans les dix jours, à opposition et à recours auprès
+de la Cour administrative du Tribunal cantonal.
+3
 
-pour la garde et la gérance de titres, objets de
-valeur et autres,1 franc annuellement par 1 000
-francs de valeur nominale, cette valeur étant
-arrondie aux 1 000 francs supérieurs; pour la
-garde et la gérance de biens de fortune dont la
-valeur n'est pas déterminable, ainsi que de
-documents importants
+Demeurent réservés les cas dans lesquels la décision est attaquée sur
+d'autres points que les émoluments et débours et pour lesquels d'autres
+voies de droit sont prévues.
+SECTION 4 : Dispositions transitoire et finales
+Disposition
+transitoire
 
-1.- à
+Art. 11 Les dispositions du présent décret s'appliquent aux affaires en
+cours au moment de leur entrée en vigueur.
 
-20.par an
+Abrogation
 
-pour la publication de tutelles ou de conseils
-légaux institués par le tribunal, de mainlevées,
-et la publication lors de changement de domicile
-
-10.- à
-
-30.-
-
-pour la prise de mesures provisoires, y compris
-leur publication (art. 386 CC et art. 32 LiCC)
-
-5.- à
-
-30.-
-
-pour une demande d'interdiction ou pour
-l'institution d'une tutelle ou d'un conseil légal de
-même que pour la mainlevée d'une telle
-mesure, y compris les démarches qui en
-résultent et la représentation en justice
-
-10.- à
-
-150.-
+Art. 12 Le décret du 6 décembre 1978 fixant les émoluments des autorités
+de tutelle est abrogé.
 
 5
 
 176.421
 
-e)
+Entrée en
+vigueur
 
-pour l'institution d'une curatelle ou sa
-mainlevée, lorsque la personne qui en fait l'objet
-possède une fortune de plus de 10 000 francs
+Art. 13 Le Gouvernement fixe l'entrée en vigueur4) du présent décret.
+Delémont, le 24 mars 2010
 
-5.- à
-
-30.-
-
-pour l'examen et le jugement de recours contre
-le tuteur (art. 420 CC)
-
-5.- à
-
-60.-
-
-pour l'approbation d'actes juridiques entre
-époux, d'engagements assumés par la femme
-en faveur du mari, ainsi que pour la conclusion
-de contrats de mariage (art. 177 et 181 CC),
-pour une décision à la suite du refus, par l'autre
-conjoint, de consentir à la répudiation d'une
-succession (art. 204 et 218 CC),
-pour traiter des requêtes à fin de prolongation
-de communauté de biens avec des enfants
-mineurs (art. 229 CC),
-pour une décision approuvant un acte juridique
-passé par un enfant avec ses parents ou dans
-leur intérêt (art. 306, al. 2, CC),
-pour l'examen de l'inventaire des biens d'un
-enfant sous autorité parentale après dissolution
-du mariage (art. 318, al. 2, CC),
-pour les autorisations (approbations) relatives
-aux actes juridiques mentionnés à l'article 421,
-chiffres 1 à 9 et 11, du Code civil suisse, pour
-les
-mesures
-et
-ordonnances
-prises
-conformément aux articles 551 à 555 du Code
-civil suisse
-
-5.- à
-
-100.-
-
-pour les décisions prises conformément aux
-articles 404 et 422 du Code civil suisse
-
-5.- à
-
-60.-
-
-Art. 21 Pour les extraits ou copies de comptes de
-tutelles ou autres, il peut être exigé, par page de
-tarif, un montant de
-
-2.- à
-
-60.-
-
-f)
-g)
-
-h)
-
-6
-
-176.421
-
-SECTION 6 : Entrée en vigueur
-Art. 22 Le Gouvernement fixe la date de l'entrée en vigueur8) du présent
-décret.
-Delémont, le 6 décembre 1978
-
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Michel Juillard
+Le secrétaire : Jean-Baptiste Maître
 
 1)
 2)
 3)
 4)
-5)
-6)
-7
-8)
 
-Ordonnance du 26 février 1975 concernant les émoluments des autorités de tutelle
-(RSB 213.361)
 RSJU 176.11
 RSJU 211.1
 RS 210
-RSJU 175.1
-RSJU 189.61
-Nouvelle désignation selon la loi du 11 septembre 1980, en vigueur depuis le 1er
-janvier 1981
-1er janvier 1979
+1er janvier 2011
 
-7
+6
