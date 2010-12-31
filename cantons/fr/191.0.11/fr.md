@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.0.11"
 title: "Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/26844/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/26846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5830"
 format: "pdf"
 ---
@@ -17,18 +17,18 @@ des corporations ecclésiastiques catholiques du canton de
 Fribourg (Statut ecclésiastique catholique)
 
 PRÉAMBULE
-Les catholiques * du canton de Fribourg, communauté de fidèles
-rassemblés en Jésus-Christ, en communion avec l’évêque diocésain et le
-successeur de Pierre,
+Les catholiques * du canton de Fribourg, communauté de fidèles rassemblés
+en Jésus-Christ, en communion avec l’évêque diocésain et le successeur de
+Pierre,
 – dans la fidélité à l’enseignement du Concile Vatican II, spécialement à
 la définition de l’Eglise, peuple de Dieu,
-– dans le prolongement de la déclaration de la délégation fribourgeoise
-du Synode diocésain (30 novembre 1975) demandant aux catholiques
-du canton de s’organiser sur le plan cantonal,
+– dans le prolongement de la déclaration de la délégation fribourgeoise du
+Synode diocésain (30 novembre 1975) demandant aux catholiques du
+canton de s’organiser sur le plan cantonal,
 – à la suite de l’acceptation par le peuple fribourgeois de la loi du 26
 septembre 1990 concernant les rapports entre les Eglises et l’Etat (ciaprès : LEE),
-– soucieux d’adapter leurs possibilités financières à l’évolution actuelle
-et future de la pastorale dans ses dimensions ecclésiales et sociales,
+– soucieux d’adapter leurs possibilités financières à l’évolution actuelle et
+future de la pastorale dans ses dimensions ecclésiales et sociales,
 se donnent le présent Statut ecclésiastique.
 * Les termes du Statut qui désignent des personnes visent indistinctement les
 femmes et les hommes. Les prescriptions spéciales du droit canonique sont
@@ -55,8 +55,8 @@ Corporations ecclésiastiques
 a) Buts
 1 Les corporations ecclésiastiques catholiques sont constituées pour
 permettre à l’Eglise d’accomplir sa mission : la célébration de la liturgie, la
-transmission de la foi, l’engagement pour les plus démunis et pour la
-justice et le service de l’unité.
+transmission de la foi, l’engagement pour les plus démunis et pour la justice
+et le service de l’unité.
 2 Elles pourvoient au financement des tâches de l’Eglise. Pour actualiser la
 responsabilité catholique, c’est-à-dire universelle, de chaque fidèle et de
 chaque communauté, paroissiale ou autre, elles précisent les termes du
@@ -70,8 +70,11 @@ soutiennent et entreprennent des actions communes avec d’autres
 confessions et religions, ainsi qu’avec des organismes civils qui
 poursuivent des buts analogues.
 Art. 3
+
 b) Sortes
+
 1 Sont des corporations ecclésiastiques :
+
 a) les corporations ecclésiastiques paroissiales (ci-après : paroisses) ;
 b) la Corporation ecclésiastique cantonale (ci-après : la Corporation
 cantonale).
@@ -90,16 +93,21 @@ domicile et de la Corporation cantonale.
 
 Statut ecclésiastique catholique
 
+Art. 5
+
 191.0.11
 
-Art. 5
 Durée
+
 L’appartenance à une paroisse et à la Corporation cantonale existe aussi
 longtemps que le membre n’a pas transféré son domicile hors du canton ou
 qu’il n’a pas déclaré sa sortie dans les formes prescrites.
 Art. 6
+
 Registres paroissiaux
+
 1 Chaque paroisse tient un registre de ses membres. Ce registre est établi,
+
 notamment, sur la base des informations communiquées par les communes
 (art. 24 al. 1 LEE).
 2 Chaque paroisse tient en outre un registre civique et un registre des
@@ -107,6 +115,7 @@ contribuables.
 II. Droit de vote et éligibilité
 Art. 7
 1 Tout membre domicilié sur le territoire paroissial et âgé de 16 ans révolus
+
 a le droit de voter et d’élire ainsi que de signer des demandes de
 referendum et des initiatives en matière ecclésiastique.
 2 Il est éligible dès 18 ans révolus.
@@ -118,46 +127,63 @@ déclaration de sortie et à la révocation de celle-ci, ni des conséquences
 pastorales qu’elle leur rattachera.
 
 Art. 8
+
 Principe
+
 L’appartenance aux corporations ecclésiastiques prend fin avec la sortie de
 l’Eglise catholique romaine.
 Art. 9
+
 Déclaration
+
 1 La volonté de sortir de l’Eglise est manifestée par une déclaration écrite
+
 qui est communiquée au conseil paroissial soit par l’autorité ecclésiale qui
 l’a reçue, soit directement par le déclarant.
 2 Dans ce dernier cas, un exemplaire de la déclaration est transmis au curé.
+Art. 10
 
+Déclarant
+
+1 L’auteur de la déclaration doit être âgé de 16 ans révolus et capable de
+
+discernement.
 3
 
 Statut ecclésiastique catholique
 
 191.0.11
 
-Art. 10
-Déclarant
-1 L’auteur de la déclaration doit être âgé de 16 ans révolus et capable de
-discernement.
-2 Le détenteur de l’autorité parentale ou tutélaire est compétent pour faire
-la déclaration au nom de ses enfants ou pupilles de moins de 16 ans.
+2 Le détenteur de l’autorité parentale ou tutélaire est compétent pour faire la
+
+déclaration au nom de ses enfants ou pupilles de moins de 16 ans.
 3 Sous réserve de la disposition qui précède, nul n’est autorisé à faire la
 déclaration au nom d’autrui.
 4 Les déclarations collectives sont de nul effet.
 Art. 11
+
 Modalités
+
 1 Le conseil paroissial offre au déclarant la possibilité d’avoir un entretien
+
 avec le curé ou avec l’un de ses membres.
 2 Il fait parvenir au déclarant, dans les trente jours dès réception de la
 déclaration, un document prenant acte de celle-ci et expliquant les
 conséquences ecclésiastiques de la sortie.
 3 La déclaration produit ses effets rétroactivement à la date de son dépôt.
 Art. 12
+
 Révocation de la déclaration
+
 1 La déclaration de sortie peut être révoquée en tout temps.
 2 La réintégration dans l’Eglise catholique romaine à la suite d’une telle
+
 révocation entraîne la réintégration dans les corporations ecclésiastiques.
-3 Les dispositions des articles 9 et 11 al. 2 et 3 sont applicables par
+dispositions des articles 9 et 11 al. 2 et 3 sont applicables par
 analogie.
+
+3 Les
+
 CHAPITRE 3
 Paroisses
 I. Dispositions générales
@@ -168,13 +194,6 @@ a) Principe
 1 L’état et la circonscription des paroisses ecclésiastiques correspondent à
 ceux des paroisses canoniques.
 2 L’état des paroisses figure dans l’Annexe au présent Statut.
-
-4
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 Art. 14
 b) Modifications
 1 La modification de limites paroissiales, de même que la réunion ou la
@@ -182,21 +201,37 @@ division de paroisses, relève de l’Autorité diocésaine, qui décide en acco
 avec les paroisses concernées.
 2 La modification fait l’objet d’une convention passée entre les paroisses
 concernées et soumise pour approbation à la Corporation cantonale.
+
+4
+
+Statut ecclésiastique catholique
+
 Art. 15
+
+191.0.11
+
 Autonomie
-1 La paroisse est autonome sous réserve des dérogations résultant du
-présent Statut et des règlements.
+
+1 La paroisse est autonome sous réserve des dérogations résultant du présent
+
+Statut et des règlements.
 2 Elle est soumise à la haute surveillance de la Corporation cantonale.
+
 Art. 16
+
 Paroisse personnelle
+
 En cas d’érection d’une paroisse personnelle canonique, la Corporation
 cantonale règle le statut et le financement des tâches de cette paroisse.
 Art. 17
+
 Conduite de la paroisse
+
 1 Le curé assume la charge pastorale de la paroisse.
 2 Lorsque, exceptionnellement, la conduite de la paroisse est confiée par
 l’Autorité diocésaine à un agent pastoral autre que le curé, celui-là dispose
 des mêmes droits que ceux qui sont attribués au curé par le présent Statut.
+
 II. Tâches et ressources
 Art. 18
 Tâches
@@ -211,6 +246,17 @@ nécessaires ;
 b) de contribuer au financement des tâches supraparoissiales ;
 c) de soutenir des œuvres d’apostolat et d’entraide, en priorité celles de
 l’Eglise.
+2 La paroisse administre ses biens.
+Art. 19
+
+Ressources
+
+1 La paroisse se procure les ressources nécessaires à l’accomplissement de
+
+ses tâches. A cette fin, elle peut prélever des impôts ecclésiastiques aux
+conditions prévues par la LEE.
+2 Lorsque la perception de l’impôt ecclésiastique donne lieu à un dernier
+rappel, celui-ci est accompagné d’un avis indiquant que le contribuable qui
 
 5
 
@@ -218,15 +264,6 @@ Statut ecclésiastique catholique
 
 191.0.11
 
-2 La paroisse administre ses biens.
-
-Art. 19
-Ressources
-1 La paroisse se procure les ressources nécessaires à l’accomplissement de
-ses tâches. A cette fin, elle peut prélever des impôts ecclésiastiques aux
-conditions prévues par la LEE.
-2 Lorsque la perception de l’impôt ecclésiastique donne lieu à un dernier
-rappel, celui-ci est accompagné d’un avis indiquant que le contribuable qui
 se trouve dans une situation telle que le paiement de l’impôt aurait pour lui
 des conséquences trop dures peut en demander la remise.
 III. Organisation
@@ -245,19 +282,12 @@ L’assemblée paroissiale est formée de tous les membres de la paroisse
 ayant le droit de vote.
 Art. 22
 Participation du curé
-1 Le curé prend part à l’assemblée. S’il en est empêché ou s’il a la charge
-de plusieurs paroisses, il peut se faire représenter par un suppléant choisi
+1 Le curé prend part à l’assemblée. S’il en est empêché ou s’il a la charge de
+plusieurs paroisses, il peut se faire représenter par un suppléant choisi
 parmi les personnes qui partagent sa charge.
 2 Le curé ou son remplaçant a voix délibérative dans la paroisse où il est
 domicilié. Il a voix consultative dans les autres paroisses dont il a la charge
 canonique.
-
-6
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 Art. 23
 Attributions
 1 L’assemblée paroissiale est l’organe suprême de la paroisse. A ce titre :
@@ -268,6 +298,13 @@ d) elle décide des opérations immobilières ;
 e) elle approuve les conventions auxquelles la paroisse est partie,
 notamment celles qui concernent le territoire paroissial et la
 collaboration interparoissiale ;
+
+6
+
+Statut ecclésiastique catholique
+
+191.0.11
+
 f) elle adopte les statuts des associations dont la paroisse est membre et
 décide de la sortie de la paroisse d’une association ;
 g) elle fixe le nombre de conseillers paroissiaux ;
@@ -286,16 +323,12 @@ paroissiens ayant le droit de vote, mais au moins dix, le demandent.
 objets à traiter.
 4 Les modalités de convocation sont fixées dans un règlement.
 Art. 25
+
 Organisation
+
 1 L’assemblée est présidée par le président du conseil paroissial.
 2 L’organisation de l’assemblée et le mode de procéder sont fixés par un
 règlement.
-
-7
-
-Statut ecclésiastique catholique
-
-191.0.11
 
 C. Conseil paroissial
 Art. 26
@@ -306,43 +339,54 @@ membres au plus.
 permettre une certaine représentativité territoriale.
 Art. 27
 Participation du curé
-Le curé prend part aux séances du conseil paroissial avec voix
-consultative. Il a le droit d’y faire des propositions. Il peut se faire
-représenter par une personne qui partage sa charge.
+Le curé prend part aux séances du conseil paroissial avec voix consultative.
+Il a le droit d’y faire des propositions. Il peut se faire représenter par une
+personne qui partage sa charge.
 Art. 28
-Fonctionnement
-1 Le conseil paroissial est une autorité collégiale.
-2 Il ne peut prendre de décision que si ses membres et le curé ont été
-régulièrement convoqués et que si la majorité de ses membres sont
-présents.
-3 Un membre du conseil paroissial ne peut pas assister à la délibération
-d’un objet qui présente un intérêt spécial pour lui-même ou pour une
-personne avec laquelle il se trouve dans un rapport étroit de parenté ou
-d’alliance, d’obligation ou de dépendance.
-Art. 29
-Election
-1 Les membres du conseil paroissial sont élus pour une période de cinq ans.
-2 L’organisation des élections, le mode et le déroulement du scrutin ainsi
-que les incompatibilités sont fixés par un règlement.
-Art. 30
-Assermentation
-Les conseillers paroissiaux prêtent serment devant le vicaire épiscopal, ou
-son représentant, et un membre du Conseil exécutif de la Corporation
-cantonale.
-Art. 31
-Constitution
-1 Le conseil paroissial élit dans son sein son président et son viceprésident.
-2 Il désigne son secrétaire.
 
-8
+Fonctionnement
+
+1 Le conseil paroissial est une autorité collégiale.
+
+7
 
 Statut ecclésiastique catholique
 
 191.0.11
 
+2 Il ne peut prendre de décision que si ses membres et le curé ont été
+
+régulièrement convoqués et que si la majorité de ses membres sont
+présents.
+3 Un membre du conseil paroissial ne peut pas assister à la délibération d’un
+objet qui présente un intérêt spécial pour lui-même ou pour une personne
+avec laquelle il se trouve dans un rapport étroit de parenté ou d’alliance,
+d’obligation ou de dépendance.
+Art. 29
+
+Election
+
+1 Les membres du conseil paroissial sont élus pour une période de cinq ans.
+2 L’organisation des élections, le mode et le déroulement du scrutin ainsi
+que les incompatibilités sont fixés par un règlement.
+
+Art. 30
+
+Assermentation
+
+Les conseillers paroissiaux prêtent serment devant le vicaire épiscopal, ou
+son représentant, et un membre du Conseil exécutif de la Corporation
+cantonale.
+Art. 31
+Constitution
+1 Le conseil paroissial élit dans son sein son président et son vice-président.
+2 Il désigne son secrétaire.
 Art. 32
+
 Attributions
+
 1 Le conseil paroissial est l’organe exécutif de la paroisse. A ce titre :
+
 a) il assure la gestion administrative et financière de la paroisse ;
 b) il exerce toutes les attributions qui, au niveau paroissial, ne sont pas
 déférées à un autre organe par le Statut ou les règlements.
@@ -354,20 +398,25 @@ b) de gérer les biens paroissiaux ;
 c) d’engager le personnel paroissial, de fixer son traitement et de
 surveiller son activité ;
 d) de conclure les conventions auxquelles la paroisse est partie ;
-e) de représenter la paroisse dans les procédures auxquelles elle est
-partie ;
-f) d’informer les paroissiens sur les affaires paroissiales d’intérêt
-général ;
-g) d’exercer les droits d’initiative et de referendum au nom de la
-paroisse ;
-h) de constituer des archives et veiller à leur conservation et à leur
-gestion.
+e) de représenter la paroisse dans les procédures auxquelles elle est partie ;
+f) d’informer les paroissiens sur les affaires paroissiales d’intérêt général ;
+g) d’exercer les droits d’initiative et de referendum au nom de la paroisse ;
+8
+
+Statut ecclésiastique catholique
+
+191.0.11
+
+h) de constituer des archives et veiller à leur conservation et à leur gestion.
 3 Il assume en outre les fonctions qui lui sont attribuées en vertu de la
 convention conclue entre l’Autorité diocésaine et la Corporation cantonale
 relativement à l’administration des biens du clergé (art. 25 LEE).
 Art. 33
+
 Coopération avec les organes pastoraux
+
 1 Dans l’exercice de ses attributions, le conseil paroissial coopère avec le
+
 curé, avec les personnes qui partagent sa charge ainsi qu’avec le conseil
 pastoral paroissial. En particulier, il associe le conseil pastoral paroissial à
 l’élaboration du budget destiné à l’exercice des tâches pastorales.
@@ -375,13 +424,6 @@ l’élaboration du budget destiné à l’exercice des tâches pastorales.
 ses membres comme délégué auprès du conseil pastoral paroissial.
 3 Il prend l’avis du curé pour toutes les questions qui touchent à l’exercice
 de sa charge.
-
-9
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 D. Administration et gestion
 Art. 34
 1 Les règles relatives à l’administration et à la gestion de la paroisse sont
@@ -390,14 +432,18 @@ fixées par un règlement.
 la bonne marche de l’administration peuvent être engagées.
 IV. Collaboration interparoissiale
 Art. 35
+
 Principe
-1 Les paroisses peuvent collaborer pour accomplir des tâches d’intérêt
+
+1 Les
+
+paroisses peuvent collaborer pour accomplir des tâches d’intérêt
 commun.
 2 Elles sont tenues de collaborer :
-a) lorsque la charge pastorale de plusieurs paroisses est confiée à un
-même curé ou à plusieurs prêtres solidairement ;
-b) lorsque l’accomplissement d’une tâche pastorale est organisé sur le
-plan interparoissial.
+a) lorsque la charge pastorale de plusieurs paroisses est confiée à un même
+curé ou à plusieurs prêtres solidairement ;
+b) lorsque l’accomplissement d’une tâche pastorale est organisé sur le plan
+interparoissial.
 Art. 36
 
 Formes
@@ -405,9 +451,19 @@ a) Convention
 Les paroisses règlent leur collaboration en passant une convention, qui
 détermine notamment l’objet de la collaboration, le mode de répartition des
 frais et les modalités de résiliation.
+9
+
+Statut ecclésiastique catholique
+
 Art. 37
+
+191.0.11
+
 b) Association
-1 Les paroisses peuvent aussi régler leur collaboration en formant une
+
+1 Les
+
+paroisses peuvent aussi régler leur collaboration en formant une
 association.
 2 L’association est constituée par l’adoption des statuts par les paroisses
 intéressées.
@@ -415,15 +471,10 @@ intéressées.
 le Corporation cantonale.
 4 Pour le surplus, l’organisation des associations de paroisses est fixée, au
 besoin, par un règlement.
-
-10
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 Art. 38
+
 Collaboration pastorale
+
 En cas de collaboration interparoissiale, la convention ou les statuts y
 relatifs règlent également la collaboration avec les conseils pastoraux
 paroissiaux.
@@ -452,19 +503,20 @@ est due par les paroisses payantes aux paroisses bénéficiaires.
 3 Les paroisses dont la capacité financière est supérieure à la moyenne
 cantonale participent au financement de la péréquation ; elles sont appelées
 paroisses payantes.
-4 Les paroisses dont la capacité financière est inférieure à la moyenne
-cantonale reçoivent une contribution péréquative ; elles sont appelées
-paroisses bénéficiaires.
-5 La participation des paroisses à la péréquation ou la contribution
-péréquative qu’elles reçoivent vient en augmentation ou en diminution des
-dépenses que les paroisses assument en vertu de l’article 39.
-
-11
+10
 
 Statut ecclésiastique catholique
 
 191.0.11
 
+4 Les
+
+paroisses dont la capacité financière est inférieure à la moyenne
+cantonale reçoivent une contribution péréquative ; elles sont appelées
+paroisses bénéficiaires.
+5 La participation des paroisses à la péréquation ou la contribution
+péréquative qu’elles reçoivent vient en augmentation ou en diminution des
+dépenses que les paroisses assument en vertu de l’article 39.
 Art. 41
 
 b) Capacité financière des paroisses
@@ -483,8 +535,11 @@ tenue de justifier l’écart.
 celle-ci se calcule en divisant le rendement de l’impôt cantonal des
 communes formant paroisse par le nombre d’habitants de ces communes.
 Art. 42
+
 2. Apport d’un bénéfice curial ou de chapellenie
+
 1 Le RICC des paroisses qui bénéficient de l’apport d’un bénéfice curial ou
+
 de chapellenie est augmenté d’une somme équivalant à dix fois la partie du
 revenu du bénéfice curial ou de chapellenie affecté aux ministères, dans la
 proportion inverse du pourcentage de catholiques de la paroisse.
@@ -496,22 +551,29 @@ minime importance.
 paiement de la part de péréquation de la paroisse au financement des
 ministères paroissiaux.
 Art. 43
+
 c) Calcul des participations et des contributions péréquatives
-1 La somme des participations péréquatives est égale à la somme des
+
+1 La
+
+somme des participations péréquatives est égale à la somme des
 contributions péréquatives.
-2 La participation péréquative d’une paroisse payante et la contribution
-péréquative à une paroisse bénéficiaire sont calculées par application au
-RICC de la paroisse considérée d’un coefficient de pondération mesurant
-sa capacité financière selon l’article 41 ; ce coefficient se calcule selon
-l’article 72 al. 1.
-3 Lorsque plusieurs paroisses existent au sein d’une même commune, elles
-sont traitées ensemble comme une paroisse unique. Les paroisses
-12
+
+11
 
 Statut ecclésiastique catholique
 
 191.0.11
 
+2 La
+
+participation péréquative d’une paroisse payante et la contribution
+péréquative à une paroisse bénéficiaire sont calculées par application au
+RICC de la paroisse considérée d’un coefficient de pondération mesurant sa
+capacité financière selon l’article 41 ; ce coefficient se calcule selon
+l’article 72 al. 1.
+3 Lorsque plusieurs paroisses existent au sein d’une même commune, elles
+sont traitées ensemble comme une paroisse unique. Les paroisses
 concernées adoptent, d’un commun accord, une clef de répartition de la
 participation due, ou de la contribution à recevoir. A défaut d’entente, ces
 sommes sont calculées par paroisse comme si chacune d’elles était une
@@ -526,11 +588,13 @@ diocésaine, les montants des rémunérations versées aux agents
 pastoraux ;
 b) de calculer et d’assurer la péréquation financière entre les paroisses en
 en reportant l’effet sur les montants à encaisser.
-2 L’affiliation à la Caisse est obligatoire pour toutes les paroisses du
-canton.
+2 L’affiliation à la Caisse est obligatoire pour toutes les paroisses du canton.
 Art. 45
+
 b) Aide spéciale
+
 1 La Caisse peut prendre des dispositions pour que les frais de ministères
+
 des paroisses particulièrement faibles économiquement soient assumés,
 pour autant que les forces pastorales de la paroisse soient proportionnées à
 ses besoins.
@@ -543,7 +607,7 @@ paroisses à l’assemblée de la Corporation cantonale (art. 54 let. a).
 3 Pour le reste, un règlement, adopté par l’assemblée de la Caisse, précise
 son organisation et son administration.
 
-13
+12
 
 Statut ecclésiastique catholique
 
@@ -556,23 +620,30 @@ Art. 47
 Siège
 La Corporation cantonale a son siège à Fribourg.
 Art. 48
+
 Langues officielles
+
 Le français et l’allemand sont les langues officielles de la Corporation
 cantonale.
 II. Tâches
 Art. 49
+
 En général
+
 La Corporation cantonale a pour tâches :
 a) d’exercer les fonctions législatives, exécutives et juridictionnelles qui
 lui sont attribuées par le Statut ;
 b) de pourvoir au financement des tâches supraparoissiales en tenant
 compte des spécificités des deux parties linguistiques du canton.
 Art. 50
+
 Fonctions institutionnelles
+
 1 La Corporation cantonale participe à la révision du Statut et édicte les
+
 dispositions d’application de celui-ci.
-2 Elle pourvoit à l’exécution du Statut et de ses dispositions d’application
-et tranche les contestations y relatives.
+2 Elle pourvoit à l’exécution du Statut et de ses dispositions d’application et
+tranche les contestations y relatives.
 3 Elle exerce la haute surveillance sur l’administration des paroisses. Elle
 peut édicter, à titre subsidiaire, des règles concernant le statut des
 collaborateurs paroissiaux qui ne sont pas des agents pastoraux.
@@ -583,22 +654,26 @@ Financement des tâches supraparoissiales
 a) Objet
 1 La Corporation cantonale subvient aux frais des ministères et services
 supraparoissiaux.
+2 Elle verse la part fribourgeoise au financement des tâches diocésaines et
+interdiocésaines.
 
-14
+13
 
 Statut ecclésiastique catholique
 
 191.0.11
 
-2 Elle verse la part fribourgeoise au financement des tâches diocésaines et
+3
 
-interdiocésaines.
-3 Elle soutient les organisations chargées par l’Autorité diocésaine
+Elle soutient les organisations chargées par l’Autorité diocésaine
 d’accomplir, sur le plan cantonal, des tâches apostoliques et caritatives.
 4 Elle peut soutenir financièrement d’autres tâches sociales et caritatives.
 Art. 52
+
 b) Conditions
+
 1 La Corporation cantonale ne finance que des tâches qui ne peuvent pas
+
 être accomplies sur le plan paroissial.
 2 En règle générale, elle ne finance que des tâches indivisibles.
 3 Elle décide de la prise en charge financière d’une tâche en adoptant un
@@ -610,8 +685,8 @@ Art. 53
 a) l’Assemblée ;
 b) le Conseil exécutif ;
 c) la Commission juridictionnelle.
-2 Lors de la formation de ces organes, l’on veillera à ce que les deux
-parties linguistiques soient représentées.
+2 Lors de la formation de ces organes, l’on veillera à ce que les deux parties
+linguistiques soient représentées.
 B. Assemblée
 Art. 54
 Composition
@@ -622,19 +697,22 @@ pastoraux ;
 b) dix prêtres, diacres ou agents pastoraux laïcs, élus par leurs pairs ;
 c) cinq représentants des communautés religieuses, élus par les religieux
 et religieuses domiciliés dans le canton ;
-
-15
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 d) cinq représentants des mouvements reconnus par l’Autorité diocésaine,
 élus par les organes de ces mouvements ;
 e) dix délégués désignés par l’évêque.
+
+14
+
+Statut ecclésiastique catholique
+
 Art. 55
+
+191.0.11
+
 Elections
+
 1 Les membres de l’Assemblée sont élus ou désignés pour une période de
+
 cinq ans.
 2 Pour l’élection des représentants des paroisses, le territoire cantonal est
 divisé en cercles correspondant aux secteurs pastoraux. Chaque secteur élit
@@ -653,30 +731,38 @@ l’Assemblée.
 5 Les modalités de l’élection des représentants des paroisses ainsi que le
 mode et le déroulement du scrutin sont fixés par un règlement.
 Art. 56
+
 Organisation
+
 1 L’Assemblée élit parmi ses membres, pour cinq ans, un président, deux
+
 vice-présidents et des scrutateurs.
 2 Le mode de fonctionnement de l’Assemblée est fixé par un règlement.
 Art. 57
+
 Participation de l’Autorité diocésaine
-L’évêque du diocèse et les vicaires épiscopaux ont le droit de participer
-aux délibérations de l’Assemblée et de faire des propositions.
+
+L’évêque du diocèse et les vicaires épiscopaux ont le droit de participer aux
+délibérations de l’Assemblée et de faire des propositions.
 Art. 58
+
 Attributions
+
 1 L’Assemblée a les attributions suivantes :
+
 a) elle procède à la révision du Statut, conformément aux dispositions y
 relatives ;
+b) elle adopte, sous la forme de règlements de portée générale, les
+dispositions d’application du Statut ;
+c) elle approuve les conventions auxquelles la Corporation cantonale est
+partie ;
 
-16
+15
 
 Statut ecclésiastique catholique
 
 191.0.11
 
-b) elle adopte, sous la forme de règlements de portée générale, les
-dispositions d’application du Statut ;
-c) elle approuve les conventions auxquelles la Corporation cantonale est
-partie ;
 d) elle procède aux élections et nominations qui sont placées dans sa
 compétence par le Statut, un règlement ou une convention ;
 e) elle institue une commission de gestion et en nomme les membres ;
@@ -691,13 +777,16 @@ j) elle décide des opérations immobilières, sous réserve de l’article 62 a
 2 Elle exerce les autres compétences qui lui sont attribuées par le Statut ou
 les règlements.
 Art. 59
+
 Referendum
+
 1 Les règlements de portée générale sont soumis à une votation populaire
+
 ecclésiastique, lorsque la demande en est faite par cinq mille membres
 ayant le droit de vote ou par quinze paroisses.
-2 Le budget de la Corporation cantonale est soumis à une votation
-populaire ecclésiastique lorsque la demande en est faite par quinze
-paroisses représentant au moins dix mille paroissiens.
+2 Le budget de la Corporation cantonale est soumis à une votation populaire
+ecclésiastique lorsque la demande en est faite par quinze paroisses
+représentant au moins dix mille paroissiens.
 3 La procédure de demande du referendum ainsi que l’organisation et le
 déroulement de la votation sont fixés par un règlement.
 C. Conseil exécutif
@@ -707,21 +796,24 @@ Composition et élection
 2 Le président et trois autres membres sont élus par l’Assemblée. Un
 membre est désigné par l’Autorité diocésaine.
 3 La durée du mandat est de cinq ans.
-
-17
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 Art. 61
 Incompatibilité
 Les membres du Conseil exécutif ne peuvent pas faire partie de
 l’Assemblée. Ils participent cependant aux séances de l’Assemblée avec
 voix consultative.
+
+16
+
+Statut ecclésiastique catholique
+
 Art. 62
+
+191.0.11
+
 Attributions
+
 1 Le Conseil exécutif a les attributions suivantes :
+
 a) il dirige et administre la Corporation cantonale et la représente envers
 les tiers ;
 b) il prépare les objets qui doivent être traités par l’Assemblée et exécute
@@ -739,35 +831,44 @@ organe.
 dépenses et les transactions financières ou juridiques de toute sorte portant
 sur un montant fixé par l’Assemblée au début de chaque législature.
 Art. 63
+
 Coopération avec les organes pastoraux
+
 1 Dans l’exercice de ses attributions, le Conseil exécutif coopère avec les
+
 vicaires épiscopaux et les conseils pastoraux cantonaux.
 2 Il associe les vicaires épiscopaux à l’élaboration du budget de la
 Corporation cantonale.
 D. Commission juridictionnelle
 Art. 64
+
 Composition et élection
+
 1 La Commission juridictionnelle est composée de cinq membres. Deux
+
 membres, parmi lesquels le président, doivent être licenciés en droit, dont
 l’un au moins en droit suisse, et un membre être de formation théologique.
-
-18
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 2 Le président et les autres membres sont élus par l’Assemblée pour une
-
 période de cinq ans.
 Art. 65
+
 Incompatibilité
+
 Les membres de la Commission juridictionnelle ne peuvent faire partie
 d’aucun autre organe d’une corporation ecclésiastique, à l’exception de
 l’assemblée paroissiale.
+17
+
+Statut ecclésiastique catholique
+
 Art. 66
+
+191.0.11
+
 Attributions
+
 1 La Commission juridictionnelle connaît en instance unique cantonale des
+
 contestations relatives à l’application du droit ecclésiastique cantonal. Sont
 réservées les voies de droit en matière fiscale (art. 18 LEE).
 2 La Commission connaît en particulier :
@@ -791,21 +892,24 @@ En général
 des contributions des paroisses et d’autres ressources.
 2 Les autres ressources sont fixées par un règlement, sous réserve de
 l’article 74.
+A. Contribution des paroisses
+Art. 69
 
-19
+Principes
+
+1 La contribution des paroisses au financement des tâches supraparoissiales
+
+couvre les besoins budgétaires qui ne sont pas couverts par d’autres
+ressources.
+2 Elle n’est pas affectée à l’accomplissement d’une tâche déterminée.
+3 Elle est calculée annuellement.
+
+18
 
 Statut ecclésiastique catholique
 
 191.0.11
 
-A. Contribution des paroisses
-Art. 69
-Principes
-1 La contribution des paroisses au financement des tâches supraparoissiales
-couvre les besoins budgétaires qui ne sont pas couverts par d’autres
-ressources.
-2 Elle n’est pas affectée à l’accomplissement d’une tâche déterminée.
-3 Elle est calculée annuellement.
 Art. 70
 
 Mode de calcul
@@ -814,12 +918,11 @@ a) Contributions de base
 rendement de l’impôt cantonal dans la paroisse, comparé à la masse fiscale
 RICC de l’ensemble des paroisses du canton.
 2 Lorsque plusieurs paroisses sont situées sur le territoire d’une seule
-commune, leur contribution de base est calculée globalement. Les
-paroisses concernées adoptent, d’un commun accord, une clef de
-répartition de leur contribution de base entre elles. A défaut d’entente, la
-contribution de base de chaque paroisse est calculée proportionnellement
-au nombre d’habitants ayant leur domicile fiscal dans les limites du
-territoire paroissial.
+commune, leur contribution de base est calculée globalement. Les paroisses
+concernées adoptent, d’un commun accord, une clef de répartition de leur
+contribution de base entre elles. A défaut d’entente, la contribution de base
+de chaque paroisse est calculée proportionnellement au nombre d’habitants
+ayant leur domicile fiscal dans les limites du territoire paroissial.
 3 Le rendement de l’impôt cantonal est la somme de l’impôt cantonal sur le
 revenu et la fortune des personnes physiques et sur le bénéfice et le capital
 des personnes morales.
@@ -835,28 +938,31 @@ supérieur à la moyenne cantonale sont appelées paroisses payantes. Leur
 contribution de base au financement des tâches supraparoissiales est
 augmentée.
 3 Les paroisses dont le rendement de l’impôt cantonal par habitant est
-inférieur à la moyenne cantonale sont appelées paroisses bénéficiaires.
-Leur contribution de base au financement des tâches supraparoissiales est
+inférieur à la moyenne cantonale sont appelées paroisses bénéficiaires. Leur
+contribution de base au financement des tâches supraparoissiales est
 diminuée.
+Art. 72
 
-20
+2. Barème
+
+1 La pondération est directement proportionnelle au rendement de l’impôt
+
+cantonal dans la paroisse par catholique, comparé à la moyenne de
+l’ensemble des paroisses du canton (coefficient de pondération).
+2 La sensibilité péréquative peut être renforcée ou atténuée en affectant le
+montant pondéré d’un coefficient de renforcement ou d’atténuation de 10 %
+au maximum.
+Art. 73
+c) Ajustement budgétaire
+1 Les contributions paroissiales pondérées et, le cas échéant, renforcées ou
+atténuées sont affectées d’un coefficient d’ajustement afin de ramener le
+
+19
 
 Statut ecclésiastique catholique
 
 191.0.11
 
-Art. 72
-2. Barème
-1 La pondération est directement proportionnelle au rendement de l’impôt
-cantonal dans la paroisse par catholique, comparé à la moyenne de
-l’ensemble des paroisses du canton (coefficient de pondération).
-2 La sensibilité péréquative peut être renforcée ou atténuée en affectant le
-montant pondéré d’un coefficient de renforcement ou d’atténuation de
-10 % au maximum.
-Art. 73
-c) Ajustement budgétaire
-1 Les contributions paroissiales pondérées et, le cas échéant, renforcées ou
-atténuées sont affectées d’un coefficient d’ajustement afin de ramener le
 montant total obtenu à tout ou partie des besoins budgétaires de la
 Corporation cantonale.
 2 La partie des besoins budgétaires à couvrir et le coefficient d’ajustement
@@ -871,21 +977,17 @@ applicable.
 CHAPITRE 5
 Dispositions diverses
 Art. 75
+
 Emplois pastoraux
+
 1 Le statut des agents pastoraux qui sont engagés à titre professionnel est
+
 déterminé par l’Autorité diocésaine.
 2 Une convention conclue entre la Corporation cantonale et l’Autorité
 diocésaine règle :
 a) la participation des corporations ecclésiastiques à l’établissement des
 normes concernant la rémunération et le régime de prévoyance des
 prêtres et des autres agents pastoraux ;
-
-21
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 b) les modalités du financement, par les corporations ecclésiastiques, des
 emplois pastoraux ;
 c) la procédure à suivre pour la création et la suppression d’emplois
@@ -897,6 +999,13 @@ nomination aux emplois pastoraux.
 Corporation cantonale dans sa composition ordinaire (art. 54) et de
 l’assemblée de la Caisse de rémunération des ministères paroissiaux (art.
 46).
+
+20
+
+Statut ecclésiastique catholique
+
+191.0.11
+
 Art. 76
 
 Tâches culturelles
@@ -912,35 +1021,44 @@ c) elles consacrent un montant approprié à la création artistique lors de la
 construction et de la rénovation de leurs bâtiments affectés à la
 pastorale.
 Art. 77
+
 b) de la Corporation cantonale
+
 1 La Corporation cantonale encourage la promotion des activités culturelles
+
 à caractère religieux qui présentent un intérêt pour l’ensemble du canton.
 2 En matière de protection du patrimoine culturel religieux, elle collabore
 avec les autorités cantonales compétentes.
 Art. 78
+
 Procédure et juridiction administrative
+
 Un règlement fixe :
 a) la procédure applicable aux décisions à rendre par les organes des
 corporations ecclésiastiques ;
 b) la procédure applicable aux contestations soumises à la Commission
 juridictionnelle.
+Art. 79
+Protection des données personnelles
+Un règlement régit la protection des droits des personnes lors du
+traitement de données qui les concernent.
+2 L’Autorité cantonale de la transparence et de la protection des données est
+consultée lors de l’élaboration du règlement.
+1
 
-22
+Art. 80
+
+Publication des actes officiels
+
+Un règlement régit la publication des actes officiels émanant des organes
+des corporations ecclésiastiques.
+
+21
 
 Statut ecclésiastique catholique
 
 191.0.11
 
-Art. 79
-Protection des données personnelles
-1 Un règlement régit la protection des droits des personnes lors du
-traitement de données qui les concernent.
-2 L’autorité cantonale de surveillance en matière de protection des données
-est consultée lors de l’élaboration du règlement.
-Art. 80
-Publication des actes officiels
-Un règlement régit la publication des actes officiels émanant des organes
-des corporations ecclésiastiques.
 CHAPITRE 6
 Révision du Statut
 Art. 81
@@ -951,12 +1069,15 @@ a) lorsqu’elle est décidée par l’Assemblée ;
 b) lorsqu’elle est demandée par voie d’initiative par cinq mille membres
 ayant le droit de vote, ou quinze paroisses.
 Art. 82
+
 Révision partielle
+
 1 La révision partielle peut consister soit dans l’introduction de nouvelles
+
 dispositions, soit dans la modification ou l’abrogation de dispositions
 existantes.
-2 La demande d’initiative tendant à la révision partielle peut revêtir la
-forme d’une proposition conçue en termes généraux ou celle d’un projet
+2 La demande d’initiative tendant à la révision partielle peut revêtir la forme
+d’une proposition conçue en termes généraux ou celle d’un projet
 entièrement rédigé. Elle doit respecter le principe de l’unité de la matière.
 3 Lorsque l’Assemblée accepte l’initiative, elle modifie le Statut dans le
 sens demandé. Les dispositions révisées sont soumises à une votation
@@ -967,28 +1088,27 @@ dispositions révisées sont soumises à une nouvelle votation populaire
 ecclésiastique. Lorsque l’Assemblée refuse l’initiative portant sur un projet
 entièrement rédigé, celui-ci est soumis à une votation populaire
 ecclésiastique.
-
-23
-
-Statut ecclésiastique catholique
-
-191.0.11
-
-5
-
-Lorsque la révision est décidée par l’Assemblée, le projet doit être
-soumis à une votation populaire ecclésiastique.
+5 Lorsque la révision est décidée par l’Assemblée, le projet doit être soumis
+à une votation populaire ecclésiastique.
 Art. 83
+
 Révision totale
-1 Le principe de la révision totale ainsi que les modalités de celle-ci,
-réglées par un additif du Statut, sont décidés en votation populaire
-ecclésiastique.
+
+1 Le principe de la révision totale ainsi que les modalités de celle-ci, réglées
+
+par un additif du Statut, sont décidés en votation populaire ecclésiastique.
 2 Le Statut totalement révisé est soumis à une votation populaire
 ecclésiastique.
 Art. 84
 Procédure d’initiative
 La procédure d’initiative ainsi que l’organisation et le déroulement de la
 votation populaire ecclésiastique sont fixés par un règlement.
+22
+
+Statut ecclésiastique catholique
+
+191.0.11
+
 CHAPITRE 7
 Dispositions transitoires
 Art. 85
@@ -1013,25 +1133,25 @@ la mise en vigueur du Statut, dans un acte non soumis au referendum
 législatif :
 a) des dispositions réglant l’organisation et le déroulement de la première
 élection des conseils paroissiaux ;
-24
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 b) des dispositions réglant l’organisation et le déroulement de la première
 élection des membres de l’Assemblée de la Corporation cantonale.
 3 En outre, l’Assemblée ecclésiastique provisoire :
 a) adopte des dispositions réglant provisoirement, jusqu’à l’entrée en
-vigueur de la réglementation y relative, la publication des actes
-officiels des corporations ecclésiastiques ainsi que l’exercice du
-referendum ;
+vigueur de la réglementation y relative, la publication des actes officiels
+des corporations ecclésiastiques ainsi que l’exercice du referendum ;
 b) nomme une commission de cinq membres chargée, jusqu’à la mise en
 place de la Commission juridictionnelle, de connaître des contestations
 placées par le Statut dans la compétence de celle-ci.
 4 Le Bureau de l’Assemblée ecclésiastique provisoire :
 a) assure l’organisation, dans les six mois suivant l’entrée en vigueur du
 Statut, de la première élection des conseils paroissiaux ;
+
+23
+
+Statut ecclésiastique catholique
+
+191.0.11
+
 b) organise, dans les neuf mois suivant l’entrée en vigueur du Statut, la
 première élection des membres de l’Assemblée de la Corporation
 cantonale ;
@@ -1039,43 +1159,50 @@ c) convoque, dans les trois mois suivant cette élection, l’Assemblée de la
 Corporation cantonale en séance constitutive.
 Art. 87
 Contributions paroissiales et caisses existantes
-1 Les organes des caisses qui financent la rémunération des ministères et
-les tâches supraparoissiales cessent leurs fonctions avec la mise en vigueur
-du Statut. Ils sont provisoirement remplacés par les organes prévus à
-l’article 86 al. 1.
+1 Les organes des caisses qui financent la rémunération des ministères et les
+tâches supraparoissiales cessent leurs fonctions avec la mise en vigueur du
+Statut. Ils sont provisoirement remplacés par les organes prévus à l’article
+86 al. 1.
 2 Les contributions dues par les paroisses pour le financement des tâches
 supraparoissiales et celles qui sont dues à la Caisse de rémunération des
 ministères paroissiaux pour l’année civile en cours lors de la mise en
 vigueur du Statut sont calculées selon les règles antérieures au Statut.
 Art. 88
+
 Droit applicable
+
 1 Jusqu’à l’entrée en vigueur des dispositions d’application du Statut, les
+
 corporations ecclésiastiques appliquent, pour toutes les questions qui ne
 sont pas réglées par le Statut, les dispositions de l’ancien droit.
 2 En particulier, elles appliquent :
 a) les dispositions de la loi du 25 septembre 1980 sur les communes et de
 son règlement d’exécution pour ce qui concerne l’administration et la
 gestion des paroisses, l’organisation et le fonctionnement des
-
-25
-
-Statut ecclésiastique catholique
-
-191.0.11
-
 associations de paroisses ainsi que la haute surveillance sur
 l’administration des paroisses ;
 b) les dispositions du code du 23 mai 1991 de procédure et de juridiction
 administrative pour ce qui concerne la procédure applicable aux
 décisions rendues par les organes des corporations ecclésiastiques.
-3 Jusqu’à l’entrée en vigueur de la convention prévue à l’article 75, le
-statut des agents pastoraux reste régi par les dispositions antérieures.
+3 Jusqu’à l’entrée en vigueur de la convention prévue à l’article 75, le statut
+des agents pastoraux reste régi par les dispositions antérieures.
 CHAPITRE 8
 Dispositions finales
 Art. 89
-1 Le présent Statut est soumis pour approbation au Conseil d’Etat et à
+1 Le
+
+présent Statut est soumis pour approbation au Conseil d’Etat et à
 l’autorité diocésaine (art. 7 LEE).
-2 Il est ensuite soumis obligatoirement au vote des citoyens actifs de
+
+24
+
+Statut ecclésiastique catholique
+
+191.0.11
+
+2
+
+Il est ensuite soumis obligatoirement au vote des citoyens actifs de
 confession catholique romaine (art. 8 et 34 al. 3 LEE).
 3 Il entre en vigueur à la date de l’entrée en vigueur, dans son régime
 ordinaire, de la loi du 26 septembre 1990 concernant les rapports entre les
@@ -1092,16 +1219,6 @@ Article 13 du Statut ecclésiastique catholique
 Paroisses
 
 1
-
-Albeuve
-26
-
-Statut ecclésiastique catholique
-
-191.0.11
-
-Paroisses
-
 2
 3
 4
@@ -1115,6 +1232,29 @@ Paroisses
 12
 13
 14
+
+Albeuve
+Alterswil
+Arconciel
+Attalens
+Aumont
+Autigny
+Avry-devant-Pont
+Barberêche
+Belfaux
+Berlens
+Billens
+Bonnefontaine
+Bösingen
+Botterens
+25
+
+Statut ecclésiastique catholique
+
+191.0.11
+
+Paroisses
+
 15
 16
 17
@@ -1132,20 +1272,20 @@ Paroisses
 29
 30
 31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
 
-Alterswil
-Arconciel
-Attalens
-Aumont
-Autigny
-Avry-devant-Pont
-Barberêche
-Belfaux
-Berlens
-Billens
-Bonnefontaine
-Bösingen
-Botterens
 Broc
 Bulle
 Bussy
@@ -1163,8 +1303,21 @@ Cottens
 Courtion
 Cressier
 Crésuz
+Cugy
+Delley
+Domdidier
+Dompierre
+Düdingen
+Echarlens
+Ecuvillens
+Enney
+Ependes
+Estavannens
+Estavayer-le-Gibloux
+Estavayer-le-Lac
+Farvagny
 
-27
+26
 
 Statut ecclésiastique catholique
 
@@ -1172,19 +1325,6 @@ Statut ecclésiastique catholique
 
 Paroisses
 
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
 45
 46
 47
@@ -1201,20 +1341,20 @@ Paroisses
 58
 59
 60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
 
-Cugy
-Delley
-Domdidier
-Dompierre
-Düdingen
-Echarlens
-Ecuvillens
-Enney
-Ependes
-Estavannens
-Estavayer-le-Gibloux
-Estavayer-le-Lac
-Farvagny
 Fétigny
 Font
 Forel
@@ -1232,8 +1372,21 @@ Grandvillard
 Grangettes
 Grolley
 Gruyères
+Gurmels
+Hauteville
+Heitenried
+Jaun
+La Joux
+La Roche
+La Tour-de-Trême
+Le Châtelard
+Léchelles
+Lentigny
+Le Crêt
+Le Pâquier
+Lessoc
 
-28
+27
 
 Statut ecclésiastique catholique
 
@@ -1241,19 +1394,6 @@ Statut ecclésiastique catholique
 
 Paroisses
 
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
 74
 75
 76
@@ -1271,20 +1411,20 @@ Paroisses
 88
 89
 90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
 
-Gurmels
-Hauteville
-Heitenried
-Jaun
-La Joux
-La Roche
-La Tour-de-Trême
-Le Châtelard
-Léchelles
-Lentigny
-Le Crêt
-Le Pâquier
-Lessoc
 Lully
 Mannens
 Marly
@@ -1302,8 +1442,21 @@ Murist
 Morat
 Neirivue
 Neyruz
+Nuvilly
+Onnens
+Orsonnens
+Plaffeien
+Plasselb
+Ponthaux
+Pont-la-Ville
+Porsel
+Praroman
+Prez-vers-Noréaz
+Progens
+Promasens
+Rechthalten
 
-29
+28
 
 Statut ecclésiastique catholique
 
@@ -1311,19 +1464,6 @@ Statut ecclésiastique catholique
 
 Paroisses
 
-91
-92
-93
-94
-95
-96
-97
-98
-99
-100
-101
-102
-103
 104
 105
 106
@@ -1341,20 +1481,20 @@ Paroisses
 118
 119
 120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
 
-Nuvilly
-Onnens
-Orsonnens
-Plaffeien
-Plasselb
-Ponthaux
-Pont-la-Ville
-Porsel
-Praroman
-Prez-vers-Noréaz
-Progens
-Promasens
-Rechthalten
 Remaufens
 Riaz
 Romont
@@ -1372,40 +1512,6 @@ Seiry
 Semsales
 Siviriez
 Sommentier
-
-30
-
-Statut ecclésiastique catholique
-
-191.0.11
-
-Paroisses
-
-121
-122
-123
-124
-125
-126
-127
-128
-129
-130
-131
-132
-133
-134
-135
-136
-137
-138
-139
-140
-141
-142
-143
-144
-
 Sorens
 Surpierre
 Tafers
@@ -1419,6 +1525,27 @@ Villarepos
 Villarimboud
 Villarlod
 Villars-sous-Mont
+
+29
+
+Statut ecclésiastique catholique
+
+191.0.11
+
+Paroisses
+
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+
 Villars-sur-Glâne
 Villarsiviriaux
 Villarvolard
@@ -1431,4 +1558,4 @@ Vuisternens-en-Ogoz
 Wallenried
 Wünnewil-Flamatt
 
-31
+30
