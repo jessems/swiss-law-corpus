@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.11"
 title: "Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation des vins d'appellation d'origine contrôlée (AOC)"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/62480/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11809"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ d'une commission de dégustation
 des vins d'appellation d'origine contrôlée (AOC)
 
 Etat au
-1er mars 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté concernant les appellations des vins de Neuchâtel, du 4 juillet
@@ -78,7 +79,9 @@ appréciation préliminaire sur un vin; la demande doit alors être accompagnée
 de tous les renseignements nécessaires et de deux échantillons d'au moins
 7 dl chacun. Cette appréciation préliminaire n'engage pas la commission.
 
-FO 2007 No 50
+o
+
+FO 2007 N 50
 1)
 RSN 916.120.1
 
@@ -184,12 +187,11 @@ commission AOC.
 
 La décision du service de la consommation et des affaires vétérinaires peut
 faire l'objet d'un recours auprès du Département de l'économie, puis du
-Tribunal administratif.
+Tribunal cantonal.
 4
 
 La loi sur la procédure et la juridiction administratives, du 27 juin 19793), est
 applicable.
-
 Financement
 
 Art. 7 1Lorsque les dégustations sont effectuées dans le cadre du contrôle
@@ -225,9 +227,12 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 2)
+
 3)
 
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 RSN 152.130
 
 3
