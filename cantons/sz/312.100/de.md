@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.100"
 title: "Gesetz über die Landwirtschaft"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/85203/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17281"
 format: "pdf"
 ---
@@ -64,7 +64,7 @@ c) Amt
 
 Das zuständige Amt vollzieht die Landwirtschaftsgesetzgebung, soweit dieses
 Gesetz oder dessen Ausführungsbestimmungen nichts anderes vorsehen.
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 1
 
@@ -191,7 +191,7 @@ Betriebshilfe
 Der Kanton gewährt Betriebshilfe als zinslose Darlehen nach der Bundesgesetzgebung (Art. 78 ff. LwG), um:
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 3
 
@@ -302,13 +302,14 @@ Bestimmungen des Steuergesetzes14 über das Einspracheverfahren gelten sinngemä
 Das Verwaltungsgericht beurteilt Beschwerden gegen Einspracheentscheide der
 kantonalen Steuerkommission und gegen Verfügungen der Bewilligungsbehörde
 gemäss Art. 90 Bst. a BGBB.
-§ 25
+§ 25 15
 
 4. Einzelrichter
 
-Der Einzelrichter entscheidet im beschleunigten Verfahren zivilrechtliche Streitigkeiten über das Kaufs- und Vorkaufsrecht der Verwandten (Art. 25 und 42
-BGBB) sowie das Vorkaufsrecht des Pächters (Art. 47 BGBB).
-SRSZ 1.2.2010
+Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten über das Kaufs- und
+Vorkaufsrecht der Verwandten (Art. 25 und 42 BGBB) sowie das Vorkaufsrecht
+des Pächters (Art. 47 BGBB).
+SRSZ 1.2.2011
 
 5
 
@@ -374,21 +375,22 @@ sechs Monate nachdem er von der Ausübung des Vorpachtrechts Kenntnis erhalten h
 3. Verwaltungsgericht
 
 Das Verwaltungsgericht beurteilt Beschwerden gegen Verfügungen der Bewilligungsbehörde.
-§ 31
+§ 31 16
 
 4. Einzelrichter
 
-Der Einzelrichter entscheidet im beschleunigten Verfahren zivilrechtliche Streitigkeiten aus Verträgen über die landwirtschaftliche Pacht und Begehren um
-Erstreckung des Pachtverhältnisses (Art. 15 Abs. 3 und 26 LPG).
+Der Einzelrichter entscheidet zivilrechtliche Streitigkeiten aus Verträgen über die
+landwirtschaftliche Pacht und Begehren um Erstreckung des Pachtverhältnisses
+(Art. 15 Abs. 3 und 26 LPG).
 VIII. Verfahren, Verwaltungsmassnahmen und Strafbestimmung
 § 32
 
 1. Verwaltungsverfahren
 
 1
-Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege15
+Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege17
 sowie nach der Gebührenordnung für die Verwaltung und die Rechtspflege im
-Kanton Schwyz.16
+Kanton Schwyz.18
 2
 Abweichende Bestimmungen dieses Gesetzes und des Bundesrechtes bleiben
 vorbehalten.
@@ -404,7 +406,6 @@ Verfügungen verletzt.
 
 3. Rückerstattung von Beiträgen
 
-1
 Sind die Voraussetzungen, unter denen ein Beitrag gewährt wurde, nicht mehr
 erfüllt oder werden Auflagen oder Bedingungen nicht eingehalten, so ist er zurückzuerstatten.
 2
@@ -417,8 +418,9 @@ seit der Schlusszahlung des Kantons verwirkt.
 Muss der Kanton dem Bund Beiträge wegen grober Vernachlässigung der Bewirtschaftung oder des Unterhalts sowie unsachgemässer Pflege zurückerstatten
 (Art. 103 Abs. 2 LwG), tritt er im Zeitpunkt der Rückzahlung in die Ansprüche
 des Bundes gegen den Leistungsempfänger ein.
+1
 
-§ 35 17
+§ 35 19
 
 4. Strafbestimmung
 
@@ -426,7 +428,7 @@ Mit Busse bis Fr. 40 000.-- wird bestraft, wer:
 a) Vorschriften über die standortgerechte, umweltschonende und nachhaltige
 Nutzung der Alpen verletzt;
 b) in einem Beitragsverfahren unwahre oder täuschende Angaben macht.
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 7
 
@@ -460,18 +462,18 @@ Der Elementarschadenfonds und der Landwirtschaftsfonds werden mit Inkrafttreten 
 4. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a) Gesetz über die Landwirtschaft vom 5. Februar 1976;18
-b) Allgemeine Landwirtschaftsverordnung vom 27. April 1977;19
-c) Verordnung über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 8. Februar 1990;20
+a) Gesetz über die Landwirtschaft vom 5. Februar 1976;20
+b) Allgemeine Landwirtschaftsverordnung vom 27. April 1977;21
+c) Verordnung über die Bewirtschaftungsbeiträge für landwirtschaftlich genutzte Steillagen vom 8. Februar 1990;22
 d) Verordnung über die Förderung der Tierzucht und des Viehabsatzes vom
-17. Mai 1978.21
-§ 40 22
+17. Mai 1978.23
+§ 40 24
 
 5. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 a) Verordnung über land- und forstwirtschaftliche Flurgenossenschaften sowie
-Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979:23
+Einzelmassnahmen zur Bodenverbesserung vom 28. Juni 1979:25
 
 § 2 Abs. 1
 1
@@ -482,11 +484,11 @@ wird aufgehoben
 8
 
 312.100
-b) Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002:24
+b) Verordnung zur Öko-Qualitätsverordnung vom 17. April 2002:26
 
 §§ 1 – 4
 werden aufgehoben
-c) Verordnung über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe (LSchätzV) vom 21. April 2004:25
+c) Verordnung über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe (LSchätzV) vom 21. April 2004:27
 
 § 1 Abs. 2
 2
@@ -495,7 +497,7 @@ Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991
 fällt. Die Zuordnung in landwirtschaftliche Grundstücke und landwirtschaftliche
 Gewerbe erfolgt analog Art. 7 Abs. 1 BGBB oder Art. 5 Bst. a BGBB i.V.m. § 22
 Abs. 2 des Gesetzes über die Landwirtschaft (LG) vom 26. November 2003.
-Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.26
+Vorbehalten bleibt § 42 Abs. 2 Satz 2 StG.28
 § 12 Bst. a
 (Eigentümer, welche die landwirtschaftliche Liegenschaft mit der Absicht der
 regelmässigen Gewinnerzielung selber bewirtschaften und denen gemäss eidg.
@@ -512,13 +514,13 @@ b) sofern die zur Bewirtschaftung des Landwirtschaftsbetriebes benötigte Standa
 Eine landwirtschaftliche Nutzung der Grundstücke im Sinne von § 42 Abs. 2
 StG liegt vor, wenn die Voraussetzungen eines landwirtschaftlichen Gewerbes
 erfüllt sind (Art. 7 BGBB sowie § 22 Abs. 2 LG).
-§ 40a 27
+§ 40a 29
 
 5a. Übergangsbestimmung zur Änderung vom 21. Oktober 2009
 
 Die Übergangsbestimmungen in Art. 94 und 95 BGBB gelten sinngemäss auch
 für die Änderung vom 21. Oktober 2009 dieses Gesetzes.
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 9
 
@@ -536,13 +538,13 @@ Dieses Gesetz wird der Volksabstimmung unterbreitet.
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat holt die Genehmigung des Bundes ein und bestimmt den
-Zeitpunkt des Inkrafttretens.28
+Zeitpunkt des Inkrafttretens.30
 1
 2
 
 1
-GS 20-452 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115c) und vom 21.
-Oktober 2009 (GS 22-78).
+GS 20-452 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115c), vom 21.
+Oktober 2009 (GS 22-78) und vom 18. November 2009 (Justizverordnung, GS 22-82y).
 2
 Angenommen in der Volksabstimmung vom 8. Februar 2004 mit 27 608 Ja gegen 10 805 Nein
 (Abl 2004 237).
@@ -572,34 +574,38 @@ SR 211.412.11.
 14
 SRSZ 172.200.
 15
-SRSZ 234.110.
+Fassung vom 18. November 2009.
 16
-SRSZ 173.111.
+Fassung vom 18. November 2009.
 17
-Fassung vom 21. Oktober 2009.
+SRSZ 234.110.
 18
-GS 16-740.
+SRSZ 173.111.
 19
-GS 16-829.
+Fassung vom 21. Oktober 2009.
 20
-GS 18-30.
+GS 16-740.
 21
-GS 17-31.
+GS 16-829.
 22
-Bst. c neu eingefügt am 21. Oktober 2009.
+GS 18-30.
 23
-SRSZ 312.310.
+GS 17-31.
 24
-SRSZ 312.220.
+Bst. c neu eingefügt am 21. Oktober 2009.
 25
-SRSZ 172.220.
+SRSZ 312.310.
 26
-SRSZ 172.200.
+SRSZ 312.220.
 27
-Neu eingefügt am 21. Oktober 2009.
+SRSZ 172.220.
 28
+SRSZ 172.200.
+29
+Neu eingefügt am 21. Oktober 2009.
+30
 1. Januar 2005 (Abl 2004 1834). Änderungen vom 28. März 2007 sind am 1. Januar 2008
-(Abl 2007 2398) und vom 21. Oktober 2009 am 1. Januar 2010 (Abl 2009 2870) in Kraft
-getreten.
+(Abl 2007 2398), vom 21. Oktober 2009 am 1. Januar 2010 (Abl 2009 2870) und vom 18.
+November 2009 am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
 
 10
