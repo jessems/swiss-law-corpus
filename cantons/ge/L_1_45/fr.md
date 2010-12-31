@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178124/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178125/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -133,7 +133,7 @@ Intérêts courus
 hypothèque en premier rang.
 Voie de recours
 
-7 La décision du Conseil d’Etat d’exercer son droit de préemption peut faire l’objet d’un recours auprès du Tribunal administratif.
+7 La décision du Conseil d’Etat d’exercer son droit de préemption peut faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (11).
 
 Section 3 Droit de réméré
 Art. 13 Principe
@@ -191,6 +191,7 @@ Entrée en vigueur
 17.11.2006
 18.09.2009
 18.05.2010
+01.01.2011
 
 16.04.1988
 11.06.1988
@@ -202,6 +203,7 @@ Entrée en vigueur
 27.01.2007
 24.11.2009
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 2, 4-5, 8/a
@@ -214,3 +216,4 @@ Modifications :
 8. n.t. : 15
 9. n. : 4/3, 4/4
 10. n.t. : rectification selon 7C/1, B 2 05 (5/1)
+11. n.t. : rectification selon 7C/1, B 2 05 (12/7)
