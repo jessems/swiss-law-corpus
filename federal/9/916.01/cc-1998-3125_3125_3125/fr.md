@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20101201-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er décembre 2010)
+du 7 décembre 1998 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -503,8 +503,7 @@ Agriculture
 2 On ne peut faire valoir une prestation en faveur de la production suisse que si les
 
 produits agricoles sont pris en charge directement du producteur et lui sont payés.
-Les exceptions à la prise en charge directe du producteur sont réglées dans les
-ordonnances spécifiques par produit.
+Les exceptions à la prise en charge directe du producteur sont réglées dans les ordonnances spécifiques par produit.
 3 Les exigences de qualité sont supposées remplies lorsque les produits agricoles
 
 correspondent aux critères de qualité des maisons ou des organisations chargées, par
@@ -977,8 +976,7 @@ par les entreprises de conditionnement durant la période de référence;
 c.
 
 s’agissant des pommes de terre destinées à la transformation, la quantité de
-pommes de terre prises en charge par les entreprises de transformation
-durant la période de référence.
+pommes de terre prises en charge par les entreprises de transformation durant la période de référence.
 
 2 Est réputée période de référence, l’intervalle entre le 18e (juillet) et le 7e mois
 
@@ -1290,9 +1288,9 @@ l’accord du 26 oct. 2004 entre la Suisse et la CE sur les produits agricoles t
 2995), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de l’O du
 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de l’O du 25 juin 2008 (RO 2008 3559),
 le ch. I de l’O du 6 mai 2009 (RO 2009 2585), le ch. I des O du DFE du 18 juin 2009
-(RO 2009 3141), du 21 juin 2010 (RO 2010 2851), le ch. I de l'O du DFE du 22 oct. 2010,
-(RO 2010 4933) et le ch. I de l'O de l'OFAG du 19 nov. 2010, en vigueur depuis le
-1er déc. 2010 (RO 2010 5535).
+(RO 2009 3141), du 21 juin 2010 (RO 2010 2851), du 23 nov. 2010 (RO 2010 5539), du
+21 déc. 2010 (RO 2010 6393) et le ch. I de l’O de l’OFAG du 22 déc. 2010, en vigueur
+depuis le 1er janv. 2011 (RO 2011 21).
 
 19
 
@@ -2599,17 +2597,17 @@ douane
 
 6.00
 5.00
-4.00 *
+1.00 *
 4.85
-4.00 *
+1.00 *
 0.35
-0.30 *
-3.00 *
+0.00 *
+0.00 *
 4.85
-3.00 *
+0.00 *
 0.35
-0.30 *
-4.00 *
+0.00 *
+1.00 *
 4.85
 0.00
 0.00
@@ -2625,11 +2623,11 @@ douane
 45.90
 0.00
 0.00
-4.00 *
+1.00 *
 0.15
 0.95
 28.35
-6.00 *
+3.00 *
 
 Numéro
 du tarif
@@ -2673,38 +2671,38 @@ douane
 [1]
 
 6.00
-3.00 *
-0.40 *
-4.00 *
+0.00 *
+0.10 *
+1.00 *
 4.85
-3.00 *
+0.00 *
 1.25
-0.30 *
-3.00 *
+0.00 *
+0.00 *
 4.85
-3.00 *
+0.00 *
 0.35
-0.40 *
+0.10 *
 0.00
 0.00
 0.00
 0.00
 5.00
-6.00 *
-6.00 *
-8.00 *
 3.00 *
-6.00 *
+3.00 *
+8.00
+2.50 *
+5.00 *
 0.00
 43.00
-7.00
+4.00 *
 0.95
 3.35
-0.10 *
+0.05 *
 0.95
 8.00
-13.00
-0.20 *
+10.00 *
+0.10 *
 
 Numéro
 du tarif
@@ -2748,38 +2746,38 @@ douane
 [1]
 
 0.00
-7.00
+4.00 *
 1.25
-0.40 *
-3.00 *
+0.10 *
+0.00 *
 4.85
-3.00 *
+0.00 *
 1.25
-0.30 *
-3.00 *
+0.00 *
+0.00 *
 4.85
-3.00 *
+0.00 *
 0.35
 0.00
 2.00
 2.00
 5.00
 0.00
-0.60 *
-0.60 *
-0.80 *
-0.20 *
-0.90 *
+0.30 *
+0.30 *
+0.80
+0.15 *
+0.75 *
 45.90
 0.85
-0.70
+0.40 *
 0.00
 0.00
 0.95
 0.00
 0.25
-1.30
-11.00 *
+1.00 *
+8.00 *
 
 Numéro
 du tarif
@@ -2823,18 +2821,18 @@ douane
 [1]
 
 5.00
-7.00
 4.00 *
+1.00 *
 0.35
-0.30 *
-3.00 *
+0.00 *
+0.00 *
 4.85
-3.00 *
+0.00 *
 1.25
-0.30 *
-3.00 *
+0.00 *
+0.00 *
 4.85
-4.00 *
+1.00 *
 0.00
 0.00
 0.00
@@ -2843,10 +2841,10 @@ douane
 40.00
 55.00
 51.50
-1.40 *
+1.15 *
 42.00
 0.00
-1.75
+1.00 *
 0.95
 3.35
 0.95
@@ -2854,7 +2852,7 @@ douane
 0.00
 57.00
 0.95
-8.00 *
+5.00 *
 
 916.01
 
@@ -2918,12 +2916,13 @@ du tarif
 1212.9911
 1213.0099
 1404.9010
+1501.0023
 
 Droit de
 douane
 [1]
 
-13.00 *
+13.00
 3.00
 38.00
 38.00
@@ -2936,7 +2935,7 @@ douane
 10.35
 10.35
 10.35
-7.00 *
+4.00 *
 3.00
 5.00
 0.00
@@ -2962,7 +2961,7 @@ douane
 5.00
 0.10
 71.40
-3.00
+0.00 *
 0.10
 57.15
 6.00
@@ -2978,6 +2977,7 @@ douane
 11.00
 1.00
 0.00
+12.00
 
 Numéro
 du tarif
@@ -3037,23 +3037,24 @@ du tarif
 1212.9922
 1214.1010
 1501.0012
+1502.0011
 
 Droit de
 douane
 [1]
 
-11.00 *
-11.00 *
-11.00 *
-14.00 *
+11.00
+8.00 *
+8.00 *
+14.00
 1.00
-11.00 *
-13.00 *
-11.00 *
-17.00 *
-12.00
+8.00 *
+10.00 *
+8.00 *
+14.00 *
+9.00 *
 2.00
-16.00 *
+13.00 *
 2.00
 3.00
 0.00
@@ -3095,15 +3096,9 @@ douane
 8.00
 16.00
 0.00
-2.00 *
+2.00
 0.00
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
+2.00
 
 Numéro
 du tarif
@@ -3163,8 +3158,13 @@ du tarif
 1212.9991
 1214.9011
 1501.0013
+1502.0012
 
-9.00
+Droit de
+douane
+[1]
+
+6.00 *
 4.85
 4.85
 10.35
@@ -3219,6 +3219,10 @@ du tarif
 10.00
 0.00
 0.00
+0.00
+
+Numéro
+du tarif
 
 1102.9013
 1103.1112
@@ -3275,22 +3279,23 @@ du tarif
 1213.0091
 1214.9019
 1501.0022
+1502.0019
 
 Droit de
 douane
 [1]
 
-16.00
-11.00 *
-12.00
-9.00
 13.00 *
-14.00 *
-12.00
-14.00 *
-12.00
+8.00 *
+9.00 *
+9.00
 10.00 *
-14.00 *
+14.00
+12.00
+13.00 *
+12.00
+7.00 *
+13.00 *
 6.00
 12.00
 0.00
@@ -3335,15 +3340,24 @@ douane
 0.00
 5.00
 0.00
+0.00
 
 31
 
 916.01
 
+Agriculture
+
 Numéro
 du tarif
 
-1501.0023
+Droit de
+douane
+[1]
+
+Numéro
+du tarif
+
 1503.0010
 1505.0011
 1506.0019
@@ -3372,13 +3386,6 @@ du tarif
 3505.1010
 3823.1210
 
-Agriculture
-
-Droit de
-douane
-[1]
-
-12.00
 7.00
 0.00
 12.00
@@ -3397,7 +3404,7 @@ douane
 0.00
 0.00
 0.00
-0.00 *
+0.00
 0.00
 2.00
 0.00
@@ -3407,10 +3414,6 @@ douane
 0.00
 5.00
 
-Numéro
-du tarif
-
-1502.0011
 1504.1091
 1505.0091
 1507.1010
@@ -3443,7 +3446,6 @@ Droit de
 douane
 [1]
 
-2.00
 0.00
 12.00
 0.00
@@ -3461,14 +3463,14 @@ douane
 0.00
 0.00
 10.00
-0.00 *
-0.00 *
+0.00
+0.00
 3.00
 1.00
 0.00
 2.00
-4.00 *
-163.10 *
+2.00 *
+162.90 *
 13.00
 0.00
 
@@ -3479,7 +3481,6 @@ Droit de
 douane
 [1]
 
-1502.0012
 1504.2010
 1506.0011
 1507.9011
@@ -3509,7 +3510,6 @@ douane
 
 0.00
 0.00
-0.00
 35.00
 16.00
 0.00
@@ -3525,20 +3525,19 @@ douane
 0.00
 0.00
 17.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
 0.00
 4.00
 0.00
-4.70 *
+3.00 *
 19.00
 
 Numéro
 du tarif
 
-1502.0019
 1504.3010
 1506.0012
 1507.9091
@@ -3572,7 +3571,6 @@ douane
 
 0.00
 0.00
-0.00
 9.00
 0.00
 0.00
@@ -3588,14 +3586,14 @@ douane
 3.00
 0.00
 19.00
-3.00 *
+3.00
 15.00
 0.00
 0.00
 1.00
 0.00
-4.70 *
-4.70 *
+3.00 *
+3.00 *
 0.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -3621,6 +3619,7 @@ douane
 1103.2091
 1104.1991
 1104.2921
+1107.1011
 
 32
 
@@ -3644,6 +3643,7 @@ douane
 1104.1210
 1104.2210
 1104.2931
+1107.1091
 
 0713.1092
 0713.3112
@@ -3665,6 +3665,7 @@ douane
 1104.1911
 1104.2310
 1104.2991
+1107.2011
 
 0713.2012
 0713.3113
@@ -3686,27 +3687,24 @@ douane
 1104.1921
 1104.2911
 1104.3091
+1107.2091
 
 916.01
 
 Importations agricoles
 
-1107.1011
 1108.1110
 1108.1911
 1209.2912
 
-1107.1091
 1108.1210
 1108.1991
 1209.9912
 
-1107.2011
 1108.1310
 1108.2010
 1213.0091
 
-1107.2091
 1108.1410
 1201.0091
 1214.9011
@@ -3725,7 +3723,7 @@ Texte complémentaire
 (Fr.)
 
 1001. 1032
-9032
+1001. 9032
 1002. 0032
 1007. 0021
 1008. 1021
@@ -3768,86 +3766,89 @@ Texte complémentaire
 1092
 1093
 2012
+2092
 
 1.00
-19.30
-19.30
-19.30
-19.30
-19.30
-19.30
-19.30
-63.80
-50.70
-50.70
-52.90
-50.70
-50.30
-50.70
+14.60
+14.60
+14.60
+14.60
+14.60
+14.60
+14.60
+54.90
+44.40
+44.40
+23.60
+44.40
+25.60
+44.40
 23.40
-50.70
-66.00
-50.70
-57.10
-52.90
-50.70
-50.70
-50.70
-50.70
-50.70
-58.30
-50.70
-52.90
-50.70
-50.70
-55.40
-83.90
-52.90
-50.70
-50.70
-52.90
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
-50.70
+44.40
+25.00
+44.40
+21.80
+26.10
+44.40
+44.40
+44.40
+44.40
+44.40
+21.80
+44.40
+25.90
+44.40
+44.40
+21.70
+26.90
+46.10
+44.40
+44.40
+25.90
+44.40
+44.40
+44.40
+44.40
+44.40
+44.40
+44.40
+44.40
 
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
 
 33
 
@@ -3867,7 +3868,6 @@ Texte complémentaire
 
 (Fr.)
 
-2092
 2093
 2099
 1201. 0099
@@ -3908,9 +3908,8 @@ Texte complémentaire
 1212. 9190
 9919
 
-50.70
-50.70
-50.70
+44.40
+44.40
 –.10
 –.10
 –.10
@@ -3918,9 +3917,8 @@ Texte complémentaire
 –.10
 –.10
 
-pas de PGI exigé
-pas de PGI exigé
-pas de PGI exigé
+Pas de PGI exigé
+Pas de PGI exigé
 PGI exigé pour les semences
 pas de PGI exigé
 pas de PGI exigé
@@ -4377,17 +4375,17 @@ par 100 kg brut
 18.70
 18.70
 0.00
-0.50
+0.00
 61.00
-0.60
-1.30
-5.20
+0.00
+0.00
+5.00
 61.00
-1.30
 0.00
 0.00
 0.00
-0.60
+0.00
+0.00
 18.70
 18.70
 0.00
