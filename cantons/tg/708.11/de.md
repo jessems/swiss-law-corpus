@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "708.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2006-11-01"
-source: "https://www.lexfind.ch/tolv/87689/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/87691/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17784"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Feuerschutzbewilligung
 
 1) 708.1
 
-1/2007
+1/2011
 
 1
 
@@ -74,7 +74,7 @@ allfällige Beanstandungen zu enthalten.
 Privaten Unternehmen können Kontrollaufträge erteilt werden.
 1
 
-II. Löschwasserversorung
+II. Löschwasserversorgung
 Grundsätze
 
 Löschwassermenge
@@ -102,7 +102,7 @@ Feuerschutzamtes unterschritten werden.
 Der Löschwasservorrat darf für den Löscheinsatz der Feuerwehr verwendet werden. Der Feuerwehrkommandant oder die Feuerwehrkommandantin ist rechtzeitig von der Reinigung oder Reparatur der Löschwasserbehälter, Feuerweiher oder angeschlossener Leitungen zu verständigen.
 Für die Zeit der Reparatur oder Reinigung sind taugliche Ersatzmassnahmen vorzukehren.
 
-1/2007
+1/2011
 
 Feuerschutz - RRV
 
@@ -135,7 +135,7 @@ Gebäude sind im Anhang festgelegt.
 Wählbar als Kommandant/Kommandantin oder -Stellvertreter/-Stellvertreterin einer Stützpunktfeuerwehr sind Offiziere, welche die schweizerischen Feuerwehrinstruktorenkurse I und II erfolgreich abgeschlossen
 haben.
 
-1/2007
+1/2011
 
 Stützpunktfeuerwehren
 
@@ -206,7 +206,7 @@ Die Feuerwehrpflicht für Ehegatten beginnt in dem Jahr, in dem der
 jüngere Partner in das Pflichtalter eintritt und endet in dem Jahr, in dem
 der ältere Partner aus dem Pflichtalter austritt.
 
-1/2007
+1/2011
 
 Feuerschutz - RRV
 
@@ -257,7 +257,7 @@ Die Feuerwehr hat die Untersuchungsbehörden zu unterstützen.
 Gebäudeteile dürfen nur mit Zustimmung der Untersuchungsbehörde
 und der Gebäudeversicherung niedergerissen werden.
 
-1/2007
+1/2011
 
 708.11
 
@@ -298,15 +298,15 @@ Die Benützung von Feuerwehrmaterial zu fremden Zwecken bedarf der
 Zustimmung des Feuerwehrinspektors.
 1
 
-§ 26
-Über jeden Einsatz hat der Schadenplatzkommandant oder die Schadenplatzkommandantin dem Bezirksamt, der Gemeinde, dem Feuerwehrinspektor sowie den zuständigen kantonalen Ämtern schriftlich Bericht zu
-erstatten.
+§ 26 1)
+Über jeden Einsatz hat die Schadenplatzkommandantin oder der
+Schadenplatzkommandant der Gemeinde, dem Feuerwehrinspektor sowie
+den zuständigen kantonalen Ämtern schriftlich Bericht zu erstatten.
 § 27
 Die Feuerwehr darf bei Unruhen nur zur Schadenbekämpfung eingesetzt
 werden.
 
 IV. Schlussbestimmungen
-§ 28
 Bestehende
 Bauten und
 Anlagen
@@ -315,25 +315,26 @@ Aufhebung
 bisherigen
 Rechtes
 
+§ 28
 1
-Bauten und Anlagen, die vor dem Inkrafttreten des Gesetzes 1) und dieser
+Bauten und Anlagen, die vor dem Inkrafttreten des Gesetzes und dieser
 Verordnung errichtet worden sind, müssen den neuen Bestimmungen
 angepasst werden, wenn eine besondere Gefahr besteht.
 2
 Sie sind den neuen Vorschriften, insbesondere bei Um-, Anbau oder
 Zweckänderung, anzupassen.
-
 § 29
 Die Verordnung des Regierungsrates zum Gesetz über den Feuerschutz
 vom 19. September 1977 wird aufgehoben.
 
-1) 708.1
+1) Fassung
+
+gemäss RRV vom 21. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
 
 6
 
-1/2007
-
-708.11
+1/2011
 
 Feuerschutz - RRV
 
@@ -342,11 +343,23 @@ Das Gesetz über den Feuerschutz vom 19. Januar 1994 1) und diese
 Verordnung treten mit Ausnahme der §§ 38 und 41 des Gesetzes auf den
 1. Januar 1995 in Kraft.
 
+708.11
+
 Inkrafttreten
+
+1) 708.1
+
+1/2011
+
+7
+
+708.11
+
+Feuerschutz - RRV
 
 Anhang
 
-2)
+1)
 
 Zuteilung von Gemeinden und Ortsteilen zu den Feuerwehrstützpunkten
 Kantonale Stützpunkte
@@ -367,6 +380,14 @@ Hohentannen
 Kradolf-Schönenberg
 Zihlschlacht-Sitterdorf
 Ortsteil Götighofen
+Kreuzlingen (mit Bottighofen)
+Altnau
+Ermatingen
+Güttingen
+Lengwil
+Kemmental (ohne Ortsteile Dotnacht und Hugelshofen)
+Langrickenbach (ohne Ortsteile
+Dünnershaus, Eggethof, Neuhof,
 
 Diessenhofen
 Schlattingen)
@@ -387,60 +408,49 @@ Stettfurt
 Thundorf
 Thur-Seebach
 
-1) 708.1
-2) Fassung gemäss RRV vom 24. Oktober 2006.
-
-1/2007
-
-7
-
-708.11
-
-Feuerschutz - RRV
-
-Kreuzlingen (mit Bottighofen)
-Altnau
-Ermatingen
-Güttingen
-Lengwil
-Kemmental (ohne Ortsteile Dotnacht und Hugelshofen)
-Langrickenbach (ohne Ortsteile
-Dünnershaus, Eggethof, Neuhof,
-Neuhaus und Rutishausen)
-Münsterlingen
-Tägerwilen/Gottlieben
-Wäldi
-Ortsteile Ast, Graltshausen und
-Lanzendorn
-
 Raperswilen
 Salenstein
-
 Weinfelden
 Amlikon-Bissegg
 Berg (ohne Ortsteile Ast, Graltshausen und Lanzendorn)
 Birwinken
 Bürglen
+
+1) Fassung gemäss RRV vom 24. Oktober 2006.
+
+8
+
+1/2011
+
+708.11
+
+Feuerschutz - RRV
+
 Bussnang
+Neuhaus und Rutishausen)
 Märstetten
+Münsterlingen
 Schönholzerswilen
+Tägerwilen/Gottlieben
 Sulgen (ohne Ortsteil Götighofen)
-Wigoltingen
+Wäldi
+Ortsteile Ast, Graltshausen und Wigoltingen
+Lanzendorn
 Ortsteile Dotnacht und Hugelshofen
-Münchwilen
 Ortsteile Märwil und Buch bei
+Münchwilen
 Affeltrangen/Lommis (ohne Orts- Märwil
 teile Märwil und Buch bei Märwil)
 Bettwiesen
 Ausserkantonale Stützpunkte
-Bichelsee-Balterswil
-Zugeteilte Gemeinden und OrtsEschlikon
+Zugeteilte Gemeinden und OrtsBichelsee-Balterswil
 teile
+Eschlikon
 Fischingen
-Sirnach (ohne Ortsteil Busswil)
 Ossingen ZH
-Tobel
+Sirnach (ohne Ortsteil Busswil)
 Neunforn
+Tobel
 Wängi
 Romanshorn
 Dozwil/Kesswil/Uttwil
@@ -450,7 +460,7 @@ Berlingen
 Homburg
 Mammern
 
-8
+1/2011
 
 Stein am Rhein SH
 Eschenz
@@ -461,4 +471,4 @@ Braunau
 Wuppenau
 Ortsteil Busswil
 
-1/2007
+9
