@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "930.1"
 title: "Loi sur les activités économiques"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/48306/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9103"
 format: "pdf"
 ---
@@ -250,10 +250,10 @@ de 06h00 à 18h30 du lundi au vendredi;
 de 06h00 à 17h00 le samedi;
 le dimanche, les jours fériés officiels ainsi que le 26 décembre, seuls
 peuvent ouvrir :
-de 06h00 à 19h00, les magasins et les dépôts de marchandises qui
-emploient exclusivement du personnel familial (art. 4 de la loi
-fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et
-le commerce (Loi sur le travail)10));
+de 06h00 à 19h00, les magasins et les dépôts de marchandises
+qui emploient exclusivement du personnel familial (art. 4 de la loi
+fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat
+et le commerce (Loi sur le travail)10));
 de 06h00 à 19h00, les magasins de fleurs, boulangeries,
 pâtisseries et confiseries;
 les pharmacies qui assurent la permanence du service d'urgence,
@@ -535,19 +535,7 @@ Lorsque ces décisions sont rendues dans le cadre d'une procédure d'octroi
 du permis de construire, elles peuvent faire l'objet d'une opposition et d'un
 recours conformément à la loi sur les constructions et l'aménagement du
 territoire8).
-Litiges en
-matière de
-concurrence
-déloyale
-
-Art. 38 1 Les litiges en matière de concurrence déloyale sont soumis à la
-procédure sommaire au sens des articles 306 et suivants du Code de
-procédure civile14), jusqu'à concurrence d'une valeur litigieuse fixée par le
-Conseil fédéral.
-2
-
-La procédure sommaire s’applique également aux procédures sans valeur
-litigieuse.
+Art. 3816)
 TITRE HUITIEME : Infractions pénales
 Fausses
 indications
@@ -575,15 +563,16 @@ Soustraction
 Art. 42 Si l'infraction à la présente loi ou à ses ordonnances d'exécution est
 liée à la soustraction d'un émolument, l'auteur de l'infraction sera, en sus de
 la peine, condamné par le juge à payer les montants éludés.
-10
-
-930.1
 
 Droit fédéral
 
 Art. 43 Le droit fédéral est réservé.
-TITRE NEUVIEME : Dispositions transitoires et finales
 
+10
+
+930.1
+
+TITRE NEUVIEME : Dispositions transitoires et finales
 Droit transitoire
 
 Art. 44 1 Les autorisations délivrées en vertu d'actes législatifs abrogés par
@@ -655,6 +644,9 @@ RS 311.0
 RSJU 271.1
 15)
 1er août 2008
+16)
+Abrogé par l'article 17, chiffre 7, de la loi d'introduction du Code de procédure civile
+suisse du 16 juin 2010, en vigueur depuis le 1er janvier 2011(RSJU 271.1)
 2)
 
 12
