@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/176388/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -470,7 +470,7 @@ d) adopter les décisions de taxation d’office lorsqu’un employeur ou une em
 son calcul; si l’employeur persiste à ne pas remplir ses obligations les années suivantes, le montant de la taxation d’office est majoré;
 e) procéder au recouvrement de la cotisation.
 Art. 66 Recours et force exécutoire des décisions
-1 Les décisions prises en application de l'article 65, lettres a, b et d, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales.
+1 Les décisions prises en application de l’article 65, lettres a, b et d, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la Cour de justice. (9)
 2 Le délai de recours est de 30 jours à compter de la notification de la décision.
 3 Sont assimilées à un jugement exécutoire, au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les décisions prises par les caisses
 d’allocations familiales qui n’ont pas fait l’objet d’un recours dans les 30 jours suivant leur notification.
@@ -488,7 +488,7 @@ Art. 70 Conditions de prise en charge des mesures
 2 L’unanimité des parties est requise pour l’acceptation par la direction de la fondation (5) des requêtes présentées.
 3 La direction de la fondation (5) établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil interprofessionnel pour la formation.
 Art. 71 Recours
-Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès du Tribunal administratif.
+Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (10).
 Art. 71A(5) Approbation des statuts
 Les statuts de la fondation, tels qu'ils ont été adoptés par les membres de la fondation le 7 octobre 2008, sont approuvés.
 
@@ -603,7 +603,7 @@ a) forme des personnes sans en avoir obtenu l’autorisation de la part de l’o
 b) forme des personnes sans avoir conclu un contrat d’apprentissage, sans avoir soumis le contrat d’apprentissage à l’approbation de l’office ou en le lui soumettant tardivement;
 c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans avoir suivi avec succès une procédure de qualification équivalente;
 
-d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente .
+d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente.
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées.
 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
 Art. 86 Compétences pénales
@@ -929,6 +929,12 @@ L sur la formation professionnelle
 18.05.2010
 31.08.2010
 
+26.09.2010
+01.01.2011
+
+01.01.2011
+01.01.2011
+
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
 2. n. : 60/5
@@ -941,3 +947,5 @@ Remplacement de « fonds » par « fondation » : 60/2, 60/3, 61 (note), 61/1, 6
 7. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 8. n.t. : 78/1, 81/1;
 a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
+9. n.t. : 66/1
+10. n.t. : rectification selon 7C/1, B 2 05 (71)
