@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "342.11"
 title: "Empfehlung über die Bedingungen und die Modalitäten des Vollzugsplans für Strafen und Massnahmen im ordentlichen und im vorzeitigen Vollzug"
 lang: "fr"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/29881/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6245"
 format: "pdf"
 ---
@@ -16,13 +16,14 @@ du 25 septembre 2008
 relative aux conditions et aux modalités d’application du
 plan d’exécution de la sanction pénale en force ou subie à
 titre anticipé
-
 La Conférence latine des autorités cantonales compétentes en
 matière d’exécution des peines et des mesures
 Vu les articles 58, 74, 75, 84, 90, 372 al. 3, 378 et 380 du code pénal suisse
 du 21 décembre 1937 (CPS) ;
 Vu l’ordonnance du 19 septembre 2006 relative au code pénal suisse et au
 code pénal militaire (O-CP-CPM) ;
+Vu l’article 236 du code de procédure pénale suisse du 5 octobre 2007
+(CPP) ;
 Vu l’article 4 let. c du concordat du 10 avril 2006 sur l’exécution des
 peines privatives de liberté et des mesures concernant les adultes et les
 jeunes adultes dans les cantons latins (Concordat latin sur la détention
@@ -43,15 +44,14 @@ concernant les adultes et les jeunes adultes dans les cantons romands et
 Tessin est entré en vigueur le 1er novembre 2007. Pour être en conformité
 avec le nouveau droit fédéral, l’organe supérieur du concordat a édicté des
 recommandations qui remplaçaient les dispositions du concordat de 1984,
-avec effet au 1er janvier 2007. Elles sont actualisées compte tenu des
-modifications de la législation fédérale, de la pratique et des expériences
-
 1
 
 Sanction pénale, application du plan d'exécution – Recommandation
 
 342.11
 
+avec effet au 1er janvier 2007. Elles sont actualisées compte tenu des
+modifications de la législation fédérale, de la pratique et des expériences
 faites depuis lors ainsi que des normes et recommandations en particulier
 du droit international, respectivement du droit européen.
 Conformément à l’article 75 CPS, l’exécution de la peine privative de
@@ -90,14 +90,13 @@ Pour l’exécution des mesures institutionnelles et de traitement ambulatoire
 la mesure ou du début du traitement ambulatoire avec la personne
 concernée ou son représentant légal. Il porte notamment sur le traitement
 du trouble mental, de la dépendance ou du trouble du développement de la
-personnalité et sur les moyens d’éviter la mise en danger de tiers. En
-
 2
 
 Sanction pénale, application du plan d'exécution – Recommandation
 
 342.11
 
+personnalité et sur les moyens d’éviter la mise en danger de tiers. En
 revanche, pour les mesures applicables aux jeunes adultes, des dispositions
 particulières seront prises ultérieurement.
 Pour que ce dispositif apporte les résultats escomptés, il est essentiel
@@ -133,6 +132,7 @@ pénale ou de son exécution anticipée, de l’affectation, des moyens et du
 personnel de l’établissement dans lequel la personne détenue ou internée
 (ci-après, personne détenue) est placée.
 2 La planification de l’exécution de la sanction privative de liberté en force
+
 ou subie à titre anticipé est de la compétence de l’autorité de placement ou
 de celle désignée par le canton. Pour l’établir, l’autorité se fonde sur les
 éléments en sa possession.
@@ -140,13 +140,13 @@ de celle désignée par le canton. Pour l’établir, l’autorité se fonde sur
 est établi par la direction de l’établissement qui prend en compte,
 notamment, les caractéristiques de la délinquance, le dossier pénal de même
 que les besoins de la personne détenue et ceux de la collectivité, du
-personnel et des co-détenus. La direction y intègre les éléments apportés
 3
 
 Sanction pénale, application du plan d'exécution – Recommandation
 
 342.11
 
+personnel et des co-détenus. La direction y intègre les éléments apportés
 par les différents intervenants internes et externes (en particulier services
 médical, social, socio-éducatif, de formation et de probation). La
 participation active de la personne détenue concernée ou de son
@@ -161,10 +161,9 @@ libération conditionnelle si l’intéressé est astreint à une mesure ambulat
 d’accompagnement d’autre part.
 Art. 2
 
-Planification de l’exécution de la sanction pénale
-
+Etablissements ouverts ou établissements fermés pouvant
+disposer d’une section ouverte pour l’exécution des peines
 1 La planification de l’exécution de la sanction pénale en force ou subie à
-
 titre anticipé relève de la compétence des autorités de placement ou de
 celles désignées par le canton. Elle concerne l’exécution du jugement pénal
 ou de la décision d’exécution anticipée. Elle prend en compte le jugement,
@@ -172,27 +171,29 @@ les expertises et les avis des autorités et services intéressés, probation,
 migration, et préavis des commissions de dangerosité ou spécialisée, etc. ;
 il en est de même de la protection de la collectivité, du personnel et des codétenus.
 2 L’autorité de placement ou celle désignée par le canton se prononce sur :
+
 a) le choix de l’établissement dans lequel la personne détenue sera placée
 dès son entrée en détention et par la suite ;
 b) le début de l’entrée en détention et les différentes phases d’exécution de
-la sanction pénale ou de l’exécution anticipée ;
+la sanction pénale ou de l’exécution anticipée (art. 236 CPP) ;
 c) les cas à soumettre aux commissions spécialisées (art. 64c al. 1 et 75a
 CPS) ;
 d) la délégation totale ou partielle de la compétence d’octroyer des
 autorisations de sortie ;
-e) l’accord pour l’octroi d’élargissements du régime de détention, pour
-autant qu’ils ne soient pas de la compétence de l’établissement ;
+e) l’accord pour l’octroi d’allégements du régime de détention, pour autant
+qu’ils ne soient pas de la compétence de l’établissement ;
 f) le placement, respectivement l’interruption ou la fin du régime de
 sécurité renforcée, sous réserve de la décision. Est réservée la décision
 du directeur de l’établissement en cas de placement d’urgence qui doit
 immédiatement informer l’autorité de placement qui se prononce dans
 les 10 jours.
-3 Pour se prononcer, elle se fonde notamment sur :
 4
 
 Sanction pénale, application du plan d'exécution – Recommandation
 
 342.11
+
+3 Pour se prononcer, elle se fonde notamment sur :
 
 a) la situation de la personne détenue, soit notamment :
 aa) ses antécédents (casier judiciaire, etc.) ;
@@ -214,7 +215,7 @@ l’autorité judiciaire ou civile, les établissements et les services ou offic
 concernés, en particulier les commissions, les services de probation,
 sociaux, de police et de migration. Il en est de même pour la préparation
 des décisions relatives à l’application de la planification de l’exécution de
-la sanction pénale ou de l’exécution anticipée.
+la sanction pénale ou de l’exécution anticipée (art. 236 CPP).
 Art. 3
 
 Plan d’exécution de la sanction pénale en force ou subie à titre
@@ -237,12 +238,13 @@ collaborer à la mise en place de ce plan.
 
 Sanction pénale, application du plan d'exécution – Recommandation
 
-342.11
-
 Art. 4
+
+342.11
 
 Contenu du plan d’exécution de la sanction pénale en force ou
 subie à titre anticipé
+
 Ce plan contient en fonction de la durée du séjour les éléments suivants :
 a) Les dates de l’exécution de la sanction pénale ;
 b) Les données personnelles de la personne condamnée relatives à la
@@ -260,8 +262,8 @@ astreinte (ou incitée pour les internées), et de formation ou de
 perfectionnement ;
 g) Le régime progressif interne à l’établissement ;
 h) Les éléments relatifs aux différents bilans et à leurs validations ;
-i) Les conditions lui permettant de bénéficier d’un élargissement du
-régime de la liberté conditionnelle ;
+i) Les conditions lui permettant de bénéficier d’un allègement du régime
+de la liberté conditionnelle ;
 j) Les modalités permettant la réparation du tort causé au lésé (LAVI,
 etc.) ;
 k) Sa situation relationnelle et ses rapports avec l’extérieur ;
@@ -281,7 +283,6 @@ conséquences du plan d’exécution ou si elle ne peut pas s’exprimer lors de
 entretiens concernant ce plan, l’établissement peut faire participer à
 l’élaboration du plan d’exécution de la sanction pénale en force ou subie à
 titre anticipé, le représentant légal, ou une autre personne.
-
 6
 
 Sanction pénale, application du plan d'exécution – Recommandation
@@ -324,16 +325,17 @@ Art. 7
 
 Dispositions finales
 
-1
-
 La présente recommandation abroge la Recommandation No 2 du 27
 octobre 2006 relative aux conditions et aux modalités d’application du plan
 d’exécution de la sanction pénale ou à titre anticipé.
 2 La Conférence invite dès lors les gouvernements des cantons de la Suisse
 latine à adapter par la suite leurs règlementations cantonales relatives au
 plan d’exécution de la sanction pénale en force ou subie à titre anticipé.
+1
+
 3 La présente recommandation entre en vigueur le 1er novembre 2008.
 4 Elle est publiée sur le site Internet de la Conférence.
+
 7
 
 Sanction pénale, application du plan d'exécution – Recommandation
