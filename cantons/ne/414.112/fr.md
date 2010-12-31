@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.112"
 title: "Loi sur le fonds pour l'insertion professionnelle des personnes de moins de 30 ans"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63084/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12001"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Loi
 sur le fonds pour l'insertion professionnelle
 des personnes de moins de 30 ans
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 18 octobre 2006,
@@ -49,35 +53,62 @@ Prestations
 Prestations du
 fonds
 
-Art. 3 Dans le cadre de la poursuite de ses objectifs, le fonds peut financer
+Art. 31) Dans le cadre de la poursuite de ses objectifs, le fonds peut financer
 notamment les actions suivantes:
-a) information et sensibilisation relatives au marché du travail;
-b) incitation à l'offre de places d'apprentissage et de stage;
-c) programme de soutien scolaire pendant la période d'apprentissage ou
-d'étude;
-d) offre de stages et placements en entreprise;
-e) encouragement à la formation continue des jeunes adultes;
-f) création d'entreprises sociales;
-g) programmes
-temporaires.
+a) accompagnement individuel;
+b) information et sensibilisation relatives au marché du travail;
+c) incitation à l’offre de places d’apprentissage et de stage;
+d) soutien scolaire durant la période d’encadrement du jeune;
+e) offre de stages et placements en entreprise;
+f) encouragement à la formation continue des jeunes adultes;
+g) création d’entreprises sociales;
 
-de
+o
 
-mesures
-
-d'intégration
-
-professionnelle
-
-et
-
-d'emplois
-
-FO 2006 No 95
+FO 2006 N 95
+1)
+er
+Teneur selon L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 1
 
 414.112
+h) programmes de mesures d’intégration professionnelle et d’emplois
+temporaires;
+i) programmes
+entreprise.
+
+individuels
+
+et
+
+collectifs
+
+d’insertion
+
+professionnelle
+
+en
+
+2
+
+Ces actions peuvent être confiées à une institution externe par le biais d’un
+mandat de prestations. En ce cas, le mandat précisera les objectifs à atteindre,
+le montant alloué, le délai et l’organe de surveillance.
+Prestations aux
+ressources
+humaines et
+moyens
+techniques
+
+Art. 3a2) Le fonds finance les moyens suivants:
+a) les formations, supports de cours et autres moyens propres à permettre à
+l'équipe d'encadrement de maintenir et développer les connaissances
+nécessaires à la prise en charge et à l'accompagnement des jeunes adultes
+concernée;
+b) l'infrastructure informatique et les moyens de communication appropriés à
+la réalisation des objectifs du fonds.
+
 Autorités
 compétentes
 
@@ -88,45 +119,53 @@ CHAPITRE 3
 Ressources
 Ressources
 
-Art. 5 Les ressources du fonds proviennent de versements de l'Etat, fixés par
-le Grand Conseil.
+Art. 53) 1Les ressources du fonds proviennent de versements de l'Etat, fixés
+par le Grand Conseil.
+2
+
+Ces versements s'élèvent à un million de francs par an au minimum, à partir
+du 1er janvier 2014.
 
 CHAPITRE 4
 Mise en œuvre, contrôle et évaluation
-Commission et
-suivi d'évaluation
+Mise en oeuvre
 
-Art. 6 1Le Conseil d'Etat nomme au début de chaque période législative une
-commission de suivi et d’évaluation.
+Art. 64) 1L'entité responsable de l'organisation et de la surveillance des
+formations postobligatoires est chargée de la mise en œuvre de la présente loi.
 2
 
-Il fixe la composition et l'organisation de la commission, en veillant à ce qu'y
-soient notamment représentés les milieux politiques et les partenaires sociaux.
-3
+Elle fixe des indicateurs de suivi.
 
-La commission est présidée par le chef du département désigné par le
-Conseil d'Etat.
-4
+Coordination
 
-Elle est chargée du suivi et de l’évaluation de l'application de la présente loi.
-
-Commission
-technique
-
-Art. 7 1Le Conseil d'Etat nomme au début de chaque période législative une
-commission technique.
+Art. 75) 1Les actions menées dans le cadre de l'insertion socioprofessionnelle
+des jeunes sont suivies par le Groupe de pilotage de la collaboration
+interinstitutionnelle (GP CII), dans le but d'assurer une nécessaire coordination
+interdépartementale.
 2
 
-Il fixe la composition et l'organisation de la commission, en veillant à ce qu'y
-soient notamment représentés les services et les partenaires sociaux
-concernés.
-3
+Le Conseil d'Etat invite périodiquement les partenaires concernés, mais au
+moins une fois par année, pour les informer des actions entreprises et de leurs
+résultats.
 
-La commission est chargée d'assurer la mise en œuvre partenariale et
-efficace de la présente loi, notamment pour ce qui concerne toutes les
-mesures d'application, tels que placement, accompagnement individuel ou
-toute convention entre les parties.
+2)
+3)
+4)
+5)
 
+2
+
+er
+
+Introduit par L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+er
+Teneur selon L du 3 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+
+414.112
 CHAPITRE 5
 Dispositions finales
 Référendum
@@ -146,14 +185,10 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 Rapport avec
 d'autres lois
 
-2
-
 Art. 10 1La promulgation et l'entrée en vigueur de la présente loi sont
 subordonnées à l'adoption par le Grand Conseil des projets de loi découlant du
 rapport 06.043, lequel est destiné à améliorer la situation financière de l'Etat et,
 en cas de référendum, à leur acceptation par le peuple.
-
-414.112
 2
 
 En cas de refus de l'une ou l'autre des lois mentionnées à l'alinéa précédent
