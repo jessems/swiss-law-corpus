@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.113"
 title: "Verordnung über die Vergütung von Dienstleistungen im Steuerverfahren"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/109732/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20582"
 format: "pdf"
 ---
@@ -29,14 +29,18 @@ Bereich der Steuern erbringen.
 3 Für die Berechnung der Vergütungen sind die Verhältnisse am Ende des Vorjahres (31.12.)
 
 massgeblich.
-4 Die Stellung eingetragener Partnerinnen oder Partner entspricht in dieser Verordnung derjenigen von
+4 Vergütungen nach Artikel 2 werden erst Mitte des Folgejahres in Rechnung gestellt. Für die Berechnung
 
-Ehegatten.
-5 Wo sich die Vergütung nach der Anzahl steuerpflichtiger natürlicher Personen bemisst, zählen
+dieser Vergütungen sind die Verhältnisse am Ende des Jahres (31.12.) massgeblich. [Fassung vom 22. 12.
+2010]
+5 Die Stellung eingetragener Partnerinnen oder Partner entspricht in dieser Verordnung derjenigen von
+
+Ehegatten. [Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5]
+6 Wo sich die Vergütung nach der Anzahl steuerpflichtiger natürlicher Personen bemisst, zählen
 
 Personen, deren Einkommen und Vermögen nach den Artikeln 10 und 10a StG zusammengerechnet
 werden (Ehegatten, eingetragene Partnerinnen und Partner, Eltern mit minderjährigen Kindern), nur als
-eine einzige steuerpflichtige Person.
+eine einzige steuerpflichtige Person. [Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5]
 2. Vergütungen im ordentlichen Verfahren
 Art. 2
 Grundgebühr
@@ -59,9 +63,9 @@ steuerpflichtige natürliche Person.
 Art. 5
 Bezug
 Die Gemeinden Bern, Biel und Thun erhalten für den Steuerbezug vom Kanton pro steuerpflichtige
+
 juristische oder natürliche Person 28 Franken.
 Art. 6
-
 Erlass
 Gemeinden, welche die Funktion einer Erlassgemeinde ausüben, erhalten vom Kanton pro
 Erlassentscheid für die Kantonssteuer und pro Erlassentscheid für die direkte Bundessteuer je 83
@@ -328,6 +332,8 @@ Einspracherecht)
 
 0
 
+3
+
 41
 
 Parzellierung
@@ -339,8 +345,6 @@ Parzellierung
 Löschen der Gebäudenummer
 
 0
-
-3
 
 43
 
@@ -534,5 +538,7 @@ Erfassen/Löschen Code vermietet
 
 Anhang 2
 28.10.2009 V
-
 BAG 09–132, in Kraft am 1. 1. 2010
+Änderungen
+22.12.2010 V
+BAG 11–9, in Kraft am 1. 1. 2011
