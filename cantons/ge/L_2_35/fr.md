@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/175710/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31448"
 format: "pdf"
 ---
@@ -337,10 +337,8 @@ Les publications concernant les Services industriels sont faites dans la Feuille
 
 Chapitre VII(6) Voies de recours
 Art. 36A(6) Voies de recours
-1 Le recours contre les décisions des Services industriels est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la
-procédure administrative, du 12 septembre 1985.
-2 Le conseil d’administration peut, par règlement, instituer des procédures de réclamation ou de recours à des instances internes. Dans les cas où de telles voies de droit sont ouvertes,
-le recours au Tribunal administratif n’est recevable que si elles ont été préalablement épuisées.
+Le conseil d’administration peut, par règlement, instituer des procédures de réclamation ou de recours à des instances internes. Dans les cas où de telles voies de droit sont ouvertes,
+le recours à la chambre administrative de la Cour de justice(19) n’est recevable que si elles ont été préalablement épuisées. (18)
 
 Titre III Pouvoirs d’approbation du Grand Conseil et du Conseil d’Etat
 Art. 37 Grand Conseil
@@ -362,9 +360,9 @@ g) le statut du personnel;
 h) les nominations aux fonctions supérieures de l’administration désignées par le statut du personnel.
 Art. 39 Justification de la gestion
 1 Le conseil d'administration remet d'office au Conseil d'Etat au plus tard le 31 mars de chaque année pour l'exercice annuel écoulé :
-
 a) les comptes de clôture;
 b) le rapport de gestion;
+
 c) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (15)
 2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat.
 Art. 40 Clause abrogatoire
@@ -438,6 +436,8 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 15. n.t. : 24/1, 39/1
 16. n. : 1A; n.t. : 1/7, 32/2, 32/3
 17. a. : 10/3
+18. a. : 36A/1 (d. : 36A/2 >> 36A/1)
+19. n.t. : rectification selon 7C/1, B 2 05 (36A)
 
 20.11.1998
 17.12.1998
@@ -466,6 +466,8 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 14.03.2008
 10.10.2008
 02.07.2010
+26.09.2010
+01.01.2011
 
 30.12.2003
 22.02.2005
@@ -475,5 +477,7 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 15.05.2008
 01.01.2009
 31.08.2010
+01.01.2011
+01.01.2011
 
 Modifications :
