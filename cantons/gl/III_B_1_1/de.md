@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/34371/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/34373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6952"
 format: "pdf"
 ---
@@ -725,9 +725,8 @@ Entscheide und Beschwerdeentscheide der Aufsichtsbehörde unterliegen unmittelba
 des Entscheides.
 b. Fürsorgerischer Freiheitsentzug
 Art. 67 a *
-1
+1 Gegen Verfügungen gemäss Artikel 66e oder eines Arztes nach Artikel 66a
 
-Gegen Verfügungen gemäss Artikel 66e oder eines Arztes nach Artikel 66a
 Absatz 2 über den fürsorgerischen Freiheitsentzug kann die betroffene oder
 eine ihr nahe stehende Person beim Verwaltungsgericht Beschwerde
 erheben. Das Verwaltungsgericht hat umfassende Prüfungsbefugnis. Der
@@ -735,7 +734,8 @@ Beschwerdeführer oder die Beschwerdeführerin kann insbesondere auch
 die Unangemessenheit des angefochtenen Entscheides geltend machen
 (Art. 107 Abs. 2 Bst. f Verwaltungsrechtspflegegesetz).
 2 Die Beschwerdefrist beträgt zehn Tage und beginnt für die betroffene Person mit der schriftlichen Eröffnung zu laufen.
-3 Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, richten sich sowohl das erstinstanzliche Verfahren des fürsorgerischen Freiheitsentzuges wie auch das Beschwerdeverfahren nach
+3
+Soweit das Bundesrecht oder dieses Gesetz keine abweichenden Bestimmungen enthält, richten sich sowohl das erstinstanzliche Verfahren des fürsorgerischen Freiheitsentzuges wie auch das Beschwerdeverfahren nach
 dem Verwaltungsrechtspflegegesetz.
 2. Verfahren
 a. Allgemeine Verfahrensordnung
@@ -750,10 +750,9 @@ Vormundschaftsbehörde Anzeige zu machen, sobald sie in ihrer Amtstätigkeit von
 Geisteskrankheit oder Geistesschwäche (Art. 368 und 369 ZGB) Kenntnis
 erhalten.
 2 Diese Anzeigepflicht liegt auch den nächsten Verwandten ob, und ausserdem muss die Vormundschaftsbehörde wenn nötig von sich aus einschreiten.
-3
-In Fällen von Freiheitsstrafen (Art. 371 ZGB) hat das Verhöramt der
-Vormundschaftsbehörde die nötige Mitteilung zu machen.
-1. 7. 2007– 32
+3 In Fällen von Freiheitsstrafen (Art. 371 ZGB) hat die Staats- und Jugendanwaltschaft im Erwachsenenstrafrecht der Vormundschaftsbehörde die
+nötige Mitteilung zu machen.
+1. 7. 2010 – 35
 
 17
 
@@ -785,6 +784,7 @@ Vormundes die Mitglieder des Regierungsrates sowie die Präsidenten des
 Ober-, des Verwaltungs- und des Kantonsgerichtes ablehnen.
 Art. 76 *
 1
+
 In allen Fällen, in denen geeignete Einzelvormünder nicht vorhanden sind,
 insbesondere bei schutzbedürftigen Kindern, bei Kindern nicht miteinander
 verheirateter Eltern oder vermögenslosen und zugleich verwaisten Kindern
@@ -792,7 +792,6 @@ ist die Vormundschaft unter Vorbehalt der Artikel 309, 380 und 381 ZGB von
 Amtes wegen einer ausserhalb der Vormundschaftsbehörde stehenden Person oder einem Amtsvormund zu übertragen.
 2 In den hiezu geeigneten Fällen wird der Amtsvormund auch zum Beistand
 ernannt (Art. 283 und 284 ZGB).
-
 ** Art. 72–74 samt Titel b. aufgehoben LG 6. Mai 2007
 
 18
@@ -2255,18 +2254,17 @@ Range, den unter Ziffer 1 bezeichneten Forderungen der Gebäude- und
 Kulturschadenversicherung unmittelbar nachgehend, auf den im Kanton
 Glarus liegenden Grundstücken für die Staats-, die Grundstückgewinn-,
 die Erbschafts- und Schenkungssteuer, die kantonale Bausteuer und die
-Gemeindesteuern;
+Gemeindesteuern sowie für die Kosten der ersatzweisen Wiederherstellung des gesetzmässigen Zustandes nach dem Raumentwicklungs- und
+Baugesetz;
 3. zugunsten des Kantons im Nachgang zu den bestehenden Grundpfandrechten für die Rückerstattung von Kantonsbeiträgen an bauliche Massnahmen gemäss Artikel 39 des Sozialhilfegesetzes wegen Zweckentfremdung.
 Art. 227 a *
-1 Der
-
-Anspruch auf Errichtung eines gesetzlichen Grundpfandrechtes auf
+1 Der Anspruch auf Errichtung eines gesetzlichen Grundpfandrechtes auf
 den Liegenschaften der Pflichtigen durch Eintragung im Grundbuch besteht
 zugunsten des Kantons, der Gemeinden und der öffentlich-rechtlichen
-Korporationen für verfallene Beiträge an die Kosten der Erstellung, der Korrektion, des Unterhaltes und der Erweiterung von Strassen, Wegen, Boden** Art. 224 aufgehoben LG 7. Mai 1922
-** Art. 225 aufgehoben LG 2. Mai 1971 (N 35 2589)
 
-1. 7. 2007– 32
+** Art. 224 aufgehoben LG 7. Mai 1922, Art. 225 aufgehoben LG 2. Mai 1971 (N 35 2589)
+
+1. 7. 2010 – 35
 
 51
 
@@ -2274,21 +2272,21 @@ III B/1/1
 
 EG – ZGB
 
-verbesserungen, Anlagen von Wassersammlern, Einrichtungen zur Ausnützung von Wasserkräften, Wuhrungen, Verbauungen, Entwässerungen und
+Korporationen für verfallene Beiträge an die Kosten der Erstellung, der Korrektion, des Unterhaltes und der Erweiterung von Strassen, Wegen, Bodenverbesserungen, Anlagen von Wassersammlern, Einrichtungen zur Ausnützung von Wasserkräften, Wuhrungen, Verbauungen, Entwässerungen und
 ähnlichen öffentlichen oder gemeinsamen Unternehmungen.
-2
-Die Eintragung des Pfandrechtes muss spätestens sechs Monate nach der
+2 Die Eintragung des Pfandrechtes muss spätestens sechs Monate nach der
 Fälligkeit des Beitrages erfolgen. Dieses Pfandrecht geht allen andern eingetragenen Belastungen vor.
 Art. 228
 Übliche Zinstage (Art. 844 Abs. 1 ZGB) sind der 1. Mai (Maitag), 11. November (Martini) und 21. Dezember (Ausrichtung).
-Art. 229 *
+Art. 229*
 1 Eine
 
 amtliche Schätzung findet nur für die Errichtung einer Gült statt
 (Art. 843 und 848 ZGB).
 2 Für landwirtschaftliche Grundstücke (Art. 848 Abs. 1 ZGB) erfolgt die
 Schätzung im Verfahren gemäss Gesetz betreffend die Einführung des Bundesgesetzes über die Entschuldung landwirtschaftlicher Heimwesen1).
-3 Für alle übrigen Grundstücke erfolgt die Schätzung durch die Landesschatzungskommission. Erfordert die richtige Bewertung besondere Sachkenntnis, so sind Sachverständige beizuziehen. Der Gemeindeschreiber ist
+3
+Für alle übrigen Grundstücke erfolgt die Schätzung durch die Landesschatzungskommission. Erfordert die richtige Bewertung besondere Sachkenntnis, so sind Sachverständige beizuziehen. Der Gemeindeschreiber ist
 von Amtes wegen Aktuar und führt über die Schätzung ein Protokoll, das
 von den Kommissionsmitgliedern und dem Aktuar zu unterzeichnen ist und
 wovon der Grundeigentümer eine Abschrift erhält. Ein Rekursrecht gegen
@@ -2527,7 +2525,7 @@ geforderten Einträge in zweckdienlicher Weise vorzumerken.
 2 Innert einer vom Regierungsrat zu bestimmenden Frist sind die Grundbücher ortsgemeindeweise neu anzulegen.
 3 Mit der Neuanlage des Grundbuches ist die öffentliche Aufforderung zur
 Anmeldung der dinglichen Rechte zu verbinden.
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 57
 
@@ -2539,10 +2537,9 @@ EG – ZGB
 
 chen Rechte einzuschlagende Verfahren die nötigen Verordnungen zu erlassen, deren Vollziehung Sache des Regierungsrates ist.
 Art. 252 *
-1 Die Kosten der Vermessung, soweit solche gemäss Artikel 39 Schlusstitel
-ZGB nicht vom Bunde getragen oder auf die Verursacher überwälzt werden
-können, sind vom Kanton und von den Gemeinden je zur Hälfte zu übernehmen.
-2 Der Vermessung hat eine genaue Vermarkung der Grundstücke vorauszugehen, deren Kosten die Grundeigentümer zu tragen haben.
+1 . . . . . .**
+2
+Der Vermessung hat eine genaue Vermarkung der Grundstücke vorauszugehen, deren Kosten die Grundeigentümer zu tragen haben.
 3
 Die Kosten der Vermarkung der Talgebiete fallen ganz zu Lasten der
 Grundeigentümer; an die Kosten der Vermarkung der Berggebiete leistet der
@@ -2570,8 +2567,10 @@ vom 3. Mai 1885;
 beteiligt sind, vom 29. Mai 1839;
 9. Gesetz über Abtretung von Eigentum auf den Rieterwiesen zum Zwecke
 der Erbauung von Kommunikationsstrassen von 1849;
+10. Gesetz betreffend die Benützung der Gewässer vom 8. Mai 1892;
+11. Gesetz über die Errichtung neuer Pfandbriefe von 1842;
+** Aufgehoben LG 2010 per 1. Januar 2011
 1)
-
 Durch Art. 43 EG OR wurde das erwähnte G vollständig aufgehoben.
 
 58
@@ -2580,8 +2579,6 @@ EG – ZGB
 
 III B/1/1
 
-10. Gesetz betreffend die Benützung der Gewässer vom 8. Mai 1892;
-11. Gesetz über die Errichtung neuer Pfandbriefe von 1842;
 12. Beschluss betreffend die Rechtsfolgen der Nichteinreichung von Pfandtiteln zur amtlichen Vormerkung der auf dieselben bezüglichen Handänderungen resp. des Eigentumsüberganges vom 13. Mai 1885;
 13. Gesetz über Todeserklärungen vom 27. Mai 1877;
 14. Gesetz über die Abtretung von Wasser an Gemeinden und BrunnenKorporationen für öffentliche Brunnen, Wasserversorgungs- und Wasserwerks-Anlagen vom 10. Mai 1896;
@@ -2605,28 +2602,23 @@ Artikel 122 dieses Gesetzes1);
 Solange eine Revision der Zivilprozessordnung nicht stattfindet und
 soweit dieses Gesetz keine Regelung enthält, finden für das in Artikel 6
 dieses Gesetzes vorgesehene Verfahren bei Partei-Verhandlungen vor
-dem Zivilgerichtspräsidenten die Artikel 265 –269 der Zivilprozessordnung entsprechende Anwendung2).
-5. Artikel 3 des Gesetzes betreffend das Armenwesen vom 3. Mai 19033),
+dem Zivilgerichtspräsidenten die Artikel 265 –269 der Zivilprozessordnung entsprechende Anwendung.
+5. Artikel 3 des Gesetzes betreffend das Armenwesen vom 3. Mai 1903,
 gemäss Artikel 328 – 330 ZGB und die Artikel 4 des genannten Armengesetzes nach Artikel 12 Ziffer 4 dieses Gesetzes.
 H. Schlussbestimmungen
 Art. 254
-1
-
-Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
-
+1 Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 2 Stellt sich das Bedürfnis heraus, die Bestimmungen über Wasserrechte
 
 (Art. 166 ff. dieses Gesetzes) zu ändern, so ist eine solche Änderung, soweit
+es sich um sachlich schon vor Erlass dieses Einführungsgesetzes und im
+Zeitpunkte einer allfälligen Änderung länger als drei Jahre bestandene Vorschriften handelt, jederzeit zulässig und findet die in Artikel 46 letzter Satz
+der Kantonsverfassung bestimmte Frist von drei Jahren keine Anwendung.
 1)
 
 Art. 122 aufgehoben (LG 3. Mai 1925)
 
-2) Heute gilt ZPO vom 6. Mai 2001 (GS III C/1).
-3)
-
-Heute gilt das G über die öffentliche Sozialhilfe (GS VIII E/21/3).
-
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 59
 
@@ -2634,51 +2626,50 @@ III B/1/1
 
 EG – ZGB
 
-es sich um sachlich schon vor Erlass dieses Einführungsgesetzes und im
-Zeitpunkte einer allfälligen Änderung länger als drei Jahre bestandene Vorschriften handelt, jederzeit zulässig und findet die in Artikel 46 letzter Satz
-der Kantonsverfassung bestimmte Frist von drei Jahren keine Anwendung.
 Art. 254 a
 Zuständige Behörde für die Entgegennahme von Begehren um Wiederannahme des früheren Kantons- und Gemeindebürgerrechtes nach Artikel 8 b
 SchlT ZGB ist das kantonale Zivilstandsinspektorat.
 Art. 255
-1 Der Landrat erhält die Befugnis, allfällig noch erforderliche Verordnungen
+1
+Der Landrat erhält die Befugnis, allfällig noch erforderliche Verordnungen
 zur Einführung des schweizerischen Zivilgesetzbuches zu erlassen.
-2 Im Übrigen ist der Regierungsrat mit der Vollziehung dieses Gesetzes
+2
+Im Übrigen ist der Regierungsrat mit der Vollziehung dieses Gesetzes
 beauftragt.
 
 I. Schlussbestimmungen zu den Änderungen vom 6. Mai 2007
 1. Übergang Amtsführung und Mandate
 Art. 256
-1 Die von den örtlichen Vormundschaftsbehörden geführten Mandate sind
+1
+
+Die von den örtlichen Vormundschaftsbehörden geführten Mandate sind
 bis zur Übergabe an die kantonale Vormundschaftsbehörde weiterzuführen.
 2 Ab 1. Januar 2008 ist die kantonale Vormundschaftsbehörde für alle Fälle
 zuständig, die bei den örtlichen Vormundschaftsbehörden geführt wurden
 oder bei ihnen hängig sind. Die kantonale Vormundschaftsbehörde tritt in
 alle Verfahren einschliesslich Rechtsmittelverfahren ein, die noch nicht abgeschlossen sind. Alle Rechtshandlungen der örtlichen Vormundschaftsbehörden behalten ihre Gültigkeit.
-3
-Das für das Sozialwesen zuständige Departement erlässt die erforderlichen technischen Bestimmungen für einen reibungslosen Übergang der
+3 Das für das Sozialwesen zuständige Departement erlässt die erforderlichen technischen Bestimmungen für einen reibungslosen Übergang der
 Amtsführung und der Mandate.
-
 2. Genehmigung Mandatsberichte und Mandatsrechnungen per
 31. Dezember 2007
 Art. 257
 1 Die kantonale Vormundschaftsbehörde ist zuständig für die Genehmigung
-
 aller Mandatsberichte und Mandatsrechnungen, die per 31. Dezember 2007
 zu erstellen sind.
 2 Die Mitglieder der örtlichen Vormundschaftsbehörden sind verpflichtet, der
 kantonalen Vormundschaftsbehörde auch nach dem 31. Dezember 2007 alle
 Auskünfte zu erteilen, die zur Beurteilung der Amtsführung erforderlich sind.
-60
+
+3. Übergabe von letztwilligen Verfügungen
+Art. 258
+Die Ortsgemeinden haben sicherzustellen, dass letztwillige Verfügungen, die
+bei ihren örtlichen Vormundschaftsbehörden hinterlegt sind, sicher den Ein60
 
 EG – ZGB
 
 III B/1/1
 
-3. Übergabe von letztwilligen Verfügungen
-Art. 258
-Die Ortsgemeinden haben sicherzustellen, dass letztwillige Verfügungen, die
-bei ihren örtlichen Vormundschaftsbehörden hinterlegt sind, sicher den Einwohnerkontrollen übergeben werden. Das zuständige Departement kann die
+wohnerkontrollen übergeben werden. Das zuständige Departement kann die
 erforderlichen Weisungen erlassen.
 4. Information der Betroffenen
 Art. 259
@@ -2714,14 +2705,18 @@ LG 3. Mai 1936
 Art. 230 (+), 231 (+), aufgehoben durch § 8 des VG zum BG vom
 8. November 1934 über die Banken und Sparkassen, in Kraft ab
 1. Januar 1937.
+LG 8. Mai 1938
+(N 2 74 und 77)
+(Art. 2), 148 Bst. a und h (n)
+LG 4. Mai 1941
+(N 5 197)
+(Art. 227a [n])
 
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 61
 
 III B/1/1
-LG 8. Mai 1938
-LG 4. Mai 1941
 LG 4. Mai 1947
 LG 1. Mai 1949
 LG 7. Mai 1950
@@ -2740,13 +2735,11 @@ LG 5. Mai 1968
 LG 10. Mai 1970
 LG 2. Mai 1971
 
+LG 6. Mai 1973
+
 62
 
 EG – ZGB
-(N 2 74 und 77)
-(Art. 2), 148 Bst. a und h (n)
-(N 5 197)
-(Art. 227a [n])
 (N 11 665)
 Art. 166 ergänzt, (169a [n]), (172 Abs. 2 ergänzt)
 (N 13 771)
@@ -2789,10 +2782,11 @@ Ziff. 25), (8), (9 Abs. 2 Ziff. 1), 12 Ziff. 5 (+), 15 Ziff. 13 (+) und 14 (+),
 Art. 146 Abs. 2 (n), 148 Bst. i (n), k (n) in Kraft ab 1. Juli 1971
 (N 35 2589)
 Art. 225 (+)
+(N 37 2780)
+(Art. 7 Abs. 1 Ziff. 16), 15 Ziff. 7, Ziff. 8 (+), (15a [n]), (19 Bst. a) in Kraft
+ab 1. April 1973
 
 EG – ZGB
-LG 6. Mai 1973
-
 LG 11. Mai 1975
 
 LG 2. Mai 1976
@@ -2808,12 +2802,9 @@ LG 5. Mai 1985
 LG 4. Mai 1986
 LG 3. Mai 1987
 
-1. 7. 2007– 32
+1. 7. 2010 – 35
 
 III B/1/1
-(N 37 2780)
-(Art. 7 Abs. 1 Ziff. 16), 15 Ziff. 7, Ziff. 8 (+), (15a [n]), (19 Bst. a) in Kraft
-ab 1. April 1973
 (N 39 2923)
 (Art. 169a Abs. 3) in Kraft ab 1. Juli 1975
 (Art. 227 Ziff. 3 [n])
@@ -2973,18 +2964,29 @@ Art. 19 – 25 samt Titel A. (+) in Kraft ab 1. Januar 2008 (Beurkundungsgesetz 
 LG 6. Mai 2007
 (SBE 10. Bd. Heft 5 S. 300)
 Art. 9, 9a, 15 Ziff. 10 (+), 15a, 17 Abs. 4, 4a (n) und 5, 43 Abs. 1, 44, 45,
-46 Abs. 1 und 4, 47, 48 Abs. 2, 49 Abs. 1, 50 Abs. 1, 52 Abs. 1, 53a
-Abs. 1 und 2, 55 Abs. 1, 63, Titel 1a (n), 63a (n), 63b (n), 63c (n), 63d (n),
-63e (n), Titel 1b und a. (n), 64, 65 (+), 66, Titel b. (n), 66a, 66b Abs. 2,
-66 c, 66 d Abs. 4, 66 e, Titel 1c (n) und a. (n), 67, Titel b. (n), 67a, 69, 70,
-71, Art. 72–74 samt Titel b. (+), 76 Abs. 1, 77, 78, 79, 80 (+), 81, 82, 83,
-85 Abs. 2, 86, 87, 88, 89 (+), 90 (+), 91, 92, 93 (+), 94 (+), 96, 98, 99,
-101, 102, 103, Titel C (n), bisherige C – F zu D – G, 104a (n), 105, 108,
-109, 110, 112 Abs. 3, 113, 114 Abs. 1, 117, 119, Titel H (n), 119c (n),
-Titel I und 1, 2, 3, 4, 5, 6 (n), 256 (n), 257 (n), 258 (n), 259 (n), 260 (n),
-261 (n) in Kraft ab 1. Januar 2008; Übergangsbestimmungen s. SBE
-10. Bd. Heft 5 S. 321f. (Kantonalisierung Sozial- und Vormundschaftswesen) (genehm. Bundeskanzlei 3. November 2006)
+46 Abs. 1 und 4, 47, 48 Abs. 2, 49 Abs. 1, 50 Abs. 1, 52 Abs. 1,
+53a Abs. 1 und 2, 55 Abs. 1, 63, Titel 1a (n), 63a (n), 63b (n), 63c (n), 63d
+(n), 63e (n), Titel 1b und a. (n), 64, 65 (+), 66, Titel b. (n), 66a, 66b
+Abs. 2, 66 c, 66 d Abs. 4, 66 e, Titel 1c (n) und a. (n), 67, Titel b. (n), 67a,
+(69), 70, 71, Art. 72–74 samt Titel b. (+), 76 Abs. 1, 77, 78, 79, 80 (+),
+81, 82, 83, 85 Abs. 2, 86, 87, 88, 89 (+), 90 (+), 91, 92, 93 (+), 94 (+),
+96, 98, 99, 101, 102, 103, Titel C (n), bisherige C – F zu D – G, 104a (n),
+105, 108, 109, 110, 112 Abs. 3, 113, 114 Abs. 1, 117, 119, Titel H (n),
+119c (n), Titel I und 1, 2, 3, 4, 5, 6 (n), 256 (n), 257 (n), 258 (n), 259 (n),
+260 (n), 261 (n) in Kraft ab 1. Januar 2008; Übergangsbestimmungen
+s. SBE 10. Bd. Heft 5 S. 321f. (Kantonalisierung Sozial- und
+Vormundschaftswesen) (genehm. Bundeskanzlei 3. November 2006)
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 350)
+Art. 252 Abs. 1 (+) in Kraft ab 1. Januar 2011 (EG Geol G)
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 378)
+Art. 227 Ziff. 2 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und
+Baugesetz)
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 6 S. 400)
+Art. 69 Abs. 3 in Kraft ab 1. Januar 2011 (EG StPO)
 
-1. 7. 2008 – 33
+1. 7. 2010 – 35
 
 65
