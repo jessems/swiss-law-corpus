@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/720"
 title: "Ordinanza del 28 settembre 2007 sugli emolumenti dell'Ufficio federale dell'aviazione civile (OEm-UFAC)"
 short: "OEm-UFAC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-720-20080101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/720/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-720-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sugli emolumenti dell’Ufficio federale dell’aviazione civile
 (OEm-UFAC)
-del 28 settembre 2007 (Stato 1° gennaio 2008)
+del 28 settembre 2007 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 capoverso 3 della legge federale del 21 dicembre 19481
@@ -33,37 +33,44 @@ Campo di applicazione
 dell’Ufficio federale dell’aviazione civile (UFAC) emanate o fornite sulla base:
 a.
 
-del regolamento (CE) n. 1702/2003 della Commissione del 24 settembre
-20032 che stabilisce le regole di attuazione per la certificazione di aeronavigabilità ed ambientale di aeromobili e relativi prodotti, parti e pertinenze,
-nonché per la certificazione delle imprese di progettazione e di produzione
-(regolamento n. 1702/2003);
+del regolamento (CE) n. 1702/20032;
 
 b.
 
-del regolamento (CE) n. 2042/2003 della Commissione del 20 novembre
-20033 sul mantenimento della navigabilità di aeromobili e di prodotti aeronautici, parti e pertinenze, nonché sull’approvazione delle imprese e del personale autorizzato a tali mansioni (regolamento n. 2042/2003);
+del regolamento (CE) n. 2042/20033;
 
 c.
 
-della legislazione aeronautica svizzera.
+della legislazione aeronautica svizzera.4
 
-2 La presente ordinanza non si applica alla riscossione di emolumenti per le decisio-
+2 La presente ordinanza non si applica alla riscossione di emolumenti per le deci-
 
-ni e le prestazioni emanate o fornite direttamente dall’Agenzia per la sicurezza aerea
-(AESA) o su sua richiesta dall’UFAC (art. 14 cpv. 1 e art. 17) sulla base del regolamento (CE) n. 1592/2002 del Parlamento europeo e del Consiglio del 15 luglio
+sioni e le prestazioni emanate o fornite direttamente dall’Agenzia per la sicurezza
+aerea (AESA) o su sua richiesta dall’UFAC (art. 14 cpv. 1 e art. 17).5
 
 RU 2007 5101
 1
 RS 748.0
 2
-GU L 243 del 27.09.2003, pag. 6, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
+R (CE) n. 1702/2003 della Commissione del 24 set. 2003 che stabilisce le regole di
+attuazione per la certificazione di aeronavigabilità ed ambientale di aeromobili e relativi
+prodotti, parti e pertinenze, nonché per la certificazione delle imprese di progettazione e
+di produzione, nella versione vincolante per la Svizzera conformemente al n. 3 dell’all.
+all’Acc. del 21 giu.1999 tra la Confederazione Svizzera e la Comunità europea sul
+trasporto aereo (RS 0.748.127.192.68).
 3
-GU L 315 del 28.11.2003, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-Le ultime versioni dei regolamenti (CE) approvati dal Comitato per il trasporto aereo
-Comunità/Svizzera possono essere consultate all’indirizzo:
-http://www.bazl.admin.ch/themen/internationales/00308/00354/index.html?lang=it
+R (CE) n. 2042/2003 della Commissione del 20 nov. 2003 sul mantenimento della
+navigabilità di aeromobili e di prodotti aeronautici, parti e pertinenze, nonché
+sull’approvazione delle imprese e del personale autorizzato a tali mansioni, nella
+versione vincolante per la Svizzera conformemente al n. 3 dell’all. all’Acc. del 21 giu.
+1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo
+(RS 0.748.127.192.68).
+4
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+5
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
 
 1
 
@@ -71,8 +78,6 @@ http://www.bazl.admin.ch/themen/internationales/00308/00354/index.html?lang=it
 
 Aviazione
 
-20024 recante regole comuni nel settore dell’aviazione civile e che istituisce
-un’Agenzia europea per la sicurezza aerea e sulle relative disposizioni d’esecuzione.
 3 Se su richiesta dell’UFAC un’autorità estera ha fornito una prestazione all’estero a
 favore di un’impresa svizzera, gli emolumenti corrispondenti sono integralmente a
 carico di quest’ultima.
@@ -82,7 +87,7 @@ Art. 2
 Applicabilità dell’ordinanza generale sugli emolumenti
 
 Per quanto la presente ordinanza non preveda altrimenti, si applicano le disposizioni
-dell’ordinanza generale dell’8 settembre 20045 sugli emolumenti (OgeEm).
+dell’ordinanza generale dell’8 settembre 20046 sugli emolumenti (OgeEm).
 Art. 3
 
 Assoggettamento
@@ -114,6 +119,9 @@ del personale che si occupa del dossier.
 3 In singoli casi, l’emolumento può essere condonato o ridotto in funzione dell’inte-
 
 resse e del beneficio dell’assoggettato nonché del pubblico interesse.
+4 L’UFAC può esentare dagli emolumenti i servizi federali qualora siano essi stessi
+
+beneficiari della prestazione.7
 Art. 6
 
 Supplementi
@@ -123,14 +131,13 @@ richiedono un onere amministrativo straordinario o che sono eseguite urgentement
 o al di fuori del consueto orario di lavoro, possono essere riscossi supplementi fino
 al 50 per cento dell’emolumento.
 
-4
-5
+6
+7
 
 2
 
-GU L 240 del 07.09.2002, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
 RS 172.041.1
+Introdotto dal n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
 
 Emolumenti dell’Ufficio federale dell’aviazione civile
 
@@ -165,14 +172,14 @@ Art. 9
 
 Esborsi
 
-Sono considerati esborsi i costi di cui all’articolo 6 OgeEm6:
+Sono considerati esborsi i costi di cui all’articolo 6 OgeEm8:
 
-6
-7
+8
+9
 
 a.
 
-le diarie e le indennità secondo l’ordinanza del 12 dicembre 19967 sulle diarie e indennità dei membri delle commissioni extraparlamentari;
+le diarie e le indennità secondo l’ordinanza del 12 dicembre 19969 sulle diarie e indennità dei membri delle commissioni extraparlamentari;
 
 b.
 
@@ -206,7 +213,8 @@ h.
 
 i costi per l’allestimento e il rilascio di riproduzioni, in particolare fotocopie.
 
-RS 172.041.1
+[RU 1997 167. RU 2009 6137 n. II 2]. Vedi ora l'O del 25 nov. 1998 sull’organizzazione
+del Governo e dell’Amministrazione (RS 172.010.1).
 RS 172.311
 
 3
@@ -221,10 +229,11 @@ Preventivo
 1 L’assoggettato può chiedere informazioni in merito ai presumibili emolumenti ed
 
 esborsi oppure un preventivo scritto.
-2 Se occasiona una prestazione onerosa o connessa a esborsi straordinari, l’assogget-
+2 Se
 
-tato è in ogni caso informato per scritto in merito ai presumibili emolumenti ed
-esborsi.
+occasiona una prestazione onerosa o connessa a esborsi straordinari,
+l’assoggettato è in ogni caso informato per scritto in merito ai presumibili emolumenti ed esborsi.
+
 3 Queste informazioni sono gratuite.
 
 Art. 11
@@ -273,34 +282,29 @@ Certificati di omologazione
 
 a.
 
-8
-
 4
 
 gli emolumenti per gli esami di omologazione in vista del rilascio di certificati di omologazione, certificati di omologazione ristretti o certificati di
-omologazione supplementari ai sensi del regolamento n. 1702/20038;
-GU L 243 del 27.09.2003, pag. 6, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
 
 748.112.11
 
 Emolumenti dell’Ufficio federale dell’aviazione civile
 
+omologazione supplementari ai sensi del regolamento (CE) n. 1702/200310
+11;
 b.
 
 gli emolumenti per l’approvazione di modifiche e riparazioni;
 
 c.
 
-gli emolumenti annuali per i titolari di certificati di omologazione o di certificati di omologazione ristretti ai sensi del regolamento n. 1702/2003.
+gli emolumenti annuali per i titolari di certificati di omologazione o di certificati di omologazione ristretti ai sensi del regolamento (CE) n. 1702/2003.
 
 2 Per i certificati di omologazione, per altri certificati e per esami degli aeromobili
 
-che non rientrano nel campo d’applicazione del regolamento (CE) n. 1592/2002 del
-Parlamento europeo e del Consiglio del 15 luglio 20029 recante regole comuni nel
-settore dell’aviazione civile e che istituisce un’Agenzia europea per la sicurezza
-aerea, gli emolumenti sono calcolati dall’UFAC secondo il tempo impiegato nei
-limiti del quadro tariffario seguente:
+che non rientrano nel campo d’applicazione del regolamento (CE) n. 1592/200212,
+gli emolumenti sono calcolati dall’UFAC secondo il tempo impiegato nei limiti del
+quadro tariffario seguente:13
 
 a.
 
@@ -347,30 +351,52 @@ eliche
 
 150 000.–
 
-e.
-
-per i certificati di omologazione completivi e
+e.14 per i certificati di omologazione completivi e
 le grandi riparazioni di aeromobili, motori ed
-eliche, nonché per i certificati di parti e
-pertinenze di aeromobili
+eliche, nonché per i certificati di parti e pertinenze di aeromobili
 
-1 000.–
+200.–
 
 50 000.–
+
+200.–
+
+20 000.–
 
 f.
 
 per l’ammissione di modifiche e riparazioni
 di minore entità
 
-200.–
-
-20 000.–
-
 3 Per l’esame di altri apparecchi aeronautici o simulatori, l’emolumento è calcolato
 secondo il tempo impiegato da 1000 a 150 000 franchi al massimo.
 
+10
+11
+12
+
+13
+14
+
+Vedi la nota all’art. 1 cpv. 1 lett. a.
+Nuovo rimando giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413). Di detta mod. è tenuto conto in tutto il presente testo.
+R (CE) n. 1592/2002 del Parlamento europeo e del Consiglio del 15 lug. 2002 recante
+regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea per la
+sicurezza aerea, nella versione vincolante per la Svizzera conformemente al n. 3 dell’all.
+all’Acc. del 21 giu.1999 tra la Confederazione Svizzera e la Comunità europea sul
+trasporto aereo (RS 0.748.127.192.68).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+
+5
+
+748.112.11
 Art. 15
+
+Aviazione
 
 Esami di aeronavigabilità
 
@@ -380,16 +406,7 @@ esami in vista dell’esportazione di aeromobili, per gli esami di riproduzione 
 esami parziali di riproduzione, gli emolumenti sono calcolati secondo il tempo
 impiegato nei limiti del quadro tariffario seguente:
 
-9
-
-GU L 240 del 07.09.2002, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-
-5
-
-748.112.11
-
-Aviazione
+a.15 per gli aeroplani con un peso al decollo inferiore o pari a 5700 kg e per gli elicotteri monomotore
 
 Emolumento
 minimo
@@ -399,15 +416,9 @@ Emolumento
 massimo
 Fr.
 
-per gli aeroplani con un peso al decollo
-inferiore o pari a 5700 kg e per gli elicotteri
-monomotore
-
-500.–
+360.–
 
 8 000.–
-
-b.
 
 per gli aeroplani con un peso al decollo
 superiore a 5700 kg e per gli elicotteri
@@ -417,11 +428,11 @@ plurimotore
 
 10 000.–
 
-c.
+c.16
 
-per gli alianti, i motoveleggiatori e gli aerostati
+per gli alianti e gli aerostati
 
-300.–
+200.–
 
 2 000.–
 
@@ -434,7 +445,7 @@ le eliche e gli altri oggetti di equipaggiamento
 
 2 000.–
 
-a.
+b.
 
 2 Per gli esami che richiedono un onere straordinario, in particolare a causa di siste-
 
@@ -454,8 +465,6 @@ Matricola degli aeromobili
 gli emolumenti seguenti:
 Fr.
 
-6
-
 a.
 
 per la prenotazione di un contrassegno nella matricola degli
@@ -463,10 +472,14 @@ aeromobili
 
 b.
 
-per l’iscrizione:
+15
+16
+
+6
 
 110.–
 
+per l’iscrizione:
 1.
 
 di un aliante, di un motoveleggiatore o di un aerostato
@@ -479,6 +492,17 @@ di un aeromobile con un peso al decollo inferiore o pari
 a 5700 kg o di un elicottero monomotore
 
 400.–
+
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+
+748.112.11
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
+
+Fr.
 
 3.
 
@@ -509,10 +533,6 @@ volo
 
 60.–
 
-748.112.11
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
 2 Per la cancellazione e l’iscrizione di un cambiamento di proprietario o d’esercente,
 
 è riscossa la metà dell’emolumento fissato nel capoverso 1 lettera b.
@@ -521,14 +541,14 @@ Emolumenti dell’Ufficio federale dell’aviazione civile
 riscossi emolumenti.
 4 Per l’autorizzazione a iscrivere un aeromobile nella matricola degli aeromobili ai
 
-sensi dell’articolo 3 capoverso 2 dell’ordinanza del 14 novembre 197310 sulla navigazione aerea (ONA) è riscosso un emolumento di 600 franchi.
+sensi dell’articolo 3 capoverso 2 dell’ordinanza del 14 novembre 197317 sulla navigazione aerea (ONA) è riscosso un emolumento di 600 franchi.
 5 Quando riprende i documenti che erano rimasti presso l’UFAC, l’esercente versa
 
 un emolumento di 60 franchi per aeromobile e di 120 franchi per un’intera flotta.
 6 Per l’esame e l’approvazione di un programma di manutenzione, un emolumento è
 
-calcolato secondo il tempo impiegato nei limiti di un quadro tariffario da 300 a 7000
-franchi.
+calcolato secondo il tempo impiegato nei limiti di un quadro tariffario da 90 a 7000
+franchi.18
 7 Per gli interventi di vigilanza corrente di un aeromobile iscritto nella matricola
 
 degli aeromobili è riscosso un emolumento annuo all’inizio dell’anno civile come
@@ -555,39 +575,46 @@ per gli altri aeromobili con un peso al decollo superiore a
 
 600.–
 
+8 In caso di deposito dei documenti di bordo per un intero anno civile e della cancel-
+
+lazione di un aeromobile entro il primo semestre dell’anno civile, è riscossa la metà
+dell’emolumento fissato nel capoverso 7. 19
+
+17
+18
+19
+
+RS 748.01
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Introdotto dal n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5413).
+
+7
+
+748.112.11
 Art. 17
+
+Aviazione
 
 Imprese di progettazione e prova di capacità di progettazione
 
 Per l’approvazione di un’impresa di progettazione e per la vigilanza nonché per
 la certificazione della capacità di progettazione mediante procedure alternative ai
-sensi del regolamento n. 1702/200311, gli emolumenti sono direttamente riscossi
-dall’AESA.
+sensi del regolamento (CE) n. 1702/200320, gli emolumenti sono direttamente riscossi dall’AESA.
 Art. 18
 
 Imprese di produzione di aeromobili
 
-1 Per
+1 Per l’approvazione di un’impresa di produzione ai sensi del regolamento (CE)
 
-l’approvazione di un’impresa di produzione ai sensi del regolamento n.
-1702/200312 o della legislazione svizzera, gli emolumenti sono calcolati secondo il
-tempo impiegato nei limiti del quadro tariffario seguente:
+n. 1702/200321 o della legislazione svizzera, gli emolumenti sono calcolati secondo
+il tempo impiegato nei limiti del quadro tariffario seguente:22
 
-10
-11
-12
+a.
 
-RS 748.01
-GU L 243 del 27.09.2003, pag. 6, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-GU L 243 del 27.09.2003, pag. 6, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
+per il rilascio
 
-7
-
-748.112.11
-
-Aviazione
+b.23
 
 Emolumento
 minimo
@@ -597,35 +624,25 @@ Emolumento
 massimo
 Fr.
 
-a.
-
-per il rilascio
-
 2000.–
 
 150 000.–
 
-b.
-
 per l’estensione, la modifica e il rinnovo
 
-500.–
+200.–
 
 50 000.–
 
-c.
+c.24 per la vigilanza corrente (per prestazione)
 
-per la vigilanza corrente (per prestazione)
-
-500.–
+200.–
 
 50 000.–
 
-d.
+d.25 per le ispezioni straordinarie
 
-per le ispezioni straordinarie
-
-500.–
+200.–
 
 50 000.–
 
@@ -651,8 +668,41 @@ Imprese di manutenzione
 
 1 Per l’approvazione di un’impresa di manutenzione ai sensi dell’allegato I capitolo
 
-F e dell’allegato II del regolamento n. 2042/200313 o della legislazione svizzera, gli
-emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
+F e dell’allegato II del regolamento (CE) n. 2042/200326 o della legislazione svizzera, gli emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro
+tariffario seguente: 27
+20
+21
+22
+23
+24
+25
+26
+27
+
+8
+
+Vedi la nota all’art. 1 cpv. 1 lett. a.
+Vedi la nota all’art. 1 cpv. 1 lett. a.
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Vedi la nota all’art. 1 cpv. 1 lett. b.
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+
+748.112.11
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
+
+a.
+
+per il rilascio
+
 Emolumento
 minimo
 Fr.
@@ -661,38 +711,29 @@ Emolumento
 massimo
 Fr.
 
-a.
-
-per il rilascio
-
 2000.–
 
 150 000.–
 
-b.
+b.28 per l’estensione, la modifica o il rinnovo
 
-per l’estensione, la modifica o il rinnovo
-
-500.–
+200.–
 
 50 000.–
-
-c.
 
 per la vigilanza corrente (per prestazione)
 
-500.–
+200.–
 
 50 000.–
 
-d.
-
-per le ispezioni straordinarie
-
-500.–
+200.–
 
 50 000.–
 
+c.29
+
+d.30 per le ispezioni straordinarie
 2 Il
 
 trattamento della domanda per l’approvazione del manuale dell’impresa e
@@ -701,11 +742,6 @@ l’esame dell’impresa sono compresi nell’emolumento.
 3 Un emolumento calcolato secondo il tempo impiegato senza quadro tariffario è
 
 riscosso per:
-
-13
-
-8
-
 a.
 
 le approvazioni speciali e le autorizzazioni eccezionali;
@@ -714,28 +750,14 @@ b.
 
 l’approvazione di una filiale all’estero.
 
-GU L 315 del 28.11.2003, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-
-748.112.11
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
 Art. 20
 
 Impresa addetta alla gestione del mantenimento dell’aeronavigabilità
 
 1 Per l’approvazione di un’impresa addetta alla gestione del mantenimento dell’aero-
 
-navigabilità di cui all’allegato I capitolo G del regolamento n. 2042/200314, gli
-emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
-Emolumento
-minimo
-Fr.
-
-Emolumento
-massimo
-Fr.
+navigabilità di cui all’allegato I capitolo G del regolamento (CE) n. 2042/200331, gli
+emolumenti sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:32
 
 a.
 
@@ -745,29 +767,64 @@ per il rilascio
 
 50 000.–
 
-b.
-
-per l’estensione, la modifica o il rinnovo
-
-500.–
+200.–
 
 20 000.–
-
-c.
 
 per la vigilanza corrente (per prestazione)
 
-500.–
+200.–
 
 20 000.–
 
-d.
-
-per le ispezioni straordinarie
-
-500.–
+200.–
 
 20 000.–
+
+d.35 per le ispezioni straordinarie
+
+29
+30
+31
+32
+33
+34
+35
+
+Emolumento
+massimo
+Fr.
+
+b.33 per l’estensione, la modifica o il rinnovo
+c.34
+
+28
+
+Emolumento
+minimo
+Fr.
+
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Vedi la nota all’art. 1 cpv. 1 lett. b.
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+
+9
+
+748.112.11
+
+Aviazione
 
 2 Il trattamento della domanda per l’approvazione del manuale per la gestione del
 
@@ -777,35 +834,30 @@ mantenimento dell’aeronavigabilità e l’esame dell’impresa sono compresi n
 le approvazioni speciali e le autorizzazioni eccezionali, un emolumento è
 calcolato secondo il tempo impiegato senza quadro tariffario.
 
-4 Per
-
-l’approvazione di un’impresa addetta alla gestione del mantenimento
-dell’aeronavigabilità, per il rilascio di certificati sull’esame dell’aeronavigabilità ai
-sensi dell’allegato I capitolo I del regolamento n. 2042/200315, gli emolumenti sono
-calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
+4 Per l’approvazione di un’impresa addetta alla gestione del mantenimento dell’aeronavigabilità, per il rilascio di certificati sull’esame dell’aeronavigabilità ai sensi
+dell’allegato I capitolo I del regolamento (CE) n. 2042/2003, gli emolumenti sono
+calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:36
 Emolumento
 minimo
-Fr.
-
-Emolumento
-massimo
 Fr.
 
 a.
 
 per il rilascio
 
+Emolumento
+massimo
+Fr.
+
 1000.–
 
 30 000.–
 
-b.
-
-per l’estensione o il rinnovo
-
-500.–
+200.–
 
 10 000.–
+
+b.37 per l’estensione o il rinnovo
 
 Sezione 3: Registro aeronautico
 Art. 21
@@ -817,20 +869,7 @@ Iscrizione
 dalla massa massima ammissibile al decollo. L’emolumento è di 9 franchi per 100 kg.
 2 Si applica un quadro tariffario da 195 a 10 320 franchi.
 
-14
-15
-
-GU L 315 del 28.11.2003, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-GU L 315 del 28.11.2003, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-
-9
-
-748.112.11
 Art. 22
-
-Aviazione
 
 Trasferimento di proprietà
 
@@ -848,7 +887,22 @@ Costituzione e aumento dei diritti di pegno
 L’emolumento riscosso per iscrivere un diritto di pegno o aumentarne l’importo
 dipende dal valore. Esso è del 2 per mille fino a 2 milioni di franchi e dell’1 per
 mille per l’importo eccedente. Si applica un quadro tariffario da 385 a 17 200 franchi.
+
+36
+37
+
+10
+
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
+
 Art. 25
+
+748.112.11
 
 Estensione dei diritti di pegno
 
@@ -878,12 +932,6 @@ riscosso un emolumento di 85 franchi.
 
 riscosso un emolumento di 50 franchi.
 
-10
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
-748.112.11
-
 Sezione 4:
 Personale aeronautico, personale di certificazione e personale
 della sicurezza aerea
@@ -899,10 +947,6 @@ a.
 
 b.
 
-c.
-
-d.
-
 radiotelefonista di volo
 1. licenza autonoma (VFR)
 – esame teorico
@@ -915,12 +959,6 @@ licenza ristretta di pilota privato RPPL(A)
 2. esame teorico parziale (per esame parziale)
 3. esame di volo (Skill Test) su aeroplano monomotore SE,
 su aeroplano Ecolight o su motoveleggiatore TMG
-pilota privato PPL(A), PPL(H)
-1. esame teorico completo
-2. esame teorico parziale (per esame parziale)
-3. esame di volo (Skill Test) su aeroplano monomotore SE,
-su aeroplano Ecolight o su motoveleggiatore TMG
-4. esame di volo (Skill Test) su aeroplano o elicottero plurimotore ME
 
 100.–
 100.–
@@ -929,6 +967,18 @@ su aeroplano Ecolight o su motoveleggiatore TMG
 200.–
 100.–
 250.–
+11
+
+748.112.11
+
+Aviazione
+
+Fr.
+
+c.
+
+d.
+
 200.–
 100.–
 350.–
@@ -963,21 +1013,18 @@ pilota di linea ATPL(A), ATPL(H)
 400.–
 800.–
 
-11
-
-748.112.11
-
-Aviazione
-
-Fr.
-
 g.
 
 h.
 
-i.
-
 12
+
+pilota privato PPL(A), PPL(H)
+1. esame teorico completo
+2. esame teorico parziale (per esame parziale)
+3. esame di volo (Skill Test) su aeroplano monomotore SE,
+su aeroplano Ecolight o su motoveleggiatore TMG
+4. esame di volo (Skill Test) su aeroplano o elicottero plurimotore ME
 
 abilitazione per tipo e classe (Proficiency Check e Skill Test)
 1. esame per tipo e classe (Proficiency Check)
@@ -1000,10 +1047,38 @@ classe con rinnovo della licenza di volo strumentale
 (IR Proficiency Check)
 – su aeroplano o elicottero monomotore certificato
 pluripilota
-– su aeroplano o elicottero plurimotore certificato
+
+150.–
+200.–
+400.–
+800.–
+350.–
+400.–
+200.–
+700.–
+
+300.–
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
+
+748.112.11
+
+Fr.
+
+–
+
+5.
+i.
+
+j.
+
+k.
+
+su aeroplano o elicottero plurimotore certificato
 monopilota
 – su aeroplano o elicottero certificato multipilota
-5. esame su simulatore o su adeguati dispositivi di addestramento, sotto la vigilanza di un perito dell’UFAC
+esame su simulatore o su adeguati dispositivi di addestramento, sotto la vigilanza di un perito dell’UFAC
+
 esami per l’estensione della licenza di pilota d’aeroplano e di
 elicottero
 1. al volo acrobatico (aeroplano)
@@ -1017,48 +1092,9 @@ IMOU(A), IMOU(H), IACR(A)
 5. alla qualifica d’istruttore IRI(A), IRI(H)
 – esame iniziale
 – rinnovo o proroga (Proficiency Check)
-
-150.–
-200.–
-400.–
-800.–
-350.–
-400.–
-200.–
-700.–
-
-300.–
-350.–
-700.–
-350.–
-
-200.–
-500.–
-350.–
-
-400.–
-300.–
-500.–
-250.–
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
-748.112.11
-
-Fr.
-
-6.
-
-j.
-
-k.
-
-l.
-
-alla qualifica d’istruttore TRI(A), TRI(H), SFI(A), SFI(H)
+6. alla qualifica d’istruttore TRI(A), TRI(H), SFI(A), SFI(H)
 – esame iniziale
 – rinnovo o proroga (Proficiency Check)
-
 corso d’istruttore di volo (aeroplano)
 1. istruttore di volo FI(A)
 – esame di ammissione
@@ -1080,25 +1116,19 @@ corso d’istruttore di volo (elicottero)
 – esame di ammissione teorico
 – esame di ammissione di volo
 – corso di base
-2. refresher
-3. istruttore CPL(H)
-4. istruttore di atterraggi in montagna
-licenza di volovelista
-1. licenza di volovelista
-– esame teorico completo
-– esame teorico parziale (per esame parziale)
-– esame di volo
-2. estensione al volo acrobatico
-3. estensione al volo strumentale (volo nelle nubi)
-– esame teorico
-– esame di volo
-4. istruttore di volo a vela
-– esame teorico completo
-– esame teorico parziale (per esame parziale)
-– esame di volo
-– corso di base
-– corso di perfezionamento
 
+350.–
+700.–
+350.–
+
+200.–
+500.–
+350.–
+
+400.–
+300.–
+500.–
+250.–
 600.–
 500.–
 
@@ -1117,21 +1147,6 @@ licenza di volovelista
 400.–
 400.–
 3500.–
-2000.–
-2000.–
-2000.–
-
-150.–
-75.–
-250.–
-150.–
-100.–
-150.–
-250.–
-125.–
-250.–
-1000.–
-500.–
 13
 
 748.112.11
@@ -1139,6 +1154,31 @@ licenza di volovelista
 Aviazione
 
 Fr.
+
+2.
+3.
+4.
+l.
+
+refresher
+istruttore CPL(H)
+istruttore di atterraggi in montagna
+
+licenza di volovelista
+1. licenza di volovelista
+– esame teorico completo
+– esame teorico parziale (per esame parziale)
+– esame di volo
+2. estensione al volo acrobatico
+3. estensione al volo strumentale (volo nelle nubi)
+– esame teorico
+– esame di volo
+4. istruttore di volo a vela
+– esame teorico completo
+– esame teorico parziale (per esame parziale)
+– esame di volo
+– corso di base
+– corso di perfezionamento
 
 m. licenza di pilota di aerostato
 1. licenza di pilota di aerostato
@@ -1156,6 +1196,22 @@ Art. 30
 licenza pilota di aliante da pendio (cat. deltaplano e parapendio)
 1. esame teorico
 2. esame di volo
+
+2000.–
+2000.–
+2000.–
+
+150.–
+75.–
+250.–
+150.–
+100.–
+150.–
+250.–
+125.–
+250.–
+1000.–
+500.–
 
 200.–
 100.–
@@ -1175,12 +1231,25 @@ Fr.
 
 a.
 
-b.
+14
 
 per il trattamento di una domanda di primo rilascio
 1. di una licenza professionale
 2. di una licenza non professionale
 3. di una licenza di radiotelefonista di volo autonomo
+
+125.–
+100.–
+100.–
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
+
+748.112.11
+
+Fr.
+
+b.
+
 per il trattamento di una domanda di rinnovo, di proroga o di
 estensione
 1. di una licenza professionale
@@ -1189,10 +1258,6 @@ estensione
 professionale
 4. di un’abilitazione per tipo e classe in una licenza non
 professionale
-
-125.–
-100.–
-100.–
 
 80.–
 50.–
@@ -1232,13 +1297,7 @@ per il controllo del libretto di volo
 2 Per il trattamento di una domanda per il rilascio o il rinnovo di un riconoscimento
 
 di licenze estere di pilota per l’esercizio di un aeromobile immatricolato in Svizzera
-(«Certificate of Validation») è riscosso un emolumento di 600 franchi.
-14
-
-748.112.11
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
+(«Certificate of Validation») è riscosso un emolumento di 230 franchi. 38
 3 Per ogni atto di gestione del dossier, un emolumento può essere riscosso secondo il
 
 tempo impiegato. L’importo massimo ammonta a 120 franchi.
@@ -1269,13 +1328,24 @@ emolumento di 50 franchi.
 3 Per ogni atto di gestione del dossier un emolumento può essere riscosso secondo il
 
 tempo impiegato. L’importo massimo ammonta a 120 franchi.
+
+38
+
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+
+15
+
+748.112.11
 Art. 32
+
+Aviazione
 
 Esami del personale di certificazione
 
 Per gli esami e gli esami estesi del personale di certificazione secondo l’allegato III
-del regolamento n. 2042/200316 o la legislazione svizzera, gli emolumenti sono
-calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
+del regolamento (CE) n. 2042/200339 40 o la legislazione svizzera, gli emolumenti
+sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
 Emolumento
 minimo
 Fr.
@@ -1306,22 +1376,7 @@ Licenze del personale di certificazione
 
 1 Per le licenze del personale di certificazione secondo l’allegato III del regolamento
 
-n. 2042/200317 o la legislazione svizzera, sono riscossi gli emolumenti seguenti:
-
-16
-17
-
-GU L 315 del 28.11.2003, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-GU L 315 del 28.11.2003, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-
-15
-
-748.112.11
-
-Aviazione
-
+(CE) n. 2042/200341 o la legislazione svizzera, sono riscossi gli emolumenti seguenti:
 Fr.
 
 a.
@@ -1358,23 +1413,40 @@ Licenze del personale della sicurezza aerea
 seguenti:
 Fr.
 
+39
+40
+41
+
+16
+
 a.
-b.
-c.
 
 per il trattamento di una domanda di primo rilascio e il rilascio
 della licenza
 
 125.–
 
+b.
+
 per il trattamento di una domanda di rinnovo o di estensione,
 compreso il rilascio della licenza
 
 50.–
 
+c.
+
 per il rilascio di un duplicato
 
 50.–
+
+Vedi la nota all’art. 1 cpv. 1 lett. b.
+Nuovo rimando giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413). Di detta mod. è tenuto conto in tutto il presente testo.
+Vedi la nota all’art. 1 cpv. 1 lett. b.
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
+
+748.112.11
 
 2 Per ogni atto di gestione del dossier, un emolumento può essere riscosso secondo il
 
@@ -1397,22 +1469,15 @@ Altri esami e licenze
 Per altri esami e licenze, gli emolumenti sono riscossi secondo il tempo impiegato
 nei limiti del quadro tariffario da 50 a 600 franchi.
 
-16
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
-748.112.11
-
 Sezione 5:
 Manifestazioni aeronautiche pubbliche e autorizzazioni di polizia aerea
 Art. 37
 
 Manifestazioni aeronautiche pubbliche
 
-1 Per
+1 Per l’autorizzazione di una manifestazione aeronautica pubblica, deve essere ver-
 
-l’autorizzazione di una manifestazione aeronautica pubblica, deve essere
-versato un emolumento di base di 750 franchi.
+sato un emolumento di base di 400 franchi.42
 2 Per il trattamento di una domanda e per la sorveglianza della manifestazione, un
 
 emolumento è inoltre riscosso secondo il tempo impiegato. Si applica un importo
@@ -1429,13 +1494,19 @@ Fr.
 
 a.
 
+42
+43
+44
+
 autorizzazione per alianti da pendio, cervi volanti, paracaduti
 ascensionali, palloni frenati e aeromobili senza occupante
-(art. 14 dell’O del 24 nov. 199418 sulle categorie speciali di
+(art. 14 dell’O del 24 nov. 199443 sulle categorie speciali di
 aeromobili), secondo il tempo impiegato
 
 da 50.– a
 700.–
+
+b.
 
 autorizzazione per l’aerotrasporto di materie ammesse
 condizionalmente (art. 14 cpv. 3 LNA)
@@ -1444,30 +1515,45 @@ condizionalmente (art. 14 cpv. 3 LNA)
 
 c.
 
-autorizzazione al lancio di oggetti o di sostanze da un aeromobile (art. 13 cpv. 1 dell’O del 4 mag. 198119 concernente le
-norme di circolazione per aeromobili [ONCA])
+autorizzazione al lancio di oggetti o di sostanze da un aeromobile (art. 13 cpv. 1 dell’O del 4 mag. 198144 concernente le
+norme di circolazione per aeromobili; ONCA)
 
 300.–
+
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+RS 748.941
+RS 748.121.11
+
+17
+
+748.112.11
+
+Aviazione
+
+Fr.
 
 d.
 
 autorizzazione all’impiego o al lancio di corpi volanti
-(art. 23 cpv. 3 ONA20)
+(art. 23 cpv. 3 ONA45)
 
 400.–
 
-e.
-
-autorizzazione di volo sotto le quote minime
-(art. 44 cpv. 2 lett. f ONCA)
+e.46 autorizzazione di volo sotto le quote minime (art. 44 cpv. 2 lett.
+f ONCA)
+1. per voli commerciali
+2. per voli non commerciali
 
 400.–
+250.–
 
-f.
+f.47 autorizzazione a eseguire atterraggi esterni (art. 8 cpv. 2 LNA)
+1. per voli commerciali
+2. per voli non commerciali
 
-autorizzazione a eseguire atterraggi esterni (art. 8 cpv. 2 LNA)
-
-500.–
+400.–
+250.–
 
 g.
 
@@ -1480,7 +1566,7 @@ montagna (art. 8 cpv. 5 LNA)
 h.
 
 autorizzazione eccezionale di cui all’articolo 3 dell’ordinanza
-del 23 febbraio 199421 sulle restrizioni di esercizio degli aerei a
+del 23 febbraio 199448 sulle restrizioni di esercizio degli aerei a
 reazione al fine di limitare l’inquinamento fonico
 
 300.–
@@ -1490,47 +1576,48 @@ speciali (art. 2b cpv. 2 ONA)
 
 300.–
 
-b.
-
-i.
-
-18
-19
-20
-21
-
-RS 748.941
-RS 748.121.11
-RS 748.01
-RS 748.121.12
-
-17
-
-748.112.11
-
-Aviazione
-
-Fr.
-
 j.
 
 autorizzazione per l’uso dello spazio aereo svizzero da parte di
 aeromobili di categoria speciale immatricolati all’estero
 (art. 2 cpv. 1 lett. e LNA)
 
-k.
-
 150.–
+
+k.
 
 autorizzazione per la designazione come agente regolamentato o
 impresa postale regolamentata (art. 2 lett. h o j dell’O del
-DATEC del 31 mar. 199322 sulle misure di sicurezza
-150.–
+DATEC del 31 mar. 199349 sulle misure di sicurezza
 nell’aviazione)
+150.–
+
+i.
 
 2 Per altre autorizzazioni di polizia aerea, gli emolumenti sono riscossi secondo il
 
 tempo impiegato nei limiti di un quadro tariffario da 50 a 600 franchi.
+
+45
+46
+47
+48
+49
+
+18
+
+RS 748.01
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+[RU 1994 377. RU 2009 3511]
+[RU 1993 1382, 1999 2458, 2005 663. RU 2009 3699 art. 14. Vedi ora l'O del DATEC
+del 20 lug. 2009 (RS 748.122)
+
+748.112.11
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
 
 Sezione 6: Imprese aeree commerciali
 Art. 39
@@ -1581,11 +1668,6 @@ Autorizzazione supplementare
 
 Per le autorizzazioni supplementari gli emolumenti sono calcolati secondo il tipo di
 aeromobile e secondo il tempo impiegato nei limiti del quadro tariffario seguente:
-
-22
-
-18
-
 Emolumento
 minimo
 Fr.
@@ -1609,12 +1691,6 @@ per la modifica o la proroga
 250.–
 
 20 000.–
-
-RS 748.122
-
-748.112.11
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
 
 Art. 41
 
@@ -1668,6 +1744,12 @@ per le ispezioni straordinarie
 300.–
 
 10 000.–
+
+19
+
+748.112.11
+
+Aviazione
 
 2 Per il trattamento di una domanda per il rilascio di un’approvazione di un manuale
 
@@ -1723,17 +1805,11 @@ tempo impiegato nei limiti di un quadro tariffario da 180 a 3000 franchi.
 5 Per approvazioni speciali e autorizzazioni eccezionali, un emolumento è calcolato
 
 secondo il tempo impiegato senza quadro tariffario.
-
-19
-
-748.112.11
 Art. 43
-
-Aviazione
 
 Autorizzazioni eccezionali e autorizzazioni speciali
 
-Per tutte le altre autorizzazioni ai sensi degli articoli 103 capoverso 3 e 4, 104 capoverso 1 e 105 ONA23, gli emolumenti sono calcolati secondo il tempo impiegato nei
+Per tutte le altre autorizzazioni ai sensi degli articoli 103 capoverso 3 e 4, 104 capoverso 1 e 105 ONA50, gli emolumenti sono calcolati secondo il tempo impiegato nei
 limiti di un quadro tariffario da 600 a 6000 franchi.
 Art. 44
 
@@ -1752,6 +1828,16 @@ Autorizzazione
 
 secondo il tempo impiegato nei limiti del quadro tariffario da 500 a 10 000 franchi.
 2 Per la vigilanza operativa, un emolumento è riscosso secondo il tempo impiegato.
+
+50
+
+20
+
+RS 748.01
+
+748.112.11
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
 
 Sezione 8: Organismi di formazione
 Art. 46
@@ -1802,17 +1888,6 @@ mento fissato nel capoverso 1.
 
 to o di un programma della scuola nonché per la vigilanza operativa, gli emolumenti
 sono calcolati secondo il tempo impiegato nei limiti del quadro tariffario seguente:
-
-23
-
-20
-
-RS 748.01
-
-748.112.11
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
 Emolumento
 minimo
 Fr.
@@ -1864,8 +1939,30 @@ Personale di manutenzione
 
 1 Per l’approvazione di un organismo di formazione per il personale di manuten-
 
-zione ai sensi dell’allegato IV del regolamento n. 2042/200324, compresa la domanda per l’approvazione dell’organismo, del programma di formazione e del regolamento della scuola, gli emolumenti sono calcolati secondo il tempo impiegato nei
-limiti del quadro tariffario seguente:
+zione ai sensi dell’allegato IV del regolamento (CE) n. 2042/200351, compresa la
+domanda per l’approvazione dell’organismo, del programma di formazione e del
+regolamento della scuola, gli emolumenti sono calcolati secondo il tempo impiegato
+nei limiti del quadro tariffario seguente:52
+
+51
+52
+
+Vedi la nota all’art. 1 cpv. 1 lett. b.
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+
+21
+
+748.112.11
+
+Aviazione
+
+a.
+
+per il rilascio
+
+b.53
+
 Emolumento
 minimo
 Fr.
@@ -1874,37 +1971,29 @@ Emolumento
 massimo
 Fr.
 
-a.
-
-per il rilascio
-
 1000.–
 
 100 000.–
 
-b.
-
 per l’estensione, la modifica o il rinnovo
 
-500.–
+200.–
 
 50 000.–
 
-c.
+c.54 per la vigilanza corrente (per prestazione)
 
-per la vigilanza corrente (per prestazione)
-
-500.–
+200.–
 
 50 000.–
 
-d.
+d.55
+
+200.–
+
+50 000.–
 
 per le ispezioni straordinarie
-
-500.–
-
-50 000.–
 
 2 Il trattamento della domanda per l’approvazione del manuale di esercizio e l’esame
 
@@ -1926,17 +2015,6 @@ Definizione
 
 Gli impianti seguenti sono considerati infrastrutture aeronautiche ai sensi della
 presente ordinanza:
-24
-
-GU L 315 del 28.11.2003, pag. 1, secondo l’ultima versione approvata dal Comitato per il
-trasporto aereo Comunità/Svizzera.
-
-21
-
-748.112.11
-
-Aviazione
-
 a.
 
 gli aeroporti;
@@ -1952,7 +2030,7 @@ gli eliporti;
 d.
 
 gli aerodromi militari, purché siano aperti a una coutenza a fini civili ai sensi
-dell’articolo 30 dell’ordinanza del 23 novembre 199425 sull’infrastruttura
+dell’articolo 30 dell’ordinanza del 23 novembre 199456 sull’infrastruttura
 aeronautica (OSIA);
 
 e.
@@ -1966,6 +2044,26 @@ Emolumenti per gli impianti
 1 Per gli impianti dell’infrastruttura aeronautica, gli emolumenti sono riscossi secon-
 
 do il tempo impiegato nei limiti del quadro tariffario seguente:
+
+53
+54
+55
+56
+
+22
+
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+Nuovo testo giusta il n. I dell'O del 10 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5413).
+RS 748.131.1
+
+748.112.11
+
+Emolumenti dell’Ufficio federale dell’aviazione civile
+
 Emolumento
 minimo
 Fr.
@@ -1973,8 +2071,6 @@ Fr.
 Emolumento
 massimo
 Fr.
-
-a.
 
 per il rilascio, il rinnovo, la modifica, il
 trasferimento o il ritiro di una concessione di
@@ -1984,16 +2080,12 @@ esercizio
 
 200 000.–
 
-b.
-
 per il rilascio, la modifica, il trasferimento o il
 ritiro di un’autorizzazione di esercizio
 
 500.–
 
 100 000.–
-
-c.
 
 per l’approvazione o la modifica del
 regolamento di esercizio
@@ -2039,30 +2131,22 @@ h.
 
 per le costruzioni non sottoposte alla
 procedura di approvazione dei piani ai sensi
-dell’art. 28 OSIA26
+dell’art. 28 OSIA57
 
 200.–
 
 10 000.–
 
+a.
+
+b.
+c.
+
 2 Per il trattamento di una domanda per l’approvazione di progetti secondo i criteri
 
 della tecnica aeronautica ai sensi dell’articolo 29 OSIA, un emolumento è calcolato
 secondo il tempo impiegato nei limiti di un quadro tariffario da 150 a 10 000 franchi.
-
-25
-26
-
-22
-
-RS 748.131.1
-RS 748.131.1
-
-Emolumenti dell’Ufficio federale dell’aviazione civile
-
 Art. 50
-
-748.112.11
 
 Esame preliminare
 
@@ -2080,12 +2164,22 @@ Vigilanza
 Per le decisioni e le prestazioni relative alla vigilanza degli impianti dell’infrastruttura aeronautica e delle altre aree di atterraggio, gli emolumenti sono riscossi
 secondo il tempo impiegato.
 
+57
+
+RS 748.131.1
+
+23
+
+748.112.11
+
+Aviazione
+
 Sezione 10: Disposizioni finali
 Art. 52
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 settembre 198927 sulle tasse dell’Ufficio federale dell’aviazione
+L’ordinanza del 25 settembre 198958 sulle tasse dell’Ufficio federale dell’aviazione
 civile è abrogata.
 Art. 53
 
@@ -2099,15 +2193,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-27
-
-[RU 1989 2216, 1993 2749, 1995 5219, 1997 2779 n. II 53, 2003 1195 e 2005 2695
-n. II 5]
-
-23
-
-748.112.11
+58
 
 24
 
-Aviazione
+[RU 1989 2216, 1993 2749, 1995 5219, 1997 2779 n. II 53, 2003 1195 e 2005 2695
+n. II 5]
