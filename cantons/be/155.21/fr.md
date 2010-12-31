@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/124209/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -129,8 +129,8 @@ si elle a participé à l'élaboration de la décision précédente;
 
 c
 
-si elle est parente ou alliée d’une partie en ligne directe, ou jusqu’au troisième degré en ligne
-collatérale ou si elle lui est unie par mariage, adoption ou partenariat enregistré ou qu’elle mène
+si elle est parente ou alliée d'une partie en ligne directe, ou jusqu'au troisième degré en ligne
+collatérale ou si elle lui est unie par mariage, adoption ou partenariat enregistré ou qu'elle mène
 de fait une vie de couple avec elle. La dissolution du mariage ou du partenariat enregistré ne
 supprime pas le motif de récusation; [Teneur du 8. 9. 2005]
 
@@ -146,11 +146,11 @@ f
 
 si, pour d'autres raisons, elle pourrait apparaître comme prévenue en faveur de l'une des parties.
 
-2 L’autorité de recours compétente au fond statue sur les demandes de récusation ainsi que sur les
+2 L'autorité de recours compétente au fond statue sur les demandes de récusation ainsi que sur les
 
-contestations de récusations. S’il s’agit de la récusation de membres d’un collège, celui-ci statue en
-l’absence des membres concernés. Si un collaborateur ou une collaboratrice d’une autorité administrative
-ou d’une autorité de justice administrative est concernée, la décision appartient à son supérieur ou à sa
+contestations de récusations. S'il s'agit de la récusation de membres d'un collège, celui-ci statue en
+l'absence des membres concernés. Si un collaborateur ou une collaboratrice d'une autorité administrative
+ou d'une autorité de justice administrative est concernée, la décision appartient à son supérieur ou à sa
 supérieure hiérarchique. La Direction de la justice, des affaires communales et des affaires ecclésiastiques
 statue dans tous les cas où un préfet est concerné. [Teneur du 10. 4. 2008]
 3 Sont réservées les prescriptions spéciales régissant l'organisation du Conseil-exécutif ainsi que les
@@ -162,12 +162,17 @@ membres du Tribunal administratif. Si la récusation est admise pour un nombre d
 administratif tel que l'autorité de jugement ne peut plus être valablement constituée à l'aide de suppléants,
 un tribunal extraordinaire de cinq membres remplissant les conditions d'éligibilité est élu par le Grand
 Conseil pour connaître de l'affaire au fond. [Introduit le 14. 3. 1995]
+5 La décision sur une demande de récusation peut être rendue sans que la partie adverse ait été
+
+entendue. Au surplus, les prescriptions du code de procédure civile suisse du 19 décembre 2008 (CPC)
+[RS 272] sont applicables par analogie à la demande et aux conséquences de l'inobservation des règles
+de récusation. [Introduit le 11. 6. 2009]
 2.5 Concours
 Art. 10
 1 Les autorités administratives et de justice administrative se doivent concours réciproque.
-2 Les dispositions du Code de procédure civile [RSB 271.1] sont applicables par analogie à l'examen des
+2 Les dispositions du code de procédure civile suisse [Teneur du 11. 6. 2009] sont applicables par analogie
 
-requêtes d'entraide judiciaire provenant d'autres cantons ou de l'étranger.
+à l'examen des requêtes d'entraide judiciaire provenant d'autres cantons ou de l'étranger.
 3 Les prescriptions sur le devoir d'informer et de dénoncer ainsi que sur les dépositions faites en justice, la
 
 protection des données et le secret fiscal sont réservées.
@@ -204,15 +209,14 @@ le tiers qui est nouvellement touché par un recours et qui veut exercer des dro
 défendeur.
 Art. 13
 Consorts et changement de partie
-1 Les dispositions du Code de procédure civile [RSB 271.1] sont applicables par analogie à la faculté ou
+1 Les dispositions du code de procédure civile suisse [Teneur du 11. 6. 2009] sont applicables par analogie
 
-l'obligation de plusieurs personnes d'agir conjointement dans la poursuite ou la défense de leurs droits
-dans une procédure.
+à la faculté ou l'obligation de plusieurs personnes d'agir conjointement dans la poursuite ou la défense de
+leurs droits dans une procédure.
 2 Il en va de même pour le changement de partie en cours de procédure.
 
 Art. 14
 Appel en cause et intervention
-
 1 L'autorité chargée de l'instruction appelle en cause, d'office ou sur requête, les tiers dont les intérêts
 
 dignes de protection sont touchés par la décision, la décision sur recours ou le jugement; la décision, la
@@ -220,7 +224,7 @@ décision sur recours ou le jugement leur devient dans ce cas opposable.
 2 En procédure, les appelés en cause disposent des droits de partie.
 3 L'intervention de tiers n'est admissible qu'en procédure d'action; elle est régie par les dispositions du
 
-Code de procédure civile [RSB 271.1].
+code de procédure civile suisse [Teneur du 11. 6. 2009] .
 Art. 15
 Représentation
 1 Les parties peuvent se faire assister et, sauf si elles doivent agir ou comparaître personnellement, se
@@ -272,6 +276,7 @@ difficultés.
 3. Constatation des faits et application du droit [Teneur du 10. 4. 2008]
 Art. 18
 Devoirs et prérogatives des autorités
+
 1 Les autorités constatent les faits d'office.
 2 Elles décident du genre et de l'étendue des mesures d'instruction à prendre, sans être liées aux offres
 
@@ -314,9 +319,10 @@ h
 
 moyens techniques revêtant le caractère de titres.
 
-2 Les dispositions du Code de procédure civile [RSB 271.1] sont en principe applicables à la preuve des
+2 Les dispositions du code de procédure civile suisse [Teneur du 11. 6. 2009] sont en principe applicables
 
-faits et à la production des moyens de preuve; toute disposition contraire du droit fiscal est réservée.
+à la preuve des faits et à la production des moyens de preuve; toute disposition contraire du droit fiscal est
+réservée.
 3 En dehors de l'autorité compétente même, seule une personne au bénéfice d'une formation juridique
 
 complète est habilitée à procéder à une audition formelle (art. 19, 1er al., lit. d et e) .
@@ -365,7 +371,6 @@ lorsqu'elle rend des décisions d'exécution.
 
 Art. 22
 Droits de participer
-
 Les parties sont autorisées à prendre part aux séances d'instruction et aux inspections officielles des
 lieux, à assister aux auditions de personnes ainsi qu'à faire poser des questions complémentaires.
 Art. 23
@@ -391,8 +396,8 @@ décision, la décision sur recours ou le jugement n'ont pas été rendus ou que
 n'a pas été formellement close par une ordonnance de l'autorité qui dirige la procédure.
 Art. 26
 Modification de la conclusion ou de la cause
-Les dispositions du Code de procédure civile [RSB 271.1] sur la modification de la demande sont
-applicables par analogie à la modification des conclusions ou de la cause.
+Les dispositions du code de procédure civile suisse [Teneur du 11. 6. 2009] sur la modification de la
+demande sont applicables par analogie à la modification des conclusions ou de la cause.
 6. Mesures provisionnelles
 Art. 27
 Conditions
@@ -425,7 +430,6 @@ Relation avec le fond
 1 Au moment où la mesure provisionnelle est ordonnée, un délai est imparti pour déposer l'action ou la
 
 requête [Teneur du 10. 4. 2008] au fond si l'instance n'a pas encore été introduite.
-
 2 L'ordonnance de la mesure provisionnelle tombe dès que le jugement au fond est passé en force.
 
 Art. 29 [Teneur du 10. 4. 2008]
@@ -487,7 +491,6 @@ Langue de l'instruction
 1 Les autorités communales et les préfets instruisent dans la langue officielle de leur arrondissement
 
 administratif [Teneur du 28. 3. 2006] .
-
 2 Les autres autorités instruisent dans la langue de l'arrondissement administratif [Teneur du 28. 3. 2006]
 
 dont relève l'affaire. Au surplus, le choix de la langue de l'instruction est déterminé par la langue officielle
@@ -554,8 +557,8 @@ attaquée ou un accord entre les parties, l'autorité chargée de l'instruction 
 2 Le moyen de droit ouvert contre la décision de radiation du rôle est le même que celui qui est ouvert
 
 contre la décision, la décision sur recours ou le jugement au fond.
-Art. 40
 
+Art. 40
 Annulation d'office
 1 Les autorités de justice administrative ont la faculté d'annuler d'office une procédure administrative ou
 
@@ -608,18 +611,19 @@ Art. 44
 2 Hormis les décisions rendues en grand nombre et sous réserve de dispositions légales contraires, les
 
 décisions, les décisions sur recours et les jugements sont notifiés par pli recommandé ou par acte
-judiciaire. Les copies envoyées à titre d'information peuvent être notifiées par pli ordinaire.
-3 Une communication qui n’est remise que contre la signature du ou de la destinataire ou d’un tiers
+judiciaire. La notification par pli ordinaire est possible si aucune preuve de celle-ci n'est nécessaire.
+[Teneur du 11. 6. 2009]
+3 Une communication qui n'est remise que contre la signature du ou de la destinataire ou d'un tiers
 
 habilité est réputée reçue au plus tard sept jours après la première tentative infructueuse de distribution.
 [Teneur du 10. 4. 2008]
-4 Au surplus, les dispositions du Code de procédure civile [RSB 271.1] relatives à la notification sont
+4 Au surplus, les dispositions du code de procédure civile suisse relatives à la notification et à la citation
 
-applicables par analogie. [Anciens alinéas 3 à 5]
+sont applicables par analogie. [Teneur du 11. 6. 2009]
+
 5 L'autorité peut notifier ses décisions, ses décisions sur recours et ses jugements, sans les motifs, par
 
 publication dans la Feuille officielle [Anciens alinéas 3 à 5]
-
 a
 
 à une partie dont le lieu de séjour est inconnu ou qui, séjournant à l'étranger, n'a pas désigné
@@ -672,6 +676,7 @@ Art. 51
 ... [Abrogé le 10. 4. 2008]
 Art. 52
 Contenu de la décision
+
 1 Une décision doit contenir
 
 a
@@ -761,6 +766,7 @@ c
 lorsque des intérêts publics impérieux le justifient.
 
 L'autorité peut en tout temps réviser la procédure en faveur du destinataire de la décision.
+
 2 Une réglementation légale différente de la révision de la procédure et de la modification de la décision
 
 est réservée.
@@ -1170,15 +1176,15 @@ les décisions d'exécution.
 
 Art. 76 [Teneur du 10. 4. 2008]
 2.2 De par la compétence d'autres autorités
-1 Le recours de droit administratif n’est pas recevable contre les décisions et décisions sur recours
+1 Le recours de droit administratif n'est pas recevable contre les décisions et décisions sur recours
 
 a
 
-du Grand Conseil et de ses organes, pour autant que la loi n’en dispose pas autrement;
+du Grand Conseil et de ses organes, pour autant que la loi n'en dispose pas autrement;
 
 b
 
-de la Cour suprême, à moins qu’il s’agisse de décisions en matière d’administration de la justice;
+de la Cour suprême, à moins qu'il s'agisse de décisions en matière d'administration de la justice;
 
 c
 
@@ -1187,16 +1193,16 @@ sur la circulation routière;
 
 d
 
-de la Commission de recours en matière de privation de liberté à des fins d’assistance;
+de la Commission de recours en matière de privation de liberté à des fins d'assistance;
 
 e
 
-du ou de la juge de l’arrestation conformément à la législation sur les étrangers.
+... [Abrogée le 11. 6. 2009]
 
-2 Le recours de droit administratif n’est pas recevable contre les décisions et décisions sur recours
+2 Le recours de droit administratif n'est pas recevable contre les décisions et décisions sur recours
 
-d’autres autorités si celles-ci statuent en qualité de dernière instance cantonale selon la loi.
-3 Le recours de droit administratif n’est en outre pas recevable contre les décisions et décisions sur
+d'autres autorités si celles-ci statuent en qualité de dernière instance cantonale selon la loi.
+3 Le recours de droit administratif n'est en outre pas recevable contre les décisions et décisions sur
 
 recours qui peuvent être déférées directement au Conseil fédéral ou à une autorité de justice
 administrative fédérale.
@@ -1433,9 +1439,9 @@ Subsidiarité, demande reconventionnelle
 1 L'action de droit administratif n'est pas recevable lorsque la prétention avancée peut l'être par la voie de
 
 recours.
-2 La recevabilité de la demande reconventionnelle est régie par les dispositions du Code de procédure
+2 La recevabilité de la demande reconventionnelle est régie par les dispositions du code de procédure
 
-civile [RSB 271.1].
+civile suisse [Teneur du 11. 6. 2009] .
 3 Dans les procédures devant le Tribunal administratif statuant en qualité de Tribunal arbitral des
 
 assurances sociales, la demande reconventionnelle n'est recevable que si, en tant qu'action indépendante,
@@ -1670,38 +1676,50 @@ charge de la collectivité.
 5. Assistance judiciaire gratuite
 Art. 111
 Conditions et étendue
-1 L’autorité administrative ou de justice administrative [Teneur du 10. 4. 2008] dispense du paiement des
+1 Sur requête, l'autorité administrative ou de justice administrative dispense du paiement des frais de
 
-frais de procédure et de l'obligation éventuelle de fournir des avances ou des sûretés, la partie dont
-l'indigence pour subvenir aux frais de procès est établie selon les dispositions du Code de procédure civile
-[RSB 271.1] sur requête de celle-ci et pour autant que la procédure ne paraisse pas d'emblée vouée à
-l'échec.
+procédure et de l'obligation éventuelle de fournir des avances ou des sûretés la partie [Teneur du 11. 6.
+2009]
+
+a
+
+qui ne dispose pas de ressources suffisantes et
+
+b
+
+dont la cause ne paraît pas dépourvue de toute chance de succès.
+
 2 Aux mêmes conditions, une avocate ou un avocat peut en outre être désigné à une partie si les
 
 circonstances de fait et de droit le justifient.
-3 L'assistance judiciaire peut être octroyée avec effet rétroactif à l'ouverture de la procédure devant
+3 L'assistance judiciaire peut être octroyée avec effet totalement ou partiellement rétroactif à l'ouverture
 
-l'autorité saisie de l'affaire.
-4 L'autorité chargée de l'instruction peut retirer l'assistance judiciaire gratuite lorsque les conditions de son
+de la procédure devant l'autorité saisie de l'affaire. Elle ne dispense pas du versement des dépens ou
+d'une indemnité à la partie adverse. [Teneur du 11. 6. 2009]
+4 L'autorité chargée de l'instruction retire l'assistance judiciaire lorsque les conditions d'octroi ne sont plus
 
-octroi disparaissent en cours de procédure.
+ou n'ont jamais été remplies. [Teneur du 11. 6. 2009]
 Art. 112
 Procédure et moyens de droit
 1 Il n'est pas perçu de frais de procédure pour la décision sur la requête d'assistance judiciaire gratuite;
 
-l'avocate ou l'avocat d'office est indemnisé conformément aux dispositions particulières de la législation
-sur les avocats et les avocates [Teneur du 28. 3. 2006] . Il n'est pas adjugé de dépens à la partie adverse
-qui obtient gain de cause dans la procédure de requête.
-2 Si l'assistance judiciaire gratuite est refusée ou retirée, la décision est sujette aux mêmes moyens de
+l'avocate ou l'avocat d'office est rémunéré [Teneur du 9. 6. 2010] conformément aux dispositions
+particulières de la législation sur les avocats et les avocates [Teneur du 28. 3. 2006] . Il n'est pas adjugé de
+dépens à la partie adverse qui obtient gain de cause dans la procédure de requête.
+2 Au surplus, la requête et la procédure sont régies par les dispositions du code de procédure civile
 
-droit que l'affaire au fond. Le 1er alinéa s'applique par analogie.
-3 La décision sur le montant de l’indemnité est susceptible de recours conformément à la législation sur
+suisse. [Teneur du 11. 6. 2009]
+3 Si l'assistance judiciaire gratuite est refusée ou retirée, la décision est sujette aux mêmes moyens de
 
-les avocats et les avocates. [Introduit le 28. 3. 2006]
+droit que l'affaire au fond. Le 1er alinéa s'applique par analogie. [Ancien alinéa 2]
+4 L'avocat ou l'avocate ainsi que la partie représentée peuvent attaquer la décision sur le montant de la
+
+rémunération selon les mêmes moyens de droit que l'affaire au fond. [Teneur du 9. 6. 2010]
 Art. 113
 Perception des frais et paiement ultérieur
 La perception des frais et l'obligation pour la partie de les acquitter après coup sont soumises aux
-dispositions du Code de procédure civile [RSB 271.1].
+dispositions du code de procédure civile suisse et de la législation sur les avocats et les avocates [Teneur
+du 11. 6. 2009].
 IX. Exécution
 Art. 114
 Condition de la force de chose jugée
@@ -1717,7 +1735,6 @@ jugements exécutoires au sens de la loi fédérale sur la poursuite pour dettes
 
 ainsi qu'un retrait ou un acquiescement qu'elle a approuvé sont exécutoires comme un jugement passé en
 force.
-
 Art. 115
 Compétence
 L'exécution relève de la compétence du préfet dans la mesure où elle n'est pas assumée par l'autorité qui
@@ -1760,308 +1777,28 @@ cantonal [RS 282.11].
 
 de défaut, les mesures prévues par le droit applicable en matière de surveillance.
 X. Election et organisation du Tribunal administratif
-1. Constitution du tribunal
-Art. 119 [Teneur du 6. 6. 2000]
+1. ... [Abrogé le 11. 6. 2009]
+Art. 119 [Teneur du 11. 6. 2009]
 Tribunal administratif, composition et effectifs [Teneur du 6. 6. 2000]
-1 Il est constitué pour l'ensemble du canton un tribunal administratif dont le siège est à Berne.
-2 Le Tribunal administratif comprend
-
-a
-
-la Cour de droit administratif,
-
-b
-
-la Cour des assurances sociales, et
-
-c
-
-la Cour des affaires de langue française.
-
-3 Le Tribunal administratif dispose de 12 postes de juge au moins et de 22 [Teneur du 10. 4. 2008] au plus,
-
-de deux membres suppléants, ainsi que des représentants et représentantes des assureurs et des
-fournisseurs de prestations siégeant au Tribunal arbitral des assurances sociales conformément au droit
-fédéral.
-4 La Cour de droit administratif dispose de cinq à neuf [Teneur du 10. 4. 2008] postes de juge, la Cour des
-
-assurances sociales de six à dix postes de juge, et la Cour des affaires de langue française de trois postes
-
-de juge au plus [Teneur du 10. 4. 2008] et de deux membres suppléants.
-Art. 120 [Teneur du 14. 3. 1995]
-Elections
-1 Le Grand Conseil élit, pour une période de fonction de six ans,
-
-a
-
-les membres de chaque cour du Tribunal administratif, [Teneur du 6. 6. 2000]
-
-b
-
-pour le Tribunal arbitral des assurances sociales, deux à cinq représentants ou représentantes
-respectivement des assureurs et des fournisseurs de prestations dans chacun des quatre
-domaines couverts par les lois fédérales sur l'assurance-maladie, sur l'assurance-accidents, sur
-l'assurance-invalidité et sur l'assurance militaire. Les deux langues nationales doivent être
-représentées de manière appropriée. Les associations cantonales d'assureurs et de fournisseurs
-de prestations ont un droit de proposition. [Teneur du 6. 6. 2000]
-
-2 Il peut partager les postes vacants en postes à temps partiel à 50 pour cent au moins. Il détermine le
-
-taux d'occupation des juges à temps partiel lors de leur élection. [Teneur du 6. 6. 2000]
-3 Il élit pour une période de trois ans la présidente ou le président du Tribunal administratif, qui n'est pas
-
-rééligible après avoir accompli une période complète. [Alinéa 3 correspond à l'ancien alinéa 2]
-4 La Cour plénière du Tribunal administratif désigne les présidents et présidentes neutres du Tribunal
-
-arbitral parmi les juges administratifs. [Introduit le 6. 6. 2000]
-5 Les élections complémentaires sont faites pour le reste de la période en cours. [Alinéa 5 correspond à
-
-l'ancien alinéa 3]
-6 Si le fonctionnement du tribunal l’exige, la Commission de justice du Grand Conseil peut, sur proposition
-
-du Tribunal administratif, nommer pour une durée limitée des personnes éligibles à la fonction de juge
-comme membres extraordinaires. Si la suppléance ne concerne qu’une seule affaire, la nomination relève
-du président ou de la présidente du Tribunal administratif. [Teneur du 10. 4. 2008]
-Art. 121
-Eligibilité des juges
-1 Les membres du Tribunal administratif doivent avoir suivi une formation juridique complète qui leur
-
-donne le droit de s’inscrire à un registre cantonal des avocats et des avocates ou au registre des notaires
-du canton de Berne, et connaître les deux langues nationales. Les membres de la Cour des affaires de
-langue française doivent être de langue maternelle française. [Teneur du 28. 3. 2006]
-2 Les représentants et représentantes des assureurs et des fournisseurs de prestations au Tribunal
-
-arbitral des assurances sociales doivent connaître les deux langues nationales. Aucune formation juridique
-n'est requise de leur part. [Teneur du 6. 6. 2000]
-3 Ils ne peuvent pas être députés au Grand Conseil. [Alinéa 3 correspond à l'ancien alinéa 2]
-4 Les parents et alliés en ligne directe, ceux en ligne collatérale jusqu'au troisième degré inclusivement ou
-
-les personnes unies par mariage ou partenariat enregistré ou menant de fait une vie de couple ne peuvent
-pas être simultanément membres, greffiers ou greffiers de chambre du Tribunal administratif. [Teneur du 8.
-9. 2005]
-
-Art. 122
-Représentation entre juges
-1 Les juges se remplacent mutuellement au sein d'une cour.
-2 Ils peuvent fonctionner dans la Cour des affaires de langue française pour constituer l'autorité de
-
-jugement ainsi que, en cas de besoin [Teneur du 17. 9. 2003] , dans une autre cour ou au Tribunal arbitral
-des assurances sociales. [Teneur du 6. 6. 2000]
-Art. 123
-Greffier ou greffière, greffiers et greffières de chambre [Teneur du 6. 6. 2000]
-1 Les autorités de jugement, sous peine de nullité des opérations, sont assistées d'une personne tenant le
-
-procès-verbal; cette tâche incombe au greffier ou à la greffière ou aux greffiers ou greffières de chambre.
-[Teneur du 6. 6. 2000]
-2 Le Tribunal administratif dispose d'un poste de greffier ou de greffière. Le nombre de postes de greffiers
-
-et de greffières de chambre est fixé par un décret du Grand Conseil. [Teneur du 6. 6. 2000]
-
-3 Les personnes tenant les procès-verbaux doivent, en règle générale, avoir suivi une formation juridique
-
-complète qui leur donne le droit de s’inscrire à un registre cantonal des avocats et des avocates ou au
-registre des notaires du canton de Berne. [Teneur du 28. 3. 2006]
-2. Autorités de jugement et compétences
-Art. 124 [Teneur du 16. 9. 2004]
-Compétence de la Cour plénière
-La Cour plénière du Tribunal administratif statue sur les demandes de révocation de membres d’autorités
-à titre principal, pour autant que la Cour suprême ne fasse pas office de tribunal de révocation
-conformément à la loi du 16 septembre 2004 sur le personnel (LPers) [RSB 153.01].
-Art. 125
-Compétence des cours
-1 La Cour des assurances sociales connaît des litiges découlant du droit des assurances sociales et agit
-
-en qualité de Tribunal arbitral des assurances sociales; le 3e alinéa est réservé. [Teneur du 6. 6. 2000]
-2 Tous les autres litiges que doit trancher le Tribunal administratif en langue allemande sont de la
-
-compétence de la Cour de droit administratif.
-3 La Cour des affaires de langue française connaît de tous les litiges que le Tribunal administratif doit
-
-traiter en langue française.
-4 Le Tribunal administratif peut, par voie de règlement, attribuer le traitement de litiges de matières
-
-déterminées à une autre cour. [Introduit le 17. 9. 2003]
-Art. 126 [Teneur du 17. 9. 2003]
-Autorité de jugement et jugement [Teneur du 17. 9. 2003]
-1 Les cours statuent habituellement dans une chambre composée de trois juges.
-2 Elles statuent dans une composition de cinq juges
-
-a
-
-lors de litiges d'une importance fondamentale,
-
-b
-
-lors de conflits de compétences.
-
-3 Elles statuent dans une composition de deux juges lorsqu'il s'agit d'affaires manifestement fondées ou
-
-manifestement infondées.
-4 Elles statuent par voie de circulation en cas d'unanimité. Les litiges qui ne sont pas d'une importance
-
-fondamentale ou qui n'ont pas une grande portée peuvent être jugés par voie de circulation, la décision
-étant rendue à la majorité. Dans les autres cas, elles procèdent à des délibérations.
-5 Le Tribunal arbitral des assurances sociales statue dans une composition de trois membres, soit un
-
-membre d'une cour en qualité de président ou de présidente neutre et un représentant ou une
-représentante, respectivement, des assureurs et des fournisseurs de prestations concernées. L'alinéa 4
-est applicable.
-6 Chaque membre de la chambre ou du Tribunal arbitral peut demander des délibérations.
-7 Aucun des juges ou membres du Tribunal arbitral ne peut s'abstenir de voter.
-
-Art. 127
-Présidence de la cour [Teneur du 17. 9. 2003]
-1 Les cours nomment chacune un président ou une présidente de cour pour une période de trois ans.
-
-[Teneur du 17. 9. 2003]
-2 La présidente ou le président de cour désigne les juges qui siégeront dans les chambres.
-3 La présidente ou le président de cour veille à une liquidation régulière des affaires.
-
-Art. 128
-Juge unique
-1 Les membres du Tribunal administratif connaissent, en qualité de juges uniques, des recours et actions
-
-dont la valeur litigieuse n'atteint pas 20 000 francs [Teneur du 17. 9. 2003] , de ceux qui ont été retirés, sont
-devenus sans objet ou sont manifestement irrecevables; la détermination de la valeur litigieuse est régie
-
-par les dispositions du Code de procédure civile [RSB 271.1].
-2 Ils connaissent des recours [Teneur du 10. 4. 2008]
-
-a
-
-concernant le sursis au paiement ou la remise de contributions dues, l’octroi de facilités ou de
-privilèges en la matière, ainsi que les sûretés;
-
-b
-
-contre les décisions incidentes, les décisions sur recours incidentes et les jugements incidents, y
-compris en matière d’assistance judiciaire gratuite;
-
-c
-
-contre les décisions et décisions sur recours d’irrecevabilité.
-
-3 Ils approuvent, si besoin est, les transactions intervenues entre parties. [Anciens alinéas 2 à 6]
-4 Ils connaissent en outre de toutes les affaires pour lesquelles les parties concluent de façon
-
-concordante à l'admission du recours ou de la demande ainsi que des affaires que la législation attribue à
-la compétence du juge unique. [Anciens alinéas 2 à 6]
-5 Lorsque la législation prévoit la compétence de juge unique du président ou de la présidente du Tribunal
-
-administratif, celle-ci revient au président ou à la présidente de la cour concernée. Une compétence de
-juge unique du président ou de la présidente d'une cour du Tribunal administratif prévue par la législation
-peut être transférée à un membre de cette cour. [Anciens alinéas 2 à 6]
-6 Le juge unique peut renvoyer l'affaire pour jugement à la chambre lorsque les circonstances de droit ou
-
-de fait le justifient. [Anciens alinéas 2 à 6]
-7 Les litiges portés devant le Tribunal arbitral des assurances sociales ne peuvent pas être vidés par un
-
-ou une juge unique. Le président ou la présidente neutre peut approuver les transactions intervenues
-entre parties. Il ou elle peut connaître des requêtes ou actions qui ont été retirées, sont devenues sans
-objet ou sont manifestement irrecevables. [Anciens alinéas 2 à 6]
-3. Administration du Tribunal administratif
-Art. 129
-Cour plénière du Tribunal administratif
-1 Les juges à plein temps et les juges à temps partiel forment la Cour plénière. [Teneur du 6. 6. 2000]
-2 La Cour plénière a les attributions suivantes:
-
-a
-
-elle nomme le vice-président ou la vice-présidente du Tribunal administratif pour une durée de
-fonction de trois ans; [Teneur du 14. 3. 1995]
-
-b
-
-elle désigne le président ou la présidente neutre du Tribunal arbitral des assurances sociales;
-[Teneur du 6. 6. 2000]
-
-c
-
-elle nomme le greffier et, sur proposition de la cour concernée, les greffiers de chambre; [Lettres
-c à f correspondent aux anciennes lettres b à e]
-
-d
-
-elle exerce le pouvoir disciplinaire à l'égard des fonctionnaires du Tribunal administratif; [Lettres c
-à f correspondent aux anciennes lettres b à e]
-
-e
-
-elle prend des décisions concernant l'organisation et l'administration du Tribunal, dans la mesure
-où il s'agit d'affaires de grande importance n'incombant pas à la commission administrative ou à
-la présidente ou au président du Tribunal administratif; [Lettres c à f correspondent aux anciennes
-lettres b à e]
-
-f
-
-elle édicte un règlement sur l'organisation du Tribunal administratif; [Lettres c à f correspondent
-aux anciennes lettres b à e]
-
-g
-
-elle propose au Grand Conseil le candidat ou la candidate à la présidence du Tribunal
-administratif et la création de postes de juge à temps partiel; [Teneur du 6. 6. 2000]
-
-h
-
-elle approuve le rapport de gestion destiné au Grand Conseil; [Lettre h correspond à l'ancienne
-lettre g]
-
-i
-
-elle statue sur les modifications apportées au cours de la période de fonction au taux
-d'occupation de certains juges, avec leur accord et pour autant que le nombre total de postes
-n'augmente pas. [Introduite le 6. 6. 2000]
-
-3 La présence des deux tiers au moins des juges est nécessaire pour que la Cour plénière puisse
-
-délibérer et statuer valablement. Les décisions peuvent être prises par voie de circulation.
-4 La Cour plénière statue à la majorité absolue des suffrages valables. Chaque juge à temps partiel
-
-dispose d'une voix. En cas d'égalité des voix, celle du président ou de la présidente est prépondérante.
-
-[Teneur du 6. 6. 2000]
-
-Art. 130
-Président du Tribunal administratif
-La présidente ou le président du Tribunal administratif dirige la séance plénière et représente le Tribunal
-envers les tiers.
-Art. 131
-Commission administrative
-1 La Commission administrative se compose des présidentes ou présidents des cours, de la vice-
-
-présidente ou du vice-président du Tribunal administratif, et du greffier. La présidence en est assurée par
-la présidente ou le président du Tribunal administratif.
-2 La Commission administrative nomme le personnel de chancellerie et règle toutes les affaires
-
-administratives qui ne relèvent pas de la Cour plénière ni de la présidente ou du président du Tribunal
-administratif.
-4. Surveillance et rapport de gestion
+L'élection et l'organisation du Tribunal administratif, y compris les autorités de jugement et les
+compétences, sont régies par la loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du
+Ministère public (LOJM) [RSB 161.1].
+Art. 120 à 123
+... [Abrogés le 11. 6. 2009]
+2. ... [Abrogé le 11. 6. 2009]
+
+Art. 124 à 128
+... [Abrogés le 11. 6. 2009]
+3. ... [Abrogé le 11. 6. 2009]
+Art. 129 à 131
+... [Abrogés le 11. 6. 2009]
+4. ... [Abrogé le 11. 6. 2009]
 Art. 132
-1 Le Tribunal administratif est placé sous la surveillance du Grand Conseil.
-2 Il établit un rapport de gestion annuel destiné au Grand Conseil.
-
-Art. 132a [Introduit le 14. 3. 1995]
-Activités annexes et charges publiques
-1 Les membres à plein temps ou à temps partiel du Tribunal administratif ne peuvent exercer une activité
-
-annexe ou une charge publique qu'avec l'autorisation de la Commission de justice du Grand Conseil. Les
-membres suppléants ne peuvent exercer une charge publique qu'avec une autorisation. Le Tribunal
-administratif doit être consulté. [Teneur du 6. 6. 2000]
-2 Sont interdites les activités annexes et les charges publiques qui entravent l'exercice de la fonction, qui
-
-sont incompatibles avec le statut officiel ou qui nuisent à l'indépendance et à l'image du tribunal ou de la
-fonction.
-3 La fonction de membre du Tribunal administratif à plein temps ou à temps partiel est incompatible avec
-
-la représentation professionnelle de tiers devant les tribunaux ou les autorités administratives. [Introduit le
-6. 6. 2000]
-
-Art. 132b [Introduit le 14. 3. 1995]
-Responsabilité
-1 L'action publique ne peut être ouverte contre un membre du Tribunal administratif pour un crime ou un
-
-délit commis dans l'exercice de ses fonctions qu'avec l'autorisation du Grand Conseil.
+... [Abrogé le 11. 6. 2009]
+Art. 132a
+... [Abrogé le 11. 6. 2009]
+Art. 132b
+... [Abrogé le 11. 6. 2009]
 XI. Dispositions transitoires et finales
 1. Première élection du Tribunal administratif d'après la présente loi
 Art. 133
@@ -2076,7 +1813,6 @@ selon l'ancien droit.
 3 Dans tous les cas, la recevabilité d'un moyen de droit dont est saisie une autorité de justice
 
 indépendante de l'administration s'apprécie d'après le nouveau droit.
-
 3. Transfert partiel de la compétence pour statuer
 Art. 135
 1 Si l'affaire est susceptible de recours de droit administratif et si la Direction est l'autorité de décision
@@ -2097,6 +1833,7 @@ Art. 136
 
 le terme «Tribunal administratif»
 5. Modification de lois et décrets (dans l'ordre du Recueil systématique des lois bernoises)
+
 Art. 137
 Les actes législatifs suivants sont modifiés:
 1. Décret du 1er février 1971 concernant l'organisation du Conseil-exécutif et de la Section
@@ -2107,7 +1844,10 @@ l'administration de l'Etat de Berne (Loi sur les fonctionnaires) (RSB 153.01):
 l'Etat de Berne (RSB 153.311):
 4. Loi du 20 mai 1973 sur les communes (RSB 170.11):
 5. Loi du 5 décembre 1986 sur le droit foncier agricole (RSB 215.124.1):
-6. Code du 7 juillet 1918 de procédure civile du canton de Berne (RSB 271.1):
+6. Code du 7 juillet 1918 de procédure civile du canton de Berne (RSB 271.1) [Abrogé par L du 11.
+6. 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la
+procédure pénale applicable aux mineurs (LiCPM); RSB 271.1]:
+
 7. Décret du 18 septembre 1972 sur les traitements des ecclésiastiques des Eglises nationales
 bernoises (RSB 414.51):
 8. Loi du 3 décembre 1950 sur l'utilisation des eaux (RSB 752.41):
@@ -2177,6 +1917,7 @@ en droit de la circulation routière.
 5 Toutes les autres dispositions de procédure du droit en vigueur qui sont contraires à la présente loi sont
 
 abrogées.
+
 Art. 139
 ... [Abrogé le 17. 9. 2003]
 Art. 140
@@ -2207,7 +1948,6 @@ Appendice
 23.5.1989 L
 BL 1989/285; en vigueur dès le 1. 1. 1990
 Modifications
-
 5.11.1992 L
 BL 1993/69 (art. 57); L sur le statut général de la fonction publique; en vigueur dès le 1. 7. 1993
 10.11.1993 O
@@ -2225,6 +1965,7 @@ ROB 95–64 (art. 111); L sur l'organisation des juridictions civile et pénale;
 ROB 98–26 (II.); L sur le notariat; en vigueur dès le 1. 7. 1998
 6.6.2000 L
 ROB 00–121; L sur l'introduction de postes de juge ou de procureur ou de procureure à temps partiel; en
+
 vigueur dès le 1. 1. 2001
 6.6.2000 Li
 ROB 00–135 (art. 50); L portant introduction des lois fédérales sur l'assurance-maladie, sur l'assuranceaccidents et sur l'assurance militaire; en vigueur dès le 1. 1. 2001
@@ -2257,15 +1998,20 @@ de l'entrée en vigueur de la présente modification sont liquidées par l'autor
 l'ancien droit. La ou les autres voies de droit ainsi que la recevabilité d'un moyen de droit dont est
 saisie une autorité de justice indépendante de l'administration s'apprécie d'après le nouveau
 droit.
-
 2. Les voies de droit permettant de saisir une autorité de justice indépendante de l'administration
 selon le nouveau droit ne sont pas ouvertes contre les décisions et décisions sur recours rendues
 selon l'ancien droit en dernière instance cantonale par des autorités administratives et des
 autorités de justice internes à l'administration avant le 1er janvier 2009.
+
 Mise au net de lois et de décrets
 1. Le Grand Conseil peut adapter par voie de décret des dispositions légales contraires à la
 présente modification qui n'ont pas encore été formellement modifiées.
 2. Le Conseil-exécutif est habilité à apporter par voie d'ordonnance des modifications à des lois et à
 des décrets ne concernant que la terminologie de la présente modification.
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
 24.3.2010 L
 ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
+9.6.2010 L
+ROB 10–115 (II.); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2011
