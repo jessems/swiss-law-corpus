@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.11"
 title: "Gesetz betreffend die Einführung der Bundesgesetze über die Kranken-, die Unfall- und die Militärversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/103358/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/103368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19931"
 format: "pdf"
 ---
@@ -410,9 +410,9 @@ Krankenpflegeversicherung.
 2 Den Parteien dürfen keine Verfahrenskosten auferlegt werden; jedoch kann das Gericht der fehlbaren
 
 Partei bei mutwilliger oder leichtfertiger Prozessführung solche Kosten ganz oder teilweise auferlegen.
-3 Im Weiteren richten sich die Zuständigkeiten und das Verfahren nach den Bestimmungen des Gesetzes
+3 Im Weiteren richten sich die Zuständigkeiten und das Verfahren nach den Bestimmungen der
 
-betreffend die Zivilprozessordnung für den Kanton Bern [BSG 271.1] (ZPO).
+Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO) [SR 272]. [Fassung vom 11. 6. 2009]
 II. Unfallversicherung
 Art. 38
 Das Schiedsgericht in Sozialversicherungsstreitigkeiten beurteilt Streitigkeiten zwischen Versicherern und
@@ -457,14 +457,14 @@ Berufsgeheimnis
 Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, soweit dies zur
 Feststellung des Sachverhalts in der streitigen Angelegenheit erforderlich ist.
 
-Art. 43
+Art. 43 [Fassung vom 11. 6. 2009]
 Organisation
-1 Die Zusammensetzung des Schiedsgerichts sowie der Spruchbehörde, die Wahl der Richterinnen und
+1 Die Zusammensetzung des Schiedsgerichts sowie des Spruchkörpers, die Wahl der Richterinnen und
 
-Richter und die Bestellung des Präsidiums sind im VRPG [BSG 155.21] geregelt.
-2 Der Geschäftsgang wird im Geschäfts- und Organisationsreglement des Verwaltungsgerichts (Art. 129
+Richter und die Bezeichnung der neutralen Vorsitzenden sind im Gesetz vom 11. 6. 2009 über die
+Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG [BSG 161.1]) geregelt.
+2 Das Verwaltungsgericht regelt den Geschäftsgang durch Reglement.
 
-Abs. 2 Bst. e VRPG) geregelt.
 2. Verfahren
 Art. 44
 Anhängigmachen des Rechtsstreits
@@ -483,16 +483,16 @@ werden.
 erteilen. Die Klagefrist beträgt drei Monate.
 4 Soweit dieses Gesetz keine abweichenden Regelungen enthält, richtet sich das Vermittlungsverfahren
 
-sinngemäss nach den Bestimmungen über den Aussöhnungsversuch des Gesetzes betreffend die
-Zivilprozessordnung für den Kanton Bern [BSG 271.1] (ZPO).
+sinngemäss nach den Bestimmungen über das Schlichtungsverfahren gemäss Artikel 202 ff. ZPO [SR
+272]. [Fassung vom 11. 6. 2009]
 Art. 46
 Klageverfahren
-1 Der oder die neutrale Vorsitzende des Schiedsgerichts leitet das Klageverfahren und bezeichnet die
+1 Die oder der neutrale Vorsitzende des Schiedsgerichts leitet das Klageverfahren. [Fassung vom 11. 6.
 
-Vertreterin oder den Vertreter der betroffenen Versicherer und Leistungserbringer.
+2009]
 2 Soweit dieses Gesetz keine abweichenden Regelungen enthält, richtet sich das Klageverfahren nach
 
-den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege [BSG 155.21] (VRPG).
+den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
 3. Kosten und Entschädigungen
 Art. 47
 Kosten
@@ -503,7 +503,9 @@ Betrag nicht fristgemäss und lässt sie auch eine kurze Nachfrist unbenutzt ver
 Begehren nicht eingetreten.
 3 Die Kosten richten sich nach der Gebührenordnung des Verwaltungsgerichts und der
 
-verwaltungsunabhängigen Verwaltungsjustizbehörden [BSG 155.261].
+verwaltungsunabhängigen Verwaltungsjustizbehörden [Aufgehoben durch D vom 24. 3. 2010 betr. die
+Verfahrenskosten und die Verwaltungsgebühren der Gerichtsbehörden und der Staatsanwaltschaft, BSG 161.12].
+
 Art. 48
 Taggelder und Entschädigungen
 Die Mitglieder des Schiedsgerichts in Sozialversicherungsstreitigkeiten erhalten Taggelder und
@@ -511,6 +513,7 @@ Reiseentschädigungen, wie sie für die Gerichts- und Justizverwaltung festgeleg
 V. Übergangs- und Schlussbestimmungen
 Art. 49
 Übergangsbestimmung
+
 1 Bis zum Inkrafttreten der neuen Gesetzgebung über den Finanz- und Lastenausgleich leistet die
 
 Gesamtheit der Gemeinden zur Finanzierung der Prämienverbilligung 49 Prozent an den vom Kanton zu
@@ -555,3 +558,9 @@ BAG 00–135, in Kraft am 1. 1. 2001
 BAG 06–39, in Kraft am 1. 1. 2007
 28.11.2006 G
 BAG 07–86, in Kraft am 1. 1. 2008
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2011
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97),[BAG 10–5], in Kraft am 1. 1. 2011
