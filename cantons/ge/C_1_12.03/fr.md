@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.03"
 title: "Règlement relatif à la reprise des mesures de formation scolaire spéciale de l'assurance-invalidité"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179134/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31770"
 format: "pdf"
 ---
@@ -174,8 +174,8 @@ Art. 19 Prise en charge
 Art. 20 Décision
 1 Au moyen d’un préavis, le secrétariat à la formation scolaire spéciale communique, à la personne qui a déposé la demande, toute décision finale qu’il entend prendre au sujet d’une
 demande de prestations ou au sujet de la suppression ou de la réduction d’une prestation déjà allouée.
-2 Les décisions rendues par le secrétariat à la formation scolaire spéciale peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales, dans un délai de 30
-jours à partir de leur notification.
+2 Les décisions rendues par le secrétariat à la formation scolaire spéciale peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (3), dans un délai
+de 30 jours à partir de leur notification.
 
 Chapitre V Dispositions financières
 Art. 21 Ecoles spéciales
@@ -217,10 +217,13 @@ Entrée en vigueur
 
 13.01.2010
 18.05.2010
+01.01.2011
 
 21.01.2010
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 2/2, 14/3
 2. n.t. : rectification selon 7C/1, B 2 05 (4/1, 22)
+3. n.t. : rectification selon 7C/1, B 2 05 (20/2)
