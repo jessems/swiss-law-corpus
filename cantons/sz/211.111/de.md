@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.111"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83046/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16817"
 format: "pdf-layout"
 ---
@@ -117,9 +117,9 @@ Für die Eintragung von ausländischen Entscheidungen und Urkunden über den Ziv
 
 <sup>2</sup> Diese sind für die Zivilstandsämter verbindlich.
 
-###### § 15 Strafverfahren
+###### § 15[^13] Strafverfahren
 
-Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung[^13] richten sich nach den Vorschriften über die Strafprozessordnung.[^14]
+Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung[^14] richtet sich nach den Vorschriften über die Schweizerische Strafprozessordnung.
 
 # V. Übergangs- und Schlussbestimmungen
 
@@ -151,7 +151,7 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 
 <sup>2</sup> Sie tritt unter Vorbehalt der Genehmigung durch den Bund[^19] am 1. Januar 2004[^20] in Kraft.
 
-[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a) und vom 23. März 2010 (GS 22-106).
+[^1]: GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21-111a), vom 23. März 2010 (GS 22-106) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131j).
 [^2]: SR 210.
 [^3]: SR 210.
 [^4]: SR 211.112.1.
@@ -163,11 +163,11 @@ Die Zivilstandsämter haben bis 31. Dezember 2010 alle lebenden Personen des Fam
 [^10]: Fassung vom 23. März 2010.
 [^11]: Fassung vom 23. März 2010.
 [^12]: SRSZ 234.110.
-[^13]: SR 211.112.1.
-[^14]: SRSZ 233.110.
+[^13]: Fassung vom 7. Dezember 2010.
+[^14]: SR 211.112.2.
 [^15]: Fassung vom 23. März 2010.
 [^16]: GS 17-725.
 [^17]: SRSZ 113.111.
 [^18]: SRSZ 575.111.
 [^19]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und Änderung vom 23. März 2010 am 17. Mai 2010.
-[^20]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51) und vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267) in Kraft getreten.
+[^20]: Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007 51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
