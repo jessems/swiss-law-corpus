@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.08"
 title: "Règlement sur le registre foncier et la mensuration officielle informatisés"
 lang: "fr"
-version: "2008-11-11"
-source: "https://www.lexfind.ch/tolv/169664/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/169665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30874"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ Tableau historique
 du 9 juin 1997
 (Entrée en vigueur : 19 juin 1997)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu les articles 94 à 98, 135 et 138 de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu les articles 179 à 183, 217 et 220 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (2),
 arrête :
 
 Chapitre I Généralités
@@ -67,8 +67,9 @@ Art. 6 Décision
 1 Les autorisations sont délivrées pour une durée d’un an, renouvelable tacitement.
 2 En cas de refus, le conservateur du registre foncier, respectivement le directeur du service de la mensuration officielle (1) notifie au requérant une décision motivée.
 3 L’usager doit pouvoir justifier en tout temps du but poursuivi et de son intérêt au sens de l’article 970 du code civil. A défaut, l’autorisation est révoquée avec effet immédiat.
-4 Ces décisions peuvent faire l’objet d’un recours auprès du Tribunal administratif dans un délai de 30 jours.
-5 Demeurent réservées les mesures administratives et les amendes prévues aux articles 141 et suivants de la loi d’application du code civil et du code des obligations.
+4 Ces décisions peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (2) dans un délai de 30 jours.
+5 Demeurent réservées les mesures administratives et les amendes prévues aux articles 223 et suivants de la loi d’application du code civil suisse et autres lois fédérales en matière
+civile, du 28 novembre 2010(2).
 Art. 7 Interrogation de masse
 1 Une interrogation de masse permet d’obtenir des informations relatives à une pluralité d’immeubles, de transactions ou de personnes, sélectionnées à l’aide de critères généraux.
 2 Chaque module d’interrogation de masse fait l’objet d’une demande écrite de l’usager préalablement autorisé à pratiquer ce type d’accès.
@@ -92,8 +93,8 @@ rapport aux bases du registre foncier et du service de la mensuration officielle
 4 L’Etat de Genève n’assume aucune responsabilité pour les dommages causés à des tiers résultant de l’usage de données devenues périmées alors qu’elles étaient à jour lors de leur
 prélèvement dans les systèmes du registre foncier et du service de la mensuration officielle (1).
 5 L’association d’usagers communique au registre foncier et au service de la mensuration officielle (1) les informations nécessaires à l’identification de ses membres dans le système.
-Elle communique également les données relatives à la suppression ou à la modification de l’enregistrement d’un usager.
 
+Elle communique également les données relatives à la suppression ou à la modification de l’enregistrement d’un usager.
 Art. 10 Rediffusion des données informatisées
 1 La rediffusion de documents de quelque nature que ce soit, comportant des informations obtenues par accès direct aux bases de données peut être autorisée :
 a) à des fins statistiques, ou
@@ -139,8 +140,11 @@ Entrée en vigueur
 19.06.1997
 
 11.11.2008
+01.01.2011
 
 11.11.2008
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 1/4, 2/1, 2/3, 3/1, 3/4, 5/1, 5/3, 6/2, 7/4, 8/1, 9/2, 9/4, 9/5, 11/1, 11/2)
+2. n.t. : rectification selon 7C/1, B 2 05 (cons., 6/4, 6/5)
