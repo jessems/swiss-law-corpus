@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/29471/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 Verordnung
 vom 9. Juli 2002
 
-zur Bezeichnung der Verwaltungseinheiten der
-Direktionen des Staatsrats und der Staatskanzlei
+zur Bezeichnung der Verwaltungseinheiten der Direktionen
+des Staatsrats und der Staatskanzlei
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
@@ -23,8 +23,12 @@ Verwaltung (SVOG),
 
 beschliesst:
 Art. 1
+
 Direktion für Erziehung, Kultur und Sport (EKSD)
-1 Der Direktion für Erziehung, Kultur und Sport sind folgende
+
+1
+
+Der Direktion für Erziehung, Kultur und Sport sind folgende
 Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-EKSD);
 b) das Amt für französischsprachigen obligatorischen Unterricht (FOA);
@@ -41,22 +45,16 @@ l) das Amt für Kulturgüter (KGA);
 m) das Amt für Ressourcen (RA).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) die Universität (Uni);
+b) die Pädagogische Hochschule (PH);
 1
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-b)
-c)
-d)
-e)
-
 122.0.13
 
-die Pädagogische Hochschule (PH);
-die Hochschule für Gesundheit Freiburg (HfG-FR);
-die Hochschule Freiburg für Soziale Arbeit (HFSA);
-die Kantonale Lehrmittelverwaltung (KLV).
-
+c) die Hochschule für Gesundheit Freiburg (HfG-FR);
+d) die Hochschule Freiburg für Soziale Arbeit (HFSA);
+e) die Kantonale Lehrmittelverwaltung (KLV).
 Art. 2
 Sicherheits- und Justizdirektion (SJD)
 1 Der Sicherheits- und Justizdirektion sind folgende Verwaltungseinheiten
@@ -69,18 +67,17 @@ e) das Amt für Gewerbepolizei (GePoA);
 f) das Amt für Justiz (AJ);
 g) das Amt für Straf- und Massnahmenvollzug und Gefängnisse
 (ASMVG);
-bis
-g )das Amt für Bewährungshilfe (BHA);
+gbis)das Amt für Bewährungshilfe (BHA);
 h) …
 i) das Amt für die Aufsicht über die Stiftungen und die berufliche
 Vorsorge (ASVA);
-j) das Amt für Gesetzgebung (GeGA).
+j) …
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Amt für Strassenverkehr und Schifffahrt (ASS);
 b) die Kantonale Gebäudeversicherung (KGV);
-c) die Staatsanwaltschaft (StA);
+c) …
 d) die Anstalten von Bellechasse (AB);
-e) die Kantonale Aufsichtsbehörde für Datenschutz (DSB).
+e) …
 Art. 3
 
 Direktion der Institutionen und der Land- und Forstwirtschaft
@@ -89,13 +86,14 @@ Direktion der Institutionen und der Land- und Forstwirtschaft
 folgende Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-ILFD);
 b) das Amt für Zivilstandswesen und Einbürgerungen (ZEA);
+c) das Amt für Gemeinden (GemA);
+
 2
 
 122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-c) das Amt für Gemeinden (GemA);
 d) das Amt für Landwirtschaft (LwA);
 e) das Kantonale Laboratorium (KL);
 f) das Veterinäramt (VetA);
@@ -130,6 +128,8 @@ Verwaltungseinheiten unterstellt:
 a) das Generalsekretariat (GS-GSD);
 b) das Amt für Gesundheit (GesA);
 c) das Kantonsarztamt (KAA);
+d) der Schulzahnpflegedienst (SZPD);
+e) …
 
 1
 
@@ -139,12 +139,10 @@ folgende
 
 3
 
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-
 122.0.13
 
-d) der Schulzahnpflegedienst (SZPD);
-e) …
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
 f) …
 g) der Dienst für Familienplanung und Sexualinformation (FSD);
 h) …
@@ -186,28 +184,45 @@ GBGl, GBBr, GBVi).
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Finanzinspektorat (FI);
 b) die Pensionskasse des Staatspersonals (PKSPF).
+Art. 7
+
+Raumplanungs-, Umwelt- und Baudirektion (RUBD)
+
+Der Raumplanungs-, Umwelt und
+Verwaltungseinheiten unterstellt:
+a) das Generalsekretariat (GS-RUBD);
+
+Baudirektion
+
+sind
+
+folgende
 
 4
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+b)
+c)
+d)
+e)
+f)
+
 122.0.13
 
-Art. 7
-Raumplanungs-, Umwelt- und Baudirektion (RUBD)
-Der Raumplanungs-, Umwelt und Baudirektion sind folgende
-Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-RUBD);
-b) das Bau- und Raumplanungsamt (BRPA);
-c) das Amt für Umwelt (AfU);
-d) das Tiefbauamt (TBA);
-e) das Autobahnamt (ABA);
-f) das Hochbauamt (HBA).
+das Bau- und Raumplanungsamt (BRPA);
+das Amt für Umwelt (AfU);
+das Tiefbauamt (TBA);
+das Autobahnamt (ABA);
+das Hochbauamt (HBA).
+
 Art. 8
 Staatskanzlei (SK)
-Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
-a) …
+1 Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
+a) das Amt für Gesetzgebung;
 b) das Amt für Drucksachen und Material (DMA).
+2 Ihr ist ausserdem die kantonale Behörde für Öffentlichkeit und
+Datenschutz (ÖDSB) administrativ zugewiesen.
 Art. 9
 Zentrale Dienste
 Folgende Verwaltungseinheiten sind zentrale Dienste im Sinne von Artikel
@@ -227,14 +242,14 @@ Vollzug und Inkrafttreten
 Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
 die am 1. Januar 2003 in Kraft tritt.
 
+Anhang
+[Die Organigramme der Direktionen und der Staatskanzlei können in der
+SGF eingesehen werden.]
+
 5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
-
-Anhang
-[Die Organigramme der Direktionen und der Staatskanzlei können in der
-SGF eingesehen werden.]
 
 6
