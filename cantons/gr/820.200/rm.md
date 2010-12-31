@@ -3,358 +3,582 @@ jurisdiction: "GR"
 number: "820.200"
 title: "Energiegesetz des Kantons Graubünden"
 lang: "rm"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/41412/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41428/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7911"
 format: "pdf"
 ---
 
 820.200
 
-Lescha d'energia dal chantun Grischun (LEG) 1)
-sa basond sin l'art. 42 al. 3 da la constituziun chantunala 2)
-acceptada dal pievel ils 7 da mars 1993 3)
+Lescha d'energia dal chantun Grischun (LEG)
+dals 20-04-2010 (versiun dals 01-01-2011)
 
-I.
+Il cussegl grond dal chantun Grischun1),
+sa basond sin l'art. 9 da la lescha federala d'energia 2) sco er sin ils art. 31 al. 1 ed
+82 al. 2 da la constituziun chantunala3),
+suenter avair gì invista da la missiva da la regenza dals 12 da schaner 2010 4),
+concluda:
 
-En general
-
+1. Disposiziuns generalas
 Art. 1
-Questa lescha regla las activitads e las cumpetenzas dal chantun sin il sec- Champ
-d'applicaziun
-tur da sia politica d'energia.
+Champ d'applicaziun
+1
+Questa lescha regla las incumbensas e las activitads ch'èn chaussa dal chantun sin il
+champ da la politica d'energia.
+2
+Regulaziuns da la legislaziun speziala en il sectur dal provediment d'electricitad 5) e
+da l'utilisaziun da la forza idraulica6) han la precedenza envers questa lescha.
+3
+En lur agir guardan il chantun e las vischnancas da cuntanscher las finamiras da
+questa lescha. Per quest intent prendan el ed ellas er mesiras tenor autras
+legislaziuns, en spezial en ils secturs da la planisaziun dal territori, da la
+construcziun, da l'ambient, dal traffic e da las taxas.
 Art. 2
+Intent
 1
-Questa lescha promova in provediment d'energia raziunal, suffizient ed Intent
-economic ed in diever spargnus da l'energia che garanteschan ina protecziun suffizienta per l'uman e l'ambient.
-2
-A la promoziun da funtaunas regenerablas d'energia indigenas sto vegnir
-dada in'attenziun speziala
-Art. 2a 4)
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en Egualitad da las
-questa lescha ed en sia ordinaziun sa refereschan a domaduas schlattainas, schlattainas
-uschenavant ch'i na resulta nagut auter or dal senn da quest relasch.
-Art. 3 5)
-Il chantun, las vischnancas e las organisaziuns regiunalas resguardan en Incumbensas
-lur entira activitad, particularmain er cun referiment a la construcziun ed a) en general
-al funcziunament d'agens stabiliments ed edifizis, en connex cun l'attribuziun da concessiuns e permissiuns las pretensiuns dal provediment d'energia ed il diever da l'energia en il senn da l'artitgel 2 da questa lescha.
-
-1) versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da
-
-december 1999, 14; PCG 1999/2000, 1068
-2) en la nova CC art. 82 al 2; DG 110.100
-3) M dals 16 da zercladur 1992, 243; PCG 1992/93, 382
-4) integraziun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il
-
-titel
-5) versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-
-1-7-2007
-
-1
-
-820.200
-
-b) dal cussegl
-grond
-
-c) da las
-vischnancas
-
-Lescha d'energia
-
-Art. 4
-Il cussegl grond relascha prescripziuns minimalas concernent il basegn
-d'energia, il grad d'utilisaziun, la mesiraziun dal consum d'energia dals
-edifizis sco er la registraziun e la calculaziun dals custs per producir chalur dals singuls consuments.
-Art. 5
-1
-En connex cun il tractament da dumondas da construcziun han las
-vischnancas d'observar las prescripziuns minimalas dal cussegl grond.
-2
-Las vischnancas pon relaschar prescripziuns pli restrictivas per obtegnair
-in diever pli spargnus da l'energia.
-Art.
-
-Participaziun dal
-chantun ad
-implants
-d'energia
-
-Producents
-independents
-
-Art. 7
-1
-En l'interess dal provediment d'energia ed en il rom da las cumpetenzas
-finanzialas tenor la constituziun chantunala po il chantun acquistar,
-construir, sa participar e manar implants per la producziun, per la transfurmaziun, per l'accumulaziun, per il transport e per la distribuziun d'energia.
-Per quest intent prenda el en mira ina collavuraziun cunvegnenta cun persunas privatas, vischnancas ed organisaziuns regiunalas.
-2 2)
-Resalvà resta l'artitgel 22 da la lescha davart il dretg da las auas dal
-chantun Grischun dals 12 da mars 1995 3).
-Art. 8 4)
-Las interpresas dal provediment public d'energia èn obligadas da
-cumprar l'energia offrida dals producents independents tenor las disposiziuns federalas.
-2
-En cas da dispita decida il departament cun resalva dal recurs a la dretgira administrativa davart l'obligaziun da cumpra sco er davart eventualas
-reducziuns da l'indemnisaziun en il senn da las disposiziuns federalas.
-1
-
-II.
-Infurmaziun,
-cussegliaziun e
-scolaziun
-
-6 1)
-
-Mesiras chantunalas
-
-Art. 9
-En collavuraziun cun las vischnancas, cun las organisaziuns regiunalas,
-cun la confederaziun, cun interpresas dal provediment d'energia e cun per-
-
-1) abolì tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-2) versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-3) DG 810.100
-4) versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-
-2
-
-1-7-2007
-
-Lescha d'energia
-
-820.200
-
-sunas privatas promova il chantun l'infurmaziun e la cussegliaziun da la
-publicitad sco er la scolaziun e la furmaziun supplementara da spezialists.
-Art.
-
-10 1)
-
-Art.
-
-11 2)
-
-Art. 12
-Il chantun conceda contribuziuns a stabiliments per la perscrutaziun, per Prestaziuns da
-l'utilisaziun e per l'examinaziun d'energias regenerablas u da sistems che contribuziuns
-a) stabiliments da
-spargnan energia, spezialmain cun referiment al lain.
-pilot e da
-demonstraziun
-2
-Contribuziuns vegnan mo concedidas, sche:
-a) il stabiliment serva a schliar incumbensas u ad exequir projects ch'èn
-d'interess spezial per il chantun Grischun,
-b) la finanziaziun dal stabiliment è garantida tras terzas persunas per almain 60 % e
-c) 3)la finanziaziun dal manaschi dal stabiliment è garantida senza
-contribuziuns chantunalas.
-1
-
-Art. 13
-1
-Il chantun po conceder contribuziuns a studis, sche novas enconuschien- b) studis e
-tschas en il senn da las finamiras da questa lescha pon vegnir spetgadas retschertgas
-tras quai.
-2
-... 4)
-Art. 14 5)
-1
-Il chantun conceda contribuziuns per mesiras vi d'edifizis existents e vi c)
+Questa lescha vul:
+a)
+in'utilisaziun effizienta e persistenta da l'energia;
+b)
+in provediment d'energia economic ed ecologic;
+1)
+2)
+3)
+4)
+5)
 6)
-d'indrizs da la tecnica da chasa, sch'i vegn cuntanschì tras quai in basegn contribuziuns
-d'energia considerablamain pli pitschen u in grad d'utilisaziun
-considerablamain meglier che quai che las prescripziuns minimalas
-relaschadas dal cussegl grond pretendan 7).
 
-1) abolì tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-2) abolì tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-3) versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-4) abolì tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-5) versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-6) versiun tenor CCG dals 6 da december 2006; M dals 5 da settember 2006, 1469;
+PCG 2009/2010, 498
+CS 730.0
+DG 110.100
+pagina 283
+lescha davart il provediment d'electricitad dal chantun Grischun; DG 812.100
+lescha davart il dretg da las auas dal chantun Grischun; DG 810.100
 
-PCG 2006/2007, 692; mess en vigur cun CR dals 22 da matg 2007 per il 1. da
-fanadur 2007
-7) art. 8, 15 e 16 OEG (DG 820.210)
-1-7-2007
+* tabellas da las modificaziuns a la fin dal relasch
 
+1
+
+820.200
+c)
+substituir ils purtaders d'energia fossils;
+d)
+augmentar l'utilisaziun d'energias indigenas e regenerablas.
+2
+Ella regla la repartiziun da las incumbensas tranter il chantun, las vischnancas e
+terzas persunas.
+Art. 3
+Finamiras
+1
+Il chantun presta ina contribuziun a las finamiras da reducziun e da substituziun a
+lunga vista d'ina "societad da 2000 watts" cun l'intent da reducir l'emissiun da CO2
+ad 1 tonna per abitanta e per abitant per onn.
+2
+Questas finamiras duain vegnir cuntanschidas pass per pass, en spezial cun reducir
+il consum d'energias fossilas per stgaudar edifizis e per far aua chauda envers il stadi
+da l'onn 2008:
+a)
+per edifizis novs
+1.
+a partir da l'onn 2011 per 40 pertschient;
+2.
+a partir da l'onn 2015 per 50 pertschient;
+3.
+a partir da l'onn 2020 per 60 pertschient;
+4.
+a partir da l'onn 2035 per 80 pertschient;
+b)
+per tut ils edifizis d'abitar
+1.
+fin l'onn 2015 per 5 pertschient cun substituir supplementarmain quest
+consum per 5 pertschient tras energias regenerablas;
+2.
+fin l'onn 2020 per 10 pertschient cun substituir supplementarmain quest
+consum per 10 pertschient tras energias regenerablas;
+3.
+fin l'onn 2035 per 25 pertschient cun substituir supplementarmain quest
+consum per 40 pertschient tras energias regenerablas.
+Art. 4
+Excepziuns
+1
+En cas ch'igl èn avant maun relaziuns extraordinarias ed en cas che l'observaziun
+da las disposiziuns da questa lescha munta ina direzza sproporziunada, po l'autoritad
+cumpetenta conceder excepziuns, sche nagins interess publics predominants na
+s'opponan a quai.
+2
+Permissiuns excepziunalas pon vegnir colliadas cun cundiziuns e cun pretensiuns e
+vegnir pronunziadas per in temp limità. Cunzunt poi vegnir pretendì che las petentas
+e ch'ils petents inoltreschian cumprovas spezialas.
+
+2. Concepts d'energia
+Art. 5
+Concept d'energia chantunal
+1
+La regenza procura che las finamiras da questa lescha vegnian cuntanschidas. Per
+quest intent elavura ella in concept d'energia per ina perioda da mintgamai 4 onns.
+
+2
+
+820.200
+2
+
+Il concept d'energia determinescha las mesiras che ston vegnir prendidas, per che
+las finamiras da questa lescha vegnian cuntanschidas, e numna ils meds finanzials
+statals ch'èn necessaris per quai.
+Art. 6
+Cuntegn e mesiras
+1
+Il concept d'energia preschenta il stadi actual da la via per cuntanscher la finamira.
+El cumpiglia in giudicament dal basegn futur e da la purschida d'energia en il
+chantun e fixescha il svilup che vegn prendì en mira concernent il provediment
+d'energia e concernent l'utilisaziun da l'energia.
+2
+Sche la controlla dal success mussa che las finamiras vegnan manchentadas, po la
+regenza adattar las pretensiuns energeticas e la promoziun en ils secturs ch'èn
+vegnids surdads ad ella.
+3
+La regenza preschenta il concept d'energia al cussegl grond en furma d'in rapport.
+Art. 7
+Datas da basa
+1
+Autoritads e persunas privatas mettan a disposiziun al chantun las datas ch'èn
+necessarias per elavurar il concept d'energia, en spezial datas davart il consum
+d'energia e davart il dumber d'edifizis.
+Art. 8
+Concept d'energia communal
+1
+Las vischnancas pon far agens concepts d'energia tenor las prescripziuns da la
+regenza. Quels servan a las vischnancas sco basa per realisar las finamiras da la
+lescha sin plaun communal.
+2
+Ils concepts d'energia communals fixeschan en spezial:
+a)
+las finamiras;
+b)
+las cumpetenzas;
+c)
+las mesiras ch'èn graduadas tenor il territori e tenor il temp;
+d)
+l'impundaziun dals meds finanzials.
+3
+Cun l'intent d'utilisar l'energia en moda effizienta ed en il rom da lur concepts
+d'energia pon las vischnancas relaschar disposiziuns pli amplas che las mesiras dal
+chantun.
+
+3. Mesiras chantunalas
+3.1. PRETENSIUNS ENERGETICAS
+Art. 9
+Quota maximala d'energia betg regenerabla
+1
+En edifizis novs u en cas d'engrondiments d'edifizis existents dastga mo ina part da
+tut il basegn da chalur ch'è admissibel vegnir cuvrì cun energias betg regenerablas.
+2
+La regenza fixescha la quota maximala d'energias betg regenerablas.
 3
 
 820.200
-
-Lescha d'energia
-2 1)
-Sch'i vegnan fatgas en edifizis installaziuns per producir energia or da
-purtaders d'energia regenerabla, po il chantun sa participar als custs er
-independentamain d'ina sanaziun dals mirs exteriurs da l'edifizi.
-3 2)
-Contribuziuns per mesiras energeticas or da meds finanzials da la
-confederaziun u d'in program da promoziun naziunal vegnan concedidas a
-norma da las premissas per las contribuziuns correspundentas.
-
-d) calculaziun
-
-e) perdita dal
-dretg da
-contribuziun
-
-Contribuziuns da
-construcziun
-
-Art. 15 3)
+Art. 10
+Stgaudaments electrics da resistenza fixs
 1
-La calculaziun da las contribuziuns tenor l'art. 14 LEG succeda
-s'orientond al project tenor ils suandants criteris:
-a) il basegn d'energia;
-b) la dimensiun da l'utilisaziun da purtaders d'energia indigens e
-regenerabels;
-c) il grad da la protecziun da l'ambient;
-d) il grad da l'atgna garanzia;
-e) il grad d'utilisaziun:
-f) il tip d'edifizi e sia grondezza;
-g) il tip da l'indriz e sia grondezza;
-h) ils custs d'investiziun e d'energia;
-i) l'effizienza totala d'energia.
+Betg admess n'èsi:
+a)
+d'installar novs stgaudaments electrics da resistenza fixs per stgaudar edifizis
+e da remplazzar la part electrica d'in stgaudament electric da resistenza fix che
+ha in sistem da distribuziun d'aua;
+b)
+d'utilisar in stgaudament electric da resistenza fix sco stgaudament
+supplementar;
+c)
+d'installar in nov implant electric direct per stgaudar l'aua da diever en edifizis
+d'abitar.
 2
-La valitaziun dals criteris applitgabels po esser differenta tut tenor la
-categoria da las mesiras da promoziun.
-Art. 16
-Sch'in petent cumenza cun la realisaziun dal project u sch'el fa
-acquisiziuns avant ch'el haja obtegnì ina disposiziun da contribuziun, na
-survegn el naginas contribuziuns.
-Art. 16a 4)
-Sche las disposiziuns davart ina moda da construcziun ch'è conscienta da
-l'energia e da l'ambient na vegnan betg observadas, po la regenza reducir u
-stritgar las contribuziuns chantunalas al project da construcziun.
-1) versiun tenor CCG dals 6 da december 2006; M dals 5 da settember 2006, 1469;
+La regenza fixescha las excepziuns.
+Art. 11
+Stgaudaments al liber
+1
+L'installaziun da novs stgaudaments fixs al liber ed il remplazzament da
+stgaudaments fixs al liber existents, en spezial per terrassas, per rampas, per chanals
+e per plazzas da seser èn mo admess, sch'ils stgaudaments funcziunan exclusivamain
+cun energias regenerablas u cun chalur persa che na vegn betg duvrada per auters
+intents.
+2
+L'utilisaziun da stgaudaments mobils al liber per intents commerzials, en spezial da
+radiaturs mobils, è admessa, sche la svapur da CO2 che vegn chaschunada vegn
+cumpensada. Quai vala sco cumprovà, sche la gestiunaria u sch'il gestiunari
+cumprova ch'ella u ch'el dovra energia regenerabla ubain ch'ella u ch'el ha acquistà
+in certificat per cumpensar la svapur da CO2.
+3
+La regenza fixescha las excepziuns.
+Art. 12
+Bogns averts stgaudads
+1
+La construcziun da novs bogns averts stgaudads e la sanaziun da bogns averts
+stgaudads existents sco er il remplazzament e la midada essenziala dals indrizs
+tecnics per stgaudar bogns averts èn mo admess, sch'ils stgaudaments funcziunan
+exclusivamain cun energias regenerablas u cun chalur persa che na vegn betg
+duvrada per auters intents.
+2
+La regenza fixescha las excepziuns.
+Art. 13
 
-PCG 2006/2007, 692; mess en vigur cun CR dals 22 da matg 2007 per il 1. da
-fanadur 2007
-2) versiun tenor CCG dals 6 da december 2006; M dals 5 da settember 2006, 1469;
-PCG 2006/2007, 692; mess en vigur cun CR dals 22 da matg 2007 per il 1. da
-fanadur 2007
-3) versiun tenor CCG dals 6 da december 2006; M dals 5 da settember 2006, 1469;
-PCG 2006/2007, 692; mess en vigur cun CR dals 22 da matg 2007 per il 1. da
-fanadur 2007
-4) integraziun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il
-titel
+Quint individual dals custs dal stgaudament e da l'aua chauda
+(QICS)
+1
+Edifizis novs e gruppas d'edifizis che han in provediment da chalur central per
+diesch u per dapli unitads utilisantas ston vegnir equipads cun apparats per registrar
+il consum individual da chalur e d'aua chauda. Il medem vala, sche edifizis existents
+vegnan renovads essenzialmain.
+2
+La regenza fixescha las excepziuns.
 
 4
 
-1-7-2007
-
-Lescha d'energia
-
 820.200
-
-Art. 17
-Il cussegl grond fixescha mintg'onn en atgna cumpetenza ils credits per Fixaziun da credit
-las expensas che stattan en connex cun l'execuziun da questa lescha.
-
-III.
-
-Execuziun 1)
-
-Art. 18 2)
-1 3)
-La regenza concluda las prestaziuns da contribuziun ed autras mesiras Execuziun
-da promoziun en il rom da questa lescha e dals credits ch'èn previs en il
-preventiv.
-2
-La regenza po delegar decisiuns davart pajaments da contribuziuns al
-departament cumpetent.
-3
-... 4)
-Art. 19 5)
-Art. 20
-La regenza po delegar incumbensas executivas dal chantun tenor questa Delegaziun
-d'incumbensas
-lescha a persunas privatas.
-Art. 21
-Per lavurs (expertisas, examinaziuns da projects e.u.v.) en l'interess da Taxas
-terzas persunas incassa il chantun taxas che cuvran ils custs, sche questas
-activitads surpassan il rom d'ina infurmaziun generala.
-
-IV.
-
-Disposiziuns penalas 6)
-
-Art. 22
-7
+Art. 14
+Consumentas grondas e consuments gronds
 1
-Cuntravenziuns cunter disposiziuns da questa lescha e da l'ordinaziun Cuntravenziuns
-7)
-8) sco er spezialmain l'alienaziun da contribuziuns da
-executiva respectiva
+Consumentas grondas e consuments gronds che han in basegn da chalur annual da
+passa 5 GWh u che han in consum d'electricitad annual da passa 0,5 GWh pon
+vegnir obligads d'analisar lur consum d'energia e da realisar mesiras pretendiblas per
+optimar lur consum.
+2
+Cun consumentas grondas e cun consuments gronds pon vegnir fixadas finamiras
+da consum empè d'obligaziuns tenor l'alinea 1. A favur d'ina optimaziun generala
+pon talas consumentas e tals consuments vegnir deliberads d'observar las
+prescripziuns energeticas.
+3
+La regenza po fixar las excepziuns e las finamiras.
+Art. 15
+Secturs surdads
+1
+La regenza fixescha en atgna cumpetenza las pretensiuns energeticas en ils
+suandants secturs:
+a)
+isolaziun termica d'edifizis (protecziun cunter la fradaglia d'enviern ed il
+chaud da stad sco er basegn da chalur d'edifizis novs, da renovaziuns, da
+midadas d'utilisaziun, da locals da sfradentar, da serras, da hallas scuflablas
+autopurtantas);
+b)
+indrizs da la tecnica da chasa (indrizs per la producziun da chalur, indrizs per
+stgaudar aua e per accumular chalur, distribuziun e furniziun da chalur,
+utilisaziun da la chalur persa, indrizs ventilatorics, indrizs per sfradentar, per
+umifitgar e per deumifitgar);
+c)
+utilisaziun da la chalur tar indrizs che produceschan electricitad;
+d)
+energia electrica en construcziuns autas;
+e)
+edifizis ed abitaziuns ch'èn occupads temporarmain.
+Art. 16
+Il chantun sco exempel
+1
+Ils edifizis dal chantun ston sa distinguer tras in'utilisaziun exemplarica ed
+effizienta da l'energia.
+2
+La regenza fixescha las pretensiuns energeticas.
+Art. 17
+Relasch ed adattaziun da las pretensiuns energeticas
+1
+Fixond las pretensiuns energeticas ston vegnir resguardadas en spezial las
+prescripziuns da model ch'èn vegnidas armonisadas tranter ils chantuns 1) sco er il
+stadi da la tecnica.
 
-1) versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-2) versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-3) versiun tenor CCG dals 6 da december 2006; M dals 5 da settember 2006, 1469;
+1)
 
-PCG 2006/2007, 692; mess en vigur cun CR dals 22 da matg 2007 per il 1. da
-fanadur 2007
-4) abolì tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-5) abolì tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-6) integraziun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il
-titel
-7) versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-8) DG 820.210
-1-7-2007
+prescripziuns da model dals chantuns davart l'energia (MoPEC), stadi actual: 4 d'avrigl
+2008
 
 5
 
 820.200
-
-Lescha d'energia
-promoziun vegnan vegn chastiadas cun arrest u cun multa fin fr. 40.000.–
-. 1)
-2
-Las disposiziuns penalas federalas 2) e communalas restan resalvadas.
-
-Disposiziuns
-transitoricas
-
-Entrada en vigur
-
-V.
-
-Disposiziuns finalas 3)
-
-Art.
-
-23
-
+3.2. PROMOZIUN
+Art. 18
+Edifizis novs che han in caracter exemplaric
 1
-
-4 5) Il cussegl grond relascha disposiziuns transitorias.
-
+Per edifizis novs e per edifizis novs da substituziun che han in caracter exemplaric
+po il chantun conceder contribuziuns.
 2
-
-... 6 7)
-
+Il caracter exemplaric premetta en spezial che las pretensiuns energeticas
+respectivas vegnian sutpassadas considerablamain.
+Art. 19
+Mirs exteriurs
+1
+Il chantun po conceder contribuziuns per mesiras vi d'edifizis existents, sch'il
+basegn d'energia po vegnir sbassà uschia sut las pretensiuns energeticas.
+Art. 20
+Tecnica da chasa en edifizis existents
+1
+Sch'i vegnan installads en edifizis existents indrizs che produceschan energia sin
+basa da purtaders d'energia regenerabla u sch'i vegnan prendidas mesiras per
+augmentar l'effizienza energetica, po il chantun sa participar als custs.
+Art. 21
+Augment dal grad d'utilisaziun
+1
+Il chantun po conceder contribuziuns per mesiras vi d'indrizs da process
+commerzials ed industrials, sch'i po vegnir cuntanschì uschia in grad d'utilisaziun
+ch'è considerablamain meglier che quel da las pretensiuns energeticas.
+Art. 22
+Midada tecnica da stgaudaments electrics
+1
+Sche stgaudaments electrics da resistenza, che sa chattan en edifizis existents,
+vegnan remplazzads tras indrizs che produceschan energia sin basa da purtaders
+d'energia regenerabla, po il chantun sa participar als custs.
+Art. 23
+Indrizs da pilot e da demonstraziun
+1
+Il chantun po conceder contribuziuns per indrizs che han l'intent da perscrutar, da
+duvrar e d'examinar energias regenerablas u sistems che spargnan energia.
 Art. 24
-La regenza fixescha il termin da l'entrada en vigur 8) da questa revisiun da
-da la lescha.
-
-1) il chasti admissibel sa drizza tenor l'art. 4 al. 1 PP, DG 350.000 (mo pli multa)
-2) art. 20 e 21 LEn (CS 730.0) sco er art. 31 OEn (CS 730.1)
-3) integraziun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il
-
-titel
-4) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-
-versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-6) Fassung gemäss Volksbeschluss vom 24. September 2000; siehe FN zum Titel
-
-versiun tenor il conclus dal pievel dals 24 da settember 2000; vesair A tar il titel
-8) cun il CR dals 8 da zercladur 1993 èn vegnids mess en vigur l' art. 14 al. 2 e
-
-l'art. 16 per il 1. da fanadur 1993 e las disposiziuns restantas per il 1. da schaner
-1994
-
+Fixaziun
+1
+Las contribuziuns tenor ils artitgels 18 fin 23 vegnan calculadas sin basa dal project
+tenor ils suandants criteris:
+a)
+il total da l'effizienza energetica;
+b)
+il basegn d'energia;
+c)
+la persistenza;
+d)
+la dimensiun da l'utilisaziun da purtaders d'energia indigens e da purtaders
+d'energia regenerabla;
+e)
+il grad da l'atgna cuvrida;
 6
 
-1-7-2007
+820.200
+f)
+il tip da l'edifizi e sia grondezza;
+g)
+il tip da l'indriz e sia grondezza;
+h)
+il grad d'utilisaziun;
+i)
+ils custs d'investiziun ed ils custs d'energia.
+2
+Las contribuziuns importan 1000 francs fin 200 000 francs. La regenza fixescha ils
+detagls.
+Art. 25
+Indrizs gronds
+1
+En l'interess dal provediment d'energia persistent e da l'utilisaziun effizienta da
+l'energia po il chantun – en il rom da las cumpetenzas finanzialas tenor la
+constituziun chantunala – acquistar, construir u manar indrizs gronds d'impurtanza
+chantunala u regiunala che han l'intent da producir, da transfurmar, d'accumular, da
+transportar e da distribuir energia.
+2
+El po er sa participar a tals indrizs u conceder contribuziuns per tals.
+Art. 26
+Studis
+1
+Il chantun po conceder contribuziuns fin a 50 000 francs a studis, sche quels
+laschan spetgar novas enconuschientschas en il senn da las finamiras da questa
+lescha.
+Art. 27
+Relaziun tranter las differentas contribuziuns da promoziun
+1
+Contribuziuns per mesiras energeticas or da meds finanzials da la confederaziun u
+d'in program da promoziun naziunal vegnan concedidas a norma da las premissas
+per survegnir las contribuziuns correspundentas.
+2
+Il dretg da survegnir contribuziuns or da programs da promoziun tenor l'alinea 1
+n'ha betg in effect liant per la promoziun chantunala.
+3
+Las contribuziuns da promoziun tenor questa lescha pon vegnir cumuladas. En
+total sco er ensemen cun autras contribuziuns dal maun public u cun contribuziuns
+da programs da promoziun naziunals na dastgan ellas betg surpassar 50 pertschient
+da las expensas per il singul project.
+Art. 28
+Perdita dal dretg da survegnir contribuziuns
+1
+Sch'ina petenta u sch'in petent cumenza cun la realisaziun dal project ubain sch'ella
+u sch'el fa acquisiziuns avant ch'ella u ch'el haja obtegnì la garanzia da survegnir
+contribuziuns, na survegn ella u el naginas contribuziuns, nun ch'ella u ch'el haja
+survegnì la permissiun da cumenzar pli baud cun la construcziun. Questa permissiun
+anticipada na dat nagin dretg da survegnir contribuziuns.
+2
+La validitad da las contribuziuns da promoziun importa 2 onns a partir da la data da
+la garanzia; la validitad po vegnir prolungada per maximalmain 1 onn.
+
+7
+
+820.200
+Art. 29
+Divergenzas dal project
+1
+Sche l'edifizi u sche l'indriz divergescha da la dumonda da project che furma la
+basa per la disposiziun da contribuziun, po la regenza reducir, stritgar u pretender
+enavos las contribuziuns per il project.
+
+3.3. MESIRAS VOLUNTARAS
+Art. 30
+Certificat energetic dals edifizis (CECE)
+1
+Il chantun introducescha sin basa voluntara il certificat energetic chantunal dals
+edifizis (CECE).
+2
+Il chantun po pajar contribuziuns en la dimensiun da fin 50 pertschient dals custs
+per il CECE.
+Art. 31
+Promoziun da mesiras voluntaras
+1
+Il chantun po promover u sa participar a mesiras voluntaras en spezial en il rom
+d'acziuns per spargnar energia ch'èn limitadas areguard il temp.
+
+3.4. INFURMAZIUN, CUSSEGLIAZIUN, FURMAZIUN
+SUPPLEMENTARA
+Art. 32
+Collavuraziun
+1
+En collavuraziun cun la confederaziun e cun las vischnancas sco er cun interpresas
+dal provediment d'energia e cun persunas privatas promova il chantun l'infurmaziun
+e la cussegliaziun da la publicitad sco er la scolaziun e la furmaziun supplementara
+da spezialistas e da spezialists.
+
+4. Execuziun
+Art. 33
+Cumpetenzas
+1
+La regenza exequescha questa lescha, nun che las vischnancas vegnian decleradas
+sco cumpetentas en chaussa.
+Art. 34
+Execuziun da las prescripziuns da construcziun
+1
+En connex cun il tractament da dumondas da construcziun han las vischnancas
+d'exequir en spezial las suandantas incumbensas:
+a)
+controllar, sche las pretensiuns energeticas vegnan observadas;
+b)
+far las controllas da la construcziun e las collaudaziuns;
+
+8
+
+820.200
+c)
+d)
+
+retschertgar las datas energeticas ch'èn relevantas per eruir il basegn d'energia
+spetgà e sia midada;
+realisar las proceduras tenor il titel 5 da questa lescha en chaussas
+communalas.
+
+Art. 35
+Delegaziun d'incumbensas d'execuziun a persunas privatas
+1
+Il chantun e las vischnancas pon engaschar persunas privatas per exequir questa
+lescha e delegar ad ellas en spezial incumbensas d'examinaziun, da controlla, da
+surveglianza, d'infurmaziun e da cussegliaziun.
+2
+Ellas surdattan incumbensas correspundentas a maun da cunvegnas da prestaziun.
+
+5. Disposiziuns penalas ed execuziun
+Art. 36
+Disposiziuns penalas
+1
+Tgi che violescha sapientivamain questa lescha, vegn chastià cun ina multa fin 40
+000 francs. Sche l'act chastiabel vegn commess per negligientscha, è il chasti ina
+multa fin 10 000 francs.
+2
+En cas levs poi vegnir desistì d'in chasti.
+3
+Relaziuns da substituziun sa giuditgeschan tenor l'artitgel 29 dal cudesch penal
+svizzer1). Per multas e per custs stat buna solidaricamain la persuna giuridica, la
+societad u la collectivitad da persunas.
+4
+La procedura sa drizza tenor las disposiziuns davart la procedura penala davant
+autoritads administrativas.
+Art. 37
+Execuziun
+1
+Per far valair obligaziuns tenor questa lescha u per far valair relaschs e disposiziuns
+che sa basan sin tala pon vegnir ordinadas sancziuns administrativas, en spezial la
+correctura tras la persuna obligada sezza, l'execuziun d'uffizi sin donn e cust da la
+persuna obligada ed il restabiliment dal stadi legal.
+
+6. Disposiziuns finalas
+Art. 38
+Aboliziun dal dretg vertent
+1
+La lescha d'energia dal chantun Grischun dals 7 da mars 1993 vegn abolida.
+Art. 39
+Disposiziuns transitoricas
+1
+Proceduras ch'èn pendentas il mument che questa lescha entra en vigur vegnan
+manadas a fin tenor il dretg vertent.
+1)
+
+CS 311.0
+
+9
+
+820.200
+2
+
+Proceduras che n'èn anc betg vegnidas terminadas cun vigur legala 4 onns suenter
+che questa lescha è entrada en vigur ston vegnir giuditgadas tenor il dretg nov.
+3
+Cas da dispita davart las cundiziuns da colliaziun da las producentas e dals
+producents independents tenor l'artitgel 7 da la lescha federala d'energia 1) en la
+versiun dals 26 da zercladur 1998 2) vegnan decidids dal departament, cun resalva dal
+recurs tar la dretgira administrativa.
+Art. 40
+Referendum, entrada en vigur
+1
+Questa lescha è suttamessa al referendum facultativ 3).
+2
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 4).
+
+1)
+2)
+3)
+
+4)
+
+10
+
+CS 730.0
+CULF 1999, 197
+Il termin da referendum è scadì ils 28 da fanadur 2010. Entaifer quest termin n'èn vegnids
+inoltrads nagins referendums.
+messa en vigur cun CR dals 12 d'october 2010 per il 1. da schaner 2011
+
+820.200
+
+Tabella da las modificaziuns - tenor conclus
+Conclus
+20-04-2010
+
+Entrada en vigur
+01-01-2011
+
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
+
+11
+
+820.200
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+
+12
+
+Conclus
+20-04-2010
+
+Entrada en vigur
+01-01-2011
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
