@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "280.411"
 title: "Gebührentarif für Rechtsanwälte"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/82168/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16671"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 150 Abs. 3 der Gerichtsordnung vom 10. Mai 1974,[^2]
+gestützt auf § 81 Abs. 1 des Justizgesetzes vom 18. November 2009,[^2]
 
 beschliesst:
 
@@ -35,23 +35,25 @@ beschliesst:
 
 <sup>2</sup> Wird die Vergütung pauschal zugesprochen, gilt die Mehrwertsteuer als in diesem Betrag enthalten. Bemisst sich das Honorar nach dem zeitlichen Aufwand, ist die Mehrwertsteuer zusätzlich zu entschädigen.
 
-###### § 3
+###### § 3[^5]
 
-Ist für die Vergütung der Streitwert massgebend, so wird dieser nach den Vorschriften der Zivilprozessordnung ermittelt; die Streitwerte von Klage und Widerklage werden jedoch zusammengerechnet.
+Ist für die Vergütung der Streitwert massgebend, so wird dieser nach den Vorschriften der Schweizerischen Zivilprozessordnung ermittelt; die Streitwerte von Klage und Widerklage werden jedoch zusammengerechnet.
 
-###### § 4[^5]
+###### § 4[^6]
 
 <sup>1</sup> Wird ein Verfahren durch Vergleich, Rückzug oder Anerkennung erledigt, oder fällt das Anwaltsmandat aus einem anderen Grunde dahin, so ist die Vergütung unter Berücksichtigung des Standes des Verfahrens, des bisherigen Arbeitsaufwandes und des Streitwertes festzusetzen.
 
 <sup>2</sup> Die Mehrkosten wegen eines Anwaltswechsels können der entschädigungspflichtigen Partei nicht belastet werden.
 
-###### § 5[^6]
+###### § 5[^7]
 
 <sup>1</sup> Ist der Anwalt als amtlicher Verteidiger oder unentgeltlicher Rechtsvertreter von der öffentlichen Hand zu entschädigen, so beträgt der Stundenansatz nach Massgabe von § 2 Abs. 1 Fr. 180.- bis Fr. 220.-. Die Auslagen werden zusätzlich vergütet.
 
-<sup>2</sup> In begründeten Fällen können Akontozahlungen ausgerichtet werden.
+<sup>2</sup> Die Trägerschaft der zuständigen Justizbehörde garantiert dem Anwalt der ersten Stunde für seinen ersten Einsatz die Vergütung gemäss Abs. 1.
 
-###### § 6[^7]
+<sup>3</sup> In begründeten Fällen können Akontozahlungen ausgerichtet werden.
+
+###### § 6[^8]
 
 <sup>1</sup> Eine Partei kann eine spezifizierte Kostennote über ihre Tätigkeit und ihre Auslagen einreichen. Erscheint sie angemessen, ist sie der Festsetzung der Vergütung zugrunde zu legen. Andernfalls wird die Vergütung nach pflichtgemässem Ermessen festgesetzt.
 
@@ -60,7 +62,7 @@ Ist für die Vergütung der Streitwert massgebend, so wird dieser nach den Vorsc
 <sup>3</sup> Über die Angemessenheit der Kostennote nach diesem Tarif ist zu befinden:
 
 - a) wenn die Anwaltskosten ganz oder teilweise der Gegenpartei überbunden werden;
-- b) wenn der Anwalt als amtlicher Verteidiger oder unentgeltlicher Rechtsvertreter tätig ist.
+- b) wenn der Anwalt als amtlicher Verteidiger, unentgeltlicher Rechtsvertreter oder Anwalt der ersten Stunde tätig ist.
 
 ###### § 7
 
@@ -76,64 +78,70 @@ Ist für die Vergütung der Streitwert massgebend, so wird dieser nach den Vorsc
 
 # II. Honorar im Zivilverfahren
 
-###### § 8[^8]
+###### § 8[^9]
 
 <sup>1</sup> Für die Führung von Zivilprozessen vor erster oder einziger Instanz ist das Honorar bei einem Streitwert von weniger als Fr. 2 000.- in der Regel nach dem notwendigen Zeitaufwand zu bemessen. Der Stundenansatz beträgt je nach der Bedeutung der Sache Fr. 180.- bis Fr. 220.-, das Gesamthonorar höchstens Fr. 1 500.-.
 
 <sup>2</sup> Bei einem Streitwert von mehr als Fr. 2 000.- beträgt das Grundhonorar:
 
-| von Fr. 2 000.- bis Fr. | 4 000.- : Fr. 440.- bis Fr. | 1 650.- |
-|---|---|---|
-| von Fr. 4 001.- bis Fr. | 10 000.- : Fr. 500.- bis Fr. | 2 000.- |
-| von Fr. 10 001.- bis Fr. | 20 000.- : Fr. 1 100.- bis Fr. | 3 300.- |
-| von Fr. 20 001.- bis Fr. | 50 000.- : Fr. 1 650.- bis Fr. | 6 600.- |
+| von Fr. 2 000.- bis Fr. 4 000.- : Fr. 440.- bis Fr. | 1 650.- |
+|---|---|
+| von Fr. 4 001.- bis Fr. 10 000.- : Fr. 500.- bis Fr. | 2 000.- |
+| von Fr. 10 001.- bis Fr. 20 000.- : Fr. 1 100.- bis Fr. | 3 300.- |
+| von Fr. 20 001.- bis Fr. 50 000.- : Fr. 1 650.- bis Fr. | 6 600.- |
+| von Fr. 50 001.- bis Fr. 100 000.- : Fr. 3 300.- bis Fr. | 9 250.- |
 
-von Fr. 50 001.- bis Fr. 100 000.- : Fr. 3 300.- bis Fr. 9 250.- von Fr. 100 001.- bis Fr. 1 000 000.- : Fr. 5 500.- bis Fr. 39 600.-
+von Fr. 100 001.- bis Fr. 1 000 000.- : Fr. 5 500.- bis Fr. 39 600.-
 
 | über Fr. 1 000 000.- | 1 - 3.5 % des Streitwertes |
 |---|---|
 
-###### § 9[^9]
+###### § 9[^10]
 
 <sup>1</sup> Für Ehe- und Vaterschaftssachen beträgt das Honorar Fr. 1 000.- bis Fr. 10 000.-. Sofern in Ehesachen gleichzeitig güterrechtliche Ansprüche über Fr. 100 000.- streitig sind, sind die Ansätze des § 8 massgebend.
 
 <sup>2</sup> Für die übrigen Streitigkeiten ohne bestimmten Streitwert ist die Vergütung nach den Gesichtspunkten der §§ 1 und 2 frei zu bestimmen.
 
-###### § 10[^10]
+###### § 10[^11]
 
 In summarischen Verfahren beträgt das Honorar Fr. 300.- bis Fr. 4 800.-.
 
-###### § 11[^11]
+###### § 11[^12]
 
 Im Berufungs- und im Revisionsverfahren beträgt das Honorar 20 bis 60 % der in den §§ 8 und 9 festgesetzten Ansätze, wobei der noch vor der Berufungs- und Revisionsinstanz in Frage kommende Streitwert massgebend ist.
 
-###### § 12[^12]
+###### § 12[^13]
 
-Für das Rekurs-, das Beschwerde- und das Nichtigkeitsbeschwerdeverfahren sowie für das Erläuterungs- und Berichtigungsbegehren beläuft sich das Honorar auf Fr. 180.- bis Fr. 2 400.-.
+Für das Beschwerdeverfahren sowie für das Erläuterungs- und Berichtigungsbegehren beläuft sich das Honorar auf Fr. 180.- bis Fr. 2 400.-.
 
 # III. Honorar im Strafverfahren
 
-###### § 13[^13]
+###### § 13[^14]
 
 In Strafsachen beträgt das Honorar:
 
-- a) vor dem Untersuchungsrichter, dem Einzelrichter, dem Bezirks- und dem kantonalen Strafgericht Fr. 300.- bis Fr. 20 000.-;
-- b) vor dem Kantonsgericht als Berufungs- und Revisionsinstanz Fr. 300.- bis Fr. 12 000.-;
-- c) Für Beschwerden, Nichtigkeitsbeschwerden, Erläuterungs- und Berichtigungsbegehren Fr. 180.- bis Fr. 5 000.-.
+- a) vor der Untersuchungs- und Anklagebehörde, dem Einzelrichter, dem Bezirksgericht und dem kantonalen Straf- und Jugendgericht Fr. 300.- bis Fr. 20 000.-;
+- b) vor dem Zwangsmassnahmengericht Fr. 180.- bis Fr. 5 000.-;
+- c) vor dem Kantonsgericht als Berufungs- und Revisionsinstanz Fr. 300.- bis Fr. 12 000.-;
+- d) für Beschwerden sowie Erläuterungs- und Berichtigungsbegehren Fr. 180.- bis Fr. 5000.-.
 
 # IV. Honorar im Verwaltungsstreitverfahren
 
-###### § 14[^14]
+###### § 14[^15]
 
 Im Verfahren vor Verwaltungsgericht und vor den selbständigen Rekurskommissionen beträgt das Honorar Fr. 300.- bis Fr. 8 400.-.
 
-###### § 15[^15]
+###### § 14a[^16]
+
+Im Verfahren vor dem Zwangsmassnahmengericht beträgt das Honorar Fr. 180.- bis Fr. 5 000.-.
+
+###### § 15[^17]
 
 Für die Vertretung in Rechtsmittelverfahren vor Verwaltungsbehörden beträgt das Honorar Fr. 200.- bis Fr. 4 800.-.
 
 # V. Ausnahmen
 
-###### § 16[^16]
+###### § 16[^18]
 
 <sup>1</sup> In Verfahren, die aussergewöhnlich viel Arbeit beanspruchen, namentlich das Studium von fremdem Recht, von Akten, die in einer Fremdsprache abgefasst sind, oder von besonders umfangreichem Aktenmaterial, dürfen die Höchstansätze dieses Tarifs bis 100 % überschritten werden, ebenso, wenn der Anwalt an besonders zeitraubenden Beweiserhebungen oder vor einer Instanz an mehreren Verhandlungen teilnehmen muss.
 
@@ -141,7 +149,7 @@ Für die Vertretung in Rechtsmittelverfahren vor Verwaltungsbehörden beträgt d
 
 # VI. Auslagen
 
-###### § 17[^17]
+###### § 17[^19]
 
 <sup>1</sup> Der Anwalt hat Anspruch auf Ersatz der Auslagen (Porti, Telefon- und Reisespesen, bezahlte Gerichtskosten und dergleichen).
 
@@ -155,31 +163,33 @@ Für die Vertretung in Rechtsmittelverfahren vor Verwaltungsbehörden beträgt d
 
 <sup>1</sup> Dieser Tarif wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^18]
+<sup>2</sup> Er tritt mit der Veröffentlichung in Kraft.[^20]
 
-<sup>3</sup> Mit dem Inkrafttreten wird die Gebührenordnung für Rechtsanwälte vom 20. November 1967[^19] aufgehoben.
+<sup>3</sup> Mit dem Inkrafttreten wird die Gebührenordnung für Rechtsanwälte vom 20. November 1967[^21] aufgehoben.
 
-## Übergangsbestimmung zur Änderung vom 11. März 2008[^20]
+## Übergangsbestimmung zur Änderung vom 11. März 2008[^22]
 
 Für den Aufwand, den der Anwalt vor Inkrafttreten dieser Änderung geleistet hat, wird die Vergütung nach bisherigem Recht bemessen.
 
-[^1]: GS 16-647 mit Änderungen vom 22. Juni 1982 (GS 17-355), vom 30. Juni 1992 (GS 18-247) und vom 11. März 2008 (GS 22-3).
-[^2]: Fassung gemäss § 240 ZPO (GS 16-563).
+[^1]: GS 16-647 mit Änderungen vom 22. Juni 1982 (GS 17-355), vom 30. Juni 1992 (GS 18-247), vom 11. März 2008 (GS 22-3) und vom 7. Dezember 2010 (Umsetzung JV, GS 22-129e).
+[^2]: Ingress in der Fassung vom 7. Dezember 2010.
 [^3]: Abs. 1 in der Fassung vom 30. Juni 1992 und Abs. 3 in der Fassung vom 11. März 2008.
 [^4]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 11. März 2008.
-[^5]: Fassung vom 30. Juni 1992.
-[^6]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 11. März 2008.
-[^7]: Abs. 1 in der Fassung vom 30. Juni 1992.
-[^8]: Abs. 1 und 2 in der Fassung vom 11. März 2008.
-[^9]: Abs. 1 in der Fassung vom 11. März 2008 und Abs. 2 in der Fassung vom 22. Juni 1982.
-[^10]: Fassung vom 11. März 2008.
-[^11]: Fassung vom 22. Juni 1982.
-[^12]: Fassung vom 11. März 2008.
-[^13]: Fassung vom 11. März 2008.
-[^14]: Fassung vom 11. März 2008.
+[^5]: Abs. 2 neu eingefügt am 7. Dezember 2010. Bisheriger Abs. 2 wird zu Abs. 3.
+[^6]: Fassung vom 30. Juni 1992.
+[^7]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 11. März 2008.
+[^8]: Abs. 1 in der Fassung vom 30. Juni 1992 und Abs. 3 Bst. b in der Fassung vom 7. Dezember 2010.
+[^9]: Abs. 1 und 2 in der Fassung vom 11. März 2008.
+[^10]: Abs. 1 in der Fassung vom 11. März 2008 und Abs. 2 in der Fassung vom 22. Juni 1982.
+[^11]: Fassung vom 11. März 2008.
+[^12]: Fassung vom 22. Juni 1982.
+[^13]: Fassung vom 7. Dezember 2010.
+[^14]: Fassung vom 7. Dezember 2010.
 [^15]: Fassung vom 11. März 2008.
-[^16]: Abs. 1 in der Fassung vom 11. März 2008.
-[^17]: Abs. 1 in der Fassung vom 30. Juni 1992 und Abs. 2 und 3 in der Fassung vom 11. März 2008.
-[^18]: 31. Januar 1975. Änderung vom 11. März 2008 ist am 1. Mai 2008 (Abl 2008 656) in Kraft getreten.
-[^19]: GS 15-453.
-[^20]: Neu eingefügt am 11. März 2008.
+[^16]: Neu eingefügt am 7. Dezember 2009.
+[^17]: Fassung vom 11. März 2008.
+[^18]: Abs. 1 in der Fassung vom 11. März 2008.
+[^19]: Abs. 1 in der Fassung vom 30. Juni 1992 und Abs. 2 und 3 in der Fassung vom 11. März 2008.
+[^20]: 31. Januar 1975. Änderungen vom 11. März 2008 sind am 1. Mai 2008 (Abl 2008 656) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) in Kraft getreten.
+[^21]: GS 15-453.
+[^22]: Neu eingefügt am 11. März 2008.
