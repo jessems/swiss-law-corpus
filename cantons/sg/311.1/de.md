@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/77165/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/77171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "pdf"
 ---
@@ -276,20 +276,19 @@ a) Bestand
 Art. 29.33
 1
 Der Staat führt:
-a) ...
-b) kantonale psychiatrische Dienste;
-c) ...
+a) ...;
+b) Kantonale psychiatrische Dienste;
+c) ...;
 d) das Kantonale Laboratorium;
-e) medizinische Laboratorien.
+e) ...
 b) Organisation
 Art. 30.34
 1
 Die Regierung regelt durch Verordnung die medizinische und betriebliche
-Organisation der kantonalen psychiatrischen Dienste und der medizinischen
-Laboratorien.
+Organisation der Kantonalen psychiatrischen Dienste.
 2
 Diese ordnet:
-a) ...
+a) ...;
 b) die Aufteilung der Befugnisse zwischen ärztlicher, administrativer und
 pflegerischer Leitung;
 c) die fachliche Gliederung der medizinischen Bereiche;
@@ -379,18 +378,10 @@ Art. 36ter.49
 Der Staat:
 a) sorgt für Beratung und Information;
 b) fördert die Zusammenarbeit zwischen politischen Gemeinden und
-Einrichtungen der Hilfe und Pflege zu Hause;
-c) leistet Beiträge an Aus- und Weiterbildung.
+Organisationen der Hilfe und Pflege zu Hause;
+c) ... .
 
-b) politische Gemeinde
 Art. 36quater.50
-1
-Die politische Gemeinde stellt die Hilfe und Pflege zu Hause sicher. Sie
-kann ergänzende Dienstleistungen unterstützen.
-2 Beiträge an Einrichtungen der Hilfe und Pflege zu Hause werden aufgrund
-von Leistungsvereinbarungen nach Massgabe der wirtschaftlich erbrachten
-Leistungen ausgerichtet. Die Leistungsbezüger beteiligen sich angemessen an
-den Kosten der Leistungen.
 
 3. Gesundheitsvorsorge
 Zweck
@@ -438,53 +429,52 @@ Medizinische Berufe sind die universitären Medizinalberufe nach der
 Bundesgesetzgebung über die Medizinalberufe53.
 b) andere Berufe der Gesundheitspflege
 Art. 42.54
-1 Andere Berufe der Gesundheitspflege im Sinn dieses Gesetzes sind
+1
+Andere Berufe der Gesundheitspflege im Sinn dieses Gesetzes sind
 berufliche Tätigkeiten, die im Interesse der öffentlichen Gesundheit der
 Kontrolle bedürfen.
 2
 Die Regierung bezeichnet die Berufe durch Verordnung.
 Bewilligungen
 a) Grundsatz
-
 Art. 43.55
-1 Einer Bewilligung bedürfen:
+1
+Einer Bewilligung bedürfen:
 a) die Abklärung und Behandlung von Krankheiten, von Verletzungen und
 von anderen körperlichen oder seelischen Gesundheitsstörungen;
 b) die Geburtshilfe;
 c) die Abgabe von Arzneimitteln im Detailhandel 56.
-2
-Die Regierung kann durch Verordnung Ausnahmen von der
+2 Die Regierung kann durch Verordnung Ausnahmen von der
+
 Bewilligungspflicht vorsehen.
+
 b) medizinische Berufe
 Art. 44.57
-1
-Die selbständige Ausübung der medizinischen Berufe richtet sich nach der
+1 Die selbständige Ausübung der medizinischen Berufe richtet sich nach der
 Bundesgesetzgebung über die Medizinalberufe58.
 2 Wer einen medizinischen Beruf unselbständig ausübt, bedarf der
 Bewilligung. Die Regierung kann durch Verordnung Ausnahmen von der
 Bewilligungspflicht vorsehen. Im Übrigen richtet sich die Berufsausübung
 nach der Bundesgesetzgebung über die Medizinalberufe für die selbständige
 Berufsausübung.
-3
-Die Regierung erlässt durch Verordnung Vorschriften:
+3 Die Regierung erlässt durch Verordnung Vorschriften:
 a) zumVollzug der Bundesgesetzgebung über die Medizinalberufe;
 b) über Anstellung, Beschäftigung und Berufsausübung von Assistenten,
 Stellvertretern und anderen Mitarbeitern.
 Art. 45.59
 d) andere Berufe der Gesundheitspflege
 Art. 46.60
-1 Die Bewilligung für die selbständige Ausübung anderer Berufe der
+1
+Die Bewilligung für die selbständige Ausübung anderer Berufe der
 Gesundheitspflege wird erteilt, wenn der Gesuchsteller:
 a) die fachlichen Voraussetzungen zur Ausübung seines Berufs erfüllt;
 b) vertrauenswürdig ist sowie insbesondere physisch und psychisch Gewähr
 für eine einwandfreie Berufsausübung bietet.
-2
-Die Regierung regelt durch Verordnung Tätigkeitsbereiche, fachliche
+2 Die Regierung regelt durch Verordnung Tätigkeitsbereiche, fachliche
 Voraussetzungen und Berufspflichten für die einzelnen Berufe. Sie kann
 Regelungen von Behörden und privaten Fachorganisationen
 allgemeinverbindlich erklären.
-3
-Erteilung, Einschränkung und Entzug der Bewilligung sowie
+3 Erteilung, Einschränkung und Entzug der Bewilligung sowie
 Berufspflichten und Disziplinarmassnahmen richten sich im Übrigen nach
 den Bestimmungen dieses Erlasses über die selbständige Ausübung der
 medizinischen Berufe.
@@ -493,42 +483,39 @@ Art. 48.62
 Art. 49.63
 Beistandspflicht und Notfalldienst
 Art. 50.64
-1 Personen, die einen medizinischen Beruf ausüben, haben in dringenden
+1
+Personen, die einen medizinischen Beruf ausüben, haben in dringenden
 Fällen Beistand zu leisten und für eine zweckmässige Organisation des
 Notfalldienstes zu sorgen.
 
 2. Private Einrichtungen
 Bewilligung
 Art. 51.65
-1
-Der Betrieb privater Spitäler, psychiatrischer Kliniken, medizinischer
+1 Der Betrieb privater Spitäler, psychiatrischer Kliniken, medizinischer
 Laboratorien, medizinischer Institute, Rettungs- und Transportdienste sowie
 Organisationen der Hilfe und Pflege zu Hause bedarf einer Bewilligung.
-2
-Die Bewilligung wird erteilt, wenn sich Leiter und Mitarbeiter über die
+2 Die Bewilligung wird erteilt, wenn sich Leiter und Mitarbeiter über die
 notwendigen fachlichen Fähigkeiten ausweisen, die erforderlichen
 Ausrüstungen vorhanden sind und eine gute Betriebsführung gewährleistet
 ist. Sind diese Voraussetzungen nicht mehr erfüllt, so wird die Bewilligung
 nach Verwarnung entzogen.
-3 Im Übrigen regelt die Regierung Erteilung und Entzug durch Verordnung.
+3
+Im Übrigen regelt die Regierung Erteilung und Entzug durch Verordnung.
 Von der Bewilligungspflicht kann sie Einrichtungen ausnehmen, die der
 Kanton durch Beiträge unterstützt oder die über einen Leistungsauftrag einer
 politischen Gemeinde verfügen.
 
 3. Übertragbare Krankheiten
-
 Massnahmen
 Art. 52.
-1
-Der Staat kann die Durchführung von Massnahmen zur Abwehr und
+1 Der Staat kann die Durchführung von Massnahmen zur Abwehr und
 Bekämpfung übertragbarer Krankheiten den Gesundheitsbehörden der
 Gemeinden, Ärzten, Apothekern und gemeinnützigen Organisationen
 übertragen.
-2
-Der Staat leistet Beiträge an die Kosten, die den Gemeinden oder den
+2 Der Staat leistet Beiträge an die Kosten, die den Gemeinden oder den
+
 gemeinnützigen Organisationen entstehen.
-3
-Die Teilnahme an öffentlichen Impfungen ist freiwillig.
+3 Die Teilnahme an öffentlichen Impfungen ist freiwillig.
 
 4. Vorkehren gegen Gesundheitsschädigungen
 Werbung für Tabakerzeugnisse und für Raucherwaren mit Tabakersatzstoffen
@@ -576,7 +563,8 @@ gekennzeichnet sind sowie keinem anderen Zweck dienen.
 Art. 52quinquies. 69
 Vorschriften der Regierung70
 Art. 53.
-1 Die Regierung 71 erlässt durch Verordnung die zur Verhütung von
+1
+Die Regierung 71 erlässt durch Verordnung die zur Verhütung von
 Gesundheitsschädigungen erforderlichen gesundheitspolizeilichen
 Vorschriften, insbesondere über:
 a) Unterhalt und Benützung allgemein zugänglicher Einrichtungen;
@@ -589,9 +577,8 @@ des Publikums von Veranstaltungen vor gesundheitsgefährdenden
 Schalleinwirkungen und Laserstrahlen.73
 Örtliche Vorkehren
 Art. 54.
-
-1 Die politische Gemeinde trifft durch Reglement die in ihrem Bereich
-
+1
+Die politische Gemeinde trifft durch Reglement die in ihrem Bereich
 notwendigen Vorkehren gegen Gesundheitsschädigungen.
 
 5. Heilmittel74
@@ -599,14 +586,18 @@ Vollzug
 Art. 54bis.75
 1
 Die eidgenössische Heilmittelgesetzgebung 76 wird vollzogen durch:
+
 a) die Kantonsapotheke;
 b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die
 eidgenössische Heilmittelgesetzgebung vorsieht77.
-2 Das zuständige Departement kann Vollzugsaufgaben regionalen oder
+2
+Das zuständige Departement kann Vollzugsaufgaben regionalen oder
 anderen kantonalen Inspektoraten übertragen.
+
 Verordnungsrecht
 Art. 54ter.78
-1 Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen
+1
+Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen
 Heilmittelgesetzgebung79, namentlich:
 a) Abgabe von Arzneimitteln im Detailhandel 80;
 b) Abgabe und Anwendung bei der Berufsausübung 81;
@@ -614,8 +605,7 @@ c) Abgabe von Tierarzneimitteln 82;
 d) Herstellung von Arzneimitteln in kleinen Mengen 83;
 e) Lagerung von Blut und Blutprodukten 84;
 f) klinische Versuche mit Heilmitteln 85.
-2
-Zum Detailhandel gehören:
+2 Zum Detailhandel gehören:
 1. öffentliche Apotheken;
 2. ärztliche und zahnärztliche Privatapotheken zur Abgabe von Arzneimitteln
 an Patienten;
@@ -624,27 +614,26 @@ Tiergruppen;
 4. Spital- und Heimapotheken zur Abgabe an Spitalpatienten oder
 Heimbewohner;
 5. Drogerien.
-3 Die Regierung kann durch Verordnung zur Gewährleistung der
+3
+Die Regierung kann durch Verordnung zur Gewährleistung der
 Arzneimittelsicherheit und -versorgung bauliche und betriebliche
 Anforderungen für Detailhandelsbetriebe festlegen.
 
 6. Anbau von Hanf86
 Meldepflicht
 Art. 54quater.87
-1 Der Anbau von Hanf ist meldepflichtig. Ausgenommen sind Anpflanzungen
+1
+Der Anbau von Hanf ist meldepflichtig. Ausgenommen sind Anpflanzungen
 von weniger als zehn Pflanzen.
-2
-Die Meldung ist der zuständigen Behörde vor der Aussaat oder Aufzucht zu
+2 Die Meldung ist der zuständigen Behörde vor der Aussaat oder Aufzucht zu
 erstatten.
 Kontrollbefugnisse und Massnahmen
 Art. 54quinquies. 88
-1
-Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben
+1 Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben
 erheben sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und
 Abnahmeverträge und weitere Unterlagen, die im Zusammenhang mit dem
 Hanfanbau stehen, Einsicht nehmen.
-2
-Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses
+2 Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses
 oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz
 vom 3. Oktober 195189 kann die zuständige Behörde den angepflanzten Hanf
 bei einer Verletzung der Meldepflicht:
@@ -653,7 +642,8 @@ b) vernichten, wenn keine oder keine sofortige gesetzeskonforme Verwertung
 möglich ist.
 Verordnungsrecht
 Art. 54sexies.90
-1 Die Regierung regelt durch Verordnung:
+1
+Die Regierung regelt durch Verordnung:
 a) die für Meldungen, Kontrollen und Massnahmen zuständigen Behörden;
 b) den Inhalt der Meldung. Diese umfasst namentlich Sorte der Pflanze,
 Herkunft des Saatguts, zu erwartender THC-Gehalt, Ort und Grösse der
@@ -668,14 +658,17 @@ Art. 55.91
 1
 Mit Busse wird bestraft:
 a) wer ohne behördliche Bewilligung einen medizinischen Beruf, einen
+
 anderen Beruf der Gesundheitspflege oder eine Heiltätigkeit ausübt;
 b) wer sich dafür empfiehlt;
 c) wer dabei Hilfe leistet;
 d) wer sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes
 oder der gestützt darauf erlassenen Verordnung zuwiderhandelt.
+
 Beschlagnahme
 Art. 56.
-1 Das zuständige Departement92 kann bei Gefahr für die öffentliche
+1
+Das zuständige Departement92 kann bei Gefahr für die öffentliche
 Gesundheit beschlagnahmen:
 a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder
 gedient haben;
@@ -685,11 +678,11 @@ Abgabe bestimmt sind.
 dauernden Gefahr zu rechnen, so verfügt es die Verwertung oder die
 Vernichtung. Der Eigentümer erhält den Verwertungserlös nach Abzug der
 Kosten.
-3 Die Gesetzgebung über die Strafrechtspflege 93 bleibt vorbehalten.
+3
+Die Gesetzgebung über die Strafrechtspflege 93 bleibt vorbehalten.
 Aufhebung bisherigen Rechts
 Art. 57.
-1
-Es werden aufgehoben:
+1 Es werden aufgehoben:
 a) das Gesetz über das Sanitätswesen vom 1. Januar 1894 94;
 b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27.
 Dezember 192695;
@@ -712,14 +705,12 @@ Art. 60.
 Übergangsbestimmungen
 a) Privatapotheken
 Art. 61.
-1
-Ärzte und Zahnärzte, die eine Privatapotheke geführt haben und sie gemäss
+1 Ärzte und Zahnärzte, die eine Privatapotheke geführt haben und sie gemäss
 Art. 45 dieses Gesetzes weiterführen wollen, haben innert sechs Monaten
 nach Vollzugsbeginn dieses Gesetzes um die Bewilligung nachzusuchen.
 b) andere Berufe der Gesundheitspflege sowie private Einrichtungen
 Art. 62.
-1
-Innert dreier Monate nach Vollzugsbeginn dieses Gesetzes hat um eine
+1 Innert dreier Monate nach Vollzugsbeginn dieses Gesetzes hat um eine
 Bewilligung nachzusuchen, wer:
 a) einen anderen Beruf der Gesundheitspflege ausgeübt hat und ihn gemäss
 Art. 46 dieses Gesetzes weiterhin ausüben will;
@@ -727,16 +718,17 @@ b) eine private Einrichtung betrieben hat und sie gemäss Art. 51 dieses
 Gesetzes weiterhin betreiben will.
 Vereinbarungen und Verträge
 Art. 63.
-1 Die Regierung 101 kann im Rahmen ihrer Vollzugskompetenz mit anderen
+1
+Die Regierung 101 kann im Rahmen ihrer Vollzugskompetenz mit anderen
 Kantonen und Staaten Vereinbarungen sowie mit privaten Organisationen
 Verträge abschliessen.
-
 Vollzugsbeginn
 Art. 64.
 1
 Die Regierung 102 bestimmt den Vollzugsbeginn dieses Gesetzes.
 
 Übergangsbestimmung des IX. Nachtrags vom 15. April 2008103
+
 II.
 Rauchzimmer müssen innert drei Jahren ab Vollzugsbeginn dieses Erlasses
 über eine von anderen Innenräumen des Gebäudes getrennte Be- und
@@ -771,7 +763,11 @@ vom 23. September 2007, nGS 43-40 (sGS 813.6); VI. Nachtrag vom
 22. Januar 2008, nGS 43-56; VIII. Nachtrag vom 22. Januar 2008, nGS 4357; IX. Nachtrag vom 15. April 2008, nGS 43-94; X. Nachtrag vom 15. April
 2008, nGS 43-95; Abschnitt II Ziff. 1 des Nachtrags zum EG zur eidg
 Lebensmittelgesetzgebung vom 28. Juli 2009, nGS 44-81 (sGS 315.1); XI.
-Nachtrag vom 27. September 2009, nGS 45-44.
+Nachtrag vom 27. September 2009, nGS 45-44; Art. 14 des G über das
+Zentrum für Labormedizin vom 26. Januar 2010, nGS 45-88 (sGS 320.22);
+Anhang (bzw. Art. 20 des G über die Pflegefinanzierung) der V über den
+Vollzug des G über die Pflegefinanzierung vom 14. Dezember 2010, nGS 467 (sGS 331.200); Art. 20 des G über die Pflegefinanzierung vom 13. Februar
+2011, nGS 46-71 (sGS 331.2).
 2 ABl 1978, 747.
 3 nGS 25-61 (sGS 111.1).
 4 Gesundheit, SR 81.
@@ -798,9 +794,9 @@ Lebensmittelgesetzgebung.
 23 Geändert durch G über die Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 24 Eingefügt durch Bevölkerungsschutzgesetz, sGS 421.1.
-
 25 Geändert durch BevSG.
 26 Geändert durch G über die Umsetzung der Neugestaltung des
+
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 27 Aufgehoben durch II. NG.
 28 Fassung gemäss IV. NG.
@@ -808,8 +804,8 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 30 Fassung gemäss IV. NG.
 31 Eingefügt durch IV. NG.
 32 Fassung gemäss IV. NG.
-33 Geändert durch G über die Spitalverbunde.
-34 Geändert durch G über die Spitalverbunde.
+33 Geändert durch G über das Zentrum für Labormedizin, sGS 320.22.
+34 Geändert durch G über das Zentrum für Labormedizin, sGS 320.22.
 35 Aufgehoben durch VIII. Nachtrag.
 36 Geändert durch G über die Spitalverbunde.
 37 Eingefügt durch G über die Spitalverbunde.
@@ -827,10 +823,8 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 47 Geändert durch G über die Umsetzung der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
 48 SR 832.
-49 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
-50 Geändert durch G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen.
+49 Geändert durch G über die Pflegefinanzierung.
+50 Aufgehoben durch G über die Pflegefinanzierung.
 51 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
 52 Geändert durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
@@ -871,11 +865,11 @@ Lebensmittelgesetzgebung.
 gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom
 28. Februar 2007, SR 814.49.
 74 Geändert durch Nachtrag zum EG zur eidgenössischen
-
 Lebensmittelgesetzgebung.
 75 Geändert durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
 76 SR 812.2.
+
 77 Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August
 2004, SR 812.212.27.
 78 Eingefügt durch Nachtrag zum EG zur eidgenössischen
