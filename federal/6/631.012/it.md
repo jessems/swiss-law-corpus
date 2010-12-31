@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20101201-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° dicembre 2010)
+del 4 aprile 2007 (Stato 1° gennaio 2011)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -765,10 +765,11 @@ dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU 2009
 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 28 apr. 2010 (RU 2010 2053), 26
 mag. 2010 (RU 2010 2211), dell’O del DFF del 26 mag. 2010 (RU 2010 2307), dell’O
 della DGD del 29 giu. 2010 (RU 2010 2961), 29 lug. 2010 (RU 2010 3443), dal n. II
-dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I della DGD del 30 ago. 2010 (RU
-2010 3979), del 28 set. 2010 (RU 2010 4479), dal n. I dell’O del DFF del 14 ott. 2010
-(RU 2010 4607), dal n. I dell’O della DGD del 28 ott. 2010 (RU 2010 5015) e del 26 nov.
-2010, in vigore dal 1° dic. 2010 (RU 2010 5831).
+dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I delle O del DGD del 30 ago.
+2010 (RU 2010 3979), del 28 set. 2010 (RU 2010 4479), dell’O del DFF del 14 ott. 2010
+(RU 2010 4607), delle O della DGD del 28 ott. 2010 (RU 2010 5015), del 26 nov. 2010
+(RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010 6389) e della DGD del 29
+dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 111).
 RS 632.10 all.
 
 11
@@ -1129,10 +1130,13 @@ per la fabbricazione, per
 estrusione, di succedanei soffiati del pane
 grattugiato o di legante/farcitura della voce di
 tariffa 1904.1090
+per la fabbricazione di
+prodotti per soffiatura
+o tostatura
 per taglio verde
 
+1001.
 1002.
-
 1002.
 1003.
 1005.
@@ -1154,8 +1158,8 @@ per taglio verde
 
 90 38
 
+90 38
 00 11
-
 00 38
 00 69
 90 29
@@ -1175,8 +1179,8 @@ per taglio verde
 
 20 10
 
+Farro
 Segala da semina
-
 Segala
 Orzo
 Granoturco
@@ -1242,12 +1246,12 @@ peso lordo
 
 2.––
 
+2.––
 esenti
-
 2.—
 1.85
 —.50
-2.––
+––.50
 
 —.60
 
@@ -1257,9 +1261,9 @@ esenti
 
 4.––
 
-6.50
+5.––
 
-3.––
+1.50
 
 20.—
 
@@ -1601,7 +1605,7 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-8.40
+7.80
 
 10.—
 10.—
@@ -3817,6 +3821,8 @@ Altri tessuti di fibre sintetiche dis11 10 continue, greggi, imbianchiti o tinti
 12 20
 13 10
 13 20
+19 10
+19 20
 
 ricami industriali
 
@@ -3837,8 +3843,6 @@ favore
 Fr. / 100 kg
 peso lordo
 
-19 10
-19 20
 21 10
 21 20
 22 10
@@ -3895,6 +3899,7 @@ Argento, altro
 7110.
 
 13 00
+11 00
 
 Oro, semilavorato
 Platino, greggio o in polvere
@@ -3946,6 +3951,8 @@ per la fusione e per il
 recupero dei metalli
 preziosi
 per la fusione e per il
+recupero dei metalli
+preziosi
 
 5. —
 
@@ -3958,19 +3965,37 @@ per la fusione e per il
 
 631.012
 
-Voce di tariffa
-
 Ordinamento generale
+
+Voce di tariffa
 
 Designazione della merce
 
-11 00
+Impiego
+
 7110.
+
+Palladio
+
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la frantumazione
+(shredder)
+per la fabbricazione di
+punte di filo di ferro
 
 21 00
 29 00
-
-Palladio
 
 7113.
 
@@ -4005,27 +4030,6 @@ Fili di ferro o di acciai non legati
 Lamiere dette «magnetiche«, di acciaio
 11 11/ al silicio, in lastre o in nastri, senza
 19 90 riguardo alla larghezza
-
-Impiego
-
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la frantumazione
-(shredder)
-per la fabbricazione di
-punte di filo di ferro
 
 Dazio di
 favore
