@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2428/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/2429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Einwohnergemeinden (Gemeindegesetz)
-Vom 19. Dezember 1978 (Stand 1. Januar 2009)
+Vom 19. Dezember 1978 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 49 der Staatsverfassung 1),
@@ -656,28 +656,28 @@ vom 22. Dezember 1992, in Kraft seit 1. Januar 1994 (AGS Bd. 14 S. 508).
 
 171.100
 o) 1) die Wahl oder Anstellung des Gemeindepersonals;
-p) 2) die Wahl oder Anstellung der weiteren, nach den einschlägigen Vorschriften
+p) 1) die Wahl oder Anstellung der weiteren, nach den einschlägigen Vorschriften
 vom Gemeinderat zu ernennenden Funktionäre.
 § 38
 4. Strafkompetenzen
 1
 Der Gemeinderat kann gemäss Polizeireglement Bussen bis zu Fr. 2'000.–
-aussprechen. Vorbehalten bleiben die Strafbestimmungen anderer Erlasse. 3)
+aussprechen. Vorbehalten bleiben die Strafbestimmungen anderer Erlasse. 2)
 2
 Der Gemeinderat spricht Geldbussen durch Strafbefehl aus. Das Verfahren ist in
 § 112 geregelt.
 § 39
-5. Übertragung von Befugnissen 4)
+5. Übertragung von Befugnissen 3)
 Der Gemeinderat kann Entscheidungsbefugnisse an eines seiner Mitglieder, an
 Kommissionen oder an Mitarbeitende der mit der entsprechenden Aufgabe betrauten
-Verwaltungsstelle übertragen. 5)
+Verwaltungsstelle übertragen. 3)
 2
 Erklären Betroffene, dass sie mit der Verfügung dieser Stelle nicht einverstanden
 sind, entscheidet der Gemeinderat selber. Die Erklärung ist innert 10 Tagen nach
-Zustellung der Verfügung schriftlich beim Gemeinderat einzureichen. 6)
+Zustellung der Verfügung schriftlich beim Gemeinderat einzureichen. 3)
 3
 Die Einzelheiten der Delegation sind vom Gemeinderat in einem Reglement
-festzulegen. 7)
+festzulegen. 4)
 1
 
 § 40
@@ -685,47 +685,40 @@ festzulegen. 7)
 1
 Der Gemeindeschreiber und dessen Stellvertreter werden vom Gemeinderat auf
 Amtsdauer gewählt beziehungsweise durch öffentlich-rechtlichen Vertrag oder
-durch Verfügung auf unbefristete oder befristete Dauer angestellt. 8)
+durch Verfügung auf unbefristete oder befristete Dauer angestellt. 1)
 2
-... 9)
+… 5)
 3
 Der Gemeindeschreiber oder dessen Stellvertreter nimmt an den Sitzungen des
 Gemeinderates mit beratender Stimme teil und amtet als Protokollführer der
 Gemeindeversammlung, des Einwohnerrates und des Gemeinderates.
+§ 41 6) …
+
 1)
 
 2)
 
 3)
-
 4)
 5)
-6)
-7)
-8)
 
-9)
+6)
 
 12
 
-Fassung gemäss § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrechts
-(Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001 (AGS 2000 S. 245).
 Fassung gemäss § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrechts
 (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001 (AGS 2000 S. 245).
 Fassung gemäss Ziff. 4. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
 im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
 (AGS 2008 S. 415).
 Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003 S. 300).
-Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003 S. 300).
-Fassung gemäss Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003 S. 300).
 Eingefügt durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003 S. 300).
-Fassung gemäss § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrechts
-(Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001 (AGS 2000 S. 245).
 Aufgehoben durch § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrechts
 (Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001 (AGS 2000 S. 245).
+Aufgehoben durch § 9 lit. i des Unvereinbarkeitsgesetzes vom 29. November 1983, in Kraft
+seit 1. Juli 1984 (AGS Bd. 11 S. 216).
 
 171.100
-§ 41 1) ...
 § 42
 
 8. Verhandlungen
@@ -745,8 +738,8 @@ Der Gemeindeammann leitet die Sitzungen und gibt bei Wahlen und
 Abstimmungen den Stichentscheid.
 2
 Für die Verhandlungen gelten die Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege 2).
-§ 44 3) ...
+Verwaltungsrechtspflege 1).
+§ 44 2) …
 § 45
 
 IV. Der Gemeindeammann
@@ -767,21 +760,6 @@ darüber dem Gemeinderat an der nächsten Sitzung Bericht.
 1
 Bei Verhinderung wird der Gemeindeammann durch den Vizeammann, wenn auch
 dieser verhindert ist, durch das amtsälteste Mitglied des Gemeinderates vertreten.
-
-1)
-
-2)
-3)
-
-Aufgehoben durch § 9 lit. i des Unvereinbarkeitsgesetzes vom 29. November 1983, in Kraft
-seit 1. Juli 1984 (AGS Bd. 11 S. 216).
-SAR 271.200
-Aufgehoben durch § 3 Ziff. 2 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
-Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 384).
-
-13
-
-171.100
 § 47
 
 V. Kommissionen
@@ -799,8 +777,21 @@ die
 Wahl
 einer
 Geschäftsprüfungskommission vorsieht.
+
+1)
+2)
+
+SAR 271.200
+Aufgehoben durch § 3 Ziff. 2 des Gesetzes I zur Aufgabenteilung zwischen Kanton und
+Gemeinden (GAT I) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 384).
+
+13
+
+171.100
 2
-... 1)
+
+… 1)
+
 § 48
 2. Geschäftsprüfungskommission
 1
@@ -816,13 +807,11 @@ unbefristete oder befristete Dauer angestellt werden.
 2
 Die Anstellung auf Grund eines privatrechtlichen Arbeitsvertrages bleibt den
 Gemeinden vorbehalten.
-§ 50 3) 2. Dienst- und Besoldungsreglement
+§ 50 2) 2. Dienst- und Besoldungsreglement
+1
 Die Gemeinden können ein Dienst- und Besoldungsreglement erlassen. Fehlt ein
 solches oder enthält es Lücken, gelten sinngemäss die entsprechenden
 Bestimmungen des kantonalen Personalrechts.
-
-1
-
 § 51
 3. Disziplinarmassnahmen
 Dem Gemeinderat steht gegenüber dem Gemeindepersonal die Disziplinargewalt
@@ -832,26 +821,7 @@ Bei vorsätzlicher oder fahrlässiger Pflichtverletzung kann der Gemeinderat
 folgende Disziplinarmassnahmen anordnen:
 a)
 Mahnung;
-1
-
-1)
-
-2)
-
-3)
-
-14
-
-Aufgehoben durch § 9 lit. i des Unvereinbarkeitsgesetzes vom 29. November 1983, in Kraft
-seit 1. Juli 1984 (AGS Bd. 11 S. 216).
-Fassung gemäss § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrechts
-(Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001 (AGS 2000 S. 245).
-Fassung gemäss § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrechts
-(Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001 (AGS 2000 S. 245).
-
-171.100
 b)
-
 bei fruchtloser Mahnung, bei schwerer Pflichtversäumnis und bei
 Untüchtigkeit die Versetzung ins Provisorium oder die vorzeitige Entlassung;
 c)
@@ -862,7 +832,20 @@ Lohnkürzungen, wenn sie im Dienst- und Besoldungsreglement vorgesehen
 sind.
 3
 Die Betroffenen sind vorher anzuhören.
+1
 
+1)
+
+2)
+
+14
+
+Aufgehoben durch § 9 lit. i des Unvereinbarkeitsgesetzes vom 29. November 1983, in Kraft
+seit 1. Juli 1984 (AGS Bd. 11 S. 216).
+Fassung gemäss § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrechts
+(Personalgesetz, PersG) vom 16. Mai 2000, in Kraft seit 1. April 2001 (AGS 2000 S. 245).
+
+171.100
 2.3. Die Organisation mit Einwohnerrat
 § 52
 
@@ -910,36 +893,37 @@ Die Gesamtheit der Stimmberechtigten übt ihre Rechte an der Urne aus.
 Durch die Urne werden insbesondere gewählt:
 a)
 die Mitglieder des Einwohnerrates;
+b)
+die Mitglieder des Gemeinderates, der Gemeindeammann sowie der
+Vizeammann;
+c)
+die Mitglieder der Schulpflege;
+d)
+die Mitglieder und Ersatzmitglieder der Steuerkommission.
+§ 57
+2. Obligatorisches Referendum
+Der Gesamtheit der Stimmberechtigten müssen zum Entscheid durch die Urne
+vorgelegt werden:
+a)
+Änderung der Gemeindeordnung;
+
+1
 
 15
 
 171.100
 b)
-
-die Mitglieder des Gemeinderates, der Gemeindeammann sowie der
-Vizeammann;
-die Mitglieder der Schulpflege;
-die Mitglieder und Ersatzmitglieder der Steuerkommission.
-
-c)
+c) 1)
 d)
-
-§ 57
-2. Obligatorisches Referendum
-1
-Der Gesamtheit der Stimmberechtigten müssen zum Entscheid durch die Urne
-vorgelegt werden:
-a)
-Änderung der Gemeindeordnung;
-b)
-Beschlüsse über Änderungen im Bestand von Gemeinden;
-c) 1) ...
-d)
-gültig zu Stande gekommene Referendums- und Initiativbegehren;
 e)
-Begehren auf Abschaffung der Organisation mit Einwohnerrat;
 f)
+
+Beschlüsse über Änderungen im Bestand von Gemeinden;
+…
+gültig zu Stande gekommene Referendums- und Initiativbegehren;
+Begehren auf Abschaffung der Organisation mit Einwohnerrat;
 von der Gemeindeordnung ausdrücklich bezeichnete weitere Geschäfte.
+
 § 58
 3. Fakultatives Referendum
 Gegen alle übrigen positiven und negativen Beschlüsse des Einwohnerrates kann
@@ -971,15 +955,6 @@ Ein Zehntel der Stimmberechtigten kann in Form einer allgemeinen Anregung oder
 eines ausgearbeiteten Entwurfes die Behandlung von Gegenständen, die in die
 Zuständigkeit der Gesamtheit der Stimmberechtigten oder des Einwohnerrates
 fallen, beim Präsidenten des Einwohnerrates verlangen.
-
-1)
-
-16
-
-Aufgehoben durch Gesetz vom 18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002
-S. 344).
-
-171.100
 § 61
 
 b) Verfahren
@@ -987,9 +962,22 @@ aa) Obligatorisches Referendum
 1
 Unterliegt der Gegenstand der Initiative dem obligatorischen Referendum, so ist
 innert eines Jahres seit Einreichung der Initiative die Urnenabstimmung anzuordnen.
-In Ausnahmefällen kann beim Departement des Innern 1) um eine Fristverlängerung
+In Ausnahmefällen kann beim Departement des Innern 2) um eine Fristverlängerung
 nachgesucht werden.
+
+1)
+
+2)
+
+16
+
+Aufgehoben durch Gesetz vom 18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002
+S. 344).
+Heute: Departement Volkswirtschaft und Inneres
+
+171.100
 2
+
 Ist das Initiativbegehren in der Form einer allgemeinen Anregung gestellt und
 stimmt der Einwohnerrat demselben zu, so ist eine entsprechende Vorlage
 auszuarbeiten und diese zur Abstimmung zu unterbreiten.
@@ -1002,8 +990,8 @@ Unterliegt der Gegenstand der Initiative dem fakultativen Referendum, so kann de
 Einwohnerrat dem Initiativbegehren zustimmen. Gegen diesen Beschluss kann das
 Referendum ergriffen werden.
 2
-Lehnt der Einwohnerrat das Initiativbegehren ab, so hat er dasselbe innert
-6 Monaten seit der Einreichung mit dem Antrag auf Verwerfung zur Abstimmung zu
+Lehnt der Einwohnerrat das Initiativbegehren ab, so hat er dasselbe innert 6
+Monaten seit der Einreichung mit dem Antrag auf Verwerfung zur Abstimmung zu
 bringen.
 1
 
@@ -1036,25 +1024,24 @@ Gemeinderates und des Gemeindeschreibers.
 3
 Die Gemeindeordnung kann für Beamte die Unvereinbarkeit mit der
 Mitgliedschaft im Einwohnerrat vorsehen.
-
-1)
-
-Heute: Departement Volkswirtschaft und Inneres
-
-17
-
-171.100
 4
-
 Die Wahl erfolgt nach den Grundsätzen für die Wahl des Grossen Rates.
 Organisation und Vorverfahren regelt der Regierungsrat in einer Verordnung. 1)
-
 § 66
 2. Zuständigkeit
 1
 Der Einwohnerrat behandelt die Geschäfte, die dem obligatorischen und
 fakultativen Referendum unterliegen.
+1)
+
+Fassung gemäss Gesetz vom 8. Juni 2004, in Kraft seit 1. November 2004 (AGS 2004
+S. 128).
+
+17
+
+171.100
 2
+
 Er entscheidet endgültig über die Geschäfte, die ihm durch die Gemeindeordnung
 gemäss § 18 oder die Satzungen eines Gemeindeverbandes übertragen werden und
 die nicht unter die Zuständigkeit gemäss § 20 Abs. 2 fallen.
@@ -1063,7 +1050,7 @@ In die endgültige Zuständigkeit des Einwohnerrates fallen auch Beschlüsse, di
 ihrer Natur nach nicht dem Referendum unterstellbar sind.
 4
 Der Einwohnerrat wählt die Mitglieder des Wahlbüros (Stimmenzähler und ihre
-Ersatzmitglieder). 2)
+Ersatzmitglieder). 1)
 § 67
 3. Organisation
 1
@@ -1100,21 +1087,8 @@ Der Einwohnerrat erlässt ein Geschäftsreglement.
 
 1
 
-1)
-
-2)
-
-18
-
-Fassung gemäss Gesetz vom 8. Juni 2004, in Kraft seit 1. November 2004 (AGS 2004
-S. 128).
-Eingefügt durch § 76 AbS. 1 des Gesetzes über die politischen Rechte (GPR) vom 10. März
-1992, in Kraft seit 1. Januar 1993 (AGS Bd. 14 S. 189).
-
-171.100
 § 71
 IV. Der Gemeinderat
-1
 Der Gemeinderat bereitet die Geschäfte zuhanden des Einwohnerrates vor und lässt
 demselben Bericht und Antrag zukommen.
 2
@@ -1122,7 +1096,16 @@ Die Mitglieder des Gemeinderates nehmen an den Sitzungen des Einwohnerrates
 mit beratender Stimme teil. Sie sind befugt, Anträge zu stellen. Bei der Behandlung
 von Schulangelegenheiten wohnt ausserdem der Präsident oder ein anderes Mitglied
 der Schulpflege der Sitzung mit beratender Stimme bei.
+1
 
+1)
+
+18
+
+Eingefügt durch § 76 AbS. 1 des Gesetzes über die politischen Rechte (GPR) vom 10. März
+1992, in Kraft seit 1. Januar 1993 (AGS Bd. 14 S. 189).
+
+171.100
 2.4. Verwaltungsorganisation 1)
 § 71a 2) I. Reorganisation der Verwaltung; Versuche
 1
@@ -1136,7 +1119,7 @@ zulassen, soweit solche für die Versuche erforderlich sind.
 3
 Der Gemeinderat erstattet der Gemeindeversammlung oder dem Einwohnerrat
 mindestens einmal jährlich Bericht über Verlauf und Auswirkungen der Versuche.
-§ 71b 4) II. Wirkungsorientierte Verwaltungsführung;
+§ 71b 2) II. Wirkungsorientierte Verwaltungsführung;
 1. Grundlagen
 1
 Gemeindeversammlung oder Einwohnerrat können Bereiche der Verwaltung nach
@@ -1144,38 +1127,14 @@ den Grundsätzen der wirkungsorientierten Verwaltungsführung (WOV) ausrichten.
 2
 Wird WOV zum allgemeinen Grundsatz der Verwaltungsführung erhoben, ist dies
 in der Gemeindeordnung festzulegen.
-§ 71c 5) 2. Globalbudgetierung
+§ 71c 2) 2. Globalbudgetierung
+1
 Die Gemeinden sind bei der Beschlussfassung über Globalbudgets nicht an die
 Budgetprinzipien der Bruttodarstellung und der Spezifikation gebunden.
 2
 Sie können den nicht beanspruchten Teil des Globalbudgets auf die nächste
 Budgetperiode übertragen.
-1
-
-1)
-
-2)
-
-3)
-4)
-
-5)
-
-Fassung gemäss Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 690).
-Eingefügt durch Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 690).
-Heute: Departement Volkswirtschaft und Inneres
-Eingefügt durch Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 690).
-Eingefügt durch Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 690).
-
-19
-
-171.100
 3
-
 Die Globalbudgets müssen folgende Anforderungen erfüllen:
 a)
 Budgetierung nach Produktegruppen und Saldovorgaben;
@@ -1191,6 +1150,22 @@ festgelegt werden.
 5
 Die übrigen kantonalen Vorschriften, insbesondere jene des kommunalen
 Finanzhaushaltsrechts, bleiben vorbehalten.
+
+1)
+
+2)
+
+3)
+
+Fassung gemäss Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 690).
+Eingefügt durch Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
+S. 690).
+Heute: Departement Volkswirtschaft und Inneres
+
+19
+
+171.100
 § 71d 1) 3. Zuständigkeiten
 1
 Gemeindeversammlung oder Einwohnerrat sind zuständig für
@@ -1233,6 +1208,13 @@ Globalbudgets dem Gemeinderat in dessen Zuständigkeitsbereich Richtlinien
 erteilen kann;
 e)
 die Mitwirkung der Legislative bei der politischen Planung.
+§ 71e 1) III. Freiwillige Leistungs- und Kostenvergleiche zwischen Gemeinden
+1
+Der Regierungsrat unterstützt freiwillige Massnahmen der Gemeinden zum
+Vergleich ihrer Leistungen und deren Kosten.
+2
+Er arbeitet unter Wahrung der unterschiedlichen Führungsmodelle mit den
+beteiligten Gemeinden zusammen.
 
 1)
 
@@ -1242,14 +1224,6 @@ Eingefügt durch Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2
 S. 690).
 
 171.100
-§ 71e 1) III. Freiwillige Leistungs- und Kostenvergleiche zwischen Gemeinden
-1
-Der Regierungsrat unterstützt freiwillige Massnahmen der Gemeinden zum
-Vergleich ihrer Leistungen und deren Kosten.
-2
-Er arbeitet unter Wahrung der unterschiedlichen Führungsmodelle mit den
-beteiligten Gemeinden zusammen.
-
 3. Zusammenarbeit der Gemeinden
 3.1. Der Gemeindevertrag
 § 72
@@ -1288,17 +1262,8 @@ durch die Verbandsgemeinden mit deren Genehmigung durch den Regierungsrat.
 
 1
 
-1)
-
-Eingefügt durch Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
-S. 690).
-
-21
-
-171.100
 § 76
 III. Beitritt
-1
 Der Beitritt zum Gemeindeverband erfolgt mit der Annahme seiner Satzungen
 durch die Gemeindeversammlung oder den Einwohnerrat.
 2
@@ -1309,7 +1274,13 @@ wenn diese in ihrem Interesse als dringend erforderlich erscheint, oder
 b)
 wenn der Zweck des Gemeindeverbandes sonst nicht oder nur stark erschwert
 erreicht werden kann.
+1
+
+21
+
+171.100
 3
+
 Der Grosse Rat kann einen Gemeindeverband verhalten, eine Gemeinde auf deren
 begründetes Gesuch hin aufzunehmen.
 4
@@ -1365,9 +1336,6 @@ c)
 die Kontrollstelle.
 1
 
-22
-
-171.100
 § 79
 1. Abgeordnetenversammlung
 1
@@ -1386,7 +1354,11 @@ Angabe
 der
 Verhandlungsgegenstände rechtzeitig anzukündigen und die gefassten Beschlüsse zu
 publizieren.
+22
+
+171.100
 3
+
 Voranschläge, Rechnungen und Rechenschaftsberichte sind in den Verbandsgemeinden öffentlich aufzulegen.
 § 80
 2. Vorstand
@@ -1430,16 +1402,18 @@ Auflösung und die dabei einzuhaltenden Fristen, regeln die Satzungen. Streitsac
 hierüber entscheidet das Verwaltungsgericht.
 1
 
-23
-
-171.100
 3.3. Interkantonale Gemeindeverbände und Gemeindeverträge
 § 83
 Mitwirkung des Regierungsrates
 1
 Bei Gemeindeverbänden und Gemeindeverträgen mit Schwerpunkt im Kanton ist
 auch die Beteiligung ausserkantonaler Gemeinden möglich.
+
+23
+
+171.100
 2
+
 Die Beteiligung von Gemeinden an ausserkantonalen Gemeindeverbänden bedarf
 der Zustimmung des Regierungsrates.
 3
@@ -1448,7 +1422,7 @@ mit den andern beteiligten Kantonen die Stellung des interkantonalen
 Gemeindeverbandes.
 
 3.4. Förderung der Zusammenarbeit der Gemeinden 1)
-§ 83a 2) Unterstützung der Zusammenarbeit durch den Kanton
+§ 83a 1) Unterstützung der Zusammenarbeit durch den Kanton
 1
 Der Kanton kann Vorhaben der Gemeindezusammenarbeit von kantonaler
 Bedeutung unterstützen durch:
@@ -1478,6 +1452,11 @@ Gesetzmässigkeit, der Dringlichkeit sowie der Wirtschaftlichkeit und Sparsamkei
 Als Rechnungsjahr gilt das Kalenderjahr.
 3
 Die Gemeindeanstalten sind nach kaufmännischen Grundsätzen zu führen.
+§ 85
+II. Finanzdekret
+Der Grosse Rat erlässt ein Dekret über den Finanzhaushalt der Gemeinden und der
+Gemeindeverbände 2).
+1
 
 1)
 2)
@@ -1485,15 +1464,10 @@ Die Gemeindeanstalten sind nach kaufmännischen Grundsätzen zu führen.
 24
 
 Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 400).
-Eingefügt durch Gesetz vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 400).
+SAR 617.110
 
 171.100
-§ 85
-II. Finanzdekret
-1
-Der Grosse Rat erlässt ein Dekret über den Finanzhaushalt der Gemeinden und der
-Gemeindeverbände 1).
-§ 85a 2) ...
+§ 85a 1) …
 
 4.2. Voranschlag
 § 86
@@ -1525,16 +1499,19 @@ Zahlungskredit sprechen.
 1
 
 4.3. Verwaltung der Finanzen und Rechnungsablage
-§ 89 3) I. Finanzverwalter
+§ 89 2) I. Finanzverwalter
 1
 Der Finanzhaushalt ist von einem fachkundigen Finanzverwalter zu führen.
+§ 90
+II. Grundsätze
+1
+Die für den Voranschlag aufgestellten Grundsätze gelten sinngemäss auch für die
+Rechnungen.
 
 1)
+
 2)
 
-3)
-
-SAR 617.110
 Aufgehoben durch Gesetz vom 18. Januar 2005, in Kraft seit 1. Januar 2006 (AGS 2005
 S. 690).
 Fassung gemäss § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrechts
@@ -1543,18 +1520,12 @@ Fassung gemäss § 50 AbS. 4 des Gesetzes über die Grundzüge des Personalrecht
 25
 
 171.100
-§ 90
-II. Grundsätze
-1
-Die für den Voranschlag aufgestellten Grundsätze gelten sinngemäss auch für die
-Rechnungen.
 § 91
 III. Vorschriften über Neuverschuldung und Amortisationssätze
+1
 Der Regierungsrat erlässt Vorschriften über die Neuverschuldung und die
 Amortisationssätze, wobei konjunkturpolitische und finanzwirtschaftliche
 Rahmenbedingungen zu berücksichtigen sind.
-1
-
 § 92
 IV. Rechnungsabnahme
 1
@@ -1594,6 +1565,11 @@ I. Voranschläge
 Nach der Bewilligung der Voranschläge durch das zuständige Organ sind diese
 dem Departement des Innern 1) zuzustellen. Es prüft die Voranschläge hinsichtlich
 Form sowie Rechtmässigkeit und genehmigt sie zum Vollzug.
+2
+Sind Beanstandungen anzubringen, weist das Departement des Innern 1) die
+Voranschläge an das zuständige Gemeinwesen zur Berichtigung oder
+Berichterstattung zurück. Die Genehmigung kann mit Auflagen verbunden werden.
+
 1)
 
 26
@@ -1601,11 +1577,6 @@ Form sowie Rechtmässigkeit und genehmigt sie zum Vollzug.
 Heute: Departement Volkswirtschaft und Inneres
 
 171.100
-2
-
-Sind Beanstandungen anzubringen, weist das Departement des Innern 1) die
-Voranschläge an das zuständige Gemeinwesen zur Berichtigung oder
-Berichterstattung zurück. Die Genehmigung kann mit Auflagen verbunden werden.
 § 96
 
 II. Rechnungen
@@ -1623,10 +1594,10 @@ auch für laufende Kontrollaufgaben eingesetzt werden.
 § 97
 2. Öffentliche Auflage, Genehmigung
 Die Rechnungen sind zusammen mit den Berichten des Gemeinderates und der
-Prüfungsorgane während 10 Tagen öffentlich aufzulegen und jeweils bis zum
-30. Juni dem zur Beschlussfassung zuständigen Organ zu unterbreiten.
+Prüfungsorgane während 10 Tagen öffentlich aufzulegen und jeweils bis zum 30.
+Juni dem zur Beschlussfassung zuständigen Organ zu unterbreiten.
 2
-Zur Auflage gehören: 2)
+Zur Auflage gehören: 1)
 a)
 Rechnungsband der Verwaltungs- und Bestandesrechnung inklusive
 Detailkontoblätter und Nebenrechnungen
@@ -1657,38 +1628,38 @@ die ganze Rechnung nicht angenommen wird.
 Die zurückgewiesene Rechnung ist innert 30 Tagen durch den Gemeinderat und
 die Finanzkommission neu zu überprüfen und mit Anträgen dem zur
 Beschlussfassung zuständigen Organ zu unterbreiten.
+3
+Weist dasselbe die Rechnung wiederum zurück, ist sie an das Departement des
+Innern 2) zuhanden des Regierungsrates weiterzuleiten, der endgültig entscheidet.
+4
+Die Bestimmungen von Absatz 1–3 gelten sinngemäss auch für den Voranschlag
+und den Steuerfuss.
 
 1)
+
 2)
 
-Heute: Departement Volkswirtschaft und Inneres
 Eingefügt durch Ziff. II./4. des Gesetzes über die Information der Öffentlichkeit, den
 Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft seit 1. Juli 2008
 (AGS 2008 S. 66).
+Heute: Departement Volkswirtschaft und Inneres
 
 27
 
 171.100
-3
-
-Weist dasselbe die Rechnung wiederum zurück, ist sie an das Departement des
-Innern 1) zuhanden des Regierungsrates weiterzuleiten, der endgültig entscheidet.
-4
-Die Bestimmungen von Absatz 1–3 gelten sinngemäss auch für den Voranschlag
-und den Steuerfuss.
 § 99
-4. Prüfung und Genehmigung durch das Departement des Innern 2)
+4. Prüfung und Genehmigung durch das Departement des Innern 1)
+1
 Sämtliche Rechnungen derjenigen Körperschaften, die der Staatsaufsicht
 unterstehen, sind nach Genehmigung durch die zuständigen Organe dem
-Departement des Innern 3) zur Verfügung zu halten.
+Departement des Innern 1) zur Verfügung zu halten.
 2
-Das Departement des Innern 4) prüft, ob die Rechnungen den Vorschriften,
+Das Departement des Innern 1) prüft, ob die Rechnungen den Vorschriften,
 namentlich dem Finanzdekret, entsprechen. Mangelhafte und unordentliche
 Rechnungen weist es zur Neuerstellung oder Richtigstellung zurück.
 3
-Das Departement des Innern 5) genehmigt die geprüften und in Ordnung
+Das Departement des Innern 1) genehmigt die geprüften und in Ordnung
 befundenen Rechnungen. Gegebenenfalls erlässt es die notwendigen Verfügungen.
-1
 
 5. Staatliche Aufsicht
 § 100 I. Grundsatz, Aufsichtsbehörden
@@ -1714,37 +1685,27 @@ III. Massnahmen
 Werden in der Verwaltung oder im Finanzhaushalt einer der Staatsaufsicht
 unterstehenden Körperschaft vorschriftswidrige Zustände festgestellt, so hat das
 zuständige Departement dem Regierungsrat ohne Verzug Kenntnis zu geben.
-1)
-2)
-3)
-4)
-5)
-
-28
-
-Heute: Departement Volkswirtschaft und Inneres
-Heute: Departement Volkswirtschaft und Inneres
-Heute: Departement Volkswirtschaft und Inneres
-Heute: Departement Volkswirtschaft und Inneres
-Heute: Departement Volkswirtschaft und Inneres
-
-171.100
 2
-
 Der Regierungsrat lässt den Sachverhalt unter Anhören der verantwortlichen
 Behörden untersuchen und fordert unter angemessener Fristsetzung zur Behebung
 erwiesener Mängel auf. Im Unterlassungsfall ordnet der Regierungsrat die
 Ersatzvornahme und in dringenden Fällen vorläufige Massnahmen an.
 3
 Über die Tragung der Kosten entscheidet der Regierungsrat.
+
+1)
+
+28
+
+Heute: Departement Volkswirtschaft und Inneres
+
+171.100
 § 103 2. Disziplinarmassnahmen
+1
 Der Regierungsrat kann Mitglieder von Behörden, die Aufforderungen von
 Aufsichtsbehörden missachten, mahnen, bei schwerer Pflichtversäumnis entlassen
 und bei Strafuntersuchungen wegen eines schweren Vergehens oder Verbrechens im
 Amt einstellen.
-
-1
-
 § 104 3. Entzug der Selbstverwaltung
 Körperschaften, die sich beharrlich weigern, den Anordnungen der Aufsichtsbehörden in wichtigen Angelegenheiten Folge zu leisten, oder bei denen aus
 andern Gründen, insbesondere wegen der Unmöglichkeit, die Behörden zu bestellen
@@ -1770,6 +1731,7 @@ angefochten werden. 2)
 2
 Es gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 3),
 insbesondere betreffend Legitimation, Beschwerdeschrift und Beschwerdegründe.
+
 1)
 
 2)
@@ -1820,20 +1782,19 @@ Abstimmungen 2) durchzuführende Wahlen und Abstimmungen gelten die
 besonderen Vorschriften des genannten Gesetzes.
 1
 
-§ 108 3) ...
-§ 109 4) 2. Übrige Verwaltungsbeschwerden und Gemeindebeschwerden
+§ 108 3) …
+§ 109 1) 2. Übrige Verwaltungsbeschwerden und Gemeindebeschwerden
 1
 Zur Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden ist der
 Regierungsrat zuständig, sofern nicht nach Gesetz die Zuständigkeit einer anderen
 Instanz gegeben ist.
 2
 Zum Weiterzug von Gemeindebeschwerden ist auch der Gemeinderat berechtigt.
+
 1)
 
 2)
 3)
-
-4)
 
 30
 
@@ -1843,16 +1804,13 @@ Fassung gemäss Ziff. II./8. des Gesetzes über die Verwaltungsrechtspflege
 Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
 Aufgehoben durch Gesetz vom 20. Mai 2003, in Kraft seit 1. Januar 2004 (AGS 2003
 S. 301).
-Fassung gemäss Ziff. II./8. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 359).
 
 171.100
 3
 
-... 1)
+… 1)
 
-§ 110 2) ...
+§ 110 1) …
 § 111 V. Überprüfung von Erlassen durch das Verwaltungsgericht
 1
 Vorschriften verwaltungsrechtlicher Natur in Erlassen von Gemeinden,
@@ -1860,7 +1818,7 @@ Gemeindeverbänden und andern öffentlich-rechtlichen Körperschaften können na
 Massgabe des Gesetzes über die Verwaltungsrechtspflege jederzeit dem
 Verwaltungsgericht zur Prüfung auf ihre Verfassungs- und Gesetzmässigkeit
 unterbreitet werden.
-§ 112 VI. Rechtsmittel in Strafsachen; Ersatzfreiheitsstrafen 3)
+§ 112 VI. Rechtsmittel in Strafsachen; Ersatzfreiheitsstrafen 2)
 1
 Gegen einen Strafbefehl kann der Gebüsste beim Gemeinderat unter Ausschluss
 der Verwaltungsbeschwerde innert 20 Tagen schriftliche Einsprache erheben.
@@ -1872,43 +1830,11 @@ Entscheid.
 3
 Der Strafentscheid kann innert 20 Tagen nach Eröffnung mit schriftlicher
 Beschwerde an den Bezirksgerichtspräsidenten als Einzelrichter weitergezogen
-werden. Dieser entscheidet endgültig. 4)
+werden. Dessen Entscheid ist mit Beschwerde beim Obergericht anfechtbar. 3)
 4
-Es gelten die Vorschriften des Schweizerischen Strafgesetzbuches 5) und der
-aargauischen Strafprozessordnung 6). 7)
+Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches und
+des schweizerischen und kantonalen Strafprozessrechts. 3)
 
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-6)
-7)
-
-Aufgehoben durch Ziff. II./8. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 359).
-Aufgehoben durch Ziff. II./8. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 359).
-Fassung gemäss Ziff. 4. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
-im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 415).
-Fassung gemäss Ziff. III. des Gesetzes über die Strafrechtspflege (Strafprozessordnung,
-StPO) vom 2. Juli 2002, in Kraft seit 1. Januar 2003 (AGS 2002 S. 379).
-SR 311.0
-SAR 251.100
-Fassung gemäss Ziff. 4. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
-im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 415).
-
-31
-
-171.100
 7. Schluss- und Übergangsbestimmungen
 § 113 I. Inkrafttreten, Anpassung an neues Recht
 1
@@ -1921,6 +1847,23 @@ solcher Verbände verfolgende Körperschaften haben ihre Organisation innert
 3
 Die Anpassung der bestehenden Gemeindeordnungen von Gemeinden mit
 Einwohnerrat hat innert 2 Jahren zu erfolgen.
+1)
+
+2)
+
+3)
+
+Aufgehoben durch Ziff. II./8. des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
+2009 (AGS 2008 S. 359).
+Fassung gemäss Ziff. 4. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
+im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
+(AGS 2008 S. 415).
+Fassung vom 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-3)
+
+31
+
+171.100
 § 114
 
 II. Aufhebung bisherigen Rechts
@@ -1929,8 +1872,8 @@ III. Vorschriften für Ortsbürgergemeinden
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse
 und Bestimmungen aufgehoben, insbesondere:
 a)
-das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom
-26. November 1841 1), unter Vorbehalt seiner teilweisen Weitergeltung für die
+das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26.
+November 1841 1), unter Vorbehalt seiner teilweisen Weitergeltung für die
 Ortsbürgergemeinden nach Massgabe von Absatz 2;
 b)
 das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai
@@ -1951,86 +1894,86 @@ Abstimmungen und über die ausserordentliche Gemeindeorganisation an das
 Frauenstimmrecht vom 23. März 1971 6);
 g)
 § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom
-28. November 1919 7) sowie § 16 der Vollziehungsverordnung vom
-26. Februar 1946 zu genanntem Gesetz 8);
+28. November 1919 7) sowie § 16 der Vollziehungsverordnung vom 26.
+Februar 1946 zu genanntem Gesetz 8);
+h)
+§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über
+die Armenfürsorge vom 12. März 1936 9);
+i)
+die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die
+ausserordentliche Gemeindeorganisation 10);
+k)
+die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes
+über Wahlen und Abstimmungen 11).
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-
-32
 
 AGS Bd. 1 S. 57
 AGS Bd. 5 S. 359
 AGS Bd. 1 S. 232
+4)
 AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+5)
 AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+6)
 AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+7)
 AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+8)
 AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+9)
+AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+10)
+AGS Bd. 6 S. 139
+11)
+AGS Bd. 6 S. 475
+2)
+3)
+
+32
 
 171.100
-h)
-
-§ 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über
-die Armenfürsorge vom 12. März 1936 1);
-i)
-die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die
-ausserordentliche Gemeindeorganisation 2);
-k)
-die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes
-über Wahlen und Abstimmungen 3).
 2
+
 Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die
 Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des
 Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom
 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die
 Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt
-und die Aufsicht. 4)
+und die Aufsicht. 1)
+
 § 115
 
 IV. Änderung bisherigen Rechts
 1. Einführungsgesetz zum Zivilgesetzbuch
 1
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März
-1911 5) wird wie folgt geändert:
+1911 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 116 2. Bürgerrechtsgesetz
 1
-Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 6) wird wie folgt
-geändert:
+Das Gesetz über das Bürgerrecht vom 29. Oktober 1940 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 117 3. Bestimmungen über gemeinderätliche Strafverfahren
 Die Bestimmungen dieses Gesetzes über das gemeinderätliche Strafverfahren
 gelten für alle dem Gemeinderat zur Erledigung zugewiesenen Straftatbestände.
 Anders lautende Bestimmungen anderer Gesetze sind aufgehoben.
+
 1
 
-§ 117a 7)
-4. Finanzausgleichsgesetz
-Das Finanzausgleichsgesetz vom 29. Juni 1983 8) wird wie folgt geändert:
+§ 117a 4)4. Finanzausgleichsgesetz
+Das Finanzausgleichsgesetz vom 29. Juni 1983 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 
 1
 
 1)
+
 2)
 3)
 4)
-
 5)
-6)
-7)
-8)
 
-AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-AGS Bd. 6 S. 139
-AGS Bd. 6 S. 475
 Dahingefallen; siehe § 17 AbS. 1 des Gesetzes über die Ortsbürgergemeinden vom
 19. Dezember 1978 (SAR 171.200).
 SAR 210.100
@@ -2041,6 +1984,7 @@ AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
 33
 
 171.100
+
 § 118 V. Vollzug
 1
 Dem Regierungsrat obliegt der Vollzug dieses Gesetzes. Er erlässt die
