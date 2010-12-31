@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126648/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -137,7 +137,11 @@ Commission technique de l'énergie,
 
 e
 
-Commission pour la sauvegarde des intérêts des handicapés dans le domaine de la construction (CHC).
+Commission pour la sauvegarde des intérêts des handicapés dans le domaine de la construction (CHC),
+
+f
+
+Commission de nomenclature. [Introduite le 15. 9. 2010]
 
 2 Le Conseil-exécutif et la Direction des travaux publics, des transports et de l'énergie peuvent instituer d'autres
 
@@ -195,6 +199,7 @@ IV. Tâches des unités administratives
 Art. 6 [Teneur du 2. 7. 1997]
 Secrétariat général (SG TTE)
 Le Secrétariat général
+
 a
 
 conseille, seconde et décharge le directeur ou la directrice dans l'accomplissement de ses tâches;
@@ -283,8 +288,8 @@ e
 traite les affaires en rapport avec les questions énergétiques. [Introduite le 26. 10. 2005]
 
 Art. 9
-Office de l’information géographique (OIG) [Teneur du 26. 1. 2005]
-L’Office de l’information géographique [Teneur du 26. 1. 2005]
+Office de l'information géographique (OIG) [Teneur du 26. 1. 2005]
+L'Office de l'information géographique [Teneur du 26. 1. 2005]
 a
 
 exécute les tâches assignées au canton par les législations fédérale et cantonale en matière de mensuration;
@@ -314,13 +319,28 @@ exerce la surveillance des mensurations cadastrales.
 
 g
 
-conseille, soutient et coordonne les Directions et la Chancellerie d’Etat en matière d’informations
+conseille, soutient et coordonne les Directions et la Chancellerie d'Etat en matière d'informations
 géographiques et édicte les directives techniques requises; [Introduite le 26. 1. 2005]
 
 h
 
-dirige les organes de coordination interdirectionnels dans le domaine de l’information géographique.
+dirige les organes de coordination interdirectionnels dans le domaine de l'information géographique;
 [Introduite le 26. 1. 2005]
+
+i
+
+est compétent pour déterminer les noms géographiques de la mensuration officielle; [Introduite le 15. 9. 2010]
+
+k
+
+définit la localité après avoir entendu les communes concernées et La Poste Suisse, puis en fixe la
+délimitation, le nom et l'orthographe; [Introduite le 15. 9. 2010]
+
+l
+
+coordonne les modifications du périmètre d'une localité avec les communes concernées et La Poste Suisse,
+fixe ces modifications territoriales et les communique à l'Office fédéral de topographie. [Introduite le 15. 9.
+2010]
 
 Art. 10 [Teneur du 29. 10. 2008]
 Office des eaux et des déchets (OED) [Teneur du 29. 10. 2008]
@@ -492,6 +512,7 @@ sept chefs ou cheffes d’office. [Teneur du 29. 10. 2008]
 2 Le règlement de la Direction énumère les autres postes de cadre.
 
 VI. Disposition finale
+
 Art. 17
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 Berne, 18 octobre 1995
@@ -499,7 +520,6 @@ Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 Annexe I [Teneur du 29. 10. 2008]
-
 (article 2)
 
 Appendice
@@ -518,6 +538,7 @@ ROB 04–4; en vigueur dès le 1. 3. 2004
 20.10.2004 O
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction des travaux
 publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
+
 26.1.2005 O
 ROB 05–11; en vigueur dès le 1. 4. 2005
 26.10.2005 O
@@ -526,3 +547,5 @@ ROB 05–129; en vigueur dès le 1. 1. 2006
 ROB 08–124 (art. 62); O sur les routes (OR); en vigueur dès le 1. 1. 2009
 29.10.2008 O
 ROB 08–125; en vigueur dès le 1. 1. 2009
+15.9.2010 O
+ROB 10–70 (art. 8); O sur la commission de nomenclature (OCN); en vigueur dès le 1. 1. 2011

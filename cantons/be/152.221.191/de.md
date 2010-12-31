@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/126648/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126653/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -135,7 +135,11 @@ Energiefachkommission,
 
 e
 
-Kommission zur Wahrung der Interessen der Behinderten im Bauwesen (BBK).
+Kommission zur Wahrung der Interessen der Behinderten im Bauwesen (BBK),
+
+f
+
+Nomenklaturkommission. [Eingefügt am 15 .9. 2010]
 
 2 Der Regierungsrat und die Bau-, Verkehrs- und Energiedirektion können weitere, nichtständige beratende
 
@@ -319,8 +323,24 @@ und erlässt die notwendigen fachlichen Weisungen; [Eingefügt am 26. 1. 2005]
 
 h
 
-leitet die direktionsübergreifenden Koordinationsgremien im Bereich der Geoinformation. [Eingefügt am
+leitet die direktionsübergreifenden Koordinationsgremien im Bereich der Geoinformation; [Eingefügt am
 26. 1. 2005]
+
+i
+
+ist zuständig für die Festlegung der geografischen Namen der amtlichen Vermessung; [Eingefügt am 15.
+9. 2010]
+
+k
+
+bestimmt nach Anhörung der betroffenen Gemeinden und der Schweizerischen Post die Ortschaft und
+legt die Abgrenzung, den Namen und die Schreibweise fest; [Eingefügt am 15. 9. 2010]
+
+l
+
+koordiniert die Änderungen des Perimeters einer Ortschaft mit den betroffenen Gemeinden und der
+Post, legt die Änderungen räumlich fest und meldet sie dem Bundesamt für Landestopografie.
+[Eingefügt am 15. 9. 2010]
 
 Art. 10 [Fassung vom 29. 10. 2008]
 Amt für Wasser und Abfall (AWA)
@@ -412,7 +432,6 @@ führt verkehrstechnische Unfallauswertungen durch.
 Art. 13
 Amt für öffentlichen Verkehr (AÖV)
 Das Amt für öffentlichen Verkehr
-
 a
 
 plant und koordiniert den öffentlichen Verkehr;
@@ -492,6 +511,7 @@ Bern, 18. Oktober 1995
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
+
 Anhang I [Fassung vom 29. 10. 2008]
 (Artikel 2)
 
@@ -517,3 +537,5 @@ BAG 05–129, in Kraft am 1. 1. 2006
 Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–125, in Kraft am 1. 1. 2009
+15.9.2010 V
+über die Nomenklaturkommission, BAG 10–70 (Art. 8), in Kraft am 1. 1. 2011
