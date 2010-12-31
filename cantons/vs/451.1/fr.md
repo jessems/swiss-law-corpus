@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "451.1"
 title: "Gesetz über den Natur- und Heimatschutz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/94614/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/94616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18760"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 -1-
 
 Loi
-sur la protection de la nature, du paysage
-et des sites
+sur la protection de la nature, du paysage et des sites
 du 13 novembre 1998
 ______________________________________________________________
 Le Grand Conseil du canton du Valais
@@ -320,29 +319,30 @@ Il peut, dans le cadre de ses tâches, soutenir, ordonner, attribuer des mandats
 ou réaliser lui-même des études.
 
 451.1
--7Art. 231,2 Indemnisation des restrictions à la propriété
+-7Art. 23
+Indemnisation des restrictions à la propriété
 1
 Les restrictions de droit public à la propriété résultant de la présente loi et
 d'ordonnances ou décisions fondées sur cette dernière donnent droit à une
 pleine indemnité:
-a) lorsque dans leurs effets elles équivalent à une expropriation ou
+a) lorsque dans leurs effets elles équivalent à une exp ropriation ou
 b) lorsqu'une telle prétention est expressément prévue dans la loi.
 2
-La détermination du moment décisif pour le calcul des intérêts, la prescription et le remboursement sont réglés par la loi sur les expropriations.
+La détermination du moment décisif pour le calcul des intérêts, la prescription et le remboursement sont réglés par la loi sur les expropriations.1
 3
 Le canton prend à sa charge les frais pour les objets d'importance nationale et
 cantonale. Il peut exiger des communes une participation jusqu'à 40 pour cent
 des coûts reconnus, notamment selon l'importance et la qualité des projets, la
 charge globale que représentent pour elles les mesures de protection de la nature, du paysage, des sites bâtis, des monuments historiques et du patrimoine
-archéologique ainsi que le montant concret des frais.
+archéologique ainsi que le montant concret des frais.2
 4
 Les communes supportent les frais pour les objets d'importance communale.
 Le canton peut participer aux frais restants jusqu'à un maximum de 70 pour
-cent des coûts reconnus, selon les mêmes critères que ceux fixés à l'alinéa 3.
+cent des coûts reconnus, selon les mêmes critères que ceux fixés à l'alinéa 3.3
 5
-La subvention cantonale comprend les contributions reçues de la Confédération et est octroyée sur la base d'un mandat de prestations ou d'une décision.
-Elle peut être accordée sous forme forfaitaire.
-Art. 241
+La subvention cantonale comprend les contributions reçues de la Confédération, et est octroyée sur la base d'un mandat de prestations ou d'une décision.
+Elle peut être accordée sous forme forfaitaire.4
+Art. 24
 Subventions
 1
 Le canton soutient par des indemnités jusqu'à un maximum de 100 pour cent
@@ -354,37 +354,54 @@ d'objets protégés ou dignes de protection;
 c) les frais de surveillance et de contrôle dans les sites protégés;
 d) l'élaboration des études et des plans de protection;
 e) l’exploration ou la documentation des objets protégés ou dignes de protection selon la présente loi;
-f) d'autres mesures soutenues par des indemnités de la Confédération et correspondant aux buts visés par la présente loi.
+f) d'autres mesures soutenues par des indemnités de la Confédération et cor-
+
+1
+
+Nouvelle teneur selon l’art. 72 ch. 1 de la loi sur les expropriations du 8 mai
+2008. En vigueur depuis le 1er janv. 2009 (RO/VS 2008, 42 et 460)
 2
+Introduit par le ch. II/4 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO
+No 28/2010)
+3
+Introduit par le ch. II/4 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO
+No 28/2010)
+4
+Introduit par le ch. II/4 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO
+No 28/2010)
+
+451.1
+-8correspondant aux buts visés par la présente loi.5
 Le canton peut soutenir par des aides financières jusqu'à un maximum de
 100 pour cent des coûts reconnus:
 a) la vulgarisation et les publications importantes;
 b) les installations et équipements nécessaires au maintien des sites et constructions protégés ou dignes de protection;
 c) d'autres mesures soutenues par des aides financières de la Confédération et
-correspondant aux buts visés par la présente loi.
+correspondant aux buts visés par la présente loi.6
 3
 Il peut faire dépendre l'octroi de subventions cantonales d'une participation
 des communes jusqu'à 40 pour cent des coûts reconnus et des tiers intéressés
 jusqu'à 20 pour cent des coûts reconnus.
 4
 La subvention cantonale comprend les contributions reçues de la Confédération et est octroyée sur la base d'un mandat de prestations ou d'une décision.
-Elle peut être accordée sous forme forfaitaire.
-
-451.1
--85
-
+Elle peut être accordée sous forme forfaitaire.7
+5
 Les subventions peuvent être liées à la mention au registre foncier des mesures de protection et d’entretien ou à toute autre garantie.
+2
+
 Art. 25
-
 Prestations de caractère écologique
-
 1
-
 Des contributions peuvent être versées pour des prestations de caractère
 écologique relatives à l'exploitation agricole de certaines surfaces sur la base de
 contrats.
 2
-
 Peuvent notamment être conclus des contrats pour des prestations sur:
 a) les terrains secs et les prairies maigres;
 b) les prés à litière et les marais;
@@ -396,23 +413,42 @@ e) les terrains dotés d'une faune et d'une flore rares;
 f) les surfaces viticoles avec murs en pierres sèches, haies, bosquets et prairies
 sèches.
 3
-
 Les services concernés mènent une politique active d’information auprès des
 agriculteurs et des viticulteurs.
 4
-
 Le Conseil d'Etat édicte les prescriptions d'application par voie d'ordonnance.
-
 Art. 26
+5
+
 Organisations spécialisées
-1
+
+Introduit par le ch. II/4 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO
+No 28/2010)
+6
+Introduit par le ch. II/4 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO
+No 28/2010)
+7
+Introduit par le ch. II/4 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO
+No 28/2010)
+
+451.1
+-91
+
 Le canton peut accorder aux organisations spécialisées des subventions pour
 des projets concrets correspondant à la présente loi. Les communes seront
 entendues avant le subventionnement de projets sur leur territoire.
 2
 Le canton peut confier à ces organisations, contre indemnisation, des tâches
 de protection.
-Art. 27
+
+451.1
+- 10 Art. 27
 Suspension et restitution
 La subvention pourra être totalement ou partiellement suspendue et sa restitution requise, si elle n'est pas utilisée conformément au but visé, lorsque les
 conditions et charges ne sont pas respectées ou si l’objet ne mérite plus d’être
@@ -428,9 +464,6 @@ les restitutions de subventions et les contributions de tiers.
 3
 Les montants versés aux fonds et les intérêts usuels des dépôts seront utilisés
 conformément à leur but respectif.
-
-451.1
--9-
 
 Section 6: Obligations lors de l’accomplissement de tâches
 publiques
@@ -462,7 +495,9 @@ Les autorités ou services compétents remplissent leur tâche, notamment:
 a) en faisant examiner et traiter les problèmes relevant de la protection de la
 nature, du paysage, des sites bâtis, des monuments historiques et du patrimoine archéologique, dès le début des travaux de planification et d'établissement de projets;
 b) en soumettant les demandes d'autorisations, de concessions ou de subventions aux services spécialisés pour prise de position et, pour autant que les
-buts de protection l'exigent, en les refusant ou en ne les octroyant qu'avec
+
+451.1
+- 11 buts de protection l'exigent, en les refusant ou en ne les octroyant qu'avec
 des conditions ou des charges pouvant faire l'objet d'une mention au registre
 foncier;
 c) en sollicitant des garanties propres à faire respecter le financement des exigences posées.
@@ -479,10 +514,7 @@ elles sont assurées par l’introduction des procédures correspondantes.
 Tout agent d’une collectivité publique chargé de l’application de la présente
 législation est tenu de dénoncer les infractions à celle-ci auprès du service
 compétent.
-
-451.1
-- 10 3
-
+3
 Le canton et les communes peuvent nommer des surveillants auxiliaires pour
 le contrôle de territoires déterminés.
 Art. 33
@@ -519,7 +551,9 @@ amendes et frais mis à charge lors d'infraction commise dans le cadre de leur
 gestion.
 6
 Les gains illicites seront confisqués conformément à l’article 59 du Code pénal suisse.
-Art. 35
+
+451.1
+- 12 Art. 35
 Procédure pénale
 1
 Les procédures pénales relevant de la compétence du Département sont soumises aux dispositions de la loi sur la procédure et la juridiction administratives.
@@ -535,9 +569,7 @@ procédure et la juridiction administratives règle la procédure.
 2
 Le Conseil d’Etat, respectivement les communes, ont qualité de partie dans
 les procédures relevant de leur matière. Les services compétents sont entendus.
-
-451.1
-- 11 Art. 37
+Art. 37
 Délégation de compétences
 Pour des décisions de portée restreinte, les autorités cantonales peuvent, par
 domaine ou de cas en cas, déléguer à des instances inférieures leurs compétences de décision octroyées par la présente loi.
@@ -569,7 +601,9 @@ l’exploitation agricole du sol pour des prestations de caractère écologique.
 2
 Le décret du 21 juin 1990 concernant l'application de la législation fédérale
 sur la protection de l'environnement est modifié comme suit:
-art. 40: les mots «24 LPN» et «24a LPN» sont supprimés.
+
+451.1
+- 13 art. 40: les mots «24 LPN» et «24a LPN» sont supprimés.
 3
 La loi d'application du code civil suisse du 24 mars 1998 est modifiée comme
 suit:
@@ -579,41 +613,12 @@ Votation populaire et entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat fixe la date de son entrée en vigueur1.
+Le Conseil d'Etat fixe la date de son entrée en vigueur.8
 Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 13 novembre
 1998.
 Le président du Grand Conseil: François Gay
 Les secrétaires: Grégoire Dayer, Hans-Peter Constantin
 
-451.1
-- 12 -
+8
 
-Intitulé et modifications
-
-Publication
-
-Entrée
-en
-vigueur
-
-L sur la protection de la nature, du
-paysage et des sites du 13 novembre 1998
-
-RO/VS 2000, 3
-
-1.10.200
-0
-
-RO/VS 2007, 168
-BO No 23/2008
-
-1.1.2008
-1.1.2009
-
-1
-
-Modification du 13 septembre 2007: n.t.: art.
-23, 24 (valable jusqu’au 31.12.2010)
-2
-Modification du 8 mai 2008: n.t.: art. 23
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+Entrée en vigueur le 1er oct. 2000 (RO/VS 2000, 3)
