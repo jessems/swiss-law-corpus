@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/178259/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -106,7 +106,7 @@ Art. 14 Procédure d'opposition
 1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel à la caisse qui a rendu la décision.
 2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, la caisse consigne l'opposition dans un procès-verbal signé par l'opposant
 ou son représentant légal.
-3 Si l'opposition ne satisfait pas aux exigences de l'article 19, alinéa 2 de la loi ou si elle n'est pas signée, la caisse impartit un délai convenable pour réparer le vice, avec
+3 Si l'opposition ne satisfait pas aux exigences de l'article 19, alinéa 2, de la loi ou si elle n'est pas signée, la caisse impartit un délai convenable pour réparer le vice, avec
 l'avertissement qu'à défaut, l'opposition ne sera pas recevable.
 Art. 15 Effet suspensif
 1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance sur la partie générale du droit des assurances sociales, du 11 septembre 2002,
@@ -118,13 +118,14 @@ Art. 16 Décision sur opposition
 Art. 17 Recours
 Le recours au sens de l'article 20 de la loi doit être formé par écrit, être motivé et contenir des conclusions.
 Art. 18 Assistance juridique gratuite
-1 L'assistance juridique gratuite mentionnée à l'article 23, alinéa 1 de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG et
-les PC, lesquelles sont applicables par analogie.
+1 L'assistance juridique gratuite mentionnée à l'article 23, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
+et les PC, lesquelles sont applicables par analogie.
 2 Elle ne peut être octroyée que si les conditions cumulatives suivantes sont réunies :
 a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
-3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
+3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès de la chambre des assurances sociales de la Cour de
+justice(6).
 
 Chapitre VII Dispositions finales et transitoires
 Art. 19 Clause abrogatoire
@@ -158,12 +159,14 @@ Entrée en vigueur
 01.12.2008
 22.07.2009
 28.10.2009
+01.01.2011
 
 01.01.2006
 28.02.2006
 01.01.2009
 01.01.2009
 01.01.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 2/2, 7/3
@@ -171,3 +174,4 @@ Modifications :
 3. n. : 21; n.t. : 6, 7/3, 8/1, 8/3, 9
 4. n.t. : 7/3
 5. n.t. : 2/2
+6. n.t. : rectification selon 7C/1, B 2 05 (18/3)
