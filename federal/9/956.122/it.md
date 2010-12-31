@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/749"
 title: "Ordinanza del 15 ottobre 2008 sulla riscossione di emolumenti e tasse da parte dell'Autorità federale di vigilanza sui mercati finanziari (Ordinanza sugli emolumenti e sulle tasse della FINMA, Oem-FINMA)"
 short: "Oem-FINMA"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sulla riscossione di emolumenti e tasse da parte
 dell’Autorità federale di vigilanza sui mercati finanziari
 (Ordinanza sugli emolumenti e sulle tasse della FINMA, Oem-FINMA)
-del 15 ottobre 2008 (Stato 1° gennaio 2009)
+del 15 ottobre 2008 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15 e 55 della legge del 22 giugno 20071 sulla vigilanza dei mercati
@@ -61,26 +61,29 @@ Ripartizione dei costi
 1 Per quanto possibile, la FINMA imputa i suoi costi direttamente agli ambiti di
 
 vigilanza seguenti:
-a.
-
-ambito delle banche e delle borse (art. 15 cpv. 2 lett. a LFINMA);
-
-b.
-
-ambito degli investimenti collettivi di capitale (art. 15 cpv. 2 lett. b
-LFINMA);
-
+a.3 ambito delle grandi banche e delle società ad esse associate come gruppo
+finanziario (art. 15 cpv. 2 lett. a LFINMA);
 RU 2008 5343
 1
 RS 956.1
 2
 RS 172.010
+3
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5597).
 
 1
 
 956.122
 
 Vigilanza dei mercati finanziari
+
+abis.4 ambito delle altre banche e dei commercianti di valori mobiliari (art. 15
+cpv. 2 lett. a LFINMA);
+ater.5 ambito delle borse (art. 15 cpv. 2 lett. a LFINMA);
+b.
+
+ambito degli investimenti collettivi di capitale (art. 15 cpv. 2 lett. b LFINMA);
 
 c.
 
@@ -142,30 +145,32 @@ chiede una prestazione della FINMA.
 2 Le autorità federali, cantonali e comunali non pagano emolumenti per le presta-
 
 zioni fornite dalla FINMA nell’ambito dell’assistenza amministrativa e giudiziaria.
+
+4
+5
+
+2
+
+Introdotta dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5597).
+Introdotta dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5597).
+
+Ordinanza sugli emolumenti e sulle tasse della FINMA
+
 Art. 6
+
+956.122
 
 Ordinanza generale sugli emolumenti
 
 Sempreché la presente ordinanza non preveda una regolamentazione specifica, si
-applicano le disposizioni dell’ordinanza generale dell’8 settembre 20043 sugli emolumenti.
+applicano le disposizioni dell’ordinanza generale dell’8 settembre 20046 sugli emolumenti.
 Art. 7
 
 Esborsi
 
 Sono considerati esborsi anche i costi delle pubblicazioni prescritte dalla legge o
 ordinate dalla FINMA.
-
-3
-
-2
-
-RS 172.041.1
-
-Ordinanza sugli emolumenti e sulle tasse della FINMA
-
 Art. 8
-
-956.122
 
 Aliquote degli emolumenti
 
@@ -176,10 +181,10 @@ nell’allegato, in funzione del tempo medio impiegato per svolgere operazioni a
 
 aliquota nell’allegato, l’emolumento è calcolato in funzione del tempo impiegato e
 dell’importanza dell’affare per la persona assoggettata.
-4 La tariffa oraria prevista per gli emolumenti varia tra i 100 e i 500 franchi, a
+4 La tariffa oraria prevista per gli emolumenti varia tra i 100 e i 500 franchi, a se-
 
-seconda della funzione che la persona incaricata del disbrigo dell’affare riveste in
-seno alla FINMA e dell’importanza dell’affare per la persona assoggettata.
+conda della funzione che la persona incaricata del disbrigo dell’affare riveste in seno
+alla FINMA e dell’importanza dell’affare per la persona assoggettata.
 5 Per decisioni o procedure di vigilanza che si rivelano di portata straordinaria o che
 
 presentano difficoltà particolari, l’emolumento può essere calcolato non secondo
@@ -199,7 +204,19 @@ per le procedure di vigilanza
 
 Nel caso in cui una procedura di vigilanza si concluda senza una decisione, la fatturazione e la decisione relativa all’emolumento sono rette dalle disposizioni sulle
 prestazioni conformemente all’articolo 11 dell’ordinanza generale dell’8 settembre
-20044 sugli emolumenti.
+20047 sugli emolumenti.
+
+6
+7
+
+RS 172.041.1
+RS 172.041.1
+
+3
+
+956.122
+
+Vigilanza dei mercati finanziari
 
 Capitolo 3: Tasse di vigilanza
 Sezione 1: Disposizioni generali
@@ -209,30 +226,20 @@ Principio, portata e base di calcolo
 
 1 La FINMA riscuote dagli assoggettati una tassa annua di vigilanza.
 2 La tassa di vigilanza viene riscossa per ambito di vigilanza.
-3 Essa è calcolata sulla base dei costi complessivi della FINMA per l’anno corrente e
+3 Essa è calcolata sulla base dei costi complessivi della FINMA per l’anno che
 
-delle riserve che devono essere costituite.
-
-4
-
-RS 172.041.1
-
-3
-
-956.122
+precede l’anno di assoggettamento e delle riserve che devono essere costituite.8
 Art. 12
-
-Vigilanza dei mercati finanziari
 
 Tassa di base e tassa complementare
 
 1 In tutti gli ambiti di vigilanza, la tassa di vigilanza comprende una tassa di base
 
-fissa e, ad eccezione degli intermediari assicurativi non vincolati, una tassa complementare variabile.
+fissa e una tassa complementare variabile, ad eccezione dell’ambito degli intermediari assicurativi non vincolati.9
 2 La tassa complementare copre i costi, sempreché questi ultimi non siano coperti
 
 con il provento della tassa di base.
-3 ...5
+3 …10
 
 Art. 13
 
@@ -246,18 +253,40 @@ riconoscimento e termina con la loro revoca o con la liberazione dalla vigilanza
 l’assoggettamento non inizia o non termina contemporaneamente all’anno
 contabile, la tassa è dovuta pro rata temporis.
 
-Art. 14
+Art. 1411
 
 Riscossione della tassa
 
-1 La FINMA riscuote le tasse di vigilanza in base ai suoi conti per l’anno corrente.
-2 La FINMA può fatturare acconti.
-3 Dopo la chiusura del suo conto annuale, la FINMA allestisce un conteggio finale
-per ogni assoggettato.
-4 Se dai conti della FINMA risulta un’eccedenza o un disavanzo, l’importo corri-
+1 La FINMA riscuote la tassa di vigilanza in base ai suoi conti per l’anno che pre-
+
+cede l’anno di assoggettamento.
+2 Dopo la chiusura del suo conto annuale, la FINMA allestisce un conteggio per ogni
+
+assoggettato.
+3 Se dai conti della FINMA risulta un’eccedenza o un disavanzo, l’importo corri-
 
 spondente viene riportato, per ogni ambito di vigilanza, sull’anno contabile successivo.
+
+8
+9
+10
+11
+
+4
+
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5597).
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5597).
+Abrogato dal n. I dell’O del 25 mar. 2009, con effetto dal 1° gen. 2009 (RU 2009 1559).
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5597).
+
+Ordinanza sugli emolumenti e sulle tasse della FINMA
+
 Art. 15
+
+956.122
 
 Fatturazione, esigibilità, differimento e prescrizione
 
@@ -267,109 +296,104 @@ Fatturazione, esigibilità, differimento e prescrizione
 sa una decisione impugnabile.
 3 Esigibilità, differimento e prescrizione sono retti dalle disposizioni dell’ordinanza
 
-generale dell’8 settembre 20046 sugli emolumenti.
+generale dell’8 settembre 200412 sugli emolumenti.
 
-Sezione 2: Ambito delle banche e delle borse
+Sezione 2:13
+Grandi banche, altre banche e commercianti di valori mobiliari, borse
 Art. 16
 
 Tassa di base
 
 1 La tassa di base ammonta annualmente a:
 
-5
-6
-
-4
-
 a.
 
-15 000 franchi per banche e centrali d’emissione di obbligazioni fondiarie;
+nell’ambito delle grandi banche e delle società ad esse associate come gruppo finanziario:
+1. 500 000 franchi per grande banca,
+2. 15 000 franchi per banca associata,
+3. 10 000 franchi per commerciante di valori mobiliari associato;
 
 b.
 
-10 000 franchi per commercianti di valori mobiliari;
-
-Abrogato dal n. I dell'O del 25 mar. 2009, con effetto dal 1° gen. 2009 (RU 2009 1559).
-RS 172.041.1
-
-Ordinanza sugli emolumenti e sulle tasse della FINMA
+nell’ambito delle altre banche e dei commercianti di valori mobiliari:
+1. 15 000 franchi per banca,
+2. 10 000 franchi per commerciante di valori mobiliari,
+3. 150 000 franchi forfettari per l’intero gruppo Raiffeisen;
 
 c.
 
-956.122
+nell’ambito delle borse:
+1. 200 000 franchi per borsa con un totale di bilancio di almeno 50 milioni
+di franchi,
+2. 50 000 franchi per borsa con un totale di bilancio compreso tra 25 e
+50 milioni di franchi,
+3. 25 000 franchi per borsa con un totale di bilancio inferiore a 25 milioni
+di franchi,
+4. 10 000 franchi per organizzazione analoga alle borse,
+5. 100 000 franchi per esercente di sistemi di pagamento e di gestione delle operazioni su titoli.
 
-150 000 franchi forfettari per l’intera organizzazione Raiffeisen dell’Unione
-svizzera delle Banche Raiffeisen;
+2 Le centrali d’emissione di obbligazioni fondiarie e gli esercenti di sistemi di paga-
 
-d.7 40 000 franchi per le borse e le organizzazioni analoghe alle borse, per quanto il totale di bilancio ammonta ad almeno 10 milioni di franchi. Negli altri
-casi, la tassa di base ammonta a 5000 franchi.
-2 Le banche, i commercianti di valori mobiliari, le borse e le organizzazioni analo-
+mento e di gestione delle operazioni su titoli sono assoggettati soltanto alla tassa di
+base.
 
-ghe alle borse esteri sono assoggettati alla tassa di base soltanto se gestiscono una
-succursale in Svizzera.
-3 Le centrali d’emissione di obbligazioni fondiarie sono assoggettate soltanto alla
+12
+13
 
-tassa di base.
-Art. 17
-
-Tassa complementare
-
-1 L’importo che deve essere finanziato con la tassa complementare è coperto in parti
-
-uguali dalla tassa complementare in funzione del totale di bilancio e dalla tassa
-complementare in funzione della cifra d’affari realizzata con i valori mobiliari.
-2 I commercianti di valori mobiliari e le banche con statuto di commerciante di
-
-valori mobiliari devono versare la tassa complementare in funzione del totale di
-bilancio e quella in funzione della cifra d’affari realizzata con i valori mobiliari; le
-banche senza il suddetto statuto, le borse e le organizzazioni analoghe alle borse
-devono versare soltanto la tassa complementare in funzione del totale di bilancio.8
-3 Le banche, i commercianti di valori mobiliari, le borse e le organizzazioni analo-
-
-ghe alle borse esteri sono assoggettati alla tassa complementare soltanto se gestiscono una succursale in Svizzera.9
-Art. 1810
-
-Tassa complementare in funzione del totale di bilancio
-
-1 Per il calcolo della tassa complementare in funzione del totale di bilancio è deter-
-
-minante il totale di bilancio della banca, del commerciante di valori mobiliari, della
-borsa o dell’organizzazione analoga alla borsa, così come è riportato dal conto
-annuale approvato dell’anno che precede l’anno di assoggettamento.
-2 L’ammontare complessivo della tassa complementare versata dalle borse e dalle
-
-organizzazioni analoghe alle borse non deve superare il 2,5 per cento dell’importo
-della tassa complementare versato dall’intero ambito delle banche e delle borse.
-
-7
-8
-9
-10
-
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
+RS 172.041.1
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5597).
 
 5
 
 956.122
-Art. 19
+Art. 17
 
 Vigilanza dei mercati finanziari
 
-Tassa complementare in funzione della cifra d’affari realizzata
-con i valori mobiliari
+Tassa complementare
 
-1 Per il calcolo della tassa complementare in funzione della cifra d’affari realizzata
+1 L’importo che deve essere finanziato con la tassa complementare è coperto come
+
+segue:
+a.
+
+in entrambi gli ambiti delle grandi banche e delle società ad esse associate
+come gruppo finanziario come pure delle altre banche e dei commercianti di
+valori mobiliari: in parti uguali dalla tassa complementare in funzione del totale di bilancio e dalla tassa complementare in funzione della cifra d’affari
+realizzata con i valori mobiliari;
+
+b.
+
+nell’ambito delle borse: in ragione di nove decimi dalla tassa complementare
+in funzione del totale di bilancio e di un decimo dalla tassa complementare
+in funzione della cifra d’affari realizzata con i valori mobiliari.
+
+2 I commercianti di valori mobiliari e le banche con statuto di commerciante di
+
+valori mobiliari devono versare la tassa complementare in funzione del totale di
+bilancio e la tassa in funzione della cifra d’affari realizzata con i valori mobiliari; le
+banche senza statuto di commerciante di valori mobiliari devono versare soltanto la
+tassa complementare in funzione del totale di bilancio.
+Art. 18
+
+Calcolo della tassa complementare
+
+1 Per il calcolo della tassa complementare in funzione del totale di bilancio è deter-
+
+minante il totale di bilancio dell’assoggettato, così come riportato dal conto annuale
+approvato dell’anno che precede l’anno di assoggettamento.
+2 Per il calcolo della tassa complementare in funzione della cifra d’affari realizzata
 
 con i valori mobiliari sono determinanti le chiusure dell’anno che precede l’anno di
-assoggettamento, che devono essere annunciate alle borse conformemente all’ordinanza FINMA del 25 ottobre 200811 sulle borse.
-2 e 3 ...12
+assoggettamento, che devono essere annunciate alle borse conformemente all’ordinanza FINMA del 25 ottobre 200814 sulle borse.
+Art. 19
+
+Assoggettati esteri
+
+Le banche estere, i commercianti di valori mobiliari esteri, le borse estere, le organizzazioni estere analoghe alle borse e gli esercenti esteri di sistemi di pagamento e
+di gestione delle operazioni su titoli sono assoggettati alla tassa di base e alla tassa
+complementare soltanto se gestiscono una succursale in Svizzera.
 
 Sezione 3: Investimenti collettivi di capitale
 Art. 20
@@ -380,7 +404,17 @@ Tassa di base
 
 a.
 
+14
+
+6
+
 5000 franchi per le direzioni di fondi;
+
+RS 954.193
+
+Ordinanza sugli emolumenti e sulle tasse della FINMA
+
+956.122
 
 b.
 
@@ -394,23 +428,15 @@ c.
 sempreché non siano né una banca, né un commerciante di valori mobiliari,
 né un’assicurazione, né la direzione di un fondo, né un gerente patrimoniale;
 
-d.13 1500 franchi per investimenti collettivi di capitale svizzeri ed esteri monocomparto;
-e.14 1500 franchi per il primo segmento patrimoniale di un investimento collettivo di capitale svizzero o estero multi-comparto (fondi ombrello); 700 franchi per ogni ulteriore segmento, sino a concorrenza di un totale massimo di
+d.15 1500 franchi per investimenti collettivi di capitale svizzeri ed esteri monocomparto;
+e.16 1500 franchi per il primo segmento patrimoniale di un investimento collettivo di capitale svizzero o estero multi-comparto (fondi ombrello); 700 franchi per ogni ulteriore segmento, sino a concorrenza di un totale massimo di
 20 000 franchi;
 f.
 
 3000 franchi per gerenti patrimoniali di investimenti collettivi di capitale
-svizzeri e di investimenti collettivi di capitale esteri che sottostanno alla
-vigilanza della FINMA.
+svizzeri e di investimenti collettivi di capitale esteri che sottostanno alla vigilanza della FINMA.
 
 2 La tassa di base per gli investimenti collettivi di capitale svizzeri è versata:
-
-11
-12
-13
-14
-
-6
 
 a.
 
@@ -428,20 +454,9 @@ d.
 
 dalle SICAF.
 
-RS 954.193
-Abrogati dal n. I dell'O del 25 mar. 2009, con effetto dal 1° gen. 2009 (RU 2009 1559).
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-
-Ordinanza sugli emolumenti e sulle tasse della FINMA
-
-956.122
-
 3 La tassa di base per gli investimenti collettivi di capitale esteri è dovuta dai suoi
 
-rappresentanti (art. 123 cpv. 1 della legge del 23 giu. 200615 sugli investimenti
+rappresentanti (art. 123 cpv. 1 della legge del 23 giu. 200617 sugli investimenti
 collettivi di capitale, LICol). Se per un investimento collettivo di capitale estero
 sono designati più rappresentanti, questi ultimi rispondono in solido.
 Art. 21
@@ -454,6 +469,10 @@ capitale svizzeri e, per l’altra, dalle direzioni dei fondi e dai gerenti patr
 investimenti collettivi di capitale.
 2 La tassa complementare per gli investimenti collettivi di capitale svizzeri è versata:
 
+15
+16
+17
+
 a.
 
 dalle direzioni dei fondi per i fondi di investimento da esse gestiti;
@@ -470,7 +489,18 @@ d.
 
 dalle SICAF.
 
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1559).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1559).
+RS 951.31
+
+7
+
+956.122
 Art. 22
+
+Vigilanza dei mercati finanziari
 
 Tassa complementare per gli investimenti collettivi
 di capitale svizzeri
@@ -503,15 +533,6 @@ dell’impresa.
 
 lordo (tutte le indennità, come gli onorari e le commissioni) e le dimensioni dell’impresa (spese fisse), in base alla chiusura dei conti approvata dell’anno che precede
 l’anno di assoggettamento.
-15
-
-RS 951.31
-
-7
-
-956.122
-
-Vigilanza dei mercati finanziari
 
 Sezione 4: Imprese di assicurazione
 Art. 24
@@ -527,7 +548,7 @@ a.
 b.
 
 1500 franchi per cassa malati sottoposta alla vigilanza della FINMA secondo
-la legge del 17 dicembre 200416 sulla sorveglianza degli assicuratori (LSA);
+la legge del 17 dicembre 200418 sulla sorveglianza degli assicuratori (LSA);
 
 c.
 
@@ -541,59 +562,48 @@ d.
 
 ti dalle imprese di assicurazione e dalle casse malati proporzionalmente al volume di
 premi di ciascun assoggettato, fino a quale importo totale di premi incassati l’assoggettato deve pagare soltanto la tassa di base. Per il calcolo sono determinanti i
+18
+
+8
+
+RS 961.01
+
+Ordinanza sugli emolumenti e sulle tasse della FINMA
+
+956.122
+
 premi incassati nell’anno che precede l’anno di assoggettamento in base al conto
 annuale approvato dell’assoggettato.
 3 La tassa di base dei gruppi e dei conglomerati assicurativi è versata dall’impresa
 
-che è designata come interlocutrice secondo l’articolo 191 capoverso 3 dell’ordinanza del 9 novembre 200517 sulla sorveglianza (OS).
+che è designata come interlocutrice secondo l’articolo 191 capoverso 3 dell’ordinanza del 9 novembre 200519 sulla sorveglianza (OS).
 Art. 25
 
 Tassa complementare
 
 1 L’importo che deve essere finanziato con la tassa complementare è coperto in
 
-ragione di quattro quinti dalle imprese di assicurazione e dalle casse malati sottoposte alla vigilanza della FINMA conformemente alla LSA18, e in ragione di un quinto
-dai gruppi e dai conglomerati assicurativi.19
+ragione di quattro quinti dalle imprese di assicurazione e dalle casse malati sottoposte alla vigilanza della FINMA conformemente alla LSA20, e in ragione di un quinto
+dai gruppi e dai conglomerati assicurativi.21
 1bis Le imprese di assicurazione e le casse malati pagano una tassa complementare se
 i premi incassati superano la somma fissata dalla FINMA secondo l’articolo 24
-capoverso 2.20
+capoverso 2.22
 2 La tassa complementare dovuta da un’impresa di assicurazione o da una cassa
 
 malati è calcolata in funzione della sua quota di partecipazione al volume complessivo dei premi incassati. Il calcolo si basa sul conto annuale approvato dell’anno che
 precede l’anno di assoggettamento.
 3 L’importo determinante dei premi incassati corrisponde:
 
-16
-17
-18
-19
-20
-
-8
-
-RS 961.01
-RS 961.011
-RS 961.01
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-Introdotto dal n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-
-Ordinanza sugli emolumenti e sulle tasse della FINMA
-
 a.
-
-956.122
 
 per le imprese di assicurazione che esercitano attività assicurative dirette:
 alle entrate dei premi provenienti dalle attività assicurative dirette in Svizzera, previa deduzione dell’affare ceduto;
 
-b.21 per le imprese di assicurazione che esercitano esclusivamente attività di riassicurazione: a un quinto delle entrate dei premi provenienti dalle attività di
+b.23 per le imprese di assicurazione che esercitano esclusivamente attività di riassicurazione: a un quinto delle entrate dei premi provenienti dalle attività di
 riassicurazione, previa deduzione dell’affare retrocesso;
 c.
 
-per le casse malati: alla metà delle entrate dei premi provenienti dai rami
-assicurativi sottoposti a vigilanza.
+per le casse malati: alla metà delle entrate dei premi provenienti dai rami assicurativi sottoposti a vigilanza.
 
 4 La tassa complementare dovuta da un gruppo o da un conglomerato assicurativo è
 
@@ -602,50 +612,56 @@ contabilizzati nel mondo intero, incassati da tutti i gruppi e conglomerati assi
 sottoposti alla sorveglianza svizzera sulle assicurazioni. La base di calcolo è costituita dal conto annuale consolidato e pubblicato dell’anno che precede l’anno di assoggettamento.
 5 È assoggettata alla tassa l’impresa che è designata come interlocutrice secondo
 
-l’articolo 191 capoverso 3 dell’OS22.
-Art. 26
-
-Costi degli intermediari assicurativi vincolati
-
-I costi per gli intermediari assicurativi vincolati a un’impresa di assicurazione
-secondo l’articolo 43 capoverso 2 LSA23 sono assunti dalle imprese di assicurazione
-e dalle casse malati.
-
-Sezione 5: Intermediari assicurativi non vincolati
-Art. 27
-1 Per
-
-ogni iscrizione nel registro gli intermediari assicurativi non vincolati a
-un’impresa di assicurazione versano una tassa di base annua di 150 franchi.
-
-2 Sono determinanti le iscrizioni nel registro al 31 dicembre dell’anno che precede
-
-l’anno di assoggettamento.
-
-Sezione 6: Organismi di autodisciplina
-Art. 2824
-
-Tassa di base
-
-La tassa di base ammonta a 3000 franchi per organismo di autodisciplina.
+l’articolo 191 capoverso 3 dell’OS24.
+19
+20
 21
 22
 23
 24
 
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
 RS 961.011
 RS 961.01
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
 (RU 2009 1559).
+Introdotto dal n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1559).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1559).
+RS 961.011
 
 9
 
 956.122
-Art. 29
+Art. 26
 
 Vigilanza dei mercati finanziari
+
+Costi degli intermediari assicurativi vincolati
+
+I costi per gli intermediari assicurativi vincolati a un’impresa di assicurazione secondo l’articolo 43 capoverso 2 LSA25 sono assunti dalle imprese di assicurazione e
+dalle casse malati.
+
+Sezione 5: Intermediari assicurativi non vincolati
+Art. 27
+1 Per
+
+ogni iscrizione nel registro, gli intermediari assicurativi non vincolati a
+un’impresa di assicurazione versano una tassa di vigilanza.26
+
+1bis La tassa di vigilanza è calcolata in maniera che la sua somma copra i costi complessivi dell’ambito di vigilanza degli intermediari assicurativi non vincolati. Essa è
+ripartita in parti uguali tra il numero di iscrizioni nel registro.27
+2 Sono determinanti le iscrizioni nel registro al 31 dicembre dell’anno che precede
+
+l’anno di assoggettamento.
+
+Sezione 6: Organismi di autodisciplina
+Art. 2828
+
+Tassa di base
+
+La tassa di base ammonta a 3000 franchi per organismo di autodisciplina.
+Art. 29
 
 Tassa complementare
 
@@ -664,21 +680,38 @@ Numero di intermediari finanziari affiliati
 
 Il numero di intermediari finanziari affiliati a un organismo di autodisciplina è
 determinato il 31 dicembre dell’anno che precede l’anno di assoggettamento.
+25
+26
+27
+28
+
+10
+
+RS 961.01
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5597).
+Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5597).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1559).
+
+Ordinanza sugli emolumenti e sulle tasse della FINMA
+
 Art. 31
+
+956.122
 
 Ricavo lordo
 
-1 Il
+1 Il ricavo lordo comprende tutte le entrate risultanti da forniture e prestazioni se-
 
-ricavo lordo comprende tutte le entrate risultanti da forniture e prestazioni
-secondo l’articolo 663 del Codice delle obbligazioni25, dedotto il ricavo:
+condo l’articolo 663 del Codice delle obbligazioni29, dedotto il ricavo:
 a.
 
 dai corsi di formazione offerti dagli organismi di autodisciplina;
 
 b.
 
-dalle revisioni ai sensi della legge del 10 ottobre 199726 sul riciclaggio di
+dalle revisioni ai sensi della legge del 10 ottobre 199730 sul riciclaggio di
 denaro (LRD);
 
 c.
@@ -702,20 +735,7 @@ Tassa di base
 
 La tassa di base ammonta a 500 franchi per intermediario finanziario direttamente
 sottoposto.
-
-25
-26
-
-10
-
-RS 220
-RS 955.0
-
-Ordinanza sugli emolumenti e sulle tasse della FINMA
-
 Art. 33
-
-956.122
 
 Tassa complementare
 
@@ -730,19 +750,32 @@ lordi di tutti gli intermediari finanziari direttamente sottoposti e della sua q
 partecipazione al numero complessivo delle relazioni d’affari continue di tutti gli
 intermediari finanziari direttamente sottoposti.
 2bis Il numero di relazioni d’affari continue è determinato il 31 dicembre dell’anno
-che precede l’anno di assoggettamento.27
+che precede l’anno di assoggettamento.31
 3 La tassa complementare di un intermediario finanziario direttamente sottoposto
 
 ammonta a 15 000 franchi al massimo.
+
+29
+30
+31
+
+RS 220
+RS 955.0
+Introdotto dal n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009 (RU 2009 1559).
+
+11
+
+956.122
 Art. 34
+
+Vigilanza dei mercati finanziari
 
 Ricavo lordo
 
-1 Il
+1 Il ricavo lordo comprende tutte le entrate risultanti da forniture e prestazioni se-
 
-ricavo lordo comprende tutte le entrate risultanti da forniture e prestazioni
-secondo l’articolo 663 del Codice delle obbligazioni28, conseguite mediante attività
-sottoposte a vigilanza ai sensi della LRD29. Determinante è il ricavo lordo senza
+condo l’articolo 663 del Codice delle obbligazioni32, conseguite mediante attività
+sottoposte a vigilanza ai sensi della LRD33. Determinante è il ricavo lordo senza
 deduzione di riduzioni sulle vendite.
 2 Per le imprese commerciali è determinante il ricavo lordo. Esso comprende il
 
@@ -753,16 +786,11 @@ altre riduzioni sulle vendite.
 l’anno di assoggettamento.
 
 Sezione 8: Società di audit
-Art. 3530
+Art. 3534
 
 Tassa di base
 
 1 La tassa di base annua per le società di audit ammonta a:
-
-27
-28
-29
-30
 
 a.
 
@@ -776,18 +804,6 @@ b.
 c.
 
 3000 franchi per le società che effettuano audit nell’ambito delle assicurazioni ai sensi dell’articolo 3 capoverso 1 lettera c.
-Introdotto dal n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-RS 220
-RS 955.0
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-
-11
-
-956.122
-
-Vigilanza dei mercati finanziari
 
 2 Le società di audit che sono abilitate a effettuare audit in più ambiti di vigilanza
 
@@ -801,11 +817,32 @@ Tassa complementare
 zati per l’audit in relazione alla somma di tutti gli onorari per la revisione di tutte le
 società di audit. Gli onorari per l’audit delle società di audit la cui cifra d’affari per
 onorari non supera i 5 milioni di franchi non sono considerati nel calcolo della
-somma di tutti gli onorari per la revisione.31
+somma di tutti gli onorari per la revisione.35
 2 Per il calcolo della tassa complementare sono determinanti gli onorari per l’audit
 
 realizzati negli ambiti di vigilanza di cui all’articolo 3 capoverso 1 lettere a–c, in
-base alla chiusura dei conti approvata dell’anno che precede l’anno di assoggettamento.32
+base alla chiusura dei conti approvata dell’anno che precede l’anno di assoggettamento.36
+32
+33
+34
+35
+36
+
+12
+
+RS 220
+RS 955.0
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1559).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1559).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1559).
+
+Ordinanza sugli emolumenti e sulle tasse della FINMA
+
+956.122
+
 3 Le società di audit comunicano alla FINMA, entro nove mesi dall’ultima chiusura
 
 dei conti approvata, gli onorari realizzati per l’audit.
@@ -826,37 +863,17 @@ Abrogazione e modifica del diritto vigente
 
 1 Sono abrogate:
 
-31
-32
-33
-34
-
-12
-
 a.
 
-l’ordinanza del 2 dicembre 199633 sulla riscossione di tasse e emolumenti da
+l’ordinanza del 2 dicembre 199637 sulla riscossione di tasse e emolumenti da
 parte della Commissione federale delle banche;
 
 b.
 
-l’ordinanza del 26 ottobre 200534 sulla tassa di sorveglianza e sugli emolumenti dell’Autorità di controllo per la lotta contro il riciclaggio di denaro.
+l’ordinanza del 26 ottobre 200538 sulla tassa di sorveglianza e sugli emolumenti dell’Autorità di controllo per la lotta contro il riciclaggio di denaro.
 
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-Nuovo testo giusta il n. I dell'O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1559).
-[RU 1997 38, 2003 3701, 2006 4307 all. 7 n. 3 5343]
-[RU 2005 5047]
+2 …39
 
-Ordinanza sugli emolumenti e sulle tasse della FINMA
-
-956.122
-
-2 L’OS35 è modificata come segue:
-
-Capitolo 2 del titolo nono (art. 209–214)
-Abrogato
 Art. 39
 
 Disposizione transitoria
@@ -869,9 +886,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-35
+37
+38
+39
 
-RS 961.011
+[RU 1997 38, 2003 3701, 2006 4307 all. 7 n. 3 5343]
+[RU 2005 5047]
+La modifica può essere consultata alla RU 2008 5343.
 
 13
 
@@ -879,7 +900,7 @@ RS 961.011
 
 Vigilanza dei mercati finanziari
 
-Allegato
+Allegato40
 (art. 8 cpv. 1)
 
 Tariffe quadro
@@ -894,8 +915,8 @@ Ambito delle banche e delle borse
 Decisione concernente il conferimento di
 un’autorizzazione in quanto banca, commerciante di
 valori mobiliari, borsa o organizzazione analoga alla
-borsa (art. 2 e 3 della legge dell’8 nov. 193436 sulle
-banche, LBCR; art. 3 e 10 della legge del 24 mar. 199537
+borsa (art. 2 e 3 della legge dell’8 nov. 193441 sulle
+banche, LBCR; art. 3 e 10 della legge del 24 mar. 199542
 sulle borse, LBVM)
 
 5 000–50 000
@@ -912,7 +933,7 @@ art. 10 cpv. 6 LBVM)
 1.3
 
 Decisione concernente il riconoscimento di un’agenzia di
-rating (art. 52 cpv. 1 dell’O del 26 sett. 200638 sui fondi
+rating (art. 52 cpv. 1 dell’O del 26 sett. 200643 sui fondi
 propri, OFoP)
 
 5 000–30 000
@@ -935,11 +956,10 @@ un’agenzia di rating (art. 52 cpv. 3 OFoP)
 
 1.7
 
-1.8
-
-36
-37
-38
+40
+41
+42
+43
 
 14
 
@@ -948,22 +968,17 @@ audit e il cambio della società di audit per una banca, un
 commerciante di valori mobiliari, una borsa o
 un’organizzazione analoga alla borsa (art. 25 cpv. 2
 LFINMA)
-
-3 000–30 000
-
 Decisione concernente la modifica di statuti, contratti di
 società o regolamenti di una banca, un commerciante di
 valori mobiliari, una borsa o un’organizzazione analoga
 alla borsa (art. 3 cpv. 3 LBCR; art. 3 cpv. 5 e 4 cpv. 2
 LBVM)
 
-500–10 000
-
-Decisione in relazione alla pubblicità delle partecipazioni
-secondo gli articoli 20 e 21 LBVM
-
 3 000–30 000
 
+500–10 000
+
+Aggiornato dal n. II dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5597).
 RS 952.0
 RS 954.1
 RS 952.03
@@ -974,17 +989,26 @@ Ordinanza sugli emolumenti e sulle tasse della FINMA
 
 in franchi
 
-1.9
+1.8
 
-1.10
+Decisione in relazione alla pubblicità delle partecipazioni
+secondo gli articoli 20 e 21 LBVM
+
+3 000–30 000
+
+1.9
 
 Procedura relativa all’assoggettamento forzato di persone
 fisiche o giuridiche (art. 1 LBCR e art. 2, 3 e 10 LBVM
 in comb. disp. con art. 37 cpv. 3 LFINMA)
+
+10 000–30 000
+
+1.10
+
 Procedura in relazione alla cessazione volontaria
 dell’attività dell’azienda (art. 37 LFINMA)
 
-10 000–30 000
 2 000– 5 000
 
 2
@@ -997,7 +1021,7 @@ Decisione concernente il conferimento di
 un’autorizzazione in quanto direzione di fondo, SICAV,
 società in accomandita per investimenti collettivi di
 capitale, SICAF, gerente patrimoniale o banca depositaria
-(art. 13 LICol39)
+(art. 13 LICol44)
 
 3 000–30 000
 
@@ -1047,7 +1071,7 @@ collettivi di capitale aperti o chiusi (art. 16 e 27 LICol)
 
 2.5
 
-39
+44
 
 RS 951.31
 
@@ -1129,9 +1153,10 @@ Ambito delle imprese di assicurazione
 
 3.1
 
-Decisione concernente il conferimento
-dell’autorizzazione ad avviare l’attività assicurativa (art. 3
-cpv. 1 e art. 4 LSA40)
+Decisione concernente il rilascio dell’autorizzazione ad
+avviare l’attività assicurativa (art. 3 cpv. 1 e art. 4 LSA)
+
+5 000‒50 000
 
 3.2
 
@@ -1139,13 +1164,39 @@ Decisione concernente il conferimento
 dell’autorizzazione a esercitare l’attività in un ulteriore
 ramo assicurativo (art. 3 cpv. 1 e art. 4 LSA)
 
+2 000–10 000
+
 3.3
 
-Decisione concernente l’approvazione di tariffe e
-condizioni generali d’assicurazione (art. 4 cpv. 2 lett. r
-LSA)
+Decisione concernente l’approvazione di tariffe e condizioni generali d’assicurazione (art. 4 cpv. 2 lett. r LSA)
 
-1 000–10 000
+1 000‒12 000
+
+3.3a
+
+Decisione concernente l’approvazione di valori di liquidazione nell’assicurazione sulla vita al di fuori della
+previdenza professionale, per valore di liquidazione
+(art. 91 cpv. 2 della L del 2 apr. 190845 sul contratto
+d'assicurazione, LCA e art. 127 OS)
+
+500‒5 000
+
+45
+
+16
+
+RS 221 229.1
+
+Ordinanza sugli emolumenti e sulle tasse della FINMA
+
+956.122
+
+in franchi
+
+3.3b
+
+Decisione concernente l’approvazione di valori di liquidazione nella previdenza professionale (art. 91 cpv. 2
+LCA e art. 127 OS)
 
 3.4
 
@@ -1155,38 +1206,26 @@ con tali transazioni (art. 3 cpv. 2, 4 cpv. 2, 21 e 62 LSA)
 
 5 000–50 000
 
-40
-
-16
-
-RS 961.01
-
-5 000–40 000
-2 000–10 000
-
-Ordinanza sugli emolumenti e sulle tasse della FINMA
-
-956.122
-
-in franchi
-
 3.5
 
 Decisioni concernenti altre modifiche del piano
 d’esercizio e modifiche nell’attività e nell’organizzazione
 dell’azienda (art. 4 cpv. 2, 11 cpv. 2 e 27 cpv. 2 LSA;
-art. 11 cpv. 1, 13 cpv. 2, 19 cpv. 2 e 99 cpv. 2 OS41)
+art. 11 cpv. 1, 13 cpv. 2, 19 cpv. 2 e 99 cpv. 2 OS46)
+
+500–12 500
 
 3.6
 
 Decisioni in relazione al patrimonio vincolato e alle
-disposizioni sugli investimenti (art. 70-95 OS)
+disposizioni sugli investimenti (art. 70–95 OS)
 
 3.7
 
-Controlli in loco, ispezioni (art. 47 cpv. 1 LSA)
+Controlli in loco e ispezioni su ordine delle imprese di
+assicurazione (art. 47 cpv. 1 LSA)
 
-5 000–50 000
+5 000‒50 000
 
 3.8
 
@@ -1203,6 +1242,10 @@ dell’attività dell’azienda (art. 60 LSA)
 
 3.10
 
+1 000‒12 000
+
+500–12 500
+
 Procedura relativa all’assoggettamento forzato di persone
 fisiche o giuridiche (imprese di assicurazione, gruppi,
 conglomerati; art. 2 LSA in comb. disp. con art. 37
@@ -1214,18 +1257,16 @@ cpv. 3 LFINMA)
 
 Attestazioni di solvibilità e altre attestazioni (art. 1 LSA)
 
-1 000
+300‒1 000
 
 3.12
 
 Mandati di esami agli uffici di revisione e a terzi (art. 29
 cpv. 3 e 46 cpv. 2 LSA)
 
-500– 5 000
-
 3.13
 
-Verifica dei rapporti annuali (art. 25 LSA)
+Verifiche speciali dei rapporti annuali (art. 25 LSA)
 
 4
 
@@ -1241,59 +1282,33 @@ persona fisica (art. 43 cpv. 1 LSA)
 Iscrizione nel registro degli intermediari assicurativi, per
 persona giuridica (art. 43 cpv. 1 LSA)
 
-500–12 500
-500–12 500
-
-5 000–10 000
-
-300
 200–
-
-300
 
 4.3
 
 Intervento in caso di attività d’intermediazione proibite
-(art. 41 e 51 cpv. 2 lett. g LSA; acc. del 19 dic. 199642
+(art. 41 e 51 cpv. 2 lett. g LSA; Acc. del 19 dic. 199647
 con il Liechtenstein concernente l’assicurazione diretta)
+
+500–10 000
 
 4.4
 
+46
+47
+
 Controlli in loco, ispezioni (art. 47 cpv. 1 LSA)
 
-5
+500– 5 000
+1 000‒10 000
 
-Ambito degli organismi di autodisciplina
+300
+300
 
-5.1
-
-Procedura di riconoscimento (art. 18 cpv. 1 lett. a e
-art. 24 ss. LRD43)
-
-9 000–20 000
-
-5.2
-
-Mutazioni (art. 24 cpv. 1 lett. a e c, e art. 24 s. LRD)
-
-200–10 000
-
-5.3
-
-Revisioni (art. 18 cpv. 1 lett. b e cpv. 2 LRD)
-
-41
-42
-43
-
-500–10 000
 2 000–30 000
-
-3 000–20 000
 
 RS 961.011
 RS 0.961.514
-RS 955.0
 
 17
 
@@ -1303,10 +1318,28 @@ Vigilanza dei mercati finanziari
 
 in franchi
 
-5.4
+5
 
-5.5
-6
+Ambito degli organismi di autodisciplina
+
+5.1
+
+Procedura di riconoscimento (art. 18 cpv. 1 lett. a e
+art. 24 ss. LRD48)
+
+9 000–20 000
+
+5.2
+
+Mutazioni (art. 24 cpv. 1 lett. a e c, e art. 24 s. LRD)
+
+5.3
+
+Revisioni (art. 18 cpv. 1 lett. b e cpv. 2 LRD)
+
+200–10 000
+
+5.4
 
 Provvedimenti, compresa la revoca del riconoscimento
 (art. 18 cpv. 1 lett. a e 20 LRD, nonché art. 31 e 37
@@ -1314,10 +1347,14 @@ LFINMA)
 
 150–20 000
 
+5.5
+
 Procedura in relazione alla cessazione volontaria
 dell’attività dell’azienda (art. 37 LFINMA)
 
 500– 5 000
+
+6
 
 Ambito degli intermediari finanziari direttamente
 sottoposti
@@ -1341,18 +1378,22 @@ liquidazione (art. 20 LRD, nonché art. 31 e 37 LFINMA)
 
 200–20 000
 
+6.4
+
 Procedura in relazione alla cessazione volontaria
 dell’attività dell’azienda (art. 37 LFINMA)
 
 100– 1 000
+
+6.5
 
 Procedura relativa all’assoggettamento forzato di persone
 fisiche o giuridiche e alla liquidazione (art. 2 cpv. 3 LRD)
 
 100–30 000
 
-6.4
-6.5
+3 000–20 000
+
 7
 
 Ambito delle società di audit
@@ -1364,8 +1405,6 @@ LFINMA)
 
 10 000–50 000
 
-7.2
-
 Abilitazione di una società di audit per la verifica dei
 gerenti patrimoniali di investimenti collettivi di capitale e
 dei rappresentanti di investimenti collettivi di capitale
@@ -1373,12 +1412,17 @@ esteri (art. 26 cpv. 1 LFINMA)
 
 2 000–20 000
 
+7.2
+
 7.3
+7.4
 
 Abilitazione di una società di audit per la verifica secondo
 l’articolo 19b LRD
 
-7.4
+200–
+
+800
 
 Decisione concernente la revoca dell’abilitazione in
 quanto società di audit (art. 37 LFINMA)
@@ -1393,37 +1437,39 @@ quanto società di audit secondo l’articolo 19b LRD
 
 800–10 000
 
+7.6
+
 Abilitazione degli auditor responsabili (art. 26 cpv. 2
 LFINMA)
 
 1 000–10 000
 
-7.6
-7.7
-
-7.8
+48
 
 18
 
-Abilitazione degli auditor responsabili per la verifica dei
-gerenti patrimoniali di investimenti collettivi di capitale e
-dei rappresentanti di investimenti collettivi di capitale
-esteri (art. 26 cpv. 2 LFINMA)
-Decisione concernente la revoca dell’abilitazione in
-quanto auditor responsabile (art. 26 cpv. 2 LFINMA)
-
-200–
-
-800
-
-500– 5 000
-1 000–20 000
+RS 955.0
 
 Ordinanza sugli emolumenti e sulle tasse della FINMA
 
 956.122
 
 in franchi
+
+7.7
+
+Abilitazione degli auditor responsabili per la verifica dei
+gerenti patrimoniali di investimenti collettivi di capitale e
+dei rappresentanti di investimenti collettivi di capitale
+esteri (art. 26 cpv. 2 LFINMA)
+
+7.8
+
+Decisione concernente la revoca dell’abilitazione in
+quanto auditor responsabile (art. 26 cpv. 2 LFINMA)
+
+500– 5 000
+1 000–20 000
 
 8
 
