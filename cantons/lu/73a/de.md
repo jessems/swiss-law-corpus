@@ -3,132 +3,16 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60005/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-73a
-
-Titel
-
-Besoldungsverordnung für das Staatspersonal
-
-Abkürzung
-
-BVO, BVOS
-
-Datum
-
-24. September 2002
-
-Inkrafttreten
-
-1. Januar 2003
-
-Fundstelle
-
-G 2002 379
-
-Änderungen
-
-Tabelle (36KB)
-
-Rechtstext
-
-HTML
-
-PDF (156KB)
-
-Anhang 1 (1389KB)
-Anhang 2 (34KB)
-Anhang 3 (36KB)
-Anhang 4 (13KB)
-Anhang 5 (26KB)
-Anhang 6 (15KB)
-
-Hinweise
-
-Erlass ändert per 1. Januar 2011
-
-Tabelle der Änderungen der Besoldungsverordnung für das Staatspersonal vom 24. September 2002
-(G 2002 379)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-3.
-4.
-5.
-6.
-
-Änderung
-Änderung
-Änderung
-Änderung
-Änderung
-Änderung
-
-2. 9. 03
-5. 7. 05
-22. 11. 05
-11. 4. 06
-1. 12. 06
-14. 10. 08
-
-—
-—
-—
-—
-—
-—
-
-G 2003 295
-G 2005 221
-G 2005 415
-G 2006 91
-G 2006 377
-G 2008 375
-
-Anhang 2
-Anhang 5
-§8
-§1
-§ 35
-§§ 15, 32, Anhang 3
-
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-
-SRL Nr. 73a
+Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
-vom 24. September 2002*
+vom 24. September 2002* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absatz 4, 27, 32, 33, 34, 35 Absatz 1, 37 Absatz 2, 38, 41, 42 Absatz 4 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 20011 und § 3 der Besoldungsordnung für das Staatspersonal vom 24. Juni 2002 2,
@@ -142,19 +26,18 @@ Geltungsbereich
 Diese Verordnung gilt für die Angestellten des Kantons und seiner öffentlichrechtlichen rechtsfähigen Anstalten und Körperschaften sowie für die Angestellten der
 übrigen Gemeinwesen, soweit das Personalgesetz angewendet wird. Sie gilt nicht für die
 Lehrpersonen und die Fachpersonen der schulischen Dienste der öffentlichen Schulen
-des Kantons und der Gemeinden.3
+des Kantons und der Gemeinden. 3
 1
 
 2
+
 Besondere rechtsetzende Bestimmungen des Kantons und der übrigen Gemeinwesen
 bleiben vorbehalten.
 
 §2
-
 Anpassung der Löhne zur Erhaltung der Kaufkraft
-
 1 Der Regierungsrat beschliesst gemäss § 32 Absatz 5 des Personalgesetzes über die allgemeine Anpassung der Löhne zur Erhaltung der Kaufkraft mit Wirkung auf den
-* G 2002 379
+* G 2002 379; Abkürzung BVO
 1
 G 2002 305 (SRL Nr. 51). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 2
@@ -178,11 +61,10 @@ Die zuständige Behörde legt die Lohnanpassung in der Regel auf den 1. Januar f
 §3
 
 Abrechnungen
-
-1
-
 Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens sechs
 Monate nach der Aufwendung einzureichen. § 17 der Personalverordnung4 bleibt vorbehalten.
+1
+
 2
 Die vorgesetzte Person prüft die Abrechnungen und leitet sie mit ihrem Antrag an die
 zuständige Behörde weiter.
@@ -190,7 +72,6 @@ zuständige Behörde weiter.
 §4
 
 Zahlungen
-
 Die Zahlungen durch das Gemeinwesen erfolgen bargeldlos, nachschüssig und auf folgende Zeitpunkte:
 a. Besoldungen und Sozialzulagen, für die keine Abrechnungspflicht besteht: spätestens auf den 25. jedes Monats,
 b. Vergütungen, für die keine Abrechnungspflicht besteht: spätestens auf den 25. des
@@ -229,10 +110,9 @@ II. Besoldungen
 §6
 
 Zuordnung der beruflichen Tätigkeiten
-
+Die beruflichen Tätigkeiten der Funktionsgruppen II und III werden durch die zuständige Behörde gemäss den in Anhang 1 zu dieser Verordnung enthaltenen Funktionsumschreibungen einer Funktion zugeordnet.
 1
 
-Die beruflichen Tätigkeiten der Funktionsgruppen II und III werden durch die zuständige Behörde gemäss den in Anhang 1 zu dieser Verordnung enthaltenen Funktionsumschreibungen einer Funktion zugeordnet.
 2
 
 Jede Funktion ist einer der 18 Lohnklassen zugeordnet.
@@ -241,7 +121,9 @@ Jede Funktion ist einer der 18 Lohnklassen zugeordnet.
 
 Die Funktionen der Funktionsgruppen II und III sind nach den folgenden fünf Hauptkriterien bewertet: Fachkompetenz, Selbstkompetenz, Sozialkompetenz, Führungs- und
 Beratungskompetenz, Beanspruchungen und Arbeitsbedingungen.
+
 4
+
 Anhang 2 zu dieser Verordnung nennt die beruflichen Tätigkeiten der Funktionsgruppe
 I und enthält die Kriterien für die Einreihung im Einzelfall. Berufliche Tätigkeiten der
 Funktionsgruppe I, die Gruppen von Angestellten betreffen, deren Wahl durch ein gesetzgebendes Organ erfolgt, sind einer bestimmten Lohnklasse zugeordnet.
@@ -250,17 +132,17 @@ Funktionsgruppe I, die Gruppen von Angestellten betreffen, deren Wahl durch ein 
 Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung nicht einer Lohnklasse zugeordnet
 ist.
 6
+
 Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch
-in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal5 erlässt Weisungen dazu.
+in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal 5 erlässt Weisungen dazu.
 
 §7
 
 Lohnband
-
-1
-
 Die Löhne innerhalb einer Lohnklasse werden im Rahmen der verfügbaren Mittel in
 einem Lohnband, ausgehend von einem mittleren Verlauf, leistungs- und erfahrungsabhängig gesteuert.
+1
+
 2
 Die Steigung des Lohnbandes bis maximal 22,5 Prozent ist abhängig von der Zunahme
 der nutzbaren Erfahrung. Die leistungsabhängige Abweichung vom mittleren Verlauf
@@ -273,16 +155,17 @@ Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft s
 
 4
 
+Nr. 73a
+
 §8
 
-Nr. 73a
 Lohnfestlegung
-
-1
-
 Die zuständige Behörde legt bei der Begründung der Anstellung oder bei einer Funktionsänderung innerhalb der der Funktion zugeordneten Lohnklasse einen Lohn fest. Dieser richtet sich nach der Bewertung der für die Funktion nutzbaren Erfahrung aus bisherigen Tätigkeiten einerseits und der Leistungserwartung andererseits. Der interne
 Quervergleich und die Lage auf dem Arbeitsmarkt können ergänzend mitberücksichtigt
 werden.
+
+1
+
 2
 
 Die berufliche und ausserberufliche Erfahrung wird für die Festlegung des Lohns angemessen berücksichtigt, soweit sie für die Funktion von Bedeutung ist. Berücksichtigt
@@ -290,31 +173,29 @@ werden insbesondere:
 a. berufliche Erfahrung aus gleicher oder ähnlicher Funktion,
 b. frühere berufliche Erfahrung bei Wiedereinstieg in den Beruf,
 c. ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenarbeit.
+
 3
+
 Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht
-werden.6
+werden. 6
 
 §9
 
 Überprüfung der Lohnfestlegung
-
 Spätestens nach zwölf Monaten ist die Lohnfestlegung gemäss § 8 nach Durchführung
 eines Beurteilungs- und Fördergesprächs zu überprüfen und allenfalls anzupassen.
 
 § 10
-
 Beurteilungswerte
 Im Rahmen des Beurteilungs- und Fördergesprächs werden die Entwicklung der persönlichen Leistung, die Zielerreichung und das Verhalten bewertet. Das Gesamtergebnis
 wird in einem der Werte festgehalten, welche in Weisungen der obersten Verwaltungsbehörde eines Gemeinwesens festgelegt sind.
-
 § 11
 
 Lohnveränderung
-
-1
-
 Die zuständige Behörde legt unter Berücksichtigung des Beurteilungswertes und der
 für die Lohnfestlegung massgebenden Kriterien nach den jährlichen Vorgaben des Regierungsrates die Lohnveränderung fest und teilt diese der oder dem Angestellten mit.
+1
+
 2
 Bei Angestellten, die von einem gesetzgebenden Organ gewählt werden und für welche
 keine Beurteilungen vorgenommen werden, setzt die zuständige Behörde die Lohnveränderung innerhalb der Lohnklasse nach der Entwicklung der nutzbaren Erfahrung fest.
@@ -325,16 +206,16 @@ Fassung gemäss Änderung vom 22. November 2005, in Kraft seit dem 1. Januar 200
 
 Nr. 73a
 
+5
+
 § 12
 
-5
 Überprüfung der Lohnveränderung
-
-1
-
 Angestellte, die mit der mitgeteilten Lohnveränderung gemäss § 11 Absatz 1 nicht einverstanden sind, können innert 20 Tagen seit der Mitteilung mit schriftlichem Gesuch
 ein Gespräch bei der zuständigen Behörde verlangen. Im Gespräch hat die zuständige
 Behörde die Gründe für die Lohnveränderung darzulegen.
+1
+
 2
 Der oder die Angestellte kann, sofern das Gespräch nicht zu einer Einigung führt, die
 schriftliche Ausfertigung des Entscheides verlangen.
@@ -352,27 +233,25 @@ ihren eigentlichen Aufgabenbereichen bestimmt.
 
 Die Funktionszulage wird in der Regel auf höchstens zwei Jahre befristet. Sie kann erneut zugesprochen werden.
 4
+
 Anhang 5 zu dieser Verordnung regelt die Funktionszulagen, die unabhängig von der
 Person und vom eigentlichen Aufgabenbereich der Angestellten für die Ausübung besonderer Funktionen zugesprochen werden.
 
 § 14
 
 Allgemeine Lohnkorrektur
-
 Der Regierungsrat kann aufgrund der Arbeitsmarktlage für bestimmte Gruppen von Angestellten allgemeine Lohnkorrekturen festlegen.
 
 III. Sozialzulagen
 § 157
 
 Besondere Sozialzulage
-
-1
-
 Die Angestellten haben Anspruch auf eine besondere Sozialzulage in der Höhe von
 250 Franken pro Monat, sofern sie einen Anspruch auf mindestens eine Kinder- oder
 Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom 24. März
 20068 (FamZG) haben. Die besondere Sozialzulage wird auch ausgerichtet, wenn die
 oder der Angestellte das minimale jährliche Erwerbseinkommen gemäss Artikel 13 Absatz 3 FamZG nicht erzielt.
+1
 
 7
 8
@@ -391,12 +270,14 @@ für die Ausrichtung von Familienzulagen sinngemäss.
 
 Die besondere Sozialzulage wird anteilsmässig zum festgelegten Arbeitspensum ausgerichtet, wenn die Angestellten Teilzeitarbeit leisten oder wenn sie teilweise besoldet beurlaubt sind. Entspricht die Teilzeitarbeit mindestens einer hauptamtlichen Tätigkeit,
 kann die zuständige Behörde auf Antrag der oder des Angestellten in begründeten Ausnahmefällen die volle Zulage ausrichten. Ist die oder der Angestellte unbesoldet beurlaubt, wird keine Zulage ausgerichtet.
+
 4
 
 Haben zwei Angestellte des Kantons für das gleiche oder die gleichen Kinder Anspruch auf die besondere Sozialzulage, werden ihre Ansprüche so weit gekürzt, als diese
 zusammen den Betrag von 250 Franken pro Monat übersteigen. Die Kürzung der beiden
 Ansprüche erfolgt im Verhältnis der Beschäftigungsgrade der beiden Angestellten.
 5
+
 Die Angestellten haben der zuständigen Behörde alle Tatsachen zu melden, die ihren
 Anspruch auf die besondere Sozialzulage beeinflussen.
 
@@ -404,38 +285,37 @@ IV. Vergütungen
 § 16
 
 Allgemeines
+Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie Pikettdienst werden grundsätzlich aufgrund der erbrachten, abgerechneten Leistung ausgerichtet.
 
 1
 
-Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie Pikettdienst werden grundsätzlich aufgrund der erbrachten, abgerechneten Leistung ausgerichtet.
 2
 
 Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen zusprechen.
 3
+
 Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die
 Stellungnahme der Dienststelle Personal einzuholen.
 
 § 17
 
 Vergütung für Überstunden
-
-1
-
 Die Vergütung für eine Überstunde gemäss § 17 der Personalverordnung errechnet sich
 aus der auf eine Stunde umgerechneten Besoldung und einem Zuschlag von 25 Prozent.
+1
+
 2
 
 Vergütungen für Überstunden sind nicht kumulierbar mit den Zeitgutschriften für
 Nachtarbeit.
 
 § 18
-1
 
 Vergütungen für Nacht- und Sonntagsarbeit
-
 Nachtarbeit ist die Arbeit, welche zwischen 20.00 Uhr und 6.00 Uhr geleistet wird.
 Sonntagsarbeit ist die Arbeit, welche an Sonntagen und den arbeitsfreien Tagen gemäss
 § 18 Absatz 1b der Personalverordnung geleistet wird.
+1
 
 Nr. 73a
 
@@ -459,11 +339,9 @@ Zur Sicherstellung des Dienstbetriebs können Zeitgutschriften mit 16,667 Prozen
 § 19
 
 Vergütungen für Pikettdienst
-
-1
-
 Pikettdienst im Sinn von Erreichbarkeit, welche nur gelegentlich zu einem effektiven
 Arbeitseinsatz führt, wird pro Stunde mit 3 Franken vergütet.
+1
 
 2
 
@@ -474,7 +352,6 @@ wird pro Stunde mit 6 Franken vergütet.
 
 Pikettdienst am Arbeitsplatz, welcher einen sofortigen Einsatz ermöglicht, wird pro
 Stunde mit 10 Franken vergütet.
-
 4
 
 Erfolgt ein Arbeitseinsatz, werden während der entsprechenden Zeit anstelle der Vergütung für den Pikettdienst die Vergütungen für Nacht- und Sonntagsarbeit sowie allenfalls für Überstunden ausgerichtet. Für Arbeitseinsätze wird die effektive Arbeitszeit,
@@ -495,9 +372,7 @@ kann das zuständige Departement, die Staatskanzlei oder das zuständige oberste
 den Angestellten eine Vergütung von maximal 2000 Franken zusprechen.
 
 § 21
-
 Vergütung für besondere Arbeitsleistungen und Kommissionstätigkeit
-
 Die Vergütungen für besondere Arbeitsleistungen und Kommissionstätigkeit werden in
 den Anhängen 4 und 6 zu dieser Verordnung geregelt.
 
@@ -509,20 +384,21 @@ V. Spesenersatz
 § 22
 
 Allgemeines
-
-1
-
 Die Angestellten haben nach Massgabe der nachfolgenden Bestimmungen Anspruch
 auf Ersatz der Spesen, die sie zur Erfüllung ihrer Dienstpflicht notwendigerweise tätigen
 müssen. Die Spesen werden grundsätzlich aufgrund der tatsächlichen, abgerechneten
 Auslagen vergütet.
+1
+
 2
 
 Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch
 Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme der
 Dienststelle Personal einzuholen.
 3
+
 Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
+
 4
 
 Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die Dienststelle Personal erlässt dazu eine Wegleitung.
@@ -530,16 +406,16 @@ Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in be
 § 23
 
 Ersatz der Kosten für die öffentlichen Verkehrsmittel
-
+Müssen Angestellte eine Dienstreise unternehmen, werden ihnen in der Regel die Kosten für die Reise mit dem öffentlichen Verkehrsmittel ersetzt.
 1
 
-Müssen Angestellte eine Dienstreise unternehmen, werden ihnen in der Regel die Kosten für die Reise mit dem öffentlichen Verkehrsmittel ersetzt.
 2
 
 Die Kosten der ersten Klasse werden ersetzt, wenn die Fahrt mit dem öffentlichen Verkehrsmittel länger als 30 Minuten dauert. Andernfalls werden die Kosten der zweiten
 Klasse ersetzt. Angestellte, die aufgrund eines speziellen Weiterbildungsvertrages an einen Ausbildungsort reisen, sowie Auszubildende und Praktikantinnen und Praktikanten
 erhalten die Kosten der zweiten Klasse ersetzt.
 3
+
 Angestellten, die regelmässig Dienstreisen unternehmen, werden die Kosten für ein
 Halbtaxabonnement und die verbilligten Fahrkarten ersetzt.
 
@@ -558,8 +434,8 @@ Auto
 Fr. –.65/km
 Motorräder bis 125 cm3
 Fr. –.30/km
-Fr. –.35/km
 Motorräder mit mehr als 125 cm3
+Fr. –.35/km
 Mofas
 Fr. –.25/km
 Velos
@@ -583,23 +459,20 @@ Parkkosten eine pauschale Entschädigung zusprechen.
 § 25
 
 Ersatz der Kosten für auswärtige Verpflegung
-
-1
-
 Auslagen für Mahlzeiten (Mittagessen, Abendessen) ausserhalb des Arbeits- oder
 Wohnortes werden mit je maximal 24 Franken ersetzt.
+1
+
 2
+
 Die zuständige Behörde verfügt den Ersatz der belegten höheren Auslagen, wenn die
 Angestellten glaubhaft machen, dass sie sich am Ort, wo sie sich aufhalten mussten,
 zum Ansatz gemäss Absatz 1 nicht verpflegen konnten.
 
 § 26
-
 Ersatz der Kosten für auswärtige Übernachtung
-
 Müssen die Angestellten aus dienstlichen Gründen ausserhalb ihres Wohnortes übernachten, werden ihnen die Kosten für die auswärtige Übernachtung im Rahmen einer
 Mittelklasseunterkunft ersetzt. Legen sie keinen Beleg vor, erhalten sie für die Übernachtung (inkl. Frühstück) eine Pauschale von 60 Franken pro Übernachtung.
-
 § 27
 
 Kleiderentschädigung
@@ -617,10 +490,9 @@ Stellt das Gemeinwesen den Angestellten die benötigten Arbeitsräume nicht zur 
 § 29
 
 Büroentschädigung
-
+Die Angestellten haben Anspruch auf eine Büroentschädigung von 200 bis 2000 Franken pro Jahr, wenn ihnen keine zusätzlichen Kosten entstehen, obschon das Gemeinwesen für die Erfüllung der Dienstpflichten keinen Arbeitsraum zur Verfügung stellt.
 1
 
-Die Angestellten haben Anspruch auf eine Büroentschädigung von 200 bis 2000 Franken pro Jahr, wenn ihnen keine zusätzlichen Kosten entstehen, obschon das Gemeinwesen für die Erfüllung der Dienstpflichten keinen Arbeitsraum zur Verfügung stellt.
 2
 
 Bei der Festsetzung der Höhe der Büroentschädigung sind insbesondere zu berücksichtigen:
@@ -645,12 +517,11 @@ Kanzleientschädigung besteht.
 § 30
 
 Kanzleientschädigung
-
-1
-
 Die Angestellten haben Anspruch auf eine angemessene Kanzleientschädigung, wenn
 ihnen notwendigerweise Kosten dadurch entstehen, dass ihnen das Gemeinwesen keinen
 Arbeitsraum zur Verfügung stellt.
+1
+
 2
 
 Bei der Festsetzung der Höhe der Kanzleientschädigung ist der auf die Erfüllung der
@@ -678,8 +549,7 @@ VI. Bewertung und Verrechnung von Naturalleistungen
 § 31
 
 Mietwert der Dienstwohnung
-
-Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien9 den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den
+Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien 9 den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den
 Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
 
 VII. Verschiedenes
@@ -700,13 +570,14 @@ In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Err
 3
 
 Die Ausrichtung einer Abfindung ist ausgeschlossen, wenn der oder dem wegen dauernder Arbeitsunfähigkeit entlassenen Angestellten keine Entschädigung gemäss § 24
-der Personalverordnung ausgerichtet wird.10
+der Personalverordnung ausgerichtet wird. 10
 
 § 33
 
 Dienstaltersgeschenk
+
 Stellt die zuständige Behörde fest, dass der Bezug des Dienstaltersgeschenks nicht in
-Form von Urlaub möglich ist, ist 1K48 der Jahresbesoldung pro fünf Tage Dauer eines
+Form von Urlaub möglich ist, ist 1⁄48 der Jahresbesoldung pro fünf Tage Dauer eines
 Dienstaltersgeschenks auszurichten.
 
 § 34
@@ -714,7 +585,6 @@ Dienstaltersgeschenks auszurichten.
 Dienstjahre
 Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu
 diesem Zeitpunkt gültigen Recht berechnet.
-
 9
 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007
@@ -724,48 +594,44 @@ Eingefügt durch Änderung vom 14. Oktober 2008, in Kraft seit dem 1. Januar 200
 
 12
 
+Nr. 73a
+
 § 35
 
-Nr. 73a
 Leistungen im Todesfall
-
-1
-
 Stirbt eine Angestellte oder ein Angestellter, wird die Besoldung mit den Sozialzulagen
 für den Sterbemonat, mindestens aber 5000 Franken ausgerichtet. Bei Angestellten im
 Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
+1
+
 2
 
 Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen
 dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist
-die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten.11
+die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. 11
 
 § 36
 
 Bezug der Sozialversicherungsprämien
-
 Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit
 sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht
 geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Regierungsrat bestimmt jährlich den Anteil.
 
 § 37
-
 Prämien für die Nichtberufsunfallversicherung
-
 Die Prämien für die Nichtberufsunfallversicherung werden von den Angestellten getragen. Werden dem Gemeinwesen verschiedene Prämiensätze belastet, wird für die Lehrpersonen der Volksschule einerseits sowie für das Staatspersonal und die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste andererseits je ein einheitlicher
 Prämiensatz festgelegt.
-
 § 38
 
 Abtretung und Verpfändung von Besoldungsforderungen
-
-1
-
 Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die
 oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden,
 als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am
 Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 11. April 188912 unpfändbaren Betrag fest.
+
+1
+
 2
 
 Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung
@@ -785,10 +651,10 @@ VIII. Schlussbestimmungen
 § 39
 
 Festsetzung der Besoldung per 1. Januar 2003
+Der nach bisherigem Recht per 1. Januar 2003 festgelegte Lohn ist der Lohn nach neuem Recht.
 
 1
 
-Der nach bisherigem Recht per 1. Januar 2003 festgelegte Lohn ist der Lohn nach neuem Recht.
 2
 Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse gemäss dieser Verordnung und der Besoldungsordnung wird den Angestellten bis 30. Juni
 2003 schriftlich mitgeteilt.
@@ -796,8 +662,7 @@ Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse 
 § 40
 
 Aufhebung eines Erlasses
-
-Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 198913 wird aufgehoben.
+Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989 13 wird aufgehoben.
 
 § 41
 
@@ -937,9 +802,12 @@ Leitung Teilbereich Polizei
 90
 92
 
-I/(II)
-I
+16
 
+Funktionsraster: allealle
+Funktionskategorien
+Funktionsraster:
+Funktionskategorien
 FG
 III
 III
@@ -974,11 +842,6 @@ II
 II
 II
 II
-
-Führungsfunktionen mit spezialisierter Fachbearbeitung
-Führungsfunktionen mit mehreren Fachbereichen
-
-FG I
 
 Funktion
 Assistenzfunktionen Hauswirtschaft und Restauration
@@ -1015,39 +878,18 @@ Spezialisierte Fachbearbeitung
 Leitung Fachbereich
 Leitung spezialisierter Fachbereich
 
+Klassen
+1-4
+1-4
+2-4
+2-5
+4-5
+
 1
 
 2
 
 3
-
-Legende
-FG
-Funktionsgruppe
-
-13-16
-15-18
-
-8-10
-8-10
-8-10
-8-10
-8-10
-8-10
-8-10
-8-10
-10-13
-10-13
-10-13
-13-16
-
-6-8
-7-10
-7-10
-7-10
-7-10
-8-10
-8-10
 
 4-7
 4-7
@@ -1058,18 +900,39 @@ Funktionsgruppe
 5-8
 5-8
 5-8
+6-8
+7-10
+7-10
+7-10
+7-10
+8-10
+8-10
+8-10
+8-10
+8-10
+8-10
+8-10
+8-10
+8-10
+8-10
+10-13
+10-13
+10-13
+13-16
 
-Klassen
-1-4
-1-4
-2-4
-2-5
-4-5
+FG I
+I/(II)
+I
 
-Funktionsraster: allealle
-Funktionskategorien
-Funktionsraster:
-Funktionskategorien
+Führungsfunktionen mit spezialisierter Fachbearbeitung
+Führungsfunktionen mit mehreren Fachbereichen
+
+13-16
+15-18
+Legende
+FG
+Funktionsgruppe
+
 4
 
 5
@@ -1100,67 +963,71 @@ Funktionskategorien
 
 18
 
-16
+Funktionsraster:
+Allgemeine
+und Führungsfunktionen
+Funktionsraster: a. a.
+Allgemeine
+und Führungsfunktionen
+FG
+
+Funktion
+
+Klassen
+
+III
+
+Büroassistenz
+
+2-5
+
+III
 
 Sachbearbeitung
 
+5-8
+
+III
+
 Fachbearbeitung
+
+8-10
+
+II
 
 Spezialisierte Fachbearbeitung
 
+10-13
+
+III
+
 Leitung Sachbereich
+
+7-10
+
+II
 
 Leitung Fachbereich
 
+10-13
+
+II
+
 Leitung spezialisierter Fachbereich
 
-III
+13-16
 
-III
+I/(II)
 
-II
+Führungsfunktionen mit spezialisierter Fachbearbeitung
 
-III
-
-II
-
-II
+13-16
 
 I
 
 Führungsfunktionen mit mehreren Fachbereichen
 
-Führungsfunktionen mit spezialisierter Fachbearbeitung
-
-Büroassistenz
-
-III
-
-I/(II)
-
-Funktion
-
-FG
-
 15-18
-
-13-16
-
-13-16
-
-10-13
-
-7-10
-
-10-13
-
-8-10
-
-5-8
-
-2-5
-
-Klassen
 
 1
 
@@ -1168,12 +1035,6 @@ Klassen
 
 3
 
-Funktionsraster:
-Allgemeine
-und Führungsfunktionen
-Funktionsraster: a. a.
-Allgemeine
-und Führungsfunktionen
 4
 
 5
@@ -1247,12 +1108,12 @@ Wie LK 2, jedoch zusätzlich:
 und Abläufe vorwiegend innerhalb
 der Abteilung
 
-–
-
 Ausbildung und Einarbeitung,
-1
 ⁄2 Jahr
 gewisse Praxiskenntnisse
+1
+
+–
 
 Besonderes:
 
@@ -1431,7 +1292,7 @@ entsprechender Beratung mit
 anspruchsvolleren und unterschiedlichen Fragestellungen
 – selbständige Erledigung anspruchsvoller Korrespondenz und/oder
 Aufgaben in Spezialbereichen
-(z.B. Rechnungswesen, Personalwesen, Informatik usw.)
+(z. B. Rechnungswesen, Personalwesen, Informatik usw.)
 – sehr anspruchsvolle Layouts von
 Dokumenten
 – Wahrnehmung umfassender organisatorischer Tätigkeiten
@@ -1563,7 +1424,7 @@ Aufgaben im Spezialbereich
 – erhebliche Führungsunterstützung
 (Assistenzfunktion) für die Leitung
 einer Abteilung oder Dienststelle
-(z.B. Controlling)
+(z. B. Controlling)
 – Führen von Verhandlungen
 – Ermessensentscheide
 – Mitarbeit bei der Erarbeitung von
@@ -1748,7 +1609,7 @@ dem Bereich der Sachbearbeitung
 und administrativer Tätigkeiten
 – Erledigung von einfacheren
 Aufgaben in Spezialbereichen
-(z.B. Rechnungswesen, Personalwesen, Informatik usw.)
+(z. B. Rechnungswesen, Personalwesen, Informatik usw.)
 
 Wie LK 7, jedoch zusätzlich:
 – Leitung eines kleinen Sachbereichs
@@ -2127,7 +1988,7 @@ Vorgabe von klar definierten Zielen:
 Tragweite
 – Erarbeitung von Expertisen
 – Mitarbeit in komplexen,
-z.T. departementsübergreifenden
+z. T. departementsübergreifenden
 Projekten
 – Leitung von komplexen Projekten
 – hohe Führungsunterstützung für die
@@ -2347,35 +2208,37 @@ Besonderes:
 
 Besonderes:
 
+FG
+
 Funktion
+
+Klassen
+
+III
 
 Betreuungsassistenz
 
+4-5
+
+III
+
 Mitarbeit Betreuung und Beratung
-
-Sozialpädagogik
-
-Sozialarbeit
-
-FG
-
-III
-
-III
-
-III
-
-III
-
-8-10
-
-8-10
 
 5-8
 
-4-5
+III
 
-Klassen
+Sozialpädagogik
+
+8-10
+
+III
+
+Sozialarbeit
+
+8-10
+
+36
 
 Funktionsraster:
 Betreuung
@@ -2418,8 +2281,6 @@ und Beratung
 17
 
 18
-
-36
 
 37
 Funktionskette Betreuungsassistenz
@@ -2858,75 +2719,74 @@ teilweise unregelmässige Arbeitszeiten
 teilweise leicht erschwerende
 Umgebungseinflüsse
 
-Funktion
-
-Pflege- und Betreuungsassistenz
-
-Pflege und Betreuung mit Fähigkeitszeugnis
-
-Pflege und Betreuung mit Diplom
-
-Spezialisierte Pflege und Betreuung
-
-Leitung eines Pflege- und Betreuungsbereichs
-
-Praktische Lehrtätigkeit in der Pflege und Betreuung
-
-Medizinische Therapie und Beratung
-
-Spezialisierte medizinische Therapie und Beratung
-
-Medizinische Technik
-
-Gruppenleitung medizinische Therapie, Technik und Beratung
-
-FG
-
-III
-
-III
-
-III
-
-III
-
-III
-
-III
-
-III
-
-III
-
-III
-
-III
-
 Funktionsraster: c. Gesundheit
 Funktionsraster:
 c. Gesundheit
+FG
 
-8-10
+Funktion
 
-5-8
+Klassen
 
-8-10
+III
 
-5-8
-
-8-10
-
-8-10
-
-8-10
-
-6-8
-
-5-6
+Pflege- und Betreuungsassistenz
 
 2-4
 
-Klassen
+III
+
+Pflege und Betreuung mit Fähigkeitszeugnis
+
+5-6
+
+III
+
+Pflege und Betreuung mit Diplom
+
+6-8
+
+III
+
+Spezialisierte Pflege und Betreuung
+
+8-10
+
+III
+
+Leitung eines Pflege- und Betreuungsbereichs
+
+8-10
+
+III
+
+Praktische Lehrtätigkeit in der Pflege und Betreuung
+
+8-10
+
+III
+
+Medizinische Therapie und Beratung
+
+5-8
+
+III
+
+Spezialisierte medizinische Therapie und Beratung
+
+8-10
+
+III
+
+Medizinische Technik
+
+5-8
+
+III
+
+Gruppenleitung medizinische Therapie, Technik und Beratung
+
+8-10
 
 1
 
@@ -3209,7 +3069,7 @@ Lohnklasse 8
 Aufgaben:
 Wie LK 7, jedoch zusätzlich:
 – Übernahme von Spezialaufgaben
-(z.B. Pflegeentwicklung, Qualitätssicherung, Praktikumsverantwortung)
+(z. B. Pflegeentwicklung, Qualitätssicherung, Praktikumsverantwortung)
 – fachliche Weisungsbefugnis
 
 Ausbildung, Praxiskenntnisse,
@@ -3980,59 +3840,67 @@ Besonderes:
 erhebliche psychische und physische
 Beanspruchung
 
+Funktionsraster: d. d.
+Infrastruktur,
+Handwerk
+und Technik
+Funktionsraster:
+Infrastruktur,
+Handwerk
+und Technik
+FG
+
 Funktion
+
+Klassen
+
+III
 
 Assistenzfunktionen Hauswirtschaft und Restauration
 
+1-4
+
+III
+
 Hauswirtschaft und Restauration
+
+4-7
+
+III
 
 Gruppenleitung Hauswirtschaft
 
+4-7
+
+III
+
 Leitung Hauswirtschaft und Küche
+
+7-10
+
+III
 
 Assistenzfunktionen Handwerk und Technik
 
+1-4
+
+III
+
 Handwerk und Technik
+
+4-7
+
+III
 
 Leitung Handwerk und Technik
 
+7-10
+
+III
+
 Technische Sachbearbeitung
 
-FG
-
-III
-
-III
-
-III
-
-III
-
-III
-
-III
-
-III
-
-III
-
 7-10
-
-7-10
-
-4-7
-
-1-4
-
-7-10
-
-4-7
-
-4-7
-
-1-4
-
-Klassen
 
 1
 
@@ -4042,14 +3910,6 @@ Klassen
 
 4
 
-Funktionsraster: d. d.
-Infrastruktur,
-Handwerk
-und Technik
-Funktionsraster:
-Infrastruktur,
-Handwerk
-und Technik
 5
 
 6
@@ -4124,15 +3984,15 @@ Wie LK 1, jedoch zusätzlich:
 ⁄2 Jahr
 – erweiterte Praxiskenntnisse
 
-–
-–
-
 Ausbildung und Einarbeitung,
-1
 ⁄4 Jahr
 gewisse Praxiskenntnisse
 gewisse Körpergewandtheit,
 Hand- und Fingerfertigkeit
+1
+
+–
+–
 
 Besonderes:
 
@@ -4488,7 +4348,7 @@ Aufgaben:
 Aufgaben:
 
 Leitung eines kleinen hauswirtschaftlichen Bereichs (kleines Heim) oder
-eines kleinen Küchenbetriebs mit ausführenden, z.T. dispositiven Aufgaben
+eines kleinen Küchenbetriebs mit ausführenden, z. T. dispositiven Aufgaben
 nach klaren Richtlinien:
 – Koordination der Versorgung und
 Einkauf für Küche, Textilpflege und
@@ -4661,13 +4521,13 @@ Wie LK 1, jedoch zusätzlich:
 ⁄2 Jahr
 – gewisse Praxiskenntnisse
 
-–
-
 Ausbildung und Einarbeitung,
-1
 ⁄4 Jahr
 erhebliche Körpergewandtheit und
 Handfertigkeit
+1
+
+–
 
 Besonderes:
 
@@ -5160,42 +5020,42 @@ Besonderes:
 
 Besonderes:
 
-Funktion
-
-Allgemeiner Polizeidienst
-
-Leitung Dienst- oder Fachgruppe Polizei
-
-Spezialisierter Polizeidienst
-
-Leitung Teilbereich Polizei
-
-FG
-
-III
-
-III
-
-III
-
-II
-
-10-13
-
-8-10
-
-8-10
-
-5-8
-
-Klassen
-
 Funktionsraster: e.e.
 Öffentliche
 Sicherheit
 Funktionsraster:
 Öffentliche
 Sicherheit
+FG
+
+Funktion
+
+Klassen
+
+III
+
+Allgemeiner Polizeidienst
+
+5-8
+
+III
+
+Leitung Dienst- oder Fachgruppe Polizei
+
+8-10
+
+III
+
+Spezialisierter Polizeidienst
+
+8-10
+
+II
+
+Leitung Teilbereich Polizei
+
+10-13
+
 1
 
 2
@@ -5745,21 +5605,23 @@ teilweise unregelmässige Arbeitszeit
 
 Anhang 2 1
 
-Einreihung der Funktionsgruppe I in die Lohnklassen
-1. Berufliche Tätigkeiten der Funktionsgruppe I (vom Regierungsrat gewählt; oberstes Kader gemäss § 2 der Besoldungsordnung für das Staatspersonal vom 23. Juni 2002 2)
-–
+Einreihung der Funktionsgruppe I in die
+Lohnklassen
+1. Berufliche Tätigkeiten der Funktionsgruppe I
+(vom Regierungsrat gewählt; oberstes Kader gemäss § 2 der
+Besoldungsordnung für das Staatspersonal vom 23. Juni 2002 2) 3
 –
 –
 –
 –
 
-Vorsteherinnen und Vorsteher von Dienststellen
+Leiterinnen und Leiter von Dienststellen
 Departementssekretärinnen und Departementssekretäre
 Rechtskonsulent oder Rechtskonsulentin des Regierungsrates
 Beauftragter oder Beauftragte für Datenschutz
-Informatikgesamtverantwortlicher oder Informatikgesamtverantwortliche
 
-2. Berufliche Tätigkeiten der Funktionsgruppe I (nicht vom Regierungsrat gewählt)
+2. Berufliche Tätigkeiten der Funktionsgruppe I
+(nicht vom Regierungsrat gewählt)4
 –
 –
 –
@@ -5770,26 +5632,43 @@ Informatikgesamtverantwortlicher oder Informatikgesamtverantwortliche
 –
 –
 –
-
+–
+–
+–
+–
+–
+–
 1
-2
 
-Staatsanwältinnen und Staatsanwälte
+Oberstaatsanwalt oder Oberstaatsanwältin
+Generalsekretärin oder Generalsekretär der Gerichte 2. Instanz
+Präsidentin oder Präsident der Gruppe erstinstanzliche Gerichte
+Stellvertretende Oberstaatsanwältinnen und Oberstaatsanwälte
+Leitende Staatsanwältinnen und Staatsanwälte
+Leitender Jugendanwalt oder leitende Jugendanwältin
+Besondere Staatsanwältinnen und Staatsanwälte
 Gerichtspräsidentinnen und Gerichtspräsidenten 1. Instanz
-Grundbuchinspektor oder Grundbuchinspektorin
+Abteilungspräsidentinnen und Abteilungspräsidenten
+der Gerichte 1. Instanz
+Leiterin oder Leiter Grundbuch
 Grundbuchverwalterinnen und Grundbuchverwalter
-Richterinnen und Richter 1. Instanz (Instruktionstätigkeit)
-Leitung Konkursamt (Konkursbeamtinnen und Konkursbeamte)
-Amtsstatthalterinnen und Amtsstatthalter
-kantonale Untersuchungsrichterinnen und Untersuchungsrichter
+Staatsanwältinnen und Staatsanwälte
 Jugendanwältinnen und Jugendanwälte
-Richterinnen und Richter 1. Instanz (Beisitzerinnen und Beisitzer)
+Richterinnen und Richter 1. Instanz
+Konkursbeamtinnen und Konkursbeamte
+Übertretungsstrafrichterinnen und Übertretungsstrafrichter
 
+LK 18
+LK 17
+LK 17
+LK 17
 LK 16
 LK 16
 LK 16
 LK 16
-LK 15
+LK 16
+LK 16
+LK 16
 LK 15
 LK 15
 LK 15
@@ -5798,6 +5677,11 @@ LK 14
 
 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 295).
 SRL Nr. 73
+Fassung gemäss Änderung vom 18. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 85).
+4
+Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+2
+3
 
 3. Bewertungskriterien für die Einreihung in Besoldungsklassen
 a. Fachkompetenz und Fachwissen:
@@ -5816,8 +5700,6 @@ d. Führungs- und Beratungskompetenz:
 – Führungskompetenz: Führungsspanne und Personalstruktur des Führungsbereichs
 – Beratungskompetenz: Beratungslevel, Schwierigkeitsgrad der Inhalte
 
-2
-
 Anhang 3
 
 Stundenlöhne gemäss § 3 der Besoldungsordnung
@@ -5826,11 +5708,8 @@ nicht in Lohnklassen eingereihten Tätigkeiten beschäftigt sind, haben Anspruch
 nachstehende Stundenlöhne:
 Finanzdepartement
 –
-
 –
-
 –
-
 –
 –
 –
@@ -5860,11 +5739,8 @@ Vizepräsident oder Vizepräsidentin der Schlichtungsstelle
 Mitglieder der Schlichtungsstelle
 
 Fr. 80.–/Stunde
-
 Fr. 60.–/Stunde
-
 Fr. 80.–/Stunde
-
 Fr. 60.–/Stunde
 Fr. 50.–/Stunde
 Fr. 45.–/Stunde
@@ -5877,61 +5753,38 @@ Fr. 60.–/Stunde
 Justiz- und Sicherheitsdepartement 1
 –
 –
-–
-–
-–
+
 1
 
-Präsident oder Präsidentin der Schlichtungsbehörde
-Vizepräsident oder Vizepräsidentin der Schlichtungsbehörde
-Mitglieder der Schlichtungsbehörde
 Präsident oder Präsidentin des Einigungsamtes
 Vizepräsident oder Vizepräsidentin und Mitglieder des
-
-Fr. 80.–/Stunde
-Fr. 70.–/Stunde
-Fr. 60.–/Stunde
-Fr. 80.–/Stunde
-Fr. 60.–/Stunde
-
-Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in
-Kraft seit dem 1. Juli 2003 (G 2003 89).
-
 Einigungsamtes
+
+Fr. 80.–/Stunde
+Fr. 60.–/Stunde
+
+Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
+
 Gesundheits- und Sozialdepartement
-–
-
-–
-
-–
-
-–
-–
-–
-
-–
-–
-
-Amtsarzt oder Amtsärztin sowie deren Stellvertretung
+– Amtsarzt oder Amtsärztin sowie deren Stellvertretung
 für das Erstellen des Jahresberichts und die Teilnahme
 an Sitzungen
-Mitglieder der Fachkommission gemäss Psychotherapeutenverordnung, die nebst der Kommissionstätigkeit
+– Mitglieder der Fachkommission gemäss Psychotherapeutenverordnung, die nebst der Kommissionstätigkeit
 nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der Sitzungen)
-Präsident oder Präsidentin und Mitglieder des Sanitätsrates, die nebst dieser Tätigkeit nicht vollamtlich und
+– Präsident oder Präsidentin und Mitglieder des Sanitätsrates, die nebst dieser Tätigkeit nicht vollamtlich und
 auch nicht in regelmässiger Teilzeitarbeit beim Staat beschäftigt sind (für besondere Arbeiten ausserhalb der
 Sitzungen)
-Amtstierarzt oder Amtstierärztin und deren Stellvertretung für amtliche Tätigkeiten und Sitzungen
-Schatzungsexperte oder Schatzungsexpertin in der Tierseuchenbekämpfung
-Bieneninspektor oder Bieneninspektorin für amtliche
+– Amtstierarzt oder Amtstierärztin und deren Stellvertretung für amtliche Tätigkeiten und Sitzungen
+– Schatzungsexperte oder Schatzungsexpertin in der Tierseuchenbekämpfung
+– Bieneninspektor oder Bieneninspektorin für amtliche
 Tätigkeiten inklusive Sitzungen mit Ausnahme des
 Ausstellens von Verkehrsscheinen
-Präsident oder Präsidentin der Schlichtungsstelle nach
+– Präsident oder Präsidentin der Schlichtungsstelle nach
 dem Gesetz über soziale Einrichtungen
-Mitglieder der Schlichtungsstelle nach dem Gesetz über
+– Mitglieder der Schlichtungsstelle nach dem Gesetz über
 soziale Einrichtungen
 
 Fr. 90.–/Stunde
-
 Fr. 70.–/Stunde
 
 Fr. 75.–/Stunde
@@ -5949,6 +5802,7 @@ Bau-, Umwelt- und Wirtschaftsdepartement 4
 –
 –
 –
+–
 
 Viehwirtschaftsberater oder Viehwirtschaftsberaterin
 Präsident oder Präsidentin der Bodenrechtskommission
@@ -5958,6 +5812,8 @@ sowie deren Stellvertretung
 Präsident oder Präsidentin der Kostenverteilerkommission für Landzusammenlegungen
 Sekretär oder Sekretärin der Kostenverteilerkommission
 für Landzusammenlegungen
+Sekretär oder Sekretärin der Schätzungskommission für
+die Zusammenlegung von Land und Wald
 
 2
 
@@ -5973,6 +5829,7 @@ Fr.
 
 Fr. 60.–/Stunde
 Fr. 55.–/Stunde
+Fr. 55.–/Stunde
 
 Eingefügt durch Änderung vom 14. Oktober 2008, rückwirkend in Kraft seit dem 1. Januar 2008
 (G 2008 375).
@@ -5985,31 +5842,13 @@ Kraft seit dem 1. Juli 2003 (G 2003 89).
 
 2
 
-–
-
-Sekretär oder Sekretärin der Schätzungskommission für
-die Zusammenlegung von Land und Wald
-
-Fr. 55.–/Stunde
-
-Gerichte
+Gerichte5
 –
 –
 –
 –
 –
 –
-–
-–
-–
-–
-
-–
-
-–
-
-–
-
 –
 –
 –
@@ -6018,99 +5857,75 @@ Gerichte
 –
 
 Ersatzrichter oder Ersatzrichterin des Obergerichts
-Mitglieder der Aufsichtsbehörde über die Rechtsanwälte
-Ersatzmitglieder der Aufsichtsbehörde über die Rechtsanwälte
-Mitglieder der Aufsichtsbehörde über die Urkundspersonen
-Ersatzmitglieder der Aufsichtsbehörde über die Urkundspersonen
+Mitglieder und Ersatzmitglieder der Aufsichtsbehörde
+über die Anwältinnen und Anwälte
+Mitglieder und Ersatzmitglieder der Aufsichtsbehörde
+über die Urkundspersonen
 nebenamtlicher Fachrichter oder nebenamtliche Fachrichterin des Verwaltungsgerichts
 Ersatzrichter oder Ersatzrichterin des Verwaltungsgerichts
-Ersatzrichter oder Ersatzrichterin des Kriminalgerichts
-Ersatzrichter oder Ersatzrichterin der Amtsgerichte
-Mitglieder des Ausschusses für Kündigungsschutz, die
-nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören
-Ersatzmitglieder des Ausschusses für Kündigungsschutz, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören
-Mitglieder der Jugendgerichte, die nicht vollamtlich
-und auch nicht in regelmässiger Teilzeitarbeit einem
-Amtsgericht angehören
-Ersatzmitglieder der Jugendgerichte, die nicht vollamtlich und auch nicht in regelmässiger Teilzeitarbeit einem Amtsgericht angehören
-Vizepräsident oder Vizepräsidentin des Arbeitsgerichts
-Fachrichter oder Fachrichterin des Arbeitsgerichts
+Präsident oder Präsidentin der Schlichtungsbehörde
+Miete und Pacht
+nichtparitätische Mitglieder der Schlichtungsbehörde
+Miete und Pacht
+paritätische Mitglieder der Schlichtungsbehörde Miete
+und Pacht
+paritätische Mitglieder der Schlichtungsbehörde Arbeit
+paritätische Mitglieder der Schlichtungsbehörde
+Gleichstellung
 Mitglieder der kantonalen Schätzungskommission nach
 Enteignungsgesetz
 Sekretär oder Sekretärin der kantonalen Schätzungskommission nach Enteignungsgesetz
-Präsident oder Präsidentin der Kommission für bäuerliches Erbrecht
-Mitglieder der Kommission für bäuerliches Erbrecht
 
 Fr. 100.–/Stunde
 Fr. 100.–/Stunde
 Fr. 100.–/Stunde
 Fr. 100.–/Stunde
 Fr. 100.–/Stunde
-Fr. 100.–/Stunde
-Fr. 100.–/Stunde
-Fr. 65.–/Stunde
-Fr. 65.–/Stunde
-Fr. 65.–/Stunde
-
-Fr. 65.–/Stunde
-
-Fr. 65.–/Stunde
-
-Fr. 65.–/Stunde
-
-Fr. 75.–/Stunde
-Fr. 65.–/Stunde
-Fr. 100.–/Stunde
-Fr. 65.–/Stunde
+Fr. 80.–/Stunde
+Fr. 70.–/Stunde
 Fr. 60.–/Stunde
-Fr. 50.–/Stunde
+Fr. 60.–/Stunde
+Fr. 60.–/Stunde
+Fr. 100.–/Stunde
+Fr. 65.–/Stunde
 
 Die Erhaltung der Kaufkraft dieser Lohnansätze wird aufgrund des Indexstandes November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100) berechnet.
+
+5
+
+Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
 
 3
 
 Anhang 4
 
-Vergütungen für besondere Arbeitsleistungen gemäss § 21 der Besoldungsverordnung
+Vergütungen für besondere Arbeitsleistungen
+gemäss § 21 der Besoldungsverordnung
 Die Stelleninhaberinnen und -inhaber mit folgenden beruflichen Tätigkeiten haben Anspruch auf die nachstehenden Vergütungen für besondere Arbeitsleistungen:
-–
-–
-–
-
-Arzt oder Ärztin für die Haft- und Untersuchungsanstalt Grosshof
-Arzt oder Ärztin für die Strafanstalt Wauwilermoos
-Fürsorgearzt oder Fürsorgeärztin der Sozialberatungszentren
-
-Vergütung gemäss geltendem
+– Arzt oder Ärztin für die Haft- und UntersuVergütung gemäss geltendem
+chungsanstalt Grosshof
 Krankenkassentarif
-Vergütung gemäss geltendem
+– Arzt oder Ärztin für die Strafanstalt WauwilerVergütung gemäss geltendem
+moos
 Krankenkassentarif
-Vergütung gemäss geltendem
+– Fürsorgearzt oder Fürsorgeärztin der Sozialbera- Vergütung gemäss geltendem
+tungszentren
 Krankenkassentarif
 
-Anhang 5
+Anhang 5 1
 
-Funktionszulagen gemäss § 13 Absatz 4 der Besoldungsverordnung
+Funktionszulagen gemäss § 13 Absatz 4 der
+Besoldungsverordnung
 Funktionszulagen für die Geschäftsleitung
 Die folgenden Angestellten haben Anspruch auf die nachstehenden Funktionszulagen:
-– Geschäftsleitung Staatsanwaltschaft
-Fr. 9000.–/Jahr 1
-– Geschäftsleitung Amtsstatthalteramt Luzern-Stadt und LuFr. 8100.–/Jahr
-zern-Land
-– Geschäftsleitung Amtsstatthalteramt Hochdorf, Sursee und
-Fr. 3000.–/Jahr
-Willisau
-– Geschäftsleitung Jugendanwaltschaft
-Fr. 3600.–/Jahr
-– Geschäftsleitung der Amtsgerichte Luzern-Stadt und Luzern- Fr. 6000.–/Jahr
-Land
-– Geschäftsleitung der Amtsgerichte Hochdorf, Sursee und Wil- Fr. 3000.–/Jahr
-lisau
-– Obmann oder Obfrau der Regierungsstatthalter/Fr. 2100.–/Jahr
-statthalterinnen
-– Präsident oder Präsidentin der Amtsstatthalter-Konferenz
+– Gerichtspräsidentinnen und Gerichtspräsidenten der BezirksFr. 6000.–/Jahr
+gerichte, wobei der Präsident oder die Präsidentin der Gruppe
+erstinstanzliche Gerichte keine Funktionszulage erhält
+– Gerichtspräsident oder Gerichtspräsidentin des KriminalgeFr. 3000.–/Jahr
+richts
+– Obmann oder Obfrau der Regierungsstatthalterinnen und
 Fr. 2100.–/Jahr
-
+-statthalter
 Die Erhaltung der Kaufkraft dieser Funktionszulagen wird aufgrund des Indexstandes
 November 2002 gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100
 Punkte) berechnet.
@@ -6118,7 +5933,7 @@ Die mit diesen Arbeiten allenfalls verbundenen Überstunden sind mit der Funktio
 
 1
 
-Fassung gemäss Änderung vom 5. Juli 2005, in Kraft seit dem 1. Juli 2005 (G 2005 221).
+Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 225).
 
 Anhang 6
 
@@ -6131,9 +5946,8 @@ Aufgabenbereich der oder des Angestellten, gilt die Teilnahme als Arbeitszeit un
 Die Höhe des Stundenansatzes richtet sich nach der Art der Kommissionstätigkeit, welche durch die Wahlbehörde bei der Kommissionsbestellung festzulegen ist.
 Es können pauschale Entschädigungen festgelegt werden.
 Kommissionen mit beratender Tätigkeit
-Kommissionen mit Entscheidungskompetenzen
-Aufsichtskommissionen, Prüfungskommissionen
-
 Fr. 40.–/Stunde
+Kommissionen mit Entscheidungskompetenzen
 Fr. 50.–/Stunde
+Aufsichtskommissionen, Prüfungskommissionen
 Fr. 40.–/Stunde
