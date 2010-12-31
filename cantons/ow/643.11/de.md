@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "643.11"
 title: "Verordnung zum Allgemeinen Gebührengesetz"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/69195/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/69199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13530"
 format: "pdf"
 ---
@@ -12,36 +12,39 @@ format: "pdf"
 643.11
 Verordnung
 zum Allgemeinen Gebührengesetz
-vom 21. April 20051
-
+vom 21. April 2005 (Stand 1. Januar 2011)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 11 des Allgemeinen Gebührengesetzes vom 21. April
-20052,
+20051),
 beschliesst:
-
-I. Allgemeine Gebühren
+1. Allgemeine Gebühren
 Art. 1
 
 Allgemeiner Rahmen
 
 1
 
-Für die Amtshandlungen der Staatsverwaltung und als amtliche Kosten in
-Verwaltungsverfahren gemäss der Verwaltungsverfahrensverordnung3
-werden unter dem Vorbehalt besonderer Ansätze Gebühren im nachstehenden Rahmen erhoben:
-Fr.
-a. vom Regierungsrat oder besonderen Verwaltungsrekurskommissionen
+Für die Amtshandlungen der Staatsverwaltung und als amtliche Kosten
+in Verwaltungsverfahren gemäss der Verwaltungsverfahrensverordnung 2)
+werden unter dem Vorbehalt besonderer Ansätze Gebühren im
+nachstehenden Rahmen erhoben (Beträge in Fr.):
+a.
+vom
+Regierungsrat
+oder
+besonderen
+Verwaltungsrekurskommissionen
 bis 20 000.–
-b. von einem Departement oder der Staatskanzlei, vom
-Erziehungsrat, besonderen Verwaltungskommissionen
+b. * von einem Departement oder der Staatskanzlei, von besonderen
+Verwaltungskommissionen und von der Staatsanwaltschaft sowie
+von den Amtsstellen
 bis 10 000.–
-und vom Verhöramt sowie von den Amtsstellen
 2
 
-Wenn grosse wirtschaftliche Interessen der Parteien in Frage stehen oder
-für besonders umfangreiche oder zeitraubende Geschäfte, kann die Gebühr
-angemessen erhöht werden, jedoch höchstens zum Doppelten des
-Höchstansatzes.
+Wenn grosse wirtschaftliche Interessen der Parteien in Frage stehen
+oder für besonders umfangreiche oder zeitraubende Geschäfte, kann die
+Gebühr angemessen erhöht werden, jedoch höchstens zum Doppelten
+des Höchstansatzes.
 Art. 2
 1
 
@@ -51,80 +54,103 @@ Auskünfte und Akteneinsicht im üblichen Umfang sind unentgeltlich.
 
 2
 
-Die Gewährung weitergehender Auskünfte kann zu einem Stundenansatz
-von Fr. 100.– bis Fr. 200.– in Rechnung gestellt werden.
+Die Gewährung weitergehender Auskünfte kann zu einem
+Stundenansatz von Fr. 100.– bis Fr. 200.– in Rechnung gestellt werden.
+
+1
+2
+
+GDB 643.1
+GDB 133.21
+
+OGS 2005, 30
+
+643.11
 Art. 3
+1
 
 Inkassogebühren
 
 Ab zweiter Mahnung werden Fr. 20.– bis Fr. 50.– Mahnkosten erhoben.
+
 Art. 4
 
 Protokollierung
 
-Für die Protokollierung mündlicher Vorbringen wird entsprechend der
-erforderlichen Sachkenntnis eine Gebühr zum Stundenansatz von Fr. 80.–
-bis Fr. 120.– verlangt.
+1
 
-II. Besondere Gebühren
+Für die Protokollierung mündlicher Vorbringen wird entsprechend der
+erforderlichen Sachkenntnis eine Gebühr zum Stundenansatz von
+Fr. 80.– bis Fr. 120.– verlangt.
+2. Besondere Gebühren
 Art. 5
 
 Staatskanzlei
 
-Für die Staatskanzlei gelten folgende Gebührenansätze:
-1. Ausfertigung einer Bürgerrechtsurkunde
-2. Beglaubigung für das Ausland oder Ausstellung einer
-Apostille
-3. Rechtskraftbescheinigung
+1
 
-Fr.
+Für die Staatskanzlei gelten folgende Gebührenansätze (Beträge in Fr.):
+1.
+Ausfertigung einer Bürgerrechtsurkunde
 20.– bis 100.–
-20.– bis 50.–
+2.
+Beglaubigung für das Ausland oder Ausstellung einer Apostille 20.–
+bis 50.–
+3.
+Rechtskraftbescheinigung
 30.– bis 150.–
-
-Verordnung zum Allgemeinen Gebührengesetz
-
 Art. 6
-
-643.11
 
 Staatsarchiv
 
-Für das Staatsarchiv gelten folgende Gebührenansätze:
-1. Führungen, nach Aufwand pro Stunde
-2. archivische Nachforschungen, pro Stunde
-3. Reprorecht, pro Aufnahme
-Art. 7
+1
 
-Fr.
+Für das Staatsarchiv gelten folgende Gebührenansätze (Beträge in Fr.):
+1.
+Führungen, nach Aufwand pro Stunde
 100.– bis 150.–
+2.
+archivische Nachforschungen, pro Stunde
 100.– bis 150.–
+3.
+Reprorecht, pro Aufnahme
 50.– bis 100.–
+Art. 7
 
 Weibelamtliche Zustellungen
 
 1
 
-Für weibelamtliche Zustellungen wird je Gang eine Gebühr von Fr. 40.– bis
-Fr. 80.– erhoben; zusätzlich eine Kilometerentschädigung für die Verwendung von Fahrzeugen.
+Für weibelamtliche Zustellungen wird je Gang eine Gebühr von Fr. 40.–
+bis Fr. 80.– erhoben; zusätzlich eine Kilometerentschädigung für die
+Verwendung von Fahrzeugen.
 2
 
-Die Gebühren werden von den Weibeln unmittelbar der auftraggebenden
-Amtsstelle in Rechnung gestellt, sofern sie nicht über die Gemeinden
-abgerechnet werden.
+Die Gebühren werden von den Weibeln unmittelbar der
+auftraggebenden Amtsstelle in Rechnung gestellt, sofern sie nicht über
+die Gemeinden abgerechnet werden.
+
+2
+
+643.11
 Art. 8
 
 Öffentliches Inventar und amtliche Liquidation
 
 1
 
-Das Konkursamt4 erhebt für die Errichtung eines öffentlichen Inventars5
-Gebühren gemäss Gebührentarif zum Bundesgesetz über Schuldbetreibung
-und Konkurs6 mit einem Zuschlag von 50 Prozent.
+Das Konkursamt3) erhebt für die Errichtung eines öffentlichen Inventars 4)
+Gebühren
+gemäss
+Gebührentarif
+zum
+Bundesgesetz
+über
+Schuldbetreibung und Konkurs5) mit einem Zuschlag von 50 Prozent.
 2
-Die nämlichen Gebühren werden einer Erbschaft für die amtliche
-Liquidation7 belastet.
 
+Die nämlichen Gebühren werden einer Erbschaft für die amtliche
+Liquidation6) belastet.
 Art. 9
 
 Volkswirtschaft
@@ -138,51 +164,108 @@ ausbezahlten Direktzahlungssumme erhoben.
 
 Für den Vollzug der landwirtschaftlichen Beiträge, Investitionskredite,
 Betriebshilfedarlehen sowie Wohnbausanierungsbeiträge gelten folgende
-Gebührenansätze:
-Fr.
-1. Berechnung einer Finanzierung, Tragbarkeit und
-Risikoanalyse
+Gebührenansätze (Beträge in Fr.):
+1.
+Berechnung einer Finanzierung, Tragbarkeit und Risikoanalyse
 100.– bis 400.–
-2. Betriebsbesuch je
+2.
+Betriebsbesuch je
 100.– bis 200.–
-3. Begehung je
+3.
+Begehung je
 200.– bis 300.–
-4. Ausstellung einer Verfügung
+4.
+Ausstellung einer Verfügung
 100.– bis 300.–
 3
+
 Alle übrigen Leistungen im Zusammenhang mit dem Vollzug der
 Strukturverbesserungen werden nach Aufwand in Rechnung gestellt.
 4
+
 Die Gebühr für landwirtschaftliche Beratung wird nach Aufwand und
 Tragbarkeit berechnet.
-
-III. Schlussbestimmung
+3. Schlussbestimmung
 Art. 10
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.8
-
 1
-2
+
 3
 4
 5
-
-ABl 2005, 564
-GDB 643.1
-GDB 133.21
-Art. 89 EG zum ZGB (GDB 210.1)
-Art. 584 ZGB (SR 210)
-
-Verordnung zum Allgemeinen Gebührengesetz
-
 6
 7
-8
 
+Inkrafttreten
+
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 7)
+
+Art. 89 EG zum ZGB (GDB 210.1)
+Art. 584 ZGB (SR 210)
 SR 281.35
 Art. 90 EG zum ZGB (GDB 210.1)
 Vom Regierungsrat auf 1. Juli 2005 in Kraft gesetzt
+3
 
 643.11
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2005, 30
+geändert durch:
+- das Gesetz über die Justizreform vom 21. Mai 2010, inKraft seit 1.
+Januar 2011 (OGS 2010, 33 Ziff. III. 19., OGS 2010, 41)
+
+4
+
+643.11
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+21.04.2005
+21.05.2010
+
+01.07.2005
+01.01.2011
+
+Erlass
+Erstfassung
+Art. 1 Abs. 1, b. geändert
+
+Änderung
+
+Fundstelle
+OGS 2005, 30
+OGS 2010, 33
+
+5
+
+643.11
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Erlass
+21.04.2005
+Art. 1 Abs. 1, b. 21.05.2010
+
+6
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+01.07.2005
+01.01.2011
+
+Erstfassung
+geändert
+
+OGS 2005, 30
+OGS 2010, 33
