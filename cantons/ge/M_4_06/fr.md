@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06"
 title: "Loi sur la pêche"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/174174/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174175/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31307"
 format: "pdf"
 ---
@@ -310,11 +310,9 @@ Art. 58 Confiscation des engins
 
 Chapitre IX Voies de droit
 Art. 59(4) Autorité de recours
-Les décisions prises en vertu de la présente loi ou de ses dispositions d'application peuvent faire l'objet d'un recours préalable auprès de la commission cantonale de recours en
-matière administrative, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
-Art. 59A(3) Tribunal administratif
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
-administrative, du 12 septembre 1985.
+Les décisions prises en vertu de la présente loi ou de ses dispositions d'application peuvent faire l'objet d'un recours préalable auprès du Tribunal administratif de première instance (7),
+dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+Art. 59A(6)
 Art. 60 Qualité pour agir des associations
 Le droit de recourir appartient aussi aux associations cantonales qui se vouent à la protection des intérêts généraux de la pêche, de la faune et de la nature, lorsque ces intérêts sont
 en jeu.
@@ -367,6 +365,12 @@ Entrée en vigueur
 01.01.2009
 31.08.2010
 
+26.09.2010
+01.01.2011
+
+01.01.2011
+01.01.2011
+
 Modifications :
 1. n. : 59A; n.t. : 59
 2. n. : 1/2-3, 7A, (d. : 18/2 >> 18/3) 18/2;
@@ -375,3 +379,5 @@ n.t. : 4/a, 7/3, 10/3, 18/1, 24/1, 25, 36/2, 36/4, chap. VII, 51-52
 4. n.t. : 59
 5. n.t. : 51/1, 51/2a;
 a. : 51/2b (d. : 51/2c-f >> 51/2b-e)
+6. a. : 59A
+7. n.t. : rectification selon 7C/1, B 2 05 (59)
