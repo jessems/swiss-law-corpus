@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.100"
 title: "Gesetz über die Organisation der ordentlichen richterlichen Behörden"
 lang: "de"
-version: "2010-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.100/versions/344/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.100/versions/1413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1015"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der ordentlichen richterlichen Behörden
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 11.12.1984 (Stand 01.03.2010)
+Vom 11.12.1984 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -181,15 +181,36 @@ beschliesst:
 
 <sup>1</sup> Der Friedensrichter führt eine Geschäftskontrolle.
 
-### 2.1.2. Die Gerichtspräsidenten und die Bezirksgerichte
+### 2.1.1<sup>bis</sup>. Die Schlichtungsstelle für Gleichstellungsfragen
+
+###### § 25a A. Zuständigkeit
+
+<sup>1</sup> Die Schlichtungsstelle für Gleichstellungsfragen ist zuständig für Streitigkeiten gemäss dem Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995[^1]) aus
+
+- a) privatrechtlichen Arbeitsverhältnissen, wenn im Kanton ein Gerichtsstand gegeben ist,
+- b) öffentlich-rechtlichen Arbeitsverhältnissen der Gemeinden sowie öffentlich-rechtlicher Körperschaften und Anstalten, wenn sie nicht dem Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000[^2] unterstellt sind.
+
+###### § 25b B. Zusammensetzung und Wahl
+
+<sup>1</sup> Die Schlichtungsstelle setzt sich zusammen aus der oder dem Vorsitzenden und vier bis sechs Mitgliedern.
+
+<sup>2</sup> Die oder der Vorsitzende ist verantwortlich für die Geschäftskontrolle und für die beförderliche Erledigung der Geschäfte.
+
+<sup>3</sup> Die oder der Vorsitzende und die Mitglieder der Schlichtungsstelle werden durch den Regierungsrat auf vier Jahre gewählt.
+
+###### § 25c C. Besetzung
+
+<sup>1</sup> Für die Behandlung eines Streitfalls setzt sich die Schlichtungsstelle zusammen aus der oder dem Vorsitzenden und zwei von dieser oder diesem bezeichneten Mitgliedern. Beide Geschlechter müssen vertreten sein. Bei Verhinderung der oder des Vorsitzenden amtet an deren oder dessen Stelle ein Mitglied der Schlichtungsstelle.
+
+### 2.1.2. Die Gerichtspräsidenten, die Bezirksgerichte und die Arbeitsgerichte \*
 
 #### 2.1.2.1. Die Gerichtspräsidenten
 
-###### § 26 A. Anzahl
+###### § 26 A. Pensen
 
-<sup>1</sup> Jeder Bezirk hat einen vollamtlichen Gerichtspräsidenten.
+<sup>1</sup> Der Grosse Rat legt durch Dekret das Gesamtpensum der Gerichtspräsidentinnen und Gerichtspräsidenten an den Bezirksgerichten fest und regelt das Verfahren der Zuteilung der Pensen an die einzelnen Bezirksgerichte.
 
-<sup>2</sup> Der Grosse Rat kann durch Dekret die Zahl der Gerichtspräsidenten erhöhen, wenn es die Geschäftslast erfordert. Zusätzliche Stellen sind als Voll- oder als Teilamt möglich. \*
+<sup>2</sup> …
 
 ###### § 27 B. Amtssitz
 
@@ -210,6 +231,38 @@ beschliesst:
 ###### § 30 D. Vertretung zur Entlastung
 
 <sup>1</sup> Eine Vertretung des Gerichtspräsidenten durch den Vizepräsidenten des Bezirksgerichtes ist auch dann zulässig, wenn sie zur Entlastung des Gerichtspräsidenten nötig ist.
+
+#### 2.1.2.1<sup>bis</sup>. Das Zwangsmassnahmengericht \*
+
+###### § 30a \* A. Zusammensetzung
+
+<sup>1</sup> Das Zwangsmassnahmengericht setzt sich zusammen aus den Bezirksgerichtspräsidenten. Sie entscheiden als Einzelrichter im ganzen Kanton.
+
+###### § 30b \* B. Stellvertretung
+
+<sup>1</sup> Die Richter des Zwangsmassnahmengerichts vertreten sich gegenseitig.
+
+###### § 30c \* C. Zuständigkeit
+
+<sup>1</sup> Das Zwangsmassnahmengericht ist für alle diesem in der Schweizerischen Strafprozessordnung und der Schweizerischen Jugendstrafprozessordnung zugewiesenen Aufgaben zuständig.
+
+###### § 30d \* D. Geschäftsführung
+
+<sup>1</sup> Die Richter des Zwangsmassnahmengerichts wählen aus ihrer Mitte einen Geschäftsführer und dessen Stellvertretung.
+
+<sup>2</sup> Das Zwangsmassnahmengericht erlässt für die Geschäftsverteilung ein Reglement, welches vom Obergericht zu genehmigen ist.
+
+###### § 30e \* E. Kanzlei
+
+<sup>1</sup> Die Gerichtsschreiber der Bezirksgerichte amten auch beim Zwangsmassnahmengericht.
+
+###### § 30f \* F. Amtssitz
+
+<sup>1</sup> Der Amtssitz des Zwangsmassnahmengerichts liegt am Sitz des Bezirksgerichts der Geschäftsführung.
+
+###### § 30g \* G. Stellvertretung im Haftverfahren
+
+<sup>1</sup> Die Gerichtspräsidenten können die Verfahrensleitung der erstinstanzlichen Gerichte im Haftverfahren gemäss Art. 229 Abs. 2 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^3]) und die Verfahrensleitung des Berufungsgerichts im Haftverfahren gemäss Art. 232 StPO im ganzen Kanton vertreten.
 
 #### 2.1.2.2. Die Bezirksgerichte
 
@@ -258,6 +311,48 @@ beschliesst:
 ###### § 39 II. Übertragung auf ein anderes Gericht
 
 <sup>1</sup> Müssten mehr als zwei Richter eines andern Bezirksgerichtes beigezogen werden, überträgt das Obergericht die Behandlung des betreffenden Geschäftes einem andern Bezirksgericht.
+
+#### 2.1.2.2<sup>bis</sup>. Die Arbeitsgerichte
+
+###### § 39a A. Bezirksweise Bestellung
+
+<sup>1</sup> Jeder Bezirk hat ein Arbeitsgericht.
+
+###### § 39b B. Zusammensetzung des Gerichts
+
+<sup>1</sup> Das Arbeitsgericht setzt sich zusammen aus der Präsidentin oder dem Präsidenten, deren beziehungsweise dessen Stellvertreterin oder Stellvertreter sowie 12 Arbeitsrichterinnen und Arbeitsrichtern, der Gerichtsschreiberin oder dem Gerichtsschreiber und deren beziehungsweise dessen Stellvertreterin oder Stellvertreter.
+
+<sup>2</sup> Der Regierungsrat kann durch Verordnung für Arbeitsgerichte die Zahl der Stellvertreterinnen oder Stellvertreter der Präsidentin oder des Präsidenten erhöhen.
+
+###### § 39c C. Wahl und Wählbarkeit von Präsidentin oder Präsident und von Gerichtsschreiberin oder Gerichtsschreiber
+
+<sup>1</sup> Die Präsidentin oder der Präsident und deren beziehungsweise dessen Stellvertreterin oder Stellvertreter werden vom Regierungsrat nach Einholung von Vorschlägen des Bezirksgerichts auf vier Jahre gewählt. Die Gerichtsschreiberin oder der Gerichtsschreiber und deren beziehungsweise dessen Stellvertreterin oder Stellvertreter werden von der Präsidentin oder vom Präsidenten des Arbeitsgerichts angestellt.
+
+<sup>2</sup> Für die Wahl der Präsidentin oder des Präsidenten und der Gerichtsschreiberin oder des Gerichtsschreibers gelten die gleichen Voraussetzungen wie für die Wahl der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten und der Bezirksgerichtsschreiberin oder des Bezirksgerichtsschreibers. Als Stellvertreterin oder Stellvertreter ist wählbar, wer ein juristisches Studium abgeschlossen hat (lic. iur. oder Master).
+
+###### § 39d D. Wahl und Wählbarkeit der Arbeitsrichterinnen und Arbeitsrichter I. Wahl
+
+<sup>1</sup> Für die Wahl der Arbeitsrichterinnen und Arbeitsrichter holt das Departement Volkswirtschaft und Inneres die Vorschläge der für den Bezirk zuständigen Berufs- und Wirtschaftsverbände ein und leitet sie an den Regierungsrat weiter.
+
+<sup>2</sup> Der Regierungsrat wählt die Arbeitsrichterinnen und Arbeitsrichter auf vier Jahre.
+
+###### § 39e II. Wählbarkeit
+
+<sup>1</sup> Als Arbeitsrichterin oder Arbeitsrichter ist jede stimmberechtigte Bürgerin oder jeder stimmberechtigte Bürger wählbar.
+
+<sup>2</sup> Die Arbeitsrichterinnen und Arbeitsrichter müssen je zur Hälfte Arbeitgeberinnen oder Arbeitgeber und Arbeitnehmerinnen oder Arbeitnehmer sein. Höhere Angestellte (Direktorinnen oder Direktoren, Betriebsleiterinnen oder Betriebsleiter, Geschäftsführerinnen oder Geschäftsführer, Prokuristinnen oder Prokuristen usw.) gelten als Arbeitgeberinnen oder Arbeitgeber.
+
+<sup>3</sup> Die wichtigsten Berufsgruppen des Bezirks sollen als Arbeitgebende und Arbeitnehmende im Gericht vertreten sein. Es ist eine ausgeglichene Vertretung beider Geschlechter anzustreben.
+
+###### § 39f E. Besetzung des Kollegialgerichts
+
+<sup>1</sup> Für die Beurteilung eines Streitfalls setzt sich das Arbeitsgericht zusammen aus der Präsidentin oder dem Präsidenten und vier von dieser beziehungsweise diesem bezeichneten Arbeitsrichterinnen oder Arbeitsrichtern, von denen je zwei Arbeitgebende und Arbeitnehmende sind. In Streitsachen aus dem Gleichstellungsgesetz müssen beide Geschlechter mit mindestens zwei Personen vertreten sein.
+
+<sup>2</sup> Die berufliche Zugehörigkeit der Arbeitsrichterinnen und Arbeitsrichter und eine angemessene Reihenfolge sind zu berücksichtigen. In Streitsachen aus dem Gleichstellungsgesetz hat die Geschlechtervertretung Vorrang vor der beruflichen Zugehörigkeit.
+
+###### § 39g F. Verweis auf Bestimmungen der Bezirksgerichte
+
+<sup>1</sup> Im Weiteren gelten sinngemäss die Bestimmungen über die Bezirksgerichte in diesem Gesetz.
 
 #### 2.1.2.3. Die Kanzleien
 
@@ -327,7 +422,7 @@ beschliesst:
 
 ###### § 51 III. Gliederung des Obergerichtes a) Kammern und Kommissionen \*
 
-<sup>1</sup> Das Obergericht erledigt seine Geschäfte als Gesamtgericht, in Kammern und Kommissionen. Der Grosse Rat regelt die Zuständigkeit durch Dekret. \*
+<sup>1</sup> Das Obergericht erledigt seine Geschäfte als Gesamtgericht, Kollegialgericht, in Kammern und Kommissionen, wenn die Zuständigkeit der Einzelrichterin oder des Einzelrichters nicht gesetzlich vorgeschrieben ist. Der Grosse Rat regelt die Zuständigkeit durch Dekret. \*
 
 <sup>2</sup> Die Verteilung der Geschäfte wird durch ein Reglement des Obergerichtes geordnet.
 
@@ -397,13 +492,43 @@ beschliesst:
 
 ###### § 65 \* …
 
-###### § 66 \* VI. Aufgaben der Kanzlei
+###### § 65a VI. Aufgaben der Kanzlei
 
 <sup>1</sup> Das Obergericht legt Organisation und Aufgaben der Kanzlei in einer Kanzleiordnung fest.
 
-###### § 67 VII. Aufsicht
+###### § 66 \* VII. Aufsicht
 
 <sup>1</sup> Das Obergericht beaufsichtigt die Kanzlei und das übrige Personal.
+
+### 2.1.3<sup>bis</sup>. Das Handelsgericht
+
+###### § 66a A. Zusammensetzung des Gerichts
+
+<sup>1</sup> Das Handelsgericht setzt sich zusammen aus zwei Oberrichterinnen oder Oberrichtern als Präsidentin oder Präsident und Vizepräsidentin oder Vizepräsident, vier Ersatzrichterinnen oder Ersatzrichtern, welche die für Oberrichterinnen oder Oberrichter geltenden Wählbarkeitsvoraussetzungen erfüllen, als deren Stellvertreterinnen oder Stellvertreter und 12 Handelsrichterinnen oder Handelsrichtern.
+
+<sup>2</sup> Der Grosse Rat kann durch Dekret die Zahl der als Stellvertreterinnen oder Stellvertreter amtenden Ersatzrichterinnen oder Ersatzrichter erhöhen,wenn die Geschäftslast es erfordert.
+
+<sup>3</sup> Als Gerichtsschreiberin oder Gerichtsschreiber und deren beziehungsweise dessen Stellvertreterin oder Stellvertreter amten die Obergerichtsschreiberinnen oder Obergerichtsschreiber.
+
+###### § 66b B. Wahl
+
+<sup>1</sup> Der Grosse Rat wählt die Mitglieder des Handelsgerichts auf vier Jahre.
+
+###### § 66c C. Wählbarkeit der Handelsrichterinnen und Handelsrichter
+
+<sup>1</sup> Als Handelsrichterin oder Handelsrichter ist jede stimmberechtigte Bürgerin oder jeder stimmberechtigte Bürger wählbar.
+
+<sup>2</sup> Die wichtigsten Handels-, Industrie- und Gewerbezweige des Kantons sollen durch sachkundige Handelsrichterinnen oder Handelsrichter im Gericht vertreten sein.
+
+<sup>3</sup> Die korporativen Vertretungen von Handel, Industrie und Gewerbe können dem Grossen Rat Wahlvorschläge machen.
+
+###### § 66d D. Besetzung des Kollegialgerichts
+
+<sup>1</sup> Für die Beurteilung eines Streitfalls setzt sich das Handelsgericht zusammen aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten und drei Handelsrichterinnen oder Handelsrichtern, die unter Berücksichtigung ihrer Fachkenntnisse und einer angemessenen Reihenfolge von der Präsidentin oder vom Präsidenten bezeichnet werden.
+
+<sup>2</sup> In Streitsachen, in denen der Streitwert die für die Zulässigkeit der Beschwerde in Zivilsachen an das Bundesgericht vorgeschriebene Höhe nicht erreicht, setzt sich das Gericht aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten und nur einer Handelsrichterin oder einem Handelsrichter zusammen.
+
+###### § 67 …
 
 ### 2.1.4. Die Spezialverwaltungsgerichte \*
 
@@ -489,21 +614,27 @@ beschliesst:
 
 <sup>3</sup> Der auf Einstellung im Amte oder Amtsenthebung lautende Entscheid des Bezirksgerichtes kann innert 20 Tagen mit Beschwerde beim Obergericht angefochten werden.
 
-### 2.2.2. Die Aufsicht des Obergerichtes über die Gerichtspräsidenten und die Bezirksgerichte
+### 2.2.1<sup>bis</sup>. Die Aufsicht des Departements Volkswirtschaft und Inneres über die Schlichtungsstelle für Gleichstellungsfragen
+
+###### § 74a Aufsicht, Prüfung der Geschäftsführung, Weisungen
+
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres beaufsichtigt die Geschäftsführung der Schlichtungsstelle und führt, wenn notwendig, das Sekretariat. Es kann ihr verbindliche Weisungen für die Geschäftsführung erteilen.
+
+### 2.2.2. Die Aufsicht des Obergerichts über die Gerichtspräsidenten, das Zwangsmassnahmengericht und die Bezirksgerichte \*
 
 ###### § 75 A. Allgemeine Aufsicht I. Das Obergericht als Aufsichtsbehörde
 
-<sup>1</sup> Die Geschäftsführung der Gerichtspräsidenten und der Bezirksgerichte steht unter der Aufsicht des Obergerichtes.
+<sup>1</sup> Die Geschäftsführung der Gerichtspräsidenten, des Zwangsmassnahmengerichts und der Bezirksgerichte steht unter der Aufsicht des Obergerichts. \*
 
-###### § 76 II. Berichterstattung der Gerichtspräsidenten und der Bezirksgerichte
+###### § 76 II. Berichterstattung der Gerichtspräsidenten, des Zwangsmassnahmengerichts und der Bezirksgerichte \*
 
-<sup>1</sup> Gerichtspräsidenten und Bezirksgerichte erstatten dem Obergericht alle zwei Jahre Bericht über ihre Tätigkeit.
+<sup>1</sup> Die Gerichtspräsidenten, das Zwangsmassnahmengericht und die Bezirksgerichte erstatten dem Obergericht jährlich Bericht über ihre Tätigkeit. \*
 
 <sup>2</sup> Das Obergericht kann ergänzende Berichte verlangen.
 
 ###### § 77 III. Prüfung der Geschäftsführung
 
-<sup>1</sup> Das Obergericht prüft in angemessenen Abständen die Geschäftsführung der Gerichtspräsidenten und der Bezirksgerichte.
+<sup>1</sup> Das Obergericht prüft in angemessenen Abständen die Geschäftsführung der Gerichtspräsidenten, des Zwangsmassnahmengerichts und der Bezirksgerichte. \*
 
 ###### § 78 IV. Weisungen
 
@@ -529,11 +660,11 @@ beschliesst:
 
 <sup>1</sup> Der Grosse Rat beaufsichtigt die Geschäftsführung des Obergerichtes.
 
-<sup>2</sup> Dem Grossen Rat steht die Oberaufsicht über die Gerichtspräsidenten, Bezirksgerichte und Friedensrichter zu.
+<sup>2</sup> Dem Grossen Rat steht die Oberaufsicht über die Gerichtspräsidenten, das Zwangsmassnahmengericht, die Bezirksgerichte und die Friedensrichter zu. \*
 
 ###### § 83 II. Berichterstattung des Obergerichtes
 
-<sup>1</sup> Das Obergericht erstattet dem Grossen Rat alle zwei Jahre Bericht über seine Tätigkeit und diejenige der Gerichtspräsidenten, Bezirksgerichte und Friedensrichter.
+<sup>1</sup> Das Obergericht erstattet dem Grossen Rat jährlich Bericht über seine Tätigkeit und diejenige der Gerichtspräsidenten, des Zwangsmassnahmengerichts, der Bezirksgerichte und der Friedensrichter. \*
 
 ###### § 84 B. Disziplinaraufsicht über die Oberrichter I. Einschreiten von Amtes wegen oder auf Beschwerde hin
 
@@ -565,23 +696,23 @@ beschliesst:
 
 ###### § 90 C. Führung und Abschluss der Rechnungen I. Friedensrichter
 
-<sup>1</sup> Die Friedensrichter führen Rechnung über die Ausgaben und die von ihnen erhobenen Kosten und Ordnungsbussen. Sie stellen die Rechnung dem Finanzdepartement[^1] zu.
+<sup>1</sup> Die Friedensrichter führen Rechnung über die Ausgaben und die von ihnen erhobenen Kosten und Ordnungsbussen. Sie stellen die Rechnung dem Finanzdepartement[^4] zu.
 
-<sup>2</sup> Das Finanzdepartement[^2] erlässt unter Mitteilung an das Obergericht Weisungen für die Rechnungsführung.
+<sup>2</sup> Das Finanzdepartement[^5] erlässt unter Mitteilung an das Obergericht Weisungen für die Rechnungsführung.
 
 ###### § 91 II. Gerichte a) Rechnungsführung
 
 <sup>1</sup> Die Rechnungsführer der Gerichte führen Rechnung über die Ausgaben und die von ihnen erhobenen Kosten und Ordnungsbussen.
 
-<sup>2</sup> Das Finanzdepartement[^3] erlässt unter Mitteilung an das Obergericht Weisungen für die Rechnungsführung.
+<sup>2</sup> Das Finanzdepartement[^6] erlässt unter Mitteilung an das Obergericht Weisungen für die Rechnungsführung.
 
 <sup>3</sup> Es lässt die Rechnungsführung in angemessenen Abständen überprüfen. Es erstattet hierüber dem Obergericht Bericht.
 
-###### § 92 b) Rechnungsabschluss; Weiterleitung an das Finanzdepartement[^4]
+###### § 92 b) Rechnungsabschluss; Weiterleitung an das Finanzdepartement[^7]
 
 <sup>1</sup> Die Bezirksgerichte und das Obergericht prüfen die ihnen vom Rechnungsführer vorgelegten Jahresrechnungen.
 
-<sup>2</sup> Die Bezirksgerichte stellen ihre Rechnungen dem Obergericht zu, das sie mit seiner Rechnung an das Finanzdepartement[^5] weiterleitet.
+<sup>2</sup> Die Bezirksgerichte stellen ihre Rechnungen dem Obergericht zu, das sie mit seiner Rechnung an das Finanzdepartement[^8] weiterleitet.
 
 ###### § 93 D. Kostenbeschwerden I. Gegen Verfügungen des Friedensrichters
 
@@ -599,13 +730,13 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere
 
-- a) die §§ 1–5 und 118 – 124 des Gesetzes über Aufstellung und Verfahren der Friedensrichter vom 22. Dezember 1852/5. November 1901[^6],
-- b) das Gesetz über die Organisation der Bezirksgerichte vom 22. Dezember 1852[^7],
-- c) das Gesetz über die Organisation des Obergerichtes vom 22. Dezember 1852[^8] und die Verordnung über die kommissionelle Behandlung der Geschäfte beim Obergericht vom 8. Januar 1952[^9].
+- a) die §§ 1–5 und 118 – 124 des Gesetzes über Aufstellung und Verfahren der Friedensrichter vom 22. Dezember 1852/5. November 1901[^9],
+- b) das Gesetz über die Organisation der Bezirksgerichte vom 22. Dezember 1852[^10],
+- c) das Gesetz über die Organisation des Obergerichtes vom 22. Dezember 1852[^11] und die Verordnung über die kommissionelle Behandlung der Geschäfte beim Obergericht vom 8. Januar 1952[^12].
 
 ###### § 96 B. Änderung des Gesetzes über die Strafrechtspflege
 
-<sup>1</sup> § 29 Abs. 4 des Gesetzes über die Strafrechtspflege (Strafprozessordnung) vom 11. November 1958/24. Januar 1977[^10] ist aufgehoben.
+<sup>1</sup> § 29 Abs. 4 des Gesetzes über die Strafrechtspflege (Strafprozessordnung) vom 11. November 1958/24. Januar 1977[^13] ist aufgehoben.
 
 ###### § 97 C. Übergangsbestimmungen I. Wählbarkeitsvoraussetzungen
 
@@ -613,7 +744,7 @@ beschliesst:
 
 ###### § 98 II. Dekret über die Organisation des Bezirksgerichtes Bremgarten
 
-<sup>1</sup> Das Dekret über die Organisation des Bezirksgerichtes Bremgarten vom 1. Juli 1980[^11] bleibt bis zu seiner Aufhebung durch Beschluss des Grossen Rates in Kraft.
+<sup>1</sup> Das Dekret über die Organisation des Bezirksgerichtes Bremgarten vom 1. Juli 1980[^14] bleibt bis zu seiner Aufhebung durch Beschluss des Grossen Rates in Kraft.
 
 ###### § 99 III. Hängige Disziplinarverfahren
 
@@ -635,7 +766,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 1. Dezember 1985.*
 
-*Inkrafttreten: 1. Januar 1988*[^12]
+*Inkrafttreten: 1. Januar 1988*[^15]
 
 Bd. 12 S. 273
 
@@ -649,7 +780,6 @@ Bd. 12 S. 273
 | 19.09.1997 | 01.03.1998 | § 6 Abs. 3 | geändert | 1997 S. 352 |
 | 19.09.1997 | 01.03.1998 | § 9 | totalrevidiert | 1997 S. 352 |
 | 19.09.1997 | 01.03.1998 | § 11 | totalrevidiert | 1997 S. 352 |
-| 19.09.1997 | 01.03.1998 | § 26 Abs. 2 | geändert | 1997 S. 352 |
 | 19.09.1997 | 01.03.1998 | § 47 | totalrevidiert | 1997 S. 352 |
 | 19.09.1997 | 01.03.1998 | § 49 Abs. 1 | geändert | 1997 S. 352 |
 | 19.09.1997 | 01.03.1998 | § 51 | Titel geändert | 1997 S. 352 |
@@ -685,6 +815,22 @@ Bd. 12 S. 273
 | 04.12.2007 | 01.01.2009 | § 67g | eingefügt | 2008 S. 356 |
 | 18.03.2008 | 01.01.2009 | § 14 Abs. 3 | geändert | 2008 S. 414 |
 | 24.03.2009 | 01.03.2010 | § 12 | aufgehoben | 2010 S. 17 |
+| 16.03.2010 | 01.01.2011 | Titel 2.1.2. | geändert | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | Titel 2.1.2.1<sup>bis</sup>. | eingefügt | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 30a | eingefügt | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 30b | eingefügt | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 30c | eingefügt | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 30d | eingefügt | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 30e | eingefügt | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 30f | eingefügt | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 30g | eingefügt | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | Titel 2.2.2. | geändert | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 75 Abs. 1 | geändert | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 76 | Titel geändert | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 76 Abs. 1 | geändert | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 77 Abs. 1 | geändert | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 82 Abs. 2 | geändert | 2010/5-07 |
+| 16.03.2010 | 01.01.2011 | § 83 Abs. 1 | geändert | 2010/5-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -699,7 +845,15 @@ Bd. 12 S. 273
 | § 11 | 19.09.1997 | 01.03.1998 | totalrevidiert | 1997 S. 352 |
 | § 12 | 24.03.2009 | 01.03.2010 | aufgehoben | 2010 S. 17 |
 | § 14 Abs. 3 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 414 |
-| § 26 Abs. 2 | 19.09.1997 | 01.03.1998 | geändert | 1997 S. 352 |
+| Titel 2.1.2. | 16.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| Titel 2.1.2.1<sup>bis</sup>. | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 30a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 30b | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 30c | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 30d | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 30e | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 30f | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 30g | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 40 | 16.05.2000 | 01.11.2000 | Titel geändert | 2000 S. 243 |
 | § 40 Abs. 1 | 16.05.2000 | 01.11.2000 | geändert | 2000 S. 243 |
 | § 41 | 16.05.2000 | 01.04.2001 | totalrevidiert | 2000 S. 243 |
@@ -731,17 +885,27 @@ Bd. 12 S. 273
 | § 67e | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 356 |
 | § 67f | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 356 |
 | § 67g | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 356 |
+| Titel 2.2.2. | 16.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 75 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 76 | 16.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
+| § 76 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 77 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 80 | 16.05.2000 | 01.04.2001 | totalrevidiert | 2000 S. 243 |
+| § 82 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 83 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 
-[^1]: Heute: Departement Finanzen und Ressourcen
-[^2]: Heute: Departement Finanzen und Ressourcen
-[^3]: Heute: Departement Finanzen und Ressourcen
+[^1]: SR 151.1
+[^2]: SAR 165.100
+[^3]: SR 312.0
 [^4]: Heute: Departement Finanzen und Ressourcen
 [^5]: Heute: Departement Finanzen und Ressourcen
-[^6]: AGS Bd. 1 S. 451
-[^7]: AGS Bd. 1 S. 105
-[^8]: AGS Bd. 1 S. 94
-[^9]: AGS Bd. 4 S. 2
-[^10]: SAR 251.100
-[^11]: AGS Bd. 10 S. 161; aufgehoben (AGS 2003 S. 237)
-[^12]: RRB vom 23. November 1987 (AGS Bd. 12 S. 292).
+[^6]: Heute: Departement Finanzen und Ressourcen
+[^7]: Heute: Departement Finanzen und Ressourcen
+[^8]: Heute: Departement Finanzen und Ressourcen
+[^9]: AGS Bd. 1 S. 451
+[^10]: AGS Bd. 1 S. 105
+[^11]: AGS Bd. 1 S. 94
+[^12]: AGS Bd. 4 S. 2
+[^13]: SAR 251.100
+[^14]: AGS Bd. 10 S. 161; aufgehoben (AGS 2003 S. 237)
+[^15]: RRB vom 23. November 1987 (AGS Bd. 12 S. 292).
