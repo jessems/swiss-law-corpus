@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/173950/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31290"
 format: "pdf"
 ---
@@ -20,8 +20,8 @@ du 21 avril 2005
 (Entrée en vigueur : 1 er juillet 2005)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain), du 25 septembre 1952 (ci-après : loi
-fédérale),
+vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain), du 25 septembre 1952 (ci-après : la
+loi fédérale),
 décrète ce qui suit :
 
 Chapitre I Dispositions générales
@@ -50,7 +50,7 @@ Art. 4 Bénéficiaires
 1 Bénéficient des prestations de l'assurance cantonale en cas de maternité et d'adoption les personnes qui :
 a) ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les neuf mois précédant l'accouchement ou le placement de l'enfant en vue
 de son adoption;
-ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
+b) ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
 c) à la date de l'accouchement ou du placement de l'enfant en vue de son adoption :
 1° sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève,
 2° exercent une activité indépendante au sens de l'article 12 LPGA dans le canton de Genève,
@@ -97,8 +97,8 @@ a) indemnités journalières versées par l’assurance-maladie sociale ou par u
 b) indemnités journalières de l’assurance-chômage fédérale;
 c) indemnités journalières de l’assurance-invalidité;
 d) indemnités journalières de l’assurance-accidents;
-
 e) indemnités journalières de l’assurance-militaire;
+
 f) allocations d'adoption versées par le canton ou le pays de domicile.
 
 Chapitre IV Calcul des prestations et montant
@@ -145,8 +145,8 @@ c) les créances découlant de la législation sur les allocations familiales.
 Art. 17(2) Sanctions
 1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à
 60 000 F.
-2 Le département de la solidarité et de l’emploi (ci-après : le département) prononce l'amende ; il peut déléguer cette compétence à l'un de ses services.
-3 Les articles 212 à 216 du code de procédure pénale s'appliquent.
+2 Le département de la solidarité et de l’emploi (ci-après : département) prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 Chapitre VII Voies de droit
 Art. 18 Décisions
@@ -159,12 +159,12 @@ décisions d'ordonnancement de la procédure.
 3 La procédure d'opposition est gratuite.
 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l'autorité auprès de laquelle il peut
 être formé recours.
-Art. 20 Recours
-Les décisions sur opposition, et celles contre lesquelles la voie de l'opposition n'est pas ouverte, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales,
-dans un délai de 30 jours dès leur notification.
+Art. 20(5) Recours
+Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de la
+Cour de justice, dans un délai de 30 jours dès leur notification.
 Art. 21 Révision et reconsidération
 1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si l'assuré ou les caisses de compensation, respectivement le fonds cantonal de
-compensation de l'assurance maternité, découvrent subséquemment des faits nouveaux importants ou trouvent des nouveaux moyens de preuve qui ne pouvaient être produits avant.
+compensation de l'assurance-maternité, découvrent subséquemment des faits nouveaux importants ou trouvent des nouveaux moyens de preuve qui ne pouvaient être produits avant.
 2 Les caisses de compensation ou le fonds cantonal de compensation de l'assurance-maternité peuvent revenir sur les décisions ou les décisions sur opposition formellement passées
 en force lorsqu'elles sont manifestement erronées et que leur rectification revêt une importance notable.
 3 Jusqu'à l'envoi de leur préavis à l'autorité de recours, les caisses de compensation ou le fonds cantonal de compensation de l'assurance-maternité peuvent reconsidérer une décision
@@ -177,10 +177,11 @@ c) du 18 décembre au 1 er janvier inclusivement.
 Art. 23 Assistance juridique gratuite
 1 Lorsque les circonstances l'exigent, l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la procédure devant les caisses de compensation.
 2 Les modalités d'octroi de cette assistance sont définies par le règlement.
-3 En cas de recours au sens de l'article 20 de la présente loi, l'assistance juridique gratuite est accordée au demandeur conformément à l'article 143A de la loi sur l'organisation
-judiciaire, du 22 novembre 1941.
+3 En cas de recours au sens de l’article 20 de la présente loi, l’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure
+administrative, du 12 septembre 1985. (5)
 
 Chapitre VIII Dispositions finales et transitoires
+
 Art. 24 Dispositions d’application
 Le Conseil d’Etat est chargé de l’application de la loi. Il édicte le règlement d’exécution.
 Art. 25 Clause abrogatoire
@@ -240,12 +241,18 @@ Entrée en vigueur
 28.02.2006
 17.11.2006
 24.01.2008
+27.08.2009
+26.09.2010
 
 28.02.2006
 27.01.2007
 01.07.2008
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (17)
 2. n.t. : 17
 3. n.t. : 4/1c 3°
+4. n.t. : 17/3
+5. n.t. : 20, 23/3
