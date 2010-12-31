@@ -3,45 +3,44 @@ jurisdiction: "TG"
 number: "923.121"
 title: "Reglement des Departementes für Justiz und Sicherheit für die Fischereiaufseher des Kantons Thurgau"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/89234/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/184548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18027"
 format: "pdf"
 ---
 
 923.121
 
-Reglement des Departementes für Justiz und
-Sicherheit für die Fischereiaufseher des Kantons
-Thurgau 1)
-vom 4. September 1975
+Reglement des Departementes für Justiz und Sicherheit für
+die Fischereiaufseher des Kantons Thurgau
+vom 4. September 1975 (Stand 1. Januar 2011)
 
-01. Die kantonalen Fischereiaufseher unterstehen der Jagd- und
-Fischereiverwaltung und damit dem Departement für Justiz und
-Sicherheit 1) des Kantons Thurgau. Sie werden vom Regierungsrat
-gewählt und durch das zuständige Bezirksamt vereidigt.
-Sie erhalten vom Kanton eine Legitimationskarte, welche sie im
-Dienste immer bei sich zu führen haben.
-02. Die Fischereiaufseher überwachen die thurgauischen Regal- und
-Grenzgewässer auf ihren Zustand sowie auf vorübergehende und
-dauernde Veränderungen jeder Art. Sie sorgen für die Erhaltung und
-Verbesserung der Lebensbedingungen der Fische in den verschiedenen Gewässern und für die Vermehrung und Verbesserung der
-Fischbestände.
-03. Die Fischereiaufseher kontrollieren:
-a. Die Berechtigung für den Fang von Fischen, Krebsen und
-Fischnährtieren;
-b. die Zulässigkeit der Fanggeräte;
-c. die Einhaltung der Fischereivorschriften durch die Fischereiberechtigten;
-d. die Einhaltung von Jagd-, Gewässerschutz- und Naturschutzvorschriften.
-04. Die Fischereiaufseher sind berechtigt, zu Kontrollzwecken fremde
-Boote, Werkanlagen und Grundstücke zu betreten und mit Fahrverbot
-belegte Strassen zu befahren. Sie dürfen Fischhandlungen und den
-Fischverkauf kontrollieren. Notfalls können sie die Hilfe von
-Polizeiorganen in Anspruch nehmen.
+§ 1
+1 Die kantonalen Fischereiaufseher werden von der Jagd- und Fischereiverwaltung
+angestellt. *
+2 Sie erhalten vom Kanton eine Legitimationskarte, welche sie im Dienste immer bei
+sich zu führen haben.
+§ 2
+1 Die Fischereiaufseher überwachen die thurgauischen Regal- und Grenzgewässer
+auf ihren Zustand sowie auf vorübergehende und dauernde Veränderungen jeder Art.
+Sie sorgen für die Erhaltung und Verbesserung der Lebensbedingungen der Fische in
+den verschiedenen Gewässern und für die Vermehrung und Verbesserung der Fischbestände.
+§ 3
+1 Die Fischereiaufseher kontrollieren:
+1.
+Die Berechtigung für den Fang von Fischen, Krebsen und Fischnährtieren;
+2.
+die Zulässigkeit der Fanggeräte;
+3.
+die Einhaltung der Fischereivorschriften durch die Fischereiberechtigten;
+4. * Die Einhaltung von Jagd-, Gewässerschutz-, Naturschutz- und fischereilichen
+Tierschutzvorschriften.
+§ 4
+1 Die Fischereiaufseher sind berechtigt, zu Kontrollzwecken fremde Boote, Werkanlagen und Grundstücke zu betreten und mit Fahrverbot belegte Strassen zu befahren.
+Sie dürfen Fischhandlungen und den Fischverkauf kontrollieren. Notfalls können sie
+die Hilfe von Polizeiorganen in Anspruch nehmen.
 
-1) Fassung gemäss RRB vom 18. November 1997.
-
-1/2009
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
@@ -49,66 +48,64 @@ Polizeiorganen in Anspruch nehmen.
 
 Fischereiaufseher - R des Departementes
 
-05. Die Fischereiaufseher haben Widerhandlungen gegen Fischerei-,
-Jagd-, Gewässerschutz- und Naturschutzvorschriften dem zuständigen Bezirksamt anzuzeigen und der Jagd- und Fischereiverwaltung
-zur Kenntnis zu bringen. Unzulässige Fanggeräte und die damit
-gefangenen Fische sind vorsorglich zu beschlagnahmen.
-06. Bei Gewässerverschmutzungen haben die Fischereiaufseher die
-Organe des Gewässerschutzes und der Polizei bei Tatbestandaufnahme, Ursachenermittlungen und Schadenbehebung bzw.
-Verhinderung weiteren Schadens zu unterstützen. Bei Fischvergiftungen erstellen sie eine Schadenabrechnung zuhanden des zuständigen Bezirksamtes und der Jagd- und Fischereiverwaltung.
-07. Die Fischereiaufseher haben die Sportfischer nach Anweisung der
-Jagd- und Fischereiverwaltung über die Fischereivorschriften zu
-instruieren.
-08. Das Departement für Justiz und Sicherheit 1) und die Jagd- und
-Fischereiverwaltung können den Fischereiaufsehern jederzeit vorübergehend oder dauernd neue Aufgaben übertragen. Sie können sie
-zur Teilnahme an Weiterbildungskursen verpflichten.
-09. Die Fischereiaufseher erstellen jährlich bis 31. Januar einen Jahresbericht zuhanden der Jagd- und Fischereiverwaltung.
-10. Die Fischereiaufseher haben am angewiesenen Dienstort Wohnsitz zu
-nehmen.
-11. Die Jagd- und Fischereiverwaltung bestimmt die Stellvertretung.
-12. Den Fischereiaufsehern ist die gewerbsmässige Ausübung der
-Fischerei sowie der private Handel mit Fischen, Fischlaich, Krebsen,
-Fischnährtieren und Fischereigeräten untersagt.
+§ 5
+Die Fischereiaufseher haben Widerhandlungen gegen Fischerei-, Jagd-, Gewässerschutz-, Naturschutz- und fischereiliche Tierschutzvorschriften der zuständigen Abteilung der Staatsanwaltschaft anzuzeigen und der Jagd- und Fischereiverwaltung
+zur Kenntnis zu bringen. Unzulässige Fanggeräte und die damit gefangenen Fische
+sind vorsorglich zu beschlagnahmen. *
+1
 
-Zusätzliche Aufgaben am Ober- und Untersee
-13. Teilnahme an interkantonalen und internationalen Kontrollfahrten.
-14. Betreuung der Brutanstalten in Ermatingen und Romanshorn sowie
-der thurgauisch-sanktgallischen Anstreckanlage in Ermatingen.
-
-1) Fassung gemäss RRB vom 18. November 1997.
+§ 6
+1 Bei Gewässerverschmutzungen haben die Fischereiaufseher die Organe des
+Gewässerschutzes und der Polizei bei Tatbestandaufnahme, Ursachenermittlungen
+und Schadenbehebung bzw. Verhinderung weiteren Schadens zu unterstützen. Bei
+Fischvergiftungen erstellen sie eine Schadenabrechnung zuhanden der zuständigen
+Abteilung der Staatsanwaltschaft und der Jagd- und Fischereiverwaltung. *
+§ 7
+1 Die Fischereiaufseher haben die Sportfischer nach Anweisung der Jagd- und Fischereiverwaltung über die Fischereivorschriften zu instruieren.
+§ 8
+1 Die Jagd- und Fischereiverwaltung kann den Fischereiaufsehern jederzeit vorübergehend oder dauernd neue Aufgaben übertragen. Sie kann sie zur Teilnahme an
+Weiterbildungskursen verpflichten. *
+§ 9
+1 Die Fischereiaufseher erstellen jährlich bis 31. Januar einen Jahresbericht zuhanden
+der Jagd- und Fischereiverwaltung.
+§ 10
+1 Die Fischereiaufseher haben am angewiesenen Dienstort Wohnsitz zu nehmen.
+§ 11
+1 Die Jagd- und Fischereiverwaltung bestimmt die Stellvertretung.
+§ 12
+1 Den Fischereiaufsehern ist die gewerbsmässige Ausübung der Fischerei sowie der
+private Handel mit Fischen, Fischlaich, Krebsen, Fischnährtieren und Fischereigeräten untersagt.
 
 2
-
-1/2009
 
 Fischereiaufseher - R des Departementes
 
 923.121
 
-15. Organisation der Laichgewinnung und Durchführung des Fischeinsatzes.
-16. Ausübung der interkantonalen Versuchsfischerei nach besonderen
-Anweisungen.
-17. Unterhalt der Boote und des Materials.
-18. Erstellen einer monatlichen Fischfangstatistik zuhanden der Eidgenössischen Fischereiinspektion.
-19. Beurteilung von Gesuchen für Bojen, Bojenfelder, Stege und Uferbauten bezüglich ihrer Auswirkungen auf die Fischerei; Abfassung
-von Stellungnahmen zuhanden der zuständigen Amtsstelle.
-20. Gegenseitige Aushilfe in Brutanstalten und Anstreckanlage; Mithilfe
-beim Abfischen der kantonseigenen Aufzuchtgewässer.
+1. Zusätzliche Aufgaben am Ober- und Untersee
+§ 13
+1 Teilnahme an interkantonalen und internationalen Kontrollfahrten.
+§ 14
+1 Betreuung der Brutanstalten in Ermatingen und Romanshorn. *
+§ 15
+1 Organisation der Laichgewinnung und Durchführung des Fischeinsatzes.
+§ 16
+1 Ausübung der interkantonalen und internationalen Versuchsfischerei nach besonderen Anweisungen. *
+§ 17
+1 Unterhalt der Boote, der Dienstfahrzeuge und des Materials. *
+§ 18
+1 Erstellen einer monatlichen Fischfangstatistik der Berufsfischerei zuhanden des
+Bundesamtes für Umwelt. *
+§ 19
+1 Beurteilung von Gesuchen für Bojen, Bojenfelder, Stege und Uferbauten bezüglich
+ihrer Auswirkungen auf die Fischerei; Abfassung von Stellungnahmen zuhanden der
+zuständigen Amtsstelle.
+§ 20
+1 Gegenseitige Aushilfe in Brutanstalten; Mithilfe beim Abfischen der kantonseigenen Aufzuchtgewässer. *
 
-Zusätzliche Aufgaben an den Binnengewässern
-21. Betreuung kantonseigener und Überwachung privater Aufzuchtgewässer und -anlagen.
-22. Organisation der Laichgewinnung und Durchführung des Fischeinsatzes.
-23. Ausführung von Fischtransporten.
-24. Abfischen von Binnengewässern bei Gewässerverschmutzungen,
-Fischvergiftungen, Trockenlegungen und Bauarbeiten.
-25. Unterhalt des Dienstfahrzeuges, des Elektrofanggerätes und des
-übrigen Materials.
-26. Beurteilung von Gewässerkorrektionsprojekten und Wasserentnahmegesuchen; Abfassung von Stellungnahmen zuhanden der zuständigen Amtsstelle.
-27. Meldung von Bauten und Anlagen sowie Aufschüttungen im Hochwasserprofil an das Amt für Umweltschutz und Wasserwirtschaft.
-28. Mithilfe bei der Erbrütung von Forellenlaich für die thurgauischen
-Binnengewässer.
-
-1/2009
+2. Zusätzliche Aufgaben an den Binnengewässern
+§ 21
+1 Betreuung kantonseigener und Überwachung privater Aufzuchtgewässer und -anlagen.
 
 3
 
@@ -116,17 +113,122 @@ Binnengewässer.
 
 Fischereiaufseher - R des Departementes
 
-Besondere Verantwortlichkeiten
-Kreis I
-Kreis II
-Kreis III
-Kreis IV
+§ 22
+1
+
+Organisation der Laichgewinnung und Durchführung des Fischeinsatzes.
+
+§ 23
+1 Ausführung von Fischtransporten.
+§ 24
+1 Abfischen von Binnengewässern bei Gewässerverschmutzungen, Fischvergiftungen, Trockenlegungen und Bauarbeiten.
+§ 25 *
+1 Unterhalt des Dienstfahrzeuges, der Elektrofanggeräte und des übrigen Materials.
+§ 26
+1 Beurteilung von Gewässerkorrektionsprojekten und Wasserentnahmegesuchen;
+Abfassung von Stellungnahmen zuhanden der zuständigen Amtsstelle.
+§ 27
+1 Meldung von Bauten und Anlagen sowie Aufschüttungen im Hochwasserprofil an
+das Amt für Umwelt. *
+§ 28
+1 Mithilfe bei der Erbrütung von Forellenlaich für die thurgauischen Binnengewässer.
+
+3. Besondere Verantwortlichkeiten
+§ 29
+1 Besondere Verantwortlichkeiten
+1.
+Kreis I: Brutanstalt Romanshorn
+2.
+Kreis II: Brutanstalt Ermatingen
+3. * Kreis III: Brutanstalt Ermatingen
+4.
+Kreis IV: Aufzuchtgewässer
 
 4
 
-Brutanstalt Romanshorn
-Brutanstalt Ermatingen
-Thurgauisch-sanktgallische Anstreckanlage Ermatingen
-Aufzuchtgewässer
+923.121
 
-1/2009
+Fischereiaufseher - R des Departementes
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 1 Abs. 1
+§ 3 Abs. 1, 4.
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 8 Abs. 1
+§ 14 Abs. 1
+§ 16 Abs. 1
+§ 17 Abs. 1
+§ 18 Abs. 1
+§ 20 Abs. 1
+§ 25
+§ 27 Abs. 1
+§ 29 Abs. 1, 3.
+
+Beschluss
+04.09.1975
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+21.09.2010
+
+Inkrafttreten
+04.09.1975
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Amtsblatt
+ABl. 38/1975
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+38/2010
+
+5
