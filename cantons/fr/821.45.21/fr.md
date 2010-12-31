@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.45.21"
 title: "Verordnung über die Impfung gegen den Gebärmutterhalskrebs (Humanes Papillomavirus)"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/30376/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/30378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6317"
 format: "pdf"
 ---
@@ -43,25 +43,32 @@ La présente ordonnance a pour but de régler de manière simple, pratique et
 économique l’organisation et la prise en charge par l'AOS des vaccinations
 contre le HPV (cancer du col de l’utérus) effectuées dans le cadre du
 programme cantonal de vaccination.
+
 1
 
 Vaccination contre le cancer du col de l'utérus – O
 
+Art. 2
+
 821.45.21
 
-Art. 2
 Champ d’application
-1 Le programme cantonal de vaccination contre le HPV s’applique aux
-filles de 11 à 14 ans révolus, conformément aux recommandations de
-l’Office fédéral de la santé publique (OFSP) et de la Commission fédérale
-pour les vaccinations (CFV). Pour la phase de transition allant du 1er
-janvier 2008 au 31 décembre 2012, il s’applique également aux filles et
-jeunes femmes de 15 à 19 ans révolus.
-2 Dans la mesure du possible, les vaccinations se font au cycle
-d’orientation (CO), dans le cadre des programmes de vaccination scolaires.
-Les filles plus jeunes ne sont vaccinées avant le CO qu’en cas d’exception.
-Le cas échéant, elles sont vaccinées en cabinet privé, tout comme les filles
-ayant terminé le CO.
+
+1
+
+Le programme cantonal de vaccination contre le HPV s’applique aux
+filles de 11 à 14 ans, conformément aux recommandations de l’Office
+fédéral de la santé publique (OFSP) et de la Commission fédérale pour les
+vaccinations (CFV). Pour la phase de transition allant du 1er janvier 2008
+au 31 décembre 2012, il s’applique également aux filles et jeunes femmes
+de 15 à 19 ans. Pour la phase de transition allant du 1er janvier 2011 au 31
+décembre 2012, il s’applique aussi aux filles et jeunes femmes de 20 à 26
+ans.
+2 Dans la mesure du possible, les vaccinations se font au cycle d’orientation
+(CO), dans le cadre des programmes de vaccination scolaires. Les filles
+plus jeunes ne sont vaccinées avant le CO qu’en cas d’exception. Le cas
+échéant, elles sont vaccinées en cabinet privé, tout comme les filles ayant
+terminé le CO.
 3 Afin que la vaccination complète soit prise en charge par l’AOS, en tout
 cas la première des trois doses du vaccin doit être administrée avant la fin
 de la période durant laquelle la fille ou la jeune femme y a droit selon
@@ -85,13 +92,13 @@ médecin lui seront facturés au prix hors programme par le fournisseur du
 vaccin et pourront être utilisés par le ou la médecin en dehors du
 programme cantonal de vaccination.
 Art. 4
+
 Conditions d’approvisionnement
-Les médecins commandent les vaccins directement auprès du ou des
-fournisseurs admis par le canton, uniquement à l’aide des formules de
-commande officielles mises à leur disposition par le Service du médecin
-cantonal.
 
 1
+
+Les médecins commandent les vaccins directement auprès du ou des
+fournisseurs admis par le canton, uniquement à l’aide des formules de
 
 2
 
@@ -99,8 +106,9 @@ Vaccination contre le cancer du col de l'utérus – O
 
 821.45.21
 
+commande officielles mises à leur disposition par le Service du médecin
+cantonal.
 2 La livraison se fait franco-domicile pour les commandes de trois doses et
-
 plus. D’éventuels coûts supplémentaires facturés par le fournisseur pour
 des commandes inférieures (p. ex. frais administratifs ou de livraison pour
 petites quantités) sont à la charge du ou de la médecin et seront déduits par
@@ -118,12 +126,12 @@ de la marchandise dès sa réception et assure la chaîne du froid, le stockage
 et la manutention des vaccins en bonne et due forme ainsi que le suivi des
 dates de péremption.
 6 Le fournisseur du vaccin garantit que les doses ont une durée de
-conservation d’au moins six mois à la livraison. Si la durée de
-conservation est inférieure, le ou la médecin peut, durant les trente jours
-suivant la date de péremption et à la charge du fournisseur du vaccin,
-échanger les doses concernées pas encore écoulées.
-7 Pour des questions de qualité, les fournisseurs de vaccins ne reprennent
-ni n’échangent les doses de vaccins livrées en bonne et due forme, à
+conservation d’au moins six mois à la livraison. Si la durée de conservation
+est inférieure, le ou la médecin peut, durant les trente jours suivant la date
+de péremption et à la charge du fournisseur du vaccin, échanger les doses
+concernées pas encore écoulées.
+7 Pour des questions de qualité, les fournisseurs de vaccins ne reprennent ni
+n’échangent les doses de vaccins livrées en bonne et due forme, à
 l’exception du cas mentionné à l’alinéa 6.
 Art. 5
 
@@ -141,14 +149,15 @@ médecin des contre-indications aux vaccins ainsi que le contrôle préalable
 des livrets de vaccinations en vue de la commande du nombre exact de
 vaccins nécessaires pour les séances de vaccinations et l’inscription dans le
 carnet de vaccinations.
-4 Les médecins scolaires participant aux séances d’information des élèves
-et de leurs parents ont droit à une rémunération au tarif forfaitaire de 190
 3
 
 Vaccination contre le cancer du col de l'utérus – O
 
 821.45.21
 
+4 Les médecins scolaires participant aux séances d’information des élèves
+
+et de leurs parents ont droit à une rémunération au tarif forfaitaire de 190
 francs par présentation (y compris la préparation), indépendamment du
 nombre de personnes y assistant. L’audience d’une telle présentation
 devrait idéalement grouper les élèves d’une même année scolaire au sein
@@ -176,32 +185,39 @@ c) commune de domicile ;
 d) canton de domicile ;
 e) statut de la vaccination (1re, 2e ou 3e dose).
 4 Le Service du médecin cantonal peut demander des informations
-complémentaires et édicter des directives en vue d’améliorer l’efficience
-du programme de vaccination. Le ou la médecin est tenu-e de collaborer
+complémentaires et édicter des directives en vue d’améliorer l’efficience du
+programme de vaccination. Le ou la médecin est tenu-e de collaborer
 étroitement avec ce Service et de suivre ses directives.
 Art. 7
+
 Contrôle
+
 En cas d’irrégularités, concernant notamment l’utilisation de vaccins
 commandés dans le cadre du programme cantonal pour des personnes qui
 n'y ont pas droit, le Service du médecin cantonal prend les mesures qui
 s’imposent. Il peut notamment suspendre ou exclure du programme
 cantonal le ou la médecin concerné-e. Les frais liés à l’exécution des
 mesures sont à la charge du ou de la médecin concerné-e..
-Art. 8
-Mise en œuvre
-La Direction de la santé et des affaires sociales est chargée de la mise en
-œuvre de la présente ordonnance. A cette fin, elle est compétente pour
+
 4
 
 Vaccination contre le cancer du col de l'utérus – O
 
+Art. 8
+
 821.45.21
 
+Mise en œuvre
+
+La Direction de la santé et des affaires sociales est chargée de la mise en
+œuvre de la présente ordonnance. A cette fin, elle est compétente pour
 adhérer, au nom du canton de Fribourg, aux contrats cadres passés entre la
 CDS et les fournisseurs de vaccins ainsi qu’aux contrats cantonaux de
 livraison avec les fournisseurs de vaccins.
 Art. 9
+
 Entrée en vigueur
+
 Cette ordonnance entre en vigueur avec effet rétroactif au 1er juillet 2008.
 
 5
