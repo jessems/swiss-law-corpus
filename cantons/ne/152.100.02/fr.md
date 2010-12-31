@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.02"
 title: "Règlement d'organisation du Département de la santé et des affaires sociales"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/64044/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12243"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mars
 Règlement
 d'organisation du Département de la santé et des affaires
 sociales
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -64,7 +68,7 @@ a) de conseiller et assister la cheffe ou le chef de département;
 b) de gérer et administrer le secrétariat de la cheffe ou du chef de
 département;
 c) d'assurer la coordination des activités internes au département;
-d) d'assurer la coordination interdépartementale;
+
 o
 
 FO 2010 N 12
@@ -76,6 +80,7 @@ RSN 152.100.0
 1
 
 152.100.02
+d) d'assurer la coordination interdépartementale;
 e) de coordonner et de contrôler les procédures financières;
 f) d'assumer les tâches lui incombant pour le département, en matière de
 ressources humaines;
@@ -84,12 +89,21 @@ Service de la
 santé publique
 1. Généralités
 
-Art. 5 1Le service de la santé publique est l'organe d'exécution du
+Art. 5)3 1Le service de la santé publique est l'organe d'exécution du
 département en matière de santé publique.
 2
 
 Il assume les tâches qui lui sont confiées par la législation dans le domaine de
 la santé publique.
+3
+
+Il comprend, outre la direction du service:
+
+a) l'office de la surveillance, de la prévention des maladies et de la promotion
+de la santé;
+b) l'office des prestataires ambulatoires;
+c) l'office des hôpitaux et des institutions psychiatriques;
+d) l'office du maintien à domicile et de l'hébergement.
 2. Médecin
 cantonal et
 pharmacien
@@ -144,6 +158,15 @@ cantonal de l’accueil extrafamilial des enfants.
 Il comprend:
 
 a) l'office des mineurs de La Chaux-de-Fonds;
+3)
+
+2
+
+er
+
+Modifié par A du 19 janvier 2011 (FO 2011 N°3) avec effet au 1 janvier 2011
+
+152.100.02
 b) l’office des mineurs de Neuchâtel;
 c) l'office des tutelles;
 d) l'office de l'accueil extrafamilial.
@@ -162,13 +185,10 @@ finales
 
 Art. 11
 
-2
-
 1
 
 Le présent règlement entre en vigueur le 1er avril 2010.
 
-152.100.02
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
