@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60"
 title: "Loi sur le tourisme"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/176443/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31512"
 format: "pdf"
 ---
@@ -247,7 +247,7 @@ faillite, du 11 avril 1889.
 Art. 35(6) Prescription
 L'action pénale et la peine se prescrivent par 5 ans.
 Art. 36(5) Recours
-Les décisions de l'autorité de perception prises en application de la présente loi peuvent faire l'objet d'un recours au Tribunal administratif.
+Les décisions de l'autorité de perception prises en application de la présente loi peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (10).
 
 Titre V(5) Dispositions finales et transitoires
 Art. 37 Disposition d’exécution
@@ -288,11 +288,13 @@ Entrée en vigueur
 26.06.2008
 27.09.2009
 31.08.2010
+01.01.2011
 
 27.01.2007
 01.01.2009
 01.01.2010
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 20/2
@@ -306,3 +308,4 @@ a. : 17/1a, 17/1b, 17/1c, chap. II du titre III 20-21, chap. III du titre III 22
 7. n.t. : 32/1, 32/2, 32/3
 8. n.t. : 10/a
 9. n.t. : rectification selon 7C/1, B 2 05 (2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3)
+10. n.t. : rectification selon 7C/1, B 2 05 (36)
