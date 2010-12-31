@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "211.110"
 title: "Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/11796/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/11798/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3023"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ V vom 13. 4. 1922.
 2)
 
 1
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
@@ -156,7 +156,7 @@ SG 153.110).
 § 36 gestrichen durch RRB vom 24. 8. 1982 (wirksam seit 29. 8. 1982).
 
 3
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
@@ -300,7 +300,7 @@ b) 1% vom Einkommen aus Erwerbstätigkeit, Ersatzeinkommen sowie Eingängen aus 
 vom Vormund, Beirat oder Beistand effektiv verwaltet werden.
 
 5
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
@@ -333,7 +333,7 @@ In verwickelten Fällen und bei höherem Vermögensinteresse kann die Gebühr
 bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 1972.
-IIa. Gebühren des Erziehungsdepartements21a)
+IIa. Gebühren des Erziehungsdepartements22)
 CHF 35 bis CHF 850 werden erhoben für:
 Adoptionsverfügung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -346,7 +346,7 @@ EG
 In verwickelten Fällen kann die Gebühr bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 1972.
-III. Gebühren des Departements für Wirtschaft, Soziales und Umwelt22)
+III. Gebühren des Departements für Wirtschaft, Soziales und Umwelt23)
 CHF 35 bis CHF 850 werden erhoben für:
 ZGB Art.
 1. Genehmigung einer Abfindungsvereinbarung . . . . . 288
@@ -363,13 +363,12 @@ Abschn. II in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5. 1992);
 Ziff. 1 und 4 gestrichen durch RRB vom 17. 10. 1995 (wirksam seit 1. 1. 1996);
 dadurch wurden die bisherigen Ziff. 2, 3 und 5–12 zu Ziff. 1–10; Ziff. 2 aufgehoben durch § 10 der V über die Stiftungsaufsicht vom 3. 2. 2004 (wirksam seit
 1. 2. 2004, publiziert am 7. 2. 2004); Ziff. 3 und 4 aufgehoben durch RRB vom
-26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010); Ziff. 5–9 aufgehoben durch den vorerwähnten § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
-2008.
+26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010); Ziff. 5–9 aufgehoben durch den vorerwähnten § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008.
 21)
 § 38 Abschn. II Ziff. 1: Laut Bundesgerichtsurteil vom 2. 2. 2000 darf für Namensänderungen gemäss Art. 30 Abs. 2 ZGB keine Gebühr erhoben werden.
-21a)
-Abschn. IIa. eingefügt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010).
 22)
+Abschn. IIa. eingefügt durch RRB vom 26. 1. 2010 (wirksam seit 1. 1. 2010, publiziert am 30. 1. 2010).
+23)
 § 38 Abschn. III in der Fassung von § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
@@ -400,7 +399,7 @@ In verwickelten Fällen und bei höherem Vermögensinteresse kann die Gebühr
 bis zu 100% erhöht werden.
 Vorbehalten bleibt § 9 des Gesetzes über die Verwaltungsgebühren vom 9. März
 1972.
-IV. Gebühren des Regierungsrates23)
+IV. Gebühren des Regierungsrates24)
 Fr. 200.– bis Fr. 2000.– werden erhoben für:
 Entscheide betreffend Änderung des Stiftungszweckes
 oder der Stiftungsorganisation sowie Zusammenlegung
@@ -422,7 +421,7 @@ IV. Sachenrecht
 
 a. pflanzenschutz
 a) Blumen und Sträucher
-§ 39. 24)
+§ 39. 25)
 b) Rechtes Rheinufer zwischen Verbindungsbrücke und
 Grenzacherhorn
 § 40. An dem rechten noch unüberbauten Rheinufer zwischen Verbindungsbahn und Grenzacherhorn dürfen am Terrain keine Veränderungen oder Verwendungen vorgenommen werden, welche den dortigen Pflanzenwuchs zu schädigen geeignet sind.
@@ -430,16 +429,16 @@ Grenzacherhorn
 Vorbehalten bleiben die für den Uferschutz notwendigen Vorkehren
 und, soweit sie nach den §§ 42ff. gestattet sind, Überbauungen oder Benützungen für Rheinschiffahrtszwecke.
 
-23)
+24)
 
 § 38 Abschn. IV in der Fassung des RRB vom 12. 5. 1992 (wirksam seit 17. 5.
 1992).
-24)
+25)
 § 39 aufgehoben durch § 29 der V über den Natur- und Landschaftsschutz vom
 8. 9. 1998 (wirksam seit 8. 11. 1998, SG 789.110).
 
 7
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
@@ -449,12 +448,12 @@ c) Bäume
 § 41. Zum Schutze besonders schöner Bäume kann der Regierungsrat die geeigneten Massnahmen ergreifen; er ist befugt, ihre Beseitigung, Verstümmelung oder sonstige Beeinträchtigung zu untersagen.
 Vorbehalten bleiben Überbauungen, soweit sie nach den §§ 42ff. gestattet sind.
 
-b. stadtbildpflege und denkmalschutz25)
-§§ 42–47.26)
+b. stadtbildpflege und denkmalschutz26)
+§§ 42–47.27)
 
-1a. Überwachung (EG § 200)27)
+1a. Überwachung (EG § 200)28)
 
-§ 47.27) Zuständig für die Überwachung und Auslobung der Tilgung
+§ 47.28) Zuständig für die Überwachung und Auslobung der Tilgung
 der Anleihensobligationen mit Gültsicherung und bei Seriengülten ist
 das Justiz- und Sicherheitsdepartement.
 
@@ -465,31 +464,31 @@ a. veröffentlichung von eigentumseintragungen
 2
 Die Veröffentlichung ist gebührenfrei.
 
-b. anmeldepflicht von eigentumsübergängen28)
-§ 49.28)
+b. anmeldepflicht von eigentumsübergängen29)
+§ 49.29)
 
-c. aufsicht über das grundbuch- und vermessungsamt29)
-§ 50.30) Das Grundbuch- und Vermessungsamt wird zweimal im Jahr,
+c. aufsicht über das grundbuch- und vermessungsamt30)
+§ 50.31) Das Grundbuch- und Vermessungsamt wird zweimal im Jahr,
 und zwar das eine Mal durch die Vorsteherin oder den Vorsteher des
 Bau- und Verkehrsdepartements, das andere Mal durch ein Mitglied
 der Grundbuch- und Vermessungskommission, inspiziert.
-25)
+26)
 
 Titel in der Fassung der V vom 22. 12. 1980.
 §§ 42–46 aufgehoben durch § 108 der Bau- und PlanungsV vom 19. 12. 2000
 (wirksam seit 1. 1. 2001).
-27)
+28)
 Titel 1a und § 47 eingefügt durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-28)
-Abschn. B mit § 49 aufgehoben durch RRB vom 21. 2. 1912.
 29)
-Abschn. C in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
+Abschn. B mit § 49 aufgehoben durch RRB vom 21. 2. 1912.
 30)
+Abschn. C in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
+31)
 § 50 Abs. 1 und 2 in der Fassung von § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110); Abs. 3 in
 der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1. 2003).
-26)
+27)
 
 8
 
@@ -504,7 +503,7 @@ Beschwerden wegen der Amtsführung des Grundbuch- und Vermessungsamts sind dem B
 Die Oberaufsicht des Bundes bleibt vorbehalten. Das Beschwerdeverfahren bei Abweisungsverfügungen richtet sich nach Bundesrecht.
 
 d. grundbuchgebühren
-§ 51.31)
+§ 51.32)
 1. Allgemeines
 a) Minimal- und Maximalgebühr bei Promilleansätzen
 Die Gebühr wird mindestens vom Steuerwert berechnet, wenn sie
@@ -530,14 +529,14 @@ Anlegung einer Parzelle oder Eintragung eines Parzellenindexes:
 Fr. 100.–.
 Löschung einer Parzelle: Fr. 50.–.
 
-31)
+32)
 
 § 51: Ziff. 1 bis 8 in der Fassung des RRB vom 7. 1. 2003 (wirksam seit 19. 1.
 2003); Ziff. 9 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12.
 2006).
 
 9
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
@@ -620,16 +619,16 @@ b) Mahngebühren ab zweiter Mahnung . . . . . . . . . . . . je Fr. 40.–
 c) Umtriebsgebühr für Inkassomassnahmen . . . . . . . . . . . Fr. 50.–
 Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 11
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
 Ergänzungserlasse zum Bundeszivilrecht
 
-§ 51a.32)
+§ 51a.33)
 
-e. vermessungsgebühren33)
-§ 52.33) Das Grundbuch- und Vermessungsamt bezieht folgende Gebühren:
+e. vermessungsgebühren34)
+§ 52.34) Das Grundbuch- und Vermessungsamt bezieht folgende Gebühren:
 1. Absteckung und Stein- und Bolzensetzungen
 a) Absteckung von Bau- und Strassenlinien, Baufluchten, Grenzen
 für die erste Linie, pro Auftrag . . . . . . . . . . . . . . . .
@@ -662,8 +661,8 @@ bei schwer zugänglichen Baustellen oder anderen erschwerten Arbeitsbedingungen 
 Zeitaufwand gemäss Ziff. 7 lit. b berechnet.
 Grenzsteine, Grenzbolzen und Pfähle werden zum Selbstkostenpreis, unter Berechnung der Transportkosten, an Ort und Stelle geliefert.
 
-32)
 33)
+34)
 
 12
 
@@ -729,7 +728,7 @@ für Orthofotos und historische Planwerke (grossmassstäblich) sowie Pläne der 
 Fr. 331.–
 
 13
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
@@ -837,7 +836,7 @@ Bei Nichtvollziehbarkeit eines Mutations- oder Servitutplanes
 infolge öffentlich-rechtlicher Hindernisse können die vorstehenden Gebühren ebenfalls angemessen reduziert werden.
 
 15
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
@@ -900,8 +899,8 @@ Einführungsgesetz zum ZGB: V
 
 211.110
 
-7.34) Gebührenberechnung
-a) 35) Die Gebühren, welche nicht nach der Zeit berechnet werden,
+7.35) Gebührenberechnung
+a) 36) Die Gebühren, welche nicht nach der Zeit berechnet werden,
 beziehen sich auf den Stand vom 1. Januar 2002. Sie werden erhöht
 um einen Teuerungszuschlag, der sich nach der Vereinbarung über
 die «Honorarordnungen für Arbeiten in der amtlichen Vermessung, Ausgabe 1966» zwischen der Konferenz der kantonalen Vermessungsämter (KKVA) der IGS (Ingenieur-Geometer Schweiz –
@@ -911,7 +910,7 @@ Vermessung und Kulturtechnik) mit Stand vom 1. Januar 2002
 Kreisschreiben von der Eidg. Vermessungsdirektion den Kantonen mitgeteilt.
 Bei Änderungen des Anwendungsfaktors bestimmt das Bau- und
 Verkehrsdepartement den Zeitpunkt seines Inkrafttretens.
-b) 36) Für in dieser Gebührenordnung nicht besonders aufgeführte Arbeiten wird die Gebühr nach der Zeit gemäss der von der Koordination der Bau- und Liegenschaftsorgane des Bundes (KBOB) erarbeiteten und vom Bund anerkannten Regieansätze berechnet.
+b) 37) Für in dieser Gebührenordnung nicht besonders aufgeführte Arbeiten wird die Gebühr nach der Zeit gemäss der von der Koordination der Bau- und Liegenschaftsorgane des Bundes (KBOB) erarbeiteten und vom Bund anerkannten Regieansätze berechnet.
 Bei Änderungen der Stundenansätze bestimmt das Bau- und Verkehrsdepartement den Zeitpunkt ihres Inkrafttretens.
 c) Die Gebührensätze berücksichtigen keine Mehrwertsteuer. Untersteht eine Leistung der Mehrwertsteuer, so wird diese zum
 massgebenden Rechnungsbetrag hinzugezählt. Ebenso werden
@@ -925,21 +924,21 @@ gebührenpflichtige Verrichtung durch das Verhalten eines einzelnen
 Grundeigentümers bzw. Baurechtsberechtigten, oder durch den Zustand einer Liegenschaft veranlasst, so hat der betreffende Eigentümer
 bzw. Baurechtsberechtigte die Gebühr allein zu tragen.
 
-34)
+35)
 
 § 52 Ziff 7 lit. a und b geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12.
 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-35)
+36)
 § 52 Ziff. 7 lit. a: Massgeblich ist seit 1. 1. 2006 der durch das Eidgenössische Justiz- und Polizeidepartement (Kreisschreiben Nr. 2005/05 vom 19. 12. 2005 der
 Eidgenössischen Vermessungsdirektion) genehmigte Anwendungsfaktor 443.
-36)
+37)
 § 52 Ziff. 7 lit. b: Massgeblich sind seit 1. 1. 2006 die durch das Eidgenössische
 Justiz- und Polizeidepartement (Kreisschreiben Nr. 2005/05 vom 19. 12. 2005
 der Eidgenössischen Vermessungsdirektion) genehmigten Ansätze. Die jeweils geltende Honorartabelle liegt beim Grundbuch- und Vermessungsamt
 auf und kann dort eingesehen werden.
 
 17
-1. 1. 2010 83
+1. 1. 2011 86
 
 211.110
 
@@ -960,29 +959,23 @@ V. Obligationenrecht
 Viehwährschaft
 Verordnung betreffend das Verfahren bei der
 Gewährleistung im Viehhandel vom 14. November 1911, 5–15
-§ 53. Zuständige Behörde für das Vorverfahren bei der Gewährleistung im Viehhandel ist ein Zivilgerichtspräsident.
-2
-Zivilprozesse über Viehwährschaft sind als dringliche im Sinne der
-Zivilprozessordnung zu behandeln. Sie sollen binnen sechs Monaten
-seit Anhebung der Klage durch Haupturteil der letzten kantonalen Instanz erledigt werden.
+§ 53.38)
 Zuständige Behörde für die Bewilligung berufsmässiger Ehe- oder Partnerschaftsvermittlung gemäss Art. 406c Abs. 1 OR (EG § 215a)
-§ 53a.37) Das Departement für Wirtschaft, Soziales und Umwelt ist
+§ 53a.39) Das Departement für Wirtschaft, Soziales und Umwelt ist
 das für die Bewilligung und Aufsicht über die berufsmässige Ehe- oder
 Partnerschaftsvermittlung von Personen oder an Personen aus dem
-Ausland zuständige Departement. Ihm steht zur Erfüllung der Aufgaben das Amt für Wirtschaft und Arbeit38) zur Verfügung.
-Handelsregister (EG § 217)39)
-§ 53b.39) Die Aufsicht über das Handelsregister obliegt dem Justizund Sicherheitsdepartement.
+Ausland zuständige Departement. Ihm steht zur Erfüllung der Aufgaben das Amt für Wirtschaft und Arbeit40) zur Verfügung.
 
-37)
+38)
 
+§ 53 aufgehoben durch RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
 § 53a eingefügt durch RRB vom 31. 8. 1999 (wirksam seit 1. 1. 2000) und geändert durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1.
 2009, publiziert am 18. 3. 2009, SG 153.110).
-38)
+40)
 Umbenennung «Kantonales Amt für Industrie, Gewerbe und Arbeit
 (KIGA)» in «Amt für Wirtschaft und Arbeit (AWA)» durch RRB vom 4. 11.
 2003 (wirksam seit 1. 1. 2004).
 39)
-§ 53b eingefügt durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 
 18
 
@@ -990,15 +983,24 @@ Einführungsgesetz zum ZGB: V
 
 211.110
 
+Handelsregister (EG § 217)41)
+§ 53b.41) Die Aufsicht über das Handelsregisteramt obliegt dem Justiz- und Sicherheitsdepartement.
+2
+Der Entscheid über Beschwerden gegen Verfügungen des Handelsregisteramts obliegt dem Appellationsgericht als Verwaltungsgericht.
+
 VI. Schlusstitel des ZGB
 Gebühren für Beglaubigungen (EG 230)
-§ 54.40) Die Gebühr für notarialische Beglaubigungen wird durch das
+§ 54.42) Die Gebühr für notarialische Beglaubigungen wird durch das
 Notariatsgesetz bestimmt.
 
-40)
+41)
 
+§ 53b (eingefügt durch § 3 Ziff. 15 der ZuständigkeitsV vom 9. 12. 2008) in der
+Fassung des RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2010, publiziert am
+29. 12. 2010).
+42)
 § 54 teilweise gestrichen durch V betreffend die Gebühren der Staatskanzlei
 vom 13. 12. 1935.
 
 19
-1. 1. 2010 83
+1. 1. 2011 86
