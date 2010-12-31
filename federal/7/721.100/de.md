@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Bundesgesetz vom 21. Juni 1991 über den Wasserbau (Wasserbaugesetz, WBG)"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080801-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 721.100
 
-vom 21. Juni 1991 (Stand am 1. August 2008)
+vom 21. Juni 1991 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24 und 24bis der Bundesverfassung1,
@@ -70,9 +70,10 @@ Anforderungen
 
 dass der vorhandene Hochwasserschutz, insbesondere die Abflusskapazität, erhalten
 bleibt.
-2 Bei Eingriffen in das Gewässer muss dessen natürlicher Verlauf möglichst bei-
+2 Bei Eingriffen in das Gewässer muss dessen natürlicher Verlauf möglichst beibe-
 
-behalten oder wiederhergestellt werden. Gewässer und Ufer müssen so gestaltet werden, dass:
+halten oder wiederhergestellt werden. Gewässer und Gewässerraum müssen so
+gestaltet werden, dass:3
 a.
 
 sie einer vielfältigen Tier- und Pflanzenwelt als Lebensraum dienen können;
@@ -101,7 +102,7 @@ verständigen sich über die Aufteilung der Kosten.
 teilung der Kosten nicht einigen, so entscheidet der Bundesrat.
 
 3. Abschnitt: Finanzielle Leistungen des Bundes
-Art. 63
+Art. 64
 
 Abgeltungen an Massnahmen des Hochwasserschutzes
 
@@ -111,6 +112,7 @@ nen, Menschen und erhebliche Sachwerte vor den Gefahren des Wassers zu schützen
 2 Er leistet Abgeltungen namentlich für:
 
 3
+4
 
 2
 
@@ -125,40 +127,37 @@ die Erstellung von Gefahrenkatastern und Gefahrenkarten, die Einrichtung
 und den Betrieb von Messstellen sowie den Aufbau von Frühwarndiensten
 zur Sicherung von Siedlungen und Verkehrswegen.
 
+Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan.
+2011 (AS 2010 4285; BBl 2008 8043 8079).
 Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 721.100
 
-Wasserbau
+Wasserbau. BG
 
-Art. 74
-
-Finanzhilfen an Renaturierungen
-
-Der Bund kann im Rahmen der bewilligten Kredite Finanzhilfen zur Renaturierung
-von Gewässern leisten, die wasserbaulich belastet sind.
-Art. 85
+Art. 75
+Art. 86
 
 Form der Beiträge
 
-1 Der Bund gewährt den Kantonen die Finanzhilfen und Abgeltungen als globale
+1 Der Bund gewährt den Kantonen die Abgeltungen als globale Beiträge auf der
 
-Beiträge auf der Grundlage von Programmvereinbarungen.
-2 Für besonders aufwändige Projekte können den Kantonen die Abgeltungen und
+Grundlage von Programmvereinbarungen.
+2 Für besonders aufwendige Projekte können den Kantonen die Abgeltungen einzeln
 
-Finanzhilfen einzeln gewährt werden.
-Art. 96
+gewährt werden.
+Art. 97
 
 Voraussetzungen der Beiträge
 
 1 Beiträge werden nur gewährt für Massnahmen, die auf einer zweckmässigen Pla-
 
-nung beruhen, die gesetzlichen Anforderungen erfüllen und ein gutes KostenNutzen-Verhältnis aufweisen.
+nung beruhen, die gesetzlichen Anforderungen erfüllen und ein gutes Kosten-Nutzen-Verhältnis aufweisen.
 2 Der Bundesrat regelt die Voraussetzungen im Einzelnen und erlässt Vorschriften
 
 namentlich über die Höhe der Beiträge und die anrechenbaren Kosten.
-Art. 107
+Art. 108
 
 Bereitstellung der Mittel
 
@@ -174,29 +173,6 @@ bereitgestellt.
 liche Mittel beanspruchen, sind der Bundesversammlung mit separater Botschaft
 vorzulegen.
 
-4
-
-5
-
-6
-
-7
-
-Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-
-3
-
-721.100
-
-Öffentliche Werke
-
 4. Abschnitt: Vollzug und Aufsicht
 Art. 11
 
@@ -207,7 +183,27 @@ Bund
 3 Er kann Massnahmen, die den Hochwasserschutz gefährden, verbieten oder ver-
 
 langen, dass sie rückgängig gemacht werden.
+5
+6
+7
+
+8
+
+Aufgehoben durch Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), mit Wirkung
+seit 1. Jan. 2011 (AS 2010 4285; BBl 2008 8043 8079).
+Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Renaturierung), in Kraft seit 1. Jan.
+2011 (AS 2010 4285; BBl 2008 8043 8079).
+Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+Fassung gemäss Ziff. II 14 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+
+3
+
+721.100
 Art. 12
+
+Öffentliche Werke
 
 Kantone
 
@@ -250,25 +246,27 @@ Art. 15
 Aufteilung der Kosten
 
 Die Kosten für Erhebungen und Forschungsarbeiten, die sowohl im gesamtschweizerischen Interesse als auch im Interesse von Kantonen oder Dritten liegen, werden
-nach der Interessenlage aufgeteilt. Können sich die Beteiligten nicht einigen, so entscheidet das Eidgenössischen Departement für Umwelt, Verkehr, Energie und
-Kommunikation8 (Departement).
-8
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-
-721.100
-
-Wasserbau
+nach der Interessenlage aufgeteilt. Können sich die Beteiligten nicht einigen, so entscheidet das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation9 (Departement).
 
 6. Abschnitt: Verfahren
 Art. 16
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.9
+Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.10
+9
+10
+
+4
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in
+Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+721.100
+
+Wasserbau. BG
+
 Art. 17
 
 Enteignung
@@ -278,7 +276,7 @@ Enteignung
 digen Rechte enteignen oder diese Befugnis Dritten übertragen.
 2 Die Kantone können in ihren Ausführungsvorschriften das Enteignungsgesetz vom
 
-20. Juni 193010 als anwendbar erklären. Sie sehen vor, dass:
+20. Juni 193011 als anwendbar erklären. Sie sehen vor, dass:
 a.
 
 die Kantonsregierung über streitig gebliebene Einsprachen entscheidet;
@@ -299,41 +297,32 @@ Art. 18
 
 Aufhebung und Änderung bisherigen Rechts
 
-1. Die Artikel 1–3, 4–12 und 13 des Bundesgesetzes vom 22. Juni 187711
-über die Wasserbaupolizei werden aufgehoben.
-2. Das Bundesgesetz vom 22. Juni 1877 über die Wasserbaupolizei
-wird wie folgt geändert:
-Art. 12bis
-...
-Art. 1912
+...12
+Art. 1913
 Art. 20
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-9
-10
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens: 1. Januar 199314
+
 11
 12
+13
+14
 
-Fassung gemäss Anhang Ziff. 66 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
 SR 711
-SR 721.10. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 1993 234 konsultiert werden.
 Aufgehoben durch Ziff. II 29 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+BRB vom 13. Jan. 1993
 
 5
 
 721.100
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 199313
-
-13
 
 6
-
-BRB vom 13. Jan. 1993 (AS 1993 239).
 
 Öffentliche Werke
