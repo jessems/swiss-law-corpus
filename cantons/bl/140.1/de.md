@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/12995/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/12997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "pdf"
 ---
@@ -156,14 +156,14 @@ Kantonales Sozialamt
 Kantonsspital Bruderholz
 Kantonsspital Laufen
 Kantonsspital Liestal
-Kantonspolizei
 Landwirtschaftliches Zentrum Ebenrain
 Lufthygieneamt beider Basel
 Massnahmezentrum für junge Erwachsene Arxhof
 Motorfahrzeugkontrolle
 Personalamt
+Polizei Basel-Landschaft2
 Rechtsdienst
-...2
+...3
 Schulpsychologischer Dienst
 Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft
 Sicherheitsinspektorat
@@ -173,7 +173,7 @@ Staatsarchiv
 Statistisches Amt
 Steuerverwaltung
 Tiefbauamt
-Amt für Geoinformation3
+Amt für Geoinformation4
 
 4
 
@@ -212,21 +212,17 @@ Der Regierungsrat bezeichnet die Beamten, die zur Vornahme von Beglaubigungen be
 
 1
 
-Ausserdem hat jede Direktion ein Generalsekretariat.4
-D.
+Ausserdem hat jede Direktion ein Generalsekretariat.5
 
 §5
 Anstalten und Vereinigungen
 Anstalten und Vereinigungen des öffentlichen oder privaten Rechts, denen die
 Erfüllung öffentlicher Aufgaben übertragen worden ist, werden vom Regierungsrat
-1
-2
-3
-4
 
-140.1
+D.
 
 Fassung vom 11. Dezember 2008 (GS 36.888), in Kraft seit 1. Februar 2009.
+Fassung vom 12. März 2009 (GS 37.96), in Kraft seit 1. Januar 2011.
 Aufgehoben am 13. Dezember 2007 (GS 36.449), mit Wirkung ab 1. Januar 2008.
 Fassung vom 11. Dezember 2008 (GS 36.888), in Kraft seit 1. Februar 2009.
 Fassung vom 20. September 2001 (GS 34.257), in Kraft seit 1. Januar 2002.
@@ -244,6 +240,14 @@ Reinach.
 Der Bezirksschreibereibezirk Binningen mit Amtssitz in Binningen umfasst die
 
 1
+
+1
+2
+3
+4
+5
+
+140.1
 
 5
 
@@ -338,6 +342,14 @@ Bemerkungen
 
 12.03.2009
 
+37.85
+
+01.01.2011
+
+mit EG StPO
+
+12.03.2009
+
 37.208
 
 01.09.2010
@@ -423,3 +435,9 @@ Nicht online verfügbar
 Nicht online verfügbar
 
 Im Zusammenhang mit dem Finanzkontrollgesetz
+
+7
+
+86 - 1.1.2011
+
+140.1
