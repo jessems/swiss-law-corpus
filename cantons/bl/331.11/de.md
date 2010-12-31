@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/9929/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/9930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2010
+1. Januar 2011
 
 331.11
 
@@ -133,7 +133,7 @@ Ramlinsburg
 GS 25.427, SGS 331
 Fassung vom 28. November 2006 (GS 35.1043), in Kraft seit 1. Januar 2007.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 2
 
@@ -316,7 +316,7 @@ Fassung vom 23. September 2008 (GS 36.779), in Kraft seit 1. Januar 2009.
 Fassung vom 23. September 2008 (GS 36.779), in Kraft seit 1. Januar 2009.
 Fassung vom 20. Oktober 2009 (GS 36.1214), in Kraft seit 21. Oktober 2009.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 4
 
@@ -344,7 +344,7 @@ stehen kommen.
 ein Zimmer.
 3. Für die Kosten der wöchentlichen Heimkehr: die notwendigen Fahrkosten,
 in der Regel die Kosten des öffentlichen Verkehrsmittels.
-d. 2 Die Mehrkosten bei Schicht- oder Nachtarbeit:
+d.2 Die Mehrkosten bei Schicht- oder Nachtarbeit:
 Für jeden ausgewiesenen Tag mit durchgehender, mindestens achtstündiger
 Schicht- oder Nachtarbeit für die Mehrkosten gegenüber der normalen Verpflegung zu Hause 15 Fr., bei ganzjähriger Schicht- oder Nachtarbeit 3200 Fr.
 pro Jahr. Der Schichtarbeit wird die gestaffelte (unregelmässige) Arbeitszeit
@@ -411,7 +411,7 @@ nur abziehen, sofern der unselbständige Erwerb höher ist als der selbständige
 
 Fassung vom 23. September 2008 (GS 36.779), in Kraft seit 1. Januar 2009.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 6
 
@@ -445,11 +445,14 @@ werden oder wenn die Unternehmung liquidiert oder ausser Kanton verlegt wird.
 6
 In begründeten Fällen können höhere oder zeitlich länger dauernde als die in
 den Absätzen 3, 4 und 5 begrenzten Rücklagen gewährt werden.
+§ 51
 
-7
-
-331.11
-
+Privilegierte Besteuerung des Liquidations- bzw.
+Grundstückgewinnes (§§ 36 bis und 80 bis StG)
+Für die privilegierte Besteuerung des Liquidations- resp. Grundstückgewinnes
+gemäss den §§ 36 bis und 80bis des Steuergesetzes kommen die Bestimmungen
+der Verordnung über die Besteuerung der Liquidationsgewinne bei definitiver
+Aufgabe der selbstständigen Erwerbstätigkeit zur Anwendung.
 §6
 
 Anteil des Einkommens aus landwirtschaftlicher Nutzung
@@ -457,6 +460,14 @@ Anteil des Einkommens aus landwirtschaftlicher Nutzung
 Ein erheblicher Teil des Einkommens aus Landwirtschaft im Sinne von § 10
 Absatz 2 des Dekrets ist in der Regel dort anzunehmen, wo der Steuerpflichtige
 mindestens 1/3 seines Erwerbseinkommens aus landwirtschaftlicher Bewirtschaftung erzielt.
+1
+
+Fassung vom 14. Dezember 2010 (GS 37.344), in Kraft seit 1. Januar 2011.
+
+7
+
+331.11
+
 §7
 
 Ertragswert von Grund und Boden, Bemessungsperiode
@@ -469,28 +480,27 @@ Der Ertragswert von Gebäuden, die weder landwirtschaftlichen oder forstwirtscha
 folgenden Kapitalisierungssätzen zu bestimmen:
 Zustand, Ausbau
 
+A ltersgruppe 1
+(bis 20 Jahre)
+
+A ltersgruppe 2
+(20–50 Jahre)
+
+A ltersgruppe 3
+(über 50 Jahre)
+
 sehr gut
 mittelmässig
 schlecht
-
-A ltersgruppe 1
-(bis 20 Jahre)
 
 6 %
 6 1 /2 %
 7 %
 
-A ltersgruppe 2
-(20–50 Jahre)
-1
-
-6 /2 %
+6 1 /2 %
 7
 %
 7 1 /2 %
-
-A ltersgruppe 3
-(über 50 Jahre)
 
 7
 %
@@ -500,11 +510,13 @@ A ltersgruppe 3
 
 §9
 Ertragswert landwirtschaftlicher Gebäude (§ 43 StG)
-1
 Die Ertragswertlimiten der landwirtschaftlichen und forstwirtschaftlichen Gebäude mit Einschluss der Ökonomiegebäude werden in Prozenten des Brandlagers
 (100%) wie folgt festgesetzt:
 a. Altersgruppe 1 (bis 40 Jahre)
 110–135%
+
+1
+
 b. Altersgruppe 2 (40–80 Jahre)
 
 95–120%
@@ -515,32 +527,13 @@ c. Altersgruppe 3 (über 80 Jahre)
 
 2
 
-§5
-
-Privilegierte Besteuerung des Liquidations- resp.
-Grundstückgewinnes(§§ 36 bis und 80 bis StG)
-Die privilegierte Besteuerung des Liquidations- resp. Grundstückgewinnes
-gemäss den §§ 36bis und 80bis des Steuergesetzes kommt zur Anwendung,
-wenn die Altersvorsorge (AHV, berufliche Vorsorge, gebundene Selbstvorsorge)
-unter Anrechnung der Alterskapitalien und -abfindungen eine jährliche Leibrente
-ergibt, die den folgenden Betrag nicht erreicht: 70% des Jahresdurchschnittes
-des während der letzten 10 Jahre versteuerten Geschäftseinkommens bis höchstens zum Betrag von 200'000 Fr., zusätzlich 30%, höchstens aber 30'000 Fr.
-des 200'000 Fr. übersteigenden Jahresdurchschnittes, unabhängig vom Geschäftseinkommen aber 60'000 Fr.
-
 Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen Gemeinden die Höchstsätze.
 § 10
 Zusätzliche Beilagen zur Steuererklärung (§ 103 Abs. 2 StG)
 1
 Der Steuererklärung haben ferner beizufügen und wahrheitsgetreu zu beantworten:
-a. Steuerpflichtige, die ausserhalb ihres Wohnsitzkantons Grundstücke besitzen
+a. Steuerpflichtige, die ausserhalb ihres W ohnsitzkantons Grundstücke besitzen
 oder Inhaber bzw. Teilhaber auswärtiger Geschäftsbetriebe (Einzelunternehmungen, Kollektiv- oder Kommanditgesellschaften) sind, das amtliche Ausscheidungsformular oder eine vergleichbare Aufstellung;
-
-84 - 1.1.2010
-
-8
-
-331.11
-
 b. Steuerpflichtige, die an einer Personengemeinschaft oder Vermögensmasse
 ohne juristische Persönlichkeit im Sinne von § 7 des Steuergesetzes beteiligt
 sind, das amtliche Formular oder eine vergleichbare Aufstellung;
@@ -549,7 +542,15 @@ Fragebogen (Formular 15);
 d. Selbständigerwerbende ohne kaufmännische Buchhaltung den amtlichen
 Fragebogen (Formular 15a);
 e. Kollektiv- und Kommanditgesellschaften den amtlichen Fragebogen (Formular 10) mit Einlageblatt;
-f. Kapitalgesellschaften und Genossenschaften die notwendigen Einlageblätter,
+86 - 1.1.2011
+
+8
+
+331.11
+
+f.
+
+Kapitalgesellschaften und Genossenschaften die notwendigen Einlageblätter,
 insbesondere das Einlageblatt 1004 bezüglich Angaben über Leistungen an
 beteiligte Personen sowie das Einlageblatt 1005 bezüglich Details der transitorischen Passiven und der verbuchten Steuern sowie der Buchgewinne aus
 Grundstückverkauf, ferner die Aktiengesellschaften bezüglich Forderungen
@@ -587,21 +588,22 @@ Dekretes aufgeführten Aufgaben.
 2
 Von der kantonalen Steuerverwaltung werden unselbständig erwerbende oder
 nicht erwerbstätige Steuerpflichtige veranlagt,
-
-9
-
-331.11
-
 a. die Obligationen mit überwiegender Einmalverzinsung besitzen oder deren
 Vermögenswerte in anderen neuartigen Finanzierungsinstrumenten verbrieft
 sind;
 b. deren Veranlagung regelmässig der kantonalen Taxationskommission zu
 unterbreiten ist;
 c. deren Veranlagung wegen besonderer Fragen auf Gesuch des Steuerpflichtigen regelmässig von der kantonalen Steuerverwaltung bearbeitet wird (gemäss W eisung der kantonalen Steuerverwaltung);
+
+9
+
+331.11
+
 d. die als Haupt- oder Mehrheitsaktionäre von Aktiengesellschaften bzw. Hauptoder Mehrheitsbeteiligte von Gesellschaften mit beschränkter Haftung regelmässig verdeckte Gewinnausschüttungen erhalten;
 e. die aufgrund eines begründeten Gesuches einer selbstveranlagenden Gemeinde der kantonalen Steuerverwaltung zugewiesen werden;
-f.1 die mit den Steuerveranlagungsarbeiten beauftragt sind oder dem Gemeinderat angehören;
-g. 2 die über erhebliches Einkommen oder Vermögen verfügen (gemäss Weisung
+1
+f. die mit den Steuerveranlagungsarbeiten beauftragt sind oder dem Gemeinderat angehören;
+g.2 die über erhebliches Einkommen oder Vermögen verfügen (gemäss Weisung
 der Steuerverwaltung).
 3
 
@@ -627,55 +629,39 @@ mitzuteilen.
 8
 Die Steuererklärungen und W ertschriftenverzeichnisse werden dort archiviert,
 wo die Veranlagung vorgenommen wird.
+
+§ 13
+Selbstveranlagende Gemeinden (§ 107 Abs. 3 StG)
+1
+Für Gemeinden, die die Unselbständigerwerbenden selbst einschätzen, gelten
+zusätzlich folgende Regelungen:
+a. Strittige interkantonale und internationale Doppelbesteuerungsfälle sind von
+der Steuerverwaltung zu behandeln.
+
 1
 2
 
 Fassung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
 Ergänzung vom 25. September 2007 (GS 36.292), in Kraft seit 1 Januar 2008.
 
-84 - 1.1.2010
+86 - 1.1.2011
 
 10
 
 331.11
 
-§ 13
-Selbstveranlagende Gemeinden (§ 107 Abs. 3 StG)
-Für Gemeinden, die die Unselbständigerwerbenden selbst einschätzen, gelten
-zusätzlich folgende Regelungen:
-a. Strittige interkantonale und internationale Doppelbesteuerungsfälle sind von
-der Steuerverwaltung zu behandeln.
 b. Bei Härtefällen im Sinne von § 183 des Steuergesetzes sind die Steuererklärungen mit den Vorakten und einer kurzen Stellungnahme der kantonalen Taxationskommission zum Entscheid zu übergeben.
 c. Schenkungen, die den Gemeinden mit der Steuererklärung oder auf andere
 W eise zur Kenntnis gelangen, sind der kantonalen Steuerverwaltung zu
 melden.
 
-1
-
-2
-Für die selbstveranlagenden Gemeinden nimmt die kantonale Steuerverwaltung
-folgende Aufgaben wahr:
-a. Sicherstellung einer einheitlichen Veranlagungspraxis.
-b. Überwachung der Einhaltung der qualitativen und quantitativen Zielvorgaben.
-c. Aus- und W eiterbildung des Veranlagungspersonals.
-d. Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
-
 11
-
-331.11
-
-c. Zone 3 (Landzone); umfassend die Gemeinden Anwil, Arboldswil, Bennwil,
-Bretzwil, Eptingen, Häfelfingen, Hemmiken, Känerkinden, Kilchberg, Lampenberg, Langenbruck, Lauwil, Liedertswil, Lupsingen, Oltingen, Ramlinsburg,
-Reigoldswil, Rothenfluh, Rünenberg, Titterten, W enslingen, W ittinsburg und
-Zeglingen.
-2
-
-In den genannten Zonen gelten folgende Ertragswertlimiten:
 
 Zone 1
 Zone 2
 Zone 3
 
+331.11
 Land im
 Dorfgebiet
 Rp.
@@ -707,6 +693,23 @@ Weiden
 
 Rp.
 
+2
+
+Für die selbstveranlagenden Gemeinden nimmt die kantonale Steuerverwaltung
+folgende Aufgaben wahr:
+a. Sicherstellung einer einheitlichen Veranlagungspraxis.
+b. Überwachung der Einhaltung der qualitativen und quantitativen Zielvorgaben.
+c. Aus- und W eiterbildung des Veranlagungspersonals.
+d. Bearbeitung von Einsprachen unter Anhörung des Veranlagungspersonals.
+
+§ 141
+Vergütung für Veranlagung (§ 107a StG)
+Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
+Unselbständigerwerbenden und Nichterwerbstätigen beträgt 30 Fr. pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung
+der Steuererklärungen der Steuerperioden 2009 und 2010.
+
+§ 15
+
 Katasterschätzung, Zonenkategorien, Ertragswertlimiten (§ 121
 Abs. 4 StG)
 1
@@ -720,6 +723,13 @@ b. Zone 2 (Übergangszone); umfassend die Gemeinden Bubendorf, Buckten,
 Buus, Diegten, Diepflingen, Giebenach, Hersberg, Hölstein, Läufelfingen,
 Maisprach, Niederdorf, Nusshof, Oberdorf, Ormalingen, Rickenbach, Rümlingen, Seltisberg, Tecknau, Tenniken, Thürnen, W aldenburg, W intersingen,
 Ziefen und Zunzgen;
+c. Zone 3 (Landzone); umfassend die Gemeinden Anwil, Arboldswil, Bennwil,
+Bretzwil, Eptingen, Häfelfingen, Hemmiken, Känerkinden, Kilchberg, Lampenberg, Langenbruck, Lauwil, Liedertswil, Lupsingen, Oltingen, Ramlinsburg,
+Reigoldswil, Rothenfluh, Rünenberg, Titterten, W enslingen, W ittinsburg und
+Zeglingen.
+2
+
+1
 
 § 16
 Katasterschätzung, Wertschriften (§ 121 Abs. 4 StG)
@@ -727,39 +737,25 @@ Verkehrswert und Ertragswert von Grund und Boden sind wie folgt zu gewichten:
 a. 6 /7 Verkehrswert und 1 /7 Ertragswert
 Sehr gut verwertbares, vollständig erschlossenes Land an bevorzugter Lage,
 sehr hohe Nutzungsintensität bei Vorhandensein gewerblicher oder industrieller Bauten.
-b. 5 /7 Verkehrswert und 2 /7 Ertragswert
+5
+b. /7 Verkehrswert und 2 /7 Ertragswert
 Gut verwertbares, vollständig erschlossenes Land an guter Lage, hohe
 Nutzungsintensität bei Vorhandensein gewerblicher oder industrieller Bauten.
-c. 4 /7 Verkehrswert und 3 /7 Ertragswert
+4
+c. /7 Verkehrswert und 3 /7 Ertragswert
 Teilweise erschlossenes Land an guter Lage, durchschnittliche Ertragsintensität bei Vorhandensein gewerblicher oder industrieller Bauten.
-d. 3 /7 Verkehrswert und 4 /7 Ertragswert
+3
+d. /7 Verkehrswert und 4 /7 Ertragswert
 Unerschlossenes Land im Baugebiet, schlechte Ertragsintensität bei Vorhandensein gewerblicher oder industrieller Bauten (Fabrikation sperriger Güter,
 grosse Deponieflächen und dergleichen).
 e. 2 /7 Verkehrswert und 5 /7 Ertragswert
 Unerschlossenes Land ausserhalb des engeren Baugebietes, aber innerhalb
 des generellen Kanalisationsprojektes, gewerblichen oder industriellen Zwecken dienendes Land mit sehr schlechter Ertragsintensität wie z. B. Reserveland.
-f. 1 /7 Verkehrswert und 6 /7 Ertragswert
+1
+f. /7 Verkehrswert und 6 /7 Ertragswert
 Unerschlossenes Land ausserhalb des generellen Kanalisationsprojektes, mit
 Bauverbot belegtes Land, Sonderfälle gewerblich oder industriell genutzten
 Landes mit extrem niedriger Ertragsintensität.
-
-1
-
-84 - 1.1.2010
-
-§ 141
-Vergütung für Veranlagung (§ 107a StG)
-Die Vergütung gemäss § 107a des Steuergesetzes für die Einschätzung der
-Unselbständigerwerbenden und Nichterwerbstätigen beträgt 30 Fr. pro veranlagten Steuerpflichtigen und Veranlagungsperiode und gilt für die Bearbeitung
-der Steuererklärungen der Steuerperioden 2009 und 2010.
-§ 15
-
-Fassung vom 1. Dezember 2009 (GS 36.1276), in Kraft seit 1. Januar 2010.
-
-12
-
-331.11
-
 § 17
 
 Katasterschätzung; Limiten der gewerblich oder industriell
@@ -769,11 +765,21 @@ Bei der Festsetzung des Mittelwertes der gewerblich oder industriell genutzten
 Gebäude ist von einem Grundansatz von 225% des Brandlagers auszugehen.
 Sodann ist folgenden Faktoren, soweit sie für den Betrieb, welchem das Schätzungsobjekt dient, von Bedeutung sind, durch entsprechende Zuschläge oder
 Abzüge von höchstens je 15% Rechnung zu tragen:
-a. Bauzustand;
-b. Betriebsbedingter Abnützungsgrad;
-c. Verwertungsmöglichkeit;
-d. Lage;
-e. Nutzungsintensität des Schätzungsobjektes.
+
+In den genannten Zonen gelten folgende Ertragswertlimiten:
+Fassung vom 1. Dezember 2009 (GS 36.1276), in Kraft seit 1. Januar 2010.
+
+86 - 1.1.2011
+
+12
+a.
+b.
+c.
+d.
+e.
+
+331.11
+
 2
 
 Dies ergibt eine Spanne von 150-300% des Brandlagers.
@@ -790,8 +796,6 @@ Mittelwert nichtgewerblicher oder nichtindustrieller Gebäude
 Für die Berechnung des Mittelwertes der nichtgewerblich oder nichtindustriell
 genutzten Gebäude gelten folgende Limiten in Prozenten des Brandlagers
 (100%):
-Gebäudearten
-
 Altersklasse 1 Altersklasse 2 Altersklasse 3
 (bis20 Jahre) (20–50 Jahre) (über 50 Jahre)
 
@@ -799,6 +803,10 @@ a. W eekendhäuser, Einfamilienhäuser, Mehrfamilienhäuser bis 5
 W ohnungen, freistehende Privatgaragen, Eigentumswohnungen
 
 270–345%
+
+225–300%
+
+180–255%
 
 b. W ohnblöcke mit mindestens 6
 W ohnungen
@@ -850,20 +858,6 @@ f. Nebengebäude
 g. Transformatorenhäuschen und
 Kraftstationen, öffentlichen Zwecken dienende Gebäude
 
-225–300%
-
-180–255%
-
-13
-§ 191
-Vergütungs- und Verzugszins (§§ 135a und 135b StG)
-Der Vergütungszins für das Kalenderjahr 2010 beträgt 0.6%.
-2
-Der Verzugszins für das Kalenderjahr 2010 beträgt 5.0%.
-1
-
-§ 202
-
 Aufteilung von Steuerzahlungen bei Trennung, Scheidung und
 Auflösung der eingetragenen Partnerschaft (§§ 137 und 141
 Absatz 4 StG)
@@ -881,7 +875,7 @@ Weisungen (§ 197 StG)
 Die Finanzdirektion bzw. mit deren Einverständnis die kantonale Steuerverwaltung erlässt die näheren mit dem Vollzug und der Anwendung des Steuergesetzes erforderlichen materiellen und organisatorischen W eisungen.
 § 23
 Aufhebung bisherigen Rechts
-Die Regierungsratsverordnung vom 22. Oktober 1974 3 zum Steuer- und Finanzgesetz wird aufgehoben.
+Die Regierungsratsverordnung vom 22. Oktober 1974 2 zum Steuer- und Finanzgesetz wird aufgehoben.
 § 24
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
@@ -890,14 +884,34 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 Für die nach dem 1. Januar 1983 erstellten Neubauten gelten in allen Gemeinden die Höchstsätze.
 
-331.11
-
+§ 191
+Vergütungs- und Verzugszins (§§ 135a und 135b StG)
+1
+Der Vergütungszins für das Kalenderjahr 2011 beträgt 0.6%.
+2
+Der Verzugszins für das Kalenderjahr 2011 beträgt 5.0%.
 1
 2
-3
 
-Fassung vom 10. November 2009 (GS 36.1229), in Kraft seit 1. Januar 2010.
+1
+
+Fassung vom 30. November 2010 (GS 37.272), in Kraft seit 1. Januar 2011.
+
+331.11
+
+§ 201
+
+Bauzustand;
+Betriebsbedingter Abnützungsgrad;
+Verwertungsmöglichkeit;
+Lage;
+Nutzungsintensität des Schätzungsobjektes.
+
+Gebäudearten
+
+13
+
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 GS 25.585, SGS 331.11
 
-84 - 1.1.2010
+86 - 1.1.2011
