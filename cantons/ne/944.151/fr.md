@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "944.151"
 title: "Règlement d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions (LArm)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57856/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10950"
 format: "pdf"
 ---
@@ -19,18 +19,22 @@ de la loi fédérale sur les armes,
 les accessoires d'armes et les munitions (LArm)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les armes, les accessoires d'armes et les munitions
-(LArm), du 20 juin 19971);
+1)
+(LArm), du 20 juin 1997 ;
 vu l'ordonnance sur les armes (OArm), du 21 septembre 19982);
 vu le règlement d'examen pour la patente de commerce d'armes, du 21
 septembre 19983);
 vu l'ordonnance sur les exigences minimales relatives aux locaux
-commerciaux servant au commerce d'armes, du 21 septembre 19984);
+4)
+commerciaux servant au commerce d'armes, du 21 septembre 1998 ;
 vu le règlement d'examen pour le permis de port d'armes, du 21 septembre
-19985);
+5)
+1998 ;
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
 22 mars 19836);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
@@ -58,15 +62,17 @@ pour la patente de commerce d'armes et ceux compétents pour l'organisation
 des examens pour le permis de port d'armes.
 Département
 
-Art. 27) 1Le Département de la justice, de la sécurité et des finances (ci-après:
-le département) est chargé de l'application du droit fédéral et cantonal en
-matière d'armes, d'accessoires d'armes et de munitions.
-2
+7)
 
-Il peut organiser les examens pour la patente de commerce d'armes et ceux
-pour le permis de port d'armes ou les organiser en commun avec d'autres
-cantons.
-FO 1998 No 97
+1
+
+Art. 2
+Le Département de la justice, de la sécurité et des finances (ciaprès: le département) est chargé de l'application du droit fédéral et cantonal
+en matière d'armes, d'accessoires d'armes et de munitions.
+
+o
+
+FO 1998 N 97
 1)
 RS 514.54
 2)
@@ -85,6 +91,11 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 1
 
 944.151
+2
+
+Il peut organiser les examens pour la patente de commerce d'armes et ceux
+pour le permis de port d'armes ou les organiser en commun avec d'autres
+cantons.
 3
 
 Il exerce ses tâches par l'intermédiaire de la police cantonale.
@@ -127,7 +138,7 @@ Voies de recours
 Art. 58) Les décisions des résultats des examens pour la patente de
 commerce d'armes ou pour le permis de port d'armes, ainsi que les décisions
 prises par la police cantonale peuvent faire l'objet d'un recours auprès du
-département, puis contre les décisions de ce dernier au Tribunal administratif,
+département, puis contre les décisions de ce dernier au Tribunal cantonal,
 conformément aux dispositions de la loi sur la procédure et la juridiction
 administratives (LPJA), du 27 juin 19799).
 
@@ -141,21 +152,28 @@ et publication
 
 Art. 7
 
+8)
+
 1
 
-Le présent règlement entre en vigueur avec effet au 1er janvier 1999.
+er
 
+Le présent règlement entre en vigueur avec effet au 1 janvier 1999.
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
+9)
+RSN 152.130
+10)
+RSN 944.151
+
+2
+
+944.151
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-8)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RSN 152.130
-10)
-RSN 944.151
-9)
-
-2
+3
