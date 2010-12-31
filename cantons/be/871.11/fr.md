@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "871.11"
 title: "Feuerschutz- und Feuerwehrgesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/101581/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19780"
 format: "pdf"
 ---
@@ -492,7 +492,7 @@ techniques de la protection contre le feu.
 3. Nettoyage des installations de chauffage
 Art. 41
 Autorité de nomination et de surveillance des ramoneurs
-1 L’assurance immobilière du canton de Berne est l’autorité de nomination et de surveillance des
+1 L'assurance immobilière du canton de Berne est l'autorité de nomination et de surveillance des
 
 ramoneurs et ramoneuses. [Teneur du 28. 3. 2006]
 2 L'autorité de surveillance peut donner un avertissement aux ramoneurs et ramoneuses, en cas de
@@ -500,6 +500,10 @@ ramoneurs et ramoneuses. [Teneur du 28. 3. 2006]
 violations réitérées du devoir de fonction, ou reconduire leur nomination à titre provisoire. En cas de
 violations graves du devoir de fonction, elle peut décider leur licenciement avant la fin de la période de
 fonction.
+3 Le Conseil-exécutif règle les tâches selon l'alinéa 1 ainsi que leur indemnisation par voie d'ordonnance.
+
+La Direction de l'économie publique conclut avec l'AIB une convention de prestations avec des objectifs
+correspondants. [Introduit le 9. 6. 2010]
 Art. 42
 Voies de droit
 1 Le préfet ou la préfète connaît des actions portant sur des litiges de nature pécuniaire opposant un ou
@@ -525,17 +529,19 @@ Tâches de l'Assurance immobilière
 
 3. 2002].
 2 Elle pourvoit à l'instruction des sapeurs-pompiers [Teneur du 25. 3. 2002] , notamment de leurs cadres.
-3 Le Conseil-exécutif confère à l'Assurance immobilière les tâches cantonales concernant la lutte contre
+3 Le Conseil-exécutif confie à l'Assurance immobilière par voie d'ordonnance les tâches cantonales
 
-les dégâts dus aux hydrocarbures, aux produits chimiques et aux radiations, ainsi que les tâches
-concernant les interventions en cas d'accidents de la route, sur des installations ferroviaires ou dans des
-tunnels. [Introduit le 25. 3. 2002]
-4 Il peut lui conférer d'autres tâches dans les domaines spécialisés des sapeurs-pompiers. Les détails
+concernant la lutte contre les dégâts dus aux hydrocarbures, aux gaz, aux produits chimiques et aux
+radiations, la lutte contre les agents biologiques ainsi que les interventions en cas d'accidents de la route,
+sur des installations ferroviaires, sur des bateaux ou dans des tunnels. [Teneur du 9. 6. 2010]
+4 Il peut lui conférer d'autres tâches par voie d'ordonnance [Teneur du 9. 6. 2010] dans les domaines
 
-sont réglés par une convention de prestations. [Introduit le 25. 3. 2002]
+spécialisés des sapeurs-pompiers. Les détails sont réglés par une convention de prestations. [Introduit le
+25. 3. 2002]
+
 Art. 45
 Voies de droit
-1 Les décisions des préfets et des préfètes selon l’article 43, alinéa 2 peuvent faire l’objet d’un recours
+1 Les décisions des préfets et des préfètes selon l'article 43, alinéa 2 peuvent faire l'objet d'un recours
 
 devant le Conseil-exécutif. [Teneur du 10. 4. 2008]
 2 Les décisions de la commune concernant le service obligatoire dans le corps des sapeurs-pompiers
@@ -543,10 +549,11 @@ devant le Conseil-exécutif. [Teneur du 10. 4. 2008]
 [Teneur du 25. 3. 2002] , la taxe d'exemption, le remboursement des frais d'intervention et la contribution
 aux installations d'extinction peuvent faire l'objet d'un recours [Teneur du 29. 10. 2008] auprès du préfet ou
 de la préfète.
+
 3 Les décisions que l'Assurance immobilière rend dans le cadre des tâches qui lui ont été conférées en
 
-vertu de l'article 44, alinéa 3, sont susceptibles de recours [Teneur du 29. 10. 2008] auprès de la Direction
-compétente à raison de la matière. [Teneur du 25. 3. 2002]
+vertu de l'article 44, alinéas 3 et 4 [Teneur du 9. 6. 2010] , sont susceptibles de recours [Teneur du 29. 10.
+2008] auprès de la Direction compétente à raison de la matière. [Teneur du 25. 3. 2002]
 4 Au surplus, la procédure est régie par les dispositions de la loi sur la procédure et la juridiction
 
 administratives [RSB 155.21]. [Teneur du 29. 10. 2008]
@@ -609,11 +616,12 @@ Art. 51
 Adaptation de règlements communaux
 Les règlements concernant les services de défense seront adaptés à la présente loi au plus tard dans un
 délai de deux ans à partir de son entrée en vigueur.
+
 Art. 52
 Modification d'actes législatifs
 Les actes législatifs ci-après sont modifiés:
-
-1. Loi du 6 juin 1971 sur l'assurance immobilière [RSB 873.11]:
+1. Loi du 6 juin 1971 sur l'assurance immobilière [Abrogée par L du 9. 6. 2010 sur l'assurance
+immobilière(LAlm); RSB 873.11]:
 2. Loi du 23 mai 1989 sur la procédure et la juridiction administratives [RSB 155.21]:
 Art. 53
 Abrogation d'actes législatifs
@@ -651,5 +659,7 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+9.6.2010 L
+ROB 10–114 (art. 62); L sur l'assurance immobilière (LAIm); en vigueur dès le 1. 1. 2011
