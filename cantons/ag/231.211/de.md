@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "231.211"
 title: "Verordnung über die Prüfung zum Erwerb des Fähigkeitsausweises zur Führung eines Betreibungsamtes"
 lang: "de"
-version: "2006-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.211/versions/555/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/231.211/versions/1297/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/914"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfung zum Erwerb des Fähigkeitsausweises zur Führung eines Betreibungsamtes
 
-Vom 28.09.2005 (Stand 01.01.2006)
+Vom 28.09.2005 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -63,7 +63,7 @@ beschliesst:
 <sup>1</sup> Die Prüfung erstreckt sich auf folgende Gebiete:
 
 - a) Schuldbetreibungs- und Konkursrecht (namentlich SchKG, EG SchKG, Verordnungen und Kreisschreiben des Bundesrates, des Bundesgerichts und des Obergerichts) inklusive die Konkurs- und Betreibungsdelikte;
-- b) Grundzüge des Zivilprozessrechts (allgemeine Grundsätze und aargauische Zivilprozessordnung) und der kantonalen Behördenorganisation;
+- b) \* Grundzüge des Zivilprozessrechts und der kantonalen Behördenorganisation;
 - c) Grundzüge des Privatrechts (namentlich Obligationenrecht und Zivilgesetzbuch) sowie des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland.
 
 ###### § 7 IV. Durchführung der Prüfung
@@ -148,11 +148,13 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 28.09.2005 | 01.01.2006 | Erlass | Erstfassung | 2005 S. 648 |
+| 23.06.2010 | 01.01.2011 | § 6 Abs. 1, lit. b) | geändert | 2010/5-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.09.2005 | 01.01.2006 | Erstfassung | 2005 S. 648 |
+| § 6 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
 
 [^1]: SAR 231.200
