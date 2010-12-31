@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.536.7"
 title: "Regierungsbeschluss über den Vertrag zwischen dem Kurhaus Bergruh, Amden, und santésuisse betreffend Spitex-Pflichtleistungen"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/83825/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16973"
 format: "pdf"
 ---
@@ -34,10 +34,10 @@ Krankenversicherung vom 18. März 19943 Beschwerde beim
 Bundesverwaltungsgericht geführt werden.
 Der Präsident der Regierung:
 Willi Haag
-Der Sekretär:
+Der Staatssekretär:
 Canisius Braun
 
-1 Im Amtsblatt veröffentlicht am 15. November 2010, ABl 2010, 3556; in
-Vollzug ab 1. September2010.
+1 nGS 46–10. Im Amtsblatt veröffentlicht am 15. November 2010, ABl
+2010, 3556; in Vollzug ab 1. September 2010.
 2 SR 832.10.
 3 SR 832.10.
