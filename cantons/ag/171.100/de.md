@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/510/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/988/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden
 
 (Gemeindegesetz)
 
-Vom 19.12.1978 (Stand 01.01.2009)
+Vom 19.12.1978 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -947,9 +947,9 @@ beschliesst:
 
 <sup>2</sup> Der Einsprecher ist zu einer Verhandlung vor den Gemeinderat oder ein von ihm bestimmtes Mitglied vorzuladen. Der Gemeinderat fällt einen begründeten Entscheid.
 
-<sup>3</sup> Der Strafentscheid kann innert 20 Tagen nach Eröffnung mit schriftlicher Beschwerde an den Bezirksgerichtspräsidenten als Einzelrichter weitergezogen werden. Dieser entscheidet endgültig. \*
+<sup>3</sup> Der Strafentscheid kann innert 20 Tagen nach Eröffnung mit schriftlicher Beschwerde an den Bezirksgerichtspräsidenten als Einzelrichter weitergezogen werden. Dessen Entscheid ist mit Beschwerde beim Obergericht anfechtbar. \*
 
-<sup>4</sup> Es gelten die Vorschriften des Schweizerischen Strafgesetzbuches[^19] und der aargauischen Strafprozessordnung[^20]. \*
+<sup>4</sup> Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuches und des schweizerischen und kantonalen Strafprozessrechts. \*
 
 # 7. Schluss- und Übergangsbestimmungen
 
@@ -965,28 +965,28 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse und Bestimmungen aufgehoben, insbesondere:
 
-- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^21], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
-- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^22];
-- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^23];
-- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^24];
-- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^25];
-- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^26];
-- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^27] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^28];
-- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^29];
-- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^30];
-- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^31].
+- a) das Gesetz über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841[^19], unter Vorbehalt seiner teilweisen Weitergeltung für die Ortsbürgergemeinden nach Massgabe von Absatz 2;
+- b) das Gesetz über die ausserordentliche Gemeindeorganisation vom 15. Mai 1962[^20];
+- c) das Gesetz über die Verwendung der Gemeindegüter vom 30. November 1866[^21];
+- d) § 25 des Gesetzes über die Einrichtung der Bezirksämter vom 16. März 1854[^22];
+- e) § 10 Abs. 1 lit. b Ziff. 1–4 und Abs. 2, § 18 Abs. 2, § 35 (Fassung gemäss Abänderungsgesetz vom 25. Oktober 1966), § 36 Abs. 1 des Gesetzes über Wahlen und Abstimmungen vom 6. September 1937[^23];
+- f) § 2 des Gesetzes über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971[^24];
+- g) § 11 Abs. 3 und 4 des Gesetzes über das öffentliche Gesundheitswesen vom 28. November 1919[^25] sowie § 16 der Vollziehungsverordnung vom 26. Februar 1946 zu genanntem Gesetz[^26];
+- h) § 29 Abs. 2, § 70 Ziff. 1 lit. a und e, Ziff. 2–4 sowie § 71 des Gesetzes über die Armenfürsorge vom 12. März 1936[^27];
+- i) die Vollziehungsverordnung vom 10. September 1964 zum Gesetz über die ausserordentliche Gemeindeorganisation[^28];
+- k) die Vollziehungsverordnung vom 22. Dezember 1966 zu § 35 des Gesetzes über Wahlen und Abstimmungen[^29].
 
-<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^32]
+<sup>2</sup> Wird ein mit diesem Gesetz der Volksabstimmung unterbreitetes Gesetz über die Ortsbürgergemeinden nicht angenommen, so gelten die §§ 22 und 26–36 des Gesetzes über die Organisation der Gemeinden und Gemeinderäte vom 26. November 1841 für die Ortsbürgergemeinden weiter, sinngemäss auch die Vorschriften des vorliegenden Gesetzes über die Gemeinderäte den Finanzhaushalt und die Aufsicht.[^30]
 
 ###### § 115 IV. Änderung bisherigen Rechts 1. Einführungsgesetz zum Zivilgesetzbuch
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^33] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 27. März 1911[^31] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
 ###### § 116 2. Bürgerrechtsgesetz
 
-<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^34] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über das Bürgerrecht vom 29. Oktober 1940[^32] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -996,7 +996,7 @@ beschliesst:
 
 ###### § 117a \* 4. Finanzausgleichsgesetz
 
-<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^35] wird wie folgt geändert:
+<sup>1</sup> Das Finanzausgleichsgesetz vom 29. Juni 1983[^33] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1016,7 +1016,7 @@ i.V. Salm
 
 *Angenommen in der Volksabstimmung vom 2. März 1980.*
 
-*Inkrafttreten: 1. Juli 1981*[^36]
+*Inkrafttreten: 1. Juli 1981*[^34]
 
 Bd. 10 S. 169
 
@@ -1072,6 +1072,8 @@ Bd. 10 S. 169
 | 18.03.2008 | 01.01.2009 | § 38 Abs. 1 | geändert | 2008 S. 415 |
 | 18.03.2008 | 01.01.2009 | § 112 | Titel geändert | 2008 S. 415 |
 | 18.03.2008 | 01.01.2009 | § 112 Abs. 4 | geändert | 2008 S. 415 |
+| 16.03.2010 | 01.01.2011 | § 112 Abs. 3 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2011 | § 112 Abs. 4 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1123,7 +1125,9 @@ Bd. 10 S. 169
 | § 110 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 359 |
 | § 112 | 18.03.2008 | 01.01.2009 | Titel geändert | 2008 S. 415 |
 | § 112 Abs. 3 | 02.07.2002 | 01.01.2003 | geändert | 2002 S. 379 |
+| § 112 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 112 Abs. 4 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 415 |
+| § 112 Abs. 4 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 117a | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 300 |
 
 [^1]: AGS Bd. 1 S. 1; der genannten Bestimmung entsprechen heute die §§ 104 ff. der Verfassung des Kantons Aargau vom 25. Juni 1980, in Kraft seit 1. Januar 1982 (SAR 110.000).
@@ -1144,21 +1148,19 @@ Bd. 10 S. 169
 [^16]: Heute: Departement Volkswirtschaft und Inneres
 [^17]: SAR 271.200
 [^18]: Heute: Gesetz über die politischen Rechte (GPR) vom 10. März 1992 (SAR 131.100)
-[^19]: SR 311.0
-[^20]: SAR 251.100
-[^21]: AGS Bd. 1 S. 57
-[^22]: AGS Bd. 5 S. 359
-[^23]: AGS Bd. 1 S. 232
-[^24]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
-[^25]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
-[^26]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
-[^27]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
-[^28]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
-[^29]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
-[^30]: AGS Bd. 6 S. 139
-[^31]: AGS Bd. 6 S. 475
-[^32]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
-[^33]: SAR 210.100
-[^34]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
-[^35]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
-[^36]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
+[^19]: AGS Bd. 1 S. 57
+[^20]: AGS Bd. 5 S. 359
+[^21]: AGS Bd. 1 S. 232
+[^22]: AGS Bd. 1 S. 126; aufgehoben (AGS Bd. 11 S. 575)
+[^23]: AGS Bd. 2 S. 613; Bd. 6 S. 473; aufgehoben (AGS Bd. 14 S. 189)
+[^24]: AGS Bd. 7 S. 683; aufgehoben (AGS Bd. 14 S. 189)
+[^25]: AGS Bd. 2 S. 206; aufgehoben (AGS Bd. 12 S. 576)
+[^26]: AGS Bd. 3 S. 437; aufgehoben (AGS Bd. 12 S. 576)
+[^27]: AGS Bd. 2 S. 560; aufgehoben (AGS Bd. 11 S. 26)
+[^28]: AGS Bd. 6 S. 139
+[^29]: AGS Bd. 6 S. 475
+[^30]: Dahingefallen; siehe § 17 Abs. 1 des Gesetzes über die Ortsbürgergemeinden vom 19. Dezember 1978 (SAR 171.200).
+[^31]: SAR 210.100
+[^32]: AGS Bd. 3 S. 40; aufgehoben (AGS Bd. 14 S. 508 und 515).
+[^33]: AGS Bd. 11 S. 81; Bd. 14 S. 712; 1999 S. 335; 2000 S. 295 (SAR 615.100)
+[^34]: RRB vom 11. August 1980 (AGS Bd. 10 S. 216).
