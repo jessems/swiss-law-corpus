@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.221.01"
 title: "Règlement du secteur de la formation professionnelle supérieure et de la formation continue au Centre cantonal de formation professionnelle des métiers du bâtiment (CPMB)"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/62061/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/224905/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11728"
 format: "pdf"
 ---
@@ -21,14 +21,13 @@ de formation professionnelle des métiers du bâtiment
 (CPMB)
 
 Etat au
-er
-1 mars 2008
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
-vu le règlement du Centre cantonal de formation professionnelle des métiers
-du bâtiment, à Colombier, du 29 mai 19853);
+vu le règlement du Centre cantonal de formation professionnelle des métiers du
+bâtiment, à Colombier, du 29 mai 19853);
 vu le préavis positif de la commission dudit centre, du 10 juin 2003;
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
@@ -50,8 +49,7 @@ Buts
 
 Art. 2 1Le secteur de la formation professionnelle supérieure et de
 perfectionnement du CPMB a pour but de préparer des professionnels à la
-fonction de contremaître (chef d'équipe) et/ou à la fonction de chef
-d'entreprise.
+fonction de contremaître (chef d'équipe) et/ou à la fonction de chef d'entreprise.
 2
 
 La formation dispensée prépare à l'examen professionnel (brevet) ou à
@@ -66,12 +64,10 @@ formation
 Art. 3 La formation se déroule en emploi.
 
 FO 2003 No 93
-1)
-RSN 412.10
+1) RSN 412.10
 2
 RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
-3)
-RSN 414.221.0
+3) RSN 414.221.0
 
 1
 
@@ -93,8 +89,8 @@ Art. 6 1La durée du cours est déterminée par la direction selon les indicatio
 de chaque règlement d'examen.
 2
 
-La direction vérifie les conditions d'admission selon les titres requis par
-chaque règlement.
+La direction vérifie les conditions d'admission selon les titres requis par chaque
+règlement.
 3
 
 Une attestation de fréquentation de cours est délivrée par la direction à la
@@ -175,8 +171,8 @@ Art. 14 1Les partenaires proposent le plan d'objectifs et le programme des
 cours ainsi que le règlement d'examen.
 2
 
-Les partenaires collaborent avec la direction pour la promotion et
-l'organisation des cours.
+Les partenaires collaborent avec la direction pour la promotion et l'organisation
+des cours.
 
 TITRE V
 Financement
@@ -187,17 +183,16 @@ cantonales et fédérales.
 
 Subventions
 
-Art. 16 1La direction prépare le budget de chaque cours à l'intention de
-l'Office fédéral de la formation professionnelle et de la technologie (OFFT).
+Art. 16 1La direction prépare le budget de chaque cours à l'intention de l'Office
+fédéral de la formation professionnelle et de la technologie (OFFT).
+L'OFFT et le service des formations postobligatoires et de l’orientation (SFPO)
+statuent sur les subventions accordées.
 2
 
-L'OFFT et le service de la formation professionnelle (SFP) statuent sur les
-subventions accordées.
 Comptes
 
-Art. 17 1La direction établit les comptes. Le cas échéant, elle verse le solde
-au fonds de formation professionnelle supérieure du CPMB (ci-après: le
-fonds).
+Art. 17 1La direction établit les comptes. Le cas échéant, elle verse le solde au
+fonds de formation professionnelle supérieure du CPMB (ci-après: le fonds).
 2
 
 Dans le cas d'un déficit, le fonds prend en charge la différence.
@@ -212,8 +207,8 @@ TITRE VI
 Examens
 Organisation
 
-Art. 19 1Le règlement d'examen respectif à chaque filière fixe les conditions
-et l'organisation.
+Art. 19 1Le règlement d'examen respectif à chaque filière fixe les conditions et
+l'organisation.
 2
 
 Les partenaires organisent l'examen professionnel ou l'examen professionnel
@@ -222,16 +217,16 @@ supérieur.
 
 Ils peuvent déléguer la mise sur pied de ces examens à la direction des cours.
 
-3
-
-414.221.01
 TITRE VII
 Recours
 Voie de recours
 
+3
+
+414.221.01
 Art. 204) Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours au Département de l'éducation, de la culture et des
-sports, puis auprès du Tribunal administratif, conformément à la loi sur la
+faire l'objet d'un recours au Département de la formation, de la digitalisation et
+des sports, puis auprès du Tribunal cantonal, conformément à la loi sur la
 procédure et la juridiction administratives, du 27 juin 19795).
 
 TITRE VIII
@@ -251,9 +246,15 @@ Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 législation neuchâteloise.
 
 4)
+
 5)
 
 4
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 18 février 2008 (FO 2008 N° 14) et A
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011. La désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
 RSN 152.130
