@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d’application de la loi sur l’encouragement aux études"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176334/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
@@ -997,7 +997,7 @@ indication du motif et, s'il y a lieu, dépôt des pièces justificatives.
 2 Le service statue sur la réclamation dans les 30 jours dès son dépôt.
 Recours
 
-3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours au Tribunal administratif, dans un délai de 30 jours.
+3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (15), dans un délai de 30 jours.
 
 Titre II Dispositions finales
 Art. 94 Clause abrogatoire
@@ -1064,6 +1064,7 @@ n.t. : 2/1, 3, 4/3, 4/5, 7, 12/2, 14-15,
 81/2, 85/a, 85/b, 86/2, 87/1, 87/2, 87/4, 87E, 92/2, 93)
 14. n.t. : titre IV de la 3 e partie;
 a. : 87C, 87D, 87E
+15. n.t. : rectification selon 7C/1, B 2 05 (93A/3)
 
 10.04.2002
 18.04.2002
@@ -1081,3 +1082,7 @@ a. : 87C, 87D, 87E
 19.11.2008
 
 01.01.2009
+
+01.01.2011
+
+01.01.2011
