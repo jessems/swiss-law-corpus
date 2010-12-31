@@ -3,89 +3,63 @@ jurisdiction: "TG"
 number: "142.611"
 title: "Weisung des Departementes für Justiz und Sicherheit betreffend Kleiner Grenzverkehr mit Deutschland"
 lang: "de"
-version: "2003-03-05"
-source: "https://www.lexfind.ch/tolv/90220/de"
+version: "2011-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/142.611/versions/2461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18178"
-format: "pdf"
+format: "lexwork"
 ---
 
 142.611
 
-Weisung des Departementes für Justiz und
-Sicherheit betreffend Kleiner Grenzverkehr mit
-Deutschland 1)
-vom 3. November 1983
+Weisung des Departementes für Justiz und Sicherheit betreffend Kleiner Grenzverkehr mit Deutschland \*
 
-§ 1
-Diese Weisung ergänzt das Abkommen zwischen dem Schweizerischen
-Bundesrat und der Regierung der Bundesrepublik Deutschland über den
-Grenzübertritt von Personen im Kleinen Grenzverkehr vom 21. Mai
-1970 2).
-§ 2
-3)1 Für die Ausstellung, die Verweigerung und den Entzug der in den Artikeln 2 bis 4 des Abkommens 2) erwähnten Ausweispapiere sind folgende
-Behörden zuständig:
-1. die Bezirksämter für Grenzkarten für Schweizer Bürgerinnen und
-Bürger;
-2. das Ausländeramt für Grenzkarten für Ausländerinnen und Ausländer, für Anerkennungsvermerke auf deutschen Grenzkarten
-(Gegenzeichnung) und für Grenzgängerbewilligungen;
-3. die Grenz-Bezirksämter oder die Zollbehörden für Ausflug- und
-Sammelausflugscheine;
-4. die zuständigen übergeordneten eidgenössischen oder kantonalen
-Instanzen für Dienstausweise.
-2 Für die Erteilung einer Bewilligung nach Artikel 6 des Abkommens 2)
-(Grenzübertritt ausserhalb zugelassener Grenzübergangsstellen oder ausserhalb festgesetzter Verkehrsstunden) sind die Zollbehörden zuständig.
+vom 03.11.1983 (Stand 01.01.2011)
 
-Geltungsbereich
+###### § 1 Geltungsbereich
 
-Zuständigkeit
+<sup>1</sup> Diese Weisung ergänzt das Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Bundesrepublik Deutschland über den Grenzübertritt von Personen im Kleinen Grenzverkehr vom 21. Mai 1970[^1].
 
-1) Fassung gemäss Verfügung des DJS vom 27. Mai 1994.
-2) SR 0.631.256.913.63
-3) Fassung gemäss Verfügung des DJS vom 5. März 2003.
+###### § 2 Zuständigkeit
 
-2/2003
+<sup>1</sup> Für die Ausstellung, die Verweigerung und den Entzug der in Art. 2 bis Art. 4 des Abkommens erwähnten Ausweispapiere sind folgende Behörden zuständig:
 
-1
+- 1. \* die Zollbehörden für Grenzkarten für Schweizer Bürgerinnen und Bürger sowie für Ausflug- und Sammelausflugscheine;
+- 2. \* die zuständigen übergeordneten eidgenössischen oder kantonalen Instanzen für Dienstausweise.
+- 3.–4. \* …
 
-142.611
+<sup>2</sup> Für die Erteilung einer Bewilligung nach Art. 6 des Abkommens (Grenzübertritt ausserhalb zugelassener Grenzübergangsstellen oder ausserhalb festgesetzter Verkehrsstunden) sind die Zollbehörden zuständig.
 
-Kleiner Grenzverkehr mit Deutschland – Weisung des DJS
+###### § 3 Bodensee und Hochrhein
 
-Bodensee und
-Hochrhein
+<sup>1</sup> Vom Erfordernis einer Bewilligung nach Art. 8 des Abkommens (Grenzverkehr auf dem Bodensee und dem Hochrhein) wird abgesehen.
 
-§ 3
-Vom Erfordernis einer Bewilligung nach Artikel 8 des Abkommens 1)
-(Grenzverkehr auf dem Bodensee und dem Hochrhein) wird abgesehen.
+###### § 4 Gebühren \*
 
-Gebühren
+<sup>1</sup> Für die Ausweispapiere werden folgende Gebühren erhoben:
 
-§ 4 2)
-Für die Ausweispapiere werden folgende Gebühren erhoben:
-1. Grenzkarten
-1.1 Ausstellung
-Fr.070.–
-1.2 Änderung
-Fr.040.–
-1.3 Verlängerung
-Fr.065.–
-1.4 Entzug
-Fr.050.– bis Fr.0200.–
-2. Ausflugscheine
-Fr.010.–
-3. Sammelausflugscheine
-Fr.025.–
-§ 5 3)
+- 1. Grenzkarten
+  -  Ausstellung
+  -  Änderung
+  -  Verlängerung
+  -  Entzug
+- 2. Ausflugscheine
+- 3. Sammelausflugscheine
 
-Inkrafttreten
+###### § 5–6 …
 
-§ 6
-Diese Weisung tritt am 1. Januar 1984 in Kraft.
+ABl. 45/1983
 
-1) SR 0.631.256.913.63
-2) Fassung gemäss Verfügung des DJS vom 5. März 2003.
-3) Aufhebung bisherigen Rechtes, ABl. 1983, Seite 1056.
+# Änderungstabelle - Nach Paragraph
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 03.11.1983 | 01.01.1984 | Erstfassung | ABl. 45/1983 |
+| Erlasstitel | 27.05.1994 | *keine Angabe* | geändert | ABl. 22/1994 |
+| Erlasstitel | 27.05.1994 | *keine Angabe* | geändert | keine Angabe |
+| § 2 Abs. 1, 1. | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 2 Abs. 1, 2. | 21.09.2010 | 01.01.2011 | geändert | ABl. 38/2010 |
+| § 2 Abs. 1, 3. | 21.09.2010 | 01.01.2011 | aufgehoben | ABl. 38/2010 |
+| § 2 Abs. 1, 4. | 21.09.2010 | 01.01.2011 | aufgehoben | ABl. 38/2010 |
+| § 4 | 05.03.2003 | *keine Angabe* | Titel geändert | ABl. 10/2003 |
 
-2/2003
+[^1]: SR 0.631.256.913.63
