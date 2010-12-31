@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.183"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.183/versions/548/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.183/versions/1293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Zivilstandsverordnung
 
 (KZStV)
 
-Vom 23.02.2005 (Stand 01.01.2010)
+Vom 23.02.2005 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -29,21 +29,23 @@ beschliesst:
 
 <sup>2</sup> Das Departement Volkswirtschaft und Inneres kann für die Zivilstandsämter verbindliche Weisungen erlassen, soweit das Bundesrecht und das kantonale Recht keine abschliessende Regelung vorsehen.
 
-###### § 2 Trauungslokale
+###### § 2 Amtsräume \*
 
-<sup>1</sup> Am Sitz des Zivilstandsamts ist mindestens ein Trauungslokal zu bezeichnen.
+<sup>1</sup> Der Gemeinderat am Sitz des Zivilstandsamts bezeichnet mindestens einen Amtsraum, der für die Durchführung von Trauungen und die Begründung eingetragener Partnerschaften kostenfrei zur Verfügung steht. \*
 
-<sup>2</sup> Im Rahmen des Gemeindevertrags gemäss § 28 Abs. 2 EG ZGB kann geregelt werden, dass die Vertragsgemeinden ausserhalb des Sitzes des Amts ein oder mehrere Trauungslokale bezeichnen dürfen.
+<sup>2</sup> Im Rahmen des Gemeindevertrags gemäss § 28 Abs. 2 EG ZGB kann geregelt werden, dass die Vertragsgemeinden andere Lokale für die Durchführung von Trauungen und die Begründung eingetragener Partnerschaften bezeichnen dürfen. \*
 
-<sup>3</sup> Ohne anders lautende Regelung im Gemeindevertrag gemäss § 28 Abs. 2 EG ZGB ist der Gemeinderat für die Bezeichnung der Trauungslokale in seiner Gemeinde zuständig.
+<sup>3</sup> Zur Benutzung dieser anderen Lokale sind Vereinbarungen abzuschliessen und dem Departement Volkswirtschaft und Inneres zur Genehmigung zu unterbreiten. \*
 
-###### § 3 Trauungszeiten
+<sup>4</sup> Ohne anders lautende Regelung im Gemeindevertrag ist der Gemeinderat für die Bezeichnung der anderen Lokale in seiner Gemeinde für die Durchführung von Trauungen und die Begründung eingetragener Partnerschaften und für den Abschluss der Vereinbarungen zu deren Benutzung zuständig. \*
 
-<sup>1</sup> Der Gemeinderat am Sitz des jeweiligen Zivilstandsamts legt in Ermangelung einer Regelung im Gemeindevertrag gemäss § 28 Abs. 2 EG ZGB für alle Trauungslokale des Zivilstandskreises die Trauungszeiten fest (Art. 99 Abs. 3 ZGB).
+###### § 3 Zeiten für die Durchführung von Trauungen und für die Begründung eingetragener Partnerschaften \*
+
+<sup>1</sup> Der Gemeinderat am Sitz des Zivilstandsamts legt in Ermangelung einer Regelung im Gemeindevertrag für alle Amtsräume und anderen Lokale die Zeiten für die Durchführung von Trauungen und die Begründung eingetragener Partnerschaften fest. \*
 
 ###### § 4 \* Personal
 
-<sup>1</sup> Der Gemeinderat am Sitz des jeweiligen Zivilstandsamts informiert das Departement Volkswirtschaft und Inneres über das Personal des Zivilstandsamts vor der Aufnahme der Tätigkeit, unter Angabe der Personalien, der Ausbildung, der Funktion und des Pensums.
+<sup>1</sup> Der Gemeinderat am Sitz des jeweiligen Zivilstandsamts informiert das Departement Volkswirtschaft und Inneres über das Personal des Zivilstandsamts vor der Anstellung, unter Angabe der Personalien, der Ausbildung, der Funktion und des Pensums. \*
 
 ###### § 5 Kosten der Aus- und Weiterbildung
 
@@ -51,25 +53,27 @@ beschliesst:
 
 ###### § 6 Todesmeldungen
 
-<sup>1</sup> Der Gemeinderat bezeichnet eine Amtsstelle für die Entgegennahme der Todesmeldungen von Personen, die in ihrer Wohngemeinde verstorben sind (Art. 35 Abs. 4 ZStV).
+<sup>1</sup> Meldepflichtige nach Art. 34a Abs. 1 lit. b ZStV können den Tod durch Vermittlung einer Amtsstelle der Wohngemeinde der verstorbenen Person melden. \*
 
-<sup>2</sup> Er gibt dem zuständigen Zivilstandsamt die Amtsstelle und die verantwortlichen Personen bekannt.
+<sup>2</sup> Der Gemeinderat bezeichnet die Amtsstelle für die Entgegennahme und Weiterleitung der Todesmeldungen. Er gibt dem zuständigen Zivilstandsamt die Amtsstelle und die verantwortlichen Personen bekannt. \*
 
-<sup>3</sup> Die Amtsstelle meldet den Todesfall unverzüglich schriftlich dem Zivilstandsamt unter Beilage der ärztlichen Todesbescheinigung und der hinterlegten Dokumente.
+<sup>3</sup> Die Amtsstelle stellt dem zuständigen Zivilstandsamt unverzüglich das Original der von der meldepflichtigen Person unterschriebenen Meldung unter Beilage der ärztlichen Todesbescheinigung und der zusätzlich eingereichten Dokumente zu. \*
 
-###### § 7 \* Aktenvorlage
+###### § 7 \* …
 
-<sup>1</sup> Besteht bei der Beurkundung des Personenstands in einem Eheschliessungsverfahren oder in einem Verfahren zur Eintragung einer Partnerschaft ein Bezug zum Ausland, sind die Akten dem Departement Volkswirtschaft und Inneres zur Prüfung zu unterbreiten (Art. 16 Abs. 6 ZStV). \*
+###### § 7a \* Aufnahme in das Personenstandsregister
 
-<sup>2</sup> Das Departement Volkswirtschaft und Inneres kann einzelne Zivilstandsbeamtinnen und Zivilstandsbeamte von der Unterbreitungspflicht ausnehmen.
+<sup>1</sup> Das Zivilstandsamt nimmt ausländische Personen vor dem Einbürgerungsverfahren in das Personenstandsregister auf.
 
 ###### § 8 Kennzeichnung des Bürgerrechts
 
-<sup>1</sup> Personen mit Gemeinde- und Ortsbürgerrecht sind im informatisierten Standesregister gesondert zu kennzeichnen.
+<sup>1</sup> Personen mit Gemeinde- und Ortsbürgerrecht sind im Personenstandsregister gesondert zu kennzeichnen. \*
+
+<sup>2</sup> Bei Gemeinden ohne Ortsbürgergemeinde entfällt die Kennzeichnung. \*
 
 ###### § 9 Belege
 
-<sup>1</sup> Die Belege zu den Geschäftsfällen sind nach Geschäftsfallnummern, die Belege zu den Personenaufnahmen nach Infostar-Nummern abzulegen (Art. 31 ZStV).
+<sup>1</sup> Die Belege zu den Geschäftsfällen sind nach den Geschäftsfallnummern abzulegen (Art. 31 ZStV). \*
 
 ###### § 10 Amtssprache
 
@@ -93,7 +97,7 @@ beschliesst:
 
 ###### § 13 Rückerfassung
 
-<sup>1</sup> Die Daten der seit 1. Januar 1988 im Familienregister eröffneten Blätter sind bis 31. Dezember 2008 in das informatisierte Standesregister zu übertragen.
+<sup>1</sup> Die im Familienregister enthaltenen Daten aller lebenden Personen sind bis 31. Dezember 2012 in das Personenstandsregister zu übertragen. \*
 
 ###### § 14 Aufhebung und Änderung bisherigen Rechts
 
@@ -142,6 +146,23 @@ Dr. Grünenfelder
 | 10.08.2005 | 01.09.2005 | § 7 | totalrevidiert | 2005 S. 358 |
 | 13.09.2006 | 01.01.2007 | § 7 Abs. 1 | geändert | 2006 S. 179 |
 | 11.11.2009 | 01.01.2010 | § 12a | eingefügt | 2009 S. 400 |
+| 17.11.2010 | 01.01.2011 | § 2 | Titel geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 2 Abs. 1 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 2 Abs. 2 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 2 Abs. 3 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 2 Abs. 4 | eingefügt | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 3 | Titel geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 3 Abs. 1 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 4 Abs. 1 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 6 Abs. 1 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 6 Abs. 2 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 6 Abs. 3 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 7 | aufgehoben | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 7a | eingefügt | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 8 Abs. 1 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 8 Abs. 2 | eingefügt | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 9 Abs. 1 | geändert | 2010/5-30 |
+| 17.11.2010 | 01.01.2011 | § 13 Abs. 1 | geändert | 2010/5-30 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -149,11 +170,28 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 23.02.2005 | 01.05.2005 | Erstfassung | 2005 S. 110 |
 | § 1 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 358 |
+| § 2 | 17.11.2010 | 01.01.2011 | Titel geändert | 2010/5-30 |
+| § 2 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
+| § 2 Abs. 2 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
+| § 2 Abs. 3 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
+| § 2 Abs. 4 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 3 | 17.11.2010 | 01.01.2011 | Titel geändert | 2010/5-30 |
+| § 3 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
 | § 4 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 358 |
+| § 4 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
+| § 6 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
+| § 6 Abs. 2 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
+| § 6 Abs. 3 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
 | § 7 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 358 |
+| § 7 | 17.11.2010 | 01.01.2011 | aufgehoben | 2010/5-30 |
 | § 7 Abs. 1 | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 179 |
+| § 7a | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 8 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
+| § 8 Abs. 2 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-30 |
+| § 9 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
 | § 12 | 28.04.2004 | 01.07.2005 | eingefügt | 2005 S. 110 |
 | § 12a | 11.11.2009 | 01.01.2010 | eingefügt | 2009 S. 400 |
+| § 13 Abs. 1 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-30 |
 
 [^1]: SR 210
 [^2]: SAR 210.100
