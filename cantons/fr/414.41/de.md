@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "414.41"
-title: "Reglement über die Beiträge an Kindergarten-, Primar- und Orientierungsschulbauten"
+title: "Reglement über Beiträge an Schulbauten für den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/29674/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6216"
 format: "pdf"
 ---
@@ -27,19 +27,26 @@ beschliesst:
 Vollzugsorgane
 1. Amt für Ressourcen
 Art. 1
+
 Grundsatz
+
 Die Direktion für Erziehung, Kultur und Sport (die Direktion) übt ihre
-Aufgaben im Bereich der Beitragsleistung an Schulbauten über das Amt
-für Ressourcen (das Amt) aus.
+Aufgaben im Bereich der Beitragsleistung an Schulbauten über das Amt für
+Ressourcen (das Amt) aus.
 Art. 2
+
 Befugnisse
+
 1 Das Amt hat die folgenden Befugnisse:
+
 a) Es koordiniert und plant sämtliche Bauten für die Kindergärten,
 Primarschulen und Orientierungsschulen.
 b) Es prüft die Bauvorhaben unter dem Gesichtspunkt des pädagogischen
 Bedürfnisses und ihrer Notwendigkeit angesichts der Schülerzahlen.
 c) Es berät die Beauftragten der Gemeinden und der Bezirke in Fragen im
 Zusammenhang mit Schulbauten.
+d) Es prüft die Baudossiers und bereitet sie zuhanden der Kommission für
+Schulbauten vor.
 
 1
 
@@ -47,10 +54,8 @@ Schulbauten, Beiträge – R
 
 414.41
 
-d) Es prüft die Baudossiers und bereitet sie zuhanden der Kommission für
-Schulbauten vor.
-e) Es behandelt die Beitragsdossiers gemeinsam mit der Direktion und
-den Gemeinden oder Gemeindeverbänden.
+e) Es behandelt die Beitragsdossiers gemeinsam mit der Direktion und den
+Gemeinden oder Gemeindeverbänden.
 f) Es führt weitere Aufgaben aus, die ihm von der Direktion zugewiesen
 werden.
 g) Es übt die weiteren Befugnisse aus, die ihm durch dieses Reglement
@@ -79,7 +84,9 @@ f) eine Vertreterin oder ein Vertreter des Bau- und Raumplanungsamts;
 g) zwei Vertreterinnen und Vertreter der Städteplaner und Architekten;
 h) eine Vertreterin oder ein Vertreter der Gemeinden.
 Art. 4
+
 Richtlinien
+
 Die Direktion erlässt die technischen Richtlinien für den Vollzug dieses
 Reglements.
 
@@ -99,8 +106,12 @@ abreissen will, ein Bauprogramm ausarbeitet, das Baugelände wählt oder
 eine andere Massnahme trifft, muss sie das Amt befragen; dieses gibt ihr
 die nötigen Informationen.
 Art. 6
+
 Planung der Räumlichkeiten
-1 Die Bauherrschaft erarbeitet den Plan der Räumlichkeiten, deren
+
+1
+
+Die Bauherrschaft erarbeitet den Plan der Räumlichkeiten, deren
 Notwendigkeit nachgewiesen ist, anhand der Daten und Prognosen der von
 der Direktion erstellten Schülerstatistik. Dabei sind pädagogische,
 funktionelle und wirtschaftliche Kriterien zu berücksichtigen.
@@ -108,7 +119,9 @@ funktionelle und wirtschaftliche Kriterien zu berücksichtigen.
 diese wird insbesondere mit Mehrzweckflächen und mit einer sinnvollen
 Lektionenverteilung erreicht.
 Art. 7
+
 Genehmigung
+
 Das definitive Projekt wird von der Direktion nach Stellungnahme der
 Kommission genehmigt. Diese Genehmigung wird an die Behörden
 weitergeleitet, die über die Baubewilligung zu entscheiden haben.
@@ -127,39 +140,53 @@ Gesetzgebung über die Schulbauten entsprechen.
 eines Baus oder Umbaus muss dem Amt gemeldet werden.
 1
 
+Art. 10
+
+Wahl des Baugeländes
+
+1 Bei der Wahl des Baugeländes sind insbesondere zu beachten:
+
 3
 
 Schulbauten, Beiträge – R
 
 414.41
 
-Art. 10
-Wahl des Baugeländes
-1 Bei der Wahl des Baugeländes sind insbesondere zu beachten:
-a) die Bau- und Raumplanungsvorschriften;
-b) die Gemeindereglemente;
-c) allfällige Schulzusammenlegungen;
-d) die Lage, die Umgebung, die Ausrichtung und die Konfiguration der
+a)
+b)
+c)
+d)
+
+die Bau- und Raumplanungsvorschriften;
+die Gemeindereglemente;
+allfällige Schulzusammenlegungen;
+die Lage, die Umgebung, die Ausrichtung und die Konfiguration der
 Örtlichkeiten;
 e) eine allfällige Erweiterung;
 f) die Organisation der erforderlichen Schülertransporte.
 2 Bei der Wahl des Baugeländes sind im Weiteren die Länge und die
 Sicherheit der Schulwege zu berücksichtigen.
 Art. 11
+
 Wahl der Architekten
-1 Die Wahl der Architekten muss gemäss der Gesetzgebung über das
+
+1
+
+Die Wahl der Architekten muss gemäss der Gesetzgebung über das
 öffentliche Beschaffungswesen erfolgen.
 2 Bei grösseren Projekten führt die Bauherrschaft einen Wettbewerb durch.
 Der Kommission ist das Wettbewerbsreglement zur Stellungnahme und der
 Jury-Bericht zur Information einzureichen.
 Art. 12
+
 Baukommission
-Die Bauherrschaft setzt für jeden grösseren Bau oder Umbau eine
-Baukommission ein, in der die verschiedenen betroffenen Behörden so
-weit möglich vertreten sind.
-2 Das Amt kann in den Kommissionen vertreten sein.
+
 1
 
+Die Bauherrschaft setzt für jeden grösseren Bau oder Umbau eine
+Baukommission ein, in der die verschiedenen betroffenen Behörden so weit
+möglich vertreten sind.
+2 Das Amt kann in den Kommissionen vertreten sein.
 2. Beiträge
 Art. 13
 
@@ -174,14 +201,15 @@ Kindergartenklassen zur Verfügung steht.
 Einwohner entspricht; dabei gelten folgende Normen:
 a) eine Gemeinde oder mehrere Gemeinden zusammen mit 1000 bis 1500
 Einwohnern: 15 × 26 × 6 oder 7 Meter;
+b) eine Gemeinde oder mehrere Gemeinden zusammen mit 1500 bis 2000
+Einwohnern: 16 × 28 × 7 Meter;
+
 4
 
 Schulbauten, Beiträge – R
 
 414.41
 
-b) eine Gemeinde oder mehrere Gemeinden zusammen mit 1500 bis 2000
-Einwohnern: 16 × 28 × 7 Meter;
 c) eine Gemeinde oder mehrere Gemeinden zusammen mit 2000 oder
 mehr Einwohnern: 27 × 30 × 7 Meter oder 22 × 44 × 7 bis 9 Meter oder
 26 × 46 × 8 bis 9 Meter.
@@ -194,7 +222,9 @@ Hallentyp vorgesehen ist.
 Bau von zusätzlichen Sporthallen fest, den eine Gemeinde oder mehrere
 Gemeinden gemeinsam planen.
 Art. 14
+
 Sporthallen der Orientierungsschule
+
 Der Hallentypus, der zu einem Beitrag berechtigt, wird von Fall zu Fall
 unter Berücksichtigung der Anzahl Klassen der betreffenden
 Orientierungsschule festgelegt.
@@ -205,14 +235,18 @@ eine Liste des erforderlichen Mobiliars und der erforderlichen
 Didaktikausrüstung der Orientierungsschulen, an die Beiträge geleistet
 werden.
 Art. 16
+
 Pauschale für die definitiven Schulneubauten
+
+1
+
 Die Pauschale für ein Schulzimmer sämtlicher Stufen beträgt 2600
 Franken pro m2 (Baupreisindex Espace Mittelland von April 2005).
 2 Für die Spezialzimmer gelten folgende Pauschalen:
-1
-
 Fr./m2
 
+–
+–
 –
 –
 –
@@ -228,6 +262,8 @@ Technisches Gestalten (mit Werkstatt)
 Musik- und Gesangsunterricht
 Informatikraum
 Gemeinschaftsraum und Aula
+Bibliothek
+Betriebsräume
 
 3 700.–
 3 200.–
@@ -236,20 +272,14 @@ Gemeinschaftsraum und Aula
 3 200.–
 2 600.–
 4 200.–
+2 600.–
+2 600.–
+
 5
 
 Schulbauten, Beiträge – R
 
 414.41
-
-–
-–
-
-2 600.–
-2 600.–
-
-Bibliothek
-Betriebsräume
 
 Art. 17
 
@@ -271,8 +301,8 @@ e) Die Raumflächen müssen den reglementarischen Bestimmungen
 entsprechen.
 Art. 18
 b) Pauschale
-Die Pauschale für einen definitiven oder längerfristig verwendeten
-Pavillon beträgt 1900 Franken pro Quadratmeter Nettofläche.
+Die Pauschale für einen definitiven oder längerfristig verwendeten Pavillon
+beträgt 1900 Franken pro Quadratmeter Nettofläche.
 Art. 19
 c) Weiterverkauf der Pavillons
 Werden die Pavillons, an deren Kauf ein Beitrag geleistet wurde,
@@ -280,7 +310,9 @@ weiterverkauft oder nicht mehr für schulische Zwecke verwendet, so muss
 der Beitrag zurückerstattet werden. Pro Nutzungsjahr reduziert sich der
 geschuldete Betrag um einen Zehntel des Beitrags.
 Art. 20
+
 Pauschale für die Sporthallen
+
 Für die Sporthallen wird der Beitrag auf den folgenden Pauschalbeträgen
 berechnet:
 
@@ -325,17 +357,28 @@ vorgesehen ist, noch nicht gebaut wurde.
 2 Die gemieteten Räume oder die gemietete Sporthalle müssen den
 Bestimmungen dieses Reglements entsprechen.
 Art. 22
+
 Berechnung des Beitrags an die Raum- oder Hallenmiete
+
 Die Höhe des Beitrags an die Miete von Räumen oder einer Sporthalle für
 schulische Zwecke wird auf der Grundlage des Mietpreises, ohne
 Nebenkosten, berechnet; er beträgt höchstens 12 600 Franken pro
-Schulzimmer und Jahr; der Finanzkraftindex der Gesuch stellenden
-Gemeinde wird berücksichtigt.
+Schulzimmer und Jahr.
 Art. 23
+
 Anpassung der Pauschalen
+
 Die auf der Basis des Baupreisindexes Espace Mittelland für Bürogebäude
 von April 2005 (113,1 Punkte) berechneten Pauschalen können bei einer
 Veränderung dieses Indexes um mindestens 10 Punkte angepasst werden.
+3. KAPITEL
+Planung der subventionierten Räumlichkeiten
+Art. 24
+Allgemeines
+Die Bauherrschaft muss die Schulräume mit Rücksicht auf die
+Entwicklung der Schülerbestände, die Unterrichtsorganisation, die
+
+1
 
 7
 
@@ -343,12 +386,6 @@ Schulbauten, Beiträge – R
 
 414.41
 
-3. KAPITEL
-Planung der subventionierten Räumlichkeiten
-Art. 24
-Allgemeines
-1 Die Bauherrschaft muss die Schulräume mit Rücksicht auf die
-Entwicklung der Schülerbestände, die Unterrichtsorganisation, die
 geografische Lage und eine sinnvolle Raumaufteilung in den Gebäuden
 planen.
 2 Die Schulzimmer müssen insbesondere in den Kindergärten und
@@ -383,6 +420,12 @@ Schulgebäude oder für je 3 Klassen in einem Schulkreis:
 – 2 Räume von je 60 m2 für technisches Gestalten,
 – 1 Materialraum von 21 m2 pro Zimmer.
 c) Stützunterricht
+2 Räume von je 21 m2 für pädagogischen Stützunterricht und die
+Schuldienste pro 6 Klassen in einem Schulhaus, aber mindestens ein
+Raum pro Schulhaus.
+d) Lehrerzimmer
+Für ein Schulhaus mit 6 Primarklassen: 1 Lehrerzimmer von 30 m2.
+e) Economat (Schulmaterial)
 
 8
 
@@ -390,19 +433,13 @@ Schulbauten, Beiträge – R
 
 414.41
 
-2 Räume von je 21 m2 für pädagogischen Stützunterricht und die
-Schuldienste pro 6 Klassen in einem Schulhaus, aber mindestens ein
-Raum pro Schulhaus.
-d) Lehrerzimmer
-Für ein Schulhaus mit 6 Primarklassen: 1 Lehrerzimmer von 30 m2.
-e) Economat (Schulmaterial)
-Pro Schulhaus: 12 m2 für 2 Klassen und 3 m2 zusätzlich für jede
-weitere Klasse.
+Pro Schulhaus: 12 m2 für 2 Klassen und 3 m2 zusätzlich für jede weitere
+Klasse.
 f) Bibliothek
-In einem Schulhaus mit mindestens 6 Klassen kann eine Bibliothek
-von 36 m2 für den schulischen Gebrauch vorgesehen werden. Die
-Fläche kann für jede weitere Klasse um 6 m2 vergrössert werden, darf
-jedoch nicht mehr als 120 m2 betragen.
+In einem Schulhaus mit mindestens 6 Klassen kann eine Bibliothek von
+36 m2 für den schulischen Gebrauch vorgesehen werden. Die Fläche
+kann für jede weitere Klasse um 6 m2 vergrössert werden, darf jedoch
+nicht mehr als 120 m2 betragen.
 g) Gemeinschaftsraum
 Primarschulanlagen können je nach Bedürfnis und unter
 Berücksichtigung der Schülerbestände des Schulkreises, der
@@ -426,6 +463,11 @@ zusätzliche Fläche von 18 m2.
 3. Hauswirtschaft: 150 m2 für je 13 Klassen:
 – 1 Küche;
 – 1 Unterrichtsraum;
+– 1 Economat.
+4. Musik- und Gesangsunterricht für je 30 Klassen:
+– 1 Raum von 90 m2.
+5. Informatik für je 30 Unterrichtseinheiten:
+– 2 Räume von 90 m2.
 9
 
 Schulbauten, Beiträge – R
@@ -436,25 +478,19 @@ d)
 
 e)
 f)
-
 g)
 
 414.41
 
-– 1 Economat.
-4. Musik- und Gesangsunterricht für je 30 Klassen:
-– 1 Raum von 90 m2.
-5. Informatik für je 30 Unterrichtseinheiten:
-– 2 Räume von 90 m2.
 6. Technisches Gestalten für je 13 Klassen:
 – 1 Raum von 60 m2 und 1 Materialraum von 21 m2.
 7. Werkstatt technisches Gestalten: 150 m2 für je 13 Klassen:
 – 1 Raum;
 – 1 Materialraum.
 Aula
-Die Schulgebäude können mit einer Aula ausgestattet sein; sie muss
-die Hälfte des Schülerbestandes aufnehmen können; pro Person sind
-1,2 m2 vorzusehen.
+Die Schulgebäude können mit einer Aula ausgestattet sein; sie muss die
+Hälfte des Schülerbestandes aufnehmen können; pro Person sind 1,2 m2
+vorzusehen.
 Bibliothek
 Die Orientierungsschulhäuser verfügen über eine Bibliothek von 90 m2
 für bis zu 500 Schüler. Die Fläche kann um 10 m2 pro 100 weitere
@@ -462,8 +498,7 @@ Schüler vergrössert werden.
 Sprechzimmer für die Schul- und Berufsberatung
 Die Orientierungsschulgebäude verfügen über ein Büro von 20 m2.
 Berufsinformationszentrum
-Das Berufsinformationszentrum muss eine Fläche von 60 m2
-aufweisen.
+Das Berufsinformationszentrum muss eine Fläche von 60 m2 aufweisen.
 Betriebsräume
 Die Schulanlagen können nach Bedarf und gemäss den
 Schülerbeständen und den örtlichen Gegebenheiten folgende
@@ -474,24 +509,27 @@ Betriebsräume aufweisen:
 4. Putzräume;
 5. Krankenzimmer.
 
-10
-
-Schulbauten, Beiträge – R
-
-414.41
-
 Art. 26a Anrechenbare Fläche
 Massgebend für die Bestimmung der Beiträge ist die Nettoraumfläche aller
 Zimmer und Lokale, die die Bedürfnisklausel erfüllen und deren
 Bemessung dem vorliegenden Reglement entspricht. Auf diese Nettofläche
 werden 30 % zugeschlagen, um den Sanitärräumen, den Gängen und
-Treppen, den Umkleide- und den technischen Räumen Rechnung zu
-tragen.
+Treppen, den Umkleide- und den technischen Räumen Rechnung zu tragen.
+
+10
+
+Schulbauten, Beiträge – R
+
 Art. 27
+
+414.41
+
 Räume für den Sportunterricht
-1 Die von der Eidgenössischen Sportschule Magglingen erlassenen
-Normen für die Bemessung und die Einrichtung von Sporthallen und
-anderen Sportanlagen sind anwendbar.
+
+1 Die von der Eidgenössischen Sportschule Magglingen erlassenen Normen
+
+für die Bemessung und die Einrichtung von Sporthallen und anderen
+Sportanlagen sind anwendbar.
 2 Sie werden durch die kantonalen Richtlinien ergänzt.
 3 Erfordert die Grösse der Schulanlage oder einer Mittelschule mehr als
 eine Sporthalle, so empfiehlt sich eine teilbare Doppel- oder
@@ -508,20 +546,15 @@ c) Verkehrszone mit Parkplätzen;
 d) Gelände- und Anlagenzone für den Sport im Freien.
 2 Für die Primarschule werden die gleichen Normen empfohlen.
 Art. 29
+
 b) Aussensportanlagen
+
 Für die Orientierungsschulen umfassen die Aussensportanlagen wenn
 möglich:
 a) ein Rasenspielfeld, das sich auch für Leichtathletik eignet;
 b) ein Trockenplatz;
 c) eine Laufbahn mit mindestens zwei Bahnen;
 d) eine Weitsprunganlage.
-
-11
-
-Schulbauten, Beiträge – R
-
-414.41
-
 4. KAPITEL
 Schlussbestimmungen
 Art. 30
@@ -536,16 +569,29 @@ zur
 Bundesgesetzgebung über die Förderung von Turnen und Sport in den
 Schulen (SGF 461.11) wird wie folgt geändert:
 …
+
+11
+
+Schulbauten, Beiträge – R
+
 Art. 31
+
+414.41
+
 Übergangsrecht
+
 Die ernannten Mitglieder der Kommission für Schulbauten bleiben bis zum
 Ende der laufenden Amtsperiode 2004-2007 im Amt.
 Art. 32
+
 Aufhebung bisherigen Rechts
+
 Das Reglement vom 10. November 1997 über die Primar- und
 Sekundarschulbauten (SGF 414.11) wird aufgehoben.
 Art. 33
+
 Inkrafttreten
+
 Dieses Reglement wird rückwirkend auf den 1. Juli 2006 in Kraft gesetzt.
 
 12
