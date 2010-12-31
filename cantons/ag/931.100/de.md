@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/323/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Waldgesetz des Kantons Aargau
 
 (AWaG)
 
-Vom 01.07.1997 (Stand 01.01.2009)
+Vom 01.07.1997 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -358,7 +358,7 @@ beschliesst:
 
 <sup>1</sup> Für Untersuchung und Beurteilung von Übertretungstatbeständen dieses Gesetzes sind die strafrichterlichen Behörden zuständig.
 
-<sup>2</sup> Der Gemeinderat kann Bussen bis zu Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung[^8]. Kommt eine Busse von über Fr. 2'000.– in Frage, so erstattet der Gemeinderat beim Bezirksamt Strafanzeige. \*
+<sup>2</sup> Der Gemeinderat kann Bussen bis Fr. 2'000.– durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung. Kommt eine Busse von über Fr. 2'000.– in Frage, erstattet der Gemeinderat bei der Staatsanwaltschaft für die Bezirke Strafanzeige. \*
 
 <sup>3</sup> Kanton und Gemeinden haben im Strafverfahren die Rechte einer Partei und können sich durch ihre Organe vertreten lassen.
 
@@ -373,7 +373,7 @@ beschliesst:
 
 <sup>2</sup> Die Kosten der Anmerkung trägt in den Fällen von Absatz 1 lit. a das interessierte Gemeinwesen und in den Fällen von Absatz 1 lit. b die Empfängerin oder der Empfänger der Rodungsbewilligung.
 
-<sup>3</sup> Der Regierungsrat kann auf dem Verordnungsweg unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 962 ZGB[^9] weitere Anmerkungen im Grundbuch vorsehen.
+<sup>3</sup> Der Regierungsrat kann auf dem Verordnungsweg unter Vorbehalt der Genehmigung durch den Bundesrat gemäss Art. 962 ZGB[^8] weitere Anmerkungen im Grundbuch vorsehen.
 
 ###### § 40 Inkrafttreten
 
@@ -387,14 +387,14 @@ beschliesst:
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Forstgesetz vom 29. Februar 1860[^10];
-- b) das Gesetz über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 14. Januar 1986[^11].
+- a) das Forstgesetz vom 29. Februar 1860[^9];
+- b) das Gesetz über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 14. Januar 1986[^10].
 
-<sup>2</sup> Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^12] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^11] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Gesetz über die Ortsbürgergemeinden vom 19. Dezember 1978[^13] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die Ortsbürgergemeinden vom 19. Dezember 1978[^12] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -416,7 +416,7 @@ i.V. Meier
 
 *Vom Bund genehmigt am 27. November 1997.*
 
-*Inkrafttreten: 1. März 1999*[^14]
+*Inkrafttreten: 1. März 1999*[^13]
 
 1999 S. 1
 
@@ -430,6 +430,7 @@ i.V. Meier
 | 26.06.2007 | 01.01.2008 | § 26a | eingefügt | 2007 S. 337 |
 | 18.03.2008 | 01.01.2009 | § 36 Abs. 1 | geändert | 2008 S. 420 |
 | 18.03.2008 | 01.01.2009 | § 38 Abs. 2 | geändert | 2008 S. 420 |
+| 16.03.2010 | 01.01.2011 | § 38 Abs. 2 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -441,6 +442,7 @@ i.V. Meier
 | § 30 Abs. 3 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 36 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 420 |
 | § 38 Abs. 2 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 420 |
+| § 38 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 
 [^1]: SR 921.0
 [^2]: SR 921.01
@@ -449,10 +451,9 @@ i.V. Meier
 [^5]: SAR 271.200
 [^6]: SAR 271.200
 [^7]: SR 311.0
-[^8]: SAR 171.100; SAR 171.200
-[^9]: SR 210
-[^10]: AGS Bd. 1 S. 192
-[^11]: AGS Bd. 12 S. 30; 1995 S. 146
-[^12]: AGS Bd. 14 S. 309, 454, 566 (SAR 713.100)
-[^13]: AGS Bd. 10 S. 209 (SAR 171.200)
-[^14]: RRB vom 16. Dezember 1998 (AGS 1999 S. 15)
+[^8]: SR 210
+[^9]: AGS Bd. 1 S. 192
+[^10]: AGS Bd. 12 S. 30; 1995 S. 146
+[^11]: AGS Bd. 14 S. 309, 454, 566 (SAR 713.100)
+[^12]: AGS Bd. 10 S. 209 (SAR 171.200)
+[^13]: RRB vom 16. Dezember 1998 (AGS 1999 S. 15)
