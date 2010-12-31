@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.211"
 title: "Verordnung über die amtlichen Veröffentlichungen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/85334/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17328"
 format: "pdf"
 ---
@@ -17,10 +17,8 @@ Verordnung über die amtlichen Veröffentlichungen
 (Vom 15. Dezember 1987)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf Art. 12 des Bundesgesetzes vom 21. März 1986 über die Geset2
-zessammlungen und das Bundesblatt sowie § 9 des Gesetzes vom 13. Mai
-3
-1987 über die amtlichen Veröffentlichungen,
+gestützt auf Art. 12 des Bundesgesetzes vom 21. März 1986 über die Gesetzessammlungen und das Bundesblatt 2 sowie § 9 des Gesetzes vom 13. Mai 1987
+über die amtlichen Veröffentlichungen, 3
 
 beschliesst:
 §1
@@ -29,31 +27,25 @@ Stelle zur Einsichtnahme ins Bundesrecht
 
 Kantonale Einsichtsstelle im Sinne von Art. 12 Abs. 1 des Bundesgesetzes ist
 die Staatskanzlei.
-§2
-
-4
+§24
 
 Gebühren für Veröffentlichungen
-
-1
 
 Die von kantonalen Behörden, Amtsstellen und Anstalten angeordneten Veröffentlichungen im Amtsblatt sind, soweit sie nicht im Interesse oder auf Verlangen Dritter erfolgen, gebührenfrei.
 2
 Die Gebühr für gebührenpflichtige Veröffentlichungen beträgt Fr. 1.90 für die
 Millimeterzeile.
 3
-Die Staatskanzlei legt für häufige Publikationen mit vergleichbaren Texten
-(wie Baugesuche, Eigentumsübertragungen) Einheitspreise in Anlehnung an
-Abs. 2 fest. Sie gewährt einen Rabatt von 10%, wenn der gleiche Text drei Mal
-publiziert wird.
-§3
+Die Staatskanzlei legt für häufige Publikationen mit vergleichbaren Texten (wie
+Baugesuche, Eigentumsübertragungen) Einheitspreise in Anlehnung an Abs. 2
+fest. Sie gewährt einen Rabatt von 10%, wenn der gleiche Text drei Mal publiziert wird.
+1
 
-5
+§35
 
 Einzelbezugs-Preise
 
 1
-
 Der Preis für den Bezug der Gesetzsammlung beträgt:
 a) für ein Heft der fortlaufenden Gesetzsammlung Fr. 60.-;
 b) für einen Band der fortlaufenden Gesetzsammlung Fr. 180.-;
@@ -63,9 +55,8 @@ Fr. 670.-.
 2
 Der Preis für Separatdrucke von Erlassen beträgt Fr. -.40 je bedruckte Seite,
 mindestens Fr. 4.-.
-§4
 
-6
+§46
 
 Abonnementsgebühren
 
@@ -75,12 +66,12 @@ wird ein Portozuschlag von Fr. 50.- pro Jahr erhoben.
 b) für die fortlaufende Gesetzsammlung Fr 50.- je Heft und Fr. 160.- je Band;
 c) für die jährlichen Nachträge der systematischen Gesetzsammlung Fr. -.50 je
 bedruckte Seite, mindestens Fr. 8.-.
-SRSZ 1.2.2005
+SRSZ 1.2.2011
 
 1
 
 140.211
-§5
+§57
 1
 
 Gratisabgabe
@@ -118,24 +109,24 @@ X
 f) von den Departementen
 im Einvernehmen mit der
 Staatskanzlei bestimmte
+X
 Verwaltungseinheiten
 X
 X
-X
-g) Verhöramt (Leiter und
-Untersuchungsrichter)
+g) Kantonale Staatsanwaltschaft (Leitender Staatsanwalt und Staatsanwälte)
 X
 X
-h) Staatsanwalt und
+h) Oberstaatsanwalt und
 Stellvertreter
 X
 X
 i) Bezirkskanzleien
 X
 X
-j) Bezirksämter
+j) Staatsanwaltschaften der
 X
 X
+Bezirke
 k) Bezirksgerichte
 X
 X
@@ -159,40 +150,38 @@ oder Vergünstigungen der Einzelbezugs-Preise einräumen.
 Veröffentlichung, Inkrafttreten
 
 1
-
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in
 die Gesetzsammlung aufgenommen.
 2
-7
-Sie tritt am 1. Januar 1988 in Kraft.
+Sie tritt am 1. Januar 19888 in Kraft.
 
 1
-
-GS 17-723 mit Änderungen vom 2. November 1988 (GS 17-804), vom 19. November 1991 (GS
-18-148), vom 17. November 1992 (GS 18-287), vom 7. Dezember 1999 (GS 19-467) und vom
-3. November 2004 (Abl 2004 1882),
+GS 17-723 mit Änderungen vom 2. November 1988 (GS 17-804), vom 19. November 1991
+(GS 18-148), vom 17. November 1992 (GS 18-287), vom 7. Dezember 1999 (GS 19-467), vom
+3. November 2004 (Abl 2004 1882) und vom 7. Dezember 2010 (Anpassungen StPO und JV,
+GS 22-131f),
 2
 SR 170.512.
-3
-4
 
 2
 
-SRSZ 140.200.
-Abs. 2 in der Fassung vom 3. November 2004 und Abs. 3 neu eingefügt am 7. Dezember 1999.
-
 140.211
+3
+
+SRSZ 140.200.
+Abs. 2 in der Fassung vom 3. November 2004 und Abs. 3 neu eingefügt am 7. Dezember
+1999.
 5
+Fassung vom 3. November 2004.
 6
-
 Fassung vom 3. November 2004.
-Fassung vom 3. November 2004.
-
 7
+Abs. 1 Bst. g, h und j in der Fassung vom 7. Dezember 2010.
+8
+Änderungen vom 17. November 1992 sind am 1. Januar 1993, vom 7. Dezember 1999 am 1.
+Januar 2000, vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1882) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+4
 
-Änderung vom 17. November 1992 am 1. Januar 1993, vom 7. Dezember 1999 am 1. Januar
-2000 und vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1882) in Kraft getreten.
-
-SRSZ 1.2.2005
+SRSZ 1.2.2011
 
 3
