@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.155"
 title: "Décret relatif à l'utilisation du solde du fonds destiné aux réformes de structures des communes"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62953/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11969"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mars
 Décret
 relatif à l'utilisation du solde du fonds destiné
 aux réformes de structures des communes
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 8 février 2006,
@@ -37,11 +41,14 @@ Le Conseil d’Etat informe chaque année le Grand Conseil de l’utilisation du
 FRSC.
 Art. 2 Le Conseil d'Etat désigne les projets soutenus et fixe le montant des
 subsides.
-Art. 3
+Art. 31)
+1bis
 
 1
 
 La validité du présent décret est limitée au 31 décembre 2010.
+
+Le présent décret est prorogé jusqu'au 31 décembre 2014.
 
 2
 
@@ -61,6 +68,11 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation.
 Décret promulgué par le Conseil d’Etat le 24 mai 2006.
 L’entrée en vigueur est immédiate.
 
-FO 2006 No 26
+o
+
+FO 2006 N 26
+1)
+er
+Teneur selon D du 25 janvier 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
 
 1
