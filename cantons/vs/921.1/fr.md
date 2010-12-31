@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "921.1"
 title: "Forstgesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/97777/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/97778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19191"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ format: "pdf"
 Loi forestière
 du 1er février 1985
 ______________________________________________________________
-
 Le Grand Conseil du canton du Valais
 vu les articles 15, 30, 44, 69-71 et 80 de la Constitution cantonale;
 vu la législation forestière fédérale;
@@ -47,7 +46,7 @@ forestière protégée légalement s'il présente les critères minima suivants:
 – largeur de 12 mètres, 2 mètres de lisière compris,
 – âge de 25 ans pour un nouveau boisement.
 Ces critères quantitatifs ne sont pas déterminants pour les brise-vent, bandes
-de sécurité et boisements riverains.*
+de sécurité et boisements riverains.1
 2
 Le règlement d'exécution détermine les dispositions de détail. Le Conseil
 d’Etat peut, dans l'intérêt du propriétaire, augmenter les critères minima
@@ -57,6 +56,10 @@ Catégories de forêts
 1
 Les forêts publiques sont celles qui appartiennent aux collectivités de droit
 public, ou qui sont gérées par elles.
+1
+
+L’art. 2 al. 1 n’est pas applicable étant contraire au droit fédéral (décision du Conseil
+fédéral du 3 février 1986), arrêté du 30 avril 1986 (BO No 18, du 2 mai 1986, page 544)
 
 921.1
 -22
@@ -182,11 +185,10 @@ Reboisement
 1
 Dans la mesure du possible, le propriétaire forestier reboisera, dans un délai
 raisonnable, les trouées dues au éléments naturels, ou celles causées par les
-coupes, conformément aux caractéristiques du milieu naturel.
 
 921.1
--42
-
+-4coupes, conformément aux caractéristiques du milieu naturel.
+2
 En cas de dégâts forestiers extraordinaires, les projets de reconstitutions
 nécessaires doivent être établis sans retard d'entente avec le Service forestier.
 Art. 12
@@ -244,24 +246,22 @@ Cabanes et autres petites constructions en forêt
 L'implantation des cabanes forestières, de chasse et d'autres petites
 constructions en forêt peut être autorisée pour autant qu'un besoin forestier ou
 public soit établi.
-
-921.1
--52
-
+2
 En forêt privée, la construction de cabanes forestières ne peut être autorisée
 que pour une surface forestière d'un hectare au minimum.
-3
+
+921.1
+-53
+
 Les autorisations nécessaires en vertu d'autres lois demeurent réservées.
+
 Art. 17
-
 Distances
-
 1
-
 Les constructions et les autres installations en limite de forêt doivent
 respecter une distance de 5 mètres de la lisière. Les communes municipales
 sont compétentes pour prescrire des distances supérieures pour tout ou partie
-de leur territoire.**
+de leur territoire. 2
 2
 Les modifications de terrain (terrassements, nivellements, etc.) nécessaires
 aux aménagements agricoles peuvent être admises jusqu'à 3 mètres de la
@@ -285,13 +285,10 @@ Les autorités compétentes en matière de chasse sont tenues de prendre, en
 collaboration avec le Service forestier, les mesures propres à assurer la
 limitation des dégâts dus au gibier.
 Art. 19
-
 Décharges et extractions de matériaux
-
 1
-
 Les décharges de matériaux solides ou liquides sont interdites en forêt sans
-l'autorisation de l'arrondissement forestier et du prop riétaire. L'utilisation de
+l'autorisation de l'arrondissement forestier et du propriétaire. L'utilisation de
 produits toxiques dans la gestion forestière est soumise à l'autorisation du
 propriétaire et de l'inspecteur forestier d'arrondissement.
 2
@@ -300,24 +297,26 @@ sont nécessaires pour procéder à l'extraction de pierre, gravier, limon ou to
 autres matériaux. Les extractions importantes demeurent soumises à la
 procédure de défrichement.
 Art. 20
-1
-
 Feu en forêt
-
+1
 Toute action pouvant causer un dégât de feu ou un incendie de forêt est
 interdite.
 2
 On ne peut allumer de feu en forêt ou à proximité qu'aux endroits désignés à
 cet effet ou à d'autres emplacements dépourvus de danger. Chaque feu doit
 être surveillé et éteint avant d'être abandonné.
-
-921.1
--63
-
+3
 Le Service forestier peut limiter la possibilité d'allumer tout feu en forêt ou à
 proximité en période de danger aigu d'incendie. Le règlement d'exécution
 détermine les autres prescriptions.
-Art. 21
+2
+
+L’article 17, alinéa 1 n’est pas applicable étant contraire au droit fédéral (décision du
+Conseil fédéral du 3 février 1986), arrêté du 30 avril 1986 (BO No 18, du 2 mai 1986,
+page 544)
+
+921.1
+-6Art. 21
 Prévention des incendies et lutte conte le feu
 1
 Quiconque constate qu'un incendie a éclaté dans une forêt doit aussitôt
@@ -351,7 +350,7 @@ forment une corporation d'entretien au sens de la loi.
 3
 Le Département tranche en cas de désaccord entre les intéressés.
 
-Chapitre 4: Gestion forestière
+Chapi tre 4: Gestion forestière
 Art. 24
 Principes de gestion
 1
@@ -374,15 +373,15 @@ l'établissement, à la révision et au contrôle des plans d'aménagement.
 Le plan d'aménagement a pour base l'inventaire et l'analyse des forêts. Il
 détermine les mesures à prendre pour favoriser les fonctions protectrice et
 sociale, ainsi que les objectifs économiques. Il fixe la possibilité de coupe et
-
-921.1
--7règle les exploitations ainsi que les soins culturaux des peuplements selon le
+règle les exploitations ainsi que les soins culturaux des peuplements selon le
 principe du rendement soutenu.
 3
 L'approbation du plan d'aménagement par le propriétaire forestier et
 l'homologation par le Département lui confèrent un caractère obligatoire. Les
 écarts d'exploitation doivent si possible être compensés au cours des exercices
-suivants. En cas de fortes sous-exploitations ou surexploitations, le plan
+
+921.1
+-7suivants. En cas de fortes sous-exploitations ou surexploitations, le plan
 d'aménagement doit être réexaminé.
 Art. 26
 Garantie des soins culturaux
@@ -435,14 +434,14 @@ seront en général consacrés à la gestion forestière.
 3
 Chaque propriétaire de forêts publiques créera un fonds forestier de réserve
 alimenté par une retenue minimum de 10% du produit net de la vente des bois.
-
-921.1
--8Le règlement d'exécution règle l'alimentation et l'utilisation du fonds. Ce
+Le règlement d'exécution règle l'alimentation et l'utilisation du fonds. Ce
 fonds est exonéré de tout impôt.
 4
 Les propriétaires forestiers sont tenus de fournir au Service forestier les
 indications exigées par la statistique cantonale et fédérale.
-Art. 29
+
+921.1
+-8Art. 29
 Forêts de taillis et forêts buissonnantes
 La conversion et la transformation des taillis et des forêts buissonnantes en
 futaies doivent être encouragées à la demande du propriétaire forestier dans la
@@ -469,22 +468,40 @@ passage sur d'autres fonds forestiers.
 
 Chapitre 5: Encouragement à l'économie forestière
 Section 1: Formation professionnelle
-Art. 313
+Art. 31
 Formation et recherche
 1
 Le canton participe aux coûts de la formation professionnelle de base et
 continue du personnel forestier, de même qu'à l'établissement et au
-fonctionnement des écoles intercantonales de gardes forestiers.
+fonctionnement des écoles intercantonales de gardes forestiers.3
 2
-Il soutient la recherche dans le domaine des forêts et des dangers naturels.
+Il soutient la recherche dans le domaine des forêts et des dangers naturels. 4
 3
-Abrogé
+…5
+
+3
+
+Nouvelle teneur selon le ch. II/17 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+4
+Nouvelle teneur selon le ch. II/17 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+5
+Abrogé par le ch. II/1 7 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+
+921.1
+-9-
 
 Section 2: Financement de la protection contre les dangers
 naturels, de la gestion des forêts, de la biodiversité et
 de l'économie forestière
-Art. 323
-Principes
+Art. 32 6 Principes
 1
 Les subventions d'encouragement au sens de la présente loi sont allouées
 dans la limite des crédits accordés aux conditions suivantes:
@@ -493,9 +510,7 @@ personnes compétentes;
 b) les mesures doivent être appréciées dans un contexte global, notamment
 par rapport aux autres dispositions fédérales pertinentes;
 c) le bénéficiaire doit fournir une prestation propre adaptée à ses moyens, aux
-
-921.1
--9efforts personnels qu’on est en droit d’attendre de lui ainsi qu’aux autres
+efforts personnels qu’on est en droit d’attendre de lui ainsi qu’aux autres
 sources de financement dont il pourrait disposer;
 d) les tiers, s'ils sont usufruitiers ou responsables de dégâts, doivent participer
 au financement;
@@ -509,7 +524,7 @@ décision. Elle peut être accordée sous forme forfaitaire.
 Le Conseil d'Etat peut prévoir que des prestations financières ne soient
 accordées qu’à des bénéficiaires participant à des mesures d’entraide de
 l’économie forestière et de l’industrie du bois.
-Art. 32bis3 Subventionnement de la protection contre les dangers naturels
+Art. 32bis7 Subventionnement de la protection contre les dangers naturels
 Le canton encourage la réalisation des mesures destinées à protéger la
 population et les biens d'une valeur notable contre les dangers naturels, en
 octroyant une subvention jusqu'à 95 pour cent pour:
@@ -523,7 +538,22 @@ c) la mise en place et le fonctionnement des services d'observation et de
 système de mesures ainsi que la formation des chargés de sécurité;
 d) la création et le traitement de jeunes peuplements ayant une fonction
 protectrice.
-Art. 333
+
+6
+
+Nouvelle teneur selon le ch. II/17 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+7
+Introduit par le ch. II/17 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+
+921.1
+- 10 8
+
+Art. 33
 Subventionnement des forêts protectrices
 1
 Le canton contribue à l'entretien des forêts protectrices en octroyant des
@@ -533,8 +563,8 @@ des dégâts;
 b) la création et le maintien des infrastructures servant à l'entretien.
 2
 Les communes municipales sur le territoire desquelles se trouvent les forêts
-peuvent être sollicitées jusqu'à hauteur de 10 pour cent.
-Art. 33bis3 Subventionnement de la biodiversité de la forêt
+peuvent être sollicitées jusqu'à hauteur de dix pour cent.
+Art. 33bis9 Subventionnement de la biodiversité de la forêt
 Le canton encourage des mesures pour améliorer ou maintenir la biodiversité
 en octroyant une subvention jusqu'à 80 pour cent pour:
 a) la création et l’entretien des réserves forestières ainsi que la préservation
@@ -543,13 +573,11 @@ b) la création, l'entretien et la mise en réseau des biotopes forestiers ainsi
 la protection des espèces;
 c) le maintien des modes de gestion forestière traditionnelle, y compris les
 lisières de forêt.
-Art. 33ter3 Subventionnement de l'économie forestière
+Art. 33ter 10 Subventionnement de l'économie forestière
 1
 Le canton encourage les mesures d'amélioration de la gestion forestière en
 octroyant une subvention jusqu'à 80 pour cent pour:
-
-921.1
-- 10 a) les mesures d'amélioration des structures des triages et entreprises
+a) les mesures d'amélioration des structures des triages et entreprises
 forestières;
 b) les bases de planification forestière;
 c) les soins aux jeunes peuplements;
@@ -569,7 +597,23 @@ participer aux frais engagés ainsi qu'aux frais d'entretien.
 2
 Les dispositions légales réglant la perception des contributions de plus-value
 sont applicables par analogie.
-Art. 35
+8
+
+Nouvelle teneur selon le ch. II/17 de la loi concernant la mise en œuvre de la réforme
+de la péréquation financière et de la répartition de tâches entre la Confédération, le
+canton et les communes du 16 juin 2010. En vigueur depuis le 1er janv. 2011 (BO No
+28/2010)
+9
+Introduit par le ch. II/17 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+10
+Introduit par le ch. II/17 de la loi concernant la mise en œuvre de la réforme de la
+péréquation financière et de la répartition de tâches entre la Confédération, le canton et
+les communes du 16 juin 2010. En vigueur depuis le 1 er janv. 2011 (BO No 28/2010)
+
+921.1
+- 11 Art. 35
 Entretien d’ouvrages subventionnés
 1
 Les bénéficiaires de l'aide financière du canton et de la Confédération, de
@@ -607,9 +651,7 @@ poursuivre l'auteur des dégâts demeure réservée.
 2
 Les propriétaires ont droit à un remboursement approprié de la part des
 communes municipales intéressées lorsque leurs forêts, en raison de fonctions
-
-921.1
-- 11 particulières, exigent un aménagement ou un entretien récréatif spécial, ou
+particulières, exigent un aménagement ou un entretien récréatif spécial, ou
 lorsqu'une amélioration de la gestion est rendue impossible.
 3
 Les propriétaires forestiers ont droit à un remboursement approprié de la part
@@ -626,7 +668,9 @@ planification locale et régionale, et en collaboration avec le Service forestie
 les modifications de la répartition de l'aire forestière souhaitable à long terme.
 2
 Le Conseil d’Etat décide de leur intégration au plan directeur cantonal.
-Art. 40
+
+921.1
+- 12 Art. 40
 Espace vital à protéger
 1
 Le propriétaire de forêt détermine, en collaboration avec le Service des forêts
@@ -635,7 +679,8 @@ propres à protéger et à aménager les biotopes particuliers en forêt.
 2
 Le canton peut soutenir les mesures de protection et subordonner son soutien
 à une participation municipale appropriée.
-Art. 40bis1 Réserve de la loi sur les subventions
+Art. 40bis11
+Réserve de la loi sur les subventions
 Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995
 sont applicables directement et dans leur intégralité aux subventions prévues
 par le présent texte légal. Les dispositions de ce dernier demeurent applicables
@@ -666,19 +711,29 @@ Le Conseil d’Etat veille à ce que les mesures appropriées soient prises dans
 le cadre de projets publics et d'améliorations foncières pour le maintien et la
 création des boisements riverains et brise-vent.
 
-921.1
-- 12 -
-
-Chapitre 7: Exécution des obligations et protection juridique
-Art. 442
+Chapitre 7: Exécution des obligations et protecti on juridique
+Art. 44
 Police des forêts
 1
 La police des forêts est assurée par le Service forestier compétent. Les agents
 de ce service, de même que les gardes-chasse, les gardes-pêche et les organes
-de police communaux sont tenus de dénoncer les violations de la présente loi.
+de police communaux sont tenus de dénoncer les violations de la présente
+loi. 12
 2
 Le Service forestier peut séquestrer le bois abattu illégalement.
-3
+11
+
+Introduit par l’annexe I de la loi sur les subventions du 13 nov. 1995. En vigueur
+depuis le 1 er mai 1996 (RO/VS 1996, 54)
+12
+Nouvelle teneur selon ch. II/5 de la loi modifiant la loi sur la police cantonale du 20
+janv. 1953 et d’autres lois pour décharge de la police cantonale de tâches
+administratives du 23 nov. 1995. En vigueur depuis le 1 er mai 1996 (RO/VS 1996, 77 et
+484)
+
+921.1
+- 13 3
+
 Le Service forestier ordonne la suspension des coupes non autorisées, de
 même que des travaux contrevenant à la présente loi. Le service compétent
 peut ordonner l'arrêt d'autres activités illégales, de même que le rétablissement
@@ -728,9 +783,6 @@ découlant de la présente loi aux autorités inférieures ou aux communes de
 manière générale ou de cas en cas. Le droit de recours au Conseil d’Etat
 demeure réservé.
 
-921.1
-- 13 -
-
 Chapitre 8: Dispositions finales
 Art. 49
 Dispositions transitoires
@@ -742,7 +794,9 @@ favorables aux intéressés.
 Les triages définis à l'article 6 doivent être formés dans les dix ans qui
 suivent l'entrée en vigueur de la présente loi. A l'échéance de ce délai, le
 Conseil d’Etat peut décider de la formation des triages.
-Art. 50
+
+921.1
+- 14 Art. 50
 Dispositions d’exécution
 1
 Le Conseil d’Etat édicte le règlement d'exécution nécessaire à l'application
@@ -774,49 +828,13 @@ Votation populaire, entrée en vigueur
 La présente loi sera soumise à la votation populaire.
 2
 Après la ratification de la présente loi par le Conseil fédéral, le Conseil
-d’Etat fixe la date de son entrée en vigueur.
+d’Etat fixe la date de son entrée en vigueur. 13
 Ainsi adopté en seconds débats, en séance du Grand Conseil à Sion, le
 1er février 1985.
 Le président du Grand Conseil: R. Gertschen
 Les secrétaires: A. Burrin, P. Amherd
-Approuvé avec réserve par le Conseil fédéral le 3 février 1986.
 
-921.1
-- 14 Intitulé et modifications
-Loi forestière du 1er février 1985
-1
-L sur les subventions du 13 novembre 1995: n.: art.
-40bis
-2
-L modifiant la L sur la police cantonale du 23
-novembre 1995: n.t.: art. 44
-3
-modification du 13 septembre 2007: n.: art. 32bis,
-33bis, 33ter; n.t.: art. 31 à 33 (valable jusqu’au
-31.12.2010)
+13
 
-Publication
-
-Entrée en
-vigueur
-RO/VS 1985, 33
-1.5.1986
-RO/VS 1995, 54
-
-1.5.1996
-
-RO/VS 1996, 74
-
-1.5.1996
-
-BO No 52/2007
-
-1.1.2008
-
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-* L’article 2, al. 1 n’est pas applicable étant contraire au droit fédéral (décision du
-Conseil fédéral du 3 février 1986), arrêté du 30 avril 1986 (BO No 18, du 2 mai 1986,
-page 544).
-** L’article 17, alinéa 1 n’est pas applicable étant contraire au droit fédéral (décision du
-Conseil fédéral du 3 février 1986), arrêté du 30 avril 1986 (BO No 18, du 2 mai 1986,
-page 544).
+Approuvé avec réserve par le Conseil fédéral le 3 février 1986. Entrée en vigueur le
+1 er mai 1986 (RO/VS 1985, 33)
