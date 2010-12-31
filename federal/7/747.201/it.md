@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/725_724_724"
 title: "Legge federale del 3 ottobre 1975 sulla navigazione interna (LNI)"
 short: "LNI"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione interna
 747.201
 
 (LNI)1
-del 3 ottobre 1975 (Stato 1° gennaio 2010)
+del 3 ottobre 1975 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 24ter della Costituzione federale2,3
@@ -44,22 +44,22 @@ favore di amministrazioni pubbliche e la riscossione delle tasse, nonché le dis
 RU 1976 724
 1
 Introdotta dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 2
-[CS I 3]. Questa disposizione corrisponde all’articolo 87 della Costituzione federale del
-18 aprile 1999 (RS 101).
+[CS I 3]. Questa disp. corrisponde all’art. 87 della Cost. federale del 18 apr. 1999
+(RS 101).
 3
 Nuovo testo giusta il n. II 7 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
 di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
-(RU 2003 187 188; FF 2001 3431).
+(RU 2003 187; FF 2001 3431).
 4
 FF 1974 I 1484
 5
 RS 742.101
 6
 Introdotto dal n. II 20 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 
 1
 
@@ -183,17 +183,17 @@ gli altri utenti della via d’acqua non siano messi in pericolo.
 13
 
 Nuovo testo giusta il n. II 20 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 RS 745.1
 Introdotto dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
-FF 1998 2029).
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF
+1998 2029).
 Nuovo testo giusta il n. I 12 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 RS 742.101
 Abrogato dal n. 80 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Originario Capo secondo.
 
 3
@@ -674,9 +674,9 @@ stipulata nel contratto d’assicurazione obbligatoria di responsabilità civile
 
 Originario Capo quinto avanti l’art. 31. Nuovo testo giusta il n. I 6 della LF del
 19 dic. 2008 (modifiche del diritto dei trasporti), in vigore dal 1° gen. 2010
-(RU 2009 5973 5980; FF 2007 3997).
+(RU 2009 5973; FF 2007 3997).
 Introdotto dal n. I 6 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti),
-in vigore dal 1° gen. 2010 (RU 2009 5973 5980; FF 2007 3997).
+in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
 RS 742.101
 
 747.201
@@ -746,20 +746,11 @@ RS 221.229.1
 
 Navigazione interna
 
-Capo settimo23: Foro24
-Art. 3825
-Art. 39
+Capo settimo23: ...
+Art. 3824
+Art. 3925
 
-…26
-
-1 Le azioni civili da infortunio di navigazione possono essere proposte al giudice del
-
-luogo dell’infortunio o del domicilio del convenuto.
-2 Sono riservate le prescrizioni speciali sul foro per le azioni contro la Confedera-
-
-zione e le imprese concessionarie, e inoltre le convenzioni internazionali.
-
-Capo ottavo27: Disposizioni penali
+Capo ottavo26: Disposizioni penali
 Sezione 1: Delitti e contravvenzioni
 Art. 40
 
@@ -767,21 +758,29 @@ Violazione delle norme di circolazione
 
 1 Chiunque viola le norme di circolazione della legge, delle convenzioni internazio-
 
-nali o degli atti esecutivi della Confederazione o dei Cantoni, è punito con la multa.28
+nali o degli atti esecutivi della Confederazione o dei Cantoni, è punito con la multa.27
 2 Chiunque, violando gravemente le norme di circolazione, pone in serio pericolo la
 
 sicurezza altrui o di quel pericolo non si cura, è punito con una pena detentiva sino a
-tre anni o con una pena pecuniaria.29
-3 L’articolo 237 numero 2 del Codice penale30 non è applicabile in questi casi.
+tre anni o con una pena pecuniaria.28
+3 L’articolo 237 numero 2 del Codice penale29 non è applicabile in questi casi.
 
 Art. 41
 
-Condotta in stato di inidoneità al servizio31
+Condotta in stato di inidoneità al servizio30
 
 1 Chiunque conduce un battello o partecipa alla conduzione del medesimo sebbene la
 
 sua idoneità, a cagione d’ebrietà, sia esclusa o essenzialmente diminuita, è punito
-con una pena pecuniaria sino a 180 aliquote giornaliere.32
+con una pena pecuniaria sino a 180 aliquote giornaliere.31
+2 La stessa pena è comminata a chiunque, intenzionalmente, si oppone o si sottrae
+
+alla prova del sangue o a un esame sanitario completivo, ordinati dall’autorità, o ne
+elude lo scopo.
+3 Alle imprese di navigazione titolari di una concessione federale si applicano per
+
+analogia le disposizioni della legge federale del 20 dicembre 195732 sulle ferrovie, in
+particolare le disposizioni penali, concernenti l’inidoneità a prestare servizio.33
 
 23
 24
@@ -797,46 +796,37 @@ con una pena pecuniaria sino a 180 aliquote giornaliere.32
 12
 
 Originario Capo sesto.
-Nuovo testo giusta il n. 80 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
 Abrogato dal n. 80 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Abrogata dal n. 80 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Abrogato dal n. II 23 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effettto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Originario Capo settimo.
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
 RS 311.0
 Nuovo testo giusta il n. II 20 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2,
-in vigore dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+RS 742.101
 
 747.201
 
 Legge federale
 
-2 La stessa pena è comminata a chiunque, intenzionalmente, si oppone o si sottrae
-
-alla prova del sangue o a un esame sanitario completivo, ordinati dall’autorità, o ne
-elude lo scopo.
-3 Alle imprese di navigazione titolari di una concessione federale si applicano per
-
-analogia le disposizioni della legge federale del 20 dicembre 195733 sulle ferrovie, in
-particolare le disposizioni penali, concernenti l’inidoneità a prestare servizio.34
 Art. 42
 
 Inosservanza dei doveri in caso d’infortunio
 
 1 Chiunque, in caso d’infortunio, non osserva i doveri impostigli dalla legge, è punito
 
-con la multa.35
+con la multa.34
 2 Il conduttore di un battello, che si dà alla fuga dopo aver ucciso o ferito una per-
 
 sona in un infortunio, è punito con una pena detentiva sino a tre anni o con una pena
-pecuniaria.36
+pecuniaria.35
 Art. 43
 
 Stato difettoso del battello
@@ -844,11 +834,11 @@ Stato difettoso del battello
 1 Chiunque, intenzionalmente, compromette la sicurezza d’esercizio di un battello in
 
 modo che ne risulti pericolo d’infortunio, è punito con una pena detentiva sino a tre
-anni o con una pena pecuniaria.37
-2 Se l’autore ha agito per negligenza, la pena è della multa.38
+anni o con una pena pecuniaria.36
+2 Se l’autore ha agito per negligenza, la pena è della multa.37
 3 Chiunque conduce un battello, di cui sa, o dovrebbe sapere prestando l’attenzione
 
-dovuta, che non è conforme alle prescrizioni sulla sicurezza d’esercizio, oppure tollera per noncuranza l’uso di un siffatto battello, è punito con la multa.39
+dovuta, che non è conforme alle prescrizioni sulla sicurezza d’esercizio, oppure tollera per noncuranza l’uso di un siffatto battello, è punito con la multa.38
 Art. 44
 
 Furto d’uso
@@ -856,7 +846,15 @@ Furto d’uso
 1 Chiunque sottrae un battello per farne uso e chiunque conduce un tale battello o
 
 viaggia sullo stesso sapendo sin dall’inizio del viaggio che è stato sottratto, è punito
-con una pena detentiva sino a tre anni o con una pena pecuniaria.40
+con una pena detentiva sino a tre anni o con una pena pecuniaria.39
+2 Se uno degli autori è un congiunto o un membro della comunione domestica del
+
+detentore o del proprietario del battello, il procedimento penale è promosso solo a
+querela di parte; la pena è della multa.40
+3 Chiunque usa un battello affidatogli per corse che manifestamente non è autoriz-
+
+zato a eseguire, è punito, a querela di parte, con la multa.41
+4 L’articolo 143 del Codice penale42 non è applicabile in questi casi.
 
 33
 34
@@ -866,39 +864,35 @@ con una pena detentiva sino a tre anni o con una pena pecuniaria.40
 38
 39
 40
+41
+42
 
-RS 742.101
 Introdotto dal n. II 20 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+RS 311.0. Ora: art. 141.
 
 13
 
 747.201
+Art. 45
 
 Navigazione interna
-
-2 Se uno degli autori è un congiunto o un membro della comunione domestica del
-
-detentore o del proprietario del battello, il procedimento penale è promosso solo a
-querela di parte; la pena è della multa.41
-3 Chiunque usa un battello affidatogli per corse che manifestamente non è autoriz-
-
-zato a eseguire, è punito, a querela di parte, con la multa.42
-4 L’articolo 143 del Codice penale43 non è applicabile in questi casi.
-
-Art. 45
 
 Condotta di un battello senza patente di navigazione
 
@@ -906,7 +900,7 @@ Chiunque conduce un battello senza essere titolare della patente di navigazione,
 chiunque non osserva le limitazioni o le condizioni speciali cui è subordinata la sua
 patente di navigazione,
 chiunque affida un battello a un conduttore, del quale sa, o dovrebbe sapere prestando l’attenzione dovuta, che non è titolare della patente,
-è punito con la multa.44
+è punito con la multa.43
 Art. 46
 
 Condotta di un battello senza licenza di navigazione,
@@ -919,41 +913,15 @@ licenza di navigazione, segnatamente per quanto concerne il numero ammesso delle
 persone trasportate oppure il carico massimo autorizzato,
 chiunque conduce un battello, sapendo o dovendo sapere con l’attenzione dovuta,
 che non sussiste la prescritta assicurazione di responsabilità civile,
-è punito con la multa.45
+è punito con la multa.44
 Art. 47
 
 Segnali e indicazioni
 
 Chiunque, intenzionalmente, sposta, danneggia, toglie o modifica un segnale per la
 navigazione o un’indicazione di rotta, chiunque colloca un segnale o un’indicazione
-di rotta senza il consenso dell’autorità, è punito con la multa.46
-
-41
-42
-43
-44
-45
-46
-
-14
-
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-RS 311.0. Ora: art. 141.
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-
-747.201
-
-Legge federale
-
-Art. 4847
+di rotta senza il consenso dell’autorità, è punito con la multa.45
+Art. 4846
 
 Altre infrazioni
 
@@ -967,7 +935,27 @@ Trasporti illeciti di persone
 
 1 Chiunque viola le disposizioni sui trasporti regolari e professionali di persone con
 
-battelli è punito con la multa.48
+battelli è punito con la multa.47
+43
+44
+45
+46
+
+14
+
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta il n. II della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
+(RU 1986 1130; FF 1984 II 1357).
+
+747.201
+
+Legge federale
+
 2 Se l’autore ha agito per negligenza, la pena è della multa fino a 5000 franchi.
 
 Sezione 2: Punibilità
@@ -1005,90 +993,62 @@ Nel caso di corse di servizio urgenti, il conduttore di un’imbarcazione di sal
 di lotta antincendio, della polizia o della dogana non è punibile per l’inosservanza
 delle norme di circolazione, purché dia i segnali d’avvertimento necessari e usi la
 diligenza richiesta dalle circostanze particolari.
+Art. 54
+
+Relazioni con altre leggi penali
+
+1 Le disposizioni generali del Codice penale48 si applicano alle infrazioni secondo gli
+
+articoli 40 a 48.
+2 Le disposizioni generali della legge federale del 22 marzo 197449 sul diritto penale
+amministrativo si applicano alle infrazioni secondo l’articolo 49.
+3 Per le infrazioni alle prescrizioni di polizia della navigazione sul tratto renano sot-
+
+toposto alla convenzione riveduta per la navigazione sul Reno del 17 ottobre 186850,
+possono essere pronunciate soltanto le pene ivi previste.
 47
 48
+49
+50
 
-Nuovo testo giusta il n. II della LF del 4 ott. 1985, in vigore dal 15 lug. 1986
-(RU 1986 1130 1134; FF 1984 II 1357).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459).
+RS 311.0
+RS 313.0
+RS 0.747.224.101
 
 15
 
 747.201
-Art. 54
+Art. 55
 
 Navigazione interna
-
-Relazioni con altre leggi penali
-
-1 Le disposizioni generali del Codice penale49 si applicano alle infrazioni secondo gli
-
-articoli 40 a 48.
-2 Le disposizioni generali della legge federale del 22 marzo 197450 sul diritto penale
-amministrativo si applicano alle infrazioni secondo l’articolo 49.
-3 Per le infrazioni alle prescrizioni di polizia della navigazione sul tratto renano sot-
-
-toposto alla convenzione riveduta per la navigazione sul Reno del 17 ottobre 186851,
-possono essere pronunciate soltanto le pene ivi previste.
-Art. 55
 
 Procedimento penale
 
 1 Le infrazioni secondo gli articoli 40 a 48 sono perseguite e giudicate dai Cantoni.
 2 Le infrazioni secondo l’articolo 49 sono perseguite e giudicate dal Dipartimento
 
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, nella procedura secondo la legge federale del 22 marzo 197452 sul diritto penale amministrativo.
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, nella procedura secondo la legge federale del 22 marzo 197451 sul diritto penale amministrativo.
 Il Dipartimento può affidare a servizi subalterni il procedimento e il giudizio di
 determinate infrazioni come anche l’esecuzione della pena.
 
-Capo nono53: Competenze
+Capo nono52: Competenze
 Sezione 1: Competenza delle autorità federali
 Art. 56
 
-... 54
+... 53
 
 1 Il Consiglio federale, uditi i Cantoni e le associazioni interessate, emana le prescri-
 
-zioni esecutive.55
+zioni esecutive.54
 2 Esso può emanare le prescrizioni sulla navigazione derivanti dal diritto internazio-
 
 nale.
 3 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunica-
 
-zioni emana le disposizioni relative agli emolumenti per gli atti ufficiali delle autorità federali.56
-
-49
-50
-51
-52
-53
-54
-55
-
-56
-
-16
-
-RS 311.0
-RS 313.0
-RS 0.747.224.101
-RS 313.0
-Originario Capo ottavo.
-Abrogato dal n. II 20 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
-Nuovo testo giusta il n. II 7 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
-di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
-(RU 2003 187 188; FF 2001 3431).
-Introdotto dal n. II 7 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento di
-disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
-(RU 2003 187 188; FF 2001 3431).
-
-747.201
-
-Legge federale
-
-Art. 5757
+zioni emana le disposizioni relative agli emolumenti per gli atti ufficiali delle autorità federali.55
+Art. 5756
 
 Sezione 2: Competenza delle autorità cantonali
 Art. 58
@@ -1099,6 +1059,35 @@ In generale
 
 nazionali e delle prescrizioni esecutive, nella misura in cui essa non è affidata alla
 Confederazione.
+
+51
+52
+53
+54
+
+55
+
+56
+
+16
+
+RS 313.0
+Originario Capo ottavo.
+Abrogato dal n. II 20 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+Nuovo testo giusta il n. II 7 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
+di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187; FF 2001 3431).
+Introdotto dal n. II 7 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento di
+disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
+(RU 2003 187; FF 2001 3431).
+Abrogato dal n. II 20 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
+dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+
+747.201
+
+Legge federale
+
 2 L’esame e la stazzatura dei battelli nonché il rilascio e la revoca della licenza di
 
 navigazione spettano al Cantone, in cui il battello ha il suo stazionamento. Il Consiglio federale definisce i criteri per la determinazione del luogo di stazionamento.
@@ -1134,17 +1123,6 @@ patente o la licenza ritirata dalla polizia si ha per revocata.
 
 internazionali.
 
-57
-
-Abrogato dal n. II 20 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto
-dal 1° gen. 2010 (RU 2009 5597 5629; FF 2005 2183, 2007 2457).
-
-17
-
-747.201
-
-Navigazione interna
-
 Sezione 3: Cooperazione delle autorità
 Art. 60
 
@@ -1157,6 +1135,12 @@ ogni avviso o informazione necessari. Le autorità cantonali comunicano all’Am
 2 Le autorità di polizia e quelle penali comunicano alle autorità competenti le infra-
 
 zioni che possono dar luogo a un provvedimento.
+
+17
+
+747.201
+
+Navigazione interna
 
 Sezione 4: Imposte e emolumenti
 Art. 61
@@ -1202,20 +1186,29 @@ comune, quella dei battelli della Confederazione o in concessione, nonché per i
 della navigazione concessionaria devono, nelle stesse acque e a condizioni uguali,
 essere uniformi.
 
+Capo decimo57: Disposizioni finali
+Art. 63
+
+Abrogazione
+
+Sono abrogate tutte le disposizioni contrarie alla presente legge, segnatamente l’articolo 66 capoverso 2 della legge federale del 28 settembre 192358 sul registro del
+naviglio.
+57
+
+58
+
 18
+
+Nuova numerazione giusta il n. I 12 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029).
+RS 747.11. Il cpv. 2 ha ora un nuovo testo.
 
 747.201
 
 Legge federale
 
-Capo decimo58: Disposizioni finali
-Art. 63
-
-Abrogazione
-
-Sono abrogate tutte le disposizioni contrarie alla presente legge, segnatamente l’articolo 66 capoverso 2 della legge federale del 28 settembre 192359 sul registro del
-naviglio.
-Art. 63a60
+Art. 63a59
 
 Disposizioni transitorie relative alla modifica del 18 giugno 1999
 
@@ -1232,26 +1225,19 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore:
-Cap. 4; art. 56; cap. 7; art. 63: 1° aprile 197661
-Rimanenti disposizioni: 1° aprile 197962
-
-58
+Cap. 4; art. 56; cap. 7; art. 63: 1° aprile 197660
+Rimanenti disposizioni: 1° aprile 197961
 
 59
+
 60
-
 61
-62
 
-Nuova numerazione giusta il n. I 12 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-RS 747.11. Il cpv. 2 ha ora un nuovo testo.
 Introdotto dal n. I 12 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
 FF 1998 2029).
-DCF del 12 mar. 1976 [RU 1976 744].
-DCF dell’8 nov. 1978 [RU 1979 336].
+DCF del 12 mar. 1976 (RU 1976 744)
+DCF dell’8 nov. 1978 (RU 1979 336)
 
 19
 
