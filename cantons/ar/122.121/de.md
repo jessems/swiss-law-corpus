@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "122.121"
 title: "Vorläufige Verordnung über die Einwohnerregister"
 lang: "de"
-version: "2010-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/122.121/versions/417/show_as_json"
+version: "2011-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/122.121/versions/543/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2616"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Vorläufige Verordnung<br>über die Einwohnerregister
 
-vom 15.12.2009 (Stand 01.01.2010)
+vom 15.12.2009 (Stand 01.01.2011)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
-gestützt auf Art. 21 Abs. 2 des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^1] sowie Art. 87 Abs. 4 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^2],
+gestützt auf Art. 21 Abs. 2 des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^1] sowie Art. 87 Abs. 4 der Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995[^2], \*
 
 verordnet:
 
@@ -47,7 +47,7 @@ verordnet:
 - b) Entgegennahme von An- und Abmeldungen;
 - c) Aufbewahrung der Schriften;
 - d) Ausstellung von Bescheinigungen über den Hauptwohnsitz (Wohnsitzbescheinigung) auf Verlangen;
-- e) Lieferung von Daten an das Bundesamt für Statistik nach den Bestimmungen des Bundesrechts[^3].
+- e) \* Lieferung von Daten an das Bundesamt für Statistik nach den Bestimmungen des Bundesrechts[^3].
 
 <sup>2</sup> Das Einwohnerregister dient als Stimmregister.
 
@@ -62,7 +62,7 @@ verordnet:
 
 <sup>2</sup> Die Einwohnerregister werden nach einheitlichen Kriterien elektronisch geführt.
 
-<sup>3</sup> Die Einwohnerregister enthalten von den Personen gemäss Abs. 1 die Daten zu den Identifikatoren und Merkmalen gemäss den Bestimmungen des Bundesrechtes.[^4]
+<sup>3</sup> Die Einwohnerregister enthalten von den Personen gemäss Abs. 1 die Daten zu den Identifikatoren und Merkmalen gemäss den Bestimmungen des Bundesrechtes.[^4] \*
 
 <sup>4</sup> Zusätzlich können die Einwohnerregister von den Personen gemäss Abs. 1 die Daten zu weiteren Identifikatoren und Merkmalen enthalten, sofern diese zur Erfüllung kantonaler oder kommunaler Aufgaben notwendig sind. Dabei sind die Anforderungen des Datenschutzgesetzes[^5] einzuhalten.
 
@@ -78,7 +78,7 @@ verordnet:
 
 ###### Art. 8 Datenaustausch
 
-<sup>1</sup> Die Gemeinden tauschen die Daten bei Weg- und Zuzügen von Einwohnerinnen und Einwohnern gemäss den Vorgaben des Bundes[^6] unentgeltlich aus.
+<sup>1</sup> Die Gemeinden tauschen die Daten bei Weg- und Zuzügen von Einwohnerinnen und Einwohnern gemäss den Vorgaben des Bundes[^6] unentgeltlich aus. \*
 
 ###### Art. 9 Datenlieferungen an den Kanton
 
@@ -97,26 +97,7 @@ hat sich innert 14 Tagen bei der Einwohnerkontrolle zu melden.
 
 <sup>2</sup> Vorbehalten bleiben die besonderen Vorschriften für die Ausländerinnen und Ausländer.
 
-###### Art. 11 Kollektivhaushalte
-
-<sup>1</sup> Leiterinnen und Leiter von Kollektivhaushalten im Sinne des Bundesrechts[^7] melden der Einwohnerkontrolle jährlich alle Bewohnerinnen und Bewohner, die sich am 31. Dezember seit mindestens drei Monaten in ihrem Kollektivhaushalt aufhalten. Die Meldung erfolgt bis spätestens 15. Januar des Folgejahres. Dies gilt für Kollektivhaushalte, die noch nicht im Einwohnerregister geführt werden.
-
-<sup>2</sup> Die von Kollektivhaushalten zu meldenden Bewohnerdaten werden in einem separaten Register geführt und umfassen die folgenden Angaben:
-
-- a) AHV-Versichertennummer;
-- b) Amtlicher Name;
-- c) Vorname;
-- d) Geburtsdatum;
-- e) Geschlecht;
-- f) Zivilstand;
-- g) Staatsangehörigkeit;
-- h) Zuzugsdatum (Datum des Einzugs in den Kollektivhaushalt);
-- i) Gemeinde des Hauptwohnsitzes;
-- j) Wohnadresse.
-
-<sup>3</sup> Die Meldungen sowie die registrierten Daten von Kollektivhaushalten sind mindestens bis zum 30. April des auf den Stichtag folgenden Jahres aufzubewahren.
-
-<sup>4</sup> Für Personen mit Hauptwohnsitz am Ort des Kollektivhaushaltes gilt die persönliche Meldepflicht gemäss Art. 9.
+###### Art. 11 \* …
 
 ###### Art. 12 Auskunfts- und Hinterlegungspflicht
 
@@ -132,7 +113,7 @@ hat sich innert 14 Tagen bei der Einwohnerkontrolle zu melden.
 - b) Vermieterinnen und Vermieter und Liegenschaftenverwaltungen über einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
 - c) Logisgebende über die in ihrem Haushalt wohnhaften Personen.
 
-<sup>2</sup> Die Auskunftspflicht ist auf Daten zu den Identifikatoren und Merkmalen gemäss den Bestimmungen des Bundesrechts[^8] beschränkt.
+<sup>2</sup> Die Auskunftspflicht ist auf Daten zu den Identifikatoren und Merkmalen gemäss den Bestimmungen des Bundesrechts[^7] beschränkt. \*
 
 ###### Art. 14 Vollzug
 
@@ -149,18 +130,29 @@ Lf. Nr. / Abl. 1143
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 15.12.2009 | 01.01.2010 | Erlass | Erstfassung | 1143 |
+| 04.01.2011 | 01.01.2011 | Ingress | geändert | 1184 / 2011, S. 6 |
+| 04.01.2011 | 01.01.2011 | Art. 4 Abs. 1, e) | geändert | 1184 / 2011, S. 6 |
+| 04.01.2011 | 01.01.2011 | Art. 5 Abs. 3 | geändert | 1184 / 2011, S. 6 |
+| 04.01.2011 | 01.01.2011 | Art. 8 Abs. 1 | geändert | 1184 / 2011, S. 6 |
+| 04.01.2011 | 01.01.2011 | Art. 11 | aufgehoben | 1184 / 2011, S. 6 |
+| 04.01.2011 | 01.01.2011 | Art. 13 Abs. 2 | geändert | 1184 / 2011, S. 6 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 15.12.2009 | 01.01.2010 | Erstfassung | 1143 |
+| Ingress | 04.01.2011 | 01.01.2011 | geändert | 1184 / 2011, S. 6 |
+| Art. 4 Abs. 1, e) | 04.01.2011 | 01.01.2011 | geändert | 1184 / 2011, S. 6 |
+| Art. 5 Abs. 3 | 04.01.2011 | 01.01.2011 | geändert | 1184 / 2011, S. 6 |
+| Art. 8 Abs. 1 | 04.01.2011 | 01.01.2011 | geändert | 1184 / 2011, S. 6 |
+| Art. 11 | 04.01.2011 | 01.01.2011 | aufgehoben | 1184 / 2011, S. 6 |
+| Art. 13 Abs. 2 | 04.01.2011 | 01.01.2011 | geändert | 1184 / 2011, S. 6 |
 
-[^1]: Registerharmonisierungsgesetz (RHG, SR 431.02)
+[^1]: Registerharmonisierungsgesetz (RHG; SR 431.02)
 [^2]: KV (bGS 111.1)
-[^3]: Vgl. Art. 14 RHG, SR 431.02
-[^4]: Vgl. Art. 6 RHG, SR 431.02
+[^3]: Vgl. Art. 14 RHG
+[^4]: Vgl. Art. 6 RHG
 [^5]: bGS 146.1, vgl. insbesondere Art. 4 Abs. 2 Datenschutzgesetz
-[^6]: Vgl. Art. 10 RHG, SR 431.02, Art. 6 Registerharmonisierungsverordnung (RHV, SR 431.021)
-[^7]: Art. 2 lit. a Registerharmonisierungsverordnung (RHV, SR 431.021)
-[^8]: Vgl. Art. 6 RHG, SR 431.02
+[^6]: Vgl. Art. 10 RHG, Art. 6 Registerharmonisierungsverordnung (RHV; SR 431.021)
+[^7]: Vgl. Art. 6 RHG
