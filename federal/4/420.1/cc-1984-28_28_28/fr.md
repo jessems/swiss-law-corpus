@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/28_28_28"
 title: "Loi du 7 octobre 1983 sur l'encouragement de la recherche et de l'innovation (LERI)"
 short: "LERI"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20100301-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Loi fédérale
-sur la recherche
+Loi sur l’encouragement de la recherche
+et de l’innovation
 
 420.1
 
-(Loi sur la recherche, LR)
-du 7 octobre 1983 (Etat le 1er mars 2010)
+(LERI)1
+du 7 octobre 1983 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 27 et 27sexies de la constitution1,2
-vu le message du Conseil fédéral du 18 novembre 19813,
+vu 64 de la constitution2,3
+vu le message du Conseil fédéral du 18 novembre 19814,
 arrête:
 
 Chapitre 1
@@ -33,20 +33,18 @@ Art. 1
 
 But
 
-Par la présente loi, la Confédération entend:
-a.
+1 Par la présente loi, la Confédération entend:
 
-encourager la recherche scientifique et favoriser la mise en valeur de ses
-résultats;
-
+a.5 encourager la recherche scientifique et l’innovation fondée sur la science et
+favoriser l’exploitation et la mise en valeur des résultats de la recherche;
 b.
 
 veiller à la coordination des organes de recherche et, au besoin, la régler;
 
-c.
+c.6
 
-assurer l’utilisation économe et rationnelle des fonds qu’elle affecte à la
-recherche.
+assurer l’utilisation efficace des fonds qu’elle affecte à la recherche et à
+l’innovation.
 
 Art. 2
 
@@ -67,19 +65,23 @@ c.
 
 au maintien d’un lien étroit entre l’enseignement et la recherche;
 
-d.
-
-à un rapport judicieux entre la recherche fondamentale et la recherche appliquée correspondant à leurs tâches;
-
 RO 1984 28
 1
-[RS 1 3; RO 1973 1051, 1985 1648]. Aux dispositions mentionnées correspondent
-actuellement les art. 63 et 64 de la Constitution du 18 avril 1999 (RS 101).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
 2
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
+RS 101
 3
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
+4
 FF 1981 III 989
+5
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
+6
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
 
 1
 
@@ -87,15 +89,21 @@ FF 1981 III 989
 
 Science et recherche
 
+d.7 à un rapport judicieux, correspondant à leurs tâches, entre recherche fondamentale et recherche appliquée et développement;
 e.
 
 à l’encouragement de la relève scientifique et au maintien de la qualité du
 potentiel de recherche;
 
-f.
+f.8
 
-à la coopération scientifique internationale.
+à l’apport d’une contribution à l’utilisation durable des ressources;
 
+g.9 à la coopération internationale dans les domaines de la science, de la technologie et de l’innovation.
+2 Dans le cadre de l’encouragement de l’innovation, les organes de recherche veil-
+
+lent en outre à l’apport d’une contribution en matière de compétitivité, de valeur
+ajoutée et d’emploi en Suisse. 10
 Art. 3
 
 Liberté de l’enseignement et de la recherche
@@ -106,62 +114,79 @@ Section 2
 
 Champ d’application et organes de recherche
 
-Art. 4
+Art. 411
 
 Champ d’application
 
-La présente loi s’applique aux organes de recherche dans la mesure où ils utilisent,
-pour la recherche, les moyens fournis par la Confédération.
+1 La présente loi s’applique aux organes de recherche dans la mesure où ils utilisent
+
+des moyens fournis par la Confédération pour leurs activités de recherche et d’innovation.
+2 Les dispositions concernant l’encouragement de l’innovation s’appliquent égale-
+
+ment aux hautes écoles qui ne sont pas des organes de recherche au sens de l’art. 5 et
+aux établissements de recherche à but non lucratif dans la mesure où ils reçoivent
+des moyens de la Confédération dans le cadre de l’encouragement de l’innovation.
 Art. 5
 
 Organes de recherche
 
 Les organes de recherche sont:
-a.4 les institutions chargées d’encourager la recherche:
+a.12 les institutions chargées d’encourager la recherche:
 1. le Fonds national suisse de la recherche scientifique (Fonds national
-suisse, FNS),
-2. l’Association des Académies suisses des sciences (Académies suisses
+suisse),
+7
+8
+9
+10
+11
+12
+
+2
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419)
+Introduit par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419)
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
+Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+
+Encouragement de la recherche et de l’innovation
+
+2.
+
+420.1
+
+l’Association des Académies suisses des sciences (Académies suisses
 des sciences), comprenant:
 – l’Académie suisse des sciences naturelles (SCNAT)
 – l’Académie suisse des sciences humaines et sociales (ASSH)
 – l’Académie suisse des sciences médicales (ASSM)
 – l’Académie suisse des sciences techniques (ASST);
-b.5 les organes chargés de la recherche universitaire:
+
+b.13 les organes chargés de la recherche universitaire:
 1. les écoles polytechniques fédérales et les établissements de recherche
 du domaine des EPF,
-2. les universités et les institutions universitaires ayant droit à des subventions en vertu de la loi du 8 octobre 1999 sur l’aide aux universités6,
+2. les universités et les institutions universitaires ayant droit à des subventions en vertu de la loi du 8 octobre 1999 sur l’aide aux universités14,
 3. les hautes écoles spécialisées ayant droit à des subventions en vertu de
-la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées7;
+la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées15;
 c.
-
-4
-5
-6
-7
-
-2
 
 l’administration fédérale dans la mesure où:
 1. elle effectue elle-même des recherches à ses propres fins,
-
-Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-RS 414.20
-RS 414.71
-
-Loi sur la recherche
-
-2.
-
-Section 38
-
-420.1
-
-elle confie à des tiers des mandats de recherche, finance directement
+2. elle confie à des tiers des mandats de recherche, finance directement
 des recherches, ou met en oeuvre d’autres mesures dans le domaine de
-la recherche.
+la recherche,
+3.16 elle assume des tâches en matière d’encouragement de l’innovation;
+
+d.17 la Commission pour la technologie et l’innovation (CTI, art. 16e).
+
+Section 318
 
 Conseil suisse de la science et de la technologie
 
@@ -174,12 +199,38 @@ recherche et de la technologie.
 
 de la recherche et de la technologie, élabore des conceptions générales à l’attention
 du Conseil fédéral et lui propose des mesures pour leur mise en œuvre.
+
+13
+14
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+RS 414.20
+RS 414.71
+Introduit par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419)
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419)
+Introduite par l’art. 19 de la loi du 22 mars 1991 sur l’aide aux universités
+(RO 1992 1027; FF 1988 II 1293). Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999,
+en vigueur depuis le 1er août 2000 (RO 2000 1858; FF 1999 271).
+
+3
+
+420.1
+
+Science et recherche
+
 3 De sa propre initiative ou sur mandat du Conseil fédéral, du Département fédéral
 
 de l’intérieur ou du Département fédéral de l’économie, il se prononce sur des
 projets ou des problèmes spécifiques touchant la politique de la science, de la
 recherche et de la technologie.
-4 ...9
+4 ...19
 5 Le Conseil fédéral nomme les membres du Conseil suisse de la science et de la
 
 technologie et en désigne le président. Le Conseil suisse de la science et de la technologie se donne un règlement d’organisation et de gestion, soumis à l’approbation
@@ -188,22 +239,16 @@ du Conseil fédéral.
 Chapitre 2
 Section 1
 
-Encouragement de la recherche
+Encouragement de la recherche et de l’innovation20
 Répartition des tâches
 
 Art. 6
 
 Tâches de la Confédération
 
-1 La Confédération encourage la recherche selon la présente loi et selon des lois
+1 La Confédération encourage la recherche et l’innovation selon la présente loi et
 
-spéciales:
-
-8
-
-9
-10
-
+selon des lois spéciales: 21
 a.
 
 en entretenant les écoles polytechniques fédérales et les établissements de
@@ -212,25 +257,12 @@ recherche du domaine des EPF;
 b.
 
 en allouant des subventions en vertu de la loi du 8 octobre 1999 sur l’aide
-aux universités10;
-
-Introduite par l’art. 19 de la loi du 22 mars 1991 sur l’aide aux universités
-[RO 1992 1027]. Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur
-depuis le 1er août 2000 (RO 2000 1858 1860; FF 1999 271).
-Abrogé par le ch. I de la loi du 5 oct. 2007, avec effet au 25 fév. 2008 (RO 2008 433 437;
-FF 2007 1149).
-RS 414.20
-
-3
-
-420.1
-
-Science et recherche
+aux universités22;
 
 c.
 
 en allouant des subventions en vertu de la loi fédérale du 6 octobre 1995 sur
-les hautes écoles spécialisées11;
+les hautes écoles spécialisées23;
 
 d.
 
@@ -239,18 +271,47 @@ en allouant des subventions aux institutions chargées d’encourager la recherc
 e.
 
 en allouant des subventions directes et en instituant d’autres mesures mises
-en œuvre par l’administration fédérale.12
+en œuvre par l’administration fédérale;
+
+f.24 en instituant la CTI (art. 16e) et en prenant d’autres mesures d’encouragement de l’innovation au sens de la section 4. 25
+
+19
+20
+21
+22
+23
+24
+25
+
+4
+
+Abrogé par le ch. I de la loi du 5 oct. 2007, avec effet au 25 fév. 2008 (RO 2008 433;
+FF 2007 1149).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419)
+RS 414.20
+RS 414.71
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419)
+Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+
+Encouragement de la recherche et de l’innovation
+
+420.1
 
 2 Le Conseil fédéral peut charger le Fonds national suisse d’exécuter des program-
 
-mes de recherche d’intérêt national (programmes nationaux de recherche) et de soutenir des pôles de recherche nationaux.13
+mes de recherche d’intérêt national (programmes nationaux de recherche) et de soutenir des pôles de recherche nationaux.26
 3 Le Conseil fédéral peut encourager le débat public sur le rôle et les finalités de la
 
-science et de la technologie dans la société en soutenant financièrement des institutions visant ces buts. Le Conseil fédéral fixe les contributions et règle la procédure.14
+science et de la technologie dans la société en soutenant financièrement des institutions visant ces buts. Le Conseil fédéral fixe les contributions et règle la procédure.27
 4 Le Conseil fédéral peut encourager la valorisation du savoir ainsi que le transfert
 
 de savoir et de technologie en concluant des conventions de prestations avec des
-tiers. Il fixe les critères de calcul des contributions et règle la procédure.15
+tiers. Il fixe les critères de calcul des contributions et règle la procédure.28
 Art. 7
 
 Tâches des institutions chargées d’encourager la recherche
@@ -265,19 +326,16 @@ vent être approuvés par le Conseil fédéral lorsqu’ils règlent des tâches
 3 Elles accordent un poids particulier au renforcement de la recherche scientifique et
 
 du transfert de savoir et de technologie par les organes chargés de la recherche
-universitaire.16
+universitaire.29
 4 Elles n’encouragent la recherche menée par une institution privée qu’aux condi-
 
 tions suivantes:
 
-11
-12
-13
-14
-15
-16
-
-4
+26
+27
+28
+29
+30
 
 a.
 
@@ -288,22 +346,6 @@ b.
 l’indépendance scientifique des personnes chargées de la recherche est
 garantie;
 
-RS 414.71
-Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
-Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004
-(RO 2004 4261; FF 2003 2067).
-Introduit par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-
-Loi sur la recherche
-
-420.1
-
 c.
 
 la recherche est utile à la formation et à la formation continue de la relève
@@ -311,11 +353,28 @@ scientifique;
 
 d.
 
-les résultats de la recherche sont publiés.17
+les résultats de la recherche sont publiés.30
+
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858; FF 1999 271).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858; FF 1999 271).
+Introduit par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mars 2004
+(RO 2004 4261; FF 2003 2067).
+Introduit par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+Introduit par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+
+5
+
+420.1
+
+Science et recherche
 
 Section 2
 Subventionnement des institutions chargées d’encourager la recherche
-Art. 818
+Art. 831
 
 Fonds national suisse
 
@@ -346,8 +405,8 @@ le Conseil fédéral, notamment les programmes nationaux de recherche et les pô
 de recherche nationaux, et participe à la définition et à la sélection de ces programmes.
 3 Il encourage et contrôle le transfert des résultats des recherches qu’il a financées
 
-par des mesures appropriées, notamment en coordonnant ses programmes de recherche orientée avec les mesures de soutien de la Commission pour la technologie et
-l’innovation et en procédant à un contrôle des résultats.
+par des mesures appropriées, notamment en coordonnant ses programmes de recherche orientée avec les mesures de soutien de la CTI et en procédant à un contrôle des
+résultats.
 4 Il peut utiliser une part de la subvention fédérale à la constitution de réserves afin
 
 d’assurer la continuité de son encouragement de la recherche. Dans le compte annuel, le total des réserves ne doit pas dépasser 10 % de la subvention fédérale annuelle.
@@ -356,28 +415,19 @@ d’assurer la continuité de son encouragement de la recherche. Dans le compte 
 allouer aux organes chargés de la recherche universitaire et à d’autres institutions de
 recherche subventionnées des fonds pour compenser les coûts de recherche indirects
 (overhead) encourus.
-
-17
-18
-
-Introduit par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-
-5
-
-420.1
-
-Science et recherche
-
-Art. 919
+Art. 932
 
 Académies suisses des sciences
 
 1 Les Académies suisses des sciences utilisent les subventions fédérales qui leur sont
 
 allouées notamment pour:
+
+31
+32
+
+6
+
 a.
 
 assurer et encourager la reconnaissance précoce de thèmes importants pour
@@ -387,7 +437,16 @@ b.
 
 renforcer la conscience et l’exercice d’une responsabilité fondée sur l’éthique dans l’acquisition et l’application des connaissances scientifiques;
 
+Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+
+Encouragement de la recherche et de l’innovation
+
 c.
+
+420.1
 
 contribuer en première ligne au dialogue visant à promouvoir la compréhension mutuelle entre la science et la société, notamment par des études
 d’évaluation des choix technologiques et par des manifestations d’information et de dialogue faisant appel à la participation du public.
@@ -424,31 +483,36 @@ Restitution
 
 des s’ils ont été versés à tort ou si leur bénéficiaire, malgré un avertissement, n’a pas
 rempli les obligations qui lui ont été imposées.
-
-19
-
-6
-
-Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-
-Loi sur la recherche
-
-420.1
-
 2 La créance en restitution se prescrit par un an à compter du jour où le bailleur de
 
 fonds en a eu connaissance et, dans tous les cas, par cinq ans à compter du jour où
 cette créance a pris naissance.
-3 ...20
+3 ...33
 
-Art. 11a21
+Art. 11a34
 
 Bonne pratique scientifique et sanctions
 
 1 Les institutions chargées d’encourager la recherche veillent à ce que les recherches
 
 qu’elles soutiennent soient menées selon les règles de bonne pratique scientifique.
+
+33
+
+34
+
+Abrogé par le ch. 4 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
+(RO 1993 901).
+Introduit par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+
+7
+
+420.1
+
+Science et recherche
+
 2 Elles peuvent prévoir dans leur règlement des sanctions administratives en cas
 
 d’infraction à la bonne pratique scientifique en rapport avec l’acquisition ou l’utilisation de leurs subsides. Les sanctions suivantes peuvent notamment être prononcées, ensemble ou séparément:
@@ -470,9 +534,8 @@ l’exclusion temporaire de la procédure de soumission des requêtes.
 
 3 Les infractions au sens des art. 37 ou 38 de la loi du 5 octobre 1990 sur les subven-
 
-tions22 sont sanctionnées selon les dispositions de la loi fédérale du 22 mars 1974
-sur le droit pénal administratif23 par le Secrétariat d’Etat à l’éducation et à la recherche, et, dans les cas qui relèvent de la compétence de la Commission pour la technologie et l’innovation, par l’Office fédéral de la formation professionnelle et de la
-technologie.
+tions35 commises dans le domaine de la recherche sont sanctionnées par le Secrétariat d’Etat à l’éducation et à la recherche conformément aux dispositions de la loi
+fédérale du 22 mars 1974 sur le droit pénal administratif36.37
 Art. 12
 
 Remboursement
@@ -486,31 +549,7 @@ ainsi qu’une équitable participation au bénéfice.
 
 fédération leur a confiées. Elles doivent fournir des informations à ce sujet dans leur
 rapport annuel.
-3 ...24
-
-20
-
-21
-22
-23
-24
-
-Abrogé par le ch. 4 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
-[RO 1993 901].
-Introduit par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-RS 616.1
-RS 313.0
-Abrogé par le ch. 4 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
-peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
-[RO 1993 901].
-
-7
-
-420.1
-
-Science et recherche
+3 ...38
 
 Art. 13
 
@@ -518,8 +557,36 @@ Procédure et voies de recours
 
 1 Les institutions chargées d’encourager la recherche fixent la procédure régissant
 
-les décisions relatives aux subsides.25 Cette procédure doit répondre aux exigences
-des art. 10 et 26 à 38 de la loi fédérale du 20 décembre 1968 sur la procédure administrative26.
+les décisions relatives aux subsides.39 Cette procédure doit répondre aux exigences
+des art. 10 et 26 à 38 de la loi fédérale du 20 décembre 1968 sur la procédure administrative40.
+
+35
+36
+37
+38
+
+39
+
+40
+
+8
+
+RS 616.1
+RS 313.0
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+Abrogé par le ch. 4 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions
+peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances
+(RO 1993 901).
+Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
+décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
+en vigueur depuis le 1er janv. 1994 (RO 1993 901).
+RS 172.021
+
+Encouragement de la recherche et de l’innovation
+
+420.1
+
 2 Le requérant peut former un recours:
 
 a.
@@ -529,17 +596,17 @@ d’appréciation;
 
 b.
 
-pour constatation inexacte ou incomplète des faits pertinents.27
+pour constatation inexacte ou incomplète des faits pertinents.41
 
 3 Les noms des rapporteurs et des experts scientifiques ne peuvent être communi-
 
-qués au recourant qu’avec leur accord.28
+qués au recourant qu’avec leur accord.42
 4 Pour le reste, la procédure de recours est régie par les dispositions générales de la
 
-procédure fédérale.29
-5 ...30
+procédure fédérale.43
+5 ...44
 
-Art. 1431
+Art. 1445
 
 Section 3
 Subventions directes et autres formes d’appui
@@ -555,54 +622,50 @@ rale se conforme à la présente loi et aux lois spéciales dont l’exécution 
 2 Ce faisant, elle prend en considération les hautes écoles et leurs installations de
 
 recherche.
-
-25
-
-26
-27
-28
-29
-30
-31
-
-8
-
-Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les
-décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
-en vigueur depuis le 1er janv. 1994 [RO 1993 901].
-RS 172.021
-Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
-Abrogé par le ch. 39 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Abrogé par le ch. 39 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-Loi sur la recherche
-
 Art. 16
-
-420.1
 
 Compétences
 
 1 L’Assemblée fédérale peut, par voie d’ordonnance, prendre en charge entièrement
 
 ou partiellement des établissements de recherche ou en créer. Elle supprime ces
-établissements lorsqu’ils ne répondent plus à un besoin.32
+établissements lorsqu’ils ne répondent plus à un besoin.46
 2 Le Conseil fédéral veille à ce que ces établissements de recherche soient groupés
 
 administrativement et organisés de manière rationnelle, et à ce que leur domaine
 d’activité soit adapté aux circonstances.
+41
+42
+43
+44
+45
+46
+
+Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+Nouvelle teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
+(RO 2008 433; FF 2007 1149).
+Abrogé par le ch. 39 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
+Abrogé par le ch. 39 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069 art. 1 let. b; FF 2001 4000).
+Nouvelle teneur selon l’art. 40 al. 2 ch. 2 de la loi du 4 oct. 1991 sur les EPF, dans la
+teneur de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4265;
+FF 2002 3251).
+
+9
+
+420.1
+
+Science et recherche
+
 3 Il peut, dans les limites des crédits ouverts:
 
 a.
 
-conclure de sa propre autorité des accords en matière de coopération scientifique internationale;
+... 47
 
 b.
 
@@ -614,7 +677,7 @@ c.
 
 allouer des subventions à des établissements de recherche et à d’autres organismes analogues, et exiger en contrepartie qu’ils soient regroupés et réorganisés;
 
-d.33 allouer aux organes chargés de la recherche universitaire des subventions
+d.48 allouer aux organes chargés de la recherche universitaire des subventions
 pour encourager la coopération scientifique bilatérale ou multilatérale dans
 le domaine de la recherche; il peut exiger en contrepartie que les bénéficiaires fournissent des prestations appropriées qui répondent aux intérêts de
 la politique scientifique extérieure de la Suisse.
@@ -627,34 +690,164 @@ projets de recherche.
 6 Les règles de compétence fixées par les lois spéciales sont réservées.
 7 Le Conseil fédéral peut déléguer à un département les compétences décisionnelles
 
-visées aux al. 2 et 3, let. b à d.34
+visées aux al. 2 et 3.49
 
-32
+Section 450
+Art. 16a
 
-33
-34
+Encouragement de l’innovation
+Tâches et mesures d’encouragement
 
-Nouvelle teneur selon l’art. 40 al. 2 ch. 2 de la loi du 4 oct. 1991 sur les EPF
-(RS 414.110) dans la teneur de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+1 La Confédération soutient la recherche appliquée et le développement.
+2 Elle peut soutenir:
+
+47
+48
+49
+
+50
+
+10
+
+a.
+
+les mesures visant à promouvoir l’entreprenariat;
+
+b.
+
+les mesures en faveur de la création et du développement d’entreprises dont
+les activités sont basées sur la science;
+
+Abrogée par le ch. I de la LF du 25 sept. 2009, avec effet au 1er janv. 2011 (RO 2010 651;
+FF 2009 419)
 Introduite par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
+(RO 2008 433; FF 2007 1149).
 Introduit par le ch. I de la LF du 8 oct. 1999 (RO 2000 1858; FF 1999 271). Nouvelle
-teneur selon le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 25 fév. 2008
-(RO 2008 433 437; FF 2007 1149).
+teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419).
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419).
 
-9
+Encouragement de la recherche et de l’innovation
+
+c.
 
 420.1
 
-Section 4
+la mise en valeur du savoir et le transfert de savoir et de technologie entre les
+hautes écoles et les entreprises.
+
+3 Elle encourage l’intégration de la Suisse dans des programmes et des projets inter-
+
+nationaux menés dans les domaines de la technologie et de l’innovation.
+4 Elle élabore les bases de l’encouragement de l’innovation.
+5 Elle assure l’évaluation des activités d’encouragement.
+
+Art. 16b
+
+Encouragement de la recherche appliquée et du développement
+
+1 La Confédération peut soutenir des projets de recherche appliquée et de dévelop-
+
+pement en accordant des contributions à des hautes écoles et à des établissements de
+recherche à but non lucratif si les conditions suivantes sont remplies:
+a.
+
+le projet est mené conjointement avec un ou plusieurs partenaires privés ou
+publics chargés de la mise en valeur;
+
+b.
+
+une commercialisation efficace des résultats de la recherche peut être
+escomptée;
+
+c.
+
+le projet ne peut vraisemblablement pas être réalisé sans l’encouragement de
+la Confédération;
+
+d.
+
+le partenaire chargé de la mise en valeur participe pour moitié au financement du projet; le Conseil fédéral peut prévoir des exceptions à cette condition dans l’ordonnance;
+
+e.
+
+le projet contribue à la formation axée sur la pratique de la relève scientifique.
+
+2 La Confédération peut soutenir des études de faisabilité ainsi que la réalisation de
+
+prototypes et de dispositifs pilotes sans qu’il y ait de partenaire chargé de la mise en
+valeur s’ils sont réalisés par des hautes écoles ou des établissements de recherche à
+but non lucratif et que leur potentiel d’innovation est important.
+3 Elle encourage tout particulièrement les projets visés aux al. 1 et 2 qui contribuent
+
+à l’utilisation durable des ressources.
+4 Les art. 8, al. 5, et 11a, al. 1 et 2, sont applicables par analogie.
+
+Art. 16c
+
+Encouragement de l’innovation selon l’art. 16a, al. 2
+
+1 La Confédération peut soutenir l’entreprenariat fondé sur la science en prenant les
+
+mesures suivantes:
+a.
+
+sensibilisation et formation des personnes qui souhaitent créer une entreprise
+ou qui viennent d’en créer une;
+
+b.
+
+mise sur pied d’offres d’information et de conseil.
+
+2 Elle peut soutenir la création et le développement d’entreprises dont les activités
+
+sont basées sur la science en prenant les mesures suivantes:
+
+11
+
+420.1
 
 Science et recherche
 
-Encouragement de l’innovation
+a.
 
-Art. 16a à 16d35
-Art. 16e36
+encadrement, conseil et suivi des jeunes entrepreneurs;
+
+b.
+
+assistance dans la recherche de sources de financement;
+
+c.
+
+mise sur pied d’offres d’information et de conseil.
+
+3 Elle soutient la mise en valeur du savoir et le transfert de savoir et de technologie
+
+en favorisant l’échange d’informations entre les hautes écoles et les entreprises.
+Art. 16d
+
+Programmes et projets internationaux
+
+La Confédération encourage la participation à des programmes et des projets internationaux de recherche appliquée et de développement en prenant les mesures
+suivantes:
+a.
+
+conclusion d’accords sur l’intégration de la Suisse dans l’espace international de recherche et d’innovation;
+
+b.
+
+collaboration, au sein d’organes internationaux, à la conception, à la planification et à la mise en œuvre d’activités d’encouragement;
+
+c.
+
+promotion de l’information sur de tels programmes;
+
+d.
+
+conseil et soutien lors de l’élaboration et du dépôt des demandes.
+
+Art. 16e51
 
 Commission pour la technologie et l’innovation
 
@@ -672,8 +865,37 @@ instructions. Elle est rattachée administrativement au Département fédéral d
 6 Elle se dote d’un règlement interne précisant son organisation. Celui-ci est soumis
 
 à l’approbation du Conseil fédéral.
-Art. 16f37
-Art. 16g38
+Art. 16f
+
+Tâches de la CTI
+
+1 La CTI prend les mesures et les décisions visées à l’art. 16a, al. 1 et 2, dans le
+
+cadre des objectifs fixés et des crédits votés par le Parlement et le Conseil fédéral.
+2 Dans les limites de sa compétence, elle prend des mesures et des décisions dans le
+
+cadre de l’encouragement international de la recherche et de l’innovation.
+3 Elle encourage, dans son domaine de compétence, l’information sur les program-
+
+mes nationaux et internationaux ainsi que le dépôt de demandes.
+51
+
+12
+
+En vigueur depuis le 1er mars 2010.
+
+Encouragement de la recherche et de l’innovation
+
+420.1
+
+4 Elle coordonne ses mesures d’encouragement avec le FNS et les unités administra-
+
+tives de la Confédération.
+5 Elle rédige un rapport d’activité annuel à l’intention du Conseil fédéral. Elle peut y
+
+émettre des recommandations à l’intention des unités administratives actives dans le
+domaine de l’encouragement de l’innovation.
+Art. 16g52
 
 Secrétariat de la CTI
 
@@ -688,29 +910,26 @@ désigne les cadres. Le directeur désigne le reste du personnel.
 Confédération.
 4 Le président de la CTI surveille l’activité du secrétariat.
 
-Art. 16h et 16i39
+Art. 16h
 
-35
-36
-37
-38
-39
+Financement
 
-10
+Par un arrêté fédéral simple, l’Assemblée fédérale approuve un crédit d’engagement
+pour une période pluriannuelle au profit de l’encouragement de l’innovation au sens
+de l’art. 16a, al. 1 à 3.
+Art. 16i
 
-Pas encore en vigueur.
-Introduit par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er mars 2010
-(RO 2010 651 658; FF 2009 419).
-Pas encore en vigueur.
-Introduit par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er mars 2010
-(RO 2010 651 658; FF 2009 419).
-Pas encore en vigueur.
+Procédure, voies de droit et poursuite pénale
 
-Loi sur la recherche
+1 La procédure et les voies de droit sont régies par les dispositions générales de la
 
-Section 540
+procédure fédérale.
+2 Les infractions au sens de l’art. 37 ou 38 de la loi du 5 octobre 1990 sur les sub-
 
-420.1
+ventions53 commises dans le domaine de l’encouragement de l’innovation sont
+sanctionnées par le Département fédéral de l’économie conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif54.
+
+Section 555
 
 Accords internationaux
 
@@ -721,6 +940,23 @@ tion scientifique internationale dans les domaines de la recherche et de l’inn
 2 La compétence du Conseil fédéral en matière de conclusion d’accords internatio-
 
 naux s’étend également aux accords concernant:
+52
+53
+54
+55
+
+En vigueur depuis le 1er mars 2010.
+RS 616.1
+RS 313.0
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er mars 2010
+(RO 2010 651; FF 2009 419).
+
+13
+
+420.1
+
+Science et recherche
+
 a.
 
 le contrôle des finances et l’audit;
@@ -759,12 +995,12 @@ Section 1
 Coopération entre les organes de recherche
 Coordination autonome
 
-Art. 17
+Art. 1756
 
 Coordination au sein de chaque organe de recherche
 
-Tout organe de recherche est tenu de coordonner les recherches exécutées sous sa
-responsabilité ou avec son appui.
+Chaque organe de recherche coordonne les activités menées sous sa responsabilité
+ou avec son appui.
 Art. 18
 
 Coordination entre les organes de recherche
@@ -775,30 +1011,33 @@ des informations et en coopérant.
 2 Ce faisant, ils tiennent compte des exigences de l’enseignement, de la recherche
 
 exécutée sans l’aide de la Confédération, des recherches exécutées à l’étranger, ainsi
-que de la coordination au sens de la loi fédérale du 28 juin 196841 sur l’aide aux universités.
-
-40
-41
-
-Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er mars 2010
-(RO 2010 651 658; FF 2009 419).
-[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
-art. 20]. Voir actuellement la loi du 8 octobre 1999 (RS 414.20).
-
-11
-
-420.1
-
-Science et recherche
+que de la coordination au sens de la loi fédérale du 28 juin 1968 sur l’aide aux universités57.
 
 Section 2
 
 Coordination par le Conseil fédéral
 
 Art. 19
-1 Le Conseil fédéral veille à l’utilisation efficace et concertée des fonds qu’il alloue
+1 Le Conseil fédéral veille à l’utilisation efficace et concertée des fonds fédéraux
+alloués à la recherche et à l’innovation. 58
 
-à la recherche.
+56
+57
+58
+
+14
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
+art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+
+Encouragement de la recherche et de l’innovation
+
+420.1
+
 2 Il prend les mesures nécessaires lorsque la coordination autonome ne suffit pas à
 
 assurer la coopération entre les organes de recherche. A cet effet, il peut notamment
@@ -806,7 +1045,7 @@ confier certaines tâches de coordination à des commissions existantes ou à de
 3 La Confédération assure l’information sur les projets de recherche et de dévelop-
 
 pement de l’administration fédérale et du domaine des EPF au sens de l’art. 1 de la
-loi du 4 octobre 1991 sur les EPF42. Elle gère une banque de données.43
+loi du 4 octobre 1991 sur les EPF59. Elle gère une banque de données.60
 
 Section 3
 
@@ -846,24 +1085,11 @@ tâches des organes de recherche, et des mesures à prendre dans le domaine de l
 recherche en application de lois fédérales spéciales.
 3 Ils servent de base aux programmes pluriannuels, aux Grandes lignes de la politique gouvernementale et à la planification financière de la Confédération.
 
-42
-43
-
-12
-
-RS 414.110
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
-
-Loi sur la recherche
-
 Art. 22
-
-420.1
 
 Formulation des objectifs
 
-1 Le Conseil suisse de la science et de la technologie44 élabore, avec le concours des
+1 Le Conseil suisse de la science et de la technologie61 élabore, avec le concours des
 
 milieux intéressés, des propositions relatives aux objectifs à l’intention du Conseil
 fédéral.
@@ -871,14 +1097,31 @@ fédéral.
 les organes de recherche et les autres milieux concernés.
 3 Il adapte les objectifs aux circonstances.
 
+59
+60
+61
+
+RS 414.110
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858; FF 1999 271).
+Nouvelle dénomination selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le
+1er août 2000 (RO 2000 1858; FF 1999 271). Il a été tenu compte de cette
+modification dans tout le présent texte.
+
+15
+
+420.1
+
+Science et recherche
+
 Art. 23
 
 Programmes pluriannuels
 
 1 Les programmes pluriannuels renseignent sur la politique envisagée par les orga-
 
-nes de recherche, ainsi que sur les priorités et les tâches à moyen terme qu’ils se sont
-fixées.
+nes de recherche en matière de recherche et d’innovation, ainsi que sur les priorités
+et les tâches à moyen terme qu’ils se sont fixées. 62
 2 Ils servent à la coordination et à la collaboration entre les organes de recherche et
 
 contiennent les informations nécessaires à la présentation d’un message selon
@@ -898,14 +1141,11 @@ b.
 
 les Ecoles polytechniques fédérales et leurs établissements annexes;
 
-c.
+c.63 les organes de l’administration fédérale désignés par le Conseil fédéral;
+d.64 la CTI.
+2 Les bénéficiaires de subventions versées en vertu de la loi fédérale du 28 juin 1968
+sur l’aide aux universités65 fournissent les informations nécessaires sur leurs recherches dans le cadre de la planification prévue par cette loi.
 
-les organes de l’administration fédérale désignés par le Conseil fédéral.
-
-2 Les bénéficiaires de subventions versées en vertu de la loi fédérale du 28 juin
-
-196845 sur l’aide aux universités fournissent les informations nécessaires sur leurs
-recherches dans le cadre de la planification prévue par cette loi.
 Art. 25
 
 Procédure
@@ -919,29 +1159,32 @@ répondent pas aux objectifs, s’ils ne sont pas harmonisés, ou si les demande
 3 En même temps que l’arrêté prévu à l’art. 10, le Conseil fédéral soumet à l’As-
 
 semblée fédérale un rapport sur les programmes pluriannuels selon l’art. 24.
-
-44
-
-45
-
-Nouvelle dénomination selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le
-1er août 2000 (RO 2000 1858 1860; FF 1999 271). Il a été tenu compte de cette
-modification dans tout le présent texte.
-[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
-art. 20]. Voir actuellement la loi du 8 octobre 1999 (RS 414.20).
-
-13
-
-420.1
-
-Science et recherche
-
 4 Il détermine les exigences auxquelles doivent répondre les programmes plurian-
 
 nuels quant à la forme.
 5 Ceux-ci doivent être adaptés aux circonstances.
 
+62
+63
+64
+65
+
+16
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419).
+[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
+art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
+
+Encouragement de la recherche et de l’innovation
+
 Art. 26
+
+420.1
 
 Grandes lignes de la politique gouvernementale et planification
 financière de la Confédération
@@ -989,31 +1232,40 @@ l’année suivante les crédits prévus dans les programmes pluriannuels.
 2 Les institutions chargées d’encourager la recherche établissent un plan de réparti-
 
 tion annuel qu’elles soumettent à l’approbation du Département fédéral de
-l’intérieur; celui-ci peut déléguer cette compétence à un office fédéral.46
+l’intérieur; celui-ci peut déléguer cette compétence à un office fédéral.66
 
 Section 4
 Dispositions générales concernant les organes de recherche
 Art. 28
 
-Publication et mise en valeur des résultats de la recherche
+Publication, exploitation et mise en valeur des résultats
+de la recherche67
 
 1 Les organes de recherche veillent à ce que les résultats de la recherche soient
 
 accessibles au public, à moins que le maintien du secret ou des obligations contractuelles ne s’opposent à leur diffusion.
-2 Ils encouragent en outre la mise en valeur des résultats de la recherche.
+2 Ils encouragent en outre l’exploitation et la mise en valeur des résultats de la
 
-46
+recherche. 68
 
-14
+66
+67
+68
 
 Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 99 100; FF 1995 I 821).
+1er janv. 1996 (RO 1996 99; FF 1995 I 821).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
 
-Loi sur la recherche
-
-Art. 28a47
+17
 
 420.1
+
+Science et recherche
+
+Art. 28a69
 
 Transfert des résultats de recherches
 
@@ -1027,8 +1279,11 @@ b.
 
 l’institution prend les mesures propres à encourager la mise en valeur des
 résultats, notamment leur exploitation commerciale, et garantit aux inventeurs une part équitable des revenus générés par l’exploitation commerciale
-des résultats.
+des résultats;
 
+c.70 le partenaire chargé de la recherche et le partenaire chargé de la mise en
+valeur présentent une réglementation concernant la propriété intellectuelle et
+la titularité des droits.
 2 Si l’institution concernée omet d’entreprendre les démarches prévues à l’al. 1,
 
 let. b, les inventeurs peuvent exiger d’être réinvestis de la propriété intellectuelle ou
@@ -1051,7 +1306,7 @@ présente loi.
 
 universitaire suisse, lorsque ces relevés concernent des bénéficiaires de subventions
 au titre de l’aide aux universités.
-3 ...48
+3 ...71
 
 Art. 31
 
@@ -1061,29 +1316,32 @@ Rapports
 
 activité et l’exécution des programmes pluriannuels; les bénéficiaires de subventions
 au titre de l’aide aux universités font rapport sur les recherches qu’ils effectuent au
-moyen de ces subventions, selon l’art. 20 de la loi fédérale du 28 juin 196849 sur
-l’aide aux universités.
+moyen de ces subventions, selon l’art. 20 de la loi fédérale du 28 juin 1968 sur l’aide
+aux universités72.
+69
+70
+71
+72
+
+18
+
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858; FF 1999 271).
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419).
+Abrogé par le ch. 9 de l’annexe à la loi du 9 oct. 1992 sur la statistique fédérale
+(RS 1993 2080; FF 1992 I 353).
+[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
+art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
+
+Encouragement de la recherche et de l’innovation
+
+420.1
+
 2 Le Conseil fédéral règle la forme et le contenu des rapports, fixe le moment de leur
 
 présentation et en informe l’Assemblée fédérale.
-
-47
-48
-49
-
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
-Abrogé par le ch. 9 de l’annexe à la loi du 9 oct. 1992 sur la statistique fédérale
-(RS 431.01).
-[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
-art. 20]. Voir actuellement la loi du 8 octobre 1999 (RS 414.20).
-
-15
-
-420.1
-Art. 31a50
-
-Science et recherche
+Art. 31a73
 
 Contrats de prestations
 
@@ -1103,7 +1361,7 @@ Exécution
 nes de recherche concernés.
 2 Le Conseil suisse de la science et de la technologie est l’organe consultatif du Con-
 
-seil fédéral pour l’exécution de la présente loi.51
+seil fédéral pour l’exécution de la présente loi.74
 Art. 33
 
 Référendum et entrée en vigueur
@@ -1111,12 +1369,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur le 1er janvier 1984.
 
-50
-51
-
-16
+73
+74
 
 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858 1860; FF 1999 271).
+(RO 2000 1858; FF 1999 271).
 Nouvelle teneur selon l’art. 19 de la loi du 22 mars 1991 sur l’aide aux universités,
-en vigueur depuis le 1er janv. 1992 [RO 1992 1027].
+en vigueur depuis le 1er janv. 1992 (RO 1992 1027; FF 1988 II 1293).
+
+19
+
+420.1
+
+20
+
+Science et recherche
