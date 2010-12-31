@@ -1,82 +1,232 @@
 ---
 jurisdiction: "BE"
 number: "426.221"
-title: "Verordnung über die kantonale Kommission zur Pflege der Orts- und Landschaftsbilder"
+title: "Verordnung über die Kommission zur Pflege der Orts- und Landschaftsbilder"
 lang: "de"
-version: "1996-11-01"
-source: "https://www.lexfind.ch/tolv/117228/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/117237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21338"
 format: "pdf"
 ---
 
+1
+
 426.221
-14. August 1996
 
 Verordnung
-über die kantonale Kommission zur Pflege der Orts- und
-Landschaftsbilder (OLKV)
+über die Kommission zur Pflege der Orts- und Landschaftsbilder (OLKV)
+vom 27.10.2010 (Stand 01.01.2011)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 83 des Einführungsgesetzes vom 28. Mai 1911 zum Schweizerischen Zivilgesetzbuch
-[BSG 211.1] und Artikel 144 des Baugesetzes vom 9. Juni 1985 [BSG 721]
+gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG 1)), sowie Artikel 22 und 54 des Dekrets vom 22. März 1994 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD 2)),
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
+
+1 Aufgaben
 Art. 1
-Aufgaben
-1 Die kantonale Kommission zur Pflege der Orts- und Landschaftsbilder (OLK) berät den Regierungsrat,
-
-die Justiz-, Gemeinde- und Kirchendirektion und die Baubewilligungsbehörden in Fragen der Ästhetik.
-2 Sie nimmt Stellung zu den ihr unterbreiteten Geschäften in bezug auf die ästhetischen Auswirkungen auf
-
-Orts- und Landschaftsbilder.
-3 Durch Vermittlung der Justiz-, Gemeinde- und Kirchendirektion können ihr auch Geschäfte anderer
-
-Direktionen unterbreitet werden.
+Beratung
+1
+Die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK) berät den
+Regierungsrat, die Direktionen und ihre Ämter sowie die Baubewilligungs- und
+Justizbehörden in Fragen der Ästhetik.
 Art. 2
-Organisation, Zusammensetzung
-1 Die Kommission ist in vier Gruppen gegliedert, welche jeweils die in den vier Kreisen anfallenden
+Baugesuche
+1
+Die OLK nimmt zu Baugesuchen Stellung, die ihr von den Baubewilligungsbehörden unterbreitet werden, wenn das Bauvorhaben
+a
+b
+c
+d
+e
+f
 
-Geschäfte behandeln.
-2 Sie besteht aus der Kommissionspräsidentin oder dem Kommissionspräsidenten, den Präsidentinnen
+1)
 
-und Präsidenten der vier Gruppen und weiteren vier bis sechs Mitgliedern pro Gruppe. Sie werden vom
-Regierungsrat auf eine Amtsdauer von vier Jahren gewählt.
-3 Die Präsidentinnen und Präsidenten können nach Bedarf durch das Kommissionssekretariat weitere
+in einem Gebiet des Bundesinventars der Landschaften und Naturdenkmäler von nationaler Bedeutung liegt,
+in einem vom Bundesinventar der schützenswerten Ortsbilder der
+Schweiz betroffenen Gebiet liegt,
+in einer Ortsbildschutzzone (wie Kernzone), einem Ortsbildschutzperimeter, einem Landschaftsschutzgebiet oder innerhalb einer Baugruppe des
+Bauinventars liegt,
+in der Landwirtschaftszone liegt und für das Landschaftsbild prägend ist,
+in einer Weilerzone liegt und wesentliche äussere Veränderungen eines
+Gebäudes beinhaltet oder den Aussenraum betrifft oder
+ästhetisch umstritten ist und wesentliche Auswirkungen auf das Orts- und
+Landschaftsbild haben kann.
 
-Personen zu den Sitzungen und für die Geschäftsbehandlung beiziehen.
+BSG 721.0
+BSG 725.1
+* Änderungstabellen am Schluss des Erlasses
+10-94
+2)
+
+426.221
+
+2
+
+2
+
+Wenn das Baugesuch bereits von der Eidgenössischen Natur- und Heimatschutzkommission (ENHK), der Kantonalen Denkmalpflege (KDP) oder einer
+leistungsfähigen örtlichen Fachstelle begutachtet worden ist, nimmt die OLK
+zur gleichen Frage nicht nochmals Stellung.
 Art. 3
-Verfahren, Sekretariat
-1 Die zu behandelnden Geschäfte werden durch das Kommissionssekretariat den Präsidentinnen und
+Planungsgeschäfte
+1
+Planungsgeschäfte können der OLK unterbreitet werden, wenn
+a
+b
+c
+d
 
-Präsidenten zugewiesen.
-2 Zur Beschlussfassung im erstinstanzlichen Verfahren müssen mindestens zwei Gruppenmitglieder
-
-anwesend sein. Hat ein Geschäft auf das Orts- und Landschaftsbild nur geringe Auswirkungen, kann die
-Präsidentin oder der Präsident den Beschluss ohne Beizug von Gruppenmitgliedern fassen.
-3 Bilden Geschäfte, zu denen eine Gruppe im erstinstanzlichen Verfahren Stellung genommen hat,
-
-Gegenstand eines oberinstanzlichen Verfahrens, so wird für eine allfällige Überprüfung der ersten
-Stellungnahme ein aus allen Präsidentinnen und Präsidenten bestehender Ausschuss gebildet. Die
-Präsidentin oder der Präsident der erstinstanzlich beteiligten Gruppe hat beratende Stimme.
-4 Das Sekretariat der Kommission wird vom Amt für Gemeinden und Raumordnung geführt.
-5 Das Nähere regelt die Justiz-, Gemeinde- und Kirchendirektion in Weisungen.
+sie Auf- oder Einzonungen in kritischen Lagen oder in neuen Geländekammern enthalten,
+sie konkrete Vorgaben zu Baukuben enthalten,
+koordinierte Verfahren ausserordentliche Bauformen enthalten,
+in der Mitwirkung Einwände betreffend die Ästhetik erhoben wurden.
 
 Art. 4
-Rechnungsführung, Entschädigung
-1 Die Kommission stellt für ihre Aufwendungen der Justiz-, Gemeinde- und Kirchendirektion Rechnung.
-2 Die Entschädigungen der Kommissionsmitglieder richten sich nach den hiefür geltenden besonderen
+Weitere Geschäfte
+1
+Die OLK behandelt zudem alle Bau- oder Planungsgeschäfte, die ihr von Justizbehörden zur Begutachtung unterbreitet werden. Sie hat sich bei ihrer Beurteilung mit allfälligen, durch die Vorinstanz eingeholten, Gutachten der ENHK,
+der KDP oder einer leistungsfähigen örtlichen Fachstelle auseinanderzusetzen.
+2
 
-regierungsrätlichen Vorschriften.
+Ebenso kann sie in Planungs- und Konzessionsverfahren für Infrastrukturanlagen (wie Strassen- oder Wasserbau, Energiegewinnung, oberirdische Übertragungsleitungen, Bahnen) zur Beurteilung der Ästhetik beigezogen werden.
+
+2 Organisation
 Art. 5
+Zusammensetzung
+1
+Die OLK ist in vier Gruppen gegliedert, welche je die in ihrer Verwaltungsregion anfallenden Geschäfte behandeln. Die Geschäfte der Verwaltungsregionen
+Jura bernois und Seeland werden von einer zweisprachigen Gruppe behandelt.
+2
 
-Aufhebung eines Erlasses
-Die Verordnung vom 21. Dezember 1983 über die kantonale Kommission zur Pflege der Orts- und
-Landschaftsbilder (OLK) wird aufgehoben.
+Die OLK besteht aus der Präsidentin oder dem Präsidenten, den Präsidentinnen oder Präsidenten der vier Gruppen sowie weiteren fünfzehn bis fünfundzwanzig Mitgliedern. Mindestens drei Mitglieder müssen aus dem Berner Jura
+stammen und französischer Muttersprache sein.
+3
+
+Die Disziplinen Architektur, Landschaftsarchitektur, Kunst- und Architekturhistorik sowie Raumplanung und Städtebau müssen in allen Gruppen vertreten
+sein.
+
+3
+
+426.221
+
 Art. 6
+Geschäftsleitung
+1
+Zur Koordination der Arbeit der vier Gruppen wird eine Geschäftsleitung eingesetzt.
+2
+
+Diese setzt sich aus der Präsidentin oder dem Präsidenten der OLK, den vier
+Präsidentinnen oder Präsidenten der Gruppen, zwei Vertreterinnen oder Vertretern des Amtes für Gemeinden und Raumordnung (AGR) sowie dem Sekretariat der OLK zusammen.
+Art. 7
+Sekretariat, Rechnungsführung
+1
+Die Sekretariats- und Rechnungsführung der OLK obliegt dem AGR.
+Art. 8
+Gebühren, Entschädigung
+1
+Das AGR erhebt für die Aufwendungen der OLK bei der ersuchenden Behörde Gebühren.
+2
+
+Die Entschädigungen der Kommissionsmitglieder richten sich nach besonderen regierungsrätlichen Vorschriften.
+Art. 9
+Wahl, Amtszeitbeschränkung
+1
+Die Präsidentin oder der Präsident sowie die übrigen Mitglieder der OLK werden vom Regierungsrat auf Vorschlag der Justiz-, Gemeinde- und Kirchendirektion für eine Amtsdauer von vier Jahren gewählt.
+2
+
+Die Amtszeit der Mitglieder ist beschränkt auf zwölf Jahre, diejenige der Präsidentinnen und Präsidenten auf sechzehn Jahre. Die Amtsdauern als Mitglieder
+werden den Präsidentinnen und Präsidenten bei der Berechnung der Amtszeitbeschränkung angerechnet. Nicht angerechnet werden angebrochene Amtsdauern.
+3
+
+In begründeten Fällen kann der Regierungsrat von der Amtszeitbeschränkung
+abweichen.
+
+3 Verfahren
+Art. 10
+Zuweisung der Geschäfte, Beschlussfassung
+1
+Das Sekretariat weist die durch die OLK zu behandelnden Geschäfte den einzelnen Gruppen zu.
+2
+
+Zur Beschlussfassung in einem erstinstanzlichen Verfahren müssen mindestens zwei Gruppenmitglieder anwesend sein. Hat ein Geschäft auf das Ortsund Landschaftsbild nur geringe Auswirkungen, kann die Präsidentin oder der
+Präsident den Beschluss ohne Beizug von Gruppenmitgliedern fassen.
+
+426.221
+
+4
+
+3
+
+Bilden Geschäfte, zu denen eine Gruppe im erstinstanzlichen Verfahren Stellung genommen hat, Gegenstand eines oberinstanzlichen Verfahrens, so wird
+für eine allfällige Überprüfung der ersten Stellungnahme ein aus allen Präsidentinnen und Präsidenten bestehender Ausschuss gebildet. Die Präsidentin
+oder der Präsident der erstinstanzlichen beteiligten Gruppe tritt dabei in den
+Ausstand.
+Art. 11
+Art der Berichterstattung
+1
+Die OLK erstellt zu allen ihr unterbreiteten Geschäften schriftliche Berichte
+über die ästhetischen Auswirkungen bezüglich Quartier-, Orts- und Landschaftsbild.
+
+4 Schlussbestimmungen
+Art. 12
+Weisungen
+1
+Die Justiz-, Gemeinde- und Kirchendirektion regelt das Nähere durch Weisung, insbesondere die Verfahrensabläufe aller Stufen, die Obliegenheiten der
+Geschäftsleitung und der Gruppenpräsidien, die Arbeitsweise und die Organisation der Gruppen sowie die Vorgaben für das Abfassen der Berichte.
+Art. 13
+Aufhebung eines Erlasses
+1
+Die Verordnung vom 14. August 1996 über die kantonale Kommission zur
+Pflege der Orts- und Landschaftsbilder (OLKV) wird aufgehoben (BSG
+426.221).
+Art. 14
 Inkrafttreten
-Diese Verordnung tritt auf den 1. November 1996 in Kraft.
-Bern, 14. August 1996
+1
+Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+Bern, 27. Oktober 2010
+
 Im Namen des Regierungsrates
-Der Präsident: Lauri
+Der Präsident: Perrenoud
 Der Staatsschreiber: Nuspliger
-Anhang
-Änderungen
-14. 8. 1996 V BAG 96-66, in Kraft am 1. 11. 1996
+
+5
+
+426.221
+
+Änderungstabelle - nach Beschluss
+Beschluss
+27.10.2010
+
+Inkrafttreten
+01.01.2011
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+10-94
+
+426.221
+
+6
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+27.10.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+10-94
