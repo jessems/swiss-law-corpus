@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.221.1"
 title: "Verordnung über die Anwaltsprüfung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/123219/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22178"
 format: "pdf"
 ---
@@ -224,8 +224,8 @@ abgenommen. Eine Beisitzerin oder ein Beisitzer mit juristischem Studienabschlus
 der Prüfung.
 2 Der Probevortrag wird durch drei Mitglieder des Obergerichts abgenommen. Diese müssen nicht
 
-Mitglieder der Anwaltsprüfungskommission sein. Eine Kammerschreiberin oder ein Kammerschreiber
-erstellt ein Protokoll des Probevortrags.
+Mitglieder der Anwaltsprüfungskommission sein. Eine Gerichtsschreiberin oder ein Gerichtsschreiber
+[Fassung vom 27. 10. 2010] erstellt ein Protokoll des Probevortrags.
 3 Die mündlichen Prüfungen und der Probevortrag sind öffentlich. Zuhörerinnen oder Zuhörer, welche die
 
 Prüfungen stören, werden weggewiesen.
@@ -447,3 +447,5 @@ BAG 06–118, in Kraft am 1. 1. 2007
 Änderungen
 13.1.2010 V
 BAG 10–16, in Kraft am 1. 4. 2010
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011
