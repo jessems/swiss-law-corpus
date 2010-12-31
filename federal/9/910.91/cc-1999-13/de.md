@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/13"
 title: "Verordnung vom 7. Dezember 1998 über landwirtschaftliche Begriffe und die Anerkennung von Betriebsformen (Landwirtschaftliche Begriffsverordnung, LBV)"
 short: "LBV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20090101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/13/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-13-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über landwirtschaftliche Begriffe und die Anerkennung
 von Betriebsformen
 (Landwirtschaftliche Begriffsverordnung, LBV)
-vom 7. Dezember 1998 (Stand am 1. Januar 2009)
+vom 7. Dezember 1998 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 177 Absatz 1 des Landwirtschaftgesetzes vom 29. April 19981
@@ -49,6 +49,7 @@ Bewirtschafter und Bewirtschafterinnen
 oder die Personengesellschaft, die einen Betrieb auf eigene Rechnung und Gefahr
 führt.
 2 Führt ein Bewirtschafter oder eine Bewirtschafterin mehrere Produktionsstätten, so
+
 gelten diese zusammen als ein Betrieb.
 3 Führen Ehe- und Konkubinatspartner getrennt mehrere Produktionsstätten, so gel-
 
@@ -380,8 +381,7 @@ sie an der Gesellschaft über eine Mehrheitsbeteiligung verfügt;
 
 b.
 
-die Aktiven der Gesellschaft zur Hauptsache aus dem bewirtschafteten
-Betrieb bestehen; und
+die Aktiven der Gesellschaft zur Hauptsache aus dem bewirtschafteten Betrieb bestehen; und
 
 c.
 
@@ -546,9 +546,9 @@ f.
 die Fläche mit Hecken, Ufer- und Feldgehölzen, die nicht zum Wald nach
 dem Waldgesetz vom 4. Oktober 199121 gehört;
 
-g.22 die Fläche im Uferbereich von Fliessgewässern mit einer Gerinnesohlenbreite von höchstens 5 m, die unter Einhaltung der besonderen Voraussetzungen und Auflagen nach Artikel 45, 47 und 48 DZV23 als extensiv
-genutzte Wiese, Streuefläche, Ufergehölz oder als Weide bewirtschaftet wird
-und eine Neigung von höchstens 50 Prozent aufweist (Böschung), und welche:
+g.22 die Fläche im Uferbereich von Fliessgewässern mit einer Gerinnesohlenbreite von höchstens 5 m, die unter Einhaltung der besonderen Voraussetzungen und Auflagen nach Artikel 45, 47 und 48 DZV23 als extensiv genutzte Wiese, Streuefläche, Ufergehölz oder als Weide bewirtschaftet wird und
+eine Neigung von höchstens 50 Prozent aufweist (Böschung), und welche:
+
 20
 21
 22
@@ -627,6 +627,12 @@ mit einer Gerinnesohlenbreite von mehr als 5 m.26
 
 2 Hauptzweckbestimmung ist nicht die landwirtschaftliche Nutzung, wenn:
 
+24
+25
+26
+
+8
+
 a.
 
 diese stark eingeschränkt ist;
@@ -640,15 +646,6 @@ c.
 
 der Pflegecharakter überwiegt.
 
-3 Flächen nach Absatz 1 Buchstaben d, e und f zählen zur landwirtschaftlichen
-
-Nutzfläche, wenn:
-24
-25
-26
-
-8
-
 SR 221.213.2
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
@@ -658,15 +655,26 @@ Landwirtschaftliche Begriffsverordnung
 
 910.91
 
+3 Flächen nach Absatz 1 Buchstaben d, e und f zählen zur landwirtschaftlichen
+
+Nutzfläche, wenn der Bewirtschafter oder die Bewirtschafterin nachweist, dass:
 a.
 
-der Bewirtschafter oder die Bewirtschafterin nachweist, dass es sich um Flächen nach Artikel 14 Absatz 1 Buchstaben a, b, d oder e handelt, die ausserhalb des Bereichs der nichtlandwirtschaftlichen Nutzung liegen und die
-Hauptzweckbestimmung die landwirtschaftliche Nutzung ist; und
+die Flächen ausserhalb des Bereichs der nichtlandwirtschaftlichen Nutzung
+liegen und die Hauptzweckbestimmung die landwirtschaftliche Nutzung ist;
 
 b.
 
-für Flächen nach Absatz 1 Buchstaben e und f ein schriftlicher Pachtvertrag
-gemäss den massgebenden Bestimmungen des LPG27 abgeschlossen ist und
+es sich um eigene oder mit schriftlichem Vertrag gepachtete Flächen nach
+Artikel 14 Absatz 1 Buchstabe a, b, d oder e handelt;
+
+c.
+
+der Pachtvertrag für Flächen nach Absatz 1 Buchstaben e und f schriftlich
+gemäss den massgebenden Bestimmungen des LPG27 abgeschlossen ist; und
+
+d.
+
 die vom Bewirtschafter oder von der Bewirtschafterin zusammenhängend
 bewirtschaftete Fläche mindestens 25 Aren misst.28
 
@@ -708,6 +716,25 @@ Ackerfläche
 1 Als Ackerfläche gilt die Fläche, welche in eine Fruchtfolge einbezogen ist. Sie
 
 setzt sich aus der offenen Ackerfläche und den Kunstwiesen zusammen.
+
+27
+28
+29
+30
+
+SR 221.213.2
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5869).
+Fassung gemäss Anhang 4 Ziff. 50 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+SR 631.0
+
+9
+
+910.91
+
+Landwirtschaft
+
 2 Als offene Ackerfläche gilt die Fläche, auf der einjährige Acker-, Gemüse- und
 
 Beerenkulturen sowie einjährige Gewürz- und Medizinalpflanzen angebaut werden.
@@ -715,26 +742,7 @@ Buntbrache, Rotationsbrache und Säume auf Ackerland zählen zur offenen Ackerfl
 3 Als Kunstwiese gilt die als Wiese angesäte Fläche, die innerhalb einer Fruchtfolge
 
 während mindestens einer Vegetationsperiode bewirtschaftet wird.
-27
-28
-29
-30
-31
-
-SR 221.213.2
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
-Fassung gemäss Anhang 4 Ziff. 50 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-SR 631.0
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3813).
-
-9
-
-910.91
 Art. 19
-
-Landwirtschaft
 
 Dauergrünfläche
 
@@ -780,20 +788,16 @@ Grünfläche
 
 Als Grünfläche gelten die Kunstwiese (Art. 18 Abs. 3) und die Dauergrünfläche
 (Art. 19).
-Art. 21
 
-Streuefläche
-
-Als Streueflächen gelten extensiv genutzte Flächen an Nass- und Feuchtstandorten,
-die alle ein bis drei Jahre geschnitten werden und deren Ertrag nur ausnahmsweise
-als Futter auf dem Betrieb verwendet wird.
-
+31
 32
 33
 34
 
 10
 
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3813).
 Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2493).
 SR 921.01
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -801,9 +805,16 @@ Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Landwirtschaftliche Begriffsverordnung
 
-Art. 22
+Art. 21
 
 910.91
+
+Streuefläche
+
+Als Streueflächen gelten extensiv genutzte Flächen an Nass- und Feuchtstandorten,
+die alle ein bis drei Jahre geschnitten werden und deren Ertrag nur ausnahmsweise
+als Futter auf dem Betrieb verwendet wird.
+Art. 22
 
 Fläche mit Dauerkulturen
 
@@ -1017,7 +1028,7 @@ a.
 der aufgeteilte Betrieb:
 
 Aufgehoben durch Art. 14 der Berg- und Alp-Verordnung vom 8. Nov. 2006,
-mit Wirkung seit 1. Jan. 2007 (SR 910.19).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 4833).
 Ursprünglich vor Art. 30. Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4873).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -1085,12 +1096,14 @@ Wechsel von beteiligten Bewirtschaftern und Bewirtschafterinnen sowie bei einer
 
 a.
 
-einer oder mehrere der an der Gemeinschaft beteiligten Betriebe die Voraussetzungen nach Artikel 6 Absatz 1 Buchschstabe b nicht mehr erfüllt; oder
+einer oder mehrere der an der Gemeinschaft beteiligten Betriebe die Voraussetzungen nach Artikel 6 Absatz 1 Buchstabe b nicht mehr erfüllt; oder
 
 b.
 
 die Bewirtschafter und Bewirtschafterinnen die Produktionsstätten im
 Wesentlichen:
+1. in gemeinsamem Eigentum (Miteigentum) halten, oder
+2. gemeinsam pachten.
 
 SR 211.412.11
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -1102,14 +1115,10 @@ Eingefügt durch Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 
 
 Landwirtschaftliche Begriffsverordnung
 
-1.
-2.
 Art. 31
 
 910.91
 
-in gemeinsamem Eigentum (Miteigentum) halten, oder
-gemeinsam pachten.
 Überprüfung von Flächenangaben und Flächenabgrenzungen
 
 1 Der Kanton überprüft anhand der Daten der amtlichen Vermessung die Flächen-
@@ -1146,20 +1155,6 @@ Vollzug
 1 Die Kantone vollziehen diese Verordnung.
 2 Das Bundesamt für Landwirtschaft beaufsichtigt den Vollzug.
 
-47
-48
-
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
-
-15
-
-910.91
-
-Landwirtschaft
-
 Art. 3449
 Art. 34a50
 
@@ -1167,21 +1162,33 @@ Art. 34a50
 
 Die bis am 31. Dezember 2003 anerkannten Tierhaltungsgemeinschaften sind den
 Betriebszweiggemeinschaften nach Artikel 12 gleichgestellt.
+
+47
+48
+49
+50
+
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4873).
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4873).
+
+15
+
+910.91
 Art. 35
+
+Landwirtschaft
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-49
-50
-
 16
-
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4873).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4873).
 
 Landwirtschaftliche Begriffsverordnung
 
@@ -1205,8 +1212,8 @@ andere Kühe
 
 andere Tiere der Rindergattung
 über 730 Tage alt
-über 365−730 Tage alt
-über 120−365 Tage alt
+über 365730 Tage alt
+über 120365 Tage alt
 bis 120 Tage alt
 
 0,60
