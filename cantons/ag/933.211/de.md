@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/507/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.211/versions/888/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Jagdgesetz des Kantons Aargau
 
 (Jagdverordnung des Kantons Aargau, AJSV)
 
-Vom 23.09.2009 (Stand 01.01.2010)
+Vom 23.09.2009 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -179,7 +179,7 @@ beschliesst:
 
 <sup>1</sup> Jagdwaffen und Munition müssen auf die geeignete Distanz tödlich wirken. Die Maximaldistanz für Schrotschüsse beträgt 30 m. Für Jagdkugelpatronen gelten folgende Anforderungen:
 
-- a) für Hirsch und Wildschwein mindestens 2000 Joule Auftreffenergie auf 200 m,
+- a) \* für Hirsch und Wildschwein mindestens 2000 Joule Auftreffenergie auf 200 m,
 - b) für Gämse mindestens 1500 Joule Auftreffenergie auf 150 m,
 - c) für Reh mindestens 1000 Joule Auftreffenergie auf 100 m.
 
@@ -261,7 +261,7 @@ beschliesst:
 
 <sup>4</sup> [^7]In Friedhöfen, Baumschulen, Park- und Gartenanlagen, Anlagen des Wein-, Obst-, Gemüse- und Beerenbaus sowie Getreide- und Saatfeldern, nicht aber im Wald, sind Selbsthilfemassnahmen gegen Vögel zulässig.
 
-<sup>5</sup> [^8]Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss Absatz 4 sind mit der zuständigen Jagdgesellschaft abzusprechen.
+<sup>5</sup> [^8]Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss Absatz 4 sind mit der zuständigen Jagdgesellschaft abzusprechen. \*
 
 <sup>6</sup> [^9]Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und sonstigen Hilfsmittel zulässig.
 
@@ -342,12 +342,16 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.09.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 322 |
+| 23.09.2009 | 01.01.2011 | § 16 Abs. 1, lit. a) | geändert | 2009 S. 337 |
+| 23.09.2009 | 01.01.2011 | § 24 Abs. 5 | geändert | 2009 S. 337 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.09.2009 | 01.01.2010 | Erstfassung | 2009 S. 322 |
+| § 16 Abs. 1, lit. a) | 23.09.2009 | 01.01.2011 | geändert | 2009 S. 337 |
+| § 24 Abs. 5 | 23.09.2009 | 01.01.2011 | geändert | 2009 S. 337 |
 
 [^1]: SAR 933.200
 [^2]: Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
