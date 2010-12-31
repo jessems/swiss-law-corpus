@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/172317/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/172319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31134"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Chapitre I Généralités
 Art. 1 But
 L'application dans le canton de la législation fédérale en matière de sites pollués, en particulier de l'ordonnance fédérale sur l'assainissement des sites pollués, du 26 août 1998 (ciaprès : l'ordonnance), est régie par les dispositions de la présente loi et de son règlement d'application.
 Art. 2 Autorité
-1 Le département responsable de la protection de l'environnement (ci-après : le département) est l'autorité compétente chargée de l'application de la législation fédérale en matière de
+1 Le département responsable de la protection de l'environnement (ci-après : département) est l'autorité compétente chargée de l'application de la législation fédérale en matière de
 sites pollués, de la présente loi et de son règlement d'application.
 2 Il rend, notamment, les décisions en matière de répartition des coûts d'assainissement au sens de la loi fédérale sur la protection de l'environnement.
 Art. 3 Définitions
@@ -125,7 +125,7 @@ l’environnement et de tous dommages-intérêts éventuels.
 Chapitre VI Financement
 Art. 16 Etude et assainissements de peu d’importance
 1 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au
-sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année. Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance,
+sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année.Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance,
 les coûts résultant de l'évacuation des matériaux d'excavation de sites pollués à charge de l'Etat en application de l'article 32b bis de la loi fédérale sur la protection de l'environnement,
 du 7 octobre 1983, ainsi que les coûts d'investigation nécessaires dont il résulte que le site n'est pas pollué (art. 32d, al. 5, de la loi fédérale sur la protection de l’environnement, du 7
 octobre 1983, et 7A, al. 2, de la présente loi).(4)
@@ -157,12 +157,10 @@ public et prime tout autre gage immobilier.
 dûment visé par le département.
 
 Chapitre VIII Voie de recours
-Art. 22(2) Recours à la commission cantonale de recours en matière administrative
-Toute décision ou sanction prise par le département en application de la présente loi peut être déférée devant la commission cantonale de recours en matière administrative dans sa
-composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988; les articles 145 et suivants de cette loi sont réservés.
-Art. 23 Recours au Tribunal administratif
-Au surplus, le recours au Tribunal administratif est régi par les articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941, et par la loi sur la procédure
-administrative, du 12 septembre 1985.
+Art. 22(2) Recours au Tribunal administratif de première instance (6)
+Toute décision ou sanction prise par le département en application de la présente loi peut être déférée devant le Tribunal administratif de première instance (6) dans sa composition
+prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988; les articles 145 et suivants de cette loi sont réservés.
+Art. 23(5)
 
 Chapitre IX Dispositions finales et transitoires
 Art. 24 Dispositions d'application
@@ -186,7 +184,7 @@ Date d'adoption
 
 Entrée en vigueur
 
-31.01.200340
+31.01.2003
 
 27.03.2003
 
@@ -194,11 +192,15 @@ Entrée en vigueur
 18.09.2008
 25.06.2009
 18.06.2010
+26.09.2010
+01.01.2011
 
 27.01.2007
 01.01.2009
 25.08.2009
 31.08.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 
@@ -206,3 +208,5 @@ Modifications :
 2. n.t. : 22
 3. n.t. : 14/1 phr. 1
 4. n. : 7A; n.t. : 1°cons., 5/3, 5/4, 16/1 phr. 2
+5. a. : 23
+6. n.t. : rectification selon 7C/1, B 2 05 (22 (note), 22)
