@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations pour perte de gain
 834.11
 
 (RAPG)
-du 24 novembre 2004 (Etat le 1er janvier 2010)
+du 24 novembre 2004 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -843,73 +843,75 @@ Dispositions communes
 
 Art. 3616
 
-Cotisations
+Taux des cotisations
+(art. 27 LAPG)
 
-1 La cotisation sur le revenu d’une activité lucrative s’élève à 0,3 %. Dans les limites
+1 La cotisation sur le revenu d’une activité lucrative s’élève à 0,5 %. Dans les limites
 
-du barème dégressif mentionné aux art. 16 et 21 RAVS17, les cotisations sont calculées comme suit:
+du barème dégressif mentionné aux art. 16 et 21 RAVS, les cotisations sont calculées comme suit:
 Revenu annuel provenant d’une activité lucrative
-D’au moins fr.
-
-Taux de la cotisation en pour-cent du revenu
+d’au moins fr.
 
 mais inférieur à fr.
 
-9 200
-16 000
-20 300
-22 600
-24 900
-27 200
-29 500
-31 800
-34 100
-36 400
-38 700
-41 000
-43 300
-45 600
-47 900
-50 200
-52 500
+9 300
+16 900
+21 200
+23 500
+25 800
+28 100
+30 400
+32 700
+35 000
+37 300
+39 600
+41 900
+44 200
+46 500
+48 800
+51 100
+53 400
 
-16 000
-20 300
-22 600
-24 900
-27 200
-29 500
-31 800
-34 100
-36 400
-38 700
-41 000
-43 300
-45 600
-47 900
-50 200
-52 500
-54 800
+16 900
+21 200
+23 500
+25 800
+28 100
+30 400
+32 700
+35 000
+37 300
+39 600
+41 900
+44 200
+46 500
+48 800
+51 100
+53 400
+55 700
 
-0,162
-0,165
-0,169
-0,173
-0,177
-0,181
-0,188
-0,196
-0,204
-0,212
-0,219
-0,227
-0,238
-0,250
-0,262
-0,273
-0,285
+Taux de la cotisation
+en pour-cent du revenu
 
-2 Les personnes sans activité lucrative acquittent une cotisation de 14 à 300 francs
+0,269
+0,276
+0,282
+0,288
+0,295
+0,301
+0,314
+0,327
+0,340
+0,353
+0,365
+0,378
+0,397
+0,417
+0,436
+0,455
+0,474
+
+2 Les personnes sans activité lucrative acquittent une cotisation de 23 à 500 francs
 
 par an. Les art. 28 à 30 RAVS s’appliquent par analogie.
 Art. 37
@@ -931,11 +933,9 @@ régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou
 ces cotisations à son crédit.
 
 16
-17
 
-Nouvelle teneur selon le ch. I de l’O du 26 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4727).
-RS 831.101
+Nouvelle teneur selon le ch. I de l’O du 24 sept. 2010, en vigueur du 1er janv. 2011 au
+31 déc. 2015 (RO 2010 4589).
 
 13
 
@@ -943,7 +943,7 @@ RS 831.101
 
 Allocations pour perte de gain
 
-3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA18, pour les salariés
+3 Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA17, pour les salariés
 agricoles ou porte cette contribution au crédit de celui-ci. Elle inscrit le montant
 correspondant au débit du compte des contributions perçues au titre de la LFA.
 4 Elle déduit des allocations directement versées par elle à une personne salariée ou à
@@ -954,7 +954,7 @@ compte individuel de la personne assurée le montant de l’allocation soumis à
 5 L’allocation pour frais de garde est exempte des déductions dues par les personnes
 
 salariées.
-6 L’art. 34d RAVS19 sur le salaire de minime importance n’est pas applicable.20
+6 L’art. 34d RAVS18 sur le salaire de minime importance n’est pas applicable.19
 
 Art. 38
 
@@ -969,7 +969,7 @@ l’assurance-invalidité et au régime des APG au même taux que pour une perso
 salariée. Elle inscrit au compte individuel de la personne assurée le montant de
 l’allocation soumis à cotisation comme revenu de l’activité lucrative.
 2 Aucune cotisation n’est déduite de l’allocation pour frais de garde.
-3 L’art. 19 RAVS21 relatif aux revenus de minime importance provenant d’une acti-
+3 L’art. 19 RAVS20 relatif aux revenus de minime importance provenant d’une acti-
 
 vité exercée à titre accessoire n’est pas applicable.
 Art. 39
@@ -984,19 +984,19 @@ Art. 40
 Créances en restitution irrécouvrables
 (art. 20 LAPG)
 
-L’art. 79bis RAVS22 s’applique aux créances en restitution irrécouvrables.
+L’art. 79bis RAVS21 s’applique aux créances en restitution irrécouvrables.
 
+17
 18
 19
 20
 21
-22
 
 14
 
 RS 836.1
 RS 831.101
-Nouvelle teneur selon le ch. I de l'O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5191).
 RS 831.101
 RS 831.101
@@ -1022,7 +1022,7 @@ Art. 42
 
 Dispositions applicables
 
-Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS23
+Le chap. IV et les art. 34 à 43, 200 à 203, 205 à 211, 212bis et 213 RAVS22
 s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du
 présent règlement.
 
@@ -1047,21 +1047,21 @@ Abrogation du droit en vigueur
 
 Sont abrogés:
 
+22
 23
-24
 
-25
+24
 
 a.
 
 le règlement du 24 décembre 1959 sur les allocations pour perte de gain
-(RAPG)24;
+(RAPG)23;
 
 b.
 
 l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain
 en faveur des personnes participant aux cours de chefs de «Jeunesse et
-Sport»25.
+Sport»24.
 
 RS 831.101
 [RO 1959 2209, 1964 329, 1969 323 , 1973 2056 2153, 1976 63, 1981 1020
@@ -1078,15 +1078,7 @@ Allocations pour perte de gain
 
 Modification du droit en vigueur
 
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)26
-Art. 110
-…
-2. Ordonnance du 20 décembre 1982 sur l’assurance-accidents (OLAA)27
-Art. 7, al. 1, let. b
-…
-Art. 115, al. 1, let. d
-…
+…25
 Art. 46
 
 Dispositions transitoires
@@ -1101,11 +1093,8 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juillet 2005.
 
-26
-27
+25
 
 16
 
-RS 832.102. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 832.202. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2005 1251.
