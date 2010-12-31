@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/764"
 title: "Ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l'homme et à l'aide humanitaire (OPers-PDHH)"
 short: "OPers-PDHH"
 lang: "fr"
-version: "2010-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20100715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20100715-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/764/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-764-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ sur le personnel affecté à la promotion de la paix,
 au renforcement des droits de l’homme
 et à l’aide humanitaire
 (OPers-PDHH)
-du 2 décembre 2005 (Etat le 15
-
-juillet 2010)
+du 2 décembre 2005 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 37, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération
@@ -44,18 +42,11 @@ Art. 1
 Objet
 
 La présente ordonnance règle:
-a.
-
-les rapports de travail du personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire de la Confédération;
-
+a.7 les rapports de travail du personnel affecté à la promotion de la paix, au renforcement des droits de l’homme, à l’aide humanitaire de la Confédération et
+à l’instruction de troupes étrangères à l’étranger;
 b.
 
 la préparation des engagements et la formation du personnel;
-
-c.
-
-la compétence de conclure des accords dans le domaine de la promotion
-civile de la paix, du renforcement des droits de l’homme et de l’aide humanitaire.
 
 RO 2005 5607
 1
@@ -71,20 +62,27 @@ RS 974.0
 du 24 mars 2006 sur la coopération avec les Etats d’Europe de l’Est (RS 974.1).
 6
 RS 193.9
+7
+Nouvelle teneur selon le ch. I 1 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
 
 1
 
 172.220.111.9
-Art. 27
+c.
 
 Personnel fédéral
 
+la compétence de conclure des accords dans le domaine de la promotion
+civile de la paix, du renforcement des droits de l’homme et de l’aide humanitaire.
 Droit applicable
+
+Art. 28
 
 1 Outre les dispositions de la présente ordonnance, les art. 3, 9, 25, 27, 29 à 31, 36,
 
 44, 51, 56 à 63, 77, 88a, 88b, 91 à 103, 110, 112 et 113 de l’ordonnance du 3 juillet
-2001 sur le personnel de la Confédération (OPers)8 sont applicables par analogie.
+2001 sur le personnel de la Confédération (OPers)9 sont applicables par analogie.
 2 Si une organisation internationale ou des tiers règlent les conditions de travail du
 personnel mis à disposition, l’autorité compétente détermine, dans le contrat de travail, le droit applicable.
 
@@ -106,8 +104,17 @@ Autorités compétentes
 1 Les départements suivants désignent les autorités compétentes pour prendre les
 
 décisions de l’employeur et gérer le personnel:
-a.9 le Département fédéral des affaires étrangères (DFAE): pour les engagements civils, y inclus les engagements de personnel policier, et la partie
+a.10 le Département fédéral des affaires étrangères (DFAE): pour les engagements civils, y inclus les engagements de personnel policier, et la partie
 civile des engagements civilo-militaires;
+
+8
+
+9
+10
+11
+
+2
+
 b.
 
 le Département fédéral de la défense, de la protection de la population et des
@@ -117,25 +124,12 @@ loi fédérale du 3 février 1995 sur l’armée et l’administration militaire
 
 c.
 
-...10
+...11
 
 d.
 
 le Département fédéral des finances (DFF), en accord avec le DFAE: pour
 les engagements de gardes-frontière et de personnel des douanes.
-
-2 Le DFAE coordonne, pour chaque engagement, les aspects relevant de la politique
-
-extérieure et aide à traiter les questions relatives au droit international et au contexte
-international.
-
-7
-
-8
-9
-10
-
-2
 
 Nouvelle teneur selon le ch. II 4 de l’O du 21 mai 2008 modifiant le droit fédéral à la
 suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
@@ -148,9 +142,13 @@ Abrogée par le ch. I de l'O du 30 juin 2010, avec effet au 15 juillet 2010 (RO 
 Promotion de la paix, renforcement des droits de l’homme
 et aide humanitaire
 
-Art. 5
-
 172.220.111.9
+
+2 Le DFAE coordonne, pour chaque engagement, les aspects relevant de la politique
+
+extérieure et aide à traiter les questions relatives au droit international et au contexte
+international.
+Art. 5
 
 Délégation de tâches
 
@@ -168,13 +166,13 @@ les crédits-cadres.
 2 Les offices suivants peuvent, chacun dans son domaine, conclure des traités inter-
 
 nationaux portant sur des détails techniques et administratifs:
-a. 11 la Direction politique du DFAE: dans les domaines de la promotion civile de
+a. 12 la Direction politique du DFAE: dans les domaines de la promotion civile de
 la paix et du renforcement des droits de l’homme, y inclus l’envoi de spécialistes dans le cadre d’engagements internationaux de police;
 b.
 
 la Direction du développement et de la coopération (DDC): en vertu de
 l’art. 21 de l’ordonnance du 12 décembre 1977 concernant la coopération au
-développement et l’aide humanitaire internationales12 et de l’art. 11 de
+développement et l’aide humanitaire internationales13 et de l’art. 11 de
 l’arrêté fédéral du 24 décembre 1995 concernant la coopération avec les
 Etats d’Europe de l’Est;
 
@@ -190,7 +188,7 @@ et de personnel des douanes;
 
 e.
 
-... 13
+... 14
 
 Chapitre 2
 
@@ -204,14 +202,10 @@ Formation
 
 l’engagement, sa nature et son urgence, cette préparation peut consister en une mise
 au courant ou en une formation.
-2 La formation permet d’acquérir les connaissances nécessaires sur l’engagement, la
 
-mission à accomplir et l’organisation partenaire. Les candidats sont tenus de la suivre dans la mesure où ils ne possèdent pas les connaissances requises. Pour être
-engagés définitivement, les candidats doivent avoir achevé avec succès la formation.
-3 Le DFAE participe, en cas de besoin, à la formation du personnel.
-11
 12
 13
+14
 
 Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 15 juillet 2010
 (RO 2010 2945).
@@ -224,6 +218,11 @@ Abrogée par le ch. I de l'O du 30 juin 2010, avec effet au 15 juillet 2010 (RO 
 
 Personnel fédéral
 
+2 La formation permet d’acquérir les connaissances nécessaires sur l’engagement, la
+
+mission à accomplir et l’organisation partenaire. Les candidats sont tenus de la suivre dans la mesure où ils ne possèdent pas les connaissances requises. Pour être
+engagés définitivement, les candidats doivent avoir achevé avec succès la formation.
+3 Le DFAE participe, en cas de besoin, à la formation du personnel.
 4 La formation a lieu en Suisse ou à l’étranger.
 5 L’autorité compétente fixe l’indemnité à verser pour la formation.
 
@@ -247,6 +246,8 @@ Données personnelles
 
 son personnel.
 2 Elle peut traiter les données suivantes:
+
+4
 
 a.
 
@@ -289,26 +290,20 @@ j.
 
 qualifications établies par des organisations partenaires.
 
-3 Elle peut exploiter les fichiers informatisés comme un système fermé ne disposant
-
-d’aucune interface avec d’autres fichiers ou systèmes ou encore prévoir une interface avec le système System BV Plus au sens de l’art. 29, al. 3, de l’ordonnance du
-3 juillet 2001 concernant la protection des données personnelles dans l’administration fédérale14.
-4 Elle peut aussi permettre à d’autres autorités compétentes de consulter des données
-
-personnelles en ligne et leur donner le droit d’introduire des données qui ne sont ni
-des données personnelles ni des profils de personnalité nécessitant une protection
-particulière.
-14
-
-4
-
-RS 172.220.111.4
-
 Promotion de la paix, renforcement des droits de l’homme
 et aide humanitaire
 
 172.220.111.9
 
+3 Elle peut exploiter les fichiers informatisés comme un système fermé ne disposant
+
+d’aucune interface avec d’autres fichiers ou systèmes ou encore prévoir une interface avec le système System BV Plus au sens de l’art. 29, al. 3, de l’ordonnance du
+3 juillet 2001 concernant la protection des données personnelles dans l’administration fédérale15.
+4 Elle peut aussi permettre à d’autres autorités compétentes de consulter des données
+
+personnelles en ligne et leur donner le droit d’introduire des données qui ne sont ni
+des données personnelles ni des profils de personnalité nécessitant une protection
+particulière.
 5 L’ordonnance du 3 juillet 2001 concernant la protection des données personnelles
 
 dans l’administration fédérale est applicable, en particulier ce qui concerne le droit
@@ -320,7 +315,7 @@ Examens médicaux
 
 Toute personne engagée doit remplir un questionnaire médical. Elle doit se faire
 examiner par un médecin et prendre des mesures de prévention et de traitement si le
-service médical de l’administration fédérale15 ou l’autorité compétente pour
+service médical de l’administration fédérale16 ou l’autorité compétente pour
 l’engagement le juge nécessaire.
 
 Chapitre 3
@@ -347,13 +342,11 @@ Conditions particulières
 engagée ne soit pas suivie par des membres de sa famille lorsqu’elle est en mission.
 Elle tient compte à cet effet des conditions de vie et de travail ainsi que des possibilités de formation pour les enfants. La possibilité d’un regroupement familial doit
 être expressément mentionnée dans le contrat de travail.
-2 L’autorité compétente peut limiter le recrutement aux personnes de nationalité
-
-suisse si l’accomplissement de tâches impliquant l’exercice de la puissance publique
-l’exige.
 
 15
+16
 
+RS 172.220.111.4
 MedicalService (AeD)
 
 5
@@ -361,6 +354,11 @@ MedicalService (AeD)
 172.220.111.9
 
 Personnel fédéral
+
+2 L’autorité compétente peut limiter le recrutement aux personnes de nationalité
+
+suisse si l’accomplissement de tâches impliquant l’exercice de la puissance publique
+l’exige.
 
 Chapitre 4
 Section 1
@@ -412,26 +410,20 @@ Augmentations de salaire
 
 salaire au plus tôt après une année d’engagement à moins qu’elle ne prenne une
 fonction affectée à une classe de salaire supérieure.
-2 Les augmentations de salaire ne doivent pas dépasser la progression du salaire
-
-correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers16. L’autorité
-compétente peut déroger à cette règle si la personne engagée assume une fonction
-affectée à une classe de salaire supérieure et que son salaire soit trop bas, compte
-tenu de la valeur de la fonction.17
-16
-17
 
 6
-
-RS 172.220.111.3
-Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système
-salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
 
 Promotion de la paix, renforcement des droits de l’homme
 et aide humanitaire
 
 172.220.111.9
 
+2 Les augmentations de salaire ne doivent pas dépasser la progression du salaire
+
+correspondant à l’échelon d’évaluation 3 définie à l’art. 39, al. 3, OPers17. L’autorité
+compétente peut déroger à cette règle si la personne engagée assume une fonction
+affectée à une classe de salaire supérieure et que son salaire soit trop bas, compte
+tenu de la valeur de la fonction.18
 3 Pour les employés de la Confédération visés à l’art. 12, al. 2, une augmentation de
 
 salaire selon l’al. 2 n’est accordée que si l’engagement se prolonge au-delà de la
@@ -481,28 +473,35 @@ accrus pour la vie ou l’intégrité corporelle.
 
 montant de l’indemnité de risques. Celle-ci ne peut être supérieure à 800 francs par
 mois.
-3 Il fait rapport chaque année au DFF sur le montant des indemnités de risques
+17
+18
 
-allouées par lieu d’affectation.
+RS 172.220.111.3
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2008 sur l’optimisation du système
+salarial du personnel fédéral, en vigueur depuis le 1er fév. 2009 (RO 2008 5643).
 
 7
 
 172.220.111.9
-Art. 20
 
 Personnel fédéral
+
+3 Il fait rapport chaque année au DFF sur le montant des indemnités de risques
+
+allouées par lieu d’affectation.
+Art. 20
 
 Indemnités versées par des tiers
 
 Si un Etat, une organisation internationale ou des tiers versent des indemnités,
 l’autorité compétente doit en être immédiatement avisée. Ces indemnités sont imputées sur les primes et allocations versées en vertu de la présente ordonnance et des
-art. 44 et 51 de l’OPers18.
+art. 44 et 51 de l’OPers19.
 
 Section 3
 
 Prestations sociales
 
-Art. 2119
+Art. 2120
 
 Caisse de pensions
 
@@ -510,7 +509,7 @@ Caisse de pensions
 
 la Caisse fédérale de pensions PUBLICA selon les dispositions du règlement de
 prévoyance du 15 juin 2007 pour les employés et les bénéficiaires de rente de la
-Caisse de prévoyance de la Confédération20.
+Caisse de prévoyance de la Confédération21.
 2 Si le salaire annuel déterminant d’une personne personne employée par la Confé-
 
 dération change, en raison de son engagement, le montant assuré est nouvellement
@@ -530,17 +529,17 @@ Assurances
 
 1 La personne engagée est assurée contre la maladie, les accidents et l’invalidité
 
-conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire21.
+conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire22.
 2 Le DFAE coordonne, en entente avec le DFF, la conclusion d’éventuelles assuran-
 
 ces complémentaires couvrant les frais médicaux, l’invalidité et le décès qui vont
 au-delà des prestations de l’assurance militaire.
 
-18
 19
-
 20
+
 21
+22
 
 8
 
@@ -711,7 +710,7 @@ Frais de voyage
 
 frais sont calculés conformément aux art. 45, 46 et 47, al. 1, de l’ordonnance du DFF
 du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération
-(O-OPers)22.
+(O-OPers)23.
 2 Si les frais effectifs, y compris les nuitées et les repas, d’un voyage effectué, avec
 
 autorisation, en véhicule privé sont supérieurs à ceux d’un vol direct, l’autorité compétente rembourse au maximum le prix du billet d’avion conformément à l’al. 1.
@@ -750,7 +749,7 @@ ou lorsque les circonstances l’exigent.
 
 responde aux prix locaux en usage. Elle peut la réduire après 60 jours d’engagement.
 
-22
+23
 
 RS 172.220.111.31
 
@@ -776,10 +775,10 @@ Frais de formation des enfants
 1 L’autorité compétente assume les frais effectifs de la formation des enfants jusqu’à
 
 un montant maximal de 24 000 francs par année et par enfant à condition que le
-contrat de travail mentionne expressément le regroupement familial et qu’une allocation pour charge d’assistance selon l’art. 51 OPers23 soit versée.
+contrat de travail mentionne expressément le regroupement familial et qu’une allocation pour charge d’assistance selon l’art. 51 OPers24 soit versée.
 2 Les art. 128 et 129 de l’ordonnance du DFAE du 20 septembre 2002 concernant
 
-l’ordonnance sur le personnel de la Confédération (OPers-DFAE)24 sont applicables
+l’ordonnance sur le personnel de la Confédération (OPers-DFAE)25 sont applicables
 par analogie.
 Art. 34
 
@@ -806,8 +805,8 @@ cas d’usage d’un véhicule privé pour les voyages de service s’appliquent
 pour les frais de bureaux ou de cabinet qui continuent à courir pendant leur engagement s’ils sont dûment attestés. Elle en fixe, dans le cas d’espèce, le montant mensuel. Celui-ci ne peut être supérieur à 5000 francs et n’est versé que pendant une
 année.
 
-23
 24
+25
 
 12
 
@@ -838,8 +837,8 @@ Responsabilité
 La responsabilité découlant d’un dommage et la responsabilité pénale sont régies,
 pour le personnel engagé dans des actions militaires, par la loi fédérale du 3 février
 1995 sur l’armée et l’administration militaire et par le code pénal militaire du 13 juin
-192725; pour tous les autres engagements, elles sont régies par la loi du 14 mars
-1958 sur la responsabilité26.
+192726; pour tous les autres engagements, elles sont régies par la loi du 14 mars
+1958 sur la responsabilité27.
 Art. 38
 
 Secret de fonction
@@ -859,8 +858,8 @@ Taxe d’exemption de l’obligation de servir
 En cas d’engagement militaire, l’autorité compétente prend à sa charge le paiement
 de la taxe d’exemption de l’obligation de servir des personnes non astreintes au service militaire pour:
 
-25
 26
+27
 
 a.
 
@@ -895,12 +894,12 @@ Art. 41
 Abrogation du droit en vigueur
 
 L’ordonnance du 24 avril 1996 sur l’engagement de personnel dans des actions de
-maintien de la paix et de bons offices27 est abrogée.
+maintien de la paix et de bons offices28 est abrogée.
 Art. 42
 
 Modification du droit en vigueur
 
-…28
+…29
 Art. 43
 
 Dispositions transitoires
@@ -924,8 +923,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-27
 28
+29
 
 14
 
