@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.20"
 title: "Verordnung über den Staatsdienst"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/80373/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/80374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16245"
 format: "pdf"
 ---
@@ -747,13 +747,13 @@ Baudepartement
 Leiter Amt für Umwelt und Energie
 Leiter Amt für Raumentwicklung und Geoinformation
 
-Sicherheits- und Justizdepartement
+Sicherheits- und Justizdepartement 36
 Polizeikommandant
 Leiter Ausländeramt
 Leiter Strassenverkehrs- und Schifffahrtsamt
 Leiter Amt für Justizvollzug
-Staatsanwälte
-Polizeioffiziere36
+Erster Staatsanwalt, Leitende Staatsanwälte und Leitender Jugendanwalt
+Polizeioffiziere37
 
 Gesundheitsdepartement
 Kantonsarzt
@@ -761,7 +761,7 @@ Kantonstierarzt
 Kantonschemiker
 Kantonsapotheker
 
-Anhang 237
+Anhang 238
 Beamte
 Wahl durch Departemente, Staatskanzlei,
 Staatsanwaltschaft und Gerichte
@@ -825,10 +825,10 @@ Leiter Abteilung Prüfungen
 Leiter Abteilung Schifffahrt
 Unfallexperte
 
-Staatsanwaltschaft 38
-Untersuchungsrichter
+Staatsanwaltschaft 39
+Staatsanwälte
 Jugendanwälte
-Sachbearbeiter mit untersuchungsrichterlichen Befugnissen
+Sachbearbeiter mit staatsanwaltlichen und jugendanwaltlichen Befugnissen
 
 Gesundheitsdepartement
 Leiter Rechtsdienst
@@ -840,9 +840,9 @@ Fleischinspektoren
 Fleischkontrolleure
 
 Gerichte
-Gerichtsschreiber, wenn Stellvertreter des Einzelrichters39
+Gerichtsschreiber, wenn Stellvertreter des Einzelrichters40
 
-Anhang 340
+Anhang 341
 Öffentlich-rechtlich Angestellte
 Wahl durch die Regierung
 
@@ -909,7 +909,7 @@ Schulleiter
 Leiter Amt für Gesundheitsvorsorge
 Leiter Amt für Gesundheits- und Verbraucherschutz
 
-Anhang 441
+Anhang 442
 Inkonvenienzzulagen
 
 1.Ansätze je Stunde
@@ -998,9 +998,9 @@ Vollzeitbeschäftigte.
 Die Inkonvenienzzulagen für Arbeit des Personals im
 Strassenunterhaltsdienst werden nach Art. 29 dieser Verordnung ausgerichtet.
 
-5.Pauschale Zulage
-Die Untersuchungsrichter und Jugendanwälte erhalten für Augenscheine
-ausserhalb der Dienstzeit eine pauschale Zulage von Fr. 30.-.
+5.Pauschale Zulage 43
+Die Staatsanwälte und Jugendanwälte erhalten für Augenscheine ausserhalb
+der Dienstzeit eine pauschale Zulage von Fr. 30.-.
 
 Anhang 5
 Naturalbezüge
@@ -1118,7 +1118,7 @@ Die Höhe je Tag richtet sich nach den Ansätzen unter Ziff. 2.1.
 3.Anpassung an die Teuerung
 Die Ansätze nach Ziff. 1.1, 1.3, 2.1 und 2.3 dieses Anhangs erhöhen sich
 jährlich um den Prozentsatz der allgemeinen Besoldungsanpassungen nach
-Art. 21 und 22 der Besoldungsverordnung42.
+Art. 21 und 22 der Besoldungsverordnung44.
 Die Ansätze für Logis und Dienstwohnungen werden alle zwei Jahre neu
 festgesetzt.
 
@@ -1132,7 +1132,8 @@ III. Nachtrags zum GeschR vom 11. November 2003, nGS 38-91 (sGS
 29. Juni 2004, nGS 39-102; V. Nachtrag vom 28. Juni 2005, nGS 40-50;
 Abschnitt II Ziff. 2 des VI. Anhangs zum GeschR vom 30. Oktober 2007,
 nGS 42-101 (sGS 141.3); VI. Nachtrag vom 4. Dezember 2007, nGS 43-2;
-Abschnitt III des VII. Nachtrags zum GeschR vom 25. August 2009, nGS 44100 (sGS 141.3).
+Abschnitt III des VII. Nachtrags zum GeschR vom 25. August 2009, nGS 44100 (sGS 141.3); Art. 40 StPV vom 23. November 2010, nGS 46-46 (sGS
+962.11).
 2 sGS 140.1.
 3 Fassung gemäss III. Nachtrag.
 4 Fassung gemäss V. Nachtrag.
@@ -1142,8 +1143,8 @@ Abschnitt III des VII. Nachtrags zum GeschR vom 25. August 2009, nGS 44100 (sGS 
 8 Fassung gemäss Nachtrag.
 9 Fassung gemäss II. Nachtrag.
 10 Aufgehoben durch II. Nachtrag.
-11 Aufgehoben durch II. Nachtrag.
 
+11 Aufgehoben durch II. Nachtrag.
 12 Fassung gemäss IV. Nachtrag.
 13 Aufgehoben durch V. Nachtrag.
 14 Aufgehoben durch V. Nachtrag.
@@ -1168,11 +1169,13 @@ Abschnitt III des VII. Nachtrags zum GeschR vom 25. August 2009, nGS 44100 (sGS 
 32 Vgl. Art. 28 AZV, sGS 143.22.
 33 nGS 39-102
 34 nGS 40-50
-35 Geändert durch VI. Nachtrag zum GeschR.
-36 Art. 18 PG, sGS 451.1.
-37 Geändert durch VII. Nachtrag zum GeschR.
-38 Art. 14 StP, sGS 962.1.
-39 Art. 33 Abs. 1 lit. b GerG, sGS 941.1.
-40 Geändert durch VI. Nachtrag zum GeschR.
-41 Fassung gemäss VI. Nachtrag.
-42 sGS 143.2.
+35 Geändert durch StPV, sGS 962.11.
+36 Geändert durch StPV, sGS 962.11.
+37 Art. 18 PG, sGS 451.1.
+38 Geändert durch VII. Nachtrag zum GeschR.
+39 Art. 14 StP, sGS 962.1; geändert durch StPV, sGS 962.11..
+40 Art. 33 Abs. 1 lit. b GerG, sGS 941.1.
+41 Geändert durch VI. Nachtrag zum GeschR.
+42 Fassung gemäss VI. Nachtrag.
+43 Geändert durch StPV, sGS 962.11.
+44 sGS 143.2.
