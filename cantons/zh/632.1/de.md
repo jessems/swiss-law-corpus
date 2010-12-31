@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "632.1"
 title: "Erbschafts- und Schenkungssteuergesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/632.1-069.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/632.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21785"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -209,20 +209,15 @@ Hat ein Steuerpflichtiger zu Lebzeiten des Erblassers für den ihm zukommenden A
 
 <sup>3</sup> Für Vermögensübergänge an ausserkantonale juristische Personen im Sinne von § 10 Abs. 1 lit. b–f, für die nicht Gegenrecht gehalten wird, wird eine Steuer von 12% berechnet.[^3][^4]
 
-###### § 23 2. Zuschläge
+*2. Zuschläge*
 
-<sup>1</sup> Von der nach § 22 Abs. 1 berechneten Steuer schulden:
-
-- a. [^9] Eltern den einfachen Betrag,
-- b. Grosseltern und Stiefkinder den doppelten Betrag,
-- c. Geschwister den dreifachen Betrag,
-- d. Stiefeltern den vierfachen Betrag,
-- e. Onkel, Tanten und Nachkommen von Geschwistern den fünffachen Betrag,
-- f. übrige erbberechtigte Personen und Nichtverwandte den sechsfachen Betrag.
-
-<sup>2</sup> Nacherben entrichten die Steuer nach dem Verwandtschaftsverhältnis zum ersten Erblasser.
-
-<sup>3</sup> Die Betragsfaktoren für Stiefverwandte nach Abs. 1 lit. b und d gelten sinngemäss für Partnerschaftsverwandte.[^10]
+| § 23. <sup>1</sup>Von der nach § 22 Abs. a.<sup>[^9]</sup> Eltern | 1 berechneten Steuer schulden: den einfachen Betrag, |
+|---|---|
+| b. Grosseltern und Stiefkinder | den doppelten Betrag, |
+| c. Geschwister | den dreifachen Betrag, |
+| d. Stiefeltern | den vierfachen Betrag, |
+| e. Onkel, Tanten und Nachkommen von Geschwistern | den fünffachen Betrag, |
+| f. übrige erbberechtigte Personen und Nichtverwandte <sup>2</sup>Nacherben entrichten die Steuer nach dem Verwandtschafts verhältnis zum ersten Erblasser. <sup>3</sup>Die Betragsfaktoren für gelten sinngemäss für Partnerschaftsverwandte. | den sechsfachen Betrag. Stiefverwandte nach Abs. 1 lit. b und d 11 |
 
 ###### § 24 3. Berechnungsregeln
 
@@ -236,7 +231,7 @@ Hat ein Steuerpflichtiger zu Lebzeiten des Erblassers für den ihm zukommenden A
 
 Die durch Adoption begründete Verwandtschaft ist der auf Abstammung beruhenden gleichgestellt.
 
-###### § 25a[^11] IV. Ermässigung bei Unternehmensnachfolge – 1. Grundsatz
+###### § 25a[^10] IV. Ermässigung bei Unternehmensnachfolge – 1. Grundsatz
 
 <sup>1</sup> Die nach den vorstehenden Bestimmungen berechnete Steuer ermässigt sich um 80 Prozent, soweit den Empfängern
 
@@ -247,7 +242,7 @@ Die durch Adoption begründete Verwandtschaft ist der auf Abstammung beruhenden 
 
 <sup>3</sup> Eine Beteiligung im Sinn von Abs. 1 lit. b liegt vor, wenn sie mindestens 51 Prozent des einbezahlten Grund-, Stamm- oder Einlagekapitals ausmacht oder die Beteiligten nach den Stimmrechtsverhältnissen über mindestens 51 Prozent des Kapitals bestimmen.
 
-###### § 25b[^11] 2. Nachveranlagung
+###### § 25b[^10] 2. Nachveranlagung
 
 <sup>1</sup> Der Betrag, um den die Steuer ermässigt wurde, wird vollumfänglich nachveranlagt, wenn innert 10 Jahren
 
@@ -275,7 +270,7 @@ Die durch Adoption begründete Verwandtschaft ist der auf Abstammung beruhenden 
 
 Die Erbschafts- und Schenkungssteuern werden von der Finanzdirektion veranlagt.[^6]
 
-<sup>2</sup> ...[^12]
+<sup>2</sup> ...[^11]
 
 ## B. Allgemeine Verfahrensgrundsätze
 
@@ -285,7 +280,7 @@ Die Erbschafts- und Schenkungssteuern werden von der Finanzdirektion veranlagt.[
 
 <sup>2</sup> Die Finanzdirektion ist befugt, Verwaltungsbehörden und Gerichten Steuerakten zu öffnen oder Mitglieder, Beamte und Angestellte der Steuerbehörden und amtlich bestellte Sachverständige zur Auskunft gegenüber Verwaltungsbehörden und Gerichten zu ermächtigen, soweit die Bekanntgabe im öffentlichen Interesse geboten ist.
 
-<sup>3</sup> Die Verletzung des Amtsgeheimnisses wird nach den Bestimmungen des Schweizerischen Strafgesetzbuches[^13] bestraft.
+<sup>3</sup> Die Verletzung des Amtsgeheimnisses wird nach den Bestimmungen des Schweizerischen Strafgesetzbuches[^12] bestraft.
 
 ###### § 29 II. Auskunfts- und Anzeigepflichten – 1. Von Verwaltungsbehörden und Gerichten
 
@@ -319,7 +314,7 @@ Der Steuerpflichtige und der Willensvollstrecker sind berechtigt, in die von ihn
 
 <sup>1</sup> Personen, die eine steuerbare Schenkung erhalten haben, sind verpflichtet, innert drei Monaten nach Vollzug der Schenkung unaufgefordert eine Steuererklärung einzureichen.
 
-<sup>2</sup> Dieselbe Pflicht haben Personen, denen eine Steuerermässigung im Sinn von § 25 a gewährt wurde, innert drei Monaten nach Eintritt der Voraussetzungen für eine Nachveranlagung im Sinn von § 25 b zu erfüllen.[^11]
+<sup>2</sup> Dieselbe Pflicht haben Personen, denen eine Steuerermässigung im Sinn von § 25 a gewährt wurde, innert drei Monaten nach Eintritt der Voraussetzungen für eine Nachveranlagung im Sinn von § 25 b zu erfüllen.[^10]
 
 <sup>3</sup> Hat der Steuerpflichtige die Steuererklärung nicht oder verspätet eingereicht, kann ein Ausgleichszins erhoben werden.8
 
@@ -337,7 +332,7 @@ Wird bereits nach andern öffentlichrechtlichen Bestimmungen oder nach Massgabe 
 
 ###### § 37 II. Verweisung auf die Bestimmungen des Steuergesetzes
 
-Die Bestimmungen des Steuergesetzes[^7] und der zugehörigen Ausführungsvorschriften[^14] über das Inventar gelten sinngemäss.
+Die Bestimmungen des Steuergesetzes[^7] und der zugehörigen Ausführungsvorschriften[^13] über das Inventar gelten sinngemäss.
 
 # 4. Abschnitt: Veranlagungs- und Rechtsmittelverfahren
 
@@ -379,13 +374,13 @@ Hat der Steuerpflichtige schuldhaft durch Verletzung von Verfahrenspflichten ode
 
 ###### § 43[^6] I. Verfahren
 
-<sup>1</sup> Gegen den Einspracheentscheid kann der Steuerpflichtige Rekurs bei der Rekurskommission erheben.
+<sup>1</sup> Gegen den Einspracheentscheid kann der Steuerpflichtige Rekurs beim Steuerrekursgericht[^14] erheben.
 
 <sup>2</sup> Gegen den Rekursentscheid können der Steuerpflichtige und die Finanzdirektion Beschwerde beim Verwaltungsgericht erheben.
 
 <sup>3</sup> Die Bestimmungen des Steuergesetzes über das Rekurs- und Beschwerdeverfahren bei Einschätzungen für die Staatssteuer (§§ 147– 153 StG[^7]) gelten sinngemäss.
 
-###### § 44[^12]
+###### § 44[^11]
 
 # 5. Abschnitt: Änderung rechtskräftiger Entscheide
 
@@ -540,7 +535,7 @@ Bedeutet die Bezahlung der Steuern für den Steuerschuldner infolge besonderer V
 
 <sup>2</sup> Die Bestimmungen des Steuergesetzes über das Strafverfahren und den Bezug von Bussen (§§ 243–260 StG[^7]) gelten sinngemäss.[^6]
 
-<sup>3</sup> ...[^12]
+<sup>3</sup> ...[^11]
 
 ## B. Steuerhinterziehung
 
@@ -564,7 +559,7 @@ Die Strafverfolgung wegen vollendeter Steuerhinterziehung verjährt nicht, solan
 
 <sup>2</sup> Die Bestimmungen des Steuergesetzes über das Strafverfahren und den Bezug von Bussen (§§ 243–260 StG[^7]) gelten sinngemäss.[^6]
 
-<sup>3</sup> ...[^12]
+<sup>3</sup> ...[^11]
 
 ## C. Juristische Personen und Erbenhaftung
 
@@ -625,10 +620,11 @@ Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zei
 [^7]: LS 631.1.
 [^8]: Aufgehoben durch G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar 2000 (OS 56, 57).
 [^9]: Fassung gemäss G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar 2000 (OS 56, 57).
-[^10]: Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
-[^11]: Eingefügt durch G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar 2000 (OS 56, 57).
-[^12]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^13]: SR 311.
-[^14]: LS 631.11.
+[^10]: Eingefügt durch G vom 23. August 1999 (OS 56, 48). In Kraft seit 1. Januar 2000 (OS 56, 57).
+[^11]: Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^12]: SR 311.0.
+[^13]: LS 631.11.
+[^14]: Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 [^15]: Fassung gemäss G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
 [^16]: LS 321.
+[^17]: Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
