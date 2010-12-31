@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "833.21"
 title: "Gesetz über die Einigungsämter"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/103960/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/103965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19988"
 format: "pdf"
 ---
@@ -126,11 +126,12 @@ Convocation
 membres familiarisés avec la branche à laquelle appartiennent les parties. Dans le choix des membres,
 les membres issus des milieux d'employeurs et de travailleurs doivent, en outre, siéger dans une égale
 proportion.
-3 Les dispositions [Teneur du 28. 3. 2006] du code de procédure civile du canton de Berne sont applicables
+3 Les articles 47 à 51 du code de procédure civile suisse du 19 décembre 2008 (CPC) [RS 272] [Teneur
 
-par analogie à l'incapacité et à la récusation des membres de la chambre de conciliation. En cas de
-nécessité, la Direction de l'économie publique complète la composition de la chambre de conciliation en
-faisant appel à des membres de chambres d'arrondissements voisins.
+du 11. 6. 2009]sont applicables par analogie à l'incapacité et à la récusation des membres de la chambre
+
+de conciliation. En cas de nécessité, la Direction de l'économie publique complète la composition de la
+chambre de conciliation en faisant appel à des membres de chambres d'arrondissements voisins.
 Art. 14
 Défaut ou retard des membres
 1 Les membres et suppléants qui, sans motif valable et sans s'être fait excuser suffisamment tôt, ne
@@ -154,9 +155,9 @@ Principes de procédure
 1 Les débats devant la chambre sont publics. Le président peut, pour des motifs importants, prononcer le
 
 huis clos.
-2 Le code de procédure civile bernois [RSB 271.1] est applicable à la chambre de conciliation par
+2 Le code de procédure civile suisse [Teneur du 11. 6. 2009] est applicable à la chambre de conciliation
 
-analogie. Les parties peuvent être représentées par des collaborateurs permanents des associations
+par analogie. Les parties peuvent être représentées par des collaborateurs permanents des associations
 d'employeurs ou de travailleurs auxquelles elles appartiennent; les employeurs peuvent être également
 représentés par des collaborateurs exerçant une fonction dirigeante dans leur entreprise.
 3 Pour sauvegarder les intérêts légitimes de l'une ou l'autre des parties, la chambre peut limiter le droit de
@@ -265,3 +266,8 @@ ROB 03–117 (art. 38); L sur le marché du travail (LMT); en vigueur dès le 1.
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
 [ACE no 1248 du 1. 7. 2009]
+
+11.6.2009 L
+ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
+de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
+591 du 21. 4. 2010; ROB 10–44]]
