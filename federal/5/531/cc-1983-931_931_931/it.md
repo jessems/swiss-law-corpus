@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
 title: "Legge federale dell'8 ottobre 1982 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20070101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ sull’approvvigionamento economico del Paese
 
 531
 
-(Legge sull’approvvigionamento del Paese [LAP])
-dell’8 ottobre 1982 (Stato 13 giugno 2006)
+(Legge sull’approvvigionamento del Paese, LAP)
+dell’8 ottobre 1982 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 3 lettera e e 32 della Costituzione federale1,2
@@ -62,7 +62,7 @@ RU 1983 931
 della Cost. federale del 18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 3
 FF 1981 III 349
 
@@ -117,10 +117,10 @@ Le imprese che partecipano all’approvvigionamento in beni d’importanza vital
 2
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 Abgrogato dal n. I della LF del 24 mar. 2000 (RU 2001 1439; FF 1999 8173).
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 531
 
@@ -192,9 +192,9 @@ prevedere deroghe per determinati tipi di utilizzazione.7
 7
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 
 3
 
@@ -250,17 +250,17 @@ perdite conseguenti a un ribasso dei prezzi delle scorte obbligatorie.
 4
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439;
+FF 1999 8173).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439;
+FF 1999 8173).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439;
+FF 1999 8173).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439;
+FF 1999 8173).
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 531
 
@@ -317,13 +317,13 @@ risarcimento non sono opponibili al diritto della Confederazione di separarsi da
 16
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
-(RU 1995 1794 1795; FF 1994 IV 923)
+(RU 1995 1794; FF 1994 IV 923)
 Nuova denominazione giusta il DCF non pubblicato del 19 dic 1997. Di detta modifica è
 stato tenuto conto in tutto il presente testo.
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439;
+FF 1999 8173).
 
 5
 
@@ -387,7 +387,7 @@ Ora: art. 725a
 RS 220
 RS 281.1
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 Art. 16
 
@@ -510,7 +510,7 @@ e.
 
 limitare le esportazioni;
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 531
 
@@ -648,13 +648,13 @@ federale può concludere negozi giuridici per conto della Confederazione.
 10
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439;
+FF 1999 8173).
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 Art. 30
 
@@ -721,7 +721,7 @@ d.
 lavorazione
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 
 11
 
@@ -804,9 +804,9 @@ notizia del recupero, da parte della Confederazione, delle merci o dei profitti 
 12
 
 Nuovo testo del per. giusta il n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 Art. 37
 
@@ -870,13 +870,13 @@ c.
 la Confederazione e le organizzazioni di proprietari di scorte obbligatorie.
 
 Introdotto dal n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-in vigore dal 1° gen. 2007 (RS 173.32).
+in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 24 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RU 1993 877 art. 2 cpv. 1; FF 1991 II 413).
+(RU 1992 288, 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 Nuovo testo giusta il n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
 13
 
@@ -936,14 +936,14 @@ con la multa.
 14
 
 Abrogato dal n. 48 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+la chiave di conversione dell'art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 531
 
@@ -1005,10 +1005,10 @@ Ora: art. 69.
 RS 311.0
 RS 321.0
 RS 313.0
-Introdotto dal n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
-(RU 1995 1018 1019; FF 1991 II 797).
-Introdotto dal n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
-(RU 1995 1018 1019; FF 1991 II 797).
+Introdotto dal n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995 (RU 1995 1018;
+FF 1991 II 797).
+Introdotto dal n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995 (RU 1995 1018;
+FF 1991 II 797).
 
 15
 
@@ -1082,9 +1082,9 @@ b.
 viola un contratto che ha concluso,
 
 Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
-(RU 1995 1018 1019; FF 1991 II 797).
+(RU 1995 1018; FF 1991 II 797).
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 531
 
@@ -1141,7 +1141,7 @@ provvedimenti necessari. Per l’esecuzione dei provvedimenti in caso di aggrava
 44
 
 Nuovo testo giusta il n. I della LF del 7 ott. 1994, in vigore dal 1° mar. 1995
-(RU 1995 1018 1019; FF 1991 II 797).
+(RU 1995 1018; FF 1991 II 797).
 RS 311.0
 RS 313.0
 RS 631.0
@@ -1211,17 +1211,17 @@ propria funzione a titolo accessorio e che fanno parte dell’economia e delle a
 18
 
 Nuovo testo del per. giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
+Introdotto dal n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001 (RU 2001 1439;
+FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 531
 
@@ -1267,26 +1267,24 @@ Obbligo d’informare
 blici loro delegati, alle organizzazioni economiche, le informazioni necessarie all’esecuzione della presente legge, a mettere a loro disposizione tutti i documenti
 necessari, segnatamente i libri, la corrispondenza e le fatture, e a permettere loro
 l’accesso ai locali.
-2 L’articolo 79 della legge federale del 15 giugno 193452 sulla procedura penale è
+2 L’articolo 169 del Codice di procedura penale del 5 ottobre 200752 è applicabile per
 
-applicabile per analogia.
+analogia.53
 3 Nonostante l’obbligo del segreto, l’Amministrazione federale delle dogane mette a
-
 disposizione dell’Ufficio federale e delle organizzazioni economiche chiamate a
-cooperare tutti gli atti e le indicazioni, sempre che siano indispensabili all’esecuzione
-della presente legge.53
+
 50
 51
 52
 53
 
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
+(RU 2001 1439; FF 1999 8173).
 RS 312.0
-Nuovo testo giusta il n. 1 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
-minerali, in vigore dal 1° gen. 1997 (RS 641.61).
+Nuovo testo giusta il n. II 18 dell'all. 1 al Codice di diritto processuale penale svizzero del
+5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 
 19
 
@@ -1294,7 +1292,9 @@ minerali, in vigore dal 1° gen. 1997 (RS 641.61).
 
 Difesa economica
 
-Art. 5854
+cooperare tutti gli atti e le indicazioni, sempre che siano indispensabili all’esecuzione
+della presente legge.54
+Art. 5855
 
 Obbligo del segreto
 
@@ -1306,13 +1306,7 @@ Art. 59
 
 Modificazioni
 
-1. La legge del 1° ottobre 192555 sulle dogane è completata come segue:
-Art. 42 cpv. 3
-...
-2. La legge del 19 settembre 197856 sull’organizzazione dell’amministrazione è
-modificata come segue:
-Art. 58 cpv. 1 lett. C
-...
+…56
 Art. 60
 
 Abrogazioni
@@ -1336,7 +1330,6 @@ all’entrata in vigore di una legislazione speciale sulla protezione degli aver
 54
 55
 56
-
 57
 58
 59
@@ -1345,20 +1338,18 @@ all’entrata in vigore di una legislazione speciale sulla protezione degli aver
 
 20
 
+Nuovo testo giusta il n. 1 dell’all. 2 alla LF del 21 giu. 1996 sull’imposizione degli oli
+minerali, in vigore dal 1° gen. 1997 (RU 1996 3371; FF 1995 III 137).
 Nuovo testo giusta il n. I della LF del 24 mar. 2000, in vigore dal 1° lug. 2001
-(RU 2001 1439 1442; FF 1999 8173).
-RS 631.0. La modifica qui appresso é stata inserita nella L menzionata.
-[RU 1979 114, 1983 170, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530
-n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510, 1993 1770,
-1995 978 4362 art. 1, 1996 1486; RU 1983 931 art. 59 n. 2, 1995 4093 all. n. 2 5050
-all. n. 1, 1996 546 all. n. 1 1498 all. n. 1, 1997 2187 all. n. 2. RU 1997 2022]
+(RU 2001 1439; FF 1999 8173).
+Le modifiche possono essere consultate alla RU 1983 931.
 [RU 1956 89. RU 1983 949 art. 1, 1986 811 art. 1 cpv. 2]
 Vedi RS 531.02
 [RU 1981 1801]
 RS 531.54
 RS 531.55
 
-Approvvigionamento economico del Paese – LF
+Approvvigionamento economico del Paese. LF
 
 Art. 62
 
@@ -1376,8 +1367,8 @@ Art. 22 cpv. 2: 1° giugno 198663
 62
 63
 
-Art. 2 dell’O del 6 lug. 1983 (RS 531.02).
-Art. 1 cpv. 1 dell’O del 7 mag. 1986 (RS 531.03).
+Art. 2 dell’O del 6 lug. 1983 (RU 1083 949).
+Art. 1 cpv. 1 dell’O del 7 mag. 1986 (RU 1986 811).
 
 21
 

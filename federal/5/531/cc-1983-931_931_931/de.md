@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/931_931_931"
 title: "Bundesgesetz vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20070101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/931_931_931/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-931_931_931-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ Bundesgesetz
 
 531
 
-(Landesversorgungsgesetz [LVG])
-vom 8. Oktober 1982 (Stand am 13. Juni 2006)
+(Landesversorgungsgesetz, LVG)
+vom 8. Oktober 1982 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 31bis Absatz 3 Buchstabe e und 32 der Bundesverfassung1,2
@@ -61,7 +61,7 @@ AS 1983 931
 Art. 45, 46 Abs. 1, 102 und 147 der BV vom 18. April 1999 (SR 101).
 2
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 3
 BBl 1981 III 405
 
@@ -98,7 +98,7 @@ ergänzt. Wirtschaft und Gemeinwesen arbeiten zusammen.
 
 Verträge und andere Mittel fördern. Er sieht insbesondere vor, dass die Eigentümer
 über freiwillig angelegte Vorräte grundsätzlich verfügen und sie im Rahmen allfälliger Bewirtschaftungsvorschriften im eigenen Betrieb oder zur Belieferung der Kundschaft verwenden können.
-3 ...5
+3 …5
 4 Der Bundesrat sorgt für eine angemessene Information der Öffentlichkeit, insbe-
 
 sondere zur Förderung von Haushaltsvorräten und zur Verhinderung von Hamsterkäufen.
@@ -116,7 +116,7 @@ zu halten.
 2
 
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Aufgehoben durch Ziff. I des BG vom 24. März 2000 (AS 2001 1439; BBl 1999 9261).
 
 Landesversorgungsgesetz
@@ -186,9 +186,9 @@ Richtmengen. Er strebt eine Verteilung der Lager an, die dem Bedarf der verschie
 7
 
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 
 3
 
@@ -249,17 +249,17 @@ Beschaffung und Verwendung der Mittel abweichen.
 4
 
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 
 Landesversorgungsgesetz
 
@@ -324,9 +324,9 @@ Pflichtlager und allfällige Ersatzansprüche des Eigentümers unmittelbar auf d
 18
 
 Eingefügt durch Ziff. I des BG vom 16. Dez. 1994, in Kraft seit 1. Juli 1995
-(AS 1995 1794 1795; BBl 1994 IV 950).
+(AS 1995 1794; BBl 1994 IV 950).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 SR 220
 Heute: Art. 725a.
 SR 220
@@ -369,8 +369,8 @@ Art. 15
 
 Anfechtungsklagen
 
-Soweit die Forderungen des Bundes durch das Aussonderungs- und Pfandrecht nicht
-voll gedeckt werden, stehen Ansprüche auf Anfechtung von Verfügungen
+Soweit die Forderungen des Bundes durch das Aussonderungs- und Pfandrecht
+nicht voll gedeckt werden, stehen Ansprüche auf Anfechtung von Verfügungen
 (Art. 285 ff. des BG vom 11. April 188919 über Schuldbetreibung und Konkurs)
 ausschliesslich ihm zu. Diese Anfechtungsklage verjährt nach zehn Jahren.
 Art. 16
@@ -384,12 +384,6 @@ Einzelheiten und koordiniert diese mit den Kantonen für die direkten Steuern de
 Kantone.
 2 Pflichtlagerverträge unterliegen keinen Stempel- oder ähnlichen Abgaben.
 
-Art. 17
-
-Lagerraum
-
-Lassen sich Grundstücke zum Bau von Lagerraum oder Anlagen für Pflichtlagerwaren oder von benötigtem Lagerraum und Anlagen selbst nicht zu angemessenen
-Bedingungen und auf gütlichem Wege beschaffen, so steht dem Eidgenössischen
 19
 
 6
@@ -398,8 +392,14 @@ SR 281.1
 
 Landesversorgungsgesetz
 
+Art. 17
+
 531
 
+Lagerraum
+
+Lassen sich Grundstücke zum Bau von Lagerraum oder Anlagen für Pflichtlagerwaren oder von benötigtem Lagerraum und Anlagen selbst nicht zu angemessenen
+Bedingungen und auf gütlichem Wege beschaffen, so steht dem Eidgenössischen
 Volkswirtschaftsdepartement das Enteignungsrecht nach dem Enteignungsgesetz vom
 20. Juni 193020 zu.
 
@@ -511,7 +511,8 @@ i.
 zur Sicherstellung von Dienstleistungen, namentlich von Transporten, (wie
 Einführung der Pflicht zur Dienstleistung, Sicherung von Transportmitteln,
 Änderung oder Aufhebung von Vorschriften über Betriebs-, Transport-,
-Fahrplan- und Flugplanpflicht, Bewilligungspflicht für die Veräusserung oder die Stilllegung von Transportmitteln).
+Fahrplan- und Flugplanpflicht, Bewilligungspflicht für die Veräusserung
+oder die Stilllegung von Transportmitteln).
 
 2 Der Bundesrat regelt insbesondere die Verwendung der Pflichtlager.
 
@@ -575,7 +576,7 @@ bis zur Behebung schwerer Mangellagen für bestimmte lebenswichtige Güter Vorsc
 21
 
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 
 9
 
@@ -648,9 +649,9 @@ werden.
 10
 
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 
 Landesversorgungsgesetz
 
@@ -730,7 +731,7 @@ l.
 Dienstleistungen.
 
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 
 11
 
@@ -797,7 +798,7 @@ sind die bereits getroffenen Verwaltungsmassnahmen sowie die verhängten Konvent
 12
 
 Fassung des Satzes gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, in Kraft seit 1. Jan. 2007 (SR 173.32).
+17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 Landesversorgungsgesetz
 
@@ -856,15 +857,15 @@ Anfechtungsklagen (Art. 13–15).
 30
 
 Eingefügt durch Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Fassung gemäss Anhang Ziff. 24 des BG vom 4. Okt. 1991, in Kraft seit 1. Jan. 1994
 (AS 1992 288, 1993 877 Art. 2 Abs. 1; BBl 1991 II 465).
 Fassung gemäss Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Aufgehoben durch Anhang Ziff. 48 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 
 13
 
@@ -930,10 +931,10 @@ buches und des Militärstrafgesetzes35.
 14
 
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Heute: nach Art. 69.
 SR 311.0
 SR 321.0
@@ -994,9 +995,9 @@ Vorteil zu verschaffen, so ist die Strafe Gefängnis oder Busse.
 
 SR 313.0
 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 1018 1019; BBl 1991 II 969).
+(AS 1995 1018; BBl 1991 II 969).
 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 1018 1019; BBl 1991 II 969).
+(AS 1995 1018; BBl 1991 II 969).
 
 15
 
@@ -1060,28 +1061,27 @@ ken.40
 
 jähren in fünf Jahren, bei Ruhen oder Unterbrechung jedoch spätestens, wenn diese
 Frist um die Hälfte überschritten wird.
+
+39
+40
+
+16
+
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
+(AS 1995 1018; BBl 1991 II 969).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
+(AS 1995 1018; BBl 1991 II 969).
+
+Landesversorgungsgesetz
+
 Art. 49
+
+531
 
 Anwendbarkeit des Strafgesetzbuches und des
 Verwaltungsstrafrechts
 
 1 Es gelten die allgemeinen Bestimmungen des Strafgesetzbuches41.
-39
-40
-41
-
-16
-
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 1018 1019; BBl 1991 II 969).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. März 1995
-(AS 1995 1018 1019; BBl 1991 II 969).
-SR 311.0
-
-Landesversorgungsgesetz
-
-531
-
 2 Für Widerhandlungen im Geschäftsbetrieb gelten die Artikel 6 und 7 des Verwal-
 
 tungsstrafrechtsgesetzes vom 22. März 197442. Sie gelten auch für Betriebe und
@@ -1123,14 +1123,16 @@ der Geheimhaltung oder der zeitlichen Dringlichkeit erfordern.
 nach den Artikeln 23–25 und 28–29 getroffen worden sind. Die Bundesversammlung
 kann verlangen, dass die Massnahmen aufgehoben, geändert oder ergänzt werden.
 
+41
 42
 43
 44
 
+SR 311.0
 SR 313.0
 SR 631.0
 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 24. März 2000, in Kraft
-seit 1. Juli 2001 (AS 2001 1439 1442; BBl 1999 9261).
+seit 1. Juli 2001 (AS 2001 1439; BBl 1999 9261).
 
 17
 
@@ -1192,9 +1194,7 @@ Kantone
 1 Die Kantone erlassen die Vorschriften für den Vollzug der ihnen übertragenen
 
 Aufgaben und bestellen die erforderlichen Organe.
-2 Erlässt ein Kanton die notwendigen Ausführungsbestimmungen nicht rechtzeitig,
 
-so trifft der Bundesrat auf dem Verordnungswege die vorläufigen Anordnungen.
 45
 46
 47
@@ -1205,22 +1205,25 @@ so trifft der Bundesrat auf dem Verordnungswege die vorläufigen Anordnungen.
 18
 
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
+(AS 2001 1439; BBl 1999 9261).
 
 Landesversorgungsgesetz
 
 531
 
+2 Erlässt ein Kanton die notwendigen Ausführungsbestimmungen nicht rechtzeitig,
+
+so trifft der Bundesrat auf dem Verordnungswege die vorläufigen Anordnungen.
 3 Der Bundesrat beaufsichtigt den Vollzug durch die Kantone. Er handelt im Ein-
 
 zelfall anstelle eines säumigen Kantons auf dessen Kosten.
@@ -1244,14 +1247,14 @@ Auskunftspflicht
 
 nen der Wirtschaft alle für den Vollzug des Gesetzes erforderlichen Auskünfte erteilen, die notwendigen Unterlagen, insbesondere Bücher, Briefe und Rechnungen, zur
 Verfügung stellen und den Zugang zu den Räumlichkeiten gestatten.
-2 Artikel 79 des Bundesgesetzes vom 15. Juni 193451 über die Bundesstrafrechtspflege gilt sinngemäss.
+2 Artikel 169 der Strafprozessordnung vom 5. Oktober 200751 gilt sinngemäss.52
 3 Ungeachtet
 
 der Geheimhaltungspflicht stellt die Eidgenössische Zollverwaltung
 dem Bundesamt und den herangezogenen Organisationen der Wirtschaft Belege und
-Daten zur Verfügung, soweit dies für den Vollzug des Gesetzes unerlässlich ist.52
+Daten zur Verfügung, soweit dies für den Vollzug des Gesetzes unerlässlich ist.53
 
-Art. 5853
+Art. 5854
 
 Geheimhaltungspflicht
 
@@ -1262,21 +1265,22 @@ Art. 59
 
 Änderung bisherigen Rechts
 
-1. Das Zollgesetz vom 1. Oktober 192554 wird wie folgt geändert:
-Art. 42 Abs. 3
-...
+…55
 
 51
 52
 53
 54
+55
 
 SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 18 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 Fassung gemäss Anhang 2 des Mineralölsteuergesetzes vom 21. Juni 1996, in Kraft
-seit 1. Jan. 1997 (SR 641.61).
+seit 1. Jan. 1997 (AS 1996 3371; BBl 1995 III 137).
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Juli 2001
-(AS 2001 1439 1442; BBl 1999 9261).
-SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+(AS 2001 1439; BBl 1999 9261).
+Die Änderungen können unter AS 1983 931 konsultiert werden.
 
 19
 
@@ -1284,10 +1288,6 @@ SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
 Wirtschaftliche Verteidigung
 
-2. Das Verwaltungsorganisationsgesetz vom 19. September 197855 wird wie folgt
-geändert:
-Art. 58 Abs. 1 Bst. C
-...
 Art. 60
 
 Aufhebung bisherigen Rechts
@@ -1316,8 +1316,6 @@ Referendum und Inkrafttreten
 Datum des Inkrafttretens: 1. September 198361
 Art. 22 Abs. 2: 1. Juni 198662
 
-55
-
 56
 57
 58
@@ -1328,14 +1326,10 @@ Art. 22 Abs. 2: 1. Juni 198662
 
 20
 
-[AS 1979 114, 1983 170, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1
-1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288 Anhang Ziff. 2 510 581
-Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362 Art. 1 5050 Anhang
-Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1. AS 1997 2022 Art. 63]
 [AS 1956 85. AS 1983 949 Art. 1, 1986 811 Art. 1 Abs. 2]
 Siehe SR 531.02
-AS 1981 1801
+[AS 1981 1801]
 SR 531.54
 SR 531.55
-Art. 2 der V vom 6. Juli 1983 (SR 531.02).
-Art. 1 Abs. 1 der V vom 7. Mai 1986 (SR 531.03).
+Art. 2 der V vom 6. Juli 1983 (AS 1983 949).
+Art. 1 Abs. 1 der V vom 7. Mai 1986 (AS 1986 811).
