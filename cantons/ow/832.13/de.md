@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "832.13"
 title: "Spitalabkommen mit dem Kanton Luzern betreffend die Kostenregelung für Zentrumsleistungen im Kantonsspital Luzern samt Kinderspital"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/66162/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66163/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12837"
 format: "pdf"
 ---
@@ -41,6 +41,7 @@ Empfehlungen der SDK mit Ausnahme der Dauer der Kostengutsprache.
 Diese gilt generell für zehn Tage. Dauert ein Aufenthalt länger als zehn Tage
 und ist eine Rückverlegung nicht möglich, so ist ein Berichtsverfahren
 durchzuführen. Für die Rehabilitation gilt die Kostengutsprache für 30 Tage.
+
 2
 
 Bezüglich der Aufnahmepriorität sind Patientinnen und Patienten mit
@@ -66,7 +67,31 @@ je als ganzer Pflegetag.
 2
 
 Es werden folgende Tagespauschalen vereinbart:2
+2011
+Fr.
 
+1
+
+2
+
+ABl 2001, 1501; geändert durch Nachtrag vom 24. April 2002, vom Regierungsrat
+genehmigt am 4. Juni 2002, in Kraft seit 1. Januar 2003 (ABl 2002, 764), Nachtrag vom
+19. Mai/23. September 2003, vom Regierungsrat genehmigt am 9. Dezember 2003, in
+Kraft seit 1. Januar 2004 (ABl 2003, 1491), Nachtrag vom 25. November 2004, vom
+Regierungsrat genehmigt am 14. Dezember 2004, in Kraft seit 1. Januar 2005
+(ABl 2004, 1588), Nachtrag vom 15. November 2005, vom Regierungsrat genehmigt
+am 13. Dezember 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1563), Nachtrag vom
+20. September 2007, vom Regierungsrat genehmigt am 16. Oktober 2007, in Kraft seit
+1. Januar 2008 (ABl 2007, 1702), Nachtrag vom 8. Oktober 2008, vom Regierungsrat
+genehmigt am 4. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1845),
+Nachtrag vom 7. Dezember 2009, vom Regierungsrat genehmigt am 21. Dezember
+2009, in Kraft seit 1. Januar 2010 (ABl 2009, 2215), und Nachtrag vom 13. Dezember
+2010, vom Regierungsrat genehmigt am 13. Dezember 2010, in Kraft seit 1. Januar
+2011 (ABl 2010, 2450)
+Fassung von Abs. 2 gemäss Nachtrag vom 13. Dezember 2010
+
+Spitalabkommen mit dem Kt. Luzern betreffend die Kostenregelung
+für Zentrumsleistungen im Kantonsspital Luzern samt Kinderspital
 Augenklinik
 Chirurgische Klinik A & B
 Frauenklinik
@@ -78,23 +103,17 @@ Rehabilitations-Abteilung
 Orthopädische Klinik
 Urologische Klinik
 
-2010
-Fr.
-1 970.–
-1 296.–
-1 982.–
-1 772.–
-2 871.–
-1 420.–
-724.–
-1 093.–
-1 289.–
-1 425.–
-
-Spitalabkommen mit dem Kt. Luzern betreffend die Kostenregelung
-für Zentrumsleistungen im Kantonsspital Luzern samt Kinderspital
-
 832.13
+1 992.–
+1 310.–
+2 004.–
+1 791.–
+2 903.–
+1 436.–
+732.–
+1 105.–
+1 303.–
+1 441.–
 
 3
 
@@ -105,11 +124,14 @@ werden:
 Anhang 1,
 – Implantationsmaterial und Prothesen gemäss Anhang 1.
 Vom Gesamtbetrag wird der Anteil der Krankenversicherer abgezogen.
+
 4
+
 Die Tagespauschalen werden jährlich auf Grund der Ergebnisse der
 Kostenstellenrechnung, erstmals auf der Basis der Zahlen 2001 auf den
 1. Januar 2003 neu festgelegt. Die neuen Taxen werden den Kantonen
 jeweils spätestens bis Ende Mai des Berechnungsjahres mitgeteilt.
+
 5
 
 Die Tagespauschalen sind wie folgt berechnet:
@@ -120,6 +142,7 @@ zuzüglich geschätzte Teuerung im Berechnungsjahr,
 Teuerung,
 – plus Abgeltung für durchschnittlich schwierigere Fälle (Zentrumsversorgung): 20 Prozent auf Betriebskosten und Teuerung,
 – minus Standortvorteil: 15 Prozent auf Betriebskosten und Teuerung.
+
 6
 
 Das GSD Luzern stellt den Vertragspartnern die relevanten Daten der
@@ -148,14 +171,20 @@ Inkrafttreten/Vertragsdauer/Kündigung
 
 Diese Vereinbarung tritt auf den 1. Januar 2002 in Kraft und ist jeweils auf
 Jahresende kündbar.3
+
 2
 
 Wird die Vereinbarung nicht sechs Monate vor Jahresende gekündigt,
 verlängert sich die Vertragsdauer jeweils um ein weiteres Jahr.
+
 3
 
 Änderungen im gegenseitigen Einvernehmen können jederzeit ohne
 formelle Kündigung vereinbart werden.
+
+3
+
+Der Regierungsrat hat dem Spitalabkommen am 4. Dezember 2001 zugestimmt
 
 Spitalabkommen mit dem Kt. Luzern betreffend die Kostenregelung
 für Zentrumsleistungen im Kantonsspital Luzern samt Kinderspital
@@ -176,24 +205,6 @@ verrechenbaren Leistungen der TarMed-Taxpunktwert der Krankenversicherer für Lu
 Ab 1. Januar 2005 gilt für die zusätzlich verrechenbaren Leistungen der
 TarMed-Taxpunktwert der MTK.
 
-1
-
-2
-3
 4
 
-ABl 2001, 1501; geändert durch Nachtrag vom 24. April 2002, vom Regierungsrat
-genehmigt am 4. Juni 2002, in Kraft seit 1. Januar 2003 (ABl 2002, 764), Nachtrag vom
-19. Mai/23. September 2003, vom Regierungsrat genehmigt am 9. Dezember 2003, in
-Kraft seit 1. Januar 2004 (ABl 2003, 1491), Nachtrag vom 25. November 2004, vom
-Regierungsrat genehmigt am 14. Dezember 2004, in Kraft seit 1. Januar 2005
-(ABl 2004, 1588), Nachtrag vom 15. November 2005, vom Regierungsrat genehmigt
-am 13. Dezember 2005, in Kraft seit 1. Januar 2006 (ABl 2005, 1563), Nachtrag vom
-20. September 2007, vom Regierungsrat genehmigt am 16. Oktober 2007, in Kraft seit
-1. Januar 2008 (ABl 2007, 1702), Nachtrag vom 8. Oktober 2008, vom Regierungsrat
-genehmigt am 4. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1845), und
-Nachtrag vom 7. Dezember 2009, vom Regierungsrat genehmigt am 21. Dezember
-2009, in Kraft seit 1. Januar 2010 (ABl 2009, 2215)
-Fassung von Abs. 2 gemäss Nachtrag vom 7. Dezember 2009
-Der Regierungsrat hat dem Spitalabkommen am 4. Dezember 2001 zugestimmt
 Fassung gemäss Nachtrag vom 19. Mai/23. September 2003
