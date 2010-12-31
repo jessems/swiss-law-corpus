@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.211"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.211/versions/583/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.211/versions/1171/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1322"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Pflegeverordnung
 
 (PflV)
 
-Vom 14.11.2007 (Stand 01.01.2008)
+Vom 14.11.2007 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Die Heimleitung muss über eine abgeschlossene Ausbildung als Heimleiterin beziehungsweise Heimleiter oder eine vergleichbare Ausbildung sowie über Führungserfahrung und einen guten Leumund verfügen.
 
-<sup>2</sup> Die Pflegedienstleitung muss über eine abgeschlossene und durch das Schweizerische Rote Kreuz anerkannte Ausbildung in Gesundheits- und Krankenpflege sowie über Führungserfahrung und einen guten Leumund verfügen.
+<sup>2</sup> Die Pflegedienstleitung muss über eine abgeschlossene und vom Bundesamt für Berufsbildung und Technologie (BBT) beziehungsweise vom Schweizerischen Roten Kreuz anerkannte Diplom-Ausbildung in Pflege sowie über Führungserfahrung und einen guten Leumund verfügen. \*
 
 <sup>3</sup> Die Stellvertretung der Pflegedienstleitung muss über die in Absatz 2 genannte Ausbildung verfügen.
 
@@ -80,8 +80,14 @@ beschliesst:
 
 <sup>1</sup> Das Gesuch um Aufnahme auf die Pflegeheimliste ist, soweit möglich zusammen mit dem Gesuch gemäss § 3, schriftlich dem Departement Gesundheit und Soziales einzureichen und muss folgende Angaben und Unterlagen enthalten:
 
-- a) Angaben zur Bedarfssituation im Einzugsgebiet der stationären Pflegeeinrichtung,
-- b) Bezeichnung der Gemeinden, welche nach Auffassung der stationären Pflegeeinrichtung zu deren Einzugsgebiet gehören.
+- a) \* Stellungnahmen der Standortgemeinde und der zuständigen Regionalplanungsgruppe hinsichtlich der Bedarfssituation,
+- b) \* bei Neubau- oder Erweiterungsbauprojekten Angaben über den Zeitpunkt der voraussichtlichen Inbetriebnahme.
+
+<sup>2</sup> Das Departement Gesundheit und Soziales beurteilt den Bedarf auf einen Planungshorizont von in der Regel 10 Jahren. \*
+
+<sup>3</sup> Bei geplanten Erweiterungs- oder Neubauprojekten kann das Departement Gesundheit und Soziales einer Trägerschaft die Aufnahme auf der Pflegeheimliste mit einer gewissen Bettenzahl provisorisch zusichern. Die Trägerschaft hat das Departement Gesundheit und Soziales gemäss Vereinbarung über Projektstand und Projektverlauf schriftlich zu informieren. \*
+
+<sup>4</sup> Bestehen Anzeichen, dass das Projekt nicht oder nur mit erheblicher Verzögerung realisiert wird, oder unterbleibt die Information gemäss Absatz 3, trifft das Departement Gesundheit und Soziales die geeigneten Massnahmen. Insbesondere kann es auch die provisorische Zusicherung widerrufen. \*
 
 ###### § 6 Qualitätssicherung
 
@@ -155,6 +161,12 @@ beschliesst:
 
 <sup>4</sup> Für die unter § 20 Abs. 2 PflG fallenden Bauvorhaben gelten die Bestimmungen der Vollziehungsverordnung zum Gesetz über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 20. März 1972[^3].
 
+###### § 13a \* Übergangsrecht zur Änderung vom 17. November 2010
+
+<sup>1</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 17. November 2010 bewilligten Pflegedienstleitungen ist § 1 Abs. 2 nicht anwendbar. Bei einem späteren Wechsel der Pflegedienstleitung muss § 1 Abs. 2 jedoch vollständig erfüllt sein.
+
+<sup>2</sup> § 5 gilt für alle Gesuche, die nach dem Inkrafttreten der Änderung vom 17. November 2010 eingereicht werden.
+
 ###### § 14 Publikation und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2008 in Kraft.
@@ -178,12 +190,26 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 14.11.2007 | 01.01.2008 | Erlass | Erstfassung | 2007 S. 504 |
+| 17.11.2010 | 01.01.2011 | § 1 Abs. 2 | geändert | 2010/5-32 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. a) | geändert | 2010/5-32 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 1, lit. b) | geändert | 2010/5-32 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 2 | eingefügt | 2010/5-32 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 3 | eingefügt | 2010/5-32 |
+| 17.11.2010 | 01.01.2011 | § 5 Abs. 4 | eingefügt | 2010/5-32 |
+| 17.11.2010 | 01.01.2011 | § 13a | eingefügt | 2010/5-32 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 504 |
+| § 1 Abs. 2 | 17.11.2010 | 01.01.2011 | geändert | 2010/5-32 |
+| § 5 Abs. 1, lit. a) | 17.11.2010 | 01.01.2011 | geändert | 2010/5-32 |
+| § 5 Abs. 1, lit. b) | 17.11.2010 | 01.01.2011 | geändert | 2010/5-32 |
+| § 5 Abs. 2 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-32 |
+| § 5 Abs. 3 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-32 |
+| § 5 Abs. 4 | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-32 |
+| § 13a | 17.11.2010 | 01.01.2011 | eingefügt | 2010/5-32 |
 
 [^1]: SAR 301.200
 [^2]: SAR 831.300
