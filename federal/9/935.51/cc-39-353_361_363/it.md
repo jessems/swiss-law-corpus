@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/39/353_361_363"
 title: "Legge federale dell'8 giugno 1923 concernente le lotterie e le scommesse professionalmente organizzate"
 short: "LLS"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20080801-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/353_361_363/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-39-353_361_363-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e le scommesse professionalmente organizzate
 
 935.51
 
-dell’8 giugno 1923 (Stato 1° agosto 2008)
+dell’8 giugno 1923 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 in virtù degli articoli 35 capoverso 3, 34ter, 36 e 64bis della Costituzione federale1;
@@ -71,8 +71,7 @@ D. Operazioni
 proibite
 
 La proibizione delle lotterie s’estende tanto alla loro emissione quanto
-alla loro esecuzione. L’esecuzione comprende le operazioni per conseguire lo scopo della lotteria, come la pubblicazione di avvisi e
-annunci, la propaganda, l’emissione dei biglietti, l’esposizione in vendita, la senseria e la vendita dei biglietti, cedole e liste di estrazione, la
+alla loro esecuzione. L’esecuzione comprende le operazioni per conseguire lo scopo della lotteria, come la pubblicazione di avvisi e annunci, la propaganda, l’emissione dei biglietti, l’esposizione in vendita, la senseria e la vendita dei biglietti, cedole e liste di estrazione, la
 distribuzione dei premi, l’impiego del prodotto.
 
 II. Eccezioni alla proibizione
@@ -119,17 +118,10 @@ proporzionato all’ammontare dei biglietti da emettere.
 È lecito, specialmente, richiedere che determinate persone domiciliate
 nella Svizzera assumano la responsabilità della retta esecuzione della
 lotteria e che i premi siano depositati presso un’amministrazione pubblica.
-Art. 8
-4. Durata della
-esecuzione
 
 3
 
 2
-
-1 La lotteria dev’essere condotta a termine entro due anni e, se viene
-
-estratta per serie successive, entro tre anni al più. L’autorità compe-
 
 Nel testo francese questo art. non è suddiviso in capoversi.
 
@@ -137,7 +129,13 @@ Lotterie e scommesse professionalmente organizzate. LF
 
 935.51
 
-tente a dare l’autorizzazione (che più innanzi sarà detta «l’autorità»
+Art. 8
+4. Durata della
+esecuzione
+
+1 La lotteria dev’essere condotta a termine entro due anni e, se viene
+
+estratta per serie successive, entro tre anni al più. L’autorità competente a dare l’autorizzazione (che più innanzi sarà detta «l’autorità»
 senz’altro) stabilisce entro questi limiti il termine per l’esecuzione di
 ogni singola lotteria.
 2 Per giustificati motivi, l’autorità può consentire, a domanda del titolare dell’autorizzazione, una proroga del termine non maggiore di un
@@ -194,7 +192,6 @@ secondo il piano prestabilito, risulti inattuabile per altre ragioni,
 l’autorità deve prendere i provvedimenti necessari. Qualora il titolare
 intenda rinunziare all’esecuzione della lotteria come è prevista dal
 piano, deve darne avviso in tempo utile.
-
 3
 
 935.51
@@ -240,7 +237,7 @@ pubblica
 I Cantoni sono autorizzati a sottoporre le lotterie di utilità pubblica o di
 beneficenza a maggiori restrizioni o a proibirle affatto.
 
-2. ...
+2. …
 Art. 17 a 264
 Art. 275
 Art. 28 a 326
@@ -252,11 +249,11 @@ Art. 28 a 326
 4
 
 Abrogati dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Abrogato dal n. 132 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Abrogati dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 Lotterie e scommesse professionalmente organizzate. LF
 
@@ -293,8 +290,8 @@ C. Provvedimenti circa il traffico postale
 Art. 35
 A. Lotterie
 I. Invio di
-biglietti, titoli
-a premi, ecc.
+biglietti, titoli a
+premi, ecc.
 
 1 Gli invii aperti d’annunci, di biglietti di lotteria, di titoli a premi,
 
@@ -314,7 +311,8 @@ periodici
 I giornali e i periodici che servono essenzialmente alla diffusione di
 annunci di lotterie che non siano prestiti a premi, sono esclusi dal trasporto per posta e ritornati allo speditore con l’indicazione del motivo.
 
-Nuova denominazione giusta il n. 1 dell’all. alla L del 21 giu. 1991 sulle telecomunicazioni [RU 1992 581]. Ora: La Posta.
+Nuova denominazione giusta il n. 1 dell’all. alla L del 21 giu. 1991 sulle
+telecomunicazioni (RU 1992 581; FF 1988 I 1077). Ora: La Posta.
 
 5
 
@@ -344,7 +342,7 @@ multa fino a diecimila franchi. Le due pene possono essere cumulate.
 2 L’acquisto dei biglietti non è punito.
 
 Art. 399
-2. ...
+2. …
 
 Art. 4010
 3. Commercio
@@ -356,18 +354,17 @@ Art. 41
 4. Altre
 contravvenzioni
 
-1 ... 11
+1 …11
 chiunque contravviene alle disposizioni delle leggi, ordinanze o decisioni concernenti l’emissione e l’esecuzione di lotterie,
-... 12
+…12
 
 è punito con la multa fino a mille franchi.
-2 ... 13
+2 …13
 
 8
 
 9
 10
-
 11
 12
 13
@@ -375,19 +372,18 @@ chiunque contravviene alle disposizioni delle leggi, ordinanze o decisioni conce
 6
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 Abrogato dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Nuovo testo giusta il n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento
-formale del diritto federale, in vigore dal dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007
-5575).
+formale del diritto federale, in vigore dal dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Per. abrogato dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Per. abrogato dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale
-del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Abrogato dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 Lotterie e scommesse professionalmente organizzate. LF
 
@@ -437,24 +433,21 @@ Art. 47
 B. Procedura
 I. Giurisdizione
 
-Spetta ai Cantoni di perseguire e di giudicare le trasgressioni alla presente legge.
-Art. 4815
-
-II. ...
-
 14
-15
+
+Spetta ai Cantoni di perseguire e di giudicare le trasgressioni alla presente legge.
 
 Abrogato dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-Abrogato dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 7
 
 935.51
 
 Industria
+
+Art. 4815
+II. …
 
 Art. 49
 III. Foro per
@@ -466,65 +459,55 @@ competenti sono le autorità del luogo, in cui è stata prima aperta
 l’istruzione.
 Art. 50 e 5116
 
-IV. e V ...
+IV. e V …
 
-Art. 52
-VI. Ricorso in
-cassazione
+Art. 5217
+VI. Comunicazione al pubblico
+ministero della
+Confederazione
 
-1 I Governi cantonali comunicano immediatamente al Dipartimento
-
-federale di giustizia e polizia una copia integrale di tutte le sentenze,
-nonché delle ordinanze delle autorità di rinvio pronunciate sul loro
-territorio in applicazione della presente legge.
-2 In conformità degli articoli 160 e seguenti della legge federale del
-
-22 marzo 189317 sull’organizzazione giudiziaria federale, il Dipartimento federale di giustizia e polizia può ricorrere in cassazione18 presso il Tribunale federale contro i giudizi di merito pronunciati dai tribunali cantonali in applicazione della presente legge, nonché contro le
-ordinanze delle autorità cantonali di rinvio.
+Le autorità penali cantonali trasmettono immediatamente e gratuitamente al pubblico ministero della Confederazione una copia delle sentenze e decisioni penali pronunciate in applicazione della presente
+legge.
 
 E. Disposizioni transitorie e finali
-Art. 5319
+Art. 5318
+A. …
 
-A. ...
-
-Art. 5420
+Art. 5419
 Art. 55
 B. Disposizioni
 finali
 I. Entrata
 in vigore
 
-16
-17
-
-18
-19
-20
-
-8
-
 1 Il Consiglio federale fissa il giorno in cui entrerà in vigore la presente
 
 legge.
+2 Saranno abrogate a contare da quel giorno le prescrizioni federali e
 
+cantonali ad essa contrarie.
+15
+16
+17
+18
+19
+
+8
+
+Abrogato dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 Abrogati dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-[RU 28 127 393, 37 802, 43 453 art. 80 cpv. 2, 44 749; CS 1 148 art. 16 lett. c e in fine,
-disp. fin. mod. 20 giu. 1947, 3 286 art. 342 cpv. 2 n. 4. CS 3 499 art. 169]. Alle disp. cit.
-corrispondono ora gli art. 268 e segg. PP (RS 312.0).
-Ora: il procuratore generale della Confederazione può ricorrere per cassazione
-(art. 268 e segg. PP – RS 312.0).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Nuovo testo giusta il n. II 31 dell’all. 1 al Codice di procedura penale del 5 ott. 2007, in
+vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 Disp. trans. priva d’oggetto.
 Abrogato dal n. II 54 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 
 Lotterie e scommesse professionalmente organizzate. LF
 
 935.51
 
-2 Saranno abrogate a contare da quel giorno le prescrizioni federali e
-
-cantonali ad essa contrarie.
 Art. 56
 II. Esecuzione
 
@@ -534,11 +517,11 @@ sarie per l’esecuzione della presente legge.
 2 Mediante ordinanza, esso può sottoporre delle imprese analoghe alle
 
 lotterie alle disposizioni della presente legge.
-Data dell’entrata in vigore: 1° luglio 192421
+Data dell’entrata in vigore: 1° luglio 192420
 
-21
+20
 
-DCF del 30 ott. 1923 (RU 39 376).
+DCF del 30 ott. 1923.
 
 9
 
