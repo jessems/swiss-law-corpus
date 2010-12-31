@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.03"
 title: "Contrat-type de travail pour les travailleurs de l ​ économie domestique à temps complet et à temps partiel"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/177789/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
@@ -701,6 +701,10 @@ CT de travail pour les travailleurs de l’économie domestique à temps complet
 01.01.2008
 01.01.2010
 
+01.01.2011
+
+01.01.2011
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 16/1g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -711,3 +715,4 @@ Modifications :
 4. n.t. : 18/1, 18/2, 18/4, note
 5. n. : 20/4;
 n.t. : 1/1, 12/1, 18/1, 18/2, 20/2, 20/3
+6. n.t. : rectification selon 7C/1, B 2 05 (35)
