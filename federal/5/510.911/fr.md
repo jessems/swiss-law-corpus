@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Ordonnance du 16 décembre 2009 sur les systèmes d'information de l'armée et du DDPS (OSIAr)"
 short: "OSIAr"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ sur les systèmes d’information de l’armée
 
 510.911
 
-(OSIA)
-du 16 décembre 2009 (Etat le 1er janvier 2010)
+(OSIAr)1
+du 16 décembre 2009 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 186 de la loi fédérale du 3 octobre 2008 sur les systèmes d’information
-de l’armée (LSIA)1,
+de l’armée (LSIA)2,
 arrête:
 
 Chapitre 1
@@ -64,6 +64,9 @@ aux systèmes d’information et aux moyens de surveillance réglementés unique
 
 RO 2009 6667
 1
+Le sigle de l’acte a été adapté en application de l’art. 12, al. 2, de la LF du 18 juin 2004
+sur les publications officielles (RS 170.512).
+2
 RS 510.91
 
 1
@@ -126,36 +129,37 @@ gratuitement ces données à l’Etat-major de conduite de l’armée.
 
 autorités responsables du contrôle des habitants ou des registres officiels
 cantonaux de personnes communiquent au commandant d’arrondissement concerné,
-à l’attention de l’Etat-major de conduite de l’armée, à propos des conscrits ou des
-personnes soumises à l’obligation de communiquer aux termes de l’art. 27 de la loi
-fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)2:
-
-2
-
-2
-
-a.
-
-à la fin de l’année, le nom des citoyens suisses qui ont atteint l’âge de 17 ans
-au cours de l’année;
-
+à l’attention de l’Etat-major de conduite de l’armée, en ce qui concerne les conscrits
+selon les art. 11 et 27 de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire (LAAM)3:4
+a. 5 à la fin de l’année, les citoyens suisses qui ont atteint l’âge de 17 ans au
+cours de l’année, en indiquant leur nom, prénom, domicile et numéro
+d’assuré AVS.
 b.
+
+3
+4
+5
+
+2
 
 le dépôt ou le retrait des papiers;
 
-c.
-
-les changements de domicile à l’intérieur de la commune;
-
-d.
-
-l’acquisition de la nationalité suisse par les hommes en âge d’effectuer leur
-service militaire;
-
 RS 510.10
+Nouvelle teneur selon le ch. I 5 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
+Nouvelle teneur selon le ch. I 5 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
 
 Ordonnance sur les systèmes d’information de l’armée
 
+c.
+
+510.911
+
+les changements de domicile à l’intérieur de la commune;
+
+d. 6 l’acquisition de la nationalité suisse par les hommes en âge d’être soumis à
+l’obligation d’accomplir un service militaire;
 e.
 
 les changements de nom;
@@ -164,16 +168,13 @@ f.
 
 les changements de nationalité;
 
-510.911
-
 g.
 
 les décès;
 
 h.
 
-le nom des sous-officiers, officiers et officiers spécialistes qui sont placés
-sous tutelle.
+... 7
 
 4 Les représentations suisses à l’étranger communiquent à l’Etat-major de conduite
 
@@ -226,9 +227,21 @@ les peines disciplinaires infligées par la justice militaire.
 de l’armée, à propos des conscrits et des personnes astreintes au service militaire:
 a.
 
+6
+7
+
 les condamnations exécutoires à des peines privatives de liberté, à des peines
 pécuniaires ou à un travail d’intérêt général pour un crime ou un délit ainsi
 que les mesures privatives de liberté;
+Nouvelle teneur selon le ch. I 5 de l'O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5971).
+Abrogée par le ch. I 5 de l'O du 3 déc. 2010, avec effet au 1er janv. 2011 (RO 2010 5971).
+
+3
+
+510.911
+
+Organisation et administration
 
 b.
 
@@ -238,12 +251,6 @@ c.
 
 l’annulation d’une mesure privative de liberté, son remplacement par une
 mesure similaire et l’exécution d’une peine résiduelle.
-
-3
-
-510.911
-
-Organisation et administration
 
 9 Les institutions chargées de faire exécuter des peines ou des mesures privatives de
 
@@ -384,7 +391,7 @@ But et organe responsable
 
 1 Le Système d’information sur les contacts avec l’étranger (openIBV) sert à la
 
-gestion de la procédure d’autorisation de tous les contacts avec l’étranger des personnes visées à l’art. 1, al. 2, de l’ordonnance du 24 juin 2009 concernant les relations militaires internationales3 et à l’évaluation de ces contacts et des rapports de
+gestion de la procédure d’autorisation de tous les contacts avec l’étranger des personnes visées à l’art. 1, al. 2, de l’ordonnance du 24 juin 2009 concernant les relations militaires internationales8 et à l’évaluation de ces contacts et des rapports de
 voyage.
 2 L’Etat-major de l’armée exploite l’openIBV.
 
@@ -432,7 +439,7 @@ Données
 
 La liste des données personnelles contenues dans le SIDH figure à l’annexe 11.
 
-3
+8
 
 6
 
@@ -1170,7 +1177,7 @@ et la date de l’examen
 d’obtention ou de détention d’un permis de conduire militaire
 52. Désignation particulière des militaires accomplissant un service de promotion de la paix
 53. Appartenance à la catégorie des militaires non incorporés dans des formations selon l’art. 3 de l’ordonnance du 26 novembre 2003 sur l’organisation
-de l’armée4
+de l’armée9
 54. Etat de l’accomplissement des tirs obligatoires hors du service
 55. Convocation devant une commission de visite sanitaire
 56. Décisions des commissions de visite sanitaire quant à l’aptitude après le recrutement
@@ -1193,7 +1200,7 @@ et du motif du non-accomplissement
 67. Services dans le détail, avec les indications sur: date, école, stage de formation, cours ou exercice, nature du service, nombre de jours accomplis et
 nombre de jours imputables, motif des jours non imputables, rattrapage, service accompli par anticipation ou service volontaire
 
-4
+9
 
 RS 513.11
 
@@ -1218,7 +1225,7 @@ d’ensemble des cours et liste d’attente
 carrière et profils d’exigences
 Statut au regard de la loi fédérale sur l’armée et l’administration militaire
 73. Exemption du service militaire conformément aux art. 4, 18, et 49, al. 2,
-LAAM5, avec l’indication du numéro du demandeur pour l’art. 18 LAAM
+LAAM10, avec l’indication du numéro du demandeur pour l’art. 18 LAAM
 74. Attribution aux doubles nationaux non incorporés selon l’art. 5 LAAM
 75. Attribution et affectation de personnes à l’armée conformément à l’art. 6
 LAAM
@@ -1237,10 +1244,10 @@ LAAM
 LAAM, avec l’indication de la date de la décision, du numéro du demandeur
 et de la tâche indispensable
 85. Admission au service civil conformément à l’art. 10 de la loi fédérale du
-6 octobre 1995 sur le service civil6
+6 octobre 1995 sur le service civil11
 
-5
-6
+10
+11
 
 20
 
@@ -1255,7 +1262,7 @@ Ordonnance sur les systèmes d’information de l’armée
 exemption du service militaire
 87. Réadmission au service militaire
 88. Statut de personnel militaire ou de juge/de juge suppléant conformément à la
-procédure pénale militaire du 23 mars 19797
+procédure pénale militaire du 23 mars 197912
 89. Date de la justification ou de la modification du statut
 Peines, peines accessoires et mesures pénales
 90. Peines disciplinaires exécutoires pour des fautes disciplinaires commises en
@@ -1264,12 +1271,12 @@ dehors du temps de service, avec la nature et le motif de la peine disciplinaire
 92. Condamnations définitives avec la sanction, la loi enfreinte, la nature de la
 peine, la quotité de la peine, le type d’exécution et le canton chargé de
 l’exécution
-93. Exclusion de l’armée en vertu du code pénal militaire8
+93. Exclusion de l’armée en vertu du code pénal militaire13
 94. Dégradation
 95. Début de l’exécution de la peine et libération de l’exécution de la peine
 96. Date du jugement
 97. Interdiction de convocation conformément aux art. 22 ou 66, al. 2, de
-l’ordonnance du 19 novembre 2003 concernant les obligations militaires9
+l’ordonnance du 19 novembre 2003 concernant les obligations militaires14
 Données recueillies avec l’approbation de la personne concernée
 98. Connaissances civiles particulières (langues, formation spécialisée, etc.)
 99. Numéros de téléphone et de télécopie
@@ -1279,9 +1286,9 @@ Données recueillies avec l’approbation de la personne concernée
 103. Blocage de la transmission de données conformément à l’art. 147, al. 4,
 LAAM
 
-7
-8
-9
+12
+13
+14
 
 RS 322.1
 RS 321.0
@@ -1606,7 +1613,7 @@ Adresse et commune de domicile
 15. Résultats des examens d’aptitude pour servir au DRA, avec la date
 16. Données relatives à l’exécution et au résultat des contrôles de sécurité relatifs aux personnes
 17. Données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel
-de la Confédération10
+de la Confédération15
 En complément en cas d’engagement au DRA 10:
 18. Indications sur les rapports de travail, notamment sur le contrat de travail
 19. Lieu de travail
@@ -1617,7 +1624,7 @@ missions
 22. Données relatives aux formations et aux brevets obtenus au DRA, avec la
 date d’obtention, le résultat et la date d’expiration
 23. Données destinées au service des militaires décédés ou disparus
-10
+15
 
 28
 
@@ -1789,12 +1796,12 @@ descriptif du poste ou les décisions reposant sur une évaluation
 11. Données relatives à l’exécution et au résultat du contrôle de sécurité relatif
 aux personnes
 12. Données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel
-de la Confédération11
+de la Confédération16
 13. Données communiquées volontairement par la personne concernée
 14. Données destinées au service des militaires décédés ou disparus
 15. Confession
 
-11
+16
 
 32
 
@@ -2000,7 +2007,7 @@ Annexe 14
 
 Données du SIC SSC
 
-12
+17
 
 1.
 
@@ -2021,7 +2028,7 @@ a. données sur la fonction et l’instruction civiles ou militaires;
 b. données sur l’engagement dans l’armée et dans la protection civile;
 c. données sur le statut militaire et sur l’admission au service civil;
 d. données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions
-médicales12 qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services
+médicales17 qui sont indispensables pour assurer l’exploitation médicale et technique des installations sanitaires et vétérinaires, des services
 de sauvetage et des centres de transfusion sanguine de la santé publique;
 e. données communiquées volontairement par la personne concernée.
 
@@ -2829,14 +2836,14 @@ Lieu de naissance
 14. Fonction
 15. Données collectées pour le contrôle de sécurité relatif aux personnes au sens
 de l’art. 20 de la loi fédérale du 21 mars 1997 instituant des mesures visant
-au maintien de la sûreté intérieure13
+au maintien de la sûreté intérieure18
 16. Analyse des risques
 17. Résultat du contrôle
 18. Contrôle des affaires
 19. Mandant et son adresse
 20. Projet
 
-13
+18
 
 54
 
@@ -3190,93 +3197,10 @@ Annexe 36
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
+...19
 
-1. Ordonnance du 8 décembre 1997 réglant l’engagement de moyens
-militaires dans le cadre d’activités civiles et d’activités hors du service14
-Art. 16
-...
-
-2. Ordonnance du 29 novembre 1995 sur l’administration de l’armée15
-Art. 168a à 168d
-Abrogés
-Annexes 2 et 3
-Abrogées
-
-3. Ordonnance du 10 avril 2002 sur le recrutement16
-Chap. 5 (art. 27 et 27a)
-Abrogé
-
-4. Ordonnance du 24 novembre 2004 concernant l’appréciation
-médicale de l’aptitude au service et de l’aptitude à faire service17
-Titre précédant l’art. 10
-...
-
-14
-15
-16
-17
+19
 
 62
 
-RS 513.74. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 510.301
-RS 511.11
-RS 511.12. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Ordonnance sur les systèmes d’information de l’armée
-
-510.911
-
-Art. 12 et 13
-Abrogés
-Annexe 2
-Abrogée
-
-5. Ordonnance du 10 décembre 2004 sur les contrôles militaires18
-Titre précédant l’art. 22
-...
-Section 1 (art. 22 à 26)
-Abrogée
-Section 2 (art. 27 à 31)
-Abrogée
-Section 3 (art. 32 et 33)
-Abrogée
-Titre précédant l’art. 34
-Abrogé
-
-6. Ordonnance du 29 mars 1995 concernant le Service
-psycho-pédagogique de l’armée19
-Art. 6, al. 3 à 5
-Abrogés
-
-18
-19
-
-RS 511.22. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 517.41
-
-63
-
-510.911
-
-Organisation et administration
-
-7. Ordonnance du 5 décembre 2003 sur la protection civile20
-Titre précédant l’art. 40a
-...
-Art. 40a à 40e
-...
-Titre précédant l’art. 40f
-...
-Art. 40f à 40g
-...
-Titre précédant l’art. 41
-...
-Annexe
-...
-
-20
-
-64
-
-RS 520.11. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+Les modifications peuvent être consultées au RO 2009 6667.
