@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/26137/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/26140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5725"
 format: "pdf"
 ---
@@ -35,12 +35,11 @@ Droit complémentaire
 1 Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la
 
 loi fédérale sur les étrangers et de ses ordonnances d’exécution.
-Il détermine le lieu et le régime de détention pour l’exécution des
-mesures de contrainte ; les conventions intercantonales à ce sujet sont
-réservées.
+2 Il détermine le lieu et le régime de détention pour l’exécution des mesures
+
+de contrainte ; les conventions intercantonales à ce sujet sont réservées.
 3 Il fixe le tarif des taxes et émoluments cantonaux.
 4 Il peut créer un bureau cantonal d’aide au retour et à la réintégration.
-2
 
 Art. 3
 
@@ -50,16 +49,14 @@ Autorités compétentes
 
 étrangère 1) (ci-après : la Direction) dispose, pour l’accomplissement de ses
 tâches, d’un service spécialisé 2 (ci-après : le Service).
+2 Le Service exerce, sous l’autorité de la Direction, toutes les compétences
+prévues par la législation fédérale en la matière.
 
 1
 
-Etrangers – L
-
 114.22.1
 
-2 Le Service exerce, sous l’autorité de la Direction, toutes les compétences
-
-prévues par la législation fédérale en la matière.
+Etrangers – L
 
 3 Sont réservées les tâches et compétences spéciales attribuées à d’autres
 
@@ -72,9 +69,8 @@ Art. 4
 
 Mesures de contrainte
 a) Autorité compétente
-1 Dans le domaine des mesures de contrainte, le président ou la présidente
-de la Cour du Tribunal cantonal en charge du droit des étrangers, ou son
-remplaçant ou sa remplaçante, est compétent-e pour :
+1 Dans le domaine des mesures de contrainte, le Tribunal des mesures de
+contrainte est compétent pour :
 a) examiner la légalité et l’adéquation de la détention ;
 b) examiner, a posteriori, la légalité de la rétention ;
 c) consentir à la prolongation de la détention en vue du renvoi ou de
@@ -83,9 +79,8 @@ d) traiter les demandes de levée de détention ;
 e) traiter les recours dirigés contre l’interdiction de quitter un territoire
 assigné et l’interdiction de pénétrer dans une région déterminée ;
 f) ordonner la perquisition d’un appartement ou d’autres locaux.
-2 La décision du président ou de la présidente de la Cour du Tribunal
-cantonal en charge du droit des étrangers, ou de son remplaçant ou de sa
-remplaçante, n’est pas susceptible de recours sur le plan cantonal.
+2 La décision du Tribunal des mesures de contrainte n’est pas susceptible de
+recours sur le plan cantonal.
 Art. 5
 b) Droit applicable
 Sous réserve du droit fédéral, les règles du code de procédure et de
@@ -98,10 +93,13 @@ ne s’est pas constitué de défenseur-e.
 1
 
 Art. 6
+
 c) Droits des personnes détenues
+
 Les droits des personnes détenues en application des mesures de contrainte
 en matière de droit des étrangers ne sont limités que dans la mesure exigée
 par le but de la détention et la bonne marche de l’établissement.
+
 2
 
 114.22.1
@@ -118,11 +116,15 @@ administrative, sous réserve de l'article 4 al. 2.
 2 Toutefois, les décisions prises par le Service sont sujettes à recours
 directement auprès du Tribunal cantonal.
 Art. 8
+
 b) Infractions pénales
-La poursuite et le jugement des infractions pénales prévues par le droit
-fédéral ont lieu conformément au code de procédure pénale.
+
+La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice.
 Art. 9
+
 Abrogation
+
 La loi du 17 novembre 1933 d’application de la loi fédérale du 26 mars
 1931 sur le séjour et l’établissement des étrangers (RSF 114.22.1) est
 abrogée.
