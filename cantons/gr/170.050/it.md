@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.050"
 title: "Gesetz über die Staatshaftung"
 lang: "it"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/50297/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50309/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9506"
 format: "pdf"
 ---
@@ -12,273 +12,280 @@ format: "pdf"
 170.050
 
 Legge sulla responsabilità dello Stato (LRS)
-del 5 dicembre 2006
+del 5 dicembre 2006 (stato 1 gennaio 2011)
+
 Il Gran Consiglio del Cantone dei Grigioni 1),
-visti gli art. 26 e 31 della Costituzione cantonale 2);
-visto il messaggio del Governo del 22 agosto 2006 3),
+visti gli art. 26 e 31 della Costituzione cantonale2);
+visto il messaggio del Governo del 22 agosto 20063),
 decide:
 
-I.
-
-Disposizioni generali
-
+1. Disposizioni generali
 Art. 1
+Campo d'applicazione
 1
-Campo
 Sono soggetti alla presente legge:
-d'applicazione
-a) il Cantone, i distretti, i circoli e i comuni, nonché gli altri enti di diritto pubblico e i loro istituti autonomi (enti pubblici);
-b) gli organi di questi enti pubblici;
-c) le persone al servizio di questi enti pubblici nell'esercizio delle attività di servizio.
+a)
+il Cantone, i distretti, i circoli e i comuni, nonché gli altri enti di diritto pubbli co e i loro istituti autonomi (enti pubblici);
+b)
+gli organi di questi enti pubblici;
+c)
+le persone al servizio di questi enti pubblici nell'esercizio delle attività di servizio.
 2
-Sono fatte salve le disposizioni in materia di responsabilità civile del Codice delle obbligazioni per attività professionali, nonché le disposizioni
-speciali in materia di responsabilità civile di altre leggi.
+Sono fatte salve le disposizioni in materia di responsabilità civile del Codice delle
+obbligazioni per attività professionali, nonché le disposizioni speciali in materia di
+responsabilità civile di altre leggi.
 3
-Per quanto la presente legge non contenga alcuna norma, si applicano le
-disposizioni della sezione del Codice delle obbligazioni sulle obbligazioni
-derivanti da atti illeciti (art. 41 e segg.) 4).
-Art. 2
-1
-Sono considerati organi (art. 1 cpv. 1 lett. b) le autorità di questi enti Concetti
-pubblici e i tribunali.
-2
-Sono considerate persone al servizio di questi enti pubblici (art. 1 cpv. 1
-lett. c):
-a) tutte le persone che si trovano in un rapporto di lavoro con essi;
-b) le persone alle quali questi hanno delegato l'adempimento di compiti.
+In caso di istanze d'indennizzo di procedura penale nei confronti del Cantone, le disposizioni sulla responsabilità dello Stato si applicano unicamente se l'istanza non è
+stata giudicata nella procedura penale. *
+4
+Per quanto la presente legge non contenga alcuna norma, si applicano le disposizioni della sezione del Codice delle obbligazioni sulle obbligazioni derivanti da atti illeciti (art. 41 e segg.)4). *
 
-1) PGC 2006/2007, 665
-2) CSC 110.100
-3) Pagina 1347
-4) RS 220
+1)
+2)
+3)
+4)
 
-1.7.2008
+PGC 2006/2007, 665
+CSC 110.100
+Pagina 1347
+RS 220
+
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 170.050
-
-Legge sulla responsabilità dello Stato (LRS)
-
-II.
-Danni illeciti
-
-Danni leciti
-
-Riparazione
-morale
-
-Competenza e
-procedura
-
-Riduzione ed
-esclusione del
-diritto
-
-Responsabilità dell'ente pubblico
-
-Art. 3
-Gli enti pubblici rispondono per danni causati illecitamente a terzi da
-parte dei loro organi e delle persone al loro servizio nell'esercizio delle
-attività di servizio.
-Art. 4
+Art. 2
+Concetti
 1
-Gli enti pubblici rispondono per danni causati lecitamente, se a singole o
-poche persone viene causato un danno eccessivamente grave e non si può
-pretendere che il danneggiato si assuma il danno.
+Sono considerati organi (art. 1 cpv. 1 lett. b) le autorità di questi enti pubblici e i
+tribunali.
+2
+Sono considerate persone al servizio di questi enti pubblici (art. 1 cpv. 1 lett. c):
+a)
+tutte le persone che si trovano in un rapporto di lavoro con essi;
+b)
+le persone alle quali questi hanno delegato l'adempimento di compiti.
+
+2. Responsabilità dell'ente pubblico
+Art. 3
+Danni illeciti
+1
+Gli enti pubblici rispondono per danni causati illecitamente a terzi da parte dei loro
+organi e delle persone al loro servizio nell'esercizio delle attività di servizio.
+Art. 4
+Danni leciti
+1
+Gli enti pubblici rispondono per danni causati lecitamente, se a singole o poche
+persone viene causato un danno eccessivamente grave e non si può pretendere che il
+danneggiato si assuma il danno.
 2
 La responsabilità degli enti pubblici per atti leciti viene meno segnatamente se:
-a) gli enti pubblici hanno agito a fini professionali;
-b) il danneggiato ha provocato il danno con il proprio agire.
+a)
+gli enti pubblici hanno agito a fini professionali;
+b)
+il danneggiato ha provocato il danno con il proprio agire.
 3
-Laddove esistono regolamentazioni di leggi speciali, queste hanno la
-precedenza.
+Laddove esistono regolamentazioni di leggi speciali, queste hanno la precedenza.
 Art. 5
-Gli enti pubblici sono tenuti ad assumersi anche prestazioni a titolo di riparazione morale, se sono soddisfatti i relativi presupposti (art. 49 CO) 1).
+Riparazione morale
+1
+Gli enti pubblici sono tenuti ad assumersi anche prestazioni a titolo di riparazione
+morale, se sono soddisfatti i relativi presupposti (art. 49 CO)2).
 Art. 6
-Il Tribunale amministrativo giudica nella procedura d'azione i diritti risultanti dalla presente legge.
-2
-Le parti sono tenute ad esporre al Tribunale la fattispecie della vertenza.
-Il Tribunale pone alla base della sua procedura soltanto dati di fatto fatti
-valere tempestivamente.
+Competenza e procedura
 1
-
+Il Tribunale amministrativo giudica nella procedura d'azione i diritti risultanti dalla
+presente legge.
+2
+Le parti sono tenute ad esporre al Tribunale la fattispecie della vertenza. Il Tribuna le pone alla base della sua procedura soltanto dati di fatto fatti valere tempestiva mente.
 Art. 7
+Riduzione ed esclusione del diritto
 1
-Quando il danneggiato ha tralasciato di avvalersi dei rimedi giuridici o di
-altri ausili giuridici che avrebbero potuto evitare, ridurre o riparare il
-danno, il Tribunale decide secondo il suo libero apprezzamento se si
-debba proteggere l'azione e in quale misura.
-2
-Se una disposizione, una decisione o una sentenza vengono modificate
-nella procedura d'impugnazione o nella procedura di vigilanza, l'ente pubblico risponde soltanto in caso d'intenzionalità o di negligenza grave
-dell'istanza inferiore.
-3
-Per danni sorti in seguito ad un'informazione sbagliata gli enti pubblici
-rispondono soltanto in caso d'intenzionalità e di negligenza grave.
-
-1) RS 220
+Quando il danneggiato ha tralasciato di avvalersi dei rimedi giuridici o di altri ausi li giuridici che avrebbero potuto evitare, ridurre o riparare il danno, il Tribunale decide secondo il suo libero apprezzamento se si debba proteggere l'azione e in quale
+misura.
+2)
 
 2
 
-1.7.2008
-
-Legge sulla responsabilità dello Stato (LRS)
-
-4
+RS 220
 
 170.050
-
-Lo Stato non risponde per danni sorti dalla procedura legislativa.
-
-Art. 8
-1
-Il diritto al risarcimento del danno si prescrive entro un anno dal giorno Prescrizione
-in cui il danneggiato è venuto a conoscenza del danno e della persona tenuta al risarcimento, in ogni caso una volta trascorsi dieci anni dal giorno
-dell'atto che ha causato il danno.
 2
-Se l'azione deriva da un atto punibile per il quale il diritto penale prevede
-una prescrizione più lunga, questa si applica anche all'azione civile.
-Art. 9
-Qualora diversi enti pubblici abbiano causato in comune e illecitamente Diversi enti
-pubblici
-un danno ad un terzo, essi rispondono solidalmente.
 
-III.
-
-Responsabilità degli organi e delle persone al loro
-servizio
-
-Art. 10
-È escluso il diritto d'azione diretta del terzo danneggiato contro gli organi Esclusione del
-diritto d'azione
-e le persone colpevoli.
-diretta
-Art. 11
-Gli organi e le persone al servizio degli enti pubblici rispondono nei con- Danno causato
-fronti di questi ultimi per il danno causato illecitamente, violando inten- all'ente pubblico
-zionalmente o per negligenza grave il loro obbligo di servizio nell'esercizio delle attività di servizio.
-Art. 12
+Se una disposizione, una decisione o una sentenza vengono modificate nella procedura d'impugnazione o nella procedura di vigilanza, l'ente pubblico risponde soltanto
+in caso d'intenzionalità o di negligenza grave dell'istanza inferiore.
+3
+Per danni sorti in seguito ad un'informazione sbagliata gli enti pubblici rispondono
+soltanto in caso d'intenzionalità e di negligenza grave.
+4
+Lo Stato non risponde per danni sorti dalla procedura legislativa.
+Art. 8
+Prescrizione
 1
-Per un danno causato in comune gli organi degli enti pubblici e le per- Danno causato in
-comune
-sone al loro servizio rispondono in comune.
+Il diritto al risarcimento del danno si prescrive entro un anno dal giorno in cui il
+danneggiato è venuto a conoscenza del danno e della persona tenuta al risarcimento,
+in ogni caso una volta trascorsi dieci anni dal giorno dell'atto che ha causato il danno.
+2
+Se l'azione deriva da un atto punibile per il quale il diritto penale prevede una prescrizione più lunga, questa si applica anche all'azione civile.
+Art. 9
+Diversi enti pubblici
+1
+Qualora diversi enti pubblici abbiano causato in comune e illecitamente un danno
+ad un terzo, essi rispondono solidalmente.
+
+3. Responsabilità degli organi e delle persone al loro servizio
+Art. 10
+Esclusione del diritto d'azione diretta
+1
+È escluso il diritto d'azione diretta del terzo danneggiato contro gli organi e le persone colpevoli.
+Art. 11
+Danno causato all'ente pubblico
+1
+Gli organi e le persone al servizio degli enti pubblici rispondono nei confronti di
+questi ultimi per il danno causato illecitamente, violando intenzionalmente o per negligenza grave il loro obbligo di servizio nell'esercizio delle attività di servizio.
+2
+La responsabilità vale parimenti per indennizzi dell'imputato secondo le disposizioni di procedura penale. *
+Art. 12
+Danno causato in comune
+1
+Per un danno causato in comune gli organi degli enti pubblici e le persone al loro
+servizio rispondono in comune.
 2
 Le pretese vengono fatte valere in base alla colpa.
-Art. 13
-La pretesa di risarcimento può essere ridotta o vi si può rinunciare com- Riduzione della
-di risarcipletamente, se con il risarcimento dell'intero danno il responsabile verreb- pretesa
-mento, rinuncia
-be a trovarsi in una situazione di bisogno.
-Art. 14
-1
-Il Tribunale amministrativo giudica nella procedura d'azione le pretese Competenza e
-risultanti dalla presente legge nei confronti degli organi di enti pubblici e procedura
-di persone al loro servizio.
-
-1.7.2008
 
 3
 
 170.050
-
-Legge sulla responsabilità dello Stato (LRS)
-
-2
-
-Prescrizione
-
-È ammessa l'azione adesiva ai sensi dell'art. 129 e segg. LGP 1).
-
-Art. 15
-Il diritto di regresso si prescrive entro un anno dall'accertamento della responsabilità mediante sentenza giudiziaria o transazione giudiziale, in
-ogni caso una volta trascorsi cinque anni dall'accertamento o dal riconoscimento della responsabilità.
-
-IV.
-Abrogazione di
-atti normativi
-
-Modifica del
-diritto previgente
-
-Disposizioni finali
-
-Art. 16
-Con l'entrata in vigore della presente legge è abrogata la legge sulla responsabilità delle autorità, dei funzionari e delle corporazioni di diritto
-pubblico del 29 ottobre 1944 2).
-Art. 17
-Con l'entrata in vigore della presente legge le seguenti leggi sono modificate come segue:
-1.
-
-Legge d'introduzione al Codice civile svizzero del 12 giugno 1994
-(LICC, CSC 210.100)
-Art. 163 n. 1
-Abrogato
-
-2.
-
-Legge sul notariato del 18 ottobre 2004 (CSC 210.300)
-Art. 43 cpv. da 1 a 3
+Art. 13
+Riduzione della pretesa di risarcimento, rinuncia
 1
-Per danni causati illecitamente nell'ambito di un'attività notarile
-risponde:
-1. il Cantone per notai con patente e per gli ufficiali del registro
-fondiario;
-2. il circolo per i notai di circolo;
-3. il comune per i segretari comunali.
+La pretesa di risarcimento può essere ridotta o vi si può rinunciare completamente,
+se con il risarcimento dell'intero danno il responsabile verrebbe a trovarsi in una si tuazione di bisogno.
+Art. 14
+Competenza e procedura
+1
+Il Tribunale amministrativo giudica nella procedura d'azione le pretese risultanti
+dalla presente legge nei confronti degli organi di enti pubblici e di persone al loro
+servizio.
 2
-Per il resto, la responsabilità di diritto patrimoniale si conforma
-alle disposizioni della legge cantonale sulla responsabilità dello
-Stato.
+È ammessa l'azione in via adesiva per fare valere pretese di diritto civile conformemente al Codice di procedura penale1). *
+Art. 15
+Prescrizione
+1
+Il diritto di regresso si prescrive entro un anno dall'accertamento della responsabilità mediante sentenza giudiziaria o transazione giudiziale, in ogni caso una volta trascorsi cinque anni dall'accertamento o dal riconoscimento della responsabilità.
 
-1) CSC 350.000
-2) aRB 57 e AGS 1994, 3001
+4. Disposizioni finali
+Art. 16
+Abrogazione di atti normativi
+1
+Con l'entrata in vigore della presente legge è abrogata la legge sulla responsabilità
+delle autorità, dei funzionari e delle corporazioni di diritto pubblico del 29 ottobre
+19442).
+Art. 17
+
+Modifica del diritto previgente3)
+
+Art. 18
+Diritto transitorio
+1
+Per le procedure pendenti al momento dell'entrata in vigore della presente legge fa
+stato la procedura secondo il diritto previgente.
+Art. 19
+Referendum ed entrata in vigore
+1
+La presente legge è soggetta a referendum facoltativo 4).
+2
+Il Governo stabilisce la data dell'entrata in vigore 5).
+
+1)
+2)
+3)
+4)
+5)
 
 4
 
-1.7.2008
-
-Legge sulla responsabilità dello Stato (LRS)
+RS 312.0
+aRB 57 e AGS 1994, 3001
+Le modifiche del diritto previgente non vengono indicate.
+Il termine di referendum è scaduto inutilizzato il 14 mar. 2007
+Posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
 
 170.050
 
-3
-Il Cantone e i circoli si assicurano contro pretese di risarcimento
-danni sollevate nei loro confronti a causa dell'attività dei notai.
-Viene coassicurata la responsabilità personale di questi ultimi.
+Tabella modifiche - Secondo decisione
+Decisione
+05.12.2006
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
 
-3.
+Entrata in vigore
+01.05.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
 
-Legge sulla giustizia amministrativa del 31 agosto 2006 (LGA,
-CSC 370.100)
-Art.
-c)
+Elemento
+atto normativo
+Art. 1 cpv. 3
+Art. 1 cpv. 4
+Art. 11 cpv. 2
+Art. 14 cpv. 2
 
-63 cpv. 1 lett. c
-pretese di indennizzo risultanti dalla legge sulla responsabilità dello Stato;
-Le lett. c - f diventano lett. d - g
-4.
+Cambiamento
+prima versione
+modifica
+introduzione
+introduzione
+modifica
 
-Legge sugli istituti di formazione in ambito sanitario e sociale del
-22 settembre 2002 (LISS; CSC 432.000)
-Art. 17
-Abrogato
-
-Art. 18
-Per le procedure pendenti al momento dell'entrata in vigore della presente Diritto transitorio
-legge fa stato la procedura secondo il diritto previgente.
-Art. 19
-1
-La presente legge è soggetta a referendum facoltativo 1).
-2
-Il Governo stabilisce la data dell'entrata in vigore 2).
-
-Referendum ed
-entrata in vigore
-
-1) Il termine di referendum è scaduto inutilizzato il 14 mar. 2007
-2) Posta in vigore il 1° mag. 2007 con DG del 16 apr. 2007
-
-1.7.2008
+Rimando AGS
+2010, 2402
+2010, 2402
+2010, 2402
+2010, 2402
 
 5
+
+170.050
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+Art. 1 cpv. 3
+Art. 1 cpv. 4
+Art. 11 cpv. 2
+Art. 14 cpv. 2
+
+6
+
+Decisione
+05.12.2006
+16.06.2010
+16.06.2010
+16.06.2010
+16.06.2010
+
+Entrata in vigore
+01.05.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Cambiamento
+prima versione
+modifica
+introduzione
+introduzione
+modifica
+
+Rimando AGS
+2010, 2402
+2010, 2402
+2010, 2402
+2010, 2402
