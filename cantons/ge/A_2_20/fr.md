@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/169526/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/169527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -137,7 +137,7 @@ Art. 18 Révocation
 Le Conseil d’Etat peut en particulier, après avoir respecté son droit d’être entendu, révoquer pour justes motifs un commissaire ayant violé ses obligations, notamment son devoir de
 fidélité, d’assiduité ou de fonction.
 Art. 19 Voies de recours
-La décision du Conseil d’Etat prise en application de l’article 18 est susceptible de recours dans les 30 jours auprès du Tribunal administratif.
+La décision du Conseil d’Etat prise en application de l’article 18 est susceptible de recours dans les 30 jours auprès de la chambre administrative de la Cour de justice (2).
 
 Chapitre VI Dispositions finales et transitoires
 Art. 20 Dispositions d'application
@@ -171,8 +171,11 @@ Entrée en vigueur
 01.12.2009
 
 31.08.2010
+01.01.2011
 
 31.08.2010
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (14/4)
+2. n.t. : rectification selon 7C/1, B 2 05 (19)
