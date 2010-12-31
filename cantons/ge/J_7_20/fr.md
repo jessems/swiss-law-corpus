@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/170786/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170787/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30983"
 format: "pdf"
 ---
@@ -230,7 +230,7 @@ b) les directeurs d'établissements;
 c) les médecins répondants.
 Art. 38 Voies de droit
 1 Les décisions du département sont écrites, motivées et indiquent la voie de recours.
-2 Elles peuvent faire l'objet d'un recours auprès du Tribunal administratif.
+2 Elles peuvent faire l'objet d'un recours auprès de la chambre administrative de la Cour de justice (1).
 3 Les délais et la procédure de recours sont régis par la loi sur la procédure administrative, du 12 septembre 1985.
 
 Chapitre V Dispositions finales et transitoires
@@ -273,10 +273,17 @@ J 7 20
 
 L sur la gestion des établissements pour personnes âgées
 
-Modification : néant
-
 Date d'adoption
-04.12.2009
 
 Entrée en vigueur
+
+04.12.2009
+
 01.04.2010
+
+01.01.2011
+
+01.01.2011
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (38/2)
