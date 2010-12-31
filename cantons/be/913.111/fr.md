@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/100941/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/100951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -122,20 +122,7 @@ lui sont équitablement rémunérées par l'organisme responsable, compte tenu d
 l'importance des démarches, selon un tarif d'honoraires spécial élaboré par l'Association des notaires
 bernois d'entente avec le SAS [Teneur du 27. 1. 1999] .
 Art. 11
-Commission cantonale des améliorations foncières
-1. Composition
-1 Le président ou la présidente et le vice-président ou la vice-présidente président la Commission des
-
-améliorations foncières en tant qu'autorité de décision.
-2 Les personnes exerçant la présidence ou la vice-présidence doivent disposer d’une formation juridique
-
-complète les habilitant à être inscrites à un registre cantonal des avocats et des avocates ou au registre
-des notaires du canton de Berne. Les autres membres de la commission sont des experts ou expertes en
-matière agricole, forestière ou de génie rural. [Teneur du 25. 10. 2006]
-3 Outre le président ou la présidente, au moins deux membres ainsi que le ou la secrétaire assistent aux
-
-séances de la commission.
-
+... [Abrogé le 27. 10. 2010]
 Art. 12
 2. Procédure
 1 Le président ou la présidente fixe et instruit la procédure.
@@ -145,31 +132,23 @@ et l'organisme responsable, s'il n'est pas lui-même partie, sont invités à pr
 3 Les cas simples et clairs peuvent être liquidés par voie de circulation. Si un membre ne donne pas son
 
 accord, ou s'il souhaite une discussion, le président ou la présidente fixe une audience.
+
 Art. 13
 3. Administration
-1 Le ou la secrétaire est habilitée à signer des ordonnances d'instruction sur ordre du président ou de la
+1 Le greffier ou la greffière [Teneur du 27. 10. 2010] est habilitée à signer des ordonnances d'instruction sur
 
-présidente.
+ordre du président ou de la présidente.
 2 Il ou elle tient le procès-verbal des audiences et rédige les décisions d'après les considérants de la
 
 commission et les instructions du président ou de la présidente.
-3 Le service compétent tient la comptabilité.
+3 ... [Abrogé le 27. 10. 2010]
 
-Art. 14
+Art. 14 [Teneur du 27. 10. 2010]
 4. Récusation
-Les prescriptions de la loi sur la procédure et la juridiction administratives sont applicables à la récusation
-d'un membre de la commission ou du secrétariat.
+Les prescriptions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB
+155.21] sont applicables à la récusation d'un membre de la commission ou du greffier ou de la greffière.
 Art. 15
-Indemnités
-1 Le président ou la présidente, le vice-président ou la vice-présidente, les membres et les secrétaires
-
-sont indemnisés conformément au décret du 11 décembre 1985 concernant les indemnités journalières et
-de déplacement dans l'administration de la justice et des tribunaux [RSB 166.1].
-2 Des indemnités supplémentaires ne peuvent être accordées qu'avec l'approbation des Directions de
-
-l'économie publique et des finances.
-3 Les employés et employées du canton n'ont pas droit aux indemnités journalières.
-
+... [Abrogé le 27. 10. 2010]
 2. Préparation du projet
 Art. 16
 Périmètre
@@ -196,7 +175,6 @@ Art. 18
 1 Si la participation des pouvoirs publics a été promise, la commune compétente, conformément à l'article
 
 30 LPAF [RSB 913.1], met à l'enquête publique pendant 30 jours les documents suivants:
-
 a
 
 le plan du périmètre,
@@ -229,6 +207,7 @@ part probable des subventions publiques.
 
 disposer liées à la mise à l'enquête publique conformément à l'article 26 LPAF [RSB 913.1]. Un exemplaire
 du plan du périmètre sera remis aux bureaux du registre foncier compétents.
+
 Art. 19
 3. Séance d'information
 1 La commune met sur pied une séance d'information durant la première moitié du délai de mise à
@@ -271,7 +250,6 @@ Mention au registre foncier
 Le service compétent ordonne la mention du projet au registre foncier dans les 30 jours suivant la
 décision ou l'ordre d'exécution d'office.
 Art. 24
-
 Approbation
 1 L'approbation a pour effet que tous les droits et obligations des initiateurs et initiatrices et de la
 
@@ -436,7 +414,6 @@ l'approbation de la Direction de l'économie publique.
 5 Le service compétent approuve les modifications du périmètre de moindre importance.
 
 4. Réalisation du projet
-
 4.1 Généralités
 Art. 33
 Acquisition de terrains
@@ -506,12 +483,13 @@ projet.
 carte des cotes du sol; pour la forêt, il convient de se fonder en outre sur la valeur des peuplements
 (valeur des boisés).
 4 La commission d'estimation calcule les valeurs de taxation en se fondant sur la carte des cotes du sol.
-5 L'autorité judiciaire civile du lieu de situation de l'objet statue sur l'existence des droits ou obligations de
+5 Le tribunal régional compétent [Teneur du 27. 10. 2010] statue sur l'existence des droits ou obligations de
 
 droit privé contestés. Les droits contestés seront considérés comme établis, si l'opposant ou l'opposante
 n'intente pas une action dans le délai fixé par la commission d'estimation.
 Art. 40
 Nouvelle répartition
+
 1 La direction du projet définit en collaboration avec la commission d'estimation les principes déterminants
 
 pour la nouvelle répartition.
@@ -582,6 +560,7 @@ Entretien, exploitation, utilisation
 1. En général
 Le service compétent surveille l'entretien des installations et leur utilisation.
 Art. 46
+
 2. Projets collectifs
 1 Dans les cas de projets collectifs, l'organisme responsable doit, au plus tard après leur achèvement,
 
@@ -632,7 +611,6 @@ restitution.
 
 l'aide des subventions allouées dans le cadre d'une amélioration foncière ou forestière n'est admissible
 que si le montant à restituer a été payé.
-
 Art. 50
 Prescription
 1 La créance en restitution du canton se prescrit d'après les dispositions du droit fédéral.
@@ -646,6 +624,7 @@ Mise à l'enquête publique
 de la possibilité de faire opposition, aux propriétaires fonciers connus ainsi qu'aux titulaires connus
 d'autres droits réels en cas de nouvelle fixation des droits réels limités, la validité de la mise à l'enquête ne
 dépendant toutefois pas de cette information. Si les documents mis à l'enquête sont volumineux et
+
 destinés à être consultés dans leur ensemble, une référence écrite à la mise à l'enquête suffit.
 2 Les mises à l'enquête publique sont effectuées au secrétariat communal; si ce dernier se révèle
 
@@ -694,7 +673,6 @@ Pour les membres du comité et de la commission d'estimation ainsi que pour les 
 vérificatrices des comptes qui sont en fonction à la date d'entrée en vigueur de la présente ordonnance, la
 limite d'âge prescrite à l'article 30, 2e alinéa n'est applicable qu'à partir du 1er janvier 2002.
 Art. 55
-
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. ordonnance du 6 juin 1979 sur les améliorations foncières,
@@ -705,6 +683,7 @@ Art. 56
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 Berne, 5 novembre 1997
+
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
@@ -723,3 +702,6 @@ ROB 06–122; O sur l'adaptation d'ordonnances aux nouvelles législations sur l
 en vigueur dès le 1. 1. 2007
 25.8.2010 O
 ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
