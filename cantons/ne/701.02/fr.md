@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/56693/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 octobre
 1996
 
-Règlement d'exécution
-de la loi cantonale
-sur l'aménagement du territoire (RELCAT)
+Règlement
+d'exécution de la loi cantonale sur l'aménagement du
+territoire (RELCAT)
 
 Etat au
 er
-1 mars 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre
@@ -81,7 +81,7 @@ RSN 701.0
 2)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et R du 22 juin 2009 (FO 2009 N°25)
 3)
-Teneur selon R du 22 juin 2009 (FO 2009 N°25) et A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25) et A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
@@ -180,9 +180,7 @@ constructible
 Art. 13 La surface constructible d'un bien-fonds correspond à sa surface
 sise en zone d'urbanisation.
 2
-
 N'entrent pas en considération:
-
 a) les surfaces des rues, des accès et des trottoirs destinés au trafic public,
 existantes ou définies par des projets pour lesquels la procédure de
 construction est engagée ou achevée;
@@ -1108,44 +1106,84 @@ Participation
 Art. 72 Les participations du fonds sont octroyées en application de l'article
 41 LCAT par le Conseil d'Etat.
 
+Expropriation
+matérielle
+a) principe
+
+1Les dépenses imposées aux communes dans le cadre des
+Art. 72a
+procédures d'expropriation matérielle, au sens des articles 38, 39 et 41, lettre
+a LCAT, peuvent être prises en charge lorsque :
+
+32)
+
+a) la demande d'indemnité pour expropriation matérielle adressée à la
+commune a été transmise au Conseil d'Etat dès réception;
+b) la demande ne concerne pas des parcelles pour lesquelles l'Etat avait
+exclu sa participation en cas d'expropriation matérielle;
+2La subvention couvre 20% à 50% des dépenses imposées aux communes et
+
+dépend :
+a) de la capacité économique des communes et de la péréquation financière;
+b) du dimensionnement de la zone à bâtir de la commune;
+c)
+
+de la politique cantonale en matière de développement territorial.
+
+31)
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+
+32)
+
+21
+
+701.02
+b) procédure
+
+33)
+
+Art. 72b 1Les demandes de subvention doivent être adressées au service
+dès réception de la demande d'indemnité.
+2Si
+
+la demande est approuvée par le département, elle est transmise au
+Conseil d'Etat qui arrête le montant de la subvention et fixe les modalités de
+son versement.
+3
+
+Le montant est versé en mains de la commune qui requiert la subvention sur
+présentation des factures.
 Prise en charge
 d'intérêts
 Conditions de
 l'aide
 a) quant à l'objet
 
-Art. 7332) Les intérêts peuvent être pris en charge, au sens de l'article 41,
+Art. 7334) Les intérêts peuvent être pris en charge, au sens de l'article 41,
 lettre b, LCAT, lorsque:
 a) l'achat de biens-fonds, situés dans le rayon usuel d'exploitation, permet de
 consolider l'entreprise agricole, sans compromettre les objectifs du droit
 foncier rural, en particulier ceux relatifs à l'accaparement de terres et au
 démantèlement de domaines entiers;
-b) le prix d'acquisition du bien-fonds n'excède pas le prix maximum pouvant
-être admis pour les achats de parcelles à l'aide des crédits institués par la
-loi fédérale sur les crédits d'investissements dans l'agriculture et l'aide aux
-exploitations paysannes;
+b) le prix d'acquisition du bien-fonds n'excède pas huit fois la valeur de
+rendement établie selon la loi fédérale sur le droit foncier rural (LDFR) du 4
+octobre 1991.
 c) le requérant engage ses propres ressources financières autant qu'on peut
 l'attendre de lui;
-d) la requête est introduite auprès du service de l'agriculture avant la
-conclusion de la transaction immobilière.
+d) la requête est introduite auprès du service avant la conclusion de la
+transaction immobilière, puis elle est préavisée par le service de
+l'agriculture.
 
-31)
-32)
-
-Introduit par A du 20 février 2006 (FO 2006 N° 15)
-Teneur selon R du 22 juin 2009 (FO 2009 N°25)
-
-21
-
-701.02
 b) quant à
 l'emprunt
 
-1
-
-Art. 74 La part des emprunts pouvant bénéficier d'une prise en charge
+Art. 74 1La part des emprunts pouvant bénéficier d'une prise en charge
 d'intérêts est celle dépassant la charge maximale, au sens de l'article 73 de la
-loi fédérale sur le droit foncier rural, du 4 octobre 199133), jusqu'à concurrence
+35)
+loi fédérale sur le droit foncier rural, du 4 octobre 1991 , jusqu'à concurrence
 de la moitié du prix d'acquisition admis aux termes de l'article 7.2., lettre b, du
 règlement.
 2
@@ -1171,28 +1209,137 @@ peut être dénoncée prématurément et des intérêts aux taux usuels peuvent 
 l'aide.
 Gestion
 
-Art. 76)34 Le fonds est géré par le Département de la justice, de la sécurité et
-des finances.
-
-Subventionnement Art. 77 Les études relatives aux plans d'aménagement communaux peuvent
-des plans
-faire l'objet d'une subvention maximale jusqu'à 30% des frais engagés, mais
-d'aménagement
-en principe au plus de 25.000 francs par commune. Dans des cas
-communaux
-a) principe
-exceptionnels, l'aide peut être portée à 50.000 francs.
-b) procédure
-
-Art. 78 1Les demandes de subvention doivent être adressées au service,
-accompagnées d'un budget, avant le début des études.
+Art. 7636) Le fonds est géré par le service.
 2
 
-Le budget est examiné par le service et approuvé par le département.
+La fortune du fonds est administrée par le service financier.
 
+33)
+
+er
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+Teneur selon R du 22 juin 2009 (FO 2009 N°25) et A du 15 décembre 2010 (FO 2010 N° 50)
+er
+avec effet au 1 janvier 2011
+35)
+RS 211.412.11
+36)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
+er
+50) avec effet au 1 janvier 2011
+34)
+
+22
+
+701.02
+Subventionnement Art. 7737) Les
+études relatives aux plans directeurs régionaux,
+des mesures
+intercommunaux ou de communes fusionnées peuvent faire l'objet d'une
+d'aménagement
+subvention jusqu'à 50% des frais engagés par les communes, mais au
+communales
+a) plans directeurs maximum 50.000 francs par projet.
+38)
+b) plans
+Art. 77a
+d'aménagement
+
+1
+
+Pour autant qu'elles aient été précédées d'une planification
+directrice régionale, intercommunale ou de communes fusionnées, les études
+relatives aux plans d'aménagement communaux, intercommunaux ou
+régionaux peuvent faire l'objet d'une subvention.
+2
+
+La subvention pour les plans d'aménagement communaux, intercommunaux
+ou régionaux peut aller jusqu'à 20% des frais engagés, mais au maximum
+20.000 francs.
 3
 
-Le Conseil d'Etat arrête le montant de la subvention.
+Dans les cas exceptionnels, comme en cas de fusion de communes, l'aide
+peut être portée à 50.000 francs.
+c) procédure
+
+39)
+
+1Les demandes de subvention pour les cas visés aux articles 77 et
+Art. 78
+77a doivent être adressées au service accompagnées d'un budget et d'une
+pré-étude effectuée par un mandataire professionnel qualifié avant le début
+des études proprement dites.
+2Si le budget et la pré-étude sont approuvés par le département, la demande
+
+de subvention est transmise au Conseil d'Etat.
+3Le
+
+Conseil d'Etat arrête le montant de la subvention en tenant compte,
+notamment:
+a) de la capacité économique des communes et de la péréquation financière;
+b) de la superficie et de la population de la collectivité concernée par la
+mesure d'aménagement;
+c) de la politique cantonale en matière de développement territorial.
+d) modalités de
+versement de la
+subvention
+
+Art. 78a40) 1Les montants arrêtés par le Conseil d'Etat sont versés
+uniquement sur présentation des factures acquittées par le requérant de la
+subvention et après la sanction du Conseil d'Etat.
+2
+
+Le Conseil d'Etat fixe les autres modalités du versement de la subvention et
+notamment le délai dans lequel la révision du plan d'aménagement doit lui être
+soumise pour sanction. Le non respect du délai fixé par le Conseil d'Etat peut
+entraîner la révocation de la subvention.
+Subventionnement Art. 78b41) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
+des concours et
+marchés publics, du 23 mars 1999, ainsi que les mandats d'études parallèles
+des mandats
+d'études parallèles peuvent faire l'objet d'une subvention jusqu'à 30% des frais engagés, mais au
+a) principe
+maximum de 50.000 francs par projet, s'ils poursuivent un objectif de
+
+valorisation de l'espace urbain.
+2Dans des cas exceptionnels, l'aide peut faire l'objet d'un accord et être plus
+
+élevée.
+37)
+
+er
+
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+39)
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+40)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+41)
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+38)
+
+23
+
+701.02
+b) procédure
+
+42)
+
+1Les montants arrêtés par le Conseil d'Etat sont versés
+Art. 78c
+uniquement sur présentation des factures acquittées par le requérant de la
+subvention et après la remise du rapport final du jury ou de la commission
+d'experts.
+2
+
+Pour le surplus, la procédure de subventionnement des plans directeurs et
+des plans d'aménagement est applicable.
 
 CHAPITRE 13
 Dispositions transitoires et finales
@@ -1206,11 +1353,15 @@ Disposition
 abrogée
 
 Art. 80 Le règlement d'exécution de la loi cantonale sur l'aménagement du
-territoire (RELCAT), du 1er avril 199235), est abrogé.
+er
+43)
+territoire (RELCAT), du 1 avril 1992 , est abrogé.
 
 Entrée en vigueur
 
 Art. 81
+
+1
 
 aux
 
@@ -1218,39 +1369,34 @@ plans
 
 d'affectation
 
-1
+er
 
-Le présent règlement entre en vigueur le 1er janvier 1997.
+Le présent règlement entre en vigueur le 1 janvier 1997.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-33)
-
-RS 211.412.11
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-35)
-RLN XVI 314
-34)
-
-22
-
-701.02
 Disposition transitoire à la modification du 30 mars 2009
 
-36)
+44)
 
 La hauteur au faîte du règlement d'exécution de la loi cantonale sur
 l'aménagement du territoire du 16 octobre 1996 reste applicable aux plans de
 quartier et plans spéciaux entrés en vigueur avant l'adoption du présent arrêté.
 
-36)
+42)
 
+er
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+RLN XVI 314
+44)
 FO 2009 N° 13
+43)
 
-23
+24
 
 701.02
 TABLE DES MATIERES
@@ -1331,7 +1477,6 @@ d) attache du plan .............................................................
 e) degrés ...............................................................................................
 f) application au haut des bâtiments .....................................................
 Règles applicables en fonction de la hauteur de corniche (gabarits
-24
 
 18
 19
@@ -1348,6 +1493,8 @@ Règles applicables en fonction de la hauteur de corniche (gabarits
 28
 29
 30
+
+25
 
 701.02
 légaux) en l'absence de plan d'alignement .............................................
@@ -1444,9 +1591,9 @@ Convention de précarité ......................................................
 
 Section 2: Plans d'alignement cantonaux
 Procédure ..............................................................................................
+26
 
 60
-25
 
 701.02
 Convention de précarité .........................................................................
@@ -1513,17 +1660,24 @@ d) modification de plans de quartier et de plans spéciaux .....................
 CHAPITRE 12
 Fonds cantonal d'aménagement du territoire
 Participation ...........................................................................................
+Expropriation matérielle ..........................................................................
+a) principe...............................................................................................
+b) procédure ...........................................................................................
 Prise en charge d'intérêts ......................................................................
 Conditions de l'aide ................................................................................
 a) quant à l'objet ....................................................................................
 b) quant à l'emprunt ...............................................................................
 Fin de l'aide ............................................................................................
 Gestion ..................................................................................................
-Subventionnement des plans d'aménagement communaux ..................
-a) principe ..............................................................................................
-b) procédure ..........................................................................................
+Subventionnement des mesures d'aménagement communales ............
+a) plan directeur .....................................................................................
+b) plans d'aménagement ........................................................................
+c) procédure ..........................................................................................
 
 72
+72a
+72a
+72b
 73
 73
 73
@@ -1532,20 +1686,33 @@ b) procédure ..................................................................
 76
 77
 77
+77a
 78
+27
+
+701.02
+d) modalités de versement de la subvention ...........................................
+
+78a
+
+Subventionnement des concours et des mandats d'études parallèles ....
+a) principe...............................................................................................
+
+78b
+78b
+
+b) procédure ...........................................................................................
+
+78c
 
 CHAPITRE 13
 Dispositions transitoires et finales
 Dispositions transitoires .........................................................................
-26
-
-79
-
-701.02
 Disposition abrogée ...............................................................................
 Entrée en vigueur ...................................................................................
 
+28
+
+79
 80
 81
-
-27
