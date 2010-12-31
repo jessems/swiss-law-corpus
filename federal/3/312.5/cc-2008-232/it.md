@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/232"
 title: "Legge federale del 23 marzo 2007 concernente l'aiuto alle vittime di reati (LAV)"
 short: "LAV"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-232-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/232/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-232-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’aiuto alle vittime di reati
 312.5
 
 (LAV)
-del 23 marzo 2007 (Stato 1° gennaio 2007)
+del 23 marzo 2007 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 123 e 124 della Costituzione federale1;
@@ -73,14 +73,6 @@ e.
 
 la riparazione morale;
 
-f.
-
-l’esenzione dalle spese processuali;
-
-g.
-
-la protezione e i diritti particolari nel procedimento penale.
-
 RU 2008 1607
 1
 RS 101
@@ -90,9 +82,18 @@ FF 2005 6351
 1
 
 312.5
-Art. 3
 
 Procedura penale
+
+f.
+
+l’esenzione dalle spese processuali;
+
+g.
+
+…3
+
+Art. 3
 
 Campo d’applicazione territoriale
 
@@ -128,12 +129,29 @@ Considerazione dei redditi nella concessione di altre prestazioni
 
 terzi e all’indennizzo solo le vittime e i loro congiunti i cui redditi determinanti non
 superano il quadruplo dell’importo destinato alla copertura del fabbisogno vitale
-conformemente all’articolo 10 capoverso 1 lettera a della legge federale del 6 ottobre 20063 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC).4
+conformemente all’articolo 10 capoverso 1 lettera a della legge federale del 6 ottobre 20064 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC).5
 2 I redditi computabili dell’avente diritto sono calcolati secondo l’articolo 11 LPC;
-sono determinanti i redditi probabili dopo il reato.5
+sono determinanti i redditi probabili dopo il reato.6
 3 La riparazione morale è concessa indipendentemente dai redditi dell’avente diritto.
 
+3
+4
+5
+6
+
+2
+
+Abrogata dal n. II 10 dell'all. 1 del Codice di diritto processuale penale svizzero
+del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+RS 831.30
+Vedi art. 49 (Coordinamento con la LPC)
+Vedi art. 49 (Coordinamento con la LPC)
+
+Aiuto alle vittime di reati. LF
+
 Art. 7
+
+312.5
 
 Trasferimento dei diritti al Cantone
 
@@ -144,55 +162,23 @@ reato passano al Cantone fino a concorrenza delle prestazioni cantonali.
 2 Queste pretese sono prioritarie rispetto ad altre che l’avente diritto può far valere e
 
 rispetto alle pretese di regresso di terzi.
-
-3
-4
-5
-
-2
-
-RS 831.30
-Vedi art. 49 (Coordinamento con la LPC)
-Vedi art. 49 (Coordinamento con la LPC)
-
-Aiuto alle vittime di reati. LF
-
-312.5
-
 3 Il Cantone rinuncia a far valere le proprie pretese nei confronti dell’autore del reato
 
 se ne risultassero pregiudicati gli interessi degni di protezione della vittima o dei
 suoi congiunti o la reintegrazione sociale dell’autore del reato.
-Art. 8
+Art. 87
 
 Informazione sull’aiuto alle vittime e annuncio dei casi
 
-1 In occasione della prima audizione, la polizia informa la vittima su:
+1 Le autorità di perseguimento penale informano la vittima in merito all’aiuto alle
 
-a.
-
-l’indirizzo e i compiti dei consultori;
-
-b.
-
-la possibilità di chiedere diverse prestazioni dell’aiuto alle vittime;
-
-c.
-
-il termine per la presentazione di una domanda d’indennizzo e di riparazione
-morale.
-
-2 La
-
-polizia trasmette a un consultorio il nome e l’indirizzo della vittima se
-quest’ultima vi acconsente.
-
-3 Se residente in Svizzera, chi è vittima di un reato all’estero può rivolgersi a una
+vittime e a determinate condizioni ne trasmettono il nome e l’indirizzo a un consultorio. Gli obblighi relativi sono retti dalla procedura applicabile.
+2 Se residente in Svizzera, chi è vittima di un reato all’estero può rivolgersi a una
 
 rappresentanza svizzera o a un ente incaricato della protezione consolare svizzera.
-Questi enti informano la vittima nel senso del capoverso 1 e, con il suo consenso, ne
-comunicano nome e indirizzo a un consultorio.
-4 I capoversi 1–3 si applicano per analogia ai congiunti della vittima.
+Questi enti informano la vittima in merito all’aiuto alle vittime in Svizzera. Se la
+vittima vi acconsente, ne trasmettono il nome e l’indirizzo a un consultorio.
+3 I capoversi 1 e 2 si applicano per analogia ai congiunti della vittima.
 
 Capitolo 2: Prestazioni dei consultori
 Sezione 1: Consultori
@@ -217,20 +203,25 @@ per quanto essi vi acconsentano.
 diritto procedurale determinante, tale rifiuto potrebbe essere opposto anche alla parte
 lesa.
 
+7
+
+Nuovo testo giusta il n. II 8 dell'all. alla L del 19 mar. 2010 sull’organizzazione delle
+autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+
+3
+
+312.5
 Art. 11
+
+Procedura penale
 
 Obbligo del segreto
 
 1 Le persone che lavorano per un consultorio devono mantenere il segreto, nei con-
 
 fronti delle autorità e dei privati, circa le loro constatazioni. L’obbligo del segreto
-sussiste anche dopo la cessazione del lavoro per il consultorio.
-3
-
-312.5
-
-Procedura penale
-
+sussiste anche dopo la cessazione del lavoro per il consultorio. Sono fatti salvi gli
+obblighi di testimone secondo il Codice di procedura penale del 5 ottobre 20078.9
 2 L’obbligo del segreto decade se la persona consigliata vi acconsente.
 3 Se l’integrità fisica, psichica o sessuale di una vittima minorenne o di un’altra per-
 
@@ -276,7 +267,21 @@ vittima o ai suoi congiunti.
 2 Una persona domiciliata all’estero che è stata vittima di un reato in Svizzera ha
 
 inoltre diritto a contributi alle spese di cura nel suo luogo di domicilio.
+
+8
+9
+
+4
+
+RS 312.0
+Per. introdotto dal n. II 10 dell'all. 1 del Codice di diritto processuale penale svizzero del
+5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+
+Aiuto alle vittime di reati. LF
+
 Art. 15
+
+312.5
 
 Accesso ai consultori
 
@@ -288,13 +293,7 @@ termine adeguato l’aiuto immediato di cui necessitano.
 te dal momento della commissione del reato.
 3 La vittima e i suoi congiunti possono rivolgersi al consultorio di loro scelta.
 
-4
-
-Aiuto alle vittime di reati. LF
-
-Art. 166
-
-312.5
+Art. 1610
 
 Contributi alle spese per l’aiuto a più lungo termine fornito da terzi
 
@@ -336,10 +335,8 @@ persona domiciliata in un altro Cantone è indennizzato da quest’ultimo.
 2 Se non esiste alcun disciplinamento intercantonale sulla ripartizione delle spese, il
 
 Cantone di domicilio versa contributi forfettari al Cantone che ha versato le prestazioni. La base di calcolo è data dalla somma delle spese di tutti i Cantoni per le
-prestazioni ai sensi del presente capitolo, divisa per il numero di beneficiari di
-queste prestazioni.
 
-6
+10
 
 Vedi art. 49 (Coordinamento con la LPC)
 
@@ -348,6 +345,9 @@ Vedi art. 49 (Coordinamento con la LPC)
 312.5
 
 Procedura penale
+
+prestazioni ai sensi del presente capitolo, divisa per il numero di beneficiari di
+queste prestazioni.
 
 Capitolo 3: Indennizzo e riparazione morale da parte del Cantone
 Sezione 1: Indennizzo
@@ -360,7 +360,7 @@ Diritto all’indennizzo
 seguito della lesione o della morte della vittima.
 2 Il danno è stabilito secondo gli articoli 45 (risarcimento in caso di morte) e 46
 
-(risarcimento in caso di lesione corporale) del Codice delle obbligazioni7. Sono fatti
+(risarcimento in caso di lesione corporale) del Codice delle obbligazioni11. Sono fatti
 salvi i capoversi 3 e 4.
 3 Non sono considerati i danni materiali e i danni che possono dar luogo a presta-
 
@@ -386,7 +386,7 @@ determinanti dell’avente diritto non superano l’importo destinato alla coper
 b.
 
 proporzionalmente se, conformemente all’articolo 6 capoversi 1 e 2, i redditi
-determinanti dell’avente diritto si situano tra l’importo destinato alla copertura del fabbisogno vitale e il quadruplo di tale importo.8
+determinanti dell’avente diritto si situano tra l’importo destinato alla copertura del fabbisogno vitale e il quadruplo di tale importo.12
 
 3 L’importo dell’indennizzo è di 120 000 franchi al massimo; non è versato un
 
@@ -399,8 +399,8 @@ Acconto
 
 L’autorità cantonale accorda un acconto se:
 
-7
-8
+11
+12
 
 6
 
@@ -427,7 +427,7 @@ Diritto alla riparazione morale
 1 La vittima e i suoi congiunti hanno diritto a una somma a titolo di riparazione
 
 morale se la gravità della lesione lo giustifica; gli articoli 47 e 49 del Codice delle
-obbligazioni9 si applicano per analogia.
+obbligazioni13 si applicano per analogia.
 2 Il diritto alla riparazione morale non è trasmissibile per successione.
 
 Art. 23
@@ -467,7 +467,7 @@ contrario cadono in perenzione.
 
 a.
 
-per i reati di cui all’articolo 97 capoverso 2 del Codice penale10 e all’articolo 55 capoverso 2 del Codice penale militare del 13 giugno 192711;
+per i reati di cui all’articolo 97 capoverso 2 del Codice penale14 e all’articolo 55 capoverso 2 del Codice penale militare del 13 giugno 192715;
 
 b.
 
@@ -479,10 +479,9 @@ dei termini di cui ai capoversi 1 o 2, la vittima o i suoi congiunti possono anc
 presentare una domanda d’indennizzo o riparazione morale entro un anno dalla
 decisione definitiva concernente le pretese civili o l’abbandono del procedimento
 penale.
-
-9
-10
-11
+13
+14
+15
 
 RS 220
 RS 311.0
@@ -590,207 +589,8 @@ Valutazione
 
 Il Consiglio federale provvede a far valutare periodicamente l’adeguatezza, l’efficacia e l’economicità delle misure previste dalla presente legge.
 
-Capitolo 6:
-Protezione speciale e diritti speciali nel procedimento penale
-Sezione 1: Disposizioni generali
-Art. 34
-
-Protezione della personalità della vittima
-
-1 In ogni fase del procedimento penale le autorità tutelano i diritti della personalità
-
-della vittima.
-2 Al di fuori di un procedimento giudiziario pubblico, autorità e privati possono ren-
-
-dere nota l’identità della vittima soltanto se necessario nell’interesse del perseguimento penale o se la vittima lo consente.
-3 Il giudice ordina l’udienza a porte chiuse se lo esigono interessi preponderanti
-
-della vittima.
-4 Se la vittima lo domanda, le autorità le evitano di incontrare l’imputato. In tal caso,
-
-garantiscono in altro modo all’imputato il diritto di essere sentito. Un confronto può
-essere ordinato se il diritto dell’imputato di essere sentito non può essere garantito in
-altro modo oppure se un interesse preponderante del perseguimento penale lo esige
-imperativamente.
-
-9
-
-312.5
-Art. 35
-
-Procedura penale
-
-Vittima di reati contro l’integrità sessuale
-
-Le vittime di reati contro l’integrità sessuale possono esigere che:
-a.
-
-in ogni fase del procedimento siano interrogate da una persona del loro stesso sesso;
-
-b.
-
-del collegio giudicante faccia parte almeno una persona del loro stesso sesso;
-
-c.
-
-un’eventuale traduzione dell’interrogatorio sia fatta da una persona del loro
-stesso sesso, sempre che sia possibile senza ritardare indebitamente il procedimento;
-
-d.
-
-un confronto con l’imputato non possa essere ordinato contro la loro volontà, eccetto che il diritto dell’imputato di essere sentito non possa essere
-garantito in altro modo;
-
-e.
-
-il giudice ordini l’udienza a porte chiuse.
-
-Art. 36
-
-Assistenza e diritto di non rispondere
-
-1 La vittima interrogata in qualità di testimone o di persona informata sui fatti può
-
-farsi accompagnare da una persona di fiducia.
-2 La vittima può altresì rifiutarsi di rispondere a domande inerenti alla sua sfera
-
-intima.
-Art. 37
-
-Diritti procedurali
-
-1 La vittima può partecipare al procedimento penale. Segnatamente può:
-
-a.
-
-far valere le sue pretese civili;
-
-b.
-
-chiedere la decisione di un giudice in caso di non luogo a procedere o di
-abbandono del procedimento;
-
-c.
-
-impugnare la decisione del giudice con gli stessi rimedi giuridici riconosciuti
-all’imputato, sempreché abbia partecipato già prima al procedimento e la
-decisione concerna le sue pretese civili o possa influire sul loro giudizio.
-
-2 In tutte le fasi procedurali, le autorità informano la vittima sui suoi diritti. A sua
-
-richiesta, le comunicano gratuitamente decisioni e sentenze.
-Art. 38
-
-Pretese civili
-
-1 Per quanto l’imputato non sia prosciolto o il procedimento non sia abbandonato, il
-
-giudice penale decide anche in merito alle pretese civili della vittima.
-2 Il giudice può dapprima giudicare gli aspetti penali e trattare in seguito le pretese
-
-civili.
-3 Qualora il giudizio completo delle pretese civili comportasse un onere sproporzio-
-
-nato, il giudice può limitarsi a pronunciare sulle stesse una decisione di principio,
-rinviando per il resto al foro civile. Per quanto possibile, le pretese di esigua entità
-sono nondimeno giudicate interamente in sede penale.
-
-10
-
-Aiuto alle vittime di reati. LF
-
-312.5
-
-4 Per quanto concerne le pretese civili, i Cantoni possono emanare disposizioni
-
-derogatorie per la procedura del decreto di accusa e per i procedimenti contro fanciulli e adolescenti.
-Art. 39
-Pretese dei congiunti
-Gli articoli 34–38 si applicano per analogia ai congiunti della vittima, per quanto
-queste persone possano far valere pretese civili contro l’autore del reato.
-Art. 40
-
-Procedura penale militare
-
-Per i procedimenti secondo la procedura penale militare del 23 marzo 197912 si
-applicano le corrispondenti disposizioni speciali relative alla protezione speciale e ai
-diritti speciali della vittima e dei suoi congiunti.
-
-Sezione 2: Disposizioni speciali riguardanti la protezione dei minorenni
-Art. 41
-
-Minorenne
-
-Ai sensi della presente sezione il termine minorenne designa la vittima che al
-momento dell’apertura del procedimento penale non ha ancora compiuto i 18 anni.
-Art. 42
-
-Confronto tra il minorenne e l’imputato
-
-1 In caso di reati contro l’integrità sessuale di un minorenne, le autorità non possono
-
-mettere a confronto la vittima con l’imputato.
-2 In caso di altri reati, il confronto è escluso qualora appaia ch’esso potrebbe esporre
-
-il minorenne a una grave pressione psicologica.
-3 Il confronto è nondimeno ammissibile se il diritto dell’imputato di essere sentito
-
-non può essere garantito in altro modo.
-Art. 43
-
-Audizione del minorenne
-
-1 Durante tutto il procedimento, il minorenne non può essere sottoposto, di regola, a
-
-più di due audizioni.
-2 La prima audizione deve avvenire il più presto possibile.
-3 Si procede a una seconda audizione se, nel corso della prima audizione, le parti
-
-non hanno potuto esercitare i loro diritti o se ciò è indispensabile nell’interesse delle
-indagini o del minorenne. Per quanto possibile, chi interroga è la stessa persona che
-ha effettuato la prima audizione.
-4 L’audizione è condotta in presenza di uno specialista da un funzionario inquirente
-
-appositamente formato. Le parti esercitano i loro diritti per il tramite di chi interroga.
-
-12
-
-RS 322.1
-
-11
-
-312.5
-
-Procedura penale
-
-5 L’audizione si svolge in un locale appropriato. È registrata su video. Chi interroga
-
-e lo specialista riportano le loro osservazioni particolari in un rapporto.
-6 L’autorità può escludere dal procedimento la persona di fiducia di cui all’arti-
-
-colo 36 capoverso 1 nel caso in cui quest’ultima possa esercitare un influsso determinante sul minorenne.
-Art. 44
-
-Abbandono del procedimento
-
-1 A titolo eccezionale, l’autorità competente può abbandonare il procedimento se:
-
-a.
-
-l’interesse del minorenne lo esige imperativamente e tale interesse prevale
-manifestamente sull’interesse dello Stato al perseguimento penale; e
-
-b.
-
-il minorenne o, qualora il minorenne sia incapace di discernimento, il suo
-rappresentante legale vi acconsente.
-
-2 In caso di abbandono del procedimento, l’autorità competente provvede affinché
-siano presi se del caso provvedimenti a tutela del minorenne interessato.
-3 Contro la decisione di abbandono presa in ultima istanza cantonale è ammissibile il
-
-ricorso in materia penale al Tribunale federale. L’imputato, il minorenne o il suo
-rappresentante legale e il pubblico ministero sono legittimati a ricorrere.
+Capitolo 6:16 …
+Art. 34 a 44
 
 Capitolo 7: Disposizioni finali
 Art. 45
@@ -808,28 +608,29 @@ all’articolo 18 capoverso 2 e per i rilevamenti statistici necessari a tal fin
 
 alle spese per l’aiuto a più lungo termine fornito da privati, dell’indennizzo e della
 riparazione morale; può in particolare introdurre forfait o tariffe per la riparazione
-morale. In tal ambito, può derogare al disciplinamento previsto dalla LPC13 per tener
+morale. In tal ambito, può derogare al disciplinamento previsto dalla LPC17 per tener
 conto della situazione particolare della vittima e dei suoi congiunti.
+
+16
+17
+
+Abrogato dal n. II 10 dell'all. 1 del Codice di diritto processuale penale svizzero
+del 5 ott. 2007, con effetto dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+RS 831.30
+
+9
+
+312.5
+
+Procedura penale
+
 Art. 46
 
 Diritto vigente: abrogazione
 
-La legge federale del 4 ottobre 199114 concernente l’aiuto alle vittime di reati è
+La legge federale del 4 ottobre 199118 concernente l’aiuto alle vittime di reati è
 abrogata.
-
-13
-14
-
-12
-
-RS 831.30
-[RU 1992 2465, 1997 2952 n. III, 2002 2997, 2005 5685 all. n. 20]
-
-Aiuto alle vittime di reati. LF
-
 Art. 47
-
-312.5
 
 Modifica del diritto vigente
 
@@ -838,7 +639,7 @@ Art. 48
 
 Disposizioni transitorie
 
-Sono retti dal diritto previgente:15
+Sono retti dal diritto previgente:19
 a.
 
 il diritto all’indennizzo o alla riparazione morale per reati commessi prima
@@ -854,13 +655,13 @@ vigore della presente legge.
 Art. 49
 
 Coordinamento della presente legge (nuova LAV) con la legge
-federale del 6 ottobre 200616 sulle prestazioni complementari
+federale del 6 ottobre 200620 sulle prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità
 (nuova LPC)
 
 Indipendentemente dal fatto che entri in vigore prima la nuova LAV o la nuova
 LPC, all’atto della seconda di queste entrate in vigore o in caso di entrata in vigore
-simultanea, le disposizioni della nuova LAV ricevono il seguente tenore:17
+simultanea, le disposizioni della nuova LAV ricevono il seguente tenore:21
 Art. 6 cpv. 1 e 2
 …
 Art. 16
@@ -868,75 +669,50 @@ Art. 16
 Art. 20 cpv. 2
 …
 
-15
-16
-17
+18
+19
+20
+21
 
+10
+
+[RU 1992 2465, 1997 2952 n. III, 2002 2997, 2005 5685 all. n. 20]
 RU 2009 1263
 RS 831.30
 La LPC è entrata in vigore il 1° gen. 2008.
 
-13
+Aiuto alle vittime di reati. LF
 
-312.5
 Art. 50
 
-Procedura penale
+312.5
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200918
+Data dell’entrata in vigore: 1° gennaio 200922
 
-18
+22
 
-14
+DCF del 27 feb. 2008
 
-DCF del 27 feb. 2008 (RU 2008 1620).
-
-Aiuto alle vittime di reati. LF
+11
 
 312.5
+
+Procedura penale
+
 Allegato
 (art. 47)
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
+…23
 
-1. Legge federale del 15 giugno 193419 sulla procedura penale
-Art. 88bis
-…
-Art. 106 cpv. 1bis, primo periodo
-…
-Art. 120 cpv. 3 n. 3
-…
+23
 
-2. Procedura penale militare del 23 marzo 197920
-Art. 48 cpv. 2
-…
-Titolo prima dell’art. 74
-…
-Titolo prima dell’art. 84a
-…
-Art. 84a a 84k
-…
-Art. 104 cpv. 3
-…
+12
 
-19
-20
-
-RS 312.0. Le modifiche qui appresso sono inserite nella LF menzionata.
-RS 322.1. Le modifiche qui appresso sono inserite nella LF menzionata.
-
-15
-
-312.5
-Art. 118 cpv. 2
-…
-
-16
-
-Procedura penale
+Le modifiche possono essere consultate alla RU 2008 1607.
