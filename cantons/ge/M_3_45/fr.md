@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45"
 title: "Loi sur les conditions d'élevage, d'éducation et de détention des chiens"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/173166/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31214"
 format: "pdf"
 ---
@@ -173,10 +173,10 @@ mesure utile.
 
 6 Le département notifie aux intéressés les mesures qu'il ordonne. Il fixe un délai pour leur exécution, à moins qu'il n'invoque l'urgence.
 Art. 25(3) Dispositions pénales
-1 Les infractions à la présente loi et à ses dispositions d'application sont passibles des peines de police, sous réserve des dispositions pénales contenues dans la loi fédérale sur la
-protection des animaux, du 9 mars 1978.
+1 Sous réserve des dispositions pénales contenues dans la loi fédérale sur la protection des animaux, du 16 décembre 2005, les infractions à la présente loi et à ses dispositions
+d’application sont passibles de l’amende.(5)
 2 Les amendes sont doublées en cas de récidive.
-3 La poursuite de ces contraventions se prescrit par 5 ans. L'article 71 du code pénal suisse est applicable par analogie.
+3 La poursuite de ces contraventions se prescrit par 5 ans. (5)
 4 La tentative et la complicité sont punissables.
 Art. 26(3) Constatation des infractions
 Les agents de la force publique et tous autres agents ayant mandat de veiller à l'observation de la loi et de son règlement d'application, notamment les agents de sécurité municipaux,
@@ -220,8 +220,10 @@ Entrée en vigueur
 31.07.2007
 
 18.09.2008
+27.08.2009
 
 01.01.2009
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2, 12)
@@ -230,3 +232,4 @@ Modifications :
 n.t.: 1, 2, 8/2, 10, 12, 14, 24, 25, 26;
 a. : section 2 du chap. IV ( d. : sections 3-5 >> sections 2-4), 13, 15, 16
 4. n.t. : 27
+5. n.t. : 25/1; a. : 25/3 phr. 2
