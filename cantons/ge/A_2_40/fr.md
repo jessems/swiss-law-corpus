@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 40"
 title: "Loi sur la responsabilité de l’Etat et des communes"
 lang: "fr"
-version: "2006-01-26"
-source: "https://www.lexfind.ch/tolv/177440/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31604"
 format: "pdf"
 ---
@@ -35,14 +35,12 @@ récursoire contre les magistrats, fonctionnaires ou agents.
 Art. 4 Responsabilité pour actes licites commis par des magistrats, fonctionnaires ou agents
 L’Etat de Genève et les communes du canton ne sont tenus de réparer le dommage résultant pour des tiers d’actes licites commis par leurs magistrats, fonctionnaires ou agents dans
 l’exercice de leurs fonctions ou dans l’accomplissement de leur travail que si l’équité l’exige.
-Art. 5 (2) Poursuites pénales
-Des poursuites pénales contre les membres du Conseil d’Etat, les membres de la Cour des comptes et contre les magistrats du pouvoir judiciaire pour les infractions commises par eux
-dans l’exercice de leurs fonctions ne peuvent être ouvertes qu’avec l’autorisation préalable du Grand Conseil, lequel délibère à huis clos.
+Art. 5 (3)
 Art. 6 Renvoi au code civil suisse
 Les dispositions précédentes sont soumises aux règles générales du code civil suisse appliquées à titre de droit cantonal supplétif.
 Art. 7 (1) Compétence et procédure
 1 Le Tribunal de première instance est compétent pour statuer sur les demandes fondées sur la présente loi.
-2 La loi de procédure civile est applicable.
+2 Le code de procédure civile suisse est applicable. (4)
 Art. 8 (1) Actions fondées sur la loi fédérale sur la poursuite pour dettes et la faillite
 La présente loi n’est pas applicable aux actions en responsabilité intentées contre l’Etat en vertu de l’article 5 de la loi fédérale sur la poursuite pour dettes et la faillite.
 Art. 9 (1) Autres corporations et établissements de droit public
@@ -70,10 +68,16 @@ Entrée en vigueur
 
 12.09.1996
 10.06.2005
+27.08.2009
+28.11.2010
 
 01.01.1997
 26.01.2006
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n. : (d. : 7-9 >> 9-11) 7-8
 2. n.t. : 5
+3. a. : 5
+4. n.t. : 7/2
