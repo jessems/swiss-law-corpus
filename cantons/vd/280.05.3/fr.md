@@ -3,197 +3,77 @@ jurisdiction: "VD"
 number: "280.05.3"
 title: "RÈGLEMENT concernant les autorités et organes extraordinaires chargés d'ordonner et d'exécuter un séquestre en dehors des jours et des heures officiels d'ouverture des offices judiciaires"
 lang: "fr"
-version: "1997-12-23"
-source: "https://www.lexfind.ch/tolv/98010/fr"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/280.05.3?id=729059ae-8b74-41bc-aed1-8ea63b0658a3"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19221"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 23.12.1997, entrée en vigueur le 23.12.1997 - Etat au 01.01.2011 (en vigueur)
-
 RÈGLEMENT
-280.05.3
-concernant les autorités et organes extraordinaires chargés d'ordonner et d'exécuter un
-séquestre en dehors des jours et des heures officiels d'ouverture des offices judiciaires
+
+concernant les autorités et organes extraordinaires chargés d'ordonner et d'exécuter un séquestre en dehors des jours et des heures officiels d'ouverture des offices judiciaires
+
 (RSq)
+
 du 23 décembre 1997
 
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
-A
 
-vu les articles 271 à 281 de la loi fédérale sur la poursuite pour dettes et la faillite (LP) vu l'article 39, alinéa 2, de la loi
-B
-d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (LVLP)
+vu les articles 271 à 281 de la loi fédérale sur la poursuite pour dettes et la faillite (LP)[^1]
+
+vu l'article 42b, alinéa 3, de la loi d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (LVLP)[^2]
+
 arrête
 
-Art. 1
-1
+###### Art. 1[^3]
 
-Le juge d'instruction de l'arrondissement pénal dans lequel se trouve le for du séquestre est compétent pour ordonner un
-séquestre en dehors des jours et heures officiels d'ouverture des offices judiciaires.
-Art. 2
-1
+<sup>1</sup> Le président du Tribunal des mesures de contrainte (ci-après : président) est compétent pour ordonner un séquestre en dehors des jours et heures officiels d'ouverture des offices judiciaires.
 
-La permanence est assurée par les juges d'instruction.
+###### Art. 2[^4]
 
-2
+<sup>1</sup> …
 
-Le requérant s'adresse au Centre d'engagement et de transmissions de la police cantonale (CET) qui le mettra en rapport
-avec le juge de service.
-Art. 3
-1
+<sup>2</sup> Le requérant s'adresse au Centre d'engagement et de transmissions de la police cantonale (CET) qui le mettra en rapport avec le président de service.
 
-La requête de séquestre est présentée par écrit. Elle doit contenir les indications essentielles prévues à l'article 272,
-A
-alinéa 1er LP . Elle doit être signée par le requérant ou son mandataire et accompagnée des pièces utiles (art. 45 LVLP).
-2
+###### Art. 3[^5]
 
-Il est admissible de présenter la requête de séquestre au moyen de la formule officielle 45 «Ordonnance de séquestre». La
-requête peut également être transmise par télécopie.
-Art. 4
-1
+<sup>1</sup> La requête de séquestre est présentée par écrit. Elle doit contenir les indications essentielles prévues à l'article 272, alinéa 1 LP[^1] .
 
-A
+<sup>2</sup> Il est admissible de présenter la requête de séquestre au moyen de la formule officielle 45 «Ordonnance de séquestre». La requête peut également être transmise par télécopie.
 
-Si les conditions du séquestre (art. 271, 272 LP ) sont remplies, le juge scelle l'ordonnance et fixe le montant de
-B
-l'émolument, conformément aux articles 8 et 48 OELP .
-2
-3
-4
+###### Art. 4[^6]
 
-Il perçoit ces frais immédiatement.
-Le juge peut exiger le dépôt immédiat de sûretés (art. 273 LP).
-Le mandataire professionnel peut se porter fort, par écrit, du paiement des émoluments et de la fourniture de sûretés.
+<sup>1</sup> Si les conditions du séquestre (art. 271, 272 LP[^1] ) sont remplies, le président scelle l'ordonnance et fixe le montant de l'émolument, conformément aux articles 8 et 48 OELP[^7] .
 
-Art. 5
-1
+<sup>2</sup> Il perçoit ces frais immédiatement.
 
-Le juge remet sans délai l'ordonnance de séquestre à la force publique et charge celle-ci de l'exécuter.
+<sup>3</sup> Le président peut exiger le dépôt immédiat de sûretés (art. 273 LP).
 
-2
+<sup>4</sup> Le mandataire professionnel peut se porter fort, par écrit, du paiement des émoluments et de la fourniture de sûretés.
 
-Le fonctionnaire chargé de l'exécution dresse procès-verbal des opérations effectuées. Le premier jour utile, il remet
-A
-l'ordonnance et le procès-verbal d'exécution à l'office des poursuites du for du séquestre conformément à l'article 274 LP .
-Art. 6
-1
+###### Art. 5[^8]
 
-Le juge saisi d'une requête du séquestre en vertu du présent règlement intervient à titre extraordinaire.
+<sup>1</sup> Le président remet sans délai l'ordonnance de séquestre à la force publique et charge celle-ci de l'exécuter.
 
-2
+<sup>2</sup> Le fonctionnaire chargé de l'exécution dresse procès-verbal des opérations effectuées. Le premier jour utile, il remet l'ordonnance et le procès-verbal d'exécution à l'office des poursuites du for du séquestre conformément à l'article 274 LP[^1] .
 
-Les opérations subséquentes du séquestre sont dans la compétence du juge ordinaire du séquestre, respectivement de
-l'office des poursuites du for du séquestre.
-Art. 7
-1
+###### Art. 6[^9]
 
-Le présent règlement entre en vigueur immédiatement.
+<sup>1</sup> Le président saisi d'une requête du séquestre en vertu du présent règlement intervient à titre extraordinaire.
 
-Tableau des modifications ( RSq )
+<sup>2</sup> Les opérations subséquentes du séquestre sont dans la compétence du juge ordinaire du séquestre, respectivement de l'office des poursuites du for du séquestre.
 
-280.05.3
+###### Art. 7
 
-en vigueur
-Etat au 01.01.2011
+<sup>1</sup> Le présent règlement entre en vigueur immédiatement.
 
-Règlement concernant les autorités et organes extraordinaires
-chargés d'ordonner et d'exécuter un séquestre en dehors des jours
-et des heures officiels d'ouverture des offices judiciaires (RSq)
-
-280.05.3-01
-
-du 23.12.1997
-
-(RA/FAO 1997 792)
-
-ev le 23.12.1997
-
-(RA/FAO 1997 792)
-
-modif. en
-
-(RA/FAO 17.12.2010)
-
-ev le 01.01.2011
-
-(RA/FAO 17.12.2010)
-
-bloc le 07.12.2010
-Actes liés
-Art.
-1
-21
-2
-3
-4
-5
-6
-
-Alinéa(s)
-
-2
-1
-1,2
-1
-1
-
-En vigueur le
-
-Etat
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-280.05.3
-
-Tableau des commentaires (RSq)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement concernant les autorités et organes extraordinaires chargés
-d'ordonner et d'exécuter un séquestre en dehors des jours et des heures
-officiels d'ouverture des offices judiciaires (RSq)
-du 23.12.1997
-Préambule
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. B : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
-
-Art. 3
-
-lien vers article
-
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. B : Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale sur la
-poursuite pour dettes et faillite (RS 281.35)
-Comm. B : Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale du
-11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^1]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^2]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^3]: Historique: Modif. 1 du 07.12.2010 (Modification Art. 1; entrée en vigueur au 01.01.2011)
+[^4]: Historique: Modif. 1 du 07.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^5]: Historique: Modif. 1 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^6]: Historique: Modif. 1 du 07.12.2010 (Modification Al. 1,2; entrée en vigueur au 01.01.2011)
+[^7]: Ordonnance du 23.09.1996 sur les émoluments perçus en application de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et faillite (RS 281.35)
+[^8]: Historique: Modif. 1 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^9]: Historique: Modif. 1 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^10]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
