@@ -1,18 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "E 2 05.05"
-title: "Règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales"
+title: "Règlement relatif à la formation spécifique des juges assesseurs de la chambre des assurances sociales de la Cour de justice"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175649/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31442"
 format: "pdf"
 ---
 
 Règlement relatif à la formation spécifique des
-juges assesseurs du Tribunal cantonal des
-assurances sociales
-(RFTCAS)
+juges assesseurs de la chambre des assurances
+sociales de la Cour de justice(3)
+(RFCAS)
 
 E 2 05.05
 
@@ -21,10 +21,10 @@ du 26 janvier 2005
 (Entrée en vigueur : 3 février 2005)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l'article 56T, lettre c, de la loi sur l'organisation judiciaire, du 22 novembre 1941, dans sa teneur résultant de la loi 9384, du 28 octobre 2004,
+vu l’article 117, alinéa 7, de la loi sur l’organisation judiciaire, du 26 septembre 2010, (3)
 arrête :
 Art. 1 Formation spécifique
-1 La formation spécifique dont doivent bénéficier les juges assesseurs du Tribunal cantonal des assurances sociales consiste en :
+1 La formation spécifique dont doivent bénéficier les juges assesseurs de la chambre des assurances sociales de la Cour de justice (3) consiste en :
 a) une licence en droit suisse ou une formation jugée équivalente, ou
 b) un brevet fédéral d'assurances sociales, ou
 c) une expérience professionnelle jugée équivalente dans le domaine des assurances sociales ou le domaine médical.
@@ -39,25 +39,28 @@ RSG
 
 Intitulé
 
-E 2 05.05
-
-R relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances
-sociales
-
 Date d'adoption
 
 Entrée en vigueur
 
-26.01.200547
+E 2 05.05
+
+R relatif à la formation spécifique des juges assesseurs de la chambre des assurances sociales de la
+Cour de justice
+
+26.01.2005
 
 03.02.2005
 
 28.02.2006
 18.05.2010
+01.01.2011
 
 28.02.2006
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+3. n.t. : rectification selon 7C/1, B 2 05 et 140, E 2 05 (intitulé du règlement, cons., 1/1 phr. 1)
