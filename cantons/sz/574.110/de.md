@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "574.110"
 title: "Spitalverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/85481/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85483/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17381"
 format: "pdf"
 ---
@@ -17,9 +17,7 @@ Spitalverordnung
 (Vom 22. Oktober 2003)
 
 Der Kantonsrat des Kantons Schwyz,
-2
-
-gestützt auf § 40 Buchstabe e der Kantonsverfassung, nach Einsicht in Bericht
+gestützt auf § 40 Buchstabe e der Kantonsverfassung,2 nach Einsicht in Bericht
 und Vorlage des Regierungsrates,
 
 beschliesst:
@@ -49,7 +47,6 @@ II. Betrieb von Spitälern
 1. Bewilligungspflicht
 
 1
-
 Der Betrieb eines Spitals oder einer vergleichbaren stationären Einrichtung
 bedarf der Bewilligung des Regierungsrates.
 2
@@ -61,7 +58,8 @@ c) die baulichen und betrieblichen Voraussetzungen erfüllt sind und die Einrich
 d) eine gesicherte finanzielle Grundlage vorhanden ist.
 3
 Der Regierungsrat kann die Bewilligung entziehen, mit Auflagen oder Bedingungen versehen, wenn eine oder mehrere Voraussetzungen entfallen.
-1.2.2004
+
+SRSZ 1.2.2011
 
 1
 
@@ -70,13 +68,11 @@ Der Regierungsrat kann die Bewilligung entziehen, mit Auflagen oder Bedingungen 
 
 2. Aufsicht
 
-1
-
 Der Regierungsrat übt die Oberaufsicht über die Spitalversorgung aus.
 Das zuständige Departement nimmt für den Regierungsrat die Aufsicht im
 Spitalwesen wahr, insbesondere die Aufsicht über Einrichtungen im Sinne von
 § 3.
-
+1
 2
 
 III. Spitalversorgung
@@ -97,15 +93,13 @@ Spitalinfrastruktur bedürfen.
 b) Freie Spitalwahl und Notfallaufnahme
 
 1
-
 Die Patienten haben die freie Wahl, sich in jenem Spital mit Leistungsvereinbarung im Kanton Schwyz behandeln zu lassen, das die benötigte Leistung anbietet.
 2
 Spitäler mit Leistungsvereinbarung sind verpflichtet, Notfälle aufzunehmen.
+
 §8
 
 c) Zuständigkeiten
-
-1
 
 Der Kanton und die Spitalträger mit Leistungsvereinbarung stellen gemeinsam
 die Grundversorgung sicher.
@@ -115,16 +109,17 @@ die Leistungsvereinbarungen ab und gewährt dafür Leistungsabgeltungen.
 3
 Die Spitalträger sind für die dafür benötigte Spitalinfrastruktur und deren
 wirtschaftliche Betriebsführung verantwortlich.
+1
+
 §9
 
 3. Spezialversorgung
-
-1
 
 Der Kanton sorgt für die Sicherstellung der Spezialversorgung.
 Der Regierungsrat schliesst dazu mit geeigneten Spitalträgern Verträge ab.
 3
 Er berücksichtigt das Angebot mit dem günstigsten Preis-Leistungsverhältnis.
+1
 2
 
 § 10
@@ -140,8 +135,6 @@ Der Regierungsrat erarbeitet die Spitalplanung und erlässt die Spitalliste.
 5. Leistungsauftrag
 a) Begriff und Inhalt
 
-1
-
 Abgestimmt auf die Spitalplanung und die Spitalliste wird nach Anhören der
 Spitalträger der Leistungsauftrag für die innerkantonale Spitalversorgung ausgearbeitet.
 2
@@ -149,6 +142,8 @@ Der Leistungsauftrag enthält die im Kanton zu erbringenden Leistungen der
 Grundversorgung, die Leistungserbringer und den dafür erforderlichen Globalkredit.
 3
 Der Leistungsauftrag wird in der Regel für eine Leistungsperiode von vier Jahren erteilt.
+1
+
 § 12
 
 b) Erteilung
@@ -159,14 +154,14 @@ durch den Kantonsrat.
 
 c) Genehmigung
 
-1
-
 Die Genehmigung erfolgt mit einem einzigen Beschluss und umfasst alle Teile
 des Leistungsauftrages. Verweigert der Kantonsrat die Genehmigung, unterbreitet der Regierungsrat einen revidierten Leistungsauftrag.
 2
 Die Staatswirtschaftskommission prüft als vorberatende Kommission den Leistungsauftrag und stellt dem Kantonsrat Antrag, ob die Genehmigung erteilt oder
 verweigert werden soll. Sie zieht eine Delegation der zuständigen ständigen
 Kommission des Kantonsrates zur Prüfung bei.
+1
+
 § 14
 
 d) Änderung
@@ -180,7 +175,6 @@ werden sollen.
 6. Leistungsvereinbarungen für die Grundversorgung
 
 1
-
 Gestützt auf den Leistungsauftrag schliesst der Regierungsrat mit einzelnen
 Spitalträgern jährlich eine Leistungsvereinbarung ab. Einzelne Teile einer Leistungsvereinbarung können für mehrere Jahre vereinbart werden.
 2
@@ -195,7 +189,8 @@ f) das Berichtswesen.
 3
 Kommt eine Leistungsvereinbarung nicht zu Stande, so legt der Regierungsrat
 die Mindestleistungen gemäss Abs. 2 abschliessend fest.
-1.2.2004
+
+SRSZ 1.2.2011
 
 3
 
@@ -208,8 +203,6 @@ A. Kanton
 1. Leistungsabgeltung
 a) Pauschalierung
 
-1
-
 Die Leistungsabgeltungen für Spitäler mit einer Leistungsvereinbarung werden
 leistungsbezogen im Voraus festgelegt.
 2
@@ -218,12 +211,13 @@ Globalbudgets erteilt.
 3
 Der Kanton trägt die Kosten der Leistungsvereinbarungen mit den einzelnen
 Spitalträgern.
+1
+
 § 17
 
 b) Globalkredit und Zusatzkredit
 
 1
-
 Der Globalkredit deckt zusammen mit den Leistungen der Patienten und der
 Versicherer den Aufwand, mit dem die Spitäler bei wirtschaftlicher Betriebsführung den Leistungsauftrag für die innerkantonale Spitalversorgung erfüllen können.
 2
@@ -232,11 +226,10 @@ Er umfasst eine ganze Leistungsperiode und hat die Wirkung eines Verpflichtungsk
 Wird ein Leistungsauftrag während der Leistungsperiode geändert und reicht
 dafür der bewilligte Globalkredit nicht aus, ist beim Kantonsrat ein Zusatzkredit
 zu beantragen.
+
 § 18
 
 c) Globalbudget und Nachkredit
-
-1
 
 Mit dem Globalbudget werden vom Kantonsrat die jährlichen Zahlungskredite
 des Globalkredites bewilligt, die zur Erfüllung der Leistungen gemäss den Leistungsvereinbarungen erforderlich sind.
@@ -245,8 +238,9 @@ Das Globalbudget bestimmt sich nach den Rahmenbedingungen der Leistungsprogramme
 3
 Reicht das Globalbudget wegen einer Änderung des Leistungsauftrages nicht
 aus, ist beim Kantonsrat ein Nachkredit zu beantragen.
-§ 19
 1
+
+§ 19
 
 d) Nachkalkulation und Übertragung von Gewinn und Verlust
 
@@ -257,6 +251,8 @@ Leistungsperiode und im Rahmen des Globalbudgets auf das Folgejahr übertragen w
 3
 Der Regierungsrat bestimmt die Rahmenbedingungen für die Nachkalkulation
 und für die Übertragung von Gewinn und Verlust.
+1
+
 4
 
 574.110
@@ -264,29 +260,25 @@ und für die Übertragung von Gewinn und Verlust.
 
 2. Fallabhängige Leistungen
 
-1
-
 Die fallabhängigen Leistungen werden je Leistungsgruppe festgelegt.
 Der Regierungsrat setzt nach Bedarf die Steuerungsgrössen, insbesondere die
 Anzahl der Fälle, die durchschnittlichen Fallgewichte und den Normpreis fest.
-
+1
 2
 
 § 21
 
 3. Fallunabhängige Leistungen
 
-1
-
 Der Regierungsrat bestimmt die durch den Kanton zu finanzierenden fallunabhängigen Leistungen, wie Leistungen der Aus- und Weiterbildung und der Vorhalteleistung für Notfälle.
 2
 Er legt dafür Mengen und Pauschalen fest, wobei für die Vorhalteleistung für
 Notfälle jedem Spital mit Leistungsvereinbarung ein Sockelbeitrag gewährt wird.
+1
+
 § 22
 
 4. Investitionszuschlag
-
-1
 
 Investitionsausgaben werden mit einem Investitionszuschlag auf dem Normpreis berücksichtigt.
 2
@@ -294,16 +286,18 @@ Die Investitionszuschläge sind in einen Erneuerungsfonds einzulegen und
 zweckgemäss zu verwenden.
 3
 Im Übrigen legt der Regierungsrat den Investitionszuschlag und dessen Rahmenbedingungen fest.
+1
+
 § 23
 
 5. Festlegung der Bemessungsgrundlagen
 
 1
-
 Der Regierungsrat berücksichtigt für die Festlegung der Bemessungsgrundlagen wie Steuerungsgrössen, Mengen, Pauschalen und Investitionszuschlag anerkannte Vergleichszahlen, wobei vergleichbare Mittelwerte nicht überschritten
 werden dürfen.
 2
 Er kann dafür Normen oder Richtlinien als verbindlich erklären.
+
 § 24
 
 6. Ausserkantonale Spitalbehandlung
@@ -315,14 +309,14 @@ B. Spitalträger
 
 Grundsatz
 
-1
-
 Soweit die Betriebskosten der Spitäler mit Leistungsvereinbarung nicht von
 den Patienten und ihren Versicherern sowie durch die Leistungsabgeltungen des
 Kantons gedeckt werden, haben dafür die Spitalträger aufzukommen.
 2
 Vorbehalten bleiben Verpflichtungen Dritter zur Übernahme ungedeckter Betriebskosten.
-1.2.2004
+1
+
+SRSZ 1.2.2011
 
 5
 
@@ -331,8 +325,6 @@ V. Steuerungsinstrumente und Controlling
 § 26
 
 1. Leistungs- und Kostenerfassung; Qualitätssicherung
-
-1
 
 Spitäler mit Leistungsvereinbarung sind verpflichtet:
 a) die Steuerungsinstrumente für die Leistungsabgeltung und Qualitätssicherung nach den Vorgaben des Regierungsrates umzusetzen;
@@ -343,37 +335,52 @@ c) dem Regierungsrat ihr Investitionsprogramm zur Genehmigung vorzulegen.
 2
 Kommt ein Spital dieser Verpflichtung nicht nach, kann der Anteil am Globalbudget in der Leistungsvereinbarung für das Folgejahr angemessen gekürzt
 werden.
+1
+
 § 27
 
 2. Controlling und Berichtswesen
 a) Spitalträger
 
-1
-
 Die Spitalträger sind für das Controlling in ihrem Spital verantwortlich und
 besorgen das Berichtswesen.
-Der Regierungsrat kann dafür Rahmenbedingungen festlegen.
-
 2
+Der Regierungsrat kann dafür Rahmenbedingungen festlegen.
+1
 
 § 28
 
 b) Kanton
-
-1
 
 Der Regierungsrat informiert den Kantonsrat im Rechenschaftsbericht über die
 Ausführung des Leistungsauftrages sowie die Einhaltung des Globalbudgets und
 des Globalkredites.
 2
 Das zuständige Departement überprüft die Ordnungsmässigkeit von Wirtschaftlichkeits-, Zweckmässigkeits- und Wirksamkeitsdaten.
-VI. Schlussbestimmungen
-§ 29
+1
+
+VI. Akut- und Übergangspflege 3
+§ 29 4
+
+Leistungserbringer und Finanzierung
+
+1
+Der Regierungsrat kann für die stationäre und ambulante Akut- und Übergangspflege mit einzelnen Leistungserbringern Leistungsvereinbarungen abschliessen und ihnen Investitionsbeiträge oder -zuschläge ausrichten.
+2
+Die Kosten dieser Pflege werden für längstens zwei Wochen vom Kanton übernommen, soweit sie nicht durch gesetzliche Verpflichtungen Dritter gedeckt
+werden.
+3
+Der Regierungsrat regelt die Einzelheiten, insbesondere das Durchführungsund Abrechnungsverfahren.
+
+6
+
+574.110
+VII. Schlussbestimmungen 5
+§ 30 6
 
 1. Finanzierungsausgleich
 
 1
-
 Der Regierungsrat nimmt auf den Zeitpunkt des Inkrafttretens dieser Verordnung einen einmaligen Finanzierungssausgleich unter den drei bestehenden
 Regionalspitälern vor.
 2
@@ -381,46 +388,52 @@ Die Ausgleichszahlungen sind durch die Spitalträger in einen Erneuerungsfonds z
 3
 Der Regierungsrat regelt die Einzelheiten und legt die Ausgleichszahlungen
 abschliessend fest.
-§ 30
+
+§ 31 7
 
 2. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-3
-a) die Spitalverordnung vom 24. Juni 1993;
+a) die Spitalverordnung vom 24. Juni 1993;8
 b) die Verordnung über die Spitalfinanzierung 2000-2003 vom 18. Dezember
-4
-2002.
-6
-
-574.110
-§ 31
+2002.9
+§ 32 10
 
 3. Referendum, Inkrafttreten
 
 1
-
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-5
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens und wird mit
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens11 und wird mit
 dem Vollzug beauftragt.
 
 1
-
-Abl 2003 1698.
+GS 20-428 mit Änderung vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22102d).
+2
 SRSZ 100.000.
 3
-GS 18-347.
+Fassung vom 20. Mai 2010.
 4
-Abl 2003 2.
+Fassung vom 20. Mai 2010.
 5
-Am 1. Januar 2004 in Kraft getreten (Abl 2003 2094).
-2
+Fassung vom 20. Mai 2010.
+6
+Umnummeriert am 20. Mai 2010.
+7
+Umnummeriert am 20. Mai 2010.
+8
+GS 18-347.
+9
+Abl 2003 2.
+10
+Umnummeriert am 20. Mai 2010.
+11
+Am 1. Januar 2004 in Kraft getreten (Abl 2003 2094); Änderung vom 20. Mai 2010 am 1.
+Januar 2011 (Abl 2010 2418).
 
-1.2.2004
+SRSZ 1.2.2011
 
 7
