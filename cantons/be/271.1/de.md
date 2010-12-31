@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/120296/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -600,8 +600,10 @@ Abs. 5 StPO),
 l
 
 die Fortsetzung von Haft zur Sicherung des Vollzugs eines Strafbefehls (Art. 440 Abs. 2 Bst. b
-StPO).
+StPO),
 
+m die Anordnung von Sicherheitshaft zur Sicherung von Rückversetzungsverfahren und
+nachträglichen richterlichen Entscheiden (Art. 38a SMVG). [Eingefügt am 15. 3. 2010]
 Art. 39
 2. Entscheide über Entsiegelungsgesuche
 Die Zuständigkeit für die Behandlung von Gesuchen um Entsiegelung von Aufzeichnungen und
@@ -1411,8 +1413,7 @@ Gerichtsbehörden und der Staatsanwaltschaft notwendig sind, in anderen Gesetzen
 Verordnung vorzunehmen.
 Art. 99
 Aufhebungen von Erlassen
-1 Folgende Erlasse werden aufgehoben:
-
+Folgende Erlasse werden aufgehoben:
 1. Dekret vom 9. November 1971 über die Arbeitsgerichte (BSG 162.71),
 2. Dekret vom 17. November 1938 betreffend das Handelsgericht (BSG 162.81),
 3. Dekret vom 16. März 1995 über die Mietämter (BSG 222.131.1),
@@ -1476,6 +1477,23 @@ Konkurs [EG SchKG; BSG 281.1])
 
 Art. 16 und Art. 17
 
+RRB Nr. 591 vom 21. 4. 2010 (BAG 10–44):
+2. Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung
+und zur Jugendstrafprozessordnung (EG ZSJ)
+2.1 Das Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung
+und zur Jugendstrafprozessordnung (EG ZSJ) tritt – unter Vorbehalt der nachfolgenden
+Festlegungen – am 1. Januar 2011 in Kraft.
+2.2 Artikel 97 Ziffer 2 EG ZSJ (Änderung des Gesetzes vom 28. Mai 1911 betreffend die Einführung
+des Schweizerischen Zivilgesetzbuches [EG ZGB; BSG 211.1]) ist, soweit die Artikel 83 bis 101,
+122 bis 125, 132, 139, 140 und 158 betreffend, gestützt auf den Regierungsratsbeschluss Nr.
+2110 vom 9. Dezember 2009 am 1. Januar 2010 vorzeitig in Kraft getreten.
+2.3 Artikel 97 Ziffer 3 EG ZSJ (Änderung des Einführungsgesetzes vom 16. März 1995 zum
+Bundesgesetz über Schuldbetreibung und Konkurs [EG SchKG; BSG 281.1]) ist, soweit die
+Artikel 3 bis 11 sowie 16 und 17 betreffend, gestützt auf den Regierungsratsbeschluss Nr. 2110
+vom 9. Dezember 2009 am 1. Januar 2010 vorzeitig in Kraft getreten.
 Anhang
-11.6.2009 EG
-BAG 09–148, in Kraft am 1. 1. 2010
+11.6.2009 G
+BAG 09–147, in Kraft am 1. 1. 2010 bzw. 1. 1. 2011
+Änderungen
+15.3.2010 G
+über den Straf- und Massnahmenvollzug, BAG 10–74 (II.), in Kraft am 1. 1. 2011
