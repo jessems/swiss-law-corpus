@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.41"
 title: "Arrêté concernant la commission administrative du service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55372/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55374/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10424"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la commission administrative
 du service cantonal des automobiles et de la navigation
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière;
@@ -29,7 +30,12 @@ sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
 
-Article premier3) 1La commission administrative du service cantonal des
+3)
+
+1
+
+Article premier
+La commission administrative du service cantonal des
 automobiles et de la navigation est chargée de statuer sur les mesures
 administratives découlant de la législation fédérale ou cantonale sur la
 circulation routière.
@@ -43,27 +49,26 @@ Art. 24)
 
 La commission se compose de trois membres:
 
-– le chef du service cantonal des automobiles et de la navigation, qui
-fonctionne comme président,
-– le commandant de la police cantonale,
-– un fonctionnaire du département, désigné par le chef du Département de la
-gestion du territoire.
+– le chef de la section juridique du service cantonal des automobiles et de la
+navigation, qui fonctionne comme président;
+– le chef de la police de la circulation (police neuchâteloise), qui peut être
+remplacé par un officier nommé de la police neuchâteloise;
+– l'inspecteur de la signalisation et de la circulation routière (service des ponts
+et chaussées).
 2
 
-En cas d'empêchement, le chef du service cantonal des automobiles et de la
-navigation est remplacé par le chef de la section des mesures administratives
-et conducteurs.
+En cas d'empêchement du chef de la section juridique du service cantonal
+des automobiles et de la navigation, la présidence est assurée par l'un des
+autres membres.
 3
 
-Les officiers nommés de la police cantonale fonctionnent comme suppléants
-du commandant.
-Art. 3 La commission statue sur:
+Abrogé
+
+Art. 35) La commission statue sur:
 a) les demandes de permis d'élèves conducteur, dans les cas prévus à l'article
 14, alinéas 2 et 3, LCR;
-b) le retrait d'un permis d'élève conducteur, d'un permis de conduire et d'un
-permis de moniteur de conduite, l'interdiction de circuler en Suisse ou de
-conduire un cycle ou un autre véhicule pour lequel aucun permis de
-conduire n'est exigé;
+b) l'avertissement ou le retrait du permis d'élève conducteur, d'un permis de
+conduire à l'essai, d'un permis de conduire, l'avertissement et le retrait de
 RLN XV 238
 1)
 RSN 761.10
@@ -72,14 +77,22 @@ RSN 761.100
 3)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 février 2010 (FO 2011 N° 2)
+er
+avec effet rétroactif au 1 avril 2010
+5)
+er
+Teneur selon A du 22 février 2010 (FO 2011 N° 2) avec effet rétroactif au 1 avril 2010
 
 1
 
 761.41
-c) la restitution conditionnelle d'un permis de conduire retiré pour une période
-assez longue (art. 17, al. 3, LCR);
-d) la restitution d'un permis de conduire retiré pour une période indéterminée;
+l'autorisation d'enseigner la conduite, l'interdiction de faire usage d'un
+permis de conduire étranger en Suisse ou de conduire un cycle ou un autre
+véhicule pour lequel aucun permis de conduire n'est exigé;
+c) le délai d'attente (art. 14 al. 2bis, 16c al. 4 et 16d al. 2 LCR);
+d) la restitution du permis de conduire ou du droit de faire usage d'un permis
+de conduire étranger en Suisse;
 e) l'abrogation d'une interdiction de conduire un cycle ou un autre véhicule
 pour lequel aucun permis n'est exigé, lorsque l'interdiction est d'une durée
 indéterminée;
@@ -89,8 +102,8 @@ g) la restitution d'un permis de conduire saisi par la police cantonale ou par l
 police communale;
 h) les autorisations d'aménager des pistes de motocross selon l'arrêté du
 Conseil d'Etat concernant les pistes et la pratique du motocross, du 28
-septembre 19795).
-Art. 46)
+septembre 19796).
+Art. 47)
 Art. 5
 
 1
@@ -100,8 +113,9 @@ En principe, la commission se réunit une fois par semaine.
 2
 
 Elle ne peut délibérer que si deux membres au moins sont présents.
+1
 
-Art. 6 1Les cas qui relèvent de la compétence de la commission lui sont
+Art. 6 Les cas qui relèvent de la compétence de la commission lui sont
 soumis par son président.
 2
 
@@ -112,7 +126,7 @@ renseignements complémentaires.
 
 Le service cantonal des automobiles et de la navigation assure le secrétariat.
 
-Art. 77)
+Art. 78)
 
 1
 
@@ -125,30 +139,40 @@ Ses décisions sont consignées dans un protocole.
 3
 
 Elles peuvent faire l'objet de recours au Département de la gestion du
-territoire, puis au Tribunal administratif, conformément à la loi sur la procédure
-et la juridiction administratives.
+territoire, puis au Tribunal cantonal, conformément à la loi sur la procédure et
+la juridiction administratives.
 Art. 8 L'arrêté concernant la commission administrative du service cantonal
-des automobiles, du 27 juin 19808), ainsi que toutes les autres dispositions
+9)
+des automobiles, du 27 juin 1980 , ainsi que toutes les autres dispositions
 contraires au présent arrêté sont abrogés.
+
+6)
+7)
+8)
+
+9)
+
+2
+
+RSN 761.50
+Abrogé par A du 7 décembre 1998 (FO 1998 N° 95)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 2 novembre 2010 (FO 2010 N° 51)
+er
+avec effet au 1 janvier 2011
+RLN VII 696
+
+761.41
 Art. 9
 
 1
 
-Le présent arrêté entrera en vigueur le 1er janvier 1991.
+er
+
+Le présent arrêté entrera en vigueur le 1 janvier 1991.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-6)
-7)
-8)
-
-2
-
-RSN 761.50
-Abrogé par A du 7 décembre 1998 (FO 1998 N° 95)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RLN VII 696
+3
