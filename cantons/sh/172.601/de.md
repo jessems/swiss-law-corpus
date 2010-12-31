@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SH"
 number: "172.601"
-title: "Vereinbarung betreffend die gemeinsamen Informatik-Strategieorgane von Kanton und Stadt Schaffhausen"
+title: "Vereinbarung über die E-Government- und Informatikstrategie sowie den gemeinsamen Informatikbetrieb"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/71353/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/71358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14126"
 format: "pdf"
 ---
@@ -12,17 +12,15 @@ format: "pdf"
 172.601
 
 Vereinbarung
-betreffend
-die gemeinsamen Informatik-Strategieorgane
-von Kanton und Stadt Schaffhausen
-vom 11./18. September 2001
+über die E-Government- und
+Informatikstrategie sowie den gemeinsamen
+Informatikbetrieb
+vom 9. November 2010 / 16. November 2010
 
-Der Regierungsrat des Kantons Schaffhausen
-und
-der Stadtrat der Stadt Schaffhausen,
-gestützt auf Art. 66 und Art. 92 Abs. 2 der Kantonsverfassung, Art. 4 des
-Organisationsgesetzes und Art. 28 der Verfassung der Einwohnergemeinde Schaffhausen,
-treffen die folgende Vereinbarung:
+Der Regierungsrat des Kantons Schaffhausen und der Stadtrat der
+Stadt Schaffhausen,
+gestützt auf Art. 107 der Kantonsverfassung,
+vereinbaren:
 
 I.
 
@@ -30,166 +28,338 @@ Allgemeines
 
 Art. 1
 1
-Um die bisherige Doppelfunktion der Kanton und Stadt Schaffhausen Zweck und
-Datenverarbeitung (KSD) als Beratungsorgan der Verwaltung und Anbie- Geltungsbereich
-terin von eigenen Informatikdienstleistungen zu entflechten, setzen Kanton Schaffhausen und Stadt Schaffhausen zur Vorbereitung und Umsetzung der Informatik-Strategie folgende gemeinsame Organe ein:
-a) eine Informatik-Konferenz von Kanton und Stadt Schaffhausen (im
-Folgenden Informatik-Konferenz);
-b) eine Informatik-Strategiestelle von Kanton und Stadt Schaffhausen
-(im Folgenden Informatik-Strategiestelle).
-2
-Die Kompetenzen der Stimmberechtigten und der Parlamente der beiden
-Gemeinwesen werden durch die vorliegende Vereinbarung nicht eingeschränkt.
+Der Kanton Schaffhausen (nachstehend Kanton) und die Einwoh- Zusammennergemeinde Schaffhausen (nachstehend Stadt) arbeiten in der arbeit
+E-Government- und Informatikstrategie sowie bei der Erbringung
+von Informatik Dienstleistungen für die beiden Verwaltungen zusammen.
+2 Die Kompetenzen der Stimmberechtigten und des Kantonsrates
+beziehungsweise des Grossen Stadtrates werden durch die vorliegende Vereinbarung nicht berührt.
 
-Amtsblatt 2001, S. 1423
+II.
+
+E-Government- und Informatikstrategie
+
+Art. 2
+Der Regierungsrat und der Stadtrat legen gemeinsam die Infor- Regierungsrat
+matik- und E-Governmentstrategie fest und entscheiden jeder für und Stadtrat
+sich über die Informatik- und E-Government-Projekte in seinem Zuständigkeitsbereich.
+1
+
+Amtsblatt 2010, S. 1687
 Schaffhauser Rechtsbuch 1997
 
-1/2002
+1/2019
 
 1
 
 172.601
 
-gemeinsame Informatik-Strategieorgane Kanton und Stadt Schaffhausen
+E-Government- und Informatikstrategievereinbarung Kanton und
+Stadt SH
+2 Sie entscheiden gemeinsam über Projekte, welche sowohl Stadt
+als auch Kanton dienen beziehungsweise von beiden Gemeinwesen angewendet werden und regeln die Finanzierung.
 
-Orientierungspflicht
-
-Art. 2
-Regierungsrat und Stadtrat orientieren sich gegenseitig, bevor sie Beschlüsse fassen, die grössere Auswirkungen auf die Tätigkeit der Informatik-Strategieorgane haben.
-
-II. Informatik-Konferenz
-
-Aufgaben
-
-Zusammensetzung
+E-GovernmentKernteam
 
 Art. 3
-1
-Die Informatik-Konferenz ist das Forum der Informatik-Anwenderinnen
-und -Anwender der Verwaltung.
-2
-Sie hat insbesondere die folgenden Aufgaben:
-a) Sie wirkt mit bei der Bedarfsermittlung und bei der Auswertung der
-Erfahrungen bei den Anwenderinnen und Anwendern;
-b) sie wirkt mit bei der Festlegung verwaltungsweiter InformatikStandards und bei der Priorisierung der Informatikprojekte;
-c) sie setzt sich ein für die Umsetzung der Informatik-Standards in der
-gesamten Verwaltung;
-d) sie unterstützt die Informatik-Strategiestelle.
+1 Das Kernteam besteht aus
+a) dem für die E-Government- und Informatikstrategie zuständigen
+Mitglied des Regierungsrates als Präsident oder Präsidentin
+und des Stadtrates als Vizepräsident oder Vizepräsidentin;
+b) zwei vom Stadtrat bestimmten Mitarbeitenden der Stadt;
+c) zwei vom Regierungsrat bestimmten Mitarbeitenden des Kantons;
+d) drei vom Regierungsrat bestimmten Fachpersonen, welche die
+Belange der Gemeinden und der Wirtschaft vertreten.
+2 Die Mitglieder werden auf die Amtsdauer ernannt, soweit sie nicht
+von Amtes wegen dem Kernteam angehören.
+3 Der Geschäftsführer oder die Geschäftsführerin und die Leitung
+der E-Government-Services der KSD gehören dem Kernteam von
+Amtes wegen an.
+4 Das Sekretariat wird durch die KSD besorgt.
 Art. 4
-1
-Die Informatik-Konferenz setzt sich zusammen aus:
-a) der Leiterin oder dem Leiter der Informatik-Strategiestelle (Vorsitz);
-b) je einer von jedem Departement sowie der Staatskanzlei bezeichneten
-kompetenten Person, in der Regel der Departementssekretärin oder
-dem Departementssekretär;
-c) je einer von jedem Referat sowie der Stadtkanzlei bezeichneten kompetenten Person;
-d) zwei Vertreterinnen bzw. Vertretern der KSD;
-e) einer Vertreterin oder einem Vertreter der weiteren angeschlossenen
-Gemeinden auf Vorschlag des Gemeindepräsidentenverbandes.
-2
-Die Mitglieder der KSD-Betriebskommission werden zu den Sitzungen
-der Informatik-Konferenz eingeladen. Sie haben beratende Stimme.
-
-III. Informatik-Strategiestelle
 
 Aufgaben
 
 2
+
+Aufgabe des Kernteams ist es, das E-Government im Kanton, der
+Stadt und den Gemeinden zu fördern und soweit möglich zu vereinheitlichen, insbesondere durch
+a) die Vertretung der Interessen der verschiedenen Ansprechpartner in Bezug auf die E-Government-Dienstleistungen;
+b) die Ausarbeitung des Vorgehensplanes zur Umsetzung der
+E-Government-Vorhaben im Kanton Schaffhausen;
+c) die Stellungnahme zu konkreten Projektanträgen und ihre Prüfung auf Übereinstimmung mit dem Vorgehensplan;
+d) die Evaluation von gemeinsamen Anwendungen;
+e) die regelmässige Durchführung des E-Government-Tages mit
+den Ansprechpartnern, an dem über die laufenden Projekte des
+Bundes und des Kantons informiert wird und Stellung genommen werden kann zum Vorgehensplan und zu wesentlichen
+E-Government-Vorhaben;
+f) die Information der Anwender und der Öffentlichkeit über das
+E-Government.
+
+Schaffhauser Rechtsbuch 1997
+
+E-Government- und Informatikstrategievereinbarung Kanton und
+Stadt SH
+
+172.601
 
 Art. 5
 1
-Die Informatik-Strategiestelle ist das verwaltungsinterne Fachorgan des
-Regierungsrates und des Stadtrates in allen Informatikbelangen.
-2
-Sie hat insbesondere die folgenden Aufgaben:
-Schaffhauser Rechtsbuch 1997
+Die Kosten für die gemeinsamen Informatikstrategieaufgaben Kosten
+werden im Verhältnis von 55 zu 45 Prozent von Kanton und Stadt
+getragen.
+2 Der Fachausschuss regelt das Nähere.
 
-gemeinsame Informatik-Strategieorgane Kanton und Stadt Schaffhausen
+III.
 
-172.601
+Gemeinsamer Informatik-Betrieb
 
-a) Vorbereitung und Weiterentwicklung der Informatik-Strategie von
-Kanton und Stadt;
-b) Erarbeiten von verwaltungsübergreifenden Informatikkonzepten in
-Zusammenarbeit mit der KSD;
-c) Aufbau und Führung eines verwaltungsweiten Informatikcontrollings
-sowie Führung einer Übersicht aller geplanten und in Arbeit stehenden Informatikprojekte (Projektportfolio).
-3
-Sie stellt dem Regierungsrat und dem Stadtrat in Absprache mit der Informatik-Konferenz und nach Konsultation der KSD Antrag über:
-a) die Festlegung der Standard-Software;
-b) die Festlegung der zwingend zentral wahrzunehmenden InformatikDienstleistungen;
-c) die Festlegung der zwingend einzuhaltenden Richtlinien bezüglich des
-Informatikeinsatzes.
+1.
+
+Name, Zweck und Organisation
+
 Art. 6
-Die Informatik-Strategiestelle handelt für das jeweils zuständige Gemein- Massgebliches
-Recht
-wesen nach dessen Vorschriften.
+1 Unter dem Namen KSD betreiben der Kanton Schaffhausen und
+Name und
+Zweck
+die Stadt Schaffhausen einen gemeinsamen Informatik-Betrieb.
+2 Zweck des Betriebes ist es, die für die Kantons- und die Stadtverwaltung erforderlichen Informatik-Dienstleistungen kostengünstig und sicher zu erbringen.
+
 Art. 7
-Die Informatik-Strategiestelle ist administrativ dem für Informatikbelan- Organisatorische
-ge zuständigen kantonalen Departement zugeordnet. Das Arbeitsverhältnis Zuordnung,
-Stellenbesetzung
-richtet sich nach kantonalem Recht.
-und
-Stellvertretung
-2
-Die Stelle wird in den Stellenplan des Kantons aufgenommen.
-3
-Der Regierungsrat entscheidet im Einvernehmen mit dem Stadtrat über
-die Stellenbesetzung.
-4
-Das zuständige Departement gewährleistet die Stellvertretung der Stelleninhaberin bzw. des Stelleninhabers.
-5
-Das zuständige Mitglied des Regierungsrates holt bei Personalmassnahmen die Meinungsäusserung des zuständigen Stadtratsmitgliedes ein.
-1
+Organe der KSD sind der Fachausschuss und die Geschäftsleitung
+
+Organe
 
 Art. 8
-Die Stadt leistet einen Beitrag von 45 % an die Besoldungskosten (ein- Kostentragung
-schliesslich Sozialleistungen) der Informatik-Strategiestelle.
-2
-Das zuständige Mitglied von Regierungsrat und Stadtrat sprechen sich
-über die Budgetierung und Verrechnung ab.
-3
-Im Hinblick auf eine allfällige Anpassung der Kostenverteilung erfasst
-die Informatik-Strategiestelle die für die beiden Vertragsparteien erbrachten Leistungen.
-1
+Der Fachausschuss besteht aus der Präsidentin oder dem Präsi- Fachausschuss
+denten, der Vizepräsidentin oder dem Vizepräsidenten sowie drei
+weiteren Mitgliedern, die sich durch besondere Eignung auszeichnen. Sie werden vom Regierungsrat und dem Stadtrat auf die gesetzliche Amtsdauer gewählt.
+Art. 9
+Der Fachausschuss ist das oberste leitende Organ der KSD. Er Aufgaben
+fasst alle strategischen und operativen Entscheide, die nicht einem
+anderen Organ beziehungsweise dem Regierungsrat und dem
+Stadtrat übertragen sind, insbesondere
+a) die Festsetzung der Geschäftsstrategie sowie der Qualitätsund Sicherheitspolitik der KSD;
+b) Beschlussfassung über die Betriebsziele;
+c) Erteilung der für die Betriebsführung notwendigen Weisungen;
+d) Vorbereitung der Anstellung des Geschäftsführers oder der Geschäftsführerin;
+e) Anstellung der Mitglieder der Geschäftsleitung;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2002
+1/2011
 
 3
 
 172.601
 
-gemeinsame Informatik-Strategieorgane Kanton und Stadt Schaffhausen
-
-IV. Schlussbestimmungen
-
-Vorbehalt der
-parlamentarischen Zustimmung
-
-Art. 9
-Diese Vereinbarung steht unter dem Vorbehalt der Genehmigung der entsprechenden Stellenplanänderung durch den Grossen Rat und der Bewilligung der erforderlichen Kredite durch die zuständigen Behörden von Kanton und Stadt.
-
-Geltungsdauer
-und Auflösung
-
+E-Government- und Informatikstrategievereinbarung Kanton und
+Stadt SH
+f) Antragstellung in Bezug auf Budget, Rechnung und Geschäftsbericht;
+g) Überwachung der Geschäftsleitung.
 Art. 10
-Die Vereinbarung wird unter Vorbehalt von Artikel 9 auf unbefristete Zeit
-abgeschlossen. Sie kann unter Beachtung einer einjährigen Kündigungsfrist auf jedes Jahresende gekündigt werden.
+
+Sitzungen
+
+Der Fachausschuss wird durch die Präsidentin oder den Präsidenten einberufen, so oft es die Geschäfte erfordern.
+2 Der Regierungsrat, der Stadtrat, jedes Mitglied und der Geschäftsführer oder die Geschäftsführerin können unter Angabe der
+Gründe die Einberufung einer Sitzung des Fachausschusses verlangen. Sie ist in diesem Fall innert 14 Tagen vom Eingang des
+Begehrens an gerechnet einzuberufen.
+3 Der Fachausschuss ist beschlussfähig, wenn die Mehrheit der
+Mitglieder anwesend und stimmberechtigt ist.
+4 Das Sekretariat wird durch die KSD besorgt.
+5 Der Geschäftsführer oder die Geschäftsführerin nimmt an der Sitzung mit beratender Stimme und dem Recht auf Antragstellung teil.
+6 Der Fachausschuss kann weitere Fachpersonen beiziehen.
+7 Der Fachausschuss kann Geschäfte von untergeordneter Bedeutung der Präsidentin oder dem Präsidenten oder einem seiner Mitglieder übertragen.
+1
+
+Art. 11
+Geschäftsleitung
+
+1
+Die Geschäftsleitung besteht aus dem Geschäftsführer oder der
+Geschäftsführerin und den Mitarbeitenden, die eine Abteilung der
+KSD leiten.
+2
+Der Geschäftsführer oder die Geschäftsführerin wird auf Vorschlag des Fachausschusses vom Regierungsrat und vom Stadtrat
+bestimmt.
+3 Der Fachausschuss bestimmt die Mitarbeitenden, die eine Abteilung leiten.
+
+Art. 12
+Aufgaben der
+Geschäftsleitung
+
+4
+
+1 Der Geschäftsführer oder die Geschäftsführerin führt unter Mitwirkung der Mitglieder der Geschäftsleitung die Geschäfte der KSD.
+Vorbehalten bleiben die Befugnisse des Fachausschusses beziehungsweise des Regierungsrates und des Stadtrates.
+2 Der Fachausschuss erlässt das Pflichtenheft des Geschäftsführers beziehungsweise der Geschäftsführerin und der Mitglieder der
+Geschäftsleitung.
+
+Schaffhauser Rechtsbuch 1997
+
+E-Government- und Informatikstrategievereinbarung Kanton und
+Stadt SH
+
+2.
+
+172.601
+
+Finanzierung
+
+Art. 13
+1
+Die KSD verrechnet ihre Dienstleistungen zugunsten von Kanton Laufender
+und Stadt grundsätzlich zu kostendeckenden Preisen und finanziert Betrieb
+damit ihren Betrieb.
+2 Regierungsrat und Stadtrat legen die Verrechnungspreise so fest,
+dass der kostendeckende Betrieb sichergestellt ist.
+
+Art. 14
+Allgemeine Investitionen werden im Verhältnis von 55 zu 45 in die Investitionen
+Investitionsrechnung von Kanton beziehungsweise Stadt aufgenommen.
+2 Spezielle von einem der Eigentümer veranlasste Investitionen
+werden von diesem allein in die Investitionsrechnung aufgenommen.
+3 Die KSD vergütet Kanton und Stadt jährlich die für die Verzinsung
+und Amortisation erforderlichen Mittel. Die Finanzverwaltung beziehungsweise die Zentralverwaltung legen gemeinsam den Zinssatz fest.
+4 Die KSD führt einen Nachweis über die budgetierten und abgerechneten Investitionen im Anhang zu ihrem Budget beziehungsweise zu ihrer Rechnung. Über die Kreditfreigabe entscheidet der
+Fachausschuss.
+1
+
+Art. 15
+Betriebsüberschüsse und Betriebsdefizite werden im Verhältnis von Betriebsüberschüsse und 55 zu 45 auf Kanton und Stadt verteilt.
+defizite
+
+Art. 16
+1 Leistungen der Kantons- oder Stadtverwaltung zugunsten der
+Verrechnungen
+KSD werden grundsätzlich zu vollen Kosten verrechnet.
+2 Der Fachausschuss regelt mit dem entsprechenden Gemeinwesen die zu erbringenden Leistungen sowie die Entschädigungen.
+Können sie sich nicht einigen, entscheiden Regierungs- und Stadtrat.
+
+Art. 17
+1 Die KSD ist eine WoV-Dienststelle nach kantonalem Recht.
+
+Schaffhauser Rechtsbuch 1997
+
+Budget und
+Rechnung
+
+1/2011
+
+5
+
+172.601
+
+E-Government- und Informatikstrategievereinbarung Kanton und
+Stadt SH
+2 Das Budget und die Rechnung bedarf im Rahmen der jeweiligen
+Budgets- und Rechnungen der Trägergemeinwesen der übereinstimmenden Bewilligung.
+3 Der Fachausschuss sorgt dafür, dass das Budget und die Rechnung nach den Terminplänen von Kanton und Stadt so rechtzeitig
+erstellt werden, dass sie mit der Kantons- resp. Stadtrechnung vom
+Regierungsrat beziehungsweise Stadtrat beraten und dem Kantonsrat resp. dem Grossen Stadtrat unterbreitet werden können.
+
+Art. 18
+Eigentum
+
+Die Vermögenswerte der KSD stehen im Gesamteigentum der beiden Partner.
+
+3.
+
+Weitere Bestimmungen
+
+Art. 19
+Anwendbares
+Recht
+
+Unter Vorbehalt abweichender Bestimmungen ist auf den gemeinsamen Betrieb KSD das kantonale Recht anwendbar. Insbesondere sind das kantonale Personalrecht und die kantonalen Entscheide über das Besoldungswesen anwendbar.
+2 Regierungsrat und Stadtrat regeln die Entschädigung der Mitglieder des Fachausschusses und der Mitglieder des Kernteams, die
+nicht der Kantons- oder Stadtverwaltung angehören.
+1
+
+Art. 20
+Personaladministration
+
+Buchführung
+
+6
+
+1 Die Personaladministration erfolgt durch das kantonale Personalamt.
+2 Bei Anstellungen sowie in Bezug auf die Besoldungsfestlegung
+hat die Geschäftsleitung das Einverständnis des Personalamtes
+einzuholen. Können sich Geschäftsleitung und Personalamt nicht
+einigen, entscheiden Regierungs- und Stadtrat.
+
+Art. 21
+1 Die KSD führt ihre Bücher selber.
+2 Die Finanzverwaltung des Kantons beziehungsweise die Zentralverwaltung der Stadt stellen der KSD sofern notwendig die erforderlichen Mittel zur Sicherstellung der Liquidität im Verhältnis von
+55 zu 45 Prozent zur Verfügung. Die Mittel sind marktgerecht zu
+verzinsen; die Finanzverwaltung beziehungsweise die Zentralverwaltung legen gemeinsam den Zinssatz fest.
+
+Schaffhauser Rechtsbuch 1997
+
+E-Government- und Informatikstrategievereinbarung Kanton und
+Stadt SH
+
+172.601
+
+Art. 22
+1
+Die beiden Parteien verpflichten sich, die von ihnen benötigten In- Ausschliesslichformatik Dienstleistungen grundsätzlich von der KSD erbringen zu keit
+lassen.
+2
+Im Einvernehmen mit dem Fachausschuss können für spezielle
+Informatik Dienstleistungen Dritte beigezogen werden, wenn die
+KSD fachlich zur Erbringung nicht geeignet oder zur wirtschaftlichen Erfüllung nicht in der Lage ist.
+
+Art. 23
+Die KSD arbeitet wenn möglich mit den kantonalen und städtischen Zusammenarbeit
+Anstalten und Betrieben zusammen
+Art. 24
+1 Die KSD erbringt für andere Gemeinwesen, namentlich für die
+Arbeit für Dritte
+Gemeinden des Kantons Schaffhausen, oder Dritte Informatik
+Dienstleistungen zu mindestens kostendeckenden Preisen.
+2 Sie stellt dabei sicher, dass die Leistungserbringung für Dritte für
+Kanton und Stadt zu keinen finanziellen Nachteilen führt und die für
+sie zu erbringenden Dienstleistungen nicht beeinträchtigt.
+
+IV.
+
+Schlussbestimmung
+
+Art. 25
+Die Informatik Strategiestelle wird in die KSD integriert.
+
+InformatikStrategiestelle
+
+Art. 26
+Für das Jahr 2011 führt die Stadt die Bücher der KSD im bisheri- Buchführung
+gen Umfang weiter.
+Art. 27
+Mit dem Inkrafttreten dieses Vertrages werden der Zusammenar- Aufhebung bisbeitsvertrag zwischen Kanton und Stadt Schaffhausen auf dem herigen Rechts
+Gebiet der Datenverarbeitung vom 12. Februar 1972 sowie die
+Vereinbarung betreffend die gemeinsamen Informatik-Strategieorgane von Kanton und Stadt Schaffhausen vom 11./18. September 2001 aufgehoben.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+7
+
+172.601
 
 Inkrafttreten
 
-Art. 11
+E-Government- und Informatikstrategievereinbarung Kanton und
+Stadt SH
+Art. 28
+Diese Vereinbarung tritt am 1. Januar 2011 in Kraft.
+2 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung sowie in die städtische Erlasssammlung aufzunehmen.
 1
-Die Vereinbarung tritt am 1. Juli 2001 in Kraft.
-2
-Die Vereinbarung ist im Amtsblatt zu veröffentlichen 1), in die kantonale
-Gesetzessammlung und in die städtische Erlasssammlung aufzunehmen.
 
 Fussnoten:
-1) Amtsblatt 2001, S. 1423
+1) Amtsblatt 2010, S. 1687.
 
-4
+8
 
 Schaffhauser Rechtsbuch 1997
