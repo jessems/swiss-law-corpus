@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/128412/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -490,8 +490,8 @@ Verwaltungsregionen und Verwaltungskreise
 Verwaltungseinheiten des Kantons.
 2 Eine Verwaltungsregion umfasst einen oder mehrere Verwaltungskreise und legt die
 
-Zuständigkeitsgebiete für die Enteignungsschätzungskommissionen, die Einigungsämter, die
-Grundbuchführung und die Durchführung von Schuldbetreibungen und Konkursen fest.
+Zuständigkeitsgebiete für die Grundbuchführung und die Durchführung von Schuldbetreibungen und
+Konkursen fest. [Fassung vom 11. 6. 2009]
 3 Das Kantonsgebiet wird wie folgt in fünf Verwaltungsregionen und in die entsprechenden
 
 Verwaltungskreise eingeteilt:
@@ -764,7 +764,8 @@ Kantonsvertretern,
 
 f
 
-die Einzelheiten der Sprachregelung im Verwaltungskreis Biel/Bienne, [Fassung vom 28. 3. 2006]
+die Einzelheiten der Sprachregelung im Verwaltungskreis Biel/Bienne und für die regionalen
+Behörden im Verwaltungskreis Seeland, [Fassung vom 11. 6. 2009]
 
 g
 
@@ -792,6 +793,7 @@ Art. 52
 Folgende Erlasse werden geändert:
 1. Gesetz vom 5. November 1992 über das öffentliche Dienstrecht [Aufgehoben durch
 Personalgesetz vom 16. 9. 2004; BSG 153.01] (Personalgesetz)
+
 2. Gesetz vom 7. Februar 1990 über die Stellenschaffung, -plafonierung und -bewirtschaftung [BSG
 153.02]
 
@@ -847,7 +849,6 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 10. Einwohnergemeinde Rapperswil (BE),
 11. Einwohnergemeinde Schüpfen,
 12. Einwohnergemeinde Seedorf (BE).
-
 2. Deutschsprachiger Amtsbezirk Aarwangen mit Hauptort Aarwangen:
 1. Einwohnergemeinde Aarwangen,
 2. Einwohnergemeinde Auswil,
@@ -856,9 +857,9 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 5. Einwohnergemeinde Busswil bei Melchnau,
 6. Einwohnergemeinde Gondiswil,
 7. ... [Aufgehoben am 8. 8. 2006]
-8. Einwohnergemeinde Kleindietwil,
+8. ... [Aufgehoben am 27. 4. 2010]
 9. Einwohnergemeinde Langenthal,
-10. Einwohnergemeinde Leimiswil,
+10. ... [Aufgehoben am 27. 4. 2010]
 11. Einwohnergemeinde Lotzwil,
 12. Einwohnergemeinde Madiswil,
 13. Einwohnergemeinde Melchnau,
@@ -896,7 +897,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 1. Einwohnergemeinde Arch,
 2. Einwohnergemeinde Büetigen,
 3. Einwohnergemeinde Büren an der Aare,
-4. Einwohnergemeinde Busswil bei Büren,
+4. ... [Aufgehoben am 25. 11. 2010]
 5. Einwohnergemeinde Diessbach bei Büren,
 6. Einwohnergemeinde Dotzigen,
 7. Einwohnergemeinde Lengnau (BE),
@@ -953,6 +954,7 @@ Die in Artikel 38 Organisationsgesetz umschriebenen Amtsbezirke umfassen folgend
 16. Einwohnergemeinde Tramelan,
 17. Einwohnergemeinde Vauffelin,
 18. Einwohnergemeinde Villeret.
+
 8. Deutschsprachiger Amtsbezirk Erlach mit Hauptort Erlach:
 1. Einwohnergemeinde Brüttelen,
 2. Einwohnergemeinde Erlach,
@@ -1178,7 +1180,6 @@ und der Amtsgrenze Biel-Nidau.
 7. Einwohnergemeinde Reutigen,
 8. Einwohnergemeinde Spiez,
 9. Einwohnergemeinde Wimmis.
-
 18. Deutschsprachiger Amtsbezirk Oberhasli mit Hauptort Meiringen:
 1. Einwohnergemeinde Gadmen,
 2. Einwohnergemeinde Guttannen,
@@ -1186,6 +1187,7 @@ und der Amtsgrenze Biel-Nidau.
 4. Einwohnergemeinde Innertkirchen, [Fassung vom 17. 2. 2003]
 5. Einwohnergemeinde Meiringen,
 6. Gemischte Gemeinde Schattenhalb.
+
 19. Deutschsprachiger Amtsbezirk Obersimmental mit Hauptort Blankenburg:
 1. Einwohnergemeinde Boltigen, [Fassung vom 5. 5. 2009]
 2. Einwohnergemeinde Lenk,
@@ -1196,10 +1198,10 @@ und der Amtsgrenze Biel-Nidau.
 2. Einwohnergemeinde Lauenen,
 3. Einwohnergemeinde Saanen.
 21. Deutschsprachiger Amtsbezirk Schwarzenburg mit Hauptort Schwarzenburg:
-1. Einwohnergemeinde Albligen,
+1. ... [Aufgehoben am 19. 11. 2010]
 2. Einwohnergemeinde Guggisberg, [Fassung vom 25.11.2004]
 3. Gemischte Gemeinde Rüschegg,
-4. Einwohnergemeinde Wahlern. [Fassung vom 26. 11. 2003]
+4. Einwohnergemeinde Schwarzenburg. [Fassung vom 19. 11. 2010]
 
 22. Deutschsprachiger Amtsbezirk Seftigen mit Hauptort Belp:
 1.
@@ -1314,7 +1316,7 @@ Gemeinden.
 1. Einwohnergemeinde Attiswil,
 2. Einwohnergemeinde Berken,
 3. Einwohnergemeinde Bettenhausen,
-4. Einwohnergemeinde Bollodingen,
+4. ... [Aufgehoben am 10. 8. 2010]
 5. Einwohnergemeinde Farnern,
 6. Einwohnergemeinde Graben,
 7. Einwohnergemeinde Heimenhausen,
@@ -1338,7 +1340,7 @@ Gemeinden.
 25. Einwohnergemeinde Wiedlisbach,
 26. Gemischte Gemeinde Wolfisberg.
 Anhang II [Eingefügt am 28. 3. 2006]
-zu Artikel 39a
+zu Artikel 39a Organisationsgesetz
 Die in Artikel 39a umschriebenen Verwaltungsregionen und Verwaltungskreise umfassen folgende
 Gemeinden:
 1. Französischsprachige Verwaltungsregion Berner Jura und französischsprachiger
@@ -1417,7 +1419,6 @@ a) Verwaltungskreis Biel/Bienne [Fassung vom 11. 6. 2009]
 19. ... [Aufgehoben am 11. 8. 2009]
 20. Einwohnergemeinde Twann-Tüscherz. [Fassung vom 11. 8. 2009]
 Dazu kommt das Gebiet des Bielersees bis zur Kantonsgrenze Bern-Neuenburg.
-
 b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 1. Einwohnergemeinde Aarberg,
 2. Einwohnergemeinde Arch,
@@ -1427,7 +1428,7 @@ b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 6. Einwohnergemeinde Büetigen,
 7. Einwohnergemeinde Bühl,
 8. Einwohnergemeinde Büren an der Aare,
-9. Einwohnergemeinde Busswil bei Büren,
+9. ... [Aufgehoben am 25. 11. 2010]
 10. Einwohnergemeinde Diessbach bei Büren,
 11. Einwohnergemeinde Dotzigen,
 12. Einwohnergemeinde Epsach,
@@ -1470,14 +1471,14 @@ b) Verwaltungskreis Seeland [Fassung vom 11. 6. 2009]
 3. Deutschsprachige Verwaltungsregion Emmental-Oberaargau:
 a) Verwaltungskreis Oberaargau
 1. Einwohnergemeinde Aarwangen,
-
 2. Einwohnergemeinde Attiswil,
 3. Einwohnergemeinde Auswil,
+
 4. Einwohnergemeinde Bannwil,
 5. Einwohnergemeinde Berken,
 6. Einwohnergemeinde Bettenhausen,
 7. Einwohnergemeinde Bleienbach,
-8. Einwohnergemeinde Bollodingen,
+8. ... [Aufgehoben am 10. 8. 2010]
 9. Einwohnergemeinde Busswil bei Melchnau,
 10. Einwohnergemeinde Eriswil,
 11. Einwohnergemeinde Farnern,
@@ -1489,9 +1490,9 @@ a) Verwaltungskreis Oberaargau
 17. Einwohnergemeinde Herzogenbuchsee,
 18. Einwohnergemeinde Huttwil,
 19. Einwohnergemeinde Inkwil,
-20. Einwohnergemeinde Kleindietwil,
+20. ... [Aufgehoben am 27. 4. 2010]
 21. Einwohnergemeinde Langenthal,
-22. Einwohnergemeinde Leimiswil,
+22. ... [Aufgehoben am 27. 4. 2010]
 23. Einwohnergemeinde Lotzwil,
 24. Einwohnergemeinde Madiswil,
 25. Einwohnergemeinde Melchnau,
@@ -1513,9 +1514,9 @@ a) Verwaltungskreis Oberaargau
 41. Einwohnergemeinde Seeberg,
 42. Einwohnergemeinde Thörigen,
 43. Einwohnergemeinde Thunstetten,
-
 44. ... [Aufgehoben am 13. 10. 2009]
 45. Einwohnergemeinde Ursenbach,
+
 46. Einwohnergemeinde Walliswil bei Niederbipp,
 47. Einwohnergemeinde Walliswil bei Wangen,
 48. Einwohnergemeinde Walterswil (BE),
@@ -1556,8 +1557,8 @@ b) Verwaltungskreis Emmental
 27. Einwohnergemeinde Rüderswil,
 28. Einwohnergemeinde Rüdtligen-Alchenflüh,
 29. Einwohnergemeinde Rüegsau,
-
 30. Einwohnergemeinde Rumendingen,
+
 31. Einwohnergemeinde Rüti bei Lyssach,
 32. Einwohnergemeinde Schangnau,
 33. Einwohnergemeinde Signau,
@@ -1570,6 +1571,7 @@ b) Verwaltungskreis Emmental
 40. Einwohnergemeinde Wynigen,
 41. Einwohnergemeinde Wiler bei Utzenstorf,
 42. Einwohnergemeinde Zielebach.
+
 4. Deutschsprachige Verwaltungsregion Bern-Mittelland
 Verwaltungskreis Bern-Mittelland
 1.
@@ -1578,7 +1580,7 @@ Verwaltungskreis Bern-Mittelland
 
 2.
 
-Einwohnergemeinde Albligen,
+... [Aufgehoben am 19. 10. 2010]
 
 3.
 
@@ -1625,8 +1627,8 @@ Einwohnergemeinde Bern,
 24. Einwohnergemeinde Freimettigen,
 25. Einwohnergemeinde Gelterfingen,
 26. Einwohnergemeinde Gerzensee,
-
 27. Einwohnergemeinde Golaten,
+
 28. Einwohnergemeinde Grafenried,
 29. Einwohnergemeinde Grosshöchstetten,
 30. Einwohnergemeinde Guggisberg,
@@ -1690,7 +1692,7 @@ Einwohnergemeinde Bern,
 87. Einwohnergemeinde Trimstein,
 88. Einwohnergemeinde Urtenen-Schönbühl,
 89. Einwohnergemeinde Vechigen,
-90. Einwohnergemeinde Wahlern,
+90. Einwohnergemeinde Schwarzenburg, [Fassung vom 19. 10. 2010]
 91. Einwohnergemeinde Wald (BE),
 92. Einwohnergemeinde Walkringen,
 93. Einwohnergemeinde Wichtrach,
@@ -1804,10 +1806,10 @@ anliegenden Gemeinden.
 Anhang III
 20.6.1995 G
 BAG 95–116, in Kraft am 1. 1. 1996
-
 Änderungen
 19.2.1997 V
 BAG 97–27, in Kraft am 1. 7. 1996
+
 1.12.1999 G
 über die Finanzkontrolle, BAG 00–29 (Art. 30), in Kraft am 1. 1. 2001
 30.1.2001 GRB
@@ -1855,11 +1857,11 @@ BAG 06–99, in Kraft am 1. 1. 2007
 BAG 07–88, in Kraft am 1. 1. 2008
 16.10.2007 GRB
 BAG 07–139, in Kraft am 1. 1. 2008 bzw. 1. 1. 2009
-
 31.3.2008 G
 Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 29.4.2008 GRB
 BAG 08–59, in Kraft am 1. 1. 2009
+
 5.8.2008 GRB
 BAG 08–104, in Kraft am 1. 1. 2010
 5.8.2008 GRB
@@ -1872,10 +1874,18 @@ BAG 09–43, in Kraft am 1. 7. 2009
 BAG 09–98, in Kraft am 1. 11. 2009
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
-am 1. 1. 2010
+am 1. 1. 2010 bzw. 1. 1. 2011 (Art. 39a und 50);RRB Nr. 591 vom 21. 4. 2010; BAG 10–44
 11.8.2009 GRB
 BAG 09–79, in Kraft am 1. 1. 2010
 2.9.2009 EG
 zum Bundesgesetz über die Hilfe an Opfer von Straftaten, BAG 10–43 (Art. 16), in Kraft am 1. 7. 2010
 13.10.2009 GRB
 BAG 09–107, in Kraft am 1. 1. 2010
+27.4.2010 GRB
+BAG 10–42, in Kraft am 1. 1. 2011
+10.8.2010 GRB
+BAG 10–110, in Kraft am 1. 1. 2011
+19.10.2010 GRB
+BAG 10–111, in Kraft am 1. 1. 2011
+25.11.2010 GRB
+BAG 10–112, in Kraft am 1. 1. 2011
