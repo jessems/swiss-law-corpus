@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "818.11"
 title: "Vollziehungsbeschluss zum Bundesgesetz über den Verkehr mit Giften (Giftgesetz)"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/27771/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/27773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5948"
 format: "pdf"
 ---
@@ -38,29 +38,36 @@ b) das Amt für Umwelt;
 c) das Landwirtschaftliche Institut des Kantons Freiburg als kantonaler
 Pflanzenschutzdienst;
 d) der Kantonsapotheker.
+Art. 2
 
+Bewilligungen
+
+1 Das Kantonale Laboratorium erteilt die allgemeinen Bewilligungen zum
+
+Verkehr mit Giften (Bewilligungen A, B, C und D) und die
+Sonderbewilligungen zur Schädlingsbekämpfung mit hochgiftigen Gasen
+und Nebeln.
 1
 
 Verkehr mit Giften – B
 
 818.11
 
-Art. 2
-Bewilligungen
-1 Das Kantonale Laboratorium erteilt die allgemeinen Bewilligungen zum
-Verkehr mit Giften (Bewilligungen A, B, C und D) und die
-Sonderbewilligungen zur Schädlingsbekämpfung mit hochgiftigen Gasen
-und Nebeln.
 2 Es stellt die Giftbücher und Giftscheine aus.
-3 Die Gemeinden sind befugt, gemäss Richtlinien der Direktion,
+3
+
+Die Gemeinden sind befugt, gemäss Richtlinien der Direktion,
 Giftscheine für Gifte der Klasse 2 auszustellen.
 4 Das Kantonale Laboratorium regelt die Abgabe der Formulare an die
 Gemeinden (Giftscheine), an die Betriebe und an natürliche Personen
 (Gesuche, Empfangsbestätigungen).
 Art. 3
+
 Unschädlichmachung von Giften
-1 Das Kantonale Laboratorium sorgt dafür, dass Gifte, die der Besitzer
-nicht mehr aufbewahren will oder die er nicht mehr vorschriftsgemäss
+
+1 Das Kantonale Laboratorium sorgt dafür, dass Gifte, die der Besitzer nicht
+
+mehr aufbewahren will oder die er nicht mehr vorschriftsgemäss
 aufbewahren kann, unschädlich gemacht werden, falls dieser sie nicht
 selbst unschädlich machen kann.
 2 Es bezeichnet die Annahmestellen für Gifte.
@@ -68,7 +75,7 @@ selbst unschädlich machen kann.
 Abgeber zurückzugeben.
 Art. 4
 Gebühren
-1 Für die Unschädlichmachung von Giften werden Gebühren erhoben,
+Für die Unschädlichmachung von Giften werden Gebühren erhoben,
 ausgenommen für Gifte im Sinne von Artikel 3 Abs. 3 dieses Beschlusses.
 Die Gebühren müssen kostendeckend sein.
 2 Die Gebühren werden wie folgt festgesetzt:
@@ -91,35 +98,36 @@ Fr.
 – Änderungen
 50–100
 B) Kontrollen
-2
-
-818.11
-
-Verkehr mit Giften – B
-
 – Spezialkontrollen
 105–600
 3 Die übrigen Gebühren werden gemäss Artikel 2 Abs. 2, 3 und 4 des vom
 Bundesrat erlassenen Gebührentarifs zum Giftgesetz vom 30. Juni 1976
 festgesetzt, der am 15. Juli 1976 in Kraft getreten ist.
+1
+
+2
+
+Verkehr mit Giften – B
+
 Art. 5
+
+818.11
+
 Beschwerde
+
 Die in Anwendung dieses Beschlusses getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
 Art. 6
+
 Strafverfolgung
-Zuwiderhandlungen gegen das Giftgesetz
-Strafprozessordnung verfolgt und beurteilt.
 
-werden
-
-nach
-
-der
-
+Zuwiderhandlungen gegen das Giftgesetz werden nach dem Justizgesetz
+verfolgt und beurteilt.
 Art. 7
+
 Inkrafttreten
+
 Dieser Beschluss tritt am 1. April 1973 in Kraft. Er ist im Amtsblatt zu
 veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im
 Sonderdruck herauszugeben.
@@ -127,8 +135,8 @@ Art. 8
 Aufgehobene Verfügungen
 Bei Inkrafttreten dieses Beschlusses werden aufgehoben:
 – der Beschluss des Staatsrates vom 14. Oktober 1949 betreffend den
-Verkauf von Giftstoffen, die ausschliesslich für die Landwirtschaft,
-den Obstbau, Gemüsebau, Wein- und Gartenbau bestimmt sind;
+Verkauf von Giftstoffen, die ausschliesslich für die Landwirtschaft, den
+Obstbau, Gemüsebau, Wein- und Gartenbau bestimmt sind;
 – der Beschluss des Staatsrates vom 13. Dezember 1963 betreffend
 Verbot des Verkaufes von Zeichen- und Schreibmaterial mit giftigen
 Substanzen.
