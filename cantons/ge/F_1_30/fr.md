@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30"
 title: "Loi sur les violences domestiques"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/178598/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31721"
 format: "pdf"
 ---
@@ -84,13 +84,13 @@ recevoir les auteurs présumés de violence domestique.
 3 L’entretien est destiné à aider la personne éloignée à évaluer sa situation. Elle reçoit à cette occasion des informations socio-thérapeutiques et juridiques.
 4 La police s’assure du respect des obligations imposées à la personne éloignée.
 Art. 11(3) Opposition et prolongation
-1 La personne éloignée peut s’opposer à la mesure d’éloignement dans un délai de 6 jours dès sa notification, par simple déclaration écrite adressée à la commission cantonale de
-recours en matière administrative. L’opposition n’a pas d’effet suspensif.
-2 Toute personne directement touchée par la mesure d’éloignement a le droit d’en solliciter la prolongation auprès de la commission cantonale de recours en matière administrative, au
-plus tard 4 jours avant l’expiration de la mesure. La prolongation est prononcée pour 30 jours au plus. Depuis le prononcé initial de la mesure, sa durée totale ne peut excéder 90 jours.
-3 La commission cantonale de recours en matière administrative dispose pour statuer d’un délai de 4 jours dès réception de l’opposition. En cas de demande de prolongation, elle statue
+1 La personne éloignée peut s’opposer à la mesure d’éloignement dans un délai de 6 jours dès sa notification, par simple déclaration écrite adressée au Tribunal administratif de
+première instance(5). L’opposition n’a pas d’effet suspensif.
+2 Toute personne directement touchée par la mesure d’éloignement a le droit d’en solliciter la prolongation auprès du Tribunal administratif de première instance (5), au plus tard 4 jours
+avant l’expiration de la mesure. La prolongation est prononcée pour 30 jours au plus. Depuis le prononcé initial de la mesure, sa durée totale ne peut excéder 90 jours.
+3 Le Tribunal administratif de première instance (5) dispose pour statuer d’un délai de 4 jours dès réception de l’opposition. En cas de demande de prolongation, il statue avant
 
-avant l’expiration de la mesure. Son pouvoir d’examen s’étend à l’opportunité. Si elle n’a pas statué à l’échéance du délai, la mesure cesse de déployer ses effets.
+l’expiration de la mesure. Son pouvoir d’examen s’étend à l’opportunité. S’il n’a pas statué à l’échéance du délai, la mesure cesse de déployer ses effets.
 Art. 12(3) Sanctions pénales
 Les mesures prises en application de la présente section sont assorties de la menace des peines prévues à l’article 292 du code pénal suisse, du 21 décembre 1937.
 
@@ -123,8 +123,10 @@ Entrée en vigueur
 31.08.2010
 
 02.07.2010
+01.01.2011
 
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 8/9, 8/11
@@ -132,3 +134,4 @@ Modifications :
 3. n. : section 1 du chap. II, section 2 du chap. II, ( d. : 11 >> 13) 11, 12;
 n.t. : 8, 9, 10
 4. n.t. : 6/3
+5. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2, 11/3)
