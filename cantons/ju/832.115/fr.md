@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/48433/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -65,6 +65,7 @@ décisionnel en matière de réduction des primes d'assurance-maladie.
 
 Elle communique son calcul sous forme d'attestation ou de décision à
 chaque assuré ou famille (art. 15 et 18a).
+
 3
 
 Elle annonce le droit à la réduction des primes aux assureurs sous forme
@@ -91,6 +92,7 @@ assurés bénéficiaires.4)
 
 Ils informent et conseillent leurs assurés en matière de réduction des
 primes.
+
 3
 
 Ils établissent les décomptes et relevés qu'ils transmettent à la Caisse de
@@ -120,8 +122,8 @@ pour les adultes
 pour les adultes de moins de 25 ans révolus
 pour les enfants de moins de 18 ans révolus
 
-65 %
-68 %
+61 %
+63 %
 100 %.13)
 2
 
@@ -187,10 +189,12 @@ considérés comme célibataires.15)
 
 Le revenu ainsi corrigé est le revenu déterminant en vue du calcul des
 réductions.
+
 5
 
 Le revenu déterminant pour les parents est également valable pour les
 enfants dont ils assument la charge.
+
 Calcul des
 réductions
 a) En général
@@ -311,8 +315,8 @@ son certificat d'assurance-maladie à la Caisse de compensation à titre de
 demande.6)
 3
 
-L'attestation indique le revenu déterminant et le montant de la réduction de
-la prime mensuelle ou annuelle.
+L'attestation indique le revenu déterminant et le montant de la réduction
+de la prime mensuelle ou annuelle.
 4
 
 Ne reçoivent pas d'attestation :
@@ -340,6 +344,7 @@ la base de l'avis de taxation remis par l'assuré.4)
 
 Les assurés imposés à la source joignent une attestation du dernier
 salaire à leur formule de demande.
+
 d) Assurés de
 moins de 25 ans
 
@@ -349,6 +354,7 @@ de réduction des primes lorsqu'ils assument eux-mêmes leur entretien.
 
 Dans les autres cas, la demande est introduite par leurs parents ou
 représentants légaux qui assument leur entretien.
+
 e) Assurés au
 bénéfice d'aides
 financières
@@ -427,6 +433,7 @@ dont ils commencent d'assumer la charge au cours de l'année.
 
 Les assurés en provenance de l'étranger peuvent déposer une demande
 en cours d'année.
+
 5
 
 Les assurés en provenance d'un autre canton au cours de l'année
@@ -435,8 +442,8 @@ l'année considérée à l'exception des bénéficiaires de prestations
 complémentaires à l'AVS/AI et d'aide sociale.
 6
 
-Les assurés en provenance d'un autre canton le premier janvier de l'année
-d'assurance, peuvent déposer une demande en cours d'année.
+Les assurés en provenance d'un autre canton le premier janvier de
+l'année d'assurance, peuvent déposer une demande en cours d'année.
 7
 
 Le revenu déterminant des assurés concernés par les alinéas 1, 4
@@ -446,6 +453,7 @@ définitive de l'année d'assurance pour laquelle la demande a été déposée.
 
 Les demandes intermédiaires doivent être déposées au plus tard jusqu'au
 31 décembre de l'année d'assurance.
+
 SECTION 5 : Subsides
 Demande de
 subsides
@@ -569,6 +577,7 @@ réduction totale de la prime d'assurance-maladie obligatoire des soins.
 Dans la mesure où les anciens bénéficiaires n'ont pas obtenu la réduction
 totale de la prime, ils peuvent déposer à titre exceptionnel leur demande
 pour l'année 1996 jusqu'au 31 janvier 1997.
+
 Entrée en
 vigueur
 
@@ -629,7 +638,9 @@ teneur selon le ch. l de l'ordonnance du 26 octobre 2004, en vigueur depuis le 1
 depuis le 1er janvier 2007. Nouvelle teneur selon le ch. l de l'ordonnance du 30 octobre
 2007, en vigueur depuis le 1er janvier 2008. Nouvelle teneur selon le ch. l de
 l'ordonnance du 22 octobre 2008, en vigueur depuis le 1er janvier 2009. Nouvelle teneur
-selon le ch. l de l'ordonnance du 3 novembre 2009, en vigueur depuis le 1er janvier 2010
+selon le ch. l de l'ordonnance du 3 novembre 2009, en vigueur depuis le 1er janvier
+2010. Nouvelle teneur selon le ch. l de l'ordonnance du 2 novembre 2010, en vigueur
+depuis le 1er janvier 2011.
 14)
 Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2001, en vigueur depuis le
 1er janvier 2002
