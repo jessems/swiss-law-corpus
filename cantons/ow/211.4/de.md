@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.4"
 title: "Einführungsgesetz zum Partnerschaftsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/69690/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/69692/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13658"
 format: "pdf"
 ---
@@ -42,10 +42,8 @@ Grundsatz
 
 1
 
-Die eingetragene Partnerschaft ist in ihren
+Die eingetragene Partnerschaft ist in ihren Wirkungen
 gleichgestellt, wo es das Bundesrecht vorsieht.
-
-Wirkungen
 
 der
 
@@ -60,48 +58,52 @@ b. Abgaberecht und Steuerrecht,
 c. Sozialhilferecht,
 d. Gesundheitsrecht (Patientenrechte),
 e. Bestattungswesen.
-Art. 4
+Art. 45
 
 Zuständigkeiten
 a. Verweis auf das Recht für Ehegatten
 
 Die Zuständigkeiten bestimmen sich sinngemäss nach dem Recht für
-Ehegatten, soweit sie dieses Gesetz nicht anders zuweist.
+Ehegatten, soweit sie dieses oder ein anderes Gesetz nicht anders zuweist.
+
+1
+2
+3
+4
+5
+
+ABl 2007, 1755; geändert durch das Gesetz über die Justizreform vom 21. Mai 2010,
+in Kraft seit 1. Januar 2011 (ABl 2010, 1030/1048 Ziff. I. 9. und 1327)
+SR 211.231
+GDB 101
+SR 211.231
+Fassung gemäss Gesetz über die Justizreform (Ziff. I. 9.)
+
+Einführungsgesetz zum Partnerschaftsgesetz
+
 Art. 5
+
+211.4
 
 b. Zivilstandsamt
 
 1
+
 Das Zivilstandsamt vollzieht die Eintragung und erfasst die Auflösung der
 Partnerschaft.
+
 2
+
 Im Übrigen erfüllt das Zivilstandsamt die weiteren ihm vom Bundesrecht
 zugewiesenen Aufgaben.
-
-Einführungsgesetz zum Partnerschaftsgesetz
-
 Art. 6
-
-211.4
 
 c. Vormundschaftsbehörde
 
 Die Vormundschaftsbehörde am Wohnsitz einer Partnerin oder eines
 Partners erhebt von Amtes wegen die Ungültigkeitsklage.
-Art. 7
+Art. 7 und 86
 
-d. Kantonsgerichtspräsidium
-
-Das Kantonsgerichtspräsidium entscheidet im summarischen Verfahren
-über folgende Begehren:
-a. Aufhebung der Verweigerung der Zustimmung zur Eintragung,
-b. Zuweisung von gemeinschaftlichem Eigentum während der Dauer der
-eingetragenen Partnerschaft.
-Art. 8
-
-e. Kantonsgericht
-
-Das Kantonsgericht ist zuständig für die Beurteilung der Ungültigkeitsklage.
 Art. 9
 1
 
@@ -112,7 +114,7 @@ Das
 Verfahren
 der
 Ausführungsbestimmungen
-Zivilstandsverordnung5.
+Zivilstandsverordnung7.
 
 Eintragung
 richtet
@@ -130,16 +132,13 @@ der
 
 Das Zivilstandsamt vereinbart mit den gesuchstellenden Personen einen
 Zeitpunkt für die Beurkundung.
+
 3
+
 Die Beurkundung findet in der Regel im Trauungslokal und während den
 Öffnungszeiten des Zivilstandsamtes statt.
+Art. 108
 
-Art. 10
-
-b. gerichtliche Auflösung
-
-Die kantonalen Bestimmungen des Scheidungsverfahrens sind sinngemäss
-anwendbar.
 B. Besondere Bestimmungen
 Art. 11
 
@@ -147,7 +146,7 @@ Kinder der Partnerin oder des Partners
 
 Bei der Berechnung des Lebensbedarfs nach Art. 4 Abs. 2 Satz 2 der
 Verordnung über das Inkasso und die Bevorschussung von
-Unterhaltsbeiträgen6 sind das anrechenbare Einkommen und die
+Unterhaltsbeiträgen9 sind das anrechenbare Einkommen und die
 anrechenbaren Ausgaben eines eingetragenen Partners oder einer
 eingetragenen Partnerin zu berücksichtigen.
 Art. 12
@@ -165,27 +164,37 @@ Ausführungsbestimmungen
 
 Der Regierungsrat kann durch Ausführungsbestimmungen die in Art. 3
 Abs. 2 dieses Gesetzes genannten Rechtsbereiche ausweiten oder
-
-Einführungsgesetz zum Partnerschaftsgesetz
-
 einschränken,
 soweit
 eine
 stossende
+Ungleichbehandlung
+der
 eingetragenen Partnerschaft zur Ehe vorliegt.
+
+6
+7
+8
+9
+
+Aufgehoben durch das Gesetz über die Justizreform (Ziff. I. 9.)
+SR 211.112.2
+Aufgehoben durch das Gesetz über die Justizreform (Ziff. I. 9.)
+GDB 870.12
+
+Einführungsgesetz zum Partnerschaftsgesetz
+
 Art. 14
 
 211.4
 
-Ungleichbehandlung
-
-der
-
 Übergangsbestimmungen
 
 1
+
 Dieses Gesetz findet auch Anwendung auf alle Verfahren, die im Zeitpunkt
 seines Inkrafttretens hängig sind.
+
 2
 
 Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre
@@ -194,28 +203,16 @@ Art. 15
 
 Aufhebung und Änderung bisherigen Rechts
 
-Die Aufhebung und Änderung bisherigen Rechts wird im Anhang7 geregelt.
+Die Aufhebung und Änderung bisherigen Rechts wird im Anhang10 geregelt.
 Art. 16
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.8 Es unterliegt
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.11 Es unterliegt
 dem fakultativen Referendum.
 
-1
-2
-3
-4
-5
-6
-7
-8
+10
+11
 
-ABl 2007, 1755
-SR 211.231
-GDB 101
-SR 211.231
-SR 211.112.2
-GDB 870.12
 ABl 2007, 1758
 Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (ABl 2007, 1975)
