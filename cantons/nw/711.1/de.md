@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/180965/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/180973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "pdf"
 ---
@@ -223,6 +223,37 @@ Rettungsdienste
 
 2 Er stellt den Betrieb einer Sanitätsnotrufzentrale sowie die Notfall- und Krankentransporte sicher.
 
+Gemeinwirtschaftliche Leistungen 19
+
+Art. 12a
+
+1 Der Kanton leistet Beiträge zur Sicherstellung der Grundversorgung mit Pflegeleistungen der Organisationen der
+Krankenpflege und Hilfe zu Hause auf dem gesamten Kantonsgebiet.
+2 Er kann gestützt auf eine Leistungsvereinbarung mit einer oder mehreren Organisationen der Krankenpflege und
+Hilfe zu Hause Kosten für gemeinwirtschaftliche Leistungen übernehmen, insbesondere für:
+
+1.
+
+den Zusatzweg bei Pflege von Personen in abgelegenen Gebieten durch Organisationen mit einer
+Behandlungspflicht;
+
+2.
+
+die Bereitstellung eines 24-Stundendienstes;
+
+3.
+
+die Gewährleistung eines Notfalldienstes;
+
+4.
+
+Sicherstellung der Ausbildung.
+3 Der Regierungsrat schliesst unter dem Vorbehalt der vom Landrat bewilligten Kredite die Leistungsvereinbarung ab.
+
+4 Die Kosten für anerkannte Pflegeleistungen, die von Organisationen der Krankenpflege und Hilfe zu Hause erbracht
+werden und nicht in Zusammenhang mit der Erfüllung des Grundversorgungsauftrages stehen, sind durch die Pflegetaxe
+gemäss 28f des kantonalen Krankenversicherungsgesetzes 20 gedeckt.
+
 B.
 
 Gemeinden
@@ -262,11 +293,10 @@ Durchführung von Massnahmen und Projekten im Bereich Gesundheitsförderung und 
 Sicherstellung der bedarfsgerechten Pflegeversorgung aufgrund der kantonalen Pflegeheimplanung gemäss Art. 39
 KVG 5 ;
 
-6.
-
-Gewährleistung einer spitalexternen Kranken- und Gesundheitspflege sowie der Hilfe zu Hause;
-
+6. 19
 7.
+
+Gewährleistung der spitalexternen Gesundheitspflege und der Hilfe zu Hause;
 
 Sicherstellung der Bestattungen.
 
@@ -334,8 +364,8 @@ Arzneimittel.
 Art. 19
 
 Ausnahmen von der Bewilligungspflicht
-
 1. unselbständige Tätigkeit
+
 Fachlich ausgebildete Personen bedürfen keiner Berufsausübungsbewilligung, wenn sie unselbständig tätig sind und:
 1.
 
@@ -541,7 +571,6 @@ Art. 33
 Fortbildungspflicht
 
 1 Gesundheitsfachpersonen haben sich entsprechend den Anforderungen ihrer Tätigkeit kontinuierlich fortzubilden.
-
 2 Die Bewilligungsinstanz kann einen Nachweis verlangen.
 
 Art. 34
@@ -703,7 +732,9 @@ Aufzeichnungen
 1 Im Rahmen der beruflichen Tätigkeit sind über die Behandlung Aufzeichnungen zu führen. Diese haben Angaben zur
 behandelten Person sowie über die Dauer und Art der Behandlung zu enthalten.
 2 Die Aufzeichnungen sind während zehn Jahren aufzubewahren. Vorbehalten bleiben längere Aufbewahrungsfristen,
+
 insbesondere gemäss Art. 40 Heilmittelgesetz 3 und Art. 35 Transplantationsgesetz 4 .
+
 3 Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend oder endgültig einstellen, teilen dies ihren Patientinnen
 und Patienten mit. Sie händigen auf Verlangen die Aufzeichnungen aus oder leiten sie an eine von ihnen bezeichnete
 Gesundheitsfachperson weiter.
@@ -837,7 +868,6 @@ gesetzlichen Vertretung. Wird die Zustimmung verweigert, kann die behandelnde Pe
 gelangen, die darüber entscheidet.
 2 Auf die Zustimmung kann verzichtet werden, wenn Gefahr droht und die Zustimmungsberechtigten nicht rechtzeitig
 erreichbar sind oder deren Entscheid nicht rechtzeitig eintrifft.
-
 3 Fehlt eine gesetzliche Vertretung, sind das Interesse der Patientin oder des Patienten und deren mutmasslicher Wille
 massgebend. Die Meinung der nächsten Angehörigen ist zu berücksichtigen.
 4 Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille ist zu respektieren.
@@ -879,9 +909,10 @@ soweit eine gewünschte Massnahme gegen eine gesetzliche Vorschrift verstösst;
 
 wenn konkrete Anhaltspunkte dafür bestehen, dass die Patientin oder der Patient in der Zwischenzeit den Willen
 geändert hat.
-4 Bei Fragen der Sterbehilfe sind die Richtlinien und Empfehlungen der Schweizerischen Akademie der Medizinischen
 
+4 Bei Fragen der Sterbehilfe sind die Richtlinien und Empfehlungen der Schweizerischen Akademie der Medizinischen
 Wissenschaften 10 zu beachten.
+
 Art. 55
 
 Zwangsweise Behandlung
@@ -972,6 +1003,7 @@ Art. 62
 Transplantation
 
 1 Die Transplantation von Organen, Geweben oder Zellen richtet sich nach den Bestimmungen des
+
 Transplantationsgesetzes 4 .
 2 Der Regierungsrat regelt die Zuständigkeiten sowie die Organisation und Koordination im Zusammenhang mit
 Transplantationen.
@@ -998,10 +1030,6 @@ der Direktion zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine üb
 VI.
 
 GESUNDHEITSFÖRDERUNG UND PRÄVENTION
-
-Art. 64
-
-Grundsatz
 
 Art. 64
 
@@ -1090,7 +1118,6 @@ Art. 70
 Schulärztlicher und schulzahnärztlicher Dienst
 
 1 Zur Überwachung der gesundheitlichen Verhältnisse und zur Prävention führen die Schulträger schulärztliche und
-
 schulzahnärztliche Dienste gemäss dem Volksschulgesetz 7 .
 2 Für die kantonalen Schulen obliegt diese Pflicht dem Kanton.
 3 Die Fachstelle wird für die Bereiche der Gesundheitsförderung und der Prävention beigezogen.
@@ -1148,9 +1175,9 @@ Massnahmen gegen übertragbare Krankheiten
 1 Die Kantonsärztin oder der Kantonsarzt leitet die Massnahmen gegen übertragbare Krankheiten.
 2 Die Direktion kann die Durchführung von Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten
 den Gesundheitsbehörden der Gemeinden, den Ärztinnen und Ärzten sowie Apothekerinnen und Apothekern übertragen
+
 sowie andere Organisationen damit beauftragen. Der Kanton leistet Beiträge an die Kosten, die den Beauftragten
 dadurch entstehen.
-
 Art. 75
 
 2. Zwangsmassnahmen
@@ -1185,7 +1212,6 @@ Art. 76
 1 Erweist sich eine Kontaktperson oder eine auf Kontakt oder Ausscheidung verdächtigen Person als nicht ansteckend,
 übernimmt der Kanton ganz oder teilweise die Kosten einer gemäss Art. 75 Abs. 2 Ziff. 1–3 verfügten Massnahme,
 soweit nicht Versicherungen leistungspflichtig sind.
-
 2 Der Kanton entschädigt den Erwerbsausfall, den gesunde Personen durch Massnahmen gemäss Art. 75 Abs. 2 Ziff.
 1–4 erleiden, soweit er nicht anderweitig gedeckt ist. Personen, die sich nicht an die Anordnungen der zuständigen
 Organe halten, ist die Entschädigung zu kürzen.
@@ -1242,6 +1268,7 @@ Herstellungsbewilligung, Meldepflicht
 1 Die Bewilligungspflicht richtet sich nach dem Heilmittelgesetz 3 .
 2 Bewilligungen zur Herstellung von Arzneimitteln nach Formula magistralis, Formula officinalis oder nach eigener
 Formel werden auf Antrag der Kantonsapothekerin oder des Kantonsapothekers vom Amt erteilt.
+
 3 Nach eigener Formel (Hausspezialitäten) in kleinen Mengen hergestellte Arzneimittel sind der Kantonsapothekerin
 oder dem Kantonsapotheker zu melden. Dabei sind die Inhaltstoffe der Arzneimittel qualitativ und quantitativ zu
 deklarieren.
@@ -1301,8 +1328,8 @@ Abgabe nicht verschreibungspflichtiger Arzneimittel
 Amtes Arzneimittel der Kategorie C abgeben, wenn die nächste öffentliche Apotheke mit einem öffentlichen
 Verkehrsmittel nicht mit einem angemessenen Zeitaufwand erreichbar ist.
 2 Weitere Personen gestützt auf Art. 25 HMG 3 dürfen nicht verschreibungspflichtige Arzneimittel gemäss der Liste
-des Schweizerischen Heilmittelinstituts abgeben.
 
+des Schweizerischen Heilmittelinstituts abgeben.
 Art. 86
 
 Abgabebeschränkung
@@ -1350,7 +1377,6 @@ Strafbestimmungen
 
 1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts wird mit Busse bis Fr. 100'000.– bestraft, wer vorsätzlich
 oder fahrlässig gegen die Art. 18, 30, 32, 34, 35, 36–38, 45, 47, 49, 50, 55, 60, 63, 71, 72, 80–86 verstösst.
-
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Anstelle einer juristischen Person sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten
 handeln sollen. Können diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung
@@ -1369,7 +1395,7 @@ Art. 92
 
 Änderung des Sozialhilfegesetzes
 
-Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 14 wird wie folgt geändert: ...
+Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 14 wird wie folgt geändert: …
 Art. 93
 
 Übergangsbestimmungen
@@ -1488,3 +1514,11 @@ A 1981, 394, 730
 18
 
 NG 826.1
+
+19
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit 1. Januar 2011
+
+20
+
+NG 742.1
