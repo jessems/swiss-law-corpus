@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "575.111"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/85370/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17346"
 format: "pdf-layout"
 ---
@@ -176,21 +176,21 @@ Für die Urnenbestattung dürfen nur Urnen verwendet werden, die sich im Boden a
 
 <sup>3</sup> Wird ein Grab nach Ablauf der Sperrfrist geöffnet und ist die Leiche nicht vollständig verwest, so erfolgt in der Regel eine Wiederbeisetzung.
 
-###### § 20 Exhumation
+###### § 20[^9] Exhumation
 
-Die Exhumation bedarf der Bewilligung des Bezirksarztes. Gerichtliche und untersuchungsrichterliche Anordnungen bleiben vorbehalten.
+Die Exhumation bedarf der Bewilligung des Bezirksarztes. Gerichtliche und staatsanwaltliche Anordnungen bleiben vorbehalten.
 
 # V. Vorgehen bei Todesfällen
 
-###### § 21[^9] Bewilligung zur Bestattung und Kremation
+###### § 21[^10] Bewilligung zur Bestattung und Kremation
 
 <sup>1</sup> Bestattung und Kremation sind bewilligungspflichtig.
 
 <sup>2</sup> Die Bewilligung wird von der von der Gemeinde bezeichneten Amtsstelle erteilt und setzt eine ärztliche Todesbescheinigung voraus.
 
-###### § 22 Ausserordentliche Todesfälle
+###### § 22[^11] Ausserordentliche Todesfälle
 
-<sup>1</sup> Ausserordentliche Todesfälle und Leichenfunde sind sofort der Polizei oder dem Bezirksamt anzuzeigen.
+<sup>1</sup> Ausserordentliche Todesfälle und Leichenfunde sind sofort der Polizei anzuzeigen.
 
 <sup>2</sup> Zwischenzeitlich dürfen an der Leiche und am Fundort nur die zwingend erforderlichen Veränderungen vorgenommen werden.
 
@@ -198,9 +198,9 @@ Die Exhumation bedarf der Bewilligung des Bezirksarztes. Gerichtliche und unters
 
 Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Bestattung ausdrücklich wünschen.
 
-###### § 24 Sektion
+###### § 24[^12] Sektion
 
-Über die Sektion einer Leiche entscheiden der zuständige Untersuchungsrichter oder der Bezirksarzt.
+Über die Sektion einer Leiche entscheiden der zuständige Staatsanwalt oder der Bezirksarzt.
 
 ###### § 25 Wartefrist
 
@@ -222,7 +222,7 @@ Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Best
 
 ###### § 28 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung betreffend das Friedhof- und Beerdigungswesen vom 30. März 1935[^10] wird aufgehoben.
+<sup>1</sup> Die Verordnung betreffend das Friedhof- und Beerdigungswesen vom 30. März 1935[^13] wird aufgehoben.
 
 <sup>2</sup> Die Gemeinden passen ihre Reglemente über die Friedhöfe mit der nächsten Revision, längstens aber innerhalb von fünf Jahren nach Inkrafttreten dieser Verordnung an.
 
@@ -230,9 +230,9 @@ Für Totgeburten gelten diese Vorschriften, wenn die Eltern eine förmliche Best
 
 ###### § 29 Inkrafttreten
 
-Diese Verordnung tritt am 1. März 1990 in Kraft.[^11] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Diese Verordnung tritt am 1. März 1990 in Kraft.[^14] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-16 und Änderungen vom 15. Dezember 1998 (Abl 1998 1778) und vom 12. November 2003 (Zivilstandsverordnung, Abl 2003 1837).
+[^1]: GS 18-16 und Änderungen vom 15. Dezember 1998 (GS 19-350), vom 12. November 2003 (Zivilstandsverordnung, GS 20-438) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131u).
 [^2]: SRSZ 571.110.
 [^3]: GS 11-291.
 [^4]: GS 11-291.
@@ -240,6 +240,9 @@ Diese Verordnung tritt am 1. März 1990 in Kraft.[^11] Sie wird im Amtsblatt ver
 [^6]: Abs. 2 in der Fassung vom 15. Dezember 1998.
 [^7]: Abs. 2 in der Fassung vom 15. Dezember 1998.
 [^8]: Abs. 2 in der Fassung vom 15. Dezember 1998.
-[^9]: Abs. 2 in der Fassung vom 12. November 2003.
-[^10]: GS 11-291.
-[^11]: Die Änderung vom 12. November 2003 ist am 1. Januar 2004 (Abl 2003 1838) in Kraft getreten.
+[^9]: Fassung vom 7. Dezember 2010.
+[^10]: Abs. 2 in der Fassung vom 12. November 2003.
+[^11]: Abs. 1 in der Fassung vom 7. Dezember 2010.
+[^12]: Fassung vom 7. Dezember 2010.
+[^13]: GS 11-291.
+[^14]: Änderungen vom 12. November 2003 sind am 1. Januar 2004 (Abl 2003 1838) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
