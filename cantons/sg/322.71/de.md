@@ -3,17 +3,17 @@ jurisdiction: "SG"
 number: "322.71"
 title: "Tarif des Pflegeheims Eggfeld der kantonalen Psychiatrischen Dienste - Sektor Nord"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/81758/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/81760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16588"
 format: "pdf"
 ---
 
 322.71
 
-Tarif des Pflegeheims Eggfeld der kantonalen Psychiatrischen
-Dienste - Sektor Nord
-vom 24. Oktober 2006 1
+Tarif
+des Pflegeheims Eggfeld der kantonalen Psychiatrischen Dienste Sektor Nord
+vom 25. Januar 2011 1
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 36 Abs. 2 des Gesundheitsgesetzes vom 28. Juni
@@ -21,104 +21,141 @@ in Anwendung von Art. 36 Abs. 2 des Gesundheitsgesetzes vom 28. Juni
 als Tarif:
 
 I. Tagestaxen
+Ansätze
+Art. 1.
+1 Das Pflegeheim Eggfeld erhebt folgende Tagestaxen:
 Nr.
 
-1
+1.
+
+.1
+.2
+.3
+.4
+2.
 
 Fr.
 
-Grundtaxe (Hotellerie, Gastronomie, stützend-fördernde Tages- und
+Grundtaxe (Hotellerie,
+Gastronomie, stützendfördernde Tages- und
 Milieugestaltung)
-.1
-.2
-.3
-.4
+Kantonseinwohnerin und einwohner je Bewohnertag
+Kantonseinwohnerin und einwohner je Urlaubstag
+Nichtkantonseinwohnerin und einwohner je Bewohnertag
+Nichtkantonseinwohnerin und einwohner je Urlaubstag
+Pflegetaxe je Tag nach
+RAI/RUG-Tarif3
 
-2
+158.143.175.160.-
 
+(einschliesslich MiGeL 4Pauschale)
+RAI/RUG- MiGeLTotal
+Pauschale Pauschale RAI/RUGTarif
+
+.1 RAI/RUG Stufe 1
+.2 RAI/RUG Stufe 2
+.3 RAI/RUG Stufe 3
+.4 RAI/RUG Stufe 4
+.5 RAI/RUG Stufe 5
+.6 RAI/RUG Stufe 6
+.7 RAI/RUG Stufe 7
+.8 RAI/RUG Stufe 8
+.9 RAI/RUG Stufe 9
+.10 RAI/RUG Stufe 10
+.11 RAI/RUG Stufe 11
+.12 RAI/RUG Stufe 12
 3
+Zuschlag je Tag für individuelle
+Betreuung und Tagesgestaltung
+.1 Zuschlag je Tag
 
-Kantonseinwohner je Bewohnertag
-Kantonseinwohner je Urlaubstag
-Nichtkantonseinwohner je Bewohnertag
-Nichtkantonseinwohner je Urlaubstag
-Pflegetaxe je Tag nach BESA3-Einstufung
+11.50
+33.54.50
+76.97.50
+119.140.50
+162.183.50
+205.226.50
+248.-
 
-155.140.175.160.-
+0.50
+0.50
+1.50
+1.50
+2.2.2.50
+3.3.3.3.3.-
 
-.1
-.2
-.3
-.4
+12.33.50
+56.77.50
+99.50
+121.143.165.186.50
+208.229.50
+251.-
 
-12.30.55.70.-
-
-BESA-Stufe 1
-BESA-Stufe 2
-BESA-Stufe 3
-BESA-Stufe 4
-
-Zuschlag je Tag für individuelle Betreuung und Tagesgestaltung
-.1 Einfach
-.2 Mittel
-.3 Hoch
-
-25.70.125.-
+22.-
 
 II. Taxen für besondere Leistungen
+Ansätze
+Art. 2.
+1
+Das Pflegeheim Eggfeld erhebt folgende Taxen für besondere Leistungen:
 Nr.
 
 4
 
+Einzelleistungen (für alle Bewohnerinnen und Bewohner
+separat in Rechnung gestellt)
+.1 Medizinische ärztliche Leistungen (wie Konsilien)
+.2 Medikamente
+.3 Medizinische Nebenleistungen (wie EKG, Labor,
+Physiotherapie, Röntgen)
+
+nach TARMED
+nach Aufwand
+nach Aufwand
+
+.4 Von Dritten (wie Konsiliarärztinnen und nach Aufwand ärzte) in Rechnung gestellte Leistungen
+.5 Private Auslagen für Taxi, Telefon und nach Aufwand
+ähnliche Aufwendungen
+.6 Begleitung durch Personal zu externen Verrichtungen
+5 Spezialangebote
+
+nach Aufwand
+zuzüglich 10 Prozent
+
+Nr.
+
 Fr.
 
-Einzelleistungen für alle Bewohner separat
-verrechnet
-.1 Besorgung der persönlichen Wäsche durch Wäscherei
-inkl. chem. Reinigung, je Tag
-.2 Selbständige Besorgung der persönlichen Wäsche durch
-Bewohner auf der Station, je Tag
-.3 Medikamente
-.4 Inkontinenz leicht / mittel / schwer, je Tag
-.5 Medizinische Nebenleistungen (EKG, Labor,
-Physiotherapie, Röntgen usw.)
-.6 Von Dritten in Rechnung gestellte Leistungen
-(Konsiliarärzte usw.)
-.7 Private Auslagen für Taxi, Telefon usw.
-.8 Begleitung durch Personal zu externen Verrichtungen, je
-Stunde
+.1 Tagesbetreuung von externen Personen einschliesslich
+Verpflegung, ohne medizinische Leistungen, je Tag
+Pflegebedarf nach RAI / RUG, Pflegetaxe gemäss 12 Stufen
+(analog gewählte Taxordnung stationäre Pflege)
+.2 Ferienaufenthalte
 
-5
-
-3.-.50
-nach Aufwand
-1.50 / 2.00 / 2.50
-nach Aufwand
 nach Aufwand
 zuzüglich 10 Prozent
-nach Aufwand
-zuzüglich 10 Prozent
-45.-
 
-Spezialangebote
-.1 Tagesbetreuung einschliesslich Verpflegung, ohne
-80.medizinische Leistungen, je Tag
-Zusätzlich BESA-Entschädigung nach BESA-Einstufung
-12.- bis 70..2 Ferienaufenthalte
-ordentlicher Tarif nach
-Nr. 1 bis 4
+Fr. 45.- je Stunde
+
+80.11.50 bis 248.Ansätze nach Nr. 1 bis
+4 dieses Erlasses
 
 III. Schlussbestimmungen
-6 Der Tarif des Pflegeheims Eggfeld der kantonalen Psychiatrischen Dienste - Sektor
-Nord vom 15. Januar 20024wird aufgehoben.
-7 Dieser Tarif wird ab 1. Januar 2007 angewendet.
-
-Die Präsidentin der Regierung:
-Karin Keller-Sutter
+Aufhebung bisherigen Rechts
+Art. 3.
+1
+Der Tarif des Pflegeheims Eggfeld der kantonalen Psychiatrischen Dienste Sektor Nord vom 24. Oktober 20065 wird aufgehoben.
+Vollzug
+Art. 4.
+1 Dieser Erlass wird ab 1. Januar 2011 bis 31. Dezember 2011 angewendet.
+Der Präsident der Regierung:
+Willi Haag
 Der Staatssekretär:
-lic. iur. Martin Gehrer
+Canisius Braun
 
-1 In Vollzug ab 1. Januar 2007.
+1 In Vollzug ab 1. Januar 2011.
 2 sGS 311.1.
-3 BESA = BewohnerInnen-Einstufungs- und Abrechnungssystem.
-4 nGS 37-7 (sGS 322.71).
+3 RAI/RUG = Resident Assessment Instrument / Resource Utilization
+Groups.
+4 MiGeL = Mittel- und Gegenstände-Liste.
+5 nGS 41-73 (sGS 322.71).
