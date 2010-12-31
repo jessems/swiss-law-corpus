@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "714.31"
 title: "Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für Hilfebedürftige aus Nidwalden"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/64598/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12407"
 format: "pdf"
 ---
 
-714.31 Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre
-Einrichtungen für Hilfebedürftige aus Nidwalden (Heimbeitragsverordnung) 13
+714.31 Vollzugsverordnung zum Gesetz über die Beitragsleistung an stationäre Einrichtungen für
+Hilfebedürftige aus Nidwalden (Heimbeitragsverordnung, HBV) 17
 vom 28. Mai 1991 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 5 des Gesetzes vom 29. April 1984 über die
@@ -22,26 +22,7 @@ ALLGEMEINE BESTIMMUNGEN
 
 § 1
 
-Arten von Heimen und Anstalten
-
-1 Die Arten von Heimen und Anstalten, mit denen zur Sicherstellung der Aufnahme von hilfebedürftigen Personen mit
-Wohnsitz in Nidwalden Verträge abgeschlossen werden können, werden in Art. 2, Abs. 1 des Heimbeitragsgesetzes
-bezeichnet.
-2 Für einen Vertragsabschluss können gestützt auf Art. 2 Abs. 2 des Heimbeitragsgesetzes auch Heime und Anstalten
-nachstehender Art in Frage kommen:
-
-1.
-
-Heime für Betagte im Kanton, die eine besondere Abteilung für Pflegebedürftige führen;
-
-2.
-
-Heime für Betagte im Kanton, die zusätzlich zu den ordentlichen Grundleistungen Hilfeleistungen zugunsten von
-pflegebedürftigen Heiminsassen erbringen;
-
-3.
-
-Behindertenwohnheime.
+… 17
 
 § 2
 
@@ -102,9 +83,9 @@ Erlass von Beitragsverfügungen gemäss § 20.
 
 § 6
 
-Amt für Heimbeiträge
+Amt 17
 
-1 Das Amt für Heimbeiträge ist der zuständigen Direktion 12 als Ausführungsorgan unterstellt.
+1 Das Amt ist der zuständigen Direktion 12 als Ausführungsorgan unterstellt.
 2 Es hat insbesondere folgende Aufgaben:
 
 1.
@@ -133,8 +114,8 @@ Finanzverwaltung
 
 1.
 
-die Auszahlung der Beiträge an die stationären Einrichtungen entsprechend den Zahlungsaufträgen des Amtes für
-Heimbeiträge vorzunehmen;
+die Auszahlung der Beiträge an die stationären Einrichtungen entsprechend den Zahlungsaufträgen des Amtes
+vorzunehmen;
 
 2. 15
 
@@ -160,9 +141,9 @@ Rückerstattungspflicht für Betriebskostenbeiträge abzuklären ist.
 
 Mitarbeit weiterer Stellen
 
-Die kommunalen und kantonalen Amtsstellen sind verpflichtet, dem Amt für Heimbeiträge und der Finanzverwaltung auf
-Ersuchen alle für die Beurteilung eines Beitragsgesuches sowie für die Abklärung der Rückerstattung notwendigen
-Auskünfte zu erteilen und erforderliche Unterlagen zur Verfügung zu stellen.
+Die kommunalen und kantonalen Amtsstellen sind verpflichtet, dem Amt und der Finanzverwaltung auf Ersuchen alle für
+die Beurteilung eines Beitragsgesuches sowie für die Abklärung der Rückerstattung notwendigen Auskünfte zu erteilen
+und erforderliche Unterlagen zur Verfügung zu stellen.
 III.
 § 10
 
@@ -189,7 +170,7 @@ Rückerstattung
 1 Das massgebende Einkommen für die Berechnung der Rückerstattung von Betriebskostenbeiträgen besteht aus dem
 in der Schweiz steuerbaren Einkommen, dem zehn Prozent des in der Schweiz steuerbaren Vermögens hinzuzuzählen
 sind; je Kind unter 18 Jahren beziehungsweise unter 25 Jahren, sofern es sich in Ausbildung befindet, sind von dem sich
-ergebenden Betrag Fr. 5000.- in Abzug zu bringen. 15
+ergebenden Betrag Fr. 5000.– in Abzug zu bringen. 15
 2 Die Berechnung der Rückerstattung erfolgt jeweils für ein Jahr entsprechend der Anzahl der anrechenbaren
 Aufenthaltstage des Hilfeempfängers in einem Heim aufgrund der provisorischen beziehungsweise rechtskräftigen
 Steuerveranlagung für das entsprechende Steuerjahr.
@@ -202,10 +183,9 @@ Steuerveranlagung für das entsprechende Steuerjahr.
 
 Bundesgesetzgebung über die Unfallversicherung 5 , die Invalidenversicherung 6 oder die Militärversicherung 7
 getragen, entfällt die Rückerstattungspflicht.
-2 Für Unterbringungen in Heimen und Anstalten entfällt die Rückerstattungspflicht, wenn Art. 88 des Bildungsgesetzes
+2 Bei Kostengutsprachen für die Sonderschulung gemäss Art. 65 ff. des Volksschulgesetzes 18 entfällt die
 
-8 zur Anwendung gelangt und von der Invalidenversicherung Beiträge geleistet werden.
-
+Rückerstattungspflicht. 17
 § 14
 
 3. Bemessung
@@ -219,23 +199,22 @@ Alleinstehende ohne Unterhaltspflicht:
 
 Massgebendes Einkommen
 
-Rückerstattungsbetrag in Prozenten des
-massgebenden Einkommens
+Rückerstattungsbetrag in Prozenten
+des massgebenden Einkommens
 
-bis Fr. 72 000.-
+bis Fr. 72 000.–
 
 0 Prozent
 
-für die nächsten Fr. 18 000.-
+für die nächsten Fr. 18 000.–
 
 25 Prozent
 
-für die nächsten Fr. 18 000.-
+für die nächsten Fr. 18 000.–
 
 35 Prozent
 
-für die Fr. 108 000.- übersteigenden
-Einkommensteile
+für die Fr. 108 000.– übersteigenden Einkommensteile
 
 45 Prozent
 
@@ -246,35 +225,34 @@ Verheiratete sowie Alleinstehende mit Unterhaltspflicht:
 
 Massgebendes Einkommen
 
-Rückerstattungsbetrag in Prozenten des
-massgebenden Einkommens
+Rückerstattungsbetrag in Prozenten
+des massgebenden Einkommens
 
-bis Fr. 100 000.-
+bis Fr. 100 000.–
 
 0 Prozent
 
-für die nächsten Fr. 18 000.-
+für die nächsten Fr. 18 000.–
 
 25 Prozent
 
-für die nächsten Fr. 18 000.-
+für die nächsten Fr. 18 000.–
 
 35 Prozent
 
-für die Fr. 136 000.- übersteigenden
-Einkommensteile
+für die Fr. 136 000.– übersteigenden Einkommensteile
 
 45 Prozent
 
 Die Rückerstattung beträgt höchstens 15 Prozent des massgebenden Einkommens. 14
 2 Die Höhe des Rückerstattungsbetrages richtet sich nach dem im Anhang enthaltenen Tarif.
-3 Restbeträge unter Fr. 100.- des massgebenden Einkommens werden nicht berücksichtigt.
+3 Restbeträge unter Fr. 100.– des massgebenden Einkommens werden nicht berücksichtigt.
 4 Sind beide Ehegatten beziehungsweise Partner einer eingetragenen Partnerschaft Hilfeempfänger, ist das
 massgebende Einkommen aufzuteilen; für die Berechnung des Rückerstattungsbeitrages ist Abs. 1 Ziff.1 anwendbar. 16
 5 Als Unterhaltspflichten im Sinne von Abs. 2 werden familienrechtliche Unterhaltsleistungen und Leistungen gemäss
 den Bestimmungen des Schweizerischen Zivilgesetzbuches betreffend die Verwandtenunterstützung anerkannt, wenn
-sie je Jahr insgesamt mindestens Fr. 3000.- betragen.
-6 Rückerstattungsbeträge unter Fr. 100.- je Jahr werden nicht in Rechnung gestellt.
+sie je Jahr insgesamt mindestens Fr. 3000.– betragen.
+6 Rückerstattungsbeträge unter Fr. 100.– je Jahr werden nicht in Rechnung gestellt.
 
 § 15
 
@@ -312,11 +290,12 @@ VERFAHREN
 
 Gesuch
 
-1 Die Heimleitung hat dem Amt für Heimbeiträge jährlich ein Gesuch um Gewährung von Beiträgen einzureichen.
+1 Die Heimleitung hat dem jährlich ein Gesuch um Gewährung von Beiträgen einzureichen.
+
 2 Dem Gesuch ist eine Liste der Heiminsassen mit den Personalien (Name, Vorname, Geburtsdatum, Zivilstand,
 Wohnadresse) beizulegen.
-3 Das Amt für Heimbeiträge ist berechtigt, für die Prüfung der Beitragsberechtigung von der Heimleitung weitere
-Unterlagen und Auskünfte, insbesondere Einblick in die Buchführung und Belege zu verlangen.
+3 Das Amt ist berechtigt, für die Prüfung der Beitragsberechtigung von der Heimleitung weitere Unterlagen und
+Auskünfte, insbesondere Einblick in die Buchführung und Belege zu verlangen.
 
 § 20
 
@@ -332,8 +311,9 @@ Den beitragsberechtigten Heimen sind die Betriebskostenbeiträge quartalsweise z
 
 Rechtsmittel
 
-1 Verfügungen des Amtes für Heimbeiträge, der Finanzverwaltung sowie der zuständigen Direktion 12 können binnen
-20 Tagen nach erfolgter Zustellung beim Regierungsrat angefochten werden.
+1 Verfügungen des Amtes, der Finanzverwaltung sowie der zuständigen Direktion 12 können binnen 20 Tagen nach
+
+erfolgter Zustellung beim Regierungsrat angefochten werden.
 2 Verfügungen und Entscheide des Regierungsrates können binnen 20 Tagen nach erfolgter Zustellung beim
 Verwaltungsgericht angefochten werden.
 3 Das Verfahren richtet sich nach den Bestimmungen der Verwaltungsrechtspflegeverordnung 9 .
@@ -354,6 +334,11 @@ Gesetzessammlung aufzunehmen.
 vom 30. November 1984 zum Gesetz über die Beitragsleistung an Heime und Anstalten für Hilfebedürftige aus
 Nidwalden (Heimbeitragsverordnung).
 
+§ 24
+
+Begriffsänderung 17
+
+Der Begriff "Amt für Heimbeiträge" wird in dieser Verordnung durch "Amt" ersetzt.
 Endnoten
 1
 
@@ -420,3 +405,11 @@ Januar 2007
 16
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+17
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1093; in Kraft seit 1. Januar 2011
+
+18
+
+NG 312.1
