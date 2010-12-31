@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "295.133"
 title: "Verordnung über die Prüfungen für Notare und urkundsberechtigte Gemeindeschreiber"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.133/versions/501/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/295.133/versions/1303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/766"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfungen für Notare und urkundsberechtigte Gemeindeschreiber
 
-Vom 14.06.1982 (Stand 01.01.2009)
+Vom 14.06.1982 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -79,7 +79,7 @@ beschliesst:
 - 1. Grundzüge des öffentlichen Rechts (Bundesverfassung, Aargauische Kantonsverfassung, Gemeinderecht, Steuerrecht, Aargauisches Verwaltungsrecht),
 - 2. Privatrecht (Schweizerisches Zivilgesetzbuch und Obligationenrecht mit Ergänzungs- und Ausführungserlassen, Aargauische Einführungserlasse hiezu),
 - 3. Grundbuch- und Beurkundungsrecht,
-- 4. Grundzüge des aargauischen Zivilprozessrechtes (Organisation und Verfahren),
+- 4. \* Grundzüge des Zivilprozessrechts (Organisation und Verfahren),
 - 5. Schuldbetreibungs- und Konkursrecht (Bundesgesetz und Aargauisches Einführungsgesetz),
 - 6. Abfassung notarieller Akte.
 
@@ -236,6 +236,7 @@ Bd. 10 S. 673
 | 10.08.2005 | 01.09.2005 | § 23 | totalrevidiert | 2005 S. 372 |
 | 10.08.2005 | 01.09.2005 | § 24 Abs. 2 | geändert | 2005 S. 372 |
 | 21.05.2008 | 01.01.2009 | § 20 | totalrevidiert | 2008 S. 456 |
+| 23.06.2010 | 01.01.2011 | § 10 Abs. 1, lit. 4. | geändert | 2010/5-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -244,6 +245,7 @@ Bd. 10 S. 673
 | Erlass | 14.06.1982 | 01.07.1982 | Erstfassung | Bd. 10 S. 673 |
 | § 5 | 20.12.2000 | 01.04.2001 | aufgehoben | 2001 S. 6 |
 | § 7 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 372 |
+| § 10 Abs. 1, lit. 4. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-11 |
 | § 20 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 456 |
 | § 23 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 372 |
 | § 24 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 372 |
