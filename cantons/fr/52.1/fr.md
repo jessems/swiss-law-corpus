@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.1"
 title: "Gesetz über den Zivilschutz"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/20595/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4716"
 format: "pdf"
 ---
@@ -16,8 +16,8 @@ du 23 mars 2004
 sur la protection civile (LPCi)
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 4 octobre 2002 sur la protection de la population et
-sur la protection civile (LPPCi) et ses ordonnances d’exécution ;
+Vu la loi fédérale du 4 octobre 2002 sur la protection de la population et sur
+la protection civile (LPPCi) et ses ordonnances d’exécution ;
 Vu le message du Conseil d’Etat du 16 décembre 2003 ;
 Sur la proposition de cette autorité,
 
@@ -42,10 +42,13 @@ Art. 3
 
 b) Collaboration intercommunale
 
-1 Les communes collaborent entre elles dans les formes prévues par la
+1
 
+Les communes collaborent entre elles dans les formes prévues par la
 législation sur les communes (entente communale ou association de
 communes). L’entente communale peut prévoir que les attributions des
+conseils communaux sont exercées par un organe intercommunal composé
+de conseillers communaux de chaque commune.
 
 1
 
@@ -53,9 +56,9 @@ Protection civile – L
 
 52.1
 
-conseils communaux sont exercées par un organe intercommunal composé
-de conseillers communaux de chaque commune.
-2 Le Conseil d’Etat peut dispenser une commune de l’obligation de
+2
+
+Le Conseil d’Etat peut dispenser une commune de l’obligation de
 collaborer si elle peut assumer seule les tâches qui lui incombent.
 Art. 4
 
@@ -67,7 +70,9 @@ dévolues au canton par la législation fédérale et qui ne sont pas attribuée
 aux communes.
 2 Le Conseil d’Etat détermine les autorités compétentes.
 Art. 5
+
 Protection des biens culturels
+
 Les tâches et compétences de l’Etat et des communes en matière de
 protection des biens culturels en cas de conflit armé et de crise sont régies
 par la législation spéciale.
@@ -77,8 +82,8 @@ Art. 6
 
 Formations
 a) En général
-1 Les tâches en matière de protection civile sont remplies par les
-formations suivantes :
+1 Les tâches en matière de protection civile sont remplies par les formations
+suivantes :
 a) les corps locaux de protection civile ;
 b) trois compagnies d’intervention régionales, disposant chacune d’un
 élément d’intervention rapide.
@@ -87,10 +92,17 @@ a) une région formée des districts de la Sarine et de la Singine ;
 b) une région formée des districts de la Gruyère, de la Glâne et de la
 Veveyse ;
 c) une région formée des districts du Lac et de la Broye.
-3 Les communes nomment les commandants et les cadres des corps
-locaux ; l’autorité cantonale compétente approuve ces nominations.
-L’autorité cantonale compétente nomme les commandants et les cadres des
+3 Les communes nomment les commandants et les cadres des corps locaux ;
+l’autorité cantonale compétente approuve ces nominations. L’autorité
+cantonale compétente nomme les commandants et les cadres des
 compagnies d’intervention, sur le préavis des commissions régionales.
+Art. 7
+
+b) Corps locaux de protection civile
+
+1 Les corps locaux de protection civile (ci-après : les corps locaux) exercent
+
+les tâches suivantes :
 
 2
 
@@ -98,26 +110,19 @@ Protection civile – L
 
 52.1
 
-Art. 7
-b) Corps locaux de protection civile
-1 Les corps locaux de protection civile (ci-après : les corps locaux)
-exercent les tâches suivantes :
 a) ils exécutent les mesures de protection des personnes et des biens
 exigées par un état de nécessité, lorsque la mise sur pied des
 compagnies d’intervention n’est pas nécessaire ;
 b) ils gèrent et entretiennent les abris publics et les installations de
-commandement, procèdent aux contrôles périodiques des abris privés
-et collaborent à l’établissement des plans d’attribution des abris ;
+commandement, procèdent aux contrôles périodiques des abris privés et
+collaborent à l’établissement des plans d’attribution des abris ;
 c) ils effectuent les travaux pratiques au profit de la collectivité (art. 27 al.
 2 let. c LPPCi).
-2 Ils appuient les compagnies d’intervention lors d’un engagement dans
-leur secteur.
+2 Ils appuient les compagnies d’intervention lors d’un engagement dans leur
+secteur.
 Art. 8
-
 c) Compagnies d’intervention
-
 1 Les compagnies d’intervention exercent les tâches suivantes :
-
 a) elles interviennent en cas de situations extraordinaires, notamment en
 cas de catastrophes ou de conflits armés ;
 b) elles appuient les organisations partenaires et les organes de
@@ -129,15 +134,15 @@ Art. 9
 
 Commissions régionales
 
-1 Une commission de protection civile est instituée dans chaque région.
+1 Une commission de protection civile est instituée dans chaque région. Elle
 
-Elle exerce les tâches suivantes :
+exerce les tâches suivantes :
 a) elle préavise la nomination du commandant et des cadres de la
 compagnie d’intervention ;
 b) elle établit annuellement la planification des services d’instruction des
 corps locaux et de la compagnie d’intervention, en tenant compte du
-programme d’instruction fixé par l’autorité cantonale compétente et
-des demandes de travaux pratiques présentées par les communes.
+programme d’instruction fixé par l’autorité cantonale compétente et des
+demandes de travaux pratiques présentées par les communes.
 2 La commission est composée du commandant de la compagnie
 d’intervention, qui la préside, et des commandants des corps locaux.
 3 Le Conseil d’Etat règle le mode de procéder de la commission.
@@ -176,9 +181,9 @@ c) Gestion
 
 1 L’autorité cantonale compétente convoque les personnes astreintes pour
 
-les services d’instruction, pour les engagements et pour les interventions
-en faveur de la collectivité. Est réservée la compétence des communes
-prévue à l’article 14 al. 1 let. a.
+les services d’instruction, pour les engagements et pour les interventions en
+faveur de la collectivité. Est réservée la compétence des communes prévue
+à l’article 14 al. 1 let. a.
 2 L’autorité cantonale compétente décide des ajournements de service et
 des congés.
 3 Elle tient le contrôle des personnes astreintes au service de la protection
@@ -224,8 +229,8 @@ a) par le préfet concerné pour les engagements dans le district ; les préfets
 des autres districts composant la région sont informés ;
 b) par le Conseil d’Etat pour les autres engagements.
 3 Le personnel de réserve est mis sur pied par le Conseil d’Etat.
-4 Les dispositions concernant l’organisation cantonale en cas de
-catastrophe sont réservées.
+4 Les dispositions concernant l’organisation cantonale en cas de catastrophe
+sont réservées.
 CHAPITRE 4
 Ouvrages de protection et matériel
 Art. 15
@@ -239,28 +244,27 @@ postes d’attente, centres sanitaires protégés, unités d’hôpital protég�
 régie par la législation fédérale.
 2 Le Conseil d’Etat fixe le délai de réalisation des abris publics et des
 constructions protégées.
-3 Les communes contrôlent périodiquement les abris privés, les abris
-privés communs, les abris publics et les installations de commandement.
+3 Les communes contrôlent périodiquement les abris privés, les abris privés
+communs, les abris publics et les installations de commandement.
 Art. 16
+
 Abris privés communs
-Les communes peuvent, dans leur réglementation en matière de
-construction ou dans chaque cas d’espèce, ordonner la réunion d’abris
-privés en abris privés communs.
 
 1
 
+Les communes peuvent, dans leur réglementation en matière de
+construction ou dans chaque cas d’espèce, ordonner la réunion d’abris
+privés en abris privés communs.
+2 Les propriétaires dont les abris obligatoires sont réunis versent à la
+commune une contribution équivalant aux frais qu’ils auraient dû engager
 5
 
 Protection civile – L
 
 52.1
 
-2
-
-Les propriétaires dont les abris obligatoires sont réunis versent à la
-commune une contribution équivalant aux frais qu’ils auraient dû engager
-(contribution de rachat). L’autorité cantonale compétente fixe
-annuellement le montant des contributions de rachat.
+(contribution de rachat). L’autorité cantonale compétente fixe annuellement
+le montant des contributions de rachat.
 3 L’abri privé commun est réalisé par la commune, subsidiairement par un
 propriétaire. Le Conseil d’Etat règle la procédure de versement des
 contributions de rachat au propriétaire qui construit l’abri privé commun.
@@ -268,7 +272,9 @@ contributions de rachat au propriétaire qui construit l’abri privé commun.
 abris privés communs sont réglés par une convention créant une servitude
 inscrite au registre foncier.
 Art. 17
+
 Abris publics
+
 Les communes construisent, équipent et entretiennent les abris publics.
 Art. 18
 
@@ -277,12 +283,10 @@ Installations de commandement
 1 Les communes ont l’obligation de disposer, pour leur corps local, d’un
 
 poste de commandement et d’un poste d’attente.
-Les communes qui font partie d’un groupement de communes et qui
-n’ont pas sur leur territoire les installations visées à l’alinéa 1 doivent
-aménager un local de conduite de protection civile.
+2 Les communes qui font partie d’un groupement de communes et qui n’ont
 
-2
-
+pas sur leur territoire les installations visées à l’alinéa 1 doivent aménager
+un local de conduite de protection civile.
 Art. 19
 Constructions du service sanitaire
 L’Etat assure la réalisation, l’équipement, l’entretien et la modernisation
@@ -308,9 +312,9 @@ formations concernées.
 
 6
 
-Protection civile – L
-
 52.1
+
+Protection civile – L
 
 CHAPITRE 5
 Financement
@@ -334,22 +338,29 @@ d) les frais d’exploitation des systèmes d’alarme et les frais d’exploita
 des véhicules.
 3 Le Conseil d’Etat précise la notion de frais d’instruction au sens de la
 lettre b de l’alinéa 2 ci-dessus.
-4 La part des frais à la charge des communes est répartie comme il suit
-entre l’ensemble des communes du canton :
-a) 50 % selon le chiffre de la population légale ;
-b) 50 % selon l’indice de capacité financière pondéré par la population
-dite légale, arrêtés par l’Etat.
+4 La part des frais à la charge de l’ensemble des communes est répartie
+entre elles selon le chiffre de la population dite légale.
 1) Actuellement :
 
-Service de la protection de la population et des affaires
+Service des affaires militaires et de la protection de la
 
-militaires.
+population.
 
 Art. 24
 Abris publics
 Les frais de construction, d’équipement, d’exploitation et d’entretien des
 abris publics sont à la charge des communes, conformément à la législation
 fédérale.
+Art. 25
+
+Installations de commandement
+
+1
+
+Les frais de construction des postes de commandement, des postes
+d’attente et des locaux de conduite sont pris en charge par la Confédération.
+2 Les frais d’entretien ordinaire de ces installations sont à la charge des
+communes.
 
 7
 
@@ -357,25 +368,26 @@ Protection civile – L
 
 52.1
 
-Art. 25
-Installations de commandement
-1 Les frais de construction des postes de commandement, des postes
-d’attente et des locaux de conduite sont pris en charge par la
-Confédération.
-2 Les frais d’entretien ordinaire de ces installations sont à la charge des
-communes.
-3 L’utilisation, par les compagnies d’intervention, des installations de
+3
+
+L’utilisation, par les compagnies d’intervention, des installations de
 commandement est sujette à indemnisation.
 Art. 26
+
 Matériel de sauvetage
-Les frais d’acquisition du matériel de sauvetage des compagnies
-d’intervention et du matériel de réserve sont à la charge de l’Etat.
-2 Les frais d’acquisition du matériel de sauvetage des corps locaux sont à
-la charge des communes.
+
 1
 
+Les frais d’acquisition du matériel de sauvetage des compagnies
+d’intervention et du matériel de réserve sont à la charge de l’Etat.
+2 Les frais d’acquisition du matériel de sauvetage des corps locaux sont à la
+charge des communes.
 Art. 27
+
 Contributions de remplacement
+
+1
+
 L’obligation, pour les propriétaires d’immeubles qui ne réalisent pas
 d’abris privés, de payer des contributions de remplacement est régie par la
 législation fédérale.
@@ -385,12 +397,14 @@ aux prescriptions de la législation fédérale ; leurs décisions sont soumises
 l’approbation de l’autorité cantonale compétente.
 3 L’autorité cantonale compétente fixe annuellement le montant des
 contributions de remplacement.
-1
-
 CHAPITRE 6
 Voies de droit et poursuite pénale
 Art. 28
+
 Prétentions non pécuniaires
+
+1
+
 Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
@@ -398,42 +412,44 @@ administrative.
 anticipée, d’exclusion, d’ajournement de service et de congé, le délai de
 recours est de dix jours et le recours n’a pas d’effet suspensif. La Direction
 en charge de la protection civile 1) statue définitivement au niveau cantonal.
-1
+3 Les décisions des communes sont sujettes à recours conformément à la loi
+sur les communes. Il en va de même des différends administratifs entre
+communes.
+4 Le recours à l’autorité fédérale compétente est réservé.
+1) Actuellement : Direction de la sécurité et de la justice.
 
 8
 
 Protection civile – L
 
+Art. 29
+
 52.1
 
-3 Les décisions des communes sont sujettes à recours conformément à la
-
-loi sur les communes. Il en va de même des différends administratifs entre
-communes.
-4 Le recours à l’autorité fédérale compétente est réservé.
-1) Actuellement : Direction de la sécurité et de la justice.
-
-Art. 29
 Prétentions pécuniaires
+
 1 Les demandes en dommages et intérêts et les prétentions récursoires liées
+
 à des prestations de service de protection civile font l’objet d’une décision
 rendue par l’organe exécutif de la collectivité concernée.
 2 La décision est sujette à recours directement auprès de l’autorité fédérale
 compétente.
 Art. 30
+
 Poursuite pénale
-1 La poursuite et le jugement des infractions prévues par le droit fédéral
-ont lieu conformément au code de procédure pénale.
+
+1 La poursuite et le jugement des infractions ont lieu conformément à la loi
+
+sur la justice.
 2 Toutefois, les cas d’infractions sont dénoncés à l’autorité administrative
+
 compétente qui procède à une enquête préalable. A l’issue de l’enquête
-préalable, l’autorité cantonale compétente transmet le dossier à l’Office
-des juges d’instruction ou, dans les cas prévus par le droit fédéral, inflige à
-la personne concernée un avertissement.
+préalable, l’autorité cantonale compétente transmet le dossier au Ministère
+public ou, dans les cas prévus par le droit fédéral, inflige à la personne
+concernée un avertissement.
 3 Les commandants des cours et des formations de protection civile ont
 l’obligation de dénoncer à l’autorité administrative compétente les
-infractions prévues par la législation fédérale. L’article 143 du code du 14
-novembre 1996 de procédure pénale s’applique par analogie en cas de
-violation de cette obligation.
+infractions prévues par la législation fédérale.
 CHAPITRE 7
 Dispositions transitoires et finales
 Art. 31
@@ -443,15 +459,10 @@ a) Incorporation
 Les personnes incorporées selon les dispositions de l’ancien droit sont
 réincorporées selon les dispositions de la présente loi, sous réserve des
 dispositions sur la libération.
-
-9
-
-Protection civile – L
-
-52.1
-
 Art. 32
+
 b) Adaptation des conventions intercommunales
+
 Un délai de deux ans dès l’entrée en vigueur de la présente loi est imparti
 aux communes pour adapter au nouveau droit les conventions réglant la
 collaboration en matière de protection civile.
@@ -461,12 +472,23 @@ Le matériel de sauvetage mis à la disposition des communes conformément
 à l’ancien droit est réparti, selon les besoins, entre les corps locaux et les
 compagnies d’intervention. Le matériel excédentaire est attribué au
 matériel de réserve.
+
+9
+
+Protection civile – L
+
 Art. 34
+
+52.1
+
 Abrogation
+
 La loi du 17 février 1998 d’application de la législation fédérale sur la
 protection civile (LAPC ; RSF 52.1) est abrogée.
 Art. 35
+
 Entrée en vigueur
+
 La présente loi entre en vigueur avec effet rétroactif au 1er janvier 2004.
 
 10
