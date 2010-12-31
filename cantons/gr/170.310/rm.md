@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "rm"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/50831/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50836/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ a disposiziun la glista a las commembras ed als commembers da la regenza sco er 
 1) DG 110.100
 2) DG 170.300
 
-1-1-2010
+1-1-2011
 
 1
 
@@ -119,7 +119,7 @@ d) departament da finanzas e vischnancas;
 e) departament da construcziun, traffic e selvicultura;
 f) chanzlia chantunala sco post da stab.
 
-1-1-2010
+1-1-2011
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -176,7 +176,7 @@ En cas spezials, cunzunt sch'igl è urgent areguard il temp u sch'i vegnan singu
 relaschadas disposiziuns singulas en in dumber pli grond, po la suttascripziun succeder cun in bul da facsimile u cun in model electronic.
 1
 
-1-1-2010
+1-1-2011
 
 3
 
@@ -221,7 +221,7 @@ Questa ordinaziun entra en vigur 4) ensemen cun lescha davart l'organisaziun da 
 
 4
 
-1-1-2010
+1-1-2011
 
 170.310
 Agiunta 1
@@ -269,7 +269,7 @@ g) svilup dal territori
 – politica chantunala da la planificaziun dal territori
 – planisaziuns directivas e planisaziuns d'utilisaziun
 
-1-1-2010
+1-1-2011
 
 5
 
@@ -314,20 +314,18 @@ a) giustia
 b) dretg penal ed execuziun da chastis
 – dretg penal general
 – execuziun da chastis e da mesiras
-c) dretg da burgais e dretg civil
+c) 1)dretg da burgais e dretg civil
 – natiralisaziuns
 – stadi civil
-– 1)giurisdicziun gratuita (posiziun en proceduras da dretg
-civil)
 d) fatgs d'advocatas e d'advocats e fatgs da notariat
 
-1) integraziun tenor l'art. 8 cifra 1 da l'ordinaziun d'onurari, DG 310.250; entrà en
+1) versiun tenor la cifra 1 da l'agiunta tar la ORtLItCPC, FUC 2010, 4824; entrà en
 
-vigur il 1. d'avrigl 2009
+vigur il 1. da schaner 2011
 
 6
 
-1-1-2010
+1-1-2011
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -382,7 +380,7 @@ b) fatgs da sepultura
 
 legislaziun davart las persunas estras e davart ils fatgs d'asil, DG 618.110; entrà
 en vigur il 1. d'avust 2009
-1-1-2010
+1-1-2011
 
 7
 
@@ -451,7 +449,7 @@ b) ecologia
 
 8
 
-1-1-2010
+1-1-2011
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -481,7 +479,9 @@ f) taglias
 – execuziun da la taglia federala directa
 – legislaziun (taglias generalas)
 – taglias communalas
-– 1)giurisdicziun gratuita (obligaziun da restituziun en proceduras da dretg administrativ, civil e penal)
+– 1)giurisdicziun gratuita (posiziun avant la concessiun sco
+er obligaziun da restituziun en proceduras administrativas,
+civilas e penalas)
 g) informatica
 h) stimaziuns
 
@@ -501,18 +501,18 @@ Construcziun
 a) construcziun e mantegniment da las vias
 – projectaziun
 – mantegniment da las vias
-– direcziun superiura da construcziun
 
-1) integraziun tenor l'art. 8 cifra 1 da l'ordinaziun d'onurari, DG 310.250; entrà en
+1) versiun tenor la cifra 1 da l'agiunta tar la ORtLItCPC, FUC 2010, 4824; entrà en
 
-vigur il 1. d'avrigl 2009
-1-1-2010
+vigur il 1. da schaner 2011
+1-1-2011
 
 9
 
 170.310
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
+– direcziun superiura da construcziun
 – acquist da terren ed administraziun
 b) dustanzas da flums e d'auals
 c) construcziun auta
@@ -585,7 +585,7 @@ dretgs politics
 
 10
 
-1-1-2010
+1-1-2011
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -639,7 +639,7 @@ f) uffizi da militar e da protecziun civila
 2) successiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur
 
 2008
-1-1-2010
+1-1-2011
 
 11
 
@@ -695,7 +695,7 @@ Al departament da finanzas e vischnancas è attribuida:
 
 12
 
-1-1-2010
+1-1-2011
 
 Ordinaziun davart l'organisaziun da la regenza e da l'administraziun
 
@@ -733,6 +733,6 @@ A la chanzlia chantunala è attribuì:
 2008
 2) versiun tenor CR dals 27 da matg 2008; entrà en vigur il 1. da zercladur 2008
 
-1-1-2010
+1-1-2011
 
 13

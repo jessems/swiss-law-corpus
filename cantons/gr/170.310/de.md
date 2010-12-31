@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.310"
 title: "Regierungs- und Verwaltungsorganisationsverordnung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/50831/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/50836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9606"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ den Regierungsmitgliedern sowie der Kanzleidirektorin oder dem Kanzleidirektor z
 1) BR 110.100
 2) BR 170.300
 
-1.01.2010
+1.01.2011
 
 1
 
@@ -63,6 +63,7 @@ eines Geschäftes,
 Rückkommen
 
 Art. 6
+1
 Die Beratung eines Geschäftes wird verschoben, wenn:
 a) das Regierungsmitglied, welches für das Geschäft zuständig ist, dies
 verlangt;
@@ -72,8 +73,6 @@ falls die Mehrheit der Regierungsmitglieder dies beschliesst.
 Die Regierung kann auf einen Beschluss zurückkommen, wenn dieser
 noch nicht zugestellt ist und die Mehrheit der Regierungsmitglieder dem
 Rückkommensantrag zustimmt.
-1
-
 Art. 7
 Das Protokoll enthält die Wiedergabe der Regierungsbeschlüsse.
 2
@@ -116,7 +115,7 @@ b) Departement für Justiz, Sicherheit und Gesundheit
 c) Erziehungs-, Kultur- und Umweltschutzdepartement
 d) Departement für Finanzen und Gemeinden
 e) Bau-, Verkehrs- und Forstdepartement
-1.01.2010
+1.01.2011
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 f)
@@ -131,11 +130,11 @@ emente und
 legt.
 Standeskanzlei
 Art. 11
-Die organisatorische Gliederung der Departemente in Ämter und gleichge- Organisatorische
-Destellte Organisationseinheiten sowie der Standeskanzlei wird von der Re- Gliederung
+Die organisatorische Gliederung der Departemente in Ämter und Organisatorische
+Degleichgestellte Organisationseinheiten sowie der Standeskanzlei wird von Gliederung
 partemente und
-gierung in Anhang 1 zu dieser Verordnung festgelegt. Die weitere Orga- Standeskanzlei
-nisation bestimmt die Departementsvorsteherin oder der Departementsvorsteher beziehungsweise die Kanzleidirektorin oder der Kanzleidirektor.
+der Regierung in Anhang 1 zu dieser Verordnung festgelegt. Die weitere Standeskanzlei
+Organisation bestimmt die Departementsvorsteherin oder der Departementsvorsteher beziehungsweise die Kanzleidirektorin oder der Kanzleidirektor.
 Art. 12
 Die Departementsvorsteherinnen oder Departementsvorsteher sind für Unterschriftsberechtigung
 den Aufgabenbereich eines Departementes zeichnungsberechtigt.
@@ -143,24 +142,26 @@ den Aufgabenbereich eines Departementes zeichnungsberechtigt.
 Sie können für bestimmte Sachbereiche weitere Unterschriftsberechti- menten
 gungen festlegen.
 3
-Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist, ein
-anderes Mitglied der Regierung.
+Verfügungen und Beschwerdeentscheide des Departementes unterzeichnet im Verhinderungsfalle der Vorsteherin oder des Vorstehers das stellvertretende Regierungsmitglied oder, wenn dieses ebenfalls verhindert ist,
+ein anderes Mitglied der Regierung.
 1
 
 Art. 13
-1
 Die Leiterinnen und Leiter sind für den Aufgabenbereich eines Amtes 2. In den Ämtern
 oder einer gleichgestellten Organisationseinheit zeichnungsberechtigt.
 2
 Sie können für bestimmte Sachbereiche weitere Unterschriftsberechtigungen festlegen.
-Art. 14
 1
+
+Art. 14
 Die Delegation der Unterschriftsberechtigung hat in Form einer generel- 3. Form der
 Unterschriftslen Umschreibung zu erfolgen.
 delegation,
 2
 Auf Verlangen ist Aussenstehenden Einsicht in die Grundlagen der Un- Öffentlichkeit
 terschriftsdelegation zu geben.
+1
+
 Art. 15
 1
 Einzelverfügungen und Beschwerdeentscheide sind in der Regel eigen- Unterzeichnungsformen
@@ -169,8 +170,7 @@ händig zu unterzeichnen.
 In besonderen Fällen, namentlich bei zeitlicher Dringlichkeit oder wenn fügungen und
 Einzelverfügungen in grösserer Zahl erlassen werden, kann die Unter- Beschwerdeentscheide
 zeichnung mit Faksimile-Stempel oder elektronischer Vorlage erfolgen.
-
-1.01.2010
+1.01.2011
 
 3
 
@@ -214,9 +214,12 @@ Diese Verordnung tritt zusammen mit dem Regierungs- und Verwaltungsorganisations
 
 4
 
-1.01.2010
+1.01.2011
+
+Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
 170.310
+
 Anhang 1
 (Art.10 und 11)
 
@@ -265,7 +268,7 @@ g) Raumentwicklung
 – Bauen ausserhalb der Bauzonen
 h) Wohnungsbau und Mietwesen
 
-1.01.2010
+1.01.2011
 
 5
 
@@ -305,10 +308,9 @@ a) Justiz
 b) Strafrecht und Strafvollzug
 – Allgemeines Strafrecht
 – Straf- und Massnahmenvollzug
-c) Bürger- und Zivilrecht
+c) 1)Bürger- und Zivilrecht
 – Einbürgerungen
 – Zivilstandswesen
-– 1)Unentgeltliche Rechtspflege (Stellungnahme in zivilrechtlichen Verfahren)
 d) Anwalts- und Notariatswesen
 
 B.
@@ -318,17 +320,18 @@ a) Kantonspolizei
 – Allgemeine Polizeiaufgaben
 – Verkehrspolizei
 – Kriminalpolizei
+– Sicherheitspolizei
 
-1) Einfügung gemäss Art. 8 Ziff. 1 Honorarverordnung; BR 310.250; am 1. April
+1) Fassung gemäss Anhang Ziffer 1 RVzEGzZPO, KA 2010, S. 4824; am 1. Januar
 
-2009 in Kraft getreten.
+2011 in Kraft getreten.
 
 6
 
-1.01.2010
+1.01.2011
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
-–
+
 b)
 
 c)
@@ -347,10 +350,7 @@ C.
 
 170.310
 
-Sicherheitspolizei
-
 1)Ausländerrecht
-
 – Fremdenpolizei
 – Integration
 – Asylwesen
@@ -391,18 +391,18 @@ e) Gesundheitspolizei
 – Bewilligungen
 f) Gesundheitsschutz
 g) Heilmittel
+h) Krankenversicherung
 
 1) Fassung gemäss Art. 49 Ziff. 1 VO zum Einführungsgesetz zur Ausländer- und
 
 Asylgesetzgebung; BR 618.110; am 1. August 2009 in Kraft getreten.
-1.01.2010
+1.01.2011
 
 7
 
 170.310
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
-h) Krankenversicherung
 – Prämienverbilligung
 – Versicherungsobligatorium
 – Tarife
@@ -466,7 +466,7 @@ Wasser und Abwasser
 Abfall und Kies
 Luft, Lärm, Strahlen
 
-1.01.2010
+1.01.2011
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -492,8 +492,7 @@ f) Steuern
 – Vollzug der direkten Bundessteuer
 – Gesetzgebung (allgemeine Steuern)
 – Gemeindesteuern
-– 1)Unentgeltliche Rechtspflege (Verpflichtung zur Rückforderung in verwaltungs-, zivil- und strafrechtlichen
-Verfahren)
+– 1)Unentgeltliche Rechtspflege (Stellungnahme vor Erteilung sowie Verpflichtung zur Rückforderung in verwaltungs-, zivil- und strafrechtlichen Verfahren)
 g) Informatik
 h) Schätzungen
 
@@ -518,10 +517,10 @@ c) Hochbau
 – Bauvorhaben
 – Bewirtschaftung für Immobilien
 
-1) Einfügung gemäss Art. 8 Ziff. 1 Honorarverordnung; BR 310.250; am 1. April
+1) Fassung gemäss Anhang Ziffer 1 RVzEGzZPO, KA 2010, S. 4824; am 1. Januar
 
-2009 in Kraft getreten.
-1.01.2010
+2011 in Kraft getreten.
+1.01.2011
 
 9
 
@@ -605,7 +604,7 @@ k) Protokolldienst für Anlässe der Regierung
 
 10
 
-1.01.2010
+1.01.2011
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -656,7 +655,7 @@ b) Gebäudeversicherungsanstalt
 1) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 2) Reihenfolge gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
-1.01.2010
+1.01.2011
 
 11
 
@@ -713,7 +712,7 @@ c) Amt für Energie und Verkehr
 
 12
 
-1.01.2010
+1.01.2011
 
 Regierungs- und Verwaltungsorganisationsverordnung (RVOV)
 
@@ -739,6 +738,6 @@ Der Standeskanzlei ist zugewiesen:
 
 1) Fassung gemäss RB vom 27. Mai 2008; am 1. Juni 2008 in Kraft getreten.
 
-1.01.2010
+1.01.2011
 
 13
