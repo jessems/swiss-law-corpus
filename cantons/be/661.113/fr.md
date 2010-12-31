@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.113"
 title: "Verordnung über die Vergütung von Dienstleistungen im Steuerverfahren"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/109732/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20582"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ordonnance
 sur la rémunération des prestations de services en procédure fiscale
 (ORPS)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 150, alinéa 3 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11],
+vu l'article 150, alinéa 3 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11],
 sur proposition de la Direction des finances,
 arrête:
 1. Objet et principes
@@ -24,13 +24,18 @@ Art. 1
 1 La présente ordonnance règle la rémunération des prestations de services que le canton et les
 
 communes fournissent dans le domaine fiscal.
-2 Les rémunérations dues pour l’année considérée sont facturées ou virées en milieu d’année.
-3 Les rémunérations sont calculées en fonction de la situation à la fin de l’année précédente (31.12).
-4 La présente ordonnance assimile le partenariat enregistré au mariage.
-5 Lorsque la rémunération est fonction du nombre de personnes physiques contribuables, les personnes
+2 Les rémunérations dues pour l'année considérée sont facturées ou virées en milieu d'année.
+3 Les rémunérations sont calculées en fonction de la situation à la fin de l'année précédente (31.12).
+4 Les rémunérations visées à l'article 2 ne sont facturées qu'au milieu de l'année suivante. Elles sont
 
-dont les éléments de revenu et de fortune s’ajoutent conformément aux articles 10 et 10a LI (époux,
+calculées en fonction de la situation à la fin de l'année (31.12.). [Teneur du 22.12.2010]
+5 La présente ordonnance assimile le partenariat enregistré au mariage. [Ancien alinéa 4]
+6 Lorsque la rémunération est fonction du nombre de personnes physiques contribuables, les personnes
+
+dont les éléments de revenu et de fortune s'ajoutent conformément aux articles 10 et 10a LI (époux,
 partenaires enregistrés, parents avec enfants mineurs) comptent pour une seule personne contribuable.
+[Ancien alinéa 5]
+
 2. Rémunération en procédure ordinaire
 Art. 2
 Emolument de base
@@ -55,11 +60,11 @@ Perception
 En rémunération de la perception de ses impôts, le canton verse à chacune des communes de Berne,
 Bienne et Thoune la somme de 28 francs par personne morale et par personne physique contribuables.
 Art. 6
+
 Remise
 Le canton verse la somme de 83 francs aux communes qui exercent la fonction de commune de remise
-
 pour chaque décision de remise de l’impôt cantonal et chaque décision de remise de l’impôt fédéral direct.
-3. Rémunération en procédure d’imposition à la source
+3. Rémunération en procédure d'imposition à la source
 Art. 7
 Tenue du registre
 En rémunération de la tenue du registre, le canton verse à chaque commune la somme de trois francs par
@@ -73,7 +78,7 @@ Activité de relevé
 Le canton verse à chacune des communes de Berne, Bienne et Thoune la somme de 6 francs 25 par
 poste de relevé. Un poste correspond au relevé de l’impôt à la source mensuel d’une personne imposée à
 la source.
-4. Rémunération en procédure d’évaluation officielle
+4. Rémunération en procédure d'évaluation officielle
 Art. 10
 Modifications immobilières
 1 Chaque commune verse au canton un montant fixe spécifique à chaque modification immobilière.
@@ -84,7 +89,7 @@ Modifications immobilières
 Art. 11
 Abrogation d’un acte législatif
 L’ordonnance du 12 décembre 2001 sur la rémunération des prestations de services en procédure fiscale
-(ORPS [RSB 661.113]) est abrogée.
+(ORPS) [RSB 661.113] est abrogée.
 Art. 12
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2010.
@@ -152,7 +157,7 @@ installations
 
 08
 
-Démolition (aussi cas d’incendie) 3
+Démolition (aussi cas d'incendie) 3
 
 09
 
@@ -166,20 +171,20 @@ Rénovation/réfection
 
 11
 
-Changement d’affectation
+Changement d'affectation
 
 3
 
 12
 
-Changement d’affectation
+Changement d'affectation
 agricole/non agricole
 
 3
 
 13
 
-Changement de l’état
+Changement de l'état
 
 1
 
@@ -195,14 +200,14 @@ Changement du degré de viabilité 3
 
 16
 
-Changement d’évaluation selon
+Changement d'évaluation selon
 art. 57 LI
 
 3
 
 17
 
-Changement d’après art. 183 al.
+Changement d'après art. 183 al.
 2 LI
 
 3
@@ -210,7 +215,7 @@ Changement d’après art. 183 al.
 20
 
 Changement de la désignation de 0
-l’objet
+l'objet
 
 21
 
@@ -246,7 +251,7 @@ bâtiment
 
 26
 
-Réunion d’immeubles
+Réunion d'immeubles
 
 0
 
@@ -271,13 +276,13 @@ Radiation de servitude
 
 30
 
-Affectation d’immeuble (immeuble 1
-faisant l’objet d’une mention au
+Affectation d'immeuble (immeuble 1
+faisant l'objet d'une mention au
 registre foncier)
 
 31
 
-Désaffectation d’immeuble
+Désaffectation d'immeuble
 
 1
 
@@ -311,7 +316,7 @@ Radiation de copropriété
 36
 
 Changement de répartition de
-l’immeuble
+l'immeuble
 
 1
 
@@ -347,13 +352,13 @@ Radiation du numéro de bâtiment 0
 43
 
 Changement de la taille de
-l’exploitation
+l'exploitation
 
 3
 
 44
 
-Changement d’évaluation selon
+Changement d'évaluation selon
 art. 58 al. 2 LI
 
 3
@@ -384,13 +389,13 @@ Modification de propriété par
 49
 
 Changement de technique
-d’évaluation
+d'évaluation
 
 1
 
 50
 
-Nouvelle évaluation d’après art.
+Nouvelle évaluation d'après art.
 181 ou 183 LI
 
 3
@@ -464,7 +469,7 @@ sans influence sur la valeur
 
 79
 
-Décision d’après art. 181 al. 4 LI
+Décision d'après art. 181 al. 4 LI
 
 3
 
@@ -480,12 +485,12 @@ Décision sur recours
 
 3
 
+3
+
 82
 
 Jugement du Tribunal
 administratif
-
-3
 
 3
 
@@ -498,7 +503,7 @@ sans impression
 
 89
 
-Nouvelle décision d’après LPJA
+Nouvelle décision d'après LPJA
 
 0
 
@@ -511,7 +516,7 @@ Arrêt du Tribunal fédéral
 91
 
 Décision sur réclamation,
-nouvelle décision d’après LPJA
+nouvelle décision d'après LPJA
 
 0
 
@@ -521,7 +526,7 @@ Dissociation de la valeur locative 1
 
 94
 
-Changement d’adresse avec
+Changement d'adresse avec
 dissociation de la valeur locative
 
 1
@@ -547,3 +552,6 @@ Saisie/radiation du code loué
 Appendice
 28.10.2009 O
 ROB 09–132; en vigueur dès le 1. 1. 2010
+Modification
+22.12.2010 O
+ROB 11–9; en vigueur dès le 1. 1. 2010
