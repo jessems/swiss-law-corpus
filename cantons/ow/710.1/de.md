@@ -3,21 +3,21 @@ jurisdiction: "OW"
 number: "710.1"
 title: "Baugesetz"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/68323/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/68324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13328"
 format: "pdf"
 ---
 
 710.1
 Baugesetz
-vom 12. Juni 1994 1
+vom 12. Juni 19941
 
 Das Volk des Kantons Obwalden
 erlässt,
 gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes über die Raumplanung
-vom 22. Juni 1979 2 sowie Artikel 31 und Artikel 35 Absatz 4 der
-Kantonsverfassung vom 19. Mai 1968 3,
+vom 22. Juni 19792 sowie Artikel 31 und Artikel 35 Absatz 4 der
+Kantonsverfassung vom 19. Mai 19683,
 als Gesetz:
 
 I. Allgemeine Bestimmungen
@@ -54,7 +54,35 @@ Der Kanton führt die kantonale Richtplanung durch und erlässt die
 kantonalen Nutzungs- und Schutzpläne. Er erarbeitet die dazu nötigen
 kantonalen Grundlagen, wie Inventare, Sachpläne und Konzepte. Er prüft
 und koordiniert die Planungen der Gemeinden.
+
+1
+
+2
+3
+
+LB XXIII, 61; geändert durch Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar
+2004 (ABl 2003, 1517), das Einführungsgesetz zur Änderung des Strafgesetzbuches
+und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005,
+in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), das Gesetz über die
+Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
+2007, in Kraft seit 1. August 2007 (ABl 2007, 420), die Ausführungsbestimmungen
+über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege
+(Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit
+1. Januar 2009 (ABl 2008, 1987), das Gesetz über die Harmonisierung der amtlichen
+Register (kantonales Registerharmonisierungsgesetz) vom 4. Dezember 2008, in Kraft
+seit 15. Januar 2009 (ABl 2008, 2083/2088), Nachtrag vom 30. April 2009 (Dringliche
+Umsetzung der Richtplanung im Bereich Baulandverfügbarkeit), Art. 11a Abs. 2 vom
+Eidgenössischen Justiz- und Polizeidepartement genehmigt am 30. Juni 2009, in Kraft
+seit 1. Juli 2009 (ABl 2009, 742), und das Gesetz über die Justizreform vom 21. Mai
+2010, in Kraft seit 1. Januar 2011 (ABl 2010 1030/1049 Ziff. I. 13. und 1327)
+SR 700
+GDB 101
+
+Baugesetz
+
 Art. 3
+
+710.1
 
 b. Kantonsrat
 
@@ -75,11 +103,6 @@ c. die Festlegung der massgebenden kantonalen Grundlagen, wie
 Inventare, Sachpläne und Konzepte,
 d. die Genehmigung der Ortsplanungen und der nach Art. 18 Abs. 9 und 10
 dieses Gesetzes genehmigungsbedürftigen Quartierpläne,
-
-Baugesetz
-
-710.1
-
 e. den Erlass von Planungszonen im kantonalen Zuständigkeitsbereich und
 die Verlängerung kommunaler Planungszonen,
 f. die Genehmigung des gewerbsmässigen Abbaus von Steinen und Erden,
@@ -92,8 +115,12 @@ d. Zuständiges Departement
 Soweit keine andere kantonale Vollzugsbehörde bestimmt ist, vollzieht das
 zuständige Departement die Aufgaben auf dem Gebiet des Planungs- und
 Baurechts. Es erteilt insbesondere die Ausnahmebewilligungen für Bauten
-und Anlagen ausserhalb der Bauzonen 4 und genehmigt die von den
-Gemeinden erteilten genehmigungsbedürftigen baurechtlichen Ausnahmebewilligungen.
+und Anlagen ausserhalb der Bauzonen4 und genehmigt die von den
+Gemeinden
+erteilten
+genehmigungsbedürftigen
+baurechtlichen
+Ausnahmebewilligungen.
 Art. 6
 
 Aufgaben und Organisation der Gemeinden
@@ -110,7 +137,7 @@ erwünschten räumlichen Ordnung übereinstimmen.
 Sie führen die Neu- und Umbauten sowie Gebäudeabbrüche laufend im
 Gebäude- und Wohnungsregister (GWR) nach und können zur Bestimmung
 und Nachführung des Wohnungsidentifikators auf Kosten der Gebäude- und
-Wohnungseigentümer eine physische Wohnungsnummerierung einführen. 5
+Wohnungseigentümer eine physische Wohnungsnummerierung einführen.5
 
 Art. 7
 
@@ -119,7 +146,7 @@ b. Organisation
 1
 
 In diesem Gesetz und seinen Ausführungserlassen werden unter dem
-Begriff Gemeinde die Einwohnergemeinden verstanden. 6
+Begriff Gemeinde die Einwohnergemeinden verstanden.6
 
 2
 
@@ -127,6 +154,19 @@ Dem Gemeinderat obliegt die kommunale Nutzungsplanung. Er ist
 insbesondere zuständig für:
 a. die Erarbeitung der Ortsplanung,
 b. den Vollzug des Baubewilligungsverfahrens,
+
+4
+5
+6
+
+Art. 24 RPG, SR 700
+Eingefügt durch Anhang zum kantonalen Registerharmonisierungsgesetz (Ziff. I. 2.)
+Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 10.)
+
+Baugesetz
+
+710.1
+
 c. den Erlass und die Genehmigung von Quartierplänen, unter Vorbehalt
 von Art. 18 Abs. 9 und 10 dieses Gesetzes,
 d. den Erlass von Planungszonen für genau bezeichnete Gebiete im
@@ -158,13 +198,9 @@ Entwicklung.
 
 Der kantonale Richtplan zeigt, wie die raumwirksamen Tätigkeiten
 aufeinander abgestimmt sind. Er enthält Aussagen über den Planungsstand
-
-Baugesetz
-
-710.1
-
 der raumwirksamen Vorhaben sowie Angaben, in welcher zeitlichen Folge
 und mit welchen Mitteln diese erfüllt werden.
+
 3
 
 Der kantonale Richtplan ist für die Behörden verbindlich. Er ist bei
@@ -203,13 +239,16 @@ Inventare, Sachpläne und Konzepte. Ihnen kommt keine Rechtswirkung zu.
 3. Kommunale Nutzungsplanung
 a. Ortsplanung
 Art. 11
+1
 
 Aufgaben
 
-1
-
 Die Ortsplanung ist die räumliche Grundordnung der Gemeinde. Sie
 besteht aus dem Zonenplan und dem Baureglement.
+
+Baugesetz
+
+710.1
 
 2
 
@@ -231,7 +270,7 @@ Sie berücksichtigen die Anliegen der Gestaltung und des Schutzes durch
 
 Die Gemeinden sorgen dafür, dass als Bauzone ausgeschiedenes Land für
 die Überbauung tatsächlich zur Verfügung steht.
-Art. 11a 7
+Art. 11a7
 
 Sicherstellen oder Steigern der Baulandverfügbarkeit
 
@@ -249,11 +288,6 @@ Gründen, welche die Bauherrschaft nicht zu vertreten hat, verzögert.
 Werden die Grundstücke innerhalb der in Absatz 1 festgelegten Frist nicht
 überbaut, so kann die Gemeinde jederzeit das gesetzliche Kaufrecht zum
 Verkehrswert geltend machen, sofern das öffentliche Interesse die
-
-Baugesetz
-
-710.1
-
 entgegenstehenden privaten Interessen überwiegt. Will die Gemeinde das
 Kaufrecht ausüben, so erlässt sie eine entsprechende Verfügung. Das
 Kaufrecht kann im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung angemerkt werden. Beschwerden gegen die Feststellung des
@@ -261,6 +295,7 @@ Verkehrswerts entscheidet die Schätzungskommission, alle anderen
 Beschwerden der Regierungsrat. Auf diesem Weg erworbene Grundstücke
 sind innert nützlicher Frist der Überbauung zuzuführen. Der Regierungsrat
 kann die Einzelheiten zum Vollzug in Ausführungsbestimmungen regeln.
+
 3
 
 Um die Baulandverfügbarkeit sicherzustellen oder zu steigern, kann die
@@ -290,20 +325,28 @@ Grundnutzungszonen
 Als Bauzonen gelten insbesondere Wohnzonen, Wohn-Gewerbezonen,
 Gewerbezonen, Industriezonen, Kernzonen, Zonen für öffentliche Bauten
 und Anlagen, Tourismuszonen, Sport- und Freizeitzonen, Materialabbauund Deponiezonen sowie Grünzonen.
-
 2
-
 Zu den Nicht-Bauzonen gehören die Landwirtschaftszone, die
 Alpwirtschaftszone und die Naturschutzzone sowie das übrige Gebiet. Das
 Waldareal ist durch die Waldgesetzgebung umschrieben.
+
+7
+
+Eingefügt durch Nachtrag vom 30. April 2009
+
+Baugesetz
+
 Art. 14
+
+710.1
 
 Überlagerte Zonen
 
 1
 
-Als überlagerte Nutzung gelten insbesondere Kleinsiedlungen 8, Erholung
+Als überlagerte Nutzung gelten insbesondere Kleinsiedlungen8, Erholung
 und Tourismus, temporärer Abbau und Materialablagerungen.
+
 2
 
 Wo wertvolle Gebiete und Objekte zu erhalten sind, werden
@@ -342,10 +385,6 @@ Die Geschossflächenziffer ist die Verhältniszahl der gesamten
 anrechenbaren oberirdischen Geschossflächen der Bauten, geteilt durch die
 anrechenbare Grundstückfläche.
 
-Baugesetz
-
-710.1
-
 4
 
 Die Überbauungsziffer ist die Verhältniszahl der gesamten anrechenbaren
@@ -361,7 +400,6 @@ erfassten, noch nicht ausgenützten Grundstücke und Grundstückteile in der
 Bauzone, abzüglich der bestehenden und der im Zonenplan, im Quartierplan
 oder in einem Strassenprojekt vorgesehenen, der Groberschliessung
 dienenden Fahrbahnflächen.
-
 6
 
 Das Baureglement der Gemeinde regelt die weiteren Einzelheiten der
@@ -373,7 +411,14 @@ Berechnung.
 möglich, sofern sie aneinander angrenzen und der gleichen
 Grundnutzungszone zugeordnet sind. Solche Nutzungsumlagerungen sind
 im Grundbuch bei den beteiligten Grundstücken anzumerken oder
-einzutragen. Die Löschung bedarf der Zustimmung der Baubewilligungsbehörde.
+einzutragen.
+Die
+Löschung
+bedarf
+der
+Zustimmung
+der
+Baubewilligungsbehörde.
 Art. 16
 
 Mindestnutzung
@@ -393,7 +438,16 @@ Wird durch eine Baueingabe die zulässige Ausnutzung wesentlich
 unterschritten, so kann die Bewilligungsbehörde den Nachweis verlangen,
 dass die Möglichkeit vorhanden ist, durch Zusatzbauten die zulässige
 Ausnutzung zu erreichen.
+
+8
+
+Art. 23 RPV, SR 700.1
+
+Baugesetz
+
 Art. 17
+
+710.1
 
 Baureglement
 
@@ -433,10 +487,6 @@ erschliessungsmässig gute, der baulichen und landschaftlichen Umgebung
 entsprechende Überbauung von zusammenhängenden Gebieten. Bei
 Wohnüberbauungen ist den Erfordernissen der Wohnhygiene und
 Wohnqualität in besonderem Mass Rechnung zu tragen.
-
-Baugesetz
-
-710.1
 
 3
 
@@ -479,6 +529,7 @@ Die Mindestfläche für einen Quartierplan, bei dem von der Regelbauweise
 abgewichen werden kann, ist im Baureglement festzulegen.
 
 9
+
 Ein Quartierplan bedarf der Genehmigung des Regierungsrates, wenn
 innerhalb des Quartierplanareals:
 a. die Firsthöhe von 20.0 m überschritten wird;
@@ -491,7 +542,12 @@ e. Baulinien geändert werden.
 
 Für Quartierpläne in den Industriezonen besteht die Genehmigungspflicht
 nur, wenn die First- oder Gebäudehöhe von 20.0 m überschritten wird.
+
+Baugesetz
+
 Art. 19
+
+710.1
 
 b. Form und Inhalt
 
@@ -516,11 +572,6 @@ f. Ausstattung mit Gemeinschaftsanlagen,
 g. Massnahmen für behindertengerechtes Bauen,
 h. Anordnung, Gestaltung und Bepflanzung der Freiräume,
 i. Erschliessung, Fusswege und Parkierungsanlagen,
-
-Baugesetz
-
-710.1
-
 k. Versorgungs- und Entsorgungsanlagen, zentrale Energieerzeugungsanlagen,
 l. Abweichungen von Regelbauvorschriften.
 3
@@ -554,12 +605,12 @@ Sind mit einem Quartierplan nur einzelne Elemente zu regeln, so kann der
 Quartierplan in Form und Inhalt vereinfacht werden.
 
 2
+
 Der Quartierplan kann sich insbesondere beschränken auf Bestimmungen
 über:
 a. Erschliessung,
 b. Baulinien gegenüber Strassen,
 c. Versorgungs- und Entsorgungsanlagen.
-
 Art. 22
 
 Wirkung und Geltungsdauer
@@ -574,6 +625,10 @@ anzumerken.
 Die Geltungsdauer von Quartierplänen ist zu befristen. Werden sie nicht
 innert Frist ausgeführt, so ordnet der Gemeinderat deren Überprüfung und
 allenfalls eine Anpassung an geänderte Verhältnisse an.
+
+Baugesetz
+
+710.1
 
 3
 
@@ -608,10 +663,6 @@ Baulinien
 zudem
 
 den
-
-Baugesetz
-
-710.1
 
 4
 
@@ -654,12 +705,16 @@ Land ausgesondert werden kann und ein Flächenabtausch möglich ist.
 
 Das für Strassen und öffentliche Anlagen benötigte Land ist von der
 Gesamtfläche, unter Vorbehalt der Entschädigungsansprüche, auszuscheiden. Die anteilsmässigen Eigentumsrechte sind im übrigen zu wahren.
-
 3
 
 Die Grundeigentümer haben die ihnen neu zugewiesenen Grundstücke zu
 übernehmen. Eigentümer von zu kleinen Parzellen, die sich zur Überbauung
 nicht mehr eignen, sind mit Geld oder durch Anrechte auf Stockwerkeigentum abzufinden.
+
+Baugesetz
+
+710.1
+
 4. Planungszonen
 Art. 25
 
@@ -683,21 +738,15 @@ Entschädigungspflichtige Eingriffe und Heimschlagsrecht
 1
 
 Führen Planungen zu Eigentumsbeschränkungen, die einer Enteignung
-gleichkommen, so wird nach Massgabe des Enteignungsrechts 9 voll
+gleichkommen, so wird nach Massgabe des Enteignungsrechts9 voll
 entschädigt.
-
 2
 
 Kommt die auf einem Grundstück lastende Grünzone oder Zone für
 öffentliche Bauten und Anlagen in ihrer Wirkung einer Enteignung gleich, so
 kann der Eigentümer gegen volle Entschädigung die Übernahme des
 Bodens durch das Gemeinwesen verlangen.
-
-Baugesetz
-
 Art. 27
-
-710.1
 
 Nachteilsausgleich
 
@@ -716,7 +765,7 @@ Planänderung auslöst.
 
 3
 
-Das Verfahren richtet sich nach dem Enteignungsrecht 10.
+Das Verfahren richtet sich nach dem Enteignungsrecht10.
 
 Art. 28
 
@@ -736,14 +785,15 @@ Groberschliessung dem Versorgungswerk.
 
 2
 
-Der Gemeinderat kann gestützt auf das Erschliessungsprogramm 11 den
+Der Gemeinderat kann gestützt auf das Erschliessungsprogramm11 den
 interessierten Grundeigentümern vertraglich die Planung und Erstellung von
 Erschliessungsanlagen nach den von der Gemeinde festgelegten Plänen
 übertragen. Für den entsprechenden Vertrag gelten folgende Mindestinhalte:
 a. Zeit und Höhe der Leistungen der Gemeinde an die Kosten der
 betreffenden Anlagen sowie der Grundeigentümeranteil,
 b. Aufsicht über Bau und Ausführung der Anlagen,
-c. Regelung der Eigentumsverhältnisse an den Anlagen. 12
+c. Regelung der Eigentumsverhältnisse an den Anlagen.12
+
 3
 
 Die Feinerschliessung obliegt den Grundeigentümern. Anlagen der
@@ -754,9 +804,23 @@ Feinerschliessung haben den Vorschriften der Gemeinde, der Versorgungswerke oder
 Erfordert die Feinerschliessung die gemeinsame Mitwirkung mehrerer
 Grundeigentümer und können sich diese nicht einigen, so kann die
 Gemeinde die Erschliessung anstelle der Grundeigentümer selber
+
+9
+10
+11
+12
+
+GDB 760.1
+GDB 760.1
+Art. 19 Abs. 2 RPG (SR 700)
+Fassung von Abs. 2 gemäss Nachtrag vom 30. April 2009
+
+Baugesetz
+
+710.1
+
 ausführen, wenn ein ausgewiesener Bedarf an erschlossenem Bauland
 besteht.
-
 5
 
 Der Gemeinderat kann Eigentümer privater Erschliessungsanlagen
@@ -764,7 +828,7 @@ verpflichten, deren Mitbenützung durch Dritte gegen volle Entschädigung zu
 dulden, sofern dies zumutbar und für eine landsparende oder technisch
 zweckmässige Lösung notwendig ist. Können sich die beteiligten
 Grundeigentümer nach dem Entscheid des Gemeinderates nicht einigen, so
-wird die Entschädigung nach Massgabe des Enteignungsrechts 13 festgelegt.
+wird die Entschädigung nach Massgabe des Enteignungsrechts13 festgelegt.
 
 6
 
@@ -775,9 +839,9 @@ die
 Einführung
 des
 Schweizerischen
-Zivilgesetzbuches 14 finden auch auf die Grob- und Feinerschliessung von
-Baugebiet Anwendung. 15
-Art. 28a 16
+Zivilgesetzbuches14 finden auch auf die Grob- und Feinerschliessung von
+Baugebiet Anwendung.15
+Art. 28a16
 
 Vertragliche Mehrwertbeteiligung
 
@@ -799,12 +863,7 @@ zur Ein- oder Aufzonung verschafft werden, können vertraglich verpflichtet
 werden, einen angemessenen Anteil des Planungsmehrwertes zur
 Sicherstellung oder Steigerung der Baulandverfügbarkeit zur Verfügung zu
 stellen.
-
-Baugesetz
-
 Art. 29
-
-710.1
 
 Kostentragung bei Erschliessungen
 
@@ -815,9 +874,11 @@ Beiträge von den Grundeigentümern, denen durch den Bau der Anlage ein
 wirtschaftlicher Sondervorteil erwächst.
 
 2
+
 Die Kosten der Feinerschliessung gehen in der Regel voll zu Lasten der
 Grundeigentümer. Die Gemeinde hat einen Kostenanteil zu übernehmen,
 wenn die Anlage teilweise auch dem Gemeinwesen dient.
+
 3
 
 Beiträge an Erschliessungsanlagen werden spätestens mit der
@@ -843,15 +904,35 @@ Anschlussbeiträgen Anspruch auf Errichtung eines gesetzlichen, allen
 eingetragenen Belastungen vorgehenden Grundpfandes. Das Pfandrecht
 muss spätestens zwölf Monate nach Fälligkeit der Forderung im Grundbuch
 eingetragen werden.
-Art. 30 17
+Art. 3017
 
 Erschliessungsprogramm und -reglement
 
 1
-Der Gemeinderat beschliesst das Erschliessungsprogramm 18. Darin wird
+
+Der Gemeinderat beschliesst das Erschliessungsprogramm18. Darin wird
 gestützt auf die erwünschte räumliche Ordnung der Gemeinde aufgezeigt,
 wie, wann und mit welchen Gesamtkosten die Erschliessung, ihr Ausbau
 oder Ersatz erfolgen.
+
+13
+14
+15
+16
+17
+18
+
+GDB 760.1
+GDB 210.1
+Eingefügt durch Nachtrag vom 18. Dezember 2003
+Eingefügt durch Nachtrag vom 30. April 2009
+Fassung gemäss Nachtrag vom 30. April 2009
+Art. 19 Abs. 2 RPG (SR 700)
+
+Baugesetz
+
+710.1
+
 2
 
 Die Gemeinden regeln die Einzelheiten der Kostentragung der
@@ -865,7 +946,7 @@ Ergänzendes Recht
 
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten die
 Grundsätze und Bestimmungen des Erschliessungsrechts gemäss der
-Wohnbau- und Eigentumsförderungsgesetzgebung 19.
+Wohnbau- und Eigentumsförderungsgesetzgebung19.
 
 2
 
@@ -900,10 +981,6 @@ Beiträge leisten.
 Erstellt der Gemeinderat einen Quartierplan, so kann er vor Beginn der
 Arbeiten von den betroffenen Grundeigentümern eine entsprechende
 Kostengutsprache verlangen.
-
-Baugesetz
-
-710.1
 
 3
 
@@ -948,6 +1025,14 @@ Beschaffenheit des Grundstücks und nach dem vorgesehenen
 Nutzungszweck. Die Erschliessung muss spätestens mit dem Gebäude
 erstellt werden.
 
+19
+
+SR 843 und 843.1
+
+Baugesetz
+
+710.1
+
 2
 
 Die Gemeinden sorgen dafür, dass Erschliessungsanlagen nicht grösser
@@ -974,7 +1059,6 @@ Als Nebenbauten gelten nicht bewohnbare selbständige Baukörper bis zu
 80.0 m2 Fläche und bis 4.0 m Gebäudehöhe bzw. 4.5 m Firsthöhe.
 
 4
-
 Kleinstbauten sind bau- und planungsrechtlich unbedeutende Anlagen und
 Bauten bis zu einer Grundfläche von 8.0 m2 und einer Höhe bis zu 2.4 m, die
 unbewohnt, nicht am Wasser- und Kanalisationsnetz angeschlossen sind
@@ -988,10 +1072,6 @@ und mehr Wohnungen.
 Art. 37
 
 Einordnung von Bauten und Anlagen
-
-Baugesetz
-
-710.1
 
 Bauten, Anlagen und Umschwung sind für sich und in ihrem Zusammenhang
 mit der baulichen und landschaftlichen Umgebung im ganzen und in ihren
@@ -1043,7 +1123,12 @@ zugehörigen Hauptbauten, die auf der gleichen Parzelle stehen, unterschritten w
 Für Kleinstbauten können mit dem schriftlichen Einverständnis des
 Nachbarn die gleichen Abstandsvorschriften wie für Einfriedungen
 angewendet werden.
+
+Baugesetz
+
 Art. 40
+
+710.1
 
 c. gegenüber Strassen, Gewässern und Wäldern
 
@@ -1052,7 +1137,12 @@ c. gegenüber Strassen, Gewässern und Wäldern
 Es sind folgende Mindestabstände einzuhalten:
 a. 8.0 m bei Hauptstrassen ausserhalb des Baugebiets,
 b. 4.0 m bei allen übrigen öffentlichen Strassen,
-c. gegenüber Nationalstrassen gelten die bundesrechtlichen Bestimmungen,
+c. gegenüber
+Nationalstrassen
+gelten
+die
+bundesrechtlichen
+Bestimmungen,
 d. 4.0 m bei Fliessgewässern,
 e. 10.0 m bei Seen,
 f. 4.0 m bei geschützten Hecken und Ufergehölzen,
@@ -1061,23 +1151,19 @@ auch grössere Waldabstände vorschreiben oder in begründeten Fällen
 für ein- bis zweigeschossige Bauten unter Vorbehalt der Genehmigung
 des zuständigen Departementes einen verminderten Waldabstand
 bewilligen. Der bundesrechtliche Mindestabstand ist in jedem Fall
-einzuhalten 20.
+einzuhalten20.
 2
 
 Die Strassenabstandsbestimmungen gehen den Bestimmungen über die
 Grenzabstände vor.
 Art. 41
-1
 
 d. weitere Abstandsbestimmungen
 
+1
+
 Über die Fassade vorspringende Gebäudeteile, wie Dachvorsprünge,
 Balkone, Erker usw., werden beim Grenzabstand nur mitberechnet, soweit
-
-Baugesetz
-
-710.1
-
 ihre Ausladung 1.5 m, bei Klein- und Kleinstbauten 0.5 m, übersteigt. Sie
 dürfen Baulinien längs Strassen um höchstens 1.0 m überkragen, sofern bei
 bestehenden oder geplanten Trottoirs eine lichte Höhe von mindestens
@@ -1121,7 +1207,7 @@ Die durch Baulinien festgelegten Abstände gehen allen anderen öffentlichrechtl
 7
 
 Der Abstand gegenüber Bahnlinien und Hochspannungsleitungen bemisst
-sich nach den Bestimmungen des Bundesrechts 21.
+sich nach den Bestimmungen des Bundesrechts21.
 
 Art. 42
 
@@ -1132,14 +1218,26 @@ e. Berechnung der Abstände
 Der Grenzabstand ist die kürzeste, horizontal gemessene Entfernung
 zwischen Grundstückgrenze und Fassade.
 
+20
+21
+
+Waldgesetz, SR 921.0
+SR 742.141.1, SR 734
+
+Baugesetz
+
+710.1
+
 2
 
 Der Gebäudeabstand ist die kürzeste Entfernung zwischen zwei Fassaden;
 er entspricht der Summe der Grenzabstände.
 
 3
+
 Der Strassenabstand wird senkrecht zum bestehenden oder projektierten
 Strassenrand gemessen. Das Trottoir ist nicht Bestandteil der Strasse.
+
 4
 
 Der Waldabstand wird von den äussersten Stämmen des geschlossenen
@@ -1171,12 +1269,7 @@ mitgerechnet.
 
 Der Mehrhöhenzuschlag entspricht dem Mass ab 12.0 m Höhe bis zur
 massgebenden Fassadenhöhe.
-
-Baugesetz
-
 Art. 43
-
-710.1
 
 Einfriedungen und Böschungen
 
@@ -1243,9 +1336,13 @@ Fassade ab gewachsenem oder tiefer gelegtem Terrain bis zum
 Schnittpunkt der Fassade mit der Dachoberfläche; bei Giebelfassaden ist
 die Höhe des Giebeldreiecks nicht mitzuberücksichtigen. Bei grösseren
 Terrainabstufungen und -neigungen und bei Dachversetzungen sind die
+
+Baugesetz
+
+710.1
+
 Messpunkte auszumitteln. Bei Flachdachbauten ist die Fassadenhöhe bis
 zur Oberkante der Brüstung bzw. des Geländers zu messen.
-
 5
 
 Die Geschosszahl entspricht der Zahl der Vollgeschosse. Bei Gebäuden
@@ -1271,19 +1368,16 @@ die Gebäudehöhe, die Firsthöhe, der Niveaupunkt, die Fassadenhöhe und
 die Geschosszahl für jeden Gebäudekörper gesondert berechnet. Der
 einzelne Gebäudekörper hat dabei eine grundrissliche Einheit zu umfassen.
 Art. 46
-1
 
 Abstellflächen für Fahrzeuge
 
+1
+
 Bei Neubauten und wesentlichen Umbauten, Erweiterungen und
 Zweckänderungen von Bauten sind in der Regel genügend Abstellflächen
-
-Baugesetz
-
-710.1
-
 für Motorfahrzeuge und Fahrräder auf privatem Grund vorzusehen. Die
 Abstellflächen müssen dauernd benutzt werden können.
+
 2
 
 Ist die Errichtung der geforderten Flächen rechtlich oder tatsächlich nicht
@@ -1295,7 +1389,6 @@ entsprechender gemeinschaftlicher Anlagen zu verwenden sind.
 
 Die Gemeinden stellen die Bemessungsgrundsätze für Abstellflächen auf
 und legen die Höhe der Ersatzabgaben fest.
-
 4
 
 Die Gemeinden können bestimmen, dass:
@@ -1340,7 +1433,6 @@ Mahnung die Ersatzvornahme auf Kosten des Eigentümers.
 
 Die Gemeinden
 Vorschriften.
-Art. 49
 
 erlassen
 
@@ -1351,6 +1443,12 @@ Baureglement
 die
 
 entsprechenden
+
+Baugesetz
+
+Art. 49
+
+710.1
 
 Energieverwendung
 
@@ -1375,12 +1473,7 @@ neubauähnlichen Umbauten.
 Auf Vorkehren für Behinderte kann ganz oder teilweise verzichtet werden,
 wenn andernfalls unverhältnismässige Mehrkosten entstehen oder andere
 Interessen überwiegen.
-
-Baugesetz
-
 Art. 51
-
-710.1
 
 Beanspruchung öffentlichen Grundes, Duldung
 öffentlicher Einrichtungen
@@ -1391,11 +1484,11 @@ Die Gemeinden regeln Zulässigkeit, Verfahren und Entschädigung bei
 vorübergehender Inanspruchnahme öffentlichen Grundes für Bauarbeiten.
 
 2
+
 Die Grundeigentümer haben Signale, Strassenbezeichnungen, Zeichen
 öffentlicher Werke, öffentliche Beleuchtungseinrichtungen sowie Leitungen
 an ihren Bauten, an Einfriedungen und auf ihren Grundstücken zu dulden.
 Ihre Interessen sind angemessen zu berücksichtigen. Entschädigungsansprüche bleiben vorbehalten.
-
 Art. 52
 
 Verkehrsabwicklung
@@ -1412,11 +1505,11 @@ Bei Garagen mit direkter Ausfahrt ist gegenüber dem Trottoir und, wo kein
 Trottoir besteht, gegenüber Strassen ein Abstand von 6.0 m einzuhalten.
 
 3
-
 Ein- und Ausfahrten von Garagen dürfen höchstens 18 Prozent Neigung
 aufweisen. Angrenzend an die Strasse bzw. an das Trottoir darf die Ausfahrt
 auf eine Tiefe von mindestens 2.0 m nicht mehr als drei Prozent Gefälle
 aufweisen.
+
 Art. 53
 
 Ausnahmebewilligungen
@@ -1445,7 +1538,12 @@ zulässig erklärt wird.
 Soweit eine Ausnahmebewilligung eine Abweichung von den kantonalen
 Mindestvorschriften beinhaltet, bedarf sie der Genehmigung durch das
 zuständige Departement.
+
+Baugesetz
+
 Art. 54
+
+710.1
 
 Bestandesgarantie
 a. Grundsatz
@@ -1462,20 +1560,17 @@ Gebäude innert fünf Jahren sind zulässig, sofern keine ungünstigen
 Verhältnisse entstehen oder bestehen bleiben und keine überwiegenden
 öffentlichen Interessen entgegenstehen.
 Art. 55
-1
 
 b. Erweiterung innerhalb der Bauzone
 
+1
+
 Bestehende Bauten, die dem Zweck der Nutzungszone widersprechen,
 dürfen angemessen erweitert werden, wenn die Bauvorschriften
-
-Baugesetz
-
-710.1
-
 eingehalten, keine wesentlichen öffentlichen Interessen verletzt und durch
 die Erweiterung auf die Nachbarschaft nach den örtlichen Verhältnissen
 keine übermässigen Immissionen entstehen.
+
 2
 
 Bei bestehenden Bauten, die den Bauvorschriften nicht entsprechen,
@@ -1490,7 +1585,7 @@ Bauten und Anlagen ausserhalb der Bauzone
 
 Für die Errichtung neuer und die vollständige Zweckänderung bestehender
 Bauten und Anlagen ausserhalb der Bauzone, die dem Zweck der
-Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften 22.
+Nutzungszone widersprechen, gelten die bundesrechtlichen Vorschriften22.
 
 2
 
@@ -1522,6 +1617,7 @@ Wiederherstellung des rechtmässigen Zustandes
 Wird unberechtigterweise mit der Errichtung oder Änderung von Bauten
 und Anlagen begonnen, so verfügt der Gemeinderat sofort die Einstellung
 der Arbeiten.
+
 2
 
 Widerspricht die Ausführung den gesetzlichen Vorschriften oder den
@@ -1540,9 +1636,17 @@ nachträgliche Baugesuch nicht bewilligt werden, so ist die Entfernung oder
 
 Wird der verfügte Zustand nicht innert angesetzter Frist hergestellt, so
 kann der Gemeinderat die erforderlichen Massnahmen auf Kosten der
+
+22
+
+SR 700 und 700.1
+
+Baugesetz
+
+710.1
+
 Bauherrschaft durchführen lassen. Die Gemeinde kann die Bauherrschaft
 verpflichten, die mutmasslichen Kosten der Ersatzvornahme sicherzustellen.
-
 5
 
 Für die Kosten der Ersatzvornahme besteht ein gesetzliches
@@ -1555,10 +1659,6 @@ Gebühren
 
 Kanton und Gemeinden erheben für die Behandlung von Gesuchen und für
 amtliche Verrichtungen beim Vollzug dieses Gesetzes Gebühren.
-
-Baugesetz
-
-710.1
 
 IV. Rechtsschutz
 Art. 60
@@ -1593,10 +1693,8 @@ hätte, kann den ergehenden Entscheid nicht anfechten. Vorbehalten ist die
 Wiederherstellung bei unverschuldeter Säumnis.
 
 2
-
 Einsprachen sind während der Auflagefrist, Beschwerden innert 20 Tagen
 seit Zustellung des Entscheides schriftlich und begründet einzureichen.
-
 3
 
 Gegen Verfügungen und Beschlüsse des Gemeinderates, der
@@ -1611,7 +1709,7 @@ Dem Regierungsrat kommt die volle Überprüfungsbefugnis zu.
 
 Auf dem Gebiet des Bau- und Planungsrechts ist die Beschwerde an das
 kantonale Verwaltungsgericht zulässig. Vorbehalten bleiben die Ausnahmen
-nach dem Gerichtsorganisationsgesetz 23. 24
+nach dem Gerichtsorganisationsgesetz23.24
 
 V. Strafbestimmungen
 Art. 62
@@ -1624,16 +1722,33 @@ Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses
 Gesetzes sowie darauf gestützter Erlasse und Verfügungen werden mit
 Busse bis Fr. 20 000.– bestraft. Strafbar sind insbesondere auch die
 Ausführung von Bauten ohne Bewilligung, die Abweichung von bewilligten
-Plänen sowie die Missachtung von Bedingungen und Auflagen. 25
+Plänen sowie die Missachtung von Bedingungen und Auflagen.25
 
 2
 
 In schweren Fällen oder bei wiederholten Zuwiderhandlungen kann mit der
-Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden. 26
+Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden.26
+
+23
+24
+
+25
+26
+
+GDB 134.1
+Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
+Bundesrechtspflege (A. Gesetze: Ziff. 9.) und das Gesetz über die Justizreform
+(Ziff. I. 13)
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 10.)
+Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 10.)
+
+Baugesetz
+
+710.1
 
 3
 
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung 27.
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung27.
 
 4
 
@@ -1647,18 +1762,15 @@ der Tat ein.
 
 VI. Übergangs- und Schlussbestimmungen
 Art. 63
-1
 
 Anpassung an das neue Recht und Weitergeltung
 bisherigen Rechts
 
+1
+
 Baureglemente und Zonenpläne sind, soweit nötig, bei nächster
 Gelegenheit den Bestimmungen dieses Gesetzes anzupassen. In
 begründeten Fällen kann der Regierungsrat Fristen ansetzen.
-
-Baugesetz
-
-710.1
 
 2
 
@@ -1690,7 +1802,6 @@ Inkrafttreten eingereicht werden. Die bei Inkrafttreten dieses Gesetzes noch
 nicht entschiedenen Gesuche und die beim Regierungsrat hängigen
 Beschwerden werden nach neuem Recht entschieden, wenn dieses für die
 Bauherrschaft günstiger ist.
-
 2
 
 Auf laufende Planungen sind die neuen materiellen Vorschriften dieses
@@ -1707,7 +1818,7 @@ Art. 65
 
 Änderung bisherigen Rechts
 
-Das Gesetz über die Volksabstimmungen 28 wird wie folgt ergänzt:
+Das Gesetz über die Volksabstimmungen28 wird wie folgt ergänzt:
 «Art. 16a
 
 Äusserungsrecht bei Ortsplanungen
@@ -1721,7 +1832,17 @@ Versammlung zum Verhandlungsgegenstand zu äussern.»
 
 Bei Ortsplanungen sind Änderungsanträge unzulässig.»
 
+27
+28
+
+GDB 320.11
+GDB 122.1
+
+Baugesetz
+
 Art. 66
+
+710.1
 
 Vollzugsverordnung
 
@@ -1732,97 +1853,23 @@ Art. 67
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes wird das Baugesetz vom 4. Juni
-1972 29 aufgehoben.
+197229 aufgehoben.
 Art. 68
 1
-2
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 30
-
-Art. 15 Abs. 7, Art. 22 Abs. 1 und Art. 40 Abs. 1 Bst. g dieses Gesetzes
-bedürfen der Genehmigung des Bundes. 31
-
-Baugesetz
-
-1
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.30
 
 2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
+
+Art. 15 Abs. 7, Art. 22 Abs. 1 und Art. 40 Abs. 1 Bst. g dieses Gesetzes
+bedürfen der Genehmigung des Bundes.31
+
 29
 30
 31
 
-710.1
-
-LB XXIII, 61; geändert durch Nachtrag vom 18. Dezember 2003, in Kraft seit 1. Januar
-2004 (ABl 2003, 1517), das Einführungsgesetz zur Änderung des Strafgesetzbuches
-und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005,
-in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), das Gesetz über die
-Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März
-2007, in Kraft seit 1. August 2007 (ABl 2007, 420), die Ausführungsbestimmungen
-über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege
-(Übergangsrechtliche Anpassung von Erlassen) vom 25. November 2008, in Kraft seit
-1. Januar 2009 (ABl 2008, 1987), das Gesetz über die Harmonisierung der amtlichen
-Register (kantonales Registerharmonisierungsgesetz) vom 4. Dezember 2008, in Kraft
-seit 15. Januar 2009 (ABl 2008, 2083/2088), und Nachtrag vom 30. April 2009
-(Dringliche Umsetzung der Richtplanung im Bereich Baulandverfügbarkeit), Art. 11a
-Abs. 2 vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 30. Juni
-2009, in Kraft seit 1. Juli 2009 (ABl 2009, 742)
-SR 700
-GDB 101
-Art. 24 RPG, SR 700
-Eingefügt durch Anhang zum kantonalen Registerharmonisierungsgesetz (Ziff. I. 2.)
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 10.)
-Eingefügt durch Nachtrag vom 30. April 2009
-Art. 23 RPV, SR 700.1
-GDB 760.1
-GDB 760.1
-Art. 19 Abs. 2 RPG (SR 700)
-Fassung von Abs. 2 gemäss Nachtrag vom 30. April 2009
-GDB 760.1
-GDB 210.1
-Eingefügt durch Nachtrag vom 18. Dezember 2003
-Eingefügt durch Nachtrag vom 30. April 2009
-Fassung gemäss Nachtrag vom 30. April 2009
-Art. 19 Abs. 2 RPG (SR 700)
-SR 843 und 843.1
-Waldgesetz, SR 921.0
-SR 742.141.1, SR 734
-SR 700 und 700.1
-GDB 134.1
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (A. Gesetze: Ziff. 9.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 10.)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 10.)
-GDB 320.11
-GDB 122.1
 LB XIII, 347
 Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
 Art. 15 Abs. 7 und Art. 22 Abs. 1 vom Eidgenössischen Justiz- und Polizeidepartement
