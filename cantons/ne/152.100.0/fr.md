@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2010-09-27"
-source: "https://www.lexfind.ch/tolv/60443/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ fixant les attributions et l'organisation des départements
 et de la chancellerie d'Etat
 
 Etat au
-27 septembre 2010
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -152,16 +153,12 @@ particuliers
 
 Art. 10 L'organisation de chaque département et de la chancellerie fait l'objet
 de règlements particuliers.
-
-Composition
-
-Art. 11 La composition des départements et de la chancellerie d'Etat fait
-l'objet d'une annexe au présent arrêté.
+Art. 116)
 
 Abrogation
 
 Art. 12 L'arrêté fixant les attributions et l'organisation des départements et de
-la chancellerie, du 13 mai 19976), est abrogé.
+la chancellerie, du 13 mai 19977), est abrogé.
 
 Entrée en vigueur
 
@@ -179,185 +176,24 @@ neuchâteloise.
 4)
 5)
 6)
+7)
 
 2
 
 Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 22 décembre 2008 (FO 2008 N° 58)
 Teneur selon A du 22 décembre 2008 (F0 2008 N° 58)
 Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 22 décembre 2008 (F0 2008 N° 58)
+er
+Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 FO 1997 N° 36
 
 152.100.0
-ANNEXE
-(article premier)
-NOUVELLE STRUCTURE DE L'ADMINISTRATION CANTONALE
-DÈS LE 31 MAI 20057)
-(loi portant révision de la loi sur l'organisation du Conseil d'Etat
-et de l'administration cantonale, du 25 janvier 2005)
+ANNEXE8)
 
-Composition des départements et de la chancellerie
-Département de la justice, de la sécurité et des finances (DJSF)
-Secrétariat général
-Office d'organisation
-Office de la politique familiale et de l'égalité
-Service de la justice
-Greffe des tribunaux, du ministère public, des juges d'instruction et des autorités
-régionales de conciliation
-Office cantonal de la population
-Bureau des créances judiciaires
-Bureau des frais de justice
-Service pénitentiaire
-Office d'application des peines
-Prison de La Chaux-de-Fonds
-Etablissement d'exécution des peines de Bellevue
-Etablissement d'exécution des peines La Ronde
-Service de probation
-Police cantonale
-Service de la sécurité civile et militaire
-Affaires militaires et commandant d'arrondissement
-Taxe d'exemption de l'obligation de servir
-Protection de la population, protection civile et feu
-Service financier
-Comptabilité
-Office du contentieux général
-Bureau des assurances
-Service des contributions
-Office de taxation des personnes physiques
-Office de taxation des personnes physiques indépendantes
-Office de taxation des personnes morales et de révision
-Office de contrôle et des tâches spéciales
-Office des impôts immobiliers et de succession
-Office de l'impôt anticipé
-Office de l'impôt à la source
-Office de perception
-Service juridique
-Service des ressources humaines
-Office de la formation continue
-Service informatique de l'Entité neuchâteloise
-Bureau de gestion des bases de données
-Administration de la Caisse de pensions de l'Etat de Neuchâtel
-Service de la gérance des immeubles
-Service des communes
-7)
+8)
 
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58), A du 22 février 2010 (FO 2010 N° 8)
 er
-et A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+
+Abrogée par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 3
-
-152.100.0
-Département de la santé et des affaires sociales (DSAS)
-Secrétariat général
-Service de la santé publique
-Service de l'action sociale
-Office de l'aide sociale
-Office de recouvrement et d'avances des contributions d'entretien
-Office des bourses
-Service de l'assurance-maladie
-Service des mineurs et des tutelles
-Office des mineurs de Neuchâtel
-Office des mineurs de La Chaux-de-Fonds
-Office des tutelles
-Office de l'accueil extra-familial
-Service des établissements spécialisés
-
-Département de la gestion du territoire (DGT)
-Secrétariat général
-Office des transports
-Office du logement
-Service des ponts et chaussées
-Office des routes cantonales
-Office de construction de la route nationale 5
-Office de l'entretien
-Office des ressources générales (OREG)
-Laboratoire d’Etudes et d’Analyses Routières (LEAR)
-Bureau des affaires juridiques et des acquisitions de terrains
-Service de l'énergie et de l'environnement (SENE)
-Service de l'aménagement du territoire
-Service de la géomatique et du registre foncier
-Office du registre foncier de l'arrondissement des Montagnes et du Val-de-Ruz
-Office du registre foncier de l'arrondissement du Littoral et du Val-de-Travers
-Service de la faune, des forêts et de la nature (SFFN)
-Service des bâtiments
-
-Département de l'économie (DEC)
-Secrétariat général
-Service de l'économie
-Office du développement économique et régional
-Office de la promotion économique
-Office du commerce
-Office cantonal de la statistique
-Office du registre du commerce
-Service des poursuites et faillites
-Office des poursuites
-Office des faillites
-Evologia
-Tourisme neuchâtelois
-Réseau urbain neuchâtelois
-Service de l'emploi
-Direction de la formation
-Direction juridique
-Office des emplois temporaires
-Office régional de placement du Littoral neuchâtelois
-Office régional de placement des Montagnes neuchâteloises
-
-4
-
-152.100.0
-Office de surveillance, d'inspection et de la santé au travail
-Office de conciliation en matière de conflits du travail
-Office de développement, d’analyses et de projets
-Centre neuchâtelois d'intégration professionnelle (CNIP)
-Caisse cantonale neuchâteloise d'assurance-chômage
-Caisse cantonale neuchâteloise de compensation
-Office de l'assurance-invalidité
-Service de l'agriculture
-Office de l'approvisionnement économique du pays
-Office des améliorations foncières
-Office de l'équipement agricole
-Office des paiements directs
-Office phytosanitaire
-Office des vins et des produits du terroir
-Station viticole et encavage de l'Etat
-Service de la consommation et des affaires vétérinaires
-Service des migrations
-Office du séjour et de l'établissement
-Office de la main-d'œuvre
-Office social de l'asile
-Direction juridique
-Service de la cohésion multiculturelle
-
-Département de l'éducation, de la culture et des sports (DECS)
-Secrétariat général
-Caisse de remplacement
-Centre d'accompagnement et de prévention pour les professionnels des
-établissements scolaires (CAPPES)
-Service de l'enseignement obligatoire
-Office de l’enseignement spécialisé
-Bureau de l’informatique scolaire
-Centre de psychomotricité
-Service des formations postobligatoires
-Office des apprentissages
-Office des hautes écoles et de la recherche
-Office des lycées
-Service des hautes écoles et de la recherche
-Service de l’orientation scolaire et professionnelle
-Office régional de l’orientation scolaire et professionnelle du Littoral neuchâtelois
-Office régional de l’orientation scolaire et professionnelle des Montagnes
-neuchâteloises
-Service des sports
-Service des affaires culturelles
-Office de la protection des monuments et des sites
-Office et Musée d'archéologie
-Office des archives de l'Etat
-Conservatoire de musique neuchâtelois
-
-Chancellerie d'Etat
-Secrétariat général
-Service du Grand Conseil
-Service du matériel et des imprimés
-
-Contrôle cantonal des finances
-Préposé cantonal à la gestion de l’information
-5
