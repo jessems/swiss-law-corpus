@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.01"
 title: "Règlement d'organisation du Département de la justice, de la sécurité et des finances"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/56306/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ février
 2006
 
 Règlement
-d'organisation du Département de la justice,
-de la sécurité et des finances
+d'organisation du Département de la justice, de la sécurité
+et des finances
 
 Etat au
 er
-1 avril 2009
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -54,10 +54,10 @@ a) le secrétariat général
 – l'office d'organisation;
 – l'office de la politique familiale et de l'égalité;
 b) le service de la justice
-– les greffes des tribunaux, du ministère public, des juges d'instruction et
-des autorités régionales de conciliation;
 – l'office cantonal de la population;
 – le bureau des créances judiciaires;
+– le bureau des frais de justice;
+
 o
 
 FO 2006 N 15
@@ -68,13 +68,13 @@ RSN 152.100.0
 3)
 Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 4)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) , A du 13 août 2008 (FO 2008 N° 39)
-et A du 9 mars 2009 (FO 2009 N° 10)
+Teneur selon A du 13 août 2008 (FO 2008 N° 39), A du 9 mars 2009 (FO 2009 N° 10) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 1
 
 152.100.01
-– le bureau des frais de justice;
 c) le service pénitentiaire
 – l’office d’application des peines et mesures;
 – les établissements pénitentiaires des Montagnes neuchâteloises, soit
@@ -208,8 +208,8 @@ g) de veiller à la communication et à l'information interne et externe.
 
 5)
 
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 13 août 2008 (FO 2008 N°
-39)
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 13 août 2008 (FO 2008
+N° 39)
 
 3
 
@@ -243,15 +243,9 @@ Office de la
 politique familiale
 et de l'égalité
 
-les
+les changements de
 
-changements
-
-de
-
-locaux
-
-des
+locaux des
 
 unités
 
@@ -278,18 +272,16 @@ Art. 76)
 
 1
 
-Le service de la justice assure les relations avec le pouvoir judiciaire.
+Abrogé
 
 2
 
-Il supervise et coordonne la gestion financière, administrative et des
-ressources humaines des greffes des tribunaux, du ministère public, des juges
-d'instruction et des autorités régionales de conciliation.
+Abrogé
 
 3
 
-Il exécute par délégation les tâches confiées au département:
-
+Le service de la justice exécute par délégation les tâches confiées au
+département:
 a) en assurant le contrôle de l'accès à la formation des avocats et des
 notaires;
 b) en participant à la gestion de la population par le biais de la délivrance des
@@ -310,24 +302,26 @@ pénitentiaire
 
 Art. 87)
 
-1
-
 Le service pénitentiaire a pour tâches:
 
 a) de mettre en œuvre la politique pénitentiaire cantonale en collaboration
 avec les autorités judiciaires et administratives compétentes, fédérales,
-
+concordataires et cantonales, et les services concernés de l'administration
+cantonale;
 6)
+
 7)
 
 4
 
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
+1
+
+Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 2011
 Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 9 mars 2009 (FO 2009 N° 10)
 
 152.100.01
-concordataires et cantonales, et les services concernés de l'administration
-cantonale;
 b) d’assurer l’exécution de la détention avant jugement (détention préventive)
 des personnes prévenues adultes prononcées par les magistrats
 neuchâtelois, ainsi que sur délégation des autorités concordataires, nonconcordataires ou fédérales;
@@ -374,6 +368,9 @@ et cantonales;
 b) en matière militaire:
 1. de la loi fédérale sur l'armée et l'administration militaire (LAAM), du
 3 février 199514);
+2. de la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO),
+du 12 juin 195915), et de ses dispositions d'application fédérales et
+cantonales.
 
 8)
 
@@ -394,9 +391,6 @@ RS 510.10
 5
 
 152.100.01
-2. de la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO),
-du 12 juin 195915), et de ses dispositions d'application fédérales et
-cantonales.
 2
 
 Il administre le fonds des sapeurs-pompiers et le fonds de la protection civile.
@@ -412,7 +406,6 @@ Il assume la mise en œuvre de l'organisation des secours lors de catastrophe
 en temps de paix, en application du règlement d'exécution de la loi
 d'application de la législation fédérale sur la protection de la population et sur
 la protection civile, du 25 mai 200516).
-
 Etablissements et
 installations
 militaires du
@@ -450,24 +443,25 @@ c) l'impôt sur les successions et les donations entre vifs.
 Il est responsable du contrôle des demandes de restitution de l'impôt anticipé
 fédéral des personnes physiques et de l'application des traités internationaux
 pour éviter les doubles impositions.
-
 3
 
 Il procède également à l'évaluation des titres non cotés en bourse pour l'impôt
 sur la fortune et à l'estimation cadastrale des immeubles.
-
 4
 
 Dans le cadre de ses attributions, il est chargé de procéder aux investigations
 et enquêtes fiscales permettant d'assurer des taxations conformes à la loi,
 d'établir les rappels d'impôts, d'infliger les amendes pour soustractions fiscales
 et de dénoncer les actes délictueux au ministère public.
-
 5
 
 Il collabore, en matière fiscale, avec les parlementaires fédéraux, cantonaux
 et communaux.
+Service juridique
 
+Art. 1520) 1Le service juridique a pour tâches de traiter l'ensemble des
+problèmes de droit qui se posent à l'Etat et à ses établissements. Il offre un
+soutien juridique au Grand Conseil.
 15)
 
 RS 661
@@ -483,11 +477,6 @@ Teneur selon A du 13 août 2008 (FO 2008 N° 39)
 6
 
 152.100.01
-Service juridique
-
-Art. 1520) 1Le service juridique a pour tâches de traiter l'ensemble des
-problèmes de droit qui se posent à l'Etat et à ses établissements. Il offre un
-soutien juridique au Grand Conseil.
 2
 
 Son activité s'exerce notamment sous les formes suivantes:
@@ -507,7 +496,6 @@ Son organisation fait l'objet d'un règlement spécial.
 Le service juridique assure l'organisation du Recueil systématique de la
 législation neuchâteloise et sa publication; il promeut la diffusion de la
 législation cantonale.
-
 Service des
 ressources
 humaines
@@ -549,6 +537,12 @@ h) de gérer les bases de données relatives aux personnes et entreprises utiles
 à l'ensemble de l'administration;
 i) de contrôler l'application formelle de la loi cantonale sur la protection de la
 personnalité (LCPP), du 14 décembre 198222);
+j) de gérer le réseau téléphonique de l'Etat et, en collaboration avec le service
+des bâtiments, le câblage des bâtiments.
+3
+
+Il collabore, en matière informatique, avec les partenaires fédéraux,
+cantonaux et communaux.
 
 20)
 
@@ -561,13 +555,6 @@ RSN 150.30
 7
 
 152.100.01
-j) de gérer le réseau téléphonique de l'Etat et, en collaboration avec le service
-des bâtiments, le câblage des bâtiments.
-3
-
-Il collabore, en matière informatique, avec les partenaires fédéraux,
-cantonaux et communaux.
-
 Administration de
 la Caisse de
 pensions de l'Etat
@@ -600,17 +587,14 @@ b) la légalité des règlements de ces collectivités.
 
 Il gère la péréquation financière intercommunale et propose les aides
 financières octroyées par le fonds d'aide aux communes.
-
 3
 
 Il apporte un soutien technique aux collaborations intercommunales et aux
 fusions de communes.
-
 4
 
 Il exerce en outre des tâches d'information, de conseil et de soutien aux
 communes, en matière juridique, financière et comptable.
-
 Dispositions
 d'exécution
 
