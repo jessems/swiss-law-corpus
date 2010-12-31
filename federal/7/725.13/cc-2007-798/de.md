@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/798"
 title: "Bundesgesetz vom 6. Oktober 2006 über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen (Infrastrukturfondsgesetz, IFG)"
 short: "IFG"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20080101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/798/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-798-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 Agglomerationsverkehr, das Nationalstrassennetz
 sowie Hauptstrassen in Berggebieten und Randregionen
 (Infrastrukturfondsgesetz, IFG)
-vom 6. Oktober 2006 (Stand am 1. Januar 2008)
+vom 6. Oktober 2006 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 86 Absatz 3 und 173 Absatz 2 der Bundesverfassung (BV)1,
@@ -207,25 +207,28 @@ Art. 9
 Verschuldung und Verzinsung
 
 1 Der Fonds darf sich nicht verschulden.
-2 Die flüssigen Mittel werden nicht verzinst.
+2 Die Forderungen gegenüber dem Bund werden nicht verzinst.4
 
+3
+4
+
+SR 725.116.2
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+
+3
+
+725.13
 Art. 10
+
+Öffentliche Werke
 
 Entnahmeverfahren
 
 Die Bundesversammlung bewilligt jährlich mit dem Voranschlag in einem separaten
 Bundesbeschluss die Voranschlagskredite für die Finanzierung der Aufgaben nach
 Artikel 1 Absatz 2.
-3
-
-SR 725.116.2
-
-3
-
-725.13
 Art. 11
-
-Öffentliche Werke
 
 Fondsrechnung
 
@@ -234,17 +237,30 @@ Fondsrechnung
 
 a.
 
-den Ertrag: dieser setzt sich zusammen aus den Einlagen nach Artikel 2
-sowie der Aktivierung der Nationalstrassenerweiterungen im Bau;
+als Ertrag:
+1. die Einlagen nach Artikel 2,
+2. die Aktivierung der Nationalstrassen im Bau nach Artikel 1 Absatz 2
+Buchstaben a und b,
+3. die Aktivierung der Darlehen für Schienenprojekte des Agglomerationsverkehrs;
 
 b.
 
-den Aufwand: dieser setzt sich zusammen aus den Entnahmen für die Finanzierung der Aufgaben nach Artikel 1 Absatz 2 sowie dem Übertrag der fertig
-gestellten Nationalstrassenerweiterungen in die Bundesbilanz.
+als Aufwand:
+1. die Entnahmen für die Finanzierung der Aufgaben nach Artikel 1
+Absatz 2,
+2. die Wertberichtigung der Nationalstrassen im Bau und der Darlehen für
+Schienenprojekte des Agglomerationsverkehrs.5
 
-3 Die Bilanz weist die flüssigen Mittel, die Nationalstrassenerweiterungen im Bau
+3 Die Bilanz weist aus:
 
-und das Dotationskapital aus.
+a.
+
+unter den Aktiven: das Umlauf- und das Anlagevermögen;
+
+b.
+
+unter den Passiven: das Fremd- und das Eigenkapital.6
+
 Art. 12
 
 Genehmigung der Rechnung und Finanzplanung
@@ -263,35 +279,39 @@ Nach Fertigstellung des Nationalstrassennetzes und Abschluss der Programme nach
 den Artikeln 6 und 7, spätestens aber 20 Jahre nach Inkraftsetzung dieses Gesetzes,
 löst der Bundesrat den Fonds auf. Er kann diese Frist um höchstens fünf Jahre verlängern. Verbleibende Mittel werden auf die Spezialfinanzierung Strassenverkehr
 übertragen.
+
+5
+6
+
+4
+
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+Fassung gemäss Anhang Ziff. 4 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5003; BBl 2009 7207).
+
+Infrastrukturfondsgesetz
+
 Art. 14
+
+725.13
 
 Massnahmen für Berggebiete und Randregionen ausserhalb
 des Infrastrukturfonds
 
 1 Die Mittel, die den Kantonen aus der Erhöhung der leistungsabhängigen Schwer-
 
-verkehrsabgabe (LSVA) ab 2008 zusätzlich zustehen, werden für die Substanzerhaltung der Hauptstrassen in Berggebieten und Randregionen verwendet. Es gelten die
-Vorgaben von Artikel 8.
+verkehrsabgabe (LSVA) ab 2008 zusätzlich zustehen, werden für die Substanzerhaltung der Hauptstrassen in Berggebieten und Randregionen verwendet. Es gelten
+die Vorgaben von Artikel 8.
 2 Wird die LSVA ab 2008 nicht oder nur teilweise erhöht, so werden die fehlenden
 
 Mittel aus dem Infrastrukturfonds finanziert. Der Bundesrat kann den Gesamtkredit
 nach Artikel 3 entsprechend erhöhen.
-3 Ab Inkrafttreten des Bundesgesetzes vom 6. Oktober 20064 über die Schaffung und
+3 Ab Inkrafttreten des Bundesgesetzes vom 6. Oktober 20067 über die Schaffung und
 
 die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) gewichtet der Bundesrat bei der
 Bemessung der Globalbeiträge für Hauptstrassen den Faktor Höhenlage und
 Bergstrassencharakter viermal höher als die anderen Faktoren.
-
-4
-
-4
-
-Dieses BG tritt am 1. Jan. 2008 in Kraft (AS 2007 5779)
-
-Infrastrukturfondsgesetz
-
-725.13
-
 4 Die Substanzerhaltung der Eisenbahninfrastruktur in Berggebieten und Randregio-
 
 nen wir über die Finanzierungsinstrumente der Eisenbahngesetzgebung sichergestellt.
@@ -310,53 +330,56 @@ Art. 17
 
 Koordination des Inkrafttretens
 
-Tritt die NFA5 nicht spätestens mit diesem Gesetz in Kraft, werden mit Inkrafttreten
-dieses Gesetzes die neuen Bestimmungen des Bundesgesetzes vom 22. März 19856
+Tritt die NFA8 nicht spätestens mit diesem Gesetz in Kraft, werden mit Inkrafttreten
+dieses Gesetzes die neuen Bestimmungen des Bundesgesetzes vom 22. März 19859
 über die Verwendung der zweckgebundenen Mineralölsteuer gemäss Anhang in
 Kraft gesetzt.
+
+7
+8
+9
+
+Dieses BG tritt am 1. Jan. 2008 in Kraft (AS 2007 5779).
+AS 2007 5779
+SR 725.116.2
+
+5
+
+725.13
 Art. 18
+
+Öffentliche Werke
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 20087
+Datum des Inkrafttretens: 1. Januar 200810
 
-5
+10
+
 6
-7
 
-AS 2007 5779
-SR 725.116.2
-BRB vom 7. Nov. 2007 (AS 2007 6021)
+BRB vom 7. Nov. 2007
 
-5
+Infrastrukturfondsgesetz
 
 725.13
-
-Öffentliche Werke
-
 Anhang
 (Art. 17)
 
 Änderung bisherigen Rechts
-Das Bundesgesetz vom 22. März 19858 über die Verwendung der zweckgebundenen
-Mineralölsteuer wird wie folgt geändert:
-Gliederungstitel vor Art. 17a
+...11
 
-...
-Art. 17a
-...
-Art. 17b
-...
-Art. 17c
-...
-Art. 17d
-...
+11
+
+Die Änderung kann unter AS 2007 6017 konsultiert werden.
+
+7
+
+725.13
 
 8
 
-6
-
-SR 725.116.2. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Öffentliche Werke
