@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/18337/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18338/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -31,11 +31,13 @@ d’incendie et autres dommages causés par les forces de la nature.
 dommages et les mesures destinées à combattre les sinistres.
 Art. 2
 Caractère impératif
-1 Les particuliers ne peuvent pas, par convention privée, déroger
+Les particuliers ne peuvent pas, par convention privée, déroger
 valablement aux prescriptions de la présente loi, en particulier aux
 prescriptions de construction, sauf disposition contraire expresse.
 2 L’autorité compétente peut accorder des dérogations dans les limites et
 aux conditions prévues par la loi et les règlements d’exécution.
+1
+
 Art. 3
 Organes d’application
 Les autorités chargées de l’application de la loi sont :
@@ -218,8 +220,10 @@ surprime d’assurance, l’exclusion de l’assurance ou, en cas de sinistre,
 l’application des mesures prévues par la loi sur l’assurance des bâtiments.
 Art. 24
 Interdiction de faire du feu
-1 En cas de danger imminent, la commission locale du feu prononce
+En cas de danger imminent, la commission locale du feu prononce
 l’interdiction de faire du feu dans les installations défectueuses.
+
+1
 
 5
 
@@ -237,7 +241,7 @@ l’interdiction de faire du feu.
 
 Art. 25
 Travaux d’amélioration et de consolidation des bâtiments
-1 A la requête de la commune ou de l’Etablissement, le préfet peut
+A la requête de la commune ou de l’Etablissement, le préfet peut
 ordonner à un propriétaire de bâtiment d’exécuter les travaux
 d’amélioration et de consolidation nécessaires à prévenir les incendies et
 les dommages que pourraient causer les forces de la nature.
@@ -245,25 +249,34 @@ les dommages que pourraient causer les forces de la nature.
 pas à l’ordre reçu, la commune peut faire exécuter les travaux aux frais du
 propriétaire : le paiement en est garanti par une hypothèque légale sans
 inscription au registre foncier, primant tous les gages immobiliers inscrits.
+1
+
 Art. 26
 Travaux de protection générale
-1 Le Conseil d’Etat peut prescrire à une commune ou à d’autres
+Le Conseil d’Etat peut prescrire à une commune ou à d’autres
 corporations de droit public, des travaux spéciaux de protection contre les
 forces de la nature, tels que murs, barrages, digues, canalisations, etc.
 2 Il fixe la répartition des frais.
+1
+
 CHAPITRE IV
 Ramonage
 Art. 27
 Principes
-1 Le ramonage périodique des foyers, chaudières, tuyaux, cheminées,
+Le ramonage périodique des foyers, chaudières, tuyaux, cheminées,
 chambres à fumer et autres installations à feux est obligatoire. Il est
 exécuté par un ramoneur au bénéfice d’une concession.
 2 Tout propriétaire ou locataire a l’obligation de faire ramoner les
 installations de sa maison ou de son appartement, lors même qu’il
 déclarerait les avoir ramonées lui-même.
+1
+
 Art. 28
+
 Cantonnements de ramonage
+
 1 Pour l’octroi des concessions de ramonage, le territoire du canton est
+
 réparti en cantonnements, dont le nombre et l’étendue sont fixés par le
 Conseil d’Etat, sur la proposition de l’Etablissement. Les préfets et les
 maîtres ramoneurs concernés sont consultés.
@@ -330,7 +343,7 @@ a) ne remplit plus les conditions prévues pour l’octroi de la concession;
 b) contrevient gravement ou à plusieurs reprises à ses obligations.
 3 Les sanctions pénales demeurent réservées.
 Art. 29c Personnel
-1 Les travaux de ramonage doivent être exécutés par des personnes
+Les travaux de ramonage doivent être exécutés par des personnes
 titulaires du certificat fédéral de capacité ou d’une pratique ou d’un
 certificat reconnu équivalent par l’autorité compétente. Le maître ramoneur
 fournit à l’Etablissement la liste de son personnel, avec copie des
@@ -339,6 +352,8 @@ certificats.
 personnel.
 3 Il répond du travail accompli par son personnel, conformément aux
 dispositions du code des obligations.
+1
+
 Art. 30
 Devoirs du ramoneur
 1 Le maître ramoneur est responsable de la bonne exécution de son travail.
@@ -352,8 +367,11 @@ b) l’inspecteur du feu concerné.
 4 Il doit dénoncer à l’inspecteur du feu concerné toute personne qui refuse
 de faire exécuter les travaux de ramonage obligatoires.
 Art. 31
+
 Assurance responsabilité civile
+
 1 Le maître ramoneur a l’obligation de s’assurer lui-même et d’assurer son
+
 personnel contre les conséquences de la responsabilité civile qu’ils
 encourent dans l’accomplissement de leur travail.
 8
@@ -380,7 +398,7 @@ Fribourg est consultée.
 jours, auprès du maître ramoneur. La décision du maître ramoneur est
 sujette à recours auprès du préfet.
 Art. 32a Surveillance des ramoneurs et mesures administratives
-1 La surveillance de l’activité des ramoneurs est exercée par
+La surveillance de l’activité des ramoneurs est exercée par
 l’Etablissement.
 2 Si le ramoneur viole ses obligations concernant la fréquence du ramonage
 et l’exécution de son travail, le propriétaire ou le locataire doit en aviser
@@ -392,6 +410,8 @@ l’exécution immédiate du travail, l’exécution du travail aux frais du
 ramoneur ou l’exécution du travail par un tiers, aux frais du ramoneur.
 4 Il peut proposer à l’autorité compétente de décider d’un avertissement ou
 du retrait de la concession.
+1
+
 CHAPITRE V
 Service de défense contre l’incendie
 Art. 33
@@ -418,10 +438,14 @@ sinistre dépasse les possibilités du corps local.
 d’application et la participation des communes, désignées comme centre de
 renfort, aux frais d’équipement et d’exploitation.
 Art. 36
+
 Règlement communal
+
 1 Les communes établissent un règlement sur le service de défense contre
+
 l’incendie.
 2 Ce règlement est soumis à l’approbation du préfet qui demande le préavis
+
 de l’Etablissement.
 Art. 37
 Equipement – Matériel – Réserves d’eau
@@ -433,7 +457,7 @@ assurer la défense contre l’incendie de l’ensemble du territoire de la
 commune.
 Art. 38
 Mesures spéciales dans établissements à risque
-1 Le règlement d’exécution détermine les mesures que les exploitants
+Le règlement d’exécution détermine les mesures que les exploitants
 d’établissements doivent prendre sur le plan du personnel pour assurer une
 sécurité incendie suffisante lorsque les dangers d’incendie, le taux
 d’occupation ou les dimensions de l’exploitation l’exigent.
@@ -443,9 +467,14 @@ d’extinction ou, si nécessaire, de sapeurs-pompiers d’entreprise.
 L’établissement peut aussi obliger les établissements dont l’exploitation
 présente des dangers d’incendie spéciaux à s’affilier à un service de
 prévention contre l’incendie.
+1
+
 Art. 39
+
 Service de garde
+
 1 Le conseil communal peut organiser des services de surveillance, tels que
+
 piquets en temps d’orage, lors de grandes sécheresses, lors de
 manifestations publiques, ou lorsque des circonstances spéciales l’exigent.
 
@@ -476,15 +505,23 @@ charge des communes. Celles-ci ont le droit de réclamer le remboursement
 de leurs frais aux auteurs de l’incendie par malveillance ou négligence
 grave ou à leurs instigateurs.
 Art. 42
+
 Sinistres en dehors de la commune
+
 1 Les communes sont tenues de porter secours aux localités voisines s’il se
+
 déclare un incendie important et si leur aide est requise.
 2 Les communes qui sollicitent les services particuliers d’autres communes
+
 en supportent les frais.
 3 Les conventions entre communes sont réservées.
+
 Art. 43
+
 Obligation de faire le service
+
 1 Les hommes et les femmes domiciliés sur le territoire de la commune
+
 peuvent, quelle que soit leur nationalité, être astreints à coopérer au service
 de défense contre l’incendie par leur incorporation dans le corps de
 sapeurs-pompiers.
@@ -535,7 +572,7 @@ de personnes ne faisant pas partie du corps de sapeurs-pompiers pour lutter
 contre un incendie ou contre les forces de la nature.
 Art. 49
 Assurance des sapeurs-pompiers et des civils requis
-Chaque commune doit assurer auprès de la Caisse de secours de la
+1 Chaque commune doit assurer auprès de la Caisse de secours de la
 Société suisse des sapeurs-pompiers tous les membres de son corps de
 sapeurs-pompiers contre les conséquences d’accidents survenus ou de
 maladies contractées lors d’exercices, de sinistres et de service de garde.
@@ -544,7 +581,6 @@ bénévoles et les civils appelés à collaborer lors de sinistres ou de service
 de garde.
 3 L’Etablissement couvre également la responsabilité civile des communes
 résultant de l’activité de leur corps de sapeurs-pompiers, des premiers
-1
 
 12
 
@@ -558,25 +594,32 @@ n’est pas ou n’est qu’insuffisamment couverte par la commune.
 CHAPITRE Vbis
 Voies de droit
 Art. 49a
-1 Les décisions prises en application de la présente loi sont sujettes à
+Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
 2 Les articles 24 al. 2 et 32 al. 2 sont réservés.
+1
+
 CHAPITRE VI
 Dispositions pénales
 Art. 50
+
 Contraventions
+
 1 Est puni d’une amende de 50 à 2000 francs celui qui contrevient aux
+
 prescriptions de la présente loi ou des dispositions d’exécution.
 2 Est puni d’une amende de 50 à 500 francs celui qui refuse de servir dans
+
 un corps de sapeurs-pompiers.
-3 L’instigateur et le complice sont punissables comme l’auteur de
+L’instigateur et le complice sont punissables comme l’auteur de
 l’infraction.
 4…
+3
+
 Art. 51
 Procédure
-L’amende est prononcée par le préfet conformément au code de procédure
-pénale.
+L'amende est prononcée par le préfet conformément à la loi sur la justice.
 Art. 52
 ...
 
