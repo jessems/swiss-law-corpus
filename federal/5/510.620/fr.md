@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20100801-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géoinformation
 510.620
 
 (OGéo)
-du 21 mai 2008 (Etat le 1er août 2010)
+du 21 mai 2008 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
@@ -1557,8 +1557,9 @@ X
 Mise à jour selon le ch. II de l'O du 6 mai 2009 (RO 2009 1835), le ch. 2 de l'annexe à l'O
 du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière
 (RO 2009 4723), le ch. I de l'O du 14 avril 2010 (RO 2010 1649), le ch. 4 de l’annexe à
-l’O du 14 avril 2010 concernant l’inventaire fédéral des voies de communication historiques de la Suisse (RO 2010 1593) et le ch III de l'O du 30 juin 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3223).
+l’O du 14 avril 2010 concernant l’inventaire fédéral des voies de communication historiques de la Suisse (RO 2010 1593), le ch III de l'O du 30 juin 2010 (RO 2010 3223) et
+l'art. 20 ch. 6 de l'O du 20 oct. 2010 sur la protection d'urgence, en vigueur depuis le
+1er janv. 2011 (RO 2010 5191 5445).
 
 19
 
@@ -4238,6 +4239,10 @@ A
 
 177
 
+IFSN
+
+A
+
 Cadastre RDPPF
 
 Service de téléchargement
@@ -4252,6 +4257,9 @@ RS 814.41
 les places d’armes, de tir et Art. 37, 45
 d’exercice militaires
 RS 814.01 Art. 44
+Plans des zones d’urgence RS 732.2
+aux environs des centrales art. 1 ss
+nucléaires
 
 Service
 compétent
@@ -4275,6 +4283,10 @@ Géodonnées
 de référence
 
 Désignation
+
+X
+
+178
 
 33
 
