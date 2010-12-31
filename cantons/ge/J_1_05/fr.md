@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2008-04-08"
-source: "https://www.lexfind.ch/tolv/175297/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -28,9 +28,6 @@ vu le titre sixième de la loi fédérale sur l'assurance-accidents, du 20 mars 
 vu l'ordonnance fédérale sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983;
 vu la loi fédérale sur le travail à domicile, du 20 mars 1981;
 vu la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 19 mars 1976;
-vu, à l'égard des entreprises, la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, ainsi que ses ordonnances d'application relatives à la protection contre le bruit
-(OPB), la protection de l'air (OPAir), la taxe d'incitation sur les composés organiques volatils (OCOV), la protection contre les accidents majeurs (OPAM) et l'utilisation des organismes
-en milieu confiné (OUC);
 vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956;
 vu les articles 359 et suivants du code des obligations;
 vu la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ciaprès : la loi sur les travailleurs détachés) et son ordonnance d'application, du 21 mai 2003 (ci-après : l’ordonnance sur les travailleurs détachés);(4)
@@ -44,12 +41,10 @@ Chapitre I Dispositions générales
 Art. 1 But et champ d'application
 1 La présente loi définit le rôle du département de la solidarité et de l’emploi (1) (ci-après : département) dans les domaines suivants :
 a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
-b) la protection de l'environnement en relation avec l'activité des entreprises en matière de contrôle des émissions gazeuses et sonores de leurs installations, la gestion des
-risques industriels, ainsi que l'utilisation des organismes en milieu confiné;
-c) les relations du travail et le maintien de la paix sociale;
-d) les conditions de travail et prestations sociales en usage à Genève;
-e) la collecte de données relatives aux entreprises genevoises;
-f) la main-d'œuvre étrangère.(4)
+b) les relations du travail et le maintien de la paix sociale; (6)
+c) les conditions de travail et prestations sociales en usage à Genève; (6)
+d) la collecte de données relatives aux entreprises genevoises;(6)
+e) la main-d'œuvre étrangère.(6)
 2 Elle précise également la mise en œuvre, dans le canton de Genève, de la loi sur les travailleurs détachés.
 3 Elle définit le rôle de l'office cantonal de l'inspection et des relations du travail (ci-après : l'office) et des autres autorités concernées dans la mise en œuvre de la loi fédérale sur le
 travail au noir. (4)
@@ -87,7 +82,7 @@ Loi sur le travail
 le travail, du 10 mai 2000.
 Loi sur l'assurance-accidents
 
-2 Le Conseil fédéral, ainsi que la commission de coordination nommée à cet effet, sont les autorités fédérales de surveillance au sens des articles 85 de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981, et 52 et suivants de l'ordonnance fédérale sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983.
+2 Le Conseil fédéral, ainsi que la commission de coordination nommée à cet effet, sont les autorités fédérales de surveillance au sens des articles 85 de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981, et 52 et suivants de l'ordonnance sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983.
 
 Section 2 Approbation des plans et autorisation d'exploiter
 Art. 6 Approbation des plans
@@ -96,14 +91,12 @@ doit recevoir l'approbation de l'office, qu'il soit ou non assujetti au régime 
 2 L'office peut demander que des mesures spéciales nécessaires en vertu de l'article 7, alinéa 1, de la loi sur le travail soient imposées par l'autorisation de construire, le cas échéant.
 3 La procédure est réglée par le règlement d'application, notamment les mesures particulières applicables aux entreprises industrielles, ainsi que la coordination des procédures entre
 les différentes autorités compétentes.
-4 Les mesures particulières applicables aux entreprises soumises à la loi sur la protection de l'environnement, ainsi qu'à ses ordonnances d'application, font l'objet du chapitre III de la
-présente loi.
-
 Art. 7 Autorisation d'exploiter
 1 L'office délivre l'autorisation d'exploiter une entreprise industrielle ou assimilée, après consultation de l'autorité fédérale compétente, conformément à l'article 7, alinéa 3, de la loi sur le
 travail.
 2 Cette exigence vaut aussi bien pour les installations nouvelles, que pour les transformations ou agrandissements.
 3 La demande d'autorisation doit être présentée avant le début de l'exploitation.
+
 4 L'office peut délivrer des autorisations provisoires d'exploiter lorsque des circonstances particulières le justifient.
 5 Sont réservées les dispositions applicables en vertu d'autres lois.
 
@@ -171,25 +164,9 @@ Art. 16 Logement des travailleurs
 nourriture suffisante, le cas échéant.
 2 Sur demande de l'office, l'employeur doit être en mesure d'apporter la preuve que ces conditions sont satisfaites, sous peine des sanctions prévues par l'article 46 de la présente loi.
 3 L'office est tenu d'assurer une coordination avec les contrôles qui relèvent d'autres services de l'administration.
+Art. 17(6)
 
-Chapitre III Protection de l'environnement des entreprises
-Art. 17 Compétences de l'office
-1 L'office est chargé de contrôler, en collaboration et d'une manière coordonnée avec les autres autorités et organismes compétents en matière de protection de l'environnement, les
-installations stationnaires des entreprises, l'organisation mise en place, ainsi que les dispositions prises par les entreprises pour garantir le respect des dispositions mentionnées à
-l'alinéa 2.
-2 L'office est chargé de l'exécution, à l'égard des entreprises, de la loi fédérale sur la protection de l'environnement et de ses ordonnances d'application mentionnées en préambule de
-la présente loi.
-3 L'office se prononce sur les aspects qui relèvent de sa compétence. Il peut prescrire à cet effet toutes les mesures dont l'expérience a démontré la nécessité, que l'état de la
-
-technique permet d'appliquer et qui sont adaptées aux conditions d'exploitation de l'entreprise.
-4 L'office développe par ailleurs une politique active de formation et de promotion de la protection de l'environnement par les entreprises et au sein de celles-ci.
-5 Dans le cadre de la procédure d'approbation des plans, au sens de l'article 6 de la présente loi, l'office se prononce sur les aspects qui relèvent de sa compétence au sens du présent
-article.
-6 L'office ordonne toute mesure provisionnelle ou d'exécution nécessaire. Il recourt en cas de nécessité à des tiers ou à des mesures d'exécution forcée conformément au chapitre VI
-de la présente loi.
-7 La procédure est réglée par le Conseil d'Etat, qui veille en particulier à la coordination des actions des différentes autorités compétentes en matière de protection de l'environnement.
-
-Chapitre IIIA(4) Main-d'œuvre étrangère
+Chapitre III(6) Main-d'œuvre étrangère
 Art. 17A(4) Compétences de l'office
 1 L'office traite, en collaboration avec les autres autorités et organismes compétents en matière de main-d'œuvre étrangère, les demandes d'autorisation de travail en application de la
 loi sur les étrangers, de l'ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24 octobre 2007, et de l'ordonnance du Conseil fédéral sur l'introduction
@@ -265,7 +242,6 @@ Art. 27 Maintien de la paix sociale
 L'office assiste le département dans les tâches qu'il accomplit en vue de favoriser le développement des organisations professionnelles, la conclusion de conventions collectives de
 travail, ainsi que pour prévenir les différends relatifs aux conditions de travail ou de salaire.
 Art. 28 Extension des conventions collectives
-
 1 Le Conseil d'Etat prononce, en vertu de l'article 7, alinéa 2, de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956,
 les décisions qui étendent le champ d'application d'une convention collective de travail au territoire du canton de Genève.
 2 L'office assiste le Conseil d'Etat dans la procédure d'extension, notamment en conseillant les associations contractantes et en prenant les contacts nécessaires avec le secrétariat
@@ -284,6 +260,7 @@ Art. 31 Obligation d'informer
 1 Les associations contractantes ou les commissions paritaires sont tenues d'adresser à l'office, dans les quinze jours qui suivent leur signature, toutes les conventions collectives de
 travail applicables à Genève, sous peine des sanctions prévues à l'article 46 de la présente loi.
 2 Il en va de même des accords complémentaires ou des modifications de ces conventions collectives.
+
 Art. 32 Information et documentation
 L'office tient à jour un état des conventions collectives de travail en vigueur à Genève, ainsi que de la documentation relative à la situation sociale dans le canton. Il met ces informations
 à disposition du public intéressé par tout moyen approprié, notamment par le biais de l'Internet.
@@ -329,11 +306,8 @@ souhaitent fournir une prestation de service en Suisse d'une durée inférieure 
 Art. 38B(4) Contrôle
 Sur requête de l'office ou des commissions paritaires, les prestataires de services indépendants doivent, par pièces, fournir la preuve de leur statut d'indépendant.
 
-Section 6 Greffe de la chambre des relations collectives de travail
-Art. 39 Compétences de l'office
-1 L'office assure le greffe de la chambre des relations collectives de travail. A ce titre, il est notamment chargé de préparer les audiences et de mettre à disposition un secrétariat qui en
-tient le procès-verbal.
-2 La loi concernant la chambre des relations collectives de travail, du 29 avril 1999, est applicable.
+Section 6(7)
+Art. 39(7)
 
 Chapitre IVA(4) Lutte contre le travail au noir
 Section 1(4) Autorités compétentes
@@ -344,7 +318,6 @@ Art. 39B(4) Autres autorités
 Les autres autorités et les organisations privées concernées par la lutte contre le travail au noir selon l'article 11 de la loi fédérale sur le travail au noir exercent les contrôles relevant de
 leurs compétences spécifiques.
 Art. 39C(4) Collaboration
-
 1 Ces autorités et organisations collaborent activement entre elles et coopèrent pleinement avec l'office.
 2 Elles sont tenues de donner suite aux requêtes de l'office et lui donnent connaissance des indices sérieux de travail au noir qu'elles relèvent dans le cadre de leurs opérations
 courantes.
@@ -365,6 +338,7 @@ a) l'occupation de travailleurs non déclarés aux assurances sociales obligatoi
 b) l'exécution non déclarée de travaux par des travailleurs percevant des prestations de l'assurance-chômage, d'une autre assurance ou de l'aide sociale;
 c) l'exécution de travaux dans le cadre d'un contrat de travail non désigné comme tel, avec pour effet de contourner toutes les dispositions légales (indépendance fictive);
 d) l'occupation de travailleurs étrangers en infraction aux dispositions du droit des étrangers;
+
 e) la non-déclaration de travailleurs aux autorités fiscales en infraction à l'obligation légale de déclaration.
 2 Sauf dispositions contraires du droit fédéral, le sous-traitant engage sa responsabilité au même titre que s'il était employeur principal.
 Art. 39G(4) Exécution
@@ -419,24 +393,22 @@ va de même lorsque l'entreprise conteste les usages que l'office entend lui app
 Art. 46(2) Contraventions à la présente loi
 1 A moins de tomber sous le coup des dispositions visées à l'article 48, les contrevenants à la présente loi sont passibles d'une amende de 100 à 5 000 F.
 2 L'office prononce l'amende.
-3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 Art. 47 Recours
-1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès leur notification.
+1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification.
 2 La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
 Section 3 Sanctions pénales
-
 Art. 48(2) Contraventions au droit fédéral
 1 Le département prononce les amendes prévues par :
 a) l'article 61, alinéa 2, de la loi fédérale sur le travail;
-b) l'article 61 de la loi fédérale sur la protection de l'environnement, sous réserve des compétences dévolues par la loi à une autre autorité cantonale;
-c) l'article 13 de la loi fédérale sur la sécurité d’installations et d’appareils techniques;
-d) l'article 12, alinéa 1, de la loi fédérale sur les travailleurs détachés;
-e) l'article 120 de la loi fédérale sur les étrangers, dans son domaine de compétences; (4)
-f) l'article 18 de la loi fédérale sur le travail au noir; (4)
-g) l'article 292 du code pénal suisse, pour les décisions que le département a assorties de la menace des peines prévues par cet article. (4)
+b) l'article 13 de la loi fédérale sur la sécurité d’installations et d’appareils techniques; (6)
+c) l'article 12, alinéa 1, de la loi fédérale sur les travailleurs détachés; (6)
+d) l'article 120 de la loi fédérale sur les étrangers, dans son domaine de compétences; (6)
+e) l'article 18 de la loi fédérale sur le travail au noir; (6)
+f) l'article 292 du code pénal suisse, pour les décisions que le département a assorties de la menace des peines prévues par cet article. (6)
 2 Le département peut déléguer ces compétences à l’office.
-3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 
 Chapitre VII Dispositions finales et transitoires
 Art. 49 Dispositions d'application
@@ -448,6 +420,7 @@ b) la loi d'application de la loi fédérale permettant d'étendre le champ d'ap
 c) la loi d'application de la loi fédérale sur le travail, du 8 janvier 1966.
 Art. 51 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle, à l'exception des dispositions suivantes dont l'entrée en vigueur est fixée au 1 er juin
+
 2004 :
 a) article 19, alinéa 4, lettre e;
 b) article 20;
@@ -474,8 +447,8 @@ L sur l’inspection et les relations du travail
 12.03.2004 15.05.2004
 01.06.2004
 
-(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999
-(b) Modification à la loi sur le service de l’emploi et la location de services,
+(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l’emploi et la location de
+services,
 du 18 septembre 1992
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
@@ -484,6 +457,10 @@ Modifications :
 4. n. : 13°cons., 14°cons., 1/1f, 1/3, chap. IIIA, 17A, section 5A du chap. IV, 38A, 38B, chap. IVA, section 1 du chap. IVA, 39A, 39B, 39C, 39D, 39E, section 2 du chap.
 IVA, 39F, 39G, 39H, (d. : 48/1e >> 48/1g) 48/1e, 48/1f;
 n.t. : 12°cons.
+5. n.t. : 46/3, 48/3
+6. a. : 9°cons., 1/1b (d. : 1/1c-f >> 1/1b-e), 6/4, chap. III ( d. : chap. IIIA >> chap. III), 17, 48/1b ( d. : 48/1c-g >> 48/1b-f)
+7. a. : section 6 du chap. IV, 39
+8. n.t. : rectification selon 7C/1, B 2 05 (47/1)
 
 30.05.2006
 17.11.2006
@@ -494,3 +471,13 @@ n.t. : 12°cons.
 27.01.2007
 01.01.2008
 08.04.2008
+
+27.08.2009
+28.05.2010
+28.11.2010
+01.01.2011
+
+01.01.2011
+16.12.2010
+01.01.2011
+01.01.2011
