@@ -3,1711 +3,3416 @@ jurisdiction: "BE"
 number: "811.111"
 title: "Verordnung über die beruflichen Tätigkeiten im Gesundheitswesen"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/105725/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/105743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20167"
 format: "pdf"
 ---
 
+1
+
 811.111
-24 octobre 2001
 
 Ordonnance
-sur les activités professionnelles dans le secteur sanitaire
-(Ordonnance sur la santé publique, OSP)
+sur les activités professionnelles dans le secteur sanitaire (Ordonnance
+sur la santé publique, OSP)
+du 24.10.2001 (état au 01.01.2011)
+
 Le Conseil-exécutif du canton de Berne,
-vu les articles 14 à 38 de la loi du 2 décembre 1984 sur la santé publique (LSP) [RSB 811.01] et la loi
-fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (loi sur les produits
-thérapeutiques, LPTh) [RS 812.21],
+vu les articles 14 à 38 de la loi du 2 décembre 1984 sur la santé publique
+(LSP)1) et la loi fédérale du 15 décembre 2000 sur les médicaments et les
+dispositifs médicaux (loi sur les produits thérapeutiques, LPTh)2),
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
-1. Dispositions générales
+
+1 Dispositions générales
 Art. 1
 Objet
-La présente ordonnance règle les activités professionnelles et les entreprises du secteur sanitaire
-conformément à la LSP.
+1
+La présente ordonnance règle les activités professionnelles et les entreprises
+du secteur sanitaire conformément à la LSP.
+
 1.1 Autorisation d'exercer
 Art. 2
 Activités soumises à autorisation
-Ont besoin d'une autorisation d'exercer les professionnels et professionnelles de la santé suivants qui
-exercent leur activité sous leur propre responsabilité (ci-après professionnels de la santé):
+1
+Ont besoin d'une autorisation d'exercer les professionnels et professionnelles
+de la santé suivants qui exercent leur activité sous leur propre responsabilité
+(ci-après professionnels de la santé):
 a
+b
+c
+d
+e
+f*
+g*
+h
+i
+k
+1)
 
 médecins,
-
-b
-
 médecins-dentistes,
-
-c
-
 pharmaciens et pharmaciennes,
-
-d
-
 chiropraticiens et chiropraticiennes,
-
-e
-
 psychothérapeutes,
-
-f
-
-hommes sages-femmes et sages-femmes, [Teneur du 26. 10. 2005]
-
-g
-
-infirmiers et infirmières diplômés, [Teneur du 26. 10. 2005]
-
-h
-
+hommes sages-femmes et sages-femmes,
+infirmiers et infirmières diplômés,
 physiothérapeutes,
-
-i
-
 ergothérapeutes,
-
-k
-
 opticiens et opticiennes,
 
+RSB 811.01
+RS 812.21
+* Tableaux des modifications à la fin du document
+01-79
+2)
+
+811.111
 l
-
-droguistes,
-
-m diététiciens et diététiciennes,
+m
 n
-
-pédicures-podologues,
-
 o
-
-hygiénistes dentaires,
-
 p
-
-ambulanciers et ambulancières,
-
 q
-
-naturopathes,
-
 r
-
-homéopathes,
-
 s
-
-acupuncteurs et acupunctrices,
-
 t
-
-thérapeutes en médecine traditionnelle chinoise (thérapeutes MTC),
-
 u
 
+2
+
+droguistes,
+diététiciens et diététiciennes,
+pédicures-podologues,
+hygiénistes dentaires,
+ambulanciers et ambulancières,
+naturopathes,
+homéopathes,
+acupuncteurs et acupunctrices,
+thérapeutes en médecine traditionnelle chinoise (thérapeutes MTC),
 ostéopathes.
 
 Art. 3
 Documents à fournir
-1 La personne qui souhaite obtenir une autorisation d'exercer est tenue de fournir les documents suivants
-
-au service compétent de la Direction de la santé publique et de la prévoyance sociale (SAP; ci-après
-service compétent):
+1
+La personne qui souhaite obtenir une autorisation d'exercer est tenue de
+fournir les documents suivants au service compétent de la Direction de la santé
+publique et de la prévoyance sociale (SAP; ci-après service compétent):
 a
-
-un certificat de capacité reconnu;
-
 b
 
-un certificat attestant l'exercice de l'activité pratique requise après l'obtention du diplôme;
-
+un certificat de capacité reconnu;
+un certificat attestant l'exercice de l'activité pratique requise après
+l'obtention du diplôme;
 c
-
 un certificat attestant qu'elle a l'exercice des droits civils;
-
 d
-
-un certificat médical attestant qu'elle remplit les conditions de santé requises pour l'exercice de la
-profession;
-
+un certificat médical attestant qu'elle remplit les conditions de santé
+requises pour l'exercice de la profession;
 e
-
 un extrait du casier judiciaire;
+f* …
+g* …
+2
+En cas de besoin, le service compétent peut exiger des documents
+supplémentaires.
+3
 
-f
+La reconnaissance de diplômes, de formations, de certificats de capacité et
+d'activités pratiques est du ressort du service compétent.
+4
 
-une attestation d'assurance responsabilité civile professionnelle suffisante pour couvrir les
-risques liés à l'exercice de la profession;
-
-g
-
-une attestation de domicile.
-
-2 En cas de besoin, le service compétent peut exiger des documents supplémentaires.
-3 La reconnaissance de diplômes, de formations, de certificats de capacité et d'activités pratiques est du
-
-ressort du service compétent.
-4 L'autorisation est accordée aux professionnels de la santé qui possèdent déjà une autorisation d'exercer
-
-dans un autre canton, conformément aux dispositions de la loi fédérale du 6 octobre 1995 sur le marché
-intérieur (LMI) [RS 943.02]. [Teneur du 26. 10. 2005]
+L'autorisation est accordée aux professionnels de la santé qui possèdent déjà
+une autorisation d'exercer dans un autre canton, conformément aux
+dispositions de la loi fédérale du 6 octobre 1995 sur le marché intérieur
+(LMI)1). *
 Art. 4
 Certificats de capacité étrangers
-1 Les certificats de capacité étrangers sont reconnus sur la base des accords internationaux [Teneur du
+1
+Les certificats de capacité étrangers sont reconnus sur la base des accords
+internationaux ou lorsque leur titulaire en atteste l'équivalence. *
+1)
 
-26. 10. 2005] ou lorsque leur titulaire en atteste l'équivalence.
-2 Lorsqu'il est nécessaire de posséder un diplôme fédéral pour exercer l'activité sanitaire en vertu de la
+RS 943.02
 
-législation fédérale, les certificats de capacité étrangers sont reconnus uniquement sur la base du droit
-fédéral et des accords internationaux [Teneur du 26. 10. 2005] .
-3 Lorsqu'il est nécessaire de posséder un certificat de capacité reconnu en vertu de l'accord intercantonal
+3
 
-du 18 février 1993 sur la reconnaissance des diplômes de fin d'études [Abrogé par AGC du 31. 1. 2007
-concernant l'adhésion du canton de Berne à l'accord intercantonal sur la reconnaissance des diplômes de fin
-d'études (Accord sur la reconnaissance des diplômes); RSB 439.18] pour exercer l'activité sanitaire, la
+811.111
 
-reconnaissance des certificats de capacité étrangers est du ressort du service compétent de la CroixRouge suisse.
+2
+
+Lorsqu'il est nécessaire de posséder un diplôme fédéral pour exercer l'activité
+sanitaire en vertu de la législation fédérale, les certificats de capacité étrangers
+sont reconnus uniquement sur la base du droit fédéral et des accords
+internationaux. *
+3
+
+Lorsqu'il est nécessaire de posséder un certificat de capacité reconnu en
+vertu de l'accord intercantonal du 18 février 1993 sur la reconnaissance des
+diplômes de fin d'études1) pour exercer l'activité sanitaire, la reconnaissance
+des certificats de capacité étrangers est du ressort du service compétent de la
+Croix-Rouge suisse. *
+
 1.2 Autorisation d'exploiter
 Art. 5
 Entreprises soumises à autorisation
-L'exploitation des entreprises suivantes est soumise à l'octroi d'une autorisation:
+1
+L'exploitation des entreprises suivantes est soumise à l'octroi d'une
+autorisation:
 a
+b
+c
+d*
+e*
 
 pharmacies,
-
-b
-
 drogueries,
+commerces d'opticien,
+organisations d’aide et de soins à domicile,
+entreprises qui ne font que stocker du sang ou des produits sanguins
+labiles (art. 34, al. 4 LPTh).
 
-c
+Art. 6 *
 
-commerces d'opticien.
-
-Art. 6
-Conditions d'octroi de l'autorisation
-1 La personne qui souhaite obtenir une autorisation d'exploiter est tenue de fournir les documents
-
-suivants au service compétent:
+Conditions d’octroi de l’autorisation pour les pharmacies,
+drogueries et commerces d’opticiens *
+1
+La personne qui souhaite obtenir l’autorisation d’exploiter une pharmacie, une
+droguerie ou un commerce d’opticien est tenue de prouver que l’entreprise
 a
-
-l'autorisation d'exercer délivrée à la personne responsable;
-
 b
-
-les plans des locaux et des installations, en indiquant leur affectation;
-
 c
+d
+e
 
-la preuve que la dotation en personnel qualifié est suffisante;
+1)
 
+est placée sous la responsabilité d’une personne titulaire d’une
+autorisation d’exercer,
+dispose de plans de locaux et d’installations appropriés indiquant leur
+affectation,
+applique un système approprié d’assurance de la qualité,
+assure une dotation en personnel qualifié suffisante,
+a conclu un contrat d’assurance responsabilité civile couvrant ses risques
+d’exploitation.
+
+Abrogé par AGC du 31. 1. 2007 concernant l'adhésion du canton de Berne à l'accord
+intercantonal sur la reconnaissance des diplômes de fin d'études (Accord sur la reconnaissance
+des diplômes); RSB 439.18
+
+811.111
+
+4
+
+Art. 6a *
+
+Conditions d’octroi de l’autorisation pour les organisations d’aide
+et de soins à domicile
+1
+La personne qui souhaite obtenir l’autorisation d’exploiter une organisation
+d’aide et de soins à domicile est tenue de prouver que l’entreprise
+a
+b
+c
+d
+e
+
+a placé le secteur des soins sous la responsabilité d’un professionnel ou
+d’une professionnelle titulaire d’une autorisation d’exercer,
+dispose d’un programme d’exploitation pertinent décrivant ses
+prestations,
+applique un système approprié d’assurance de la qualité,
+assure une dotation en personnel qualifié suffisante,
+a conclu un contrat d’assurance responsabilité civile couvrant ses risques
+d’exploitation.
+
+Art. 6b *
+
+Conditions d’octroi de l’autorisation pour les entreprises qui ne
+font que stocker du sang ou des produits sanguins labiles
+1
+La personne qui souhaite obtenir l’autorisation d’exploiter une entreprise qui
+ne fait que stocker du sang ou des produits sanguins labiles est tenue de
+prouver
+a
+b
+c
 d
 
-un contrat d'assurance responsabilité civile couvrant les risques spécifiques pour l'entreprise.
+qu’une personne responsable dirigeante possédant les qualifications
+professionnelles requises est chargée d’exercer la surveillance
+immédiate,
+que l’entreprise dispose de locaux et d’installations appropriés,
+qu’elle applique un système approprié d’assurance de la qualité,
+que la sécurité des produits est garantie.
 
-2 En cas de besoin, le service compétent peut exiger des documents supplémentaires.
-
-Art. 7
+Art. 7 *
 Exploitation
-1 La personne responsable doit assumer personnellement la direction de l'entreprise et, en règle générale,
+1
+La personne titulaire de l’autorisation d’exploiter veille à ce que l’entreprise
+soit exploitée conformément aux prescriptions en vigueur et que les prestations
+soient fournies exclusivement par des personnes possédant les qualifications
+nécessaires et, le cas échéant, l’autorisation d’exercer requise.
+2
 
-être présente pendant les heures d'ouverture.
-2 Doivent figurer sur les inscriptions commerciales, les imprimés et les annonces
+La personne responsable d’une entreprise visée à l’article 5, lettres a à c, en
+assume personnellement la direction et, en règle générale, est présente
+pendant les heures d’ouverture.
+3
 
+Figurent sur les inscriptions commerciales, les imprimés et les annonces
+d’une entreprise au sens de l’article 5, lettres a à c
 a
-
-le type d'entreprise pour lequel l'autorisation d'exploiter a été délivrée;
-
 b
 
+le type d’entreprise pour lequel l’autorisation d’exploiter a été délivrée,
 le nom de la personne responsable.
 
-3 La personne titulaire de l'autorisation d'exploiter veille à ce que l'entreprise soit exploitée conformément
+5
 
-aux prescriptions en vigueur et que les prestations soient fournies exclusivement par des personnes
-possédant les qualifications nécessaires et, le cas échéant, l'autorisation d'exercer requise.
-Art. 7a [Introduit le 26. 10. 2005]
-Autorisation d'exploiter du sang ou des produits sanguins labiles
-L'autorisation d'exploiter est délivrée aux entreprises qui ne font que stocker du sang ou des produits
-sanguins labiles (art. 34, al. 4 LPTh [RS 812.21])
-a
+811.111
 
-si une personne responsable dirigeante possédant les qualifications professionnelles requises
-est chargée d'exercer la surveillance immédiate,
+Art. 7a *
 
-b
-
-si elles disposent des locaux et des installations nécessaires,
-
-c
-
-si la personne qui souhaite obtenir une autorisation prouve que la sécurité des produits est
-garantie.
+…
 
 Art. 8
 Inspections
-1 Lorsqu'il l'estime nécessaire, le service compétent peut inspecter ou faire inspecter les locaux et les
+1
+Lorsqu'il l'estime nécessaire, le service compétent peut inspecter ou faire
+inspecter les locaux et les installations d'une entreprise.
+2
 
-installations d'une entreprise.
-2 L'inspecteur ou l'inspectrice doit avoir accès à tous les locaux et à toutes les installations. Les notes
+L'inspecteur ou l'inspectrice doit avoir accès à tous les locaux et à toutes les
+installations. Les notes doivent être présentées à la demande de l'inspecteur
+ou de l'inspectrice.
 
-doivent être présentées à la demande de l'inspecteur ou de l'inspectrice.
-1.3 Recours à d'autres professionnels de la santé
-Art. 9
-1 Si des professionnels de la santé soupçonnent une maladie ou constatent une blessure dépassant leur
+1.3 … *
+Art. 9 *
 
-domaine de compétence, ils doivent engager leur patient ou leur patiente à solliciter l'aide d'un
-professionnel ou d'une professionnelle de la santé compétente en la matière.
-2 Si des professionnels de la santé non médecins diagnostiquent une maladie ou constatent une blessure
+…
 
-relevant de la compétence d'un médecin ou d'un médecin-dentiste, ils doivent engager leur patient ou leur
-patiente à faire appel à un médecin ou à un médecin-dentiste.
 1.4 Annonce, enregistrement
 Art. 10
-1 Les personnes titulaires d'une autorisation d'exercer sont tenues de communiquer au service compétent
-
-dans un délai de 30 jours
+1
+Les personnes titulaires d'une autorisation d'exercer sont tenues de
+communiquer au service compétent dans un délai de 30 jours
 a
+b
 
 l'adresse de leur cabinet ainsi que tout changement y relatif,
-
-b
-
 l'arrêt définitif de leur activité professionnelle.
-
-2 Les personnes titulaires d'une autorisation d'exploiter sont tenues de communiquer au service
-
-compétent dans un délai de 30 jours
-
+2
+Les personnes titulaires d'une autorisation d'exploiter sont tenues de
+communiquer au service compétent dans un délai de 30 jours
 a
+b*
 
 toute modification essentielle des locaux ou des installations,
-
-b
-
-toute fermeture de l'entreprise, ainsi que les mutations et les changements au sein de la
-direction. [Teneur du 26. 10. 2005]
+toute fermeture de l’entreprise ainsi que les mutations et les changements
+de direction ou de professionnel ou professionnelle responsable.
 
 1.5 Compétences
 Art. 11
 Office du médecin cantonal
-1 L'Office du médecin cantonal (OMC) est compétent pour délivrer les autorisations d'exercer aux
-
-professionnels de la santé suivants:
+1
+L'Office du médecin cantonal (OMC) est compétent pour délivrer les
+autorisations d'exercer aux professionnels de la santé suivants:
 a
-
-médecins,
-
 b
-
-médecins-dentistes,
-
 c
-
-chiropraticiens et chiropraticiennes,
-
 d
-
-psychothérapeutes,
-
-e
-
-hommes sages-femmes et sages-femmes, [Teneur du 26. 10. 2005]
-
+e*
 f
-
-physiothérapeutes,
-
 g
-
-ergothérapeutes,
-
 h
 
+médecins,
+médecins-dentistes,
+chiropraticiens et chiropraticiennes,
+psychothérapeutes,
+hommes sages-femmes et sages-femmes,
+physiothérapeutes,
+ergothérapeutes,
 opticiens et opticiennes,
 
+811.111
+
+6
+
 i
-
 diététiciens et diététiciennes,
-
 k
-
 pédicures-podologues,
-
 l
-
 hygiénistes dentaires,
-
 m ambulanciers et ambulancières,
 n
-
 naturopathes,
-
 o
-
 homéopathes,
-
 p
-
 acupuncteurs et acupunctrices,
-
 q
-
 thérapeutes MTC,
-
 r
-
 ostéopathes.
+2
+Il est compétent pour délivrer les autorisations d'exploiter un commerce
+d'opticien.
+3
 
-2 Il est compétent pour délivrer les autorisations d'exploiter un commerce d'opticien.
-3 Dans son domaine de spécialité, il est compétent en vertu de la LSP pour
+Dans son domaine de spécialité, il est compétent en vertu de la LSP pour
 
 a
-
-conduire les inspections des installations et des locaux;
-
 b
 
-dispenser une personne de l'obligation de prendre part au service des urgences, régler à titre
-subsidiaire le service des urgences ambulatoire et trancher les différends y relatifs conformément
-à l'article 30a LSP [RSB 811.01];
-
+conduire les inspections des installations et des locaux;
+dispenser une personne de l'obligation de prendre part au service des
+urgences, régler à titre subsidiaire le service des urgences ambulatoire et
+trancher les différends y relatifs conformément à l'article 30a LSP 1);
 c
-
-limiter ou interdire la publicité pour certaines méthodes thérapeutiques afin de protéger la santé
-des patients et des patientes et d'éviter qu'ils ne soient trompés ou abusés, conformément à
-l'article 29, alinéa 3 LSP.
-
-4 Il est compétent pour délier du secret professionnel, en vertu de l'article 8, alinéa 2 [Teneur du 26. 10.
-
-2005] et de l'article 27, alinéa 2 LSP, tous les professionnels de la santé soumis à la présente ordonnance.
-
+limiter ou interdire la publicité pour certaines méthodes thérapeutiques
+afin de protéger la santé des patients et des patientes et d'éviter qu'ils ne
+soient trompés ou abusés, conformément à l'article 29, alinéa 3 LSP.
+4
+Il est compétent pour délier du secret professionnel, en vertu de l'article 8,
+alinéa 2 et de l'article 27, alinéa 2 LSP, tous les professionnels de la santé
+soumis à la présente ordonnance. *
 Art. 12
 Office du pharmacien cantonal
-1 L'Office du pharmacien cantonal (OPHC) est compétent pour délivrer les autorisations d'exercer aux
-
-professionnels de la santé suivants:
+1
+L'Office du pharmacien cantonal (OPHC) est compétent pour délivrer les
+autorisations d'exercer aux professionnels de la santé suivants:
 a
+b
 
 pharmaciens et pharmaciennes,
-
-b
-
 droguistes.
-
-2 Il est compétent pour délivrer les autorisations d'exploiter les entreprises suivantes:
-
+2
+Il est compétent pour délivrer les autorisations d'exploiter les entreprises
+suivantes:
 a
+b
 
 pharmacies,
-
-b
-
 drogueries.
-
-3 Il est compétent pour délivrer les autorisations régies par le droit fédéral [Teneur du 26. 10. 2005]
-
+3
+Il est compétent pour délivrer les autorisations régies par le droit fédéral *
 a
+1)
+2)
 
-pour la vente par correspondance des médicaments (art. 27, al. 4 LPTh [RS 812.21]),
+pour la vente par correspondance des médicaments (art. 27, al. 4 LPTh 2)),
+RSB 811.01
+RS 812.21
+
+7
+
+811.111
 
 b
 
-pour le stockage du sang ou des produits sanguins labiles (art. 34, al. 4 LPTh),
-
+pour le stockage du sang ou des produits sanguins labiles (art. 34, al. 4
+LPTh),
 c
-
-pour la fabrication de médicaments selon une formule magistrale, selon une formule officinale ou
-selon une propre formule (art. 6 de l'ordonnance du 17 octobre 2001 sur les autorisations dans le
-domaine des médicaments [OAMéd] [RS 812.212.1]),
-
+pour la fabrication de médicaments selon une formule magistrale, selon
+une formule officinale ou selon une propre formule (art. 6 de l'ordonnance
+du 17 octobre 2001 sur les autorisations dans le domaine des
+médicaments [OAMéd]2)),
 d
-
-pour la remise de la «pilule du lendemain», par des conseillers et conseillères des services de
-planification familiale, dans le cadre de leur activité, (art. 25c de l'ordonnance du 17 octobre 2001
-sur les médicaments [OMéd] [RS 812.212.21]).
-
-4 Dans son domaine de spécialité, il est compétent en vertu de la LSP pour [Ancien alinéa 3]
-
+pour la remise de la «pilule du lendemain», par des conseillers et
+conseillères des services de planification familiale, dans le cadre de leur
+activité, (art. 25c de l'ordonnance du 17 octobre 2001 sur les
+médicaments [OMéd]3)).
+4
+Dans son domaine de spécialité, il est compétent en vertu de la LSP pour
 a
+b
 
 conduire les inspections des installations et des locaux;
-
-b
-
-dispenser une personne de l'obligation de prendre part au service des urgences, régler à titre
-subsidiaire le service des urgences ambulatoire et trancher les différends y relatifs conformément
-à l'article 30a LSP [RSB 811.01];
+dispenser une personne de l'obligation de prendre part au service des
+urgences, régler à titre subsidiaire le service des urgences ambulatoire et
+trancher les différends y relatifs conformément à l'article 30a LSP 4);
+limiter ou interdire la publicité pour certaines méthodes thérapeutiques
+afin de protéger la santé des patients et des patientes et d'éviter qu'ils ne
+soient trompés ou abusés, conformément à l'article 29, alinéa 3 LSP.
 
 c
 
-limiter ou interdire la publicité pour certaines méthodes thérapeutiques afin de protéger la santé
-des patients et des patientes et d'éviter qu'ils ne soient trompés ou abusés, conformément à
-l'article 29, alinéa 3 LSP.
-
-Art. 13
+Art. 13 *
 Office des personnes âgées et handicapées
-L'Office des personnes âgées et handicapées (OPAH) est compétent pour délivrer les autorisations
-d'exercer aux infirmiers et aux infirmières diplômés [Teneur du 26. 10. 2005] .
+1
+L’Office des personnes âgées et handicapées (OPAH) est compétent pour
+délivrer *
+a
+b
+
+les autorisations d’exercer aux infirmiers et aux infirmières diplômées,
+les autorisations d’exploiter aux organisations d’aide et de soins à
+domicile.
+
 Art. 14
 Autres compétences
-Dans leur domaine de spécialité, les offices spécialisés au sens des articles 11, 12 et 13 sont compétents
-pour
-a
-
-appliquer les mesures de surveillance prévues aux articles 17, 17a et 19a LSP [RSB 811.01];
-
+1
+Dans leur domaine, les offices spécialisés au sens des articles 11, 12 et 13
+sont compétents pour *
+a*
 b
-
-recevoir les communications et tenir le registre requis à l'article 20 LSP;
-
 c
 
+2)
+3)
+4)
+
+ordonner les mesures administratives prévues aux article 17, 17a, 17b et
+19a LSP,
+recevoir les communications et tenir le registre requis à l'article 20 LSP;
 recueillir les informations spécifiées à l'article 49a LSP.
 
-2. Dispositions spéciales
+RS 812.212.1
+RS 812.212.21
+RSB 811.01
+
+811.111
+
+8
+
+2 Dispositions spéciales
 2.1 Médecins
 Art. 15
 Activité
-1 Les médecins sont habilités à prendre les mesures nécessaires pour prévenir, diagnostiquer et traiter
+1
+Les médecins sont habilités à prendre les mesures nécessaires pour prévenir,
+diagnostiquer et traiter les maladies et les blessures, leurs causes et leurs
+manifestations, en appliquant les compétences acquises lors de leur formation
+de base, leur formation postgrade et leur formation continue.
+2
 
-les maladies et les blessures, leurs causes et leurs manifestations, en appliquant les compétences
-acquises lors de leur formation de base, leur formation postgrade et leur formation continue.
-2 Pour autant que la législation cantonale ou fédérale n'en dispose pas autrement, ils sont seuls habilités
-
-à pratiquer les activités suivantes:
+Pour autant que la législation cantonale ou fédérale n'en dispose pas
+autrement, ils sont seuls habilités à pratiquer les activités suivantes:
 a
-
-diagnostics, en appliquant les règles de la médecine;
-
 b
-
-traitements, en appliquant les règles de la médecine;
-
 c
-
-actes chirurgicaux;
-
 d
-
-anesthésies;
-
 e
 
-traitement des maladies contagieuses, conformément aux dispositions de la législation sur les
-épidémies;
-
-f
-
-... [Abrogée le 26. 10. 2005]
-
-3 Ils sont seuls autorisés à utiliser le titre de «médecin», avec ou sans complément, pour désigner leur
-
-activité professionnelle. L'article 17 est réservé.
+diagnostics, en appliquant les règles de la médecine;
+traitements, en appliquant les règles de la médecine;
+actes chirurgicaux;
+anesthésies;
+traitement des maladies contagieuses, conformément aux dispositions de
+la législation sur les épidémies;
+f* …
+3
+Ils sont seuls autorisés à utiliser le titre de «médecin», avec ou sans
+complément, pour désigner leur activité professionnelle. L'article 17 est
+réservé.
 Art. 16
 Condition d'octroi de l'autorisation
-L'autorisation d'exercer est accordée aux personnes titulaires d'un titre postgrade fédéral ou reconnu par
-la Confédération.
+1
+Les conditions d’octroi de l’autorisation sont régies par l’article 36 de la loi
+fédérale du 23 juin 2006 sur les professions médicales universitaires (loi sur les
+professions médicales, LPMéd)1). *
+
 2.2 Médecins-dentistes
 Art. 17
 Activité
-1 Les médecins-dentistes sont habilités à prendre les mesures nécessaires pour prévenir, diagnostiquer
+1
+Les médecins-dentistes sont habilités à prendre les mesures nécessaires
+pour prévenir, diagnostiquer et traiter les maladies, anomalies et lésions des
+dents, de la mâchoire et de la cavité buccale, en appliquant les compétences
+acquises lors de leur formation de base, leur formation postgrade et leur
+formation continue. Ils exécutent pour ce faire les mesures requises en matière
+de traitement conservateur, chirurgical, prothétique et orthodontique.
 
-et traiter les maladies, anomalies et lésions des dents, de la mâchoire et de la cavité buccale, en
-appliquant les compétences acquises lors de leur formation de base, leur formation postgrade et leur
-formation continue. Ils exécutent pour ce faire les mesures requises en matière de traitement
-conservateur, chirurgical, prothétique et orthodontique.
-2 Pour autant que la législation cantonale ou fédérale n'en dispose pas autrement, ils sont seuls habilités
+1)
 
-à pratiquer dans la cavité buccale des patients et des patientes des interventions de type
+RS 811.11
+
+9
+
+811.111
+
+2
+
+Pour autant que la législation cantonale ou fédérale n'en dispose pas
+autrement, ils sont seuls habilités à pratiquer dans la cavité buccale des
+patients et des patientes des interventions de type
 a
-
-conservateur,
-
 b
-
-chirurgical,
-
 c
-
-prothétique,
-
 d
 
+conservateur,
+chirurgical,
+prothétique,
 orthodontique.
 
-Art. 18
+Art. 18 *
 Condition d'octroi de l'autorisation
-L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme fédéral ou reconnu par la
-Confédération.
+1
+Les conditions d’octroi de l’autorisation sont régies par l’article 36 LPMéd.
+
 2.3 Pharmaciens et pharmaciennes
 Art. 19
 Activité
-Les pharmaciens et les pharmaciennes sont habilités, conformément aux prescriptions fédérales et
-cantonales, à
+1
+Les pharmaciens et les pharmaciennes sont habilités, conformément aux
+prescriptions fédérales et cantonales, à
 a
-
-fabriquer et remettre des médicaments;
-
 b
 
+fabriquer et remettre des médicaments;
 exploiter une pharmacie.
 
-Art. 20
+Art. 20 *
 Condition d'octroi de l'autorisation
-L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme fédéral ou reconnu par la
-Confédération.
+1
+Les conditions d’octroi de l’autorisation sont régies par l’article 36 LPMéd.
+
 2.4 Chiropraticiens et chiropraticiennes
 Art. 21
 Activité
-En appliquant les techniques thérapeutiques qu'ils ont apprises, les chiropraticiens et les chiropraticiennes
-sont habilités à
-
+1
+En appliquant les techniques thérapeutiques qu'ils ont apprises, les
+chiropraticiens et les chiropraticiennes sont habilités à
 a
-
-traiter, à partir de leur propre diagnostic, les maladies et les troubles fonctionnels par les
-techniques de la chiropratique;
-
 b
-
-procéder à des manipulations avec impulsion;
-
 c
-
-effectuer les analyses de laboratoire nécessaires à leur activité;
-
 d
 
-exploiter dans le cadre de l'activité décrite à la lettre a un appareil de radiographies à des fins
-diagnostiques, sous réserve de l'obtention de l'autorisation d'exploiter requise par la législation
-fédérale sur la protection contre les radiations;
+e*
 
-e
+traiter, à partir de leur propre diagnostic, les maladies et les troubles
+fonctionnels par les techniques de la chiropratique;
+procéder à des manipulations avec impulsion;
+effectuer les analyses de laboratoire nécessaires à leur activité;
+exploiter dans le cadre de l'activité décrite à la lettre a un appareil de
+radiographies à des fins diagnostiques, sous réserve de l'obtention de
+l'autorisation d'exploiter requise par la législation fédérale sur la protection
+contre les radiations;
+…
 
-... [Abrogée le 26. 10. 2005]
-
-Art. 22
+Art. 22 *
 Condition d'octroi de l'autorisation
-L'autorisation d'exercer est accordée aux personnes titulaires d'un certificat de capacité reconnu en vertu
-des dispositions de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin
-d'études.
+1
+Les conditions d’octroi de l’autorisation sont régies par l’article 36 LPMéd.
+
+811.111
+
+10
+
 2.5 Psychothérapeutes
 Art. 23
 Activité
-Les psychothérapeutes ne possédant pas de formation médicale de base sont habilités à traiter les
-maladies et les troubles psychiques à l'aide de moyens psychologiques.
+1
+Les psychothérapeutes ne possédant pas de formation médicale de base
+sont habilités à traiter les maladies et les troubles psychiques à l'aide de
+moyens psychologiques.
 Art. 24
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
-2 En règle générale, la personne qui souhaite obtenir une autorisation d'exercer doit justifier
+1
+L'autorisation d'exercer est accordée aux personnes ayant achevé une
+formation reconnue par l'OMC.
+2
 
+En règle générale, la personne qui souhaite obtenir une autorisation d'exercer
+doit justifier
 a
 
-qu'elle dispose d'une formation de base en psychologie comme branche principale, ainsi qu'en
-psychopathologie ou dans une autre discipline équivalente, sanctionnée par un diplôme d'une
-université suisse;
-
+qu'elle dispose d'une formation de base en psychologie comme branche
+principale, ainsi qu'en psychopathologie ou dans une autre discipline
+équivalente, sanctionnée par un diplôme d'une université suisse;
 b
+qu'elle a suivi des cours de perfectionnement professionnel pendant au
+moins quatre ans après ses études selon l'alinéa 3.
+3
+Le perfectionnement professionnel doit inclure
+a*
 
-qu'elle a suivi des cours de perfectionnement professionnel pendant au moins quatre ans après
-ses études selon l'alinéa 3.
-
-3 Le perfectionnement professionnel doit inclure
-
-a
-
-une formation spécialisée de psychothérapeute, fondée sur une méthode psychothérapeutique
-reconnue, dont l’efficacité s’étend sur un large champ d’application et qui a été mise en pratique,
-sous la surveillance d’un spécialiste, sur le psychothérapeute lui-même et sur d’autres
-personnes, [Teneur du 26. 10. 2005]
-
+une formation spécialisée de psychothérapeute, fondée sur une méthode
+psychothérapeutique reconnue, dont l’efficacité s’étend sur un large
+champ d’application et qui a été mise en pratique, sous la surveillance
+d’un spécialiste, sur le psychothérapeute lui-même et sur d’autres
+personnes,
 b
-
-un stage pratique d'au moins une année dans une institution d'assistance psychosociale, où des
-personnes souffrant de maladies et de troubles psychiques sont traitées à l'aide de moyens
-psychothérapeutiques, comme des cliniques ou des policliniques psychiatriques ou d'autres
+un stage pratique d'au moins une année dans une institution d'assistance
+psychosociale, où des personnes souffrant de maladies et de troubles
+psychiques sont traitées à l'aide de moyens psychothérapeutiques,
+comme des cliniques ou des policliniques psychiatriques ou d'autres
 établissements psychothérapeutiques.
+4
+Après avoir consulté la Commission spécialisée pour la psychothérapie,
+l'OMC peut reconnaître d'autres formations de base au sens de l'alinéa 2, lettre
+a, pour autant qu'elles soient au moins équivalentes.
+5
 
-4 Après avoir consulté la Commission spécialisée pour la psychothérapie, l'OMC peut reconnaître d'autres
+La Commission spécialisée pour la psychothérapie édicte des directives sur
+l'évaluation du perfectionnement professionnel à l'intention de la SAP.
 
-formations de base au sens de l'alinéa 2, lettre a, pour autant qu'elles soient au moins équivalentes.
-5 La Commission spécialisée pour la psychothérapie édicte des directives sur l'évaluation du
+11
 
-perfectionnement professionnel à l'intention de la SAP.
-2.6 Hommes sages-femmes et sages-femmes [Teneur du 26. 10. 2005]
+811.111
+
+2.6 Hommes sages-femmes et sages-femmes *
 Art. 25
 Activité
-Les hommes sages-femmes et les sages-femmes sont habilités [Teneur du 26. 10. 2005]
+1
+Les hommes sages-femmes et les sages-femmes sont habilités
 a
-
-à conseiller et surveiller les femmes enceintes et à les préparer à l'accouchement;
-
 b
-
-à diriger l'accouchement;
-
 c
+d*
 
+à conseiller et surveiller les femmes enceintes et à les préparer à
+l'accouchement;
+à diriger l'accouchement;
 à prodiguer les soins nécessaires à la parturiente et au nouveau-né;
-
-d
-
-... [Abrogée le 26. 10. 2005]
+…
 
 Art. 26
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des
+1
+L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme
+reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993
+sur la reconnaissance des diplômes de fin d'études.
+2
 
-dispositions de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin
-d'études.
-2 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins deux ans après l'obtention du diplôme. L'OMC peut
+reconnaître au maximum une année de pratique dans une activité équivalente
+à l'étranger.
 
-surveillance d'un professionnel ou d'une professionnelle pendant au moins deux ans après l'obtention du
-diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
-2.7 Infirmiers et infirmières diplômés [Teneur du 26. 10. 2005]
+2.7 Infirmiers et infirmières diplômés *
 Art. 27
 Activité
-1 Les infirmiers et infirmières diplômés sont habilités [Teneur du 26. 10. 2005]
-
+1
+Les infirmiers et infirmières diplômés sont habilités *
 a
-
-à planifier et à donner des soins aux patients et aux patientes;
-
 b
 
-à soutenir les patients et patientes pour améliorer leur bien-être et à contribuer aux mesures de
-prévention;
-
-c
-
-... [Abrogée le 26. 10. 2005]
-
-2 Ils sont autorisés à effectuer des actes diagnostiques et thérapeutiques sur ordre et sous la surveillance
-
-d'un médecin.
+à planifier et à donner des soins aux patients et aux patientes;
+à soutenir les patients et patientes pour améliorer leur bien-être et à
+contribuer aux mesures de prévention;
+c* …
+2
+Ils sont autorisés à effectuer des actes diagnostiques et thérapeutiques sur
+ordre et sous la surveillance d'un médecin.
 Art. 28
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un certificat de capacité reconnu en
+1
+L'autorisation d'exercer est accordée aux personnes titulaires d'un certificat
+de capacité reconnu en vertu des dispositions de l'accord intercantonal du 18
+février 1993 sur la reconnaissance des diplômes de fin d'études, notamment un
+diplôme d'infirmier ou d'infirmière en soins généraux, en psychiatrie, en
+hygiène maternelle et pédiatrie ou en soins à domicile, en santé publique ou en
+soins infirmiers niveau I ou II.
 
-vertu des dispositions de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de
-fin d'études, notamment un diplôme d'infirmier ou d'infirmière en soins généraux, en psychiatrie, en
-hygiène maternelle et pédiatrie ou en soins à domicile, en santé publique ou en soins infirmiers niveau I ou
-II.
-2 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
+811.111
 
-surveillance d'un professionnel ou d'une professionnelle des soins infirmiers pendant au moins deux ans
-après l'obtention du diplôme. L'OPAH peut reconnaître au maximum une année de pratique dans une
-activité équivalente à l'étranger.
+12
+
+2
+
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+des soins infirmiers pendant au moins deux ans après l'obtention du diplôme.
+L'OPAH peut reconnaître au maximum une année de pratique dans une activité
+équivalente à l'étranger.
+
 2.8 Physiothérapeutes
 Art. 29
 Activité
-1 Les physiothérapeutes sont habilités à traiter des patients et des patientes par les techniques de la
+1
+Les physiothérapeutes sont habilités à traiter des patients et des patientes
+par les techniques de la physiothérapie active et passive et par d'autres
+méthodes de thérapie physique reconnues afin de maintenir ou d'améliorer leur
+fonction motrice.
+2
 
-physiothérapie active et passive et par d'autres méthodes de thérapie physique reconnues afin de
-maintenir ou d'améliorer leur fonction motrice.
-2 Ils ne sont autorisés à procéder à des manipulations avec impulsion prescrites par un médecin, un
-
-chiropraticien ou une chiropraticienne que s'ils ont effectué une formation complémentaire suffisante
-reconnue par l'OMC. [Teneur du 26. 10. 2005]
+Ils ne sont autorisés à procéder à des manipulations avec impulsion
+prescrites par un médecin, un chiropraticien ou une chiropraticienne que s'ils
+ont effectué une formation complémentaire suffisante reconnue par l'OMC. *
 Art. 30
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des
+1
+L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme
+reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993
+sur la reconnaissance des diplômes de fin d'études.
+2
 
-dispositions de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin
-d'études.
-2 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins deux ans après l'obtention du diplôme. L'OMC peut
+reconnaître au maximum une année de pratique dans une activité équivalente
+à l'étranger.
 
-surveillance d'un professionnel ou d'une professionnelle pendant au moins deux ans après l'obtention du
-diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
 2.9 Ergothérapeutes
 Art. 31
 Activité
-Les ergothérapeutes sont habilités à dispenser un traitement à des personnes malades ou handicapées
-destiné à
+1
+Les ergothérapeutes sont habilités à dispenser un traitement à des personnes
+malades ou handicapées destiné à
 a
-
-lutter contre la maladie ou le handicap;
-
 b
 
-leur permettre de retrouver et de maintenir leur autonomie personnelle, sociale et
-professionnelle.
+lutter contre la maladie ou le handicap;
+leur permettre de retrouver et de maintenir leur autonomie personnelle,
+sociale et professionnelle.
+
+13
+
+811.111
 
 Art. 32
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des
+1
+L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme
+reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993
+sur la reconnaissance des diplômes de fin d'études.
+2
 
-dispositions de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin
-d'études.
-2 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins deux ans après l'obtention du diplôme. L'OMC peut
+reconnaître au maximum une année de pratique dans une activité équivalente
+à l'étranger.
 
-surveillance d'un professionnel ou d'une professionnelle pendant au moins deux ans après l'obtention du
-diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
 2.10 Opticiens et opticiennes
 Art. 33
 Activité
-1 Les opticiens et les opticiennes sont habilités
-
+1
+Les opticiens et les opticiennes sont habilités
 a
 
-à exécuter, à adapter et à délivrer des lunettes, des lentilles de contact et d'autres appareils
-optiques auxiliaires sur ordonnance médicale ou à partir de mesures optométriques prises par
-une personne autorisée;
-
+à exécuter, à adapter et à délivrer des lunettes, des lentilles de contact et
+d'autres appareils optiques auxiliaires sur ordonnance médicale ou à
+partir de mesures optométriques prises par une personne autorisée;
 b
+à remettre les produits habituellement utilisés pour adapter, porter et
+soigner des lentilles de contact.
+2
+L'étendue de l'activité autorisée dépend du type de certificat de capacité.
+L'autorisation d'exercer indique les limites de l'activité autorisée.
+3
 
-à remettre les produits habituellement utilisés pour adapter, porter et soigner des lentilles de
-contact.
+…*
 
-2 L'étendue de l'activité autorisée dépend du type de certificat de capacité. L'autorisation d'exercer indique
-
-les limites de l'activité autorisée.
-3 Les lunettes, les lentilles de contact et les autres appareils optiques auxiliaires exécutés
-
-individuellement ne peuvent être délivrés que dans des commerces d'opticien autorisés.
 Art. 34
-Mesures optométriques
-1 Seuls les opticiens et les opticiennes titulaires d'un certificat de capacité reconnu aux termes de l'article
+Mesures optométriques et adaptation des lentilles de contact *
+1
+Seuls les opticiens et les opticiennes titulaires d'un certificat de capacité
+reconnu aux termes de l'article 36, alinéa 2, lettre b sont habilités à effectuer
+les mesures optométriques et à adapter les lentilles de contact. *
+2
 
-36, alinéa 2, lettre b sont habilités à déterminer les réfractions et à adapter les lentilles de contact.
-2 Les opticiens et les opticiennes qui préparent l'examen supérieur sont autorisés à déterminer les
+Les opticiens et les opticiennes qui suivent la formation supérieure sont
+autorisés à effectuer les mesures optométriques et à adapter les lentilles de
+contact sous la surveillance et la responsabilité d’une personne habilitée selon
+l’alinéa 1. *
+3
 
-réfractions et à adapter les lentilles de contact sous la surveillance et la responsabilité d'une personne
-habilitée selon l'alinéa 1.
-3 La détermination des réfractions et l'adaptation des lentilles de contact doivent se faire dans un local
+Les mesures optométrique et l'adaptation des lentilles de contact doivent se
+faire dans un local séparé équipé en conséquence. *
+4
 
-séparé équipé en conséquence.
-4 Les réfractions ne doivent être déterminées chez les enfants âgés de moins de 16 ans qu'avec l'accord
+Chez les enfants âgés de moins de 16 ans, les mesures optométriques et
+l’adaptation des lentilles de contact effectuées pour la première fois ne peuvent
+l’être qu’après examen par un ou une oculiste. *
+5
 
-de la personne chargée de l'éducation et après examen par un ou une oculiste.
-5 Pour les états postopératoires, les lésions pathologiques des milieux transparents et les amétropies
+…*
 
-graves, de même que chez les enfants âgés de moins de 16 ans, les lentilles de contact ne doivent être
-adaptées qu'avec l'accord d'un ou d'une oculiste. Pour les enfants de moins de 16 ans, il est nécessaire
-de demander l'accord de la personne chargée de l'éducation.
+811.111
+
+14
 
 Art. 35
 Fiches
-L'opticien ou l'opticienne est tenue d'établir un fichier des lunettes et autres appareils optiques auxiliaires
-exécutés ainsi que des lentilles de contact adaptées sur ordonnance médicale ou à partir de la réfraction
-déterminée. Les fiches doivent notamment indiquer le nom de la personne qui a déterminé la réfraction ou
-adapté les lentilles de contact et la date à laquelle cela a été fait.
+1
+L'opticien ou l'opticienne est tenue d'établir un fichier des lunettes et autres
+appareils optiques auxiliaires exécutés ainsi que des lentilles de contact
+adaptées sur ordonnance médicale ou à partir des mesures optométriques
+effectuées. Les fiches doivent notamment indiquer le nom de la personne qui a
+procédé aux mesures ou adapté les lentilles de contact et la date à laquelle
+cela a été fait. *
 Art. 36
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un certificat de capacité reconnu par
+1
+L'autorisation d'exercer est accordée aux personnes titulaires d'un certificat
+de capacité reconnu par l'OMC.
+2
 
-l'OMC.
-2 Sont reconnus
+Sont reconnus
 
 a
+b*
 
-le certificat de capacité fédéral pour opticiens et opticiennes qualifiés, qui autorise à exécuter et à
-vendre des lunettes et d'autres appareils optiques auxiliaires;
-
-b
-
-le diplôme fédéral attestant la réussite de l'examen supérieur pour opticiens et opticiennes,
+le certificat de capacité fédéral pour opticiens et opticiennes qualifiés, qui
+autorise à exécuter et à vendre des lunettes et d'autres appareils optiques
+auxiliaires;
+le titre de Bachelor of Science en optométrie (optométriste HES) ou le
+diplôme fédéral attestant la réussite de l’examen supérieur pour opticiens
+et opticiennes,
 1. délivré avant 1981, qui autorise à déterminer la réfraction;
-2. délivré après 1981, qui autorise à déterminer la réfraction et à adapter des lentilles de
-contact.
+2. délivré après 1981, qui autorise à déterminer la réfraction et à
+adapter des lentilles de contact.
 
 2.11 Droguistes
 Art. 37
 Activité
-Les droguistes sont habilités, conformément aux prescriptions fédérales et cantonales, à
+1
+Les droguistes sont habilités, conformément aux prescriptions fédérales et
+cantonales, à
 a
-
-fabriquer et remettre des médicaments;
-
 b
 
+fabriquer et remettre des médicaments;
 exploiter une droguerie.
 
-Art. 38 [Teneur du 26. 10. 2005]
+Art. 38
 Conditions d'octroi de l'autorisation
-L'autorisation d'exercer est accordée aux personnes titulaires du diplôme fédéral de droguiste.
+1
+L'autorisation d'exercer est accordée aux personnes titulaires du diplôme
+fédéral de droguiste. *
+
+15
+
+811.111
+
 2.12 Ambulanciers et ambulancières
 Art. 39
 Activité
-1 Les ambulanciers et les ambulancières sont habilités à
-
+1
+Les ambulanciers et les ambulancières sont habilités à
 a
 
-assurer l'assistance préhospitalière, de manière autonome ou en collaboration avec d'autres
-professionnels du sauvetage;
-
+assurer l'assistance préhospitalière, de manière autonome ou en
+collaboration avec d'autres professionnels du sauvetage;
 b
-
-intervenir au niveau des mesures immédiates pour sauver la vie ainsi que des appels d'urgence,
-de la mise à l'abri, des soins préhospitaliers et du transport;
-
+intervenir au niveau des mesures immédiates pour sauver la vie ainsi que
+des appels d'urgence, de la mise à l'abri, des soins préhospitaliers et du
+transport;
 c
-
 travailler au service des urgences dans un hôpital;
-
-d
-
-... [Abrogée le 26. 10. 2005]
-
-2 Ils exercent sous leur propre responsabilité pour tout ce qui a trait aux techniques de sauvetage et aux
-
-soins de base préhospitaliers. Les interventions médicales et les soins techniques nécessitent la
-surveillance d'un médecin.
+d* …
+2
+Ils exercent sous leur propre responsabilité pour tout ce qui a trait aux
+techniques de sauvetage et aux soins de base préhospitaliers. Les
+interventions médicales et les soins techniques nécessitent la surveillance d'un
+médecin.
 Art. 40
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des
+1
+L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme
+reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993
+sur la reconnaissance des diplômes de fin d'études.
+2
 
-dispositions de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin
-d'études.
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins deux ans après l'obtention du diplôme. L'OMC peut
+reconnaître au maximum une année de pratique dans une activité équivalente
+à l'étranger.
 
-2 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
-
-surveillance d'un professionnel ou d'une professionnelle pendant au moins deux ans après l'obtention du
-diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
 2.13 Diététiciens et diététiciennes
 Art. 41
 Activité
+1
 Les diététiciens et les diététiciennes sont habilités
 a
-
-à donner des conseils diététiques dans le domaine de la prévention et de la promotion de la
-santé;
-
 b
 
-à conseiller des patients et des patientes et à planifier, exécuter et surveiller des traitements
-diététiques sur prescription d'un médecin.
+à donner des conseils diététiques dans le domaine de la prévention et de
+la promotion de la santé;
+à conseiller des patients et des patientes et à planifier, exécuter et
+surveiller des traitements diététiques sur prescription d'un médecin.
 
 Art. 42
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des
+1
+L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme
+reconnu en vertu des dispositions de l'accord intercantonal du 18 février 1993
+sur la reconnaissance des diplômes de fin d'études.
 
-dispositions de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin
-d'études.
-2 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
+811.111
 
-surveillance d'un professionnel ou d'une professionnelle pendant au moins deux ans après l'obtention du
-diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+16
+
+2
+
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins deux ans après l'obtention du diplôme. L'OMC peut
+reconnaître au maximum une année de pratique dans une activité équivalente
+à l'étranger.
+
 2.14 Pédicures-podologues
 Art. 43
 Activité
-1 Les pédicures-podologues sont habilités à dispenser les traitements énumérés à l'alinéa 2 aux
-
-personnes souffrant
+1
+Les pédicures-podologues sont habilités à dispenser les traitements
+énumérés à l'alinéa 2 aux personnes souffrant
 a
+b
+c
 
 de maladies se prêtant à un traitement podologique,
-
-b
-
 de troubles de la circulation artérielle ou veineuse des extrémités,
-
-c
-
 de troubles de la sensibilité.
-
-2 Sont considérés en particulier comme traitements podologiques
-
+2
+Sont considérés en particulier comme traitements podologiques
 a
 
-l'ablation manuelle ou mécanique non sanglante de cors ou de calosités aux pieds;
-
+l'ablation manuelle ou mécanique non sanglante de cors ou de calosités
+aux pieds;
 b
-
 le traitement mécanique des ongles déformés ou incarnés;
-
 c
-
 la prothèse onguéale et le redressement des ongles;
-
 d
-
 l'application d'orthèses podologiques et de pansements;
-
 e
-
-l'utilisation et la remise de bandages, de semelles et de supports pour les pieds, de bas de
-compression et de pansements;
-
+l'utilisation et la remise de bandages, de semelles et de supports pour les
+pieds, de bas de compression et de pansements;
 f
-
 le massage classique des pieds et des jambes.
-
-3 ... [Abrogé le 26. 10. 2005]
-
+3
+…*
 Art. 44
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
-2 Le requérant ou la requérante doit en principe avoir achevé une formation d'une durée minimale de trois
+1
+L'autorisation d'exercer est accordée aux personnes ayant achevé une
+formation reconnue par l'OMC.
+2
 
-ans garantissant l'acquisition de connaissances suffisantes dans les domaines suivants:
+Le requérant ou la requérante doit en principe avoir achevé une formation
+d'une durée minimale de trois ans garantissant l'acquisition de connaissances
+suffisantes dans les domaines suivants:
 a
-
-connaissances de base en anatomie, physiologie, pathologie, hygiène, système et législation
-sanitaires,
-
 b
 
+connaissances de base en anatomie, physiologie, pathologie, hygiène,
+système et législation sanitaires,
 connaissances spécialisées:
 1. anatomie et physiologie du pied et de la jambe,
 2. états pathologiques et phanères de la peau et des ongles,
 3. déformations du squelette du pied et leur traitement,
-4. asepsie, antisepsie, stérilisation, infection des plaies, désinfection, médicaments,
-hygiène et soins des pieds,
-5. connaissance et emploi des produits ou instruments, appareils et installations
-habituellement nécessaires à l'exercice de la profession de pédicure.
 
-3 L'OMC édicte des directives sur l'évaluation de la formation.
-4 ... [Abrogé le 13. 6. 2007]
-5 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au moins équivalentes.
+17
+
+811.111
+4.
+
+asepsie, antisepsie, stérilisation, infection des plaies, désinfection,
+médicaments, hygiène et soins des pieds,
+5. connaissance et emploi des produits ou instruments, appareils et
+installations habituellement nécessaires à l'exercice de la profession
+de pédicure.
+3
+L'OMC édicte des directives sur l'évaluation de la formation.
+4
+
+…*
+
+5
+
+L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes.
 
 2.15 Hygiénistes dentaires
 Art. 45
 Activité
-1 Les hygiénistes dentaires sont habilités à
-
+1
+Les hygiénistes dentaires sont habilités à
 a
 
-poser un diagnostic d'hygiène dentaire, pour autant que l'opération ne nécessite pas de
-connaissances spécialisées en médecine dentaire;
-
+poser un diagnostic d'hygiène dentaire, pour autant que l'opération ne
+nécessite pas de connaissances spécialisées en médecine dentaire;
 b
-
 effectuer des nettoyages et des détartrages des dents;
-
 c
-
-donner des conseils et des instructions aux patients et aux patientes concernant l'hygiène
-buccale et la prophylaxie;
-
+donner des conseils et des instructions aux patients et aux patientes
+concernant l'hygiène buccale et la prophylaxie;
 d
-
 prendre des mesures prophylactiques générales;
-
 e
-
-fournir d'autres prestations relevant de l'hygiène dentaire sur prescription d'un médecin-dentiste,
-pour autant que le traitement ne nécessite pas de connaissances spécialisées en médecine
-dentaire;
-
-f
-
-... [Abrogée le 26. 10. 2005]
-
-2 Ils ne sont pas autorisés à traiter des patients et des patientes à risque sur le plan médical, ni à pratiquer
-
-des anesthésies locales ou régionales ou des anesthésies de surface.
+fournir d'autres prestations relevant de l'hygiène dentaire sur prescription
+d'un médecin-dentiste, pour autant que le traitement ne nécessite pas de
+connaissances spécialisées en médecine dentaire;
+f* …
+2
+Ils ne sont pas autorisés à traiter des patients et des patientes à risque sur le
+plan médical, ni à pratiquer des anesthésies locales ou régionales ou des
+anesthésies de surface.
 Art. 46
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu en vertu des
+1
+L’autorisation d’exercer est accordée aux personnes titulaires d’un diplôme
+d’hygiéniste dentaire ES ou d’un diplôme reconnu en vertu de l’accord
+intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin
+d’études. *
+2
 
-dispositions de l'accord intercantonal du 18 février 1993 sur la reconnaissance des diplômes de fin
-d'études.
-2 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins deux ans après l'obtention du diplôme. L'OMC peut
+reconnaître au maximum une année de pratique dans une activité équivalente
+à l'étranger.
 
-surveillance d'un professionnel ou d'une professionnelle pendant au moins deux ans après l'obtention du
-diplôme. L'OMC peut reconnaître au maximum une année de pratique dans une activité équivalente à
-l'étranger.
+811.111
+
+18
+
 2.16 Naturopathes
-Art. 47 [Teneur du 26. 10. 2005]
+Art. 47
 Activité
-Les naturopathes sont habilités à prendre des mesures prophylactiques, à diagnostiquer et à traiter les
-maladies, les blessures et autres troubles de la santé en appliquant les thérapies suivantes:
+1
+Les naturopathes sont habilités à prendre des mesures prophylactiques, à
+diagnostiquer et à traiter les maladies, les blessures et autres troubles de la
+santé en appliquant les thérapies suivantes:
 a
-
-phytothérapie,
-
 b
-
-techniques thérapeutiques faisant appel à la lumière, à l’eau, à l’air, à la terre, à la chaleur, au
-froid, au mouvement et au repos,
-
-c
-
-homéopathie, au moyen de médicaments à basse dilution,
-
+c*
 d
-
-thérapies manuelles, à l’exclusion des manipulations avec impulsion,
-
 e
 
+phytothérapie,
+techniques thérapeutiques faisant appel à la lumière, à l’eau, à l’air, à la
+terre, à la chaleur, au froid, au mouvement et au repos,
+homéopathie, au moyen de médicaments à basse dilution,
+thérapies manuelles, à l’exclusion des manipulations avec impulsion,
 techniques dérivatives.
 
 Art. 48
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
-2 Le requérant ou la requérante doit en principe avoir achevé une formation d'une durée minimale de trois
+1
+L'autorisation d'exercer est accordée aux personnes ayant achevé une
+formation reconnue par l'OMC.
+2
 
-ans garantissant l'acquisition de connaissances suffisantes dans les domaines suivants:
+Le requérant ou la requérante doit en principe avoir achevé une formation
+d'une durée minimale de trois ans garantissant l'acquisition de connaissances
+suffisantes dans les domaines suivants:
 a
 
-connaissances de base en anatomie, physiologie, pathologie, hygiène, psychosomatique, plantes
-médicinales, système et législation sanitaires,
-
+connaissances de base en anatomie, physiologie, pathologie, hygiène,
+psychosomatique, plantes médicinales, système et législation sanitaires,
 b
-
 anamnèse, entretiens avec les malades,
-
 c
-
-méthodes d'examen cliniques et dépistage des maladies contagieuses avec diagnostic
-différentiel, conformément à la législation sur les épidémies,
-
+méthodes d'examen cliniques et dépistage des maladies contagieuses
+avec diagnostic différentiel, conformément à la législation sur les
+épidémies,
 d
-
 techniques thérapeutiques énumérées à l'article 47, alinéa 1.
+3
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins six mois après avoir achevé sa formation.
+4
 
-3 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
+La Commission spécialisée pour les médecines douces édicte des directives
+sur l'évaluation de la formation à l'intention de la SAP.
+5
 
-surveillance d'un professionnel ou d'une professionnelle pendant au moins six mois après avoir achevé sa
-formation.
-4 La Commission spécialisée pour les médecines douces édicte des directives sur l'évaluation de la
+L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes.
 
-formation à l'intention de la SAP.
-5 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au moins équivalentes.
+19
+
+811.111
 
 2.17 Homéopathes
-Art. 49 [Teneur du 26. 10. 2005]
+Art. 49
 Activité
-Les homéopathes sont habilités à prendre des mesures prophylactiques, à diagnostiquer et à traiter les
-maladies, les blessures et autres troubles de la santé selon la doctrine homéopathique.
+1
+Les homéopathes sont habilités à prendre des mesures prophylactiques, à
+diagnostiquer et à traiter les maladies, les blessures et autres troubles de la
+santé selon la doctrine homéopathique. *
 Art. 50
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme reconnu par l'OMC.
-2 Le requérant ou la requérante doit en principe avoir achevé une formation d'une durée minimale de trois
+1
+L'autorisation d'exercer est accordée aux personnes titulaires d'un diplôme
+reconnu par l'OMC.
+2
 
-ans garantissant l'acquisition de connaissances suffisantes dans les domaines suivants:
+Le requérant ou la requérante doit en principe avoir achevé une formation
+d'une durée minimale de trois ans garantissant l'acquisition de connaissances
+suffisantes dans les domaines suivants:
 a
 
-connaissances de base en anatomie, physiologie, pathologie, hygiène et psychosomatique,
-système et législation sanitaires,
-
+connaissances de base en anatomie, physiologie, pathologie, hygiène et
+psychosomatique, système et législation sanitaires,
 b
+anamnèse, symptomatologie, hiérarchisation et répertorisation selon les
+règles de l'homéopathie.
+3
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins six mois après avoir achevé sa formation.
+4
 
-anamnèse, symptomatologie, hiérarchisation et répertorisation selon les règles de l'homéopathie.
+La Commission spécialisée pour les médecines douces édicte des directives
+sur l'évaluation de la formation à l'intention de la SAP.
+5
 
-3 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
-
-surveillance d'un professionnel ou d'une professionnelle pendant au moins six mois après avoir achevé sa
-formation.
-4 La Commission spécialisée pour les médecines douces édicte des directives sur l'évaluation de la
-
-formation à l'intention de la SAP.
-5 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au moins équivalentes.
+L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes.
 
 2.18 Acupuncteurs et acupunctrices
 Art. 51
 Activité
-Les acupuncteurs et les acupunctrices sont habilités à prendre des mesures prophylactiques, à
-diagnostiquer et à traiter les maladies, les blessures et autres troubles de la santé par l'implantation
-d'aiguilles d'acupuncture.
+1
+Les acupuncteurs et les acupunctrices sont habilités à prendre des mesures
+prophylactiques, à diagnostiquer et à traiter les maladies, les blessures et
+autres troubles de la santé par l'implantation d'aiguilles d'acupuncture.
 Art. 52
-
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
-2 Le requérant ou la requérante doit en principe avoir achevé une formation d'une durée minimale de trois
+1
+L'autorisation d'exercer est accordée aux personnes ayant achevé une
+formation reconnue par l'OMC.
 
-ans garantissant l'acquisition de connaissances suffisantes dans les domaines suivants:
+811.111
+
+20
+
+2
+
+Le requérant ou la requérante doit en principe avoir achevé une formation
+d'une durée minimale de trois ans garantissant l'acquisition de connaissances
+suffisantes dans les domaines suivants:
 a
 
-connaissances de base en anatomie, physiologie, pathologie, hygiène et psychosomatique,
-système et législation sanitaires,
-
+connaissances de base en anatomie, physiologie, pathologie, hygiène et
+psychosomatique, système et législation sanitaires,
 b
+anamnèse, diagnostic, système des méridiens, théorie des éléments,
+localisation des points d'acupuncture et pose des aiguilles selon les règles
+de l'acupuncture.
+3
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins six mois après avoir achevé sa formation.
+4
 
-anamnèse, diagnostic, système des méridiens, théorie des éléments, localisation des points
-d'acupuncture et pose des aiguilles selon les règles de l'acupuncture.
+La Commission spécialisée pour les médecines douces édicte des directives
+sur l'évaluation de la formation à l'intention de la SAP.
+5
 
-3 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
-
-surveillance d'un professionnel ou d'une professionnelle pendant au moins six mois après avoir achevé sa
-formation.
-4 La Commission spécialisée pour les médecines douces édicte des directives sur l'évaluation de la
-
-formation à l'intention de la SAP.
-5 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au moins équivalentes.
+L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes.
 
 2.19 Thérapeutes MTC
 Art. 53
 Activité
+1
 Les thérapeutes MTC sont habilités à
 a
-
-prendre des mesures prophylactiques, diagnostiquer et traiter les maladies, les blessures et
-autres troubles de la santé selon les règles de la MTC;
-
 b
+c*
 
-exercer l'acupuncture, pour autant qu'ils aient acquis les connaissances et les compétences
-requises lors de leur formation;
-
-c
-
-... [Abrogée le 26. 10. 2005]
+prendre des mesures prophylactiques, diagnostiquer et traiter les
+maladies, les blessures et autres troubles de la santé selon les règles de
+la MTC;
+exercer l'acupuncture, pour autant qu'ils aient acquis les connaissances et
+les compétences requises lors de leur formation;
+…
 
 Art. 54
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
-2 Le requérant ou la requérante doit en principe avoir achevé une formation d'une durée minimale de trois
+1
+L'autorisation d'exercer est accordée aux personnes ayant achevé une
+formation reconnue par l'OMC.
+2
 
-ans garantissant l'acquisition de connaissances suffisantes dans les domaines suivants:
+Le requérant ou la requérante doit en principe avoir achevé une formation
+d'une durée minimale de trois ans garantissant l'acquisition de connaissances
+suffisantes dans les domaines suivants:
 a
 
-connaissances de base en anatomie, physiologie, pathologie, hygiène, psychosomatique et
-plantes médicinales, système et législation sanitaires,
+connaissances de base en anatomie, physiologie, pathologie, hygiène,
+psychosomatique et plantes médicinales, système et législation
+sanitaires,
+
+21
+
+811.111
 
 b
 
-anamnèse, diagnostic, système des méridiens, théorie des éléments et techniques
-thérapeutiques selon les règles de la MTC.
+anamnèse, diagnostic, système des méridiens, théorie des éléments et
+techniques thérapeutiques selon les règles de la MTC.
+3
+La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé
+sa profession sous la surveillance d'un professionnel ou d'une professionnelle
+pendant au moins six mois après avoir achevé sa formation.
+4
 
-3 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
+La Commission spécialisée pour les médecines douces édicte des directives
+sur l'évaluation de la formation à l'intention de la SAP.
+5
 
-surveillance d'un professionnel ou d'une professionnelle pendant au moins six mois après avoir achevé sa
-formation.
-4 La Commission spécialisée pour les médecines douces édicte des directives sur l'évaluation de la
-
-formation à l'intention de la SAP.
-5 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au moins équivalentes.
+L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au
+moins équivalentes.
 
 2.20 Ostéopathes
 Art. 55
 Activité
-1 Les ostéopathes sont habilités à prendre des mesures prophylactiques, à diagnostiquer et à traiter les
-
-troubles fonctionnels qui se répercutent sur le corps au niveau structurel selon les règles de l'ostéopathie.
-Ils sont notamment autorisés à
+1
+Les ostéopathes sont habilités à prendre des mesures prophylactiques, à
+diagnostiquer et à traiter les troubles fonctionnels qui se répercutent sur le
+corps au niveau structurel selon les règles de l'ostéopathie. Ils sont notamment
+autorisés à
 a
+b
 
 poser un diagnostic ostéopathique;
-
-b
-
-traiter les restrictions de l'appareil musculo-squelettique et viscéral par voie manipulatoire sur les
-articulations, les vaisseaux et les organes.
-
-2 Ils ne sont pas autorisés à procéder à des manipulations avec impulsion.
-
+traiter les restrictions de l'appareil musculo-squelettique et viscéral par
+voie manipulatoire sur les articulations, les vaisseaux et les organes.
+2
+Ils ne sont pas autorisés à procéder à des manipulations avec impulsion.
 Art. 56
 Conditions d'octroi de l'autorisation
-1 L'autorisation d'exercer est accordée aux personnes ayant achevé une formation reconnue par l'OMC.
-2 Le requérant ou la requérante doit en principe avoir achevé une formation d'une durée minimale de cinq
+1
+L’autorisation d’exercer est accordée aux personnes titulaires d’un diplôme
+intercantonal au sens de l’article 2 du règlement de la Conférence suisse des
+directrices et directeurs cantonaux de la santé (CDS) du 23 novembre 2006
+concernant l’examen intercantonal pour ostéopathes en Suisse 1). *
 
-ans garantissant l'acquisition de connaissances suffisantes dans les domaines suivants:
-a
+1)
 
-anatomie, biologie, physiologie, pathologie et hygiène, système et législation sanitaires,
+RSB 439.182.6
 
-b
+811.111
 
-anamnèse, diagnostic, manipulations selon les règles de l'ostéopathie.
+22
 
-3 La personne qui souhaite obtenir une autorisation doit justifier qu'elle a exercé sa profession sous la
-
-surveillance et la responsabilité d'un professionnel ou d'une professionnelle pendant au moins un an après
-avoir achevé sa formation.
-4 La Commission spécialisée pour les médecines douces édicte des directives sur l'évaluation de la
-
-formation à l'intention de la SAP.
-5 L'OMC peut reconnaître d'autres formations, pour autant qu'elles soient au moins équivalentes.
-
-3. Approvisionnement en produits thérapeutiques [Teneur du 26. 10. 2005]
+3 Approvisionnement en produits thérapeutiques *
 3.1 Pharmacies et drogueries
 3.1.1 Définitions
 Art. 57
-1 Sont considérées comme pharmacies toutes les installations servant au commerce des médicaments
-
-pour l'approvisionnement direct, conforme aux règles de la profession, de la population, des
-professionnels de la santé ou des hôpitaux et autres établissements du secteur sanitaire. Il existe trois
-catégories de pharmacies:
+1
+Sont considérées comme pharmacies toutes les installations servant au
+commerce des médicaments pour l'approvisionnement direct, conforme aux
+règles de la profession, de la population, des professionnels de la santé ou des
+hôpitaux et autres établissements du secteur sanitaire. Il existe trois catégories
+de pharmacies:
 a
 
-les pharmacies publiques, accessibles au public, également lors du service des urgences;
-
+les pharmacies publiques, accessibles au public, également lors du
+service des urgences;
 b
-
 les pharmacies d'hôpitaux, qui ne sont pas accessibles au public;
-
 c
-
-les pharmacies privées au sens de l'article 32 LSP, qui ne sont pas accessibles au public.
-
-2 Sont considérées comme drogueries toutes les installations placées sous la responsabilité d'un ou d'une
-
-droguiste servant au commerce de détail des médicaments classés dans les catégories de remise D et E.
-[Teneur du 26. 10. 2005]
+les pharmacies privées au sens de l'article 32 LSP, qui ne sont pas
+accessibles au public.
+2
+Sont considérées comme drogueries toutes les installations placées sous la
+responsabilité d'un ou d'une droguiste servant au commerce de détail des
+médicaments classés dans les catégories de remise D et E. *
 
 3.1.2 Tâches
 Art. 58
 Pharmacies publiques
-1 Les pharmacies publiques doivent disposer des produits thérapeutiques courants et notamment des
+1
+Les pharmacies publiques doivent disposer des produits thérapeutiques
+courants et notamment des produits thérapeutiques nécessaires en cas
+d’urgence. *
+2
 
-produits thérapeutiques nécessaires en cas d’urgence. [Teneur du 26. 10. 2005]
-2 Elles sont en particulier autorisées [Alinéa 2 selon teneur du 26. 10. 2005]
+Elles sont en particulier autorisées
 
-a
+a*
+b*
+c*
+d*
 
-à conserver des médicaments en réserve et à les remettre aux patients et patientes ou aux
-personnes habilitées à les utiliser,
+à conserver des médicaments en réserve et à les remettre aux patients et
+patientes ou aux personnes habilitées à les utiliser,
+…
+à fabriquer des médicaments d'après une formule magistrale avec
+l'autorisation de l'OPHC et à les remettre,
+à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des
+médicaments d'après une formule officinale et à les remettre à leurs
+clients et clientes,
 
-b
+23
 
-... [Abrogée le 26. 10. 2005]
+811.111
 
-c
+e*
 
-à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'OPHC et à
-les remettre,
+à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des
+médicaments classés dans les listes de substances C, D et E selon une
+formule propre à l'établissement et à les remettre à leurs clients et
+clientes.
+3
+Les médicaments fabriqués conformément à l'alinéa 2, lettre e doivent être
+annoncés à l'OPHC avec l'indication de leur désignation, de leur composition et
+de leur étiquetage. *
+4
 
-d
-
-à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des médicaments d'après une
-formule officinale et à les remettre à leurs clients et clientes,
-
-e
-
-à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des médicaments classés dans les
-listes de substances C, D et E selon une formule propre à l'établissement et à les remettre à
-leurs clients et clientes.
-
-3 Les médicaments fabriqués conformément à l'alinéa 2, lettre e doivent être annoncés à l'OPHC avec
-
-l'indication de leur désignation, de leur composition et de leur étiquetage. [Teneur du 26. 10. 2005]
-4 Elles peuvent être autorisées à ou chargées de fournir des prestations de prévention sanitaire par
-
-l'OPHC et l'OMC. [Ancien alinéa 3]
+Elles peuvent être autorisées à ou chargées de fournir des prestations de
+prévention sanitaire par l'OPHC et l'OMC.
 Art. 59
 Pharmacies d'hôpitaux
-1 Les pharmacies d'hôpitaux servent à l'approvisionnement pharmaceutique des hôpitaux.
-2 Elles sont notamment autorisées [Alinéa 2 selon teneur du 26. 10. 2005]
+1
+Les pharmacies d'hôpitaux servent à l'approvisionnement pharmaceutique
+des hôpitaux.
+2
 
-a
+Elles sont notamment autorisées
 
-à conserver des médicaments en réserve et à les remettre aux patients et patientes de
+a*
+
+à conserver des médicaments en réserve et à les remettre aux patients et
+patientes de l'établissement,
+b * à fabriquer des médicaments d'après une formule magistrale avec
+l'autorisation de l'OPHC et à les remettre aux patients et patientes de
 l'établissement,
-
-b
-
-à fabriquer des médicaments d'après une formule magistrale avec l'autorisation de l'OPHC et à
-les remettre aux patients et patientes de l'établissement,
-
-c
-
-à fabriquer en petite quantité des médicaments d'après une formule officinale avec l'autorisation
-de l'OPHC et à les remettre aux patients et patientes de l'établissement,
-
-d
-
-à fabriquer en petite quantité des médicaments selon une formule propre à l'établissement avec
-l'autorisation de l'OPHC et à les remettre aux patients et patientes de l'établissement.
-
-3 Les médicaments fabriqués conformément à l'alinéa 2, lettre d doivent être annoncés à l'OPHC avec
-
-l'indication de leur désignation, de leur composition et de leur étiquetage. [Introduit le 26. 10. 2005]
+c * à fabriquer en petite quantité des médicaments d'après une formule
+officinale avec l'autorisation de l'OPHC et à les remettre aux patients et
+patientes de l'établissement,
+d * à fabriquer en petite quantité des médicaments selon une formule propre
+à l'établissement avec l'autorisation de l'OPHC et à les remettre aux
+patients et patientes de l'établissement.
+3
+Les médicaments fabriqués conformément à l'alinéa 2, lettre d doivent être
+annoncés à l'OPHC avec l'indication de leur désignation, de leur composition et
+de leur étiquetage. *
 Art. 60
 Pharmacies privées
-Les pharmacies privées permettent à la personne titulaire de l'autorisation selon l'article 32 LSP [RSB
-811.01] d'assurer l'approvisionnement pharmaceutique de ses patients et patientes.
+1
+Les pharmacies privées permettent à la personne titulaire de l'autorisation
+selon l'article 32 LSP1) d'assurer l'approvisionnement pharmaceutique de ses
+patients et patientes.
+
+1)
+
+RSB 811.01
+
+811.111
+
+24
 
 Art. 61
 Drogueries
-1 Les drogueries sont notamment autorisées [Alinéa 1 selon teneur du 26. 10. 2005]
+1
+Les drogueries sont notamment autorisées
+a*
 
-a
-
-à conserver en réserve des médicaments figurant dans les catégories de remise D et E et à les
-remettre au public,
-
-b
-
-à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des médicaments d'après une
-formule officinale et à les remettre à leurs clients et clientes,
-
-c
-
-à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des médicaments classés dans les
-listes de substances D et E selon une formule propre à l'établissement et à les remettre à leurs
+à conserver en réserve des médicaments figurant dans les catégories de
+remise D et E et à les remettre au public,
+b * à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des
+médicaments d'après une formule officinale et à les remettre à leurs
 clients et clientes,
+c * à fabriquer en petite quantité, avec l'autorisation de l'OPHC, des
+médicaments classés dans les listes de substances D et E selon une
+formule propre à l'établissement et à les remettre à leurs clients et
+clientes,
+d* …
+2
+Les médicaments fabriqués conformément à l'alinéa 1, lettre c doivent être
+annoncés à l'OPHC avec l'indication de leur désignation, de leur composition et
+de leur étiquetage. *
 
-d
-
-... [Abrogée le 26. 10. 2005]
-
-2 Les médicaments fabriqués conformément à l'alinéa 1, lettre c doivent être annoncés à l'OPHC avec
-
-l'indication de leur désignation, de leur composition et de leur étiquetage. [Introduit le 26. 10. 2005]
-3.1.3 ... [Abrogé le 26. 10. 2005]
+3.1.3 … *
 Art. 62
-... [Abrogé le 26. 10. 2005]
+
+…
+
 3.1.4 Locaux et installations
 Art. 63
-Pharmacies publiques, pharmacies d'hôpitaux et drogueries [Teneur du 26. 10. 2005]
-1 Les locaux et les installations des pharmacies publiques, des pharmacies d'hôpitaux et des drogueries
+Pharmacies publiques, pharmacies d'hôpitaux et drogueries *
+1
+Les locaux et les installations des pharmacies publiques, des pharmacies
+d'hôpitaux et des drogueries doivent être conçus de telle manière que
+l'acquisition, la fabrication, le contrôle, le stockage et la remise des
+médicaments et des autres produits en réserve puissent se dérouler
+correctement. *
+2
 
-doivent être conçus de telle manière que l'acquisition, la fabrication, le contrôle, le stockage et la remise
-des médicaments et des autres produits en réserve puissent se dérouler correctement. [Teneur du 26. 10.
-2005]
-2 ... [Abrogé le 26. 10. 2005]
-3 La pharmacie publique doit être directement accessible au public, également lors du service des
+…*
 
-urgences.
-4 Tous les locaux de la pharmacie et de la droguerie doivent être séparés nettement des locaux n'ayant
+3
 
-rien à voir avec elles. Ils doivent être conçus de telle sorte que la personne responsable puisse s'acquitter
-directement et librement de son obligation de surveillance. Si une pharmacie et une droguerie sont
-exploitées sous le même toit, les deux domaines doivent être clairement séparés.
-5 Les médicaments classés dans les catégories de remise A à D doivent être placés hors de la portée du
+La pharmacie publique doit être directement accessible au public, également
+lors du service des urgences.
+4
 
-public. [Teneur du 26. 10. 2005]
+Tous les locaux de la pharmacie et de la droguerie doivent être séparés
+nettement des locaux n'ayant rien à voir avec elles. Ils doivent être conçus de
+telle sorte que la personne responsable puisse s'acquitter directement et
+librement de son obligation de surveillance. Si une pharmacie et une droguerie
+sont exploitées sous le même toit, les deux domaines doivent être clairement
+séparés.
+
+25
+
+811.111
+
+5
+
+Les médicaments classés dans les catégories de remise A à D doivent être
+placés hors de la portée du public. *
 Art. 64
 Pharmacies privées
-Les pharmacies privées doivent disposer des installations suivantes: [Teneur du 26. 10. 2005]
-a
-
-locaux et armoires adéquats pour conserver les médicaments auxquels les personnes non
-autorisées n'ont pas accès;
-
-b
-
-réfrigérateur pour les médicaments qui doivent être conservés à basse température;
-
+1
+Les pharmacies privées doivent disposer des installations suivantes:
+a*
+b*
 c
 
-possibilités de stockage séparées, pouvant être fermées à clé, pour conserver les stupéfiants et
-les médicaments analogues.
+locaux et armoires adéquats pour conserver les médicaments auxquels
+les personnes non autorisées n'ont pas accès;
+réfrigérateur pour les médicaments qui doivent être conservés à basse
+température;
+possibilités de stockage séparées, pouvant être fermées à clé, pour
+conserver les stupéfiants et les médicaments analogues.
 
 3.1.5 Inspections
 Art. 65
-1 Avant de délivrer l'autorisation d'exploiter, l'OPHC conduit une inspection pour vérifier si les conditions
+1
+Avant de délivrer l'autorisation d'exploiter, l'OPHC conduit une inspection pour
+vérifier si les conditions d'octroi sont réunies. Les inspections sont répétées
+périodiquement (inspections ordinaires).
+2
 
-d'octroi sont réunies. Les inspections sont répétées périodiquement (inspections ordinaires).
-2 Des inspections extraordinaires peuvent être effectuées en cas de vente du commerce ou de
+Des inspections extraordinaires peuvent être effectuées en cas de vente du
+commerce ou de changement de direction et en cas de faits contraires à la
+présente ordonnance ou de soupçon. Ces inspections peuvent intervenir en
+tout temps et aussi souvent que nécessaire.
+3
 
-changement de direction et en cas de faits contraires à la présente ordonnance ou de soupçon. Ces
-inspections peuvent intervenir en tout temps et aussi souvent que nécessaire.
-3 L'OPHC peut charger d'autres personnes d'effectuer ces inspections. Ces personnes sont nommées par
+L'OPHC peut charger d'autres personnes d'effectuer ces inspections. Ces
+personnes sont nommées par le Conseil-exécutif sur proposition de la SAP;
+elles doivent être titulaires du diplôme fédéral de pharmacie, de droguerie ou
+de médecine. Le Conseil-exécutif fixe le montant des indemnités qui leur sont
+versées. *
+4
 
-le Conseil-exécutif sur proposition de la SAP; elles doivent être titulaires du diplôme fédéral de pharmacie,
-de droguerie ou de médecine [Teneur du 26. 10. 2005] . Le Conseil-exécutif fixe le montant des indemnités
-qui leur sont versées.
-4 L'OPHC peut prélever gratuitement, dans le cadre de la surveillance du marché, les échantillons
+L'OPHC peut prélever gratuitement, dans le cadre de la surveillance du
+marché, les échantillons nécessaires pour contrôler la sécurité des produits
+thérapeutiques, exiger les renseignements et les documents indispensables et
+demander tout autre soutien. *
+5
 
-nécessaires pour contrôler la sécurité des produits thérapeutiques, exiger les renseignements et les
-documents indispensables et demander tout autre soutien. [Teneur du 26. 10. 2005]
-5 L'OPHC édicte des directives assurant l'uniformisation des pratiques d'inspection. [Introduit le 26. 10.
+L'OPHC édicte des directives assurant l'uniformisation des pratiques
+d'inspection. *
 
-2005]
+811.111
+
+26
 
 3.1.6 Exercice personnel ou surveillance
 Art. 66
-1 Les activités suivantes doivent être accomplies en personne ou surveillées par le pharmacien ou la
+1
+Les activités suivantes doivent être accomplies en personne ou surveillées
+par le pharmacien ou la pharmacienne: *
+a*
+b*
 
-pharmacienne: [Teneur du 26. 10. 2005]
-a
+…
+les conseils donnés au public ou aux membres du corps médical sur des
+médicaments,
+c * la remise au public de médicaments des catégories A, B et C.
+d* …
+e* …
+f* …
+2
+La remise de médicaments de la catégorie D peut être effectuée uniquement
+par le ou la droguiste ou sous sa surveillance. *
 
-... [Abrogée le 26. 10. 2005]
-
-b
-
-les conseils donnés au public ou aux membres du corps médical sur des médicaments,
-
-c
-
-la remise au public de médicaments des catégories A, B et C. [Teneur du 26. 10. 2005]
-
-d à ... [Abrogées le 26. 10. 2005]
-f
-2 La remise de médicaments de la catégorie D peut être effectuée uniquement par le ou la droguiste ou
-
-sous sa surveillance. [Teneur du 26. 10. 2005]
 3.1.7 Contrôle
+Art. 67 *
+1
+La personne qui dirige la pharmacie ou la droguerie est responsable de la
+qualité des produits thérapeutiques qui se trouvent dans les locaux de son
+établissement.
+2
 
-Art. 67 [Teneur du 26. 10. 2005]
-1 La personne qui dirige la pharmacie ou la droguerie est responsable de la qualité des produits
+Les défauts constatés sur un produit thérapeutique qui peuvent compromettre
+sa fiabilité doivent être communiqués immédiatement à l’Institut suisse des
+produits thérapeutiques et à l’OPHC.
 
-thérapeutiques qui se trouvent dans les locaux de son établissement.
-2 Les défauts constatés sur un produit thérapeutique qui peuvent compromettre sa fiabilité doivent être
-
-communiqués immédiatement à l’Institut suisse des produits thérapeutiques et à l’OPHC.
 3.1.8 Usage abusif de médicaments
 Art. 68
-1 La personne qui dirige la pharmacie ou la droguerie doit s'opposer à tout usage visiblement abusif de
+1
+La personne qui dirige la pharmacie ou la droguerie doit s'opposer à tout
+usage visiblement abusif de médicaments. *
+2
 
-médicaments.
-2 En cas de soupçon fondé, elle doit refuser de remettre le médicament et prendre contact avec l'auteur
+En cas de soupçon fondé, elle doit refuser de remettre le médicament et
+prendre contact avec l'auteur de l'ordonnance. *
+3
 
-de l'ordonnance.
-3 Les cas graves doivent être immédiatement communiqués à l'Institut suisse des produits thérapeutiques
+Les cas graves doivent être immédiatement communiqués à l'Institut suisse
+des produits thérapeutiques et à l'OPHC.
 
-et à l'OPHC.
-3.1.9 Ordonnances médicales [Teneur du 26. 10. 2005]
+27
+
+811.111
+
+3.1.9 Ordonnances médicales *
 Art. 69
 Vérification
-1 Avant d'exécuter une ordonnance, le pharmacien ou la pharmacienne doit vérifier qu'elle
-
+1
+Avant d'exécuter une ordonnance, le pharmacien ou la pharmacienne doit
+vérifier qu'elle *
 a
 
-a été délivrée par un professionnel ou une professionnelle autorisée et porte son nom et
-l'adresse de son cabinet;
-
+a été délivrée par un professionnel ou une professionnelle autorisée et
+porte son nom et l'adresse de son cabinet;
 b
-
 indique le type et la quantité du médicament à remettre;
-
 c
-
 est un original daté et signé;
-
 d
-
 porte le nom et l'année de naissance du patient ou de la patiente.
+2
+Si le pharmacien ou la pharmacienne constate ou soupçonne des risques
+d'interactions avec d'autres médicaments utilisés par le patient ou la patiente
+ou l'existence d'une erreur de la part de la personne ayant délivré l'ordonnance
+médicale, il ou elle doit prendre contact sans tarder avec l'auteur de
+l'ordonnance avant de l'exécuter. *
+3
 
-2 Si le pharmacien ou la pharmacienne constate ou soupçonne des risques d'interactions avec d'autres
+Le pharmacien ou la pharmacienne est tenue de donner des informations au
+patient ou à la patiente sur l’usage correct des produits thérapeutiques
+prescrits. *
+4
 
-médicaments utilisés par le patient ou la patiente ou l'existence d'une erreur de la part de la personne
-ayant délivré l'ordonnance médicale, il ou elle doit prendre contact sans tarder avec l'auteur de
-l'ordonnance avant de l'exécuter. [Teneur du 26. 10. 2005]
-3 Le pharmacien ou la pharmacienne est tenue de donner des informations au patient ou à la patiente sur
-
-l’usage correct des produits thérapeutiques prescrits. [Teneur du 26. 10. 2005]
-4 Si le pharmacien ou la pharmacienne suppose que l'ordonnance est fausse ou a été falsifiée, il ou elle
-
-doit contacter le professionnel ou la professionnelle de la santé concernée avant de l'exécuter. Si cela
-s'avère impossible, il ou elle dispense la quantité minimale du médicament, en cas de falsification
-présumée [Teneur du 26. 10. 2005] , et informe le professionnel ou la professionnelle concernée a
-posteriori. Les ordonnances dont l'authenticité est mise en doute [Teneur du 26. 10. 2005] ne doivent pas
-être exécutées. Elles doivent être conservées et envoyées à l'OPHC.
-Art. 70 [Teneur du 26. 10. 2005]
+Si le pharmacien ou la pharmacienne suppose que l'ordonnance est fausse
+ou a été falsifiée, il ou elle doit contacter le professionnel ou la professionnelle
+de la santé concernée avant de l'exécuter. Si cela s'avère impossible, il ou elle
+dispense la quantité minimale du médicament, en cas de falsification
+présumée, et informe le professionnel ou la professionnelle concernée a
+posteriori. Les ordonnances dont l'authenticité est mise en doute ne doivent
+pas être exécutées. Elles doivent être conservées et envoyées à l'OPHC. *
+Art. 70 *
 Substitution
-1 Si le pharmacien ou la pharmacienne n'a pas en réserve le médicament prescrit, il ou elle est autorisée
+1
+Si le pharmacien ou la pharmacienne n'a pas en réserve le médicament
+prescrit, il ou elle est autorisée dans les cas urgents, notamment en cas
+d'impossibilité de joindre la personne ayant délivré l'ordonnance médicale, à
+remettre un produit analogue. Il ou elle doit en informer au plus vite l'auteur de
+l'ordonnance.
+2
 
-dans les cas urgents, notamment en cas d'impossibilité de joindre la personne ayant délivré l'ordonnance
-médicale, à remettre un produit analogue. Il ou elle doit en informer au plus vite l'auteur de l'ordonnance.
-2 Le droit de substitution du pharmacien ou de la pharmacienne en vertu de l'article 52a de la loi fédérale
+Le droit de substitution du pharmacien ou de la pharmacienne en vertu de
+l'article 52a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie
+(LAMal)1) est réservé.
 
-du 18 mars 1994 sur l'assurance-maladie (LAMal) [RS 832.10] est réservé.
-Art. 71 [Teneur du 26. 10. 2005]
+1)
+
+RS 832.10
+
+811.111
+
+28
+
+Art. 71 *
 Réutilisation
-1 Une ordonnance médicale est en principe valable trois mois à compter de la date à laquelle elle a été
+1
+Une ordonnance médicale est en principe valable trois mois à compter de la
+date à laquelle elle a été établie.
+2
 
-établie.
-2 Une ordonnance qui est qualifiée d'ordonnance à durée indéterminée est valable un an.
-3 La personne établissant l'ordonnance peut fixer une autre durée de validité ou exclure le renouvellement
+Une ordonnance qui est qualifiée d'ordonnance à durée indéterminée est
+valable un an.
+3
 
-du médicament.
-Art. 72 [Teneur du 26. 10. 2005]
+La personne établissant l'ordonnance peut fixer une autre durée de validité ou
+exclure le renouvellement du médicament.
+Art. 72
 Identification
-Chaque remise de médicament doit être indiquée sur l'ordonnance par un tampon de la pharmacie, la
-date, ainsi que la quantité délivrée, et l’ordonnance doit être visée par le pharmacien ou la pharmacienne.
+1
+Chaque remise de médicament doit être indiquée sur l'ordonnance par un
+tampon de la pharmacie, la date, ainsi que la quantité délivrée, et l’ordonnance
+doit être visée par le pharmacien ou la pharmacienne. *
 Art. 73
-Notes [Teneur du 26. 10. 2005]
-1 Le pharmacien ou la pharmacienne est tenue de consigner de façon claire et suivie toute remise
-
+Notes *
+1
+Le pharmacien ou la pharmacienne est tenue de consigner de façon claire et
+suivie toute remise
 a
+b*
+c*
 
 de stupéfiants,
-
+de médicaments fabriqués selon une formule magistrale,
+de médicaments délivrés autrement que dans leur emballage d'origine
+(sine confectione),
+d * d'autres produits thérapeutiques spécifiés par l'OPHC particulièrement
+susceptibles d'être utilisés à des fins abusives ou qui nécessitent, pour
+des raisons différentes, d'être traités avec une grande prudence.
+2
+Ces notes doivent indiquer
+a*
 b
-
-de médicaments fabriqués selon une formule magistrale, [Teneur du 26. 10. 2005]
-
-c
-
-de médicaments délivrés autrement que dans leur emballage d'origine (sine confectione),
-
-d
-
-d'autres produits thérapeutiques spécifiés par l'OPHC particulièrement susceptibles d'être utilisés
-à des fins abusives ou qui nécessitent, pour des raisons différentes, d'être traités avec une
-grande prudence. [Teneur du 26. 10. 2005]
-
-2 Ces notes doivent indiquer
-
-a
 
 le nom du patient ou de la patiente et de l'auteur de l'ordonnance,
-
-b
-
-le type et la quantité du médicament remis (la composition exacte et complète dans le cas de l'al.
-1, lit. b),
-
+le type et la quantité du médicament remis (la composition exacte et
+complète dans le cas de l'al. 1, lit. b),
 c
-
 la date de la remise et, le cas échéant, le numéro d'identification,
-
 d
-
 le mode d'emploi prescrit par l'auteur de l'ordonnance.
+3
+Ces notes peuvent être classées chronologiquement ou par patient ou par
+patiente. Elles doivent être conservées dix ans au moins.
+4
 
-3 Ces notes peuvent être classées chronologiquement ou par patient ou par patiente. Elles doivent être
+La remise de stupéfiants doit en outre être consignée selon les dispositions
+cantonales particulières en vigueur.
 
-conservées dix ans au moins.
-4 La remise de stupéfiants doit en outre être consignée selon les dispositions cantonales particulières en
+29
 
-vigueur.
+811.111
+
 Art. 74
-Identification des médicaments prescrits sur ordonnance [Teneur du 26. 10. 2005]
-1 Les médicaments doivent être caractérisés de manière à pouvoir être identifiés. Les médicaments
+Identification des médicaments prescrits sur ordonnance *
+1
+Les médicaments doivent être caractérisés de manière à pouvoir être
+identifiés. Les médicaments autorisés doivent en principe être remis dans leur
+emballage d'origine avec une notice d'information destinée aux patients et
+patientes, à moins que la personne ayant délivré l'ordonnance ne mentionne
+«sans emballage» ou «sans notice». *
+2
 
-autorisés doivent en principe être remis dans leur emballage d'origine avec une notice d'information
-destinée aux patients et patientes, à moins que la personne ayant délivré l'ordonnance ne mentionne
-«sans emballage» ou «sans notice». [Teneur du 26. 10. 2005]
-2 Une étiquette doit être apposée sur les médicaments ne contenant pas de notice d'information ou pour
+Une étiquette doit être apposée sur les médicaments ne contenant pas de
+notice d'information ou pour lesquels la personne ayant délivré l'ordonnance
+indique un mode d'emploi particulier. *
+3
 
-lesquels la personne ayant délivré l'ordonnance indique un mode d'emploi particulier. [Teneur du 26. 10.
-2005]
-3 ... [Abrogé le 26. 10. 2005]
+…*
 
 3.2 Autres professionnels de la santé
-3.2.1 ... [Abrogé le 26. 10. 2005]
-Art. 75 [Teneur du 26. 10. 2005]
-Prescription, remise et utilisation de produits thérapeutiques [Teneur du 26. 10. 2005]
-1 La prescription, la remise et l'utilisation de produits thérapeutiques sont régies par les articles 23 à 26 et
+3.2.1 … *
+Art. 75 *
+Prescription, remise et utilisation de produits thérapeutiques *
+1
+La prescription, la remise et l'utilisation de produits thérapeutiques sont régies
+par les articles 23 à 26 et l'article 48 LPTh 1), les articles 23 à 27b OMéd2), ainsi
+que les articles 16 à 20 de l'ordonnance du 17 octobre 2001 sur les dispositifs
+médicaux (ODim)3).
+2
 
-l'article 48 LPTh [RS 812.21], les articles 23 à 27b OMéd [RS 812.212.21], ainsi que les articles 16 à 20 de
-l'ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim) [RS 812.213].
-2 Sont autorisés à utiliser des médicaments non soumis à ordonnance et soumis à ordonnance (art. 27a,
-
-al. 1 et 2 OMéd) les professionnels de la santé suivants:
+Sont autorisés à utiliser des médicaments non soumis à ordonnance et
+soumis à ordonnance (art. 27a, al. 1 et 2 OMéd) les professionnels de la santé
+suivants:
 a
-
-médecins,
-
 b
-
-médecins-dentistes,
-
 c
-
-chiropraticiens et chiropraticiennes,
-
 d
-
-hommes sages-femmes et sages-femmes,
-
 e
-
-hygiénistes dentaires,
-
 f
 
+médecins,
+médecins-dentistes,
+chiropraticiens et chiropraticiennes,
+hommes sages-femmes et sages-femmes,
+hygiénistes dentaires,
 ambulanciers et ambulancières.
+3
+L'OPHC précise les médicaments soumis à ordonnance que les personnes
+visées à l'alinéa 2, lettres c à f peuvent utiliser (art. 27a, al. 3 OMéd).
 
-3 L'OPHC précise les médicaments soumis à ordonnance que les personnes visées à l'alinéa 2, lettres c à
+1)
+2)
+3)
 
-f peuvent utiliser (art. 27a, al. 3 OMéd).
-4 Sont autorisés à utiliser des médicaments non soumis à ordonnance habituellement employés dans le
+RS 812.21
+RS 812.212.21
+RS 812.213
 
-cadre de leur activité les professionnels de la santé suivants:
+811.111
+
+30
+
+4
+
+Sont autorisés à utiliser des médicaments non soumis à ordonnance
+habituellement employés dans le cadre de leur activité les professionnels de la
+santé suivants:
 a
-
-infirmiers et infirmières diplômés,
-
 b
-
-pédicures-podologues,
-
 c
-
-naturopathes,
-
 d
-
-homéopathes,
-
 e
 
+infirmiers et infirmières diplômés,
+pédicures-podologues,
+naturopathes,
+homéopathes,
 thérapeutes MTC.
+5
+Les personnes autorisées à tenir une pharmacie privée au sens de l'article 32
+LSP1) doivent signaler à leurs patients et patientes que les médicaments
+peuvent leur être remis par leur pharmacie privée ou par une pharmacie
+publique de leur choix.
 
-5 Les personnes autorisées à tenir une pharmacie privée au sens de l'article 32 LSP [RSB 811.01] doivent
+3.2.2 … *
+Art. 76 *
 
-signaler à leurs patients et patientes que les médicaments peuvent leur être remis par leur pharmacie
-privée ou par une pharmacie publique de leur choix.
-3.2.2 ... [Abrogé le 26. 10. 2005]
-Art. 76 à 84
-... [Abrogés le 26. 10. 2005]
-4. Emoluments, surveillance et voies de droit
+…
+
+Art. 77 *
+
+…
+
+Art. 78 *
+
+…
+
+Art. 79 *
+
+…
+
+Art. 80 *
+
+…
+
+Art. 81 *
+
+…
+
+Art. 82 *
+
+…
+
+Art. 83 *
+
+…
+
+Art. 84 *
+
+…
+
+1)
+
+RSB 811.01
+
+31
+
+811.111
+
+4 Emoluments, surveillance et voies de droit
 Art. 85
 Emoluments
-Des émoluments sont perçus pour l'établissement des autorisations ainsi que pour les examens, les
-inspections et les mesures de contrôle prévus par la LSP et par la présente ordonnance. Ils sont fixés
-conformément à l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale
-(ordonnance sur les émoluments, OEmo) [RSB 154.21].
+1
+Des émoluments sont perçus pour l'établissement des autorisations ainsi que
+pour les examens, les inspections et les mesures de contrôle prévus par la
+LSP et par la présente ordonnance. Ils sont fixés conformément à l'ordonnance
+du 22 février 1995 fixant les émoluments de l'administration cantonale
+(ordonnance sur les émoluments, OEmo)1).
 Art. 86
 Surveillance
-Les activités et les entreprises du secteur sanitaire au sens de la LSP et de la présente ordonnance sont
-placées sous la surveillance de la SAP.
+1
+Les activités et les entreprises du secteur sanitaire au sens de la LSP et de la
+présente ordonnance sont placées sous la surveillance de la SAP.
 Art. 87
 Voies de droit
-Les décisions du service compétent peuvent faire l'objet d'un recours auprès du directeur ou de la
-directrice de la santé publique et de la prévoyance sociale conformément aux dispositions de la loi du 23
-mai 1989 sur la procédure et la juridiction administratives [RSB 155.21].
-5. Dispositions transitoires et dispositions finales
+1
+Les décisions du service compétent peuvent faire l'objet d'un recours auprès
+du directeur ou de la directrice de la santé publique et de la prévoyance sociale
+conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la
+juridiction administratives2).
+
+5 Dispositions transitoires et dispositions finales
 Art. 88
 Activités précédemment soumises à autorisation
-1 Les autorisations délivrées avant l'entrée en vigueur de la présente ordonnance restent valables, pour
+1
+Les autorisations délivrées avant l'entrée en vigueur de la présente
+ordonnance restent valables, pour autant que l'activité sanitaire en question
+soit soumise à autorisation en vertu de cette ordonnance.
+2
 
-autant que l'activité sanitaire en question soit soumise à autorisation en vertu de cette ordonnance.
-2 Si une activité sanitaire n'est plus soumise à autorisation selon les termes de la présente ordonnance,
-
-l'autorisation délivrée conformément au droit antérieur perd sa validité.
+Si une activité sanitaire n'est plus soumise à autorisation selon les termes de
+la présente ordonnance, l'autorisation délivrée conformément au droit antérieur
+perd sa validité.
 Art. 89
 Activités nouvellement soumises à autorisation
+1
+La Commission spécialisée pour les médecines douces élabore à l'intention
+de la SAP les directives prévues aux articles 48, alinéa 4, 50, alinéa 4, 52,
+alinéa 4, 54, alinéa 4 et 56, alinéa 4 d'ici le 1er juin 2003 au plus tard.
 
-1 La Commission spécialisée pour les médecines douces élabore à l'intention de la SAP les directives
+1)
+2)
 
-prévues aux articles 48, alinéa 4, 50, alinéa 4, 52, alinéa 4, 54, alinéa 4 et 56, alinéa 4 d'ici le 1er juin 2003
-au plus tard.
-2 Dès que les directives seront disponibles, les demandes d'autorisation d'exercer les activités énoncées
+RSB 154.21
+RSB 155.21
 
-à l'article 2, lettres q à u seront traitées dans l'ordre de réception. Lorsque le dossier de demande est
-complet, l'OMC dispose d'un délai de transition de sept mois pour établir les autorisations à compter de la
-date d'adoption desdites directives.
+811.111
+
+32
+
+2
+
+Dès que les directives seront disponibles, les demandes d'autorisation
+d'exercer les activités énoncées à l'article 2, lettres q à u seront traitées dans
+l'ordre de réception. Lorsque le dossier de demande est complet, l'OMC
+dispose d'un délai de transition de sept mois pour établir les autorisations à
+compter de la date d'adoption desdites directives.
 Art. 90
 Modification d'un acte législatif
-L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur les
-émoluments, OEmo) [RSB 154.21] est modifiée comme suit:
+1
+L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
+cantonale (ordonnance sur les émoluments, OEmo)1) est modifiée comme suit:
 Art. 91
 Abrogation d'actes législatifs
+1
 Les actes législatifs suivants sont abrogés:
-1. ordonnance du 15 août 1911 concernant les assistants et les remplaçants des médecins, des
-dentistes et des vétérinaires (RSB 811.113),
-2. ordonnance du 3 décembre 1965 sur l'exercice de l'art dentaire (RSB 811.131),
-3. ordonnance du 10 août 1988 sur les techniciennes-dentistes et les techniciens-dentistes (RSB
-811.132),
-4. ordonnance du 15 janvier 1986 sur la prestation de serment des médecins, des dentistes, des
-pharmaciens et des vétérinaires (RSB 811.141),
-5. ordonnance du 5 septembre 1990 sur les chiropraticiens et les chiropraticiennes (811.21),
-6. ordonnance du 25 mai 1945 sur l'exercice de la profession de garde-malade (RSB 811.51),
-7. ordonnance du 14 septembre 1988 sur les sages-femmes (RSB 811.53),
-8. ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61),
-9. ordonnance du 12 mars 1988 sur les ergothérapeutes (RSB 811.62),
-10. ordonnance du 27 octobre 1971 sur les pédicures (RSB 811.63),
-11. ordonnance du 25 septembre 1985 sur les diététiciennes et les diététiciens (RSB 811.66),
-12. ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB 811.67),
-13. ordonnance du 21 mars 1990 sur les pharmacies publiques et privées ainsi que les pharmacies
-d'hôpitaux (ordonnance sur les pharmacies) (RSB 813.41),
-14. ordonnance du 21 mars 1990 sur les drogueries (RSB 813.45).
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+1)
+
+ordonnance du 15 août 1911 concernant les assistants et les remplaçants
+des médecins, des dentistes et des vétérinaires (RSB 811.113),
+ordonnance du 3 décembre 1965 sur l'exercice de l'art dentaire (RSB
+811.131),
+ordonnance du 10 août 1988 sur les techniciennes-dentistes et les
+techniciens-dentistes (RSB 811.132),
+ordonnance du 15 janvier 1986 sur la prestation de serment des
+médecins, des dentistes, des pharmaciens et des vétérinaires (RSB
+811.141),
+ordonnance du 5 septembre 1990 sur les chiropraticiens et les
+chiropraticiennes (811.21),
+ordonnance du 25 mai 1945 sur l'exercice de la profession de gardemalade (RSB 811.51),
+ordonnance du 14 septembre 1988 sur les sages-femmes (RSB 811.53),
+ordonnance du 4 mai 1988 sur les physiothérapeutes (RSB 811.61),
+ordonnance du 12 mars 1988 sur les ergothérapeutes (RSB 811.62),
+ordonnance du 27 octobre 1971 sur les pédicures (RSB 811.63),
+ordonnance du 25 septembre 1985 sur les diététiciennes et les
+diététiciens (RSB 811.66),
+ordonnance du 14 septembre 1988 sur les psychothérapeutes (RSB
+811.67),
+ordonnance du 21 mars 1990 sur les pharmacies publiques et privées
+ainsi que les pharmacies d'hôpitaux (ordonnance sur les pharmacies)
+(RSB 813.41),
+ordonnance du 21 mars 1990 sur les drogueries (RSB 813.45).
+
+RSB 154.21
+
+33
+
+811.111
+
 Art. 92
 Entrée en vigueur
+1
 La présente ordonnance entre en vigueur le 1er janvier 2002.
+
+T1 Disposition transitoire de la modification du 27.10.2010 *
+Art. T1-1 *
+1
+Les organisations d'aide et de soins à domicile qui requièrent dorénavant une
+autorisation d'exploiter conformément à l'article 5, lettre d, sont tenues d'en
+faire la demande à l'OPAH jusqu'au 30 juin 2011 au plus tard.
+
 Berne, le 24 octobre 2001
+
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
-Appendice
-24.10.2001 O
-ROB 01–79; en vigueur dès le 1. 1. 2002
-Modifications
-26.10.2005 O
 
-ROB 05–124; en vigueur dès le 1. 1. 2006
-13.6.2007 O
-ROB 07–69; en vigueur dès le 1. 8. 2007
+811.111
+
+34
+
+Tableau des modifications par date de décision
+Décision
+24.10.2001
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Entrée en
+vigueur
+01.01.2002
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. 2 al. 1, f
+Art. 2 al. 1, g
+Art. 3 al. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 7a
+Art. 10 al. 2, b
+Art. 11 al. 1, e
+Art. 11 al. 4
+Art. 12 al. 3
+Art. 13 al. 1
+Art. 15 al. 2, f
+Art. 21 al. 1, e
+Art. 24 al. 3, a
+Titre 2.6
+Art. 25 al. 1, d
+Titre 2.7
+Art. 27 al. 1
+Art. 27 al. 1, c
+Art. 29 al. 2
+Art. 38 al. 1
+Art. 39 al. 1, d
+Art. 43 al. 3
+Art. 45 al. 1, f
+Art. 47 al. 1, c
+Art. 49 al. 1
+Art. 53 al. 1, c
+Titre 3
+Art. 57 al. 2
+Art. 58 al. 1
+Art. 58 al. 2, a
+Art. 58 al. 2, b
+Art. 58 al. 2, c
+Art. 58 al. 2, e
+Art. 58 al. 3
+Art. 59 al. 2, a
+Art. 59 al. 2, b
+Art. 59 al. 2, c
+Art. 59 al. 2, d
+Art. 59 al. 3
+
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+
+01-79
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+35
+Décision
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+811.111
+Entrée en
+vigueur
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 61 al. 1, a
+Art. 61 al. 1, b
+Art. 61 al. 1, c
+Art. 61 al. 1, d
+Art. 61 al. 2
+Titre 3.1.3
+Art. 62 al. 1
+Art. 63
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 63 al. 5
+Art. 64 al. 1, a
+Art. 64 al. 1, b
+Art. 65 al. 3
+Art. 65 al. 4
+Art. 65 al. 5
+Art. 66 al. 1
+Art. 66 al. 1, a
+Art. 66 al. 1, b
+Art. 66 al. 1, c
+Art. 66 al. 1, d
+Art. 66 al. 1, e
+Art. 66 al. 1, f
+Art. 66 al. 2
+Art. 68 al. 1
+Art. 68 al. 2
+Titre 3.1.9
+Art. 69 al. 1
+Art. 69 al. 2
+Art. 69 al. 3
+Art. 69 al. 4
+Art. 70
+Art. 71
+Art. 72 al. 1
+Art. 73
+Art. 73 al. 1, b
+Art. 73 al. 1, c
+Art. 73 al. 1, d
+Art. 73 al. 2, a
+Art. 74
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 3
+Titre 3.2.1
+
+modifié
+modifié
+modifié
+abrogé
+introduit
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+811.111
+Décision
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+26.10.2006
+13.06.2007
+13.06.2007
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+
+36
+Entrée en
+vigueur
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2007
+01.08.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 75
+Art. 75
+Titre 3.2.2
+Art. 76
+Art. 77
+Art. 78
+Art. 79
+Art. 80
+Art. 81
+Art. 82
+Art. 83
+Art. 84
+Art. 58 al. 2, d
+Art. 67
+Art. 4 al. 3
+Art. 44 al. 4
+Art. 3 al. 1, f
+Art. 3 al. 1, g
+Art. 5 al. 1, d
+Art. 5 al. 1, e
+Art. 6
+Art. 6
+Art. 6a
+Art. 6b
+Art. 7
+Art. 7a
+Titre 1.3
+Art. 9
+Art. 10 al. 2, b
+Art. 13
+Art. 14 al. 1
+Art. 14 al. 1, a
+Art. 16 al. 1
+Art. 18
+Art. 20
+Art. 22
+Art. 33 al. 3
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 34 al. 4
+Art. 34 al. 5
+Art. 35 al. 1
+
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+modifié
+titre modifié
+introduit
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+07-69
+07-69
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+
+37
+Décision
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+
+811.111
+Entrée en
+vigueur
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 36 al. 2, b
+Art. 46 al. 1
+Art. 56 al. 1
+Titre T1
+Art. T1-1
+
+modifié
+modifié
+modifié
+introduit
+introduit
+
+10-96
+10-96
+10-96
+10-96
+10-96
+
+811.111
+
+38
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 2 al. 1, f
+Art. 2 al. 1, g
+Art. 3 al. 1, f
+Art. 3 al. 1, g
+Art. 3 al. 4
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 5 al. 1, d
+Art. 5 al. 1, e
+Art. 6
+Art. 6
+Art. 6a
+Art. 6b
+Art. 7
+Art. 7a
+Art. 7a
+Titre 1.3
+Art. 9
+Art. 10 al. 2, b
+Art. 10 al. 2, b
+Art. 11 al. 1, e
+Art. 11 al. 4
+Art. 12 al. 3
+Art. 13
+Art. 13 al. 1
+Art. 14 al. 1
+Art. 14 al. 1, a
+Art. 15 al. 2, f
+Art. 16 al. 1
+Art. 18
+Art. 20
+Art. 21 al. 1, e
+Art. 22
+Art. 24 al. 3, a
+Titre 2.6
+Art. 25 al. 1, d
+Titre 2.7
+Art. 27 al. 1
+Art. 27 al. 1, c
+
+24.10.2001
+26.10.2005
+26.10.2005
+27.10.2010
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+13.06.2007
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+26.10.2005
+27.10.2010
+27.10.2010
+27.10.2010
+26.10.2005
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+27.10.2010
+26.10.2005
+27.10.2010
+27.10.2010
+26.10.2005
+27.10.2010
+27.10.2010
+27.10.2010
+26.10.2005
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Entrée en
+vigueur
+01.01.2002
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+titre modifié
+introduit
+introduit
+modifié
+introduit
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+
+01-79
+05-124
+05-124
+10-96
+10-96
+05-124
+05-124
+05-124
+07-69
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+05-124
+10-96
+10-96
+10-96
+05-124
+10-96
+05-124
+05-124
+05-124
+10-96
+05-124
+10-96
+10-96
+05-124
+10-96
+10-96
+10-96
+05-124
+10-96
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+39
+
+811.111
+
+Elément
+
+Décision
+
+Art. 29 al. 2
+Art. 33 al. 3
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 34 al. 4
+Art. 34 al. 5
+Art. 35 al. 1
+Art. 36 al. 2, b
+Art. 38 al. 1
+Art. 39 al. 1, d
+Art. 43 al. 3
+Art. 44 al. 4
+Art. 45 al. 1, f
+Art. 46 al. 1
+Art. 47 al. 1, c
+Art. 49 al. 1
+Art. 53 al. 1, c
+Art. 56 al. 1
+Titre 3
+Art. 57 al. 2
+Art. 58 al. 1
+Art. 58 al. 2, a
+Art. 58 al. 2, b
+Art. 58 al. 2, c
+Art. 58 al. 2, d
+Art. 58 al. 2, e
+Art. 58 al. 3
+Art. 59 al. 2, a
+Art. 59 al. 2, b
+Art. 59 al. 2, c
+Art. 59 al. 2, d
+Art. 59 al. 3
+Art. 61 al. 1, a
+Art. 61 al. 1, b
+Art. 61 al. 1, c
+Art. 61 al. 1, d
+Art. 61 al. 2
+Titre 3.1.3
+Art. 62 al. 1
+Art. 63
+Art. 63 al. 1
+Art. 63 al. 2
+
+26.10.2005
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+13.06.2007
+26.10.2005
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+27.10.2010
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Entrée en
+vigueur
+01.01.2006
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.08.2007
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+
+05-124
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+10-96
+05-124
+05-124
+05-124
+07-69
+05-124
+10-96
+05-124
+05-124
+05-124
+10-96
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+811.111
+
+40
+
+Elément
+
+Décision
+
+Art. 63 al. 5
+Art. 64 al. 1, a
+Art. 64 al. 1, b
+Art. 65 al. 3
+Art. 65 al. 4
+Art. 65 al. 5
+Art. 66 al. 1
+Art. 66 al. 1, a
+Art. 66 al. 1, b
+Art. 66 al. 1, c
+Art. 66 al. 1, d
+Art. 66 al. 1, e
+Art. 66 al. 1, f
+Art. 66 al. 2
+Art. 67
+Art. 68 al. 1
+Art. 68 al. 2
+Titre 3.1.9
+Art. 69 al. 1
+Art. 69 al. 2
+Art. 69 al. 3
+Art. 69 al. 4
+Art. 70
+Art. 71
+Art. 72 al. 1
+Art. 73
+Art. 73 al. 1, b
+Art. 73 al. 1, c
+Art. 73 al. 1, d
+Art. 73 al. 2, a
+Art. 74
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 3
+Titre 3.2.1
+Art. 75
+Art. 75
+Titre 3.2.2
+Art. 76
+Art. 77
+Art. 78
+Art. 79
+Art. 80
+Art. 81
+
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2006
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+26.10.2005
+
+Entrée en
+vigueur
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+titre modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+05-124
+
+41
+
+811.111
+
+Elément
+
+Décision
+
+Art. 82
+Art. 83
+Art. 84
+Titre T1
+Art. T1-1
+
+26.10.2005
+26.10.2005
+26.10.2005
+27.10.2010
+27.10.2010
+
+Entrée en
+vigueur
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2011
+01.01.2011
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+
+05-124
+05-124
+05-124
+10-96
+10-96
