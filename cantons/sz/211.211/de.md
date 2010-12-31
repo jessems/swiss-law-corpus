@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.211"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen der Gemeinden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/83995/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17008"
 format: "pdf-layout"
 ---
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufsichtsbehörde respektiert die Autonomie der Stiftungen und die Eigenverantwortung deren Organe. Sie trifft die erforderlichen Anordnungen, wenn die Organe nicht im Rahmen pflichtgemässen Ermessens handeln.
 
-<sup>2</sup> Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungenund Richtlinien erlassen.
+<sup>2</sup> Die Aufsichtsbehörde kann die zur Erfüllung ihrer Aufgaben erforderlichen Weisungen und Richtlinien erlassen.
 
 ###### § 6 Änderung und Umwandlung der Stiftung
 
@@ -86,22 +86,25 @@ Die Stiftung informiert die Aufsichtsbehörde über neu erlassene oder geändert
 
 Verfügungen der Aufsichtsbehörde sind nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege[^3] mit Beschwerde anfechtbar.
 
-###### § 10 Gebühren
+###### § 10[^4] Gebühren
 
-<sup>1</sup> Die Aufsichtsbehörde bezieht für die Prüfung der jährlichen Stiftungsrechnungen und für ihre sonstigen durch die Stiftung veranlassten Verrichtungen Gebühren und Entschädigungen für Barauslagen nach Massgabe der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975.[^4]
+<sup>1</sup> Die Aufsichtsbehörde bezieht für die Prüfung der jährlichen Stiftungsrechnungen und für ihre sonstigen durch die Stiftung veranlassten Verrichtungen Gebühren und Entschädigungen für Barauslagen nach Massgabe der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975.[^5]
 
 <sup>2</sup> Dabei sind der Aufwand der geleisteten Arbeit und die Höhe des Stiftungsvermögens zu berücksichtigen.
+
+<sup>3</sup> Gemeinnützige und im öffentlichen Interesse stehende Stiftungen können von den Kosten befreit werden.
 
 # VI. Schlussbestimmung
 
 ###### § 11 Inkrafttreten und Publikation
 
-<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2006 in Kraft.[^5]
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2006 in Kraft.[^6]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-57.
+[^1]: GS 21-57 mit Änderung vom 7. Dezember 2010 (Umsetzung JV, GS 22-129b).
 [^2]: SRSZ 210.100.
 [^3]: SRSZ 234.110.
-[^4]: SRSZ 173.111.
-[^5]: Abl 2006 228.
+[^4]: Abs. 3 neu eingefügt am 7. Dezember 2010.
+[^5]: SRSZ 173.111.
+[^6]: Abl 2006 228. Änderung vom 7. Dezember 2010 ist am 1. Januar 2011 (Abl 2010 2719) in Kraft getreten.
