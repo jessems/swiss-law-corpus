@@ -1,159 +1,319 @@
 ---
 jurisdiction: "BE"
 number: "162.13"
-title: "Reglement über die Information der Öffentlichkeit durch die Zivil- und Strafgerichte"
+title: "Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden"
 lang: "fr"
-version: "1997-02-24"
-source: "https://www.lexfind.ch/tolv/123778/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22264"
 format: "pdf"
 ---
 
 162.13
-9 décembre 1996
+12 novembre 2010
 
 Règlement
-sur l'information du public par les tribunaux civils et pénaux
+sur l'information par les autorités judiciaires civiles, pénales et des
+mineurs (RI CPM)
 La Cour suprême du canton de Berne,
-vu les articles 33 et 36, 2e alinéa de la loi du 2 novembre 1993 sur l'information du public(loi sur
-l'information; LIn) [RSB 107.1] et l'article 99 de la loi du 14 mars 1995 sur l'organisation des juridictions
-civile et pénale (LOJ) [Abrogée par L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère
-public (LOJM); RSB 161.1],
+vu les articles 33 et 36, alinéa 2 de la loi du 2 novembre 1993 sur l'information du public (LIn) [RSB 107.1]
+ainsi que les articles 8, 12, alinéa 2, lettre f et 38, alinéa 2, lettre b de la loi du 11 juin 2009 sur
+l'organisation des autorités judiciaires et du Ministère public (LOJM) [RSB 161.1],
+sur proposition du directoire,
 arrête:
-Article premier
-Service d'information
-1 Tous les tribunaux civils et pénaux du canton disposent d'un service d'information.
-2 Le service d'information de la Cour suprême est assuré par le greffier ou la greffière de la Cour
+1. Dispositions générales
+Art. 1
+Objet et domaine d'application
+1 Le présent règlement régit l'information du public sur l'activité des autorités judiciaires civiles, pénales et
 
-suprême.
-3 Les tribunaux d'arrondissement et les services régionaux de juges d'instruction désignent, pour assurer
+des mineurs.
+2 Il s'applique à la Cour suprême, au Tribunal cantonal des mesures de contrainte, au Tribunal pénal
 
-le service d'information, un greffier ou une greffière ou une autre personne compétente, ainsi qu'un
-remplaçant ou une remplaçante, et communiquent leur nom à la Cour suprême.
+économique, au Tribunal des mineurs, aux tribunaux régionaux, aux tribunaux régionaux des mesures de
+contrainte, ainsi qu'aux autorités de conciliation.
 Art. 2
-Information d'office
-1 Dans les affaires pendantes, le ou la juge qui dirige la procédure est également compétent(e) pour
+Principes
+1 Les autorités judiciaires civiles, pénales et des mineurs donnent des informations dans les procédures
 
-l'information du public.
-2 Le ou la juge qui dirige la procédure décide si et dans quelle mesure le jugement ou la décision rendus
+pendantes, en se fondant sur la législation concernant la procédure et d'autres dispositions légales
+applicables.
+2 Pour ce faire, elles prennent en considération les intérêts dignes de protection des personnes participant
 
-doivent être publiés dans des revues juridiques.
+à la procédure, en particulier leur sphère privée.
+3 Le contenu des décisions judiciaires ne fait pas l'objet de commentaires de la part des autorités
+
+judiciaires.
 Art. 3
-Information sur demande
-1 Le ou la juge qui dirige la procédure décide si les dossiers de procédures pendantes peuvent être
+Services d'information
+1 Chaque autorité judiciaire dispose d'un service d'information. Celui-ci réceptionne les demandes,
 
-consultés.
-2 Les demandes tendant à la consultation des dossiers de procédures closes doivent être adressées par
+transmet, coordonne et informe. Les autres compétences, en particulier celles de la direction de la
+procédure en vertu de l'article 14, sont réservées.
+2 Les services d'information sont assurés par
 
-écrit avec indication des motifs. Le ou la juge précédemment en charge de la procédure statue sur lesdites
-demandes.
-Art. 4
-Accréditation
-1 La Direction de la Cour suprême accrédite, sur demande écrite, les personnes dignes de confiance
-
-représentant les médias qui désirent rendre compte régulièrement de l'activité des autorités judiciaires
-civiles et pénales du canton de Berne, à condition qu'elles offrent la garantie d'une information objective.
-2 Les conditions exigées pour garantir une information objective sont réputées remplies lorsque le
-
-requérant ou la requérante peut établir qu'il ou elle dispose de connaissances juridiques suffisantes de par
-ses études ou son activité antérieure.
-3 L'accréditation octroyée par la Cour suprême est valable pour tous les tribunaux civils et pénaux du
-
-canton. La Cour suprême délivre une pièce de légitimation aux personnes accréditées.
-4 Les tribunaux peuvent en outre, de manière ponctuelle, accorder les mêmes droits et imposer les
-
-mêmes obligations à d'autres représentants des médias.
-Art. 5
-Procédure
-
-1 Le requérant ou la requérante peut établir qu'il ou elle dispose de connaissances juridiques suffisantes
-
-(art. 4, 2e al.) notamment par le biais d'une attestation du rédacteur ou de la rédactrice en chef du média
-pour lequel il ou elle travaille. La demande doit être accompagnée d'un curriculum vitae détaillé et d'une
-photo.
-2 L'accréditation est accordée pour une période de quatre ans. Toute demande de renouvellement doit
-
-intervenir au moins deux mois avant le terme de validité de l'accréditation. Celui ou celle qui ne remplit
-plus les conditions d'accréditation doit le communiquer à la chancellerie de la Cour suprême et restituer sa
-pièce de légitimation.
-3 La liste des accréditations est communiquée chaque année aux tribunaux d'arrondissement et aux
-
-services régionaux de juges d'instruction. En outre, la chancellerie de la Cour suprême tient à disposition
-une liste réactualisée.
-Art. 6
-Renseignements
-Les représentants des médias accrédités seront, sur demande, tenus informés de l'heure, du lieu et de
-l'objet des audiences.
-Art. 7
-Documents écrits
-1 Une documentation écrite ne sera remise qu'aux personnes assistant ou ayant assisté aux débats
-
-publics. Des exceptions peuvent être accordées pour justes motifs.
-2 Dans les affaires pénales en première instance, une copie de l'ordonnance de renvoi sera remise aux
-
-représentants des médias accrédités; des copies de la dénonciation et d'un éventuel rapport final de
-l'autorité d'instruction peuvent également leur être remises. Pour les affaires traitées par les chambres
-pénales, les considérants du jugement de première instance leur seront, en règle générale, remis en tout
-ou partie.
-3 Dans les affaires civiles, des documents tels que mémoires ou expertises ne peuvent être remis aux
-
-représentants des médias qu'avec le consentement exprès de toutes les parties à la procédure. Pour les
-affaires traitées par les chambres civiles, les considérants du jugement de première instance pourront leur
-être remis en tout ou partie.
-4 Le ou la juge qui dirige la procédure décide librement de la remise du dispositif ou des considérants du
-
-jugement aux représentants des médias accrédités. Les décisions rendues en procédure de prise à partie
-ou en matière disciplinaire ne leur seront en général pas remises.
-5 Les jugements qui n'ont pas fait l'objet de débats publics ne doivent en principe être remis qu'après
-
-suppression des noms.
-Art. 8
-Protection de la personnalité
-1 Dans l'information du public sur l'activité des autorités judiciaires, il y a lieu de préserver les droits de la
-
-personnalité des participants à la procédure.
-2 Il est interdit de filmer ou d'utiliser des magnétophones dans les bâtiments des tribunaux ainsi qu'à leurs
-
-abords sans l'autorisation du tribunal concerné.
-Art. 9
-Retrait de l'accréditation
-1 La Direction de la Cour suprême peut retirer l'accréditation lorsque le représentant ou la représentante
-
-des médias n'en remplit plus les conditions ou a violé gravement les règles établies. Le représentant ou la
-représentante commet une telle violation en particulier lorsqu'il ou elle
 a
 
-établit un compte rendu manifestement contraire à la vérité;
+le secrétaire général ou la secrétaire générale pour la Cour suprême,
 
 b
 
-transgresse les instructions ou les délais d'attente imposés par le tribunal;
+le ou la juge en chef pour le Tribunal cantonal des mesures de contrainte, le Tribunal pénal
+économique, ainsi que les autorités régionales de conciliation,
 
 c
 
-transmet des documents à des personnes non autorisées;
+les présidents et les présidentes du Tribunal des mineurs pour le Tribunal des mineurs,
 
 d
 
-contrevient à l'article 5, 2e alinéa de la loi fédérale sur l'aide aux victimes d'infractions [RS
-312.5](LAVI).
+le greffier ou la greffière en chef pour le tribunal régional concerné.
 
-2 Les tribunaux communiquent de telles violations à la Cour suprême.
+3 En règle générale, les demandes orales reçoivent des réponses orales, les demandes écrites des
 
-3 Le représentant ou la représentante des médias à qui l'accréditation a été retirée doit restituer sa pièce
+réponses écrites.
+4 Si une demande engendre un travail particulier, un émolument peut être perçu sur la base du décret du
 
-de légitimation sans délai.
+24 mars 2010 concernant les frais de procédure et les émoluments administratifs des autorités judiciaires
+et du Ministère public (décret sur les frais de procédure, DFP) [RSB 161.12].
+Art. 4
+
+Recherche, jurisprudence et statistique
+Sur demande de tiers et en tenant compte de la législation sur la protection des données, les autorités
+judiciaires peuvent communiquer des données personnelles dans un but scientifique qui est sans relation
+directe avec les personnes intéressées.
+Art. 5
+Administration judiciaire
+1 Les autorités judiciaires fournissent ouvertement, de manière transparente et dans les limites des
+
+dispositions légales des informations concernant les principaux changements organisationnels et de
+personnel.
+2 Le rapport de gestion annuel de la Cour suprême est publié. Il renseigne sur la marche des affaires des
+
+autorités judiciaires civiles, pénales et des mineurs, sur leurs activités administratives, ainsi que sur
+l'activité de surveillance de la Cour suprême.
+Art. 6
+Canaux d'information
+1 Les autorités judiciaires informent via leurs sites internet, ainsi que par les professionnels des médias
+
+accrédités.
+2 Lorsque l'intérêt public l'exige, les médias sont informés par l'Office de la communication du canton de
+
+Berne (ComBE), indépendamment des accréditations existantes.
+3 Si nécessaire, des communiqués de presse peuvent être diffusés ou des conférences de presse
+
+organisées.
+4 L'information répond aux exigences liées au bilinguisme du canton.
+
+2. Information d'office
+Art. 7
+Audiences publiques
+1 Les audiences devant les autorités judiciaires civiles et pénales sont publiques, dans la mesure où le
+
+caractère public n'est pas exclu par des dispositions légales particulières ou par la direction de la
+procédure.
+2 Les dates et les objets des futures audiences publiques sont publiés sur internet.
+
+Art. 8
+Informations concernant la procédure
+Le public peut être informé sur les procédures pendantes ou closes dans le cadre des dispositions
+légales.
+Art. 9
+Communication à d'autres autorités
+La direction de la procédure est responsable des communications prévues par la loi, devant être faites
+aux autres tribunaux ou autorités.
 Art. 10
-Abrogation d'un acte législatif
-Le règlement du 11 septembre 1995 sur l'information du public par les tribunaux civils et pénaux est
-abrogé.
+Publication de décisions
+1 La Cour suprême publie ses décisions sur internet, dans la mesure où il s'agit de décisions revêtant un
+
+intérêt particulier. Les sections règlent la procédure concernant le choix des décisions devant être
+publiées.
+2 Sous respect du secret de fonction, elle peut mettre ses décisions à la disposition de revues
+
+spécialisées et de banques de données juridiques.
+3 Les autorités judiciaires de première instance décident elles-mêmes si elles souhaitent publier les
+
+décisions qu'elles ont rendues et qui sont entrées en force.
+4 La publication des décisions a lieu sous une forme anonymisée.
+
 Art. 11
+
+Communication des décisions de droit civil
+1 La page de garde et le dispositif de toutes les décisions mettant fin à l'instance du mois précédent
+
+peuvent être consultés par le public à partir du quinzième jour du mois, pendant 15 jours ouvrables, au
+secrétariat du tribunal, à moins que des dispositions légales contraires ou des intérêts prépondérants ne
+s'y opposent. Les documents peuvent exceptionnellement être disponibles sous une forme anonymisée.
+2 Les décisions rendues dans le cadre de procédures de conciliation, de procédures sommaires écrites,
+
+de procédures du droit de la famille, ainsi que celles rendues par la Commission de recours en matière de
+privation de liberté à des fins d'assistance et l'Autorité de surveillance en matière de poursuite pour dettes
+et de faillite ne sont pas rendues accessibles au public.
+3 Sur demande et contre émoluments, les considérants élaborés dans le cadre de procédures selon
+
+l'alinéa 1 sont remis sous forme anonymisée.
+Art. 12
+Communication des décisions de droit pénal
+1 La page de garde et le dispositif de toutes les décisions mettant fin à l'instance du mois précédent et qui
+
+n'ont pas été rendues en audience publique peuvent être consultés par le public à partir du quinzième jour
+du mois, pendant 15 jours ouvrables, au secrétariat du tribunal, à moins que des dispositions contraires de
+la loi fédérale du 20 mars 2009 sur la procédure applicable aux mineurs (procédure pénale applicable aux
+mineurs, PPMin) [RS 312.1; FF 2009 1993.] , la protection des victimes, d'autres dispositions légales ou des
+intérêts prépondérants ne s'y opposent. Les documents peuvent exceptionnellement être disponibles sous
+une forme anonymisée.
+2 Sur demande et contre émoluments, les considérants élaborés dans le cadre de procédures selon
+
+l'alinéa 1 sont remis sous forme anonymisée.
+3. Demandes en relation avec la procédure
+Art. 13
+Renseignements concernant les procédures pendantes ou closes
+1 La direction de la procédure est compétente pour décider de fournir à des tiers des renseignements
+
+spécifiques à la procédure et de permettre à des tiers de consulter les dossiers.
+2 Sont considérés comme des tiers les personnes qui ne participent pas à la procédure en tant que partie
+
+ou représentant ou représentante de partie ou d'autorité, y compris les professionnels des médias, ainsi
+que les tribunaux et les autorités non concernés par l'affaire.
+3 Les dossiers sont les pièces écrites, les enregistrements électroniques ou autres documents qui ont été
+
+remis, édités ou établis dans le cadre d'une procédure devant le tribunal, ainsi que les pièces à conviction.
+4 Les demandes doivent être adressées par écrit avec indication des motifs.
+
+Art. 14
+Demandes de tribunaux et d'autorités suisses
+Sur demande motivée, les tribunaux et les autorités suisses sont autorisés à consulter les dossiers, dans
+la mesure où une disposition légale le prévoit.
+Art. 15
+Demandes de tribunaux et d'autorités étrangers
+1 Les demandes de tribunaux et d'autorités étrangers visant à se faire remettre des dossiers, à les
+
+consulter ou à obtenir des renseignements concernant une procédure judiciaire doivent être traitées selon
+les dispositions du droit fédéral ou selon les dispositions des traités sur l'entraide judiciaire internationale.
+Elles doivent être exécutées selon la procédure prévue à cet effet.
+2 Dans la mesure où, selon les dispositions mentionnées, l'entraide judiciaire n'est pas prévue pour le cas
+
+concerné, tout renseignement ainsi que remise de dossiers ou droit de consulter le dossier doivent être
+refusés.
+4. Accréditation
+Art. 16
+Conditions
+
+1 Les professionnels des médias qui entendent tenir régulièrement la chronique de l'activité judiciaire des
+
+autorités judiciaires civiles, pénales et des mineurs pour les médias paraissant ou établis en Suisse
+doivent demander leur accréditation par écrit à la Cour suprême.
+2 Le directoire accorde l'autorisation si le requérant ou la requérante remplit les conditions d'inscription au
+
+registre professionnel; la demande doit être accompagnée d'un curriculum vitae, d'une photo, de l'adresse
+électronique, ainsi que d'un dossier contenant la carte de presse, une attestation de l'employeur ou tout
+autre document équivalent.
+3 L'accréditation peut être refusée lorsqu'il existe des doutes sérieux que celui ou celle qui la sollicite n'est
+
+pas digne de confiance.
+Art. 17
+Liste des accréditations
+1 Le secrétariat général de la Cour suprême tient une liste des professionnels des médias accrédités.
+2 La liste actualisée est régulièrement communiquée aux autorités judiciaires de première instance.
+
+Art. 18
+Accréditations du Tribunal administratif
+1 Les professionnels des médias accrédités par le Tribunal administratif du canton de Berne sont, sur
+
+demande, traités comme les professionnels des médias accrédités par la Cour suprême sur la base du
+présent règlement.
+2 Les professionnels des médias accrédités par le Tribunal administratif du canton de Berne peuvent, s'ils
+
+le demandent et s'ils fournissent les données nécessaires, se faire inscrire sur la liste des professionnels
+des médias accrédités par la Cour suprême.
+Art. 19
+Principes
+1 Quiconque rédige un compte rendu de la jurisprudence des autorités judiciaires civiles, pénales et des
+
+mineurs est tenu de veiller au respect des intérêts dignes de protection des parties à la procédure, en
+particulier de leur sphère privée.
+2 Les noms ne peuvent être cités que si la direction de la procédure compétente l'a autorisé ou si les
+
+personnes concernées ont donné leur accord.
+Art. 20
+Prestations de service des autorités judiciaires
+1 Les professionnels des médias accrédités bénéficient des prestations de service suivantes:
+
+a
+
+information concernant les dates et les objets, ainsi que les parties à la procédure des audiences
+publiques par courriel (souhait à déposer auprès de l'autorité judiciaire concernée),
+
+b
+
+remise de documents (acte d'accusation, présentation de l'état de fait, jugement de première
+instance, etc.) dans les audiences publiques de procédures complexes,
+
+c
+
+sur demande individuelle, remise des considérants du jugement non anonymisés selon l'article
+11, alinéa 1 et article 12, alinéa 1,
+
+d
+
+envoi du rapport de gestion de la Justice du canton de Berne,
+
+e
+
+envoi direct des communiqués de presse par courriel.
+
+2 Les informations et les envois sont effectuées si possible par voie électronique.
+3 Les autorités judiciaires peuvent prévoir un embargo pour la publication des comptes rendus.
+
+Art. 21
+Durée et révocation de l'accréditation, sanctions
+1 L'accréditation vaut pour une durée de quatre ans ou pour le solde des quatre ans si elle est octroyée en
+
+cours de période. Les professionnels des médias doivent présenter leur requête de renouvellement de
+l'accréditation en temps utile.
+2 Le directoire révoque l'accréditation si les conditions posées à son octroi ne sont plus réunies.
+
+3 Les professionnels des médias accrédités qui enfreignent les dispositions du présent règlement peuvent
+
+recevoir un avertissement. Dans les cas graves, l'accréditation sera provisoirement ou durablement
+retirée. Les tribunaux communiquent à la Cour suprême les infractions constatées.
+4 Les professionnels des médias accrédités sont également responsables du respect des dispositions du
+
+présent règlement lorsque des tiers non accrédités traitent les informations reçues des autorités judiciaires
+à leur place.
+Art. 22
+Autorisation dans un cas particulier
+1 La direction de la procédure peut autoriser, pour une procédure déterminée, des professionnels des
+
+médias qui s'identifient au moyen d'une carte de presse et d'une attestation de l'employeur et leur fournir
+pour cette procédure les mêmes prestations de service que celles mentionnées à l'article 20.
+2 Les professionnels des médias qui n'ont pas d'accréditation doivent respecter les mêmes obligations
+
+que les professionnels des médias au bénéfice d'une accréditation, notamment les principes de l'article 19.
+3 Les documents d'identification présentés selon l'alinéa 1 ou les copies de ces documents sont
+
+consignés dans le dossier.
+Art. 23
+Prises de vue et de son
+Les prises de vue et de son dans le bâtiment du tribunal ou aux abords de ses entrées, de même que lors
+d'actes de procédure en dehors du bâtiment sont interdites.
+5. Dispositions transitoires et dispositions finales
+Art. 24
+Accréditations selon l'ancien droit
+Les professionnels des médias accrédités avant le 31 décembre 2010 selon l'ancien droit ne reçoivent
+que les prestations de service selon ce droit.
+Art. 25
+Abrogation d'un acte législatif
+Le règlement du 9 décembre 1996 sur l'information du public par les tribunaux civils et pénaux (RSB
+162.13) est abrogé.
+Art. 26
 Entrée en vigueur
-Le présent règlement entre en vigueur cinq jours après sa publication. [24. 2. 1997]
-Berne, 9 décembre 1996
+1 Le présent règlement entre en vigueur le 1er janvier 2011.
+2 Il est publié dans le Recueil officiel des lois bernoises.
+
+Berne, le 12 novembre 2010
 Au nom de la Cour suprême,
-le président: Naegeli
-le greffier: Scheurer
+le président: Trenkel
+le secrétaire général: Kohler
 Appendice
-9.12.1996 R
-ROB 97–13; en vigueur dès le 24. 2. 1997
+12.11.2010 R
+ROB 11–72; en vigueur dès le 1. 1. 2011
