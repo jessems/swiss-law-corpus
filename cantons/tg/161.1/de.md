@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "161.1"
 title: "Gesetz über das Stimm- und Wahlrecht"
 lang: "de"
-version: "2010-03-15"
-source: "https://www.lexfind.ch/tolv/87946/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/87947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17825"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ und -schweizer
 
 2009, in Kraft gesetzt auf den 15. März 2010.
 
-2/2010
+1/2011
 
 1
 
@@ -122,7 +122,7 @@ Wahlen fest.
 
 2
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -179,7 +179,7 @@ Stimmabgabe
 
 zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
-2/2010
+1/2011
 
 3
 
@@ -243,7 +243,7 @@ oder keinen Kontrollvermerk aufweist.
 
 4
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -302,7 +302,7 @@ Stimmaterials
 
 zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
-2/2010
+1/2011
 
 5
 
@@ -365,7 +365,7 @@ erreicht haben;
 
 6
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -415,7 +415,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 2003, in Kraft gesetzt auf den 1. September 2003.
 
-2/2010
+1/2011
 
 7
 
@@ -477,7 +477,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 8
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -489,11 +489,12 @@ Gemeindebehörde, die stille Wahl vorsehen.
 Die Gemeinde regelt das Verfahren.
 § 34
 1
-Personen, die innerhalb der Amtsdauer aus Bezirksgerichten, Bezirksoder Kreisämtern oder Gemeindebehörden zurücktreten wollen, haben ein
-Entlassungsgesuch einzureichen. Es ist zu begründen.
+Personen, die während der Amtsdauer aus Bezirksgerichten, Kreisämtern
+oder Gemeindebehörden zurücktreten wollen, haben ein Entlassungsgesuch einzureichen. 1) Es ist zu begründen.
 2
 Über die Entlassung entscheidet:
-1. der Regierungsrat bei Rücktritten aus Bezirksgerichten oder Bezirksoder Kreisämtern;
+1. 1) der Regierungsrat bei Rücktritten aus Bezirksgerichten oder
+Kreisämtern;
 2. das zuständige Departement bei Rücktritten von Vorsitzenden einer
 Gemeindebehörde;
 3. die Gemeindebehörde bei den übrigen Rücktritten. Ist diese infolge
@@ -529,13 +530,14 @@ Bezirke
 § 37
 1
 Wahlvorschläge sind bis zum 55. Tag vor dem Abstimmungstag einzureichen.
-2
-Jeder Vorschlag hat eine von den übrigen Vorschlägen unterscheidbare
-Listenbezeichnung aufzuweisen.
-
-2/2010
 
 Wahlvorschläge
+
+1) Fassung gemäss G vom 17. Juni 2009, vom Bund genehmigt am 13. Oktober
+
+2009, in Kraft gesetzt auf den 1. Januar 2011.
+
+1/2011
 
 9
 
@@ -543,6 +545,9 @@ Wahlvorschläge
 
 Stimm- und Wahlrecht - G
 
+2
+Jeder Vorschlag hat eine von den übrigen Vorschlägen unterscheidbare
+Listenbezeichnung aufzuweisen.
 3
 Der Vorschlag darf nicht mehr Personen enthalten, als Mandate auf den
 Wahlkreis entfallen.
@@ -581,8 +586,6 @@ Zwei oder mehr Listen können bis zum 48. Tag vor dem Abstimmungstag durch über
 Listenverbindung sind nur Unterlistenverbindungen zulässig.
 2
 Unterlistenverbindungen sind gültig zwischen Listen gleicher Bezeichnung, die sich einzig durch einen Zusatz zur Kennzeichnung des
-Geschlechts, des Alters, der Flügel einer Gruppierung oder der Region
-unterscheiden.
 
 1) Fassung gemäss G vom 18. Juni 2003, vom Bund genehmigt am 20. September
 
@@ -594,16 +597,17 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 10
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
 161.1
 
+Geschlechts, des Alters, der Flügel einer Gruppierung oder der Region
+unterscheiden.
+3
 Listen- und Unterlistenverbindungen sind auf den Listen zu vermerken.
 Sie können nicht widerrufen werden.
-3
-
 § 40
 Den Stimmberechtigten sind sämtliche Listen des Wahlkreises sowie eine
 leere Liste zuzustellen.
@@ -636,12 +640,10 @@ ihrer Stimmenzahl enthalten ist.
 § 44
 Sind nach der ersten Verteilung nicht alle Mandate verteilt, werden die
 verbliebenen einzeln und nacheinander wie folgt zugeteilt:
-1. Die Stimmenzahl jeder Liste wird durch die um eins vergrösserte
-Zahl der ihr bereits zugeteilten Mandate geteilt.
 
 1
 
-2/2010
+1/2011
 
 Zustellung
 der Listen
@@ -662,9 +664,11 @@ Verteilung
 
 Stimm- und Wahlrecht - G
 
-2.
+1.
 
-Das nächste Mandat wird der Liste zugeteilt, die den grössten
+Die Stimmenzahl jeder Liste wird durch die um eins vergrösserte
+Zahl der ihr bereits zugeteilten Mandate geteilt.
+2. Das nächste Mandat wird der Liste zugeteilt, die den grössten
 Quotienten aufweist.
 3. Haben mehrere Listen den gleichen Anspruch auf das nächste Mandat, erhält es jene, die bei der Teilung gemäss § 43 Absatz 2 den
 grössten Rest erzielte.
@@ -718,7 +722,7 @@ den Ersatzleuten die Person mit der höchsten Stimmenzahl nach. Kann
 oder will diese Person das Amt nicht antreten, rückt die nächste an ihre
 Stelle.
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -772,7 +776,7 @@ Abstimmungen
 
 gesetzt auf den 1. Januar 2000.
 
-2/2010
+1/2011
 
 13
 
@@ -830,7 +834,7 @@ Werbung enthalten.
 
 14
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -885,7 +889,7 @@ Unterzeichnung
 
 gesetzt auf den 1. Januar 2000.
 
-2/2010
+1/2011
 
 15
 
@@ -945,7 +949,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 16
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -987,7 +991,7 @@ Die Staatskanzlei eröffnet den Mitgliedern des Initiativkomitees vor
 Ansetzung der Volksabstimmung eine Frist von 30 Tagen, innert welcher
 die Initiative zurückgezogen werden kann.
 
-2/2010
+1/2011
 
 161.1
 
@@ -1064,7 +1068,7 @@ separate Begehren zu verlangen.
 
 18
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -1126,7 +1130,7 @@ Zustandekommen
 
 2) 131.1
 
-2/2010
+1/2011
 
 19
 
@@ -1180,7 +1184,7 @@ zember 2006, in Kraft gesetzt auf den 1. Januar 2007.
 
 20
 
-2/2010
+1/2011
 
 Stimm- und Wahlrecht - G
 
@@ -1223,6 +1227,6 @@ Inkrafttreten
 
 2) Änderung und Aufhebung bisherigen Rechts, ABl. 1995, Seite 614.
 
-2/2010
+1/2011
 
 21
