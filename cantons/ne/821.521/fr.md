@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.521"
 title: "Règlement concernant l'établissement et l'exploitation des générateurs de vapeur et des récipients de vapeur, utilisés dans des entreprises non assujetties à la législation fédérale"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60300/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60301/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11408"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ de vapeur, utilisés dans des entreprises
 non assujetties à la législation fédérale
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance du Conseil fédéral concernant l'établissement et l'exploitation
@@ -36,8 +37,8 @@ arrête:
 
 Article premier L'ordonnance du Conseil fédéral du 9 avril 1925 est
 applicable, pour autant qu'elle n'est pas modifiée ou complétée par le présent
-règlement, aux générateurs de vapeur et aux récipients de vapeur utilisés dans
-des entreprises non soumises à la loi fédérale sur l'assurance en cas de
+règlement, aux générateurs de vapeur et aux récipients de vapeur utilisés
+dans des entreprises non soumises à la loi fédérale sur l'assurance en cas de
 maladie et d'accidents, à la loi fédérale sur le travail dans les fabriques ou à
 d'autres prescriptions fédérales.
 Art. 22) Le Département de l'économie (ci-après: le département) statue sur
@@ -68,8 +69,8 @@ du présent règlement ont accès en tout temps dans les locaux où des
 générateurs ou des récipients de vapeur sont utilisés.
 Art. 6 Les agents de l'inspectorat sont autorisés à inspecter, lorsqu'ils le
 jugent nécessaire, pour prévenir des accidents ou des dommages matériels,
-des parties d'une installation de générateurs ou de récipients de vapeur dont la
-surveillance n'est pas prévue par l'ordonnance du Conseil fédéral du 9 avril
+des parties d'une installation de générateurs ou de récipients de vapeur dont
+la surveillance n'est pas prévue par l'ordonnance du Conseil fédéral du 9 avril
 1925.
 Art. 73) Le département peut dans des cas spéciaux après avoir entendu
 l'inspectorat ou sur sa proposition, autoriser ou prescrire des dérogations aux
@@ -84,13 +85,15 @@ de plus grands dégâts et pour secourir des victimes.
 
 L'inspectorat donne connaissance au département du résultat de son
 enquête.
-Art. 95) Les frais résultant de l'application du présent règlement sont réclamés
-par l'inspectorat au propriétaire de l'entreprise, conformément au tarif approuvé
-par le département.
+Art. 95) Les frais résultant de l'application du présent règlement sont
+réclamés par l'inspectorat au propriétaire de l'entreprise, conformément au
+tarif approuvé par le département.
 Art. 106) Les décisions de l'inspection peuvent faire l'objet d'un recours au
-département, puis au Tribunal administratif conformément à la loi sur la
-procédure et la juridiction administratives.
-Art. 117) Sans préjudice des peines plus graves qui peuvent être encourues à
+département, puis au Tribunal cantonal conformément à la loi sur la procédure
+et la juridiction administratives.
+7)
+
+Art. 11 Sans préjudice des peines plus graves qui peuvent être encourues à
 teneur des lois pénales, les contraventions aux dispositions du présent
 règlement sont punies de l'amende jusqu'à 200 francs ou des arrêts jusqu'à
 huit jours.
@@ -103,6 +106,7 @@ législation neuchâteloise.
 4)
 5)
 6)
+
 7)
 
 2
@@ -110,5 +114,8 @@ législation neuchâteloise.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon L du 24 novembre 1940, avec effet au 1er janvier 1942
+Teneur selon A du 27 juin 1980 (RLN VII 699), A du 24 mai 2006 (FO 2006 N° 39) et A du
+er
+22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+er
+Teneur selon L du 24 novembre 1940, avec effet au 1 janvier 1942
