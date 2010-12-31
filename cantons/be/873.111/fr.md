@@ -1,307 +1,400 @@
 ---
 jurisdiction: "BE"
 number: "873.111"
-title: "Dekret über die Gebäudeversicherung"
+title: "Gebäudeversicherungsverordnung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/101457/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/253457/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19769"
 format: "pdf"
 ---
 
+1
+
 873.111
-3 février 1971
 
-Décret
-concernant l'assurance immobilière
-Le Grand Conseil du canton de Berne,
-sur proposition du Conseil-exécutif,
-décrète:
-I. Assurance immobilière du canton de Berne
-Article premier
-Organes
-a Conseil d'administration et comité directeur
-1 Le conseil d'administration se compose d'un président ou d'une présidente ainsi que de 14 membres.
+Ordonnance
+sur l'assurance immobilière (OAIm)
+du 27.10.2010 (état au 01.01.2011)
 
-[Teneur du 23. 3. 1992]
-2 Le conseil d'administration peut déléguer certaines attributions à un comité directeur composé du
+Le Conseil-exécutif du canton de Berne,
+vu les articles 12, alinéa 4, 24, alinéa 2, 42, alinéa 2, 45, alinéa 3 et 59 de la loi
+sur l’assurance immobilière du 9 juin 2010 (LAIm)1),
+arrête:
 
-président et de quatre membres.
-3 Le directeur ou la directrice de l'économie publique fait partie d'office du conseil d'administration.
+1 Objet de l’assurance immobilière
+Art. 1 Notion
+1
+Les bâtiments sont des constructions immobilières pourvues d’une toiture fixe
+et généralement fermées protégeant des personnes, des animaux ou des
+choses, destinées à servir durablement et réalisées selon les règles de l’art de
+construire.
+2
 
-[Introduit le 23. 3. 1992]
+Les installations fixes locales parachevant le bâtiment, qui appartiennent au
+ou à la propriétaire de l’immeuble, doivent être assurées avec le bâtiment.
+3
 
-Art. 2
-b Direction
-La direction sauvegarde les intérêts de l'assurance immobilière, représente celle-ci auprès des tiers et
-exécute les décisions des autorités et des organes auxquels elle est subordonnée.
-Art. 3
-c Organe de contrôle
-1 Deux vérificateurs des comptes nommés par le conseil d'administration pour une durée de deux ans
+Toutes les autres installations qui appartiennent au ou à la propriétaire du bâtiment et qui sont fixées à l’immeuble doivent en outre être assurées avec le
+bâtiment. Toutefois, les installations d’exploitation des équipements industriels
+ou artisanaux ne doivent en règle générale pas être assurées avec le bâtiment.
+Art. 2 Assurance des travaux en cours
+1
+Les projets de constructions à partir d’une valeur d’assurance de 25'000
+francs sont obligatoirement soumis à l’assurance des travaux en cours contre
+des dommages causés par le feu ou dus aux éléments naturels.
+2
 
-vérifient les comptes. Chaque année, le plus ancien en charge dépose son mandat.
-2 L'assurance immobilière fait vérifier chaque année les comptes par une fiduciaire.
+Le ou la propriétaire de maison doit remettre une demande à l’Assurance immobilière Berne (AIB) pour la conclusion d’une assurance des travaux en
+cours. Lorsqu’ils sont exigés, un plan de situation, les plans de construction et
+un devis doivent être remis à l’AIB.
 
-Art. 4
-Règlement de service
-Le règlement de service définit les attributions des différents organes.
-II. Obligation d'assurance
-Art. 5
-Notion du bâtiment
-1 Est réputé bâtiment tout produit de la construction propre à abriter des personnes, des animaux ou des
+1)
 
-choses et dont la destination est permanente.
-2 L'assurance immobilière édicte les dispositions désignant les parties du bâtiment et leurs installations
+RSB 873.11
+* Tableaux des modifications à la fin du document
+10-101
 
-qui doivent être assurées avec lui. Ces dispositions sont soumises à l'approbation du Conseil-exécutif.
-Art. 6
-Constructions assimilées aux bâtiments
-1 Sont assimilés aux bâtiments les produits distincts de la construction, à condition qu'ils soient érigés en
+873.111
 
-matériel durable, tels que ponts, citernes, fontaines, escaliers, débarcadères, silos.
-2 Les dispositions relatives à l'assurance immobilière s'appliquent par analogie à l'assurance facultative
+2
 
-des constructions assimilées aux bâtiments.
+3
 
-3 L'assurance facultative doit être résiliée par écrit.
+L’assurance des travaux en cours s’étend à l’ensemble du projet tel qu’il ressort des documents remis et tel qu’il doit être pris en considération pour établir
+les valeurs d’assurance.
+Art. 3 Assurance facultative
+1
+Les projets de constructions et les bâtiments dont la valeur d’assurance est
+inférieure à 25'000 francs sont seulement assurés sur demande du ou de la
+propriétaire.
 
-Art. 7
-Assurance des travaux en cours
-1 Sont soumis à l'assurance des travaux en cours les projets des constructions dont le coût présumé,
+2 Valeurs d’assurance
+Art. 4 Valeur à neuf
+1
+Est réputée valeur à neuf la dépense conforme à l’usage local nécessaire
+pour la construction d’un bâtiment du même genre, de même grandeur et de
+structure identique.
+Art. 5 Autres catégories de valeurs
+1
+L’AIB peut assurer le bâtiment à une valeur différente de la valeur à neuf pour
+de justes motifs, notamment inhérents à une dépréciation considérable ou à un
+grand besoin d’entretien de l’objet ou à une nature architectonique particulière
+du bâtiment.
+2
 
-dans la mesure où il se rapporte au bâtiment, dépasse 20 000 francs.
-2 Le propriétaire peut assurer les travaux en cours pour les projets qui ne doivent pas être assurés
+Les catégories de valeurs suivantes différentes de la valeur à neuf peuvent
+être assurées:
+a
+b
+c
+d
 
-obligatoirement pendant la durée de la construction.
-3 Pour assurer les travaux en cours, le propriétaire adresse à l'assurance immobilière une demande écrite
+valeur à neuf réduite (35 à 60% de la valeur à neuf),
+valeur constante (20 à 35% de la valeur à neuf),
+valeur de démolition (moins de 20% de la valeur à neuf),
+valeur convenue.
+3
+Si un bâtiment est exposé à un risque de sinistre élevé, l’AIB peut assurer le
+bâtiment à une valeur différente de la valeur à neuf, en fonction de ce risque.
 
-accompagnée d'un plan de situation, des plans de construction et d'un devis. Dans des cas particuliers, on
-peut renoncer partiellement à la production de ces pièces.
-4 L'assurance des travaux en cours s'étend à l'ensemble du projet tel qu'il ressort des documents remis et
+3 Reconstruction
+Art. 6 Reconstruction
+1
+Un bâtiment est réputé reconstruit, lorsque le ou la propriétaire lésée ou un
+tiers qui lui est assimilé l’a bâti comme suit:
+a
+b
+c
+d
 
-tel qu'il doit être pris en considération pour établir les valeurs d'assurance.
-5 Les primes de l'assurance des travaux en cours se calculent d'après les valeurs d'assurance établies.
+au même endroit ou dans le voisinage, à un endroit qui convient,
+avec la même destination,
+dans sa grandeur originelle ou en plus grand et
+dans sa structure originelle ou en mieux.
 
-Lorsqu'il s'agit de projets importants, l'assurance immobilière peut, suivant l'avancement des travaux,
-exiger des versements partiels.
-Art. 8
-Demande d'assurance
-1 Toute demande d'assurance doit être remise à la commune ou à l'assurance immobilière.
-2 Toute demande remise à la commune doit être transmise, sans délai, à l'assurance immobilière.
+3
 
-III. Valeurs d'assurance
-Art. 9
-Valeurs d'assurance
-a Valeur à neuf
-Est réputée valeur à neuf la dépense qu'exige la construction d'un bâtiment du même genre, de même
-grandeur et de structure identique.
-Art. 10
-b Valeur aux prix du jour
-Est réputée valeur aux prix du jour la valeur à neuf réduite du montant de la dépréciation qui s'est produite
-depuis la construction du bâtiment, du fait du vieillissement, de l'usure ou pour d'autres causes.
-Art. 11
-Exceptions à l'assurance à la valeur à neuf
-Sont en particulier exceptés pour de justes motifs de l'assurance à la valeur à neuf les bâtiments:
-1. qui n'ont pas été construits conformément aux prescriptions sur les constructions ou la police du
-feu, ou aux règles de l'art;
-2. qui sont menacés par les éléments;
-3. qui, après un sinistre, ne seront probablement pas reconstruits ou dont la reconstruction est
-interdite.
-Art. 12
-Numérotation des bâtiments
-1 Les bâtiments doivent être numérotés.
-2 L'assurance immobilière détermine qui est responsable de la numérotation des bâtiments et qui doit en
+873.111
 
-supporter les frais.
-IV. Financement
-Art. 13
-Bâtiments voisins non soumis au supplément de prime
+2
 
-1 Le supplément de prime n'est pas dû pour un bâtiment voisin lorsque celui-ci est séparé d'un bâtiment
+Si le bâtiment reconstruit ne remplit pas entièrement ces conditions, l’AIB décide dans quelle mesure l’indemnité doit être réduite en tenant compte équitablement de toutes les circonstances.
+3
 
-soumis au supplément de prime par un mur coupe-feu ou par des constructions mitoyennes massives, ou
-par d'autres dispositifs de même valeur.
-2 Sauf convention contraire, les suppléments de primes sont dus par le propriétaire dont le bâtiment
+La valeur d’assurance constitue la limite supérieure de l’indemnité pour la reconstruction.
+Art. 7 Reconstruction par des tiers
+1
+Sont assimilées au ou à la propriétaire sinistrée:
+a
 
-motive le supplément.
-Art. 14
-Alimentation du fonds de réserve
-Le fonds de réserve doit être alimenté jusqu'à ce qu'il atteigne au moins trois fois et demie le montant des
-primes annuelles.
-V. Prestations d'assurance
-Art. 15
-Notion de l'explosion
-Est réputée explosion un dégagement de force subit provenant de la tendance expansive de gaz ou de
-vapeurs existant avant l'explosion ou formés au cours de celle-ci. Lors de l'explosion de récipients de tout
-genre (chaudières, appareils, conduites, machines, etc.), il faut en outre que leurs parois se fissurent de
-telle manière que l'échappement de gaz, de vapeur ou de liquide provoque un équilibre subit des tensions
-à l'intérieur et à l'extérieur du récipient.
-Art. 15a [Introduit le 12. 2. 1976]
-Evénements de guerre – troubles intérieurs
-1 Sont considérés comme événements de guerre
+les personnes qui avaient un titre juridique à l’acquisition du bâtiment au
+moment de l’événement dommageable,
+b
+les personnes qui ont acquis le bâtiment du ou de la propriétaire en vertu
+du droit de succession ou du droit de famille,
+c
+les personnes qui étaient créancières gagistes au moment de l’événement dommageable ou qui ont fourni un cautionnement et ont acquis le
+bâtiment pour sauvegarder leurs intérêts.
+2
+Pour de justes motifs, l’AIB peut encore assimiler d’autres personnes au ou à
+la propriétaire sinistrée.
+Art. 8 Prise en compte d’avantages
+1
+Lorsqu’un bâtiment est reconstruit dans le voisinage et qu’il en résulte pour le
+ou la propriétaire des avantages économiques importants, l’AIB peut réduire
+l’indemnité en conséquence, mais au maximum à la valeur vénale du bâtiment
+avant le sinistre.
 
-1. guerre, c'est-à-dire conflit armé entre deux ou plusieurs Etats, de même que les préparatifs à cet
-effet;
-2. violation de neutralité, c'est-à-dire atteinte portée à l'intégrité territoriale de la Suisse;
-3. guerre civile, c'est-à-dire conflit armé entre deux ou plusieurs partis opposés à l'intérieur de la
-Suisse.
-2 Sont considérés comme troubles intérieurs, les actes de violence contre des personnes ou des choses
+4 Indemnisation
+Art. 9 Principes d’indemnisation
+1
+La valeur d’assurance et la couverture d’assurance le jour de l’événement
+dommageable sont déterminantes pour fixer l’indemnité. Les articles 25 et 26
+LAIm sont réservés.
+2
 
-qui sont commis
-1. par un nombre important de personnes lors de séditions, d'émeutes, d'échauffourées, de
-rébellions, de tumultes, etc.;
-2. par quelques individus dans le cadre des activités d'une organisation du pays ou de l'étranger
-qui, par la terreur ou d'autres mesures de violence, cherchent à atteindre des buts politiques ou
-sociaux.
-Art. 16
-Reconstruction
-1 Un bâtiment est réputé reconstruit lorsqu'il l'a été par le propriétaire ou par un tiers qui lui est assimilé,
+Aucune indemnité n’est allouée pour les parties de bâtiment utilisables pour la
+reconstruction.
+3
 
-au même endroit ou dans le voisinage, à un endroit mieux adapté, avec la même destination, dans sa
-grandeur et selon sa structure originelles ou en plus grand et en mieux.
-2 Si le bâtiment reconstruit ne remplit pas entièrement ces conditions, l'assurance immobilière décide en
+L’AIB n’a pas à rembourser les frais supplémentaires dus à une reconstruction accélérée pour des raisons d’exploitation ou pour d’autres motifs.
+4
 
-tenant compte équitablement de toutes les circonstances.
-Art. 17
-Reconstruction par des tiers
-Sont assimilées au propriétaire sinistré les personnes qui, au moment du sinistre, avaient un titre juridique
-à l'acquisition du bâtiment ou avaient acquis celui-ci du propriétaire en vertu du droit de succession ou du
-droit de famille, ainsi que les personnes qui, au moment du sinistre, étaient créanciers titulaires d'un droit
-de gage sur l'immeuble ou cautions et avaient acquis le bâtiment pour sauvegarder leurs intérêts; pour de
-justes motifs, d'autres personnes encore peuvent être assimilées au propriétaire.
-Art. 18
+En l’absence de reconstruction, l’indemnité est versée lorsque le lieu du sinistre a été aplani et déblayé.
 
-Reconstruction à un autre endroit
-Lorsqu'un bâtiment est reconstruit dans le voisinage et qu'il en résulte pour le propriétaire des avantages
-économiques importants, l'assurance immobilière peut réduire l'indemnité en conséquence, mais au
-maximum à la valeur vénale du bâtiment.
-Art. 19
-Reconstruction partielle
-Lorsque le bâtiment est reconstruit partiellement, l'indemnité afférente à la partie qui n'est pas reconstruite
-se calcule d'après l'article 31 de la loi [RSB 873.11].
-Art. 20
-Reconstruction en cas de dommage partiel
-En cas de dommage partiel, un bâtiment est reconstruit lorsque tous les dégâts sont réparés.
-Art. 21
-Indemnité de moins-value
-Pour les dégâts qui ne peuvent être réparés ou qui ne peuvent l'être qu'en engageant des frais
-manifestement disproportionnés, par exemple pour les fissures ou de simples défauts esthétiques, une
-indemnité de dépréciation équitable peut être accordée.
-Art. 22
-Valeur de démolition
-Est réputée valeur de démolition la valeur vénale des parties de bâtiment endommagées dans la mesure
-où elle dépasse les frais de leur démolition.
-VI. Marche à suivre en cas de sinistre
-Art. 23 [Teneur du 28. 3. 2006]
-Déclaration du sinistre
-1 Le propriétaire peut déclarer les sinistres à la commune ou à l'assurance immobilière.
-2 La commune transmet immédiatement la déclaration à l'assurance immobilière.
+873.111
 
-Art. 24
-Devoirs du préfet en cas de sinistre
-1 Le préfet procède à l'enquête officielle afin d'établir la cause du dommage (art. 39 de la loi [RSB
+4
 
-873.11]).
-2 Il ordonne l'ouverture d'une procédure pénale s'il existe des indices qu'un dommage est dû à une faute
+Art. 10 Taxe sur la valeur ajoutée
+1
+L’AIB rembourse les dépenses nécessaires à la réparation d’un dommage, la
+taxe sur la valeur ajoutée étant en principe incluse. Dans le cas d’ayants droit à
+la déduction de l’impôt préalable, le montant de la déduction de l’impôt préalable pouvant être revendiquée envers l’Intendance des impôts sera déduit.
+2
 
-ou si un autre acte punissable a été commis.
-3 Il ordonne le déblaiement du lieu du sinistre, il fait en particulier démolir les parties de bâtiment qui
+La déduction de l’impôt préalable n’a aucune incidence sur le taux de prime.
 
-menacent de s'effondrer; il prend les mesures nécessaires à la conservation des parties non détruites du
-bâtiment (construction de toits de fortune, etc.) et toutes autres mesures urgentes.
-Art. 25
-Principes d'indemnisation
-1 C'est la valeur de l'assurance au jour de l'évaluation du dommage qui est déterminante pour fixer
+5 Contributions à la prévention
+Art. 11 Contributions à la prévention des assureurs privés
+1
+La contribution à la prévention des compagnies d’assurance privées s’élève à
+cinq centimes par an et par 1000 francs de leur capital d’assurance de biens
+mobiliers dans le canton de Berne.
+Art. 12 Contribution de l’AIB à la prévention
+1
+La contribution de l’AIB à la prévention selon l’article 42, alinéa1 LAIm, est
+une partie intégrante du compte annuel, comptabilisée et décomptée séparément.
+Art. 13 Affectation des contributions à la prévention
+1
+Les contributions à la prévention au sens des articles 11 et 12 doivent être affectées à la prévention des dommages et à la lutte contre ceux-ci.
 
-l'indemnité.
-2 Aucune indemnité n'est accordée pour les parties du bâtiment utilisables pour la reconstruction.
-3 L'assurance immobilière n'a pas à rembourser les frais supplémentaires dus à une reconstruction
+6 Assurances complémentaires
+Art. 14 Principe de transparence
+1
+L’AIB ne peut pas réduire le prix des assurances complémentaires proposées
+par des produits de l’assurance obligatoire.
+2
 
-accélérée pour des raisons d'exploitation ou autres.
-Art. 26
-Versement de l'indemnité
-1 En cas de reconstruction, l'indemnité est versée lorsque le dommage est réparé. Lorsque le dommage
+Les assurances complémentaires au sens des articles 17 à 21 doivent être
+proposées par des sociétés affiliées de l’AIB.
+3
 
-est important, des acomptes peuvent être versés d'après l'avancement de la construction.
+Toutes les prestations perçues de l’AIB par les sociétés affiliées doivent être
+comptabilisées selon les principes commerciaux.
+4
 
-2 En l'absence de reconstruction, l'indemnité est versée lorsque le lieu du sinistre est aplani et déblayé.
+L’AIB ne peut mettre ses données à disposition des sociétés affiliées que
+dans le cadre de l’article 11 de la loi du 19 février 1986 sur la protection des
+données (LCPD)2).
 
-VII. Exclusion et refus d'admission
-Art. 27
-Exclusion et refus d'admission
-1 L'exclusion de l'assurance ou le refus de l'admission à l'assurance d'un bâtiment ne peut être prononcé
+2)
 
-que si le propriétaire a été sommé en vain d'écarter le risque dans un délai convenable.
-2 Dans des cas spéciaux, l'exclusion peut être prononcée immédiatement.
-3 Dès que le propriétaire a prouvé que le risque est écarté, l'assurance immobilière est tenue de
+RSB 152.04
 
-réadmettre le bâtiment à l'assurance.
-4 L'exclusion, le refus d'admission et la réadmission doivent être communiqués par écrit au propriétaire,
+5
 
-aux créanciers ayant un droit de gage sur l'immeuble, au bureau du registre foncier et à la commune.
-VIII. Police du feu et subsides d'extinction
-Art. 28
-Compétence
-Le Conseil-exécutif fixe les subsides d'extinction des sociétés d'assurance et le conseil d'administration
-ceux de l'assurance immobilière.
-Art. 29
-Affectation des subsides d'extinction
-1 Les subsides d'extinction doivent servir à la prévention des sinistres et à la lutte contre ceux-ci.
-2 Les subsides seront calculés en prenant équitablement en considération la valeur des choses
+873.111
 
-protégées.
-IX. Dispositions finales et transitoires
-Art. 30
-Concours de l'Etat et des communes
-1 Les communes doivent veiller à ce que, sur leur territoire, tous les bâtiments et projets de construction
+Art. 15 Fixation des primes
+1
+Les primes doivent être fixées selon les principes de l’économie d’entreprise.
+2
 
-qui doivent l'être, soient assurés auprès de l'assurance immobilière.
-2 Les préfets, en leur qualité d'autorités de surveillance des services de défense (art. 40, 44 à 47 du
+L’AIB tient convenablement compte de la notion de solidarité lors de la fixation des primes.
+Art. 16 Assurances d’objets assimilés aux bâtiments
+1
+Les objets assimilés aux bâtiments sont des produits distincts de l’activité de
+la construction (tels que ponts, citernes, fontaines, escaliers, débarcadères,
+murs de soutènement, piscines, silos) ou d’autres oeuvres créées par la main
+de l’homme complétant les possibilités d’utiliser des objets assimilés aux bâtiments.
+2
 
-décret relatif à la défense contre le feu et à la lutte contre les dommages dus aux éléments, du 26 mai
-1953 [Abrogé par L du 20. 1. 1994 sur la protection contre le feu et les services de défense (LPFSD); RSB
-871.11, nouveau titre du 25. 3. 2002: L sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP); ROB
-02–67]), conseillent l'assurance immobilière, en liaison avec les organismes régionaux de défense contre
+Le ou la propriétaire peut demander à l’AIB d’assurer des objets assimilés
+aux bâtiments.
+Art. 17 Assurances améliorant la couverture obligatoire et la prestation
+1
+En vue d’améliorer la couverture obligatoire et la prestation, la société affiliée
+compétente peut notamment:
+a
+b
+c
+d
+e
 
-le feu (associations des corps de sapeurs-pompiers de districts) sur la manière d'encourager la prévention
-des sinistres et la lutte contre ceux-ci et sur celle d'utiliser les subsides d'extinction.
-3 Les bureaux du registre foncier sont tenus d'établir gratuitement, à l'intention de l'assurance immobilière,
+assurer des dommages qui sont survenus par l’action de tiers, personnes
+ou animaux,
+assurer le service d’un intérêt sur le paiement de l’indemnité,
+proposer une couverture à la valeur à neuf en cas de dépréciations de
+plus de 40 pour cent,
+proposer une assurance des travaux en cours forfaitaire,
+assurer des frais de déblaiement plus élevés ou des mesures préventives
+immédiates.
 
-les extraits nécessaires.
-4 Les tribunaux pénaux sont tenus de mettre gratuitement les dossiers à la disposition de l'assurance
+Art. 18 Assurances des alentours de bâtiments
+1
+La société affiliée compétente peut proposer des assurances en cas de dommages aux alentours de bâtiments consécutifs à des événements assurés.
+2
 
-immobilière.
-Art. 31
-Dissolution des caisses de district
-1 L'assurance immobilière édicte les dispositions relatives à la fusion des patrimoines des caisses de
+Est notamment réputée assurance des alentours de bâtiments l’assurance
+pour les frais de déblaiement et de remise en état causés par des dégâts survenus aux alentours immédiats de bâtiments ou pour la couverture de dommages occasionnés à des objets assimilés aux bâtiments.
+Art. 19 Assurances limitées contre les séismes
+1
+La société affiliée compétente peut proposer des assurances contre les
+séismes, avec des prestations limitées.
 
-district avec celui de la caisse centrale.
-2 L'assurance immobilière doit veiller à ce que les contacts avec les propriétaires de bâtiments et les
+873.111
 
-communes par le truchement des préfets soient également maintenus après la dissolution des caisses de
-district.
-3 Les dispositions sont soumises à l'approbation du Conseil-exécutif.
+6
 
-Art. 32
+2
 
-Prescriptions abrogées
-Sont abrogés dès l'entrée en vigueur du présent décret:
-1. le décret relatif aux estimations du service de l'assurance immobilière, du 18 novembre 1914;
-2. le décret concernant l'administration de l'établissement cantonal d'assurance immobilière, du 12
-mars 1919;
-3. le décret concernant l'emploi des subventions destinées à améliorer les mesures de préservation
-contre l'incendie, du 3 février 1938.
-Berne, 3 février 1971
-Au nom du Grand Conseil,
-le président: Cattin
-le chancelier e. r.: Kehrli
-Appendice
-Modifications
-12.2.1976 D
-BL 1976/39; en vigueur dès le 12. 2. 1976
-23.3.1992 D
-BL 1992/113; D concernant l'organisation de la Direction de l'économie publique (art. 14); en vigueur dès
-le 1. 1. 1993
-28.3.2006 D
-ROB 08–135; D sur la réforme de l'administration cantonale décentralisée; en vigueur dès le 1. 1. 2010
-(ROB 09–90) [ACE no 1248 du 1. 7. 2009]
+Est réputée assurance contre les séismes l’assurance contre les dommages
+causés à des bâtiments par un séisme.
+Art. 20 Assurances limitées contre des actes de terrorisme et des troubles
+1
+La société affiliée compétente peut proposer des assurances contre les dommages causés à des bâtiments par des actes de terrorisme ou des troubles,
+avec des prestations limitées.
+2
+
+Est réputée terrorisme l’activité d’une organisation nationale ou étrangère qui
+cherche à réaliser des objectifs politiques ou sociaux par des mesures comportant un recours à la violence.
+3
+
+Sont notamment réputés troubles des séditions, des émeutes, des insurrections, des échauffourées, des rébellions et des tumultes, dans la mesure où un
+nombre considérable de personnes y prennent part.
+Art. 21 Assurances dégâts d’eau à des bâtiments
+1
+La société affiliée compétente peut proposer des assurances dégâts d’eau à
+des bâtiments pour des cas qui ne sont pas couverts par l’assurance obligatoire.
+
+7 Dispositions d’exécution
+Art. 22 Conditions générales d’assurance
+1
+L’AIB et ses sociétés affiliées concrétisent la forme des assurances proposées, au moyen de conditions générales d’assurance.
+Art. 23 Détermination des valeurs d’assurance
+1
+Le ou la propriétaire de maison peut demander une nouvelle estimation, au
+plus tôt cinq ans après la dernière estimation du bâtiment. Une estimation peut
+être également sollicitée après une mutation, une modification essentielle du
+volume d’un bâtiment ou de l’utilisation d’un bâtiment, ou à la suite d’investissements entraînant des plus-values qui doivent être prouvées.
+2
+3
+
+L’AIB peut en tout temps effectuer une estimation de bâtiment à son gré.
+
+L’AIB peut exiger une contribution aux coûts des estimations effectuées dans
+le domaine de l’assurance obligatoire. L’AIB peut recourir à des tiers pour effectuer des estimations.
+
+7
+
+873.111
+
+Art. 24 Participation du canton et des communes
+1
+Les communes veillent à ce que tous les bâtiments et projets de construction
+devant être assurés sur leur territoire le soient auprès de l’AIB.
+2
+
+Les bureaux du registre foncier doivent établir gratuitement les extraits requis
+par l’AIB.
+3
+
+Les autorités de poursuite pénale doivent remettre gratuitement les dossiers
+d’instruction à l’AIB.
+Art. 25 Numérotation des bâtiments
+1
+Les bâtiments doivent être numérotés par les communes conformément à la
+législation sur la mensuration officielle et sur les routes.
+2
+
+L’AIB peut mettre les plaquettes avec les numéros de bâtiments gratuitement
+à la disposition des communes.
+3
+
+Dans ses systèmes, l’AIB utilise l’identificateur bernois de bâtiment.
+
+8 Dispositions transitoires et finales
+Art. 26 Maintien de la couverture limitée pour actes de terrorisme et troubles
+intérieurs
+1
+Jusqu’au moment où une société affiliée propose une assurance selon l’article 20, l’AIB peut proposer gratuitement au ou à la propriétaire de maison une
+couverture limitée pour des dommages causés directement ou indirectement
+par des actes de terrorisme ou des troubles intérieurs.
+Art. 27 Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 2011.
+
+Berne, le 27 octobre 2010
+
+Au nom du Conseil-exécutif,
+le président: Perrenoud
+le chancelier: Nuspliger
+
+873.111
+
+8
+
+Tableau des modifications par date de décision
+Décision
+27.10.2010
+
+Entrée en vigueur
+01.01.2011
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+10-101
+
+9
+
+873.111
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+
+27.10.2010
+
+Entrée en vigueur
+01.01.2011
+
+Modification
+
+Référence ROB
+
+première version
+
+10-101
