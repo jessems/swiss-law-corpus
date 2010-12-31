@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.1"
 title: "Loi sur l’action sociale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/48403/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9128"
 format: "pdf"
 ---
@@ -22,37 +22,34 @@ arrête :
 CHAPITRE PREMIER : Dispositions générales
 But
 
-Article premier 1 La présente loi est basée sur le principe de la solidarité
-et vise au renforcement de la cohésion sociale.
+Article premier 1 La présente loi est basée sur le principe de la solidarité et
+vise au renforcement de la cohésion sociale.
 2
 
 Elle a pour but :
 
 a) de prévenir les causes de pauvreté et d'exclusion sociale;
 b) d'apporter l'aide sociale nécessaire aux personnes dans le besoin;
-c) de favoriser l'autonomie et l'intégration sociales et professionnelles
-des personnes en difficulté;
+c) de favoriser l'autonomie et l'intégration sociales et professionnelles des
+personnes en difficulté;
 d) d'assurer la coordination de l'action sociale dans le Canton.
 Terminologie
 
-Art. 2
-Les termes de la présente loi désignant des personnes
-s’appliquent indifféremment aux femmes et aux hommes.
+Art. 2 Les termes de la présente loi désignant des personnes s’appliquent
+indifféremment aux femmes et aux hommes.
 
 Action sociale
 
 Art. 3 L'action sociale comprend l'ensemble des mesures dispensées par
-l'Etat, les communes et d'autres institutions publiques ou privées pour
-venir en aide aux personnes en proie à des difficultés sociales ou
-dépourvues des moyens nécessaires pour satisfaire leurs besoins
-essentiels.
+l'Etat, les communes et d'autres institutions publiques ou privées pour venir
+en aide aux personnes en proie à des difficultés sociales ou dépourvues
+des moyens nécessaires pour satisfaire leurs besoins essentiels.
 
 Moyens
 
 Art. 4 L'action sociale s'exerce par les moyens suivants :
 a) des mesures d'information et de prévention;
-b) de l'aide sociale, accordée sous forme d'aide personnelle ou
-matérielle;
+b) de l'aide sociale, accordée sous forme d'aide personnelle ou matérielle;
 c) des mesures d'insertion;
 d) du soutien à des institutions publiques ou privées.
 
@@ -672,11 +669,9 @@ suppression d'établissements appartenant à ce dernier, font l'objet d'un
 arrêté du Parlement.
 4. Surveillance
 
-Art. 56 1 Les homes d'enfants, les foyers d'accueil, les ateliers d'insertion
-ainsi que les ateliers, foyers et appartements protégés pour personnes
-handicapées et pour personnes souffrant d'alcoolisme ou d'autres
-dépendances, sont placés sous la surveillance du Service de l'action
-sociale.
+Art. 56 1 Les homes d'enfants, les familles d'accueil, les maisons de retraite
+et les ateliers d'insertion sont placés sous la surveillance du Service de
+l'action sociale.12)
 2
 
 Le Gouvernement règle l'organisation et la direction des établissements
@@ -1095,6 +1090,13 @@ application de la loi fédérale sur le partenariat enregistré entre personnes 
 11)
 Nouvelle teneur selon le ch. XXlll de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+12)
+Nouvelle teneur selon l'article 45 de la loi du 16 juin 2010 sur l'organisation
+gérontologique (RSJU 810.41), en vigueur depuis le 1er janvier 2011
 2)
 
 19
+
+850.1
+
+20
