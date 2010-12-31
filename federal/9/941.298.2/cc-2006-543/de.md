@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/543"
 title: "Verordnung vom 5. Juli 2006 über die Gebühren des Eidgenössischen Instituts für Metrologie (GebV-METAS)"
 short: "GebV-METAS"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-543-20070101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-543-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Bundesamtes für Metrologie
 (GebV-METAS)
-vom 5. Juli 2006 (Stand am 29. August 2006)
+vom 5. Juli 2006 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 20 des Bundesgesetzes vom 9. Juni 19771 über das Messwesen,
@@ -58,18 +58,6 @@ Gebührenbemessung
 1 Die Gebühr wird nach Zeitaufwand festgelegt.
 2 Der Stundenansatz beträgt:
 
-a.
-
-für Mitarbeitende des Administrativbereichs
-
-120 Franken;
-
-b.
-
-für Mitarbeitende der Metrologiebereiche
-
-205 Franken.
-
 AS 2006 3439
 1
 SR 941.20
@@ -81,9 +69,29 @@ SR 172.010.1
 1
 
 941.298.2
-Art. 5
 
 Handel
+
+a.
+
+für Mitarbeitende des Administrativbereichs
+
+Fr. 126.–
+
+b.
+
+für Mitarbeitende der Metrologiebereiche
+
+Fr. 215.– 4
+
+Art. 4a5
+
+Anpassung an die Teuerung
+
+Das Eidgenössische Justiz- und Polizeidepartement kann die Stundenansätze jeweils
+auf den nächstfolgenden Jahresanfang an die Erhöhung des Landesindexes der
+Konsumentenpreise anpassen, sofern die Erhöhung seit Inkrafttreten dieser Verordnung oder seit der letzten Anpassung 5 Prozent oder mehr beträgt.
+Art. 5
 
 Gebührenzuschlag
 
@@ -121,9 +129,26 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. November 20024 über die Gebühren des Bundesamtes für
+Die Verordnung vom 6. November 20026 über die Gebühren des Bundesamtes für
 Metrologie wird aufgehoben.
+
+4
+5
+6
+
+2
+
+Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011
+(AS 2009 4803).
+Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011
+(AS 2009 4803).
+[AS 2002 4342, 2006 1089 Ziff. III 5]
+
+Gebühren des Bundesamtes für Metrologie
+
 Art. 9
+
+941.298.2
 
 Übergangsbestimmung
 
@@ -139,8 +164,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
+3
+
+941.298.2
+
 4
 
-2
-
-[AS 2002 4342, 2006 1089 Ziff. III 5]
+Handel
