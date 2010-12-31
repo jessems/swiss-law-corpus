@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/704"
 title: "Ordonnance du 8 novembre 2006 sur les émoluments perçus par le DDPS (Ordonnance sur les émoluments du DDPS, OEmol-DDPS)"
 short: "OEmol-DDPS"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-704-20070101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/704/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-704-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les émoluments perçus par le DDPS
 172.045.103
 
 (Ordonnance sur les émoluments du DDPS, OEmol-DDPS)
-du 8 novembre 2006 (Etat le 28 novembre 2006)
+du 8 novembre 2006 (Etat le 1er janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement
@@ -82,6 +82,13 @@ Emoluments et frais perçus par l'administration fédérale
 
 impliquant un important engagement de personnel ou de matériel, l’autorisation doit
 au préalable être approuvée par le Secrétariat général.
+Art. 4a3
+
+Coûts d’exploitation de la Centrale nationale d’alarme (CENAL)
+
+Les exploitants d’installations nucléaires doivent participer aux coûts d’exploitation
+de la CENAL auprès de l’Office fédéral de la protection de la population (OFPP)
+dans la mesure où ces dépenses concernent les installations nucléaires.
 Art. 5
 
 Calcul des émoluments
@@ -93,23 +100,41 @@ tion des charges, pour autant qu’aucun forfait n’ait été fixé à l’anne
 
 figurant à l’annexe sont applicables. Les frais du matériel utilisé sont en principe
 inclus dans ces tarifs horaires.
-3 Les tarifs horaires de vols ne comprennent pas les frais du personnel d’accompa-
+3 Les prestations de vol sont facturées compte tenu de l’ensemble des coûts affé-
 
-gnement (Cabin Crew), de leur hébergement et de leurs repas, des assurances spéciales (p.ex. pour des engagements dans des régions de conflit), ainsi que les travaux de
-préparation et d’achèvement de l’engagement. Ces débours font l’objet d’une facture
-séparée.
-4 Les tarifs horaires pour les prestations de vol des Forces aériennes, qui ne figurent
+rents. Ces derniers se composent, d’une part, des tarifs horaires de vol des Forces
+aériennes au sens du ch. 2 de l’annexe, d’autre part, des frais liés:
+a.
 
-pas dans l’annexe, sont fixés en rapport avec les tarifs appliqués sous ch. 2 de
-l’annexe.
+aux assurances spécifiques à contracter;
+
+b.
+
+aux prestations qui ne sont pas en rapport avec le vol proprement dit et qui
+sont fournies par les Forces aériennes à titre exceptionnel et à la demande du
+mandant;
+
+c.
+
+aux dépassements ou économies notables de frais de carburant.4
+
+4 ...5
 5 Sont également considérés comme frais assujettis à indemnisation les frais de
 
-TVA, conformément à l’art. 6, al. 2, OGEmol3.
+TVA, conformément à l’art. 6, al. 2, OGEmol6.
 Art. 6
 
 Majoration
 
 Une majoration de 50 % au plus est perçue:
+
+3
+4
+5
+6
+
+2
+
 a.
 
 pour des prestations fournies en dehors des heures de travail ordinaires ou
@@ -120,7 +145,18 @@ b.
 pour du matériel supplémentaire qui doit être acquis pour la prestation
 demandée ou pour des charges exceptionnelles de matériel.
 
+Introduit par l'art. 20 ch. 1 de l'O du 20 oct. 2010 sur la protection d'urgence, en vigueur
+depuis le 1er janv. 2011 (RO 2010 5191).
+Nouvelle teneur selon le ch. I de l'O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5447).
+Abrogé par le ch. I de l'O du 17 nov. 2010, avec effet au 1er janv. 2011 (RO 2010 5447).
+RS 172.041.1
+
+Emoluments du DDPS
+
 Art. 7
+
+172.045.103
 
 Renonciation aux émoluments, réduction et remise d’émoluments
 
@@ -132,20 +168,7 @@ ments ainsi que pour leur réduction ou leur remise, conformément aux art. 3, a
 
 d’émoluments s’ils n’en prélèvent pas à l’égard de la Confédération pour des prestations fournies simultanément ou s’ils offrent une contre-prestation en compensation
 des émoluments.
-
-3
-4
-
-2
-
-RS 172.041.1
-RS 172.041.1
-
-Emoluments du DDPS
-
 Art. 8
-
-172.045.103
 
 Abrogation du droit en vigueur
 
@@ -155,36 +178,20 @@ Art. 9
 
 Modification du droit en vigueur
 
-L’ordonnance du 8 décembre 1997 réglant l’engagement de moyens militaires dans
-le cadre d’activités civiles et d’activités hors du service6 est modifiée comme suit:
-Art. 1
-...
-Art. 6, al. 3
-...
-Art. 7, al. 4
-Abrogé
-Titre précédant l’art. 10
-...
-Art. 10
-...
-Art. 11 et 12
-Abrogés
-Art. 13, al. 1
-...
-Art. 17, al. 3
-...
+...7
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
+4
 5
-6
+7
 
+RS 172.041.1
 [RO 1991 91, 1997 2779 ch. II 27, 1998 2653, 2002 127]
-RS 510.212. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2006 4647.
 
 3
 
@@ -192,10 +199,10 @@ ordonnance.
 
 Emoluments et frais perçus par l'administration fédérale
 
-Annexe
+Annexe8
 (art. 5)
 
-Tarifs
+Tarifs horaires et forfaits
 1
 
 Tarifs horaires pour le personnel de la Confédération
@@ -209,7 +216,8 @@ assurée par la personne
 
 90.– à 150.–
 
-Prestations des Forces aériennes
+Tarifs horaires pour les prestations de vol
+des Forces aériennes
 Type d’avion
 
 Tarif horaire
@@ -218,44 +226,70 @@ Tarif horaire
 
 Falcon 50
 
-8 000.–
-
 2.2
 
 Excel Citation
 
-5 500.–
+6 200.–
 
 2.3
 
-Lear Jet
+Beech 1900D
 
-5 000.–
+4 650.–
 
 2.4
 
-Super Puma/Cougar
+Super King Air
 
-10 500.–
+4 500.–
 
 2.5
 
-Dauphin
+Porter PC-6
 
-6 200.–
+2 300.–
 
 2.6
 
-Alouette III
+PC-12
 
-2 600.–
+5 000.–
 
 2.7
 
-Drone ADS-95
-(sans accompagnement par une Alouette III)
+Twin Otter
+
+3 200.–
+
+2.8
+
+Super Puma/Cougar
+
+10 900.–
+
+2.9
+
+EC 635
+
+5 300.–
+
+2.10
+
+Drone ADS-95 (sans aéronef d’accompagnement)
 
 7 300.–
+
+8
+
+4
+
+8 600.–
+
+Mise à jour selon le ch. II de l'O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5447).
+
+Emoluments du DDPS
 
 3
 
@@ -267,7 +301,7 @@ Emoluments d’études et d’examen
 
 3.2
 
-4
+172.045.103
 
 Emoluments pour les examens passés par les étudiants de la
 HEFSM
@@ -280,3 +314,11 @@ Francs
 100.–
 
 700.–
+
+5
+
+172.045.103
+
+6
+
+Emoluments et frais perçus par l'administration fédérale
