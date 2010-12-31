@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "fr"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/121806/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -358,8 +358,8 @@ peuvent faire l'objet d'un recours auprès de la Direction de la justice, des af
 affaires ecclésiastiques [Teneur du 10. 11. 1993] .
 3 Les décisions sur recours rendues par la Direction de la justice, des affaires communales et des affaires
 
-ecclésiastiques peuvent être attaquées devant la Cour d'appel de la Cour suprême (art. 26c, al. 3 de la loi
-du 28 mai 1911 sur l'introduction du Code civil suisse [LiCCS] [RSB 211.1]). [Teneur du 3. 12. 2003]
+ecclésiastiques peuvent être attaquées devant la Cour suprême [Teneur du 27. 10. 2010] (art. 26c, al. 3 de
+la loi du 28 mai 1911 sur l'introduction du Code civil suisse [LiCCS] [RSB 211.1]). [Teneur du 3. 12. 2003]
 4 Pour le reste, la procédure est régie par les dispositions de la loi sur la justice administrative [RSB
 
 155.21]. [Teneur du 3. 7. 1985]
@@ -422,3 +422,7 @@ ROB 05–128; en vigueur dès le 1. 1. 2006
 ROB 08–29; en vigueur dès le 1. 5. 2008
 12.11.2008 O
 ROB 08–128; en vigueur dès le 1. 2. 2009
+
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
