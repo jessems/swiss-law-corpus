@@ -1,73 +1,66 @@
 ---
 jurisdiction: "UR"
 number: "1.1205"
-title: "REGLEMENT zur Fachstelle für Frauenfragen der kantonalen Verwaltung und zum Bundesgesetz über die Gleichstellung von Frau und Mann"
+title: "Reglement zur Fachstelle für Frauenfragen der kantonalen Verwaltung und zum Bundesgesetz über die Gleichstellung von Frau und Mann"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/87610/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/1.1205/versions/1001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17770"
-format: "pdf"
+format: "lexwork"
 ---
 
 1.1205
-REGLEMENT
-zur Fachstelle für Frauenfragen der kantonalen Verwaltung und
-zum Bundesgesetz über die Gleichstellung von Frau und Mann
-(vom 18. Dezember 1995 1 ; Stand am 1. Januar 2007)
+
+Reglement<br>zur Fachstelle für Frauenfragen der kantonalen Verwaltung und zum Bundesgesetz über die Gleichstellung von Frau und Mann
+
+Vom 18.12.1995 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 94 Absatz 1 Kantonsverfassung 2 und auf Artikel 11
-Gleichstellungsgesetz 3 ,
+
+gestützt auf Artikel 94 Absatz 1 Kantonsverfassung (RB 1.1101) und auf Artikel 11 Gleichstellungsgesetz (SR 151.1),
+
 beschliesst:
-Artikel 1
 
-Zweck
+###### Artikel 1 \* Zweck
 
-1 Dieses
+<sup>1</sup> Dieses Reglement regelt Aufgaben und Besetzung der Fachstelle für Frauenfragen der kantonalen Verwaltung.
 
-Reglement regelt Aufgaben und Besetzung der Fachstelle für
-Frauenfragen der kantonalen Verwaltung.
-2 Es vollzieht das Bundesgesetz vom 24. März 1995 über die Gleichstellung
-von Frau und Mann (Gleichstellungsgesetz, GlG).
-Artikel 2
+<sup>2</sup> Es vollzieht das Bundesgesetz vom 24. März 1995 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG).
 
-Fachstelle für Frauenfragen
+###### Artikel 2 Fachstelle für Frauenfragen
 
-Der Regierungsrat beauftragt eine Ombudsfrau, Frauenfragen in der kantonalen Verwaltung zu bearbeiten und zu koordinieren. Sie ist die Fachstelle
-für Frauenfragen der kantonalen Verwaltung.
-Artikel 3
+<sup>1</sup> Der Regierungsrat beauftragt eine Ombudsfrau, Frauenfragen in der kantonalen Verwaltung zu bearbeiten und zu koordinieren. Sie ist die Fachstelle für Frauenfragen der kantonalen Verwaltung.
 
-Schlichtungsstelle
+###### Artikel 3 \* …
 
-Als Schlichtungsstelle im Sinne des Artikels 11 des Gleichstellungsgesetzes
-amtet die Fachstelle für Frauenfragen der kantonalen Verwaltung.
-Artikel 4
+###### Artikel 4 \* Sekretariat
 
-Sekretariat
+<sup>1</sup> Das Landammannamt besorgt das Sekretariat der Fachstelle für Frauenfragen. \*
 
-Die Direktion des Innern besorgt das Sekretariat der Fachstelle für Frauenfragen und der Schlichtungsstelle.
+###### Artikel 5 Inkrafttreten
 
-___________
-1
-2
-3
+<sup>1</sup> Dieses Reglement tritt am 1. Juli 1996 in Kraft. Artikel 2 tritt vorzeitig am 1. Januar 1996 in Kraft.
 
-AB vom 29. Dezember 1995
-RB 1.1101
-SR 151.1
+AB 29.12.1995
 
-1
+# Änderungstabelle - Nach Beschluss
 
-1.1205
-Artikel 5
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 18.12.1995 | 01.01.1996 | Erlass | Erstfassung | AB 29.12.1995 |
+| 18.12.1995 | 01.07.1996 | Artikel 1 | eingefügt | AB 29.12.1995 |
+| 18.12.1995 | 01.07.1996 | Artikel 3 | eingefügt | AB 29.12.1995 |
+| 18.12.1995 | 01.07.1996 | Artikel 4 | eingefügt | AB 29.12.1995 |
+| 07.12.2010 | 01.01.2011 | Artikel 3 | aufgehoben | AB 17.12.2010 |
+| 07.12.2010 | 01.01.2011 | Artikel 4 Abs. 1 | geändert | AB 17.12.2010 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Dieses Reglement tritt am 1. Juli 1996 in Kraft. Artikel 2 tritt vorzeitig am
-1. Januar 1996 in Kraft.
-
-Im Namen des Regierungsrates
-Der Landammann: Alberik Ziegler
-Der Kanzleidirektor: Dr. Peter Huber
-
-2
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.12.1995 | 01.01.1996 | Erstfassung | AB 29.12.1995 |
+| Artikel 1 | 18.12.1995 | 01.07.1996 | eingefügt | AB 29.12.1995 |
+| Artikel 3 | 18.12.1995 | 01.07.1996 | eingefügt | AB 29.12.1995 |
+| Artikel 3 | 07.12.2010 | 01.01.2011 | aufgehoben | AB 17.12.2010 |
+| Artikel 4 | 18.12.1995 | 01.07.1996 | eingefügt | AB 29.12.1995 |
+| Artikel 4 Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | AB 17.12.2010 |
