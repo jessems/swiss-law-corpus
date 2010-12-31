@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "231.110"
 title: "Justizverordnung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/83096/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16825"
 format: "pdf"
 ---
@@ -2335,11 +2335,9 @@ vom 28. August 197428
 h) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Rechtshilfe
 und die interkantonale Zusammenarbeit in Strafsachen und die Anpassung
 der Gerichtsordnung vom 23. März 199429
-i)
-Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat
+i) Kantonsratsbeschluss über den Beitritt des Kantons Schwyz zum Konkordat
 über die Vollstreckung von Zivilurteilen vom 26. Oktober 197730
-j)
-Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung
+j) Kantonsratsbeschluss über den Beitritt zum Konkordat über die Gewährung
 gegenseitiger Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche
 vom 18. Mai 197231
 SRSZ 1.2.2011
@@ -2890,7 +2888,7 @@ SRSZ 1.2.2011
 21
 Inkraftsetzung der §§ 23, 24, 34, 47, 48 Bst. h und i, 50, 53 bis 55, 59, 63, 64, 114,
 Anhang Ziffer 4/§ 77 Bst. e am 1. April 2010 (Abl 2010 643) und die übrigen Bestimmungen
-am 1. Januar 2011 (Abl 2010 1508). Änderung vom 17. März 2010 ist am 1. Januar 2010 in
+am 1. Januar 2011 (Abl 2010 1508). Änderung vom 17. März 2010 ist am 1. Januar 2011 in
 Kraft getreten (Abl 2010 2291).
 22
 SRSZ 231.110; GS 16-427.
