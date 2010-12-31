@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/49062/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49068/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ PCG 1995/96, 399, 488
 7) CS 210
 8) versiun tenor CR dals 16 da december 2008; entrà en vigur il 1. da schaner 2009
 
-1-1-2009
+1-1-2011
 
 1
 
@@ -68,18 +68,18 @@ Art. 4
 1 1)
 Il dretg sin il pajament anticipà da contribuziuns al mantegniment exista mo, uschenavant ch'ils suandants limits d'entrada na vegnan betg surpassads ensemen cun las contribuziuns al mantegniment anticipadas:
 a) tar il genitur senza obligaziun che viva sulet in'entrada annuala da
-44 505 francs plus 7 427 francs per mintga uffant supplementar cun
+44 616 francs plus 7 445 francs per mintga uffant supplementar cun
 dretg da mantegniment;
 b) tar il genitur senza obligaziun ch'è maridà u che viva en ina relaziun
-sumeglianta a la lètg in'entrada annuala netta da 59 359 francs inclusiv l'entrada da la partenaria u dal partenari plus 7 427 francs per
+sumeglianta a la lètg in'entrada annuala netta da 59 507 francs inclusiv l'entrada da la partenaria u dal partenari plus 7 445 francs per
 mintga uffant supplementar cun dretg da mantegniment;
-c) tar la mesa orfna u tar il mez orfen in'entrada annuala netta da 14 854
+c) tar la mesa orfna u tar il mez orfen in'entrada annuala netta da 14 891
 francs.
 2
 Sch'il genitur senza obligaziun ubain sche sia partenaria u sche ses partenari sto procurar per il mantegniment d'uffants che n'èn betg affidads a sia
 tgira, s'augmenta il limit d'entrada per l'import dals pajaments da mantegniment effectivs.
 3 2)
-La part da tut la facultad netta che surpassa l'import liber da 74 215
+La part da tut la facultad netta che surpassa l'import liber da 74 400
 francs vegn quintada per in 10avel tar l'entrada.
 Art. 5 3)
 1
@@ -99,8 +99,8 @@ facultad dal genitur senza obligaziun.
 Per l'interpretaziun da dumondas dispitaivlas tenor l'alinea 1 vegn dal
 rest applitgà confurm al senn il dretg chantunal da taglia.
 
-1) versiun tenor CR dals 16 da december 2008; entrà en vigur il 1. da schaner 2009
-2) versiun tenor CR dals 16 da december 2008; entrà en vigur il 1. da schaner 2009
+1) versiun tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
+2) versiun tenor CR dals 21 da december 2010; entrà en vigur il 1. da schaner 2011
 3) versiun tenor CCG dals 29 da november 1995; M dals 22 d'avust 1993, 269;
 
 PCG 1995/96, 399, 488
@@ -108,7 +108,7 @@ PCG 1995/96, 399, 488
 
 2
 
-1-1-2009
+1-1-2011
 
 Pajament anticipà al mantegniment per uffants cun dretg da mantegniment
 
@@ -156,7 +156,7 @@ PCG 1995/96, 399, 488
 
 cussegl grond a la lescha federala davart il partenadi registrà da pèrs da la
 medema schlattaina, CUL 2007, 1028; entrà en vigur il 1. d'avrigl 2007
-1-1-2009
+1-1-2011
 
 3
 
@@ -166,8 +166,8 @@ Pajament anticipà al mantegniment per uffants cun dretg da mantegniment
 Mintga midada da las relaziuns preschentadas en la dumonda (maridaglia, maiorennitad, mort, midada da la patruna u dal patrun, entrada, facultad e.u.v.) sto vegnir communitgada immediatamain a l'autoritad communala ch'è cumpetenta per il pajament anticipà.
 3
 
-Transiziun da la
-pretensiun
+Transiziun
+da la pretensiun
 
 Restituziun
 
@@ -207,4 +207,4 @@ CUL 2006, FUC 4266; entrà en vigur il 1. da schaner 2007
 
 4
 
-1-1-2009
+1-1-2011

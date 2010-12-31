@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "215.050"
 title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen für unterhaltsberechtigte Kinder"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/49062/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49068/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9258"
 format: "pdf"
 ---
@@ -33,7 +33,7 @@ presa di domicilio.
 Art. 3 8)
 I contributi al mantenimento vengono anticipati al massimo fino a un Limite
 a) Prestazioni
-importo di 742 franchi al mese per ogni figlio.
+importo di 744 franchi al mese per ogni figlio.
 
 1) Testo giusta DGC del 29 nov. 1995; M del 22 ago. 1993, 269; PGC 1995/96,
 
@@ -48,7 +48,7 @@ importo di 742 franchi al mese per ogni figlio.
 7) RS 210
 8) Testo giusta DG del 16 dicembre 2008; entrato in vigore il 1° gennaio 2009
 
-1.1.2009
+1.1.2011
 
 1
 
@@ -66,23 +66,23 @@ Ordinanza sull'anticipo di contributi
 Art. 4
 1 1)
 Il diritto all'anticipo di contributi al mantenimento sussiste soltanto
-nella misura in cui insieme con i contributi anticipati non vengano
-superati i seguenti limiti di reddito:
+nella misura in cui con i contributi anticipati non vengano superati i
+seguenti limiti di reddito:
 a) per il genitore solo e non soggetto all'obbligo di contributo un reddito
-annuo lordo di 44 505 franchi più 7 427 franchi per ogni altro figlio
-avente diritto al mantenimento;
+annuo di 44 616 franchi più 7 445 franchi per ogni altro figlio avente
+diritto al mantenimento;
 b) per il genitore non soggetto all'obbligo di contributo, coniugato o
-vivente in un rapporto simile al matrimonio, un reddito annuo lordo
-composto dal reddito proprio e da quello del partner di 59 359 franchi
-più 7 427 franchi per ogni altro figlio avente diritto al mantenimento;
-c) per l'orfano di un genitore un reddito annuo lordo di 14 854 franchi.
+vivente in un rapporto simile al matrimonio, un reddito annuo netto
+composto dal reddito proprio e da quello del partner di 59 507 franchi
+più 7 445 franchi per ogni altro figlio avente diritto al mantenimento;
+c) per l'orfano di un genitore un reddito annuo netto di 14 891 franchi.
 2
 Se il genitore non soggetto all'obbligo di contributo o il suo partner deve
 provvedere al mantenimento di figli, di cui non ha la custodia, il limite di
 reddito viene aumentato dell'importo degli alimenti effettivi.
 3 2)
 Un decimo di quella parte della sostanza netta complessiva che supera
-la franchigia di 74 215 franchi viene aggiunto al reddito.
+la franchigia di 74 400 franchi viene aggiunto al reddito.
 Art. 5 3)
 1
 Sono considerati reddito lordo determinante tutti i proventi una tantum e
@@ -101,8 +101,8 @@ Gli importi di cui agli articoli 3 e 4 devono essere adeguati dal Governo
 ogni due anni per l'inizio dell'anno alla variazione dell'indice nazionale
 dei prezzi al consumo.
 
-1) Testo giusta DG del 16 dicembre 2008; entrato in vigore il 1° gennaio 2009
-2) Testo giusta DG del 16 dicembre 2008; entrato in vigore il 1° gennaio 2009
+1) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
+2) Testo giusta DG del 21 dicembre 2010; entrato in vigore il 1° gennaio 2011
 3) Testo giusta DGC del 29 nov. 1995; M del 22 ago. 1993, 269; PGC 1995/96,
 
 399, 488
@@ -110,7 +110,7 @@ dei prezzi al consumo.
 
 2
 
-1.1.2009
+1.1.2011
 
 Ordinanza sull'anticipo di contributi
 
@@ -158,7 +158,7 @@ all'autorità comunale competente per l'anticipo.
 
 legge federale sull'unione domestica registrata di coppie omosessuali, art. 1, n.
 1, AGS 2007, FUC 1028; entrato in vigore il 1° apr. 2007
-1.1.2009
+1.1.2011
 
 3
 
@@ -206,4 +206,4 @@ Gran Consiglio in relazione alla riorganizzazione dell'Amministrazione cantonale
 
 4
 
-1.1.2009
+1.1.2011
