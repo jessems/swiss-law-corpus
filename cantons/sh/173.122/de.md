@@ -1,141 +1,112 @@
 ---
 jurisdiction: "SH"
 number: "173.122"
-title: "Verordnung des Obergerichts über die Entschädigung der Zeuginnen, Zeugen, Sachverständigen, Übersetzer und Übersetzerinnen in Zivilprozessen und im Verfahren vor Verwaltungsgericht"
+title: "Verordnung des Obergerichts über Entschädigungen im Gerichtsverfahren"
 lang: "de"
-version: "1994-11-01"
-source: "https://www.lexfind.ch/tolv/73215/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/173.122/versions/1425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14479"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.122
 
-Verordnung des Obergerichts
-über die Entschädigung der Zeuginnen, Zeugen,
-Sachverständigen, Übersetzer und Übersetzerinnen
-in Zivilprozessen und im Verfahren vor
-Verwaltungsgericht
+Verordnung des Obergerichts über Entschädigungen im Gerichtsverfahren \*
+
 (Entschädigungsverordnung)
-vom 21. Oktober 1994
+
+Vom 21.10.1994 (Stand 01.01.2011)
 
 Das Obergericht des Kantons Schaffhausen,
-gestützt auf Art. 81 Abs. 1 der Kantonsverfassung vom 24. März 1876 1),
-Art. 215 der Zivilprozessordnung für den Kanton Schaffhausen vom
-3. September 1951 2) sowie Art. 50 des Gesetzes über den Rechtsschutz in
-Verwaltungssachen 3),
-verordnet:
 
-I. Entschädigung der Zeuginnen und Zeugen
-§ 1
-Zeuginnen und Zeugen, die ihre gesetzliche Pflicht erfüllt haben, werden Voraussetzungen
-Gegenstand
-entschädigt für Zeitverlust oder Erwerbsausfall (Zeugengeld) sowie für und
-der Entschänotwendige Barauslagen.
-digung
-§ 2
-1
-Zeuginnen und Zeugen erhalten ein pauschales Zeugengeld von 20 bis Zeugengeld
-50 Franken, wenn die gesamte Inanspruchnahme nicht länger als einen
-halben Tag dauert; bei weitergehender Inanspruchnahme ist die Entschädigung entsprechend zu erhöhen.
-2
-Hat die Inanspruchnahme einen hinreichend nachgewiesenen Erwerbsausfall zur Folge, der den Rahmen gemäss Absatz 1 übersteigt, so kann
+gestützt auf Art. 78 Abs. 4 der Kantonsverfassung[^1], \*
 
-Amtsblatt 1994, S. 1425; Rechtsbuch 1964, Nr. 361.
-Schaffhauser Rechtsbuch 1997
+beschliesst:
 
-1
+# 1 Entschädigung der Zeuginnen und Zeugen
 
-173.122
+###### § 1 Voraussetzungen und Gegenstand der Entschädigung
 
-Entschädigungsverordnung
-die Entschädigung nach Ermessen, höchstens aber auf 100 Franken pro
-Stunde erhöht werden.
-3
-Der Zeuge oder die Zeugin kann zur Vorlegung von Belegen angehalten
-werden.
+<sup>1</sup> Zeuginnen und Zeugen, die ihre gesetzliche Pflicht erfüllt haben, werden entschädigt für Zeitverlust oder Erwerbsausfall (Zeugengeld) sowie für notwendige Barauslagen.
 
-Barauslagen
+###### § 2 Zeugengeld
 
-§ 3
-1
-Als notwendige Barauslagen werden vergütet:
-a) Der Preis der öffentlichen Verkehrsmittel für die Fahrt an den in der
-Vorladung bezeichneten Ort. Ersetzt wird in der Regel der Fahrpreis
-der billigsten Tarifklasse.
-b) Ein Kilometergeld für die Benützung des privaten Motorfahrzeugs
-nach den Ansätzen der Verordnung über die Spesenvergütung an das
-Staatspersonal vom 14. Januar 1992 4), falls keine oder nur unzumutbare Verkehrsverbindungen mit öffentlichen Transportmitteln zur
-Verfügung stehen.
-c) Die Auslagen für Verpflegung gemäss der Verordnung über die Spesenvergütung an das Staatspersonal vom 14. Januar 1992 4) sowie die
-effektiven Kosten der Übernachtung, falls der Zeuge oder die Zeugin
-wegen der Vorladung nicht zu Hause essen und nächtigen kann; unangemessen hohe Übernachtungskosten können gekürzt werden.
-d) Die notwendigen Stellvertretungskosten, soweit sie nicht durch die
-Entschädigung gemäss § 2 gedeckt sind.
-2
-Der Zeuge oder die Zeugin kann zur Vorlegung von Belegen angehalten
-werden.
+<sup>1</sup> Zeuginnen und Zeugen erhalten ein pauschales Zeugengeld von Fr. 20.00 bis Fr. 50.00, wenn die gesamte Inanspruchnahme nicht länger als einen halben Tag dauert; bei weitergehender Inanspruchnahme ist die Entschädigung entsprechend zu erhöhen.
 
-Anspruch auf
-Vorschuss
+<sup>2</sup> Hat die Inanspruchnahme einen hinreichend nachgewiesenen Erwerbsausfall zur Folge, der den Rahmen gemäss Abs. 1 übersteigt, so kann die Entschädigung nach Ermessen, höchstens aber auf Fr. 100.00 pro Stunde erhöht werden.
 
-§ 4
-Zeuginnen und Zeugen aus einem anderen Kanton oder aus dem Ausland
-kann ein angemessener Vorschuss für die ihnen nach § 3 entstehenden Barauslagen zugesprochen werden.
+<sup>3</sup> Der Zeuge oder die Zeugin kann zur Vorlegung von Belegen angehalten werden.
 
-Verlust des
-Entschädigungsanspruchs
+###### § 3 Barauslagen
 
-§ 5
-Zeuginnen und Zeugen, die sich durch ihre Aussagen einer strafbaren
-Handlung verdächtig machen, kann die Entschädigung einstweilen vorenthalten werden; werden sie einer strafbaren Handlung überführt, so
-verwirken sie den Anspruch auf Entschädigung.
+<sup>1</sup> Als notwendige Barauslagen werden vergütet:
 
-Entschädigung
-für Begleitpersonen
+- a) Der Preis der öffentlichen Verkehrsmittel für die Fahrt an den in der Vorladung bezeichneten Ort. Ersetzt wird in der Regel der Fahrpreis der billigsten Tarifklasse
+- b) \* Ein Kilometergeld für die Benützung des privaten Motorfahrzeugs nach den Ansätzen der Spesenverordnung vom 19. Dezember 2006[^2], falls keine oder nur unzumutbare Verkehrsverbindungen mit öffentlichen Transportmitteln zur Verfügung stehen
+- c) \* Die Auslagen für Verpflegung gemäss Spesenverordnung vom 19. Dezember 2006[^3] sowie die effektiven Kosten der Übernachtung, falls der Zeuge oder die Zeugin wegen der Vorladung nicht zu Hause essen und nächtigen kann; unangemessen hohe Übernachtungskosten können gekürzt werden
+- d) Die notwendigen Stellvertretungskosten, soweit sie nicht durch die Entschädigung gemäss § 2 gedeckt sind
 
-§ 6
-Bedürfen Zeuginnen und Zeugen wegen besonderer Umstände einer Begleitung, so hat die Begleitperson Anspruch auf eine Entschädigung nach
-Massgabe der vorstehenden Vorschriften.
+<sup>2</sup> Der Zeuge oder die Zeugin kann zur Vorlegung von Belegen angehalten werden.
 
-2
+###### § 4 Anspruch auf Vorschuss
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Zeuginnen und Zeugen aus einem anderen Kanton oder aus dem Ausland kann ein angemessener Vorschuss für die ihnen nach § 3 entstehenden Barauslagen zugesprochen werden.
 
-Entschädigungsverordnung
+###### § 5 Verlust des Entschädigungsanspruchs
 
-173.122
+<sup>1</sup> Zeuginnen und Zeugen, die sich durch ihre Aussagen einer strafbaren Handlung verdächtig machen, kann die Entschädigung einstweilen vorenthalten werden; werden sie einer strafbaren Handlung überführt, so verwirken sie den Anspruch auf Entschädigung.
 
-II. Entschädigung für Gutachten und Übersetzungen
-§ 7
-Sachverständige, Übersetzerinnen und Übersetzer haben Anspruch auf ei- Bemessung der
-Entschädigung
-ne angemessene Entschädigung.
-§ 8
-Die Erteilung des Auftrages kann vom Vorliegen eines verbindlichen Kostenvoranschlag
-Kostenvoranschlages abhängig gemacht werden.
+###### § 6 Entschädigung für Begleitpersonen
 
-III. Schlussbestimmung
-§ 9
-1
-Inkrafttreten
-Die Verordnung tritt am 1. November 1994 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>1</sup> Bedürfen Zeuginnen und Zeugen wegen besonderer Umstände einer Begleitung, so hat die Begleitperson Anspruch auf eine Entschädigung nach Massgabe der vorstehenden Vorschriften.
 
-Fussnoten:
-1)
-2)
-3)
-4)
-5)
+###### § 6a \* Auskunftspersonen und Dritte
 
-SHR 101.000.
-SHR 273.100.
-SHR 172.200.
-SHR 180.112.
-Amtsblatt 1994, S. 1425.
+<sup>1</sup> Die Bestimmungen über die Entschädigung der Zeuginnen und Zeugen gelten sinngemäss auch für Auskunftspersonen, die nicht selber beschuldigt sind oder deren Tatbeteiligung ausgeschlossen werden kann, und für Dritte, die von Beweismassnahmen betroffen sind.
 
-Schaffhauser Rechtsbuch 1997
+# 2 Entschädigung für Gutachten und Übersetzungen
 
-3
+###### § 7 Bemessung der Entschädigung
+
+<sup>1</sup> Sachverständige, Übersetzerinnen und Übersetzer haben Anspruch auf eine angemessene Entschädigung.
+
+###### § 8 Kostenvoranschlag
+
+<sup>1</sup> Die Erteilung des Auftrages kann vom Vorliegen eines verbindlichen Kostenvoranschlages abhängig gemacht werden.
+
+# 3 Schlussbestimmung
+
+###### § 9 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. November 1994 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^4] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 1994, S. 1425
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.10.1994 | 01.11.1994 | Erlass | Erstfassung | Abl. 1994, S. 1425 |
+| 10.12.2010 | 01.01.2011 | Erlasstitel | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | Ingress | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 3 Abs. 1, b) | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 3 Abs. 1, c) | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 6a | eingefügt | Abl. 2010, S. 1941 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.10.1994 | 01.11.1994 | Erstfassung | Abl. 1994, S. 1425 |
+| Erlasstitel | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| Ingress | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 3 Abs. 1, b) | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 3 Abs. 1, c) | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 6a | 10.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1941 |
+
+[^1]: SHR 101.000.
+[^2]: SHR 180.112.
+[^3]: SHR 180.112.
+[^4]: Amtsblatt 1994, S. 1425.
