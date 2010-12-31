@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "650.11"
 title: "LOI sur les impôts communaux"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/109438/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/109451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20541"
 format: "pdf"
 ---
 
-Adopté le 05.12.1956, entrée en vigueur le 01.01.1957 - Etat au 01.01.2010 (en vigueur)
+Adopté le 05.12.1956, entrée en vigueur le 01.01.1957 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur les impôts communaux
@@ -775,7 +775,7 @@ Art. 38
 
 Recouvrement des impôts communaux
 
-4, 10, 15, 17, 19
+4, 10, 15, 17, 19, 32
 
 Les communes pourvoient elles-mêmes à la perception de leurs taxes et impôts. L'article 38a est réservé.
 
@@ -786,9 +786,13 @@ A
 impôts directs cantonaux et ses dispositions d'application .
 3
 
-A la demande des communes, l'Administration cantonale des impôts peut être chargée du recouvrement des impôts
-communaux. Dans ce cas, les modalités de perception prévues pour les impôts cantonaux s'appliquent aux impôts
-communaux mentionnés à l'article premier, lettres a, d, e, g, k et m.
+A la demande des communes, l'Etat peut être chargé du recouvrement des impôts communaux. Dans ce cas, les modalités
+de perception prévues pour les impôts cantonaux s'appliquent aux impôts communaux mentionnés à l'article premier, lettres
+a, d, e, g, k et m.
+3bis
+
+Lorsque l'Etat perçoit les impôts communaux pour le compte de la commune, il le fait en son propre nom et restitue les
+montants perçus à la commune.
 4
 
 Pour l'exécution du mandat prévu ci-dessus, les communes versent à l'Etat une indemnité dont le Conseil d'Etat fixera le
@@ -800,19 +804,23 @@ Les communes doivent exiger de leur percepteur des garanties suffisantes.
 
 Art. 38a
 
-15
+15, 32
 
 1
 
 Les impôts des personnes morales mentionnées à l'article 1er, lettres b, c et h sont perçus par le canton, aux échéances et
 A
 selon les modalités de perception prévues pour les impôts cantonaux .
+2
+
+L'Etat perçoit les impôts en son propre nom et restitue les montants perçus à la commune.
+
 Art. 39
 1
 
 Droits et privilèges
 
-3, 17
+3, 17, 31
 
 Les communes ont, pour leurs impôts, les mêmes droits que l'Etat.
 
@@ -823,8 +831,8 @@ bénéficient de cette opposition.
 3
 
 Le paiement des impôts communaux est garanti par une hypothèque légale privilégiée, pour la part qui se rapporte à un
-immeuble, conformément aux articles 188 à 190 de la loi du 30 novembre 1910 d'introduction dans le Canton de Vaud du
-Code civil suisse (LVCC).
+A
+immeuble, conformément aux dispositions du code de droit privé judiciaire vaudois .
 4
 
 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de la municipalité
@@ -1063,7 +1071,7 @@ Tableau des modifications ( LICom )
 650.11
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.01.2011
 Actes liés
 
 Loi sur les impôts communaux (LICom)
@@ -2259,11 +2267,78 @@ Art.
 Alinéa(s)
 3
 
+650.11-32
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 
+historique
+
+(RA/FAO 24/28/31.12.2010) ev le 01.01.2011
+
+(RA/FAO 18.02.2011)
+
+bloc le 14.12.2010
+Actes liés
+Art.
+38
+38
+38a
+
+Alinéa(s)
+3
+3bis
+2
+
+650.11-33
+
+En vigueur le
+02.01.2011
+02.01.2011
+02.01.2011
+
+Etat
+Modification
+Introduction
+Introduction
+
+modif. en
+
+(RA/FAO 25.01.2011)
+
+historique
+historique
+historique
+
+ev le 01.04.2011
+
+(RA/FAO 22.03.2011)
+
+bloc le 11.01.2011
+Actes liés
+Art.
+4b
+4c
+4d
+4e
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+Introduction
+Introduction
+
+historique
+historique
+historique
 historique
 
 Tableau des commentaires (LICom)
@@ -2293,6 +2368,18 @@ lien vers article
 
 Comm. A : L'arrêté du Conseil d'Etat autorisant des communes à percevoir des contributions est publié au
 Receuil annuel, mais ne figure pas au RSV
+
+Art. 4b
+
+lien vers article
+
+Comm. A : Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+
+Art. 4d
+
+lien vers article
+
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 Art. 5
 
