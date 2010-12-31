@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Loi fédérale du 20 juin 2003 sur le système d'information commun aux domaines des étrangers et de l'asile (LDEA)"
 short: "LDEA"
 lang: "fr"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20081212-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des étrangers et de l’asile
 142.51
 
 (LDEA)
-du 20 juin 2003 (Etat le 12 décembre 2008)
+du 20 juin 2003 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,
@@ -70,7 +70,8 @@ RS 141.0
 10
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments
 apportés dans le cadre de la mise en oeuvre des accords d’association à Schengen et à
-Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c).
+Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c;
+FF 2007 7449).
 11
 Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
 à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
@@ -158,19 +159,21 @@ Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptat
 29 mai 2006 (RO 2006 1941).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments
 apportés dans le cadre de la mise en oeuvre des accords d’association à Schengen et à
-Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c).
+Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c;
+FF 2007 7449).
 RS 142.20
 RS 0.142.112.681
 RS 0.632.31
 RS 141.0
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments
 apportés dans le cadre de la mise en oeuvre des accords d’association à Schengen et à
-Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c).
+Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c;
+FF 2007 7449).
 Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
 à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
 
-Système d'information commun aux domaines des étrangers et de l'asile
+Système d’information commun aux domaines des étrangers et de l’asile
 
 142.51
 
@@ -240,10 +243,10 @@ Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptat
 29 mai 2006 (RO 2006 1941).
 Introduite par le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c).
+depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
 RS 831.10
 Introduit par le ch. 1 de l’annexe à la loi du 23 juin 2006 sur l’harmonisation de registres,
-en vigueur depuis ler janv. 2008 (RS 431.02; RO 2007 6717).
+en vigueur depuis ler janv. 2008 (RO 2006 4165; FF 2006 439).
 Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
 à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
@@ -333,7 +336,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptat
 29 mai 2006 (RO 2006 1941).
 RS 0.142.115.143
 
-Système d'information commun aux domaines des étrangers et de l'asile
+Système d’information commun aux domaines des étrangers et de l’asile
 
 142.51
 
@@ -356,21 +359,10 @@ Art. 9
 
 Accès en ligne
 
-1 L’ODM
+1 L’ODM peut permettre aux autorités ci-après d’accéder en ligne aux données
 
-peut permettre aux autorités ci-après d’accéder, par une procédure
-d’appel, aux données relevant du domaine des étrangers qu’il a traitées ou fait traiter
-dans le système d’information:37
-a.
-
-les autorités cantonales et communales chargées des questions relatives aux
-étrangers ainsi que les autorités cantonales de police et les autorités cantonales compétentes en matière d’emploi et de nationalité, pour qu’elles puissent
-accomplir les tâches qui leur incombent dans le domaine des étrangers; les
-autorités cantonales de police, pour qu’elles puissent procéder à l’identification des personnes;
-
-b.38 les autorités fédérales chargées des questions d’asile, pour qu’elles puissent
-accomplir les tâches qui leur incombent en vertu de la LAsi39 et de la LEtr40;
-c.
+relevant du domaine des étrangers qu’il a traitées ou fait traiter dans le système
+d’information: 37
 
 36
 
@@ -379,28 +371,40 @@ c.
 38
 
 39
-40
+
+a.
+
+les autorités cantonales et communales chargées des questions relatives aux
+étrangers ainsi que les autorités cantonales de police et les autorités cantonales compétentes en matière d’emploi et de nationalité, pour qu’elles puissent
+accomplir les tâches qui leur incombent dans le domaine des étrangers; les
+autorités cantonales de police, pour qu’elles puissent procéder à l’identification des personnes;
+
+b.
+
+… 38
+
+c.
 
 les autorités fédérales compétentes dans les domaines de la sûreté intérieure
 et de la police:
 1. exclusivement pour qu’elles puissent procéder à l’identification de personnes dans le cadre de l’échange d’informations de police, des enquêtes de la police de sûreté ou de la police judiciaire, des procédures
 d’extradition, de l’entraide judiciaire et de l’assistance administrative,
 de la délégation de la poursuite et de la répression d’une infraction, de
-la lutte contre le blanchiment d’argent, le trafic de stupéfiants et le
-crime organisé, du contrôle des pièces de légitimation, des recherches
-
+la lutte contre le blanchiment d’argent, le trafic de stupéfiants et le crime organisé, du contrôle des pièces de légitimation, des recherches de
+personnes disparues ainsi que du contrôle des entrées RIPOL prévu par
+l’ordonnance RIPOL du 19 juin 199539,
 Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
 à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
 29 mai 2006 (RO 2006 1941).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-Abrogée par le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR (RO 2006 1941). Nouvelle
-teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers, en vigueur
-depuis le 1er janv. 2008 (RS 142.20).
-RS 142.31
-RS 142.20
+Nouvelle teneur selon le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas
+de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
+2261).
+Abrogée par le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA à la suite
+de la réunion des offices fédéraux IMES et ODR, avec effet au 29 mai 2006 (RO 2006
+1941).
+[RO 1995 3641, 1996 2685 appendice 3 ch. 3, 2000 2951, 2002 3151 art. 60 ch. 3,
+2004 4813 annexe ch. 8, 2006 937. RO 2008 5013 art. 24]. Voir actuellement l’O RIPOL
+du 15 oct. 2008 (RS 361.0).
 
 5
 
@@ -410,11 +414,9 @@ Droit de cité. Etablissement. Séjour
 
 2.
 
-de personnes disparues ainsi que du contrôle des entrées RIPOL prévu
-par l’ordonnance RIPOL du 19 juin 199541,
 pour qu’elles puissent procéder à l’examen des mesures d’éloignement
 visant à garantir la sûreté intérieure et extérieure de la Suisse en application de la loi fédérale du 21 mars 1997 instituant des mesures visant
-au maintien de la sûreté intérieure42;
+au maintien de la sûreté intérieure40;
 
 d.
 
@@ -446,19 +448,25 @@ demandes de prestations ainsi qu’à l’attribution et à la vérification des
 i.
 
 les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches
-liées au prélèvement de l’impôt à la source.
+liées au prélèvement de l’impôt à la source;
 
-2 L’ODM
+j.41 les offices de l’état civil et leurs autorités de surveillance, à des fins
+d’identification des personnes en relation avec des événements d’état civil,
+en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers visé
+aux art. 97a, al. 1, du code civil42 et 6, al. 2, de la loi du 18 juin 2004 sur le
+partenariat43.
+2 L’ODM peut permettre aux autorités ci-après d’accéder en ligne aux données
 
-peut permettre aux autorités ci-après d’accéder, par une procédure
-d’appel, aux données relevant du domaine de l’asile qu’il a traitées ou fait traiter
-dans le système d’information:43
+relevant du domaine de l’asile qu’il a traitées ou fait traiter dans le système
+d’information: 44
 a.
 
+40
 41
 
 42
 43
+44
 
 6
 
@@ -466,24 +474,27 @@ les autorités cantonales et communales chargées des questions relatives aux
 étrangers ainsi que les autorités cantonales de police, les autorités cantonales
 d’aide sociale et les autorités cantonales compétentes en matière d’emploi,
 pour qu’elles puissent accomplir les tâches qui leur incombent dans le
-domaine de l’asile; les autorités cantonales de police, pour qu’elles puissent
-procéder à l’identification des personnes;
 
-[RO 1995 3641, 1996 2685 appendice 3 ch. 3, 2000 2951, 2002 3151 art. 60 ch. 3,
-2004 4813 annexe ch. 8, 2006 937. RO 2008 5013 art. 24]. Voir actuellement l’O RIPOL
-du 15 oct. 2008 (RS 361.0).
 RS 120
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
+Introduite par le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas de
+séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
+2261).
+RS 210
+RS 211.231
+Nouvelle teneur selon le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas
+de séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
+2261).
 
-Système d'information commun aux domaines des étrangers et de l'asile
+Système d’information commun aux domaines des étrangers et de l’asile
 
 142.51
 
-b.44 les autorités fédérales chargées des questions relatives aux étrangers, pour
-qu’elles puissent accomplir les tâches qui leur incombent en vertu de la
-LEtr;
+domaine de l’asile; les autorités cantonales de police, pour qu’elles puissent
+procéder à l’identification des personnes;
+b.
+
+… 45
+
 c.
 
 les autorités fédérales compétentes dans les domaines de la sûreté intérieure
@@ -491,9 +502,8 @@ et de la police:
 1. exclusivement pour qu’elles puissent procéder à l’identification de personnes dans le cadre de l’échange d’informations de police, des enquêtes de la police de sûreté ou de la police judiciaire, des procédures
 d’extradition, de l’entraide judiciaire et de l’assistance administrative,
 de la délégation de la poursuite et de la répression d’une infraction, de
-la lutte contre le blanchiment d’argent, le trafic de stupéfiants et le
-crime organisé, du contrôle des pièces de légitimation, des recherches
-de personnes disparues et du contrôle des entrées RIPOL prévu par
+la lutte contre le blanchiment d’argent, le trafic de stupéfiants et le crime organisé, du contrôle des pièces de légitimation, des recherches de
+personnes disparues et du contrôle des entrées RIPOL prévu par
 l’ordonnance RIPOL du 19 juin 1995 ainsi que de l’examen de
 l’indignité visée à l’art. 53 LAsi,
 2. pour qu’elles puissent accomplir les tâches qui leur incombent en vertu
@@ -522,51 +532,56 @@ demandes de prestations ainsi qu’à l’attribution et à la vérification des
 h.
 
 les autorités fiscales cantonales, pour qu’elles puissent accomplir les tâches
-liées au prélèvement de l’impôt à la source.
+liées au prélèvement de l’impôt à la source;
 
+i.46 les offices de l’état civil et leurs autorités de surveillance, à des fins
+d’identification des personnes en relation avec des événements d’état civil,
+en vue de la célébration d’un mariage ou de l’enregistrement d’un partenariat ainsi que pour empêcher le contournement du droit des étrangers visé
+aux art. 97a, al. 1, du code civil et 6, al. 2, de la loi du 18 juin 2004 sur le
+partenariat.
+
+45
+
+46
+
+Abrogée par le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA à la suite
+de la réunion des offices fédéraux IMES et ODR, avec effet au 29 mai 2006
+(RO 2006 1941).
+Introduite par le ch. II 1 de la LF du 12 juin 2009 (Empêcher les mariages en cas de
+séjour irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247
+2261).
+
+7
+
+142.51
 Art. 10
+
+Droit de cité. Etablissement. Séjour
 
 Octroi de l’accès aux autorités
 
 1 La décision d’autoriser les autorités mentionnées à l’art. 9 à accéder au système
 
-d’information appartient à l’ODM.45
+d’information appartient à l’ODM.47
 2 Les agents d’une autorité autorisée à accéder au système d’information obtiennent,
 
 sur demande, l’accès aux seules données dont ils ont besoin pour accomplir les
 tâches visées à l’art. 9.
-44
-
-45
-
-Abrogée par le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR (RO 2006 1941).
-Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers,
-en vigueur depuis le 1er janv. 2008 (RS 142.20).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-
-7
-
-142.51
 Art. 11
-
-Droit de cité. Etablissement. Séjour
 
 Octroi de l’accès à des tiers mandatés
 
 1 Si
 
 l’ODM ou l’une des autorités visées à l’art. 7, al. 1, délèguent
-l’accomplissement de certaines tâches prévues par la LEtr46, la LAsi47 ou la LN48 à
+l’accomplissement de certaines tâches prévues par la LEtr48, la LAsi49 ou la LN50 à
 un tiers, sur la base d’une habilitation légale, l’office compétent en vertu de l’art. 3,
 al. 2 ou 3, peut accorder à ce tiers l’accès en ligne aux données personnelles traitées
-dans le système d’information dont il a besoin pour accomplir ces tâches.49
+dans le système d’information dont il a besoin pour accomplir ces tâches.51
 
 2 L’ODM s’assure que les tiers mandatés respectent les prescriptions applicables en
 
-matière de protection des données et de sécurité informatique.50
+matière de protection des données et de sécurité informatique.52
 3 Le Conseil fédéral règle les modalités.
 
 Section 4
@@ -579,11 +594,51 @@ Transfert des données
 
 1 A des fins de rationalisation, le Département fédéral de justice et police peut auto-
 
-riser les autorités cantonales compétentes à transférer dans leur système d’information les données de personnes qui relèvent de leur compétence en vertu de la LEtr51,
-de la LAsi52 ou de la LN53.54
-2 La demande doit être adressée à l’ODM.55
+riser les autorités cantonales compétentes à transférer dans leur système d’information les données de personnes qui relèvent de leur compétence en vertu de la LEtr53,
+de la LAsi54 ou de la LN55.56
+2 La demande doit être adressée à l’ODM.57
+
+47
+
+48
+49
+50
+51
+52
+
+53
+54
+55
+56
+57
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
+à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+RS 142.20
+RS 142.31
+RS 141.0
+Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
+à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+RS 142.20
+RS 142.31
+RS 141.0
+Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers,
+en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
+à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
+
+Système d’information commun aux domaines des étrangers et de l’asile
 
 Art. 13
+
+142.51
 
 Communication de listes ou de fichiers électroniques
 
@@ -591,48 +646,7 @@ Communication de listes ou de fichiers électroniques
 
 données personnelles relevant du domaine des étrangers qu’il a traitées ou fait traiter
 dans le système d’information aux autorités ou aux organisations ci-après pour
-qu’elles puissent accomplir les tâches qui leur incombent en vertu de la loi:56
-
-46
-47
-48
-49
-50
-
-51
-52
-53
-54
-55
-
-56
-
-8
-
-RS 142.20
-RS 142.31
-RS 141.0
-Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers,
-en vigueur depuis le 1er janv. 2008 (RS 142.20).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-RS 142.20
-RS 142.31
-RS 141.0
-Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 16 déc. 2005 sur les étrangers,
-en vigueur depuis le 1er janv. 2008 (RS 142.20).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
-à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
-29 mai 2006 (RO 2006 1941).
-
-Système d'information commun aux domaines des étrangers et de l'asile
-
-142.51
-
+qu’elles puissent accomplir les tâches qui leur incombent en vertu de la loi:58
 a.
 
 les autorités visées à l’art. 9, al. 1;
@@ -640,7 +654,7 @@ les autorités visées à l’art. 9, al. 1;
 b.
 
 l’autorité fédérale chargée des statistiques en vertu de la loi du 9 octobre
-1992 sur la statistique57;
+1992 sur la statistique59;
 
 c.
 
@@ -650,7 +664,7 @@ les tiers mandatés visés à l’art. 11.
 
 personnelles relevant du domaine de l’asile qu’il a traitées ou fait traiter dans le
 système d’information aux autorités ou organisations ci-après pour qu’elles puissent
-accomplir les tâches qui leur incombent en vertu de la loi:58
+accomplir les tâches qui leur incombent en vertu de la loi:60
 a.
 
 les autorités visées à l’art. 9, al. 2;
@@ -667,7 +681,7 @@ les tiers mandatés visés à l’art. 11;
 d.
 
 l’Organisation suisse d’aide aux réfugiés, pour qu’elle puisse coordonner les
-tâches confiées en vertu de LAsi59 aux œuvres d’entraide autorisées;
+tâches confiées en vertu de LAsi61 aux œuvres d’entraide autorisées;
 
 e.
 
@@ -680,7 +694,7 @@ la Caisse suisse de compensation et les caisses cantonales de compensation,
 pour qu’elles puissent accomplir leurs tâches en matière de financement des
 cotisations AVS minimales pour les requérants d’asile n’exerçant pas d’activité lucrative.
 
-Art. 1460
+Art. 1462
 
 Communication de données personnelles
 
@@ -689,12 +703,17 @@ des données personnelles enregistrées dans le système d’information à d’
 autorités qui en ont besoin pour accomplir les tâches qui leur incombent en vertu de
 la loi.
 
-57
 58
 
 59
 60
 
+61
+62
+
+Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
+à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
+29 mai 2006 (RO 2006 1941).
 RS 431.01
 Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptation de la LDEA
 à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le
@@ -710,13 +729,13 @@ Nouvelle teneur selon le ch. I de l’O du 12 avril 2006 relative à l’adaptat
 
 Droit de cité. Etablissement. Séjour
 
-Art. 1561
+Art. 1563
 
 Communication à des destinataires à l’étranger
 
 La communication de données à des destinataires à l’étranger est régie par les art. 6
-LPD62, les art. 105 à 107, 111a à 111d et 111i LEtr63 et par les art. 97, 98, 102abis 64,
-102b et 102c65 LAsi66.
+LPD64, les art. 105 à 107, 111a à 111d et 111i LEtr65 et par les art. 97, 98, 102abis 66,
+102b et 102c67 LAsi68.
 
 Section 5
 
@@ -727,24 +746,12 @@ Art. 16
 Devoir de surveillance de l’organe cantonal de contrôle
 
 Dans le cadre de son domaine de compétences, l’organe cantonal de contrôle
-(art. 37, al. 2, LPD67) veille au respect de la protection des données.
+(art. 37, al. 2, LPD69) veille au respect de la protection des données.
 Art. 17
 
 Dispositions d’exécution
 
 Le Conseil fédéral édicte des dispositions d’exécution. Il définit, en particulier:
-
-61
-
-62
-63
-64
-65
-66
-67
-
-10
-
 a.
 
 les catégories des données personnelles traitées et les droits d’accès (droit de
@@ -763,19 +770,6 @@ d.
 l’anonymisation et la destruction des données personnelles après l’échéance
 du délai de conservation.
 
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments
-apportés dans le cadre de la mise en oeuvre des accords d’association à Schengen et à
-Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c).
-RS 235.1
-RS 142.20; voir l’art. 127 LEtr
-Voir RS 362, art. 3, ch. 2, et ch. V de la mod. du 16 déc. 2005 de la LAsi
-(RO 2006 4745)
-Voir RS 362, art. 3, ch. 2
-RS 142.31
-RS 235.1
-
-Système d'information commun aux domaines des étrangers et de l'asile
-
 Section 6
 
 Dispositions finales
@@ -784,39 +778,50 @@ Art. 18
 
 Modification du droit en vigueur
 
-142.51
-
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
-1. Loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers68
-Art. 22d et 22e
-Abrogés
-2. Loi du 26 juin 1998 sur l’asile69
-Art. 100
-…
-Art. 101
-…
+…70
+
+63
+
+64
+65
+66
+67
+68
+69
+70
+
+10
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments
+apportés dans le cadre de la mise en oeuvre des accords d’association à Schengen et à
+Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c;
+FF 2007 7449).
+RS 235.1
+RS 142.20; voir l’art. 127 LEtr
+Voir RS 362, art. 3, ch. 2, et ch. V de la mod. du 16 déc. 2005 de la LAsi
+(RO 2006 4745)
+Voir RS 362, art. 3, ch. 2
+RS 142.31
+RS 235.1
+Les modifications peuvent être consultées au RO 2006 1931.
+
+Système d’information commun aux domaines des étrangers et de l’asile
+
 Art. 19
+
+142.51
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 29 mai 200670
+Date de l’entrée en vigueur: 29 mai 200671
 
-68
+71
 
-69
-70
-
-[RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
-1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
-ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
-ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
-3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe
-ch. I].
-RS 142.31. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-ACF du 12 avril 2006 (RO 2006 1939).
+ACF du 12 avril 2006
 
 11
 
@@ -824,33 +829,32 @@ ACF du 12 avril 2006 (RO 2006 1939).
 
 Droit de cité. Etablissement. Séjour
 
-Annexe71
+Annexe72
 (art. 3, al. 2, let. c)
 
 1. Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-71
-
 72
+
 73
 74
 75
 76
+77
 
 12
 
 a.
 
-Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
-suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)72;
+Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
+Schengen (AAS)73;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs73;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs74;
 
 c.
 
@@ -858,13 +862,13 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège74;
+d’asile introduite en Suisse, en Islande ou en Norvège75;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de
 Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité
-instituant la Communauté européenne75;
+instituant la Communauté européenne76;
 
 e.
 
@@ -872,35 +876,35 @@ Protocole du 28 février 2008 entre l’Union européenne, la Communauté
 européenne, la Suisse et la Principauté de Liechtenstein relatif à l’adhésion
 de la Principauté du Liechtenstein à l’accord entre la Confédération suisse,
 l’Union européenne et la Communauté européenne sur l’association de la
-Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen76.
+Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen77.
 
 Introduite par le ch. 2 de l’annexe à la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en oeuvre des accords d’association à Schengen et à Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c).
-RS 0.360.268.1
-RS 0.360.268.10
-RS 0.360.598.1
-RS 0.360.314.1
-RS 0.360.514.1; pas encore publié.
+depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
+RS 0.362.31
+RS 0.362.1
+RS 0.362.32
+RS 0.362.33
+RS 0.362.311; pas encore publié.
 
-Système d'information commun aux domaines des étrangers et de l'asile
+Système d’information commun aux domaines des étrangers et de l’asile
 
 142.51
 
 2. Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-77
 78
 79
 80
+81
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)77;
+Etat membre ou en Suisse (AAD)78;
 
 b.
 
@@ -908,24 +912,24 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège78;
+d’asile introduite en Suisse, en Islande ou en Norvège79;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse79;
+présentée dans un Etat membre ou en Suisse80;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentée dans un Etat
-Membre ou en Suisse80.
+Membre ou en Suisse81.
 
 RS 0.142.392.68
-RS 0.360.598.1
+RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141; pas encore publié.
 
