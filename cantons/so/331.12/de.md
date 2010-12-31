@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.12"
 title: "Vollzugsverordnung zum Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/79838/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/79840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16115"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ersatzfreiheitsstrafen, gemeinnütziger
 Arbeit, therapeutischen Massnahmen
 und Verwahrung
 (Strafvollzugsverordnung)1)
-RRB vom 5. November 1991 (Stand 1. Januar 2007)
+RRB vom 5. November 1991 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 43 des Gesetzes über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen
@@ -209,12 +209,8 @@ Einführung
 Die Verwaltung weist den Eingewiesenen einen Zellenplatz zu und erteilt
 die nötigen Weisungen über das Verhalten im Gefängnis. Sie händigt
 ihnen die Hausordnung aus.
-§ 8.
-Effekten
-Den eintretenden Gefangenen werden Bargeld, Wertgegenstände und alle
-Gegenstände abgenommen, die nicht zu ihrer persönlichen Ausrüstung
-gehören. Die Verwaltung bewahrt diese Gegenstände sachgemäss auf. Ist
-dies nach Umfang oder Art der Gegenstände mit einem unverhältnismäs________________
+
+________________
 1
 
 )
@@ -251,7 +247,12 @@ SR 321.0.
 3
 
 331.12
-sigen Aufwand verbunden, weist sie die Verwaltung zurück oder hinterlegt sie auf Kosten der Eintretenden.
+§ 8.
+Effekten
+Den eintretenden Gefangenen werden Bargeld, Wertgegenstände und alle
+Gegenstände abgenommen, die nicht zu ihrer persönlichen Ausrüstung
+gehören. Die Verwaltung bewahrt diese Gegenstände sachgemäss auf. Ist
+dies nach Umfang oder Art der Gegenstände mit einem unverhältnismässigen Aufwand verbunden, weist sie die Verwaltung zurück oder hinterlegt sie auf Kosten der Eintretenden.
 § 9.
 Beschädigungen
 1
@@ -284,24 +285,27 @@ dafür, dass die Gefangenen wöchentlich die gebräuchlichsten Gegenstände wie 
 § 13. Drucksachen
 Die Gefangenen dürfen Zeitungen, Zeitschriften und Bücher auf eigene
 Kosten durch Vermittlung der Verwaltung beziehen.
+
+4
+
+331.12
 § 14. Gaben Dritter
-1
 Dritte dürfen den Gefangenen Geldgeschenke und Naturalgaben zukommen lassen.
 2
 Geldgeschenke sind der Verwaltung zuhanden der Guthaben der Beschenkten zu übergeben.
 3
 Die Zulassung von Naturalgaben richtet sich nach der Hausordnung. Die
 Verwaltung kann unzulässige oder zu umfangreiche Naturalgaben auf
-4
-
-331.12
 Kosten und unter Orientierung der Gefangenen zurücksenden. Verderbliche Lebensmittel werden unter den Gefangenen verteilt.
+1
+
 § 15. Verkehr mit der Verteidigung
 Besuche der Verteidigung sind in der Regel nach Voranmeldung an Werktagen innerhalb der ordentlichen Arbeitszeit möglich. Ausnahmen regelt
 die Hausordnung.
 bis 1
 
 § 15 . ) Verdienstanteile
+1
 Wer im Untersuchungsgefängnis inhaftiert ist, wird für geleistete Arbeit
 2
 nach den Richtlinien des Konkordates ) entschädigt.
@@ -311,7 +315,6 @@ Der maximal erreichbare Zuschlag entspricht dem einfachen Verdienstanteil pro Ta
 3
 Die Summe von Verdienstanteil und Zuschlag beträgt pro Person und Tag
 maximal 50 Franken.
-1
 
 III. Stufenweiser Vollzug in der Strafanstalt
 Oberschöngrün
@@ -332,14 +335,6 @@ a) die Vollzugsdaten;
 b) die Arbeit und allfällige weitere therapeutische Massnahmen;
 c) Freizeit und Erwachsenenbildung;
 d) Lockerung des Vollzugs wie externe Arbeit und Halbfreiheit;
-e) fürsorgerische Massnahmen;
-f) Vorbereitung der Entlassung.
-2
-Der Insasse kann die Mitwirkung einer Betreuungsperson beantragen.
-§ 19. Externe Arbeit
-1
-Die Verwaltung der Strafanstalt Oberschöngrün kann den Insassen nach
-einem Drittel der Strafdauer ausserhalb des Anstaltsbetriebes in öffentlichen oder in privaten Unternehmungen beschäftigen.
 ________________
 1
 
@@ -356,8 +351,15 @@ BGS 333.111.
 5
 
 331.12
+e) fürsorgerische Massnahmen;
+f) Vorbereitung der Entlassung.
 2
-
+Der Insasse kann die Mitwirkung einer Betreuungsperson beantragen.
+§ 19. Externe Arbeit
+1
+Die Verwaltung der Strafanstalt Oberschöngrün kann den Insassen nach
+einem Drittel der Strafdauer ausserhalb des Anstaltsbetriebes in öffentlichen oder in privaten Unternehmungen beschäftigen.
+2
 Dem extern beschäftigten Insassen wird ein erhöhter Verdienstanteil
 gutgeschrieben.
 1
@@ -394,40 +396,36 @@ Bedingungen über Zeitpunkt, Verpflegung usw. fest.
 Fallen die Voraussetzungen des besonderen Vollzugs weg oder werden die
 Vollzugsbedingungen nicht eingehalten, ordnet die Abteilung den ordentlichen Vollzug an. Zuwiderhandlungen sind vom Gefängnispersonal
 unverzüglich dieser Abteilung zu melden.
-2
+
+________________
+1
+
+)
+
+6
+
+§ 20 Fassung vom 24. April 2007.
+
+331.12
+1
 
 § 24. ) Kosten
-1
 An die Kosten der besonderen Vollzugsformen haben die Verurteilten
 einen Beitrag zu leisten, dessen Höhe der Regierungsrat generell festlegt.
 2
 Werden Freiheitsstrafen in der Form der Halbgefangenschaft verbüsst,
 haben die Verurteilten je einen Beitrag von 22.50 Franken pro Vollzugstag
 zu bezahlen.
-
-________________
 1
 
-)
-)
-
-2
-
-6
-
-§ 20 Fassung vom 24. April 2007.
-§ 24 Fassung vom 12. September 1995; GS 93, 637.
-
-331.12
 § 25. Halbgefangenschaft
-Freiheitsstrafen bis zu 12 Monaten werden nach Artikel 77b und 79 Ab1
+1
+Freiheitsstrafen bis zu 12 Monaten werden nach Artikel 77b und 79 Ab2
 satz 1 StGB in der Form der Halbgefangenschaft vollzogen. )
 2
 Bei der Vollzugsform der Halbgefangenschaft verbringen die Verurteilten
 nur Freizeit und Ruhezeit im Gefängnis.
-1
-
-2
+3
 
 § 26. ... )
 § 27. Arbeitslohn
@@ -445,30 +443,20 @@ Kanton gegen Unfall versichert.
 § 30. Tageweiser Vollzug
 1
 Freiheitsstrafen bis zu 4 Wochen können tageweise vollzogen werden
-3
+4
 (Artikel 79 Absatz 2 StGB). )
 2
 Die Strafabschnitte müssen ein Mehrfaches von 24 Stunden betragen,
 ausgenommen bei einem Strafrest von 1 Tag. Strafen bis zu 7 Tagen müssen innert 6 Wochen, Strafen bis zu 14 Tagen innert 12 Wochen, Strafen
 bis zu 21 Tagen innert 18 Wochen und Strafen bis zu 28 Tagen innert 24
-4
+5
 Wochen verbüsst sein. )
 3
 Werden Freiheitsstrafen in der Form des tageweisen Vollzuges verbüsst,
 haben die Verurteilten je einen Beitrag von 22.50 Franken pro Vollzugstag
-5
-zu bezahlen. )
-§ 31. Voraussetzung
-Der tageweise Vollzug kann gewährt werden, wenn persönliche Gründe
-ein Entgegenkommen rechtfertigen.
 6
+zu bezahlen. )
 
-§ 32. ... )
-7
-
-§ 33. ) Durchführung der gemeinnützigen Arbeit
-Zur Durchführung der gemeinnützigen Arbeit kann das Departememt
-private Institutionen beiziehen und mit diesen Vereinbarungen abschliessen.
 ________________
 1
 
@@ -481,26 +469,33 @@ ________________
 )
 6
 )
-7
-)
 2
 3
 
+§ 24 Fassung vom 12. September 1995; GS 93, 637.
 § 25 Absatz 1 Fassung vom 24. April 2007.
 § 26 aufgehoben am 24. April 2007.
 § 30 Absatz 1 Fassung vom 24. April 2007.
 § 30 Absatz 2 Fassung vom 24. April 2007.
 § 30 Absatz 3 angefügt am 17. Dezember 2002.
-§ 32 aufgehoben am 24. April 2007.
-§ 33 Fassung vom 24. April 2007.
 
 7
 
 331.12
-bis 1
+§ 31. Voraussetzung
+Der tageweise Vollzug kann gewährt werden, wenn persönliche Gründe
+ein Entgegenkommen rechtfertigen.
+1
+
+§ 32. ... )
+2
+
+§ 33. ) Durchführung der gemeinnützigen Arbeit
+Zur Durchführung der gemeinnützigen Arbeit kann das Departememt
+private Institutionen beiziehen und mit diesen Vereinbarungen abschliessen.
+bis 3
 
 § 33 . ) Electronic Monitoring
-1
 Auf Gesuch hin kann die Abteilung Straf- und Massnahmenvollzug die
 Verbüssung von Freiheitsstrafen bis zu einer Dauer von 12 Monaten und
 der Halbfreiheit in der Form des Electronic Monitoring bewilligen, wenn
@@ -515,7 +510,9 @@ Freiheitsstrafen muss sie mehr als einen Monat betragen.
 4
 Der Wechsel von der Halbgefangenschaft oder vom Normalvollzug ins
 Electronic Monitoring ist bei kurzen Freiheitsstrafen ausgeschlossen.
-ter 2
+1
+
+ter 4
 
 § 33 . ) Voraussetzungen
 Die Bewilligung zum Vollzug einer Strafe in der Form des Electronic Monitoring setzt voraus, dass
@@ -531,34 +528,37 @@ ist, einer angemessenen Arbeit, Ausbildung oder Beschäftigung nachzugehen;
 f) die verurteilte Person eine geregelte Arbeit, Ausbildung oder Beschäftigung in der Regel im Umfang von 20 Stunden pro Woche nachweist
 oder mit Unterstützung der Behörden eine solche findet oder ihr eine
 solche zugewiesen werden kann;
+________________
+1
+
+)
+)
+)
+4
+)
+2
+3
+
+8
+
+§ 32 aufgehoben am 24. April 2007.
+§ 33 Fassung vom 24. April 2007.
+bis
+§ 33 eingefügt am 23. September 2002/10. März 2003.
+ter
+§ 33 eingefügt am 23. September 2002/10. März 2003.
+
+331.12
 g) die verurteilte Person bereit ist, sich einem im Voraus bestimmten
 Vollzugsprogramm zu unterziehen, falls die zuständige Behörde dies
 als notwendig erachtet;
 h) anzunehmen ist, die verurteilte Person werde der Belastung des Vollzuges in der Form des Electronic Monitoring gewachsen sein und das
 entgegengebrachte Vertrauen nicht missbrauchen;
 i) die verurteilte Person nicht als flucht- oder gemeingefährlich gilt.
-
-________________
-1
-
-)
-)
-
-2
-
-8
-
-bis
-
-§ 33 eingefügt am 23. September 2002/10. März 2003.
-ter
-§ 33 eingefügt am 23. September 2002/10. März 2003.
-
-331.12
 quater 1
 
-. ) Vollzug
 § 33
+. ) Vollzug
 Die Bewährungshilfe vollzieht das Electronic Monitoring im Auftrag der
 Abteilung Straf- und Massnahmenvollzug.
 2
@@ -596,13 +596,6 @@ Die Kosten der Umrüstung des örtlichen Telefonanschlusses für den Vollzug des
 Erzielt die verurteilte Person während der Strafverbüssung ein Einkommen, hat sie pro Vollzugstag einen Kostenbeitrag von 22.50 Franken zu
 leisten.
 1
-
-V. Innerkantonale Übernahme der Kosten
-§ 34. Ordentliche Strafvollzugskosten
-1
-Der Staat trägt die Kosten des Vollzuges der von solothurnischen Gerichten ausgesprochenen Freiheitsstrafen.
-2
-Für die von andern Kantonen eingewiesenen Personen werden Kostgelder nach den Ansätzen des Konkordates erhoben.
 
 ________________
 1
@@ -643,6 +636,12 @@ eingefügt am 23. September 2002/10. März 2003.
 9
 
 331.12
+V. Innerkantonale Übernahme der Kosten
+§ 34. Ordentliche Strafvollzugskosten
+1
+Der Staat trägt die Kosten des Vollzuges der von solothurnischen Gerichten ausgesprochenen Freiheitsstrafen.
+2
+Für die von andern Kantonen eingewiesenen Personen werden Kostgelder nach den Ansätzen des Konkordates erhoben.
 § 35. Ausserordentliche Strafvollzugskosten
 1
 Die ausserordentlichen Vollzugskosten im Einzelfall gehen zu Lasten des
@@ -674,18 +673,6 @@ Kosten werden nach Massgabe des Gesetzes über die öffentliche Sozi3
 alhilfe (Sozialhilfegesetz) vom 2. Juli 1989 ) getragen. )
 3. Wenn der Kanton Solothurn nur Wohnkanton oder nur Urteils- und
 Wohnkanton ist, von der Einwohnergemeinde. Der Staat leistet Beiträge nach § 54 des Sozialhilfegesetzes.
-4. Wenn der Kanton Solothurn nur Heimat- und Wohnkanton oder Urteils-, Heimat- und Wohnkanton ist, von der Einwohnergemeinde nach
-§ 35 des Sozialhilfegesetzes. Die Kosten werden nach Massgabe des
-5
-Sozialhilfegesetzes getragen. )
-1bis
-Für die Kosten der Schutzmassnahmen des Bundesgesetzes über das
-6
-Jugendstrafrecht (Jugendstrafgesetz JStG) vom 20. Juni 2003 ), welche der
-Kanton nach Artikel 43 Absatz 1 Jugendstrafgesetz im interkantonalen
-Verhältnis zu tragen hat, ist die Wohngemeinde nach § 38 Absatz 2 dieses
-7
-Gesetzes kostenpflichtig. )
 1
 
 ________________
@@ -695,12 +682,6 @@ ________________
 )
 )
 4
-)
-5
-)
-6
-)
-7
 )
 2
 3
@@ -711,25 +692,30 @@ ________________
 § 37 Absatz 1 Einleitungssatz Fassung vom 24. April 2007.
 BGS 835.221.
 § 37 Ziffer 2 Fassung vom 23. Oktober 1995.
-§ 37 Ziffer 4 Fassung vom 23. Oktober 1995.
-SR 311.1.
-bis
-§ 37 Absatz 1 eingefügt am 24. April 2007.
 
 331.12
-2
-
+4. Wenn der Kanton Solothurn nur Heimat- und Wohnkanton oder Urteils-, Heimat- und Wohnkanton ist, von der Einwohnergemeinde nach
+§ 35 des Sozialhilfegesetzes. Die Kosten werden nach Massgabe des
 1
-
+Sozialhilfegesetzes getragen. )
+1bis
+Für die Kosten der Schutzmassnahmen des Bundesgesetzes über das
+2
+Jugendstrafrecht (Jugendstrafgesetz JStG) vom 20. Juni 2003 ), welche der
+Kanton nach Artikel 43 Absatz 1 Jugendstrafgesetz im interkantonalen
+Verhältnis zu tragen hat, ist die Wohngemeinde nach § 38 Absatz 2 dieses
+3
+Gesetzes kostenpflichtig. )
+2
+4
 Den Zuschlag auf den Kostgeldern für den Baufonds trägt der Kanton. )
-
 § 38. Örtliche Zuständigkeit
 Als Wohngemeinde ist die Einwohnergemeinde kostenpflichtig, in welcher die von der Massnahme betroffene Person zur Zeit der Rechtskraft
 des Urteils oder, wenn sie in Haft genommen worden ist, im Zeitpunkt des
 Erlasses des Haftbefehls ihren sozialhilferechtlichen Unterstützungswohnsitz hatte.
 2
 Die Kosten jugendstrafrechtlicher Massnahmen hat diejenige Wohngemeinde zu tragen, in welcher das betroffene Kind oder der betroffene
-Jugendliche bei der Eröffnung der Strafuntersuchung seinen zivilrechtli2
+Jugendliche bei der Eröffnung der Strafuntersuchung seinen zivilrechtli5
 chen Wohnsitz hatte. )
 1
 
@@ -740,23 +726,16 @@ Anstalten. Bei Massnahmen nach § 35 stellen sie fest, ob die betroffene
 Person, ihre Eltern oder andere Verwandte zur Bezahlung der Kosten
 verpflichtet werden können und welche Gemeinwesen allenfalls zahlungspflichtig sind.
 2
-Die Zahlungen für Massnahmen nach § 35 erfolgen zulasten des Mass3
+Die Zahlungen für Massnahmen nach § 35 erfolgen zulasten des Mass6
 nahmenvollzugskredites des kantonalen Sozialamtes ).
 1
 
 § 40. Vollzug der aufgeschobenen Strafe
 Muss im Anschluss an eine Massnahme die aufgeschobene Strafe ganz
 oder teilweise vollzogen werden, trägt der Staat die Kosten zulasten des
-4
+7
 Strafvollzugskredites des Departementes ), soweit der Kanton Solothurn
 kostenpflichtig ist.
-5
-
-§ 41. ) Ausländische Verurteilte
-Die Kosten der Massnahmen gegenüber ausländischen Staatsangehörigen
-werden, wenn der Kanton Solothurn Urteilskanton ist, vom Staat getragen, und zwar zulasten des Strafvollzugskredites des Departementes,
-wenn es sich um Verwahrungen nach Artikel 64 StGB handelt, zulasten des
-Massnahmenvollzugskredites des Sozialamtes, wenn es sich um Massnahmen nach § 35 handelt. Die internationalen Vereinbarungen bleiben vorbehalten.
 
 ________________
 1
@@ -764,26 +743,39 @@ ________________
 )
 )
 )
-
+4
+)
+5
+)
+6
+)
 2
 3
 
-4
+7
 
 )
-)
 
-5
-
+§ 37 Ziffer 4 Fassung vom 23. Oktober 1995.
+SR 311.1.
+bis
+§ 37 Absatz 1 eingefügt am 24. April 2007.
 § 37 Absatz 2 eingefügt am 15. Januar 2002.
 § 38 Absatz 2 Fassung vom 27. Juni 2005.
-heute Abteilung "Soziale Dienste und Vormundschaft" des Amtes für Gemeinden und soziale Sicherheit des Departementes des Innern.
+Heute Abteilung "Soziale Dienste und Vormundschaft" des Amtes für Gemeinden und soziale Sicherheit des Departementes des Innern.
 Bezeichnung Fassung vom 24. April 2007.
-§ 41 Fassung vom 24. April 2007.
 
 11
 
 331.12
+1
+
+§ 41. ) Ausländische Verurteilte
+Die Kosten der Massnahmen gegenüber ausländischen Staatsangehörigen
+werden, wenn der Kanton Solothurn Urteilskanton ist, vom Staat getragen, und zwar zulasten des Strafvollzugskredites des Departementes,
+wenn es sich um Verwahrungen nach Artikel 64 StGB handelt, zulasten des
+Massnahmenvollzugskredites des Sozialamtes, wenn es sich um Massnahmen nach § 35 handelt. Die internationalen Vereinbarungen bleiben vorbehalten.
+
 VI. Vollzug der Untersuchungshaft
 § 42. Vollzugsort
 Die Untersuchungshaft wird in der Regel in den Untersuchungsgefängnissen Solothurn und Olten, ausnahmsweise in den Bezirksgefängnissen in
@@ -795,7 +787,7 @@ Für Untersuchungsgefangene gelten die Bestimmungen der Strafprozessordnung vom 
 Die Bestimmungen gelten sinngemäss auch für den Vollzug der Untersuchungshaft in Krankenanstalten.
 § 44. Aufgabe der Polizei
 Überwachung und Leibesvisitation richten sich nach dem Dienstreglement
-1
+2
 für die Kantonspolizei vom 21. Mai 1991 ).
 § 45. Einlieferung
 Neben dem Haftgrund hat die Polizei dem Gefängnispersonal auch die
@@ -810,6 +802,21 @@ Gemeingefährlichkeit, Krankheiten und Medikamentenabgabe.
 Die Untersuchungsgefangenen sind jederzeit zur Verfügung der Untersuchungsbehörden zu halten.
 § 47. Vollzugsgrundsatz
 Die Untersuchungsgefangenen dürfen in ihrer Freiheit nur soweit beschränkt werden, als dies Haftzweck und Gefängnisordnung erfordern.
+
+________________
+1
+
+)
+)
+
+2
+
+12
+
+§ 41 Fassung vom 24. April 2007.
+BGS 511.12.
+
+331.12
 § 48. Einzelhaft
 1
 Untersuchungsgefangene halten sich grundsätzlich in einer Einzelzelle
@@ -817,17 +824,6 @@ auf.
 2
 Der Aufenthalt in einer Doppelzelle ist von der für die Haft zuständigen
 Amtsperson zu bewilligen. In dringenden Fällen genügt die sofortige Benachrichtigung dieser Amtsperson.
-
-________________
-1
-
-)
-
-12
-
-BGS 511.12.
-
-331.12
 § 49. Mitnahme persönlicher Effekten
 1
 Über die Mitnahme persönlicher Effekten entscheidet das Gefängnispersonal im Rahmen von § 45.
@@ -861,6 +857,10 @@ Die Benützung des Telefons ist nur in dringenden Fällen und nur mit
 Bewilligung des Richters oder der Richterin gestattet.
 2
 Jedes Telefongespräch ist zu überwachen.
+
+13
+
+331.12
 § 55. Besuche
 1
 Besuche sind nur mit Bewilligung des Richters oder der Richterin und
@@ -874,10 +874,6 @@ Besucher und Besucherinnen haben sich über ihre Identität auszuweisen.
 § 56. Aufenthalt „im Freien“
 Wünschen Untersuchungsgefangene einen Aufenthalt im Freien, kann
 ihnen die freie Bewegung im Innenhof gestattet werden.
-
-13
-
-331.12
 § 57. Arbeit
 1
 Die Untersuchungsgefangenen können sich selbst beschäftigen, soweit
@@ -899,24 +895,38 @@ Die Vollzugsbehörden sorgen für eine angemessene medizinische, seelsorgerische
 Richterin nach Rücksprache mit einer Medizinalperson. In dringenden
 Fällen genügt die sofortige nachträgliche Benachrichtigung.
 
-VII. Aufsichtskommission
-§ 59. Wahl und Zusammensetzung
-1
-Der Regierungsrat wählt 7 Personen als Mitglieder der Aufsichtskommission und bestimmt den Vorsitz.
+VII. Kommissionen1)
 2
-Der Kommission hat mindestens eine Person mit richterlicher Funktion
-anzugehören.
-§ 60. Aufgaben
+
+§ 59. ) Wahl und Zusammensetzung der Fachkommission "Straf- und
+Massnahmenvollzug"
 1
-Die Kommission wirkt bei der Gestaltung des Straf- und Massnahmenvollzuges mit und beaufsichtigt die Vollzugseinrichtungen.
+Der Regierungsrat wählt 7 bis 9 Personen als Mitglieder der beratenden
+Fachkommission "Straf- und Massnahmenvollzug".
 2
-Sie unterstützt die Verwaltungen in der Vollzugsarbeit durch Anregungen und Vorschläge.
+Der Fachkommission hat mindestens eine Person mit richterlicher Funktion anzugehören.
 3
-Sie berät Voranschlag, Rechnung und Rechenschaftsbericht der Strafanstalt Oberschöngrün.
-§ 61. Besuche
-Die Mitglieder können die Vollzugseinrichtungen besuchen und der Kommission unter gleichzeitiger Orientierung der Verwaltung über Wahrnehmungen berichten.
-§ 62. Anstalt Schachen
-Für die Anstalt Schachen besteht eine besondere Aufsichtskommission.
+Das Departement des Innern erlässt das Pflichtenheft.
+3
+
+§§ 60. - 62. ... )
+________________
+1
+
+)
+)
+)
+
+2
+3
+
+14
+
+Titel VII. Fassung vom 31. August 2010.
+§ 59 Fassung vom 31. August 2010.
+§§ 60 - 62 aufgehoben am 31. August 2010.
+
+331.12
 bis1
 
 § 62 )Kommission zur Beurteilung der Gemeingefährlichkeit
@@ -924,20 +934,7 @@ bis1
 Unter Vorbehalt einer abweichenden Regelung des Konkordates wählt
 der Regierungsrat die Mitglieder der Kommission zur Beurteilung der
 Gemeingefährlichkeit.
-________________
-1
-
-)
-
-14
-
-bis
-
-§ 62 eingefügt am 24. April 2007.
-
-331.12
 2
-
 Aufgaben, Organisation und Kompetenzen richten sich nach den Bestimmungen des Schweizerischen Strafgesetzbuches in Verbindung mit
 den entsprechenden Beschlüssen des Konkordates.
 
@@ -949,35 +946,29 @@ damit in Widerspruch stehenden Bestimmungen des Regierungsrates
 aufgehoben.
 2
 Insbesondere werden aufgehoben:
-a) die Verordnung über die Bildung einer Abteilung Straf- und Massnah1
+a) die Verordnung über die Bildung einer Abteilung Straf- und Massnah2
 menvollzug vom 8. September 1981 );
 b) die Verordnung über die Zuständigkeiten beim Vollzug von Strafen
 und strafrechtlichen Massnahmen (Zuständigkeitsverordnung) vom 17.
-2
+3
 Juli 1973 );
-c) die Verordnung über den Straf- und Massnahmenvollzug vom 21. Ja3
+c) die Verordnung über den Straf- und Massnahmenvollzug vom 21. Ja4
 nuar 1976 );
 d) die Verordnung über die Untersuchungs- und Bezirksgefängnisse vom
-4
+5
 19. November 1976 );
-e) die Verordnung über die innerkantonale Tragung der Kosten des Voll5
+e) die Verordnung über die innerkantonale Tragung der Kosten des Voll6
 zugs strafrechtlicher Massnahmen vom 14. Oktober 1958 );
 f) die Hausordnung für die Strafanstalt Oberschöngrün vom 21. Januar
-6
-1976 ).
-§ 64. Inkrafttreten
-1
 7
-Diese Verordnung tritt am 1. März 1992 in Kraft. )
-2
-Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
-Publiziert im Amtsblatt vom 6. Februar 1992.
+1976 ).
 
 ________________
 1
 
 )
 )
+3
 )
 4
 )
@@ -988,14 +979,35 @@ ________________
 7
 )
 2
-3
 
+bis
+
+§ 62 eingefügt am 24. April 2007.
 GS 88, 768 (BGS 331.19).
 GS 86, 197 (BGS 331.21).
 GS 87, 17 (BGS 331.221).
 GS 87, 132 (BGS 331.222).
 GS 81, 95 (BGS 331.51).
 GS 87, 21 (BGS 333.181.1).
+
+15
+
+331.12
+§ 64. Inkrafttreten
+1
+1
+Diese Verordnung tritt am 1. März 1992 in Kraft. )
+2
+Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+Publiziert im Amtsblatt vom 6. Februar 1992.
+
+________________
+1
+
+)
+
+16
+
 Inkrafttreten der Änderungen vom:
 - 12. September 1995 am 1. Januar 1996;
 - 23. Oktober 1995 am 1. Januar 1996;
@@ -1005,6 +1017,5 @@ Inkrafttreten der Änderungen vom:
 - 17. Dezember 2002 am 1. März 2003;
 - 23. September 2002/10. März 2003 am 1. Juni 2003;
 - 27. Juni 2005 am 1. August 2005;
-- 24. April 2007 am 1. Januar 2007.
-
-15
+- 24. April 2007 am 1. Januar 2007;
+- 31. August 2010 am 1. Januar 2011.
