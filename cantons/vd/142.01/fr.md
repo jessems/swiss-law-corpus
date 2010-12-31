@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "142.01"
 title: "LOI sur le contrôle des habitants"
 lang: "fr"
-version: "2010-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2f69ca6e-02b5-41ca-bf93-4feb6065f227/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cf183659-b02c-4d0f-9a16-2d5a53806045/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21348"
 format: "portal-html"
 ---
@@ -236,7 +236,7 @@ décrète
 
 <sup>1</sup> Celui qui omet de faire les déclarations qui lui sont imposées, fait une déclaration inexacte ou incomplète, ou contrevient de toute autre manière aux prescriptions de la présente loi, est passible d'une amende de vingt à deux mille francs.
 
-<sup>2</sup> Dans les limites de sa compétence, l'autorité municipale prononce l'amende conformément à la loi sur les sentences municipales .
+<sup>2</sup> Dans les limites de sa compétence, l'autorité municipale prononce l'amende conformément à la loi sur les contraventions.
 
 <sup>3</sup> Si elle estime que l'infraction doit entraîner une amende qui excède sa compétence, elle transmet la cause au préfet, qui statue conformément à la loi sur les contraventions.
 
