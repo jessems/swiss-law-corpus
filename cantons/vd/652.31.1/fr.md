@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "652.31.1"
 title: "RÈGLEMENT concernant la perception de l'impôt cantonal sur les chiens"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/96754/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/96760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19058"
 format: "pdf"
 ---
 
-Adopté le 06.07.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2008 (en vigueur)
+Adopté le 06.07.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 concernant la perception de l'impôt cantonal sur les chiens
@@ -141,23 +141,23 @@ contre paiement de l'impôt, des frais de fourrière et, le cas échéant, de l'
 Art. 12
 1
 
-Les amendes prévues à l'article 11 sont prononcées par le préfet, sur dénonciation de la Recette, conformément à la loi du
-18 novembre 1969 sur les contraventions A. Leur produit revient à l'Etat.
+Les amendes prévues à l'article 11 sont prononcées par le préfet, sur dénonciation de la Recette, conformément à la loi
+du 18 novembre 1969 sur les contraventions A. Leur produit revient à l'Etat.
 Art. 13
 Application du règlement
 1
 Les organes de la Police cantonale et des polices communales sont chargés de veiller à l'application du présent règlement.
 Art. 14
-Voie de recours
+Réclamation 2
 1
-Le contribuable peut recourir au Département des finances contre les décisions prises en application du présent règlement.
+Le contribuable peut former une réclamation contre les décisions prises en application du présent règlement.
 2
 
-Le recours, écrit et motivé, doit être déposé dans les trente jours dès la notification de la décision.
+Les articles 185 à 188 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI) Asont applicables.
 
 3
 
-La décision du Département des finances est définitive.
+…
 
 Art. 15
 Terme général d'échéance
@@ -177,7 +177,7 @@ Tableau des modifications ( RICC )
 652.31.1
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.01.2011
 
 Règlement concernant la perception de l'impôt cantonal sur les
 chiens (RICC)
@@ -209,6 +209,35 @@ Art.
 Alinéa(s)
 1
 2-3
+
+652.31.1-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Abrogation
+
+(RA/FAO 28.01.2011)
+
+historique
+historique
+
+ev le 01.01.2011
+
+(RA/FAO 28.01.2011)
+
+bloc le 19.01.2011
+Actes liés
+Art.
+14
+14
+
+Alinéa(s)
+t,1,2
+3
 
 En vigueur le
 
@@ -243,4 +272,10 @@ Art. 12
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+
+Art. 14
+
+lien vers article
+
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
