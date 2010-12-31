@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "553.1"
 title: "Kantonale Lotterieverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/120621/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21834"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ erteilt:
 a. an Veranstalter, die ihren Sitz nicht im Kanton Zürich haben,
 b. an Einzelpersonen sowie an Erwerbsunternehmungen,
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 1
 
@@ -93,9 +93,9 @@ Deckung eines Defizites der betreffenden Veranstaltung nötig ist, wird
 er einem gemeinnützigen oder wohltätigen Zweck zugeführt, den im
 Einzelfall die Sicherheitsdirektion9 in der Bewilligungsverfügung bestimmt.
 
-§ 7. Bei Lotterien gemäss § 1 Abs. 2 und § 2 lit. a hat der Gesuchsteller für die richtige Durchführung eine Kaution zu hinterlegen;
-ihre Höhe setzt die Sicherheitsdirektion9 fest. Diese kann auch die Bewilligung von Gesuchen um Verlosungen und Glücksspiele gemäss § 2
-lit. b von der Leistung einer Kaution abhängig machen.
+§ 7. Bei Lotterien gemäss § 1 Abs. 2 und § 2 lit. a hat der Gesuchsteller für die richtige Durchführung eine Kaution zu hinterlegen; ihre
+Höhe setzt die Sicherheitsdirektion9 fest. Diese kann auch die Bewilligung von Gesuchen um Verlosungen und Glücksspiele gemäss § 2 lit. b
+von der Leistung einer Kaution abhängig machen.
 § 8. Die vom Gesuchsteller bezeichneten verantwortlichen Vertreter des Lotterieunternehmens müssen im Kanton niedergelassen
 sein. Sie tragen die zivil- und strafrechtliche Verantwortung für die
 Durchführung, besonders auch für die Ausrichtung der Gewinne an
@@ -114,7 +114,7 @@ Bestimmungen dieser Verordnung fallen, entscheidet im Einzelfall die
 Sicherheitsdirektion9.
 § 14.8
 § 15.8
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 3
 
@@ -158,9 +158,9 @@ Kantonale Lotterieverordnung (KLV)
 
 III. Straf- und Übergangsbestimmungen
 § 22. Übertretungen der Vorschriften des Bundes und des Kantons über Lotterien, Spiele und Wetten werden durch die Statthalterämter geahndet, soweit nicht die Gerichte zuständig sind.
-§ 23. Übertretungen von Vorschriften dieser Verordnung und
-von Verfügungen der ausführenden Organe, für welche die Bundeserlasse keine Strafen vorsehen, werden mit Polizeibusse bis zu Fr. 1000
-bestraft.
+§ 23. Übertretungen von Vorschriften dieser Verordnung und von
+Verfügungen der ausführenden Organe, für welche die Bundeserlasse
+keine Strafen vorsehen, werden mit Busse11 bis zu Fr. 1000 bestraft.
 § 24. Personenverbindungen, deren Organe sich der Übertretung
 bestehender Vorschriften und der für den Einzelfall getroffenen Verfügungen oder der Übervorteilung des Publikums schuldig gemacht
 haben, erhalten innert fünf Jahren von der Bestrafung an keine Bewilligung mehr.
@@ -188,8 +188,10 @@ seit 1. Juni 1986.
 seit 1. Mai 2006.
 10 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 375; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
+11 Fassung gemäss RRB vom 3. November 2010 (OS 65, 802; ABl 2010, 2429). In
+Kraft seit 1. Januar 2011.
 2
 
-1. 7. 10 - 69
+1. 1. 11 - 71
 
 5
