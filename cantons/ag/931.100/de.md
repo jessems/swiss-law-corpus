@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/349/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 931.100
 
 Waldgesetz des Kantons Aargau (AWaG)
-Vom 1. Juli 1997 (Stand 1. Januar 2009)
+Vom 1. Juli 1997 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 50 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom
@@ -348,7 +348,6 @@ forstliche Planung.
 Er kann für kleinflächiges Waldeigentum eine vereinfachte Betriebsplanung oder
 die gänzliche Entbindung von der Betriebsplanungspflicht vorsehen und
 geringfügige Holzschläge von der Bewilligungspflicht befreien.
-
 6
 
 931.100
@@ -511,9 +510,9 @@ Das im Eigentum des Kantons stehende Waldareal wird in zweckmässige
 Betriebseinheiten gegliedert, die selbstständig oder im Rahmen von
 Betriebsgemeinschaften durch den Kanton oder durch Dritte bewirtschaftet werden.
 2
-... 1)
+… 1)
 3
-... 1)
+… 1)
 1
 
 1)
@@ -601,8 +600,8 @@ Die Vollstreckung von Verfügungen oder vertraglichen Massnahmen richtet sich
 nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege 1).
 § 36
 Verwaltungsstrafe
-Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42, Art. 43
-Abs. 1–3 und Art. 44 WaG) wird mit Busse bis Fr. 20'000.– bestraft, 2)
+Unter Vorbehalt der Strafbestimmungen des Bundesrechts (Art. 42, Art. 43 Abs.
+1–3 und Art. 44 WaG) wird mit Busse bis Fr. 20'000.– bestraft, 2)
 a)
 wer im Wald vorsätzlich Bäume, andere Pflanzen oder Tierbehausungen
 beschädigt;
@@ -658,10 +657,10 @@ Strafverfahren
 Für Untersuchung und Beurteilung von Übertretungstatbeständen dieses Gesetzes
 sind die strafrichterlichen Behörden zuständig.
 2
-Der Gemeinderat kann Bussen bis zu Fr. 2'000.– durch Strafbefehl aussprechen.
-Für das Verfahren gelten die Vorschriften der Gemeindegesetzgebung 1). Kommt
-eine Busse von über Fr. 2'000.– in Frage, so erstattet der Gemeinderat beim
-Bezirksamt Strafanzeige. 2)
+Der Gemeinderat kann Bussen bis Fr. 2'000.– durch Strafbefehl aussprechen. Für
+das Verfahren gelten die Vorschriften der Gemeindegesetzgebung. Kommt eine
+Busse von über Fr. 2'000.– in Frage, erstattet der Gemeinderat bei der
+Staatsanwaltschaft für die Bezirke Strafanzeige. 1)
 3
 Kanton und Gemeinden haben im Strafverfahren die Rechte einer Partei und
 können sich durch ihre Organe vertreten lassen.
@@ -681,7 +680,7 @@ Gemeinwesen und in den Fällen von Absatz 1 lit. b die Empfängerin oder der
 Empfänger der Rodungsbewilligung.
 3
 Der Regierungsrat kann auf dem Verordnungsweg unter Vorbehalt der
-Genehmigung durch den Bundesrat gemäss Art. 962 ZGB 3) weitere Anmerkungen
+Genehmigung durch den Bundesrat gemäss Art. 962 ZGB 2) weitere Anmerkungen
 im Grundbuch vorsehen.
 § 40
 Inkrafttreten
@@ -698,36 +697,33 @@ und dabei keine erhebliche Entscheidungsfreiheit besteht. Im Übrigen sorgt der
 Regierungsrat für den Vollzug des Bundesrechtes.
 1
 
-1)
-2)
-
-3)
-
-12
-
-SAR 171.100; SAR 171.200
-Fassung gemäss Ziff. 16. des Gesetzes über die Umsetzung der neuen Bundesgesetzgebung
-im Strafrecht und Strafprozessrecht vom 18. März 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 420).
-SR 210
-
-931.100
-
 § 42
 Aufhebung und Anpassung bisherigen Rechts
 1
 Durch dieses Gesetz werden aufgehoben:
 a)
-das Forstgesetz vom 29. Februar 1860 1);
+das Forstgesetz vom 29. Februar 1860 3);
+1)
+2)
+3)
+
+12
+
+Fassung vom 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-3)
+SR 210
+AGS Bd. 1 S. 192
+
+931.100
 b)
+
 das Gesetz über Beiträge an ausserordentliche Massnahmen bei Waldschäden
-vom 14. Januar 1986 2).
+vom 14. Januar 1986 1).
 2
 Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG)
-vom 19. Januar 1993 3) wird wie folgt geändert:
+vom 19. Januar 1993 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 3
-Das Gesetz über die Ortsbürgergemeinden vom 19. Dezember 1978 4) wird wie
+Das Gesetz über die Ortsbürgergemeinden vom 19. Dezember 1978 3) wird wie
 folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 43
@@ -746,15 +742,13 @@ i.V. MEIER
 
 Angenommen in der Volksabstimmung vom 23. November 1997.
 Vom Bund genehmigt am 27. November 1997.
-Inkrafttreten: 1. März 1999 5)
+Inkrafttreten: 1. März 1999 4)
 
 1)
 2)
 3)
 4)
-5)
 
-AGS Bd. 1 S. 192
 AGS Bd. 12 S. 30; 1995 S. 146
 AGS Bd. 14 S. 309, 454, 566 (SAR 713.100)
 AGS Bd. 10 S. 209 (SAR 171.200)
