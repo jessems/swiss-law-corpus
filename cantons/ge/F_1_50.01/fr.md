@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l’organisation et le personnel de la prison"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/176207/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ Art. 6 Ordres de service
 2 La direction l’informe régulièrement des modifications importantes apportées à la marche du service.
 Art. 7 (4) Rapport d’entrées et de sorties
 Un rapport sur les entrées, sorties et transferts des détenus est adressé chaque jour au département de la sécurité, de la police et de l’environnement (9) (ci‑après : département), au
-directeur de l'office pénitentiaire, au chef de la police, au collège des juges d'instruction et au parquet.
+directeur de l'office pénitentiaire, au chef de la police et au Ministère public(12).
 
 Chapitre II Dispositions applicables à l’ensemble du personnel
 Art. 8 Comportement à l’égard des détenus
@@ -84,7 +84,7 @@ b) de vendre ou de remettre à titre personnel des produits ou objets quelconque
 c) de transmettre de la correspondance, des colis, des produits ou objets quelconques, de l’extérieur à l’intérieur et inversement, sans l’autorisation de la direction;
 d) de communiquer des renseignements à l’intention d’un détenu ou de sa part, sauf besoins du service;
 e) de favoriser un détenu, les membres de sa famille, son avocat ou toute autre personne désireuse d’entrer en contact avec lui;
-f) d’utiliser dans son intérêt, les services d’un détenu;
+f) d’utiliser, dans son intérêt, les services d’un détenu;
 g) d’user de la force sans y être contraint.
 Art. 9A Utilisation du téléphone et des ressources informatiques (10)
 1 Le personnel de la fonction publique qui dispose de l'accès à un téléphone, à un poste de travail informatique, à Internet, à un compte de messagerie ou à tout autre outil de
@@ -96,8 +96,8 @@ décence.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
-général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(10)
 
+général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(10)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (10)
 
 Chapitre III Obligations et droits des surveillantes et des gardiens
@@ -175,8 +175,8 @@ est fixé ainsi :
 a) 150 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe entre 380 et 430;
 b) 200 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe entre 431 et 480;
 c) 250 F par mois lorsque le nombre de personnes détenues à la prison de Champ-Dollon se situe au-delà de 480.
-2 L'indemnité est fixée proportionnellement au taux d'activité.
 
+2 L'indemnité est fixée proportionnellement au taux d'activité.
 Art. 28B(8) Indemnité pour risques inhérents à la fonction
 1 Le montant de l'indemnité pour risques inhérents à la fonction de fonctionnaire de la prison représente le 15% du traitement initial d'un gardien ou d’une surveillante. Cette indemnité
 est versée chaque mois, 12 fois par an, au prorata du taux d'activité.
@@ -242,10 +242,12 @@ Entrée en vigueur
 18.05.2010
 26.05.2010
 31.08.2010
+01.01.2011
 
 18.05.2010
 03.06.2010
 31.08.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 5/1, 29/d
@@ -261,3 +263,4 @@ a. : 29/c (d. : 29/d >> 29/c)
 9. n.t. : rectification selon 7C/1, B 2 05 (7, 29A/1)
 10. n.t. : 9A (note), 9A/1, 9A/5, 9A/6
 11. n.t. : rectification selon 7C/1, B 2 05 (5/1, 29/c)
+12. n.t. : rectification selon 7C/1, B 2 05 (7)
