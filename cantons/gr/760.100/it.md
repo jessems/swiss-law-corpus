@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.100"
 title: "Kantonales Fischereigesetz"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42480/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42486/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8004"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ La presente legge vale per tutti i corsi d'acqua pubblici e privati.
 2
 Per le piscicolture e i corsi d'acqua creati artificialmente nei quali i pesci
 e i gamberi non possono penetrare in modo naturale, fanno stato le disposizioni del diritto federale.
-Art. 2.
+Art. 2
 Scopo
 La presente legge si prefigge di:
 a) salvaguardare, migliorare o a seconda delle possibilità ripristinare la
@@ -56,7 +56,7 @@ di pesca.
 
 1) M del 14 dic. 1999/413, PGC 1999/2000, 939
 
-1.7.2007
+1.1.2011
 
 1
 
@@ -122,7 +122,7 @@ fr. 120.–
 
 2
 
-1.7.2007
+1.1.2011
 
 Legge sulla pesca
 
@@ -187,7 +187,7 @@ f) la cattura e l'impiego di pesci da esca;
 g) la cattura della microfauna predata;
 h) la reimmissione di pesci e gamberi protetti;
 
-1.7.2007
+1.1.2011
 
 3
 
@@ -257,7 +257,7 @@ Il Governo può limitare o vietare l'esercizio di attività ricreative e di
 sport acquatici su corsi d'acqua, se la protezione di questi corsi d'acqua,
 delle rive, delle piante e degli animali o di altri interessi pubblici importanti lo richiedono.
 
-1.7.2007
+1.1.2011
 
 Legge sulla pesca
 
@@ -310,7 +310,7 @@ gen. 2007
 2) Testo giusta art. 55 della legge sulla caccia, CSC 740.000; entrato in vigore il 1°
 
 gen. 2007
-1.7.2007
+1.1.2011
 
 5
 
@@ -384,7 +384,7 @@ gen. 2007
 
 6
 
-1.7.2007
+1.1.2011
 
 Legge sulla pesca
 
@@ -448,7 +448,7 @@ gen. 2007
 4) Testo giusta art. 55 della legge sulla caccia, CSC 740.000; entrato in vigore il 1°
 
 gen. 2007
-1.7.2007
+1.1.2011
 
 7
 
@@ -500,9 +500,6 @@ Viene punito con multa fino a 20 000 franchi chi contravviene intenzionalmente o
 decisioni basati su di essa, se la contravvenzione non viene già punita
 sulla base del diritto federale. Il tentativo e la complicità sono passibili di
 pena.
-2 3)
-Qualora il diritto federale o la presente legge non dispongano
-altrimenti, la procedura si conforma al codice di procedura penale.
 
 1) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
@@ -510,95 +507,72 @@ AGS 2006, FUC 3415; entrata in vigore il 1° gen. 2007
 2) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
 
 AGS 2006, FUC 3415; entrata in vigore il 1° gen. 2007
-3) Testo giusta decisione popolare del 30 novembre 2003; Rapporto esame delle
-
-strutture e delle prestazioni per il risanamento delle finanze cantonali dell'11
-marzo 2003, 3; PGC 2003/04, 299; entra in vigore il 1° feb. 2004
 
 8
 
-1.7.2007
+1.1.2011
 
 Legge sulla pesca
 
 760.100
 
-Art. 36a 1)
-1
-Contravvenzioni possono essere punite in una procedura semplificata Procedura di
-con multe disciplinari, se si tratta di fattispecie semplici e chiaramente multa disciplinare
-rilevabili. La multa disciplinare può ammontare al massimo a 300 franchi.
-Non possono essere riscosse ulteriori spese.
-2
-I precedenti e le condizioni personali dell'autore non vengono
-considerate nel quadro della procedura di multa disciplinare.
-3
-La procedura di multa disciplinare è esclusa:
-a) in caso di infrazioni tramite le quali l'autore ha messo in pericolo o
-ferito persone oppure ha provocato danni materiali;
-b) in caso di infrazioni che non sono state osservate o constatate
-direttamente da un organo di vigilanza della pesca autorizzato;
-c) in caso di infrazioni commesse da bambini;
-d) in caso di violazioni e contravvenzioni ai sensi della legislazione
-federale sulla pesca, fatta eccezione delle infrazioni contro le
-disposizioni sulla protezione;
-e) se all'autore viene inoltre rimproverata un'infrazione che non è
-contemplata dall'elenco delle multe.
-4
-Se un autore non residente in Svizzera non paga subito la multa, deve
-depositare l'importo o fornire un'altra garanzia adeguata.
-5
-Il Governo disciplina i dettagli in un'ordinanza. In particolare allestisce
-un elenco delle contravvenzioni da punire con multe disciplinari,
-determina l'importo delle multe, definisce gli organi di sorveglianza della
-pesca autorizzati a riscuotere multe disciplinari, stabilisce i loro obblighi e
-descrive i presupposti nei quali è obbligatoria l'esecuzione di una
-procedura penale ordinaria.
-Art. 36b 2)
+2 1)
+Qualora il diritto federale o la presente legge non dispongano diversamente, la procedura si conforma al Codice di procedura penale 2) e alla
+legislazione cantonale d'applicazione 3).
+
+Art. 36a 4)
+Contravvenzioni possono essere punite in una procedura di multa discipli- Procedura di
+multa disciplinare
+nare secondo il diritto cantonale.
+Art. 36b 5)
 La mancata consegna o la consegna tardiva del foglio o del libretto della Mancata
 della
-statistica vengono punite dall'ufficio competente, secondo le disposizioni consegna
+statistica vengono punite dall'ufficio competente con una multa fino a 200 consegna
 statistica sulle
-sulla procedura penale dinanzi ad autorità amministrative, con una multa catture
-fino a 200 franchi.
+franchi in una procedura di multa disciplinare secondo il diritto cantonale. catture
 Art. 37
 1
-I pesci catturati illecitamente appartengono al Cantone.
-
 Pesci catturati
+I pesci catturati illecitamente appartengono al Cantone.
 illecitamente
-
-1) Introduzione giusta decisione popolare del 30 nov. 2003; Rapporto esame delle
-
-strutture e delle prestazioni per il risanamento delle finanze cantonali dell'11
-mar. 2003, 3; PGC 2003/04, 299; entra in vigore il 1° feb. 2004
-2) Testo giusta art. 55 della legge sulla caccia, CSC 740.000; entrato in vigore il 1°
-gen. 2007
-1.7.2007
-
-9
-
-760.100
-
-Legge sulla pesca
+2
 Per i pesci catturati illecitamente che non possono più essere utilizzati
 deve essere versato un indennizzo al Cantone. Tale indennizzo viene calcolato secondo il valore di mercato dei pesci vivi.
-3 1)
+3 6)
 L'autorità penale che giudica la pesca illegale deve al contempo anche
 decidere in merito all'indennizzo.
-2
-
-Privazione del
-diritto di pescare
-
 Art. 38
-La privazione del diritto di pescare quale pena accessoria si conforma al
+La privazione del diritto di pescare quale pena accessoria si conforma al Privazione del
+diritto di pescare
 diritto federale.
 2
 Se la licenza di pesca viene conseguita con l'inganno, il diritto di pescare
 deve essere revocato quale misura amministrativa da parte del giudice per
 almeno un anno e al massimo cinque anni.
 1
+
+1) Testo giusta numero 17 dell'appendice LACPP, FUC 2010, 2469; entrato in
+
+vigore il 1° gennaio 2011
+2) RS 312.0
+3) CSC 350.100
+4) Testo giusta numero 17 dell'appendice LACPP, FUC 2010, 2470; entrato in
+
+vigore il 1° gennaio 2011
+5) Testo giusta numero 17 dell'appendice LACPP, FUC 2010, 2470; entrato in
+
+vigore il 1° gennaio 2011
+6) Testo giusta decisione popolare del 30 nov 2003; Rapporto esame delle strutture
+
+e delle prestazioni per il risanamento delle finanze cantonali dell'11 mar. 2003,
+3; PGC 2003/04, 299; entra in vigore il 1° feb. 2004
+1.1.2011
+
+9
+
+760.100
+
+Legge sulla pesca
 
 X.
 Abrogazione del
@@ -612,23 +586,20 @@ Entrata in vigore
 Disposizioni finali
 
 Art. 39
-La legge sulla pesca del Cantone dei Grigioni del 20 ottobre 1968 2) viene
+La legge sulla pesca del Cantone dei Grigioni del 20 ottobre 1968 1) viene
 abrogata.
 Art. 40
 La presente legge viene applicata anche a procedure penali e amministrative pendenti al momento dell'entrata in vigore, per quanto le relative
 disposizioni siano più favorevoli per gli interessati.
 Art. 41
-Il Governo stabilisce la data d'entrata in vigore della presente legge 3).
+Il Governo stabilisce la data d'entrata in vigore della presente legge 2).
 
-1) Testo giusta decisione popolare del 30 nov 2003; Rapporto esame delle strutture
+1) aRB 1969, 54 e modifiche giusta indice AGS
+2) L'art. 5 cpv. 2, l‘art. 6 e l'art. 9 cpv. 3 e cpv. 5 entrano in vigore il 1° gen. 2001
 
-e delle prestazioni per il risanamento delle finanze cantonali dell'11 mar. 2003,
-3; PGC 2003/04, 299; entra in vigore il 1° feb. 2004
-2) aRB 1969, 54 e modifiche giusta indice AGS
-3) L'art. 5 cpv. 2, l‘art. 6 e l'art. 9 cpv. 3 e cpv. 5 entrano in vigore il 1° gen. 2001
 giusta il DG del 5 dic. 2000; tutte le altre disposizioni entrano in vigore il
-1° gen. 2002.
+1° gen. 2002
 
 10
 
-1.7.2007
+1.1.2011

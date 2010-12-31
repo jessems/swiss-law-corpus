@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.100"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/42480/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8004"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ reipatentes erworben.
 
 1) B vom 14. Dezember 1999/413, GRP 1999/2000, 939
 
-1.07.2007
+1.01.2011
 
 1
 
@@ -122,7 +122,7 @@ Fr. 30.–
 
 2
 
-1.07.2007
+1.01.2011
 
 Fischereigesetz
 
@@ -175,7 +175,7 @@ g. den Fang von Fischnährtieren;
 h. das Zurückversetzen von geschonten Fischen und Krebsen;
 i. das Halten von Fischen;
 j. den Laichfischfang;
-1.07.2007
+1.01.2011
 
 3
 
@@ -240,7 +240,7 @@ dieser Gewässer, der Ufer, der Pflanzen- und Tierwelt oder andere gewichtige ö
 Art. 17
 Der Kanton kann Beiträge für Massnahmen zur Verbesserung der Lebensbedingungen der Fische und Krebse sowie zur lokalen Wiederherstellung
 
-1.07.2007
+1.01.2011
 
 Fischereigesetz
 
@@ -277,20 +277,21 @@ Art. 22
 Wird das Fischertragsvermögen eines Gewässers durch technische Ein- 5. Entschädigung
 griffe geschmälert, setzt die für die Erteilung der fischereirechtlichen Bewilligung zuständige Behörde eine Entschädigung für den Ausfall des Fischertrages fest oder ordnet gleichwertige Ersatzmassnahmen an.
 Art. 23
-1
 Haftung, Kosten
 Die Haftung für Schäden richtet sich nach dem Bundesrecht.
 für vorsorgliche
 2
 Das Departement kann die Kosten für vorsorgliche Massnahmen, welche Massnahmen
 die Behörden oder Dritte zur Feststellung, Abwehr oder Behebung einer
+1
+
 1) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
 Kraft getreten.
 2) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
 Kraft getreten.
-1.07.2007
+1.01.2011
 
 5
 
@@ -350,7 +351,7 @@ Kraft getreten.
 
 6
 
-1.07.2007
+1.01.2011
 
 Fischereigesetz
 
@@ -406,7 +407,7 @@ Kraft getreten.
 4) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
 Kraft getreten.
-1.07.2007
+1.01.2011
 
 7
 
@@ -444,8 +445,6 @@ IX.
 kantonalen
 Rechts
 
-Ordnungsbussenverfahren
-
 Strafbestimmungen
 
 Art. 36
@@ -455,10 +454,8 @@ fahrlässig gegen dieses Gesetz oder darauf beruhende Erlasse und Verfügungen v
 geahndet wird. Versuch und Gehilfenschaft sind strafbar.
 2 3)
 Soweit das Bundesrecht oder dieses Gesetz nichts anderes bestimmt,
-richtet sich das Verfahren nach der kantonalen Strafprozessordnung.
-Art. 36a 4)
-1
-Übertretungen können in einem vereinfachten Verfahren mit Ordnungsbussen geahndet werden, wenn es sich um einfache und klar erfass-
+richtet sich das Verfahren nach der Strafprozessordnung 4) und der
+kantonalen Einführungsgesetzgebung 5).
 
 1) Aufgehoben
 
@@ -466,48 +463,26 @@ gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 (VRG), AGS 2006, KA 3322, am 1. Januar 2007 in Kraft getreten.
 2) Aufgehoben gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 (VRG), AGS 2006, KA 3322, am 1. Januar 2007 in Kraft getreten.
-3) Fassung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und
-Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 11. März 2003,
-3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
-4) Einfügung gemäss Volksbeschluss vom 30. November 2003; Bericht Strukturund Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 11. März
-2003, 3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
+3) Fassung gemäss Anhang Ziffer 17 EGzStPO, KA 2010, 2410; am 1. Januar
+2011 in Kraft getreten
+4) SR 312.0
+5) BR 350.100
 
 8
 
-1.07.2007
+1.01.2011
 
 Fischereigesetz
 
 760.100
 
-bare Tatbestände handelt. Die Ordnungsbusse darf höchstens 300 Franken
-betragen. Dabei dürfen keine zusätzlichen Kosten erhoben werden.
-2
-Vorleben und persönliche Verhältnisse des Täters werden im Rahmen des
-Ordnungsbussenverfahrens nicht berücksichtigt.
-3
-Das Ordnungsbussenverfahren ist ausgeschlossen:
-a) bei Widerhandlungen, durch die der Täter Personen gefährdet oder
-verletzt oder Sachschaden verursacht hat;
-b) bei Widerhandlungen, die nicht von einem ermächtigten Fischereiaufsichtsorgan selber beobachtet oder festgestellt wurden;
-c) bei Widerhandlungen von Kindern;
-d) bei Vergehen und Übertretungen gemäss eidgenössischer Fischereigesetzgebung mit Ausnahme der Widerhandlungen gegen die Schonbestimmungen;
-e) wenn dem Täter zusätzlich eine Widerhandlung vorgeworfen wird,
-die nicht in der Bussenliste aufgeführt ist.
-4
-Bezahlt ein Täter, der nicht in der Schweiz Wohnsitz hat, die Busse nicht
-sofort, so hat er den Betrag zu hinterlegen oder eine andere angemessene
-Sicherheit zu leisten.
-5
-Die Regierung regelt das Nähere in einer Verordnung. Sie erstellt insbesondere eine Liste der Übertretungen, welche durch Ordnungsbussen zu
-ahnden sind, bestimmt den Bussenbetrag, bezeichnet die zur Erhebung
-von Ordnungsbussen ermächtigten Fischereiaufsichtsorgane, bestimmt deren Pflichten und umschreibt die Voraussetzungen, bei welchen zwingend
-ein ordentliches Strafverfahren durchzuführen ist.
-Art. 36b 1)
+Art. 36a 1)
+Übertretungen können im Ordnungsbussenverfahren nach kantonalem Ordnungsbussenverfahren
+Recht geahndet werden.
+Art. 36b 2)
 Die Nichtabgabe oder die verspätete Abgabe der Statistikkarte oder des Nichtabgabe der
-Statistikbüchleins werden vom zuständigen Amt nach Massgabe der Be- Fangstatistik
-stimmungen über das Strafverfahren vor Verwaltungsbehörden mit Busse
-bis zu 200 Franken geahndet.
+Statistikbüchleins werden vom zuständigen Amt im Ordnungsbussen- Fangstatistik
+verfahren nach kantonalem Recht mit Busse bis zu 200 Franken geahndet.
 Art. 37
 1
 Widerrechtlich
@@ -515,60 +490,58 @@ Widerrechtlich behändigte Fische gehören dem Kanton.
 behändigte Fische
 2
 Für widerrechtlich behändigte Fische, welche nicht mehr verwertet werden können, ist dem Kanton eine Entschädigung zu entrichten. Diese bemisst sich nach dem Marktwert lebender Fische.
-
-1) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
-
-Kraft getreten.
-1.07.2007
-
-9
-
-760.100
-
-Fischereigesetz
-1)Die Strafbehörde, welche die widerrechtliche Behändigung beurteilt,
+3 3)
+Die Strafbehörde, welche die widerrechtliche Behändigung beurteilt,
 hat gleichzeitig auch über die Entschädigung zu befinden.
-3
-
-Entzug der
-Fischereiberechtigung
-
 Art. 38
 1
-Der Entzug der Fischereiberechtigung als Nebenstrafe richtet sich nach
-dem Bundesrecht.
+Der Entzug der Fischereiberechtigung als Nebenstrafe richtet sich nach Entzug der
+Fischereiberechtidem Bundesrecht.
+gung
 2
 Wird das Fischereipatent erschlichen, ist die Fischereiberechtigung durch
 den Richter als Administrativmassnahme für mindestens ein Jahr und
 höchstens fünf Jahre zu entziehen.
 
 X.
-Aufhebung bisherigen Rechts
 
 Schlussbestimmungen
 
 Art. 39
-Das Fischereigesetz des Kantons Graubünden vom 20. Oktober 1968 2)
+Das Fischereigesetz des Kantons Graubünden vom 20. Oktober 1968 4) Aufhebung bisherigen Rechts
 wird aufgehoben.
-
-Übergangsbestimmungen
-
 Art. 40
-Dieses Gesetz findet auch auf im Zeitpunkt des Inkrafttretens rechtshängige Straf- und Verwaltungsverfahren Anwendung, sofern die entsprechenden Bestimmungen für die Betroffenen günstiger sind.
+Dieses Gesetz findet auch auf im Zeitpunkt des Inkrafttretens rechtshän- Übergangsgige Straf- und Verwaltungsverfahren Anwendung, sofern die entspre- bestimmungen
+chenden Bestimmungen für die Betroffenen günstiger sind.
+
+1) Fassung gemäss Anhang Ziffer 17 EGzStPO, KA 2010, 2410; am 1. Januar
+
+2011 in Kraft getreten
+2) Fassung gemäss Anhang Ziffer 17 EGzStPO, KA 2010, 2410; am 1. Januar
+
+2011 in Kraft getreten
+3) Fassung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und
+
+Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 11. März 2003,
+3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
+4) aRB 1969, 54 und Änderungen gemäss Register AGS
+1.01.2011
+
+9
+
+760.100
+
+Fischereigesetz
 
 In-Kraft-Treten
 
 Art. 41
-Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 3)
+Die Regierung bestimmt den Zeitpunkt des In-Kraft-Tretens dieses Gesetzes. 1)
 
-1) Fassung gemäss Volksbeschluss vom 30. November 2003; Bericht Struktur- und
+1) Artikel 5 Absatz 2, Artikel 6 und Artikel 9 Absatz 3 und Absatz 5 treten gemäss
 
-Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 11. März 2003,
-3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
-2) aRB 1969, 54 und Änderungen gemäss Register AGS
-3) Artikel 5 Absatz 2, Artikel 6 und Artikel 9 Absatz 3 und Absatz 5 treten gemäss
 RB vom 5. Dezember 2000 auf den 1. Januar 2001 in Kraft; Alle übrigen Bestimmungen auf den 1. Januar 2002.
 
 10
 
-1.07.2007
+1.01.2011
