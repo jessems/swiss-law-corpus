@@ -3,421 +3,262 @@ jurisdiction: "OW"
 number: "310.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2007-12-15"
-source: "https://www.lexfind.ch/tolv/67172/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/310.1/versions/1674/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13081"
-format: "pdf"
+format: "lexwork"
 ---
 
 310.1
-Gesetz
-über das kantonale Strafrecht
-vom 14. Juni 19811
 
-Das Volk des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 335 des Schweizerischen Strafgesetzbuches vom
-21. Dezember 19372,
+Gesetz<br>über das kantonale Strafrecht
+
+(kStR)
+
+vom 14.06.1981 (Stand 01.01.2011)
+
+Das Volk des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 335 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^1],
+
 als Gesetz:
 
-A. Allgemeine Bestimmungen
-Art. 13
+# 1. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 \* Geltungsbereich
 
-1
-Strafbar im Sinne dieses Gesetzes ist nur eine solche Handlung oder
-Unterlassung, die zur Zeit der Tat durch die kantonale Gesetzgebung mit
-Strafe bedroht ist.
-2
+<sup>1</sup> Strafbar im Sinne dieses Gesetzes ist nur eine solche Handlung oder Unterlassung, die zur Zeit der Tat durch die kantonale Gesetzgebung mit Strafe bedroht ist.
 
-Diesem Gesetz ist unterworfen, wer im Gebiet des Kantons Obwalden eine
-strafbare Handlung verübt.
-Art. 24
+<sup>2</sup> Diesem Gesetz ist unterworfen, wer im Gebiet des Kantons Obwalden eine strafbare Handlung verübt.
 
-Strafbarkeit
+###### Art. 2 \* Strafbarkeit
 
-1
+<sup>1</sup> Dieses Gesetz unterscheidet zwischen Übertretungen und Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht.
 
-Dieses
-Gesetz
-unterscheidet
-zwischen
-Übertretungen
-und
-Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht.
-2
+<sup>2</sup> Übertretungen sind Handlungen, die gegen die im 2. Abschnitt dieses Gesetzes statuierten Tatbestände verstossen.
 
-Übertretungen sind Handlungen, die gegen die in Abschnitt B dieses
-Gesetzes statuierten Tatbestände verstossen.
-3
+<sup>3</sup> Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht sind Handlungen, die gegen strafbare Tatbestände ausserhalb dieses Gesetzes verstossen. Darunter fallen auch die von öffentlich-rechtlichen Körperschaften wie Gemeinden, Korporationen und Genossenschaften aufgestellten Strafbestimmungen zum Schutze ihres Verwaltungsrechts; die Strafe kann nur Busse sein.
 
-Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht
-sind Handlungen, die gegen strafbare Tatbestände ausserhalb dieses
-Gesetzes verstossen. Darunter fallen auch die von öffentlich-rechtlichen
-Körperschaften wie Gemeinden, Korporationen und Genossenschaften
-aufgestellten Strafbestimmungen zum Schutze ihres Verwaltungsrechts; die
-Strafe kann nur Busse sein.
-Art. 35
+###### Art. 3 \* Übertretungen
 
-Übertretungen
+<sup>1</sup> Die Übertretungen dieses Gesetzes werden nach den allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches bestraft (Art. 103 ff. StGB)[^2].
 
-Die Übertretungen dieses Gesetzes werden nach den allgemeinen
-Bestimmungen des Schweizerischen Strafgesetzbuches bestraft (Art. 103 ff.
-StGB)6.
-Art. 47
+###### Art. 4 \* Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht
 
-Widerhandlungen gegen das kantonale
-Verwaltungs- und Prozessrecht
+<sup>1</sup> Die Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht werden bestraft mit:
 
-1
+- a. Busse;
+- b. gemeinnütziger Arbeit;
+- c. Freiheitsstrafe, soweit das kantonale Recht dies ausdrücklich vorsieht.
 
-Die Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht
-werden bestraft mit:
-a. Busse;
-b. gemeinnütziger Arbeit;
-c. Freiheitsstrafe, soweit das kantonale Recht dies ausdrücklich vorsieht.
-2
+<sup>2</sup> Busse und Freiheitsstrafe können miteinander verbunden werden. Anstelle einer Freiheitsstrafe von weniger als sechs Monaten oder einer Busse kann mit Zustimmung des Täters gemeinnützige Arbeit von höchstens 720 Stunden angeordnet werden.
 
-Busse und Freiheitsstrafe können miteinander verbunden werden. Anstelle
-einer Freiheitsstrafe von weniger als sechs Monaten oder einer Busse kann
-mit Zustimmung des Täters gemeinnützige Arbeit von höchstens 720
-Stunden angeordnet werden.
+<sup>3</sup> Es ist nur die vorsätzliche Tat strafbar, sofern nicht ausdrücklich etwas anderes bestimmt ist.
 
-Gesetz über das kantonale Strafrecht
+<sup>4</sup> Subsidiär finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^3] Anwendung.
 
-310.1
+###### Art. 4a \* Strafbefugnis
 
-3
+<sup>1</sup> Die Befugnis zur Strafverfolgung und Aussprechung von Strafen bei Übertretungen wie auch bei Widerhandlungen gegen das kantonale Verwaltungs- und Prozessrecht steht ausschliesslich den Strafrechtspflegebehörden gemäss Art. 80 der Kantonsverfassung[^4] zu, soweit das kantonale Recht keine Ausnahme vorsieht.
 
-Es ist nur die vorsätzliche Tat strafbar, sofern nicht ausdrücklich etwas
-anderes bestimmt ist.
-4
-Subsidiär finden die allgemeinen Bestimmungen des Schweizerischen
-Strafgesetzbuches8 Anwendung.
+# 2. Besondere Bestimmungen: Nach diesem Gesetz wird bestraft:
 
-Art. 4a9
+## 2.1. Übertretungen gegen Leib und Leben
 
-Strafbefugnis
+###### Art. 5 Unterlassen der Nothilfe
 
-Die Befugnis zur Strafverfolgung und Aussprechung von Strafen bei
-Übertretungen wie auch bei Widerhandlungen gegen das kantonale
-Verwaltungs- und Prozessrecht steht ausschliesslich den Strafrechtspflegebehörden gemäss Art. 80 der Kantonsverfassung10 zu, soweit das kantonale
-Recht keine Ausnahme vorsieht.
+<sup>1</sup> Wer es unterlässt, einem Menschen in Lebensgefahr zu helfen, obwohl es ihm nach den Umständen zugemutet werden kann.
 
-B. Besondere Bestimmungen
-Nach diesem Gesetz wird bestraft:
-I. Übertretungen gegen Leib und Leben
-Art. 5
+<sup>2</sup> Wer einem anderen solche Hilfeleistungen erschwert oder verunmöglicht.
 
-Unterlassen der Nothilfe
+###### Art. 6 Vernachlässigung von Aufsicht und Pflege
 
-1
+<sup>1</sup> Wer einem Menschen, der unter seiner Obhut steht, in pflichtwidriger Weise körperlichen oder seelischen Nachteil zufügt.
 
-Wer es unterlässt, einem Menschen in Lebensgefahr zu helfen, obwohl es
-ihm nach den Umständen zugemutet werden kann.
-2
+<sup>2</sup> Auch die fahrlässige Begehung ist strafbar.
 
-Wer einem anderen solche Hilfeleistungen erschwert oder verunmöglicht.
+## 2.2. Übertretungen gegen das Vermögen
 
-Art. 6
+###### Art. 7 Schutz von fremdem Eigentum
 
-Vernachlässigung von Aufsicht und Pflege
+<sup>1</sup> Wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet.
 
-1
+<sup>2</sup> … \*
 
-Wer einem Menschen, der unter seiner Obhut steht, in pflichtwidriger
-Weise körperlichen oder seelischen Nachteil zufügt.
-2
+###### Art. 8 Schutz vor Ausbeutung des Aberglaubens und der Leichtgläubigkeit
 
-Auch die fahrlässige Begehung ist strafbar.
+<sup>1</sup> Wer den Aberglauben oder die Leichtgläubigkeit anderer benützt, um sich oder einen anderen damit unrechtmässig zu bereichern.
 
-II. Übertretungen gegen das Vermögen
-Art. 7
+## 2.3. Übertretungen gegen die Sicherheit
 
-Schutz von fremdem Eigentum
+###### Art. 9 Gefährdendes Verhalten
 
-1
+<sup>1</sup> Wer jemanden in erhebliche Gefahr bringt.
 
-Wer öffentliches oder privates Eigentum verunreinigt oder verunstaltet.
+<sup>2</sup> Eine Bestrafung erfolgt nur auf Antrag.
 
-2
+###### Art. 10 Gefährdung durch Tiere
 
-...11
+<sup>1</sup> Wer im Umgang mit Tieren jemanden in erhebliche Gefahr bringt.
 
-Art. 8
+<sup>2</sup> Wer durch Reizen oder Scheumachen von Tieren jemanden in erhebliche Gefahr bringt.
 
-Schutz vor Ausbeutung des Aberglaubens und der
-Leichtgläubigkeit
+<sup>3</sup> Wer ein gefährliches Tier nicht oder nicht genügend verwahrt oder beaufsichtigt.
 
-Wer den Aberglauben oder die Leichtgläubigkeit anderer benützt, um sich
-oder einen anderen damit unrechtmässig zu bereichern.
-III. Übertretungen gegen die Sicherheit
-Art. 9
+<sup>4</sup> Auch die fahrlässige Begehung ist strafbar.
 
-Gefährdendes Verhalten
+###### Art. 11 \* …
 
-1
+## 2.4. Übertretungen gegen die öffentliche Ordnung
 
-Wer jemanden in erhebliche Gefahr bringt.
+###### Art. 12 \* Übermässiger Lärm
 
-2
+<sup>1</sup> Wer vorsätzlich oder fahrlässig durch übermässigen Lärm jemanden stört oder belästigt oder die Nachtruhe (22.00 bis 06.00 Uhr) stört.
 
-Eine Bestrafung erfolgt nur auf Antrag.
+<sup>2</sup> Die Begehung ausserhalb der Nachtruhezeit wird nur auf Antrag bestraft.
 
-Art. 10
-1
+###### Art. 13 \* Unanständiges Benehmen und grober Unfug
 
-Gefährdung durch Tiere
+<sup>1</sup> Wer sich öffentlich in einer Sitte und Anstand grob verletzenden Weise aufführt oder durch groben Unfug jemanden stört oder belästigt.
 
-Wer im Umgang mit Tieren jemanden in erhebliche Gefahr bringt.
+###### Art. 14 Rauschzustand
 
-Gesetz über das kantonale Strafrecht
+<sup>1</sup> Wer sich in angetrunkenem oder berauschtem Zustand öffentlich in einer Ruhe und Ordnung grob verletzenden Weise aufführt.
 
-310.1
+<sup>2–3</sup> … \*
 
-2
+###### Art. 15 Bettel
 
-Wer durch Reizen oder Scheumachen von Tieren jemanden in erhebliche
-Gefahr bringt.
-3
+<sup>1</sup> Wer aus Arbeitsscheu oder Gewinnsucht bettelt.
 
-Wer ein gefährliches Tier nicht oder nicht genügend verwahrt oder
-beaufsichtigt.
-4
+<sup>2</sup> Wer Kinder oder Personen, die von ihm abhängig sind, zum Betteln ausschickt.
 
-Auch die fahrlässige Begehung ist strafbar.
+###### Art. 16 Falscher Alarm
 
-Art. 1112
-IV. Übertretungen gegen die öffentliche Ordnung
-Art. 1213
+<sup>1</sup> Wer wider besseres Wissen Organe der öffentlichen oder gemeinnützigen Dienste oder Medizinalpersonen alarmiert.
 
-Übermässiger Lärm
+###### Art. 17 Störung des Polizeidienstes
 
-1
-Wer vorsätzlich oder fahrlässig durch übermässigen Lärm jemanden stört
-oder belästigt oder die Nachtruhe (22.00 bis 06.00 Uhr) stört.
-2
+<sup>1</sup> Wer einem Polizeiangehörigen oder einem anderen öffentlichen Angestellten mit polizeilicher Aufsichtspflicht, sofern er sich gehörig ausweist, die Ausübung seines Dienstes erschwert oder verunmöglicht. \*
 
-Die Begehung ausserhalb der Nachtruhezeit wird nur auf Antrag bestraft.
+<sup>2</sup> Wer einer polizeilichen Anordnung nicht nachkommt, insbesondere die Nennung seiner Personalien und seiner Adresse verweigert oder hierüber falsche Angaben macht.
 
-Art. 1314
+###### Art. 18 Verkehr mit Gefangenen
 
-Unanständiges Benehmen und grober Unfug
+<sup>1</sup> Wer ohne behördliche Erlaubnis mit Gefangenen in Verkehr tritt oder solchen etwas zubringt.
 
-Wer sich öffentlich in einer Sitte und Anstand grob verletzenden Weise
-aufführt oder durch groben Unfug jemanden stört oder belästigt.
-Art. 14
+<sup>2</sup> Die Gehilfenschaft ist strafbar.
 
-Rauschzustand
+## 2.5. Übertretungen gegen die Rechtspflege
 
-1
+###### Art. 19 Unerlaubte Selbsthilfe
 
-Wer sich in angetrunkenem oder berauschtem Zustand öffentlich in einer
-Ruhe und Ordnung grob verletzenden Weise aufführt.
-2
+<sup>1</sup> Wer unter Umgehung des Rechtsweges eigenmächtig Handlungen vornimmt, um ein wirkliches oder vermeintliches Recht durchzusetzen.
 
-...15
+<sup>2</sup> Eine Bestrafung erfolgt nur auf Antrag.
 
-3
+###### Art. 20 Missachtung eines Verbots
 
-Die Polizei kann einen Berauschten, wenn dieser in seinem Zustand nicht
-sich selbst überlassen werden kann, oder, um weitere Störungen zu
-vermeiden, nach Hause oder in Spitalpflege bringen oder bis zu 18 Stunden
-in Gewahrsam nehmen.
-Art. 15
-1
+<sup>1</sup> Wer ein von der zuständigen Instanz erlassenes, allgemeines, amtliches Verbot missachtet, das unter Hinweis auf diese Strafbestimmung erlassen wurde.
 
-Bettel
+# 3. Schlussbestimmungen
 
-Wer aus Arbeitsscheu oder Gewinnsucht bettelt.
+###### Art. 21 Anpassung bisherigen Rechts a. Pflanzenschutzverordnung
 
-2
+<sup>1</sup> ...[^5]
 
-Wer Kinder oder Personen, die von ihm abhängig sind, zum Betteln
-ausschickt.
-Art. 16
+###### Art. 22 b. Verordnung über Lotterien, gewerbsmässige Wetten und Spiele
 
-Falscher Alarm
+<sup>1</sup> ...[^6]
 
-Wer wider besseres Wissen Organe der öffentlichen oder gemeinnützigen
-Dienste oder Medizinalpersonen alarmiert.
-Art. 17
+###### Art. 23 c. Verordnung betreffend Theater, Konzerte und andere Produktionen und die Spiele
 
-Störung des Polizeidienstes
+<sup>1</sup> ...[^7]
 
-1
+###### Art. 24 d. Verordnung über die öffentlichen Versteigerungen
 
-Wer einem Polizeiangehörigen oder einem anderen öffentlichen
-Angestellten mit polizeilicher Aufsichtspflicht, sofern er sich gehörig
-ausweist, die Ausübung seines Dienstes erschwert oder verunmöglicht.16
-2
+<sup>1</sup> ...[^8]
 
-Wer einer polizeilichen Anordnung nicht nachkommt, insbesondere die
-Nennung seiner Personalien und seiner Adresse verweigert oder hierüber
-falsche Angaben macht.
-Art. 18
-1
+###### Art. 25 e. Verordnung betreffend öffentliche Vorführungen über Hypnose, Magnetismus und Somnambulismus
 
-Verkehr mit Gefangenen
+<sup>1</sup> ...[^9]
 
-Wer ohne behördliche Erlaubnis mit Gefangenen in Verkehr tritt oder
-solchen etwas zubringt.
+###### Art. 25a \* Übergangsbestimmung
 
-Gesetz über das kantonale Strafrecht
-2
+<sup>1</sup> Als Übergangsrecht für die durch das Gesetz über die Änderung des Strafgesetzbuches und des Jugendstrafrechts geänderten Bestimmungen sind die Übergangsbestimmungen des Schweizerischen Strafgesetzbuches[^10] als kantonales Recht anwendbar.
 
-310.1
+###### Art. 26 Aufhebung bisherigen Rechts
 
-Die Gehilfenschaft ist strafbar.
+<sup>1</sup> Die diesem Gesetz widersprechenden Vorschriften werden aufgehoben, insbesondere:
 
-V. Übertretungen gegen die Rechtspflege
-Art. 19
+- a. das Gesetz über das kantonale Strafrecht vom 11. Mai 1958[^11];
+- b. der Regierungsratsbeschluss betreffend den Schutz der öffentlichen Sittlichkeit vom 6. Juni 1952[^12].
 
-Unerlaubte Selbsthilfe
+###### Art. 27 Inkrafttreten
 
-1
-Wer unter Umgehung des Rechtsweges eigenmächtig Handlungen
-vornimmt, um ein wirkliches oder vermeintliches Recht durchzusetzen.
-2
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^13]
 
-Eine Bestrafung erfolgt nur auf Antrag.
+**Informationen zum Erlass**
 
-Art. 20
+Ursprüngliche Fundstelle: OGS 1983, 17
 
-Missachtung eines Verbots
+geändert durch
 
-Wer ein von der zuständigen Instanz erlassenes, allgemeines, amtliches
-Verbot missachtet, das unter Hinweis auf diese Strafbestimmung erlassen
-wurde.
+- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61, OGS 2006, 91),
+- das Gesetz überdie Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13 und 25),
+- Nachtrag vom 25. Oktober 2007, in Kraft seit 15. Dezember 2007 (OGS 2007, 67 und 77),
+- das Polizeigesetz vom 11. März 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 14 und 53)
 
-C. Schlussbestimmungen
-Art. 21
+OGS 1983, 17
 
-Anpassung bisherigen Rechts
-a. Pflanzenschutzverordnung
+# Änderungstabelle - Nach Beschluss
 
-Art. 11 der Pflanzenschutzverordnung vom 12. Juli 1973 (LB XIV, 269) wird
-wie folgt geändert:
-«Strafbestimmung
-Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
-wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
-bestraft.»
-Art. 22
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 14.06.1981 | 01.10.1981 | Erlass | Erstfassung | OGS 1983, 17 |
+| 14.10.2005 | 01.01.2007 | Art. 1 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 2 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 3 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 4 | totalrevidiert | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 4a | eingefügt | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 14 Abs. 2 | aufgehoben | OGS 2005, 61 |
+| 14.10.2005 | 01.01.2007 | Art. 25a | eingefügt | OGS 2005, 61 |
+| 15.03.2007 | 01.08.2007 | Art. 11 | aufgehoben | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 17 Abs. 1 | geändert | OGS 2007, 13 |
+| 25.10.2007 | 15.12.2007 | Art. 7 Abs. 2 | aufgehoben | OGS 2007, 67 |
+| 25.10.2007 | 15.12.2007 | Art. 12 | totalrevidiert | OGS 2007, 67 |
+| 25.10.2007 | 15.12.2007 | Art. 13 | totalrevidiert | OGS 2007, 67 |
+| 11.03.2010 | 01.01.2011 | Art. 14 Abs. 3 | aufgehoben | OGS 2010, 14 |
 
-b. Verordnung über Lotterien, gewerbsmässige Wetten
-und Spiele
+# Änderungstabelle - Nach Artikel
 
-Art. 18 der Verordnung über Lotterien, gewerbsmässige Wetten und Spiele
-vom 21. April 1977 (LB XVI, 15) wird wie folgt geändert:
-«Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
-wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
-bestraft.»
-Art. 23
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.06.1981 | 01.10.1981 | Erstfassung | OGS 1983, 17 |
+| Art. 1 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 2 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 3 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 4 | 14.10.2005 | 01.01.2007 | totalrevidiert | OGS 2005, 61 |
+| Art. 4a | 14.10.2005 | 01.01.2007 | eingefügt | OGS 2005, 61 |
+| Art. 7 Abs. 2 | 25.10.2007 | 15.12.2007 | aufgehoben | OGS 2007, 67 |
+| Art. 11 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
+| Art. 12 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGS 2007, 67 |
+| Art. 13 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGS 2007, 67 |
+| Art. 14 Abs. 2 | 14.10.2005 | 01.01.2007 | aufgehoben | OGS 2005, 61 |
+| Art. 14 Abs. 3 | 11.03.2010 | 01.01.2011 | aufgehoben | OGS 2010, 14 |
+| Art. 17 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 25a | 14.10.2005 | 01.01.2007 | eingefügt | OGS 2005, 61 |
 
-c. Verordnung betreffend Theater, Konzerte und andere
-Produktionen und die Spiele
-
-Die Verordnung betreffend Theater, Konzerte und andere Produktionen und
-die Spiele vom 22. Dezember 1924 (LB VI, 60) wird wie folgt ergänzt:
-«Art. 12
-Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
-wird nach den allgemeinen Bestimmungen des kantonalen Strafrecht
-bestraft.»
-Art. 24
-
-d. Verordnung über die öffentlichen Versteigerungen
-
-Die Verordnung über die öffentlichen Versteigerungen vom 20. Juni 1921
-(LB V, 477) wird wie folgt ergänzt:
-«Art. 28
-Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
-wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
-bestraft.»
-
-Gesetz über das kantonale Strafrecht
-
-Art. 25
-
-310.1
-
-e. Verordnung betreffend öffentliche Vorführungen über
-Hypnose, Magnetismus und Somnambulismus
-
-Die Verordnung betreffend öffentliche Vorführungen über Hypnose,
-Magnetismus und Somnambulismus vom 10. November 1944 (LB VIII, 65)
-wird wie folgt ergänzt:
-«Ziff. 4
-Wer gegen diesen Erlass oder eine darauf gestützte Verfügung verstösst,
-wird nach den allgemeinen Bestimmungen des kantonalen Strafrechts
-bestraft.»
-Art. 25a17
-
-Übergangsbestimmung
-
-Als Übergangsrecht für die durch das Gesetz über die Änderung des
-Strafgesetzbuches und des Jugendstrafrechts geänderten Bestimmungen
-sind die Übergangsbestimmungen des Schweizerischen Strafgesetzbuches18 als kantonales Recht anwendbar.
-Art. 26
-
-Aufhebung bisherigen Rechts
-
-Die diesem Gesetz widersprechenden Vorschriften werden aufgehoben,
-insbesondere:
-a. das Gesetz über das kantonale Strafrecht vom 11. Mai 195819;
-b. der Regierungsratsbeschluss betreffend den Schutz der öffentlichen
-Sittlichkeit vom 6. Juni 195220.
-Art. 27
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.21
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-
-LB XVIII, 47; geändert durch das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom 14. Oktober
-2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896), das Gesetz über
-die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom
-15. März 2007, in Kraft seit 1. August 2007 (ABl 2007, 420), und Nachtrag vom
-25. Oktober 2007, in Kraft seit 15. Dezember 2007 (ABl 2007, 1765)
-SR 311.0
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. a.)
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. b.)
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. c.)
-SR 311.0
-Fassung gemäss EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. d.)
-SR 311.0
-Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. e.)
-GDB 101
-Aufgehoben durch Nachtrag vom 25. Oktober 2007
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 6.)
-Fassung gemäss Nachtrag vom 25. Oktober 2007
-Fassung gemäss Nachtrag vom 25. Oktober 2007
-Aufgehoben durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. f.)
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Gesetze, 6.)
-Eingefügt durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 4. g.)
-SR 311.0
-LB IX, 457
-LB IX, 156
-Vom Regierungsrat auf 1. Oktober 1981 in Kraft gesetzt
+[^1]: SR 311.0
+[^2]: SR 311.0
+[^3]: SR 311.0
+[^4]: GDB 101.0
+[^5]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 17 konsultiert werden
+[^6]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 17 konsultiert werden
+[^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 17 konsultiert werden
+[^8]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 17 konsultiert werden
+[^9]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 1983, 17 konsultiert werden
+[^10]: SR 311.0
+[^11]: OGS 1958, 182
+[^12]: OGS 1958, 56
+[^13]: Vom Regierungsrat auf 1. Oktober 1981 in Kraft gesetzt
