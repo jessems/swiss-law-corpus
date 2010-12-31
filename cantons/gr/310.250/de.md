@@ -3,224 +3,107 @@ jurisdiction: "GR"
 number: "310.250"
 title: "Verordnung über die Bemessung des Honorars der Rechtsanwältinnen und Rechtsanwälte"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/51836/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/263297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9800"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-310.250
+Verordnung über die Bemessung des Honorars der Rechtsanwältinnen und Rechtsanwälte (Honorarverordnung, HV)
 
-Verordnung über die Bemessung des Honorars der
-Rechtsanwältinnen und Rechtsanwälte (Honorarverordnung, HV)
-Gestützt auf Art. 45 der Kantonsverfassung 1) und Art. 19 des Anwaltsgesetzes 2)
+Vom 17. März 2009 (Stand 1. Januar 2011)
+
+Gestützt auf Art. 45 der Kantonsverfassung[^1] und Art. 19 des Anwaltsgesetzes[^2]
+
 von der Regierung erlassen am 17. März 2009
-Art. 1
-1
-Diese Verordnung regelt die Parteientschädigung für die Kosten der an- Gegenstand
-waltlichen Vertretung in Verfahren vor Gerichten und kantonalen Verwaltungsbehörden sowie das Honorar für die unentgeltliche Rechtsvertretung
-und die amtliche Verteidigung.
-2
-Spezialgesetzliche Regelungen bleiben vorbehalten.
-3
-Im Verhältnis zur Klientschaft bestimmt sich das Honorar der Anwältin
-oder der Anwaltes nach der Vereinbarung im konkreten Fall oder nach den
-üblichen Ansätzen.
-Art. 2
-1
-Die urteilende Instanz setzt die Parteientschädigung der obsiegenden Parteientschädigung
-Partei nach Ermessen fest.
-1. Bemessung
-2
-Sie geht vom Betrag aus, welcher der entschädigungsberechtigten Partei
-für die anwaltliche Vertretung in Rechnung gestellt wird, soweit
-1. der vereinbarte Stundenansatz zuzüglich allfällig vereinbartem Interessenwertzuschlag üblich ist und keine Erfolgszuschläge enthält;
-2. der geltend gemachte Aufwand angemessen und für die Prozessführung erforderlich ist;
-3. die geforderte Entschädigung nicht eine von der Sache beziehungsweise von den legitimen Rechtsschutzbedürfnissen her nicht gerechtfertigte Belastung der unterliegenden Partei zur Folge hat.
-Art. 3
-1
-Als üblich gilt ein Stundenansatz zwischen 210 und 270 Franken. Die 2. Übliche
-Ansätze
-Regierung passt den Rahmen periodisch der Teuerung an.
 
-1) BR 110.100
-2) BR 310.100
+###### Art. 1 Gegenstand
 
-1.07.2009
+<sup>1</sup> Diese Verordnung regelt die Parteientschädigung für die Kosten der anwaltlichen Vertretung in Verfahren vor Gerichten und kantonalen Verwaltungsbehörden sowie das Honorar für die unentgeltliche Rechtsvertretung und die amtliche Verteidigung.
 
-1
+<sup>2</sup> Spezialgesetzliche Regelungen bleiben vorbehalten.
 
-310.250
+<sup>3</sup> Im Verhältnis zur Klientschaft bestimmt sich das Honorar der Anwältin oder der Anwaltes nach der Vereinbarung im konkreten Fall oder nach den üblichen Ansätzen.
 
-Honorarverordnung Rechtsanwältinnen und Rechtsanwälte (HV)
-Als üblich gilt ein einmaliger Interessenwertzuschlag, der in einem angemessenen Verhältnis zum Honorar nach Zeitaufwand steht und folgende
-Ansätze nicht übersteigt:
-2
+###### Art. 2 Parteientschädigung 1. Bemessung
 
-Bei einem Interessenwert
-von Fr.
-10 000.– bis
-von Fr.
-50 000.– bis
-von Fr.
-100 000.– bis
-von Fr.
-500 000.– bis
-über Fr. 1 000 000.–
+<sup>1</sup> Die urteilende Instanz setzt die Parteientschädigung der obsiegenden Partei nach Ermessen fest.
 
-Zuschlag
-500.– bis
-2 500.–
-2 500.– bis
-4 000.–
-4 000.– bis
-15 000.–
-15 000.– bis
-20 000.–
-höchstens 2% des Interessenwerts
-3
-Der Interessenwert bestimmt sich sinngemäss nach den verfahrensrechtlichen Regeln über den Streitwert.
-4
-Kein beziehungsweise ein reduzierter Interessenwertzuschlag ist üblich:
-1. in Verfahren zur Auflösung von Ehen und eingetragenen Partnerschaften, soweit sich die Klage nicht auf Leistungen bezieht, welche
-die Ehegatten beziehungsweise die Partner persönlich gegeneinander
-geltend machen;
-2. wenn das Verfahren durch Vergleich, Rückzug oder Anerkennung erledigt wird.
+<sup>2</sup> Sie geht vom Betrag aus, welcher der entschädigungsberechtigten Partei für die anwaltliche Vertretung in Rechnung gestellt wird, soweit
 
-3. Verfahren
+- 1. der vereinbarte Stundenansatz zuzüglich allfällig vereinbartem Interessenwertzuschlag üblich ist und keine Erfolgszuschläge enthält;
+- 2. der geltend gemachte Aufwand angemessen und für die Prozessführung erforderlich ist;
+- 3. die geforderte Entschädigung nicht eine von der Sache beziehungsweise von den legitimen Rechtsschutzbedürfnissen her nicht gerechtfertigte Belastung der unterliegenden Partei zur Folge hat.
 
-Honorar für
-unentgeltliche
-Vertretung und
-amtliche
-Verteidigung
+###### Art. 3 2. Übliche Ansätze
 
-50 000.–
-100 000.–
-500 000.–
-1 000 000.–
+<sup>1</sup> Als üblich gilt ein Stundenansatz zwischen 210 und 270 Franken. Die Regierung passt den Rahmen periodisch der Teuerung an.
 
-Art. 4
-Die Parteien haben zu Beginn des Verfahrens eine vollständige, unterschriebene Honorarvereinbarung einzureichen. Unterlassen sie dies, kann
-die urteilende Instanz davon absehen, für die Festsetzung der Parteientschädigung die Anwaltsrechnung beizuziehen.
-2
-Änderungen der Honorarvereinbarung werden in der Regel erst ab ihrer
-Einreichung bei der urteilenden Instanz anerkannt, und nur dann, wenn sie
-nicht darauf hinauslaufen, eine Prozessituation auszunützen.
-3
-Der Abschluss geheimer Honorarabsprachen neben der eingereichten
-Honorarvereinbarung ist unzulässig. Verstösse sind der Aufsichtskommission über die Rechtsanwältinnen und Rechtsanwälte zu melden. 1)
-1
+<sup>2</sup> Als üblich gilt ein einmaliger Interessenwertzuschlag, der in einem angemessenen Verhältnis zum Honorar nach Zeitaufwand steht und folgende Ansätze nicht übersteigt:
 
-Art. 5
-1
-Für den berechtigten Aufwand der unentgeltlichen Vertretung und der
-amtlichen Verteidigung wird der Rechtsanwältin oder dem Rechtsanwalt
-ein Honorar von 200 Franken pro Stunde zuzüglich notwendige Barauslagen und Mehrwertsteuer ausgerichtet. Zuschläge werden keine gewährt.
-Die Regierung passt den Stundenansatz periodisch der Teuerung an.
-2
-Ergänzend gelten die spezialgesetzlichen Regelungen in der Gesetzgebung über die Zivil-, die Straf- und die Verwaltungsrechtspflege.
-1) Vgl. Art. 15 BGFA, SR 935.61
+| Bei einem Interessenwert | Zuschlag |
+|---|---|
+| von Fr. 10 000.– bis 50 000.– | 500.– bis 2500.– |
+| von Fr. 50 000.– bis 100 000.– | 2500.– bis 4000.– |
+| von Fr. 100 000.– bis 500 000.– | 4000.– bis 15 000.– |
+| von Fr. 500 000.– bis 1 000 000.– | 15 000.– bis 20 000.– |
+| über Fr. 1 000 000.– | höchstens 2% des Interessenwerts |
 
-2
+<sup>3</sup> Der Interessenwert bestimmt sich sinngemäss nach den verfahrensrechtlichen Regeln über den Streitwert.
 
-1.07.2009
+<sup>4</sup> Kein beziehungsweise ein reduzierter Interessenwertzuschlag ist üblich:
 
-Honorarverordnung Rechtsanwältinnen und Rechtsanwälte (HV)
+- 1. in Verfahren zur Auflösung von Ehen und eingetragenen Partnerschaften, soweit sich die Klage nicht auf Leistungen bezieht, welche die Ehegatten beziehungsweise die Partner persönlich gegeneinander geltend machen;
+- 2. wenn das Verfahren durch Vergleich, Rückzug oder Anerkennung erledigt wird.
 
-310.250
+###### Art. 4 3. Verfahren
 
-Art. 6
-Das Honorar für Rechtspraktikantinnen und Rechtspraktikanten beträgt 75 Honorar für
-RechtsProzent des Ansatzes für Rechtsanwältinnen und Rechtsanwälte.
-praktikantinnen
-und Rechts-
+<sup>1</sup> Die Parteien haben zu Beginn des Verfahrens eine vollständige, unterschriebene Honorarvereinbarung einzureichen. Unterlassen sie dies, kann die urteilende Instanz davon absehen, für die Festsetzung der Parteientschädigung die Anwaltsrechnung beizuziehen.
 
-praktikanten
-Art. 7
-Für ein im Zeitpunkt des Inkrafttretens dieser Verordnung vor einer In- Übergangsstanz hängiges Verfahren gilt bis zum Abschluss vor dieser Instanz das bestimmung
-bisherige Recht.
+<sup>2</sup> Änderungen der Honorarvereinbarung werden in der Regel erst ab ihrer Einreichung bei der urteilenden Instanz anerkannt, und nur dann, wenn sie nicht darauf hinauslaufen, eine Prozessituation auszunützen.
 
-Art. 8
-Die nachfolgenden Erlasse werden wie folgt geändert:
+<sup>3</sup> Der Abschluss geheimer Honorarabsprachen neben der eingereichten Honorarvereinbarung ist unzulässig. Verstösse sind der Aufsichtskommission über die Rechtsanwältinnen und Rechtsanwälte zu melden.[^3]
 
-1.
+###### Art. 5 Honorar für unentgeltliche Vertretung und amtliche Verteidigung
 
-Änderung
-bisherigen Rechts
+<sup>1</sup> Für den berechtigten Aufwand der unentgeltlichen Vertretung und der amtlichen Verteidigung wird der Rechtsanwältin oder dem Rechtsanwalt ein Honorar von 200 Franken pro Stunde zuzüglich notwendige Barauslagen und Mehrwertsteuer ausgerichtet. Zuschläge werden keine gewährt. Die Regierung passt den Stundenansatz periodisch der Teuerung an.
 
-Regierungs- und Verwaltungsorganisationsverordnung
-vom 24. Oktober 2006 (BR 170.310)
-Anhang 1
-I.
+<sup>2</sup> Reicht die amtliche Verteidigerin oder der amtliche Verteidiger keine Honorarnote ein, die eine umfassende Überprüfung der Aufwendungen erlaubt, wird die Entschädigung nach Ermessen festgesetzt. \*
 
-Aufgabenbereiche der Departemente und der
-Standeskanzlei
+<sup>3</sup> Ergänzend gelten die spezialgesetzlichen Regelungen in der Gesetzgebung über die Zivil-, die Straf- und die Verwaltungsrechtspflege. \*
 
-2.
+###### Art. 6 Honorar für Rechtspraktikantinnen und Rechtspraktikanten
 
-DEPARTEMENT FÜR JUSTIZ, SICHERHEIT
-UND GESUNDHEIT
+<sup>1</sup> Das Honorar für Rechtspraktikantinnen und Rechtspraktikanten beträgt 75 Prozent des Ansatzes für Rechtsanwältinnen und Rechtsanwälte.
 
-A.
+###### Art. 7 Übergangsbestimmung
 
-Justiz
+<sup>1</sup> Für ein im Zeitpunkt des Inkrafttretens dieser Verordnung vor einer Instanz hängiges Verfahren gilt bis zum Abschluss vor dieser Instanz das bisherige Recht.
 
-Litera c Spiegelstrich 3 (neu)
-Unentgeltliche Rechtspflege (Stellungnahme in zivilrechtlichen Verfahren)
+###### Art. 8 Änderung bisherigen Rechts[^4]
 
-4.
+###### Art. 9 Inkrafttreten
 
-DEPARTEMENT FÜR FINANZEN UND
-GEMEINDEN
+<sup>1</sup> Diese Verordnung wird von der Regierung in Kraft[^5] gesetzt.
 
-A.
+Änderungstabelle - Nach Beschluss
 
-Finanzen
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 17.03.2009 | 01.04.2009 | Erlass | Erstfassung | - |
+| 21.12.2010 | 01.01.2011 | Art. 5 Abs. 2 | geändert | 2010 |
+| 21.12.2010 | 01.01.2011 | Art. 5 Abs. 3 | eingefügt | 2010 |
 
-Litera f Spiegelstrich 5 (neu)
-Unentgeltliche Rechtspflege (Verpflichtung zur Rückforderung in verwaltungs-, zivil- und strafrechtlichen Verfahren)
-1.07.2009
+Änderungstabelle - Nach Artikel
 
-3
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.03.2009 | 01.04.2009 | Erstfassung | - |
+| Art. 5 Abs. 2 | 21.12.2010 | 01.01.2011 | geändert | 2010 |
+| Art. 5 Abs. 3 | 21.12.2010 | 01.01.2011 | eingefügt | 2010 |
 
-310.250
-
-Honorarverordnung Rechtsanwältinnen und Rechtsanwälte (HV)
-
-2.
-
-Verordnung über Gebühren und Entschädigung der im
-Strafverfahren mitwirkenden Personen sowie das
-Rechnungswesen vom 16. Dezember 1974 (BR 350.230)
-Art.
-9
-1
-Die Entschädigung für die amtliche Verteidigung richtet sich
-nach der Anwaltsgesetzgebung.
-2
-Aufgehoben
-Art.
-10
-Aufgehoben
-
-3.
-
-Verordnung über die Kosten in Verwaltungsverfahren
-vom 12. Dezember 2006 (BR 370.120)
-Art.
-16 Abs. 2
-2
-Die Entschädigung für die berufsmässige Vertretung richtet sich
-nach der Anwaltsgesetzgebung.
-
-Inkrafttreten
-
-Art. 9
-Diese Verordnung wird von der Regierung in Kraft 1) gesetzt.
-
-1) Mit RB vom 17. März 2009 auf den 1. April 2009 in Kraft gesetzt.
-
-4
-
-1.07.2009
+[^1]: BR 110.100
+[^2]: BR 310.100
+[^3]: Vgl. Art. 15 BGFA, SR 935.61
+[^4]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^5]: Mit RB vom 17. März 2009 auf den 1. April 2009 in Kraft gesetzt.
