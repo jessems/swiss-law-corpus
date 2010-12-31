@@ -3,50 +3,36 @@ jurisdiction: "SZ"
 number: "270.110"
 title: "Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/82284/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16695"
 format: "pdf"
 ---
 
 270.110
-Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs
-
-1
-
+Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs1
 (Vom 25. Oktober 1974)
 
-Der Kantonsrat des Kantons Schwyz,
-
-2
-
+Der Kantonsrat des Kantons Schwyz, 2
 in Ausführung des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-3
-11. April 1889,
+11. April 1889,3
 in Ausführung von Art. 4 Abs. 1 des Bundesgesetzes über die Schuldbetreibung
 gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen
-4
-Rechts vom 4. Dezember 1947,
+Rechts vom 4. Dezember 1947,4
 in Ausführung der Art. 166 ff. des Bundesgesetzes über das Internationale
-5
-Privatrecht vom 18. Dezember 1987,
+Privatrecht vom 18. Dezember 1987,5
 in Ausführung der Art. 31 ff. des Lugano-Übereinkommens über die gerichtliche
 Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und
-6
-Handelssachen vom 16. September 1988,
-7
-gestützt auf § 40 Buchstabe h der Kantonsverfassung,
+Handelssachen vom 16. September 1988,6
+gestützt auf § 40 Buchstabe h der Kantonsverfassung,7
 
 beschliesst:
 I. Betreibungs- und Konkursorgane
-§1
-
-8
+§18
 
 Betreibungskreise
 
 1
-
 Jede Gemeinde bildet einen Betreibungskreis. Der Gemeinderat wählt den
 Betreibungsbeamten und den Stellvertreter.
 2
@@ -57,13 +43,10 @@ Regierungsrates.
 Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Gemeinden in
 einem Betreibungskreis. Er bezeichnet die Wahlbehörde nach Anhören der beteiligten Gemeinden sowie die untere Aufsichtsbehörde und regelt die Besoldung
 des Betreibungsbeamten.
-§2
 
-9
+§29
 
 Konkurskreise
-
-1
 
 Jeder Notariatskreis bildet einen Konkurskreis.
 Mehrere Notariatskreise können sich zu einem gemeinsamen Konkurskreis
@@ -74,57 +57,49 @@ Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Notariatskreis
 in einem gemeinsamen Konkurskreis. Er bezeichnet die Wahlbehörde nach
 Anhören der beteiligten Bezirke sowie die untere Aufsichtsbehörde und regelt
 die Besoldung der Konkursbeamten.
+1
 2
 
-§3
-
-10
+§ 3 10
 
 Betreibungs- und Konkursbeamte
 
 1
-
 Jeder Betreibungsbeamte ist verpflichtet, die Wahl als Stellvertreter für einen
 benachbarten Betreibungskreis anzunehmen.
-SRSZ 31.1.2000
+
+SRSZ 1.2.2011
 
 1
 
 270.110
-2
-
 Die Notare oder deren Stellvertreter sind für ihren Kreis zugleich Konkursbeamte, sofern der Bezirksrat nicht besondere Konkursbeamte bezeichnet.
 3
 Das Kantonsgericht kann Notare und Betreibungsbeamte auf vier Jahre zu
 Konkursbeamten mit Amtsbefugnis für einzelne Fälle im ganzen Kantonsgebiet
 ernennen.
-§4
+2
 
-11
+§ 4 11
 
 Ausserordentliche Konkursbeamte
-
-1
 
 Mit Zustimmung der unteren Aufsichtsbehörde kann das Konkursamt für einzelne Fälle von Konkursen, deren Durchführung voraussichtlich besonders
 schwierig oder besonders zeitraubend ist, dazu befähigte Personen als ausserordentliche Konkursbeamte einsetzen.
 2
 Die Entschädigung der ausserordentlichen Konkursbeamten wird vom Bezirksrat in einem Tarif festgelegt.
-§5
+1
 
-12
+§ 5 12
 
 Ausserordentliche Stellvertretung
 
 Bei Ausstand des Betreibungsbeamten, des Konkursbeamten und ihrer Stellvertreter bestellt die untere Aufsichtsbehörde eine ausserordentliche Stellvertretung.
-§6
-
-13
+§ 6 13
 
 Wahlfähigkeit
 
 1
-
 Als Betreibungs- und Konkursbeamter ist jeder nach kantonalem Recht stimmfähige Schweizer Bürger mit Wohnsitz im Kanton Schwyz, der einen Fähigkeitsausweis erworben hat, wählbar.
 2
 Den Ausweis erteilt das Kantonsgericht nach erfolgreicher Prüfung. Diesem
@@ -134,23 +109,19 @@ zusprechen.
 3
 Ein Betreibungs- und Konkursbeamter kann nicht gleichzeitig Kantonsrichter,
 Bezirksgerichtspräsident oder Einzelrichter sein.
-§7
 
-14
+§ 7 14
 
 Besoldung
-
-1
 
 Die Betreibungs- und Konkursbeamten beziehen die tarifgemässen Gebühren.
 Die Gemeinwesen können den Betreibungs- und Konkursbeamten eine feste
 Besoldung ausrichten. In diesem Fall werden die Gebühren zuhanden der Kasse
 des Gemeinwesens bezogen.
+1
 2
 
-§8
-
-15
+§ 8 15
 
 Haftung
 
@@ -160,37 +131,27 @@ Schäden durch widerrechtliche Handlungen ihrer Funktionäre verursacht wurden.
 2
 
 270.110
-§9
-
-16
+§ 9 16
 
 Hinterlegungsstelle
 
 Die Kantonalbank ist Hinterlegungsstelle gemäss SchKG. Der Regierungsrat
 kann weitere Bankinstitute als Hinterlegungsstellen zulassen.
-II. Aufsicht und Beratung
-§ 10
 
-18
-
-17
+II. Aufsicht und Beratung 17
+§ 10 18
 
 Aufsichtsbehörden
-
-1
 
 Der Bezirksgerichtspräsident ist untere Aufsichtsbehörde.
 Das Kantonsgericht ist obere Aufsichtsbehörde. Es führt den Amtsuntersuch
 durch.
+1
 2
 
-§ 11
-
-19
+§ 11 19
 
 Betreibungs- und Konkursinspektor
-
-1
 
 Der Regierungsrat ernennt einen Betreibungs- und Konkursinspektor, welcher
 unter seiner Aufsicht steht.
@@ -200,171 +161,111 @@ Kontrolltätigkeit.
 3
 Der Betreibungs- und Konkursinspektor kann einzelne Fälle, nach Anhörung
 der betreffenden Ämter, einem andern Kreis zuweisen.
-III. Gerichtsbehörden
-§ 12
-
-20
-
-Summarisches Verfahren
-
 1
 
-Der Einzelrichter entscheidet im summarischen Verfahren über:
-1. die Zulassung eines nachträglichen Rechtsvorschlages (Art. 77 SchKG);
-2. die Rechtsöffnung (Art. 80-82, 84 und 279 SchKG);
-3. die Aufhebung und Einstellung einer Betreibung (Art. 85 SchKG);
-4. die Aufnahme eines Güterverzeichnisses und die Anordnung vorsorglicher
-Massnahmen (Art. 83, 162, 170, 183 SchKG);
-5. die Konkurseröffnung (Art. 166, 188, 190-192 und 309 SchKG);
-6. die Bewilligung des Rechtsvorschlages in der Wechselbetreibung
-(Art. 181 SchKG);
-7. die Anordnung und Einstellung der Liquidation einer Verlassenschaft
-(Art. 193 und 196 SchKG);
-8. den Widerruf des Konkurses (Art. 195 und 332 SchKG);
-9. die Einstellung des Konkursverfahrens und die Anordnung des summarischen Konkursverfahrens (Art. 230 und 231 SchKG);
-10. den Schluss des Konkursverfahrens (Art. 268 SchKG);
-11. die Bewilligung eines Arrestes (Art. 272 SchKG) und die Auferlegung oder
-Änderung einer Arrestkaution (Art. 273 SchKG);
-SRSZ 31.1.2000
+III. Gerichtsbehörden
+§ 12 20
+
+Richterliche Behörden
+
+Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich
+nach der Justizverordnung und der Schweizerischen Zivilprozessordnung, soweit
+nichts anderes bestimmt ist.
+§ 13 21
+
+Ordentliches und vereinfachtes Verfahren
+
+Das Bezirksgericht beurteilt einzelrichterlich ohne Rücksicht auf den Streitwert
+die folgenden Betreibungs- und Konkursstreitigkeiten:
+a) Klagen auf Anfechtung der Ansprüche Dritter an Arrestgegenständen;
+b) Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG)
+und Klagen Dritter, welche aufgrund von Art. 268a OR die Herausgabe von
+Retentionsgegenständen verlangen;
+c) Widerspruchsklagen (Art. 107, 108 SchKG) sowie Klagen über die Lasten
+auf einer zu versteigernden Liegenschaft (Art. 140 SchKG);
+SRSZ 1.2.2011
 
 3
 
 270.110
-12. die Bewilligung des Rechtsvorschlages, wenn das Vorliegen neuen Vermögens strittig ist (Art. 265a SchKG);
-13. Einsprachen gegen den Arrestbefehl (Art. 278 SchKG);
-14. die Anerkennung eines ausländischen Konkursdekretes sowie die Anordnung
-sichernder Massnahmen, die Anerkennung eines ausländischen Kollokationsplanes, eines ausländischen Nachlassvertrages oder eines ähnlichen
-Verfahrens (Art. 166 ff. IPRG).
-2
-Er entscheidet ferner über die einseitige Vollstreckbarerklärung im Sinne von
-Art. 31 ff. LugUe, sofern diese ausserhalb des Betreibungsverfahrens beantragt
-wird; der Rekurs bleibt vorbehalten.
-§ 13
-
-21
-
-Beschleunigtes Verfahren
-
-Der Einzelrichter entscheidet im beschleunigten Verfahren ohne Rücksicht auf
-den Streitwert die nachstehenden Betreibungs- und Konkursstreitigkeiten:
-1. Klagen auf Anfechtung der Ansprüche Dritter an Arrestgegenständen;
-2. Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG)
-und Klagen Dritter, welche aufgrund von Art. 268a OR die Herausgabe von
-Retentionsgegenständen verlangen;
-3. Widerspruchsklagen (Art. 107, 108 SchKG) sowie Klagen über die Lasten
-auf einer zu versteigernden Liegenschaft (Art. 140 SchKG);
-4. Klagen über den Anschluss von Ehegatten, Kindern, Mündeln, Verbeiständeten und Pfründern an einer Pfändung (Art. 111 SchKG, Art. 334 ZGB,
-Art. 529 OR) sowie Einsprachen von Ehegatten und Kindern des Schuldners
-gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
-5. Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplanes (Art. 148, 157 SchKG);
-6. Klagen über die Feststellung neuen Vermögens (Art. 265a SchKG);
-7. Klagen über Eigentumsansprachen und Anfechtung des Kollokationsplanes
+d) Klagen über den Anschluss von Ehegatten, Kindern, Mündeln, Verbeiständeten und Pfründern an einer Pfändung (Art. 111 SchKG, Art. 334 ZGB, Art.
+529 OR) sowie Einsprachen von Ehegatten und Kindern des Schuldners gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
+e) Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplanes (Art. 148, 157 SchKG);
+f) Klagen über Eigentumsansprachen und Anfechtung des Kollokationsplanes
 im Konkurs und im Verfahren betreffend Nachlassvertrag mit Vermögensabtretung (Art. 242, 250, 251 und 321 SchKG);
-8. Anfechtungsklagen (Art. 214, 286-288 SchKG);
-9. Klagen auf Anhebung oder Einstellung der Betreibung (Art. 85a SchKG).
-§ 14
+g) Anfechtungsklagen (Art. 214, 286-288 SchKG);
+h) Klagen auf Anhebung oder Einstellung der Betreibung (Art. 85a SchKG).
+§ 14 22
 
-22
+Summarisches Verfahren
 
-Ordentliches Verfahren
-
-Im ordentlichen Prozess, jedoch unter Umgehung des Sühneverfahrens, werden,
-vorbehältlich abweichender Regelung, beurteilt:
-1. Klagen auf Aberkennung einer Forderung (Art. 83 SchKG);
-2. Klagen auf Zahlung einer Wechselforderung (Art. 184 SchKG);
-3. Klagen auf Anerkennung eines Forderungsrechts im Arrestverfahren
-(Art. 279 SchKG).
-§ 15
-
-23
+Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren nebst
+den in Art. 251 der Schweizerischen Zivilprozessordnung erwähnten Angelegenheiten:
+a) Anerkennung eines ausländischen Konkursdekretes sowie Anordnung sichernder Massnahmen, Anerkennung eines ausländischen Kollokationsplanes, eines ausländischen Nachlassvertrages oder eines ähnlichen Verfahrens
+(Art. 166 bis 175 IPRG);
+b) einseitige Vollstreckbarerklärung im Sinne von Art. 31 LugÜ, sofern diese
+ausserhalb des Betreibungsverfahrens beantragt wird; der Rekurs bleibt vorbehalten.
+§ 15 23
 
 Nachlassverfahren
 
 Nachlassbehörde nach Art. 293-350 SchKG ist das Kantonsgericht.
-4
-
-270.110
-§ 15a
-
-24
-
-Verwaltungsgericht
-
-Das Verwaltungsgericht beurteilt Haftungsklagen gegen den Kanton im Sinne
-von Art. 5 SchKG.
-§ 16
-
-25
+§ 15a 24
+§ 16 25
 
 Betreibung gegen öffentlich-rechtliche Körperschaften
 
-Das Justizdepartement besorgt die Verrichtungen des Betreibungsamtes bei
-Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
-§ 17
-
-26
+Das Sicherheitsdepartement besorgt die Verrichtungen des Betreibungsamtes
+bei Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
+§ 17 26
 
 Formulare
 
 Der Betreibungs- und Konkursinspektor beschafft die Formulare für häufige
 Vorkehren in Schuldbetreibungs- und Konkurssachen für alle Stellen des Kantons.
-§ 18
+§ 18 27
 
-27
+Vorbehalt der Justizverordnung und der Schweizerischen Zivilprozessordnung
 
-Vorbehalt der Gerichts- und Zivilprozessordnung
+Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen Zivilprozessordnung.
+4
 
-Im übrigen gelten die Bestimmungen der Gerichtsordnung und der Zivilprozessordnung.
+270.110
 IV. Schlussbestimmungen
-§ 19
-
-28
+§ 19 28
 
 Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung werden aufgehoben:
-a) das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Kon29
-kurs, vom 31. Mai 1912;
+a) das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs, vom 31. Mai 1912; 29
 b) der Beschluss vom 11. August 1894 betreffend die kostenfreie Abgabe der
-30
-Protokolle und Formulare für die Betreibungs- und Konkursämter;
+Protokolle und Formulare für die Betreibungs- und Konkursämter; 30
 c) die kantonale Vollzugsverordnung vom 10. Mai 1971 zum Bundesgesetz
 über die Schuldbetreibung gegen Gemeinden und andere Körperschaften
-31
-des kantonalen öffentlichen Rechts.
-§ 20
-
-32
+des kantonalen öffentlichen Rechts. 31
+§ 20 32
 
 Fakultatives Referendum
 
 Diese Verordnung wird dem fakultativen Referendum im Sinne von § 31 Abs. 1
 der Kantonsverfassung unterstellt.
-§ 21
-
-33
+§ 21 33
 
 Veröffentlichung, Inkrafttreten
 
+Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in
+die Gesetzsammlung aufgenommen.
+2
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 34
 1
 
-Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
-Gesetzsammlung aufgenommen.
-2
-34
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 1
-
-GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996
-(Abl 1996 1733) und vom 27. Oktober 1999 (Abl 1999 1630).
-SRSZ 31.1.2000
-
-5
-
-270.110
+GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS
+19-165), vom 27. Oktober 1999 (GS 19-448) und vom 18. November 2009 (Justizverordnung,
+GS 22-82x).
 2
-
 Ingress in der Fassung vom 27. Oktober 1993.
+3
 SR 281.1.
 4
 SR 282.11.
@@ -399,27 +300,31 @@ Gliederungstitel in der Fassung vom 12. Dezember 1996.
 18
 Bisheriger § 8 wurde zu § 10, Fassung (Abs. 1 und 2 und Randtitel neu) vom 12, Dezember
 1996.
+
+SRSZ 1.2.2011
+
+5
+
+270.110
 19
 § 11 neu eingefügt am 12. Dezember 1996, in Kraft getreten am 1. Januar 1998 (Abl 1997
 1828).
 20
-Bisheriger § 10 wurde zu § 12, Fassung (Abs. 1 Ziff. 2, 8, 12, 13 und 14 neu) vom 12.
-Dezember 1996. Abs 2 neu eingefügt am 27. Oktober 1993.
+Fassung vom 18. November 2009.
 21
-Bisheriger § 11 wurde zu § 13, Fassung (Ziff. 1, 2, 3, 6, 7 und 9 neu) vom 12. Dezember
-1996.
+Fassung vom 18. November 2009.
 22
-Bisheriger § 12 wurde zu § 14, Fassung (Ingress und Ziff. 3 neu) vom 12. Dezember 1996.
+Fassung vom 18. November 2009.
 23
 Bisheriger § 13 wurde zu § 15, Fassung (neu) vom 12. Dezember 1996.
 24
-Neu eingefügt am 27. Oktober 1999.
+Aufgehoben am 18. November 2009.
 25
-Bisherige §§ 14 und 16, wurden zu §§ 16 und 18, Fassung vom 12. Dezember 1996.
+Fassung vom 18. November 2009.
 26
 Fassung vom 12. Dezember 1996.
 27
-Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
+Fassung vom 18. November 2009.
 28
 Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 29
@@ -434,8 +339,8 @@ Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 34
 Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am
-1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391) und
-vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846).
-3
+1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom
+27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846) und vom 18. November 2009 am 1.
+Januar 2011 (Abl 2010 1508).
 
 6
