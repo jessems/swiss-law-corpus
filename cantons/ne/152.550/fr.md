@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.550"
 title: "Loi instituant une Caisse de pensions unique pour la fonction publique du canton de Neuchâtel"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63834/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12196"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ instituant une Caisse de pensions unique pour
 la fonction publique du canton de Neuchâtel (LCPFPub)
 
 Etat au
-1er janvier 2009
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les préavis du Conseil d’administration de la Caisse de pensions de l’Etat
@@ -71,7 +72,9 @@ prévoyance professionnelle vieillesse, survivants et invalidité, du 17 décemb
 
 Dès que le taux de couverture de la caisse a atteint 100% durant deux
 exercices consécutifs, mais au plus tard dans les trente ans selon les
-FO 2008 No 33
+o
+
+FO 2008 N 33
 1)
 RS 831.40
 2)
@@ -793,30 +796,28 @@ intentionnellement ou par négligence.
 
 Voie de droit
 
-Art. 54 1Le Tribunal administratif connaît en instance
-contestations relevant de la prévoyance professionnelle.
-
-unique
-
-des
-
+Art. 543) 1Le Tribunal cantonal connaît en instance unique des contestations
+relevant de la prévoyance professionnelle.
 2
 
 La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19793).
+administratives (LPJA), du 27 juin 19794).
 
 CHAPITRE 9
 Dispositions transitoires
 Garantie
 
-Art. 554) 1A l'entrée en vigueur de la présente loi, et pour une période de deux
+Art. 555) 1A l'entrée en vigueur de la présente loi, et pour une période de deux
 ans au maximum, l'Etat garantit les prestations dues en vertu de la présente loi
 aux employé-e-s de tous les employeurs affiliés à la Caisse de pensions de
 l'Etat au 31 décembre 2009.
-
 3)
 4)
+5)
 
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.130
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
 
@@ -837,7 +838,7 @@ couverture.
 Collectivité de
 l'effectif
 
-Art. 565) Les employeurs dont une partie de l'effectif n'est pas assuré auprès
+Art. 566) Les employeurs dont une partie de l'effectif n'est pas assuré auprès
 de la Caisse de pensions de l'Etat au 31 décembre 2009 disposent d'un délai
 de deux ans dès l'entrée en vigueur de la présente loi pour se conformer à
 l'article 11.
@@ -869,13 +870,13 @@ deux villes suite à leur changement d'employeur.
 Jusqu'à définition du statut du personnel par le Conseil d'administration au
 sens de l'article 15, alinéa 2, lettre j, le personnel de la Caisse est soumis par
 analogie au statut de la fonction publique cantonale tel que défini par la loi sur
-le statut de la fonction publique (LSt), du 25 juin 19956).
+le statut de la fonction publique (LSt), du 25 juin 19957).
 Dispositions
 transitoires en
 matière de
 prestations
 
-Art. 597) 1Le Conseil d'administration fixe dans le cadre du règlement
+Art. 598) 1Le Conseil d'administration fixe dans le cadre du règlement
 d'assurance les dispositions transitoires relatives aux prestations assurées par
 les règlements d'assurance en vigueur jusqu'au 31 décembre 2009 au sein
 des Caisses de pensions de l'Etat de Neuchâtel ainsi que des Villes de
@@ -889,16 +890,16 @@ bénéficier effectivement.
 Degré de
 couverture initial
 
-Art. 608) 1A l'entrée en vigueur de la présente loi, la Caisse reprend,
+Art. 609) 1A l'entrée en vigueur de la présente loi, la Caisse reprend,
 moyennant financement correspondant, les effectifs d'assurés des Caisses de
 pensions de l'Etat de Neuchâtel ainsi que des Villes de La Chaux-de-Fonds et
 de Neuchâtel sur la base du degré de couverture atteint, selon les bases
 techniques de la nouvelle institution, par la Caisse de pensions de l'Etat de
 Neuchâtel, au 31 décembre 2009, en prenant en compte les engagements de
-5)
 6)
 7)
 8)
+9)
 
 12
 
@@ -931,7 +932,7 @@ Degré de
 couverture en
 2013
 
-Art. 619) Dans l'hypothèse où le degré de couverture des engagements de
+Art. 6110) Dans l'hypothèse où le degré de couverture des engagements de
 prévoyance devait ne pas atteindre la limite inférieure de la fourchette de
 progression au sens de l'article 49 au 31 décembre 2013, le Conseil d'Etat, sur
 proposition du Conseil d'administration de la Caisse, saisira le Grand Conseil
@@ -946,7 +947,7 @@ dans la Caisse en capitalisation intégrale pour le cas où ils devaient en
 ressortir dans un délai de cinq ans.
 
 Transfert du
-Art. 6310) 1La Caisse de pensions de l'Etat de Neuchâtel se transforme dès le
+Art. 6311) 1La Caisse de pensions de l'Etat de Neuchâtel se transforme dès le
 patrimoine et
 1er janvier 2010 en Caisse de pensions de la fonction publique du canton de
 exonération fiscale
@@ -974,8 +975,8 @@ droit en vigueur
 Art. 64 L'abrogation et la modification du droit en vigueur sont réglés dans
 l'annexe.
 
-9)
 10)
+11)
 
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
@@ -985,7 +986,7 @@ Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
 152.550
 Entrée en vigueur
 
-Art. 6511) La présente loi entre en vigueur le 1er janvier 2010, sous réserve
+Art. 6512) La présente loi entre en vigueur le 1er janvier 2010, sous réserve
 des dispositions des chapitres premier relatif à la constitution de la Caisse et 4
 relatif à son organisation.
 2
@@ -1009,7 +1010,7 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 8 décembre 2008.
 
-Disposition transitoire de la modification du 4 novembre 200812)
+Disposition transitoire de la modification du 4 novembre 200813)
 L’entrée en vigueur des dispositions des chapitres premier relatif à la
 constitution de la Caisse et 4 relatif à son organisation est fixée avec effet au
 1er janvier 2009.
@@ -1018,10 +1019,10 @@ Annexe
 (art. 64)
 I.
 La loi concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars
-199013), est abrogée.
+199014), est abrogée.
 II.
 La loi concernant les mesures de prévoyance en faveur des magistrats de
-l'ordre judiciaire, du 20 mars 199014), est modifiée comme suit:
+l'ordre judiciaire, du 20 mars 199015), est modifiée comme suit:
 Art. 8
 Renvoi
 
@@ -1029,15 +1030,15 @@ Les dispositions de la loi instituant une Caisse de pensions unique pour
 la fonction publique du canton de Neuchâtel (LCPFPub), du 24 juin 2008,
 sont applicables pour le surplus.
 
-11)
+12)
 
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
 FO 2008 N°52
-13)
-RLN XV 193
 14)
+RLN XV 193
+15)
 RSN 162.612
-12)
+13)
 
 14
 
@@ -1049,216 +1050,200 @@ TABLE DES MATIERES
 Articles
 CHAPITRE 1
 
-CHAPITRE 2
-
-CHAPITRE 3
-
-CHAPITRE 4
-Section 1
-
-Section 2
-
-Section 3
-
-Section 4
-
 Généralités
-Objet .........................................................................
-Forme juridique et siège ...........................................
-Relation avec la LPP et inscription ...........................
-Types de plan ...........................................................
-But ............................................................................
-
+Objet ..................................................................................................
 1
+Forme juridique et siège .....................................................................
 2
+Relation avec la LPP et inscription .....................................................
 3
+Types de plan .....................................................................................
 4
+But .....................................................................................................
 5
+
+CHAPITRE 2
 
 Employeurs et garantie
 Employeurs
-a) définition ..............................................................
-b) conditions ............................................................
-c) convention ...........................................................
-Garantie ...................................................................
+a) définition ........................................................................................
+6
+b) conditions ......................................................................................
+7
+c) convention .....................................................................................
+8
+Garantie .............................................................................................
+9
 Retrait de tout ou partie du personnel d'un
-employeur affilié .......................................................
-
+employeur affilié .................................................................................
 10
 
-Affiliation
-Affiliation
-a) obligatoire ............................................................
-b) facultative ............................................................
-Début et fin ...............................................................
+CHAPITRE 3
 
+Affiliation
+Affiliation
+a) obligatoire ......................................................................................
 11
+b) facultative ......................................................................................
 12
+Début et fin .........................................................................................
 13
 
-Organisation
-Organes ...................................................................
+CHAPITRE 4
 
+Organisation
+Organes .............................................................................................
 14
 
-Conseil d'administration
-Compétences ...........................................................
-Composition .............................................................
-Constitution ..............................................................
-Convocation .............................................................
-Quorum ....................................................................
-Délégation ................................................................
-Formation .................................................................
+Section 1
 
+Conseil d'administration
+Compétences .....................................................................................
 15
+Composition .......................................................................................
 16
+Constitution ........................................................................................
 17
+Convocation .......................................................................................
 18
+Quorum ..............................................................................................
 19
+Délégation ..........................................................................................
 20
+Formation ...........................................................................................
 21
 
-Bureau du Conseil d'administration
-Composition .............................................................
-Compétences ...........................................................
+Section 2
 
+Bureau du Conseil d'administration
+Composition .......................................................................................
 22
+Compétences .....................................................................................
 23
 
-Commissions du Conseil d'administration
-Composition .............................................................
-Compétences ...........................................................
-Convocation .............................................................
-Commission de placement .......................................
-Commission d'assurance ........................................
+Section 3
 
+Commissions du Conseil d'administration
+Composition .......................................................................................
 24
+Compétences .....................................................................................
 25
+Convocation .......................................................................................
 26
+Commission de placement .................................................................
 27
+Commission d'assurance ..................................................................
 28
 
+Section 4
+
 Direction
-Attributions ...............................................................
-Statut du personnel ..................................................
-
+Attributions .........................................................................................
 29
+Statut du personnel ............................................................................
 30
-
-6
-7
-8
-9
 
 15
 
 152.550
 Section 5
 
+Organe de contrôle et expert en prévoyance
+professionnelle
+Tâches ...............................................................................................
+31
+
 CHAPITRE 5
+
+Prestations de la caisse
+Nature des prestations .......................................................................
+32
+Prestations de retraite ........................................................................
+33
+Rente pont-AVS .................................................................................
+34
+Rente d'invalidité ................................................................................
+35
+Rente de conjoint survivant ................................................................
+36
+Rente de concubin survivant ..............................................................
+37
+Capital-décès .....................................................................................
+38
+Rente d'enfants ..................................................................................
+39
+Prestations liées aux personnes divorcées .........................................
+40
+Prestations liées à l'encouragement à la propriété
+du logement .......................................................................................
+41
+Prestations de libre passage ..............................................................
+42
+Renchérissement ...............................................................................
+43
+Catégories particulières d'assuré-e-s .................................................
+44
 
 CHAPITRE 6
 
-Prestations de la caisse
-Nature des prestations .............................................
-Prestations de retraite ..............................................
-Rente pont-AVS .......................................................
-Rente d'invalidité ......................................................
-Rente de conjoint survivant ......................................
-Rente de concubin survivant ....................................
-Capital-décès ...........................................................
-Rente d'enfants ........................................................
-Prestations liées aux personnes divorcées ..............
-Prestations liées à l'encouragement à la propriété
-du logement .............................................................
-Prestations de libre passage ....................................
-Renchérissement .....................................................
-Catégories particulières d'assuré-e-s .......................
-
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-
 Financement de la caisse
-Généralités ...............................................................
+Généralités .........................................................................................
+45
 Cotisation
-a) de l'assuré ...........................................................
-b) de l'employeur .....................................................
-Rappel de cotisations ...............................................
-
+a) de l'assuré .....................................................................................
 46
+b) de l'employeur ...............................................................................
 47
+Rappel de cotisations .........................................................................
 48
-
-Gestion financière
-Système de financement, degré de couverture .......
-Administration de la fortune .....................................
-
-49
-50
-
-Mesures d'exécution
-Obligation de renseigner ..........................................
-Devoir de discrétion .................................................
-Responsabilité ..........................................................
-Voie de droit .............................................................
-
-51
-52
-53
-54
-
-Dispositions transitoires
-Garantie ...................................................................
-Collectivité de l'effectif ..............................................
-Désignation initiale du Conseil d'administration .......
-Reprise du personnel des caisses ...........................
-Dispositions transitoires en matière de prestations ..
-Degré de couverture initial .......................................
-Degré de couverture en 2013 ..................................
-Transfert du patrimoine et exonération fiscale .........
-
-55
-56
-57
-58
-59
-60
-61-62
-63
-
-CHAPITRE 10 Dispositions finales
-Abrogation et modification du droit en vigueur .........
-Entrée en vigueur .....................................................
-Référendum, promulgation et exécution ..................
-
-64
-65
-66
 
 CHAPITRE 7
 
+Gestion financière
+Système de financement, degré de couverture ..................................
+49
+Administration de la fortune ................................................................
+50
+
 CHAPITRE 8
+
+Mesures d'exécution
+Obligation de renseigner ....................................................................
+51
+Devoir de discrétion ............................................................................
+52
+Responsabilité ....................................................................................
+53
+Voie de droit .......................................................................................
+54
 
 CHAPITRE 9
 
+Dispositions transitoires
+Garantie .............................................................................................
+55
+Collectivité de l'effectif ........................................................................
+56
+Désignation initiale du Conseil d'administration ..................................
+57
+Reprise du personnel des caisses ......................................................
+58
+Dispositions transitoires en matière de prestations .............................
+59
+Degré de couverture initial ..................................................................
+60
+Degré de couverture en 2013 .............................................................
+61-62
+Transfert du patrimoine et exonération fiscale ....................................
+63
+
+CHAPITRE 10 Dispositions finales
+Abrogation et modification du droit en vigueur ....................................
+64
+Entrée en vigueur ...............................................................................
+65
+Référendum, promulgation et exécution .............................................
+66
 ANNEXE
 
 16
-
-Organe de contrôle et expert en prévoyance
-professionnelle
-Tâches .....................................................................
-
-45
