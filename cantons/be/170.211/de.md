@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/130850/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -222,7 +222,7 @@ Gemeinden der Regionalkonferenz Biel/Bienne-Seeland-Jura bernois
 
 72. Plagne
 
-15. Busswil bei Büren
+15. ... [Aufgehoben am 22. 12. 2010]
 
 73. Pontenet
 
@@ -428,7 +428,7 @@ Gemeinden der Regionalkonferenz Oberaargau
 
 34. Rohrbachgraben
 
-8. Bollodingen
+8. ... [Aufgehoben am 1. 12. 2010]
 
 35. ... [Aufgehoben am 15. 10. 2008]
 
@@ -472,7 +472,7 @@ Gemeinden der Regionalkonferenz Oberaargau
 
 45. Walliswil bei Wangen
 
-19. Kleindietwil
+19. ... [Aufgehoben am 1. 12. 2010]
 
 46. Walterswil (BE)
 
@@ -480,7 +480,7 @@ Gemeinden der Regionalkonferenz Oberaargau
 
 47. Wangen an der Aare
 
-21. Leimiswil
+21. ... [Aufgehoben am 1. 12. 2010]
 
 48. Wangenried
 
@@ -509,8 +509,8 @@ Gemeinden der Regionalkonferenz Oberaargau
 Perimeter
 Die Regionalkonferenz Emmental umfasst das Gebiet des Verwaltungskreises Emmental (als Teil der
 Verwaltungsregion Emmental- Oberaargau) mit den nachfolgend aufgeführten Gemeinden.
-Gemeinden der Regionalkonferenz Emmental
 
+Gemeinden der Regionalkonferenz Emmental
 1. Aefligen
 
 22. Mötschwil
@@ -604,7 +604,7 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 52. Mattstetten
 
-2. Albligen
+2. ... [Aufgehoben am 1. 12. 2010]
 
 53. Meikirch
 
@@ -730,81 +730,85 @@ Gemeinden der Regionalkonferenz Bern-Mittelland
 
 33. Herbligen
 
-84. Stettlen
+83a. Schwarzenburg [Eingefügt am 1. 12. 2010]
 
 34. Iffwil
 
-85. Tägertschi
+84. Stettlen
 
 35. Ittigen
 
-86. Toffen
+85. Tägertschi
 
 36. Jaberg
 
-87. Trimstein
+86. Toffen
 
 37. Jegenstorf
 
-88. Urtenen-Schönbühl
+87. Trimstein
 
 38. Kaufdorf
 
-89. Vechigen
+88. Urtenen-Schönbühl
 
 39. Kehrsatz
 
-90. Wahlern
+89. Vechigen
 
 40. Kiesen
 
-91. Wald (BE)
+90. ... [Aufgehoben am 1. 12. 2010]
 
 41. Kirchdorf (BE)
 
-92. Walkringen
+91. Wald (BE)
 
 42. Kirchenthurnen
 
-93. Wichtrach
+92. Walkringen
 
 43. Kirchlindach
 
-94. Wiggiswil
+93. Wichtrach
 
 44. Köniz
 
-95. Wileroltigen
+94. Wiggiswil
 
 45. Konolfingen
 
-96. Wohlen bei Bern
+95. Wileroltigen
 
 46. Kriechenwil
 
-97. Worb
+96. Wohlen bei Bern
 
 47. Landiswil
 
-98. Zauggenried
+97. Worb
 
 48. Laupen
 
-99. Zäziwil
+98. Zauggenried
 
 49. Limpach
 
-100. Zollikofen
+99. Zäziwil
 
 50. Linden
 
-101. Zuzwil (BE)
+100. Zollikofen
 
 51. Lohnstorf
+
+101. Zuzwil (BE)
+
 5. Regionalkonferenz Thun Oberland-West
 Perimeter
-Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet der Verwaltungskreise Thun, FrutigenNiedersimmental sowie Obersimmental- Saanen (als Teile der Verwaltungsregion Oberland) mit den
+Die Regionalkonferenz Thun Oberland-West umfasst das Gebiet der Verwaltungskreise Thun, Frutigen-
 
+Niedersimmental sowie Obersimmental- Saanen (als Teile der Verwaltungsregion Oberland) mit den
 nachfolgend aufgeführten Gemeinden.
 Gemeinden der Regionalkonferenz Thun-Oberland West
 1. Adelboden
@@ -1374,3 +1378,7 @@ BAG 07–119, in Kraft am 1. 1. 2008
 Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 11.11.2009 V
 BAG 09–142, in Kraft am 1. 1. 2010
+1.12.2010 V
+BAG 10–105, in Kraft am 1. 1. 2011
+22.12.2010 V
+BAG 11–6, in Kraft am 1. 1. 2011
