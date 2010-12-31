@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/67323/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/67327/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
 
 211.1 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
-(Einführungsgesetz zum Zivilgesetzbuch)
+(Einführungsgesetz zum Zivilgesetzbuch, EG ZGB) 41
 vom 24. April 1988 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung, in Ausführung von Art. 52 des Schlusstitels des Schweizerischen
@@ -44,296 +44,78 @@ Gerichtsbehörden
 
 Art. 3
 
-Kantonsgerichtspräsidium 28
+Kantonsgericht als Einzelgericht 41
 
-Das Kantonsgerichtspräsidium ist zuständig zum Erlass von Verfügungen und Urteilen in folgenden Fällen:
+Das Kantonsgericht ist als Einzelgericht zuständig für:
 1.
 
-öffentliche Aufforderung, Nachrichten über verschwundene oder abwesende Personen zu melden (Art. 36 ZGB);
+die Anordnung der erforderlichen Massnahmen zur Behebung von Mängeln in der Organisation des Vereins (Art.
+69c ZGB);
 
 2.
 
-Bereinigung von Eintragungen im Zivilstandsregister (Art. 42 Abs. 1 ZGB);
-
-2a. 39
-Anordnung der erforderlichen Massnahmen zur Behebung von Mängeln in der Organisation des Vereins (Art.
-69c ZGB);
-3. 36
-
-Verweigerung der Zustimmung der gesetzlichen Vertretung zur Eheschliessung oder Eintragung einer
-Partnerschaft (Art. 94 Abs. 2 ZGB, Art. 3 Abs. 2 Bundesgesetz über die eingetragene Partnerschaft
+die Verweigerung der Zustimmung der gesetzlichen Vertretung zur Eheschliessung oder Eintragung einer
+Partnerschaft (Art. 94 Abs. 2 ZGB, Art. 3 Abs. 2 des Bundesgesetzes über die eingetragene Partnerschaft
 gleichgeschlechtlicher Paare, PartG 37 ) einer entmündigten Person;
+
+3.
+
+das Aussprechen und die Anfechtung der Adoption (Art. 268 und 269 ZGB);
 
 4.
 
-Anweisungen an die Schuldnerinnen und Schuldner sowie Sicherstellung (Art. 132 ZGB);
+den Eintritt einer Gemeinderin oder eines Gemeinders in die Wirtschaft der Übernehmerin oder des Übernehmers
+(Art. 348 ZGB);
 
 5.
 
-Erweiterung der Befugnis des Ehegatten, die eheliche Gemeinschaft zu vertreten (Art. 166 ZGB);
+die Bestellung einer Vertreterin oder eines Vertreters für die Erbengemeinschaft (Art. 602 ZGB);
 
-5a. 36
-Erweiterung der Befugnis der Partnerin oder des Partners die Gemeinschaft zu vertreten (Art. 15 Abs. 2 lit. a
-PartG 37 );
 6.
 
-Ermächtigung eines Ehegatten zum Verkauf oder zur Kündigung der Wohnung der Familie (Art. 169 ZGB);
+die öffentliche Versteigerung oder Versteigerung unter Erbinnen und Erben (Art. 612 Abs. 3 ZGB);
 
-6a. 36
-Ermächtigung der Partnerin oder des Partners zum Verkauf oder zur Kündigung der gemeinsamen Wohnung
-(Art. 14 Abs. 2 PartG 37 );
 7.
 
-Verpflichtung eines Ehegatten oder einer Drittperson, Auskunft zu erteilen und die notwendigen Urkunden
-vorzulegen (Art. 170 ZGB);
+die Anordnung der Mitwirkung bei Feststellung einer ungewissen Grenze (Art. 669 ZGB);
 
-7a. 36
-Verpflichtung von Partnerinnen und Partnern sowie Drittpersonen, Auskunft zu erteilen und Urkunden
-vorzulegen (Art. 16 Abs. 2 PartG 37 );
 8.
 
-Schutz der ehelichen Gemeinschaft (Art. 172–174 und Art. 176–179 ZGB);
+die Abnahme des Wassers bei Entwässerungen (Art. 690 ZGB);
 
-8a. 36
 9.
 
-Massnahmen bei Aufhebung des Zusammenlebens (Art. 17 PartG 37 );
-
-Anordnung der Gütertrennung (Art. 185 und 189 ZGB);
+die Durchleitung und die Verlegung von Brunnen, Röhren, Leitungen und dergleichen (Art. 691 und 693 ZGB);
 
 10.
 
-Wiederherstellung des früheren Güterstandes (Art. 187 und 191 ZGB);
+das Verbot zum Schutze der Kulturen (Art. 699 Abs. 1 ZGB);
 
-11. 36
+11.
 
-Aufnahme des Inventars (Art. 195a ZGB, Art. 20 PartG 37 );
+die Aufnahme eines Inventars (Art. 763 ZGB);
 
-11a. 36
+12.
 
-Beschränkung der Verfügungsbefugnis (Art. 22 PartG 37 );
-
-12. 36
-Einräumung von Fristen zur Zahlung von Geldschulden oder Erstattung geschuldeter Sachen (Art. 203, 218,
-235 und 250 ZGB, Art. 23 PartG 37 );
-13.
-
-Ermächtigung eines Ehegatten zur Ausschlagung oder Annahme einer Erbschaft (Art. 230 ZGB);
-
-14.
-
-Aussprechung beziehungsweise Anfechtung der Adoption (Art. 268 und 269 ZGB);
-
-15.
-
-Vorsorgliche Massnahmen (Art. 284 ZGB);
-
-16.
-
-Anweisung an die Schuldnerinnen und Schuldner (Art. 291 ZGB);
-
-17.
-
-Sicherstellung künftiger Unterhaltsbeiträge (Art. 292 ZGB);
-
-18.
-
-Eintritt einer Gemeinderin oder eines Gemeinders in die Wirtschaft der Übernehmerin oder des Übernehmers (Art.
-348 ZGB);
-
-19.
-
-Fristansetzung zur Genehmigung der Rechtsgeschäfte von Unmündigen oder Entmündigten (Art. 410 Abs. 2
-ZGB);
-
-20.
-
-Entgegennahme der von Zeuginnen oder Zeugen übermittelten mündlichen letztwilligen Verfügung und deren
-Protokollierung (Art. 507 ZGB);
-
-21.
-
-Anordnung der Sicherstellung in Erbschaftsklagen (Art. 598 Abs. 2 ZGB);
-
-22.
-
-Bestellung einer Vertreterin oder eines Vertreters für die Erbengemeinschaft (Art. 602 ZGB);
-
-23.
-
-Verschiebung der Teilung der Erbschaft und Anordnung vorsorglicher Massnahmen (Art. 604 Abs. 2 und 3 ZGB);
-
-24.
-
-Öffentliche Versteigerung oder Versteigerung unter den Erbinnen und Erben (Art. 612 Abs. 3 ZGB);
-
-25.
-
-Anordnung notwendiger Verwaltungshandlungen auf Begehren einer Miteigentümerin oder eines Miteigentümers
-(Art. 647 ZGB);
-
-26.
-
-Verfügung bei ausserordentlicher Ersitzung (Art. 662 Abs. 3 ZGB);
-
-27.
-
-Anordnung der Mitwirkung bei Feststellung einer ungewissen Grenze (Art. 669 ZGB);
-
-28.
-
-Verbot zum Schutze der Kulturen (Art. 699 Abs. 1 ZGB);
-
-29.
-
-Abnahme des Wassers bei Entwässerungen (Art. 690 ZGB);
-
-30.
-
-Durchleitung und Verlegung von Brunnen, Röhren, Leitungen und dergleichen (Art. 691 und 693 ZGB);
-
-31.
-
-Entscheid über Einsprachen gegen Verfügungen über ein Stockwerkeigentum (Art. 712c ZGB);
-
-32.
-
-Ermächtigung zur vorläufigen Eintragung eines Grundpfandrechtes zugunsten der Gemeinschaft der
-Stockwerkeigentümerinnen und Stockwerkeigentümer (Art. 712i ZGB);
-
-33.
-
-Ernennung und Abberufung einer Verwalterin oder eines Verwalters (Art. 712q und 712r ZGB);
-
-34.
-
-Sicherstellung bei Nutzniessung (Art. 760 ZGB);
-
-35.
-
-Entzug des Gegenstandes der Nutzniessung bei Nichtleistung der Sicherheit oder widerrechtlichem Gebrauch der
-Sache und Anordnung der Beistandschaft (Art. 762 ZGB);
-
-36.
-
-Aufnahme eines Inventars (Art. 763 ZGB);
-
-37.
-
-Liquidation eines Nutzniessungsvermögens (Art. 766. ZGB);
-
-38.
-
-Abtretung von Forderungen, die in Nutzniessung stehen (Art. 775 ZGB);
-
-39.
-
-Sicherung der Grundpfandgläubigerin oder des Grundpfandgläubigers (Art. 808 Abs. 1 und 2, Art. 809 Abs. 3, Art.
-810 und 811 ZGB);
-
-40.
-
-Sicherheitsleistung für Grundpfandrechte der Handwerkerinnen oder Handwerker und der Unternehmerinnen oder
-Unternehmer (Art. 839 Abs. 3 ZGB);
-
-41.
-
-Anordnung betreffend Stellvertretung im Pfandtitel (Art. 860 Abs. 3 ZGB);
-
-42.
-
-vorläufige Grundbucheintragungen (Art. 960, 961 und 966 ZGB).
-
-43.
-
-Kraftloserklärung von Wertpapieren (Art. 864, 870 und 871 ZGB);
-
-44.
-
-sowie in den weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
+die Abtretung von Forderungen, die in Nutzniessung stehen (Art. 775 ZGB).
 
 Art. 4
 
-Kantonsgericht
-
-1 Das Kantonsgericht ist zuständig zum Erlass von Beschlüssen und Urteilen in folgenden Fällen:
-
-1.
-
-Anfechtung der Namensänderung (Art. 30 Abs. 3 ZGB);
-
-2.
-
-Verschollenerklärung (Art. 35, 37, 38, 550 Abs. 1 ZGB);
-
-3. 28
-
-...
-
-4.
-
-Auflösung eines Vereins oder einer Stiftung (Art. 78 und 88 ZGB);
-
-5.
-
-Anfechtung der Vaterschaft des Ehemannes (Art. 256 ZGB);
-
-6.
-
-Anfechtung der Anerkennung (Art. 260a ZGB);
-
-7.
-
-Vaterschaftsklage (Art. 261 ZGB);
-
-8.
-
-Unterhalts- und Unterstützungsklage (Art. 279 und 329 ZGB);
-
-9.
-
-Beurteilung der fürsorgerischen Freiheitsentziehung (Art. 397d ZGB);
-
-10. 28
-
-Veräusserung oder Zuweisung an die Erbinnen und Erben (Art. 613 ZGB);
-
-11. 28
-Zuweisung des Inventares eines landwirtschaftlichen Gewerbes an die Erbin oder den Erben der Pächterin
-oder des Pächters (Art. 613a ZGB);
-12. 25
-
-Neufestsetzung der Grenze bei Bodenverschiebungen (Art. 660 b ZGB);
-
-13.
-
-Besitzesklage (Art. 927 und 928 ZGB);
-
-14.
-
-Löschung der Änderung eines Eintrages im Grundbuch sowie Anfechtung einer Löschung (Art. 975 und 976 ZGB);
-
-15. 28
-
-sowie in den weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
-
-2 Für die Beurteilung der Fälle gemäss Abs. 1 Ziff. 1 und 2 sowie Ziff. 8 und 9 ist unabhängig vom Streitwert die Kleine
-Kammer des Kantonsgerichts zuständig 28 .
+… 41
 
 Art. 5
 
-Weitere Gerichtsbehörden
+Weitere Gerichtsbehörden 41
 
-Für die weitern im Schweizerischen Zivilgesetzbuch dem Richter zugewiesenen Angelegenheiten richtet sich die
-Zuständigkeit der mit dem Vollzug der Zivilgerichtsbarkeit beauftragten Behörden nach den Art. 12–16 des
-Gerichtsgesetzes 4 .
-Verwaltungsbehörden und Amtsstellen 28
-
+Für die weiteren im Schweizerischen Zivilgesetzbuch dem Gericht zugewiesenen Angelegenheiten richtet sich die
+Zuständigkeit der mit dem Vollzug der Zivilgerichtsbarkeit beauftragten Behörden nach dem Gerichtsgesetz.
 B.
+
+Verwaltungsbehörden und Amtsstellen 28
 
 Art. 6
 
-.... 28
+… 28
 
 Art. 7
 
@@ -346,7 +128,7 @@ Aufsicht über Stiftungen, die ihrer Bestimmung nach der Gemeinde angehören (Ar
 
 2. 28
 
-...
+…
 
 3.
 
@@ -364,7 +146,7 @@ ZGB);
 6. 28
 7.
 
-...
+…
 
 Erfüllung der weitern ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
@@ -411,11 +193,10 @@ Erfüllung der weitern ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
 Art. 9
 
-Güterschatzungskommission
+Kantonales Steueramt 40
 
-Der zuständigen kantonalen Güterschatzungskommission obliegt die Schatzung des Wertes eines Grundstückes oder
-Unterpfandes gemäss Art. 618 und Art. 848 ZGB; sie hat die weitern ihr durch die Gesetzgebung zugewiesenen
-Aufgaben zu erfüllen.
+Dem Kantonalen Steueramt obliegt die Schatzung des Wertes eines Grundstückes oder Unterpfandes gemäss Art. 618
+und 848 ZGB; es hat die weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben zu erfüllen.
 Art. 10
 
 Abteilung für öffentliche Inventarisationen 28
@@ -467,9 +248,9 @@ Erfüllung der weitern ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 
 2 Diese Abteilung ist eine Verwaltungsabteilung des Amtes für Schuldbetreibung und Konkurs.
 
-Art. 10a
-
 Kantonspolizei 35
+
+Art. 10a
 
 Die Kantonspolizei ist zuständig in folgenden Fällen:
 1.
@@ -541,7 +322,7 @@ Regierungsrat
 Der Regierungsrat ist zuständig in folgenden Fällen:
 1. 25
 
-...
+…
 
 2.
 
@@ -553,11 +334,11 @@ Erhebung der Klage auf Auflösung eines Vereines (Art. 78 ZGB);
 
 4. 34
 
-...
+…
 
 5. 25
 
-...
+…
 
 6.
 
@@ -577,7 +358,7 @@ Bewilligung der Betreibung eines Pfandleihgewerbes (Art. 907 ZGB);
 
 10. 28
 
-...
+…
 
 10.a 22
 
@@ -593,12 +374,13 @@ Erfüllung der weitern ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
 C.
 
-... 28
+… 28
 
 Art. 15a
-III.
 
-... 28
+… 28
+
+III.
 
 ORGANISATORISCHE VORSCHRIFTEN UND KANTONALES RECHT
 
@@ -695,7 +477,6 @@ Recht der Persönlichkeit
 Korporationen und Alpgenossenschaften sowie Wald-, Brunnen-, Flurgenossenschaften und dergleichen erlangen das
 Recht der Persönlichkeit ohne Eintragung im Handelsregister mit der Genehmigung ihrer Satzungen oder Statuten durch
 den Regierungsrat.
-
 Art. 20
 
 Anwendbares Recht
@@ -770,6 +551,7 @@ Abstimmungen
 1 Alle stimmberechtigten Mitglieder haben das gleiche Stimmrecht; die Alpgenossenschaften können in ihren
 Satzungen vorsehen, dass dem Vorsitzenden der Stichentscheid zusteht, auch wenn er nicht Alpgenosse der
 betreffenden Alp ist.
+
 2 Die Beschlüsse werden mit absoluter Mehrheit der Stimmenden gefasst.
 3 Über Gegenstände, die nicht gehörig angekündigt sind, darf ein Beschluss nur dann gefasst werden, wenn dies in
 den Satzungen oder Statuten ausdrücklich vorgesehen ist.
@@ -787,7 +569,6 @@ Verfügung über das Grundeigentum der Alpgenossenschaften
 
 1 Das Grundeigentum der Alpgenossenschaften, das der Alpwirtschaft dient, darf nicht veräussert werden.
 2 Die Veräusserung eines kleinen Teils eines Grundstückes ist ausnahmsweise zulässig für öffentliche oder
-
 gesamtwirtschaftliche Zwecke, wenn dadurch für die Alpwirtschaft kein erheblicher Nachteil entsteht.
 3 Die Veräusserung darf erst nach Zustimmung von zwei Dritteln der anwesenden Stimmberechtigten erfolgen.
 
@@ -889,7 +670,7 @@ Erfüllung der weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 Art. 32
 2.
 
-... 25
+… 25
 
 Verfahren
 
@@ -901,8 +682,8 @@ Allgemein 35
 Fachstellen, die über die Verhältnisse Auskunft geben können.
 2 Die betroffene Person ist vor der Anordnung einer vormundschaftlichen Massnahme über deren Gründe in einem
 persönlichen Gespräch zu unterrichten. Es ist ihr Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern.
-
 Vorbehalten bleibt Art. 374 Abs. 2 ZGB.
+
 Art. 34
 
 Vorsorgliche Massnahmen
@@ -933,6 +714,7 @@ Art. 38
 Rechtsmittel 25
 
 1 Gegen die Beschlüsse der Vormundschaftsbehörde kann binnen 10 Tagen nach erfolgter Zustellung bei der
+
 zuständigen Direktion Beschwerde erhoben werden. 28
 2 Gegen Anordnungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
 beim Verwaltungsgericht Beschwerde erhoben werden; die bundesrechtlichen Rechtsmittel gemäss dem Bundesgesetz
@@ -968,6 +750,7 @@ Art. 42
 Amtsvormund 27
 
 1 Mit der Führung des vormundschaftlichen Amtes kann die Vormundschaftsbehörde Mitarbeiterinnen und Mitarbeiter
+
 der zuständigen Direktion beauftragen.
 2 Die Kosten der Amtsvormundschaft trägt der Kanton.
 
@@ -986,7 +769,6 @@ Entschädigung
 
 1 Die Inhaber eines vormundschaftlichen Amtes haben Anspruch auf eine Entschädigung, die aus dem Vermögen des
 Bevormundeten entrichtet und vom Gemeinderat für jede Rechnungsperiode festgesetzt wird.
-
 2 Ist kein Vermögen vorhanden, ist die Entschädigung durch die politische Gemeinde zu entrichten; die politische
 Gemeinde kann diese Kosten bei den gemäss Art. 328 ZGB unterstützungspflichtigen Verwandten geltend machen.
 3 Ist die Führung eines vormundschaftlichen Amtes einem Amtsvormund übertragen worden, fällt die Entschädigung
@@ -1040,7 +822,7 @@ Untersuchung
 1 Die betroffene Person ist vor der Anordnung einer fürsorgerischen Freiheitsentziehung über deren Gründe in einem
 persönlichen Gespräch zu unterrichten. Es ist ihr Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern oder
 binnen 20 Tagen eine Vernehmlassung einzureichen. 35
-2 ... 35
+2 … 35
 3 Im Übrigen gelten für das Verfahren sinngemäss die Art. 68–70 des Sozialhilfegesetzes 9 . 28
 
 Art. 50
@@ -1061,7 +843,6 @@ Entlassung 35
 
 1 Personen sind aus der Anstalt zu entlassen, sobald ihr Zustand es erlaubt.
 2 Die Vormundschaftsbehörde ordnet im Rahmen von Art. 397b Abs. 3 ZGB auf Antrag der Anstaltsleitung die
-
 Entlassung an.
 3 Sie kann diese Befugnis der Anstaltsleitung übertragen, wenn die Anstalt unter ärztlicher Leitung steht. Diese
 Befugnis kann jederzeit widerrufen werden. Die Vormundschaftsbehörde ist unverzüglich über die Entlassung zu
@@ -1129,25 +910,25 @@ Gerichtliche Beurteilung 35
 1 Der Entscheid über die Unterbringung oder Zurückbehaltung in einer Anstalt, das Entlassungsgesuch sowie die
 bedingte Einweisung und Entlassung kann von der betroffenen oder einer ihr nahe stehenden Person binnen 10 Tagen
 nach erfolgter Zustellung mit Beschwerde beim Kantonsgericht angefochten werden.
-2 Der Entscheid des Kantonsgerichtes kann binnen 10 Tagen nach erfolgter Zustellung mit Nichtigkeitsbeschwerde bei
-der Kassationsabteilung des Obergerichtes angefochten werden.
+2 Der Entscheid des Kantonsgerichtes kann binnen 10 Tagen nach erfolgter Zustellung mit Beschwerde beim
+Obergericht angefochten werden. 41
 3 Die Beschwerden haben keine aufschiebende Wirkung, soweit nicht die Stelle, welche die Einweisung angeordnet
 hat, oder die Prozessleitung diese gemäss Art. 397e Ziff. 4 ZGB anordnet.
 
 Art. 55
 
-2. Verfahren
+2. Verfahren 41
 
-Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften nach den Bestimmungen dieses
-
-Gesetzes, des Gerichtsgesetzes und der Zivilprozessordnung.
+Das Verfahren richtet sich unter Vorbehalt der Bestimmungen des ZGB nach den Vorschriften dieses Gesetzes, des
+Gerichtsgesetzes 3 und der Schweizerischen Zivilprozessordnung 42 .
 Art. 56
 
 3. Rechtsbeistand
 
 1 Der betroffenen Person ist ein Rechtsbeistand gemäss Art. 397f Abs. 2 ZGB zu bestellen, wenn dies nötig ist.
-2 Die Bestimmungen des Gerichtsgesetzes über die unentgeltliche Rechtspflege finden sinngemäss Anwendung.
+2 Die Bestimmungen der Schweizerischen Zivilprozessordnung 42 über die unentgeltliche Rechtspflege finden
 
+Anwendung. 41
 Art. 57
 
 Kosten 35
@@ -1197,8 +978,8 @@ Verfahren 35
 1 Die Vormundschaftsbehörde stellt den Sachverhalt von Amtes wegen fest; sie befragt jene Personen, Behörden und
 Fachstellen, die über die Verhältnisse Auskunft geben können.
 2 Die Eltern sind über das Ergebnis der Untersuchung in einem persönlichen Gespräch zu unterrichten. Es ist ihnen
-Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern oder binnen 20 Tagen eine Vernehmlassung einzureichen.
 
+Gelegenheit zu geben, sich mündlich zu Protokoll zu äussern oder binnen 20 Tagen eine Vernehmlassung einzureichen.
 Art. 62
 
 Ergänzende Bestimmungen 25
@@ -1210,7 +991,6 @@ Art. 63
 Entscheid
 
 1 Die Vormundschaftsbehörde entscheidet über die Anordnung geeigneter Massnahmen zum Schutze des Kindes
-
 sowie über die Entziehung der elterlichen Sorge, wenn ein Grund gemäss Art. 312 ZGB vorliegt 28 .
 2 Liegt ein Grund gemäss Art. 311 ZGB vor, übermittelt die Vormundschaftsbehörde die Akten der
 vormundschaftlichen Aufsichtsbehörde.
@@ -1220,7 +1000,6 @@ Art. 64
 Rechtsmittel 25
 
 1 Gegen Anordnungen und Entscheide des Gemeinderates kann gemäss Art. 314 ZGB in Verbindung mit Art. 420 Abs.
-
 2 ZGB binnen zehn Tagen nach erfolgter Zustellung bei der zuständigen Direktion Beschwerde erhoben werden.
 2 Gegen Anordnungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
 beim Regierungsrat Beschwerde erhoben werden; die bundesrechtlichen Rechtsmittel gemäss dem Bundesgesetz über
@@ -1287,6 +1066,7 @@ Art. 69
 Anzeige des Todesfalles 32
 
 Die Einwohnerkontrolle der Gemeinde leitet der kommunalen Teilungsbehörde jede Meldung eines Todesfalls ohne
+
 Verzug weiter.
 Art. 70
 
@@ -1322,6 +1102,7 @@ Art. 74
 Rechnungsruf
 
 1 Bewilligt die Justiz- und Sicherheitsdirektion gestützt auf Art. 580 ZGB die Errichtung eines öffentlichen Inventars,
+
 ordnet die Abteilung für öffentliche Inventarisationen einen Rechnungsruf durch öffentliche Auskündung an. 28
 2 Der Rechnungsruf ist im Amtsblatt und nötigenfalls in weiteren Publikationsorganen zu veröffentlichen.
 
@@ -1367,21 +1148,22 @@ Können sich die Erben nicht einigen, hat die kommunale Teilungsbehörde unter B
 der persönlichen Verhältnisse und der Wünsche der Mehrheit der Erben die Teile zu bilden.
 Art. 79
 
-... 24
+… 24
 
 Art. 80
 
-... 31
+… 31
 
 Art. 81
 
 Schatzung von Grundstücken 24
 
-1 Können sich die Erben über den Anrechnungswert eines Grundstückes nicht verständigen, wird er durch die
-zuständige Güterschatzungskommission bestimmt.
+1 Können sich die Erbinnen und Erben über den Anrechnungswert eines Grundstückes nicht verständigen, wird er
+durch das kantonale Steueramt bestimmt. 40
 2 Das Verfahren richtet sich nach den Bestimmungen der Steuerverordnung 12 beziehungsweise des Bundesgesetzes
 
 über das bäuerliche Bodenrecht 13 . 35
+
 7.
 
 Rechtsschutz
@@ -1405,10 +1187,6 @@ Sachenrecht
 1.
 
 Bestandteil
-
-Art. 83
-
-Ortsgebrauch
 
 Art. 83
 
@@ -1505,7 +1283,6 @@ Geländeveränderungen
 
 1 Wer im Bereich der Grenze Geländeveränderungen ausführt, hat das Nachbargrundstück durch geeignete
 Massnahmen zu schützen.
-
 2 Das Baubewilligungsverfahren bleibt vorbehalten.
 
 Art. 85
@@ -1518,7 +1295,7 @@ Grenzabstand mindestens drei Meter.
 
 Art. 86
 
-... 26
+… 26
 
 Art. 87
 
@@ -1576,10 +1353,9 @@ Art. 90
 1 Überragende Äste und eindringende Wurzeln kann der Nachbar im Rahmen von Art. 687 Abs. 1 ZGB kappen und für
 sich behalten; der Nachbar ist verpflichtet, überragende Äste und eindringende Wurzeln fruchttragender Bäume auf nicht
 überbauten Boden zu dulden, er hat aber das Recht auf die an den überragenden Ästen wachsenden Früchte.
-2 Auf öffentliche Strassen fallende Früchte gehören dem Eigentümer des Baumes; er ist verpflichtet, die
-überragenden Äste auf Verlangen der zuständigen Behörde derart zu schneiden, dass der Freiraum über der Strasse 5
-m beträgt.
+2 Auf öffentliche Strassen fallende Früchte gehören dem Eigentümer des Baumes; er ist verpflichtet, die überragenden
 
+Äste auf Verlangen der zuständigen Behörde derart zu schneiden, dass der Freiraum über der Strasse 5 m beträgt.
 3.
 
 Einfriedungen
@@ -1600,7 +1376,6 @@ Pflicht
 und unterhalten werden.
 2 Bei der Zuteilung der Einfriedungsstrecke ist nicht nur die Länge der Strecke, sondern auch der mit dem einen oder
 andern Streckenteil verbundene Aufwand zu berücksichtigen.
-
 3 Ist die Einfriedung nur für einen Anstösser nötig, hat dieser sie allein zu erstellen und zu unterhalten.
 
 Art. 93
@@ -1625,8 +1400,8 @@ werden.
 2 Einfriedungen, die von beiden Anstössern zu errichten und zu unterhalten sind, können auf der Grenze angebracht
 werden, wenn sie nicht mehr als 1,50 m über das gewachsene Terrain hinausragen.
 3 Der Grenzabstand von freistehenden Mauern, Stützmauern und Einfriedungen, die mehr als 1,50 m über das
-
 gewachsene Terrain hinausragen, richtet sich nach den Bestimmungen des Baugesetzes 14 .
+
 Art. 95
 
 2. Grünhäge
@@ -1656,9 +1431,9 @@ Beschaffenheit
 1 Für Einfriedungen darf entlang von öffentlichen Strassen kein Draht mit eisernen Spitzen, Stacheln oder dergleichen
 verwendet werden.
 2 Entlang von öffentlichen Fusswegen und Kirchwegen darf eine Einfriedung nur derart angebracht werden, dass der
+
 Freiraum mindestens 0,90 m beträgt; wird beidseits des Weges Draht mit eisernen Spitzen, Stacheln oder dergleichen
 verwendet, muss der Abstand vom Wegrand mindestens 1 m betragen.
-
 4.
 
 Kantonale Wegrechte (Art. 695 ZGB)
@@ -1739,6 +1514,7 @@ November bis zum 1. März, wenn der Boden mit Schnee bedeckt oder gefroren ist.
 diesem Zeitpunkt auch über schneefreien Boden gereistet werden.
 3 Bei der Ausübung des Reistwegrechts sind die schon bestehenden und nächstgelegenen Reistzüge zu benützen; ist
 dies unmöglich oder ausserordentlich erschwert, darf vom Stock gerade hinunter gereistet werden.
+
 4 Ist der Holztransport auf einer Strasse möglich und zumutbar, kann das Reistwegrecht nur bis zu dieser Strasse
 geltend gemacht werden; das Holz ist auf der Strasse abzuführen.
 
@@ -1765,7 +1541,6 @@ Art. 108
 Viehfahrweg
 
 Das Recht des Viehfahrweges berechtigt, Vieh über den Weg zu treiben.
-
 Art. 109
 
 Fussweg
@@ -1835,7 +1610,7 @@ Fälligkeit;
 
 2a. 29
 
-für geschuldete Grundbuchgebühren und -auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
+für geschuldete Grundbuchgebühren und –auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 
 3.
 
@@ -1879,12 +1654,13 @@ Art. 118
 Amtliche Schatzung
 
 1 Die für die Errichtung einer Gült gestützt auf Art. 848 ZGB geltende Belastungsgrenze richtet sich nach dem durch
-die zuständige Güterschatzungskommission festgesetzten Schatzungswert.
+
+das kantonale Steueramt festgesetzten Schatzungswert. 40
 2 Die Schatzung der für die Grundstücke massgebenden Werte richtet sich nach der Steuerverordnung 12 . 35
 
 Art. 119
 
-... 25
+… 25
 
 Art. 120
 
@@ -1917,12 +1693,12 @@ Art. 123
 
 Heimatschutzverordnung
 
-... 20
+… 20
 Art. 124
 
 Reklameverordnung
 
-... 21
+… 21
 IV.
 
 ÜBERGANGSBESTIMMUNGEN
@@ -1937,8 +1713,8 @@ wieder an.
 Art. 126
 
 Güterrechtsregister
-1. allgemein
 
+1. allgemein
 1 In das Güterrechtsregister im Sinne von Art. 248 ZGB in der Fassung vom 10. Dezember 1907 kann von jedermann
 weiterhin beim Handels- und Güterrechtsregisteramt Einsicht genommen werden.
 2 Das Verzeichnis der Beibehaltserklärungen gemäss Art. 127 Ziff. 1 kann von jedermann eingesehen werden; das
@@ -1980,7 +1756,8 @@ erfasst.
 im Zusammenhang mit der Überführung der Zivilstandsämter der Gemeinden in das kantonale Zivilstandsamt,
 insbesondere den zeitlichen Ablaufplan.
 5 Die Aufsichtsbehörde kann den bisherigen Zivilstandsbeamtinnen und Zivilstandsbeamten bewilligen, bis zum 31.
-Dezember 2005 Trauungen als ausserordentliche Zivilstandsbeamten-Stellvertreterinnen beziehungsweise Stellvertreter vorzunehmen. Das Vorbereitungsverfahren erfolgt in jedem Fall durch ein Zivilstandsamt.
+Dezember 2005 Trauungen als ausserordentliche Zivilstandsbeamten-Stellvertreterinnen beziehungsweise –
+Stellvertreter vorzunehmen. Das Vorbereitungsverfahren erfolgt in jedem Fall durch ein Zivilstandsamt.
 6 Bis zur Neuregelung der bundesrechtlichen Meldevorschriften meldet das Zivilstandsamt die Eintragung, Änderung
 und Löschung von Personenstandsdaten der Einwohnerkontrolle des Wohnsitzes oder Aufenthaltes der betroffenen
 Person und bei ausländischen Personen zusätzlich der kantonalen Fremdenpolizei.
@@ -2035,9 +1812,8 @@ SR 210
 
 3
 
-Gerichtsgesetz NG 261.1; Gemeindegesetz NG 171.1; Einführungsverordnung zur Bundesgesetzgebung über den
-Persönlichkeitsschutz NG 211.14; Grundbuchgesetz NG 214.1; Enteignungsgesetz NG 266.1; Beurkundungsgesetz
-NG 268.1;
+Gerichtsgesetz NG 261.1; Gemeindegesetz NG 171.1; Persönlichkeitsschutzgesetz NG 211.2; Grundbuchgesetz NG
+214.1; Enteignungsgesetz NG 266.1; Beurkundungsgesetz NG 268.1;
 
 4
 
@@ -2160,8 +1936,8 @@ Fassung gemäss Landratsbeschluss vom 24. Oktober 2001, A 2001, 1459, A 2002, 6;
 32
 
 Fassung gemäss Landratsbeschluss vom 25. Juni 2003, A 2003, 825, 1221; in Kraft seit 1. Oktober 2003; vom Bund
-genehmigt am 19. August 2003
 
+genehmigt am 19. August 2003
 33
 
 vgl. NG 741.41
@@ -2191,3 +1967,15 @@ Fassung gemäss Landratsbeschluss vom 25. Juni 2008, A 2008, 1403, 1845; in Kraf
 
 Fassung gemäss Landratsbeschluss vom 11. März 2009, A 2009, 391, 948; in Kraft seit 1. August 2009; vom Bund
 genehmigt am 2. Juli 2009
+
+40
+
+Fassung gemäss Landratsbeschluss vom 17. März 2010, A 2010, 501, 1348; in Kraft seit 1. Januar 2011
+
+41
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+
+42
+
+SR 272
