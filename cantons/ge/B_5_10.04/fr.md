@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2010-11-24"
-source: "https://www.lexfind.ch/tolv/173794/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -95,8 +95,8 @@ Art. 4 Egalité entre femmes et hommes
 1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l’essai préalable de conciliation,
 conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
 2 Les dispositions de la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
-3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l'échec de la tentative de conciliation, conformément aux articles 65, 80,
-97 et 111, alinéas 1 à 3, du présent règlement.(16)
+3 En cas de non-conciliation, le demandeur peut recourir à la chambre administrative de la Cour de justice (23) dans les 30 jours qui suivent l'échec de la tentative de conciliation,
+conformément aux articles 65, 80, 97 et 111, alinéas 1 à 3, du présent règlement.(16)
 Art. 5 Etat de santé
 1 Les membres du corps enseignant sont soumis, avant leur engagement, à un examen médical pratiqué sous la responsabilité du médecin-conseil de l’Etat. Ils peuvent en tout temps,
 
@@ -608,14 +608,14 @@ l’occuper.
 Chapitre VII Voies de recours
 Art. 65(16) Recours
 1 Dans les cas prévus par les articles 128, 129, 129A, 130, alinéa 1, lettres b et c, et 130B, alinéa 1, de la loi sur l'instruction publique (respectivement les articles 63, 62, 64, 56, alinéa
-1, lettres b et c, et 58, alinéa 1, du présent règlement), ainsi que par les articles 4 et 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir dans les 30 jours auprès du
-Tribunal administratif.
-2 Le recours est déposé au greffe du Tribunal administratif.
+1, lettres b et c, et 58, alinéa 1, du présent règlement), ainsi que par les articles 4 et 35 du présent règlement, le fonctionnaire intéressé a le droit de recourir dans les 30 jours auprès de
+la chambre administrative de la Cour de justice(23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours au Tribunal administratif dans les 30 jours dès sa communication.
+décision sur recours ouvre la voie de recours à la chambre administrative de la Cour de justice(23) dans les 30 jours dès sa communication.
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre III Dispositions relatives aux chargées et chargés d’enseignement
 Chapitre I Définition, engagement, affectation
@@ -625,8 +625,8 @@ professionnelle exigée :
 1° qui est en période probatoire en vue d'une nomination;
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
-4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
 
+4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
 Art. 67(10) Autorité d’engagement
 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale dans l’enseignement primaire. Il relève de la direction d’établissement scolaire dans
 l’enseignement secondaire et dans l'enseignement professionnel supérieur. L'autorité d'engagement respecte les directives du département qui précisent en particulier les conditions
@@ -711,8 +711,8 @@ b) avec préavis de 3 mois pour la fin d'un mois :
 1° en cas d'inaptitude à remplir les exigences du poste,
 2° en cas d'inaptitude à observer les devoirs liés à la fonction,
 3° en cas de disparition durable d'un motif d'engagement.
-Dans ces cas, le département renonce en principe immédiatement aux services de la chargée ou du chargé d'enseignement.
 
+Dans ces cas, le département renonce en principe immédiatement aux services de la chargée ou du chargé d'enseignement.
 2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
 Art. 79 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour des
@@ -726,13 +726,13 @@ le ou les médecins traitants de l’intéressé.
 Chapitre V Voies de recours
 Art. 80(16) Recours
 1 Dans les cas prévus à l'article 130B de la loi sur l'instruction publique et aux articles 4, 35, 75, lettre b, 78 et 79 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès du Tribunal administratif.
-2 Le recours est déposé au greffe du Tribunal administratif.
+auprès de la chambre administrative de la Cour de justice (23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
+décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre IV Dispositions générales relatives à la formation professionnelle initiale et au perfectionnement
 professionnel des maîtresses et maîtres
@@ -793,6 +793,7 @@ g) l'obligation de tenir l'employeur régulièrement informé de la progression 
 ou échec définitif de la formation;(20)
 h) l'affiliation à la caisse de prévoyance. (20)
 3 Le renouvellement éventuel de l'engagement n'implique pas la nécessité de confier à la maîtresse ou au maître en formation dans l'enseignement professionnel le même nombre
+
 d'heures que précédemment.(20)
 
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
@@ -865,13 +866,13 @@ les médecins traitants de l'intéressé.
 Chapitre V Voies de recours
 Art. 97(16) Recours
 1 Dans les cas prévus à l'article 130B de la loi sur l'instruction publique et aux articles 4, 35, 92, lettre b, 95 et 96 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès du Tribunal administratif.
-2 Le recours est déposé au greffe du Tribunal administratif.
+auprès de la chambre administrative de la Cour de justice (23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
+décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre VI(20) Dispositions relatives aux maîtresses et maîtres stagiaires en responsabilité dans
 l'enseignement secondaire général
@@ -957,7 +958,6 @@ Art. 110 (20) Procédure
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
 
 Chapitre IV(20) Fin des rapports de service
-
 Art. 111 (20) Résiliation des rapports de service
 1 Pendant toute la durée du stage, tant l'autorité d'engagement que les maîtresses et maîtres stagiaires en responsabilité peuvent résilier les rapports de service.
 2 Si le stage a duré moins d'une année, le délai de résiliation est d'un mois pour la fin d'un mois.
@@ -967,13 +967,13 @@ Art. 111 (20) Résiliation des rapports de service
 Chapitre V(20) Voies de recours
 Art. 112 (20) Recours
 1 Dans les cas prévus à l'article 130B de la loi sur l'instruction publique et aux articles 4, 35, 109, lettre b, et 111 du présent règlement, l'intéressé a le droit de recourir dans les 30 jours
-auprès du Tribunal administratif.
-2 Le recours est déposé au greffe du Tribunal administratif.
+auprès de la chambre administrative de la Cour de justice (23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
+décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre VII(20) Dispositions relatives aux suppléantes et suppléants dans l'enseignement primaire
 Chapitre I Définition, engagement
@@ -1033,9 +1033,9 @@ Art. 122 (20) Procédure
 
 Chapitre IV Fin des rapports de service
 Art. 123 (20) Non-renouvellement
+
 1 Le non-renouvellement de l'engagement d'une suppléante ou d'un suppléant n'est possible que dans les cas suivants :
 a) s'il résulte de l'engagement d'un fonctionnaire ou d'une chargée ou d'un chargé d'enseignement, ou si l'activité exercée par la suppléante ou le suppléant est supprimée;
-
 b) si la suppléante ou le suppléant cesse de remplir les conditions d'engagement et, en particulier, si elle ou il ne poursuit pas régulièrement sa formation pédagogique
 complémentaire au sens de l'article 113;
 c) si les prestations professionnelles sont jugées insuffisantes.
@@ -1070,13 +1070,14 @@ médecins traitants de l'intéressé.
 
 Chapitre V Voies de recours
 Art. 127 (20) Recours
-1 Dans les cas prévus aux articles 35, 121, lettre b, 124, alinéa 1, lettre a, et 126, l'intéressé a le droit de recourir dans les 30 jours auprès du Tribunal administratif. (20)
-2 Le recours est déposé au greffe du Tribunal administratif.
+1 Dans les cas prévus aux articles 35, 121, lettre b, 124, alinéa 1, lettre a, et 126, l'intéressé a le droit de recourir dans les 30 jours auprès de la chambre administrative de la Cour de
+justice(23).(20)
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
+décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre VIII(20) Dispositions relatives aux suppléantes et suppléants dans l'enseignement secondaire
 Chapitre I(20) Définition, engagement
@@ -1113,11 +1114,11 @@ Chapitre II(20) Traitement, absence pour cause de maladie et accident
 Art. 133 (20) Traitement
 Le traitement est fixé par la loi sur le traitement.
 Art. 134 (20) Absence pour cause de maladie ou d'accident
+
 1 Pendant la première année de service à l'Etat de Genève, le traitement est :
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
 2° 8 semaines de travail dès le 4 e mois sans imputation de la période prévue au point précédent;
-
 b) supprimé après 3 mois d'absence continue ou discontinue.
 2 Le département peut, sur proposition du supérieur direct, réduire ou supprimer le traitement en cas d'abus ou lorsque la maladie est due à une faute grave du membre du personnel
 enseignant.
@@ -1167,13 +1168,13 @@ médecins traitants de l'intéressé.
 Chapitre V(20) Voies de recours
 Art. 141 (20) Recours
 1 Dans les cas prévus à l'article 130B de la loi sur l'instruction publique et aux articles 4, 35, 136, lettre b, 138, alinéa 1, lettre a, et 140 du présent règlement, l'intéressé a le droit de
-recourir dans les 30 jours auprès du Tribunal administratif.
-2 Le recours est déposé au greffe du Tribunal administratif.
+recourir dans les 30 jours auprès de la chambre administrative de la Cour de justice(23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
-décision sur recours ouvre la voie de recours auprès du Tribunal administratif.
+décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
-6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours au Tribunal administratif dans les 30 jours dès sa communication.
+6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre IX(20) Dispositions relatives aux suppléantes et suppléants auxiliaires dans l'enseignement secondaire
 Chapitre I(20) Définition, engagement
@@ -1192,6 +1193,7 @@ auxiliaire.
 Art. 145 (20) Remise des pièces
 Chaque suppléante ou suppléant auxiliaire reçoit, au moment où son inscription a été enregistrée, tout document pouvant lui être utile pour l'accomplissement de sa tâche, ainsi que les
 indications relatives à sa rémunération.
+
 Art. 146 (20) Condition de réputation, état de santé
 1 La suppléante ou le suppléant auxiliaire doit apporter la preuve de sa bonne réputation.
 2 Les questions relatives à l'état de santé sont régies par l'article 5 du présent règlement.
@@ -1266,12 +1268,12 @@ recours, ainsi que de toute mesure que l’expérience ou les circonstances rend
 2 Elle a notamment pour mission de :
 a) veiller à la diffusion de toute information concernant l’administration scolaire d’une part et les associations professionnelles d’autre part;
 b) favoriser l’information entre les directions d’enseignement ainsi qu’entre celles-ci et les administrations fédérales, cantonales et municipales;
+
 c) examiner les problèmes relatifs à la formation et au perfectionnement professionnels;
 d) faire toute remarque, critique ou suggestion propre à atteindre les buts assignés à l’organisation de l’administration scolaire;
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des dispositions relatives aux inventions, aux suggestions, aux horaires, aux heures supplémentaires ainsi qu’aux dossiers administratifs des membres du
 corps enseignant;
-
 g) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents en relation avec la commission de coordination pour la prévention des risques
 professionnels au sein de l'Etat;
 h) participer aux efforts de réadaptation des invalides et d'insertion des personnes handicapées;
@@ -1314,8 +1316,9 @@ b) le paiement du salaire annuel (13e salaire inclus) est effectué sur 12 mois;
 c) une fiche d'engagement annuel leur est remise.
 En dérogation à l'article 111, les articles 93 à 96 dans leur teneur du 9 juin 2010, réglant la fin des rapports de service pour les maîtresses et maîtres en formation dans l’enseignement
 professionnel, s’appliquent par analogie.
-En dérogation à l’article 112, alinéa 1, s'agissant des voies de recours, l’intéressé a le droit de recourir dans un délai de 30 jours auprès du Tribunal administratif dans les cas prévus à
-l’article 130B de la loi sur l'instruction publique et aux articles 4, 35, 95, 96 et 109, lettre b, du présent règlement. Au surplus, l'article 112, alinéas 2 à 6, est applicable.
+En dérogation à l’article 112, alinéa 1, s'agissant des voies de recours, l’intéressé a le droit de recourir dans un délai de 30 jours auprès de la chambre administrative de la Cour de
+justice(23) dans les cas prévus à l’article 130B de la loi sur l'instruction publique et aux articles 4, 35, 95, 96 et 109, lettre b, du présent règlement. Au surplus, l'article 112, alinéas 2 à 6,
+est applicable.
 Ces conditions sont étendues à l'année scolaire 2011-2012 aux ayants droit qui n'ont pas pu achever leur formation pour une cause de maternité, d'accident, de maladie ou, cas échéant,
 dans le respect des engagements pris par l'autorité scolaire en matière de durée des études avant le 1er septembre 2010. Les cas d'abus sont réservés. (22)
 
@@ -1395,3 +1398,5 @@ Renumérotation des articles :
 31.08.2010 31.08.2010
 22. n.t. : 167/2
 10.11.2010 24.11.2010
+23. n.t. : rectification selon 7C/1, B 2 05 (4/3, 65/1, 65/2, 65/4, 65/6, 80/1, 80/2, 80/4, 80/6, 97/1, 97/2, 97/4, 97/6, 112/1, 112/2, 112/4, 112/6, 127/1, 127/2, 127/4, 127/6, 141/1, 01.01.2011 01.01.2011
+141/2, 141/4, 141/6, 167/2)
