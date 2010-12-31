@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.51"
 title: "Beschluss über das Sammeln von Pilzen"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/20574/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4711"
 format: "pdf"
 ---
@@ -47,11 +47,13 @@ gesammelt werden.
 
 721.1.51
 Art. 2
-1 Die Wildhüter-Fischereiaufseher und das Forstpersonal sorgen für die
+1
+
+Die Wildhüter-Fischereiaufseher und das Forstpersonal sorgen für die
 Anwendung dieses Beschlusses.
 2 Sie ergreifen alle Massnahmen zur Feststellung des Tatbestandes bei
-Übertretungen, identifizieren die Fehlbaren und zeigen sie dem
-zuständigen Richter an.
+Übertretungen, identifizieren die Fehlbaren und zeigen sie dem zuständigen
+Richter an.
 3 Sie sind insbesondere berechtigt, jederzeit:
 a) den Inhalt von Säcken, Körben und anderen Behältern sowie von
 Fahrzeugen zu untersuchen;
@@ -61,16 +63,17 @@ Der wissenschaftliche Verantwortliche für Natur- und Landschaftsschutz
 kann zu Unterrichts- oder Forschungszwecken Ausnahmen von den
 Bestimmungen dieses Beschlusses bewilligen.
 Art. 4
-1 Die Bestimmungen dieses Beschlusses gelten für alle wildwachsenden
+1 Die Bestimmungen dieses
+
+Beschlusses gelten für alle wildwachsenden
 Pilzarten des gesamten Kantonsgebiets, mit Ausnahme der Pilze, die in
 Gärten oder in Obstgärten in der Nähe von Wohnhäusern wachsen.
 2 Die strengeren Bestimmungen über das Sammeln von Pilzen in gewissen
 Regionen des Kantons (Naturschutzgebiete, Pilzschongebiete usw.) bleiben
 vorbehalten.
 Art. 5
-Wer gegen ein Verbot nach Artikel 1 verstösst, wird mit Busse bestraft.
-Die Strafe wird vom Oberamtmann nach der Strafprozessordnung
-ausgesprochen.
+Wer gegen ein Verbot nach Artikel 1 verstösst, wird mit Busse bestraft. Die
+Strafe wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 Art. 6
 Der Beschluss vom 27. März 1979 betreffend das Sammeln von Pilzen
 (SGF 721.1.51) wird aufgehoben.
@@ -80,7 +83,3 @@ Art. 7
 aufgenommen und im Sonderdruck herausgegeben.
 
 2
-
-721.1.51
-
-3
