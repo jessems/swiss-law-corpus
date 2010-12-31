@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.12.1"
 title: "ARRÊTÉ relatif aux armoiries communales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/132346/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132354/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23572"
 format: "pdf"
 ---
@@ -23,10 +23,7 @@ LE CONSEIL D'ETAT DU CANTON DE VAUD
 
 en vue de faciliter aux communes la composition d'armoiries nouvelles ou la modification de celles existantes sans déroger
 aux principes héraldiques
-vu le préavis du Département de l'instruction publique et des cultes
-
-A
-
+vu le préavis du Département de l'instruction publique et des cultes A
 arrête
 
 Art. 1
@@ -41,9 +38,7 @@ Il en est de même pour toutes modifications à ces armoiries et sceaux.
 Art. 2
 1
 
-A
-
-La commission des armoiries communales, dépendant du Département de l'instruction publique et des cultes , donnera
+La commission des armoiries communales, dépendant du Département de l'instruction publique et des cultes A, donnera
 son préavis dans chaque cas.
 Art. 3
 1
@@ -58,12 +53,8 @@ Les décisions de l'autorité exécutive seront publiées dans la Feuille des av
 Art. 5
 1
 
-Le Département de l'instruction publique et des cultes
+Le Département de l'instruction publique et des cultes Aest chargé de l'exécution du présent arrêté, qui entre
 immédiatement en vigueur.
-
-A
-
-est chargé de l'exécution du présent arrêté, qui entre
 
 A. Armoiries
 des
@@ -327,7 +318,7 @@ ev le 07.03.1961
 (RA/FAO 1961 69)
 
 bloc le 20.02.1961
-Cette modification résulte du décret du 20.02.1961 sur la fusion des communes de Bussy-sur-Morges et de Chardonney-sur-Morges
+Cette modiﬁcation résulte du décret du 20.02.1961 sur la fusion des Communes de Bussy-sur-Morges et Chardonney-sur-Morges,devenues BussyChardonney, dès le 01.04.1961
 Art.
 Alinéa(s)
 En vigueur le
@@ -347,7 +338,8 @@ ev le 26.05.1961
 (RA/FAO 1961 214)
 
 bloc le 16.05.1961
-Cette modification résulte du décret du 16.05.1961 sur la fusion des communes de Montreux-Châtelard et de Montreux-Planches
+Cette modiﬁcation résulte du décret du 16.05.1961 sur la fusion des Communes de Montreux-Châtelard et Montreux-Planches, devenues Montreux,
+dès le 01.01.1962
 Art.
 Alinéa(s)
 En vigueur le
@@ -367,12 +359,14 @@ ev le 23.09.1969
 (RA/FAO 1969 151)
 
 bloc le 08.09.1969
-Cette modification résulte du décret du 08.09.1969 sur la fusion des communes de Romainmôtier et d'Envy
+Cette modiﬁcation résulte du décret du 08.09.1969 sur la fusion des Communes de Romainmôtier et Envy, devenues Romainmôtier-Envy, dès
+le 01.01.1970
 Art.
 Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 Annexe
 
 175.12.1-04
@@ -383,17 +377,17 @@ modif. en
 
 ev le 14.07.1998
 
-historique
-
 (RA/FAO 1998 224)
 
 bloc le 13.05.1998
-Cette modification résulte du décret du 13.05.1998 sur la fusion des communes de Lussery et de Villars-Lussery
+Cette modiﬁcation résulte du décret du 13.05.1998 sur la fusion des Communes de Lussery et Villars-Lussery, devenues Lussery-Villars, dès
+le 01.01.1999
 Art.
 Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 Annexe
 
 175.12.1-05
@@ -404,17 +398,16 @@ modif. en
 
 ev le 31.08.2001
 
-historique
-
 (RA/FAO 2001 450)
 
 bloc le 03.07.2001
-Cette modification résulte du décret du 03.07.2001 sur la fusion des communes de Champmartin et de Cudrefin
+Cette modification résulte du décret du 03.07.2001 sur la fusion des Communes de Champmartin et Cudrefin, devenues Cudrefin, dès le 01.01.2002
 Art.
 Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 Annexe
 
 175.12.1-06
@@ -425,17 +418,16 @@ modif. en
 
 ev le 01.01.2003
 
-historique
-
 (RA/FAO 2002 251)
 
 bloc le 28.05.2002
-Cette modification résulte du décret du 28.05.2002 sur la fusion des communes de La Rogivue et de Maracon
+Cette modification résulte du décret du 28.05.2002 sur la fusion des Communes de La Rogivue et Maracon, devenues Maracon, dès le 01.01.2003
 Art.
 Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
 Annexe
 
 175.12.1-07
@@ -446,34 +438,37 @@ modif. en
 
 ev le 01.04.2004
 
-historique
+bloc le 20.01.2004
+Cette modification résulte du décret du 20.01.2004 sur la dissolution de la fraction de commune du village du Lieu
 
 (RA/FAO 2004 53)
 
-bloc le 20.01.2004
-Cette modification résulte du décret du 20.01.2004 sur la dissolution de la fraction de commune du village du Lieu
 Art.
+
 Alinéa(s)
+
 En vigueur le
-Etat
+
 Abrogation
+
 Annexe
 
-historique
-
 175.12.1-08
+
+Etat
 
 modif. en
 
 (RA/FAO 2004 480)
+
+historique
 
 ev le 21.09.2004
 
 (RA/FAO 2004 480)
 
 bloc le 29.06.2004
-Cette modiﬁcation résulte du décret du 29.06.2004 sur la fusion des communes d'Arrissoules et de Rovray, qui mentionne, à l'article premier, que la
-fusion est effective dès le 1er janvier 2005.
+Cette modification résulte du décret du 29.06.2004 sur la fusion des Communes d'Arrissoules et Rovray, devenues Rovray, dès le 01.01.2005
 Art.
 Alinéa(s)
 En vigueur le
@@ -494,9 +489,8 @@ ev le 01.07.2006
 (RA/FAO 23.08.2005)
 
 bloc le 17.05.2005
-Cette modiﬁcation résulte du décret du 17 mai 2005 sur la fusion des communes de Rossens, de Sédeilles et de Villarzel, qui est entré en vigueur le
-1er septembre 2005 et qui, à l'art. 1 prévoit que "les communes de Rossens, de Sédeilles et de Villarzel sont réunies en une seule commune dès le
-1er juillet 2006.
+Cette modiﬁcation résulte du décret du 17.05.2005 sur la fusion des Communes de Rossens, Sédeilles et Villarzel, devenues Villarzel, dès
+le 01.07.2006
 Art.
 Alinéa(s)
 En vigueur le
@@ -512,8 +506,7 @@ ev le 01.07.2006
 modif. en
 bloc le 20.09.2005
 
-Cette modiﬁcation résulte du décret du 20 septembre 2005 sur la fusion des communes d'Avenches et de Donatyre qui est entré en vigueur le 1er
-décembre 2005 et qui, à l'art. 1 prévoit que "les communes d' Avenches et de Donatyre sont réunies en une seule commune dès le 1er juillet 2006".
+Cette modification résulte du décret du 20.09.2005 sur la fusion des Communes d'Avenches et Donatyre, devenues Avenches, dès le 01.07.2006
 Art.
 Alinéa(s)
 En vigueur le
@@ -534,13 +527,14 @@ ev le 01.11.2007
 
 bloc le 04.09.2007
 Actes liés
-Cette modiﬁcation résulte du décret du 4 septembre 2007 sur la fusion des communes de Donneloye, de Mézery-près-Donneloye et de Gossens et
-qui, à l'art. 1 prévoit que "les communes de Donneloye, de Mézery-près-Donneloye et de Gossens sont réunies en une seule commune dès le 1er
-janvier 2008".
+Cette modiﬁcation résulte du décret du 04.09.2007 sur la fusion des Communes de Donneloye, Mézery-près-Donneloye et Gossens, devenues
+Donneloye, dès le 01.01.2008
 Art.
 Alinéa(s)
 En vigueur le
 Etat
+historique
+Annexe
 
 175.12.1-12
 
@@ -554,12 +548,217 @@ ev le 01.01.2009
 
 bloc le 01.07.2008
 Actes liés
-Cette modification résulte du décret du 01.07.2008 sur la fusion des Communes d'Assens et de Malapalud (RL 132.15.1)
+Cette modification résulte du décret du 01.07.2008 sur la fusion des Communes d'Assens et Malapalud , devenues Assens, dès le 01.01.2009
 Art.
 Alinéa(s)
 En vigueur le
 Etat
 Modification
+historique
+Annexe
+
+175.12.1-13
+
+modif. en
+
+ev le 01.05.2010
+
+bloc le 02.02.2010
+Cette modiﬁcation résulte du décret du 02.02.2010 sur la fusion des Communes de Cully, Epesses, Grandvaux, Riex et Villette, devenues Bourg-enLavaux, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-14
+
+modif. en
+
+ev le 01.05.2010
+
+bloc le 02.02.2010
+Cette modiﬁcation résulte du décret du 02.02.2010 sur la fusion des Communes de Colombier, Echichens, Monnaz et Saint-Saphorin-sur-Morges,
+devenues Echichens, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-15
+
+modif. en
+
+ev le 01.09.2010
+
+bloc le 15.06.2010
+Cette modiﬁcation résulte du décret du 15.06.2010 sur la fusion des Communes de Fontanezier, Romairon, Vaugondry et Villars-Burquin, devenues
+Tévenon , dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-16
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 12.10.2010
+Cette modification résulte du décret du 12.10.2010 sur la fusion des Communes d'Aubonne et Pizy, devenues Aubonne, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-17
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 12.10.2010
+Cette modiﬁcation résulte du décret du 12.10.2010 sur la fusion des Communes d'Eclagnens, Goumoens-la-Ville et Goumoens-le-Jux, devenues
+Goumoëns, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-18
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 12.10.2010
+Cette modiﬁcation résulte du décret du 12.10.2010 sur la fusion des Communes de Montaubion-Chardonney, Peney-le-Jorat, Sottens, Villars-Mendraz
+et Villars-Tiercelin, devenues Jorat-Menthue, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-19
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 12.10.2010
+Cette modiﬁcation résulte du décret du 12.10.2010 sur la fusion des Communes de Dommartin, Naz, Poliez-le-Grand et Sugnens, devenues
+Montilliez, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-20
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 12.10.2010
+Cette modiﬁcation résulte du décret du 12.10.2010 sur la fusion des Communes de Bellerive, Chabrey, Constantine, Montmagny, Mur, Vallamand et
+Villars-le-Grand, devenues Vully-les-Lacs, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-21
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 12.10.2010
+Cette modiﬁcation résulte du décret du 12.10.2010 sur la fusion des Communes de Gressy et Yverdon-les-Bains, devenues Yverdon-les-Bains, dès
+le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-22
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 09.11.2010
+Cette modification résulte du décret du 09.11.2010 sur la fusion des Communes d'Avenches et Oleyres, devenues Avenches, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+
+historique
+
+Annexe
+
+175.12.1-23
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 09.11.2010
+Cette modiﬁcation résulte du décret du 09.11.2010 sur la fusion des Communes de Lucens et Oulens-sur-Lucens, devenues Lucens, dès
+le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-24
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 09.11.2010
+Cette modiﬁcation résulte du décret du 09.11.2010 sur la fusion des Communes de Cerniaz, Combremont-le-Grand, Combremont-le-Petit, Grangesprès-Marnand, Marnand, Sassel, Seigneux et Villars-Bramard, devenues Valbroye, dès le 01.07.2011
+Art.
+Alinéa(s)
+En vigueur le
+Etat
+historique
+Annexe
+
+175.12.1-25
+
+modif. en
+
+ev le 01.01.2011
+
+bloc le 09.11.2010
+Cette modification résulte du décret du 09.11.2010 sur la dissolution de la fraction de commune du village du Charbonnières
+Art.
+Alinéa(s)
+En vigueur le
+Etat
 historique
 Annexe
 
