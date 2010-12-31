@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "846.0"
 title: "Loi limitant la mise en vente d'appartements loués"
 lang: "fr"
-version: "1989-07-01"
-source: "https://www.lexfind.ch/tolv/55467/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/225851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10451"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ mars
 
 Loi
 limitant la mise en vente d'appartements loués (LVAL)
+
+Etat au
+1er janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'initiative populaire intitulée "pour la défense des locataires menacés par un
@@ -43,7 +46,6 @@ d'actions, de parts sociales, constitution et cession à titre onéreux de droit
 d'habitation ou d'usufruit, etc.), en tant qu'elle donne droit à la jouissance ou à
 la propriété individualisée d'un appartement.
 3
-
 La vente de maisons individuelles n'est pas soumise à autorisation. Par
 maison individuelle, il faut entendre tout immeuble d'habitation, indépendant,
 contigu ou en terrasse, qui ne comporte qu'un seul logement principal.
@@ -59,7 +61,6 @@ milieux intéressés. En tant que besoin, il peut imposer aux propriétaires et 
 gérants d'immeubles locatifs l'obligation de lui communiquer périodiquement la
 liste des appartements vacants.
 3
-
 La pénurie doit en principe être admise lorsque, considérée par commune et
 par catégorie de logement, l'offre ne suffit pas à satisfaire la demande.
 Autorité
@@ -72,16 +73,15 @@ représentants des locataires, statue sur les demandes d'autorisation.
 
 Au début de chaque période administrative, les membres de la commission et
 leurs suppléants sont nommés par le Conseil d'Etat.
+Procédure
 
+Art. 5 1La demande d'autorisation avec pièces à l'appui est adressée par écrit
+à la commission.
 RLN XIV 235
 
 1
 
 846.0
-Procédure
-
-Art. 5 1La demande d'autorisation avec pièces à l'appui est adressée par écrit
-à la commission.
 2
 
 La commission procède, d'office ou sur demande, à tout acte d'instruction qui
@@ -102,10 +102,15 @@ d) s'il existe une offre suffisante d'appartements à louer dans la catégorie e
 région concernées.
 Dans ce dernier cas, l'autorisation peut être assortie de conditions relatives
 au relogement du locataire.
-Recours
+Recours et
+procédure
 
-Art. 7 Les décisions de la commission peuvent faire l'objet d'un recours
-auprès du Tribunal administratif.
+Art. 71) 1Les décisions de la commission peuvent faire l'objet d'un recours au
+Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19792).
+2
+
+La procédure est régie par la LPJA.
 
 Inefficacité
 
@@ -139,4 +144,10 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 17 mai 1989. L'entrée en vigueur est
 fixée avec effet au 1er juillet 1989.
 
+1)
+2)
+
 2
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+RSN 152.130
