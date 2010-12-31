@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "214.2"
 title: "Verordnung über die amtliche Vermessung und das Landinformationssystem"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/67201/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/67202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13092"
 format: "pdf"
 ---
@@ -89,7 +89,7 @@ betroffenen Grundeigentümer damit einverstanden sind.
 
 § 7
 
-Grenzzeichen (Art. 15-17 VAV)
+Grenzzeichen (Art. 15–17 VAV)
 
 1 Ist der Grenzverlauf bestimmt, werden die Grenzzeichen angebracht. Keine Grenzzeichen müssen gesetzt werden:
 
@@ -305,7 +305,7 @@ V.
 § 22
 
 NACHFÜHRUNG DER AMTLICHEN VERMESSUNG UND DES LIS NW
-Nachführungsgrundsatz (Art. 22-24 VAV)
+Nachführungsgrundsatz (Art. 22–24 VAV)
 
 Sämtliche Bestandteile der amtlichen Vermessung und des LIS NW unterliegen der Nachführungspflicht. Sie sind
 laufend nachzuführen, soweit ein entsprechendes Meldewesen organisiert werden kann. Andernfalls erfolgt die
@@ -491,7 +491,7 @@ die Meldepflicht im Sinne von § 23 verletzt;
 4.
 
 Auszüge und Auswertungen im Sinne von § 30 zweckwidrig verwendet.
-2 Das Verfahren richtet sich nach den Bestimmungen der Strafprozessordnung 6 .
+2 Das Verfahren richtet sich nach den Bestimmungen der Schweizerischen Strafprozessordnung 6 . 10
 
 § 39
 
@@ -534,7 +534,7 @@ Fassung gemäss Landratsbeschluss vom 3. Juni 1998, A 1998, 1028, 1530; in Kraft
 
 6
 
-NG 263.1
+SR 312.0
 
 7
 
@@ -547,3 +547,7 @@ A 1974, 464
 9
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+10
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
