@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20101201-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Dezember 2010)
+vom 4. April 2007 (Stand am 1. Januar 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -411,11 +411,9 @@ c.
 
 Verkaufs- und Lieferdokumente.
 
-3 Für
+3 Für weitergegebene Waren, für die eine Rückerstattung gewährt wurde oder ge-
 
-weitergegebene Waren, für die eine Rückerstattung gewährt wurde oder
-gewährt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.10
-
+währt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.10
 Art. 18
 
 Fabrikationskontrolle und Verkaufsstatistik
@@ -719,28 +717,31 @@ brutto
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
 der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
-(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom 24. Juli
-2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom 27 Sept.
-2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom 31. Okt.
-2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der OZD
-vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
-vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219),
-vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008 4147), vom 30. Sept.
-2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom 26. Nov. 2008 (AS 2008
-5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87), der V der OZD vom 23. Dez.
-2008 (AS 2009 89), vom 30. Jan. 2009 (AS 2009 579), vom 27. Febr. 2009 (AS 2009
-1021), vom 25. März 2009 (AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom
-27. Mai 2009 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des
-EFD vom 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009
-3945), vom 28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25.
-Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS
-2010 531), vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
+(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom
+24. Juli 2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom
+27 Sept. 2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom
+31. Okt. 2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der
+OZD vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des
+EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
+(AS 2008 3219), vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008
+(AS 2008 4147), vom 30. Sept. 2008 (AS 2008 4693), vom 29. Okt. 2008
+(AS 2008 5161), vom 26. Nov. 2008 (AS 2008 5991), der V des EFD vom 19. Dez. 2008
+(AS 2009 87), der V der OZD vom 23. Dez. 2008 (AS 2009 89), vom 30. Jan. 2009
+(AS 2009 579), vom 27. Febr. 2009 (AS 2009 1021), vom 25. März 2009
+(AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom 27. Mai 2009
+(AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des EFD vom
+17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
+28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25. Nov. 2009
+(AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS 2010 531),
+vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
 28. April 2010 (AS 2010 2053), vom 26. Mai 2010 (AS 2010 2211), der V des EFD vom
-26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961), vom 29. Juli
-2010 (AS 2010 3443), Ziff. II der V des EFD vom 4. Aug. 2010 (AS 2010 3503), Ziff. I
-der V der OZD vom 30. Aug. 2010 (AS 2010 3979), vom 28. Sept. 2010 (AS 2010 4479),
-der V des EFD vom 14. Okt. 2010 (AS 2010 4607), der V der OZD vom 28. Okt. 2010
-(AS 2010 5015) und vom 26. Nov. 2010, in Kraft seit 1. Dez. 2010 (AS 2010 5831).
+26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961), vom
+29. Juli 2010 (AS 2010 3443), Ziff. II der V des EFD vom 4. Aug. 2010 (AS 2010 3503),
+Ziff. I der V der OZD vom 30. Aug. 2010 (AS 2010 3979), vom 28. Sept. 2010
+(AS 2010 4479), der V des EFD vom 14. Okt. 2010 (AS 2010 4607), der V der OZD
+vom 28. Okt. 2010 (AS 2010 5015), vom 26. Nov. 2010 (AS 2010 5831), der V des EFD
+vom 13. Dez. 2010 (AS 2010 6389) und der V der OZD vom 29. Dez. 2010, in Kraft seit
+1. Jan. 2011 (AS 2011 111).
 SR 632.10 Anhang
 
 631.012
@@ -1052,14 +1053,14 @@ Stärke verarbeitet wird.
 Weichweizen
 90 38
 
-1002.
+1001.
 1002.
 
+90 38
 00 11
-00 38
 
+Dinkel
 Saatroggen
-Roggen
 
 zur Herstellung von
 Quellmehl
@@ -1067,6 +1068,14 @@ zur Herstellung von
 Kaffeesurrogaten
 zur Herstellung von
 Stärke
+
+zur Herstellung, durch
+Extrusion, von aufgeblähten Paniermehlersatz oder Binde-/
+Füllmaterial der Tarifnummer 1904.1090
+zur Herstellung von
+Erzeugnissen durch
+Aufblähen oder Rösten
+zu Grünschnittzwecken
 
 Zollansatz
 Fr. je 100 kg
@@ -1078,18 +1087,9 @@ brutto
 2.—
 ––.10
 
-zur Herstellung, durch
-Extrusion, von aufgeblähten Paniermehlersatz oder Binde-/
-Füllmaterial der Tarifnummer 1904.1090
-zu Grünschnittzwecken
-
 2.––
 
-zur Herstellung von
-Kaffeesurrogaten
-
-2.—
-
+2.––
 frei
 
 13
@@ -1104,10 +1104,12 @@ Warenbezeichnung
 
 Verwendung
 
-1003.
+1002.
 
-Gerste
+Roggen
 
+zur Herstellung von
+Kaffeesurrogaten
 zur Herstellung von
 Malzextrakten für
 Nahrungsmittel
@@ -1144,6 +1146,7 @@ zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 
+1003.
 1005.
 1007.
 1008.
@@ -1157,6 +1160,7 @@ Futtermittelanfall
 1102.
 1103.
 
+00 38
 00 69
 90 29
 00 29
@@ -1170,6 +1174,7 @@ Futtermittelanfall
 90 51
 90 61
 
+Gerste
 Maiskörner
 Körnersorghum
 Buchweizen
@@ -1188,7 +1193,6 @@ Form von Pellets, von Getreide
 11 19 – – Hartweizengriess
 11 19 – – Hartweizengriess
 11 99 – – andere
-13 90 – – von Mais
 
 14
 
@@ -1198,23 +1202,21 @@ zu technischen
 Zwecken
 zu technischen
 Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
+2.—
 1.85
 —.50
-2. ––
+––.50
 ––.60
 2.50
 frei
 4.––
-6.50
-3.––
+5.––
+1.50
 20.—
 20.—
 20.—
@@ -1222,7 +1224,6 @@ frei
 8.50
 4.50
 40.—
-4.50
 
 631.012
 
@@ -1232,6 +1233,7 @@ Tarifnummer
 
 Warenbezeichnung
 
+13 90 – – von Mais
 13 90 – – von Mais
 – – von anderem Getreide
 19 19 – – – von Roggen, Mengkorn oder
@@ -1259,41 +1261,42 @@ Getreidekeime, ganz, gequetscht, in
 Flocken oder gemahlen
 – Körner, gequetscht oder in Flocken
 12 90 – – von Hafer
-– – von anderem Getreide
-19 29 – – – von Gerste
 
 Verwendung
+
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur Alkoholgewinnung
+oder zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
 
 Zollansatz
 Fr. je 100 kg
 brutto
 
-zur Alkoholgewinnung
-oder zu technischen
-Zwecken
-
 4.50
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zu technischen
-Zwecken
+4.50
 
 40.—
 40.—
@@ -1315,12 +1318,6 @@ zu technischen
 Zwecken
 
 40.—
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-
-10.—
 
 zur menschlichen
 Ernährung ohne
@@ -1342,6 +1339,8 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
+– – von anderem Getreide
+19 29 – – – von Gerste
 19 99 – – – von anderem Getreide
 19 99 – – – Flocken von anderem Getreide
 – Anders bearbeitete Getreidekörner
@@ -1364,9 +1363,9 @@ Mengkorn oder Triticale,
 geschält oder gerollt
 29 22 – – – von Hirse
 29 22 – – – von Hirse
+29 32 Anders bearbeitete Getreidekörner
+von Gerste
 29 32 – – – von Gerste
-29 32 – – – von Gerste
-29 99 – – – von anderem Getreide
 
 16
 
@@ -1376,6 +1375,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1402,6 +1404,7 @@ Cornflakes
 
 10.—
 
+10.—
 10.—
 
 7.20
@@ -1434,15 +1437,11 @@ Futtermittelanfall
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
 
 40.—
 1.—
 10.—
-8.40
-10.—
+7.80
 10.—
 
 631.012
@@ -1453,46 +1452,13 @@ Tarifnummer
 
 Warenbezeichnung
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+
+10.—
+
 29 99 – – – von anderem Getreide
-30 89 – Weizenkeime, ganz, gequetscht,
-in Flocken oder gemahlen
-30 89 – Weizenkeime
-30 89 – Getreidekeime, ganz, gequetscht,
-in Flocken oder gemahlen
-1107.
-Malz, auch geröstet
-– nicht geröstet
-10 12 – – nicht zerkleinert
-10 93 – – anderes
-– geröstet
-20 12 – – nicht zerkleinert
-20 93 – – anderes
-1107.
-1107.
-1107.
-1108.
-
-10 12
-20 12
-10 12
-20 12
-
-Malz, nicht geröstet
-Malz, geröstet
-Malz, auch geröstet
-
-Stärke
-11 90 – Weizenstärke
-11 90 – Weizenstärke
-12 90 – Maisstärke
-12 90 – Maisstärke
-13 90 – Kartoffelstärke
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 zu technischen
 Zwecken
@@ -1515,6 +1481,50 @@ Ernährung ohne
 Futtermittelanfall
 
 1.50
+
+30 89 – Weizenkeime
+30 89 – Getreidekeime, ganz, gequetscht,
+in Flocken oder gemahlen
+1107.
+Malz, auch geröstet
+– nicht geröstet
+10 12 – – nicht zerkleinert
+10 93 – – anderes
+– geröstet
+20 12 – – nicht zerkleinert
+20 93 – – anderes
+
+1107.
+1107.
+1108.
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+29 99 – – – von anderem Getreide
+
+30 89 – Weizenkeime, ganz, gequetscht,
+in Flocken oder gemahlen
+
+1107.
+
+Verwendung
+
+10 12
+20 12
+10 12
+20 12
+
+Malz, nicht geröstet
+Malz, geröstet
+Malz, auch geröstet
+
+Stärke
+11 90 – Weizenstärke
+11 90 – Weizenstärke
+12 90 – Maisstärke
+12 90 – Maisstärke
 
 zur menschlichen
 Ernährung ohne
@@ -1539,8 +1549,6 @@ zur Herstellung von
 Dextrin und Glukose
 zu anderen technischen
 Zwecken
-zu technischen
-Zwecken
 
 26.13
 28.80
@@ -1558,7 +1566,6 @@ frei
 1.70
 1.—
 1.50
-1.—
 
 17
 
@@ -1570,6 +1577,7 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
+13 90 – Kartoffelstärke
 14 90 – Maniokstärke
 19 99 – andere Stärken
 1201.
@@ -1595,6 +1603,8 @@ zu technischen
 Zwecken
 zu technischen
 Zwecken
+zu technischen
+Zwecken
 zur Ölgewinnung und
 industriellen Herstellung von Produkten der
 Tarifnummer 2103.9000
@@ -1606,6 +1616,7 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+1.—
 1.—
 1.—
 —.10
