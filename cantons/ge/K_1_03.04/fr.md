@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé et ses services"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/178781/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/178782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -546,11 +546,13 @@ Entrée en vigueur
 14.11.2006
 17.11.2006
 13.03.2009
+27.08.2009
 18.05.2010
 
 14.11.2006
 27.01.2007
 01.07.2009
+01.01.2011
 18.05.2010
 
 Modifications :
@@ -576,7 +578,8 @@ a. : 13
 13. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
 14. n. : 34A; n.t. : 34
 15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1
-16. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
+16. n.t. : 34/4
+17. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
 
 RSG
 
