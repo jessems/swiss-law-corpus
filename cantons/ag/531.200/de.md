@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.200"
 title: "Gesetz über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2010-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/447/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.200/versions/1419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1260"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeigesetz, PolG)
 
-Vom 06.12.2005 (Stand 01.03.2010)
+Vom 06.12.2005 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -40,6 +40,8 @@ beschliesst:
 <sup>2</sup> Die Kantonspolizei nimmt die Führungsfunktion bei der allgemeinen Polizeitätigkeit im Kanton wahr. Sie kann zur Sicherstellung der Koordination und der einheitlichen Praxis der Polizeitätigkeit Weisungen erlassen.
 
 <sup>3</sup> Bei gemeinsamen Einsätzen von Kantonspolizei und Polizeikräften der Gemeinden liegen Verantwortung und Befehlsgewalt bei der Kantonspolizei.
+
+<sup>4</sup> Der Regierungsrat kann für die Kantonspolizei Schwerpunkte der Kriminalitätsbekämpfung festlegen. \*
 
 ###### § 3 Aufgaben der Kantonspolizei
 
@@ -317,20 +319,20 @@ beschliesst:
 
 <sup>3</sup> Die Wegweisung und Fernhaltung bei häuslicher Gewalt wird schriftlich eröffnet und dauert bis zu einem richterlichen Entscheid über eine Schutzmassnahme, längstens aber 20 Tage.
 
-###### § 35 Observation
+###### § 35 Observation und verdeckte Ermittlung \*
 
 <sup>1</sup> Die Polizei kann an öffentlichen oder allgemein zugänglichen Orten Personen beobachten und diese sowie deren Äusserungen aufzeichnen, wenn
 
 - a) dies zur Verhinderung oder Aufdeckung von Straftaten dient und
 - b) andere Massnahmen weniger Erfolg versprechen oder erschwert wären.
 
-<sup>2</sup> Hat die Observation insgesamt 10 Tage gedauert, ist die zuständige Untersuchungsbehörde zu informieren. Die Fortsetzung der Massnahme bedarf der Bewilligung der Präsidentin oder des Präsidenten der Beschwerdekammer in Strafsachen des Obergerichts.
+<sup>2</sup> Hat die Observation insgesamt 10 Tage gedauert, ist die Oberstaatsanwaltschaft zu informieren. Die Fortsetzung der Massnahme bedarf der Bewilligung des Zwangsmassnahmengerichts. \*
 
 <sup>3</sup> Die von der Observation direkt betroffenen Personen werden nach Abschluss über die Massnahme informiert, wenn der Erfolg der Massnahme dadurch nicht gefährdet wird.
 
 <sup>4</sup> Gegen die durchgeführte Observation kann beim Obergericht Beschwerde geführt werden.
 
-<sup>5</sup> Für den Einsatz verdeckter Ermittlungspersonen gelten die Bestimmungen des Bundesgesetzes über die verdeckte Ermittlung (BVE) vom 20. Juni 2003[^5]. Die verdeckte Ermittlung wird durch die Kommandantin oder den Kommandanten der Kantonspolizei angeordnet. Genehmigungsbehörde im Sinne von Art. 8 Abs. 1 lit. b des Bundesgesetzes ist die Präsidentin oder der Präsident der Beschwerdekammer in Strafsachen des Obergerichts.
+<sup>5</sup> Die Polizeikommandantin oder der Polizeikommandant kann zur polizeilichen Gefahrenabwehr vor Eröffnung eines Strafverfahrens den Einsatz verdeckter Ermittlungspersonen anordnen, sie mit einer Legende ausstatten und ihnen Anonymität zusichern. Die Oberstaatsanwaltschaft ist über die Anordnung der verdeckten Ermittlung zu informieren. Im Übrigen gelten Art. 286–298 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^5]) sinngemäss. Der Regierungsrat kann für die verdeckten Ermittlungspersonen besondere Dienstvorschriften durch Verordnung festlegen. \*
 
 ###### § 36 Überwachung bei öffentlichen Veranstaltungen
 
@@ -649,14 +651,22 @@ Schmid
 | 30.06.2009 | 01.01.2010 | § 3 Abs. 1, lit. k) | geändert | 2009 S. 314 |
 | 30.06.2009 | 01.01.2010 | § 48 | Titel geändert | 2009 S. 314 |
 | 30.06.2009 | 01.01.2010 | § 48<sup>bis</sup> | eingefügt | 2009 S. 314 |
+| 16.03.2010 | 01.01.2011 | § 2 Abs. 4 | eingefügt | 2010/5-03 |
+| 16.03.2010 | 01.01.2011 | § 35 | Titel geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2011 | § 35 Abs. 2 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2011 | § 35 Abs. 5 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2005 | 01.01.2007 | Erstfassung | 2006 S. 77 |
+| § 2 Abs. 4 | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
 | § 3 Abs. 1, lit. k) | 30.06.2009 | 01.01.2010 | geändert | 2009 S. 314 |
 | § 24 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
+| § 35 | 16.03.2010 | 01.01.2011 | Titel geändert | 2010/5-03 |
+| § 35 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
+| § 35 Abs. 5 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 48 | 30.06.2009 | 01.01.2010 | Titel geändert | 2009 S. 314 |
 | § 48 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
 | § 48<sup>bis</sup> | 30.06.2009 | 01.01.2010 | eingefügt | 2009 S. 314 |
@@ -669,7 +679,7 @@ Schmid
 [^2]: SR 120
 [^3]: SAR 165.100
 [^4]: SAR 271.200
-[^5]: SR 312.8
+[^5]: SR 312.0
 [^6]: AGS Bd. 4 S. 260; Bd. 8 S. 196; 2000 S. 242
 [^7]: AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349; 2000 S. 245; 2002 S. 344, 379, 384, 400; 2003 S. 300; 2004 S. 128; 2005 S. 690 (SAR 171.100)
 [^8]: AGS. Bd. 4 S. 642; Bd. 9 S. 489; Bd. 10 S. 722; Bd. 12 S. 290, 398; 1996 S. 98; 1997 S. 361; 2002 S. 355, 388; 2005 S. 174, 566 (SAR 251.100)
