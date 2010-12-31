@@ -1,68 +1,66 @@
 ---
 jurisdiction: "ZH"
 number: "810.11"
-title: "Verordnung über die Entschädigung der Bezirksärzte"
+title: "Verordnung über die Entschädigung der Bezirksärztinnen und Bezirksärzte"
 lang: "de"
-version: "2005-01-01"
-source: "https://zh.odat.ch/cc/810.11-047.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/810.11-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22370"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Entschädigung der Bezirksärzte
+Verordnung über die Entschädigung der Bezirksärztinnen und Bezirksärzte (VEB)[^1]
 
-(vom 12. Dezember 1963)[^1]
+(vom 12. Dezember 1963)[^2]
 
-###### § 1 Arten der Entschädigungen
+###### § 1[^1] Arten der Entschädigung
 
-Die Bezirksärzte und ihre Stellvertreter beziehen jährliche Wartegelder sowie Entschädigungen für die einzelnen Verrichtungen.[^2]
+<sup>1</sup> Die Bezirksärztinnen und Bezirksärzte und ihre Stellvertretungen beziehen jährlich Wartegelder sowie Entschädigungen für die einzelnen Verrichtungen.
 
-Ihre ausserordentlichen Adjunkte werden lediglich für die einzelnen Verrichtungen entschädigt.
+<sup>2</sup> Die für besondere Aufgaben im ganzen Kanton eingesetzten ausserordentlichen Bezirksärztinnen und Bezirksärzte werden lediglich für die einzelnen Verrichtungen entschädigt.
 
-Den vom Bezirksarzt Zürich zugezogenen ausserordentlichen Stellvertretern für den polizeiärztlichen Dienst werden Fr. 400 je Dienstwoche ausgerichtet. Für die einzelnen Verrichtungen werden sie ausschliesslich nach der Verordnung über die Gebühren und Kostenansätze der Strafverfolgungsbehörden[^3] entschädigt.[^4]
+<sup>3</sup> Den von der Bezirksärztin oder vom Bezirksarzt Zürich zugezogenen ausserordentlichen Stellvertretungen für den polizeiärztlichen Dienst werden Fr. 400 je Dienstwoche ausgerichtet. Für die einzelnen Verrichtungen werden sie ausschliesslich nach der Verordnung über die Gebühren und Kostenansätze der Strafverfolgungsbehörden[^3] entschädigt.
 
 ###### § 2 Wartegeld
 
-Das jährliche Wartegeld der Bezirksärzte beträgt Fr. 8000, dasjenige ihrer Stellvertreter Fr. 5500.[^5]
+<sup>1</sup> Das jährliche Wartegeld der Bezirksärzte beträgt Fr. 8000, dasjenige ihrer Stellvertreter Fr. 5500.[^4]
 
-Im Wartegeld ist die Entschädigung für geringfügige Bemühungen, wie Auskünfte und dergleichen, inbegriffen.
+<sup>2</sup> Im Wartegeld ist die Entschädigung für geringfügige Bemühungen, wie Auskünfte und dergleichen, inbegriffen.
 
-###### § 3[^6] Entschädigungen für einzelne Verrichtungen
+###### § 3[^5] Entschädigungen für einzelne Verrichtungen
 
-Für die einzelnen Verrichtungen bemisst sich die Entschädigung nach dem Tarmed und dem SUVA-Taxpunktwert.
+<sup>1</sup> Für die einzelnen Verrichtungen bemisst sich die Entschädigung nach dem Tarmed und dem SUVA-Taxpunktwert.
 
-###### § 4 Zahlungspflicht
+<sup>2</sup> Handelt die Bezirksärztin oder der Bezirksarzt auf Verlangen von Behörden oder Privaten, stellt sie oder er ihnen Rechnung.[^6]
 
-Die Entschädigungen sind zu entrichten:
+<sup>3</sup> In den übrigen Fällen legt der Kantonsärztliche Dienst die Höhe der Entschädigung fest.[^6]
 
-- 1. [^2] für bezirksärztliche Verrichtungen auf Verlangen von Behörden und Privaten, von diesen Auftraggebern;
-- 2. für die Kontrolle der Aufnahmen von Patienten in den Krankenhäusern für psychisch Kranke von diesen Krankenhäusern;
-- 3. in den übrigen Fällen von der Direktion des Gesundheitswesens zu Lasten des Staates.
+###### § 4[^7]
 
-###### § 5 Kurse und Tagungen
+###### § 5[^1] Kurse und Tagungen
 
-Für die Teilnahme an amtsärztlichen Fortbildungskursen und Tagungen kann die Direktion des Gesundheitswesens ein Taggeld bis zu Fr. 270 für den halben und Fr. 400 für den ganzen Tag ausrichten. Sie kann auch die Kurs- und Tagungskosten vergüten.[^7]
+<sup>1</sup> Für die Teilnahme an amtsärztlichen Fortbildungskursen und Tagungen kann der Kantonsärztliche Dienst ein Taggeld bis zu Fr. 270 für den halben und Fr. 400 für den ganzen Tag ausrichten. Er kann auch die Kurs- und Tagungskosten vergüten.
 
-Ausserdem werden den Teilnehmern die Fahrkosten nach den für die oberen kantonalen Beamten geltenden Bestimmungen ersetzt.
+<sup>2</sup> Ausserdem werden den Teilnehmerinnen und Teilnehmern die Fahrkosten nach den für die oberen kantonalen Angestellten geltenden Bestimmungen ersetzt.
 
-###### § 6[^6] Vollamtliche Bezirksärzte und Adjunkte
+###### § 6[^5] Vollamtliche Bezirksärzte und Adjunkte
 
 Angestellte des Kantons mit einem vollen Pensum, die auch bezirksärztliche Aufgaben erfüllen, beziehen lediglich Entschädigungen gemäss § 3. Die Bestimmungen des kantonalen Personalrechts bleiben vorbehalten.
 
-###### § 7 Rechtsmittel
+###### § 7[^1] Rekurs
 
-Rekurse gegen die Festsetzung der Entschädigungen sind innert 30 Tagen[^8] an die Direktion des Gesundheitswesens zu richten. Diese ist befugt, übersetzte Entschädigungen zu ermässigen.
+Gegen die Festsetzung der Entschädigungen kann Rekurs nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^8] bei der Gesundheitsdirektion erhoben werden.
 
 ###### § 8 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1964 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über die Entschädigung der Bezirksärzte vom 8. Oktober 1959 aufgehoben.
 
-[^1]: OS 41, 623 und GS VI, 21. Vom Regierungsrat erlassen.
-[^2]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 348). In Kraft seit 1. April 1991.
-[^3]: 323.1.
-[^4]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 476). In Kraft seit 1. Januar 2005.
-[^5]: Fassung gemäss RRB vom 14. Juni 2000 (OS 56, 137). In Kraft seit 1. Januar 2000.
-[^6]: Fassung gemäss RRB vom 4. Juni 2003 (OS 58, 122). In Kraft seit 1. Juli 2003.
-[^7]: Fassung gemäss RRB vom 13. Januar 1988 (OS 50, 294). In Kraft seit 1. April 1988.
-[^8]: Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
+[^1]: Fassung gemäss RRB vom 6. Oktober 2010 (OS 65, 744; ABl 2010, 2181). In Kraft seit 1. Januar 2011.
+[^2]: OS 41, 623 und GS VI, 21. Vom Regierungsrat erlassen.
+[^3]: LS 323.1.
+[^4]: Fassung gemäss RRB vom 14. Juni 2000 (OS 56, 137). In Kraft seit 1. Januar 2000.
+[^5]: Fassung gemäss RRB vom 4. Juni 2003 (OS 58, 122). In Kraft seit 1. Juli 2003.
+[^6]: Eingefügt durch RRB vom 6. Oktober 2010 (OS 65, 744; ABl 2010, 2181). In Kraft seit 1. Januar 2011.
+[^7]: Aufgehoben durch RRB vom 6. Oktober 2010 (OS 65, 744; ABl 2010, 2181). In Kraft seit 1. Januar 2011.
+[^8]: LS 175.2.
