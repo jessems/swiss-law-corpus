@@ -3,140 +3,29 @@ jurisdiction: "LU"
 number: "314"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/54664/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10278"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-314
-
-Titel
-
-Verordnung über die Ordnungsbussen
-
-Abkürzung
-Datum
-
-22. Dezember 1972
-
-Inkrafttreten
-
-1. Januar 1973
-
-Fundstelle
-
-V XVIII 550
-
-Änderungen
-
-Tabelle (42KB)
-
-Rechtstext
-
-HTML
-
-PDF (96KB)
-
-Anhang (47KB)
-
-Tabelle der Änderungen der Verordnung über die Ordnungsbussen vom 22. Dezember 1972
-(V XVIII 550)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-17. 12. 85
-
-—
-
-G 1985 186
-
-2.
-
-Änderung
-
-6. 4. 04
-
-—
-
-G 2004 290
-
-3.
-
-Änderung
-
-17. 3. 09
-
-—
-
-G 2009 77
-
-4.
-
-Änderung
-
-10. 11. 09
-
-—
-
-G 2009 369
-
-§5
-geändert
-Die Randtitel (Marginalien)
-werden zu Sachüberschriften
-§5
-aufgehoben
-Erlasstitel, Ingress,
-geändert
-§§ 1, 3, 6
-Erlasstitel, Ingress, §§ 1–3 geändert
-§ 5, Anhang
-eingefügt
-§§ 1, 2, 6–8
-geändert
-
-SRL Nr. 314
+Nr. 314
 Verordnung
 über die Ordnungsbussen
-vom 22. Dezember 1972*
+vom 22. Dezember 1972* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 4 des Ordnungsbussengesetzes vom 24. Juni 19701 und auf § 5 des
-Übertretungsstrafgesetzes vom 14. September 19762,3
+gestützt auf Artikel 4 des Ordnungsbussengesetzes vom 24. Juni 1970 1 und auf § 5 des
+Übertretungsstrafgesetzes vom 14. September 19762, 3
 beschliesst:
 
 § 14
 
 Zuständige Polizeiorgane
-
-1
-
 Die Ordnungsbussen im Strassenverkehr gemäss Ordnungsbussengesetz vom 24. Juni
 19705 sind durch uniformierte Polizeiorgane der Luzerner Polizei zu erheben.
+1
+
 2
 
 Ordnungsbussen für Übertretungen im ruhenden Verkehr können die auf dem Land stationierten Organe der Luzerner Polizei auch dann erheben, wenn sie nicht uniformiert
@@ -171,7 +60,6 @@ Nr. 314
 § 26
 
 Busseninkasso
-
 Die durch die Organe der Luzerner Polizei erhobenen Ordnungsbussen fallen in die
 Staatskasse. Das Polizeikommando erlässt Weisungen für eine einwandfreie Kontrolle
 des Inkassos und der Abrechnung.
@@ -179,38 +67,34 @@ des Inkassos und der Abrechnung.
 § 37
 
 Ordentliches Strafverfahren
-
-1
-
 Anerkennt der Beschuldigte die strafbare Handlung nicht oder versäumt er die Zahlung
 während der 30-tägigen Bedenkfrist, ist unverzüglich das ordentliche Strafverfahren
 einzuleiten. Alle im ordentlichen Strafverfahren ausgefällten Bussen und Kosten fallen
 dem Staat zu, auch wenn der Richter auf eine Ordnungsbusse erkennt.
+1
+
 2
-
 Alle im Anhang 1 zur eidgenössischen Ordnungsbussenverordnung vom 4. März 19968
-und im Anhang zu dieser Verordnung nicht erwähnten Übertretungen sind dem
-Amtsstatthalteramt anzuzeigen und im ordentlichen Strafverfahren zu erledigen. Vorbehalten bleibt die den Gemeinden in besonderen Fällen eingeräumte Bussenkompetenz.9
+und im Anhang zu dieser Verordnung nicht erwähnten Übertretungen sind der Staatsanwaltschaft anzuzeigen und im ordentlichen Strafverfahren zu erledigen. Vorbehalten
+bleibt die den Gemeinden in besonderen Fällen eingeräumte Bussenkompetenz. 9
 
-§4
+§ 410
 
 Täter ohne Wohnsitz in der Schweiz
-
 Gegen Täter, die ihren Wohnsitz nicht in der Schweiz haben, ist das ordentliche Strafverfahren einzuleiten, falls sie die Ordnungsbusse nicht sofort bezahlen. In diesem Fall
-haben sie den Betrag für Busse und Kosten gemäss Vereinbarung mit dem zuständigen
-Amtsstatthalter zu hinterlegen oder eine angemessene Sicherheit zu leisten, die dem
-Amtsstatthalteramt zu überweisen ist.
+haben sie den Betrag für Busse und Kosten gemäss Anweisung der Staatsanwaltschaft
+zu hinterlegen oder eine angemessene Sicherheit zu leisten, die der Staatsanwaltschaft
+zu überweisen ist.
 
-§ 510
+§ 511
 
 Verfahren
 Das Ordnungsbussenverfahren richtet sich im Übrigen nach dem Ordnungsbussengesetz.
 
-§ 611
+§ 612
 1
 
 Formulare
-
 Formulare müssen den bundesrechtlichen Vorgaben entsprechen.
 
 2
@@ -224,39 +108,40 @@ Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 201
 Fassung gemäss Änderung vom 6. April 2004, in Kraft seit dem 1. Mai 2004 (G 2004 290).
 SR 741.031
 9
-Fassung gemäss Änderung vom 17. März 2009, in Kraft seit dem 1. Mai 2009 (G 2009 77).
+Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 10
-Eingefügt durch Änderung vom 17. März 2009, in Kraft seit dem 1. Mai 2009 (G 2009 77).
+Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 11
+Eingefügt durch Änderung vom 17. März 2009, in Kraft seit dem 1. Mai 2009 (G 2009 77).
+12
 Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 7
 8
 
 Nr. 314
 
-§ 712
-
 3
-Statistik
 
+§ 713
+
+Statistik
 Von der Luzerner Polizei ist eine Statistik zu führen, aus der jederzeit die Anzahl der erhobenen Ordnungsbussen für die einzelnen Übertretungstatbestände festgestellt werden
 kann.
 
 §8
 
 Aufsicht
+Das Justiz- und Sicherheitsdepartement 14 beaufsichtigt die Handhabung des Ordnungsbussenverfahrens auf dem ganzen Kantonsgebiet.
 
 1
 
-Das Justiz- und Sicherheitsdepartement13 beaufsichtigt die Handhabung des Ordnungsbussenverfahrens auf dem ganzen Kantonsgebiet.
 2
 
-Die Weisungen der Luzerner Polizei über die Durchführung des Ordnungsbussenverfahrens und des Busseninkassos sind dem Justiz- und Sicherheitsdepartement zur Genehmigung zu unterbreiten.14
+Die Weisungen der Luzerner Polizei über die Durchführung des Ordnungsbussenverfahrens und des Busseninkassos sind dem Justiz- und Sicherheitsdepartement zur Genehmigung zu unterbreiten. 15
 
 §9
 
 Inkraftsetzung
-
 Diese Verordnung tritt auf den 1. Januar 1973 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 22. Dezember 1972
@@ -264,16 +149,20 @@ Im Namen des Regierungsrates
 Der Schultheiss: Wili
 Der Staatsschreiber: Krieger
 
-12
+13
 
 Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 Departementsbezeichnung gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in
 Kraft seit dem 1. Juli 2003 (G 2003 89).
-14
+15
 Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-13
+14
 
-Anhang1
+4
+
+Nr. 314
+Anhang16
+
 Ordnungsbussenliste (§ 8 Übertretungsstrafgesetz)
 Wegwerfen, Ablagern oder Zurücklassen von Abfällen ausserhalb von Abfallanlagen
 oder Sammelstellen:
@@ -285,7 +174,7 @@ e.
 f.
 g.
 
-1
+16
 
 einzelne Kleinabfälle wie Dosen, Flaschen, Verpackungen, Zigarettenstummel, Kaugummi, Essensreste
 Hundekot, Inhalt eines Aschenbechers
