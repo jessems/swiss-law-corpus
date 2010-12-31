@@ -3,24 +3,24 @@ jurisdiction: "AI"
 number: "721.000"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/5235/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1408"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 721.000
 
 Wasserbaugesetz (WBauG)
-vom 29. April 2001 1
+vom 29. April 20011
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 in Vollziehung des Bundesgesetzes über den Wasserbau vom 21. Juni 1991 und
 der dazugehörenden Verordnung vom 2. November 1994 sowie gestützt auf Art. 20
-Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, 2
+Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
 beschliesst:
 
 I. Allgemeine Bestimmungen
@@ -42,7 +42,7 @@ Sachwerten vor schädlichen Auswirkungen des Wassers, insbesondere vor Überschw
 Der Hochwasserschutz erfolgt in erster Linie durch einen sachgerechten Unterhalt
 der Gewässer und durch raumplanerische Massnahmen. Sind bauliche Schutzmassnahmen in oder an Gewässern erforderlich, sind diese unter Wahrung oder
 Wiederherstellung möglichst naturnaher Verhältnisse vorzunehmen.
-Art. 2 3
+Art. 23
 1
 
 Dieses Gesetz gilt für alle öffentlichen, oberirdischen Gewässer.
@@ -58,13 +58,13 @@ fliessenden oder stehenden Gewässer, auch wenn sie eingedolt sind und wenn sie
 gemäss Gewässerschutzgesetzgebung nicht als Meteorwasserkanäle bezeichnet
 sind.
 
-1 Mit Revisionen vom 25. April 2004 und 24. April 2005.
+1 Mit Revisionen vom 25. April 2004, 24. April 2005 und 26. April 2009.
 2 Titel und Ingress abgeändert durch LdsgB vom 25. April 2004.
 3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 721.000
 
@@ -83,7 +83,7 @@ Art. 4
 
 Duldungspflicht
 
-Die Grundeigentümer * haben das Befahren, Betreten und vorübergehende Benützen ihrer Liegenschaften durch die Wasserbauorgane und deren Beauftragte sowie
+Die Grundeigentümer* haben das Befahren, Betreten und vorübergehende Benützen ihrer Liegenschaften durch die Wasserbauorgane und deren Beauftragte sowie
 durch die Wasserwehr jederzeit zu gestatten, soweit es für die Erfüllung der öffentlichen Aufgaben nötig ist.
 II. Planerischer Hochwasserschutz
 
@@ -115,7 +115,7 @@ Es erstellt Karten über die Naturgefahren gemäss Wasserbau- und Waldgesetzgebu
 Bei der Erstellung und Nachführung von Gefahrenkataster und -karten arbeitet das
 Departement bezüglich der in der Waldgesetzgebung geregelten Naturgefahren mit
 dem Land- und Forstwirtschaftsdepartement zusammen.
-Art. 7 1
+Art. 71
 Berücksichtigung
 von Gefahrengebieten
 
@@ -131,7 +131,7 @@ angepasst sein.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 721.000
@@ -150,7 +150,7 @@ Baubewilligungen in Gefahrengebieten
 2
 
 Das Departement kann Richtlinien für das Bauen in Gefahrengebieten erlassen.
-Art. 9 1
+Art. 91
 
 1
 
@@ -196,7 +196,7 @@ für den Geschieberückhalt.
 
 b) Gewässerbau
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 721.000
 
@@ -245,7 +245,7 @@ Hilfsmassnahmen
 
 Bei drohenden Naturereignissen kann die Standeskommission die notwendigen
 vorsorglichen Massnahmen wie Evakuationen und provisorische Schutzbauten anordnen. Nach eingetretenen Naturereignissen kann sie die erforderlichen Hilfsmassnahmen, Aufräumarbeiten und dergleichen einleiten.
-Art. 15 1
+Art. 151
 
 Gewässerbauprojekt
 a) Zuständigkeit
@@ -261,7 +261,7 @@ Gewässerbauprojekten auch von den Baupflichtigen gemäss Art. 12 dieses Gesetze
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 5
 
 721.000
@@ -273,7 +273,7 @@ der Auflage schriftlich zu benachrichtigen.
 
 b) Auflage
 
-Art. 17 1
+Art. 171
 Zur Ergreifung eines Rechtsmittels ist, in Ergänzung zu Art. 37 VerwVG, jede im
 Kanton wohnhafte natürliche Person berechtigt.
 
@@ -281,7 +281,7 @@ c) Popularbeschwerde
 
 IV. Kostentragung
 
-Art. 18 2
+Art. 182
 1
 
 Die Kosten für Gewässerbau und -unterhalt sowie für die Durchführung eines allfälligen Perimeterverfahrens nach Art. 22 dieses Gesetzes sind von den Unterhaltsund Baupflichtigen zu tragen.
@@ -313,7 +313,7 @@ Bei Hochwasserkatastrophen kann die Standeskommission ausserordentliche Beiträg
 
 c) Ausserordentliche Beiträge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 721.000
 
@@ -368,7 +368,7 @@ durch das Departement.
 2
 
 Bewilligungen aufgrund anderer Rechtserlasse bleiben vorbehalten.
-Art. 27 1
+Art. 271
 
 b) Materialbezug
 
@@ -380,7 +380,7 @@ der Entnahmemenge eine angemessene Gebühr erhoben werden kann.
 
 1 Abgeändert durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
 721.000
@@ -421,34 +421,35 @@ Grundeigentümern ein gesetzliches Pfandrecht zu, das allen anderen eingetragene
 
 Grundpfandrecht
 
-Art. 31 1
+Art. 311
 1
 
 Widerhandlungen gegen Vorschriften der kantonalen Wasserbaugesetzgebung und
-der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach den Bestimmungen der kantonalen Strafprozessordnung.
-
-Strafbestimmungen
-
+der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung.
 2
 
 Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für diese gehandelt haben
 oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer Mithaftung der juristischen Person oder Gesellschaft.
-Art. 32
-1
 
-Wird eine gestützt auf die eidgenössische oder kantonale Wasserbaugesetzgebung
-erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen
 1 Aufgehoben (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
-24. April 2005 (Inkrafttreten: 1. Januar 2007).
+24. April 2005 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1) durch EG StPO vom 26. April
+2009 (Inkrafttreten: 1. Januar 2011).
 
-Ersatzvornahme
+Strafbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2007
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 721.000
 
 8
 
+Art. 32
+Ersatzvornahme
+
+1
+
+Wird eine gestützt auf die eidgenössische oder kantonale Wasserbaugesetzgebung
+erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen
 Massnahmen auf Kosten des Pflichtigen ergreifen oder von einem Dritten durchführen lassen.
 2
 
@@ -461,7 +462,7 @@ Art. 33
 Ausführungsbestimmungen
 
 Der Grosse Rat erlässt die erforderlichen Ausführungsbestimmungen.
-Art. 34 - Art. 37 1
+Art. 34 - Art. 371
 Art. 38
 
 Inkrafttreten
