@@ -3,19 +3,18 @@ jurisdiction: "BL"
 number: "331.16"
 title: "Verordnung zur Quellensteuer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/9896/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/9897/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2744"
 format: "pdf"
 ---
 
-331.16
-
-1
 Erlasstitel
 
 Verordnung
 zur Quellensteuer
+
+1
 
 SGS-Nr.
 
@@ -24,6 +23,9 @@ SGS-Nr.
 GS-Nr.
 
 31.699
+
+Verordnung
+zur Quellensteuer
 
 Erlass-Datum
 
@@ -36,20 +38,18 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2009
+1. Januar 2011
 
-Verordnung
-zur Quellensteuer
+331.16
+
 Vom 6. September 1994
 
 GS 31.699
-
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf die §§ 68a - s des
 Gesetzes vom 7. Februar 1974 1 über die Staats- und Gemeindesteuern (Steuergesetz), beschliesst:2
 Erster Abschnitt: Natürliche Personen mit steuerrechtlichem
-Wohnsitz oder Aufenthalt in der Schweiz
+W ohnsitz oder Aufenthalt in der Schw eiz
 §1
 Steuertarife für Arbeitnehmerinnen und Arbeitnehmer
 Der Steuerabzug an der Quelle richtet sich nach den im Anhang3 wiedergegebenen Tarifen für:
@@ -63,6 +63,7 @@ C+);6
 f. Ehegatten oder in eingetragener Partnerschaft lebende Personen, die beide
 hauptberuflich in der Schweiz erwerbstätig sind, ohne Kirchensteuer (Tarif
 C–);7
+g.8 im Nebenerwerb tätige Steuerpflichtige (Tarif D).
 
 1
 
@@ -73,6 +74,7 @@ C–);7
 5
 6
 7
+8
 
 GS 25.427, SGS 331
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
@@ -81,14 +83,15 @@ Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
-82 - 1.1.2009
+86 - 1.1.2011
+
+2
 
 331.16
 
-2
-g. 8 im Nebenerwerb tätige Steuerpflichtige (Tarif D).
-2
+3
 
 Für den Steuerabzug massgebend sind die Verhältnisse im Zeitpunkt der
 Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
@@ -97,16 +100,21 @@ Für an der Quelle besteuerte Personen, die keiner Landeskirche angehören, ist
 der Tarif «ohne Kirchensteuer» anzuwenden.
 4
 Der Quellensteuertarif basiert auf dem Bruttomonatseinkommen, umgerechnet
-auf ein Jahr.2
+auf ein Jahr.1
 5
 Die Folgen der kalten Progression nach § 20 des Steuergesetzes werden bei
-der Quellensteuer in den Tarifen für die folgende Steuerperiode ausgeglichen.3
+der Quellensteuer in den Tarifen für die folgende Steuerperiode ausgeglichen.2
+
+2
+
+2
+
 §2
 Ersatzeinkünfte
 Der Quellensteuer unterworfen sind nach § 68b Absatz 2 des Steuergesetzes
 alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung.
 Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an
-deren Stelle tretende Kapitalleistungen.4
+deren Stelle tretende Kapitalleistungen.3
 2
 Nach dem entsprechenden Tarif gemäss § 1 Absatz 1 werden an der Quelle
 besteuert:
@@ -122,15 +130,17 @@ Versicherten ausrichtet, unter Vorbehalt von Absatz 3.
 1
 
 3
-
 Zum Satz von 9% der Bruttoleistungen werden Taggelder und übrige Ersatzeinkünfte an der Quelle besteuert, welche der Versicherer nicht nach Massgabe des
-versicherten Verdienstes ausrichtet oder die neben ein allfälliges Erwerbseinkommen treten können.5
+versicherten Verdienstes ausrichtet oder die neben ein allfälliges Erwerbseinkommen treten können.4
+
 §3
 Nachträgliche ordentliche Veranlagung
 1
 Übersteigen die Bruttoeinkünfte in einem Kalenderjahr 120'000 Fr., so werden
 für dieses und die folgenden Jahre bis zum Ende der Quellensteuerpflicht nachträgliche Veranlagungen im ordentlichen Verfahren gemäss § 68h Absatz 2 des
 Steuergesetzes durchgeführt. Die an der Quelle abgezogenen Steuern werden
+zinslos angerechnet. Die ordentliche Veranlagung wird auch beibehalten, wenn
+die vorerwähnte Limite vorübergehend oder dauernd wieder unterschritten wird.5
 1
 2
 3
@@ -140,17 +150,13 @@ Steuergesetzes durchgeführt. Die an der Quelle abgezogenen Steuern werden
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
-Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 Fassung vom 5. November 1996 (GS 32.615), in Kraft seit 1. Januar 1997.
+Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
 331.16
 
-3
-
-zinslos angerechnet. Die ordentliche Veranlagung wird auch beibehalten, wenn
-die vorerwähnte Limite vorübergehend oder dauernd wieder unterschritten wird.1
-2
 Der Arbeitgeber ist verpflichtet, die betreffenden Steuerpflichtigen der kantonalen Steuerverwaltung zu melden.
+
 §4
 Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
 Erhält eine bisher an der Quelle besteuerte Person die Niederlassungsbewilligung, so wird sie ab Beginn des folgenden Monats im ordentlichen Verfahren
@@ -159,13 +165,13 @@ veranlagt.
 Heiratet eine bisher an der Quelle besteuerte Person eine Person mit Schweizer
 Bürgerrecht oder mit Niederlassungsbewilligung, so wird sie ab Beginn des
 folgenden Monats im ordentlichen Verfahren veranlagt. Die gleiche Folge hat die
-Eintragung einer Partnerschaft2 .
+Eintragung einer Partnerschaft1 .
 3
 Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem
 Ehepartner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung löst für
 eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne
 Niederlassungsbewilligung ab Beginn des folgenden Monats wieder die Besteuerung an der Quelle aus. Die gleiche Folge haben die gerichtliche Auflösung sowie
-die tatsächliche oder rechtliche Trennung bei eingetragener Partnerschaft3 .
+die tatsächliche oder rechtliche Trennung bei eingetragener Partnerschaft2 .
 1
 
 §5
@@ -176,66 +182,65 @@ Einrichtung in der Schweiz getragen, so wird er im ordentlichen Verfahren veranl
 §6
 Nebenerwerb
 Der Nebenerwerb wird mit einem Einheitssatz von 9% des Bruttolohnes für die
-Staats- und Gemeindesteuer besteuert.4
+Staats- und Gemeindesteuer besteuert.3
 2
 Der Nebenerwerbstarif (Tarif D) wird angewendet, wenn die wöchentliche
-Arbeitszeit weniger als 15 Stunden pro Woche und das monatliche Bruttoeinkommen weniger als 2000 Fr. betragen.5
+Arbeitszeit weniger als 15 Stunden pro Woche und das monatliche Bruttoeinkommen weniger als 2000 Fr. betragen.4
 3
-Werden Haupt- und Nebenerwerbstätigkeit im gleichen Betrieb ausgeübt, ist der
+W erden Haupt- und Nebenerwerbstätigkeit im gleichen Betrieb ausgeübt, ist der
 Nebenerwerb zusammen mit dem Haupterwerb in der betreffenden Zahltagsperiode zu besteuern.
 
 1
 
+§ 75
+Nachträgliche Berücksichtigung von Abzügen
+W eist die an der Quelle besteuerte Person nach, dass sie Schuldzinsen, Alimente, Einkäufe in die berufliche Vorsorge (2. Säule), Beiträge an die gebundene
+Selbstvorsorge (Säule 3a), W eiterbildungskosten, Kinderdrittbetreuungskosten
+
+1
+
 1
 2
 3
 4
 5
 
-Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 Ergänzung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Ergänzung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
 Fassung vom 5. November 1996 (GS 32.615), in Kraft seit 1. Januar 1997.
 Fassung vom 28. November 2000 (GS 33.1416), in Kraft seit 1. Januar 2001.
+Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
-82 - 1.1.2009
-
-331.16
+86 - 1.1.2011
 
 4
-
-§ 71
-Nachträgliche Berücksichtigung von Abzügen
-1
-Weist die an der Quelle besteuerte Person nach, dass sie Schuldzinsen, Alimente, Einkäufe in die berufliche Vorsorge (2. Säule), Beiträge an die gebundene
-Selbstvorsorge (Säule 3a), Weiterbildungskosten, Kinderdrittbetreuungskosten
-oder durch Krankheit, Unfall oder Invalidität verursachte Aufwendungen bezahlt
-hat, welche nicht bereits im Tarif enthalten sind, erfolgt eine anteilsmässige
-Rückerstattung der abgezogenen Steuer.
-2
-Gesuche um Rückerstattung sind spätestens bis Ende März des auf die Fälligkeit der Steuer folgenden Kalenderjahres an die kantonale Steuerverwaltung,
-Bereich Quellensteuer, zu richten.
 
 331.16
 
 5
-§ 10
 
-Im Ausland wohnhafte Empfängerinnen und Empfänger von
-Renten
-1
-Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die
+331.16
+
+oder durch internationalen Wochenaufenthalt, Krankheit, Unfall oder Invalidität
+verursachte Aufwendungen bezahlt hat, welche nicht bereits im Tarif enthalten
+sind, erfolgt eine anteilsmässige Rückerstattung der abgezogenen Steuer.1
+2
+Gesuche um Rückerstattung sind spätestens bis Ende März des auf die Fälligkeit der Steuer folgenden Kalenderjahres an die kantonale Steuerverwaltung,
+Bereich Quellensteuer, zu richten.
+
 Renten nach § 68o bzw. § 68o bis des Steuergesetzes und § 9 der Quellensteuer.
 Die Steuer beträgt 10,5% der Bruttoeinkünfte.1
 2
-Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem anderen
+W ird die Quellensteuer nicht erhoben, weil die Besteuerung dem anderen
 Vertragsstaat zusteht, so hat sich der Schuldner der steuerbaren Leistung den
-ausländischen Wohnsitz der Empfängerin oder des Empfängers schriftlich
+ausländischen W ohnsitz der Empfängerin oder des Empfängers schriftlich
 bestätigen zu lassen und diesen periodisch zu überprüfen.
-§ 11
 
 Zweiter Abschnitt: Natürliche und juristische Personen ohne
-steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+steuerrechtlichen W ohnsitz oder Aufenthalt in der Schw eiz
+
+§ 11
+
 §8
 
 Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen
@@ -261,6 +266,32 @@ von
 über
 3000 Fr.
 18%
+4
+Als Tageseinkünfte gelten die Einkünfte gemäss § 68l des Steuergesetzes,
+aufgeteilt auf die Auftritts- und Probetage.2
+5
+Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer
+zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
+
+§9
+
+Im Ausland wohnhafte Empfängerinnen und Empfänger von
+privatrechtlichen Vorsorgeleistungen
+Im Ausland wohnhafte Empfängerinnen und Empfänger von Leistungen aus
+schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder
+aus anerkannten Formen der gebundenen Selbstvorsorge sind hierfür steuerpflichtig.
+§ 10
+
+Im Ausland wohnhafte Empfängerinnen und Empfänger von
+Renten
+1
+Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die
+
+1
+2
+
+Fassung vom 30. November 2010 (GS 37.273), in Kraft seit 1. Januar 2011.
+Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger von
 Kapitalleistungen
@@ -284,26 +315,6 @@ stellt und
 b. dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung
 Kenntnis hat.
 
-4
-
-Als Tageseinkünfte gelten die Einkünfte gemäss § 68l des Steuergesetzes,
-aufgeteilt auf die Auftritts- und Probetage.2
-5
-Ist bei Gruppen der Anteil des einzelnen Mitgliedes nicht bekannt oder schwer
-zu ermitteln, wird für die Satzbestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet.
-§9
-
-Im Ausland wohnhafte Empfängerinnen und Empfänger von
-privatrechtlichen Vorsorgeleistungen
-Im Ausland wohnhafte Empfängerinnen und Empfänger von Leistungen aus
-schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder
-aus anerkannten Formen der gebundenen Selbstvorsorge sind hierfür steuerpflichtig.
-1
-2
-
-Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
-Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
-
 § 12
 
 Arbeitnehmerinnen und Arbeiter bei internationalen
@@ -315,6 +326,7 @@ bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem
 Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, sind hierfür quellensteuerpflichtig.4
 2
 Besitzen diese Arbeitnehmerinnen und Arbeiternehmer eine 120-Tage-Bewilligung, so sind sie für die in diesem Zeitraum erhaltenen Vergütungen quellensteuerpflichtig.
+
 1
 2
 3
@@ -325,16 +337,17 @@ Fassung vom 18. Dezember 2001 (GS 34.358), in Kraft seit 1. Januar 2002.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 
-82 - 1.1.2009
-
-331.16
+86 - 1.1.2011
 
 6
-Dritter Abschnitt: Gemeinsam e Bestimmungen
 
 331.16
 
+Dritter Abschnitt: Gemeinsam e Bestimmungen
+
 7
+
+331.16
 
 § 161
 Fälligkeit der Steuer
@@ -377,7 +390,7 @@ melden.
 Örtliche Zuständigkeit
 1
 Unter Vorbehalt von Absatz 3 hat der Schuldner der steuerbaren Leistung alle
-Steuerabzüge nach den Tarifen und Weisungen seines Wohnsitz-, Sitz- oder
+Steuerabzüge nach den Tarifen und W eisungen seines Wohnsitz-, Sitz- oder
 Betriebsstättekantons vorzunehmen und diesem gleichen Kanton abzuliefern.
 Steht diesem Kanton die Steuer nicht zu, so leitet er sie an den berechtigten
 Kanton weiter.
@@ -422,4 +435,4 @@ Fassung vom 21. Oktober 2008 (GS 36.790), in Kraft seit 1. Januar 2009.
 GS 31.70
 Der Anhang wird in der Gesetzessammlung nicht publiziert. Er kann auf der kantonalen Steuerverwaltung bezogen werden.
 
-82 - 1.1.2009
+86 - 1.1.2011
