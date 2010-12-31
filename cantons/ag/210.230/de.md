@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.230"
 title: "Einführungsgesetz zum Bundesgesetz über die Revision des zwanzigsten Titels des Obligationenrechts: Die Bürgschaft"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/76/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/77/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über die Revision des
 zwanzigsten Titels des Obligationenrechts: Die Bürgschaft
-Vom 8. März 1944 (Stand 1. Januar 1988)
+Vom 8. März 1944 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf das Bundesgesetz über die Revision des zwanzigsten Titels des
@@ -26,22 +26,17 @@ beschliesst:
 1
 Zur öffentlichen Beurkundung einer Bürgschaft ist zuständig, wer befugt ist, den
 Beruf als Notar oder als urkundsberechtigter Gemeindeschreiber auszuüben.
-§ 2
-Über Begehren im Sinne der Art. 496 Abs. 2 und 501 Abs. 2 des revidierten
-Schweizerischen Obligationenrechts entscheidet der Gerichtspräsident im
-summarischen Verfahren (§§ 289 ff. der Zivilprozessordnung 3)). 4)
-1
+§ 2 3)
 
 1)
 2)
 3)
-4)
+
+...
 
 SR 220
 SR 210
-SAR 221.100
-Fassung gemäss § 447 des Zivilrechtspflegegesetzes (Zivilprozessordnung) (ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 394).
+Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-7)
 
 AGS Bd. 3 S. 287
 
