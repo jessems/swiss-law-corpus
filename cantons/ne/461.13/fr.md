@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.13"
 title: "Règlement d'exécution de l'ordonnance fédérale sur la qualité écologique (OQE)"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/54633/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10271"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de l'ordonnance fédérale sur la qualité écologique (OQE)
 
 Etat au
 er
-1 mars 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981);
@@ -520,9 +520,9 @@ sur la promotion de l’agriculture.
 
 Recours
 
-Art. 36 Les décisions du Département de la gestion du territoire peuvent faire
-l’objet d’un recours auprès du Tribunal administratif, conformément à la loi sur
-la procédure et la juridiction administratives (LPJA), du 27 juin 197931).
+Art. 3631) Les décisions du Département de la gestion du territoire peuvent
+faire l’objet d’un recours auprès du Tribunal cantonal, conformément à la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 197932).
 
 Renvoi aux règles
 ordinaires
@@ -530,7 +530,7 @@ ordinaires
 Art. 37 Sous réserve des dispositions particulières du présent règlement, la
 procédure et les voies de droit sont régies par la LPJA et la loi sur
 l’organisation du Conseil d’Etat et de l’administration cantonale, du 22 mars
-198332).
+198333).
 
 CHAPITRE 8
 Disposition finale
@@ -550,8 +550,11 @@ neuchâteloise.
 30)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-RSN 152.130
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 32)
+RSN 152.130
+33)
 RSN 152.100
 31)
 
