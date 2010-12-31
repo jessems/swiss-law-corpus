@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con allegati e atto finale)"
 lang: "it"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20101201-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° dicembre 2010)
+(Stato 1° gennaio 2011)
 
 La Confederazione Svizzera,
 di seguito denominata « la Svizzera», da un lato, e
@@ -360,6 +360,8 @@ Allegato 8
 
 Allegato 9
 
+Allegato 10
+
 Concessioni della Svizzera
 Concessioni della Comunità
 Concessioni relative ai formaggi
@@ -380,10 +382,9 @@ Concernente l’alimentazione degli animali
 Appendice 1 Disposizioni della Comunità
 Appendice 2 Elenco delle disposizioni legislative di cui all’articolo 9
 Relativo al settore delle sementi
-Appendice 1 Riconoscimento della conformità delle legislazioni
-Riconoscimento reciproco dei certificati
-Appendice 2 Organismi di controllo e di certificazione delle sementi
-Appendice 3 Deroghe comunitarie ammesse dalla Svizzera
+Appendice 1 Legislazioni
+Appendice 2 Autorità di cui all’articolo 2, paragrafo 3
+Appendice 3 Deroghe
 Appendice 4 Elenco dei paesi terzi
 Relativo al commercio dei prodotti vitivinicoli
 Appendice 1 Elenco degli atti di cui all’articolo 4 relativi ai prodotti
@@ -408,12 +409,14 @@ biologico
 Appendice 1 Elenco degli atti di cui all’articolo 3 relativi ai prodotti agricoli
 e derrate alimentari ottenuti con il metodo di produzione biologico
 Appendice 2 Modalità di applicazione
+Relativo al riconoscimento dei controlli di conformità alle norme di commercializzazione per i prodotti ortofrutticoli freschi
+Appendice
+Organismi di controllo svizzeri autorizzati a rilasciare il
+certificato di controllo di cui all’articolo 3 dell’Allegato 10
 
 7
 
 0.916.026.81
-
-Allegato 10
 
 Allegato 11
 
@@ -421,10 +424,6 @@ Allegato 11
 
 Agricoltura
 
-Relativo al riconoscimento dei controlli di conformità alle norme di commercializzazione per i prodotti ortofrutticoli freschi
-Appendice
-Organismi di controllo svizzeri autorizzati a rilasciare il
-certificato di controllo di cui all’articolo 3 dell’Allegato 10
 Relativo alle misure sanitarie e zootecniche applicabili agli scambi di animali
 vivi e di prodotti di origine animale
 Appendice 1 Misura di lotta/notifica delle malattie
@@ -3011,10 +3010,10 @@ Agricoltura
 
 Appendice 125
 
-Vegetali, prodotti vegetali ed altre voci
-A. Vegetali, prodotti vegetali e altre voci, provenienti dal territorio
-delle parti, in relazione ai quali le parti hanno normative simili
-che comportano risultati equivalenti e in relazione ai quali le parti
+Vegetali, Prodotti vegetali ed altri oggetti
+A. Vegetali, prodotti vegetali e altri oggetti, provenienti dal territorio
+delle Parti, in relazione ai quali le Parti hanno normative simili che
+comportano risultati equivalenti e in relazione ai quali le Parti
 riconoscono il passaporto fitosanitario
 1
 
@@ -3024,7 +3023,7 @@ Vegetali e prodotti vegetali
 
 Vegetali destinati all’impianto, escluse le sementi
 Beta vulgaris L.
-Camellia sp.
+Camellia spp.
 Humulus lupulus L.
 Prunus L., eccetto Prunus laurocerasus L. e Prunus lusitanica L.
 Rhododendron spp., eccetto Rhododendron simsii Planch.
@@ -3048,39 +3047,37 @@ Sorbus L.
 1.3
 
 Vegetali di specie stolonifere o tuberose destinati all’impianto
-Solanum L. nebst Hybriden
-
-1.4
-
-Vegetali, esclusi i frutti
-Vitis L.
+Solanum L. e relativi ibridi
 
 25
 
 36
 
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 1 della Dec. n. 1/2008
-del Comitato misto per l’agricoltura del 15 gen. 2008, in vigore dal 1° feb. 2008
-(RU 2008 3981).
+dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l'art. 1 della Dec. n. 1/2010 del
+Comitato misto per l’agricoltura del 13 dic. 2010, in vigore per la Svizzera dal 1° gen.
+2011 (RU 2011 251).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-1.6
+1.4
 
 0.916.026.81
 
-Legno che ha conservato in tutto o in parte la superficie rotonda
-naturale, con o senza corteccia, o ridotto in lamelle, trucioli, segatura,
-avanzi o cascami di legno
-(a) se ottenuto interamente o in parte dal Platanus L., compreso il legno
-che non ha conservato la superficie rotonda naturale
+Vegetali, esclusi i frutti
+Vitis L.
+
+1.5
+
+Legno che ha conservato in tutto o in parte la superficie rotonda naturale, con o senza corteccia, o ridotto in piccole placche, particelle,
+segatura, avanzi o cascami di legno
+(a) ottenuto interamente o parzialmente da Platanus L., compreso il
+legname che non ha conservato la superficie rotonda naturale;
 nonché
 (b) corrispondente a una delle seguenti descrizioni riportate nell’allegato I,
-parte seconda, del regolamento (CEE) n. 2658/8726 del Consiglio del
+parte seconda, del regolamento (CEE) n. 2658/87 del Consiglio del
 23 luglio 1987 relativo alla nomenclatura tariffaria e statistica ed alla
-tariffa doganale comune
-
+tariffa doganale comune26:
 Codice NC
 
 Designazione delle merci
@@ -3095,7 +3092,7 @@ simili
 Legno in piccole placche o in particelle, diverso da quello di
 conifere
 
-ex 4401 30 90
+ex 4401 30 80
 
 Avanzi e cascami di legno (diversi dalla segatura), non agglomerati in forma di ceppi, mattonelle, palline o in forme simili
 
@@ -3113,7 +3110,8 @@ trattato con tinte, creosoto o altri agenti di conservazione
 
 ex 4404 20 00
 
-Pali spaccati in legno diverso da quello di conifere; pioli e picchetti di legno, appuntiti, non segati per il lungo
+Pali spaccati in legno diverso da quello di conifere; pioli e
+picchetti di legno, appuntiti, non segati per il lungo
 
 ex 4407 99
 
@@ -3125,8 +3123,7 @@ o incollato con giunture di testa, di spessore superiore a 6 mm
 
 26
 
-GU L 256 del 7.9.1987, pag. 1. Regolamento modificato da ultimo dal regolamento (CE)
-n. 301/2007 del Consiglio del 19 marzo 2007 (GU L 81 del 22.3.2007, pag. 11).
+GU L 256 del 7.9.1987, pag. 1.
 
 37
 
@@ -3136,9 +3133,9 @@ Agricoltura
 
 2
 
-Vegetali, prodotti vegetali e altre voci provenienti da operatori
+Vegetali, prodotti vegetali e altri oggetti provenienti da operatori
 autorizzati a produrre per la vendita ai professionisti della produzione
-vegetale, esclusi i vegetali, i prodotti vegetali e altre voci preparati e
+vegetale, esclusi i vegetali, i prodotti vegetali e altri oggetti preparati e
 pronti per la vendita al consumatore finale, e per i quali è garantito che
 la produzione è nettamente separata da quella di altri prodotti
 
@@ -3172,7 +3169,6 @@ Prunus laurocerasus L. e Prunus lusitanica L.
 Pseudotsuga Carr.
 Quercus L.
 Rubus L.
-Spinacia L.
 
 38
 
@@ -3180,6 +3176,7 @@ Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
 
+Spinacia L.
 Tanacetum L.
 Tsuga Carr.
 Verbena L.
@@ -3188,7 +3185,7 @@ Gramineae, i bulbi, le radici tuberose, i rizomi e i tuberi.
 2.2
 
 Vegetali destinati all’impianto, escluse le sementi
-Solanaceae, eccetto i vegetali di cui al punto 1.3
+Solanaceae, eccetto i vegetali di cui al nuermo 1.3.
 
 2.3
 
@@ -3207,15 +3204,46 @@ Allium ascalonicum L.
 Allium cepa L.
 Allium schoenoprasum L.
 Helianthus annuus L.
-Lycopersicon lycopersicum (L.) Karsten ex Farw.
+Lycopersicon lycopersicum( L.) Karsten ex Farw.
 Medicago sativa L.
 Phaseolus L.
 
 2.5
 
-Vegetali da impianto
+Vegetali destinati all’impianto
 Allium porrum L.
+Vegetali di Palmae, aventi un fusto del diametro superiore a 5 cm alla base e
+appartenenti ai seguenti generi o specie:
+Areca catechu L.
+Arenga pinnata (Wurmb) Merr.
+Borassus flabellifer L.
+Brahea Mart.
+Butia Becc.
 
+39
+
+0.916.026.81
+
+Agricoltura
+
+Calamus merrillii Becc.
+Caryota maxima Blume ex Mart.
+Caryota cumingii Lodd. ex Mart.
+Chamaerops L.
+Cocos nucifera L.
+Corypha elata Roxb.
+Corypha gebang Mart.
+Elaeis guineensis Jacq.
+Jubaea Kunth.
+Livistona R. Br.
+Metroxylon sagu Rottb.
+Oreodoxa regia Kunth.
+Phoenix L.
+Sabal Adans.
+Syagrus Mart.
+Trachycarpus H. Wendl.
+Trithrinax Mart.
+Washingtonia Raf.
 2.6
 
 Bulbi e rizomi bulbosi destinati all’impianto
@@ -3224,16 +3252,9 @@ Chionodoxa Boiss.
 Crocus flavus Weston cv. Golden Yellow
 Galanthus L.
 Galtonia candicans (Baker) Decne
-Gladiolus Tourn. ex L.: varietà miniaturizzate e relativi ibridi come
-G. callianthus Marais, G. colvillei Sweet, G. nanus hort., G. ramosus hort.
-e G. tubergenii hort.
-
-39
-
-0.916.026.81
-
-Agricoltura
-
+Gladiolus Tourn. ex L.: varietà miniaturizzate e relativi ibridi come G.
+callianthus Marais, G. colvillei Sweet, G. nanus hort., G. ramosus hort. e
+G. tubergenii hort.
 Hyacinthus L.
 Iris L.
 Ismene Herbert (= Hymenocallis Salisb.)
@@ -3241,20 +3262,27 @@ Muscari Mill.
 Narcissus L.
 Ornithogalum L.
 Puschkinia Adams
+
+40
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
+
 Scilla L.
 Tigridia Juss.
 Tulipa L.
 
-B. Vegetali, prodotti vegetali e altre voci, provenienti da territori
-diversi da quelli delle parti, per i quali le disposizioni fitosanitarie
-relative all’importazione delle due parti hanno effetti equivalenti e che
-possono essere scambiati tra le parti con un passaporto fitosanitario se
+B. Vegetali, prodotti vegetali e altri oggetti, provenienti da territori
+diversi da quelli delle Parti, per i quali le disposizioni fitosanitarie
+relative all’importazione delle due Parti hanno effetti equivalenti e che
+possono essere scambiati tra le Parti con un passaporto fitosanitario se
 figurano nella lettera A della presente appendice oppure liberamente se
 non vi figurano
 1
 
-Fatti salvi i vegatali di cui alla lettera C della presente appendice, tutti i
-vegetali destinati all’impianto escluse le sementi
+Fatti salvi i vegatali di cui alla lettera C della presente appendice,
+tutti i vegetali destinati all’impianto escluse le sementi
 
 2
 
@@ -3265,13 +3293,13 @@ Sementi
 Sementi originarie dell’Argentina, dell’Australia, della Bolivia, del Cile,
 della Nuova Zelanda e dell’Uruguay
 Cruciferae
-Gramineae, eccetto quelle di Oryza spp.
+Gramineae eccetto Oryza spp.
 Trifolium spp.
 
 2.2
 
 Sementi, di qualunque origine ad esclusione del territorio di una delle
-parti
+Parti
 Allium ascalonicum L.
 Allium cepa L.
 Allium porrum L.
@@ -3280,75 +3308,75 @@ Capsicum spp.
 Helianthus annuus L.
 Lycopersicon lycopersicum (L.) Karst. ex Farw.
 Medicago sativa L.
-
-40
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-0.916.026.81
-
 Phaseolus L.
 Prunus L.
 Rubus L.
 Zea mays L.
+
+41
+
+0.916.026.81
+
 2.3
 
-Sementi originarie dell’Afghanistan, dell’India, dell’Iran, dell’Iraq, del
-Messico, del Nepal, del Pakistan, del Sudafrica e degli Stati Uniti
+Agricoltura
+
+Sementi originarie dell’Afghanistan, dell’India, dell’Iran, dell’Iraq,
+del Messico, del Nepal, del Pakistan, del Sud Africa e degli Stati Uniti
 Triticum
 Secale
-X Triticosecale.
+X Triticosecale
 
 3
 
 Parti di vegetali, esclusi frutti e sementi
 Acer saccharum Marsh., originario degli USA e del Canada
 Apium graveolens L. (ortaggi a foglia)
-Aster spp., originario di paesi extraeuropei (fiori recisi)
-Camellia sp.
+Aster spp. originario di Paesi extraeuropei (fiori recisi)
+Camellia spp.
 Conifere (Coniferales)
 Dendranthema (DC) Des Moul.
 Dianthus L.
-Eryngium L., originario di paesi extraeuropei (fiori recisi)
+Eryngium L., originario di Paesi extraeuropei (fiori recisi)
 Gypsophila L.
-Hypericum L., originario di paesi extraeuropei (fiori recisi)
-Lisianthus L., originario di paesi extraeuropei (fiori recisi)
+Hypericum L., originario di Paesi extraeuropei (fiori recisi)
+Lisianthus L., originario di Paesi extraeuropei (fiori recisi)
 Ocimum L. (ortaggi a foglia)
 Orchidaceae (fiori recisi)
 Pelargonium L’Hérit. ex Ait.
 Populus L.
-Prunus L., originario di paesi extraeuropei
+Prunus L., originario di Paesi extraeuropei
 Rhododendron spp., ad eccezione del Rhododendron simsii Planch.
-Rosa L., originaria di paesi extraeuropei (fiori recisi)
+Rosa L., originaria di Paesi extraeuropei (fiori recisi)
 Quercus L.
 Solidago L.
-Trachelium L., originario di paesi extraeuropei (fiori recisi)
+Trachelium L., originario di Paesi extraeuropei (fiori recisi)
 Viburnum spp.
-
-41
-
-0.916.026.81
 
 4
 
-Agricoltura
-
 Frutta
-Annona L., originaria di paesi extraeuropei
-Cydonia L., originaria di paesi extraeuropei
-Diospyros L., originario di paesi extraeuropei
-Malus Mill., originario di paesi extraeuropei
-Mangifera L., originaria di paesi extraeuropei
-Momordica L.
-Passiflora L., originaria di paesi extraeuropei
-Prunus L., originario di paesi extraeuropei
-Psidium L., originario di paesi extraeuropei
-Pyrus L., originario di paesi extraeuropei
-Ribes L., originario di paesi extraeuropei
-Solanum melongena L.
-Syzygium Gaertn., originario di paesi extraeuropei
-Vaccinium L., originario di paesi extraeuropei
+Annona L., originaria di Paesi extraeuropei
+Cydonia L., originaria di Paesi extraeuropei
+Diospyros L., originario di Paesi extraeuropei
+Malus Mill., originario di Paesi extraeuropei
 
+42
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
+
+Mangifera L., originaria di Paesi extraeuropei
+Momordica L.
+Passiflora L., originaria di Paesi extraeuropei
+Prunus L., originario di Paesi extraeuropei
+Psidium L., originario di Paesi extraeuropei
+Pyrus L., originario di Paesi extraeuropei
+Ribes L., originario di Paesi extraeuropei
+Solanum melongena L.
+Syzygium Gaertn., originario di Paesi extraeuropei
+Vaccinium L., originario di Paesi extraeuropei
 5
 
 Tuberi non destinati all’impianto
@@ -3356,9 +3384,8 @@ Solanum tuberosum L.
 
 6
 
-Legno che ha conservato in tutto o in parte la superficie rotonda
-naturale, con o senza corteccia, o ridotto in lamelle, truccioli, segatura,
-avanzi o cascami di legno
+Legno che ha conservato in tutto o in parte la superficie rotonda naturale, con o senza corteccia, o ridotto in piccole placche, particelle,
+segatura, avanzi o cascami di legno
 (a) ottenuto interamente o parzialmente da uno dei seguenti ordini, generi o
 specie, ad eccezione del materiale da imballaggio in legno, in forma di
 casse, cassette, gabbie, cilindri ed imballaggi simili, palette di carico
@@ -3367,31 +3394,38 @@ correntemente utilizzati per il trasporto di oggetti di qualsiasi tipo, ad
 eccezione del legno grezzo di spessore uguale o inferiore a 6 mm e del
 legno trasformato mediante colla, calore e pressione, o una combinazione di questi fattori, originario di territori diversi da quelli dell’una o
 dell’altra Parte:
-– Quercus L., compreso il legname che non ha conservato la superficie
-rotonda naturale, originario degli Stati Uniti, escluso il legname conforme alla descrizione di cui alla parte b) del codice NC 4416 00 00 e
-purché dalla documentazione risulti provato che il legname è stato
-trattato o trasformato mediante trattamento termico che ha consentito
-di raggiungere una temperatura minima di 176 °C per 20 minuti;
+– Quercus L., compreso il legname che non ha conservato la superficie rotonda naturale, originario degli Stati Uniti, escluso il
+legname conforme alla descrizione di cui alla parte b) del codice
+NC 4416 00 00 e purché dalla documentazione risulti provato che il
+legname è stato trattato o trasformato mediante trattamento termico
+che ha consentito di raggiungere una temperatura minima di 176 °C
+per 20 minuti;
 – Platanus L., compreso il legname che non ha conservato la superficie
 rotonda naturale, originario degli Stati Uniti o dell’Armenia;
+– Populus L., compreso il legname che non ha conservato la superficie
+rotonda naturale, originario di Paesi del continente americano;
+– Acer saccharum Marsh., compreso il legname che non ha conservato
+la superficie rotonda naturale, originario degli Stati Uniti e del
+Canada;
 
-42
-
-Commercio di prodotti agricoli. Acc. con la CE
+43
 
 0.916.026.81
 
-– Populus L., compreso il legname che non ha conservato la superficie
-rotonda naturale, originario di paesi del continente americano;
-– Acer saccharum Marsh., compreso il legname che non ha conservato la superficie rotonda naturale, originario degli Stati Uniti e del
-Canada;
+Agricoltura
+
 – conifere (Coniferales), compreso il legname che non ha conservato la
-superficie rotonda naturale, originario di paesi non europei, del Kazakstan, della Russia e della Turchia;
+superficie rotonda naturale, originario di Paesi non europei,
+Kazakstan, Russia e Turchia;
+– Fraxinus L., Juglans mandshurica Maxim., Ulmus davidiana
+Planch., Ulmus parvifolia Jacq. e Pterocarya rhoifolia Siebold &
+Zucc., compreso il legname che non ha conservato la superficie
+rotonda naturale, originario del Canada, della Cina, del Giappone,
+della Mongolia, della Repubblica di Corea, della Russia, di Taiwan e
+degli USA;
 nonché
-(b) corrispondente a una delle seguenti descrizioni figuranti nell’allegato I,
-parte seconda, del regolamento (CEE) n. 2658/87 del Consiglio del
-23 luglio 1987 relativo alla nomenclatura tariffaria e statistica ed alla
-tariffa doganale comune
+(b) corrispondente a una delle seguenti descrizioni riportate nell’allegato I,
+parte seconda, del regolamento (CEE) n. 2658/87 del Consiglio:
 Codice NC
 
 Designazione delle merci
@@ -3405,23 +3439,22 @@ simili
 
 Legno di conifere in piccole placche o in particelle
 
-4401 2200
+4401 22 00
 
-Legno in piccole placche o in particelle, diverso da quello
-di conifere
+Legno in piccole placche o in particelle, diverso da quello di
+conifere
 
-4401 30 10
+4401 30 40
 
 Segatura
 
 ex 4401 30 90
 
-Altri avanzi e cascami di legno, non agglomerati in forma
-di ceppi, mattonelle, palline o in forme simili
+Avanzi e cascami di legno (diversi dalla segatura), non agglomerati in forma di ceppi, mattonelle, palline o in forme simili
 
-4403 10 00
+ex 4403 10 00
 
-Legno grezzo, trattato con tinte, creosoto o altri agenti di conservazione, anche scortecciato, privato dell’alburno o squadrato
+Legno grezzo, trattato con tinte, creosoto o altri agenti di conservazione, non scortecciato, privato dell’alburno o squadrato
 
 4403 20
 
@@ -3444,22 +3477,14 @@ trattato con tinte, creosoto o altri agenti di conservazione
 
 ex 4404
 
-Pali spaccati: pioli e picchetti di legno, appuntiti, non segati per il
+44
+
+Pali spaccati; pioli e picchetti di legno, appuntiti, non segati per il
 lungo
 
 4406
 
 Traversine di legno per strade ferrate o simili
-
-43
-
-0.916.026.81
-
-Codice NC
-
-Agricoltura
-
-Designazione delle merci
 
 4407 10
 
@@ -3467,17 +3492,34 @@ Legno di conifere segato o tagliato per il lungo, tranciato o
 sfogliato, anche piallato, levigato o incollato con giunture di testa,
 di spessore superiore a 6 mm
 
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
+
 4407 91
 
 Legno di quercia (Quercus spp.) segato o tagliato per il lungo,
 tranciato o sfogliato, anche piallato, levigato o incollato con
 giunture di testa, di spessore superiore a 6 mm
 
+ex 4407 93
+
+Legno di Acer saccharum Marsh, segato o tagliato per il lungo,
+tranciato o sfogliato, anche piallato, levigato o incollato con
+giunture di testa, di spessore superiore a 6 mm
+
+4407 95
+
+Legno di frassino (Fraxinus spp.), segato o tagliato per il lungo,
+tranciato o sfogliato, anche piallato, levigato o incollato con
+giunture di testa, di spessore superiore a 6 mm
+
 ex 4407 99
 
 Legno diverso da quello di conifere [diverso dal legno tropicale
-definito nella nota di sottovoci 1 del capitolo 44 o da altro legno
-tropicale, quercia (Quercus spp.) o faggio (Fagus spp.)], segato o
+definito nella nota di sottovoci 1 del capitolo 44, da altro legno
+tropicale, quercia (Quercus spp.) faggio (Fagus spp.), acero (Acer
+spp.), ciliegio (Prunus spp.) o frassino (Fraxinus spp.)], segato o
 tagliato per il lungo, tranciato o sfogliato, anche piallato, levigato
 o incollato con giunture di testa, di spessore superiore a 6 mm
 
@@ -3490,58 +3532,62 @@ palette di legno
 
 4416 00 00
 
-Fusti, botti, tini, mastelli ed altri lavori da bottaio e loro parti,
-di legno, compreso il legname da bottaio
+Fusti, botti, tini, mastelli ed altri lavori da bottaio e loro parti, di
+legno, compreso il legname da bottaio
 
 9406 00 20
 
 Costruzioni prefabbricate di legno
 
 (c) – materiale da imballaggio in legno in forma di casse, cassette, gabbie,
-cilindri ed imballaggi simili, palette di carico semplici, palette-casse
-e altre piattaforme di carico, spalliere di palette, correntemente utilizzati per il trasporto di oggetti di qualsiasi tipo, ad eccezione del legno
+cilindri e imballaggi simili, palette di carico semplici, palette-casse e
+altre piattaforme di carico, spalliere di palette, correntemente utilizzati per il trasporto di oggetti di qualsiasi tipo, ad eccezione del legno
 grezzo di spessore uguale o inferiore a 6 mm e del legno trasformato
-mediante colla, calore e pressione, o una combinazione di questi fattori;
-– legname utilizzato per fissare o sostenere un carico diverso dal legname, compreso quello che non ha conservato la superficie rotonda
-naturale, ad eccezione del legno grezzo di spessore uguale o inferiore
-a 6 mm e del legno trasformato mediante colla, calore e pressione,
-o una combinazione di questi fattori.
+mediante colla, calore e pressione, o una combinazione di questi
+fattori;
+– legname utilizzato per fissare o sostenere un carico diverso dal
+legname, compreso quello che non ha conservato la superficie rotonda naturale, ad eccezione del legno grezzo di spessore uguale o inferiore a 6 mm e del legno trasformato mediante colla, calore e pressione, o una combinazione di questi fattori.
 7
 
 Terra e mezzo di coltura
-(a) Terra e mezzo di coltura in quanto tale, costituito in tutto o in parte
-di terra o di materie organiche quali parti di vegetali, humus contenente
+(a) Terra e mezzo di coltura in quanto tale, costituito in tutto o in parte di
+terra o di materie organiche quali parti di vegetali, humus contenente
 torba o cortecce, diverso da quello costituito interamente di torba;
-(b) terra e mezzo di coltura, aderente o associato ai vegetali, costituito
-interamente o parzialmente di materiali indicati alla lettera a) oppure
-costituito parzialmente di sostanze solide inorganiche, destinato a
-rafforzare la vitalità dei vegetali, originari dei seguenti paesi:
 
-44
-
-Commercio di prodotti agricoli. Acc. con la CE
+45
 
 0.916.026.81
 
+Agricoltura
+
+(b) terra e mezzo di coltura, aderente o associato ai vegetali, costituito
+interamente o parzialmente di materiali indicati alla lettera a) oppure
+costituito parzialmente di sostanze solide inorganiche, destinato a
+rafforzare la vitalità dei vegetali, originari dei seguenti Paesi:
 – Turchia,
 – Bielorussia, Georgia, Moldova, Russia o Ucraina,
-– paesi extraeuropei ad eccezione di Algeria, Egitto, Israele, Libia,
+– Paesi extraeuropei ad eccezione di Algeria, Egitto, Israele, Libia,
 Marocco e Tunisia.
 8
 
-Corteccia, separata dal tronco, di:
-– conifere (Coniferales) originarie di paesi non europei.
+Corteccia, separata del tronco, di:
+– conifere (Coniferales) originarie di Paesi non europei
+– Acer saccharum Marsh, Populus L., e Quercus L. ad eccezione di
+Quercus suber L.
+– Fraxinus L., Juglans mandshurica Maxim., Ulmus davidiana
+Planch., Ulmus parvifolia Jacq. e Pterocarya rhoifolia Siebold &
+Zucc., originari del Canada, della Cina, del Giappone, della Mongolia, della Repubblica di Corea, della Russia, di Taiwan e degli USA.
 
 9
 
-Cereali originari dell’Afghanistan, dell’India, dell’Iran, dell’Irak,
-del Messico, del Nepal, del Pakistan, del Sudafrica e degli Stati Uniti
-dei seguenti generi:
-Triticum
-Secale
-X Triticosecale.
+Cereali delle seguenti specie, originari dell’Afghanistan, dell’India,
+dell’Iran, dell’Iraq, del Messico, del Nepal, del Pakistan, del Sud Africa
+e degli Stati Uniti
+– Triticum
+– Secale
+– X Triticosecale
 
-C. Vegetali, prodotti vegetali e altre voci, provenienti da una delle
+C. Vegetali, prodotti vegetali e altri oggetti, provenienti da una delle
 Parti, per i quali queste non dispongono di legislazioni simili e in
 relazione ai quali queste non riconoscono il passaporto fitosanitario
 1
@@ -3555,36 +3601,33 @@ da parte di uno Stato membro della Comunità
 Vegetali destinati all’impianto, escluse le sementi
 Clausena Burm. f.
 Murraya Koenig ex L.
-Palmae, eccetto le Phoenix spp. originarie di Algeria e Marocco
 
 1.2
 
 Parti di vegetali, esclusi frutti e sementi
-Phoenix spp.
 
 1.3
 
 Sementi
 Oryza spp.
 
+46
+
+Commercio di prodotti agricoli. Acc. con la CE
+
 1.4
+
+0.916.026.81
 
 Frutta
 Citrus L. e relativi ibridi
 Fortunella Swingle e relativi ibridi
 Poncirus Raf. e relativi ibridi
 
-45
-
-0.916.026.81
-
-Agricoltura
-
 2
 
 Vegetali e prodotti vegatali provenienti da uno Stato membro della
-Vegetali Comunità che devono essere accompagnati da un certificato
-fitosanitario all’atto dell’importazione in Svizzera
+Comunità che devono essere accompagnati da un certificato fitosanitario all’atto dell’importazione in Svizzera
 
 3
 
@@ -3596,13 +3639,12 @@ l’importazione in uno Stato membro della Comunità
 Vegetali, esclusi frutti e sementi
 Citrus L. e relativi ibridi
 Fortunella Swingle e relativi ibridi
-Phoenix spp. originario di Algeria e Marocco
 Poncirus Raf. e relativi ibridi
 
 4
 
-Vegetali e prodotti vegetali provenienti da uno Stato membro
-della Comunità di cui è vietata l’importazione in Svizzera
+Vegetali e prodotti vegetali provenienti da uno Stato membro della
+Comunità di cui è vietata l’importazione in Svizzera
 
 4.1
 
@@ -3610,27 +3652,27 @@ Vegetali
 Cotoneaster Ehrh.
 Photinia davidiana (Dcne.) Cardot
 
-46
-
-Commercio di prodotti agricoli. Acc. con la CE
+47
 
 0.916.026.81
+
+Agricoltura
+
 Appendice 227
 
-Riferimenti legislativi
+Disposizioni legislative28
 Disposizioni della Comunità europea
 
 27
+
+28
+
+48
 
 –
 
 Direttiva 69/464/CEE del Consiglio, dell’8 dicembre 1969, concernente la
 lotta contro la rogna nera della patata
-
-–
-
-Direttiva 69/465/CEE del Consiglio, dell’8 dicembre 1969, concernente la
-lotta contro il nematode dorato
 
 –
 
@@ -3649,13 +3691,14 @@ nella Comunità
 
 –
 
-Direttiva 92/90/CEE della Commissione, del 3 novembre 1992, che stabilisce gli obblighi ai quali sono sottoposti i produttori e gli importatori di vegetali, prodotti vegetali e altre voci e che fissa norme dettagliate per la loro registrazione
+Direttiva 92/90/CEE della Commissione, del 3 novembre 1992, che stabilisce gli obblighi ai quali sono sottoposti i produttori e gli importatori di vegetali, prodotti vegetali e altre voci e che fissa norme dettagliate per la loro
+registrazione
 
 –
 
 Direttiva 92/105/CEE della Commissione, del 3 dicembre 1992, relativa ad
 una limitata uniformazione dei passaporti delle piante da utilizzare per il trasporto di determinati vegetali, prodotti vegetali od altre voci all’interno della
-Comunità e che stabilisce le procedure per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione, modificata da ultimo dalla direttiva 2005/17/CE della Commissione
+Comunità e che stabilisce le procedure per il rilascio di tali passaporti nonché le condizioni e le procedure per la loro sostituzione
 
 –
 
@@ -3666,20 +3709,8 @@ Stati Uniti d’America
 –
 
 Decisione 93/360/CEE della Commissione, del 28 maggio 1993, che autorizza gli Stati membri a derogare a talune norme della direttiva 77/93/CEE
-del Consiglio per quanto riguarda il legname di Thuja L. originario del Canada
-
-Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 1 della Dec. n. 1/2008
-del Comitato misto per l’agricoltura del 15 gen. 2008, in vigore dal 1° feb. 2008
-(RU 2008 3981).
-
-47
-
-0.916.026.81
-
-48
-
-Agricoltura
+del Consiglio per quanto riguarda il legname di Thuja L. originario del
+Canada
 
 –
 
@@ -3688,36 +3719,44 @@ gli Stati membri a derogare a talune norme della direttiva 77/93/CEE del
 Consiglio per quanto riguarda il legname di conifere sottoposto a trattamento
 termico, originario del Canada, e che stabilisce le caratteristiche del sistema
 di accertamento da utilizzare per il legname sottoposto a trattamento termico
+Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
+dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 1 della Dec. n. 1/2010 del
+Comitato misto per l’agricoltura del 13 dic. 2010, in vigore per la Svizzera dal 1° gen.
+2011 (RU 2011 251).
+Salvo indicazione contraria, il riferimento a un atto rinvia all’ultima versione emanata
+prima del 30 aprile 2010.
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
 
 –
 
-Decisione 93/422/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva
-77/93/CEE del Consiglio per quanto riguarda il legname di conifere essiccato in forno (kiln dried) originario del Canada, e che stabilisce le caratteristiche del sistema di accertamento da utilizzare per il legname essiccato in forno (kiln dried)
+Decisione 93/422/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva 77/93/CEE del Consiglio per quanto riguarda il legname di conifere essiccato in forno (kiln dried) originario del Canada, e che stabilisce le
+caratteristiche del sistema di accertamento da utilizzare per il legname essiccato in forno (kiln dried)
 
 –
 
-Decisione 93/423/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva
-77/93/CEE del Consiglio per quanto riguarda il legname di conifere essiccato in forno (kiln dried) originario degli Stati Uniti d’America, e che stabilisce le caratteristiche del sistema di accertamento da utilizzare per il legname essiccato in forno (kiln dried)
+Decisione 93/423/CEE della Commissione, del 22 giugno 1993, che autorizza gli Stati membri a derogare a determinate disposizioni della direttiva 77/93/CEE del Consiglio per quanto riguarda il legname di conifere essiccato in forno (kiln dried) originario degli Stati Uniti d’America, e che stabilisce le caratteristiche del sistema di accertamento da utilizzare per il
+legname essiccato in forno (kiln dried)
 
 –
 
-Direttiva 93/50/CEE della Commissione, del 24 giugno 1993, che specifica taluni vegetali non elencati nell’allegato V, parte A della direttiva
-77/93/CEE del Consiglio i cui produttori o centri di raccolta e di spedizione
-situati nelle rispettive zone di produzione devono essere iscritti in un registro
-ufficiale
+Direttiva 93/50/CEE della Commissione, del 24 giugno 1993, che specifica taluni vegetali non elencati nell’allegato V, parte A della direttiva 77/93/CEE del Consiglio i cui produttori o centri di raccolta e di spedizione situati nelle rispettive zone di produzione devono essere iscritti in un
+registro ufficiale
 
 –
 
 Direttiva 93/51/CEE della Commissione, del 24 giugno 1993, che istituisce
 norme per il trasporto di determinati vegetali, prodotti vegetali o altre voci
 attraverso una zona protetta, nonché per il trasporto di tali vegetali, prodotti
-vegetali o altre voci originari di una zona protetta e spostati all’interno di essa
+vegetali o altre voci originari di una zona protetta e spostati all’interno di
+essa
 
 –
 
 Direttiva 93/85/CEE del Consiglio, del 4 ottobre 1993, concernente la lotta
-contro il marciume anulare della patata, modificata da ultimo dalla direttiva
-2006/56/CE della Commissione
+contro il marciume anulare della patata
 
 –
 
@@ -3727,24 +3766,13 @@ di un organismo nocivo, proveniente da paesi terzi che presenta un imminente per
 
 –
 
-Direttiva 95/44/CE della Commissione, del 26 luglio 1995, che stabilisce le
-condizioni alle quali taluni organismi nocivi, vegetali, prodotti vegetali e altri prodotti elencati negli allegati I, II, III, IV e V della direttiva 77/93/CEE
-del Consiglio possono essere introdotti o trasferiti da un luogo all’altro nella
-Comunità o in talune sue zone protette per prove o scopi scientifici e per lavori di selezione varietale, modificata da ultimo dalla direttiva 97/46/CE della Commissione del 25 luglio 1997
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-0.916.026.81
-
-–
-
 Direttiva 98/22/CE della Commissione, del 15 aprile 1998, che fissa le condizioni minime per l’esecuzione di controlli fitosanitari nella Comunità,
 presso posti d’ispezione diversi da quelli del luogo di destinazione, per vegetali, prodotti vegetali ed altre voci in provenienza da paesi terzi
 
 –
 
 Direttiva 98/57/CE del Consiglio, del 20 luglio 1998, concernente la lotta
-contro Ralstonia solanacearum (Smith) Yabuuchi et al., modificata da ultimo dalla direttiva 2006/63/CE della Commissione
+contro Ralstonia solanacearum (Smith) Yabuuchi et al.
 
 –
 
@@ -3754,48 +3782,10 @@ emergenza contro la propagazione del Thrips palmi Karny
 
 –
 
-Direttiva 2000/29/CE del Consiglio, dell’8 maggio 2000, concernente le misure di protezione contro l’introduzione nella Comunità di organismi nocivi
-ai vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità,
-modificata da ultimo dalla direttiva 2006/35/CE
-
-–
-
-Decisione 2002/757/CE della Commissione, del 19 settembre 2002, relativa
-a misure fitosanitarie provvisorie di emergenza volte ad impedire l’introduzione e la propagazione nella Comunità di Phytophthora ramorum Werres,
-De Cock & Man in ’t Veld sp. nov., modificata da ultimo dalla decisione
-2004/426/CE
-
-–
-
-Decisione 2002/499/CE della Commissione, del 26 giugno 2002, che autorizza deroghe a determinate disposizioni della direttiva 2000/29/CE del Consiglio riguardo ai vegetali di Chamaecyparis Spach, Juniperus L. e Pinus L.,
-nanizzati naturalmente o artificialmente, originari della Repubblica di Corea,
-modificata da ultimo dalla decisione 2005/775/CE
-
-–
-
-Decisione 2002/887/CE della Commissione, dell’8 novembre 2002, che autorizza deroghe a determinate disposizioni della direttiva 2000/29/CE
-del Consiglio riguardo ai vegetali di Chamaecyparis Spach, Juniperus L. e
-Pinus L., nanizzati naturalmente o artificialmente, originari del Giappone,
-modificata da ultimo dalla decisione 2006/915/CE
-
-–
-
-Decisione 2003/766/CE della Commissione, del 24 ottobre 2003, relativa
-a misure d’emergenza intese a prevenire la propagazione nella Comunità
-della Diabrotica virgifera Le Conte, modificata da ultimo dalla decisione
-2006/564/CE
-
-–
-
-Decisione 2004/4/CE della Commissione, del 22 dicembre 2003, che autorizza gli Stati membri ad adottare, a titolo provvisorio, misure d’emergenza
-contro la propagazione di Pseudomonas solanacearum (Smith) Smith per
-quanto riguarda l’Egitto, modificata da ultimo dalla decisione 2006/749/CE
-
-–
-
-Decisione 2004/200/CE della Commissione, del 27 febbraio 2004, relativa a
-misure di lotta contro l’introduzione e la propagazione nella Comunità del
-virus del mosaico del pepino
+Direttiva 2000/29/CE del Consiglio, dell’8 maggio 2000, concernente le
+misure di protezione contro l’introduzione nella Comunità di organismi
+nocivi ai vegetali o ai prodotti vegetali e contro la loro diffusione nella
+Comunità
 
 49
 
@@ -3807,49 +3797,76 @@ Agricoltura
 
 –
 
+Decisione 2002/757/CE della Commissione, del 19 settembre 2002, relativa
+a misure fitosanitarie provvisorie di emergenza volte ad impedire l’introduzione e la propagazione nella Comunità di Phytophthora ramorum Werres, De Cock & Man in ’t Veld sp. nov.
+
+–
+
+Decisione 2002/499/CE della Commissione, del 26 giugno 2002, che autorizza deroghe a determinate disposizioni della direttiva 2000/29/CE del Consiglio riguardo ai vegetali di Chamaecyparis Spach, Juniperus L. e Pinus L.,
+nanizzati naturalmente o artificialmente, originari della Repubblica di Corea
+
+–
+
+Decisione 2002/887/CE della Commissione, dell’8 novembre 2002, che
+autorizza deroghe a determinate disposizioni della direttiva 2000/29/CE del
+Consiglio riguardo ai vegetali di Chamaecyparis Spach, Juniperus L. e
+Pinus L., nanizzati naturalmente o artificialmente, originari del Giappone
+
+–
+
+Decisione 2003/766/CE della Commissione, del 24 ottobre 2003, relativa a
+misure d’emergenza intese a prevenire la propagazione nella Comunità della
+Diabrotica virgifera Le Conte
+
+–
+
+Decisione 2004/4/CE della Commissione, del 22 dicembre 2003, che autorizza gli Stati membri ad adottare, a titolo provvisorio, misure d’emergenza
+contro la propagazione di Pseudomonas solanacearum (Smith) Smith per
+quanto riguarda l’Egitto
+
+–
+
+Decisione 2004/200/CE della Commissione, del 27 febbraio 2004, relativa a
+misure di lotta contro l’introduzione e la propagazione nella Comunità del
+virus del mosaico del pepino
+
+–
+
 Direttiva 2004/105/CE della Commissione, del 15 ottobre 2004, che determina i modelli di certificati fitosanitari ufficiali o di certificati fitosanitari di
 riesportazione che accompagnano vegetali, prodotti vegetali o altre voci
 provenienti dai paesi terzi ed elencati nella direttiva 2000/29/CE del Consiglio
 
 –
 
-Decisione 2005/51/CE della Commissione, del 21 gennaio 2005, che autorizza temporaneamente gli Stati membri a concedere deroghe a talune disposizioni della direttiva 2000/29/CE del Consiglio per quanto riguarda
-l’importazione a scopo di decontaminazione di terra contaminata da antiparassitari o da inquinanti organici persistenti
+Decisione 2005/51/CE della Commissione, del 21 gennaio 2005, che autorizza temporaneamente gli Stati membri a concedere deroghe a talune disposizioni della direttiva 2000/29/CE del Consiglio per quanto riguarda l’importazione a scopo di decontaminazione di terra contaminata da antiparassitari o
+da inquinanti organici persistenti
 
 –
 
 Decisione 2005/359/CE della Commissione, del 29 aprile 2005, che prevede
-una deroga a certe disposizioni della direttiva 2000/29/CE del Consiglio
-per quanto riguarda i tronchi di quercia (Quercus L.) con corteccia provenienti dagli Stati Uniti d’America, modificata da ultimo dalla decisione
-2006/750/CE della Commissione
+una deroga a certe disposizioni della direttiva 2000/29/CE del Consiglio per
+quanto riguarda i tronchi di quercia (Quercus L.) con corteccia provenienti
+dagli Stati Uniti d’America
 
 –
 
-Decisione 2005/649/CE della Commissione, del 13 settembre 2005, che modifica la decisione 2003/63/CE che autorizza gli Stati membri a prevedere
-deroghe temporanee a talune disposizioni della direttiva 2000/29/CE del
-Consiglio per le patate non destinate alla piantagione originarie di determinate province di Cuba
+Decisione 2006/133/CE della Commissione, del 13 febbraio 2006, che prescrive agli Stati membri di adottare, a titolo provvisorio, misure supplementari contro la propagazione di Bursaphelenchus xylophilus (Steiner e Buhrer)
+Nickle et al. (nematode del pino) per quanto riguarda le regioni del Portogallo diverse da quelle notoriamente indenni da questo organismo
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+0.916.026.81
 
 –
 
-Decisione 2005/850/CE della Commissione, del 25 novembre 2005, che
-modifica la decisione 2003/61/CE che autorizza alcuni Stati membri a concedere deroghe temporanee a talune disposizioni della direttiva 2000/29/CE
-del Consiglio per quanto riguarda i tuberi-seme originari di alcune province
-del Canada
-
-–
-
-Decisione 2006/133/CE della Commissione, del 13 febbraio 2006, che prescrive agli Stati membri di adottare, a titolo provvisorio, misure supplementari contro la propagazione di Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (nematode del pino) per quanto riguarda le regioni del
-Portogallo diverse da quelle notoriamente indenni da questo organismo
-
-–
-
-Decisione 2006/464/CE della Commissione, del 27 giugno 2006, che stabilisce misure di emergenza provvisorie per impedire l’introduzione e la diffusione nella Comunità di Dryocosmus kuriphilus Yasumatsu
+Decisione 2006/464/CE della Commissione, del 27 giugno 2006, che stabilisce misure d’emergenza provvisorie per impedire l’introduzione e la diffusione nella Comunità di Dryocosmus kuriphilus Yasumatsu
 
 –
 
 Decisione 2006/473/CE della Commissione, del 5 luglio 2006, che riconosce
 taluni paesi terzi e talune regioni di paesi terzi come indenni da Xanthomonas campestris (tutti i ceppi patogeni nei confronti di Citrus), Cercospora
-angolensis Carv. et Mendes e Guignardia citricarpa Kiely (tutti i ceppi patogeni nei confronti di Citrus)
+angolensis Carv. & Mendes e Guignardia citricarpa Kiely (tutti i ceppi
+patogeni nei confronti di Citrus)
 
 –
 
@@ -3858,27 +3875,49 @@ lotta contro la cocciniglia di San José (versione codificata)
 
 –
 
-Decisione 2006/916/CE della Commissione, dell’11 dicembre 2006, che autorizza una deroga a determinate disposizioni della direttiva 2000/29/CE del
+Decisione 2007/365/CE della Commissione, del 25 maggio 2007, che stabilisce misure d’emergenza per impedire l’introduzione e la diffusione nella
+Comunità di Rhynchophorus ferrugineus (Olivier)
+
+–
+
+Decisione 2007/410/CE della Commissione, del 12 giugno 2007, relativa a
+misure per impedire l’introduzione e la diffusione all’interno della Comunità
+del viroide dell’affusolamento dei tuberi di patata
+
+–
+
+Decisione 2007/433/CE della Commissione, del 18 giugno 2007, che stabilisce misure d’emergenza provvisorie per impedire l’introduzione e la diffusione nella Comunità di Gibberella circinata Nirenberg & O’Donnell
+
+–
+
+Decisione 2007/847/CE della Commissione, del 6 dicembre 2007, che autorizza una deroga a determinate disposizioni della direttiva 2000/29/CE del
 Consiglio riguardo alle piante di Vitis L., ad eccezione dei frutti, originarie
 della Croazia o della ex Repubblica iugoslava di Macedonia
 
-Commercio di prodotti agricoli. Acc. con la CE
+–
 
-0.916.026.81
+Direttiva 2008/61/CE della Commissione, del 17 giugno 2008, che stabilisce
+le condizioni alle quali taluni organismi nocivi, vegetali, prodotti vegetali
+e altri prodotti elencati negli allegati I, II, III, IV e V della direttiva 2000/29/CE del Consiglio possono essere introdotti o trasferiti da un luogo all’altro nella Comunità o in talune sue zone protette per prove o scopi
+scientifici e per lavori di selezione varietale
+
+–
+
+Decisione 2008/840/CE della Commissione, del 7 novembre 2008, che stabilisce misure di emergenza per impedire l’introduzione e la diffusione nella
+Comunità di Anoplophora chinensis (Forster)
 
 Disposizioni della Svizzera
 –
 
-Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (RU 2001
-1191), modificata da ultimo il 16 maggio 2007 (RU 2007 2369)
+Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali (RS 916.20)
 
 –
 
-Ordinanza del DFE del 15 aprile 2002 sui vegetali vietati (RU 2002 1098)
+Ordinanza del DFE del 15 aprile 2002 sui vegetali vietati (RS 916.205.1)
 
 –
 
-Ordinanza dell’UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (RU 2004 1599).
+Ordinanza dell’UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (RS 916.202.1).
 
 51
 
@@ -3886,7 +3925,7 @@ Ordinanza dell’UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a
 
 Agricoltura
 
-Appendice 328
+Appendice 329
 
 Autorità tenute a fornire su richiesta un elenco degli
 organismi ufficiali responsabili della preparazione dei
@@ -3896,7 +3935,7 @@ A.
 Comunità europea
 
 autorità unica di ciascuno Stato membro, secondo quanto indicato all’articolo 1,
-paragrafo 4, della direttiva 2000/29/CE del Consiglio dell’8 maggio 200029.
+paragrafo 4, della direttiva 2000/29/CE del Consiglio dell’8 maggio 200030.
 Belgio:
 
 Federal Public Service of Public Health
@@ -3933,9 +3972,9 @@ Julius Kühn-Institut
 - Institut für nationale und internationale Angelegenheiten der Pflanzengesundheit
 Messeweg 11/12 D-38104 Braunschweig
 
-28
-
 29
+
+30
 
 52
 
@@ -4139,44 +4178,44 @@ CH-3003 Berna
 
 Agricoltura
 
-Appendice 430
+Appendice 431
 
 Zone di cui all’articolo 4 e relative prescrizioni speciali
 Le zone di cui all’articolo 4 e le relative prescrizioni speciali che le due Parti devono
 rispettare sono definite nelle disposizioni legislative e amministrative delle due Parti
-qui di seguito indicate:
+qui di seguito indicate.
 
 Disposizioni della Comunità europea
-Direttiva 2001/32/CE della Commissione, dell’8 maggio 2001, relativa al riconoscimento di zone protette esposte a particolari rischi in campo fitosanitario nella
-Comunità e che abroga la direttiva 92/76/CEE, modificata da ultimo dalla direttiva
-2006/36/CE
 Direttiva 2000/29/CE del Consiglio, dell’8 maggio 2000, concernente le misure di
 protezione contro l’introduzione nella Comunità di organismi nocivi ai vegetali o ai
-prodotti vegetali e contro la loro diffusione nella Comunità, modificata da ultimo
-dalla direttiva 2006/35/CE.
+prodotti vegetali e contro la loro diffusione nella Comunità
+Regolamento (CE) n. 690/2008 della Commissione, del 4 luglio 2008, relativo al
+riconoscimento di zone protette esposte a particolari rischi in campo fitosanitario
+nella Comunità
 
 Disposizioni della Svizzera
 Ordinanza del 28 febbraio 2001 sulla protezione dei vegetali, allegato 4, parte B
-(RU 2001 1191), modificata da ultimo il 16 maggio 2007 (RU 2007 2369).
+(RS 916.20)
 
-30
+31
 
 56
 
 Introdotta dall’art. 1 della Dec. n. 1/2004 del Comitato misto per l’agricoltura
-dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 1 della Dec. n. 1/2008
-del Comitato misto per l’agricoltura del 15 gen. 2008, in vigore dal 1° feb. 2008
-(RU 2008 3981).
+dell’8 mar. 2004 (RU 2004 2227). Nuovo testo giusta l’art. 1 della Dec. n. 1/2010 del
+Comitato misto per l’agricoltura del 13 dic. 2010, in vigore per la Svizzera dal 1° gen.
+2011 (RU 2011 251). Salvo indicazione contraria, il riferimento a un atto rinvia all’ultima
+versione emanata prima del 30 apr. 2010.
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 531
+Appendice 532
 
 Scambio di dati
 Le informazioni di cui all’articolo 9, paragrafo 1, sono le seguenti:
 
-31
+32
 
 –
 
@@ -4206,7 +4245,7 @@ Art. 1
 Oggetto
 
 1. Le Parti si impegnano a ravvicinare le rispettive legislazioni in materia di alimentazione animale al fine di agevolare gli scambi in tale settore.
-2bis.32 .In deroga all’articolo 1 dell’Accordo, il presente allegato si applica a tutti i
+2bis.33 .In deroga all’articolo 1 dell’Accordo, il presente allegato si applica a tutti i
 prodotti contemplati dalle disposizioni legislative di cui all’appendice 1, secondo
 quanto indicato al paragrafo 2
 2. In un’appendice 1, che il Comitato deve redigere conformemente all’articolo 11
@@ -4239,7 +4278,7 @@ Scambi di informazioni
 
 In applicazione dell’articolo 8 dell’Accordo, le Parti comunicano reciprocamente:
 
-32
+33
 
 58
 
@@ -4461,7 +4500,7 @@ nel corso di procedimenti e azioni a carattere giudiziario, addurre come prova i
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 133
+Appendice 134
 
 Disposizioni della Comunità
 Regolamento (CE) n. 183/2005 del Parlamento europeo e del Consiglio, del
@@ -4480,7 +4519,7 @@ Ordinanza del 23 novembre 2005 concernente la produzione primaria (RU 2005
 Ordinanza del Dipartimento federale dell’economia del 23 novembre 2005 concernente l’igiene nella produzione primaria (RU 2005 6651)
 Ordinanza del Dipartimento federale dell’economia del 23 novembre 2005 concernente l’igiene nella produzione lattiera (RU 2005 6667)
 
-33
+34
 
 Introdotta dall’art. 1 della Dec. n. 1/2007 del Comitato misto per l’agricoltura
 del 15 giu. 2007 (RU 2007 4675).
@@ -4491,7 +4530,7 @@ del 15 giu. 2007 (RU 2007 4675).
 
 Agricoltura
 
-Appendice 234
+Appendice 235
 
 Elenco delle disposizioni legislative di cui all’articolo 9
 Disposizioni della Comunità
@@ -4507,7 +4546,7 @@ Ordinanza del 26 maggio 1999 sugli alimenti per animali, modificata da ultimo il
 Ordinanza del Dipartimento federale dell’economia del 10 giugno 1999 sul libro dei
 prodotti destinati all’alimentazione degli animali, modificata da ultimo il 2 novembre 2006 (RU 2006 5213)
 
-34
+35
 
 64
 
@@ -4517,7 +4556,7 @@ del 15 giu. 2007 (RU 2007 4675).
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Allegato 635
+Allegato 6
 
 Relativo al settore delle sementi
 Art. 1
@@ -4537,15 +4576,15 @@ all’appendice 1, prima sezione, sono equivalenti in termini di risultati.
 nelle legislazioni di cui al paragrafo 1 possono essere scambiate tra le Parti e commercializzate liberamente sui rispettivi territori, fornendo come unica prova della
 conformità alle legislazioni delle Parti l’etichetta o qualunque altro documento
 richiesto per la commercializzazione ai sensi di dette legislazioni.
-(3) Gli organismi responsabili del controllo di conformità figurano nell’appendice
-2.
+(3) Le autorità nazionali responsabili dell’attuazione della legislazione sono elencate nell’appendice 2. Un elenco, regolarmente aggiornato, degli organismi responsabili dei controlli di conformità può essere ottenuto presso le autorità elencate
+nell’appendice 2.36
 Art. 3
 
 Riconoscimento reciproco dei certificati
 
-(1) Ciascuna Parte riconosce, per le sementi delle specie definite nelle legislazioni
-di cui all’appendice 1, seconda sezione, i certificati di cui al paragrafo 2, redatti
-conformemente alla legislazione dell’altra Parte dagli organismi indicati nell’appendice 2.
+(1) Ciascuna Parte riconosce, per le sementi delle specie contemplate dalle legislazioni di cui all’appendice 1, seconda sezione, i certificati di cui al paragrafo 2,
+redatti conformemente alla legislazione dell’altra Parte dagli organismi richiamati
+all’articolo 2, paragrafo 3.37
 (2) Per «certificato» ai sensi del paragrafo 1 s’intende la documentazione richiesta
 dalla legislazione di ciascuna delle Parti, applicabile alle importazioni di sementi e
 definita nell’appendice 1, seconda sezione.
@@ -4555,14 +4594,14 @@ Armonizzazione delle legislazioni
 
 (1) Le Parti si sforzano di armonizzare le proprie legislazioni in materia di commercializzazione delle sementi per le specie contemplate dalle legislazioni di cui all’appendice 1, seconda sezione, e per le specie non contemplate dalle legislazioni di cui
 all’appendice 1, prima e seconda sezione.
-(2) Qualora una nuova disposizione legislativa venga adottata da una delle Parti,
-esse s’impegnano a considerare la possibilità di assoggettare il nuovo settore al
-presente Allegato secondo la procedura prevista agli articoli 11 e 12 dell’Accordo.
 
-35
+36
+37
 
-Nuovo testo giusta l’art. 1 della Dec. n. 4/2004 del Comitato del 20 lug. 2004
-(RU 2005 239).
+Nuovo testo giusta l'art. 1 della Dec. n. 2/2010 del Comitato misto per l'agricoltura del 13
+dic. 2010, in vigore per la Svizzera dal 1° gen. 2011 (RU 2011 471).
+Nuovo testo giusta l'art. 2 della Dec. n. 2/2010 del Comitato misto per l'agricoltura del 13
+dic. 2010, in vigore per la Svizzera dal 1° gen. 2011 (RU 2011 471).
 
 65
 
@@ -4570,9 +4609,12 @@ Nuovo testo giusta l’art. 1 della Dec. n. 4/2004 del Comitato del 20 lug. 2004
 
 Agricoltura
 
+(2) Qualora una nuova disposizione legislativa venga adottata da una delle Parti,
+esse s’impegnano a considerare la possibilità di assoggettare il nuovo settore al
+presente Allegato secondo la procedura prevista agli articoli 11 e 12 dell’Accordo.
 (3) In caso di modifica di una disposizione legislativa relativa a un settore soggetto
 alle disposizioni del presente Allegato, le Parti s’impegnano a valutarne le conseguenze secondo la procedura prevista agli articoli 11 e 12 dell’Accordo.
-Art. 536
+Art. 538
 
 Varietà
 
@@ -4600,7 +4642,7 @@ gruppo di lavoro «Sementi» è tenuto al corrente degli esiti di queste consult
 utilizzano i sistemi informatici per lo scambio di informazioni esistenti o in corso di
 elaborazione.
 
-36
+38
 
 66
 
@@ -4610,7 +4652,7 @@ e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore 
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Art. 637
+Art. 639
 
 0.916.026.81
 
@@ -4648,7 +4690,7 @@ materia di deroghe sia di competenza degli Stati membri della Comunità in virt�
 delle disposizioni legislative che figurano nell’appendice 1, prima sezione. Le disposizioni dello stesso paragrafo non si applicano alle deroghe adottate dalla Svizzera in
 casi analoghi.
 
-37
+39
 
 Nuovo testo giusta l'art. 1 n. 6 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -4696,59 +4738,73 @@ detto paese terzo.
 
 68
 
+0.916.026.81
+
 Commercio di prodotti agricoli. Acc. con la CE
 
-0.916.026.81
-Appendice 138
+Appendice 140
 
-Legislazione
-Prima sezione
-(riconoscimento della conformità delle legislazioni)
-A. Disposizioni della Comunità europea
-1. Testi di base
-
-38
-
+Legislazioni41
+Sezione I (riconoscimento della conformità delle legislazioni)
+A. Disposizioni dell’Unione
+1. Atti legislativi
 –
 
 Direttiva 66/401/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di piante foraggere (GU 125 dell’11.7.1966,
-pag. 2298/66), modificata da ultimo dalla direttiva 2003/61/CE (GU L 165
-del 3.7.2003, pag. 23).
+pag. 2298/66)
 
 –
 
-Direttiva 66/402/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di cereali (GU 125 dell’11.7.1966,
-pag. 2309/66), modificata da ultimo dalla direttiva 2003/61/CE (GU L 165
-del 3.7.2003, pag. 23).
+Direttiva 66/402/CEE del Consiglio, del 14 giugno 1966, relativa alla
+commercializzazione delle sementi di cereali (GU 125 dell’11.7.1966,
+pag. 2309/66)
+
+–
+
+Direttiva 68/193/CEE del Consiglio, del 9 aprile 1968, relativa alla commercializzazione dei materiali di moltiplicazione vegetativa della vite (GU L 93
+del 17.4.1968, pag. 15)
 
 –
 
 Direttiva 2002/53/CE del Consiglio, del 13 giugno 2002, relativa al catalogo
 comune delle varietà delle specie di piante agricole (GU L 193 del
-20.7.2002, pag. 1), modificata da ultimo dal regolamento (CE) n. 1829/2003
-del Parlamento europeo e del Consiglio (Gazzetta ufficiale L 268 del
-18.10.2003, pag. 1–23).
+20.7.2002, pag. 1)
 
 –
 
 Direttiva 2002/54/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione delle sementi di barbabietole (GU L 193 del 20.7.2002,
-pag. 12), modificata da ultimo dalla direttiva 2003/61/CE (GU L 165 del
-3.7.2003, pag. 23).
+pag. 12)
 
 –
 
 Direttiva 2002/56/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione dei tuberi-seme di patate (GU L 193 del 20.7.2002,
-pag. 60), modificata da ultimo dalla direttiva 2003/61/CE (GU L 165 del
-3.7.2003, pag. 23).
+pag. 60)
 
 –
 
-Direttiva 2002/57/CE del Consiglio, del 13 giugno 2002, relativa alla commercializzazione delle sementi di piante oleaginose e da fibra (GU L 193 del
-20.7.2002, pag. 74), modificata da ultimo dalla direttiva 2003/61/CE
-(GU L 165 del 3.7.2003, pag. 23).
+Direttiva 2002/57/CEE del Consiglio, del 13 giugno 2002, relativa alla
+commercializzazione delle sementi di piante oleaginose e da fibra (GU
+L 193 del 20.7.2002, pag. 74)
 
-Nuovo testo giusta l’art. 1 della Dec. n. 4/2004 del Comitato del 20 lug. 2004
-(RU 2005 239).
+2. Atti non legislativi
+
+40
+41
+
+–
+
+Decisione 80/755/CEE della Commissione, del 17 luglio 1980, che autorizza
+l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
+cereali (GU L 207 del 9.8.1980, pag. 37)
+
+–
+
+Decisione 81/675/CEE della Commissione, del 28 luglio 1981, che costata
+che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai
+
+Nuovo testo giusta l’art. 3 della Dec. n. 2/2010 del Comitato misto per l'agricoltura del 13
+dic. 2010, in vigore per la Svizzera dal 1° gen. 2011 (RU 2011 471).
+Qualunque riferimento a un atto si intende, salvo diversa indicazione, come un riferimento a tale atto quale modificato prima del 31.7.2010.
 
 69
 
@@ -4756,129 +4812,131 @@ Nuovo testo giusta l’art. 1 della Dec. n. 4/2004 del Comitato del 20 lug. 2004
 
 Agricoltura
 
-2. Testi di applicazione
+sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 69/208/CEE e
+70/458/CEE del Consiglio (GU L 246 del 29.8.1981, pag. 26)
 
 70
 
 –
 
-Direttiva 74/268/CEE della Commissione, del 2 maggio 1974, che fissa le
-condizioni particolari sulla presenza di Avena fatua nelle sementi di piante
-foraggere e di cereali (GU L 141 del 24.5.1974, pag. 19), modificata da ultimo dalla direttiva 78/511/CEE (GU L 157 del 15.6.1978, pag. 34).
-
-–
-
-Direttiva 75/502/CEE della Commissione, del 25 luglio 1975, che limita la
-commercializzazione delle sementi di fienarola dei prati (Poa Pratensis L.)
-alle sementi che sono state ufficialmente certificate «sementi di base» o
-«sementi certificate» (GU L 228 del 29.8.1975, pag. 26).
-
-–
-
-Decisione 80/755/CEE della Commissione, del 17 luglio 1980, che autorizza
-l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
-cereali (GU L 207 del 9.8.1980, pag. 37), modificata da ultimo dalla decisione 81/109/CEE (GU L 64 del 11.3.1981, pag. 13).
-
-–
-
-Decisione 81/675/CEE della Commissione, del 28 luglio 1981, che constata
-che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai
-sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 69/208/CEE e
-70/458/CEE del Consiglio (GU L 246 del 29.8.1981, pag. 26), modificata da
-ultimo dalla decisione 86/563/CEE della Commissione (GU L 327 del
-22.11.1986, pag. 50).
-
-–
-
-Direttiva 86/109/CEE della Commissione, del 27 febbraio 1986, che limita
-la commercializzazione delle sementi di talune specie di piante foraggere,
-oleaginose e da fibra alle sementi ufficialmente certificate «sementi di base»
-o «sementi certificate» (GU L 93 del 8.4.1986, pag. 21), modificata da ultimo dalla direttiva 91/376/CEE (GU L 203 del 26.07.1991, pag. 108).
-
-–
-
 Direttiva 93/17/CEE della Commissione, del 30 marzo 1993, che determina
-classi comunitarie di tuberi-seme di base delle patate, nonché i relativi requisiti e le relative denominazioni (GU L 106 del 30.4.1993, pag. 7).
+classi comunitarie di tuberi-seme di base delle patate, nonché i relativi requisiti e le relative denominazioni (GU L 106 del 30.4.1993, pag. 7)
 
 –
 
-Decisione 97/125/CE della Commissione, del 24 gennaio 1997, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
-piante oleaginose e da fibra e recante modifica della decisione 87/309/CEE
-che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle
-sementi di alcune specie di piante foraggere (GU L 48 del 19.2.1997,
-pag. 35).
-
-–
-
-Decisione 97/788/CE del Consiglio, del 17 novembre 1997, relativa
-all’equivalenza dei controlli delle selezioni conservatrici effettuati in paesi
-terzi (GU L 322 del 25.11.1997, pag. 39), modificata da ultimo dalla decisione 2004/120/CE della Commissione del 29 gennaio 2004 (GU L 36 del
-7.2.2004, pag. 57).
-
-–
-
-Decisione 98/320/CE della Commissione, del 27 aprile 1998, relativa
-all’organizzazione di un esperimento temporaneo di campionamento e controllo delle sementi in base alle direttive 66/400/CEE, 66/401/CEE,
-66/402/CEE e 69/208/CEE del Consiglio (GU L 140 del 12.05.1998,
-pag. 14), modificata da ultimo dalla decisione 2002/280/CE (GU L 99 del
-16.4.2002, pag. 22).
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-0.916.026.81
-
-–
-
-Regolamento (CE) n. 930/2000 della Commissione, del 4 maggio 2000, che
-stabilisce le modalità di applicazione per quanto riguarda l’ammissibilità
-delle denominazioni varietali delle specie di piante agricole e delle specie di
-ortaggi (GU L 108 del 5.5.2000, pag. 3).
+Decisione 97/125/CE della Commissione, del 24 gennaio 1997, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi
+di piante oleaginose e da fibra e recante modifica della decisione
+87/309/CEE che autorizza l’apposizione delle indicazioni prescritte sugli
+imballaggi delle sementi di alcune specie di piante foraggere (GU L 48 del
+19.2.1997, pag. 35)
 
 –
 
 Decisione 2003/17/CE del Consiglio, del 16 dicembre 2002, relativa
 all’equivalenza delle ispezioni in campo delle colture di sementi effettuate in
-paesi terzi e all’equivalenza delle sementi prodotte in paesi terzi (GU L 8
-del 14.1.2003, pag. 10), modificata da ultimo dal regolamento (CE)
-n. 885/2004 del Consiglio (GU L 168 del 1.5.2004, pag. 1).
+paesi terzi e all’equivalenza delle sementi prodotte in paesi terzi (GU L 8 del
+14.1.2003, pag. 10)
 
 –
 
 Direttiva 2003/90/CE della Commissione, del 6 ottobre 2003, che stabilisce
 modalità di applicazione dell’articolo 7 della direttiva 2002/53/CE del Consiglio per quanto riguarda i caratteri minimi sui quali deve vertere l’esame e
-le condizioni minime per l’esame di alcune varietà delle specie di piante agricole (GU L 254 del 8.10.2003, pag. 7).
+le condizioni minime per l’esame di alcune varietà delle specie di piante
+agricole (GU L 254 dell’8.10.2003, pag. 7)
 
 –
 
-Decisione 2004/266/CE della Commissione, del 17 marzo 2004, che autorizza l’apposizione indelebile delle indicazioni prescritte sugli imballaggi delle
-sementi di piante foraggere (GU L 83 del 20.3.2004, pag. 23).
-
-B. Disposizioni della Svizzera39
-–
-
-Legge federale del 29 aprile 1998 sull’agricoltura, modificata da ultimo il
-20 giugno 2003 (RU 1998 3033).
+Decisione 2004/266/CE della Commissione, del 17 marzo 2004, che autorizza l’apposizione indelebile delle indicazioni prescritte sugli imballaggi
+delle sementi di piante foraggere (GU L 83 del 20.3.2004, pag. 23)
 
 –
 
-Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione, modificata da ultimo
-il 26 novembre 2003 (RU 2003 4921).
+Direttiva 2004/29/CE della Commissione, del 4 marzo 2004, relativa alla
+fissazione dei caratteri e delle condizioni minime per l’esame delle varietà di
+viti (GU L 71 del 10.3.2004, pag. 22)
 
 –
 
-Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole nonché di piante foraggere, modificata da ultimo l’8 marzo 2002 (RU 2002 1489).
+Decisione 2004/842/CE della Commissione, del 1° dicembre 2004, relativa
+alle norme di applicazione con cui gli Stati membri possono autorizzare la
+commercializzazione di sementi appartenenti a varietà per le quali sia stata
+presentata una domanda di iscrizione nel catalogo nazionale delle varietà
+delle specie di piante agricole o delle specie di ortaggi (GU L 362 del
+9.12.2004, pag. 21)
 
 –
 
-Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché
-di barbabietole, modificata da ultimo il 15 maggio 2003 (RU 2003 1404).
+Decisione 2005/834/CE del Consiglio, dell’8 novembre 2005, relativa
+all’equivalenza dei controlli delle selezioni conservatrici effettuati in paesi
+terzi e che modifica la decisione 2003/17/CE (GU L 312 del 29.11.2005,
+pag. 51)
 
-Seconda sezione (riconoscimento reciproco dei certificati)
+–
 
-39
+Direttiva 2006/47/CE della Commissione, del 23 maggio 2006, che fissa le
+condizioni particolari sulla presenza di Avena fatua nelle sementi di cereali
+(GU L 136 del 24.5.2006, pag. 18)
 
-Restano escluse le sementi delle varietà locali la cui commercializzazione è autorizzata in
-Svizzera.
+–
+
+Direttiva 2008/124/CE della Commissione, del 18 dicembre 2008, che limita
+la commercializzazione delle sementi di talune specie di piante foraggere,
+oleaginose e da fibra alle sementi ufficialmente certificate sementi di base o
+sementi certificate (GU L 340 del 19.12.2008, pag. 73)
+
+Commercio di prodotti agricoli. Acc. con la CE
+
+–
+
+0.916.026.81
+
+Regolamento (CE) n. 637/2009 della Commissione, del 22 luglio 2009, che
+stabilisce le modalità di applicazione per quanto riguarda l’ammissibilità
+delle denominazioni varietali delle specie di piante agricole e delle specie di
+ortaggi (GU L 191 del 23.7.2009, pag. 10)
+
+B. Disposizioni della Svizzera42
+–
+
+Legge federale del 29 aprile 1998 sull’agricoltura (RS 910.1)
+
+–
+
+Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (RS 916.151)
+
+–
+
+Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole, delle piante foraggere e degli ortaggi
+(RS 916.151.1)
+
+–
+
+Ordinanza dell’UFAG del 7 dicembre 1998 concernente il catalogo delle
+varietà di cereali, patate, piante foraggere, piante oleaginose e da fibra nonché di barbabietole (RS 916.151.6).
+
+–
+
+Ordinanza del DFE del 2 novembre 2006 concernente la produzione e la
+commercializzazione del materiale di moltiplicazione delle piante di vite
+(RS 916.151.3)
+
+Sezione II (riconoscimento reciproco dei certificati)
+A. Disposizioni dell’Unione
+1. Atti legislativi
+–
+2. Atti non legislativi
+–
+
+B. Disposizioni della Svizzera
+–
+
+C. Certificati richiesti per le importazioni
+–
+
+42
+
+Restano escluse le sementi delle varietà locali di cui è autorizzata la commercializzazione
+in Svizzera.
 
 71
 
@@ -4886,273 +4944,220 @@ Svizzera.
 
 Agricoltura
 
-A. Disposizioni della Comunità europea
-1. Testi di base
-–
+Appendice 243
 
-Direttiva 66/400/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di barbabietole (GU n. 125 dell’11.7.1966,
-pag. 2290/66), modificata da ultimo dalla direttiva 96/72/CE del Consiglio
-(GU n. L 304 del 27.11.1996, pag. 10).
+Autorità di cui all’articolo 2, paragrafo 3
+A. Unione Europea
+Belgio
+Bureau de Coordination Agricole/Landbouwbureau
+BCA/LB
+Rue du Progrès 50/ Vooruitgangstraat 50
+City Atrium, 6ème étage/6de verdieping
+1210 BRUXELLES/BRUSSEL
+e-mail: BCA-LB-COORD@spw.wallonie.be
+Bulgaria
+Executive Agency of Variety Testing,
+Field Inspection and Seed Control
+125, Tzarigradsko Shosse Blvd.
+1113 Sofia
+BULGARIA
+Tel: +359 2 870 03 75
+Fax: +359 2 870 65 17
+e-mail: iasas@iasas.government.bg
+Repubblica Ceca
+Central Institute for Supervising and Testing in Agriculture (Ústřední kontrolní a
+zkušební ústav zemědělský)
+Division of Seed Materials and Planting Stock (Odbor osiv a sadby)
+Za Opravnou 4
+CZ-150 06 Praha 5 – Motol
+Danimarca
+Ministry of Food, Agriculture and Fisheries
+Plant Directorate
+Skovbrynet 20
+DK-2800 Kgs. Lyngby
+Tel: + 45 45 26 36 00
+Fax: + 45 45 26 36 10
+e-mail: meb@pdir.dk
 
-–
-
-Direttiva 66/401/CEE del Consiglio, del 14 giugno 1966, relativa alla commercializzazione delle sementi di piante foraggere (GU n. 125 dell’11.7.1966, pag. 2298/66), modificata da ultimo dalla direttiva 96/72/CE del
-Consiglio (GU n. L 304 del 27.11.1996, pag. 10).
-
-–
-
-Direttiva 69/208/CEE del Consiglio, del 30 giugno 1969, relativa alla commercializzazione delle sementi di piante oleaginose e da fibra (GU n. L 169
-del 10.7.1969, pag. 3), modificata da ultimo dalla direttiva 96/72/CE del
-Consiglio (GU n. L 304 del 27.11.1996, pag. 10).
-
-2. Testi di applicazione
+43
 
 72
 
-–
-
-Direttiva 75/502/CEE della Commissione, del 25 luglio 1975, che limita la
-commercializzazione delle sementi di fienarola dei prati (Poa Pratensis L.)
-alle sementi che sono state ufficialmente certificate «sementi di base» o
-«sementi certificate» (GU n. L 228 del 29.8.1975, pag. 26).
-
-–
-
-Decisione 81/675/CEE: della Commissione, del 28 luglio 1981, che constata
-che alcuni sistemi di chiusura sono «sistemi di chiusura non riutilizzabili» ai
-sensi delle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE, 69/208/CEE e
-70/458/CEE del Consiglio (GU n. L 246 del 29.8.1981, pag. 26), modificata
-da ultimo dalla decisione 86/563/CEE della Commissione (GU n. L 327 del
-22.11.1986, pag. 50).
-
-–
-
-Direttiva 86/109/CEE della Commissione, del 27 febbraio 1986, che limita
-la commercializzazione delle sementi di talune specie di piante foraggere,
-oleaginose e da fibra alle sementi ufficialmente certificate «sementi di base»
-o «sementi certificate» (GU n. L 93 dell’8.4.1986, pag. 21), modificata da
-ultimo dalla direttiva 91/376/CEE della Commissione (GU n. L 203 del
-26.7.1991, pag. 108).
-
-–
-
-Decisione 86/110/CEE della Commissione, del 27 febbraio 1986, relativa
-alle condizioni in cui possono essere previste deroghe al divieto dell’uso di
-etichette CEE per le operazioni di richiusura e rietichettatura degli imballaggi di sementi prodotti in paesi terzi (GU n. L 93 dell’8.4.1986, pag. 23).
-
-–
-
-Decisione 87/309/CEE della Commissione, del 2 giugno 1987, che autorizza
-l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
-alcune specie di piante foraggere (GU n. L 155 del 16.6.1987, pag. 26), modificata da ultimo dalla decisione 97/125/CE della Commissione (GU n. L
-48 del 19.2.1997, pag. 35).
+Nuovo testo giusta l’art. 3 della Dec. n. 2/2010 del Comitato misto per l'agricoltura del 13
+dic. 2010, in vigore per la Svizzera dal 1° gen. 2011 (RU 2011 471).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
 
-–
-
-Decisione 92/195/CEE della Commissione, del 17 marzo 1992, che organizza, in virtù della direttiva 66/401/CEE, relativa alla commercializzazione
-delle sementi di piante foraggere, un esperimento temporaneo riguardante
-l’aumento del peso massimo ammesso per partita (GU n. L 88 del 3.4.1992,
-pag. 59), modificata da ultimo dalla decisione 96/203/CE della Commissione
-(GU n. L 65 del 15.3.1996, pag. 41).
-
-–
-
-Decisione 94/650/CE della Commissione, del 9 settembre 1994, che organizza un esperimento temporaneo per la vendita al consumatore finale di
-sementi alla rinfusa (GU n. L 252 del 28.9.1994, pag. 15), modificata da ultimo dalla decisione 98/174/CE della Commissione (GU n. L 63 del
-4.3.1998, pag. 3).
-
-–
-
-Decisione 95/232/CE della Commissione, del 27 giugno 1995, concernente
-l’organizzazione di un esperimento temporaneo a norma della direttiva
-69/208/CEE del Consiglio, inteso alla determinazione delle condizioni cui
-devono soddisfare le sementi di ibridi e di associazioni varietali di colza e di
-ravizzone (GU n. L 154 del 5.7.1995, pag. 22), modificata da ultimo dalla
-decisione 98/173/CE della Commissione (GU n. L 63 del 4.3.1998, pag. 30).
-
-–
-
-Decisione 96/202/CE della Commissione, del 4 marzo 1996, concernente
-l’organizzazione di un esperimento temporaneo sul tenore massimo di materia inerte nelle sementi di soia (GU n. L 65 del 15.3.1996, pag. 39).
-
-–
-
-Decisione 97/125/CE della Commissione, del 24 gennaio 1997, che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle sementi di
-piante oleaginose e da fibra e recante modifica della decisione 87/309/CEE
-che autorizza l’apposizione delle indicazioni prescritte sugli imballaggi delle
-sementi di alcune specie di piante foraggere (GU n. L 48 del 19.2.1997, pag.
-35).
-
-–
-
-Decisione 98/320/CE della Commissione, del 27 aprile 1998, relativa all’organizzazione di un esperimento temporaneo di campionamento e controllo
-delle sementi in base alle direttive 66/400/CEE, 66/401/CEE, 66/402/CEE e
-69/208/CEE del Consiglio (GU n. L 140 del 12.5.1998, pag. 14).
-
-B. Disposizioni della Svizzera
-–
-
-Legge federale del 29 aprile 1998 sull’agricoltura (RU 1998 3033).
-
-–
-
-Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (RU 1999 420).
-
-–
-
-Ordinanza del DFE del 7 dicembre 1998 concernente le sementi e i tuberiseme delle specie campicole nonché di piante foraggere (RU 1999 781).
-
-–
-
-Libro delle sementi del DFE del 6 giugno 1974, ultima modifica il 7 dicembre 1998 (RU 1999 408).
+Germania
+Bundessortenamt
+Osterfelddamm 80
+30627 Hannover
+Tel: +49511-9566-50
+Fax: +49511 9566-9600
+e-mail: BSA@bundessortenamt.de
+Estonia
+Agricultural Board
+Teaduse 2
+Saku 75501 Harju county
+ESTONIA
+Fax: + 372 6712 604
+Grecia
+Ministry of Rural Development and Food
+Directorate of Plant Production Inputs
+6, Kapnokoptiriou Str
+Athens 10433
+Greece
+Tel: +302102124199,
+Fax: +302102124137
+e-mail: ax2u017@minagric.gr
+Spagna
+Oficina Española de Variedades Vegetales
+Ministerio de Medio Ambiente y Medio Rural y Marino
+c/ Alfonso XII, 62
+28014 Madrid
+Tel: +34913476659
+Fax: +34913476703
+Francia
+GNIS-Service Officiel de Contrôle et de Certification
+44, rue du Louvre
+F - 75001 PARIS
+Tel: + 33 (0) 1 42 33 76 93
+Fax: + 33 (0) 1 40 28 40 16
 
 73
 
 0.916.026.81
-
-Agricoltura
-
-C. Certificati richiesti all’atto delle importazioni
-a) Dalla Comunità europea:
-I documenti previsti dalla decisione 95/514/CE del Consiglio (GU n. L 296 del
-9.12.1995, pag. 34), modificata da ultimo dalla decisione del Consiglio 98/162/CE (GU
-n. L 53 del 24.2.1998, pag. 21).
-b) Dalla Svizzera:
-Le etichette ufficiali d’imballaggio CE o OCSE rilasciate dagli organismi elencati
-all’appendice 2 del presente Allegato nonché, per ciascuna partita di sementi, i bollettini
-arancioni o verdi dell’ISTA o un certificato di analisi equivalente.
+Irlanda
+Department of Agriculture, Fisheries and Food
+Seed Certification Division
+Backweston Farm
+Leixlip
+Co. Kildare
+Republic of Ireland
+Tel: + 353 1 6302900
+Fax: + 353 1 6280634
+Italia
+Ente Nazionale Sementi Elette (ENSE)
+Via Ugo Bassi, n. 8
+20159 MILANO
+ITALIA
+e-mail: aff-gen@ense.it
+Cipro
+Ministry of Agriculture
+Natural Resources and Environment,
+Department of Agriculture
+e-mail: doagrg@da.moa.gov.cy
+Tel: 00357 22 466249
+Fax: 00357 22 343419
+Lettonia
+State Plant Protection Service
+Seed Control Department
+Lielvardes street 36/38
+Riga, LV – 1006
+Tel: +371-67113262
+Fax: +371-67113085
+e-mail: info@vaad.gov.lv
+Lituania
+Ministry of Agriculture
+State Seed and Grain Service
+Ozo 4A,
+LT-08200 Vilnius
+Tel/Fax: (+370 5) 2375631
 
 74
+
+Agricoltura
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 240
 
-Organismi di controllo e di certificazione delle sementi41
-A. Comunità europea
-Belgio
-Ministerie van de Vlaamse
-Gemeenschap
-Administratie Kwaliteit
-Landbouwproductie (AKL)
-Dienst Normering en Controle
-Plantaardige Productie (NCPP)
-WTC III – 12de verd.
-Simon Bolivarlaan 30
-B-1000 Bruxelles
-
-Ministère de la Région Wallonne
-Direction générale de l’agriculture
-Division de la recherche, du développement
-et de la qualité
-Direction de la qualité des produits
-Bloc B
-Rue des Moulins de Meuse 4
-B-5000 Beez
-
-Repubblica Ceca
-Ústřední kontrolní a zkušební ústav zemědělský
-(Central Institute for Supervising and Testing in Agriculture)
-Odbor osiv a sadby (Division of Seed Materials and Planting Stock)
-Za Opravnou 4
-150 06 Prag 5 – Motol
-Danimarca
-Ministeriet for Fødevarer, Landbrug og Fiskeri
-Plantedirektoratet
-Skovbrynet 20
-DK 2800 Kgs. Lyngby
-Germania
-B
-
-40
-41
-
-Senatsverwaltung für Wirtschaft, Arbeit und
-Frauen Fachbereich Landwirtschaft
-Referat IV B 61
-10820 Berlin
-
-Nuovo testo giusta l’art. 1 della Dec. n. 4/2004 del Comitato del 20 lug. 2004
-(RU 2005 239).
-Sementi delle specie definite nelle legislazioni di cui all’appendice 1, prima sezione.
-
+Lussemburgo
+Ministère de l’Agriculture
+Administration des Services Techniques de l’Agriculture
+Service de la Production Végétale
+BP 1904
+L-1019 Luxembourg
+Tel: +352-457172-234
+Fax: +352-457172-341
+Ungheria
+Central Agricultural Office
+Directorate of Plant Production and Horticulture
+1024 Budapest
+Keleti Károly u. 24.
+HUNGARY
+Tel: +36 06 1 336 9114
+Fax: +36 06 1 336 9011
+Malta
+Ministry for Resources and Rural Affairs
+Plant Health Department
+Seeds and other Propagation Material Unit
+National Research and Development Centre
+Għammieri, Marsa MRS 3300
+MALTA
+Tel: +356 25904153
+Fax: +356 25904120.
+e-mail: spmu.mrra@gov.mt
+Paesi Bassi
+Ministry of Agriculture, Nature and Food Quality
+postbox 20401
+2500 EK The Hague Netherlands
+Tel: +31 70 3785776
+Fax: +31 70 3786156
+Austria
+Federal Office for Food Safety (Bundesamt für Ernährungssicherheit),
+Seed Certification Department
+Spargelfeldstrasse 191
+A-1220 Vienna
+Tel: +43 50555 31121
+Fax: +43 50555 34808
+e-mail: saatgut@baes.gv.at
 75
 
 0.916.026.81
 
 Agricoltura
 
-BN
-
-Landwirtschaftskammer
-Nordrhein-Westfalen
-Referat 51 – Landbau
-Anerkennungsstelle NRW
-Edenicher Allee 60
-53115 Bonn
-
-HB
-
-Der Senator für Frauen, Gesundheit, Jugend,
-Soziales und Umweltschutz
-Referat 33
-Grosse Weidestrasse 4–16
-28195 Bremen
-
-FS
-
-Bayerische Landesanstalt für Landwirtschaft
-Institut für Pflanzenbau u. Pflanzenzüchtung
-Amtliche Saatenanerkennung
-Postfach 16 41
-85316 Freising
-
-H
-
-Landwirtschaftskammer Hannover
-Referat 32.1
-Postfach 2 69
-30002 Hannover
-
-HAL
-
-Landesanstalt für Landwirtschaft und
-Gartenbau Sachsen-Anhalt (LLG)
-Abt. 6, Dez. 62
-Prüf- u. Anerkennungsstelle für Saat- u.
-Pflanzgut
-Heinrich-u.-Thomas-Mann-Str.19
-06108 Halle
-
-HH
-
-Freie und Hansestadt Hamburg
-Behörde für Wirtschaft und Arbeit
-Amt Wirtschaft u. Landwirtschaft
-Postfach 11 21 09
-20421 Hamburg
-
-HRO
-
-Landesforschungsanstalt für Landwirtschaft
-und Fischerei
-Mecklenburg-Vorpommern
-Landesanerkennungsstelle f. Saat- u.
-Pflanzgut
-Graf-Lippe-Strasse 1
-18059 Rostock
-
-J
-
-Thüringer Landesanstalt für Landwirtschaft
-Referat Saatgut
-Naumburger Strasse 98
-07743 Jena
+Polonia
+Plant Health and Seed Inspection Service
+General Inspectorate
+Al. Jana Pawła II 11, 00-828 Warszawa
+Tel: 22 652-92-90, 22 620-28-24, 22 620-28-25
+Fax: 22 654-52-21
+e-mail: gi@piorin.gov.pl
+Portogallo
+Direcção-Geral de Agricultura e Desenvolvimento Rural
+Direcção de Serviços de Fitossanidade e de Materiais de Propagação de Plantas
+Edifício 1, Tapada da Ajuda
+1349-018 Lisboa
+Tel: +351 21 361 20 00
+Fax: +351 21 361 32 77 /22
+Romania
+National Inspection for Quality of Seeds
+Ministry of Agriculture and Rural Development
+24 Blvd. Carol I, 70044 Bucharest
+Romania
+Tel: +40 21 3078663
+Fax: +40 21 3078663
+e-mail: incs@madr.ro
+Slovenia
+Ministry for Agriculture,
+Forestry and Food
+Phytosanitary Administration of the Republic of Slovenia
+Einspielerjeva 6
+1000 Ljubljana
+Repubblica Slovacca
+Seed inspection and certification body of the Slovak Republic
+Ústredný kontrolný a skúšobný ústav poľnohospodársky v Bratislave (UKSUP),
+odbor osív a sadív
+Central Controlling and Testing Institute in Agriculture in Braislava,
+Department of Seeds and Planting Materials
+Matúškova 21
+833 16 Bratislava
+Slovenská Republika
+Tel: + 421259880255
 
 76
 
@@ -5160,70 +5165,37 @@ Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
 
-KA
-
-Landwirtschaftliche Untersuchungs- und
-Forschungsanstalt Augustenberg
-Saatgutanerkennungsstelle
-Postfach 43 02 30
-76217 Karlsruhe
-
-KI
-
-Landwirtschaftskammer
-Schleswig-Holstein
-Abteilung Pflanzenbau
-Fachbereich Saatgutwesen
-Am Kamp 9
-24783 Osterrönfeld
-
-KH
-
-Landwirtschaftskammer
-Rheinland-Pfalz
-Amtliche Saatenanerkennung
-Postfach 18 51
-55508 Bad Kreuznach
-
-KS
-
-Hessisches Dienstleistungszentrum
-für Landwirtschaft, Gartenbau und
-Naturschutz
-Kölnische Strasse 48–50
-34117 Kassel
-
-MEI
-
-Sächsische Landesanstalt für Landwirtschaft
-Fachbereich 4, Ref. 43
-Saatgut- und Sortenwesen
-Waldheimer Str. 219
-01683 Nossen
-
-OL
-
-Landwirtschaftskammer Weser-Ems
-Fachbereich 3.10
-Anerkennungsstelle
-Postfach 25 49
-26015 Oldenburg
-
-SB
-
-Landwirtschaftskammer
-für das Saarland
-Lessingstrasse 12
-66121 Saarbrücken
-
-TF
-
-Landesamt für Verbraucherschutz
-und Landwirtschaft
-Referat 45 – Saatenanerkennung
-Verwaltungszentrum – Teilbereich C
-Steinplatz 1
-15838 Wünsdorf
+Finlandia
+Ministry of Agriculture and Forestry
+Department of Food and Health
+PO Box 30
+FI - 00023 GOVERNMENT
+FINLAND
+Tel: +358-9-16001
+Fax: +358-9-1605 3338
+e-mail: elo.kirjaamo@mmm.fi
+Svezia
+Swedish Board of Agriculture (Jordbruksverket)
+Seed Division
+Box 83
+SE-268 22 Svalöv
+SWEDEN
+Fax: + 46 - (0)36 - 15 83 08
+e-mail: utsadeskontroll@jordbruksverket.se
+Regno Unito
+Food and Environment Research Agency
+Seed Certification Team
+Whitehouse Lane, Huntingdon Road
+Cambridge CB3 0LF
+Tel: +44(0)1223 342379
+Fax: +44(0)1223 342386
+e-mail: seed.cert@fera.gsi.gov.uk
+B. Svizzera
+Ufficio federale dell’agricoltura UFAG
+Certificazione, protezione dei vegetali e delle varietà
+CH – 3003 Berna
+Tel: (41) 31 322 25 50
+Fax: (41) 31 322 26 34
 
 77
 
@@ -5231,270 +5203,70 @@ Steinplatz 1
 
 Agricoltura
 
-Estonia
-Taimetoodangu Inspektsioon
-(Estonian Plant Production Inspectorate (PPI))
-Vabaduse plats 4
-71020 Viljandi
-1. Seed Certification Department (sementi, ad eccezione dei tuberi-semi di patate)
-2. Plant Health Department (solo tuberi-semi di patate)
-Grecia
-Ministry of Rural Development and Food
-Directorate General of Plant Production
-Directorate of Inputs of Crop Production
-2 Acharnon Street
-101 76 Athen
-Spagna
-Ministerio de Agricultura, Pesca y Alimentación
-Oficina española de variedades vegetales Madrid
-Generalidad de Cataluña
-Dirección General de la Producción Agraria Barcelona
-Comunidad Autónoma de País Vasco
-Dirección de Agricultura Vitoria-Alava
-Junta de Galicia
-Dirección General de Producción Agropecuaria Santiago de Compostela
-Gobierno de Cantabria
-Dirección General de Agricultura Santander
-Principado de Asturias
-Dirección General de Agroalimentación Oviedo
-Junta de Andalucía
-Dirección General de la Producción Agraria Sevilla
-Comunidad Autonoma de Murcia
-Dirección General de Agricultura e Industrias Agrarias Murcia
-Diputacion General de Aragón
-Dirección General de Tecnología Agraria Zaragoza
-Junta de Comunidades de Castilla-La Mancha
-Dirección General de la Producción Agraria Toledo
-Generalidad Valenciana
-Dirección General de Inovación Agraria y Ganadería Valencia
-Gobierno de La Rioja
-Dirección General de Desarrollo Rural Logroño
-Junta de Extremadura
-Dirección General de Producción, Investigación y Formación Agraria Mérida
-78
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-0.916.026.81
-
-Gobierno de Canarias
-Dirección General de Desarrollo Agrícola Santa Cruz de Tenerife
-Junta de Castilla y León
-Dirección General de Producción Agropecuaria Valladolid
-Gobierno Balear
-Dirección General de Agricultura Palma de Mallorca
-Comunidad de Madrid
-Dirección General de Agricultura Madrid
-Comunidad Foral de Navarra
-Dirección General de Agricultura y Ganadería Pamplona
-Francia
-Ministère de l’Agriculture, de l’Alimentation, de la Pêche et des Affaires Rurales
-Service Officiel de Contrôle et de Certification (SOC)
-Paris
-Irlanda
-The Department of Agriculture and Food
-Agriculture House
-Kildare Street
-Dublin 2
-Italia
-Ente Nazionale Sementi Elette (ENSE)
-Milano
-Cipro
-Ministerium für Landwirtschaft, natürliche Ressourcen und Umwelt
-Abteilung Landwirtschaft
-1412, Nicosia
-Lettonia
-Valsts Augu Aizsardzības dienests (State Plant Protection Service)
-Republikas lauk. 2
-1981 Riga
-Lituania
-Valstybinė sėklų ir grūdų tarnyba prie Žemės ūkio ministerijos
-(State Seed and Grain Service under the Ministry of Agriculture)
-V.Kudirkos 18
-2600 Vilnius
-
-79
-
-0.916.026.81
-
-Lussemburgo
-L’Administration des Services Techniques de l’Agriculture (ASTA)
-Service de la Production Végétale
-Luxemburg
-Ungheria
-Országos Mezőgazdasági Minősítő Intézet
-(National Institute for Agricultural Quality Control)
-Keleti Károly u. 24.
-Pf. 30, 93
-H-1525 Budapest 114.
-Malta
-Agricultural Services Laboratories,
-Agricultural Services & Rural Development Division,
-Ministry for Rural Affairs and the Environment
-Ghammieri
-Marsa
-Paesi Bassi
-Nederlandse Algemene Keuringsdienst voor zaaizaad en pootgoed van
-landbouwgewassen (NAK)
-Emmeloord
-Austria
-Bundesamt für Ernährungssicherheit
-Spargelfeldstrasse 191, PO Box 400
-1226 Wien
-Polonia
-Państwowa Inspekcja Ochrony Roślin i Nasiennictwa
-(State Plant Health and Seed Inspection Service)
-Ul. Wspólna 30
-00-930 Warszawa
-Portogallo
-Ministério da Agricultura, Desenvolvimento Rural e Pescas
-Direcção Geral de Protecção das Culturas
-Edificio I
-Tapada da Ajuda
-1349-018 Lisboa
-
-80
-
-Agricoltura
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-0.916.026.81
-
-Slovenia
-Kmetijski inštitut Slovenije (Agricultural institute of Slovenia)
-Hacquetova 17
-1000 Ljubljana
-Repubblica Slovacca
-Ústredný kontrolný a skúšobný ústav poľnohospodársky
-(Central Controlling and Testing Institute in Agriculture)
-Odbor osív a sadív (Department of Seeds and Planting Material)
-Matúškova 21
-833 16 Bratislava
-Finlandia
-Kasvintuotannon tarkastuskeskus (KTTK)/Kontrollcentralen för växtproduktion
-Siementarkastusosasto/Frökontrollavdelingen
-BO Box 111
-32201 Loimaa
-Svezia
-a)
-
-Sementi, ad eccezione dei tuberi-semi di patate
-Statens utsädeskontroll (SUK)
-(Swedish Seed Testing and Certification Institute)
-Svalöv
-Frökontrollen Mellansverige AB
-Örebro
-
-b)
-
-Tuberi-semi di patate
-Statens utsädeskontroll (SUK)
-(Swedish Seed Testing and Certification Institute)
-Svalöv
-
-Regno Unito
-Inghilterra e Galles
-a)
-
-Sementi, ad eccezione dei tuberi-semi di patate
-Department for Environment, Food and Rural Affairs
-Plant Varieties and Seeds Division
-Cambridge
-
-b)
-
-Tuberi-semi di patate
-Department for Environment, Food and Rural Affairs
-Plant Health Division
-York
-
-81
-
-0.916.026.81
-
-Scozia
-Scottish Executive
-Environment and Rural Affairs Department
-Edinburgh
-Irlanda del Nord
-Department of Agriculture and Rural Development
-Environmental Policy
-Belfast
-
-B. Svizzera
-Schweiz
-Ufficio federale dell’agricoltura
-Servizio per sementi e piante
-CH-3003 Berna
-Tel. +41-31-3222550
-Fax: +41 -31-3222634
-
-82
-
-Agricoltura
-
-Commercio di prodotti agricoli. Acc. con la CE
-
-0.916.026.81
-Appendice 342
+Appendice 344
 
 Deroghe
-Deroghe comunitarie ammesse dalla Svizzera
+Deroghe dell’Unione europea ammesse dalla Svizzera45
 a)
 
-42
+44
+45
 
-che dispensano taluni Stati membri dall’obbligo di applicare, ad alcune specie, le disposizioni delle direttive 66/401/CEE, 66/402/CEE e 2002/57/CE
-del Consiglio relative alla commercializzazione delle sementi rispettivamente di piante foraggere, di cereali, di piante oleaginose e da fibra:
-– decisione 69/270/CEE della Commissione (GU L 220 del 1.9.1969,
+78
+
+che dispensano alcuni Stati membri dall’obbligo di applicare, ad alcune specie, le disposizioni delle direttive 66/401/CEE, 66/402/CEE, 68/193/CEE,
+2002/54/CE e 2002/57/CE del Consiglio relative alla commercializzazione
+delle sementi di piante foraggere, di cereali, della vite, delle sementi di barbabietole, di piante oleaginose e da fibra:
+– decisione 69/270/CEE della Commissione (GU L 220 dell’1.9.1969,
 pag. 8)
-– decisione 69/271/CEE della Commissione (GU L 220 del 1.9.1969,
+– decisione 69/271/CEE della Commissione (GU L 220 dell’1.9.1969,
 pag. 9)
-– decisione 69/272/CEE della Commissione (GU L 220 del 1.9.1969,
+– decisione 69/272/CEE della Commissione (GU L 220 dell’1.9.1969,
 pag. 10)
 – decisione 70/47/CEE della Commissione (GU L 13 del 19.1.1970,
-pag. 26), modificata da ultimo dalla decisione 80/301/CEE (GU L 68
-del 14.3.1980, pag. 30)
-– decisione 70/48/EEC della Commissione (GU L 13 del 19.1.1970,
+pag. 26)
+– decisione 70/48/CEE della Commissione (GU L 13 del 19.1.1970,
 pag. 27)
-– decisione 70/49/CEE della Commissione, GU L 13 del 19.1.1970,
+– decisione 70/49/CEE della Commissione (GU L 13 del 19.1.1970,
 pag. 28)
-– decisione 70/93/CEE della Commissione, GU L 25 del 2.2.1970,
+– decisione 70/93/CEE della Commissione (GU L 25 del 2.2.1970,
 pag. 16)
-– decisione 70/94/CEE della Commissione, GU L 25 del 2.2.1970,
+– decisione 70/94/CEE della Commissione (GU L 25 del 2.2.1970,
 pag. 17)
-– decisione 70/481/CEE della Commissione, GU L 237 del 28.10.1970,
+– decisione 70/481/CEE della Commissione (GU L 237 del 28.10.1970,
 pag. 29)
-– decisione 73/123/CEE della Commissione, GU L 145 del 2.6.1973,
+– decisione 73/123/CEE della Commissione (GU L 145 del 2.6.1973,
 pag. 43)
 – decisione 74/5/CEE della Commissione (GU L 12 del 15.1.1974,
 pag. 13)
 – decisione 74/360/CEE della Commissione (GU L 196 del 19.7.1974,
-pag. 18), modificata da ultimo dalla decisione 2003/234/CE
+pag. 18)
 – decisione 74/361/CEE della Commissione (GU L 196 del 19.7.1974,
 pag. 19)
 – decisione 74/362/CEE della Commissione (GU L 196 del 19.7.1974,
 pag. 20)
-– decisione 74/491/CEE della Commissione (GU L 267 del 3.10.1974,
-pag. 18)
 
-Nuovo testo giusta l’art. 1 della Dec. n. 4/2004 del Comitato del 20 lug. 2004
-(RU 2005 239).
+Nuovo testo giusta l’art. 3 della Dec. n. 2/2010 del Comitato misto per l'agricoltura del 13
+dic. 2010, in vigore per la Svizzera dal 1° gen. 2011 (RU 2011 471).
+Qualunque riferimento a un atto si intende, salvo diversa indicazione, come un riferimento a tale atto quale modificato prima del 31.7.2010.
 
-83
+Commercio di prodotti agricoli. Acc. con la CE
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
 0.916.026.81
-–
-–
-–
-–
-–
 
-84
-
-Agricoltura
-
+decisione 74/491/CEE della Commissione (GU L 267 del 3.10.1974,
+pag. 18)
 decisione 74/532/CEE della Commissione (GU L 299 del 7.11.1974,
 pag. 14)
 decisione 80/301/CEE della Commissione (GU L 68 del 14.3.1980,
@@ -5503,29 +5275,38 @@ decisione 80/512/CEE della Commissione (GU L 126 del 21.5.1980,
 pag. 15)
 decisione 86/153/CEE della Commissione (GU L 115 del 3.5.1986,
 pag. 26)
-decisione 89/101/CE della Commissione (GU L 38 del 10.2.1989,
-pag. 37);
+decisione 89/101/CEE della Commissione (GU L 38 del 10.2.1989,
+pag. 37)
+decisione 2005/325/CE della Commissione (GU L 109 del 29.4.2005,
+pag. 1)
+decisione 2005/886/CE della Commissione (GU L 326 del 13.12.2005,
+pag. 39)
+decisione 2005/931/CE della Commissione (GU L 340 del 23.12.2005,
+pag. 67)
+decisione 2008/462/CE della Commissione (GU L 109 del 29.4.2005,
+pag. 33);
 
 b)
 
-che autorizzano taluni Stati membri a limitare la commercializzazione delle
-sementi di alcune varietà (cfr. Catalogo comune delle varietà delle specie di
-piante agricole, ventiduesima edizione integrale, colonna 4 (GU C 91 A del
-16.4.2003, pag. 1);
+che autorizzano alcuni Stati membri a limitare la commercializzazione delle
+sementi di alcune varietà [v. Catalogo comune delle varietà delle specie di
+piante agricole – ventottesima edizione integrale, colonna 4 (GU C 302A del
+12.12.2009, pag. 1)];
 
 c)
 
 che autorizzano alcuni Stati membri ad adottare disposizioni più restrittive
 per quanto riguarda la presenza di Avena fatua nelle sementi di cereali:
 – decisione 74/269/CEE della Commissione (GU L 141 del 24.5.1974,
-pag. 20), modificata dalla decisione 78/512/CEE (GU L 157 del
-15.6.1978, pag. 35)
+pag. 20)
 – decisione 74/531/CEE della Commissione (GU L 299 del 7.11.1974,
 pag. 13)
-– decisione 95/75/CEE della Commissione (GU L 60 del 18.3.1995,
+– decisione 95/75/CE della Commissione (GU L 60 del 18.3.1995,
 pag. 30)
 – decisione 96/334/CE della Commissione (GU L 127 del 25.5.1996,
-pag. 39);
+pag. 39)
+– decisione 2005/200/CE della Commissione (GU L 70 del 16.3.2005,
+pag. 19);
 
 d)
 
@@ -5536,50 +5317,70 @@ del Consiglio contro alcune malattie:
 – decisione 2004/3/CE della Commissione (GU L 2 del 6.1.2004,
 pag. 47);
 
+79
+
+0.916.026.81
+
+80
+
+Agricoltura
+
 e)
 
-che autorizzano ad accertare sulla base dei risultati delle analisi di sementi e
-plantule, l’osservanza delle norme di purezza varietale per le sementi di varietà apomittiche monoclonali di Poa pratensis:
+che autorizzano ad accertare, sulla base dei risultati delle analisi di sementi e
+plantule, l’osservanza delle norme di purezza varietale per le sementi di
+varietà apomittiche monoclonali di Poa pratensis:
 – decisione 85/370/CEE della Commissione (GU L 209 del 6.8.1985,
-pag. 41).
+pag. 41);
+
+f)
+
+che dispensano il Regno Unito da taluni obblighi in materia di applicazione
+delle direttive 66/402/CEE e 2002/57/CE del Consiglio per quanto concerne
+l’Avena strigosa Schreb.:
+– decisione 2009/786/CE della Commissione del 26 ottobre 2009
+(GU L 281 del 28.10.2009, pag. 5);
+
+g)
+
+che dispensano la Lettonia dall’obbligo di applicare le direttive 66/402/CEE
+e 2002/57/CE del Consiglio per quanto riguarda le specie Avena strigosa
+Schreb., Brassica nigra (L.) Koch e Helianthus annuus L.:
+– decisione 2010/198/UE della Commissione del 6 aprile 2010 (GU L 84
+del 7.4.2010, pag. 37).
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 443
+Appendice 446
 
-Elenco dei paesi terzi44
+Elenco dei paesi terzi47
 Argentina
 Australia
-Bulgaria
 Canada
 Cile
 Croazia
 Israele
 Marocco
 Nuova Zelanda
-Romania
 Serbia e Montenegro
-Stati Uniti d’America
 Sudafrica
 Turchia
+Stati Uniti d’America
 Uruguay
 
-43
-44
+46
+47
 
-Nuovo testo giusta l’art. 1 della Dec. n. 4/2004 del Comitato del 20 lug. 2004
-(RU 2005 239).
-Il riconoscimento si basa, per quanto riguarda l’ispezione in campo delle colture di
+Nuovo testo giusta l’art. 3 della Dec. n. 2/2010 del Comitato misto per l'agricoltura del 13
+dic. 2010, in vigore per la Svizzera dal 1° gen. 2011 (RU 2011 471).
+Il riconoscimento si basa, per quanto riguarda le ispezioni in campo delle colture di
 sementi e le sementi prodotte, sulla decisione 2003/17/CE del Consiglio (GU L 8 del
-14.1.2003, pag. 10), modificata da ultimo dalla decisione 885/2004/CE del Consiglio
-(GU L 168 del 1.5.2004, pag. 1) e, per quanto riguarda il controllo della selezione
-conservatrice delle varietà, sulla decisione 97/788/CE del Consiglio (GU L 322 del
-25.11.1998, pag. 39), modificata da ultimo dalla decisione 2004/120/CE della
-Commissione, del 29 gennaio 2004 (GU L 36 del 7.2.2004, pag. 57). Nel caso della
-Norvegia si applica l’Acc. sullo Spazio economico europeo.
+14.1.2003, pag. 10) e, per quanto riguarda i controlli delle selezioni conservatrici, sulla
+decisione 2005/834/CE del Consiglio (GU L 312 del 29.11.2005, pag. 51). Nel caso
+della Norvegia si applica l’accordo sullo Spazio economico europeo.
 
-85
+81
 
 0.916.026.81
 
@@ -5592,27 +5393,27 @@ Art. 1
 Le Parti convengono, sulla base dei principi di non discriminazione e di reciprocità, di
 agevolare e di favorire i rispettivi flussi commerciali di prodotti vitivinicoli originari
 dei loro territori alle condizioni stabilite nel presente Allegato.
-Art. 245
+Art. 248
 Il presente allegato si applica ai prodotti vitivinicoli quali definiti dalle disposizioni
 legislative di cui all’appendice 4.
 Art. 3
 Ai fini del presente Allegato e fatte salve disposizioni contrarie previste dall’Allegato, si intende per:
-a)46 «prodotto vitivinicolo originario di» se tale dicitura è seguita dal nome di
+a)49 «prodotto vitivinicolo originario di» se tale dicitura è seguita dal nome di
 una delle Parti: un prodotto ai sensi dell’articolo 2, elaborato nel territorio
 della suddetta Parte ed ottenuto da uve raccolte esclusivamente su tale territorio o su un territorio definito all’appendice 5, in conformità con le disposizioni del presente allegato;
-b)47 «indicazione geografica»: un’indicazione, inclusa la denominazione d’origine, ai sensi dell’articolo 22 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale che interessano il commercio, allegato all’Accordo che istituisce l’Organizzazione mondiale del commercio48 (denominato in appresso
+b)50 «indicazione geografica»: un’indicazione, inclusa la denominazione d’origine, ai sensi dell’articolo 22 dell’Accordo sugli aspetti dei diritti di proprietà intellettuale che interessano il commercio, allegato all’Accordo che istituisce l’Organizzazione mondiale del commercio51 (denominato in appresso
 «Accordo ADPIC»), che è riconosciuta dalle disposizioni legislative o regolamentari di una delle Parti per la designazione e la presentazione di un
 prodotto vitivinicolo di cui all’articolo 2, originario del suo territorio o di un
 territorio definito all’appendice 5;
 c)
 
-45
-
-46
-47
 48
 
-86
+49
+50
+51
+
+82
 
 «dicitura tradizionale»: una denominazione di uso tradizionale, che si riferisce in particolare a un metodo di produzione o alla qualità, al colore o al tipo
 di un prodotto vitivinicolo di cui all’articolo 2 e che è riconosciuta dalle disposizioni legislative e regolamentari di una Parte per la designazione e la
@@ -5672,7 +5473,7 @@ commercializzazione degli stessi.
 tali atti o alla loro applicazione, non si applicano ai fini del presente Allegato.
 4. Il presente Allegato non pregiudica l’applicazione delle norme nazionali o comunitarie concernenti la fiscalità, né le relative misure di controllo.
 
-87
+83
 
 0.916.026.81
 
@@ -5681,7 +5482,7 @@ Agricoltura
 Titolo II
 Protezione reciproca delle denominazioni dei prodotti vitivinicoli
 di cui all’articolo 2
-Art. 549
+Art. 552
 1. Le Parti adottano tutte le misure necessarie, a norma del presente allegato, per
 garantire la protezione reciproca delle denominazioni di cui all’articolo 6 utilizzate
 per la designazione e la presentazione dei prodotti vitivinicoli di cui all’articolo 2,
@@ -5725,9 +5526,9 @@ disciplinato dal Paese di origine e che il consumatore non sia indotto erroneame
 5. La protezione di una dicitura tradizionale si applica esclusivamente alla lingua o
 alle lingue in cui essa figura nell’appendice 2.
 
-49
+52
 
-88
+84
 
 Nuovo testo giusta l'art. 1 n. 8 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -5764,10 +5565,10 @@ dell’Accordo il 1° giugno 2002, l’uso della parola «Champagne» per design
 presentare alcuni vini originari del cantone di Vaud in Svizzera, a condizione che
 essi non siano commercializzati sul territorio della Comunità e che il consumatore
 non sia indotto in errore circa la vera origine del vino.
-Art. 650
+Art. 653
 Sono protette le seguenti denominazioni:
 
-50
+53
 
 a)
 
@@ -5785,7 +5586,7 @@ Nuovo testo giusta l'art. 1 n. 8 dell'Acc. del 14 mag. 2009 tra la Confederazion
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
 1° giu. 2009 (RU 2009 4925).
 
-89
+85
 
 0.916.026.81
 –
@@ -5800,7 +5601,7 @@ i termini specifici che figurano nell’appendice 2,
 le indicazioni geografiche che figurano nell’appendice 2,
 le diciture tradizionali che figurano nell’appendice 2.
 
-Art. 751
+Art. 754
 1. La registrazione di un marchio per un prodotto vitivinicolo, ai sensi
 dell’articolo 2, che contiene o che consiste in un’indicazione geografica o in una
 dicitura tradizionale protetta in virtù del presente allegato è rifiutata se il prodotto in
@@ -5833,9 +5634,9 @@ conferita dal presente Allegato si estende alle persone fisiche e giuridiche non
 alle federazioni, associazioni e organizzazioni di produttori, di commercianti o di
 consumatori che hanno sede nel territorio dell’altra Parte.
 
-51
+54
 
-90
+86
 
 Nuovo testo giusta l'art. 1 n. 8 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -5893,7 +5694,7 @@ c)
 «autorità di contatto»: l’organismo o l’autorità competente designata da una
 Parte per garantire gli opportuni collegamenti con l’autorità di contatto
 dell’altra Parte;
-91
+87
 
 0.916.026.81
 
@@ -5930,7 +5731,7 @@ natura e frequenza.
 3. Le Parti adottano le misure adeguate per agevolare il lavoro dei funzionari delle
 loro autorità competenti, soprattutto affinché questi ultimi:
 
-92
+88
 
 –
 
@@ -6008,7 +5809,7 @@ per ottenere, dagli uffici delle autorità competenti della Parte in cui l’aut
 interpellata è stabilita, informazioni in merito alla corretta applicazione della
 normativa sugli scambi di prodotti vitivinicoli o ad azioni di controllo, come
 pure per effettuare copie dei documenti di trasporto e di altri documenti o estratti di registri, oppure
-93
+89
 
 0.916.026.81
 –
@@ -6065,14 +5866,14 @@ risponda direttamente alle domande motivate o alle comunicazioni ad essa
 rivolte da un’autorità competente dell’altra Parte.
 
 In questi casi, le autorità in questione informano immediatamente l’autorità di contatto della Parte interessata.
-7. 52 Le informazioni che figurano nella banca dati analitica di ciascuna delle Parti,
+7. 55 Le informazioni che figurano nella banca dati analitica di ciascuna delle Parti,
 compresi i dati ottenuti analizzando i propri prodotti vitivinicoli rispettivi, vengono
 messe a disposizione dei laboratori a tal fine designati dalle Parti quando essi ne
 fanno richiesta.
 
-52
+55
 
-94
+90
 
 Introdotto dall'art. 1 n. 9 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -6138,7 +5939,7 @@ sotto forma di documenti, di copie certificate conformi, di relazioni e di testi
 2. I documenti di cui al paragrafo 1 possono essere sostituiti da dati informatizzati
 prodotti, sotto qualsiasi forma, agli stessi fini.
 
-95
+91
 
 0.916.026.81
 
@@ -6191,7 +5992,7 @@ Art. 22
 1. Nell’ambito dell’applicazione dei sottotitoli II e III, l’autorità competente di una
 Parte può chiedere a un’autorità competente dell’altra Parte di procedere a un prelievo di campioni conformemente alle pertinenti disposizioni di tale Parte.
 
-96
+92
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -6232,7 +6033,7 @@ I titoli I e II non si applicano ai prodotti vitivinicoli di cui all’articolo 
 a)
 
 in transito sul territorio di una delle Parti,
-97
+93
 
 0.916.026.81
 
@@ -6277,7 +6078,7 @@ Parti, ma vietato dal presente Allegato, possono essere commercializzati fino ad
 esaurimento delle scorte.
 2. Fatte salve disposizioni contrarie adottate dal Comitato, la commercializzazione
 dei prodotti vitivinicoli prodotti, elaborati, designati e presentati a norma del presente Allegato, ma la cui produzione, elaborazione, designazione e presentazione non
-98
+94
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -6299,26 +6100,33 @@ misure di cui al paragrafo 3 può adottare gli opportuni provvedimenti cautelari
 consentire l’applicazione del presente Allegato.
 Art. 30
 L’applicazione dello scambio di lettere tra la Comunità e la Svizzera, relativo alla
-cooperazione in materia di controllo ufficiale dei vini, firmato il 15 ottobre 198453 a
+cooperazione in materia di controllo ufficiale dei vini, firmato il 15 ottobre 198456 a
 Bruxelles, è sospesa finché sarà in vigore il presente Allegato.
 
-53
+56
 
 RS 0.817.423
 
-99
+95
 
 0.916.026.81
 
 Agricoltura
 
-Appendice 154
+Appendice 157
 
 Elenco degli atti di cui all’articolo 4, relativi ai prodotti
-vitivinicoli55
+vitivinicoli58
 A. Atti applicabili all’importazione e alla commercializzazione
 in Svizzera dei prodotti vitivinicoli originari della Comunità
 Atti ai quali si fa riferimento
+
+57
+
+58
+
+96
+
 1.
 
 Direttiva 75/106/CEE del Consiglio, del 19 dicembre 1974, per il ravvicinamento delle legislazioni degli Stati membri relative al precondizionamento
@@ -6354,12 +6162,6 @@ nei prodotti alimentari (GU L 237 del 17.3.2007), modificata da ultimo dalla
 direttiva 2006/52/CE del Parlamento europeo e del Consiglio del 5 luglio
 2006 (GU L 204 del 26.7.2006, pag. 10, rettificata in GU L 78 del
 17.3.2007, pag. 32.
-
-54
-
-55
-
-100
 
 Nuovo testo giusta l'art. 1 n. 10 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -6418,7 +6220,7 @@ pag. 1), modificato da ultimo dal regolamento (CE) n. 1216/2005 (GU L 199
 del 29.7.2005, pag. 32).
 15. Regolamento (CE) n. 1607/2000 della Commissione, del 24 luglio 2000, recante modalità di applicazione del regolamento (CE) n. 1493/1999 relativo
 all’organizzazione comune del mercato vitivinicolo, in particolare in ordine
-101
+97
 
 0.916.026.81
 
@@ -6459,7 +6261,7 @@ prodotto vitivinicolo, conformemente alla direttiva 89/396/CEE del
 Consiglio (GU L 186 del 30.6.1989, pag. 21).
 18.
 
-102
+98
 
 Regolamento (CE) n. 753/2002 della Commissione, del 29 aprile 2002, che
 fissa talune modalità di applicazione del regolamento (CE) n. 1493/1999 del
@@ -6508,7 +6310,7 @@ nominale inferiore o uguale a 60 litri, l’indicazione dell’importatore di
 cui all’allegato VII, sezione A, punto 3, lettera b), secondo trattino, può
 essere sostituita da quella del produttore, del cantiniere, del commerciante o dell’imbottigliatore svizzero;
 
-103
+99
 
 0.916.026.81
 
@@ -6547,7 +6349,7 @@ prodotti vitivinicoli e alla tenuta dei registri nel settore vitivinicolo (GU L 
 163 del 30.4.2004, pag. 56).
 Ai fini dell’allegato, il regolamento è adattato come segue:
 
-104
+100
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -6570,13 +6372,13 @@ c)
 laddove il regolamento si riferisce a uno «Stato membro» o a «Stati membri», o a «disposizioni comunitarie o nazionali» (o «norme comunitarie o
 nazionali»), tali diciture si considerano riferite anche alla Svizzera o alla legislazione svizzera.
 
-105
+101
 
 0.916.026.81
 
 Agricoltura
 
-Appendice 256
+Appendice 259
 
 Denominazioni protette di cui all’articolo 6
 A. Denominazioni protette per i prodotti vitivinicoli originari della
@@ -6608,9 +6410,9 @@ del 20.12.2006, pag. 1):
 – «vin doux naturel».
 1.3 Il termine «Crémant».
 
-56
+59
 
-106
+102
 
 Aggiornato dall'art. 1 n. 11, 12, 13 dell'Acc. del 14 mag. 2009 tra la Confederazione
 Svizzera e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore
@@ -6620,7 +6422,7 @@ Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
 
-II.57 Indicazioni geografiche e diciture tradizionali per Stato membro
+II.60 Indicazioni geografiche e diciture tradizionali per Stato membro
 I.
 
 Vini originari della Germania
@@ -6711,13 +6513,13 @@ Hessische Bergstrasse
 Mittelrhein
 Mosel-Saar-Ruwer
 Nahe
-57
+60
 
 Secondo quanto disposto, in primo luogo, all’art. 14, par. 1, lett. c), e agli art. 24, 28 e 29
 del regolamento (CE) n. 753/2002 con riguardo alle menzioni tradizionali comunitarie e,
 in secondo luogo, all’art. 28, lett. a), e all’art. 31 con riguardo alle unità geografiche.
 
-107
+103
 
 0.916.026.81
 
@@ -6792,7 +6594,7 @@ Fürstenlager
 Guldenzoll
 Hemsberg
 Herrenberg
-108
+104
 
 Höllberg
 Kalkgasse
@@ -6893,7 +6695,7 @@ Kestert
 Koblenz
 Königswinter
 Lahnstein
-109
+105
 
 0.916.026.81
 Langscheid
@@ -6967,7 +6769,7 @@ Probstberg
 (d) Einzellagen:
 Abteiberg
 Adler
-110
+106
 
 Römerlay
 Rosenhang
@@ -7079,7 +6881,7 @@ Meisenberg
 Monteneubel
 Moullay-Hofberg
 Mühlenberg
-111
+107
 
 0.916.026.81
 Niederberg
@@ -7129,7 +6931,7 @@ Brodenbach
 Bruttig-Fankel
 Bullay
 Burg
-112
+108
 
 Agricoltura
 
@@ -7278,7 +7080,7 @@ Oberfell
 Obermennig
 Oberperl
 Ockfen
-113
+109
 
 0.916.026.81
 Olewig
@@ -7330,7 +7132,7 @@ Pfarrgarten
 Rosengarten
 Schlosskapelle
 Sonnenborn
-114
+110
 
 Agricoltura
 
@@ -7465,7 +7267,7 @@ Boos
 Bosenheim
 Braunweiler
 Bretzenheim
-115
+111
 
 0.916.026.81
 Burg Layen
@@ -7557,7 +7359,7 @@ Burgweg
 Daubhaus
 Deutelsberg
 Erntebringer
-116
+112
 
 Gottesthal
 Heiligenstock
@@ -7654,7 +7456,7 @@ Auflangen
 Bergkloster
 Burg Rodenstein
 Domblick
-117
+113
 
 0.916.026.81
 Domherr
@@ -7704,7 +7506,7 @@ Geyersberg
 Goldberg
 Goldenes Horn
 Goldgrube
-118
+114
 
 Agricoltura
 
@@ -7853,7 +7655,7 @@ Tafelstein
 Teufelspfad
 Vogelsang
 Wartberg
-119
+115
 
 0.916.026.81
 Wingertstor
@@ -7903,7 +7705,7 @@ Engelstadt
 Ensheim
 Eppelsheim
 Erbes-Büdesheim
-120
+116
 
 Agricoltura
 
@@ -8050,7 +7852,7 @@ Hofstück
 Höllenpfad
 Honigsäckel
 Kloster
-121
+117
 
 0.916.026.81
 Liebfrauenberg
@@ -8100,7 +7902,7 @@ Heilig Kreuz
 Heiligenberg
 Held
 Herrenberg
-122
+118
 
 Agricoltura
 
@@ -8246,7 +8048,7 @@ Freimersheim
 Freinsheim
 Freisbach
 Friedelsheim
-123
+119
 
 0.916.026.81
 Gauersheim
@@ -8296,7 +8098,7 @@ Kindenheim
 Kirchheim an der
 Weinstrasse
 Kirchheimbolanden
-124
+120
 
 Agricoltura
 
@@ -8437,7 +8239,7 @@ First
 Fischer
 Fürstenberg
 Glatzen
-125
+121
 
 0.916.026.81
 
@@ -8540,7 +8342,7 @@ Bürgstadt
 Castell
 Dampfach
 
-126
+122
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -8639,7 +8441,7 @@ Kleinochsenfurt
 Klingenberg
 Knetzgau
 Köhler
-127
+123
 
 0.916.026.81
 Kolitzheim
@@ -8689,7 +8491,7 @@ Obernau
 Obernbreit
 Oberntief
 Oberschleichach
-128
+124
 
 Agricoltura
 
@@ -8831,7 +8633,7 @@ Schalkstein
 Schozachtal
 Sonnenbühl
 Stautenberg
-129
+125
 
 0.916.026.81
 Stromberg
@@ -8933,7 +8735,7 @@ Auenstein
 Baach
 Bad Mergentheim
 
-130
+126
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -9033,7 +8835,7 @@ Hohenhaslach
 Hohenstein
 Höpfigheim
 Horkheim
-131
+127
 
 0.916.026.81
 Horrheim
@@ -9083,7 +8885,7 @@ Michelbach am Wald
 Möckmühl
 Mühlacker
 Mühlhausen an der Enz
-132
+128
 
 Agricoltura
 
@@ -9223,7 +9025,7 @@ Lorettoberg
 Mannaberg
 Rittersberg
 Schloss Rodeck
-133
+129
 
 0.916.026.81
 Schutterlindenberg
@@ -9273,7 +9075,7 @@ Kirchberg
 Klepberg
 Kochberg
 Kreuzhalde
-134
+130
 
 Agricoltura
 
@@ -9422,7 +9224,7 @@ Feuerbach
 Fischingen
 Flehingen
 Freiburg
-135
+131
 
 0.916.026.81
 Friesenheim
@@ -9472,7 +9274,7 @@ Ihringen
 Immenstaad
 Impfingen
 Istein
-136
+132
 
 Agricoltura
 
@@ -9622,7 +9424,7 @@ Sinzheim
 Söllingen
 Stadelhofen
 Staufen
-137
+133
 
 0.916.026.81
 Steinbach
@@ -9670,7 +9472,7 @@ Schweigenberg
 Hahnenberg
 Mühlberg
 Rappental
-138
+134
 
 Agricoltura
 
@@ -9782,7 +9584,7 @@ Vini da tavola recanti un’indicazione geografica
 
 Ahrtaler Landwein
 Altrheingauer Landwein
-139
+135
 
 0.916.026.81
 
@@ -9881,7 +9683,7 @@ Liebfrau(en)milch
 Moseltaler
 Riesling-Hochgewächs
 
-140
+136
 
 Tedesco
 Tedesco
@@ -9983,7 +9785,7 @@ località:
 1.1.1.2 Vini delimitati di qualità superiore
 Côtes de Toul
 Moselle
-141
+137
 
 0.916.026.81
 
@@ -10039,7 +9841,7 @@ comune d’origine:
 – Romanèche
 – Saint-Amour-Bellevue
 – Saint-Etienne-des-Ouillères
-142
+138
 
 – Saint-Etienne-la-Varenne
 – Saint-Julien
@@ -10177,7 +9979,7 @@ Griotte-Chambertin
 Juliénas
 La Grande Rue
 Ladoix
-143
+139
 
 0.916.026.81
 Ladoix Côte de Beaune
@@ -10227,7 +10029,7 @@ d’origine:
 – Uchizy
 – Vergisson
 – Verzé
-144
+140
 
 Agricoltura
 
@@ -10371,7 +10173,7 @@ Bugey, seguito dal nome di un «cru»:
 – Machuraz
 – Manicle
 – Montagnieu
-145
+141
 
 0.916.026.81
 
@@ -10450,7 +10252,7 @@ Corse, seguito o no dai nomi:
 – Coteaux du Cap-Corse
 – Figari
 
-146
+142
 
 – Sartène
 – Porto Vecchio
@@ -10549,7 +10351,7 @@ Bergerac
 Buzet
 Cahors
 Côtes de Bergerac
-147
+143
 
 0.916.026.81
 Côtes de Duras
@@ -10618,7 +10420,7 @@ Loupiac
 Lussac Saint-Emilion
 Margaux
 Médoc
-148
+144
 
 Montagne Saint-Emilion
 Moulis
@@ -10747,7 +10549,7 @@ Savennières-Roche-aux-Moines
 Touraine
 Touraine Azay-le-Rideau
 Touraine Amboise
-149
+145
 
 0.916.026.81
 Touraine Mesland
@@ -10814,7 +10616,7 @@ Vin de pays de Bigorre
 Vin de pays des Bouches du Rhône
 Vin de pays du Bourbonnais
 Vin de pays de Cassan
-150
+146
 
 Vin de pays Catalans
 Vin de pays de Caux
@@ -10936,7 +10738,7 @@ Vin de pays du jardin de la France
 Vin de pays du jardin de la France
 «Pays de Retz»
 Vin de pays des Landes
-151
+147
 
 0.916.026.81
 Vin de pays de Loire-Atlantique
@@ -11034,7 +10836,7 @@ Appellation d’origine vin délimité de
 qualité supérieure
 Vin doux naturel
 
-152
+148
 
 Francese
 
@@ -11157,7 +10959,7 @@ Francese
 Francese
 Francese
 
-153
+149
 
 0.916.026.81
 
@@ -11241,7 +11043,7 @@ Cariñena
 Vini di qualità prodotti in regioni determinate:
 Cataluña
 
-154
+150
 
 Agricoltura
 
@@ -11328,7 +11130,7 @@ La Mancha
 
 1.31.1. Vini di qualità prodotti in regioni determinate:
 La Palma
-155
+151
 
 0.916.026.81
 1.31.2. Nomi delle sottoregioni:
@@ -11395,7 +11197,7 @@ Tierra Estella
 Valdizarbe
 1.43.
 
-156
+152
 
 Vini di qualità prodotti in regioni determinate:
 Penedés
@@ -11461,7 +11263,7 @@ Tierra de Barros
 Vini di qualità prodotti in regioni determinate:
 Ribera del Júcar
 
-157
+153
 
 0.916.026.81
 
@@ -11534,7 +11336,7 @@ Valdeorras
 Vini di qualità prodotti in regioni determinate:
 Valdepeñas
 
-158
+154
 
 Agricoltura
 
@@ -11600,7 +11402,7 @@ Vino de la Terra de Castelló
 Vino de la Tierra de Castilla
 Vino de la Tierra de Castilla y León
 Vino de la Tierra de Contraviesa-Alpujarra
-159
+155
 
 0.916.026.81
 
@@ -11654,7 +11456,7 @@ v.l.q.p.r.d.
 
 Spagnolo
 
-160
+156
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -11781,7 +11583,7 @@ Spagnolo
 Spagnolo
 Spagnolo
 
-161
+157
 
 0.916.026.81
 
@@ -11835,7 +11637,7 @@ A. Indicazioni geografiche
 Αγχίαλος
 Πλαγιές Μελίτωνα
 
-162
+158
 
 Samo
 Moscato di Patrasso
@@ -11953,7 +11755,7 @@ Continentale
 Vino regionale di Agora
 Vino regionale della Valle di Atalanti
 
-163
+159
 
 0.916.026.81
 
@@ -11994,7 +11796,7 @@ Aχαϊκός Tοπικός Οίνος
 Τοπικός Οίνος Ικαρίας
 Τοπικός Οίνος Καστοριάς
 
-164
+160
 
 Agricoltura
 
@@ -12119,7 +11921,7 @@ Greco
 Αμπέλι (Ampeli)
 Αμπελώνας (ες) (Ampelonas (-es))
 Aρχοντικό (Archontiko)
-Κάβα58 (Cava)
+Κάβα61 (Cava)
 Από διαλεκτούς αμπελώνες (Grand Cru)
 Ειδικά Επιλεγμένος (Grand réserve)
 Κάστρο (Kastro)
@@ -12133,7 +11935,7 @@ Aρχοντικό (Archontiko)
 Ορεινός αμπελώνας (Orinos Ampelonas)
 Πύργος (Pyrgos)
 
-58
+61
 
 Greco
 Greco
@@ -12155,7 +11957,7 @@ Greco
 La protezione del termine «cava» prevista dal presente regolamento non pregiudica la
 protezione dell’indicazione geografica applicabile al v.s.q.p.r.d. «Cava».
 
-165
+161
 
 0.916.026.81
 
@@ -12182,15 +11984,15 @@ Greco
 Βερντέα (Verntea)
 Vinsanto
 
-59
+62
 
-166
+162
 
 La dicitura «vinsanto» è protetta in caratteri latini.
 
 Greco
 Greco
-Greco59
+Greco62
 
 0.916.026.81
 
@@ -12289,7 +12091,7 @@ Piemonte
 Pinorelese
 Roero
 
-167
+163
 
 0.916.026.81
 Sizzano
@@ -12323,7 +12125,7 @@ Colli Asolani
 Colli Berici
 Colli Berici Barbarano
 Colli di Conegliano
-168
+164
 
 Oltrepò Pavese
 Riviera del Garda Bresciano
@@ -12492,7 +12294,7 @@ Colli dell’Etruria Centrale
 Colli di Luni
 Colline Lucchesi
 Costa dell’«Argentario»
-169
+165
 
 0.916.026.81
 Elba
@@ -12568,7 +12370,7 @@ Colli etruschi viterbesi
 Cori
 Frascati
 
-170
+166
 
 Genazzano
 Gradoli
@@ -12655,7 +12457,7 @@ Trani
 1.2.17 Regione Basilicata
 Vulture
 
-171
+167
 
 0.916.026.81
 
@@ -12736,7 +12538,7 @@ Basilicata
 
 Basilicata
 
-172
+168
 
 Colline Frentane
 Histonium
@@ -12829,7 +12631,7 @@ Liguria
 Colline Sadeesi
 Val Polcevera
 
-173
+169
 
 0.916.026.81
 
@@ -12907,7 +12709,7 @@ Colli della Toscano centrale
 Maremma toscana
 Orcia
 
-174
+170
 
 Planargia
 Romangia
@@ -13012,7 +12814,7 @@ Italiano
 
 Tedesco
 
-175
+171
 
 0.916.026.81
 
@@ -13105,7 +12907,7 @@ Flétri
 Garibaldi Dolce (o GD)
 Governo all’uso toscano
 
-176
+172
 
 Italiano
 Italiano
@@ -13259,7 +13061,7 @@ Italiano
 Italiano
 Italiano
 
-177
+173
 
 0.916.026.81
 
@@ -13332,7 +13134,7 @@ Lenningen,
 Machtum
 Mertert
 
-178
+174
 
 Moersdorf
 Mondorf
@@ -13445,7 +13247,7 @@ Vidigueira
 Vini di qualità prodotti in regioni determinate:
 Arruda
 
-179
+175
 
 0.916.026.81
 1.4
@@ -13507,7 +13309,7 @@ Encostas d’Aire
 Alcobaça
 Ourém
 
-180
+176
 
 Agricoltura
 
@@ -13591,7 +13393,7 @@ Tomar
 Vini di qualità prodotti in regioni determinate:
 Setubal
 
-181
+177
 
 0.916.026.81
 1.27
@@ -13658,7 +13460,7 @@ Beira Alta
 Beira Litoral
 Terras de Sicó
 
-182
+178
 
 Agricoltura
 
@@ -13766,7 +13568,7 @@ Inglese
 Portoghese
 Portoghese
 
-183
+179
 
 0.916.026.81
 
@@ -13865,7 +13667,7 @@ VDT con IG
 
 Inglese
 
-184
+180
 
 0.916.026.81
 
@@ -13945,7 +13747,7 @@ Henneberg
 Herrnjoch
 Herrnsee
 Hintenaussere Weingärten
-185
+181
 
 0.916.026.81
 Jungerberg
@@ -14026,7 +13828,7 @@ Goldberg
 Grossgebirge/Veliki vrh
 Hasenriegel
 Haussatz
-186
+182
 
 Hochkramer
 Hölzlstein
@@ -14135,7 +13937,7 @@ Goldberg
 Himmelsthron
 Hochäcker
 Hochberg
-187
+183
 
 0.916.026.81
 Hochplateau
@@ -14210,7 +14012,7 @@ Deutsch Bieling
 Deutsch Ehrensdorf
 Deutsch Kaltenbrunn
 Deutsch-Schützen
-188
+184
 
 Eberau
 Edlitz
@@ -14319,7 +14121,7 @@ Holzspur
 In Brunnerberg
 Jenibergen
 Kapellenweg
-189
+185
 
 0.916.026.81
 Kirchenfeld
@@ -14369,7 +14171,7 @@ Lindabrunn
 Maria Enzersdorf
 Markt Piesting
 Matzendorf
-190
+186
 
 Agricoltura
 
@@ -14512,7 +14314,7 @@ Unterrohrendorf
 Walkersdorf am Kamp
 Weinzierl bei Krems
 
-191
+187
 
 0.916.026.81
 
@@ -14599,7 +14401,7 @@ Altenberg
 Bromberg
 Erdpress
 Franzhauser
-192
+188
 
 Fuchsberg
 Gänsacker
@@ -14704,7 +14506,7 @@ Saladorf
 Sieghartskirchen
 Sitzenberg-Reidling
 Spital
-193
+189
 
 0.916.026.81
 St. Andrä-Wördern
@@ -14801,7 +14603,7 @@ Neustift
 Nussdorf ob derTraisen
 Oberndorf am Gebirge
 
-194
+190
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -14895,7 +14697,7 @@ Maria Ellend
 Moosbrunn
 Pachfurth
 Petronell
-195
+191
 
 0.916.026.81
 Petronell-Carnuntum
@@ -14987,7 +14789,7 @@ Willendorf
 Willendorf in der Wachau
 Wösendorf/Wachau
 
-196
+192
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -15078,7 +14880,7 @@ Kirchweinbergen
 Kogelberg
 Köhlberg
 Königsbergen
-197
+193
 
 0.916.026.81
 Kreuten
@@ -15128,7 +14930,7 @@ Alt Höflein
 Alt Ruppersdorf
 Altenmarkt im Thale
 Altenmarkt
-198
+194
 
 Agricoltura
 
@@ -15277,7 +15079,7 @@ Gross-Inzersdorf
 Gross-Schweinbarth
 Grossharras
 Grosskadolz
-199
+195
 
 0.916.026.81
 Grosskrut
@@ -15327,7 +15129,7 @@ Hohenwarth
 Hohenwarth-Mühlbach
 Hollabrunn
 Hollenstein
-200
+196
 
 Agricoltura
 
@@ -15477,7 +15279,7 @@ Patzenthal
 Patzmannsdorf
 Peigarten
 Pellendorf
-201
+197
 
 0.916.026.81
 Pernersdorf
@@ -15527,7 +15329,7 @@ Rodingersdorf
 Roggendorf
 Rohrbach
 Rohrendorf/Pulkau
-202
+198
 
 Agricoltura
 
@@ -15671,7 +15473,7 @@ Kittenberg
 Königsberg
 Kranachberg
 Lubekogel
-203
+199
 
 0.916.026.81
 Mitteregg
@@ -15721,7 +15523,7 @@ Kittenberg
 Kitzeck im Sausal
 Kogelberg
 Kranach
-204
+200
 
 Agricoltura
 
@@ -15854,7 +15656,7 @@ Weibling
 Wernersdorf
 Wies
 
-205
+201
 
 0.916.026.81
 
@@ -15948,7 +15750,7 @@ Gersdorf an der Freistritz
 Giesselsdorf
 Gleichenberg-Dorf
 
-206
+202
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -16047,7 +15849,7 @@ Merkendorf
 Mettersdorf am Sassbach
 Mitterdorf an der Raab
 Mitterlabill
-207
+203
 
 0.916.026.81
 Mortantsch
@@ -16096,7 +15898,7 @@ Rabenwald
 Radersdorf
 Radkersburg Umgebung
 Radochen
-208
+204
 
 Agricoltura
 
@@ -16237,7 +16039,7 @@ Schenkenberg
 Steinberg
 Wiesthalen
 
-209
+205
 
 0.916.026.81
 
@@ -16302,7 +16104,7 @@ V.q.p.r.d.
 Qualitätswein besonderer Reife V.q.p.r.d.
 und Leseart o Prädikatswein
 
-210
+206
 
 Lingua
 
@@ -16421,7 +16223,7 @@ Morava
 Nomi delle sottoregioni:
 Mikulovská, seguito o no dal nome di un comune viticolo e/o dal nome di un
 vigneto
-211
+207
 
 0.916.026.81
 
@@ -16489,7 +16291,7 @@ Vini da tavola recanti un’indicazione geografica:
 Λεμεσός (Lemesos)
 Πάφος (Pafos)
 
-212
+208
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -16571,7 +16373,7 @@ Duna mente (Duna menti)
 Kecskemét-Kiskunfélegyháza (Kecskemét-Kiskunfélegyházi)
 Kiskőrös(-i)
 Kiskunhalas-Kiskunmajsa(-i)
-213
+209
 
 0.916.026.81
 Tisza mente (Tisza menti)
@@ -16647,7 +16449,7 @@ Somló(-i)
 Kissomlyó-Sághegyi
 1.12
 
-214
+210
 
 Vini di qualità prodotti in regioni determinate:
 Sopron(-i)
@@ -16716,7 +16518,7 @@ Síkvidéki
 
 Vini di qualità prodotti in regioni determinate:
 Tokaj(-i)
-215
+211
 
 0.916.026.81
 
@@ -16801,7 +16603,7 @@ Ungherese
 Ungherese
 Ungherese
 
-216
+212
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -16862,7 +16664,7 @@ Modranský
 Doľanský
 Orešanský
 Senecký
-217
+213
 
 0.916.026.81
 
@@ -16922,7 +16724,7 @@ Vrábeľský
 Tekovský
 Pukanecký
 
-218
+214
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -16997,7 +16799,7 @@ Bela krajina seguito o no dal nome di un’unità geografica più piccola e/o da
 nome di un vigneto
 Termine equivalente: Belokranjec
 
-219
+215
 
 0.916.026.81
 
@@ -17058,7 +16860,7 @@ V.q.p.r.d.
 Sloveno
 Sloveno
 
-220
+216
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -17158,7 +16960,7 @@ Côtes de Sambre et Meuse
 Hagelandse Wijn
 Haspengouwse Wijn
 Heuvellandse wijn
-221
+217
 
 0.916.026.81
 Vlaamse mousserende kwaliteitswijn
@@ -17240,7 +17042,7 @@ Vini di qualità prodotti in regioni determinate:
 Vini di qualità prodotti in regioni determinate:
 Лозица (Lozitsa)
 
-222
+218
 
 Agricoltura
 
@@ -17338,7 +17140,7 @@ Vini di qualità prodotti in regioni determinate:
 
 0.916.026.81
 
-223
+219
 
 0.916.026.81
 
@@ -17432,7 +17234,7 @@ Vini di qualità prodotti in regioni determinate:
 Vini di qualità prodotti in regioni determinate:
 Враца (Vratsa)
 
-224
+220
 
 Agricoltura
 
@@ -17539,7 +17341,7 @@ Bulgaro
 Bulgaro
 Bulgaro
 
-225
+221
 
 0.916.026.81
 
@@ -17615,7 +17417,7 @@ Dealu Bujorului
 1.12.1 Vini di qualità prodotti in regioni determinate:
 Dealu Mare
 
-226
+222
 
 Agricoltura
 
@@ -17673,7 +17475,7 @@ Miniş
 1.20.1 Vini di qualità prodotti in regioni determinate:
 Murfatlar
 
-227
+223
 
 0.916.026.81
 
@@ -17740,7 +17542,7 @@ Blaj
 Jidvei
 Mediaş
 
-228
+224
 
 Agricoltura
 
@@ -17799,7 +17601,7 @@ Rumeno
 Rumeno
 Rumeno
 
-229
+225
 
 0.916.026.81
 
@@ -17895,7 +17697,7 @@ Hüntwangen
 Kloten
 Lufingen
 Niederhasli
-230
+226
 
 0.916.026.81
 
@@ -17998,7 +17800,7 @@ Dagmersellen
 Ermensee
 Gelfingen
 Heidegg
-231
+227
 
 0.916.026.81
 Hitzkirch
@@ -18093,7 +17895,7 @@ Solothurn
 Buchegg
 Dornach
 Erlinsbach
-232
+228
 
 Flüh
 Hofstetten
@@ -18190,7 +17992,7 @@ Weesen
 Werdenberg
 Wil
 
-233
+229
 
 0.916.026.81
 
@@ -18291,7 +18093,7 @@ Thalheim
 Ueken
 Unterlunkhofen
 Untersiggenthal
-234
+230
 
 0.916.026.81
 
@@ -18391,7 +18193,7 @@ Salenstein
 – Arenenberg
 Steckborn
 
-235
+231
 
 0.916.026.81
 
@@ -18492,7 +18294,7 @@ Lugano
 Arogno
 Astano
 Barbengo
-236
+232
 
 0.916.026.81
 
@@ -18594,7 +18396,7 @@ Meride
 Monte
 Morbio Inferiore
 Morbio Superiore
-237
+233
 
 0.916.026.81
 Novazzano
@@ -18672,7 +18474,7 @@ Jongny
 Lavaux
 La Tour-de-Peilz
 Lutry
-238
+234
 
 Ollon
 Roche
@@ -18794,7 +18596,7 @@ Arnex-sur-Orbe
 
 Baulmes
 Bavois
-239
+235
 
 0.916.026.81
 Belmont-sur-Yverdon
@@ -18844,7 +18646,7 @@ Chamoson
 – Saint-Pierre-de-Clage
 – Trémazières
 Charrat
-240
+236
 
 Grandson
 Montagny-près-Yverdon
@@ -18999,7 +18801,7 @@ Visperterminen
 Vollèges
 Vouvry
 Zeneggen
-241
+237
 
 0.916.026.81
 
@@ -19102,7 +18904,7 @@ Satigny
 – Bourdigny
 – Choully
 – Peissy
-242
+238
 
 0.916.026.81
 
@@ -19133,28 +18935,28 @@ Appellation d’origine contrôlée
 Attestierter Winzerwy
 Beerenauslese/Sélection de grains nobles
 Beerli/Beerliwein
-Château/Schloss/Castello60
+Château/Schloss/Castello63
 Cru
 Denominazione di origine
 Denominazione di origine controllata
 Eiswein/vin de glace
-Federweiss/Weissherbst61
+Federweiss/Weissherbst64
 Flétri/Flétri sur souche
 Gletscherwein/Vin des Glaciers
 Grand Cru
 Kontrollierte Ursprungsbezeichnung
 La Gerle
 Landwein
-Œil-de-Perdrix62
-Passerillé/Strohwein/Sforzato63
+Œil-de-Perdrix65
+Passerillé/Strohwein/Sforzato66
 Premier Cru
 Pressé doux/Süssdruck
 Primeur/Vin nouveau/Novello
-60
-61
-
-62
 63
+64
+
+65
+66
 
 Questi termini sono protetti unicamente per i cantoni in cui beneficiano di una definizione
 precisa, ossia Vaud, Valais e Genève.
@@ -19168,7 +18970,7 @@ n. 753/2002 della Commissione, quale modificato.
 Per l’esportazione verso la Comunità, titolo alcolometrico totale (effettivo e potenziale) di
 16 % vol.
 
-243
+239
 
 0.916.026.81
 
@@ -19176,22 +18978,22 @@ Agricoltura
 
 Riserva
 Schiller
-Spätlese/Vendange tardive/Vendemmia tardiva64
+Spätlese/Vendange tardive/Vendemmia tardiva67
 Sur lie(s)/auf der Hefe ausgebaut
 Terravin
 Trockenbeerenauslese
 Ursprungsbezeichnung
 Village(s)
 Vin de pays
-Vin doux naturel65
+Vin doux naturel68
 Vinatura
 VITI
 Winzerwy
 
-64
-65
+67
+68
 
-244
+240
 
 Per l’esportazione verso la Comunità, il tenore di zucchero naturale deve essere superiore
 almeno dell’1 % alla media dell’anno degli altri vini.
@@ -19202,7 +19004,7 @@ iniziale di zucchero naturale: 252 g/l).
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 366
+Appendice 369
 
 Allegato relativo agli articoli 6 e 25
 I. La protezione delle denominazioni di cui all’articolo 6 dell’allegato non
@@ -19221,7 +19023,7 @@ Johannisberg.
 II. Conformemente all’articolo 25, lettera b), e fatte salve disposizioni particolari
 applicabili al regime dei documenti che scortano il trasporto, l’allegato non si applica ai prodotti vitivinicoli:
 
-66
+69
 
 a)
 
@@ -19254,13 +19056,13 @@ Nuovo testo giusta l'art. 1 n. 14 dell'Acc. del 14 mag. 2009 tra la Confederazio
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
 1° giu. 2009 (RU 2009 4925).
 
-245
+241
 
 0.916.026.81
 
 Agricoltura
 
-Appendice 467
+Appendice 470
 
 Allegato relativo all’articolo 2
 Elenco degli atti di cui all’articolo 2, relativi ai prodotti vitivinicoli
@@ -19276,9 +19078,9 @@ Il capitolo 2 dell’ordinanza del Dipartimento federale dell’interno (DFI) de
 2006 (RU 2006 4967) e riguardante i prodotti di cui ai codici della tariffa doganale
 svizzera 2009.60 e 2204.
 
-67
+70
 
-246
+242
 
 Introdotta dall'art. 1 n. 15 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -19287,7 +19089,7 @@ e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 568
+Appendice 571
 
 Disposizioni particolari di cui all’articolo 3 lettere a) e b)
 Denominazione di origine controllata Genève (DOC Genève)
@@ -19334,12 +19136,12 @@ L’utilizzazione della DOC Genève non impedisce quella delle denominazioni «v
 de pays» e «vin de table suisse» per designare vini prodotti da uve provenienti dalla
 zona di produzione definita al punto 2 lettera b) e declassati.
 
-68
+71
 
 Introdotta dall'art. 1 n. 2) della Dec. n. 1/2009 del Comitato misto per l’agricoltura del
 9 dic. 2009, in vigore dal 1° ago. 2010 (RU 2010 793).
 
-247
+243
 
 0.916.026.81
 
@@ -19355,7 +19157,7 @@ produzione delle uve di cui al punto 2 lettera b) ma che precedentemente hanno
 utilizzato legittimamente la DOC Genève possono continuare a farlo fino alla vendemmia 2013 e i prodotti in questione possono essere commercializzati fino
 all’esaurimento delle scorte.
 
-248
+244
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -19369,14 +19171,14 @@ Art. 1
 Le Parti convengono, sulla base dei principi di non discriminazione e di reciprocità,
 di agevolare e di favorire i rispettivi flussi commerciali di bevande spiritose e di
 bevande aromatizzate a base di vino.
-Art. 269
+Art. 272
 Il presente allegato si applica alle bevande spiritose e alle bevande aromatizzate
 (vini aromatizzati, bevande aromatizzate a base di vino e cocktail aromatizzati di
 prodotti vitivinicoli) quali definiti nella legislazione di cui all’appendice 5.
 Art. 3
 Ai fini del presente Allegato, si intende per:
 
-69
+72
 
 a)
 
@@ -19418,7 +19220,7 @@ Nuovo testo giusta l'art. 1 n. 16 dell'Acc. del 14 mag. 2009 tra la Confederazio
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
 1° giu. 2009 (RU 2009 4925).
 
-249
+245
 
 0.916.026.81
 
@@ -19446,7 +19248,7 @@ d)
 per quanto riguarda le bevande aromatizzate originarie della Svizzera, quelle
 che figurano nell’appendice 4.
 
-2.70 La denominazione «marc» o «acquavite di vinaccia» può essere sostituita dalla
+2.73 La denominazione «marc» o «acquavite di vinaccia» può essere sostituita dalla
 denominazione «Grappa» per le bevande spiritose prodotte nelle regioni svizzere di
 lingua italiana, con uve ottenute in tali regioni, elencate nell’appendice 2, conformemente al regolamento di cui all’appendice 5, lettera a), primo trattino.
 Art. 5
@@ -19470,7 +19272,7 @@ sono riservate esclusivamente alle bevande spiritose e alle bevande aromatizzate
 
 3. Fatti salvi gli articoli 22 e 23 dell’Accordo sugli aspetti dei diritti di proprietà
 intellettuale che riguardano gli scambi, di cui all’Allegato 1C dell’Accordo che
-istituisce l’Organizzazione mondiale del commercio71 (denominato in appresso
+istituisce l’Organizzazione mondiale del commercio74 (denominato in appresso
 Accordo ADPIC), le Parti adottano tutte le misure necessarie, a norma del presente
 Allegato, per garantire la protezione reciproca delle denominazioni di cui all’articolo
 4 utilizzate per designare le bevande spiritose o le bevande aromatizzate originarie
@@ -19478,11 +19280,11 @@ del territorio delle Parti. Ogni Parte fornisce alle Parti interessate i mezzi g
 per impedire l’impiego di una denominazione per designare bevande spiritose o
 bevande aromatizzate non originarie del luogo indicato dalla suddetta denominazione o del luogo in cui è stata tradizionalmente utilizzata la suddetta denominazione.
 
-70
+73
 
-71
+74
 
-250
+246
 
 Nuovo testo giusta l'art. 1 n. 17 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -19493,7 +19295,7 @@ Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
 
-4.72 Ciascuna delle Parti rinuncia ad avvalersi delle disposizioni dell’articolo 24,
+4.75 Ciascuna delle Parti rinuncia ad avvalersi delle disposizioni dell’articolo 24,
 paragrafi 4, 6 e 7 dell’Accordo ADPIC per rifiutare la protezione di una denominazione dell’altra Parte.
 Art. 6
 La protezione di cui all’articolo 5 si applica anche se la vera origine della bevanda
@@ -19523,13 +19325,13 @@ una bevanda spiritosa o una bevanda aromatizzata originaria dell’altra Parte.
 Art. 11
 Qualora la legislazione pertinente delle Parti lo consenta, la protezione conferita dal
 presente Accordo si estende alle persone fisiche e giuridiche nonché alle federazioni,
-72
+75
 
 Nuovo testo giusta l'art. 1 n. 18 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
 1° giu. 2009 (RU 2009 4925).
 
-251
+247
 
 0.916.026.81
 
@@ -19570,7 +19372,7 @@ Art. 15
 1. Se uno degli organismi di cui all’articolo 14 ha motivo di sospettare che:
 a)
 
-252
+248
 
 una bevanda spiritosa o una bevanda aromatizzata di cui all’articolo 2, che è
 o che è stata oggetto di scambi tra la Svizzera e la Comunità, non rispetta le
@@ -19627,7 +19429,7 @@ Comunità e in Svizzera.
 presente Allegato. In particolare, il gruppo di lavoro può formulare raccomandazioni al
 Comitato per favorire il conseguimento degli obiettivi del presente Allegato.
 
-253
+249
 
 0.916.026.81
 
@@ -19651,12 +19453,12 @@ presente Accordo, ma la cui designazione e presentazione non sono più conformi 
 seguito a una modifica del medesimo Accordo, può continuare fino a esaurimento delle
 scorte.
 
-254
+250
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 173
+Appendice 176
 
 Denominazioni protette per le bevande spiritose
 originarie della Comunità
@@ -19693,13 +19495,13 @@ Cognac
 – Grande Champagne
 – Petite Fine Champagne
 – Fine Champagne
-73
+76
 
 Nuovo testo giusta l'art. 1 n. 19 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
 1° giu. 2009 (RU 2009 4925).
 
-255
+251
 
 0.916.026.81
 
@@ -19750,7 +19552,7 @@ Karpatské brandy špeciál
 Eau-de-vie de marc de Champagne
 Marc de Champagne
 Eau-de-vie de marc originaire d’Aquitaine
-256
+252
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -19803,7 +19605,7 @@ grozdova rakya or Grozdova rakya from Sungurlare
 Поморийска гроздова или гроздова ракия от Поморие/Pomoriyska grozdova
 rakya or Grozdova rakya from Pomorie
 
-257
+253
 
 0.916.026.81
 
@@ -19853,7 +19655,7 @@ Sliwovitz trentino/Sliwovitz del Trentino
 Aprikot trentino/Aprikot del Trentino
 Medronheira do Algarve
 Medronheira do Buçaco
-258
+254
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -19902,7 +19704,7 @@ Bayerischer Gebirgsenzian
 Südtiroler Enzian/Genzians dell’Alto Adige
 Genziana trentina/Genziana del Trentino
 
-259
+255
 
 0.916.026.81
 10. Bevande spiritose di frutta
@@ -19947,7 +19749,7 @@ Palo de Mallorca
 Ginjinha portuguesa
 Licor de Singeverga
 Benediktbeurer Klosterlikör
-260
+256
 
 Agricoltura
 
@@ -19992,13 +19794,13 @@ Rīgas Degvīns
 17. Bevande spiritose dal gusto amaro
 Demänovka bylinná horká
 
-261
+257
 
 0.916.026.81
 
 Agricoltura
 
-Appendice 274
+Appendice 277
 
 Denominazioni protette per le bevande spiritose originarie
 della Svizzera
@@ -20038,9 +19840,9 @@ Freiämter Zwetschgenwasser
 Fricktaler Kirsch
 Golden du Valais
 Gravenstein du Valais
-74
+77
 
-262
+258
 
 Nuovo testo giusta l'art. 1 n. 20 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -20093,7 +19895,7 @@ Bernbieter Griottes Liqueur
 Bernbieter Kirschen Liqueur
 Liqueur de poires Williams du Valais
 Liqueur d’abricot du Valais
-263
+259
 
 0.916.026.81
 Liqueur de framboise du Valais
@@ -20112,7 +19914,7 @@ Lie du Mandement
 Lie de Dôle du Valais
 Lie du Valais.
 
-264
+260
 
 Agricoltura
 
@@ -20130,7 +19932,7 @@ Thüringer Glühwein
 Vermouth de Chambéry
 Vermouth di Torino
 
-265
+261
 
 0.916.026.81
 
@@ -20142,12 +19944,12 @@ Denominazioni protette per le bevande aromatizzate
 originarie della Svizzera
 Nessuna
 
-266
+262
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 575
+Appendice 578
 
 Allegato relativo all’articolo 2
 Elenco degli atti di cui all’articolo 2, relativi alle bevande spiritose, ai vini aromatizzati e alle bevande aromatizzate:
@@ -20175,13 +19977,13 @@ per la Svizzera:
 – capitolo 2, sezione 3, dell’ordinanza del Dipartimento federale
 dell’interno (DFI) del 23 novembre 2005 sulle bevande alcoliche, modificata da ultimo il 15 novembre 2006 (RU 2006 4967).
 
-75
+78
 
 Introdotta dall'art. 1 n. 21 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
 1° giu. 2009 (RU 2009 4925).
 
-267
+263
 
 0.916.026.81
 
@@ -20223,14 +20025,14 @@ specificano nell’appendice 1.
 2. Le Parti s’impegnano a prendere ogni iniziativa necessaria a garantire che le
 disposizioni legislative e regolamentari riguardanti specificamente i prodotti di cui
 all’articolo 2 si evolvano in maniera equivalente.
-3.76 Le importazioni tra le Parti di prodotti biologici in provenienza da una delle
+3.79 Le importazioni tra le Parti di prodotti biologici in provenienza da una delle
 Parti o immessi in libera pratica sul territorio di una delle Parti e oggetto del regime
 di equivalenza ai sensi del paragrafo 1 non richiedono la presentazione di certificati
 di ispezione.
 
-76
+79
 
-268
+264
 
 Introdotto dall'art. 1 n. 22 dell'Acc. del 14 mag. 2009 tra la Confederazione Svizzera
 e la CE recante modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal
@@ -20298,7 +20100,7 @@ le irregolarità o le violazioni constatate per quanto riguarda le disposizioni
 legislative e regolamentari di cui all’appendice 1, conformemente alla procedura prevista all’articolo 10bis, paragrafo 1 del regolamento (CEE)
 n. 2092/91.
 
-269
+265
 
 0.916.026.81
 Art. 8
@@ -20339,12 +20141,12 @@ avviate consultazioni.
 raggiungere un accordo, la Parte che ha chiesto le consultazioni o adottato le misure
 di cui al paragrafo 1 può prendere le misure cautelari appropriate in modo da consentire l’applicazione del presente Allegato.
 
-270
+266
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 177
+Appendice 180
 
 Elenco degli atti di cui all’articolo 3 relativi ai prodotti agricoli e
 derrate alimentari ottenuti con il metodo di produzione biologico
@@ -20377,12 +20179,12 @@ n. 2092/91 per le sementi e i materiali di riproduzione vegetativa per alcune sp
 stabilisce le norme procedurali e i criteri per l’applicazione della deroga (GU L 206
 del 15.8.2003, pag. 17).
 
-77
+80
 
 Aggiornato dall’art. 1 della Dec. n. 4/2005 del Comitato misto per l’agricoltura
 del 19 dic. 2005 (RU 2006 2165).
 
-271
+267
 
 0.916.026.81
 
@@ -20400,7 +20202,7 @@ l’agricoltura biologica.
 Prodotti derivati dalla produzione caprina svizzera quando gli animali beneficiano
 della deroga dell’articolo 39d dell’ordinanza sull’agricoltura biologica e la designazione dei prodotti e delle derrate alimentari biologici (RS 910.18).
 
-272
+268
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -20411,7 +20213,7 @@ Modalità d’applicazione
 Le norme di etichettatura della parte importatrice si applicano per quanto concerne
 l’etichettatura relativa al metodo di produzione biologico degli alimenti per animali.
 
-273
+269
 
 0.916.026.81
 
@@ -20474,7 +20276,7 @@ il formulario di cui all’Allegato I del regolamento (CEE) n. 2251/92;
 il formulario CEE/ONU Allegato al Protocollo di Ginevra sulla
 normalizzazione degli ortofrutticoli freschi e della frutta secca;
 
-274
+270
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -20526,7 +20328,7 @@ raggiungono un accordo entro tre mesi, la Parte che ha chiesto le consultazioni 
 ha preso le misure di cui al paragrafo 3 può prendere gli opportuni provvedimenti
 cautelari, che possono andare fino alla sospensione parziale o totale delle disposizioni del presente Allegato.
 
-275
+271
 
 0.916.026.81
 Art. 6
@@ -20541,18 +20343,18 @@ normative interne delle Parti nei settori contemplati dal presente Allegato.
 2. Il gruppo di lavoro presenta proposte al Comitato onde adeguare e aggiornare
 l’appendice del presente Allegato.
 
-276
+272
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice dell’allegato 1078
+Appendice dell’allegato 1081
 
 Organismi di controllo svizzeri autorizzati a rilasciare il certificato di
 controllo di cui all’articolo 3 dell’allegato 10:
 1.
 
-78
+81
 
 Qualiservice
 Kapellenstrasse 5
@@ -20561,7 +20363,7 @@ CH-3011 Berna
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2004 del Comitato misto per l’agricoltura del
 18 mar. 2004 (RU 2004 5235).
 
-277
+273
 
 0.916.026.81
 
@@ -20582,30 +20384,30 @@ queste malattie;
 
 sugli scambi e l’importazione dai paesi terzi di animali vivi, nonché dei relativi sperma, ovuli ed embrioni.
 
-– 79 sui movimenti a carattere non commerciale di animali da compagnia.
+– 82 sui movimenti a carattere non commerciale di animali da compagnia.
 2. Il titolo II del presente Allegato verte sugli scambi di prodotti animali.
 
 Titolo I
 Scambi di animali vivi, dello sperma, degli ovuli e degli embrioni
 relativi, nonché movimenti a carattere non commerciale di animali di
-compagnia80
+compagnia83
 Art. 2
 1. Le Parti constatano di avere legislazioni simili e che conducono a risultati identici
 in materia di lotta contro le malattie degli animali e di notifica di queste malattie.
 2. Le legislazioni di cui al paragrafo 1 del presente articolo formano oggetto dell’appendice 1. L’applicazione di queste legislazioni è soggetta alle modalità particolari previste nella stessa appendice.
-Art. 381
+Art. 384
 Le Parti convengono che gli scambi di animali vivi, dello sperma, degli ovuli e degli
 embrioni relativi, nonché i movimenti a carattere non commerciale di animali da
 compagnia si effettueranno conformemente alle legislazioni di cui all’appendice 2.
 L’applicazione di queste legislazioni è soggetta alle modalità particolari previste
 nella stessa appendice.
-79
+82
 
-80
+83
 
-81
+84
 
-278
+274
 
 Trattino introdotto dall'art. 1 n. 1 dell'Acc. del 23 dic. 2008 tra la Confederazione
 Svizzera e la CE recante modifica dell’all. 11 dell’Acc. sul commercio di prodotti
@@ -20652,7 +20454,7 @@ Obblighi multilaterali
 Il presente titolo non inficia in alcun modo i diritti e gli obblighi spettanti alle Parti
 in virtù dell’Accordo istitutivo dell’Organizzazione mondiale del commercio e dei
 relativi allegati, in particolare dell’Accordo sull’applicazione di misure sanitarie e
-fitosanitarie82 (SPS).
+fitosanitarie85 (SPS).
 Art. 9
 
 Campo d’applicazione
@@ -20661,11 +20463,11 @@ Campo d’applicazione
 sanitarie applicate dalle Parti ai prodotti di origine animale elencati nell’appendice 6.
 2. Salvo disposizione contraria delle appendici al presente titolo e fatto salvo l’articolo 20 del presente Allegato, sono escluse dal campo di applicazione del presente
 titolo le misure sanitarie concernenti gli additivi alimentari (ivi compresi tutti gli
-82
+85
 
 RS 0.632.20, All. 1A.4
 
-279
+275
 
 0.916.026.81
 
@@ -20731,7 +20533,7 @@ l’operato delle autorità competenti nell’esecuzione dei programmi di contro
 
 Ai fini di tale valutazione, le Parti tengono conto dell’esperienza già acquisita.
 
-280
+276
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -20780,19 +20582,19 @@ settori o parti di settori, gli scambi di prodotti animali avvengono conformemen
 alle legislazioni di cui all’appendice 6, applicate secondo le modalità ivi stabilite.
 2. Nell’appendice 6 figurano altresì i settori o parti di settori per i quali le Parti
 applicano misure sanitarie differenti.
-Art. 1583
+Art. 1586
 
 Prodotti animali: controlli alle frontiere e canoni
 
 I controlli relativi agli scambi di prodotti animali tra la Comunità e la Svizzera
 vengono effettuati conformemente alle disposizioni di cui all’appendice 10.
-83
+86
 
 Nuovo testo giusta l'art. 1 n. 4 dell'Acc. del 23 dic. 2008 tra la Confederazione Svizzera e
 la CE recante modifica dell’all. 11 dell’Acc. sul commercio di prodotti agricoli, applicato
 provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
 
-281
+277
 
 0.916.026.81
 Art. 16
@@ -20862,7 +20664,7 @@ contatto designati nell’appendice 11.
 effettuata oralmente ai punti di contatto di cui all’appendice 11 e sarà seguita da una
 conferma scritta entro le 24 ore.
 
-282
+278
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -20919,7 +20721,7 @@ dalle Parti secondo le loro norme rispettive.
 3. Il Comitato misto veterinario esamina periodicamente l’evoluzione delle disposizioni legislative e regolamentari delle Parti nelle materie che formano oggetto del
 presente Allegato. Esso può decidere di modificare le appendici del presente Allegato, in particolare per adeguarle ed aggiornarle.
 4. Il Comitato misto veterinario si pronuncia di comune accordo.
-283
+279
 
 0.916.026.81
 
@@ -20956,13 +20758,13 @@ si terranno al più presto consultazioni tra i servizi competenti della Commissi
 della Svizzera per cercare soluzioni adeguate. Se necessario, il Comitato misto potrà
 essere adito da una delle due Parti.
 
-284
+280
 
 0.916.026.81
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Appendice 184
+Appendice 187
 
 Misure di lotta/notifica delle malattie
 I. Afta epizootica
@@ -21008,13 +20810,13 @@ l’articolo 8 (laboratorio di riferimento, registrazione, controllo e messa a
 disposizione di vaccino contro l’afta
 epizootica)
 
-84
+87
 
 Nuovo testo giusta l’art. 1 della Dec. n. 1/2006 del Comitato misto veterinario
 del 1° dic. 2006 (RU 2007 4221). Aggiornata dall'art. 1 della Dec. n.. 1/2010 del Comitato
 misto veterinario del 1° dic. 2010, in vigore dal 1° dic. 2010 (RU 2011 235).
 
-285
+281
 
 0.916.026.81
 
@@ -21062,7 +20864,7 @@ pag. 381)
 23 giugno 2004 (RS 916.40), in particolare gli articoli 1, 1a, 9a (provvedimenti contro le epizoozie fortemente contagiose, scopi della lotta) e
 57 (disposizioni esecutive di carattere tecnico, collaborazione internazionale)
 
-286
+282
 
 2. Ordinanza del 27 giugno 1995 sulle
 epizoozie (OFE), modificata da ultimo il 23 novembre 2005
@@ -21116,7 +20918,7 @@ decisione 2002/106/CE della Commissione (GU L 39 del 9.2.2002, pag. 71).
 für Virologie der Tierärztlichen Hochschule Hannover, Bünteweg 17, D-30559
 Hannover, Germania. La Svizzera si fa carico delle spese ad essa imputabili per le
 
-287
+283
 
 0.916.026.81
 
@@ -21172,7 +20974,7 @@ l’articolo 8 (laboratorio di riferimento)
 modificata da ultimo il 22 giugno
 2005 (RS 916.441.22)
 
-288
+284
 
 0.916.026.81
 
@@ -21224,7 +21026,7 @@ epizoozie (OFE), modificata da ultimo il 23 novembre 2005
 74 (pulizia e disinfezione), 77–98
 (disposizioni comuni riguardanti le
 
-289
+285
 
 0.916.026.81
 
@@ -21255,7 +21057,7 @@ della legge sulle epizoozie.
 4. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’intervento pubblicato sul sito Internet dell’Ufficio federale di
 veterinaria.
 
-290
+286
 
 0.916.026.81
 
@@ -21307,7 +21109,7 @@ direttiva 2005/94/CE.
 dispone di un piano d’emergenza pubblicato sul sito Internet dell’Ufficio federale di
 veterinaria.
 
-291
+287
 
 0.916.026.81
 
@@ -21353,7 +21155,7 @@ da ultimo il 10 marzo 2006
 (RS 172.216.1), in particolare
 l’articolo 8 (laboratorio di riferimento)
 
-292
+288
 
 0.916.026.81
 
@@ -21386,7 +21188,7 @@ competenza del Comitato misto veterinario.
 4. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, segnatamente in base all’articolo 22 della direttiva 92/66/CEE e all’articolo 57
 della legge sulle epizoozie.
 
-293
+289
 
 0.916.026.81
 
@@ -21443,7 +21245,7 @@ Weymouth, Regno Unito. Il laboratorio dell’Unione europea di riferimento per l
 malattie dei pesci è il National Veterinary, Technical University Institute of
 Denmarkiet, Hangövej 2, 8200 Århus, Danimarca. Il laboratorio dell’Unione europea di riferimento per le malattie dei molluschi è il Laboratoire IFREMER, BP 133,
 17390 La Tremblade, Francia. La Svizzera si fa carico delle spese ad essa imputabili
-294
+290
 
 0.916.026.81
 
@@ -21498,7 +21300,7 @@ vietata)
 epizoozie (OFE), modificata da ultimo il 23 novembre 2005
 (RS 916.401), in particolare gli articoli 6 (definizioni e abbreviazioni),
 36 (patente), 61 (obbligo di notifica),
-130 (sorveglianza del bestiame svizzero), 175–181 (encefalopatie spongiformi trasmissibili), 297 (esecuzio295
+130 (sorveglianza del bestiame svizzero), 175–181 (encefalopatie spongiformi trasmissibili), 297 (esecuzio291
 
 0.916.026.81
 
@@ -21543,7 +21345,7 @@ sotto sorveglianza ufficiale.
 In applicazione degli articoli 179b e 180a dell’ordinanza sulle epizoozie, la Svizzera
 vieta la macellazione degli animali nei quali si sospetta la presenza di infezione da
 encefalopatia spongiforme trasmissibile. Gli animali sospetti devono essere abbattuti
-296
+292
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -21590,7 +21392,7 @@ alimenti. Negli Stati membri della Comunità vige il divieto assoluto di sommini
 In applicazione dell’articolo 18 dell’ordinanza sull’eliminazione dei sottoprodotti
 animali (OESA), la Svizzera ha adottato, con entrata in vigore il 1° gennaio 2001, il
 divieto assoluto di somministrare proteine animali agli animali di allevamento.
-297
+293
 
 0.916.026.81
 
@@ -21631,7 +21433,7 @@ C. Informazioni supplementari
 1. Dal 1° gennaio 2003, e in applicazione dell’ordinanza del 20 novembre 2002
 concernente l’assegnazione di contributi ai costi per l’eliminazione dei rifiuti di
 origine animale nel 2003 [RU 2002 4325], la Svizzera ha introdotto incentivi finanziari a favore degli allevamenti in cui sono nati i bovini e dei macelli in cui questi
-298
+294
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -21668,7 +21470,7 @@ In applicazione dell’articolo 13 dell’ordinanza concernente l’eliminazione
 animale di categoria 1, compresi i materiali specifici a rischio e gli animali morti
 nell’azienda.
 
-299
+295
 
 0.916.026.81
 
@@ -21712,7 +21514,7 @@ tale laboratorio sono quelli previsti dall’allegato II capitolo B della dirett
 2000/75/CE.
 2. In applicazione dell’articolo 97 dell’ordinanza sulle epizoozie, la Svizzera dispone di un piano d’emergenza pubblicato sul sito Internet dell’Ufficio federale di
 veterinaria.
-300
+296
 
 0.916.026.81
 
@@ -21767,7 +21569,7 @@ concernente la dichiarazione delle
 malattie trasmissibili dell’uomo (Ordinanza sulla dichiarazione), modificata da ultimo il 15 dicembre 2003
 (RS 818.141.1)
 
-301
+297
 
 0.916.026.81
 
@@ -21831,7 +21633,7 @@ Statens Veterinärmedicinska Anstalt (SVA)
 S-751 89 Uppsala
 Svezia
 
-302
+298
 
 0.916.026.81
 
@@ -21892,7 +21694,7 @@ carattere tecnico, collaborazione
 internazionale)
 2. Ordinanza del 27 giugno 1995 sulle
 epizoozie (OFE), modificata da ultimo il 23 novembre 2005
-(RS 916.401), in particolare gli articoli 2 (epizoozie fortemente conta303
+(RS 916.401), in particolare gli articoli 2 (epizoozie fortemente conta299
 
 0.916.026.81
 
@@ -21931,7 +21733,7 @@ carattere tecnico n. 95/65, emessa dall’Ufficio federale di veterinaria.
 4. L’esecuzione dei controlli in loco è di competenza del Comitato misto veterinario, in particolare in base all’articolo 22 della direttiva 92/119/CEE e all’articolo 57
 della legge sulle epizoozie.
 
-304
+300
 
 0.916.026.81
 
@@ -21972,13 +21774,13 @@ La Commissione, in collaborazione con l’Ufficio federale di veterinaria, inclu
 Svizzera nel sistema di notifica delle malattie degli animali, previsto dalla direttiva
 82/894/CEE.
 
-305
+301
 
 0.916.026.81
 
 Agricoltura
 
-Appendice 285
+Appendice 288
 
 Polizia sanitaria: scambi e immissione sul mercato
 I. Bovini e suini
@@ -22021,9 +21823,9 @@ B. Modalità d’applicazione particolari
 l’Ufficio federale di veterinaria procederà al riconoscimento dei centri di raccolta
 definiti all’articolo 2 della direttiva 64/432/CEE. Ai fini dell’applicazione del presente allegato, in conformità con le disposizioni degli articoli 11, 12 e 13 della
 direttiva 64/432/CEE, la Svizzera istituisce l’elenco dei centri di raccolta riconosciuti, dei trasportatori e dei commercianti.
-85
+88
 
-306
+302
 
 Nuovo testo giusta l’art. 1 della Dec. n. 1/2006 del Comitato misto veterinario del
 1° dic. 2006 (RU 2007 4221). Aggiornata dagli art. 1 delle Dec. n. 1/2008 del Comitato
@@ -22086,7 +21888,7 @@ e)
 
 la qualifica di ufficialmente indenne da tubercolosi per le mandrie d’origine
 e di transito dei bovini sospetti è sospesa fino a che gli esami clinici o di laboratorio o le prove alla tubercolina abbiano escluso l’esistenza della tubercolosi bovina;
-307
+303
 
 0.916.026.81
 
@@ -22150,7 +21952,7 @@ l’Ufficio federale di veterinaria ne informa immediatamente la Commissione, la
 situazione viene esaminata nell’ambito del Comitato misto veterinario al fine di
 rivedere le disposizioni del presente punto.
 
-308
+304
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -22217,7 +22019,7 @@ due esami sierologici, effettuati ad almeno 21 giorni d’intervallo su tutti gl
 animali riproduttori e su un numero rappresentativo di animali da ingrasso,
 hanno dato un risultato negativo.
 
-309
+305
 
 0.916.026.81
 
@@ -22267,7 +22069,7 @@ che consente di risalire alla fattrice e alla mandria d’origine e di
 constatare che non sono nati da femmine per le quali si sospetta o
 è confermata la presenza di encefalopatia spongiforme bovina, nate nei due anni precedenti la diagnosi;
 
-310
+306
 
 0.916.026.81
 
@@ -22321,7 +22123,7 @@ capitolo I punto II.2 della direttiva 91/68/CEE.
 In caso d’insorgenza o di recrudescenza della brucellosi ovina e caprina, la Svizzera
 ne informa il Comitato misto veterinario, affinché siano adottati i provvedimenti
 necessari in funzione dell’evolversi della situazione.
-311
+307
 
 0.916.026.81
 
@@ -22367,7 +22169,7 @@ B. Modalità d’applicazione particolari
 4. Le disposizioni degli allegati B e C della direttiva 90/426/CEE si applicano
 mutatis mutandis alla Svizzera.
 
-312
+308
 
 0.916.026.81
 
@@ -22422,7 +22224,7 @@ del regolamento (CE) n. 1234/2007 del Consiglio con riguardo alle norme di comme
 5. All’articolo 9 lettera a della direttiva 90/539/CEE, la condizione relativa al soggiorno si applica mutatis mutandis alla Svizzera.
 6. All’articolo 10 lettera a della direttiva 90/539/CEE, la condizione relativa al
 soggiorno si applica mutatis mutandis alla Svizzera.
-313
+309
 
 0.916.026.81
 
@@ -22476,7 +22278,7 @@ malattie dei pesci, laboratorio di diagnosi).
 l’esportazione di animali e prodotti
 animali (OITE; RS 916.443.10).
 
-314
+310
 
 0.916.026.81
 
@@ -22526,7 +22328,7 @@ articoli 56–58 (trasferimento di embrioni)
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
 l’esportazione di animali e di prodotti animali (OITE) [RU 1988 800]
 
-315
+311
 
 0.916.026.81
 
@@ -22571,7 +22373,7 @@ del 17.1.2006, pag. 21)
 epizoozie (OFE), modificata da ultimo il 23 novembre 2005
 (RS 916.401), in particolare gli articoli 51–55 (inseminazione artificiale)
 
-316
+312
 
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
 l’esportazione di animali e di prodotti animali (OITE) [RU 1988 800]
@@ -22624,7 +22426,7 @@ B. Modalità d’applicazione particolari
 1. L’informazione di cui all’articolo 5 paragrafo 2 della direttiva 90/429/CEE ha
 luogo nell’ambito del Comitato misto veterinario.
 
-317
+313
 
 0.916.026.81
 
@@ -22674,7 +22476,7 @@ ultimo dal regolamento (CE)
 n. 590/2006 della Commissione, del
 12 aprile 2006, che modifica
 l’allegato II del regolamento (CE)
-318
+314
 
 2. Ordinanza del 20 aprile 1988 concernente l’importazione, il transito e
 l’esportazione di animali e di prodotti animali (OITE) [RU 1988 800]
@@ -22732,7 +22534,7 @@ Le spedizioni di cani e gatti dalla Svizzera verso il Regno Unito, l’Irlanda,
 Malta e la Svezia sono soggette alle disposizioni dell’articolo 10 paragrafo 3
 della direttiva 92/65/CEE.
 
-319
+315
 
 0.916.026.81
 d)
@@ -22772,7 +22574,7 @@ accompagnati da certificati sanitari conformi al modello che figura nella terza 
 dell’allegato E della direttiva 92/65/CEE.
 13. Ai fini dell’applicazione dell’articolo 24 della direttiva 92/65/CEE, l’informazione prevista al paragrafo 2 ha luogo nell’ambito del Comitato misto veterinario.
 
-320
+316
 
 0.916.026.81
 
@@ -22801,29 +22603,29 @@ B. Modalità d’applicazione particolari
 1. Il sistema d’identificazione è quello previsto dal regolamento (CE) n. 998/2003.
 2. La validità della vaccinazione antirabbica, ed eventualmente della rivaccinazione,
 è riconosciuta secondo le raccomandazioni del laboratorio di fabbricazione conformemente alle disposizioni dell’articolo 5 del regolamento (CE) n. 998/2003 e della
-decisione 2005/91/CE della Commissione, del 2 febbraio 200586, che fissa il termine
+decisione 2005/91/CE della Commissione, del 2 febbraio 200589, che fissa il termine
 a partire dal quale è considerata valida la vaccinazione antirabbica.
 3. Il passaporto da utilizzare è quello previsto dalla decisione 2003/803/CE della
-Commissione, del 26 novembre 200387, che stabilisce un modello di passaporto per i
+Commissione, del 26 novembre 200390, che stabilisce un modello di passaporto per i
 movimenti intracomunitari di cani, gatti e furetti.
 4. Ai fini della presente appendice, per i movimenti a carattere non commerciale di
 animali da compagnia tra gli Stati membri della Comunità europea e la Svizzera, si
 applicano mutatis mutandis le disposizioni del capitolo II (Disposizioni relative ai
 movimenti tra Stati membri) del regolamento (CE) n. 998/2003.
 
-86
-87
+89
+90
 
 GU L 31 del 4.2.2005, pag. 61.
 GU L 312 del 27.11.2003, pag. 1.
 
-321
+317
 
 0.916.026.81
 
 Agricoltura
 
-Appendice 388
+Appendice 391
 
 Importazioni di animali vivi, dei loro sperma, ovuli ed embrioni dai
 paesi terzi
@@ -22853,9 +22655,9 @@ polizia sanitaria applicabili alle specie animali d’acquacoltura e ai relativi
 nonché alla prevenzione di talune malattie degli animali acquatici e alle misure di
 lotta contro tali malattie (GU L 328 del 24.11.2006, pag. 14).
 
-88
+91
 
-322
+318
 
 Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario del
 23 dic. 2008, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009
@@ -22901,7 +22703,7 @@ controllo su talune sostanze e sui loro residui negli animali vivi e nei loro pr
 che abroga le direttive 85/358/CEE e 86/469/CEE e le decisioni 89/187/CEE e
 91/664/CEE (GU L 125 del 23.5.1996, pag. 10).
 
-323
+319
 
 0.916.026.81
 
@@ -22941,13 +22743,13 @@ Ai fini dell’applicazione del presente Allegato, per la Svizzera, lo zoo di Zu
 approvato come centro riconosciuto conformemente alle disposizioni dell’Allegato
 C della direttiva 92/65/CEE.
 
-324
+320
 
 0.916.026.81
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Appendice 489
+Appendice 492
 
 Zootecnia, ivi compresa l’importazione da paesi terzi
 A. Legislazioni*
@@ -22991,13 +22793,13 @@ Direttiva 90/118/CEE del Consiglio,
 del 5 marzo 1990, relativa all’ammissione e alla riproduzione dei suini
 riproduttori di razza pura (GU L 71 del
 17.3.1990, pag. 34)
-89
+92
 
 Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario del
 23 dic. 2008, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009
 (RU 2009 4875, 2010 65).
 
-325
+321
 
 0.916.026.81
 
@@ -23032,7 +22834,7 @@ relativa agli animali della specie bovina
 riproduttori di razza pura (GU L 178
 del 12.7.1994, pag. 66)
 
-326
+322
 
 Agricoltura
 
@@ -23052,13 +22854,13 @@ alle appendici 5 e 6, le autorità svizzere s’impegnano a far sì che, per qua
 In caso di difficoltà, il Comitato misto veterinario è adito su richiesta di una delle
 Parti.
 
-327
+323
 
 0.916.026.81
 
 Agricoltura
 
-Appendice 590
+Appendice 593
 
 Animali vivi, sperma, ovuli ed embrioni: controlli alle frontiere e
 canoni
@@ -23101,9 +22903,9 @@ OITE) (RS 916.443.106)
 7. Ordinanza del 18 aprile 2007 concernente l’importazione di animali da
 compagnia (OIAC) (RS 916.443.14)
 
-90
+93
 
-328
+324
 
 Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario del
 23 dic. 2008 (RU 2009 4875, 2010 65). Aggiornata dall'art. 1 della Dec. n.. 1/2010 del
@@ -23168,7 +22970,7 @@ compagnia (OIAC) (RS 916.443.14)
 5. Ordinanza del 30 ottobre 1985 sulle
 tasse dell’Ufficio federale di veterinaria (OT-UFV) (RS 916.472)
 
-329
+325
 
 0.916.026.81
 
@@ -23220,7 +23022,7 @@ Cantone di Obvaldo
 Cantone di Nidvaldo
 Cantone di Glarona
 
-330
+326
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -23270,7 +23072,7 @@ rilascia un certificato conforme al modello che figura al punto 9.
 4. Durante tutta la durata del pascolo, gli animali devono rimanere sotto controllo
 doganale.
 
-331
+327
 
 0.916.026.81
 
@@ -23337,7 +23139,7 @@ e)
 
 le disposizioni del punto 6 non si applicano;
 
-332
+328
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -23353,7 +23155,7 @@ il ritorno dal pascolo frontaliero degli animali delle specie bovine:
 Modello di certificato sanitario per il pascolo frontaliero, o il pascolo
 giornaliero e il ritorno dal pascolo frontaliero degli animali delle specie bovine
 
-333
+329
 
 0.916.026.81
 
@@ -23480,7 +23282,7 @@ Numero di identificazione
 Comunità europea
 II. Informazione sanitaria
 
-334
+330
 
 2005/22 Estivazione
 II.a. N. di riferimento del certificato
@@ -23553,7 +23355,7 @@ ad alcun divieto o restrizione connessi con malattie dei bovini conformemente
 alla normativa comunitaria o alla legislazione nazionale, e in particolare non è
 II.1.
 
-335
+331
 
 0.916.026.81
 
@@ -23614,7 +23416,7 @@ N. dell’unità veterinaria locale:
 Data:
 Timbro:
 
-336
+332
 
 Firma:
 
@@ -23681,7 +23483,7 @@ pag. 1)
 e del transito di animali e prodotti
 animali (ordinanza sui controlli
 OITE) (RS 916.443.106)
-337
+333
 
 0.916.026.81
 
@@ -23734,7 +23536,7 @@ B. Modalità d’applicazione
 d’ispezione frontalieri degli Stati membri per i controlli veterinari sugli animali vivi
 figurano nell’Allegato della decisione della Commissione 2001/881/CE, del 7 dicembre 2001, che stabilisce l’elenco dei posti d’ispezione frontalieri riconosciuti ai
 fini dei controlli veterinari sui prodotti e sugli animali provenienti dai paesi terzi e
-338
+334
 
 0.916.026.81
 
@@ -23797,7 +23599,7 @@ controlli relativi alle importazioni dai paesi terzi e destinate alla Svizzera, 
 5. I posti d’ispezione frontalieri della Svizzera indicati al punto 2 effettuano i controlli relativi alle importazioni dai paesi terzi e destinate agli Stati membri della
 Comunità conformemente al punto A del capitolo IV della presente appendice.
 
-339
+335
 
 0.916.026.81
 
@@ -23853,7 +23655,7 @@ n. 1760/2000 e dell’articolo 57 della legge sulle epizoozie, così come
 dell’articolo 1 dell’ordinanza del 14 novembre 2007 sul coordinamento dei
 controlli delle aziende agricole (OCoC; RS 910.15).
 
-340
+336
 
 0.916.026.81
 
@@ -23918,7 +23720,7 @@ In applicazione delle disposizioni dell’articolo 175 dell’ordinanza del
 di bovini, ovini, caprini e suini in Svizzera può avvenire solo per ferrovia o
 per via aerea. La questione sarà esaminata dal Comitato misto veterinario.
 
-341
+337
 
 0.916.026.81
 
@@ -23933,13 +23735,13 @@ previsti dal regolamento (CE) n. 882/2004 del Parlamento europeo e del Consiglio
 del 29 aprile 2004, relativo ai controlli ufficiali intesi a verificare la conformità alla
 normativa in materia di mangimi e di alimenti e alle norme sulla salute e sul benessere degli animali (GU L 165 del 30.4.2004, pag. 1).
 
-342
+338
 
 Norme svizzere
 
-343
+339
 
-91
+94
 
 Direttiva 2002/99/CE
 
@@ -23953,7 +23755,7 @@ Sì1
 
 Equivalenza
 
-Appendice 691
+Appendice 694
 
 0.916.026.81
 
@@ -24009,7 +23811,7 @@ Direttiva 64/432/CEE
 
 Direttiva 2002/99/CE
 
-344
+340
 
 Selvaggina selvatica
 di penna
@@ -24064,7 +23866,7 @@ Ovini e caprini
 
 Suini
 
-345
+341
 
 Ungulati domestici
 Solipedi domestici
@@ -24138,7 +23940,7 @@ Ordinanza del 27 giugno 1995 sulle epizoozie (OFE; RS 916.401)1
 
 Regolamento (CE) n. 999/20011
 
-346
+342
 
 Ordinanza del 27 giugno 1995 sulle epizoozie (OFE; RS 916.401)1
 
@@ -24200,7 +24002,7 @@ Norme svizzere
 Direttiva 92/118/CEE
 Direttiva 2002/99/CE
 
-347
+343
 
 1
 
@@ -24254,7 +24056,7 @@ Esportazioni della Comunità europea verso la Svizzera ed esportazioni dalla Svi
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-348
+344
 
 Regolamento CE) n. 853/2004 del Parlamento europeo e del
 Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in
@@ -24319,7 +24121,7 @@ Equivalenza
 
 0.916.026.81
 
-349
+345
 
 Regolamento (CE) n. 2074/2005 della Commissione, del
 5 dicembre 2005, recante modalità di attuazione relative a
@@ -24376,7 +24178,7 @@ Norme CE
 
 Condizioni commerciali
 
-350
+346
 
 Norme svizzere
 
@@ -24436,7 +24238,7 @@ carni di suini domestici destinati all’ingrasso e alla macellazione, nonché l
 ne derivano recano uno speciale bollo di idoneità al consumo conforme al modello
 definito nell’allegato 9, ultimo punto dell’ordinanza del DFE del 23 novembre 2005
 concernente l’igiene nella macellazione. Tali prodotti non possono essere oggetto di
-351
+347
 
 0.916.026.81
 
@@ -24490,7 +24292,7 @@ titolo individuale o generale, di tali deroghe. Ciascuna notifica:
 – descrive le derrate alimentari e le aziende interessate, e
 – fornisce qualsiasi altra informazione pertinente.
 
-352
+348
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -24550,7 +24352,7 @@ Direttiva 1999/3/CE del Parlamento europeo e del Consiglio, del 22 febbraio
 
 Decisione 1999/217/CE della Commissione, del 23 febbraio 1999, che adotta il repertorio delle sostanze aromatizzanti utilizzate nei o sui prodotti alimentari compilato in applicazione del regolamento (CE) n. 2232/96 del Parlamento europeo e del Consiglio (GU L 84 del 27.3.1999, pag. 1);
 
-353
+349
 
 0.916.026.81
 9.
@@ -24598,7 +24400,7 @@ di limiti di residui di sostanze farmacologicamente attive negli alimenti di
 origine animale, abroga il regolamento (CEE) n. 2377/90 del Consiglio e
 modifica la direttiva 2001/82/CE del Parlamento europeo e del Consiglio e il
 
-354
+350
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -24607,9 +24409,9 @@ Commercio di prodotti agricoli. Acc. con la CE
 regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio (GU
 L 152 del 16.6.2009, pag. 11).
 
-355
+351
 
-356
+352
 
 *
 
@@ -24699,7 +24501,7 @@ Trasferimento di un settore dal capitolo II al capitolo I
 Non appena la Svizzera avrà adottato una legislazione che essa ritiene equivalente
 alla legislazione comunitaria, la questione sarà sottoposta al Comitato misto veterinario. Il capitolo I della presente appendice sarà quanto prima completato sulla base
 dei risultati dell’esame effettuato.
-357
+353
 
 0.916.026.81
 
@@ -24743,7 +24545,7 @@ certificati sanitari attestanti il rispetto delle norme e delle condizioni veter
 
 la Commissione europea è competente per il coordinamento generale, le ispezioni e la supervisione dei sistemi d’ispezione, nonché l’azione legislativa finalizzata all’applicazione uniforme delle norme e delle condizioni veterinarie nell’ambito del mercato unico europeo.
 
-358
+354
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -24753,7 +24555,7 @@ Appendice 8
 Adeguamento alle condizioni regionali
 Nessuno
 
-359
+355
 
 0.916.026.81
 
@@ -24832,7 +24634,7 @@ fatte salve le disposizioni in materia di libertà d’informazione, il verifica
 il rispetto delle norme in materia di igiene e sicurezza professionali e dei
 diritti dell’operatore.
 
-360
+356
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -24894,7 +24696,7 @@ delle importazioni e delle esportazioni della merce in questione, i mutamenti
 di carattere infrastrutturale e la fisionomia dei sistemi nazionali d’ispezione
 e di certificazione.
 
-361
+357
 
 0.916.026.81
 
@@ -24946,13 +24748,13 @@ Il verificatore trasmette quanto prima possibile al verificato la bozza di
 relazione sulla verifica. Il verificato formula le proprie osservazioni entro un
 termine di un mese. Queste vengono inserite nella relazione definitiva.
 
-362
+358
 
 0.916.026.81
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Appendice 1092
+Appendice 1095
 
 Prodotti animali: controlli alle frontiere e canoni
 Capitolo I
@@ -25005,13 +24807,13 @@ B. Modalità d’applicazione
 la Svizzera al sistema informatico TRACES, conformemente alla decisione
 2004/292/CE della Commissione.
 
-92
+95
 
 Nuovo testo giusta l’art. 2 della Dec. n. 1/2008 del Comitato misto veterinario del
 23 dic. 2008 (RU 2009 4875, 2010 65). Aggiornata dall'art. 1 della Dec. n.. 1/2010 del
 Comitato misto veterinario del 1° dic. 2010, in vigore dal 1° dic. 2010 (RU 2011 235).
 
-363
+359
 
 0.916.026.81
 
@@ -25063,7 +24865,7 @@ dell’ 11 dicembre 1989, relativa ai
 controlli veterinari applicabili negli
 scambi intracomunitari, nella prospettiva della realizzazione del mercato interno (GU L 395 del
 
-364
+360
 
 2. Ordinanza del 18 aprile 2007 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
@@ -25113,7 +24915,7 @@ A. Legislazioni*
 *
 
 Qualunque riferimento a un atto s'intende, salvo indicazione contraria, come un
-riferimento a tale atto così come da ultimo modificato.93
+riferimento a tale atto così come da ultimo modificato.96
 
 I controlli relativi alle importazioni dai paesi terzi sono effettuati conformemente
 alle disposizioni degli atti seguenti:
@@ -25130,7 +24932,7 @@ d’ispezione frontalieri della Comunità sui prodotti importati dai paesi terzi
 1. Legge sulle epizoozie (LFE) del
 1° luglio 1966, (RS 916.40), e in particolare l’articolo 57
 
-93
+96
 
 2. Ordinanza del 18 aprile 2007 concernente l’importazione, il transito e
 l’esportazione di animali e prodotti
@@ -25138,7 +24940,7 @@ animali (OITE) (RS 916.443.10)
 
 RU 2010 511
 
-365
+361
 
 0.916.026.81
 
@@ -25214,7 +25016,7 @@ sostanze beta-agoniste nelle produzioni animali e che abroga le direttive 81/602
 23.5.1996, pag. 3)
 7. Direttiva 96/23/CE del Consiglio, del
 29 aprile 1996, concernente le misure di controllo su talune sostanze e
-366
+362
 
 0.916.026.81
 
@@ -25256,7 +25058,7 @@ d’ispezione frontalieri degli Stati membri della Comunità sono i seguenti: i 
 d’ispezione frontalieri riconosciuti per i controlli veterinari sui prodotti animali e
 che figurano nell’Allegato della decisione 2001/881/CE della Commissione, del
 7 dicembre 2001, che stabilisce l’elenco dei posti d’ispezione frontalieri riconosciuti
-367
+363
 
 0.916.026.81
 
@@ -25318,7 +25120,7 @@ Allegato e disponibili nel sistema TRACES.
 Per gli altri settori, restano applicabili le condizioni sanitarie di cui al capitolo II
 dell’appendice 6.
 
-368
+364
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -25366,7 +25168,7 @@ che abroga le direttive 85/358/CEE e 86/469/CEE e le decisioni 89/187/CEE e
 28 ottobre 1996, che stabilisce una procedura comunitaria per le sostanze aromatizzanti utilizzate o destinate ad essere utilizzate nei o sui prodotti alimentari (GU L
 299 del 23.11.1996, pag. 1).
 14. ...
-369
+365
 
 0.916.026.81
 
@@ -25409,7 +25211,7 @@ origine animale importati dai paesi terzi (GU L 16 del 20.1.2005, pag. 61).
 26. Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006,
 relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori
 di micotossine nei prodotti alimentari (GU L 70 del 9.3.2006, pag. 12).
-370
+366
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -25453,7 +25255,7 @@ non destinati al consumo umano (GU L 273 del 10.10.2002, pag. 1).
 di polizia sanitaria per la produzione, la trasformazione, la distribuzione e
 l’introduzione di prodotti di origine animale destinati al consumo umano (GU L 18
 del 23.1.2003, pag. 11).
-371
+367
 
 0.916.026.81
 
@@ -25496,7 +25298,7 @@ conclusione di un protocollo sulle questioni veterinarie aggiuntivo all’Accord
 Comunità europea, da una parte, e il governo della Danimarca e il governo locale
 delle isole Feröer, dall’altra (GU L 305 del 30.11.1999, pag. 25).
 
-372
+368
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -25551,7 +25353,7 @@ capitolo III della presente appendice effettuano i controlli relativi alle impor
 D
 
 In applicazione delle disposizioni dell’ordinanza del 18 aprile 2007 concernente l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi (OITPA), [RU 2007 2755], la Svizzera mantiene la possibilità d’importare carni bovine ottenute da bovini potenzialmente trattati con
-373
+369
 
 0.916.026.81
 
@@ -25593,12 +25395,12 @@ s’impegnano a percepire i canoni collegati ai controlli ufficiali previsti dal
 relativo ai controlli ufficiali intesi a verificare la conformità alla normativa in materia di mangimi e di alimenti e alle norme sulla salute e sul benessere degli animali
 (GU L 165 del 30.4.2004, pag. 1).
 
-374
+370
 
 Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
-Appendice 1194
+Appendice 1197
 
 Punti di contatto
 I. Per l’Unione europea:
@@ -25617,12 +25419,12 @@ Ufficio federale della sanità pubblica
 Divisione Sicurezza alimentare
 CH-3003 Berna
 
-94
+97
 
 Nuovo testo giusta l’art. 1 della Dec. n. 1/2010 del Comitato misto veterinario del 1° dic.
 2010, in vigore dal 1° dic. 2010 (RU 2011 235).
 
-375
+371
 
 0.916.026.81
 
@@ -25661,7 +25463,7 @@ Dichiarazione della Svizzera concernente la grappa
 Dichiarazione della Svizzera relativa alla denominazione del pollame in riferimento
 ai metodi di allevamento
 
-376
+372
 
 0.916.026.81
 
@@ -25709,7 +25511,7 @@ bovine essiccate un contingente annuale autonomo di 700 tonnellate/peso netto
 soggetto al dazio ad valorem ed esente da dazio specifico, per un periodo di un anno
 dall’entrata in vigore dell’Accordo. La situazione verrà riesaminata se a quella data
 
-377
+373
 
 0.916.026.81
 
@@ -25753,7 +25555,7 @@ più breve termine le modifiche della legislazione svizzera onde valutare se ess
 abbiano effetti equivalenti alle disposizioni della Comunità europea in materia di
 protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali o
 ai prodotti vegetali. Esso presiede all’attuazione progressiva dell’allegato 4 affinché
-378
+374
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -25764,7 +25566,7 @@ Per favorire l’adozione di normative aventi effetti equivalenti dal punto di v
 protezione contro l’introduzione e la propagazione di organismi nocivi ai vegetali o
 ai prodotti vegetali, le Parti si impegnano a svolgere consultazioni tecniche.
 
-379
+375
 
 0.916.026.81
 
@@ -25787,7 +25589,7 @@ Vegetali destinati all’impianto, escluse le sementi
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.95
+Prunus L.98
 1.2
 
 Parti di vegetali diverse dai frutti e dalle sementi, contenenti polline
@@ -25815,9 +25617,9 @@ Vegetali, esclusi frutti e sementi
 
 Vitis L.
 
-95
+98
 
-380
+376
 
 Fatte salve le disposizioni speciali progettate per la lotta contro il virus della Sharka.
 
@@ -25881,7 +25683,7 @@ Araceae
 Marantaceae
 Musaceae
 
-381
+377
 
 0.916.026.81
 
@@ -25942,7 +25744,7 @@ Murraya Koenig ex L.
 Palmae
 Poncirus Raf.
 
-382
+378
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26009,7 +25811,7 @@ Annona L.
 Cydonia Mill.
 Diospyros L.
 Malus Mill.
-383
+379
 
 0.916.026.81
 
@@ -26072,7 +25874,7 @@ Legno grezzo, anche scortecciato, privato dell’alburno o squadrato:
 conservazione
 – di Quercus L.
 
-384
+380
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26145,7 +25947,7 @@ in parte delle materie di cui alla lettera a), oppure costituito in tutto o in p
 di torba o di qualsiasi altro materiale inorganico solido destinato a mantenere
 in vita i vegetali.
 
-385
+381
 
 0.916.026.81
 
@@ -26212,7 +26014,7 @@ Decisione 93/359/CEE della Commissione, del 28 maggio 1993, che autorizza gli St
 del Consiglio per quanto riguarda il legname di Thuja L. originario degli
 Stati Uniti d’America
 
-386
+382
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26272,7 +26074,7 @@ modificata da ultimo dalla decisione 96/724/CE della Commissione del
 
 Direttiva 93/85/CEE del Consiglio, del 4 ottobre 1993, concernente la lotta
 contro il marciume anulare della patata
-387
+383
 
 0.916.026.81
 
@@ -26318,7 +26120,7 @@ destinate alla piantagione, tranne le sementi, originarie dell’Argentina
 Direttiva 98/22/CE della Commissione, del 15 aprile 1998, che fissa le condizioni minime per l’esecuzione di controlli fitosanitari nella Comunità,
 presso posti d’ispezione diversi da quelli del luogo di destinazione, per vegetali, prodotti vegetali ed altre voci in provenienza da paesi terzi
 
-388
+384
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26367,7 +26169,7 @@ FIN - 00501 Helsinki
 Tél.: +358-0-134-211
 Fax: +358-0-13421499
 
-389
+385
 
 0.916.026.81
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
@@ -26412,7 +26214,7 @@ L - 1019 Luxembourg
 Tél.: +352-457172-218
 Fax: +352-457172-340
 
-390
+386
 
 Agricoltura
 
@@ -26434,7 +26236,7 @@ UK - York YO1 2PX
 Tél.: +44-1904-455161
 Fax: +44-1904-455163
 
-391
+387
 
 0.916.026.81
 
@@ -26499,7 +26301,7 @@ alcuni allegati della direttiva 77/93/CEE del Consiglio concernenti le misure
 di protezione contro l’introduzione nella Comunità di organismi nocivi ai
 vegetali o ai prodotti vegetali e contro la loro diffusione nella Comunità
 
-392
+388
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26557,7 +26359,7 @@ relative alla definizione, designazione e presentazione delle bevande spiritose 
 bevande aromatizzate a base di vino.
 Non appena la Svizzera avrà adottato disposizioni legislative giudicate da entrambe
 le Parti equivalenti alla normativa comunitaria, la Comunità europea e la Svizzera
-393
+389
 
 0.916.026.81
 
@@ -26599,7 +26401,7 @@ La Comunità europea e la Confederazione Svizzera dichiarano che intendono avvia
 l’aggiornamento del protocollo n. 2 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 
-394
+390
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26638,7 +26440,7 @@ svizzero.
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati
 Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
 esperti:
-395
+391
 
 0.916.026.81
 
@@ -26666,11 +26468,11 @@ I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei
 presenti Accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo
 applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in
-conformità dell’articolo 100 dell’Accordo SEE96.
+conformità dell’articolo 100 dell’Accordo SEE99.
 
-96
+99
 
-396
+392
 
 FF 1992 IV 481
 
@@ -26678,7 +26480,7 @@ Commercio di prodotti agricoli. Acc. con la CE
 
 0.916.026.81
 
-Atto finale della modifica del 23 dicembre 200897
+Atto finale della modifica del 23 dicembre 2008100
 
 I plenipotenziari
 della Comunità europea
@@ -26707,12 +26509,12 @@ Hans Wyss
 
 Paul Van Geldorp
 
-97
+100
 
 Introdotto dall'Acc. del 23 dic. 2008 tra la Confederazione Svizzera e la CE recante
 modifica dell’all. 11 dell’Acc. sul commercio di prodotti agricoli, applicato provvisoriamente dal 1° gen. 2009 e in vigore dal 1° dic. 2009 (RU 2009 4919, 2010 65).
 
-397
+393
 
 0.916.026.81
 
@@ -26728,13 +26530,13 @@ all’importazione di carni provenienti da paesi che non vietano l’utilizzo di
 quali stimolatori delle prestazioni degli animali, allineandosi se del caso alle norme
 comunitarie in materia.
 
-398
+394
 
 0.916.026.81
 
 Commercio di prodotti agricoli. Acc. con la CE
 
-Atto finale della modifica del 14 maggio 200998
+Atto finale della modifica del 14 maggio 2009101
 
 I rappresentanti
 della Confederazione Svizzera
@@ -26768,13 +26570,13 @@ Jacques de Watteville
 
 Milena Vicenová
 
-98
+101
 
 Introdotto dall'Acc. del 14 mag. 2009 tra la Confederazione Svizzera e la CE recante
 modifica all'Acc. sul commercio di prodotti agricoli, in vigore dal 1° giu. 2009
 (RU 2009 4925).
 
-399
+395
 
 0.916.026.81
 
@@ -26796,7 +26598,7 @@ relativo all’organizzazione comune del mercato vitivinicolo (GU L 148, del 6.6
 pag. 1) e del regolamento (CE) n. 110/2008 del 15 gennaio 2008 relativo alla definizione, alla designazione, alla presentazione, all’’etichettatura e alla protezione delle
 indicazioni geografiche delle bevande spiritose (GU L 39 del 13.2.2008, pag. 16)
 
-400
+396
 
 Commercio di prodotti agricoli. Acc. con la CE
 
@@ -26823,10 +26625,10 @@ e della relativa attuazione, la Comunità chiede che nel frattempo i metodi di g
 dei contingenti tariffari della Svizzera possano essere adattati in modo da limitare gli
 ostacoli agli scambi.
 
-401
+397
 
 0.916.026.81
 
-402
+398
 
 Agricoltura
