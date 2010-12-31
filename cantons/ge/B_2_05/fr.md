@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2008-09-02"
-source: "https://www.lexfind.ch/tolv/177507/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31612"
 format: "pdf"
 ---
@@ -102,7 +102,7 @@ clause référendaire.
 Art. 7 Dispositions générales
 Les textes nouveaux doivent comporter :
 a) des notes marginales;
-la numérotation des articles et des alinéas.
+b) la numérotation des articles et des alinéas.
 Art. 7A (8) Vérification
 La chancellerie d'Etat et le secrétariat général du Grand Conseil vérifient les textes de lois à l'occasion de leur dépôt, puis lorsque le Grand Conseil est saisi du rapport recommandant
 leur adoption.(9) Ils saisissent le bureau du Grand Conseil de leurs propositions éventuelles de rectification.
@@ -167,12 +167,12 @@ c) les autres actes dont le Conseil d’Etat ordonne l’insertion en raison de 
 Art. 18 Recueil systématique
 Il est publié un Recueil officiel systématique de la législation genevoise.
 Art. 19 Contenu
-1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le Conseil général, par le Grand Conseil ou par le Conseil d’Etat, à
-l’exclusion des actes qui concernent :
+1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le Conseil général, par le Grand Conseil, par le Conseil d’Etat, ou par une
+autre autorité lorsque la loi le prévoit, à l’exclusion des actes qui concernent :(10)
 a) une personne privée considérée isolément;
 b) un événement considéré isolément;
-c) une chose ou un lieu considérés isolément;
 
+c) une chose ou un lieu considérés isolément;
 d) l’applicabilité d’un acte, d’un texte ou d’un plan déterminés;
 e) l’expression d’un vœu ou ne créant pas de droit;
 f) les questions de détail relatives au fonctionnement du Conseil d’Etat et de l’administration.
@@ -218,6 +218,7 @@ Entrée en vigueur
 01.04.1993
 23.06.2005
 26.06.2008
+26.09.2010
 
 06.05.1960
 26.08.1960
@@ -227,6 +228,7 @@ Entrée en vigueur
 22.05.1993
 30.08.2005
 02.09.2008
+01.01.2011
 
 Modifications :
 1. n.t. : 4/1 préambule
@@ -239,3 +241,4 @@ Création du RSG
 7. n. : 6A-6B; n.t. : 1, 3/2, 4/2, 5-6
 8. n. : 7A-7D, ( d. : 8/4 >> 8/5) 8/4
 9. n.t. : 7A phr.1, 7B/1 phr. 1, 7B/2 phr. 1
+10. n.t. : 19/1 phr. 1
