@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/43104/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/43108/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ dell'ultimo domicilio del testatore.
 7) CSC 720.000
 8) CSC 720.000
 
-1.1.2010
+1.7.2011
 
 1
 
@@ -67,19 +67,6 @@ I. Sostanza commerciale
 (art. 18 cpv. 2
 LIG)
 
-2. Sostanza fissa
-necessaria
-all'azienda
-
-II. Deduzione per
-sottoutilizzazione
-(art. 22 cpv. 3
-LIG)
-1. Definizione
-
-2. Persone aventi
-diritto
-
 IMPOSTA SUL REDDITO
 
 Art. 3
@@ -91,10 +78,22 @@ considerati nelle precedenti tassazioni.
 Se il valore dell'imposta sul reddito è stato ridotto precedentemente in
 occasione di un risanamento, per calcolare l'utile in capitale esso può
 essere aumentato nella misura della precedente perdita subita dal contribuente e legata al risanamento.
-Art. 4
-L'articolo 18 capoverso 3 LIG 1) si applica anche agli oggetti della sostanza commerciale, che al giorno del prelevamento privato servono
-all'investimento di capitale, ma che in una data antecedente servivano
-all'impresa quale sostanza fissa necessaria all'azienda.
+Art.
+
+II. Deduzione per
+sottoutilizzazione
+(art. 22 cpv. 3
+LIG)
+1. Definizione
+
+2. Persone aventi
+diritto
+
+3. Spese di
+conseguimento
+
+4 1)
+
 Art. 5
 1
 Il valore locativo proprio per un immobile palesemente sottoutilizzato
@@ -123,25 +122,27 @@ per sottoutilizzazione.
 Non si può parlare di una palese sottoutilizzazione se un contribuente
 solo dispone di un'abitazione di quattro locali e una coppia sola di
 un'abitazione di cinque locali.
+Art. 7
+La deduzione per sottoutilizzazione non porta a una riduzione degli interessi passivi detraibili.
 
-1) CSC 720.000
+1
+
+1) Abrogazione giusta DG del 1° marzo 2011; entrata in vigore retroattivamente
+
+con effetto al 1° gennaio 2011
 
 2
 
-1.1.2010
+1.7.2011
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
 720.015
 
-Art. 7
-1
-La deduzione per sottoutilizzazione non porta a una riduzione degli inte- 3. Spese di
-conseguimento
-ressi passivi detraibili.
-2
 Le spese effettive per la manutenzione dell'immobile vengono ridotte
 proporzionalmente. Per il calcolo delle spese forfettarie per la manutenzione si parte dal rimanente valore locativo proprio.
+2
+
 Art. 8
 1
 Per il calcolo della deduzione per sottoutilizzazione va tenuta in 4. Calcolo
@@ -179,28 +180,28 @@ valore locativo
 ammontare al massimo al 30 percento delle entrate in contanti.
 proprio
 (art. 22 cpv. 3
+
 LIG)
+Art. 11
+Per attività accessorie nell'interesse della collettività, a decorrere dal pe- IV. Gettoni di
+presenza
+riodo fiscale 2008 fa stato la seguente normativa:
+(art. 31 cpv. 2
+a) i gettoni di presenza e le entrate analoghe di complessivamente 1 000 LIG)
+franchi per anno civile sono esenti da imposte;
 
 1) CSC 720.000
 
-1.1.2010
+1.7.2011
 
 3
 
 720.015
 
-IV. Gettoni di
-presenza
-(art. 31 cpv. 2
-LIG)
-
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
+b)
 
-Art. 11
-Per attività accessorie nell'interesse della collettività, a decorrere dal periodo fiscale 2008 fa stato la seguente normativa:
-a) i gettoni di presenza e le entrate analoghe di complessivamente 1 000
-franchi per anno civile sono esenti da imposte;
-b) per importi superiori fa stato il 50 percento, tuttavia al massimo 1 000
+per importi superiori fa stato il 50 percento, tuttavia al massimo 1 000
 franchi quale spesa di conseguimento forfettaria. Spese di conseguimento superiori devono essere comprovate nell'insieme.
 
 V. Riserve per
@@ -225,6 +226,12 @@ di un milione di franchi.
 VI. Sostituzioni
 di beni
 
+VII. Manutenzione di immobili
+(art. 35 cpv. 2
+LIG)
+1. Deduzione
+forfettaria
+
 Art. 14
 1
 Le riserve devono essere sciolte con ripercussioni sul conto economico,
@@ -245,27 +252,28 @@ periodo di due anni secondo l'articolo 33 capoverso 3, rispettivamente
 l'articolo 84 capoverso 3 LIG.
 1
 
+Art. 16
+Per la deduzione di spese di amministrazione e di manutenzione di immobili privati sovraedificati la deduzione forfettaria ammonta:
+
 1) CSC 720.000
 2) CSC 720.000
 
 4
 
-1.1.2010
+1.7.2011
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
+a)
+b)
 
 720.015
 
-Art. 16
-Per la deduzione di spese di amministrazione e di manutenzione di immo- VII. Manutenzione di immobili
-bili privati sovraedificati la deduzione forfettaria ammonta:
-(art. 35 cpv. 2
-a) al 10 percento del reddito locativo lordo, rispettivamente del valore LIG)
-1. Deduzione
-locativo proprio, se l'edificio risale al massimo a dieci anni prima forfettaria
+al 10 percento del reddito locativo lordo, rispettivamente del valore
+locativo proprio, se l'edificio risale al massimo a dieci anni prima
 oppure
-b) al 20 percento del reddito locativo lordo, rispettivamente del valore
+al 20 percento del reddito locativo lordo, rispettivamente del valore
 locativo proprio, se l'edificio ha più di dieci anni.
+
 Art. 17
 In caso di sottoutilizzazione l'importo forfettario per la manutenzione 2. Sottoutilizdeve essere calcolato partendo dal valore locativo proprio decurtato della zazione
 deduzione per sottoutilizzazione.
@@ -300,7 +308,7 @@ culto.
 1) CSC 720.000
 2) CSC 720.000
 
-1.1.2010
+1.7.2011
 
 5
 
@@ -362,7 +370,7 @@ La data della chiusura dei conti non deve essere spostata per motivi prevalentem
 
 6
 
-1.1.2010
+1.7.2011
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
@@ -381,13 +389,9 @@ noni d'affitto, nonché i premi di riassicurazione.
 La quota dei redditi esteri viene determinata dall'Amministrazione delle
 imposte secondo l'entità e l'importanza dell'attività amministrativa in
 Svizzera.
-Art. 24a 3)
-Sono esenti dall'imposta le imprese di trasporto e d'infrastruttura, titolari II. Esenzione
-di una concessione federale, che ricevono un'indennità per la loro attività dall'assoggettamento (art. 78
-o, in base alla concessione, devono mantenere un'impresa annuale di LIG)
-importanza nazionale; sono altresì esenti gli utili liberamente disponibili
-provenienti dall'attività concessionaria; sono tuttavia eccettuati dall'esenzione dall'imposta le aziende accessorie e gli immobili che non hanno una
-relazione necessaria con l'attività concessionaria 4).
+Art.
+
+24a 3)
 
 III.
 
@@ -407,24 +411,7 @@ viventi in comunione domestica (tariffa A1), nonché per il concubino
 che non provvede in misura principale al mantenimento dei figli (tariffa A0);
 b) contribuenti coniugati e non separati, unici produttori di reddito, nonché per contribuenti vedovi, separati, divorziati e nubili/celibi, che vivono con figli o persone a carico viventi in comunione domestica e
 per il cui mantenimento provvedono in misura principale (tariffa B);
-1) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
-2) CSC 720.000
-3) Introduzione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
-
-2010
-4) Questa disposizione corrisponde a quella dell'art. 23 cpv. 1 lett. j LAID e
-
-diventa l'art. 78 cpv. 1 lett. k LIG
-1.1.2010
-
-7
-
-720.015
-
-Disposizioni esecutive della legislazione sulle imposte (DELIG)
-c)
-
-coniugi, ambedue esercitanti un'attività lucrativa a titolo principale in
+c) coniugi, ambedue esercitanti un'attività lucrativa a titolo principale in
 Svizzera (tariffa C, C0);
 d) contribuenti il cui coniuge è domiciliato all'estero (tariffa C, C0); è
 fatta salva la prova che il coniuge domiciliato all'estero non consegue
@@ -432,6 +419,19 @@ alcun reddito da attività lucrativa (tariffa B).
 e) contribuenti esercitanti un'attività lucrativa accessoria (tariffa D);
 2
 L'Amministrazione cantonale delle imposte calcola le tariffe mensili secondo il capoverso 1 lettere a - d considerando o meno l'imposta di culto,
+
+1) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
+2) CSC 720.000
+3) Abrogazione giusta DG del 1° marzo 2011; entrata in vigore retroattivamente
+
+con effetto al 1° gennaio 2011
+1.7.2011
+
+7
+
+720.015
+
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
 conformemente alle deduzioni e alle tariffe vigenti per la tassazione
 ordinaria.
 3
@@ -477,17 +477,7 @@ Art. 27
 La tariffa per attività lucrativa accessoria è applicata:
 a) ad attività lucrative accessorie, se per la relativa attività l'orario di lavoro settimanale ammonta a meno di 15 ore e i proventi lordi mensili
 a meno di 2 000 franchi;
-1
-
-1.1.2010
-
-Disposizioni esecutive della legislazione sulle imposte (DELIG)
-
-720.015
-
-b)
-
-a prestazioni che l'assicuratore non versa in ragione del guadagno
+b) a prestazioni che l'assicuratore non versa in ragione del guadagno
 assicurato oppure che vengono ad aggiungersi a un eventuale reddito
 da attività lucrativa.
 2
@@ -495,12 +485,19 @@ Per il Cantone, il comune e la Chiesa, l'attività lucrativa accessoria soggiace
 suddivisa come segue:
 Cantone e comune ognuno il 45 percento;
 Chiesa di Stato il 10 percento.
+1
+
+1.7.2011
+
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
+
+720.015
+
 Art. 28
 Una tassazione ordinaria successiva ai sensi dell'articolo 105a LIG viene IV. Tassazione
 succeseseguita, se i proventi lordi durante un anno civile superano i 120 000 ordinaria
 siva
 franchi.
-
 Art. 29
 1
 Se un contribuente solo, finora tassato alla fonte, ottiene un permesso di V. Cambiamento
@@ -525,26 +522,36 @@ di prestazioni
 fissa in Svizzera, è tassato secondo la procedura ordinaria.
 dall'estero
 Art. 31
-1
-Lavoratori stranieri con domicilio o dimora fiscale possono, per quanto VII. Correzione
-non sia applicata alcuna aliquota fissa d'imposta, inoltrare per iscritto della tariffa
-all'Amministrazione cantonale delle imposte entro la fine di maggio
-dell'anno civile che segue la scadenza della prestazione una domanda di
-concessione delle deduzioni ai sensi dell'articolo 36 lettere a, c, f, g e gbis
-LIG, non considerate nella tariffa.
+1 1)
+I contribuenti secondo l'articolo 98 capoverso 1 lettera a LIG possono, VII. Correzione
+per quanto non sia applicata alcuna aliquota fissa d'imposta, presentare della tariffa
+domanda scritta di correzione della tariffa all'Amministrazione cantonale
+delle imposte entro la fine di marzo dell'anno civile che segue la scadenza
+della prestazione. In questo modo, nella misura in cui non siano già
+considerati nella tariffa, possono essere fatti valere deduzioni connesse al
+reddito, interessi passivi, contributi di mantenimento, contributi alla previdenza vincolata, spese per malattia e infortunio, spese per invalidità, nonché spese per la custodia dei figli.
 2
 Non viene eseguita alcuna correzione della tariffa per contribuenti con
 una tassazione ordinaria successiva.
-3
-Per il resto, per la procedura fa stato l'articolo 42 per analogia.
+3 2)
+Il capoverso 1 vale anche per i contribuenti secondo l'articolo 98 capoverso 1 lettera b LIG, se vengono qualificati come quasi residenti.
 
-1.1.2010
+1) Testo giusta DG del 1° marzo 2011; entrato in vigore retroattivamente con
+
+effetto al 1° gennaio 2011
+2) Testo giusta DG del 1° marzo 2011; entrato in vigore retroattivamente con
+
+effetto al 1° gennaio 2011
+1.7.2011
 
 9
 
 720.015
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
+4 1)
+
+Per il resto, per la procedura fa stato l'articolo 42 per analogia.
 
 2.
 
@@ -587,7 +594,7 @@ farsi confermare per iscritto che il domicilio del beneficiario è all'estero e
 verificare periodicamente questa situazione.
 Art. 36
 1
-Indipendentemente dalle disposizioni di accordi internazionali, le prestazioni in capitale di cui all'articolo 103 LIG 1) soggiacciono sempre
+Indipendentemente dalle disposizioni di accordi internazionali, le prestazioni in capitale di cui all'articolo 103 LIG 2) soggiacciono sempre
 all'imposta alla fonte, se il beneficiario al momento del pagamento, del
 versamento, dell'accreditamento o della compensazione della prestazione
 imponibile non ha domicilio in Svizzera.
@@ -596,19 +603,24 @@ L'imposta alla fonte riscossa viene rimborsata dall'Amministrazione
 cantonale delle imposte, se il beneficiario della prestazione in capitale:
 a) presenta una relativa istanza entro tre anni dalla scadenza della
 prestazione e
-b) allega all'istanza una conferma dell'autorità fiscale competente dello
-Stato contraente avente diritto, secondo cui essa è a conoscenza della
-prestazione in capitale.
 
-1) CSC 720.000
+1) Testo giusta DG del 1° marzo 2011; entrato in vigore retroattivamente con
+
+effetto al 1° gennaio 2011
+2) CSC 720.000
 
 10
 
-1.1.2010
+1.7.2011
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
+b)
 
 720.015
+
+allega all'istanza una conferma dell'autorità fiscale competente dello
+Stato contraente avente diritto, secondo cui essa è a conoscenza della
+prestazione in capitale.
 
 Art. 37
 La deduzione dell'imposta alla fonte viene meno, se i proventi imponibili VI. Importi minimi di riscossione
@@ -647,26 +659,26 @@ a) la tariffa A0 per lavoratrici nubili, rispettivamente lavoratori celibi,
 nonché con stato civile indeterminato;
 b) la tariffa C per lavoratori coniugati di sesso femminile;
 c) la tariffa C0 per lavoratori coniugati di sesso maschile.
-2
-Al debitore della prestazione imponibile spetta esaminare, se la tariffa è
-applicabile con o senza imposta di culto. Se da questo punto di vista il
-contribuente non fornisce informazioni affidabili circa la sua situazione
-personale, la tariffa viene applicata con l'imposta di culto.
 1) CSC 720.000
 2) CSC 720.000
 
-1.1.2010
+1.7.2011
 
 11
 
 720.015
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
+Al debitore della prestazione imponibile spetta esaminare, se la tariffa è
+applicabile con o senza imposta di culto. Se da questo punto di vista il
+contribuente non fornisce informazioni affidabili circa la sua situazione
+personale, la tariffa viene applicata con l'imposta di culto.
+3
 Il debitore della prestazione imponibile è tenuto a inoltrare all'autorità di
 riscossione ogni volta i conteggi separati per contribuenti con e senza
 imposta di culto, nonché con imposte riscosse sull'attività lucrativa
 accessoria.
-3
+2
 
 3. Decisione circa
 l'assoggettamento
@@ -675,13 +687,15 @@ l'assoggettamento
 degli arretrati e
 restituzione
 
+5. Rimedi
+giuridici
+
 Art. 42
-Qualora il contribuente o il debitore della prestazione imponibile non
+1)Qualora il contribuente o il debitore della prestazione imponibile non
 siano d'accordo con la deduzione dell'imposta, possono chiedere
-all'Amministrazione cantonale delle imposte, entro la fine di maggio
+all'Amministrazione cantonale delle imposte, entro la fine di marzo
 dell'anno civile che segue la scadenza della prestazione, una decisione
-circa la sussistenza e l'estensione dell'assoggettamento. Per il resto si
-applica l'articolo 133 LIG 1).
+circa la sussistenza e l'estensione dell'assoggettamento. Per il resto si applica l'articolo 133 LIG.
 Art. 43
 1
 Se il debitore della prestazione imponibile non ha operato, oppure ha
@@ -700,36 +714,30 @@ Qualora egli l'abbia già dichiarata nel suo rendiconto all'autorità di riscoss
 contribuente.
 4
 Per il resto, l'obbligo di restituzione si conforma all'articolo 157 LIG.
-
-5. Rimedi
-giuridici
-
 Art. 44
 Contro una decisione concernente l'imposta alla fonte, oltre al contribuente, anche il debitore della prestazione imponibile può presentare reclamo ai sensi dell'articolo 137 LIG 3).
 
-IV. Riscossione
+1) Testo giusta DG del 1° marzo 2011; entrato in vigore retroattivamente con
 
-Art. 45
-1
-Il debitore della prestazione imponibile riscuote l'imposta alla fonte e la
-consegna all'autorità di riscossione competente.
-
-1) CSC 720.000
+effetto al 1° gennaio 2011
 2) CSC 720.000
 3) CSC 720.000
 
 12
 
-1.1.2010
+1.7.2011
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
 720.015
 
+Art. 45
+1
+Il debitore della prestazione imponibile riscuote l'imposta alla fonte e la IV. Riscossione
+consegna all'autorità di riscossione competente.
 2
 Le imposte alla fonte riscosse secondo gli articoli 98 e 100 LIG devono
 essere consegnate al comune che ne ha diritto (art. 105d LIG) 1), le rimanenti imposte alla fonte all'Amministrazione cantonale delle imposte.
-
 Art. 46
 L'Amministrazione cantonale delle imposte rilascia istruzioni complemen- V. Istruzioni
 tari ai debitori della prestazione imponibile e ai comuni.
@@ -779,17 +787,20 @@ fiscale.
 3
 La scadenza media dell'imposta sul reddito e sulla sostanza del rispettivo
 anno fiscale è il 31 marzo dell'anno successivo all'anno fiscale.
-4
-In caso di importi esigui l'Amministrazione delle imposte può rinunciare
-a emettere una fattura fiscale provvisoria.
 
 1) CSC 720.000
 
-1.1.2010
+1.7.2011
 
 13
 
 720.015
+
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
+In caso di importi esigui l'Amministrazione delle imposte può rinunciare
+a emettere una fattura fiscale provvisoria.
+
+4
 
 II. Tasse di
 diffida e di
@@ -800,13 +811,12 @@ III. Tassazione
 zero (art. 156a
 LIG)
 
-Disposizioni esecutive della legislazione sulle imposte (DELIG)
-
 Art. 50
-1
 La tassa per la seconda diffida ammonta a 30 franchi.
 2
 La tassa di esecuzione ammonta a 50 franchi.
+1
+
 Art. 51
 1)Per i beneficiari di prestazioni complementari ai sensi della legge federale sulle prestazioni complementari all'assicurazione per la vecchiaia, i
 superstiti e l'invalidità 2), nonché per i beneficiari di prestazioni ai sensi
@@ -853,7 +863,7 @@ fonte secondo gli articoli 83, 91, 92 e 97 LIFD.
 
 14
 
-1.1.2010
+1.7.2011
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
@@ -912,7 +922,7 @@ c) mettere a disposizione del commissario fiscale e dei suoi collaboratori local
 necessaria, nonché il personale qualificato necessario per il disbrigo
 dei lavori di segretariato.
 
-1.1.2010
+1.7.2011
 
 15
 
@@ -992,7 +1002,7 @@ Per la tassazione delle persone fisiche tassate secondo il dispendio i comuni pa
 
 16
 
-1.1.2010
+1.7.2011
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
@@ -1046,7 +1056,7 @@ legge cantonale sulle imposte.
 globale d'imposta (RS 672.201), nonché art. 11 e segg. dell'ordinanza
 concernente la convenzione svizzero-americana di doppia imposizione
 (RS 672.933.61)
-1.1.2010
+1.7.2011
 
 17
 
@@ -1123,7 +1133,7 @@ al 1° gennaio 2009
 
 18
 
-1.1.2010
+1.7.2011
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
@@ -1150,6 +1160,6 @@ colo 69.
 al 1° gennaio 2009
 2) AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
 
-1.1.2010
+1.7.2011
 
 19

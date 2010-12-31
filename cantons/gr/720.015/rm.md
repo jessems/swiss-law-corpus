@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/43104/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/43108/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ effectiva u da l'ultim domicil da la testadra u dal testader.
 7) DG 720.000
 8) DG 720.000
 
-1-1-2010
+1-7-2011
 
 1
 
@@ -97,8 +97,8 @@ calcular il gudogn da chapital en quella dimensiun che l'anteriura perdita
 da sanaziun è vegnida surpigliada da la pajataglia u dal pajataglia.
 Art. 4
 L'artitgel 18 alinea 3 LT 1) vegn applitgà er per objects da la facultad da
-fatschenta che servan il di da la prelevaziun da l'investiziun da chapital
-per diever privat, che han dentant servì anteriuramain a l'interpresa sco
+fatschenta che servan il di da la prelevaziun da l'investiziun da chapital per
+diever privat, che han dentant servì anteriuramain a l'interpresa sco
 facultad d'investiziun necessaria per il manaschi.
 Art. 5
 1
@@ -134,7 +134,7 @@ conjugals sulets disponan d'ina abitaziun da 5 stanzas.
 
 2
 
-1-1-2010
+1-7-2011
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -150,7 +150,6 @@ Ils custs effectivs per il mantegniment d'immobiglias vegnan reducids
 proporziunalmain. Per calcular la pauschala per ils custs da mantegniment
 serva la valur restanta da l'atgna locaziun.
 Art. 8
-1
 Per calcular la deducziun per sututilisaziun sto vegnir resguardà il fatg 4. calculaziun
 ch'ils locals accessorics (cuschina, bogn, tualettas, tschaler, surchombras
 e.u.v.) na valan betg sco stanzas e che las chombras pli pitschnas na
@@ -173,6 +172,8 @@ valur da locaziun senza garascha x dumber da locals betg utilisads
 dumber da stanzas + 2 u 3 (locals accessorics)
 Per abitaziuns vegn da princip applitgà il factur 2, per chasas d'ina
 famiglia il factur 3.
+1
+
 Art. 9
 1
 La sututilisaziun d'ina immobiglia è in fatg che reducescha la grevezza 5. chargia da
@@ -191,7 +192,7 @@ locaziun
 
 1) DG 720.000
 
-1-1-2010
+1-7-2011
 
 3
 
@@ -247,7 +248,6 @@ Ils custs da perscrutaziun e da svilup per products u per projects, per ils
 quals igl è vegnida furmada ina reserva, ston vegnir cudeschads a quint da
 la reserva e na dastgan betg vegnir mess a quint als custs.
 Art. 15
-1
 Sin ina dumonda motivada po il termin da dus onns per l'amortisaziun da
 l'object da cumpensaziun en il senn da l'artitgel 33 alinea 3 respectivamain
 da l'artitgel 84 alinea 3 LT 2) vegnir prolungà per in ulteriur onn.
@@ -258,12 +258,14 @@ fatg protesta e recurs.
 Las dumondas che na vegnan betg acceptadas, na suspendan betg il
 termin da dus onns tenor l'artitgel 33 alinea 3 respectivamain tenor
 l'artitgel 84 alinea 3 LT.
+1
+
 1) DG 720.000
 2) DG 720.000
 
 4
 
-1-1-2010
+1-7-2011
 
 720.015
 
@@ -296,8 +298,8 @@ Sche l'uffant viva alternantamain en la chasada da la mamma IX. Tariffa per
 respectivamain dal bab e sche nagin genitur na po deducir aliments per persunas
 maridadas
 uffants, vegn concedida la distgargia en il senn da l'artitgel 39 alinea 3
-1) per regla a quel genitur cun l'entrada pli auta.
-LT
+1)
+LT per regla a quel genitur cun l'entrada pli auta.
 Art. 20
 1
 X. Lescha davart
@@ -317,7 +319,7 @@ taglia da cultus.
 1) DG 720.000
 2) DG 720.000
 
-1-1-2010
+1-7-2011
 
 5
 
@@ -338,8 +340,8 @@ suspendida l'imposiziun da taglia mo, sche l'indemnisaziun na surpassa
 betg la valur d'investiziun da la proprietaria u dal proprietari da fin ussa.
 2
 Per l'acquistadra u per l'acquistader vegn applitgà l'artitgel 46 alinea 2
-LT 1) en il cas d'ina suspensiun fiscala. Autramain vala l'indemnisaziun
-sco pretsch d'acquist.
+LT 1) en il cas d'ina suspensiun fiscala. Autramain vala l'indemnisaziun sco
+pretsch d'acquist.
 3
 La deducziun per la durada dal possess vegn calculada tenor la durada
 media da la proprietad resguardond las valurs d'investiziun.
@@ -366,11 +368,11 @@ resguardà senza conversiun il resultat da la bilantscha per fixar la tariffa.
 Sche l'obligaziun da pajar taglia e sche l'onn da gestiun duran mo ina part
 da l'onn, vegnan ils gudogns ordinaris convertids sin dudesch mais per
 fixar la tariffa; la conversiun vegn fatga sin basa da la durada da
-l'obligaziun da pajar taglia. Sche la durada da l'onn da gestiun che dura
-mo ina part da l'onn surpassa dentant la durada da l'obligaziun da pajar
-taglia che dura mo ina part da l'onn, pon ils gudogns ordinaris per fixar la
-tariffa vegnir convertids sin dudesch mais mo sin basa da la durada la
-l'onn da gestiun.
+l'obligaziun da pajar taglia. Sche la durada da l'onn da gestiun che dura mo
+ina part da l'onn surpassa dentant la durada da l'obligaziun da pajar taglia
+che dura mo ina part da l'onn, pon ils gudogns ordinaris per fixar la tariffa
+vegnir convertids sin dudesch mais mo sin basa da la durada la l'onn da
+gestiun.
 2
 Ils gudogns ordinaris d'in onn da gestiun che cumpiglia dudesch mais u
 dapli na vegnan betg convertids per fixar la tariffa, er sche l'obligaziun da
@@ -383,7 +385,7 @@ preponderants.
 
 6
 
-1-1-2010
+1-7-2011
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -443,7 +445,7 @@ lètg nunseparada sco er per pajataglias che vivan separads u
 4) questa disposiziun correspunda a quella da l'art. 23 al. 1 lit. j LATD e daventa
 
 art. 78 al. 1 lit. k LT
-1-1-2010
+1-7-2011
 
 7
 
@@ -477,7 +479,6 @@ taglia
 8
 
 Art. 26
-1
 Per la deducziun da taglia èn decisivas las relaziuns il mument dal
 pajament, dal transferiment, da la bunificaziun u da la scuntrada da la
 prestaziun ch'è suttamessa a la taglia.
@@ -505,8 +506,9 @@ Tar entradas substitutivas che la patruna u ch'il patrun paja directamain a
 la pajataglia u al pajataglia, ston las entradas ch'èn vegnidas pajadas
 retroactivamain vegnir repartidas sin ils mais respectivs per calcular la
 deducziun da taglia.
+1
 
-1-1-2010
+1-7-2011
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -525,8 +527,7 @@ gudogn assicurà u che cumpletteschan in'eventuala entrada da
 gudogn.
 2
 Il gudogn accessoric vegn suttamess en tut per 9 pertschient a la taglia
-chantunala, communala e da baselgia. La taglia vegn repartida sco
-suonda:
+chantunala, communala e da baselgia. La taglia vegn repartida sco suonda:
 il chantun e la vischnanca mintgamai 45 pertschient;
 la baselgia chantunala 10 pertschient.
 Art. 28
@@ -545,8 +546,8 @@ cumenzament dal mais suandant. Sch'ella u sch'el è maridà, vegn ella u el
 suttamess a la taglia ensemen cun sia conjugala u cun ses conjugal a partir
 dal medem termin.
 2
-Sch'ina pajataglia u sch'in pajataglia ch'era suttamess fin ussa a la taglia
-a la funtauna marida ina persuna cun dretg da burgais svizzer u cun
+Sch'ina pajataglia u sch'in pajataglia ch'era suttamess fin ussa a la taglia a
+la funtauna marida ina persuna cun dretg da burgais svizzer u cun
 permissiun da domicil, vegn ella u el suttamess a la taglia tenor la
 procedura ordinaria a partir dal cumenzament dal mais suandant.
 3
@@ -563,7 +564,7 @@ bunificaziuns da
 surpigliadas d'in manaschi u d'ina instituziun fixa en Svizra, vegn ella u el l'exteriur
 suttamess a la taglia en la procedura ordinaria.
 
-1-1-2010
+1-7-2011
 
 9
 
@@ -580,8 +581,8 @@ Lavurantas e lavurants esters cun domicil fiscal u cun dimora fiscala pon
 – sch'i na vegn betg applitgada ina tariffa da taglia fixa – far ina dumonda
 en scrit a l'administraziun chantunala da taglia da conceder las deducziuns
 che n'èn betg vegnidas resguardadas en la tariffa tenor l'artitgel 36 litera a,
-c, f, g e gbis LT. Questa dumonda po vegnir fatga fin la fin da matg da
-l'onn chalendar che suonda la scadenza da la prestaziun.
+c, f, g e gbis LT. Questa dumonda po vegnir fatga fin la fin da matg da l'onn
+chalendar che suonda la scadenza da la prestaziun.
 2
 La tariffa na vegn betg curregida tar pajataglias cun ina taxaziun
 ordinaria posteriura.
@@ -630,7 +631,7 @@ da la prestaziun ch'è suttamessa a la taglia sa laschar confermar en scrit
 dal domicil a l'exteriur da la retschavidra u dal retschavider e controllar
 quel periodicamain.
 
-1-1-2010
+1-7-2011
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -650,8 +651,8 @@ suttamessa a la taglia.
 La taglia a la funtauna ch'è vegnida incassada vegn restituida tras
 l'administraziun chantunala da taglia, sche la retschavidra u sch'il
 retschavider da la prestaziun da chapital:
-a) fa ina dumonda correspundenta entaifer trais onns dapi la scadenza
-da questa taglia e
+a) fa ina dumonda correspundenta entaifer trais onns dapi la scadenza da
+questa taglia e
 b) agiuntescha a la dumonda ina conferma da l'autoritad da taglia
 cumpetenta dal stadi contrahent che ha il dretg da survegnir ina
 prestaziun, e quai uschia che l'autoritad è infurmada davart la
@@ -685,7 +686,7 @@ favur da la pajataglia u dal pajataglia, mabain d'ina terza persuna (artitgel te
 1) DG 720.000
 2) DG 720.000
 
-1-1-2010
+1-7-2011
 
 11
 
@@ -760,7 +761,7 @@ taglia insuffizienta, vegn ella u el obligà da prestar in pajament posteriur
 
 12
 
-1-1-2010
+1-7-2011
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -769,8 +770,8 @@ Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 ensemen cun il tschains. Il regress da la debitura u dal debitur a la
 pajataglia u al pajataglia resta resalvà.
 2
-Il dretg da far valair la pretensiun posteriura s'extingua 10 onns suenter
-la scadenza da l'onn chalendar, en il qual la deducziun da taglia avess stuì
+Il dretg da far valair la pretensiun posteriura s'extingua 10 onns suenter la
+scadenza da l'onn chalendar, en il qual la deducziun da taglia avess stuì
 vegnir fatga. La procedura vegn realisada tras l'administraziun chantunala
 da taglia. Dal rest èn applitgabels ils artitgels 145 fin 147 LT 1) confurm al
 senn.
@@ -806,7 +807,7 @@ taglia ed er per las vischnancas.
 2) DG 720.000
 3) DG 720.000
 
-1-1-2010
+1-7-2011
 
 13
 
@@ -867,12 +868,13 @@ Tar imports pli pitschens po l'administraziun da taglia desister da far in
 quint da taglia provisoric.
 
 Art. 50
-1
 II. Taxas
 La taxa per la segunda admoniziun importa 30 francs.
 d'admoniziun e da 2
 La taxa da scussiun importa 50 francs.
 scussiun
+1
+
 (art. 154a al. 2,
 art. 155 al. 1 LT)
 III. Taxaziun
@@ -889,7 +891,7 @@ mensilas sco er per retschavidras e per retschaviders da prestaziuns da
 
 14
 
-1-1-2010
+1-7-2011
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -949,7 +951,7 @@ taglia po prescriver in'archivaziun electronica.
 1) DG 546.250
 2) CS 642.11
 
-1-1-2010
+1-7-2011
 
 15
 
@@ -1023,10 +1025,11 @@ d'entrada ensemen cun l'archivaziun.
 Per la controlla d'entrada survegn la vischnanca ina indemnisaziun da 7
 francs per cas al register, almain dentant 1 000 francs.
 Art. 58
-1
 Las vischnancas che fan la taxaziun èn obligadas da registrar
 preliminarmain tut las datas da tut las decleraziuns da taglia che entran.
-1-1-2010
+1
+
+1-7-2011
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -1081,7 +1084,6 @@ indemnisaziuns da las vischnancas.
 Per la taxaziun da las persunas natiralas che vegnan suttamessas a la
 taglia tenor ils custs pajan las vischnancas 150 francs per cas.
 Art. 61
-1
 Cun ina pauschala da 90 francs per cas indemniseschan las vischnancas II. Taglia sin il
 tras la
 l'administraziun chantunala da taglia per la taxaziun e per l'incassament da gudogn
@@ -1092,10 +1094,11 @@ immobigliars (art.
 2
 La pauschala per cas sto vegnir pajada er tar ina taxaziun nulla e tar in
 acquist da cumpensaziun.
+1
 
 1) DG 720.000
 
-1-1-2010
+1-7-2011
 
 17
 
@@ -1161,7 +1164,7 @@ taglia (CS 672.933.61)
 
 18
 
-1-1-2010
+1-7-2011
 
 Disposiziuns executivas tar la legislaziun da taglia (DERtLT)
 
@@ -1216,6 +1219,6 @@ da l'artitgel 69.
 3) CS 823.33
 4) CUL 2001 en il FUC 2001, 914 e midadas tenor il register da la CUL
 
-1-1-2010
+1-7-2011
 
 19
