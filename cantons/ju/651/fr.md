@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "651"
 title: "Loi concernant la péréquation financière"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/48959/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/48961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9241"
 format: "pdf"
 ---
@@ -368,7 +368,7 @@ secteurs d'activité qui le justifient.
 Domaines et clés
 de répartition
 
-Art. 30 La péréquation financière indirecte régit la répartition des charges
+Art. 3027) La péréquation financière indirecte régit la répartition des charges
 entre l’Etat et les communes dans les domaines et selon les clés suivants :
 Domaine
 
@@ -379,24 +379,24 @@ Communes
 %
 
 1.
-1.1
+1.1.
 
 Action sociale
 Service dentaire scolaire25)
 
-60
+72
 50
 
-40
+28
 50
 
 2.
 
 Assurances sociales
 
-66,66 (deux tiers)
+67,5
 
-33,33 (un tiers)
+32,5
 
 3.
 
@@ -428,9 +428,9 @@ dépenses d’investissement des
 institutions selon l’article 40
 de la loi scolaire)24)
 
-31
+36,5
 
-69
+63,5
 
 Mesures en faveur des
 demandeurs d'emploi
@@ -979,6 +979,9 @@ Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis
 2007
 26)
 Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier 2008
+27)
+Nouvelle teneur selon le ch. l de la loi du 20 octobre 2010, en vigueur depuis le 1er janvier
+2011
 2)
 
 16
