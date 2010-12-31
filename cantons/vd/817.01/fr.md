@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "817.01"
 title: "LOI relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4aeb743a-adec-4241-9d15-30f979f00add/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ae50cfe8-3d44-4c7e-a2d0-a682dc5b898d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20047"
 format: "portal-html"
 ---
@@ -172,17 +172,9 @@ décrète
 
 <sup>2</sup> Dans les cas de peu de gravité, les organes d'exécution peuvent décider de renoncer à dénoncer le responsable pour ne lui infliger qu'un avertissement.
 
-###### Art. 25 Délits[^15]
+###### Art. 25 …[^15]
 
-<sup>1</sup> Les infractions prévues aux articles 153 et 154, chiffre 1, du Code pénal ainsi qu'à l'article 47 de la LDAL sont réprimées par l'autorité judiciaire.
-
-<sup>2</sup> Les règles de la procédure pénale cantonale sont applicables pour autant que la LDAL ou les ordonnances fédérales qui en découlent n'en disposent pas autrement.
-
-###### Art. 26 Contraventions[^16]
-
-<sup>1</sup> Les autres infractions au Code pénal (articles 154, chiffre 2 et 155), ainsi qu'à la législation fédérale et cantonale sur les denrées alimentaires et les objets usuels sont réprimées conformément à la loi du 18 novembre 1969 sur les contraventions.
-
-<sup>2</sup> La commission d'infractions par négligence est punissable.
+###### Art. 26 …[^16]
 
 ###### Art. 27 Amendes
 
