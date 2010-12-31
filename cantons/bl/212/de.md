@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "212"
 title: "Gesetz über die Einführung des Obligationenrechts"
 lang: "de"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/10743/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/10745/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2873"
 format: "pdf"
 ---
@@ -13,47 +13,33 @@ format: "pdf"
 
 212
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-
-Gesetz
-über die Einführung des Obligationenrechts (EG OR)
-Vom 17. Oktober 2002
-
-Erlasstitel
-
-Gesetz über die Einführung des Obligationenrechts (EG
-OR)
-
-SGS-Nr.
+2
 
 212
 
-GS-Nr.
+Gesetz
+über die Einführung des Obligationenrechts (EG OR)
 
-34.809
+§3
+Fundversteigerung
+Die Justiz-, Polizei- und Militärdirektion erteilt die Bewilligung gemäss Artikel 721
+Absatz 2 ZGB für die öffentliche Versteigerung von Fundsachen.
 
-GS 34.0809
+Vom 17. Oktober 2002
 
-Erlassdatum 17. Oktober 2002 (LRV 2002-092)
-In Kraft seit
+§4
+Holzversteigerung
+Die Gemeinden können Holzversteigerungen durchführen.
 
-1. April 2003
+GS 34.0809 – Vademekum dieses Erlasses
 
-A.
-
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit
+B.
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:
 
-Bemerkungen
+1
+
+A.
 
 Öffentliche Fahrnisversteigerungen
 
@@ -85,38 +71,17 @@ d. Versteigerungsbedingungen.
 Die Bewilligung wird entzogen, wenn die Voraussetzungen für die Bewilligungserteilung nicht mehr erfüllt sind.
 §2
 Fahrnisversteigerung, Strafbarkeit
+1
 W er vorsätzlich oder fahrlässig ohne Bewilligung eine öffentliche Fahrnisversteigerung durchführt, wird mit Busse bis zu 10'000 Fr. bestraft.
 2
 In besonders leichten Fällen kann von der Strafe abgesehen werden.
 
-1
-
-71 - 1.9.2003
-
-2
-
-212
-
-3
-
-§3
-Fundversteigerung
-Die Justiz-, Polizei- und Militärdirektion erteilt die Bewilligung gemäss Artikel 721
-Absatz 2 ZGB für die öffentliche Versteigerung von Fundsachen.
-
-1
-
-§4
-Holzversteigerung
-Die Gemeinden können Holzversteigerungen durchführen.
-
-B.
+86 - 1.1.2011
 
 Öffentliche Grundstückversteigerungen
 
 §5
 Grundstückversteigerung, Zuständigkeit
-1
 Die Durchführung öffentlicher Versteigerungen von Grundstücken gemäss
 Artikel 655 Absatz 2 ZGB obliegt den Bezirksschreibereien.
 2
@@ -146,6 +111,8 @@ Die öffentliche Grundstückversteigerung soll rechtzeitig, mindestens 30 Tage v
 der Versteigerung im Amtsblatt oder auf andere angemessene W eise bekannt
 gegeben werden.
 
+3
+
 212
 
 §8
@@ -158,6 +125,9 @@ Der Zuschlag erfolgt nach dreimaligem Aufruf an die Person, welche das höchste 
 3
 Das Personal der Bezirksschreibereien darf an Grundstückversteigerungen
 weder für sich selbst noch für Dritte bieten.
+
+1
+
 §9
 Grundstückversteigerungsprotokoll
 Über jede Grundstückversteigerung ist ein Protokoll anzufertigen, das folgendes
@@ -168,6 +138,21 @@ c. Name eines allfälligen Bürgen oder einer allfälligen Bürgin;
 d. Genaue Bezeichnung des Grundstücks mit Lasten und Rechten;
 e. Kaufpreis;
 f. Versteigerungsbedingungen.
+
+4
+
+212
+
+§ 12
+Ehe- und Partnerschaftsvermittlung
+¹ Die Justiz-, Polizei- und Militärdirektion erteilt die Bewilligung für die berufsmässige Ehe- und Partnerschaftsvermittlung von Personen oder an Personen
+aus dem Ausland gemäss Artikel 406c Absatz 1 OR.
+² Für die Erteilung der Bewilligung sowie für deren Entzug wird eine nach dem
+Aufwand bemessene Gebühr von bis zu 3'000 Franken erhoben.
+§ 13
+Normalarbeitsvertrag, Zuständigkeit zum Erlass
+Der Regierungsrat ist für den Erlass von Normalarbeitsverträgen zuständig,
+soweit diese in die Zuständigkeit des Kantons fallen.
 
 1
 
@@ -195,29 +180,10 @@ b. die Justiz-, Polizei- und Militärdirektion für Auflagen, welche einen Bezir
 oder den Kanton betreffen.
 § 11
 Miete, ortsübliche Kündigungstermine
-W ohnungen und Geschäftsräume, andere unbewegliche Sachen sowie Fahr71 - 1.9.2003
-
-4
-
-212
-
-5
-
-nisbauten können jedes Monatsende ausser Ende Dezember gekündigt werden,
+W ohnungen und Geschäftsräume, andere unbewegliche Sachen sowie Fahrnisbauten können jedes Monatsende ausser Ende Dezember gekündigt werden,
 sofern nichts anderes vereinbart ist.
+86 - 1.1.2011
 
-2
-
-§ 12
-Ehe- und Partnerschaftsvermittlung
-¹ Die Justiz-, Polizei- und Militärdirektion erteilt die Bewilligung für die berufsmässige Ehe- und Partnerschaftsvermittlung von Personen oder an Personen
-aus dem Ausland gemäss Artikel 406c Absatz 1 OR.
-² Für die Erteilung der Bewilligung sowie für deren Entzug wird eine nach dem
-Aufwand bemessene Gebühr von bis zu 3'000 Franken erhoben.
-§ 13
-Normalarbeitsvertrag, Zuständigkeit zum Erlass
-Der Regierungsrat ist für den Erlass von Normalarbeitsverträgen zuständig,
-soweit diese in die Zuständigkeit des Kantons fallen.
 § 14
 Ausgabe von Warenpapieren
 Die Justiz-, Polizei- und Militärdirektion erteilt Lagerhaltern oder Lagerhalterinnen gemäss Artikel 482 Absatz 1 OR die Bewilligung zur Ausgabe von Warenpapieren.
@@ -234,31 +200,14 @@ c. den Nachweis über den Abschluss einer Haftpflichtversicherung mit genügende
 
 Die Justiz-, Polizei- und Militärdirektion kann Bestimmungen über Ausgabe und
 Gestaltung von Warenpapieren erlassen.
-§ 15
-Bürgschaft, richterliche Zuständigkeit
-Zuständig gemäss Artikel 496 Absatz 2 und Artikel 501 Absatz 2 OR ist der
-Rechtsöffnungsrichter oder die Rechtsöffnungsrichterin. Er oder sie entscheidet
-in dem hiefür geltenden Verfahren (§ 263 in Verbindung mit § 262 des Gesetzes
-vom 21. September 1961 1 betreffend die Zivilprozessordnung, ZPO). Die in der
-ZPO vorgesehenen Beweismittel sind zulässig.
-2
-Gegen den Entscheid des Rechtsöffnungsrichters oder der Rechtsöffnungsrichterin kann unter den Voraussetzungen des § 9 ZPO innert 3 Tagen appelliert
-werden. Im Übrigen gelten für die Appellation und Anschlussappellation die
-Vorschriften der §§ 216 ff. ZPO.
-
-1
+§ 151
 
 § 16
 Handelsregister
 1
 Für die Führung des Handelsregisters gemäss Artikel 927 OR ist das kantonale
 Handelsregisteramt zuständig.
-1
-
-GS 22.34, SGS 221
-
-212
-
+2
 Zuständig zum Erlass der Bussen gemäss Artikel 943 OR ist die Leitung des
 Handelsregisteramtes.
 3
@@ -268,6 +217,13 @@ b. das Kantonsgericht bei Beschwerden gegen Verfügungen des Handelsregisteramte
 § 17
 Veröffentlichung der Eintragungen im Handelsregister
 Die Eintragungen im Handelsregister sind im Amtsblatt oder auf andere angemessene W eise zu veröffentlichen.
+1
+
+Aufgehoben am 23. September 2010 (GS 37.261), mit Wirkung ab 1. Januar 2011.
+
+5
+
+212
 
 § 18
 Gebühren
@@ -278,9 +234,23 @@ zu 10'000 Franken erhoben werden.
 2
 Der Regierungsrat erlässt einen Gebührentarif1 .
 3
-Vorbehalten bleibt die Verordnung über die Gebühren der Gerichte und der
-Strafverfolgungsbehörden2 .
+...2
 
+Vademekum
+Erlasstitel
+
+Gesetz über die Einführung des Obligationenrechts
+(EG OR)
+
+SGS-Nr.
+
+212
+
+GS-Nr.
+
+34.809
+
+Erlassdatum 17. Oktober 2002 (LRV 2002-092)
 D.
 
 Schlussbestimmungen
@@ -307,10 +277,43 @@ Genehmigung durch den Bundesrat.
 6
 
 SGS 211.71
-SGS 170.31
+Aufgehoben am 12. März 2009 (GS 37.104), mit Wirkung ab 1. Januar 2011.
 GS 28.87, SGS 212
 GS 16.104, SGS 211
 GS 34.813
 Vom Regierungsrat am 21. Januar 2003 auf den 1. April 2003 in Kraft gesetzt.
 
-71 - 1.9.2003
+86 - 1.1.2011
+
+In Kraft seit
+
+1. April 2003
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
+woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
+sind. > Mehr
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+Datum
+
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
+
+23.09.2010
+
+37.256
+
+01.01.2011
+
+mit EG ZPO
+
+12.03.2009
+
+37.85
+
+01.01.2011
+
+mit EG StPO
