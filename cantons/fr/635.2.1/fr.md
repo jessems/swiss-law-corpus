@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.2.1"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/29021/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/29024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6128"
 format: "pdf"
 ---
@@ -35,7 +35,6 @@ b) Communes
 1 Les communes peuvent prélever des centimes additionnels à l’impôt sur
 
 les successions et les donations.
-
 2 Les décisions relatives à l’impôt sur les successions et les donations ont
 
 force obligatoire dans la même mesure pour les centimes additionnels.
@@ -48,6 +47,8 @@ a) le défunt ou la défunte avait son dernier domicile dans le canton ou
 lorsque la succession est ouverte dans le canton ;
 b) le donateur ou la donatrice a son domicile ou son siège au regard du
 droit fiscal dans le canton au moment de la libéralité ;
+c) le transfert entre vifs ou par succession porte sur des immeubles situés
+dans le canton ou sur des droits grevant de tels immeubles.
 
 1
 
@@ -55,16 +56,15 @@ Impôt sur les successions et les donations – L
 
 635.2.1
 
-c) le transfert entre vifs ou par succession porte sur des immeubles situés
-dans le canton ou sur des droits grevant de tels immeubles.
-2 Le transfert des actions d’une société immobilière est soumis à l’impôt
-sur les successions et les donations au lieu de domicile du défunt ou de la
+2 Le transfert des actions d’une société immobilière est soumis à l’impôt sur
+
+les successions et les donations au lieu de domicile du défunt ou de la
 défunte ou du donateur ou de la donatrice conformément à l’alinéa 1 let. a
 et b.
 3 Dans les rapports internationaux, l’impôt est également prélevé lorsque
-des biens mobiliers sis dans le canton sont transmis à titre gratuit et
-doivent être, en vertu d’une convention internationale, imposés dans l’Etat
-du lieu de situation ou de l’établissement stable.
+des biens mobiliers sis dans le canton sont transmis à titre gratuit et doivent
+être, en vertu d’une convention internationale, imposés dans l’Etat du lieu
+de situation ou de l’établissement stable.
 4 Dans tous les cas, les dispositions énoncées dans les conventions
 internationales sont réservées.
 Art. 4
@@ -73,9 +73,9 @@ b) Centimes additionnels communaux
 
 1 Les centimes additionnels sont dus soit à la commune du lieu du dernier
 
-domicile du défunt ou de la défunte ou du lieu d’ouverture de la
-succession, soit à la commune du domicile ou du siège au regard du droit
-fiscal du donateur ou de la donatrice au moment de la libéralité.
+domicile du défunt ou de la défunte ou du lieu d’ouverture de la succession,
+soit à la commune du domicile ou du siège au regard du droit fiscal du
+donateur ou de la donatrice au moment de la libéralité.
 2 S’il s’agit d’une personne sous tutelle, les centimes additionnels sont dus
 à la commune de son dernier domicile de fait, à l’exclusion de la commune
 de son dernier séjour, à la condition que ce dernier domicile soit situé dans
@@ -89,8 +89,8 @@ Objet de l’impôt
 a) En général
 1 Sont soumis à l’impôt sur les successions les transferts de biens par suite
 de succession légale, d’institution d’héritier, de legs, d’affectation à une
-fondation pour cause de mort, de substitution vulgaire ou
-fidéicommissaire, de donation pour cause de mort.
+fondation pour cause de mort, de substitution vulgaire ou fidéicommissaire,
+de donation pour cause de mort.
 2 Sont soumis à l’impôt sur les donations les transferts de biens par suite de
 libéralités entre vifs procurant à leur bénéficiaire un enrichissement sans
 contre-prestation équivalente, telles qu'affectation de biens à la création
@@ -99,23 +99,25 @@ viager ou de rente viagère, acquisition de certains droits réels restreints ou
 de droits personnels.
 3 Les liquidations anticipées de droits héréditaires, avancements d’hoirie,
 abandons de biens et autres actes entre vifs faits en vue d’une succession
+future, les libéralités entre vifs provenant de pactes successoraux ainsi que
+les pactes de renonciation à succession à titre onéreux sont assimilés aux
+donations.
 2
 
 Impôt sur les successions et les donations – L
 
+Art. 6
+
 635.2.1
 
-future, les libéralités entre vifs provenant de pactes successoraux ainsi que
-les pactes de renonciation à succession à titre onéreux sont assimilés aux
-donations.
-Art. 6
 b) En particulier
+
 Sont soumises à l’impôt sur les successions et les donations :
 a) la constitution de droits d’usufruit ou d’habitation ainsi que la
 constitution et la cession de droits de superficie ;
 b) les remises de dettes faites à un débiteur ou une débitrice solvable ;
-c) la charge si elle constitue une libéralité entre vifs ou pour cause de
-mort en faveur d’un tiers ;
+c) la charge si elle constitue une libéralité entre vifs ou pour cause de mort
+en faveur d’un tiers ;
 d) l’acquisition à titre gratuit résultant d’un changement des personnes au
 sein d’une communauté en main commune ou d’une modification des
 parts des personnes composant cette communauté, notamment à
@@ -126,12 +128,13 @@ mesure où elles ne sont pas imposées au titre de l’impôt sur le revenu ;
 f) toute opération juridique effectuée pour éluder le prélèvement de
 l’impôt et des centimes additionnels.
 Art. 7
+
 c) Donation mixte
-L’acte juridique à titre onéreux dans lequel la prestation de l’une des
-parties est en disproportion manifeste avec celle de l’autre partie est
-assimilé à une donation pour la différence de valeur entre les deux
-prestations, lorsque cette différence de valeur correspond à l’intention
-d’effectuer une libéralité.
+
+L’acte juridique à titre onéreux dans lequel la prestation de l’une des parties
+est en disproportion manifeste avec celle de l’autre partie est assimilé à une
+donation pour la différence de valeur entre les deux prestations, lorsque
+cette différence de valeur correspond à l’intention d’effectuer une libéralité.
 Art. 8
 
 Exonérations
@@ -146,21 +149,21 @@ d) les corporations ecclésiastiques et les personnes juridiques canoniques
 reconnues de droit public, ainsi que les autres collectivités territoriales
 du canton, et leurs établissements ;
 e) le conjoint ou la conjointe et le ou la partenaire enregistré-e ;
+f) les parents en ligne directe.
+2 Sont également exonérés de l’impôt sur les successions et les donations :
+a) les personnes morales qui bénéficient de l’exonération fiscale selon
+l’article 97 al. 1 let. g et h de la loi du 6 juin 2000 sur les impôts
 3
 
 Impôt sur les successions et les donations – L
 
 635.2.1
 
-f) les parents en ligne directe.
-2 Sont également exonérés de l’impôt sur les successions et les donations :
-a) les personnes morales qui bénéficient de l’exonération fiscale selon
-l’article 97 al. 1 let. g et h de la loi du 6 juin 2000 sur les impôts
 cantonaux directs (LICD) en raison des buts de service public, d’utilité
 publique ou cultuel qu’elles poursuivent ;
 b) les institutions de prévoyance professionnelle aux conditions prévues
-par l’article 80 al. 2 de la loi fédérale du 25 juin 1982 sur la
-prévoyance professionnelle vieillesse, survivants et invalidité (LPP) ;
+par l’article 80 al. 2 de la loi fédérale du 25 juin 1982 sur la prévoyance
+professionnelle vieillesse, survivants et invalidité (LPP) ;
 c) les entreprises de personnes et les personnes morales pour les
 acquisitions de fortune en cas de restructuration au sens des articles 8
 al. 3 et 24 al. 3 et 3quater de la loi fédérale du 14 décembre 1990 sur
@@ -174,10 +177,10 @@ e) le conjoint ou la conjointe divorcé-e et le ou la partenaire lors de la
 dissolution du partenariat enregistré si les acquisitions de fortune au
 sens de la lettre d portent sur des objets acquis sur la base d’un
 jugement de divorce ou de dissolution du partenariat enregistré ;
-f) le détenteur ou la détentrice de droits de participation revêtant la
-qualité de personne physique pour les acquisitions d’immeubles d’une
-société immobilière, en proportion de ses droits et en cas de liquidation
-totale de la société ;
+f) le détenteur ou la détentrice de droits de participation revêtant la qualité
+de personne physique pour les acquisitions d’immeubles d’une société
+immobilière, en proportion de ses droits et en cas de liquidation totale
+de la société ;
 g) les bénéficiaires lors de transferts immobiliers déterminés par des
 opérations d’améliorations foncières et visés par le service chargé des
 améliorations foncières 1) ou le service chargé des forêts et de la faune 2)
@@ -190,24 +193,25 @@ i) les bénéficiaires dans les cas prévus par d’autres dispositions légales
 3 Pour les personnes morales exonérées selon l’alinéa 2 let. a, l’impôt sera
 prélevé s’il est donné à l’objet de la libéralité une destination différente
 dans les dix ans qui suivent le transfert.
-
-4
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
-4
-
-Les institutions établies hors du canton sont exonérées de l’impôt
+4 Les institutions établies hors du canton sont exonérées de l’impôt
 lorsqu’elles sont exonérées dans le canton où se trouve leur siège ou
 pourraient l’être selon la présente loi.
 1) Actuellement : Service de l'agriculture.
 2) Actuellement : Service des forêts et de la faune.
 
+4
+
+Impôt sur les successions et les donations – L
+
 Art. 9
+
+635.2.1
+
 Privilège fiscal
-1 Le transfert d’une part ou d’une entreprise exploitée en la forme
+
+1
+
+Le transfert d’une part ou d’une entreprise exploitée en la forme
 commerciale peut, sur demande, être exonéré totalement ou partiellement
 de l’impôt sur les successions et les donations si le repreneur a son
 domicile fiscal dans le canton et si l’entreprise sert les intérêts de
@@ -223,8 +227,11 @@ additionnels.
 2) Actuellement : Direction de l'économie et de l'emploi.
 
 Art. 10
+
 Débiteurs ou débitrices
+
 1 L’impôt et les centimes additionnels sont dus :
+
 a) par le ou la bénéficiaire de la libéralité entre vifs ;
 b) par l’héritier ou l’héritière et le ou la légataire ;
 c) par la personne grevée, puis par la personne appelée, en cas de
@@ -232,9 +239,15 @@ substitution fidéicommissaire ;
 d) par l’ayant droit, lors de l’acquisition d’un droit réel restreint ou d’un
 droit personnel ;
 e) par le tiers bénéficiaire lors de prestations découlant d’une assurance.
-2 Les héritiers et héritières répondent solidairement, jusqu’à concurrence
-de leur part héréditaire, du paiement de l’impôt et des centimes
-additionnels dus par le défunt ou la défunte.
+2 Les héritiers et héritières répondent solidairement, jusqu’à concurrence de
+leur part héréditaire, du paiement de l’impôt et des centimes additionnels
+dus par le défunt ou la défunte.
+CHAPITRE 2
+Assiette de l’impôt
+Art. 11
+En général
+La base de calcul est donnée en règle générale par la valeur vénale des
+biens au moment où naît le droit de taxer.
 
 5
 
@@ -242,20 +255,15 @@ Impôt sur les successions et les donations – L
 
 635.2.1
 
-CHAPITRE 2
-Assiette de l’impôt
-Art. 11
-En général
-La base de calcul est donnée en règle générale par la valeur vénale des
-biens au moment où naît le droit de taxer.
 Art. 12
 
 En particulier
 a) Immeubles
 Pour les immeubles, la base de calcul est donnée par la valeur fiscale fixée
 en application de la loi sur les impôts cantonaux directs d’après l’état de
-l’immeuble à la fin de la dernière période fiscale. Est réservée la plusvalue depuis le début de la période fiscale en cours jusqu’au moment où
-naît le droit de taxer.
+l’immeuble à la fin de la dernière période fiscale. Est réservée la plus-value
+depuis le début de la période fiscale en cours jusqu’au moment où naît le
+droit de taxer.
 Art. 13
 
 b) Biens mobiliers
@@ -263,7 +271,6 @@ b) Biens mobiliers
 1 Pour les biens mobiliers qui font partie de la fortune commerciale, la
 
 valeur déterminante est la valeur comptable.
-
 2 Le mobilier de ménage usuel, les objets personnels d’usage courant ainsi
 
 que les présents d’usage ne sont pas imposables.
@@ -280,23 +287,23 @@ l’article 57 al. 2 et 3 LICD est applicable par analogie.
 2
 
 Art. 15
+
 d) Biens immatériels
+
 Pour la base de calcul des biens immatériels, l’article 58 LICD est
 applicable par analogie.
 Art. 16
+
 e) Prestations d’assurance
+
 La base de calcul des prestations d’assurance est donnée par la valeur de
 rachat ou la somme d’assurance versée.
-
-6
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 17
+
 f) Substitution fidéicommissaire
+
 1 Lorsque la personne grevée est tenue de sauvegarder la substance de la
+
 succession, la base de calcul est donnée par le rendement capitalisé de la
 succession dévolue.
 2 Lorsque la personne grevée acquiert un héritage ou un legs à titre
@@ -306,25 +313,37 @@ intérêts.
 3 Lorsque la substitution fidéicommissaire porte sur les biens résiduels, la
 base de calcul est donnée par la valeur des biens dévolus à la personne
 grevée.
+
+6
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 4 Au moment de l’ouverture de la substitution fidéicommissaire, qu’elle
+
 porte ou non sur les biens résiduels, la base de calcul est donnée par la
 valeur des biens dévolus à la personne appelée.
 Art. 18
+
 g) Droit d’usufruit, droit d’habitation et prestations périodiques
+
+1
+
 La base de calcul des droits d’usufruit et d’habitation ainsi que des
-prestations périodiques est donnée par la capitalisation effectuée d’après
-les tables usuelles ayant cours en matière judiciaire. Pour les droits de
-durée indéterminée concédés à une personne morale, la capitalisation
-s’opère comme pour une rente perpétuelle.
+prestations périodiques est donnée par la capitalisation effectuée d’après les
+tables usuelles ayant cours en matière judiciaire. Pour les droits de durée
+indéterminée concédés à une personne morale, la capitalisation s’opère
+comme pour une rente perpétuelle.
 2 Pour les droits d’usufruit et d’habitation, la capitalisation ne peut excéder
 les trois quarts de la valeur déterminante pour le genre de bien sur lequel le
 droit porte.
 3 Les taux nécessaires pour opérer la capitalisation sont fixés par le Conseil
 d’Etat.
-1
-
 Art. 19
+
 h) Droit de superficie
+
 La base de calcul du droit de superficie est donnée par la valeur fiscale de
 l’immeuble sur lequel le droit porte, escomptée selon les tables usuelles
 ayant cours en matière judiciaire et au taux fixé par le Conseil d’Etat.
@@ -334,31 +353,35 @@ Si les principes énumérés ci-dessus ne permettent pas de déterminer une
 base de calcul, l’autorité de taxation fixe l’impôt par appréciation, après
 avoir entendu le débiteur ou la débitrice et, au besoin, après avoir fait
 procéder à une expertise.
-
-7
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 21
+
 Donation mixte
+
 En cas de donation mixte, la base de calcul est donnée :
 a) pour le transfert d’immeubles appartenant à la fortune privée du cédant
 ou de la cédante, par la valeur fiscale, déduction faite des prestations
 convenues ;
-b) pour le transfert d’une entreprise commerciale ou d’un bien
-appartenant à la fortune commerciale du cédant ou de la cédante, par la
-valeur comptable déterminante pour l’impôt direct, déduction faite des
+b) pour le transfert d’une entreprise commerciale ou d’un bien appartenant
+à la fortune commerciale du cédant ou de la cédante, par la valeur
+comptable déterminante pour l’impôt direct, déduction faite des
 prestations convenues ;
 c) pour le transfert de participations dans une société commerciale, par la
 valeur la plus basse entre la valeur proportionnelle du capital propre
 déterminant pour le calcul de l’impôt direct et la valeur des
 participations fixée conformément à l’article 14, déduction faite des
 prestations convenues.
+7
+
+Impôt sur les successions et les donations – L
+
 Art. 22
+
+635.2.1
+
 Déductions objectives
+
 1 Sont déduits de la succession, pour le calcul de l’impôt :
+
 a) les dettes du défunt ou de la défunte, y compris les dettes hypothécaires
 et l’indemnité équitable prévue aux articles 334 et 334bis du code civil
 suisse (CC) ;
@@ -371,23 +394,19 @@ c) les legs.
 légataire et du ou de la donataire.
 3 Si les biens dévolus ou transférés sont grevés d’un droit d’usufruit,
 d’habitation, de superficie ou liés à l’obligation de verser des prestations
-périodiques, la valeur capitalisée de la charge est déduite. Il en est de
-même de la valeur économique des charges et des conditions qui diminuent
+périodiques, la valeur capitalisée de la charge est déduite. Il en est de même
+de la valeur économique des charges et des conditions qui diminuent
 l’enrichissement du ou de la bénéficiaire d’une libéralité entre vifs ou pour
 cause de mort.
 4 Si un droit d’usufruit, d’habitation ou de superficie est constitué en même
 temps que la dévolution ou le transfert du bien grevé, la valeur capitalisée
 de la charge est déduite de la valeur du bien.
-
-8
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 23
+
 Répartition
+
 1 Lorsque la succession d’une personne qui, au moment de son décès, était
+
 domiciliée hors du canton comprend des immeubles situés dans le canton,
 l’impôt est perçu sur la valeur de ces immeubles, déduction faite d’une part
 proportionnelle des dettes de la succession.
@@ -403,6 +422,13 @@ Art. 24
 Déduction personnelle
 
 1 Il est déduit 5000 francs des libéralités faites à chaque bénéficiaire.
+
+8
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 2 Lorsqu’un ou une bénéficiaire reçoit plusieurs libéralités entre vifs ou
 
 pour cause de mort d’une même personne pendant cinq ans, le montant
@@ -438,13 +464,8 @@ Cousins et cousines
 
 12,75 %
 
-9
-
-Impôt sur les successions et les donations – L
-
 Descendants des cousins et cousines
 
-635.2.1
 17,25 %
 
 c) pour les autres bénéficiaires avec ou sans degré de parenté :
@@ -467,22 +488,29 @@ Autres bénéficiaires avec ou sans degré de parenté
 fiscal, la communauté de vie doit avoir duré pendant dix ans au moins sans
 discontinuité et exister au moment où naît le droit de taxer. La preuve de la
 durée du ménage commun incombe aux bénéficiaires.
+
+9
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 3 Pour les associations, fondations et autres personnes morales poursuivant
-un but idéal et non exonérées selon l’article 8 al. 2 let. a, l’impôt dû à
-l’Etat est de 3 %.
+
+un but idéal et non exonérées selon l’article 8 al. 2 let. a, l’impôt dû à l’Etat
+est de 3 %.
 Art. 26
 
 b) Centimes additionnels communaux
 
 1 Le taux des centimes additionnels ne peut excéder 70 % de l’impôt.
 2 Est applicable le taux en vigueur lors de la naissance du droit de taxer.
-3 Chaque commune informe le service compétent en matière d’impôt sur
+3 Chaque commune informe le service compétent en matière d’impôt sur les
 
-les successions et les donations du taux de ses centimes additionnels ainsi
-que de chaque modification de ce taux avec la date d’entrée en vigueur.
+successions et les donations du taux de ses centimes additionnels ainsi que
+de chaque modification de ce taux avec la date d’entrée en vigueur.
 CHAPITRE 4
 Autorités d’application
-
 Art. 27
 Autorités
 Les autorités d’application sont :
@@ -492,12 +520,6 @@ b) la Direction chargée de l’impôt sur les successions et les donations 1)
 c) le service compétent en matière d’impôt sur les successions et les
 donations 2) (ci-après : le Service) ;
 d) le service chargé de l’encaissement 3).
-10
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 1) Actuellement : Direction des finances.
 2) Actuellement : Service des impôts sur les successions et les donations.
 3) Actuellement : Service financier cantonal.
@@ -519,19 +541,27 @@ l’appliquer et peut procéder à des contrôles.
 2 Elle statue :
 a) sur les réclamations dans les cas prévus par la présente loi ;
 b) sur les cas d’exonération prévus à l’article 8 al. 2 let. a à c ;
+
+10
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 c) sur les cas de remise.
 3 Elle prononce les amendes prévues par la présente loi pour les
 contraventions et dénonce au juge pénal ordinaire les cas d’infraction visés
 à l’article 68 al. 1.
-
 Art. 30
+
 c) Service
+
+1
+
 Le Service est autorité de taxation et de rappel pour l’impôt et les
 centimes additionnels.
 2 Il statue d’office sur les cas d’exonération non dévolus à la Direction et
 statue sur les demandes en restitution de l’indu.
-1
-
 Art. 31
 
 d) Service chargé de l’encaissement
@@ -540,10 +570,28 @@ d) Service chargé de l’encaissement
 
 centimes additionnels, les intérêts moratoires et les amendes.
 2 Il prélève, pour l’Etat, une commission d’encaissement calculée sur le
+
 capital des centimes additionnels dus et dont le taux est fixé par le Conseil
 d’Etat.
 3 Il est compétent pour accorder un sursis ou autoriser un versement par
 acomptes et pour requérir l’inscription de l’hypothèque légale.
+CHAPITRE 5
+Taxation
+Art. 32
+
+Droit de taxer
+
+1 Le droit de taxer naît :
+
+a) à l’ouverture de la succession, lorsque les biens sont dévolus pour cause
+de mort ;
+b) à l’ouverture de la substitution fidéicommissaire, lorsque les biens sont
+dévolus à la personne appelée ;
+c) au moment de l’exécution de la libéralité, lorsque les biens sont dévolus
+par donation ou par un autre acte entre vifs assimilé à une donation ;
+d) au moment de l’avènement de la condition, lorsque la libéralité est
+soumise à une condition suspensive.
+2 La déclaration d’absence est assimilée au décès.
 
 11
 
@@ -551,21 +599,6 @@ Impôt sur les successions et les donations – L
 
 635.2.1
 
-CHAPITRE 5
-Taxation
-Art. 32
-Droit de taxer
-1 Le droit de taxer naît :
-a) à l’ouverture de la succession, lorsque les biens sont dévolus pour
-cause de mort ;
-b) à l’ouverture de la substitution fidéicommissaire, lorsque les biens sont
-dévolus à la personne appelée ;
-c) au moment de l’exécution de la libéralité, lorsque les biens sont
-dévolus par donation ou par un autre acte entre vifs assimilé à une
-donation ;
-d) au moment de l’avènement de la condition, lorsque la libéralité est
-soumise à une condition suspensive.
-2 La déclaration d’absence est assimilée au décès.
 Art. 33
 
 Impôt sur les successions
@@ -573,13 +606,17 @@ a) Inventaire
 1 La taxation se fait sur la base de l’inventaire officiel de la succession
 établi et communiqué par le ou la juge de paix dans les deux semaines qui
 suivent le décès, compte tenu des dispositions pour cause de mort. Aucun
-inventaire n’est établi lorsque les circonstances permettent de présumer
-que le défunt ou la défunte n’a pas laissé de fortune.
+inventaire n’est établi lorsque les circonstances permettent de présumer que
+le défunt ou la défunte n’a pas laissé de fortune.
 2 L’inventaire comprend la fortune successorale et mentionne tous les faits
 revêtant une importance pour la taxation. Les articles 197 à 200 LICD sont
 applicables.
 Art. 34
+
 b) Obligation de renseigner
+
+1
+
 Chaque bénéficiaire d’une libéralité pour cause de mort, ou son
 représentant ou organe légal, doit communiquer au Service tous les
 renseignements et toutes les pièces nécessaires pour déterminer l’existence
@@ -588,14 +625,6 @@ et l’étendue de l’impôt à payer.
 informations et pièces dont il ou elle a connaissance dans l’exercice de son
 activité professionnelle et qui sont nécessaires pour assurer une taxation
 complète et exacte.
-1
-
-12
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 35
 
 Impôt sur les donations
@@ -619,16 +648,23 @@ b) Obligation de renseigner
 organe légal, doit communiquer au Service tous les renseignements et
 toutes les pièces nécessaires pour déterminer l’existence et l’étendue de
 l’impôt à payer.
-2 La même obligation incombe au ou à la notaire pour toutes les
+
+12
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
+2
+
+La même obligation incombe au ou à la notaire pour toutes les
 informations et pièces dont il ou elle a connaissance dans l’exercice de son
 activité professionnelle et qui sont nécessaires pour assurer une taxation
 complète et exacte.
+
 Art. 37
-
 Collaboration
-
-1 Les autorités administratives et judiciaires de l’Etat et des communes
-
+autorités administratives et judiciaires de l’Etat et des communes
 communiquent sur demande et gratuitement tous les renseignements
 nécessaires à l’application de la présente loi aux autorités chargées de son
 exécution. Elles peuvent signaler spontanément à celles-ci les cas qui
@@ -637,20 +673,18 @@ pourraient avoir fait l’objet d’une imposition incomplète.
 communiquent sur demande ou spontanément les éléments nécessaires à
 l’application de la présente loi. Ces données peuvent être rendues
 accessibles au moyen d’une procédure d’appel électronique.
+1 Les
+
 Art. 38
+
 Taxation d’office
+
 1 Le Service peut procéder à une taxation d’office, sur la base des éléments
+
 connus, lorsque, malgré une sommation, il n’est pas donné suite à une
 demande de renseignements ou de pièces ou qu’il n’est pas donné suite à
 une citation à comparaître pour être entendu.
-13
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 2 L’application des dispositions pénales est réservée.
-
 Art. 39
 
 Délai – Forme
@@ -669,17 +703,26 @@ taxation est partielle, mention en est faite sur le bordereau.
 d’un délai de paiement de trente jours, des conséquences prévues aux
 articles 50 et 51 et de la voie de droit utilisable.
 Art. 40
+
 Exonérations
+
 Pour les cas d’exonération dévolus à la Direction, le Service lui transmet le
 dossier avec son préavis.
+
+13
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 CHAPITRE 6
 Voies de droit
 Art. 41
 
 Réclamation
 a) Décisions sujettes à réclamation
-1 Le débiteur ou la débitrice peut, dans les trente jours dès la notification
-du bordereau, interjeter une réclamation à la Direction.
+1 Le débiteur ou la débitrice peut, dans les trente jours dès la notification du
+bordereau, interjeter une réclamation à la Direction.
 2 Une réclamation peut également être interjetée, dans les trente jours,
 contre les décisions relatives au rappel, à une contravention, à une
 restitution de l’indu, à une exonération prise en application de l’article 8 al.
@@ -690,20 +733,14 @@ La réclamation doit être écrite, brièvement motivée et contenir les
 conclusions du réclamant ou de la réclamante.
 2 L’autorité de réclamation peut accorder un délai supplémentaire pour
 compléter l’exposé des motifs.
+3 Les réclamations qui ne contiennent ni conclusions ni motifs sont
+irrecevables.
 1
 
-14
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
-3
-
-Les réclamations qui ne contiennent ni conclusions ni motifs sont
-irrecevables.
 Art. 43
+
 c) Effet suspensif
+
 La réclamation suspend l’exigibilité de la créance mais non le cours de
 l’intérêt moratoire.
 Art. 44
@@ -716,59 +753,62 @@ décision attaquée.
 Elle vérifie la décision dans son ensemble, sans être liée par les
 conclusions du réclamant ou de la réclamante, même au désavantage de
 celui-ci ou de celle-ci et sans égard à un éventuel retrait de réclamation.
-Lorsque l’autorité envisage une modification de la décision au détriment
-du réclamant ou de la réclamante, elle l’en avise et lui fixe un délai pour
+Lorsque l’autorité envisage une modification de la décision au détriment du
+réclamant ou de la réclamante, elle l’en avise et lui fixe un délai pour
 présenter ses observations et produire éventuellement de nouveaux moyens
 de preuve.
 3 Les décisions sur réclamation doivent être motivées et indiquer la voie de
 droit utilisable.
 2
 
-Art. 45
-
-Recours
-a) Décisions sujettes à recours
-Les décisions sur réclamation peuvent faire l’objet d’un recours au
-Tribunal cantonal.
-Art. 46
-b) Procédure
-La procédure de recours est régie par le code de procédure et de juridiction
-administrative, sous réserve des dispositions qui suivent.
-Art. 47
-c) Effet suspensif
-Le recours suspend l’exigibilité de la créance mais non le cours de l’intérêt
-moratoire.
-
-Art. 48
-d) Instruction et retrait du recours
-Le président ou la présidente de l’autorité de recours procède à
-l’instruction de la cause. Il ou elle peut déléguer, par voie de compétence
-générale ou spéciale, ses compétences à un autre membre de l’autorité ou à
-un greffier rapporteur ou une greffière rapporteure.
-
-1
-
-15
+14
 
 Impôt sur les successions et les donations – L
 
 635.2.1
 
+Art. 45
+
+Recours
+a) Décisions sujettes à recours
+Les décisions sur réclamation peuvent faire l’objet d’un recours au Tribunal
+cantonal.
+Art. 46
+
+b) Procédure
+
+La procédure de recours est régie par le code de procédure et de juridiction
+administrative, sous réserve des dispositions qui suivent.
+Art. 47
+
+c) Effet suspensif
+
+Le recours suspend l’exigibilité de la créance mais non le cours de l’intérêt
+moratoire.
+Art. 48
+
+d) Instruction et retrait du recours
+
+1
+
+Le président ou la présidente de l’autorité de recours procède à
+l’instruction de la cause. Il ou elle peut déléguer, par voie de compétence
+générale ou spéciale, ses compétences à un autre membre de l’autorité ou à
+un greffier rapporteur ou une greffière rapporteure.
 2 L’autorité d’instruction dispose des mêmes compétences que l’autorité de
-
 première instance.
-
 3 Lorsque l’autorité envisage une modification de la décision au détriment
-
 du recourant ou de la recourante, elle l’en avise de même que l’autorité
 dont la décision est attaquée et leur fixe un délai pour présenter leurs
 observations et produire éventuellement de nouveaux moyens de preuve.
 4 L’autorité n’est pas liée par un éventuel retrait du recours.
 Art. 49
+
 Révision
-Les décisions passées en force peuvent être révisées pour les motifs et
-selon la procédure prévus par les articles 188, 189 et 190 LICD applicables
-par analogie.
+
+Les décisions passées en force peuvent être révisées pour les motifs et selon
+la procédure prévus par les articles 188, 189 et 190 LICD applicables par
+analogie.
 CHAPITRE 7
 Perception et garantie
 Art. 50
@@ -778,11 +818,17 @@ Délai de paiement – Intérêt moratoire
 1 L’impôt et les centimes additionnels doivent être payés au service chargé
 
 de l’encaissement dans un délai de trente jours.
-
 2 Pour l’impôt et les centimes additionnels non payés dans le délai, il est dû
 
 dès l’échéance un intérêt moratoire aux conditions fixées par la Direction.
+
+15
+
+Impôt sur les successions et les donations – L
+
 Art. 51
+
+635.2.1
 
 Sommation – Poursuite
 
@@ -797,49 +843,53 @@ séquestre a été ordonné sur tout ou partie de ses biens, une poursuite peut
 être introduite sans sommation préalable.
 4 Les frais de perception sont mis à la charge du débiteur ou de la débitrice.
 Art. 52
+
 Responsabilité
-Les héritiers et héritières sont solidairement responsables, jusqu’à
-concurrence de leur part héréditaire, de la totalité de l’impôt et des
-centimes additionnels grevant la succession, y compris ceux qui grèvent
-les legs.
+
 1
 
-16
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
-2
-
-En cas de libéralité entre vifs, le donateur ou la donatrice répond
+Les héritiers et héritières sont solidairement responsables, jusqu’à
+concurrence de leur part héréditaire, de la totalité de l’impôt et des
+centimes additionnels grevant la succession, y compris ceux qui grèvent les
+legs.
+2 En cas de libéralité entre vifs, le donateur ou la donatrice répond
 solidairement avec le ou la bénéficiaire de la libéralité ; si la libéralité est
 faite à plusieurs personnes en commun, les bénéficiaires sont solidairement
 responsables avec le donateur ou la donatrice, jusqu’à concurrence du
 montant de la part qui leur revient.
-
 Art. 53
+
 Hypothèque légale
+
+1
+
 Lorsque la libéralité entre vifs ou pour cause de mort porte sur un
 immeuble, le paiement de l’impôt, des centimes additionnels et de l’intérêt
 moratoire est garanti par une hypothèque légale sans inscription au registre
 foncier, primant tous les gages immobiliers inscrits.
-2 Si l’hypothèque légale est d’un montant supérieur à 1000 francs, elle
-n’est opposable au tiers de bonne foi que si elle a été inscrite au registre
-foncier dans les six mois à compter de l’entrée en force de la taxation.
-1
-
+2 Si l’hypothèque légale est d’un montant supérieur à 1000 francs, elle n’est
+opposable au tiers de bonne foi que si elle a été inscrite au registre foncier
+dans les six mois à compter de l’entrée en force de la taxation.
 Art. 54
+
 Sursis et acomptes
+
 1 Si le paiement, dans le délai prévu, de l’impôt, des centimes additionnels
+
 ou de l’amende prononcée par la Direction devait avoir pour le débiteur ou
 la débitrice des conséquences particulièrement dures, le service chargé de
 l’encaissement peut accorder, sur demande motivée, un sursis ou la
-possibilité d’effectuer un versement par acomptes. L’intérêt moratoire
-reste dû.
+possibilité d’effectuer un versement par acomptes. L’intérêt moratoire reste
+dû.
 2 Les décisions concernant les facilités de paiement ne peuvent être
 contestées au moyen des voies de droit ordinaires.
+16
+
+Impôt sur les successions et les donations – L
+
 Art. 55
+
+635.2.1
 
 Dation en paiement
 
@@ -848,25 +898,22 @@ Dation en paiement
 des centimes additionnels, ceux-ci peuvent être acquittés totalement ou
 partiellement au moyen de biens culturels. En cas d’accord, l’Etat verse les
 centimes additionnels à la commune créancière.
-2 Est réputé bien culturel tout bien meuble tel qu'œuvre d’art, livre, objet
-de collection ou document, dans la mesure où il présente une haute valeur
+2 Est réputé bien culturel tout bien meuble tel qu'œuvre d’art, livre, objet de
+collection ou document, dans la mesure où il présente une haute valeur
 artistique, historique ou scientifique. Le paiement de l’impôt et des
 centimes additionnels au moyen d’immeubles est exclu.
 3 Il n’est pas nécessaire que le bien dont la mise en paiement est proposée
 fasse partie de la succession ou de la donation soumise à l’impôt.
 4 La procédure est réglée par le Conseil d’Etat.
-
-17
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 56
+
 Remise
-1 Exceptionnellement, l’impôt, les centimes additionnels et l’intérêt
-moratoire peuvent, sur demande, être remis totalement ou partiellement à
-la personne débitrice qui est tombée dans le dénuement ou qui, pour toute
+
+1
+
+Exceptionnellement, l’impôt, les centimes additionnels et l’intérêt
+moratoire peuvent, sur demande, être remis totalement ou partiellement à la
+personne débitrice qui est tombée dans le dénuement ou qui, pour toute
 autre raison, se trouve dans une situation telle que le paiement aurait pour
 elle des conséquences trop dures.
 2 La demande en remise doit être écrite, motivée et accompagnée des
@@ -876,11 +923,13 @@ de la commune créancière des centimes additionnels.
 4 La demande en remise ne suspend pas le délai de réclamation.
 Art. 57
 Rappel
-1 Lorsque, en raison de faits ou de moyens de preuve que l’autorité
+Lorsque, en raison de faits ou de moyens de preuve que l’autorité
 compétente ne pouvait pas connaître, une taxation définitive est restée
 incomplète, même en l’absence de faute du débiteur ou de la débitrice, le
 Service procède au rappel de l’impôt et des centimes additionnels.
 2 L’application des dispositions pénales est réservée.
+1
+
 Art. 58
 
 Demande en restitution de l’indu
@@ -891,6 +940,13 @@ adressée au Service, obtenir la restitution de l’impôt, des centimes
 additionnels, de l’intérêt moratoire ou d’une amende qu’elle a payés :
 a) lorsque l’opération soumise à prélèvement est frappée d’annulation
 judiciaire ;
+
+17
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 b) lorsque, en cas de libéralité entre vifs, les parties ont annulé l’opération
 soumise à prélèvement et que la personne débitrice apporte la preuve
 que les conditions d’une cause légale de nullité ou d’annulabilité sont
@@ -903,23 +959,13 @@ e) lorsque les conditions posées par l’article 86 de la loi fédérale du 11
 avril 1889 sur la poursuite pour dettes et la faillite sont remplies.
 2 La restitution n’a pas lieu lorsqu’il se révèle que l’opération ayant fondé
 le prélèvement comprend une soustraction commise intentionnellement.
-
-18
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 3 Les montants qui sont restitués portent intérêts rémunératoires dès le jour
-
 du paiement aux conditions fixées par la Direction.
-
 Art. 59
+
 Force exécutoire
-Les décisions définitives prises en application de la présente loi portant
-obligation de payer une somme d’argent sont assimilées aux jugements
-exécutoires au sens de l’article 80 de la loi fédérale du 11 avril 1889 sur la
-poursuite pour dettes et la faillite.
+
+…
 CHAPITRE 8
 Dispositions pénales
 Art. 60
@@ -931,8 +977,7 @@ tentative de soustraction, enfreint intentionnellement ou par négligence
 notamment les obligations qui lui incombent dans la procédure
 d’établissement d’inventaire (art. 33 al. 2) ou l’obligation de renseigner
 (art. 34 et 36) est passible d’une amende de 1000 francs au plus.
-2 Dans les cas graves ou de récidive, l’amende est de 10 000 francs au
-plus.
+2 Dans les cas graves ou de récidive, l’amende est de 10 000 francs au plus.
 Art. 61
 
 b) Inobservation du devoir de déclarer ou d’informer
@@ -945,6 +990,13 @@ passible d’une amende de 1000 francs au plus.
 2 La personne qui, intentionnellement ou par négligence et sans
 participation à soustraction, enfreint son devoir d’informer le ou la
 bénéficiaire ou l’auteur-e de la libéralité de son obligation d’annoncer dans
+
+18
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 le délai légal une opération soumise à l’impôt (art. 35 al. 4) est passible
 d’une amende de 1000 francs au plus.
 3 Dans les cas graves ou de récidive visés aux alinéas 1 et 2, l’amende est
@@ -954,13 +1006,6 @@ Art. 62
 c) Soustraction
 aa) Commission
 1 Est puni-e de l’amende :
-
-19
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 a) le débiteur ou la débitrice qui, intentionnellement ou par négligence,
 fait en sorte qu’une taxation ne soit pas effectuée alors qu’elle devrait
 l’être, notamment en n’annonçant pas une opération ou la réalisation
@@ -982,21 +1027,25 @@ bb) Tentative
 1 Le débiteur ou la débitrice qui tente de commettre une soustraction est
 
 puni-e d’une amende.
-
 2 L’amende est fixée au montant allant jusqu’aux deux tiers de la peine qui
 
 serait infligée si la soustraction avait été consommée.
-
 Art. 64
 cc) Instigation et complicité
 La personne qui, intentionnellement, incite autrui à commettre une
 soustraction ou lui prête assistance est passible, si la soustraction a été
 commise et indépendamment de la peine encourue par le débiteur ou la
-débitrice, d’une amende de 10 000 francs au plus. Dans les cas graves ou
-de récidive, l’amende est de 20 000 francs au plus.
+débitrice, d’une amende de 10 000 francs au plus. Dans les cas graves ou de
+récidive, l’amende est de 20 000 francs au plus.
 2 En outre, le paiement solidaire de l’impôt et des centimes additionnels
 soustraits pourra être exigé de la personne instigatrice ou complice.
 1
+
+19
+
+Impôt sur les successions et les donations – L
+
+635.2.1
 
 Art. 65
 
@@ -1009,53 +1058,56 @@ successoraux dont elle est tenue d’annoncer l’existence dans la
 procédure d’inventaire, dans le dessein de les soustraire à l’inventaire ;
 b) la personne qui incite à un tel acte ou y prête son assistance ou le
 favorise.
-20
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 2 L’amende est de 10 000 francs au plus ; elle est de 50 000 francs au plus
-
 dans les cas graves ou de récidive.
-
 3 La tentative de dissimulation ou de distraction des biens successoraux est
-
 également punissable. Une peine plus légère que celle qui est encourue en
 cas d’infraction consommée peut être prononcée.
-
 Art. 66
+
 e) Personnes morales
-Lorsqu’une contravention a été commise au profit d’une personne
-morale, celle-ci est punie d’une amende.
+
+1 Lorsqu’une contravention a été commise au profit d’une personne morale,
+
+celle-ci est punie d’une amende.
 2 Lorsqu’une personne morale a incité, prêté assistance ou participé, dans
+
 l’exercice de son activité, à la soustraction commise par un tiers, l’article
 64 lui est applicable par analogie.
 3 La poursuite pénale des organes ou des représentants de la personne
 morale en vertu de l’article 64 est réservée.
-1
-
 Art. 67
 
 f) Procédure
 
 1 La Direction informe de l’ouverture de la procédure l’auteur-e présumé-e
 
-d’une contravention à la présente loi et l’invite à présenter ses
-observations.
-2 Elle fixe le montant de l’amende en tenant compte du degré de
-culpabilité, des circonstances de l’acte et des conditions personnelles.
-3 Elle notifie sa décision au contrevenant ou à la contrevenante, avec
+d’une contravention à la présente loi et l’invite à présenter ses observations.
+2 Elle fixe le montant de l’amende en tenant compte du degré de culpabilité,
+
+des circonstances de l’acte et des conditions personnelles.
+Elle notifie sa décision au contrevenant ou à la contrevenante, avec
 indication de la voie de droit utilisable.
+
+3
+
 Art. 68
 
 Délit
 a) Usage de faux
-1 La personne qui, dans le but de commettre une soustraction d’impôt ou
-de centimes additionnels, fait usage de titres faux, falsifiés ou inexacts
-quant à leur contenu est punie d’une peine privative de liberté de trois ans
-au plus ou d’une peine pécuniaire.
+1 La personne qui, dans le but de commettre une soustraction d’impôt ou de
+centimes additionnels, fait usage de titres faux, falsifiés ou inexacts quant à
+leur contenu est punie d’une peine privative de liberté de trois ans au plus
+ou d’une peine pécuniaire.
+
+20
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 2 La répression de la soustraction de l’impôt et des centimes additionnels
+
 est réservée.
 Art. 69
 
@@ -1064,18 +1116,9 @@ b) Autorité – Règles applicables
 1 L’infraction visée à l’article 68 al. 1 est de la compétence du juge pénal
 
 ordinaire.
-Les dispositions générales du code pénal suisse ainsi que la loi
-d’organisation judiciaire et le code de procédure pénale sont applicables,
-sous réserve des règles spéciales figurant aux articles 75 et 76.
+2 Les dispositions générales du code pénal suisse et la loi sur la justice sont
 
-2
-
-21
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
+applicables, sous réserve des règles spéciales figurant aux articles 75 et 76.
 CHAPITRE 9
 Prescription et péremption
 Art. 70
@@ -1087,7 +1130,9 @@ de la succession ou de l’exécution de la libéralité.
 2 Il se périme par dix ans à compter de ce jour, sous réserve d’un délai plus
 long du droit de sanctionner.
 Art. 71
+
 b) Rappel
+
 Le droit de procéder au rappel de l’impôt et des centimes additionnels se
 périme par dix ans à compter du jour où la taxation est devenue définitive,
 sous réserve d’un délai plus long du droit de sanctionner.
@@ -1098,17 +1143,27 @@ c) Créances
 1 La créance d’impôt et celle des centimes additionnels se prescrivent par
 
 cinq ans à compter du jour où elles sont devenues exigibles.
-
 2 La péremption est acquise par dix ans à compter de ce jour.
 
 Art. 73
+
 d) Restitution de l’indu
+
 Le droit de demander la restitution de l’indu se périme par dix ans à
 compter du jour du paiement.
 Art. 74
+
 e) Suspension et interruption de la prescription
-L’article 151 al. 2 et 3 LICD est applicable par analogie à la suspension et
-à l’interruption de la prescription.
+
+L’article 151 al. 2 et 3 LICD est applicable par analogie à la suspension et à
+l’interruption de la prescription.
+
+21
+
+Impôt sur les successions et les donations – L
+
+635.2.1
+
 Art. 75
 
 Infractions
@@ -1117,18 +1172,14 @@ a) Droit de sanctionner
 périme par cinq ans à compter de la commission de l’infraction.
 2 Il se périme par quinze ans pour les infractions prévues aux articles 62 à
 69.
-
-22
-
-Impôt sur les successions et les donations – L
-
-635.2.1
-
 Art. 76
+
 b) Amendes
+
 1 Les amendes prononcées en application des articles 60 à 69 se prescrivent
-par cinq ans à compter du jour où le prononcé est devenu définitif ;
-l’article 74 est applicable.
+
+par cinq ans à compter du jour où le prononcé est devenu définitif ; l’article
+74 est applicable.
 2 La péremption est acquise par dix ans à compter du jour où le prononcé
 est devenu définitif.
 CHAPITRE 10
@@ -1137,13 +1188,13 @@ Art. 77
 Droit transitoire
 Le prélèvement de l’impôt et des centimes additionnels pour les
 successions ouvertes avant l’entrée en vigueur de la présente loi ainsi que
-pour les libéralités dont l’exécution a eu lieu avant l’entrée en vigueur de
-la présente loi demeure régi par la loi et le tarif sur les droits
+pour les libéralités dont l’exécution a eu lieu avant l’entrée en vigueur de la
+présente loi demeure régi par la loi et le tarif sur les droits
 d’enregistrement.
 2 Les dispositions de la présente loi concernant la procédure de taxation et
 la perception de l’impôt s’appliquent dès l’entrée en vigueur de la présente
-loi, même lorsque la succession a été ouverte ou la libéralité exécutée
-avant son entrée en vigueur.
+loi, même lorsque la succession a été ouverte ou la libéralité exécutée avant
+son entrée en vigueur.
 3 Les infractions fiscales commises avant l’entrée en vigueur de la présente
 loi sont jugées d’après la législation antérieure, à moins que l’application
 des nouvelles dispositions ne conduise à une sanction moins sévère.
@@ -1153,24 +1204,23 @@ Art. 78
 
 Modifications
 a) Loi sur les impôts communaux
-La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est
-modifiée comme il suit :
-…
-Art. 79
-
-b) Loi sur les droits de mutation et les droits sur les gages
-immobiliers
-er
-La loi du 1 mai 1996 sur les droits de mutation et les droits sur les gages
-immobiliers (RSF 635.1.1) est modifiée comme il suit :
+La loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) est modifiée
+comme il suit :
 …
 
-23
+22
 
 Impôt sur les successions et les donations – L
 
 635.2.1
 
+Art. 79
+
+b) Loi sur les droits de mutation et les droits sur les gages
+immobiliers
+La loi du 1er mai 1996 sur les droits de mutation et les droits sur les gages
+immobiliers (RSF 635.1.1) est modifiée comme il suit :
+…
 Art. 80
 
 c) Loi sur l’impôt destiné à compenser la diminution de l’aire
@@ -1185,15 +1235,12 @@ a) la loi du 4 mai 1934 sur les droits d’enregistrement (RSF 635.2.1) ;
 b) le tarif du 4 mai 1934 des droits d’enregistrement (RSF 635.2.10) ;
 c) la directive du 24 juin 2003 portant sur l’application de l’article 16 let.
 b du tarif des droits d’enregistrement (RSF 635.2.106).
+
 Art. 82
-
 Entrée en vigueur et referendum
-
 1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
-2
-
-La présente loi est soumise au referendum législatif. Elle n’est pas
+2 La présente loi est soumise au referendum législatif. Elle n’est pas
 soumise au referendum financier.
 1) Date d’entrée en vigueur : 1er janvier 2008 (ACE 6.11.2007).
 
-24
+23
