@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "620.0"
 title: "Gesetz über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/111265/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20711"
 format: "pdf"
 ---
@@ -487,6 +487,7 @@ dépenses au débit de legs ou de fondations non autonomes sont déléguées au 
 surplus, les compétences ordinaires en matière d'autorisation de dépenses sont applicables.
 2.1.7 Comptes spéciaux
 Art. 36
+Etablissements, unités administratives et entreprises [Introduit le 11. 6. 2009]
 1 Le Grand Conseil peut, sur proposition du Conseil-exécutif, autoriser des établissements, des unités
 
 administratives et des entreprises à tenir un compte spécial si
@@ -508,8 +509,15 @@ gestion où ils font l'objet d'une rubrique spéciale.
 4 Pour stabiliser l'évolution financière, le Grand Conseil peut, sur proposition du Conseil-exécutif, déclarer
 
 les plans financiers obligatoires pour les établissements, les unités administratives et les entreprises
-tenant un compte spécial.
 
+tenant un compte spécial.
+Art. 36a [Introduit le 11. 6. 2009]
+Autorités judiciaires et Ministère public
+1 Les autorités judiciaires et le Ministère public tiennent un compte spécial conformément à l'article 36.
+2 En dérogation à l'article 36, alinéa 2, la Direction de la magistrature fixe dans un règlement la manière
+
+dont les comptes doivent être tenus. L'intégration matérielle et technique dans la gestion financière et la
+comptabilité du canton ainsi que dans les processus cantonaux doit être garantie.
 2.2 Calcul des prestations
 Art. 37
 Fonction du calcul des prestations
@@ -581,6 +589,7 @@ temps de travail et les prestations matérielles sont enregistrées et imputées
 
 imputer les données relatives à l'exploitation ainsi que les prestations matérielles.
 Art. 41
+
 Facturation des prestations
 1 La facturation des prestations comprend le relevé et la facturation des prestations que les unités
 
@@ -590,7 +599,6 @@ administratives du canton se fournissent les unes aux autres.
 
 3. Dépenses, autorisations de dépenses
 3.1 Principes
-
 Art. 42
 Dépense
 1 Constitue une dépense l'affectation durable de fonds cantonaux du patrimoine financier à
@@ -743,6 +751,7 @@ nouvelles.
 3.3 Formes d'autorisation de dépenses
 Art. 49
 Autorisations de dépenses ordinaires et extraordinaires
+
 1 Les dépenses sont autorisées sous forme de crédits d'engagement et de crédits complémentaires.
 2 La forme ordinaire de l'autorisation de dépenses est le crédit d'engagement.
 3 L'octroi du crédit d'engagement doit en principe intervenir avant la réalisation.
@@ -753,7 +762,6 @@ a Principe
 1 Un crédit d'engagement donne l'autorisation de prendre des engagements pour un objectif visé et
 
 jusqu'à concurrence d'un montant déterminé.
-
 2 Le crédit d'engagement annuel porte sur des engagements qui entraînent des paiements pour l'année
 
 budgétaire exclusivement.
@@ -811,6 +819,7 @@ du montant du complément.
 
 au renchérissement ou à l'évolution des devises si l'autorisation de dépenses contient une clause
 d'indexation des prix ou des taux de change.
+
 4 L'unité administrative compétente dans le domaine d'activité concerné peut contracter un engagement
 
 impossible à différer si elle ne peut requérir à temps le crédit complémentaire auprès de l'organe
@@ -821,7 +830,6 @@ la dépense globale dépasse la limite des compétences du Grand Conseil en mati
 dépenses, le Conseil-exécutif en informe sans délai la Commission des finances [Teneur du 19. 1. 2009] .
 3.4 Crédit budgétaire et crédit supplémentaire
 Art. 55
-
 Crédit budgétaire
 1 Un crédit budgétaire autorise le service compétent de la Direction sous réserve des compétences en
 
@@ -897,6 +905,7 @@ des prestations.
 5 Le Grand Conseil approuve les dépassements des crédits budgétaires dans le compte administratif lors
 
 de l'adoption du rapport de gestion.
+
 Art. 58
 b Engagements impossibles à différer
 Le Conseil-exécutif peut, avant l'autorisation du crédit supplémentaire déjà, contracter des engagements
@@ -904,7 +913,6 @@ qu'il est impossible de différer sans entraîner pour le canton des conséquenc
 préjudiciables.
 Art. 59
 c Dépassements de crédit
-
 1 Le Conseil-exécutif peut autoriser des écarts soumis à crédit supplémentaire par rapport aux soldes
 
 arrêtés dans le budget si l'écart ne dépasse pas un million de francs par groupe de produits.
@@ -1129,7 +1137,6 @@ le rapport de révision du Contrôle des finances.
 5 Il est soumis à l'approbation du Grand Conseil.
 
 Art. 64
-
 Pilotage parlementaire
 Le Grand Conseil assume sa fonction de pilotage en légiférant, en arrêtant le budget, en examinant les
 rapports du Conseil-exécutif, en prenant position sur ces rapports et en utilisant les instruments
@@ -1206,7 +1213,6 @@ a Principes
 1 Les émoluments sont déterminés afin de couvrir la totalité des coûts qu'entraîne la prestation concernée
 
 pour le canton. La législation spéciale est réservée.
-
 2 Si la couverture des coûts exige un émolument manifestement disproportionné par rapport à la valeur
 
 objective de la prestation, le montant de l'émolument fixé dans le barème est limité à la valeur objective de
@@ -1234,9 +1240,8 @@ s'il s'agit de procédures judiciaires et de procédures de justice administrati
 4 Les barèmes contiennent des émoluments forfaitaires. Des prestations supplémentaires comme des
 
 enquêtes, expertises et autres peuvent être facturées en sus.
-5 Dans le cas de barèmes-cadres, le montant de la limite supérieure peut équivaloir à cinq fois au plus le
+5 ... [Abrogé le 11. 6. 2009]
 
-montant de la limite inférieure.
 Art. 70
 b Procédures de justice
 Le barème des émoluments applicables aux procédures judiciaires et de justice administrative peut être
@@ -1268,6 +1273,7 @@ Perception, réduction, exonération
 2 Les dispositions concernant l'assistance judiciaire gratuite sont réservées.
 
 Art. 74
+
 Exigibilité et intérêt moratoire
 1 Les émoluments sont exigibles à la date de présentation de la facture ou à celle de la notification de la
 
@@ -1281,7 +1287,6 @@ intérêts moratoires en matière d'impôts.
 limite par voie d'ordonnance.
 6. Compétences
 Art. 75
-
 Grand Conseil
 1 Le Grand Conseil dispose des compétences suivantes:
 
@@ -1406,7 +1411,6 @@ fixer les produits et les groupes de produits.
 2 Il peut déléguer aux Directions la compétence de fixer les produits.
 
 Art. 77
-
 b Législation
 1 Le Conseil-exécutif règle par voie d'ordonnance
 
@@ -1480,7 +1484,7 @@ subordonnées,
 
 s
 
-les compétences en matière d'autorisation de dépenses des autorités judiciaires,
+... [Abrogée le 11. 6. 2009]
 
 t
 
@@ -1501,7 +1505,8 @@ c Compétences en matière d'autorisation de dépenses
 1 Le Conseil-exécutif peut, par voie d'ordonnance, déléguer la totalité ou une partie des compétences en
 
 matière d'autorisation de dépenses que lui confèrent la Constitution et la loi aux Directions et à la
-Chancellerie d'Etat, aux autorités judiciaires ainsi qu'à d'autres autorités.
+
+Chancellerie d'Etat ainsi qu'à d'autres autorités. [Teneur du 11. 6. 2009]
 2 Il peut, par voie d'ordonnance, habiliter les Directions et la Chancellerie d'Etat à déléguer totalement ou
 
 partiellement leurs compétences en matière d'autorisation de dépenses aux unités administratives qui leur
@@ -1606,6 +1611,7 @@ sociales et des dépenses d'énergie.
 7. Dispositions transitoires
 Art. 81
 Objectifs de réforme
+
 La généralisation de la Nouvelle gestion publique poursuit les objectifs d'effet suivants:
 a
 
@@ -1672,30 +1678,17 @@ prévoir pour l'administration décentralisée de la justice un compte spécial 
 l'article 36 avec un calcul des coûts, des prestations et des rentrées financières dérogatoire.
 
 Art. 85
-d Autorités judiciaires
-1 Jusqu'à l'entrée en vigueur d'une réglementation légale spéciale, les autorités judiciaires tiennent un
-
-compte spécial conformément à l'article 36.
-2 En dérogation à l'article 36, alinéa 2, le Grand Conseil règle les structures comptables ainsi que la tenue
-
-des comptes par voie de décret. Il édicte notamment des prescriptions spéciales concernant les crédits
-supplémentaires.
-Art. 85a [Introduit le 31. 3. 2008]
-e Autorité cantonale de surveillance en matière de protection des données
-1 L’autorité cantonale de surveillance en matière de protection des données tient un compte spécial
-
-conformément à l’article 36.
-2 En dérogation à l’article 36, alinéa 2, le Grand Conseil règle les structures comptables ainsi que la tenue
-
-des comptes par voie de décret.
+... [Abrogé le 27. 10. 2010]
+Art. 85a
+... [Abrogé le 11. 6. 2009]
 Art. 86
 f Grand Conseil [Teneur du 31. 3. 2008]
 A compter de l'entrée en vigueur de la présente loi pour la Chancellerie d'Etat et jusqu'à l'entrée en
 vigueur d'une réglementation définitive dans la législation régissant le Grand Conseil, le Grand Conseil
+
 tient un compte spécial.
 Art. 87
 Suivi des bonus et malus accumulés
-
 1 Les bonus et malus inscrits au bilan des exploitations-pilotes NOG lors de l'entrée en vigueur de la
 
 présente loi continuent d'être inscrits au bilan et doivent être compensés d'ici le 31 décembre 2008 au plus
@@ -1753,13 +1746,13 @@ Les actes législatifs suivants sont modifiés:
 d'organisation, LOCA) [RSB 152.01]:
 3. Loi du 5 novembre 1992 sur le statut général de la fonction publique (Loi sur le personnel, LPers)
 [RSB 153.01]:
+
 4. Loi du 21 janvier 1998 sur la formation et l'orientation professionnelles (LFOP) [Abrogée par L du
 14. 6. 2005 sur la formation professionnelle, la formation continue et l'orientation professionnelle (LFOP);
 RSB 435.11]:
 
 5. Loi du 12 mars 1997 sur le développement de l'économie (LDE) [RSB 901.1]:
 Art. 92
-
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 7 février 1990 sur la création, le plafonnement et la gestion des postes de l'administration
@@ -1806,6 +1799,7 @@ ROB 03–115; en vigueur dès le 1. 1. 2004 et le 1. 1. 2005
 Modifications
 9.2.2004 L
 ROB 04–48 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 1. 2005
+
 28.3.2006 L
 ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2010 (ROB 09–90)
 [ACE no 1248 du 1. 7. 2009]
@@ -1814,6 +1808,11 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 ROB 07–36 ; en vigueur dès le 1. 4. 2007
 31.3.2008 L
 ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
-
 19.1.2009 L
 ROB 09–86 (II.); L sur le Grand Conseil (LGC); en vigueur dès le 1. 6. 2010
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
+27.10.2010 O
+ROB 10–109; O sur les adaptations de lois relevant de la technique législative dans le cadre de la
+réorganisation de l'administration de la justice et des tribunaux; en vigueur dès le 1. 1. 2011
