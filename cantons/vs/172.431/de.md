@@ -3,260 +3,179 @@ jurisdiction: "VS"
 number: "172.431"
 title: "Spesenreglement"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/98609/de"
+version: "2011-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.431/versions/1640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19314"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.431
--1-
 
 Spesenreglement
-vom 9. September 1987
-______________________________________________________________
+
+vom 24.06.2010 (Stand 01.01.2011)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen den Artikel 57 der Kantonsverfassung;
-eingesehen den Artikel 25 des Gesetzes vom 12. November 1982 betreffend
-die Besoldung der Beamten und Angestellten des Staates Wallis;
-auf Antrag des Finanz- und Volkswirtschaftsdepartements,
-beschliesst:
-Art. 1
-Zweck und Geltungsbereich
-1
-Dieses Reglement regelt die Entschädigungen an die Beamten für die zusätzlichen Auslagen ausserhalb des üblichen Arbeitsortes.
-2
-Sie gelten für alle Beamten und Angestellten, die nicht Sonderbestimmungen
-unterworfen sind.
-Art. 2
-Sonderfälle
-Allfällige Entschädigungen an Beamte für die Reise vom Wohnort an den
-üblichen Arbeitsort und insbesondere an jene, deren Arbeitsort wechselt, werden von Fall zu Fall entschieden.
-Art. 3
-Zuständigkeit
-1
-Der Dienstchef sorgt dafür, dass die Dienstreisen auf das Notwendige beschränkt werden.
-2
-Er ist für die Organisation der Dienstreisen seiner Beamten und für die Richtigkeit der Spesenabrechnung verantwortlich.
-Art. 4
-Mahlzeiten und Übernachtungen
-1
-Die Entschädigungen für die Mahlzeiten und das Übernachten sind im Anhang zu diesem Regl ement festgesetzt.
-2
-Vorbehalten bleiben Pauschalbeträge für die Teilnahme an organisierten
-Veranstaltungen sowie vom Departementsvorsteher bewilligte ausserordentliche Spesen.
-3
-Die Entschädigung für die Mahlzeiten beinhaltet eine Beteiligung zu Lasten
-des Beamten.
-4
-Die Tagesentschädigung dient als Zulage an die Entschädigung für die Kosten der Mahlzeit sowie die im Zusammenhang mit einer Dienstreise entstehenden Auslagen.
 
-172.431
--2Art. 5
-Tatsächliche Kosten
-1
-Die Entschädigung für die Mahlzeiten sowie für das Übernachten dürfen nur
-in Rechnung gestellt werden, wenn diese Auslagen, ausserhalb des Wohnortes
-oder des üblichen Arbeitsortes, wirklich getätigt wurden.
-2
-Die in Zusammenhang mit einer Dienstpflicht offerierten Mahlzeiten werden
-nicht entschädigt.
-Art. 6
-Auslagen bei dienstlichen Verpflichtungen
-1
-Die am Wohnort oder üblichen Arbeitsort im Zusammenhang mit den dienstlichen Verpflichtungen entstandenen Auslagen werden nur ausnahmsweise
-und mit ausdrücklicher Bewilligung des betreffenden Departementsvorstehers
-entschädigt.
-2
-Vorbehalten bleiben die besonderen Bestimmungen für Arbeitsessen.
-Art. 7
-Öffentliche Transportmittel
-In der Regel ist der Beamte verpflichtet, für die Dienstreisen die öffentlichen
-Transportmittel zu benützen.
-Art. 8
-Reisekosten zwischen Wohn- und Arbeitsort
-1
-Die Reisekosten zwischen dem Wohnort und dem üblichen Arbeitsort werden nicht vergütet.
-2
-Vorbehalten bleiben die Bestimmungen des Artikels 7 des Ausführungsreglements vom 22. Dezember 1982 des Gesetzes vom 12. November 1982
-betreffend die Besoldung der Beamten und Angestellten des Staates Wallis.
-Art. 9
-Vergütung der öffentlichen Reisekosten
-1
-Innerhalb des Kantons hat der Beamte bei Dienstreisen Anspruch auf die
-Vergütung der wirklichen Transportauslagen (Billett 2. Klasse).
-2
-Ausserhalb des Kantons hat der Dienstchef und der Adjunkt sowie der Beamte in der Lohnklasse 1 bis 10 Anspruch auf die Vergütung des Billettes
-1. Klasse. Der Departementsvorsteher kann ausnahmsweise Abweichungen
-von dieser Regel gewähren.
-3
-Bei regelmässigen Dienstreisen auf der gleichen Strecke ist der Beamte verpflichtet ein Abonnement zu benützen, sofern dadurch eine Einsparung erzielt
-werden kann.
-4
-Besitzt der Beamte infolge seiner Amtsausübung Freikarten für gewisse
-Transporteinrichtungen, so hat er keinen Anspruch auf die Vergütung.
-Art. 103
-Privatfahrzeug
-1
-Der Dienstchef bezeichnet jene Beamten, welche für ihre Dienstfahrten ein
-Privatfahrzeug benützen dürfen. Der Dienstchef koordiniert die Dienstreisen.
-2
-Das Privatfahrzeug darf nur in jenen Fällen benützt werden, in denen sich
-diese Beförderung als wirtschaftlicher erweist als der Gebrauch eines öffentlichen Transportmittels. Die Dienstreisen sollen wenn immer möglich zusammengelegt werden.
+eingesehen den Artikel 25 des Gesetzes betreffend die Besoldung der Beamten und Angestellten des Staates Wallis vom 12. November 1982;
 
-172.431
--33
+auf Antrag des Departements für Finanzen, Institutionen und Gesundheit,
 
-Der Beamte, der zur Benützung eines Privatfahrzeugs berechtigt ist, hat
-Drittpersonen oder M aterial unentgeltlich zu transportieren.
-4
-Der Dienstchef ist ermächtigt, ein Privatfahrzeug für die Dienstfahrten zu
-benützen.
-Art. 11
-Kilometerentschädigung
-Die Kilometerentschädigung für die Beamten, welche ein Privatfahrzeug benützen dürfen, ist im Anhang zu diesem Reglement festgelegt.
-Art. 121
-Reiseentschädigung ausserhalb des üblichen Arbeitsortes
-1
-Muss der ausserhalb des üblichen Arbeitsortes wohnende Beamte eine
-Dienstreise mit dem Privatfahrzeug ausführen, wird er ab seinem Wohnort
-entschädigt und zwar gemäss dem im Anhang festgesetzten Tarif.
-2
-Hingegen wird dem Beamten, der sich üblicherweise mit dem Privatfahrzeug
-an den Arbeitsort begibt, nur die zusätzlich gefahrene Strecke entschädigt.
-3
-Ein Arbeitsort wird als üblicher Arbeitsort bezeichnet, wenn die vorgesehene
-Tätigkeit an diesem Ort die Dauer eines Monats übersteigt.
-Art. 13
-Haftpflicht bei Schadenfall
-Bei einem Unfall mit einem Privatfahrzeug ist jegliche Haftung des Staates
-auszuschliessen.
-Art. 143
-Aufgehoben
-Art. 15
-Kilometerentschädigung am Wohn- oder am üblichen Arbeitsort
-1
-Am Wohnort oder am üblichen Arbeitsort wird für die Benützung des Privatfahrzeugs keine Kilometerentschädigung geleistet.
-2
-Der Departementsvorsteher kann Ausnahmen erlauben, wenn es die dienstlichen Aufgaben erfordern.
-Art. 16
-Dienstreise- oder Übernachtungsentschädigung
-Bei Dienstreisen von zwei oder mehreren aufeinanderfolgenden Tagen entscheidet der Dienstchef, aufgrund der Kosten und der Reisezeit, ob der Beamte zum Wohnort zurückkehren oder auswärts übernachten soll.
-Art. 17
-Kilometerentschädigung bei täglicher Heimkehr
-Wenn die Entfernung und die Umstände es dem im Aussendienst stehenden
-Beamten erlauben, sich zum Mittagessen nach Hause zu begeben, so wird ihm
-die Kilometerentschädigung bis zum Betrag für die Entschädigung der Mahlzeit entrichtet.
-Art. 18
-Dienstfahrzeug
-1
-Steht ein Dienstfahrzeug zur Verfügung, so wird keine Entschädigung für die
-Benützung des Privatfahrzeugs entrichtet.
+verordnet:
 
-172.431
--42
+###### Art. 1 Zweck und Geltungsbereich
 
-Der Dienstchef sorgt für einen zweckmässigen Einsatz des Dienstfahrzeuges
-indem er dessen Benützung innerhalb seines Dienstes koordiniert.
-3
-Das Dienstfahrzeug darf nur für dienstliche Tätigkeiten benützt werden. Jede
-private Verwendung ist strengstens untersagt.
-Art. 19
-Benützung von Taxis
-Die Benützung eines Taxis kann nur in Ausnahmefällen entschädigt werden.
-Art. 203
-Aufgehoben
-Art. 21
-Sonder- und Streitfälle
-1
-Alle in diesem Reglement nicht vorgesehenen Fälle werden durch das Finanzdepartement, auf Vormeinung der Dienststelle für Personal und Organisation, im Einvernehmen mit der Finanzverwaltung behandelt.
-2
-Streitfälle werden durch den Staatsrat, auf Antrag des Finanzdepartements,
-entschieden.
-Art. 22
-Neuüberprüfung der Entschädigungen
-Diese Entschädigungen werden neu überprüft, falls eine merkliche Erhöhung
-dieser Auslagen eingetreten ist.
-Art. 23
-Schlussbestimmungen
-1
-Dieser Reglement wird im Amtsblatt veröffentlicht um am 1. Januar 1988 in
-Kraft zu treten.
-2
-Es hebt alle ihm widersprechenden früheren Bestimmungen und Entscheide
-auf, namentlich den Spesenbeschluss des Staatsrates vom 27. August 1980.
-So beschlossen im Staatsrate zu Sitten, den 9. September 1987.
-Der Präsident des Staatsrates: Hans Wyer
-Der Staatskanzler: Gaston Moulin
+<sup>1</sup> Dieses Reglement regelt die Entschädigungen an die Beamten für die zusätzlichen Auslagen ausserhalb des üblichen Arbeitsortes.
 
-Anhang 1,2
-Mahlzeiten und Übernachtungen (Art. 4)
-im Kanton
-1. Entschädigung für den Halbtag
-(mindestens zwei Stunden abwesend)
-2. Entschädigung für den ganzen Tag
-(mindestens sechs Stunden abwesend)
-3. Entschädigung für das Frühstück
-4. Entschädigung für das Mittagessen
-5. Entschädigung für das Nachtessen
-6. Entschädigung für das Übernachten
-(Frühstück inbegriffen)
-*auf Vorweisen der quittierten Rechnung
+<sup>2</sup> Sie gelten für alle Beamten und Angestellten, die nicht Sonderbestimmungen unterworfen sind.
 
-Fr.
+###### Art. 2 Zuständigkeit
 
-3.–
+<sup>1</sup> Der Dienstchef sorgt dafür, dass die Dienstreisen auf ein Mindestmass beschränkt werden.
 
-ausser Kanton
-Fr.
+<sup>2</sup> Er ist für die Organisation der Dienstreisen seiner Beamten und für die Richtigkeit der Spesenabrechnung verantwortlich.
 
-3.–
+###### Art. 3 Entschädigungsgrundsatz
 
-6.–
-7.–
-18.–
-18.–
+<sup>1</sup> Die Entschädigung von Auslagen und Spesen (Pauschalen, tatsächliche Kosten, usw.) darf nur für tatsächlich getätigte Ausgaben erfolgen.
 
-6.–
-7.–
-23.–
-23.–
+###### Art. 4 Mahlzeiten und Übernachtungen
 
-*90.–
+<sup>1</sup> Die Entschädigungen für die Mahlzeiten und das Übernachten sind im Anhang zu diesem Reglement festgesetzt.
 
-*150.–
+<sup>2</sup> Vorbehalten bleiben Pauschalbeträge für die Teilnahme an organisierten Veranstaltungen sowie vom Departementsvorsteher oder vom Staatsrat bewilligte ausserordentliche Spesen.
 
-172.431
--5Kilometerentschädigung (Art. 11)
-jährlich gefahrene Kilometer
-0 – 7000
-7001 – 12000
-ab 12001
-Titel und Änderungen
-Spesenreglement vom 9. September 1987
-1
-Änderung vom 17. März 1999: n.: Titel; n.W.: Art.
-12 Abs. 2; Anhang
-2
-Änderung vom 6. September 2000: n.W.: Anhang
-3
-Änderung vom 29. Juni 2005: a.: Art. 14, 20; n.W.:
-Art. 10
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+<sup>3</sup> Die in Zusammenhang mit der Dienstpflicht offerierten Mahlzeiten werden nicht entschädigt.
 
-Tarif
-0,70
-0,60
-0,55
-Publikation
+###### Art. 5 Öffentliche Transportmittel
 
-In Kraft
+<sup>1</sup> In der Regel ist der Beamte verpflichtet, für Dienstreisen die öffentlichen Transportmittel zu benutzen.
 
-GS/VS 1987, 263 1.1.1988
-GS/VS 1999, 211
-1.4.1999
-GS/VS 2000, 225 1.1.2001
-Abl. Nr. 30/2005
+###### Art. 6 Reisekosten zwischen Wohn- und Arbeitsort
 
-1.8.2005
+<sup>1</sup> Die Reisekosten zwischen dem Wohnort und dem üblichen Arbeitsort werden nicht vergütet, auch nicht an Samstagen, Sonntagen, Feier- und Ferientagen.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der Artikel 7 Absatz 1 und 10 Absatz 1.
+
+###### Art. 7 Vergütung der öffentlichen Reisekosten
+
+<sup>1</sup> Der Beamte wird ab dem üblichen Arbeitsort entschädigt oder ab seinem Wohnort, wenn dieser näher beim Zielort liegt.
+
+<sup>2</sup> Die Reisekosten mit öffentlichen Verkehrsmitteln werden pro Kalenderjahr und zum Volltarif rückerstattet, bis zur Höhe der zweifachen jährlichen Kosten des Halbtax-Abonnements. Über diesen Betrag hinaus werden die Kosten zum halben Tarif rückerstattet. Dies unabhängig vom Kauf oder Nichtkauf des Halbtagsabonnements.
+
+<sup>3</sup> Innerhalb des Kantons hat der Beamte Anspruch auf Vergütung der tatsächlichen Transportauslagen (Billett 2. Klasse).
+
+<sup>4</sup> Ausserhalb des Kantons haben Beamte Anspruch auf Vergütung des Billettes 1. Klasse.
+
+<sup>5</sup> Bei regelmässigen Dienstreisen auf der gleichen Strecke ist der Beamte verpflichtet, ein Abonnement zu benutzen, sofern dadurch eine Einsparung erzielt werden kann.
+
+<sup>6</sup> Besitzt der Beamte infolge seiner Amtsausübung Freikarten für gewisse Transporteinrichtungen, so hat er keinen Anspruch auf Vergütung.
+
+###### Art. 8 Privatfahrzeug
+
+<sup>1</sup> Der Dienstchef bezeichnet jene Beamten, welche für ihre Dienstfahrten ein Privatfahrzeug benutzen dürfen. Der Dienstchef koordiniert die Dienstreisen.
+
+<sup>2</sup> Das Privatfahrzeug darf nur in jenen Fällen benutzt werden, in denen sich diese Art der Beförderung als vernünftiger erweist. Die Benutzung des Privatfahrzeugs kann namentlich in folgenden Fällen gerechtfertigt sein (Zeitgewinn, Transport von Material und Ausrüstung, gemeinsame Fahrten mehrerer Personen, wenn dadurch eine Einsparung erfolgt, usw.). Die Fahrten müssen so gruppiert wie möglich erfolgen und nur der Halter des Fahrzeugs, beziehungsweise dessen Stellvertreter, hat Anspruch auf Vergütung der Kosten.
+
+###### Art. 9 Kilometerentschädigung
+
+<sup>1</sup> Die Kilometerentschädigung für Beamte, welche ein Privatfahrzeug benutzen dürfen, ist im Anhang zu diesem Reglement festgelegt.
+
+###### Art. 10 Kilometerentschädigung ausserhalb des üblichen Arbeitsortes
+
+<sup>1</sup> Dienstfahrten eines Beamten, der an seinem üblichen Arbeitsort wohnhaft ist, werden ab Letztgenanntem entschädigt.
+
+<sup>2</sup> Dienstfahrten eines Beamten, der nicht an seinem üblichen Arbeitsort wohnhaft ist, werden wie folgt entschädigt:
+
+- a) ab dem Wohnort, wenn der Beamte sich gewöhnlich mittels öffentlicher Verkehrsmittel an seinen Arbeitsort begibt;
+- b) nur für die im Vergleich zur üblichen Strecke zusätzlich zurückgelegte Distanz, wenn der Beamte sich gewöhnlich mittels eines Privatfahrzeugs an seinen Arbeitsort begibt.
+
+<sup>3</sup> Ein Arbeitsort wird als üblich bezeichnet, wenn die vorhersehbare Tätigkeit an diesem Ort mehr als einen Monat dauert.
+
+###### Art. 11 Haftpflicht bei Schadenfall
+
+<sup>1</sup> Bei einem Unfall mit einem Privatfahrzeug ist jegliche Haftung des Staates ausgeschlossen.
+
+###### Art. 12 Kilometerentschädigung am Wohn- oder am üblichen Arbeitsort
+
+<sup>1</sup> Der Beamte, der mit seinem Privatfahrzeug Dienstfahrten auf dem Gebiet seiner Wohnsitzgemeinde oder seines üblichen Arbeitsortes tätigt, erhält die entsprechenden Kosten entschädigt, wenn die Verschiebung zu Fuss oder mit öffentlichen Verkehrsmitteln nicht zumutbar ist.
+
+###### Art. 13 Übernachtungsentschädigung bei längeren Dienstreisen
+
+<sup>1</sup> Bei längeren Dienstreisen von zwei oder mehreren aufeinander folgenden Tagen entscheidet der Dienstchef, aufgrund der Kosten und der Reisezeit, ob der Beamte zum Wohnort zurückkehren oder auswärts übernachten soll.
+
+###### Art. 14 Kilometerentschädigung bei täglicher Heimkehr
+
+<sup>1</sup> Wenn die Entfernung und die Umstände es dem im Aussendienst stehenden Beamten erlauben, sich zum Mittagessen nach Hause zu begeben, wird ihm die Kilometerentschädigung bis zum Betrag für die Entschädigung der Mahlzeit entrichtet.
+
+###### Art. 15 Dienstfahrzeug
+
+<sup>1</sup> Steht ein Dienstfahrzeug zur Verfügung, wird keine Entschädigung für die Benutzung des Privatfahrzeugs entrichtet. Angestellte von Dienststellen mit einem oder mehreren Dienstfahrzeugen müssen bevorzugt diese benutzen. Das Privatfahrzeug ist nur zu benutzen, wenn kein Dienstfahrzeug verfügbar ist.
+
+<sup>2</sup> Der Dienstchef sorgt für einen zweckmässigen Einsatz des Dienstfahrzeuges indem er dessen Benutzung innerhalb seiner Dienststelle koordiniert.
+
+<sup>3</sup> Das Dienstfahrzeug darf nur für dienstliche Tätigkeiten benutzt werden. Jede private Verwendung ist strengstens untersagt.
+
+###### Art. 16 Benutzung von Taxis
+
+<sup>1</sup> Die Benutzung eines Taxis kann nur in Ausnahmefällen entschädigt werden, mit Genehmigung des Dienstchefs.
+
+###### Art. 17 Andere Kosten
+
+<sup>1</sup> Andere, vorgängig nicht genannte Kosten, welche dienstlich notwendig sind, können nur bei Vorweisen einer Quittung oder eines Belegs rückerstattet werden.
+
+###### Art. 18 Spezialfälle
+
+<sup>1</sup> Allfällige Entschädigungen an Beamte, deren Arbeitsort variabel ist, bilden Gegenstand separater Entscheide.
+
+###### Art. 19 Unvorhergesehenes und Streitfälle
+
+<sup>1</sup> Alle in diesem Reglement nicht vorgesehenen Fälle werden durch das für die Finanzen zuständige Departement, auf Vormeinung der Dienststelle für Personal und Organisation und der Finanzverwaltung behandelt.
+
+<sup>2</sup> Streitfälle werden durch den Staatsrat entschieden, auf Antrag des für die Finanzen zuständigen Departements.
+
+###### Art. 20 Neuüberprüfung der Entschädigungen
+
+<sup>1</sup> Diese Entschädigungen werden alle fünf Jahre neu überprüft oder bei Vorliegen einer namhaften Erhöhung der jeweiligen Kosten.
+
+###### Art. 21 Schlussbestimmungen
+
+<sup>1</sup> Das vorliegende Reglement wird im Amtsblatt veröffentlicht, um am 1. Januar 2011 in Kraft zu treten.
+
+<sup>2</sup> Es hebt alle ihm widersprechenden früheren Bestimmungen und Entscheide auf, namentlich das Spesenreglement vom 9. September 1987.
+
+# A1 Anhang 1
+
+###### Art. A1-1 Mahlzeiten und Übernachtungen (Art. 4)
+
+<sup>1</sup> Mahlzeiten und Übernachtungen:
+
+- a) Entschädigung für das Frühstück
+- b) Entschädigung für das Mittagessen
+- c) Entschädigung für das Abendessen
+- d) Entschädigung für Übernachtungskosten (Frühstück inbegriffen)
+
+\*\*grundsätzlich in einem Hotel der mittleren Kategorie, unter Vorweisung der Quittung
+
+###### Art. A1-2 Kilometerentschädigung (Art. 9)
+
+<sup>1</sup> Kilometerentschädigung:
+
+- a) für Autos
+- b) für Motorfahrräder
+
+CSW BO/Abl. 44/2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 24.06.2010 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 44/2010 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 24.06.2010 | 01.01.2011 | Erstfassung | BO/Abl. 44/2010 |
