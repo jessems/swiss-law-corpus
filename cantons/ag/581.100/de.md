@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.100"
 title: "Feuerwehrgesetz"
 lang: "de"
-version: "2010-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.100/versions/609/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.100/versions/1343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/106"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Feuerwehrgesetz \*
 
 (FwG)
 
-Vom 23.03.1971 (Stand 01.03.2010)
+Vom 23.03.1971 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -357,11 +357,11 @@ Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 
 <sup>2</sup> Wurde eine Widerhandlung im Geschäftsbetrieb einer juristischen Person oder einer Handelsgesellschaft ohne juristische Persönlichkeit begangen, so finden die Strafbestimmungen auf die juristischen Personen oder Handelsgesellschaften Anwendung. Die Mitglieder der Verwaltung einer juristischen Person und die geschäftsführenden Teilhaber einer Handelsgesellschaft ohne juristische Persönlichkeit haften solidarisch mit der juristischen Person oder Handelsgesellschaft für die Bussen und Kosten.
 
-<sup>3</sup> Für die Zuständigkeit und das Verfahren bei der Untersuchung und Aburteilung sind die Vorschriften des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO)[^2] massgebend.
+<sup>3</sup> … \*
 
 ###### § 39 Aufhebung bestehender Vorschriften
 
-<sup>1</sup> Durch dieses Gesetz sind das Gesetz über das Feuerwehrwesen vom 28. Februar 1905[^3], die Vollziehungsverordnung vom 5. Januar 1907[^4] zum Gesetz über das Feuerwehrwesen, die Vollziehungsverordnung vom 31. August 1923[^5] zu § 16 des Gesetzes über das Feuerwehrwesen sowie alle weitern widersprechenden Vorschriften aufgehoben.
+<sup>1</sup> Durch dieses Gesetz sind das Gesetz über das Feuerwehrwesen vom 28. Februar 1905[^2], die Vollziehungsverordnung vom 5. Januar 1907[^3] zum Gesetz über das Feuerwehrwesen, die Vollziehungsverordnung vom 31. August 1923[^4] zu § 16 des Gesetzes über das Feuerwehrwesen sowie alle weitern widersprechenden Vorschriften aufgehoben.
 
 ###### § 40 Inkrafttreten und Vollzug
 
@@ -379,7 +379,7 @@ Dr. Suter
 
 *Angenommen in der Volksabstimmung vom 21. November 1971.*
 
-*Inkrafttreten: 1. Januar 1973*[^6]
+*Inkrafttreten: 1. Januar 1973*[^5]
 
 Bd. 8 S. 383
 
@@ -427,6 +427,7 @@ Bd. 8 S. 383
 | 20.03.2007 | 01.01.2008 | § 10 Abs. 3 | geändert | 2007 S. 328 |
 | 04.12.2007 | 01.01.2009 | § 37 Abs. 2 | geändert | 2008 S. 367 |
 | 24.03.2009 | 01.03.2010 | § 16 | aufgehoben | 2010 S. 18 |
+| 16.03.2010 | 01.01.2011 | § 38 Abs. 3 | aufgehoben | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -472,10 +473,10 @@ Bd. 8 S. 383
 | § 35 Abs. 3 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
 | § 36 Abs. 1 | 19.09.2006 | 01.01.2008 | geändert | 2007 S. S. 173 |
 | § 37 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 367 |
+| § 38 Abs. 3 | 16.03.2010 | 01.01.2011 | aufgehoben | 2010/5-03 |
 
 [^1]: Heute: § 7 Abs. 4
-[^2]: SAR 251.100
-[^3]: AGS Bd. 1 S. 518
-[^4]: AGS Bd. 1 S. 550
-[^5]: AGS Bd. 2 S. 303
-[^6]: § 31 der Vollziehungsverordnung (heute: Verordnung) zum Gesetz über das Feuerwehrwesen vom 18. Dezember 1972 (AGS Bd. 8 S. 407); aufgehoben (AGS 1996 S. 412).
+[^2]: AGS Bd. 1 S. 518
+[^3]: AGS Bd. 1 S. 550
+[^4]: AGS Bd. 2 S. 303
+[^5]: § 31 der Vollziehungsverordnung (heute: Verordnung) zum Gesetz über das Feuerwehrwesen vom 18. Dezember 1972 (AGS Bd. 8 S. 407); aufgehoben (AGS 1996 S. 412).
