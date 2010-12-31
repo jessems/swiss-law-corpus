@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "540"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/8091/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/8092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2223"
 format: "pdf"
 ---
@@ -110,7 +110,7 @@ das Personal;
 In der Volksabstimmung vom 30. November 2003 angenommen.
 GS 29.276, SGS 100
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 §7
 Fachliche Eignung
@@ -214,7 +214,7 @@ Der Regierungsrat kann bei Feiertagen und die Justiz-, Polizei- und Militärdire
 oder Anlässe festlegen.
 1
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 Ausübung des Gewerbes
 
@@ -243,12 +243,11 @@ auszufüllen.
 
 C.
 
-Abgabe alkoholischer Getränke
-
-2
+Abgabe alkoholischer Getränke 2
 
 § 18
 Bewilligungspflicht3
+1
 Die gewerbsmässige Abgabe von alkoholischen Getränken ist bewilligungspflichtig.4
 2
 Die Bewilligung bezeichnet einen bestimmten Betrieb und eine bestimmte, für
@@ -259,13 +258,12 @@ Inhaberinnen und Inhaber einer Bewilligung nach § 4 benötigen für die Abgabe
 alkoholischer Getränke keine zusätzliche Bewilligung.5
 4
 An Kiosken und Tankstellen ist die Abgabe (Ausschank und Verkauf) gebrannter W asser untersagt.
-1
-
 § 18a 6
 Verbotene Alkoholabgabe (Ausschank und Verkauf)
 1
 Die Alkoholabgabe ist untersagt:
-
+a. an Betrunkene;
+b. mittels Automaten;
 1
 2
 3
@@ -280,20 +278,19 @@ Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
 Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
 Ergänzung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
 
-85 - 1.9.2010
+86 - 1.1.2011
 
 6
 
 540
 
-a. an Betrunkene;
-b. mittels Automaten;
 c. auf der Strasse, ausgenommen im Rahmen von Anlässen nach § 4 Absatz 1
 Buchstabe c;
 d. in Jugendclubwirtschaften;
 e. in öffentlichen Badeanlagen, ausgenommen im Rahmen von Anlässen nach
 § 4 Absatz 1 Buchstabe c und unter W ahrung der erforderlichen Sicherheitsvorkehren.
 2
+
 Gemäss Bundesrecht dürfen gebrannte W asser nicht an Personen unter 18
 Jahren und gegorene Getränke nicht an Personen unter 16 Jahren abgegeben
 werden. In Zweifelsfällen haben sich die verantwortliche Person beziehungsweise
@@ -332,44 +329,35 @@ gefällt werden.
 
 § 21
 Mitwirkung der Gemeinden
-1
 Vor Erteilung oder Abänderung einer Bewilligung nach den §§ 4 Absatz 1
 Buchstaben a und b sowie 14 Absatz 1 erhält die Gemeinde, in welcher sich der
 Betrieb befindet, Gelegenheit zur Stellungnahme innert 10 Tagen.
+2
+Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde
+beim Regierungsrat erheben.
+1
 
 7
+E.
 
 540
+Gebühren
 
 8
 
-Die Standortgemeinde kann gegen Entscheide gemäss Absatz 1 Beschwerde
-beim Regierungsrat erheben.
-
-4
-
-E.
+540
 
 § 27
 Information
-Die Gerichte melden der Justiz-, Polizei- und Militärdirektion alle gegen W irtspersonen gefällten Urteile. Auf Verlangen stellen sie ihr die Verfahrensakten zur
-Einsicht zur Verfügung.
+Die Gerichte melden der Sicherheitsdirektion alle gegen W irtspersonen gefällten
+Urteile sowie die Staatsanwaltschaft die entsprechenden Strafbefehle. Auf
+Verlangen stellen sie ihr die Verfahrensakten zur Einsicht zur Verfügung.1
 2
 Die Direktionen informieren sich gegenseitig über alle ihre Entscheide, soweit
 sie bewilligungsrelevante Aspekte über W irtspersonen oder gastgewerbliche
 Räumlichkeiten betreffen.
 3
 Die Gemeinden informieren die Justiz-, Polizei- und Militärdirektion über bewilligungsrelevante Vorkommnisse.
-
-2
-
-Gebühren
-
-540
-
-Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach
-deren Durchführung werden die Betriebe über das Ergebnis informiert.
-
 1
 
 § 22
@@ -386,6 +374,7 @@ des Grundaufwands ist zulässig.
 2
 Für Bewilligungen, Kontrollen, Verwaltungsmassnahmen, Entscheide und
 Dienstleistungen aller Art werden Gebühren von 20 Fr. bis 5'000 Fr. erhoben.
+
 1
 
 § 24
@@ -398,11 +387,10 @@ Die Bewilligungsinhaberinnen und -inhaber sind verpflichtet, der Bewilligungsbeh
 
 § 25
 Kurtaxe
+1
 Gemeinden mit Saison- oder Kurbetrieb können mittels Reglement die Erhebung einer Kurtaxe beschliessen, die zu ihren Aufwendungen für den Saisonoder Kurbetrieb in angemessenem Verhältnis steht.
 2
 Der Beschluss bedarf der Genehmigung durch den Regierungsrat.
-
-1
 
 F.
 
@@ -420,7 +408,11 @@ Vollzug besorgt.
 3
 Kontrollen in den Betrieben können jederzeit und ohne Vorankündigung erfolgen. Die Betriebsinhaberinnen bzw. Betriebsinhaber sind verpflichtet, den zuständigen Behörden jederzeit Zutritt zu allen Räumlichkeiten des Betriebs zu
 gewähren.
-85 - 1.9.2010
+4
+Die zuständigen Behörden können verdeckte Testkäufe vornehmen. Nach
+deren Durchführung werden die Betriebe über das Ergebnis informiert.
+
+86 - 1.1.2011
 
 G.
 
@@ -433,7 +425,7 @@ W enn Vorfälle nach § 29 festgestellt werden oder in anderer W eise keine
 Gewähr für eine einwandfreie Betriebsführung gegeben ist, können die Bewilligungsbehörden jederzeit und unabhängig vom Ausgang eines allfälligen Strafverfahrens Verwaltungsmassnahmen treffen, namentlich
 a. persönliche oder betriebliche Auflagen;
 b. zeitliche oder andere Einschränkungen;
-c.1 Einzug und Vernichtung der im Betrieb vorhandenen oder im Besitz von
+c.2 Einzug und Vernichtung der im Betrieb vorhandenen oder im Besitz von
 Jugendlichen befindlichen alkoholischen Getränke;
 d. Entzug der Bewilligung sowie die vorübergehende oder dauernde Schliessung des Betriebs.
 2
@@ -444,15 +436,19 @@ wenn dies zum Schutz der Jugend unabdingbar ist.
 
 § 29
 Strafen
-1 2
+1 3
 Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
 Besitz der entsprechenden Bewilligung zu sein;
 b. die Verpflichtungen nach diesem Gesetz nicht erfüllt;
 c. die in einer Bewilligung eingeräumten Rechte überschreitet;
+d. die gestützt auf § 26 Absatz 3 oder § 28 dieses Gesetzes getroffenen Anordnungen missachtet;
+
 1
 2
+3
 
+Fassung vom 12. März 2009 (GS 37.108), in Kraft seit 1. Januar 2011.
 Fassung vom 9. Dezember 2009 (GS 37.116), in Kraft seit 1. Juli 2010.
 Fassung vom 21. April 2005 (GS 35.1087), in Kraft seit 1. Januar 2007.
 
@@ -460,15 +456,13 @@ Fassung vom 21. April 2005 (GS 35.1087), in Kraft seit 1. Januar 2007.
 
 540
 
-d.
+e.
 
-die gestützt auf § 26 Absatz 3 oder § 28 dieses Gesetzes getroffenen Anordnungen missachtet;
 den Betrieb zur Schliessungsstunde nicht schliesst, ohne im Besitz einer
 gültigen Freinachtbewilligung zu sein;
 sich den Anordnungen der Betriebsinhaberin bzw. des Betriebsinhabers oder
 der Polizei widersetzt oder andere Gäste belästigt und dadurch die Aufrechterhaltung der Ordnung in der Gaststätte erschwert.
 
-e.
 f.
 
 2
@@ -478,6 +472,25 @@ Kollektiv- oder Kommanditgesellschaft begangen worden, haftet diese solidarisch
 für Bussen, Kosten und Abgaben. Im Strafverfahren stehen ihr die Rechte einer
 Partei zu.
 
+Vademekum
+Erlasstitel
+
+Gastgewerbegesetz
+
+SGS-Nr.
+
+540
+
+GS-Nr.
+
+34.1331
+
+Erlassdatum 5. Juni 2003 (LRV 2003-037)
+In Kraft seit
+
+1. Januar 2004
+
+> Übersicht Systematische Gesetzessammlung des Kantons BL
 H.
 
 Schlussbestimmungen
@@ -510,31 +523,8 @@ GS 21.425, SGS 540
 GS 21.454, SGS 540.1
 Vom Regierungsrat am 16. Dezember 2003 auf den 1. Januar 2004 in Kraft gesetzt.
 
-85 - 1.9.2010
+86 - 1.1.2011
 
-10
-
-540
-
-Vademekum
-Erlasstitel
-
-Gastgewerbegesetz
-
-SGS-Nr.
-
-540
-
-GS-Nr.
-
-34.1331
-
-Erlassdatum 5. Juni 2003 (LRV 2003-037)
-In Kraft seit
-
-1. Januar 2004
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
 sind. > Mehr
@@ -546,6 +536,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+12.03.2009
+
+37.85
+
+01.01.2011
+
+mit EG StPO
 
 09.12.2009
 
