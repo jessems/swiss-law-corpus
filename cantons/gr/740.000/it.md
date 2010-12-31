@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.000"
 title: "Kantonales Jagdgesetz"
 lang: "it"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/42843/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/42848/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8043"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 1235, PGC 2005/2006, 930; posta in vigore il 1° gen. 2007 con DG del 16 ott.
 2006
-1.7.2010
+1.1.2011
 
 1
 
@@ -120,7 +120,7 @@ posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 2
 
-1.7.2010
+1.1.2011
 
 Legge sulla caccia
 
@@ -172,7 +172,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 decisione popolare del 24 sett. 2006; M del 29 ago. 2005, 1235, PGC
 2005/2006, 930; posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.7.2010
+1.1.2011
 
 3
 
@@ -235,7 +235,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 4
 
-1.7.2010
+1.1.2011
 
 Legge sulla caccia
 
@@ -288,7 +288,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 4) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
 
 PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.7.2010
+1.1.2011
 
 5
 
@@ -361,7 +361,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 6
 
-1.7.2010
+1.1.2011
 
 Legge sulla caccia
 
@@ -414,7 +414,7 @@ AGS 2006, FUC 3414; entrata in vigore il 1° gen. 2007
 
 1235, PGC 2005/2006, 930; posta in vigore il 1° gen. 2007 con DG del 16 ott.
 2006
-1.7.2010
+1.1.2011
 
 7
 
@@ -491,7 +491,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 8
 
-1.7.2010
+1.1.2011
 
 Legge sulla caccia
 
@@ -565,7 +565,7 @@ stambecco o di caccia bassa.
 2006
 2) Testo giusta DG del 4 maggio 2010; entrato in vigore il 1° giugno 2010
 3) Testo giusta DG del 4 maggio 2010; entrato in vigore il 1° giugno 2010
-1.7.2010
+1.1.2011
 
 9
 
@@ -635,7 +635,7 @@ selvaggina minacciate.
 
 10
 
-1.7.2010
+1.1.2011
 
 Legge sulla caccia
 
@@ -689,7 +689,7 @@ selvaggina dai disturbi causati dall'esercizio della caccia.
 2) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
 
 PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.7.2010
+1.1.2011
 
 11
 
@@ -751,7 +751,7 @@ posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 12
 
-1.7.2010
+1.1.2011
 
 Legge sulla caccia
 
@@ -801,7 +801,7 @@ del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930; posti in
 vigore il 1° gen. 2007 con DG del 16 ott. 2006
 2) RS 922
 3) CSC 740.010
-1.7.2010
+1.1.2011
 
 13
 
@@ -869,7 +869,7 @@ AGS 2006, FUC 3414; entrata in vigore il 1° gen. 2007
 
 14
 
-1.7.2010
+1.1.2011
 
 Legge sulla caccia
 
@@ -931,7 +931,7 @@ PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
 
 popolare del 24 set. 2006; M del 29 ago. 2005, 1235, PGC 2005/2006, 930;
 posti in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-1.7.2010
+1.1.2011
 
 15
 
@@ -953,17 +953,17 @@ d'informazione
 
 Selvaggina perita
 
-Art. 45
+Art. 45 1)
 Chi è in possesso di selvaggina, di trofei o di cacciagione, ne ha venduto o
 accettato come tassidermista, è tenuto a dare informazioni veritiere alle
-autorità competenti sulla loro provenienza. Resta riservato il diritto di non
-deporre ai sensi dell'articolo 90 LGP. 1)
+autorità competenti sulla loro provenienza. È fatto salvo il diritto di non
+deporre conformemente al Codice di procedura penale 2).
 Art. 46
 1
 La selvaggina perita appartiene al Cantone.
 2
 Chi trova un trofeo ne può disporre, purché abbia notificato regolarmente la selvaggina perita a un guardiano della selvaggina o a un guardacaccia.
-3 2)
+3 3)
 In casi motivati l'ufficio competente consente di tenere la selvaggina
 perita a colui che l'ha trovata.
 
@@ -974,124 +974,56 @@ cantonale
 
 Disposizioni penali
 
-Art. 47 3)
+Art. 47 4)
 1
 Chi contravviene intenzionalmente o per negligenza alla presente legge o
 ad atti normativi e decisioni fondati su quest'ultima, viene punito con una
 multa fino a 20'000 franchi, per quanto la contravvenzione non venga già
 punita dal diritto federale. Sono passibili di pene anche il tentativo e la
 complicità.
-2
-Qualora il diritto federale o la presente legge non dispongano altrimenti,
-la procedura si conforma alla legge cantonale sulla giustizia penale 4).
 
-1) CSC 350.000
-2) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
+1) Testo giusta numero 16 dell'appendice LACPP, FUC 2010, 2469; entrato in
+
+vigore il 1° gennaio 2011
+2) RS 312.0
+3) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
 
 PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
-3) Testo giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle
+4) Testo giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e delle
 
 prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004, 607;
 PGC 2003/2004, 766; posto in vigore il 1° set. 2004 con DG del 10 ago. 2004
-4) CSC 350.000
 
 16
 
-1.7.2010
+1.1.2011
 
 Legge sulla caccia
 
 740.000
 
-Art. 47a 1)
-1
-Contravvenzioni possono essere punite in una procedura semplificata Procedura di
-disciplinare
-con multe disciplinari, se si tratta di fattispecie semplici e chiaramente multa
+2 1)
+Qualora il diritto federale o la presente legge non dispongano
+diversamente, la procedura si conforma al Codice di procedura penale 2) e
+alla legislazione cantonale d'applicazione 3).
+
+Art. 47a 4)
+Contravvenzioni possono essere punite in una procedura di multa discipli- Procedura di
+multa disciplinare
+nare secondo il diritto cantonale.
 1. Principio
-rilevabili. La multa disciplinare può ammontare al massimo a 500 franchi.
-Non possono essere riscosse ulteriori spese.
-2
-I precedenti e le condizioni personali dell'autore non vengono
-considerate nel quadro della procedura di multa disciplinare.
-3
-Se un autore non residente in Svizzera non paga subito la multa, deve
-depositare l'importo o fornire un'altra garanzia adeguata.
-4
-Il Governo disciplina i dettagli in un'ordinanza. In particolare allestisce
-un elenco delle contravvenzioni da punire con multe disciplinari,
-determina l'importo delle multe, definisce gli organi di vigilanza sulla
-caccia autorizzati a riscuotere multe disciplinari e stabilisce i loro
-obblighi.
-Art. 47b 2)
+Art.
+
+47b – 47c 5)
+
+Art. 47d 6)
 1
-2. Eccezioni
-La procedura di multa disciplinare è esclusa:
-a) in caso di infrazioni tramite le quali l'autore ha messo in pericolo
-persone oppure ha provocato un incidente di caccia o un danno
-materiale;
-b) in caso di infrazioni che non sono state osservate o constatate
-direttamente da un organo di vigilanza sulla caccia autorizzato;
-c) in caso di violazioni ai sensi della legislazione federale sulla caccia;
-d) se all'autore è contestata anche un'altra infrazione che non è
-contemplata nell'elenco delle multe;
-e) se l'autore si oppone alla procedura di multa disciplinare.
-2
-Se l'autore, con una o più contravvenzioni, commette più infrazioni per
-cui sono comminate multe disciplinari, le multe sono cumulate ed è
-inflitta una multa complessiva. Se la multa complessiva così calcolata
-supera l'importo di 500 franchi, invece della procedura di multa
-disciplinare si applica a tutte le infrazioni la procedura penale ordinaria ai
-sensi della legge cantonale sulla giustizia penale 3).
-
-1) Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e
-
-delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
-607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago.
-2004
-2) Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e
-delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
-607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago.
-2004
-3) CSC 350.000
-1.7.2010
-
-17
-
-740.000
-
-Legge sulla caccia
-Se l'autore si oppone alla procedura di multa disciplinare per una delle
-infrazioni imputategli, la procedura penale ordinaria si applica a tutte le
-infrazioni.
-3
-
-3. Effetto
-giuridico
-
-4. Registro
-
-Pena accessoria
-
-Art. 47c 1)
-1
-Con il pagamento la multa passa in giudicato su riserva del capoverso 3
-della presente disposizione.
-2
-La multa disciplinare può essere inflitta anche nella procedura penale
-ordinaria.
-3
-Se, su domanda della parte lesa o dell'autore, un'autorità giudiziaria
-accerta che vi è stata violazione dell'articolo 47b della presente legge, essa
-annulla la multa disciplinare e applica la procedura penale ordinaria.
-Art. 47d 2)
-1
-Multe disciplinari inflitte cresciute in giudicato, nonché i dati personali
+Multe disciplinari inflitte cresciute in giudicato, nonché i dati personali 2. Registro 7)
 dell'autrice o dell'autore possono essere raccolti in un registro cantonale.
 2
 I dati devono essere cancellati entro cinque anni dalla loro iscrizione.
-Art. 48 3)
-Il diritto di caccia viene revocato dal giudice in base al diritto cantonale
+Art. 48 8)
+Il diritto di caccia viene revocato dal giudice in base al diritto cantonale Pena accessoria
 per un minimo di un anno e un massimo di dieci anni, se il titolare del
 diritto:
 a) quale autore, istigatore o complice ha maltrattato intenzionalmente
@@ -1105,49 +1037,66 @@ La revoca del diritto di caccia giusta il capoverso 1 della presente
 disposizione è limitata al Cantone.
 1
 
-1) Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e
+1) Testo giusta numero 16 dell'appendice LACPP, FUC 2010, 2469; entrato in
+
+vigore il 1° gennaio 2011
+2) RS 312.0
+3) CSC 350.100
+4) Testo giusta numero 16 dell'appendice LACPP, FUC 2010, 2469; entrato in
+
+vigore il 1° gennaio 2011
+5) Abrogazione giusta numero 16 dell'appendice LACPP, FUC 2010, 2469; entrata
+
+in vigore il 1° gennaio 2011
+6) Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e
 
 delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago.
 2004
-2) Introduzione giusta DGC del 20 apr. 2004, 747; M sul riesame delle strutture e
-delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
-607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago.
-2004
-3) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
+7) Testo giusta numero 16 dell'appendice LACPP, FUC 2010, 2469; entrato in
+vigore il 1° gennaio 2011
+8) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
 PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
+1.1.2011
 
-18
+17
 
-1.7.2010
+740.000
 
 Legge sulla caccia
 
 Art.
 
-740.000
+Mancata
+consegna
+dell'elenco degli
+abbattimenti
+
+Selvaggina
+abbattuta
+illegalmente
+1. Principio
+
+2. Rimborso del
+valore
 
 49 1)
 
 Art. 50 2)
-La mancata consegna o la consegna tardiva dell'elenco degli abbattimenti Mancata
-vengono punite dall'ufficio competente con una multa fino a 200 franchi consegna
-dell'elenco degli
-secondo le disposizioni sulla procedura penale dinanzi ad autorità abbattimenti
-amministrative.
+La mancata consegna o la consegna tardiva dell'elenco degli abbattimenti
+vengono punite dall'ufficio competente con una multa fino a 200 franchi
+in una procedura di multa disciplinare secondo il diritto cantonale.
 Art. 51 3)
 1
-La selvaggina abbattuta illegalmente spetta al Cantone e viene aggiunta Selvaggina
-abbattuta
+La selvaggina abbattuta illegalmente spetta al Cantone e viene aggiunta
 ad un eventuale contingente degli abbattimenti.
-illegalmente
 2
-Il cacciatore colpevole può venire obbligato ad acquistare l'animale 1. Principio
+Il cacciatore colpevole può venire obbligato ad acquistare l'animale
 senza testa al prezzo per la cacciagione fissato dal Governo.
 Art. 52 4)
 1
-Se la selvaggina abbattuta illegalmente non può essere utilizzata, il 2. Rimborso del
-cacciatore colpevole deve rimborsarne il valore al Cantone. Il valore da valore
+Se la selvaggina abbattuta illegalmente non può essere utilizzata, il
+cacciatore colpevole deve rimborsarne il valore al Cantone. Il valore da
 rimborsare per le singole specie di selvaggina viene stabilito dal Governo.
 2
 L'autorità penale che giudica l'abbattimento illegale, deve al contempo
@@ -1160,8 +1109,8 @@ anche decidere in merito al valore da rimborsare.
 delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago.
 2004
-2) Testo giusta decisione popolare del 24 set. 2006; M del 29 ago. 2005, 1235,
-PGC 2005/2006, 930; posto in vigore il 1° gen. 2007 con DG del 16 ott. 2006
+2) Testo giusta numero 16 dell'appendice LACPP, FUC 2010, 2469; entrato in
+vigore il 1° gennaio 2011
 3) Introduzione giusta PGC del 20 apr. 2004, 747; M sul riesame delle strutture e
 delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
 607; PGC 2003/2004, 766; posta in vigore con effetto al 1° set. 2004 tramite
@@ -1173,35 +1122,34 @@ PGC 2003/2004, 766; posto in vigore il 1° set. 2004 con DG del 10 ago. 2004
 delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
 607; PGC 2003/2004, 766; posta in vigore il 1° set. 2004 con DG del 10 ago.
 2004
-1.7.2010
 
-19
+18
 
-740.000
+1.1.2011
 
 Legge sulla caccia
 
 XI.
-Entrata in vigore,
-abrogazioni
+
+740.000
+
+Disposizioni finali e transitorie
 
 Art. 53
 1
+Entrata in vigore,
 Il Governo fissa la data dell'entrata in vigore della presente legge. 1)
+abrogazioni
 2
 A tal data sono abrogate la legge sulla caccia e la protezione della selvaggina e degli uccelli nel Cantone dei Grigioni del 4 novembre 1962, riveduta in parte il 14 ottobre 1973 2), nonché le disposizioni di tutti gli altri
 atti legislativi in contraddizione con la presente legge.
 Art.
 
-Modifica del
-diritto previgente
-
-Disposizioni finali e transitorie
-
 54 3)
 
 Art. 55 4)
-La legge cantonale sulla pesca del 26 novembre 2000 5) viene modificata
+La legge cantonale sulla pesca del 26 novembre 2000 5) viene modificata Modifica del
+diritto previgente
 come segue:
 Sostituzione di un'espressione
 Negli articoli 19 capoverso 1, 21, 28 capoversi 1 e 2, 32 capoversi 1 e 2
@@ -1228,7 +1176,6 @@ delle prestazioni per il risanamento delle finanze cantonali del 13 gen. 2004,
 1235, PGC 2005/2006, 930; posta in vigore il 1° gen. 2007 con DG del 16 ott.
 2006
 5) CSC 760.100
+1.1.2011
 
-20
-
-1.7.2010
+19
