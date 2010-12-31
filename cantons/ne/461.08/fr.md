@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.08"
 title: "Arrêté concernant le radon"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/63910/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12213"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le radon
 
 Etat au
 er
-1 mars 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 44, alinéa 1 de la loi sur la radioprotection (LRaP), du 22 mars
@@ -57,7 +57,7 @@ Voie de recours
 
 Art. 45) Les décisions rendues par le SENE ou le Conseil communal sont
 susceptibles de recours au département et celles de ce dernier au Tribunal
-administratif, conformément aux dispositions de la loi sur la procédure et la
+cantonal, conformément aux dispositions de la loi sur la procédure et la
 juridiction administratives (LPJA), du 27 juin 19796).
 
 Publication des
@@ -79,7 +79,9 @@ RSN 152.100
 4)
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 5)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8) et A du 22 décembre 2010 (FO 2010 N° 51)
+er
+avec effet au 1 janvier 2011
 6)
 RSN 152.130
 
