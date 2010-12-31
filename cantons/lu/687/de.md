@@ -3,112 +3,31 @@ jurisdiction: "LU"
 number: "687"
 title: "Verordnung über den Gebührenbezug der Gemeinden"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/61273/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11580"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-687
-
-Titel
-
-Verordnung über den Gebührenbezug der Gemeinden
-
-Abkürzung
-Datum
-
-16. Dezember 2003
-
-Inkrafttreten
-
-1. Januar 2004
-
-Fundstelle
-
-G 2003 430
-
-Änderungen
-
-Tabelle (18KB)
-
-Rechtstext
-
-HTML
-
-PDF (111KB)
-
-Tabelle der Änderungen der Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2003 (G 2003 430)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-14. 12. 04
-
-—
-
-G 2004 608
-
-2.
-
-Änderung
-
-19. 8. 08
-
-—
-
-G 2008 356
-
-§§ 8, 10
-§3
-§1
-
-aufgehoben
-geändert
-geändert
-
-1
-
-SRL Nr. 687
+Nr. 687
 Verordnung
 über den Gebührenbezug der Gemeinden
-vom 16. Dezember 2003*
+vom 23. November 2010* (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 19931 und § 194
-des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19722,
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1 und § 194
+Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 2,
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 13
+§1
 
 Inhalt
 
 Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen
-der Einwohner-, Korporations- und Kirchgemeinden. Sonderregelungen bleiben vorbehalten.
+der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen bleiben
+vorbehalten.
 
 §2
 
@@ -117,65 +36,65 @@ Bezugsberechtigung
 Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren
 und der Ersatz von Auslagen fallen in die Gemeindekasse.
 
-* G 2003 430
+§3
+
+Gebühr nach Zeitaufwand
+
+Bemisst sich die Gebühr nach dem Zeitaufwand, kommt grundsätzlich ein Stundenansatz von 60 bis 175 Franken zur Anwendung. Dieser ist von der Qualifikation und der
+Erfahrung der eingesetzten Mitarbeiterinnen und Mitarbeiter abhängig.
+
+* G 2010 296
 1
 SRL Nr. 680
 2
 SRL Nr. 40
-3
-Fassung gemäss Änderung vom 19. August 2008, in Kraft seit dem 1. August 2008 (G 2008 356).
 
 2
 
 Nr. 687
 
 II. Gebühren
-§3
+§4
 1.
-
 2.
+
 3.
 
 4.
-
 5.
 6.
+
 7.
 8.
+
 9.
 
 Allgemeine Gebühren und Auslagen
-Bemisst sich die Gebühr nach Zeitaufwand, so kommt ein Stundenansatz
-von 55 bis 165 Franken zur Anwendung.
 Erlass eines Entscheids, Spruchgebühr Fr. 200.–
 wenn grosse wirtschaftliche Interessen
 auf dem Spiel stehen
 Schriftliche Auskunftserteilung und
-Fr. 110.–
+Fr. 120.–
 Stellungnahmen mit erheblichem
 Aufwand, je nach Aufwand und wirtschaftlicher Bedeutung des Geschäfts,
 sofern ein Privater gebührenpflichtig
 ist
-Ausfertigung, inbegriffen Zustellung
-a. Entscheid (Beschluss, Verfügung usw.), für die
-Seite
-b. Brief, Anfrage, Meldung, Eingabe, Einladung
-usw., sofern adressiert:
-– bei Verwendung eines Formulars oder einer
-Vervielfältigung, für das Stück
-– im andern Fall für das Stück oder die Seite
-c. für das erstmalige Kopieren des Originals, je
-Seite
-für die weiteren Kopien, je Seite
-d. Vervielfältigungen, unadressiert, nach Zeitaufwand, pro Stunde
-Erstellen einer Abschrift oder eines Auszugs, inklusive amtliche Bescheinigung derselben, für die Seite
-Zuschlag für Nachnahme
+Ausfertigung (inkl. Zustellung) von
+Schriftstücken wie Entscheiden, Beschlüssen, Eingaben, Inventaren, Protokollen, Briefen, Meldungen u. Ä.,
+pro Seite
+bei Verwendung von Formularen pro Stück
+Kopien pro Stück
+Farbkopien pro Stück
+Erstellen einer Abschrift oder eines Auszugs, inklusive amtlicher Bescheinigung derselben, für die Seite
 Ausstellung eines Leumunds- oder Handlungsfähigkeitszeugnisses
-Ausstellung eines anderen Zeugnisses
-Publikation (Zeitung oder Anschlag)
-Original für die Seite
-Teilnahme an einer Sitzung, Augenschein, Einvernahme, Inventarisation, Dienstreise und dergleichen
+Ausstellung von anderen Zeugnissen, Bestätigungen
+oder Bescheinigungen
+Erstellung Publikation (für Zeitung, Anschlag, Internet), pro Seite
+Teilnahme an einer Sitzung, Augenschein, Einvernahme, Inventarisation, Dienstreise und dergleichen, wenn keine Gebühr für ein Rechtsgeschäft erhoben wird,
 Bei Dienstreisen werden zusätzlich die Fahrtauslagen und übrigen Spesen verrechnet.
+Aktenstudium, Vorbereitung von Sitzungen oder
+Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und
+Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird,
 
 bis
 bis
@@ -190,156 +109,111 @@ bis
 
 Fr.
 
-3 250.–
+3 450.–
 
 Fr.
 
-22.–
-
-Fr.
-
-11.–
+23.–
 
 Fr.
 Fr.
-
-22.–
-2.20
-
 Fr.
 Fr.
 
-–.35
-55.–
+12.–
+–.50
+–.70
+23.–
 
 Fr.
 
-22.–
-
-Fr.
-Fr.
-
-5.50
-22.–
+23.–
 
 Fr.
 
-11.–
+12.–
 
 Fr.
-22.–
+
+23.–
+
+nach Zeitaufwand
+
 nach Zeitaufwand
 
 Nr. 687
 10.
-
 11.
 12.
-13.
 
-§4
+§5
 1.
-
 2.
 3.
 4.
 5.
-6.
-7.
-8.
 
 3
-Aktenstudium, Vorbereitung von Sitzungen oder
-Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und
-Registern, Auskunfterteilung an Private, Ausfertigung von Aktennotizen und Protokollen usw.
 Einlegen der Akten eines erledigten Falles in das
-Archiv, inbegriffen Registrierung usw.
-Versenden eines Telefax, je Seite
-Dazu kommt die Übertragungsgebühr
+Archiv, Scanning externer Dokumente, inbegriffen
+Registrierung usw.
+Versenden eines Telefax (inkl. Übertragungsgebühr), je Seite
 Entgegennahme von Geld und Wertsachen zur Hinterlegung, inbegriffen
 mindestens
-Quittung und Kontrolle vom hinterlegten Vermögenswert
-
-nach Zeitaufwand
+Quittung und Kontrolle des hinterlegten Vermögenswertes
 
 nach Zeitaufwand
 Fr.
 
-2.20
+2.50
 
 Fr.
 
 1‰
-55.–4
+60.–
 
 Fr.
 
-33.–
-
-Gebühren im Niederlassungswesen
-Entgegennahme der Ausweisschriften, Kontrolle,
-Schriftenempfangsschein, Rückgabe der Ausweisschriften, inbegriffen Kontrolle der militärischen
-An- und Abmeldung, für eine Familie oder Einzelperson
-Verlängerung der Aufenthaltsbewilligung, Gebühr
-für die Arbeit
-Versenden nicht abgeholter Ausweisschriften an
-den Inhaber oder die Inhaberin
-Ausstellung eines Heimatscheins, inbegriffen Kontrolle
-Ausstellung eines Interimsausweises, inbegriffen
-Kontrolle
-Erneuerung des Interimsausweises, inbegriffen
-Kontrolle
-Mitteilung an die andere Heimatgemeinde über die
-Ausstellung eines Heimatscheins
-Ausstellung eines Einheimischenausweises
-a. für Erwachsene
-b. für Kinder bis zum vollendeten 15. Altersjahr
-
-nach Zeitaufwand
-Fr.
-
-22.–
+35.–
 
 Fr.
 
-22.–
+23.–
 
 Fr.
 
-22.–
-
-Fr.
-
-11.–
-
-Fr.
-
-11.–
+23.–
 
 Fr.
 Fr.
+Fr.
 
-22.–
-11.–
+12.–
+12.–
+23.–
 
 Fr.
 
 25.–
 
-§5
+Gebühren im Niederlassungswesen
+Anmeldung bei der Einwohnerkontrolle, für Familie oder Einzelperson
+Die Abmeldung ist unentgeltlich.
+Aufforderung zur Abgabe, Erneuerung oder Vorweisung von Schriften, zur Anmeldung oder zur
+Meldung eines Adresswechsels, je
+Ausstellung eines Interimsausweises, inbegriffen
+Kontrolle
+Erneuerung Interimsausweis
+Ausstellung einer Wohnsitzbestätigung
+Versenden nicht abgeholter Ausweisschriften an
+den Inhaber oder die Inhaberin
+
+§6
 
 Gebühren im Zivilstandswesen
 Bestattungsbewilligung / Kremationsbewilligung
 
-4
-
-Eingefügt durch Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005 (G 2004 608).
-
-4
-
-Nr. 687
-
-§6
+§7
 1.
 
 Gebühren und Auslagen der Vormundschaftsbehörde
@@ -348,218 +222,198 @@ und des Berichts eines Vormundes oder
 einer Vormundin, eines Beirates oder einer Beirätin oder eines Beistandes oder
 einer Beiständin:
 Die Gebühr beträgt generell
+Massgebend ist das Reinvermögen.
+In besonders umfangreichen und zeitraubenden Fällen kann die generelle Gebühr
+bis zum anderthalbfachen Betrag erhöht
+werden
+
+mindestens
+höchstens
 mindestens
 höchstens
 
-2.
-
-§7
-1.
-2.
-3.
-4.
-
-5.
-6.
-7.
-8.
-
-9.
-
-Massgebend ist das Reinvermögen.
-Ausfertigung
-Kopien
-Telefax
-
 Fr.
 Fr.
+.
 
 1,5‰
-55.–
-2 170.–
+100.–
+2 300.–
+150.–
+3 450.–
 
-gemäss § 3 Ziffer 4a
-gemäss § 3 Ziffer 4c
-gemäss § 3 Ziffer 12
-
-Gebühren und Auslagen der Teilungsbehörde
-Verfügung von Todes wegen:
-Einlage und Kontrolle
-Fr.
-Herausgabe
-Fr.
-Erbschaftskontrolle und Meldung an den
-Fr.
-Regierungsstatthalter oder die Regierungsstatthalterin
-Aufnahme des Sicherungsinventars
-nach Zeitaufwand
-Ausfertigung des Sicherungsinventars
-gemäss § 3 Ziffer 4a
-Kopien des Sicherungsinventars
-gemäss § 3 Ziffer 4c
-Entgegennahme und Aufbewahrung von
-Erbschaftsguthaben, davon
-mindestens
-Fr.
-höchstens
-Fr.
-Erbenverzeichnis, für die Nummer
-Fr.
-mindestens
-Fr.
-Mitteilung an die Erben betreffend EröffFr.
-nung des Verfahrens, für das Stück
-Erbverhandlung
-nach Zeitaufwand
-Ausfertigung des Protokolls
-gemäss § 3 Ziffer 4a
-Kopien des Protokolls
-gemäss § 3 Ziffer 4c
-Eröffnung von Testamenten
-Grundgebühr
-Fr. 55.– bis
-Fr.
-Mitteilung an die Erben
-gemäss § 3 Ziffer 4b
-gemäss § 3 Ziffer 4c
-Kopien des Testamentes oder der Mitteilung
-Steuerinventar, öffentliches Inventar, Prüfung der Eingaben usw.
-nach Zeitaufwand
-
-55.–
-33.–
-55.–
-
-1‰
-55.–
-550.–
-7.60
-55.–
-22.–
-
-220.–
+4
 
 Nr. 687
 
+2.
+
+§8
+1.
+2.
+
+3.
+
+4.
+5.
+6.
+7.
+
+8.
+9.
 10.
 11.
-12.
-13.
-14.
-15.
 
-16.
-
-17.
-18.
-
-19.
-
-5
 Ausfertigung
 Kopien
-Teilungsplan
+Übrige Verrichtungen der Vormundschaftsbehörde
+
+gemäss § 4 Ziffer 3
+gemäss § 4 Ziffer 4
+gemäss § 4
+
+Gebühren und Auslagen der Teilungsbehörde
+Aufbewahrung Verfügungen von Todes wegen (inkl. Registereintrag und
+Herausgabe), einmalige Gebühr
+Aufnahme, Prüfung und Auflage von Sicherungsinventar, Steuerinventar und öffentlichem Inventar
 Ausfertigung
 Kopien
-Zeitaufwand bei Auflage des Teilungsplans
+Entgegennahme und Aufbewahrung von
+Erbschaftsguthaben, davon
+Erbenverzeichnis
+Ausfertigung
+Kopien
+Anzeigen, Mitteilungen an die Erben,
+Vermächtnisnehmer, für das Stück
+Kopien der Mitteilung
+Erbverhandlung
+Ausfertigung des Protokolls
+Kopien des Protokolls
+Eröffnung von Testamenten
+Gebührenrahmen
+Ausfertigung
+Kopien
+Erstellung und Auflage Teilungsplan
+Ausfertigung
+Kopien
 Schuldenzahlung, inbegriffen Quittung
 und Kontrolle, für den Posten
 Zustimmung zum Teilungsplan, pro Erbe
 Aushändigung von Erbteilen oder Vermächtnissen: je
 zuzüglich Auslagen
-Anstelle der Gebühren gemäss den Ziffern
-10–14 kann bei Teilungen eine Gebühr
-von 1 bis 4% der Netto-Nachlass-Aktiven
-erhoben werden. Die Höhe richtet sich
-nach dem Zeitaufwand und der Höhe des
-Nachlasses.
-Erbgangsbescheinigung gemäss Artikel
-559 des Schweizerischen Zivilgesetzbuches5:
-Grundgebühr
-Ausfertigung
-Kopien
-Abschlussbericht der Teilungsbehörde
-Ordnen der Erbschaftsakten, Erstellen eines Aktenverzeichnisses, Versenden an
-den Regierungsstatthalter oder die Regierungsstatthalterin
-Archivierung der Erbschaftsakten
-
-gemäss § 3 Ziffer 4a
-gemäss § 3 Ziffer 4c
-nach Zeitaufwand
-gemäss § 3 Ziffer 4a
-gemäss § 3 Ziffer 4c
-nach Zeitaufwand
-Fr.
-
-11.–
 
 Fr.
 
-5.50
+95.–
+
+nach Zeitaufwand
+gemäss § 4 Ziffer 3
+gemäss § 4 Ziffer 4
+mindestens
+Fr.
+höchstens
+Fr.
+nach Zeitaufwand
+gemäss § 4 Ziffer 3
+gemäss § 4 Ziffer 4
+Fr.
+
+1‰
+60.–
+600.–
+
+23.–
+
+gemäss § 4 Ziffer 4
+nach Zeitaufwand
+gemäss § 4 Ziffer 3
+gemäss § 4 Ziffer 4
+Fr. 60.– bis
+Fr.
+gemäss § 4 Ziffer 3
+gemäss § 4 Ziffer 4
+nach Zeitaufwand
+gemäss § 4 Ziffer 3
+gemäss § 4 Ziffer 4
+Fr.
+
+230.–
 
 Fr.
 
-16.50
+12.–
 
-Fr. 55.– bis
 Fr.
-gemäss § 3 Ziffer 4a
-gemäss § 3 Ziffer 4c
-nach Zeitaufwand
-nach Zeitaufwand
 
-760.–
+18.–
 
-nach Zeitaufwand
+12.–
 
-§ 86
+Nr. 687
+12.
+
+13.
+
+14.
+15.
+
 §9
 1.
 
-5
-
-Gebühren der Steigerungsbehörde
-Bekanntmachung einer Steigerung in den
-Zeitungen
-Ausfertigung
-Kopien
-
-nach Zeitaufwand
-gemäss § 3 Ziffer 4a
-gemäss § 3 Ziffer 4c
-
-SR 210
-Aufgehoben durch Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005
-(G 2004 608).
-6
-
-6
-
-Nr. 687
 2.
 3.
 4.
-
 5.
 
 6.
 
-Ausfertigung des Gantrodels, inbegriffen gemäss § 3 Ziffer 4a
+3
+
+SR 210
+
+5
+Anstelle der Gebühren gemäss den Ziffern
+8–11 kann bei Teilungen eine Gebühr von
+1 bis 4 Prozent des teilbaren Nachlassvermögens erhoben werden. Die Höhe richtet
+sich nach dem Zeitaufwand und der Höhe
+des Nachlasses.
+Erbgangsbescheinigung gemäss Artikel
+559 des Schweizerischen Zivilgesetzbuches 3:
+Gebührenrahmen
+Ausfertigung
+Kopien
+Führen des Verfahrensprotokolls
+Archivierung der Erbschaftsakten
+
+Fr. 60.– bis
+Fr.
+gemäss § 4 Ziffer 3
+gemäss § 4 Ziffer 4
+nach Zeitaufwand
+nach Zeitaufwand
+
+Gebühren und Auslagen der Steigerungsbehörde
+Bekanntmachung einer Steigerung in den nach Zeitaufwand
+Zeitungen
+Ausfertigung
+gemäss § 4 Ziffer 3
+Kopien
+gemäss § 4 Ziffer 4
+Ausfertigung des Gantrodels, inbegriffen gemäss § 4 Ziffer 3
 Zusammenstellung der Ausstände
 Kopien
-gemäss § 3 Ziffer 4c
+gemäss § 4 Ziffer 4
 Mitwirkung an einer Versteigerung
 nach Zeitaufwand
-Steigerungsverzeichnis und Steigerungsprotokoll,
-Ausfertigung
-gemäss § 3 Ziffer 4a
+Ausfertigung Steigerungsverzeichnis und gemäss § 4 Ziffer 3
+Steigerungsprotokoll
 Kopien
-gemäss § 3 Ziffer 4c
+gemäss § 4 Ziffer 4
 Anstelle der Gebühren gemäss den Ziffern 1–4 kann eine prozentuale Gebühr
-erhoben werden, bei Liegenschaftssteigerungen 2 Prozent des Zuschlagspreises, mindestens jedoch Fr. 5300.–, und
+erhoben werden, bei Liegenschaftssteigerungen 2 Prozent des Zuschlagspreises, mindestens jedoch Fr. 5 300. –, und
 bei Fahrnissteigerungen 10 Prozent des
-Zuschlagspreises,
-mindestens jedoch Fr. 106.–, höchstens Fr. 2 120.–.
+Zuschlagspreises, mindestens jedoch
+Fr. 106. –, höchstens Fr. 2 120. –.
 Inkassogebühren:
 a. bei Fahrnissteigerung:
 bis Fr. 50 000.–
@@ -570,37 +424,64 @@ In allen Fällen
 mindestens
 Fr.
 
+800.–
+
 1%
 0,6%
 0,4%
 1‰
-110.–
+120.–
 
-§ 107
-
-III. Schlussbestimmungen
-§ 11
-
-Aufhebung eines Erlasses
-
-Die Verordnung über den Gebührenbezug der Gemeinden vom 17. Juni 19948 wird aufgehoben.
-
-7
-Aufgehoben durch Änderung vom 14. Dezember 2004, in Kraft seit dem 1. Januar 2005
-(G 2004 608).
-8
-G 1994 121 (SRL Nr. 687)
+6
 
 Nr. 687
 
+III. Schlussbestimmungen
+§ 10
+
+Aufhebung eines Erlasses
+
+Die Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2003 4
+wird aufgehoben.
+
+§ 11
+
+Änderung eines Erlasses
+
+Die Verordnung über das Vormundschaftswesen vom 25. September 2001 5 wird wie
+folgt geändert:
+§ 27 Absatz 1
+1
+Für ihre Verrichtungen erhebt die Vormundschaftsbehörde Gebühren nach den
+§§ 4 und 7 der Verordnung über den Gebührenbezug der Gemeinden vom 23. November 2010.
+
 § 12
 
-7
+Änderung weiterer Erlasse
+In den folgenden Erlassen werden die Verweise auf diese Verordnung angepasst (Beschlussdatum):
+– Verordnung zum Bürgerrechtsgesetz vom 9. Mai 1995 6,
+– Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen
+und Ausländer und zum Asylgesetz vom 27. November 2009 7,
+– Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 1983 8.
+
+§ 13
+
 Inkrafttreten
+Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-Die Verordnung tritt am 1. Januar 2004 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 16. Dezember 2003
+Luzern, 23. November 2010
 Im Namen des Regierungsrates
-Der Schultheiss: Markus Dürr
-Der Staatsschreiber: Viktor Baumeler
+Der Präsident: Anton Schwinggruber
+Der Staatsschreiber: Markus Hodel
+
+4
+
+G 2003 430 (SRL Nr. 687)
+SRL Nr. 206
+6
+SRL Nr. 3
+7
+SRL Nr. 8
+8
+SRL Nr. 686
+5
