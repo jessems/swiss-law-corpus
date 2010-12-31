@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "943.11"
 title: "LOI sur les procédés de réclame"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/181569/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/181573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32163"
 format: "pdf"
 ---
 
-Adopté le 06.12.1988, entrée en vigueur le 01.04.1990 - Etat au 01.07.2007 (en vigueur)
+Adopté le 06.12.1988, entrée en vigueur le 01.04.1990 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur les procédés de réclame
@@ -411,14 +411,13 @@ Lorsqu'une infraction a été commise par une société de personnes dépourvue 
 cette société répondent solidairement du paiement de l'amende et des frais auxquels ont été condamnées les personnes
 physiques qui ont agi ou auraient du agir en leur nom.
 Art. 29
-Poursuite des infractions
+Poursuite des infractions 5
 1
 Les contraventions se poursuivent conformément à la loi sur les contraventions A.
 2
 
-Pour la partie du territoire communal ou la municipalité est compétente pour l'application de la présente loi, le règlement
-communal peut prévoir que les contraventions se poursuivront selon les dispositions de la loi sur les sentences municipales
-B.
+Dans les limites de leurs compétences, les communes répriment les infractions à la présente loi conformément à la loi sur
+les contraventions.
 3
 
 La poursuite des infractions tombant sous le coup d'autres lois pénales demeure réservée.
@@ -456,7 +455,7 @@ Tableau des modifications ( LPR )
 943.11
 
 en vigueur
-Etat au 01.07.2007
+Etat au 01.01.2011
 
 Loi sur les procédés de réclame (LPR)
 du 06.12.1988
@@ -671,7 +670,9 @@ lien vers acte en vigueur
 Loi sur les procédés de réclame (LPR)
 du 06.12.1988
 Art. 1 lien vers article
-Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
+Comm. A : Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01), ordonnance du 13.11.1962 sur
+les règles de la circulation routière (RS 741.11) et loi du 25.11.1974 sur la circulation routière (RSV
+741.01)
 
 Art. 3 lien vers article
 Comm. A : Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
@@ -682,7 +683,7 @@ Comm. C : Actuellement ordonnance du 14.11.1973 sur l'aviation (RS 748.01)
 Comm. D : Ordonnance du 05.09.1979 sur la signalisation routière (RS 741.21)
 
 Art. 4 lien vers article
-Comm. A : Actuellement Département des infrastructures
+Comm. A : Actuellement Département des infrastructures et des ressources humaines
 
 Art. 5a lien vers article
 Comm. A : Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
@@ -690,9 +691,9 @@ Comm. A : Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
 Art. 9 lien vers article
 Comm. A : Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
 réclame (RSV 943.11.1)
-
 Art. 11 lien vers article
 Comm. A : Ordonnance du 05.09.1979 sur la signalisation routière (RS 741.21)
+
 Art. 12 lien vers article
 Comm. A : Règlement du 31.01.1990 d'application de la loi du 06.12.1988 sur les procédés de
 réclame (RSV 943.11.1)
@@ -717,5 +718,4 @@ Art. 22 lien vers article
 Comm. A :
 
 Art. 29 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
-Comm. B : Loi du 17.11.1969 sur les sentences municipales ( RSV 312.15)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
