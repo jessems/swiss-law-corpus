@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "168.811"
 title: "Verordnung über die Bemessung des Parteikostenersatzes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130427/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23182"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ordonnance
 sur le tarif applicable au remboursement des dépens (Ordonnance sur
 les dépens, ORD)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 41 de la loi sur les avocats et les avocates du 28 mars 2006 (LA) [RSB 168.11],
+vu l'article 41 de la loi sur les avocats et les avocates du 28 mars 2006 (LA) [RSB 168.11],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 1. Dispositions générales
@@ -27,25 +27,21 @@ en matière de remboursement des dépens.
 Art. 2
 Remboursement des dépens
 Le remboursement des dépens tient compte à la fois des honoraires et des débours nécessaires.
-Art. 3
+Art. 3 [Teneur du 27. 10. 2010]
 Détermination de la valeur litigieuse
-1 La valeur litigieuse se détermine selon les règles prévues par les articles 137 à 139 du Code de
-
-procédure civile du canton de Berne du 7 juillet 1918 (CPC) [RSB 271.1].
-2 Lorsque des prétentions indépendantes sont soulevées par la partie défenderesse, qu’il s’agisse de
-
-demande reconventionnelle ou de compensation, la valeur litigieuse se détermine par l’addition des deux
-prétentions faisant l’objet du litige.
+La valeur litigieuse se détermine selon les règles prévues par les articles 91 à 94 du code de procédure
+civile suisse du 19 décembre 2008 (CPC) [RS 272; FF2009 21] .
 Art. 4
 Adaptation au renchérissement
 Le Conseil-exécutif adapte périodiquement les tarifs des honoraires au renchérissement, sur proposition
 de l’Association des avocats bernois.
 2. Tarif dans les affaires civiles
 Art. 5
-Procédure ordinaire
-1 Si la valeur litigieuse peut être déterminée, les honoraires, en procédure ordinaire (art. 144 ss CPC),
+Procédure de première instance [Teneur du 27. 10. 2010]
+1 Si la valeur litigieuse peut être déterminée, les honoraires, en procédure de première instance [Teneur
 
-sont fixés comme suit:
+du 27. 10. 2010], sont fixés comme suit:
+
 Valeur litigieuse en francs
 
 Honoraires en francs
@@ -84,35 +80,25 @@ de plus d'un million à deux millions
 
 supérieure à deux millions
 
-jusqu’à 3,8 pour cent
+jusqu'à 3,8 pour cent
 
-2 Lorsque la valeur litigieuse ne peut être chiffrée, les honoraires se situent entre 400 et 11 800 francs. S’il
+2 Lorsque la valeur litigieuse ne peut être chiffrée, les honoraires se situent entre 400 et 11 800 francs. S'il
 
-y a lieu de sauvegarder des intérêts patrimoniaux importants, un supplément pouvant aller jusqu’à 200
-pour cent s’ajoute aux honoraires.
+y a lieu de sauvegarder des intérêts patrimoniaux importants, un supplément pouvant aller jusqu'à 200
+pour cent s'ajoute aux honoraires.
+3 En procédure sommaire (art. 248 ss CPC), les honoraires se situent entre 30 et 60 pour cent des
+
+honoraires selon les alinéas 1 et 2. [Introduit le 27. 10. 2010]
 Art. 6
 Preuves à futur
-Pour les preuves à futur (art. 222 ss CPC), les honoraires se situent entre 30 et 60 pour cent des
-honoraires selon l’article 5.
-Art. 7
-Autres procédures
-Dans les autres procédures, les honoraires sont fixés comme suit:
-a
-
-en procédure sommaire (art. 305 ss CPC), dans la mesure où des dispositions fédérales ne sont
-pas applicables, 30 à 60 pour cent des honoraires selon l’article 5,
-
-b
-
-pour une procédure de recours (art. 333 ss CPC), pour autant qu’elle soit menée par le même
-avocat ou la même avocate, 30 à 50 pour cent des honoraires selon l’article 5 ou selon la lettre a
-, ou jusqu’à 20 pour cent des honoraires si le jugement de l’autorité supérieure n’intervient que
-sur la base du dossier, sans débats et sans dépôt de nouveaux mémoires,
-
-c
-
-pour une prise à partie selon l’article 374 CPC, de 200 à 2000 francs.
-
+Pour les preuves à futur (art. 158 CPC [Teneur du 27. 10. 2010] ), les honoraires se situent entre 30 et 60
+pour cent des honoraires selon l'article 5.
+Art. 7 [Teneur du 27. 10. 2010]
+Procédure de recours [Teneur du 27. 10. 2010]
+En procédure de recours (art. 308 ss CPC), pour autant qu'elle soit menée par le même avocat ou la
+même avocate que précédemment, les honoraires se situent entre 30 et 50 pour cent des honoraires
+selon l'article 5, ou sont fixés à 20 pour cent au plus des honoraires si le jugement de l'autorité supérieure
+n'intervient que sur la base du dossier, sans débats et sans dépôt de nouveaux mémoires.
 Art. 8
 Liquidation sans jugement
 En cas de liquidation du litige sans jugement (transaction, acquiescement, désistement, etc.), les
@@ -148,6 +134,7 @@ pour cent est accordé.
 Art. 13
 Procédures relevant du droit des assurances sociales
 Dans les procédures d’action et de recours relevant du droit des assurances sociales, les honoraires se
+
 situent entre 400 et 11 800 francs par instance.
 Art. 14
 Preuves à futur
@@ -166,16 +153,16 @@ Honoraires
 En matière pénale, les honoraires sont fixés comme suit:
 a
 
-devant le juge de l’arrestation: 250 à 450 francs,
+devant le tribunal des mesures de contrainte [Teneur du 27. 10. 2010] : 250 à 450 francs,
 
 b
 
-en procédure de mandat de répression et devant le président ou la présidente du tribunal: 400 à
-7900 francs,
+en procédure de l'ordonnance pénale et en procédure devant le ou la juge unique du tribunal
+régional: 400 à 7900 francs, [Teneur du 27. 10. 2010]
 
 c
 
-devant le tribunal d’arrondissement: 2000 à 50 000 francs,
+devant le tribunal collégial du tribunal régional [Teneur du 27. 10. 2010] : 2000 à 50 000 francs,
 
 d
 
@@ -192,13 +179,13 @@ en procédure de recours: 10 à 50 pour cent des honoraires au sens des lettres 
 
 g
 
-en procédure de prise à partie: 400 à 2000 francs,
+... [Abrogée le 27. 10. 2010]
 
 h
 
-en cas de décision judiciaire ultérieure et en procédure de révocation au sens des articles 316 à
-321 du Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1]: 10 à 40 pour cent des
-honoraires au sens des lettres b à d ainsi que f.
+en cas de décision judiciaire ultérieure indépendante selon les articles 363 ss du code de
+procédure pénale suisse du 5 octobre 2007 (CPP) [RS 312.0; FF 2007 6583] : 10 à 40 pour cent
+des honoraires au sens des lettres b à f. [Teneur du 27. 10. 2010]
 
 :
 Art. 18
@@ -212,14 +199,18 @@ Art. 19
 Droit transitoire
 Le remboursement des dépens pour le travail effectué par les avocats et les avocates avant l’entrée en
 vigueur de la présente ordonnance est régi par l’ancien droit.
-
 Art. 20
 Entrée en vigueur
 La présente ordonnance entre en vigueur en même temps que la loi sur les avocats et les avocates.
 Berne, le 17 mai 2006
+
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 Appendice
 17.5.2006 O
 ROB 06–67; en vigueur dès le 1. 1. 2007
+Modification
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
