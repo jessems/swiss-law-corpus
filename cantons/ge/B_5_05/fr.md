@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2010-09-02"
-source: "https://www.lexfind.ch/tolv/174230/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/174232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
 Titre I Dispositions générales
-Art. 1 (16) Champ d’application
+Art. 1 (17) Champ d’application
 1 La présente loi s’applique :
 a) aux membres du personnel administratif, technique et manuel de l’administration cantonale, sous réserve des dispositions de l’article 120 de la constitution de la République et
 canton de Genève, du 24 mai 1847;
@@ -58,11 +58,7 @@ Art. 2B (9) Protection de la personnalité
 1 Il est veillé à la protection de la personnalité des membres du personnel, notamment en matière de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
 3 Les modalités sont fixées par règlement.
-Art. 2C (3) Egalité entre femmes et hommes
-1 Les litiges relatifs à des discriminations au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont soumis à l’essai préalable de conciliation
-conformément à la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
-2 Les dispositions de la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
-3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l’échec de la tentative de conciliation.
+Art. 2C (20)
 Art. 3 Fonctions permanentes et non permanentes – Rapports de service
 1 Existent au sein de l'administration cantonale, des établissements publics médicaux et de l'Hospice général des fonctions permanentes et des fonctions non permanentes. (6)
 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer l’accomplissement des tâches dévolues de façon durable à
@@ -91,14 +87,14 @@ Est un agent spécialisé le membre du personnel engagé en cette qualité, en r
 durée limitée.
 Art. 9 Personnel en formation
 1 Est un apprenti le membre du personnel engagé en cette qualité pour acquérir une formation professionnelle définie dans un règlement fédéral ou cantonal d’apprentissage.
-
 2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une formation professionnelle.
 Art. 9A (4) Secret de fonction
 1 Les membres du personnel de la fonction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la
-mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(17), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
+
+mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(18), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 2 L’obligation de garder le secret subsiste après la cessation des rapports de service.
 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
-4 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé.
+4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (13)
 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est :
 a) le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif,
 technique et manuel de l’administration cantonale;
@@ -114,7 +110,7 @@ sollicité par lui.
 Art. 11(9) Délégation
 1 Le Conseil d’Etat peut déléguer aux chefs de département et au chancelier d’Etat la compétence de procéder, d’entente avec l’office du personnel de l’Etat, à l’engagement et à la
 nomination de membres du personnel et de fixer leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres
-du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(17), du 21 décembre 1973 (ci-après : la loi sur les traitements).
+du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers(18), du 21 décembre 1973 (ci-après : la loi sur les traitements).
 2 Le Conseil d’Etat peut autoriser la sous-délégation, en faveur des services des départements et de la chancellerie d’Etat, de la compétence de procéder, d’entente avec l’office du
 personnel de l’Etat, à l’engagement de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer leur rétribution compte tenu des normes énoncées dans la loi sur les
 traitements.
@@ -172,10 +168,10 @@ Art. 17 Autorité compétente
 personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(12)
 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de l’établissement pour les membres du personnel n’ayant pas la qualité de
 fonctionnaire.(12)
-
 Art. 18 Non-licenciement d’une femme enceinte
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent l’accouchement, période portée à 20 semaines en cas d’allaitement.
 2 Les cas de licenciement avec effet immédiat sont réservés.
+
 Art. 19 Non-licenciement pour fait syndical
 Nul ne peut être licencié pour activité syndicale.
 Art. 20 Délais de résiliation
@@ -219,8 +215,8 @@ Section 4 Retraite et invalidité
 Art. 25 Retraite
 1 Le membre du personnel prend d’office sa retraite à la fin du mois au cours duquel il atteint sa 65e année.
 2 Afin de conserver la collaboration d’un membre de son personnel difficilement remplaçable à brève échéance, et avec son accord, le Conseil d’Etat ou le conseil d’administration peut
-autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans.(15)
-3 Le contrat conclu pour une durée indéterminée prend fin automatiquement. (15)
+autoriser, dans des cas exceptionnels, la cessation des rapports de service au-delà de l’âge limite, mais pas au-delà de 67 ans.(16)
+3 Le contrat conclu pour une durée indéterminée prend fin automatiquement. (16)
 Art. 26(12) Invalidité
 1 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut mettre fin aux rapports de service lorsqu'un fonctionnaire n'est plus en mesure,
 pour des raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.
@@ -235,7 +231,7 @@ Section 1 Procédure pour sanctions disciplinaires (9)
 Art. 27 Etablissement des faits
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l’établissement des faits (art. 18 et suivants).
 2 Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut en tout temps ordonner l’ouverture d’une enquête administrative qu’il confie à une
-personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l’article 16, alinéa 1, lettre c.(18)
+personne qui a les compétences requises. Il doit le faire dans les hypothèses visées à l’article 16, alinéa 1, lettre c.(19)
 3 L’intéressé est informé de l’enquête dès son ouverture et il peut se faire assister d’un conseil de son choix.
 4 L'enquête doit, en principe, être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les
 parties, ainsi que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.(9)
@@ -252,9 +248,8 @@ l'intéressé.(12)
 3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de l’établissement.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. Une décision de révocation avec
 effet immédiat peut cependant agir rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
-
 Art. 29 Coordination avec d’autres procédures administrative, civile et pénale
-1 Lorsque les faits reprochés à un membre du personnelrelèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
+1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
 2 Lorsque les faits reprochés à un membre du personnel peuvent faire l’objet d’une sanction civile ou pénale, l’autorité disciplinaire administrative applique, dans les meilleurs délais, les
 dispositions des articles 16, 21 et 27, sans préjudice de la décision de l’autorité judiciaire civile ou pénale saisie.
 
@@ -262,23 +257,25 @@ Section 2 Contentieux
 Art. 30(9) Recours contre une sanction disciplinaire
 1 Le membre du personnel qui fait l’objet d’un blâme peut porter l’affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d’Etat chargé du département ou la direction
 générale de l’établissement.
-2 Le membre du personnel qui fait l’objet d’une sanction disciplinaire peut recourir au Tribunal administratif.
-3 En cas de révocation, l'article 31 s'applique, sauf si le Tribunal administratif constate l'absence de violation des devoirs de service.
+2 Le membre du personnel qui fait l’objet d’une sanction disciplinaire peut recourir à la chambre administrative de la Cour de justice (21).
+3 En cas de révocation, l'article 31 s'applique, sauf si la chambre administrative de la Cour de justice (21) constate l'absence de violation des devoirs de service.
 Art. 31 Recours contre une décision de résiliation des rapports de service
-1 Peut recourir au Tribunal administratif pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés.
-2 Si le tribunal retient que la résiliation des rapports de service est contraire au droit, il peut proposer à l’autorité compétente la réintégration.
-3 En cas de décision négative de l'autorité compétente, le tribunal fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à
-l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois. (9)
+1 Peut recourir à la chambre administrative de la Cour de justice (21) pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés.
+2 Si la chambre administrative de la Cour de justice (21) retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration.
+3 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (21) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et
+supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant un employé, l'indemnité ne peut être supérieure à 6 mois.(9)
 Art. 31A(1) Recours en matière de certificat de travail
-Tout membre du personnel peut recourir au Tribunal administratif contre les décisions relatives à un certificat de travail le concernant.
+Tout membre du personnel peut recourir à la chambre administrative de la Cour de justice (21) contre les décisions relatives à un certificat de travail le concernant.
 Art. 32 Procédure
-1 Le recours au Tribunal administratif contre une sanction disciplinaire doit être exercé par une requête écrite, motivée sommairement et accompagnée des pièces justificatives
-pertinentes.
+1 Le recours à la chambre administrative de la Cour de justice (21) contre une sanction disciplinaire doit être exercé par une requête écrite, motivée sommairement et accompagnée des
+pièces justificatives pertinentes.
 2 Un échange d’écriture n’est autorisé qu’exceptionnellement.
-3 Le tribunal ordonne d’entrée de cause et à bref délai la comparution personnelle des parties. Il peut ordonner préalablement la production de pièces.
-4 Les parties font citer leurs témoins par le tribunal. Les enquêtes suivent immédiatement la comparution personnelle.
-5 Le tribunal statue à bref délai.
-6 Le recours au Tribunal administratif contre une décision de licenciement s’instruit dans les formes prévues par la loi sur la procédure administrative, du 12 septembre 1985.
+3 La chambre administrative de la Cour de justice (21) ordonne d’entrée de cause et à bref délai la comparution personnelle des parties. Elle peut ordonner préalablement la production
+de pièces.
+4 Les parties font citer leurs témoins par la chambre administrative de la Cour de justice (21). Les enquêtes suivent immédiatement la comparution personnelle.
+5 La chambre administrative de la Cour de justice (21) statue à bref délai.
+6 Le recours à la chambre administrative de la Cour de justice (21) contre une décision de licenciement s’instruit dans les formes prévues par la loi sur la procédure administrative, du 12
+septembre 1985.
 7 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables pour le surplus.
 
 Titre IV Dispositions finales et transitoires
@@ -343,18 +340,24 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, ( d. : 2/3-4 >> 2/4-5) 2/3, ( d. : 9A/5b >> 9A/5c) 9A/5b, ( d. : 11/3-4 >> 11/4-5) 11/3, ( d. : 15/3 >> 15/4) 15/3, ( d. : 17/3-5 >> 17/4-6) 26.06.2009
 17/3;
 n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1
-13. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d
+13. n.t. : 9A/4
+27.08.2009
+14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d
 17.12.2009
-14. n.t. : 1
+15. n.t. : 1
 18.03.2010
-15. n. : (d. : 25/2 >> 25/3) 25/2
+16. n. : (d. : 25/2 >> 25/3) 25/2
 07.05.2010
-16. n.t. : rectification selon 216A/3a, B 1 01 (1)
+17. n.t. : rectification selon 216A/3a, B 1 01 (1)
 27.05.2010
-17. n.t. : rectification selon 7C/1, B 2 05 (9A/1, 11/1)
+18. n.t. : rectification selon 7C/1, B 2 05 (9A/1, 11/1)
 31.08.2010
-18. n.t. : rectification selon 216A/3a, B 1 01 (27/2)
+19. n.t. : rectification selon 216A/3a, B 1 01 (27/2)
 02.09.2010
+20. a. : 2C
+28.11.2010
+21. n.t. : rectification selon 7C/1, B 2 05 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6)
+01.01.2011
 
 01.01.2000
 16.08.2001
@@ -372,9 +375,12 @@ Modifications :
 25.08.2009
 01.06.2010
 
+01.01.2011
 16.02.2010
 01.06.2010
 06.07.2010
 01.06.2010
 31.08.2010
 02.09.2010
+01.01.2011
+01.01.2011
