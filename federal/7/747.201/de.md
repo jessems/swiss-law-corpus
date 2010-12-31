@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/725_724_724"
 title: "Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt (BSG)"
 short: "BSG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/725_724_724/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-725_724_724-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 747.201
 
 (BSG)1
-vom 3. Oktober 1975 (Stand am 1. Januar 2010)
+vom 3. Oktober 1975 (Stand am 1. Januar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 24ter der Bundesverfassung2,3
@@ -51,7 +51,7 @@ Ausübung der Schifffahrt
 
 AS 1976 725
 1
-Eingefügt durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Eingefügt durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 2
 [BS 1 3]. Der genannten Bestimmung entspricht heute Art. 87 der BV vom 18. April 1999
@@ -59,14 +59,14 @@ BBl 1998 2591).
 3
 Fassung gemäss Anh. Ziff. II 7 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845).
+(AS 2003 187; BBl 2001 3845).
 4
 BBl 1974 I 1549
 5
 SR 742.101
 6
 Eingefügt durch Ziff. II 20 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
-seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 1
 
@@ -138,7 +138,7 @@ Artikeln 6–8 des Personenbeförderungsgesetzes vom 20. März 20099 erteilt.
 
 SR 220
 Fassung gemäss Ziff. II 20 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit
-1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 SR 745.1
 
 747.201
@@ -198,13 +198,13 @@ entsprechen.
 14
 
 Titel eingefügt durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-Fassung gemäss Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Fassung gemäss Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
 SR 742.101
 Aufgehoben durch Anhang Ziff. 80 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Ursprünglich: 2. Kapitel.
 
 3
@@ -587,18 +587,10 @@ Rheinuferkanton zuständig.
 
 uferkantone einem von ihnen den Vollzug der schifffahrtspolizeilichen und verkehrswirtschaftlichen Vorschriften für die Rheinschifffahrt übertragen.
 
-6. Kapitel: Haftung und Versicherung19
-Art. 30a20
-
-Haftung
-
-Für die Haftung der konzessionierten Schifffahrtsunternehmen gelten die Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 195721.
 16
 17
 
 18
-19
-20
 
 Ursprünglich: 4. Kapitel.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
@@ -606,17 +598,20 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Ursprünglich: 5. Fassung gemäss Ziff. I 6 des BG vom 19. Dez. 2008 (Änderungen des
-Transportrechts), in Kraft seit 1. Jan. 2010 (AS 2009 5973 5980; BBl 2007 4377).
-Eingefügt durch Ziff. I 6 des BG vom 19. Dez. 2008 (Änderungen des Transportrechts),
-in Kraft seit 1. Jan. 2010 (AS 2009 5973 5980; BBl 2007 4377).
 
 9
 
 747.201
-Art. 31
 
 Binnenschifffahrt
+
+6. Kapitel: Haftung und Versicherung19
+Art. 30a20
+
+Haftung
+
+Für die Haftung der konzessionierten Schifffahrtsunternehmen gelten die Artikel 40b–40f des Eisenbahngesetzes vom 20. Dezember 195721.
+Art. 31
 
 Versicherungspflicht
 
@@ -677,6 +672,22 @@ Unmittelbarer Anspruch gegen den Versicherer, Einreden
 1 Der Geschädigte hat im Rahmen der vertraglichen Versicherungsdeckung der obli-
 
 gatorischen Haftpflichtversicherung ein Forderungsrecht unmittelbar gegen den Versicherer.
+19
+20
+21
+
+10
+
+Ursprünglich: 5. Fassung gemäss Ziff. I 6 des BG vom 19. Dez. 2008 (Änderungen des
+Transportrechts), in Kraft seit 1. Jan. 2010 (AS 2009 5973; BBl 2007 4377).
+Eingefügt durch Ziff. I 6 des BG vom 19. Dez. 2008 (Änderungen des Transportrechts),
+in Kraft seit 1. Jan. 2010 (AS 2009 5973; BBl 2007 4377).
+SR 742.101
+
+747.201
+
+Bundesgesetz
+
 2 Einreden aus dem Versicherungsvertrag oder aus dem Versicherungsvertragsgesetz
 
 vom 2. April 190822 können dem Geschädigten nicht entgegengehalten werden.
@@ -688,20 +699,6 @@ Rückgriffsrecht des Versicherers
 
 Versicherten, soweit er nach dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz vom 2. April 190823 zur Ablehnung oder Kürzung seiner Leistung befugt
 wäre.
-21
-22
-23
-
-10
-
-SR 742.101
-SR 221.229.1
-SR 221.229.1
-
-747.201
-
-Bundesgesetz
-
 2 Wird einem Geschädigten durch Versicherungsleistungen der Schaden nicht voll
 
 gedeckt, so können Versicherer ihre Rückgriffsrechte gegen die Haftpflichtigen oder
@@ -741,29 +738,23 @@ Besondere Fälle
 
 Schiffe.
 
+22
+23
+
+SR 221.229.1
+SR 221.229.1
+
 11
 
 747.201
 
 Binnenschifffahrt
 
-7. Kapitel:24 Gerichtsstand25
-Art. 3826
-Art. 39
+7. Kapitel:24
+Art. 3825
+Art. 3926
 
-…27
-
-1 Zivilklagen
-
-aus Schiffsunfällen können beim Richter des Unfallortes oder des
-Wohnsitzes des Beklagten angebracht werden.
-
-2 Vorbehalten bleiben abweichende Gerichtsstandsbestimmungen für Klagen gegen
-
-den Bund und Unternehmen der konzessionierten Schifffahrt sowie internationale
-Vereinbarungen.
-
-8. Kapitel:28 Strafbestimmungen
+8. Kapitel:27 Strafbestimmungen
 1. Abschnitt: Vergehen und Übertretungen
 Art. 40
 
@@ -771,21 +762,25 @@ Verletzung der Verkehrsregeln
 
 1 Wer Verkehrsregeln des Gesetzes, der internationalen Vereinbarungen oder der
 
-Ausführungserlasse des Bundes oder der Kantone verletzt, wird mit Busse bestraft.29
+Ausführungserlasse des Bundes oder der Kantone verletzt, wird mit Busse bestraft.28
 2 Wer durch grobe Verletzung der Verkehrsregeln eine ernsthafte Gefahr für die
 
 Sicherheit anderer hervorruft oder in Kauf nimmt, wird mit Freiheitsstrafe bis zu drei
-Jahren oder Geldstrafe bestraft.30
-3 Artikel 237 Ziffer 2 des Strafgesetzbuches31 wird in diesen Fällen nicht angewendet.
+Jahren oder Geldstrafe bestraft.29
+3 Artikel 237 Ziffer 2 des Strafgesetzbuches30 wird in diesen Fällen nicht angewendet.
 
 Art. 41
 
-Fahren in dienstunfähigem Zustand32
+Fahren in dienstunfähigem Zustand31
 
 1 Wer ein Schiff führt oder sich an dessen Führung beteiligt, obwohl seine Fähigkeit
 
 dazu wegen Angetrunkenheit aufgehoben oder wesentlich beeinträchtigt ist, wird mit
-Geldstrafe bis zu 180 Tagessätzen bestraft.33
+Geldstrafe bis zu 180 Tagessätzen bestraft.32
+2 Der gleichen Strafandrohung untersteht, wer sich vorsätzlich einer amtlich ange-
+
+ordneten Blutprobe oder einer zusätzlichen ärztlichen Untersuchung widersetzt oder
+entzieht oder den Zweck dieser Massnahmen vereitelt.
 
 24
 25
@@ -796,41 +791,34 @@ Geldstrafe bis zu 180 Tagessätzen bestraft.33
 30
 31
 32
-33
 
 12
 
 Ursprünglich: 6. Kapitel.
-Fassung gemäss Anhang Ziff. 80 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
 Aufgehoben durch Anhang Ziff. 80 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-Aufgehoben durch Anhang Ziff. 80 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+Aufgehoben durch Anhang 1 Ziff. II 23 der Zivilprozessordnung vom 19. Dez. 2008,
+mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Ursprünglich: 7. Kapitel.
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 SR 311.0
 Fassung gemäss Ziff. II 20 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit
-1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 
 747.201
 
 Bundesgesetz
 
-2 Der gleichen Strafandrohung untersteht, wer sich vorsätzlich einer amtlich ange-
-
-ordneten Blutprobe oder einer zusätzlichen ärztlichen Untersuchung widersetzt oder
-entzieht oder den Zweck dieser Massnahmen vereitelt.
 3 Für
 
 die vom Bund konzessionierten Schifffahrtsunternehmen gelten betreffend
 Dienstunfähigkeit die Bestimmungen, insbesondere die Strafbestimmungen, des
-Eisenbahngesetzes vom 20. Dezember 195734 sinngemäss.35
+Eisenbahngesetzes vom 20. Dezember 195733 sinngemäss.34
 
 Art. 42
 
@@ -838,9 +826,9 @@ Pflichtwidriges Verhalten bei Unfall
 
 1 Wer bei einem Unfall die ihm nach Gesetz obliegenden Pflichten verletzt, wird mit
 
-Busse bestraft.36
+Busse bestraft.35
 2 Flüchtet ein Schiffsführer, der bei einem Unfall einen Menschen getötet oder verletzt
-hat, so wird er mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.37
+hat, so wird er mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.36
 
 Art. 43
 
@@ -848,13 +836,13 @@ Nicht betriebssichere Schiffe
 
 1 Wer vorsätzlich die Betriebssicherheit eines Schiffes beeinträchtigt, so dass die
 
-Gefahr eines Unfalles entsteht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.38
-2 Handelt der Täter fahrlässig, so ist die Strafe Busse.39
+Gefahr eines Unfalles entsteht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.37
+2 Handelt der Täter fahrlässig, so ist die Strafe Busse.38
 3 Wer ein Schiff führt, von dem er weiss oder bei pflichtgemässer Aufmerksamkeit
 
 wissen kann, dass es den Vorschriften über die Betriebssicherheit nicht entspricht oder
 wer aus Sorglosigkeit den Gebrauch eines solchen Schiffes duldet, wird mit Busse
-bestraft.40
+bestraft.39
 Art. 44
 
 Entwendung zum Gebrauch
@@ -862,8 +850,13 @@ Entwendung zum Gebrauch
 1 Wer ein Schiff zum Gebrauch entwendet und wer ein solches Schiff führt oder darin
 
 mitfährt, obwohl er bei Antritt der Fahrt von der Entwendung Kenntnis hatte, wird mit
-Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.41
+Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.40
+2 Ist einer der Täter ein Angehöriger oder Familiengenosse des Halters oder des
 
+Eigentümers des Schiffes, so erfolgt die Bestrafung nur auf Antrag; die Strafe ist
+Busse.41
+
+33
 34
 35
 36
@@ -875,18 +868,20 @@ Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.41
 
 SR 742.101
 Eingefügt durch Ziff. II 20 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft seit
-1. Jan. 2010 (AS 2009 55975629; BBl 2005 2415, 2007 2681).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches (in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 
 13
@@ -895,14 +890,10 @@ Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG 
 
 Binnenschifffahrt
 
-2 Ist einer der Täter ein Angehöriger oder Familiengenosse des Halters oder des
-
-Eigentümers des Schiffes, so erfolgt die Bestrafung nur auf Antrag; die Strafe ist
-Busse.42
 3 Wer ein ihm anvertrautes Schiff zu Fahrten verwendet, zu denen er offensichtlich
 
-nicht ermächtigt ist, wird auf Antrag mit Busse bestraft.43
-4 Artikel 143 des Strafgesetzbuches44 wird in diesen Fällen nicht angewendet.
+nicht ermächtigt ist, wird auf Antrag mit Busse bestraft.42
+4 Artikel 143 des Strafgesetzbuches43 wird in diesen Fällen nicht angewendet.
 
 Art. 45
 
@@ -913,7 +904,7 @@ wer die mit dem Ausweis im Einzelfall verbundenen Beschränkungen oder Auflagen
 missachtet,
 wer ein Schiff einem Führer überlässt, von dem er weiss oder bei pflichtgemässer
 Aufmerksamkeit wissen kann, dass er den erforderlichen Ausweis nicht hat,
-wird mit Busse bestraft.45
+wird mit Busse bestraft.44
 Art. 46
 
 Führen eines Schiffes ohne Schiffsausweis, Kennzeichen
@@ -926,7 +917,7 @@ die mit dem Schiffsausweis verbundenen Beschränkungen oder Auflagen, namentlich
 missachtet,
 wer ein Schiff führt, obwohl er wusste oder bei pflichtgemässer Aufmerksamkeit
 wissen konnte, dass die vorgeschriebene Haftpflichtversicherung nicht besteht,
-wird mit Busse bestraft.46
+wird mit Busse bestraft.45
 Art. 47
 
 Signale und Zeichen
@@ -934,9 +925,14 @@ Signale und Zeichen
 Wer vorsätzlich ein Signal oder ein Zeichen für die Schifffahrt versetzt, beschädigt,
 entfernt oder verändert,
 wer ohne behördliche Ermächtigung ein Signal oder Zeichen anbringt,
-wird mit Busse bestraft.47
+wird mit Busse bestraft.46
+Art. 4847
 
-42
+Weitere Widerhandlungen
+
+Wer in anderer Weise diesem Gesetz, den Ausführungsbestimmungen des Bundes
+oder der Kantone oder den schifffahrtspolizeilichen oder verkehrswirtschaftlichen
+Bestimmungen internationaler Vereinbarungen zuwiderhandelt, ohne dass ein Ver42
 43
 44
 45
@@ -945,29 +941,23 @@ wird mit Busse bestraft.47
 
 14
 
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
 SR 311.0. Heute: Art. 141.
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+Fassung gemäss Ziff. II des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
+(AS 1986 1130; BBl 1984 II 1453).
 
 747.201
 
 Bundesgesetz
 
-Art. 4848
-
-Weitere Widerhandlungen
-
-Wer in anderer Weise diesem Gesetz, den Ausführungsbestimmungen des Bundes
-oder der Kantone oder den schifffahrtspolizeilichen oder verkehrswirtschaftlichen
-Bestimmungen internationaler Vereinbarungen zuwiderhandelt, ohne dass ein Vergehen oder eine Übertretung im Sinne der Artikel 40–47 dieses Gesetzes vorliegt,
+gehen oder eine Übertretung im Sinne der Artikel 40–47 dieses Gesetzes vorliegt,
 wird mit Busse bestraft.
 Art. 49
 
@@ -975,7 +965,7 @@ Unerlaubte Personenbeförderung
 
 1 Wer die Bestimmungen über die regelmässige gewerbsmässige Personenbeförde-
 
-rung mit Schiffen verletzt, wird mit Busse bestraft.49
+rung mit Schiffen verletzt, wird mit Busse bestraft.48
 2 Erfolgt die Verletzung fahrlässig, so ist die Strafe Busse bis 5000 Franken.
 
 2. Abschnitt: Strafbarkeit
@@ -1012,33 +1002,33 @@ Dringliche Dienstfahrten
 Der Führer eines Rettungs-, Feuerlösch-, Polizei- oder Zollbootes ist auf einer dringlichen Dienstfahrt wegen Missachtung der Verkehrsregeln nicht strafbar, wenn er die
 erforderlichen Warnsignale gibt und alle Sorgfalt beachtet, die nach den besonderen
 Verhältnissen erforderlich ist.
-
-48
-49
-
-Fassung gemäss Ziff. II des BG vom 4. Okt. 1985, in Kraft seit 15. Juli 1986
-(AS 1986 1130 1134; BBl 1984 II 1453).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-15
-
-747.201
 Art. 54
-
-Binnenschifffahrt
 
 Verhältnis zu andern Strafgesetzen
 
 1 Für Widerhandlungen nach den Artikeln 40–48 gelten die allgemeinen Bestim-
 
-mungen des Strafgesetzbuches50.
+mungen des Strafgesetzbuches49.
+
+48
+49
+
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+SR 311.0
+
+15
+
+747.201
+
+Binnenschifffahrt
+
 2 Für Widerhandlungen nach Artikel 49 gelten die allgemeinen Bestimmungen des
 
-Bundesgesetzes vom 22. März 197451 über das Verwaltungsstrafrecht.
+Bundesgesetzes vom 22. März 197450 über das Verwaltungsstrafrecht.
 3 Für Widerhandlungen gegen schifffahrtspolizeiliche Vorschriften auf der Rhein-
 
-strecke, die der revidierten Rheinschifffahrtsakte vom 17. Oktober 186852 untersteht,
+strecke, die der revidierten Rheinschifffahrtsakte vom 17. Oktober 186851 untersteht,
 können nur die darin vorgesehenen Strafen ausgesprochen werden.
 Art. 55
 
@@ -1049,24 +1039,25 @@ Strafverfolgung
 40–48.
 2 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion verfolgt und beurteilt im Verfahren nach dem Bundesgesetz über das Verwaltungsstrafrecht vom 22. März 197453 die Widerhandlungen nach Artikel 49. Es kann
+tion verfolgt und beurteilt im Verfahren nach dem Bundesgesetz über das Verwaltungsstrafrecht vom 22. März 197452 die Widerhandlungen nach Artikel 49. Es kann
 für bestimmte Widerhandlungen die Verfolgung, die Beurteilung und den Strafvollzug nachgeordneten Dienststellen übertragen.
 
-9. Kapitel:54 Zuständigkeiten
+9. Kapitel:53 Zuständigkeiten
 1. Abschnitt: Zuständigkeit der Bundesbehörden
 Art. 56
 
-…55
+…54
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen nach Anhören der Kantone
 
-und der interessierten Verbände.56
+und der interessierten Verbände.55
 2 Er kann die durch das internationale Recht bedingten Vorschriften für die Schifffahrt
 
 erlassen.
 3 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
-tion erlässt Bestimmungen über die Gebühren für Amtshandlungen der Bundesbehörden.57
+tion erlässt Bestimmungen über die Gebühren für Amtshandlungen der Bundesbehörden.56
+Art. 5757
 
 50
 51
@@ -1074,31 +1065,31 @@ tion erlässt Bestimmungen über die Gebühren für Amtshandlungen der Bundesbeh
 53
 54
 55
+
 56
 
 57
 
 16
 
-SR 311.0
 SR 313.0
 SR 0.747.224.101
 SR 313.0
 Ursprünglich: 8. Kapitel.
 Aufgehoben durch Ziff. II 20 des BG vom 20. März 2009 über die Bahnreform 2,
-mit Wirkung seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
+mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 Fassung gemäss Anh. Ziff. II 7 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845).
+(AS 2003 187; BBl 2001 3845).
 Eingefügt durch Anh. Ziff. II 7 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845).
+(AS 2003 187; BBl 2001 3845).
+Aufgehoben durch Ziff. II 20 des BG vom 20. März 2009 über die Bahnreform 2,
+mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
 747.201
 
 Bundesgesetz
-
-Art. 5758
 
 2. Abschnitt: Zuständigkeit kantonaler Behörden
 Art. 58
@@ -1144,17 +1135,6 @@ Abnahme eines Ausweises wie ein Entzug.
 
 nationalen Gewässern.
 
-58
-
-Aufgehoben durch Ziff. II 20 des BG vom 20. März 2009 über die Bahnreform 2,
-mit Wirkung seit 1. Jan. 2010 (AS 2009 5597 5629; BBl 2005 2415, 2007 2681).
-
-17
-
-747.201
-
-Binnenschifffahrt
-
 3. Abschnitt: Zusammenarbeit der Behörden
 Art. 60
 
@@ -1165,6 +1145,13 @@ Rechtshilfe und Meldungen
 liche Rechts- und Amtshilfe und erstatten der zuständigen Behörde alle erforderlichen
 Meldungen und Auskünfte. Die kantonalen Behörden melden der Zollverwaltung die
 bei ihnen immatrikulierten Schiffe ausländischer Herkunft.
+
+17
+
+747.201
+
+Binnenschifffahrt
+
 2 Die Polizei- und Strafbehörden melden den zuständigen Behörden die Widerhand-
 
 lungen, die eine Massnahme nach sich ziehen können.
@@ -1219,14 +1206,14 @@ durch die gewerbsmässige Schifffahrt müssen am selben Gewässer bei gleichen V
 
 Bundesgesetz
 
-10. Kapitel:59 Schlussbestimmungen
+10. Kapitel:58 Schlussbestimmungen
 Art. 63
 
 Aufhebung bisherigen Rechts
 
 Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere
-Artikel 66 Absatz 2 des Bundesgesetzes vom 28. September 192360 über das Schiffsregister.
-Art. 63a61
+Artikel 66 Absatz 2 des Bundesgesetzes vom 28. September 192359 über das Schiffsregister.
+Art. 63a60
 
 Übergangsbestimmungen zur Änderung vom 18. Juni 1999
 
@@ -1243,23 +1230,23 @@ Referendum und Inkrafttreten
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
 Datum des Inkrafttretens:
-4. Kap., Art. 56, 7. Kap., Art. 63: 1. April 197662
-alle übrigen Bestimmungen: 1. April 197963
+4. Kap., Art. 56, 7. Kap., Art. 63: 1. April 197661
+alle übrigen Bestimmungen: 1. April 197962
 
+58
 59
 60
-61
 
+61
 62
-63
 
 Ursprünglich: 9. Kapitel.
 SR 747.11. Abs. 2 hat heute eine neue Fassung.
 Eingefügt durch Ziff. I 12 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
+Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071;
 BBl 1998 2591).
-BRB vom 12. März 1976 [AS 1976 744]
-BRB vom 8. Nov. 1978 [AS 1979 336]
+BRB vom 12. März 1976
+BRB vom 8. Nov. 1978 (AS 1979 736).
 
 19
 
