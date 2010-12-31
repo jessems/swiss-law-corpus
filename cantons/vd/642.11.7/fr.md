@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11.7"
 title: "RÈGLEMENT relatif à la perception échelonnée des impôts des personnes physiques"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a1e80ee2-0161-4041-a6bf-208c456deb7b/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/89d2f7af-0c1f-4224-ae95-0387f685c906/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19872"
 format: "portal-html"
 ---
@@ -147,7 +147,7 @@ arrête
 
 ###### Art. 17 Solde en faveur du contribuable établi par le décompte final[^7] – a) Mise en compte
 
-<sup>1</sup> Le solde en capital et intérêts en faveur du contribuable établi par le décompte final est porté en diminution du prochain décompte final ou des tranches de l'année en cours et, si nécessaire, de l'année suivante.
+<sup>1</sup> Le solde en capital et intérêts en faveur du contribuable établi par le décompte final est porté en diminution de toute facture impayée échue, à défaut des tranches de l'année en cours. L'alinéa 3 s'applique pour le surplus.
 
 <sup>2</sup> Seul le solde en capital porte intérêt.
 
