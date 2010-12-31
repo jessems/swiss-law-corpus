@@ -1,49 +1,49 @@
 ---
 jurisdiction: "SO"
 number: "614.159.11"
-title: "Steuerverordnung Nr. 11 - Zahlungserleichterungen, Erlass und Abschreibungen"
+title: "Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/79522/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/79524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16031"
 format: "pdf"
 ---
 
 614.159.11
-Steuerverordnung Nr. 11
-
+Steuerverordnung Nr. 11:
 Zahlungserleichterungen, Erlass und
 Abschreibungen
-RRB vom 13. Mai 1986 (Stand 1. Januar 2008)
+Vom 13. Mai 1986 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2, 181, 182, 216 Absatz 2, 245 und 264 Absatz 2
 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember
-1
-1985 )
+19851)
 beschliesst:
 
-I. Zahlungserleichterungen
-§ 1.
+1. Zahlungserleichterungen
+§ 1
 1. Zuständigkeit
 1
 Zahlungserleichterungen gewährt die im Zeitpunkt der Einreichung eines
 Gesuches zuständige Bezugsbehörde.
 2
 Zahlungserleichterungen widerruft die im Zeitpunkt des Widerrufs zuständige Bezugsbehörde.
-§ 2.
+§ 2
 2. Gesuch
+1
 Das Gesuch um Zahlungserleichterung ist mündlich oder schriftlich zu
-stellen. Das Gesuch ist zu begründen, Beweismittel sind beizulegen oder
-zu bezeichnen.
-§ 3.
+stellen. Das Gesuch ist zu begründen, Beweismittel sind beizulegen oder zu
+bezeichnen.
+§ 3
 3. Zahlungserleichterungen
 1
-Zahlungserleichterungen bestehen in der Stundung des ganzen geschuldeten Betrages oder in der Bewilligung von Teilzahlungen. Direkte Steuern können in der Regel auf höchstens zwei Jahre gestundet werden.
+Zahlungserleichterungen bestehen in der Stundung des ganzen geschuldeten Betrages oder in der Bewilligung von Teilzahlungen. Direkte Steuern
+können in der Regel auf höchstens zwei Jahre gestundet werden.
 2
 Gestundete Beträge sind zu verzinsen; in Härtefällen kann auf Antrag
 von der Verzinsung abgesehen werden.
-§ 4.
+§ 4
 4. Sicherheitsleistung
 1
 Bei Stundung ist für gefährdete Beträge in der Regel Sicherheit zu leisten.
@@ -52,121 +52,99 @@ Als Sicherheiten gelten insbesondere marktgängige Wertschriften, Kapitallebensv
 3
 Werden als Sicherheiten Grundpfandverschreibungen zugunsten des
 Staates errichtet, so werden keine staatlichen Gebühren erhoben. Auslagen der Amtschreiberei sind zu ersetzen.
-________________
-1
 
-)
+1)
 
 BGS 614.11.
+
+GS 90, 438
 
 1
 
 614.159.11
-II. Erlass
-§ 5.
+2. Erlass
+§ 5
 1. Zuständigkeit
 1
-Erlass von rechtskräftigen direkten Staatssteuern, sowie Nebensteuern,
-1
-Zinsen und Bussen gewährt das Finanz-Departement. )
+Erlass von rechtskräftigen direkten Staatssteuern sowie Nebensteuern,
+Zinsen und Bussen gewährt das Finanzdepartement (§§ 7-14).*
 2
-2
-... )
-§ 6.
+Die Veranlagungsbehörden für natürliche Personen entscheiden mit Zustimmung der Einwohnergemeinde im Veranlagungsverfahren über den
+vollständigen Erlass der direkten Staatssteuer mit Verbindlichkeit für die
+Gemeindesteuern (§§ 14bis und 14ter).*
+§ 6
 2. Gesuch
+1
 Das Erlassgesuch ist schriftlich mit einem begründeten Antrag einzureichen. Beweismittel sind beizulegen oder zu bezeichnen.
-§ 7.
+§ 7
 3. Verfahren bei rechtskräftigen Steuern
+1
 Das Finanz-Departement kann die Veranlagungsbehörde und die Bezugsbehörde zur Stellungnahme einladen.
 2
 Gesuche um Erlass von Staatssteuern werden in der Regel dem Staatssteuerregisterführer der Wohnsitzgemeinde des Gesuchstellers zur Stellungnahme unterbreitet.
 3
 Während des Erlassverfahrens werden in der Regel keine neuen Bezugshandlungen vorgenommen.
-1
-
-§ 8.
+§ 8
 4. Gegenstand
 1
 Es können nur Beträge erlassen werden, die geschuldet oder unter dem
 Vorbehalt eines Erlassgesuches bezahlt worden sind. Davon ausgenommen
-3
-sind Gesuche um Erlass von Quellensteuern. )
+sind Gesuche um Erlass von Quellensteuern.*
 2
 Forderungen aus Verlustscheinen können unter den gleichen Voraussetzungen wie andere Steuerforderungen erlassen werden; es kann jedoch
 nur ein teilweiser Erlass gewährt werden.
-§ 9.
+§ 9
 5. Allgemeine Grundsätze
 1
 Für den Entscheid massgebend sind in erster Linie die Verhältnisse im
 Zeitpunkt der Beurteilung des Gesuches, daneben die Aussichten für die
-Zukunft. Überdies ist zu berücksichtigen, ob für den Steuerpflichtigen
-Einschränkungen in der Lebenshaltung zumutbar sind oder ob ihm im
-Zeitpunkt der Fälligkeit eine fristgerechte Zahlung möglich gewesen wäre.
+Zukunft. Überdies ist zu berücksichtigen, ob für den Steuerpflichtigen Einschränkungen in der Lebenshaltung zumutbar sind oder ob ihm im Zeitpunkt der Fälligkeit eine fristgerechte Zahlung möglich gewesen wäre.
 Verlustscheinschulden werden bei der Beurteilung der Vermögenslage
-4
-nicht berücksichtigt. )
+nicht berücksichtigt.*
 2
-Erlass wird nicht gewährt, wenn er in erheblichem Ausmass nicht dem
-Gesuchsteller, sondern seinen Gläubigern zugute käme.
+Erlass wird nicht gewährt, wenn er in erheblichem Ausmass nicht dem Gesuchsteller, sondern seinen Gläubigern zugute käme.
 3
 Rechtskräftige Veranlagungen können im Erlassverfahren nicht geändert
 werden.
 4
 Haften Dritte für Steuerschulden, kann Erlass nur ausgesprochen werden,
-wenn Erlassgründe sowohl für den Steuerpflichtigen als auch für den
-Haftenden vorliegen.
-
-________________
-1
-
-)
-)
-)
-4
-)
-2
-3
+wenn Erlassgründe sowohl für den Steuerpflichtigen als auch für den Haftenden vorliegen.
+5
+Beim Erlass von Nachsteuern und Bussen ist besondere Zurückhaltung geboten.*
 
 2
-
-§ 5 Abs. 1 Fassung vom 26. Oktober 1999.
-§ 5 Absatz 2 aufgehoben am 29. Oktober 2007.
-§ 8 Abs. 1 Satz 2 eingefügt am 26. Oktober 1999.
-§ 9 Abs. 1 Fassung vom 26. Oktober 1999.
 
 614.159.11
-5
-
-Beim Erlass von Nachsteuern und Bussen ist besondere Zurückhaltung
-1
-geboten .
-6
 Ein Erlass wird in der Regel nicht gewährt, wenn der Gesuchsteller seine
 Zahlungsunfähigkeit in der Absicht herbeigeführt hat, seine Gläubiger zu
 benachteiligen.
-2
+6
 
-§ 10. ) 6. Erlassgründe
+§ 10* 6. Erlassgründe
 1
-Der Steuerpflichtige ist in seiner Zahlungsfähigkeit dann stark beeinträchtigt oder es liegt dann eine grosse Härte vor, wenn der ganze geschuldete Betrag in einem Missverhältnis zur finanziellen Leistungsfähigkeit des Steuerpflichtigen steht.
+Der Steuerpflichtige ist in seiner Zahlungsfähigkeit dann stark beeinträchtigt oder es liegt dann eine grosse Härte vor, wenn der ganze geschuldete
+Betrag in einem Missverhältnis zur finanziellen Leistungsfähigkeit des
+Steuerpflichtigen steht.
 2
 Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkungen der Lebenshaltungskosten auf das betreibungsrechtliche Existenzminimum in absehbarer Zeit
 nicht vollumfänglich beglichen werden kann oder wenn die öffentliche
 Hand für die Lebenshaltungskosten der steuerpflichtigen Person aufkommen muss.
-§ 11. 7. Selbständigerwerbende und juristische Personen
+§ 11* 7. Selbständigerwerbende und juristische Personen
+1
 Selbständigerwerbenden und juristischen Personen kann Erlass gewährt
-werden, wenn durch erhebliche Geschäfts- und Kapitalverluste der Weiterbestand der Unternehmung sowie Arbeitsplätze gefährdet sind. Ein
-Erlass wird in der Regel nur dann gewährt, wenn auch die andern Gläubi3
-ger auf einen Teil ihrer Forderung verzichten. )
-§ 12. 8. Erlasszusicherung
+werden, wenn durch erhebliche Geschäfts- und Kapitalverluste der Weiterbestand der Unternehmung sowie Arbeitsplätze gefährdet sind. Ein Erlass
+wird in der Regel nur dann gewährt, wenn auch die andern Gläubiger auf
+einen Teil ihrer Forderung verzichten.
+§ 12
+8. Erlasszusicherung
+1
 Ein Erlass kann vom Finanz-Departement unter Bedingungen zugesichert
 werden.
 2
 Als Bedingungen kommen insbesondere die Sicherstellung eines Teils des
 geschuldeten Betrages und die teilweise Abzahlung in Betracht.
-1
-
-§ 13. 9. Entscheid
+§ 13
+9. Entscheid
 1
 Die Erlassbehörde entscheidet über das Gesuch. Anstelle eines Erlasses
 kann sie Zahlungserleichterungen gewähren.
@@ -175,67 +153,202 @@ Sofern Erlass gewährt wird, gelten die bis zum Entscheid aufgelaufenen
 Verzugszinsen auf der ganzen Forderung als erlassen.
 3
 Erfüllt die gesuchsstellende Person ihre Verfahrenspflichten trotz Mahnung nicht und erteilt sie insbesondere nicht umfassend Auskunft über
-ihre wirtschaftlichen Verhältnisse, so wird auf das Gesuch nicht eingetre4
-ten. )
-
-________________
+ihre wirtschaftlichen Verhältnisse, so wird auf das Gesuch nicht eingetreten.*
+4
+Auf Erlassgesuche, die nach Zustellung des Zahlungsbefehls (Art. 38 Absatz 2 SchKG)1) eingereicht werden, wird nicht eingetreten.*
+§ 14
+10. Wiedererwägung
 1
-
-)
-)
-)
-4
-)
-2
-3
-
-§ 9 Abs. 5 Fassung vom 26. Oktober 1999.
-§ 10 Fassung vom 26. Oktober 1999.
-§ 11 Fassung vom 26. Oktober 1999.
-§ 13 Abs. 3 Fassung vom 26. Oktober 1999.
-
-3
-
-614.159.11
-4
-
-Auf Erlassgesuche, die nach Zustellung des Zahlungsbefehls (Art. 38 Ab1
-2
-satz 2 SchKG) ) eingereicht werden, wird nicht eingetreten. )
-§ 14. 10. Wiedererwägung
 Ein Entscheid kann aus den in § 165 des Gesetzes genannten Gründen in
 Wiedererwägung gezogen werden.
 2
 Auf ein Gesuch um Wiedererwägung einer nach § 5 Absatz 1 dieser Verordnung ergangenen Verfügung ist auch einzutreten, wenn sich die Verhältnisse seit dem Entscheid wesentlich geändert haben.
-1
 
-III. Abschreibungen
-§ 15. 1. Voraussetzung
+1)
+
+SR 281.1.
+
+3
+
+614.159.11
+§ 14bis* 11. Verfahren beim Erlass im Veranlagungsverfahren
+1
+Das Gesuch um Erlass ist zusammen mit der vollständig ausgefüllten Steuererklärung und
+a)
+der letzten Verfügung der Ausgleichskasse über den Bezug von Ergänzungsleistungen inkl. Berechnungsblatt oder
+b)
+der Bestätigung der Sozialhilfebehörde über die Dauer und den Betrag der öffentlichen Unterstützung
+bei der Einwohnergemeinde am Wohnsitz einzureichen.
+2
+Die Einwohnergemeinde prüft, ob die Voraussetzungen für den vollständigen Erlass der Steuer erfüllt sind, und leitet die Steuererklärung mit ihrem Antrag an das Kantonale Steueramt weiter.
+3
+Die Zustimmung der Einwohnergemeinde zum Gesuch auf vollständigen
+Erlass gilt, wenn dieser gewährt worden ist und sich die Einkommens- und
+Vermögensverhältnisse gemäss der jährlich einzureichenden Steuererklärung nicht verändert haben, auch für die Folgejahre.
+4
+Die Steuer wird vollständig erlassen, indem die Veranlagungsbehörde das
+steuerbare Einkommen und Vermögen mit Null veranlagt und die Personalsteuer erlässt.
+§ 14ter* 12. Voraussetzungen für den Erlass im Veranlagungsverfahren
+1
+Verheirateten Personen, die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung beziehen, können die Steuern im Veranlagungsverfahren nur erlassen werden, wenn beide Ehegatten dauernd im
+Heim wohnen.
+2
+Ihnen wird die Steuer erlassen, wenn ihr Reinvermögen im massgebenden
+Steuerjahr weniger als 40'000 Franken beträgt, wenn sie verheiratet sind,
+und weniger als 25'000 Franken in den übrigen Fällen.
+3
+Personen, die durch die öffentliche Sozialhilfe finanzielle Unterstützung
+erhalten, werden die Steuern vollständig erlassen, wenn sie im massgebenden Steuerjahr während mindestens neun Monaten finanziell unterstützt
+worden sind und über kein Reinvermögen verfügen. Die Bevorschussung
+von Leistungen Dritter gemäss § 153 Absatz 2 Sozialgesetz 1) gilt nicht als
+dauernde finanzielle Unterstützung.
+4
+Bei Personen, die über Eigentum an Grundstücken verfügen oder daran
+nutzniessungsberechtigt sind, ist der Erlass im Veranlagungsverfahren in
+jedem Fall ausgeschlossen.
+
+3. Abschreibungen
+§ 15
+1. Voraussetzung
+1
 Steuer- und Bussenforderungen werden, wenn sie uneinbringlich sind,
 nach Weisung des Finanz-Departementes abgeschrieben.
-§ 16. 2. Kontrolle der Verlustscheine
+§ 16
+2. Kontrolle der Verlustscheine
+1
 Die Verwertbarkeit von Verlustscheinen ist regelmässig zu überprüfen.
 
-IV. Schlussbestimmung
-3
-
-§ 17. Inkrafttrete n
-Diese Verordnung tritt rückwirkend am 1. Januar 1986 in Kraft.
-
-________________
-1
-
-)
-)
-)
-
-2
-3
+1)
 
 4
 
-SR 281.1.
-§ 13 Abs. 4 Fassung vom 26. Oktober 1999.
-Inkrafttreten der Änderungen vom
-- 26. Oktober 1999 am 1. Januar 2000;
-- 29. Oktober 2007 am 1. Januar 2008.
+BGS 831.1.
+
+4. Schlussbestimmung
+
+614.159.11
+
+§ 17
+Inkrafttreten
+1
+Diese Verordnung tritt rückwirkend am 1. Januar 1986 in Kraft.
+
+5
+
+614.159.11
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.10.1999
+26.10.1999
+26.10.1999
+26.10.1999
+26.10.1999
+26.10.1999
+26.10.1999
+28.09.2010
+28.09.2010
+28.09.2010
+28.09.2010
+
+6
+
+Inkrafttreten
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Element
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 5
+§ 10
+§ 11
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 14bis
+§ 14ter
+
+Änderung
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+-
+
+614.159.11
+Änderungstabelle - Nach Artikel
+Element
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 5
+§ 10
+§ 11
+§ 13 Abs. 3
+§ 13 Abs. 4
+§ 14bis
+§ 14ter
+
+Beschluss
+28.09.2010
+28.09.2010
+26.10.1999
+26.10.1999
+26.10.1999
+26.10.1999
+26.10.1999
+26.10.1999
+26.10.1999
+28.09.2010
+28.09.2010
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2000
+01.01.2011
+01.01.2011
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+eingefügt
+eingefügt
+
+GS Fundstelle
+-
+
+7
