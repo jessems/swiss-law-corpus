@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498"
 title: "Loi fédérale du 24 mars 1995 sur l'égalité entre femmes et hommes (Loi sur l'égalité, LEg)"
 short: "LEg"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20070101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’égalité entre femmes et hommes
 151.1
 
 (Loi sur l’égalité, LEg)
-du 24 mars 1995 (Etat le 18 avril 2006)
+du 24 mars 1995 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 4, al. 2, 34ter, al. 1, let. a, 64 et 85, ch. 3, de la constitution1,
@@ -217,58 +217,16 @@ lieu et place de l’annulation du congé.
 5 Le présent article est applicable par analogie lorsque le congé a été donné à la suite
 
 d’une action judiciaire intentée par une organisation au sens de l’art. 7.
-Art. 11
-
-Procédure de conciliation
-
-1 Les cantons désignent des offices de conciliation. Ceux-ci ont pour tâche de con-
-
-seiller les parties et de les aider à trouver un accord.
-2 La procédure de conciliation est facultative. Les cantons peuvent toutefois faire de
-la procédure de conciliation une condition préalable à l’action judiciaire.
-3 Lorsque la loi fixe un délai pour agir en justice, les parties doivent saisir l’office de
-
-conciliation dans ce délai. Le cas échéant, elles doivent ouvrir action en justice dans
-les trois mois qui suivent la clôture de la procédure de conciliation.
-4 La procédure de conciliation est gratuite.
-5 La tâche de concilier les associations de travailleurs et les employeurs individuels
-
-peut être confiée, par convention collective, à des organes prévus par la convention
-en excluant le recours à des offices de conciliation publics.
-Art. 12
-
-Procédure civile
-
-1 Pour les litiges portant sur une discrimination à raison du sexe dans les rapports de
-
-travail, les cantons ne peuvent exclure ni le droit des parties de se faire représenter ni
-la procédure écrite.
-2 L’art. 343 du code des obligations8 est applicable indépendamment de la valeur
-litigieuse devant les tribunaux cantonaux.9
-
-7
-8
-9
-
-4
-
-RS 220
-RS 220
-Nouvelle teneur selon le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RS 173.110).
-
-Egalité entre femmes et hommes
+Art. 11 et 128
 
 Section 4
-
-151.1
 
 Voies de droit dans les rapports de travail de droit public
 
 Art. 13
 1 Dans les rapports de travail de droit public, les voies de droit sont régies par les
 
-dispositions générales sur la procédure fédérale. L’art. 58 du statut des fonctionnaires du 30 juin 192710 est applicable s’agissant des recours contre les décisions
+dispositions générales sur la procédure fédérale. L’art. 58 du statut des fonctionnaires du 30 juin 19279 est applicable s’agissant des recours contre les décisions
 portant sur les rapports de service du personnel fédéral.
 2 En cas de discrimination lors de la création de rapports de travail, l’art. 5, al. 2, est
 
@@ -277,12 +235,39 @@ personnes dont la candidature n’a pas été retenue peuvent faire valoir leur 
 indemnité.
 3 Le personnel de la Confédération peut, dans le délai de recours prévu à l’art. 50 de
 
-la loi du 20 décembre 1968 sur la procédure administrative11, s’adresser à une commission de conciliation. Cette dernière conseille les parties et tente de les amener à
-un accord.12
-4 ...13
+la loi du 20 décembre 1968 sur la procédure administrative10, s’adresser à une commission de conciliation. Cette dernière conseille les parties et tente de les amener à
+un accord.11
+4 ...12
+7
+8
+9
+
+10
+11
+12
+
+4
+
+RS 220
+Abrogés par le ch. II 1 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec
+effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
+2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1]. Voir actuellement
+les art. 35 et 36 de la loi du 24 mars 2000 sur le personnel de la Confédération
+(RS 172.220.1).
+RS 172.021
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er mars 2005
+(RO 2005 1023; FF 2003 7135).
+Abrogé par le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
+au 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+
+Egalité entre femmes et hommes
+
+151.1
+
 5 La procédure est gratuite, sauf en cas de témérité. Pour la procédure devant le
 
-Tribunal fédéral, les frais sont régis par la loi du 17 juin 2005 sur le Tribunal fédéral14.15
+Tribunal fédéral, les frais sont régis par la loi du 17 juin 2005 sur le Tribunal fédéral13.14
 
 Section 5
 
@@ -299,13 +284,6 @@ l’égalité entre femmes et hommes dans la vie professionnelle. Elle peut elle
 mettre sur pied de tels programmes.
 2 Les programmes peuvent porter notamment sur:
 
-10
-11
-12
-13
-14
-15
-
 a.
 
 la formation et le perfectionnement professionnels, en cours d’emploi ou
@@ -315,23 +293,6 @@ b.
 
 une meilleure représentation des deux sexes dans les différentes activités
 professionnelles, à toutes les fonctions et à tous les niveaux;
-
-RS 172.221.10. Cet article est abrogé. Voir actuellement les art. 35 et 36 de la loi du
-24 mars 2000 sur le personnel de la Confédération (RS 172.220.1).
-RS 172.021
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er mars 2005
-(RO 2005 1023 1024; FF 2003 7135).
-Abrogé par le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet
-au 1er janv. 2007 (RS 173.110).
-RS 173.110
-Phrase introduite par le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
-en vigueur depuis le 1er janv. 2007 (RS 173.110).
-
-5
-
-151.1
-
-Droits fondamentaux
 
 c.
 
@@ -370,9 +331,20 @@ Art. 16
 
 l’égalité entre les sexes dans tous les domaines et s’emploie à éliminer toute forme
 de discrimination directe ou indirecte.
-2 A cet effet, il assume notamment les tâches suivantes:
+13
+14
 
-6
+RS 173.110
+Phrase introduite par le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral,
+en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
+
+5
+
+151.1
+
+Droits fondamentaux
+
+2 A cet effet, il assume notamment les tâches suivantes:
 
 a.
 
@@ -400,8 +372,6 @@ f.
 traiter les demandes d’aides financières visées aux art. 14 et 15 et contrôler
 la mise en œuvre des programmes d’encouragement.
 
-Egalité entre femmes et hommes
-
 Section 7
 
 Dispositions finales
@@ -409,8 +379,6 @@ Dispositions finales
 Art. 17
 
 Disposition transitoire
-
-151.1
 
 L’exercice d’une prétention en paiement du salaire dû, en vertu de l’art. 5, al. 1,
 let. d, est régie par le nouveau droit, lorsque l’action de droit civil a été introduite
@@ -423,56 +391,30 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199616
+Date de l’entrée en vigueur: 1er juillet 199615
+
+15
+
+6
+
+ACF du 25 oct. 1995
+
+Egalité entre femmes et hommes
+
+151.1
+Annexe
+
+Modification de lois fédérales
+...16
 
 16
 
-ACF du 25 oct. 1995 (RO 1996 1504)
+Les modifications peuvent être consultées au RO 1996 1498.
 
 7
 
 151.1
 
-Droits fondamentaux
-
-Annexe
-
-Modification de lois fédérales
-1. Loi du 19 septembre 1978 sur l’organisation de l’administration17
-Art. 58, al. 1, let. C
-...
-
-2. Organisation judiciaire, du 16 décembre 194318
-Art. 100, al. 1, phrase introductive, et al. 2
-...
-
-3. Code des obligations19
-Art. 328, al. 1, deuxième phrase, et al. 2
-...
-
-17
-
-18
-
-19
-
 8
 
-[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581
-appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1, 1995 5050 annexe
-ch. 1, 1996 546 annexe ch. 1 1486. RO 1997 2022 art. 63]
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847
-annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe
-ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3
-1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1,
-2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
-annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131
-al. 1]
-RS 220. La modification mentionnée ci-dessous est inséré dans ledit code.
+Droits fondamentaux
