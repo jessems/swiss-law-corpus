@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento concernente l'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/101322/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101325/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
@@ -65,7 +65,7 @@ SAM, SAA, LA ,SMP, SPAI, SA, SMC, SPC, SSPSS, SMT, SOS:
 pratiche;
 4. 42 ore lezione capo laboratorio, capo ufficio tecnico.
 i) docenti delle scuole professionali superiori:
-SSST, SSIG, SSAT, SSFS, SSCI, SSMT:
+SSST, SSIG, SSAT, SSFS, SSCI, SSMT, SSSAA:
 1. 25 ore lezione in generale;
 2. 28 ore lezione docenti di materie speciali e di progettazioni;
 3. 32 ore lezione (+8 di preparazione in sede) docenti di lavoro e laboratorio;
@@ -73,7 +73,7 @@ SSST, SSIG, SSAT, SSFS, SSCI, SSMT:
 5. 42 ore lezione capo laboratorio;
 6. 42 ore docenti sistemisti con compiti che interessano più istituti. L’onere lavorativo di questi docenti
 [5]
-segue il calendario civile, in particolare le vacanze sono disciplinate dell’art. 41 Lord.
+segue il calendario civile, in particolare le vacanze sono disciplinate dall’art. 41 Lord.
 
 l)
 
@@ -120,58 +120,32 @@ insegnamento o per attività particolari, ai ﬁni del saldo orario e del salari
 riferito all’onere settimanale d’insegnamento a tempo pieno e deﬁnito dal rapporto di nomina o di
 [12]
 incarico:
-Genere di attività di Attività di regola
-non insegnamento o presente nei gradi
-attività particolari
-e negli ordini
+Genere di attività di non Attività di
+insegnamento o attività regola
+particolari
+presente nei
+gradi e negli
+ordini
 scolastici
 accompagnamento
-SM; SMS; Ssp; SP
+SM; SMS; Ssp;
 individuale
+SP
 altre attività:
-SM; SMS; Ssp; SP
+SM; SMS; Ssp;
 da specificare
+SP
 assistenza lavoro di
 SP
 diploma
-attività a favore di terzi SM; SMS; Ssp; SP
-attività corali e di
-SMS
-musica d’insieme
-attività parascolastiche SM
-
-Denominatore di riferimento
-(Nomina o incarico = fa stato il
-denominatore definito dal rapporto di
-nomina o di incarico)
-SM
-SMS
-Ssp
+attività a favore di terzi
+SM; SMS; Ssp;
 SP
-Nomina o Nomina o Nomina o Nomina o
-incarico
-incarico
-incarico
-incarico
-Nomina o Nomina o Nomina o Nomina o
-incarico
-incarico
-incarico
-incarico
-25
-Nomina o
-incarico
-
-Nomina o
-incarico
-24
-
-Nomina o
-incarico
-
-Nomina o
-incarico
-
+attività corali e di musica
+SMS
+d’insieme
+attività parascolastiche
+SM
 capo laboratorio
 
 SP
@@ -184,30 +158,19 @@ collaboratore/trice di
 direzione
 collaborazione uffici
 dipartimentali
-commissione o gruppi
-di lavoro interni alla
-sede
+commissione o gruppi di
+lavoro interni alla sede
 consulenza per
 l’alimentazione
 coordinamento stages
 
-SM; SMS; Ssp; SP
-
-25
-
-24
-
-SM; SMS; Ssp; SP
-
-Nomina o
-incarico
-Nomina o
-incarico
-
-Nomina o
-incarico
-Nomina o
-incarico
+SM; SMS; Ssp;
+SP
+SM; SMS; Ssp;
+SP
+SM; SMS; Ssp;
+SP
+SP
 
 direttore/trice
 
@@ -222,17 +185,14 @@ professionale ASP
 
 SM; SMS; Ssp
 
-SM; SMS; Ssp; SP
+Denominatore di riferimento (Nomina o
+incarico = fa stato il denominatore definito dal
+rapporto di nomina o di incarico)
+SM
 
-Nomina o
-incarico
+SMS
 
-Nomina o
-incarico
-Nomina o
-incarico
-Nomina o
-incarico
+Ssp
 
 SP
 
@@ -240,16 +200,53 @@ Nomina o
 incarico
 Nomina o
 incarico
-25
+
 Nomina o
 incarico
 Nomina o
 incarico
+
 Nomina o
 incarico
+Nomina o
+incarico
+
+Nomina o
+incarico
+Nomina o
+incarico
+40
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+24
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+
 25
 
-SP
+24
+
+Nomina o
+incarico
+Nomina o
+incarico
+
+Nomina o
+incarico
+Nomina o
+incarico
+
 Nomina o
 incarico
 25
@@ -266,45 +263,65 @@ incarico
 
 Nomina o
 incarico
-25
+Nomina o
+incarico
 Nomina o
 incarico
 
-Genere di attività di Attività di regola
-non insegnamento o presente nei gradi
-attività particolari
-e negli ordini
+SP
+
+Nomina o
+incarico
+Nomina o
+incarico
+25
+Nomina o
+incarico
+Nomina o
+incarico
+Nomina o
+incarico
+25
+Nomina o
+incarico
+25
+
+Nomina o
+incarico
+
+Genere di attività di non Attività di
+insegnamento o attività regola
+particolari
+presente nei
+gradi e negli
+ordini
 scolastici
 docente mediatore
-
 SP
+
+Denominatore di riferimento (Nomina o
+incarico = fa stato il denominatore definito dal
+rapporto di nomina o di incarico)
 
 esperto scuola media
 
 SM; SMS; SP
 
-Denominatore di riferimento
-(Nomina o incarico = fa stato il
-denominatore definito dal rapporto di
-nomina o di incarico)
-SM
-SMS
-Ssp
+24
+
+formazione a distanza
+
 SP
-25
-24
 
-24
-
-24
-
-formazione a distanza SP
 formazione e
-aggiornamento in
-proprio
+aggiornamento in proprio
+abilitazione
+
+SP
+
 gestione casi difficili
 
-SP
+SM; Ssp; SP
 
 Ispettorato
 
@@ -314,27 +331,35 @@ lavoro di maturità
 
 SMS; SP
 
+24
+
 monte ore
 
-SM; SMS; Ssp; SP
+Nomina o
+incarico
 
 ora di classe
 
+SM; SMS; Ssp; Nomina o
+SP
+incarico
+SM
+25
+
+progetto interdisciplinare
+
+SP
+
+responsabile audiovisivi
+
 SM
 
-progetto
-interdisciplinare
-responsabile
-audiovisivi
 responsabile di
-area/formazione/
-sezione
-responsabile
-laboratorio di
+area/formazione/sezione
+responsabile laboratorio di
 informatica
-responsabile
-laboratorio materie
-scientifiche
+responsabile laboratorio
+materie scientifiche
 responsabile rete
 informatica
 studio assistito
@@ -350,43 +375,46 @@ vigilanza didattica
 
 SP
 
-SM; Ssp
-
 SM
 
-Nomina o
-incarico
-Nomina o
-incarico
-Nomina o
-incarico
+SMS
 
-Nomina o
-incarico
-Nomina o
-incarico
+Ssp
+
+SP
 25
+
+24
 
 24
 Nomina o
 incarico
-25
-
 Nomina o
 incarico
-
-Nomina o
-incarico
-
-Nomina o
-incarico
-Nomina o
-incarico
-
 25
 
 SP
+Nomina o
+incarico
 
+Nomina o
+incarico
+
+Nomina o
+incarico
+Nomina o
+incarico
+25
+
+Nomina o
+incarico
+
+Nomina o
+incarico
+Nomina o
+incarico
+
+25
 25
 
 SM; SP
@@ -400,7 +428,6 @@ SM; SMS; SP
 SMS; SP
 
 25
-
 24
 
 25
@@ -442,18 +469,17 @@ Pubblicato nel BU 1997, 435.
 [5]
 [6]
 [7]
+[8]
 
 Art. modificato dal R 15.6.2004; in vigore dal 1.9.2004 - BU 2004, 262.
 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
 Cifra modificata dal R 21.8.2007; in vigore dal 1.9.2007 - BU 2007, 589.
 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
-Lett. modificata dal R 23.6.2009; in vigore dal 1.9.2009 - BU 2009, 286.
+Lett. modificata dal R 18.1.2011; in vigore dal 1.1.2011 - BU 2011, 44; precedente modifica: BU 2009, 286.
 Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 378.
 Lett. abrogata dal R 23.6.2009; in vigore dal 1.9.2009 - BU 2009, 286.
-
-[8]
-
 Cpv. modifcato dal R 27.6.2006; in vigore dal 30.6.2006 - BU 2006, 199; precedenti modiﬁche: BU 1998, 444;
+
 BU 2003, 425.
 [9]
 Cpv. modificato dal R 17.8.2010; in vigore dal 30.8.2010 - BU 2010, 306; precedente modifica: BU 2006, 199.
@@ -463,4 +489,4 @@ Art. modiﬁcato dal R 15.6.2004; in vigore dal 1.9.2004 - BU 2004, 262; introdo
 [11]
 Art. introdotto dal R 5.9.2006; in vigore dal 1.9.2006 - BU 2006, 323.
 [12]
-Cpv. e tabella modificati dal R 21.8.2007; in vigore dal 1.9.2007 - BU 2007, 589.
+Cpv. modificato dal R 18.1.2011; in vigore dal 1.1.2011 - BU 2011, 44; precedente modifica: BU 2007, 589.
