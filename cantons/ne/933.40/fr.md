@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.40"
 title: "Loi sur le cinéma"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56439/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10622"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ janvier
 2003
 
 Loi
-sur le cinéma
+sur le cinéma (LCiné)1)
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 18 septembre 2002,
@@ -90,12 +90,16 @@ projection d'un ensemble de films.
 Art. 5 Ont un lien direct avec le canton, notamment:
 – les films dont le producteur, le réalisateur ou un partenaire important, est
 domicilié dans le canton ou d'origine neuchâteloise;
-– les films dont l'action se passe principalement dans le canton;
-FO 2003 No 11
+1)
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+o
+FO 2003 N 11
 
 1
 
 933.40
+– les films dont l'action se passe principalement dans le canton;
 – les films qui retracent un événement de l'histoire du canton;
 – les films qui illustrent l'œuvre d'un Neuchâtelois ou qui en retracent la
 biographie.
@@ -171,24 +175,27 @@ l'exécution de la loi, ont libre accès aux salles de cinéma.
 933.40
 CHAPITRE 4
 Dispositions pénales et finales
-Recours
-administratif
+Procédure – voies
+de droit
 
-Art. 14 1Les décisions prises en vertu de l'article 8 de la présente loi peuvent
-faire l'objet d'un recours au Tribunal administratif.
+Art. 142) 1La procédure et les voies de droit sont régies par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19793).
 2
 
-La loi sur la procédure et la juridiction administratives est applicable.
+Les décisions prises en vertu de l'article 8 peuvent faire l'objet d'un recours au
+Tribunal cantonal.
+Contraventions
 
-Pénalités
+Art. 154) 1Celui qui, intentionnellement ou par négligence, aura contrevenu à
+la présente loi ou à ses dispositions d'exécution, sera puni de l'amende jusqu'à
+40.000 francs.
+2
 
-Art. 151) Toute infraction aux dispositions de la présente loi portant
-notamment sur l'admission des mineurs et la surveillance des salles est punie
-de l'amende.
+La tentative et la complicité sont punissables.
 
 Abrogation
 
-Art. 16 La loi sur le cinéma, du 7 juin 19662), est abrogée.
+Art. 16 La loi sur le cinéma, du 7 juin 19665), est abrogée.
 
 Référendum
 
@@ -207,10 +214,15 @@ Loi promulguée par le Conseil d'Etat le 24 mars 2003.
 L'entrée en vigueur est fixée pour les chapitres 1, 3 et 4 avec effet au 1er mars
 2003, et pour le chapitre 2 avec effet au 1er janvier 2004.
 
-1)
 2)
+3)
+4)
+5)
 
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+RSN 152.130
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45)
 RLN III 734
 
 3
