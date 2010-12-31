@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.111"
 title: "Verordnung über den Vollzug der eidgenössischen Tierschutzgesetzgebung"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.111/versions/595/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.111/versions/1003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1004"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Vollzug der eidgenössischen Tierschutzgesetzgebung
 
-Vom 07.06.1982 (Stand 01.01.2009)
+Vom 07.06.1982 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -274,9 +274,9 @@ beschliesst:
 
 ###### § 24 Zutritt der Vollzugsorgane
 
-<sup>1</sup> Die Vollzugsorgane haben den erforderlichen Zutritt zu den Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren (Art. 34 TSchG).
+<sup>1</sup> Die Vollzugsorgane haben den erforderlichen Zutritt zu den Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren (Art. 39 TSchG). \*
 
-<sup>2</sup> Wird der Zutritt nicht gewährt, so finden die Bestimmungen der Strafprozessordnung (§§ 89 f. StPO)[^7] über die Hausdurchsuchung Anwendung.
+<sup>2</sup> Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen Strafprozessordnung[^7] über die Hausdurchsuchung Anwendung. \*
 
 # 10. Übergangs- und Schlussbestimmungen
 
@@ -387,6 +387,8 @@ Bd. 10 S. 703
 | 05.07.2006 | 01.07.2006 | § 24a | eingefügt | 2006 S. 47 |
 | 21.05.2008 | 01.01.2009 | § 23 Abs. 1 | geändert | 2008 S. 462 |
 | 21.05.2008 | 01.01.2009 | § 23 Abs. 2 | aufgehoben | 2008 S. 462 |
+| 23.06.2010 | 01.01.2011 | § 24 Abs. 1 | geändert | 2010/5-12 |
+| 23.06.2010 | 01.01.2011 | § 24 Abs. 2 | geändert | 2010/5-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -458,6 +460,8 @@ Bd. 10 S. 703
 | § 22 Abs. 3, lit. c) | 26.02.2003 | 27.04.2003 | aufgehoben | 2003 S. 98 |
 | § 23 Abs. 1 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 462 |
 | § 23 Abs. 2 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 462 |
+| § 24 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 24 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 24a | 05.07.2006 | 01.07.2006 | eingefügt | 2006 S. 47 |
 | § 25 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 758 |
 
@@ -467,5 +471,5 @@ Bd. 10 S. 703
 [^4]: AS 1981 572; aufgehoben (AS 2008 2985)
 [^5]: AS 1981 572; aufgehoben (AS 2008 2985)
 [^6]: SR 916.401
-[^7]: SAR 251.100
+[^7]: SR 312.0
 [^8]: SAR 393.311
