@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V F/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/35498/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/35500/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7129"
 format: "pdf"
 ---
@@ -133,7 +133,7 @@ Einsatz
 1
 Sämtliche Einsätze der Zivilschutzorganisation unterstehen dem kantonalen Zivilschutzkommando.
 
-1. 7. 2004 – 29
+1. 7. 2010 – 35
 
 3
 
@@ -151,10 +151,8 @@ IV. Schutzbauten, Ersatzbeiträge
 Art. 14
 Schutzräume
 1 Die zuständige kantonale Verwaltungsbehörde vollzieht die Gesetzgebung
-
 über die Erstellung, die Ausrüstung und den Unterhalt von Schutzräumen.
-2
-Zur Gewährleistung eines ausgewogenen Schutzplatzangebotes steuert
+2 Zur Gewährleistung eines ausgewogenen Schutzplatzangebotes steuert
 das zuständige Departement nach den Vorgaben des Bundes den Schutzraumbau. Es legt fest, in welchen Gebieten Schutzräume zu erstellen oder
 Ersatzbeiträge zu leisten sind.
 3
@@ -162,23 +160,25 @@ Der Regierungsrat legt die Höhe der Ersatzbeiträge fest. Er bestimmt über
 deren Verwendung zu Gunsten kantonaler Zivilschutzmassnahmen, soweit
 sie nicht für die Finanzierung öffentlicher Schutzräume benötigt werden
 (Art. 16).
-Art. 15
-Baubewilligungsverfahren
+
+Art. 15*
+Verfahren
 Die zuständige kantonale Verwaltungsbehörde verfügt gestützt auf Artikel 48
-BZG vor der Erteilung der Baubewilligung über die Pflicht der Hauseigentümerinnen und Hauseigentümer zur Erstellung von Schutzräumen oder die
-Leistung von Ersatzbeiträgen.
+BZG in Koordination mit dem Baubewilligungsverfahren über die Pflicht
+der Hauseigentümerinnen und Hauseigentümer zur Erstellung von Schutzräumen oder die Leistung von Ersatzbeiträgen.
 Art. 16
 Bau öffentlicher Schutzräume
-1 Der Bau erforderlicher öffentlicher Schutzräume ist Sache der Gemeinden.
-2
+1
+
+Der Bau erforderlicher öffentlicher Schutzräume ist Sache der Gemeinden.
 Die Ersatzbeiträge gemäss Artikel 14 dienen in erster Linie der Finanzierung öffentlicher Schutzräume.
+2
 
 Art. 17
 Kommunale Schutzanlagen
-1 Die Schutzanlagen stehen im Eigentum der Gemeinden. Diese sind zustän-
-
-dig für den Vollzug der Gesetzgebung über die Erstellung, die Ausrüstung,
+1 Die Schutzanlagen stehen im Eigentum der Gemeinden. Diese sind zuständig für den Vollzug der Gesetzgebung über die Erstellung, die Ausrüstung,
 den Unterhalt und die Erneuerung von Kommandoposten, Bereitstellungsanlagen und geschützten Sanitätsstellen.
+
 4
 
 Kantonales Zivilschutzgesetz
@@ -222,7 +222,7 @@ Hauseigentümerinnen und Hauseigentümer
 Die Hauseigentümerinnen und Haueigentümer tragen die Kosten für den
 Bau von Schutzräumen, die sich aus der Baupflicht gemäss Artikel 46 BZG
 ergeben oder leisten Ersatzbeiträge. An die Erstellung, Erneuerung und Ausrüstung von Pflichtschutzbauten und an die Schutzbauten für Gemeindeführungsstäbe werden keine Beiträge ausgerichtet.
-7. 5. 2006 – 30/31
+1. 7. 2010 – 35
 
 5
 
@@ -231,30 +231,26 @@ V F/1
 Kantonales Zivilschutzgesetz
 
 VI. Rechtsschutz und Strafbestimmungen
-Art. 22
+Art. 22*
 Rechtsschutz
 1
-Gegen Verfügungen der Fachstelle für Zivilschutz und anderer kantonaler
-Verwaltungsbehörden kann binnen 30 Tagen Beschwerde beim zuständigen
-Departement erhoben werden.
-2 Gegen Verfügungen des zuständigen Departementes können binnen 30
-Tagen Beschwerden beim Regierungsrat erhoben werden.
-3
-Beschwerdeentscheide des zuständigen Departementes sowie Verfügungen und Beschwerdeentscheide des Regierungsrates unterliegen nach
-Massgabe des Verwaltungsrechtspflegegesetzes1) der Beschwerde an das
-Verwaltungsgericht.
+Der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und
+seine Ausführungsbestimmungen richtet sich unter Vorbehalt des nachfolgenden Absatzes nach dem Verwaltungsrechtspflegegesetz1).
+2
+Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in
+koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz 2).
 
 Art. 23
 Vermögensrechtliche Ansprüche
 Die Zuständigkeit für die Beurteilung von Ansprüchen bei entstandenen
 Schäden, die während kantonaler oder kommunaler Schutzdienstleistungen
-entstanden sind, richtet sich nach dem Staatshaftungsgesetz2).
+entstanden sind, richtet sich nach dem Staatshaftungsgesetz3).
 Art. 24
 Strafbestimmungen
-1
-Die Strafverfolgung von Widerhandlungen gegen Vorschriften des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz richtet sich
+1 Die Strafverfolgung von Widerhandlungen gegen Vorschriften des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz richtet sich
 nach den Artikeln 68 und 69 BZG.
-2 In leichten Fällen oder bei Fahrlässigkeit kann auf die Einleitung eines
+2
+In leichten Fällen oder bei Fahrlässigkeit kann auf die Einleitung eines
 Strafverfahrens verzichtet werden; die Fachstelle für Zivilschutz kann die
 betreffende Person verwarnen.
 
@@ -267,13 +263,17 @@ wurden.
 2 In Gemeinden, bei denen der Schutzplatzbedarf gedeckt ist, können die
 verbleibenden Ersatzbeiträge gemäss den Weisungen des zuständigen
 Departements für weitere Zivilschutzmassnahmen verwendet werden.
+
 1)
 
 GS III G/1
 
-2) GS II F/2
+2) GS VII B/1/1
+3)
 
 6
+
+GS II F/2
 
 Kantonales Zivilschutzgesetz
 
@@ -299,7 +299,11 @@ vom 5. Mai 1996 zur Zivilschutzgesetzgebung des Bundes.
 Art. 29
 Inkrafttreten
 Dieses Gesetz tritt auf den 1. Januar 2005 in Kraft.
+Änderung des Gesetzes:
+LG 2. Mai 2010
+(SBE 11. Bd. Heft 5 S. 379)
+Art. 15, 22 in Kraft ab 1. Januar 2011 (Raumentwicklungs- und Baugesetz)
 
-1. 7. 2004 – 29
+1. 7. 2010 – 35
 
 7
