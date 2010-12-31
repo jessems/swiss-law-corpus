@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.700"
 title: "Verordnung betreffend Entschädigung der nebenamtlichen Mitglieder des Jugendrates"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/19507/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/19513/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4521"
 format: "pdf"
 ---
@@ -13,56 +13,39 @@ format: "pdf"
 
 Jugendrat: V betreffend Entschädigung
 
-Verordnung betreffend Entschädigung
-der nebenamtlichen Mitglieder des Jugendrates
-Vom 9. Februar 1982
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 8 des Gesetzes über die Vormundschaftsbehörde und den behördlichen Jugendschutz vom 13. April 19441), beschliesst:
-Die Entschädigungen der nebenamtlichen Mitglieder des Jugendrates werden wie folgt festgesetzt:2)
-a) ordentliche Mitglieder
-(Jugendrichter):
-Jahresentschädigung . . . . . . . . . . . . . .
-Sitzungsgeld pro halbtägige Sitzung . .
-b) Suppleanten:
-Sitzungsgeld pro halbtägige Sitzung . .
-Vergütung für Aktenstudium pro Sitzung . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-unselbständig
+Verordnung betreffend Entschädigung der nebenamtlichen
+Mitglieder des Jugendrates
+Vom 9. Februar 1982 (Stand 1. 1. 2011)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf § 8 des Gesetzes über die Vormundschaftsbehörde und
+den behördlichen Jugendschutz vom 13. April 1944 1 ),
+beschliesst:
+Die Entschädigungen der nebenamtlichen Mitglieder des Jugendrates
+werden einheitlich für ordentliche Mitglieder und Suppleantinnen
+und Suppleanten wie folgt festgesetzt: 2 )
+unselbständig selbständig
 erwerbend
-
-selbständig
 erwerbend
+a) Sitzungsgeld pro halbtägige
+Sitzung
 
-Fr. 3300.–
-Fr. 130.–
+CHF 210
 
-Fr. 4200.–
-Fr. 170.–
+CHF 260
 
-Fr.
+b) Vergütung für Aktenstudium
+pro halbtägige Sitzung
 
-130.–
+CHF 210
 
-Fr.
+CHF 260
 
-170.–
-
-Fr.
-
-170.–
-
-Fr.
-
-220.–
-
-Diese Verordnung ist zu publizieren; sie ersetzt die Verordnung betreffend Entschädigung der nebenamtlichen Mitglieder des Jugendrates vom 6. Februar 1973 und wird rückwirkend auf den 1. Januar 1982
-wirksam.
+Diese Verordnung ist zu publizieren; sie ersetzt die Verordnung betreffend Entschädigung der nebenamtlichen Mitglieder des Jugendrates vom 6. Februar 1973 und wird rückwirkend auf den 1. Januar
+1982 wirksam.
 
 1)
+
+Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Kindes- und Erwachsenenschutzgesetz vom 12. 9. 2012 (SG 212.400).
 2)
-
-SG 212.400.
-Neufestsetzung der Entschädigungen durch RRB vom 26. 6. 2001 (wirksam seit
-1. 7. 2001).
-
+Text in der Fassung des RRB vom 21. 12. 2010 (wirksam seit 1. 1. 2011).
 1
-1. 10. 2001 59
