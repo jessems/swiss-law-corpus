@@ -3,143 +3,130 @@ jurisdiction: "SH"
 number: "320.511"
 title: "Verordnung des Obergerichts über die Zulassung und Stellung von Gerichtsberichterstattern"
 lang: "de"
-version: "1988-09-01"
-source: "https://www.lexfind.ch/tolv/72455/de"
+version: "2011-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/320.511/versions/1436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14337"
-format: "pdf"
+format: "lexwork"
 ---
 
 320.511
 
-Verordnung des Obergerichts
-über die Zulassung und Stellung
-von Gerichtsberichterstattern
-vom 26. August 1988
+Verordnung des Obergerichts über die Zulassung und Stellung von Gerichtsberichterstattern
+
+Vom 26.08.1988 (Stand 01.01.2011)
 
 Das Obergericht des Kantons Schaffhausen,
-gestützt auf Art. 81 Abs. 1 der Kantonsverfassung 1) sowie Art. 74 der
-Strafprozessordnung vom 15. Dezember 1986 2),
-verordnet:
-§ 1
-Auf Gesuch von Medienunternehmen oder von freien Journalisten mit Voraussetzungen
-Bedeutung
-ernstem Interesse für die Gerichtsberichterstattung werden vertrauens- und
-der Zulassung
-würdige Personen bei den Schaffhauser Gerichten als Gerichtsberichterstatter besonders zugelassen.
-2
-Sie erlangen damit über die Rechte hinaus, die sich aus der Öffentlichkeit der Gerichtssitzungen ergeben, die in den nachfolgenden Bestimmungen umschriebenen Vergünstigungen.
-1
 
-§ 2
-Zuständig für die Zulassung ist das Obergericht.
+gestützt auf Art. 67 des Justizgesetzes[^1], \*
 
-Zuständigkeit
+beschliesst:
 
-§ 3
-Die Gerichtsberichterstatter haben sich bei den Vorsitzenden der Gerichte Anmeldung
-und Gerichtsabteilungen, über deren Verhandlung sie berichten wollen,
-vor Aufnahme ihrer Tätigkeit persönlich anzumelden.
-§ 4
-Den zugelassenen Berichterstattern sind die Termine der für die Presse Mitteilung von
-zugänglichen Gerichtssitzungen in Straf- und Verwaltungssachen mit Gerichtsterminen
-Parteibezeichnungen rechtzeitig bekanntzugeben.
-Amtsblatt 1988, S. 929; Rechtsbuch 1964, Nr. 373a.
-Schaffhauser Rechtsbuch 1997
+###### § 1 Voraussetzungen und Bedeutung der Zulassung
 
-1
+<sup>1</sup> Auf Gesuch von Medienunternehmen oder von freien Journalisten mit ernstem Interesse für die Gerichtsberichterstattung werden vertrauenswürdige Personen bei den Schaffhauser Gerichten als Gerichtsberichterstatter besonders zugelassen.
 
-320.511
+<sup>2</sup> Sie erlangen damit über die Rechte hinaus, die sich aus der Öffentlichkeit der Gerichtssitzungen ergeben, die in den nachfolgenden Bestimmungen umschriebenen Vergünstigungen.
 
-Einsicht in
-Anklageschriften
-und Entscheide
+###### § 2 Zuständigkeit
 
-Teilnahme an
-geschlossenen
-Verhandlungen
+<sup>1</sup> Zuständig für die Zulassung ist das Obergericht.
 
-Pressemitteilungen
+<sup>2</sup> In dringenden Fällen oder im Hinblick auf ein einzelnes Verfahren kann über die einstweilige oder vorübergehende Zulassung das Präsidium des Obergerichts oder die zuständige Verfahrensleitung entscheiden. \*
 
-Berichterstattung
+###### § 3 Anmeldung
 
-2
+<sup>1</sup> Die Gerichtsberichterstatter haben sich bei den Vorsitzenden der Gerichte und Gerichtsabteilungen, über deren Verhandlung sie berichten wollen, vor Aufnahme ihrer Tätigkeit persönlich anzumelden.
 
-Zulassung und Stellung von Gerichtsberichterstattern
-§ 5
-1
-In Straf- und Verwaltungssachen, an deren Verhandlung oder Beratung
-die Gerichtsberichterstatter teilnehmen können, ist ihnen ab letztem Arbeitstag vor dem Verhandlungsbeginn Einsicht in die Anklageschrift oder
-den angefochtenen Entscheid zu geben.
-2
-Soweit ein Informationsbedürfnis der Allgemeinheit besteht, das die Geheimhaltungsinteressen der Betroffenen überwiegt, ist den Gerichtsberichterstattern auch in den nicht öffentlich verhandelten Straf- und Verwaltungssachen auf Antrag Einsicht in ergangene Entscheide zu gewähren.
-3
-Anstelle der Einsicht in diese Aktenstücke können den Gerichtsberichterstattern Kopien abgegeben werden.
-4
-Für umfangreiche Kopien ist eine angemessene Gebühr zu entrichten.
-§ 6
-1
-Wird die Öffentlichkeit durch richterliche Anordnung von der Verhandlung ausgeschlossen, so kann den zugelassenen Gerichtsberichterstattern
-der Zutritt gewährt werden, sofern keine überwiegenden Geheimhaltungsinteressen Dritter oder des Staats entgegenstehen.
-2
-Die zugelassenen Berichterstatter sind in diesen Fällen durch den Vorsitzenden zu besonderer Zurückhaltung in der Berichterstattung zu ermahnen.
-§ 7
-In Fällen von erheblichem Interesse der Öffentlichkeit kann das Gericht
-die zugelassenen Gerichtsberichterstatter durch kurze Pressemitteilungen
-orientieren.
-§ 8
-1
-Über die Vorgänge an den Gerichten ist wahrheitsgemäss, ausgewogen
-und sachgerecht zu berichten.
-2
-Aus den Akten erhaltene Kenntnisse dürfen erst nach Beginn der Gerichtsverhandlung zur Berichterstattung verwendet werden; vorbehalten
-bleiben allfällige im Einzelfall anzuordnende Sperrfristen.
-3
-Die Namen von Privatpersonen oder andere individualisierende Kennzeichnungen dürfen nur verwendet werden, soweit die betreffenden Personen im Zusammenhang mit dem zu beurteilenden Sachverhalt schon öffentlich bekannt geworden sind oder eine Zustimmung der betroffenen
-Personen vorliegt.
+###### § 4 \* Mitteilung von Gerichtsterminen
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Den zugelassenen Berichterstattern sind die Termine der für die Medien zugänglichen Gerichtssitzungen mit Parteibezeichnungen rechtzeitig bekanntzugeben.
 
-Zulassung und Stellung von Gerichtsberichterstattern
+###### § 5 Akteneinsicht \*
 
-320.511
+<sup>1</sup> In den Verfahren, an deren Verhandlung oder Beratung die Gerichtsberichterstatter teilnehmen können, ist ihnen ab letztem Arbeitstag vor dem Verhandlungsbeginn Einsicht in die Anklageschrift oder den angefochtenen Entscheid zu gewähren. In komplexen Verfahren kann ihnen die zuständige Verfahrensleitung die Einsicht schon früher gewähren. \*
 
-§ 9
-Auf Grund der Zulassung als Gerichtsberichterstatter erhaltene Dokumen- Dokumente
-te wie Traktandenlisten, Anklageschriften, Entscheide und dergleichen
-dürfen nicht an Unbefugte weitergegeben werden.
-§ 10
-1
-Werden die Pflichten gemäss §§ 8 und 9 von einem Berichterstatter oder Folgen bei
-einem Medienunternehmen schwer oder wiederholt verletzt, kann das O- Pflichtverletzungen
-bergericht nach Anhörung des Betroffenen die Zulassung entziehen und
-den schuldigen Teil bis auf ein Jahr, im Wiederholungsfall bis auf drei
-Jahre von der Zulassung ausschliessen.
-2
-In leichten Fällen kann das in der Sache zuständige Gericht eine Verwarnung oder eine Ordnungsbusse aussprechen (Art. 68 StPO 2); Art. 136
-Abs. 2 ZPO 3)).
-3
-Die Strafverfolgung wegen unberechtigter Veröffentlichung nach Art.
-293 StGB 4) bleibt vorbehalten.
-§ 11
-Inkrafttreten
-Diese Verordnung tritt am 1. September 1988 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
-1
+<sup>2</sup> Soweit ein Informationsbedürfnis der Allgemeinheit besteht, das die Geheimhaltungsinteressen der Betroffenen überwiegt, ist den Gerichtsberichterstattern auch in weiteren Verfahren Einsicht in ergangene Entscheide zu gewähren. \*
 
-Fussnoten:
-1)
-2)
-3)
-4)
-5)
+<sup>2<sup>bis</sup></sup> Das Gerichtspräsidium oder die zuständige Verfahrensleitung kann den Gerichtsberichterstattern zum besseren Verständnis Einsicht in weitere Akten wie Rechtsschriften gewähren, soweit dadurch keine Rechte oder überwiegenden Interessen der Parteien oder Dritter verletzt werden. \*
 
-101.000.
-320.100.
-273.100.
-311.0.
-Amtsblatt 1988, S. 929.
+<sup>3</sup> Anstelle der Einsicht in diese Aktenstücke können den Gerichtsberichterstattern Kopien abgegeben werden.
 
-Schaffhauser Rechtsbuch 1997
+<sup>4</sup> Für umfangreiche Kopien ist eine angemessene Gebühr zu entrichten.
 
-3
+###### § 6 Teilnahme an geschlossenen Verhandlungen
+
+<sup>1</sup> Wird die Öffentlichkeit durch richterliche Anordnung von der Verhandlung ausgeschlossen, so kann den zugelassenen Gerichtsberichterstattern der Zutritt gewährt werden, sofern keine überwiegenden Geheimhaltungsinteressen Dritter oder des Staats entgegenstehen.
+
+<sup>2</sup> Die zugelassenen Berichterstatter sind in diesen Fällen durch den Vorsitzenden zu besonderer Zurückhaltung in der Berichterstattung zu ermahnen.
+
+###### § 7 \* Medienmitteilungen
+
+<sup>1</sup> In Fällen von erheblichem Interesse der Öffentlichkeit können die Justiz- und Strafverfolgungsbehörden die zugelassenen Gerichtsberichterstatter durch kurze Medienmitteilungen orientieren.
+
+###### § 8 Berichterstattung
+
+<sup>1</sup> Über die Vorgänge bei den Justiz- und Strafverfolgungsbehörden ist wahrheitsgemäss, ausgewogen und sachgerecht zu berichten. \*
+
+<sup>2</sup> Aus den Akten erhaltene Kenntnisse dürfen erst nach Beginn der Gerichtsverhandlung zur Berichterstattung verwendet werden; vorbehalten bleiben allfällige im Einzelfall anzuordnende Sperrfristen.
+
+<sup>3</sup> Die Namen von Privatpersonen oder andere individualisierende Kennzeichnungen dürfen nur verwendet werden, soweit die betreffenden Personen im Zusammenhang mit dem zu beurteilenden Sachverhalt schon öffentlich bekannt geworden sind oder eine Zustimmung der betroffenen Personen vorliegt.
+
+###### § 9 Dokumente
+
+<sup>1</sup> Auf Grund der Zulassung als Gerichtsberichterstatter erhaltene Dokumente wie Traktandenlisten, Anklageschriften, Entscheide und dergleichen dürfen nicht an Unbefugte weitergegeben werden.
+
+###### § 10 Folgen bei Pflichtverletzungen
+
+<sup>1</sup> Werden die Pflichten gemäss §§ 8 und 9 von einem Berichterstatter oder einem Medienunternehmen schwer oder wiederholt verletzt, kann das Obergericht nach Anhörung des Betroffenen die Zulassung entziehen und den schuldigen Teil bis auf ein Jahr, im Wiederholungsfall bis auf drei Jahre von der Zulassung ausschliessen.
+
+<sup>2</sup> In leichten Fällen kann das Obergericht eine Verwarnung oder eine Ordnungsbusse bis zu Fr. 2'000.00 aussprechen. \*
+
+<sup>3</sup> Die Strafverfolgung wegen Veröffentlichung amtlicher geheimer Akten (Art. 293 des Schweizerischen Strafgesetzbuchs[^2]) sowie die Anordnung prozessualer sitzungspolizeilicher und disziplinarischer Massnahmen (Art. 63 Abs. 2, Art. 64 Abs. 1 und Art. 71 Abs. 2 der Schweizerischen Strafprozessordnung[^3]; Art. 128 Abs. 1 der Schweizerischen Zivilprozessordnung[^4]) bleiben vorbehalten. \*
+
+###### § 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. September 1988 in Kraft.
+
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^5] und in die kantonale Gesetzessammlung aufzunehmen.
+
+Abl. 1988, S. 929
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.08.1988 | 01.09.1988 | Erlass | Erstfassung | Abl. 1988, S. 929 |
+| 10.12.2010 | 01.01.2011 | Ingress | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 2 Abs. 2 | eingefügt | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 4 | totalrevidiert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 5 | Titel geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 5 Abs. 1 | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 5 Abs. 2 | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 5 Abs. 2<sup>bis</sup> | eingefügt | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 7 | totalrevidiert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 8 Abs. 1 | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 10 Abs. 2 | geändert | Abl. 2010, S. 1941 |
+| 10.12.2010 | 01.01.2011 | § 10 Abs. 3 | geändert | Abl. 2010, S. 1941 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.08.1988 | 01.09.1988 | Erstfassung | Abl. 1988, S. 929 |
+| Ingress | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 2 Abs. 2 | 10.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1941 |
+| § 4 | 10.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1941 |
+| § 5 | 10.12.2010 | 01.01.2011 | Titel geändert | Abl. 2010, S. 1941 |
+| § 5 Abs. 1 | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 5 Abs. 2 | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 5 Abs. 2<sup>bis</sup> | 10.12.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1941 |
+| § 7 | 10.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1941 |
+| § 8 Abs. 1 | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 10 Abs. 2 | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+| § 10 Abs. 3 | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
+
+[^1]: SHR 173.200.
+[^2]: SR 311.0.
+[^3]: SR 312.0.
+[^4]: SR 272.
+[^5]: Amtsblatt 1988, S. 929.
