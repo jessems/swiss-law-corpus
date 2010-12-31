@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.17"
 title: "Dolmetscherverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/124757/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/124760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22390"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dolmetscherverordnung
 (vom 26./27. November 2003)1
 Der Regierungsrat und der Plenarausschuss der obersten kantonalen
 Gerichte,
-gestützt auf §§ 130 Abs. 3 und 215 Abs. 2 des Gerichtsverfassungsgesetzes3 und § 13 des Verwaltungsrechtspflegegesetzes2,
+gestützt auf § 199 GOG3 und § 13 VRG2,10
 beschliessen:
 
 A. Allgemeines
@@ -31,7 +31,7 @@ Bestand
 a. je einer Vertreterin oder einem Vertreter des Obergerichts, der
 Bezirksgerichte und der Finanzdirektion,
 b. je zwei Vertreterinnen oder Vertretern der Direktion der Justiz und
-des Innern sowie der Direktion für Soziales und Sicherheit6. Die
+des Innern sowie der Direktion für Soziales und Sicherheit8. Die
 Direktionen können auch nur eine Person delegieren.
 2 Die Fachgruppe konstituiert sich selbst unter dem Vorsitz der
 Vertreterin oder des Vertreters des Obergerichts.
@@ -45,7 +45,7 @@ des Dolmetscher- und Übersetzungswesens.
 5 Sie sorgt insbesondere durch Auswahl, Schulung und Kontrolle
 für eine hohe Qualität der Dolmetscher- und Übersetzungsleistungen.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 1
 
@@ -128,7 +128,7 @@ b. über einen guten Leumund, insbesondere in strafrechtlicher Hinsicht, verfüg
 c. in der Regel Schweizer Bürgerin oder Bürger ist oder seit mehreren Jahren über eine Aufenthaltsbewilligung verfügt,
 d. gestützt auf die bisherige Tätigkeit eine unabhängige Auftragserfüllung und ein korrektes Verhalten gewährleisten kann.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 3
 
@@ -191,13 +191,12 @@ darauf sinngemäss Anwendung.
 ständig und möglichst wortgetreu in der direkten Rede. Sie enthalten Beauftragten
 sich dabei jeglicher eigenen Deutung und Parteinahme.
 2 Die Beauftragten sind zur wahrheitsgemässen Übersetzung
-(Art. 307 StGB5) und zur Wahrung des Amtsgeheimnisses (Art. 320
-StGB5) verpflichtet.
+(Art. 307 StGB6) und zur Wahrung des Amtsgeheimnisses (Art. 320
+StGB6) verpflichtet.
 3 Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung
 auf Dritte ist nur mit vorgängiger Zustimmung der auftraggebenden
 Behörde zulässig.
-4 Sie informieren die auftraggebende Behörde, wenn Ausschluss-,
-Ablehnungs- oder Ausstandsgründe im Sinne des Gerichtsverfassungsgesetzes3 oder Verwaltungsrechtspflegegesetzes2 vorliegen.
+4 Sie informieren die auftraggebende Behörde, wenn Ausstandsgründe im Sinne der ZPO5, der StPO7 oder des VRG2 vorliegen.10
 § 18. 1 Die Entschädigung für Dolmetschereinsätze richtet sich Entschädigung
 nach dem Zeitaufwand und dem Zeitpunkt des Einsatzes. Bei Widerruf des Auftrages vor Antritt der Anreise besteht kein Anspruch auf
 Entschädigung.
@@ -214,7 +213,7 @@ abgegolten.
 kunft gibt. Sie übermittelt diesen der für die Leistung der Vergütung
 zuständigen Stelle.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 5
 
@@ -236,17 +235,14 @@ dafür als Selbstständigerwerbende anerkannt worden sind.
 E. Schluss- und Übergangsbestimmungen
 Rechtsschutz
 
-§ 21. Gegen Entscheide der Fachgruppe oder deren Ausschuss ist
-der Rekurs an die Verwaltungskommission des Obergerichts zulässig.
-Der Rekurs ist innert 30 Tagen seit der Mitteilung des Entscheides
-schriftlich und begründet einzureichen. Er richtet sich nach den
-§§ 19 ff. des Verwaltungsrechtspflegegesetzes2.
+§ 21.10 Gegen Entscheide der Fachgruppe oder deren Ausschuss
+ist der Rekurs an die Verwaltungskommission des Obergerichts zulässig. Er richtet sich nach §§ 19ff. VRG2.
 
 Weitergeltung
 von Sonderregelungen
 
 § 22. Vorbehalten bleiben die Vereinbarungen der Direktion für
-Soziales und Sicherheit6 mit Personalvermittlungsgesellschaften über
+Soziales und Sicherheit8 mit Personalvermittlungsgesellschaften über
 den Einsatz und die Entschädigung von Dolmetscherinnen und Dolmetschern im Aufgabenbereich des Migrationsamtes.
 
 Inkrafttreten
@@ -259,10 +255,14 @@ OS 58, 260.
 LS 175.2.
 3 LS 211.1.
 4 SR 220.
-5 SR 311.0.
-6 Heute: Sicherheitsdirektion (OS 61, 112).
-7 Fassung gemäss Änderung vom 11. November 2009 (OS 64, 653; ABl 2009,
+5 SR 272.
+6 SR 311.0.
+7 SR 312.0.
+8 Heute: Sicherheitsdirektion (OS 61, 112).
+9 Fassung gemäss Änderung vom 11. November 2009 (OS 64, 653; ABl 2009,
 2277). In Kraft seit 1. Januar 2010.
+10 Fassung gemäss Änderung vom 3./11. November 2010 (OS 65, 871; ABl 2010,
+2512). In Kraft seit 1. Januar 2011.
 2
 
 6
@@ -273,12 +273,12 @@ Dolmetscherverordnung
 
 Anhang: Entschädigungstarif
 1. Ansätze für Dolmetschen (einschliesslich Wartezeit)
-a.7 Werktage zwischen 06.00 Uhr
+a.9 Werktage zwischen 06.00 Uhr
 und 20.00 Uhr
 Fr. 75/Std.
 b. Reisezeit
 höchstens 30 Min. pro Weg
-c.7 Ausserordentlich schwierige
+c.9 Ausserordentlich schwierige
 Übersetzungen (besondere
 Gerichtsverfahren, komplexe
 Fachsprachen)
@@ -288,7 +288,7 @@ und 06.00 Uhr oder an
 Samstagen, Sonntagen und
 Feiertagen
 Zuschlag von insgesamt 25%
-e.7 Übersetzung besonders
+e.9 Übersetzung besonders
 seltener Sprachen
 Fr. 95/Std. oder
 nach Vereinbarung
@@ -299,12 +299,12 @@ insbesondere dauerhaften
 Überwachungsmassnahmen
 nach Vereinbarung
 2. Ansätze für schriftliche Übersetzungen
-a.7 Entschädigung pro produzierte
+a.9 Entschädigung pro produzierte
 A4-Seite (mittleres Schriftbild;
 Aufrundung auf halbe bzw.
 ganze Seite)
 Fr. 75
-b.7 Ausserordentlich schwierige
+b.9 Ausserordentlich schwierige
 Übersetzungen
 Fr. 95/Seite
 c. Angeordnete Übersetzungen
@@ -320,6 +320,6 @@ dauerhaften Überwachungsmassnahmen
 nach Vereinbarung
 Die Ansätze verstehen sich ohne Mehrwertsteuer.
 
-1. 1. 10 - 67
+1. 1. 11 - 71
 
 7
