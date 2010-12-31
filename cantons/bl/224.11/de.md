@@ -1,82 +1,58 @@
 ---
 jurisdiction: "BL"
 number: "224.11"
-title: "Verordnung über den Vollzug von Zivilurteilen"
+title: "Verordnung betreffend Gebühren für die Vollstreckung von Entscheiden in Zivilsachen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/10523/de"
+version: "2011-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/224.11/versions/396/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2839"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 224.11
 
-Verordnung
-über den Vollzug von Zivilurteilen
+Verordnung<br>betreffend Gebühren für die Vollstreckung von Entscheiden in Zivilsachen \*
 
-2
+Vom 30.04.2002 (Stand 01.01.2011)
 
-224.11
+Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
-4
+###### § 1 \* …
 
-Die Justiz-, Polizei- und Militärdirektion verwendet das Zwangsmittel, das den
-Umständen angemessen ist.
+###### § 2 \* …
 
-Vom 30. April 2002
+###### § 3 \* …
 
-§ 41
-Vollzugskosten
-1
-Die Gebühr für den Vollzug von Zivilurteilen beträgt 100-500 Fr.
-2
-Auslagen können zusätzlich und separat in Rechnung gestellt werden.
+###### § 4 \* Vollstreckungskosten
+
+<sup>1</sup> Die Sicherheitsdirektion erhebt für die Vollstreckung von in- und ausländischen Entscheiden in Zivilsachen Aufwandgebühren, die 100 bis 1'000 Fr. betragen.
+
+<sup>2</sup> Auslagen werden zusätzlich in Rechnung gestellt.
+
+###### § 5 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 2002 in Kraft.
 
 GS 34.0518
 
-§5
-Inkrafttreten
-Diese Verordnung tritt am 1. Mai 2002 in Kraft.
+# Änderungstabelle - Nach Beschlussdatum
 
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-§1
-Geltungsbereich
-Die Verordnung regelt den Vollzug von Zivilurteilen im Sinne der §§ 280 ff der
-Zivilprozessordnung1, die Private zu einem bestimmten Verhalten, ausgenommen
-Geldzahlung oder Sicherheitsleistung, verpflichten.
-§2
-Zuständigkeit
-Vollzugsbehörde ist die Justiz-, Polizei- und Militärdirektion.
-§3
-Vollzugsverfügung der Justiz-, Polizei- und Militärdirektion
-1
-Die Justiz-, Polizei- und Militärdirektion informiert die pflichtige Person über das
-Vollstreckungsbegehren und erläutert ihr die Modalitäten des Vollzugs. Falls
-erforderlich, wird die pflichtige Person zu einer Einvernahme vorgeladen.
-2
-Die Justiz-, Polizei- und Militärdirektion setzt der pflichtigen Person eine letzte,
-kurze und unerstreckbare Frist zur freiwilligen Herstellung des rechtmässigen
-Zustands. Gleichzeitig ordnet sie den zwangsweisen Vollzug an für den Fall, dass
-sich die pflichtige Person weigert oder sie die letzte Frist unbenützt verstreichen
-lässt.2
-3
-Der Justiz-, Polizei- und Militärdirektion stehen folgende Zwangsmittel zur
-Verfügung:
-a. die Ersatzvornahme durch die sachlich zuständige Direktion oder durch einen
-beauftragten Dritten auf Kosten der pflichtigen Person;
-b. den unmittelbaren Zwang gegen die pflichtige Person oder ihre Sachen;
-c. die Strafverfolgung, soweit ein Gesetz eine Strafe vorsieht;
-d. die Strafverfolgung wegen Ungehorsams nach Artikel 292 des Schweizerischen Strafgesetzbuches.
-1
-2
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 30.04.2002 | 01.05.2002 | Erlass | Erstfassung | GS 34.0518 |
+| 07.12.2010 | 01.01.2011 | Erlasstitel | geändert | GS 37.290 |
+| 07.12.2010 | 01.01.2011 | § 1 | aufgehoben | GS 37.290 |
+| 07.12.2010 | 01.01.2011 | § 2 | aufgehoben | GS 37.290 |
+| 07.12.2010 | 01.01.2011 | § 3 | aufgehoben | GS 37.290 |
+| 07.12.2010 | 01.01.2011 | § 4 | totalrevidiert | GS 37.290 |
 
-GS 22.34, SGS 221
-Fassung vom 9. Dezember 2002 (GS 34.732), in Kraft seit 1. Januar 2003.
+# Änderungstabelle - Nach Paragraf
 
-70 - 1.1.2003
-
-1
-
-Fassung vom 9. Dezember 2002 (GS 34.732), in Kraft seit 1. Januar 2003.
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 30.04.2002 | 01.05.2002 | Erstfassung | GS 34.0518 |
+| Erlasstitel | 07.12.2010 | 01.01.2011 | geändert | GS 37.290 |
+| § 1 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 37.290 |
+| § 2 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 37.290 |
+| § 3 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 37.290 |
+| § 4 | 07.12.2010 | 01.01.2011 | totalrevidiert | GS 37.290 |
