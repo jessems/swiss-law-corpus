@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.1"
 title: "Zivilstandsgesetz"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18650/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4354"
 format: "pdf"
 ---
@@ -39,16 +39,16 @@ b) d’organiser les offices de l’état civil ;
 c) de régir les rapports de service des officiers et officières de l’état civil ;
 d) de régler la surveillance des offices de l’état civil.
 2 Elle énonce en outre les dispositions cantonales relatives à l’état civil.
-
-1
-
-Etat civil – L
-
-211.2.1
-
 Art. 2
 Principe
 L’activité liée à l’état civil est une tâche relevant de l’Etat.
+
+1
+
+211.2.1
+
+Etat civil – L
+
 CHAPITRE 2
 Organisation
 1. Autorités
@@ -57,9 +57,9 @@ Direction
 1 La Direction en charge de l’état civil 1) (ci-après : la Direction) est
 l’autorité de surveillance de l’état civil.
 2 Elle exerce les compétences qui sont dévolues à l’autorité cantonale de
-surveillance par le droit fédéral, celles qui lui sont attribuées par la
-présente loi et son règlement d’exécution ainsi que celles qui ne sont pas
-attribuées à une autre autorité.
+surveillance par le droit fédéral, celles qui lui sont attribuées par la présente
+loi et son règlement d’exécution ainsi que celles qui ne sont pas attribuées à
+une autre autorité.
 3 Elle assermente les officiers et officières de l'état civil.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
@@ -74,35 +74,39 @@ loi et son règlement d’exécution.
 
 Art. 5
 Officiers et officières de l’état civil
-1 Les officiers et officières de l’état civil tiennent les registres de l’état
-civil et accomplissent tous les actes relatifs à l’état civil dont ils sont
-chargés par le droit fédéral, à l’exception de ceux qui ressortissent à la
-compétence de l’officier ou de l’officière cantonal-e de l’état civil.
+1 Les officiers et officières de l’état civil tiennent les registres de l’état civil
+et accomplissent tous les actes relatifs à l’état civil dont ils sont chargés par
+le droit fédéral, à l’exception de ceux qui ressortissent à la compétence de
+l’officier ou de l’officière cantonal-e de l’état civil.
 2 Il leur incombe en outre de délivrer les actes d’origine.
 Art. 6
+
 Officier ou officière cantonal-e de l’état civil
+
+1
+
 Le Conseil d’Etat peut désigner une ou plusieurs personnes comme
 officiers cantonaux ou officières cantonales de l’état civil en vue de
 l’accomplissement d’actes particuliers relevant de l’état civil.
-1
+2 Leur compétence s’étend à l’ensemble du canton.
+3 Les dispositions applicables aux officiers et officières de l’état civil leur
+sont au surplus applicables.
 
 2
 
 211.2.1
 
 Etat civil – L
-2 Leur compétence s’étend à l’ensemble du canton.
-
-3 Les dispositions applicables aux officiers et officières de l’état civil leur
-
-sont au surplus applicables.
 
 Art. 7
+
 Partage des compétences
+
 Le Conseil d’Etat règle le partage des compétences entre les officiers et
-officières de l’état civil et, le cas échéant, l’officier ou l'officière cantonale de l’état civil, notamment en ce qui concerne l’enregistrement des
-décisions judiciaires et administratives, des faits d’état civil comprenant un
-élément d’extranéité ainsi que des naturalisations.
+officières de l’état civil et, le cas échéant, l’officier ou l'officière cantonal-e
+de l’état civil, notamment en ce qui concerne l’enregistrement des décisions
+judiciaires et administratives, des faits d’état civil comprenant un élément
+d’extranéité ainsi que des naturalisations.
 2. Organisation territoriale
 Art. 8
 
@@ -110,11 +114,14 @@ Arrondissements
 
 1 Le territoire cantonal est divisé en arrondissements de l’état civil.
 2 Le Conseil d’Etat définit ces arrondissements et désigne, pour chaque
-arrondissement, le siège de l’office de l’état civil.
 
+arrondissement, le siège de l’office de l’état civil.
 Art. 9
+
 Nomination des officiers et officières de l’état civil
+
 1 Le Conseil d’Etat nomme, pour chaque arrondissement, une ou plusieurs
+
 personnes comme officiers ou officières de l’état civil ainsi qu’une ou
 plusieurs personnes pour assurer leur suppléance.
 2 Sitôt assermentés, les officiers et officières de l'état civil peuvent prendre
@@ -131,27 +138,30 @@ Conditions de nomination
 personne candidate doit, outre les conditions fixées par le droit fédéral, être
 au bénéfice d’un certificat fédéral de capacité d’employé de commerce ou
 d’une formation jugée équivalente.
-2 Elle doit en outre s’engager à suivre les cours et à se présenter à
-l’examen conduisant au certificat fédéral de capacité d’officier de l’état
-civil.
-
-3
-
-Etat civil – L
-
-211.2.1
-
+2 Elle doit en outre s’engager à suivre les cours et à se présenter à l’examen
+conduisant au certificat fédéral de capacité d’officier de l’état civil.
 3. Offices de l’état civil
 Art. 11
 Direction
 Les officiers et officières de l’état civil désignés à cet effet assument la
-gestion administrative de l’office de l’arrondissement pour lequel ils ont
-été nommés.
+gestion administrative de l’office de l’arrondissement pour lequel ils ont été
+nommés.
+
+3
+
+211.2.1
+
+Etat civil – L
+
 Art. 12
+
 Salles des mariages et des partenariats enregistrés
+
 1 Les mariages et les enregistrements des partenariats ont en principe lieu
+
 dans la salle de l’office d’état civil choisi.
 2 Les mariages et les enregistrements des partenariats peuvent aussi avoir
+
 lieu dans d’autres salles officielles qui, sur la proposition d’une commune,
 ont été préalablement agréées par le Service. Le coût de telles salles reste à
 la charge de leur propriétaire, lequel peut percevoir des débours auprès des
@@ -163,8 +173,8 @@ CHAPITRE 3
 Personnel
 1. En général
 Art. 13
-Le statut et les rapports de service des officiers et officières de l’état civil
-et des personnes employées dans le domaine de l’état civil sont régis par la
+Le statut et les rapports de service des officiers et officières de l’état civil et
+des personnes employées dans le domaine de l’état civil sont régis par la
 législation sur le personnel de l’Etat.
 2. Procédure disciplinaire
 Art. 14
@@ -172,17 +182,13 @@ Champ d’application
 L’officier ou l’officière cantonal-e de l’état civil et les personnes
 employées dans les offices de l’état civil peuvent faire l’objet des mesures
 disciplinaires prévues par le droit fédéral.
-
-4
-
-211.2.1
-
-Etat civil – L
-
 Art. 15
+
 Compétences
+
 1 La Direction est compétente pour prononcer le blâme et l’amende.
 2 Le Conseil d’Etat est compétent pour prononcer la révocation.
+
 Art. 16
 
 Enquête
@@ -191,8 +197,16 @@ a) Principe et compétence
 ouverte au plus tard dans les six mois dès la découverte du manquement
 reproché.
 2 L’enquête est ouverte et instruite par la Direction.
+4
+
+211.2.1
+
+Etat civil – L
+
 Art. 17
+
 b) Ouverture de l’enquête
+
 L’ouverture de l’enquête disciplinaire fait l’objet d’une communication
 écrite à la personne concernée. Cette communication indique le
 manquement qui lui est reproché.
@@ -207,8 +221,8 @@ pertinentes.
 2 Lorsque les faits ne peuvent être élucidés autrement, la Direction peut
 procéder à l’audition de témoins ou ordonner une expertise.
 3 Les collaborateurs et collaboratrices appelés en qualité de témoins sont
-tenus de dire tout ce qu’ils savent des faits en rapport avec l’infraction et
-de répondre aux questions qui leur sont posées.
+tenus de dire tout ce qu’ils savent des faits en rapport avec l’infraction et de
+répondre aux questions qui leur sont posées.
 4 L’audition de la personne concernée, des témoins et des experts ou
 expertes fait l’objet d’un procès-verbal. Celui-ci est lu à la personne
 entendue, qui signe ensuite sa déposition.
@@ -223,17 +237,9 @@ indiquant le lieu où elle peut consulter le dossier.
 a) si un intérêt public ou privé prépondérant requiert qu’un document soit
 tenu secret à l’égard de la personne concernée ;
 b) si l’intérêt d’une autre enquête l’exige.
-5
-
-211.2.1
-
-Etat civil – L
-
 4 Une pièce dont la consultation a été refusée à la personne concernée ne
-
 peut être utilisée à son détriment que si l’autorité lui en a communiqué le
 contenu essentiel et lui a donné l’occasion de se déterminer à son sujet.
-
 Art. 20
 b) Mémoire justificatif et complément d’enquête
 Dans les trente jours dès réception de l’avis de clôture d’enquête, la
@@ -244,15 +250,20 @@ complément d’enquête, la personne concernée jouit des mêmes droits que
 lors de l’instruction et de la clôture d’enquête.
 1
 
+5
+
+211.2.1
+
+Etat civil – L
+
 Art. 21
+
 Prononcé disciplinaire
+
 Le prononcé disciplinaire est notifié par écrit, avec indication des motifs.
 Art. 22
-
 Prescription
-
 1 Le droit de prononcer une mesure disciplinaire se prescrit par dix-huit
-
 mois dès l’ouverture de l’enquête.
 2 Ce délai est suspendu pendant la durée d’une procédure pénale ainsi que
 pendant celle d’une procédure de recours contre le prononcé disciplinaire.
@@ -271,20 +282,19 @@ les frais peuvent être mis à la charge de la personne qui, par sa faute ou sa
 légèreté, a provoqué l’ouverture de l’enquête ou a rendu celle-ci plus
 difficile.
 Art. 24
+
 b) Contenu
+
 Constituent des frais, au sens de l’article 23, les dépenses occasionnées
 spécialement par l’enquête, notamment les honoraires de tiers, les frais de
 traduction et de publication, ainsi que les indemnités de déplacement et de
 subsistance.
-6
-
-211.2.1
-
-Etat civil – L
-
 Art. 25
+
 Indemnité de partie
+
 1 Lorsque l’instruction ne révèle aucun manquement aux devoirs de service
+
 et que la personne concernée n’a pas donné lieu à l’enquête par sa faute ou
 sa légèreté, celle-ci a droit à une indemnité pour les frais nécessaires
 qu’elle a engagés pour la défense de ses intérêts.
@@ -293,14 +303,25 @@ lorsque celle-ci a subi, du fait de l’enquête, une atteinte grave à ses int�
 personnels.
 3 La requête d’indemnité doit être présentée avant le prononcé de la
 décision.
+
+6
+
+211.2.1
+
+Etat civil – L
+
 Art. 26
+
 Droit supplétif
+
 Au surplus, le code de procédure et de juridiction administrative s’applique
 à la procédure disciplinaire.
 CHAPITRE 4
 Dispositions relatives aux actes de l’état civil
 Art. 27
+
 Autres répertoires
+
 Le Conseil d’Etat peut prescrire la tenue d’autres répertoires que ceux qui
 sont prévus par le droit fédéral.
 Art. 28
@@ -310,11 +331,12 @@ Moments pour la célébration des mariages
 1 Le Conseil d’Etat fixe les moments durant lesquels les mariages et les
 
 enregistrements des partenariats peuvent avoir lieu.
-
 2 Ce faisant, il tient équitablement compte des attentes de la population.
 
 Art. 29
+
 Cas avec élément d’extranéité
+
 Le Conseil d’Etat peut prévoir que les cas comprenant un élément
 d’extranéité soient soumis à l’examen de la Direction ou du Service.
 Art. 30
@@ -324,8 +346,23 @@ Enfant trouvé
 1 La personne qui trouve un enfant de filiation inconnue en informe la
 
 Direction.
-
 2 Cette autorité procède selon le prescrit du droit fédéral.
+
+Art. 31
+
+Inhumation, incinération ou transport de corps
+
+1
+
+Le préfet est l’autorité compétente pour autoriser exceptionnellement
+l’inhumation, l’incinération ou le transport d’un corps avant la déclaration à
+l’état civil du décès ou de la découverte du corps.
+2 Le ou la procureur-e a la même compétence dans le cadre des procédures
+pénales qu'il ou elle instruit.
+Art. 32
+Classement et dépôt des pièces justificatives
+Le Conseil d’Etat détermine les prescriptions relatives au classement et au
+dépôt des pièces justificatives.
 
 7
 
@@ -333,31 +370,16 @@ Direction.
 
 Etat civil – L
 
-Art. 31
-Inhumation, incinération ou transport de corps
-1 Le préfet est l’autorité compétente pour autoriser exceptionnellement
-l’inhumation, l’incinération ou le transport d’un corps avant la déclaration
-à l’état civil du décès ou de la découverte du corps.
-2 Le ou la juge d’instruction a la même compétence dans le cadre des
-procédures pénales qu’il ou elle instruit.
-Art. 32
-Classement et dépôt des pièces justificatives
-Le Conseil d’Etat détermine les prescriptions relatives au classement et au
-dépôt des pièces justificatives.
 CHAPITRE 5
 Responsabilité civile
 Art. 33
-
 Autorité compétente et procédure
-
-1 Le Tribunal cantonal est compétent pour connaître des prétentions en
-
-responsabilité civile fondées sur l’article 46 CC.
-
-2 La procédure de l’action est applicable à ces prétentions.
-
+Le jugement des prétentions en responsabilité civile fondées sur l'article 46
+CC est régi par le code de procédure civile et la loi sur la justice.
 Art. 34
+
 Action récursoire
+
 L’action récursoire de l’Etat contre la personne qui a causé le préjudice est
 régie par la loi sur la responsabilité civile des collectivités publiques et de
 leurs agents.
@@ -369,16 +391,12 @@ En général
 La procédure à suivre devant les autorités compétentes en matière d’état
 civil et leurs autorités de recours est régie par le code de procédure et de
 juridiction administrative.
-
-8
-
-211.2.1
-
-Etat civil – L
-
 Art. 36
+
 Voies de droit
+
 1 Les décisions des officiers et officières de l’état civil, celles de l’officier
+
 ou de l’officière cantonal-e de l’état civil ainsi que celles du Service
 peuvent faire l’objet d’un recours auprès de la Direction.
 2 Les décisions rendues par la Direction peuvent faire l’objet d’un recours
@@ -394,8 +412,15 @@ a) au Service et à l’autorité cantonale de police des étrangers 1), les fai
 d’état civil concernant les personnes étrangères ;
 b) au ou à la juge de paix du domicile de la personne défunte, les décès
 survenus dans son arrondissement ;
-c) à l’autorité chargée de la perception de l’impôt sur les successions 2),
-les inscriptions opérées dans le registre des décès ;
+c) à l’autorité chargée de la perception de l’impôt sur les successions 2), les
+inscriptions opérées dans le registre des décès ;
+
+8
+
+211.2.1
+
+Etat civil – L
+
 d) au service chargé des naturalisations 3), les faits d’état civil qui se
 rapportent aux personnes ayant déposé une demande de naturalisation ;
 e) au contrôle des habitants de la commune intéressée, les faits d’état civil
@@ -409,27 +434,29 @@ défunte laisse des héritiers ou héritières en ligne directe ou collatérale.
 
 2. Procédure civile
 Art. 38
+
 Actions judiciaires
-1 Le président ou la présidente du tribunal d’arrondissement connaît, sous
-réserve de recours en appel :
+
+1 Le président ou la présidente du tribunal d'arrondissement connaît :
+
 a) de l’action en inscription, en rectification ou en radiation de données
 litigieuses relatives à l’état civil (art. 42 CC) ;
 b) de l’action générale en constatation en matière d’état civil.
 2 Le code de procédure civile est applicable.
-9
-
-Etat civil – L
-
-211.2.1
-
 3. Procédure pénale
 Art. 39
-Contraventions
-La poursuite et le jugement des contraventions prévues par le droit fédéral
-ont lieu conformément au code de procédure pénale.
+
+Poursuite et jugement
+
+La poursuite et le jugement des infractions ont lieu conformément à la loi
+sur la justice.
 Art. 40
+
 Dénonciation obligatoire
-1 Les officiers et officières de l’état civil annoncent à la Direction les
+
+1
+
+Les officiers et officières de l’état civil annoncent à la Direction les
 contraventions dont ils acquièrent connaissance dans l’exercice de leurs
 fonctions. Ils en font de même lorsqu’ils ont des motifs concrets de
 soupçonner la commission de telles infractions.
@@ -437,8 +464,14 @@ soupçonner la commission de telles infractions.
 Direction est tenue de pourvoir à l’ouverture de l’action pénale.
 3 L’obligation de dénoncer n’existe pas pour la personne qui aurait le droit
 de refuser de témoigner.
-4 La violation de ces obligations est passible des sanctions prévues à
-l’article 143 du code du 14 novembre 1996 de procédure pénale.
+4…
+
+9
+
+211.2.1
+
+Etat civil – L
+
 CHAPITRE 7
 Dispositions finales
 Art. 41
@@ -454,19 +487,16 @@ La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée
 comme il suit :
 …
 Art. 43
+
 b) Loi sur le contrôle des habitants
+
 La loi du 23 mai 1986 sur le contrôle des habitants (RSF 114.21.1) est
 modifiée comme il suit :
 …
-
-10
-
-Etat civil – L
-
-211.2.1
-
 Art. 44
+
 Abrogation
+
 La loi du 27 février 1986 sur l’état civil (RSF 211.2.1) est abrogée.
 Art. 45
 Entrée en vigueur
@@ -477,4 +507,4 @@ Approbation
 Cette loi a été approuvée par le Département fédéral de justice et police le
 19.10.2004.
 
-11
+10

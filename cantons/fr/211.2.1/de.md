@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "211.2.1"
 title: "Zivilstandsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/18650/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/18654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4354"
 format: "pdf"
 ---
@@ -30,8 +30,11 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Zweck
+
 1 Dieses Gesetz führt die Gesetzgebung des Bundes über den Zivilstand
+
 aus; es hat daher zum Ziel:
 a) die für das Zivilstandswesen zuständigen Behörden und das
 anwendbare Verfahren zu bezeichnen;
@@ -41,23 +44,29 @@ regeln;
 d) die Aufsicht über die Zivilstandsämter zu regeln.
 2 Es enthält ausserdem die kantonalen Bestimmungen über das
 Zivilstandswesen.
+
 1
 
 Zivilstandsgesetz
 
+Art. 2
+
 211.2.1
 
-Art. 2
 Grundsatz
+
 Die Tätigkeiten auf dem Gebiet des Zivilstandswesens sind eine Aufgabe
 des Staates.
 2. KAPITEL
 Organisation
 1. Behörden
 Art. 3
+
 Direktion
-1 Die für das Zivilstandswesen zuständige Direktion 1) (die Direktion) ist
-die Aufsichtsbehörde über das Zivilstandswesen.
+
+1 Die für das Zivilstandswesen zuständige Direktion 1) (die Direktion) ist die
+
+Aufsichtsbehörde über das Zivilstandswesen.
 2 Sie nimmt die Kompetenzen wahr, die der kantonalen Aufsichtsbehörde
 durch das Bundesrecht oder durch dieses Gesetz und dessen
 Ausführungsreglement zugewiesen werden, und diejenigen, die nicht einer
@@ -66,11 +75,15 @@ anderen Behörde übertragen sind.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
 Art. 4
+
 Amt
-1 Das für das Zivilstandswesen zuständige Amt 1) (das Amt) ist das
-Vollzugsorgan der Direktion. Als solches nimmt es vor allem die
-Aufgaben im Bereich der Aufsicht über das Zivilstandswesen wahr, die
-ihm von der Direktion übertragen werden.
+
+1
+
+Das für das Zivilstandswesen zuständige Amt 1) (das Amt) ist das
+Vollzugsorgan der Direktion. Als solches nimmt es vor allem die Aufgaben
+im Bereich der Aufsicht über das Zivilstandswesen wahr, die ihm von der
+Direktion übertragen werden.
 2 Es nimmt ausserdem die Kompetenzen wahr, die ihm durch dieses Gesetz
 und dessen Ausführungsreglement übertragen werden.
 1) Heute: Amt für Zivilstandswesen und Einbürgerungen.
@@ -89,11 +102,15 @@ kantonalen Zivilstandsbeamten fallen.
 
 Zivilstandsgesetz
 
+Art. 6
+
 211.2.1
 
-Art. 6
 Kantonale Zivilstandsbeamtin, kantonaler Zivilstandsbeamter
-1 Der Staatsrat kann für besondere Zivilstandshandlungen eine oder
+
+1
+
+Der Staatsrat kann für besondere Zivilstandshandlungen eine oder
 mehrere Personen als kantonale Zivilstandsbeamtinnen oder -beamte
 bezeichnen.
 2 Sie sind für den ganzen Kanton zuständig.
@@ -115,7 +132,6 @@ Amtskreise
 2 Der Staatsrat legt die Zivilstandskreise fest und bestimmt für jeden Kreis
 
 den Amtssitz des Zivilstandsamtes.
-
 Art. 9
 Ernennung von Zivilstandsbeamtinnen und Zivilstandsbeamten
 Der Staatsrat ernennt für jeden Zivilstandskreis eine oder mehrere
@@ -130,13 +146,15 @@ oder einen ausserordentlichen Stellvertreter.
 1
 
 Art. 10
+
 Voraussetzungen für die Ernennung
+
+1
+
 Zur Zivilstandsbeamtin oder zum Zivilstandsbeamten kann ernannt
 werden, wer die im Bundesrecht festgelegten Voraussetzungen erfüllt und
 über ein eidgenössisches Fähigkeitszeugnis für kaufmännische Angestellte
 oder eine als gleichwertig anerkannte Ausbildung verfügt.
-
-1
 
 3
 
@@ -158,52 +176,47 @@ Art. 12
 
 Lokale für Trauungen und die Eintragung von Partnerschaften
 
-1 Trauungen und Eintragungen von Partnerschaften finden grundsätzlich
+1 Trauungen und Eintragungen von Partnerschaften finden grundsätzlich im
 
-im Lokal des gewählten Zivilstandsamtes statt.
-Trauungen und Eintragungen von Partnerschaften können auch in
-anderen offiziellen Lokalen, die auf den Vorschlag einer Gemeinde hin
-vom Amt zuvor gutgeheissen worden sind, stattfinden. Für die Kosten
-dieser Lokale kommen deren Eigentümer auf. Diese können von den
-Brautleuten oder den einzutragenden Partnerinnen oder Partnern eine
-Benutzungsgebühr erheben.
+Lokal des gewählten Zivilstandsamtes statt.
+2 Trauungen und Eintragungen von Partnerschaften können auch in anderen
+
+offiziellen Lokalen, die auf den Vorschlag einer Gemeinde hin vom Amt
+zuvor gutgeheissen worden sind, stattfinden. Für die Kosten dieser Lokale
+kommen deren Eigentümer auf. Diese können von den Brautleuten oder den
+einzutragenden Partnerinnen oder Partnern eine Benutzungsgebühr erheben.
 3 Trauungen und Eintragungen von Partnerschaften können unter den im
 Ausführungsreglement festgelegten Bedingungen an einem anderen Ort als
 in einem offiziellen Lokal stattfinden.
-2
-
 3. KAPITEL
 Personal
 1. Im Allgemeinen
 Art. 13
-Die
-rechtliche
-Stellung
-und
-das
-Dienstverhältnis
-der
-Zivilstandsbeamtinnen und -beamten und der im Bereich des
-Zivilstandswesens angestellten Personen sind in der Gesetzgebung über
-das Staatspersonal geregelt.
-
-4
-
-Zivilstandsgesetz
-
-211.2.1
-
+Die rechtliche Stellung und das Dienstverhältnis der Zivilstandsbeamtinnen
+und -beamten und der im Bereich des Zivilstandswesens angestellten
+Personen sind in der Gesetzgebung über das Staatspersonal geregelt.
 2. Disziplinarverfahren
 Art. 14
+
 Anwendungsbereich
+
 Gegen die kantonalen Zivilstandsbeamtinnen und -beamten und die bei den
 Zivilstandsämtern angestellten Personen können die von der
 Bundesgesetzgebung vorgesehenen Disziplinarmassnahmen ergriffen
 werden.
+4
+
+Zivilstandsgesetz
+
 Art. 15
+
+211.2.1
+
 Zuständigkeiten
+
 1 Die Direktion spricht die Verweise und Bussen aus.
 2 Der Staatsrat entscheidet über Amtsenthebungen.
+
 Art. 16
 
 Untersuchung
@@ -214,7 +227,9 @@ ausgesprochen werden, die innerhalb von 6 Monaten nach Entdeckung des
 Vergehens eröffnet worden sein muss.
 2 Die Untersuchung wird von der Direktion eröffnet und geführt.
 Art. 17
+
 b) Eröffnung der Untersuchung
+
 Die Eröffnung der Disziplinaruntersuchung wird der betroffenen Person
 schriftlich unter Angabe des ihr vorgeworfenen Vergehens mitgeteilt.
 Art. 18
@@ -234,13 +249,6 @@ beantworten.
 4 Die Einvernahme der betroffenen Person, der Zeugen und der Experten
 wird protokolliert. Das Protokoll wird der einvernommenen Person
 vorgelesen, worauf diese ihre Aussage unterschreibt.
-
-5
-
-Zivilstandsgesetz
-
-211.2.1
-
 Art. 19
 
 Abschluss der Untersuchung
@@ -253,6 +261,12 @@ werden, wenn:
 a) ein überwiegendes öffentliches oder privates Interesse verlangt, dass
 ein Aktenstück der betroffenen Person gegenüber geheim gehalten
 wird;
+5
+
+Zivilstandsgesetz
+
+211.2.1
+
 b) es im Interesse einer andern Untersuchung erforderlich ist.
 4 Wurde der betroffenen Person die Einsichtnahme in ein Aktenstück
 verweigert, so darf dieses zu ihrem Nachteil nur benützt werden, wenn die
@@ -286,26 +300,28 @@ Ist vor Ablauf der Verjährungsfrist eine erstinstanzliche
 Disziplinarverfügung ergangen, so tritt die Verjährung nicht mehr ein.
 1
 
-6
-
-Zivilstandsgesetz
-
-211.2.1
-
 Art. 23
 
 Kosten
 a) Auferlegung
 1 Die Kosten des Disziplinarverfahrens gehen zu Lasten der Person, gegen
 die die Disziplinarverfügung erlassen wurde.
-2 Wird das Verfahren eingestellt, ohne dass Disziplinarmassnahmen
-verfügt wurden, so können die Kosten der Person auferlegt werden, wenn
-diese durch ihr Verschulden oder durch ihre Leichtfertigkeit die Eröffnung
-der Disziplinaruntersuchung verursacht oder ihren Verlauf erschwert hat.
+2 Wird das Verfahren eingestellt, ohne dass Disziplinarmassnahmen verfügt
+wurden, so können die Kosten der Person auferlegt werden, wenn diese
+durch ihr Verschulden oder durch ihre Leichtfertigkeit die Eröffnung der
+Disziplinaruntersuchung verursacht oder ihren Verlauf erschwert hat.
 Art. 24
+
 b) Begriff
+
 Kosten im Sinne von Artikel 23 sind alle speziell durch die Untersuchung
 verursachten Auslagen, namentlich die Honorare für Drittpersonen, die
+6
+
+Zivilstandsgesetz
+
+211.2.1
+
 Übersetzungs- und Veröffentlichungskosten sowie die Fahrkosten und
 Mahlzeitenvergütungen.
 Art. 25
@@ -319,44 +335,56 @@ Leichtfertigkeit Anlass zur Untersuchung, so hat sie Anspruch auf eine
 Entschädigung der Kosten, die für die Wahrung ihrer Interessen nötig
 waren.
 2 Der betroffenen Person wird eine zusätzliche Entschädigung gewährt,
-sofern sie infolge der Untersuchung in ihren persönlichen Interessen
-schwer verletzt worden ist.
+sofern sie infolge der Untersuchung in ihren persönlichen Interessen schwer
+verletzt worden ist.
 3 Das Gesuch um eine Parteientschädigung muss eingereicht werden, bevor
 der Entscheid getroffen wird.
 Art. 26
+
 Ergänzendes Recht
+
 Im Übrigen gilt für das Disziplinarverfahren das Gesetz über die
 Verwaltungsrechtspflege.
 4. KAPITEL
 Zivilstandshandlungen
 Art. 27
+
 Weitere Verzeichnisse
+
 Der Staatsrat kann vorschreiben, dass zusätzlich zu den vom Bundesrecht
 vorgesehenen Verzeichnissen weitere Verzeichnisse geführt werden.
+Art. 28
+
+Trauungszeiten
+
+1 Der Staatsrat legt die Zeiten für die Trauungen und die Eintragung von
+
+Partnerschaften fest.
+2 Er berücksichtigt dabei die Erwartungen der Bevölkerung.
+
+Art. 29
+
+Fälle mit Auslandbezug
+
+Der Staatsrat kann vorsehen, dass Fälle mit Auslandbezug der Direktion
+oder dem Amt zur Prüfung unterbreitet werden.
+Art. 30
+
+Findelkind
+
+1
+
+Wer ein Kind unbekannter Abstammung findet, muss die Direktion
+benachrichtigen.
+2 Diese Behörde geht nach den Bestimmungen des Bundesrechts vor.
 
 7
 
 Zivilstandsgesetz
 
-211.2.1
-
-Art. 28
-Trauungszeiten
-1 Der Staatsrat legt die Zeiten für die Trauungen und die Eintragung von
-Partnerschaften fest.
-2 Er berücksichtigt dabei die Erwartungen der Bevölkerung.
-Art. 29
-Fälle mit Auslandbezug
-Der Staatsrat kann vorsehen, dass Fälle mit Auslandbezug der Direktion
-oder dem Amt zur Prüfung unterbreitet werden.
-Art. 30
-Findelkind
-Wer ein Kind unbekannter Abstammung findet, muss die Direktion
-benachrichtigen.
-2 Diese Behörde geht nach den Bestimmungen des Bundesrechts vor.
-1
-
 Art. 31
+
+211.2.1
 
 Bestattung, Kremation oder Leichentransport
 
@@ -364,9 +392,8 @@ Bestattung, Kremation oder Leichentransport
 
 der Anzeige des Todes oder des Leichenfundes bestattet, kremiert oder
 transportiert wird.
-2 Die Untersuchungsrichterin oder der Untersuchungsrichter verfügt über
-dieselbe Zuständigkeit im Rahmen von Strafverfahren, die sie oder er
-leitet.
+2 Die Staatsanwältin oder der Staatsanwalt verfügt über dieselbe
+Zuständigkeit im Rahmen von Strafverfahren, die sie oder er leitet.
 Art. 32
 Einordnung und Aufbewahrung von Belegen
 Der Staatsrat erlässt die Vorschriften für die Einordnung und die
@@ -375,19 +402,8 @@ Aufbewahrung von Belegen.
 Haftpflicht
 Art. 33
 Zuständige Behörde und Verfahren
-Das Kantonsgericht ist zuständig für die Beurteilung
-Haftpflichtansprüchen nach Artikel 46 ZGB.
-2 Bei diesen Forderungen wird das Klageverfahren angewendet.
-1
-
-von
-
-8
-
-Zivilstandsgesetz
-
-211.2.1
-
+Die Beurteilung von Haftpflichtansprüchen nach Artikel 46 ZGB richtet
+sich nach der Zivilprozessordnung und dem Justizgesetz.
 Art. 34
 Rückgriff
 Der Rückgriff des Staates auf die Person, die den Schaden verschuldet hat,
@@ -397,18 +413,30 @@ Amtsträger.
 Verfahren
 1. Verwaltungsverfahren
 Art. 35
+
 Im Allgemeinen
+
 Das Verfahren vor den Zivilstandsbehörden und den zuständigen
 Beschwerdebehörden richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege.
 Art. 36
+
 Rechtsmittel
-1 Gegen die Entscheide von Zivilstandsbeamtinnen und -beamten,
+
+1
+
+Gegen die Entscheide von Zivilstandsbeamtinnen und -beamten,
 kantonalen Zivilstandsbeamtinnen und -beamten sowie des Amts kann bei
 der Direktion Beschwerde geführt werden.
 2 Die von der Direktion gefällten Entscheide können beim Kantonsgericht
 mit Beschwerde angefochten werden.
+8
+
+Zivilstandsgesetz
+
 Art. 37
+
+211.2.1
 
 Zusammenarbeit mit anderen Behörden
 
@@ -418,26 +446,17 @@ Zivilstandsbeamtinnen oder -beamten:
 a) dem Amt und der kantonalen Behörde für Fremdenpolizei 1): die
 Zivilstandssachen über ausländische Staatsangehörige;
 b) dem für den Wohnsitz der verstorbenen Person zuständigen
-Friedensgericht: die Todesfälle, die sich in dessen Kreis ereignet
-haben;
+Friedensgericht: die Todesfälle, die sich in dessen Kreis ereignet haben;
 c) der mit der Erhebung der Erbschaftssteuer beauftragten Behörde 2): die
 Eintragungen in das Todesregister;
 d) dem für Einbürgerungen zuständigen Amt 3): die Zivilstandsachen von
 Personen, die ein Einbürgerungsgesuch eingereicht haben;
 e) der Einwohnerkontrolle der betreffenden Gemeinde: jede ihnen
 mitgeteilte oder von ihnen eingeschriebene Zivilstandssache.
-
-9
-
-211.2.1
-
-Zivilstandsgesetz
-2
-
-Haben Zivilstandsbeamtinnen oder -beamte Kenntnis davon, dass die
+2 Haben Zivilstandsbeamtinnen oder -beamte Kenntnis davon, dass die
 verstorbene Person Erbinnen oder Erben gerader Linie oder der Seitenlinie
-hinterlässt, so merken sie dies in den Fällen nach den Buchstaben b und c
-in der Mitteilung an.
+hinterlässt, so merken sie dies in den Fällen nach den Buchstaben b und c in
+der Mitteilung an.
 1) Heute: Amt für Bevölkerung und Migration.
 2) Heute: Amt für Erbschafts- und Schenkungssteuern.
 3) Heute: Amt für Zivilstandswesen und Einbürgerungen.
@@ -445,8 +464,8 @@ in der Mitteilung an.
 2. Zivilverfahren
 Art. 38
 Gerichtliche Klagen
-1 Unter Vorbehalt der Berufung entscheidet die Bezirksgerichtspräsidentin
-oder der Bezirksgerichtspräsident über:
+1 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident
+entscheidet über:
 a) die Klage auf Eintragung von streitigen Angaben über den
 Personenstand sowie auf Berichtigung oder auf Löschung einer
 Eintragung (Art. 42 ZGB);
@@ -455,16 +474,16 @@ Personenstandes.
 2 Die Zivilprozessordnung ist anwendbar.
 3. Strafverfahren
 Art. 39
-Übertretungen
-Die im Bundesrecht genannten Übertretungen
-Strafprozessordnung verfolgt und beurteilt.
+Verfolgung und Beurteilung
+Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+
+9
+
+Zivilstandsgesetz
+
 Art. 40
 
-werden
-
-nach
-
-der
+211.2.1
 
 Anzeigepflicht
 
@@ -477,14 +496,7 @@ wenn sie konkrete Verdachtsgründe dafür haben, dass eine solche
 Direktion verpflichtet, für die Einleitung des Strafverfahrens zu sorgen.
 3 Die Anzeigepflicht besteht nicht für Personen, die das Recht haben, das
 Zeugnis zu verweigern.
-4 Die Verletzung dieser Pflichten wird mit den Sanktionen nach Artikel
-143 der Strafprozessordnung vom 14. November 1996 bestraft.
-10
-
-Zivilstandsgesetz
-
-211.2.1
-
+4…
 7. KAPITEL
 Schlussbestimmungen
 Art. 41
@@ -500,18 +512,30 @@ Das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1)
 wird wie folgt geändert:
 …
 Art. 43
+
 b) Gesetz über die Einwohnerkontrolle
-Das Gesetz vom 23. Mai 1986 über die Einwohnerkontrolle (SGF
-114.21.1) wird wie folgt geändert:
+
+Das Gesetz vom 23. Mai 1986 über die Einwohnerkontrolle (SGF 114.21.1)
+wird wie folgt geändert:
 …
 Art. 44
+
 Aufhebung bisherigen Rechts
+
 Das Gesetz vom 27. Februar 1986 über den Zivilstandsdienst (SGF
 211.2.1) wird aufgehoben.
 Art. 45
+
 Inkrafttreten
+
 Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 1)
 1) Datum des Inkrafttretens: 1. Januar 2004 (StRB 26.10.2004).
+
+10
+
+Zivilstandsgesetz
+
+211.2.1
 
 Genehmigung
 Dieses Gesetz ist vom Eidgenössischen Justiz- und Polizeidepartement am
