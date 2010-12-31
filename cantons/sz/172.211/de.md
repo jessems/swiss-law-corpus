@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.211"
 title: "Vollzugsverordnung zum Steuergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83306/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16868"
 format: "pdf-layout"
 ---
@@ -388,9 +388,9 @@ Für Zusprechung und Bemessung der Parteientschädigung durch die kantonale Steu
 
 # V. Steuerstrafrecht
 
-###### § 59 1. Beurteilung durch das Verwaltungsgericht (§§ 216 ff. StG)
+###### § 59[^28] 1. Beurteilung durch das Verwaltungsgericht (§§ 216 ff. StG)
 
-<sup>1</sup> Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im Hinblick auf die Anforderungen von § 74 der Strafprozessordnung.[^28] Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
+<sup>1</sup> Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozessordnung.[^29] Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
 
 <sup>2</sup> Die angeklagte Person hat ihre Beweisanträge innert zehn Tagen seit Aufforderung durch das Verwaltungsgericht zu stellen und zu begründen.
 
@@ -400,13 +400,13 @@ Für Zusprechung und Bemessung der Parteientschädigung durch die kantonale Steu
 
 <sup>2</sup> Im Verfahren vor Steuerkommission findet § 55 sinngemäss Anwendung. Wird im Falle der direkten gerichtlichen Beurteilung das Strafverfahren auf Grund eines Anklagerückzugs innert der Frist zur Anklageergänzung nach § 59 Abs. 1 eingestellt oder wird die Busse auf Grund eines innert derselben Frist gestellten Antrages der Steuerverwaltung herabgesetzt, wird hiefür keine Parteientschädigung ausgerichtet.
 
-<sup>3</sup> Im Übrigen findet § 74 Abs. 1 der Verordnung über die Verwaltungsrechtspflege[^29] sinngemäss Anwendung.
+<sup>3</sup> Im Übrigen findet § 74 Abs. 1 der Verordnung über die Verwaltungsrechtspflege[^30] sinngemäss Anwendung.
 
 ###### § 61 3. Revisionsverfahren
 
-Ein rechtskräftig erledigtes Steuerstrafverfahren betreffend Verfahrenspflichtverletzung oder Steuerhinterziehung kann in sinngemässer Anwendung der §§ 61 ff. der Verordnung über die Verwaltungsrechtspflege[^30] in Revision gezogen werden. Das weitere Verfahren richtet sich nach den Bestimmungen über das Steuerstrafverfahren.
+Ein rechtskräftig erledigtes Steuerstrafverfahren betreffend Verfahrenspflichtverletzung oder Steuerhinterziehung kann in sinngemässer Anwendung der §§ 61 ff. der Verordnung über die Verwaltungsrechtspflege[^31] in Revision gezogen werden. Das weitere Verfahren richtet sich nach den Bestimmungen über das Steuerstrafverfahren.
 
-###### § 62[^31] 4. Vertretung bei Steuervergehen und weiteren Delikten
+###### § 62[^32] 4. Vertretung bei Steuervergehen und weiteren Delikten
 
 Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhängenden Strafverfahren die geschädigten Gemeinwesen.
 
@@ -418,7 +418,7 @@ Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhä
 
 <sup>2</sup> Ausschliesslich neues Recht gilt hinsichtlich Organisation der kantonalen Steuerkommission (§ 33), Steuerausweis (§ 35), Akteneinsicht (§ 38) und Haftungsverfügungen (§ 56).
 
-###### § 64[^32]
+###### § 64[^33]
 
 ###### § 65 c) Strafuntersuchungen
 
@@ -426,7 +426,7 @@ Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhä
 
 <sup>2</sup> Auf Strafuntersuchungen, die nach dem 31. Dezember 2000 eingeleitet werden, ist ausschliesslich neues Recht anwendbar.
 
-###### § 65a[^33] d) Teilrevision 2006
+###### § 65a[^34] d) Teilrevision 2006
 
 <sup>1</sup> Die geänderten Bestimmungen finden erstmals auf die im Kalenderjahr 2007 zu Ende gehende Steuerperiode Anwendung.
 
@@ -438,7 +438,7 @@ Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhä
 
 <sup>5</sup> § 53 Abs. 2 findet Anwendung für den Versand von Veranlagungsverfügungen ab dem 1. Januar 2008.
 
-###### § 65b[^34] e) Teilrevision 2009
+###### § 65b[^35] e) Teilrevision 2009
 
 <sup>1</sup> Die geänderten Bestimmungen finden erstmals Anwendung:
 
@@ -449,19 +449,19 @@ Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammenhä
 
 ###### § 66 2. Inkrafttreten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.[^35]
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.[^36]
 
 <sup>2</sup> Auf den gleichen Zeitpunkt werden aufgehoben:
 
-- a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;[^36]
-- b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979;[^37]
-- c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom 23. April 1958.[^38]
+- a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;[^37]
+- b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen vom 19. Februar 1979;[^38]
+- c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom 23. April 1958.[^39]
 
 ###### § 67 3. Veröffentlichung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-77 mit Änderungen vom 16. Dezember 2003 (GS 20-478), vom 21. Dezember 2004 (GS 20-637), vom 21. November 2006 (GS 21-97) und vom 15. Dezember 2009 (GS 22-85a).
+[^1]: GS 20-77 mit Änderungen vom 16. Dezember 2003 (GS 20-478), vom 21. Dezember 2004 (GS 20-637), vom 21. November 2006 (GS 21-97), vom 15. Dezember 2009 (GS 22-85a) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131i).
 [^2]: SRSZ 172.200.
 [^3]: Neu eingefügt am 21. November 2006.
 [^4]: SR 211.231.
@@ -488,14 +488,15 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung auf
 [^25]: SRSZ 234.110.
 [^26]: SR 642.113.
 [^27]: SR 642.11.
-[^28]: SRSZ 233.110.
-[^29]: SRSZ 234.110.
+[^28]: Abs. 1 in der Fassung vom 7. Dezember 2010.
+[^29]: SR 312.
 [^30]: SRSZ 234.110.
-[^31]: Fassung vom 15. Dezember 2009.
-[^32]: Aufgehoben am 15. Dezember 2009.
-[^33]: Neu eingefügt am 21. November 2006.
-[^34]: Neu eingefügt am 15. Dezember 2009.
-[^35]: Änderungen vom 16. Dezember 2003 sind am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2047) und vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933) in Kraft getreten.
-[^36]: GS 17-281.
-[^37]: GS 17-132.
-[^38]: GS 14-117.
+[^31]: SRSZ 234.110.
+[^32]: Fassung vom 15. Dezember 2009.
+[^33]: Aufgehoben am 15. Dezember 2009.
+[^34]: Neu eingefügt am 21. November 2006.
+[^35]: Neu eingefügt am 15. Dezember 2009.
+[^36]: Änderungen vom 16. Dezember 2003 sind am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+[^37]: GS 17-281.
+[^38]: GS 17-132.
+[^39]: GS 14-117.
