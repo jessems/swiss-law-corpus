@@ -1,169 +1,218 @@
 ---
 jurisdiction: "GR"
 number: "502.100"
-title: "Dienstreglement für Bezirksärzte"
+title: "Verordnung über die Bezirksärzte und Bezirksärztinnen"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/45569/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45577/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8501"
 format: "pdf"
 ---
 
 502.100
 
-Regolamento di servizio per i medici distrettuali
-emanato dal Governo il 10 dicembre 1990
-giusta l'art. 9 cpv. 3 della legge del 2 dicembre 1984 sull'igiene pubblica
-nel Cantone dei Grigioni (legge sull'igiene pubblica) 1)
+Ordinanza concernente i medici distrettuali
+del 21 dicembre 2010 (stato 1 gennaio 2011)
+
+emanata dal Governo il 21 dicembre 2010
+visto l'art. 9 cpv. 3 della legge sull'igiene pubblica del Cantone dei Grigioni (Legge
+sull'igiene pubblica) del 2 dicembre 19841)
 Art. 1
+Campo d'applicazione
 1
-Il Governo nomina per ogni distretto del Cantone e per un periodo di Nomina
-carica di quattro anni un medico distrettuale in servizio parziale e il suo
-supplente.
-2
-Tale nomina avviene insieme con quella degli altri collaboratori cantonali in servizio parziale. Le nomine fatte durante il periodo di carica valgono per il resto dello stesso.
+A complemento dell'ordinanza per i collaboratori a titolo accessorio del Cantone
+dei Grigioni2), la presente ordinanza disciplina la nomina dei medici distrettuali, dei
+loro supplenti, nonché i loro compiti e l'indennizzo della loro attività.
 Art. 2
-Può essere nominato medico distrettuale o medico distrettuale supplente Presupposti per la
-soltanto chi è in possesso del diploma federale di abilitazione, è cittadino nomina
-svizzero e di regola gestisce il proprio studio all'interno del distretto.
-Art. 3 2)
-L'Ufficio dell'igiene pubblica legittima i medici distrettuali e i loro Attestato
-supplenti rilasciando loro un attestato.
+Procedura di nomina
+1
+Il Dipartimento nomina per ogni distretto del Cantone e per un periodo di carica di
+quattro anni un medico distrettuale a titolo accessorio e il suo supplente.
+2
+I medici dirigenti di medicina legale dell'Ospedale cantonale dei Grigioni sono
+d'ufficio supplenti straordinari del medico distrettuale del distretto Plessur.
+Art. 3
+Condizioni di nomina
+1
+Possono essere nominati medici distrettuali o loro supplenti i medici che:
+a)
+sono in possesso di un diploma federale o di un diploma riconosciuto dalla
+Confederazione;
+b)
+sono in possesso dell'autorizzazione all'esercizio della professione nel Cantone e che
+c)
+hanno il loro studio di norma all'interno del distretto.
 Art. 4
-Su proposta del Dipartimento e dopo aver consultato la Commissione Destituzione dalla
-d'igiene il Governo per motivi gravi può destituire un medico distrettuale carica
-o il supplente di un medico distrettuale durante il periodo di carica.
+Sospensione temporanea dalla carica
+1
+Per motivi gravi, il Dipartimento può sospendere temporaneamente dalla carica
+medici distrettuali e loro supplenti.
+
+1)
+2)
+
+CSC 500.000
+CSC 170.420
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+502.100
 Art. 5
+Suddivisione territoriale
 1
-Se il medico distrettuale è inabilitato all'esercizio della propria funzione Supplenza
-per un periodo prolungato di tempo, egli deve chiamare il proprio supplente a sostituirlo; in caso di inabilità di quest'ultimo deve farsi sostituire
-dal medico distrettuale del distretto più vicino oppure dal supplente dello
-stesso.
-2
-La supplenza deve essere segnalata tempestivamente al competente
-posto di polizia che inoltrerà la notifica ai servizi interessati.
-1) CSC 500.000
-2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4292; entrato in vigore il
-
-1° gen. 2007
-1.1.2007
-
-1
-
-502.100
-
-Regolamento di servizio per i medici distrettuali
-
-3
-
+Il medico distrettuale e il suo supplente devono concordare tra loro l'adempimento
+dei compiti.
 Art. 6
-I medici distrettuali costituiscono gli organi di vigilanza e di esecuzione
-della polizia sanitaria del Dipartimento; essi svolgono le incombenze di
-medicina legale, come pure gli altri compiti d'ufficio affidati loro dalle
-leggi, ordinanze o direttive del Dipartimento nonché dal medico cantonale.
+Supplenza
+1
+Il medico distrettuale e il suo supplente devono informarsi a vicenda in merito alle
+assenze.
 2
-Per il resto essi sorvegliano e promuovono lo stato di salute della popolazione del loro distretto.
-
-Incombenze
-
-1
-
-Funzioni inerenti
-alla medicina
-legale
-
-1
-
-Vigilanza
-
-1
-
-Malattie
-trasmissibili
-
-Atti d'ufficio
-
-In casi di emergenza qualsiasi medico è tenuto a prestare la sua opera.
-
+Le assenze superiori a una settimana vanno annunciate alla Centrale per chiamate
+d'emergenza e di pronto intervento della Polizia cantonale, le assenze superiori a 90
+giorni vanno inoltre annunciate all'Ufficio.
+3
+Qualora sia il medico distrettuale, sia il suo supplente siano impediti nell'esercizio
+dell'attività di medico ufficiale, devono comunicarlo al medico distrettuale del distretto limitrofo e, in caso di impedimento anche di quest'ultimo, al suo supplente,
+nonché alla Centrale per chiamate d'emergenza e di pronto intervento della Polizia
+cantonale.
+4
+Se un medico distrettuale o un supplente sono impediti per oltre un anno, il rapporto d'ufficio va sciolto.
 Art. 7
-Le funzioni inerenti alla medicina legale che il medico distrettuale è
-chiamato a svolgere si conformano in primo luogo all'ordinanza sulla
-cooperazione di medici al procedimento penale e sull'accertamento delle
-cause di decessi fuori dell'ordinario. 1)
-2
-Il medico distrettuale è tenuto ad acquisire le nozioni occorrenti per
-svolgere le funzioni di medico legale.
-Art. 8
-L'intero personale medico esercitante nel distretto e le persone che esercitano altre professioni dell'igiene pubblica, sono sottoposti alla vigilanza
-diretta del competente medico distrettuale.
-2 2)
-Il medico distrettuale deve denunciare immediatamente all'Ufficio le
-trasgressioni delle vigenti norme della polizia sanitaria, segnatamente
-a) l'esercizio abusivo di professioni sanitarie;
-b) la messa in commercio abusiva di medicinali.
-Art. 9
-Il medico distrettuale dispone i provvedimenti per la profilassi e la lotta
-contro le malattie trasmissibili, adotta di propria iniziativa le necessarie
-misure di polizia sanitaria, controlla le prescrizioni del medico curante,
-vigila sull'osservanza delle norme sull'obbligo di notifica e procede
-d'ufficio alle vaccinazioni. Nell'esercizio di queste funzioni egli si conforma alle relative norme ed eventuali direttive del Dipartimento e del
-medico cantonale.
-Art. 10
+
+Compiti
+1. Funzione di polizia sanitaria
 1
-Il medico distrettuale deve custodire gli atti d'ufficio durante 10 anni.
-1) CSC 350.070
-2) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4292; entrato in vigore il
-
-1° gen. 2007
+I medici distrettuali e i loro supplenti sono gli organi di vigilanza ed esecutivi di
+polizia sanitaria dell'Ufficio e adempiono i compiti di medico ufficiale loro delegati
+da leggi, ordinanze o istruzioni dell'Ufficio e del medico cantonale.
+2
+Essi sostengono il medico cantonale nell'attuazione delle direttive secondo la legislazione sulle epidemie.
+3
+Essi notificano senza indugio all'Ufficio le infrazioni a prescrizioni di polizia sanitaria.
+Art. 8
+2. Funzioni di medico legale
+1
+Le funzioni di medico legale dei medici distrettuali e dei loro supplenti si conformano al Codice di diritto processuale penale svizzero.
+2
+I medici distrettuali e i loro supplenti sono tenuti ad acquisire le conoscenze necessarie per l'adempimento delle loro funzioni di medico legale e a seguire una forma zione continua e perfezionamenti professionali adeguati.
+Art. 9
+3. Vigilanza
+1
+Ai medici distrettuali e ai loro supplenti compete la vigilanza sulle persone che
+esercitano una professione sanitaria nel loro distretto.
 
 2
 
-1.1.2007
+502.100
+Art. 10
+Conferenza dei medici distrettuali, formazione continua
+1
+Su invito dell'Ufficio dell'igiene pubblica, si tengono periodicamente delle conferenze dei medici distrettuali che si occupano di temi inerenti al campo di attività dei
+medici distrettuali e che mirano alla formazione continua dei medici distrettuali e dei
+loro supplenti.
+2
+L'Ufficio dell'igiene pubblica rende possibile ai medici distrettuali e ai loro supplenti la frequenza di adeguate manifestazioni di formazione continua. Esso si assume un'adeguata parte dei costi.
+Art. 11
+Atti d'ufficio
+1
+Il medico distrettuale e il suo supplente devono conservare gli atti d'ufficio per dieci anni.
+2
+In caso di cambiamento del titolare della carica, gli atti vanno consegnati al succes sore.
+Art. 12
+Rapporto annuale
+1
+Il medico distrettuale presenta annualmente rapporto al medico cantonale in merito
+alla propria attività e alle proprie constatazioni.
+Art. 13
 
-Regolamento di servizio per i medici distrettuali
+Indennità per i medici distrettuali
+1. Indennità di condotta
+1
+I medici distrettuali e i loro supplenti percepiscono annualmente dal Cantone
+un'indennità di condotta. I medici dirigenti di medicina legale dell'Ospedale cantonale dei Grigioni non ricevono alcuna indennità di condotta.
+2
+L'ammontare dell'indennità di condotta annua viene fissato dal Governo nell'appendice all'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni.
+3
+Nell'indennità di condotta sono comprese le notifiche all'Ufficio risultanti dall'atti vità di vigilanza e l'indennizzo per la stesura del rapporto annuale.
+Art. 14
+2. Tariffe
+1
+L'indennità ammonta a:
+a)
+per il rilascio di una carta di passo per cadaveri: 30 franchi
+b)
+per la visita di controllo concernente l'idoneità alla guida di conducenti di veicoli: 120 franchi
+2
+Per gli altri compiti del medico distrettuale, l'indennità risulta dalle rubriche vigenti
+del TARMED e dall'applicazione del valore del punto tariffario SUVA.
+3
+L'indennità va versata dal committente.
+
+3
+
+502.100
+Art. 15
+3. Indennità per conferenze
+1
+In caso di partecipazione a conferenze o a incontri di formazione continua su invito
+o con il consenso dell'Ufficio dell'igiene pubblica, ai medici distrettuali e ai loro supplenti viene versata l'indennità per conferenze stabilita dal Governo nell'appendice
+all'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni.
+Art. 16
+Entrata in vigore, abrogazione del diritto previgente
+1
+La presente ordinanza entra in vigore il 1° gennaio 2011.
+2
+A questa data sono abrogati il Regolamento di servizio per i medici distrettuali del
+10 dicembre 19901) e l'ordinanza sulle indennità dei medici distrettuali per l'esercizio
+di funzioni ufficiali del 12 gennaio 19762).
+
+1)
+2)
+
+4
+
+AGS 1990, 2415
+AGS 1976, 11
 
 502.100
 
-Al momento di lasciare la carica egli deve consegnare gli atti al successore.
-3
-In caso di decesso, gli eredi del medico distrettuale consegnano gli atti al
-successore dello stesso.
-2
+Tabella modifiche - Secondo decisione
+Decisione
+21.12.2010
 
-Art. 11
-Il medico distrettuale entro la fine di gennaio consegna al Dipartimento un Rapporto annuale
-rapporto sulla propria attività svolta durante l'anno precedente. Tale rapporto contiene in modo particolare:
-a) constatazioni concernenti le malattie trasmissibili;
-b) osservazioni sullo stato di salute della popolazione;
-c) suggerimenti di ordine generale.
-Art. 12
-In caso di legittima suspicione il medico distrettuale deve ricusarsi. Le Ricusa
-persone interessate in questo caso devono essere indirizzate al suo supplente oppure a un altro medico distrettuale.
-Art. 13
-L'indennizzo dei medici distrettuali viene regolato in un'ordinanza a Indennizzo
-parte. 1)
-Art. 14
-1
-Su invito del Dipartimento i medici distrettuali si riuniscono periodica- Conferenza dei
-mente in conferenze che si occupano di temi inerenti alla sfera della loro medici
-distrettuali/
-attività di medici distrettuali e servono anche al loro aggiornamento.
-aggiornamento
-2
-Ai fini del perfezionamento professionale dei medici distrettuali durante
-queste riunioni si possono anche organizzare conferenze.
-3
-Il Dipartimento consente inoltre ai medici distrettuali la frequenza di
-apposite manifestazioni destinate al perfezionamento professionale.
-Art. 15
-Le norme del presente regolamento fanno stato per analogia anche per i Campo di validità
-supplenti.
-Art. 16
-Il presente regolamento di servizio entra in vigore il 1o gennaio 1991. A Entrata in vigore
-tal data viene abrogato il regolamento di servizio del 12 gennaio 1976.
+Entrata in vigore
+01.01.2011
 
-1) CSC 502.120
+Elemento
+atto normativo
 
-1.1.2007
+Cambiamento
+prima versione
 
-3
+Rimando AGS
+-
+
+5
+
+502.100
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+6
+
+Decisione
+21.12.2010
+
+Entrata in vigore
+01.01.2011
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
