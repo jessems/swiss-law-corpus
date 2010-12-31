@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "415.211"
 title: "Fachhochschulgesetz"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/77541/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/77542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15561"
 format: "pdf"
 ---
 
 415.211
 Fachhochschulgesetz (FHG)
-Vom 31. Oktober 2007 (Stand 1. März 2008)
+Vom 31. Oktober 2007 (Stand 1. Januar 2011)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 72, 82 Absatz 1 Buchstabe c, 85, 105 Absatz 2, 107
@@ -144,6 +144,16 @@ Der Regierungsrat kann auf Antrag der Fachhochschule die Zulassung zu
 den Studiengängen beschränken, wenn die Nachfrage nach Studienplätzen die Kapazitäten der Fachhochschule übersteigt.
 2
 Die Zulassungsbeschränkung erfolgt auf Grund der Eignung der Studienbewerber und -bewerberinnen. Der Fachhochschulrat regelt die Einzelheiten.
+§ 14bis* Bildungsstatistik
+1
+Das Departement führt zur Steuerung und Entwicklung des Bildungswesens eine Bildungsstatistik.
+2
+Es bestimmt die zu erhebenden Informationen und Daten in den Bereichen Studierende, Bildungsabschlüsse, Schulpersonal und Bildungsausgaben sowie die zuständige Stelle für die Datenbearbeitung.
+3
+Die öffentlichen und privaten Schulträger liefern die notwendigen Informationen und Daten, insbesondere auch jene, die der Kanton dem Bund
+im Rahmen der Bildungsstatistik weiterzuleiten hat.
+4
+Der Datenschutz richtet sich nach der Informations- und Datenschutzgesetzgebung.
 
 4. Private Fachhochschulen
 § 15
@@ -159,6 +169,15 @@ b)
 die Vorgaben des Bundes und des Kantons eingehalten werden.
 3
 Der Regierungsrat entzieht auf Antrag des Departementes die Bewilligung, wenn die Voraussetzungen gemäss Absatz 2 nicht mehr erfüllt sind.
+1)
+2)
+
+BGS 122.111.
+BGS 126.3.
+
+3
+
+415.211
 § 16
 Aufsicht
 1
@@ -169,19 +188,9 @@ Das Departement übt die kantonale Aufsicht über private Fachhochschulen aus.
 Finanzierung
 1
 Der Kantonsrat bewilligt die für die Anwendung dieses Gesetzes notwendigen Ausgaben.
-1)
-2)
-
-BGS 122.111.
-BGS 126.3.
-
-3
-
-415.211
+2
 Er kann ausserordentliche Beiträge an Bauten und Veranstaltungen sowie
 an Forschung und an Projekte der interkantonalen und internationalen Zusammenarbeit gewähren.
-2
-
 § 18
 Beitrag der Standortgemeinde
 1
@@ -214,6 +223,10 @@ den Bestimmungen des zugrunde liegenden Staatsvertrags.
 Änderung bisherigen Rechts
 1
 Die Änderung wurde im entsprechenden Erlass nachgeführt.
+
+4
+
+415.211
 § 22
 Aufhebung bisherigen Rechts
 1
@@ -228,15 +241,6 @@ Vollzug
 1
 Der Regierungsrat ist mit dem Vollzug beauftragt, soweit nicht andere
 Behörden zuständig sind.
-1)
-2)
-
-4
-
-GS 94, 255 (BGS 415.211).
-GS 96, 198 (BGS 415.230).
-
-415.211
 § 24
 Inkrafttreten
 1
@@ -246,4 +250,48 @@ Die Referendumsfrist ist am 15. Februar 2008 unbenutzt abgelaufen.
 Inkrafttreten am 1. März 2008.
 Publiziert im Amtsblatt vom 29. Februar 2008.
 
+1)
+2)
+
+GS 94, 255 (BGS 415.211).
+GS 96, 198 (BGS 415.230).
+
 5
+
+415.211
+Änderungstabelle - Nach Beschluss
+Beschluss
+03.11.2010
+
+6
+
+Inkrafttreten
+01.01.2011
+
+Element
+§ 14bis
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 105
+
+415.211
+Änderungstabelle - Nach Artikel
+Element
+§ 14bis
+
+Beschluss
+03.11.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 105
+
+7
