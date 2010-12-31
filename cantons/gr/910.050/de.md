@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.050"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/40520/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7824"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Art. 103 Abs. 1 und 2 KV Anwendung; BR 110.100
 
 und Leistungsüberprüfung zur Sanierung des Kantonshaushalts, 3; GRP
 2003/2004, 115; tritt am 1. April 2004 in Kraft
-1.07.2007
+1.01.2011
 
 1
 
@@ -105,10 +105,8 @@ b) die kantonale Preiskontrollstelle;
 c) bei Zupacht auch Personen, die ein schutzwürdiges Interesse haben.
 2
 Die Einsprachefrist beträgt 3 Monate.
-Art. 7
-Für zivilrechtliche Pachtstreitigkeiten gelten die Vorschriften der Zivilprozessordnung, wobei die Bestimmungen über das beschleunigte Verfahren
-anwendbar sind.
-
+Art. 7 6)
+Für zivilrechtliche Pachtstreitigkeiten gelten die Vorschriften der Zivilprozessordnung 1).
 1) Nunmehr Amt für Landwirtschaft und Geoinformation
 2) Aufgehoben gemäss Verordnung über die Aufhebung und Änderung grossrät-
 
@@ -116,10 +114,13 @@ licher Verordnungen im Zusammenhang mit dem Erlass des Verwaltungsrechtspflegege
 3) Nunmehr Amt für Landwirtschaft und Geoinformation
 4) SR 221.213.2
 5) Nunmehr Amt für Landwirtschaft und Geoinformation
+6) Fassung gemäss VO über die Aufhebung und Anpassung von grossrätlichen
+Verordnungen im Zusammenhang mit dem Inkrafttreten der Zivilprozessordnung und des kantonalen Einführungsgesetzes Artikel 2 Ziffer 3, AGS 2010, KA
+4822; am 1. Januar 2011 in Kraft getreten
 
 2
 
-1.07.2007
+1.01.2011
 
 Landwirtschaftsverordnung
 
@@ -166,16 +167,21 @@ Art. 12
 Der Beratungsdienst steht allen Landwirtschaftsbetrieben offen. Er organi- Aufgaben
 siert Weiterbildungsanlässe in den Beratungsgebieten und berät die Bauern und Bäuerinnen in betriebswirtschaftlichen, produktionstechnischen,
 ökologischen und bäuerlich-hauswirtschaftlichen Fragen.
-Art. 13
-Der Beratungsdienst koordiniert seine Tätigkeit mit den landwirtschaftli- Koordination
-chen Schulen und Organisationen. Er regelt den Einsatz der einzelnen Berater und Spezialberater.
-1.07.2007
+
+1) SR 272
+
+1.01.2011
 
 3
 
 910.050
 
 Landwirtschaftsverordnung
+
+Koordination
+
+Art. 13
+Der Beratungsdienst koordiniert seine Tätigkeit mit den landwirtschaftlichen Schulen und Organisationen. Er regelt den Einsatz der einzelnen Berater und Spezialberater.
 
 3.
 Kommission
@@ -205,10 +211,6 @@ Bewirtschaftung
 von Brachland,
 Duldungspflicht
 
-Abgeltung für
-artenreiche
-Wiesen
-
 III.
 
 Wirtschaftliche Bestimmungen
@@ -225,14 +227,6 @@ den Zeitpunkt der Übernahme der Bewirtschaftung.
 2 1)
 Entscheide des Gemeindevorstandes können innert 30 Tagen an das
 Landwirtschaftsamt 2) weitergezogen werden.
-Art. 18
-Der Kanton unterstützt im Rahmen des Voranschlages die Massnahmen
-des Bundes für die angepasste Nutzung von artenreichen Wiesen und von
-solchen mit seltenen Pflanzen.
-2
-Die Regierung setzt die Beitragsansätze fest; sie kann Mindestflächen
-festlegen.
-1
 
 1) Fassung gemäss Verordnung über die Aufhebung und Änderung grossrätlicher
 
@@ -241,13 +235,23 @@ Verordnungen im Zusammenhang mit dem Erlass des Verwaltungsrechtspflegegesetzes;
 
 4
 
-1.07.2007
+1.01.2011
 
 Landwirtschaftsverordnung
 
 910.050
 
+Art. 18
+1
+Der Kanton unterstützt im Rahmen des Voranschlages die Massnahmen Abgeltung für
+des Bundes für die angepasste Nutzung von artenreichen Wiesen und von artenreiche
+Wiesen
+solchen mit seltenen Pflanzen.
+2
+Die Regierung setzt die Beitragsansätze fest; sie kann Mindestflächen
+festlegen.
 Art. 19
+1
 Im Sinne von Artikel 11 des Landwirtschaftsgesetzes unterstützt die Re- Eigenständige
 gierung durch Beitragsleistungen marktorientierte, tiergerechte sowie um- kantonale
 Beiträge
@@ -271,7 +275,6 @@ anderen landwirtschaftlichen Besonderheiten.
 Die Beiträge werden in der Regel während höchstens zehn Jahren ausgerichtet.
 4
 Die Regierung regelt die Einzelheiten.
-1
 
 2.
 
@@ -283,8 +286,7 @@ Der Vollzug der Betriebshilfe und der Investitionskredite obliegt der Zuständig
 Landwirtschaftlichen Kreditgenossenschaft Graubünden.
 2
 Die Regierung regelt die Einzelheiten.
-
-1.07.2007
+1.01.2011
 
 5
 
@@ -345,7 +347,7 @@ Die Kosten für die in der Bundesgesetzgebung vorgeschriebenen Kontrollen könne
 
 6
 
-1.07.2007
+1.01.2011
 
 Landwirtschaftsverordnung
 
@@ -366,6 +368,6 @@ tung und Förderung der Landwirtschaft in Kraft 2).
 1) AGS 1994, 3159
 2) 1. Januar 2001
 
-1.07.2007
+1.01.2011
 
 7
