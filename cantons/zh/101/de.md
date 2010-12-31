@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/120028/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/120033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Macht beruhen auf dem Grundsatz der Gewaltenteilung.
 ausüben.
 Art. 4 Der Kanton arbeitet mit den Gemeinden, den anderen ZusammenKantonen, dem Bund und, in seinem Zuständigkeitsbereich, mit dem arbeit
 Ausland zusammen.
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 1
 
@@ -136,10 +136,10 @@ Art. 15 Das Recht auf Gründung, Organisation und Besuch Schulfreiheit
 privater Bildungsstätten ist gewährleistet.
 Art. 16 Die Behörden sind verpflichtet, Petitionen zu prüfen und Petitionsrecht
 innert sechs Monaten dazu Stellung zu nehmen.
-Art. 17 Jede Person hat das Recht auf Zugang zu amtlichen Zugang zu
-Dokumenten, soweit nicht überwiegende öffentliche oder private amtlichen
+Art. 17 Jede Person hat das Recht auf Zugang zu amtlichen Doku- Zugang zu
+menten, soweit nicht überwiegende öffentliche oder private Interessen amtlichen
 Dokumenten
-Interessen entgegenstehen.
+entgegenstehen.
 Art. 18 1 Jede Person hat vor Gerichts- und Verwaltungsinstan- Verfahrensgarantien
 zen Anspruch auf rasche und wohlfeile Erledigung des Verfahrens.
 2 Die Parteien haben Anspruch auf einen begründeten Entscheid
@@ -149,7 +149,7 @@ mit Rechtsmittelbelehrung.
 Art. 19 1 Die Sozialziele der Bundesverfassung4 sind auch Sozial- Sozialziele
 ziele des Kantons und der Gemeinden.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 3
 
@@ -197,8 +197,8 @@ Kantonsverfassung
 5. Kapitel: Volksrechte
 A. Stimm- und Wahlrecht
 Art. 22 Das Stimm- und Wahlrecht und die weiteren politischen Stimm- und
-Rechte in Kantons- und Gemeindeangelegenheiten stehen allen Wahlrecht
-Schweizerinnen und Schweizern zu, die im Kanton wohnen, das 18. Lebensjahr zurückgelegt haben und in eidgenössischen Angelegenheiten
+Rechte in Kantons- und Gemeindeangelegenheiten stehen allen Schwei- Wahlrecht
+zerinnen und Schweizern zu, die im Kanton wohnen, das 18. Lebensjahr zurückgelegt haben und in eidgenössischen Angelegenheiten
 stimmberechtigt sind.
 B. Initiativrecht
 Art. 23 Mit einer Initiative kann jederzeit verlangt werden:
@@ -230,7 +230,7 @@ allgemeine Anregung behandelt.
 4 Hat sie die Form der allgemeinen Anregung, so bestimmt der
 Kantonsrat, in welcher Rechtsform sie umgesetzt wird.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 5
 
@@ -331,7 +331,7 @@ a. 3000 Stimmberechtigte (Volksreferendum);
 b. 12 politische Gemeinden, die Stadt Zürich oder die Stadt Winterthur (Gemeindereferendum);
 c. 45 Mitglieder des Kantonsrates (Kantonsratsreferendum).
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 7
 
@@ -340,8 +340,8 @@ c. 45 Mitglieder des Kantonsrates (Kantonsratsreferendum).
 Kantonsverfassung
 
 3 Die Volksabstimmung muss innert 60 Tagen nach der amtlichen
-Veröffentlichung des Kantonsratsbeschlusses schriftlich verlangt werden. Beim Kantonsratsreferendum beträgt die Frist 14 Tage ab
-Beschluss des Rates.
+Veröffentlichung des Kantonsratsbeschlusses schriftlich verlangt werden. Beim Kantonsratsreferendum beträgt die Frist 14 Tage ab Beschluss
+des Rates.
 4 Die Gemeinden bestimmen, welches Organ das Gemeindereferendum ergreifen kann. Die Stadt Zürich und die Stadt Winterthur
 können nur mit Beschluss ihres Parlaments das Referendum alleine
 ergreifen.
@@ -426,7 +426,7 @@ Art. 41 1 Die Amtsdauer der Behördenmitglieder beträgt vier Amtsdauer
 Jahre.
 2 Für die Richterinnen und Richter beträgt sie sechs Jahre.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 9
 
@@ -513,12 +513,14 @@ Art. 53
 Die Verhandlungen des Kantonsrates sind öffentlich.
 
 Öffentlichkeit
-der Verhandlungen
+der
+Verhandlungen
 
 Art. 54 1 Der Kantonsrat beschliesst über:
 Zuständigkeit
-zur Rechta. Vorlagen zur Änderung der Verfassung;
-setzung
+zur
+a. Vorlagen zur Änderung der Verfassung;
+Rechtsetzung
 b. Gesetze;
 c. interkantonale und internationale Verträge, soweit nicht der Regierungsrat zuständig ist.
 2 Vorbehalten bleiben die Volksrechte.
@@ -538,7 +540,7 @@ die Genehmigung der Staatsrechnung;
 die Veräusserung von Vermögenswerten über 3 Millionen Franken,
 die öffentlichen Zwecken dienen.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 11
 
@@ -562,8 +564,7 @@ Rechnung des Staatshaushaltes dienen. Er ist an den Gesamtbetrag
 der mit den Anträgen erzielbaren Saldoverbesserung gebunden.
 Parlamentarische Kontrolle
 
-Art. 57 1 Der Kantonsrat übt die Kontrolle über Regierung,
-Verwaltung und andere Träger öffentlicher Aufgaben sowie über den
+Art. 57 1 Der Kantonsrat übt die Kontrolle über Regierung, Verwaltung und andere Träger öffentlicher Aufgaben sowie über den
 Geschäftsgang der obersten kantonalen Gerichte aus.
 2 Das Gesetz bestimmt die dafür notwendigen Auskunfts- und
 Einsichtsrechte.
@@ -633,7 +634,7 @@ der Rechtsetzung. Er weist in seinen Berichten auf die langfristigen der Rechtse
 Art. 68 1 Der Regierungsrat erarbeitet den Budgetentwurf und Finanzbefugnisse
 die Staatsrechnung.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 13
 
@@ -687,9 +688,10 @@ e.
 f.
 g.
 
-Art. 72 1 Ist die öffentliche Sicherheit schwerwiegend gestört
-oder unmittelbar bedroht, so kann der Regierungsrat auch ohne
-gesetzliche Grundlage Massnahmen ergreifen und insbesondere Notverordnungen erlassen.
+Art. 72 1 Ist die öffentliche Sicherheit schwerwiegend gestört oder
+unmittelbar bedroht, so kann der Regierungsrat auch ohne gesetzliche
+Grundlage Massnahmen ergreifen und insbesondere Notverordnungen
+erlassen.
 2 Notverordnungen unterbreitet er unverzüglich dem Kantonsrat
 zur Genehmigung. Sie fallen spätestens ein Jahr nach ihrem Inkrafttreten dahin.
 
@@ -704,37 +706,33 @@ Art. 73 1 Die Gerichte entscheiden Streitsachen und Straffälle, Aufgaben und
 die ihnen das Gesetz zuweist. Das Gesetz kann ihnen weitere Auf- Stellung der
 Gerichte
 gaben übertragen.
-2 Die Gerichte sind in ihrer Rechtsprechung von den anderen
-Staatsgewalten unabhängig. Ein rechtskräftiger Entscheid einer
-Gerichtsinstanz kann von keiner der anderen Gewalten aufgehoben
-oder geändert werden.
+2 Die Gerichte sind in ihrer Rechtsprechung von den anderen Staatsgewalten unabhängig. Ein rechtskräftiger Entscheid einer Gerichtsinstanz kann von keiner der anderen Gewalten aufgehoben oder
+geändert werden.
 3 Unter der Leitung der obersten kantonalen Gerichte verwalten
 die Gerichte sich selbst. Das Gesetz sieht hierzu gemeinsame Organe
 der obersten kantonalen Gerichte vor.
-Art. 74 1 Die Gerichtsorganisation und das Verfahren gewähr- Grundsätze der
-Gerichtsleisten eine verlässliche und rasche Rechtsprechung.
+Art. 745 1 Die Gerichtsorganisation und das Verfahren gewähr- Grundsätze
+der Gerichtsleisten eine verlässliche und rasche Rechtsprechung.
 organisation
-2 Die obersten kantonalen Gerichte sind das Kassationsgericht, das
-Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
+2 Die obersten kantonalen Gerichte sind das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
 Art. 75 1 Der Kantonsrat wählt die Mitglieder und die Ersatz- Wahl
 mitglieder der für das gesamte Kantonsgebiet zuständigen Gerichte.
 Eine vom Kantonsrat bestimmte Kommission prüft die Kandidaturen.
 2 Die Mitglieder der übrigen Gerichte werden vom Volk, die
 Ersatzmitglieder von der übergeordneten Gerichtsinstanz gewählt.
-Art. 76 1 Für Zivil- und Strafverfahren sieht das Gesetz zwei Zivil- und Strafrechtspflege
-gerichtliche Instanzen vor.
+Art. 765 1 Für Zivil- und Strafverfahren sieht das Gesetz zwei Zivil- und Strafgerichtliche Instanzen vor. Das Gesetz sieht in begründeten Fällen rechtspflege
+Ausnahmen vor, wenn das Bundesrecht die Beurteilung durch eine
+einzige kantonale Instanz zulässt.
 2 Die zweite Instanz prüft umfassend, ob die Vorinstanz das Recht
 richtig angewandt hat. Sie muss bezüglich der Feststellung des Sachverhaltes mindestens offensichtliche Fehler richtig stellen können.
-3 Ist der Weiterzug an ein eidgenössisches Gericht nicht möglich, so
-kann das Gesetz eine dritte Instanz vorsehen. Diese überprüft die
-Entscheide auf Willkür und schwere Verfahrensmängel.
+3. . .
 Art. 77 1 Für Anordnungen, die im Verwaltungsverfahren ergan- Verwaltungsgen sind, gewährleistet das Gesetz die wirksame Überprüfung durch rechtspflege
 eine Rekursinstanz sowie den Weiterzug an ein Gericht. Das Gesetz
 sieht in begründeten Fällen Ausnahmen vor.
-2 In besonderen Fällen kann das Gesetz vorsehen, dass öffentlichrechtliche Ansprüche in einem gerichtlichen Verfahren geltend
-gemacht werden müssen.
+2 In besonderen Fällen kann das Gesetz vorsehen, dass öffentlichrechtliche Ansprüche in einem gerichtlichen Verfahren geltend gemacht
+werden müssen.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 15
 
@@ -824,7 +822,7 @@ Art. 86 1 Das Gesetz regelt die Volksrechte in der Gemeinde. Es Volksrechte in
 sieht insbesondere ein Initiativrecht, ein Referendumsrecht und ein der Gemeinde
 Anfragerecht vor.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 17
 
@@ -837,8 +835,7 @@ Kantonsverfassung
 Die Stimmberechtigten entscheiden an der Urne über:
 a. Ausgaben, die einen in der Gemeindeordnung festgelegten Betrag
 übersteigen;
-b. Geschäfte, die in Verfassung, Gesetz oder Gemeindeordnung
-besonders bezeichnet sind.
+b. Geschäfte, die in Verfassung, Gesetz oder Gemeindeordnung besonders bezeichnet sind.
 3 In der Gemeindeversammlung kann ein Drittel der anwesenden
 Stimmberechtigten verlangen, dass über einen Beschluss nachträglich
 an der Urne abgestimmt wird.
@@ -919,7 +916,7 @@ Art. 96 1 Zur dezentralen Erfüllung kantonaler Aufgaben ist der Dezentrale Aufg
 Kanton in Bezirke eingeteilt. Das Gesetz bezeichnet ihre Gebiete.
 2 Das Gesetz kann aus wichtigen Gründen für einzelne Aufgaben
 eine andere Gebietseinteilung vorsehen.
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 19
 
@@ -1009,7 +1006,7 @@ bedingungen für eine vielseitige, wettbewerbsfähige, soziale und Arbeit
 freiheitliche Wirtschaft. Sie berücksichtigen dabei insbesondere die
 Entwicklung kleiner und mittlerer Unternehmen sowie die Sozialpartnerschaft.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 21
 
@@ -1111,8 +1108,7 @@ Sport
 Art. 122 1 Kanton und Gemeinden sorgen für einen gesunden Grundsätze
 Finanzhaushalt.
 2 Kanton, Gemeinden und andere Organisationen des öffentlichen
-Rechts führen ihren Finanzhaushalt nach den Grundsätzen der
-Gesetzmässigkeit, der Sparsamkeit und der Wirtschaftlichkeit.
+Rechts führen ihren Finanzhaushalt nach den Grundsätzen der Gesetzmässigkeit, der Sparsamkeit und der Wirtschaftlichkeit.
 3 Budget und Rechnung richten sich nach den Grundsätzen der
 Transparenz, Vergleichbarkeit und Öffentlichkeit.
 4 Bei der Festlegung der Bemessungsgrundlagen von Abgaben und
@@ -1122,7 +1118,7 @@ Art. 123 1 Kanton und Gemeinden gleichen ihre Finanzhaushalte Haushaltsmittelfri
 Ausgleich vorsehen.
 2 Bilanzfehlbeträge werden innerhalb von fünf Jahren getilgt.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 23
 
@@ -1150,8 +1146,8 @@ c. die Wettbewerbsfähigkeit der Wirtschaft berücksichtigen;
 d. eine angemessene Vermögensbildung ermöglichen;
 e. Personen mit Unterhalts- und Unterstützungspflichten entlasten;
 f. Ehepaare gegenüber Unverheirateten nicht benachteiligen.
-4 Die Steuerprogression muss massvoll sein und darf eine
-bestimmte Höhe nicht übersteigen.
+4 Die Steuerprogression muss massvoll sein und darf eine bestimmte
+Höhe nicht übersteigen.
 5 Tiefe Einkommen und kleine Vermögen werden nicht besteuert.
 6 Steuerprivilegien zu Gunsten Einzelner sind unzulässig.
 
@@ -1212,7 +1208,7 @@ c. die staatlichen Leistungen;
 d. die Zuständigkeit und das Verfahren für die Wahl der Pfarrerinnen
 und Pfarrer sowie deren Amtsdauer.
 
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 25
 
@@ -1239,7 +1235,8 @@ b. die Aufsicht.
 11. Kapitel: Änderung der Kantonsverfassung
 Grundsätze
 
-Art. 132 1 Die Verfassung kann jederzeit ganz oder teilweise geändert werden.
+Art. 132 1 Die Verfassung kann jederzeit ganz oder teilweise
+geändert werden.
 2 Verfassungsvorlagen werden zweimal beraten.
 3 Verfassungsänderungen unterliegen der Volksabstimmung.
 
@@ -1308,7 +1305,7 @@ und werden nach dessen Vorschriften innert vier Jahren nach Inkrafttreten dieser
 2 Die Gemeinden legen innert vier Jahren nach Inkrafttreten dieser
 Verfassung fest, ab welchem Betrag ein Ausgabenbeschluss der
 Urnenabstimmung unterliegt (Art. 86 Abs. 2).
-1. 1. 09 - 63
+1. 1. 12 - 75
 
 27
 
@@ -1322,8 +1319,8 @@ Art. 144 Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser 
 
 Kirchen
 
-Art. 145 1 Die auf historischen Rechtstiteln beruhenden Leistungen des Staates an die kirchlichen Körperschaften bleiben bis zur gesetzlichen Neuregelung garantiert. Die Neuregelung dieser Leistungen
-orientiert sich an deren bisherigem Gesamtumfang.
+Art. 145 1 Die auf historischen Rechtstiteln beruhenden Leistungen des Staates an die kirchlichen Körperschaften bleiben bis zur
+gesetzlichen Neuregelung garantiert. Die Neuregelung dieser Leistungen orientiert sich an deren bisherigem Gesamtumfang.
 2 Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 3 Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den
 Zusammenschluss und die Auflösung von Kirchgemeinden gelten die
@@ -1336,6 +1333,9 @@ Vom Bund gewährleistet durch Bundesbeschluss vom 15. Dezember 2005
 (BBl 2006, 341; OS 61, 11).
 3 LS 131.1.
 4 SR 101.
+5 Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In
+Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss
+vom 29. September 2011 (BBl 2011, 7619).
 2
 
 28
