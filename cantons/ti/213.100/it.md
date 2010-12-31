@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "213.100"
 title: "Legge sull’organizzazione e la procedura in materia di tutele e curatele"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/119014/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/119017/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21571"
 format: "pdf"
 ---
@@ -375,11 +375,15 @@ impugnata.
 Contenuto del ricorso
 Art. 47
 Con il ricorso possono essere addotti fatti nuovi e proposti nuovi mezzi di prova.
-Appello
-Appello
+Ricorso al Tribunale di appello
+
+[3]
+
+Ricorso al Tribunale di appello
+[4]
 Art. 48
-Contro le decisioni dell’autorità di vigilanza sulle tutele è dato appello entro venti giorni alla
-Camera civile del Tribunale d’appello.
+Contro le decisioni dell’autorità di vigilanza sulle tutele è dato ricorso al Tribunale di appello
+entro trenta giorni.
 Norme diverse
 Mercede dei tutori e curatori
 Art. 49
@@ -389,8 +393,8 @@ Responsabilità sussidiaria del circondario
 Art. 50
 La responsabilità sussidiaria per danni cagionati da tutori, curatori, assistenti, rappresentanti e
 membri delle commissioni tutorie incombe, prima che allo Stato, ai comuni del circondario.
-Provvedimenti disciplinari
 
+Provvedimenti disciplinari
 Art. 51
 Il Consiglio di Stato stabilisce mediante regolamento le sanzioni disciplinari per tutori, curatori,
 rappresentanti, assistenti e membri delle commissioni tutorie.
@@ -403,10 +407,10 @@ immediatamente.
 Entrata in vigore
 Art. 53
 Trascorsi i termini per l’esercizio del referendum e ottenuta l’approvazione del Consiglio
-[3]
+[5]
 federale, la presente legge unitamente al suo allegato di modiﬁca di leggi, è pubblicata nel Bollettino
 ufficiale delle leggi e degli atti esecutivi.
-[4]
+[6]
 Il Consiglio di Stato ne stabilisce la data di entrata in vigore.
 
 Pubblicata nel BU 2000, 361.
@@ -415,8 +419,12 @@ Pubblicata nel BU 2000, 361.
 [2]
 [3]
 [4]
+[5]
+[6]
 
 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 130.
 Art. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 580.
+Titolo modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 324.
 Approvazione federale: 27.5.1999 - BU 2000, 367.
 Entrata in vigore: 1.1.2001 - BU 2000, 367.
