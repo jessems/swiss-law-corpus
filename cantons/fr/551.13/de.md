@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.13"
 title: "Verordnung über das Vorrücken und die Beförderung der Beamten und der Beamtinnen der Kantonspolizei"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21158/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/21162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4828"
 format: "pdf"
 ---
@@ -36,7 +36,9 @@ Kantonspolizei.
 2 Dieses Reglement legt die Anzahl der notwendigen Dienstjahre für ein
 Vorrücken fest.
 Art. 2
+
 Zuordnung der Posten und der Grade
+
 Die Sicherheits- und Justizdirektion bestimmt durch Weisungen im
 Einvernehmen mit dem Amt für Personal und Organisation die Zuordnung
 der Posten und der Grade der Kantonspolizei zur Einreihung der
@@ -46,11 +48,14 @@ Funktionen beim Staat.
 
 Kantonspolizei, Beförderung der Beamten – V
 
+Art. 3
+
 551.13
 
-Art. 3
 Definitionen
+
 1 Ein Vorrücken gemäss diesem Reglement ist die Erlangung einer höheren
+
 Klasse in der gleichen Referenz-Funktion nach Ablauf einer bestimmten
 Anzahl von Dienstjahren.
 2 Eine Beförderung gemäss diesem Reglement ist die Erlangung einer
@@ -59,6 +64,7 @@ hierarchisch höheren Funktion bei der Kantonspolizei.
 a) Bedingungen und Zuständigkeit
 Art. 4
 1 Unter Vorbehalt von Absatz 3 kommen die Beamtinnen und Beamten in
+
 den Genuss eines Vorrückens, wenn sie die folgenden Bedingungen
 erfüllen:
 a) Sie haben die in den Artikeln 5–17 dieser Verordnung festgelegte
@@ -83,48 +89,72 @@ insbesondere ist die Zustimmung des Amtes für Personal und Organisation
 erforderlich.
 4 Die Sicherheits- und Justizdirektion entscheidet über das Vorrücken auf
 Antrag des Kommandanten der Kantonspolizei.
+b) Gendarmerie
+Art. 5
 
+Polizisten
+
+1 Zum Polizisten II können diejenigen Polizisten III vorrücken, die ihre
+
+Funktion während mindestens 5 Jahren bekleidet haben.
 2
 
 Kantonspolizei, Beförderung der Beamten – V
 
 551.13
 
-b) Gendarmerie
-Art. 5
-Polizisten
-1 Zum Polizisten II können diejenigen Polizisten III vorrücken, die ihre
-Funktion während mindestens 5 Jahren bekleidet haben.
-2 Zum Polizisten I können diejenigen Polizisten II vorrücken, die ihre
+2
+
+Zum Polizisten I können diejenigen Polizisten II vorrücken, die ihre
 Funktion während mindestens 8 Jahren bekleidet haben.
 Art. 6
+
 Postenchef
+
 Zum Postenchef III können diejenigen Postenchefs IV vorrücken, die ihre
 Funktion während mindestens 8 Jahren bekleidet haben.
 Art. 7
+
 Regionschef
+
 Zum Regionschef I können diejenigen Regionschefs III und II vorrücken,
 die ihre Funktion während mindestens 2 Jahren bekleidet haben.
 Art. 8
+
 Chef der Verkehrspolizei
+
 Zum Chef der Verkehrspolizei I können diejenigen Chefs der
-Verkehrspolizei III und II vorrücken, die ihre Funktion während
-mindestens 2 Jahren bekleidet haben.
+Verkehrspolizei III und II vorrücken, die ihre Funktion während mindestens
+2 Jahren bekleidet haben.
 Art. 9
+
 Korpschef der Gendarmerie
+
 Zum Korpschef I können diejenigen Korpschefs III und II vorrücken, die
 ihre Funktion während mindestens 2 Jahren bekleidet haben.
-c) Sicherheitspolizei
+c) Kriminalpolizei
 Art. 10
+
 Inspektoren
+
 1 Zum Inspektor II können diejenigen Inspektoren III vorrücken, die ihre
-Funktion während mindestens 5 Jahren bekleidet haben
+
+Funktion während mindestens 5 Jahren bekleidet haben.
 2 Zum Inspektor I können diejenigen Inspektoren II vorrücken, die ihre
+
 Funktion während mindestens 8 Jahren bekleidet haben.
 Art. 11
 Gruppenchef
 Zum Gruppenchef II können diejenigen Gruppenchefs III vorrücken, die
 ihre Funktion während mindestens 8 Jahren bekleidet haben.
+Art. 12
+Sektorchef
+Zum Sektorchef I können diejenigen Sektorchefs III und II vorrücken, die
+ihre Funktion während mindestens 2 Jahren bekleidet haben.
+Art. 13
+Chef der Kriminalpolizei
+Zum Korpschef I können diejenigen Korpschefs III und II vorrücken, die
+ihre Funktion während mindestens 2 Jahren bekleidet haben.
 
 3
 
@@ -132,35 +162,31 @@ Kantonspolizei, Beförderung der Beamten – V
 
 551.13
 
-Art. 12
-Sektorchef
-Zum Sektorchef I können diejenigen Sektorchefs III und II vorrücken, die
-ihre Funktion während mindestens 2 Jahren bekleidet haben.
-Art. 13
-Chef der Sicherheitspolizei
-Zum Korpschef I können diejenigen Korpschefs III und II vorrücken, die
-ihre Funktion während mindestens 2 Jahren bekleidet haben.
 d) Stabsdienste, Personalwesen und Kommando
 Art. 14
 Gefangenenbegleiter
 1 Zum Gefangenenbegleiter II können diejenigen Gefangenenbegleiter III
-vorrücken, die ihre Funktion während mindestens 3 Jahren bekleidet
-haben.
+vorrücken, die ihre Funktion während mindestens 3 Jahren bekleidet haben.
 2 Zum Gefangenenbegleiter I können diejenigen Gefangenenbegleiter II
-vorrücken, die ihre Funktion während mindestens 5 Jahren bekleidet
-haben.
+vorrücken, die ihre Funktion während mindestens 5 Jahren bekleidet haben.
 Art. 15
 Hostessen
-1 Zur Hostesse II können diejenigen Hostessen III vorrücken, die ihre
+Zur Hostesse II können diejenigen Hostessen III vorrücken, die ihre
 Funktion während mindestens 5 Jahren bekleidet haben.
 2 Zur Hostesse I können diejenigen Hostessen II vorrücken, die ihre
 Funktion während mindestens 8 Jahren bekleidet haben.
+1
+
 Art. 16
+
 Sektorchef
+
 Zum Sektorchef I können diejenigen Sektorchefs II vorrücken, die ihre
 Funktion während mindestens 2 Jahren bekleidet haben.
 Art. 17
+
 Chef der Stabsdienste
+
 Zum Chef der Stabsdienste I können diejenigen Chefs der Stabsdienste III
 und II vorrücken, die ihre Funktion während mindestens 2 Jahren bekleidet
 haben.
@@ -168,6 +194,22 @@ haben.
 Art. 18
 Beförderungskriterien
 Über Beförderungen wird anhand folgender Kriterien entschieden:
+a) Eignung zur Ausübung der zu übernehmenden Funktion und des
+Postens;
+b) in der ausgeübten Funktion erhaltene Qualifikationen;
+c) subsidiär die Anzahl Dienstjahre.
+Art. 19
+
+Zuständigkeit
+
+1
+
+Die Beförderungen in Funktionen, die in der Klasse 23 und höher
+(Offiziere) der Gehaltsskala eingereiht sind, werden vom Staatsrat
+beschlossen.
+2 Die Beförderungen in Funktionen, die in tieferen Klassen als 23
+eingereiht sind, werden von der Sicherheits- und Justizdirektion auf Antrag
+des Kommandanten der Kantonspolizei beschlossen.
 
 4
 
@@ -175,18 +217,6 @@ Kantonspolizei, Beförderung der Beamten – V
 
 551.13
 
-a) Eignung zur Ausübung der zu übernehmenden Funktion und des
-Postens;
-b) in der ausgeübten Funktion erhaltene Qualifikationen;
-c) subsidiär die Anzahl Dienstjahre.
-Art. 19
-Zuständigkeit
-1 Die Beförderungen in Funktionen, die in der Klasse 23 und höher
-(Offiziere) der Gehaltsskala eingereiht sind, werden vom Staatsrat
-beschlossen.
-2 Die Beförderungen in Funktionen, die in tieferen Klassen als 23
-eingereiht sind, werden von der Sicherheits- und Justizdirektion auf Antrag
-des Kommandanten der Kantonspolizei beschlossen.
 4. Schlussbestimmungen
 Art. 20
 1 Das Reglement vom 9. Juni 1998 über das Vorrücken und die
