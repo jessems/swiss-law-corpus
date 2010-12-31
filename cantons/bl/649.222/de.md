@@ -1,135 +1,252 @@
 ---
 jurisdiction: "BL"
 number: "649.222"
-title: "Vereinbarung zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Aufteilung der Kosten für die Gewährung des Teuerungsausgleichs auf Renten von ehemaligen Mitarbeitenden der Fachhochschule beider Basel (FHBB) und der Hochschule für Pädagogik und Soziale Arbeit beider Basel (HPSA-BB) im Rahmen der Anschlussverhältnisse zur Basellandschaftlichen Pensionskasse (BLPK) und der Anschlussverträge zur Pensionskasse Basel-Stadt (PKBS)"
+title: "Vereinbarung zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Trennung der bikantonalen Verantwortung für die Rentnerinnen und Rentner der ehemaligen Fachhochschule beider Basel (FHBB) und der ehemaligen Hochschule für Pädagogik und Soziale Arbeit beider Basel (HPSA-BB) im Rahmen der Anschlussverhältnisse zur Basellandschaftlichen Pensionskasse (BLPK) und der Anschlussverträge zur Pensionskasse Basel-Stadt (PKBS)"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/16460/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/252977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3819"
 format: "pdf"
 ---
 
+1
+
+649.222
+
 Vereinbarung zwischen den Kantonen Basel-Landschaft
-und Basel-Stadt über die Aufteilung der Kosten für die
-Gewährung des Teuerungsausgleichs auf Renten von
-ehemaligen Mitarbeitenden der Fachhochschule beider
-Basel (FHBB) und der Hochschule für Pädagogik und
-Soziale Arbeit beider Basel (HPSA-BB) im Rahmen der
-Anschlussverhältnisse zur Basellandschaftlichen Pensionskasse (BLPK) und der Anschlussverträge zur Pensionskasse Basel-Stadt (PKBS)
-
+und Basel-Stadt über die Trennung der bikantonalen
+Verantwortung für die Rentnerinnen und Rentner der
+ehemaligen Fachhochschule beider Basel (FHBB) und der
+ehemaligen Hochschule für Pädagogik und Soziale Arbeit
+beider Basel (HPSA-BB) im Rahmen der
+Anschlussverhältnisse zur Basellandschaftlichen
+Pensionskasse (BLPK) und der Anschlussverträge zur
+Pensionskasse Basel-Stadt (PKBS)
+Vom 7. Dezember 2010 (Stand 1. Januar 2011)
+Der Kanton Basel-Landschaft und der Kanton Basel-Stadt vereinbaren1):
+§ 1
+Zweck
 1
-
-SGS-Nr.
-
-649.222
-
-Vom 22. Dezember 2009
-
-GS-Nr.
-
-36.1322
-
-GS 36.1322
-
-Erlass-Datum
-
-22. Dezember 2009
-
-In Kraft seit
-
-1. Januar 2006
-
-Inkrafttreten der
-letzten Änderung
-
---
-
-Erlasstitel
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-
-649.222
-
-Vereinbarung
-zwischen den Kantonen Basel-Landschaft und Basel-Stadt über die Aufteilung der
-Kosten für die Gewährung des Teuerungsausgleichs auf Renten von ehemaligen
-Mitarbeitenden der Fachhochschule beider Basel (FHBB) und der Hochschule für
-Pädagogik und Soziale Arbeit beider Basel (HPSA-BB) im Rahmen der
-Anschlussverhältnisse zur Basellandschaftlichen Pensionskasse (BLPK) und der
-Anschlussverträge zur Pensionskasse Basel-Stadt (PKBS)
-
-1.
+Die vorliegende Vereinbarung regelt die Bedingungen für die Trennung der
+bikantonalen Verantwortung zwischen den Kantonen Basel-Landschaft und
+Basel-Stadt für die Bestände der Renterinnen und Rentner der ehemaligen
+Fachhochschule beider Basel (FHBB) und der ehemaligen Hochschule für Pädagogik und Soziale Arbeit beider Basel (HPSA-BB) im Rahmen der Anschlussverhältnisse zur Basellandschaftlichen Pensionskasse (BLPK) und der
+Anschlussverträge zur Pensionskasse Basel-Stadt (PKBS) gemäss Anhang 1.
+2
+Die bikantonale Verantwortung betrifft die Verpflichtungen, welche mit dem
+Verbleib der Rentnerinnen und Rentner der FHNW und ihrer Vorgängerinstitutionen in ihren bisherigen Pensionskassen zum Tragen kommen.
+§ 2
 Grundsatz
-Gemäss § 36 Absatz 8 des Vertrags zwischen den Kantonen Aargau, BaselLandschaft, Basel-Stadt und Solothurn über die Fachhochschule Nordwestschweiz (FHNW ) vom 27. Oktober / 9. November 2004 (Staatsvertrag FHNW )
-übernehmen ab dem Zeitpunkt der Errichtung der FHNW die Kantone BaselLandschaft und Basel-Stadt die Kosten für die Gewährung des Teuerungsausgleichs auf Renten von ehemaligen Mitarbeitenden der FHBB und der HPSA-BB.
-Über die Aufteilung der Kosten einigen sie sich in der vorliegenden Vereinbarung.
-2.
+1
+Die Regierungen der Trägerkantone haben basierend auf dem Vertrag zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt und Solothurn
+über die Fachhochschule Nordwestschweiz (FHNW) vom 27. Oktober / 9. November 20042) mit Beschlüssen vom 26. Mai 2009 und vom 23. Juni 2009 3)
+dem Verbleib der Rentenbezügerinnen und -bezüger in ihrer bisherigen Vorsorgeeinrichtung zugestimmt.
+
+1) Beschlossen am 30. November / 7. Dezember 2010
+2) BL: GS 35.803, SGS 649.22; BS: SGS 428.100
+3) BL: RRB Nr. 808 vom 26.05.2009 bzw. RRB Nr. 988 vom 23.06.2009; BS: RRB Nr. 09/17/51 vom 26.05.2009 bzw. RRB
+Nr. 09/21/44 vom 23.06.2009.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0358
+
+2
+
+649.222
+
+Die Kantone Basel-Landschaft und Basel-Stadt übernehmen für die ehemaligen Mitarbeitenden der FHBB und der HPSA-BB die Verpflichtungen, welche
+mit dem Verbleib der Rentnerinnen und Rentner in ihren bisherigen Pensionskassen anfallen.
+2
+
+§ 3
 Geltungsbereich
-Die Vereinbarung gilt für den Teuerungsausgleich auf Renten, welche ehemalige Mitarbeitende der FHBB und der HPSA-BB ab dem 1. Januar 2006 im Rahmen der Anschlussverhältnisse zur BLPK und der Anschlussverträge zur PKBS
-gemäss Anhang 1 beziehen.
-2
-Die Vereinbarung gilt im W eiteren für den Teuerungsausgleich auf Renten von
-Mitarbeitenden der FHNW , deren Rentenbezug im Rahmen der Anschlussverhältnisse zur BLPK und der Anschlussverträge zur PKBS gemäss Anhang 1
-ab dem 1. Januar 2006 bis zum Zeitpunkt des Übertritts aller Mitarbeitenden der
-FHNW in eine neue Vorsorgelösung begonnen hat resp. beginnen wird.
-
 1
-
-3.
-Gewährung und Höhe des Teuerungsausgleichs
+Die Vereinbarung gilt für die Bestände der ehemaligen FHBB und HPSA-BB
+in den Anschlussverhältnissen zur BLPK und der Anschlussverträgen zur
+PKBS gemäss Anhang 1.
+2
+Die Vereinbarung gilt im Weiteren für den Bestand der FHNW im Rahmen der
+Anschlussverträge zur BLPK (AG Nr. 21200, Debitoren-Nr. 103302) gemäss
+Anhang 1.
+§ 4
+Trennung der bikantonalen Verantwortung
 1
-Für die Gewährung eines Teuerungsausgleichs gelten die Bestimmungen der
-in Anhang 1 genannten Anschlussverhältnisse und Anschlussverträge.
+Der Kanton Basel-Landschaft übernimmt per 1. Januar 2011 die alleinige Verantwortung für die Bestände gemäss § 3 im Rahmen der Anschlussverhältnisse zur BLPK.
 2
-Die Höhe eines allfälligen Teuerungsausgleichs auf Renten aus den Anschlussverträgen zur PKBS gemäss Anhang 1 richtet sich nach der Höhe des Teuerungsausgleichs, der im gleichen Bezugsjahr dem Staatspersonal des Kantons
-Basel-Stadt gewährt wird.
-4.
-Verteilschlüssel
-Als Verteilschlüssel für die Aufteilung der Kosten für die Gewährung des Teue-
-
-1
-
-84 - 1.1.2010
-
-2
-
-649.222
-
-rungsausgleichs auf die Renten werden die in den Staatsverträgen zur FHBB
-bzw. HPSA-BB zwischen den Kantonen Basel-Landschaft und Basel-Stadt
-festgelegten mehrjährigen Kostenschlüssel angewendet.
-2
-Für ehemalige Mitarbeitende der FHBB beträgt der Verteilschlüssel 67.66% zu
-Lasten des Kantons Basel-Landschaft und 32.34% zu Lasten des Kantons BaselStadt.
+Der Kanton Basel-Stadt übernimmt per 1. Januar 2011 die alleinige Verantwortung für die Bestände gemäss § 3 im Rahmen der Anschlussverträge zur
+PKBS.
 3
-Für ehemalige Mitarbeitende der HPSA-BB beträgt der Verteilschlüssel 60.32%
-zu Lasten des Kantons Basel-Landschaft und 39.68% zu Lasten des Kantons
-Basel-Stadt.
+Die in Absatz 1 und 2 dieses Paragraphen festgelegten Verantwortungen umfassen insbesondere die Verpflichtungen, die aufgrund der rechtlichen Bestimmungen der BLPK bzw. der PKBS betreffend Teilliquidationen durch den Verbleib der Bestände gemäss § 3 in ihren bisherigen Pensionskassen zum Tragen kommen.
 4
-Für ehemalige Mitarbeitende der FHNW gemäss Artikel 2 Absatz 2 gilt entsprechend ihrer Zugehörigkeit zu den Anschlussverhältnissen bei der FHNW der
-Verteilschlüssel gemäss Artikel 4 Absatz 2 oder Absatz 3.
-5.
-Dauer
-Die Vereinbarung gilt ordentlicherweise während der in § 36 Absatz 1 des
-Staatsvertrags FHNW festgelegten Übergangsfrist..
-2
-Sobald die FHNW gemäss § 36 Absatz 2 des Staatsvertrags FHNW einen
-Anschlussvertrag mit einer Pensionskasse abgeschlossen hat, einigen sich die
-Kantone Basel-Landschaft und Basel-Stadt über allfällige Änderungen.
-3
-W erden keine Änderungen vorgenommen, verlängert sich die Dauer der Vereinbarung bis zum Zeitpunkt, an dem keine Renten gemäss Artikel 2 mehr ausbezahlt werden.
+Über die Erfüllung dieser Verpflichtungen einigen sich die Vereinbarungskantone mit ihrer jeweiligen Kasse.
+§ 5
+Abgeltung des Risikotransfers
 1
+Durch die Trennung der bikantonalen Verantwortung gemäss § 4 kommt es
+zu einer Zunahme des Anlagerisikos für den Kanton Basel-Landschaft.
+2
+Dieses zusätzliche Risiko wird vom Kanton Basel-Stadt ausgeglichen.
+3
+Der Kanton Basel-Stadt entrichtet für diesen Ausgleich der BLPK zu Gunsten
+des Kantons Basel-Landschaft 17% der Höhe des zu transferierenden Risikokapitals zu Gunsten der Bestände gemäss § 3, für die der Kanton Basel-Landschaft die Verantwortung übernimmt.
+4
+Die Höhe des Risikotransfers wird auf der Basis der Höhe der Vorsorgekapitalien und der technischen Rückstellungen per 31. Dezember 2010 gemäss
+den Beschlüssen der Regierungen der Vereinbarungspartner vom 26. Mai
+2009 und vom 23. Juni 20094) berechnet.
+4) BL: RRB Nr. 808 vom 26.05.2009 bzw. RRB Nr. 988 vom 23.06.2009; BS: RRB Nr. 09/17/51 vom 26.05.2009 bzw. RRB
+Nr. 09/21/44 vom 23.06.2009.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0358
 
 3
 
 649.222
+
+§ 6
+
+Aufgelaufene, im Umlageverfahren finanzierte Rententeuerung
+in der BLPK
+1
+Der Kanton Basel-Stadt beteiligt sich an der Finanzierung der aufgelaufenen,
+im Umlageverfahren finanzierten Rententeuerung.
+2
+Der Kanton Basel-Stadt entrichtet der BLPK zu Gunsten des Kantons BaselLandschaft 117% des noch zu berechnenden prozentualen Anteils der Vorsorgekapitalien und der Rückstellungen der im Umlageverfahren finanzierten und
+bis zum 31. Dezember 2010 aufgelaufenen Teuerung zu Gunsten der Bestände gemäss § 3.
+3
+Die Höhe dieses prozentualen Anteils entspricht der Höhe des prozentualen
+Anteils der Vorsorgekapitalien und Rückstellungen zu Gunsten der Bestände
+gemäss § 3 im Rahmen der Anschlussverhältnisse zur BLPK, für die der
+Kanton Basel-Stadt bis zum 31. Dezember 2010 verantwortlich ist.
+4
+Das prozentuale Verhältnis der bisherigen Verantwortungen zwischen den
+Kantonen Basel-Landschaft und Basel-Stadt für die Vorsorgekapitalien zu
+Gunsten der Bestände gemäss § 3 im Rahmen der Anschlussverhältnisse zur
+BLPK wird per 31. Dezember 2010 definitiv festgelegt gemäss § 5 Absatz 4.
+§ 7
+Finanzierung allfälliger künftiger Rententeuerungen
+1
+Eine zeitlich begrenzte Ausnahme der Trennung der bikantonalen Verantwortung gemäss § 4 betrifft die Finanzierung allfälliger künftiger Rententeuerungen
+für die Bestände gemäss § 3 im Rahmen der Anschlussverhältnisse zur BLPK.
+2
+Eine künftige Rententeuerung, die zu Gunsten der Bestände gemäss § 3 von
+der BLPK ausbezahlt wird, wird vom Kanton Basel-Stadt gemäss dem Vorgehen von § 6 Absatz 2 mitfinanziert.
+3
+Dieser Paragraph gilt bis zu einer allfälligen Änderung der gesetzlichen Rahmenbedingungen für die BLPK betreffend Finanzierung der Rententeuerung,
+längstens jedoch bis zum 31. Dezember 2020.
+§ 8
+Umsetzung
+1
+Für die Umsetzung der Vereinbarung sind die Bildungs-, Kultur- und Sportdirektion des Kantons Basel-Landschaft und das Erziehungsdepartement des
+Kantons Basel-Stadt zuständig.
+§ 9
+Zahlungsfristen
+1
+Der Ausgleich des Risikotransfers gemäss § 6 durch den Kanton Basel-Stadt
+erfolgt per 31. März 2011.
+2
+Der Beitrag des Kantons Basel-Stadt zur Finanzierung der bis 31. Dezember
+2010 aufgelaufenen Rententeuerung gemäss § 6 Absatz 2 wird per 31. März
+2011 fällig.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0358
+
+4
+
+649.222
+
+Der Beitrag des Kantons Basel-Stadt zur Finanzierung einer künftigen Rententeuerung gemäss § 7 Absatz 2 wird per 31. März des Jahres einer erstmaligen Auszahlung der Rententeuerung fällig.
+3
+
+§ 10
+Ausschluss weiterer Ansprüche
+1
+Mit dem Inkrafttreten dieser Vereinbarung werden sämtliche weiteren Ansprüche ausgeschlossen, die sich aus der Trennung der bikantonalen Verantwortung gemäss § 4 zwischen den Vereinbarungskantonen ergeben könnten.
+§ 11
+Inkrafttreten
+1
+Die Vereinbarung tritt auf den 1. Januar 2011 in Kraft5).
+
+Anhang 1
+
+5) Diese Vereinbarung ersetzt jene vom 22. Dezember 2009, GS 36.1322.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0358
+
+649.222
+
+5
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+07.12.2010
+
+01.01.2011
+
+Erlass
+
+Erstfassung
+
+GS 37.0358
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0358
+
+649.222
+
+6
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+07.12.2010
+
+01.01.2011
+
+Erstfassung
+
+GS 37.0358
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0358
+
+1
+
+Anhang zu SGS 649.222, Stand 01.01.2011
 
 Anhang 1
 BLPK:
 Anschlussverhältnis AG-Nr. 21000 für Mitarbeitende der ehemaligen FHBB
 (Debitoren-Nr. 103278)
 BLPK:
-Anschlussvertrag AG-Nr. Nr. 21100 für Mitarbeitende der ehemaligen HPSA-BB
+Anschlussverträge AG-Nr. Nr. 21100 für Mitarbeitende der ehemaligen HPSA-BB
 (Debitoren-Nr. 103287)
 Zu AG-Nr. 21000 und 21100: Administrativer Mandant für Mitarbeitende der
 FHNW mit Eintritt seit 1.1.2006 (AG Nr. 21200, Debitoren-Nr. 103302)
@@ -138,10 +255,3 @@ Anschlussvertrag AG-Nr. 3204 für Mitarbeitende der ehemaligen FHBB (geschlossen
 PKBS:
 Anschlussvertrag AG-Nr. 3260 für Mitarbeitende der ehemaligen HPSA-BB
 (geschlossener Bestand)
-
-6.
-Schlussbestimmungen
-1
-Die Vereinbarung tritt rückwirkend auf den 1. Januar 2006 in Kraft.
-
-84 - 1.1.2010
