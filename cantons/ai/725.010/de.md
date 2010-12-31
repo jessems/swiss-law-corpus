@@ -3,23 +3,25 @@ jurisdiction: "AI"
 number: "725.010"
 title: "Strassenverordnung"
 lang: "de"
-version: "2004-10-25"
-source: "https://www.lexfind.ch/tolv/187763/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1330"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
-747
+725.010
 
 Strassenverordnung (StrV)
 vom 30. November 19981
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872 und
 Art. 58 des Strassengesetzes vom 26. April 1998 (StrG),2
 beschliesst:
+
 l. Allgemeine Bestimmungen
 
 Art. 13
@@ -49,51 +51,56 @@ Strassenverzeichnis
 
 2
 
-Erstellung und Nachführung des Verzeichnisses erfolgen in Absprache mit den Bezirken. Diese stellen dem Departement die notwendigen Unterlagen zur Verfügung
-und melden diesem insbesondere auch sämtliche Mutationen.
-Art. 35
-1
+Erstellung und Nachführung des Verzeichnisses erfolgen in Absprache mit den
+Bezirken. Diese stellen dem Departement die notwendigen Unterlagen zur Verfügung und melden diesem insbesondere auch sämtliche Mutationen.
+Art. 2a5
+Staatsstrassen sind:
+a. Alle Hauptstrassen;
 
-Als Bestandteile der Strassen, Wege und Plätze gelten insbesondere:
-
-1 Mit Revision vom 25. Oktober 2004.
+1 Mit Revisionen vom 25. Oktober 2004 und 8. Februar 2010.
 2 Titel und Ingress abgeändert durch GrRB vom 25. Oktober 2004.
 3 Abgeändert durch GrRB vom 25. Oktober 2004.
 4 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
-5 Abgeändert (Abs. 3) durch GrRB vom 25. Oktober 2004.
+5 Eingefügt durch GrRB vom 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
+
+Staatsstrassen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+
+725.010
+
+b.
+
+c.
+d.
+
+2
+
+Strassen, die den Kanton verlassen und ausserhalb des Kantons als Staatsbzw. Kantonsstrasse oder als Gemeindestrasse mit regionaler oder überregionaler Verbindungsfunktion weitergeführt werden;
+Verbindungsstrassen von Ortschaft zu Ortschaft, wobei jede Ortschaft nur Anrecht auf die Aufnahme einer Verbindungsstrasse ins Staatsstrassennetz hat;
+Strassen, welche touristische Ziele oder Ausgangspunkte zu diesen erschliessen.
+Art. 31
 
 Bestandteile der
 Strasse
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+1
 
-747
-
-a.
-
-b.
-c.
-
-d.
-e.
-
-2
-
-Fahrbahnen, Plätze, Trottoirs, Gehwege, Radstreifen, Parkierungsflächen,
+Als Bestandteile der Strassen, Wege und Plätze gelten insbesondere:
+a. Fahrbahnen, Plätze, Trottoirs, Gehwege, Radstreifen, Parkierungsflächen,
 Grünstreifen, Fuss- und Radwege, soweit sie mit einer Strasse im Zusammenhang stehen bzw. dieselbe Funktion erfüllen;
-Ausweichstellen, Haltebuchten für den öffentlichen und privaten Verkehr, Busspuren;
-Strassenkörper, für die Strasse nötige Kunstbauten wie Brücken, Durchlässe
+b. Ausweichstellen, Haltebuchten für den öffentlichen und privaten Verkehr, Busspuren;
+c. Strassenkörper, für die Strasse nötige Kunstbauten wie Brücken, Durchlässe
 und Stützmauern, Böschungen, Strassengräben und -entwässerungsanlagen,
 öffentliche Beleuchtungsanlagen, Mittelstreifen und Bankette, Verkehrsinseln,
 Wendeschleifen, Schutzbauten und Sicherheitsanlagen im Interesse der Strasse bzw. der Strassenbenützer, Strassensignalisationen;
-bauliche Massnahmen und Bepflanzungen zur Verkehrsberuhigung oder -lenkung sowie zur Einpassung in das Orts- und Landschaftsbild;
-Massnahmen nach dem Umweltschutz- und Naturschutzrecht, soweit sie an
-der Strasse umgesetzt werden.
-
+d. bauliche Massnahmen und Bepflanzungen zur Verkehrsberuhigung oder -lenkung sowie zur Einpassung in das Orts- und Landschaftsbild;
+e. Massnahmen nach dem Umweltschutz- und Naturschutzrecht, soweit sie an der
+Strasse umgesetzt werden.
 2
 
 Einfriedungen entlang von Strassen gelten als Bestandteil der Strasse, wenn sie
-ausschliesslich im Interesse der Strassenbenützer erstellt werden müssen oder
+ausschliesslich im Interesse der Strassenbenützer* erstellt werden müssen oder
 wenn der Strasseneigentümer zu ihrer Erstellung vertraglich verpflichtet ist.
 3
 
@@ -111,40 +118,36 @@ Wer Strassen übermässig beansprucht, hat in Absprache mit dem Strasseneigentü
 2
 
 Wer Strassen übermässig verschmutzt, hat diese unverzüglich zu reinigen.
+
+1 Abgeändert (Abs. 3) durch GrRB vom 25. Oktober 2004.
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+3
+
+725.010
+
 Art. 5
+Kommt der Verursacher trotz Aufforderung der Pflicht zur Behebung eines Schadens oder zur Reinigung der Strasse nicht nach, so ist der Strasseneigentümer zur
+Ersatzvornahme auf Kosten des Verursachers berechtigt.
 
 Ersatzvornahme
 
-Kommt der Verursacher trotz Aufforderung der Pflicht zur Behebung eines Schadens oder zur Reinigung der Strasse nicht nach, so ist der Strasseneigentümer zur
-Ersatzvornahme auf Kosten des Verursachers berechtigt.
 Art. 6
-
-Beschränkung
-des Gemeingebrauchs
-
 Der Gemeingebrauch kann beschränkt oder aufgehoben werden, wenn insbesondere folgende Gründe es gebieten:
 a. Schutz von Verkehrsteilnehmern;
 b. Bedürfnisse des öffentlichen Verkehrs;
 c. Bau- und Unterhaltsarbeiten;
+d. Durchführung von Veranstaltungen;
+e. Umweltschutz;
+f. Schutz von Orts- und Quartierzentren sowie von Wohngebieten;
+g. Ortsbild- und Heimatschutz sowie Natur- und Landschaftsschutz;
+h. Bedürfnisse von Land- und Forstwirtschaft.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-3
+Beschränkung
+des Gemeingebrauchs
 
-d.
-e.
-f.
-g.
-h.
-
-747
-
-Durchführung von Veranstaltungen;
-Umweltschutz;
-Schutz von Orts- und Quartierzentren sowie von Wohngebieten;
-Ortsbild- und Heimatschutz sowie Natur- und Landschaftsschutz;
-Bedürfnisse von Land- und Forstwirtschaft.
 Art. 7
-
 Eine Bewilligung für gesteigerten Gemeingebrauch ist insbesondere einzuholen für:
 a. Veranstaltungen;
 b. das vorübergehende Aufstellen von Verkaufs- und Informationsständen;
@@ -168,7 +171,8 @@ Es können zudem Sicherheiten und Vorschüsse verlangt werden.
 Art. 9
 
 Die Bewilligung kann entschädigungslos entzogen werden, wenn Bedingungen und
-Auflagen oder andere Vorschriften nicht eingehalten werden oder wenn wichtige öffentliche oder private Interessen es erfordern.
+Auflagen oder andere Vorschriften nicht eingehalten werden oder wenn wichtige
+öffentliche oder private Interessen es erfordern.
 
 c. Bewilligungsentzug
 
@@ -176,6 +180,19 @@ Art. 102
 1
 
 Sind vom gesteigerten Gemeingebrauch mehrere Bezirke betroffen, so ist das Gesuch um Erteilung der Bewilligung bei jenem Bezirk einzureichen, der von der Veranstaltung am meisten betroffen ist.
+1 Abgeändert (Marginalie) durch GrRB vom 25. Oktober 2004.
+2 Abgeändert (Abs. 3) durch GrRB vom 25. Oktober 2004.
+
+Koordination
+zwischen
+Bezirken
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+
+725.010
+
+4
+
 2
 
 Der betreffende Bezirk entscheidet über das Gesuch, eingeschlossen die Erhebung
@@ -186,20 +203,6 @@ Kommt zwischen den betroffenen Bezirken keine einvernehmliche Lösung zustande, 
 das Departement weitergeleitet. Dessen Entscheid kann neben dem Gesuchsteller
 auch von jedem direkt betroffenen Bezirk mit Rekurs bei der Standeskommission
 angefochten werden.
-
-1 Abgeändert (Marginalie) durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Abs. 3) durch GrRB vom 25. Oktober 2004.
-
-Koordination
-zwischen
-Bezirken
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-747
-
-4
-
 Art. 11
 Sondernutzung
 
@@ -235,34 +238,37 @@ Projektänderungen
 
 1
 
-Wird ein Strassenprojekt nach erfolgter Planauflage wesentlich geändert, so ist erneut das Planverfahren nach Art. 21 ff. StrG durchzuführen.
+Wird ein Strassenprojekt nach erfolgter Planauflage wesentlich geändert, so ist
+erneut das Planverfahren nach Art. 21 ff. StrG durchzuführen.
+
+1 Abgeändert durch GrRB vom 25. Oktober 2004.
+2 Abgeändert durch GrRB vom 25. Oktober 2004.
+3 Abgeändert durch GrRB vom 25. Oktober 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+5
+
+725.010
+
 2
 
 Bei unbedeutenden Projektänderungen sind die betroffenen Grundeigentümer mit
 schriftlicher Anzeige unter Eröffnung einer Einsprachemöglichkeit im Sinne von
 Art. 27 und 28 StrG in Kenntnis zu setzen.
 Art. 15
-Behandlung
-im Richtplan
-
 1
 
 Grössere Strassenneubauten setzen voraus, dass das Vorhaben im Richtplan des
 Kantons oder des Bezirks bzw. der Feuerschaugemeinde vorgesehen ist.
 
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
-2 Abgeändert durch GrRB vom 25. Oktober 2004.
-3 Abgeändert durch GrRB vom 25. Oktober 2004.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-5
-
-747
+Behandlung
+im Richtplan
 
 2
 
 Vorhaben für den Ausbau oder die Korrektion bestehender Strassen sind in den
-Richtplänen zu behandeln, wenn sie wichtige öffentliche oder private Interessen berühren. Dies ist namentlich der Fall, wenn das Vorhaben:
+Richtplänen zu behandeln, wenn sie wichtige öffentliche oder private Interessen
+berühren. Dies ist namentlich der Fall, wenn das Vorhaben:
 a. einen erheblichen Bedarf an Kulturland aufweist oder eine wesentliche Waldrodung erfordert;
 b. Naturschutzzonen berührt oder in einem Landschaftsschutzgebiet liegt;
 c. zu einem wesentlich höheren Verkehrsaufkommen oder zu höheren Verkehrsgeschwindigkeiten führen kann und davon Wohngebiete unmittelbar betroffen
@@ -286,15 +292,32 @@ IV. Verhältnis zu angrenzenden Grundstücken
 Art. 172
 Ohne besondere Vorschriften gelten folgende Strassenabstände:
 a. Für ober- und unterirdische Bauten und Anlagen:
-– 6.00 m bei Durchgangs- und Hauptverkehrsstrassen sowie bei Sammelstrassen;
+– 6.00 m bei Staatsstrassen sowie bei Sammelstrassen;
 – 5.00 m bei Erschliessungsstrassen;
 – 3.00 m bei den übrigen Strassen;
 b. für Bäume: 4.00 m ab Stockgrenze;
 c. für Wälder: 2.00 m ab Waldgrenze;
 d. für Einfriedungen und Stützmauern sowie für Böschungen mit einer Neigung
-über 45o: bis 1.50 m Höhe 0.30 m, über 1.50 m Höhe zusätzlich die Hälfte der
+o
+über 45 : bis 1.50 m Höhe 0.30 m, über 1.50 m Höhe zusätzlich die Hälfte der
 Mehrhöhe;
-e. für Ablagerungen wie Holzstapel, Baumaterialien u.ä.: 2.00 m.
+1 Abgeändert durch GrRB vom 25. Oktober 2004.
+2 Abgeändert (Abs. 1 lit. b und c sowie Abs. 2) durch GrRB vom 25. Oktober 2004. Abgeändert (Abs. 1
+lit. a) durch GrRB vom 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
+
+Strassenabstand
+a. im Allgemeinen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+
+725.010
+
+e.
+
+6
+
+für Ablagerungen wie Holzstapel, Baumaterialien u.ä.: 2.00 m.
+
 2
 
 Bei der Pflanzung von Lebhägen und Sträuchern sind die Abstände so zu wählen,
@@ -303,18 +326,6 @@ dass die Bedingungen von Art. 21 dieser Verordnung jederzeit erfüllt werden kö
 
 Entlang von Trottoirs dürfen Einfriedungen und Stützmauern sowie Böschungen an
 die Grenze gesetzt werden.
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
-2 Abgeändert (Abs. 1 lit. b und c sowie Abs. 2) durch GrRB vom 25. Oktober 2004.
-
-Strassenabstand
-a. im Allgemeinen
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-
-747
-
-6
-
 Art. 181
 b. Wirkung
 
@@ -346,7 +357,8 @@ d. Ausnahmen
 
 1
 
-Von Art. 17 dieser Verordnung abweichende, grössere oder kleinere Abstände können mit Baulinien gemäss Art. 30 StrG festgelegt werden.
+Von Art. 17 dieser Verordnung abweichende, grössere oder kleinere Abstände
+können mit Baulinien gemäss Art. 30 StrG festgelegt werden.
 2
 
 Grössere oder kleinere Abstände können auch im Einzelfall verfügt bzw. bewilligt
@@ -354,28 +366,28 @@ werden, wenn die Verkehrssicherheit es erfordert bzw. dadurch nicht beeinträcht
 wird. Für solche Ausnahmen ist das Departement zuständig.
 3
 
-Für Bauten und Anlagen sowie Bäume und andere Bepflanzungen, die dem Verkehr
-dienen bzw. Bestandteil der Strasse im Sinne von Art. 3 dieser Verordnung sind,
-gelten keine Abstandsvorschriften.
-Art. 21
-e. Lichtraum
-
-1
-
-Pflanzen dürfen nicht in den Lichtraum der Strasse ragen und sind vom Grundeigentümer entsprechend zu schneiden.
-2
-
-Die Höhe des Lichtraumes beträgt:
-a. 4.50 m über Verkehrsflächen, die für den Fahrverkehr bestimmt sind;
+Für Bauten und Anlagen sowie Bäume und andere Bepflanzungen, die dem Verkehr dienen bzw. Bestandteil der Strasse im Sinne von Art. 3 dieser Verordnung
+sind, gelten keine Abstandsvorschriften.
 1 Abgeändert durch GrRB vom 25. Oktober 2004.
 2 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
 3 Abgeändert (Abs. 1 und 3) durch GrRB vom 25. Oktober 2004.
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 7
 
-747
+725.010
 
+Art. 21
+1
+
+Pflanzen dürfen nicht in den Lichtraum der Strasse ragen und sind vom Grundeigentümer entsprechend zu schneiden.
+
+e. Lichtraum
+
+2
+
+Die Höhe des Lichtraumes beträgt:
+a. 4.50 m über Verkehrsflächen, die für den Fahrverkehr bestimmt sind;
 b. 2.50 m über Verkehrsflächen, die nicht für den Fahrverkehr bestimmt sind.
 Seitwärts muss der Lichtraum bis zur Aussenkante des Banketts bzw. bis zur Aussenkante des Trottoirs freigehalten werden.
 Art. 22
@@ -395,15 +407,13 @@ Zugänge
 2
 
 Türen und Tore von Einfriedungen und Gebäuden sind gegen die Strasse hin so
-anzubringen, dass beim Öffnen kein öffentlicher Grund in Anspruch genommen wird.
+anzubringen, dass beim Öffnen kein öffentlicher Grund in Anspruch genommen
+wird.
 Art. 24
 1
 
 Einfriedungen entlang von Strassen sind in Art und Materialien so auszuführen,
 dass sie die Sicherheit der Verkehrsteilnehmer nicht gefährden.
-
-Einfriedungen
-
 2
 
 Entlang von Kantonsstrassen sowie von Sammelstrassen der Bezirke dürfen keine
@@ -413,37 +423,35 @@ innert einem Jahr nach Inkrafttreten dieser Verordnung abzubrechen oder zu erset
 
 Im Bereich von Einmündungen, Zufahrten und Zugänge kann die Höhe von Einfriedungen, Lebhägen und Sträuchern aus Gründen der Verkehrssicherheit beschränkt
 werden.
-V. Kostentragung und Finanzierung
-1. Aufteilung der nicht werkgebundenen Treibstoffzollanteile
-Art. 25
-Vom Kantonsanteil am nicht werkgebundenen Treibstoffzollertrag des Bundes werden als Vorwegbeiträge abgezogen:
-a. die Aufwendungen des Vorjahres des Kantons und der Bezirke für Naturschutzzonen;
-b. die Kantonsbeiträge des Vorjahres nach der Gesetzgebung über die Fuss- und
-Wanderwege.
 
 1 Abgeändert (Abs. 1) durch GrRB vom 25. Oktober 2004.
 
-Vorwegbeiträge
+Einfriedungen
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-747
+725.010
 
 8
 
-Art. 261
+V. Kostentragung und Finanzierung
+1. Aufteilung der nicht werkgebundenen Mineralsteuer und der Leistungsabhängigen Schwerverkehrsabgabe1
+Art. 252
+Art. 263
 Aufteilung zwischen Kanton
 und Bezirken
 
-Der nach Art. 25 dieser Verordnung verbleibende Treibstoffzollanteil wird je zur Hälfte auf den Kanton und auf die Bezirke verteilt.
-Art. 272
+Der Kantonsanteil an den nicht werkgebundenen Mineralölsteuern sowie an der
+Leistungsabhängigen Schwerverkehrsabgabe (LSVA) wird im Verhältnis von 60 %
+zu 40 % auf Kanton und Bezirke verteilt.
+Art. 274
 
 Aufteilung auf die
 Bezirke
 
 Die den Bezirken nach Art. 26 dieser Verordnung zustehenden Beiträge werden je
 zur Hälfte nach dem Verhältnis der in der Strassenrechnung ausgewiesenen Strassenlasten und nach dem Verhältnis der anrechenbaren Strassenflächen auf die einzelnen Bezirke aufgeteilt.
-Art. 283
+Art. 285
 
 Strassenlasten
 
@@ -458,31 +466,32 @@ d. Verkehrssignalisation und Verkehrsregelung;
 e. Bau und Unterhalt von Fuss- und Wanderwegen;
 f. Beiträge und Leistungen im Zusammenhang mit dem Bau und Unterhalt von
 privaten Erschliessungsstrassen sowie von Güter- und Waldstrassen.
-Von diesen Aufwendungen werden allfällige Beiträge des Bundes, des Kantons oder
-Dritter in Abzug gebracht.
+Von diesen Aufwendungen werden allfällige Beiträge des Bundes, des Kantons oder Dritter in Abzug gebracht.
 2
 
-Die Aufteilung auf die Bezirke gemäss Art. 27 dieser Verordnung erfolgt jeweils gestützt auf den Durchschnitt der Strassenlasten der drei Vorjahre.
+Die Aufteilung auf die Bezirke gemäss Art. 27 dieser Verordnung erfolgt jeweils
+gestützt auf den Durchschnitt der Strassenlasten der drei Vorjahre.
 Art. 29
 Strassenrechnung
 
 Die Bezirke weisen die Strassenlasten separat aus. Die Standeskommission kann
 dazu Richtlinien erlassen.
+1 Titel abgeändert durch GrRB vom 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
+2 Aufgehoben durch GrRB vom 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
+3 Abgeändert durch GrRB vom 25. Oktober 2004 und 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
+4 Abgeändert durch GrRB vom 25. Oktober 2004.
+5 Abgeändert (Abs. 2) durch GrRB vom 25. Oktober 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+9
+
+725.010
+
 Art. 30
+Als anrechenbare Fläche gilt die Fläche jener Strassen, welche Bestandteil des Bezirksstrassennetzes sind.
 
 Anrechenbare
 Strassenfläche
-
-Als anrechenbare Fläche gilt die Fläche jener Strassen, welche Bestandteil des Bezirksstrassennetzes sind.
-
-1 Abgeändert durch GrRB vom 25. Oktober 2004.
-2 Abgeändert durch GrRB vom 25. Oktober 2004.
-3 Abgeändert (Abs. 2) durch GrRB vom 25. Oktober 2004.
-
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-9
-
-747
 
 2. Perimeterverfahren
 Art. 31
@@ -506,8 +515,7 @@ Perimeterplan
 Art. 33
 1
 
-Als anrechenbare Grundstücksfläche gilt die von der Strasse neu oder besser erschlossene Fläche abzüglich der mit Wald, öffentlichen Gewässern oder öffentlichen
-Strassen belegten Flächen.
+Als anrechenbare Grundstücksfläche gilt die von der Strasse neu oder besser erschlossene Fläche abzüglich der mit Wald, öffentlichen Gewässern oder öffentlichen Strassen belegten Flächen.
 
 Anrechenbare
 Grundstücksflächen
@@ -534,19 +542,19 @@ Art. 35
 
 Nach Abschluss der Bauarbeiten legt die zuständige Behörde gestützt auf die Bauabrechnung die auf die einzelnen Grundeigentümer entfallenden Beiträge definitiv
 fest.
-2
-
-Die Abrechnung wird den beitragspflichtigen Grundeigentümern mit eingeschriebenem Brief zugestellt.
 
 Definitiver
 Kostenteiler
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
-747
+725.010
 
 10
 
+2
+
+Die Abrechnung wird den beitragspflichtigen Grundeigentümern mit eingeschriebenem Brief zugestellt.
 3
 
 Innert 30 Tagen kann bei der den Kostenteiler erlassenden Behörde Einsprache
@@ -572,15 +580,24 @@ In Härtefällen können auf Gesuch hin Ratenzahlungen gewährt und Beitragsleis
 4
 
 Die geschuldeten Beiträge sind ab dem Fälligkeitstermin zum Satz für 1. Hypotheken der Appenzeller Kantonalbank zu verzinsen.
-VI. Schlussbestimmung2
-Art. 37 und Art. 383
-Art. 394
+3. Auslösungsbeiträge2
+Art. 36a3
+Übernahme von
+Bezirks- oder
+Staatsstrassen
+
+Für Strassen, die dem Strassenzustandsindex 1.5 nicht entsprechen, zahlt das abgebende Gemeinwesen dem übernehmenden einen Ausgleichsbeitrag; dieser bemisst sich nach den rechnerischen Kosten, die für eine Instandstellung bis zum Index 1.5 nötig wäre.
+VI. Schlussbestimmung4
+Art. 37 und Art. 385
+Art. 396
+
 Inkrafttreten
 
 Diese Verordnung tritt gleichzeitig mit dem Strassengesetz vom 26. April 1998 auf
 den 1. Januar 1999 in Kraft.
-
 1 Abgeändert (Abs. 4) durch GrRB vom 25. Oktober 2004.
-2 Titel abgeändert durch GrRB vom 25. Oktober 2004.
-3 Aufgehoben durch GrRB vom 25. Oktober 2004.
-4 Abgeändert durch GrRB vom 25. Oktober 2004.
+2 Titel eingefügt durch GrRB vom 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
+3 Eingefügt durch GrRB vom 8. Februar 2010 (Inkrafttreten: 1. Januar 2011).
+4 Titel abgeändert durch GrRB vom 25. Oktober 2004.
+5 Aufgehoben durch GrRB vom 25. Oktober 2004.
+6 Abgeändert durch GrRB vom 25. Oktober 2004.
