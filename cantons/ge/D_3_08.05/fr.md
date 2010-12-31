@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/179633/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179634/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
@@ -24,15 +24,15 @@ vu l’article 67 de la loi sur l’imposition des personnes physiques, du 27 se
 arrête :
 
 Chapitre I Adaptation au renchérissement
-Art. 1 Indice de renchérissement
-L’indice de renchérissement est, pour la période fiscale 2010 (année t), de 103,1.
+Art. 1 (1) Indice de renchérissement
+L'indice de renchérissement est, pour la période fiscale 2011 (année t), de 103,7.
 Art. 2 Indexation des barèmes
 1 Le coefficient d’indexation équivaut au quotient de l’indice pour l’année t par l’indice pour l’année de référence fixé à l’article 72, alinéa 4, de la loi.
 2 Les tranches indexées sont arrondies au franc le plus proche.
 
 Chapitre II Barèmes indexés
 Art. 3 Taux de l’impôt sur le revenu (art. 41 de la loi) –
-année fiscale 2010
+année fiscale 2011 (1)
 1 L’impôt de base pour une année fiscale est calculé, par tranche, selon le barème ci-après :
 Revenu déterminant Taux de la tranche
 F
@@ -43,101 +43,101 @@ F
 
 0 à
 
-17 527
+17 629
 
 0,00
 
-17 528 à
+17 630 à
 
-21 117
+21 240
 
 8,00
 
-21 118 à
+21 241 à
 
-23 229
+23 364
 
 9,00
 
-23 230 à
+23 365 à
 
-25 340
+25 488
 
 10,00
 
-25 341 à
+25 489 à
 
-27 452
+27 612
 
 11,00
 
-27 453 à
+27 613 à
 
-32 731
+32 922
 
 12,00
 
-32 732 à
+32 923 à
 
-36 955
+37 170
 
 13,00
 
-36 956 à
+37 171 à
 
-41 179
+41 419
 
 14,00
 
-41 180 à
+41 420 à
 
-45 402
+45 666
 
 14,50
 
-45 403 à
+45 667 à
 
-72 854
+73 278
 
 15,00
 
-72 855 à 119 312
+73 279 à 120 007
 
 15,50
 
-119 313 à 160 490
+120 008 à 161 424
 
 16,00
 
-160 491 à 181 608
+161 425 à 182 665
 
 16,50
 
-181 609 à 259 742
+182 666 à 261 253
 
 17,00
 
-259 743 à 276 636
+261 254 à 278 246
 
 17,50
 
-276 637 à 389 613
+278 247 à 391 880
 
 18,00
 
-389 614 à 610 287
+391 881 à 613 838
 
 18,50
 
-Plus de 610 287
+Plus de 613 838
 
-19,00
+19,00(1)
 
 2 Pour les époux vivant en ménage commun, le taux appliqué à leur revenu est celui qui correspond à 50% de ce dernier.
 3 L’alinéa 2 est également applicable aux contribuables célibataires, veufs, divorcés, séparés de corps ou de fait, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un
 proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, de la loi, et dont ils assurent pour l’essentiel l’entretien.
 Art. 4 Taux de l’impôt sur la fortune (art. 59 de la loi) –
-année fiscale 2010
+année fiscale 2011 (1)
 1 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est divisée en tranches taxées conformément au tableau suivant. Il en est de même de la
 fortune des époux vivant en ménage commun.
 Tranches
@@ -154,91 +154,91 @@ F
 
 1 à
 
-111 275
+111 922
 
 1,75
 
-194,75
+195,85
 
-194,75
+195,85
 
-111 276 à
+111 923 à
 
-222 549
+223 844
 
 2,25
 
-250,35
+251,80
 
-445,10
+447,65
 
-222 550 à
+223 845 à
 
-333 824
+335 766
 
 2,75
 
-306,00
+307,80
 
-751,10
+755,45
 
-333 825 à
+335 767 à
 
-445 097
+447 688
 
 3,00
 
-333,80
+335,75
 
-1 084,90
+1 091,20
 
-445 098 à
+447 689 à
 
-667 647
+671 533
 
 3,25
 
-723,30
+727,50
 
-1 808,20
+1 818,70
 
-667 648 à
+671 534 à
 
-890 196
+895 376
 
 3,50
 
-778,90
+783,45
 
-2 587,10
+2 602,15
 
-890 197 à 1 112 745
+895 377 à 1 119 220
 
 3,75
 
-834,55
+839,40
 
-3 421,65
+3 441,55
 
-1 112 746 à 1 335 293
+1 119 221 à 1 343 064
 
 4,00
 
-890,20
+895,40
 
-4 311,85
+4 336,95
 
-1 335 294 à 1 669 117
+1 343 065 à 1 678 830
 
 4,25
 
-1 418,75
+1 427,00
 
-5 730,60
+5 763,95
 
-plus de 1 669 117
+plus de 1 678 830
 
-4,50
+4,50(1)
 
 2 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément
 au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
@@ -258,7 +258,7 @@ F
 
 1 à
 
-111 275
+111 922
 
 0,00
 
@@ -268,101 +268,101 @@ F
 
 0,0000
 
-111 276 à
+111 923 à
 
-222 549
+223 844
 
-12,50
+12,60
 
-12,50
+12,60
 
 0,1125
 
-0,0562
+0,0563
 
-222 550 à
+223 845 à
 
-333 824
+335 766
 
-15,30
+15,40
 
-27,80
+28,00
 
 0,1375
 
-0,0833
+0,0834
 
-333 825 à
+335 767 à
 
-445 097
+447 688
 
-33,40
+33,60
 
-61,20
+61,60
 
 0,3000
 
-0,1375
+0,1376
 
-445 098 à
+447 689 à
 
-667 647
+671 533
 
-72,35
+72,75
 
-133,55
+134,35
 
 0,3250
 
-0,2000
+0,2001
 
-667 648 à
+671 534 à
 
-890 196
+895 376
 
-116,85
+117,50
 
-250,40
+251,85
 
 0,5250
 
 0,2813
 
-890 197 à 1 112 745
+895 377 à 1 119 220
 
-125,20
+125,90
 
-375,60
+377,75
 
 0,5625
 
 0,3375
 
-1 112 746 à 1 335 293
+1 119 221 à 1 343 064
 
-178,05
+179,10
 
-553,65
+556,85
 
 0,8000
 
 0,4146
 
-1 335 294 à 1 669 117
+1 343 065 à 1 678 830
 
-283,75
+285,40
 
-837,40
+842,25
 
 0,8500
 
 0,5017
 
-1 669 118 à 3 338 234
+1 678 831 à 3 357 661
 
-1 877,75
+1 888,70
 
-2 715,15
+2 730,95
 
 1,1250
 
@@ -370,9 +370,9 @@ F
 
 1,3500
 
-tendant vers 1,3500
+tendant vers 1,3500 (1)
 
-plus de 3 338 234
+plus de 3 357 661
 
 Il n’est perçu aucun centime additionnel sur cet impôt supplémentaire sur la fortune.
 
@@ -396,10 +396,17 @@ D 3 08.05
 
 R relatif à la compensation des effets de la progression à froid
 
-Modification : néant
-
 Date d'adoption
-30.11.2009
 
 Entrée en vigueur
+
+30.11.2009
+
 01.01.2010
+
+24.11.2010
+
+01.01.2011
+
+Modifications :
+1. n.t. : 1, 3 (note), 3/1, 4 (note), 4/1 (tableau), 4/2 (tableau)
