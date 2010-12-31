@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "549.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44114/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44117/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8197"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ per quanto in possesso della vittima.
 2) La nuova Costituzione non contiene una corrispondente norma di delega (cfr.
 
 art. 103 cpv. 1 e 2 Cost. cant.); CSC 110.100
-1.7.2007
+1.1.2011
 
 1
 
@@ -66,9 +66,6 @@ Mezzi legali
 Pretese nei
 confronti
 dell'imputato
-
-Uso a favore
-della vittima
 
 OE della LF concernente l'aiuto alle vittime di reati
 
@@ -95,8 +92,7 @@ Art. 6
 1 2)
 Contro le decisioni prese in base alla presente ordinanza può essere
 presentato ricorso al Tribunale amministrativo entro 30 giorni dalla
-comunicazione. Quest'ultimo esamina liberamente la decisione
-impugnata.
+comunicazione. Quest'ultimo esamina liberamente la decisione impugnata.
 2
 … 3)
 Art. 7
@@ -104,10 +100,7 @@ Art. 7
 Se viene fornito un indennizzo o una riparazione morale, l'Ufficio fa valere le pretese del Cantone nei confronti dell'imputato.
 2
 … 4)
-Art. 8
-1
-Per la decisione ai sensi dell'articolo 60 capoverso 3 CP è competente
-quel giudice che per ultimo ha giudicato l'affare penale.
+
 1) CSC 320.000
 2) Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del
 
@@ -123,25 +116,39 @@ gen. 2007
 
 2
 
-1.7.2007
+1.1.2011
 
 OE della LF concernente l'aiuto alle vittime di reati
 
 549.100
 
-La procedura si conforma per analogia alle disposizioni del codice di
-procedura civile 1) concernenti la procedura sommaria.
-3
-Contro questa decisione la vittima può fare appello ai sensi delle disposizioni della legge sulla giustizia penale 2).
+Art. 8
+1 1)
+Per la decisione ai sensi dell'articolo 73 capoverso 3 CP 2) è Uso a favore
+della vittima
+competente quel giudice che per ultimo ha giudicato l'affare penale.
 2
-
+La procedura si conforma per analogia alle disposizioni del codice di
+procedura civile 3) concernenti la procedura sommaria.
+3 4)
+Contro questa decisione la vittima può fare appello ai sensi delle
+disposizioni del Codice di procedura penale 5).
 Art. 9
 La presente ordinanza entra in vigore con effetto retroattivo il 1o gennaio Entrata in vigore
 1993.
 
-1) CSC 320.000
-2) CSC 350.000
+1) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
 
-1.7.2007
+Consiglio in relazione all'entrata in vigore del Codice di procedura penale e
+della legge cantonale d'applicazione articolo 2 numero 8, AGS 2010, FUC
+4806; entrato in vigore il 1° gennaio 2011
+2) RS 311
+3) CSC 320.000
+4) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
+Consiglio in relazione all'entrata in vigore del Codice di procedura penale e
+della legge cantonale d'applicazione articolo 2 numero 8, AGS 2010, FUC
+4806; entrato in vigore il 1° gennaio 2011
+5) RS 312.0
+1.1.2011
 
 3

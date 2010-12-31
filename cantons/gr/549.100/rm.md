@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "549.100"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/44114/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44117/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8197"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ ch'els sa chattan en ils mauns da la victima.
 (cf. art. 103 al. 1 e 2 CC); DG 110.100
 2) M dals 11 da matg 1993, 145; PCG 1993/94, 388
 
-1-7-2007
+1-1-2011
 
 1
 
@@ -130,33 +130,47 @@ grond en connex cun la reorganisaziun da l'administraziun chantunala; CUL
 
 2
 
-1-7-2007
+1-1-2011
 
 Ordinaziun executiva tar la LF davart l'agid a victimas da delicts
 
+Art.
+
 549.100
 
-Art. 8
-1
-Per la decisiun tenor l'artitgel 60 alinea 3 CP è cumpetenta la derschadra Utilisaziun a
+8
+
+la decisiun tenor l'artitgel 73 alinea 3 CP 2) è cumpetenta la Utilisaziun a
 favur da la
-u cumpetent il derschader che ha giuditgà la chaussa penala sco ultim.
+derschadra u il derschader che ha giuditgà la chaussa penala sco ultim.
 persuna
 2
-La procedura sa drizza confurm al senn tenor las disposiziuns da la donnegiada
-procedura civila 1) davart la procedura summara.
-3
+La procedura sa drizza confurm al senn tenor las disposiziuns dal donnegiada
+cudesch da procedura civila 3) davart la procedura summara.
+3 4)
 Cunter questa decisiun ha la persuna donnegiada il dretg da far
-in'appellaziun tenor las disposiziuns da la lescha davart la procedura
-penala 2).
+in'appellaziun tenor las disposiziuns dal cudesch da procedura penala 5).
+1
+
+1)Per
+
 Art. 9
 Questa ordinaziun entra retroactivamain en vigur il 1. da schaner 1993.
 
 Entrada en vigur
 
-1) DG 320.000
-2) DG 350.000
+1) versiun tenor l'art. 2 cifra 8 da l'ordinaziun davart l'aboliziun e l'adattaziun
 
-1-7-2007
+d'ordinaziuns dal cussegl grond en connex cun l'entrada en vigur dal cudesch da
+procedura penala e da la lescha introductiva chantunala, CUL 2010, FUC 4806;
+entrà en vigur il 1. da schaner 2011
+2) CS 311
+3) CS 272
+4) versiun tenor l'art. 2 cifra 8 da l'ordinaziun davart l'aboliziun e l'adattaziun
+d'ordinaziuns dal cussegl grond en connex cun l'entrada en vigur dal cudesch da
+procedura penala e da la lescha introductiva chantunala, CUL 2010, FUC 4806;
+entrà en vigur il 1. da schaner 2011
+5) CS 312.0
+1-1-2011
 
 3
