@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "111.21"
 title: "Beschluss betreffend die Verwendung der statistischen Angaben über den Bevölkerungsbestand"
 lang: "fr"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/24677/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/24678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5515"
 format: "pdf"
 ---
@@ -32,8 +32,7 @@ en considération par les textes : le chiffre de la population selon le
 recensement fédéral décennal.
 La grande majorité des décisions utilisant le critère de la population
 concerne des relations financières. Celles-ci sont le plus souvent annuelles,
-semestrielles ou trimestrielles. En outre, elles sont étroitement liées à la
-classification des communes.
+semestrielles ou trimestrielles.
 Dans ces circonstances, il se justifie d’ordonner que l’application des
 données statistiques nouvelles prendra effet au premier janvier 1982. Dans
 les quelques cas où la période déterminante aura commencé à courir avant
@@ -43,6 +42,7 @@ commerce et de l’artisanat et de celle de la justice, des communes et des
 paroisses,
 
 Arrête :
+
 1
 
 111.21

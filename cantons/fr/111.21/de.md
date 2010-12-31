@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "111.21"
 title: "Beschluss betreffend die Verwendung der statistischen Angaben über den Bevölkerungsbestand"
 lang: "de"
-version: "1996-07-01"
-source: "https://www.lexfind.ch/tolv/24677/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/24678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5515"
 format: "pdf"
 ---
@@ -33,8 +33,7 @@ der Gesetzgebung berücksichtigt wurde, nämlich die Bevölkerungszahl
 gemäss der zehnjährlichen eidgenössischen Volkszählung.
 Die grosse Mehrheit der Entscheide, in denen das Kriterium Bevölkerung
 verwendet wird, betrifft finanzielle Angelegenheiten. Diese gelten
-meistens für ein Jahr, für ein Halbjahr oder ein Vierteljahr. Sie sind ferner
-eng mit der Klassifikation der Gemeinden verbunden.
+meistens für ein Jahr, für ein Halbjahr oder ein Vierteljahr.
 Unter diesen Umständen rechtfertigt es sich, die Anwendung der neuen
 statistischen Angaben mit Wirkung ab 1. Januar 1982 anzuordnen. In jenen
 wenigen Fällen, in denen ein bestimmter Zeitabschnitt vor diesem Datum
@@ -43,10 +42,10 @@ vorgenommen werden.
 Auf Antrag der Direktion des Innern, der Industrie, des Handels und des
 Gewerbes und der Direktion der Justiz, der Gemeinden und Pfarreien,
 
+beschliesst:
 1
 
 111.21
-beschliesst:
 Art. 1
 Ohne gegenteilige Bestimmungen sind die endgültigen Ergebnisse der
 Eidgenössischen Volkszählung 1980 massgebend, wenn sich das kantonale
