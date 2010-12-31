@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.200"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässer"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/5107/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/5109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1384"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 781.200
 
 Einführungsgesetz zur Bundesgesetzgebung über den
-Schutz von Umwelt und Gewässer (EG Umweltrecht,
-EG UWR)
-Vom 4. September 2007 (Stand 1. September 2008)
+Schutz von Umwelt und Gewässer
+(EG Umweltrecht, EG UWR)
+Vom 4. September 2007 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz
@@ -246,8 +246,7 @@ Generelle Entwässerungspläne
 Die Gemeinden sind für die umweltgerechte Siedlungsentwässerung
 verantwortlich. Sie erstellen für ihr Gemeindegebiet die generellen Entwässerungspläne (GEP).
 2
-Die GEP sind Grundlage für die Umsetzung der Abwasserentsorgung und
--reinigung und deren verursachergerechte Finanzierung. Sie sind laufend
+Die GEP sind Grundlage für die Umsetzung der Abwasserentsorgung und reinigung und deren verursachergerechte Finanzierung. Sie sind laufend
 nachzuführen und in der Regel alle 15 Jahre zu aktualisieren.
 3
 Die Gemeindeverbände erstellen, soweit notwendig, generelle Entwässerungspläne
@@ -594,8 +593,8 @@ Anwendungsbereich der Umwelt- und Gewässerschutzgesetzgebung bis Fr. 2'000.–
 durch Strafbefehl aussprechen. Für das Verfahren gelten die Vorschriften der
 Gemeindegesetzgebung.
 2
-Kommt eine Busse über Fr. 2'000.– in Frage, erstattet die Behörde Strafanzeige
-beim Bezirksamt.
+Kommt eine Busse über Fr. 2'000.– in Frage, erstattet die Behörde Strafanzeige bei
+der Staatsanwaltschaft für die Bezirke. 1)
 
 14. Übergangs- und Schlussbestimmungen
 § 40
@@ -631,6 +630,9 @@ Abwasserkataster gemäss § 22
 1
 Der Abwasserkataster gemäss § 22 muss spätestens 8 Jahre nach Inkrafttreten
 dieses Gesetzes vorliegen.
+1)
+
+Fassung vom 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-3)
 
 11
 
