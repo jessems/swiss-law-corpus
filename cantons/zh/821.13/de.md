@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.13"
 title: "Normalarbeitsvertrag für das landwirtschaftliche Arbeitsverhältnis"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/821.13-055.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/821.13-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21868"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -163,7 +163,7 @@ Arbeitnehmende in Hausgemeinschaft haben Anspruch auf Kost und Logis, auch währ
 
 ###### § 16 Sozialversicherungsbeiträge
 
-Die Arbeitgebenden haben vom Bruttolohn (Barlohn und Naturallohn) der Arbeitnehmenden die vorgeschriebenen AHV-, IV-, EO-, ALV- und FLG-Beiträge an die Ausgleichskasse abzuliefern. Die Prämien gehen je zur Hälfte zu Lasten der Arbeitgebenden und der Arbeitnehmenden. Die Beiträge an die Familienausgleichskassen und die Verwaltungskosten tragen die Arbeitgebenden. Die Beitragspflicht beginnt am 1. Januar des Kalenderjahres, das der Vollendung des 17. Altersjahres folgt.
+Die Arbeitgebenden haben vom Bruttolohn (Barlohn und Naturallohn) der Arbeitnehmenden die vorgeschriebenen AHV-, IV-, EO-, ALV- und FLG-Beiträge an die Ausgleichskasse abzuliefern. Die Prämien gehen je zur Hälfte zulasten der Arbeitgebenden und der Arbeitnehmenden. Die Beiträge an die Familienausgleichskassen und die Verwaltungskosten tragen die Arbeitgebenden. Die Beitragspflicht beginnt am 1. Januar des Kalenderjahres, das der Vollendung des 17. Altersjahres folgt.
 
 ###### § 17 Berufliche Vorsorge
 
@@ -177,13 +177,13 @@ Die Arbeitgebenden haben die Arbeitnehmenden gemäss Bundesgesetz über die beru
 
 ###### § 19 Krankentaggeldversicherung
 
-<sup>1</sup> Die Arbeitgebenden haben zu Gunsten der Arbeitnehmenden eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)[^7] abzuschliessen.
+<sup>1</sup> Die Arbeitgebenden haben zugunsten der Arbeitnehmenden eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)[^7] abzuschliessen.
 
 <sup>2</sup> Zu versichern ist ein pro Arbeitsjahr einmal aufgeschobenes Krankentaggeld in der Höhe von 80% des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab dem 31. Krankheitstag.
 
 <sup>3</sup> Das Krankengeld ist stets der eingetretenen Lohnentwicklung anzupassen. Die Versicherung hat das Taggeld im Maximum 720 Tage innerhalb von 900 aufeinander folgenden Tagen zu bezahlen, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst wird.
 
-<sup>4</sup> Während der Aufschubzeit der Krankentaggeldversicherung haben die Arbeitgebenden den Arbeitnehmenden die gleichen Leistungen wie die der Versicherung zu bezahlen. Die Leistungen der Arbeitgebenden während der Aufschubzeit sowie diejenigen der Versicherung gelten als Lohnzahlung im Sinne von § 14 Abs. 1 bzw. Art. 324a OR[^2].
+<sup>4</sup> Während der Aufschubzeit der Krankentaggeldversicherung haben die Arbeitgebenden den Arbeitnehmenden die gleichen Leistungen wie die der Versicherung zu bezahlen. Die Leistungen der Arbeitgebenden während der Aufschubzeit sowie diejenigen der Versicherung gelten als Lohnzahlung im Sinne von § 14 Abs. 1 bzw. Art. 324 a OR[^2].
 
 <sup>5</sup> Die Arbeitgebenden übernehmen mindestens die Hälfte der Prämien der Taggeldversicherung.
 
@@ -209,9 +209,9 @@ Die Arbeitnehmenden haben den Arbeitgebenden den Beginn einer Arbeitsunfähigkei
 
 # VII. Zivilrechtspflege
 
-###### § 24 Zuständigkeiten und Verfahrensgrundsätze
+###### § 24[^8] Zuständigkeiten und Verfahrensgrundsätze
 
-Die Zivilrechtspflege richtet sich nach Art. 343 OR[^2].
+Das Verfahren richtet sich nach den Bestimmungen der ZPO[^9].
 
 # VIII. Schlussbestimmung
 
@@ -226,11 +226,13 @@ Die Vertreter der Arbeitgebenden und Arbeitnehmenden treffen sich auf Wunsch ein
 - II. Dieser Normalarbeitsvertrag tritt am 1. April 2005 in Kraft. Er ersetzt den Normalarbeitsvertrag vom 19. März 1986.
 - III. Veröffentlichung in der Gesetzessammlung.
 
-# Anhang Arbeitsvertrag
+# Anhang
 
-  - 1. Zwischen ________________________________ als Arbeitgeber(in) und ______________________________________ als Arbeitnehmer(in) AHV-Nr. ____________________________________________________ wird mit Beginn am _______________ ein Arbeitsvertrag abgeschlossen. Der/die Arbeitnehmer(in) übernimmt im Betrieb des/der Arbeitgebers(-geberin) eine Stelle als
+# Arbeitsvertrag
+
+  - 1. Zwischen ________________________________ als Arbeitgeber(in) und ______________________________________ als Arbeitnehmer(in) AHV-Nr. ____________________________________________________ wird mit Beginn am _______________ ein Arbeitsvertrag abgeschlossen. Der/die Arbeitnehmer(in) übernimmt im Betrieb des/der Arbeitgebers(-geberin) eine Stelle als __________________________________
 - 2. Für den Arbeitsvertrag gelten grundsätzlich die Bestimmungen des vorstehenden Normalarbeitsvertrages.
-- 3. Besondere Vereinbarungen: Ort Datum Der/die Arbeitgeber(in): Der/die Arbeitnehmer(in): Bezugsstellen des Normalarbeitsvertrages: Kantonale Drucksachen- und Materialzentrale KDMZ, 8090 Zürich Zürcher Bauernverband, Nüschelerstrasse 35, 8001 Zürich
+- 3. Besondere Vereinbarungen: Ort Datum Der/die Arbeitgeber(in): Der/die Arbeitnehmer(in): Bezugsstellen des Normalarbeitsvertrages: Kantonale Drucksachen- und Materialzentrale KDMZ, 8090 Zürich Zürcher Bauernverband, Lagerstrasse 14, 8600 Dübendorf
 
 [^1]: OS 60, 89.
 [^2]: SR 220.
@@ -239,3 +241,5 @@ Die Vertreter der Arbeitgebenden und Arbeitnehmenden treffen sich auf Wunsch ein
 [^5]: SR 831.40.
 [^6]: SR 832.20.
 [^7]: SR 832.10.
+[^8]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 820; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^9]: SR 272.
