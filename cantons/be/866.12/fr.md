@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "866.12"
 title: "Verordnung über Zuschüsse für minderbemittelte Personen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101709/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19793"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ concernant les allocations spéciales en faveur des personnes de condition modes
 allocations, DAlloc [RSB 866.1]),
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
-Art. 1 [Teneur du 27. 10. 2004]
+Art. 1 [Teneur du 1. 12. 2010]
 Limites de revenu
 Les limites de revenu selon l'article 5, alinéa 1 du décret sur les allocations [RSB 866.1] sont fixées
 comme suit:
@@ -30,54 +30,61 @@ a
 
 personnes seules
 
-18 940 francs [Teneur du 29. 11.
-2006]
+19 050 francs
 
 b
 
 couples
 
-28 410 francs [Teneur du 29. 11.
-2006]
+28 575 francs
 
-Art. 2 [Teneur du 25. 2. 2009]
+Art. 2 [Teneur du 1. 12. 2010]
 Supplément pour enfants mineurs
-Le supplément pour enfants selon l’article 5, alinéa 1 du décret sur les allocations [RSB 866.1] est fixé
+Le supplément pour enfants selon l'article 5, alinéa 1 du décret sur les allocations [RSB 866.1] est fixé
 comme suit:
 a
 
 les deux premiers enfants,
 chacun
 
-9 780 francs
+9 945 francs
 
 b
 
 les troisième et quatrième
 enfants, chacun
 
-6 520 francs
+6 630 francs
 
 c
 
 les autres enfants, chacun
 
-3 260 francs
+3 315 francs
 
 Art. 3
 Montant de fortune librement disponible
-Le montant de fortune librement disponible selon l'article 6, 1er alinéa, lettre b du décret sur les allocations
+Le montant de fortune librement disponible selon l'article 6, alinéa 1, lettre b du décret sur les allocations
 [RSB 866.1] est fixé comme suit:
+
 a
-b
-c
 
 personnes seules
+
+37 500 francs [Teneur du 17. 3.
+2010]
+
+b
+
 couples
+
+60 000 francs [Teneur du 17. 3.
+2010]
+
+c
+
 enfants
 
-25 000 francs
-40 000 francs
 15 000 francs
 
 Art. 4
@@ -113,3 +120,7 @@ ROB 04–88; en vigueur dès le 1. 1. 2005
 ROB 07–16; en vigueur dès le 1. 1. 2007
 25.2.2009 O
 ROB 09–30; en vigueur dès le 1. 1. 2009
+17.3.2010 O
+ROB 10–28; en vigueur dès le 1. 1. 2011
+1.12.2010 O
+ROB 11–1; en vigueur dès le 1. 1. 2011
