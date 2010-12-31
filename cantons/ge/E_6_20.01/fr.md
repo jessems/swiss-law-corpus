@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/176602/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/176603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -33,8 +33,8 @@ Art. 2 Honoraires et débours(18)
 Un règlement du Conseil d’Etat fixe les émoluments que les agents d’affaires peuvent réclamer à leurs commettants pour toute représentation devant les offices. Les agents d’affaires
 sont tenus de fournir à leurs clients la note détaillée et signée des émoluments et déboursés dont ils réclament le paiement, avec indication des articles du tarif.
 Art. 3 (3) Commission de taxation (18)
-1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d’une commission composée du président du Tribunal de première instance, qui la préside, du
-préposé à l’office des poursuites(4) et d’un agent d’affaires. Ce dernier ainsi que son suppléant sont nommés par le Conseil d'Etat. (16)
+1 Ils sont également tenus, si le client le demande, de soumettre leur note à la taxation d’une commission composée du président du Tribunal civil (19), qui la préside, du préposé à
+l’office des poursuites(4) et d’un agent d’affaires. Ce dernier ainsi que son suppléant sont nommés par le Conseil d'Etat. (16)
 2 En cas d’empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l’office des poursuites par le substitut de l’office
 des poursuites, (4) et l’agent d’affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
@@ -87,8 +87,8 @@ branche.
 2 N’est admis à subir les épreuves orales que le candidat dont les épreuves écrites ont été admises selon les règles posées à l’alinéa précédent.
 3 Après le troisième échec, le candidat est définitivement éliminé.
 Art. 10B(11) Recours (18)
-En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès du Tribunal administratif. Ce dernier ne peut contrôler que la légalité du résultat contesté, l’établissement
-arbitraire d’un fait étant assimilé à une violation du droit.
+En cas d’échec, le candidat peut recourir contre le résultat de l’examen auprès de la chambre administrative de la Cour de justice (19). Cette dernière ne peut contrôler que la légalité du
+résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
 Art. 11 Commission d’examen (13)
 
 1 La commission d'examens, nommée par le Conseil d'Etat, se compose de 7 à 9 membres et de 2 suppléants, pris parmi les magistrats du pouvoir judiciaire, les professeurs ou
@@ -117,16 +117,16 @@ dommages-intérêts, de remettre immédiatement à ses commettants leurs titres,
 
 Chapitre V Commission de surveillance
 Art. 18 Composition(18)
-Les agents d’affaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d’une commission de sept membres, comprenant :
+Les agents d’affaires sont soumis, sans préjudice des règles du droit commun, à la surveillance d’une commission de 7 membres, comprenant :
 a) le procureur général;
 b) le président de la Cour de justice;
-c) le président du Tribunal de première instance;
+c) le président du Tribunal civil (19);
 d) 2 membres titulaires et 2 membres suppléants désignés par les agents d'affaires; (16)
 e) 2 membres titulaires et 2 membres suppléants désignés par le Conseil d'Etat. (16)
 [Art. 19, 20] (16)
 Art. 21 Quorum – Suppléance (18)
-La commission siège au moins au nombre de cinq. En cas d’empêchement ou de récusation, le procureur général est remplacé par le plus ancien de ses substituts, les présidents de la
-Cour de justice et du Tribunal de première instance par le juge le plus ancien de ces tribunaux, et les autres membres de la commission par leurs suppléants.
+La commission siège au moins au nombre de cinq. En cas d’empêchement ou de récusation, le procureur général est remplacé par le plus ancien de ses procureurs (19), les présidents
+de la Cour de justice et du Tribunal civil(19) par le juge le plus ancien de ces tribunaux, et les autres membres de la commission par leurs suppléants.
 Art. 22(13) Convocation
 La commission de surveillance peut être convoquée par le département toutes les fois qu'il le juge nécessaire ou que la demande lui en est faite par un membre de la commission ou
 par une autorité judiciaire. Ces demandes doivent être motivées.
@@ -189,6 +189,10 @@ R sur l’exercice de la profession d’agent d’affaires
 18.05.2010
 11.11.2010
 
+01.01.2011
+
+01.01.2011
+
 Modifications :
 1. n.t. : 11/1 phr. 2
 2. n. : 3/3, 10bis; n.t. : 11/1 phr. 2, 11/3, 12/1
@@ -210,3 +214,4 @@ n.t. : 2°cons., 4, 5, 6, 7, 8, 9, 11/2, 12, 22
 17. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
 18. n. : 1 (note), 2 (note), 3 (note), 10 (note), 10A (note), 10B (note), 13 (note), 14 (note), 15 (note), 16 (note), 17 (note), 18 (note), 21 (note), 23 (note);
 n.t. : 4
+19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 10B, 18/c, 21)
