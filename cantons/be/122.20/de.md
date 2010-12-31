@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132406/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -176,14 +176,32 @@ Verfahren
 2 Ausländische Personen, die aufgrund einer Zwangsmassnahme inhaftiert werden, sind in einer ihnen
 
 verständlichen Sprache über die Gründe der Haft und über die ihr zustehenden Rechte zu unterrichten.
-Art. 12
-Beschwerdeinstanzen
-1 Beschwerdeinstanz für die freiheitsentziehenden Massnahmen nach Artikel 73 und 75 bis 82 AuG und
+Art. 12 [Fassung vom 11. 6. 2009]
+Rechtsschutz
+1 Zuständige richterliche Behörde gemäss den Artikeln 70 und 73 bis 81 AuG ist das kantonale
 
-für die Durchsuchung nach Artikel 70 AuG ist das Haftgericht, das der Untersuchungsregion BernMittelland zugeordnet ist. Das Haftgericht entscheidet endgültig.
-2 Beschwerdeinstanz für die freiheitsbeschränkenden Massnahmen nach Artikel 74 AuG ist das
+Zwangsmassnahmengericht.
+2 Die Entscheide des kantonalen Zwangsmassnahmengerichts können mit Beschwerde beim
 
-Verwaltungsgericht.
+Verwaltungsgericht angefochten werden.
+3 Das Verfahren vor dem Verwaltungsgericht richtet sich unter Vorbehalt der nachfolgenden Regelungen
+
+nach dem VRPG:
+a
+
+Die Beschwerdefrist beträgt zehn Tage.
+
+b
+
+Die Beschwerde hat keine aufschiebende Wirkung.
+
+c
+
+Die Feststellung des Sachverhalts kann nur gerügt werden, wenn sie offensichtlich unrichtig ist
+oder auf einer Rechtsverletzung im Sinne von Artikel 95 des Bundesgesetzes vom 17. Juni 2005
+über das Bundesgericht (Bundesgerichtsgesetz, BGG [SR 173.110]) beruht und wenn die
+Behebung des Mangels für den Ausgang des Verfahrens entscheidend sein kann.
+
 6. Gebühreninkasso
 Art. 13
 1 Die Gebühren für Verfahren, die sich aus den Zuständigkeiten dieses Gesetzes ergeben, erhebt die
@@ -198,13 +216,13 @@ Art. 14
 Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die bis spätestens 31. Dezember
 2003 in die Schweiz eingereist sind, auf die ordentliche Bemessung nach Artikel 31 ff. des Gesetzes vom
 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG [BSG 860.1]) erfolgt bis spätestens
+
 31. Dezember 2010.
 Art. 15
 Änderung eines Erlasses
 Das Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG [BSG 860.1]) wird
 wie folgt geändert:
 Art. 16
-
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 20. Januar 2009
@@ -216,3 +234,7 @@ Inkraftsetzung auf den 1. Januar 2010
 Anhang
 20.1.2009 EG
 BAG 09–78, in Kraft am 1. 1. 2010
+Änderungen
+11.6.2009 G
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
+am 1. 1. 2011

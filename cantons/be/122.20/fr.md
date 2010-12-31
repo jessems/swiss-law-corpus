@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132406/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -13,15 +13,15 @@ format: "pdf"
 20 janvier 2009
 
 Loi
-portant introduction de la loi fédérale sur l’asile et de la loi fédérale
+portant introduction de la loi fédérale sur l'asile et de la loi fédérale
 sur les étrangers (LiLFAE)
 Le Grand Conseil du canton de Berne,
-en application de l’article 12 de la Constitution fédérale [RS 101] et de l’article 29 de la Constitution
+en application de l'article 12 de la Constitution fédérale [RS 101] et de l'article 29 de la Constitution
 cantonale [RSB 101.1],
 vu les articles 86, 98, alinéa 3 et 124, alinéa 2 de la loi fédérale du 16 décembre 2005 sur les étrangers
-(LEtr) [RS 142.20], l’article 88, alinéa 1 de l’ordonnance fédérale du 24 octobre 2007 relative à l’admission,
-au séjour et à l’exercice d’une activité lucrative (OASA) [RS 142.201] et les articles 80 et 82 de la loi sur
-l’asile du 26 juin 1998 (LAsi) [RS 142.31],
+(LEtr) [RS 142.20], l'article 88, alinéa 1 de l'ordonnance fédérale du 24 octobre 2007 relative à l'admission,
+au séjour et à l'exercice d'une activité lucrative (OASA) [RS 142.201] et les articles 80 et 82 de la loi sur
+l'asile du 26 juin 1998 (LAsi) [RS 142.31],
 sur proposition du Conseil-exécutif,
 arrête:
 1. Objet
@@ -39,7 +39,7 @@ concernant l’exécution de la LEtr. Les décisions des organes communaux peuve
 de recours auprès de la Direction de la police et des affaires militaires. Les dispositions de la loi du 23 mai
 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21] s’appliquent à la procédure de
 recours.
-3. Aide sociale en matière d’asile
+3. Aide sociale en matière d'asile
 Art. 3
 Compétences
 1 Le service compétent de la Direction de la police et des affaires militaires décide de l’octroi de l’aide
@@ -133,7 +133,7 @@ Art. 8
 Compensation des charges
 Les frais de l’aide sociale aux personnes selon l’article 3, alinéa 1, lettre d sont imputés à la compensation
 des charges de l’aide sociale.
-4. Aide d’urgence
+4. Aide d'urgence
 Art. 9
 1 Lorsqu’une décision négative en matière d’asile et une décision de renvoi sont exécutoires et que le
 
@@ -179,15 +179,32 @@ Procédure
 2 Les personnes étrangères mises en détention suite à une mesure de contrainte doivent être informées,
 
 dans une langue qu’elles comprennent, de leurs droits et des motifs de la détention.
-Art. 12
-Instance de recours
-1 Pour les mesures de privation de liberté fondées sur les articles 73 et 75 à 82 LEtr et pour la perquisition
+Art. 12 [Teneur du 11. 6. 2009]
+Protection juridique [Teneur du 11. 6. 2009]
+1 L'autorité judiciaire compétente au sens des articles 70 et 73 à 81 LEtr est le Tribunal cantonal des
 
-en vertu de l’article 70 LEtr, l’instance de recours est le juge de l’arrestation auquel est attribué le Service
-de juges d’instruction Berne-Mittelland. Il statue en dernier ressort.
-2 Pour les mesures restreignant la liberté fondées sur l’article 74 LEtr, l’instance de recours est le Tribunal
+mesures de contrainte.
+2 Les décisions sur recours du Tribunal cantonal des mesures de contrainte sont susceptibles de recours
 
-administratif.
+devant le Tribunal administratif.
+3 Sous réserve des dispositions suivantes, la procédure devant le Tribunal administratif est régie par la
+
+LPJA:
+a
+
+le délai de recours est de dix jours;
+
+b
+
+le recours n'a pas d'effet suspensif;
+
+c
+
+le recours ne peut critiquer les constatations de fait que si les faits ont été établis de façon
+manifestement inexacte ou en violation du droit au sens de l'article 95 de la loi fédérale du 17 juin
+2005 sur le Tribunal fédéral (LTF) [RS 173.110], et si la correction du vice est susceptible d'influer
+sur le sort de la cause.
+
 6. Encaissement des émoluments
 Art. 13
 1 L’autorité selon l’article 2 perçoit généralement par facture les émoluments dus pour les procédures
@@ -201,13 +218,13 @@ Art. 14
 Disposition transitoire
 Pour l’aide sociale des personnes admises provisoirement entrées en Suisse le 31 décembre 2003 au
 plus tard, l’application du calcul prévu aux articles 31 et suivants de la loi du 11 juin 2001 sur l’aide sociale
+
 (LASoc) [RSB 860.1] commence le 31 décembre 2010 au plus tard.
 Art. 15
 Modification d’un acte législatif
 La loi du 11 juin 2001 sur l’aide sociale (LASoc) [RSB 860.1] est modifiée comme suit:
 Art. 16
 Entrée en vigueur
-
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 Berne, le 20 janvier 2009
 Au nom du Grand Conseil,
@@ -218,3 +235,7 @@ entrée en vigueur le 1er janvier 2010
 Appendice
 20.1.2009 Li
 ROB 09–78; en vigueur dès le 1. 1. 2010
+Modification
+11.6.2009 L
+ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
+vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
