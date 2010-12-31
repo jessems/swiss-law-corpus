@@ -3,15 +3,15 @@ jurisdiction: "SZ"
 number: "312.320.1"
 title: "Interkantonale Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St. Gallen"
 lang: "de"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/85716/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17425"
 format: "pdf-layout"
 ---
 
 # Interkantonale Vereinbarung betreffend die Melioration der Linthebene in den Kantonen Schwyz und St. Gallen[^1]
 
-(Vom 29. Juni 1995)
+(Vom 29. Juni 1995/13. April 2010)
 
 Die Kantone Schwyz und St. Gallen vereinbaren:
 
@@ -39,9 +39,7 @@ Das Werk stimmt die Aufgabenerfüllung auf die Anliegen einer ausgewogenen ökol
 
 Das Beizugsgebiet (Perimeter) ist in einem Umgrenzungsplan bezeichnet. Es umfasst alle Grundstücke, welchen aus dem Werk ein wirtschaftlicher Sondervorteil erwächst.
 
-Das Beizugsgebiet wird wesentlich veränderten Verhältnissen angepasst.
-
-Die Zugehörigkeit eines Grundstücks zum Beizugsgebiet wird:
+Das Beizugsgebiet wird wesentlich veränderten Verhältnissen angepasst. Die Zugehörigkeit eines Grundstücks zum Beizugsgebiet wird:
 
 - a) im Grundbuch angemerkt;
 - b) in einem Verzeichnis des Werks festgehalten.
@@ -69,6 +67,14 @@ Das Werk kann private Rechte enteignen, wenn dies zur Erfüllung seiner Aufgaben
 
 Das Enteignungsrecht am Ort der gelegenen Sache findet Anwendung, insbesondere bezüglich Verfahren, Festsetzung der Entschädigung und Vollzug der Enteignung.
 
+###### Art. 6<sup>bis</sup>[^3] Öffentliches Beschaffungsrecht
+
+Die Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen durch das Werk richtet sich nach den Vorschriften des Sitzkantons, soweit diese Vereinbarung nichts anderes bestimmt.
+
+###### Art. 6<sup>ter</sup>[^4] Personalrecht und berufliche Vorsorge
+
+Das Dienst- und Besoldungsrecht für das Staatspersonal des Kantons St. Gallen[^5] findet Anwendung auf die Leitung und die ihr unterstellten Mitarbeitenden. Mitarbeitende, die nach der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) obligatorisch versichert sind, werden der Versicherungskasse für das Staatspersonal des Kantons St. Gallen[^6] oder einer vergleichbaren Versicherungskasse angeschlossen.
+
 ###### Art. 7 Haftung und Verantwortlichkeit
 
 Die Haftung des Werks und die Verantwortlichkeit seiner Organe sowie des Personals richten sich nach den Vorschriften des Sitzkantons.
@@ -87,44 +93,50 @@ Das Werk ist von allen Staats-, Bezirks- und Gemeindesteuern der Vertragskantone
 
 # Il. Organisation
 
-###### Art. 11 1. Organe Zusammensetzung
+###### Art. 11[^7] Organe
 
 Organe des Werks sind:
 
 - a) Aufsichtsrat;
 - b) Verwaltungskommission;
-- c) Schätzungskommission;
+- c) …
 - d) Rekurskommission.
 
 Die Amtsdauer beträgt vier Jahre.
 
-Die Vertragskantone bestimmen die Präsidenten von Aufsichtsrat und Verwaltungskommission.
+Die Regierungen der Vertragskantone bestimmen die Präsidenten von Aufsichtsrat, Verwaltungskommission und Rekurskommission aus den Mitgliedern des jeweiligen Organs.
 
-###### Art. 12 Aufsichtsrat – a) Zusammensetzung
+###### Art. 12[^8] Aufsichtsrat – a) Zusammensetzung
 
 Der Aufsichtsrat besteht aus 15 Mitgliedern.
 
-Die Regierung des Kantons St. Gallen bestimmt drei und diejenige des Kantons Schwyz zwei Mitglieder. Der Bezirksrat der March und die Gemeinderäte der betroffenen politischen Gemeinden[^3] bestimmen je ein Mitglied.
+Die Regierung des Kantons St. Gallen bestimmt drei und diejenige des Kantons Schwyz zwei Mitglieder. Die Regierungen sorgen für eine angemessene Vertretung der Perimeterpflichtigen im Aufsichtsrat. Der Bezirksrat der March und die Gemeinderäte der betroffenen politischen Gemeinden[^9] bestimmen je ein Mitglied.
 
-###### Art. 13 b) Aufgaben
+###### Art. 13[^10] b) Aufgaben
 
 Der Aufsichtsrat:
 
 - a) erlässt ergänzende Vorschriften, insbesondere Reglemente über die Organisation des Werks, seiner Organe und Leitung sowie über die Kompetenzen und Entschädigungen der Mitglieder der Organe. Vorbehalten bleibt die Genehmigung durch die Regierungen der Vertragskantone;
-- b) wählt die Präsidenten und die Mitglieder der Schätzungs- und der Rekurskommission, wobei auf eine angemessene Vertretung der Vertragskantone zu achten ist;
+
+a<sup>bis</sup>)erlässt die erforderlichen Ausführungsvorschriften zur Gebührenordnung sowie einen Gebührentarif;
+
+- b) …
 - c) genehmigt das Verzeichnis der Werkanlagen;
 - d) genehmigt den Umgrenzungsplan;
 - e) erlässt Bewirtschaftungskonzepte;
 - f) genehmigt Voranschlag, Jahresbericht und Rechnung;
-- g) beschliesst die Perimeterbeiträge für das kommende Jahr;
+- g) beschliesst den Beitragsfuss;
 - h) beschliesst Verpflichtungskredite für Vorhaben, deren Verwirklichung mehr als ein Jahr in Anspruch nimmt;
-- i) genehmigt Ausgaben und Finanzplanung.
+- i) genehmigt Ausgaben und Finanzplanung;
+- j) passt das vom Werk investierte Kapital und die Anlagewerte an die Preisentwicklung an.
 
-###### Art. 14 Verwaltungskommission – a) Zusammensetzung
+###### Art. 14[^11] Verwaltungskommission – a) Zusammensetzung
 
-Die Verwaltungskommission besteht aus zwei von der Regierung des Kantons Schwyz und drei von der Regierung des Kantons St. Gallen bestimmten Mitgliedern. Diese können auch dem Aufsichtsrat angehören.
+Die Verwaltungskommission besteht aus sieben Mitgliedern. Diese dürfen nicht dem Aufsichtsrat angehören.
 
-Die Kommission konstituiert sich selbst.
+Die Regierung des Kantons St. Gallen bestimmt drei, die Regierung des Kantons Schwyz zwei Mitglieder. Die beteiligten politischen Gemeinden des Kantons Schwyz und die beteiligten politischen Gemeinden des Kantons St. Gallen bestimmen je ein Mitglied.
+
+Die Verwaltungskommission konstituiert sich unter Vorbehalt von Art. 11 Abs. 3 dieser Vereinbarung selbst.
 
 ###### Art. 15 b) Aufgaben
 
@@ -152,35 +164,26 @@ I) beschliesst über Ausgaben im Rahmen des Voranschlags und der bewilligten Kre
 
 Die Verwaltungskommission kann die Leitung ermächtigen, in bestimmten Bereichen zu verfügen und Rechtsgeschäfte abzuschliessen. Gegen Verfügungen der Leitung kann bei der Verwaltungskommission Einsprache erhoben werden.
 
-###### Art. 16 Schätzungskommission – a) Zusammensetzung
+###### Art. 16 und 17[^12]
 
-Die Schätzungskommission besteht aus drei Mitgliedern und zwei Ersatzmitgliedern. Sie dürfen nicht Grundeigentümer im Beizugsgebiet sein.
+###### Art. 18[^13] Rekurskommission – a) Zusammensetzung
 
-###### Art. 17 b) Aufgaben
+Die Rekurskommission besteht aus drei Mitgliedern und zwei Ersatzmitgliedern.
 
-Die Schätzungskommission nimmt alle Schätzungen vor.
-
-Sie:
-
-- a) legt den Kostenverteiler fest, legt diesen auf und behandelt dagegen gerichtete Einsprachen;
-- b) erarbeitet den Plan der Einteilung in die Perimeterklassen, legt diesen auf und behandelt dagegen gerichtete Einsprachen;
-- c) prüft vor Abschluss und Erneuerung von Pachtverträgen die Zinsen für Grundstücke im Eigentum des Werks;
-- d) entscheidet über strittige Entschädigungen, die das Werk für den bei seinen Arbeiten verursachten Kulturschaden und Nutzungsausfall zu leisten hat.
-
-###### Art. 18 Rekurskommission – a) Zusammensetzung
-
-Die Rekurskommission besteht aus drei Mitgliedern und zwei Ersatzmitgliedern. Sie dürfen keinem anderen Organ des Werks angehören und nicht Grundeigentümer im Beizugsgebiet sein. Der Präsident muss über ein abgeschlossenes juristisches Hochschulstudium verfügen.
+Die Regierung des Kantons St. Gallen bestimmt zwei Mitglieder und ein Ersatzmitglied, die Regierung des Kantons Schwyz ein Mitglied und ein Ersatzmitglied. Die Mitglieder und Ersatzmitglieder dürfen keinem anderen Organ des Werks angehören und nicht Grundeigentümer im Beizugsgebiet sein. Der Präsident muss über ein abgeschlossenes juristisches Hochschulstudium verfügen.
 
 Die Kommission kann einen Schreiber beiziehen.
 
-###### Art. 19 b) Aufgaben
+###### Art. 19[^14] b) Aufgaben
 
 Die Rekurskommission entscheidet über:
 
-- a) Rekurse gegen Verfügungen und Entscheide der Verwaltungs- und der Schätzungskommission;
+- a) Rekurse gegen Verfügungen und Entscheide der Verwaltungskommission;
 - b) Verantwortlichkeitsklagen.
 
 Der Rekurs kann innert 30 Tagen seit Eröffnung der Verfügung oder des Entscheides eingereicht werden.
+
+Der Präsident der Rekurskommission entscheidet über die aufschiebende Wirkung von Rekursen gegen Verfügungen über die Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen innert zehn Tagen nach deren Eingang.
 
 ###### Art. 20 2. Finanzkontrolle Bestellung
 
@@ -196,11 +199,7 @@ Die Kontrollstelle prüft die Rechnung und erstattet dem Aufsichtsrat Bericht un
 
 Die technische und administrative Leitung kann von einer oder mehreren Personen ausgeübt werden.
 
-###### Art. 23 Dienstrecht und Personalfürsorge
-
-Das Dienst- und Besoldungsrecht für das Staatspersonal des Kantons St. Gallen[^4] findet Anwendung.
-
-Arbeitnehmer, die nach der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) obligatorisch versichert sind, werden der Versicherungskasse für das Staatspersonal des Kantons St. Gallen[^5] oder einer vergleichbaren Versicherungskasse angeschlossen.
+###### Art. 23[^15]
 
 # IV. Unterhalt und Ausbau
 
@@ -278,55 +277,104 @@ Bewirtschaftungskonzepte dienen der Sicherung der nachhaltigen Ertragsfähigkeit
 
 Erbringt das Werk Leistungen, die sich unmittelbar einzelbetrieblich auswirken, so kann der Bewirtschafter zu einer bestimmten Nutzung angehalten werden. Im Widerhandlungsfall kann das Werk seine Leistungen verweigern oder zurückfordern.
 
-# Vl. Finanzhaushalt
+# Vl. Finanzierung[^16]
 
-###### Art. 35 1. Deckung des Finanzbedarfs Kostendeckung
+###### Art. 35[^17] Grundsatz
 
-Der Finanzbedarf des Werks wird gedeckt durch:
+Die politischen Gemeinden und die Grundeigentümer im Beizugsgebiet tragen die Kosten für Unterhalt, Erneuerung und Ausbau des Werks je zur Hälfte, soweit diese nicht durch andere Einnahmen gedeckt sind.
 
-- a) das Vermögen und dessen Erträgnisse;
-- b) Beiträge des Bundes, der Vertragskantone, des Bezirks March und der politischen Gemeinden;
-- c) rückerstattete Beiträge;
-- d) Beiträge bevorteilter Dritter ausserhalb des Beizugsgebiets;
-- e) Gebühren.
+Andere Einnahmen sind insbesondere:
 
-Die Grundeigentümer im Beizugsgebiet tragen die Restkosten für Unterhalt, Erneuerung und Ausbau des Werks (Perimeterbeiträge).
+- a) Vermögenserträge;
+- b) Beiträge aufgrund von Spezialgesetzen;
+- c) Beiträge bevorteilter Dritter ausserhalb des Beizugsgebiets;
+- d) Gebühren.
 
-Die Perimeterbeiträge sind so festzulegen, dass ein ausgeglichener Finanzhaushalt mittelfristig gesichert ist.
+Die Beiträge der politischen Gemeinden und die Grundeigentümerbeiträge sind so festzulegen, dass ein ausgeglichener Finanzhaushalt mittelfristig gesichert ist.
 
-###### Art. 36 Beiträge – a) im allgemeinen
+###### Art. 35<sup>bis</sup>[^18] Kostenanteile – a) der politischen Gemeinden
 
-Die Ausrichtung von Beiträgen richtet sich nach innerkantonalem Recht.
+Die Beiträge der politischen Gemeinden bemessen sich nach der Perimeterfläche im Gemeindegebiet, nach dem durch Werkanlagen entwässerten Gemeindegebiet und nach der Bevölkerungszahl.
 
-Beitragspflichtig ist derjenige Vertragskanton, auf dessen Gebiet sich das Objekt befindet. Für grenzüberschreitende Objekte richtet sich die Beitragspflicht nach den Kosten, die je Kantonsgebiet anfallen.
+Die Perimeterfläche im Gemeindegebiet und das durch Werkanlagen entwässerte Gemeindegebiet werden nach einer wesentlichen Veränderung des Entwässerungssystems, in jedem Fall aber alle zehn Jahre, überprüft. Die massgebende Bevölkerungszahl wird alle zehn Jahre aufgrund der eidgenössischen Volkszählung neu festgelegt.
 
-###### Art. 37 b) Beiträge bevorteilter Dritter ausserhalb des Beizugsgebietes
+Die Bemessungskriterien werden wie folgt gewichtet:
 
-Dritte ausserhalb des Beizugsgebiets leisten Beiträge für Wasser, das natürlich nicht den Werkanlagen zufliessen würde, insbesondere für Meteorwasser und gereinigtes Abwasser.
+- a) Perimeterfläche im Gemeindegebiet: 45%
 
-Der Beitrag bemisst sich nach der eingeleiteten Wassermenge und dem dadurch verursachten Aufwand.
+| b) Entwässerte Fläche: | 45% |
+|---|---|
+| c) Bevölkerungszahl: | 10% |
+
+Die Gemeinde überbindet den Anteil des Gemeindebeitrags, der für die Abwasserentsorgung aufgewendet wird, den Verursachern nach der Gesetzgebung über den Gewässerschutz[^19].
+
+###### Art. 35<sup>ter</sup>[^20] b) der Grundeigentümer
+
+- 1. Perimeterklassen
+
+Zur Verteilung der Kosten wird das Beizugsgebiet in drei Perimeterklassen mit abgestuften Beitragssätzen eingeteilt:
+
+- a) Klasse 1: Grundstücke ausserhalb der Bauzone ohne Berücksichtigung der Bauten und Anlagen;
+- b) Klasse 2: Grundstücke in der Bauzone sowie Bauten und Anlagen ausserhalb der Bauzone;
+- c) Klasse 3: Abwasserreinigungsanlagen. Leitungsanlagen, die der kommunalen Wasser- oder Energieversorgung oder der kommunalen Entsorgung von Abwasser dienen, sind von der Beitragspflicht ausgenommen.
+
+###### Art. 35<sup>quater</sup>[^21] 2. Bemessungsgrundlagen
+
+Die Beiträge bemessen sich:
+
+- a) in Klasse 1 nach dem Wert des vom Werk investierten Kapitals gemäss nachgeführtem Kostenteiler;
+- b) in Klasse 2 nach dem amtlich geschätzten Steuerwert unter Berücksichtigung der interkantonalen Repartitionswerte; für Bauten und Anlagen ohne Steuerwert nach dem Anlagewert;
+- c) in Klasse 3 nach dem Trinkwasserverbrauch der angeschlossenen Liegenschaften. Der Trinkwasserverbrauch der Liegenschaften in Gemeinden, die einen Gemeindebeitrag entrichten, wird zur Hälfte angerechnet.
+
+Das investierte Kapital und der Anlagewert werden alle zehn Jahre der Teuerung angepasst.
+
+###### Art. 35<sup>quinquies</sup>[^22] 3. Perimeterbeitrag
+
+Der Perimeterbeitrag setzt sich zusammen aus dem Grundbeitrag und aus Zuschlägen.
+
+Der Grundbeitrag beträgt:
+
+- 1. 13.5% vom investierten Kapital;
+- 2. 0.28‰ vom Steuerwert oder vom Anlagewert;
+- 3. 21 Rappen je Kubikmeter Trinkwasserverbrauch für Anlagen, die gereinigtes Wasser in die Werkanlagen einleiten, und 14 Rappen je Kubikmeter Trinkwasserverbrauch für die übrigen Anlagen. Die Beitragssätze werden alle zehn Jahre der Teuerung angepasst.
+
+In den Perimeterklassen 2 und 3 werden Zuschläge erhoben:
+
+- 1. für Grundstücke, Bauten und Anlagen, die über ein Pumpwerk entwässert werden: 25% des Grundbeitrags;
+- 2. für Grundstücke, Bauten und Anlagen, die über Werkstrassen erschlossen werden: 3% des Grundbeitrags je 10 Meter Erschliessungslänge, mindestens aber 20% und höchstens 120% des Grundbeitrags.
+
+Für Leitungsanlagen, die sich über mehrere Grundstücke erstrecken, beträgt der Grundbeitrag 0.35‰ des Anlagewertes. Es werden keine Zuschläge erhoben.
+
+###### Art. 35<sup>sexies</sup>[^23] 4. Beitragsfuss
+
+Der Beitragsfuss bestimmt, in welchem Ausmass der Perimeterbeitrag erhoben wird. Er wird jährlich in Prozenten des Perimeterbeitrags festgelegt.
+
+###### Art. 36[^24]
+
+###### Art. 37[^25] Beiträge bevorteilter Dritter ausserhalb des Beizugsgebietes
+
+Dritte ausserhalb des Beizugsgebiets leisten Anschluss- und Benützungsbeiträge für Wasser, das natürlich nicht den Werkanlagen zufliessen würde, insbesondere für Meteorwasser und gereinigtes Abwasser.
+
+Der Beitrag bemisst sich nach der entwässerten Fläche und dem verursachten Aufwand.
 
 Der Aufsichtsrat führt die Bemessungsgrundlagen in einem Reglement weiter aus.
 
-###### Art. 38 2. Kostenverlegung Kostenanteile der Grund- und Anlageneigentümer im Beizugsgebiet – a) im allgemeinen
+###### Art. 38 bis 40[^26]
 
-Die Kosten werden nach dem Nutzen, den Grundstücke und Anlagen durch Unterhalt und Ausbau erfahren, verlegt.
+###### Art. 41[^27] Zahlungspflicht
 
-###### Art. 39 b) Bemessung
+Zahlungspflichtig ist:
 
-Der Nutzen bemisst sich insbesondere nach Fläche und Wert der Grundstücke sowie nach der Grösse der abgewendeten Gefahr.
+- a) für wiederkehrende Beiträge, wer im Zeitpunkt der Rechnungsstellung im Grundbuch als Eigentümer eingetragen ist;
+- b) für Anschlussbeiträge, wer bei Eintritt der Rechtskraft der Anschlussbewilligung im Grundbuch als Eigentümer eingetragen ist.
 
-Bei Abwasseranlagen ist vorab das Einzugsgebiet zu berücksichtigen, das sie entsorgen.
+Für die Beiträge besteht ein gesetzliches Pfandrecht, das allen eingetragenen Pfandrechten vorgeht.
 
-Der Aufsichtsrat führt die Bemessungsgrundlagen in einem Reglement weiter aus.
+Bei einer Handänderung haftet die neue Eigentümerschaft solidarisch für noch nicht bezahlte Beiträge.
 
-###### Art. 40 Perimeterklassen
+###### Art. 41<sup>bis</sup>[^28] Definitive Rechtsöffnung
 
-Zur Verlegung der Kosten wird das Beizugsgebiet in Perimeterklassen mit abgestuften Sätzen eingeteilt.
-
-###### Art. 41 Zahlungspflicht
-
-Zahlungspflichtig ist, wer im Zeitpunkt der Rechnungsstellung im Grundbuch als Eigentümer eingetragen ist.
+Die über öffentlich-rechtliche Forderungen ergangenen rechtskräftigen Verfügungen und Entscheide der Organe des Werks und der Leitung sind vollstreckbaren gerichtlichen Urteilen nach Art. 80 Abs. 2 Ziff. 3 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889[^29] gleichgestellt.
 
 # Vll. Schlussbestimmungen
 
@@ -340,14 +388,59 @@ Die Vereinbarung bedarf der Zustimmung der verfassungsmässig zuständigen Organ
 
 ###### Art. 44 Vollzug
 
-Die Vereinbarung tritt auf den Zeitpunkt in Vollzug, in welchem das Bundesgesetz über den Unterhalt der Melioration der Linthebene in den Kantonen Schwyz und St. Gallen[^6] aufgehoben wird.
+Die Vereinbarung tritt auf den Zeitpunkt in Vollzug, in welchem das Bundesgesetz über den Unterhalt der Melioration der Linthebene in den Kantonen Schwyz und St. Gallen[^30] aufgehoben wird.
 
-Die Regierungen der Vertragskantone sorgen dafür, dass die Organe des Werks im Zeitpunkt des Vollzugsbeginns[^7] der Vereinbarung nach neuem Recht bestellt sind.
+Die Regierungen der Vertragskantone sorgen dafür, dass die Organe des Werks im Zeitpunkt des Vollzugsbeginns[^31] der Vereinbarung nach neuem Recht bestellt sind.
 
-[^1]: Abl 1996 333.
+## Übergangsbestimmungen zur Änderung vom 13. April 2010[^32]
+
+<sup>1</sup> In der Perimeterklasse 2 werden die bestehenden Anlagewerte an die Preisentwicklung seit der Festlegung des Anlagewertes bis zum Ende des Jahres 2008 angepasst.
+
+<sup>2</sup> Für die Jahre 2011 und 2012 beträgt der Grundbeitrag nach Art. 35<sup>quinquies</sup> Abs. 2 dieser Vereinbarung:
+
+- a) 10.2% vom investierten Kapital;
+- b) 0.34‰ vom Steuerwert oder vom Anlagewert;
+- c) 21 Rappen je Kubikmeter Trinkwasserverbrauch für Anlagen, die gereinigtes Wasser in die Werkanlagen einleiten, und 14 Rappen je Kubikmeter für die übrigen Anlagen.
+
+Für das Jahr 2013 beträgt der Grundbeitrag nach Art. 35<sup>quinquies</sup> Abs. 2 dieser Vereinbarung:
+
+- a) 11.9% vom investierten Kapital;
+- b) 0.31‰ vom Steuerwert oder vom Anlagewert;
+- c) 21 Rappen je Kubikmeter Trinkwasserverbrauch für Anlagen, die gereinigtes Wasser in die Werkanlagen einleiten, und 14 Rappen je Kubikmeter für die übrigen Anlagen.
+
+<sup>3</sup> Die in Art. 35<sup>bis</sup> Abs. 2 erstem Satz und Art. 35quater Abs. 2 dieser Vereinbarung festgelegte Frist beginnt am 1. Januar 2009.
+
+<sup>4</sup> Die nach Art. 35<sup>bis</sup> Abs. 2 zweitem Satz dieser Vereinbarung massgebende Bevölkerungszahl wird erstmals aufgrund der eidgenössischen Volkszählung des Jahres 2000 festgelegt.
+
+[^1]: GS 19-62 mit Änderung vom 13. April 2010 (GS 22-118).
 [^2]: Bundesgesetz über den Unterhalt der Melioration der Linthebene in den Kantonen Schwyz und St. Gallen, SR 723.1.
-[^3]: Benken, Schänis, Reichenburg, Schübelbach, Tuggen, Uznach, Kaltbrunn, Schmerikon, Wangen.
-[^4]: Dienst- und Besoldungsordnung für das Staatspersonal, sGS 143.2.
-[^5]: sGS 143.7.
-[^6]: Aufgehoben durch die Bundesversammlung am 4. Oktober 1996.
-[^7]: In Kraft getreten am 1. Januar 1997 (Abl 1997 195).
+[^3]: Neu eingefügt am 13. April 2010.
+[^4]: Neu eingefügt am 13. April 2010.
+[^5]: sGS 143.2 und 143.20
+[^6]: sGS 143.7
+[^7]: Abs. 1 Bst. c aufgehoben am 13. April 2010. Überschrift und Abs. 3 in der Fassung vom 13. April 2010.
+[^8]: Abs. 2 in der Fassung vom 13. April 2010.
+[^9]: Kanton Schwyz: Reichenburg, Schübelbach, Tuggen, Wangen; St. Gallen: Benken, Kaltbrunn, Schänis, Schmerikon, Uznach
+[^10]: Bst a<sup>bis</sup>und j neu eingefügt und Bst. b aufgehoben am und Bst. g in der Fassung vom 13. April 2010.
+[^11]: Abs. 1, 2 und 3 (neu) in der Fassung vom 13. April 2010.
+[^12]: Aufgehoben am 13. April 2010.
+[^13]: Abs. 2, 3 und 4 (neu) in der Fassung vom 13. April 2010.
+[^14]: Abs. 1 Bst. a in der Fassung vom und Abs. 3 neu eingefügt am 13. April 2010.
+[^15]: Aufgehoben am 13. April 2010.
+[^16]: Fassung vom 13. Arpil 2010.
+[^17]: Fassung vom 13. April 2010.
+[^18]: Neu eingefügt am 13. April 2010.
+[^19]: Art. 3a und Art. 60a des Bundesgesetzes über den Schutz der Gewässer vom 24. Januar 1991 (SR 814.20)
+[^20]: Neu eingefügt am 13. April 2010.
+[^21]: Neu eingefügt am 13. April 2010.
+[^22]: Neu eingefügt am 13. April 2010.
+[^23]: Neu eingefügt am 13. April 2010.
+[^24]: Aufgehoben am 13. April 2010.
+[^25]: Überschrift sowie Abs. 1 und 2 in der Fassung vom 13.April 2010.
+[^26]: Aufgehoben am 13. April 2010.
+[^27]: Abs. 1, 2 (neu) und 3 (neu) in der Fassung vom 13. April 2010.
+[^28]: Neu eingefügt am 13. April 2010.
+[^29]: SR 281.1
+[^30]: Aufgehoben durch die Bundesversammlung am 4. Oktober 1996.
+[^31]: In Kraft getreten am 1. Januar 1997 (Abl 1997 195); Änderung vom 13. April 2010 am 1. Januar 2011 (Abl 2010 2779).
+[^32]: Neu eingefügt am 13. April 2010.
