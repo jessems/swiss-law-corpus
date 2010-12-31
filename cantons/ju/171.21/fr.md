@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.21"
 title: "Loi d’organisation du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/47867/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/47869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9017"
 format: "pdf"
 ---
@@ -65,10 +65,12 @@ décrets;
 171.21
 b) il approuve des traités, concordats et autres conventions;
 c) il adopte des plans et des programmes cantonaux et définit leur portée;
-d) il adopte les plans financiers, arrête le budget et approuve les comptes;
+d)9) il adopte les plans financiers, arrête le budget sous réserve des
+compétences du peuple en matière de frein à l'endettement et approuve
+les comptes;
 e) il procède aux élections qui relèvent de sa compétence;
-f) il exerce la haute surveillance sur le Gouvernement, l’administration et les
-tribunaux;
+f) il exerce la haute surveillance sur le Gouvernement, l’administration et
+les tribunaux;
 g) il prend les décisions administratives et judiciaires qui relèvent de sa
 compétence;
 h) il se prononce sur la réponse donnée par le Gouvernement aux
@@ -120,11 +122,11 @@ Droits
 Art. 10 Dans les limites des dispositions légales et réglementaires, le député
 a le droit :
 a) d’assister aux séances du Parlement et des commissions dont il fait partie;
-b) de prendre la parole, de poser des questions et de formuler des
-propositions;
 2
 
 171.21
+b) de prendre la parole, de poser des questions et de formuler des
+propositions;
 c) de prendre part aux votes;
 d) d’intervenir sous l’une des formes suivantes : l’initiative parlementaire, la
 motion, le postulat, l’interpellation, la question écrite, la question orale, la
@@ -175,14 +177,15 @@ par un suppléant. Le président en est alors averti.
 Il doit garder le secret sur les informations traitées au sein du Bureau ou
 d’une commission pour autant que ces informations soient expressément et
 clairement qualifiées confidentielles.
-Discipline
-
-Art. 15 1 Lors des séances du plenum, le président veille au bon déroulement
-des débats.
 
 3
 
 171.21
+
+Discipline
+
+Art. 15 1 Lors des séances du plenum, le président veille au bon déroulement
+des débats.
 2
 
 Les députés s’expriment sans faire de digression et en observant les
@@ -238,13 +241,12 @@ immédiatement rééligible.
 
 Le président veille à la stricte application de la présente loi et du règlement.
 
-3
-
-Il préside les séances du Parlement et du Bureau, dont il dirige les débats.
-
 4
 
 171.21
+3
+
+Il préside les séances du Parlement et du Bureau, dont il dirige les débats.
 
 4
 
@@ -355,10 +357,10 @@ comptabilité du Parlement;
 i) exerce toute autre attribution conférée par la législation.
 3
 
-Sur proposition du Bureau, le Parlement élit, pour quatre ans, le Secrétaire
+Sur proposition du Bureau, le Parlement élit, pour la législature, le Secrétaire
 du Parlement selon la procédure prévue par l'article 36 de la présente loi et
 l'article 66, alinéas 1 à 6, du règlement du Parlement. Le Secrétaire du
-Parlement est rééligible.
+Parlement est rééligible.8)
 6
 
 171.21
@@ -513,6 +515,10 @@ commissions ne sont valables que si la majorité des membres sont présents.
 
 Les décisions sont prises à la majorité absolue des votants.
 
+3
+
+Toutefois, elles sont prises à la majorité des deux tiers des soixante députés
+en application de l'article 123a de la Constitution cantonale1).10)
 Elections
 
 Art. 36 Les élections ont lieu au scrutin secret selon le système majoritaire.
@@ -534,16 +540,16 @@ Le texte adopté est publié au Journal officiel après chaque lecture.
 
 Un intervalle d’une semaine au moins doit séparer les deux lectures.
 
+9
+
+171.21
+
 SECTION 6 : Financement
 Frais de
 fonctionnement
 
 Art. 39 1 L’Etat assume les frais de fonctionnement du Parlement dans le
 cadre du budget de l’Etat.
-
-9
-
-171.21
 2
 
 Les frais de fonctionnement comprennent notamment :
@@ -587,6 +593,9 @@ Gouvernement et l’administration, le Parlement a droit à toutes les
 informations nécessaires de la part du Gouvernement ou du chef de
 département désigné par lui. Seul un intérêt public ou privé prépondérant peut
 s’opposer à la révélation d’une information.
+10
+
+171.21
 2
 
 Le président du Parlement a en tout temps le droit de prendre connaissance
@@ -595,11 +604,6 @@ du résultat des délibérations du Gouvernement.
 
 Le Parlement, le Bureau ou la commission compétente peut charger le
 Contrôle des finances de mandats de contrôle particuliers.
-
-10
-
-171.21
-
 4
 
 Le droit du Parlement d’accéder aux informations n’est pas limité aux
@@ -646,7 +650,6 @@ d’activité
 Art. 455) Les rapports d’activité des établissements cantonaux autonomes
 (Caisse de pensions, Etablissement cantonal d'assurance immobilière et de
 prévention, Hôpital du Jura) sont soumis à l’approbation du Parlement.
-
 11
 
 171.21
@@ -728,26 +731,31 @@ Le président : André Henzelin
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
-2)
-3)
-
-4)
-
-5)
-
-6)
-7)
 
 RSJU 101
 RSJU 161.1
+3)
 Nouvelle teneur selon l'article 23, alinéa 2, de la loi du 4 décembre 2002 sur l'information
 et l'accès aux documents officiels (RSJU 170.801), en vigueur depuis le 1er mars 2003
+4)
 Abrogé par l'article 23, alinéa 2, de la loi du 4 décembre 2002 sur l'information et l'accès
 aux documents officiels (RSJU 170.801), en vigueur depuis le 1er mars 2003
+5)
 Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars
 2007
+6)
 Abrogé par le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars 2007
+7)
 Introduit(e) par le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars 2007
+8)
+Nouvelle teneur selon le ch. IIl de la loi du 1er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+9)
+Nouvelle teneur selon le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
+1er janvier 2011
+10)
+introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 2011
+2)
 
 13
 
