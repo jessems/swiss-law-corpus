@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Verordnung vom 26. November 2003 über die Organisation der Armee (VOA)"
 short: "VOA"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,19 @@ Verordnung
 513.11
 
 (VOA)
-vom 26. November 2003 (Stand am 1. Januar 2010)
+vom 26. November 2003 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 60 Absatz 3, 102 Absatz 1bis und 150 Absatz 1
-des Militärgesetzes vom 3. Februar 19951 (MG),
+gestützt auf die Artikel 60 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
+3. Februar 19951 (MG),2
 und auf die Artikel 6 Absatz 2, 9 Absatz 1 und 13 Absatz 1 der Verordnung der
-Bundesversammlung vom 4. Oktober 20022 über die Organisation der Armee,
+Bundesversammlung vom 4. Oktober 20023 über die Organisation der Armee,
 verordnet:
-Art. 1
+Art. 14
 
 Gegenstand
 
-Diese Verordnung regelt den Bestand, die Struktur und die Grade der Armee.
+Diese Verordnung regelt den Bestand, die Struktur der Armee und die Gradbezeichnung nach der Entlassung aus der Militärdienstpflicht.
 Art. 2
 
 Bestand der Armee
@@ -62,6 +62,25 @@ höchstens 15 Prozent des Sollbestandes der Armee. Das VBS legt die Bereitschaft
 
 Einsatzkonzept besteht, die notwendigen personellen und materiellen Mittel zur
 Verfügung stehen und die Ausbildung sichergestellt ist.
+
+AS 2003 4731
+1
+SR 510.10
+2
+Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6101).
+3
+SR 513.1
+4
+Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 6101).
+
+1
+
+513.11
+
+Organisation der Armee
+
 Art. 3
 
 Nicht in Formationen eingeteilte Angehörige der Armee
@@ -69,23 +88,11 @@ Nicht in Formationen eingeteilte Angehörige der Armee
 1 Zu den nicht in Formationen eingeteilten Angehörigen der Armee nach Artikel 60
 
 MG gehören:
-
-AS 2003 4731
-1
-SR 510.10
-2
-SR 513.1
-
-1
-
-513.11
 a.
-
-Organisation der Armee
 
 Verwaltungsspezialisten: Militärdienstpflichtige, die aufgrund ihrer besonderen Kenntnisse regelmässig als Spezialisten in der Verwaltung des Departementsbereiches Verteidigung des VBS eingesetzt werden;
 
-b.3 Zugewiesene nach Artikel 6 MG;
+b.5 Zugewiesene nach Artikel 6 MG;
 c.
 
 Auslandurlauber: Militärdienstpflichtige, die sich im bewilligten Auslandurlaub befinden;
@@ -97,7 +104,7 @@ Dispensierte: Militärdienstpflichtige, die vom Assistenz- oder vom Aktivdienst 
 e.
 
 Temporäre: Militärdienstpflichtige, deren persönliche Verhältnisse gemäss
-Artikel 66 der Verordnung vom 19. November 20034 über die Militärdienstpflicht nicht geordnet sind und die deshalb vorübergehend nicht in einer
+Artikel 66 der Verordnung vom 19. November 20036 über die Militärdienstpflicht nicht geordnet sind und die deshalb vorübergehend nicht in einer
 Funktion bei der Truppe verwendet werden können;
 
 f.
@@ -123,6 +130,11 @@ Struktur der Armee
 Formationen im Einzelnen, wird im Anhang festgelegt.
 2 Zur Struktur gehören insbesondere:
 
+5
+6
+
+2
+
 a.
 
 die Anzahl der Truppenkörper und Formationen;
@@ -137,49 +149,21 @@ c.
 die gesamthafte oder teilweise Zuordnung der Strukturelemente zur aktiven
 Armee oder zur Reserve.
 
-3 Die Brigaden, Territorialregionen, Lehrverbände und Militärische Sicherheit gelten
-
-als Grosse Verbände; Militärpolizeiregionen als Truppenkörper und Detachemente
-als Truppeneinheiten.5
-3
-4
-5
-
-2
-
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5047).
 SR 512.21
-Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6499).
 
 513.11
 
 Verordnung
 
+3 Die Brigaden, Territorialregionen, Lehrverbände und Militärische Sicherheit gelten
+
+als Grosse Verbände; Militärpolizeiregionen als Truppenkörper und Detachemente
+als Truppeneinheiten.7
 4 Das VBS regelt die besonderen Unterstellungen von Truppenkörpern und Formati-
 
 onen in den Bereichen Ausbildung und personelle Angelegenheiten.
-Art. 5
-
-Mannschafts- und Unteroffiziersgrade
-
-In der Armee gibt es neben den in Artikel 102 MG genannten Grade zusätzlich
-folgende Grade:
-a.
-
-Mannschaftsgrade:
-Obergefreiter;
-
-b.
-
-Unteroffiziere:
-Oberwachtmeister;
-
-c.
-
-höhere Unteroffiziere:
-Hauptfeldweibel, Hauptadjutant, Chefadjutant.
-
+Art. 58
 Art. 6
 
 Gradbezeichnung nach der Entlassung aus der Militärdienstpflicht
@@ -193,12 +177,12 @@ führen.
 a.
 
 Angehörige der Armee die gestützt auf das MG oder das Militärstrafgesetz
-vom 13. Juni 19276 von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
+vom 13. Juni 19279 von der Militärdienstleistung oder der Armee ausgeschlossen wurden;
 
 b.
 
 Militärisches Personal, dessen Arbeitsverhältnis beim VBS gestützt auf Artikel 12 Absätze 6 Buchstaben a–d oder 7 des Bundespersonalgesetzes vom
-24. März 20007 aufgelöst wurde.
+24. März 200010 aufgelöst wurde.
 
 Art. 7
 
@@ -213,22 +197,29 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung vom 16. November 19948 über die Organisation der Armee;
+die Verordnung vom 16. November 199411 über die Organisation der Armee;
 
 b.
 
-die Verordnung vom 22. Juni 19949 über den Armeestab.
+die Verordnung vom 22. Juni 199412 über den Armeestab.
 
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-6
+
 7
 8
 9
+10
+11
+12
 
+Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6499).
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 6101).
 SR 321.0
 SR 172.220.1
 [AS 1995 706, 1996 163, 2000 85 2860, 2001 3333, 2002 723 Anhang 2 Ziff. 5]
@@ -240,12 +231,12 @@ SR 172.220.1
 
 Organisation der Armee
 
-Anhang10
+Anhang13
 (Art. 4 Abs. 1)
 
-10
+13
 
 4
 
-Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht
-(siehe AS 2004 5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499).
+Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht (siehe AS 2004
+5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101).
