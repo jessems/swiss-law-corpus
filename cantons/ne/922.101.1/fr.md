@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.101.1"
 title: "Règlement de chasse"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/59383/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11239"
 format: "pdf"
 ---
@@ -18,10 +18,13 @@ Règlement
 de chasse (RCh)
 
 Etat au
-12 novembre 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la faune sauvage, du 7 février 19951), et son règlement
+1)
+
+vu la loi sur la faune sauvage, du 7 février 1995 , et son règlement
 d'exécution, du 27 novembre 19962);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
@@ -49,15 +52,13 @@ d) exiger un nouvel examen à l'issue d'une période de retrait du permis.
 2
 
 Ses décisions peuvent faire l'objet d'un recours au Département de la gestion
-du territoire (ci-après: le département), puis au Tribunal administratif.
-Examen d'aptitude
+du territoire (ci-après: le département), puis au Tribunal cantonal.
+Examen d'aptitude Art. 3 1La demande d'admission à l'examen d'aptitude à la chasse est
 à la chasse
-a) demande
-d'admission
-
-Art. 3 1La demande d'admission à l'examen d'aptitude à la chasse est
 adressée au service, jusqu'au 30 juin de l'année qui précède l'examen, sur
+a) demande
 formule officielle dûment remplie et signée.
+d'admission
 2
 
 Elle doit être accompagnée d'un extrait du casier judiciaire.
@@ -69,21 +70,26 @@ Art. 4 1Si la demande est prise en considération, le candidat est tenu de
 suivre, s'il entend se présenter à l'examen, la formation théorique et pratique
 organisée par la Fédération des chasseurs neuchâtelois (ci-après: la
 fédération), selon les directives du service.
-2
 
-La fédération peut exiger des candidats le paiement d'une contribution aux
-frais de la formation qu'ils reçoivent.
-FO 1996 No 91
+o
+
+FO 1996 N 91
 1)
 RSN 922.10
 2)
 RSN 922.101
 3)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 décembre 2010 (FO 2010
+er
+N°51) avec effet au 1 janvier 2011
 
 1
 
 922.101.1
+2
+
+La fédération peut exiger des candidats le paiement d'une contribution aux
+frais de la formation qu'ils reçoivent.
 c) commission
 d'examen
 
@@ -115,7 +121,9 @@ e) contenu de
 l'examen
 aa) en général
 
-Art. 7 1L'examen porte sur la connaissance de la législation concernant
+1
+
+Art. 7 L'examen porte sur la connaissance de la législation concernant
 l'exercice de la chasse, le maniement et les particularités de l'arme de chasse,
 la connaissance de la faune, du gibier et des écosystèmes, les us et coutumes
 de la chasse.
@@ -170,14 +178,14 @@ a été dévolue.
 
 Pour réussir la partie théorique, les candidats doivent obtenir une moyenne
 générale de 3 avec un minimum de 2 par branche.
-f) résultat
 
 2
 
+922.101.1
+f) résultat
+
 Art. 10 1Une fois l'examen subi avec succès, les candidats reçoivent un
 certificat portant la signature du président de la commission.
-
-922.101.1
 2
 
 Les candidats qui échouent peuvent se présenter à nouveau devant la
@@ -223,7 +231,9 @@ jours prévu à l'alinéa 2 du présent article paie un émolument de 100 francs
 titre de participation aux frais administratifs provoqués par sa demande.
 b) tir d'entraînement
 
-Art. 13 1Le renouvellement de l'autorisation est subordonné à la participation
+1
+
+Art. 13 Le renouvellement de l'autorisation est subordonné à la participation
 du requérant à un tir d'entraînement organisé par la Fédération des chasseurs
 neuchâtelois, selon les directives du service.
 2
@@ -250,6 +260,13 @@ Art. 15 La fédération reçoit chaque année un subside de 50 francs par
 autorisation annuelle de chasse pour sa participation à la formation des
 chasseurs et à la sauvegarde du gibier.
 
+4)
+
+Teneur selon A du 22 avril 1998 (FO 1998 N° 32)
+
+3
+
+922.101.1
 CHAPITRE 2
 Exercice de la chasse
 Restriction dans
@@ -261,13 +278,6 @@ fédéral, les réserves naturelles du canton et les autres lieux mentionnés à
 l'article 43 de la loi sur la faune sauvage ou dans l'arrêté annuel, tout acte
 visant la chasse tel que la recherche, le rabattage, la levée, la poursuite ou le
 tir du gibier ou des animaux protégés, avec ou sans chiens.
-4)
-
-Teneur selon A du 22 avril 1998 (FO 1998 N° 32)
-
-3
-
-922.101.1
 2
 
 Il est notamment interdit de tirer de l'extérieur dans les lieux où la chasse est
@@ -279,7 +289,9 @@ Il est en revanche permis d'y ramasser le gibier régulièrement tiré.
 b) dans les
 réserves
 
-Art. 17 1Pour traverser une réserve ou y pénétrer, les chasseurs doivent
+1
+
+Art. 17 Pour traverser une réserve ou y pénétrer, les chasseurs doivent
 décharger leurs armes, tenir leurs chiens en laisse et n'utiliser que des
 chemins établis.
 2
@@ -289,12 +301,14 @@ par son détenteur ou la personne à laquelle il a été confié.
 3
 
 Les dispositions particulières de l'arrêté fixant le statut des réserves naturelles
-neuchâteloises de la faune et de la flore, du 21 décembre 19765), sont en outre
-réservées.
+neuchâteloises de la faune et de la flore, du 21 décembre 19765), sont en
+outre réservées.
 c) dispositions
 particulières
 
-Art. 18 1La chasse sur la partie neuchâteloise du lac de Bienne est interdite
+1
+
+Art. 18 La chasse sur la partie neuchâteloise du lac de Bienne est interdite
 aux titulaires des permis et autorisation neuchâtelois.
 2
 
@@ -302,8 +316,10 @@ La chasse sur la partie bernoise du lac de Neuchâtel, qui est érigée en
 réserve, est également interdite.
 Chasse en hiver
 
-Art. 19 1Il est interdit de chasser dans la neige d'autres espèces de gibier que
-le chevreuil, le sanglier et les carnassiers.
+1
+
+Art. 19 Il est interdit de chasser dans la neige d'autres espèces de gibier
+que le chevreuil, le sanglier et les carnassiers.
 2
 
 Le Conseil d'Etat peut, selon les besoins, étendre l'interdiction à ces espèces,
@@ -332,6 +348,13 @@ Les chasseurs qui utilisent un véhicule à moteur sont tenus de le parquer à
 proximité immédiate d'une maison d'habitation, jusqu'à une distance de 100
 mètres au maximum, dans un endroit visible de la maison, ou sur une place de
 stationnement prévue à cet effet, selon l'arrêté annuel.
+5)
+
+4
+
+RSN 461.12
+
+922.101.1
 3
 
 Le gibier abattu doit être transporté dans le coffre du véhicule.
@@ -347,21 +370,15 @@ chasse
 
 Art. 22 1La hauteur maximum des chiens courants admis à la chasse dans le
 canton doit correspondre au standard suisse de la race.
-2
 
-La chasse au gibier à plume et au gibier d'eau ne peut être pratiquée avec
-d'autres chiens que des chiens d'arrêt ou de rapport.
-5)
-
-4
-
-RSN 461.12
-
-922.101.1
 b) essais
 
 Art. 23
 
+2
+
+La chasse au gibier à plume et au gibier d'eau ne peut être pratiquée avec
+d'autres chiens que des chiens d'arrêt ou de rapport.
 1
 
 A la fin du dressage ou d'épreuve, les chiens peuvent être essayés:
@@ -377,14 +394,16 @@ de dressage et les concours, ne peuvent avoir lieu qu'avec l'autorisation du
 service moyennant un émolument fixé par le département.
 3
 
-Les chiens ne peuvent être essayés durant les périodes et dans les lieux où la
-chasse est interdite selon les articles 42 et 43 de la loi sur la faune sauvage.
+Les chiens ne peuvent être essayés durant les périodes et dans les lieux où
+la chasse est interdite selon les articles 42 et 43 de la loi sur la faune sauvage.
 Armes et
 munitions
 a) armes
 autorisées
 
-Art. 24 1Sont considérés comme armes de chasse les fusils à un ou plusieurs
+1
+
+Art. 24 Sont considérés comme armes de chasse les fusils à un ou plusieurs
 canons lisses (fusils à grenaille) ou à canons rayés (carabines de chasse) à un
 ou plusieurs coups qui, pour les spécialistes, sont clairement reconnaissables
 comme telles.
@@ -411,13 +430,19 @@ Toutes les armes utilisées pour la chasse doivent être munies d'un dispositif
 de sécurité.
 b) contrôles
 
-Art. 25 1Aucune arme ne peut être utilisée pour la chasse sans avoir été
+1
+
+Art. 25 Aucune arme ne peut être utilisée pour la chasse sans avoir été
 reconnue propre à cet usage et poinçonnée par un expert désigné par le
 département, et sans qu'une carte de contrôle ait été délivrée pour elle.
 2
 
 Un contrôle subséquent de l'arme doit avoir lieu tous les dix ans. Il est inscrit
 sur la carte de contrôle.
+
+5
+
+922.101.1
 3
 
 Lorsqu'une arme est utilisée pour la chasse sans avoir été régulièrement
@@ -431,16 +456,12 @@ c) munition
 
 Art. 26 1La munition à balle doit être adaptée au gibier à tirer. L'énergie
 minimale du projectile doit être de 1700 joules à une distance de 200 mètres.
-
-5
-
-922.101.1
 2
 
-La munition à balle blindée et la munition à grenaille d'un diamètre supérieur à
-4,5 millimètres sont interdites. La détention de ces munitions sur le terrain de
-chasse, de même que leur transport dans un véhicule utilisé pour s'y rendre ou
-en revenir, sont également interdits.
+La munition à balle blindée et la munition à grenaille d'un diamètre supérieur
+à 4,5 millimètres sont interdites. La détention de ces munitions sur le terrain de
+chasse, de même que leur transport dans un véhicule utilisé pour s'y rendre
+ou en revenir, sont également interdits.
 3
 
 Toute munition de chasse doit comporter les indications permettant de
@@ -454,7 +475,9 @@ b) 200 mètres pour le tir à balle.
 c) achèvement du
 gibier
 
-Art. 28 1Les chasseurs sont autorisés à utiliser une arme de poing ou un
+1
+
+Art. 28 Les chasseurs sont autorisés à utiliser une arme de poing ou un
 canon réducteur de calibre 22 au minimum pour achever une pièce de gibier à
 bout portant.
 2
@@ -500,6 +523,9 @@ remplacés en cas de perte.
 
 Ils ne sont transmissibles qu'entre chasseurs présents sur le terrain.
 
+6
+
+922.101.1
 c) gibier sans
 marque
 
@@ -510,14 +536,10 @@ marque prescrite et si son origine étrangère au canton ne peut être établie.
 
 Le transport, la vente et l'achat d'un tel animal sont interdits.
 
-Carnet de contrôle
+Carnet de contrôle Art. 34
 
-6
-
-Art. 34 A la fin de la période de chasse, le carnet de contrôle doit être remis
+A la fin de la période de chasse, le carnet de contrôle doit être remis
 au service, dûment rempli et signé, dans le délai fixé par l'arrêté annuel.
-
-922.101.1
 
 Arrêté annuel
 
