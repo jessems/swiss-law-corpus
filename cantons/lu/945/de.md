@@ -3,147 +3,29 @@ jurisdiction: "LU"
 number: "945"
 title: "Kantonales Waldgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/57280/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/57283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10836"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-945
-
-Titel
-
+Nr. 945
 Kantonales Waldgesetz
-
-Abkürzung
-
-KWaG
-
-Datum
-
-1. Februar 1999
-
-Inkrafttreten
-
-1. September 1999
-
-Fundstelle
-
-K 1999 253 und G 1999 257
-
-Änderungen
-
-Tabelle (20KB)
-
-Rechtstext
-
-HTML
-
-PDF (177KB)
-
-Tabelle der Änderungen des Kantonalen Waldgesetzes vom 1. Februar 1999 (G 1999 257)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-
-EGZGB
-Änderung
-
-20. 11. 00
-19. 1. 04
-
-K 2000 2916
-K 2004 226
-
-G 2001 1
-G 2004 155
-
-geändert
-aufgehoben
-geändert
-
-3.
-
-Strafprozess11. 9. 06
-ordnung, Änderung
-Änderung
-19. 3. 07
-Änderung
-10. 9. 07
-
-K 2006 2147
-
-G 2006 277
-
-§ 38
-§ 36
-§§ 3–6, 9, 12, 13, 15, 17,
-19–28, 32, 33, 35, 37, 38,
-40, 41, 44, 45
-§§ 2a, 44a
-§ 42
-
-K 2007 740
-K 2007 2468
-
-G 2007 108
-G 2007 342
-
-4.
-5.
-
-1
-
-eingefügt
-geändert
-
-§§ 2a, 6
-geändert
-Titel vor § 34, §§ 34, 40, 41 aufgehoben
-§§ 31–33,
-geändert
-§ 33a
-eingefügt
-
-SRL Nr. 945
-Kantonales Waldgesetz
-vom 1. Februar 1999*
+vom 1. Februar 1999* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf Artikel 50 des Bundesgesetzes über den Wald vom 4. Oktober 19911,
-nach Einsicht in die Botschaft des Regierungsrates vom 19. August 19972,
+gestützt auf Artikel 50 des Bundesgesetzes über den Wald vom 4. Oktober 1991 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 19. August 1997 2,
 beschliesst:
 
 I. Allgemeine Bestimmungen
 §1
 
 Zweck
-
+Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wald (Waldgesetz,
+WaG) 3 und das Forstwesen im Kanton Luzern.
 1
 
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes über den Wald (Waldgesetz,
-WaG)3 und das Forstwesen im Kanton Luzern.
 2
 
 Es hat den Zweck
@@ -157,9 +39,11 @@ Es soll ausserdem dazu beitragen, dass Menschen und erhebliche Sachwerte vor Nat
 
 §2
 1
+2
 
 Begriff des Waldes
 Für den Waldbegriff gilt die Definition in Artikel 2 des Waldgesetzes.
+Folgende Mindestkriterien müssen erfüllt sein:
 
 * K 1999 253 und G 1999 257; Abkürzung KWaG
 1
@@ -173,27 +57,24 @@ SR 921.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 945
 
-2
-Folgende Mindestkriterien müssen erfüllt sein:
 a. Fläche mit Einschluss eines zweckmässigen Waldsaumes: 800 m2,
 b. Breite mit Einschluss eines zweckmässigen Waldsaumes: 12 m,
 c. Alter der Bestockung auf Einwuchsflächen: 20 Jahre.
 3
-
 Erfüllt die Bestockung in besonderem Masse Wohlfahrts- oder Schutzfunktionen, so
 gilt sie auch dann als Wald, wenn sie die Mindestkriterien nicht erfüllt.
 
 § 2a4
 
 Zuständigkeit
-
-1
-
 Die vom Regierungsrat in der Verordnung als zuständig bezeichneten Dienststellen
 vollziehen die waldrechtlichen Bestimmungen, soweit dieses Gesetz nichts anderes regelt.
+1
+
 2
+
 Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist
-die zuständige Stelle der Gemeinde der Gemeinderat.5
+die zuständige Stelle der Gemeinde der Gemeinderat. 5
 
 II. Schutz des Waldes vor Eingriffen
 1. Rodung und Waldfeststellung
@@ -201,7 +82,6 @@ II. Schutz des Waldes vor Eingriffen
 1
 
 Rodungsverfahren
-
 Die zuständige Dienststelle ist die kantonale Rodungsbewilligungsbehörde.
 
 2
@@ -210,25 +90,21 @@ Die öffentliche Bekanntmachung und Auflage des Rodungsgesuchs richtet sich nach
 den Verfahrensvorschriften des Projekts, für welches die Rodung anbegehrt wird. Gleiches gilt für Einsprachen gegen das Rodungsvorhaben.
 
 §4
-
-Ersatzabgaben
-
 1
-
-Die zuständige Dienststelle erhebt Ersatzabgaben gemäss Artikel 8 des Waldgesetzes.7
-
 2
 
+Ersatzabgaben
+Die zuständige Dienststelle erhebt Ersatzabgaben gemäss Artikel 8 des Waldgesetzes. 7
 Diese sind dem kantonalen Fonds für Walderhaltung zuzuweisen.
 
 §5
 
 Ausgleichsbeitrag
-
+Der Ausgleichsbeitrag, den die Empfängerin oder der Empfänger der Rodungsbewilligung nach Artikel 9 des Waldgesetzes zu leisten hat, entspricht der Hälfte des durch die
+neue Nutzung entstandenen Mehrwertes. Massgeblich für die Ermittlung des Mehrwertes ist die Differenz zwischen dem Verkehrswert des Waldbodens (Rodungsfläche) und
 1
 
-Der Ausgleichsbeitrag, den die Empfängerin oder der Empfänger der Rodungsbewilligung nach Artikel 9 des Waldgesetzes zu leisten hat, entspricht der Hälfte des durch die
-neue Nutzung entstandenen Mehrwertes. Massgeblich für die Ermittlung des Mehrwer4
+4
 
 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 Eingefügt durch Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
@@ -242,11 +118,10 @@ Nr. 945
 
 3
 
-tes ist die Differenz zwischen dem Verkehrswert des Waldbodens (Rodungsfläche) und
 dem Wert der mit der Rodung ermöglichten neuen Bodennutzung, abzüglich Rodungsersatzkosten und allfällige Ersatzabgabe gemäss § 4.
 2
 
-Die zuständige Dienststelle setzt den Ausgleichsbeitrag fest.8
+Die zuständige Dienststelle setzt den Ausgleichsbeitrag fest. 8
 
 3
 
@@ -255,27 +130,25 @@ Dieser ist dem kantonalen Fonds für Walderhaltung zuzuweisen.
 § 69
 
 Waldfeststellung
+Soweit das Begehren um Waldfeststellung nicht im Zusammenhang mit einem Rodungsgesuch steht, entscheidet darüber die zuständige Dienststelle.
 
 1
 
-Soweit das Begehren um Waldfeststellung nicht im Zusammenhang mit einem Rodungsgesuch steht, entscheidet darüber die zuständige Dienststelle.
 2
+
 Beim Erlass und bei der Revision von Nutzungsplänen nach dem Bundesgesetz über
 die Raumplanung vom 22. Juni 197910 hat die Gemeinde bei der zuständigen Dienststelle Waldfeststellungen in jenen Bereichen zu beantragen, in denen Bauzonen an den
-Wald grenzen oder in Zukunft grenzen sollen.11
+Wald grenzen oder in Zukunft grenzen sollen. 11
 
 2. Betreten und Befahren des Waldes
 §7
-
 Grundsatz
 Wer sich im Wald aufhält, hat den Waldboden, die im Wald wachsenden Pflanzen sowie
 die Tiere und ihre Brutstätten und Aufenthaltsorte zu schonen.
-
 §8
 1
 
 Zugänglichkeit
-
 Die Allgemeinheit hat grundsätzlich freien Zugang zum Wald.
 
 2
@@ -283,18 +156,16 @@ Die Allgemeinheit hat grundsätzlich freien Zugang zum Wald.
 Vorrichtungen, welche die Zugänglichkeit des Waldes einschränken, sind verboten.
 Vorbehalten bleiben einfache landwirtschaftliche Viehzäune.
 3
-
 Wo dies die Walderhaltung oder andere öffentliche Interessen verlangen, ist die Zugänglichkeit des Waldes ausnahmsweise einzuschränken. Der Regierungsrat regelt das
 Nähere in der Verordnung.
 
 §9
 
 Veranstaltungen
-
-1
-
 Veranstaltungen im Wald, welche die Erhaltung des Waldes oder andere öffentliche Interessen, wie namentlich den Schutz von Pflanzen und wild lebenden Tieren, beeinträchtigen können, sind bewilligungspflichtig. Der Regierungsrat bezeichnet insbesondere
 Art und Grösse dieser Veranstaltungen in der Verordnung.
+1
+
 8
 
 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
@@ -312,14 +183,12 @@ Nr. 945
 
 2
 Die zuständige Dienststelle bewilligt diese Veranstaltungen. Sie kann die Bewilligung
-an Auflagen und Bedingungen knüpfen.12
+an Auflagen und Bedingungen knüpfen. 12
 
 § 10
-
 Reiten und Velofahren
 Reiten und Velofahren im Wald sind nur auf Waldstrassen, befestigten Waldwegen oder
 speziell markierten Pisten erlaubt. Ausnahmen regelt der Regierungsrat in der Verordnung.
-
 § 11
 
 Motorisierter Verkehr
@@ -340,10 +209,10 @@ von Waldstrassen überdies in begründeten Einzelfällen befristet bewilligen.
 § 1213
 
 Bauten und Anlagen im Wald
+Soll eine forstliche Baute oder Anlage im Wald erstellt oder baulich oder in ihrer Nutzung geändert werden, ist die zuständige Dienststelle anzuhören.
 
 1
 
-Soll eine forstliche Baute oder Anlage im Wald erstellt oder baulich oder in ihrer Nutzung geändert werden, ist die zuständige Dienststelle anzuhören.
 2
 Bei nichtforstlichen Kleinbauten und -anlagen im Wald, die keiner Rodungsbewilligung bedürfen, ist der zustimmende Entscheid der zuständigen Dienststelle erforderlich.
 3
@@ -372,13 +241,15 @@ Nr. 945
 5
 
 2
+
 Aus wichtigen Gründen kann die zuständige Dienststelle solche Nutzungen unter Auflagen und Bedingungen bewilligen.
 
 § 14
 
 Waldabstand
 Der Abstand von Bauten und Anlagen zum Wald richtet sich nach dem Planungs- und
-Baugesetz vom 7. März 198916.
+Baugesetz vom 7. März 1989 16.
+
 1
 
 2
@@ -393,17 +264,15 @@ Bauzonen einzuhalten.
 § 1518
 
 Umweltgefährdende Stoffe
-
 Die zuständige Dienststelle bewilligt die Verwendung umweltgefährdender Stoffe im
 Wald, soweit dies nach der Wald- und Umweltschutzgesetzgebung zulässig ist.
 
 § 16
 
 Ablagerungsverbot
-
+Im Wald ist das Ablagern von zugeführten festen und flüssigen Stoffen aller Art verboten.
 1
 
-Im Wald ist das Ablagern von zugeführten festen und flüssigen Stoffen aller Art verboten.
 2
 
 Im Wald liegen gelassene Abfälle, deren Urheberin oder Urheber nicht ermittelt werden kann, sind durch die Gemeinden auf deren Kosten zu entsorgen.
@@ -412,10 +281,10 @@ III. Schutz vor Naturereignissen
 § 17
 1
 
-Der zuständigen Dienststelle obliegt die Planung und die Koordination von Massnahmen zum Schutz vor Naturereignissen gemäss Artikel 19 des Waldgesetzes.19
+Der zuständigen Dienststelle obliegt die Planung und die Koordination von Massnahmen zum Schutz vor Naturereignissen gemäss Artikel 19 des Waldgesetzes. 19
 2
 
-Der Regierungsrat ist zuständig für die Anordnung der Massnahmen gemäss den Artikeln 16 (Frühwarndienste) und 17 (Sicherung von Gefahrengebieten) der Bundesverordnung über den Wald vom 30. November 1992 (Waldverordnung, WaV)20.
+Der Regierungsrat ist zuständig für die Anordnung der Massnahmen gemäss den Artikeln 16 (Frühwarndienste) und 17 (Sicherung von Gefahrengebieten) der Bundesverordnung über den Wald vom 30. November 1992 (Waldverordnung, WaV) 20.
 3
 
 Der Regierungsrat regelt das Nähere in der Verordnung.
@@ -441,20 +310,18 @@ IV. Pflege und Nutzung des Waldes
 § 18
 
 Grundsatz
-
 Bei der Bewirtschaftung des Waldes sind die Grundsätze gemäss Artikel 20 des Waldgesetzes zu berücksichtigen. Insbesondere sind bei der Bewirtschaftung die Bestände der
 eigenen und der benachbarten Waldgrundstücke zu schonen, und bei der Bestandesbegründung und der Jungwaldpflege sind die Standortverhältnisse zu berücksichtigen.
 
 § 1921
 
 Waldentwicklungspläne
-
-1
-
 Die zuständige Dienststelle erarbeitet für den Wald des gesamten Kantonsgebiets
 Waldentwicklungspläne (WEP) unter Berücksichtigung der Vorgaben des kantonalen
 Richtplans. Der Regierungsrat erlässt die WEP. Die Verwaltungsgerichtsbeschwerde ist
 ausgeschlossen.
+1
+
 2
 
 Die Waldentwicklungspläne geben für ein bestimmtes Waldareal Aufschluss über die
@@ -462,8 +329,10 @@ Standortverhältnisse, über die Waldfunktionen und deren Gewichtung sowie über
 angestrebten Entwicklungen. Sie beschränken das Grundeigentum nicht, sind jedoch für
 die Behörden verbindlich.
 3
+
 WEP-Entwürfe sind während 30 Tagen aufzulegen. Die Auflage ist öffentlich bekannt
 zu machen.
+
 4
 
 Personen, Organisationen und Behörden des betroffenen Gebiets können sich zum
@@ -478,11 +347,10 @@ Lösung möglich ist.
 § 2022
 
 Waldreservate und Naturobjekte im Wald
-
-1
-
 Der Regierungsrat scheidet nach Anhören der Waldeigentümerinnen und -eigentümer
 Waldreservate und Naturobjekte im Wald von besonderer Bedeutung aus. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.
+
+1
 
 21
 22
@@ -504,11 +372,10 @@ Dienststelle mit den Waldeigentümerinnen und -eigentümern langfristige Verträ
 § 21
 
 Holznutzung
-
-1
-
 Für das Fällen von Bäumen im Wald ist ab 20 cm Stammdurchmesser, gemessen in
 1,3 m Höhe über dem gewachsenen Boden, eine Nutzungsbewilligung der Revierförsterin oder des Revierförsters erforderlich.
+1
+
 2
 
 Die Bewilligung ist gebührenfrei. Sie wird erteilt, wenn der Eingriff den waldbaulichen
@@ -519,12 +386,11 @@ Die Bewilligung kann ohne Anzeichnung erteilt werden. Bei einer jährlichen Nutz
 4
 
 Nach ausserordentlichen Schadenereignissen im Wald kann die zuständige Dienststelle
-Ausnahmen von der Bewilligungspflicht verfügen.24
+Ausnahmen von der Bewilligungspflicht verfügen. 24
 
 § 2225
 
 Kahlschlag
-
 Die zuständige Dienststelle kann Kahlschläge im Rahmen des ordentlichen Nutzungsbewilligungsverfahrens ausnahmsweise gestatten, wenn damit besondere waldbauliche
 Ziele verfolgt werden.
 
@@ -532,7 +398,7 @@ Ziele verfolgt werden.
 1
 
 Teilung von Privatwald
-Jede Teilung von Privatwald bedarf der Bewilligung der zuständigen Dienststelle.26
+Jede Teilung von Privatwald bedarf der Bewilligung der zuständigen Dienststelle. 26
 
 2
 Die Bewilligung wird erteilt, wenn die Teilung zu einer Stärkung von Waldfunktionen
@@ -560,14 +426,14 @@ Nr. 945
 Veräusserung und Teilung von Wald im Eigentum des Staates und der Gemeinden
 1
 Die Veräusserung und die Teilung von Wald im Eigentum der Gemeinden bedarf der
-Bewilligung durch den Regierungsrat. Diese darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt.27
+Bewilligung durch den Regierungsrat. Diese darf nur erteilt werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen führt. 27
 2
 Wald im Eigentum des Staates mit überwiegender Schutzfunktion darf grundsätzlich
 weder veräussert noch geteilt werden. Der Regierungsrat kann Ausnahmen zum Zwecke
 der Arrondierung bewilligen.
 3
 Die Veräusserung oder die Teilung der übrigen Wälder im Eigentum des Staates bedarf
-der Genehmigung des Kantonsrates28, wenn die Waldfläche 50 ha übersteigt. Bei einer
+der Genehmigung des Kantonsrates 28, wenn die Waldfläche 50 ha übersteigt. Bei einer
 Waldfläche unter 50 ha ist der Regierungsrat zuständig. Die Bewilligung darf nur erteilt
 werden, wenn die Veräusserung oder Teilung zu einer Stärkung von Waldfunktionen
 führt.
@@ -576,11 +442,10 @@ führt.
 § 2529
 
 Allgemeine Waldschäden
-
-1
-
 Die zuständige Dienststelle überwacht ergänzend zu den Waldeigentümerinnen und eigentümern den Gesundheitszustand des Waldes, insbesondere die Ausbreitung von
 Schädlingen und Krankheiten.
+1
+
 2
 
 Sie ordnet Massnahmen gemäss den Artikeln 28 (Verhütung von Waldschäden) und 29
@@ -589,13 +454,12 @@ Sie ordnet Massnahmen gemäss den Artikeln 28 (Verhütung von Waldschäden) und 
 § 26
 
 Wildschäden
-
-1
-
 Die Wildbestände sind nach wildbiologischen Grundsätzen so zu regulieren, dass eine
 natürliche Waldverjüngung mit standortgerechten Baumarten ohne Schutzmassnahmen
 gewährleistet ist. Zu diesem Zweck hat die zuständige Jagdgesellschaft im Einvernehmen mit der zuständigen Revierförsterin oder dem zuständigen Revierförster einen Abschussplan gemäss den jagdrechtlichen Bestimmungen zu erstellen. Jagd- und Forstbehörde sowie Jagdgesellschaften und Revierförsterinnen und -förster arbeiten bei der
-Erfolgskontrolle zusammen.30
+Erfolgskontrolle zusammen. 30
+1
+
 2
 
 Wo das in Absatz 1 genannte Ziel nicht erreicht werden kann, sind Massnahmen zur
@@ -623,10 +487,10 @@ V. Förderungsmassnahmen
 § 27
 
 Ausbildung
+Die zuständige Dienststelle sorgt unter Mitwirkung von Berufsverbänden und forstlichen Organisationen für die Kurse im Lehrlingswesen sowie für die Weiter- und Fortbildung des gesamten Forstpersonals. Sie kann Kurse obligatorisch erklären. 31
 
 1
 
-Die zuständige Dienststelle sorgt unter Mitwirkung von Berufsverbänden und forstlichen Organisationen für die Kurse im Lehrlingswesen sowie für die Weiter- und Fortbildung des gesamten Forstpersonals. Sie kann Kurse obligatorisch erklären.31
 2
 
 Die Inhaberinnen und Inhaber von Forstbetrieben und -unternehmungen dürfen nur
@@ -681,7 +545,6 @@ einzubeziehen. Dabei sind auch ökologische Kriterien zu gewichten.
 § 30
 
 Förderung von Vereinigungen
-
 Der Kanton kann Vereinigungen und Organisationen von regionaler oder kantonaler
 Bedeutung, welche Leistungen für die Waldpflege, zur Erhaltung der Waldfunktionen
 sowie den Absatz und den Gebrauch von einheimischem Holz erbringen, im Rahmen
@@ -698,7 +561,8 @@ c. Massnahmen, die zur Erhaltung und Verbesserung der biologischen Vielfalt im
 Wald beitragen,
 d. Massnahmen, welche die Wirtschaftlichkeit der Waldbewirtschaftung verbessern,
 e. die forstliche Aus- und Weiterbildung,
-f. die Öffentlichkeitsarbeit.33
+f. die Öffentlichkeitsarbeit. 33
+
 1
 
 2
@@ -708,14 +572,16 @@ Die Massnahmen müssen wirtschaftlich, fachkundig und nach den Grundsätzen des 
 
 Der Kanton kann seine finanziellen Leistungen davon abhängig machen, dass
 a. sich die Empfängerinnen und Empfänger angemessen an den Kosten beteiligen,
-b. ...34
-c. ...35
+b. ... 34
+c. ... 35
 33
+
 Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
 der Absatz 1 neu gefasst und die Unterabsätze b und c aufgehoben.
+Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
+der Absatz 1 neu gefasst und die Unterabsätze b und c aufgehoben.
+
 34
-Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
-der Absatz 1 neu gefasst und die Unterabsätze b und c aufgehoben.
 
 Nr. 945
 
@@ -739,18 +605,18 @@ Der Kanton trägt die nach Abzug allfälliger Beiträge Dritter verbleibenden Re
 für Massnahmen in Wäldern mit besonderer Schutzfunktion. Vorbehalten bleibt § 31
 Absatz 3.
 3
+
 An Massnahmen zugunsten des Natur- und Landschaftsschutzes im Wald kann der
 Kanton Beiträge aufgrund vertraglicher Vereinbarungen leisten.
 
 § 33
 
 Forstliche Investitionskredite des Bundes
-
-1
-
 Die zuständige Dienststelle entscheidet im Rahmen der verfügbaren Kredite über die
 Gewährung von Investitionskrediten des Bundes und legt nach den Bestimmungen des
-Bundesrechts die Darlehensbedingungen fest.37
+Bundesrechts die Darlehensbedingungen fest. 37
+1
+
 2
 
 Der Regierungsrat regelt das Nähere in der Verordnung.
@@ -762,9 +628,9 @@ An Massnahmen nach § 31 Absatz 1 mit hohem Nutzen für einzelne Gemeinden könn
 diese Beiträge leisten.
 
 35
+
 Gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), wurde
 der Absatz 1 neu gefasst und die Unterabsätze b und c aufgehoben.
-36
 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 342).
 37
@@ -772,19 +638,21 @@ Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 20
 (G 2007 342).
 38
 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+36
 
 12
 
 Nr. 945
 
-…39
+… 39
 § 3440
 
 5. Fonds für Walderhaltung
 § 35
 1
+
 Die zuständige Dienststelle führt den kantonalen Fonds für Walderhaltung gemäss den
-§§ 4 und 5.41
+§§ 4 und 5. 41
 2
 
 Der Regierungsrat erlässt Vorschriften über die Verwendung der Mittel.
@@ -794,10 +662,10 @@ VI. Forstorganisation
 § 37
 
 Gliederung
+Die zuständige Dienststelle legt die Grenzen der Forstkreise fest und teilt die Forstkreise in Forstreviere ein. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen. 43
 
 1
 
-Die zuständige Dienststelle legt die Grenzen der Forstkreise fest und teilt die Forstkreise in Forstreviere ein. Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen.43
 2
 
 Gleichzeitig mit der Gliederung sind die Aufgaben und Kompetenzen der Kreisförsterinnen und -förster sowie der Revierförsterinnen und -förster festzulegen.
@@ -808,11 +676,10 @@ Waldgenossenschaften
 Waldeigentümerinnen und -eigentümer innerhalb eines Forstreviers können sich für die
 gemeinsame Bewältigung forstlicher Projekte zu einer Genossenschaft kantonalen
 Rechts nach den §§ 17 ff. des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 200044 zusammenschliessen. Für die Bildung gilt Artikel 703
-des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 190745.46
+des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 45. 46
 1
 
 39
-
 Der Zwischentitel «4. Forstreservefonds» sowie § 34 wurden durch Änderung vom 10. September
 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 40
@@ -839,21 +706,19 @@ Nr. 945
 Der Regierungsrat regelt das Verfahren.
 
 § 39
-
 Staatliche Forstbetriebe
-
 Der Kanton führt eigene Forstbetriebe für die Erfüllung von Aufgaben der Waldpflege,
 des Forstschutzes, des Natur- und Landschaftsschutzes und der Bewirtschaftung des
 Staatswaldes. Die staatlichen Forstbetriebe stellen insbesondere die Ausbildung von
 forstlichen Arbeitskräften sicher.
-
-§§ 40 und 4147
+§§ 40 und 41 47
 
 VII. Strafbestimmungen
 § 42
 
 Übertretungen
-Mit Busse bis zu 20000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15 oder 16 dieses Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst.48
+Mit Busse bis zu 20000 Franken wird bestraft, wer vorsätzlich ohne Bewilligung Veranstaltungen gemäss § 9 durchführt, nachteilige Nutzungen gemäss § 13 vornimmt, gegen die §§ 10, 12, 15 oder 16 dieses Gesetzes oder gegen ein Verbot, das in einer gestützt auf dieses Gesetz erlassenen Verordnung enthalten ist, verstösst. 48
+
 1
 
 2
@@ -874,13 +739,14 @@ und 44 WaG).
 Aufsicht
 Die Forstorgane überwachen die Anwendung der eidgenössischen und der kantonalen
 Vorschriften über den Wald.
+
 1
 
 2
 
 Bei begründetem Verdacht der Widerhandlung gegen forstrechtliche Bestimmungen
 sind sie verpflichtet, fehlbare Personen anzuhalten, deren Personalien aufzunehmen und
-alle ihnen bekannten Vergehen und Übertretungen dem Amtsstatthalteramt anzuzeigen.
+alle ihnen bekannten Vergehen und Übertretungen den Strafverfolgungsbehörden anzuzeigen. 49
 3
 
 Sie weisen sich bei Amtshandlungen über ihre Berechtigung aus.
@@ -891,31 +757,30 @@ Aufgehoben durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2
 48
 Fassung gemäss Änderung des Gesetzes über die Strafprozessordnung vom 11. September 2006, in
 Kraft seit dem 1. Januar 2007 (G 2006 277).
+49
+Fassung gemäss Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren
+vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 129).
 
 14
 
 Nr. 945
 
 VIII. Verfahren
-§ 4449
+§ 4450
 
 Rechtsmittel
-
+Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 51 angefochten
+werden, soweit dieses Gesetz nichts anderes bestimmt.
 1
 
-Alle in Anwendung dieses Gesetzes erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197250 angefochten
-werden, soweit dieses Gesetz nichts anderes bestimmt.
 2
 
-Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes51, des Strassengesetzes52, des Weggesetzes53 oder des Wasserbaugesetzes54
+Verfügungen nach diesem Gesetz, die gemeinsam und gleichzeitig mit den in der gleichen Sache erforderlichen Bewilligungen und Verfügungen für Bauten und Anlagen ergehen, sind nach den jeweils massgebenden Vorschriften des Planungs- und Baugesetzes 52, des Strassengesetzes 53, des Weggesetzes 54 oder des Wasserbaugesetzes 55
 anfechtbar.
 
-§ 44a55
+§ 44a56
 
 Einsprache- und Beschwerdebefugnis
-
-1
-
 Zur Erhebung von Einsprachen und Beschwerden nach diesem Gesetz sind befugt:
 a. Personen, die an der Abweisung eines Gesuchs oder an der Änderung oder Aufhebung eines angefochtenen Entscheids, Beschlusses oder Entwurfs ein schutzwürdiges Interesse haben,
 b. kantonale Behörden gegen Gesuche und Entwürfe sowie gegen Entscheide und Beschlüsse von Gemeinden, sofern das Gesuch, der Entwurf, der Entscheid oder der
@@ -927,24 +792,26 @@ Umwelt-, Natur- oder Heimatschutzes oder der Land- oder Waldwirtschaft berührt
 werden,
 e. andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu
 ermächtigt.
+1
+
 2
 
 Wird vor dem Erlass eines Entscheids oder Beschlusses, der in Anwendung dieses Gesetzes ergeht, ein Einspracheverfahren durchgeführt, kann nur Beschwerde erheben,
-49
+50
 
 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 735
-52
-SRL Nr. 755
 53
-SRL Nr. 758a
+SRL Nr. 755
 54
-SRL Nr. 760
+SRL Nr. 758a
 55
+SRL Nr. 760
+56
 Eingefügt durch Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
-50
 51
+52
 
 Nr. 945
 
@@ -956,26 +823,23 @@ b. wer durch den Entscheid oder Beschluss nachträglich in seinen schutzwürdige
 § 45
 
 Wiederherstellung des rechtmässigen Zustands
+Wer einer eidgenössischen oder kantonalen Vorschrift über den Wald oder einer gestützt darauf erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage
+nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 
 1
 
-Wer einer eidgenössischen oder kantonalen Vorschrift über den Wald oder einer gestützt darauf erlassenen Verfügung zuwiderhandelt oder eine Bedingung oder Auflage
-nicht erfüllt, hat auf seine Kosten den rechtswidrigen Zustand zu beseitigen.
 2
-Die zuständige Dienststelle hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen.56
+Die zuständige Dienststelle hat nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege für die Wiederherstellung des rechtmässigen Zustands zu sorgen. 57
 
 IX. Schlussbestimmungen
 § 46
 
 Aufhebung des Forstgesetzes
-
-Das Forstgesetz vom 4. Februar 196957 wird aufgehoben.
+Das Forstgesetz vom 4. Februar 196958 wird aufgehoben.
 
 § 47
-
 Änderung von Erlassen
-a. Planungs- und Baugesetz (PBG) vom 7. März 198958
-
+a. Planungs- und Baugesetz (PBG) vom 7. März 198959
 § 136 Waldabstand
 1
 
@@ -994,9 +858,9 @@ sowie des zuständigen Kreisforstamtes ein.
 
 Für Bauten und Anlagen unterhalb der Minimalabstände gemäss Absatz 3 bedarf es einer Sonderbewilligung des Kantonsforstamtes. Diese kann nur erteilt werden, wenn die
 für eine Rodungsbewilligung bestehenden Voraussetzungen sinngemäss erfüllt sind. Die
-56
 57
 58
+59
 
 Fassung gemäss Änderung vom 19. Januar 2004, in Kraft seit dem 1. April 2004 (G 2004 155).
 G XVII 475 (SRL Nr. 945)
@@ -1011,7 +875,7 @@ Bewilligung kann durch das Volkswirtschaftsdepartement erteilt werden, wenn in a
 
 Für die Haftung gelten die bundesrechtlichen Vorschriften.
 
-b. Strassengesetz (StrG) vom 21. März 199559
+b. Strassengesetz (StrG) vom 21. März 199560
 § 86 Absatz 2
 2
 Der Abstand der Bäume von Wäldern beträgt zu Kantonsstrassen 5 m und zu den übrigen Strassen 3 m, ausgenommen zu Waldstrassen. Für die Abstände von neuen Strassen
@@ -1019,33 +883,27 @@ zum Wald gelten die gleichen Masse. Für das Niederholz gelten die Abstände gem
 Absatz 3.
 
 § 48
-
 Hängige Verfahren
 Beim Inkrafttreten dieses Gesetzes hängige Verfahren werden nach neuem Recht durch
 die nach altem Recht zuständige Behörde weitergeführt. Hängige Verwaltungsgerichtsbeschwerden sind nach bisherigem Recht zu entscheiden.
-
 § 49
-
-Inkrafttreten
-
 1
-
-Der Regierungsrat bestimmt das Inkrafttreten.60
-
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum.61
+Inkrafttreten
+Der Regierungsrat bestimmt das Inkrafttreten. 61
+Das Gesetz unterliegt dem fakultativen Referendum. 62
 
 Luzern, 1. Februar 1999
 Im Namen des Grossen Rates
 Der Präsident: Ruedi Lustenberger
 Der Staatsschreiber: Viktor Baumeler
 
-59
+60
 
 SRL Nr. 755
 Der Regierungsrat setzte das Gesetz auf den 1. September 1999 in Kraft (K 1999 2110). Vom Bund
 genehmigt am 5. Mai 1999.
-61
+62
 Die Referendumsfrist lief am 7. April 1999 unbenützt ab (K 1999 905).
-60
+61
