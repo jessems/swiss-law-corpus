@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.510.1"
 title: "Arrêté concernant l'application des mesures d'assouplissement lors de l'admission ou durant la progression des élèves en scolarité obligatoire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54965/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/54966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10338"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ lors de l'admission ou durant la progression des élèves
 en scolarité obligatoire
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires, du 18 octobre 19831);
@@ -52,7 +53,9 @@ Art. 3 Les dispositions relatives à ces mesures s’appliquent à tout enfant s
 destinant à suivre ou suivant l'enseignement dans un établissement public ou
 privé ayant son siège dans le canton de Neuchâtel.
 
-FO 2002 No 75
+o
+
+FO 2002 N 75
 1)
 RSN 410.23
 2)
@@ -138,8 +141,8 @@ les délais fixés à l'article 4.
 VI. Principes finaux
 Art. 154) Les décisions prises en application du présent arrêté peuvent faire
 l’objet d’un recours au Département de l’éducation, de la culture et des sports
-(ci-après: le département), puis au Tribunal administratif conformément à la loi
-sur la procédure et la juridiction administratives.
+(ci-après: le département), puis au Tribunal cantonal conformément à la loi sur
+la procédure et la juridiction administratives.
 Art. 16 Le présent arrêté abroge l’arrêté, du 26 mars 20015), concernant
 l’application des mesures d’assouplissement lors de l’admission ou durant la
 progression des élèves en scolarité obligatoire.
@@ -151,10 +154,13 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 4)
+
 5)
 6)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°51)
+er
+avec effet au 1 janvier 2011
 FO 2001 N° 24
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
