@@ -1,692 +1,1783 @@
 ---
 jurisdiction: "FR"
 number: "866.1.1"
-title: "Gesetz über die Beschäftigung und die Arbeitslosenhilfe"
+title: "Gesetz über die Beschäftigung und den Arbeitsmarkt"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/23593/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/23601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5350"
 format: "pdf"
 ---
 
 866.1.1
-Gesetz
-vom 13. November 1996
-
-über die Beschäftigung und die Arbeitslosenhilfe (BAHG)
+Gesetz über die Beschäftigung und den Arbeitsmarkt
+(BAMG)
+vom 06.10.2010 (Fassung in Kraft getreten am 01.01.2011)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 6. Oktober 1989 über die
-Arbeitsvermittlung und den Personalverleih (AVG);
+gestützt auf das Bundesgesetz vom 6. Oktober 1989 über die Arbeitsvermittlung und den Personalverleih (AVG);
 gestützt auf das Bundesgesetz vom 25. Juni 1982 über die obligatorische
 Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG);
-nach Einsicht in die Botschaft des Staatsrates vom 20. August 1996;
+gestützt auf die Artikel 335d ff. 359 ff. und 360a ff. des Obligationenrechts
+(OR);
+gestützt auf das Bundesgesetz vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (ArG) und seine Ausführungsverordnungen;
+gestützt auf das Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) und die Verordnung vom 19. Dezember 1983 über die Verhütung von Unfällen und Berufskrankheiten (Verordnung über die Unfallver hütung, VUV);
+gestützt auf das Bundesgesetz vom 19. März 1976 über die Sicherheit von
+technischen Einrichtungen und Geräten;
+gestützt auf das Bundesgesetz vom 20. März 1981 über die Heimarbeit
+(HArG) und den Bundesbeschluss vom 12. Februar 1949 über die Förderung
+der Heimarbeit;
+gestützt auf das Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen (AVEG);
+gestützt auf die Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE) und die Verordnung vom 22. Mai 2002
+über die Einführung des freien Personenverkehrs (VEP);
+gestützt auf das Bundesgesetz vom 8. Oktober 1999 über die minimalen
+Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehme rinnen und Arbeitnehmer und flankierende Massnahmen (Bundesgesetz über
+die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer);
+gestützt auf das Bundesgesetz vom 17. Juni 2005 über Massnahmen zur Bekämpfung der Schwarzarbeit (Bundesgesetz gegen die Schwarzarbeit,
+BGSA);
+gestützt auf die Artikel 55 Abs. 2 und 57 Abs. 1 der Verfassung des Kantons
+1
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Freiburg vom 16. Mai 2004;
+nach Einsicht in die Botschaft des Staatsrats vom 20. April 2010;
 auf Antrag dieser Behörde,
 
 beschliesst:
-1. KAPITEL
-Allgemeine Bestimmungen
-1. ABSCHNITT
-Gegenstand und Geltungsbereich
-Art. 1
-Gegenstand
-Gegenstand dieses Gesetzes ist:
-a) die Regelung der Anwendung des Bundesgesetzes über die
-Arbeitsvermittlung und den Personalverleih (AVG) und des
-Bundesgesetzes über die obligatorische Arbeitslosenversicherung und
-die Insolvenzentschädigung (AVIG);
-b) die
-Einführung
-kantonaler
-Massnahmen
-zur
-beruflichen
-Wiedereingliederung der Stellensuchenden, die keine Leistungen
-gemäss AVIG beanspruchen können;
-c) die Einführung von Massnahmen zur Verbesserung des
-Arbeitsmarktes.
 1
 
-Beschäftigung und Arbeitslosenhilfe – G
+Allgemeine Bestimmungen
 
-866.1.1
+1.1
 
+Ziel und Geltungsbereich
+
+Art. 1
+Ziel
+1
+Mit diesem Gesetz sollen die Sozialpartnerschaft gestärkt, ein ausgegliche ner und unverzerrter Arbeitsmarkt gewährleistet und die Sicherheit und der
+Gesundheitsschutz am Arbeitsplatz gefördert und sichergestellt werden.
 Art. 2
-Geltungsbereich
-1 Dem Gesetz unterstellt sind:
-a) die im Kanton wohnhaften Stellensuchenden und Arbeitslosen;
-b) die Arbeitgeber mit Wohnsitz, Sitz, Filiale oder Niederlassung im
-Kanton;
-c) die privaten Arbeitsvermittler und Personalverleiher mit Sitz oder
-Filiale im Kanton.
-2 Die Begriffe « Stellensuchender » und « Arbeitsloser » sind grundsätzlich
-auf Frauen und Männer anwendbar.
-2. ABSCHNITT
-Vollzugsbehörden
+Zweck
+1
+Dieses Gesetz hat zum Zweck:
+a) die kantonalen Ausführungsbestimmungen im Bereich der Bekämpfung der Arbeitslosigkeit, der Beschäftigung und des Arbeitsmarkts
+aufzustellen;
+b) die berufliche Eingliederung von Stellensuchenden und von Arbeitslosen zu fördern, die keine Leistungen der Arbeitslosenversicherung
+mehr erhalten;
+c) die interinstitutionelle Zusammenarbeit zu fördern.
 Art. 3
-Staatsrat
-1 Der Staatsrat übt die Oberaufsicht über die Anwendung dieses Gesetzes
-aus.
-2 Er erlässt die Vollzugsbestimmungen. Er kann diese Befugnis, vor allem
-den Erlass von Organisationsreglementen der Vollzugsbehörden, der
-Direktion, die für die Beschäftigungspolitik und die Bekämpfung der
-Arbeitslosigkeit zuständig ist, übertragen.
-3 Er ernennt die Mitglieder der kantonalen Arbeitsmarktkommission.
-Art. 4
-Volkswirtschafts-, Verkehrs- und Energiedirektion
-Die Direktion, die für die Beschäftigungspolitik und die Bekämpfung der
-Arbeitslosigkeit zuständig ist 1) (Direktion):
-a) koordiniert die Massnahmen, die zur Verbesserung des Arbeitsmarktes
-und zur Bekämpfung der Arbeitslosigkeit getroffen werden;
-b) gewährt die Beiträge im Sinne dieses Gesetzes;
-c) nimmt alle anderen Aufgaben wahr, die ihr dieses Gesetz zuweist.
-1) Heute: Volkswirtschaftsdirektion.
-
-Art. 5
-…
+Sachlicher Geltungsbereich
+1
+Dieses Gesetz führt die Bundesgesetzgebung in den folgenden Bereichen
+aus:
+a) Arbeitsvermittlung und Personalverleih;
+b) obligatorische Arbeitslosenversicherung und Insolvenzentschädigung;
+c) Verfahren bei Massenentlassungen;
+d) Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen;
+e) Unfallverhütung und Gesundheitsschutz der Arbeitnehmerinnen und
+Arbeitnehmer;
+f)
+Aufenthaltsbewilligungen, deren Zahl vom Bund begrenzt wird;
 
 2
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-Art. 6
+Beschäftigung und Arbeitsmarkt – G
 
-Amt
-a) Aufbau
-1 Die zuständige kantonale Amtsstelle im Sinne des AVIG ist das Amt für
-den Arbeitsmarkt (das Amt).
-2 Es umfasst insbesondere die regionalen Arbeitsvermittlungszentren, die
-Logistik der arbeitsmarktlichen Massnahmen und die tripartiten
-Kommissionen.
-3 Der Staatsrat bestimmt die Organisation des Amtes.
-Art. 7
-b) Befugnisse
-1 Das Amt ist verantwortlich für den Vollzug der Bestimmungen des AVG
-und des AVIG.
-2 Es hat insbesondere folgende Befugnisse:
-a) Es leitet die regionalen Arbeitsvermittlungszentren gemäss Artikel
-119a AVIG.
-b) Es sorgt für den Vollzug des Leistungsauftrages des Bundes an die
-regionalen Arbeitsvermittlungszentren und die Logistik der
-arbeitsmarktlichen Massnahmen.
-c) Es koordiniert und genehmigt die Tätigkeit der regionalen
-Arbeitsvermittlungszentren und der Arbeitsämter und erlässt die
-Weisungen für den Vollzug.
-d) …
-e) Es koordiniert und überwacht sämtliche arbeitsmarktlichen
-Massnahmen.
-f) Es sorgt für eine wirksame Zusammenarbeit insbesondere:
-1. zwischen
-den
-für
-die
-Arbeitsvermittlung
-und
-die
-Arbeitslosenversicherung zuständigen Organen,
-2. mit den Arbeitgeber- und Arbeitnehmervereinigungen sowie mit
-anderen Berufsorganisationen und Fachverbänden,
-3. mit den privaten Arbeitsvermittlern und Personalverleihern,
-4. mit anderen interessierten Organisationen, insbesondere im Bereich
-der Sozialhilfe, der Berufsberatung und der Invalidenversicherung;
-g) Es nimmt die Aufgaben nach Artikel 85 AVIG wahr, die nicht in die
-Zuständigkeit der regionalen Arbeitsvermittlungszentren fallen.
-3 Es nimmt alle Aufgaben wahr, die nicht ausdrücklich einer anderen
-Behörde zugewiesen werden.
+g)
+
+freier Personenverkehr im Bereich der in die Schweiz entsandten
+Arbeitnehmerinnen und Arbeitnehmer;
+h) Bekämpfung der Schwarzarbeit.
+2
+Es führt kantonale Massnahmen zur beruflichen Eingliederung von Stellensuchenden ein, die keine Leistungen gemäss AVIG beanspruchen können
+oder ihren Leistungsanspruch ausgeschöpft haben.
+Art. 4
+Persönlicher Geltungsbereich
+1
+Das Gesetz gilt für:
+a) Arbeitnehmerinnen und Arbeitnehmer, die dauerhaft oder vorübergehend im Kanton erwerbstätig sind;
+b) Arbeitgeberinnen und Arbeitgeber mit Wohnsitz, Sitz, Filiale oder
+Niederlassung im Kanton;
+c) Arbeitgeberinnen und Arbeitgeber, die dauerhaft oder vorübergehend
+im Kanton tätig sind;
+d) im Kanton wohnhafte Stellensuchende, d.h. Personen, die bei den regionalen Arbeitsvermittlungszentren gemeldet sind und eine Arbeit suchen;
+e) im Kanton wohnhafte Arbeitslose, d.h. Personen, die bei den regionalen Arbeitsvermittlungszentren gemeldet sind und sofort für eine
+Arbeit zur Verfügung stehen;
+f)
+Personen, die an kantonalen Massnahmen zur beruflichen Eingliederung teilnehmen;
+g) Jugendliche mit Schwierigkeiten bei der beruflichen Eingliederung;
+h) private Arbeitsvermittler (Vermittler) und Personalverleiher (Verleiher) mit Sitz oder Filiale im Kanton.
+1.2
+
+Vollzugsbehörden
+
+Art. 5
+Staatsrat
+1
+Der Staatsrat übt die Oberaufsicht über den Vollzug dieses Gesetzes aus.
+2
+Er definiert die kantonale Beschäftigungs- und Arbeitsmarktpolitik, insbesondere zur Bekämpfung der Arbeitslosigkeit.
+3
+Er erlässt die Vollzugsbestimmungen. Er kann diese Befugnis der für die
+Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit zuständigen
+Direktion 1) (die Direktion) übertragen.
+1)
+
+Heute: Volkswirtschaftsdirektion.
 
 3
 
-Beschäftigung und Arbeitslosenhilfe – G
-
-Art. 8
-
 866.1.1
 
-Koordinationszentrum für aktive arbeitsmarktliche
-Massnahmen
+Beschäftigung und Arbeitsmarkt – G
 
-…
-Art. 9
-
+Art. 6
+Direktion
+1
+Die Direktion hat folgende Befugnisse:
+a) Sie setzt die vom Staatsrat festgelegte kantonale Beschäftigungs- und
+Arbeitsmarktpolitik um.
+b) Sie baut Partnerschaften auf in den Gebieten, die in den Geltungsbe reich dieses Gesetzes fallen.
+c) Sie beaufsichtigt die Vollzugsbehörden.
+d) Sie koordiniert die kantonalen Massnahmen nach diesem Gesetz .
+e) Sie gewährt die in diesem Gesetz vorgesehenen Beiträge.
+f)
+Sie erfüllt alle anderen Aufgaben, die dieses Gesetz ihr überträgt.
+Art. 7
+Amt
+1
+Neben den gesetzlichen Befugnissen in den Bereichen, die durch dieses
+Gesetz geregelt werden, hat das für die Beschäftigung und die Bekämpfung
+der Arbeitslosigkeit zuständige Amt 2) (das Amt) namentlich die folgenden
+Aufgaben:
+a) Es verwaltet die Finanzen im Sinne der Gesetzgebung des Bundes und
+des Kantons.
+b) Es verfasst und übermittelt die von den Bundesbehörden verlangten
+Mitteilungen und Berichte in seinem Zuständigkeitsbereich .
+c) Es verfasst die von der Direktion verlangten Tätigkeitsberichte.
+Art. 8
 Regionale Arbeitsvermittlungszentren
-a) Errichtung
-1 Die regionalen Arbeitsvermittlungszentren (regionale Zentren) werden
-gemäss den Bestimmungen des AVIG errichtet.
+1
+Die regionalen Arbeitsvermittlungszentren (regionale Zentren) werden gemäss den Bestimmungen des AVIG errichtet, geführt und beaufsichtigt.
 2
-Der
-Staatsrat
-kann
-nach
-Anhören
-der
-kantonalen
-Arbeitsmarktkommission und der betroffenen tripartiten Kommissionen
-ein oder mehrere regionale Zentren redimensionieren oder
-zusammenlegen.
-Art. 10
-b) Befugnisse
-1 Das regionale Zentrum steht den Stellensuchenden und den Arbeitslosen
-sowie den Unternehmen, die Personal suchen, zur Verfügung.
-2 Es berät die Stellensuchenden. Es gewährleistet den ständigen Kontakt
-mit den Arbeitgebern.
-3 Das regionale Zentrum vollzieht den Leistungsauftrag des Bundesamtes
-für Wirtschaft und Arbeit. Es ist insbesondere zuständig dafür:
-a) den Stellensuchenden und Arbeitslosen Arbeit zu vermitteln und die
-von den Arbeitgebern gemeldeten freien Stellen wieder zu besetzen;
-b) die Stellensuchenden und Arbeitslosen bei der Arbeitssuche zu beraten;
-c) die Betroffenen den arbeitsmarktlichen Massnahmen zuzuweisen, die
-geeignet sind, eine rasche und dauerhafte Wiedereingliederung zu
-begünstigen;
-d) Arbeitgeber, Stellensuchende und Arbeitslose zu kontrollieren, um
-Missbräuche zu bekämpfen;
-e) auf Missbräuche seitens der Unternehmen, der öffentlich-rechtlichen
-Körperschaften und der nicht auf Gewinn ausgerichteten Institutionen
-hinzuweisen.
-4 Das regionale Zentrum sorgt für eine wirksame Zusammenarbeit mit
-seiner tripartiten Kommission und den betroffenen Kreisen der Region.
-5 Es koordiniert seine Tätigkeit mit den Sozialdiensten im Bezirk, um die
-Vermittlung von Stellensuchenden zu erleichtern. Der Inhalt und die
-Modalitäten dieser Zusammenarbeit werden in einer Vereinbarung
-geregelt.
+Sie stehen den Stellensuchenden und den Arbeitslosen sowie den Unternehmen, die Personal suchen, zur Verfügung.
+3
+Sie beraten, kontrollieren und vermitteln die Stellensuchenden und erlas sen Verfügungen in ihren Zuständigkeitsbereichen. Sie gewährleisten den
+ständigen Kontakt mit den Arbeitgeberinnen und Arbeitgebern.
+4
+Der Staatsrat entscheidet nach Anhören der kantonalen Kommission für
+die Beschäftigung und den Arbeitsmarkt über die Zahl der regionalen
+Arbeitsvermittlungszentren.
+
+2)
+
+Heute: Amt für den Arbeitsmarkt.
 
 4
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-6
+Beschäftigung und Arbeitsmarkt – G
 
-Es kann die paritätische Bezirkskommission im Sinne des
-Sozialhilfegesetzes anrufen, um allfällige Meinungsverschiedenheiten
-zwischen den Sozialpartnern und Personalberatern bei der Übergabe eines
-Falls zu schlichten.
-7 Es koordiniert seine Tätigkeit mit den Berufsberatungsstellen, um die
-berufliche Eingliederung von Stellensuchenden zu erleichtern,
-insbesondere wenn eine berufliche Neuorientierung nötig ist.
-Art. 11
-
-Arbeitsämter
-a) Organisation
-1 Jede Gemeinde führt ein Gemeindearbeitsamt.
-2 Die Gemeinden können sich gemäss der Gesetzgebung über die
-Gemeinden zusammenschliessen, um ein interkommunales Arbeitsamt zu
-errichten. Sie informieren das Amt darüber.
-Art. 12
-b) Befugnisse
-Die Arbeitsämter haben folgende Befugnisse:
-a) Sie tragen die Stellensuchenden ein und weisen sie dem zuständigen
-regionalen Zentrum zu.
-b) Sie arbeiten mit dem Amt und den nicht auf Gewinn ausgerichteten
-Institutionen zusammen, um genügend Arbeitsplätze und
-arbeitsmarktliche Massnahmen zur Verfügung stellen zu können.
-Art. 13
-Tripartite Kommissionen
-1 Der Staatsrat bezeichnet die Mitglieder der in Artikel 85c AVIG
-vorgesehenen tripartiten Kommissionen.
-2 Er legt die Zahl der tripartiten Kommissionen nach Anhören der
-Sozialpartner fest.
-3 Ein Reglement legt ihre Organisation und ihre Befugnisse fest.
-Art. 14
-Kantonale Arbeitsmarktkommission
+Art. 9
+Logistik der arbeitsmarktlichen Massnahmen
 1
-Es wird eine beratende kantonale Arbeitsmarktkommission
-(Kommission) geschaffen; sie nimmt Stellung zu Fragen der Beschäftigung
-und der Arbeitslosigkeit.
-2 Ihr Präsident ist der Direktionsvorsteher.
-3 Sie setzt sich zusammen aus:
-a) einem Vertreter der Freiburgischen Industrie-, Dienstleistungs- und
-Handelskammer;
+Die Logistik der arbeitsmarktlichen Massnahmen wird gemäss den Bestimmungen des AVIG errichtet, geführt und beaufsichtigt.
+2
+Sie sorgt dafür, dass arbeitsmarktliche Massnahmen entwickelt werden, die
+den Bedürfnissen der Stellensuchenden entsprechen.
+3
+Sie bereitet die Leistungsaufträge der Anbieter von Massnahmen vor und
+führt die Verhandlungen mit ihnen.
+4
+Sie stellt die Qualität der arbeitsmarktlichen Massnahmen sicher und koordiniert und beaufsichtigt das gesamte Massnahmenangebot, um gegenüber
+den Bundesbehörden den reibungslosen Ablauf gewährleisten zu können.
+Art. 10
+Mediation
+1
+Im Bereich der Arbeitslosenversicherung wird eine Mediation eingerichtet.
+2
+Stellensuchende können sich bei Streitigkeiten im Zusammenhang mit der
+Beratungs-, Kontroll- und Vermittlungstätigkeit oder einer Verfügung gemäss der Gesetzgebung über die Arbeitslosenversicherung an die Mediation
+wenden. Diese gibt ihnen Auskunft und schlägt Lösungen vor oder bietet
+eine Schlichtung an.
+3
+Die Mediatorin oder der Mediator wird von der Direktion ernannt, die den
+Auftrag der Mediation festlegt.
+Art. 11
+Arbeitsinspektorat
+1
+Das Arbeitsinspektorat führt die ihm durch dieses Gesetz übertragenen
+Aufgaben aus und erlässt seine Verfügungen unabhängig.
+2
+Es koordiniert seine Tätigkeit mit der Arbeitsmarktüberwachung, mit der
+es zusammenarbeitet.
+3
+Es übermittelt dem Amt die nach Bundesrecht verlangten Mitteilungen
+und Berichte.
+Art. 12
+Arbeitsmarktüberwachung
+1
+Die Arbeitsmarktüberwachung führt die ihr durch dieses Gesetz übertrage nen Aufgaben aus; sie beachtet dabei die von der kantonalen Kommission
+für die Beschäftigung und den Arbeitsmarkt festgelegten Ziele.
+2
+Sie koordiniert ihre Tätigkeit mit dem Arbeitsinspektorat und den paritäti schen Organen, die durch Gesamtarbeitsverträge errichtet werden, sowie
+mit den Kontrollaktivitäten im Bereich der privaten Arbeitsvermittlung und
+des Personalverleihs. Sie arbeitet mit den betreffenden Behörden zusammen.
+
 5
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+Beschäftigung und Arbeitsmarkt – G
+3
 
-einem Vertreter des Verbandes der christlichen Gewerkschaften;
-einem Vertreter des kantonalen Gewerbeverbandes;
-einem Vertreter des Freiburgischen Gewerkschaftsbundes;
-zwei Vertretern des Amtes;
-einem Vertreter des Amts für Bevölkerung und Migration;
-einem Vertreter der für die Sozialhilfe zuständigen Direktion 1);
-einem Vertreter des Freiburger Gemeindeverbandes;
-einem Vertreter der Organisatoren von arbeitsmarktlichen
-Massnahmen;
-j) einem Vertreter der privaten Arbeitsvermittler;
-k) einem Vertreter der landwirtschaftlichen Kreise;
-l) einem Vertreter der Öffentlichen Arbeitslosenkasse;
-m) einem Vertreter der Arbeitslosenvereinigung des Kantons Freiburg.
-4 Das Reglement bestimmt ihre Organisation und ihre Befugnisse.
-1) Heute: Direktion für Gesundheit und Soziales.
+Sie leitet ihre Berichte an die kantonale Kommission für die Beschäfti gung und den Arbeitsmarkt oder an die Behörde weiter, die von dieser be zeichnet wird.
+Art. 13
+Organ zur Beobachtung des Arbeitsmarkts
+1
+Das Organ zur Beobachtung des Arbeitsmarkts führt die Umfragen und
+Studien durch, mit denen die Entwicklung des Arbeitsmarkts analysiert werden kann.
+2
+Es steht der kantonalen Kommission für die Beschäftigung und den
+Arbeitsmarkt zur Verfügung, die seine Mitglieder bezeichnet und seine
+Arbeitsweise und Befugnisse festlegt.
+3
+Das Organ stützt sich namentlich auf die Arbeitslosenstatistik, auf die
+schweizerische Lohnstrukturerhebung und auf ein statistisches System zur
+Einschätzung der orts- und berufsüblichen Löhne.
+Art. 14
+Vertrauensärztinnen und Vertrauensärzte
+1
+Das für Gesundheitsfragen zuständige Amt bezeichnet im Bereich der
+Arbeitsmedizin, des Gesundheitsschutzes und der Hygiene am Arbeitsplatz
+eine oder mehrere Vertrauensärztinnen oder einen oder mehrere Vertrauen särzte.
+2
+Die Vertrauensärztinnen und Vertrauensärzte verpflichten sich, ihren Auftrag unabhängig und in Beachtung der Berufsethik zu erfüllen.
+3
+Das Amt wendet sich an die Vertrauensärztinnen und Vertrauensärzte,
+wenn es ein ärztliches Gutachten im Bereich der Arbeitslosenversicherung,
+der Sozialhilfe oder auf dem Gebiet des Gesundheitsschutzes und der Hygiene am Arbeitsplatz benötigt.
+4
+Der Beizug einer Vertrauensärztin oder eines Vertrauensarztes kann auch
+vom Organ verlangt werden, das für die interinstitutionelle Zusammenarbeit
+zuständig ist.
+5
+Bei Meinungsverschiedenheit hat das Gutachten der Vertrauensärztin oder
+des Vertrauensarztes Vorrang vor dem der behandelnden Ärztin oder des behandelnden Arztes.
+6
+Die Vertrauensärztinnen und Vertrauensärzte arbeiten mit den übrigen
+Sozialversicherungseinrichtungen, insbesondere mit den für die Invalidenversicherung und die Sozialhilfe zuständigen Behörden, zusammen.
 
-2. KAPITEL
-Anwendungsbestimmungen zur Bundesgesetzgebung
-1. ABSCHNITT
-Anwendung des AVG
-Art. 15
-Private Arbeitsvermittlung
-1 Das Amt ist zuständig für die Erteilung, die Änderung und den Entzug
-der Bewilligungen für die private Arbeitsvermittlung und den
-Personalverleih.
-2 Die Arbeitnehmer und Arbeitgeber können beim Amt Ratschläge
-einholen und Klagen einreichen.
-Art. 16
-Zivilrechtliche Streitigkeiten
-1 Für Streitigkeiten, in denen sich entweder der Vermittler und der
-Stellensuchende wegen des Vermittlungsvertrags oder der Verleiher und
-der Arbeitnehmer wegen des Arbeitsvertrags gegenüberstehen, sind die
-ordentlichen Gerichte zuständig. Diese Streitsachen kommen jedoch vor
-das Gewerbegericht, wenn der Streitwert 30 000 Franken nicht übersteigt.
 6
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-2
+Beschäftigung und Arbeitsmarkt – G
 
-Das Verfahren vor dem ordentlichen Richter richtet sich nach der
-Zivilprozessordnung. Das Gesetz über die Gewerbegerichtsbarkeit kommt
-bei Zivilstreitigkeiten zur Anwendung, deren Streitwert 30 000 Franken
-nicht übersteigt.
-3 Die zwingenden Vorschriften des Bundesrechts über den Gerichtsstand,
-die Feststellung des Sachverhalts und die Beweiswürdigung bleiben
-vorbehalten.
-Art. 17
-Entlassungen
-1 Die Arbeitgeber melden dem Amt die Massenentlassungen und die
-Betriebsschliessungen nach den Artikeln 29 AVG und 53 der Verordnung
-des Bundesrates vom 16. Januar 1991 über die Arbeitsvermittlung und den
-Personalverleih (AVV), sobald sechs Arbeitnehmer betroffen sind.
-2 Die einschlägigen Bestimmungen des Obligationenrechts bleiben
-vorbehalten.
-3 Das Reglement regelt das Meldeverfahren.
-Art. 18
-Freie Stellen
-1 Bei andauernder erheblicher Arbeitslosigkeit kann der Staatsrat auf
-Ersuchen der betroffenen tripartiten Kommission und nach Anhören der
-Kommission vorsehen, dass die freien Stellen in den besonders betroffenen
-Branchen, Berufen oder Regionen dem zuständigen regionalen Amt
-gemeldet werden müssen.
-2 Die Stellen, für die der Arbeitgeber die Zuteilung von Personal aus dem
-Ausland fordert, müssen in jedem Fall gemeldet werden.
-2. ABSCHNITT
-Anwendung des AVIG
-Art. 19
-Öffentliche Arbeitslosenkasse
-1 Der Staat führt eine öffentliche Arbeitslosenkasse im Sinne von Artikel
-77 AVIG. Sie trägt die Bezeichnung Öffentliche Arbeitslosenkasse des
-Kantons Freiburg (die Öffentliche Kasse).
+Art. 15
+
+Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt – Errichtung, Organisation und Stellung
+1
+Es wird eine kantonale Kommission für die Beschäftigung und den
+Arbeitsmarkt geschaffen; diese behandelt Fragen der Beschäftigung und des
+Arbeitsmarkts sowie der Arbeitslosigkeit und der Eingliederung von Stellensuchenden, die keine Leistungen gemäss AVIG beanspruchen können.
 2
-Die Öffentliche Kasse ist eine autonome Institution ohne
-Rechtspersönlichkeit, die administrativ der Direktion angegliedert ist.
-3 Die Geschäftsführungsprüfung, die Revision der Auszahlungen und die
-Aufsicht erfolgen gemäss den Artikeln 83 Abs. 1 Bst. c und d, 110 und 111
-AVIG.
+Die Kommission setzt sich aus fünfzehn Mitgliedern zusammen. Sie werden vom Staatsrat auf Vorschlag der Sozialpartner und der Direktion bezeichnet. Vier Mitglieder vertreten die Arbeitgebervereinigungen, vier die
+Arbeitnehmervereinigungen, zwei die Bezirke und die Gemeinden und fünf
+Mitglieder, darunter die Präsidentin oder der Präsident, den Staat.
+3
+Die Kommission wird von der Vorsteherin oder dem Vorsteher der Direkti on präsidiert. Sie ist der Direktion administrativ zugewiesen, das Amt führt
+das Sekretariat.
+4
+Die Öffentliche Arbeitslosenkasse, das für die Berufsbildung zuständige
+Amt 3) und das für die Berufsberatung zuständige Amt 4) sind mit beratender
+Stimme in der Kommission vertreten.
+Art. 16
+
+Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt – Befugnisse und Kompetenzen
+1
+Die Kommission erfüllt die Aufgaben der tripartiten Kommissionen gemäss AVIG. Sie ist für den Bereich der Vertrags- und Arbeitsvermittlungspolitik zuständig.
+2
+Sie hat ferner folgende Befugnisse:
+a) Sie nimmt Stellung zu den Leitlinien und den Zielen der kantonalen
+Politik zur Bekämpfung der Arbeitslosigkeit und zu den Gesetzes- und
+Reglementsentwürfen über die Beschäftigung und die Arbeitslosenhilfe.
+b) Sie formuliert Vorschläge zur Verbesserung der Beschäftigungssituation, insbesondere für die Langzeitarbeitslosen, gewisse Kategorien von
+Arbeitslosen (z.B. arbeitslose Jugendliche) und zur Betreuung von
+ausgesteuerten Arbeitslosen.
+c) Sie formuliert Vorschläge zur Verbesserung der Situation auf dem
+Arbeitsmarkt.
+d) Sie formuliert Vorschläge für den Schutz der Arbeitnehmerinnen und
+Arbeitnehmer, die Verwaltung der ausländischen Arbeitskräfte, die
+flankierenden Massnahmen zum freien Personenverkehr und die Bekämpfung der Schwarzarbeit.
+3)
+4)
+
+Heute: Amt für Berufsbildung.
+Heute: Amt für Berufsberatung und Erwachsenenbildung.
+
 7
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-Art. 20
-Informationssystem
-Das Amt und die regionalen Zentren besorgen die elektronische Erfassung
-und Nachführung der Daten des Informationssystems des Bundes (AVAM)
-im Kanton.
-Art. 21
-Feiertage
-Zusätzlich zu Artikel 19 AVIG anerkennt der Kanton folgende Feiertage:
-Karfreitag, Fronleichnam, Maria Himmelfahrt, Allerheiligen und Maria
-Unbefleckte Empfängnis.
-3. KAPITEL
-Ergänzende kantonale Massnahmen zur beruflichen
-Wiedereingliederung
-Art. 22
+Beschäftigung und Arbeitsmarkt – G
 
-Art der Massnahmen
+e)
 
-1 Der Staat bietet Massnahmen (kantonale Massnahmen) zur beruflichen
+f)
 
-Wiedereingliederung von Stellensuchenden und Arbeitslosen an.
-Die kantonalen Massnahmen stellen keine Leistungen im Sinne des
-Sozialhilfegesetzes dar und sind subsidiär zu den Leistungen nach
-Bundesgesetzgebung.
-3 Die Massnahmen im Sinne dieses Kapitels werden gemäss denselben
-qualitativen Grundsätzen bewilligt wie die Massnahmen für Arbeitslose,
-die von der Arbeitslosenversicherung entschädigt werden, sind aber für
-jedes regionale Zentrum kontingentiert.
+g)
+
+h)
+i)
+j)
+
+k)
+
+Auf Antrag des Amts legt sie die Aufgaben und Ziele des Arbeitsinspektorats im Bereich der Hygiene, der Sicherheit und der Gesundheit
+in den Unternehmen fest; sie führt ausserdem alle Aufgaben nach Artikel 57 dieses Gesetzes aus.
+Auf Antrag des Amts legt sie die Aufgaben und Ziele der Arbeitsmarktbeobachtung im Bereich der entsandten Arbeitnehmerinnen und
+Arbeitnehmer und der Schwarzarbeit fest, nimmt die Anzeigerapporte
+des Amts oder des von ihm beauftragten Organs entgegen und leitet
+sie an die betroffenen paritätischen Organe weiter. Sie koordiniert diese Aufgaben mit jenen der paritätischen Organe im Rahmen des
+Vollzugs der Gesamtarbeitsverträge.
+Im Auftrag der betroffenen paritätischen Organe kann sie die Arbeitsmarktbeobachtung mit den Kontrollen in den Bereichen beauftragen,
+die von Gesamtarbeitsverträgen abgedeckt sind.
+Sie ist die tripartite Kommission nach Artikel 360b OR.
+Sie verfasst die von den Bundesbehörden verlangten Tätigkeitsberichte über ihre Zuständigkeitsbereiche.
+Sie wird über die Schlussfolgerungen des zuhanden der Direktion verfassten Revisionsberichts über den kantonalen Beschäftigungsfonds
+informiert.
+Sie erfüllt alle weiteren Aufgaben, die ihr durch dieses Gesetz übertra gen werden.
+
+Art. 17
+
+Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt – Arbeitsweise
+1
+Die Kommission tagt mindestens zweimal im Jahr und so oft es die Präsidentin oder der Präsident für nötig erachtet. Sie muss ausserdem einberufen
+werden, wenn drei Mitglieder dies verlangen.
 2
+Sie ist nur verhandlungsfähig, wenn die Mehrheit der Mitglieder anwesend
+ist.
+3
+Die Kommission trifft ihre Entscheidungen mit der Mehrheit der stimmen den Mitglieder. Bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+Art. 18
 
-Art. 23
-
-Anspruchsberechtigung
-
-1 Anspruchsberechtigt sind Stellensuchende, die:
-
-a) bei einem regionalen Zentrum angemeldet sind;
-b) vermittlungsfähig sind (Art. 15 AVIG);
-c) das regionale Zentrum einmal pro Monat für ein Beratungsgespräch
-aufsuchen und persönlich Arbeit suchen;
-d) Schweizer Bürger sind oder über eine Niederlassungsbewilligung (C)
-oder eine Aufenthaltsbewilligung (B) verfügen, die in eine
-Niederlassungsbewilligung umgewandelt werden kann;
-e) den Nachweis erbringen, dass sie seit mindestens einem Jahr im
-Kanton wohnhaft sind und auch tatsächlich da wohnen;
+Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt – Unterkommissionen
+1
+Die Kommission kann sich für die Bearbeitung unterschiedlicher Zuständigkeits- und Kompetenzbereiche in Unterkommissionen aufteilen.
+2
+Sie legt die Arbeitsweise dieser Unterkommissionen fest.
 
 8
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-f) mindestens 18 Jahre alt sind und noch nicht das Alter erreicht haben,
-das zum Bezug einer AHV-Rente berechtigt;
-g) aufgrund einer erfüllten Beitragszeit im Sinne des Artikels 13 AVIG
-Leistungen der Arbeitslosenversicherung des Bundes bezogen haben.
-2 Die
-Anspruchsberechtigten können eine kantonale Massnahme
-beanspruchen, wenn sie mindestens drei Monate beim regionalen Zentrum
-eingetragen sind.
-3 ...
-4
-Das Reglement kann von der Bestimmung, wonach die
-Anspruchsberechtigten seit einem Jahr im Kanton wohnhaft sein und
-tatsächlich da wohnen müssen, insbesondere aus Gründen der
-Gleichbehandlung Ausnahmen vorsehen.
-Art. 24
+Beschäftigung und Arbeitsmarkt – G
 
-Einstellung der Anspruchsberechtigung
-
-1…
+Art. 19
+Besondere Kommissionen
+1
+Der Staatsrat kann je nach den Bedürfnissen im Bereich der Beschäftigung
+und des Arbeitsmarkts besondere Kommissionen errichten.
 2
+Die Zusammensetzung dieser Kommissionen und ihre Arbeitsweise werden im Ausführungsreglement festgelegt.
+Art. 20
+Dienstverhältnis des Personals
+1
+Das Personal des Amts wird gemäss der Gesetzgebung über das Staatsper sonal angestellt. Die Möglichkeit von Stellenaufhebungen bei rückläufiger
+Zahl der Stellensuchenden bleibt vorbehalten.
+2
+2.1
 
-Wer eine von der zuständigen Amtsstelle angeordnete Massnahme
-ablehnt oder sich nicht beim regionalen Zentrum für das monatliche
-Beratungsoder
-Kontrollgespräch
-meldet,
-wird
-in
-seiner
-Anspruchsberechtigung eingestellt, es sei denn, die Massnahme sei
-unverhältnismässig.
-3 Der Leistungsanspruch wird mit Wirkung auf den Tag, an dem der
-Anspruchsberechtigte
-die
-Massnahme
-schriftlich
-annimmt,
-wiederhergestellt.
-Art. 25
+Ausführungsbestimmungen zur Bundesgesetzgebung
+Ausführung des AVG
 
-Art der Leistungen
-
-1 Der Staat bietet die folgenden kantonalen Massnahmen an:
-
-a) Abklärung der beruflichen Fähigkeiten sowie Betreuung durch die
-regionalen Zentren;
-b) Qualifizierungsprogramme bei Unternehmen, öffentlich-rechtlichen
-Körperschaften und nicht auf Gewinn ausgerichteten Institutionen.
-2 Die Leistungen gemäss Absatz 1 Bst. b werden höchstens für ein Jahr
-gewährt (kantonale Rahmenfrist).
-3 Nach Ablauf der kantonalen Rahmenfrist können erst nach einer
-Wartezeit von zwei Jahren wieder Leistungen beansprucht werden.
-Art. 26 und 27
-...
+Art. 21
+Private Arbeitsvermittlung und Personalverleih – Bewilligungen
+1
+Das Amt ist zuständig für die Erteilung, die Änderung und den Entzug der
+Bewilligungen für die private Arbeitsvermittlung und den Personalverleih.
+2
+Vor dem Entzug einer Bewilligung wegen eines Verschuldens des Unternehmens wird in leichten Fällen zuerst eine Verwarnung ausgesprochen. Mit
+der Verwarnung wird eine angemessene Frist zur Wiederherstellung des
+rechtmässigen Zustands gesetzt.
+Art. 22
+Private Arbeitsvermittlung und Personalverleih – Überprüfung
+1
+Das Amt überprüft periodisch, ob die Aufrechterhaltung der Bewilligung
+gerechtfertigt ist.
+2
+Es führt zu diesem Zweck regelmässig Kontrollen durch und erstattet den
+kontrollierten Unternehmen darüber Bericht.
+3
+Es fordert die Unternehmen auf, die bei der Kontrolle festgestellten Mängel zu beheben, und setzt ihnen dafür eine Frist.
+Art. 23
+Private Arbeitsvermittlung und Personalverleih – Sicherheiten
+1
+Der Verleiher hinterlegt die nötigen Sicherheiten beim Amt, das bei
+Konkurs des Unternehmens für deren Verwertung zuständig ist.
+2
+Das Amt kann die Aufbewahrung der Sicherheiten Dritten übertragen.
 
 9
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 24
+Private Arbeitsvermittlung und Personalverleih – Gebühren
+1
+Das Amt erhebt die Gebühren nach der Bundesgesetzgebung. Diese werden nach dem Aufwand bemessen, den die Prüfung des Bewilligungsgesuchs oder die Änderung der Bewilligung verursacht.
+2
+Das Reglement setzt die Höhe der Gebühren fest.
+3
+Die Erteilung einer Bewilligung oder einer Bewilligungsänderung kann
+davon abhängig gemacht werden, dass die Gebühren im Voraus bezahlt werden.
+Art. 25
+
+Private Arbeitsvermittlung und Personalverleih – Auskunftspflicht
+1
+Die Vermittler und Verleiher müssen von Amtes wegen oder auf Verlangen
+des Amts die Auskünfte und Dokumente vorlegen, die für die Erteilung und
+die Aufrechterhaltung der Bewilligung nötig sind.
+2
+Sie informieren das Amt von Amtes wegen über alle ihnen bekannten Vorkommnisse, die für die Überwachung des Arbeitsmarkts von besonderer Bedeutung sind.
+Art. 26
+
+Private Arbeitsvermittlung und Personalverleih – Beratung und
+Beschwerde
+1
+Die Arbeitnehmerinnen und Arbeitnehmer sowie die Arbeitgeberinnen und
+Arbeitgeber können beim Amt Rat einholen oder Klagen einreichen. Das
+Amt prüft daraufhin, ob die Bewilligungsvoraussetzungen noch erfüllt sind.
+Art. 27
+
+Private Arbeitsvermittlung und Personalverleih – Zivilrechtliche
+Streitigkeiten
+1
+Streitigkeiten zwischen der Vermittlerin oder dem Vermittler und der stellensuchenden Person wegen des Vermittlungsvertrags oder zwischen der
+Verleiherin oder dem Verleiher und der arbeitnehmenden Person wegen des
+Arbeitsvertrags fallen unter die Arbeitsgerichtsbarkeit.
+2
+Das Justizgesetz ist anwendbar.
 Art. 28
-
-Betreuung der Anspruchsberechtigten
-a) Regionales Zentrum
-1 Das zuständige regionale Zentrum klärt die beruflichen Fähigkeiten der
-Anspruchsberechtigten ab, berät sie, kontrolliert sie und vermittelt sie
-gemäss den für die dem Bundesrecht unterstellten Stellensuchenden
-vorgesehenen Modalitäten.
-2 ...
-Art. 29
-b) Koordinationszentrum
-1 Das Amt sorgt für ein Massnahmenangebot, das den Bedürfnissen der
-Stellensuchenden entspricht, und gewährleistet die Logistik.
-2 Zu diesem Zweck legt das Reglement die Höchstzahl von kantonalen
-Massnahmen fest, die realisiert werden können.
-Art. 30
-
-Qualifizierungsprogramme
-a) Begriff
-1 Das regionale Zentrum kann Anspruchsberechtigte, die besonders betreut
-werden müssen, in Qualifizierungsprogramme vermitteln.
-2 Ein Qualifizierungsprogramm besteht aus einer befristeten Beschäftigung
-zur Qualifizierung bei einem Unternehmen, einer öffentlich-rechtlichen
-Körperschaft oder einer nicht auf Gewinn ausgerichteten Institution.
-Art. 31
-b) Pflichten der Programmanbieter
-1 Die Anbieter von Qualifizierungsprogrammen verpflichten sich,
-Stellensuchende am Arbeitsplatz auszubilden und ihren Bedürfnissen
-entsprechend zu betreuen.
-2 Die
-Anbieter von Qualifizierungsprogrammen übernehmen die
-Betreuungskosten; private Unternehmen zahlen zusätzlich 20 bis 75 % des
-vom Amt festgelegten Lohns.
-3 Nicht auf Gewinn ausgerichtete Institutionen können von der Übernahme
-der Betreuungskosten entbunden werden, wenn die Betreuung von einer
-stellensuchenden Person geleistet wird, die ihrerseits an einem
-Beschäftigungsprogramm oder einem Qualifizierungsprogramm teilnimmt.
-4 Das Reglement legt die Lohnskala für die Stellensuchenden sowie die
-Kriterien zur Festlegung des Beitrags der Anbieter fest.
-Art. 32
-
-c) Anforderungen an Unternehmen
-
-1 Ein Unternehmen kann Qualifizierungsprogramme durchführen, wenn es:
+Freie Stellen
+1
+Bei andauernder erheblicher Arbeitslosigkeit kann der Staatsrat auf Ersuchen der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt verlangen, dass die freien Stellen in besonders betroffenen Branchen,
+Berufen oder Regionen dem Amt gemeldet werden müssen.
+2
+Die Meldung muss gleichzeitig mit der Ausschreibung in den Medien auf
+dem dafür vorgesehenen Formular gemacht werden.
 
 10
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-a) in den letzten 18 Monaten keine Angestellten aus wirtschaftlichen
-Gründen entlassen hat;
-b) sich an Gesamt- und Normalarbeitsverträge hält und berufs- und
-ortsübliche Arbeitsbedingungen bietet.
-2 Das Reglement bestimmt, wie viele Programme ein Unternehmen
-durchführen darf, und regelt den Vollzug.
-Art. 33
-...
-Art. 34
-Zuständige Behörde
-Das regionale Zentrum ist die für die Gewährung der kantonalen
-Massnahmen zuständige Behörde.
-Art. 35–38
-...
-4. KAPITEL
-Verschiedene Bestimmungen
-1. ABSCHNITT
-Finanzierung
-Art. 39
-Kantonaler Beschäftigungsfonds
-1 Der Staat Freiburg verwaltet einen kantonalen Beschäftigungsfonds
-(Beschäftigungsfonds). Das Kapital und die Erträge dieses Fonds werden
-verwendet:
-a) für die Finanzierung der kantonalen Massnahmen;
-b) für die Finanzierung des Anteils des Kantons an den ersatzweise
-auszurichtenden Taggeldern (Art. 72a Abs. 4 AVIG);
-c) für die Finanzierung der kantonalen Beteiligung an den
-arbeitsmarktlichen Massnahmen des Bundes (Art. 72c Abs. 2 AVIG);
-d) für die Finanzierung oder Mitfinanzierung von Forschungsprojekten
-über den Arbeitsmarkt;
+Beschäftigung und Arbeitsmarkt – G
+
+2.2
+
+Ausführung des AVG und des OR: Verfahren bei Entlassungen
+
+Art. 29
+Meldung von Entlassungen und Betriebsschliessungen
+1
+Die Arbeitgeberinnen und Arbeitgerber müssen dem Amt die Entlassungen
+und die Betriebsschliessungen nach den Bestimmungen der einschlägigen
+Bundesgesetzgebung melden, sobald sechs Arbeitnehmerinnen und Arbeitnehmer betroffen sind.
+2
+Die Meldung muss spätestens am Tag, an dem den Arbeitnehmerinnen und
+Arbeitnehmern die Kündigung mitgeteilt wird, mit dem dafür vorgesehenen
+Formular gemacht werden.
+3
+Das Amt sorgt dafür, dass die Arbeitgeberinnen und Arbeitgeber einen
+Sozialplan ausarbeiten, sofern ein solcher im Bundesrecht oder in einem
+Gesamtarbeitsvertrag vorgesehen wird. Es stellt ihnen seine Dienste zur
+Verfügung, um die berufliche Eingliederung der Arbeitnehmerinnen und
+Arbeitnehmer zu gewährleisten, insbesondere indem es die Mitarbeiterinnen
+und Mitarbeiter seiner regionalen Zentren in die betroffenen Betriebe sendet.
+4
+Die bundesrechtlichen Strafbestimmungen über Verletzungen der Meldepflicht bleiben vorbehalten.
+Art. 30
+Massenentlassungen
+1
+Das Amt ist die zuständige Behörde bei Massenentlassungen im Sinne der
+Artikel 335d ff. OR.
+2.3
+
+Ausführung des AVIG
+
+Art. 31
+Befugnisse des Amts
+1
+Das Amt hat namentlich folgende Befugnisse:
+a) Es übt die Entscheidbefugnisse nach AVIG sowie alle weiteren Befugnisse aus, die ihm von der Bundesgesetzgebung übertragen werden,
+soweit diese nicht an die regionalen Zentren abgetreten werden.
+b) Es organisiert, leitet und überwacht die regionalen Zentren gemäss der
+Bundesgesetzgebung.
+c) Es sorgt für den Vollzug des Leistungsauftrags, den der Bund den regionalen Zentren und der Logistik der arbeitsmarktlichen Massnahmen erteilt.
+d) Es koordiniert und genehmigt die Tätigkeit der regionalen Zentren und
+erlässt die Weisungen für den Vollzug.
 
 11
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-e) für die Finanzierung der Investitions- und Verwaltungskosten der
-regionalen Zentren und des Amtes sowie der Öffentlichen Kasse, unter
-Vorbehalt der Bundesbeiträge.
-2 Der Fonds wird gespeist:
-a) durch eine in den Voranschlag des Staates aufgenommene Zahlung,
-deren Höhe mindestens dem Beitrag der Gemeinden nach Buchstabe c
-entspricht;
-b) durch die Kapitalzinsen;
-c) durch einen Beitrag der Gemeinden in der Höhe von 15 Franken pro
-Einwohner.
-3 Der Staatsrat kann den Beitrag der Gemeinden je nach den Bedürfnissen
-des Beschäftigungsfonds senken oder auf höchstens 20 Franken pro
-Einwohner erhöhen.
-Art. 40
-Staatsgarantie
-1 Der Staat wacht darüber, dass der Beschäftigungsfonds die Ausgaben
-nach Artikel 39 Abs. 1 während mindestens sechs Monaten deckt.
-2 Andernfalls richtet er einen ergänzenden Beitrag aus.
-2. ABSCHNITT
-Rechtsmittel
-Art. 41
-Grundsatz
-Die Verfügungen, die in Anwendung dieses Gesetzes getroffen werden,
-sind unter dem Vorbehalt der folgenden Bestimmungen nach dem Gesetz
-über die Verwaltungsrechtspflege mit Beschwerde anfechtbar.
-Art. 42
+Beschäftigung und Arbeitsmarkt – G
 
-Arbeitslosenversicherung und kantonale Massnahmen
+e)
 
-1 Die Verfügungen der Arbeitsämter sind innerhalb von zehn Tagen durch
-
-Beschwerde an das Amt anfechtbar.
-2 Die in Anwendung des AVIG erlassenen Verfügungen des Amts für den
-Arbeitsmarkt und der regionalen Arbeitsvermittlungszentren sind innerhalb
-von 30 Tagen durch Einsprache an das Amt für den Arbeitsmarkt
-anfechtbar.
-2bis Die in Anwendung des AVIG erlassenen Verfügungen der
-Arbeitslosenkassen sind innerhalb von 30 Tagen durch Einsprache an die
-Arbeitslosenkassen anfechtbar.
+Es überträgt die Befugnis für die An- und Abmeldung der Stellensuchenden an die Gemeinden, soweit das Bundesrecht dem nicht entge gensteht.
+f)
+Es erstellt einen Rahmenplan über die arbeitsmarktlichen Massnahmen gemäss Bundesrecht und stellt deren Finanzierung mit Hilfe der
+Beiträge des Bundes und des über den kantonalen Beschäftigungsfonds gewährten Beitrags des Kantons sicher.
+g) Es bietet den Stellensuchenden ausreichend Massnahmen zur Qualifizierung, Weiterbildung und Umschulung an und sorgt für die zweck mässige Verwaltung der dazu eingesetzten finanziellen Mittel.
+h) Es schliesst Leistungsaufträge mit den Anbietern von arbeitsmarktli chen Massnahmen ab.
+i)
+Es organisiert arbeitsmarktliche Massnahmen in den Bereichen, in denen das Angebot nicht ausreicht, insbesondere zugunsten von jungen
+Arbeitslosen und ungelernten Stellensuchenden.
+j)
+Es pflegt den ständigen Kontakt mit der Wirtschaft, den Sozialpartnern, den öffentlich-rechtlichen Körperschaften, den Sozialdiensten,
+der Berufsberatung und den Institutionen, die sich an der Bekämpfung
+der Arbeitslosigkeit beteiligen, und schlägt ihnen gegebenenfalls Vereinbarungen zur Zusammenarbeit vor. Das Amt sorgt für eine wirksame Zusammenarbeit insbesondere:
+1.
+zwischen den für die Arbeitsvermittlung und die Arbeitslosenversicherung zuständigen Organen;
+2.
+mit den Arbeitgeber- und Arbeitnehmervereinigungen sowie mit
+weiteren Berufsorganisationen und Fachverbänden;
+3.
+mit den privaten Arbeitsvermittlern und Personalverleihern;
+4.
+mit anderen betroffenen Organisationen, namentlich im Bereich
+der Sozialhilfe, der Berufsberatung und der Invalidenversicherung.
+2
+Es nimmt alle Aufgaben wahr, die nicht ausdrücklich einer anderen Behörde zugewiesen werden.
 
 12
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
-2ter
+Beschäftigung und Arbeitsmarkt – G
 
-Der
-gemäss
-den
-vorangehenden
-Absätzen
-erlassene
-Einspracheentscheid ist innert 30 Tagen durch Beschwerde an das
-Kantonsgericht anfechtbar.
-3 Die Artikel 100–103 AVIG bleiben vorbehalten.
-Art. 43
-...
-
-Ausländische Arbeitskräfte
-
-3. ABSCHNITT
-Pflichten
-Art. 44
-Auskunftspflicht
-1 Die Verwaltungsbehörden des Staates geben die Auskünfte und
-Dokumente, die die Vollzugsbehörden bei ihnen verlangen, kostenlos ab.
-2 Die Auskunftspflicht gilt auch für alle, die die Dienste dieser Behörden in
-Anspruch nehmen.
-Art. 45
-Schweigepflicht
-Die Personen, die am Vollzug dieses Gesetzes beteiligt sind, müssen
-Dritten gegenüber Stillschweigen bewahren über die Informationen, die sie
-in Ausübung ihrer Funktion erhalten.
-4. ABSCHNITT
-Strafbestimmungen
-Art. 46
-1 Wer durch unwahre oder unvollständige Angaben oder in anderer Weise
-zu Unrecht Leistungen erwirkt;
-wer die Auskunftspflicht verletzt, indem er wissentlich ungenaue Angaben
-macht oder die Auskunft verweigert;
-wer die Schweigepflicht verletzt;
-wer als Vollzugsorgan seine Pflichten verletzt, um dadurch sich selbst oder
-einem anderen einen unrechtmässigen Vorteil zu verschaffen;
-wird, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder
-Vergehen des Schweizerischen Strafgesetzbuches oder der besonderen
-Bundesgesetzgebung vorliegt, mit Busse bis zu 10 000 Franken bestraft.
+Art. 32
+Befugnisse der regionalen Zentren – Im Allgemeinen
+1
+Die regionalen Zentren vollziehen den von den zuständigen Bundesbehör den festgelegten Leistungsauftrag. Sie haben namentlich folgende Befugnisse:
+a) Sie sind für die An- und Abmeldung der Stellensuchenden zuständig,
+soweit diese Befugnis nicht delegiert wurde, und nehmen eine Vorprüfung der Vermittlungsfähigkeit dieser Personen vor. Das Reglement
+legt das Verfahren fest.
+b) Sie beraten die Stellensuchenden und Arbeitslosen bei der Arbeitssuche.
+c) Sie vermitteln den stellensuchenden und arbeitslosen Personen Arbeit
+und besetzen die von den Arbeitgeberinnen und Arbeitgebern gemel deten freien Stellen wieder.
+d) Sie weisen die Betroffenen den arbeitsmarktlichen Massnahmen zu,
+die geeignet sind, eine rasche und dauerhafte Eingliederung zu begünstigen.
+e) Sie kontrollieren Arbeitgeberinnen und Arbeitgeber sowie Stellensuchende und Arbeitslose, um Missbräuche zu bekämpfen.
+f)
+Sie weisen auf Missbräuche seitens der Unternehmen, der öffentlichrechtlichen Körperschaften und der nicht gewinnorientierten Institutionen hin.
+2
+Die regionalen Zentren sorgen für eine wirksame Zusammenarbeit mit der
+kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt und
+den betroffenen Kreisen in ihrer Region.
+Art. 33
+Befugnisse der regionalen Zentren – Koordination
+1
+Die regionalen Zentren koordinieren ihre Tätigkeit mit den regionalen
+Sozialdiensten und jenen Sozialdiensten, die darauf spezialisiert sind, die
+Vermittlung von Stellensuchenden zu fördern. Der Inhalt und die Modalitäten dieser Zusammenarbeit werden in einer Vereinbarung geregelt.
+2
+Sie koordinieren ausserdem ihre Tätigkeit mit den für Berufsberatung und
+Berufsbildung zuständigen Ämtern, um die berufliche Eingliederung der
+Stellensuchenden zu erleichtern, namentlich wenn eine berufliche Umschulung nötig ist.
+3
+Im Rahmen der Koordination ihrer Tätigkeit können die regionalen
+Zentren mit den betroffenen Dienststellen Daten der Stellensuchenden austauschen.
 
 13
 
-Beschäftigung und Arbeitslosenhilfe – G
-
 866.1.1
 
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 34
+Befugnisse der regionalen Zentren – Haftung
+1
+Der Staat haftet für die regionalen Zentren dem Bund gegenüber gemäss
+Bundesgesetzgebung.
+Art. 35
+Öffentliche Arbeitslosenkasse – Organisation
+1
+Der Staat führt eine öffentliche Arbeitslosenkasse im Sinne der Bundesgesetzgebung. Sie trägt die Bezeichnung Öffentliche Arbeitslosenkasse des
+Kantons Freiburg (die Öffentliche Kasse).
 2
+Die Öffentliche Kasse ist eine autonome Institution ohne Rechtspersönlichkeit, die administrativ der Direktion zugewiesen ist.
+3
+Sie wird von einer Verwalterin oder einem Verwalter geleitet, die oder der
+für die Geschäftsführung verantwortlich ist.
+4
+Die Verwalterin oder der Verwalter und das Personal unterstehen der Gesetzgebung über das Staatspersonal. Die Möglichkeit von Stellenaufhebungen bei rückläufiger Zahl der Stellensuchenden bleibt vorbehalten.
+Art. 36
+Öffentliche Arbeitslosenkasse – Haftung
+1
+Der Staat haftet für die Öffentliche Kasse dem Bund gegenüber gemäss
+Bundesgesetzgebung.
+Art. 37
+Öffentliche Arbeitslosenkasse – Bezügerinnen und Bezüger
+1
+Die Öffentliche Kasse steht allen Personen offen, die ihren Wohnsitz im
+Kanton Freiburg haben oder die im Kanton Freiburg arbeiten oder zuletzt
+gearbeitet haben.
+2
+Sie steht ausserdem den Unternehmen im Kanton zur Auszahlung der
+Kurzarbeits- und Schlechtwetterentschädigungen zur Verfügung.
+3
+Sie ist allein zuständig für die Auszahlung der Insolvenzentschädigungen.
+Art. 38
+Öffentliche Arbeitslosenkasse – Verwaltung
+1
+Die Verwalterin oder der Verwalter führt die Öffentliche Kasse gemäss den
+Vorschriften des Bundesrechts und des kantonalen Rechts.
+2
+Sie oder er trifft alle Massnahmen, die für eine rationelle Geschäftsführung
+der Öffentlichen Kasse notwendig sind.
+3
+Sie oder er vertritt die Institution gegenüber Dritten und bei Rechtsstreitigkeiten. Diese Befugnis kann intern auch einer anderen Person übertragen
+werden.
+4
+Für die Geschäftsprüfung, die Revision der Auszahlungen und die Aufsicht
+gelten die Vorschriften der Bundesgesetzgebung.
 
-Die Strafbehörden stellen dem Amt eine Kopie der entsprechenden
-Urteile zu.
-5. KAPITEL
-Schluss- und Übergangsbestimmungen
-
-Art. 47
-Anspruch auf kantonale Massnahmen
-die Bestimmung des Anspruchs auf kantonale Massnahmen sind
-massgebend:
-a) die beim Inkrafttreten des Gesetzes laufenden Rahmenfristen;
-b) die vor dem Inkrafttreten des Gesetzes erfüllte Dauer des Wohnsitzes
-und der Stellensuche.
-2 Es werden jedoch keine Leistungen rückwirkend ausbezahlt.
-1 Für
-
-Art. 48
-Kantonaler Beitrag
-Der Beitrag der Gemeinden wird erstmals in dem Jahr erhoben, in
-welchem der Staat einen Beitrag in gleicher Höhe zahlt.
-Art. 49
-Aufhebung bisherigen Rechts
-Das Gesetz vom 7. Oktober 1992 über die Beschäftigung und die
-Arbeitslosenhilfe (SGF 866.1.1) wird aufgehoben.
-Art. 50
-Inkrafttreten
-1 Dieses Gesetz untersteht dem fakultativen Finanzreferendum.
-2 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt.
-3 Er bestimmt den Zeitpunkt des Inkrafttretens. 1)
-1) Datum des Inkrafttretens: 1. Januar 1998, mit Ausnahme der Artikel 22-34,
-
-die rückwirkend auf den 1. Januar 1997 in Kraft gesetzt worden sind (StRB
-28.10.1997).
-
-Genehmigung
-Dieses Gesetz ist vom Eidgenössischen Volkswirtschaftsdepartement am
-24.9.1997 genehmigt worden.
-Folgende Änderungen sind genehmigt worden:
 14
 
-Beschäftigung und Arbeitslosenhilfe – G
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 39
+Öffentliche Arbeitslosenkasse – Vertretungsbefugnis
+1
+Bei Finanzgeschäften wird die Öffentliche Kasse durch die Kollektivunterschrift zu zweit folgender Personen verpflichtet: der Verwalterin oder des
+Verwalters und einer für Buchhaltung und Zahlungen verantwortlichen
+angestellten Person, oder einer dieser beiden Personen und der Direktionsvorsteherin oder des Direktionsvorstehers oder der Generalsekretärin oder
+des Generalsekretärs der Direktion.
+Art. 40
+Öffentliche Arbeitslosenkasse – Zahlstellen
+1
+Bei Bedarf können mit dem Einverständnis der Direktion in den Bezirken
+oder Regionen Zahlstellen geschaffen werden.
+2.4
+
+Ausführung des ArG
+
+Art. 41
+Befugnisse des Arbeitsinspektorats
+1
+Das Arbeitsinspektorat trifft die Verfügungen und erteilt die Bewilligungen
+nach dem Bundesgesetz und den Bundesverordnungen, soweit sie nicht ausdrücklich in die Zuständigkeit einer andern, in diesem Gesetz bezeichneten
+Behörde fallen.
+2
+Die für Kantons- oder Gemeindepolizei, Baupolizei, Feuer- und Sanitätspolizei zuständigen Organe können bei der Ausführung der einschlägigen
+Gesetzgebung beigezogen werden.
+Art. 42
+Befugnisse des Gemeinderats
+1
+Der Gemeinderat erfüllt im Einvernehmen mit dem Amt die Aufgaben, die
+ihm durch dieses Gesetz übertragen werden.
+Art. 43
+Betriebsverzeichnis – Nichtindustrielle Betriebe
+1
+Der Gemeinderat führt laufend ein Verzeichnis über die dem Arbeitsgesetz
+unterstellten nichtindustriellen Betriebe.
+2
+Alle Eintragungen und Änderungen in diesem Verzeichnis müssen dem
+Amt umgehend schriftlich gemeldet werden.
+3
+Bestehen Zweifel darüber, ob das Arbeitsgesetz für einen nichtindustriellen
+Betrieb oder für gewisse Arbeitnehmerinnen und Arbeitnehmer in industriellen oder nichtindustriellen Betrieben gilt, so unterbreitet der Gemeinderat
+den Fall dem Amt, das in erster Instanz entscheidet.
+4
+Alle Arbeitgeberinnen und Arbeitgeber müssen der Gemeindebehörde die
+Errichtung eines Betriebes sowie die Verlegung oder Übergabe, die Einstel lung der Tätigkeit und alle Vorkehren mitteilen, die die Art eines Betriebes
+ändern könnten.
+15
 
 866.1.1
 
-1. Gesetz
-vom
-27.11.1998,
-vom
-Eidgenössischen
-Volkswirtschaftsdepartement genehmigt am 17.2.1999
-2. Gesetz vom 14.11.2002, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 30.12.2002
+Beschäftigung und Arbeitsmarkt – G
 
-15
+Art. 44
+Betriebsverzeichnis – Industrielle Betriebe
+1
+Das Amt entscheidet, welche Betriebe und Betriebsabteilungen, die die
+Voraussetzungen eines industriellen Betriebs erfüllen, den speziellen Vorschriften für industrielle Betriebe unterstellt werden.
+2
+Es entscheidet auch über die Änderung oder Löschung der Unterstellung.
+3
+Das Amt führt das kantonale Register der industriellen Betriebe.
+Art. 45
+
+Baupläne und Betriebsbewilligung für industrielle Betriebe –
+Gesuche
+1
+Die Gesuche um Genehmigung der Pläne für den Bau, die Umgestaltung
+oder Vergrösserung eines industriellen Betriebes müssen dem Amt zusammen mit den in der Bundesgesetzgebung verlangten Schriftstücken unterbreitet werden.
+2
+Die Gesuche um Betriebsbewilligung eines industriellen Betriebes müssen
+an das Amt gerichtet werden.
+Art. 46
+
+Baupläne und Betriebsbewilligung für industrielle Betriebe –
+Verfügungen
+1
+Das Arbeitsinspektorat entscheidet über die Genehmigung der Baupläne
+und Betriebsbewilligungen.
+Art. 47
+
+Baupläne und Betriebsbewilligung für industrielle Betriebe –
+Bau, Umgestaltung und Vergrösserung von nichtindustriellen
+Betrieben
+1
+Die für die Baupolizei zuständige Behörde unterbreitet alle Gesuche, die
+von nichtindustriellen Betrieben für den Bau, die Umgestaltung oder die
+Vergrösserung an sie gerichtet werden, dem Arbeitsinspektorat zur Stellungnahme.
+2
+Das Arbeitsinspektorat kann verlangen, dass an die Baubewilligung besondere Massnahmen geknüpft werden, die im Sinne des Bundesgesetzes oder
+seiner Ausführungsverordnungen nötig sind.
+Art. 48
+Arbeits- und Ruhezeit – Kontrolle der Arbeitsstunden
+1
+Die Arbeitgeberinnen und Arbeitgeber müssen eine Kontrolle der geleisteten Arbeitsstunden führen; diese muss jederzeit erlauben, die Zahl der von
+jeder Arbeitnehmerin und jedem Arbeitnehmer geleisteten Arbeitsstunden
+festzustellen.
+
+16
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 49
+Arbeits- und Ruhezeit – Feiertage
+1
+Feiertage gelten im Sinne des Bundesgesetzes als Sonntage. An diesen Tagen ist die Ausübung der im Reglement beschriebenen Tätigkeiten verboten.
+2
+Folgende Feiertage gelten für das gesamte Kantonsgebiet: Neujahr, Karfreitag, Auffahrt und Weihnachten.
+3
+Die folgenden Tage gelten ebenfalls als Feiertage:
+a) in den Gemeinden mit einer mehrheitlich römisch-katholischen Bevölkerung:
+1.
+Fronleichnam
+2.
+Mariä Himmelfahrt
+3.
+Allerheiligen
+4.
+Mariä Empfängnis
+b) in den Gemeinden mit einer mehrheitlich evangelisch-reformierten
+Bevölkerung:
+1.
+Berchtoldstag
+2.
+Ostermontag
+3.
+Pfingstmontag
+4.
+Stephanstag.
+4
+Der Staatsrat kann aus historischen Gründen Ausnahmen von der Aufteilung der Feiertage bewilligen.
+5
+Der Anspruch auf Feiertage hängt vom Geschäftssitz oder vom Sitz der im
+Kanton gelegenen Filiale ab.
+Art. 50
+Jugendarbeitsschutz
+1
+Der Staatsrat regelt die Verfahren für die Meldungen und Bewilligungen
+nach der Bundesgesetzgebung über den Jugendarbeitsschutz. 5)
+Art. 51
+Genehmigung der Betriebsordnung
+1
+Die Gesuche um Genehmigung oder Änderung der Betriebsordnung sind
+an das Arbeitsinspektorat zu richten.
+Art. 52
+Kontrolle
+1
+Die Betriebskontrolle nach dem Bundesgesetz wird vom Arbeitsinspektorat durchgeführt; dafür braucht es keine vorherige Meldung.
+
+5)
+
+ArGV 5; SR 822.115.
+
+17
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+2
+
+Auf Ersuchen des Arbeitsinspektorats kann die Oberamtsperson der
+Gemeinde, der Gemeindepolizei und der Kantonspolizei bestimmte Aufgaben übertragen.
+Art. 53
+Zwangsmassnahmen der Verwaltungsbehörde
+1
+Die Zwangsmassnahmen der Verwaltungsbehörde gemäss Bundesgesetz
+werden vom Arbeitsinspektorat getroffen.
+2
+Das Reglement legt das Verfahren fest, das zu befolgen ist, wenn es darum
+geht, die Benützung von Räumen oder Einrichtungen zu verhindern oder
+einen Betrieb für eine bestimmte Zeit zu schliessen.
+Art. 54
+Anzeigen
+1
+Anzeigen wegen Nichtbefolgens der Vorschriften des Bundes oder des
+Kantons oder einer Verwaltungsverfügung sind an das Arbeitsinspektorat zu
+richten.
+2.5
+
+Ausführung des UVG, der VUV und des Bundesgesetzes über die
+Sicherheit von technischen Einrichtungen und Geräten
+
+Art. 55
+Vollzugsorgan
+1
+Das Arbeitsinspektorat sorgt dafür, dass die Vorschriften über die Arbeitssicherheit in den Betrieben sowie die Sicherheitsvorschriften für technische
+Einrichtungen und Geräte beachtet werden, soweit dafür nicht ein anderes
+Vollzugsorgan zuständig ist. Zu diesem Zweck kann es:
+a) die Betriebe von Amtes wegen oder auf eine Anzeige hin kontrollieren
+(Art. 60–63 VUV);
+b) einen Betrieb mit einer Verfügung zur Einhaltung der gesetzlichen
+Vorschriften zwingen (Art. 64 und 65 VUV);
+c) seine vollstreckbaren Verfügungen oder die von ihm getroffenen vorsorglichen Massnahmen durch eine Prämienerhöhung oder durch
+Zwangsmassnahmen durchsetzen (Art. 66 und 67 VUV).
+2
+Die Arbeitgeberinnen und Arbeitgeber und die Arbeitnehmerinnen und
+Arbeitnehmer können den Rat des Arbeitsinspektorats über die einschlägigen Vorschriften zur Arbeitssicherheit einholen. Diese Auskünfte sind unentgeltlich.
+3
+Das Arbeitsinspektorat orientiert die betreffenden Behörden sowie die
+Arbeitgeber- und Arbeitnehmerorganisationen in zweckmässiger Weise über
+die wichtigsten Aspekte seines Tätigkeitsbereichs.
+
+18
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 56
+Kantonale Rechtshilfebehörde
+1
+Die Vollzugsorgane des Bundes und des Kantons richten ihre Rechtshilfegesuche zur Vollstreckung rechtskräftiger Verfügungen an das Amt.
+2
+Das Amt leitet die Anweisungen der Vollzugsorgane des Bundes und des
+Kantons umgehend an die Kantons- oder Gemeindepolizei weiter.
+3
+Die Kantons- und die Gemeindepolizei sind an die Anweisungen der
+Vollzugsorgane des Bundes und des Kantons gebunden. Sie sind ausschliesslich für die korrekte Ausführung der erhaltenen Anweisungen verantwortlich.
+Art. 57
+Koordinationsstelle
+1
+Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt
+gewährleistet die Zusammenarbeit zwischen den Behörden und den Arbeitgeber- und Arbeitnehmerorganisationen.
+2
+Sie hat folgende Aufgaben:
+a) Sie nimmt Stellung zu den Richtlinien der kantonalen und interkantonalen Politik in den Bereichen Hygiene, Arbeitssicherheit und Gesundheitsvorsorge in den Betrieben.
+b) Sie nimmt Stellung zu den Prioritäten, die das kantonale Vollzugsorgan in seiner Tätigkeit zu befolgen hat.
+c) Sie entwickelt im Hinblick auf Hygiene, Arbeitssicherheit und Gesundheitsvorsorge in den Betrieben ein Informations- und Ausbildungskonzept.
+d) Sie erstellt nach Bedarf Empfehlungen für bestimmte Unternehmensgruppen.
+e) Sie kann sich weiterer allgemeiner oder spezieller Angelegenheiten
+annehmen, wenn dies für die Erfüllung ihrer Aufgaben nötig ist.
+Art. 58
+Meldepflicht bei Unfällen
+1
+Erfährt die Kantons- oder Gemeindepolizei, dass sich ein Arbeitsunfall ereignet hat, so muss sie dies unverzüglich dem Arbeitsinspektorat melden.
+2
+Die Meldung ist an keine Form gebunden.
+Art. 59
+Zwangsmassnahmen der Verwaltungsbehörde
+1
+Die Zwangsmassnahmen der Verwaltungsbehörde gemäss Bundesgesetz
+werden vom Arbeitsinspektorat getroffen.
+
+19
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+2
+
+Das Reglement legt das Verfahren fest, das zu befolgen ist, wenn es darum
+geht, die Benützung von Räumen oder Einrichtungen zu verhindern, Stoffe
+oder Gegenstände zu beschlagnahmen oder einen Betrieb für eine bestimmte Zeit zu schliessen.
+2.6
+
+Ausführung des HArG
+
+Art. 60
+Befugnisse
+1
+Die Befugnisse des Arbeitsinspektorats richten sich nach dem Bundesrecht.
+Art. 61
+1
+Das Arbeitsinspektorat hat namentlich folgende Befugnisse:
+a) Es entscheidet von Amtes wegen oder auf Begehren einer betroffenen
+Person, wenn in einem bestimmten Fall Zweifel am Vollzug des Gesetzes bestehen.
+b) Es führt gemäss Bundesrecht das kantonale Register über die Arbeit geberinnen und Arbeitgeber, die Heimarbeit vergeben.
+c) Es kontrolliert die von den Arbeitgeberinnen und Arbeitgebern geführten Heimarbeiterinnen- und Heimarbeiterlisten.
+d) Es gestattet Abweichungen gemäss Bundesgesetz.
+e) Es erstattet den zuständigen Bundesbehörden jährlich Bericht über den
+Vollzug des Bundesgesetzes.
+2.7
+
+Ausführung des OR und des AVEG im Zusammenhang mit den
+Normal und Gesamtarbeitsverträgen
+
+Art. 62
+Normalarbeitsverträge – Befugnisse des Staatsrats
+1
+Der Staatsrat ist die für Normalarbeitsverträge zuständige Behörde im Sinne des Obligationenrechts.
+2
+Er erlässt Normalarbeitsverträge für Arbeitnehmerinnen und Arbeitnehmer
+in der Landwirtschaft und im Hausdienst sowie in den Wirtschaftszweigen,
+in denen ein Bedarf besteht.
+Art. 63
+
+Normalarbeitsverträge – Befugnisse der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt
+1
+Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt erfüllt ihre Aufgaben gemäss Bundesgesetzgebung (Art. 360b OR).
+
+20
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+2
+
+Sie muss ferner:
+a) gestützt auf die Weisungen des Organs zur Beobachtung des Arbeitsmarkts Unterlagen erarbeiten, die die berufs- und ortsüblichen Arbeitsbedingungen widerspiegeln;
+b) die Einhaltung der durch Normalarbeitsverträge festgelegten Mindestlöhne gemäss Bundesgesetz kontrollieren;
+c) relevante Informationen über die üblichen Löhne in bestimmten
+Wirtschaftszweigen und Berufskategorien aufstellen und regelmässig
+veröffentlichen.
+Art. 64
+Gesamtarbeitsverträge – Befugnisse des Staatsrats
+1
+Der Staatsrat hat folgende Befugnisse für die Gesamtarbeitsverträge:
+a) Er beschliesst die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
+b) Er legt den Geltungsbereich in Bezug auf das Gebiet, den Wirtschaftszweig oder den Beruf sowie das Datum des Inkrafttretens und die
+Dauer der Allgemeinverbindlicherklärung fest.
+c) Er verfügt die Änderung oder Ausdehnung von allgemeinverbindlich
+erklärten Bestimmungen.
+d) Er verlängert oder hebt Allgemeinverbindlicherklärungen auf.
+e) Er setzt Allgemeinverbindlicherklärungen ausser Kraft.
+Art. 65
+Gesamtarbeitsverträge – Befugnisse des Amts
+1
+Das Amt hat folgende Befugnisse:
+a) Es prüft, ob für die Allgemeinverbindlicherklärung von Gesamtar beitsverträgen in besonderen Berufssparten ein Bedarf besteht.
+b) Es unterstützt die Parteien im Hinblick auf die Allgemeinverbindlich erklärung von Gesamtarbeitsverträgen.
+c) Es ist mit der Leitung des Verfahrens nach Bundesgesetz beauftragt.
+d) Es ist Aufsichtsorgan im Sinne des Bundesgesetzes.
+e) Es ist ermächtigt, an Stelle der im Vertrag vorgesehenen Kontrollorga ne ein besonderes, von den Vertragsparteien unabhängiges Kontrollorgan zu bestimmen.
+
+21
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+2.8
+
+Ausführung des Gesetzes über die in die Schweiz entsandten
+Arbeitnehmerinnen und Arbeitnehmer
+
+Art. 66
+Befugnisse des Staatsrats
+1
+Der Staatsrat erlässt bei Bedarf Normalarbeitsverträge gemäss Bundesge setzgebung.
+2
+Gegebenenfalls erlässt er weitere Vollzugsbestimmungen.
+Art. 67
+Befugnisse des Amts
+1
+Das Amt hat folgende Befugnisse:
+a) Es führt über die Arbeitsmarktüberwachung alle Kontrollen durch, die
+nicht ausdrücklich einer anderen, durch die eidgenössische oder kantonale Gesetzgebung bezeichneten Behörde übertragen werden. Es kann
+bei Bedarf die Unterstützung der Gemeindebehörden oder anderer
+staatlicher Behörden anfordern.
+b) Es entscheidet über Verwaltungssanktionen gemäss der Bundesgesetzgebung.
+c) Es leitet die Kontrollberichte und seine Verfügungen an die kantonale
+Kommission für die Beschäftigung und den Arbeitsmarkt weiter.
+d) Es entscheidet über Streitigkeiten, insbesondere über die Streitfälle
+nach Artikel 360b Abs. 5 OR.
+e) Es erfüllt alle übrigen Aufgaben, die durch dieses Gesetz nicht ausdrücklich einer anderen Behörde übertragen werden.
+2
+Das Amt kann seine Kontrollaufgaben einem verwaltungsexternen paritätischen Organ übertragen. Die Aufgabendelegation erfolgt in Form eines
+Leistungsauftrags.
+Art. 68
+
+Befugnisse des für den Vollzug des Ausländerrechts zuständigen
+Amts
+1
+Das für den Vollzug des Ausländerrechts zuständige Amt 6) ist für das Meldeverfahren im Sinne der Bundesgesetzgebung zuständig.
+2
+Es empfängt insbesondere alle Meldungen, die nicht direkt den zuständi gen Bundesbehörden elektronisch zugestellt werden.
+3
+Es informiert die kantonale Kommission für die Beschäftigung und den
+Arbeitsmarkt innert zwei Tagen über jede Meldung, die ihm zugestellt wird,
+und registriert die vollständige Meldung unverzüglich im Zentralen Migrati onsinformationssystem (ZEMIS).
+6)
+
+Heute: Amt für Bevölkerung und Migration.
+
+22
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 69
+Zwangsmassnahmen der Verwaltungsbehörden
+1
+Besteht ein Verdacht auf Verstoss gegen die Bundesgesetzgebung und weigert sich der Betrieb, bei der Feststellung des Sachverhalts mitzuwirken, so
+kann das Amt umgehend die Einstellung des Betriebs anordnen.
+2
+Das Verfahren wird im Reglement festgelegt.
+2.9
+
+Ausführung des BGSA
+
+Art. 70
+Staatsrat
+1
+Der Staatsrat legt auf Antrag der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt periodisch die Strategie des Kantons bei der
+Bekämpfung der Schwarzarbeit fest.
+Art. 71
+
+Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt
+1
+Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt
+definiert die Ziele und Aktionspläne des Kantons bei der Bekämpfung der
+Schwarzarbeit.
+Art. 72
+Amt – Aufgaben
+1
+Das Amt führt mit Hilfe der Arbeitsmarktüberwachung Kontrollen gemäss
+der Bundesgesetzgebung durch.
+2
+Bei Bedarf kann es die Dienste aussenstehender Fachpersonen beanspruchen.
+3
+Es sorgt dafür, dass die mit den Kontrollen beauftragten Personen über die
+erforderlichen Kenntnisse und Fähigkeiten in der Arbeitsmarktkontrolle verfügen.
+4
+Es sorgt dafür, dass die mit den Kontrollen beauftragten Mitarbeiterinnen
+und Mitarbeiter das Amtsgeheimnis und die Vorschriften über den Daten schutz beachten.
+5
+Es stellt sicher, dass das Personal, das im kantonalen Kontrollorgan oder
+für dieses Organ arbeitet, nicht in einem direkten wirtschaftlichen Konkurrenzverhältnis zu den kontrollierten Personen oder Betrieben steht.
+
+23
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 73
+Amt – Befugnisse
+1
+Das Amt verfügt Sanktionen im Bereich des öffentlichen Beschaffungswe sens und der Finanzhilfen gemäss den Gesetzgebungen des Bundes und des
+Kantons. Es stützt sich dabei auf die von den Verwaltungs- und Gerichtsbe hörden festgestellten Verstösse in den kontrollierten Bereichen. Die zuständigen Behörden liefern ihm die nötigen Informationen, damit es feststellen
+kann, ob die betroffenen Unternehmen Finanzhilfen des Bundes oder des
+Kantons erhalten.
+2
+Es erlässt seine Verfügungen nach dem Gesetz über die Verwaltungsrechts pflege (VRG).
+3
+Das Amt stellt der zuständigen Bundesbehörde, den betreffenden kantonalen Behörden und der kantonalen Kommission für die Beschäftigung und
+den Arbeitsmarkt eine Kopie seiner Verfügungen zu. Die Kommission leitet
+diese an die betreffenden paritätischen Organe weiter.
+Art. 74
+Kontrollen
+1
+Die Kontrollen werden von Amtes wegen oder auf Anzeige durchgeführt.
+2
+Sie werden gemäss den Bestimmungen der Bundesgesetzgebung ausgeführt.
+Art. 75
+Delegation der Kontrolltätigkeiten
+1
+Die Kontrolltätigkeiten können auf Antrag der kantonalen Kommission für
+die Beschäftigung und den Arbeitsmarkt gemäss der Bundesgesetzgebung
+delegiert werden.
+2
+Die Delegation von Kontrolltätigkeiten wird im Einzelnen in einem Leistungsauftrag zwischen dem Amt und dem beauftragten Dritten geregelt.
+3
+Wurde das Kontrollorgan durch einen Gesamtarbeitsvertrag eingesetzt, sokann es lediglich Betriebe kontrollieren, die dem betreffenden Gesamtarbeitsvertrag unterstehen.
+4
+Wird die Kontrolltätigkeit an Dritte delegiert, so stellt das Amt sicher, dass
+die kontrollierenden Personen in keinem direkten wirtschaftlichen Konkurrenzverhältnis zu den kontrollierten Personen stehen.
+Art. 76
+Kontrollprotokoll und Anzeigerapport
+1
+Das Kontrollprotokoll wird gemäss den Vorschriften des Bundesgesetzes
+verfasst und weitergeleitet. Es wird unverzüglich an das Amt weitergeleitet,
+das gegebenenfalls einen Anzeigerapport erstellt.
+
+24
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+2
+
+Der Anzeigerapport informiert über die festgestellten Verstösse und die
+Identität der betroffenen Personen. Er wird zusammen mit dem Kontrollprotokoll an die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt und an die Entscheidbehörden weitergeleitet.
+3
+Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt
+leitet den Anzeigerapport an die betreffenden paritätischen Kommissionen
+weiter.
+4
+In seinem Anzeigerapport ersucht das Amt die betreffenden Behörden,
+über die festgestellten Verstösse zu entscheiden. Diese informieren das Amt
+und die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt
+über ihre Entscheide und die ausgesprochenen Sanktionen gemäss den Vorschriften des Bundesrechts, damit das Amt die Sanktionen aussprechen
+kann, die in seinen Zuständigkeitsbereich fallen (Art. 73 Abs. 1 dieses Gesetzes).
+5
+Die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt informiert die betreffenden paritätischen Kommissionen über die ausgesprochenen Sanktionen.
+Art. 77
+Zwangsmassnahmen der Verwaltungsbehörden
+1
+Besteht ein Verdacht auf Schwarzarbeit und weigert sich der Betrieb, bei
+der Feststellung des Sachverhalts mitzuwirken, so kann das Amt umgehend
+die Einstellung des Betriebs anordnen.
+2
+Das Einstellungsverfahren wird im Reglement festgelegt.
+Art. 78
+Gebühren und Kosten
+1
+Wird ein Fall von Schwarzarbeit aufgedeckt oder hat das Verhalten der
+Arbeitgeberin oder des Arbeitgebers oder des Betriebs das Verfahren deutlich verlängert, so auferlegt das Amt ihr oder ihm die durch das Verfahren
+verursachten Kosten einschliesslich der Kosten für Expertisen.
+2
+Die Gebühren werden gemäss Bundesgesetzgebung festgesetzt.
+3
+3.1
+
+Kantonale Massnahmen
+Kantonale Massnahmen zur beruflichen Eingliederung
+
+Art. 79
+Art der Massnahmen
+1
+Der Staat bietet Massnahmen zur Förderung der beruflichen Eingliederung
+von Stellensuchenden und Arbeitslosen (kantonale Massnahmen) an.
+
+25
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+2
+
+Die kantonalen Massnahmen stellen keine Leistungen im Sinne des Sozialhilfegesetzes dar. Es besteht kein Anspruch darauf und sie sind subsidiär zu
+den Leistungen nach der Bundesgesetzgebung.
+3
+Sie sind für Personen bestimmt, die ihren Anspruch auf Arbeitslosenentschädigung des Bundes ausgeschöpft haben oder die die Voraussetzungen
+für diese Entschädigung nicht erfüllen.
+4
+Die Massnahmen im Sinne dieses Abschnitts werden gemäss denselben
+qualitativen Grundsätzen bewilligt wie die Massnahmen für Arbeitslose, die
+gemäss Bundesgesetz entschädigt werden, sind aber für jedes regionale
+Zentrum kontingentiert.
+Art. 80
+Kontingente
+1
+Das Amt legt die Kontingente gestützt auf sein Jahresbudget fest, das unter
+Berücksichtigung des Vermögens, der Einnahmen und der Ausgaben des
+kantonalen Beschäftigungsfonds aufgestellt wird.
+2
+Diese Kontingente werden auf Vorschlag des Amts im Einvernehmen mit
+der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt namentlich im Verhältnis zur zivilrechtlichen Bevölkerung der Bezirke und
+der Anzahl Stellensuchenden, die ihren Anspruch auf Entschädigungen des
+Bundes ausgeschöpft haben, auf die regionalen Zentren und die Betreuungseinrichtung nach Artikel 86 Abs. 2 dieses Gesetzes verteilt.
+3
+Die regionalen Zentren und die erwähnte Betreuungseinrichtung sorgen für
+die zweckmässige Nutzung der Kontingente.
+Art. 81
+Voraussetzungen für die Bewilligungserteilung
+1
+Das Reglement legt die Voraussetzungen und Kriterien für die Gewährung
+von kantonalen Massnahmen zur beruflichen Eingliederung fest.
+2
+Die Leistungsempfängerinnen und -empfänger können eine kantonale
+Massnahme beantragen, wenn sie seit mindestens drei Monaten beim regionalen Zentrum angemeldet sind.
+Art. 82
+Zuständige Behörde
+1
+Das regionale Zentrum ist für die Gewährung der kantonalen Massnahmen
+zuständig. Es wendet dabei Prioritätskriterien an.
+2
+Das Reglement legt das Verfahren für die Gewährung der Massnahmen
+fest.
+3
+Auf Antrag der stellensuchenden Person erlässt das regionale Zentrum eine
+Verfügung gemäss den Vorschriften des Verwaltungsverfahrens.
+
+26
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+4
+
+Die Verfügung des regionalen Zentrums kann innert dreissig Tagen mit
+Einsprache an das Amt angefochten werden.
+Art. 83
+Einstellung und Entzug des Leistungsanspruchs
+1
+Die Einstellung oder der Entzug des Leistungsanspruchs wird verfügt,
+wenn eine Person eine von der zuständigen Behörde angeordnete Massnahme ablehnt oder gegen den Vermittlungsvertrag verstösst, indem sie einem
+Beratungsgespräch im regionalen Zentrum fernbleibt oder keine Bemühungen um Arbeit nach den Weisungen des Amtes macht, es sei denn, die Massnahme sei unzumutbar, insbesondere im Falle der interinstitutionellen Zusammenarbeit.
+2
+Der Leistungsanspruch wird entzogen, wenn die betreffende Person eine
+Massnahme ohne entschuldbare Gründe abbricht oder wenn sie durch eigenes Verschulden entlassen wird.
+3
+Bevor der Leistungsanspruch wegen Verletzung des Vermittlungsvertrags
+entzogen wird, wird die Person in der Regel verwarnt.
+4
+Von einer Einstellung oder einem Entzug des Leistungsanspruchs kann je doch abgesehen werden, wenn die betreffende Person durch die Betreuungseinrichtung im Sinne von Artikel 86 dieses Gesetzes oder im Rahmen der
+interinstitutionellen Zusammenarbeit betreut wird. In diesem Fall klären die
+für die Betreuung zuständigen Partner ab, ob die Fortsetzung der Massnahme angezeigt ist.
+5
+Der Leistungsanspruch kann mit Wirkung auf den Tag, an dem die Leistungsempfängerin oder der Leistungsempfänger die Massnahme schriftlich
+annimmt, wiederhergestellt werden.
+Art. 84
+Art der Leistungen und kantonale Rahmenfrist
+1
+Der Staat bietet die folgenden kantonalen Massnahmen an:
+a) Abklärung der beruflichen Fähigkeiten und Betreuung durch die regionalen Zentren;
+b) Qualifizierungsprogramme bei Unternehmen, öffentlich-rechtlichen
+Körperschaften und nicht gewinnorientierten Institutionen;
+c) Programme, die in Form eines Personalverleihs organisiert werden
+und deren Verwaltung einer privaten, nicht gewinnorientierten Körperschaft übertragen werden kann;
+d) Massnahmen zur Ergänzung des Angebots für besondere Gruppen von
+Arbeitslosen im Sinne von Artikel 31 Bst. i dieses Gesetzes.
+
+27
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+2
+
+Die Leistungen nach Absatz 1 Bst. b werden in der Regel für die im Regle ment festgelegte Dauer gewährt und können verlängert werden, falls das
+Eingliederungsziel dies rechtfertigt. Die Leistungen sind auf längstens ein
+Jahr beschränkt. Dies entspricht der vollen Rahmenfrist des Kantons, die
+von dem Tag an zu laufen beginnt, an dem die Leistungsempfängerin oder
+der Leistungsempfänger ein Qualifizierungsprogramm antritt.
+3
+Nach Ablauf der kantonalen Rahmenfrist können erst nach einer Wartezeit
+von zwei Jahren wieder Leistungen gewährt werden.
+Art. 85
+
+Betreuung der Leistungsempfängerinnen und -empfänger – Regionales Zentrum
+1
+Das zuständige regionale Zentrum klärt die beruflichen Fähigkeiten der
+Leistungsempfängerinnen und -empfänger ab, berät, kontrolliert und vermittelt sie gemäss den Modalitäten, die für die dem Bundesrecht unterste henden Stellensuchenden gelten.
+2
+Für die betreffenden Personen wird ein berufliches Eingliederungs- oder
+Qualifizierungsziel festgesetzt, das ihren Qualifikationen und Berufswünschen, in erster Linie aber den auf dem Arbeitsmarkt zur Verfügung stehenden Arbeitsplätzen Rechnung trägt.
+3
+Das regionale Zentrum stimmt die Betreuung von Leistungsempfängerinnen und –empfängern, die im Rahmen der Zusammenarbeit mit den für
+Soziales zuständigen Behörden aufgenommen werden, auf die besonderen
+Bedürfnisse dieser Personen ab.
+Art. 86
+
+Betreuung der Leistungsempfängerinnen und -empfänger – Besondere Betreuungseinrichtung für bestimmte Leistungsempfängerinnen und -empfänger
+1
+Das Amt arbeitet mit dem für Soziales zuständigen Amt 7) und den übrigen
+zuständigen Sozialdiensten zusammen, um nach Lösungen für die berufliche Eingliederung von Stellensuchenden zu suchen, die andere Sozialleistungen des Kantons oder der Gemeinden beziehen oder bezogen haben. Zu
+diesem Zweck können namentlich kantonale Massnahmen eingesetzt werden.
+2
+Das Amt und das für Soziales zuständige Amt organisieren und verwalten
+eine Betreuungseinrichtung für die betroffenen Stellensuchenden.
+3
+Die Ämter nach Absatz 2 legen in einer Vereinbarung die Einzelheiten ih rer Zusammenarbeit fest. Diese Vereinbarung sieht namentlich eine gemeinsame Statistik vor.
+
+7)
+
+Heute: Kantonales Sozialamt.
+
+28
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 87
+
+Betreuung der Leistungsempfängerinnen und -empfänger – Besondere Einrichtung für Jugendliche
+1
+Das Amt arbeitet namentlich mit den für Erziehung, Berufsbildung, Migrationsfragen und sozialen Fragen zuständigen Dienststellen zusammen, um
+die Betreuung von Jugendlichen mit Schwierigkeiten bei der beruflichen
+Eingliederung zu erleichtern.
+2
+Zu diesem Zweck organisieren und verwalten die betreffenden Dienststellen eine Einrichtung für die Abklärung der persönlichen Situation und die
+Betreuung der Jugendlichen.
+3
+Das Reglement legt die Organisation der Einrichtung fest.
+Art. 88
+
+Betreuung der Leistungsempfängerinnen und -empfänger – Koordination
+1
+Das Amt sorgt im Rahmen seiner Möglichkeiten für ein Massnahmenangebot, das den Bedürfnissen der Stellensuchenden und der Jugendlichen ent spricht, die von den besonderen Einrichtungen betreut werden, und stellt die
+Logistik sicher.
+2
+Zu diesem Zweck legt es die Zahl der kantonalen Massnahmen fest, die
+durchgeführt werden können.
+Art. 89
+Qualifizierungsprogramm – Begriff
+1
+Ein Qualifizierungsprogramm ist eine befristete, qualifizierende Beschäfti gung bei einem Unternehmen, einer öffentlich-rechtlichen Körperschaft
+oder einer nicht gewinnorientierten Institution.
+2
+Eine Beschäftigung gilt als qualifizierend, wenn sie der stellensuchenden
+Person ermöglicht, dank einer intensiven Begleitung am Arbeitsplatz, die
+mit Theoriekursen ergänzt werden kann, ihre beruflichen Kenntnisse oder
+sozialen Fähigkeiten zu verbessern oder neue Kenntnisse und Fähigkeiten
+zu erwerben.
+3
+Die nicht gewinnorientierten Institutionen und öffentlich-rechtlichen Körperschaften müssen für die Organisation von Qualifizierungsprogrammen
+dieselben Anforderungen erfüllen wie für die Organisation von Massnahmen, die von der obligatorischen Arbeitslosenversicherung finanziert werden.
+Art. 90
+
+Qualifizierungsprogramm – Leistungsempfängerinnen und
+-empfänger
+1
+Das regionale Zentrum kann Leistungsempfängerinnen und -empfängern,
+denen es trotz ihrer Bemühungen nicht gelungen ist, sich dauerhaft auf dem
+Arbeitsmarkt wieder einzugliedern, Qualifizierungsprogramme vermitteln.
+29
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+2
+
+Das regionale Zentrum und der Anbieter der Massnahme stellen einen
+Ausbildungsplan auf. Dieser definiert die Qualifizierungsziele der Leistungsempfängerin oder des Leistungsempfängers.
+Art. 91
+Qualifizierungsprogramm – Pflichten der Anbieter
+1
+Die Anbieter von Qualifizierungsprogrammen verpflichten sich, Stellensuchende am Arbeitsplatz auszubilden und ihren Bedürfnissen entsprechend
+zu betreuen.
+2
+Die Übernahme der Betreuungs- und Lohnkosten wird im Reglement festgelegt.
+3
+Das Reglement legt ebenfalls die Bedingungen (Alter der Leistungsempfängerinnen und -empfänger und Dauer der Massnahme) sowie den Höchstbetrag des kantonalen Beschäftigungsfonds an die berufliche Vorsorge der
+Leistungsempfängerinnen und –empfänger fest.
+Art. 92
+Qualifizierungsprogramm – Anforderungen an Unternehmen
+1
+Ein Unternehmen kann Qualifizierungsprogramme durchführen, wenn es:
+a) in den letzten 18 Monaten keine Angestellten aus wirtschaftlichen
+Gründen entlassen hat, also keine Kündigungen ausgesprochen hat,
+die auf wirtschaftliche Faktoren zurückzuführen sind und in keinem
+Zusammenhang mit der Person der betroffenen Arbeitnehmerinnen
+und Arbeitnehmer stehen. Die Entlassung infolge einer Umstrukturierung des Unternehmens gilt nicht als Entlassung aus wirtschaftlichen
+Gründen;
+b) sich an Gesamt- und Normalarbeitsverträge hält und berufs- und ortsübliche Arbeitsbedingungen bietet.
+2
+Programme dürfen nur dann unmittelbar hintereinander organisiert werden, wenn das Unternehmen die stellensuchende Person angestellt hat oder
+nicht dafür verantwortlich gemacht werden kann, dass keine Anstellung zustande kam; andernfalls muss eine Frist von 18 Monaten eingehalten werden.
+Art. 93
+Verträge
+1
+Zwischen der Programmteilnehmerin oder dem Programmteilnehmer und
+dem Amt wird ein befristeter Arbeitsvertrag abgeschlossen.
+2
+Zwischen dem Programmanbieter und dem Amt wird ein Personalverleihvertrag abgeschlossen.
+3
+Die Verträge enthalten Klauseln für eine erleichterte Kündigung für den
+Fall, dass die zwischen den Parteien vereinbarten Pflichten nicht erfüllt werden, z.B. in den Fällen nach Artikel 83 dieses Gesetzes.
+30
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+3.2
+
+Erwerbsausfallversicherung bei Krankheit
+
+Art. 94
+Beiträge
+1
+Auf Antrag der kantonalen Kommission für die Beschäftigung und den
+Arbeitsmarkt ermuntert der Staatsrat die Arbeitslosen und die Personen, die
+an kantonalen Massnahmen zur beruflichen Eingliederung teilnehmen, eine
+Erwerbsausfallversicherung bei Krankheit abzuschliessen, indem er Beiträge an die Versicherungsprämien leistet.
+2
+Das Verfahren, die Höhe der Beiträge und der Kreis der Leistungsempfän gerinnen und -empfänger werden im Reglement festgelegt.
+3.3
+
+Service Check
+
+Art. 95
+Definition
+1
+Service Check ist ein System, das den Arbeitgeberinnen und Arbeitgebern,
+die gelegentlich oder regelmässig Personen zur Ausführung persönlicher
+Dienstleistungen beschäftigen, die administrativen Schritte zur Anmeldung
+bei den Sozialversicherungen und zur Erhebung der Quellensteuer erleich tert.
+2
+Als persönliche Dienstleistung gilt insbesondere eine Teilzeitbeschäftigung
+oder eine befristete Tätigkeit, die auf einem schriftlichen oder mündlichen
+Vertrag beruht und deren Lohn der Arbeitskraft direkt ausgezahlt wird.
+3
+Der Staatsrat kann bei Bedarf auf Antrag der kantonalen Kommission für
+die Beschäftigung und die Beschäftigung das System Service Check auf
+andere Tätigkeiten ausdehnen.
+Art. 96
+Befugnisse des Amts
+1
+Das Amt führt ein System Service Check ein und stellt dessen Verwaltung
+und Kontrolle sicher. Zu diesem Zweck:
+a) arbeitet es mit den Behörden, die für den Vollzug der Gesetzgebung
+über die Sozialversicherungen zuständig sind, und mit den Privatversicherungen zusammen;
+b) stellt es eine Struktur auf, die dafür zuständig ist, die Sozialabgaben
+und die Quellensteuern aus Arbeitsverhältnissen im Bereich der persönlichen Dienstleistungen mit Schecks einzukassieren;
+c) stellt es sicher, dass die Struktur nach Buchstabe b die einkassierten
+Sozialabgaben und Quellensteuern bei den betreffenden Behörden und
+Versicherungen einzahlt;
+
+31
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+d)
+
+begünstigt es für die Ausstellung der Schecks die vereinfachte Anmeldung von persönlichen Dienstleistungen insbesondere auf elektronischem Weg.
+2
+Das Amt kann das Einkassieren und das Einzahlen einer privaten, nicht gewinnorientierten Institution übertragen.
+3
+Es kann für Dienstleistungen im Zusammenhang mit Service Check Verwaltungsgebühren erheben.
+4
+Das Amt sorgt dafür, dass das System Service Check in der Öffentlichkeit
+und bei den interessierten Kreisen bekannt wird.
+Art. 97
+Buchführungsbericht
+1
+Das Amt unterbreitet der Direktion jeweils auf Ende des Kalenderjahres
+einen Buchführungsbericht über seine Tätigkeit im Zusammenhang mit Service Check.
+4
+4.1
+
+Verschiedene Bestimmungen
+Interinstitutionelle Zusammenarbeit
+
+Art. 98
+Im Allgemeinen
+1
+Das Amt arbeitet namentlich mit den Ämtern zusammen, die für
+Wirtschaftsförderung, Berufsbildung, Vollzug des Ausländerrechts, Statistik,
+und Soziales zuständig sind.
+Art. 99
+Im Bereich der Arbeitslosenversicherung
+1
+Das Amt für den Arbeitsmarkt, die Kantonale Invalidenversicherungsstelle
+sowie das Kantonale Sozialamt oder die regionalen Sozialdienste sind Part ner der interinstitutionellen Zusammenarbeit gemäss Bundesgesetzgebung.
+2
+Die Partner arbeiten zur Erreichung des Eingliederungsziels eng zusammen. Die Zusammenarbeit bezieht sich insbesondere auf den Bereich der
+Abklärung, der Qualifizierung, der Vermittlung und der Eingliederung der
+betroffenen Personen.
+3
+Die Partner schaffen die für die Ausführung ihrer Aufgaben nötige gesicherte Informatikanwendung an. Die Anwendung dient der Sammlung und
+dem Austausch der von den Partnern erfassten Daten sowie der Aufbewah rung und Bearbeitung. Sie enthält keine öffentlich zugänglichen Daten.
+4
+Die Partner tauschen die notwendigen Informationen aus; sie beachten dabei die Gesetzesbestimmungen über den Datenschutz.
+
+32
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 100 Leistungsempfängerinnen und -empfänger
+1
+Die Stellensuchenden und Arbeitslosen, die von den regionalen Arbeitsvermittlungszentren betreut werden, die Versicherten im Sinne des Bundesgesetzes über die Invalidenversicherung (IVG) und die Personen, die Sozial hilfe im Sinne des kantonalen Sozialhilfegesetzes (SHG) erhalten, können
+in den Genuss der interinstitutionellen Zusammenarbeit kommen, wenn sie
+der Teilnahme schriftlich zustimmen.
+4.2
+
+Mittel und Finanzierung
+
+Art. 101 Elektronisches Informationssystem
+1
+Das Amt und die regionalen Zentren sind im Kanton für die elektronische
+Erfassung und Nachführung der Daten des Informationssystems des Bundes
+(AVAM) zuständig.
+2
+Das Amt verfügt über ein Informationssystem, mit dem die eigenen Aktivi täten sowie die Aktivitäten des Arbeitsinspektorats, der Arbeitsmarktüberwachung und des Organs zur Beobachtung des Arbeitsmarkts verwaltet werden können.
+3
+Die Daten dieses Systems sind den durch dieses Gesetz eingesetzten Behörden zugänglich.
+Art. 102
+
+Entsendung von Arbeitnehmerinnen und Arbeitnehmern und
+Bekämpfung der Schwarzarbeit
+1
+Die Finanzierung richtet sich nach der Bundesgesetzgebung.
+2
+Wird die Kontrolltätigkeit delegiert, so wird die Entschädigung für jede
+durchgeführte Kontrolle ausgerichtet. Die Höhe der Entschädigung wird im
+Leistungsauftrag festgelegt.
+Art. 103
+
+Kantonaler Beschäftigungsfonds – Organisation und Verwendung
+1
+Der Kanton Freiburg verfügt über einen kantonalen Beschäftigungsfonds.
+Das Kapital, die Erträge und die Zinsen dieses Fonds werden verwendet für:
+a) die Finanzierung der kantonalen Massnahmen im Rahmen der für das
+laufende Jahr festgelegten Kontingente;
+b) die Finanzierung der Beiträge an die Prämien von Erwerbsausfallversicherungen bei Krankheit für Arbeitslose und Personen, die an kantonalen Massnahmen zur beruflichen Eingliederung teilnehmen, sowie
+zur Rückerstattung der damit verbundenen Verwaltungskosten;
+
+33
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+c)
+
+die Finanzierung des kantonalen Beitrags an den Ausgleichsfonds der
+Arbeitslosenversicherung;
+d) die Finanzierung oder Mitfinanzierung von Forschungsprojekten über
+den Arbeitsmarkt;
+e) die Finanzierung der Investitions- und Verwaltungskosten des Amts
+und der Öffentlichen Kasse unter Vorbehalt der Bundesbeiträge;
+f)
+die Finanzierung der Mediationsstelle für Streitigkeiten im Zusammenhang mit dem AVIG;
+g) die Finanzierung der Einrichtungen für Stellensuchende, die andere
+Sozialleistungen des Kantons oder der Gemeinden beziehen oder bezogen haben, und für Jugendliche mit Schwierigkeiten bei der beruflichen Eingliederung, soweit diese Einrichtungen nicht durch die
+Arbeitslosenversicherung finanziert werden.
+2
+Der Beschäftigungsfonds wird gespeist durch:
+a) einen in den Voranschlag des Staats aufgenommene Beitrag, der mindestens gleich hoch ist wie der Beitrag der Gemeinden nach Buchstabe c;
+b) die Kapitalzinsen;
+c) einen Beitrag der Gemeinden von 15 Franken pro Einwohner;
+d) Geschenke, Vermächtnisse und andere Beiträge.
+3
+Der Staatsrat kann, je nach den Bedürfnissen des Fonds, den Beitrag der
+Gemeinden senken. Er kann den Beitrag auf höchstens 20 Franken pro
+Einwohner erhöhen, nachdem die Gemeinden informiert wurden. In diesem
+Fall wird der Beitrag des Kantons (Abs. 2 Bst. a) auf dieselbe Weise verän dert.
+Art. 104 Kantonaler Beschäftigungsfonds – Verwaltung
+1
+Das Amt ist für die laufende Verwaltung des Beschäftigungsfonds zuständig.
+2
+Es berichtet dem Staatsrat und den Gemeinden jährlich über die Buchführung des Beschäftigungsfonds, insbesondere über den Stand der Reserven
+und die Ausgaben.
+
+34
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+4.3
+
+Rechtsmittel
+
+Art. 105 Grundsatz
+1
+Die Verfügungen, die in Anwendung dieses Gesetzes getroffen werden,
+sind unter dem Vorbehalt der folgenden Bestimmungen nach dem Gesetz
+über die Verwaltungsrechtspflege mit Beschwerde anfechtbar.
+2
+Die Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des
+Sozialversicherungsrechts (ATSG) sind ebenfalls vorbehalten.
+Art. 106 Im Bereich der Arbeitslosenversicherung
+1
+Die Bestimmungen des ATSG sind im Bereich der Arbeitslosenversicherung anwendbar.
+2
+Die Artikel 100–102 AVIG bleiben vorbehalten.
+Art. 107
+
+Im Bereich der kantonalen Massnahmen zur beruflichen Eingliederung
+1
+Verfügungen der regionalen Zentren über kantonale Massnahmen zur
+beruflichen Eingliederung können mit Einsprache an das Amt angefochten
+werden.
+2
+Ausserdem gelten die Bestimmungen des ATSG sinngemäss.
+Art. 108 Verfügungen des Arbeitsinspektorats
+1
+Die Verfügungen des Arbeitsinspektorats können innert dreissig Tagen mit
+Einsprache an das Amt angefochten werden.
+2
+Die Entscheide über Einsprachen nach Absatz 1 können innert dreissig Tagen mit Beschwerde an das Kantonsgericht angefochten werden.
+4.4
+
+Pflichten
+
+Art. 109 Auskunftspflicht
+1
+Die Verwaltungsbehörden des Kantons geben den Vollzugsbehörden die
+verlangten Auskünfte und Dokumente kostenlos ab.
+2
+Wer die Dienste dieser Behörden in Anspruch nimmt, ist ebenfalls auskunftspflichtig.
+3
+Die Bestimmungen des ATSG und des AVIG bleiben vorbehalten.
+
+35
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 110 Schweigepflicht
+1
+Die Personen, die am Vollzug dieses Gesetzes beteiligt sind, müssen Drit ten gegenüber Stillschweigen bewahren über die Informationen, von denen
+sie in Ausübung ihrer Funktion Kenntnis erhalten.
+2
+Die Bestimmungen des ATSG und des AVIG bleiben vorbehalten.
+Art. 111 Datenschutzpflicht
+1
+Die Bekanntgabe von Daten untersteht den Grundsätzen des Datenschutzes
+gemäss der einschlägigen Gesetzgebung.
+4.5
+
+Strafbestimmungen
+
+Art. 112 Im Allgemeinen
+1
+Mit einer Busse von bis zu 10'000 Franken wird bestraft,
+a) wer durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht Leistungen erwirkt;
+b) wer die Auskunftspflicht verletzt, indem er wissentlich irrführende Angaben macht oder die Auskunft verweigert;
+c) wer die Schweigepflicht verletzt;
+d) wer als Vollzugsorgan seine Pflichten verletzt, um dadurch sich selbst
+oder einem anderen einen unrechtmässigen Vorteil zu verschaffen.
+2
+Vorbehalten bleiben mit einer höheren Strafe bedrohte Verbrechen oder
+Vergehen nach dem Schweizerischen Strafgesetzbuch oder nach der
+Spezialgesetzgebung des Bundes.
+3
+Die Strafbehörden stellen dem Amt eine Kopie der entsprechenden Urteile
+zu.
+4
+Vorbehalten bleiben die Verfolgung und die Beurteilung der bundesrecht lich geregelten Zuwiderhandlungen, die sich nach dem Justizgesetz richten.
+Art. 113 Für Widerhandlungen gegen das AVG
+1
+Das Amt verhängt die Bussen nach dem Bundesgesetz.
+2
+Im Übrigen ist das Justizgesetz anwendbar.
+Art. 114 Für Widerhandlungen gegen das ArG
+1
+Die Polizeirichterin oder der Polizeirichter beurteilt Widerhandlungen gegen das ArG, die einschlägigen Bundesverordnungen und dieses Gesetz.
+2
+Gerichtsstand und Strafverfolgung richten sich nach dem Justizgesetz.
+
+36
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+4.6
+
+Gebühren und Kosten
+
+Art. 115
+1
+Für Verfügungen kann die zuständige Behörde der betroffenen Person die
+Verfahrenskosten auferlegen.
+2
+Die Gebühren und Kosten werden im Reglement festgelegt.
+3
+Vorbehalten bleiben die Bestimmungen des Bundes und des Kantons, namentlich diejenigen über die Unentgeltlichkeit der Verfahren.
+5
+
+Schlussbestimmungen
+
+Art. 116 Anspruch auf kantonale Massnahmen
+1
+Für die Bestimmung des Anspruchs auf kantonale Massnahmen sind
+massgebend:
+a) die bei Inkrafttreten des Gesetzes laufenden Rahmenfristen;
+b) die vor dem Inkrafttreten des Gesetzes ausgewiesene Dauer des Wohnsitzes und der Stellensuche.
+2
+Es werden keine Leistungen rückwirkend ausgezahlt.
+Art. 117 Aufhebung bisherigen Rechts
+1
+Aufgehoben werden:
+a) das Ausführungsgesetz vom 8. Februar 1966 zum Bundesgesetz vom
+13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (SGF
+864.1.1);
+b) das Gesetz vom 13. November 1996 über die Beschäftigung und die
+Arbeitslosenhilfe (BAHG)(SGF 866.1.1);
+c) das Gesetz vom 24. November 1859 betreffend die Heiligung der
+Sonn- und Feiertage (SGF 865.1);
+d) das Nachtragsgesetz vom 15. November 1868 betreffend die Heiligung der Sonn- und Feiertage (SGF 865.10).
+Art. 118 Änderung bisherigen Rechts
+1
+Das Sozialhilfegesetz vom 14. November 1991 (SGF 831.0.1) wird wie
+folgt geändert:
+...
+
+37
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+
+Art. 119 Inkrafttreten und Referendum
+1
+Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 8)
+2
+Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
+dem Finanzreferendum.
+
+8)
+
+Datum des Inkrafttretens: 1. Januar 2011 (StRB: 30.11.2010).
+
+38
+
+866.1.1
+
+Beschäftigung und Arbeitsmarkt – G
+Änderungstabelle – Nach Beschlussdatum
+Beschluss
+06.10.2010
+
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2011
+2010_105
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+
+Änderungstyp
+Grunderlass
+
+Beschluss
+06.10.2010
+
+39
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2011
+2010_105
