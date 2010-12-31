@@ -3,175 +3,195 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/108333/de"
+version: "2011-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/34/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
-format: "pdf"
+format: "lexwork"
 ---
 
 153.2
 
-Verordnung
-über die Ämterzuteilung
-vom 9. Dezember 19981)
+Verordnung<br>über die Ämterzuteilung
+
+Vom 9. Dezember 1998 (Stand 1. Januar 2011)
+
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19982),
+
+gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998[^1],
+
 beschliesst:
-§1
-Zweck
-Die Verordnung bezweckt die Zuweisung der Ämter zu den einzelnen
-Direktionen.
-§2
-Direktion des Innern
-Die Direktion des Innern gliedert sich in folgende Ämter:
-1. Direktionssekretariat
-2. … 3)
-3. Grundbuch- und Vermessungsamt4)
-4. … 5)
-5. Sozialamt
-6. Amt für Denkmalpflege und Archäologie
-7. Kantonsforstamt
-8. Amt für Fischerei und Jagd
+
+###### § 1 Zweck
+
+<sup>1</sup> Die Verordnung bezweckt die Zuweisung der Ämter zu den einzelnen Direktionen.
+
+###### § 2 Direktion des Innern
+
+<sup>1</sup> Die Direktion des Innern gliedert sich in folgende Ämter:
+
+- 1. Direktionssekretariat
+- 2. \* …
+- 3. \* Grundbuch- und Vermessungsamt
+- 4. \* …
+- 5. Sozialamt
+- 6. Amt für Denkmalpflege und Archäologie
+- 7. Kantonsforstamt
+- 8. Amt für Fischerei und Jagd
+
+###### § 3 \* Direktion für Bildung und Kultur
+
+<sup>1</sup> Die Direktion für Bildung und Kultur gliedert sich in folgende Ämter:
+
+- 1. Direktionssekretariat
+- 2. Amt für gemeindliche Schulen
+- 3. Amt für Mittelschulen
+- 4. Amt für Berufsberatung
+- 5. Amt für Sport
+- 6. Amt für Kultur
+
+###### § 4 Volkswirtschaftsdirektion
+
+<sup>1</sup> Die Volkswirtschaftsdirektion gliedert sich in folgende Ämter:
+
+- 1. Direktionssekretariat
+- 2. Amt für Wirtschaft und Arbeit
+- 3. Landwirtschaftsamt
+- 4. Amt für Berufsbildung
+- 5. \* Gewerblich-industrielles Bildungszentrum
+- 6. \* Kaufmännisches Bildungszentrum
+- 7. Landwirtschaftliches Bildungs- und Beratungszentrum
+- 8. Arbeitslosenkasse
+- 9. Amt für Wohnungswesen
+- 10. Amt für öffentlichen Verkehr
+- 11. Handelsregisteramt
+- 12. Amt für wirtschaftliche Landesversorgung
+- 13. \* Berufsschule für Gesundheits- und Krankenpflege
+- 14. \* Amt für Brückenangebote
+
+<sup>2</sup> Administrativ zugeteilt sind der Volkswirtschaftsdirektion das Konkursamt, die Ausgleichskasse Zug und die IV-Stelle des Kantons Zug.
+
+###### § 5 Baudirektion
+
+<sup>1</sup> Die Baudirektion gliedert sich in folgende Ämter:
+
+- 1. Direktionssekretariat
+- 2. Amt für Raumplanung
+- 3. Tiefbauamt
+- 4. Hochbauamt
+- 5. Amt für Umweltschutz
+
+###### § 6 Sicherheitsdirektion
+
+<sup>1</sup> Die Sicherheitsdirektion gliedert sich in folgende Ämter:
+
+- 1. Direktionssekretariat
+- 2. \* Polizei
+- 3. \* Amt für Migration
+- 4. \* Vollzugs- und Bewährungsdienst
+- 5. \* Strafanstalt
+- 6. Amt für Feuerschutz
+- 7. Strassenverkehrsamt
+- 8. \* Amt für Zivilschutz und Militär
+- 9. \* …
+
+<sup>2</sup> Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
+
+<sup>3</sup> … \*
+
+###### § 7 Gesundheitsdirektion
+
+<sup>1</sup> Die Gesundheitsdirektion gliedert sich in folgende Ämter:
+
+- 1. Direktionssekretariat
+- 2. Medizinalamt
+- 3. \* Ambulante Psychiatrische Dienste
+- 4. Gesundheitsamt
+- 5. \* …
+- 6. \* Amt für Verbraucherschutz
+- 7. Rettungsdienst
+- 8. \* …
+
+<sup>2</sup> … \*
+
+###### § 8 Finanzdirektion
+
+<sup>1</sup> Die Finanzdirektion gliedert sich in folgende Ämter:
+
+- 1. Direktionssekretariat
+- 2. Finanzverwaltung
+- 3. Steuerverwaltung
+- 4. Personalamt
+- 5. \* Amt für Informatik und Organisation (AIO).
+
+<sup>2</sup> Administrativ zugeteilt ist der Finanzdirektion die Finanzkontrolle. \*
+
+###### § 9 Staatskanzlei
+
+<sup>1</sup> Die Staatskanzlei umfasst:
+
+- 1. Kanzlei
+- 2. Staatsarchiv
+
+###### § 10 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt gleichzeitig mit dem Organisationsgesetz am 1. Januar 1999 in Kraft.
+
 GS 26, 251
-BGS 153.1
-3)
-Aufgehoben durch Änderung V betr. Aufsicht über die Stiftungen vom 14. Nov. 2005 (GS 28, 519).
-4)
-Fassung gemäss Änderung vom 29. Aug. 2006 (GS 28, 771); in Kraft am 1. Jan. 2007.
-5)
-Aufgehoben durch die Zusammenlegung von Grundbuch- und Vermessungsamt (GS 28, 771).
-1)
-2)
 
-1
-2. A. – 1. 8. 2009 – 8
+# Änderungstabelle - Nach Beschluss
 
-153.2
-§ 31)
-Direktion für Bildung und Kultur
-Die Direktion für Bildung und Kultur gliedert sich in folgende Ämter:
-1. Direktionssekretariat
-2. Amt für gemeindliche Schulen
-3. Amt für Mittelschulen
-4. Amt für Berufsberatung
-5. Amt für Sport
-6. Amt für Kultur
-§4
-Volkswirtschaftsdirektion
-1
-Die Volkswirtschaftsdirektion gliedert sich in folgende Ämter:
-1. Direktionssekretariat
-2. Amt für Wirtschaft und Arbeit
-3. Landwirtschaftsamt
-4. Amt für Berufsbildung
-5. Gewerblich-industrielles Bildungszentrum2)
-6. Kaufmännisches Bildungszentrum2)
-7. Landwirtschaftliches Bildungs- und Beratungszentrum
-8. Arbeitslosenkasse
-9. Amt für Wohnungswesen
-10. Amt für öffentlichen Verkehr
-11. Handelsregisteramt
-12. Amt für wirtschaftliche Landesversorgung
-13. Berufsschule für Gesundheits- und Krankenpflege3)
-14. Amt für Brückenangebote4)
-2
-Administrativ zugeteilt sind der Volkswirtschaftsdirektion das Konkursamt, die Ausgleichskasse Zug und die IV-Stelle des Kantons Zug.
-§5
-Baudirektion
-Die Baudirektion gliedert sich in folgende Ämter:
-1. Direktionssekretariat
-2. Amt für Raumplanung
-3. Tiefbauamt
-4. Hochbauamt
-5. Amt für Umweltschutz
-Fassung gemäss Änderung vom 10. Juli 2007 (GS 29, 279); in Kraft am 1. Aug. 2007.
-Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
-3)
-Fassung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am 1. Jan. 2004.
-4)
-Fassung gemäss Änderung vom 26. Aug. 2008 (GS 29, 899); in Kraft am 1. Aug. 2009.
-1)
-2)
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 09.12.1998 | 01.01.1999 | Erlass | Erstfassung | GS 26, 251 |
+| 17.12.2002 | 01.01.2003 | § 4 Abs. 1, 5. | geändert | GS 27, 611 |
+| 17.12.2002 | 01.01.2003 | § 4 Abs. 1, 6. | geändert | GS 27, 611 |
+| 17.12.2002 | 01.01.2003 | § 6 Abs. 1, 5. | geändert | GS 27, 611 |
+| 06.04.2004 | 01.05.2004 | § 8 Abs. 1, 5. | geändert | GS 28, 73 |
+| 08.06.2004 | 01.01.2004 | § 4 Abs. 1, 13. | geändert | GS 28, 107 |
+| 08.06.2004 | 01.01.2004 | § 7 Abs. 1, 3. | geändert | GS 28, 107 |
+| 08.06.2004 | 01.01.2004 | § 7 Abs. 1, 5. | aufgehoben | GS 28, 107 |
+| 08.06.2004 | 01.01.2004 | § 7 Abs. 2 | aufgehoben | GS 28, 107 |
+| 14.11.2005 | 01.01.2006 | § 2 Abs. 1, 2. | aufgehoben | GS 28, 519 |
+| 29.08.2006 | 01.01.2007 | § 2 Abs. 1, 3. | geändert | GS 28, 771 |
+| 29.08.2006 | 01.01.2007 | § 2 Abs. 1, 4. | aufgehoben | GS 28, 771 |
+| 26.09.2006 | 01.01.2007 | § 6 Abs. 1, 8. | geändert | GS 28, 793 |
+| 26.09.2006 | 01.01.2007 | § 6 Abs. 1, 9. | aufgehoben | GS 28, 793 |
+| 26.09.2006 | 01.01.2007 | § 6 Abs. 3 | aufgehoben | GS 28, 793 |
+| 10.07.2007 | 01.08.2007 | § 3 | totalrevidiert | GS 29, 279 |
+| 11.12.2007 | 01.01.2008 | § 6 Abs. 1, 2. | geändert | GS 29, 557 |
+| 11.12.2007 | 01.01.2008 | § 6 Abs. 1, 3. | geändert | GS 29, 557 |
+| 24.06.2008 | 01.01.2008 | § 8 Abs. 2 | geändert | GS 29, 799 |
+| 26.08.2008 | 01.08.2009 | § 4 Abs. 1, 14. | geändert | GS 29, 899 |
+| 11.11.2008 | 01.01.2009 | § 7 Abs. 1, 6. | geändert | GS 29, 961 |
+| 11.11.2008 | 01.01.2009 | § 7 Abs. 1, 8. | aufgehoben | GS 29, 961 |
+| 07.12.2010 | 01.01.2011 | § 6 Abs. 1, 4. | geändert | GS 30, 795 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-153.2
-§6
-Sicherheitsdirektion
-1
-Die Sicherheitsdirektion gliedert sich in folgende Ämter:
-1. Direktionssekretariat
-2. Polizei1)
-3. Amt für Migration1)
-4. Amt für Straf- und Massnahmenvollzug
-5. Strafanstalt2)
-6. Amt für Feuerschutz
-7. Strassenverkehrsamt
-8. Amt für Zivilschutz und Militär3)
-9. … 4)
-2
-Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
-3
-… 4)
-§7
-Gesundheitsdirektion
-1
-Die Gesundheitsdirektion gliedert sich in folgende Ämter:
-1. Direktionssekretariat
-2. Medizinalamt
-3. Ambulante Psychiatrische Dienste5)
-4. Gesundheitsamt
-5. … 5)
-6. Amt für Verbraucherschutz6)
-7. Rettungsdienst
-8. … 7)
-2
-… 5)
-§8
-Finanzdirektion
-1
-Die Finanzdirektion gliedert sich in folgende Ämter:
-1. Direktionssekretariat
-2. Finanzverwaltung
-3. Steuerverwaltung
-Fassung gemäss Änderung vom 11. Dez. 2007 (GS 29, 557); in Kraft am 1. Jan. 2008.
-Fassung gemäss Änderung vom 17. Dez. 2002 (GS 27, 611); in Kraft am 1. Jan. 2003.
-Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 793); in Kraft am 1. Jan. 2007.
-4)
-Aufgehoben durch Änderung vom 26. Sept. 2006.
-5)
-Fassung resp. Aufhebung gemäss Änderung vom 8. Juni 2004 (GS 28, 107); in Kraft rückwirkend am
-1. Jan. 2004.
-6)
-Fassung gemäss Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
-7)
-Aufgehoben durch Änderung vom 11. Nov. 2008 (GS 29, 961); in Kraft am 1. Jan. 2009.
-1)
-2)
-3)
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.12.1998 | 01.01.1999 | Erstfassung | GS 26, 251 |
+| § 2 Abs. 1, 2. | 14.11.2005 | 01.01.2006 | aufgehoben | GS 28, 519 |
+| § 2 Abs. 1, 3. | 29.08.2006 | 01.01.2007 | geändert | GS 28, 771 |
+| § 2 Abs. 1, 4. | 29.08.2006 | 01.01.2007 | aufgehoben | GS 28, 771 |
+| § 3 | 10.07.2007 | 01.08.2007 | totalrevidiert | GS 29, 279 |
+| § 4 Abs. 1, 5. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
+| § 4 Abs. 1, 6. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
+| § 4 Abs. 1, 13. | 08.06.2004 | 01.01.2004 | geändert | GS 28, 107 |
+| § 4 Abs. 1, 14. | 26.08.2008 | 01.08.2009 | geändert | GS 29, 899 |
+| § 6 Abs. 1, 2. | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 6 Abs. 1, 3. | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 6 Abs. 1, 4. | 07.12.2010 | 01.01.2011 | geändert | GS 30, 795 |
+| § 6 Abs. 1, 5. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
+| § 6 Abs. 1, 8. | 26.09.2006 | 01.01.2007 | geändert | GS 28, 793 |
+| § 6 Abs. 1, 9. | 26.09.2006 | 01.01.2007 | aufgehoben | GS 28, 793 |
+| § 6 Abs. 3 | 26.09.2006 | 01.01.2007 | aufgehoben | GS 28, 793 |
+| § 7 Abs. 1, 3. | 08.06.2004 | 01.01.2004 | geändert | GS 28, 107 |
+| § 7 Abs. 1, 5. | 08.06.2004 | 01.01.2004 | aufgehoben | GS 28, 107 |
+| § 7 Abs. 1, 6. | 11.11.2008 | 01.01.2009 | geändert | GS 29, 961 |
+| § 7 Abs. 1, 8. | 11.11.2008 | 01.01.2009 | aufgehoben | GS 29, 961 |
+| § 7 Abs. 2 | 08.06.2004 | 01.01.2004 | aufgehoben | GS 28, 107 |
+| § 8 Abs. 1, 5. | 06.04.2004 | 01.05.2004 | geändert | GS 28, 73 |
+| § 8 Abs. 2 | 24.06.2008 | 01.01.2008 | geändert | GS 29, 799 |
 
-3
-2. A. – 1. 8. 2009 – 8
-
-153.2
-4. Personalamt
-5. Amt für Informatik und Organisation (AIO)1).
-2
-Administrativ zugeteilt ist der Finanzdirektion die Finanzkontrolle2).
-§9
-Staatskanzlei
-Die Staatskanzlei umfasst:
-1. Kanzlei
-2. Staatsarchiv
-§ 10
-Inkrafttreten
-Diese Verordnung tritt gleichzeitig mit dem Organisationsgesetz am
-1. Januar 1999 in Kraft.
-
-1)
-2)
-
-4
-
-Fassung gemäss Änderung vom 6. April 2004 (GS 28, 73); in Kraft am 1. Mai 2004.
-Fassung gemäss Änderung vom 24. Juni 2008 (GS 29, 799); in Kraft am 1. Jan. 2008.
+[^1]: BGS 153.1
