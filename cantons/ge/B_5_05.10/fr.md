@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.10"
 title: "Règlement relatif à la protection de la personnalité à l'Etat de Genève"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/179409/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/179411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31811"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 18 juin 2008
 (Entrée en vigueur : 1 er janvier 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
@@ -28,8 +28,10 @@ Art. 1 Principe
 2 Il prend les mesures nécessaires à la prévention, à la constatation, à la cessation et à la sanction de toute atteinte à la personnalité d'un collaborateur, en particulier en cas de
 harcèlement sexuel ou psychologique.
 Art. 2 Champ d'application
-Est soumis au présent règlement le personnel engagé au sein d'un des départements de l'administration publique cantonale genevoise, de la chancellerie d'Etat, du service du Grand
-Conseil et du pouvoir judiciaire.
+1 Est soumis au présent règlement le personnel engagé au sein d'un des départements de l'administration publique cantonale genevoise, de la chancellerie d'Etat, du secrétariat
+général du Grand Conseil et du pouvoir judiciaire.
+2 Avec l'accord préalable du Conseil d'Etat et moyennant une rétribution forfaitaire, le présent règlement peut aussi s'appliquer à toute institution de droit public qui en ferait la
+demande.(2)
 Art. 3 Définition des formes de harcèlement
 1 Est constitutif d'un harcèlement psychologique tout enchaînement de propos ou d'agissements hostiles, répétés fréquemment pendant une période assez longue, par lesquels une ou
 plusieurs personnes tendent à déstabiliser, isoler, à marginaliser, voire à exclure une ou plusieurs personnes de leur lieu de travail.
@@ -91,9 +93,9 @@ e) de s'adresser au service de santé du personnel ou à un autre organisme.
 5 Le groupe de confiance peut proposer à l'autorité d'engagement :
 a) une intervention au sein du service considéré, laquelle pourrait déboucher sur des mesures collectives et/ou des recommandations de type organisationnel;
 b) l'ouverture d'une enquête administrative, notamment dans les cas prévus à l'article 27, alinéa 2, de la loi générale relative au personnel de l’administration cantonale, du
+
 pouvoir judiciaire et des établissements publics médicaux (1), du 4 décembre 1997.
 6 Le groupe de confiance peut refuser d'entrer en matière en présence d'une requête manifestement infondée, téméraire ou choquante.
-
 Art. 12 Médiation
 1 La médiation est un processus par lequel les intéressés, par l'organisation d'échanges confidentiels, tentent de trouver des solutions avec la collaboration de membres du groupe de
 confiance, en vue de poursuivre la relation de travail dans un esprit de respect durable et mutuel.
@@ -112,7 +114,7 @@ atteinte à la personnalité.
 2 Elle peut être présentée en tout temps, mais au plus tard, sous peine de péremption, 60 jours après réception de l'appréciation écrite mettant fin à la démarche informelle.
 Art. 16 Classement et dénonciation manifestement abusives
 1 Le groupe de confiance a la faculté de refuser que soit menée une investigation. Dans ce cas, il classe la plainte et en informe par écrit le requérant et l'autorité d'engagement.
-2 Sur demande du requérant, l'autorité d'engagement confirme cet avis par voie de décision sujette à recours auprès du Tribunal administratif.
+2 Sur demande du requérant, l'autorité d'engagement confirme cet avis par voie de décision sujette à recours auprès de la chambre administrative de la Cour de justice (3).
 3 L'autorité d'engagement conserve en tout temps la faculté d'ouvrir une procédure disciplinaire à l'encontre de celui qui aura dénoncé une personne sur la base de faits qu'il savait
 manifestement infondés, par pure mauvaise foi ou dans l'intention de nuire.
 Art. 17 Convocation
@@ -120,7 +122,7 @@ Art. 17 Convocation
 de l'investigation.
 2 Les parties peuvent se faire accompagner.
 Art. 18 Défaut d'une partie ou d'un témoin
-1 Si la personne plaignante ne se présente pas, elle est réputée renoncer à sa plainte, sauf empêchement majeur signifié et motivé au plus tard dix jours après la date prévue de
+1 Si la personne plaignante ne se présente pas, elle est réputée renoncer à sa plainte, sauf empêchement majeur signifié et motivé au plus tard 10 jours après la date prévue de
 l'audition.
 2 La personne mise en cause et les témoins ont l'obligation de répondre à leur convocation.
 3 Si la personne mise en cause ou un témoin ne se présentent pas, le groupe de confiance le signale immédiatement à l'autorité d'engagement qui prend, le cas échéant, les mesures
@@ -132,25 +134,26 @@ Art. 19 Instruction
 4 En principe, la phase d'instruction doit se dérouler dans un délai n'excédant pas 30 jours.
 Art. 20 Fin de l'instruction
 1 Lorsqu'il considère l'instruction de la plainte terminée, le groupe de confiance en informe les parties et l'autorité d'engagement concernée par avis écrit.
-2 Les parties et l'autorité d'engagement disposent d'un délai de dix jours, dès réception de l'avis, pour consulter le dossier et requérir toutes autres mesures d'instruction
+2 Les parties et l'autorité d'engagement disposent d'un délai de 10 jours, dès réception de l'avis, pour consulter le dossier et requérir toutes autres mesures d'instruction
 complémentaires qu'elles jugent utiles.
-3 Dans les dix jours qui suivent la réception des demandes d'instruction complémentaire, le groupe de confiance décide de donner suite ou non aux mesures d'instruction
+3 Dans les 10 jours qui suivent la réception des demandes d'instruction complémentaire, le groupe de confiance décide de donner suite ou non aux mesures d'instruction
 complémentaires requises. Sa décision est définitive.
 Art. 21 Rapport
 1 Suite aux éventuelles mesures d'instruction complémentaires, le groupe de confiance établit le rapport contenant l'exposé des faits, donne son appréciation sur l'existence ou non
 d'une atteinte à la personnalité et indique l'identité de l’auteur identifié.
-2 Il transmet le rapport aux parties, ainsi qu'à l'autorité d'engagement, qui disposent d'un délai de dix jours pour se déterminer.
-3 Dans les trente jours qui suivent la réception des déterminations, le groupe de confiance notifie son rapport définitif aux parties et à l'autorité d'engagement.
+2 Il transmet le rapport aux parties, ainsi qu'à l'autorité d'engagement, qui disposent d'un délai de 10 jours pour se déterminer.
+3 Dans les 30 jours qui suivent la réception des déterminations, le groupe de confiance notifie son rapport définitif aux parties et à l'autorité d'engagement.
 
 Chapitre VI Décision de l'autorité d'engagement
 Art. 22 Décision de l'autorité d'engagement
-1 Dès réception du rapport définitif, l'autorité d'engagement dispose d'un délai de quinze jours pour notifier aux parties une décision motivée, par laquelle elle constate la violation ou la
-non-violation des devoirs de service.
-2 Sa décision peut être contestée auprès du Tribunal administratif.
+1 Dès réception du rapport définitif, l'autorité d'engagement dispose d'un délai de 15 jours pour notifier aux parties une décision motivée, par laquelle elle constate la violation ou la nonviolation des devoirs de service.
+2 Sa décision peut être contestée auprès de la chambre administrative de la Cour de justice (3).
 3 Vis-à-vis de l’auteur d'un harcèlement ou d'une atteinte à la personnalité, l'autorité d'engagement peut prendre – ou proposer à l'autorité compétente – toute mesure disciplinaire utile.
 4 Le fait qu'une ou des sanctions ont été prises à la suite des faits dénoncés est porté à la connaissance de la personne plaignante.
-5 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, de même que les procédures judiciaires engagées par la personne plaignante à l'égard de la personne mise
-en cause sont réservées.
+5 Dès la prise des décisions ou mesures disciplinaires visées aux alinéas 1 et 3, l'autorité d'engagement informe le groupe de confiance de leur existence; à l'expiration du délai de
+recours de 30 jours, elle lui en adresse par ailleurs une copie intégrale, en mentionnant si ces décisions ou mesures ont fait ou non l'objet d'un recours. (2)
+6 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, de même que les procédures judiciaires engagées par la personne plaignante à l'égard de la personne mise
+en cause sont réservées. (2)
 
 Chapitre VII Dispositions finales et transitoires
 Art. 23 Entrée en vigueur
@@ -178,8 +181,14 @@ Entrée en vigueur
 01.01.2009
 
 31.08.2010
+24.11.2010
+01.01.2011
 
 31.08.2010
+02.12.2010
+01.01.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (11/5b)
+2. n. : 2/2, ( d. : 22/5 >> 22/6) 22/5
+3. n.t. : rectification selon 7C/1, B 2 05 (16/2, 22/2)
