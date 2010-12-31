@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.500"
 title: "Gesetz über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/309/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.500/versions/1329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1249"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbedürf
 
 (Betreuungsgesetz)
 
-Vom 02.05.2006 (Stand 01.01.2009)
+Vom 02.05.2006 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -216,7 +216,7 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>2</sup> Diese Bestimmungen finden auch Anwendung für die vom zuständigen Departement bewilligten Leistungen ausserkantonaler Einrichtungen. Der Regierungsrat regelt die Bewilligungsvoraussetzungen und das Verfahren.
 
-<sup>3</sup> Von diesen Bestimmungen ausgenommen sind die Vollzugskosten von Massnahmen und Strafen nach Bundesgesetz über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003[^3] und Schweizerischem Strafgesetzbuch vom 21. Dezember 1937[^4], deren Deckung sich nach den Bestimmungen dieser Erlasse und des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) vom 11. November 1958[^5] richtet.
+<sup>3</sup> Von diesen Bestimmungen ausgenommen sind die Vollzugskosten von Massnahmen und Strafen nach Bundesgesetz über das Jugendstrafrecht (Jugendstrafgesetz, JStG) vom 20. Juni 2003[^3] und Schweizerischem Strafgesetzbuch vom 21. Dezember 1937[^4], deren Deckung sich nach den Bestimmungen dieser Erlasse und des Strafprozessrechts richtet. \*
 
 ###### § 24 Kostentragung von Kanton und Gemeinden
 
@@ -276,7 +276,7 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>1</sup> Die Menschen in familiären oder sozialen Notlagen leisten Beiträge für den Aufenthalt in stationären Einrichtungen gemäss § 2 Abs. 1 lit. e.
 
-<sup>2</sup> Der Beitrag pro Aufenthaltstag entspricht der Tagestaxe gemäss § 2 Abs. 1 lit. a Ziff. 2 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007[^6]. Die Beiträge für die Kinder der Erwachsenen richten sich nach § 27 Abs. 2. \*
+<sup>2</sup> Der Beitrag pro Aufenthaltstag entspricht der Tagestaxe gemäss § 2 Abs. 1 lit. a Ziff. 2 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau (Ergänzungsleistungsgesetz Aargau, ELG-AG) vom 26. Juni 2007[^5]. Die Beiträge für die Kinder der Erwachsenen richten sich nach § 27 Abs. 2. \*
 
 <sup>3</sup> Die Gemeinden am Unterstützungswohnsitz bevorschussen den Einrichtungen die Beiträge nach Absatz 2 und beziehen diese von den Erwachsenen. Können die Erwachsenen die Beiträge nicht aufbringen, so haben sie bei der zuständigen Sozialbehörde ein Gesuch um materielle Hilfe zu stellen.
 
@@ -322,7 +322,7 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 ###### § 36 \* Verfahren und Rechtsschutz
 
-<sup>1</sup> Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für das Verfahren und für den Rechtsschutz die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^7].
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Vorschriften enthält, gelten für das Verfahren und für den Rechtsschutz die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^6].
 
 # 7. Schluss- und Übergangsbestimmungen
 
@@ -330,21 +330,21 @@ Vorbehalten sind zusätzliche Anerkennungsvoraussetzungen des Bundes.
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) das Gesetz über die Leistungen des Staates für das Volksschulwesen vom 10. November 1919[^8],
-- b) das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime (Erziehungsheimgesetz) vom 6. Oktober 1964[^9],
-- c) das Sozialhilfegesetz vom 2. März 1982[^10].
+- a) das Gesetz über die Leistungen des Staates für das Volksschulwesen vom 10. November 1919[^7],
+- b) das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime (Erziehungsheimgesetz) vom 6. Oktober 1964[^8],
+- c) das Sozialhilfegesetz vom 2. März 1982[^9].
 
 ###### § 38 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^11] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März 1911[^10] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>2</sup> Das Schulgesetz vom 17. März 1981[^12] wird wie folgt geändert:
+<sup>2</sup> Das Schulgesetz vom 17. März 1981[^11] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Gesetz über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^13] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^12] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -378,9 +378,9 @@ Schmid
 
 *Ablauf der Referendumsfrist: 18. September 2006*
 
-*Inkrafttreten: 1. Januar 2007*[^14]
+*Inkrafttreten: 1. Januar 2007*[^13]
 
-*Beitritt zu Bereich B (Einrichtung für erwachsene Menschen mit Behinderungen) der Interkantonalen Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002*[^15]
+*Beitritt zu Bereich B (Einrichtung für erwachsene Menschen mit Behinderungen) der Interkantonalen Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002*[^14]
 
 2006 S. 119
 
@@ -394,6 +394,7 @@ Schmid
 | 26.06.2007 | 01.01.2008 | § 30 Abs. 2 | geändert | 2007 S. 333 |
 | 26.06.2007 | 01.01.2008 | § 40 | aufgehoben | 2007 S. 333 |
 | 04.12.2007 | 01.01.2009 | § 36 | totalrevidiert | 2008 S. 366 |
+| 16.03.2010 | 01.01.2011 | § 23 Abs. 3 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -401,6 +402,7 @@ Schmid
 |---|---|---|---|---|
 | Erlass | 02.05.2006 | 01.01.2007 | Erstfassung | 2006 S. 119 |
 | § 6 Abs. 1, lit. b) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 23 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 29 Abs. 3 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
 | § 30 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
 | § 36 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 366 |
@@ -410,14 +412,13 @@ Schmid
 [^2]: SAR 331.210
 [^3]: SR 311.1
 [^4]: SR 311.0
-[^5]: SAR 251.100
-[^6]: SAR 831.300
-[^7]: SAR 271.200
-[^8]: AGS Bd. 2 S. 200; Bd. 7 S. 254; Bd. 9 S. 569; 1995 S. 142; 2002 S. 385; 2005 S. 565
-[^9]: AGS Bd. 6 S. 177; Bd. 11 S. 547; 1995 S. 143; 2004 S. 158
-[^10]: AGS Bd. 11 S. 13; 1995 S. 146; 2002 S. 273
-[^11]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367; 2002 S. 274, 386; 2003 S. 165; 2005 S. 563 (SAR 210.100)
-[^12]: AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283; 1998 S. 175, 191; 1999 S. 119; 2000 S. 89, 111, 155, 242; 2002 S. 329, 390; 2003 S. 250; 2004 S. 155; 2005 S. 66, 193, 230, 254, 567 (SAR 401.100)
-[^13]: AGS 2002 S. 254, 392; 2003 S. 290; 2004 S. 189 (SAR 851.200)
-[^14]: RRB vom 8. November 2006 (AGS 2006 S. 135)
-[^15]: AGS 2006 S. 119 (SAR 428.030)
+[^5]: SAR 831.300
+[^6]: SAR 271.200
+[^7]: AGS Bd. 2 S. 200; Bd. 7 S. 254; Bd. 9 S. 569; 1995 S. 142; 2002 S. 385; 2005 S. 565
+[^8]: AGS Bd. 6 S. 177; Bd. 11 S. 547; 1995 S. 143; 2004 S. 158
+[^9]: AGS Bd. 11 S. 13; 1995 S. 146; 2002 S. 273
+[^10]: AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497, 596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367; 2002 S. 274, 386; 2003 S. 165; 2005 S. 563 (SAR 210.100)
+[^11]: AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283; 1998 S. 175, 191; 1999 S. 119; 2000 S. 89, 111, 155, 242; 2002 S. 329, 390; 2003 S. 250; 2004 S. 155; 2005 S. 66, 193, 230, 254, 567 (SAR 401.100)
+[^12]: AGS 2002 S. 254, 392; 2003 S. 290; 2004 S. 189 (SAR 851.200)
+[^13]: RRB vom 8. November 2006 (AGS 2006 S. 135)
+[^14]: AGS 2006 S. 119 (SAR 428.030)
