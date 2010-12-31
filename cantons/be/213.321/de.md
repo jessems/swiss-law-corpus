@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.321"
 title: "Verordnung über die Vormundschaftspflege in der Burgergemeinde Bern und ihren burgerlichen Korporationen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121553/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21969"
 format: "pdf"
 ---
@@ -81,7 +81,7 @@ ZGB),
 
 c
 
-Überweisung der Akten an die Gerichtspräsidentin oder den Gerichtspräsidenten bei bestrittenem
+Überweisung der Akten an das Regionalgericht [Fassung vom 27. 10. 2010] bei bestrittenem
 Antrag auf Entmündigung (Art. 34 EG ZGB),
 
 d
@@ -131,3 +131,5 @@ BAG 05–24, in Kraft am 1. 6. 2005
 Änderungen
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
+27.10.2010 V
+BAG 10–108, in Kraft am 1. 1. 2011

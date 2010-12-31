@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.321"
 title: "Verordnung über die Vormundschaftspflege in der Burgergemeinde Bern und ihren burgerlichen Korporationen"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121553/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/121555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21969"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ordonnance
 sur la tutelle dans la commune bourgeoise de Berne et dans ses
 corporations bourgeoises
 Le Conseil-exécutif du canton de Berne,
-vu les articles 28 et 30, alinéa 2 de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)
+vu les articles 28 et 30, alinéa 2 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS)
 [RSB 211.1] ,
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
@@ -66,25 +66,25 @@ Art. 6
 
 Préfet ou préfète
 Le préfet ou la préfète conserve, en matière de tutelle exercée par les autorités bourgeoises, les
-attributions suivantes conférées à l’autorité de surveillance de première instance:
+attributions suivantes conférées à l'autorité de surveillance de première instance:
 a
 
-il ou elle reçoit et examine la demande d’interdiction et procède à l’audition de la personne à
+il ou elle reçoit et examine la demande d'interdiction et procède à l'audition de la personne à
 interdire (art. 31 et 32 LiCCS [RSB 211.1]);
 
 b
 
-il ou elle prononce l’interdiction en cas de consentement de la personne à interdire et dans le cas
-où l’intéressé demande lui-même son interdiction (art. 32 et 33 LiCCS);
+il ou elle prononce l'interdiction en cas de consentement de la personne à interdire et dans le cas
+où l'intéressé demande lui-même son interdiction (art. 32 et 33 LiCCS);
 
 c
 
-il ou elle transmet l’affaire au président ou à la présidente du tribunal en cas d’opposition à la
-demande d’interdiction (art. 34 LiCCS);
+il ou elle transmet l'affaire au tribunal régional [Teneur du 27. 10. 2010] en cas d'opposition à la
+demande d'interdiction (art. 34 LiCCS);
 
 d
 
-il ou elle pourvoit à l’exécution du jugement d’interdiction et à sa publication et donne son accord
+il ou elle pourvoit à l'exécution du jugement d'interdiction et à sa publication et donne son accord
 à la renonciation à la publication (art. 38 LiCCS et art. 375 du Code civil suisse [CCS] [RS 210]);
 
 e
@@ -93,7 +93,7 @@ il ou elle prononce la privation partielle de la capacité civile (art. 40 LiCCS
 
 f
 
-il ou elle prononce la mainlevée de l’interdiction (art. 40 LiCCS et art. 433 CCS);
+il ou elle prononce la mainlevée de l'interdiction (art. 40 LiCCS et art. 433 CCS);
 
 g
 
@@ -102,7 +102,7 @@ CCS);
 
 h
 
-il ou elle ordonne l’arrestation du tuteur négligent et le séquestre de ses biens (art. 47 LiCCS).
+il ou elle ordonne l'arrestation du tuteur négligent et le séquestre de ses biens (art. 47 LiCCS).
 
 Art. 7
 Conseil-exécutif et Cour suprême [Teneur du 29. 10. 2008]
@@ -125,7 +125,10 @@ Approuvée par le Département fédéral de justice et police le 26 avril 2005.
 Appendice
 16.3.2005 O
 ROB 05–24; en vigueur dès le 1. 6. 2005
-Modification
+Modifications
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
+27.10.2010 O
+ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
+tribunaux; en vigueur dès le 1. 1. 2011
