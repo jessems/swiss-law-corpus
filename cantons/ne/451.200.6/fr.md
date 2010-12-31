@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.6"
 title: "Règlement transitoire des études et des examens du Conservatoire de musique neuchâtelois (classes professionnelles)"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/63414/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12083"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ des études et des examens du Conservatoire de musique
 neuchâtelois (classes professionnelles)
 
 Etat au
-1er mars 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20061);
@@ -60,8 +61,11 @@ secondaire II ou
 b) justifier d'une formation équivalente.
 La direction peut renoncer à cette condition dans la mesure où le candidat fait
 montre d'un talent hors du commun.
+Plan d'études
 
-FO 2007 No 97
+o
+
+FO 2007 N 97
 1)
 RSN 451.20
 2)
@@ -70,12 +74,9 @@ RSN 451.201.06
 1
 
 451.200.6
-Plan d'études
-
 Art. 3 L'organisation des études et des examens est définie dans le plan
 d'études en section professionnelle, du 19 décembre 20073), annexé au
 présent règlement.
-
 Structure des
 études
 
@@ -270,9 +271,9 @@ Voies de recours
 
 Art. 194) Les décisions prises par la direction ou par un jury d'examen en
 vertu du présent règlement peuvent faire l'objet d'un recours au Département
-de l'éducation, de la culture et des sports. puis auprès du Tribunal
-administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA) du 27 juin 19795).
+de l'éducation, de la culture et des sports. puis auprès du Tribunal cantonal,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA)
+du 27 juin 19795).
 
 Désinscription
 
@@ -308,11 +309,14 @@ Il abroge le règlement des études et des examens du Conservatoire
 neuchâtelois, du 26 juin 20036).
 
 4)
+
 5)
 6)
 
 4
 
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N° 51) avec effet au 1 janvier 20111
 RSN 152.130
 FO 2003 N° 50
