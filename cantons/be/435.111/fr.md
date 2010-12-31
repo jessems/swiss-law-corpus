@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/114677/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/114686/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 9 novembre 2005
 
 Ordonnance
-sur la formation professionnelle, la formation continue et l’orientation
+sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 59 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation
+vu l'article 59 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (LFOP) [RSB 435.11],
-sur proposition de la Direction de l’instruction publique,
+sur proposition de la Direction de l'instruction publique,
 arrête:
 1. Dispositions générales
 Art. 1
@@ -1158,7 +1158,7 @@ d
 
 des informations sur les modifications du profil de qualification des responsables de la formation.
 
-2.6 Institutions sociales et institutions d’exécution des peines et mesures
+2.6 Institutions sociales et institutions d'exécution des peines et mesures
 Art. 75
 1 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle peut autoriser des
 
@@ -1495,7 +1495,7 @@ Procédure d’admission en cas de demande trop importante
 sont admis en fonction de leurs aptitudes.
 2 Le règlement d’études règle les modalités de détail.
 
-3.4 Filières d’études postgrades
+3.4 Filières d'études postgrades
 Art. 98
 Formations
 Les écoles supérieures peuvent proposer des filières d’études postgrades. Les dispositions régissant les
@@ -1734,7 +1734,7 @@ que, selon les possibilités du marché, des prestations non subventionnées et 
 ou des institutions.
 3 La Direction de l’instruction publique règle les détails concernant l’offre élargie par voie d’ordonnance.
 
-6. Pilotage de l’offre de prestations
+6. Pilotage de l'offre de prestations
 6.1 Recensement des besoins et planification [Teneur du 20. 1. 2010]
 Art. 112a [Introduit le 20. 1. 2010]
 1 Le Conseil-exécutif fixe tous les quatre ans, sur la base du recensement et de l’analyse des besoins en
@@ -2182,14 +2182,14 @@ partie de leur mandat.
 
 supplémentaire est pris en compte dans le relevé individuel des heures d’enseignement conformément
 aux dispositions de la législation sur le statut du corps enseignant, pour autant qu’un tel relevé soit tenu.
-7.5 Compétence en matière d’autorisation de dépenses [Introduit le 20. 1. 2010]
+7.5 Compétence en matière d'autorisation de dépenses [Introduit le 20. 1. 2010]
 Art. 139a [Introduit le 20. 1. 2010]
 1 La Direction de l’instruction publique autorise les dépenses relatives aux offres de prestations des
 
 prestataires subventionnés.
 2 Les compétences ordinaires en matière d’autorisation de dépenses s’appliquent aux investissements.
 
-8. Fréquentation intercantonale d’établissements de formation
+8. Fréquentation intercantonale d'établissements de formation
 Art. 140
 Sont considérées comme des personnes en formation issues d’autres cantons
 a
@@ -2283,9 +2283,9 @@ Jusqu’à l’édiction des dispositions fédérales qui conduiront les personn
 supérieures de commerce au CFC, la formation est sanctionnée par un diplôme cantonal.
 Art. 144
 Formation professionnelle supérieure
-Les prestataires de filières de formation professionnelle supérieure ne bénéficiant pas d’une
-reconnaissance fédérale ou équivalente et qui sont soutenus par le canton selon l’ancien droit doivent
-déposer une demande de reconnaissance jusqu’au 31 décembre 2010.
+Les prestataires de filières de formation professionnelle supérieure ne bénéficiant pas d'une
+reconnaissance fédérale ou équivalente et qui sont soutenus par le canton selon l'ancien droit doivent
+déposer une demande de reconnaissance jusqu'au 31 décembre 2013 [Teneur du 20. 6. 2012] .
 Art. 145
 Conventions de prestations
 Les conventions de prestations conclues conformément à l’ancien droit doivent être adaptées jusqu’au 1er
@@ -2357,15 +2357,15 @@ le président: Annoni
 le chancelier: Nuspliger
 Annexe 1
 à l'article 47
-1. Ressources destinées à la direction d’école
-1.1 Le pool de direction fait partie intégrante de l’enveloppe budgétaire de l’école. Les pourcentages
-de degré d’occupation attribués au pool de direction sont fixés dans le cadre des conventions de
-prestations conclues entre l’Office de l’enseignement secondaire du 2e degré et de la formation
+1. Ressources destinées à la direction d'école
+1.1 Le pool de direction fait partie intégrante de l'enveloppe budgétaire de l'école. Les pourcentages
+de degré d'occupation attribués au pool de direction sont fixés dans le cadre des conventions de
+prestations conclues entre l'Office de l'enseignement secondaire du 2e degré et de la formation
 professionnelle et les écoles.
 1.2 Le pool de direction est calculé en fonction du
 a
 
-nombre d’élèves par école,
+nombre d'élèves par école,
 
 b
 
@@ -2379,40 +2379,40 @@ d
 
 ... [Abrogée le 8. 4. 2009]
 
-1.3 L’autorité chargée de l’engagement peut utiliser les ressources attribuées au pool de direction à
-d’autres fins et sous une forme autre que les pourcentages de degré d’occupation. Une telle
-redistribution des ressources peut être autorisée ou annulée pour le début d’un semestre. Sont
+1.3 L'autorité chargée de l'engagement peut utiliser les ressources attribuées au pool de direction à
+d'autres fins et sous une forme autre que les pourcentages de degré d'occupation. Une telle
+redistribution des ressources peut être autorisée ou annulée pour le début d'un semestre. Sont
 réservés les droits prévus dans la législation sur le statut du personnel enseignant pour les
-titulaires des degrés d’occupation concernés.
-1.4 Les degrés d’occupation fixés dans le pool de direction peuvent être répartis entre plusieurs
-personnes. Sur proposition de la direction d’école, l’autorité chargée de l’engagement statue sur
-la répartition des degrés d’occupation disponibles entre les membres de la direction d’école.
+titulaires des degrés d'occupation concernés.
+1.4 Les degrés d'occupation fixés dans le pool de direction peuvent être répartis entre plusieurs
+personnes. Sur proposition de la direction d'école, l'autorité chargée de l'engagement statue sur
+la répartition des degrés d'occupation disponibles entre les membres de la direction d'école.
 1.5 Le pool de direction est calculé indépendamment des décharges pour raison d'âge.
 2. Ressources destinées aux tâches spéciales
-2.1 Le pool général fait partie intégrante de l’enveloppe budgétaire de l’école. Les pourcentages de
-degré d’occupation attribués au pool général sont fixés dans le cadre des conventions de
-prestations conclues entre l’Office de l’enseignement secondaire du 2e degré et de la formation
+2.1 Le pool général fait partie intégrante de l'enveloppe budgétaire de l'école. Les pourcentages de
+degré d'occupation attribués au pool général sont fixés dans le cadre des conventions de
+prestations conclues entre l'Office de l'enseignement secondaire du 2e degré et de la formation
 professionnelle et les écoles.
 2.2 Le pool général représente les trois quarts du pool de direction.
-2.3 La direction d’école peut utiliser les ressources attribuées au pool général à d’autres fins et sous
-une forme autre que les pourcentages de degré d’occupation. Tout transfert dans le pool de
+2.3 La direction d'école peut utiliser les ressources attribuées au pool général à d'autres fins et sous
+une forme autre que les pourcentages de degré d'occupation. Tout transfert dans le pool de
 direction est exclu. Une telle redistribution des ressources peut être autorisée ou annulée pour le
-début d’un semestre. Sont réservés les droits prévus dans la législation sur le statut du personnel
-enseignant pour les titulaires des degrés d’occupation concernés.
-2.4 La direction d’école statue sur la répartition des pourcentages de degré d’occupation disponibles
+début d'un semestre. Sont réservés les droits prévus dans la législation sur le statut du personnel
+enseignant pour les titulaires des degrés d'occupation concernés.
+2.4 La direction d'école statue sur la répartition des pourcentages de degré d'occupation disponibles
 entre les enseignants et les enseignantes.
 2.5 Pour rétribuer le maître ou la maîtresse de classe, le pool général est augmenté du pourcentage
 équivalant à une leçon pour les classes de formation à plein temps et à une demi-leçon pour les
 classes de formation professionnelle duale. Le nombre de classes autorisé dans le cadre de
-l’organisation des écoles professionnelles est déterminant.
-3. Soutien à l’infrastructure informatique
-L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle autorise le nombre
-d’appareils informatiques donnant droit à un soutien financier qui peuvent être mis en service dans l’école
-et octroie un montant maximal à fixer dans le cadre de la convention de prestations conclue entre l’école
-et l’office. Ce montant fait partie de l’enveloppe budgétaire de l’école.
+l'organisation des écoles professionnelles est déterminant.
+3. Soutien à l'infrastructure informatique
+L'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle autorise le nombre
+d'appareils informatiques donnant droit à un soutien financier qui peuvent être mis en service dans l'école
+et octroie un montant maximal à fixer dans le cadre de la convention de prestations conclue entre l'école et
+l'office. Ce montant fait partie de l'enveloppe budgétaire de l'école.
 
 4. Autres dispositions
-4.1 L’utilisation des ressources visées aux chiffres 1 à 3 doit être justifiée dans le cadre du
+4.1 L'utilisation des ressources visées aux chiffres 1 à 3 doit être justifiée dans le cadre du
 reporting/controlling annuel.
 4.2 Pour les structures scolaires particulièrement complexes (p. ex. écoles bilingues), le pool de
 direction et le pool général peuvent être augmentés de 50 pour cent au plus.
@@ -2427,16 +2427,18 @@ ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8.
 8.4.2009 O
 ROB 09–46; en vigueur dès le 1. 7. 2009
 Dispositions transitoires
-1. La disposition de l’article 121, alinéa 2 OFOP est pour la première fois applicable aux comptes
+1. La disposition de l'article 121, alinéa 2 OFOP est pour la première fois applicable aux comptes
 annuels 2009 des prestataires subventionnés.
-2. Si des membres du corps enseignant des écoles professionnelles commerciales visés à l’annexe
-1 OSE ont été classés sans déduction d’échelons préliminaires en étant titulaires d’une
-licence/d’un master/d’un examen d’Etat/d’un diplôme universitaire sans avoir suivi de formation
-préparatoire, la classification n’est pas corrigée.
+2. Si des membres du corps enseignant des écoles professionnelles commerciales visés à l'annexe
+1 OSE ont été classés sans déduction d'échelons préliminaires en étant titulaires d'une
+licence/d'un master/d'un examen d'Etat/d'un diplôme universitaire sans avoir suivi de formation
+préparatoire, la classification n'est pas corrigée.
 14.10.2009 O
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
 20.1.2010 O
 ROB 10–20; en vigueur dès le 1. 1. 2010
 Disposition transitoire
-Les contrats de délégation en cours demeurent en vigueur jusqu’à leur échéance.
+Les contrats de délégation en cours demeurent en vigueur jusqu'à leur échéance.
+20.6.2012 O
+ROB 12–56; en vigueur dès le 1. 1. 2011 (art. 144)
