@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "10.1.3.1"
 title: "Testo unico dei decreti legislativi 12 settembre 1919-12 gennaio 1921 istituenti l’ufficio cantonale di conciliazione"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/115378/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/115381/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21141"
 format: "pdf"
 ---
@@ -143,6 +143,7 @@ ristabilirsi, l’ufficio ha il diritto di ordinare, a semplice maggioranza, le 
 Art. 19
 Dopo sentite le parti e se ritiene la causa suﬃcientemente istruita l’uﬃcio sottomette alla loro
 approvazione il progetto di conciliazione che crede di dover proporre in base al suo libero apprezzamento.
+[3]
 Art. 20
 Se per converso esso ritiene necessario un complemento d’inchiesta, sospende l’udienza e
 procede all’assunzione delle informazioni del caso sia mediante visita, sopralluogo ed audizioni di testimoni
@@ -153,8 +154,7 @@ che una parte domandi di mantenere segreti e riferirà all’uﬃcio sui punti c
 Le parti sono ammesse a presenziare tutte le operazioni dell’inchiesta, mantenuta la riserva di cui all’alinea
 precedente.
 Ai testimoni ed ai periti citati davanti l’uﬃcio e che riﬁutassero di comparire o di rispondere, sono applicabili
-le sanzioni previste dal Codice di procedura civile (art. 220). Esperite le prove l’uﬃcio procede come all’art.
-19.
+le sanzioni previste dal Codice di procedura civile. Esperite le prove l’ufficio procede come all’articolo 19.
 Art. 21
 Le parti possono accettare o respingere la proposta di conciliazione seduta stante, oppure
 domandare venga loro ﬁssato un congruo termine per pronunciarsi. Ove non si pronuncino neppure entro il
@@ -208,9 +208,9 @@ Ove il rifiuto fosse motivato, la pubblicazione farà pure cenno degli addotti m
 Art. 29
 La procedura davanti l’uﬃcio è gratuita tanto nel periodo dell’esperimento conciliativo quanto nel
 periodo arbitrale.
-[3]
-...
 [4]
+...
+[5]
 ...
 Art. 30
 Ai testimoni ed ai periti citati davanti l’uﬃcio cantonale di conciliazione vengono corrisposte le
@@ -220,7 +220,7 @@ Art.
 31
 Contro qualsiasi provvedimento che il presidente o l’uﬃcio possono prendere in urto alle
 disposizioni della presente legge, è dato alle parti il diritto di ricorso entro dieci giorni al Consiglio di Stato.
-[5]
+[6]
 Art. 32
 Una volta iniziata la procedura di conciliazione o d’arbitrato prevista dagli art. 13 segg. del
 presente decreto e sino a compimento della stessa, resta severamente proibito alle parti di ricorrere a
@@ -262,16 +262,17 @@ La presente legge è pubblicata nella forma del TU promulgato con DE 24.II.1921 
 [1]
 [2]
 [3]
+[4]
 
 Art. modificato dalla L del 19.4.1966 - BU 1966, 279.
 Art. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 20.
+Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 326.
 
 Il secondo cpv. dell’art. 29 è stato abrogato dal DE 13.1.1953 che ﬁssa le indennità delle commissioni speciali
 nominate dal Consiglio di Stato - BU 1953, 3.
-[4]
-Il terzo cpv. dell’art. 29 è stato abrogato dal DE 2.2.1953 che regola le indennità per missioni d’uﬃcio - BU
-1953, 67.
-
 [5]
+Il terzo cpv. dell’art. 29 è stato abrogato dal DE 2.2.1953 che regola le indennità per missioni d’uﬃcio - BU
 
+1953, 67.
+[6]
 Art. modificato dalla L del 19.4.1966 - BU 1966, 279.
