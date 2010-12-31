@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30.01"
 title: "Règlement d’exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/171837/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171838/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31077"
 format: "pdf"
 ---
@@ -429,7 +429,7 @@ Art. 44 Réclamation et recours
 1 Le résultat des examens peut faire l’objet d’une réclamation écrite au président de la commission, dans un délai de 30 jours, à compter de la communication du procès-verbal
 d’examens.
 2 Si l'organisation des examens a été déléguée à l'institution commune des milieux professionnels, la réclamation est adressée au service, seul compétent pour statuer. (4)
-3 Il peut être recouru dans un délai de 30 jours, auprès du Tribunal administratif, contre la décision sur réclamation.
+3 Il peut être recouru dans un délai de 30 jours, auprès de la chambre administrative de la Cour de justice (9), contre la décision sur réclamation.
 
 Chapitre VI Obligations des chauffeurs
 Art. 45 Comportement
@@ -895,8 +895,7 @@ autorisation exceptionnelle au sens de l’article 25 de la loi
 400 (2)
 autorisation annuelle délivrée aux chauffeurs de taxis en provenance d'autres cantons et de la communauté européenne
 
-15°
-(2)
+15°(2)
 16°
 
 50
@@ -933,8 +932,8 @@ par la date de début d’activité dans la profession de chauffeur de taxi, san
 3 Dès la deuxième année qui suit l’entrée en vigueur de la loi, les nouvelles inscriptions sur la liste d’attente pour la délivrance de permis de service public sont faites uniquement selon
 l’article 20, alinéa 4.
 4 Les personnes inscrites sur la liste d'attente pour l'annulation des permis de stationnement, établie en application de la loi sur les services de taxis, du 26 mars 1999, conservent leur
-
 rang à l'entrée en vigueur de la loi. Le service met à jour la liste en questionnant les personnes inscrites quant à leur intention de faire annuler leur permis de service public. Les
+
 nouvelles inscriptions sont faites en vertu de l'article 22, alinéa 5, de la loi.(4)
 5 La renonciation au bénéfice du rang lors de la mise à jour des listes d’attente à l’entrée en vigueur de la loi n’est pas comptabilisée au sens de l’article 20, alinéas 9 et 10.
 Art. 81 Délivrance des permis de service public durant la première année
@@ -1024,3 +1023,5 @@ a. : 34
 10.03.2010 01.06.2010
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 13/4, 14/1, 16/6, 28/1)
 18.05.2010 18.05.2010
+9. n.t. : rectification selon 7C/1, B 2 05 (44/3)
+01.01.2011 01.01.2011
