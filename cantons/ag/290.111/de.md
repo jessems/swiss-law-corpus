@@ -3,22 +3,22 @@ jurisdiction: "AG"
 number: "290.111"
 title: "Anwaltsverordnung"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/507/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/508/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/112"
 format: "pdf"
 ---
 
 290.111
 
-Anwaltsverordnung (AnwV)
-Vom 18. Mai 2005 (Stand 1. Juli 2009)
+Anwaltsverordnung(AnwV)
+Vom 18. Mai 2005 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 3 Abs. 2, 15 Abs. 2, 16 Abs. 4 und 19 des Einführungsgesetzes
-zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte
-(EG BGFA) vom 2. November 2004 1) und § 2 Abs. 1 des Dekrets über die durch
-den Staat zu beziehenden Gebühren vom 23. November 1977 2),
+gestützt auf die §§ 3 Abs. 2, 5a, 15 Abs. 2, 16 Abs. 4 und 19 des
+Einführungsgesetzes zum Bundesgesetz über die Freizügigkeit der Anwältinnen und
+Anwälte (EG BGFA) vom 2. November 2004 1) und § 2 Abs. 1 des Dekrets über die
+durch den Staat zu beziehenden Gebühren vom 23. November 1977 2), 3)
 beschliesst:
 
 1. Anwaltsprüfung
@@ -43,9 +43,11 @@ der Ausweis über eine hinreichende rechtspraktische Tätigkeit.
 
 1)
 2)
+3)
 
 SAR 290.100
 SAR 661.110
+Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-11)
 
 AGS 2005 S. 177
 
@@ -125,10 +127,10 @@ die Termine rechtzeitig im aargauischen Amtsblatt.
 V. Schriftliche Prüfung
 1. Durchführung
 1
-Die schriftliche Prüfung findet unter Aufsicht (Klausur) statt. 2)
+Die schriftliche Prüfung findet unter Aufsicht (Klausur) statt. 1)
 2
 Pro Fachgebiet gemäss § 4 ist je eine Arbeit à mindestens vier Stunden zu
-schreiben. 3)
+schreiben. 1)
 3
 Für die Bearbeitung praktischer Fälle können Aktendossiers übergeben werden.
 4
@@ -152,7 +154,7 @@ massgebende Gesichtspunkte sind hierbei das juristische Denkvermögen, das
 juristische Wissen, die systematische Darstellung und die sprachliche Formulierung.
 3
 Für die insgesamt fünf schriftlichen Arbeiten gilt folgende Notenskala, wobei
-Abstufungen im Sinn von halben Noten möglich sind: 4)
+Abstufungen im Sinn von halben Noten möglich sind: 1)
 a)
 1 = sehr schlecht
 b)
@@ -165,34 +167,20 @@ e)
 5 = gut
 f)
 6 = sehr gut
+4
+Die schriftliche Prüfung besteht, wer von fünf schriftlichen Arbeiten nicht mehr als
+zwei ungenügende aufweist und zudem eine Durchschnittsnote von 4.0 erreicht.
+Jedes der fünf Fachgebiete zählt gleich. 1)
 1
 
 1)
 
-2)
-
-3)
-
-4)
-
-Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
-Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
-Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
 Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
 S. 140).
 
 3
 
 290.111
-4
-
-Die schriftliche Prüfung besteht, wer von fünf schriftlichen Arbeiten nicht mehr als
-zwei ungenügende aufweist und zudem eine Durchschnittsnote von 4.0 erreicht.
-Jedes der fünf Fachgebiete zählt gleich. 1)
-
 § 9
 VI. Mündliche Prüfung
 1
@@ -200,22 +188,22 @@ An der mündlichen Prüfung wird die Kandidatin oder der Kandidat zu den in § 4
 aufgeführten Fachgebieten während insgesamt höchstens zwei Stunden befragt. Bei
 jeder Befragung müssen mindestens zwei Mitglieder der Anwaltskommission
 anwesend sein. Die mündliche Prüfung kann zwecks späterer schriftlicher
-Protokollierung auf Datenträger aufgezeichnet werden. 2)
+Protokollierung auf Datenträger aufgezeichnet werden. 1)
 2
 Die mündliche Prüfung ist öffentlich; die Anwaltskommission publiziert den
 Termin rechtzeitig im aargauischen Amtsblatt.
 3
 Für die Bewertung der mündlichen Prüfung und die Notenskala gelten § 8 Abs. 3
-und 4 sinngemäss. Jedes der fünf Fachgebiete zählt gleich. 3)
+und 4 sinngemäss. Jedes der fünf Fachgebiete zählt gleich. 1)
 § 10
 VII. Entscheid über das Prüfungsergebnis
 1
 Die Anwaltsprüfung gilt als bestanden, wenn sowohl die schriftliche als auch die
-mündliche Prüfung bestanden ist. 4)
+mündliche Prüfung bestanden ist. 1)
 2
 Das Prüfungsergebnis wird im Anschluss an die mündliche Prüfung bekannt
 gegeben.
-§ 10a 5) VIII. Prüfungswiederholung
+§ 10a 2) VIII. Prüfungswiederholung
 1
 Die Kandidatin oder der Kandidat kann gemäss § 16 Abs. 3 EG BGFA die
 Prüfungen höchstens zweimal wiederholen.
@@ -234,20 +222,8 @@ mündliche Prüfung nicht mehr wiederholt werden.
 
 2)
 
-3)
-
-4)
-
-5)
-
 4
 
-Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
-Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
-Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
 Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
 S. 140).
 Eingefügt durch Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
@@ -352,6 +328,38 @@ Das der Verwaltung angehörende Mitglied der Anwaltskommission erhält für die
 Korrektur der schriftlichen Prüfungsarbeiten ausserhalb der ordentlichen Arbeitszeit
 eine Entschädigung von Fr. 150. – pro Stunde.
 
+3bis. Abwesenheit der Anwältinnen und Anwälte 2)
+§ 17a 2) I. Meldung der Abwesenheit und der Stellvertretung
+1
+Die Anwältin oder der Anwalt kann Abwesenheiten namentlich wegen Krankheit,
+Ferien oder Militärdiensts schriftlich den Gerichten oder verwaltungsinternen
+Rechtsmittelbehörden, bei denen von ihr oder ihm betreute Verfahren hängig sind,
+melden.
+2
+Sie oder er hat eine Stellvertretung für dringende Fälle und Abwesenheiten von
+mehr als einem Monat zu bezeichnen.
+
+1)
+
+2)
+
+6
+
+Eingefügt durch Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
+S. 140).
+Eingefügt am 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-11)
+
+290.111
+§ 17b 1) II. Wirkung
+1
+Während der den Gerichten oder verwaltungsinternen Rechtsmittelbehörden
+rechtzeitig gemeldeten Abwesenheit der Anwältin oder des Anwalts dürfen weder
+Verhandlungen durchgeführt noch Zustellungen an die Anwältin oder den Anwalt
+beziehungsweise ihre oder seine Partei vorgenommen werden.
+2
+Vorbehalten bleiben Fälle, für welche eine Stellvertretung zu bezeichnen ist
+(§ 17a).
+
 4. Schluss- und Übergangsbestimmungen 2)
 § 18
 I. Aufhebung bisherigen Rechts
@@ -364,30 +372,10 @@ Bewilligung zur Berufsausübung für Anwälte (Anwaltsdekret) vom
 b)
 Vollziehungsverordnung zum Bundesgesetz über die Freizügigkeit der
 Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 31. Oktober 2001 4);
-
-1)
-
-2)
-
-3)
-4)
-
-6
-
-Eingefügt durch Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
-Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
-AGS Bd. 12 S. 457; Bd. 14 S. 71
-AGS 2001 S. 246
-
-290.111
 c)
-
 Regierungsbeschluss über die Prüfungsgebühren für Fürsprecher und
-Geschäftsagenten vom 7. Januar 1971 1).
-
-§ 18a 2) Ibis. Übergangsrechtliche Bestimmungen zur Änderung der
+Geschäftsagenten vom 7. Januar 1971 5).
+§ 18a 6) Ibis. Übergangsrechtliche Bestimmungen zur Änderung der
 Anwaltsprüfungen
 1
 Vor Inkrafttreten der Änderung betreffend Durchführung der Anwaltsprüfungen
@@ -398,12 +386,33 @@ Kandidierende, die unmittelbar vor Inkrafttreten der Änderung die Anwaltsprüfu
 aufgrund einer ungenügenden Leistung in der mündlichen Prüfung nicht bestanden
 haben, sind unter der Voraussetzung von § 10a Abs. 4 berechtigt, nach Inkrafttreten
 der Änderung nur die mündliche Prüfung zu wiederholen.
+
+1)
+2)
+
+3)
+4)
+5)
+6)
+
+Eingefügt am 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-11)
+Fassung gemäss Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
+S. 140).
+AGS Bd. 12 S. 457; Bd. 14 S. 71
+AGS 2001 S. 246
+AGS Bd. 7 S. 585
+Eingefügt durch Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
+S. 140).
+
+7
+
+290.111
+
 § 19
 II. Publikation und Inkrafttreten
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli
 2005 in Kraft.
-
-1
 
 Aarau, 18. Mai 2005
 
@@ -413,11 +422,4 @@ HUBER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-2)
-
-AGS Bd. 7 S. 585
-Eingefügt durch Verordnung vom 5. Mai 2009, in Kraft seit 1. Juli 2009 (AGS 2009
-S. 140).
-
-7
+8
