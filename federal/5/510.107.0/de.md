@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Dienstreglement der Armee vom 22. Juni 1994 (DRA)"
 short: "DRA"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20100101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Schweizerischen Armee
 510.107.0
 
 (DR 04)1
-vom 22. Juni 1994 (Stand am 1. Januar 2010)
+vom 22. Juni 1994 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 150 Absatz 2 des Militärgesetzes vom 3. Februar 19952,3
@@ -28,8 +28,7 @@ verordnet:
 Zweck
 
 Das Dienstreglement:
-a.4 legt die allgemeinen Grundsätze für Führung, Ausbildung und Erziehung
-sowie Dienstbetrieb fest;
+a.4 legt die allgemeinen Grundsätze für Führung, Ausbildung und Erziehung sowie Dienstbetrieb fest;
 
 2
 
@@ -154,9 +153,6 @@ Im Rahmen der Sicherheitspolitik kommt der Armee eine zentrale Bedeutung zu.10
 Auftrag der Armee
 
 Die Armee hat den Auftrag:
-
-5
-
 a.
 
 zur Verhinderung von Kriegen und Erhaltung des Friedens beizutragen;
@@ -173,10 +169,14 @@ d.
 
 bei schwerwiegenden Bedrohungen der inneren Sicherheit sowie insbesondere bei der Bewältigung von Katastrophen im In- und Ausland die zivilen
 Behörden zu unterstützen, wenn deren Mittel nicht mehr ausreichen.
-Wehrpflicht
+
+512
+
+Militärdienstpflicht
 
 Unsere Armee ist grundsätzlich nach dem Milizprinzip organisiert. Sie beruht auf
-dem Grundsatz der allgemeinen Wehrpflicht für alle Schweizer Bürger.12 Schweizerinnen können sich freiwillig zum Militärdienst melden.
+dem Grundsatz der Militärdienstpflicht für alle Schweizer Bürger. Schweizerinnen
+können sich freiwillig zum Militärdienst melden.
 6
 
 Unterstellung der Armee unter die zivile Gewalt
@@ -195,8 +195,8 @@ Eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
-Fassung des ersten und zweiten Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft
-seit 1. März 2004 (AS 2004 729).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 
 3
 
@@ -219,7 +219,7 @@ verliest die Botschaft des Bundesrates, in der das Aufgebot zum Aktivdienst begr
 4 Anschliessend spricht der Vertreter des Bundesrates die Eidesformel Satz für Satz
 
 vor. Die zu Vereidigenden sprechen sie Satz für Satz nach.
-5 Wer nicht schwört, legt statt dessen das Gelübde ab.
+5 Wer nicht schwört, legt stattdessen das Gelübde ab.
 
 8
 
@@ -257,7 +257,7 @@ die Arbeit der Unterstellten koordinieren und kontrollieren, und sie müssen mit
 Gleichgestellten zusammenarbeiten. Sie müssen motivieren, Konflikte vermeiden
 oder schlichten und für das Wohl ihrer Unterstellten sorgen. Auf allen Stufen sind
 das Recht und die Pflicht zu führen mit Verantwortung gepaart.
-Auch auf seiten der Unterstellten ist mehr gefordert als Gehorsam. Im Rahmen ihres
+Auch aufseiten der Unterstellten ist mehr gefordert als Gehorsam. Im Rahmen ihres
 Auftrags müssen sie diszipliniert, selbständig und eigenverantwortlich handeln. Sie
 müssen Vorgesetzte und Gleichgestellte informieren und mit ihnen wirkungsvoll
 zusammenarbeiten.
@@ -289,7 +289,7 @@ einzelnen. Führen im Militär heisst deshalb insbesondere: den einzelnen dazu b
 Ernstfall auch unter Einsatz des Lebens.
 10
 
-Führen durch Zielvorgabe
+Führen durch Auftrag13
 
 Die Vorgesetzten bestimmen die Ziele, die erreicht werden müssen. Ihren Unterstellten lassen sie bei der Wahl des einzuschlagenden Weges möglichst grosse
 Handlungsfreiheit. Sie schränken diese nur dort ein, wo es zur Wahrung des Zusammenhangs nötig ist.
@@ -297,9 +297,9 @@ Handlungsfreiheit. Sie schränken diese nur dort ein, wo es zur Wahrung des Zusa
 
 Mitdenken und Engagement
 
-1 Führen durch Zielvorgaben verlangt von den Vorgesetzten Mut, Vertrauen und
+1 Führen durch Auftrag verlangt von den Vorgesetzten Mut, Vertrauen und Respekt
 
-Respekt für die Handlungsfreiheit der Unterstellten.
+für die Handlungsfreiheit der Unterstellten.14
 2 Von den Unterstellten verlangt diese Art der Führung aktives Mitdenken und die
 
 Bereitschaft, selbständig und initiativ im Sinne des Auftrags zu handeln.
@@ -311,10 +311,13 @@ Verantwortung
 
 träge. Er erteilt Aufträge erst, wenn er die Folgen bedacht hat. Er berücksichtigt
 dabei die Fähigkeiten der Unterstellten.
-2 Bei der Vorbereitung seiner Entschlüsse kann der Vorgesetzte Unterstellte bei-
+13
+14
 
-ziehen. Die Entschlüsse verantwortet er indessen allein.
-3 Der Vorgesetzte kontrolliert, ob die gesetzten Ziele erreicht werden.
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 
 5
 
@@ -322,6 +325,10 @@ ziehen. Die Entschlüsse verantwortet er indessen allein.
 
 Organisation und Verwaltung
 
+2 Bei der Vorbereitung seiner Entschlüsse kann der Vorgesetzte Unterstellte bei-
+
+ziehen. Die Entschlüsse verantwortet er indessen allein.
+3 Der Vorgesetzte kontrolliert, ob die gesetzten Ziele erreicht werden.
 4 Der Vorgesetzte ist für das Wohl und den Schutz seiner Unterstellten verantwort-
 
 lich. Er setzt sie nicht unnötig Risiken und Gefahren aus.
@@ -348,7 +355,7 @@ Information
 1 Damit die Ziele eines Verbandes erreicht werden können, müssen die Unterstellten
 
 die Absicht ihres Vorgesetzten verstehen. Der Vorgesetzte nutzt deshalb jede Gelegenheit zur Information. Wenn immer möglich, gibt er die Überlegungen bekannt,
-die zu seinem Entschluss geführt haben. Diese Information ist um so wichtiger, je
+die zu seinem Entschluss geführt haben. Diese Information ist umso wichtiger, je
 mehr der Vorgesetzte auf die Selbständigkeit und Initiative der einzelnen Unterstellten zählt.
 2 Die Unterstellten informieren von sich aus ihren Vorgesetzten über Sachverhalte,
 
@@ -383,7 +390,7 @@ Vorbild
 Führung braucht Autorität. Diese erwächst den Vorgesetzten insbesondere aus ihrer
 fachlichen und persönlichen Glaubwürdigkeit. Vorgesetzte führen in erster Linie
 durch ihr persönliches Vorbild. Sie leben Disziplin und Engagement vor und wirken
-dadurch erzieherisch auf ihre Unterstellten.13
+dadurch erzieherisch auf ihre Unterstellten.15
 17
 
 Zusammenhalt und Leistung
@@ -399,15 +406,16 @@ Hierarchie der Verbände
 
 1 Die Armee ist in Verbände gegliedert und hierarchisch organisiert. Die Verbände
 
-können dem Auftrag entsprechend zusammengestellt werden. Die Unterstellungsverhältnisse können hiefür ändern.14
+können dem Auftrag entsprechend zusammengestellt werden. Die Unterstellungsverhältnisse können hiefür ändern.16
 2 Die Verbände der verschiedenen Stufen werden wie folgt bezeichnet (aufsteigende
 
 Reihenfolge):
+Trupp,
 Gruppe,
 Zug,
 Einheit (Kompanie, Batterie, Kolonne, Staffel),
 Truppenkörper (Bataillon, Abteilung, Geschwader, Kommando),
-Grosser Verband (Brigade, Lehrverband, Territorialregion).15
+Grosser Verband (Brigade, Lehrverband, Territorialregion).17
 19
 
 Kommandoordnung
@@ -422,16 +430,16 @@ einschliesslich der nur vorübergehend Unterstellten.
 
 Verantwortungen geregelt sind.
 
-13
-14
 15
+16
+17
 
 Fassung des letzten Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit
 1. März 2004 (AS 2004 729).
 Zweiter und dritter Satz eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit
 1. März 2004 (AS 2004 729).
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 
 7
 
@@ -454,7 +462,7 @@ lungen zum Zweck der gegenseitigen Information und zur Sicherstellung von Querve
 müssen die übergangenen Stellen möglichst rasch orientiert werden.
 5 In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee
 
-direkt an ihre Kommandanten, an den Truppenarzt oder an den Armeeseelsorger16
+direkt an ihre Kommandanten, an den Truppenarzt oder an den Armeeseelsorger18
 wenden.
 21
 
@@ -497,8 +505,9 @@ die notwendigen Erläuterungen.
 
 Vorgesetzten auf den Widerspruch aufmerksam. Er führt aber den neuen Befehl aus,
 wenn der Vorgesetzte daran festhält.
+8 Wenn sich die Umstände seit der Erteilung des Befehls erheblich geändert haben,
 
-16
+die Verbindung zum Vorgesetzten unterbrochen und Zuwarten nicht zu verantwor18
 
 8
 
@@ -509,9 +518,7 @@ Dienstreglement der Schweizerischen Armee
 
 510.107.0
 
-8 Wenn sich die Umstände seit der Erteilung des Befehls erheblich geändert haben,
-
-die Verbindung zum Vorgesetzten unterbrochen und Zuwarten nicht zu verantworten ist, können die Unterstellten, soweit nötig, vom Befehl abweichen. Sie handeln
+ten ist, können die Unterstellten, soweit nötig, vom Befehl abweichen. Sie handeln
 aber weiterhin nach der Absicht des Vorgesetzten und orientieren diesen so bald wie
 möglich.
 
@@ -539,7 +546,7 @@ Ordnung zu erteilen.
 Rekrut,
 Soldat,
 Gefreiter,
-Obergefreiter.17
+Obergefreiter.19
 6 Offiziere und Unteroffiziere bilden das Kader.
 7 Grade der Unteroffiziere sind:
 
@@ -552,12 +559,14 @@ Hauptfeldweibel,
 Adjutantunteroffizier,
 Stabsadjutant,
 Hauptadjutant,
-Chefadjutant.18
-
-17
-18
+Chefadjutant.20
 
 Höhere Unteroffiziere
+
+8 Grade der Offiziere sind:
+
+19
+20
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
@@ -569,8 +578,6 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 510.107.0
 
 Organisation und Verwaltung
-
-8 Grade der Offiziere sind:
 
 Leutnant,
 Oberleutnant
@@ -604,12 +611,12 @@ Unteroffiziere
 1 Die Unteroffiziere sind die der Mannschaft am nächsten stehenden Vorgesetzten.
 
 Sie können je nach Grad Gruppen führen, enge Mitarbeiter von Zugführern und
-Kommandant sein oder in Stäben und als Spezialisten eingesetzt werden.19
+Kommandant sein oder in Stäben und als Spezialisten eingesetzt werden.21
 2 Die Unteroffiziere haben eigene Kompetenz- und Verantwortungsbereiche. Insbe-
 
 sondere obliegt ihnen die Ausbildung an Waffen, Geräten und Fahrzeugen sowie die
-Erziehung.20
-3 Obergefreite, die Funktionen von Unteroffizieren ausüben, gehören zum Kader.21
+Erziehung.22
+3 Obergefreite, die Funktionen von Unteroffizieren ausüben, gehören zum Kader.23
 
 24
 
@@ -617,20 +624,26 @@ Offiziere
 
 1 Die Offiziere tragen die Verantwortung für die Führung, Ausbildung und Erzie-
 
-hung sowie den Einsatz der Verbände.22
+hung sowie den Einsatz der Verbände.24
 2 Offiziere führen die Verbände ab Stufe Zug. Sie können in Stäben eingesetzt wer-
 
 den oder als Spezialisten besondere Aufgaben erfüllen.
 3 Unteroffiziere, Obergefreite, Gefreite und Soldaten mit besonderen Fachkenntnis-
 
 sen können bei Bedarf mit entsprechenden Offiziersfunktionen betraut und zum
-Fachoffizier ernannt werden.23
+Fachoffizier ernannt werden.25
+25
 
-19
-20
+Kommandanten
+
+1 Die Kommandanten führen die Verbände ab Stufe Einheit im Einsatz und in der
+
+Ausbildung.
 21
 22
 23
+24
+25
 
 10
 
@@ -647,16 +660,9 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 
 Dienstreglement der Schweizerischen Armee
 
-25
-
 510.107.0
 
-Kommandanten
-
-1 Die Kommandanten führen die Verbände ab Stufe Einheit im Einsatz und in der
-
-Ausbildung.
-2 Sie sind für die Grund- und Einsatzbereitschaft24 ihrer Verbände verantwortlich.
+2 Sie sind für die Grund- und Einsatzbereitschaft26 ihrer Verbände verantwortlich.
 3 Sie sorgen für umfassende Information ihrer Unterstellten, auch in Fragen der
 
 Sicherheitspolitik und der Landesverteidigung.
@@ -675,13 +681,12 @@ Angehörige der Stäbe
 
 der Stäbe. Sie unterstützen ihre Kommandanten bei ihrer Führungsaufgabe. Sie
 überwachen die Ausführung der Befehle.
-2 Angehörige
+2 Angehörige der Stäbe erhalten von ihren Kommandanten eigene Kompetenzberei-
 
-der Stäbe erhalten von ihren Kommandanten eigene Kompetenzbereiche. Im Rahmen dieser Bereiche handeln sie selbständig und erlassen die entsprechenden Anordnungen. Sie leiten die Fachausbildung und kontrollieren die fachtechnische und materielle Grund- und Einsatzbereitschaft der Verbände.
-
+che. Im Rahmen dieser Bereiche handeln sie selbständig und erlassen die entsprechenden Anordnungen. Sie leiten die Fachausbildung und kontrollieren die fachtechnische und materielle Grund- und Einsatzbereitschaft der Verbände.
 3 Generalstabsoffiziere leiten die Stabsarbeit in den Stäben der Grossen Verbände.
 
-2725
+2727
 
 Militärisches Personal
 
@@ -702,8 +707,8 @@ und Mannschaften von Berufs- und Zeitunteroffizieren ausgebildet.
 Einheiten eingeteilt ist, leistet dort unter den gleichen Bedingungen Militärdienst
 wie die übrigen Angehörigen der Armee.
 
-24
-25
+26
+27
 
 Bezeichnung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -729,9 +734,9 @@ gemeinschaft und die militärische Lebensgemeinschaft der Armeeangehörigen.
 teilt.
 3 Der Zusammenhalt des Kaders ist für die Einheit von entscheidender Bedeutung.
 
-2926
-
 Unteroffiziere der Einheit
+
+2928
 
 1 Die Korporale führen Gruppen in bestimmten Fachdienstbereichen.
 
@@ -788,7 +793,8 @@ Subalternoffiziere der Einheit
 
 Sie führen ihren Zug mit unmittelbarer persönlicher Einflussnahme und teilen im
 Einsatz Belastungen und Gefahren mit ihrer Truppe.
-26
+
+28
 
 12
 
@@ -800,7 +806,7 @@ Dienstreglement der Schweizerischen Armee
 510.107.0
 
 2 Sie sind für die Grund- und Einsatzbereitschaft ihrer Züge verantwortlich.
-3 Sie leiten die Ausbildung und Erziehung in ihren Zügen.27
+3 Sie leiten die Ausbildung und Erziehung in ihren Zügen.29
 4 Im Auftrag ihres Kommandanten erfüllen sie besondere Aufgaben.
 
 31
@@ -816,15 +822,15 @@ für umfassende Information verantwortlich.
 
 sich auch ausser Dienst an ihren Kommandanten wenden.
 
-4. Kapitel: Militärische Ausbildung und Erziehung28
+4. Kapitel: Militärische Ausbildung und Erziehung30
 Militärische Ausbildung und Erziehung haben das Ziel, die Angehörigen der Armee
 auf den Krieg und auf die Bewältigung anderer Krisensituationen vorzubereiten.
 Ausbildung und Erziehung wirken in der Regel zusammen. Die Ausbildung zielt auf
 das Erreichen von Fähigkeiten und Fertigkeiten ab. Die Erziehung nimmt Einfluss
-auf das Verhalten und auf Werthaltungen.29
+auf das Verhalten und auf Werthaltungen.31
 Die Ausbildung und die Erziehung müssen Kader und Truppe in die Lage versetzen,
 auch unter schwerer Belastung Dienst zu leisten. Die Anforderungen sind deshalb
-hoch.30 Gelegentlich müssen sie bis an die Grenze der Leistungsfähigkeit gesteigert
+hoch.32 Gelegentlich müssen sie bis an die Grenze der Leistungsfähigkeit gesteigert
 werden. Ein hoher Ausbildungsstand und der Erfolg der gemeinsamen Anstrengung
 fördern das Vertrauen in die eigene Leistungsfähigkeit und in die Zuverlässigkeit
 von Kameraden und Vorgesetzten.
@@ -832,15 +838,15 @@ Militärische Ausbildung und Erziehung sind auch Erwachsenenbildung. Sie beruhen
 auf der gegenseitigen Achtung von Ausbildern und Auszubildenden. Vorgesetzte
 und Ausbilder fördern die Bereitschaft zur initiativen Mitarbeit und sorgen für
 günstige Rahmenbedingungen. Eigenverantwortlichkeit und aktive Mitarbeit der
-Auszubildenden tragen zum Erfolg bei.31
+Auszubildenden tragen zum Erfolg bei.33
 Militärisches und ziviles Können ergänzen sich gegenseitig. Unsere Milizarmee
 stützt sich oft auf zivil erworbene Fähigkeiten ihrer Angehörigen; umgekehrt profi-
 
-27
-28
 29
 30
 31
+32
+33
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
@@ -863,10 +869,10 @@ tieren viele in ihrer zivilen Tätigkeit von Erfahrungen und Kenntnissen aus dem
 Militärdienst.
 Ziel der militärischen Ausbildung und Erziehung
 
-3232
+3234
 
 Ziel der militärischen Ausbildung und Erziehung ist die Fähigkeit zur Auftragserfüllung im Krieg und in anderen Krisensituationen, auch unter Einsatz des Lebens.
-3333
+3335
 
 Militärische Ausbildung und Erziehung des einzelnen
 
@@ -909,7 +915,7 @@ Handeln im Sinn des Verbandes.
 
 Ausbildung der Verbände
 
-1 Die militärische Ausbildung der einzelnen mündet in die Verbandsausbildung.34
+1 Die militärische Ausbildung der einzelnen mündet in die Verbandsausbildung.36
 
 Die kleinsten Verbände (Gruppe, Zug und Einheit) sind die eigentlichen Einsatzgemeinschaften. Ihre Aufgaben erfüllen sie im Rahmen grösserer Verbände.
 2 Die Ausbildung soll einen Verband befähigen:
@@ -927,9 +933,9 @@ mit anderen Verbänden wirkungsvoll zusammenzuarbeiten.
 zelausbildung erworben wurden. Hier ist vor allem das Kader gefordert. Für die
 Mannschaft ergeben sich deshalb Phasen unterschiedlicher Belastung.
 
-32
-33
 34
+35
+36
 
 14
 
@@ -960,11 +966,11 @@ Fertigkeiten und Fähigkeiten aufgefrischt und ergänzt. Das Schwergewicht der W
 Fachdienste. Kader und Truppe sollen sich unter möglichst wirklichkeitsnahen Bedingungen bewähren.
 4 Auch im Friedensförderungs-, Assistenz- und Aktivdienst werden die Ausbildung
 
-und die Erziehung der einzelnen und der Verbände einsatzbezogen vertieft.35
+und die Erziehung der einzelnen und der Verbände einsatzbezogen vertieft.37
 5 In allen Diensten ist die Kaderausbildung eine wichtige Voraussetzung für eine
 
 erfolgreiche Ausbildung der Truppe.
-3636
+3638
 
 Ausbildungs- und Erziehungsverantwortung
 
@@ -998,8 +1004,8 @@ braucht es drillmässiges Üben.
 4 Wer Ausbildungsziele rasch erfüllt, kann als Ausbildungsgehilfe beigezogen wer-
 
 den.
-35
-36
+37
+38
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
@@ -1079,7 +1085,7 @@ um und verhalten sich umweltbewusst.
 Der Dienstbetrieb fordert von Kader und Mannschaft diszipliniertes Verhalten.
 Unerlässlich ist aber auch die Bereitschaft eines jeden, notwendige Arbeiten von
 sich aus zu erledigen. Je mehr der einzelne selbständig im Sinne des Ganzen handelt,
-um so weniger sind Anordnungen notwendig.
+umso weniger sind Anordnungen notwendig.
 Ein reibungsloser Dienstbetrieb ist Voraussetzung für eine effiziente Ausbildung
 und einen erfolgreichen Einsatz.
 41
@@ -1092,7 +1098,7 @@ und der Arbeit in einem militärischen Verband.
 2 Die Vorschriften für den Dienstbetrieb gelten für den Ausbildungsdienst. Im Frie-
 
 densförderungs-, im Assistenz- und im Aktivdienst werden sie der jeweiligen Lage
-angepasst.37
+angepasst.39
 
 1. Abschnitt: Der militärische Alltag
 42
@@ -1119,7 +1125,7 @@ Gebäude und Örtlichkeiten.
 
 Der Ausgangsrayon darf nicht ohne Bewilligung verlassen werden. Im Ausbildungsdienst wird gewöhnlich auf die Festlegung eines Ausgangsrayons verzichtet.
 
-37
+39
 
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit
 1. März 2004 (AS 2004 729).
@@ -1195,7 +1201,7 @@ Retablierung
 
 1 Die Retablierung umfasst alle Tätigkeiten, welche die Bereitschaft des Verbandes
 
-wiederherstellen.38
+wiederherstellen.40
 2 Sie besteht aus Parkdienst und Innerem Dienst.
 3 Der Einheitskommandant regelt die Verantwortlichkeiten und ordnet Kontrollen
 
@@ -1216,16 +1222,15 @@ Innerer Dienst
 
 1 Der Innere Dienst umfasst die Wartung der persönlichen Ausrüstung und des per-
 
-sönlich abgegebenen Korpsmaterials sowie die Körperpflege und die Reinigung der
-Unterkunft.
+sönlich abgegebenen Materials sowie die Körperpflege und die Reinigung der Unterkunft.41
 2 Jeder Angehörige der Armee ist für die Vollständigkeit, die Wartung und die Ein-
 
-satzbereitschaft der persönlichen Ausrüstung und des ihm abgegebenen Korpsmaterials verantwortlich. Er führt den Inneren Dienst im Rahmen der befohlenen Zeit
-selbständig durch.
+satzbereitschaft der persönlichen Ausrüstung und des ihm abgegebenen Materials
+verantwortlich. Er führt den Inneren Dienst im Rahmen der befohlenen Zeit selbstständig durch.42
 3 Der
 
 Innere Dienst wird vom Hauptfeldweibel geleitet. Für Kontrollen verfügt
-dieser im Einverständnis mit dem Einheitskommandanten über zusätzliche Kader.39
+dieser im Einverständnis mit dem Einheitskommandanten über zusätzliche Kader.43
 
 52
 
@@ -1239,28 +1244,32 @@ und retabliert ist. Die Einheit tritt, mit Ausnahme der Abkommandierten und Kran
 Einheit in den Allgemeinen Urlaub statt.
 3 Der Einheitskommandant kann eine andere Form des Abtretens anordnen.
 
-53
-
-Ausgang
-
-1 Der Kommandant legt in der Allgemeinen Tagesordnung oder im Tagesbefehl die
-
-Ausgangszeit fest.
-
-38
-39
+40
+41
+42
+43
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
 
 19
 
 510.107.0
+53
 
 Organisation und Verwaltung
 
+Ausgang
+
+1 Der Kommandant legt in der Allgemeinen Tagesordnung oder im Tagesbefehl die
+
+Ausgangszeit fest.
 2 Kader haben in der Regel zeitlich unbeschränkten Ausgang. Einschränkungen und
 
 Kontrollen legt der Kommandant fest.
@@ -1280,7 +1289,7 @@ Kommandant kann Ausnahmen bewilligen.
 
 Abendverlesen
 
-Das Abendverlesen beendet für Rekruten, Soldaten und Gefreite sowie für Obergefreite, sofern sie nicht zum Kader gehören, den Arbeitstag und den Ausgang.40
+Das Abendverlesen beendet für Rekruten, Soldaten und Gefreite sowie für Obergefreite, sofern sie nicht zum Kader gehören, den Arbeitstag und den Ausgang.44
 Nach dem Abendverlesen darf die Unterkunft ohne Bewilligung nicht mehr verlassen werden.
 55
 
@@ -1288,30 +1297,26 @@ Urlaub
 
 1 Allgemeiner Urlaub ist die angeordnete, mehr als einen Tag dauernde Freizeit für
 
-den Grossteil der Absolventen eines Ausbildungsdienstes.41
+den Grossteil der Absolventen eines Ausbildungsdienstes.45
 1bis Längerer allgemeiner Urlaub ist der mehr als 3 Tage dauernde allgemeine Urlaub
 
 während oder zwischen Grundausbildungsdiensten. Der Chef der Armee bestimmt
-den Zeitpunkt und die Dauer der längeren allgemeinen Urlaube und erlässt Weisungen über die administrativen Einzelheiten der längeren allgemeinen Urlaube.42
+den Zeitpunkt und die Dauer der längeren allgemeinen Urlaube und erlässt Weisungen über die administrativen Einzelheiten der längeren allgemeinen Urlaube.46
 2 Persönlicher
 
 Urlaub ist die vom zuständigen Kommandanten auf persönliches
 Gesuch hin gewährte Freizeit. Sie wird gewährt, wenn zwingende Gründe dafür
 vorliegen; in allen anderen Fällen kann sie gewährt werden, wenn die militärischen
-Leistungen des Gesuchstellers und der Dienstbetrieb es zulassen.43
+Leistungen des Gesuchstellers und der Dienstbetrieb es zulassen.47
 
 3 Bei der Entlassung in den Urlaub und beim Einrücken aus dem Urlaub ist die Aus-
 
 gangsuniform zu tragen. Der Kommandant kann Ausnahmen anordnen. Im Urlaub
 sind Zivilkleider erlaubt. Das Umziehen in der Öffentlichkeit ist verboten.
-4 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-(VBS)44 kann für bestimmte Anlässe besondere Regelungen erlassen.
-40
-41
-42
-43
 44
+45
+46
+47
 
 20
 
@@ -1323,21 +1328,22 @@ Eingefügt durch Beilage Ziff. 1 der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 
 (AS 2009 4291 5887).
 Fassung gemäss Ziff. III 1 der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5099).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
 
 Dienstreglement der Schweizerischen Armee
 
-56
-
 510.107.0
+
+4 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+
+(VBS)48 kann für bestimmte Anlässe besondere Regelungen erlassen.
+56
 
 Beratung und Betreuung
 
 1 In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee
 
 direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger und an
-den Sozialdienst der Armee wenden.45
+den Sozialdienst der Armee wenden.49
 2 Bei Bedarf werden Angehörige der Armee seelsorgerisch, medizinisch, psycholo-
 
 gisch und sozial beraten oder betreut.
@@ -1360,16 +1366,35 @@ Uniform und Auftreten
 
 1 Die Uniform ist Ausdruck der Zugehörigkeit zur Armee. Wer die Uniform trägt,
 
-repräsentiert die Truppe und ist deshalb zu korrektem Auftreten und Verhalten verpflichtet.
+repräsentiert die Truppe und ist deshalb zu korrektem Auftreten und Verhalten verpflichtet. Insbesondere sind die Haare sauber und gepflegt zu tragen; lange Haare
+dürfen nicht offen getragen werden. Die Haare sowie Schmuck und Piercings dürfen
+die dienstliche Tätigkeit nicht behindern und die persönliche Sicherheit nicht gefährden. Das VBS kann die Einzelheiten zum Erscheinungsbild in Uniform festlegen.50
 2 Truppengattungen, Dienstzweige und Verbände haben besondere Kennzeichen.
 3 Uniformstücke, Abzeichen und Gegenstände, die nicht den Vorschriften entspre-
 
 chen, dürfen nicht getragen werden.
-4 Die Haare sind sauber und gepflegt zu tragen; lange Haare dürfen nicht offen
+4 …51
 
-getragen werden. Die Haare dürfen die dienstliche Tätigkeit nicht behindern und die
-persönliche Sicherheit nicht gefährden. Das VBS kann die Einzelheiten regeln.
+48
+49
+50
+51
+
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Aufgehoben durch Ziff. I 4 der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5971).
+
+21
+
+510.107.0
 59
+
+Organisation und Verwaltung
 
 Gruss und Meldung
 
@@ -1383,17 +1408,6 @@ militärische Gruss.
 3 Ausserdem grüssen sich Angehörige der Armee in Situationen, in welchen das
 
 Grüssen auch im zivilen Leben üblich ist.
-45
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-
-21
-
-510.107.0
-
-Organisation und Verwaltung
-
 4 Geschlossene Verbände grüssen Ranghöhere und Vorgesetzte. Verbände und Ein-
 
 richtungen werden den Vorgesetzten und den Kontrollorganen gemeldet.
@@ -1436,9 +1450,20 @@ der Entlassung wieder ab.
 3 Bei wichtigen Anlässen wird das Feldzeichen vom Fähnrich mitgeführt. Es reprä-
 
 sentiert den Verband.
-4 Der Stabsadjutant des Bataillons- beziehungsweise Abteilungsstabes ist Fähnrich.46
+4 Der Stabsadjutant des Bataillons- beziehungsweise Abteilungsstabes ist Fähnrich.52
+
+52
+
+22
+
+Eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+
+Dienstreglement der Schweizerischen Armee
 
 62
+
+510.107.0
 
 Militärische Feiern und Veranstaltungen
 
@@ -1452,16 +1477,6 @@ Anlass können auch andere militärische Feiern durchgeführt werden.
 3 Militärische Veranstaltungen wie Besuchstage und Defilees halten sich in ein-
 
 fachem und zweckmässigem Rahmen.
-46
-
-22
-
-Eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-
-Dienstreglement der Schweizerischen Armee
-
-510.107.0
 
 6. Kapitel: Seelsorge, Gottesdienst, Bestattung, Testament
 Angehörige der Armee sind im Militärdienst mit ungewohnten Anforderungen konfrontiert, und sie haben ungewohnte Pflichten zu erfüllen. Im militärischen Einsatz,
@@ -1500,7 +1515,12 @@ Betreuung. Sie üben ihre seelsorgerische Tätigkeit ohne Einmischung der Truppe
 4 In Not und Bedrängnis stehen die Angehörigen der Armee einander kamerad-
 
 schaftlich bei.
+23
+
+510.107.0
 65
+
+Organisation und Verwaltung
 
 Gottesdienst
 
@@ -1512,13 +1532,6 @@ getrennt.
 2 Wenn an diesen Tagen kein Truppengottesdienst stattfindet, ist Gelegenheit zum
 
 Besuch eines zivilen Gottesdienstes zu geben, soweit es der Dienstbetrieb zulässt.
-
-23
-
-510.107.0
-
-Organisation und Verwaltung
-
 3 Die Truppe kann auch während der Woche Gottesdienste durchführen, vor allem
 
 bei Dienstleistungen ohne Dienstsonntage.
@@ -1550,7 +1563,7 @@ Soldatentestament
 1 Wer infolge von Kriegsereignissen oder anderen ausserordentlichen Umständen
 
 verhindert ist, ein ordentliches Testament zu errichten, hat das Recht, ein Nottestament zu errichten. Die nachfolgenden Absätze geben lediglich den wesentlichen
-Inhalt des Schweizerischen Zivilgesetzbuches47 (Art. 503, 506–508) wieder.48
+Inhalt des Schweizerischen Zivilgesetzbuches53 (Art. 503, 506–508) wieder.54
 2 Das Nottestament wird mündlich vor zwei Zeugen errichtet. Verwandte in gerader
 
 Linie, Geschwister und deren Ehegatten sowie der Ehegatte des Erblassers können
@@ -1561,15 +1574,9 @@ nicht bedacht werden.
 
 einer Gerichtsbehörde nieder oder übergeben es einem Offizier mit mindestens
 Hauptmannsgrad.
-4 Wird es nachträglich möglich, ein ordentliches Testament zu errichten, so verliert
 
-das Nottestament seine Gültigkeit 14 Tage nach diesem Zeitpunkt.
-5 Die Kommandanten orientieren die Angehörigen der Armee rechtzeitig über die
-
-einschlägigen Bestimmungen.
-
-47
-48
+53
+54
 
 24
 
@@ -1580,6 +1587,13 @@ Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. Mä
 Dienstreglement der Schweizerischen Armee
 
 510.107.0
+
+4 Wird es nachträglich möglich, ein ordentliches Testament zu errichten, so verliert
+
+das Nottestament seine Gültigkeit 14 Tage nach diesem Zeitpunkt.
+5 Die Kommandanten orientieren die Angehörigen der Armee rechtzeitig über die
+
+einschlägigen Bestimmungen.
 
 7. Kapitel: Polizeibefugnisse der Truppe und Wachtdienst
 Im militärischen Kampf wendet die Armee Gewalt gegen feindliche Militärpersonen
@@ -1600,7 +1614,7 @@ Aufgaben eine besonders grosse Verantwortung.
 Grundlage
 
 Zur Erfüllung ihrer Aufgaben stehen der Truppe die notwendigen Polizeibefugnisse
-zu. In der Verordnung vom 26. Oktober 199449 über die Polizeibefugnisse der Armee sind diese Befugnisse rechtsverbindlich geregelt.50 Die folgenden Ziffern fassen
+zu. In der Verordnung vom 26. Oktober 199455 über die Polizeibefugnisse der Armee sind diese Befugnisse rechtsverbindlich geregelt.56 Die folgenden Ziffern fassen
 lediglich die Hauptpunkte zusammen.
 69
 
@@ -1612,16 +1626,9 @@ ihre eigene Sicherheit abzuwehren und Störungen ihrer Ordnung zu beseitigen.
 2 Im Einsatz reichen die Polizeibefugnisse der Truppe so weit, wie dies für die
 
 Erfüllung des jeweiligen Auftrags unerlässlich ist.
-70
 
-Verhältnismässigkeit
-
-Polizeiliche Zwangsmassnahmen dienen dem Schutz von Personen, Sachen und
-Rechten. Sie dürfen nur so weit angewendet werden, wie es die Bedeutung der zu
-schützenden Rechtsgüter rechtfertigt.
-
-49
-50
+55
+56
 
 SR 510.32
 Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
@@ -1630,9 +1637,16 @@ Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. Mä
 25
 
 510.107.0
-71
+70
 
 Organisation und Verwaltung
+
+Verhältnismässigkeit
+
+Polizeiliche Zwangsmassnahmen dienen dem Schutz von Personen, Sachen und
+Rechten. Sie dürfen nur so weit angewendet werden, wie es die Bedeutung der zu
+schützenden Rechtsgüter rechtfertigt.
+71
 
 Polizeiliche Zwangsmassnahmen
 
@@ -1677,17 +1691,17 @@ im äussersten Fall von der Waffe Gebrauch machen.
 
 Schusswaffengebrauch
 
-Im Rahmen der Polizeibefugnisse darf, wenn andere verfügbare Mittel nicht ausreichen, als letztes Mittel die Schusswaffe gebraucht werden:51
+Im Rahmen der Polizeibefugnisse darf, wenn andere verfügbare Mittel nicht ausreichen, als letztes Mittel die Schusswaffe gebraucht werden:57
 
-51
-52
-53
+57
+58
+59
 
 26
 
 a.
 
-in Notwehr: um einen gefährlichen, rechtswidrigen Angriff auf Leib und Leben der eigenen oder einer anderen Person abzuwehren.52 Der Gebrauch der
+in Notwehr: um einen gefährlichen, rechtswidrigen Angriff auf Leib und Leben der eigenen oder einer anderen Person abzuwehren.58 Der Gebrauch der
 Schusswaffe ist nur zulässig, sofern der Angriff bereits begonnen hat oder
 unmittelbar droht. Die Abwehr des Angriffs muss in einer Weise erfolgen,
 die den Umständen angemessen ist;
@@ -1696,15 +1710,14 @@ b.
 
 im Notstand: um Leib und Leben der eigenen oder einer anderen Person vor
 einer unmittelbar drohenden Gefahr zu retten, sofern die Gefahr nicht anders
-abgewendet werden kann.53 Kein Notstand liegt vor, wenn die Gefahr selbst
+abgewendet werden kann.59 Kein Notstand liegt vor, wenn die Gefahr selbst
 verschuldet ist oder wenn der gefährdeten Person zugemutet werden kann,
 ihre Rechte preiszugeben;
 
 c.
 
 zur Erfüllung eines Schutz- oder Bewachungsauftrags, soweit es die zu
-schützenden Rechtsgüter rechtfertigen und soweit es die Befehle der Vorgesetzten auf der Grundlage der gesetzlichen Vorschriften im Einzelfall
-bestimmen.
+schützenden Rechtsgüter rechtfertigen und soweit es die Befehle der Vorge-
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
@@ -1716,6 +1729,9 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 Dienstreglement der Schweizerischen Armee
 
 510.107.0
+
+setzten auf der Grundlage der gesetzlichen Vorschriften im Einzelfall
+bestimmen.
 
 2. Abschnitt: Wachtdienst
 73
@@ -1732,33 +1748,31 @@ Stellung und Befugnisse der Wache
 1 Die Wache ist ein militärisches Polizeiorgan. Es stehen ihr die Polizeibefugnisse
 
 der Truppe zu. Ihren Anordnungen hat jedermann Folge zu leisten.
-2 Die
+2 Die Wache ist dem Kommandanten, der den Einsatzbefehl für den Wachtdienst
 
-Wache ist dem Kommandanten, der den Wachtbefehl erlassen hat, direkt
-unterstellt. Der Wachtkommandant nimmt ohne andere Anordnung nur von diesem
-Kommandanten, die Wachtmannschaft nur vom Wachtkommandanten Befehle entgegen.
-
+erlassen hat, direkt unterstellt. Der Wachtkommandant nimmt ohne andere Anordnung nur von diesem Kommandanten, die Wachtmannschaft nur vom Wachtkommandanten Befehle entgegen.60
 3 Der
 
 Wachtdienst wird in der Regel mit der Schusswaffe und Kampfmunition
 geleistet. Das VBS regelt die Einzelheiten.
-75
+7561
 
-Wachtbefehl
+Einsatzbefehl für den Wachtdienst
 
-1 Der Wachtbefehl regelt im einzelnen den Auftrag, die Rechte und die Pflichten der
+1 Der Einsatzbefehl für den Wachtdienst regelt im Einzelnen den Auftrag, die Rechte
 
-Wache. Insbesondere regelt er den Schusswaffengebrauch auf der Grundlage der
-gesetzlichen Vorschriften.
+und Pflichten der Wache. Insbesondere regelt er den Schusswaffengebrauch sowie
+den Einsatz von Zwangsmitteln unterhalb des Schusswaffengebrauchs auf der
+Grundlage der gesetzlichen Vorschriften.
 2 Die
 
 Angehörigen der Wache werden vor Antritt des Wachtdienstes über den
-Wachtbefehl instruiert.
+Einsatzbefehl für den Wachtdienst instruiert.
 
-3 Jeder Angehörige der Wache ist verpflichtet, den Wachtbefehl zu kennen und zu
+3 Jeder Angehörige der Wache ist verpflichtet, den Einsatzbefehl für den Wacht-
 
-befolgen. Bei Unklarheiten verlangt er vor dem Antritt zum Dienst die nötigen
-Erläuterungen.
+dienst zu kennen und zu befolgen. Bei Unklarheiten verlangt er vor dem Antritt zum
+Dienst die nötigen Erläuterungen.
 76
 
 Verantwortung
@@ -1770,6 +1784,19 @@ persönlich verantwortlich für die Erfüllung der ihm übertragenen Aufgabe.
 
 die Sicherheit von vielen. Deshalb ist der Wachtdienst eine militärische Aufgabe von
 besonderem Gewicht. Wachtvergehen wiegen besonders schwer.
+60
+61
+
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+
+27
+
+510.107.0
+
+Organisation und Verwaltung
 
 8. Kapitel: Rechte und Pflichten
 Die Schweiz gewährt als Rechtsstaat ihren Bürgerinnen und Bürgern umfassende
@@ -1777,12 +1804,6 @@ Grund- und Freiheitsrechte, die die individuelle Entfaltung ermöglichen. Diese
 Rechte und Freiheiten zu verteidigen, ist eine wichtige Aufgabe unserer Milizarmee.
 Die Armee kann nur dann glaubwürdig und erfolgreich sein, wenn alle Angehörigen
 der Armee ihre militärische Pflichten erfüllen. Mit den Ansprüchen des zivilen
-27
-
-510.107.0
-
-Organisation und Verwaltung
-
 Lebens lässt sich die militärische Pflichterfüllung aber oft nicht in Einklang bringen.
 Das zeigt sich besonders deutlich bei der Gehorsamspflicht und bei der Pflicht, im
 Ernstfall den Auftrag unter Einsatz des Lebens zu erfüllen.
@@ -1825,9 +1846,13 @@ befolgen.
 sowie anerkannte Kulturgüter zu schützen und die kriegerische Gewaltanwendung
 zu begrenzen. Es darf nur angegriffen oder zerstört werden, was mit der Verfolgung
 von militärischen Zielen in unmittelbarem Zusammenhang steht. Angriff und Zerstörung dürfen nicht weiter gehen, als dies für die Erfüllung des Auftrags notwendig ist.
-3 Es ist insbesondere verboten, folgende Personen anzugreifen:
-
 28
+
+Dienstreglement der Schweizerischen Armee
+
+510.107.0
+
+3 Es ist insbesondere verboten, folgende Personen anzugreifen:
 
 a.
 
@@ -1845,8 +1870,6 @@ d.
 
 gegnerisches Sanitäts- und Seelsorgepersonal;
 
-Dienstreglement der Schweizerischen Armee
-
 e.
 
 Gegner, die sich aus beschädigten Luftfahrzeugen retten;
@@ -1854,8 +1877,6 @@ Gegner, die sich aus beschädigten Luftfahrzeugen retten;
 f.
 
 Unterhändler, die sich als solche zu erkennen geben.
-
-510.107.0
 
 4 Die Angehörigen der Armee müssen sich durch das Tragen der Uniform als Solda-
 
@@ -1903,13 +1924,6 @@ Verschwiegenheit im Umgang mit persönlichen Daten
 1 Wer aufgrund seiner Funktion oder seines Einsatzes Kenntnisse über persönliche
 
 Angelegenheiten anderer Personen erlangt, ist zu Verschwiegenheit verpflichtet. Er
-darf von diesen Kenntnissen nur Gebrauch oder Mitteilung machen, soweit es für
-den Auftrag unentbehrlich ist, wenn gesetzliche Auskunftspflichten bestehen oder
-wenn die betroffene Person eingewilligt hat.
-2 Seelsorger, Ärzte und deren Mitarbeiter sowie Angehörige der Militärjustiz sind
-
-zur Wahrung des Berufsgeheimnisses verpflichtet. Auch das Personal der sozialen
-und psychologischen Beratungsdienste der Armee und die Militärrichter unterstehen
 
 29
 
@@ -1917,6 +1931,13 @@ und psychologischen Beratungsdienste der Armee und die Militärrichter untersteh
 
 Organisation und Verwaltung
 
+darf von diesen Kenntnissen nur Gebrauch oder Mitteilung machen, soweit es für
+den Auftrag unentbehrlich ist, wenn gesetzliche Auskunftspflichten bestehen oder
+wenn die betroffene Person eingewilligt hat.
+2 Seelsorger, Ärzte und deren Mitarbeiter sowie Angehörige der Militärjustiz sind
+
+zur Wahrung des Berufsgeheimnisses verpflichtet. Auch das Personal der sozialen
+und psychologischen Beratungsdienste der Armee und die Militärrichter unterstehen
 der Pflicht zur Verschwiegenheit. Das Post- und Telekommunikationsgeheimnis ist
 zu achten.
 84
@@ -1925,11 +1946,12 @@ Wahrung dienstlicher Geheimnisse
 
 1 Die Angehörigen der Armee müssen die Vorschriften über die Geheimhaltung
 
-beachten. Dienstliche Informationen, die klassifiziert sind (GEHEIM oder VERTRAULICH) oder aufgrund ihrer Bedeutung nicht für Dritte bestimmt sind, dürfen
-nicht weitergegeben werden. Diese Verschwiegenheitspflicht gilt während und ausserhalb der Dienstzeit. Sie gilt auch nach Beendigung der Militärdienstpflicht.
+beachten. Dienstliche Informationen, die klassifiziert sind (GEHEIM, VERTRAULICH oder INTERN) oder aufgrund ihrer Bedeutung nicht für Dritte bestimmt sind,
+dürfen nicht weitergegeben werden. Diese Verschwiegenheitspflicht gilt während
+und ausserhalb der Dienstzeit. Sie gilt auch nach Beendigung der Militärdienstpflicht.62
 2 Kenntnis von klassifizierten und geheimzuhaltenden Informationen darf nur erhal-
 
-ten, wer diese zur Erfüllung seiner Aufgabe benötigt und eine Personensicherheitsprüfung bestanden hat.54 Von diesen Kenntnissen darf nur so weit Gebrauch oder
+ten, wer diese zur Erfüllung seiner Aufgabe benötigt und eine Personensicherheitsprüfung bestanden hat.63 Von diesen Kenntnissen darf nur so weit Gebrauch oder
 Mitteilung gemacht werden, wie dies der jeweilige Auftrag erfordert.
 3 Wer mit klassifizierten oder geheimzuhaltenden Informationen und Sachen arbeitet
 
@@ -1945,10 +1967,28 @@ bestimmten Grad oder einer Funktion verpflichtet werden. Sie müssen die entspre
 2 Unteroffiziere,
 
 Obergefreite, Gefreite und Soldaten mit besonderen Fachkenntnissen können bei Bedarf mit entsprechenden Offiziersfunktionen betraut werden
-(Fachoffiziere).55 Sie leisten die diesen Funktionen entsprechenden Dienste. Ausbildungsdienste für einen höheren Grad oder für eine neue Funktion müssen hingegen
+(Fachoffiziere).64 Sie leisten die diesen Funktionen entsprechenden Dienste. Ausbildungsdienste für einen höheren Grad oder für eine neue Funktion müssen hingegen
 nicht geleistet werden. Solange sie die Funktion ausüben, haben sie gleiche Rechte
 und Pflichten wie die Offiziere in gleicher Funktion.
+
+62
+63
+64
+
+30
+
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+
+Dienstreglement der Schweizerischen Armee
+
 86
+
+510.107.0
 
 Sorgfaltspflichten gegenüber Ausrüstung und Material
 
@@ -1957,25 +1997,13 @@ Sorgfaltspflichten gegenüber Ausrüstung und Material
 des Bundes.
 2 Die Angehörigen der Armee müssen mit der persönlichen Ausrüstung, das heisst
 
-mit Waffe, Munition, Bekleidung und Gepäck, sowie mit dem Korps- und dem übrigen Armeematerial und den Einrichtungen sorgfältig und sachgemäss umgehen.
+mit Waffe, Bekleidung und Gepäck, sowie mit dem übrigen Armeematerial, der
+Munition und den Einrichtungen sorgfältig und sachgemäss umgehen.65
 3 Die Angehörigen der Armee müssen während der ganzen Dauer ihrer Militär-
 
 dienstpflicht die persönliche Ausrüstung und das zusätzlich anvertraute Material
-sicher aufbewahren und vor Verlust, Beschädigung und Zerstörung schützen.
-54
-55
-
-30
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-
-Dienstreglement der Schweizerischen Armee
-
-510.107.0
-
+sicher aufbewahren und vor Verlust, Beschädigung und Zerstörung schützen. Das
+Sturmgewehr und sein Verschluss sind getrennt voneinander aufzubewahren.66
 4 Die
 
 Ausrüstung muss in gutem Zustand gehalten werden. Vorschriftswidrige
@@ -2019,6 +2047,20 @@ verschuldet hat.
 5 Wenn ein Angehöriger der Armee bei einer dienstlichen Tätigkeit einem Dritten
 
 widerrechtlich Schaden zufügt, so haftet der Bund für den Schaden. Der Geschädigte
+65
+66
+
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010 über, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+
+31
+
+510.107.0
+
+Organisation und Verwaltung
+
 kann den Angehörigen der Armee nicht direkt belangen. Der Bund kann aber auf
 den Angehörigen der Armee zurückgreifen, wenn dieser den Schaden vorsätzlich
 oder grobfahrlässig verursacht hat.
@@ -2031,41 +2073,60 @@ Befehls, so richtet der Bund eine angemessene Entschädigung aus.
 
 Pflichten im Bereich von Gesundheit und Krankheit
 
-1 Ansteckende Krankheiten oder gesundheitliche Beeinträchtigungen, die im Dienst
+1 Die Angehörigen der Armee halten sich körperlich fit. Ansteckende Krankheiten
 
-zu Schädigungen der eigenen Gesundheit oder zur Schädigung Dritter führen können, sind dem Truppenarzt zu melden. Beim Einrücken hat die Meldung anlässlich
-der sanitarischen Eintrittsmusterung zu erfolgen.
-
-31
-
-510.107.0
-
-Organisation und Verwaltung
-
+oder gesundheitliche Beeinträchtigungen, die im Dienst zu Schädigungen der eigenen Gesundheit oder zur Schädigung Dritter führen können, sind dem Truppenarzt
+zu melden. Beim Einrücken hat die Meldung anlässlich der sanitarischen Eintrittsmusterung zu erfolgen.67
 2 Die Angehörigen der Armee müssen sich allen zumutbaren medizinischen Unter-
 
 suchungen und Massnahmen unterziehen. Sie müssen die vom Bundesrat angeordneten Schutzimpfungen und anderen Massnahmen zur Vorbeugung oder zur Bekämpfung von übertragbaren oder bösartigen Krankheiten vornehmen lassen.
 3 Wer sich vorsätzlich dienstuntauglich oder dienstunfähig macht, wird nach den
 
-Vorschriften des Militärstrafgesetzes vom 13. Juni 192756 bestraft.57
+Vorschriften des Militärstrafgesetzes vom 13. Juni 192768 bestraft.69
 89
 
 Pflichten ausser Dienst
 
-1 Angehörige der Armee, die mit dem Sturmgewehr ausgerüstet sind, und männliche
+1 Angehörige der Armee, die mit dem Sturmgewehr ausgerüstet sind, und Subaltern-
 
-Subalternoffiziere der mit dem Sturmgewehr ausgerüsteten Truppen müssen während der Dauer der Militärdienstpflicht an den obligatorischen Schiessübungen teilnehmen. Diese werden von zivilen Schützenvereinen organisiert. Wer die vorgeschriebene Mindestleistung nicht erreicht, wird zu einem Verbliebenenkurs aufgeboten. Wer der Schiesspflicht nicht nachkommt, muss einen Nachschiesskurs
-bestehen.
+offiziere der mit dem Sturmgewehr ausgerüsteten Truppen müssen während der
+Dauer der Militärdienstpflicht an den obligatorischen Schiessübungen teilnehmen.
+Diese werden von zivilen Schützenvereinen organisiert. Wer die vorgeschriebene
+Mindestleistung nicht erreicht, wird zu einem Verbliebenenkurs aufgeboten. Wer der
+Schiesspflicht nicht nachkommt, muss einen Nachschiesskurs bestehen.70
 2 Das Aufgebot zu Nachschiesskursen erfolgt über Aufgebotsplakate. Es werden
 
 keine Marschbefehle versandt.
 3 Die Angehörigen der Armee müssen die militärische Meldepflicht erfüllen. Ände-
 
 rungen von persönlichen Daten, von Wohnadresse und Beruf sind innerhalb von
-vierzehn Tagen dem Sektionschef beziehungsweise dem Kreiskommando zu melden.58 Unverzüglich zu melden ist auch ein allfälliger Verlust des Dienstbüchleins.
+vierzehn Tagen dem Sektionschef beziehungsweise dem Kreiskommando zu melden.71 Unverzüglich zu melden ist auch ein allfälliger Verlust des Dienstbüchleins.
+
+67
+68
+69
+70
+71
+
+32
+
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+SR 321.0
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+
+Dienstreglement der Schweizerischen Armee
+
+510.107.0
+
 4 Angehörige der Armee, die sich länger als zwölf Monate im Ausland aufhalten
 
-wollen, müssen Auslandurlaub einholen. Das Gesuch ist an das zuständige Kreiskommando zu richten.59
+wollen, müssen Auslandurlaub einholen. Das Gesuch ist an das zuständige Kreiskommando zu richten.72
 5 Die Angehörigen der Armee informieren sich rechtzeitig, ob und wann sie ein-
 
 rücken müssen. Die öffentlich angeschlagenen Aufgebotsplakate geben hierüber
@@ -2073,31 +2134,8 @@ Auskunft. Sie gelten als Aufgebot. Einrückungsort und Einrückungszeit werden i
 Marschbefehl angeordnet. Wer 14 Tage vor Dienstbeginn keinen Marschbefehl
 erhalten hat, ist verpflichtet, sich bei seinem Kommandanten zu melden. Wer über
 seine Einrückungspflicht im Unklaren ist, fragt beim Sektionschef beziehungsweise
-Kreiskommando oder beim Kommandanten nach.60
-
-56
-57
-58
-59
-60
-
-32
-
-SR 321.0
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-Satz eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-
-Dienstreglement der Schweizerischen Armee
-
+Kreiskommando oder beim Kommandanten nach.73
 90
-
-510.107.0
 
 Vorbereitungsarbeiten für den Dienst und Entlassungsarbeiten
 
@@ -2112,7 +2150,7 @@ erfüllen können.
 der Entlassung zu Arbeiten aufbieten, die zur Vorbereitung oder zum Abschluss des
 Dienstes nötig sind. Angehörige der Armee müssen ihrem Kommandanten auf Verlangen auch ausser Dienst in fachtechnischen oder administrativen Angelegenheiten
 des eigenen Verbandes behilflich sein.
-9161
+9174
 
 Bereitschaft ausser Dienst, Aufgebot
 
@@ -2131,7 +2169,24 @@ Armee erkundigen sich im Zweifelsfall bei der Militärbehörde. Wer vom Ausbildu
 
 gestellt werden. In diesem Fall müssen sie im Hinblick auf das Einrücken besondere
 Massnahmen treffen. Entsprechende Weisungen erhalten sie schriftlich.
+
+72
+73
+74
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+Satz eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+
+33
+
+510.107.0
 92
+
+Organisation und Verwaltung
 
 Straffolgen
 
@@ -2142,17 +2197,6 @@ missachtet oder den militärischen Betrieb mutwillig stört.
 2 Gemeinsame Gehorsamsverweigerung wird besonders streng bestraft. Wer davon
 
 Kenntnis erhält, dass Angehörige der Armee den Gehorsam verweigern oder zu verweigern beabsichtigen, ist verpflichtet, dies dem zuständigen Vorgesetzten zu melden.
-
-61
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-
-33
-
-510.107.0
-
-Organisation und Verwaltung
 
 2. Abschnitt: Rechte
 93
@@ -2189,7 +2233,14 @@ wahrt wird und dass Ärzte und ihre Mitarbeiter sowie Seelsorger ihr Berufsgehei
 5 Die persönlichen Behältnisse und Gepäckstücke der Angehörigen der Armee wer-
 
 den respektiert. In begründeten Fällen können jedoch Kontrollen durchgeführt werden, nach Möglichkeit in Anwesenheit des Betroffenen.
+
+34
+
+Dienstreglement der Schweizerischen Armee
+
 95
+
+510.107.0
 
 Glaubens- und Gewissensfreiheit
 
@@ -2203,13 +2254,6 @@ weltanschaulichen oder religiösen Frieden nicht stören.
 
 dienst zu besuchen, soweit es die dienstlichen Aufträge zulassen. Der Entscheid ist
 Sache des Kommandanten.
-
-34
-
-Dienstreglement der Schweizerischen Armee
-
-510.107.0
-
 3 Führen
 
 die Armeeseelsorger während des Dienstes einen Truppengottesdienst
@@ -2230,7 +2274,7 @@ Vorgesetzten, die Disziplin, den Zusammenhalt der Truppe und den geordneten
 Dienstbetrieb nicht beeinträchtigen.
 2 Im Militärdienst stehende Angehörige der Armee üben ihr Stimm- und Wahlrecht
 
-durch vorzeitige oder briefliche Stimmabgabe aus, sofern dies möglich ist.62
+durch vorzeitige oder briefliche Stimmabgabe aus, sofern dies möglich ist.75
 3 Den Angehörigen der Armee ist es verboten, politische Versammlungen, Kund-
 
 gebungen oder Propaganda irgendwelcher Art zu organisieren oder daran teilzunehmen sowie Unterschriften für Wahlvorschläge, Volksinitiativen, Referenden und
@@ -2250,7 +2294,18 @@ wenn sie die Uniform tragen.
 4 An politischen Veranstaltungen, die von Behörden durchgeführt werden, darf die
 
 Uniform getragen werden.
+
+75
+
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
+
+35
+
+510.107.0
 97
+
+Organisation und Verwaltung
 
 Ausübung öffentlicher Ämter
 
@@ -2264,22 +2319,8 @@ für die Teilnahme an Ratssitzungen grundsätzlich Anspruch auf Urlaub.
 3 Die Mitglieder der Bundesversammlung sind während der Dauer der Sessionen
 
 und der Sitzungen der Kommissionen und Fraktionen der Eidgenössischen Räte vom
-Ausbildungsdienst und vom Assistenzdienst befreit.63
-
-62
-63
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
-(AS 2004 729).
-
-35
-
-510.107.0
+Ausbildungsdienst und vom Assistenzdienst befreit.76
 98
-
-Organisation und Verwaltung
 
 Recht auf Information
 
@@ -2331,21 +2372,8 @@ Beratung und Betreuung
 
 psychologisch und sozial beraten und betreut. Der Sozialdienst der Armee bietet
 insbesondere bei persönlichen und finanziellen Problemen Unterstützung an.
-2 In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee
 
-direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger und an
-den Sozialdienst der Armee wenden.64
-101
-
-Recht auf Sold, Unterkunft und Verpflegung sowie auf besondere
-Leistungen
-
-1 Angehörige der Armee erhalten im Militärdienst Sold, Unterkunft und Verpfle-
-
-gung.
-2 Die Angehörigen der Armee erhalten ihre Ausrüstung unentgeltlich vom Bund.
-
-64
+76
 
 36
 
@@ -2356,6 +2384,19 @@ Dienstreglement der Schweizerischen Armee
 
 510.107.0
 
+2 In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee
+
+direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger und an
+den Sozialdienst der Armee wenden.77
+101
+
+Recht auf Sold, Unterkunft und Verpflegung sowie auf besondere
+Leistungen
+
+1 Angehörige der Armee erhalten im Militärdienst Sold, Unterkunft und Verpfle-
+
+gung.
+2 Die Angehörigen der Armee erhalten ihre Ausrüstung unentgeltlich vom Bund.
 3 Angehörige der Armee erhalten bei besoldeter Dienstleistung eine Entschädigung
 
 für den Erwerbsausfall, den sie durch die Dienstleistung in Kauf nehmen müssen.
@@ -2365,10 +2406,10 @@ Ansätze und Bemessung richten sich nach der Erwerbsersatzordnung.
 haben Angehörige der Armee Anspruch auf die Leistungen der Militärversicherung.
 5 Während der Dienstzeit gehen die Fahrten mit öffentlichen Verkehrsmitteln zulas-
 
-ten des Bundes.65
+ten des Bundes.78
 6 Angehörige der Armee haben Anspruch auf kostenlose Beförderung von Briefen
 
-und Paketen im Rahmen der Vorschriften der Feldpost.66
+und Paketen im Rahmen der Vorschriften der Feldpost.79
 7 In dringenden Fällen können Angehörige der Armee über das «Büro Schweiz» im
 
 Rückrufverfahren erreicht werden.
@@ -2392,23 +2433,9 @@ einer persönlichen Aussprache seinem Kommandanten vortragen.
 2 Der Angehörige der Armee wendet sich an seinen unmittelbar vorgesetzten Kom-
 
 mandanten. Ist dieser der Urheber der Angelegenheit, so wendet sich der Angehörige der Armee an den nächsthöheren Vorgesetzten.
-3 Der
-
-Kommandant gewährt die persönliche Aussprache so rasch wie möglich.
-Wenn nötig nimmt er weitere Abklärungen vor. Er teilt dem Angehörigen der Armee
-mit, wie er die Angelegenheit beurteilt und wie er weiter vorgehen will.
-10467
-
-Dienstbeschwerde
-
-1 Die Angehörigen der Armee können schriftlich Dienstbeschwerde erheben, wenn
-
-sie der Überzeugung sind, ein militärischer Vorgesetzter, ein anderer Angehöriger
-der Armee oder eine Militärbehörde habe ihnen Unrecht getan.
-
-65
-66
-67
+77
+78
+79
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
@@ -2423,6 +2450,19 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 
 Organisation und Verwaltung
 
+3 Der
+
+Kommandant gewährt die persönliche Aussprache so rasch wie möglich.
+Wenn nötig nimmt er weitere Abklärungen vor. Er teilt dem Angehörigen der Armee
+mit, wie er die Angelegenheit beurteilt und wie er weiter vorgehen will.
+Dienstbeschwerde
+
+10480
+
+1 Die Angehörigen der Armee können schriftlich Dienstbeschwerde erheben, wenn
+
+sie der Überzeugung sind, ein militärischer Vorgesetzter, ein anderer Angehöriger
+der Armee oder eine Militärbehörde habe ihnen Unrecht getan.
 2 Die schriftliche Dienstbeschwerde ist auch in Kommandosachen möglich. Das sind
 
 Anordnungen der militärischen Vorgesetzten sowie folgende Anordnungen eidgenössischer und kantonaler Militärbehörden über die militärische Verwendung als
@@ -2457,7 +2497,7 @@ Verfügungen über die Verlängerung der Militärdienstpflicht;
 
 h.
 
-…68
+…81
 
 i.
 
@@ -2491,18 +2531,13 @@ Beschwerdeinstanz
 1 Die Dienstbeschwerde wird beim unmittelbar vorgesetzten Kommandanten oder,
 
 wenn sie sich gegen eine Militärbehörde richtet, bei dieser Behörde eingereicht. Ist
-der Empfänger für die Behandlung nicht zuständig, so leitet er die Dienstbeschwerde
-unverzüglich an die zuständige Stelle weiter.
-2 Über die Dienstbeschwerde entscheidet der unmittelbar vorgesetzte Kommandant
-
-desjenigen Angehörigen der Armee, gegen den sich die Beschwerde richtet. Richtet
-sie sich gegen mehrere, so ist der gemeinsame vorgesetzte Kommandant zuständig.
-Wenn sie sich gegen eine Militärbehörde richtet, so entscheidet die vorgesetzte Behörde.
-
-68
+80
+81
 
 38
 
+Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
+(AS 2004 729).
 Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan.
 2008 (AS 2007 6751).
 
@@ -2510,6 +2545,13 @@ Dienstreglement der Schweizerischen Armee
 
 510.107.0
 
+der Empfänger für die Behandlung nicht zuständig, so leitet er die Dienstbeschwerde
+unverzüglich an die zuständige Stelle weiter.
+2 Über die Dienstbeschwerde entscheidet der unmittelbar vorgesetzte Kommandant
+
+desjenigen Angehörigen der Armee, gegen den sich die Beschwerde richtet. Richtet
+sie sich gegen mehrere, so ist der gemeinsame vorgesetzte Kommandant zuständig.
+Wenn sie sich gegen eine Militärbehörde richtet, so entscheidet die vorgesetzte Behörde.
 3 Wenn die Beschwerdeinstanz an der angefochtenen Anordnung mitgewirkt hat
 
 oder in der Sache befangen ist, so leitet sie die Dienstbeschwerde zum Entscheid an
@@ -2552,7 +2594,13 @@ Wirkung der angefochtenen Anordnung aufschieben.
 2 Wer Dienstbeschwerde erhebt oder einen Beschwerdeentscheid anficht, darf des-
 
 wegen weder bestraft noch sonst benachteiligt werden.
+
+39
+
+510.107.0
 108
+
+Organisation und Verwaltung
 
 Verfahren
 
@@ -2564,13 +2612,6 @@ kann die Anhörung durch schriftliche Stellungnahmen ersetzt werden.
 
 rung Stellung nehmen und weitere Abklärungen beantragen, und sie können alle
 Beschwerdeakten einsehen, bevor der Entscheid gefällt wird.
-
-39
-
-510.107.0
-
-Organisation und Verwaltung
-
 3 Der Beschwerdeführer kann einen Beistand beiziehen oder sich vertreten lassen,
 
 soweit dies das Verfahren nicht unverhältnismässig verzögert.
@@ -2602,23 +2643,17 @@ Deren Entscheid kann beim VBS angefochten werden. Das VBS entscheidet endgültig
 2 Entscheide der kantonalen Militärbehörden können direkt beim VBS angefochten
 
 werden, wenn das kantonale Recht nicht den Weiterzug an die Kantonsregierung
-vorsieht.69
+vorsieht.82
 3 Entscheide der Vorinstanzen sind dem Anfechtungsschreiben beizulegen.
 4 Die Frist für die Anfechtung beträgt zehn Tage, gerechnet ab der Mitteilung des
 
 Entscheids. Der neue Entscheid soll wenn immer möglich innert zehn Tagen, ausser
-Dienst innert Monatsfrist gefällt werden. Im übrigen gelten die Bestimmungen über
+Dienst innert Monatsfrist gefällt werden. Im Übrigen gelten die Bestimmungen über
 Berechnung und Lauf der Fristen (Ziff. 106, Abs. 3–5), über die Wirkung der
 Dienstbeschwerde (Ziff. 107) und über das Verfahren (Ziff. 108, Abs. 1–3 und 5–7)
 auch für die Anfechtung des Beschwerdeentscheids.
 
-9. Kapitel: Militärstrafrecht
-In einem militärischen Verband muss Ordnung herrschen. Wer gegen die Ordnung
-verstösst oder gar eine nach Gesetz strafbare Handlung begeht, muss mit einer Strafe
-rechnen.
-Die Angehörigen der Armee sind dem Militärstrafrecht (Militärstrafgesetz, Militärstrafprozess) unterstellt: wenn sie im Militärdienst stehen, wenn sie ausserhalb des
-Dienstes in Uniform auftreten und wenn es um die Erfüllung ihrer ausserdienstlichen
-69
+82
 
 40
 
@@ -2629,6 +2664,12 @@ Dienstreglement der Schweizerischen Armee
 
 510.107.0
 
+9. Kapitel: Militärstrafrecht
+In einem militärischen Verband muss Ordnung herrschen. Wer gegen die Ordnung
+verstösst oder gar eine nach Gesetz strafbare Handlung begeht, muss mit einer Strafe
+rechnen.
+Die Angehörigen der Armee sind dem Militärstrafrecht (Militärstrafgesetz, Militärstrafprozess) unterstellt: wenn sie im Militärdienst stehen, wenn sie ausserhalb des
+Dienstes in Uniform auftreten und wenn es um die Erfüllung ihrer ausserdienstlichen
 Pflichten geht. Im Urlaub und ausserhalb des Dienstes gilt das Militärstrafrecht aber
 nur für Verfehlungen, die mit dem Militärdienst einen gewissen Zusammenhang
 haben.
@@ -2636,18 +2677,18 @@ Eine Besonderheit des Militärstrafrechts besteht darin, dass Ordnungswidrigkeit
 und geringfügige Verstösse gegen Strafbestimmungen disziplinarisch geahndet werden können. Wer im Militärdienst eine nicht besonders ins Gewicht fallende Verfehlung begeht, wird deswegen also nicht gleich dem Richter überwiesen. Er muss
 sich seinem Kommandanten gegenüber verantworten, der ihn kennt und auch die
 besonderen Umstände berücksichtigt, die der Militärdienst mit sich bringt.
-Disziplinarstrafen sind: Verweis, Ausgangssperre, Disziplinarbusse und Arrest.70
+Disziplinarstrafen sind: Verweis, Ausgangssperre, Disziplinarbusse und Arrest.83
 Eine Disziplinarstrafverfügung kann beim nächsthöheren Kommandanten angefochten werden. Der Beschwerdeentscheid dieses Kommandanten kann, wenn er auf
 Arrest oder Busse mit einem Betrag von 300 Franken oder mehr lautet, an den
-Ausschuss des Militärappellationsgerichts weitergezogen werden.71
-…72
+Ausschuss des Militärappellationsgerichts weitergezogen werden.84
+…85
 
 10. Kapitel: Schlussbestimmungen
-11073
+11086
 
 Aufhebung bisherigen Rechts
 
-Das Dienstreglement der Schweizerischen Armee (DR 80) vom 27. Juni 197974 wird
+Das Dienstreglement der Schweizerischen Armee (DR 80) vom 27. Juni 197987 wird
 aufgehoben.
 111
 
@@ -2655,11 +2696,11 @@ Inkrafttreten
 
 Dieses Dienstreglement tritt am 1. Januar 1995 in Kraft.
 
-70
-71
-72
-73
-74
+83
+84
+85
+86
+87
 
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 (AS 2004 729).
@@ -2677,9 +2718,9 @@ Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004
 
 Organisation und Verwaltung
 
-Anhang 175
+Anhang 188
 
-75
+88
 
 42
 
@@ -2690,7 +2731,7 @@ Aufgehoben durch Ziff. VI Bst. a der V vom 29. Okt. 2003, mit Wirkung seit
 
 Dienstreglement der Schweizerischen Armee
 
-Anhang 276
+Anhang 289
 (1. Kap. Ziff. 2 Abs. 1 zweiter Satz)
 
 Besondere Bestimmungen für den Friedensförderungsdienst
@@ -2727,7 +2768,7 @@ Begriffe
 tionen im internationalen Rahmen. Er wird grundsätzlich unbewaffnet geleistet.
 2 Wer Friedensförderungsdienst leistet, ist Angehöriger der Armee.
 
-76
+89
 
 Eingefügt durch Ziff. III der V vom 9. Sept. 1998 (AS 1998 2288). Bereinigt durch
 Ziff. II der V vom 19. Dez. 2003 (AS 2004 729) und Ziff. IV Bst. b der V vom
