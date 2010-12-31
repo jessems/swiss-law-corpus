@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.511.1"
 title: "Ordonnance concernant les unités de soins psychiatriques"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/49232/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9293"
 format: "pdf"
 ---
@@ -29,10 +29,9 @@ arrête :
 SECTION 1 : Généralités
 But
 
-Article premier
-La présente ordonnance règle l’organisation, la
+Article premier13) La présente ordonnance règle l’organisation, la
 coordination et la gestion des unités de soins psychiatriques du secteur
-public.
+public, à savoir les unités qui sont rattachées au Centre médicopsychologique.
 
 Mission
 
@@ -87,16 +86,17 @@ c) Tâches
 
 Art. 6 1 Le Centre médico-psychologique organise et prend en charge :
 a) les soins psychiatriques ambulatoires;
-b) les soins psychiatriques en hôpital général, en hôpitaux de jour ainsi
-que dans les homes, institutions éducatives, ateliers protégés et
-autres institutions à vocation psychiatrique;
+b)13) les soins psychiatriques en hôpital général, en hôpitaux de jour ainsi
+que dans les institutions éducatives, ateliers protégés et autres
+institutions à vocation psychiatrique;
 c) l’admission des personnes gravement malades en clinique
 psychiatrique;
-d) les secteurs particuliers de la psychiatrie tels que pédopsychiatrie,
-gérontopsychiatrie, soins aux alcooliques, aux toxicomanes, aux
+d)13) les secteurs particuliers de la psychiatrie tels que pédopsychiatrie,
+psychogériatrie, soins aux alcooliques, aux toxicomanes, aux
 épileptiques, etc.;
 e) la psychiatrie administrative et juridique;
-f) la formation postgraduée et continue spécifique, et l’encouragement
+f)
+la formation postgraduée et continue spécifique, et l’encouragement
 ou la collaboration à des projets de recherche.
 2
 
@@ -126,20 +126,25 @@ et le Centre médico-psychologique.
 2
 
 Les unités de soins psychiatriques sont des établissements hospitaliers
-au sens de la loi sur les hôpitaux.
+au sens de la loi sur les hôpitaux5). Demeurent réservées les unités de
+vie de psychogériatrie soumises à la législation sur l'organisation
+gérontologique.13)
 b) Moyens
 
 Art. 9 Pour accomplir leurs tâches, les unités de soins psychiatriques
 disposent :
-a) de services de soins ambulatoires, également capables d’assumer la
-psychiatrie de liaison;
+a)
+
+de services de soins ambulatoires, également capables d’assumer
+la psychiatrie de liaison;
 b) de structures dites intermédiaires telles que des hôpitaux de jour ou
 de nuit, des foyers, des appartements protégés ou des ateliers
 protégés;
-c) de centres hospitaliers de soins aigus ou chroniques permettant
-égale ment d’accueillir des personnes sous le coup d’une mesure de
-privation de liberté à des fins d’assistance.
-
+13)
+c) d'unités hospitalières de soins aigus et d'unités de vie de
+psychogériatrie permettant également d’accueillir des personnes au
+bénéfice d’une mesure de privation de liberté à des fins
+d’assistance.
 c) Collaboration
 
 1
@@ -208,7 +213,9 @@ personnel6) demeurent réservées.
 5
 
 Pour le surplus, les unités de soins psychiatriques se conforment aux
-dispositions de la législation hospitalière cantonale.
+dispositions de la législation hospitalière cantonale. Demeurent
+réservées les unités de vie de psychogériatrie soumises à la législation
+sur l'organisation gérontologique.13)
 
 4
 
@@ -228,8 +235,8 @@ Bâtiments,
 équipement
 
 Art. 14 1 L’Etat construit et entretient les bâtiments nécessaires à
-I’ensemble des tâches relevant de la psychiatrie; il les dote de
-l’équipement nécessaire.
+I’ensemble des tâches relevant de la psychiatrie du secteur public; il les
+dote de l’équipement nécessaire.13)
 2
 
 L’Etat peut louer des bâtiments pour autant que cette solution soit plus
@@ -296,15 +303,17 @@ Centre médico-psychologique.
 3
 
 Demeurent réservés les cas des unités dont l'exploitation est confiée à
-des tiers.11)
+des tiers ainsi que les unités de vie de psychogériatrie soumises à la
+législation sur l'organisation gérontologique.11)13)
 SECTION 5 : Financement et gestion
 Dépenses de
 construction et
 d'équipement
 
 Art. 18 1 Les dépenses de construction et d’équipement en matière de
-structures psychiatriques sont entièrement assumées par I'Etat,
-conformément aux dispositions de l’article 78 de la loi sur les hôpitaux.
+structures psychiatriques du secteur public sont entièrement assumées
+par I'Etat, conformément aux dispositions de l’article 78 de la loi sur les
+hôpitaux5).13)
 2
 
 Demeurent réservées les dispositions constitutionnelles en matière de
@@ -379,6 +388,9 @@ Introduit par le ch. l de l'ordonnance du 15 décembre 2009, en vigueur depuis l
 12)
 Nouvelle teneur selon le ch. l de l'ordonnance du 15 décembre 2009, en vigueur
 depuis le 1er janvier 2010
+13)
+Nouvelle teneur selon l'article 95 de l'ordonnance du 14 décembre 2010 sur
+l'organisation gérontologique (RSJU 810.411), en vigueur depuis le 1er janvier 2011
 2)
 
 7
