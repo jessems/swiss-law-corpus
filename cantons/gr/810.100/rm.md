@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "810.100"
 title: "Wasserrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/41697/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41701/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7936"
 format: "pdf"
 ---
@@ -26,58 +26,54 @@ vischnancas ed il chantun cun forza electrica.
 Art. 2
 Intent
 Questa lescha ha l'intent da:
-a) d'utilisar raziunalmain la forza idraulica indigena a favur da las
+a) utilisar raziunalmain la forza idraulica indigena a favur da las
 vischnancas, da las regiuns e dal chantun;
-b) d'optimar e d'augmentar la prestaziun da las ovras idraulicas
-existentas;
-c) da cumplettar las forzas idraulicas en moda raschunaivla per
-l'economia e giustifitgabla per l'ambient;
-d) da proveder il chantun en moda segira, suffizienta e per gronda part
+b) optimar ed augmentar la prestaziun da las ovras idraulicas existentas;
+c) cumplettar las forzas idraulicas en moda raschunaivla per l'economia
+e giustifitgabla per l'ambient;
+d) proveder il chantun en moda segira, suffizienta e per gronda part
 autonoma cun energia uschè favuraivla sco pussaivel;
-e) da coordinar ils interess da las vischnancas, da las regiuns e dal
-chantun e drizzar quels sche pussaivel vers ina finamira communabla
-sco er
-f) da reglar las cumpetenzas entaifer il chantun, mantegnend
-l'autonomia communala.
+e) coordinar ils interess da las vischnancas, da las regiuns e dal chantun
+e drizzar quels sche pussaivel vers ina finamira communabla sco er
+f) reglar las cumpetenzas entaifer il chantun, mantegnend l'autonomia
+communala.
 Art. 3
 Las indicaziuns davart las persunas e davart las funcziuns en questa lescha Egualitad da las
 sa refereschan ad omaduas schlattainas uschenavant ch'i na resulta nagut schlattainas
 auter or dal senn da questa lescha.
 Art. 4
 1
-Las auas (flums, lais, uals) che na sa chattan cumprovadamain betg en Proprietad
+Las auas (flums, lais, auals) che na sa chattan cumprovadamain betg en Proprietad
 proprietad privata èn destinadas al diever general.
-
+2
+Ellas èn proprietad da las vischnancas sin il territori da las qualas ellas sa
+chattan e suttastattan – areguard lur utilisaziun per far ovras idraulicas – a
+las disposiziuns da questa lescha.
 1) M dals 13 da zercladur 1994, 193; PCG 1994/95, 334 (1. lectura), 697 (2.
 
 lectura)
-1-1-2010
+1-1-2011
 
 1
 
 810.100
 
 Lescha davart il dretg da las auas dal chantun Grischun
-Ellas èn proprietad da las vischnancas sin il territori da las qualas ellas sa
-chattan e suttastattan – areguard lur utilisaziun per far ovras idraulicas – a
-las disposiziuns da questa lescha.
-
-2
 
 Cussegliaziun da
 las vischnancas
+
+Art. 5
+1 1)
+Il chantun cusseglia las vischnancas sin giavisch en dumondas da
+l'utilisaziun da la forza idraulica.
+2
+Per regla è questa cussegliaziun dal chantun gratuita.
 
 Noziuns
 
 Concessiun dal
 dretg d'utilisaziun
-
-Art. 5
-1)Il chantun cusseglia las vischnancas sin giavisch en dumondas da
-l'utilisaziun da la forza idraulica.
-2
-Per regla è questa cussegliaziun dal chantun gratuita.
-1
 
 Art. 6
 En questa lescha signifitgeschan:
@@ -112,6 +108,7 @@ CUMPETENZAS
 Art. 7
 Las vischnancas pon trair a niz sezzas la forza idraulica da lur auas u dar
 tras concessiun il dretg d'utilisaziun a terzas persunas.
+
 1) versiun tenor l'art. 19 da la lescha davart il provediment d'electricitad, DG
 
 812.100; entrà en vigur il 1. da settember 2009
@@ -122,7 +119,7 @@ tenor l'art. 19 da la lescha davart il provediment d'electricitad, DG
 
 2
 
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -178,7 +175,7 @@ transferir concessiuns, per conceder prolungaziuns dal termin da
 2) DG 110.100
 3) abolì tenor il conclus dal pievel dals 7da favrer 1999; vesair A tar l'art. 11 al. 1
 
-1-1-2010
+1-1-2011
 
 3
 
@@ -211,7 +208,7 @@ Collaudaziun
 Art. 13 1)
 Davart la participaziun dal chantun ad interpresas d'implants electrics decida:
 a) en cas da l'emprima participaziun: il cussegl grond. Questa decisiun è
-definitiva.
+definitiva;
 b) en cas da l'augment d'ina participaziun existenta: da la regenza.
 Questa decisiun è definitiva.
 Art. 14
@@ -248,7 +245,7 @@ areguard las cumpetenzas cf. las explicaziuns tenor la missiva da la regenza dal
 
 4
 
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -302,7 +299,7 @@ ha la vischnanca – cun accordar sco er cun transferir ina concessiun – da
 preferir quel candidat che resguarda il meglier ils interess publics e che
 garantescha l'utilisaziun la pli cunvegnenta.
 
-1-1-2010
+1-1-2011
 
 5
 
@@ -380,7 +377,7 @@ sto l'inventari vegnir actualisà cuntinuadamain.
 In'alienaziun da parts da l'implant ch'èn engrevgiadas da la scadenza da
 la concessiun durant che la concessiun vala, dovra il consentiment da las
 vischnancas concessiunaras e dal chantun.
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -438,7 +435,7 @@ las vischnancas ed il chantun sa participar sin dumonda a las investiziuns.
 2
 La participaziun finanziala vegn calculada sin fundament d'in plan da
 tschains e d'amortisaziun stipulà cun il concessiunari.
-1-1-2010
+1-1-2011
 
 7
 
@@ -504,7 +501,7 @@ prolungà.
 
 8
 
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -552,21 +549,21 @@ concessiunaras ed al chantun mintg'onn ina taglia sin implants da implants
 pumpadi
 pumpadi.
 2
-Quella importa per las vischnancas e per il chantun mintgamai rp. 0.075
-per kWh energia pumpada impundida, minimalain dentant fr. 1.–/kW per
-implants cun ina prestaziun da pumpa installada da 50 u dapli megawats
-(MW) e fr. 0.25 /kW per implants da pumpadi pli pitschens. Per implants
-da pumpadi cun ina prestaziun da pumpa installada da main che 1 MW na
-vegn pretendida nagina taglia.
+Quella importa per las vischnancas e per il chantun mintgamai 0.075
+raps/kWh energia pumpada impundida, minimalain dentant 1.– franc/kW
+per implants cun ina prestaziun da pumpa installada da 50 u dapli
+megawatts (MW) e 0.25 francs/kW per implants da pumpadi pli pitschens.
+Per implants da pumpadi cun ina prestaziun da pumpa installada da main
+che 1 MW na vegn pretendida nagina taglia.
 3
 Durant ils emprims 3 onns da manaschi po la regenza reducir la tariffa
 minimala dad 1.– franc/kW tenor l'alinea 2 per il chantun per
 maximalmain la mesadad.
 1) versiun tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 11 al. 1
 2) versiun tenor il conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 11 al. 1
-3) integraziun tenor conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 11 al. 1
+3) integrà tenor conclus dal pievel dals 7 da favrer 1999; vesair A tar l'art. 11 al. 1
 
-1-1-2010
+1-1-2011
 
 9
 
@@ -605,21 +602,21 @@ concessiuns supplementaras, da transferir u da midar talas, han da metter a
 disposiziun al chantun – malgrà ils dretgs da las vischnancas sin energia
 gratuita ed energia da preferenza – per l'utilisaziun en il chantun in
 pertschient da la prestaziun e da la producziun d'energia da las ovras ch'il
-il conclus d'approvaziun pertutga, cunter il pajament d'ina part
+conclus d'approvaziun pertutga, cunter il pajament d'ina part
 correspundenta vi dals custs annuals. L'energia che vegn cedida dal
 concessiunari en il chantun na sto betg vegnir quintada cun eruir la
 dimensiun dal dretg da retrair energia.
 2
-L'interpresa d'implants electics po disponer libramain da la prestaziun e
+L'interpresa d'implants electrics po disponer libramain da la prestaziun e
 da la lavur che n'è betg vegnida retratga dal chantun.
 Art. 37
+1
 Per la taxaziun, per la procedura da contestaziun e per la procedura
 penala areguard la taglia sin ovras idraulicas e sin implants da pumpadi
-vegnan applitgadas las disposiziun da la lescha chantunala da taglia
+vegnan applitgadas las disposiziuns da la lescha chantunala da taglia
 confurm al senn 1).
 2
 La regenza regla ils detagls.
-1
 
 6.
 Scadenza
@@ -640,7 +637,7 @@ vegnir declerada da la regenza sco persa, sch'il concessiunari:
 
 10
 
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -698,7 +695,7 @@ bains immobigliars che servan al manaschi da l'implant ed ils dretgs a
 bains immobigliars esters, gratuitamain e libers da chargias mez e mez al
 chantun ed a las vischnancas.
 
-1-1-2010
+1-1-2011
 
 11
 
@@ -769,7 +766,7 @@ concessiun e da las renovaziuns.
 Il departament cumpetent e las vischnancas pon prender invista da las
 actas da taglia dals concessiunaris.
 
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -824,7 +821,7 @@ la dumonda da renovaziun. Sch'ellas n'observan betg quest termin, vegn la
 durada da la concessiun existenta prolungada per la durada dal
 surpassament dal termin.
 
-1-1-2010
+1-1-2011
 
 13
 
@@ -871,8 +868,7 @@ vischnancas pertutgadas.
 Resalvada resta la concessiun obligatorica tenor l'artitgel 12, tar la quala
 i sto vegnir realisada mo la procedura per approvar la concessiun.
 
-b)
-concessiunament
+b) concessiunament
 
 1
 
@@ -912,7 +908,7 @@ lieu.
 
 14
 
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -970,10 +966,10 @@ dretg da prender invista da las actas da las persunas legitimadas da far recurs.
 
 1) versiun
 
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3325; entrà en vigur il 1. da schaner 2007
 
-1-1-2010
+1-1-2011
 
 15
 
@@ -1037,13 +1033,13 @@ federala davart l'expropriaziun. 2)
 
 1) versiun
 
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3325; entrà en vigur il 1. da schaner 2007
 2) CS 711
 
 16
 
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -1061,30 +1057,28 @@ Disposiziuns penalas 2)
 
 Art.
 
-72 3)
-
-Art.
-
-73 4)
-
-Art.
-
-74 5)
+72 – 74 3)
 
 810.100
 
 Art. 75
-1
-Cuntravenziuns cunter la lescha qua avant maun, cunter sias disposiziuns 6 )1. disposiziuns
-executivas e cunter las disposiziuns e decisiuns che sa basan sin quellas, penalas
-a) multas
-vegnan chastiadas da la regenza cun ina multa da fin 100 000 francs.
+1 5)
+Cuntravenziuns cunter la lescha qua avant maun, cunter sias dispo- 4 )1. disposiziuns
+siziuns executivas e cunter las disposiziuns e decisiuns che sa basan sin penalas
+a) multa
+quellas, vegnan chastiadas dal departament ch'è cumpetent per
+l'utilisaziun da la forza idraulica cun ina multa da fin 100 000 francs.
 2
 Cuntravenziuns per negligientscha, l'emprova e la cumplicitad èn
 chastiablas.
-3
+3 6)
+En cas levs poi vegnir desistì d'in chasti.
+4 7)
+La procedura sa drizza tenor las disposiziuns da la lescha davart la
+giurisdicziun administrativa.
+5 8)
 Resalvà resta il dretg da la regenza da declerar la concessiun sco persa,
-sco er il dretg da l'execuziun d'uffizi.
+persa, sco er il dretg da l'execuziun d'uffizi.
 Art. 76
 1
 Sche las cuntravenziuns vegnan comessas cun effect per ina persuna b) persunas
@@ -1095,19 +1089,22 @@ Il chasti dals organs u dals represchentants che ageschan resta resalvà.
 
 1) abolì
 
-tenor l'art. 19 da la lescha davart il provediment d'electricitad, DG
-812.100; entrà en vigur il 1. da settember 2009
+tenor l'art. 19 da la lescha davart il provediment d'electricitad,
+DG 812.100; entrà en vigur il 1. da settember 2009
 2) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3325; entrà en vigur il 1. da schaner 2007
-3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
+3) abolì tenor l'agiunta tar la lescha davart la giurisdicziun administrativa (LGA);
 CUL 2006, FUC 3325; entrà en vigur il 1. da schaner 2007
-4) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
-CUL 2006, FUC 3325; entrà en vigur il 1. da schaner 2007
-5) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
-CUL 2006, FUC 3325; entrà en vigur il 1. da schaner 2007
-6) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+4) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3325; entrà en vigur il 1. da schaner 2007
-1-1-2010
+5) versiun tenor la cifra 22 da l'agiunta tar la LItCPP, FUC 2010, 2441; entrà en
+vigur il 1. da schaner 2011
+6) integrà tenor la cifra 22 da l'agiunta tar la LItCPP, FUC 2010, 2441; entrà en
+vigur il 1. da schaner 2011
+7) integrà tenor la cifra 22 da l'agiunta tar la LItCPP, FUC 2010, 2441; entrà en
+vigur il 1. da schaner 2011
+8) nova numeraziun da l'alinea en consequenza da l'integraziun dals alineas 3 e 4
+1-1-2011
 
 17
 
@@ -1173,7 +1170,7 @@ Questa lescha vegn applitgada per concessiuns existentas, sch'i na vegnan
 betg violads tras quai dretgs bain acquistads.
 1) versiun
 
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3325; entrà en vigur il 1. da schaner 2007
 2) DG 810.110
 3) vDG 1018 e midadas en la CUL tenor il register da materias dal DG
@@ -1181,7 +1178,7 @@ tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 
 18
 
-1-1-2010
+1-1-2011
 
 Lescha davart il dretg da las auas dal chantun Grischun
 
@@ -1204,14 +1201,15 @@ da matg 1954 valan las disposiziuns da scadenza da la concessiun tenor
 questa lescha.
 Art. 84
 L'attest d'assicuranza tenor l'artitgel 27 alinea 2 sto vegnir cumprovà per d) obligaziun
-in'
+ina
 ovras existentas e per ovras en construcziun entaifer 2 onns dapi che la d'avair
 assicuranza
 lescha è entrada en vigur.
 Art. 85
 Tar concessiuns existentas sto l'inventari da las parts da l'implant ch'èn e) obligaziun da
+ina
 engrevgiadas da la scadenza da la concessiun tenor l'artitgel 25 alinea 1 far
-in'inventarisaziun
+inventarisaziun
 vegnir inoltrà al departament cumpetent entaifer 2 onns dapi che la lescha
 è entrada en vigur.
 Art. 86
@@ -1221,6 +1219,6 @@ vegnida acceptada dal pievel.
 
 1) messa en vigur cun CR dals 27 da settember 2005 per il 1. da schaner 2006
 
-1-1-2010
+1-1-2011
 
 19
