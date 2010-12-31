@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/175494/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/175495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31430"
 format: "pdf"
 ---
@@ -100,17 +100,14 @@ c) 1 représentant d'AgriGenève. (4)
 
 Art. 14(2) Autorité de recours
 Les décisions du département et de la commission d’affermage agricole, prises en vertu des articles 11 et 12 de la présente loi, peuvent faire l’objet d’un recours, dans les 30 jours,
-auprès du Tribunal administratif.
+auprès de la chambre administrative de la Cour de justice (12).
 Art. 15 Emoluments et frais
 1 Le département ainsi que la commission perçoivent un émolument de 20 F à 500 F, pouvant se monter exceptionnellement jusqu’à 1 000 F.
 2 L’autorité de recours visée à l’article 14, perçoit un émolument de 100 F à 1 000 F.
 3 L’émolument est fixé en tenant compte de l’importance de l’affaire traitée et du temps consacré à son examen.
 4 Les frais de chancellerie et d’expertise peuvent être ajoutés aux émoluments.
-Art. 16 Procédure accélérée
-1 Le Tribunal de première instance et, en cas d’appel, la Cour de justice statuent par voie de procédure accélérée sur tous les litiges relatifs au bail à ferme autres que ceux
-expressément mentionnés dans les articles précédents.
-2 Les faits sont établis d’office.
-3 Pour le surplus, les articles 337 à 346 de la loi de procédure civile, du 10 avril 1987, relatifs à la procédure accélérée sont applicables.
+Art. 16(11) Autres litiges
+Le code de procédure civile suisse est applicable aux litiges relatifs au bail à ferme agricole qui ne sont pas expressément mentionnés dans les articles précédents.
 Art. 17(6)
 
 Chapitre IV Dispositions finales et transitoires
@@ -161,9 +158,13 @@ Entrée en vigueur
 
 18.05.2010
 02.07.2010
+28.11.2010
+01.01.2011
 
 18.05.2010
 31.08.2010
+01.01.2011
+01.01.2011
 
 a. approuvée par le Conseil fédéral
 le 03.11.1988
@@ -182,3 +183,5 @@ a. : 11/c (d. : 11/d-f >> 11/c-e), 12/b
 (d. : 12/c-e >> 12/b-d)
 9. n.t. : rectification selon 7C/1, B 2 05 (11)
 10. n.t. : 13/4
+11. n.t. : 16
+12. n.t. : rectification selon 7C/1, B 2 05 (14)
