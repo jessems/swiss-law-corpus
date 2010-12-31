@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/810.1-061.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/810.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -362,19 +362,19 @@ In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemä
 
 Von den allgemeinen Bestimmungen über die Berufe im Gesundheitswesen werden die §§ 12, 15 und 16 sinngemäss angewendet.
 
-## 2. Abschnitt: Spital- und Pflegeheimplanung
+## 2. Abschnitt: Spitalplanung[^8]
 
-###### § 41 Spital- und Pflegeheimlisten
+###### § 41[^8] Spitallisten
 
-<sup>1</sup> Der Regierungsrat erstellt eine bedarfsgerechte Planung, die als Grundlage für die von ihm zu erlassenden Spital- und Pflegeheimlisten gemäss dem Bundesgesetz über die Krankenversicherung[^5] dient. Die Planung umfasst die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinische Prävention, Rehabilitation und eine auch Sterbebegleitung umfassende Palliation.
+<sup>1</sup> Der Regierungsrat erstellt eine bedarfsgerechte Planung, die als Grundlage für die von ihm zu erlassenden Spitallisten gemäss dem Bundesgesetz über die Krankenversicherung[^5] dient. Die Planung umfasst die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinischer Prävention, Rehabilitation und eine auch Sterbebegleitung umfassende Palliation.
 
-<sup>2</sup> Die Direktion kann die Leistungsaufträge der Spital- und Pflegeheimlisten in Vereinbarungen mit den Leistungserbringern spezifizieren und quantifizieren. Kommt keine Einigung zu Stande, setzt die Direktion die Detaillierung der Leistungsaufträge in einer anfechtbaren Verfügung fest.
+<sup>2</sup> Die Direktion kann die Leistungsaufträge der Spitallisten in Vereinbarungen mit den Leistungserbringern spezifizieren und quantifizieren. Kommt keine Einigung zustande, setzt die Direktion die Detaillierung der Leistungsaufträge in einer anfechtbaren Verfügung fest.
 
 <sup>3</sup> Hält sich eine Institution nicht an die Leistungsaufträge, kann die Direktion allfällige Staatsbeiträge kürzen.
 
-###### § 42 Datenerhebung
+###### § 42[^8] Datenerhebung
 
-Die Direktion kann bei Institutionen der Spital- und Pflegeheimlisten Daten erheben und Unterlagen einsehen, soweit dies für den Vollzug der Gesetzgebung erforderlich ist.
+Die Direktion kann bei Institutionen der Spitallisten Daten erheben und Unterlagen einsehen, soweit dies für den Vollzug der Gesetzgebung erforderlich ist.
 
 ###### § 43 Organisatorische Vorschriften
 
@@ -577,7 +577,7 @@ Tabakautomaten, die der Regelung von § 48 Abs. 5 widersprechen, sind spätesten
 
 ###### § 64[^8] Aufhebung
 
-Die Bestimmungen des Gesetzes über das Gesundheitswesen vom 4. November 1962 werden mit Ausnahme der §§ 17, 39, 39 a, 40, 59, 59 a–59 f sowie 83 lit. a und b aufgehoben.
+Die Bestimmungen des Gesetzes über das Gesundheitswesen vom 4. November 1962 werden mit Ausnahme der §§ 17, 39, 40, 40 a, 59 sowie 83 lit. a und b aufgehoben.
 
 ###### § 65 Komplementärmedizin
 
@@ -640,28 +640,30 @@ Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fach
 
 Die Ärzte ausserhalb der Städte Zürich und Winterthur sind berechtigt, mit Bewilligung der Direktion des Gesundheitswesens eine Privatapotheke zu führen.
 
-###### § 39[^6] Aufgaben von Staat und Gemeinden
+###### § 39[^7] Aufgaben von Kanton und Gemeinden
 
-<sup>1</sup> Der Staat errichtet und betreibt zentrale Kantonsspitäler, Heil- und Pflegeanstalten für psychisch Kranke und Spezialkrankenhäuser, deren Einzugsgebiet sich über den ganzen Kanton erstreckt.
+<sup>1</sup> Der Kanton errichtet und betreibt Spitäler, deren Einzugsgebiet sich über den ganzen Kanton oder grosse Teile davon erstreckt (überregionale Spitäler).
 
-<sup>2</sup> Die Errichtung und der Betrieb anderer Spitäler und Krankenheime sind Sache der Gemeinde. Als Krankenheime gelten auch Pflegeabteilungen in Altersheimen.[^2]
+<sup>2</sup> Die Errichtung und der Betrieb anderer Spitäler ist Sache der Gemeinde.
 
-<sup>3</sup> Die Wohngemeinde des Versicherten trägt den vom Bundesrecht vorgeschriebenen Anteil der öffentlichen Hand an der Finanzierung der stationären Spitalbehandlung von obligatorisch Krankenversicherten mit Wohnsitz im Kanton Zürich in den Halbprivat- und Privatabteilungen der Krankenhäuser.
+<sup>3</sup> Die Wohngemeinde des Versicherten trägt den vom Bundesrecht vorgeschriebenen Anteil der öffentlichen Hand an der Finanzierung der stationären Spitalbehandlung von obligatorisch Krankenversicherten mit Wohnsitz im Kanton Zürich in den Halbprivat- und Privatabteilungen der Spitäler.
 
-<sup>4</sup> Der Regierungsrat kann für die Umsetzung der bedarfsgerechten Planung der Spital- und Pflegeheimversorgung nach Massgabe der Bestimmungen über die Krankenversicherung einzelne Gemeinden zur Zusammenarbeit in einem Zweckverband verpflichten.[^7]
+<sup>4</sup> Der Regierungsrat kann für die Umsetzung der bedarfsgerechten Planung der Spitalversorgung nach Massgabe der Bestimmungen über die Krankenversicherung einzelne Gemeinden zur Zusammenarbeit verpflichten.
 
-###### § 39a[^8]
+<sup>5</sup> Der Regierungsrat legt den nach der Bundesgesetzgebung über die Krankenversicherung für alle Kantonseinwohner geltenden Anteil der öffentlichen Hand an den Vergütungen der Leistungen der Spitäler fest.
 
-###### § 40[^1] Staatsbeiträge und Beiträge an Krankenhäuser mit kantonaler Trägerschaft
+###### § 39a[^2]
 
-<sup>1</sup> Der Staat leistet Kostenanteile an die Investitionen und den Betrieb der den Bedürfnissen der Bevölkerung dienenden Krankenhäuser. Die Kostenanteile richten sich nach der finanziellen Leistungsfähigkeit der Gesuchsteller. Sie betragen:
+###### § 40[^7] Beitragsleistungen an Spitäler
 
-- a. bis zu 90% der beitragsberechtigten Ausgaben der Gemeinden für kommunale und regionale Krankenhäuser,
-- b. bis zu 100% der beitragsberechtigten Ausgaben für überregionale öffentliche Krankenhäuser und gemeinnützige private Krankenhäuser.
+<sup>1</sup> Der Kanton leistet Kostenanteile an die Investitionen und den Betrieb der den Bedürfnissen der Bevölkerung dienenden Spitäler. Die Kostenanteile richten sich nach der finanziellen Leistungsfähigkeit der Gesuchsteller. Sie betragen:
 
-<sup>2</sup> Der Staat richtet den Gemeinden Kostenanteile an ihre Leistungen nach § 39 Abs. 3 aus. Die Höhe des Kostenanteils richtet sich nach dem Finanzkraftindex der Wohngemeinde und dem für sie anwendbaren Staatsbeitragssatz für kommunale und regionale Spitäler.[^4]
+- a. bis zu 90% der beitragsberechtigten Ausgaben der Gemeinden für kommunale und regionale Spitäler,
+- b. bis zu 100% der beitragsberechtigten Ausgaben für überregionale öffentliche und gemeinnützige private Spitäler.
 
-###### § 40a[^3] Gebühren und Taxen
+<sup>2</sup> Der Kanton richtet den Gemeinden Kostenanteile an ihre Leistungen nach § 39 Abs. 3 aus. Die Höhe des Kostenanteils richtet sich nach dem Finanzkraftindex der Wohngemeinde und dem für sie anwendbaren Staatsbeitragssatz für kommunale und regionale Spitäler.
+
+###### § 40a[^1] Gebühren und Taxen
 
 <sup>1</sup> Die Leistungen der kantonalen und der von den Gemeinden betriebenen öffentlichrechtlichen Spitäler sind gebührenpflichtig.
 
@@ -676,61 +678,11 @@ Die Ärzte ausserhalb der Städte Zürich und Winterthur sind berechtigt, mit Be
 
 <sup>4</sup> Für die kantonalen Spitäler ohne eigene Rechtspersönlichkeit erlässt der Regierungsrat eine Taxordnung.
 
-###### § 59[^9] Staatsbeiträge an akut Kranke bei Platzmangel
+###### § 59[^7] Staatsbeiträge an akut Kranke bei Platzmangel
 
-An akut Kranke, die wegen Platzmangels in den allgemeinen Abteilungen des Universitätsspitals, des Kantonsspitals Winterthur oder der kantonalen psychiatrischen Kliniken in Krankenhäuser mit höheren Taxen eingewiesen werden müssen, kann der Staat einen angemessenen Beitrag an die Mehrkosten ausrichten.
+An akut Kranke, die wegen Platzmangels in den allgemeinen Abteilungen des Universitätsspitals, des Kantonsspitals Winterthur oder der kantonalen psychiatrischen Kliniken in Spitäler mit höheren Taxen eingewiesen werden müssen, kann der Kanton einen angemessenen Beitrag an die Mehrkosten ausrichten.
 
-###### § 59a[^10] Spitalexterne Pflege – a. Aufgaben der Gemeinden
-
-<sup>1</sup> Die Gemeinden sorgen für eine fachgerechte spitalexterne Kranken- und Gesundheitspflege (Spitex) ihrer Wohnbevölkerung durch
-
-- a. eigene Spitex-Institutionen,
-- b. Mitgliedschaft in Zweckverbänden mit eigenen Spitex-Institutionen,
-- c. Beteiligung an der Trägerschaft von anderen Spitex-Institutionen,
-- d. vertragliche Verpflichtung Dritter.
-
-<sup>2</sup> Das Angebot umfasst neben dem Leistungsbereich der Pflege-Pflichtleistungen der Sozialversicherungsgesetzgebung auch die notwendigen Dienste im hauswirtschaftlichen und betreuerischen Bereich für Personen, die wegen Krankheit, Mutterschaft, Unfall oder Behinderung nicht in der Lage sind, ihren Haushalt selbstständig zu führen.
-
-<sup>3</sup> Der Regierungsrat erlässt nach Anhörung der Gemeinden und des Fachverbandes der kantonalen Spitex-Institutionen Richtlinien über das Angebot gemäss Abs. 2 und die Qualität der Leistungserbringung. Er kann entsprechende Verbandsrichtlinien verbindlich erklären.
-
-###### § 59b[^10] b. Staatsbeiträge
-
-<sup>1</sup> Der Staat entrichtet pauschalierte Kostenanteile an die von den Gemeinden betriebenen oder beauftragten Spitex-Institutionen für Leistungen nach § 59 a Abs. 2.
-
-<sup>2</sup> Die Höhe der Kostenanteile ergibt sich aus der Multiplikation folgender Faktoren:
-
-- a. Zahl der in der Spitex-Institution geleisteten Leistungsstunden pro Leistungsbereich,
-- b. Stundenpauschale des betreffenden Leistungsbereichs,
-- c. Staatsbeitragssatz gemäss § 59 d.
-
-<sup>3</sup> Die Direktion des Gesundheitswesens legt für Pflege-Pflichtleistungen und für nichtpflegerische Spitex-Leistungen separate Stundenpauschalen fest.
-
-<sup>4</sup> Die Höhe der Stundenpauschalen orientiert sich an den durchschnittlichen ungedeckten Kosten pro Leistungsstunde gemäss § 59 c aller beitragsberechtigten Spitex-Institutionen im betreffenden Bereich.
-
-###### § 59c[^10] c. Ungedeckte Kosten
-
-<sup>1</sup> Die durchschnittlichen ungedeckten Kosten pro Leistungsstunde entsprechen dem durchschnittlichen anrechenbaren Aufwand pro Leistungsstunde abzüglich
-
-- a. der durchschnittlichen Leistungen gemäss Tarifen der Sozialversicherer im Bereich der Pflege-Pflichtleistungen,
-- b. der höchstzulässigen Eigenleistungen der Leistungsbezügerinnen und -bezüger gemäss § 59 e im Bereich der nichtpflegerischen Spitex-Leistungen.
-
-<sup>2</sup> Der durchschnittliche anrechenbare Aufwand pro Leistungsstunde ergibt sich aus den Kostenrechnungen des Rechnungsjahres, das dem Jahr der Beitragsfestlegung vorausgeht. Anrechenbar sind nur solche Kosten, die bei einer wirtschaftlichen Betriebsführung anfallen.
-
-<sup>3</sup> Bei den Berechnungen kann auf eine repräsentative Stichprobe abgestellt werden.
-
-###### § 59d[^10] d. Staatsbeitragssatz
-
-<sup>1</sup> Der Staatsbeitragssatz gemäss § 59 b Abs. 2 lit. c ist nach den Finanzkraftindizes der Wohngemeinden der Leistungsbezügerinnen und -bezüger abgestuft und beträgt zwischen 25 und 50%.
-
-<sup>2</sup> Er wird vom Regierungsrat in der Verordnung festgesetzt.
-
-###### § 59e[^10] e. Höchstbelastung der Leistungsbezügerinnen und -bezüger
-
-Für nichtpflegerische Spitex-Leistungen können den Leistungsbezügerinnen und -bezügern Eigenleistungen von höchstens 50% des durchschnittlich anrechenbaren Aufwands pro Leistungsstunde in Rechnung gestellt werden.
-
-###### § 59f[^10] f. Datenerhebung und Einsicht in Unterlagen
-
-Die Direktion des Gesundheitswesens kann bei den Gemeinden und den beitragsberechtigten Spitex-Institutionen regelmässig Daten erheben und Unterlagen einsehen, soweit dies für den Vollzug der Gesetzgebung oder für statistische Untersuchungen erforderlich ist. Für statistische Untersuchungen kann sie auch bei weiteren Leistungserbringern im Spitexbereich regelmässig Daten erheben.
+§ 59 a–59 f.[^4]
 
 ###### § 83 Kantonsrätliche Genehmigung von Verordnungen
 
@@ -746,14 +698,9 @@ Die vom Regierungsrat auf Grund dieses Gesetzes erlassenen Verordnungen sind dem
 [^5]: SR 832.10.
 [^6]: SR 812.21.
 [^7]: LS 813.13.
-[^8]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
-[^9]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915). In Kraft seit 1. Januar 2008.
-[^10]: Eingefügt durch G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915). In Kraft seit 1. Januar 2008.
-[^11]: Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
-[^12]: Fassung gemäss G vom 27. September 1992 (OS 52, 251). In Kraft seit 1. Januar 1993 (OS 52, 253).
-[^13]: Eingefügt durch EG zum KVG vom 13. Juni 1999 (OS 55, 436; ABl 1999, 169). In Kraft seit 1. Januar 2001 (OS 55, 443).
-[^14]: Eingefügt durch G vom 15. März 2004 (OS 59, 496; ABl 2003, 1643). In Kraft seit 1. Januar 2005 (OS 59, 498).
-[^15]: Fassung gemäss G vom 15. März 2004 (OS 59, 496; ABl 2003, 1643). In Kraft seit 1. Januar 2005 (OS 59, 498).
-[^16]: Fassung gemäss G über das Universitätsspital Zürich (USZG) vom 19. September 2005 (OS 61, 426; ABl 2003, 126). In Kraft seit 1. Januar 2007.
-[^17]: Eingefügt durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006 (OS 62, 469; ABl 2004, 871). In Kraft seit 1. Januar 2008.
-[^18]: Aufgehoben durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006 (OS 62, 469; ABl 2004, 871). In Kraft seit 1. Januar 2008.
+[^8]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
+[^9]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
+[^10]: Eingefügt durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006 (OS 62, 469; ABl 2004, 871). In Kraft seit 1. Januar 2008.
+[^11]: Aufgehoben durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006 (OS 62, 469; ABl 2004, 871). In Kraft seit 1. Januar 2008.
+[^12]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
+[^13]: Aufgehoben durch Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
