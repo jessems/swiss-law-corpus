@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "512.100"
 title: "Gesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/82091/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16658"
 format: "pdf-layout"
 ---
@@ -89,9 +89,9 @@ Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über die Zusammenarb
 
 <sup>4</sup> Die Amtszeit der vom Kantonsrat oder dessen Ratsleitung ernannten Mitglieder des Regierungsrates endet, sobald wieder genügend gewählte Mitglieder einsatzfähig sind oder die von den Stimmberechtigten in einer Ersatzwahl gewählten Mitglieder ihr Amt antreten.
 
-###### § 10 c) Handlungsfähigkeit der Justizbehörden im Ausnahmefall
+###### § 10[^5] c) Handlungsfähigkeit der Justizbehörden im Ausnahmefall
 
-<sup>1</sup> Genügt § 60 der Gerichtsordnung[^5] für ausserordentliche Besetzungen zur Aufrechterhaltung der Rechtspflege infolge äusserer Umstände nicht, kann die gerichtliche Aufsichtsbehörde ausserordentliche Ersatzrichter ernennen oder ein anderes Gericht vorübergehend mit dessen Aufgaben betrauen.
+<sup>1</sup> Genügt § 72 der Justizverordnung für ausserordentliche Besetzungen zur Aufrechterhaltung der Rechtspflege infolge äusserer Umstände nicht, kann die gerichtliche Aufsichtsbehörde ausserordentliche Ersatzrichter ernennen oder ein anderes Gericht vorübergehend mit dessen Aufgaben betrauen.
 
 <sup>2</sup> Kann das Kantonsgericht oder das Verwaltungsgericht seine Aufgaben nicht mehr erfüllen, ist der Kantonsrat oder dessen Ratsleitung ermächtigt, ausserordentliche Ersatzrichter zu ernennen und vorübergehend die weiteren Massnahmen zur Aufrechterhaltung der Rechtspflege zu treffen.
 
@@ -256,15 +256,14 @@ Mit dem Inkrafttreten dieses Gesetzes werden das Einführungsgesetz zu den Bunde
 
 Die Gerichtsordnung vom 10. Mai 1974[^9] wird wie folgt geändert:
 
-###### § 5a Aufrechterhaltung der Rechtsprechung im Notfall
+| § 5a | Aufrechterhaltung der Rechtsprechung im Notfall |
+|---|---|
 
 <sup>1</sup> Kann ein Bezirksgericht seine Aufgaben infolge äusserer Umstände nicht mehr erfüllen, so sorgt das Kantonsgericht für die Wiederherstellung von dessen Funktionsfähigkeit, indem es interimistische Mitglieder des Gerichts ernennt oder ein anderes Gericht vorübergehend mit der Wahrnehmung von dessen Obliegenheiten betraut.
 
 <sup>2</sup> Können das Kantonsgericht oder das Verwaltungsgericht infolge äusserer Umstände ihre Aufgaben nicht mehr erfüllen, ist der Kantonsrat ermächtigt, die zur Wiederherstellung der Funktionsfähigkeit notwendigen, vorübergehenden Anordnungen zu treffen.
 
-§ 60 Abs. 1, 3, 4 (neu) und 5 (neu)
-
-# Ausserordentliche Stellvertretung und Besetzung
+§ 60 Abs. 1, 3, 4 (neu) und 5 (neu) Ausserordentliche Stellvertretung und Besetzung
 
 <sup>1</sup> Braucht der Staatsanwalt, ein Einzelrichter oder Vermittler wegen des Ausstandes oder sonstiger Verhinderung einen ausserordentlichen Stellvertreter, so wird dieser von der Aufsichtsbehörde ernannt. ...
 
@@ -286,15 +285,13 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^10]
 
-Im Namen des Kantonsrates Der Präsident: Dr. Martin Michel Die Protokollführerin: Margrit Gschwend
-
-[^1]: GS 21-18.
+[^1]: GS 21-18 mit Änderung vom 18. November 2009 (JV, GS 22-82af).
 [^2]: Angenommen in der Volksabstimmung vom 5. Juni 2005 mit 38 566 Ja gegen 12 859 Nein (Abl 2005 916).
 [^3]: SR 520.1.
 [^4]: SR 520.3.
-[^5]: SRSZ 231.110.
+[^5]: Abs. 1 in der Fassung vom 18. November 2009.
 [^6]: SRSZ 234.110.
 [^7]: GS 19-177.
 [^8]: GS 16-53.
 [^9]: SRSZ 231.110.
-[^10]: 1. Januar 2006 (Abl 2005 2011).
+[^10]: 1. Januar 2006 (Abl 2005 2011). Änderung vom 18. November 2009 ist am 1. Januar 2011 (Abl 2010 1508) in Kraft getreten.
