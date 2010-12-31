@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/112603/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/112621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
 
-Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.10.2009 (en vigueur)
+Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur la santé publique
@@ -1428,7 +1428,7 @@ SECTION I
 HOSPITALISATION OU PLACEMENT DES MALADES MENTAUX
 
 Art. 57
-Types d'admission
+Types d'admission 27
 1
 Les malades mentaux peuvent être hospitalisés en établissements psychiatriques selon les modalités suivantes :
 a.
@@ -1438,9 +1438,9 @@ d.
 
 admission volontaire au sens de l'article 58 ;
 admission d'office au sens de l'article 59 ;
-admission ordonnée par l'autorité de tutelle, au sens des articles 397 a et b du Code civil suisse A;
-admission imposée par un magistrat de l'ordre judiciaire dans une enquête pénale, au sens des
-articles 233 et 313 du Code de procédure pénale B.
+admission ordonnée par l'autorité de tutelle, au sens de l'article 397a et b ;
+admission imposée dans une enquête pénale par le Ministère public, par un tribunal ou par le Tribunal des
+mesures de contrainte, au sens des articles 186 et 234, alinéa 2 du Code de procédure pénale suisse A.
 
 Art. 58
 Admission volontaire 13
@@ -1808,15 +1808,15 @@ transmettre des informations le concernant.
 Les avis et déclarations aux autorités sanitaires ordonnés par les lois et les règlements sont réservés.
 
 Art. 80a
-Déclaration 13, 26
+Déclaration 13, 26, 27
 1
 La personne astreinte au secret professionnel doit annoncer au médecin cantonal les faits susceptibles de constituer un cas
 de maltraitance ou de soins dangereux émanant d'autres professionnels de la santé.
 2
 
-Elle ne peut pas se prévaloir du secret professionnel pour refuser de renseigner les autorités sanitaires et pénales sur les
-faits dont elle est elle-même accusée, ni pour refuser de témoigner devant les juridictions civiles dans le cadre de conflits
-l'opposant à ses patients.
+Elle ne peut pas se prévaloir du secret professionnel pour refuser de renseigner les autorités sanitaires sur les faits dont
+elle est elle-même accusée, ni pour refuser de témoigner devant les juridictions civiles dans le cadre de conflits l'opposant à
+ses patients.
 3
 
 Lorsque la maltraitance n'émane pas d'un professionnel de la santé, la personne astreinte au secret professionnel peut
@@ -3776,7 +3776,7 @@ Tableau des modifications ( LSP )
 800.01
 
 en vigueur
-Etat au 01.10.2009
+Etat au 01.01.2011
 
 Loi sur la santé publique (LSP)
 du 29.05.1985
@@ -6118,13 +6118,43 @@ Art.
 80a
 
 Alinéa(s)
+
+En vigueur le
+
+2
+
+800.01-28
+
+modif. en
+
+Etat
+Modification
+Modification
+
+(RA/FAO 27.09.2011)
+
+historique
+historique
+
+ev le 01.10.2011
+
+(RA/FAO 27.09.2011)
+
+bloc le 17.05.2011
+Actes liés
+Art.
+143f
+143g
+
+Alinéa(s)
+3
 2
 
 En vigueur le
 
 Etat
-Modification
-Modification
+Introduction
+Introduction
 
 historique
 historique
@@ -6166,7 +6196,6 @@ Art. 13
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-
 Art. 15
 
 lien vers article
@@ -6248,7 +6277,7 @@ Art. 53
 lien vers article
 
 Comm. A : Règlement du 06.09.2006 sur l'interdiction de fumer dans les locaux de l'administration cantonale
-(RSV 172.35)
+(RSV 172.35). Abrogé par arrêté épurant la législation vaudoise
 
 Art. 55
 
@@ -6273,8 +6302,8 @@ Art. 57
 
 lien vers article
 
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 71
 
@@ -6303,7 +6332,7 @@ Art. 74
 
 lien vers article
 
-Comm. A : Règlement du 10.09.2003 concernant l'exercice des professions de la santé ( RSV 811.01.1)
+Comm. A : Règlement du 26.01.2011 sur l'exercice des professions de la santé ( RSV 811.01.1)
 
 Art. 75
 
@@ -6334,30 +6363,30 @@ Art. 110 lien vers article
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 129 lien vers article
-Comm. A : Voir règlement du 26.04.2006 sur les urgences préhospitalières et le transport des patients (
+Comm. A : Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients (
 RSV 810.81.1)
 
 Art. 145 lien vers article
-Comm. A : Règlement du 31.08.1954 sur les établissements sanitaires dans le Canton de Vaud ( RSV
-810.03.1)
+Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
+droit privé dans le Canton de Vaud ( RSV 810.03.1)
 Comm. B : Voir art. 103 ss de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV
 700.11) et le règlement d'application du 19.09.1986 ( RSV 700.11.1)
 
 Art. 147 lien vers article
-Comm. A : Règlement du 31.08.1954 sur les établissements sanitaires dans le Canton de Vaud ( RSV
-810.03.1)
+Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
+droit privé dans le Canton de Vaud ( RSV 810.03.1)
 
 Art. 148 lien vers article
-Comm. A : Règlement du 31.08.1954 sur les établissements sanitaires dans le Canton de Vaud ( RSV
-810.03.1)
+Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
+droit privé dans le Canton de Vaud ( RSV 810.03.1)
 
 Art. 149 lien vers article
-Comm. A : Règlement du 31.08.1954 sur les établissements sanitaires dans le Canton de Vaud ( RSV
-810.03.1)
+Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
+droit privé dans le Canton de Vaud ( RSV 810.03.1)
 
 Art. 150 lien vers article
-Comm. A : Règlement du 31.08.1954 sur les établissements sanitaires dans le Canton de Vaud ( RSV
-810.03.1)
+Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
+droit privé dans le Canton de Vaud ( RSV 810.03.1)
 
 Art. 153 lien vers article
 Comm. A : Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine ( RSV
@@ -6390,11 +6419,11 @@ Art. 179 lien vers article
 Comm. A : Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
 
 Art. 183 lien vers article
-Comm. A : Voir règlement du 26.04.2006 sur les urgences préhospitalières et le transport des patients (
+Comm. A : Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients (
 RSV 810.81.1)
 
 Art. 190 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 
 Art. 191b lien vers article
 Comm. A : Pas encore adopté par le Conseil d'Etat
