@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.110"
 title: "Gesundheitsverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/83802/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16971"
 format: "pdf-layout"
 ---
@@ -169,6 +169,13 @@ Kanton, Bezirke und Gemeinden können Dienstleistungen, die nach dieser Verordnu
 <sup>1</sup> Jede Gemeinde stellt ein Angebot für die Hauskrankenpflege, die hauswirtschaftlichen Dienste sowie den Entlastungsdienst für betreuende und pflegende Angehörige sicher. Sie kann weitere Dienstleistungen anbieten.
 
 <sup>2</sup> Die Gemeinden finanzieren die Angebote, soweit die Aufwendungen nicht durch gesetzliche Verpflichtungen Dritter oder die Person, die die Leistung beansprucht, gedeckt werden.
+
+<sup>3</sup> Für die Hauskrankenpflege erlässt der Regierungsrat insbesondere Bestimmungen über:
+
+- a) das Leistungsangebot,
+- b) die Berechnung und Festlegung der anrechenbaren Höchsttaxen,
+- c) die Kostenbeteiligung der versicherten Person, wobei 10% des höchsten vom Bundesrat festgelegten Pflegebeitrages nicht überschritten werden darf,
+- d) das Durchführungs- und Abrechnungsverfahren.
 
 ###### § 16 3. Mütter- und Väterberatung
 
@@ -435,11 +442,11 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 
 <sup>2</sup> Besteht eine Patientin oder ein Patient gegen den ärztlichen Rat auf Entlassung, kann eine schriftliche Bestätigung verlangt werden.
 
-###### § 48 4. Obduktion
+###### § 48[^16] 4. Obduktion
 
 <sup>1</sup> Eine Obduktion darf vorgenommen werden, sofern die Zustimmung der Verstorbenen oder des Verstorbenen vorliegt oder an deren Stelle nächste Angehörige, die Lebenspartnerin oder der Lebenspartner zustimmen.
 
-<sup>2</sup> Vorbehalten bleibt die Obduktion nach den Bestimmungen der Strafprozessordnung[^16] und aus wichtigen Gründen, namentlich bei schweren Unglücksfällen und beim Verdacht auf übertragbare Krankheiten.
+<sup>2</sup> Vorbehalten bleibt die Obduktion nach den Bestimmungen der Schweizerischen Strafprozessordnung und aus wichtigen Gründen, namentlich bei schweren Unglücksfällen und beim Verdacht auf übertragbare Krankheiten.
 
 # VII. Verfahren und Rechtsschutz
 
@@ -449,7 +456,7 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 
 <sup>2</sup> Abweichende Bestimmungen dieser Verordnung und des Bundesrechts bleiben vorbehalten.
 
-###### § 50 2. Verwaltungsmassnahmen
+###### § 50[^18] 2. Verwaltungsmassnahmen
 
 <sup>1</sup> Das zuständige Amt kann alle Verwaltungsmassnahmen treffen, die zum Vollzug dieser Verordnung sowie der Ausführungserlasse erforderlich sind, und dafür polizeiliche Hilfe in Anspruch nehmen.
 
@@ -460,11 +467,11 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 - c) Einrichtungen, Geräte, Drucksachen und Stoffe vorsorglich einziehen, wenn eine unmittelbare Gefahr für die öffentliche Gesundheit droht, und deren Verwertung oder Vernichtung anordnen, wenn mit einer dauernden Gefährdung zu rechnen ist;
 - d) die Anpassung oder Schliessung von Räumen anordnen, die für die Ausübung der beruflichen Tätigkeit nicht geeignet oder für Patientinnen und Patienten nicht zumutbar sind.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen der Strafprozessordnung.[^18]
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen der Schweizerischen Strafprozessordnung.[^19]
 
 ###### § 51 3. Gebühren
 
-Für die Behandlung von Gesuchen und den Erlass von Verfügungen werden Gebühren nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^19] erhoben
+Für die Behandlung von Gesuchen und den Erlass von Verfügungen werden Gebühren nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^20] erhoben
 
 ###### § 52 4. Kantonales Schiedsgericht – a) Besetzung und Beschlussfähigkeit
 
@@ -482,9 +489,9 @@ Für die Behandlung von Gesuchen und den Erlass von Verfügungen werden Gebühre
 
 <sup>3</sup> Die Schiedsrichterinnen und Schiedsrichter werden durch die Präsidentin oder den Präsidenten des Verwaltungsgerichts in ihr Amt eingewiesen und vereidigt.
 
-###### § 54 c) Verfahren
+###### § 54[^21] c) Verfahren
 
-Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach den Bestimmungen für die verwaltungsgerichtliche Klage gemäss der Verordnung über die Verwaltungsrechtspflege[^20] und nach den Bestimmungen der Gerichtsordnung.[^21]
+Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach den Bestimmungen für die verwaltungsgerichtliche Klage gemäss der Verordnung über die Verwaltungsrechtspflege und nach den Bestimmungen der Justizverordnung.
 
 # VIII. Straf-, Übergangs- und Schlussbestimmungen
 
@@ -586,7 +593,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^32]
 
-[^1]: GS 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l) und vom 18. November 2009 (GS 22-80).
+[^1]: GS 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l), vom 18. November 2009 (JV, GS 22-82aj sowie GS 22-80) und vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102c).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 2 Bst. b und g (neu) in der Fassung vom 18. November 2009.
 [^4]: Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe vom 3. Oktober 1951, SR 812.121.
@@ -594,19 +601,19 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^6]: Abs. 4 aufgehoben am 18. November 2009.
 [^7]: Überschrift in der Fassung vom 18. November 2009.
 [^8]: Neu eingefügt am 18. November 2009.
-[^9]: Fassung vom 18. November 2009; Abs. 3 aufgehoben.
+[^9]: Fassung vom 20. Mai 2010.
 [^10]: Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994, SR 832.10; Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995, SR 832.102.
 [^11]: Abs. 1 Bst. e aufgehoben am 18. November 2009.
 [^12]: SR 311.0.
 [^13]: Fassung vom 18. November 2009 (Abs. 2 neu).
 [^14]: Fassung vom 18. November 2009 (Abs. 3 neu).
 [^15]: Abs. 3 neu eingefügt am 18. November 2009.
-[^16]: SRSZ 233.110.
+[^16]: Abs. 2 in der Fassung vom 18. November 2009.
 [^17]: SRSZ 234.110.
-[^18]: SRSZ 233.110.
-[^19]: SRSZ 173.111.
-[^20]: SRSZ 234.110.
-[^21]: SRSZ 231.110.
+[^18]: Abs. 3 in der Fassung vom 18. November 2010.
+[^19]: SRSZ 233.110.
+[^20]: SRSZ 173.111.
+[^21]: Fassung vom 18. November 2010.
 [^22]: Abs. 1 in der Fassung vom 15. Februar 2006.
 [^23]: SRSZ 611.210.
 [^24]: SRSZ 622.110.
@@ -617,4 +624,4 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^29]: GS 16-79.
 [^30]: GS 15-117.
 [^31]: SRSZ 573.210.
-[^32]: In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderungen vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 18. November 2009 am 1. Januar 2010 und 1. Mai 2010 (§ 9a) (Abl 2010 67).
+[^32]: In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderungen vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 18. November 2009 am 1. Januar 2010 und 1. Mai 2010 (§ 9a) (Abl 2010 67) sowie am 1. Januar 2011 (Änderungen JV) und vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418).
