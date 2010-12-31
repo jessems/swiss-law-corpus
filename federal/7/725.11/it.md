@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1960/525_569_555"
 title: "Legge federale dell'8 marzo 1960 sulle strade nazionali (LSN)"
 short: "LSN"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20080101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/525_569_555/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-525_569_555-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle strade nazionali
 725.11
 
 (LSN)1
-dell’8 marzo 1960 (Stato 1° gennaio 2008)
+dell’8 marzo 1960 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 812, 823, 834, 865 e 197 numero 3 della Costituzione federale6;7
@@ -44,27 +44,26 @@ raso.
 
 RU 1960 555
 1
-Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 2
-Questa disposizione corrisponde all’art. 23 della Costituzione federale del
-29 mag. 1874 (CS 1 3).
+Questa disp. corrisponde all’art. 23 della Costituzione federale del 29 mag. 1874 (CS 1 3).
 3
-Questa disposizione corrisponde all’art. 37 della Costituzione federale del
-29 mag. 1874 (RU 1958 806).
+Questa disp. corrisponde all’art. 37 della Costituzione federale del 29 mag. 1874
+(RU 1958 806).
 4
-Questa disposizione corrisponde all’art. 36bis della Costituzione federale del
-29 mag. 1874 (RU 1958 806, 1983 444).
+Questa disp. corrisponde all’art. 36bis della Costituzione federale del 29 mag. 1874
+(RU 1958 806, 1983 444).
 5
-Questa disposizione corrisponde all’art. 36ter della Costituzione federale del
-29 mag. 1874 (RU 1983 444, 1996 1491).
+Questa disp. corrisponde all’art. 36ter della Costituzione federale del 29 mag. 1874
+(RU 1983 444, 1996 1491).
 6
 RS 101
 7
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 8
 FF 1959 649
 
@@ -136,9 +135,9 @@ getti da parte delle autorità federali competenti, spetta ai Cantoni
 2
 
 Nuovo testo giusta il n. I della LF del 17 dic. 1971, in vigore dal 15 nov. 1972
-(RU 1972 2441 2442; FF 1971 I 843).
+(RU 1972 2441; FF 1971 I 843).
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 725.11
 
@@ -191,17 +190,17 @@ il programma di costruzione.
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuova espr. giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+(RU 1999 3071; FF 1998 2029). Di detta modi. è stato tenuto conto in tutto il presente
+testo.
 
 3
 
@@ -261,18 +260,18 @@ futuri di terreno.
 
 Nuova espr. giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+(RU 1999 3071; FF 1998 2029). Di detta mod. è stato tenuto conto in tutto il presente
+testo.
 Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
 ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101; RU 2007 5770.
+2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo del per. giusta il n. 68 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 725.11
 
@@ -333,15 +332,15 @@ di zone riservate, dà luogo a un’indennità, se ne procedano delle conseguenz
 
 Nuovo testo del per. giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione
 della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
-Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 Abrogato dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
 procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 
 5
 
@@ -408,17 +407,17 @@ piani.
 6
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RS 711
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
 ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101; RU 2007 5770.
+2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 725.11
 
@@ -486,10 +485,10 @@ della proprietà (art. 29).
 
 Nuovo testo del per. giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione
 della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e
-Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 Abrogato dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
 procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
 
@@ -554,23 +553,23 @@ La domanda di approvazione dei piani va presentata, con la documentazione necess
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuova espr. giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029). Di detta 17 giu. 2005zione è stato tenuto conto in
-tutto il presente testo.
+(RU 1999 3071; FF 1998 2029). Di detta mod. è stato tenuto conto in tutto il presente
+testo.
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+(RU 1999 3071; FF 1998 2029).
+Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 RS 711
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 725.11
 
@@ -630,21 +629,21 @@ ha qualità di parte secondo le prescrizioni della legge del
 20 dicembre 196841 sulla procedura amministrativa o della LEspr42
 può, durante il termine di deposito dei piani, fare opposizione presso il
 
-Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
-Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 RS 711
 Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
 procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo giusta il
 n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione finanziaria e
-della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal
-1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008
+(RU 2007 5779; FF 2005 5349).
 RS 711
-Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 RS 172.021
 RS 711
@@ -706,19 +705,19 @@ situazione determinante di fatto o di diritto si è sostanzialmente modificata d
 
 10
 
-Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 RS 172.010
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 Abrogato dal n. 68 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
 725.11
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 Art. 28a47
 6. Procedura
@@ -778,12 +777,12 @@ modi d’acquisto non abbiano sortito effetto alcuno.
 
 48
 
-Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124;
+Introdotto dal n. I 7 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 
 11
 
@@ -861,11 +860,11 @@ federali interessati, ne esercita l’alta vigilanza.
 12
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Vedi ora: l’Ufficio federale dello sviluppo territoriale.
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Ora: l’Ufficio federale dell’agricoltura.
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 725.11
 
@@ -932,7 +931,7 @@ risolve in ciascun caso sull’addebitamento delle spese.
 RS 210
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 
 13
 
@@ -987,18 +986,18 @@ fondi che fossero intersecati o separati.
 
 Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
 semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+(RU 1999 3071; FF 1998 2029).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RS 711
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 725.11
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 D. Costruzione e sistemazione delle strade nazionali57
 Art. 40a58
@@ -1056,23 +1055,22 @@ economico della proprietà fondiaria.
 
 Originario avanti art. 41. Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova
 impostazione della perequazione finanziaria e della ripartizione dei compiti tra
-Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005
-5349).
+Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
 ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101; RU 2007 5770.
+2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
 15
 
@@ -1130,20 +1128,20 @@ nazionale, gli interessati convengono circa alla ripartizione delle spese.
 16
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RS 734.0
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 725.11
 
@@ -1185,12 +1183,12 @@ dell’articolo 116 lettera a o b della legge federale del 16 dicembre
 72
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RS 742.101
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
@@ -1198,14 +1196,14 @@ n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art
 a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
-art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
-all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
-2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
-Tribunale federale (RS 173.110).
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art.
+11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7
+3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
+all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale
+federale (RS 173.110).
 Nuovo testo giusta il n. 8 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni
 possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni,
-in vigore dal 1° gen. 1994 (RS 173.51).
+in vigore dal 1° gen. 1994 (RU 1993 901).
 
 17
 
@@ -1261,19 +1259,19 @@ zione delle unità territoriali, l’ampiezza e l’indennizzo della prestazione
 18
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 
-Strade nazionali – LF
+Strade nazionali. LF
 
 725.11
 
@@ -1338,8 +1336,8 @@ strade nazionali.
 80
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RS 711. Alla disp. cit. corrisponde ora l’art. 60 cpv. 4, nel testo del 18 mar. 1971, secondo
 il quale però l’indennità è ora determinata dal presidente della Commissione di stima o dal
 supplente da lui designato.
@@ -1403,24 +1401,24 @@ Art. 5986
 20
 
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
 ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101; RU 2007 5770.
+2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
 Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 RS 725.116.2
 Abrogati dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1°
-gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+gen. 2008 (RU 2007 5779; FF 2005 5349).
 Abrogato dall’art. 40 della LF del 22 mar. 1985 concernente i dazi sui carburanti
-(RS 725.116.2).
-
-Strade nazionali – LF
+(RU 1985 834; FF 1984 I 800).
 
 725.11
+
+Strade nazionali. LF
 
 Capo sesto: Disposizioni esecutive, transitorie e finali
 Art. 6087
@@ -1456,8 +1454,55 @@ internazionali
 Il Consiglio federale può concludere autonomamente trattati internazionali che riguardano le opere edilizie transfrontaliere nell’ambito di
 un collegamento di strade nazionali con arterie stradali estere a grande
 capacità.
-Art. 6290
+Art. 61b90
 
+Ib. Prestazioni
+commerciali
+
+87
+
+88
+89
+
+90
+
+1 L’Ufficio può fornire a terzi prestazioni commerciali se queste:
+
+a.
+
+sono strettamente correlate ai compiti principali;
+
+b.
+
+non pregiudicano l’adempimento dei compiti principali; e
+
+Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Per. 2 abrogato dal n. II 32 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
+Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Introdotto dal n. 3 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+
+21
+
+725.11
+
+Lavori pubblici
+
+c.
+
+non richiedono considerevoli risorse materiali o di personale
+supplementari.
+
+2 Le prestazioni commerciali sono fornite sulla base di una contabilità
+
+analitica, a prezzi che consentano almeno di coprire i costi. Il Dipartimento può concedere deroghe per singole prestazioni, a condizione di
+non entrare in tal modo in concorrenza con l’economia privata.
+Art. 6291
 II. Disposizioni
 transitorie
 relative alla
@@ -1469,40 +1514,16 @@ modifica del
 vigore della presente modifica sono giudicate secondo il diritto procedurale previgente.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-87
-
-88
-89
-
-90
-
-Nuovo testo giusta il n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Per. 2 abrogato dal n. II 32 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
-Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-
-21
-
-725.11
-
+Art. 62a92
 IIa. Disposizioni
 transitorie
 relative alla
 modifica del
 6 ottobre 2006
 
-Lavori pubblici
-
-Art. 62a91
 1 All’entrata in vigore della modifica della presente legge del 6 ottobre
-200692, la Confederazione diventa, senza indennizzo, proprietaria delle
+
+200693, la Confederazione diventa, senza indennizzo, proprietaria delle
 strade nazionali.
 2 Il Consiglio federale designa i fondi, i diritti reali limitati, le convenzioni di diritto pubblico e gli accordi obbligatori, nonché le decisioni
 che sono trasferiti alla Confederazione al momento dell’entrata in
@@ -1518,8 +1539,32 @@ sono solo in parte. L’obbligo d’indennizzo è limitato a 15 anni.
 iscritti nel registro fondiario o intestati alla Confederazione senza prelievo di tassa.
 5 Il Consiglio federale designa le tratte che devono essere costruite nel-
 
-l’ambito del completamento della rete delle strade nazionali93. I Cantoni rimangono proprietari di tali tratte finché esse non vengano aperte
+l’ambito del completamento della rete delle strade nazionali94. I Cantoni rimangono proprietari di tali tratte finché esse non vengano aperte
 alla circolazione.
+91
+
+92
+
+93
+94
+
+22
+
+Nuovo testo giusta il n. I 7 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071; FF 1998 2029).
+Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+RU 2007 5788
+Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
+ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
+2001 3090) e all’art. 197 n. 3 della Costituzione federale (RS 101).
+
+Strade nazionali. LF
+
+725.11
+
 6 Al momento del trasferimento della proprietà alla Confederazione, i
 
 Cantoni le consegnano i documenti, i piani e le banche dati pertinenti,
@@ -1530,38 +1575,14 @@ gli atti storici a tempo indeterminato e i giustificativi contabili conformement
 progetti di sistemazione e di manutenzione che sono in corso al
 momento dell’entrata in vigore della modifica del 6 ottobre 2006.
 Art. 63
-III.
+III. 95
 Modificazioni
 1. Legge federale
 sulla
 circolazione
 stradale
 
-91
-
-92
-93
-
-94
-
-22
-
-All’articolo 2 capoverso 3 della legge federale del 19 dicembre 195894
-sulla circolazione stradale è sostituito il testo seguente:
 ...
-
-Introdotto dal n. II 16 della LF del 6 ott. 2006 sulla nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in
-vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-RU 2007 5788
-Conformemente al DF del 21 giu. 1960 concernente la rete delle strade nazionali, nelle sue
-ultime versioni determinanti (RU 1960 900, 1984 118, 1986 35 2515, 1987 52, 1988 562,
-2001 3090) e all’art. 197 n. 3 della Costituzione federale, RS 101; RU 2007 5770.
-RS 741.01. La modifica del 17 giu. 2005 qui appresso, é stata inserita nella L menzionata.
-
-Strade nazionali – LF
-
-725.11
 
 Art. 64
 2. Legge federale
@@ -1571,10 +1592,9 @@ della
 Amministrazione
 federale
 
-All’articolo 30 n. II della legge federale del 26 marzo 191495 sull’organizzazione dell’Amministrazione federale, è sostituito il testo seguente:
 ...
-Art. 65
 
+Art. 65
 IV. Membri della
 Commissione di
 stima
@@ -1597,20 +1617,19 @@ Data dell’entrata in vigore: 21 giugno 196097
 
 97
 
-[CS 1 274. RS 172.010 art. 72 lett. a]
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
+Le modifiche possono essere consultate alla RU 1960 555[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1, 1989 504 art. 33 let.
 a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945 all. n. 1, 1995 1227 all. n. 3
 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498 all. n. 2, 1997 1155 all. n. 6
 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118 all. n. 1 3071 n. I 2, 2000 273
-all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029
-art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133
-all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1,
-2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul
-Tribunale federale (RS 173.110).
-DCF del 13 giu. 1960 (RU 1960 570).
+all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114 n. I 4 894 art. 40 n. 3 1029 art.
+11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767 n. II 3988 all. n. 1, 2003 2133 all. n. 7
+3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1 4719 all. n. II 1, 2005 5685
+all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale
+federale (RS 173.110).
+DCF del 13 giu. 1960
 
 23
 
