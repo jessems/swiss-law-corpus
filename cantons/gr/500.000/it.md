@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "it"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/45909/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/45915/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ nosciuti della scienza, dell'etica e dell'economicità.
 
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.7.2008
+1.1.2011
 
 1
 
@@ -108,7 +108,7 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 2
 
-1.7.2008
+1.1.2011
 
 Legge sull'igiene pubblica
 
@@ -161,7 +161,7 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 5) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.7.2008
+1.1.2011
 
 3
 
@@ -226,7 +226,7 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 4
 
-1.7.2008
+1.1.2011
 
 Legge sull'igiene pubblica
 
@@ -274,7 +274,7 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 5) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° lug. 2006 con DG del 14 mar. 2006
-1.7.2008
+1.1.2011
 
 5
 
@@ -303,11 +303,11 @@ Art. 15a 3)
 a) negli spazi chiusi accessibili al pubblico, salvo che ciò avvenga in
 appositi spazi separati per fumatori;
 b) all'interno e all'esterno di aree scolastiche e impianti sportivi scolastici, nonché di centri di incontro e assistenza per bambini e adolescenti.
-2
-I comuni possono abrogare il divieto di fumo secondo il capoverso 1 lettera b per manifestazioni ed eventi che si rivolgono prevalentemente ad
-adulti o in scuole con un'offerta di formazione esclusivamente post-obbligatoria, se vengono predisposti spazi separati non destinati all'attività
-scolastica o luoghi all'aperto definiti in cui fumare.
-Art. 15b 4)
+2 4)
+I comuni possono abrogare il divieto di fumo secondo il capoverso 1
+lettera b, in luoghi definiti all'aperto, per manifestazioni ed eventi che si
+rivolgono prevalentemente ad adulti e in scuole con un'offerta di formazione esclusivamente post-obbligatoria.
+Art. 15b 5)
 1
 È vietata la coltivazione di varietà di canapa adatte al consumo quale
 sostanza stupefacente.
@@ -325,13 +325,15 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 3) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
 referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-4) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
+4) Testo giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrato in
+vigore il 1° gennaio 2011
+5) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
 referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
 
 6
 
-1.7.2008
+1.1.2011
 
 Legge sull'igiene pubblica
 
@@ -384,7 +386,7 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
 posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
 4) Abrogazione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
-1.7.2008
+1.1.2011
 
 7
 
@@ -424,9 +426,9 @@ Art. 22a 3)
 Il presidente del tribunale distrettuale giudica l'ammissibilità del prelievo
 di tessuti e cellule rigenerabili da persone incapaci di discernimento o
 minorenni.
-2
-Per la procedura fanno stato gli articoli 10 e 12 della legge
-d'introduzione al Codice civile svizzero 4).
+2 4)
+Per la procedura fanno stato le disposizioni Codice di procedura
+civile 5) concernenti la procedura sommaria.
 Art. 23
 Il ricovero volontario in una clinica psichiatrica richiede un certificato
 medico e il consenso scritto del paziente.
@@ -435,7 +437,7 @@ Art. 24
 Contro la loro volontà i malati psichici possono essere assegnati o trattenuti soltanto giusta le disposizioni sulla privazione della libertà a scopo
 di assistenza.
 2
-Restano riservate le norme del codice penale 5) e la legge sulla giustizia
+Restano riservate le norme del codice penale 6) e la legge sulla giustizia
 penale nonché i suoi atti legislativi accessori.
 
 1) CSC 350.000
@@ -446,12 +448,14 @@ referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 3) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
 referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-4) CSC 210.100
-5) RS 311.0
+4) Testo giusta numero 4 dell'appendice LACPC, FUC 2010, 2524; entrato in
+vigore il 1° gennaio 2011
+5) RS 272
+6) RS 311.0
 
 8
 
-1.7.2008
+1.1.2011
 
 Legge sull'igiene pubblica
 
@@ -509,7 +513,7 @@ sanitario e sociale; CSC 432.000
 5) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.7.2008
+1.1.2011
 
 9
 
@@ -574,7 +578,7 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 10
 
-1.7.2008
+1.1.2011
 
 Legge sull'igiene pubblica
 
@@ -628,7 +632,7 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 3) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.7.2008
+1.1.2011
 
 11
 
@@ -693,7 +697,7 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 12
 
-1.7.2008
+1.1.2011
 
 Legge sull'igiene pubblica
 
@@ -744,7 +748,7 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 3) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.7.2008
+1.1.2011
 
 13
 
@@ -797,7 +801,7 @@ inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar
 
 14
 
-1.7.2008
+1.1.2011
 
 Legge sull'igiene pubblica
 
@@ -851,7 +855,7 @@ inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar
 3) Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.7.2008
+1.1.2011
 
 15
 
@@ -865,8 +869,6 @@ soccorso
 
 Segreto
 professionale
-
-Farmacie private
 
 Legge sull'igiene pubblica
 
@@ -882,18 +884,48 @@ Art. 35 2)
 Le persone ammesse all'esercizio della professione ed il loro personale
 ausiliario sono vincolate al segreto professionale. Esse non possono rivelare alcun segreto che è stato loro confidato per via della loro professione
 o di cui sono venute a conoscenza nell'esercizio della loro professione.
-2
-Sono per legge liberate dal segreto professionale qualora si tratti di
-imporre pretese derivanti dal rapporto di cura o se comunicano alle autorità competenti osservazioni dalle quali si può dedurre un crimine o un
-delitto contro l'integrità fisica o la vita, la salute pubblica o l'integrità sessuale oppure se appare indicata una misura di tutela ai sensi dell'art. 369 o
-370 CC.
-3
-L'Ufficio è competente per la liberazione dal segreto professionale, qualora il paziente stesso non abbia fornito il suo consenso alla liberazione
-dal segreto professionale.
-Art. 36 3)
-1
-Con l'autorizzazione dell'Ufficio i medici, gli ospedali, le cliniche, gli
-stabilimenti termali e gli ospizi per malati cronici possono gestire una farmacia privata.
+2 3)
+Sono per legge liberate dal segreto professionale:
+a) qualora si tratti di imporre pretese derivanti dal rapporti di cura o
+b) se comunicano alle autorità competenti osservazioni dalle quali si
+può dedurre un crimine o un delitto contro l'integrità fisica o la vita,
+la salute pubblica o l'integrità sessuale oppure se appare indicata una
+misura di protezione di un minore o una misura di tutela ai sensi
+dell'articolo 369 o 370 CC.
+3 4)
+I medici sono inoltre per legge liberati dal segreto professionale se
+redigono per le autorità penali un certificato o un rapporto medico
+tendente a chiarire se sia stato commesso un reato.
+4 5)
+L'Ufficio è competente per la liberazione dal segreto professionale,
+qualora il paziente stesso non abbia fornito il suo consenso alla
+liberazione dal segreto professionale.
+
+1) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+
+789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
+vigore il 1° apr. 2006 con DG del 14 mar. 2006
+2) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
+vigore il 1° apr. 2006 con DG del 14 mar. 2006
+3) Testo giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrato in
+vigore il 1° gennaio 2011
+4) Introduzione giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrata
+in vigore il 1° gennaio 2011
+5) Nuova numerazione del capoverso, a seguito dell'introduzione del capoverso 3
+
+16
+
+1.1.2011
+
+Legge sull'igiene pubblica
+
+500.000
+
+Art. 36 1)
+1 2)
+Con l'autorizzazione dell'Ufficio i medici possono gestire una farmacia Farmacie private
+privata.
 2
 L'autorizzazione viene rilasciata ai medici esercitanti la loro professione
 in una località dove non esiste una farmacia pubblica che garantisca
@@ -904,35 +936,9 @@ La libera vendita oppure la fornitura a rivenditori non è consentita.
 I medici, anche senza essere autorizzati a gestire una farmacia privata,
 hanno il diritto di:
 a) utilizzare medicamenti durante la consultazione;
-
-1) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
-
-789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
-vigore il 1° apr. 2006 con DG del 14 mar. 2006
-2) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
-789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
-vigore il 1° apr. 2006 con DG del 14 mar. 2006
-3) Testo giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il referendum
-popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
-posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-
-16
-
-1.7.2008
-
-Legge sull'igiene pubblica
-b)
-
-500.000
-
-consegnare per ogni diagnosi la confezione originale più piccola di
+b) consegnare per ogni diagnosi la confezione originale più piccola di
 un medicamento dopo la consultazione.
-
-3.
-
-MEDICI
-
-Art. 37 1)
+Art. 37 3)
 1
 Le persone esercitanti una professione soggetta ad autorizzazione pos- Pubblicità
 sono fare pubblicità, se sono in possesso della necessaria autorizzazione
@@ -942,7 +948,7 @@ La pubblicità deve limitarsi all'ambito professionale specifico, deve
 essere oggettiva e non deve risultare importuna. Possono essere utilizzate
 soltanto le denominazioni professionali e i titoli contenuti nelle relative
 leggi.
-Art. 38 2)
+Art. 38 4)
 1
 Il titolare dell'autorizzazione e i suoi subalterni devono annotare Annotazioni
 informazioni relative alla loro attività professionale, che contengano
@@ -950,65 +956,51 @@ indicazioni relative alla persona trattata e i dati essenziali concernenti il
 periodo ed il tipo di trattamento.
 2
 Le annotazioni devono essere conservate per almeno 10 anni.
-Art. 39 3)
-I medici e i dentisti sono obbligati a trattare pazienti bisognosi di assi- Trattamento di
-bisognosi
-stenza. Salvo in casi di emergenza, prima dell'inizio del trattamento pazienti
+
+1) Testo giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il referendum
+
+popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
+posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
+2) Testo giusta art. 35 LA della legge sugli agenti terapeutici, CSC 500.500;
+entrato in vigore il 1° gennaio 2011
+3) Testo, nonché introduzione del capoverso 2 giusta DGC del 19 ott. 2005, PGC
+2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar.
+2006
+4) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
+vigore il 1° apr. 2006 con DG del 14 mar. 2006
+1.1.2011
+
+17
+
+500.000
+
+Legge sull'igiene pubblica
+
+Art. 39 1)
+Trattamento di
+I medici e i dentisti sono obbligati a trattare pazienti bisognosi di assipazienti bisognosi stenza. Salvo in casi di emergenza, prima dell'inizio del trattamento
 di assistenza
 devono richiedere una garanzia di assunzione delle spese al comune
 competente per l'assistenza. In assenza di una garanzia di assunzione delle
 spese, il comune competente per l'assistenza non è tenuto ad assumersi le
 spese.
 
-1) Testo, nonché introduzione del capoverso 2 giusta DGC del 19 ott. 2005, PGC
-
-2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar.
-2006
-2) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
-789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
-vigore il 1° apr. 2006 con DG del 14 mar. 2006
-3) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
-789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
-vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.7.2008
-
-17
-
-500.000
-
-Farmacie
-
 Servizio di pronto
 soccorso
 
-Legge sull'igiene pubblica
+Art.
 
-4.
-
-DENTISTI
+40 2)
 
 Art.
 
-40 1)
-
-5.
-
-FARMACISTI
-
-Art. 41 2)
-1
-L'esercizio di una farmacia pubblica necessita di un'autorizzazione.
-2
-Alle farmacie non pubbliche è vietato dare seguito a ricette di medici o
-dentisti.
-Art.
-
-42 3)
+41 3)
 
 Art.
 
-43 4)
+42 – 43 4)
 
 Art. 44
 1
@@ -1019,17 +1011,15 @@ permanente 24 ore su 24, onde garantire l'approvvigionamento farmaceutico della 
 Con il consenso dell'Ufficio, farmacie che si trovano a poca distanza
 l'una dall'altra possono garantire in comune il servizio di pronto soccorso.
 
-1) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
+1) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 
+789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
+vigore il 1° apr. 2006 con DG del 14 mar. 2006
+2) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-2) Testo, nonché introduzione del capoverso 2 giusta DGC del 19 ott. 2005, PGC
-2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar.
-2006
-3) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
-2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
-in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+3) Abrogazione giusta art. 35 LA della legge sugli agenti terapeutici,
+CSC 500.500; entrata in vigore il 1° gennaio 2011
 4) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
@@ -1039,7 +1029,7 @@ referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 
 18
 
-1.7.2008
+1.1.2011
 
 Legge sull'igiene pubblica
 
@@ -1048,22 +1038,10 @@ Legge sull'igiene pubblica
 VII. 1)
 Art.
 
-45 2)
+45 – 48 2)
 
-Art.
-
-46 3)
-
-Art.
-
-47 4)
-
-Art.
-
-48 5)
-
-VII. 6) Rimedi giuridici e tasse 7)
-Art. 49 8)
+VII. 3) Rimedi giuridici e tasse 4)
+Art. 49 5)
 1
 Le contravvenzioni commesse con intenzione o per negligenza contro la Disposizioni
 presente legge o le relative ordinanze e decisioni, vengono punite con una penali
@@ -1072,6 +1050,174 @@ disposizioni penali.
 2
 Persone che agiscono a titolo professionale o ripetutamente vengono
 punite con una multa fino a 100 000 franchi.
+3 6)
+Le violazioni dell'articolo 15a vengono punite dal comune con multa
+fino a 1 000 franchi, in caso di recidiva fino a 5 000 franchi. Esse possono
+essere sanzionate in procedura di multa disciplinare secondo il diritto
+cantonale.
+4 7)
+Nei casi di lieve entità può essere pronunciato un ammonimento.
+
+1) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
+
+2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
+in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+2) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
+2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
+in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+3) Nuova numerazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del
+28 giu. 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen.
+2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+4) Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
+5) Testo, nonché introduzione del capoverso 3 giusta DGC del 19 ott. 2005, PGC
+2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
+inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar.
+2006
+6) Testo giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrato in
+vigore il 1° gennaio 2011
+7) Nuova numerazione del capoverso a seguito dell'introduzione del cpv. 3
+conformemente alla DGC del 19 apr. 2007, 1737
+1.1.2011
+
+19
+
+500.000
+
+Sequestro,
+distruzione,
+chiusura
+dell'esercizio 2)
+
+Limitazione della
+distribuzione
+autonoma;
+1. Garanzia della
+presa in visione
+
+Legge sull'igiene pubblica
+
+Art. 50 1)
+1
+In caso di pericolo per la salute pubblica, prodotti, oggetti, componenti,
+piante, apparecchiature o sostanze pericolosi per la salute possono venire
+sequestrati. La restituzione viene disposta non appena non esiste più alcun
+pericolo. Se si prevede un pericolo duraturo, viene disposta l'utilizzazione
+o la distruzione dei prodotti, degli oggetti, delle componenti, delle piante,
+delle apparecchiature o delle sostanze sequestrati.
+2 3)
+In caso di violazioni dell'articolo 15b capoverso 1 viene disposta la
+distruzione delle piante coltivate.
+3 4)
+Se la salute pubblica è minacciata dall'esercizio di studi ed esercizi,
+può venire disposta la loro chiusura. La riapertura di studi rispettivamente
+esercizi viene disposta quando la minaccia è stata eliminata. Se si prevede
+un pericolo duraturo, viene disposta la liquidazione dello studio rispettivamente dell'esercizio.
+4 5)
+Le spese per l'utilizzazione, la distruzione o la liquidazione sono a
+carico del proprietario. Le spese possono venire dedotte dal ricavato
+dell'utilizzo o della liquidazione.
+Art. 50a 6)
+In caso di fondato sospetto di contravvenzione alla limitazione del diritto
+di consegnare medicamenti, i medici devono consentire agli organi di
+polizia sanitaria di prendere visione delle fatture dei fornitori di medicamenti, delle fatture per medicamenti inviate agli assicuratori e della cartella clinica.
+
+1) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+
+789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
+vigore il 1° apr. 2006 con DG del 14 mar. 2006
+2) Testo giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il referendum
+popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
+posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
+3) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
+referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
+25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
+4) Nuova numerazione del capoverso a seguito dell'introduzione del cpv. 2
+conformemente alla DGC del 19 apr. 2007, 1737
+5) Nuova numerazione del capoverso a seguito dell'introduzione del cpv. 2
+conformemente alla DGC del 19 apr. 2007, 1737
+6) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
+referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
+25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
+
+20
+
+1.1.2011
+
+Legge sull'igiene pubblica
+
+500.000
+
+Art. 50b 1)
+In caso di contravvenzione commessa con intenzione o per negligenza alla 2. Revoca del
+di conselimitazione di consegna di cui all'articolo 36 capoverso 3 lettera b o in diritto
+gnare medicacaso di rifiuto di concedere la presa in visione della documentazione menti
+secondo l'articolo 50a, ai medici interessati può essere revocato per un
+periodo da uno a cinque anni il diritto di consegnare medicamenti.
+Art. 51 2)
+1
+Nelle cause amministrative, l'impugnazione si conforma alle disposizioni Rimedi giuridici
+della legge sulla giustizia amministrativa.
+2 3)
+In caso di sequestri e chiusure di esercizi secondo l'articolo 50 il termine d'impugnazione è di dieci giorni.
+3
+Nelle cause penali la procedura si conforma alle disposizioni sulla procedura penale dinanzi ad autorità amministrative.
+Art.
+
+52 4)
+
+VIII. Disposizioni finali 5)
+Art. 53
+1
+Il Governo stabilisce la data dell'entrata in vigore. 6)
+2
+... 7)
+
+Entrata in vigore
+
+1) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
+
+referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
+25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
+2) Testo giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrato in
+vigore il 1° gennaio 2011
+3) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+AGS 2006, FUC 3410; entrata in vigore il 1° gen. 2007
+4) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
+2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
+in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+5) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
+vigore il 1° apr. 2006 con DG del 14 mar. 2006
+6) Il Governo l'ha dichiarata in vigore, ad eccezione del capitolo VI: «Altre
+professioni dell'igiene pubblica», per il 1o gen. 1985; questo capitolo è stato
+dichiarato in vigore per il 1o lug. 1986
+7) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
+2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
+in vigore il 1° apr. 2006 con DG del 14 mar. 2006
+1.1.2011
+
+21
+
+500.000
+
+Disposizioni
+transitorie
+
+Legge sull'igiene pubblica
+
+Art. 54
+1
+Le disposizioni emanate in base alla legge sull'organizzazione del servizio dell'igiene pubblica del 6 settembre 1953 prima dell'entrata in vigore
+della presente legge rimangono valide.
+2
+... 1)
+3
+... 2)
+4
+... 3)
+Art.
+
+55 4)
 
 1) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 
@@ -1086,186 +1232,7 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 4) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-5) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
-2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
-in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-6) Nuova numerazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del
-28 giu. 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen.
-2006; posta in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-7) Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
-8) Testo, nonché introduzione del capoverso 3 giusta DGC del 19 ott. 2005, PGC
-2005/2006, 551; M del 28 giu. 2005, 789; il termine di referendum è scaduto
-inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar.
-2006
-1.7.2008
-
-19
-
-500.000
-
-Legge sull'igiene pubblica
-3 1)
-Le violazioni dell'articolo 15a vengono punite dal comune con multa
-fino a 100 franchi, in caso di recidiva fino a 500 franchi.
-4 2)
-Nei casi di lieve entità può essere pronunciato un ammonimento.
-
-Sequestro,
-distruzione,
-chiusura
-dell’esercizio 4)
-
-Art. 50 3)
-1
-In caso di pericolo per la salute pubblica, prodotti, oggetti, componenti,
-piante, apparecchiature o sostanze pericolosi per la salute possono venire
-sequestrati. La restituzione viene disposta non appena non esiste più alcun
-pericolo. Se si prevede un pericolo duraturo, viene disposta l'utilizzazione
-o la distruzione dei prodotti, degli oggetti, delle componenti, delle piante,
-delle apparecchiature o delle sostanze sequestrati.
-2 5)
-In caso di violazioni dell'articolo 15b capoverso 1 viene disposta la
-distruzione delle piante coltivate.
-3 6)
-Se la salute pubblica è minacciata dall'esercizio di studi ed esercizi,
-può venire disposta la loro chiusura. La riapertura di studi rispettivamente
-esercizi viene disposta quando la minaccia è stata eliminata. Se si prevede
-un pericolo duraturo, viene disposta la liquidazione dello studio rispettivamente dell'esercizio.
-4 7)
-Le spese per l'utilizzazione, la distruzione o la liquidazione sono a
-carico del proprietario. Le spese possono venire dedotte dal ricavato
-dell'utilizzo o della liquidazione.
-
-1) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
-
-referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
-25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-2) Nuova numerazione del capoverso a seguito dell'introduzione del cpv. 3
-conformemente alla DGC del 19 apr. 2007, 1737
-3) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
-789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
-vigore il 1° apr. 2006 con DG del 14 mar. 2006
-4) Testo giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il referendum
-popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
-posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-5) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
-referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
-25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-6) Nuova numerazione del capoverso a seguito dell'introduzione del cpv. 2
-conformemente alla DGC del 19 apr. 2007, 1737
-7) Nuova numerazione del capoverso a seguito dell'introduzione del cpv. 2
-conformemente alla DGC del 19 apr. 2007, 1737
-
-20
-
-1.7.2008
-
-Legge sull'igiene pubblica
-
-500.000
-
-Art. 50a 1)
-In caso di fondato sospetto di contravvenzione alla limitazione del diritto Limitazione della
-di consegnare medicamenti, i medici devono consentire agli organi di distribuzione
-autonoma;
-polizia sanitaria di prendere visione delle fatture dei fornitori di medica- 1. Garanzia della
-menti, delle fatture per medicamenti inviate agli assicuratori e della car- presa in visione
-tella clinica.
-Art. 50b 2)
-In caso di contravvenzione commessa con intenzione o per negligenza alla 2. Revoca del
-di conselimitazione di consegna di cui all'articolo 36 capoverso 3 lettera b o in diritto
-gnare medicacaso di rifiuto di concedere la presa in visione della documentazione menti
-secondo l'articolo 50a, ai medici interessati può essere revocato per un
-periodo da uno a cinque anni il diritto di consegnare medicamenti.
-Art. 51 3)
-1
-Contro decisioni dell'Ufficio l'interessato può presentare ricorso al Rimedi giuridici
-Dipartimento preposto.
-2 4)
-Contro decisioni del Dipartimento in questioni amministrative
-l'interessato può presentare ricorso al Tribunale amministrativo e in
-questioni penali appello al Tribunale cantonale.
-3 5)
-In caso di sequestri e chiusure di esercizi secondo l'articolo 50 il termine d'impugnazione è di dieci giorni.
-
-1) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
-
-referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
-25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-2) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
-referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
-25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-3) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
-789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
-vigore il 1° apr. 2006 con DG del 14 mar. 2006
-4) Testo giusta l'appendice alla legge sull'organizzazione giudiziaria n. 9, AGS
-2006, FUC 4647; entrato in vigore il 1° gen. 2008.
-5) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
-AGS 2006, FUC 3410; entrata in vigore il 1° gen. 2007
-1.7.2008
-
-21
-
-500.000
-
-Legge sull'igiene pubblica
-
-Art.
-
-52 1)
-
-VIII. Disposizioni finali 2)
-Entrata in vigore
-
-Disposizioni
-transitorie
-
-Art. 53
-1
-Il Governo stabilisce la data dell'entrata in vigore. 3)
-2
-... 4)
-Art. 54
-Le disposizioni emanate in base alla legge sull'organizzazione del servizio dell'igiene pubblica del 6 settembre 1953 prima dell'entrata in vigore
-della presente legge rimangono valide.
-2
-... 5)
-3
-... 6)
-4
-... 7)
-1
-
-Art.
-
-55 8)
-
-1) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
-
-2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
-in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-2) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
-789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
-vigore il 1° apr. 2006 con DG del 14 mar. 2006
-3) Il Governo l'ha dichiarata in vigore, ad eccezione del capitolo VI: «Altre
-professioni dell'igiene pubblica», per il 1o gen. 1985; questo capitolo è stato
-dichiarato in vigore per il 1o lug. 1986
-4) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
-2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
-in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-5) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
-2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
-in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-6) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
-2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
-in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-7) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
-2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
-in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-8) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
-2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
-in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 22
 
-1.7.2008
+1.1.2011
