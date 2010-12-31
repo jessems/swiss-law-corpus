@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.512"
 title: "Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/81645/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/81646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16564"
 format: "pdf"
 ---
@@ -14,11 +14,13 @@ Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspe
 (Vom 27. Januar 1975)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 150 Abs. 3 der Gerichtsordnung vom 10. Mai 1974,3
+gestützt auf § 81 Abs. 1 der Justizverordnung vom 18. November 2009, 3
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §14
+1
 Dieser Tarif regelt die Gebühren für alle Amtshandlungen, die von den Notariaten und Grundbuchverwaltern sowie den freiberuflichen Urkundspersonen vorgenommen werden. Es dürfen nur die in der Gebührenordnung für die Verwaltung
 und die Rechtspflege im Kanton Schwyz vom 20. Januar 19755 und die in
 diesem Tarif vorgeschriebenen Gebühren bezogen werden.
@@ -30,14 +32,13 @@ Berufserfahrung erfolgen.
 3
 Für das Verhältnis zwischen freiberuflichen Urkundspersonen und ihrer Klientschaft sind Vereinbarungen über die Entschädigung für den Aufwand, der den
 Rahmen der Amtshandlungen überschreitet, vorbehalten.
-1
 
 §26
 Die Bezirke legen fest, ob die Gebühren den Notaren und Grundbuchverwaltern
 persönlich, oder der Bezirkskasse zufallen.
 2
-Die Grundbuchverwalter führen zu Handen der Bezirke und deren ‚Vollkostenrechnung Informatik-Grundbuch‘ eine Jahresstatistik über die verlegten Gebühren gemäss § 5 Abs. 1 Nr. 16 bis 18 und die Anzahl der Pauschalen gemäss §
-5 Abs. 2.
+Die Grundbuchverwalter führen zu Handen der Bezirke und deren ‚Vollkostenrechnung Informatik-Grundbuch‘ eine Jahresstatistik über die verlegten Gebühren gemäss § 5 Abs. 1 Nr. 16 bis 18 und die Anzahl der Pauschalen gemäss
+§ 5 Abs. 2.
 3
 Wo gebührenpflichtige Verrichtungen der Mehrwertsteuer unterliegen, wird
 diese zusätzlich in Rechnung gestellt.
@@ -49,7 +50,9 @@ In Verfahren, die besonders viel Zeit und Arbeit in Anspruch nehmen, namentlich 
 höchstens auf das Doppelte des höchsten Ansatzes festgesetzt werden, ebenso,
 wenn eine Amtshandlung ausserhalb der üblichen Arbeitszeit vorzunehmen ist.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
+
+1
 
 213.512
 Kann neben der Gebühr auch der Zeitaufwand in Rechnung gestellt werden, so
@@ -58,16 +61,16 @@ ausserhalb der üblichen Arbeitszeit vorzunehmen ist.
 2
 
 §4
-1
 Zur Sicherstellung der voraussichtlichen Gebühren und Barauslagen kann ein
 Kostenvorschuss verlangt werden.
 2
-Die Gebühren und Barauslagen können ganz oder teilweise erlassen werden,
-wo besondere Umstände dies rechtfertigen, namentlich wenn der Gebührenpflichtige sich in einer Notlage befindet oder die Bezahlung der Gebühr für ihn
-eine grosse Härte bedeuten würde.
+Die Gebühren und Barauslagen können ganz oder teilweise erlassen werden, wo
+besondere Umstände dies rechtfertigen, namentlich wenn der Gebührenpflichtige sich in einer Notlage befindet oder die Bezahlung der Gebühr für ihn eine
+grosse Härte bedeuten würde.
 3
 Erlassene oder nicht einbringliche Gebühren und Auslagen tragen die Bezirke,
 deren Notare und Grundbuchverwalter gehandelt haben.
+1
 
 II. Gebührentarif
 §58
@@ -136,15 +139,15 @@ bis
 
 20.-
 
+4
+
+Ausfertigung von Schuldbriefen, je Seite
+
 8.-
 
 bis
 
 20.-
-
-4
-
-Ausfertigung von Schuldbriefen, je Seite
 
 5
 
@@ -225,13 +228,15 @@ nach Schwierigkeit und Verantwortung berechnet und zwar pro Stunde
 Diese Gebühren kommen auch zur Anwendung für Geschäfte und Amtshandlungen, die
 im Tarif nicht besonders genannt sind.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
 
 50.-
 
 bis
 
 200.-
+
+3
 
 213.512
 Nr.
@@ -276,19 +281,20 @@ Grundstücken 10 wird wie folgt geändert:
 §4
 Wird aufgehoben.
 § 7 11
+1
 Dieser Tarif wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 2
 Er tritt mit der Veröffentlichung in Kraft. 12
-1
 
 1
 GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66),
 vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398), vom 20. Dezember
-2005 (GS 21-52) und vom 23. Juni 2009 (GS 22-68).
+2005 (GS 21-52), vom 23. Juni 2009 (GS 22-68) und vom 7. Dezember 2010 (Umsetzung JV,
+GS 22-129d).
 2
 Titel in der Fassung vom 1. Juni 1999.
 3
-SRSZ 231.110; in der Fassung gemäss § 240 ZPO (GS 16-563).
+Ingress in der Fassung vom 7. Dezember 2010.
 4
 Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 1. Juni 1999.
 5
@@ -312,7 +318,9 @@ SRSZ 213.211.
 In der Fassung vom 1. Juni 1999 wird der bisherige § 6 zu § 7.
 12
 31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855), vom 20.
-Dezember 2005 am 1. Januar 2006 (Abl 2005 2085) und vom 23. Juni 2009 am 1. Juli 2009
-(Abl 2009 1466) in Kraft gesetzt.
+Dezember 2005 am 1. Januar 2006 (Abl 2005 2085), vom 23. Juni 2009 am 1. Juli 2009 (Abl
+2009 1466) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) in Kraft gesetzt.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2011
+
+5
