@@ -3,95 +3,286 @@ jurisdiction: "TI"
 number: "341.100"
 title: "Legge sull’esecuzione delle pene e delle misure per gli adulti"
 lang: "it"
-version: "2007-03-09"
-source: "https://www.lexfind.ch/tolv/103734/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/103756/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19967"
 format: "pdf"
 ---
 
-4.2.1.1: L sull'esecuzione delle pene e delle misure per gli adulti - 27 novembre 2006
-
 4.2.1.1
 Legge
 sull’esecuzione delle pene e delle misure per gli adulti
-(del 27 novembre 2006)
+(del 20 aprile 2010)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 5 luglio 2006 n. 5809 del Consiglio di Stato,
-d e c r e t a :
-Principio
+-
+
+visto il messaggio 21 gennaio 2009 n. 6165 del Consiglio di Stato,
+visto il rapporto 31 marzo 2010 n. 6165 R della Commissione della legislazione,
+decreta:
+Capitolo I
+Disposizioni generali
+
+A. Principio
 Art. 1
-Il Consiglio di Stato esercita le competenze in materia di esecuzione delle pene e delle misure
-che non sono attribuite per legge ad altre autorità.
-Norme di applicazione
+Il Consiglio di Stato esercita le competenze in materia di esecuzione delle pene e delle
+misure che non sono attribuite per legge ad altre autorità.
+B. Norme di applicazione
 Art. 2
 Il Consiglio di Stato emana le norme di applicazione, in particolare per:
 a) l’esecuzione di pene pecuniarie e multe;
 b) la commutazione di pene pecuniarie e di multe in pene detentive sostitutive;
-c) la procedura inerente alla preparazione, esecuzione e conclusione del lavoro di utilità pubblica, delle
-pene privative di libertà e delle misure, così come dell’esecuzione anticipata di una pena o di una
-misura;
-d) l’esecuzione di sanzioni privative di libertà in stabilimenti statali, con particolare riferimento ai diritti ed ai
-doveri delle persone condannate;
+c) la procedura inerente alla preparazione, esecuzione e conclusione del lavoro di utilità
+pubblica, delle pene privative di libertà e delle misure, così come dell’esecuzione anticipata di
+una pena o di una misura;
+d) l’esecuzione di sanzioni privative di libertà in stabilimenti statali, con particolare riferimento ai
+diritti ed ai doveri delle persone condannate e di quelle in carcerazione preventiva o di
+sicurezza;
 e) l’esecuzione dell’assistenza riabilitativa e delle norme di condotta;
-f) le disposizioni di base per la collaborazione con privati ai sensi dell’art. 379 CP;
-g)
-la partecipazione del condannato alla partecipazione delle spese di esecuzione ai sensi dell’articolo
-380 CP.
-Esecuzione delle pene e delle misure
+f) le disposizioni di base per la collaborazione con privati ai sensi dell’articolo 379 del codice
+penale svizzero del 21 dicembre 1937 (CP);
+g) la partecipazione del condannato alla partecipazione delle spese di esecuzione ai sensi
+dell’articolo 380 CP.
+Bbis. Consiglio di vigilanza
+1
+1Il Consiglio di vigilanza è composto del direttore del Dipartimento delle istituzioni, che
+Art. 2a
+ne è il presidente, del presidente del Tribunale penale cantonale, del presidente della Corte di
+appello e di revisione penale, del procuratore generale, del presidente dell’Ufficio del giudice dei
+provvedimenti coercitivi e di un membro, da essa designato, della Commissione parlamentare di
+sorveglianza delle condizioni di detenzione.
+2In caso di assenza, i magistrati e il membro della Commissione di cui al capoverso 1 hanno
+facoltà di designare un sostituto in rappresentanza del loro organismo.
+3Il Consiglio di vigilanza siede di regola quattro volte all’anno ed esercita la sorveglianza generale
+sulle strutture carcerarie e sull’organizzazione interna degli stabilimenti.
+4Alle sedute del Consiglio di vigilanza partecipano con voto consultivo il direttore della Divisione
+della giustizia, il direttore delle Strutture carcerarie e il responsabile dell’Ufficio dell’assistenza
+riabilitativa.
+C. Utilizzazione di stabilimenti svizzeri
 Art. 3
-Le pene privative di libertà, le misure terapeutiche e l’internamento sono eseguiti in stabilimenti e
-in sezioni di stabilimenti previsti a tale scopo, conformemente alle disposizioni del diritto federale, dello
-speciﬁco accordo intercantonale sull’esecuzione delle pene e delle misure degli adulti (concordato) e delle
-disposizioni relative al Penitenziario cantonale.
-Prestazioni
-1
+Il Consiglio di Stato designa il Dipartimento competente per ordinare l’esecuzione della
+pena giusta l’articolo 99 della legge federale del 20 marzo 1981 sull’assistenza internazionale in
+materia penale.
+D. Prestazioni
+1Prestazioni a favore del detenuto, sia prima che dopo la condanna, come ad esempio
 Art. 4
-Prestazioni a favore del detenuto, sia prima che dopo la condanna, come ad esempio
-l’assistenza medica, l’assistenza spirituale, l’assistenza psichiatrica e psicologica, così come la formazione,
-sono eseguite, nel limite del possibile, con personale proprio. In casi speciali si farà capo a specialisti
-esterni.
-2
-Persone che eseguono una pena o una misura, non hanno diritto alla libera scelta delle persone che
-eseguono tali prestazioni.
-Accesso ai dati personali
+l’assistenza medica, l’assistenza spirituale, l’assistenza psichiatrica e psicologica, così come la
+
 1
+
+Art. introdotto dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
+
+1
+
+formazione, sono eseguite, nel limite del possibile, con personale proprio; in casi speciali si farà
+capo a specialisti esterni.
+2Persone che espiano una pena o una misura non hanno diritto alla libera scelta delle persone
+che eseguono tali prestazioni.
+E. Assistenza riabilitativa
 Art. 5
-Una volta cresciuta in giudicato la condanna, le autorità inquirenti ed i tribunali mettono a
-disposizione dell’autorità di esecuzione della pena designata dal Consiglio di Stato, su esplicita istanza, tutti
-gli atti relativi alla persona interessata.
-2
-Il personale direttamente incaricato dell’esecuzione di una pena o di una misura ha diritto di prendere
-visione degli atti.
-Informazioni a terzi
-1
+L’istituto dell’assistenza riabilitativa secondo gli articoli 93 e 376 CP è assicurato dal
+Consiglio di Stato, il quale mediante regolamento ne disciplina l’organizzazione e le norme di
+funzionamento.
+F. Accesso ai dati personali
+1Una volta cresciuta in giudicato la condanna, le autorità inquirenti ed i tribunali
 Art. 6
-Le seguenti persone, su esplicita istanza, vengono orientate in merito all’inizio dell’esecuzione
-di una sanzione di un condannato, agli eventuali congedi, alla collocazione ed alla liberazione:
-a) le vittime dei reati commessi dal condannato, se i reati stessi hanno leso l’integrità ﬁsica, sessuale o
-psichica della vittima; esse devono essere rese edotte del diritto a ottenere tali informazioni;
-b) altre persone che dimostrano un interesse all’informazione degno di protezione.
-2
-I condannati non sono resi edotti di queste informazioni.
-Rimedi di diritto
+mettono a disposizione dell’autorità di esecuzione della pena designata dal Consiglio di Stato, su
+esplicita istanza, tutti gli atti relativi alla persona interessata.
+2Il personale direttamente incaricato dell’esecuzione di una pena o di una misura ha diritto di
+prendere visione degli atti.
+G. Informazioni a terzi
+1Le seguenti persone, su esplicita istanza, vengono orientate in merito all’inizio
 Art. 7
-Le decisioni in materia di esecuzione delle pene e delle misure sono direttamente impugnabili
-
-con ricorso alla Camera dei ricorsi penali del Tribunale di appello entro 10 giorni; il ricorso è intimato al
-Consiglio di Stato con un termine massimo di 10 giorni per presentare eventuali osservazioni; sono
-applicabili gli art. 285 e 286 cpv. 2, 3 e 4 del codice di procedura penale.
-Abrogazione
+dell’esecuzione di una sanzione di un condannato, agli eventuali congedi, alla collocazione ed alla
+liberazione:
+a) le vittime dei reati commessi dal condannato, se i reati stessi hanno leso l’integrità fisica,
+sessuale o psichica della vittima; esse devono essere rese edotte del diritto a ottenere tali
+informazioni;
+b) altre persone che dimostrano un interesse all’informazione degno di protezione.
+2I condannati non sono resi edotti di queste informazioni.
+H. Casellario giudiziale
+1Il Servizio di coordinamento cantonale in materia di casellario giudiziale è aggregato al
 Art. 8
-La legge sull’esecuzione delle pene e delle misure di sicurezza per gli adulti del 2 luglio 1974 è
-abrogata.
-Entrata in vigore
+Ministero pubblico e svolge i compiti attribuitigli dal diritto federale.
+2Il Consiglio di Stato stabilisce per regolamento le norme di applicazione sul casellario giudiziale.
+Capitolo II
+Esecuzione dei giudizi
+A. In generale
+1Le sentenze, i decreti e gli ordini delle autorità in materia penale sono esecutivi in tutto
 Art. 9
-La presente legge è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi; il Consiglio
-[1]
-di Stato fissa l’entrata in vigore.
+il Cantone.
+2La loro esecuzione compete, salvo disposizioni diverse, ai magistrati, ai funzionari dell’ordine
+giudiziario e agli agenti di polizia, quando ne siano richiesti.
+3Per l’esecuzione delle pene inflitte dalle autorità della Confederazione o dei Cantoni valgono le
+disposizioni degli articoli 356 e seguenti CP.
+4Le pene privative di libertà, le misure terapeutiche e l’internamento sono eseguiti in stabilimenti e
+in sezioni di stabilimenti previsti a tale scopo, conformemente alle disposizioni del diritto federale,
+dello specifico accordo intercantonale sull’esecuzione delle pene e delle misure degli adulti
+(concordato) e delle disposizioni relative al Penitenziario cantonale.
+5Il Consiglio di Stato è l’autorità competente per l’esecuzione delle pene e delle misure di cui agli
+articoli 59, 60, 61, 63 e 64 CP.
+B. Giudice dell’applicazione della pena
+1. Competenze
+2
+1Il giudice dell’applicazione della pena è competente:
+Art. 10
+a) a sospendere, su istanza del condannato, l’esecuzione della pena detentiva sostitutiva della
+pena pecuniaria o della multa e decidere in sua vece sulla proroga del termine di pagamento,
+sulla riduzione dell’importo dell’aliquota giornaliera o della multa o sull’esecuzione di un lavoro
+di pubblica utilità nei casi non contemplati dall’articolo 363 capoverso 2 del codice di
+procedura penale del 5 ottobre 2007 (CPP) (art. 36 cpv. 3 CP);
+b) a convertire il lavoro di pubblica utilità in una pena pecuniaria o in una pena detentiva nei casi
+non contemplati dall’articolo 363 capoverso 2 CPP (art. 39 cpv. 1 CP);
+2
 
-Pubblicata nel BU 2007, 97.
+Art. modificato dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
 
-[1]
+2
 
-Entrata in vigore: 9 marzo 2007 - BU 2007, 98.
+c)
+d)
+
+a prolungare le misure terapeutiche stazionarie (art. 59 cpv. 4 e 60 cpv. 4 CP);
+a sopprimere le misure terapeutiche stazionarie e a statuire sulla sorte del condannato (art.
+62c cpv. 1-4 e 6 CP);
+e) a prolungare il periodo di prova o il trattamento ambulatoriale; a sopprimere, a riorganizzare o
+a prolungare l’assistenza riabilitativa; a modificare le norme di condotta, a revocarle o a
+imporne di nuove (art. 46 cpv. 4 e 62 cpv. 4-6 CP);
+a revocare la sospensione condizionale e ordinare il ripristino della misura o dell’internamento
+(art. 46 cpv. 4, 64a cpv. 3 e 95 cpv. 5 CP);
+f) a prolungare il trattamento ambulatoriale e a statuire sull’esecuzione della pena sospesa (art.
+63b CP);
+g) ad adottare tutte le altre decisioni relative alla soppressione di una misura terapeutica
+stazionaria, di una misura terapeutica ambulatoriale o dell’internamento, segnatamente quelle
+previste negli art. 56 cpv. 6, 57 cpv. 3, 62c cpv. 6 e 63a CP);
+h) a decidere:
+il collocamento iniziale del condannato (art. 76 CP);
+la concessione della semiprigionia e dell’esecuzione per giorni separati (art. 77b, 79 cpv. 1 e
+2 CP);
+la concessione del primo congedo;
+il trasferimento del condannato in sezione aperta e la concessione del lavoro e dell’alloggio
+esterni (art. 77a CP);
+le deroghe alle forme d’esecuzione (art. 80 CP);
+l’interruzione dell’esecuzione di pene e misure (art. 92 CP);
+i)
+ad adottare tutte le decisioni relative alla liberazione condizionale da una misura terapeutica
+stazionaria (art. 62 e 62d cpv. 1 CP) o dall’internamento (art. 62d cpv. 2, 64a e 64b CP);
+j)
+ad adottare le decisioni relative alla liberazione condizionale da una pena detentiva (art. 86,
+87 cpv. 1, 89 cpv. 3 e 95 cpv. 3-5 CP);
+k) ad emanare nei confronti del condannato l’ordine di esecuzione e l’ordine di arresto;
+l)
+ad esercitare tutte le altre attribuzioni che il diritto federale riserva al giudice dopo la crescita
+in giudicato della sentenza penale, esclusi i casi in cui il diritto federale assegna
+espressamente la competenza al Tribunale che ha pronunciato la sentenza o che deve
+giudicare la nuova infrazione.
+2Il giudice dell’applicazione della pena può delegare l’audizione del condannato a funzionari nei
+casi previsti dal capoverso 1 lettere a), b) e k), come pure in materia di concessione della
+semiprigionia e dell’esecuzione per giorni separati.
+2. Procedura
+1Nei procedimenti di fronte al giudice dell’applicazione della pena il condannato ha il
+Art. 11
+diritto di essere sentito e di esaminare gli atti; quest’ultima facoltà gli può essere negata solamente
+se vi si oppongono prevalenti interessi pubblici o privati.
+2...3
+3Il giudice dell’applicazione della pena decide su istanza del condannato o dell’autorità di
+4
+esecuzione della pena e, nei casi previsti dalla legge, d’ufficio.
+4Il giudice dell’applicazione della pena decide dopo aver raccolto presso la direzione dello
+stabilimento o altri enti le necessarie informazioni in merito al condannato a una pena detentiva, a
+una misura terapeutica stazionaria o all’internamento.
+3. Rimedi di diritto
+1Contro le decisioni del giudice dell’applicazione della pena il condannato e il Ministero
+Art. 12
+pubblico possono interporre reclamo ai sensi degli articoli 393 e seguenti CPP:
+5
+a) alla Corte di appello e di revisione penale nei casi dell’articolo 10 lettere a), b) e l);
+6
+b) alla Corte dei reclami penali nei casi dell’articolo 10 lettere c)-k).
+2Le altre decisioni in materia di esecuzione delle pene e delle misure sono direttamente
+impugnabili con reclamo alla Corte dei reclami penali del Tribunale di appello entro 10 giorni; si
+applica per analogia la procedura prevista negli articoli 379 e seguenti CPP.
+C. Commissione per l’esame
+dei condannati pericolosi
+3
+
+Cpv. abrogato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
+Cpv. modificato dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
+5
+Lett. modificata dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
+6
+Lett. modificata dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
+4
+
+3
+
+1. Composizione e organizzazione
+1È istituita la Commissione per l’esame dei condannati pericolosi, che è nominata dal
+Art. 13
+Consiglio di Stato per un periodo di quattro anni.
+2Essa si compone di un giudice del Tribunale penale cantonale, di un procuratore pubblico, di un
+rappresentante del Dipartimento delle istituzioni, di un rappresentante del settore della psichiatria
+7
+e di un avvocato iscritto nel registro cantonale; per ogni membro è designato un supplente.
+3La Commissione si organizza da sé.
+2. Competenze
+1La Commissione riferisce sulla personalità del condannato nei casi previsti dal diritto
+Art. 14
+federale (art. 62d cpv. 2, 64b cpv. 2 e 75a cpv. 1 CP).
+2Essa interviene su domanda del giudice dell’applicazione della pena e dell’autorità di esecuzione
+della pena.
+D. Trasmissione delle sentenze
+8
+Art. 14a Ogni sentenza della Corte criminale, della Corte correzionale, della Corte di appello e
+di revisione penale e dei giudici della Pretura penale e ogni decreto di accusa vengono trasmessi,
+a cura della cancelleria, all’Ufficio del giudice dei provvedimenti coercitivi entro tre giorni dalla
+crescita in giudicato.
+Capitolo III
+Casi particolari
+A. Art. 67 e 67a CP
+1L’interdizione dell’esercizio di una professione, di un’industria o di un commercio deve
+Art. 15
+essere comunicata al Consiglio di Stato (art. 67 CP).
+2Il giudice dell’applicazione della pena è l’autorità competente per decidere l’attenuazione e la
+soppressione dell’interdizione (art. 67a cpv. 3-5 CP).
+B. Art. 67b CP
+Art. 16
+Il divieto di condurre un veicolo a motore deve essere comunicato all’autorità designata
+dal Consiglio di Stato (art. 67b CP).
+C. Pubblicazioni
+Art. 17
+Le pubblicazioni previste dagli articoli 68 e 70 CP e dal CPP sono fatte nel Foglio
+ufficiale, salvo ordine differente del giudice.
+D. Revoca della sospensione condizionale della pena
+1La revoca del beneficio della sospensione condizionale della pena secondo l’articolo
+Art. 18
+46 CP è pronunciata:
+a) dalla Corte o dal giudice che giudica il crimine o il delitto commesso durante il periodo di
+prova;
+b) dal giudice dell’applicazione della pena negli altri casi.
+2La proposta di revoca è presentata dal procuratore pubblico nel caso di cui alla lettera a del primo
+capoverso, dal procuratore pubblico o dall’autorità amministrativa di esecuzione della pena nei
+casi di cui alla lettera b del primo capoverso; il condannato deve essere diffidato a presentare le
+9
+sue giustificazioni.
+
+Pubblicato nel BU 2010, 255.
+10
+
+Norma transitoria
+Il Consiglio di moderazione rimane competente a evadere i ricorsi pendenti al momento
+dell’entrata in vigore della presente legge.
+7
+
+Cpv. modificato dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
+Art. introdotto dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
+9
+Cpv. modificato dalla L 18.10.2010; in vigore dal 1.1.2011 - BU 2010, 517.
+10
+Norma transitoria introdotta dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
+Entrata in vigore: 1° gennaio 2011 - BU 2010, 255.
+8
+
+4
+
+5
