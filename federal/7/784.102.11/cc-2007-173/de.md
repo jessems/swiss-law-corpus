@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Verordnung des BAKOM vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (VFKV)"
 short: "VFKV"
 lang: "de"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20100901-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Frequenzmanagement und Funkkonzessionen
-vom 9. März 2007 (Stand am 1. September 2010)
+vom 9. März 2007 (Stand am 1. Januar 2011)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf die Artikel 8 Absatz 2, 10 Absatz 4, 12, 16 Absatz 1, 32 und 56
@@ -691,7 +691,7 @@ Anhang 17
 Fassung gemäss Ziff. I der V des BAKOM vom 17. Sept. 2007 (AS 2007 4429). Bereinigt gemäss Ziff. II der V des BAKOM vom 30. Nov. 2007
 (AS 2007 7087), Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1915), Ziff. I der V des BAKOM vom 5. Dez. 2008 (AS 2008 6475), Ziff. II Abs. 1
 der V des BAKOM vom 18. März 2009 (AS 2009 1089), Ziff. I der V des BAKOM vom 17. Aug. 2009 (AS 2009 4231), vom 4. Dez. 2009 (AS 2009 6545),
-vom 15. März 2010 (AS 2010 961) und vom 16. Aug. 2010, in Kraft seit 1. Sept. 2010 (AS 2010 3551).
+vom 15. März 2010 (AS 2010 961), vom 16. Aug. 2010 (AS 2010 3551) und vom 1. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5069).
 Siehe SR 784.101.21 Anhang 2
 
 70,000
@@ -2895,47 +2895,41 @@ Anwendung
 
 19
 
-14,000
-
-17,300
-
-17,300
-
-26,650
-
-24,250
-
-24,250
-
-24,250
-
-27,000
-
 34,500
 
 64,000
-
-13,400 –
-
-17,000 –
-
-17,100 –
-
-21,650 –
-
-24,000 –
-
-24,000 –
-
-24,000 –
-
-24,050 –
 
 34,200 –
 
 57,000 –
 
-GHz
+24,250
+
+24,000 –
+
+24,250
+
+26,650
+
+21,650 –
+
+27,000
+
+17,300
+
+17,100 –
+
+24,050 –
+
+17,300
+
+17,000 –
+
+24,000 –
+
+14,000
+
+13,400 –
 
 GHz
 
@@ -2994,18 +2988,15 @@ Frequenzbereich
 
 –41,3
 
+500
 dBm/MHz EIRP
 
 mW EIRP
 
+mW EIRP
 dBm EIRP/MHz
 
-–41,3
 500
-
-mW EIRP
-
-mW EIRP
 
 mW EIRP
 
@@ -3025,9 +3016,7 @@ mW EIRP
 
 W EIRP
 
-500
-
-100
+–41,3
 
 100
 
@@ -3073,8 +3062,6 @@ Zivile Funkortung (Verkehrssicherheit)
 
 Allgemeiner Kurzstreckenfunk
 
-Bewegungsmelder
-
 Strassentransport und Verkehrstelematik
 
 Breitband-Datenübertragungssysteme
@@ -3110,8 +3097,6 @@ Anwendung
 1108-01
 
 1008-13
-
-1004-07
 
 1012-05
 
