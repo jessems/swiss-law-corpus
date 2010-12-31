@@ -3,734 +3,663 @@ jurisdiction: "GR"
 number: "830.100"
 title: "Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41287/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41298/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7899"
 format: "pdf"
 ---
 
 830.100
 
-Legge concernente l'assicurazione fabbricati nel
-Cantone dei Grigioni
-accettata dal Popolo il 12 aprile 1970 1)
+Legge concernente l'Assicurazione fabbricati nel Cantone
+dei Grigioni (Legge sull'Assicurazione fabbricati; LAFab)
+del 15 giugno 2010 (stato 1 gennaio 2011)
 
-I.
+Il Gran Consiglio del Cantone dei Grigioni 1),
+visti gli art. 31 e 85 cpv. 4 della Costituzione cantonale2),
+visto il messaggio del Governo del 2 marzo 20103),
+decide:
 
-L'Istituto di assicurazione fabbricati
-
+1. Disposizioni generali
 Art. 1
-L'Istituto di assicurazione fabbricati del Cantone dei Grigioni è un istituto Stato giuridico
-di diritto pubblico con personalità giuridica propria e con sede a Coira.
+Assicurazione fabbricati dei Grigioni
+1
+L'Assicurazione fabbricati dei Grigioni (Assicurazione fabbricati) è un istituto di
+diritto pubblico con personalità giuridica propria e con sede a Coira.
 Art. 2
-L'Istituto assicura i fabbricati situati nel Cantone contro gli incendi e gli Scopo
-altri danni naturali nonché contro altri rischi menzionati nella presente
-legge.
+Scopo e compiti
+1
+I fabbricati nel Cantone dei Grigioni devono essere assicurati in modo completo e
+possibilmente vantaggioso contro i danni provocati da incendi e contro i danni della
+natura, nonché contro altri rischi menzionati nella presente legge.
+2
+La prestazione assicurativa deve essere sufficiente per ripristinare o ricostruire un
+fabbricato dopo un sinistro.
+3
+Oltre all'attività assicurativa, all'Assicurazione fabbricati competono i compiti di
+prevenzione e di lotta contro i danni provocati da incendi e contro i danni della natura che le sono stati delegati dalla legge.
+
+1)
+2)
+3)
+
+PGC 2009/2010, 834
+CSC 110.100
+pagina 471
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+830.100
 Art. 3
-1 2)
-Il Governo esercita la vigilanza sull'Istituto. Esso nomina gli organi Organizzazione
-dell'Istituto:
-a) la commissione amministrativa
-b) la Direzione
-c) l'ufficio di revisione.
-2
-Il Governo definisce le competenze degli organi dell'Istituto, per quanto
-non siano fissate nella legge 3).
-3
-Ad esso va presentato annualmente un rapporto sulla gestione e la contabilità dell'Istituto.
-Art. 3a 4)
-Le designazioni di persona, funzione e professione contenute nella Parificazione dei
-presente legge si riferiscono ad ambedue i sessi, per quanto non risulti sessi
-altrimenti dal senso della legge. 5)
-
-1) M dell'8 lug. 1969, 121; PGC 1969/70, 217, 226, 273
-2) Testo giusta decreto popolare del 26 nov. 2000; M 14 dic. 1999, 413; PGC
-
-1999/2000, 939
-3) Cfr. CSC 830.120
-4) Introduzione giusta decreto popolare del 26 nov. 2000; M 14 dic. 1999, 413;
-
-PGC 1999/2000, 939
-5) Cfr. CSC 830.120
-
-1.1.2007
-
+Obbligo e monopolio
 1
+Tutti i fabbricati del Cantone sono assicurati presso l'Assicurazione fabbricati per i
+rischi secondo la presente legge e non possono essere assicurati per questi rischi
+presso altre assicurazioni.
 
-830.100
-
-Legge sull'assicurazione fabbricati
-
-II.
-Assicurazione
-obbligatoria
-
-Assicurazione
-facoltativa
-
-Esclusione dalla
-assicurazione
-
-Inizio
-dell'obbligo
-assicurativo
-
-Obbligo d'assicurazione
-
-Art. 4 1)
+2. Organizzazione
+Art. 4
+Vigilanza
 1
-Tutti i fabbricati situati nel Cantone dei Grigioni sono da assicurare
-presso l'Istituto conforme all'articolo 26. Non è permesso assicurarli
-altrove per gli stessi rischi.
+Il Governo è competente in particolare per:
+a)
+la nomina dei membri della commissione amministrativa e la nomina della
+presidenza;
+b)
+la nomina dell'ufficio di revisione;
+c)
+la determinazione dei premi e della tassa di prevenzione degli assicurati per le
+spese che l'Assicurazione fabbricati deve sostenere per provvedimenti di prevenzione e lotta contro i danni, su proposta della commissione amministrativa;
+d)
+la determinazione dei principi contabili;
+e)
+l'approvazione del rapporto annuale e del conto annuale;
+f)
+l'approvazione della retribuzione della commissione amministrativa.
 2
-Il Governo può esentare dall'obbligo d'assicurazione certi tipi di fabbricati.
-3 2)
-Il Governo definisce il concetto di fabbricato.
-Art. 5 3)
+Il rapporto annuale e il conto annuale devono essere resi noti al Gran Consiglio.
+Art. 5
+Organi
 1
-Il proprietario può assicurare presso l'Istituto anche fabbricati esenti
-dall'obbligo di assicurazione e cose simili a fabbricati.
-2
-Il rapporto d'assicurazione può essere disdetto con un preavviso di tre
-mesi per fine mese.
-3
-Le norme della presente legge fanno stato per analogia anche per
-l'assicurazione facoltativa.
-4
-Il Governo definisce il concetto di cosa simile a fabbricato. 4)
+Gli organi dell'Assicurazione fabbricati sono:
+a)
+la commissione amministrativa;
+b)
+la direzione;
+c)
+l'ufficio di revisione.
 Art. 6
-L'Istituto può escludere dall'assicurazione o non accogliere nella stessa,
-del tutto o limitatamente a singoli danni, dei fabbricati esposti a un rischio
-particolarmente grave d'incendio, d'esplosione o di fumo o di un altro
-danno naturale, finché dura tale rischio.
-2
-Se non si può pretendere dal proprietario l'eliminazione di questo rischio
-particolarmente grave, l'Istituto assicura il fabbricato a sua richiesta, ma
-fissando aliquote di premi più elevate. L'Istituto può negare
-l'assicurazione per motivi gravi.
+Commissione amministrativa
 1
-
-Art. 7 5)
-Le nuove costruzioni, le modifiche e i rinnovi sostanziali di fabbricati e la
-ricostruzione dopo un notevole danno parziale devono essere assicurati
-per mano del proprietario a partire dall'inizio dei lavori.
-
-1) Testo giusta decreto popolare del 26 nov. 2000; M 14 dic. 1999, 413; PGC
-
-1999/2000, 939
-2) Cfr. art. 5 Disp. esecutive della presente legge, CSC 830.120
-3) Testo giusta decreto popolare del 26 nov. 2000; M 14 dic. 1999, 413; PGC
-
-1999/2000, 939
-4) Vedi l'art. 8 OE. CSC 830.110
-5) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
+La commissione amministrativa è composta da un presidente e da quattro fino a sei
+altri membri.
+2
+Ad essa competono in particolare gli affari seguenti:
+a)
+orientamento strategico dell'Assicurazione fabbricati;
+b)
+nomina del direttore, del vicedirettore e dei capisettore;
+c)
+vigilanza sulla gestione aziendale della direzione;
+d)
+approvazione del preventivo e presentazione del rapporto di gestione e del
+conto annuale a destinazione del Governo;
+e)
+emanazione di direttive sulla costituzione di accantonamenti assicurativi e di
+accantonamenti per rischi d'investimento;
+f)
+emanazione di direttive sugli obiettivi e i principi, nonché sulla procedura
+d'investimento degli accantonamenti e delle riserve;
+g)
+emanazione di direttive complementari alla legge sul personale;
 
 2
-
-1.1.2007
-
-Legge sull'assicurazione fabbricati
 
 830.100
+h)
+i)
 
+emanazione di direttive complementari sull'organizzazione e l'esercizio
+dell'Assicurazione fabbricati;
+emanazione di direttive complementari all'ordinanza della legge sull'Assicurazione fabbricati.
+
+Art. 7
+Direzione
+1
+La direzione si occupa degli affari correnti e attua le decisioni degli organi sovraor dinati.
+2
+Essa rappresenta l'Assicurazione fabbricati verso l'esterno ed è competente per tutti
+gli affari che non sono delegati a un altro organo.
 Art. 8
+Ufficio di revisione
 1
-L'assicurazione decorre da quando è stata consegnata o spedita per posta Inizio della
-all'Istituto una richiesta di assicurazione degli stabili in costruzione o una assicurazione
-notifica per la stima.
+L'Ufficio di revisione può essere composto da una o più persone, o da una persona
+giuridica.
 2
-La comunicazione di una decisione di assoggettamento da parte
-dell'Istituto è parificata alla richiesta.
+Esso controlla se la contabilità e il conto annuale corrispondono ai requisiti legali e
+presenta rapporto alla commissione amministrativa e al Governo.
 Art. 9
+Responsabilità
 1
-L'obbligo e la validità dell'assicurazione si estinguono in caso di un Estinzione
-dell'obbligo e
-danno totale o della demolizione del fabbricato.
-della assicurazio2
-Se dopo la stima il valore di un fabbricato è notevolmente diminuito a ne
-causa di un danno parziale, i valori assicurati vengono ridotti proporzionalmente.
-3
-È riservata l'estinzione dell'assicurazione in seguito a esclusione.
+Il Cantone non risponde per impegni assunti dall'Assicurazione fabbricati.
 
-III.
-
-Valori assicurati
-
+3. Rischi assicurati
 Art. 10
-I fabbricati vengono assicurati al valore a nuovo.
 
-Criterio
-
+Rischi assicurati
+1.Assicurazione contro gli incendi
+1
+I fabbricati sono assicurati contro i danni dovuti a:
+a)
+incendio, fumo, calore;
+b)
+fulmine;
+c)
+esplosione;
+d)
+caduta di aeromobili, merci aviotrasportate e altri corpi volanti, nella misura
+in cui l'obbligo di risarcimento non spetti a terzi; in questo caso i diritti dei
+danneggiati vengono fatti valere dall'Assicurazione fabbricati a proprie spese.
+2
+Non sono assicurati i danni
+a)
+dovuti a utilizzo conforme o a usura dei fabbricati assicurati o di loro parti;
+b)
+provocati dalla forza centrifuga e da altre forze meccaniche d'esercizio;
+c)
+provocati da brillamenti e per i quali l'obbligo di risarcimento spetta a terzi.
 Art. 11
+2. Assicurazione contro i danni della natura
 1
-I fabbricati con un valore attuale pari a meno del 50 percento del valore a Eccezione
-nuovo vengono assicurati al valore attuale.
-2
-L'Istituto può escludere dei fabbricati dall'assicurazione del valore a
-nuovo e assicurarli per il valore attuale o in casi speciali accordarsi con il
-proprietario circa un'assicurazione fissa calcolata altrimenti finché motivi
-gravi lo giustificano.
-3
-Le cose da demolire sono assicurate per il valore di demolizione.
-Art. 12
-1
-Il proprietario deve notificare per la stima un fabbricato non appena esso Notifica per la
-stima
-sia finito.
-2
-Il proprietario e l'Istituto possono in ogni tempo pretendere a proprie
-spese la nuova stima di un fabbricato.
-Art. 13
-1
-I valori da assicurare vengono accertati nella procedura di stima.
-
-1.1.2007
-
-Stima
-
+I fabbricati sono assicurati contro i danni dovuti a:
+a)
+tempesta;
+b)
+grandine;
 3
 
 830.100
-
-Legge sull'assicurazione fabbricati
-La procedura di stima dei fabbricati è regolata dal Gran Consiglio in una
-speciale ordinanza. 1)
-3
-Il Governo stabilisce quali parti e installazioni di un fabbricato sono da
-assicurare con lo stesso. 2)
+c)
+piene e inondazioni;
+d)
+valanghe;
+e)
+pressione della neve;
+f)
+caduta di massi, frane e smottamenti.
 2
-
-Mutamento dei
-costi di
-costruzione
-
-Art. 14 3)
-Qualora i costi di costruzione mutino di oltre il 5 percento rispetto
-all'ultimo adeguamento, l'Istituto adatta al nuovo indice, senza effettuare
-una stima, il valore a nuovo e il valore attuale di tutti i fabbricati.
-
-IV.
-Principio
-
-Aliquote dei
-premi
-
-Premi addizionali
-
-Finanziamento 4)
-
-Art. 15
+Non sono assicurati i danni
+a)
+non riconducibili ad azioni di straordinaria violenza o riconducibili ad azioni
+ripetute;
+b)
+prevedibili e la cui insorgenza avrebbe potuto essere evitata tramite misure
+tempestive tali da poter essere pretese.
+Art. 12
+Rischi esclusi
 1
-L'Istituto si procura i mezzi necessari riscuotendo dei premi.
+Dalla copertura assicurativa sono esclusi i danni a fabbricati dovuti direttamente o
+indirettamente a:
+a)
+provvedimenti o esercitazioni dell'esercito o della protezione civile;
+b)
+sommosse interne o eventi bellici;
+c)
+terremoti;
+d)
+meteoriti;
+e)
+cambiamenti della struttura del nucleo dell'atomo;
+f)
+acqua da sbarramenti idrici.
 2
-Tali mezzi possono essere usati solo per realizzare lo scopo dell'Istituto.
-Art. 16
-Il Governo classifica i fabbricati e fissa le aliquote dei premi. 5) Le
-aliquote dei premi vanno stabilite in modo che il loro ricavo basti insieme
-con gli altri introiti a coprire le spese, compresi i necessari ammortamenti
-e le riserve e ad accrescere adeguatamente il fondo di riserva.
-Art. 17
+Il Governo può autorizzare l'Assicurazione fabbricati a stipulare contratti o accordi
+intercantonali oppure ad adottare altri provvedimenti adeguati che permettano, con
+un premio adeguato, di includere del tutto o in parte nella copertura assicurativa danni conformemente al capoverso 1.
+
+4. Oggetto ed estensione dell'assicurazione
+Art. 13
+Fabbricati assicurati
 1
-Qualora un fabbricato sia esposto a un maggior rischio d'incendio, di
-esplosione o di altro danno naturale, viene riscosso un premio addizionale.
+Sono fabbricati ai sensi della presente legge opere di costruzione coperte e permanenti, con spazi utilizzabili.
 2
-Se l'accresciuto rischio d'incendio minaccia il fabbricato di terzi, si terrà
-conto di tale rischio nel fissare l'aliquota del premio addizionale del
-fabbricato che ne rende necessaria la riscossione.
+Il Governo stabilisce quali parti e infrastrutture sono assicurate insieme al fabbricato.
 3
-La tariffa dei premi addizionali è emanata dal Governo. 6)
-
-1) L'ordinanza del Gran Consiglio sulle stime ufficiali, riveduta per il 1° gen.
-
-1979, non figura per ora nella CSC
-ordinanza governativa concernente la delimitazione fra l'assicurazione
-fabbricati e l'assicurazione mobiliare, CSC 830.400
-3) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-4) Vedi ordinanza governativa sul finanziamento dell'assicurazione fabbricati, CSC
-830.200 e l'art. 21 sgg. Disp. esecutive della presente legge, CSC 830.120
-5) Vedi ordinanza governativa sul finanziamento dell'assicurazione fabbricati, CSC
-830.200
-6) Vedi ordinanza governativa sul finanziamento dell'assicurazione fabbricati, CSC
-830.200
-2) Vedi
+Non sono assicurati:
+a)
+edifici alpestri, stalle e capanne che si trovano fuori delle località e che distano
+oltre 100 metri dal più vicino fabbricato soggetto all'obbligo di assicurazione;
+b)
+i fabbricati che non raggiungono il valore minimo fissato dal Governo.
+Art. 14
+Convenzioni
+1
+L'Assicurazione fabbricati può assicurare contro le conseguenze di incendi e danni
+della natura oggetti simili a fabbricati e fabbricati esclusi dall'obbligo di assicurazione conformemente all'articolo 13 capoverso 3.
 
 4
 
-1.1.2007
-
-Legge sull'assicurazione fabbricati
-
 830.100
-
-Art. 18
-1
-Il proprietario deve notificare entro un mese all'Istituto ogni Aggravamento e
-diminuzione del
-aggravamento del rischio importante per la fissazione del premio.
-rischio
 2
-Se il proprietario ha tralasciato di notificare l'aggravamento del rischio,
-l'Istituto pretenderà posticipatamente i premi e i premi addizionali perduti.
+
+Gli assicurati possono convenire con l'Assicurazione fabbricati una franchigia per
+ogni fabbricato pari ad al massimo il due percento del valore del fabbricato, tuttavia
+al massimo fino a un importo stabilito dal Governo, con una riduzione del premio.
+Sono escluse le assicurazioni per fabbricati in costruzione.
 3
-In caso di diminuzione del rischio i premi e i premi addizionali verranno
-rettificati da quando il proprietario ha notificato per iscritto il mutamento.
-Art. 19
-L'esclusione parziale dall'assicurazione non libera il proprietario Premi in caso di
-dall'obbligo di versare i premi. In caso di esclusione totale il premio è da esclusione
-versare per un anno, se il fabbricato è gravato da pegno immobiliare.
-Art. 20
+L'Assicurazione fabbricati può inoltre assicurare le spese d'intervento dei pompieri
+a carico dei comuni e assumersi fino a un terzo del premio complessivo.
+4
+Le convenzioni conformemente ai capoversi da 1 a 3 possono essere disdette da entrambe le parti. Per il resto ad esse si applicano per analogia le disposizioni della
+presente legge.
+Art. 15
+Provvedimenti in caso di rischio particolare
 1
-Per un'assicurazione valida soltanto durante una parte dell'anno i premi Premio parziale
-sono da versare solo per il periodo corrispondente. I mesi incominciati
-vengono computati interamente.
+In caso di nuove costruzioni e di ampliamenti, in caso di ampie trasformazioni nonché di danni considerevoli, l'Assicurazione fabbricati può esigere che i fabbricati in
+questione vengano protetti da probabili rischi di danni della natura, con misure adeguate e tali da poter essere pretese.
+Art. 16
+Esclusione dall'assicurazione
+1
+Fabbricati o loro parti che per via della loro ubicazione, della loro costruzione, del
+loro stato edilizio o del tipo di utilizzazione sono particolarmente a rischio possono
+venire esclusi dall'assicurazione, del tutto o limitatamente a singoli rischi, finché il
+rischio persiste.
 2
-Nei casi di sinistro il premio e il premio addizionale sono dovuti per
-tutto l'anno in corso.
-Art. 21
-I premi e i premi addizionali non riscossi o riscossi ingiustamente Prescrizione dei
-dall'Istituto vengono rispettivamente riscossi o restituiti per l'anno in corso premi
-e i cinque precedenti.
-Art.
+Se l'eliminazione di un rischio particolare non può essere pretesa, l'Assicurazione
+fabbricati assicura il fabbricato fissando aliquote di premio più elevate.
+3
+Se il valore attuale di un fabbricato si è ridotto al 30 percento o meno del valore a
+nuovo, il fabbricato viene escluso da singoli rischi di danni della natura.
+4
+In caso di esclusione totale o parziale, i diritti dei creditori ipotecari conformemen te all'articolo 43 rimangono garantiti per una durata di al massimo un anno
+dall'esclusione.
 
-22 1)
-
-Art.
-
-23 2)
-
-Art. 24 3)
-L'Istituto può stipulare contratti di riassicurazione o partecipare ad una Riassicurazione
-corrispondente istituzione.
-Art. 25 4)
-L'Istituto deve tenere un fondo di riserva, fino a quando tale fondo non ha Riserve
-raggiunto il 5 per mille del capitale di risarcimento.
-
-1) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-2) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-3) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-4) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-
-1.1.2007
+5. Rapporto di assicurazione
+Art. 17
+Inizio e fine dell'assicurazione
+1
+Nuove costruzioni, costruzioni annesse, ampliamenti e trasformazioni di fabbricati
+assicurati obbligatoriamente presso l'Assicurazione fabbricati, nonché rinnovamenti
+importanti di tali fabbricati sono assicurati con il rilascio della licenza edilizia a un
+valore crescente dall'inizio dei lavori di costruzione. Gli oggetti simili a fabbricati e i
+fabbricati esclusi dall'assicurazione sono assicurati a partire dalla conferma di copertura dell'Assicurazione fabbricati. I comuni informano senza indugio l'Assicurazione
+fabbricati in merito alle licenze edilizie rilasciate.
 
 5
 
 830.100
-
-Legge sull'assicurazione fabbricati
-
-V.
-Sinistri
-
-Esclusione
-dall'obbligo di
-prestazione
-
-Prestazioni assicurative
-
-Art. 26 1)
-1
-L'Istituto accorda le sue prestazioni in caso di danni ai fabbricati dovuti
-a:
-a) fuoco, fumo o calore; restano esclusi i danni causati dal fuoco, fumo
-e calore e da un'altra energia, se intervenuti per uso regolare della
-cosa, nell'adempimento del suo scopo o per deterioramento in seguito
-a lungo uso;
-b) fulmine;
-c) esplosioni; sono escluse le rotture dovute alla forza centrifuga e ad
-altre azioni meccaniche di funzionamento;
-d) aerei ed altri corpi volanti o carico volante precipitati, in quanto non
-coperti da una garanzia di responsabilità civile fissata per legge o in
-un contratto; i diritti dei danneggiati nei confronti dell'autore dei
-danni sono sostenuti dall'Istituto a proprie spese;
-e) uragani, grandine, piene, inondazioni, valanghe, pressione della neve,
-caduta di sassi, scoscendimenti e frane.
 2
-Sono esclusi i danni:
-a) che non risalgono ad un effetto di straordinaria violenza oppure ad
-un'azione che si sarebbe potuta evitare;
-b) che erano prevedibili e il cui insorgere si sarebbe potuto impedire tramite esigibili e tempestivi provvedimenti difensivi.
+
+Costruzioni non soggette ad autorizzazione o realizzate senza licenza edilizia sono
+assicurate a partire dalla conferma di copertura dell'Assicurazione fabbricati o dalla
+notifica per la stima ufficiale.
 3
-Se il danno è dovuto sia all'evento assicurato sia, e in buona parte, ad
-altre cause, esso viene computato solo proporzionalmente all'effetto del
-sinistro.
-Art. 27 2)
+L'assicurazione si estingue con la demolizione del fabbricato o in seguito a un danno totale.
+4
+Se dopo la stima il valore del fabbricato si è notevolmente ridotto a seguito di un
+danno parziale, si procede a una riduzione proporzionale del valore di assicurazione.
+Art. 18
+
+Valore di assicurazione
+1. Valore a nuovo, valore attuale, valore di demolizione e somma di
+assicurazione fissa
 1
-Sono esclusi dall'obbligo di prestazione:
-a) danni immediati o mediati intervenuti in fabbricati a seguito di cambiamenti della struttura del nucleo dell'atomo, terremoti, meteore, acqua da bacini artificiali, provvedimenti o esercitazioni militari o di
-organizzazioni della protezione civile, disordini interni o avvenimenti
-bellici;
-b) parti di edificio utilizzabili per la ricostruzione;
-c) spese addizionali causate da una ricostruzione accelerata dovuta a
-ragioni d'esercizio o altri motivi.
+I fabbricati sono assicurati al valore a nuovo. Il valore a nuovo corrisponde alle
+spese necessarie per la costruzione nello stesso luogo di un fabbricato uguale per genere, dimensioni e strutturazione.
 2
-Il Governo può autorizzare l'Istituto a stipulare un concordato o un accordo oppure a prendere altri provvedimenti adeguati che permettano di
-includere del tutto o parzialmente nella copertura assicurativa danni ai
-1) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-2) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
+Se il valore attuale di un fabbricato si è ridotto di oltre la metà del valore a nuovo,
+il fabbricato è assicurato al valore attuale. Il valore attuale corrisponde al valore a
+nuovo, dedotto il deprezzamento tecnico dovuto all'età, all'usura, alle intemperie, a
+danni e difetti di costruzione o ad altri motivi.
+3
+I fabbricati destinati alla demolizione o non più utilizzabili perché in rovina sono
+assicurati al valore di demolizione. Il valore di demolizione corrisponde al valore di
+vendita del materiale da costruzione, se quest'ultimo supera le spese di demolizione.
+4
+Per motivi importanti, l'Assicurazione fabbricati può escludere un fabbricato
+dall'assicurazione al valore a nuovo e assicurarlo al valore attuale, oppure convenire
+con il proprietario una somma d'assicurazione fissa.
+Art. 19
+2. Accertamento
+1
+L'Ufficio delle stime accerta su incarico dell'Assicurazione fabbricati i dati deter minanti per l'assicurazione.
+2
+Per il rilevamento dei dati, l'Assicurazione fabbricati indennizza l'Ufficio delle stime in base ad aliquote riferite alle prestazioni.
+3
+L'Assicurazione fabbricati può ammettere senza stima ufficiale nell'assicurazione
+piccole costruzioni e può stabilire il nuovo valore di assicurazione in caso di trasformazioni e rinnovi che accrescono il valore senza superare il 15 percento del valore a
+nuovo dell'ultima stima ufficiale, tuttavia fino a un importo massimo fissato dal Go verno.
+Art. 20
+3. Indicizzazione
+1
+I valori di assicurazione vengono adeguati ogni anno all'evoluzione dei costi di costruzione, senza una stima.
+2
+Sono esclusi dall'indicizzazione le somme di assicurazione fisse convenute e i valori di demolizione.
 
 6
 
-1.1.2007
-
-Legge sull'assicurazione fabbricati
-
 830.100
+Art. 21
+Trasmissione di dati
+1
+I comuni, gli uffici del registro fondiario e gli uffici cantonali sono tenuti a mettere
+gratuitamente a disposizione dell'Assicurazione fabbricati i dati dei fabbricati relativi a persone, fondi e misurazioni che necessita per adempiere ai suoi compiti.
+2
+L'Assicurazione fabbricati comunica gratuitamente ai comuni, agli uffici del registro fondiario e agli uffici cantonali i dati che necessitano per adempiere ai loro
+compiti.
+3
+L'Assicurazione fabbricati rende accessibili all'Ufficio delle stime tramite procedura di richiamo i dati necessari per l'adempimento del mandato.
+Art. 22
+Obblighi degli assicurati
+1
+Gli assicurati devono comunicare entro un mese all'Assicurazione fabbricati ogni
+modifica importante dell'utilizzazione che comporti una modifica del rischio di danno.
+2
+Essi devono adottare provvedimenti che possono essere pretesi per prevenire i danni.
 
-sensi del capoverso 1 o di migliorare il campo di attività dell'assicurazione
-contro gli incendi o gli altri danni naturali a norma dell'articolo 26 della
-presente legge.
-Art. 28
+6. Finanziamento
+Art. 23
+Principio
 1
-Ove la presente legge non disponga altrimenti, l'Istituto risarcisce il Criterio di calcolo
-danno subito da un fabbricato, in caso di ricostruzione, secondo i criteri delle prestazioni
-dell'assicurazione del valore a nuovo basandosi sull'ultima stima del
-fabbricato.
+L'Assicurazione fabbricati si procura i mezzi necessari riscuotendo dei premi e del le tasse di prevenzione dagli assicurati e garantisce la sua capacità a lungo termine
+tramite accantonamenti, riserve e riassicurazioni.
 2
-La prestazione assicurativa non dovrà mai superare le effettive spese di
-ricostruzione.
-Art. 29
-Nel caso di danni a fabbricati non finiti il risarcimento si limita ai valori Fabbricati non
-esistenti alla data del sinistro, per quanto se ne debba tener conto nella finiti
-stima.
-Art. 30
-1
-Per i fabbricati assicurati secondo il valore attuale il risarcimento si Casi speciali
-a) Assicurazione
-limita a questo valore.
-del valore attuale
-2
-Si deve tener conto di deprezzamenti intervenuti dopo l'ultima stima.
-Art. 31
-Se un fabbricato è stato assicurato secondo speciale accordo, il b) Somma
-assicurata
-risarcimento in caso di danno totale si limita alla somma assicurata.
-secondo accordo
-Art. 32
-1
-Per fabbricati destinati alla demolizione o non più utilizzabili causa il c) Fabbricati da
-demolire
-loro cattivo stato il risarcimento si limita al valore di demolizione.
-2
-In caso di danno parziale l'Istituto risarcisce tutt'al più le spese di
-riparazione provvisoria se ne vale la pena, al massimo comunque il valore
-di demolizione.
-Art. 33 1)
-1
-Se un fabbricato non viene ricostruito entro tre anni dal sinistro circa Ricostruzione
-nella stessa grandezza o per lo stesso scopo, il risarcimento non supererà il
-valore attuale. In casi giustificati la Direzione può prorogare il termine per
-la ricostruzione.
-2
-Il Governo definisce il concetto di ricostruzione. 2)
+I mezzi dell'Assicurazione fabbricati possono essere usati solo per adempiere al suo
+scopo.
+Art. 24
 
-1) Testo giusta decreto popolare del 26 nov. 2000M; vedi nota all'art. 3
-2) Vedi art. 26 - 29 DE della presente legge, CSC 830.120
-
-1.1.2007
+Premi e tasse di prevenzione
+1. Principi di calcolo
+1
+Il Governo fissa premi e tasse di prevenzione secondo principi assicurativi e in
+considerazione della solidarietà tra gli assicurati.
+2
+Le entrate derivanti dai premi e dalle tasse di prevenzione devono essere sufficienti
+per:
+a)
+indennizzare i danni;
+b)
+coprire le spese d'esercizio inclusi gli ammortamenti e gli accantonamenti necessari;
+c)
+finanziare le spese per i provvedimenti di prevenzione e lotta contro i danni;
+d)
+accumulare riserve conformemente all'articolo 30.
+3
+In caso di buon andamento degli affari, il Governo può concedere sconti sui premi.
 
 7
 
 830.100
-
-Prestazioni
-accessorie
-
-Parte a carico
-dell'assicurato
-
-Riduzione
-
-Interessi
-
-Perenzione
-
-Legge sull'assicurazione fabbricati
-
-Art. 34 1)
-L'Istituto risarcisce:
-a) le spese di demolizione e di sgombero necessarie, se concernenti il
-fabbricato, ma al massimo il 20 percento del valore di assicurazione;
-b) le spese di provvedimenti necessari per la protezione di parti del fabbricato ancora esistenti; se tali provvedimenti non servono
-unicamente alla protezione dei resti del fabbricato o di una parte del
-fabbricato, l'Istituto risarcisce solo le spese corrispondenti a questo
-interesse;
-c) il danno provocato dalla lotta contro un sinistro, per quanto esso riguardi un fabbricato assicurato;
-d) il danno subito da altri componenti dell'immobile, per esempio alberi,
-colture e cinte, se dovuto alla lotta contro il sinistro, ma al massimo
-in ragione del 5 percento del risarcimento per il fabbricato.
-Art. 35 2)
-Il Governo può stabilire parti del danno a carico dell'assicurato e ridurre
-conformemente i premi. 3)
-Art. 36
+Art. 25
+2. Premi parziali
 1
-Il proprietario perde ogni diritto al risarcimento, se ha intenzionalmente
-provocato il sinistro.
+Se cambia il valore di assicurazione di un fabbricato o l'aliquota di premio oppure
+se il rapporto di assicurazione dura solo per una parte dell'anno, il premio e la tassa
+di prevenzione sono dovuti proporzionalmente.
 2
-Qualora egli l'abbia provocato causa grave negligenza, l'Istituto ha facoltà di ridurre il risarcimento secondo la sua colpa.
+In caso di sinistro, il premio e la tassa preventiva sono dovuti per l'intero anno in
+corso.
+Art. 26
+3. Premi in caso di esclusione
+1
+Se un fabbricato in parte non viene assicurato oppure viene parzialmente o totalmente escluso dall'assicurazione, è ugualmente dovuto il premio intero.
+2
+In caso di esclusione completa dall'assicurazione, il premio e la tassa di prevenzione sono dovuti per intero ancora per un anno a contare dall'esclusione, se esistono
+debiti ipotecari.
+Art. 27
+4. Garanzia dei premi
+1
+Le fatture dei premi (premio e tassa di prevenzione) sono parificate a una sentenza
+esecutiva ai sensi della legge federale sulla esecuzione e sul fallimento.
+2
+Per i premi e le tasse di prevenzione esiste un'ipoteca legale a carico del fondo, ai
+sensi della legge d'introduzione al Codice civile svizzero.
 3
-Se il sinistro è stato provocato intenzionalmente o causa grave negligenza da una persona che vive nell'economia domestica del proprietario o
-delle cui azioni egli deve rispondere e se il proprietario nel sorvegliare,
-nell'assumere o nell'accogliere detta persona si è reso colpevole di grave
-negligenza, l'Istituto può ridurre il risarcimento secondo la colpa del proprietario.
-Art. 37
-Il Governo fissa l'ammontare degli interessi del risarcimento. 4)
-Art. 38
-Se una pretesa di risarcimento non viene avanzata entro due anni dal
-sinistro, subentra la perenzione.
-1) Testo giusta decreto popolare del 26 nov. 2000M; vedi nota all'art. 3
-2) Testo giusta decreto popolare del 26 nov. 2000M; vedi nota all'art. 3
-3) Vedi art. 26 - 29 DE della presente legge, CSC 830.120
-4) Cfr. l'art. cpv. 2 regolamento governativo concernente la stima dei danni e gli
-
-interessi del risarcimento di competenza dell'Istituto di assicurazione fabbricati,
-CSC 830.500
+L'acquirente di un fabbricato risponde solidalmente con l'alienante per i premi e le
+tasse di prevenzione arretrati dovuti all'Assicurazione fabbricati.
+Art. 28
+5. Prescrizione
+1
+I premi e le tasse di prevenzione non riscossi o riscossi ingiustamente dall'Assicurazione fabbricati possono venire riscossi a posteriori o venire restituiti per l'anno in
+corso e per i cinque anni precedenti.
+2
+Il termine di prescrizione inizia a decorrere con la comunicazione relativa all'inizio
+dei lavori, con la nuova stima o con la modifica dell'utilizzazione.
+Art. 29
+Accantonamenti
+1
+Per le proprie attività, l'Assicurazione fabbricati costituisce accantonamenti assicurativi, e per i mezzi investiti accantonamenti per i rischi d'investimento.
+Art. 30
+Riserve
+1
+L'Assicurazione fabbricati accumula un fondo di riserva, fino a quando tale fondo
+non ha raggiunto il cinque per mille del capitale assicurato.
+2
+Per quanto riguarda gli investimenti non è assoggettata al diritto in materia di appalti pubblici.
 
 8
 
-1.1.2007
-
-Legge sull'assicurazione fabbricati
-
-VI.
-
 830.100
-
-Procedura in caso di danno
-
-Art. 39
-La notifica del danno deve essere fatta al più presto.
-
-Notifica del
-danno
-
-Art. 40
+Art. 31
+Riassicurazione
 1
-Quando si verifica un sinistro, il proprietario è obbligato a cercare di Obbligo di
-diminuire il
-diminuire il danno.
-danno
+L'Assicurazione fabbricati stipula contratti di riassicurazione che permettono una
+sufficiente compensazione dei rischi.
 2
-Se egli manca a tale obbligo, l'Istituto ha la facoltà di ridurre il risarcimento deducendo quella parte di danno che si sarebbe potuta evitare
-qualora egli avesse agito debitamente.
+Essa può partecipare a istituzioni corrispondenti e a comunità di rischio per la co pertura di rischi legati a catastrofi.
+Art. 32
+Rapporto
+1
+Nell'appendice al conto annuale l'Assicurazione fabbricati informa in merito agli
+accantonamenti assicurativi, agli accantonamenti per i rischi d'investimento, alle riserve e alle riassicurazioni.
+
+7. Sinistro
+Art. 33
+Obblighi del danneggiato
+1
+Dopo la scoperta, i danni vanno notificati senza indugio all'Assicurazione fabbricati. Diritti notificati con ritardo vengono negati o ridotti, se così facendo si è compro messo l'accertamento del danno. I diritti non notificati entro due anni sono perenti.
+2
+I danneggiati sono tenuti a provvedere alla riduzione del danno. Se questo obbligo
+viene violato in modo colpevole, l'Assicurazione fabbricati può ridurre la prestazione assicurativa.
 3
-L'Istituto deve indennizzare al proprietario le spese da lui sostenute per
-diminuire il danno anche se i relativi provvedimenti non hanno avuto successo, salvo il caso che tali spese fossero secondo ogni evidenza sconsiderate.
-Art. 41
+Senza il consenso dell'Assicurazione fabbricati, non è permesso procedere a modifiche importanti al fabbricato danneggiato. L'indennizzo è negato o ridotto se così
+facendo si compromette l'accertamento del danno.
+Art. 34
+Accertamento del danno e della sua causa
 1
-Al fine di accertare la causa del danno e la responsabilità, si deve Accertamento
-della causa del
-effettuare un'istruttoria ufficiale.
-danno
+L'Assicurazione fabbricati accerta il danno a proprie spese.
 2
-L'Istituto ha diritto di prendere visione degli atti dell'istruttoria. Per il
-diritto di prendere visione fanno stato le norme della legge sulla giustizia
-penale. 1)
-Art. 42
-L'Istituto si assume le spese di stima del danno.
+Per determinare la causa di un incendio e il colpevole si deve procedere a
+un'inchiesta di polizia. L'Assicurazione fabbricati ha diritto di prendere visione degli
+atti penali.
+Art. 35
 
-Stima del danno
-
-Art. 43
-Motivi di rifiuto
-L'Istituto può negare del tutto o parzialmente un risarcimento se:
-a) senza motivi plausibili la notifica del danno è stata fatta in ritardo o
-solo dopo l'eliminazione dello stesso;
-b) la notifica non è stata fatta tempestivamente al fine di ostacolare o
-impedire l'accertamento della causa del danno o del suo ammontare;
-c) il proprietario senza il consenso dell'Istituto, ha fatto nel fabbricato
-danneggiato dei mutamenti che non erano richiesti dal tentativo di diminuire il danno o per ragioni di polizia.
-
-1) CSC 350.000
-
-1.1.2007
+Indennizzo
+1. Principi
+1
+L'indennizzo non può portare a un arricchimento del danneggiato.
+2
+Se un danno è riconducibile a un evento assicurato secondo la presente legge, come
+pure, in misura notevole, anche ad altre cause, esso viene attribuito proporzionalmente all'evento assicurato.
 
 9
 
 830.100
-
-Legge sull'assicurazione fabbricati
-
-VII.
-Regresso
-
-Diritto di regresso
-
-Art. 44
+Art. 36
+2. Ripristino
 1
-Le pretese di risarcimento del proprietario nei confronti dei terzi
-colpevoli spettano all'Istituto, se questo concede prestazioni.
-2
-Il proprietario risponde di ogni atto con cui egli si rende colpevole di
-riduzione di questo diritto.
-3
-Non vi è diritto di regresso verso le persone che vivono nell'economia
-domestica del proprietario o delle quali egli deve rispondere, se esse
-hanno causato il danno per negligenza.
-
-VIII. Diritti dei creditori ipotecari
-Garanzia per i
-creditori ipotecari
-
-Art. 45
+Se un fabbricato viene ripristinato, l'Assicurazione fabbricati paga le spese effettive
+di ripristino, al massimo però l'importo del danno accertato fino all'ammontare del
+valore di assicurazione. Vanno considerate le riduzioni di valore dall'ultima stima ufficiale.
+Art. 37
+3. Mancato ripristino
 1
-L'Istituto risponde fino all'ammontare del risarcimento verso quei
-creditori ipotecari il cui diritto è iscritto nel registro fondiario e che
-provano che le loro pretese non sono coperte dalla sostanza del proprietario.
+Se un fabbricato non viene ripristinato nello stesso luogo entro tre anni dal sinistro,
+viene indennizzato il valore attuale; su richiesta motivata, l'Assicurazione fabbricati
+può prolungare il termine o autorizzare una ricostruzione in un luogo diverso
+all'interno del Cantone.
 2
-L'Istituto risponde anche se il proprietario perde il diritto al risarcimento.
-In tal caso le prestazioni dell'Istituto ai creditori ipotecari debbono essergli
-rimborsate dal proprietario.
+Se un fabbricato ripristinato dopo un sinistro non presenta più o meno le stesse di mensioni e non è destinato allo stesso scopo, l'indennizzo non può superare il valore
+attuale.
 3
-In caso di esclusione di un fabbricato dall'assicurazione i diritti dei
-creditori ipotecari restano validi un anno a contare dalla comunicazione
-dell'esclusione.
-4
-I diritti dei creditori ipotecari ai sensi dell'articolo 822 del Codice civile
-svizzero restano validi. 1)
-
-IX.
-Principio
-
-Protezione dagli
-incendi
-
-Prevenzione e lotta contro i danni
-
-Art. 46
-Oltre alla sua attività assicurativa l'Istituto ha per compiti la polizia del
-fuoco e i provvedimenti di prevenzione e lotta contro i danni.
-Art. 47 2)
-Il Gran Consiglio emana disposizioni sulla polizia del fuoco e sui
-pompieri. 3)
-
-1) RS 210
-2) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-3) CSC 838.100
+Se una parte di fabbricato danneggiata è ancora utilizzabile, ma la sua riparazione o
+la sua sostituzione sarebbero sproporzionati, viene indennizzata una perdita di valore.
+Art. 38
+4. Oggetti da demolire
+1
+Fabbricati destinati alla demolizione vengono indennizzati al massimo al valore di
+demolizione, anche se sono assicurati per un altro valore e vengono ripristinati.
+Art. 39
+5. Prestazioni accessorie
+1
+Oltre ai costi di ripristino, l'Assicurazione fabbricati risarcisce:
+a)
+le spese di demolizione, di sgombero e di smaltimento del fabbricato, tuttavia
+al massimo il 20 percento del valore di assicurazione;
+b)
+le spese per misure volte a ridurre il danno, nella misura in cui queste non
+sono evidentemente inadeguate;
+c)
+le spese per misure necessarie a tutelare parti del fabbricato ancora esistenti;
+d)
+il danno insorto nel corso della lotta al sinistro, nella misura in cui riguardi un
+altro fabbricato assicurato;
+e)
+il danno insorto nel corso della lotta al sinistro accusato da altre parti
+dell'immobile come alberi, colture e recinzioni, tuttavia al massimo il 20 percento del valore di assicurazione.
+Art. 40
+Franchigia generale
+1
+In caso di danni della natura, gli assicurati devono farsi carico di una franchigia ge nerale il cui importo è deciso dal Governo, tuttavia non superiore a 1000 franchi.
 
 10
 
-1.1.2007
-
-Legge sull'assicurazione fabbricati
-
 830.100
-
-Art. 48
+Art. 41
+Versamento
 1
-Contributi di
-Versano contributi annui per la prevenzione e la lotta contro i danni:
-spegnimento
-a) il Cantone;
-b) l'Istituto;
-c) le compagnie d'assicurazione private che nel Cantone assicurano
-mobili contro i danni provocati da incendi.
+L'indennizzo viene versato fino a concorrenza del valore attuale al più tardi subito
+dopo l'eliminazione del danno oppure, qualora il fabbricato non venga ricostruito,
+quando l'area del sinistro è stata sgomberata oppure quando si è conclusa un'inchiesta penale.
 2
-Il Governo fissa il contributo di spegnimento del Cantone e delle compagnie d'assicurazione private, la commissione amministrativa quello
-dell'Istituto. 1)
-Art. 48a 2)
+Altri pagamenti avvengono in ragione dell'avanzamento dei lavori.
+3
+Il Governo definisce l'indennizzo soggetto a interessi, nonché l'ammontare e la durata degli interessi sull'indennizzo.
+Art. 42
+Perenzione e riduzione
 1
-Per il rilascio di autorizzazioni di polizia del fuoco l'utente Tariffe e spese
-dell'autorizzazione deve versare una tariffa a copertura delle spese.
+Gli assicurati che hanno cagionato intenzionalmente un sinistro perdono ogni diritto al risarcimento.
 2
-Le spese per altri atti ufficiali e particolari prestazioni giusta l'ordinanza
-sulla polizia del fuoco 3) e le relative disposizioni di attuazione 4) vengono
-addebitate a chi ha causato il danno o a chi usufruisce delle prestazioni.
+In caso di negligenza grave, il risarcimento può venire ridotto di al massimo un ter zo, in ragione della colpa.
+Art. 43
+Diritti dei creditori ipotecari
+1
+In caso di sinistro, l'Assicurazione fabbricati risponde nei confronti dei creditori
+ipotecari fino all'ammontare del risarcimento, anche nel caso in cui il proprietario
+perda il diritto a un indennizzo conformemente all'articolo 42.
+2
+Il proprietario deve rimborsare all'Assicurazione fabbricati la prestazione che
+quest'ultima ha fornito ai creditori ipotecari conformemente al capoverso 1.
+Art. 44
+Regresso
+1
+Se terzi possono essere considerati responsabili del danno, i diritti di risarcimento
+dell'assicurato passano all'Assicurazione fabbricati, se essa ha versato un indennizzo.
+2
+Gli assicurati sono responsabili nei confronti dell'Assicurazione fabbricati per ogni
+azione che riduce questo diritto di regresso.
 
-X.
+8. Rimedi legali
+Art. 45
 
-Rimedi legali
+Opposizione
 
-Art.
+1
 
-49 5)
-
-Art. 50 6)
-Contro le decisioni dell'Istituto può essere presentata opposizione scritta Opposizione
-entro 30 giorni. Questa deve contenere una proposta. L'Istituto decide
-circa l'opposizione e comunica la sua decisione all'opponente con breve
-motivazione scritta.
-Art. 51 7)
-Le decisioni di opposizione dell'Istituto si possono impugnare entro 30 Ricorso
-giorni dalla comunicazione presso il Tribunale amministrativo. 8)
-
-1) CSC 838.100
-2) Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-3) CSC 838.100
-4) CSC 838.150
-5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-6) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
-2006, FUC 3418; entrato in vigore il 1° gen. 2007
-7) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-
-2006, FUC 3418; entrato in vigore il 1° gen. 2007
-8) Per la procedura fa stato la LTA, CSC 370.100
-
-1.1.2007
+Contro le decisioni dell'Assicurazione fabbricati è data facoltà di opposizione
+all'indirizzo della stessa entro 30 giorni dalla comunicazione.
 
 11
 
 830.100
-
-Disposizioni
-penali
-
-Legge sull'assicurazione fabbricati
-
-Art. 51a 1)
-1
-Contravvenzioni alla presente legge sono punite dal Dipartimento con
-multa fino a 10 000 franchi.
-2
-Contravvenzioni all'ordinanza sulla polizia del fuoco 2) e a prescrizioni,
-istruzioni e disposizioni emanate in base a detta ordinanza sono punite dal
-municipio/dalla sovrastanza comunale con multa fino a 5 000 franchi.
-
-XI.
+9. Disposizioni finali
+Art. 46
 Esecuzione
-
-Esclusione
-dall'assicurazione
-
-Art. 52 3)
 1
-Il Governo emana le necessarie disposizioni d'esecuzione della presente
-legge.
+L'Assicurazione fabbricati può emanare disposizioni complementari all'ordinanza
+del Governo nei settori finanziamento, delimitazione tra Assicurazione fabbricati e
+assicurazione per beni mobili, nonché prevenzione e liquidazione dei danni.
+Art. 47
+Disposizione transitoria
+1
+Gli obblighi dell'Assicurazione fabbricati e degli assicurati si conformano al diritto
+sotto il quale sono insorti. I sinistri verificatisi prima dell'entrata in vigore della presente legge vengono evasi secondo il diritto precedente.
 2
-Le sovrastanze comunali possono esser obbligate a cooperare alla esecuzione.
-Art.
+La procedura si conforma al nuovo diritto.
+Art. 48
 
-53 4)
+Modifica di atti normativi1)
 
-Art.
+Art. 49
+Abrogazione di atti normativi
+1
+Con l'entrata in vigore della presente legge è abrogata la legge concernente l'assicurazione fabbricati nel Cantone dei Grigioni del 12 aprile 1970 2).
+Art. 50
+Referendum, entrata in vigore
+1
+La presente legge è soggetta a referendum facoltativo.
+2
+Il Governo stabilisce la data dell'entrata in vigore 3) della presente legge.
 
-54 5)
-
-Art. 55
-Quei fabbricati esistenti prima dell'entrata in vigore della presente legge
-che non sono stati esclusi dall'assicurazione riguardo a singoli eventi già
-in base alla legge precedente possono venir esclusi dall'assicurazione dei
-danni naturali non provocati dal fuoco a norma dell'articolo 6 solo dopo
-che sia avvenuto un sinistro di notevole importanza.
-Art.
-
-Entrata in vigore
-
-Disposizioni, finali e transitorie
-
-56 6)
-
-Art. 57
-Il Governo stabilisce l'entrata in vigore della presente legge. 7)
-
-1) Introduzione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-2) CSC 838.100
-3) Testo giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-4) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-5) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-6) Abrogazione giusta decreto popolare del 26 nov. 2000; vedi nota all'art. 3
-7) Entrata in vigore il 1o gen. 1972 con DG del 26 ott. 1970
+1)
+2)
+3)
 
 12
 
-1.1.2007
+Le modifiche del diritto previgente non vengono indicate.
+AGS 1970, 374
+Il termine di referendum è scaduto inutilizzato il 22 settembre 2010. Posta in vigore il 1°
+gennaio 2011 con DG del 26 ottobre 2010
+
+830.100
+
+Tabella modifiche - Secondo decisione
+Decisione
+15.06.2010
+
+Entrata in vigore
+01.01.2011
+
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+13
+
+830.100
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+14
+
+Decisione
+15.06.2010
+
+Entrata in vigore
+01.01.2011
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-

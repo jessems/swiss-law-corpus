@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.100"
 title: "Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "rm"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/41287/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/41298/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7899"
 format: "pdf"
 ---
@@ -12,821 +12,726 @@ format: "pdf"
 830.100
 
 Lescha davart l'assicuranza d'edifizis dal chantun
-Grischun
-Acceptada dal pievel ils 12 d'avrigl 1970 1)
+Grischun (lescha davart l'assicuranza d'edifizis; LAE)
+dals 15-06-2010 (versiun dals 01-01-2011)
 
-I.
+Il cussegl grond dal chantun Grischun1),
+sa basond sin ils art. 31 ed 85 al. 4 da la constituziun chantunala2),
+suenter avair gì invista da la missiva da la regenza dals 2 da mars 2010 3),
+concluda:
 
-Institut d'assicuranza d'edifizis
-
+1. Disposiziuns generalas
 Art. 1
-L'institut d'assicuranza d'edifizis dal chantun Grischun è in institut da Posiziun giuridica
-dretg public cun atgna persunalitad giuridica e cun sedia a Cuira.
+Assicuranza d'edifizis dal Grischun
+1
+La "assicuranza d'edifizis dal Grischun" (assicuranza d'edifizis) è in institut
+autonom da dretg public cun sedia a Cuira.
 Art. 2
-L'institut assicurescha ils edifizis situads en il chantun cunter donns da Intent
-fieu e donns elementars sco er cunter ulteriurs privels menziunads en
-questa lescha.
+Intent ed incumbensas
+1
+Ils edifizis situads en il chantun duain esser assicurads en moda cumplessiva e per
+ina premia uschè favuraivla sco pussaivel cunter donns da fieu e donns elementars
+sco er cunter ulteriurs privels menziunads en questa lescha.
+2
+La prestaziun d'assicuranza duai bastar per reparar u per reconstruir in edifizi
+suenter in cas da donn.
+3
+Ultra da l'activitad d'assicuranza ademplescha l'assicuranza d'edifizis las
+incumbensas ch'èn vegnidas surdadas ad ella tras la lescha per la prevenziun e per il
+cumbat da donns da fieu e da donns elementars.
+
+1)
+2)
+3)
+
+PCG 2009/2010, 834
+DG 110.100
+pagina 471
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+830.100
 Art. 3
-1 2)
-Organisaziun
-La regenza surveglia l'institut. Ella elegia ils organs da l'institut:
-a) la cumissiun d'administraziun;
-b) la direcziun;
-c) l'organ da controlla.
-2 3)
-La regenza circumscriva las cumpetenzas dals organs da l'institut,
-sch'ellas n'èn betg fixadas en la lescha. 4)
-3
-Al cussegl grond sto vegnir rapportà annualmain davart la gestiun ed il
-quint da l'institut.
-Art. 3a 5)
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en Egualitad da las
-questa lescha sa refereschan ad omaduas schlattainas, uschenavant ch'i na schlattainas
-resulta nagut auter or dal senn da questa lescha.
-
-1) M dals 8 da fanadur 1969, 121, PCG 1969/70, 217, 226 e 273
-2) formulaziun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da
-
-december 1999, 413; PCG 1999/2000, 939
-3) formulaziun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da
-
-december 1999, 413; PCG 1999/2000, 939
-4) cf. DER tar la lescha davart l'assicuranza d'edifizis, DG 830.120
-5) integraziun tenor il conclus dal pievel dals 26 da november 2000; cf. annotaziun
-
-tar l'art. 3
-1-7-2010
-
+Obligatori e monopol
 1
+Tut ils edifizis en il chantun èn assicurads tar l'assicuranza d'edifizis cunter ils
+privels ch'èn assicurads tenor questa lescha. Els na dastgan betg vegnir assicurads
+cunter quels en in auter lieu.
 
-830.100
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
-II.
-Assicuranza
-obligatorica
-
-Assicuranza
-facultativa
-
-Exclusiun da
-l'assicuranza
-
-Obligaziun da s'assicurar
-
+2. Organisaziun
 Art. 4
+Surveglianza
 1
-Tut ils edifizis en il chantun Grischun ston vegnir assicurads tar l'institut
-tenor l'artitgel 26 e na pon betg vegnir assicurads per quest intent en in
-auter lieu.
-2 1)
-Per tscherts geners d'edifizis po la regenza far excepziuns da
-l'obligaziun d'assicuranza. 2)
-3 3)
-La regenza circumscriva la noziun da l'edifizi. 4)
+La regenza è spezialmain cumpetenta per:
+a)
+eleger las commembras ed ils commembers da la cumissiun administrativa e
+designar il presidi;
+b)
+eleger il post da revisiun;
+c)
+fixar sin dumonda da la cumissiun administrativa las premias e la taxa da
+prevenziun da las persunas assicuradas a favur dals custs da l'assicuranza
+d'edifizis per mesiras per prevegnir e per cumbatter donns;
+d)
+determinar ils princips dal rendaquint;
+e)
+approvar il rapport annual ed il quint annual;
+f)
+approvar l'indemnisaziun da la cumissiun administrativa.
+2
+Il rapport annual ed il quint annual ston vegnir suttamess al cussegl grond per
+laschar prender enconuschientscha.
 Art. 5
-Il proprietari po assicurar edifizis che n'èn betg suttamess a l'obligaziun
-da s'assicurar sco er objects sumegliants ad edifizis tar l'institut.
-2 5)
-La relaziun d'assicuranza po vegnir schliada cun in termin da desditga
-da 3 mais sin la fin d'in mais.
-L'alinea 3 resta tal e qual.
-3
-Las disposiziuns da questa lescha valan confurmamain er per
-l'assicuranza facultativa.
-4 6)
-La regenza definescha ils objects sumegliants ad edifizis. 7)
+Organs
 1
-
+Ils organs da l'assicuranza d'edifizis èn:
+a)
+la cumissiun administrativa;
+b)
+la direcziun;
+c)
+il post da revisiun.
 Art. 6
-L'institut po excluder da l'assicuranza e quai dal tut u per singuls cas da
-donns, edifizis ch'èn exposts ad in privel da fieu, d'explosiun u da fim
-spezialmain grond u ch'èn periclitads spezialmain ferm tras in eveniment
-elementar uschè ditg che quest privel è avant maun.
-2
-Sch'i n'è betg pussaivel da pretender dal proprietari ch'el eleminescha il
-privel spezialmain grond, assicurescha l'institut l'edifizi sin ses giavisch,
-però per tariffas da premias pli autas. Per motivs impurtants po l'institut
-refusar l'assicuranza.
+Cumissiun administrativa
 1
-
-1) formulaziun
-
-tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-2) vesair l'art. 6 DER tar questa lescha, DG 830.120
-3) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-4) vesair l'art. 5 DER tar questa lescha, DG 830.120
-5) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-6) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-7) vesair l'art. 7 DER tar questa lescha, DG 830.120
-
+La cumissiun administrativa sa cumpona d'ina presidenta u d'in president e da
+quatter fin sis ulteriuras commembras ed ulteriurs commembers.
 2
-
-1-7-2010
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
+Ella s'occupa spezialmain da las suandantas fatschentas:
+a)
+orientaziun strategica da l'assicuranza d'edifizis;
+b)
+elecziun da la directura u dal directur, da la substituziun e da la persuna che
+maina la partiziun;
+c)
+surveglianza da la gestiun da la direcziun;
+d)
+approvaziun dal preventiv e deliberaziun dal rapport annual e dal quint annual
+per mauns da la regenza;
+e)
+relasch da directivas per constituir retenziuns tecnicas d'assicuranza e
+retenziuns per ristgas d'investiziun;
+f)
+relasch da directivas davart las finamiras ed ils princips sco er davart la
+procedura per constituir las retenziuns e las reservas;
+2
 
 830.100
+g)
+h)
+i)
 
-Art. 7 1)
-Edifizis novs, midaments considerabels e renovaziuns d'edifizis sco er la Cumenzament da
-da
-reconstrucziun suenter in donn parzial considerabel ston vegnir assicurads l'obligaziun
-s'assicurar
-dal proprietari cun il cumenzament da las lavurs da construcziun.
+relasch da disposiziuns cumplementaras tar la lescha dal persunal;
+relasch da disposiziuns cumplementaras davart l'organisaziun e davart la
+gestiun da l'assicuranza d'edifizis;
+relasch da disposiziuns cumplementaras tar l'ordinaziun tar la lescha davart
+l'assicuranza d'edifizis.
+
+Art. 7
+Direcziun
+1
+La direcziun maina las fatschentas currentas ed exequescha ils conclus dals organs
+surordinads.
+2
+Ella represchenta l'assicuranza d'edifizis vers anora ed è responsabla per tut las
+fatschentas che n'èn betg vegnidas surdadas ad in auter organ.
 Art. 8
+Post da revisiun
 1
-L'assicuranza cumenza, cur che la proposta per in'assicuranza per il temp Cumenzament da
-da costrucziun u l'annunzia per ina stimaziun è vegnida inoltrada tar l'assicuranza
-l'institut u cur ch'ella è vegnida surdada a la posta.
+Il post da revisiun po sa cumponer d'ina u da pliras persunas ubain d'ina persuna
+giuridica.
 2
-La medema impurtanza sco la proposta ha la communicaziun d'ina
-disposiziun da submissiun da l'institut.
+El controllescha, sche la contabilitad e sch'il quint annual correspundan a las
+pretensiuns legalas, e fa in rapport a la cumissiun administrativa ed a la regenza.
 Art. 9
+Responsabladad
 1
-L'obligaziun d'assicurar e l'assicuranza perdan la vigur il mument che Fin da
-l'obligaziun da
-l'edifizi vegn donnegià totalmain u destruì.
-s'assicurar e fin
-2
-Sche la valur da l'edifizi è sa sminuida considerablamain tenor la da l'assicuranza
-stimaziun pervia d'in donn parzial, vegnan las valurs da l'assicuranza
-reducidas proporziunalmain.
-3
-Resalvada resta l'annullaziun da l'assicuranza pervia d'exclusiun.
+Il chantun na stat betg bun per obligaziuns da l'assicuranza d'edifizis.
 
-III.
-
-Valurs d'assicuranza
-
+3. Privels assicurads
 Art. 10
-Ils edifizis èn assicurads per la valur da nov.
 
-Princip
-
-Art. 11
+Privels assicurads
+1. assicuranza cunter fieu
 1
-Ils edifizis cun ina valur actuala da main che 50 pertschient da la valur Excepziuns
-da nov èn assicurads per la valur actuala.
+Ils edifizis èn assicurads cunter donns che vegnan chaschunads:
+a)
+da fieu, da fim u da chalur;
+b)
+d'in culp da chametg;
+c)
+d'ina explosiun;
+d)
+d'eromobils, da martganzia aviatica e d'auters objects sgulants che crodan giu,
+nun che terzas persunas stoppian star bunas per il donn; en quest cas vegnan
+ils dretgs da las persunas donnegiadas fatgs valair da l'assicuranza d'edifizis
+sin agens custs.
 2
-L'institut po excluder edifizis da l'assicuranza per la valur da nov ed als
-assicurar per la valur actuala u en cas spezials po el fixar in'autra
-assicuranza fixa en cunvegna cun il proprietari, sch'igl èn avant maun
-motivs impurtants.
-3
-Objects da demoliziun èn assicurads per la valur da demoliziun.
-Art. 12
-1
-Suenter ch'in edifizi è finì, al sto il proprietari annunziar immediatamain Annunzia per la
-stimaziun
-per la stimaziun.
-2
-Il proprietari e l'institut pon pretender adina ina nova stimaziun d'in
-edifizi sin agen quint.
-1) formulaziun
-
-tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-
-1-7-2010
+Betg assicurads n'èn donns:
+a)
+che resultan, sch'ils edifizis assicurads u sche parts da tals vegnan utilisads
+confurm a l'intent u vegnan isads;
+b)
+da ruttadiras tras forzas centrifugalas e d'auters effects da manaschi mecanics;
+c)
+da siglientadas per ils quals ina terza persuna sto star buna.
 
 3
 
 830.100
+Art. 11
+2. assicuranza cunter donns elementars
+1
+Ils edifizis èn assicurads cunter donns che vegnan chaschunads:
+a)
+d'orcans;
+b)
+da tempestas;
+c)
+d'auas grondas e d'inundaziuns;
+d)
+da lavinas;
+e)
+dal squitsch da la naiv;
+f)
+da crudada da crappa, da sbuvaditschs e da bovas.
+2
+Betg assicurads n'èn donns:
+a)
+che na pon betg vegnir attribuids ad ina influenza d'ina vehemenza
+extraordinaria u ad ina influenza cuntinuanta;
+b)
+ch'èn stads previsibels e che avessan pudì vegnir impedids, sch'i fissan
+vegnidas prendidas a temp mesiras pretendiblas.
+Art. 12
+Privels exclus
+1
+Exclus da la garanzia da l'assicuranza èn donns vi d'edifizis che vegnan
+chaschunads directamain u indirectamain:
+a)
+da mesiras u d'exercizis da l'armada u da la protecziun civila;
+b)
+d'inquietezzas internas u d'eveniments da guerra;
+c)
+da terratrembels;
+d)
+da meteors;
+e)
+da midadas da la structura nucleara;
+f)
+d'aua or d'implants d'accumulaziun.
+2
+La regenza po autorisar l'assicuranza d'edifizis da far contracts u cunvegnas
+interchantunalas ubain da prender autras mesiras adattadas che pussibiliteschan
+d'integrar – cunter ina premia adequata – donns che vegnan chaschunads
+d'eveniments tenor l'alinea 1, dal tuttafatg u per part en la garanzia da l'assicuranza.
 
-Stimaziun
-
-Midament dals
-custs da
-construcziun
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
+4. Object e dimensiun da l'assicuranza
 Art. 13
+Edifizis assicurads
 1
-Las valurs d'assicuranza vegnan eruidas en la procedura da stimaziun.
+Edifizis en il senn da questa lescha èn construcziuns che han in tetg, ch'èn vegnidas
+fatgas a lunga vista e che han in spazi che po vegnir duvrà.
 2
-Il cussegl grond regla la procedura da stimaziun en in'ordinaziun
-speziala. 1)
+La regenza determinescha, tge parts da l'edifizi e tge indrizs da l'edifizi ch'èn
+assicurads cun l'edifizi.
 3
-La regenza decida tgeninas parts e tgenins indrizs dals edifizis che ston
-vegnir assicurads cun l'edifizi. 2)
-Art. 14 3)
-Sch'ils custs da construcziun sa midan dapi l'ultima adattaziun per dapli
-che 5 pertschient, adatta l'institut la valur da nov e la valur actuala per tut
-ils edifizis al nov stadi.
-
-IV.
-Princip
-
-Finanziaziun 4)
-
-Art. 15
-1
-L'institut procura per ils meds finanzials necessaris cun incassar premias.
-2
-Ils meds da l'institut pon vegnir utilisads mo per accumplir ses intent.
-Art. 16
-La regenza reparta ils edifizis en classas e fixescha las premias 5).
-2
-Las tariffas da premia ston vegnir fixadas uschia che las entradas da las
-premias bastan, cun resguardar las ulteriuras entradas, per cuvrir las
-spesas, inclusiv las amortisaziuns e reservas necessarias e per augmentar
-adequatamain il fond da reserva.
-
-Tariffas da
-premia
-
-1
-
-Supplement da
-premia
-
-1
-
-Art. 17
-Sch'in edifizi è exponì ad in grond privel da fieu, d'explosiun u da donns
-elementars, sto vegnir pajà in supplement da premia.
-2
-Sch'il grond privel da fieu ha in effect sin l'edifizi vischin d'ina terza
-persuna, sto quai vegnir resguardà en la tariffa da la premia supplementara
-da quels edifizis che chaschuna il supplement.
-3
-La tariffa dals supplements da premia vegn relaschada da la regenza. 6)
-1) vesair OCG davart las stimaziuns uffizialas, DG 850.100
-2) vesair OR davart la cunfinaziun tranter assicuranza d'edifizis ed assicuranza da
-
-mobigliar, DG 830.400
-tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-4) vesair OR davart la finanziaziun da l'assicuranza d'edifizis, DG 830.200 sco er
-l'art. 21 ss. DER davart questa lescha, DG 830.120
-5) vesair OR davart la finanziaziun da l'assicuranza d'edifizis, DG 830.200
-6) vesair OR davart la finanziaziun da l'assicuranza d'edifizis, DG 830.200
-3) formulaziun
+Betg assicurads n'èn:
+a)
+edifizis d'alp, stallas sco er chamonas ch'èn situads ordaifer in vitg e che han
+ina distanza da passa 100 meters dal proxim edifizi che sto esser assicurà;
+b)
+edifizis che na cuntanschan betg la valur minimala ch'è vegnida fixada da la
+regenza.
 
 4
 
-1-7-2010
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
 830.100
-
-Art. 18
+Art. 14
+Cunvegnas
 1
-Il proprietari sto annunziar a l'institut entaifer 1 mais mintga augment dal Augment e
-sminuziun dal
-privel ch'è decisiv per fixar la premia.
-privel
+Objects che sumeglian edifizis sco er edifizis tenor l'artitgel 13 alinea 3 ch'èn
+exclus da l'obligaziun d'avair in'assicuranza pon vegnir assicurads da l'assicuranza
+d'edifizis cunter donns da fieu e cunter donns elementars.
 2
-Sch'il proprietari n'ha betg annunzià il privel augmentà, pretenda
-l'institut posteriuramain las premias ed ils supplements da premia che n'èn
-betg vegnids pajads.
+Per mintga edifizi pon las persunas assicuradas fixar cun l'assicuranza d'edifizis ina
+resalva persunala da maximalmain 2 pertschient da la valur da l'edifizi,
+maximalmain dentant fin ad in import che vegn fixà da la regenza, inclusiv ina
+reducziun da la premia. Exceptadas èn assicuranzas per il temp da construcziun.
 3
-Sch'il privel sminuescha, vegnan las premias ed ils supplements da
-premias curregids a partir da quel mument ch'il proprietari ha annunzià en
-scrit il midament a l'institut.
-Art. 19
-L'exclusiun parziala da l'assicuranza na liberescha betg il proprietari da Premias en cas
-pajar las premias. En cas d'ina exclusiun cumplaina sto la premia vegnir d'exclusiun
-pajada anc per 1 onn, sch'igl èn avant maun debits ipotecars.
-Art. 20
+L'assicuranza d'edifizis po ultra da quai assicurar ils custs da las acziuns dals
+pumpiers da las vischnancas e surpigliar ina quota da fin in terz da la premia totala.
+4
+Las cunvegnas tenor ils alineas 1 fin 3 pon vegnir desditgas da tuttas duas partidas.
+Per quellas valan dal rest las disposiziuns da questa lescha confurm al senn.
+Art. 15
+
+Mesiras en cas d'ina periclitaziun extraordinaria
+
 1
-Sche l'assicuranza exista mo durant ina part da l'onn, vegnan las premias Premia parziala
-debitadas mo per quel temp. Per mais cumenzads vala la premia dal mais
-cumplain.
+
+En cas d'edifizis novs, d'engrondiments, da renovaziuns totalas e da donns
+considerabels po l'assicuranza d'edifizis pretender ch'ils edifizis correspundents
+vegnian protegids cun mesiras adattadas e pretendiblas cunter privels da donns
+elementars probabels
+Art. 16
+Exclusiun da l'assicuranza
+1
+Edifizis e parts d'edifizis ch'èn periclitads spezialmain pervia da lur lieu, pervia da
+lur construcziun, pervia da lur stadi architectonic u pervia da la moda da lur
+utilisaziun pon vegnir exclus da la garanzia da l'assicuranza, e quai dal tuttafatg u
+per singuls privels, uschè ditg che la periclitaziun è avant maun.
 2
-En cas da donn vegnan la premia ed il supplement da premia debitads
-cumplettamain per l'onn current.
-Art. 21
-Las premias ed ils supplements da premia che l'institut n'ha betg survegnì Surannaziun da la
-u ch'el ha incassà illegalmain vegnan pretendids u restituids premia
-posteriuramain per l'onn current e per ils 5 onns precedents.
-Art.
-
-22 1)
-
-Art.
-
-23 2)
-
-Art. 24 3)
-L'institut po far contracts da reassicuranza u sa participar ad ina Reassicuranza
-instituziun correspundenta.
-
-1) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; cf. annotaziun
-
-tar l'art. 3
-2) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; cf. annotaziun
-
-tar l'art. 3
-3) formulaziun
-
-tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-
-1-7-2010
+Sch'i na po betg vegnir pretendì ch'ina periclitaziun extraordinaria vegnia
+eliminada, assicurescha l'assicuranza d'edifizis l'edifizi per tariffas da premias pli
+autas.
+3
+Sche la valur actuala d'in edifizi è sa reducì a 30 pertschient da la valur da nov u a
+pli pauc, vegn el exclus da singuls privels da donns elementars.
+4
+En cas d'ina exclusiun cumpletta u parziala restan ils dretgs da las credituras
+ipotecaras e dals crediturs ipotecars tenor l'artitgel 43 mantegnids durant
+maximalmain 1 onn dapi l'exclusiun.
 
 5
 
 830.100
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
-Reservas
-
-Art. 25 1)
-L'insitut sto augmentar in fond da reserva fin che quel ha cuntanschì
-almain 5 promils dal chapital da valur da cumpensaziun.
-
-V.
-Cas d'assicuranza
-
-Exclusiun da
-l'obligaziun da
-prestaziun
-
-Prestaziuns da l'assicuranza
-
-Art. 26
+5. Relaziun d'assicuranza
+Art. 17
+Cumenzament e fin da l'assicuranza
 1
-L'institut paja las prestaziuns d'assicuranza, sch'igl èn vegnids
-chaschunads donns vi d'edifizis tras:
-a) fieu, fim u chalur;
-cun excepziun da donns chaschunads da fieu, fim, chalur u d'autras
-energias, sch'els èn resultads dal diever normal da la chaussa
-assicurada tar l'accumpliment da ses intent u tar il surdiever;
-b) culp da chametg;
-c) explosiun;
-cun excepziun da ruttadiras tras forzas centrifugalas ed auters effects
-da manaschi da forza mecanica;
-d) eroplans ed auters objects sgulants u vitgiras aviaticas che crodan giu,
-sche la responsabladad legala u da contract na po betg vegnir
-pretendida;
-ils dretgs dals donnegiads envers quel ch'ha chaschunà il donn
-vegnan fatgs valair da l'institut sin agens custs;
-e) orcans, tempestas, auazuns, inundaziuns, lavinas, pressiun da la naiv,
-crappa, bovas.
-2 2)
-Exclus èn donns:
-a) che na derivan betg d'effects da gronda intensitad u che ston vegnir
-attribuids ad in effect evitabel;
-b) ch'eran da prevair e dals quals il svilup avess pudì vegnir impedì a
-temp cun mesiras da defensiun raschunaivlas.
+Edifizis novs, construcziuns annexas, construcziuns d'engrondiment e midadas da
+construcziun considerablas d'edifizis che ston vegnir assicurads obligatoricamain da
+l'assicuranza d'edifizis sco er renovaziuns essenzialas da tals edifizis èn assicurads
+per ina valur creschenta, e quai a partir dal mument che las lavurs da construcziun
+han cumenzà, suenter che la permissiun da construcziun è vegnida dada. Objects che
+sumeglian edifizis ed edifizis ch'èn exclus da l'assicuranza èn assicurads a partir dal
+mument che l'assicuranza d'edifizis dat ses consentiment a la garanzia. Las
+vischnancas orienteschan immediatamain l'assicuranza d'edifizis, sch'ellas han dà ina
+permissiun da construcziun.
+2
+Edifizis che na suttastattan betg a l'obligaziun da dumandar ina permissiun u ch'èn
+vegnids construids senza permissiun da construcziun èn assicurads a partir dal
+mument che l'assicuranza d'edifizis dat il consentiment a la garanzia u a partir dal
+mument che quests edifizis èn vegnids annunziads per la stimaziun.
 3
-Sch'il donn deriva tant da l'eveniment assicurà sco er en ina dimensiun
-considerabla d'auters motivs, vegn el quintà proporziunalmain tar
-l'eveniment assicurà.
-Art. 27 3)
+L'assicuranza extingua cun la demoliziun da l'edifizi u suenter in donn total.
+4
+Sche la valur da l'edifizi è sa reducida essenzialmain suenter la stimaziun pervia
+d'in donn parzial, vegn la valur d'assicuranza reducida proporziunalmain.
+Art. 18
+
+Valur d'assicuranza
+1. valur da nov, valur actuala, valur da demoliziun e summa
+d'assicuranza fixa
 1
-Exclus da l'obligaziun da prestaziun èn:
-
-1) formulaziun
-
-tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-2) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-3) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-
+Ils edifizis èn assicurads per la valur da nov. La valur da nov correspunda als custs
+ch'èn necessaris per construir in edifizi da medem gener, da la medema grondezza e
+dal medem standard.
+2
+Sche la valur actuala d'in edifizi è sa reducida per passa la mesadad da la valur da
+nov, vegn l'edifizi assicurà per la valur actuala. La valur actuala correspunda a la
+valur da nov, main la svalitaziun da vegliadetgna tecnica ch'è vegnida chaschunada
+da la vegliadetgna, da l'isada, da l'influenza da l'aura, dals donns da construcziun, da
+mancanzas da construcziun u per auters motivs.
+3
+Edifizis che duain vegnir demolids u edifizis che na pon betg pli vegnir duvrads,
+perquai ch'els van en decadenza, vegnan assicurads per la valur da demoliziun. La
+valur da demoliziun correspunda a la valur da vendita dal material da construcziun,
+uschenavant che quel surpassa ils custs da la demoliziun.
+4
+Per motivs impurtants po l'assicuranza d'edifizis excluder in edifizi da l'assicuranza
+da la valur da nov e l'assicurar per la valur actuala u concluder ina summa
+d'assicuranza fixa cun la proprietaria u cun il proprietari.
+Art. 19
+2. eruida
+1
+Per incumbensa da l'assicuranza d'edifizis eruescha l'uffizi da stimaziun las datas
+ch'èn relevantas per l'assicuranza.
 6
 
-1-7-2010
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
 830.100
-
-a)
-
-donns vi d'edifizis ch'èn resultads directamain u indirectamain tras
-midaments da la structura nucleara, tras terratrembels, tras meteors,
-tras aua da lais artifizials, tras mesiras u exercizis dal militar u
-d'organisaziuns da protecziun civila, revoltas internas u eveniments
-da guerra;
-b) per la reconstrucziun da parts duvrablas da l'edifizi;
-c) custs supplementars pervia d'ina reconstrucziun accelerada per
-motivs da manaschi u per auters motivs.
 2
-La regenza po autorisar l'institut da stipular in concordat u ina cunvegna
-u da prender autras mesiras adattadas che pussibiliteschan tenor l'alinea 1
-d'integrar donns cumplettamain u per part en la garanzia tras l'assicuranza
-u da meglierar il sectur d'assicuranza da l'assicuranza cunter fieu u cunter
-donns elementars tenor l'artigel 26 da questa lescha.
-Art. 28
-1
-Sche questa lescha na fixescha nagut auter, indemnisescha l'institut in Princip per fixar
-donn vi d'in edifizi en cas che quel vegn reconstruì a basa da l'ultima las prestaziuns
-stimaziun da l'edifizi tenor ils princips che valan per l'assciuranza da la
-valur da nov.
-2
-La prestaziun d'assicuranza na dastga en nagin cas surpassar ils custs
-effectivs da la reconstrucziun.
-Art. 29
-Tar donns vi d'edifizis betg finids è la prestaziun d'indemnisaziun limitada Edifizis betg
-sin las valurs ch'èn avant maun il mument da l'eveniment da donn, sch'els terminads
-pon vegnir resguardads tar la stimaziun.
-Art. 30
-1
-Per edifizis ch'èn assicurads per la valur actuala, sa limitescha Cas spezials
-a) assicuranza da
-l'indemnisaziun sin la valur actuala.
-la valur actuala
-2
-Las sminuziuns da la valur dapi l'ultima stimaziun ston vegnir
-resguardadas.
-Art. 31
-Tar edifizis, per ils quals è vegnida fixada in'autra summa d'assicuranza, b) summa
-sa restrenscha l'indemnisaziun tar donn total sin la summa d'assicuranza d'assicuranza
-tenor cunvegna
-cunvegnida.
-Art. 32
-1
-Tar edifizis ch'èn taxads per demolir u che n'èn pervia da decadenza betg c) objects da
-demoliziun
-pli utilisabels sa restrenscha l'indemnisaziun sin la valur da demoliziun.
 
-1-7-2010
+L'assicuranza d'edifizis indemnisescha l'uffizi da stimaziun per il transferiment da
+las datas tenor tariffas che sa drizzan tenor la prestaziun.
+3
+L'assicuranza d'edifizis po integrar edifizis pitschens en l'assicuranza, e quai senza
+ch'i saja vegnida fatga ina stimaziun uffiziala, sco er fixar da nov la valur
+d'assicuranza da midadas da construcziun e da renovaziuns che augmentan la valur
+fin a 15 pertschient da la valur da nov da l'ultima stimaziun uffiziala, maximalmain
+dentant fin ad in import che vegn fixà da la regenza.
+Art. 20
+3. indexaziun
+1
+Las valurs d'assicuranza vegnan adattadas annualmain al svilup dals custs da
+construcziun, e quai senza far ina stimaziun.
+2
+Exclusas da l'indexaziun èn summas d'assicuranza fixas concludidas sco er valurs
+da demoliziun.
+Art. 21
+Transmissiun da datas
+1
+Las vischnancas, ils uffizis dal register funsil sco er ils uffizis chantunals èn
+obligads da metter a disposiziun gratuitamain a l'assicuranza d'edifizis quellas datas
+da persunas, da bains immobigliars e da mesiraziun concernent ils edifizis che quella
+dovra per ademplir sias incumbensas.
+2
+L'assicuranza d'edifizis communitgescha gratuitamain a las vischnancas ed als
+uffizis dal register funsil sco er als uffizis chantunals las datas che quellas e che
+quels dovran per ademplir lur incumbensas.
+3
+L'assicuranza d'edifizis renda accessiblas a l'uffizi da stimaziun las datas che quel
+dovra per ademplir sia incarica, e quai cun agid da la procedura d'invista.
+Art. 22
+Obligaziuns da las persunas assicuradas
+1
+Las persunas assicuradas ston communitgar a l'assicuranza d'edifizis entaifer 1
+mais mintga midada essenziala da l'utilisaziun che chaschuna ina midada dal privel
+da donn.
+2
+Ellas ston prender las mesiras che pon vegnir pretendidas dad ellas per evitar
+donns.
+
+6. Finanziaziun
+Art. 23
+Princip
+1
+L'assicuranza d'edifizis sa procura ils meds finanzials necessaris tras premias e tras
+taxas da prevenziun da las persunas assicuradas e garantescha sia capacitad
+finanziala a lunga vista tras retenziuns, tras reservas e tras ina reassicuranza.
+2
+Ils meds finanzials da l'assicuranza d'edifizis dastgan vegnir duvrads unicamain per
+ademplir ses intent.
 
 7
 
 830.100
+Art. 24
 
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-Tar donns parzials vi da tals objects indemnisescha l'institut
-maximalmain ils custs per ina reparatura provisorica, sche quai cunvegn,
-maximalmain però la valur da demoliziun.
-
-2
-
-Reconstrucziun
-
-Prestaziuns
-supplementaras
-
-Art. 33
-Sch'in edifizi na vegn betg reconstruì entaifer 3 onns dapi il cas da donn
-circa en la medema grondezza u per il medem intent, na dastga
-l'indemnisaziun betg surpassar la valur actuala. En cas motivads po la
-direcziun prolungar il termin da reconstrucziun.
-2 1)
-La regenza circumscriva la noziun da l'edifizi. 2)
+Premias e taxas da prevenziun
+1. princips da calculaziun
 1
-
-Art. 34
-L'institut indemnisescha:
-a) 3) ils custs necessaris da demoliziun e rumida, sch'els pertutgan l'edifizi,
-maximalmain però 20 pertschient da la valur d'assicuranza;
-b) ils custs da mesiras ch'èn necessarias per la protecziun da las parts da
-l'edifizi anc existentas; sche las mesiras na servan betg mo a la
-protecziun da las restanzas da l'edifizi u d'ina part da l'edifzi,
-indemnisescha l'institut mo la part dals custs che correspundan a
-quest interess;
-c) il donn chaschunà tar il cumbat d'in cas da donn, sch'el pertutga in
-edifizi assicurà;
-d) il donn ad autras parts da l'immobiglia sco plantas, culturas e saivs,
-sch'il donn è vegnì chaschunà tar il cumbat d'in cas da donn,
-maximalmain però 5 pertschient da l'indemnisaziun per l'edifizi.
-
-Art. 35 4)
-Resalva persunala La regenza po fixar
-correspundentamain. 5)
-
-Reducziun
-
-resalvas
-
-persunalas
-
-e
-
-reducir
-
-premias
-
-Art. 36
-1
-Il proprietari perda mintga dretg d'indemnisaziun, sch'el ha chaschunà
-intenziunadamain il cas da donn.
+La regenza fixescha las premias e las taxas da prevenziun tenor princips tecnics
+d'assicuranza, resguardond la solidaritad tranter las persunas assicuradas.
 2
-Sch'il proprietari ha chaschunà l'eveniment per greva negligientscha, è
-l'institut legitimà da reducir l'indemnisaziun tenor la culpa.
-1) formulaziun
-
-tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-2) vesair ils art. 26 – 29 DER tar questa lescha, DG 830.120
-3) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-4) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-5) vesair l'art. 31 DER tar questa lescha, DG 830.120
-
+Las entradas da premias e las taxas da prevenziun ston bastar per:
+a)
+indemnisar ils donns;
+b)
+cuvrir las expensas da manaschi inclusiv las amortisaziuns e las retenziuns
+necessarias;
+c)
+finanziar ils custs da las mesiras per prevegnir e per cumbatter donns;
+d)
+constituir reservas tenor l'artitgel 30.
+3
+Sche l'andament da las fatschentas è bun, po la regenza conceder rabats sin las
+premias.
+Art. 25
+2. premias parzialas
+1
+Sche la valur d'assicuranza d'in edifizi u sche la tariffa da premia sa mida ubain
+sche la relaziun d'assicuranza exista mo durant ina part da l'onn, ston la premia e la
+taxa da prevenziun vegnir pajadas proporziunalmain.
+2
+En cas da donn ston la premia e la taxa da prevenziun vegnir pajadas per l'entir onn
+current.
+Art. 26
+3. premias en cas d'ina exclusiun
+1
+Sch'in edifizi na vegn per part betg assicurà ubain sch'el vegn exclus per part u dal
+tuttafatg da l'assicuranza, sto tuttina vegnir pajada l'entira premia.
+2
+En cas d'ina exclusiun cumpletta da l'assicuranza sto vegnir pajada l'entira premia e
+la taxa da prevenziun anc per 1 onn a partir da l'exclusiun, sch'igl èn avant maun
+debits ipotecars.
+Art. 27
+4. garanzia da las premias
+1
+Ils quints da premias (premia e taxa da prevenziun) han il medem status giuridic
+sco ina sentenzia executabla en il senn da la lescha federala davart scussiun e
+concurs.
+2
+Per las premias e per las taxas da prevenziun exista in dretg da pegn legal vi dal
+bain immobigliar en il senn da la lescha introductiva tar il cudesch civil svizzer.
+3
+L'acquistadra u l'acquistader d'in edifizi stat bun vers l'assicuranza d'edifizis per las
+premias e per las taxas da prevenziun che ston anc vegnir pajadas, e quai
+solidaricamain cun l'alienadra u cun l'alienader.
+Art. 28
+5. surannaziun
+1
+Premias e taxas da prevenziun che l'assicuranza d'edifizis n'ha betg survegnì u
+ch'ella ha incassà nungiustifitgadamain po ella pretender posteriuramain ubain sto
+ella pajar enavos per l'onn current e per ils 5 onns che precedan l'onn current.
 8
 
-1-7-2010
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
 830.100
-
-Sch'il cas è vegnì chaschunà intenziunadamain u tras ina greva
-negligientscha d'ina persuna che viva en la famiglia dal proprietari u sche
-quel è responsabel per las acziuns da questa persuna e sch'il proprietari ha
-commess ina greva negligientscha en la surveglianza cun engaschar u
-prender si questa persuna, po l'institut reducir l'indemnisaziun tenor la
-culpa.
-3
-
-Art. 37
-La regenza fixescha l'autezza dals tschains da l'indemnisaziun da Tschains
-l'assicuranza. 1)
-Art. 38
-Dretgs d'indemnisaziun che na vegnan betg fatgs valair entaifer 2 onns Perdita
-dapi ch'il cas da donn è succedì, èn perdids.
-
-VI.
-
-Procedura en cas da donn
-
-Art. 39
-Il donn succedì sto vegnir annunzià immediatamain.
-
-Annunzia dal
-donn
-
-Art. 40
-1
-Cur ch'in cas da donn è succedì è il proprietari obligà da diminuir il Obligaziun da
-diminuir il donn
-donn.
 2
-Sch'el violescha quest'obligaziun, è l'institut legitimà da reducir
-l'indemnisaziun per l'import, per il qual ella fiss sa reducida cun ademplir
-quest'obligaziun.
-3
-L'institut sto indemnisar al proprietari ils custs che n'èn betg
-evidentamain nuncunvegnents per la diminuziun dal donn, er sche las
-mesiras prendidas èn restadas senza success.
-Art. 41
+
+La surannaziun cumenza a currer cun la communicaziun davart il cumenzament da
+las lavurs da construcziun, cun la nova stimaziun u cun la midada da l'utilisaziun.
+Art. 29
+Retenziuns
 1
-Per eruir las raschuns dal donn e la responsabladad sto vegnir fatga Eruir la raschun
-dal donn
-in'examinaziun uffiziala.
+L'assicuranza d'edifizis constituescha retenziuns per sia activitad tecnica
+d'assicuranza e per ils meds finanzials investids constituescha ella retenziuns per
+ristgas d'investiziun.
+Art. 30
+Reservas
+1
+L'assicuranza d'edifizis constituescha in fond da reservas, fin che quel ha
+cuntanschì 5 promils dal chapital assicurà.
 2
-L'institut ha il dretg da prender invista da las actas d'inquisiziun. Il dretg
-da prender invista sa drizza tenor las disposiziuns da la lescha davart la
-procedura penala. 2)
+Per investiziuns da chapital n'è ella betg suttamessa al dretg da submissiun public.
+Art. 31
+Reassicuranza
+1
+L'assicuranza d'edifizis fa contracts da reassicuranza che garanteschan ina
+cumpensaziun suffizienta da las ristgas.
+2
+Ella po sa participar ad instituziuns correspundentas ed a cuminanzas da ristgas en
+cas da catastrofas.
+Art. 32
+Rapport
+1
+En l'agiunta dal quint annual infurmescha l'assicuranza d'edifizis davart las
+retenziuns tecnicas d'assicuranza, davart las retenziuns per las ristgas d'investiziun,
+davart las reservas e davart las reassicuranzas.
 
-1) cf. l'art. 15 al. 2 dal reglament davart la stimaziun dal donn ed ils tschains da
-
-l'indemnisaziun da l'assicuranza, DG 830.500
-2) DG 350.000
-
-1-7-2010
-
+7. Cas da donn
+Art. 33
+Obligaziuns da las persunas donnegiadas
+1
+Donns ston vegnir annunziads a l'assicuranza d'edifizis immediatamain suenter
+ch'els èn vegnids constatads. Pretensiuns che vegnan annunziadas memia tard
+vegnan refusadas u reducidas, sche quai restrenscha la constataziun dal donn. Las
+pretensiuns scadan, sch'ellas na vegnan betg annunziadas entaifer 2 onns.
+2
+Las persunas donnegiadas èn obligadas da procurar ch'il donn vegnia reducì. Sche
+questa obligaziun vegn violada culpaivlamain, po l'assicuranza d'edifizis reducir sias
+prestaziuns d'assicuranza.
+3
+Senza il consentiment da l'assicuranza d'edifizis na dastgan vegnir fatgas naginas
+midadas essenzialas vi da l'edifizi donnegià. L'indemnisaziun vegn refusada u
+reducida, sche quai restrenscha la constataziun dal donn.
+Art. 34
+Eruida dal donn e dal motiv dal donn
+1
+L'assicuranza d'edifizis eruescha il donn sin agens custs.
 9
 
 830.100
-
-Stimaziun dal
-donn
-
-Motivs da refusa
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
-Art. 42
-L'institut stima il donn sin ses custs.
-Art. 43
-L'institut po refusar ina indemnisaziun cumplettamain u per part, sche
-a) l'annunzia dal donn succeda cun retard e senza motivs valaivels u pir
-suenter la reparaziun dal donn;
-b) l'annunzia dal donn na vegn betg fatga a temp cun l'intent
-d'engrevgiar u d'impedir d'eruir la raschun dal donn u l'autezza dal
-donn;
-c) il proprietari fa, senza consentiment da l'institut, midaments che
-n'eran betg necessaris vi d'in edifizi donnegià, per diminuir il donn u
-per motivs da polizia.
-
-VII.
-Regress
-
-Dretg da regress
-
-Art. 44
-1
-Pretensiuns d'indemnisaziun da donn dal proprietari pervia da la culpa da
-terzas persunas van vi sin l'instiut, sch'el presta ina indemnisaziun.
 2
-Il proprietari è responsabel per mintga acziun, tras la quala el sa fa
-culpabel da diminuir quest dretg da l'institut.
-3
-Cunter persunas che vivan en famiglia cun il proprietari u per las acziuns
-da las qualas el è responsabel n'exista nagin dretg da regress, sch'ellas han
-chaschunà il donn per negligientscha.
 
-VIII. Dretgs dal creditur ipotecar
-Assicuranza dals
-crediturs
-ipotecars
+Per eruir il motiv d'incendi sco er las delinquentas ed ils delinquents sto vegnir
+fatga ina retschertga da la polizia. L'assicuranza d'edifizis ha il dretg da prender
+invista da las actas penalas.
+Art. 35
 
-Art. 45
+Indemnisaziun
+1. princips
 1
-Visavi crediturs ipotecars che han dretgs da pegn registrads en il register
-funsil e che cumprovan che lur pretensiuns n'èn betg cuvridas or da la
-facultad dal proprietari, è l'institut responsabel fin l'autezza da
-l'indemnisaziun.
+L'indemnisaziun na dastga betg chaschunar in enritgiment da las persunas
+donnegiadas.
 2
-El è er responsabel, sch'il proprietari perda il dretg d'indemnisaziun. Las
-prestaziuns da l'institut als crediturs ipotecars ston vegnir restituidas a
-l'institut tras il proprietari.
+Sch'in donn è vegnì chaschunà tant d'in eveniment ch'è assicurà tenor questa lescha
+sco er d'auters motivs en ina dimensiun considerabla, vegn el attribuì
+proporziunalmain a l'eveniment assicurà.
+Art. 36
+2. reconstrucziun
+1
+Sch'in edifizi vegn reconstruì, paja l'assicuranza d'edifizis ils custs effectivs da la
+reconstrucziun, maximalmain dentant l'import dal donn ch'è vegnì eruì fin a
+l'autezza da la valur d'assicuranza. Reducziuns da la valur dapi l'ultima stimaziun
+uffiziala ston vegnir resguardadas.
+Art. 37
+3. nagina reconstrucziun
+1
+Sch'in edifizi na vegn betg reconstruì al medem lieu entaifer 3 onns dapi ch'el è
+vegnì donnegià, vegn pajada la valur actuala; sin basa d'ina dumonda motivada po
+l'assicuranza d'edifizis prolungar quest termin u permetter ina reconstrucziun en in
+auter lieu entaifer il chantun.
+2
+Sch'in edifizi na vegn betg reconstruì suenter in donn en circa la medema
+grondezza e per il medem intent, na dastga l'indemnisaziun betg surpassar la valur
+actuala.
 3
-Sch'in edifizi vegn exclus da l'assicuranza restan ils dretgs dals crediturs
-ipotecars anc garantids durant 1 onn dapi il cumenzament da l'exclusiun.
-4
-Ils dretgs dals crediturs ipotecars tenor l'artitgel 822 dal cudesch civil
-svizzer 1) restan garantids.
-
-1) CS 210
-
+Sch'ina part donnegiada da l'edifizi po anc vegnir duvrada, ma sche sia reparatura u
+sche ses remplazzament chaschunass custs sproporziunads, vegn indemnisada ina
+valur reducida.
+Art. 38
+4. objects da demoliziun
+1
+Edifizis che duain vegnir demolids vegnan indemnisads maximalmain per la valur
+da demoliziun, er sch'els èn assicurads per in'autra valur e sch'els vegnan
+reconstruids.
+Art. 39
+5. prestaziuns accessoricas
+1
+Ultra dals custs da reconstrucziun indemnisescha l'assicuranza d'edifizis:
+a)
+ils custs per demolir, per rumir e per dismetter l'edifizi, maximalmain dentant
+20 pertschient da la valur d'assicuranza;
+b)
+ils custs da mesiras per reducir donns, uschenavant che quellas n'èn betg
+stadas evidentamain inadattadas;
 10
 
-1-7-2010
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
-IX.
-
 830.100
+c)
+d)
+e)
 
-Prevenziun e cumbat da donns
+ils custs da mesiras ch'èn necessarias per proteger parts da l'edifizi ch'èn anc
+avant maun;
+ils donns ch'èn vegnids chaschunads dal cumbat cunter in cas da donn,
+uschenavant ch'el pertutga in auter edifizi assicurà;
+ils donns ch'èn vegnids chaschunads dal cumbat cunter in cas da donn vi
+d'autras parts dal bain immobigliar sco bostgs, culturas, saivs e mirs,
+maximalmain dentant 20 pertschient da la valur d'assicuranza.
 
-Art. 46
-Ultra da l'activitad d'assicuranza tutgan tar las incumbensas da l'institut la Princip
-polizia da fieu e las mesiras davart la prevenziun ed il cumbat da donns.
-Art. 47 1)
-Il cussegl grond relascha disopsiziuns davart la polizia da fieu e davart ils Prescripziuns per
-la protecziun
-fatgs da pumpiers. 2)
-cunter incendis
-Art. 48
+Art. 40
+Resalva persunala generala
 1
-Contribuziun per
-Contribuziuns annualas per prevegnir e cumbatter donns concedan:
-stizzar il fieu
-a) il chantun;
-b) l'institut;
-c) las societads privatas d'assicuranza ch'assicureschan ils bains
-movibels cunter donns da fieu en il chantun.
-2 3)
-La regenza fixescha la contribuziun per stizzar il fieu dal chantun e da
-las societads privatas d'assicuranza, la cumissiun d'administraziun
-fixescha quella da l'institut.
-Art. 48a 4)
+En cas da donns elementars pajan las persunas assicuradas – sco resalva persunala
+generala – in tschert import che vegn fixà da la regenza, maximalmain dentant 1000
+francs.
+Art. 41
+Pajament
 1
-Per la concessiun da la permissiun da la polizia da fieu ha quel che Taxas e custs
-survegn la permissiun da pajar ina taxa che cuvra ils custs.
+L'indemnisaziun vegn pajada fin a l'autezza da la valur actuala il pli tard, cur ch'il
+donn è reparà u – sche l'edifizi na vegn betg pli reconstruì – cur ch'il lieu da donn è
+rumì ubain cur ch'ina inquisiziun penala è terminada.
 2
-Ils custs per autras funcziuns uffizialas e per prestaziuns spezialas tenor
-l'ordinaziun davart la polizia da fieu 5) e las disposiziuns executivas 6)
-latiers vegnan adossadas al chaschunader u al profitader.
-
-1) formulaziun
-
-tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-2) DG 838.100
-3) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-4) integraziun tenor la decisiun dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-5) DG 838.100
-6) DG 838.150
-1-7-2010
+Ulteriurs pajaments vegnan fatgs a norma dal progress da las lavurs da
+construcziun.
+3
+La regenza fixescha l'indemnisaziun che sto vegnir tschainsida sco er l'autezza e la
+durada da la tschainsida da l'indemnisaziun.
+Art. 42
+Scadenza e reducziun
+1
+Persunas assicuradas che han chaschunà intenziunadamain in cas da donn, perdan
+mintga dretg d'indemnisaziun.
+2
+En cas da greva negligientscha po l'indemnisaziun vegnir reducida a norma da la
+culpa per maximalmain in terz.
+Art. 43
+Dretgs da las credituras ipotecaras e dals crediturs ipotecars
+1
+L'assicuranza d'edifizis stat buna envers las credituras ipotecaras ed envers ils
+crediturs ipotecars en in cas da donn fin a l'autezza da l'indemnisaziun er alura, sche
+la proprietaria u sch'il proprietari perda ses dretg tenor l'artitgel 42.
+2
+La proprietaria u il proprietari ha da pajar enavos a l'assicuranza d'edifizis
+l'indemnisaziun ch'ella ha pajà a las credituras ipotecaras ed als crediturs ipotecars
+tenor l'alinea 1.
+Art. 44
+Regress
+1
+Sche terzas persunas ston star bunas per il donn, vegnan las pretensiuns
+d'indemnisaziun da las persunas assicuradas transferidas a l'assicuranza d'edifizis,
+uschenavant ch'ella ha pajà ina indemnisaziun.
 
 11
 
 830.100
+2
 
+Las persunas assicuradas ston star bunas envers l'assicuranza d'edifizis per mintga
+acziun che restrenscha quest dretg da regress.
+
+8. Giurisdicziun
+Art. 45
 Protesta
-
-Recurs
-
-Disposiziuns
-penalas
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
-
-X.
-
-Giurisdicziun
-
-Art.
-
-49 1)
-
-Art. 50 2)
-Cunter disposiziuns da l'institut po vegnir fatg protesta en scrit entaifer 30
-dis. La protesta sto cuntegnair ina proposta. L'institut decida davart la
-protesta e communitgescha la decisiun al protestader en scrit cun ina curta
-motivaziun.
-Art. 51 3)
-Cunter decisiuns da protesta da l'institut po vegnir recurrì tar la dretgira
-administrativa entaifer 30 dis dapi la communicaziun.
-Art. 51a 4)
 1
-Cuntravenziuns cunter questa lescha vegnan punidas dal departament
-cun chastis da fin 10 000 francs.
-2 Abolì.
-3
-Cuntravenziuns cunter l'ordinaziun davart la polizia da fieu 5) e las
-prescripziuns, las directivas e las disposiziuns relaschadas a basa da
-quest'ordinaziun vegnan punidas da la suprastanza communala cun chastis
-da fin 5 000 francs.
+Cunter las disposiziuns da l'assicuranza d'edifizis poi vegnir fatg protesta tar ella
+entaifer 30 dis dapi la communicaziun.
 
-XI.
-Execuziun 6)
+9. Disposiziuns finalas
+Art. 46
+Execuziun
+1
+L'assicuranza d'edifizis po relaschar disposiziuns cumplementaras tar l'ordinaziun
+da la regenza, e quai en ils secturs da la finanziaziun, da la cunfinaziun tranter
+l'assicuranza d'edifizis e l'assicuranza da bains movibels sco er da la prevenziun da
+donns e da la liquidaziun da donns.
+Art. 47
+Disposiziun transitorica
+1
+Las obligaziuns da l'assicuranza d'edifizis e da las persunas assicuradas sa drizzan
+tenor il dretg, sut il qual ellas èn resultadas. Cas da donns ch'èn capitads avant
+l'entrada en vigur da questa lescha vegnan reglads tenor il dretg vertent.
+2
+La procedura sa drizza tenor il dretg nov.
+Art. 48
 
-Disposiziuns finalas e disposiziuns transitoricas
+Midada da relaschs1)
 
-Art. 52
-1 7)
-La regenza relascha las disposiziuns executivas necessarias tar questa
-lescha. 8)
+Art. 49
+Aboliziun da relaschs
+1
+Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart l'assicuranza
+d'edifizis dal chantun Grischun dals 12 d'avrigl 19702).
+Art. 50
+Referendum, entrada en vigur
+1
+Questa lescha è suttamessa al referendum facultativ.
+2
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 3).
 
-1) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; cf. annotaziun
-
-tar l'art. 3
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3326; entrà en vigur il 1. da schaner 2007
-3) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
-4) integraziun tenor la decisiun dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-5) DG 838.100
-6) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-7) formulaziun tenor il conclus dal pievel dals 26 da november 2000; cf.
-annotaziun tar l'art. 3
-8) vesair DER tar questa lescha, DG 830.120
-2) versiun
+1)
+2)
+3)
 
 12
 
-1-7-2010
-
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+CUL 1970, 374
+Il termin da referendum è scadì ils 22 da settember 2010. Entaifer quest termin n'èn vegnids
+inoltrads nagins referendums. Messa en vigur cun CR dals 26 d'october 2010 per il 1. da
+schaner 2011.
 
 830.100
 
-... 1)
-Las suprastanzas communalas pon vegnir incumbensadas da cooperar tar
-l'execuziun.
-2
-3
-
-Art.
-
-53 2)
-
-Art.
-
-54 3)
-
-Art. 55
-Edifizis ch'existan gia avant che questa lescha entra en vigur e che n'èn Exclusiun da
-betg gia exclus da singuls cas da donn a basa da la lescha vertenta, pon l'assicuranza
-vegnir exclus da l'assicuranza cunter donns elementars tenor l'artitgel 6 pir
-suenter ch'igl è succedì in eveniment ch'ha chaschunà in donn pli grond.
-Art.
-
-56 4)
-
-Art. 57
-La regenza fixescha il termin da l'entrada en vigur da questa lescha 5).
+Tabella da las modificaziuns - tenor conclus
+Conclus
+15-06-2010
 
 Entrada en vigur
+01-01-2011
 
-1) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; cf. A tar l'art. 3
-2) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; cf. annotaziun
+Element
+relasch
 
-tar l'art. 3
-3) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; cf. annotaziun
+Modificaziun
+emprima versiun
 
-tar l'art. 3
-4) aboliziun tenor la decisiun dal pievel dals 26 da november 2000; cf. annotaziun
-
-tar l'art. 3
-5) mess en vigur cun CR dals 26 d'october 1970 per il 1. da schaner 1972
-
-1-7-2010
+Publicaziun en la CUL
+-
 
 13
+
+830.100
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+
+14
+
+Conclus
+15-06-2010
+
+Entrada en vigur
+01-01-2011
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
