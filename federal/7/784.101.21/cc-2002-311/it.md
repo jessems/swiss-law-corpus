@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20100901-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° settembre 2010)
+del 14 giugno 2002 (Stato 1° gennaio 2011)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -419,7 +419,7 @@ impianti di radiocomunicazione marittimi installati
 su navi marittime non sottoposte alla convenzione
 SOLAS per partecipare al sistema mondiale di
 soccorso e sicurezza in mare (SMSSM) e che non
-sottostanno alla direttiva 96/98/EG9 del Consiglio
+sottostanno alla direttiva 96/98/EG24 del Consiglio
 sull’equipaggiamento marittimo.
 Prescrizioni tecniche e amministrative relative agli
 impianti di ricerca in valanga (ARVA) che operano
@@ -452,7 +452,7 @@ PTA 05
 
 23
 
-9
+24
 
 Impianti di ricerca in
 valanga/art. 7 cpv. 4 lett. e
@@ -477,10 +477,10 @@ rue de l’Avenir 44, casella postale, 2501 Bienne.
 
 Telecomunicazioni
 
-Allegato 224
+Allegato 225
 (art. 1 cpv. 2)
 
-Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT25
+Interfacce prescritte giusta l’articolo 3 capoverso 1 OIT26
 Numero
 
 Titolo del documento
@@ -508,12 +508,12 @@ RIR0703
 RIR0705
 RIR0806
 RIR0808
+RIR0809
 RIR1001
 RIR1002
 RIR1003
 RIR1004
 RIR1005
-RIR1006
 
 Prescrizioni tecniche d’interfacce: documento di base
 4
@@ -526,22 +526,22 @@ Sorveglianza aeronautica
 1
 Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
-7
+8
 Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
-9
+10
 6
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-11
+12
 Telefonia digitale cellulare
-7
+8
 Telefoni senza filo
 4
 Impianti di radiocomunicazione del servizio di emergenza
 5
 Impianti di ricerca di persona (Pager)
 3
-6
+7
 Impianti di radiocomunicazione PMR/PAMR
 Sistemi intelligenti di trasporto (ITS)
 2
@@ -560,22 +560,22 @@ Stazioni terrestri fisse di comunicazioni via satellite (FSS)
 5
 7
 Stazioni terrestri mobili di comunicazioni via satellite (MSS)
+Sistemi di navigazione satellitare (RNSS)
+1
 Sistemi d’allarme
 6
 Applicazioni ferroviarie
 6
-5
 Ricerca, seguito ed acquisizione di dati
+6
 Radiodeterminazione
-8
+9
 Applicazioni induttive
 7
-6
-Applicazioni senza filo nel settore sanitario
-
-24
 
 25
+
+26
 
 8
 
@@ -583,8 +583,9 @@ Edizione
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008 (RU 2008 6471).
 Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai n. I delle
-O dell'UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959) e del
-16 ago. 2010, in vigore dal 1° set. 2010 (RU 2010 3549).
+O dell'UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959), del
+16 ago. 2010 (RU 2010 3549) e del 1° nov. 2010, in vigore dal 1° gen. 2011 (RU 2010
+5067).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
 «www.ufcom.ch» alla rubrica «L’UFCOM», e in seguito «Basi legali», «Prassi
@@ -600,6 +601,7 @@ Titolo del documento
 
 Edizione
 
+RIR1006
 RIR1007
 RIR1008
 RIR1009
@@ -614,6 +616,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
 Applicazioni non specifiche a corta portata
 Microfoni senza filo
@@ -628,10 +631,11 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
+6
 4
 8
-11
-8
+12
+9
 7
 5
 8
@@ -648,7 +652,7 @@ Radiolocalizzazione (civile)
 
 Telecomunicazioni
 
-Allegato 326
+Allegato 327
 (art. 6a)
 
 Messa in servizio ed esercizio di impianti di telecomunicazione
@@ -664,7 +668,7 @@ Fatta salva una concessione corrispondente,
 l’esercizio deve cessare al più tardi il
 31 dicembre 2007.
 
-26
+27
 
 10
 
@@ -673,7 +677,7 @@ Introdotto dal n. II dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
-Allegato 427
+Allegato 428
 (art. 3a)
 
 Contrassegno di conformità giusta l’articolo 21 capoverso 1
@@ -692,12 +696,12 @@ Il contrassegno ha una grandezza di almeno 5 mm. In caso di riduzione o di ingra
 Contrassegno di conformità straniero
 
 Il seguente contrassegno di conformità è definito nell’allegato VII della Direttiva
-1999/5/CE del Parlamento europeo e del Consiglio del 9 marzo 199928 riguardante
+1999/5/CE del Parlamento europeo e del Consiglio del 9 marzo 199929 riguardante
 le apparecchiature radio e le apparecchiature terminali di telecomunicazione e il
 reciproco riconoscimento della loro conformità. L’illustrazione è puramente informativa.
 
-27
 28
+29
 
 Introdotto dal n. II cpv. 2 dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
 GU L 91 del 7.4.1999, pag. 27. Il testo di questa direttiva è ottenibile presso l'UFCOM,
@@ -709,13 +713,13 @@ rue de l’Avenir, casella postale, 2501 Bienne.
 
 Telecomunicazioni
 
-Allegato 529
+Allegato 530
 (art. 1a)
 
 Prescrizioni tecniche e amministrative varie
 N.
 
-Titolo del documento30
+Titolo del documento31
 
 PTA 5.1
 (art.1a)
@@ -725,8 +729,8 @@ telecomunicazione collegati per filo basati sulla tecnologia delle correnti port
 on line (CPL) nell'ambito dei servizi di telecomunicazione e delle reti private che
 si estendono a diversi edifici non contigui.
 
-29
 30
+31
 
 12
 
