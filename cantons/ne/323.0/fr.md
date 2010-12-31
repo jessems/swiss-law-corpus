@@ -1,351 +1,188 @@
 ---
 jurisdiction: "NE"
 number: "323.0"
-title: "Loi sur la procédure pénale applicable aux mineurs"
+title: "Loi d'introduction de la loi fédérale sur la procédure pénale applicable aux mineurs"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58718/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11101"
 format: "pdf"
 ---
 
 323.0
-31
-octobre
-2006
+2
+novembre
+2010
 
 Loi
-sur la procédure pénale applicable aux mineurs
-(LPMin)
+d'introduction de la loi fédérale sur la procédure pénale
+applicable aux mineurs (LI-PPMin)
 
 Etat au
-1er janvier 2008
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale régissant la condition pénale des mineurs (DPMin), du 20 juin
-20031);
-sur la proposition du Conseil d'Etat, du 20 septembre 2006,
+vu la loi fédérale sur la procédure pénale applicable aux mineurs (Procédure
+pénale applicable aux mineurs, PPMin), du 20 mars 20091);
+vu le code de procédure pénale (code de procédure pénale, CPP), du 5
+octobre 20072);
+vu le concordat sur l'exécution de la détention pénale des personnes mineures
+des cantons romands (et partiellement du Tessin), du 24 mars 2005;
+sur la proposition du Conseil d'Etat, du 30 août 2010,
 décrète:
 
-CHAPITRE PREMIER
-Objet et relation avec le code de procédure pénale
-Objet
-
-Article premier 1La présente loi désigne les autorités compétentes en
-matière de procédure pénale applicable aux mineurs.
-2
-
-Elle règle la procédure dans la mesure où elle n'est pas fixée par la loi
-fédérale régissant la condition pénale des mineurs (ci-après: la loi fédérale, ou
-DPMin).
-Relation avec
-CPPN et LPMA
-
-Art. 22) Le code de procédure pénale neuchâtelois (CPPN), du 19 avril
-19453), et la loi sur l’exécution des peines privatives de liberté et des mesures
-pour les personnes adultes (LPMA), du 3 octobre 20074), sont applicables par
-analogie, à titre supplétif et dans la mesure conciliable avec les principes qui
-régissent l’application de la loi fédérale.
-
-CHAPITRE 2
-Compétence
-En général
-
-Art. 3 1L'autorité tutélaire est l'autorité d'instruction, de jugement et
-d'exécution prévue par la loi fédérale.
-2
-
-Elle connaît également de tous les actes d'entraide judiciaire qui concernent
-des mineurs.
-3
-
-Elle statue dans la composition du président et de deux assesseurs (ci-après:
-l'autorité tutélaire), ou du président statuant seul (ci-après: le président).
-Autorité
-d'instruction
-
-Art. 4
-
-1
-
-Le président est compétent en matière d'instruction.
-
-2
-
-Il peut ordonner à titre provisoire les mesures de protection des articles 12 à
-15 DPMin.
-FO 2006 No 85
-1)
-RS 311.1
-2)
-Teneur selon L du 3 octobre 2007 (RSN 351.0)
-3)
-RSN 322.0
-4)
-RSN 351.0
-
-1
-
-323.0
-3
-
-Il est compétent pour ordonner la détention avant jugement.
-
-Autorité de
-jugement
-
-Art. 5 1L'autorité tutélaire peut ordonner toutes les mesures et prononcer
-toutes les peines prévues par la loi fédérale.
-2
-
-Elle est seule compétente pour ordonner le placement et la privation de liberté
-d'une durée supérieure à six mois.
-3
-
-Le président est compétent pour ordonner toutes les mesures et prononcer
-toutes les peines qui ne sont pas du ressort exclusif de l'autorité tutélaire.
-Autorité
+Champ
 d'application
+1. Général
 
-Art. 6
-
-1
-
-Le président est compétent en matière d'application.
-
+Article premier 1La présente loi contient les dispositions nécessaires à
+l'exécution de la loi fédérale sur la procédure pénale applicable aux mineurs
+(Procédure pénale applicable aux mineurs, PPMin), du 20 mars 20093).
 2
 
-Il a notamment les compétences dévolues à l'autorité d'application par la loi
-fédérale.
-Entraide judiciaire
-
-Art. 7 1En matière d'entraide judiciaire, le président exerce les compétences
-que le code de procédure pénale attribue aux autorités judiciaires.
-2
-
-Il a qualité pour recourir dans les cas prévus par la loi fédérale sur l'entraide
-internationale en matière pénale.
-
-CHAPITRE 3
-Procédure
-Saisine
-
-Art. 8 1S'il n'ordonne pas le classement de l'affaire au sens de l'article 8
-CPPN, le ministère public saisit l'autorité tutélaire de toute infraction commise
-par des mineurs.
-2
-
-L'autorité tutélaire peut se saisir elle-même des contraventions.
-
-Instruction
-
-Art. 9 Le président mène librement l'instruction. Il prend les contacts qu'il
-estime nécessaires avec les autorités ou des tiers afin d'établir les faits et la
-situation personnelle des mineurs.
-
-Classement
-
-Art. 10 1Le président classe la procédure dans les cas prévus par la loi
-fédérale.
-2
-
-Il classe aussi la procédure si des motifs de droit, l'insuffisance des charges
-recueillies ou l'opportunité justifient l'abandon de la poursuite.
-Médiation
-
-Art. 11 1Jusqu'à la clôture des débats, le président peut en tout temps
-suspendre la procédure aux fins de médiation.
-2
-
-La médiation est confiée à des personnes au bénéfice d’une formation
-reconnue ou d’une expérience avérée en matière de médiation, ou à des
-organisations faisant appel à de telles personnes.
-3
-
-La personne chargée de la médiation exerce ses fonctions de manière neutre
-et indépendante.
-4
-
-Elle est tenue de garder le secret sur les faits dont elle a acquis la
-connaissance dans l’exercice de ses fonctions; elle ne peut être entendue sur
-ces faits à quelque titre que ce soit.
-5
-
-Le Conseil d’Etat est compétent pour édicter les dispositions complémentaires
-relatives à la procédure de médiation.
-2
-
-323.0
-Ordonnance
-pénale
-
-Art. 12 1Lorsqu'il estime que les faits sont suffisamment établis, le président
-peut, par ordonnance pénale, prononcer une réprimande, ordonner l'astreinte à
-une prestation personnelle d'une durée maximale de 30 jours, condamner à
-une amende ou condamner à une privation de liberté d'une durée maximale de
-30 jours.
-2
-
-Les parties peuvent faire opposition à l'ordonnance pénale par une
-déclaration écrite adressée au président.
-3
-
-L'opposition remet la procédure dans l'état où elle se trouvait avant le
-prononcé de l'ordonnance pénale.
-Citation
-
-Art. 13 1Lorsqu'il estime que l'instruction est terminée, le président cite pour
-débats et jugement les parties et leurs représentants légaux ainsi que les
-autres personnes et témoins dont la présence lui paraît utile.
-2
-
-Il appelle de même les assesseurs s'il estime que l'affaire relève de la seule
-compétence de l'autorité tutélaire.
-3
-
-Le ministère public doit intervenir aux débats si le mineur est prévenu d'un
-crime pour lequel le droit applicable aux adultes prévoit une peine privative de
-liberté de trois ans au moins, ou d'une infraction prévue aux articles 122, 140,
-chiffre 3, ou 184 du code pénal.
-4
-
-Dans les autres cas, il n'est cité et n'intervient aux débats qu'à sa demande.
-
-5
-
-Le président fixe le jour de l'ouverture des débats en accord avec le ministère
-public lorsque ce dernier intervient aux débats.
-Récusation
-
-Art. 14 Outre les cas mentionnés dans le code de procédure pénale, le
-mineur ou ses représentants légaux peuvent demander, au plus tard dix jours
-avant l'ouverture des débats et sans indication de motifs, la récusation du
-président si:
-a) ce dernier a ordonné une observation institutionnelle du mineur, sa
-détention avant jugement ou son placement à titre provisoire, ou
-b) au cours de l'instruction, le mineur ou ses représentants légaux ont recouru
-contre une décision du président.
-
-Administration des
-preuves
-
-Art. 15 1Le président donne au prévenu tout éclaircissement nécessaire sur
-la prévention dirigée contre lui.
-2
-
-Il donne lecture des pièces dans une mesure qu'il apprécie librement.
-
-3
-
-Il interroge le mineur et les personnes présentes dans le but d'arriver à la
-manifestation de la vérité, d'éclairer la personnalité du prévenu et d'établir son
-besoin de protection.
-4
-
-Le mineur, ses représentants légaux ou d'autres personnes peuvent être
-entendus séparément.
-5
-
-Le greffier tient un procès-verbal sommaire.
-
-Clôture des débats Art. 16
-
-1
-
-Les débats terminés, le président en prononce la clôture. S'il siège
-avec les assesseurs, l'autorité tutélaire se retire pour délibérer.
-
-2
-
-En règle générale, le jugement est rendu séance tenante.
-
-3
-
-323.0
-3
-
-Une relation sommaire du jugement peut être notifiée aux parties comme
-dans les causes de police, sauf si le jugement ordonne un placement ou une
-peine privative de liberté d'une durée supérieure à six mois. En principe, seul
-le dispositif du jugement est notifié au plaignant.
-4
-
-Le plaignant ne peut prendre connaissance du jugement et du dossier que
-dans la mesure où il justifie d'un intérêt digne de protection.
-5
-
-Le ministère public reçoit les décisions des causes dont il a saisi l'autorité
-tutélaire et des causes dans lesquelles il est intervenu.
-Recours, grâce et
-révision
-
-Art. 17 1Le recours à la Chambre d'accusation, le recours en cassation, le
-recours en grâce et la révision sont ouverts dans les mêmes cas, formes et
-délais qu'en procédure des adultes.
-2
-
-Le ministère public peut recourir à la Chambre d'accusation contre une
-décision de classement.
-3
-
-L'autorité tutélaire de surveillance connaît du recours en cassation. Elle peut
-revoir l'opportunité de la décision et statuer elle-même.
-Partie civile
-
-Art. 18 Il n'est admis aucune constitution de partie civile. Les actions devant
-la juridiction civile sont réservées.
-
-Frais de la
-procédure
-
-Art. 19 L'autorité de jugement peut remettre tout ou partie des frais de la
-procédure.
-
-CHAPITRE 4
-Responsabilité et assurance
-Compétence du
-Conseil d'Etat
-
-Art. 20 Le Conseil d'Etat est compétent pour édicter les dispositions relatives
-à la responsabilité civile du mineur qui fournit une prestation personnelle, et à
-la prise en charge des risques d'accidents pouvant survenir à cette occasion.
-
-CHAPITRE 5
-Dispositions finales
-Abrogation du droit Art. 21 La loi sur la procédure pénale applicable aux enfants et adolescents
-antérieur
-(LPEA), du 17 décembre 19745)
-
-, est abrogée.
-
-Disposition
-transitoire
-
-Art. 22 La présente loi s'applique dès son entrée en vigueur à toutes les
-procédures dirigées contre des mineurs.
-
-Référendum
-facultatif
-
-Art. 23 La présente loi est soumise au référendum facultatif.
-
-Entrée en vigueur
-et promulgation
-
-Art. 24
-
-1
-
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-
-2
-
-Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
-
-Loi promulguée par le Conseil d’Etat le 10 janvier 2007.
-L’entrée en vigueur est fixée avec effet au 1er janvier 2007.
+L'organisation des autorités judiciaires est réglée dans la loi d'organisation
+judiciaire neuchâteloise (OJN), du 27 janvier 20104).
+2. Droit pénal
+cantonal
+
+Art. 2 Les dispositions de la procédure pénale applicable aux mineurs et de
+la présente loi régissent les procédures relevant du droit pénal cantonal.
+
+Droit supplétif
+
+Art. 3 Sauf dispositions contraires de la présente loi, les dispositions de la loi
+d'introduction du code de procédure pénale suisse (LI-CPP), du 27 janvier
+20105), sont applicables à titre de droit supplétif.
+
+Assesseurs du
+Tribunal pénal des
+mineurs (art. 7 al.
+2 PPMin)
+1. Election
+
+Art. 4 Au début de chaque période de fonction des autorités judiciaires, le
+Grand Conseil élit deux assesseurs du Tribunal des mineurs et deux
+suppléants.
+
+2. Conditions
+
+Art. 5 1Sont éligibles en qualité d'assesseur du Tribunal pénal des mineurs ou
+de suppléant les personnes:
+a) de nationalité suisse ou qui sont au bénéficie d'une autorisation
+d'établissement;
+b) âgées de moins de 70 ans et ayant l'exercice des droits civils, et;
+
+FO 2010 N° 45
+1)
+RS 312.1
+2)
+RS 312.0
+3)
+RS 312.1
+4)
+RSN 161.1
 5)
+RSN 322.0
 
-4
+1
 
-RLN V 864
+323.0
+c) domiciliées dans le canton depuis au moins une année ou, pour les
+personnes au bénéfice d'une autorisation d'établissement, depuis au moins
+cinq ans.
+2
+
+Elles sont réputées démissionnaires lorsqu'elles ne remplissent plus les
+conditions de leur élection.
+3. Période de
+fonction
+
+Art. 6 Les assesseurs du Tribunal pénal des mineurs et leurs suppléants sont
+élus pour la période de fonction des autorités judiciaires.
+
+4. Assermentation
+
+Art. 7 1Lors de leur entrée en fonction, les assesseurs du Tribunal pénal des
+mineurs et leurs suppléants prêtent le serment suivant devant le Conseil de la
+magistrature:
+"Je promets d'observer strictement la Constitution et les lois et de remplir
+fidèlement et consciencieusement les devoirs de ma fonction."
+2
+
+A l'appel de son nom, chaque assesseur et chaque suppléant lève la main et
+dit:
+"Je le promets" ou "Je le jure" ou "Je le jure devant Dieu".
+5. Indemnisation
+
+Art. 8 Le Conseil d'Etat arrête l'indemnisation des assesseurs du Tribunal
+pénal des mineurs et de leurs suppléants selon les principes applicables en
+matière de rémunération des membres des commissions administratives.
+
+Ministère public
+des mineurs (art.
+21 PPMin)
+Défenseur d'office
+(art. 25 al. 2
+PPMin)
+
+Art. 9 Le ministère public des mineurs est exercé par le ministère public.
+Art. 10 Les articles 15 à 24 LI-CPP sont applicables à l'indemnisation du
+défenseur d'office.
+
+Frais de procédure Art. 11 1Le Grand Conseil fixe le tarif des
+(art. 44 PPMin)
+émoluments, sur proposition du Conseil d'Etat.
+
+frais de procédure et des
+
+2
+
+Ce tarif est établi par décret.
+
+Médiation (art. 17
+PPMin)
+
+Art. 12 Le Conseil d'Etat est compétent pour édicter les dispositions
+complémentaires relatives à la procédure de médiation.
+
+Dispositions
+transitoires
+1. Assesseurs de
+l'autorité
+tutélaire
+
+Art. 13 1Les assesseurs de l'autorité tutélaire du district de La Chaux-deFonds gardent le bénéfice de leur élection pour exercer la fonction d'assesseur
+auprès du Tribunal pénal des mineurs, jusqu'au 30 juin 2011.
+
+2. Première
+élection
+
+Art. 14 A l'entrée en vigueur de la loi, les assesseurs du Tribunal pénal des
+mineurs et leurs suppléants sont élus pour la fin de la période de fonction des
+autorités judiciaires.
+
+2
+
+2
+
+Les assesseurs de l'autorité tutélaire du district de Neuchâtel gardent le
+bénéfice de leur élection pour exercer la fonction d'assesseur suppléant
+auprès du même tribunal, jusqu'au 30 juin 2011.
+
+323.0
+Abrogation du droit Art. 15 La loi sur la procédure pénale applicable aux mineurs (LPMin), du 31
+en vigueur
+octobre 20066), est abrogée.
+
+Entrée en vigueur: 1er janvier 20117).
+Loi promulguée par le Conseil d'Etat le 15 décembre 2010.
+
+6)
+7)
+
+FO 2006 N° 85
+Chiffre III de la L portant adaptation (deuxième partie) de la législation cantonale à la réforme
+de la justice fédérale, du 2 novembre 2010 (FO 2010 N° 45).
+
+3
