@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 40.03"
 title: "Règlement concernant les objets trouvés"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170150/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30915"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 20 décembre 1989
 (Entrée en vigueur : 30 décembre 1989)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 11, alinéas 2, lettre b, et 3, de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
+vu l’article 95, alinéas 2, lettre b, et 4, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (13),
 arrête :
 Art. 1 Autorité compétente
 Le département de la sécurité, de la police et de l’environnement (12) (ci‑après : département) est compétent pour toutes les mesures à prendre concernant les choses trouvées.
@@ -149,6 +149,7 @@ Entrée en vigueur
 28.02.2006
 13.12.2006
 18.05.2010
+01.01.2011
 
 04.10.1990
 05.01.1990
@@ -162,6 +163,7 @@ Entrée en vigueur
 28.02.2006
 01.01.2007
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n. : 6A
@@ -176,3 +178,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (1)
 11. n.t. : 4/2, 4/4, 4/5, 4/6, 4/7, 4/9, 5, 6A
 12. n.t. : rectification selon 7C/1, B 2 05 (1)
+13. n.t. : rectification selon 7C/1, B 2 05 (cons.)
