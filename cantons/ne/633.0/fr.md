@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "633.0"
 title: "Loi instituant un impôt sur les successions et sur les donations entre vifs"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/58798/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/58799/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11114"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ instituant un impôt sur les successions
 et sur les donations entre vifs (LSucc)
 
 Etat au
-1er janvier 2007
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission fiscalité, du 15 janvier
@@ -80,7 +81,9 @@ libéralités) sont soumis à l'impôt sur les successions.
 Les dévolutions imposables comprennent notamment celles qui sont faites en
 application de la loi ou d'une disposition pour cause de mort, en particulier
 d'une institution d'héritier, d'un legs, d'un pacte successoral, d'une donation ou
-FO 2002 No 78
+o
+
+FO 2002 N 78
 
 1
 
@@ -162,7 +165,8 @@ francs par année civile, sous réserve de l'article 16 de la présente loi;
 2
 
 RS 210
-Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1er juillet 2004 et L du 31
+er
+Teneur selon L du 27 janvier 2004 (FO 2004 N° 10) avec effet au 1 juillet 2004 et L du 31
 octobre 2006 (FO 2006 N° 85)
 
 633.0
@@ -266,21 +270,19 @@ valeur de rachat ou à la somme d'assurance versée.
 Le mobilier de ménage et les objets personnels d'usage courant ne sont pas
 soumis à l'impôt, à l'exception des objets d'art, des bijoux, des collections et
 des véhicules de tous genres.
+3
+
 Toutes sommes capitales ou rentes exigibles en vertu d'un contrat
 d'assurance de personnes conclu par le défunt ou constitué sur la tête du
 défunt, et dont ce dernier devait faire le service des primes, sont considérées
 comme faisant partie de l'actif de la succession, alors même que le bénéficiaire
 indiqué dans la police est un tiers.
-
-3
+4
 
 Si le bénéficiaire de la police reçoit à titre gratuit le montant de l'assurance, il
 est considéré comme légataire dès ce moment. Si, au contraire, la somme
 assurée est versée au bénéficiaire en extinction d'une dette du défunt, cette
 somme est comprise dans le passif de la succession.
-
-4
-
 Passif
 
 Art. 14
@@ -366,11 +368,10 @@ Déductions
 
 Art. 22 1Pour le calcul de l'impôt, une somme de 50.000 francs est déduite
 sur chaque part héritée, pour les enfants et les parents.
-En cas de prédécès d'un enfant, la déduction de 50.000 francs est accordée,
-par souche, à ses descendants.
-
 2
 
+En cas de prédécès d'un enfant, la déduction de 50.000 francs est accordée,
+par souche, à ses descendants.
 5
 
 633.0
@@ -379,7 +380,7 @@ Taux
 Art. 233) 1L'impôt dû à l'Etat est calculé sur la part dévolue, selon les degrés
 de parenté, d'après le barème suivant:
 a) pour les héritiers de la 1re parentèle, les pères et mères et les
-grands-parents ...........................................................................
+grands-parents .........................................................................
 
 3%
 
@@ -389,9 +390,9 @@ b) pour les autres héritiers de la 2e parentèle:
 –
 –
 
-frères et sœurs ......................................................................
-neveux et nièces ...................................................................
-petits-neveux et petites-nièces ..............................................
+frères et sœurs ....................................................................
+neveux et nièces ..................................................................
+petits-neveux et petites-nièces .............................................
 descendants des petits-neveux et petites-nièces .................
 
 15%
@@ -400,9 +401,9 @@ descendants des petits-neveux et petites-nièces .................
 24%
 
 c) pour les autres héritiers de la 3e parentèle:
-– oncles et tantes .....................................................................
-– cousins et cousines ...............................................................
-– descendants des cousins et cousines ...................................
+– oncles et tantes ....................................................................
+– cousins et cousines ..............................................................
+– descendants des cousins et cousines ..................................
 
 20%
 23%
@@ -412,7 +413,7 @@ d) pour les alliés de la 1re parentèle et les enfants par alliance .....
 
 15%
 
-e) pour les alliés de la 2e parentèle ................................................
+e) pour les alliés de la 2e parentèle ...............................................
 
 31%
 
@@ -451,13 +452,13 @@ Répudiation
 Art. 26 1Lorsque, lors de l'ouverture d'une succession, un héritier ou un
 légataire répudie la succession ou le legs, cette répudiation ne peut avoir en
 aucun cas pour effet de réduire le taux de l'impôt applicable.
+2
+
 En conséquence, dans les cas prévus aux articles 572, 574, 575, 577 et 578
 CCS, l'impôt doit être calculé au taux applicable à l'héritier en degré inférieur
 bénéficiant de la renonciation. Cet impôt est fixé au contraire au taux
 applicable au renonçant, lorsque celui qui arrive en son lieu et place est plus
 rapproché en degré.
-
-2
 
 3)
 
@@ -693,14 +694,16 @@ successoraux
 dans la procédure
 d'inventaire
 
-Art. 47 1Celui qui, en sa qualité d'héritier, de représentant des héritiers,
-d'exécuteur testamentaire ou de tiers, dissimule ou distrait des biens
-successoraux dont il est tenu d'annoncer l'existence dans la procédure
-d'inventaire, dans le dessein de les soustraire à l'inventaire, celui qui incite à
-un tel acte ou y prête son assistance, sera puni d'une amende.
+Art. 475) 1Celui qui dissimule ou distrait des biens successoraux dont il est
+tenu d'annoncer l'existence dans la procédure d'inventaire, dans le dessein de
+les soustraire à l'inventaire, celui qui incite à un tel acte, y prête assistance ou
+le favorise, sera puni d'une amende.
 4)
+5)
 
 RSN 631.0
+er
+Teneur selon L du 21 février 2012 (FO 2012 N° 11) avec effet rétroactif au 1 janvier 2011
 
 9
 
@@ -718,6 +721,16 @@ la peine encourue par le contribuable.
 La tentative de dissimulation ou de distraction de biens successoraux est
 également punissable. Une peine plus légère que celle encourue en cas
 d'infraction consommée peut être prononcée.
+5
+
+Lorsqu'une personne visée à l'alinéa 1 se dénonce spontanément et pour la
+première fois, il est renoncé à la poursuite pénale pour dissimulation ou
+distraction de biens successoraux dans la procédure d’inventaire et pour les
+autres infractions commises dans le cadre de la procédure d’inventaire
+(dénonciation spontanée non punissable), à condition:
+a) qu’aucune autorité fiscale n’ait connaissance de l’infraction;
+b) que la personne concernée collabore sans réserve avec l’administration
+pour corriger l’inventaire.
 Renvoi
 
 Art. 48 Pour le surplus, les dispositions de la loi sur les contributions directes,
@@ -731,9 +744,9 @@ transitoires
 1. Droit applicable
 
 Art. 49 1La loi concernant la perception d'un droit sur les successions et sur
-les donations entre vifs, du 21 mai 19125), et la loi concernant l'application de
+les donations entre vifs, du 21 mai 19126), et la loi concernant l'application de
 l'article 551 du code civil suisse et la perception d'un émolument en cas de
-dévolution d'hérédité, du 10 novembre 19206), sont applicables aux faits
+dévolution d'hérédité, du 10 novembre 19207), sont applicables aux faits
 générateurs de l'impôt qui se sont déroulés avant l'entrée en vigueur de la
 présente loi.
 2
@@ -757,38 +770,35 @@ Les recours pendants devant le Département des finances et des affaires
 sociales au moment de l'entrée en vigueur de la présente loi sont transmis
 d'office, en l'état et sans délai, à l'autorité fiscale afin qu'elle rende une
 décision sur réclamation.
+
+6)
+7)
+
+10
+
+RLN I 288
+RLN I 398
+
+633.0
 Abrogation du
 droit en vigueur
 
 Art. 52 Sont abrogées:
 a) la loi concernant la perception d'un droit sur les successions et sur les
-donations entre vifs, du 21 mai 19127);
+donations entre vifs, du 21 mai 19128);
 b) la loi concernant l'application de l'article 551 du code civil suisse et la
 perception d'un émolument en cas de dévolution d'hérédité, du 10
-novembre 19208).
+novembre 19209).
 
 Entrée en vigueur
 et exécution
 
 Art. 53
 
-5)
-6)
-7)
-8)
-
-10
-
 1
 
 La présente loi est soumise au référendum facultatif.
 
-RLN I 288
-RLN I 398
-RLN I 288
-RLN I 398
-
-633.0
 2
 
 La loi entre en vigueur le 1er janvier 2003.
@@ -798,6 +808,12 @@ La loi entre en vigueur le 1er janvier 2003.
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 2 décembre 2002.
+
+8)
+9)
+
+RLN I 288
+RLN I 398
 
 11
 
@@ -811,46 +827,47 @@ Articles
 CHAPITRE 1
 
 Introduction
-Objet de la loi .....................................................
-Mesures de réciprocité ......................................
-Champ d'application ..........................................
+Objet de la loi ....................................................
+Mesures de réciprocité .....................................
+Champ d'application .........................................
 
 CHAPITRE 2
 
 Objet de l'impôt
 Impôt sur les successions .................................
-1. En général......................................................
+1. En général ....................................................
 2. Cas particuliers
 a) déclaration d'absence ..............................
 b) substitution fidéicommissaire ...................
-c) renonciation ..............................................
+c) renonciation .............................................
 Impôt sur les donations .....................................
 
 CHAPITRE 3
 
 4
+
 5
 6
 7
 8
 
 Exonérations
-1. Personnes physiques ....................................
-2. Personnes morales .......................................
+1. Personnes physiques ...................................
+2. Personnes morales ......................................
 
 9
 10
 
 CHAPITRE 4
 
-Contribuable ....................................................
+Contribuable ...................................................
 
 11
 
 CHAPITRE 5
 
 Créance d'impôt
-Naissance de la créance d'impôt .......................
+Naissance de la créance d'impôt ......................
 
 CHAPITRE 6
 
@@ -866,26 +883,26 @@ CHAPITRE 7
 20
 
 Calcul de l'impôt
-Degré de parenté ...............................................
-Déductions .........................................................
-Taux ...................................................................
-Règles de calcul ................................................
-Donations ..........................................................
-Répudiation .......................................................
+Degré de parenté ..............................................
+Déductions .......................................................
+Taux .................................................................
+Règles de calcul ...............................................
+Donations .........................................................
+Répudiation ......................................................
 
 CHAPITRE 8
 
 12
 
 Assiette de l'impôt
-Actif ....................................................................
-Passif .................................................................
-Caution ..............................................................
-Donations ..........................................................
-Usufruit ..............................................................
-Nue-propriété .....................................................
+Actif ..................................................................
+Passif ...............................................................
+Caution .............................................................
+Donations .........................................................
+Usufruit .............................................................
+Nue-propriété ....................................................
 Répartition
-a) immeubles situés dans le canton ..................
+a) immeubles situés dans le canton .................
 b) immeubles situés hors du canton .................
 
 21
@@ -896,10 +913,10 @@ b) immeubles situés hors du canton .................
 26
 
 Organisation et procédure
-Successions ......................................................
+Successions .....................................................
 a) Communication des officiers d'état civil ........
-b) Publication ....................................................
-c) Obligation de collaborer ................................
+b) Publication ...................................................
+c) Obligation de collaborer ...............................
 
 12
 
@@ -913,17 +930,17 @@ c) Obligation de collaborer ................................
 
 633.0
 d) Obligation de renseigner et de délivrer des
-attestations ....................................................
+attestations ...................................................
 e) Communication des registres fonciers ..........
-f) Inventaire juridique ........................................
-g) Délai ..............................................................
-h) Expertise .......................................................
-i) Mesures conservatoires ................................
-Donations ..........................................................
-Notification .........................................................
-Prescription ........................................................
-Autorité d'exécution ...........................................
-Renvoi ...............................................................
+f) Inventaire juridique .......................................
+g) Délai .............................................................
+h) Expertise ......................................................
+i) Mesures conservatoires ...............................
+Donations .........................................................
+Notification ........................................................
+Prescription ......................................................
+Autorité d'exécution ..........................................
+Renvoi ..............................................................
 
 CHAPITRE 9
 
@@ -940,12 +957,12 @@ CHAPITRE 9
 40
 
 Perception
-Échéance ...........................................................
-Solidarité ............................................................
-Usufruit ..............................................................
-Délai de paiement ..............................................
-Frais d'expertise ................................................
-Renvoi ...............................................................
+Échéance .........................................................
+Solidarité ..........................................................
+Usufruit .............................................................
+Délai de paiement .............................................
+Frais d'expertise ...............................................
+Renvoi ..............................................................
 
 41
 42
@@ -956,19 +973,19 @@ Renvoi ...............................................................
 
 CHAPITRE 10 Dispositions pénales
 Dissimulation ou distraction de biens
-successoraux dans la procédure d'inventaire ....
-Renvoi ...............................................................
+successoraux dans la procédure d'inventaire ...
+Renvoi ..............................................................
 
 47
 48
 
 CHAPITRE 11 Dispositions transitoires et finales
 Dispositions transitoires
-1. Droit applicable .............................................
-2. Procédure .....................................................
-3. Voies de droit ................................................
+1. Droit applicable ............................................
+2. Procédure ....................................................
+3. Voies de droit ...............................................
 Abrogation du droit en vigueur ..........................
-Entrée en vigueur et exécution ..........................
+Entrée en vigueur et exécution .........................
 
 49
 50
