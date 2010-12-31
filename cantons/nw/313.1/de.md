@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "313.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/66354/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/66358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12883"
 format: "pdf"
 ---
 
-313.1 Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung
-(Kantonales Berufsbildungsgesetz, kBBG)
+313.1 Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung (Kantonales
+Berufsbildungsgesetz, kBBG)
 vom 23. Januar 2008 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 16 und 60 der Kantonsverfassung, in Ausführung von Art. 66 des Bundesgesetzes vom 13. Dezember
@@ -668,8 +668,9 @@ Strafbestimmung
 
 1 Wer vorsätzlich gegen Art. 30 dieses Gesetzes oder dessen Ausführungsbestimmungen verstösst, wird mit Busse bis
 zu Fr. 5'000.– bestraft.
-2 Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 5 und der Strafprozessordnung 6 .
+2 Zuständigkeit und Verfahren richten sich nach dem Gerichtsgesetz 5 und der Schweizerischen Strafprozessordnung
 
+(StPO) 11 . 12
 VIII.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -739,3 +740,11 @@ Zur Zeit: NG 313.24; NG 313.71; NG 311.311
 10
 
 Fassung gemäss Landratsbeschluss vom 27. Mai 2009, A 2009, 939, 1524, in Kraft seit 1. August 2009
+
+11
+
+SR 312.0
+
+12
+
+Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
