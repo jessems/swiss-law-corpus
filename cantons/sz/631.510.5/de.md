@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.5"
 title: "Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/85163/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85164/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17272"
 format: "pdf-layout"
 ---
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 2[^6] Anerkennung von Studienleistungen
 
-<sup>1</sup> Der Direktor oder die Direktorin entscheidet über die Anerkennung bereits erbrachter Studienleistungen an anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts, in Zweifelsfällen unter Anhörung der Verantwortlichen der betreffenden Teilschule. Mindestens 60 ECTS-Punkte eines Studiengangs müssen in jedem Fall an der PHZ absolviert werden.
+<sup>1</sup> Die Rektorin oder der Rektor der Teilschule entscheidet über die Anerkennung bereits erbrachter Studienleistungen an anderen in- und ausländischen Hochschulen unter Berücksichtigung internationalen und nationalen Rechts. Mindestens 60 ECTS-Punkte eines Studiengangs müssen in jedem Fall an der PHZ absolviert werden.
 
 <sup>2</sup> Der Entscheid über die Anerkennung von Vorleistungen bereits immatrikulierter Studierender kann an die Leitung des Studiengangs delegiert werden.
 
@@ -261,12 +261,12 @@ Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis 
 
 <sup>2</sup> Mit dem Inkrafttreten dieses Reglement wird das Prüfungsreglement der Pädagogischen Hochschule Zentralschweiz vom 6. Februar 2004[^26] aufgehoben.
 
-[^1]: GS 21-86 mit Änderungen vom 4. Juli 2007 (GS 21-137), vom 18. Dezember 2008 (GS 22-57) und vom 2. Juli 2010 (GS 22-112).
+[^1]: GS 21-86 mit Änderungen vom 4. Juli 2007 (GS 21-137), vom 18. Dezember 2008 (GS 22-57), vom 2. Juli 2010 (GS 22-112) und vom 16. Dezember 2010 (GS 22-134).
 [^2]: Fassung vom 4. Juli 2007.
 [^3]: SRSZ 631.510.1.
 [^4]: SRSZ 631.510.2.
 [^5]: Abs. 2 in der Fassung vom 2. Juli 2010.
-[^6]: Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 4. Juli 2007; bisheriger Abs. 2 wird zu Abs. 3.
+[^6]: Abs. 1 in der Fassung vom 16. Dezember 2011. Abs. 2 neu eingefügt am 4. Juli 2007; bisheriger Abs. 2 wird zu Abs. 3.
 [^7]: Fassung vom 4. Juli 2007.
 [^8]: Abs. 1 in der Fassung vom 2. Juli 2010.
 [^9]: Abs. 2 in der Fassung vom 18. Dezember 2008.
@@ -285,5 +285,5 @@ Für die in die PHZ integrierten heilpädagogischen Zusatzausbildungen gilt bis 
 [^22]: Neu eingefügt am 2. Juli 2010.
 [^23]: Abs. 2 und 3 (neu) in der Fassung vom 2. Juli 2010.
 [^24]: Neu eingefügt am 4. Juli 2007.
-[^25]: Abl 2006 1534. Inkrafttreten der Änderungen: vom 4. Juli 2007 am 1. August 2007 (Abl 2007 1410) vom 18. Dezember 2008 am 1. Januar 2009 (Abl 2009 386) und vom 2. Juli 2010 am 1. August 2010.
+[^25]: Abl 2006 1534. Inkrafttreten der Änderungen: vom 4. Juli 2007 am 1. August 2007 (Abl 2007 1410) vom 18. Dezember 2008 am 1. Januar 2009 (Abl 2009 386), vom 2. Juli 2010 am 1. August 2010 (Abl 2010 1795) und vom 16. Dezember 2010 am 1. Januar 2011 (Abl 2011 98).
 [^26]: GS 20-512.
