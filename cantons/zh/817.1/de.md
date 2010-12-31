@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "817.1"
 title: "Einführungsverordnung zum eidgenössischen Lebensmittelgesetz"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/130226/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/130230/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23153"
 format: "pdf"
 ---
@@ -29,18 +29,20 @@ b. das Amt für Landschaft und Natur im Bereich der Primärproduktion von Pflanz
 c. das Kantonale Laboratorium in allen übrigen Bereichen.
 2 Das Kantonale Laboratorium kann für Amtsstellen und für
 Private Laboruntersuchungen durchführen und weitere Dienstleistungen erbringen. Es erhebt dafür kostendeckende Gebühren.
-§ 2. 1 Die Gemeindebehörden vollziehen das Lebensmittelgesetz2 Gemeindeselbstständig neben den kantonalen Ämtern. Bei bewilligungspflichti- behörden
+§ 2.7 1 Die Gemeindebehörden vollziehen das Lebensmittelgesetz2 Gemeindeselbstständig neben den kantonalen Ämtern. Bei bewilligungspflichti- behörden
 gen Betrieben, bei Betrieben der Primärproduktion und bei Drogerien
 und Apotheken liegt der Vollzug bei den kantonalen Ämtern.
 2 Die Gemeindebehörden sind insbesondere zuständig für:
-a. den Vollzug der Bestimmungen über die Schlachttier- und Fleischuntersuchung,
-b. den Vollzug der Schlachthygienevorschriften,
-c. die Zulassung von Abweichungen von Art. 7–20 der Hygieneverordnung vom 23. November 20054,
-d. die Pilzkontrolle.
+a. die Zulassung von Abweichungen von Art. 7–20 der Hygieneverordnung vom 23. November 20054,
+b. die Pilzkontrolle.
 3 Die Gemeinden bestellen nach ihrer Grösse mindestens eine
-Lebensmittelkontrolleurin oder einen Lebensmittelkontrolleur und,
-soweit erforderlich, eine Fleischkontrolleurin oder mehrere Fleischkontrolleurinnen bzw. einen Fleischkontrolleur oder mehrere Fleischkontrolleure. Sie können gemeinsame Kontrolleurinnen oder Kontrolleure bestellen.
-1. 7. 07 - 57
+Lebensmittelkontrolleurin oder einen Lebensmittelkontrolleur. Sie
+können sich dazu mit anderen Gemeinden zusammenschliessen und
+die Lebensmittelkontrolle gemeinsam lösen.
+4 Die Gemeinden können die Lebensmittelkontrollen gegen kostendeckende Gebühren im Rahmen von Vereinbarungen dem Kantonalen Laboratorium übertragen.
+5 Das Kantonale Laboratorium führt Aus- und Weiterbildungen
+der Kontrollorgane durch.
+1. 1. 11 - 71
 
 1
 
@@ -48,15 +50,11 @@ soweit erforderlich, eine Fleischkontrolleurin oder mehrere Fleischkontrolleurin
 
 Einführungsverordnung zum eidgenössischen Lebensmittelgesetz
 
-4 Die Gemeinden können die Lebensmittelkontrollen gegen kostendeckende Gebühren im Rahmen von Vereinbarungen dem Kantonalen Laboratorium übertragen.
-5 Die kantonalen Ämter führen Aus- und Weiterbildungen der
-Kontrollorgane durch.
-
 Aufsicht
 
-§ 3. Die kantonalen Ämter sind befugt, Anordnungen der
+§ 3.7 Das Kantonale Laboratorium ist befugt, Anordnungen der
 Gemeindebehörden aufzuheben oder zu ändern und in Fällen, wo es
-ihnen zweckmässig erscheint, unmittelbar einzuschreiten.
+ihm zweckmässig erscheint, unmittelbar einzuschreiten.
 
 Kontrollfrequenz
 
@@ -72,8 +70,7 @@ d. mindestens einmal alle vier Jahre in Betrieben der Primärproduktion.
 des Verbands der Kantonschemiker der Schweiz vom 1. Februar 2006
 in der jeweils gültigen Fassung6 und den weiteren Kriterien gemäss
 Art. 56 Abs. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005 (LGV)3. Die Festsetzung des jeweiligen
-Kontrollintervalls richtet sich insbesondere nach den bisherigen
-Kontrollergebnissen.
+Kontrollintervalls richtet sich insbesondere nach den bisherigen Kontrollergebnissen.
 
 Betriebsregister
 
@@ -87,15 +84,19 @@ und meldet dem Amt für Landschaft und Natur Ergänzungen und
 Berichterstattung
 
 § 6. 1 Die Gemeindebehörden erstatten über ihre Kontrolltätigkeiten Bericht gemäss den Weisungen der Gesundheitsdirektion.
-2 Stellen sie schwerwiegende Missstände fest, erstatten sie den kantonalen Ämtern unverzüglich Bericht.
+2 Stellen sie schwerwiegende Mängel fest, erstatten sie dem Kantonalen Laboratorium unverzüglich Bericht.7
+
+Kontrollbefugnisse
+
+§ 7. Die Kontrollorgane sind befugt, jederzeit unangemeldet Kontrollen und Inspektionen durchzuführen, Beweismittel zu erheben und
+Anordnungen zu treffen.
+
 2
 
 Einführungsverordnung zum eidgenössischen Lebensmittelgesetz
 
 817.1
 
-§ 7. Die Kontrollorgane sind befugt, jederzeit unangemeldet Kont- Kontrollrollen und Inspektionen durchzuführen, Beweismittel zu erheben und befugnisse
-Anordnungen zu treffen.
 § 8. 1 Die Gemeinden bestellen Pilzkontrolleurinnen und Pilz- Pilzkontrolle
 kontrolleure. Sie können gemeinsame Kontrolleurinnen und Kontrolleure bestellen.
 2 Die Pilzkontrolleurinnen und Pilzkontrolleure müssen die vom
@@ -126,8 +127,10 @@ SR 817.0.
 4 SR 817.024.1.
 5 SR 916.020.
 6 Bezugsquelle: Kantonales Laboratorium, Fehrenstr. 15, Postfach, 8032 Zürich.
+7 Fassung gemäss RRB vom 23. Juni 2010 (OS 65, 462; ABl 2010, 1463). In Kraft
+seit 1. Januar 2011.
 2
 
-1. 7. 07 - 57
+1. 1. 11 - 71
 
 3
