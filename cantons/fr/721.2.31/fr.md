@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.31"
 title: "Reglement betreffend das Naturschutzgebiet des Pérolles-Sees"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/20553/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/20556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4708"
 format: "pdf"
 ---
@@ -28,9 +28,9 @@ Fribourg du WWF ont proposé de compléter les mesures de protection
 existantes par la création d’une réserve naturelle dotée d’un règlement
 spécifique.
 Les représentants des communes de Fribourg, Marly, Villars-sur-Glâne et
-Pierrafortscha sur le territoire desquelles s’étend la réserve, de même que
-la Bourgeoisie de Fribourg et les Entreprises électriques fribourgeoises
-dont les propriétés sont touchées par la réserve, ont été entendus par la
+Pierrafortscha sur le territoire desquelles s’étend la réserve, de même que la
+Bourgeoisie de Fribourg et les Entreprises électriques fribourgeoises dont
+les propriétés sont touchées par la réserve, ont été entendus par la
 Commission cantonale pour la protection de la nature et du paysage et ont
 pu faire part de leurs remarques et suggestions ; il en a été tenu compte
 dans le règlement.
@@ -41,8 +41,9 @@ règlement qui s’y rapporte.
 Règlement
 I. Périmètre de protection
 Art. 1
-1 Est déclaré «réserve naturelle du lac de Pérolles», le territoire situé sur
-les communes de Fribourg, Pierrafortscha, Marly et Villars-sur-Glâne, du
+1 Est déclaré «réserve naturelle du lac de Pérolles», le territoire situé sur les
+communes de Fribourg, Pierrafortscha, Marly et Villars-sur-Glâne, du
+
 1
 
 Réserve naturelle du lac de Pérolles – R
@@ -53,11 +54,10 @@ barrage de la Maigrauge au lieu dit «Creux-du-Loup», à l’intérieur du
 périmètre figurant sur le plan 1) annexé au présent règlement.
 2 En aval du pont de Pérolles, elle est délimitée par la lisière extérieure des
 forêts entourant les falaises, sauf au Bois de Saint-Jean où la réserve est
-limitée au domaine situé entre le lac et le tronçon du chemin Ritter allant
-du plateau de Pérolles à l’entrée du tunnel de l’ancien câble
-télédynamique.
-3 En amont du pont de Pérolles elle est délimitée par la lisière inférieure
-des forêts.
+limitée au domaine situé entre le lac et le tronçon du chemin Ritter allant du
+plateau de Pérolles à l’entrée du tunnel de l’ancien câble télédynamique.
+3 En amont du pont de Pérolles elle est délimitée par la lisière inférieure des
+forêts.
 1) Non reproduit dans le RSF et la BDLF.
 
 II. Mesures de protection
@@ -73,6 +73,7 @@ Toute navigation est interdite, sauf pour les besoins de l’exploitation des
 Entreprises électriques fribourgeoises, de la police et du sauvetage.
 Art. 5
 1 Dans toute la réserve, il est interdit :
+
 a) d’implanter de nouveaux ouvrages, constructions ou installations de
 tout genre ;
 b) de pratiquer le camping sous toutes ses formes, le bivouac ainsi que
@@ -81,19 +82,18 @@ c) de circuler et de stationner pour tous les genres de véhicules hors des
 voies et emplacements prévus à cet effet ;
 d) de pratiquer la natation et la varappe ;
 e) de faire du feu ;
-
+f) d’introduire, de prélever ou de capturer sans autorisation toute espèce
+animale ou végétale, à l’exception des champignons ;
+g) de laisser errer les chiens ;
 2
 
 Réserve naturelle du lac de Pérolles – R
 
 721.2.31
 
-f) d’introduire, de prélever ou de capturer sans autorisation toute espèce
-animale ou végétale, à l’exception des champignons ;
-g) de laisser errer les chiens ;
 h) de déposer des matériaux de quelque nature que ce soit.
-2 Les constructions sauvages existantes, quelles qu’elles soient, doivent
-être supprimées.
+2 Les constructions sauvages existantes, quelles qu’elles soient, doivent être
+supprimées.
 Art. 6
 Les exigences posées par une exploitation rationnelle de l’aménagement
 hydraulique, incluant les extensions et modifications des installations
@@ -102,8 +102,8 @@ de la Maigrauge – demeurent réservées.
 III. Autres dispositions
 Art. 7
 1 Une commission consultative de la réserve donne son avis quant à
-l’application du présent règlement. Elle s’occupe de la mise en valeur, de
-la surveillance et de l’entretien de la réserve ; les attributions des organes
+l’application du présent règlement. Elle s’occupe de la mise en valeur, de la
+surveillance et de l’entretien de la réserve ; les attributions des organes
 compétents de l’Etat sont réservées.
 2 Elle est formée d’un représentant du Service des forêts et de la faune,
 d’un représentant de la Commission cantonale pour la protection de la
@@ -114,20 +114,20 @@ La surveillance de la réserve est réglée par l’article 9 de l’arrêté du
 1973 sur la protection de la faune et de la flore fribourgeoise.
 Art. 9
 1 La personne qui contrevient à l’une des interdictions énoncées dans les
+
 articles 2 à 5 est passible d’une amende. La peine est prononcée par le
-préfet, conformément au code de procédure pénale.
+préfet, conformément à la loi sur la justice.
 2 L’application des dispositions pénales prévues par la loi fédérale sur la
 protection de la nature et du paysage est réservée.
+Art. 10
+Le présent règlement entre en vigueur dès son approbation. Il est publié
+dans la Feuille officielle.
 
 3
 
 Réserve naturelle du lac de Pérolles – R
 
 721.2.31
-
-Art. 10
-Le présent règlement entre en vigueur dès son approbation. Il est publié
-dans la Feuille officielle.
 
 Approbation
 Ce règlement a été approuvé par le Conseil d’Etat le 31.5.1983.
