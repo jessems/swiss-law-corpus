@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.113"
 title: "Reglement betreffend die Entschädigungen an die Mitglieder der Kantonspolizei Wallis"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/96973/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/96975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19088"
 format: "pdf"
 ---
@@ -13,243 +13,145 @@ format: "pdf"
 -1-
 
 Règlement
-fixant les frais et les indemnités à verser aux membres du corps de la Police cantonale valaisanne
-du 21 septembre 1994
+fixant les frais et les indemnités à verser aux membres de la Police cantonale valaisanne
+du 22 décembre 2010
 ______________________________________________________________
-Le Conseil d'Etat du Canton du Valais
-vu l'article 10 lettre f et l'article 32 du règlement d'exécution de la loi sur la
+Le Conseil d'Etat du canton du Valais
+vu l'article 10 alinéa 1 lettre f et l'article 32 de l’ordonnance de la loi sur la
 Police cantonale du 1er octobre 1986;
-vu l'article premier al. 2 de la loi sur le statut des fonctionnaires du 11 mai
-1983;
-sur la proposition du département de la justice, de la police et des affaires
-militaires,
-arrête:
-Article premier Buts et champ d’application
+vu l'article 1 alinéa 3 de la loi sur le statut des fonctionnaires du 11 mai 1983;
+sur la proposition du Département des finances, des institutions et de la santé
+et du Département de la sécurité, des affaires sociales et de l’intégration,
+ordonne:
+Art. 1
+Buts et champ d'application
 1
 Les frais et les indemnités prévus par le présent règlement ont pour but de
-dédommager les membres de la Police cantonale des dépenses supplémentaires occasionnées par l’exécution des tâches de police.
+dédommager les membres de la Police cantonale des dépenses supplémentaires occasionnées par l'exécution des tâches de police.
 2
 Pour les frais et les indemnités non prévus dans le présent règlement, les
-dispositions contenues dans le règlement du 9 septembre 1987 sur les indemnités de déplacement des fonctionnaires et le règlement d’exécution du décret
-fixant le traitement des fonctionnaires et employés de l’Etat du Valais du
-22 décembre 1982 sont applicables par analogie.
+dispositions contenues dans le règlement du 24 juin 2010 sur les indemnités
+de déplacements sont applicables par analogie.
 Art. 2
 Compétences
 Le commandant détermine les ayants droit selon les impératifs de la fonction.
 Art. 3
 Indemnités de déplacement
 1
-Les membres du corps de la Police cantonale ont droit aux indemnités de
-déplacement conformément aux normes fixées dans l’annexe du présent règlement (repas et découcher).
+Les membres de la Police cantonale ont droit aux indemnités de déplacements conformément aux normes fixées dans l'annexe du règlement du 24 juin
+2010 sur les indemnités de déplacements de l'Etat du Valais.
 2
-Les indemnités journalières servent, le cas échéant, de complément à
-l’indemnité pour frais de repas. Elles couvrent également les débours en relation avec le déplacement.
+Tout remboursement de frais et d'indemnités (forfaits, frais effectifs, etc.) ne
+pourra être porté en compte que s'il y a eu dépense effective.
 3
-Les indemnités de repas sont calculées sur la base d’une participation devant
-rester à la charge de l’employé.
-
-550.113
--24
-
-Les indemnités de repas et de découcher ne pourront être portées en compte
-que s’il y a eu frais effectifs de repas ou de découcher hors du domicile civil
-ou du lieu habituel de travail. Les repas offerts dans les relations de travail ne
-seront pas indemnisés.
-Exceptionnellement et compte tenu des impératifs de service, le commandant
-peut autoriser le versement de cette indemnité pour les repas pris au lieu de
-domicile et/ou de travail.
-5
-Les déplacements de service à l’étranger doivent être autorisés par le commandant.
-6
-Il est versé une indemnité kilométrique aux agents de la Police cantonale
-usant de leur véhicule privé pour des courses de service, selon le barème déterminé par le règlement du 9 septembre 1987 fixant les indemnités à verser
-aux autres fonctionnaires de l’Etat.
-Le commandant désigne les agents autorisés à utiliser un véhicule à moteur
-privé pour des courses de service; il définit les modalités pour les déplacements dans et hors canton.
-Art. 4
-Frais d’enquête
-1
-Les membres de la Police cantonale ont droit au remboursement des frais
-effectifs occasionnés par les investigations et recherches.
-2
-Les agents auront droit au remboursement d’éventuels frais consécutifs à des
-interventions, tels que dégâts aux habits.
-Art. 5
-Déplacement temporaire
-1
-Les membres de la Police cantonale déplacés temporairement dans un autre
-poste de gendarmerie ont droit aux indemnités journalières telles que prévues
-à l’article 3.
-2
-Toutefois, l’agent est tenu d’occuper l’éventuel logement mis à sa disposition par l’Etat.
-3
-A défaut d’un logement de service, l’indemnité à servir fera l’objet d’un
-examen particulier.
-Art. 61,2,3 Service de nuit et de piquet
-1
-Le service de nuit comprend le travail exécuté entre 20 heures et 6 heures.
-Les agents commandés pour un service de nuit touchent une indemnité compensatoire de six francs à l’heure.
-2
-Les membres de la Police cantonale reçoivent pour le service d’attente à
-domicile ou dans les environs de celui-ci, une indemnité forfaitaire de 30
-francs par jour de travail ordinaire et de 48 francs par jour entier (24 heures)
-durant le week-end et les jours fériés ou chômés. Pour les heures isolées,
-l’indemnité est de 2 francs par heure.
-3
-Les diverses indemnités concernant le service de piquet sont comptabilisées
-également en cas d’intervention pendant le service de piquet.
+Les déplacements de service à l'étranger doivent être autorisés par le commandant.
 4
-Le temps d’intervention, y compris le temps de déplacement, est compensé
-en congé à raison de 125 pour cent dans la mesure où les besoins du service le
-permettent. Si tel n’est pas le cas, ce temps est indemnisé à 125 pour cent du
-traitement.
+Il est versé une indemnité kilométrique aux membres de la Police cantonale
+usant de leur véhicule privé pour des courses de service, selon le barème déterminé par le règlement du 24 juin 2010 sur les indemnités de déplacements.
+Le Commandant fixe dans les instructions de service les modalités d'utilisation.
 
 550.113
--3Art. 7
-Service des samedis, des dimanches, des fêtes et des jours chômés
-Pour le service des samedis, des dimanches, des fêtes et des jours chômés
-officiels, il est octroyé aux membres de la Police cantonale une indemnité de:
-12,50 francs par demi-journée et de
-25
-francs par journée de travail (service de plus de huit heures)
-2,50 francs à l’heure, pour les heures isolées.
-Art. 81,2
-Inconvénients de fonction
+-2Art. 4
+Frais d'enquête
+Les membres de la Police cantonale ont droit au remboursement intégral de
+tous les frais effectifs et des dommages occasionnés par les investigations,
+recherches et interventions, sur présentation d'un justificatif.
+Art. 5
+Service de nuit, de piquet et heures supplémentaires
 1
-Les membres de la Police cantonale assurant régulièrement un travail
-d’équipe touchent une indemnité forfaitaire mensuelle de 600 francs en lieu et
-place des indemnités pour service de nuit, des samedis, des dimanches, des
-fêtes et des jours chômés ainsi que des frais divers.
+Le travail de nuit est celui qui se fait entre 20 heures et 6 heures, dès
+18 heures le samedi, dimanche, jour férié et chômé.
 2
-Le Conseil d'Etat édicte les directives relatives aux modalités d’application
-de l’indemnité forfaitaire mensuelle.
-Art. 9
+Le travail de nuit est indemnisé à hauteur de sept francs de l'heure avec l'octroi d'une compensation en temps de 25 pour cent. Si exceptionnellement l'organisation du service ne le permet pas, les heures non compensées seront indemnisées par l'attribution d'une indemnité complémentaire de cinq francs par
+heure.
+3
+Pour le service de piquet, les membres de la Police cantonale reçoivent une
+indemnité forfaitaire de 30 francs par jour de travail (y compris le dimanche,
+les jours fériés et chômés). En cas de service d'attente par jour entier (24 heures), à domicile ou dans les environs, l'indemnité est alors de 48 francs. Pour
+les heures isolées, l'indemnité est de deux francs par heure.
+4
+Les diverses indemnités concernant le service de piquet sont comptabilisées
+également en cas d'intervention pendant le service de piquet.
+5
+Le temps d'intervention, y compris le temps de déplacement, est compensé
+en congé à raison de 125 pour cent dans la mesure où les besoins du service le
+permettent. Si tel n'est pas le cas, ce temps est indemnisé par l'attribution
+d'une indemnité complémentaire de 5 francs par heure.
+6
+Le cumul des indemnités pour service de nuit et du dimanche est autorisé.
+7
+Le cumul des heures compensées en temps à 25 pour cent (interventions de
+nuit lors d'un service de piquet) n'est pas admis.
+Art. 6
+Service des dimanches, des jours fériés et chômés
+1
+Le travail du dimanche, des jours fériés et chômés est celui qui s'effectue
+entre le samedi ou veille de fête à 18 heures et le lundi ou lendemain de fête à
+6 heures.
+2
+Pour le service des dimanches, des jours fériés et chômés, il est octroyé aux
+membres de la Police cantonale une indemnité de six francs l'heure.
+3
+Le cumul des indemnités pour service du dimanche et de nuit est autorisé.
+Art. 7
 Déménagement
 1
-Les frais de déménagement découlant d’un ordre de mutation sont en principe à la charge de l’Etat.
+Les frais de déménagement découlant d'un ordre de mutation sont à la charge
+de l'Etat.
 2
-L’agent marié touche en outre une indemnité de 900 francs et l’agent célibataire de 100 francs en compensation partielle des dépenses occasionnées pour
-l’aménagement du nouvel appartement.
-Art. 10
-Chiens de police
-Les détenteurs d’un chien de police dressé reçoivent:
-a) une indemnité annuelle de pension de:
-– Fr. 1500.--, catégorie I
-– Fr. 2000.--, catégorie II
-– Fr. 2500.--, catégorie III
-b) le remboursement du prix d’achat d’un chien jusqu’à concurrence des deux
-tiers au maxi mum du prix de revient (achat + fournitures) de l’animal.
-Art. 11
+L'agent touche en outre une indemnité de 1500 francs en compensation partielle des dépenses occasionnées pour l'aménagement du nouvel appartement.
+Art. 8
 Indemnité de logement
 1
-Les agents logés à leurs frais en dehors des bâtiments de l’Etat ou loués par
-l’Etat reçoivent une indemnité annuelle de logement correspondant au montant dépassant 13 pour cent du salaire brut de l’année précédente. Le commandant peut tenir compte, selon l’évolution du marché du logement, de
-conditions exceptionnelles existant dans les stations touristiques, pour fixer
-une indemnité plus élevée.
+Les agents dont le lieu de résidence est imposé peuvent demander une indemnité annuelle de logement. Le calcul de cette indemnité correspond à la
+
+550.113
+-3différence entre le 13 pour cent du salaire brut de l'année précédente et le
+montant du loyer moyen d'un appartement correspondant à la situation privée
+du collaborateur concerné.
 2
-Tous les contrats de location doivent être approuvés par le commandant qui
-détermine le nombre de pièces en tenant compte de la situation de famille et
-du marché du logement.
-Art. 12
+Dans tous les cas seul le commandant est compétent pour l'octroi de cette
+indemnité.
+Art. 9
 Décomptes et contrôles
 1
-Le bien-fondé de ces frais et indemnités est examiné et les pièces justificatives sont contrôlées par les supérieurs hiérarchiques et transmises mensuellement au service de l’administration générale.
+Le bien-fondé de ces frais et indemnités est examiné et les pièces justificatives sont contrôlées et archivées par les supérieurs hiérarchiques. Les listes de
+frais et récapitulatifs sont transmises mensuellement à la section administration générale.
 2
-Lors de services spéciaux causant des frais extraordinaires, la liste des frais
-
-550.113
--4effectifs s’y rapportant est établie immédiatement et jointe au rapport
-d’exécution avec pièces justificatives à l’appui.
-Art. 13
+Dans les cas particuliers où la présentation d'une quittance fait défaut ou
+s'avère difficile à produire, l'agent établira une note explicative où seront inscrits la date, les motifs ainsi que le montant de la dépense.
+Art. 10
 Réadaptation des indemnités
 Les indemnités prévues dans le présent règlement seront réadaptées en même
-temps que celles des autres fonctionnaires et employés d’Etat.
-Art. 14
+temps que celles des autres fonctionnaires et employés d'Etat.
+Art. 11
 Litige, recours
 Les décisions prises par le commandant en application du présent règlement
-peuvent faire l’objet d’un recours administratif auprès du Conseil d’Etat,
-conformément à la loi sur la procédure et la juridiction administratives du
-6 octobre 1976.
-Art. 15
+peuvent faire l'objet d'un recours administratif auprès du Conseil d'Etat.
+Art. 12
 1
-Le présent règlement abroge celui du 8 février 1989 fixant les frais et les
-indemnités à verser aux membres du corps de la police cantonale valaisanne.
+Le présent règlement abroge celui du 21 septembre 1994 fixant les frais et
+les indemnités à verser aux membres de la Police cantonale valaisanne.
 2
-Il entre en vigueur au 1er janvier 1995.
-Ainsi arrêté en Conseil d’Etat, le 21 septembre 1994.
-Le président du Conseil d’Etat: Richard Gertschen
-Le chancelier d’Etat: Henri v. Roten
+Il entre en vigueur au 1er janvier 2011.
+Ainsi arrêté en séance du Conseil d’Etat à Sion, le 22 décembre 2010
+Le président du Conseil d’Etat: Jean-Michel Cina
+Le chancelier d’Etat: Philipp Spörri
 
-Annexe 1
-Repas et découcher (art. 3)
-– indemnité pour la demi-journée
-(deux heures d’absence)
-– indemnité pour la journée entière
-(six heures d’absence)
-– indemnité pour le petit-déjeuner
-– indemnité pour le dîner
-– indemnité pour le souper
-– indemnité pour le découcher
-*Sur présentation de la facture acquittée
-Indemnités kilométriques
-Kilomètres parcourus annuellement
-0 – 7000
-7001 – 12000
-dès 12001
-
-dans le canton
-Fr.
-3.--
-
-hors canton
-Fr.
-3.--
-
-Fr.
-
-Fr.
-
-6.--
-
-Fr.
-7.-Fr. 18.-Fr. 18.-*Fr. 90.--
-
+Annexe du règlement sur les indemnités de déplacement de
+l’Etat du Valais du 24 juin 2010
+Repas et hébergement (art. 4)
+1. Indemnité pour le petit-déjeuner
+Fr. 10.- départ avant 6 heures
+2. Indemnité pour le dîner
+Fr. 26.3. Indemnité pour le souper
+Fr. 26.- retour après 21 heures
+4. Indemnité pour frais d'hébergement
+(petit -déjeuner compris)
+* Fr. 180.*en principe hôtel de catégorie moyenne, sur présentation de la facture acquittée
+5. Indemnités kilométriques (art. 9)
 Tarif
-0,70
-0,60
-0,55
-
-6.--
-
-Fr.
-7.-Fr.
-23.-Fr.
-23.-*Fr. 150.--
-
-550.113
--5Intitulé et modifications
-
-Publication
-
-R fixant les frais et les indemnités à verser aux
-membres du Corps de la Police cantonale valaisanne du 21 septembre 1994
-1
-modification du 21 mars 2001: a.: art. 8; n.t.: art.
-6, Annexe
-RO/VS 2001, 187
-2
-modification du 15 octobre 2003 / 24 novembre
-2004: n.: art. 8; n.t.: art. 6
-RO/VS 2004, 274
-3
-modification du 23 avril 2008: n.t.: art. 6
-BO No 26/2008
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
-
-Entrée en
-vigueur
-
-1.1.1995
-1.2.2001
-1.1.2005
-1.7.2008
+pour les voitures
+Fr. 0.70
+pour les motocycles
+Fr. 0.35
