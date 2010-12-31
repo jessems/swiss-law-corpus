@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "720.110"
 title: "Grossratsverordnung über die Einführung des Grundbuches"
 lang: "de"
-version: "1982-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/720.110/versions/798/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/720.110/versions/1359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/830"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Grossratsverordnung über die Einführung des Grundbuches
 
-Vom 05.07.1911 (Stand 05.07.1911)
+Vom 05.07.1911 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -196,7 +196,7 @@ beschliesst:
 
 ###### § 25
 
-<sup>1</sup> Bei den Fällen, die ein Grundbuchverwalter als streitige hat vormerken müssen (§ 20), setzt er den Beteiligten eine Frist an, um sie auf dem Weg der Klage beim Richter der gelegenen Sache zum Austrag zu bringen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Diese Frist soll mindestens zwei Monate betragen und wird unter dem Rechtsnachteil angesetzt, dass sonst das streitige Recht als nicht bestehend angesehen werde.
 
@@ -228,7 +228,7 @@ beschliesst:
 
 <sup>2</sup> Wird die Klage bei einer unzuständigen Gerichtsstelle erhoben, so gilt sie gleichwohl als angehoben und wird von ihr nach Erledigung der Zuständigkeitsfrage der zuständigen Gerichtsstelle übermacht.
 
-<sup>3</sup> Klagen, die an das Bezirksgericht gehören, sind von ihm im beschleunigten Verfahren zu erledigen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Gerichte haben von jedem Klageeingange und von jeder rechtskräftigen Erledigung einer Sache dem Grundbuchverwalter Kenntnis zu geben und ihm eine Abschrift des Urteils zu übermitteln.
 
@@ -348,12 +348,16 @@ Bd. 1 S. 641
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 05.07.1911 | 05.07.1911 | Erlass | Erstfassung | Bd. 1 S. 641 |
+| 23.03.2010 | 01.01.2011 | § 25 Abs. 1 | aufgehoben | 2010/5-08 |
+| 23.03.2010 | 01.01.2011 | § 28 Abs. 3 | aufgehoben | 2010/5-08 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.07.1911 | 05.07.1911 | Erstfassung | Bd. 1 S. 641 |
+| § 25 Abs. 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
+| § 28 Abs. 3 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 
 [^1]: SAR 210.100
 [^2]: SR 210
