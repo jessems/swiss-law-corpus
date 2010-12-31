@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.510.2"
 title: "Arrêté concernant l'intégration des élèves externes dans les écoles publiques"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60788/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60790/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11506"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'intégration des élèves externes
 dans les écoles publiques
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires, du 18 octobre 19831);
@@ -55,16 +56,20 @@ scolaire hors du canton ou dans l'enseignement privé entre dans la section de
 l'école secondaire correspondant aux dernières conditions de promotion et
 d'orientation obtenues dans l'enseignement officiel.
 Art. 33) Les décisions en matière d'intégration peuvent faire l'objet d'un
-recours auprès du Département de l'éducation, de la culture et des sports (ciaprès: le département) puis au Tribunal administratif, conformément à la loi sur
-la procédure et la juridiction administratives.
+recours auprès du Département de l'éducation, de la culture et des sports (ciaprès: le département) puis au Tribunal cantonal, conformément à la loi sur la
+procédure et la juridiction administratives.
 
-FO 2003 No 66
+o
+
+FO 2003 N 66
 1)
 RSN 410.23
 2)
 RSN 410.10
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°45)
+er
+avec effet au 1 janvier 2011
 
 1
 
@@ -87,4 +92,5 @@ Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-FO 1997 No 44
+o
+FO 1997 N 44
