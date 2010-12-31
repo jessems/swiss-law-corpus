@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169578/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/169579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30868"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Section 1(7) Champ d’application, autorité compétente et définitions
 Art. 1 Champ d’application
 La présente loi s’applique à tous les magasins sis sur le territoire du canton de Genève.
 Art. 2 Autorité compétente
-Le département des affaires régionales, de l’économie et de la santé (16) (ci‑après : département) est chargé de l’application de la présente loi.
+Le département des affaires régionales, de l’économie et de la santé (17) (ci‑après : département) est chargé de l’application de la présente loi.
 Art. 3 (7) Définitions
 En général
 
@@ -114,7 +114,7 @@ Art. 11 Boulangeries, pâtisseries et confiseries
 Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi jusqu’à 19 h.
 Art. 12(5) Pharmacies
 Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département des affaires régionales, de
-l’économie et de la santé(16).
+l’économie et de la santé(17).
 Art. 13(12)
 
 Section 3(9) Fermeture retardée
@@ -142,7 +142,7 @@ professionnelles intéressées.
 Section 2 Régimes particuliers
 Art. 19(5) Pharmacies
 Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département des affaires régionales, de
-l’économie et de la santé(16).
+l’économie et de la santé(17).
 Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier
 L’obligation de fermeture le dimanche et les jours fériés légaux n’est pas imposée entre 10 h et 15 h 30 aux magasins de fleurs sis aux abords immédiats d’un établissement hospitalier.
 Art. 21 Magasins de fleurs
@@ -198,7 +198,7 @@ Art. 34(14) Dispositions pénales
 règlement sont passibles d'une amende de 100 000 F au plus.(15)
 2 La tentative et la complicité sont punissables.
 3 Le département prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
-4 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (16)
 Art. 34A(14) Infractions commises dans la gestion d'une entreprise
 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie.
 Art. 35 Règlement d’exécution
@@ -262,11 +262,13 @@ Entrée en vigueur
 14.11.2006
 17.11.2006
 13.03.2009
+27.08.2009
 18.05.2010
 
 14.11.2006
 27.01.2007
 01.07.2009
+01.01.2011
 18.05.2010
 
 Modifications :
@@ -292,4 +294,5 @@ a. : 13
 13. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
 14. n. : 34A; n.t. : 34
 15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1
-16. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
+16. n.t. : 34/4
+17. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19)
