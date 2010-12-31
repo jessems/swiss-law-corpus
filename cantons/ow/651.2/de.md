@@ -3,146 +3,106 @@ jurisdiction: "OW"
 number: "651.2"
 title: "Fischereigesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/68702/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.2/versions/1732/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13411"
-format: "pdf"
+format: "lexwork"
 ---
 
 651.2
+
 Fischereigesetz
-vom 23. November 19971
+
+(FiG)
+
+vom 23.11.1997 (Stand 01.01.2011)
 
 Das Volk des Kantons Obwalden,
-gestützt auf Artikel 22 Absatz 2 des Bundesgesetzes über die Fischerei
-(BGF) vom 21. Juni 19912 sowie Artikel 38 der Kantonsverfassung (KV) vom
-19. Mai 19683,
+
+gestützt auf Artikel 22 Absatz 2 des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991[^1] sowie Artikel 38 der Kantonsverfassung (KV) vom 19. Mai 1968[^2],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Fischereihoheit
+###### Art. 1 Fischereihoheit
 
-1
-Der Kanton ist, unter dem Vorbehalt nachgewiesener Sonderrechte,
-Inhaber des Fischereiregals.
-2
+<sup>1</sup> Der Kanton ist, unter dem Vorbehalt nachgewiesener Sonderrechte, Inhaber des Fischereiregals.
 
-Er vollzieht die Vorschriften der Bundesgesetzgebung über die Fischerei
-sowie jene interkantonaler Vereinbarungen über die Fischerei.
-3
+<sup>2</sup> Er vollzieht die Vorschriften der Bundesgesetzgebung über die Fischerei sowie jene interkantonaler Vereinbarungen über die Fischerei.
 
-Der Kantonsrat kann durch Verordnung die Übertragung der fischereilichen
-Teilnutzung einzelner Seen an die Einwohnergemeinden, in deren
-Hoheitsgebiet sie liegen, vorsehen.
-Art. 2
+<sup>3</sup> Der Kantonsrat kann durch Verordnung die Übertragung der fischereilichen Teilnutzung einzelner Seen an die Einwohnergemeinden, in deren Hoheitsgebiet sie liegen, vorsehen.
 
-Patentpflicht
-a. Grundsatz
+###### Art. 2 Patentpflicht a. Grundsatz
 
-Der Fang von Fischen und Krebsen sowie von Fischnährtieren setzt ein
-Patent des Kantons voraus.
-Art. 3
+<sup>1</sup> Der Fang von Fischen und Krebsen sowie von Fischnährtieren setzt ein Patent des Kantons voraus.
 
-b. Ausnahmen
+###### Art. 3 b. Ausnahmen
 
-1
+<sup>1</sup> Im Lungerer-, Sarner- und Alpnachersee dürfen Fische vom 1. April bis 15. Oktober vom Ufer aus ohne Patent gefangen werden; dieses Freiangelrecht kann in besonderen Vorschriften bei einer Übertragung der fischereilichen Teilnutzung aufgehoben werden. \*
 
-Im Lungerer-, Sarner- und Alpnachersee dürfen Fische vom 1. April bis
-15. Oktober vom Ufer aus ohne Patent gefangen werden.
-2
+<sup>2</sup> Vorbehalten bleiben besondere Bestimmungen interkantonaler Vereinbarungen über die Fischerei.
 
-Vorbehalten
-bleiben
-besondere
-Vereinbarungen über die Fischerei.
-Art. 4
+###### Art. 4 Vollzugsverordnung
 
-Bestimmungen
+<sup>1</sup> Der Kantonsrat regelt den Vollzug der Fischereigesetzgebung durch Verordnung.
 
-interkantonaler
+<sup>2</sup> Er regelt insbesondere Patentarten, Patentdauer, Gebühren, Voraussetzungen für Erteilung, Verweigerung und Entzug des Patents sowie die Bewirtschaftung und die kantonalen Schonbestimmungen.
 
-Vollzugsverordnung
+<sup>3</sup> Ergänzend zu den Bestimmungen des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches[^3] kann der Kantonsrat über das Recht, die Ufer zur Ausübung der Fischerei zu begehen, nähere Vorschriften aufstellen.
 
-1
+# 2. Straf- und Schlussbestimmungen
 
-Der Kantonsrat regelt den Vollzug der Fischereigesetzgebung durch
-Verordnung.
-2
+###### Art. 5 Strafen
 
-Er regelt insbesondere Patentarten, Patentdauer, Gebühren, Voraussetzungen für Erteilung, Verweigerung und Entzug des Patents sowie die
-Bewirtschaftung und die kantonalen Schonbestimmungen.
-3
+<sup>1</sup> Vorsätzliche und fahrlässige Widerhandlungen gegen das Fischereigesetz sowie darauf gestützte Erlasse und Verfügungen werden, soweit nicht Bundesrecht oder interkantonale Bestimmungen anwendbar sind, mit Busse bestraft. Strafbar sind insbesondere Verstösse gegen die Vorschriften über die zulässigen Fanggeräte und Fangmethoden, die Schontage und Schonzeiten, die Fangzahl sowie die Schutzvorschriften. \*
 
-Ergänzend zu den Bestimmungen des Gesetzes betreffend die Einführung
-des Schweizerischen Zivilgesetzbuches4 kann der Kantonsrat über das
-Recht, die Ufer zur Ausübung der Fischerei zu begehen, nähere Vorschriften
-aufstellen.
+<sup>2</sup> Zuständigkeit und Verfahren richten sich nach dem Gesetz über die Gerichtsorganisation[^4] und der Strafprozessordnung[^5].
 
-II. Straf- und Schlussbestimmungen
-Art. 5
+###### Art. 6 Schadenersatz
 
-Strafen
+<sup>1</sup> Dem Kanton ist für den durch einen Verstoss gegen die Fischereigesetzgebung entstandenen Schaden Wertersatz zu leisten.
 
-1
-Vorsätzliche und fahrlässige Widerhandlungen gegen das Fischereigesetz
-sowie darauf gestützte Erlasse und Verfügungen werden, soweit nicht
+###### Art. 7 Aufhebung bisherigen Rechts
 
-Fischereigesetz
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Fischerei vom 7. Dezember 1975[^6] aufgehoben.
 
-651.2
+###### Art. 8 Inkrafttreten
 
-Bundesrecht oder interkantonale Bestimmungen anwendbar sind, mit Busse
-bestraft. Strafbar sind insbesondere Verstösse gegen die Vorschriften über
-die zulässigen Fanggeräte und Fangmethoden, die Schontage und
-Schonzeiten, die Fangzahl sowie die Schutzvorschriften.5
-2
+<sup>1</sup> Der Regierungsrat bestimmt nach der Genehmigung durch den Bund[^7], wann dieses Gesetz in Kraft tritt[^8].
 
-Zuständigkeit und Verfahren richten sich nach dem Gesetz über die
-Gerichtsorganisation6 und der Strafprozessordnung7.
-Art. 6
+**Informationen zum Erlass**
 
-Schadenersatz
+Ursprüngliche Fundstelle: OGS 1997, 108
 
-Dem Kanton ist für den durch einen Verstoss gegen
-Fischereigesetzgebung entstandenen Schaden Wertersatz zu leisten.
-Art. 7
+geändert durch
 
-die
+- das Einführungsgesetz zur Änderung des Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom14. Oktober 2005, in Kraft seit 1. Januar 2007 (OGS 2005, 61, OGS 2006, 91),
+- Nachtrag vom 28. Januar 2010, vom Eidgenössischen Departement für Umwelt,Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Oktober 2010, inKraft seit 1. Januar 2011 (OGS 2010, 2 und 9)
 
-Aufhebung bisherigen Rechts
+OGS 1997, 108
 
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Fischerei
-vom 7. Dezember 19758 aufgehoben.
-Art. 8
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.11.1997 | 01.01.1998 | Erlass | Erstfassung | OGS 1997, 108 |
+| 14.10.2005 | 01.01.2007 | Art. 5 Abs. 1 | geändert | OGS 2005, 61 |
+| 28.01.2010 | 01.01.2011 | Art. 3 Abs. 1 | geändert | OGS 2010, 2 |
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bund9, wann
-dieses Gesetz in Kraft tritt.10
+# Änderungstabelle - Nach Artikel
 
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.11.1997 | 01.01.1998 | Erstfassung | OGS 1997, 108 |
+| Art. 3 Abs. 1 | 28.01.2010 | 01.01.2011 | geändert | OGS 2010, 2 |
+| Art. 5 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
 
-2
-3
-4
-5
-6
-7
-8
-9
-10
-
-LB XXIV, 423; geändert durch das Einführungsgesetz zur Änderung des
-Strafgesetzbuches und des Jugendstrafrechts (Einführungsgesetz zum AT StGB) vom
-14. Oktober 2005, in Kraft seit 1. Januar 2007 (ABl 2005, 1249; ABl 2006, 1896)
-SR 923.0
-GDB 101
-Art. 131 EG zum ZGB, (LB V, 17)
-Geändert durch EG zum AT StGB vom 14. Oktober 2005 (Ziff. I. 9.)
-GDB 134.1
-GDB 320.11
-LB XV, 261
-Vom Eidgenössischen Departement des Innern am 7. November 1997 genehmigt
-Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
+[^1]: SR 923.0
+[^2]: GDB 101.0
+[^3]: Art. 131 EG zum ZGB, (GDB 210.1)
+[^4]: GDB 134.1
+[^5]: SR 312.0
+[^6]: OGS 1976, 64
+[^7]: Vom Eidgenössischen Departement des Innern am 7. November 1997 genehmigt
+[^8]: Vom Regierungsrat auf 1. Januar 1998 in Kraft gesetzt
