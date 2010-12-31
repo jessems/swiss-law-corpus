@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.7"
 title: "Verordnung über die Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/79702/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/79704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16076"
 format: "pdf"
 ---
@@ -61,6 +61,7 @@ c) das Personal der Universität St.Gallen;
 d) das Personal des Rheinunternehmens;
 e) die Angestellten der Forstreviere;
 f) das Personal der Spitalverbunde.
+g) das Personal des Zentrums für Labormedizin.
 2 Die Regierung kann durch Vereinbarung das Personal weiterer Institutionen in die Versicherung
 aufnehmen, wenn die versicherungstechnischen Grundsätze beachtet sind.
 3
@@ -70,8 +71,8 @@ Art. 5.
 1 Die Versicherung gliedert sich in:
 a) Risikoversicherung;
 b) Rentenversicherung;
-c) Sparversicherung;
 
+c) Sparversicherung;
 d) Ruhegehaltsordnung für Magistratspersonen.
 
 Zuteilung
@@ -107,12 +108,12 @@ Die Personaldienste melden der Kassenverwaltung die zu versichernden Personen.
 Die Kassenverwaltung regelt die Untersuchung der Rentenversicherten durch den Kassenarzt.
 Versicherungsereignisse
 Art. 11.
-1
-Die Personaldienste melden der Kassenverwaltung die Versicherungsereignisse.
+1 Die Personaldienste melden der Kassenverwaltung die Versicherungsereignisse.
 2 Die Kassenverwaltung trifft die zur Abklärung erforderlichen Massnahmen.
 Auskunfts- und Meldepflichten
 Art. 12.
-1 Versicherte und Rentenbezüger sowie ihre anspruchsberechtigten Angehörigen sind der
+1
+Versicherte und Rentenbezüger sowie ihre anspruchsberechtigten Angehörigen sind der
 Kassenverwaltung und dem Kassenarzt gegenüber zu den Auskünften verpflichtet, die für die
 Versicherung von Bedeutung sind.
 2
@@ -124,11 +125,13 @@ Versicherte Besoldung
 a) im allgemeinen
 1. Bestimmung
 Art. 13.
-1 Als versichert gilt die regelmässige Besoldung, höchstens aber die Besoldung der obersten
+1
+Als versichert gilt die regelmässige Besoldung, höchstens aber die Besoldung der obersten
 Besoldungsklasse nach Anhang A der Besoldungsverordnung vom 27. Februar 199614, 15, mit
 Ausnahme der Sozial- und Inkonvenienzzulagen, vermindert um den Koordinationsabzug16.
 2 Der Rentenversicherte kann auf die Versicherung ständiger Zulagen verzichten.
-3 Bei Teilzeitbeschäftigung wird der Koordinationsabzug entsprechend dem Beschäftigungsgrad
+3
+Bei Teilzeitbeschäftigung wird der Koordinationsabzug entsprechend dem Beschäftigungsgrad
 gekürzt.
 2. Weiterführung der bisherigen versicherten Besoldung
 Art. 14.
@@ -140,8 +143,8 @@ der bisherigen versicherten Besoldung verlangen kann.
 Nach Vollendung des 60. Lebensjahres kann die versicherte Besoldung in der Rentenversicherung
 nicht mehr erhöht werden. Vorbehalten bleibt die Erhöhung im der Erweiterung des
 Beschäftigungsgrades entsprechenden Ausmass.17
-3. Gehalt dritter Arbeitgeber
 
+3. Gehalt dritter Arbeitgeber
 Art. 15.
 1 Das bei anderen Arbeitgebern erzielte Gehalt kann nicht versichert werden.
 b) Magistratspersonen
@@ -159,7 +162,8 @@ ordentlichen Professors nach elf Dienstjahren, vermindert um den Koordinationsab
 d) Kaderärztinnen und Kaderärzte
 1. Grundsatz
 Art. 18.27
-1 Versichert ist für Chefärzte und leitende Ärzte das vertraglich vereinbarte Grundgehalt, höchstens
+1
+Versichert ist für Chefärzte und leitende Ärzte das vertraglich vereinbarte Grundgehalt, höchstens
 aber die Besoldung nach Art. 13 Abs. 1 dieser Verordnung, vermindert um den
 Koordinationsabzug.
 2
@@ -185,8 +189,7 @@ der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung32 fest.
 Versicherungsjahre
 a) im allgemeinen
 Art. 21.
-1
-Die Versicherungsjahre werden vom Tag des Beitritts zur betreffenden Versicherungsart an
+1 Die Versicherungsjahre werden vom Tag des Beitritts zur betreffenden Versicherungsart an
 gezählt.
 2
 Für die Bestimmung von Bruchteilen eines Versicherungsjahres wird mit 12 Monaten zu je
@@ -196,7 +199,8 @@ Art. 22.
 1
 Für die Zeit eines unbezahlten Urlaubs oder einer vorübergehenden Einstellung im Amt oder im
 Dienst entrichten die Versicherten die Arbeitnehmer- und die Arbeitgeberbeiträge.
-2 Zahlungserleichterungen können gewährt werden. Art. 31 dieser Verordnung wird sachgemäss
+2
+Zahlungserleichterungen können gewährt werden. Art. 31 dieser Verordnung wird sachgemäss
 angewendet.
 3
 Der Staat kann die Arbeitgeberbeiträge für die unbezahlte Zeit übernehmen, wenn die
@@ -206,8 +210,7 @@ Art. 23.
 1
 Versicherte, die aus dem Staatsdienst ausscheiden oder die Voraussetzungen der obligatorischen
 Versicherung nach BVG34 nicht mehr erfüllen, scheiden aus der Versicherungskasse aus.
-2
-Das Finanzdepartement kann das Verbleiben in der Versicherungskasse bewilligen, wenn ein
+2 Das Finanzdepartement kann das Verbleiben in der Versicherungskasse bewilligen, wenn ein
 Mitglied in den Dienst einer anderen öffentlich-rechtlichen Körperschaft oder einer gemeinnützigen
 privaten Institution übertritt. Die Regierung35 kann weitere Ausnahmen gewähren. Die Bezahlung
 der Beiträge muss sichergestellt sein.
@@ -2063,7 +2066,7 @@ Die Tabellenwerte beziehen sich auf den ersten Tag des auf die Vollendung eines 
 folgenden Monats. Die Zwischenwerte werden auf Monatsbasis ermittelt.
 
 1 nGS 24-55; nGS 30-5; nGS 33-88. Vom Grossen Rat genehmigt am 27. November 1989; in
-Vollzug ab 1. Januar 1990. Geändert durch VIII. Nachtrag zur Dienst- und Besoldungsordnung für
+Vollzug ab 1.Januar 1990. Geändert durch VIII. Nachtrag zur Dienst- und Besoldungsordnung für
 das Staatspersonal (DBO) vom 12. Februar 1991, nGS 26-42 (sGS 143.2, aufgehoben), Abschnitt II
 des X. Nachtrags zur Dienst- und Besoldungsordnung für das Staatspersonal (DBO) vom 1. Juni / 8.
 Dezember 1992, nGS 27-77 (sGS 143.2, aufgehoben); Nachtrag vom 25. Oktober 1994, nGS 30-4;
@@ -2072,9 +2075,10 @@ II. Nachtrag vom 9. Januar 1996, nGS 31-33; Art. 26 BesV vom 27. Februar 1996, n
 33-87; V. Nachtrag vom 20. November 2001, nGS 37-81; VI. Nachtrag vom 8. Oktober 2002, nGS
 38-30; VII. Nachtrag vom 3. Oktober 2006, nGS 42-3; Art. 23 der V über die Besoldung der
 Kaderärztinnen und Kaderärzte vom 19. September 2006, nGS 42-9 (sGS 320.41); Abschnitt II
-Ziff. 3 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3).
+Ziff. 3 des VI. Nachtrags zum GeschR vom 30. Oktober 2007, nGS 42-101 (sGS 141.3); Abschnitt
+II des Nachtrags zur VBK vom 5. Mai 2009, nGS 45-89 (sGS 320.41).
 2 Fassung gemäss II. Nachtrag.
-3 nGS 27-1 (sGS 143.2).
+3 aufgehoben, nGS 27-1 (sGS 143.2).
 4 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR
 831.40.
 5 Art. 48 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni
@@ -2086,7 +2090,8 @@ vom 29. Juni 1983, SR 831.435.1.
 831.40.
 8 Fassung von Abs. 2 gemäss Nachtrag.
 9 Fassung gemäss II. Nachtrag.
-10 Fassung gemäss V. Nachtrag.
+10 Geändert durch Nachtrag zur V über die Besoldung der Kaderärztinnnen und Kaderärzte, sGS
+320.41.
 11 Fassung gemäss IV. Nachtrag.
 12 Fassung gemäss II. Nachtrag.
 13 Fassung gemäss II. Nachtrag.
@@ -2112,9 +2117,9 @@ Wirtschafts- und Sozialwissenschaften, sGS 217.31.
 32 BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
 33 Fassung von Abs. 2 gemäss Nachtrag.
 34 Art. 10 Abs. 3 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
+
 25. Juni 1982, SR 831.40.
 35 Fassung gemäss II. Nachtrag.
-
 36 Fassung von Abs. 2 gemäss Nachtrag.
 37 Abs. 3 aufgehoben durch Nachtrag.
 38 Art. 35 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25.
@@ -2185,9 +2190,9 @@ Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 Oktober 1994, SR 831.411, sowie Art. 331b des BG betreffend die Ergänzung des Schweizerischen
 Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 90 Fassung gemäss Nachtrag.
+
 91 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982, SR
 831.40.
-
 92 Fassung gemäss Nachtrag.
 93 Eingefügt durch Nachtrag.
 94 Fassung von Abs. 2 gemäss Nachtrag.
@@ -2258,9 +2263,9 @@ vom 17. Dezember 1993, SR 831.42.
 146 nGS 20-20 und 23-66 (sGS 143.7).
 147 nGS 20-20 und 23-66 (sGS 143.7).
 148 Fassung gemäss Nachtrag.
+
 149 nGS 30-4.
 150 BG über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge
-
 vom 17. Dezember 1993, SR 831.42.
 151 nGS 31-33.
 152 nGS 32-84.
