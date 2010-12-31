@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.3"
 title: "Règlement de filière de la formation d'aide soignant et aide soignante en cours d'emploi"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/62168/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/62169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11751"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ en cours d'emploi
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -619,9 +619,11 @@ Teneur selon A du 16 août 2006 (FO 2006 N° 62)
 48)
 Teneur selon A du 16 août 2006 (FO 2006 N° 62)
 49)
-Teneur selon A du 16 août 2006 (FO 2006 N° 62), A du 18 février 2008 (FO 2008 N° 14) et A
+Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 27 septembre 2010 (FO 2010 N°
 er
-du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+39) avec effet rétroactif au 1 janvier 2010 et A du 22 décembre 2010 (FO 2010 N°51) avec
+er
+effet au 1 janvier 2011
 50)
 RSN 152.130
 47)
