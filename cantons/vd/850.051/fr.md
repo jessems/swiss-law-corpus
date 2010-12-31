@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/24c99479-81a5-4d52-ac04-05628710d646/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1e843194-eefb-4d80-9bc1-5614275cece3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "portal-html"
 ---
@@ -51,9 +51,9 @@ décrète
 
 <sup>1</sup> Les dispositions de la présente loi s'appliquent aux personnes domiciliées ou en séjour dans le canton.
 
-<sup>2</sup> La présente loi ne s'applique pas aux personnes visées par la loi sur l'aide aux requérants d'asile et à certaines catégories d'étrangers, à l'exception des dispositions relatives à l'aide d'urgence.
+<sup>2</sup> La présente loi ne s'applique pas aux personnes visées par la loi sur l'aide aux requérants d'asile et à certaines catégories d'étrangers[^6] et aux ressortissants communautaires à la recherche d'un emploi et titulaires d'une autorisation de séjour de courte durée, à l'exception des dispositions relatives à l'aide d'urgence.
 
-###### Art. 4a Aide d'urgence[^6]
+###### Art. 4a Aide d'urgence[^7]
 
 <sup>1</sup> Toute personne résidant dans le canton a droit au minimum à l'aide d'urgence si elle n'est plus en mesure de subvenir à son entretien en raison d'une situation de détresse présente ou inéluctable.
 
@@ -66,7 +66,7 @@ décrète
 - c. les soins médicaux d'urgence dispensés en principe par la Policlinique Médicale Universitaire (PMU), en collaboration avec les Hospices cantonaux/CHUV;
 - d. l'octroi, en cas de besoin établi, d'autres prestations de première nécessité.
 
-###### Art. 5 Autorités compétentes[^7]
+###### Art. 5 Autorités compétentes[^8]
 
 <sup>1</sup> Sous réserve des compétences du Conseil de politique sociale, le département chargé des affaires sociales (ci-après : le département) est l'autorité compétente pour définir et organiser l'action sociale.
 
@@ -90,11 +90,11 @@ décrète
 
 ## Chapitre I Compétences des autorités cantonales
 
-###### Art. 7 Compétences générales[^8]
+###### Art. 7 Compétences générales[^9]
 
 <sup>1</sup> Le département :
 
-- a. veille en tant qu'autorité de surveillance, à l'application conforme de la présente loi ; les dispositions des articles 137 et suivants de la loi sur les communes[^9] s'appliquent par analogie ;
+- a. veille en tant qu'autorité de surveillance, à l'application conforme de la présente loi ; les dispositions des articles 137 et suivants de la loi sur les communes[^10] s'appliquent par analogie ;
 - b. prend toute mesure utile pour déceler rapidement de nouvelles problématiques sociales susceptibles de justifier ou modifier son intervention ;
 - c. contrôle l'application de la présente loi, des directives du département et vérifie les données financières et administratives qui en découlent ;
 - d. collabore avec les partenaires publics et privés et veille à une bonne coordination de l'action sociale ;
@@ -110,7 +110,7 @@ décrète
 - n. traite avec le Département fédéral de justice et police ou avec les représentants diplomatiques intéressés, en cas d'aide financière allouée à des étrangers ;
 - o. traite avec les gouvernements cantonaux s'agissant de l'octroi du RI aux Confédérés.
 
-###### Art. 8 Compétences particulières[^10]
+###### Art. 8 Compétences particulières[^11]
 
 <sup>1</sup> Le département applique l'action sociale dans certains domaines ou pour certaines catégories de personnes, notamment :
 
@@ -130,7 +130,7 @@ décrète
 
 <sup>1</sup> L'Etat peut conclure des contrats de prestations avec les autorités d'application de l'action sociale.
 
-###### Art. 11 Directives de financement[^11]
+###### Art. 11 Directives de financement[^12]
 
 <sup>1</sup> A défaut de contrat de prestations, le département émet des directives qui déterminent les modalités du subventionnement des frais de fonctionnement des autorités d'application.
 
@@ -158,13 +158,13 @@ décrète
 
 ## Chapitre II Compétences des communes, des associations de communes, respectivement des Centres sociaux régionaux ou intercommunaux et des autres autorités d'application
 
-###### Art. 15 Centre social cantonal[^12]
+###### Art. 15 Centre social cantonal[^13]
 
 <sup>1</sup> Il est institué, au sein du Service de prévoyance et aide sociales (ci-après : SPAS), un Centre social cantonal (ci-après : CSC).
 
-<sup>2</sup> Le CSC est compétent pour appliquer l'action sociale aux personnes sans domicile fixe ou rapatriées au sens de l'article 3 de la loi fédérale sur l'assistance des Suisses de l'étranger[^13] .
+<sup>2</sup> Le CSC est compétent pour appliquer l'action sociale aux personnes sans domicile fixe ou rapatriées au sens de l'article 3 de la loi fédérale sur l'assistance des Suisses de l'étranger[^14] .
 
-###### Art. 16 Centre social d'intégration des réfugiés[^14]
+###### Art. 16 Centre social d'intégration des réfugiés[^15]
 
 <sup>1</sup> Il est institué, au sein du SPAS, un Centre social d'intégration des réfugiés (ci-après : CSIR).
 
@@ -178,9 +178,9 @@ décrète
 
 <sup>1</sup> Le département peut redimensionner le CSIR en fonction du nombre de réfugiés statutaires bénéficiaires du RI.
 
-<sup>2</sup> Les collaborateurs du CSIR sont administrativement rattachés au SPAS. Ils sont au bénéfice d'un contrat de travail soumis à la loi sur le personnel[^15] , à l'exception des dispositions relatives à la résiliation du contrat et à la suppression du poste, pour lesquelles le Code des obligations[^16] est applicable et à titre de droit cantonal supplétif.
+<sup>2</sup> Les collaborateurs du CSIR sont administrativement rattachés au SPAS. Ils sont au bénéfice d'un contrat de travail soumis à la loi sur le personnel[^16] , à l'exception des dispositions relatives à la résiliation du contrat et à la suppression du poste, pour lesquelles le Code des obligations[^17] est applicable et à titre de droit cantonal supplétif.
 
-###### Art. 18 Attributions des autorités d'application[^17]
+###### Art. 18 Attributions des autorités d'application[^18]
 
 <sup>1</sup> Les communes, les associations de communes, par le biais des CSR ou des CSI, le CSC, le CSIR et les organes délégataires ont notamment pour attributions de :
 
@@ -209,7 +209,7 @@ décrète
 
 ## Chapitre I Prévention sociale
 
-###### Art. 20 Définition[^18]
+###### Art. 20 Définition[^19]
 
 <sup>1</sup> La prévention sociale comprend toute mesure générale ou particulière permettant de rechercher les causes de pauvreté et d'exclusion sociale, d'en atténuer les effets, et d'éviter le recours durable aux services d'aide.
 
@@ -269,9 +269,9 @@ décrète
 
 ### Section I Prestation financière
 
-###### Art. 31 Définition[^19]
+###### Art. 31 Définition[^20]
 
-<sup>1</sup> La prestation financière est composée d'un montant forfaitaire et d'un supplément correspondant au loyer effectif dans les limites fixées par le règlement[^20] .
+<sup>1</sup> La prestation financière est composée d'un montant forfaitaire et d'un supplément correspondant au loyer effectif dans les limites fixées par le règlement[^21] .
 
 <sup>1bis</sup> S'agissant du loyer, le barème peut prévoir des limites spécifiques aux jeunes âgés de 18 à 25 ans, vivant seuls, sans formation achevée, sans charge de famille et sans activité lucrative.
 
@@ -279,11 +279,11 @@ décrète
 
 <sup>3</sup> Une franchise est prise en compte lors de la déduction de ces ressources lorsque celles-ci proviennent d'une activité lucrative, à condition que cette activité ne constitue pas une mesure d'insertion professionnelle. Le règlement fixe les modalités et le montant de la franchise.
 
-###### Art. 32 Limites de fortune[^21]
+###### Art. 32 Limites de fortune[^22]
 
 <sup>1</sup> Cette prestation financière est versée selon les conditions de ressources prévues par la Conférence suisse des institutions d'action sociale (CSIAS).
 
-###### Art. 33 Frais particuliers et charges[^22]
+###### Art. 33 Frais particuliers et charges[^23]
 
 <sup>1</sup> Selon les cas, certaines charges peuvent être déduites du revenu et des frais particuliers peuvent être payés en raison de problèmes en relation, notamment, avec l'état de santé, la situation économique, professionnelle et familiale du bénéficiaire.
 
@@ -291,7 +291,7 @@ décrète
 
 <sup>1</sup> La prestation financière est accordée à toute personne qui se trouve dépourvue des moyens nécessaires pour satisfaire les besoins vitaux et d'autres besoins personnels spécifiques importants.
 
-###### Art. 34a Loyer inférieur au barème[^23]
+###### Art. 34a Loyer inférieur au barème[^24]
 
 <sup>1</sup> La personne qui occupe un logement dont le loyer est inférieur aux limites fixées par le barème et qui pourrait prétendre à la prestation financière de base du RI si son loyer atteignait le maximum admis peut se voir allouer le bénéfice du RI au titre de frais particuliers suivants :
 
@@ -308,7 +308,7 @@ décrète
 
 <sup>1</sup> La prestation financière, dont l'importance et la durée dépendent de la situation particulière du bénéficiaire, est versée complètement ou en complément de revenus ou encore à titre d'avance remboursable sur des prestations d'assurances sociales ou privées et d'avances sur pensions alimentaires.
 
-###### Art. 37 Biens immobiliers[^24]
+###### Art. 37 Biens immobiliers[^25]
 
 <sup>1</sup> Exceptionnellement, le RI peut être accordé à une personne propriétaire d'un bien immobilier, si ce bien lui sert de demeure permanente. L'immeuble peut alors être grevé d'un gage au profit de l'Etat.
 
@@ -316,7 +316,7 @@ décrète
 
 <sup>3</sup> L'inscription, de même que la radiation ont lieu sur réquisition du SPAS.
 
-###### Art. 38 Obligation de renseigner[^25]
+###### Art. 38 Obligation de renseigner[^26]
 
 <sup>1</sup> La personne qui sollicite une prestation financière ou qui en bénéficie déjà fournit des renseignements complets sur sa situation personnelle et financière.
 
@@ -332,7 +332,7 @@ décrète
 
 <sup>7</sup> A la personne sollicitant une aide ou ayant obtenu des prestations RI est assimilé son conjoint ou partenaire enregistré.
 
-###### Art. 39 Enquête[^26]
+###### Art. 39 Enquête[^27]
 
 <sup>1</sup> Une enquête peut être ordonnée lorsque l'autorité d'application s'estime insuffisamment renseignée sur la situation financière ou personnelle d'un bénéficiaire.
 
@@ -342,13 +342,13 @@ décrète
 
 <sup>4</sup> L'ensemble des pièces constituées et le rapport de l'enquêteur sont adressés à l'autorité d'application et au département.
 
-###### Art. 40 Obligation de collaboration[^27]
+###### Art. 40 Obligation de collaboration[^28]
 
 <sup>1</sup> La personne au bénéfice d'une aide doit collaborer avec l'autorité d'application.
 
 <sup>2</sup> Elle doit tout mettre en oeuvre afin de retrouver son autonomie.
 
-###### Art. 41 Obligation de rembourser[^28]
+###### Art. 41 Obligation de rembourser[^29]
 
 <sup>1</sup> La personne qui, dès la majorité, a obtenu des prestations du RI, y compris les frais particuliers ou aides exceptionnelles, est tenue au remboursement :
 
@@ -365,25 +365,25 @@ décrète
 
 <sup>1</sup> L'autorité compétente réclame, par voie de décision, le remboursement des prestations.
 
-<sup>2</sup> La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^29] .
+<sup>2</sup> La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^30] .
 
-###### Art. 44 Prescription[^30]
+###### Art. 44 Prescription[^31]
 
 <sup>1</sup> L'obligation de remboursement se prescrit par dix ans à compter du jour où la dernière prestation a été versée. A l'égard des héritiers de la personne aidée, l'obligation de remboursement se prescrit par une année dès la dévolution de la succession.
 
 <sup>2</sup> Lorsqu'un bénéficiaire a induit en erreur l'autorité compétente sur sa situation financière, le délai de prescription court dès que l'erreur a été découverte. Toutefois la prescription est acquise dans tous les cas après vingt ans à compter du jour où la dernière prestation a été versée.
 
-###### Art. 45 Sanctions[^31]
+###### Art. 45 Sanctions[^32]
 
 <sup>1</sup> La violation par le bénéficiaire des obligations liées à l'octroi des prestations financières, intentionnelle ou par négligence, peut donner lieu à une réduction, voire à la suppression de l'aide.
 
 <sup>2</sup> Un manque de collaboration du bénéficiaire, l'insuffisance de ses efforts pour retrouver une autonomie ou pour limiter sa prise en charge peuvent donner lieu à une réduction des prestations financières.
 
-###### Art. 45a Effet suspensif[^32]
+###### Art. 45a Effet suspensif[^33]
 
 <sup>1</sup> Les sanctions administratives au sens de l'article 45 sont directement exécutoires. Les recours n'ont pas d'effet suspensif.
 
-###### Art. 46 Subrogation[^33]
+###### Art. 46 Subrogation[^34]
 
 <sup>1</sup> Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur pensions alimentaires en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées rétroactivement, le bénéficiaire est tenu de restituer les montants reçus au titre de prestations du RI (y compris les frais particuliers ou circonstanciels).
 
@@ -393,7 +393,7 @@ décrète
 
 ### Section II Mesures d'insertion sociale
 
-###### Art. 47 Définition[^34]
+###### Art. 47 Définition[^35]
 
 <sup>1</sup> Les mesures d'insertion sociale comprennent :
 
@@ -425,7 +425,7 @@ décrète
 
 <sup>4</sup> Le bénéficiaire doit participer activement à la définition du projet et à sa concrétisation.
 
-###### Art. 50a Collaboration[^35]
+###### Art. 50a Collaboration[^36]
 
 <sup>1</sup> En matière d'insertion, les autorités d'application collaborent avec les Offices AI et sont libérées de l'obligation de garder le secret dans la mesure où les renseignements et documents transmis servent à déterminer la mesure d'insertion la mieux adaptée à la situation du bénéficiaire.
 
@@ -447,7 +447,7 @@ décrète
 
 <sup>1</sup> Peuvent bénéficier de mesures d'insertion sociale les personnes domiciliées dans le canton, titulaires d'un titre de séjour valable, et percevant des prestations financières au sens des articles 31 et suivants de la loi.
 
-<sup>2</sup> Le règlement[^20] peut prévoir l'octroi de mesures d'insertion sociale à des personnes qui ne bénéficient pas de la prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
+<sup>2</sup> Le règlement[^21] peut prévoir l'octroi de mesures d'insertion sociale à des personnes qui ne bénéficient pas de la prestation financière du RI, lorsque l'intérêt de ces personnes et leur insertion rapide l'exigent.
 
 ###### Art. 55 Contrat
 
@@ -463,37 +463,37 @@ décrète
 
 ## Chapitre IV Asile
 
-###### Art. 57 …[^36]
+###### Art. 57 …[^37]
 
-###### Art. 58 …[^37]
+###### Art. 58 …[^38]
 
-###### Art. 59 …[^38]
+###### Art. 59 …[^39]
 
-###### Art. 60 …[^39]
+###### Art. 60 …[^40]
 
-###### Art. 61 …[^40]
+###### Art. 61 …[^41]
 
-###### Art. 62 …[^41]
+###### Art. 62 …[^42]
 
 # Titre IV Institutions et établissements
 
-###### Art. 63 …[^42]
+###### Art. 63 …[^43]
 
-###### Art. 64 …[^43]
+###### Art. 64 …[^44]
 
-###### Art. 65 …[^44]
+###### Art. 65 …[^45]
 
-###### Art. 66 …[^45]
+###### Art. 66 …[^46]
 
-###### Art. 67 …[^46]
+###### Art. 67 …[^47]
 
-###### Art. 68 Frais de séjour[^47]
+###### Art. 68 Frais de séjour[^48]
 
-<sup>1</sup> Pour les frais de séjour des personnes hébergées dans des établissements médico-sociaux non reconnus d'intérêt public au sens de la loi sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins[^48] , le règlement[^20] fixe les règles relatives aux montants que ces établissements peuvent facturer aux résidents ayant droit à une aide financière au sens de la présente loi. A cet effet, ces établissements sont tenus de fournir toutes les informations utiles, en particulier les renseignements d'ordre financier et statistique, et collaborent à l'application de la présente disposition.
+<sup>1</sup> Pour les frais de séjour des personnes hébergées dans des établissements médico-sociaux non reconnus d'intérêt public au sens de la loi sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins[^49] , le règlement[^21] fixe les règles relatives aux montants que ces établissements peuvent facturer aux résidents ayant droit à une aide financière au sens de la présente loi. A cet effet, ces établissements sont tenus de fournir toutes les informations utiles, en particulier les renseignements d'ordre financier et statistique, et collaborent à l'application de la présente disposition.
 
 <sup>2</sup> …
 
-###### Art. 69 …[^49]
+###### Art. 69 …[^50]
 
 # Titre V Révision
 
@@ -509,12 +509,13 @@ décrète
 
 <sup>1</sup> La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente loi, s'effectue selon les principes établis dans la LOF[^4] .
 
-###### Art. 72 Charges non admises[^50]
+###### Art. 72 Charges non admises[^51]
 
 <sup>1</sup> Ne font pas l'objet de cette répartition :
 
 - a. les charges résultant de prestations allouées contrairement aux normes légales et réglementaires et aux directives cantonales ;
-- b. le préjudice financier pouvant résulter du non respect des normes légales et réglementaires et de directives cantonales.
+- b. le préjudice financier pouvant résulter du non respect des normes légales et réglementaires et de directives cantonales ;
+- c. les charges de l'aide d'urgence accordée en vertu de la loi sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA), à l'exception des frais d'hospitalisation.
 
 <sup>2</sup> Les montants issus des lettres a et b seront déterminés par le département, cas échéant à l'issue d'une procédure judiciaire et en principe mis à la charge des autorités d'application concernées, sous réserve du remboursement des prestations indues par le bénéficiaire.
 
@@ -526,11 +527,11 @@ décrète
 
 # Titre VII Recours
 
-###### Art. 74 Recours[^51]
+###### Art. 74 Recours[^52]
 
 <sup>1</sup> …
 
-<sup>2</sup> Les décisions prises en matière de RI par les CSR, les CSI, les centres sociaux communaux, le CSC, le CSIR et les organes délégataires peuvent faire l'objet d'un recours au SPAS. La loi sur la procédure administrative[^52] est applicable.
+<sup>2</sup> Les décisions prises en matière de RI par les CSR, les CSI, les centres sociaux communaux, le CSC, le CSIR et les organes délégataires peuvent faire l'objet d'un recours au SPAS. La loi sur la procédure administrative[^53] est applicable.
 
 # Titre VIII Dispositions pénales
 
@@ -540,7 +541,7 @@ décrète
 
 <sup>2</sup> Tout autre contravention à la présente loi, ses dispositions d'exécution ou à des décisions fondées sur celles-ci, est passible d'une amende de dix mille francs au plus.
 
-<sup>3</sup> Ces infractions sont réprimées conformément à la loi sur les contraventions[^53] .
+<sup>3</sup> Ces infractions sont réprimées conformément à la loi sur les contraventions[^54] .
 
 # Titre IX Dispositions transitoires et finales
 
@@ -583,55 +584,55 @@ décrète
 [^3]: Historique: Modif. 2 du 07.03.2006 (Modification Art. 2; entrée en vigueur au 01.09.2006)
 [^4]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 [^5]: Historique: Modif. 2 du 07.03.2006 (Modification Al. 1; entrée en vigueur au 01.09.2006; Modification Al. 2; entrée en vigueur au 01.11.2006) / Modif. 6 du 06.10.2009 (Modification Al. 2; entrée en vigueur au 01.07.2010)
-[^6]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 4a; entrée en vigueur au 01.11.2006)
-[^7]: Historique: Modif. 14 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.01.2022)
-[^8]: Historique: Modif. 11 du 29.05.2012 (Modification Al. 1 k,m; entrée en vigueur au 01.01.2013) / Modif. 12 du 07.06.2016 (Modification Al. 1 h; entrée en vigueur au 01.01.2017; Introduction Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 15 du 20.12.2022 (Modification Al. 1, j; entrée en vigueur au 01.01.2023)
-[^9]: Règlement du 18.11.1977 d'application de la loi du 25 mai 1977 sur la prévoyance et l'aide sociales (RSV 850.051.1)
-[^10]: Historique: Modif. 1 du 24.01.2006 (Modification Al. 2; entrée en vigueur au 01.05.2006) / Modif. 11 du 29.05.2012 (Modification Al. 1 b; entrée en vigueur au 01.01.2013) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^11]: Historique: Modif. 16 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.03.2024; Introduction Art. 44, Al. 3; entrée en vigueur au 01.03.2024)
-[^12]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Abrogation Art. 15; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^13]: Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( BLV 850.11)
-[^14]: Historique: Modif. 6 du 06.10.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010) / Modif. 10 du 13.12.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012)
-[^15]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^16]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^17]: Historique: Modif. 4 du 01.07.2008 (Modification Al. 1f; entrée en vigueur au 01.11.2008) / Modif. 11 du 29.05.2012 (Modification Al. 1 k; entrée en vigueur au 01.01.2013)
-[^18]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^19]: Historique: Modif. 3 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 6 du 06.10.2009 (Introduction Al. 1bis; entrée en vigueur au 01.01.2010) / Modif. 9 du 23.11.2010 (Abrogation Al. 1bis; entrée en vigueur au 01.10.2011; Introduction Al. 2bis-2ter; entrée en vigueur au 01.10.2011; Introduction Art. 43a; entrée en vigueur au 01.10.2011) / Modif. 10 du 13.12.2011 (Modification Al. 1,2,2bis,3; entrée en vigueur au 01.01.2012) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Modification Al. 2ter, 3; entrée en vigueur au 01.01.2017; Introduction Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^20]: Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051.1)
-[^21]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^22]: Historique: Modif. 10 du 13.12.2011 (Modification Art. 33; entrée en vigueur au 01.01.2012)
-[^23]: Historique: Modif. 6 du 06.10.2009 (Introduction Art. 34a; entrée en vigueur au 01.01.2010)
-[^24]: Historique: Modif. 3 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
-[^25]: Historique: Modif. 6 du 06.10.2009 (Modification Al. 1-2; entrée en vigueur au 01.01.2010; Introduction Al. 3-7; entrée en vigueur au 01.01.2010) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 13 du 17.12.2019 (Modification Al. 5-6; entrée en vigueur au 01.03.2020; Introduction Al. 8; entrée en vigueur au 01.03.2020; Introduction Art. 39c; entrée en vigueur au 01.03.2020; Introduction Art. 39d; entrée en vigueur au 01.03.2020; Introduction Art. 39e; entrée en vigueur au 01.03.2020) / Modif. 14 du 14.12.2021 (Modification Al. 5; entrée en vigueur au 01.01.2022)
-[^26]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 13 du 17.12.2019 (Introduction Art. 38, Al. 8; entrée en vigueur au 01.03.2020; Abrogation tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-5; entrée en vigueur au 01.03.2020; Introduction Art. 39c; entrée en vigueur au 01.03.2020; Introduction Art. 39d; entrée en vigueur au 01.03.2020; Introduction Art. 39e; entrée en vigueur au 01.03.2020)
-[^27]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^28]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^29]: Aucune prescription particulière n'a été arrêtée à ce jour
-[^30]: Historique: Modif. 10 du 13.12.2011 (Abrogation Al. 2; entrée en vigueur au 01.01.2012) / Modif. 16 du 12.12.2023 (Introduction Al. 3; entrée en vigueur au 01.03.2024)
-[^31]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^32]: Historique: Modif. 7 du 09.12.2009 (Introduction Art. 45a; entrée en vigueur au 01.01.2010) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^33]: Historique: Modif. 9 du 23.11.2010 (Introduction Art. 31, Al. 2bis-2ter; entrée en vigueur au 01.10.2011; Introduction Art. 43a; entrée en vigueur au 01.10.2011; Modification Al. 1; entrée en vigueur au 01.10.2011) / Modif. 10 du 13.12.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012)
-[^34]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
-[^35]: Historique: Modif. 6 du 06.10.2009 (Introduction Art. 50a; entrée en vigueur au 01.01.2010)
-[^36]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 57; entrée en vigueur au 01.09.2006)
-[^37]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 58; entrée en vigueur au 01.09.2006)
-[^38]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 59; entrée en vigueur au 01.09.2006)
-[^39]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 60; entrée en vigueur au 01.09.2006)
-[^40]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 61; entrée en vigueur au 01.09.2006)
-[^41]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 62; entrée en vigueur au 01.09.2006)
-[^42]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 63; entrée en vigueur au 01.05.2006)
-[^43]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 64; entrée en vigueur au 01.05.2006)
-[^44]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 65; entrée en vigueur au 01.05.2006)
-[^45]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 66; entrée en vigueur au 01.05.2006)
-[^46]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 67; entrée en vigueur au 01.05.2006)
-[^47]: Historique: Modif. 1 du 24.01.2006 (Modification Al. 1; entrée en vigueur au 01.05.2006; Abrogation Al. 2; entrée en vigueur au 01.05.2006)
-[^48]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
-[^49]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 69; entrée en vigueur au 01.05.2006)
-[^50]: Historique: Modif. 8 du 15.06.2010 (Introduction Al. 1 c; entrée en vigueur au 01.01.2011)
-[^51]: Historique: Modif. 5 du 28.10.2008 (Abrogation Al. 1; entrée en vigueur au 01.01.2009; Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^52]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^53]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^54]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
+[^6]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
+[^7]: Historique: Modif. 2 du 07.03.2006 (Introduction Art. 4a; entrée en vigueur au 01.11.2006)
+[^8]: Historique: Modif. 14 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.01.2022)
+[^9]: Historique: Modif. 11 du 29.05.2012 (Modification Al. 1 k,m; entrée en vigueur au 01.01.2013) / Modif. 12 du 07.06.2016 (Modification Al. 1 h; entrée en vigueur au 01.01.2017; Introduction Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 15 du 20.12.2022 (Modification Al. 1, j; entrée en vigueur au 01.01.2023)
+[^10]: Règlement du 18.11.1977 d'application de la loi du 25 mai 1977 sur la prévoyance et l'aide sociales (RSV 850.051.1)
+[^11]: Historique: Modif. 1 du 24.01.2006 (Modification Al. 2; entrée en vigueur au 01.05.2006) / Modif. 11 du 29.05.2012 (Modification Al. 1 b; entrée en vigueur au 01.01.2013) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^12]: Historique: Modif. 16 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.03.2024; Introduction Art. 44, Al. 3; entrée en vigueur au 01.03.2024)
+[^13]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Abrogation Art. 15; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^14]: Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( BLV 850.11)
+[^15]: Historique: Modif. 6 du 06.10.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010) / Modif. 10 du 13.12.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012)
+[^16]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^17]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^18]: Historique: Modif. 4 du 01.07.2008 (Modification Al. 1f; entrée en vigueur au 01.11.2008) / Modif. 11 du 29.05.2012 (Modification Al. 1 k; entrée en vigueur au 01.01.2013)
+[^19]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^20]: Historique: Modif. 3 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 6 du 06.10.2009 (Introduction Al. 1bis; entrée en vigueur au 01.01.2010) / Modif. 9 du 23.11.2010 (Abrogation Al. 1bis; entrée en vigueur au 01.10.2011; Introduction Al. 2bis-2ter; entrée en vigueur au 01.10.2011; Introduction Art. 43a; entrée en vigueur au 01.10.2011) / Modif. 10 du 13.12.2011 (Modification Al. 1,2,2bis,3; entrée en vigueur au 01.01.2012) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Modification Al. 2ter, 3; entrée en vigueur au 01.01.2017; Introduction Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^21]: Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051.1)
+[^22]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^23]: Historique: Modif. 10 du 13.12.2011 (Modification Art. 33; entrée en vigueur au 01.01.2012)
+[^24]: Historique: Modif. 6 du 06.10.2009 (Introduction Art. 34a; entrée en vigueur au 01.01.2010)
+[^25]: Historique: Modif. 3 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
+[^26]: Historique: Modif. 6 du 06.10.2009 (Modification Al. 1-2; entrée en vigueur au 01.01.2010; Introduction Al. 3-7; entrée en vigueur au 01.01.2010) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 13 du 17.12.2019 (Modification Al. 5-6; entrée en vigueur au 01.03.2020; Introduction Al. 8; entrée en vigueur au 01.03.2020; Introduction Art. 39c; entrée en vigueur au 01.03.2020; Introduction Art. 39d; entrée en vigueur au 01.03.2020; Introduction Art. 39e; entrée en vigueur au 01.03.2020) / Modif. 14 du 14.12.2021 (Modification Al. 5; entrée en vigueur au 01.01.2022)
+[^27]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017) / Modif. 13 du 17.12.2019 (Introduction Art. 38, Al. 8; entrée en vigueur au 01.03.2020; Abrogation tArt; entrée en vigueur au 01.03.2020; Abrogation Al. 1-5; entrée en vigueur au 01.03.2020; Introduction Art. 39c; entrée en vigueur au 01.03.2020; Introduction Art. 39d; entrée en vigueur au 01.03.2020; Introduction Art. 39e; entrée en vigueur au 01.03.2020)
+[^28]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^29]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^30]: Aucune prescription particulière n'a été arrêtée à ce jour
+[^31]: Historique: Modif. 10 du 13.12.2011 (Abrogation Al. 2; entrée en vigueur au 01.01.2012) / Modif. 16 du 12.12.2023 (Introduction Al. 3; entrée en vigueur au 01.03.2024)
+[^32]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^33]: Historique: Modif. 7 du 09.12.2009 (Introduction Art. 45a; entrée en vigueur au 01.01.2010) / Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Art. 47, Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^34]: Historique: Modif. 9 du 23.11.2010 (Introduction Art. 31, Al. 2bis-2ter; entrée en vigueur au 01.10.2011; Introduction Art. 43a; entrée en vigueur au 01.10.2011; Modification Al. 1; entrée en vigueur au 01.10.2011) / Modif. 10 du 13.12.2011 (Modification Al. 1,2; entrée en vigueur au 01.01.2012)
+[^35]: Historique: Modif. 12 du 07.06.2016 (Introduction Art. 7, Al. 1 p,q,r; entrée en vigueur au 01.01.2017; Introduction Art. 8, Al. 1 d; entrée en vigueur au 01.01.2017; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2017; Introduction Art. 31a; entrée en vigueur au 01.01.2017; Introduction Art. 38, Al. 6 bis; entrée en vigueur au 01.01.2017; Introduction Art. 39, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 39a; entrée en vigueur au 01.01.2017; Introduction Art. 39b; entrée en vigueur au 01.01.2017; Introduction Art. 40, Al. 3; entrée en vigueur au 01.01.2017; Introduction Art. 41, Al. 1 e; entrée en vigueur au 01.01.2017; Introduction Art. 45, Al. 3,4; entrée en vigueur au 01.01.2017; Introduction Art. 46a; entrée en vigueur au 01.01.2017; Introduction Art. 46b; entrée en vigueur au 01.01.2017; Introduction Al. 1 d,e; entrée en vigueur au 01.01.2017; Introduction Art. 53a; entrée en vigueur au 01.01.2017; Introduction Art. 53b; entrée en vigueur au 01.01.2017)
+[^36]: Historique: Modif. 6 du 06.10.2009 (Introduction Art. 50a; entrée en vigueur au 01.01.2010)
+[^37]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 57; entrée en vigueur au 01.09.2006)
+[^38]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 58; entrée en vigueur au 01.09.2006)
+[^39]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 59; entrée en vigueur au 01.09.2006)
+[^40]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 60; entrée en vigueur au 01.09.2006)
+[^41]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 61; entrée en vigueur au 01.09.2006)
+[^42]: Historique: Modif. 2 du 07.03.2006 (Abrogation Art. 62; entrée en vigueur au 01.09.2006)
+[^43]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 63; entrée en vigueur au 01.05.2006)
+[^44]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 64; entrée en vigueur au 01.05.2006)
+[^45]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 65; entrée en vigueur au 01.05.2006)
+[^46]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 66; entrée en vigueur au 01.05.2006)
+[^47]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 67; entrée en vigueur au 01.05.2006)
+[^48]: Historique: Modif. 1 du 24.01.2006 (Modification Al. 1; entrée en vigueur au 01.05.2006; Abrogation Al. 2; entrée en vigueur au 01.05.2006)
+[^49]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^50]: Historique: Modif. 1 du 24.01.2006 (Abrogation Art. 69; entrée en vigueur au 01.05.2006)
+[^51]: Historique: Modif. 8 du 15.06.2010 (Introduction Al. 1 c; entrée en vigueur au 01.01.2011)
+[^52]: Historique: Modif. 5 du 28.10.2008 (Abrogation Al. 1; entrée en vigueur au 01.01.2009; Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^53]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^54]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 [^55]: Code civil suisse du 10 décembre 1907, RS 210
 [^56]: Voir l'organigramme de l'Etat de Vaud
 [^57]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
