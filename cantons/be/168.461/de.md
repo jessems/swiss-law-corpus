@@ -1,129 +1,98 @@
 ---
 jurisdiction: "BE"
 number: "168.461"
-title: "Verordnung über die Gebühren der Anwaltskammer"
+title: "Verordnung über die Gebühren der Anwaltsaufsichtsbehörde"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123193/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/253418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22176"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-168.461
-25. Oktober 2006
+Verordnung über die Gebühren der Anwaltsaufsichtsbehörde \* (GebV AB)
 
-Verordnung
-über die Gebühren der Anwaltskammer (GebV AK)
+vom 25.10.2006 (Stand 01.01.2011)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 20 Absatz 1 des Kantonalen Anwaltsgesetzes vom 28. März 2006 (KAG) [BSG 168.11],
+
+gestützt auf Artikel 20 Absatz 1 des Kantonalen Anwaltsgesetzes vom 28. März 2006 (KAG)[^1],
+
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
 
-Art. 1
-Pauschalgebühren
-1 Die Anwaltskammer erhebt für ihre Tätigkeit Pauschalgebühren.
-2 Die Pauschalgebühren umfassen den normalerweise anfallenden Verwaltungsaufwand wie Personal-,
+###### Art. 1 Pauschalgebühren
 
-Raum-, Material- und Gerätekosten sowie Post- und Telefongebühren.
-3 Für besondere Untersuchungen, Gutachten und dergleichen können zusätzliche Gebühren erhoben
+<sup>1</sup> Die Anwaltsaufsichtsbehörde erhebt für ihre Tätigkeit Pauschalgebühren. \*
 
-werden.
-Art. 2
-Taxpunktsystem
-1 Die Gebühren werden nach Taxpunkten festgesetzt.
-2 Der Wert des Taxpunktes richtet sich nach Artikel 4 Absatz 2 der Verordnung vom 22. Februar 1995
+<sup>2</sup> Die Pauschalgebühren umfassen den normalerweise anfallenden Verwaltungsaufwand wie Personal-, Raum-, Material- und Gerätekosten sowie Post- und Telefongebühren.
 
-über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV) [BSG 154.21].
-3 Der Betrag der Gebühr in Franken berechnet sich durch Multiplikation der Anzahl Taxpunkte mit dem
+<sup>3</sup> Für besondere Untersuchungen, Gutachten und dergleichen können zusätzliche Gebühren erhoben werden.
 
-Wert des Taxpunktes.
-Art. 3
-Tarif
-Die Pauschalgebühr für die einzelnen Verrichtungen bemisst sich wie folgt:
-Taxpunkte
-a
+###### Art. 2 Taxpunktsystem
 
-Eintragung im Anwaltsregister
-100 bis 500
-und in der EU/EFTA-Anwaltsliste
+<sup>1</sup> Die Gebühren werden nach Taxpunkten festgesetzt.
 
-b
+<sup>2</sup> Der Wert des Taxpunktes richtet sich nach Artikel 4 Absatz 2 der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)[^2].
 
-Löschung im Anwaltsregister und
-in der EU/EFTA-Anwaltsliste
-1. im Normalfall
+<sup>3</sup> Der Betrag der Gebühr in Franken berechnet sich durch Multiplikation der Anzahl Taxpunkte mit dem Wert des Taxpunktes.
 
-1000 bis 5000
+###### Art. 3 Tarif
 
-2. bei Löschung auf eigenes
-Gesuch
+<sup>1</sup> Die Pauschalgebühr für die einzelnen Verrichtungen bemisst sich wie folgt:
 
-100 bis 200
+- a Eintragung im Anwaltsregister und in der EU/EFTA-Anwaltsliste: 100 bis 500 Taxpunkte
+- b Löschung im Anwaltsregister und in der EU/EFTA-Anwaltsliste
+  - 1. im Normalfall: 1000 bis 5000 Taxpunkte
+  - 2. bei Löschung auf eigenes Gesuch: 100 bis 200 Taxpunkte
+  - 3. bei Löschung infolge Todes: gebührenfrei
+- c in den Fällen von Artikel 35 Absatz 1 KAG sowie bei Aufhebung eines Disziplinarverfahrens: 500 bis 5 000 Taxpunkte
+- d beim Absehen von der Eröffnung eines Disziplinarverfahrens: 200 bis 1000 Taxpunkte
+- e Verfahren betreffend Befreiung vom Berufsgeheimnis: 500 bis 2500 Taxpunkte
+- f Verfahren betreffend Entzug des Parteivertretungsrechts der Praktikantinnen und Praktikanten (Art. 8 Abs. 5 KAG): 200 bis 1000 Taxpunkte
+- g Ausstellen von Registerauszügen und Bestätigungen (inkl. fremdsprachige): 50 bis 200 Taxpunkte
 
-3. bei Löschung infolge Todes
+###### Art. 4 Besondere Fälle
 
-gebührenfrei
+<sup>1</sup> Für besonders aufwändige Geschäfte kann eine Pauschalgebühr bis zum doppelten Betrag des Höchstansatzes erhoben werden.
 
-c
+<sup>2</sup> Wird ein Verfahren gegenstandslos oder durch Rückzug erledigt, so kann ganz oder teilweise auf eine Pauschalgebühr verzichtet werden.
 
-in den Fällen von Artikel 35
-Absatz 1 KAG sowie bei
-Aufhebung eines
-Disziplinarverfahrens
+###### Art. 5 Subsidiäres Recht
 
-500 bis 5 000
+<sup>1</sup> Soweit diese Verordnung keine Vorschrift enthält, gilt die Gebührenverordnung.
 
-d
+###### Art. 6 Übergangsbestimmung
 
-beim Absehen von der Eröffnung 200 bis 1000
-eines Disziplinarverfahrens
+<sup>1</sup> Für Verfahren, die bei Inkrafttreten dieser Verordnung bei der Anwaltsaufsichtsbehörde hängig sind, gilt die Gebührenregelung des bisherigen Rechts. \*
 
-e
+###### Art. 7 Aufhebung eines Erlasses
 
-Verfahren betreffend Befreiung
-vom Berufsgeheimnis
+<sup>1</sup> Die Verordnung vom 8. Mai 1996 über die Gebühren der Anwaltskammer (BSG 168.461) wird aufgehoben.
 
-500 bis 2500
+###### Art. 8 Inkrafttreten
 
-f
+<sup>1</sup> Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
 
-Verfahren betreffend Entzug des 200 bis 1000
-Parteivertretungsrechts der
-Praktikantinnen und Praktikanten
-(Art. 8 Abs. 5 KAG)
+Bern, 25. Oktober 2006 Im Namen des Regierungsrates Der Präsident: Luginbühl Der Staatsschreiber: Nuspliger
 
-g
+Änderungstabelle - nach Beschluss
 
-Ausstellen von Registerauszügen 50 bis 200
-und Bestätigungen (inkl.
-fremdsprachige)
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 25.10.2006 | 01.01.2007 | Erlass | Erstfassung | 06-120 |
+| 20.10.2010 | 01.01.2011 | Erlasstitel | geändert | 10-81 |
+| 20.10.2010 | 01.01.2011 | Art. 1 Abs. 1 | geändert | 10-81 |
+| 20.10.2010 | 01.01.2011 | Art. 6 Abs. 1 | geändert | 10-81 |
 
-Art. 4
-Besondere Fälle
-1 Für besonders aufwändige Geschäfte kann eine Pauschalgebühr bis zum doppelten Betrag des
+Änderungstabelle - nach Artikel
 
-Höchstansatzes erhoben werden.
-2 Wird ein Verfahren gegenstandslos oder durch Rückzug erledigt, so kann ganz oder teilweise auf eine
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2006 | 01.01.2007 | Erstfassung | 06-120 |
+| Erlasstitel | 20.10.2010 | 01.01.2011 | geändert | 10-81 |
+| Art. 1 Abs. 1 | 20.10.2010 | 01.01.2011 | geändert | 10-81 |
+| Art. 6 Abs. 1 | 20.10.2010 | 01.01.2011 | geändert | 10-81 |
 
-Pauschalgebühr verzichtet werden.
-Art. 5
-Subsidiäres Recht
-Soweit diese Verordnung keine Vorschrift enthält, gilt die Gebührenverordnung.
-Art. 6
-Übergangsbestimmung
-Für Verfahren, die bei Inkrafttreten dieser Verordnung bei der Anwaltskammer hängig sind, gilt die
-Gebührenregelung des bisherigen Rechts.
-Art. 7
-Aufhebung eines Erlasses
-Die Verordnung vom 8. Mai 1996 über die Gebühren der Anwaltskammer (BSG 168.461) wird
-aufgehoben.
-Art. 8
-Inkrafttreten
-Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
-Bern, 25. Oktober 2006
-Im Namen des Regierungsrates
-Der Präsident: Luginbühl
-Der Staatsschreiber: Nuspliger
-Anhang
-25.10.2006 V
-BAG 06–120, in Kraft am 1. 1. 2007
+[^1]: BSG 168.11
+[^2]: BSG 154.21
