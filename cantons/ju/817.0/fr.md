@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "817.0"
 title: "Loi portant introduction de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/49026/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/49028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9253"
 format: "pdf"
 ---
@@ -35,26 +35,27 @@ Art. 2 1 Les termes de la présente loi désignant des personnes s'appliquent
 indistinctement aux femmes et aux hommes.
 2
 
-Dans les dispositions qui suivent, le terme de "denrées alimentaires"
-englobe à la fois les denrées alimentaires et les objets usuels.
+Dans les dispositions qui suivent, le termes "denrées alimentaires"
+englobent à la fois les denrées alimentaires, l'eau potable et les objets
+usuels.9)
 SECTION 2 : Organisation du contrôle des denrées alimentaires
 Autorités de
 contrôle
 a) Chimiste
-cantonal et
-inspecteurs
+cantonal,
+inspecteurs et
+contrôleurs9)
 
 Art. 3 1 Sous réserve des dispositions qui suivent, le chimiste cantonal
 exerce et coordonne le contrôle des denrées alimentaires sur le territoire du
 Canton.
 2
 
-Les inspecteurs des denrées alimentaires lui sont subordonnés et le
-secondent dans sa tâche.
+Les inspecteurs et les contrôleurs des denrées alimentaires lui sont
+subordonnés et le secondent dans sa tâche.9)
 3
 
-Le chimiste cantonal et les inspecteurs des denrées alimentaires sont
-rattachés au Département de la Santé.
+…10)
 
 1
 
@@ -69,8 +70,8 @@ l'abattage, de même que la manipulation de la viande dans les locaux
 d'abattage et les locaux de découpage qui leur sont attenants.
 2
 
-Le vétérinaire cantonal surveille et coordonne l'activité des inspecteurs et
-des contrôleurs des viandes.
+Le vétérinaire cantonal surveille et coordonne l'activité des vétérinaires
+officiels et des auxiliaires officiels.9)
 3
 
 Il est également responsable du contrôle de la viande et des préparations de
@@ -91,17 +92,17 @@ alimentaires
 Ils coordonnent la prise d'échantillons.
 
 Art. 6 1 Le laboratoire des denrées alimentaires effectue les analyses et
-autres examens selon les indications du chimiste cantonal et des inspecteurs
-des denrées alimentaires; il peut effectuer des analyses à la demande de
-tiers.
+autres examens selon les indications du chimiste cantonal, des inspecteurs et
+des contrôleurs des denrées alimentaires; il peut effectuer des analyses à la
+demande de tiers.9)
 2
 
 Le laboratoire des denrées alimentaires est placé sous la responsabilité du
 chimiste cantonal; l'alinéa 4 demeure réservé.
 3
 
-Le Gouvernement détermine, par voie d'ordonnance, l'organisation du
-laboratoire des denrées alimentaires.
+…10)
+
 4
 
 Le Gouvernement peut conclure des conventions avec d'autres cantons
@@ -112,15 +113,15 @@ du Parlement demeure réservé.
 
 Le chimiste cantonal peut confier des analyses et examens spécifiques à un
 laboratoire externe agréé.
+
 e) Contrôle des
 viandes,
 abattoirs
 
 Art. 7 1 Le Gouvernement nomme un vétérinaire dirigeant responsable de
 l'organisation du contrôle des viandes et de l'inspection des abattoirs. Il
-nomme également des vétérinaires inspecteurs des viandes et des
-contrôleurs des viandes pour chaque commune dotée d'un abattoir public ou
-privé.
+nomme également des vétérinaires officiels et des auxiliaires officiels pour
+chaque commune dotée d'un abattoir public ou privé.9)
 
 2
 
@@ -139,33 +140,13 @@ l'Economie.
 
 Sous réserve du droit fédéral, le Département de l'Economie arrête les
 conditions d'exploitation liées à l'autorisation.
-f) Service
-d'inspection et
-de consultation
-en matière
-d'économie
-laitière (SICL)
-
-Art. 8 1 Le contrôle qualitatif de la production et de la transformation du lait
-et des produits laitiers incombe au Service d'inspection et de consultation en
-matière d'économie laitière (dénommé ci-après : "SICL"), en collaboration
-avec le chimiste cantonal et le vétérinaire cantonal.
-2
-
-Le Gouvernement détermine, par voie d'ordonnance, les activités
-d'inspection, d'analyse et de consultation du SICL; il coordonne les activités
-d'inspection du SICL, du chimiste cantonal et du vétérinaire cantonal.
-3
-
-Le Gouvernement est compétent pour conclure des conventions avec
-d'autres cantons dans le but d'organiser en commun les tâches du SICL sur
-tout ou partie de leurs territoires.
+Art. 810)
 g) Contrôle de
-l'eau de boisson
+l'eau potable9)
 
-Art. 9 1 Le chimiste cantonal surveille le contrôle de l'eau de boisson qui
+Art. 9 1 Le chimiste cantonal surveille le contrôle de l'eau potable qui
 incombe aux distributeurs d'eau, notamment aux communes et aux syndicats
-de communes.
+de communes.9)
 2
 
 h) Contrôle des
@@ -190,26 +171,26 @@ surveillance
 
 Art. 11 1 Le chimiste cantonal est placé sous la surveillance du Département
 de la Santé.
-
-3
-
-817.0
 2
 
 Le vétérinaire cantonal est placé sous la surveillance du Département de
 l’Economie.
 3
 
-Le SICL est placé sous la surveillance d’un organe intercantonal ou, à
-défaut, du Département de l'Economie.
 Entraide
 administrative
+
+…10)
 
 Art. 12 Les autorités administratives cantonales et communales sont tenues
 de fournir tout renseignement utile requis par une autorité chargée du
 contrôle des denrées alimentaires.
-SECTION 3 : Mesures
 
+3
+
+817.0
+
+SECTION 3 : Mesures
 Principe
 
 Art. 13 Sous réserve des dispositions du droit fédéral, l'activité des autorités
@@ -225,48 +206,41 @@ protection de la santé, en particulier le séquestre des marchandises
 contestées lorsque des contrôles révèlent qu'une valeur limite est dépassée.
 2
 
-Le vétérinaire cantonal et le SICL peuvent ordonner les mesures de
-protection de la santé dans leur sphère de contrôle; ils en informent le
-chimiste cantonal. Les contrôleurs des viandes peuvent en faire de même en
-avisant le vétérinaire cantonal des mesures prises.
+Le vétérinaire cantonal peut ordonner les mesures de protection de la santé
+dans sa sphère de contrôle; il en informe le chimiste cantonal. Les
+vétérinaires officiels et les auxiliaires officiels peuvent en faire de même en
+avisant le vétérinaire cantonal des mesures prises.9)
 3
 
 Le chimiste cantonal, les inspecteurs des denrées alimentaires et le
 vétérinaire cantonal sont compétents pour ordonner la fermeture immédiate
 d'une entreprise soumise à contrôle si les conditions qui y règnent présentent
-un danger direct et important pour la santé publique; les compétences du
-SICL et de sa commission de surveillance demeurent réservées.
+un danger direct et important pour la santé publique.9)
+
 4
 
 Les mesures de protection de la santé sont portées à la connaissance du
 médecin cantonal.
 Avertissement
 
-Art. 15 1 Le chimiste cantonal, les inspecteurs des denrées alimentaires et le
-vétérinaire cantonal sont seuls compétents pour infliger un avertissement au
-responsable d'une infraction aux prescriptions du droit des denrées
-alimentaires.
-2
-
-Demeurent réservées les attributions du SICL et de sa commission de
-surveillance.
-
-4
-
-817.0
+Art. 159) Le chimiste cantonal, les inspecteurs et les contrôleurs des denrées
+alimentaires, ainsi que le vétérinaire cantonal sont seuls compétents pour
+infliger un avertissement au responsable d'une infraction aux prescriptions du
+droit des denrées alimentaires.
 
 Constats,
 dénonciations
 
 Art. 16 1 Le chimiste cantonal, le vétérinaire cantonal, les inspecteurs et les
-contrôleurs qui leur sont rattachés ont qualité de fonctionnaire de la police
-judiciaire; ils peuvent procéder, en cette qualité, aux constats officiels. Il en
-va de même des inspecteurs du SICL.
+contrôleurs des denrées alimentaires, les vétérinaires officiels et les
+auxiliaires officiels ont qualité d'agent de la police judiciaire; ils peuvent
+procéder, en cette qualité, aux constats officiels.9)
 2
 
 Le chimiste cantonal et le vétérinaire cantonal peuvent dénoncer au
 Ministère public les infractions aux prescriptions du droit des denrées
 alimentaires.
+
 Mise en garde
 publique
 
@@ -274,6 +248,9 @@ Art. 17 1 Le chimiste cantonal et le vétérinaire cantonal informent le public
 lorsque des denrées alimentaires, des additifs ou des objets usuels
 présentant un danger pour la santé ont été distribués à un nombre
 indéterminé de consommateurs.
+4
+
+817.0
 2
 
 Ils peuvent émettre des recommandations.
@@ -305,17 +282,17 @@ alimentaires, des objets usuels et des viandes au sein du laboratoire
 cantonal et du Service vétérinaire cantonal.
 2
 
-Les contrôleurs des viandes et les contrôleurs des champignons sont
-rétribués par la commune.
+En matière de contrôle des viandes, après déduction des émoluments
+perçus, l'Etat prend à sa charge la rétribution des vétérinaires officiels et des
+auxiliaires officiels.9)
+3
+
 Emoluments
+
+Les contrôleurs des champignons sont rétribués par la commune.11)
 
 Art. 21 1 Sauf disposition contraire du droit fédéral, le contrôle des denrées
 alimentaires est exempt d'émolument.
-
-5
-
-817.0
-
 2
 
 Des émoluments sont toutefois perçus pour :
@@ -329,6 +306,11 @@ d) les autorisations.
 
 Les analyses et inspections relevant du Laboratoire cantonal sont facturées
 au tarif élaboré par l'Association des chimistes cantonaux suisses.
+
+5
+
+817.0
+
 4
 
 Pour le surplus, les émoluments sont fixés par le décret sur les
@@ -370,18 +352,14 @@ Tribunal cantonal.
 
 Le délai de recours contre les décisions relevant du contrôle alimentaire
 (art. 24, 28 à 30 LDAl) est de dix jours.
-
-6
-
-817.0
-
 3
 
 Le délai de recours contre les décisions prises dans le cadre de l'inspection
 des animaux avant et après abattage (art. 26, 28 et 30 LDAl) est de cinq
 jours.
-Effet suspensif
-et mesures
+
+Effet suspensif et
+mesures
 provisionnelles
 
 Art. 25 1 Les autorités de décision ou de recours peuvent retirer l'effet
@@ -390,12 +368,16 @@ suspensif à une opposition ou à un recours.
 
 Si l'effet suspensif est accordé à une opposition ou à un recours, l'autorité
 de décision ou de recours prend les mesures provisionnelles nécessaires.
+6
+
+817.0
 
 SECTION 7 : Dispositions finales
+
 Droit d'exécution
 
-Art. 26 Le Gouvernement édicte les ordonnances d'exécution de la présente
-loi.
+Art. 269) Le Gouvernement édicte les ordonnances d'exécution de la
+présente loi et fixe, au besoin, les émoluments au sens de celle-ci.
 
 Référendum
 
@@ -427,8 +409,18 @@ RSJU 176.21
 7)
 RSJU 321.1
 8)
-er
-1 janvier 2000
+1er janvier 2000
+9)
+Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier
+2011
+10)
+Abrogé par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
+11)
+Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
 2)
 
 7
+
+817.0
+
+8
