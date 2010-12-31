@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.411"
 title: "Studienordnung für die Bachelorstudiengänge Übersetzen und Kommunikation an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/414.253.411-066.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/414.253.411-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -73,7 +73,7 @@ Der Studiengang Kommunikation wird mit der Vertiefung Journalismus/Organisations
 
 ###### § 9 Aufnahmeprüfung
 
-<sup>1</sup> Nicht prüfungsfrei zum Bachelorstudium zugelassene Studienanwärterinnen und Studienanwärter müssen eine studiengangspezifische Aufnahmeprüfung in Deutsch und in zwei Fremdsprachen ablegen.
+<sup>1</sup> Nicht prüfungsfrei zum Bachelorstudium zugelassene Studienanwärterinnen und Studienanwärter müssen eine studiengangspezifische Aufnahmeprüfung in Deutsch, Englisch und in einer weiteren Sprache ablegen.[^3]
 
 <sup>2</sup> Die Einzelheiten werden im Anhang geregelt.
 
@@ -153,19 +153,22 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 Studierende, die ihr Bachelorstudium vor dem Herbstsemester 2009/2010 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 21 Studierende in der Assessmentstufe
+###### § 21[^3] Studierende in der Assessmentstufe
 
-<sup>1</sup> Studierende, die im Studienjahr 2008/2009 die Assessmentstufe einmal nicht bestanden haben, wiederholen die Assessmentstufe nach dieser Studienordnung.
+<sup>1</sup> Vollzeitstudierende, die im Studienjahr 2008/2009 die Assessmentstufe einmal nicht bestanden haben, wiederholen die Assessmentstufe nach der vorliegenden Studienordnung.
 
-<sup>2</sup> Die Studiengangleitung legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
+<sup>2</sup> Teilzeitstudierende, die bei Inkrafttreten dieser Studienordnung die Assessmentstufe noch nicht bestanden haben, werden der vorliegenden Studienordnung unterstellt.
+
+<sup>3</sup> Die Studiengangleitung legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
 
 ###### § 22 Studierende im Hauptstudium
 
 <sup>1</sup> Studierende, die im Herbstsemester 2009/2010 das Hauptstudium beginnen oder bereits einen Teil des Hauptstudiums abgelegt haben, setzen das Studium nach der Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
 
-<sup>2</sup> Studierende, die bis Ende Frühlingssemester 2012 das Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
+<sup>2</sup> Vollzeitstudierende, die bis Ende Frühlingssemester 2012, und Teilzeitstudierende, die bis Ende Frühlingssemester 2015 das Studium nicht abgeschlossen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.[^3]
 
 <sup>3</sup> Die Studiengangleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
 [^1]: OS 64, 413. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 26. August 2010 (OS 65, 699; ABl 2010, 2118). In Kraft seit 1. Januar 2011.
