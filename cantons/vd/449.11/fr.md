@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "449.11"
 title: "LOI sur la presse"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/132039/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/132066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23499"
 format: "pdf"
 ---
 
-Adopté le 14.12.1937, entrée en vigueur le 01.07.1938 - Etat au 01.01.2007 (en vigueur)
+Adopté le 14.12.1937, entrée en vigueur le 01.07.1938 - Etat au 01.01.2011 (en vigueur)
 
 LOI
 sur la presse
@@ -28,59 +28,52 @@ vu le projet de loi présenté par le Conseil d'Etat
 décrète
 
 TITRE I
+Art. 1
 
 DE L'APPLICATION DE LA LOI
 
-Art. 1 3
+3
+
 1
 
 Les dispositions de la présente loi s'appliquent:
-a. aux écrits, périodiques ou non (journaux, revues, livres, brochures, circulaires, feuilles volantes, placards,
-affiches, réclames et textes lumineux, etc.);
+a. aux écrits, périodiques ou non (journaux, revues, livres, brochures, circulaires, feuilles volantes, placards, affiches,
+réclames et textes lumineux, etc.);
 b. aux figures, images et emblèmes, multipliés par l'impression ou par un autre procédé mécanique ou chimique
 (notamment par la gravure, la lithographe, l'héliographie, la photographie, l'offset), et rendus publics;
-c. aux autres procédés techniques de diffusion de la parole et de l'image, dans le cadre du titre VII (articles 64 à
-67).
-
+c. aux autres procédés techniques de diffusion de la parole et de l'image, dans le cadre du titre VII (articles 64 à 67).
 2
-
 Le terme «publication» désigne, dans la présente loi, les moyens de diffusion mentionnés sous lettres a et b ci-dessus.
-
 3
-
 Par «crédit public», on entend, au sens de la présente loi, le crédit de la Confédération, du canton et des communes.
 
 TITRE II
+Art. 2
 
 DES MESURES ADMINISTRATIVES
 
-Art. 2
+7
+
 1
 
 Tout journal ou tout écrit périodique, imprimé ou publié dans le canton, doit porter le nom de son rédacteur ou, s'il y en a
 plusieurs, de son rédacteur en chef; en outre, s'il y a un fermier d'annonces, le nom de ce fermier, de la société fermière ou
 de la personne chargée de la publicité.
 2
-
 Aucun journal ou écrit périodique ne peut être publié dans le canton avant que son titre, les nom et domicile de son
 rédacteur ou rédacteur en chef et les nom et domicile du fermier d'annonces ou de la personne chargée de la publicité aient
 été communiqués à la chancellerie d'Etat.
 3
-
 Le rédacteur doit avoir l'exercice des droits civils. Il ne doit pas être privé de ses droits civiques. (Voir art. 31.).
-
 4
-
 Le rédacteur d'un journal ou écrit périodique publié dans le canton, qui n'y est pas domicilié, est censé élire domicile au
-siège du journal pour toute notification judiciaire, en matière pénale ou administrative, ainsi qu'en matière de droit de
-réponse.
+siège du journal pour toute notification judiciaire en matière administrative ou de droit de réponse.
 Art. 3 1, 5
 1
 
 Tout livre ou toute brochure édité ou imprimé dans le Canton de Vaud doit porter le nom de l'imprimeur et indiquer le lieu
 de son impression.
 2
-
 Tout imprimé ne servant pas exclusivement aux besoins du trafic, à ceux du commerce et de l'industrie, ou à ceux de la
 vie de famille ou de société indiquera le nom de l'éditeur, le nom de l'imprimeur et le lieu d'impression (art. 322, ch. 1, CPS
 A).
@@ -91,11 +84,8 @@ La publicité, faite par l'un des moyens prévus à l'article premier, pour des 
 spécialités pharmaceutiques (y compris les appareils médicaux et les spécialités hygiéniques), et les textes qui la
 constituent, doivent être placés sous la responsabilité d'une personne domiciliée en Suisse.
 2
-
 Le nom de cette personne doit être à la disposition des autorités.
-
 3
-
 Les dispositions de la législation sur la santé publique Atouchant à la publicité sont réservées.
 
 449.11
@@ -112,47 +102,43 @@ Art. 5bis 5
 
 Le Conseil d'Etat édicte les prescriptions nécessaires à l'exécution des articles 2 et 3 de la loi, et peut édicter des
 prescriptions complémentaires destinées à assurer le dépôt légal prévu à l'article 5.
-Art. 6 5
+Art. 6 5, 7
 1
 
 Il est interdit de rendre compte par la voie de la presse, par le son ou l'image, des séances d'autorités vaudoises ou de
-tribunaux vaudois tenues à huis clos, et de publier ou diffuser les pièces d'un procès pénal avant qu'elles n'aient été rendues
-publiques conformément aux dispositions du Code de procédure pénale A.
+tribunaux vaudois tenues à huis clos.
 Art. 7
 1
 
 Il est interdit d'ouvrir ou d'annoncer par la voie de la presse des souscriptions pour payer les amendes et les frais de justice
 résultant d'une condamnation pénale prononcée par un tribunal suisse pour un délit intentionnel.
 2
-
 Lorsqu'un journal ouvre ou annonce une souscription en rapport avec un jugement rendu par un tribunal suisse et non
 visée par l'alinéa précédent, une telle souscription ou son annonce ne doit contenir aucun commentaire.
 Art. 8 1, 3, 5
 1
 
 Celui qui contrevient aux articles 2, 3, 4, 6 et 7 ci-dessus est passible de l'amende jusqu'à 5'000 francs.
-
-2
-
 Si, dans le cas des articles 2, 4, 6 et 7, l'auteur de la contravention ne peut être découvert ni poursuivi dans le canton, le
 rédacteur ou le rédacteur en chef sera seul mis en cause.
 3
-
 Celui qui contrevient à l'article 5 est passible de l'amende jusqu'à 1'000 francs.
-
 4
-
 La poursuite a lieu conformément à la loi sur les contraventions A.
+2
 
 Art. 9 1, 5
+Art. 10
+
+1, 5
+
+Art. 11
+
+2
 
 …
-
-Art. 10 1, 5
-
 …
 
-Art. 11 2
 1
 
 Le Département de justice et police Apeut ordonner le séquestre des publications obscènes dont la circulation et le trafic
@@ -164,9 +150,7 @@ Le Département de justice et police Apeut interdire l'exposition publique, le c
 vente à des mineurs âgés de moins de dix-huit ans, de publications de nature à porter atteinte à la morale ou à provoquer
 des actes délictueux.
 2
-
 La violation de cette interdiction entraîne la sanction prévue à l'article 292 du Code pénal B.
-
 Art. 13 1, 2
 1
 
@@ -174,39 +158,35 @@ Les municipalités ont le droit, soit d'interdire l'apposition, soit de faire pr
 dont le contenu est contraire aux lois, aux règlements ou aux bonnes moeurs ou est de nature à porter une grave atteinte à
 l'ordre public.
 2
-
 Le Département de justice et police Aa le même droit.
-
 3
-
 La décision de la municipalité doit être immédiatement portée à la connaissance du Département de justice et police; elle
 peut faire l'objet d'un recours à ce dernier, dans les dix jours dès sa notification.
 4
-
 L'apposition d'une affiche interdite entraîne la sanction prévue à l'article 292 du Code pénal B.
 
 TITRE III
 
 DU DROIT DE RÉPONSE ET DU DROIT DE RECTIFICATION 4
 
-Art. 14 4
+Art. 14 4, 8
 1
+
+Les conditions d'exercice du droit de réponse sont celles fixées par le Code civil suisse.
+La présente loi règlemente pour le surplus les conditions d'exercice et les modalités d'application du droit de rectification
+cantonal.
 2
-
-Les conditions d'exercice du droit de réponse sont celles fixées par le Code civil suisse A.
-
-La présente loi réglemente pour le surplus les conditions d'exercices et les modalités d'application du droit de rectification
-cantonal et le recours au juge prévu à l'article 28l du Code civil.
-
-449.11
-
-Médias
 
 Art. 15 4
 1
 
 Un droit de rectification appartient aux autorités cantonales et communales ainsi qu'à leurs membres individuellement,
 pour toute présentation de faits ayant trait à l'exercice de la puissance publique.
+
+449.11
+
+Médias
+
 Art. 16 4
 1
 
@@ -217,113 +197,74 @@ Art. 17 4
 1
 
 La rectification ne peut dépasser un nombre de lignes double de celui de l'article ou de la partie d'article qui l'a provoquée.
-
-2
-
 Si son auteur répond en une seule fois à plusieurs articles, la rectification ne peut dépasser un nombre de lignes double de
 celui de l'article le plus long ou de la partie d'article la plus longue.
 3
-
 L'auteur de la rectification a dans tous les cas droit à 15 lignes, les citations textuelles de l'article auquel il répond n'étant
 pas prises en compte.
-Art. 18 4
-1
-
-Le recours au juge prévu par l'article 28l CC A s'exerce par requête écrite adressée au président du tribunal
-d'arrondissement B, qui statue en la forme de la procédure sommaire prévue par le titre douzième du Code de procédure
-civile C, sous réserve des dispositions particulières qui suivent.
-Art. 19 4
-1
-
-Le président assigne dans le plus bref délai les parties à son audience, qui doit avoir lieu au plus tard dans les dix jours dès
-réception de la requête.
 2
 
-Il n'y a pas de féries.
+Art. 18 4, 8
 
-Art. 20 4
+…
+
+4, 8
+
+…
+
+Art. 20 4, 8
+
+…
+
+Art. 21 4, 8
+
+…
+
+4, 8
+
+…
+
+Art. 23 4, 8
+
+…
+
+Art. 19
+
+Art. 22
+
+Art. 24 4, 6, 8 …
+Art. 25 4, 8
 1
 
-Le jugement est rendu séance tenante, même en l'absence des parties.
-
+Toute contestation en matière d'exercice du droit de rectification peut faire l'objet d'un recours au président du tribunal
+d'arrondissement.
 2
-
-Son dispositif est communiqué immédiatement, oralement, aux parties présentes, l'entier du jugement étant notifié par
-écrit aux parties le lendemain de l'audience au plus tard.
+Le juge statue dans les formes de la procédure sommaire du Code de procédure civile suisse.
 3
-
-Il n'y a pas de relief.
-
-Art. 21 4
+Le for est impérativement fixé au siège de l'autorité compétente.
+Art. 25a 8
 1
 
-Si le requérant obtient gain de cause, le dispositif du jugement fixe :
-a.
-b.
-
-les modalités d'insertion de la réponse et le moment de sa diffusion ;
-une astreinte de 50 à 500 francs par jour de retard à charge du défendeur, le montant total de l'astreinte ne
-pouvant toutefois pas dépasser 10'000 francs.
-
-Art. 22 4
-1
-
-En cas de recours, les dispositions du titre quinzième du Code de procédure civile As'appliquent, sous réserve des règles
-particulières prévues par les articles 28l, alinéas 3 et 4, CC B, et 23 de la présente loi.
-Art. 23 4
-1
-
-Le recours s'exerce par acte motivé déposé dans les cinq jours dès la notification écrite du jugement.
-
+Si l'autorité obtient gain de cause, le dispositif du jugement fixe :
+a. les modalités d'insertion de la rectification et le moment de sa diffusion ;
+b. une astreinte de 50 à 500 francs par jour de retard à charge du défendeur, le montant total de l'astreinte ne pouvant
+dépasser 10'000 francs.
 2
-
-Dès réception de l'acte, le greffier le transmet sans tarder au Tribunal cantonal, accompagné du dossier de la cause: si le
-recours ne paraît pas d'emblée irrecevable, un délai de cinq jours est immédiatement imparti à l'intimé pour le dépôt d'un
-mémoire.
-3
-
-Le Tribunal cantonal statue sans audience publique au plus tard dix jours après le dépôt du mémoire de l'intimé.
-
-Art. 24 4, 6
-1
-
-En cas d'inexécution du jugement, la partie défenderesse est passible de l'amende, indépendamment du paiement de
-l'astreinte et sans préjudice du droit de l'auteur de la réponse de procéder à l'exécution forcée conformément aux règles du
-Code de procédure civile A.
-2
-
-L'infraction est poursuivie sur plainte, conformément aux dispositions du Code pénal Bet du Code de procédure pénale C.
-
-3
-
-Le for est dans le district où a été rendu le jugement.
-
-449.11
-
-L. presse
-
-4
-
-En cas de condamnation, le juge peut ordonner la publication de la réponse dans un ou plusieurs journaux de son choix
-aux frais du condamné.
-Art. 25 4
-1
-
-Toute contestation en matière d'exercice du droit de rectification peut faire l'objet d'un recours au juge.
-
-2
-
-Celui-ci s'exerce selon les articles 18 à 24 applicables par analogie.
-
+En cas d'inexécution, le président peut ordonner, en outre, la publication de la rectification dans un ou plusieurs journaux
+de son choix au frais du défaillant.
 Art. 26 4
 
 …
 
-Art. 27 4
+Art. 27
+
+4
 
 …
 
-Art. 28 1, 4
+Art. 28
+
+1, 4
 
 …
 
@@ -335,14 +276,14 @@ l'article incriminé, ni à la réparation civile du dommage.
 
 449.11
 
-Médias
+L. presse
 
 TITRE IV
 Art. 30 1
 
 …
 
-Art. 31 1
+1
 
 …
 
@@ -354,11 +295,15 @@ Art. 33 1
 
 …
 
-Art. 34 1
+Art. 34
+
+1
 
 …
 
-Art. 35 1
+Art. 35
+
+1
 
 …
 
@@ -370,7 +315,7 @@ Art. 37 1
 
 …
 
-Art. 38 1
+1
 
 …
 
@@ -382,7 +327,7 @@ Art. 40 1
 
 …
 
-Art. 41 1
+1
 
 …
 
@@ -394,11 +339,15 @@ Art. 43 1
 
 …
 
-Art. 44 1
+Art. 44
+
+1
 
 …
 
-Art. 45 1
+Art. 45
+
+1
 
 …
 
@@ -410,9 +359,17 @@ Art. 47 1
 
 …
 
-Art. 48 1
+1
 
 …
+
+Art. 31
+
+Art. 38
+
+Art. 41
+
+Art. 48
 
 TITRE V
 Art. 49 1
@@ -423,32 +380,25 @@ Art. 50 1
 
 …
 
-Art. 51 1
+1
 
 …
 
+Art. 51
+
 TITRE VI
+Art. 52
+
+1, 7
 
 DE LA PROCÉDURE
-
-Art. 52 1
-1
-
-Les délits commis par la voie de la presse sont réprimés conformément au Code pénal A.
-
-2
-
-Sous réserve des exceptions prévues par la présente loi, le Code de procédure pénale Best applicable aux délits de presse.
-
-449.11
-
-L. presse
+…
 
 Art. 53 1
 
 …
 
-Art. 54 1
+1
 
 …
 
@@ -456,51 +406,49 @@ Art. 55 1
 
 …
 
-Art. 56
-1
-
-Le plaignant doit préciser dans sa plainte les passages de l'écrit, les figures, images ou emblèmes qu'il estime délictueux.
-Le juge peut refuser de donner suite à une plainte qui ne contiendrait pas ces précisions.
-Art. 57
-1
-
-Le juge instructeur peut ordonner le séquestre des publications prévues à l'article premier de la présente loi, lorsque leur
-caractère délictueux paraît évident.
-2
-
-Il communique sa décision au Ministère public, au plaignant, à la partie civile et à l'inculpé, qui peuvent recourir, dans les
-cinq jours, au Tribunal d'accusation.
-Art. 58 1
+Art. 56 7
 
 …
 
-Art. 59
+Art. 57
+
+7
+
+…
+
+Art. 58
+
 1
 
-Le jugement des délits de presse appartient à l'autorité judiciaire qui, suivant la gravité du délit, est compétente aux termes
-des dispositions du Code de procédure pénale Aet de la loi sur l'organisation judiciaire B.
+…
+
+Art. 59 7
+
+…
+
 Art. 60 1
 
 …
 
-Art. 61 1
+1
 
 …
 
-Art. 62
-1
+Art. 62 7
 
-Le tribunal statue sur les frais conformément aux dispositions du Code de procédure pénale A.
+…
 
-2
+Art. 63 7
 
-Le propriétaire du journal répond du paiement des frais à titre de caution simple.
+…
 
-Art. 63
-1
+Art. 54
 
-Le recours à la Cour de cassation pénale, appartient au Ministère public, au condamné, au plaignant et à la partie civile,
-dans les conditions, les formes et les délais prévus par le Code de procédure pénale A.
+Art. 61
+
+449.11
+
+Médias
 
 TITRE VII
 
@@ -513,11 +461,7 @@ Art. 64 1
 Sous réserve des prescriptions qui suivent, les articles 9, 52, 59, 62, 63 et 68 de la présente loi s'appliquent aussi aux
 textes de gramophone et aux textes et images cinématographiques, rendus publics, ainsi qu'aux textes et images émis ou
 transmis par la radiodiffusion, par la télédiffusion ou par la télévision ou rendus publics par tout procédé analogue.
-Art. 65 1, 4, 5
-1
-
-Les articles 18 à 24 de la présente loi sont applicables à tous les médias à caractère périodique visés à l'article 28 g CC A.
-
+Art. 65 1, 4, 5, 8 …
 Art. 66 1
 
 …
@@ -535,11 +479,6 @@ Art. 68
 
 La présente loi sera appliquée aux délits de presse commis avant son entrée en vigueur, mais non encore jugés, si elle est
 plus favorable à l'inculpé que la loi ancienne (Code pénal A, art. 4).
-
-Médias
-
-449.11
-
 Art. 69
 1
 
@@ -548,9 +487,7 @@ Sont abrogés:
 – la loi du 12 février 1898, modifiant l'article 36 de la loi du 26 décembre 1832;
 – la loi du 11 novembre 1909, modifiant les articles 6, 7 et 20 de la loi du 26 décembre 1832;
 – l'article 101 de la loi du 18 novembre 1935 sur la police du commerce.
-
 2
-
 En outre, à l'article 94, chiffre 2 de la loi du 15 mai 1911 sur l'organisation judiciaire, les mots: «et les délits de presse
 autres que l'injure» sont supprimés.
 Art. 70
@@ -560,12 +497,12 @@ Le Conseil d'Etat est chargé de la publication et de l'exécution de la présen
 
 Approuvé par le Conseil fédéral, le 14.04.1938.
 
+en vigueur
+Etat au 01.01.2011
+
 Tableau des modifications ( LPresse )
 
 449.11
-
-en vigueur
-Etat au 01.01.2007
 
 Loi sur la presse (LPresse)
 du 14.12.1937
@@ -592,6 +529,7 @@ am 957, 13.12.37 pm 1001
 449.11-01
 
 modif. en
+bloc le 19.11.1940
 
 (RA/FAO 1940 275)
 
@@ -601,7 +539,6 @@ ev le 01.01.1942
 
 (RA/FAO 1940 275)
 
-bloc le 19.11.1940
 EMPL :
 1er débat :
 2ème débat :
@@ -609,149 +546,274 @@ EMPL :
 495
 Modifiée par la loi du 19.11.1940 de coordination de diverses lois vaudoises avec le code pénal suisse
 Art.
+3
+
 Alinéa(s)
+2
+
+3
+
 En vigueur le
+
 Etat
-2
 Modification
+
+historique
+
 3
-3
+
 Introduction
-3
-1
-Modification
+
+historique
+
 8
-2
-Introduction
+
+1
+
+Modification
+
+historique
+
 9
+
 2
+
 Introduction
+
+historique
+
 10
+
 2
+
 Introduction
+
+historique
+
 12
-4
+
+2
+
 Introduction
+
+historique
+
 13
-Modification
+
+4
+
+Introduction
+
+historique
+
 28
-Abrogation
+
+Modification
+
+historique
+
 30
+
 Abrogation
+
+historique
+
 31
+
 Abrogation
+
+historique
+
 32
+
 Abrogation
+
+historique
+
 33
+
 Abrogation
+
+historique
+
 34
+
 Abrogation
+
+historique
+
 35
+
 Abrogation
+
+historique
+
 36
+
 Abrogation
+
+historique
+
 37
+
 Abrogation
+
+historique
+
 38
+
 Abrogation
+
+historique
+
 39
+
 Abrogation
+
+historique
+
 40
+
 Abrogation
+
+historique
+
 41
+
 Abrogation
+
+historique
+
 42
+
 Abrogation
+
+historique
+
 43
+
 Abrogation
+
+historique
+
 44
+
 Abrogation
+
+historique
+
 45
+
 Abrogation
+
+historique
+
 46
+
 Abrogation
+
+historique
+
 47
+
 Abrogation
+
+historique
+
 48
+
 Abrogation
+
+historique
+
 49
+
 Abrogation
+
+historique
+
 50
+
 Abrogation
+
+historique
+
 51
-Modification
+
+Abrogation
+
+historique
+
 52
-Abrogation
-53
-Abrogation
-54
-Abrogation
-55
-Abrogation
-58
-Abrogation
-60
-Abrogation
-61
+
 Modification
+
+historique
+
+53
+
+Abrogation
+
+historique
+
+54
+
+Abrogation
+
+historique
+
+55
+
+Abrogation
+
+historique
+
+58
+
+Abrogation
+
+historique
+
+60
+
+Abrogation
+
+historique
+
+61
+
+Abrogation
+
+historique
+
 64
-Abrogation
+
+Modification
+
+historique
+
 65
+
 Abrogation
+
+historique
+
 66
+
 Abrogation
+
+historique
+
 67
+
+Abrogation
+
+historique
 
 449.11-02
 
 modif. en
 bloc le 08.09.1954
-
-(RA/FAO 1954 200)
-
-ev le 17.09.1954
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 (RA/FAO 1954 200)
 
@@ -766,23 +828,36 @@ EMPL :
 
 Art.
 11
-12
-13
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+12
+
 Modification
+
+historique
+
+13
+
 Modification
+
+historique
 
 Alinéa(s)
 
-(RA/FAO 1959 342)
+ev le 17.09.1954
 
 449.11-03
 
 modif. en
+bloc le 16.11.1959
+
+(RA/FAO 1959 342)
 
 EMPL :
 10.11.1959 am 166
@@ -795,47 +870,45 @@ EMPL :
 
 Art.
 1
-5
-8
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Modification
+
+historique
+
 Modification
 
 historique
-historique
-historique
-
-ev le 20.11.1959
-
-(RA/FAO 1959 342)
-
-bloc le 16.11.1959
 
 Alinéa(s)
 1 a,b
+
+5
+8
+
 3
+
+ev le 20.11.1959
+
+(RA/FAO 1954 200)
+
+(RA/FAO 1959 342)
 
 449.11-04
 
 modif. en
-
-historique
-historique
-historique
+bloc le 04.03.1985
 
 (RA/FAO 1985 90)
 
 ev le 01.07.1985
-3ème débat :
-04.03.1985 am 2049
 
-(RA/FAO 1985 90)
-
-bloc le 04.03.1985
 EMPL :
 20.02.1985 am 1620
 
@@ -845,53 +918,123 @@ EMPL :
 2ème débat :
 27.02.1985 pm 2025, 2033
 
+3ème débat :
+04.03.1985 am 2049
+
 Art.
 T3
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-65
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
+14
+
 Modification
+
+historique
+
+15
+
 Modification
+
+historique
+
+16
+
 Modification
+
+historique
+
+17
+
 Modification
+
+historique
+
+18
+
 Modification
+
+historique
+
+19
+
 Modification
+
+historique
+
+20
+
 Modification
+
+historique
+
+21
+
 Modification
+
+historique
+
+22
+
 Modification
+
+historique
+
+23
+
 Modification
+
+historique
+
+24
+
 Modification
+
+historique
+
+25
+
 Modification
+
+historique
+
+26
+
 Abrogation
+
+historique
+
+27
+
 Abrogation
+
+historique
+
+28
+
 Abrogation
+
+historique
+
+65
+
 Modification
+
+historique
 
 Alinéa(s)
-
-(RA/FAO 1989 92)
 
 449.11-05
 
 modif. en
+bloc le 01.03.1989
+
+(RA/FAO 1989 92)
 
 EMPL :
 22.02.1989 pm 1785
@@ -904,75 +1047,79 @@ EMPL :
 
 Art.
 3
-4
-5bis
-6
-8
-9
-10
-65
+
+Alinéa(s)
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Abrogation
-Modification
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
-ev le 02.05.1989
+4
 
-(RA/FAO 1989 92)
-
-bloc le 01.03.1989
-
-Alinéa(s)
 3
 
-1,3,4
+Modification
+
+historique
+
+5bis
+
+Introduction
+
+historique
+
+6
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+9
+
+Abrogation
+
+historique
+
+10
+
+Abrogation
+
+historique
+
+65
+
+Modification
+
+historique
+
+8
 
 449.11-06
 
+1,3,4
+
 modif. en
+bloc le 04.07.2006
 
 (RA/FAO 25.07.2006)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+ev le 02.05.1989
+
+(RA/FAO 1985 90)
 
 ev le 01.01.2007
 
+(RA/FAO 1989 92)
+
 (RA/FAO 10.10.2006)
 
-bloc le 04.07.2006
 EMPL :
 20.06.2006 am 1349
 Art.
@@ -981,115 +1128,215 @@ Art.
 Alinéa(s)
 1
 
+449.11-07
+
 1er débat :
 2ème débat :
 20.06.2006 am 1349, 1629, 27.06.2006 pm 1922 04.07.2006 pm 2278
 En vigueur le
 
+modif. en
+bloc le 19.05.2009
+
 Etat
 Modification
 
-historique
-
-449.11-07
-
-modif. en
-
 (RA/FAO 16.06.2009)
 
-ev le 01.01.2011
+historique
+
+ev le 31.12.2010
 
 (RA/FAO 27.04.2010)
-
-bloc le 19.05.2009
 Actes liés
+
 Art.
 2
-6
-52
-56
-57
-59
-62
-63
 
 Alinéa(s)
 4
 
-449.11-08
-
 En vigueur le
-
-modif. en
+01.01.2011
 
 Etat
 Modification
+
+historique
+
+6
+
+01.01.2011
+
 Modification
+
+historique
+
+52
+
+01.01.2011
+
 Abrogation
+
+historique
+
+56
+
+01.01.2011
+
 Abrogation
+
+historique
+
+57
+
+01.01.2011
+
 Abrogation
+
+historique
+
+59
+
+01.01.2011
+
 Abrogation
+
+historique
+
+62
+
+01.01.2011
+
 Abrogation
+
+historique
+
+63
+
+01.01.2011
+
 Abrogation
+
+historique
+
+449.11-08
+
+modif. en
+bloc le 16.12.2009
 
 (RA/FAO 26.01.2010)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
 (RA/FAO 27.04.2010)
-
-bloc le 16.12.2009
 Actes liés
+
+Les modiﬁcations 7 et 8 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
+sont mentionnées.
 Art.
 14
-18
-19
-20
-21
-22
-23
-24
-25
-25a
-65
 
 Alinéa(s)
 2
 
+Etat
+Modification
+
+historique
+
+18
+
+Abrogation
+
+historique
+
+19
+
+Abrogation
+
+historique
+
+20
+
+Abrogation
+
+historique
+
+21
+
+Abrogation
+
+historique
+
+22
+
+Abrogation
+
+historique
+
+23
+
+Abrogation
+
+historique
+
+24
+
+Abrogation
+
+historique
+
+25
+
+Modification
+
+historique
+
+25a
+
+Introduction
+
+historique
+
+65
+
+Abrogation
+
+historique
+
+449.11-09
+
+En vigueur le
+
+modif. en
+bloc le 08.04.2015
+
+(RA/FAO 25.04.2014)
+
+ev le 01.05.2015
+
+(RA/FAO 28.04.2015)
+Actes liés
+
+Art.
+5
+
+Alinéa(s)
+
+5a
+
+1
+
 En vigueur le
 
 Etat
-Modification
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Introduction
 Abrogation
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+Modification
+
 historique
 
 Tableau des commentaires (LPresse)
@@ -1102,6 +1349,7 @@ lien vers acte en vigueur
 
 Loi sur la presse (LPresse)
 du 14.12.1937
+
 Préambule
 Comm. A : Actuellement art.17 de la Constitution fédérale de la Confédération suisse du 18.04.1999 (RS
 101)
@@ -1119,102 +1367,47 @@ Art. 4
 
 lien vers article
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-
-Art. 6
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 8
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 
 Art. 11
 
 lien vers article
 
-Comm. A : Actuellement Département de la sécurité et de l'environnement
+Comm. A : Actuellement Département du territoire et de l'environnement
 
 Art. 12
 
 lien vers article
 
-Comm. A : Actuellement Département de la sécurité et de l'environnement
+Comm. A : Actuellement Département du territoire et de l'environnement
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 13
 
 lien vers article
 
-Comm. A : Actuellement Département de la sécurité et de l'environnement
+Comm. A : Actuellement Département du territoire et de l'environnement
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
-
-Art. 14
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 18
 
 lien vers article
 
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-
 Comm. B : Mise à jour par la loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise
 ensuite de la réforme de l'organisation judiciaire (RA 1999 159)
-Comm. C : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-
-Art. 22
-
-lien vers article
-
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. B : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 24
 
 lien vers article
 
-Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. C : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 52
-
-lien vers article
-
-Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 59
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-Comm. B : Loi du 12.12.1979 sur l'organisation judiciaire ( RSV 173.01)
-
-Art. 62
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 63
-
-lien vers article
-
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
-
-Art. 65
-
-lien vers article
-
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
+Comm. A : Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 
 Art. 68
 
