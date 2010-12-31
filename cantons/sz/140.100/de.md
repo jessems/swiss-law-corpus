@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.100"
 title: "Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/84859/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/84861/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17202"
 format: "pdf-layout"
 ---
@@ -114,15 +114,15 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf i
 
 # III. Strafrechtliche Verantwortlichkeit
 
-###### § 17 Verweis auf andere Erlasse
+###### § 17[^6] Verweis auf andere Erlasse
 
-<sup>1</sup> Verbrechen, Vergehen oder Übertretungen, welche Funktionäre in Ausübung ihrer amtlichen Tätigkeit begehen, werden nach den Vorschriften des Schweizerischen Strafgesetzbuches und des kantonalen Einführungsgesetzes bestraft.
+<sup>1</sup> Verbrechen, Vergehen oder Übertretungen, welche Funktionäre in Ausübung ihrer amtlichen Tätigkeit begehen, werden nach den Vorschriften des Schweizerischen Strafgesetzbuches und des kantonalen Einführungsrechts bestraft.
 
-<sup>2</sup> Vorbehalten bleibt § 4 der Strafprozessordnung.
+<sup>2</sup> Vorbehalten bleibt § 104 der Justizverordnung.
 
 # IV. Disziplinarische Verantwortlichkeit
 
-###### § 18[^6] Grundsatz
+###### § 18[^7] Grundsatz
 
 <sup>1</sup> Funktionäre können disziplinarisch zur Verantwortung gezogen werden, wenn sie ihre Amts- oder Dienstpflicht verletzen. Ausgenommen sind die Angestellten nach § 1 Abs. 2 Buchstabe c.
 
@@ -160,7 +160,7 @@ Die Rechtmässigkeit formell rechtskräftiger Verfügungen und Entscheide darf i
 
 Mit Inkrafttreten dieses Gesetzes werden nachfolgende Vorschriften abgeändert:
 
-- 1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch:[^7]
+- 1. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch:[^8]
 
 § 37 Abs. 2 Für Schaden, der durch den Zivilstandsbeamten rechtswidrig verursacht wird, haftet zunächst die beteiligte Gemeinde und erst nachher der Kanton. Für die Aufsichtsbehörde haftet der Kanton.
 
@@ -172,7 +172,7 @@ Mit Inkrafttreten dieses Gesetzes werden nachfolgende Vorschriften abgeändert:
 
 Die §§ 234-239 werden aufgehoben.
 
-- 2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz:[^8]
+- 2. Gesetz über die Verwaltungsrechtspflege im Kanton Schwyz:[^9]
 
 Die §§ 43-47 werden aufgehoben und durch folgenden § 43 ersetzt:
 
@@ -180,33 +180,34 @@ Die §§ 43-47 werden aufgehoben und durch folgenden § 43 ersetzt:
 
 <sup>2</sup> Ordnungsstrafen können durch Beschwerde angefochten werden.
 
-- 3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch:[^9]
+- 3. Einführungsgesetz zum Schweizerischen Strafgesetzbuch:[^10]
 
 § 49 Mitglieder einer Behörde, Beamte oder andere Personen mit einer öffentlichrechtlichen Aufgabe, die ihre Amts- oder Dienstpflicht vorsätzlich oder grobfahrlässig verletzen, werden, sofern nicht ein Tatbestand der Art. 312 ff. StGB vorliegt, mit Haft oder Busse bestraft.
 
 ###### § 23 Aufhebung früheren Rechts
 
-Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals[^10] werden aufgehoben.
+Die §§ 13 und 14 der Verordnung vom 20. November 1968 über die Besoldung der Behörden und das Dienstverhältnis des Staatspersonals[^11] werden aufgehoben.
 
 ###### § 24 Genehmigung
 
-§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.[^11]
+§ 14 Abs. 3 bedarf der Genehmigung durch die Bundesversammlung.[^12]
 
 ###### § 25 Inkraftsetzung
 
 <sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
 
-<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.[^12]
+<sup>2</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.[^13]
 
-[^1]: GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18-538), vom 22. März 2000 (PBV, GS 19-567) und vom 24. Oktober 2007 (VRP, GS 21-148a).
+[^1]: GS 15-733 mit Änderungen vom 6. Juni 1974 (GS 16-474), vom 26. Oktober 1994 (GS 18-538), vom 22. März 2000 (PBV, GS 19-567), vom 24. Oktober 2007 (VRP, GS 21-148a) und vom 18. November 2009 (Justizverordnung, GS 22-82l).
 [^2]: Angenommen in der Volksabstimmung von 24. Mai 1970 mit 6194 Ja gegen 3825 Nein (AbI 1970 486).
 [^3]: Abs. 3 neu eingefügt am 26. Oktober 1994 und Abs. 2 Bst. c in der Fassung vom 22. März 2000.
 [^4]: Buchstabe a in der Fassung vom 6. Juni 1974.
 [^5]: Abs. 1 in der Fassung vom 6. Juni 1974 und Abs. 2 in der Fassung vom 24. Oktober 2007.
-[^6]: Abs. 1 in der Fassung vom 22. März 2000.
-[^7]: GS 7-16.
-[^8]: GS 13-422.
-[^9]: GS 12-204.
-[^10]: GS 15-737.
-[^11]: Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
-[^12]: Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819) und vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697).
+[^6]: Abs. 1 und 2 in der Fassung vom 18. November 2009.
+[^7]: Abs. 1 in der Fassung vom 22. März 2000.
+[^8]: GS 7-16.
+[^9]: GS 13-422.
+[^10]: GS 12-204.
+[^11]: GS 15-737.
+[^12]: Von der Bundesversammlung am 8. Juni 1971 genehmigt (Abl 1971 616).
+[^13]: Am 1. August 1971 in Kraft getreten (AbI 1971 615); Änderungen vom 26. Oktober 1994 am am 1. Januar 1996 (GS 18-538), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
