@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/91310/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/91314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18365"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Behörde
 
 2009.
 
-1/2009
+2/2011
 
 1
 
@@ -99,7 +99,7 @@ oder, wo eine solche fehlt sowie zwischen Departementen, der Regierungsrat;
 
 2
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
@@ -158,7 +158,7 @@ gemäss G betreffend die Abschaffung des Beamtenstatus vom
 20. Dezember 2000, in Kraft gesetzt auf den 1. Juni 2004.
 2) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
 
-1/2009
+2/2011
 
 3
 
@@ -185,27 +185,22 @@ Vorsorgliche
 Massnahmen und
 verfahrensleitende Anordnungen
 
-Ermittlung des
-Sachverhaltes
-
 § 10
 1
 Begehren sind schriftlich und mit kurzer Begründung bei der zuständigen Behörde einzureichen; ausnahmsweise können sie zu Protokoll
 gegeben werden.
 2
 Beweismittel sind zu bezeichnen und soweit möglich beizulegen.
+4)3 Eingaben können der Behörde elektronisch übermittelt werden. Der
+Regierungsrat regelt in Absprache mit dem Verwaltungsgericht die Anforderungen insbesondere an das vorgeschriebene Format und die elektronische Signatur.
+4)4 Bei elektronischer Übermittlung kann die Behörde verlangen, das die
+Eingabe und die Beilagen in Papierform nachgereicht werden.
+
 § 11
 Zur Erhaltung des bestehenden Zustandes oder zur Sicherung bedrohter
 rechtlicher Interessen kann die Behörde vorsorgliche Massnahmen treffen
 und die erforderlichen verfahrensleitenden Anordnungen erlassen. Bei
 Kollegialbehörden ist hiezu der Vorsitzende ermächtigt.
-§ 12
-1
-Die Behörde oder ihr Beauftragter ermittelt den Sachverhalt und erhebt
-die Beweise von Amtes wegen durch Befragung von Beteiligten und
-Auskunftspersonen, durch Beizug von Urkunden, Amtsberichten oder
-Gutachten von Sachverständigen, durch Augenschein oder auf andere
-geeignete Weise.
 
 1) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
 
@@ -213,34 +208,37 @@ den 1. August 2002.
 
 2) SR 935.61
 3) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+4) Fassung gemäss G vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar 2011.
 
 4
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
-170.1
-
+§ 12
+1
+Die Behörde oder ihr Beauftragter ermittelt den Sachverhalt und erhebt
+die Beweise von Amtes wegen durch Befragung von Beteiligten und
+Auskunftspersonen, durch Beizug von Urkunden, Amtsberichten oder
+Gutachten von Sachverständigen, durch Augenschein oder auf andere
+geeignete Weise.
 1)2 Lässt sich der Sachverhalt auf diese Weise nicht hinreichend abklären,
 können der Regierungsrat, seine Departemente, das Verwaltungsgericht,
 die Rekurskommissionen oder die Enteignungskommission förmliche
 Zeugeneinvernahmen durch geeignete Mitarbeitende durchführen lassen.
-Andere Verwaltungsbehörden haben die Bezirksämter mit den Zeugeneinvernahmen zu beauftragen.
+Andere Verwaltungsbehörden haben die örtlich zuständige Staatsanwaltschaft mit den Zeugeneinvernahmen zu beauftragen. 2)
 3
 Liegt ein Verfahren nicht im öffentlichen Interesse, braucht die Behörde
 auf Begehren von Beteiligten nicht einzutreten, wenn diese die notwendige und zumutbare Mitwirkung verweigern.
-2)4 Für den Beweis durch Urkunden, Augenschein, Sachverständige und
-Zeugen gelten die Vorschriften des Gesetzes über die Zivilrechtspflege
-(Zivilprozessordnung) 3) sinngemäss.
-
+2)4 Für den Beweis durch Zeugnis, Urkunden, Augenschein und Gutachten
+gelten die Vorschriften der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) 3) sinngemäss.
 § 13
+1
 Jeder Betroffene ist vor Erlass eines Entscheides anzuhören, ausgenommen im Vollstreckungsverfahren.
 2
 In dringenden Fällen kann die vorgängige Anhörung unterbleiben; sie ist
 möglichst bald nachzuholen.
-1
-
 § 14
 4)1 Die Beteiligten haben Anspruch auf Akteneinsicht. Behörden sowie
 den nach dem BGFA 5) zugelassenen Anwälten können die Akten zugestellt werden.
@@ -248,10 +246,11 @@ den nach dem BGFA 5) zugelassenen Anwälten können die Akten zugestellt werden.
 Die Einsichtnahme in ein Aktenstück kann verweigert werden, soweit es
 ausschliesslich verwaltungsinternem Gebrauch dient oder wichtige öffentliche oder schutzwürdige private Interessen entgegenstehen. Solche Akten
 sind als vertraulich zu bezeichnen.
-3
-Wird die Akteneinsicht wegen schutzwürdiger Interessen verweigert, ist
-der wesentliche Inhalt des Aktenstückes mündlich oder schriftlich soweit
-bekanntzugeben, als die zu schützenden Interessen es erlauben.
+
+170.1
+
+Ermittlung des
+Sachverhaltes
 
 Rechtliches
 Gehör
@@ -259,22 +258,26 @@ Gehör
 Akteneinsicht
 
 1) Fassung gemäss G vom 3. Juli 2002, in Kraft gesetzt auf den 1. Januar 2003.
-2) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
-
-2009.
-
-3) 271
+2) Fassung gemäss G vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar 2011.
+3) SR 272
 4) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
 
 den 1. August 2002.
 
 5) SR 935.61
 
-1/2009
+2/2011
 
 5
 
 170.1
+
+Verwaltungsrechtspflegegesetz
+
+3
+Wird die Akteneinsicht wegen schutzwürdiger Interessen verweigert, ist
+der wesentliche Inhalt des Aktenstückes mündlich oder schriftlich soweit
+bekanntzugeben, als die zu schützenden Interessen es erlauben.
 
 Neue Vorbringen
 
@@ -288,8 +291,6 @@ von Kollegialbehörden
 
 Inhalt des
 Entscheides
-
-Verwaltungsrechtspflegegesetz
 
 § 15
 Die Beteiligten können in jeder Instanz bis zum Abschluss des Schriftenwechsels oder bis zum Ende der mündlichen Verhandlung neue Begehren
@@ -320,10 +321,6 @@ Die Geschäftsordnung kann Zirkulationsbeschlüsse vorsehen.
 § 18 2)
 1
 Ein Entscheid muss enthalten:
-1. die Bezeichnung der entscheidenden Behörde und bei Organen der
-Verwaltungsrechtspflege deren Zusammensetzung;
-2. die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt;
-3. das Erkenntnis;
 
 1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
@@ -335,17 +332,20 @@ Verwaltungsrechtspflege deren Zusammensetzung;
 
 6
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
-4.
-5.
+1.
 
-die Kostenregelung;
-den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe
+die Bezeichnung der entscheidenden Behörde und bei Organen der
+Verwaltungsrechtspflege deren Zusammensetzung;
+2. die Tatsachen, Rechtssätze und Gründe, auf die er sich stützt;
+3. das Erkenntnis;
+4. die Kostenregelung;
+5. den Hinweis auf das zulässige ordentliche Rechtsmittel mit Angabe
 von Frist und Instanz;
 6. die Bezeichnung der Adressaten;
 7. die Daten des Entscheides und des Versandes;
@@ -389,13 +389,16 @@ Eröffnung
 
 1994.
 
-1/2009
+2/2011
 
 7
 
 170.1
 
 Zustellungsdomizil
+
+Elektronische
+Zustellung
 
 Amtliche
 Publikation
@@ -404,8 +407,6 @@ Wiedererwägungsgesuch
 
 Änderung
 und Widerruf
-
-Fristen
 
 Verwaltungsrechtspflegegesetz
 
@@ -417,6 +418,9 @@ Kommen die Beteiligten dieser Aufforderung innert angesetzter Frist
 nicht nach, kann die Behörde entweder Zustellungen durch amtliche Veröffentlichungen ersetzen oder auf die Eingabe nicht eintreten.
 1
 
+§ 20b 2)
+Mit Einverständnis der Beteiligten kann die Zustellung auf elektronischem Weg erfolgen. Der Regierungsrat regelt in Absprache mit dem
+Verwaltungsgericht die betreffenden Anforderungen.
 § 21
 Kann ein Entscheid nicht zugestellt werden oder richtet er sich an einen
 unbestimmten Personenkreis, wird er durch amtliche Publikation eröffnet.
@@ -424,7 +428,6 @@ unbestimmten Personenkreis, wird er durch amtliche Publikation eröffnet.
 Wiedererwägungsgesuche sind zulässig. Sie begründen jedoch keinen
 Anspruch auf Eintreten und hemmen den Fristenlauf nicht.
 § 23
-1
 Ein Entscheid kann durch die Behörde, die ihn gefällt hat, oder durch die
 Aufsichtsbehörde geändert oder widerrufen werden, sofern wichtige
 öffentliche Interessen dies erfordern oder sich die Verhältnisse wesentlich
@@ -440,20 +443,23 @@ entweder aufgrund des Entscheides gutgläubig Aufwendungen gemacht
 und den Widerruf nicht verschuldet hat oder in seinen wohlerworbenen
 Rechten verletzt wird. Der Anspruch richtet sich gegen das Gemeinwesen,
 von dem die Änderung oder der Widerruf ausgegangen ist.
-§ 24
 1
-Der Tag, an dem ein Entscheid eröffnet wird, zählt bei der Fristberechnung nicht.
 
 1) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
+2) Fassung gemäss G vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar 2011.
 
 8
 
-1/2009
-
-Verwaltungsrechtspflegegesetz
+2/2011
 
 170.1
 
+Verwaltungsrechtspflegegesetz
+
+§ 24
+1
+Der Tag, an dem ein Entscheid eröffnet wird, zählt bei der Fristberechnung nicht.
+2
 Fristen enden am letzten Tag um 24.00 Uhr. Ist der letzte Tag der Frist
 ein Samstag oder ein öffentlicher Ruhetag, endet sie am folgenden Werktag.
 3
@@ -463,8 +469,9 @@ Frist dem Adressaten, der schweizerischen Post oder einer schweizerischen diplom
 1)4 Die Frist für die Zahlung eines Vorschusses ist gewahrt, wenn der
 Betrag rechtzeitig zu Gunsten der Behörde der schweizerischen Post übergeben oder einem Post- oder Bankkonto in der Schweiz belastet worden
 ist.
-2
-
+2)5 Im Falle der elektronischen Zustellung ist die Frist gewahrt, wenn der
+Empfang bei der Zustelladresse der Behörde vor Ablauf der Frist durch
+das betreffende Informatiksystem bestätigt worden ist.
 § 25
 1
 Gesetzlich festgelegte Fristen können nicht erstreckt werden.
@@ -480,6 +487,8 @@ Solche Gesuche sind innert 14 Tagen seit Wegfall des Grundes einzureichen, der d
 Wer ein Verfahren mutwillig einleitet oder im Verfahren Sitte und Anstand
 verletzt, kann mit einer Ordnungsbusse bis zu 1 000 Franken bestraft werden.
 
+Fristen
+
 Fristerstreckung
 und Säumnisfolgen
 
@@ -491,7 +500,9 @@ Ordnungsbussen
 
 2009.
 
-1/2009
+2) Fassung gemäss G vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar 2011.
+
+2/2011
 
 9
 
@@ -541,7 +552,7 @@ gemäss G betreffend die Abschaffung des Beamtenstatus vom
 
 10
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
@@ -599,7 +610,7 @@ Geschäftsgang
 
 1997.
 
-1/2009
+2/2011
 
 11
 
@@ -651,7 +662,7 @@ Die Zuständigkeit der kantonalen Rekursinstanzen richtet sich unter Vorbehalt d
 
 12
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
@@ -711,7 +722,7 @@ Rekurskommission für Landwirtschaftssachen
 
 6) SR 211.412.11
 
-1/2009
+2/2011
 
 13
 
@@ -763,7 +774,7 @@ auf den 1. Juni 2004.
 
 14
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
@@ -806,7 +817,7 @@ In Angelegenheiten des eigenen Wirkungskreises der Gemeinden, der
 3
 Neue Begehren verfahrensrechtlicher Art und neue tatsächliche Behauptungen sowie die Bezeichnung neuer Beweismittel sind zulässig.
 
-1/2009
+2/2011
 
 Rekursberechtigung
 
@@ -884,7 +895,7 @@ gemäss G betreffend die Abschaffung des Beamtenstatus vom
 
 16
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
@@ -934,7 +945,7 @@ Regierungsrat
 3) 161.1
 4) 442.1
 
-1/2009
+2/2011
 
 17
 
@@ -971,6 +982,12 @@ Beschwerdegründe
 § 56
 1
 Mit der Beschwerde können Rechtsverletzungen, welche für die Beurteilung einer Streitsache von Bedeutung sind, sowie unrichtige und unvollständige Feststellung des Sachverhaltes geltend gemacht werden.
+2
+Als Rechtsverletzungen gelten insbesondere:
+1. die unrichtige Anwendung oder die Nichtanwendung eines Rechtssatzes oder eines allgemein anerkannten Rechtsgrundsatzes;
+2. unrichtige rechtliche Beurteilung einer Tatsache;
+3. die Ermessensüberschreitung und der Ermessensmissbrauch;
+4. die Missachtung wesentlicher Verfahrensvorschriften.
 
 1) 742.1
 2) 837.1
@@ -981,22 +998,16 @@ Mit der Beschwerde können Rechtsverletzungen, welche für die Beurteilung einer
 
 18
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
-Als Rechtsverletzungen gelten insbesondere:
-1. die unrichtige Anwendung oder die Nichtanwendung eines Rechtssatzes oder eines allgemein anerkannten Rechtsgrundsatzes;
-2. unrichtige rechtliche Beurteilung einer Tatsache;
-3. die Ermessensüberschreitung und der Ermessensmissbrauch;
-4. die Missachtung wesentlicher Verfahrensvorschriften.
 1)3 Das Verwaltungsgericht hat volle Überprüfungsbefugnis, wenn es als
 erste Rechtsmittelinstanz zu entscheiden hat, wenn seine Entscheide an
 eine Bundesinstanz mit unbeschränkter Überprüfungsbefugnis weitergezogen werden können oder wenn ein Gesetz oder Staatsvertrag dies
 vorschreibt.
-2
 
 § 57
 1
@@ -1022,7 +1033,12 @@ Der Instruktionsrichter kann Beweise abnehmen, soweit nicht die
 Beweisabnahme durch das Gericht angezeigt ist.
 1)3 Zeugeneinvernahmen und Parteibefragungen haben in der Regel vor
 dem Gericht zu erfolgen.
+1)4 Mehrere Beschwerden in der gleichen Sache können vereinigt werden,
+wenn sich daraus für das Verfahren Vorteile ergeben.
 1
+
+§ 60
+Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des Beweisverfahrens zu äussern.
 
 Frist und Form
 
@@ -1031,11 +1047,13 @@ Neue Vorbringen
 Verfahrensleitung
 und Instruktion
 
+Beweiswürdigung
+
 1) Fassung gemäss G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
 1994.
 
-1/2009
+2/2011
 
 19
 
@@ -1043,65 +1061,63 @@ und Instruktion
 
 Verwaltungsrechtspflegegesetz
 
-1)4 Mehrere Beschwerden in der gleichen Sache können vereinigt werden,
-wenn sich daraus für das Verfahren Vorteile ergeben.
-
-Beweiswürdigung
-
 Entscheidungsbereich
+
+§ 61
+Das Verwaltungsgericht darf über die Begehren des Beschwerdeführers
+nicht hinausgehen und den angefochtenen Entscheid nicht zu dessen
+Nachteil ändern.
 
 Ergänzende
 Vorschriften
 
 Gerichtsferien
 
-§ 60
-Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des Beweisverfahrens zu äussern.
-§ 61
-Das Verwaltungsgericht darf über die Begehren des Beschwerdeführers
-nicht hinausgehen und den angefochtenen Entscheid nicht zu dessen
-Nachteil ändern.
 § 62
 Im übrigen gelten die Bestimmungen über den Rekurs und die allgemeinen Verfahrensvorschriften sinngemäss.
 § 63
-2)1 Die Gerichtsferien dauern vom siebten Tag vor Ostern bis und mit dem
+1)1 Die Gerichtsferien dauern vom siebten Tag vor Ostern bis und mit dem
 siebten Tag nach Ostern, vom 15. Juli bis und mit dem 15. August und
 vom 18. Dezember bis und mit dem 2. Januar.
-2)2 Während der Gerichtsferien stehen gesetzlich oder richterlich nach
+1)2 Während der Gerichtsferien stehen gesetzlich oder richterlich nach
 Tagen bestimmte Fristen still.
-1)3 Gerichtssitzungen und Augenscheine können auch während der Gerichtsferien durchgeführt werden, sofern die zur Teilnahme Berechtigten
+2)3 Gerichtssitzungen und Augenscheine können auch während der Gerichtsferien durchgeführt werden, sofern die zur Teilnahme Berechtigten
 zustimmen.
-2)4 Die Gerichtsferien gelten nicht in Verfahren betreffend aufschiebende
+1)4 Die Gerichtsferien gelten nicht in Verfahren betreffend aufschiebende
 Wirkung und andere vorsorgliche Massnahmen, in Verfahren betreffend
 Erteilung oder Verweigerung einer Bewilligung für Bauten oder Anlagen,
 im Submissions- sowie im Steuerverfahren.
 3)5 In den Fällen vor Versicherungsgericht gilt Artikel 38 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts
 (ATSG) 4).
 
-1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+IV. Die Klage beim Verwaltungsgericht
+1. Grundsatz
+Klagefälle
 
-1994.
-
-2) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
+§ 64
+Das Verwaltungsgericht beurteilt als einzige Instanz:
+1) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
 
 2009.
+
+2) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
+
+1994.
 
 3) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
 4) SR 830.1
 
 20
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
-IV. Die Klage beim Verwaltungsgericht
-1. Grundsatz
-§ 64
-Das Verwaltungsgericht beurteilt als einzige Instanz:
-1. Streitigkeiten aus öffentlichem Recht mit Ausnahme von solchen
+1.
+
+Streitigkeiten aus öffentlichem Recht mit Ausnahme von solchen
 über Staatsbeiträge zwischen dem Staat Thurgau und Gemeinden,
 Gemeindezweckverbänden, öffentlich-rechtlichen Korporationen und
 selbständigen öffentlich-rechtlichen Anstalten sowie zwischen diesen
@@ -1117,16 +1133,18 @@ Rechtes einschliesslich Schadenersatzforderungen;
 4. 2) Klagen gemäss § 12 Absatz 1 des Gesetzes über die Verantwortlichkeit sowie vermögensrechtliche Ansprüche gegen öffentliche Versicherungskassen;
 5. 3) Streitigkeiten aus öffentlichem Recht zwischen Familienausgleichskassen.
 
-Klagefälle
-
 2. Das Verfahren
 § 65
 1
 Klage und Antwort sind schriftlich, unterzeichnet und im Doppel einzureichen.
 2
 Wenn besondere Gründe es rechtfertigen, kann ein weiterer Schriftenwechsel oder eine mündliche Verhandlung angeordnet werden.
+§ 66
+Der Instruktionsrichter kann den Parteien einen schriftlichen Vergleichsvorschlag unterbreiten oder sie zu einer mündlichen Vergleichsverhandlung einladen.
 
 Schriftenwechsel
+
+Vergleich
 
 1) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
 
@@ -1138,15 +1156,13 @@ Schriftenwechsel
 
 3) Eingefügt durch G über die Kinder- und Ausbildungszulagen vom 29. Sep-
 
-tember 1986; 836.1.
+tember 1986; jetzt Gesetz über die Familienzulagen; 836.1.
 
-1/2009
+2/2011
 
 21
 
 170.1
-
-Vergleich
 
 Grundsatz der
 Öffentlichkeit
@@ -1159,8 +1175,6 @@ Vorschriften
 
 Verwaltungsrechtspflegegesetz
 
-§ 66
-Der Instruktionsrichter kann den Parteien einen schriftlichen Vergleichsvorschlag unterbreiten oder sie zu einer mündlichen Vergleichsverhandlung einladen.
 § 67
 Mündliche Verhandlungen vor Verwaltungsgericht sind allgemein
 zugänglich, sofern nicht wichtige öffentliche oder schutzwürdige private
@@ -1191,6 +1205,9 @@ Das Verwaltungsgericht beurteilt als einzige kantonale Instanz:
 1. sämtliche Streitigkeiten gemäss Artikel 57 ATSG 3);
 2. Klagen gemäss Artikel 73 des Bundesgesetzes über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge 4);
+3. Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung 5);
+4. Streitigkeiten gemäss der Sozialversicherungsgesetzgebung des
+Kantons.
 
 1) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
@@ -1199,28 +1216,25 @@ Alters-, Hinterlassenen- und Invalidenvorsorge 4);
 2) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
 3) SR 830.1
 4) SR 831.40
+5) SR 832.10
 
 22
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
-3.
-
-Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung 1);
-4. Streitigkeiten gemäss der Sozialversicherungsgesetzgebung des
-Kantons.
-2
 Das Verwaltungsgericht ist kantonales Schiedsgericht gemäss Artikel
-27bis des Bundesgesetzes über die Invalidenversicherung 2), Artikel 89 des
-Bundesgesetzes über die Krankenversicherung 1) und Artikel 57 des Bundesgesetzes über die Unfallversicherung 3). Es führt eine Liste mit geeigneten Schiedsrichtern zur Vertretung der beteiligten Versicherer und
+27bis des Bundesgesetzes über die Invalidenversicherung 1), Artikel 89 des
+Bundesgesetzes über die Krankenversicherung 2) und Artikel 57 des Bundesgesetzes über die Unfallversicherung 3). Es führt eine Liste mit geeigneten Schiedsrichtern zur Vertretung der beteiligten Versicherer und
 Leistungserbringer.
 3
 In Fällen ohne grundsätzliche Bedeutung oder bei klarer Rechtslage
 beurteilt der Präsident des Verwaltungsgerichtes als Einzelrichter Streitigkeiten bis zu 8 000 Franken.
+2
+
 § 69b 4)
 1
 Unter Vorbehalt der besonderen Verfahrensvorschriften des Bundes
@@ -1240,8 +1254,15 @@ Bestimmungen der Zivilprozessordnung 7) gelten sinngemäss.
 Anwendung der
 Zivilprozessordnung
 
-1) SR 832.10
-2) SR 831.20
+II. Die Aufsichtsbeschwerde
+§ 71
+1
+Aufsichtsbeschwerde kann in folgenden Fällen erhoben werden:
+
+Beschwerdefälle
+
+1) SR 831.20
+2) SR 832.10
 3) SR 832.20
 4) Eingefügt durch G vom 18. August 1993, in Kraft gesetzt auf den 1. Januar
 
@@ -1249,9 +1270,9 @@ Zivilprozessordnung
 
 5) Fassung gemäss G vom 21. März 2007, in Kraft gesetzt auf den 1. Januar 2008.
 6) SR 830.1
-7) 271
+7) vom 6. Juli 1988; aufgehoben; jetzt SR 272.
 
-1/2009
+2/2011
 
 23
 
@@ -1259,8 +1280,13 @@ Zivilprozessordnung
 
 Verwaltungsrechtspflegegesetz
 
-II. Die Aufsichtsbeschwerde
-Beschwerdefälle
+1.
+
+ungerechtfertigte Verweigerung oder Verzögerung einer vorgeschriebenen Amtshandlung;
+2. Missbrauch der Amtsgewalt;
+3. willkürliche Ausübung von Befugnissen.
+2
+Die Aufsichtsbeschwerde ist zulässig, soweit kein ordentliches Rechtsmittel gegeben ist.
 
 Zuständigkeit
 
@@ -1269,14 +1295,6 @@ Rechtsverweigerung oder verzögerung
 Aufschiebende
 Wirkung
 
-§ 71
-1
-Aufsichtsbeschwerde kann in folgenden Fällen erhoben werden:
-1. ungerechtfertigte Verweigerung oder Verzögerung einer vorgeschriebenen Amtshandlung;
-2. Missbrauch der Amtsgewalt;
-3. willkürliche Ausübung von Befugnissen.
-2
-Die Aufsichtsbeschwerde ist zulässig, soweit kein ordentliches Rechtsmittel gegeben ist.
 § 72
 1
 Die Aufsichtsbeschwerde ist bei der Aufsichtsinstanz einzureichen.
@@ -1295,21 +1313,12 @@ Die Aufsichtsinstanz kann aufschiebende Wirkung erteilen.
 III. Die Anzeige
 Begriff
 
+Anzeigerecht
+
 § 74
 Tatsachen, die im öffentlichen Interesse ein Einschreiten gegen eine
 Behörde von Amtes wegen erfordern, können Gegenstand einer Anzeige
 bilden.
-
-1) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
-
-2009.
-
-24
-
-1/2009
-
-Verwaltungsrechtspflegegesetz
-
 § 75
 1
 Eine Anzeige kann von jedermann jederzeit bei der Aufsichtsbehörde
@@ -1317,9 +1326,17 @@ erhoben werden.
 2
 Wer eine Anzeige erstattet, ist damit nicht am Verfahren beteiligt.
 
-170.1
+1) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
 
-Anzeigerecht
+2009.
+
+24
+
+2/2011
+
+Verwaltungsrechtspflegegesetz
+
+170.1
 
 5. Abschnitt: Kosten
 § 76
@@ -1353,8 +1370,10 @@ Die Behörde kann einen Kostenvorschuss verlangen.
 2
 Wird der Vorschuss trotz Hinweis auf die Säumnisfolgen nicht geleistet,
 kann das Verfahren abgeschrieben werden oder die beantragte Amtshandlung unterbleiben, sofern nicht öffentliche Interessen entgegenstehen.
-
-1/2009
+§ 80 1)
+1
+Im Verfahren vor dem Verwaltungsgericht oder dem Regierungsrat
+besteht in der Regel Anspruch auf Ersatz der ausseramtlichen Kosten.
 
 Grundsatz,
 amtliche Kosten
@@ -1365,36 +1384,38 @@ Sonderfälle
 
 Kostenvorschuss
 
+Ausseramtliche
+Kosten
+
+1) Fassung gemäss G vom 29. September 1997, in Kraft gesetzt auf den 1. Januar
+
+1998.
+
+2/2011
+
 25
 
 170.1
 
-Ausseramtliche
-Kosten
+Verwaltungsrechtspflegegesetz
+
+1)2 Stehen sich in einem Rekursverfahren Privatparteien gegenüber, hat
+die obsiegende Privatpartei in der Regel Anspruch auf Ersatz der ausseramtlichen Kosten durch die unterliegende Privatpartei. Im Übrigen wird
+Ersatz ausseramtlicher Kosten nur zugesprochen, wenn sich dies bei
+komplizierter Sachlage oder schwierigen Rechtsfragen rechtfertigt.
+3
+Wird Ersatz ausseramtlicher Kosten zugesprochen, sind die unterliegende Partei oder das unterliegende Gemeinwesen zur Bezahlung der
+Entschädigung verpflichtet. Artikel 106 ZPO 2) wird sinngemäss angewendet. 3)
+4
+In der Regel wird Gemeinwesen keine Parteientschädigung zugesprochen.
+5
+In den übrigen Verwaltungsverfahren werden keine Parteientschädigungen zugesprochen.
 
 Unentgeltliche
 Rechtspflege
 
 Ergänzende
 Vorschriften
-
-Verwaltungsrechtspflegegesetz
-
-§ 80 1)
-Im Verfahren vor dem Verwaltungsgericht oder dem Regierungsrat
-besteht in der Regel Anspruch auf Ersatz der ausseramtlichen Kosten.
-2)2 Stehen sich in einem Rekursverfahren Privatparteien gegenüber, hat
-die obsiegende Privatpartei in der Regel Anspruch auf Ersatz der ausseramtlichen Kosten durch die unterliegende Privatpartei. Im Übrigen wird
-Ersatz ausseramtlicher Kosten nur zugesprochen, wenn sich dies bei
-komplizierter Sachlage oder schwierigen Rechtsfragen rechtfertigt.
-3
-Wird Ersatz ausseramtlicher Kosten zugesprochen, sind die unterliegende Partei oder das unterliegende Gemeinwesen zur Bezahlung der
-Entschädigung verpflichtet. § 75 der Zivilprozessordnung 3) wird sinngemäss angewendet.
-4
-In der Regel wird Gemeinwesen keine Parteientschädigung zugesprochen.
-5
-In den übrigen Verwaltungsverfahren werden keine Parteientschädigungen zugesprochen.
-1
 
 § 81
 1
@@ -1407,15 +1428,21 @@ kantonalen Anwaltsregister eingetragener Anwalt bewilligt werden.
 § 82
 Das Nähere regelt der Grosse Rat durch Verordnung 5).
 
-1) Fassung gemäss G vom 29. September 1997, in Kraft gesetzt auf den 1. Januar
+6. Abschnitt: Vollzug
+Voraussetzungen
 
-1998.
+§ 83
+1
+Entscheide sind vollziehbar, sobald kein ordentliches Rechtsmittel mehr
+zulässig ist oder wenn dem Rechtsmittel keine aufschiebende Wirkung
+zukommt.
 
-2) Fassung gemäss G vom 16. August 2006 betreffend die Änderung des Planungs-
+1) Fassung gemäss G vom 16. August 2006 betreffend die Änderung des Planungs-
 
 und Baugesetzes, in Kraft gesetzt auf den 1. Januar 2007.
 
-3) 271
+2) SR 272
+3) Fassung gemäss G vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar 2011.
 4) Fassung gemäss Anwaltsgesetz vom 19. Dezember 2001, in Kraft gesetzt auf
 
 den 1. August 2002.
@@ -1424,20 +1451,15 @@ den 1. August 2002.
 
 26
 
-1/2009
+2/2011
 
 Verwaltungsrechtspflegegesetz
 
 170.1
 
-6. Abschnitt: Vollzug
-§ 83
-1
-Entscheide sind vollziehbar, sobald kein ordentliches Rechtsmittel mehr
-zulässig ist oder wenn dem Rechtsmittel keine aufschiebende Wirkung
-zukommt.
-2
 Die Behörde kann, namentlich wenn Gefahr im Verzug liegt, die Vollziehbarkeit schon vor Eintritt der Rechtskraft anordnen.
+2
+
 § 84
 1
 Der Vollzug eines Entscheides obliegt derjenigen Behörde, die erstinstanzlich befunden hat.
@@ -1461,10 +1483,8 @@ Regierungsrat anfechtbar.
 
 § 87
 Neben den Zwangsmitteln gemäss § 86 kann die für den Fall des Ungehorsams vorgesehene Strafe angedroht werden.
-
+2)2 Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung mit Busse gemäss Artikel 292 des Schweizerischen Strafgesetzbuches 3) angedroht werden.
 1
-
-Voraussetzungen
 
 Zuständigkeit
 
@@ -1478,70 +1498,60 @@ Unterlassen
 Strafandrohung
 
 1) SR 281.1
+2) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
 
-1/2009
+2009.
+
+3) SR 311.0
+
+2/2011
 
 27
 
 170.1
 
-Verwaltungsrechtspflegegesetz
-
-1)2 Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung mit Busse gemäss Artikel 292 des Schweizerischen Strafgesetzbuches 2) angedroht werden.
-
 Verwaltungsgerichtliche Klagen
 
+Verwaltungsrechtspflegegesetz
+
 § 88
-Urteile des Verwaltungsgerichtes gemäss § 64 werden nach den Vorschriften der Zivilprozessordnung 3) vollzogen.
+Urteile des Verwaltungsgerichtes gemäss § 64 werden nach den Vorschriften der Zivilprozessordnung vollzogen.
 
 7. Abschnitt: Aufhebung, Änderung und Ergänzung bisherigen Rechtes
 Grundsatz
 
-§ 89 4)
+§ 89 1)
 Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
 Bestimmungen aufgehoben.
-§ 90 5)
-§§ 91 – 128 6)
+§ 90 2)
+§§ 91 – 128 3)
 
 8. Abschnitt: Übergangs- und Schlussbestimmungen
 Übergangsbestimmungen
 
-§ 129 1)
+Inkrafttreten
+
+§ 129 4)
 Dieses Gesetz ist auf die nach seinem Inkrafttreten eingeleiteten Verfahren
 anwendbar, auf ein Rekurs- oder Beschwerdeverfahren nur dann, wenn
 auch der angefochtene Entscheid nach dem Inkrafttreten dieses Gesetzes
 ergangen ist.
-
-1) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
-
-2009.
-
-2) SR 311.0
-3) 271
-4) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
-
-874-889; § 89 wieder eingefügt durch G vom 18. August 1993.
-
-5) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
-
-874-889. § 90 wieder eingefügt durch G vom 10. September 2008; Änderung
-bisherigen Rechtes, ABl. 2008, Seiten 2234-2236.
-6) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
-874-889.
-
-28
-
-1/2009
-
-Verwaltungsrechtspflegegesetz
-
 § 130
 Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
 
-1/2009
+1) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
 
-170.1
+874-889; § 89 wieder eingefügt durch G vom 18. August 1993.
 
-Inkrafttreten
+2) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
 
-29
+874-889. § 90 wieder eingefügt durch G vom 10. September 2008; Änderung
+bisherigen Rechtes, ABl. 2008, Seiten 2234-2236.
+3) Aufhebung, Änderung und Ergänzung bisherigen Rechtes, ABl. 1981, Seiten
+874-889.
+4) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
+2009.
+
+28
+
+2/2011
