@@ -3,172 +3,19 @@ jurisdiction: "LU"
 number: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/51593/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/51597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9774"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-630
-
-Titel
-
-Gesetz betreffend die Erbschaftssteuern
-
-Abkürzung
-
-EStG
-
-Datum
-
-27. Mai 1908
-
-Inkrafttreten
-
-1. Oktober 1908
-
-Fundstelle
-
-G IX 50
-
-Änderungen
-
-Tabelle (22KB)
-
-Rechtstext
-
-HTML
-
-Hinweise
-
-PDF (106KB)
-
-Erlass ändert per 1. Januar 2011
-
-Tabelle der Änderungen des Gesetzes betreffend die Erbschaftssteuern vom 27. Mai 1908 (G IX 50)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-1.
-
-3.
-
-G betreffend die
-28. 7. 19
-K 1919 1159
-teilweise Abänderung des Steuergesetzes
-vom 30. November 1892
-G über den
-15. 5. 45
-K 1945 545
-Gebührenbezug
-VRG
-3. 7. 72
-K 1972 1115
-
-4.
-
-Steuergesetz
-
-5.
-
-Einführungsgesetz 20. 11. 00
-K 2000 2916
-zum Schweizerischen Zivilgesetzbuch
-Steuergesetz,
-11. 9. 06
-K 2006 2181
-Änderung
-Änderung
-19. 3. 07
-K 2007 740
-Änderung
-10. 9. 07
-K 2007 2468
-
-2.
-
-6.
-7.
-8.
-
-Datum
-
-22. 11. 99
-
-Kantonsblatt
-Jahrgang
-Seite
-
-K 1999 3078
-
-1
-
-Gesetzessammlung
-Band/Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-G X 266
-
-§ 11
-
-geändert
-
-G XIII 154
-
-§ 13
-
-aufgehoben
-
-G XVIII 93,
-Anhang
-G 2000 1
-
-§ 15
-
-geändert
-
-G 2001 1
-
-§§ 1, 10, 15, 16
-§ 9a
-§ 12
-
-geändert
-eingefügt
-geändert
-
-G 2007 9
-
-§§ 9, 11
-
-geändert
-
-G 2007 108
-G 2007 342
-
-§ 15
-§ 12
-
-geändert
-geändert
-
-SRL Nr. 630
+Nr. 630
 Gesetz
 betreffend die Erbschaftssteuern
-vom 27. Mai 1908*
+vom 27. Mai 1908* (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Luzern,
-in teilweiser Abänderung des Finanzgesetzes vom 9. März 18591, des Armengesetzes
+in teilweiser Abänderung des Finanzgesetzes vom 9. März 1859 1, des Armengesetzes
 vom 21. November 18892 und der Erziehungsgesetze vom 26. September 1879 und
 29. November 18983,
 beschliesst:
@@ -181,7 +28,7 @@ keine Ausnahme machen, eine Erbschaftssteuer zu entrichten.
 2
 Eine Erbschaftssteuer ist auch zu entrichten auf Ansprüchen aus Versicherungen, die in
 den letzten fünf Jahren vor, mit oder nach dem Tod des Erblassers fällig werden, soweit
-sie nicht der Einkommenssteuer unterliegen.4
+sie nicht der Einkommenssteuer unterliegen. 4
 
 §2
 Die Erbschaftssteuern werden berechnet:
@@ -190,7 +37,7 @@ b. von dem im Kanton befindlichen liegenden Vermögen, wenn der Erblasser auswä
 wohnte;
 c. von dem im Kanton zur Verteilung gelangenden Vermögen eines kantonsangehörigen Erblassers, der amtlich tot erklärt wurde.
 
-* G IX 50
+* G IX 50; Abkürzung EStG
 1
 G III 231 und Z II 341
 2
@@ -219,6 +66,7 @@ Diese Bestimmungen gelten auch für uneheliche Blutsverwandte, sofern dieselben 
 
 Die Erbschaftssteuer ist die nämliche, ob der Nachlass oder ein Teil desselben von Gesetzes wegen oder durch Verfügung von Todes wegen an den Erben oder Bedachten gelangt; das Mass der Steuer für jeden einzelnen Erbteil und jedes einzelne Vermächtnis
 richtet sich nach dem zwischen dem Erblasser und dem Erben oder Bedachten bestehenden Verwandtschaftsverhältnisse.
+
 2
 Die Berechnung der Erbschaftssteuer stützt sich auf die amtliche Erbteilung und in Fällen, wo eine solche nicht stattfindet oder ein Nachlass unverteilt belassen wird, auf die
 amtliche Inventur.
@@ -291,6 +139,7 @@ Nr. 630
 3
 
 2
+
 Für die Entrichtung dieses Teiles der Steuer sind die Erben mit und neben dem Bedachten oder dessen Rechtsnachfolger solidarisch haftbar, jedoch nur bis auf den Betrag
 des Nachlasses. Dem Zahlenden bleibt das Regressrecht gewahrt.
 
@@ -311,7 +160,7 @@ Fällt das Guthaben zuerst jemandem zur Nutzniessung an, so ist – vorbehalten 
 Dieselbe ist mit Beginn der Nutzniessung fällig und vom Nutzniessungsguthaben in Abzug zu bringen.
 2
 
-Ist jedoch der überlebende Ehegatte oder der überlebende eingetragene Partner Nutzniesser, wird die Erbschaftssteuer erst bezogen, wenn die Nutzniessung wegfällt.5
+Ist jedoch der überlebende Ehegatte oder der überlebende eingetragene Partner Nutzniesser, wird die Erbschaftssteuer erst bezogen, wenn die Nutzniessung wegfällt. 5
 
 § 9a6
 1
@@ -334,10 +183,12 @@ Die Erbschaftssteuer ist vom Nachlasse zu beziehen und den Erben oder Bedachten 
 der Teilung in Anrechnung zu bringen.
 
 5
+
 Fassung gemäss Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem 1. Januar
 2007 (G 2007 9).
-6
 Eingefügt durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001.
+
+6
 
 4
 
@@ -347,7 +198,7 @@ Nr. 630
 Die mit der Vornahme der amtlichen Inventarisation betraute Behörde ist dafür verantwortlich, dass von dem unter Siegel gelegten Nachlasse der Betrag der Erbschaftssteuer bis zur Bezahlung der letztern zurückbehalten wird.
 3
 Für die Steuerforderung samt Zins besteht in dem Umfang, in dem sie sich auf ein
-Grundstück bezieht, ein den eingetragenen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintragung im Grundbuch ab Eintritt des Erbfalls, jedoch höchstens für die Dauer von zwei Jahren seit Eintritt der Fälligkeit.7
+Grundstück bezieht, ein den eingetragenen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintragung im Grundbuch ab Eintritt des Erbfalls, jedoch höchstens für die Dauer von zwei Jahren seit Eintritt der Fälligkeit. 7
 
 § 118
 1
@@ -361,18 +212,16 @@ c. Vermächtnisse und Schenkungen an Unfall-, Kranken- und Pensionskassen;
 d. Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.– nicht
 übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.–
 oder einen Erwerb von über Fr. 4000.– versteuert,
-e. Erbteile, Vermächtnisse und Schenkungen an den Ehegatten sowie an den eingetragenen Partner9.
+e. Erbteile, Vermächtnisse und Schenkungen an den Ehegatten sowie an den eingetragenen Partner 9.
 2
 
-Vermächtnisse und Schenkungen seitens eines Vaters an sein uneheliches Kind, das
-ihm gegenüber kein gesetzliches Erbrecht besitzt, sowie Vermächtnisse und Schenkungen der Grosseltern an einen unehelichen Enkel, welcher ihnen gegenüber kein Erbrecht
-besitzt, unterliegen, soweit sie Fr. 1000.– übersteigen, einer Erbschaftssteuer von 2%.
+... 10
 
 § 12
 1
 
 Die Erbschaftssteuern fallen zur einen Hälfte an die Einwohnergemeinde des letzten
-Wohnsitzes der Erblasserin oder des Erblassers und zur andern Hälfte an den Kanton.10
+Wohnsitzes der Erblasserin oder des Erblassers und zur andern Hälfte an den Kanton. 11
 2
 
 Es ist den Gemeinden freigestellt, von dem ihnen zufallenden Anteile einen Teil dem
@@ -387,6 +236,9 @@ Fassung gemäss § 35 des G betreffend die teilweise Abänderung des Steuergeset
 Eingefügt durch Änderung des Steuergesetzes vom 11. September 2006, in Kraft seit dem
 1. Januar 2007 (G 2007 9).
 10
+Aufgehoben durch Änderung des Steuergesetzes vom 9. März 2009, in Kraft seit dem 1. Januar 2011
+(G 2009 321).
+11
 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 342).
 8
@@ -395,13 +247,14 @@ Nr. 630
 
 5
 
-§ 1311
+§ 1312
 § 14
 Jede Umgehung der Erbschaftssteuerpflicht hat den doppelten Bezug des entfallenen
 Steuerbetrages zur Folge.
 
-§ 1512
+§ 1513
 1
+
 Die Erbschaftssteuern veranlagt die Gemeinde:
 a. im Falle von § 2a am letzten Wohnsitz des Erblassers;
 b. im Falle von § 2b am Ort der gelegenen Sache;
@@ -413,9 +266,12 @@ Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine 
 
 Sofern dieses Gesetz und die rechtsetzenden Erlasse der Gemeinde nichts anderes regeln, ist die für die Erbschaftssteuern zuständige Stelle der Gemeinde der Gemeinderat.
 4
+
 Gegen die Veranlagung der Gemeinde ist die Einsprache im Sinne des Verwaltungsrechtspflegegesetzes und gegen ihren Einspracheentscheid die Verwaltungsgerichtsbeschwerde zulässig. Dem Verwaltungsgericht steht auch die Ermessenskontrolle zu.
+
 5
-Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons13 und dem Regierungsstatthalter zuzustellen. Diese sind zur
+
+Die Gemeinde hat die Veranlagungs- und die Einspracheentscheide auch der Dienststelle Steuern des Kantons 14 und dem Regierungsstatthalter zuzustellen. Diese sind zur
 Einsprache und zur Verwaltungsgerichtsbeschwerde befugt.
 6
 
@@ -427,18 +283,17 @@ Der Regierungsrat erlässt die zur Vollziehung dieses Gesetzes dienenden Verordn
 2
 
 Die Dienststelle Steuern des Kantons leitet den Vollzug dieses Gesetzes und übt die
-unmittelbare Aufsicht über das Erbschaftssteuerwesen aus.14
-11
-
+unmittelbare Aufsicht über das Erbschaftssteuerwesen aus. 15
+12
 Aufgehoben durch § 1 des G über den Gebührenbezug vom 15. Mai 1945, in Kraft seit dem 1. Juli
 1945 (SRL Nr. 680).
-12
-Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 13
+Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
+14
 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der
 Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007
 (G 2007 33), wurde in den §§ 15 und 16 die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern des Kantons» ersetzt.
-14
+15
 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden
 die Absätze 2–4 eingefügt.
 
@@ -448,45 +303,46 @@ Nr. 630
 
 3
 Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen Weisungen und Anordnungen. Sie regelt insbesondere die elektronische Erfassung und Verarbeitung von Daten sowie deren Austausch mit den Gemeinden und den Steuerpflichtigen
-und bestimmt die Steuerformulare.15
+und bestimmt die Steuerformulare. 16
 4
 
-Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbindlich.16
+Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbindlich. 17
 
 § 17
-Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 185917,
-§ 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 187918 und § 99 des Erziehungsgesetzes vom 29. November 189819 sowie die einschlägigen Bestimmungen des
-§ 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 188920 aufgehoben.
+Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 185918,
+§ 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 187919 und § 99 des Erziehungsgesetzes vom 29. November 189820 sowie die einschlägigen Bestimmungen des
+§ 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 1889 21 aufgehoben.
 
 § 18
 1
+
 Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer
-allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung21 und Vollziehung mitzuteilen.
+allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung 22 und Vollziehung mitzuteilen.
 2
 
-Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt.22
+Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt. 23
 
 Luzern, 27. Mai 1908
 Im Namen des Grossen Rates
 Der Präsident: Dr. Jost Grüter
 Die Sekretäre: C. Fischer, Frz. Jos. Lang
 
-15
+16
 
 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden
 die Absätze 2–4 eingefügt.
-16
+17
 Durch Steuergesetz vom 22. November 1999 (G 2000 1), in Kraft seit dem 1. Januar 2001, wurden
 die Absätze 2–4 eingefügt.
-17
-G III 231 und Z II 341
 18
-G VI 314
+G III 231 und Z II 341
 19
-G VIII 26
+G VI 314
 20
-G VII 102
+G VIII 26
 21
-Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendumsfrist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
+G VII 102
 22
+Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendumsfrist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
+23
 Das Gesetz wurde auf den 1. Oktober 1908 in Kraft erklärt (K 1908 715).
