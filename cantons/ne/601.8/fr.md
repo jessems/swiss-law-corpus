@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.8"
 title: "Loi sur les subventions"
 lang: "fr"
-version: "1999-04-01"
-source: "https://www.lexfind.ch/tolv/59398/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/59399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11242"
 format: "pdf"
 ---
@@ -15,7 +15,11 @@ février
 1999
 
 Loi
-sur les subventions
+sur les subventions (LSub)1)
+
+Etat au
+er
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 7 décembre 1998,
@@ -56,8 +60,8 @@ pour atténuer ou compenser les charges financières résultant de l'exécution
 de tâches prescrites par le droit cantonal ou de tâches de droit public
 déléguées par l'Etat;
 b) les aides financières, qui sont des prestations pécuniaires ou d'autres
-avantages économiques accordés à des tiers pour assurer ou promouvoir la
-réalisation de tâches d'intérêt général librement choisies.
+avantages économiques accordés à des tiers pour assurer ou promouvoir
+la réalisation de tâches d'intérêt général librement choisies.
 2
 
 Ces dernières comprennent en outre les aides financières individuelles
@@ -68,14 +72,22 @@ Le Conseil d'Etat dresse l'inventaire des subventions prévues par le droit
 cantonal et les répartit dans les catégories précitées, conformément aux
 définitions légales.
 
-FO 1999 No 12
+1)
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+o
+FO 1999 N 12
 
 1
 
 601.8
 Régime juridique
 
-Art. 4 1La réalisation des conditions légales crée en principe un droit à
+1
+
+Art. 4 La réalisation des conditions légales crée en principe un droit à
 l'obtention des indemnités. Demeurent réservées les dispositions des articles
 18 (ordre de priorité) et 19 (révocation ou réduction des subventions) de la
 présente loi.
@@ -113,8 +125,11 @@ Efficacité et
 économie
 a) en général
 
-Art. 8 1La nature et l'importance des subventions seront déterminées en
+Art. 8 La nature et l'importance des subventions seront déterminées en
 fonction de ce qui est indispensable à la réalisation du but fixé.
+
+1
+
 2
 
 Les subventions renouvelables seront en principe prévues pour une durée
@@ -169,10 +184,8 @@ Il propose les adaptations nécessaires.
 CHAPITRE 3
 Principes régissant l'octroi des subventions
 Section 1: Dispositions générales
-Conditions d'octroi
+Conditions d'octroi Art. 13
 a) en général
-
-Art. 13
 
 1
 
@@ -212,15 +225,14 @@ Les subventions accordées aux communes pour l'accomplissement
 de certaines tâches communales ou régionales peuvent être subordonnées à
 une collaboration intercommunale, si celle-ci permet une efficacité accrue ou
 des économies et qu'elle est dans l'intérêt public.
-
 2
 
 Dans la mesure où la législation spéciale le permet, le taux de
 subventionnement peut être fixé de manière à favoriser la collaboration.
 Droit déterminant
 
-Art. 16 Le droit déterminant pour l'octroi ou le refus d'une subvention est celui
-en vigueur au moment de la décision.
+Art. 16 Le droit déterminant pour l'octroi ou le refus d'une subvention est
+celui en vigueur au moment de la décision.
 
 Forme de la
 demande
@@ -232,21 +244,19 @@ nécessaires.
 Ordre de priorité
 
 Art. 18 1Si les demandes de subventions présentées ou prévisibles excèdent
-les ressources disponibles, le Conseil d'Etat établit un ordre de priorité qui régit
-le traitement des demandes, ainsi que l'octroi et le versement des subventions.
-
+les ressources disponibles, le Conseil d'Etat établit un ordre de priorité qui
+régit le traitement des demandes, ainsi que l'octroi et le versement des
 3
 
 601.8
-En matière d'indemnités, les intéressés seront, autant que possible, entendus
-préalablement.
+subventions. En matière d'indemnités, les intéressés seront, autant que
+possible, entendus préalablement.
 2
 
 Les demandes d'indemnités qui ne peuvent provisoirement pas être prises en
 considération en raison de l'ordre de priorité sont acceptées sur le principe, si
 les conditions d'octroi sont réunies; l'autorité compétente fixe en outre le
 moment où l'indemnité sera versée.
-
 3
 
 Les demandes d'aides financières qui, en raison de l'ordre de priorité, ne
@@ -279,7 +289,9 @@ Si la loi le prévoit, elles peuvent faire l'objet d'un contrat de droit public.
 
 Décision
 
-Art. 21 1L'autorité compétente indique dans sa décision la base juridique,
+1
+
+Art. 21 L'autorité compétente indique dans sa décision la base juridique,
 ainsi que la nature et le montant de la subvention. Si le montant ne peut être
 définitivement fixé, ou si la subvention n'est pas forfaitaire ou globale, l'autorité
 détermine les frais susceptibles d'être pris en compte, le pourcentage de la
@@ -385,7 +397,6 @@ charges auxquelles leur octroi est subordonné.
 
 Elle procède à cet effet ou fait procéder à tous les contrôles et vérifications
 nécessaires.
-
 5
 
 601.8
@@ -404,7 +415,9 @@ Gestion des
 institutions et
 révision
 
-Art. 29 1Les institutions publiques et privées dont les prestations ou les
+1
+
+Art. 29 Les institutions publiques et privées dont les prestations ou les
 déficits d'exploitation sont subventionnés par le canton doivent être gérées
 selon les principes de l'utilisation économe et efficace des fonds.
 2
@@ -432,14 +445,13 @@ n'est exigée qu'après un avertissement formel.
 
 Le montant à restituer peut être réduit en cas de rigueur excessive.
 
+1
 Restitution des
+Art. 31 Lorsqu'un bien mobilier ou immobilier affecté à une tâche
 subventions en
-cas d'aliénation ou
-de désaffectation
-
-Art. 31 1Lorsqu'un bien mobilier ou immobilier affecté à une tâche
 subventionnée est aliéné ou désaffecté, le bénéficiaire en informe sans tarder
-l'autorité compétente, qui exige la restitution de la subvention.
+cas d'aliénation ou
+de désaffectation l'autorité compétente, qui exige la restitution de la subvention.
 2
 
 Le montant à restituer est fonction de la relation entre, d'une part, la durée
@@ -454,7 +466,9 @@ subvention et assume toutes les obligations du bénéficiaire.
 Révocation de la
 décision
 
-Art. 32 1L'autorité compétente révoque sa décision s'il apparaît que la
+1
+
+Art. 32 L'autorité compétente révoque sa décision s'il apparaît que la
 subvention a été indûment promise ou versée en violation des dispositions
 légales applicables ou sur la base d'un état de fait inexact ou incomplet.
 2
@@ -489,7 +503,9 @@ d'Etat.
 Section 5: Prescription et voies de droit
 Prescription
 
-Art. 35 1Les créances afférentes aux subventions cantonales se prescrivent
+1
+
+Art. 35 Les créances afférentes aux subventions cantonales se prescrivent
 par cinq ans.
 2
 
@@ -502,10 +518,11 @@ Si le droit découle d'un acte punissable pour lequel le droit pénal prévoit u
 délai de prescription plus long, ce dernier est applicable.
 Voies de droit
 
-Art. 36 Les décisions des autorités compétentes sont susceptibles de recours
-conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19791), et la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale, du 22 mars 19832).
+Art. 362) Les décisions des autorités compétentes sont susceptibles de
+recours conformément à la loi sur la procédure et la juridiction administratives
+3)
+(LPJA), du 27 juin 1979 , et la loi sur l'organisation du Conseil d'Etat et de
+l'administration cantonale (LCE), du 22 mars 19834).
 
 CHAPITRE 4
 Dispositions transitoires et finales
@@ -513,7 +530,9 @@ Rapports avec les
 dispositions
 spéciales
 
-Art. 37 1Dès son entrée en vigueur, la présente loi s'applique à l'ensemble
+1
+
+Art. 37 Dès son entrée en vigueur, la présente loi s'applique à l'ensemble
 des subventions versées en vertu du droit cantonal.
 2
 
@@ -523,7 +542,9 @@ dispositions de la présente loi.
 Dispositions
 transitoires
 
-Art. 38 1Les demandes en cours lors de l'entrée en vigueur de la présente loi
+1
+
+Art. 38 Les demandes en cours lors de l'entrée en vigueur de la présente loi
 sont soumises au nouveau droit.
 2
 
@@ -537,18 +558,29 @@ Art. 39 La présente loi est soumise au référendum facultatif.
 
 Promulgation
 
-Art. 40 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
+Art. 40 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
+
+1
+
 2
 
 Il fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 31 mars 1999. L'entrée en vigueur est
-fixée avec effet au 1er avril 1999.
-1)
 2)
+3)
+4)
 
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.130
 RSN 152.100
 
 7
+
+601.8
+Loi promulguée par le Conseil d'Etat le 31 mars 1999. L'entrée en vigueur est
+fixée avec effet au 1er avril 1999.
+
+8
