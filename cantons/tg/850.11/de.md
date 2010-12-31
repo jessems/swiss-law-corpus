@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/91554/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/91555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18387"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Betreuung
 2) Vom Bundesrat genehmigt am 30. Dezember 1985.
 3) Fassung gemäss RRV vom 2. November 1999.
 
-2/2008
+1/2011
 
 1
 
@@ -104,7 +104,7 @@ wird voll angerechnet.
 
 2
 
-2/2008
+1/2011
 
 850.11
 
@@ -180,7 +180,7 @@ Integrationsbemühungen
 
 2006.
 
-2/2008
+1/2011
 
 3
 
@@ -234,7 +234,7 @@ Leistungsbezug, Arbeitsverweigerung sowie wiederholte grobe Pflichtverletzung.
 
 4
 
-2/2008
+1/2011
 
 Sozialhilfe - RRV
 
@@ -289,7 +289,7 @@ Kostengutsprache
 
 2) Fassung gemäss RRV vom 2. November 1999.
 
-2/2008
+1/2011
 
 5
 
@@ -306,8 +306,6 @@ Beschäftigungsprogramme
 Personen, die der
 Asylgesetzgebung unterstehen
 
-Zuständigkeiten
-
 Sozialhilfe - RRV
 
 § 6
@@ -319,88 +317,96 @@ Arbeitslosenkasse über die Einstellung gilt als Verwarnung gemäss § 25
 Absatz 3 des Sozialhilfegesetzes 3).
 § 6b 4)
 1
-Teilnehmer von Beschäftigungsprogrammen erhalten als Gegenleistung
-wirtschaftliche Hilfe aufgrund ihres individuellen Bedarfs. Diese gilt als
-Unterstützung im Sinne des Bundesgesetzes über die Zuständigkeit für die
-Unterstützung Bedürftiger (ZUG) 5).
-6)2 Erhalten die Teilnehmer einen Lohn, für den Sozialversicherungsbeiträge zu entrichten sind, ist der Lohn als Einkommen dem Unterstützungskonto gutzuschreiben. Lohn- und Sozialversicherungsbeitragskosten sind
-weder rückerstattungspflichtig noch gemäss ZUG weiterverrechenbar.
-§ 6c 4)
-Personen, die der Asylgesetzgebung 7) unterstehen, haben Anspruch auf
+Erhalten Teilnehmer von Beschäftigungsprogrammen als Gegenleistung
+wirtschaftliche Sozialhilfe gemäss ihrem Unterstützungsbedarf, sind
+sowohl die Programmkosten wie auch die Unterstützungsleistungen im
+Sinne des Bundesgesetzes über die Zuständigkeit für die Unterstützung
+Bedürftiger (ZUG) weiterverrechenbar. Auf Beiträgen, die als Gegenleistung ausgerichtet werden, dürfen keine Sozialversicherungsbeiträge
+abgerechnet werden.
+2
+Erhalten Teilnehmer von Beschäftigungsprogrammen einen Lohn, wofür
+Sozialversicherungsbeiträge entrichtet werden, muss dieser der effektiven
+Arbeitsleistung entsprechen. Der Lohn ist als Erwerbseinkommen dem
+Klientenkonto gut zu schreiben.
+§ 6c 5)
+1
+Personen, die der Asylgesetzgebung 6) unterstehen, haben Anspruch auf
 die Sicherung ihrer Existenz. Dazu gehören Geld- oder Naturalleistungen,
 die für ein menschenwürdiges Leben unabdingbar sind.
 2
 Das Departement bezeichnet Art und Höhe dieser Leistungen.
-1
 
-§ 6d 4)
+1) Eingefügt durch RRV vom 17. Dezember 1996.
+2) SR 837.0
+3) 850.1
+4) Fassung gemäss RRV vom 21. Dezember 2010,
+
+1. Januar 2011.
+5) Fassung gemäss RRV vom 2. November 1999.
+6) SR 142.31 ff.
+
+6
+
+in Kraft gesetzt auf den
+
+1/2011
+
+Sozialhilfe - RRV
+
+§ 6d 1)
 1
-Der Kanton unterstützt und betreut Personen, die der Asylgesetzgebung 7) unterstehen, in der Regel vorerst in kantonalen Unterkünften. Er
+Der Kanton unterstützt und betreut Personen, die der Asylgesetzgebung 2) unterstehen, in der Regel vorerst in kantonalen Unterkünften. Er
 kann die Führung dieser Unterkünfte Dritten übertragen.
 2
 Die Betreuten können in der Folge den Gemeinden zugewiesen werden.
 Damit geht die Pflicht zur Betreuung an die Gemeinden über.
-1) Eingefügt durch RRV vom 17. Dezember 1996.
-2) SR 837.0
-3) 850.1
-4) Fassung gemäss RRV vom 2. November 1999.
-5) SR 851.1
-6) Fassung gemäss RRV vom 6. September 2005, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-7) SR 142.31 ff.
-
-6
-
-2/2008
-
-Sozialhilfe - RRV
-
 3
+Der Regierungsrat legt den Verteilschlüssel fest.
 
 850.11
 
-Der Regierungsrat legt den Verteilschlüssel fest.
+Zuständigkeiten
 
 B. Besondere Massnahmen
-1. 1)
-§ 7 2)
-§§ 8 – 13 1)
+1. 3)
+§ 7 4)
+§§ 8 – 13 3)
 
 2. Inkassohilfe und Bevorschussung
-§§ 14-19 3)
+§§ 14-19 5)
 
 II. Finanzierung
 A. Rückerstattungen von Kantonen, Bund oder ausländischen Staaten
-§ 20
-Wird Rückerstattung vom Bund, einem andern Kanton oder Staat verlangt, so ist die Anzeige innert 30 Tagen dem kantonalen Fürsorgeamt
-einzureichen.
 
-Unterstützungsanzeige nach
-Bundesrecht
+1) Fassung gemäss RRV vom 2. November 1999.
+2) SR 142.31 ff.
+3) Aufgehoben durch § 26 RRV über die Tätigkeit
 
-1) Aufgehoben
-
-durch § 26 RRV über die Tätigkeit der vormundschaftlichen
+der vormundschaftlichen
 Behörden vom 3. Dezember 1991; 211.241.
-2) Fassung gemäss RRV zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE-Verordnung) vom 18. September 2007, in Kraft gesetzt auf
+4) Fassung gemäss RRV zur Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE-Verordnung) vom 18. September 2007, in Kraft gesetzt auf
 den 1. Januar 2008.
-3) Fassung gemäss RRV vom 18. September 2007 zum Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von
+5) Fassung gemäss RRV vom 18. September 2007 zum Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von
 Kinderalimenten (Alimentenhilfeverordnung), in Kraft gesetzt auf den 1. Januar
 2008.
 
-2/2008
+1/2011
 
 7
 
 850.11
+
+Unterstützungsanzeige nach
+Bundesrecht
 
 Rechtspflege
 nach Bundesrecht
 
 Sozialhilfe - RRV
 
+§ 20
+Wird Rückerstattung vom Bund, einem andern Kanton oder Staat verlangt, so ist die Anzeige innert 30 Tagen dem kantonalen Fürsorgeamt
+einzureichen.
 § 21 1)
 1
 Gesuche betreffend Einsprache, Abweisung, Beschwerde oder Richtigstellung gemäss dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger 2) sind dem Kantonalen Fürsorgeamt innert 10 Tagen
@@ -438,13 +444,12 @@ die Wohngemeinde die Kosten nur erstatten, wenn der Unterstützungswohnsitz seit
 § 24
 Für nicht in ihrer Heimatgemeinde wohnhafte Thurgauer Bürger mit mehreren Bürgerrechten, deren letzterworbenes Bürgerrecht nicht ermittelt
 werden kann, sind die rückerstattungspflichtigen Kosten von den Heimatgemeinden zu gleichen Teilen zu tragen.
-
 1) Fassung gemäss RRV vom 29. August 1995.
 2) SR 851.1
 
 8
 
-2/2008
+1/2011
 
 Sozialhilfe - RRV
 
@@ -505,7 +510,7 @@ nuar 2008.
 durch § 26 RRV über die Tätigkeit der vormundschaftlichen
 Behörden vom 3. Dezember 1991; 211.241.
 
-2/2008
+1/2011
 
 9
 
@@ -550,25 +555,24 @@ Als Aufenthaltskosten werden anerkannt:
 2. das anerkannte Restdefizit im Zeitpunkt der Rechnungsstellung;
 3. im Einzelfall angeordnete Therapien;
 4. vom Heim durchgeführte Lager und Ferienaktivitäten.
-2
-Nicht anerkannt als Aufenthaltskosten werden:
-1. das Taschengeld;
-2. die Kleideranschaffungen;
+
 1) Fassung gemäss RRV vom 12. März 2002.
 2) 850.1
 3) Eingefügt durch RRV vom 29. August 1995.
 
 10
 
-2/2008
+1/2011
 
 Sozialhilfe - RRV
 
-3.
-
 850.11
 
-weitere individuelle Leistungen.
+Nicht anerkannt als Aufenthaltskosten werden:
+1. das Taschengeld;
+2. die Kleideranschaffungen;
+3. weitere individuelle Leistungen.
+2
 
 § 28c 1)
 Als eigene Mittel und Leistungen Dritter werden insbesondere angerechnet:
@@ -586,17 +590,11 @@ und Soziales bestimmt.
 2
 Unterhalts- und Unterstützungsbeiträge werden in dem Masse berücksichtigt, wie sie effektiv geltend gemacht werden können.
 § 28e 1)
-1
 Über die Finanzierung eines Heimaufenthaltes und die Leistung einer
 Kostengutsprache entscheidet die Fürsorgebehörde.
 2)2 Kostengutsprachen für ausserkantonale Hospitalisationen erteilt der
 Kantonsarzt. Verfahren und Voraussetzungen richten sich nach den kantonalen Ausführungsbestimmungen zum Bundesgesetz über die Krankenversicherung.
-§ 28f 1)
 1
-Macht die Fürsorgebehörde für die Heimplazierung Kantonsbeiträge
-geltend, hat sie vor dem Beschluss über die Heimplazierung oder die
-Zusprechung einer Kostengutsprache beim kantonalen Fürsorgeamt ein
-Gesuch zur Genehmigung einzureichen.
 
 Anrechenbare
 Beiträge
@@ -606,19 +604,30 @@ Beiträge
 
 Zuständigkeit
 
-Kantonsbeiträge
-
 1) Eingefügt durch RRV vom 29. August 1995.
 2) Fassung gemäss RRV vom 2. November 1999.
 
-2/2008
+1/2011
 
 11
 
 850.11
 
+Kantonsbeiträge
+
+Abrechnung
+
+Nicht versicherte
+Ausländer
+
 Sozialhilfe - RRV
 
+§ 28f 1)
+1
+Macht die Fürsorgebehörde für die Heimplazierung Kantonsbeiträge
+geltend, hat sie vor dem Beschluss über die Heimplazierung oder die
+Zusprechung einer Kostengutsprache beim kantonalen Fürsorgeamt ein
+Gesuch zur Genehmigung einzureichen.
 2
 Dem Gesuch sind die erforderlichen Unterlagen wie Fachbericht,
 Beschreibung der Institution, Tageskosten, voraussichtliche Aufenthaltsdauer und der Beschluss der Fürsorgebehörde über die anrechenbaren
@@ -627,12 +636,6 @@ Leistungen Dritter beizulegen.
 3
 Können die erforderlichen Unterlagen nicht rechtzeitig beigebracht werden, kann das Kantonale Fürsorgeamt die Kantonsbeiträge provisorisch
 zusichern.
-
-Abrechnung
-
-Nicht versicherte
-Ausländer
-
 § 28g 1)
 1
 Die Fürsorgebehörde hat dem Kantonalen Fürsorgeamt für die Kantonsbeiträge quartalsweise Rechnung zu stellen. Die Rechnung muss innert 60
@@ -658,14 +661,13 @@ dem Kantonalen Fürsorgeamt zur Genehmigung einzureichen.
 4
 Ist die Kostenpflicht ungewiss, hat die Fürsorgebehörde vorsorglich ein
 Gesuch zu stellen.
-
 1) Eingefügt durch RRV vom 29. August 1995.
 2) 850.1
 3) SR 851.1
 
 12
 
-2/2008
+1/2011
 
 Sozialhilfe - RRV
 
@@ -692,15 +694,16 @@ langfristig gesichert erscheint.
 § 29a 1)
 1
 Einrichtungen, die erwachsene Menschen mit Behinderung betreuen und
-bis anhin vom Bundesamt für Sozialversicherungen (BSV) Betriebs- und
-Investitionsbeiträge erhalten haben, können für die Zeit ab Inkrafttreten
-der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) während dreier Jahre beim kantonalen
-Fürsorgeamt ein Gesuch um Ausrichtung eines Betriebs− und Investitionsbeitrages stellen.
+bis 2008 vom Bundesamt für Sozialversicherungen (BSV) Betriebs- und
+Investitionsbeiträge erhalten haben, können bis zur Neuregelung der
+Finanzierung beim kantonalen Fürsorgeamt ein Gesuch um Ausrichtung
+eines Betriebs- und Investitionsbeitrages stellen.
 2
-Die Voraussetzungen für die Ausrichtung eines Betriebs− und Investitionsbeitrages richten sich nach den bisherigen Kriterien beziehungsweise Kreisschreiben des BSV und basieren auf dem jeweiligen
-Tagesansatz-Vertrag einer Einrichtung gemäss Entlastungsprogramm des
-Bundes (TAEP). Das kantonale Fürsorgeamt bezeichnet die massgebenden Richtlinien und erlässt übergangsrechtliche Weisungen für die
-Abgeltung und Auszahlung.
+Die Voraussetzungen für die Ausrichtung eines Betriebs- und Investitionsbeitrages richten sich nach den bisherigen Kriterien beziehungsweise
+Kreisschreiben des BSV und basieren auf dem jeweiligen TagesansatzVertrag einer Einrichtung gemäss Entlastungsprogramm des Bundes
+(TAEP) ohne Teuerungsausgleich. Das kantonale Fürsorgeamt bezeichnet
+die massgebenden Richtlinien und erlässt übergangsrechtliche Weisungen
+für die Abgeltung der Auszahlung.
 
 850.11
 
@@ -711,11 +714,12 @@ Voraussetzungen
 Betriebs- und
 Investitionsbeitrag
 
-1) Fassung gemäss RRV vom 13. November 2007, in Kraft gesetzt auf den 1. Ja-
+1) Fassung
 
-nuar 2008.
+gemäss RRV vom 30. November 2010, in Kraft gesetzt auf den
+1. Januar 2011.
 
-2/2008
+1/2011
 
 13
 
@@ -769,7 +773,7 @@ nuar 2008.
 
 14
 
-2/2008
+1/2011
 
 Sozialhilfe - RRV
 
@@ -831,7 +835,7 @@ Verfahren
 2) Jetzt Interkantonale Vereinbarung für soziale Einrichtungen IVSE; 850.6.
 3) Fassung gemäss RRV vom 26. Februar 1991.
 
-2/2008
+1/2011
 
 15
 
@@ -890,7 +894,7 @@ günstiger ist.
 
 16
 
-2/2008
+1/2011
 
 Sozialhilfe - RRV
 
@@ -944,6 +948,6 @@ Regelung
 5) Fassung gemäss RRV vom 6. August 2007.
 6) 850.6
 
-2/2008
+1/2011
 
 17
