@@ -3,21 +3,19 @@ jurisdiction: "SZ"
 number: "531.110"
 title: "Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und Elementarschäden"
 lang: "de"
-version: "1995-11-01"
-source: "https://www.lexfind.ch/tolv/82852/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16786"
 format: "pdf"
 ---
 
 531.110
 Verordnung über die obligatorische Versicherung der Gebäude gegen Feuer- und
-1
-Elementarschäden
+Elementarschäden 1
 (Vom 25. März 1981)
 
 Der Kantonsrat des Kantons Schwyz,
-gestützt auf § 77 des Einführungsgesetzes zum schweizerischen Zivilgesetz2
-buch, auf Antrag des Regierungsrates,
+gestützt auf § 77 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch,2 auf Antrag des Regierungsrates,
 
 beschliesst:
 §1
@@ -25,7 +23,6 @@ beschliesst:
 Grundsatz
 
 1
-
 Die Eigentümer sind verpflichtet, Gebäude und andere Anlagen des Hochbaus
 gegen Feuer- und Elementarschäden zu versichern, sofern der Versicherungswert
 des einzelnen Objektes Fr. 5000.- übersteigt.
@@ -39,17 +36,16 @@ betreibenden Versicherungsgesellschaften eine Vereinbarung ab.
 4
 Das Verwaltungsgericht entscheidet über Streitigkeiten, die sich zwischen den
 Vertragspartnern aus der Anwendung dieser Vereinbarung ergeben.
+
 §2
 
 Beginn der Versicherungspflicht
 
 Neubauten und Änderungen an bestehenden Bauten sind mit dem Beginn der
 Bauarbeiten zu versichern.
-§3
+§33
 
 Versicherungswert
-
-1
 
 Der Versicherungswert bestimmt sich nach Art. 49 des Bundesgesetzes über
 den Versicherungsvertrag.
@@ -59,6 +55,8 @@ Er wird auf Grund freier Vereinbarung zwischen Versicherer und Versicherungsnehm
 Ist eine Einigung nicht möglich, so setzt der Einzelrichter des Ortes, wo das zu
 versichernde Objekt liegt, den Versicherungswert im summarischen Verfahren
 fest.
+1
+
 §4
 
 Versicherungsschutz
@@ -70,7 +68,7 @@ Bundesamt für Privatversicherungswesen genehmigten Allgemeinen Versicherungsbed
 Prämientarif
 
 Anwendung finden die vom Bundesrat für Privatversicherungswesen genehmigten Feuerversicherungstarife.
-SRSZ 31.1.2000
+SRSZ 1.2.2011
 
 1
 
@@ -78,8 +76,6 @@ SRSZ 31.1.2000
 §6
 
 Versicherungskontrolle
-
-1
 
 Die Pfandgläubiger von versicherungspflichtigen Objekten sowie Dritte, die ein
 schützenswertes Interesse nachweisen, können beim Versicherungsnehmer
@@ -89,9 +85,9 @@ Weigerungsfall ordnet der Einzelrichter diese Einsichtnahme an.
 Die Pfandgläubiger sind im weitern gehalten, ihre Pfandrechte im Sinne von
 Art. 57 des Bundesgesetzes über den Versicherungsvertrag beim Versicherer
 anzumelden. Eine amtliche Versicherungskontrolle wird nicht geführt.
-§7
+1
 
-3
+§74
 
 Folgen bei Prämienausstand
 
@@ -104,7 +100,6 @@ samt Zinsen und Betreibungskosten zu bezahlen. Der Versicherer tritt das Forderu
 Folgen bei Vertragsauflösung
 
 1
-
 Wird ein bestehender Versicherungsvertrag ersatzlos aufgehoben oder der
 Versicherungswert ohne Einverständnis des Pfandgläubigers herabgesetzt, so
 benachrichtigt der Versicherer jene Pfandgläubiger, die ihm ihre Rechte gemeldet haben.
@@ -115,6 +110,7 @@ Pfandgläubiger.
 3
 Auf Begehren eines Pfandgläubigers ordnet der Einzelrichter im summarischen
 Verfahren die Zwangsversicherung an. Für die Nachprämie haftet der Versicherungsnehmer oder im Falle von § 7 die Gemeinde.
+
 §9
 
 Entschädigung
@@ -127,12 +123,12 @@ beim Einzelrichter sicherzustellen.
 Schutz des Pfandgläubigers
 
 1
-
 Hat der Versicherungsnehmer oder der Anspruchsberechtigte die Versicherungsleistung ganz oder teilweise verwirkt, so kann der Versicherer diese Einrede
 dem Pfandgläubiger nicht entgegenhalten.
 2
 Soweit der Pfandgläubiger aus der Versicherungsleistung befriedigt wird, tritt
 der Versicherer als Pfandgläubiger an dessen Stelle.
+
 § 11
 
 Strafbestimmung
@@ -153,39 +149,38 @@ Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieser Verordnung wird aufgehoben:
 a) das Gesetz betreffend die obligatorische Versicherung der Gebäude gegen
-4
-Feuerschaden vom 1. Februar 1917;
-5
-b) die Einführungsverordnung zu diesem Gesetz vom 11. September 1917.
+Feuerschaden vom 1. Februar 1917; 5
+b) die Einführungsverordnung zu diesem Gesetz vom 11. September 1917. 6
 § 14
 
 Inkrafttreten
 
 1
-
-Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Absatz 1 der
-Kantonsverfassung unterstellt.
+Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Absatz 1
+der Kantonsverfassung unterstellt.
 2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-6
-Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens.
+Der Regierungsrat bezeichnet den Zeitpunkt des Inkrafttretens. 7
 
 1
-
-GS 17-304 mit Änderung vom 26. Oktober 1994 (Abl 1995 590).
+GS 17-304 mit Änderungen vom 26. Oktober 1994 (GS 19-11) und vom 18. November 2009
+(JV, GS 22-82ah).
+2
 SRSZ 210.100.
 3
-Abs. 2 am 26. Oktober 1994 aufgehoben; in Kraft getreten am 1. November 1995 (Abl 1995
-1525).
+Abs. 3 in der Fassung vom 18. November 2009.
 4
-GS 9-139.
+Abs. 2 am 26. Oktober 1994 aufgehoben.
 5
-GS 9-145, GS 14-425.
+GS 9-139.
 6
-Am 1. Januar 1982 in Kraft getreten (GS 17-306).
-2
+GS 9-145, GS 14-425.
+7
+Am 1. Januar 1982 in Kraft getreten (GS 17-306). Änderungen vom 26. Oktober 1994 sind am
+1. November 1995 (Abl 1995 1525) und vom 18. November 2009 am 1. Januar 2011 (Abl
+2010 1508) in Kraft getreten.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2011
 
 3
