@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "744.2"
 title: "Vereinbarung über ein gemeinsames regionales Arbeitsvermittlungszentrum der Kantone Obwalden und Nidwalden"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/64087/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12253"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 744.2 Vereinbarung über ein gemeinsames regionales Arbeitsvermittlungszentrum der
 Kantone Obwalden und Nidwalden
 vom 15. Januar 1996 1
-Die Kantone Obwalden und Nidwalden
+Die Kantone Obwalden und Nidwalden,
 in Ausführung der Artikel 85b und 85c des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die
 Insolvenzentschädigung vom 25. Juni 1982 (Arbeitslosenversicherungsgesetz, AVIG) 2 sowie Artikel 119a und 119b
 der Verordnung über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 31. August 1983
@@ -64,7 +64,7 @@ die Einstellung in der Anspruchsberechtigung;
 h)
 
 die Zustimmung zu Kursbesuchen, Einarbeitungszuschüssen, Ausbildungszuschüssen und
-Vorruhestandszuschüssen und zur Ausrichtung von Leistungen für Arbeiten ausserhalb der Wohnorts-region;
+Vorruhestandszuschüssen und zur Ausrichtung von Leistungen für Arbeiten ausserhalb der Wohnortsregion;
 
 i)
 
@@ -195,11 +195,11 @@ Kommission legt den Turnus fest.
 
 Art. 8
 
-Rechtsmittel
+Rechtsmittel 12
 
-Beschwerden gegen Verfügungen und Entscheide des RAV sind innert 30 Tagen seit Eröffnung schriftlich und
-begründet bei dem nach kantonalem Recht zuständigen Gericht des Wohnsitzkantons des Verfügungsadressaten
-einzureichen. Massgebend ist der Wohnsitz im Zeitpunkt der Verfügung des RAV.
+Beschwerden gegen Einspracheentscheide des RAV sind innert 30 Tagen seit Eröffnung schriftlich und begründet dem
+zuständigen Gericht nach Art. 58 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts 11
+einzureichen.
 III.
 
 FINANZIERUNG
@@ -282,3 +282,12 @@ Art. 119b Abs. 4 AVIV
 10
 
 A 2003, 1495; vom Landrat genehmigt am 22. Oktober 2003, A 2003, 1487, A 2004, 56; in Kraft seit 1. Januar 2004
+
+11
+
+SR 830.1
+
+12
+
+A 2011, 1417; vom Regierungsrat Obwalden genehmigt am 27. September 2011 und vom Regierungsrat Nidwalden
+genehmigt am 18. Oktober 2011; in Kraft seit 1. November 2011
