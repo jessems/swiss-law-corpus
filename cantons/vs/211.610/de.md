@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.610"
 title: "Verordnung betreffend die Einführung des Grundbuches im Kanton Wallis"
 lang: "de"
-version: "1966-11-01"
-source: "https://www.lexfind.ch/tolv/96352/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/96354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19008"
 format: "pdf"
 ---
@@ -13,9 +13,10 @@ format: "pdf"
 -1-
 
 Verordnung
-betreffend die Einführung des
-Grundbuches im Kanton Wallis
+betreffend die Einführung des Grundbuches im
+Kanton Wallis
 vom 9. Dezember 1919
+_______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
 in Vollziehung des Artikels 942 ff., des Artikels 40, Absatz 2 des Schlusstitels
@@ -111,10 +112,8 @@ Bei Miteigentum an einem Grundstück soll das Blatt alle Miteigentümer mit
 dem jedem von ihnen zukommenden Anteil erwähnen.
 
 211.610
--41
-
-Art. 16
-Aufgehoben.
+-4Art. 16
+…1
 Art. 17
 Der im Artikel 7 vorgesehene Lokalausschuss wird für die Gebäulichkeiten
 die Umwandlung des Eigentums der Stockwerke in Miteigentum mit Nutzungsdienstbarkeit anstreben.
@@ -144,6 +143,11 @@ Grundstückblätter. Der Gemeinderat hat ihm alle zu dieser Prüfung nötigen
 Angaben zur Verfügung zu stellen.
 Art. 24
 Der Ausschuss ist gleichfalls mit der Erledigung der Anstände und Einsprachen beladen.
+
+1
+
+Aufgehoben durch die Änderung vom 13. Sept. 1966. In Kraft seit dem1. Nov. 1966
+(GS/VS 1966, 178)
 
 211.610
 -5Art. 25
@@ -215,8 +219,7 @@ c) den Namen und Wohnort und eine genügende Bezeichnung des ursprünglichen und
 -7d) die Angabe des Forderungstitels oder der Forderungsurkunde mit Bezeichnung ihres Datums und der Nummer, unter der das Pfandrecht in den öffentlichen Hypothekarbüchern eingeschrieben ist;
 e) die genaue Bezeichnung des verpfändeten Grundstückes nach Lage (Gemeinden, Gemeindegebiet, besondere Bezeichnung), Beschaffenheit, Flächeninhalt, Herkunft und Begrenzung und, wo möglich, mit Angabe der
 Flur- und Parzellennummer.
-Diese Eingaben sind von der Stempelgebühr befreit (Art. 282
-Einführungsgesetz).
+Diese Eingaben sind von der Stempelgebühr befreit (Art. 282 Einführungsgesetz).
 Art. 36
 Die Hypothekarverwalter oder die vom Staatsrate eigens hiefür ernannten
 Beamten haben in jedem Hypothekarkreise von Amtes wegen und unter Mitwirkung der Berechtigten und Belasteten die gemachten Eingaben zu prüfen,
@@ -227,8 +230,7 @@ des Grundbuches es erfordert.
 Die Hypothekarverwahrer und besondern Beamten sind berechtigt, die Vorlegung der Originaltitel oder beglaubigter Abschriften derselben zu verlangen
 und haben dafür Empfangsbescheinigung auszustellen.
 Falls diese Vorlegung nicht erfolgt, kann in Gemässheit der Bestimmungen
-des Artikels 976, Absatz 3 ZGB, vorgegangen werden (Art. 284
-Einführungsgesetz).
+des Artikels 976, Absatz 3 ZGB, vorgegangen werden (Art. 284 Einführungsgesetz).
 Art. 37
 Nachdem die dinglichen Rechte vorläufig bereinigt und festgesetzt worden
 sind, werden sie für jedes einzelne Grundstück auf das für dasselbe hergestellte Blatt (Grundstückblatt) in den dazu bestimmten besondern Abteilungen
@@ -273,8 +275,7 @@ Der Entscheid wird den Beteiligten mittelst eingeschriebenen Briefes zugestellt,
 länger als zweimonatigen Frist, innerhalb welcher diejenigen, die sich durch
 die Entscheidung verletzt glauben, beim ordentlichen Richter der gelegenen
 Sache Klage erheben können.
-Der gesetzliche Versöhnungsversuch fällt weg.
-Die Einspruchsklagen sind im ordentlichen Prozessverfahren zu erledigen.
+Die Schweizerische Zivilprozessordnung ist anwendbar.2
 Der Richter macht dem Hypothekarverwahrer und nach Anlegung des Grundbuches dem Grundbuchverwalter von der rechtskräftig gewordenen Entscheidung von Amtes wegen Mitteilung, worauf die definitive Eintragung erfolgt
 (Art. 288 Einführungsgesetz).
 Art. 42
@@ -284,10 +285,14 @@ Art. 43
 Nach Fertigstellung der Grundstückverzeichnisse und Grundstückblätter sind
 die zur Eintragung einlaufenden Rechtsgeschäfte schon vor der Anlegung des
 Grundbuches in die Grundbuchblätter in gleicher Weise aufzunehmen, wie sie
-später in das Grundbuch des Zivilgesetzbuches eingetragen werden.
+2
+
+Fassung gemäss Art. 10 Ziff. 8 des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EGZPO) vom 11. Feb. 2009. In Kraft seit 1. Jan. 2011 (Abl. Nr.
+26/2010)
 
 211.610
--9Diese Eintragung ersetzt die bisherigen Inskriptionen und Transkriptionen, ist
+-9später in das Grundbuch des Zivilgesetzbuches eingetragen werden.
+Diese Eintragung ersetzt die bisherigen Inskriptionen und Transkriptionen, ist
 aber auch noch in den bisherigen Registern mit bestimmten Datum anzumerken.
 Die Belege, auf deren Vorlegung hin die Eintragungen in die Grundstückblätter vorgenommen werden, sollen in gleicher Weise geordnet und aufbewahrt
 werden wie die Belege für die Eintragungen in das Grundbuch des Zivilgesetzbuches (Art. 290 Einführungsgesetz).
@@ -318,10 +323,11 @@ Miteigentum in Verbindung mit Dienstbarkeit gemäss Artikel 781 ZGB, umzuwandeln
 Das Nähere hierüber wird bei der Anlegung des Grundbuches durch den Bund
 oder Kanton angeordnet werden.»
 «Art. 269: – Sind solche nach den neuen Recht unzulässige dingliche Rechte
-aus irgend einem Grunde untergegangen, so können sie nicht mehr neu begründet werden.»
+aus irgend einem Grunde untergegangen, so können sie nicht mehr neu be-
 
 211.610
-- 10 «Art. 270: – Solange die verschiedenen Stockwerke eines Hauses verschiedenen Eigentümern angehören, verbleiben die einschlägigen Bestimmungen des
+- 10 gründet werden.»
+«Art. 270: – Solange die verschiedenen Stockwerke eines Hauses verschiedenen Eigentümern angehören, verbleiben die einschlägigen Bestimmungen des
 Zivilgesetzbuches des Kantons Wallis in Kraft.»
 «Art. 271: – Bestehende Eigentumsrechte an einzelnen Bäumen auf fremden
 Boden können jederzeit vom Bodeneigentümer gegen eine durch den Richter
@@ -365,19 +371,11 @@ fünfzehn Tagen seit Zustellung des Entscheides erfolgen.
 Art. 53
 Schlussbestimmungen
 Das Finanzdepartement ist mit dem Vollzug der vorliegenden Verordnung
-beauftragt, die nach Genehmigung durch den Bundesrat in Kraft tritt.
+beauftragt, die nach Genehmigung durch den Bundesrat in Kraft tritt.3
 So beschlossen im Staatsrate zu Sitten, den 9. Dezember 1919, um durch Einrücken im Amtsblatt veröffentlicht zu werden.
 Der Präsident des Staatsrates: E. Delacoste
 Der Staatskanzler: Osw. Allet
-Titel und Änderungen
-Publikation
-V betreffend die Einführung des Grundbuches im Kanton Wallis vom 9. Dezember
-GS/VS 1919, 475
-1919
-1
-Änderung vom 13. September 1966: a.: Art. 16 GS/VS 1966, 178
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlauf
 
-In Kraft
-9.12.1919
-1.11.1966
+3
+
+Inkrafttreten am 9. Dez. 1919 (GS/VS 1919, 475)
