@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/100400/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/100408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.07.2009 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2011 (en vigueur)
 
 RÈGLEMENT
 organique du Tribunal cantonal
@@ -42,13 +42,13 @@ SECTION I
 
 COUR PLÉNIÈRE
 
-Art. 2
-
-Constitution du Tribunal cantonal
+Constitution du Tribunal cantonal 5
 a) Au début de la législature
 1
 Après sa réélection et l'assermentation de ses membres, le Tribunal cantonal prend séance en Cour plénière pour élire son
 président et son vice-président et constituer ses cours et sections pour l'année qui suit la réélection.
+Art. 2
+
 2
 
 Il procède en outre à la désignation, pour cinq ans :
@@ -58,15 +58,15 @@ c.
 d.
 e.
 
-du président de la Chambre des avocats et de son suppléant (art. 9 LPAv) ;
-du président de la Chambre des agents d'affaires brevetés et de son suppléant (art. 54 LPAg) ;
-des trois membres de la délégation prévue à l'article 30, alinéa 3 CPP ;
+du président de la Chambre des avocats et de son suppléant (art. 9 LPAv A) ;
+du président de la Chambre des agents d'affaires brevetés et de son suppléant (art. 54 LPAg B) ;
+...
 du juge compétent en matière de rectification des dossiers de police judiciaire (art. 8b de la loi du 1er
-décembre 1980 sur les dossiers de police judiciaire) ;
+décembre 1980 sur les dossiers de police judiciaire C) ;
 des trois membres de l'organe de conciliation et d'arbitrage prévu par la loi du 12 novembre 2001 sur le
-personnel de l'Etat de Vaud (art. 53 LPers-VD).
+personnel de l'Etat de Vaud (art. 53 LPers-VD) D.
 
-b) Pour chaque année
+b) Pour chaque année 5
 Art. 3
 1
 Lors de l'une des dernières séances de chaque année, la Cour plénière, statuant pour l'année suivante :
@@ -76,12 +76,13 @@ a.
 suppléant ;
 b. constitue ses cours et sections ;
 c. désigne les membres de l'autorité de surveillance ;
-d. désigne hors la Cour administrative :
-– un juge délégué aux tribunaux d'arrondissement et au Tribunal des baux ;
-– un juge délégué au Tribunal des mineurs et à l'Office du juge d'application des peines ;
-– un juge délégué à l'Office du juge d'instruction cantonal et aux offices d'instruction pénale ;
+d. désigne hors la Cour administrative:
+– un juge délégué à la Chambre patrimoniale cantonale, aux tribunaux d'arrondissement et au Tribunal des
+baux ;
+– un juge délégué au Tribunal des mineurs et au Tribunal des mesures de contrainte et juge d'application des
+peines ;
 – un juge délégué aux justices de paix ;
-– un juge délégué aux offices des poursuites et faillites et à l'Office cantonal du registre du commerce ;
+– un juge délégué aux offices des poursuites et des faillites et à l'Office cantonal du registre du commerce ;
 e. attribue les juges suppléants aux sections du Tribunal cantonal.
 2
 Lorsqu'un juge quittant sa charge est remplacé en cours d'année, la Cour plénière décide des mutations éventuelles et de
@@ -110,41 +111,42 @@ R. organique du Tribunal cantonal
 En cas d'empêchement, un membre de la Cour administrative est remplacé par le suppléant ou, à son défaut, par un autre
 juge, dans l'ordre d'élection.
 Art. 6
-Attributions juridictionnelles 2
+Attributions juridictionnelles 2, 5
 1
 La Cour administrative statue :
 a.
 b.
 c.
 
-sur les récusations (art. 42ss CPC, 22 et 47 LVLP, 29ss CPP, 9ss LPA-VD) ;
-sur la récusation du président de la Chambre des avocats (art. 13 LPAv) ;
-sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg).
+sur les récusations (art. 50, al. 2 CPC A, 4a, al. 2 LVCPP B, 8a, al. 3, 5 et 7 CDPJ C, 22 LVLP D, 9 ss LPA-VD
+E
+);
+sur la récusation du président de la Chambre des avocats (art. 13 LPAv F) ;
+sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg G).
 
 SECTION III
 
 PRÉSIDENT DU TRIBUNAL CANTONAL
 
 Art. 7
-Attributions juridictionnelles
+Attributions juridictionnelles 5
 1
-Outre ses compétences administratives (art. 39 RAOJ), le président du Tribunal cantonal est compétent pour :
+Outre ses compétences administratives (art. 39 RAOJ A), le président du Tribunal cantonal est compétent pour :
 a.
+b.
+c.
+d.
 
 transmettre les demandes d'entraide judiciaire adressées à une autorité de la Confédération, d'un autre canton ou
-d'un Etat étranger, en matière civile et de poursuite (art. 119, al. 1 LOJV) ;
-b. refuser, le cas échéant, l'exécution d'une demande d'entraide judiciaire en matière civile émanant de l'une de ces
+d'un Etat étranger, en matière civile et de poursuite (art. 194 ss CPC) ;
+refuser, le cas échéant, l'exécution d'une demande d'entraide judiciaire en matière civile émanant de l'une de ces
 autorités ;
-c. désigner les avocats et les agents d'affaires brevetés commis d'office (art. 15 LAJ) ;
-d. statuer, en matière civile :
-– sur les recours contre la décision de toute juridiction autre que la Cour civile arrêtant le montant des
-dépens (art. 94, al. 2 CPC) ou celui des frais et honoraires de l'expert (art. 242 CPC) ;
-– sur les recours sur frais lorsqu'ils ne relèvent pas de la cour compétente sur le fond (art. 23, al. 3 du tarif
-du 4 décembre 1984 des frais judiciaires en matière civile) ;
-– sur les recours contre les décisions fixant les indemnités et les débours en matière d'assistance judiciaire
-(art. 17a, al. 4 LAJ).
+...
+...
+
 2
-Le président du Tribunal cantonal fait partie du Bureau de l'assistance judiciaire (art. 6 LAJ).
+
+…
 
 SECTION IV
 
@@ -211,10 +213,6 @@ cause importante ou de principe.
 
 Sont réservés les articles 27 et suivants.
 
-Tribunal cantonal
-
-173.31.1
-
 Cursus 2
 a) Présidents et vice-présidents de cour ou de section
 1
@@ -225,6 +223,7 @@ Art. 13
 
 Pour être nommé, un président doit avoir auparavant fonctionné comme membre de la cour ou de la section.
 
+Tribunal cantonal
 3
 
 Les charges de président et de vice-président prennent fin en principe après deux ans.
@@ -232,6 +231,8 @@ Les charges de président et de vice-président prennent fin en principe après 
 4
 
 Après avoir terminé sa présidence, le juge qui l'a assumée reprend place dans la cour ou la section.
+
+173.31.1
 
 5
 
@@ -259,7 +260,7 @@ Art. 15
 1
 Le juge qui n'est plus membre de la Cour administrative peut, à son choix, reprendre place dans les cours ou sections
 auxquelles il était affecté précédemment ou demander à changer aux conditions de l'article 14.
-d) Préséance
+d) Préséance 5
 Art. 16
 1
 Le rang des juges cantonaux selon l'article 60 LOJV Adétermine :
@@ -267,43 +268,24 @@ a.
 b.
 
 l'ordre dans lequel ils sont énumérés dans le tableau général de composition des cours et sections (art. 9) et dans
-la désignation de la composition de la cour figurant en tête d'un jugement ou d'un arrêt (art. 300, al. 1, litt. a
-CPC Bet 452, litt. a CPP) ;
+la désignation de la composition de la cour figurant en tête d'un jugement ou d'un arrêt (art. 238, al. 1, litt. a
+CPC B) ;
 l'ordre des places et l'ordre de la délibération (art. 63) en Cour plénière.
 
 Art. 17
-Cour de cassation pénale
+Cour d'appel pénale 5
 1
-La Cour de cassation pénale exerce les attributions prévues à l'article 79 LOJV Aet statue, en outre, sur tout recours au
-Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une autre section.
+La Cour d'appel pénale exerce les attributions prévues à l'article 79 LOJV A.
 Art. 18
-Chambre des recours
+Chambre des recours civile 5
 1
-La Chambre des recours prononce sur les recours énumérés à l'article 73 LOJV A, ainsi qu'en matière d'arbitrage
-(art. 36 et 41 du concordat sur l'arbitrage Bet 191 al. 2 LDIP C).
+La Chambre des recours civile prononce sur les recours formés en application de l'article 319 CPC A, ceux énumérés à
+l'article 73 LOJV B, ainsi qu'en matière d'arbitrage (art. 110, al. 3 CDPJ C).
 2
 
-Elle est subdivisée en deux sections.
+...
 
-Art. 19
-1
-
-La première Chambre des recours statue sur les recours formés :
-a.
-b.
-
-dans les affaires de droit des obligations, y compris les causes d'expulsion en matière de baux à loyer et à
-ferme, et de droits réels ;
-en matière d'arbitrage, y compris les recours pour retard injustifié du tribunal arbitral (art. 17 du concordat sur
-l'arbitrage).
-
-Art. 20 3
-1
-
-La seconde Chambre des recours statue sur les recours formés dans les affaires de droit de la famille, de dévolution des
-successions (art. 519 à 586 CPC), d'expropriation, de droit de réponse et de rectification, ainsi que de modération des notes
-d'honoraires d'avocats, de notaires et d'agents d'affaires brevetés.
-2
+3
 
 Elle exerce les compétences du Tribunal cantonal comme autorité de surveillance et de recours en matière de :
 a.
@@ -311,24 +293,26 @@ b.
 c.
 
 registre du commerce (art. 85 LOJV, 7 de la loi sur le registre du commerce) ;
-registre de l'engagement du bétail (art. 85 LOJV, 8 LVCC et 6 du règlement du 29 septembre 1961 concernant
-l'engagement du bétail et la tenue des registres) ;
-mesures de contrainte en matière de droit des étrangers (art. 6b, 6c, 6g, 6h et 6k LVLSEE).
+registre pour l'engagement du bétail (art. 85 LOJV, 6 du règlement du 29 septembre 1961 concernant
+l'engagement du bétail et la tenue des registres D) ;
+mesures de contrainte en matière de droit des étrangers (art. 19 LVLEtr E).
 
-Art. 21
-1
+Art. 19 5
 
-Un juge qui a siégé dans une affaire comme président ou membre de la Cour civile ne peut être appelé à juger un recours
-porté, dans la même affaire, devant la Chambre des recours.
+…
 
-173.31.1
+Art. 20 3, 5
 
-R. organique du Tribunal cantonal
+…
+
+Art. 21 5
+
+…
 
 Art. 22
-Chambre des tutelles 1, 4
+Chambre des tutelles 1, 4, 5
 1
-La Chambre des tutelles est l'autorité de surveillance et de recours en matière de tutelle (art. 76 LOJV Aet 6 LVCC).
+La Chambre des tutelles est l'autorité de surveillance et de recours en matière de tutelle (art. 76 LOJV A).
 1bis
 
 En matière d'enlèvement international d'enfants, la Chambre des tutelles est l'instance cantonale judiciaire unique
@@ -341,14 +325,18 @@ Art. 23
 Cour civile
 1
 La Cour civile exerce les attributions que désigne l'article 74 LOJV A.
-Art. 24
+Art. 24 5
 1
 
-Hormis le président, chaque membre de la cour est désigné à tour de rôle pour diriger l'instruction préliminaire des causes
-(art. 260 CPC) et des mesures provisionnelles.
+Hormis le président, chaque membre de la cour est désigné à tour de rôle pour diriger l'instruction des causes et des
+mesures provisionnelles.
 2
 
 Le vice-président participe à ce tour de rôle dans une mesure réduite.
+
+173.31.1
+
+R. organique du Tribunal cantonal
 
 Art. 25
 Cour des poursuites et faillites
@@ -359,12 +347,13 @@ La Cour des poursuites et faillites a les attributions que désigne l'article 75
 A ce titre, elle est autorité de surveillance et de recours en matière de registre des pactes de réserve de propriété (art. 21 de
 l'ordonnance du 19 décembre 1910 concernant l'inscription des pactes de réserve de propriété B).
 Art. 26
-Tribunal d'accusation
+Chambre des recours pénale 5
 1
-Le Tribunal d'accusation a les attributions que désigne l'article 80 LOJV A.
+La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV Aet statue, en outre, sur tout recours au
+Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une autre section.
 2
 
-Il statue également sur les demandes de distraction de for en matière pénale (art. 22 CPP B).
+Elle statue également sur les demandes de distraction de for en matière pénale (art. 38, al. 2 CPP A).
 
 Art. 27
 Cour de droit administratif et public 2
@@ -421,8 +410,6 @@ Juge instructeur
 1
 Le juge auquel la cause est attribuée (art. 31) ordonne les mesures d'instruction nécessaires et préside la cour appelée à
 statuer.
-
-Tribunal cantonal
 2
 
 La cour appelée à statuer est composée conformément à l'article 33.
@@ -430,8 +417,6 @@ La cour appelée à statuer est composée conformément à l'article 33.
 3
 
 La composition de la cour est communiquée aux parties avant l'audience ou à la clôture de l'instruction.
-
-173.31.1
 
 Art. 33
 Composition de la cour
@@ -449,6 +434,10 @@ Les juges appelés à statuer en sus du juge instructeur sont désignés à tour
 4
 
 Les assesseurs ayant la même spécialité sont désignés à tour de rôle, sous réserve de leur disponibilité.
+
+173.31.1
+
+Tribunal cantonal
 
 Art. 34
 Coordination
@@ -506,23 +495,18 @@ Art. 38
 Les questions juridiques de principe et les changements de jurisprudence sont discutés entre tous les juges de la cour. La
 solution adoptée par la majorité des juges de la cour lie tous les juges et assesseurs.
 Art. 39
-Chambre des révisions civiles et pénales
+Cour d'appel civile 5
 1
-La Chambre des révisions civiles et pénales exerce les attributions que lui confère l'article 84 LOJV A.
+La Cour d'appel civile exerce les attributions que lui confère l'article 84 LOJV A.
 2
 
-Elle siège à cinq membres.
+...
 
-Art. 40
-1
+Art. 40 5
 
-Trois membres de la chambre n'appartenant pas à la Cour de cassation pénale forment la Commission de révision pénale
-(art. 461 CPP).
-
-173.31.1
 SECTION V
 
-R. organique du Tribunal cantonal
+…
 
 COMMISSIONS D'EXAMENS
 
@@ -557,6 +541,11 @@ Art. 43
 
 Le premier greffier est chef d'office au sens du règlement d'administration de l'ordre judiciaire A. Il assume la direction du
 greffe.
+
+173.31.1
+
+R. organique du Tribunal cantonal
+
 2
 
 En accord avec le président, il assure le recrutement, la formation et la gestion des emplois des greffiers et des autres
@@ -618,10 +607,6 @@ Art. 50
 
 Toute réclamation contre une autorité, un magistrat ou un collaborateur judiciaire est transmise à la Cour administrative.
 
-173.31.1
-
-Tribunal cantonal
-
 SECTION II
 
 AUDIENCES ET DÉLIBÉRATIONS
@@ -635,19 +620,10 @@ Le juge qui préside exerce la police de l'audience, à l'intérieur de la salle
 
 Il peut retirer la parole à l'avocat, à la partie ou au mandataire de celle-ci et, au besoin, faire évacuer la salle.
 
-Art. 52
-1
+Art. 52 5
 
-Sous réserve des dispositions spéciales du Code de procédure civile, les avocats ne plaident qu'une fois pour chaque cause
-principale ou incidente.
-2
+…
 
-Toutefois, la cour peut accorder la parole une seconde fois.
-
-3
-
-Le président peut, s'il le juge convenable et sauf opposition de la cour, déclarer la cause instruite et interrompre la
-plaidoirie.
 Art. 53
 1
 
@@ -670,6 +646,10 @@ La Cour plénière siège sur convocation du président ou à la demande de sept
 2
 
 Elle peut prendre ses décisions par voie de circulation.
+
+173.31.1
+
+Tribunal cantonal
 
 Art. 56
 1
@@ -716,11 +696,6 @@ Art. 64
 Quorum
 1
 La Cour plénière délibère valablement lorsque la majorité des membres au moins sont présents.
-
-173.31.1
-
-R. organique du Tribunal cantonal
-
 Art. 65
 Mode de décision
 1
@@ -756,41 +731,25 @@ auprès des juges et du greffier appelés à fonctionner dans cette affaire.
 
 Le juge atteste par sa signature apposée sur le dossier qu'il en a pris connaissance.
 
-Art. 68
-Cour de cassation pénale
-1
-La Cour de cassation pénale siège et délibère en audience publique sauf dans les cas :
-–
-–
+173.31.1
 
-de recours manifestement mal fondés (art. 431 CPP) ;
-de recours contre des jugements du Tribunal des mineurs ou de ses présidents (art. 88 LJPM), sous réserve des
-exceptions prévues à l'article 39, alinéa 2 DPMIN ;
-– de recours en matière de frais (art. 11 à 13 du tarif du 7 octobre 2003 des frais judiciaires pénaux) ;
-– de demande de réhabilitation (art. 500 CPP).
-2
-Elle délibère en outre à huis clos lorsqu'elle a ordonné des mesures d'instruction (art. 438a CPP).
-Art. 69
-Chambres des recours
-1
-Les Chambres des recours siègent et délibèrent à huis clos en procédure non contentieuse (art. 499, al. 1 CPC).
-Art. 70
-1
+R. organique du Tribunal cantonal
 
-La première Chambre des recours siège et délibère en audience publique, sauf pour :
-–
-–
-–
+Art. 68 5
 
-les recours manifestement mal fondés (art. 465, al. 1 CPC) ;
-les recours contre les ordonnances d'expulsion en matière de baux à loyer et à ferme (art. 28 LPEBL) ;
-les recours contre les jugements rendus par les tribunaux de prud'hommes ou leurs présidents, à moins que la
-Chambre des recours n'ait ordonné que des preuves soient administrées devant elle (art. 51 LJT).
+…
 
-Art. 71
-1
+Art. 69 5
 
-La seconde Chambre des recours siège en audience publique, le cas échéant, et délibère toujours à huis clos.
+…
+
+Art. 70 5
+
+…
+
+Art. 71 5
+
+…
 
 Art. 72
 Chambre des tutelles
@@ -807,28 +766,18 @@ Art. 73
 
 La Chambre statue toujours à huis clos.
 
-Art. 74
-1
+Art. 74 5
 
-En matière tutélaire, tout juge a le droit de faire inscrire son opinion motivée au procès-verbal. Cette opinion n'est pas
-mentionnée dans les expéditions de la décision.
-Art. 75
-Cour des poursuites et faillites
-1
-La Cour des poursuites et faillites siège et délibère en audience publique.
-2
+…
 
-Elle siège et délibère à huis clos lorsque le recours est manifestement mal fondé ou lorsqu'elle statue en qualité d'autorité
-supérieure de surveillance en matière de poursuites et faillites.
+Art. 75 5
 
-173.31.1
+…
 
-Tribunal cantonal
+Art. 76 5
 
-Art. 76
-Cour civile
-1
-La Cour civile siège en audience publique et délibère à huis clos.
+…
+
 Art. 77
 Cour de droit administratif et public et Cour des assurances sociales 2
 1
@@ -873,11 +822,29 @@ Art. 80
 Les procès-verbaux et jugements ou arrêts sont classés en onglets ou registres.
 
 Chapitre III
-Art. 81 2
+Art. 81
+
+2
 
 Disposition transitoire
 
 …
+
+Art. 81a 5
+1
+
+La Cour de cassation pénale et le Tribunal d'accusation, tels que régis par les articles 17 et 26 ROTC dans leur teneur en
+vigueur jusqu'au 31 décembre 2010, restent compétents pour statuer sur les recours soumis au Code de procédure pénale
+du 12 septembre 1967 (CPP-VD A).
+2
+
+La première et la seconde Chambre des recours, telles que régies par les articles 18 à 20 ROTC dans leur teneur en
+vigueur jusqu'au 31 décembre 2010, restent compétentes pour statuer sur les recours soumis au Code de procédure civile
+du 14 décembre 1966 (CPC-VD B).
+
+173.31.1
+
+Tribunal cantonal
 
 Chapitre IV
 
@@ -897,7 +864,7 @@ Tableau des modifications ( ROTC )
 173.31.1
 
 en vigueur
-Etat au 01.07.2009
+Etat au 01.01.2011
 
 Règlement organique du Tribunal cantonal (ROTC )
 
@@ -1179,14 +1146,11 @@ Art. 6
 lien vers article
 
 Comm. A : Code de procédure civile du 14.12.1966 ( RSV 270.11)
-Comm. B : Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
-Comm. B : Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (RSV 312.01)
-Comm. C : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. B : Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
 Comm. C : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
 Comm. D : Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
 poursuite pour dettes et la faillite ( RSV 280.05)
-Comm. E : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. E : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 Comm. F : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
 Comm. G : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés ( RSV 179.11)
 
@@ -1213,6 +1177,7 @@ Art. 16
 lien vers article
 
 Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+
 Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
 Art. 17
@@ -1261,13 +1226,14 @@ Art. 26
 lien vers article
 
 Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
-Comm. B : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 27
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 30
 
@@ -1279,13 +1245,13 @@ Art. 36
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 37
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 39
 
@@ -1315,7 +1281,7 @@ Art. 77
 
 lien vers article
 
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 79
 
@@ -1327,5 +1293,6 @@ Art. 81a
 
 lien vers article
 
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 Comm. B : Code de procédure civile du 14.12.1966 ( RSV 270.11)
