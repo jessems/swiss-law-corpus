@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "181.1"
 title: "Loi d'organisation judiciaire"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/46497/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8719"
 format: "pdf"
 ---
@@ -29,13 +29,12 @@ Champ
 d'application
 
 Art. 2 1 La présente loi s’applique au Tribunal cantonal, au Tribunal de
-première instance, aux juges d’instruction et au Ministère public.
+première instance et au Ministère public.8)
 2
 
 Elle s’applique au Conseil de prud’hommes, au Tribunal des baux à loyer
 et à ferme et au Tribunal des mineurs, pour autant que la législation
 spéciale n’y déroge pas.
-
 Terminologie
 
 Art. 3 Les termes désignant des personnes s’appliquent indifféremment
@@ -49,65 +48,61 @@ Art. 4 La justice en matière constitutionnelle, administrative, civile et péna
 est rendue par :
 a) le Tribunal cantonal;
 b) le Tribunal de première instance;
-c) les juges d’instruction;
+c) …9)
 d) le Ministère public;
 e) le Tribunal des mineurs.
 
 Fonctions
 judiciaires
 
-Art. 5 Le pouvoir judiciaire est exercé par les magistrats, les assesseurs et
-les suppléants de l’ordre judiciaire.
+Art. 59)
 
 1
 
 181.1
 
-Définitions
-générales
+Effectifs
+
+Art. 68) 1 Le Parlement fixe, par voie d'arrêté, dans les limites de la
+présente loi, les effectifs des juges et des procureurs attribués aux autorités
+judiciaires.
 
 Eligibilité et
 élection
 a) Eligibilité
 
-Art. 6 1 Les personnes qui exercent à titre professionnel et les juges non
-permanents du Tribunal cantonal ont seuls qualité de magistrat de l’ordre
-judiciaire au sens de la présente loi (dénommé ci-après : "magistrat").
+Art. 77) 1 Est éligible en qualité de juge et de procureur toute personne
+ayant l'exercice des droits civils et des droits politiques en matière
+cantonale, titulaire d'un brevet d'avocat délivré par un canton suisse ou du
+brevet de notaire de la République et Canton du Jura.
 2
 
-Les juges non professionnels ont qualité d’assesseur des tribunaux.
+Les juges suppléants ou extraordinaires, ainsi que les procureurs
+extraordinaires, ne sont pas tenus d'être domiciliés dans le canton.
 
-3
-
-Les juges qui exercent occasionnellement ont qualité de suppléant.
-
-Art. 7 1 Sont éligibles en qualité de magistrat les citoyens suisses ayant
-l'exercice des droits civils, titulaires du brevet d'avocat ou de notaire de la
-République et Canton du Jura.
-2
-
-Sont également éligibles les citoyens suisses ayant l'exercice des droits
-civils, titulaires d'un brevet d'avocat d'un autre canton lorsque :
-a) ils peuvent justifier de l'exercice régulier du Barreau dans le Canton
-pendant cinq ans au moins ou
-b) ils ont exercé une activité juridique dans un tribunal jurassien ou dans
-l’administration du Canton ou d’une commune jurassienne pendant cinq
-ans au moins.
-3
-
-Les assesseurs des tribunaux doivent avoir l’exercice des droits civils et
-des droits politiques en matière cantonale.
 b) Election; âge
 limite; période de
 fonction
 
-Art. 8 1 Les magistrats, les assesseurs et les suppléants sont élus par le
-Parlement pour quatre ans. Ils sont rééligibles. Ils ne peuvent exercer leur
-fonction au-delà du mois qui suit l’âge de 65 ans révolus.
+Art. 87) 1 Les juges et les procureurs sont élus par le Parlement pour la
+durée de la législature. Ils sont rééligibles.
 2
 
+Les juges permanents et les procureurs ne peuvent exercer leur fonction
+au-delà du mois au cours duquel ils atteignent l'âge de 65 ans. Les juges
+suppléants ne peuvent exercer leur fonction au-delà du mois au cours
+duquel ils atteignent l'âge de 70 ans.
+
+3
+
 La période de fonction débute le premier janvier de l’année qui suit
-l’élection et se termine le 31 décembre de la quatrième année.
+l’élection et se termine le 31 décembre de la dernière année de la
+législature.
+
+4
+
+Les postes vacants sont repourvus pour le reste de la période.
+
 c) Vacance
 pendant la
 période de
@@ -122,28 +117,24 @@ a) Taux
 d'occupation des
 magistrats
 
-Art. 10 1 Les magistrats exercent leur fonction à plein temps ou à mi-temps.
-2
-
-Le cas des juges non permanents du Tribunal cantonal est réservé.
-
-3
-
-L'exercice à mi-temps de la fonction de magistrat est réglé par voie
-d'ordonnance.
-
-2
-
-181.1
+Art. 108) 1 Les juges permanents et les procureurs exercent leur fonction à
+plein temps ou à temps partiel.
 
 b) Devoirs
 généraux
 
+2
+
+Le Gouvernement règle, par voie d'ordonnance, l'exercice de la fonction à
+temps partiel.
 Art. 11 1 Le juge est indépendant et impartial.
 2
 
 Il agit avec célérité.
 
+2
+
+181.1
 3
 
 Il lui est interdit de conférer avec les parties sur l’objet du procès. Il peut
@@ -154,10 +145,17 @@ Au besoin, il accomplit les devoirs de sa charge au-delà de l’horaire
 ordinaire de travail.
 5
 
+Il tient à jour et perfectionne sa connaissance du droit.
+
+Responsabilité
+pénale
+
+Art. 11a10) Les juges et les procureurs ne peuvent être l'objet de poursuites
+pénales pour violation des devoirs de leur charge qu'avec l'autorisation du
+Parlement.
+
 c) Activités
 incompatibles
-
-Il tient à jour et perfectionne sa connaissance du droit.
 
 Art. 12 1 Sont incompatibles avec la fonction judiciaire les activités qui
 entravent l’accomplissement normal de la charge, risquent de mettre en
@@ -166,8 +164,9 @@ la confiance du public dans
 l’impartialité de la justice.
 2
 
-La fonction de magistrat est incompatible avec l'exercice du Barreau, à
-l'exception de celle de président du Tribunal des mineurs.
+Les fonctions de juge et de procureur, à l'exception de celles de président
+du Tribunal des mineurs, de juge extraordinaire et de procureur
+extraordinaire, sont incompatibles avec l'exercice du barreau.7)
 
 Promesse
 solennelle
@@ -180,14 +179,13 @@ Le Gouvernement statue sur les cas d’incompatibilité.
 
 La loi d’incompatibilité2) demeure réservée.
 
-Art. 13 1 Avant leur entrée en charge, les magistrats et les suppléants font
-la promesse solennelle devant le Parlement. Ils ne la font pas à nouveau
-s’ils changent de fonction dans le domaine judiciaire.
+Art. 138) 1 Avant leur entrée en fonction, les juges et les procureurs font la
+promesse solennelle devant le Parlement. Ils ne la renouvellent pas s’ils
+changent de fonction dans le domaine judiciaire.
 2
 
-Les juges extraordinaires et les assesseurs font la promesse solennelle
+Les juges et les procureurs extraordinaires font la promesse solennelle
 devant le président du Tribunal cantonal.
-
 CHAPITRE III : Tribunal cantonal
 Siège
 
@@ -195,19 +193,19 @@ Art. 14 Le siège du Tribunal cantonal est à Porrentruy.
 
 Effectifs
 
-Art. 15 1 Le Tribunal cantonal est composé de juges exerçant à titre
-permanent et de juges non permanents.
-2
-
-Cinq postes de juges permanents sont attribués au Tribunal cantonal.
+Art. 157) 1 Le Tribunal cantonal est composé de juges permanents et de
+juges suppléants.
 
 3
 
 181.1
-3
 
-Le Parlement désigne sept juges non permanents, ainsi que trois juges
-suppléants parmi les personnes éligibles selon l’article 7, alinéa 1.
+2
+
+Il lui est attribué quatre à six postes de juges permanents. En outre, le
+Parlement désigne dix juges suppléants au maximum parmi les personnes
+éligibles selon l’article 7.
+
 Présidence et
 vice-présidence
 
@@ -222,12 +220,13 @@ immédiatement rééligibles à la même fonction.
 En cas d’empêchement, le président est remplacé par le vice-président et,
 si ce dernier est lui-même empêché, par le plus ancien des membres, et, à
 ancienneté égale, par le plus âgé.
+
 Juge
 extraordinaire
 
 Art. 17 1 Le président du Tribunal cantonal peut, en cas de nécessité, faire
 appel pour une période déterminée à un juge extraordinaire choisi parmi les
-personnes éligibles à la fonction de magistrat.
+personnes éligibles selon l'article 7.8)
 2
 
 Constituent notamment un tel cas :
@@ -242,9 +241,8 @@ Le Département de la Justice doit donner son accord.
 Plenum
 a) Composition
 
-Art. 18 Le plenum du Tribunal cantonal comprend les juges permanents et
-les juges non permanents. Les juges suppléants ne peuvent siéger au
-plenum.
+Art. 188) Le plenum du Tribunal cantonal est composé des juges
+permanents.
 
 b) Compétences
 
@@ -259,20 +257,18 @@ Organisation du
 Tribunal cantonal
 a) Sections
 
-Art. 20 Le Tribunal cantonal constitue les sections suivantes :
+Art. 208) Le Tribunal cantonal est composé des sections suivantes :
 a) la Cour constitutionnelle;
 b) la Cour civile;
 c) la Cour pénale;
-d) la Cour criminelle;
 
 4
 
 181.1
-e) la Cour de cassation;
-f) la Chambre d’accusation;
-g) la Cour administrative, comprenant une Chambre administrative et une
-Chambre des assurances;
-h) la Cour des poursuites et faillites.
+d) la Chambre pénale des recours;
+e) la Cour administrative;
+f) la Cour des assurances;
+g) la Cour des poursuites et faillites.
 b) Composition
 des sections
 1. En général
@@ -282,48 +278,65 @@ cantonal sont composées de trois juges et sont présidées par un juge
 permanent.
 2
 
-Demeurent en outre réservées les compétences attribuées au président
-seul par d’autres lois.
+Juge unique
 
+…9)
+
+Art. 21a10) 1 Sauf dispositions légales contraires, le président de la cour
+liquide comme juge unique, en matière civile et administrative, les actions,
+requêtes et recours manifestement irrecevables, manifestement mal fondés,
+procéduriers ou abusifs.
+2
+
+Demeurent en outre réservées les compétences attribuées au président
+seul par d'autres lois.
 2. Cour
 constitutionnelle
 
-Art. 22 1 La Cour constitutionnelle comprend trois juges.
+1
+Art. 228)
+Sous réserve des dispositions du Code de procédure
+administrative3), la Cour constitutionnelle comprend cinq juges pour :
+
+a) exercer les attributions qui lui sont conférées par l’article 104, alinéas 1
+et 2, lettre a, de la Constitution cantonale1);
+b) statuer sur les recours formés contre les décisions du Parlement et du
+Gouvernement;
+c) trancher les conflits de compétence dans lesquels le Parlement ou le
+Gouvernement sont parties.
 2
 
-Elle comprend cinq juges pour exercer les attributions qui lui sont
-conférées par l’article 104, alinéa 1 et alinéa 2, lettre a, de la Constitution
-cantonale1). Les dispositions du Code de procédure administrative3)
-concernant la juridiction constitutionnelle sont réservées.
+Elle comprend trois juges pour exercer ses autres attributions.
+
 3
 
-Sous réserve des dispositions en matière d'incapacité et de récusation, les
-juges permanents en font partie d'office.
-
+Sous réserve des dispositions en matière de récusation ou des cas
+d'empêchement, les juges permanents en font partie d'office.
+Art. 239)
 3. Cour
-criminelle et
-Cour de
-cassation
-
-Art. 23 La Cour criminelle et la Cour de cassation comprennent cinq juges.
-
-4. Chambre
 administrative
 
-Art. 24 1 La Chambre administrative comprend trois juges.
+Art. 248) 1 La Cour administrative comprend trois juges.
 2
 
-Elle comprend cinq juges lorsqu’elle statue sur les requêtes tendant à la
-révocation des fonctionnaires de l’Etat et des communes ainsi que sur les
-recours formés contre les décisions du Gouvernement.
+Elle comprend cinq juges pour :
+
+a) statuer sur les recours formés contre les décisions du Parlement, du
+Gouvernement et du Conseil de surveillance de la magistrature;
+
+5
+
+181.1
+b) statuer sur les requêtes tendant à la révocation des fonctionnaires de
+l’Etat et des communes.
 c) Formation des
 sections
 1. En général
 
-Art. 25 Le Tribunal cantonal désigne tous les deux ans les présidents et les
-membres de ses différentes sections en veillant à une répartition équitable
-des affaires. Les mutations intervenant entre-temps sont valables pour le
-reste de la période.
+Art. 258) Le Tribunal cantonal désigne, pour chaque législature, les
+présidents et les membres de ses différentes sections en veillant à une
+répartition équitable des affaires. Les mutations intervenant entre-temps
+sont valables pour le reste de la période.
 
 2. Dans une
 affaire
@@ -331,25 +344,20 @@ déterminée
 
 Art. 26 1 Les présidents décident de la composition des sections dans
 chaque affaire.
-
-5
-
-181.1
-
 2
 
-Les juges non permanents et les juges suppléants peuvent être désignés
-président d’une section pour une affaire déterminée.
+Les juges suppléants peuvent être désignés président ou juge rapporteur
+d’une section pour une affaire déterminée.8)
+
 Formation
 continue
 
-Art. 27 1 Le Tribunal cantonal veille à assurer la formation continue des
-juges et des greffiers.
+Art. 278) 1 Le Tribunal cantonal veille à assurer la formation continue des
+juges, des procureurs et des greffiers.
 2
 
 Le programme général de formation du personnel de l’Etat est également
-ouvert aux juges et aux fonctionnaires de la justice.
-
+ouvert aux juges, aux procureurs et aux fonctionnaires de la justice.
 Formation des
 stagiaires
 
@@ -373,14 +381,19 @@ b) une visite des lieux doit être effectuée.
 
 Effectifs
 
-Art. 30 Cinq postes de magistrats sont attribués au Tribunal de première
-instance.
+Art. 307) Quatre à six postes de juges permanents sont attribués au
+Tribunal de première instance. En outre, le Parlement désigne au maximum
+cinq juges suppléants parmi les personnes éligibles selon l'article 7.
+
+6
+
+181.1
 
 Présidence et
 vice-présidence
 
 Art. 31 1 Le Tribunal de première instance désigne son président et son
-vice-président parmi les magistrats qui lui sont attribués.
+vice-président parmi les juges permanents qui lui sont attribués.8)
 2
 
 Le président et le vice-président sont nommés pour un an; ils ne sont pas
@@ -390,27 +403,25 @@ immédiatement rééligibles à la même fonction.
 En cas d’empêchement, le président est remplacé par le vice-président et,
 si ce dernier est lui-même empêché, par le plus ancien des membres, et, à
 ancienneté égale, par le plus âgé.
-
-6
-
-181.1
-
 Juridictions
 
-Art. 32 Le Tribunal de première instance, en tant qu’unité administrative,
-comprend les juridictions suivantes :
+Art. 328) Le Tribunal de première instance est composé des juridictions
+suivantes :
 a) le juge civil;
 b) le Conseil de prud’hommes;
 c) le Tribunal des baux à loyer et à ferme;
-d) le juge pénal;
-e) le Tribunal correctionnel;
-f) le juge administratif.
+d) …11)
+e) le juge pénal;
+f) le Tribunal pénal;
+g) le juge des mesures de contrainte;
+h) le juge administratif.
 
 Répartition des
 affaires
 
-Art. 33 1 Les magistrats du Tribunal de première instance règlent la
-répartition générale des affaires entre eux tous les deux ans.
+Art. 33 1 Les juges permanents du Tribunal de première instance règlent la
+répartition générale des affaires entre eux pour chaque législature ou lors
+de l'entrée en fonction d'un nouveau juge permanent.8)
 2
 
 En cas de désaccord, le président du Tribunal cantonal tranche.
@@ -425,105 +436,71 @@ extraordinaire
 Art. 35 Le président du Tribunal de première instance peut faire appel à un
 juge extraordinaire. L’article 17 est applicable par analogie.
 
-Tribunal
-correctionnel
-a) Composition
+Composition du
+Tribunal pénal
 
-Art. 36 1 Le Tribunal correctionnel est présidé par un magistrat du Tribunal
-de première instance et comprend huit assesseurs. Le président du Tribunal
-correctionnel peut faire appel à un assesseur extraordinaire.
+Art. 368) 1 Le Tribunal pénal est composé de trois juges.
 2
 
-Pour les débats et le jugement, le Tribunal correctionnel est composé du
-président et de deux assesseurs.
-b) Quorum,
-délibération
+Il peut être présidé par un juge suppléant dans une affaire déterminée.
 
-Art. 37 1 Le Tribunal correctionnel doit être au complet pour rendre une
-décision.
-2
-
-Pour prononcer un jugement, il faut qu’au moins deux juges qui le rendent
-aient pris part à toutes les opérations de procédure indispensables à la
-connaissance de la cause.
-Règlement
-interne
-
-Art. 38 Le Tribunal de première instance édicte son règlement interne.
-Celui-ci doit être approuvé par le Tribunal cantonal.
+Art. 379)
 
 7
 
 181.1
 
+Règlement
+interne
+
+Art. 38 Le Tribunal de première instance édicte son règlement interne.
+Celui-ci doit être approuvé par le Tribunal cantonal.
 CHAPITRE V : Juges d'instruction
-Siège
-
-Art. 39 Les juges d’instruction ont leur siège à Porrentruy.
-
-Juges
-d'instruction
-a) Effectifs
-
-Art. 40 1 L’instruction des affaires pénales est confiée à deux juges.
-2
-
-Les juges d’instruction se répartissent les affaires entre eux. En cas de
-désaccord, la Chambre d’accusation tranche.
-b) Remplacement
-
-Art. 41 1 Les juges d’instruction se remplacent mutuellement.
-2
-
-Le président du Tribunal de première instance désigne des suppléants
-parmi les juges de première instance pour assurer la permanence le samedi
-et les jours fériés.
-
-3
-
-Le président de la Chambre d’accusation peut faire appel à un juge
-extraordinaire. L’article 17 est applicable par analogie.
-c) Permanence
-
-Art. 42 Les juges d’instruction, après consultation de leurs suppléants,
-établissent une permanence et dressent un tableau de roulement désignant
-le juge provisoirement chargé des instructions qui se présenteraient les
-samedis et les jours fériés; la désignation définitive intervient dans les
-quarante-huit heures.
+Art. 39 à 429)
 CHAPITRE VI : Ministère public
 
-Composition
-a) Procureur
-général et
-substitut
+Organisation
 
-Art. 43 Les magistrats du Ministère public sont le procureur général et son
-substitut. Ils ont leur siège à Porrentruy.
+Art. 437)
+public.
 
-b) Remplacement
+1
 
-Art. 44 1 Si le procureur général et le substitut sont empêchés, le président
-de la Chambre d’accusation désigne comme remplaçant une personne
-éligible à sa fonction.
+Quatre à six postes de procureurs sont attribués au Ministère
+
 2
 
-Le président de la Chambre d’accusation peut, en cas de besoin, et sur
-proposition du procureur général, désigner un procureur extraordinaire
-choisi parmi les personnes éligibles à cette fonction. L’article 17 est
-applicable par analogie.
+Le collège des procureurs désigne, pour la durée d'une année, un
+procureur général et un procureur général suppléant.
+3
+
+Le procureur général représente le Ministère public et le dirige sur le plan
+administratif.
+
+4
+
+Les procureurs se répartissent les affaires entre eux. En cas de
+désaccord, le procureur général tranche.
+5
+
+Les procureurs agissent à titre indépendant. Ils se suppléent en cas de
+besoin.
+6
+
+Pour le surplus, le Ministère public édicte son règlement interne. Celui-ci
+doit être approuvé par le Tribunal cantonal.
+
+Procureur
+extraordinaire
+
+Art. 448)
+Le procureur général peut faire appel à un procureur
+extraordinaire. L’article 17 est applicable par analogie.
+Art. 459)
 
 8
 
 181.1
-
-Visites et
-contrôles
-
-Art. 45 1 Une fois par trimestre au moins, le Ministère public visite les
-prisons du Canton et contrôle les registres des gardes à vue.
-2
-
-Il signale à la Chambre d'accusation les lacunes ou les abus constatés.
 
 CHAPITRE VII : Administration judiciaire
 SECTION 1 : Organisation
@@ -531,7 +508,7 @@ Principes
 
 Art. 46 1 Les autorités judiciaires disposent chacune d’un greffe qui assume
 les tâches ordinaires de secrétariat et de gestion en se conformant aux
-instructions des magistrats et des greffiers.
+instructions des juges, des procureurs et des greffiers.8)
 2
 
 Sous réserve des dispositions qui suivent, l’administration judiciaire est
@@ -572,11 +549,6 @@ cantonal.
 
 En cas de nécessité, le président du Tribunal cantonal peut désigner un
 greffier extraordinaire ayant la formation professionnelle voulue.
-
-9
-
-181.1
-
 3
 
 Le Département de la Justice doit donner son accord lorsque
@@ -592,9 +564,12 @@ Art. 51
 Le Tribunal de première instance dispose des greffiers
 nécessaires à l’exécution de ses tâches.
 
+9
+
+181.1
 2
 
-Un des greffiers est chargé de la direction du personnel.
+…9)
 
 3
 
@@ -604,8 +579,9 @@ L’article 50, alinéa 3, est applicable.
 Organisation du
 greffe
 
-Art. 52 Le personnel est organisé de manière à être au service de
-l’ensemble des juges du tribunal et, si nécessaire, des juges d’instruction.
+Art. 528) 1 Le personnel est organisé de manière à être au service de
+l’ensemble des juges et des procureurs.
+Il est placé sous la direction d'un juge, d'un procureur ou d'un greffier.
 
 Service des
 audiences
@@ -618,10 +594,10 @@ Nature des
 rapports de
 service
 
-Art. 54 Sous réserve des dispositions de la présente loi, les rapports de
-service des magistrats et du personnel affecté à l’administration judiciaire
-sont régis par la loi sur le statut des magistrats, fonctionnaires et employés
-de la République et Canton du Jura4).
+Art. 548) Sous réserve des dispositions de la présente loi, les rapports de
+service des juges, des procureurs et des autres personnes affectées à
+l’administration judiciaire sont régis par la législation applicable au
+personnel de l'Etat.
 
 Nomination du
 personnel
@@ -634,47 +610,42 @@ Eligibilité aux
 fonctions de
 greffier
 
-Art. 56 Pour être éligible aux fonctions de greffier du Tribunal cantonal et
-du Tribunal de première instance, il faut en règle générale être porteur du
-brevet d’avocat ou de notaire de la République et Canton du Jura.
-Exceptionnellement, une autre formation juridique peut être admise.
+Art. 568) Sont éligibles aux fonctions de greffier du Tribunal cantonal et du
+Tribunal de première instance, les personnes ayant l'exercice des droits
+civils, titulaires d'un brevet d’avocat délivré par un canton suisse ou du
+brevet de notaire de la République et Canton du Jura. Exceptionnellement,
+une autre formation juridique équivalente peut être admise.
 
 Promesse
 solennelle
 
-Art. 57 Les greffiers et les autres employés des tribunaux font la promesse
-solennelle devant le président.
+Art. 578) 1 Les greffiers et les autres employés des tribunaux font la
+promesse solennelle devant le président du tribunal concerné.
+2
+
+Les employés du Ministère public font la promesse solennelle devant le
+procureur général.
+Art. 589)
 
 10
 
 181.1
 
-Début et fin des
-rapports de
-service
-
-Art. 58 Le début et la fin des rapports de service des magistrats et du
-personnel de l’administration judiciaire sont régis par la présente loi et par la
-loi sur le statut des magistrats, fonctionnaires et employés de la République
-et Canton du Jura.
-
 Traitements et
 indemnités
 
-Art. 59 1 Les traitements et les indemnités des magistrats et des employés
-de l’administration judiciaire sont fixés selon la législation applicable aux
-fonctionnaires.
+Art. 598) 1 Les traitements et les indemnités des juges, des procureurs et
+des autres personnes affectées à l’administration judiciaire sont fixés selon
+la législation applicable au personnel de l'Etat.
 2
 
-Les juges non permanents du Tribunal cantonal, les suppléants, les
-assesseurs et les juges extraordinaires touchent des indemnités selon les
-barèmes arrêtés par le Parlement.
-
+Les juges suppléants et les juges extraordinaires touchent des indemnités
+selon les barèmes arrêtés par le Parlement.
 3
 
-Les magistrats non réélus pour des motifs qui ne leur sont pas imputables
-à faute ont droit à une indemnité équivalant à trois mois de traitement au
-minimum et à six mois de traitement au maximum.
+Les juges permanents et les procureurs non réélus pour des motifs qui ne
+leur sont pas imputables à faute ont droit à une indemnité équivalant à trois
+mois de traitement au minimum et à six mois de traitement au maximum.
 SECTION 3 : Financement des tribunaux
 Prise en charge
 des frais
@@ -704,32 +675,32 @@ d’organisation du Parlement5).
 
 L’indépendance des juges est réservée.
 
-11
-
-181.1
-
 SECTION 2 : Compétences du Tribunal cantonal
 Surveillance des
 autorités
 judiciaires
 inférieures
 
-Art. 64 1 Le Tribunal de première instance, les juges d’instruction, le
-Ministère public et le Tribunal des mineurs sont placés sous la surveillance
-du Tribunal cantonal auquel ils font rapport sur leur activité à la fin de
-chaque année.
+Art. 648) 1 Le Tribunal de première instance, le Ministère public et le
+Tribunal des mineurs sont placés sous la surveillance du Tribunal cantonal
+auquel ils font rapport sur leur activité chaque année.
+
+11
+
+181.1
 2
 
-La surveillance du Tribunal cantonal sur les juges d’instruction, le
-Ministère public et le Tribunal des mineurs est exercée par la Chambre
-d’accusation. Celle-ci contrôle régulièrement la liquidation des affaires.
+Le Tribunal cantonal peut édicter, sous forme de circulaires, des
+instructions relatives notamment à l'interprétation et à l'application du droit
+de procédure, ainsi qu'à l'organisation et au fonctionnement des autorités
+judiciaires, à la gestion des dossiers ou à la publication des jugements.
 
 SECTION 3 : Responsabilité disciplinaire
 Principe
 
-Art. 65 1 Les magistrats, les suppléants et les assesseurs sont passibles de
-sanctions disciplinaires lorsqu’ils se rendent coupables de violation grave
-des devoirs de leur charge.
+Art. 65 1 Les juges et les procureurs sont passibles de sanctions
+disciplinaires lorsqu’ils se rendent coupables de violation grave des devoirs
+de leur charge.8)
 2
 
 Est notamment réputé violation grave des devoirs de la charge :
@@ -747,27 +718,19 @@ Art. 66 1 Le pouvoir disciplinaire est exercé par un Conseil de surveillance
 de la magistrature composé de cinq membres et de deux suppléants.
 2
 
-−
-−
-−
-−
-−
-3
-
 Sont membres du Conseil de surveillance :
 le président du Parlement;
 le chef du Département de la Justice;
 le président du Tribunal cantonal;
 le président du Tribunal de première instance;
-le bâtonnier de l'Ordre des avocats jurassiens.
-Sont suppléants du Conseil de surveillance :
+le bâtonnier de l'Ordre des avocats jurassiens;
+le procureur général.8)
 
-− le vice-président du Tribunal cantonal;
-− le vice-président du Tribunal de première instance.
+3
 
-12
+Les membres suppléants du Conseil de surveillance sont issus des
+mêmes organes que les titulaires.8)
 
-181.1
 4
 
 La présidence du Conseil de surveillance est exercée par le président du
@@ -779,61 +742,146 @@ Une procédure disciplinaire pendante à la fin de l'année civile est traitée
 jusqu'à son terme par le Conseil de surveillance dans la composition qui
 était la sienne lors de l'introduction de la procédure.
 
+12
+
+181.1
 6
 
-Le Conseil de surveillance édicte son règlement interne.
-
+Le Conseil de surveillance édicte son règlement interne, en précisant en
+particulier les règles relatives à la suppléance des membres.8)
 Sanctions
 disciplinaires
 
 Art. 67 Les sanctions disciplinaires sont les suivantes :
-
-Procédure
-
-Art. 68 1 Les sanctions disciplinaires ne peuvent être prononcées qu’après
-enquête.
-
 a) la menace de destitution, infligée sous forme d’avertissement;
 b) l'amende jusqu'à 5'000 francs;
 c) le transfert dans une classe inférieure de traitement;
 d) la destitution.
 
-2
+Enquête
 
-Les prescriptions de l’article 32 de la loi sur le statut des magistrats,
-fonctionnaires et employés de la République et Canton du Jura sont
-applicables par analogie.
+Art. 688) Les sanctions disciplinaires ne peuvent être prononcées qu’après
+enquête.
+
 Ouverture de la
 procédure
 
 Art. 69 1 Le Conseil de surveillance agit d'office ou sur requête.
 2
 
-Il peut refuser d'ouvrir l'enquête ou classer l'affaire en tout temps lorsqu'il
-estime que les faits ne justifient pas une poursuite disciplinaire.
+Après un examen préliminaire, il peut refuser d'ouvrir une enquête ou
+classer l'affaire en tout temps lorsqu'il estime que les faits ne justifient pas
+une poursuite disciplinaire. Il communique les dispositions prises au juge ou
+au procureur concerné.8)
+Suspension et
+autres mesures
+provisionnelles
+
+Art. 69a10) 1 S'il apparaît d'emblée qu'une destitution est inévitable, le
+Conseil de surveillance peut suspendre l'intéressé provisoirement. Cette
+mesure peut être accompagnée de la suppression totale ou partielle du
+traitement. Durant la suspension, l'intéressé reste affilié aux assurances et à
+l'institution de prévoyance. Si la suspension se révèle injustifiée, l'intéressé
+est réintégré dans ses droits. Il recouvre notamment le traitement dont il a
+été privé. Ses prétentions en dommages et intérêts sont réservées.
+2
+
+D'autres mesures provisionnelles peuvent être prises afin de conserver un
+état de fait ou de droit ou pour sauvegarder des intérêts menacés.
+Instruction
+
+Art. 69b10) 1 Une fois ouverte, la procédure disciplinaire débute par une
+enquête visant à établir les faits déterminants sous l'angle du respect des
+devoirs de la charge. L'instruction est conduite par le président. Toutefois, le
+Conseil de surveillance peut désigner un enquêteur parmi ses membres ou,
+si les circonstances du cas le commandent, charger une personne
+extérieure de conduire l'instruction ou de procéder à des actes d'enquête
+déterminés.
+
+13
+
+181.1
+
+2
+
+Le juge ou le procureur impliqué dans l'enquête doit collaborer à
+l'établissement des faits. Il peut se faire assister par une personne de son
+choix. Il a le droit d'alléguer des faits et de fournir des preuves. Il peut
+consulter le dossier et participer aux actes de l'enquête dès l'ouverture de la
+procédure disciplinaire.
+
+3
+
+L'enquêteur établit un rapport qui énonce les faits et les discute sous
+l'angle du respect des devoirs de la charge.
+
+4
+
+Il invite le juge ou le procureur concerné à se déterminer. Le cas échéant,
+il complète son rapport au vu des déterminations reçues.
+5
+
+L'enquêteur transmet son rapport final au Conseil de surveillance de la
+magistrature.
+6
+
+Pour le surplus, les règles du Code de procédure administrative3) sont
+applicables.
+
+Décision
+
+Art. 69c10) 1 Le Conseil de surveillance examine le rapport d'enquête. Il
+peut demander à l'enquêteur de le compléter.
+2
+
+Il rend une décision disciplinaire et la communique à l'intéressé.
+
+3
+
+La décision est sujette à recours à la Cour administrative. La procédure
+d'opposition est exclue.
+Prescription
+
+Art. 69d10) 1 La poursuite disciplinaire se prescrit dans les six mois à
+compter du jour où le Conseil de surveillance a eu connaissance des faits
+incriminés.
+2
+
+Le délai est interrompu par tout acte d'instruction du Conseil de
+surveillance ou de l'enquêteur.
+
+3
+
+La poursuite disciplinaire se prescrit en tout cas par dix ans à compter de
+la commission des faits incriminés.
+
+4
+
+Si la violation des devoirs de la charge constitue un acte punissable
+pénalement, la prescription plus longue prévue par le droit pénal s'applique
+à la poursuite disciplinaire.
+
+14
+
+181.1
 
 Huis clos et
 secret de
 fonction
 
-Art. 70 1 Les débats devant le Conseil de surveillance et le prononcé du
-jugement ont lieu à huis clos.
+Art. 70 1 Les débats devant le Conseil de surveillance et le prononcé de la
+décision ont lieu à huis clos.8)
 2
 
 Les membres du Conseil de surveillance sont soumis au secret de
 fonction.
 Employés
 
-Art. 71 La responsabilité disciplinaire des fonctionnaires et des employés
-de l’ordre judiciaire est régie par les articles 30 à 33 de la loi sur le statut
-des magistrats, fonctionnaires et employés de la République et Canton du
-Jura.
-
-13
-
-181.1
-
+Art. 718) La responsabilité disciplinaire des greffiers et des employés de
+l’administration judiciaire est régie par la législation sur le personnel de
+l'Etat.
 CHAPITRE IX : Dispositions transitoires et finales
+
 Compétences du
 Gouvernement
 
@@ -856,22 +904,72 @@ droit en vigueur
 Art. 74 Le droit en vigueur est modifié selon les dispositions reproduites
 dans l’annexe qui fait partie intégrante de la présente loi.
 
+Modification du
+droit en vigueur
+
+Art. 74a10) Sont modifiés comme il suit :
+1. Loi d'incompatibilité2) du 29 avril 1982
+Article 6, chiffre 1, lettre b
+…12)
+Article 7
+…12)
+2. Loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires
+et employés de la République et Canton du Jura4)
+Article premier, alinéa 2, lettre b
+…12)
+
+15
+
+181.1
+3. Loi du 30 juin 1983 instituant le Conseil de prud'hommes13)
+Article 16a, alinéa 1
+…12)
+Article 19b
+…12)
+Article 20
+…12)
+4. Loi du 30 juin 1983 instituant le Tribunal des baux à loyer et à
+ferme14)
+Article 10, alinéa 1
+…12)
+Article 13d
+…12)
+Article 13e
+…12)
+5. Code de procédure administrative3) du 30 novembre 1978
+Article 41, alinéa 2, lettre d
+…15)
+6. Loi du 9 novembre 1978 sur les communes16)
+Article 31, alinéa 3
+…12)
+Article 75, alinéa 2
+…12)
 Modification des
 appellations
 
-Art. 75 Les appellations désignant les autorités judiciaires sont modifiées
+Art. 75 1 Les appellations désignant les autorités judiciaires sont modifiées
 d’office dans l’ensemble de la législation en fonction de la nouvelle
 terminologie. En particulier, sont remplacés le ou les termes de :
-− "juge", lorsqu’il est employé au sens de l’article 6, alinéa 2, par celui de
+"juge", lorsqu’il est employé au sens de l’article 6, alinéa 2, par celui de
 "assesseur";
-− "tribunal de district" par ceux de "Tribunal de première instance";
-− "juge administratif de district" par ceux de "juge administratif";
-− "tribunal civil" par ceux de "juge civil";
-− "juge d’instruction cantonal" par ceux de "juge d’instruction";
-− "avocat général des mineurs" par ceux de "substitut du procureur";
-− "Autorité cantonale de surveillance en matière de poursuites et faillites" par
+"tribunal de district" par ceux de "Tribunal de première instance";
+"juge administratif de district" par ceux de "juge administratif";
+"tribunal civil" par ceux de "juge civil";
+"juge d’instruction cantonal" par ceux de "juge d’instruction";
+"avocat général des mineurs" par ceux de "substitut du procureur";
+
+16
+
+181.1
+"Autorité cantonale de surveillance en matière de poursuites et faillites" par
 ceux de "Cour des poursuites et faillites";
-− "Chambre de révocation" par ceux de "Chambre administrative".
+"Chambre de révocation" par ceux de "Chambre administrative".
+2
+
+Sont également remplacés les termes de :
+Chambre administrative par Cour administrative;
+Chambre des assurances par Cour des assurances;
+Chambre d'accusation par Chambre pénale des recours.10)
 
 Abrogation
 
@@ -880,10 +978,6 @@ Art. 76 La loi d’organisation judiciaire du 26 octobre 1978 est abrogée.
 Référendum
 
 Art. 77 La présente loi est soumise au référendum facultatif.
-
-14
-
-181.1
 
 Entrée en
 vigueur
@@ -898,26 +992,52 @@ Le vice-chancelier : Jean-Claude Montavon
 
 Annexe
 Modification d’actes législatifs
-1. Loi sur les droits politiques (RSJU 161.1)
-2. Loi d’incompatibilité (RSJU 170.31)
-3. Loi sur le statut des magistrats, fonctionnaires et employés de la
+7. Loi sur les droits politiques (RSJU 161.1)
+8. Loi d’incompatibilité (RSJU 170.31)
+9. Loi sur le statut des magistrats, fonctionnaires et employés de la
 République et Canton du Jura (RSJU 173.11)
 Les modifications ont été insérées dans les actes législatifs concernés.
 
+17
+
+181.1
 1)
-2)
-3)
-4)
-5)
-6)
 
 RSJU 101
 RSJU 170.31
+3)
 RSJU 175.1
+4)
 RSJU 173.11
+5)
 RSJU 171.21
+6)
 Entrée en vigueur le 15 juin 2000 : articles 7, 10, 12, 13, 15, alinéa 3, 30, 33, 36, alinéa
 1, 38, 40, 46, 47, 51, alinéas 1 et 2, 55, 56, 58 et 59, alinéa 1.
 Entrée en vigueur le 1er janvier 2001 : les autres dispositions
+7)
+Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le
+1er décembre 2010
+8)
+Nouvelle teneur selon le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier
+2011
+9)
+Abrogé(e) par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
+10)
+Introduit par le ch. I de la loi du 16 juin 2010, en vigueur depuis le 1er janvier 2011
+11)
+L'article 32, lettre d, adopté par le Parlement le 16 juin 2010 et instituant le Tribunal des
+affaires familiales entrera en vigueur ultérieurement
+12)
+Texte inséré dans ladite loi
+13)
+RSJU 182.34
+14)
+RSJU 182.35
+15)
+Texte inséré dans ledit code
+16)
+RSJU 190.11
+2)
 
-15
+18
