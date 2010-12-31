@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Ordonnance du DFF du 10 décembre 1992 sur l'échéance et les intérêts en matière d'impôt fédéral direct"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20100101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ d’impôt fédéral direct
 
 642.124
 
-du 10 décembre 1992 (Etat le 1er janvier 2010)
+du 10 décembre 1992 (Etat le 1er janvier 2011)
 
 Le Département fédéral des finances,
 vu les art. 161 à 164 et 168 de la loi fédérale du 14 décembre 1990
@@ -104,7 +104,8 @@ dès réception du paiement jusqu’à l’échéance initiale;
 
 b.
 
-sur des avoirs des contribuables, également après l’échéance initiale, à condition que ces créances proviennent de paiements volontaires.
+sur des avoirs des contribuables, également après l’échéance initiale, à
+condition que ces créances proviennent de paiements volontaires.
 
 2 Aucun intérêt n’est accordé en cas de remboursement dans les 30 jours qui suivent
 
@@ -141,7 +142,7 @@ Impôt fédéral direct. Echéance et intérêts
 
 Appendice4
 (art. 3, al. 2, 4, al. 3, et 5, al. 2)
-Le tableau5 ci-dessous indique, pour l’année civile 2010, les taux applicables à
+Le tableau5 ci-dessous indique, pour l’année civile 2011, les taux applicables à
 l’intérêt moratoire (art. 3, al. 2), à l’intérêt rémunératoire (art. 4, al. 3) et à l’intérêt
 sur les montants à rembourser (art. 5, al. 2).
 En vigueur pour
@@ -153,20 +154,21 @@ Intérêt rémunératoire
 sur paiements préalables
 (en %)
 
-2010
-20096
-20087
-20078
-20069
-200510
-200411
-200312
-200213
-200114
-200015
-199916
-199817
+2011
+20106
+20097
+20088
+20079
+200610
+200511
+200412
+200313
+200214
+200115
+200016
+199917
 
+3,5
 3,5
 4,0
 4,0
@@ -179,9 +181,9 @@ sur paiements préalables
 4,5
 4,0
 4,0
-5,0
 
 1,0
+1,0
 1,5
 1,5
 1,0
@@ -193,7 +195,6 @@ sur paiements préalables
 2,0
 1,5
 1,5
-2,0
 
 4
 
@@ -212,10 +213,11 @@ sur paiements préalables
 17
 
 Introduit par le ch. I de l’O du DFF du 29 nov. 1994 (RO 1994 2786). Nouvelle teneur
-selon le ch. I de l’O du DFF du 22 sept. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 5397).
+selon le ch. I de l’O du DFF du 5 nov. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5189).
 Pour mémoire le tableau contient également les taux d’intérêts fixés antérieurement
 et auxquels on a encore souvent recours.
+Modification du 22 sept. 2009 (RO 2009 5397)
 Modification du 18 nov. 2008 (RO 2008 5735)
 Modification du 17 sept. 2007 (RO 2007 4701)
 Modification du 9 nov. 2006 (RO 2006 4661)
@@ -227,7 +229,6 @@ Modification du 28 nov. 2001 (RO 2001 3088)
 Modification du 27 nov. 2000 (RO 2000 2862)
 Modification du 26 nov. 1999 (RO 1999 3136)
 Modification du 3 nov. 1998 (RO 1998 2724)
-Modification du 8 déc. 1997 (RO 1997 3015)
 
 3
 
