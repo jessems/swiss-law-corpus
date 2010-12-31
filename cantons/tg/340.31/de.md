@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "340.31"
 title: "Verordnung des Regierungsrates über den Justizvollzug"
 lang: "de"
-version: "2007-12-07"
-source: "https://www.lexfind.ch/tolv/88665/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/88667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17940"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Bewährungsdienst
 1) 311.1
 2) SR 311.0
 
-1/2008
+1/2011
 
 1
 
@@ -118,18 +118,14 @@ fördert die eingewiesenen Personen in ihrer persönlichen Entwicklung.
 
 2
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
-§ 7
-1
-In den regionalen Untersuchungsgefängnissen Arbon, Diessenhofen,
-Münchwilen, Romanshorn und Weinfelden können Unterbringungen bis
-maximal 48 Stunden durchgeführt werden.
-2
-Längere Inhaftierungen werden im Kantonalgefängnis und in den
-regionalen Untersuchungsgefängnissen Bischofszell, Frauenfeld, Kreuzlingen und Steckborn vollzogen.
+§ 7 1)
+Inhaftierungen werden im Kantonalgefängnis und in den regionalen
+Untersuchungsgefängnissen Bischofszell, Frauenfeld und Kreuzlingen
+vollzogen.
 § 8
 Der Straf- und Massnahmenvollzug erlässt die Hausordnungen für das
 Kantonalgefängnis und die regionalen Untersuchungsgefängnisse. Die
@@ -144,8 +140,7 @@ Betreuung, Schulung, Fürsorge, Gesundheitsdienst, Arbeit, Freizeit, Entlöhnung
 
 340.31
 
-Kantonalgefängnis und
-regionale
+Kantonalgefängnis und regionale
 Untersuchungsgefängnisse
 
 Hausordnungen
@@ -158,26 +153,26 @@ Niemand darf ohne entsprechenden Entscheid in das MZE Kalchrain,
 das Kantonalgefängnis oder ein regionales Untersuchungsgefängnis eingewiesen werden.
 2
 Als Einweisungsentscheide gelten:
-1. Haftbefehle und polizeiliche Festnahmeverfügungen gemäss §§ 107
-und 110 des Gesetzes über die Strafrechtspflege (Strafprozessordnung, StPO) 1);
+1. 1) Haftbefehle, polizeilicher Gewahrsam und vorläufige Festnahmen
+durch die Polizei;
 2. Vollzugsaufträge von Vollzugsbehörden und Jugendanwaltschaften;
-3. polizeiliche Transportbefehle gemäss § 41 StPO;
+3. 1) polizeiliche Transportbefehle;
 4. Anordnungen des Migrationsamtes betreffend ausländerrechtlicher
 Freiheitsentzüge;
+5. militärische Arrestbefehle.
 
 Einweisung
 
-1) 312.1
+1) Fassung
 
-1/2008
+gemäss RRV vom 21. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+
+1/2011
 
 3
 
 340.31
-
-Justizvollzugsverordnung - RRV
-
-5.
 
 Zustellung von
 Urteilen und
@@ -187,7 +182,7 @@ Vorprüfung
 
 4
 
-militärische Arrestbefehle.
+Justizvollzugsverordnung - RRV
 
 § 10
 Die Strafgerichte stellen dem Straf- und Massnahmenvollzug ihre
@@ -224,7 +219,7 @@ Ist die Verbüssung in verschiedenen Vollzugsformen möglich, orientiert
 der Straf- und Massnahmenvollzug die verurteilte Person und setzt ihr
 Frist zur Gesuchsstellung an.
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -263,7 +258,7 @@ der früheren Beurteilung bestehen.
 Der Straf- und Massnahmenvollzug entscheidet, in welcher Einrichtung
 der Vollzug erfolgt.
 
-1/2008
+1/2011
 
 340.31
 
@@ -298,8 +293,7 @@ Zuführung
 
 Strafaufschub
 
-Vorzeitiger Strafund
-Massnahmenvollzug
+Vorzeitiger Strafund Massnahmenvollzug
 
 § 15
 Verurteilte, die sich in Freiheit befinden, sind mit eingeschriebenem Brief
@@ -320,37 +314,48 @@ der Strafe in der Form der gemeinnützigen Arbeit oder der Halbgefangenschaft is
 § 17
 Der Straf- und Massnahmenvollzug befindet über Strafaufschubsgesuche.
 In Zweifelsfällen hat er die Weisung des Departements einzuholen.
-§ 18
+§ 18 2)
 1
-Mit schriftlicher Zustimmung des Angeschuldigten kann der Straf- und
-Massnahmenvollzug nach Abschluss der Untersuchung gemäss § 133
-StPO 2) die Einweisung in eine Anstalt zum vorzeitigen Straf- oder Massnahmenantritt anordnen. Für dessen Durchführung gelten dieselben
+Auf Gesuch der beschuldigten Person und im Einvernehmen mit dem
+Straf- und Massnahmenvollzug kann die Verfahrensleitung gemäss Artikel
+236 der Schweizerischen Strafprozessordnung (Strafprozessordnung,
+StPO) 3) die Einweisung in eine Anstalt zum vorzeitigen Straf- oder
+Massnahmenantritt bewilligen. Für dessen Durchführung gelten dieselben
 Bestimmungen wie für den ordentlichen Straf- und Massnahmenvollzug.
-2
-Über Gesuche um Entlassung aus dem vorzeitigen Straf- und Massnahmenvollzug entscheidet der Präsident der Anklagekammer in Analogie
-zum Verfahren gemäss § 113c Absätze 1 bis 4 StPO.
 
 1) 311.1
-2) 312.1
+2) Fassung
+
+gemäss RRV vom 21. September 2010, in Kraft gesetzt auf den
+1. Janaur 2011.
+3) SR 312.1
 
 6
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
+340.31
+
+Über Gesuche um Entlassung aus dem vorzeitigen Straf- und
+Massnahmenvollzug entscheidet der Präsident des Zwangsmassnahmengerichtes in Analogie zum Verfahren gemäss Artikel 228 Absätze 1 bis 4
+und Artikel 230 StPO 1).
+2
+
 § 19
-1
 Die Vollzugsplanung erfasst Stärken und Schwächen der eingewiesenen
 Person und zielt darauf ab, Massnahmen für eine straffreie Lebensgestaltung schrittweise zu verwirklichen und die Legalprognose dadurch
 nachhaltig zu verbessern.
 2
 Die Zuständigkeiten für die einzelnen Planungsschritte und die Ziele der
 Vollzugsplanung ergeben sich aus den Richtlinien der Ostschweizer Strafvollzugskommission für die Vollzugsplanung vom 7. April 2006.
+1
+
 § 20
 1
 Über Gesuche um Unterbrechung des Vollzugs im Sinne von Artikel 92
-StGB 1) entscheidet der Straf- und Massnahmenvollzug.
+StGB 2) entscheidet der Straf- und Massnahmenvollzug.
 2
 Die Bewilligung des Strafunterbruchs kann mit Auflagen über Verhalten,
 Beschäftigung, Aufenthaltsort, Meldepflicht sowie der Anordnung einer
@@ -359,8 +364,6 @@ Beaufsichtigung oder Betreuung verbunden werden.
 Entweichungen von inhaftierten Personen sind unverzüglich dem
 Polizeikommando zur Fahndung und Zuführung zu melden. Dem Departement und der einweisenden Behörde ist unverzüglich Bericht zu
 erstatten.
-
-340.31
 
 Vollzugsplanung
 
@@ -377,18 +380,21 @@ sind damit Teil des Vollzugsplans. Die eingewiesene Person arbeitet
 ausserhalb der Vollzugseinrichtung und verbringt ihre Ruhe- und Freizeit
 in der Vollzugseinrichtung. Bewährt sie sich im Arbeitsexternat, kann sie
 bei langen Strafen auch ausserhalb der Vollzugseinrichtung wohnen.
-2
-Arbeitsexternat und Wohnexternat werden zeitlich begrenzt.
 
 Grundsatz
 
-1) SR 311.0
+1) SR 312.1
+2) SR 311.0
 
-1/2008
+1/2011
 
 7
 
 340.31
+
+Justizvollzugsverordnung - RRV
+
+2
 
 Inhalt
 
@@ -399,7 +405,7 @@ Voraussetzungen
 
 8
 
-Justizvollzugsverordnung - RRV
+Arbeitsexternat und Wohnexternat werden zeitlich begrenzt.
 
 § 23
 Die eingewiesene Person kann während des Normalvollzugs einzeln oder
@@ -409,6 +415,7 @@ Sie erhält ein der Arbeit und ihrer Leistung angepasstes Arbeitsentgelt. Sie
 muss dem Einsatz zustimmen. Sie bleibt während der Arbeitseinsätze dem
 Vollzugsregime und der Disziplinargewalt der Vollzugseinrichtung unterstellt.
 § 24
+1
 Der Straf- und Massnahmenvollzug entscheidet über die Bewilligung
 und den Abbruch des Arbeitsexternats und des Wohnexternats und
 bestimmt den Vollzugsort. Er kann diese Kompetenz an die Vollzugseinrichtung delegieren.
@@ -423,8 +430,6 @@ Beschäftigung bei einer privaten oder öffentlichen Arbeitgeberin oder
 einem entsprechenden Arbeitgeber kann mit Bedingungen und Auflagen
 verbunden werden, insbesondere auch mit der Pflicht zur Erfüllung
 finanzieller Verpflichtungen.
-1
-
 § 25
 1
 Arbeitsexternat, Wohnexternat und die Beschäftigung bei einer privaten
@@ -438,7 +443,7 @@ ihrer Wohnung einhält.
 Ausländische Staatsangehörige, die nach der Verbüssung ihrer Strafe das
 Land zu verlassen haben, werden zum Arbeitsexternat und zum Wohnexternat nicht zugelassen.
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -482,7 +487,7 @@ kein Arbeitsexternat, in Ausnahmefällen
 bis 36 Monate
 3 - 4 Monate
 
-1/2008
+1/2011
 
 340.31
 
@@ -549,7 +554,7 @@ Sie sorgt dafür, dass dem Straf- und Massnahmenvollzug rechtzeitig ein
 Gesuch um bedingte Entlassung samt Führungsbericht über die eingewiesene Person eingereicht wird.
 1
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -590,7 +595,7 @@ Person der Arbeit unberechtigterweise fernbleibt oder gegen den Vollzugsplan, di
 oder wiederholt verstösst. Der Straf- und Massnahmenvollzug entscheidet
 über die Rückversetzung in den Normalvollzug.
 
-1/2008
+1/2011
 
 340.31
 
@@ -655,7 +660,7 @@ Die Weisungen sind im Entlassungsentscheid zu begründen.
 Die bedingte Entlassung wird auf Gesuch der rechtskräftig verurteilten
 Person oder von Amtes wegen geprüft. Die Leitung der Vollzugseinrichtung reicht einen Führungsbericht ein und stellt Antrag.
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -689,11 +694,10 @@ werden kann.
 1
 Der Straf- und Massnahmenvollzug übermittelt die Gerichtsurteile an die
 kantonale Koordinationsstelle. Diese nimmt die Eintragungen in das automatisierte Strafregister vor.
-2
-Die kantonale Koordinationsstelle leitet die Gerichtsurteile an das zuständige Bezirksamt weiter. Dieses erstellt die Judizialkostennote und
-überweist die Akten wieder an den Straf- und Massnahmenvollzug.
-
-1/2008
+1)2 Die kantonale Koordinationsstelle leitet die Gerichtsurteile an die
+zuständige Abteilung der Staatsanwaltschaft weiter. Diese erstellt die
+Judizialkostennote und überweist die Akten wieder an den Straf- und
+Massnahmenvollzug.
 
 Anhörung
 
@@ -702,6 +706,13 @@ von ausländischen Personen
 
 Eintragung im
 Strafregister
+
+1) Fassung
+
+gemäss RRV vom 21. September 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+
+1/2011
 
 13
 
@@ -754,7 +765,7 @@ Auflagen bewilligen. Er kann im Einzelfall ausnahmsweise den Einsatz
 zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle
 der Tätigkeit gewährleistet ist.
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -797,7 +808,7 @@ Zuständig für die Erteilung von Mahnungen ist der Straf- und Massnahmenvollzug
 Er beantragt dem zuständigen Gericht die Umwandlung in eine Geldoder Freiheitsstrafe beziehungsweise die Vollstreckung der Busse.
 1
 
-1/2008
+1/2011
 
 Informationspflicht
 
@@ -856,7 +867,7 @@ erteilt werden.
 
 16
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -906,7 +917,7 @@ Verlust der Beschäftigung während des Strafvollzugs innerhalb von
 vierzehn Tagen eine andere geeignete Einsatzmöglichkeit findet, sofern
 die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind.
 
-1/2008
+1/2011
 
 Kostgeld
 
@@ -960,7 +971,7 @@ durch Personen des gleichen Geschlechts.
 Bei Verdacht auf schwere Disziplinarvergehen oder strafbare Handlungen sowie aus Sicherheitsgründen können solche Untersuchungen
 während des Vollzugs wiederholt werden.
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -1013,7 +1024,7 @@ und Wertsachen
 1
 Die eingewiesene Person erhält für ihre Arbeit ein von den Anforderungen des Arbeitsplatzes und seiner Leistung abhängiges Entgelt.
 
-1/2008
+1/2011
 
 Grundsatz
 
@@ -1069,7 +1080,7 @@ legt die prozentuale Aufteilung fest.
 Auf dem Sperrkonto wird für die Zeit nach der Entlassung eine Rücklage
 gebildet. Dem Sperrkonto werden zwischen 30 bis 50 Prozent des Arbeitsentgelts gutgeschrieben.
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -1109,7 +1120,7 @@ Die Abrechnung über die Höhe des Arbeitsentgelts und die Gutschriften
 erfolgt monatlich und wird der eingewiesenen Person auf Anfrage bekannt
 gegeben.
 
-1/2008
+1/2011
 
 Freikonto
 
@@ -1172,7 +1183,7 @@ werden, wenn:
 2. sie den Vollzugsplan einhält und bei den Eingliederungsbemühungen
 aktiv mitwirkt;
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -1215,7 +1226,7 @@ Ausgänge pro Monat.
 Im geschlossenen Vollzug sind Ausgänge nur als Bestandteil therapeutischer Programme zulässig. Sie dauern längstens acht Stunden.
 Gruppenausgänge werden beaufsichtigt.
 
-1/2008
+1/2011
 
 Ausgang
 
@@ -1274,7 +1285,7 @@ Beziehungen bestehen;
 3. anderen Personen, wenn die enge Beziehung nach der Entlassung
 eine echte Hilfe sein kann.
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -1327,7 +1338,7 @@ Die Durchführung der Untersuchungs- und Sicherheitshaft erfolgt nach
 den Bestimmungen der Abschnitte II und IV dieser Verordnung, soweit
 nachfolgend nicht abweichende Regelungen getroffen werden.
 
-1/2008
+1/2011
 
 Anwendbare
 Bestimmungen
@@ -1395,7 +1406,7 @@ Einrichtung delegieren.
 Die Strafverfolgungsbehörde kann telefonische Kontakte bewilligen und
 deren Überwachung oder Aufzeichnung veranlassen.
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -1448,7 +1459,7 @@ VII. Disziplinarwesen
 1
 Bei Verletzung der Anstaltsdisziplin werden gegenüber den eingewiesenen Personen Disziplinarmassnahmen angeordnet.
 
-1/2008
+1/2011
 
 Grundsatz
 
@@ -1505,7 +1516,7 @@ Arbeits- und Wohnexternat rückversetzt werden.
 
 28
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -1548,7 +1559,7 @@ werden bei:
 2. ausserordentlich hoher Verschuldung;
 3. fehlender Arbeitsperspektive;
 
-1/2008
+1/2011
 
 Zweck
 
@@ -1614,7 +1625,7 @@ weiter geführt werden.
 
 30
 
-1/2008
+1/2011
 
 Justizvollzugsverordnung - RRV
 
@@ -1660,7 +1671,7 @@ Nebenstrafen
 1) SR 311.0
 2) Fassung gemäss RRV vom 4. Dezember 2007.
 
-1/2008
+1/2011
 
 31
 
@@ -1689,4 +1700,4 @@ Grossen Rates über den Vollzug freiheitsentziehender Strafen und Massnahmen gem
 betreffend Beitritt des Kantons Thurgau zum Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und Massnahmen
 treten am 1. Januar 2007 in Kraft.
 
-1/2008
+1/2011
