@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.111"
 title: "Geschäftsordnung des Kantonsgerichts"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/111841/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20779"
 format: "pdf"
 ---
@@ -12,148 +12,216 @@ format: "pdf"
 161.111
 
 Geschäftsordnung des Kantonsgerichts
-vom 28. August 20001)
+Vom 6. September 2010 (Stand 1. Januar 2011)
+
 Das Kantonsgericht des Kantons Zug,
-gestützt auf § 60 des Gesetzes über die Organisation der Gerichtsbehörden
-vom 3. Oktober 1940 (GOG)2),
+gestützt auf § 55 in Verbindung mit § 25 des Gesetzes über die Organisation
+der Zivil- und Strafrechtspflege vom 26. August 2010 (Gerichtsorganisationsgesetz, GOG)1),
 beschliesst:
-§1
+§ 1
 Amtseid und Amtsgelöbnis
 1
-Die Präsidentin oder der Präsident, die Mitglieder und die Ersatzmitglieder des Kantonsgerichts leisten den Amtseid bzw. das Amtsgelöbnis in der
-ersten Sitzung der Amtsperiode.
+Die Präsidentin oder der Präsident, die Mitglieder und die Ersatzmitglieder
+des Kantonsgerichts leisten den Amtseid bzw. das Amtsgelöbnis 2) beim
+Amtsantritt (§ 65 Abs. 1 und 2 GOG).
 2
-Die Eidesformel lautet: «Ich schwöre, die Verfassung und die Gesetze
-des Bundes und des Kantons getreu zu befolgen, die Rechte und Freiheiten
-des Volkes zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu
+Die Eidesformel lautet: «Ich schwöre, die Verfassung und die Gesetze des
+Bundes und des Kantons getreu zu befolgen, die Rechte und Freiheiten des
+Volkes zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu
 fördern und überhaupt allen amtlichen Pflichten so nachzukommen, dass ich
 es vor Gott verantworten kann.»
 3
 Die Gelöbnisformel lautet: «Ich gelobe, die Verfassung und die Gesetze
 des Bundes und des Kantons getreu zu befolgen, die Rechte und Freiheiten
-des Volkes zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons zu
-fördern und überhaupt allen amtlichen Pflichten gewissenhaft nachzukommen.»
-§2
-Gesamtgericht
-Das Gesamtgericht hat folgende Aufgaben:
-a) Erlass der Geschäftsordnung (§ 60 Abs. 1 GOG);
-b) Wahl der Vizepräsidentin oder des Vizepräsidenten (§ 5 Abs. 2 GOG) sowie von zwei Mitgliedern der Geschäftsleitung, Bestellung der Abteilun1)
+des Volkes zu achten und zu schützen, die Ehre und Wohlfahrt des Kantons
+zu fördern und überhaupt allen amtlichen Pflichten gewissenhaft nachzukommen.»
+§ 2
+Plenum
+1
+Das Plenum hat folgende Aufgaben:
+a) Erlass der Geschäftsordnung (§ 55 GOG);
+b) Wahl der Vizepräsidentin oder des Vizepräsidenten sowie Bestellung
+der Abteilungen und Bezeichnung von deren Präsidien (§ 25 Abs. 2
+GOG);
+1)
 2)
 
-GS 26, 861
 BGS 161.1
+vgl. BGS 141.1
+
+GS 30, 723
 
 1
-2. A. – 1. 1. 2007 – 0
 
 161.111
-gen und Bezeichnung der Vorsitzenden dieser Abteilungen (§ 8bis Abs. 1
-GOG);
-c) Übertragung bestimmter Aufgaben an einzelne Mitglieder (§ 6 GOG);
+c)
+
+Zuweisung der Arbeitspensen an die Einzelrichterinnen und Einzelrichter;
 d) Wahl von zwei Mitgliedern und der Sekretärin oder des Sekretärs der
 Rekurskommission Bostadel;
-e) Zuweisung der Gerichtsschreiberinnen und Gerichtsschreiber an die Abteilungen;
-f) Beurteilung grundsätzlicher Rechtsfragen (§ 8bis Abs. 2 GOG);
-g) Erstattung des Rechenschaftsberichts zuhanden des Obergerichts (§ 12
-GOG);
-h) Unterbreitung von Wahlvorschlägen zuhanden des Obergerichts.
-§3
+e) Wahl der Stellvertreterin oder des Stellvertreters der Vorsteherin oder
+des Vorstehers der Kanzlei;
+f)
+Zuweisung der Gerichtsschreiberinnen und Gerichtsschreiber an die
+Abteilungen;
+g) Beurteilung grundsätzlicher Rechtsfragen;
+h) Erstattung des Rechenschaftsberichts zu Handen des Obergerichts;
+i)
+Unterbreitung von Anstellungs- und Beförderungsanträgen zu Handen
+des Obergerichts.
+2
+Das Plenum ist mit mindestens fünf Mitgliedern beschlussfähig.
+§ 3
 Abteilungen
 1
-Das Kantonsgericht bestellt aus seiner Mitte drei Abteilungen.
+Das Kantonsgericht gliedert sich wie folgt:
+a) Geschäftsleitung;
+b) 1. Abteilung (ZGB; OR, insbesondere Werkvertragsrecht);
+c) 2. Abteilung (OR, insbesondere Arbeitsrecht; Haftpflicht- und Privatversicherungsrecht; SchKG);
+d) 3. Abteilung (OR, insbesondere Handels- und Mietrecht).
 2
-Die Abteilungen bestehen aus je drei Mitgliedern.
+Das Plenum bestimmt die Mitglieder der Abteilungen.
 3
-Die Kantonsgerichtspräsidentin oder der Kantonsgerichtspräsident
-weist den Abteilungen die Geschäfte zu.
-Sie oder er sorgt dafür, dass die Abteilungen gleichmässig ausgelastet
-sind und dass die Einheitlichkeit der Rechtsprechung des Gerichts gewahrt
-bleibt.
-§4
+Die Präsidentin oder der Präsident weist den Abteilungen die Geschäfte zu
+und sorgt dafür, dass die Abteilungen gleichmässig ausgelastet sind. Zur
+Ausgleichung der Geschäftslast ist es zulässig, den Abteilungen Fälle aus
+anderen Rechtsgebieten zuzuteilen.
+4
+Die Präsidentin oder der Präsident sorgt dafür, dass die Einheitlichkeit der
+Rechtsprechung des Gerichts gewahrt bleibt.
+§ 4
 Geschäftsleitung
 1
-Die Geschäftsleitung setzt sich aus drei Mitgliedern des Kantonsgerichtes zusammen. Den Vorsitz führt die Kantonsgerichtspräsidentin oder der
-Kantonsgerichtspräsident. Als Sekretärin oder Sekretär amtet die Kanzleivorsteherin oder der Kanzleivorsteher.
+Die Geschäftsleitung setzt sich aus der Präsidentin oder dem Präsidenten,
+der Vizepräsidentin oder dem Vizepräsidenten sowie den Präsidien der Abteilungen zusammen. Den Vorsitz führt die Präsidentin oder der Präsident.
+Als Sekretärin oder Sekretär amtet die Vorsteherin oder der Vorsteher der
+Kanzlei.
 2
-Die Geschäftsleitung ist zur Behandlung aller administrativen Geschäfte zuständig, soweit diese nicht durch Gesetz oder Verordnung einer anderen
+Die Geschäftsleitung ist zur Behandlung aller administrativer Geschäfte
+zuständig, soweit diese nicht durch Gesetz oder Verordnung einer anderen
 Behörde zugewiesen sind.
-3
-Die Geschäftsleitung kann die Erledigung bestimmter Geschäfte an einzelne Mitglieder des Gerichtes delegieren. Sie kann auch Geschäfte von
-grundsätzlicher Bedeutung, die an sich in ihre Zuständigkeit fallen, mit einem
-Antrag an das Gesamtgericht überweisen.
-§5
-Zirkulationsbeschlüsse
-1
-Beschlüsse in nicht streitigen Verfahren können auf dem Zirkulationsweg gefasst werden, sofern nicht ein Mitglied des Gerichtes bzw. der Geschäftsleitung die Beratung und Beschlussfassung an einer Sitzung verlangt.
-2
-Zirkulationsbeschlüsse können nur einstimmig gefasst werden.
+
 2
 
 161.111
-§6
-Kantonsgerichtspräsidentin oder Kantonsgerichtspräsident
-Die Kantonsgerichtspräsidentin oder der Kantonsgerichtspräsident hat
-folgende Aufgaben:
-a) Vereidigung der Richterinnen und Richter sowie der Ersatzrichterinnen
-und Ersatzrichter (§ 102 GOG);
-b) Entgegennahme der Eingaben (§ 57 Abs. 1 GOG);
-c) Führung des Geschäftsverzeichnisses (§ 57 Abs. 1 GOG);
-d) Zuweisung der Geschäfte an das Gesamtgericht oder die einzelnen Abteilungen (§ 8bis Abs. 1 GOG);
-e) Festsetzung der Gerichtskostenvorschüsse;
-f) Überwachung der Tätigkeit der Abteilungen und des Kanzleipersonals
-(§ 57 Abs. 3 GOG);
-g) Vertretung des Gerichts nach aussen.
-§7
-Abteilungsvorsitzende
+3
+
+Die Geschäftsleitung kann die Erledigung bestimmter Geschäfte an einzelne Mitglieder des Gerichts delegieren. Sie kann auch Geschäfte von grundsätzlicher Bedeutung, die an sich in ihre Zuständigkeit fallen, mit einem
+Antrag an das Plenum überweisen.
+4
+Die Geschäftsleitung ist mit mindestens drei Mitgliedern beschlussfähig.
+§ 5
+Zirkulationsbeschlüsse
 1
-Die Vorsitzenden der Abteilungen haben folgende Aufgaben:
-a) Bestimmung der Referentin oder des Referenten für die einzelnen Geschäfte;
-b) Festsetzung der Verhandlungstermine.
+Beschlüsse können auf dem Zirkulationsweg gefasst werden, sofern nicht
+ein Mitglied des Gerichts bzw. der Geschäftsleitung oder die Gerichtsschreiberin bzw. der Gerichtsschreiber die Beratung und Beschlussfassung
+an einer Sitzung verlangt.
 2
-Den Vorsitzenden der Abteilungen kommen bei der Behandlung der Geschäfte alle Aufgaben und Kompetenzen zu, die das Prozessrecht der Kantonsgerichtspräsidentin oder dem Kantonsgerichtspräsidenten zuweist.
-§8
+Zirkulationsbeschlüsse können nur einstimmig gefasst werden.
+§ 6
+Präsidium
+1
+Die Präsidentin oder der Präsident hat insbesondere folgende Aufgaben:
+a) Vereidigung der Mitglieder und Ersatzmitglieder (§ 65 Abs. 2 GOG);
+b) Entgegennahme der Eingaben;
+c) Führung des Geschäftsverzeichnisses;
+d) Zuweisung der Geschäfte an das Plenum, die einzelnen Abteilungen
+und die Einzelrichterinnen oder die Einzelrichter;
+e) Festsetzung der Gerichtskostenvorschüsse;
+f)
+Überwachung der Tätigkeit der Abteilungen, der Einzelrichterinnen
+oder Einzelrichter und des Kanzleipersonals;
+g) Vertretung des Gerichts nach aussen.
+§ 7
+Abteilungspräsidien
+1
+Die Abteilungspräsidien haben insbesondere folgende Aufgaben:
+a) Delegation der Prozessleitung an ein Mitglied der Abteilung
+(Art. 124 Abs. 1 ZPO)
+b) Festsetzung der Verhandlungstermine.
+§ 8
 Kanzlei
+1
 Die Kanzlei besteht aus:
 a) der Vorsteherin oder dem Vorsteher der Kanzlei;
 b) den Gerichtsschreiberinnen und Gerichtsschreibern;
 c) dem übrigen Kanzleipersonal;
 d) den Auditorinnen und Auditoren.
-§9
-Vorsteherin oder Vorsteher der Kanzlei
-Die Vorsteherin oder der Vorsteher der Kanzlei hat folgende Aufgaben:
-a) Leitung und Überwachung der gesamten Tätigkeit der Kanzlei;
-b) Protokollführung beim Gesamtgericht;
+
 3
-2. A. – 1. 1. 2007 – 0
 
 161.111
-c) Zuweisung der Protokollführerinnen und Protokollführer an die Einzelrichterinnen und Einzelrichter;
-d) Führung der Präjudiziensammlung;
-e) Anschaffung juristischer Literatur;
-f) Anschaffung der Drucksachen;
+§ 9
+Vorsteherin oder Vorsteher der Kanzlei
+1
+Die Vorsteherin oder der Vorsteher der Kanzlei hat insbesondere folgende
+Aufgaben:
+a) Leitung und Überwachung der gesamten Tätigkeit der Kanzlei;
+b) Protokollführung beim Plenum;
+c) Zuweisung der Auditorinnen und Auditoren an die Abteilungen;
+d) Zuweisung der Protokollführerinnen und Protokollführer an die Mitglieder des Gerichts;
+e) Führung der Präjudiziensammlung;
+f)
+Anschaffung juristischer Literatur und der Drucksachen;
 g) Führung der Absenzenkontrolle.
+h) Erteilung von Rechtskraftsbescheinigungen und Beglaubigungen.
 § 10
 Gerichtsschreiberinnen und Gerichtsschreiber
-Die Gerichtsschreiberinnen und Gerichtsschreiber haben insbesondere
-folgende Aufgaben:
-a) Die Protokollführung bei den Instanzen, denen sie zugewiesen sind;
-b) Registrierung der in ihren Arbeitsbereich fallenden Geschäfte in den Geschäftskontrollen;
-c) Redaktion der Urteile, Beschlüsse und Verfügungen, bei deren Erlass sie
-als Protokollführerinnen oder Protokollführer mitgewirkt haben;
-d) Überwachung der Ausfertigung und Zustellung der Urteile, Beschlüsse
-und Verfügungen.
+1
+Die Gerichtsschreiberinnen und Gerichtsschreiber haben insbesondere folgende Aufgaben:
+a) Protokollführung bei den Instanzen, denen sie zugewiesen sind;
+b) Redaktion der Urteile, Beschlüsse und Verfügungen, bei deren Erlass
+sie als Protokollführerin oder Protokollführer mitgewirkt haben;
+c) Überwachung der Ausfertigung und Zustellung der Urteile, Beschlüsse und Verfügungen sowie Nachführung der Geschäftskontrolle.
 § 11
-Aufhebung bisherigen Rechts
-Mit dem Inkrafttreten dieser Geschäftsordnung wird die Geschäftsordnung des Kantonsgerichts vom 30. August 19841) aufgehoben.
+Sekretariat
+1
+Die Zuteilung der Mitarbeitenden des Sekretariats erfolgt auf Vorschlag
+der Vorsteherin oder des Vorstehers der Kanzlei durch das Plenum.
 § 12
-Inkrafttreten
-Diese Geschäftsordnung tritt unter dem Vorbehalt der Genehmigung
-durch den Kantonsrat am 1. Januar 2001 in Kraft.
-
-Vom Kantonsrat genehmigt am 30. November 2000
-
-1)
+Unterschriftsberechtigung
+1
+Die Präsidentin oder der Präsident und die Vorsteherin oder der Vorsteher
+der Kanzlei unterzeichnen Beschlüsse des Plenums und der Geschäftsleitung gemeinsam.
+2
+Die Abteilungspräsidentin oder der Abteilungspräsident und die Gerichtsschreiberin oder der Gerichtsschreiber unterzeichnen Urteile und Beschlüsse der Abteilung gemeinsam.
+3
+Die Abteilungspräsidentin oder der Abteilungspräsident bzw. die Referentin oder der Referent bzw. die Einzelrichterin oder der Einzelrichter oder in
+deren bzw. dessen Auftrag die Gerichtsschreiberin oder der Gerichtsschreiber unterzeichnet verfahrensleitende Verfügungen einzeln.
 
 4
 
-GS 22, 593 (BGS 161.111)
+161.111
+4
+
+Die Einzelrichterin oder der Einzelrichter unterzeichnet ihre bzw. seine
+Urteile und Verfügungen einzeln.
+5
+Protokolle werden von der protokollführenden Person einzeln unterzeichnet, soweit die Prozessordnungen nichts anderes vorsehen.
+6
+Hinsichtlich finanzieller Verpflichtungen ausserhalb der Rechtsprechung
+gelangen die Regelungen im Finanzhaushaltgesetz und in der Verordnung
+des Obergerichts über die Zeichnungs- und Anweisungsberechtigung in der
+Zivil- und Strafrechtspflege zur Anwendung. Diese Regelungen gehen der
+Geschäftsordnung vor.
+§ 13
+Stellvertretungen
+1
+Die Abteilungen regeln die Stellvertretungen für die Abteilungs- und Einzelrichterfälle sowie für die Gerichtsschreiberinnen und Gerichtsschreiber.
+§ 14
+Aufhebung bisherigen Rechts
+1
+Mit dem In-Kraft-Treten dieser Geschäftsordnung wird die Geschäftsordnung des Kantonsgerichts vom 28. August 20001) aufgehoben.
+§ 15
+In-Kraft-Treten
+1
+Diese Geschäftsordnung tritt unter dem Vorbehalt der Genehmigung durch
+den Kantonsrat am 1. Januar 2011 in Kraft.
+
+Vom Kantonsrat genehmigt am 25. November 2010.
+
+1)
+
+GS 26, 198
+
+5
