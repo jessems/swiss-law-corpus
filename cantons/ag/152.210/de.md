@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/4283/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/4288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Geschäftsführung des Grossen Rates
 (Geschäftsordnung, GO)
-Vom 4. Juni 1991 (Stand 1. Januar 2009)
+Vom 4. Juni 1991 (Stand 1. Januar 2011)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 86 Abs. 2 der Kantonsverfassung, § 8 des Gesetzes über die
@@ -101,7 +101,7 @@ ausgehenden Erlasse und Ausfertigungen (Protokollauszüge, Urkunden,
 Schreiben usw.);
 g)
 er führt die Aufsicht über das Protokoll und über die Aktenaufbewahrung;
-h) 3) ...
+h) 3) …
 i)
 er weist den Medienvertretern die Arbeitsplätze zu und sorgt dafür, dass sie
 mit den Sitzungsunterlagen bedient werden;
@@ -122,7 +122,7 @@ den Grossen Rat;
 l)
 er vertritt den Grossen Rat nach aussen;
 m) 2) er regelt die Arbeitsteilung mit seinen Vizepräsidenten von Fall zu Fall;
-n) 3) er entscheidet in dringenden Fällen anstelle des Büros über die Gesuche
+n) 2) er entscheidet in dringenden Fällen anstelle des Büros über die Gesuche
 betreffend Einholung von Rechtsauskünften beim Rechtsdienst des
 Regierungsrates.
 
@@ -154,7 +154,7 @@ Kommissionen durch höchstens zwei aus einer in der Kommission nicht
 vertretenen Fraktion stammende oder fraktionslose Mitglieder;
 d)
 es weist die Geschäfte den Kommissionen zu;
-e) 4) es plant und budgetiert im Rahmen der Vorgaben aus dem parlamentarischen
+e) 3) es plant und budgetiert im Rahmen der Vorgaben aus dem parlamentarischen
 Aufgabenbereich die im Anhang 1 der Geschäftsordnung festgelegte
 Produktegruppe;
 f)
@@ -163,18 +163,17 @@ g)
 es legt den Sitzungskalender im Einvernehmen mit dem Regierungsrat fest;
 h)
 es bestellt das Wahlbüro zur Durchführung von Wahlen;
-i) 5) es prüft das Ratsprotokoll und beschliesst über Berichtigungsanträge von
+i) 4) es prüft das Ratsprotokoll und beschliesst über Berichtigungsanträge von
 Rednern;
+
 1)
 2)
 3)
-4)
 
-5)
+4)
 
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. April 2006 (AGS 2005 S. 82).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 82).
 Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
@@ -188,8 +187,8 @@ m)
 n)
 o) 1)
 p) 2)
-q) 3)
-r) 4)
+q) 2)
+r) 2)
 
 es setzt die Entschädigung an die Kommissionsberichterstatter und an andere
 Referenten im Grossen Rat und in den Kommissionen fest;
@@ -209,8 +208,7 @@ es weist Geschäfte im Bereich der Aussenbeziehungen der zuständigen
 Fachkommission zu. Diese übermittelt eine allfällige Stellungnahme dem
 Büro zuhanden des Regierungsrates.
 
-§ 7 5) Abstimmungen
-1
+§ 7 3) Abstimmungen
 Der Parlamentsdienst führt die Präsenzlisten.
 2
 In der Regel erfolgt die Zählung mit einer elektronischen Abstimmungsanlage.
@@ -218,6 +216,7 @@ In der Regel erfolgt die Zählung mit einer elektronischen Abstimmungsanlage.
 In Ausnahmefällen kann der Ratspräsident zur Feststellung von Abstimmungsergebnissen vier Stimmenzähler bezeichnen.
 4
 Das Büro regelt die Einzelheiten in einem Reglement.
+1
 
 2.3. Kommissionen
 2.3.1. Allgemeines
@@ -231,17 +230,14 @@ Sitzungseinladung bekannt zu geben.
 Am Verhandlungstag weist der Ratspräsident den Rat auf die Möglichkeit hin, die
 Wahl der Mitglieder und des Präsidenten einzelner Kommissionen durch besonderen
 Beschluss an sich zu ziehen.
+
 1)
 2)
 3)
-4)
-5)
 
 4
 
 Eingefügt durch Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 
@@ -262,8 +258,8 @@ Scheidet ein Mitglied des Rates aus einer ständigen Kommission aus, ist es für
 gleiche Kommission während vier Jahren als Vollmitglied nicht wählbar.
 1
 
-§ 10
 Aufgabe der Kommissionen
+§ 10
 Die Kommissionen unterbreiten dem Grossen Rat die von ihnen behandelten
 Geschäfte mit Bericht und Antrag.
 
@@ -300,7 +296,7 @@ anwesend ist.
 Protokoll
 1
 2)
-...
+…
 2
 Die Kommissionen bestimmen die Ausführlichkeit des Protokolls selbst.
 1)
@@ -336,12 +332,12 @@ Ergebnisse der Kommissionssitzungen mündlich oder schriftlich informieren. 1)
 3
 Informiert wird in der Regel über die wesentlichen Beschlüsse mit dem
 Stimmenverhältnis sowie über die hauptsächlichsten in den Beratungen vertretenen
-Argumente. 2)
+Argumente. 1)
 4
-Die Sitzungsteilnehmer greifen der Kommissionsmitteilung nicht vor. 3)
+Die Sitzungsteilnehmer greifen der Kommissionsmitteilung nicht vor. 1)
 5
 Vertraulich bleibt, wie die einzelnen Sitzungsteilnehmer Stellung genommen und
-abgestimmt haben. 4)
+abgestimmt haben. 1)
 § 16
 Anträge von Ratsmitgliedern
 1
@@ -354,34 +350,28 @@ nehmen.
 Sie können einen Antragsteller zur Beratung seines Antrages einladen.
 
 2.3.2. Ständige Kommissionen
-§ 17 5) Bestellung und Arten
+§ 17 2) Bestellung und Arten
 1
 Der Grosse Rat hat folgende ständige Kommissionen:
 1.
 Kommission für Aufgabenplanung und Finanzen;
 2.
 Kommission für Bildung, Kultur und Sport;
-1)
-2)
-3)
-4)
-5)
-
-6
-
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-
-152.210
 3.
 Kommission für Gesundheit und Sozialwesen;
 4.
 Kommission für Justiz;
 5.
 Kommission für öffentliche Sicherheit;
+1)
+2)
+
+6
+
+Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+
+152.210
 6.
 Kommission für Umwelt, Bau, Verkehr, Energie und Raumordnung;
 7.
@@ -417,23 +407,27 @@ Bericht der federführenden Kommission an den Grossen Rat aufgenommen.
 4
 Der Präsident der federführenden Kommission regelt die Einzelheiten der
 Koordination.
-§ 19
 Verfahren bei den Steuerungsinstrumenten
+§ 19
 Für die Prüfung von Aufgaben- und Finanzplan, Budget, Zusatzfinanzierung und
 Zielanpassung sowie Jahresbericht ist die Kommission für Aufgabenplanung und
-Finanzen zuständig. 3)
-
+Finanzen zuständig. 2)
+2
+Die Fachkommissionen prüfen die sie betreffenden Teilbereiche dieser Vorlagen.
+Die Ergebnisse dieser Prüfung werden in den Bericht der Kommission für
+Aufgabenplanung und Finanzen aufgenommen. 2)
+3
+Die Sprecher der Fachkommissionen können bei der Behandlung im Grossen Rat
+im Rahmen der Eintretensdebatte und der Detailberatung nach dem Sprecher der
+Kommission für Aufgabenplanung und Finanzen Ausführungen zu ihren
+Teilbereichen machen. 2)
 1
 
 1)
 
 2)
 
-3)
-
 Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 82).
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 82).
@@ -441,26 +435,18 @@ S. 82).
 7
 
 152.210
-2
-
-Die Fachkommissionen prüfen die sie betreffenden Teilbereiche dieser Vorlagen.
-Die Ergebnisse dieser Prüfung werden in den Bericht der Kommission für
-Aufgabenplanung und Finanzen aufgenommen. 1)
-3
-Die Sprecher der Fachkommissionen können bei der Behandlung im Grossen Rat
-im Rahmen der Eintretensdebatte und der Detailberatung nach dem Sprecher der
-Kommission für Aufgabenplanung und Finanzen Ausführungen zu ihren
-Teilbereichen machen. 2)
 4
+
 Die Kommission für Aufgabenplanung und Finanzen kann den Fachkommissionen
 weitere Querschnittsvorlagen zur Stellungnahme unterbreiten. § 18 Abs. 3 und 4
-gelten sinngemäss. 3)
+gelten sinngemäss. 1)
 5
 Die Kommission für Aufgabenplanung und Finanzen ist für die Belange der
 Finanzkontrolle zuständig; sie bildet für den regelmässigen Geschäftsverkehr mit
 der Finanzkontrolle einen besonderen Ausschuss. Der Ausschuss besteht aus dem
-Präsidenten und zwei weiteren Mitgliedern der Kommission. 4)
-§ 20 5) Besondere Zuständigkeiten
+Präsidenten und zwei weiteren Mitgliedern der Kommission. 2)
+
+§ 20 2) Besondere Zuständigkeiten
 1
 Die Kommission für Justiz hat zusätzlich die folgenden Zuständigkeiten:
 1.
@@ -473,7 +459,7 @@ zugewiesen werden;
 Entscheid über die Bewilligung von Nebenbeschäftigungen von voll- und
 teilamtlichen Richtern sowie Beurlaubungen von Oberrichtern gemäss den
 §§ 9 und 10 des Gerichtsorganisationsgesetzes (Gesetz über die Organisation
-der ordentlichen richterlichen Behörden) (GOG) vom 11. Dezember 1984 6);
+der ordentlichen richterlichen Behörden) (GOG) vom 11. Dezember 1984 3);
 4.
 Prüfung der fachlichen und persönlichen Eignung von Richterinnen und
 Richtern, die vom Grossen Rat zu wählen sind.
@@ -482,76 +468,35 @@ Die Namen der Einbürgerungswilligen und die Anträge der Kommission werden
 den Ratsmitgliedern mit der Einladung zur Sitzung schriftlich mitgeteilt.
 3
 Die Akten der zur Behandlung gelangenden Einbürgerungs- und Begnadigungsgesuche liegen beim Parlamentsdienst zur Einsicht auf.
+§ 21 4) …
+§ 22 4) …
+§ 23 4) …
+§ 24 4) …
+§ 25 4) …
 
 1)
 
 2)
-
 3)
-
 4)
-5)
-6)
 
 8
 
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 SAR 155.100
+Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
+S. 82).
 
 152.210
-§ 21 1) ...
-§ 22 2) ...
-§ 23 3) ...
-§ 24 4) ...
-§ 25 5) ...
-§ 26 6) ...
-§ 27 7) ...
-§ 28 8) ...
-§ 29 9) ...
-§ 30 10) ...
-§ 31 1) ...
-1)
+§ 26 1) …
+§ 27 1) …
+§ 28 1) …
+§ 29 1) …
+§ 30 1) …
+§ 31 1) …
 
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-2)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-3)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-4)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-5)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-6)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-7)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-8)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-9)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-10)
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-
-9
-
-152.210
 2.3.3. Nichtständige Kommissionen
 § 32
 Aufgabe
@@ -576,8 +521,16 @@ Konstituierung
 Die Fraktionen konstituieren sich selbst. Sie haben dem Büro schriftlich die
 Namen des Präsidenten und des Vizepräsidenten bekannt zu geben.
 
-2.4bis. Präsidentenkonferenz 2)
-§ 34a 3) Funktion und Einberufung
+1)
+
+Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
+S. 82).
+
+9
+
+152.210
+2.4bis. Präsidentenkonferenz 1)
+§ 34a 1) Funktion und Einberufung
 1
 In der Präsidentenkonferenz beraten das Ratspräsidium sowie die Präsidenten der
 Fraktionen und Kommissionen über Verfahrensfragen, namentlich über die
@@ -587,23 +540,7 @@ Informationsaustausch zwischen den Kommissionen und den Fraktionen.
 Das Ratspräsidium lädt die Präsidenten der Fraktionen und Kommissionen zur
 Präsidentenkonferenz ein, so oft es die Geschäfte erfordern.
 
-1)
-
-2)
-
-3)
-
-10
-
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-Eingefügt durch Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
-S. 266).
-Eingefügt durch Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
-S. 266).
-
-152.210
-2.5. Protokollführung und Parlamentsdienst 1)
+2.5. Protokollführung und Parlamentsdienst 2)
 § 35
 Beschlussprotokoll
 1
@@ -615,65 +552,54 @@ Es wird vom Präsidenten und vom Protokollführer unterzeichnet.
 § 36
 Ratsprotokoll
 Das Ratsprotokoll wird vom Präsidenten und vom Protokollführer unterzeichnet.
-Es enthält wörtlich insbesondere als Bestandteile: 2)
+Es enthält wörtlich insbesondere als Bestandteile: 3)
 a) 3) den Inhalt der Verhandlungen, insbesondere die Wortmeldungen, die Anträge,
 die Ergebnisse von Abstimmungen und Wahlen sowie die Beschlüsse;
 b)
 den Wortlaut der persönlichen Vorstösse;
-c) 4) die schriftliche Stellungnahme des Regierungsrates zu Motionen, Postulaten
+c) 3) die schriftliche Stellungnahme des Regierungsrates zu Motionen, Postulaten
 und Aufträgen;
-d) 5) die schriftliche Beantwortung von Interpellationen.
+d) 4) die schriftliche Beantwortung von Interpellationen.
 2
 Das Ratsprotokoll ist jedem Redner zu allfälligen formellen Verbesserungen, die
 den Inhalt der Rede nicht ändern dürfen, vorzulegen.
 3
-Das Ratsprotokoll wird veröffentlicht. 6)
+Das Ratsprotokoll wird veröffentlicht. 3)
 1
+
+1)
+
+2)
+3)
+
+4)
+
+10
+
+Eingefügt durch Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
+S. 266).
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 82).
+Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 82).
+
+152.210
 
 § 37
 Kanzlei
 1
-... 7)
+1)
+…
 2
 Die Ratsmitglieder können bei der Staatskanzlei die Vernehmlassungen des
 Regierungsrates an Bundesbehörden samt den Unterlagen des Bundes beziehen.
 3
 Die Akten erledigter Geschäfte sind im Staatsarchiv aufzubewahren.
-
-1)
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
-S. 82).
-
-11
-
-152.210
-§ 38 1) Staatsweibel
+§ 38 2) Staatsweibel
 1
 Das Büro des Grossen Rates bezeichnet den Staatsweibel des Grossen Rates.
-§ 39 2) Aufgaben Parlamentsdienst
+§ 39 3) Aufgaben Parlamentsdienst
 Zu den Aufgaben des Parlamentsdienstes zu Gunsten des Grossen Rates gehören
 insbesondere:
 a)
@@ -714,15 +640,18 @@ Aarau zur Verfügung, die mit den notwendigen technischen Hilfsmitteln ausgestat
 sind.
 2
 Das Büro ist für die Zuteilung und Ausrüstung der Arbeitsplätze zuständig.
-
 1)
+
 2)
+3)
 
-12
-
+Aufgehoben durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005
+S. 82).
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
 S. 82).
+
+11
 
 152.210
 3. Allgemeine Verfahrensordnung
@@ -734,11 +663,11 @@ Der Grosse Rat versammelt sich ordentlicherweise in Aarau.
 2
 Die Sitzungsdaten sind auf Grund der Geschäftsplanung jährlich zum Voraus
 festzulegen. Zu Sondersitzungen für die Behandlung wichtiger Geschäfte kann
-kurzfristig eingeladen werden. 2)
+kurzfristig eingeladen werden. 1)
 3
 Zusätzlich zu den Einzelsitzungstagen können für die Behandlung von
 umfangreichen Geschäften oder bei einer grossen Geschäftslast Sessionen mit je
-einer Dauer von höchstens drei Tagen durchgeführt werden. 3)
+einer Dauer von höchstens drei Tagen durchgeführt werden. 1)
 § 42
 Einladung, Teilnahme
 1
@@ -749,36 +678,17 @@ Die Anwesenheit der Ratsmitglieder wird zu Beginn jeder Sitzung durch
 Eintragung in die Präsenzliste oder durch Namensaufruf festgestellt.
 3
 Ratsmitglieder, die an der Teilnahme verhindert sind, entschuldigen sich beim
-Ratssekretär. 4)
+Ratssekretär. 2)
 4
 Die Namen der entschuldigt und unentschuldigt Abwesenden sind im
 Ratsprotokoll festzuhalten.
-§ 43
 Eingang neuer Geschäfte
+§ 43
 Zu Beginn jeder Sitzung wird für die Ratsmitglieder eine Liste mit den neu
 eingegangenen Vorlagen aufgelegt.
 1
 
-1)
-
-2)
-
-3)
-
-4)
-
-Fassung gemäss Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
-S. 266).
-Fassung gemäss Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
-S. 266).
-Fassung gemäss Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
-S. 266).
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-
-13
-
-152.210
-§ 43a 1) Verordnungen zum Bundesrecht
+§ 43a 3) Verordnungen zum Bundesrecht
 1
 Der Regierungsrat teilt dem Grossen Rat den Gegenstand der erlassenen
 Verordnungen zum Vollzug von Bundesrecht im Sinne von § 91 Abs. 2bis lit. a und
@@ -786,6 +696,19 @@ b der Kantonsverfassung umgehend mit. Gleichzeitig stellt er den zuständigen
 Fachkommissionen den Wortlaut dieser Verordnungen zu. Zudem sind sie im
 Jahresbericht aufzulisten.
 
+1)
+
+2)
+3)
+
+12
+
+Fassung gemäss Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
+S. 266).
+Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+
+152.210
 3.2. Beratung
 § 44
 Behandlung der Geschäfte
@@ -797,7 +720,7 @@ Redner
 Der Präsident erteilt das Wort zunächst den Kommissionsberichterstattern, dann
 den Fraktionssprechern und hierauf den Einzelvotanten in der Reihenfolge der
 Anmeldungen. Den Vertretern des Regierungsrates und des Obergerichts sowie dem
-Kommissionsberichterstatter ist das Wort dann zu erteilen, wenn sie es verlangen. 2)
+Kommissionsberichterstatter ist das Wort dann zu erteilen, wenn sie es verlangen. 1)
 2
 Jedes Mitglied, das über einen in Beratung stehenden Gegenstand sprechen oder
 einen Antrag begründen will, muss sich beim Ratspräsidium melden und sich für
@@ -819,7 +742,8 @@ Geschäftsverkehrsgesetzes und der Geschäftsordnung zu fordern, Ordnungsanträg
 zu stellen oder eine persönliche Erklärung abzugeben.
 1
 
-§ 46 3) Redezeit
+§ 46 2) Redezeit
+1
 Die Redezeit beträgt beim ersten Votum höchstens zehn Minuten, nachher in der
 gleichen Angelegenheit fünf Minuten.
 2
@@ -829,19 +753,6 @@ Redezeiten gewähren.
 3
 Der Rat kann für einzelne Debatten die Redezeit der Ratsmitglieder generell auf
 fünf Minuten beschränken.
-1
-
-1)
-2)
-3)
-
-14
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-
-152.210
 § 47
 Organisierte Debatte
 1
@@ -853,8 +764,18 @@ Kommissionsberichterstatter, die Vertreter des Regierungsrates und des
 Obergerichts sowie die Fraktionen und die Ratsmitglieder, die keiner Fraktion
 angehören. Die Fraktionen teilen dem Präsidenten rechtzeitig mit, wie die ihnen
 zustehende Redezeit auf ihre Mitglieder verteilt wird.
+1)
+2)
+
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
+
+13
+
+152.210
 § 48
 Eintreten auf die Vorlage
+1
 Im Eintretensbeschluss entscheidet der Grosse Rat, ob er ein Geschäft behandeln
 will, soweit dazu Entscheidungsfreiheit besteht.
 2
@@ -868,8 +789,6 @@ Ausführungen des Kommissionsberichterstatters zu stellen und zu begründen.
 Ist das Eintreten auf die Vorlage nicht bestritten, findet keine Eintretensdebatte
 statt, sofern der Rat nicht anders beschliesst. Der Präsident stellt in diesem Falle fest,
 dass der Rat stillschweigend mit der Behandlung einverstanden ist.
-1
-
 § 49
 Nichteintreten
 Im Nichteintretensbeschluss sind auch die parlamentarischen Vorstösse, die damit
@@ -899,16 +818,8 @@ der Klärung von Missverständnissen dienen.
 Eine Diskussion ist nicht zulässig.
 1
 
-1)
-
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-
-15
-
-152.210
-§ 52
 Schluss der Beratung
-1
+§ 52
 Ist die Rednerliste erschöpft, erklärt der Präsident die Beratung für geschlossen. Er
 darf das Wort noch dem Kommissionsberichterstatter sowie den Vertretern des
 Regierungsrates oder des Obergerichtes erteilen. Im Anschluss daran sind von
@@ -917,9 +828,17 @@ Ratsmitgliedern nur noch kurze Berichtigungen zur Sache zugelassen. 1)
 Wird ein neuer Antrag erst eingebracht, nachdem die Beratung bereits für
 geschlossen erklärt worden ist, muss die Aussprache wieder eröffnet werden. Sie hat
 sich lediglich auf diesen Antrag zu beschränken.
+1
 
+1)
+
+14
+
+Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
+
+152.210
 3.3. Allgemein verbindliche Erlasse und Finanzvorlagen
-§ 53 2) Zustellung
+§ 53 1) Zustellung
 1
 Die Vorlagen sind allen Ratsmitgliedern mit den dazugehörenden Unterlagen in
 der Regel 7 Tage vor der Kommissionsberatung zuzustellen.
@@ -954,25 +873,30 @@ beschliessen.
 
 1
 
-1)
-2)
-
-16
-
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-
-152.210
-§ 56a 1) Behördenreferendum
-1
+§ 56a 2) Behördenreferendum
 Unmittelbar nach der Schlussabstimmung über Gesetze und Beschlüsse kann jedes
 Mitglied beantragen, die Gesetze und Beschlüsse der Volksabstimmung zu
 unterbreiten.
-§ 56b 2) Redaktionelle Überprüfung
+1
+
+§ 56b 3) Redaktionelle Überprüfung
 1
 Der Grosse Rat genehmigt das Ergebnis der redaktionellen Überprüfung durch den
 Regierungsrat. Er kann dies stillschweigend tun.
 
+1)
+2)
+
+3)
+
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+Eingefügt durch Dekret vom 18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002
+S. 346).
+Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+
+15
+
+152.210
 3.4. Ausstandspflicht
 § 57
 Einhaltung
@@ -991,38 +915,20 @@ Dem Publikum ist der Zutritt zum Ratssaal nicht gestattet. Es steht ihm eine
 Tribüne zur Verfügung.
 2
 Der Ratspräsident kann behinderten und betagten Personen, welche die Tribüne
-nicht erreichen können, den Zutritt zum Ratssaal gestatten. 3)
+nicht erreichen können, den Zutritt zum Ratssaal gestatten. 1)
 3
 Die Besucher haben sich jeder Äusserung von Beifall, Missbilligung oder anderer
-Störungen der Verhandlungen zu enthalten. 4)
+Störungen der Verhandlungen zu enthalten. 1)
 4
 Der Ratspräsident kann Personen, welche die Verhandlungen stören, nach
 erfolgloser Mahnung für die Dauer des Sitzungstages von den Verhandlungen
-ausschliessen, nötigenfalls mit Hilfe der Polizei. 5)
+ausschliessen, nötigenfalls mit Hilfe der Polizei. 2)
 § 59
 Medien
 1
 Den Medienvertretern werden im Ratssaal und im Pressezimmer geeignete Plätze
 zur Verfügung gestellt.
-1)
-
-2)
-3)
-4)
-5)
-
-Eingefügt durch Dekret vom 18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002
-S. 346).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-Eingefügt durch Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-
-17
-
-152.210
 2
-
 Soweit das Büro nicht anders beschliesst, erhalten sie die Sitzungsunterlagen zur
 gleichen Zeit wie die Ratsmitglieder.
 3
@@ -1034,11 +940,23 @@ Sie haben ihre Bedürfnisse beim Ratspräsidenten schriftlich anzumelden.
 Stimmzettel
 1
 Der Parlamentsdienst verteilt für jeden Wahlgang die Stimmzettel und sammelt sie
-wieder ein. 1)
+wieder ein. 3)
+1)
+2)
+3)
+
+16
+
+Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
+Eingefügt durch Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+
+152.210
 2
+
 Er stellt fest, wie viele Stimmzettel ausgeteilt wurden. Der Präsident teilt diese
 Zahl dem Rat mit. Nach dieser Mitteilung dürfen keine weiteren Stimmzettel
-ausgeteilt werden. 2)
+ausgeteilt werden. 1)
 3
 Jedes Ratsmitglied hat den von ihm selbst ausgefüllten offiziellen Stimmzettel
 persönlich abzugeben.
@@ -1056,7 +974,7 @@ Mehrere Wahlen
 1
 Sind gleichzeitig verschiedene Wahlen zu treffen, kann der Rat beschliessen,
 mehrere oder alle Wahlen in einem Akt vorzunehmen.
-§ 62a 3) Stille Wahlen
+§ 62a 2) Stille Wahlen
 Der Grosse Rat kann stille Wahlen beschliessen, wenn die Anzahl der Kandidaten
 die Anzahl der zu besetzenden Funktionen nicht übersteigt.
 
@@ -1068,31 +986,30 @@ Der Präsident gibt den Ratsmitgliedern das vom Büro bestellte Wahlbüro bekann
 
 1
 
-1)
-2)
-3)
-
-18
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-
-152.210
 § 64
 Stimmengleichheit
-1
 Bei Stimmengleichheit wird die Wahl für die stimmengleichen Kandidaten
 wiederholt. Sind die Stimmenzahlen auch in der Wiederholung gleich, entscheidet
 das Los.
 2
 Der Ratspräsident nimmt an den Wahlen teil. Er zieht nötigenfalls das Los.
+1
+
 § 65
 Eröffnung
 1
 Das vom Wahlbüro festgestellte Ergebnis wird dem Rat durch den Präsidenten
 eröffnet.
 
+1)
+2)
+
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+Eingefügt durch Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+
+17
+
+152.210
 4.2. Abstimmungen
 § 66
 Verfahren
@@ -1130,13 +1047,6 @@ Abänderungsantrag zuzustimmen. Ebenso wenig setzt die Annahme eines
 Abänderungsantrags die Zustimmung zum Hauptantrag voraus.
 1
 
-1)
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-
-19
-
-152.210
 § 70 1) Veröffentlichung der Abstimmungsdaten
 1
 Die elektronische Abstimmungsanlage zählt und speichert die abgegebenen
@@ -1145,31 +1055,33 @@ Resultat werden auf Anzeigetafeln angezeigt.
 2
 Der Ratspräsident gibt das Ergebnis bekannt.
 3
-Das Abstimmungsergebnis wird in Form einer Namensliste veröffentlicht:
-a)
-bei Gesamtabstimmungen;
-b)
-bei Schlussabstimmungen;
-c)
-bei Nichteintretens- und Rückweisungsbeschlüssen;
-d)
-bei Abstimmungen über Anträge, für deren Annahme die Mehrheit aller
-Mitglieder des Grossen Rates erforderlich ist, sowie bei Abstimmungen über
-die Ergreifung des Behördenreferendums und über die vorläufige
-Unterstützung von parlamentarischen Initiativen;
-e)
-wenn mindestens 20 Ratsmitglieder dies verlangen.
+Die Abstimmungsergebnisse werden in Form von Namenslisten veröffentlicht. 2)
+a) 3) …
+b) 3) …
+
+1)
+2)
+3)
+
+18
+
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+Fassung vom 24. August 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-14)
+Aufgehoben am 24. August 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-14)
+
+152.210
+c) 1) …
+d) 1) …
+e) 1) …
 4
 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es ja oder nein
 stimmt, sich der Stimme enthält oder an der Abstimmung nicht teilnimmt.
 5
-Die übrigen Abstimmungsergebnisse sind in Form einer Namensliste öffentlich
-einsehbar.
+… 1)
 § 71 2) Stichentscheid
+1
 Bei Stimmengleichheit fällt dem Präsidenten der Stichentscheid zu. Er kann diesen
 begründen.
-
-1
 
 4.3. Parlamentarische Vorstösse
 4.3.1. Allgemeines
@@ -1181,19 +1093,7 @@ sind den Ratsmitgliedern umgehend zur Kenntnis zu bringen. Als
 Einreichungsdatum gilt die Bekanntgabe im Grossen Rat.
 2
 Wird ein Vorstoss nicht von einer Einzelperson eingereicht, ist ein Sprecher zu
-bezeichnen. 3)
-
-1)
-2)
-3)
-
-20
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-
-152.210
+bezeichnen. 2)
 § 73
 Fristverlängerung
 1
@@ -1203,7 +1103,7 @@ Beantwortung stellen.
 § 74
 Dringliche Behandlung
 Bei der Einreichung einer Motion, eines Postulates, eines Auftrags oder einer
-Interpellation kann eine dringliche Behandlung beantragt werden. 1)
+Interpellation kann eine dringliche Behandlung beantragt werden. 3)
 2
 Der Grosse Rat stimmt in der gleichen Sitzung über diesen Antrag ab. Die
 Annahme erfordert eine Mehrheit von zwei Dritteln der anwesenden Ratsmitglieder.
@@ -1213,11 +1113,22 @@ Sitzungstage. Zusammen mit dem Dringlichkeitsbeschluss kann eine Frist für den
 Regierungsrat oder eine Sondersitzung beschlossen werden.
 1
 
+1)
+2)
+3)
+
+Aufgehoben am 24. August 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-14)
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 82).
+
+19
+
+152.210
 § 75
 Vorstösse von Fraktionen
-Existiert eine Fraktion nicht mehr, sind von ihr eingereichte Vorstösse erledigt.
-
 1
+Existiert eine Fraktion nicht mehr, sind von ihr eingereichte Vorstösse erledigt.
 
 4.3.2. Anträge auf Direktbeschluss
 § 76
@@ -1225,29 +1136,16 @@ Verfahren
 1
 Der Rat befindet an einer der nächsten Sitzungen nach der Einreichung des
 Antrages auf Direktbeschluss, ob dieser erheblich erklärt und ob das Büro oder eine
-Kommission mit der Vorberatung beauftragt werden soll. 2)
+Kommission mit der Vorberatung beauftragt werden soll. 1)
 2
 Wird das Büro beauftragt oder eine Kommission eingesetzt, legt der Rat eine Frist
 fest, innert der das Büro oder die Kommission Bericht zu erstatten und Antrag zu
-stellen hat. 3)
+stellen hat. 1)
 3
 Anträge über die Ausübung bundesstaatlicher Mitwirkungsrechte müssen, übrige
 Anträge können dem Regierungsrat zur Stellungnahme überwiesen werden. Der
 Grosse Rat kann dem Regierungsrat für die Stellungnahme eine Frist setzen.
 
-1)
-
-2)
-3)
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-
-21
-
-152.210
 4.3.3. Parlamentarische Initiativen
 § 77
 Verweigerung der Entgegennahme
@@ -1272,12 +1170,18 @@ parlamentarischen Initiative beantragen. Hält der Rat an der Initiative fest, h
 die Kommission gemäss den vorstehenden Verfahrensbestimmungen.
 1
 
-§ 79
 Behandlung durch den Grossen Rat
+§ 79
 1
 Der Grosse Rat berät den Entwurf und die Anträge der Kommission im gleichen
 Verfahren wie einen vom Regierungsrat vorgelegten Entwurf.
+1)
 
+20
+
+Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
+
+152.210
 4.3.4. Motionen, Postulate und Aufträge 1)
 § 80
 Behandlung
@@ -1288,30 +1192,16 @@ entgegennehmen will, eine kurze Erklärung abgeben. 2)
 Eine Diskussion findet nur statt, wenn der Regierungsrat den Vorstoss oder dessen
 Form bekämpft, ein Gegenantrag gestellt wird oder der Grosse Rat Diskussion
 beschliesst. 3)
-
-1)
-2)
-
-3)
-
-22
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-
-152.210
-§ 81 1) Überweisung
+§ 81 3) Überweisung
 1
 Nach der Stellungnahme des Regierungsrates beschliesst der Grosse Rat, ob der
 Vorstoss dem Regierungsrat zu überweisen und allenfalls gleichzeitig abzuschreiben
 oder abzulehnen ist.
-§ 82 2) Umwandlung einer Motion in ein Postulat
+§ 82 3) Umwandlung einer Motion in ein Postulat
 1
 Der Rat kann auf Antrag des Regierungsrates oder eines Mitgliedes des Grossen
 Rates mit Zustimmung des Motionärs eine Motion als Postulat überweisen.
-§ 82a 3) Behandlung und Änderung von Aufträgen
+§ 82a 4) Behandlung und Änderung von Aufträgen
 1
 Der Regierungsrat bezeichnet in seiner Stellungnahme zu Aufträgen gemäss § 48
 Abs. 1 oder Abs. 2 GVG die massgeblichen rechtlichen Grundlagen und stellt
@@ -1324,10 +1214,26 @@ Prüfung des Anliegens.
 Aufrechterhaltung, Abschreibung
 Der Regierungsrat hat im Jahresbericht begründete Anträge zu stellen über die
 Aufrechterhaltung oder Abschreibung von überwiesenen Motionen, Postulaten und
-Aufträgen. 4)
+Aufträgen. 2)
 
 1
 
+1)
+2)
+
+3)
+4)
+
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 82).
+Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
+Eingefügt durch Dekret vom 11. November 2008, in Kraft seit 1. Januar 2009 (AGS 2008
+S. 508).
+
+21
+
+152.210
 4.3.5. Interpellationen
 § 84
 Beantwortung
@@ -1341,25 +1247,7 @@ Nach der schriftlichen Antwort des Regierungsrates erklärt der Interpellant inn
 zehn Tagen schriftlich dem Präsidenten, ob er von der Antwort befriedigt ist und ob
 die Interpellation traktandiert werden soll. Wird auf eine Traktandierung verzichtet,
 ist die Interpellation erledigt.
-
-1)
-2)
-3)
-
-4)
-
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
-Eingefügt durch Dekret vom 11. November 2008, in Kraft seit 1. Januar 2009 (AGS 2008
-S. 508).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-
-23
-
-152.210
 3
-
 Wird auf die Traktandierung nicht verzichtet oder erfolgt die Beantwortung
 mündlich, so erklärt der Interpellant vor dem Grossen Rat, ob er von der Antwort
 befriedigt, teilweise befriedigt oder nicht befriedigt ist. Er kann dazu eine Erklärung
@@ -1389,40 +1277,31 @@ zuständig ist, können von der Kommission direkt beantwortet oder weitergeleite
 werden. Sie gibt dem Rat von diesen Fällen Kenntnis.
 1
 
+1)
+
+22
+
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 82).
+
+152.210
 5. Entschädigungen der Ratsmitglieder
 § 87
 Sitzungsgeld
 1
 Die Mitglieder des Grossen Rates beziehen für die Teilnahme an den Sitzungen
-des Rates, des Büros sowie der Kommissionen ein Sitzungsgeld von Fr. 150.–. 2)
+des Rates, des Büros sowie der Kommissionen ein Sitzungsgeld von Fr. 150.–. 1)
 2
 Dauern eine oder mehrere Sitzungen am gleichen Tag zusammen mehr als drei
 Stunden, werden zwei, bei mehr als sechs Stunden drei Sitzungsgelder ausgerichtet.
 § 1 Abs. 2 des Gesetzes über die Entschädigung der Mitglieder des Grossen Rates
-vom 16. Dezember 1986 3) bleibt vorbehalten. 4)
-
-1)
-
-2)
-3)
-4)
-
-24
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 8. Januar 2008, in Kraft seit 1. April 2008 (AGS 2008 S. 97).
-AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
-Eingefügt durch Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
-S. 266).
-
-152.210
-§ 88 1) Reiseentschädigungen
+vom 16. Dezember 1986 2) bleibt vorbehalten. 3)
+§ 88 4) Reiseentschädigungen
 1
 Die Reiseentschädigung für die Hin- und Rückreise an Sitzungstagen wird nach
 Strassenkilometern vom Wohnort nach dem Sitzungsort berechnet und beträgt
 Fr. –.70 je Kilometer.
-§ 89 2) Spesenentschädigung
+§ 89 4) Spesenentschädigung
 Bei ganztägigen Sitzungen wird eine Verpflegungsentschädigung von Fr. 30.–
 ausgerichtet.
 2
@@ -1436,7 +1315,7 @@ ausgerichtet.
 § 90
 Zusätzliche Entschädigungen
 Der Präsident des Rates bezieht eine Entschädigung von Fr. 20'000.–, die beiden
-Vizepräsidenten eine solche von je Fr. 5'000.–. 3)
+Vizepräsidenten eine solche von je Fr. 5'000.–. 4)
 2
 Die Kommissionspräsidenten erhalten pro Sitzung eine zusätzliche Entschädigung
 in der Höhe eines Sitzungsgeldes.
@@ -1446,6 +1325,22 @@ dessen Kommissionen erhalten für die Ausarbeitung von Berichten eine nach
 Aufwand zu bemessende Entschädigung.
 1
 
+1)
+2)
+3)
+
+4)
+
+Fassung gemäss Dekret vom 8. Januar 2008, in Kraft seit 1. April 2008 (AGS 2008 S. 97).
+AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
+Eingefügt durch Dekret vom 20. November 2001, in Kraft seit 1. Januar 2002 (AGS 2001
+S. 266).
+Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
+S. 82).
+
+23
+
+152.210
 § 91
 Anspruchsberechtigung
 1
@@ -1457,22 +1352,6 @@ Ist der Rat nicht mehr verhandlungsfähig, ist die Präsenz durch Namensaufruf
 festzustellen. Die unentschuldigt Abwesenden haben keinen Anspruch auf
 Sitzungsgeld und Reiseentschädigung.
 
-1)
-
-2)
-
-3)
-
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. August 2005 (AGS 2005
-S. 82).
-
-25
-
-152.210
 6. Schluss- und Übergangsbestimmungen 1)
 § 92 2) Abänderung der Geschäftsordnung
 1
@@ -1484,12 +1363,13 @@ Das Büro oder eine Kommission erstattet dem Rat Bericht und stellt Antrag.
 3
 Bei Änderungen der Steuerungsbereiche wird das im Zeitpunkt der Änderung
 laufende Rechnungsjahr nach bisherigem Recht abgeschlossen. 3)
-§ 92a 4) ...
+§ 92a 4) …
 § 93
 Inkrafttreten
-1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. August
 1991 in Kraft.
+
+1
 
 Aarau, den 4. Juni 1991
 
@@ -1504,7 +1384,7 @@ i.V. MEIER
 
 4)
 
-26
+24
 
 Fassung gemäss Dekret vom 11. Januar 2005, in Kraft seit 1. Mai 2005 (AGS 2005 S. 82).
 Fassung gemäss Dekret vom 18. März 1997, in Kraft seit 28. April 1997 (AGS 1997 S. 83).
@@ -1540,7 +1420,7 @@ Anhang 1
 
 Anhang 2
 
-Anhang 2 1)
+Anhang 2
 (Anhang gemäss § 17 Abs. 3)
 Definition der Aufgabenbereiche
 
@@ -1605,22 +1485,17 @@ Verwaltung und Bevölkerung.
 Übertragbarkeit des
 Globalbudgets:
 
-1)
-
 Nein
 
-Fassung gemäss Dekret vom 18. September 2007, in Kraft seit 1. November 2007 (AGS
-2007 S. 226).
+Ordnungsnummer:
+
+120
 
 1
 
 152.210
 
 Anhang 2
-
-Ordnungsnummer:
-
-120
 
 Aufgabenbereich:
 
@@ -1638,7 +1513,8 @@ Kommission für allgemeine Verwaltung
 Stichworte zum
 Aufgabenbereich:
 
-Gestalten der Abläufe für den Regierungsrat, zwischen Regierungsrat und Grossem Rat und bei Wahlen und Abstimmungen;
+Gestalten der Abläufe für den Regierungsrat, zwischen Regierungsrat und Grossem Rat und bei
+Wahlen und Abstimmungen;
 Führen des Generalsekretariats der Staatskanzlei für
 den Staatsschreiber und die Organisation;
 Schlichten von personalrechtlichen Streitigkeiten;
@@ -1737,35 +1613,9 @@ Ja
 Anhang 2
 
 Ordnungsnummer:
+Aufgehoben.
 
 220
-
-Aufgabenbereich:
-
-Strafverfolgung und Strafvollzug
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für öffentliche Sicherheit
-
-Stichworte zum
-Aufgabenbereich:
-
-Führen von Strafuntersuchungen und Anklage von
-Straftaten;
-Vollzug von Strafen und Massnahmen zum Schutze
-der Bevölkerung vor Kriminalität und zur Reduktion
-des Risikos von Rückfällen der Verurteilten.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
 
 Ordnungsnummer:
 
@@ -1954,6 +1804,72 @@ Anhang 2
 
 Ordnungsnummer:
 
+250
+
+Aufgabenbereich:
+
+Strafverfolgung
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für öffentliche Sicherheit
+
+Stichworte zum
+Aufgabenbereich:
+
+Führen von Strafuntersuchungen, Erlass
+von Strafbefehlen, Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen
+sowie Anklage von Straftaten im Erwachsenen- und Jugendstrafprozess; Vollzug
+jugendstrafrechtlicher Sanktionen.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+Ordnungsnummer:
+
+255
+
+Aufgabenbereich:
+
+Straf- und Massnahmenvollzug
+
+Beauftragte Instanz:
+
+Regierungsrat
+
+Zuständige grossrätliche
+Fachkommission:
+
+Kommission für öffentliche Sicherheit
+
+Stichworte zum
+Aufgabenbereich:
+
+Vollzug von Strafen und Massnahmen zum
+Schutze der Bevölkerung vor Kriminalität
+und zur Reduktion des Risikos von Rückfällen der Verurteilten; Bewährungshilfe;
+Führung und Betrieb der Vollzugsanstalten; Führung und Betrieb der Bezirksgefängnisse; Rechtssetzung und Rechtsmonitoring im gesamten Bereich des Strafrechts.
+
+Übertragbarkeit des
+Globalbudgets:
+
+Nein
+
+7
+
+152.210
+
+Anhang 2
+
+Ordnungsnummer:
+
 310
 
 Aufgabenbereich:
@@ -2016,7 +1932,7 @@ Globalbudgets:
 
 Nein
 
-7
+8
 
 152.210
 
@@ -2083,9 +1999,9 @@ Entwicklung des Standorts Aargau.
 Übertragbarkeit des
 Globalbudgets:
 
-8
-
 Ja
+
+9
 
 152.210
 
@@ -2154,7 +2070,7 @@ Globalbudgets:
 
 Nein
 
-9
+10
 
 152.210
 
@@ -2192,9 +2108,9 @@ politischen Lebens.
 Übertragbarkeit des
 Globalbudgets:
 
-10
-
 Nein
+
+11
 
 152.210
 
@@ -2241,9 +2157,9 @@ Regierung und Verwaltung.
 Übertragbarkeit des
 Globalbudgets:
 
-Nein
+12
 
-11
+Nein
 
 152.210
 
@@ -2310,9 +2226,9 @@ Steuerpolitik.
 Übertragbarkeit des
 Globalbudgets:
 
-12
-
 Nein
+
+13
 
 152.210
 
@@ -2380,9 +2296,9 @@ kantonale Verwaltung, Anstalten und Gemeinden.
 Übertragbarkeit des
 Globalbudgets:
 
-Nein
+14
 
-13
+Nein
 
 152.210
 
@@ -2458,9 +2374,9 @@ von Männern und Frauen.
 Übertragbarkeit des
 Globalbudgets:
 
-14
-
 Nein
+
+15
 
 152.210
 
@@ -2532,9 +2448,9 @@ Hospitalisation.
 Übertragbarkeit des
 Globalbudgets:
 
-Nein
+16
 
-15
+Nein
 
 152.210
 
@@ -2608,9 +2524,9 @@ Krankenkassenprämien.
 Übertragbarkeit des
 Globalbudgets:
 
-16
-
 Nein
+
+17
 
 152.210
 
@@ -2677,7 +2593,7 @@ Globalbudgets:
 
 Nein
 
-17
+18
 
 152.210
 
@@ -2749,9 +2665,9 @@ Energieerzeugungsanlagen.
 Übertragbarkeit des
 Globalbudgets:
 
-18
-
 Nein
+
+19
 
 152.210
 
@@ -2823,9 +2739,9 @@ Wohnraums.
 Übertragbarkeit des
 Globalbudgets:
 
-Nein
+20
 
-19
+Nein
 
 152.210
 
@@ -2896,7 +2812,7 @@ Globalbudgets:
 
 Nein
 
-20
+21
 
 152.210
 
@@ -2966,9 +2882,9 @@ Bewirtschaften des Staatswaldes.
 Übertragbarkeit des
 Globalbudgets:
 
-Ja
+22
 
-21
+Ja
 
 152.210
 
@@ -3043,7 +2959,7 @@ Globalbudgets:
 
 Nein
 
-22
+23
 
 152.210
 
@@ -3081,6 +2997,6 @@ und Vermittlung zwischen Behörden und Privaten.
 Übertragbarkeit des
 Globalbudgets:
 
-Nein
+24
 
-23
+Nein
