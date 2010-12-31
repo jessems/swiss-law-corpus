@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.20"
 title: "Règlement d'administration des bureaux de contrôle des ouvrages en métaux précieux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55483/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10455"
 format: "pdf"
 ---
@@ -18,12 +18,14 @@ Règlement d'administration
 des bureaux de contrôle des ouvrages en métaux précieux
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 37 de la loi fédérale sur le contrôle du commerce des métaux
 précieux et des ouvrages en métaux précieux, du 20 juin 19331), et les articles
-7, 8, 9, 10, 13, 16 et 19 du règlement fédéral d'exécution, du 8 mai 19342);
+2)
+7, 8, 9, 10, 13, 16 et 19 du règlement fédéral d'exécution, du 8 mai 1934 ;
 sur la proposition du conseiller d'Etat, chef du département de l'Industrie,
 arrête:
 
@@ -35,14 +37,18 @@ nom d'administration du contrôle.
 Art. 2 Chaque administration est nommée pour trois ans par le Conseil d'Etat
 sur présentations faites à la majorité des voix par l'assemblée générale des
 intéressés.
-Art. 3 1Chaque administration est composée de cinq à neuf membres. Elle se
+1
+
+Art. 3 Chaque administration est composée de cinq à neuf membres. Elle se
 constitue elle-même. Les membres sortant sont immédiatement rééligibles.
 2
 
 Si le besoin l'exige, le Conseil d'Etat déterminera la proportion dans laquelle
 les principaux groupes professionnels qui composent l'assemblée des
 intéressés seront représentés, en tenant compte de leur importance.
-Art. 4 1L'assemblée générale des intéressés est composée des fabricants et
+1
+
+Art. 4 L'assemblée générale des intéressés est composée des fabricants et
 des négociants en horlogerie, des fabricants de boîtes, des fabricants de
 pendants et d'anneaux, des chefs d'ateliers de décoration, bijoutiers, etc.,
 inscrits au registre du commerce et des négociants faisant commerce des
@@ -73,8 +79,8 @@ ne réuniraient plus les conditions exigées pour figurer au registre des
 intéressés et prendre part à l'assemblée générale.
 Art. 63) Les décisions prises par les administrations du contrôle en application
 des articles 4 et 5 du présent règlement peuvent faire l'objet de recours au
-Département de l'économie, puis au Tribunal administratif, conformément à la
-loi sur la procédure et la juridiction administrative.
+Département de l'économie, puis au Tribunal cantonal, conformément à la loi
+sur la procédure et la juridiction administrative.
 Art. 74) 1L'assemblée générale des intéressés doit être réunie obligatoirement
 au mois de janvier de chaque année. Elle peut être convoquée
 extraordinairement, soit par l'administration lorsque le besoin l'exige, soit sur la
@@ -111,8 +117,8 @@ a) arrêter la liste des présentations à faire au Conseil d'Etat pour la nomin
 des membres de l'administration;
 b) recevoir communication des comptes annuels de l'administration;
 c) entendre le rapport de la commission chargée de vérifier l'état de situation
-et les comptes présentés par l'administration et d'en voter l'approbation s'il y
-a lieu;
+et les comptes présentés par l'administration et d'en voter l'approbation s'il
+y a lieu;
 d) désigner la commission chargée de cette vérification annuelle;
 e) déterminer l'emploi des excédents de recettes, conformément à l'article 18
 du présent règlement et sous réserve de la ratification du Conseil d'Etat et
@@ -120,24 +126,28 @@ de l'approbation du Département fédéral des finances et des douanes.
 f) se prononcer sur toutes les questions qui lui sont soumises par
 l'administration.
 Art. 105) Les attributions et obligations de l'administration sont les suivantes:
-a) se réunir une fois au moins par trimestre et, en outre, chaque fois qu'elle est
-convoquée par son président ou sur la demande écrite du tiers de ses
+a) se réunir une fois au moins par trimestre et, en outre, chaque fois qu'elle
+est convoquée par son président ou sur la demande écrite du tiers de ses
 membres;
-b) désigner dans sa première réunion annuelle une délégation de ses
-membres chargés de vérifier une fois par mois les écritures;
+
 3)
+
 4)
 
 5)
 
 2
 
-Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 19 mai 1972, A du 8 octobre 1990 (RLN XV 184) et A du 24 mai 2006 (FO
-2006 N° 39)
+Teneur selon A du 27 juin 1980 (RLN VII 699), A du 24 mai 2006 (FO 2006 N° 39) et A du
+er
+22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+Teneur selon A du 19 mai 1972, A du 8 octobre 1990 (RLN XV 184) et A du 24 mai 2006
+(FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 941.20
+b) désigner dans sa première réunion annuelle une délégation de ses
+membres chargés de vérifier une fois par mois les écritures;
 c) dresser chaque trimestre le rapport qui doit être transmis au Bureau central
 du contrôle des métaux précieux à Berne sur le service du bureau, le
 nombre des objets qui y ont été contrôlés, la situation des recettes et des
@@ -158,10 +168,12 @@ exiger la bonne marche du service;
 i) fixer la répartition du travail entre les fonctionnaires et veiller à l'exécution
 des instructions du Département fédéral des finances et des douanes sur la
 durée du travail (art. 16 du règlement d'exécution);
-j) fixer, sous réserve d'approbation par le Département fédéral des finances et
-des douanes et du Conseil d'Etat, le traitement de chaque fonctionnaire de
-l'administration (art. 8 du règlement fédéral d'exécution).
-Art. 11 1Chaque bureau de contrôle doit être pourvu d'un nombre de
+j) fixer, sous réserve d'approbation par le Département fédéral des finances
+et des douanes et du Conseil d'Etat, le traitement de chaque fonctionnaire
+de l'administration (art. 8 du règlement fédéral d'exécution).
+1
+
+Art. 11 Chaque bureau de contrôle doit être pourvu d'un nombre de
 fonctionnaires suffisant pour assurer le service sans retard. Le bureau central
 fixe le nombre nécessaire d'essayeurs (art. 8 du règlement fédéral
 d'exécution).
@@ -181,20 +193,21 @@ l'Etat et le personnel verse les primes prévues pour les assurés de la caisse.
 Art. 14 Sous réserve des cas de mutations (art. 8 du règlement fédéral
 d'exécution), tout fonctionnaire qui veut résilier ses fonctions est tenu d'en
 informer trois mois à l'avance, et par écrit, le président de l'administration qui
-en avise immédiatement le bureau central. Le même délai doit aussi être
-observé par l'administration, si c'est cette dernière qui résilie le contrat après
-
 6)
 7)
 
-Abrogé par A du 1er mai 1964
+er
+
+Abrogé par A du 1 mai 1964
 Teneur selon A du 19 mai 1972
 
 3
 
 941.20
-entente avec les autorités cantonale et fédérale, par exemple par suite de crise
-économique ou de maladie.
+en avise immédiatement le bureau central. Le même délai doit aussi être
+observé par l'administration, si c'est cette dernière qui résilie le contrat après
+entente avec les autorités cantonale et fédérale, par exemple par suite de
+crise économique ou de maladie.
 Art. 15 Sous réserve de recours à l'autorité cantonale, un essayeur ou
 employé du contrôle peut être révoqué par l'administration:
 a) à la suite de plaintes reconnues fondées par les autorités cantonale et
