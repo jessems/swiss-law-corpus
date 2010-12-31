@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.2"
 title: "Arrêté concernant les impressions par les unités de l’administration cantonale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/64060/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/64061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12246"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mars
 Arrêté
 concernant les impressions par les unités de
 l’administration cantonale
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -66,8 +70,7 @@ a) identifier et formaliser les besoins de machines d’impression avant tout
 achat;
 b) pour les appareils multifonctions, l’impression noire en mode recto/verso est
 standardisée et l’impression couleur n’est acceptée qu’à titre exceptionnel
-et après validation par le secrétariat général dont dépend l’unité
-demanderesse;
+
 o
 
 FO 2010 N 12
@@ -77,6 +80,8 @@ RSN 152.100
 1
 
 152.100.2
+et après validation par le secrétariat général dont dépend l’unité
+demanderesse;
 c) pour les appareils multifonctions, l’impression couleur est facturée en
 prestation interne à l’unité demanderesse ou au département dont dépend
 l’unité;
@@ -133,7 +138,7 @@ neuchâteloise.
 2
 
 152.100.2
-ANNEXE
+ANNEXE2)
 Liste des unités de l’administration cantonale qui peuvent bénéficier de
 l'impression couleur
 Département de la justice, de la sécurité et des finances
@@ -149,7 +154,7 @@ Secrétariat général
 Service de la santé publique
 Département de la gestion du territoire
 Secrétariat général
-Office des transports
+Service des transports
 Service des ponts et chaussées
 Service de l'énergie et de l'environnement
 Service de l'aménagement du territoire
@@ -182,5 +187,11 @@ Centre cantonal de formation professionnelle des métiers du bâtiment (CPMB)
 Chancellerie d'Etat
 Secrétariat général
 Service du Grand Conseil
+
+2)
+
+er
+
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
 
 3
