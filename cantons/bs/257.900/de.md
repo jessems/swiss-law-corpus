@@ -3,98 +3,86 @@ jurisdiction: "BS"
 number: "257.900"
 title: "Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "2009-06-07"
-source: "https://www.lexfind.ch/tolv/10673/de"
+version: "2011-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.900/versions/2180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2860"
-format: "pdf"
+format: "lexwork"
 ---
 
-Opferhilfegesetz
-
 257.900
 
-Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer
-von Straftaten (EG OHG)
+Einführungsgesetz zum Bundesgesetz über die Hilfe an Opfer von Straftaten
+
+(EG OHG)
+
 Vom 22. April 1993 (Stand 1. Januar 2011)
+
 Der Grosse Rat des Kantons Basel-Stadt,
-gestützt auf das Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) (OHG) vom 4. Oktober 1991 1), auf Antrag des
-Regierungsrates,
+
+gestützt auf das Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz) (OHG) vom 4. Oktober 1991[^1], auf Antrag des Regierungsrates,
+
 beschliesst:
 
-I. Beratungsstelle (Art. 9 OHG) 2)
-§ 1. 3)
-Der Regierungsrat sorgt für eine oder mehrere öffentliche oder private Beratungsstellen.
-2
-Er kann diese Aufgabe zusammen mit dem Kanton Basel-Landschaft oder mit anderen Kantonen der Nordwestschweiz erfüllen.
+# I. Beratungsstelle (Art. 9 OHG)[^2]
 
-1
+###### § 1 \*
 
-II. Schutz und Rechte des Opfers im Strafverfahren (Art. 34–44
-OHG) 4)
-§ 2.
-1
-Schutz und Rechte des Opfers im Strafverfahren werden in der
-Strafprozessordnung geregelt.
+<sup>1</sup> Der Regierungsrat sorgt für eine oder mehrere öffentliche oder private Beratungsstellen.
 
-SR 312.5.
-Titel I. in der Fassung des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009;
-Ratschlag Nr. 08.1776.01).
-3)
-§ 1 in der Fassung des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009;
-Ratschlag Nr. 08.1776.01).
-4)
-Titel II. in der Fassung des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009;
-Ratschlag Nr. 08.1776.01).
-1)
+<sup>2</sup> Er kann diese Aufgabe zusammen mit dem Kanton Basel-Landschaft oder mit anderen Kantonen der Nordwestschweiz erfüllen.
 
-2)
+# II. Schutz und Rechte des Opfers im Strafverfahren (Art. 34–44 OHG)[^3]
 
-1.1.2011
+###### § 2
 
-86
+<sup>1</sup> Schutz und Rechte des Opfers im Strafverfahren werden in der Strafprozessordnung geregelt.
 
-1
+# III. Entschädigung und Genugtuung (Art. 19–29 OHG) \*
 
-257.900
+###### § 3
 
-Strafprozess / Rechtshilfe / Opferhilfe
+<sup>1</sup> Über Gesuche des Opfers um Entschädigung und Genugtuung entscheidet die zuständige Verwaltungseinheit. Sie kann zur Frage, ob es sich um ein Opfer im Sinne des Opferhilfegesetzes handelt, und zur Höhe der auszurichtenden Beträge eine Stellungnahme der Strafverfolgungsbehörden einholen.
 
-III. Entschädigung und Genugtuung (Art. 19–29 OHG) 5)
-§ 3.
-Über Gesuche des Opfers um Entschädigung und Genugtuung entscheidet die zuständige Verwaltungseinheit. Sie kann zur Frage, ob es
-sich um ein Opfer im Sinne des Opferhilfegesetzes handelt, und zur
-Höhe der auszurichtenden Beträge eine Stellungnahme der Strafverfolgungsbehörden einholen.
-2
-Die zuständige Verwaltungseinheit macht die Ansprüche, die dem
-Kanton aufgrund von Art. 7 des Opferhilfegesetzes gegenüber dem
-Opfer, der Täterschaft und gegenüber Dritten entstehen, geltend. 6)
-3
-Gegen Entscheide der zuständigen Verwaltungseinheit kann das Opfer Verwaltungsgerichtsrekurs beim Verwaltungsgericht erheben.
-1
+<sup>2</sup> Die zuständige Verwaltungseinheit macht die Ansprüche, die dem Kanton aufgrund von Art. 7 des Opferhilfegesetzes gegenüber dem Opfer, der Täterschaft und gegenüber Dritten entstehen, geltend. \*
 
-IV. Änderung bisherigen Rechts. Schlussbestimmung
+<sup>3</sup> Gegen Entscheide der zuständigen Verwaltungseinheit kann das Opfer Verwaltungsgerichtsrekurs beim Verwaltungsgericht erheben.
 
-Änderung bisherigen Rechts 7)
-Die Strafprozessordnung vom 15. Oktober 1931 8) wird wie folgt geändert:
-Das Gesetz über die Jugendstrafrechtspflege vom 30. Oktober 1941
-wird wie folgt geändert: 9)
-Schlussbestimmung
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird rückwirkend auf den 1. Januar 1993 wirksam. 10)
+# IV. Änderung bisherigen Rechts. Schlussbestimmung
 
-Titel III. in der Fassung des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009;
-Ratschlag Nr. 08.1776.01).
-6)
-§ 3 Abs. 2 in der Fassung des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009;
-Ratschlag Nr. 08.1776.01).
-7)
-Die Änderungen der nachfolgend genannten Gesetze werden hier nicht abgedruckt.
-8)
-SG 257.100.
-9)
-SG 257.500.
-10)
-Publiziert am 24. 4. 1993.
-5)
+*Änderung bisherigen Rechts*[^4]
 
-2
+Die Strafprozessordnung vom 15. Oktober 1931[^5] wird wie folgt geändert:
+
+Das Gesetz über die Jugendstrafrechtspflege vom 30. Oktober 1941 wird wie folgt geändert:[^6]
+
+*Schlussbestimmung*
+
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird rückwirkend auf den 1. Januar 1993 wirksam.[^7]
+
+KB 21.04.1993
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.04.1993 | 01.01.1993 | Erlass | Erstfassung | KB 21.04.1993 |
+| 22.04.2009 | 07.06.2009 | § 1 | totalrevidiert | - |
+| 22.04.2009 | 07.06.2009 | Titel III. | geändert | - |
+| 22.04.2009 | 07.06.2009 | § 3 Abs. 2 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.04.1993 | 01.01.1993 | Erstfassung | KB 21.04.1993 |
+| § 1 | 22.04.2009 | 07.06.2009 | totalrevidiert | - |
+| Titel III. | 22.04.2009 | 07.06.2009 | geändert | - |
+| § 3 Abs. 2 | 22.04.2009 | 07.06.2009 | geändert | - |
+
+[^1]: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt des Opferhilfegesetz vom 23. 3. 2007 (SR 312.5).
+[^2]: Titel I. in der Fassung des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009; Ratschlag Nr. 08.1776.01).
+[^3]: Titel II. in der Fassung des GRB vom 22. 4. 2009 (wirksam seit 7. 6. 2009; Ratschlag Nr. 08.1776.01).
+[^4]: Die Änderungen der nachfolgend genannten Gesetze werden hier nicht abgedruckt.
+[^5]: SG 257.100.
+[^6]: SG 257.500.
+[^7]: Publiziert am 24. 4. 1993.
