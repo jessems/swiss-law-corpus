@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/40950/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/40959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -38,26 +38,30 @@ Bundesgesetzgebung in die Zuständigkeit des Kantons oder einer Behörde fällt;
 b) sorgt für die Veranlagung und das Inkasso der Verkehrssteuern und
 der Schwerverkehrsabgabe;
 c) bewilligt Ausnahmefahrzeuge und Ausnahmetransporte sowie Ausnahmefahrten auf Strassenzügen mit signalisierten Gewichtsbeschränkungen;
-d) ist kantonale Strafbehörde im Sinne von Artikel 17 EGzSVG. 3)
+
 1) BR 110.100
 2) SR 741.01
-3) BR 870.100
 
-1.01.2009
+1.01.2011
 
 1
 
 870.110
 
+RVVzEGzSVG
+
+d)
+
 Kantonspolizei
 1. Verkehrsregelung
 
-RVVzEGzSVG
+2. Ausnahmebewilligungen
+
+... 1)
 
 Art. 4
-1
 Die Kantonspolizei ist kantonale Behörde für die:
-a) Regelung des Verkehrs im Sinne von Artikel 6 Absatz 1 EGzSVG 1)
+a) Regelung des Verkehrs im Sinne von Artikel 6 Absatz 1 EGzSVG 2)
 sowie Signalisation der Kantonsstrassen im Sinne von Artikel 7 Absatz 3 EGzSVG, soweit nicht eine andere Behörde zuständig ist;
 b) Zustimmung zu weiteren Signalen und Markierungen im Sinne von
 Artikel 7 Absatz 1 EGzSVG;
@@ -69,11 +73,13 @@ Sinne von Artikel 9 EGzSVG.
 Sie ist im Weiteren zuständig für die:
 a) Bewilligung von radsportlichen Veranstaltungen regionaler Bedeutung;
 b) Aufsicht über die Strassensignalisation im Sinne von Artikel 105 der
-Signalisationsverordnung 2) sowie der Markierungen;
+Signalisationsverordnung 3) sowie der Markierungen;
 c) Anordnung von besonderen Markierungen mit Vorschriftscharakter,
 namentlich Sicherheitslinien, Fussgängerstreifen, Parkfelder, Barrieren und Abschrankungen auf allen Inner- und Ausserortsstrecken im
 Sinne von Artikel 101 Absatz 2 SSV;
 d) Zustimmung zu Lichtsignalanlagen inner- oder ausserorts.
+1
+
 Art. 5
 Die Kantonspolizei erteilt, soweit nicht ausdrücklich anders geregelt, die
 nach Bundes- und kantonalem Recht vorgesehenen Ausnahmebewilligungen. Sie ist insbesondere zuständig für Ausnahmen:
@@ -82,43 +88,38 @@ b) von der Höchstbreite auf bestimmten Strassenabschnitten und vom
 Anhängerverbot;
 c) von der Höchstbreite für Gesellschaftswagen im Linienverkehr;
 d) für das Befahren gesperrter Strecken mit gefährlichen Gütern.
-
-2. Ausnahmebewilligungen
-
 1
 
-3. Arbeits- und
-Ruhezeit der
-berufsmässigen
-Motorfahrzeugführer
+1) Aufgehoben gemäss Anhang Ziffer 11 RVzEGzStPO, KA 2010, S. 4817; am 1.
 
-1
-
-Art. 6
-Die Kantonspolizei vollzieht die Verordnungen über die Arbeits- und
-Ruhezeit der berufsmässigen Motorfahrzeugführer und Motorfahrzeugführerinnen (Chauffeurverordnung, ARV 1 3)) und der berufsmässigen
-Führer von leichten Personentransportfahrzeugen und schweren Personenwagen (ARV 2 4)).
-
-1) BR 870.100
-2) SR 741.21
-3) SR 822.221
-4) SR 822.222
+Januar 2011 in Kraft getreten
+2) BR 870.100
+3) SR 741.21
 
 2
 
-1.01.2009
+1.01.2011
 
 RVVzEGzSVG
 
 870.110
 
-Das Strassenverkehrsamt gibt die Arbeitsbücher und die weiteren Formulare ab und stellt der Kantonspolizei die notwendigen Daten zur Verfügung.
+Art. 6
+Die Kantonspolizei vollzieht die Verordnungen über die Arbeits- und 3. Arbeits- und
+der
+Ruhezeit der berufsmässigen Motorfahrzeugführer und Motorfahrzeug- Ruhezeit
+berufsmässigen
+1)
+führerinnen (Chauffeurverordnung, ARV 1 ) und der berufsmässigen MotorfahrzeugFührer von leichten Personentransportfahrzeugen und schweren Personen- führer
+wagen (ARV 2 2)).
 2
+Das Strassenverkehrsamt gibt die Arbeitsbücher und die weiteren Formulare ab und stellt der Kantonspolizei die notwendigen Daten zur Verfügung.
+1
 
 Art. 7
 Die Kantonspolizei vollzieht die Verordnung über die Beförderung gefähr- 4. Beförderung
 gefährlicher
-licher Güter auf der Strasse (SDR) 1).
+licher Güter auf der Strasse (SDR) 3).
 Güter auf der
 Strasse
 
@@ -147,29 +148,20 @@ Strassen des Kantonsgebietes und im Gelände auf eigene Gefahr gestattet.
 Das Gleiche gilt für Motorfahrzeuge jeglicher Art, welche im Rahmen
 einer Ereignisbewältigung vom Kanton oder den Gemeinden zur Hilfeleistung eingesetzt werden.
 
-III.
+1) SR 822.221
+2) SR 822.222
+3) SR 741.621
 
-Verkehrssteuern
-
-Art. 11
-1
-Die Verkehrssteuer wird zum Voraus erhoben. Sie wird mit der Rech- Zahlungsmodus
-nungsstellung fällig und ist innert 30 Tagen zu bezahlen.
-2
-Die Fahrzeughalterinnen und Fahrzeughalter sind bis zur Rückgabe der
-Kontrollschilder, Annullierung des Fahrzeugausweises oder steuerfreien
-Ausschreibung im RIPOL steuerpflichtig.
-3
-Zahlungen und Gutschriften werden mit offenen Rechnungen verrechnet.
-4
-Es werden weder Vergütungszinsen ausgerichtet noch Verzugszinsen belastet.
-1) SR 741.621
-
-1.01.2009
+1.01.2011
 
 3
 
 870.110
+
+RVVzEGzSVG
+
+III.
+Zahlungsmodus
 
 Wechselschilder
 
@@ -178,20 +170,29 @@ Verkehrssteuern
 
 Rückvergütung
 
-Ermässigung von
-Amtes wegen
-
 4
 
-RVVzEGzSVG
+Verkehrssteuern
 
-Art. 12
+Art. 11
 1
+Die Verkehrssteuer wird zum Voraus erhoben. Sie wird mit der Rechnungsstellung fällig und ist innert 30 Tagen zu bezahlen.
+2
+Die Fahrzeughalterinnen und Fahrzeughalter sind bis zur Rückgabe der
+Kontrollschilder, Annullierung des Fahrzeugausweises oder steuerfreien
+Ausschreibung im RIPOL steuerpflichtig.
+3
+Zahlungen und Gutschriften werden mit offenen Rechnungen verrechnet.
+4
+Es werden weder Vergütungszinsen ausgerichtet noch Verzugszinsen belastet.
+Art. 12
 Die Verkehrssteuer für Wechselschilder bemisst sich nach dem höherzählenden Fahrzeug. Für jedes weitere Fahrzeug werden 20 Prozent der
 entsprechenden Steuer erhoben.
 2
 Arbeitsmaschinen, Arbeitskarren und Arbeitsanhänger unterliegen auch
 unter Wechselschildern der vollen Besteuerung.
+1
+
 Art. 13
 1
 Für die Berechnung der Verkehrssteuer ist das Kalenderjahr massgebend.
@@ -212,25 +213,25 @@ Werden die Kontrollschilder durch Postzustellung hinterlegt, ist der Poststempel
 durch das Strassenverkehrsamt vorangehende Tag.
 1
 
-Art. 15
-1
-Die Verkehrssteuer wird ermässigt:
-a) um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen
-CO2-Ausstoss von 160 g/km;
-b) um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen
-CO2-Ausstoss von 140 g/km.
-c) um 80 Prozent für schwere Motorfahrzeuge der jeweils strengsten auf
-dem Schweizer Markt erhältlichen EURO-Klasse.
-2
-Leichte Motorfahrzeuge gemäss Absatz 1 mit Dieselmotoren dürfen
-überdies einen Feinstaubausstoss von 0.01 g/km nicht überschreiten.
-
-1.01.2009
+1.01.2011
 
 RVVzEGzSVG
 
 870.110
 
+Art. 15
+Ermässigung von
+Die Verkehrssteuer wird ermässigt:
+Amtes wegen
+a) 1)um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen
+CO2-Ausstoss von 140 g/km;
+b) 2)um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen
+CO2-Ausstoss von 120 g/km.
+c) um 80 Prozent für schwere Motorfahrzeuge der jeweils strengsten auf
+dem Schweizer Markt erhältlichen EURO-Klasse.
+2
+Leichte Motorfahrzeuge gemäss Absatz 1 mit Dieselmotoren dürfen
+überdies einen Feinstaubausstoss von 0.01 g/km nicht überschreiten.
 3
 Die Halterin oder der Halter hat nachzuweisen, welches Ermässigungskriterium ihr Fahrzeug erfüllt. Dasselbe gilt für Fahrzeuge, die mit verschiedenen Getriebearten typengenehmigt sind.
 4
@@ -238,6 +239,7 @@ Die Regierung reduziert die Grenzwerte für den CO2-Ausstoss alle zwei
 Jahre, erstmals per 1. Januar 2011.
 5
 Der Anspruch auf Verkehrssteuerermässigung beginnt und endet sinngemäss nach den Regeln von Artikel 13.
+1
 
 Art. 16
 1
@@ -257,18 +259,27 @@ Kontrollschilder für Motorfahrzeuge und Anhänger
 Art. 17
 Kontrollschilder sind auf Dritte übertragbar.
 
-V.
-
 Kontrollschilderübertragung
 
-Fahrräder und Motorfahrräder
+1) Fassung gemäss RB vom 10. August 2010; am 1. Januar 2011 in Kraft getreten
+2) Fassung gemäss RB vom 10. August 2010; am 1. Januar 2011 in Kraft getreten
+
+1.01.2011
+
+5
+
+870.110
+
+RVVzEGzSVG
+
+V.
+Ausgabestellen
+für Vignetten und
+Kontrollschilder
 
 Art. 18
 1
-Ausgabestelle für Fahrradvignetten zur kantonalen Kollektiv-Haftpflicht- Ausgabestellen
-Vignetten und
-versicherung ist das Strassenverkehrsamt. Es kann diese Aufgabe an für
-Kontrollschilder
+Ausgabestelle für Fahrradvignetten zur kantonalen Kollektiv-Haftpflichtversicherung ist das Strassenverkehrsamt. Es kann diese Aufgabe an
 Dritte übertragen.
 2
 Ausgabestellen für Motorfahrrad-Kontrollschilder sind die Gemeinden.
@@ -278,20 +289,15 @@ Die Gemeinden haben über die eingezogenen Gebühren und Prämien jeweils bis 15
 Kontrollschilder und Mutationen Verzeichnisse und halten diese dem
 Strassenverkehrsamt zur Verfügung.
 
-1.01.2009
-
-5
-
-870.110
-
-RVVzEGzSVG
-
 VI.
 Tatbestandsaufnahme und
 Strafanzeige
 
-Zuweisung der
-Fälle
+Ordnungsbussenverfahren
+
+Fahrräder und Motorfahrräder
+
+Verfahrens- und Organisationsbestimmungen
 
 Art. 19
 1
@@ -300,32 +306,52 @@ Kantonspolizei und der dazu ermächtigten Gemeinden.
 2
 Sie melden diese unter Vorbehalt der Sonderbestimmungen in Artikel 19
 EGzSVG 1) der Staatsanwaltschaft.
-3
-Anzeigen wegen Übertretungen der örtlichen Verkehrsregelung, deren
-Ahndung der Gemeinde obliegt, sind dieser einzureichen.
-Art. 20
-Die Staatsanwaltschaft bestimmt die leichten Fälle von Übertretungen im
-Sinne von Artikel 17 Absatz 2 EGzSVG 2) und überweist sie zur weiteren
-Behandlung an das Strassenverkehrsamt.
-2
-Die Kantonspolizei und die ermächtigten Gemeinden weisen die von der
-Staatsanwaltschaft bezeichneten leichten Verkehrsstrafsachen und jene gemäss Bussenliste der Ordnungsbussenverordnung direkt dem Strassenverkehrsamt zu.
+3 2)
+Anzeigen wegen Übertretungen der örtlichen Verkehrsregelung sind
+der Gemeinde einzureichen, soweit diese gemäss kantonaler Einführungsgesetzgebung zur Schweizerischen Strafprozessordnung 3) für die Verfolgung und Beurteilung zuständig ist.
+Art. 20 4)
 1
+Ordnungsbussen dürfen von der ermächtigten Gemeinden nur erhoben
+werden, wenn der Sachverhalt rechtlich und sachlich klar ist und die fehlbare Person mit der direkten Erhebung der Busse einverstanden ist.
+2
+Die Kantonspolizei gibt den ermächtigten Gemeinden für die Erhebung
+von Bussen auf der Stelle Quittungen für Ordnungsbussen und Bedenkfristformulare gemäss den bundesrechtlichen Vorgaben ab.
+3
+Mit der Ermächtigung legt das Department insbesondere die Regelung
+hinsichtlich Inkasso und administrativem Ablauf fest.
+
+1) BR 870.100
+2) Fassung
+
+gemäss Anhang Ziffer 11 RVzEGzStPO, KA 2010, S. 4817; am 1.
+Januar 2011 in Kraft getreten
+3) BR 350.100
+4) Fassung gemäss Anhang Ziffer 11 RVzEGzStPO, KA 2010, S. 4817; am 1.
+Januar 2011 in Kraft getreten
+
+6
+
+1.01.2011
+
+RVVzEGzSVG
+
+870.110
+
+4
+Sind die Voraussetzungen für eine Ordnungsbusse nicht erfüllt, hat die
+Gemeinde die Widerhandlung der Staatsanwaltschaft über die Kantonspolizei anzuzeigen. Die Erhebung von Sicherheitsleistungen richtet sich
+nach dem Bundesrecht.
 
 VII.
-Inkraftsetzung
-
-Verfahrens- und Organisationsbestimmungen
 
 Schlussbestimmungen
 
 Art. 21
-Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die regierungsrätliche Vollziehungsverordnung vom 24. Oktober 1977 3).
+Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die re- Inkraftsetzung
+gierungsrätliche Vollziehungsverordnung vom 24. Oktober 1977 1).
 
-1) BR 870.100
-2) BR 870.100
-3) AGS 1977, 209 und Änderungen gemäss Register Amtliche Gesetzessammlung
+1) AGS 1977, 209 und Änderungen gemäss Register Amtliche Gesetzessammlung
 
-6
+1.01.2011
 
-1.01.2009
+7
