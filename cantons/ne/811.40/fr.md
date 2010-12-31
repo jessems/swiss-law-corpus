@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.40"
 title: "Arrêté concernant les conditions d'engagement ainsi que la fixation du nombre par établissement des danseuses de cabaret"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/55152/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/55153/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10383"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ fixation du nombre par établissement des danseuses de
 cabaret
 
 Etat au
-1er mars 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le séjour et l'établissement des étrangers (LSEE), du 26
@@ -69,7 +70,9 @@ Contrat de travail
 Art. 4 1Le contrat de travail doit comporter tous les éléments figurant dans le
 modèle élaboré par l'Association suisse des cafés-concerts, cabarets,
 
-FO 2004 No 49
+o
+
+FO 2004 N 49
 1)
 RS 142.20
 2)
@@ -270,8 +273,8 @@ Recours
 
 Art. 1211) Les décisions du service peuvent faire l'objet d'un recours au
 Département de l'économie (ci-après: le département), puis auprès du Tribunal
-administratif, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197912).
+cantonal, conformément à la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 197912).
 
 Exécution
 
@@ -297,12 +300,14 @@ Recueil de la législation neuchâteloise.
 
 11)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 18 février 2008 (FO 2008 N° 14) et A
+er
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+12)
 RSN 152.130
 13)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 14)
 FO 1996 N° 91
-12)
 
 4
