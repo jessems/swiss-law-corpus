@@ -3,476 +3,338 @@ jurisdiction: "OW"
 number: "134.14"
 title: "Verordnung über das Verwaltungsgerichtsverfahren"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/66265/de"
+version: "2011-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/134.14/versions/1659/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12863"
-format: "pdf"
+format: "lexwork"
 ---
 
 134.14
-Verordnung
-über das Verwaltungsgerichtsverfahren
-vom 9. März 19731
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 78 der Kantonsverfassung vom 19. Mai 19682 und in
-Anwendung des Gesetzes über die Gerichtsorganisation vom 4. März 19733,
-auf Antrag des Regierungsrates,
+Verordnung<br>über das Verwaltungsgerichtsverfahren
+
+(VGV)
+
+vom 09.03.1973 (Stand 01.01.2011)
+
+Der Kantonsrat des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 78 der Kantonsverfassung vom 19. Mai 1968[^1] und in Anwendung des Gesetzes über die Gerichtsorganisation vom 4. März 1973[^2], auf Antrag des Regierungsrates,
+
 folgende Verordnung:
-I. Teil: Verwaltungsgerichtliche Klage4
-Art. 1
 
-A. Klageerhebung
+# 1. Verwaltungsgerichtliche Klage \*
 
-1
+###### Art. 1 A. Klageerhebung
 
-Die verwaltungsgerichtliche Klage ist zulässig in den im Gesetz über die
-Gerichtsorganisation genannten Fällen.5
-2
+<sup>1</sup> Die verwaltungsgerichtliche Klage ist zulässig in den im Gesetz über die Gerichtsorganisation genannten Fällen. \*
 
-Richtet sich der Anspruch gegen ein Gemeinwesen, kann die Klage erst
-erhoben werden, wenn die oberste in der Sache zuständige Verwaltungsbehörde den Anspruch abgelehnt hat.
-Art. 2
+<sup>2</sup> Richtet sich der Anspruch gegen ein Gemeinwesen, kann die Klage erst erhoben werden, wenn die oberste in der Sache zuständige Verwaltungsbehörde den Anspruch abgelehnt hat.
 
-B. Klageschrift
+###### Art. 2 B. Klageschrift
 
-1
-Die Klageschrift ist dem Verwaltungsgericht in zweifacher Ausfertigung
-einzureichen; sie muss einen klar bestimmten Antrag und eine Begründung
-enthalten.
-2
+<sup>1</sup> Die Klageschrift ist dem Verwaltungsgericht in zweifacher Ausfertigung einzureichen; sie muss einen klar bestimmten Antrag und eine Begründung enthalten.
 
-Genügt die Klageschrift diesen Erfordernissen nicht, setzt der Präsident
-dem Kläger eine Frist von 10 Tagen zur Behebung des Mangels unter der
-Androhung, dass sonst auf die Klage nicht eingetreten würde.
-3
+<sup>2</sup> Genügt die Klageschrift diesen Erfordernissen nicht, setzt der Präsident dem Kläger eine Frist von 10 Tagen zur Behebung des Mangels unter der Androhung, dass sonst auf die Klage nicht eingetreten würde.
 
-Die Beweismittel, auf die sich der Kläger beruft, sind zu bezeichnen und
-soweit möglich mit der Klageschrift einzureichen.
-4
+<sup>3</sup> Die Beweismittel, auf die sich der Kläger beruft, sind zu bezeichnen und soweit möglich mit der Klageschrift einzureichen.
 
-Eine Friedensrichterverhandlung findet nicht statt.
+<sup>4</sup> Eine Schlichtungsverhandlung findet nicht statt. \*
 
-Art. 3
-1
+###### Art. 3 C. Klageantwort
 
-C. Klageantwort
+<sup>1</sup> Der Beklagte erhält Gelegenheit zur schriftlichen Beantwortung der Klage.
 
-Der Beklagte erhält Gelegenheit zur schriftlichen Beantwortung der Klage.
+<sup>2</sup> Die Rechtsantwort ist innert einer Frist von 30 Tagen in zweifacher Ausfertigung einzureichen.
 
-2
+<sup>3</sup> Die Beweismittel sind zu bezeichnen und soweit möglich einzureichen.
 
-Die Rechtsantwort ist innert einer Frist von 30 Tagen in zweifacher
-Ausfertigung einzureichen.
-3
+###### Art. 4 D. Weiterer Schriftenwechsel
 
-Die Beweismittel sind zu bezeichnen und soweit möglich einzureichen.
+<sup>1</sup> Der Präsident kann einen weiteren Schriftenwechsel von Amtes wegen anordnen oder auf Begehren einer Partei bewilligen.
 
-Art. 4
+###### Art. 5 E. Parteiverhandlung
 
-D. Weiterer Schriftenwechsel
+<sup>1</sup> In der Regel findet eine Parteiverhandlung statt.
 
-Der Präsident kann einen weiteren Schriftenwechsel von Amtes wegen
-anordnen oder auf Begehren einer Partei bewilligen.
-Art. 5
-1
-2
+<sup>2</sup> Der Präsident kann von der Vorladung der Parteien absehen, wenn die Parteien damit einverstanden sind und ein umfassender Rechtsschriftenwechsel stattgefunden hat.
 
-E. Parteiverhandlung
+###### Art. 6 F. Erledigung der Klage
 
-In der Regel findet eine Parteiverhandlung statt.
+<sup>1</sup> Das Verwaltungsgericht entscheidet im Rahmen der Parteibegehren. Es würdigt die tatsächlichen und rechtlichen Verhältnisse nach richterlichem Ermessen.
 
-Der Präsident kann von der Vorladung der Parteien absehen, wenn die
-Parteien damit einverstanden sind und ein umfassender Rechtsschriftenwechsel stattgefunden hat.
+###### Art. 7 \* …
 
-Verordnung über das Verwaltungsverfahren
+# 2. Versicherungsklage \*
 
-Art. 6
+###### Art. 7a \* Anwendbare Bestimmungen
 
-134.14
+<sup>1</sup> Für die Versicherungsklagen gelten die Art. 2, 3 und 4 dieser Verordnung sinngemäss.
 
-F. Erledigung der Klage
+###### Art. 7b \* Bindung an Parteibegehren
 
-Das Verwaltungsgericht entscheidet im Rahmen der Parteibegehren. Es
-würdigt die tatsächlichen und rechtlichen Verhältnisse nach richterlichem
-Ermessen.
-Art. 7
+<sup>1</sup> Das Verwaltungsgericht ist an die Begehren der Parteien nicht gebunden. Es kann zuungunsten des Klägers entscheiden, oder diesem mehr zusprechen, als er verlangt. Den Parteien ist jedoch vorher Gelegenheit zur Stellungnahme zu geben.
 
-G. Verweis auf Zivilprozessordnung
+# 3. Verwaltungsgerichtsbeschwerde \*
 
-Soweit keine besonderen Bestimmungen bestehen, sind in Klagefällen vor
-Verwaltungsgericht die Bestimmungen der Zivilprozessordnung sinngemäss
-anzuwenden.
-II. Teil: Versicherungsklage6
-Art. 7a7
+###### Art. 8 \* A. Zulässigkeit
 
-Anwendbare Bestimmungen
+<sup>1</sup> Die Beschwerde an das Verwaltungsgericht ist nach Massgabe des Gesetzes über die Gerichtsorganisation zulässig.
 
-Für die Versicherungsklagen gelten die Art. 2, 3, 4 und 7 dieser Verordnung
-sinngemäss.
-Art. 7b8
+###### Art. 8a \* Versicherungsstreitigkeiten
 
-Bindung an Parteibegehren
+<sup>1</sup> Das Verfahren in sozialversicherungsrechtlichen Streitigkeiten richtet sich unter Vorbehalt von Art. 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts[^3] nach den Bestimmungen über die Verwaltungsgerichtsbeschwerde in dieser Verordnung.
 
-Das Verwaltungsgericht ist an die Begehren der Parteien nicht gebunden.
-Es kann zuungunsten des Klägers entscheiden, oder diesem mehr
-zusprechen, als er verlangt. Den Parteien ist jedoch vorher Gelegenheit zur
-Stellungnahme zu geben.
-III. Teil: Verwaltungsgerichtsbeschwerde9
-Art. 8
+###### Art. 8b \* Beschwerdefrist
 
-A. Zulässigkeit
+<sup>1</sup> Die Verwaltungsgerichtsbeschwerde ist innert 30 Tagen seit Zustellung des Entscheides schriftlich und begründet beim Verwaltungsgericht einzureichen.
 
-Die Beschwerde an das Verwaltungsgericht ist nach Massgabe des
-Gesetzes über die Gerichtsorganisation zulässig.10
-Art. 8a11
+###### Art. 9 B. Inhalt der Beschwerde
 
-Versicherungsstreitigkeiten
+<sup>1</sup> Die Beschwerde muss angeben, gegen welche Verfügung oder welchen Entscheid sie sich richtet, und muss ein klares Rechtsbegehren enthalten. Sie ist kurz zu begründen.
 
-Das Verfahren in sozialversicherungsrechtlichen Streitigkeiten richtet sich
-unter Vorbehalt von Art. 61 des Bundesgesetzes über den Allgemeinen Teil
-des Sozialversicherungsrechts12 nach den Bestimmungen über die
-Verwaltungsgerichtsbeschwerde in dieser Verordnung.
-Art. 8b13
+<sup>2</sup> Die Beweismittel sind zu bezeichnen und soweit möglich mit der Beschwerde einzureichen.
 
-Beschwerdefrist
+<sup>3</sup> Der Präsident kann den Beschwerdeführer zur Ergänzung oder Verbesserung der Beschwerdeschrift anhalten. Wird innert der gesetzten Frist der Mangel nicht behoben, wird die Beschwerde als nicht eingereicht betrachtet.
 
-Die Verwaltungsgerichtsbeschwerde ist innert 30 Tagen seit Zustellung des
-Entscheides
-schriftlich
-und
-begründet
-beim
-Verwaltungsgericht
-einzureichen.
-Art. 9
+###### Art. 9a \* Obligatorische Vertretung
 
-B. Inhalt der Beschwerde
+<sup>1</sup> Bei Kollektivbeschwerden und gleichlautenden Einzelbeschwerden ist ein Vertreter anzugeben. Erfolgt dies nicht innert angemessener Frist, so bezeichnet der Präsident einen oder mehrere Vertreter aus dem Kreis der beschwerdeführenden Personen.
 
-1
+###### Art. 10 C. Vernehmlassung, Aktenauflage
 
-Die Beschwerde muss angeben, gegen welche Verfügung oder welchen
-Entscheid sie sich richtet, und muss ein klares Rechtsbegehren enthalten.
-Sie ist kurz zu begründen.
-2
-Die Beweismittel sind zu bezeichnen und soweit möglich mit der
-Beschwerde einzureichen.
-3
+<sup>1</sup> Die Beschwerdeschrift wird der beschwerdebeklagten Behörde sowie den weiteren Beteiligten zur Vernehmlassung zugestellt.
 
-Der Präsident kann den Beschwerdeführer zur Ergänzung oder
-Verbesserung der Beschwerdeschrift anhalten. Wird innert der gesetzten
+<sup>2</sup> Replik und Duplik sind nur zulässig, soweit sie vom Präsidenten angeordnet oder den Parteien auf Gesuch hin bewilligt werden.
 
-Verordnung über das Verwaltungsverfahren
+<sup>3</sup> Die beschwerdebeklagte Behörde hat mit der Vernehmlassung sämtliche in der Sache ergangenen Akten dem Gericht aufzulegen.
 
-134.14
+<sup>4</sup> Bei Bedarf kann der Präsident weitere Akten einverlangen oder direkt von Dritten beiziehen.
 
-Frist der Mangel nicht behoben, wird die Beschwerde als nicht eingereicht
-betrachtet.
-Art. 9a14
+###### Art. 11 \* D. Augenschein, mündliche Parteiverhandlung
 
-Obligatorische Vertretung
+<sup>1</sup> Das Gericht kann von Amtes wegen oder auf Antrag der Parteien einen Augenschein oder eine mündliche Parteiverhandlung durchführen.
 
-Bei Kollektivbeschwerden und gleichlautenden Einzelbeschwerden ist ein
-Vertreter anzugeben. Erfolgt dies nicht innert angemessener Frist, so
-bezeichnet der Präsident einen oder mehrere Vertreter aus dem Kreis der
-beschwerdeführenden Personen.
-Art. 10
+<sup>2</sup> Das Gericht kann die Öffentlichkeit ausschliessen im Interesse der Sittlichkeit, der öffentlichen Ordnung oder der nationalen Sicherheit, oder wenn die Interessen von Jugendlichen oder der Schutz des Privatlebens der Parteien es verlangen, oder wenn die öffentliche Verhandlung die Interessen der Rechtspflege beeinträchtigen würde.
 
-C. Vernehmlassung, Aktenauflage
+###### Art. 12 \* E. Aufschiebende Wirkung
 
-1
+<sup>1</sup> Die Beschwerde hat nur aufschiebende Wirkung, wenn der Präsident des Verwaltungsgerichtes auf Antrag einer Partei dies beschliesst.
 
-Die Beschwerdeschrift wird der beschwerdebeklagten Behörde sowie den
-weiteren Beteiligten zur Vernehmlassung zugestellt.
-2
+<sup>2</sup> Die Beschwerde nach Art. 12 der Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden vom 29. Januar 2002[^4] hat aufschiebende Wirkung; der Präsident des Verwaltungsgerichtes kann die aufschiebende Wirkung entziehen.
 
-Replik und Duplik sind nur zulässig, soweit sie vom Präsidenten
-angeordnet oder den Parteien auf Gesuch hin bewilligt werden.
-3
+<sup>3</sup> Der Entscheid des Präsidenten kann innert 5 Tagen schriftlich an das Gesamtgericht weitergezogen werden.
 
-Die beschwerdebeklagte Behörde hat mit der Vernehmlassung sämtliche in
-der Sache ergangenen Akten dem Gericht aufzulegen.
-4
+###### Art. 13 \* F. Feststellung des Sachverhalts
 
-Bei Bedarf kann der Präsident weitere Akten einverlangen oder direkt von
-Dritten beiziehen.
-Art. 1115
+<sup>1</sup> Das Verwaltungsgericht prüft den Sachverhalt frei.
 
-D. Augenschein, mündliche Parteiverhandlung
+###### Art. 14 G. Entscheid
 
-1
+<sup>1</sup> Das Verwaltungsgericht darf weder zugunsten noch zuungunsten der Parteien über deren Begehren hinaus gehen. Es ist an die Begründung der Begehren nicht gebunden.
 
-Das Gericht kann von Amtes wegen oder auf Antrag der Parteien einen
-Augenschein oder eine mündliche Parteiverhandlung durchführen.
-2
+<sup>1a</sup> … \*
 
-Das Gericht kann die Öffentlichkeit ausschliessen im Interesse der
-Sittlichkeit, der öffentlichen Ordnung oder der nationalen Sicherheit, oder
-wenn die Interessen von Jugendlichen oder der Schutz des Privatlebens der
-Parteien es verlangen, oder wenn die öffentliche Verhandlung die Interessen
-der Rechtspflege beeinträchtigen würde.
-Art. 12
+<sup>2</sup> Hebt das Verwaltungsgericht die angefochtene Verfügung auf, entscheidet es selbst in der Sache oder weist diese zu neuer Beurteilung an die Vorinstanz zurück; hat diese als Beschwerdeinstanz entschieden, kann es die Sache an die Behörde zurückweisen, die in erster Instanz entschieden hat.
 
-E. Aufschiebende Wirkung
+<sup>3</sup> Die Entscheide werden, mit Begründung und Rechtsmittelbelehrung versehen, den Parteien und den Bundesbehörden, wo diese zur Beschwerde berechtigt sind oder es das Bundesrecht vorsieht, eröffnet. \*
 
-1
+<sup>4</sup> Die Entscheide können ohne Begründung eröffnet werden. In diesem Fall ist Art. 112 Abs. 2 des Bundesgerichtsgesetzes[^5] anwendbar. \*
 
-Die Beschwerde hat nur aufschiebende Wirkung, wenn der Präsident des
-Verwaltungsgerichtes auf Antrag einer Partei dies beschliesst.
-2
+# 4. Ergänzendes Recht \*
 
-Der Entscheid des Präsidenten kann innert 5 Tagen schriftlich an das
-Gesamtgericht weitergezogen werden.
-Art. 1316
+###### Art. 15 \* Verweisung auf Zivilprozessordnung
 
-F. Feststellung des Sachverhalts
+<sup>1</sup> Soweit keine besonderen Bestimmungen bestehen, gilt die Zivilprozessordnung[^6] sinngemäss, insbesondere betreffend:
 
-Das Verwaltungsgericht prüft den Sachverhalt frei.
-Art. 14
+- a. Ausstand;
+- b. Öffentlichkeit von Gerichtsverhandlung und Urteilsverkündung;
+- c. Prozessdisziplin;
+- d. unentgeltliche Rechtspflege;
+- e. Vorschusspflicht;
+- f. Fristen;
+- g. Beweisrecht;
+- h. Erläuterung;
+- i. Revision.
 
-G. Entscheid
+# 5. Kosten \*
 
-1
+###### Art. 16 A. In Klagesachen
 
-Das Verwaltungsgericht darf weder zugunsten noch zuungunsten der
-Parteien über deren Begehren hinaus gehen. Es ist an die Begründung der
-Begehren nicht gebunden.
-1a
+<sup>1</sup> Für die verwaltungsgerichtlichen Klagen gelten die Bestimmungen der Zivilprozessordnung[^7] sinngemäss. \*
 
-...17
+<sup>2</sup> Art. 17 Abs. 3 und Art. 20 Abs. 2 dieser Verordnung gelten im Versicherungsklageverfahren sinngemäss. \*
 
-2
-Hebt das Verwaltungsgericht die angefochtene Verfügung auf, entscheidet
-es selbst in der Sache oder weist diese zu neuer Beurteilung an die
-Vorinstanz zurück; hat diese als Beschwerdeinstanz entschieden, kann es
-die Sache an die Behörde zurückweisen, die in erster Instanz entschieden
-hat.
-3
+###### Art. 17 B. In Beschwerdesachen 1. Gerichtskostentragung a. im allgemeinen
 
-Die Entscheide werden, mit Begründung und Rechtsmittelbelehrung
-versehen, den Parteien und den Bundesbehörden, wo diese zur
-Beschwerde berechtigt sind oder es das Bundesrecht vorsieht, eröffnet.18
+<sup>1</sup> Im Beschwerdeverfahren vor Verwaltungsgericht sind in der Regel dem Unterliegenden Kosten, bestehend aus einer Gebühr und den Barauslagen, aufzuerlegen. Bei teilweiser Gutheissung der Beschwerde sind die Kosten dem Beschwerdeführer anteilmässig aufzuerlegen.
 
-Verordnung über das Verwaltungsverfahren
+<sup>2</sup> Vom beschwerdebeklagten Gemeinwesen werden keine Kosten erhoben.
 
-134.14
+<sup>3</sup> In sozialversicherungsrechtlichen Streitigkeiten ist das Verfahren kostenlos. Bei leichtsinniger oder mutwilliger Prozessführung kann das Gericht einer Partei eine Spruchgebühr und die Verfahrenskosten auferlegen. \*
 
-4
+<sup>4</sup> … \*
 
-Die Entscheide können ohne Begründung eröffnet werden. In diesem Fall
-ist Art. 112 Abs. 2 des Bundesgerichtsgesetzes19 anwendbar.20
-Art. 1521
+###### Art. 18 b. in besonderen Fällen
 
-H. Verweisung auf Zivilprozessordnung
+<sup>1</sup> Kosten, die ein Beteiligter durch Trölerei oder anderes ungehöriges Verhalten oder durch Verletzung wesentlicher Verfahrensvorschriften veranlasst, gehen zu seinen Lasten.
 
-Soweit
-keine
-besonderen
-Bestimmungen
-bestehen,
-gilt
-die
-Zivilprozessordnung sinngemäss, insbesondere betreffend Beweisrecht,
-Erläuterung und Revision.
+###### Art. 19 2. Expertenkosten
 
-IV. Teil: Kosten
-Art. 1622
+<sup>1</sup> Die Kosten für Expertisen können den Beteiligten auferlegt werden.
 
-A. In Klagesachen
+<sup>2</sup> Für kostspielige Expertisen kann ein Vorschuss verlangt werden.
 
-1
-Für die verwaltungsgerichtlichen Klagen gelten die Bestimmungen der
-Zivilprozessordnung über die Prozesskosten sinngemäss.
-2
-Art. 17 Abs. 3 und Art. 20 Abs. 2 dieser
-Versicherungsklageverfahren sinngemäss.23
+<sup>3</sup> Wird der Vorschuss nicht geleistet, sind Expertisen nur durchzuführen, soweit es das öffentliche Interesse erfordert.
 
-Art. 17
+###### Art. 20 3. Parteientschädigung
 
-Verordnung
+<sup>1</sup> Im Verfahren vor Verwaltungsgericht kann dem obsiegenden Beschwerdeführer eine angemessene Entschädigung für die Kosten der Vertretung, Verbeiständung oder Beratung durch Anwälte und weitere Sachverständige zugesprochen werden, namentlich wenn die angefochtene Verfügung offensichtlich unbegründet war.
 
-gelten
+<sup>2</sup> Der obsiegende Beschwerdeführer hat gegenüber der Versicherung Anspruch auf Ersatz der Parteikosten. Diese werden vom Gericht ohne Rücksicht auf den Streitwert nach dem zu beurteilenden Sachverhalt und der Schwierigkeit des Prozesses festgesetzt. \*
 
-im
+###### Art. 21 4. Hinweis auf Gebührenverordnung
 
-B. In Beschwerdesachen
-1. Gerichtskostentragung
-a. im allgemeinen
+<sup>1</sup> Die Gebühren werden im Rahmen der kantonsrätlichen Gebührenverordnung festgelegt.
 
-1
+# 6. Schlussbestimmungen \*
 
-Im Beschwerdeverfahren vor Verwaltungsgericht sind in der Regel dem
-Unterliegenden Kosten, bestehend aus einer Gebühr und den Barauslagen,
-aufzuerlegen. Bei teilweiser Gutheissung der Beschwerde sind die Kosten
-dem Beschwerdeführer anteilmässig aufzuerlegen.
-2
+###### Art. 22 A. Inkrafttreten
 
-Vom beschwerdebeklagten Gemeinwesen werden keine Kosten erhoben.
+<sup>1</sup> Die Verordnung unterliegt dem fakultativen Referendum.
 
-3
+<sup>2</sup> Der Regierungsrat setzt das Inkrafttreten fest.[^8]
 
-In sozialversicherungsrechtlichen Streitigkeiten ist das Verfahren kostenlos.
-Bei leichtsinniger oder mutwilliger Prozessführung kann das Gericht einer
-Partei eine Spruchgebühr und die Verfahrenskosten auferlegen.24
-4
+###### Art. 23 B. Übergangsrecht
 
-...25
+<sup>1</sup> Die vermögensrechtliche Klage vor Verwaltungsgericht kann in den im Gerichtsorganisationsgesetz bezeichneten Fällen auch dann erhoben werden, wenn der ihr zugrunde liegende Sachverhalt vor Inkrafttreten dieser Verordnung eingetreten ist.
 
-Art. 18
+<sup>2</sup> Die Bestimmungen dieser Verordnung finden Anwendung auf alle Verfahren, die im Zeitpunkt des jeweiligen Inkrafttretens hängig sind. \*
 
-b. in besonderen Fällen
+<sup>3</sup> Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre Wirkung. \*
 
-Kosten, die ein Beteiligter durch Trölerei oder anderes ungehöriges
-Verhalten oder durch Verletzung wesentlicher Verfahrensvorschriften
-veranlasst, gehen zu seinen Lasten.
-Art. 19
+**Informationen zum Erlass**
 
-2. Expertenkosten
+Ursprüngliche Fundstelle: OGS 1973, 8
 
-1
+geändert durch
 
-Die Kosten für Expertisen können den Beteiligten auferlegt werden.
-
-2
-
-Für kostspielige Expertisen kann ein Vorschuss verlangt werden.
-
-3
-
-Wird der Vorschuss nicht geleistet, sind Expertisen nur durchzuführen,
-soweit es das öffentliche Interesse erfordert.
-Art. 20
-
-3. Parteientschädigung
-
-1
-
-Im Verfahren vor Verwaltungsgericht kann dem obsiegenden
-Beschwerdeführer eine angemessene Entschädigung für die Kosten der
-Vertretung, Verbeiständung oder Beratung durch Anwälte und weitere
-Sachverständige zugesprochen werden, namentlich wenn die angefochtene
-Verfügung offensichtlich unbegründet war.
-2
-
-Der obsiegende Beschwerdeführer hat gegenüber der Versicherung
-Anspruch auf Ersatz der Parteikosten. Diese werden vom Gericht ohne
-Rücksicht auf den Streitwert nach dem zu beurteilenden Sachverhalt und
-der Schwierigkeit des Prozesses festgesetzt.26
-
-Verordnung über das Verwaltungsverfahren
-
-Art. 21
-
-134.14
-
-4. Hinweis auf Gebührenverordnung
-
-Die Gebühren werden im Rahmen der kantonsrätlichen Gebührenverordnung festgelegt.
-
-V. Teil: Schlussbestimmungen
-Art. 22
-
-A. Inkrafttreten
-
-1
-
-Die Verordnung unterliegt dem fakultativen Referendum.
-
-2
-
-Der Regierungsrat setzt das Inkrafttreten fest.27
-
-Art. 23
-
-B. Übergangsrecht
-
-1
-
-Die vermögensrechtliche Klage vor Verwaltungsgericht kann in den im
-Gerichtsorganisationsgesetz bezeichneten Fällen auch dann erhoben
-werden, wenn der ihr zugrunde liegende Sachverhalt vor Inkrafttreten dieser
-Verordnung eingetreten ist.
-2
-
-Die Bestimmungen dieser Verordnung finden Anwendung auf alle
-Verfahren, die im Zeitpunkt des jeweiligen Inkrafttretens hängig sind.28
-3
-
-Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre
-Wirkung.29
-
-1
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-
-LB XIII, 268; geändert durch Nachtrag vom 22. November 1996, in Kraft seit
-15. Februar 1997 (LB XXIV, 146), das Gesetz über die Bereinigung der amtlichen
-Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August
-2007 (ABl 2007, 420), und die Ausführungsbestimmungen über die Umsetzung der
-Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassung
-von Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (ABl 2008, 1987)
-GDB 101
-LB XIII, 61 (heute GOG vom 22. September 1996, GDB 134.1)
-Geändert durch Nachtrag vom 22. November 1996
-Geändert durch Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 22. November 1996
-Geändert durch Nachtrag vom 22. November 1996
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 2.a.)
-Fassung gemäss AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 2.b.)
-SR 830.1
-Eingefügt als Art. 8a durch Nachtrag vom 22. November 1996; umnummeriert in
-Art. 8b durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 2.c.)
-Eingefügt durch Nachtrag vom 22. November 1996
-Fassung gemäss Nachtrag vom 22. November 1996
-Fassung gemäss AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 2.d.)
-Aufgehoben durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 2.e.)
-Geändert durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 2.e.)
-SR 173.110
-Eingefügt durch die AB über die Umsetzung der Rechtsweggarantie sowie der
-Bundesrechtspflege (B. Verordnungen: Ziff. 2.e.)
-Fassung gemäss Nachtrag vom 22. November 1996
-Fassung gemäss Nachtrag vom 22. November 1996
-Geändert durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
-Eingefügt durch Nachtrag vom 22. November 1996
-Aufgehoben durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
-Eingefügt durch das Bereinigungsgesetz II (Anhang: Ziff. II., Verordnungen, 3.)
-Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
-Geändert durch Nachtrag vom 22. November 1996
-Eingefügt durch Nachtrag vom 22. November 1996
+- Nachtrag vom 22. November 1996, in Kraft seit15. Februar 1997 (OGS 1997, 41),
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- die Ausführungsbestimmungen über die Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege (Übergangsrechtliche Anpassungvon Erlassen) vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 98),
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011(OGS 2010, 33 Ziff. III. 5. und OGS 2010, 41)
+
+OGS 1973, 8
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.03.1973 | 01.01.1974 | Erlass | Erstfassung | OGS 1973, 8 |
+| 22.11.1996 | 15.02.1997 | Titel 1. | geändert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 1 Abs. 1 | geändert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Titel 2. | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 7a | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 7b | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Titel 3. | geändert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 8a | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 05.02.1997 | Art. 9a | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 11 | totalrevidiert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 13 | totalrevidiert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 14 Abs. 1a | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 14 Abs. 3 | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 15 | totalrevidiert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 16 Abs. 1 | geändert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 16 Abs. 2 | geändert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 17 Abs. 3 | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 17 Abs. 4 | eingefügt | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 23 Abs. 2 | geändert | OGS 1997, 41 |
+| 22.11.1996 | 15.02.1997 | Art. 23 Abs. 3 | eingefügt | OGS 1997, 41 |
+| 15.03.2007 | 01.08.2007 | Art. 14 Abs. 3 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 16 Abs. 2 | geändert | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 17 Abs. 4 | aufgehoben | OGS 2007, 13 |
+| 15.03.2007 | 01.08.2007 | Art. 20 Abs. 2 | eingefügt | OGS 2007, 13 |
+| 25.11.2008 | 01.01.2009 | Art. 8 | totalrevidiert | OGS 2008, 98 |
+| 25.11.2008 | 01.01.2009 | Art. 8a | totalrevidiert | OGS 2008, 98 |
+| 25.11.2008 | 01.01.2009 | Art. 8b | eingefügt | OGS 2008, 98 |
+| 25.11.2008 | 01.01.2009 | Art. 13 | totalrevidiert | OGS 2008, 98 |
+| 25.11.2008 | 01.01.2009 | Art. 14 Abs. 1a | aufgehoben | OGS 2008, 98 |
+| 25.11.2008 | 01.01.2009 | Art. 14 Abs. 3 | geändert | OGS 2008, 98 |
+| 25.11.2008 | 01.01.2009 | Art. 14 Abs. 4 | eingefügt | OGS 2008, 98 |
+| 21.05.2010 | 01.01.2011 | Art. 2 Abs. 4 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 7 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 7a | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 8 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 8a | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 8b | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 12 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 13 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 14 Abs. 1a | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 14 Abs. 3 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 14 Abs. 4 | eingefügt | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Titel 4. | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 15 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Titel 5. | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 16 Abs. 1 | geändert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Titel 6. | geändert | OGS 2010, 33 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.03.1973 | 01.01.1974 | Erstfassung | OGS 1973, 8 |
+| Titel 1. | 22.11.1996 | 15.02.1997 | geändert | OGS 1997, 41 |
+| Art. 1 Abs. 1 | 22.11.1996 | 15.02.1997 | geändert | OGS 1997, 41 |
+| Art. 2 Abs. 4 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 7 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Titel 2. | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+| Art. 7a | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+| Art. 7a | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 7b | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+| Titel 3. | 22.11.1996 | 15.02.1997 | geändert | OGS 1997, 41 |
+| Art. 8 | 25.11.2008 | 01.01.2009 | totalrevidiert | OGS 2008, 98 |
+| Art. 8 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 8a | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+| Art. 8a | 25.11.2008 | 01.01.2009 | totalrevidiert | OGS 2008, 98 |
+| Art. 8a | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 8b | 25.11.2008 | 01.01.2009 | eingefügt | OGS 2008, 98 |
+| Art. 8b | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 9a | 22.11.1996 | 05.02.1997 | eingefügt | OGS 1997, 41 |
+| Art. 11 | 22.11.1996 | 15.02.1997 | totalrevidiert | OGS 1997, 41 |
+| Art. 12 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 13 | 22.11.1996 | 15.02.1997 | totalrevidiert | OGS 1997, 41 |
+| Art. 13 | 25.11.2008 | 01.01.2009 | totalrevidiert | OGS 2008, 98 |
+| Art. 13 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 14 Abs. 1a | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+| Art. 14 Abs. 1a | 25.11.2008 | 01.01.2009 | aufgehoben | OGS 2008, 98 |
+| Art. 14 Abs. 1a | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 14 Abs. 3 | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+| Art. 14 Abs. 3 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 14 Abs. 3 | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 98 |
+| Art. 14 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 14 Abs. 4 | 25.11.2008 | 01.01.2009 | eingefügt | OGS 2008, 98 |
+| Art. 14 Abs. 4 | 21.05.2010 | 01.01.2011 | eingefügt | OGS 2010, 33 |
+| Titel 4. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 15 | 22.11.1996 | 15.02.1997 | totalrevidiert | OGS 1997, 41 |
+| Art. 15 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Titel 5. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 16 Abs. 1 | 22.11.1996 | 15.02.1997 | geändert | OGS 1997, 41 |
+| Art. 16 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 16 Abs. 2 | 22.11.1996 | 15.02.1997 | geändert | OGS 1997, 41 |
+| Art. 16 Abs. 2 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 17 Abs. 3 | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+| Art. 17 Abs. 4 | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+| Art. 17 Abs. 4 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
+| Art. 20 Abs. 2 | 15.03.2007 | 01.08.2007 | eingefügt | OGS 2007, 13 |
+| Titel 6. | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 23 Abs. 2 | 22.11.1996 | 15.02.1997 | geändert | OGS 1997, 41 |
+| Art. 23 Abs. 3 | 22.11.1996 | 15.02.1997 | eingefügt | OGS 1997, 41 |
+
+[^1]: GDB 101.0
+[^2]: OGS 1973, 5 (heute GOG vom 22. September 1996, GDB 134.1)
+[^3]: SR 830.1
+[^4]: GDB 771.4
+[^5]: SR 173.110
+[^6]: SR 272
+[^7]: SR 272
+[^8]: Vom Regierungsrat auf 1. Januar 1974 in Kraft gesetzt
