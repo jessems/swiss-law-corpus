@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.110"
 title: "Wassernutzungsabgabendekret"
 lang: "de"
-version: "2008-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.110/versions/873/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/764.110/versions/1375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1381"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungsabgabendekret
 
 (WnD)
 
-Vom 18.03.2008 (Stand 01.09.2008)
+Vom 18.03.2008 (Stand 01.01.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 Verwaltungsgebühr
 
-<sup>1</sup> Für die Prüfung jedes Gesuchs um Erteilung, Änderung, Erneuerung oder Übertragung eines Nutzungsrechts ist eine einmalige Verwaltungsgebühr von Fr. 200.– bis Fr. 20'000.– zu entrichten. Sie wird entsprechend dem Aufwand festgesetzt.
+<sup>1</sup> Für die Prüfung jedes Gesuchs um Erteilung, Änderung, Erneuerung oder Übertragung eines Nutzungsrechts ist eine einmalige Verwaltungsgebühr von Fr. 200.– bis Fr. 100'000.– zu entrichten. Sie wird entsprechend dem Aufwand festgesetzt. \*
 
 ###### § 3 Auslagen
 
@@ -61,6 +61,8 @@ beschliesst:
 
 <sup>2</sup> Bei zweistufigen Verfahren beträgt die Konzessionsgebühr für jedes Verfahren Fr. 50.– pro Kilowatt der konzessionierten mittleren Bruttoleistung.
 
+<sup>3</sup> Die Minimalgebühr beträgt für alle Kraftwerke Fr. 5'000.–. Dieser Betrag ist bei Einreichung des Gesuchs zu leisten. \*
+
 ###### § 7 Jährlicher Wasserzins
 
 <sup>1</sup> Für die Nutzung der Wasserkraft mit einer Bruttoleistung von mehr als 1'000 Kilowatt ist ein jährlicher Wasserzins zu bezahlen.
@@ -70,7 +72,7 @@ beschliesst:
 - a) zwischen 1'000 und 2'000 Kilowatt linear ansteigend von 0 bis 100 % des bundesrechtlichen Höchstansatzes je Kilowatt mittlere Bruttoleistung,
 - b) von über 2'000 Kilowatt 100 % des bundesrechtlichen Höchstansatzes je Kilowatt mittlere Bruttoleistung.
 
-<sup>3</sup> Eine Anpassung an die Teuerung gemäss § 1 Abs. 3 erfolgt nur im Rahmen des bundesrechtlich Zulässigen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die für die Wasserzinsfestlegung massgebliche Bruttoleistung wird vom zuständigen Departement alle 10 Jahre sowie bei Änderungen an einer Kraftwerksanlage neu berechnet.
 
@@ -266,12 +268,20 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 18.03.2008 | 01.09.2008 | Erlass | Erstfassung | 2008 S. 224 |
+| 02.11.2010 | 01.01.2011 | § 2 Abs. 1 | geändert | 2010/5-23 |
+| 02.11.2010 | 01.01.2011 | § 6 Abs. 3 | eingefügt | 2010/5-23 |
+| 02.11.2010 | 01.01.2011 | § 7 Abs. 3 | aufgehoben | 2010/5-23 |
+| 02.11.2010 | 01.01.2011 | § 12 Abs. 1, lit. c), 2. | geändert | 2010/5-23 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.03.2008 | 01.09.2008 | Erstfassung | 2008 S. 224 |
+| § 2 Abs. 1 | 02.11.2010 | 01.01.2011 | geändert | 2010/5-23 |
+| § 6 Abs. 3 | 02.11.2010 | 01.01.2011 | eingefügt | 2010/5-23 |
+| § 7 Abs. 3 | 02.11.2010 | 01.01.2011 | aufgehoben | 2010/5-23 |
+| § 12 Abs. 1, lit. c), 2. | 02.11.2010 | 01.01.2011 | geändert | 2010/5-23 |
 
 [^1]: SAR 764.100
 [^2]: RRB vom 4. Juni 2008
