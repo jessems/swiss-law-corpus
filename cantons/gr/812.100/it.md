@@ -3,344 +3,212 @@ jurisdiction: "GR"
 number: "812.100"
 title: "Stromversorgungsgesetz des Kantons Graubünden"
 lang: "it"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/51901/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/263399/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9805"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-812.100
+Legge sull'approvvigionamento elettrico del Cantone dei Grigioni (LAEl GR)
 
-Legge sull'approvvigionamento elettrico del
-Cantone dei Grigioni (LAEl GR)
-del 23 aprile 2009
-Il Gran Consiglio del Cantone dei Grigioni 1),
-visto l'art. 30 cpv. 1 della legge federale sull'approvvigionamento elettrico
-del 23 marzo 2007 2), nonché l'art. 31 della Costituzione cantonale 3),
-visto il messaggio del Governo del 13 gennaio 2009 4),
+del 23 aprile 2009 (stato 1 gennaio 2011)
+
+Il Gran Consiglio del Cantone dei Grigioni[^1],
+
+visto l'art. 30 cpv. 1 della legge federale sull'approvvigionamento elettrico del 23 marzo 2007[^2], nonché l'art. 31 della Costituzione cantonale[^3], visto il messaggio del Governo del 13 gennaio 2009[^4],
+
 decide:
 
-I.
+# 1. Disposizioni generali
 
-Disposizioni generali
+###### Art. 1 Obiettivo e campo d'applicazione
 
-Art. 1
-1
-La presente legge mira a garantire un approvvigionamento elettrico Obiettivo e
-campo d'applicasicuro, economico e sostenibile del territorio cantonale.
-zione
-5)
-2
-Essa dispone l'esecuzione del diritto federale
-e disciplina la
-ripartizione dei compiti tra comuni, imprese di approvvigionamento
-elettrico (IAE) e Cantone.
-Art. 2
-Il Cantone esegue i compiti delegatigli dal diritto federale 6), per quanto Competenza
-non vengano dichiarati competenti i comuni o i gestori di rete.
-Art. 3
-1
-Nell'ambito dei loro compiti di urbanizzazione legati alla pianificazione Allacciamento
-territoriale i comuni sono responsabili della costruzione, dell'esercizio e
-della manutenzione delle reti di distribuzione di elettricità.
-2
-Per l'adempimento dei loro compiti nell'ambito dell'approvvigionamento
-elettrico, possono costituire imprese di approvvigionamento elettrico
-(IAE) proprie, regionali o sovraregionali oppure delegare a terzi l'adempimento di questo compito.
-1) PGC 2008/09, 910
-2) RS 734.7
-3) CSC 110.100
-4) Pagina 949
-5) Legge federale sull'approvvigionamento elettrico, RS 734.7
-6) Legge federale sull'approvvigionamento elettrico, RS 734.7
+<sup>1</sup> La presente legge mira a garantire un approvvigionamento elettrico sicuro, economico e sostenibile del territorio cantonale.
 
-1.1.2010
+<sup>2</sup> Essa dispone l'esecuzione del diritto federale[^5] e disciplina la ripartizione dei compiti tra comuni, imprese di approvvigionamento elettrico (IAE) e Cantone.
 
-1
+###### Art. 2 Competenza
 
-812.100
+<sup>1</sup> Il Cantone esegue i compiti delegatigli dal diritto federale[^6], per quanto non vengano dichiarati competenti i comuni o i gestori di rete.
 
-Legge sull'approvvigionamento elettrico
+###### Art. 3 Allacciamento
 
-II.
-Principi
+<sup>1</sup> Nell'ambito dei loro compiti di urbanizzazione legati alla pianificazione territoriale i comuni sono responsabili della costruzione, dell'esercizio e della manutenzione delle reti di distribuzione di elettricità.
 
-Definizione dei
-comprensori
+<sup>2</sup> Per l'adempimento dei loro compiti nell'ambito dell'approvvigionamento elettrico, possono costituire imprese di approvvigionamento elettrico (IAE) proprie, regionali o sovraregionali oppure delegare a terzi l'adempimento di questo compito.
 
-Comprensori ed esercizio della rete
+# 2. Comprensori ed esercizio della rete
 
-Art. 4
-1
-I comprensori vanno definiti a tutti i livelli di rete.
-2
-Un comprensorio può comprendere molti livelli di tensione. Le reti di
-distribuzione locali, regionali e sovraregionali possono sovrapporsi
-geograficamente.
-3
-I comprensori vengono definiti secondo i criteri seguenti:
-a) rapporti di proprietà della rete elettrica;
-b) situazione contrattuale riguardo alla costruzione, all'esercizio e alla
-manutenzione della rete elettrica;
-c) garanzia di un approvvigionamento elettrico sicuro, efficiente ed economico.
-4
-I rapporti di proprietà esistenti rimangono invariati.
-Art. 5
-La definizione dei comprensori deve avvenire su tutto il territorio cantonale.
-2
-I comuni comunicano al Cantone il loro gestore di rete.
-3
-Il Cantone definisce i comprensori dopo aver sentito i comuni, i proprietari della rete e i gestori di rete.
-4
-Per ogni comprensorio è responsabile un gestore di rete.
-1
+###### Art. 4 Principi
 
-Art. 6
-Regolamentazioni I comuni, i proprietari della rete e i gestori di rete disciplinano
-contrattuali
-contrattualmente diritti e doveri, per quanto questi vadano oltre quanto
-previsto dal diritto federale 1).
-2
-Vanno disciplinati contrattualmente in particolare:
-a) la delega di compiti a terzi conformemente all'articolo 3 capoverso 2;
-b) l'utilizzo del suolo e del terreno pubblico;
-c) il rapporto tra proprietario della rete e gestore di rete;
-d) i rapporti di proprietà degli impianti di distribuzione;
-e) eventuali altre prestazioni del gestore di rete.
-1
+<sup>1</sup> I comprensori vanno definiti a tutti i livelli di rete.
 
-Reti di distribuzione regionali e
-sovraregionali
+<sup>2</sup> Un comprensorio può comprendere molti livelli di tensione. Le reti di distribuzione locali, regionali e sovraregionali possono sovrapporsi geograficamente.
 
-Art. 7
-La responsabilità per la costruzione, l'esercizio e la manutenzione di reti
-di distribuzione regionali e sovraregionali che servono alla fornitura di
-IAE spetta ai gestori di tali reti.
-2
-Questi gestori di rete informano il Cantone sull'estensione territoriale e
-sulla sistemazione tecnica dei loro comprensori, nonché sui rapporti di
-1
+<sup>3</sup> I comprensori vengono definiti secondo i criteri seguenti:
 
-1) Legge federale sull'approvvigionamento elettrico, RS 734.7
+- a) rapporti di proprietà della rete elettrica;
+- b) situazione contrattuale riguardo alla costruzione, all'esercizio e alla manutenzione della rete elettrica;
+- c) garanzia di un approvvigionamento elettrico sicuro, efficiente ed economico.
 
-2
+<sup>4</sup> I rapporti di proprietà esistenti rimangono invariati.
 
-1.1.2010
+###### Art. 5 Definizione dei comprensori
 
-Legge sull'approvvigionamento elettrico
+<sup>1</sup> La definizione dei comprensori deve avvenire su tutto il territorio cantonale.
 
-812.100
+<sup>2</sup> I comuni comunicano al Cantone il loro gestore di rete.
 
-proprietà degli impianti. Se vengono allacciate nuove zone, l'informazione
-deve avvenire prima della costruzione degli impianti.
-3
-I comprensori vengono confermati dal Cantone tramite decisione.
-Art. 8
-1
-Per le reti di distribuzione regionali e sovraregionali, il Cantone Definizione da
-parte del Cantone
-definisce il comprensorio e il gestore di rete:
-a) in caso di controversia;
-b) per l'allacciamento di una zona non servita;
-c) se il precedente gestore di rete è ripetutamente venuto meno ai suoi
-obblighi.
-2
-La definizione avviene a norma dell'articolo 4.
-Art. 9
-1
-Modifiche del comprensorio o dell'esercizio della rete richiedono una Modifica delle
-condizioni
-nuova decisione del Cantone.
-2
-Il Cantone può ridefinire un comprensorio di rete dopo aver ascoltato gli
-interessati se non vengono più soddisfatti i criteri secondo l'articolo 4
-capoverso 3 lettera c, nonché nell'ambito di aggregazioni di comuni per
-unificare l'esercizio della rete.
+<sup>3</sup> Il Cantone definisce i comprensori dopo aver sentito i comuni, i proprietari della rete e i gestori di rete.
 
-III.
+<sup>4</sup> Per ogni comprensorio è responsabile un gestore di rete.
 
-Obblighi di garantire l'allacciamento
+###### Art. 6 Regolamentazioni contrattuali
 
-Art. 10
-1
-All'interno di un comprensorio, il gestore di rete designato è tenuto a Principi
-garantire l'allacciamento alla rete secondo le disposizioni del diritto federale 1).
-2
-Il gestore della rete di distribuzione locale assicura l'allacciamento di
-tutti i consumatori finali a tutti i livelli di tensione. Le conseguenze
-finanziarie in caso di cambio di allacciamenti si conformano al diritto
-federale 2).
-Art. 11
-Dopo aver ponderato tutti gli aspetti della situazione, il Cantone può Al di fuori del
-obbligare un gestore di rete ad allacciare consumatori finali e imprese comprensorio
-generatrici di elettricità anche fuori del suo comprensorio. Nella ponderazione degli interessi vanno considerati i criteri secondo l'articolo 4 capoverso 2.
-1
+<sup>1</sup> I comuni, i proprietari della rete e i gestori di rete disciplinano contrattualmente diritti e doveri, per quanto questi vadano oltre quanto previsto dal diritto federale[^7].
 
-1) Legge federale sull'approvvigionamento elettrico, RS 734.7
-2) Legge federale sull'approvvigionamento elettrico, RS 734.7
+<sup>2</sup> Vanno disciplinati contrattualmente in particolare:
 
-1.1.2010
+- a) la delega di compiti a terzi conformemente all'articolo 3 capoverso 2;
+- b) l'utilizzo del suolo e del terreno pubblico;
+- c) il rapporto tra proprietario della rete e gestore di rete;
+- d) i rapporti di proprietà degli impianti di distribuzione;
+- e) eventuali altre prestazioni del gestore di rete.
 
-3
+###### Art. 7 Reti di distribuzione regionali e sovraregionali
 
-812.100
+<sup>1</sup> La responsabilità per la costruzione, l'esercizio e la manutenzione di reti di distribuzione regionali e sovraregionali che servono alla fornitura di IAE spetta ai gestori di tali reti.
 
-Legge sull'approvvigionamento elettrico
-Il gestore di rete precedente viene esonerato dal suo obbligo di garantire
-l'allacciamento nella misura in cui l'obbligo spetta al nuovo gestore di
-rete.
-2
+<sup>2</sup> Questi gestori di rete informano il Cantone sull'estensione territoriale e sulla sistemazione tecnica dei loro comprensori, nonché sui rapporti di proprietà degli impianti. Se vengono allacciate nuove zone, l'informazione deve avvenire prima della costruzione degli impianti.
 
-Al di fuori della
-zona edificabile
+<sup>3</sup> I comprensori vengono confermati dal Cantone tramite decisione.
 
-Controversie
+###### Art. 8 Definizione da parte del Cantone
 
-Art. 12
-1
-I consumatori finali al di fuori della zona edificabile che non devono
-essere allacciati alla rete di distribuzione in virtù del diritto federale 1)
-hanno un diritto di allacciamento se:
-a) non si può pretendere da loro tecnicamente ed economicamente un
-approvvigionamento autonomo;
-b) per il gestore di rete l'allacciamento è tecnicamente possibile,
-economicamente sostenibile e adeguato, e
-c) vi è un interesse pubblico all'allacciamento del relativo consumatore
-finale.
-2
-Le spese per questi allacciamenti sono a carico del consumatore finale.
-Art. 13
-Il Cantone decide le controversie in relazione all'obbligo di garantire
-l'allacciamento, per quanto esse non rientrino nella competenza della
-Commissione dell'energia elettrica (ElCom).
+<sup>1</sup> Per le reti di distribuzione regionali e sovraregionali, il Cantone definisce il comprensorio e il gestore di rete:
 
-IV.
-Società elettriche
-cantonali
+- a) in caso di controversia;
+- b) per l'allacciamento di una zona non servita;
+- c) se il precedente gestore di rete è ripetutamente venuto meno ai suoi obblighi.
 
-Art. 14
-1
-Il Cantone e i comuni sono autorizzati, all'occorrenza con terzi, a fondare
-proprie società elettriche che si occupino della produzione, del trasporto,
-della trasformazione, dello scambio e della fornitura di energia elettrica.
-2
-Queste società elettriche possono a loro volta partecipare ad altre società
-di produzione e di commercio di energia.
+<sup>2</sup> La definizione avviene a norma dell'articolo 4.
 
-V.
-Multa
+###### Art. 9 Modifica delle condizioni
 
-Forme di organizzazione di interesse cantonale
+<sup>1</sup> Modifiche del comprensorio o dell'esercizio della rete richiedono una nuova decisione del Cantone.
 
-Disposizioni penali ed esecuzione
+<sup>2</sup> Il Cantone può ridefinire un comprensorio di rete dopo aver ascoltato gli interessati se non vengono più soddisfatti i criteri secondo l'articolo 4 capoverso 3 lettera c, nonché nell'ambito di aggregazioni di comuni per unificare l'esercizio della rete.
 
-Art. 15
-1
-Chiunque viola intenzionalmente o per negligenza le disposizioni del
-diritto federale 2) che devono essere eseguite dal Cantone, la presente
-legge o atti normativi e decisioni basati su di essa è punito con la multa
-fino a 100'000 franchi.
-2
-Il tentativo e la complicità sono punibili.
-3
-Nei casi di lieve entità si può prescindere da una pena.
-1) Legge federale sull'approvvigionamento elettrico, RS 734.7
-2) Legge federale sull'approvvigionamento elettrico, RS 734.7
+# 3. Obblighi di garantire l'allacciamento
 
-4
+###### Art. 10 Principi
 
-1.1.2010
+<sup>1</sup> All'interno di un comprensorio, il gestore di rete designato è tenuto a garantire l'allacciamento alla rete secondo le disposizioni del diritto federale[^8].
 
-Legge sull'approvvigionamento elettrico
+<sup>2</sup> Il gestore della rete di distribuzione locale assicura l'allacciamento di tutti i consumatori finali a tutti i livelli di tensione. Le conseguenze finanziarie in caso di cambio di allacciamenti si conformano al diritto federale[^9].
 
-812.100
+###### Art. 11 Al di fuori del comprensorio
 
-4
-La procedura si conforma per analogia all'ordinanza sulla procedura
-penale amministrativa 1).
+<sup>1</sup> Dopo aver ponderato tutti gli aspetti della situazione, il Cantone può obbligare un gestore di rete ad allacciare consumatori finali e imprese generatrici di elettricità anche fuori del suo comprensorio. Nella ponderazione degli interessi vanno considerati i criteri secondo l'articolo 4 capoverso 2.
 
-Art. 16
-Al posto di una persona giuridica, di una società in nome collettivo o in Responsabilità
-accomandita, di una ditta individuale, di un ente di diritto pubblico o di
-una collettività senza personalità giuridica sono punibili le persone fisiche
-che hanno agito o avrebbero dovuto agire al loro posto.
-2
-La persona giuridica, la società o la collettività risponde solidalmente per
-le multe e le spese.
-1
+<sup>2</sup> Il gestore di rete precedente viene esonerato dal suo obbligo di garantire l'allacciamento nella misura in cui l'obbligo spetta al nuovo gestore di rete.
 
-Art. 17
-Per imporre gli obblighi risultanti dal diritto federale 2) e dalla presente Sanzioni di diritto
-legge, il Cantone può disporre sanzioni di diritto amministrativo, in amministrativo
-particolare l'esecuzione sostitutiva a spese di chi soggiace all'obbligo e il
-ripristino dello stato di legalità.
+###### Art. 12 Al di fuori della zona edificabile
 
-VI.
+<sup>1</sup> I consumatori finali al di fuori della zona edificabile che non devono essere allacciati alla rete di distribuzione in virtù del diritto federale[^10]hanno un diritto di allacciamento se:
 
-Disposizioni finali
+- a) non si può pretendere da loro tecnicamente ed economicamente un approvvigionamento autonomo;
+- b) per il gestore di rete l'allacciamento è tecnicamente possibile, economicamente sostenibile e adeguato, e
+- c) vi è un interesse pubblico all'allacciamento del relativo consumatore finale.
 
-Art. 18
-1
-I compiti cantonali derivanti dal diritto federale 3) e dalla presente legge Esecuzione
-vengono eseguiti dal Governo. Esso può delegare la competenza decisionale al Dipartimento competente.
-2
-Il Governo può dichiarare vincolanti in particolare direttive di settore e
-norme specialistiche.
-Art. 19
-Con l'entrata in vigore della presente legge, la legge sui diritti d'acqua del Modifica del
-Cantone dei Grigioni del 12 marzo 1995 (LGDA) 4) è modificata come diritto previgente
-segue:
-Art. 5 cpv. 1
-Su richiesta dei comuni, il Cantone presta loro consulenza in materia di
-sfruttamento della forza idrica (...).
-Art. 6 lett. g
-Abrogata
+<sup>2</sup> Le spese per questi allacciamenti sono a carico del consumatore finale.
 
-1) CSC 350.490
-2) Legge federale sull'approvvigionamento elettrico, RS 734.7
-3) Legge federale sull'approvvigionamento elettrico, RS 734.7
-4) CSC 810.100
+###### Art. 13 Controversie
 
-1.1.2010
+<sup>1</sup> Il Cantone decide le controversie in relazione all'obbligo di garantire l'allacciamento, per quanto esse non rientrino nella competenza della Commissione dell'energia elettrica (ElCom).
 
-5
+# 4. Forme di organizzazione di interesse cantonale
 
-812.100
+###### Art. 14 Società elettriche cantonali
 
-Legge sull'approvvigionamento elettrico
+<sup>1</sup> Il Cantone e i comuni sono autorizzati, all'occorrenza con terzi, a fondare proprie società elettriche che si occupino della produzione, del trasporto, della trasformazione, dello scambio e della fornitura di energia elettrica.
 
-Art. da 61 a 71
-Abrogati
+<sup>2</sup> Queste società elettriche possono a loro volta partecipare ad altre società di produzione e di commercio di energia.
 
-Disposizioni
-transitorie
+# 5. Disposizioni penali ed esecuzione
 
-Referendum,
-entrata in vigore
+###### Art. 15 Multa
 
-Art. 20
-1
-La validità dei rapporti contrattuali esistenti si conforma al diritto federale 1). Diritti e doveri derivanti da rapporti relativi ai diritti d'acqua esistenti rimangono invariati.
-2
-I comuni, i proprietari della rete e i gestori di rete adottano le
-regolamentazioni contrattuali secondo l'articolo 6 entro un anno dall'entrata in vigore della presente legge.
-3
-I contratti esistenti che al momento dell'entrata in vigore della presente
-legge hanno una validità residua di oltre un anno vanno completati con
-rispettivi aggiornamenti.
-Art. 21
-1
-La presente legge è soggetta a referendum facoltativo 2).
-2
-Il Governo stabilisce la data dell'entrata in vigore 3).
+<sup>1</sup> Chiunque viola intenzionalmente o per negligenza le disposizioni del diritto federale[^11] che devono essere eseguite dal Cantone, la presente legge o atti normativi e decisioni basati su di essa è punito con la multa fino a 100 000 franchi.
 
-1) Articolo 14 capoverso 5 della legge federale sull'approvvigionamento elettrico
+<sup>2</sup> Il tentativo e la complicità sono punibili.
 
-(RS 734,7) e articolo 30 dell'ordinanza federale sull'approvvigionamento
-elettrico (734.71)
-2) Il termine di referendum è scaduto inutilizzato il 29 luglio 2009
-3) Posta in vigore il 1° settembre 2009 con DG dell'11 agosto 2009
+<sup>3</sup> Nei casi di lieve entità si può prescindere da una pena.
 
-6
+<sup>4</sup> La procedura si conforma alle disposizioni concernenti la procedura penale dinanzi ad autorità amministrative. \*
 
-1.1.2010
+###### Art. 16 Responsabilità
+
+<sup>1</sup> Al posto di una persona giuridica, di una società in nome collettivo o in accomandita, di una ditta individuale, di un ente di diritto pubblico o di una collettività senza personalità giuridica sono punibili le persone fisiche che hanno agito o avrebbero dovuto agire al loro posto.
+
+<sup>2</sup> La persona giuridica, la società o la collettività risponde solidalmente per le multe e le spese.
+
+###### Art. 17 Sanzioni di diritto amministrativo
+
+<sup>1</sup> Per imporre gli obblighi risultanti dal diritto federale[^12] e dalla presente legge, il Cantone può disporre sanzioni di diritto amministrativo, in particolare l'esecuzione sostitutiva a spese di chi soggiace all'obbligo e il ripristino dello stato di legalità.
+
+# 6. Disposizioni finali
+
+###### Art. 18 Esecuzione
+
+<sup>1</sup> I compiti cantonali derivanti dal diritto federale[^13] e dalla presente legge vengono eseguiti dal Governo. Esso può delegare la competenza decisionale al Dipartimento competente.
+
+<sup>2</sup> Il Governo può dichiarare vincolanti in particolare direttive di settore e norme specialistiche.
+
+###### Art. 19 Modifica del diritto previgente[^14]
+
+###### Art. 20 Disposizioni transitorie
+
+<sup>1</sup> La validità dei rapporti contrattuali esistenti si conforma al diritto federale[^15]. Diritti e doveri derivanti da rapporti relativi ai diritti d'acqua esistenti rimangono invariati.
+
+<sup>2</sup> I comuni, i proprietari della rete e i gestori di rete adottano le regolamentazioni contrattuali secondo l'articolo 6 entro un anno dall'entrata in vigore della presente legge.
+
+<sup>3</sup> I contratti esistenti che al momento dell'entrata in vigore della presente legge hanno una validità residua di oltre un anno vanno completati con rispettivi aggiornamenti.
+
+###### Art. 21 Referendum, entrata in vigore
+
+<sup>1</sup> La presente legge è soggetta a referendum facoltativo[^16].
+
+<sup>2</sup> Il Governo stabilisce la data dell'entrata in vigore[^17].
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 23.04.2009 | 01.09.2009 | atto normativo | prima versione | - |
+| 16.06.2010 | 01.01.2011 | Art. 15 cpv. 4 | modifica | 2010, 2412 |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 23.04.2009 | 01.09.2009 | prima versione | - |
+| Art. 15 cpv. 4 | 16.06.2010 | 01.01.2011 | modifica | 2010, 2412 |
+
+[^1]: PGC 2008/09, 910
+[^2]: RS 734.7
+[^3]: CSC 110.100
+[^4]: Pagina 949
+[^5]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^6]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^7]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^8]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^9]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^10]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^11]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^12]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^13]: Legge federale sull'approvvigionamento elettrico, RS 734.7
+[^14]: Le modifiche del diritto previgente non vengono indicate.
+[^15]: Articolo 14 capoverso 5 della legge federale sull'approvvigionamento elettrico (RS 734.7) e articolo 30 dell'ordinanza federale sull'approvvigionamento elettrico (RS 734.71)
+[^16]: Il termine di referendum è scaduto inutilizzato il 29 luglio 2009
+[^17]: Posta in vigore il 1° settembre 2009 con DG dell'11 agosto 2009
