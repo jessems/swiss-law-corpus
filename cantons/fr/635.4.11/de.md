@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.4.11"
 title: "Ausführungsbeschluss zum Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/22257/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/22258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5079"
 format: "pdf"
 ---
@@ -65,39 +65,31 @@ Bestimmung des zu entrichtenden Steuerbetrages nur der Hubraum des
 Verbrennungsmotors berücksichtigt.
 3 Für die Fahrzeuge nach den Absätzen 1 und 2 sowie für die mit Gas
 betriebenen Fahrzeuge wird eine Sonderreduktion im Umfang von 30 %
-auf dem Tarif gewährt.
+auf dem Tarif gewährt. Jedoch gilt die Sonderreduktion für die Hybridund die mit Gas betriebenen Personenwagen nur, wenn diese vor dem 1.
+Januar 2011 erstmals in Verkehr gesetzt wurden.
 4 Motorfahrräder mit elektrischer Tretunterstützung sind von der Steuer
 befreit.
+Art. 1c
+Der Staatsrat setzt die Tariferhöhung für Personenwagen der
+Effizienzkategorien D, E, F, G und für die kategorielosen Fahrzeuge für
+2011 auf 2,2 % fest.
 Art. 2
 Die Organe der Kantons- und Gemeindepolizei sind gehalten, dem Amt für
 Strassenverkehr und Schifffahrt alle nicht im Kanton immatrikulierten
 Fahrzeuge anzuzeigen, die seit einem Monat auf Kantonsgebiet stationiert
 sind. Die Meldung enthält Namen, Vornamen, Adresse des Halters, das
 Datum des Aufenthaltsbeginns, die Fahrzeugmarke, die Nummern der
+
+2
+
+635.4.11
 Kontrollschilder mit dem Namen des Staates oder des Kantons, der sie
 ausgestellt hat.
 Art. 3
 Der Beschluss vom 22. Dezember 1967 betreffend Ausführung des
 Gesetzes vom 14. Dezember 1967 über die Besteuerung der
-
-2
-
-635.4.11
-Motorfahrzeuge,
+Motorfahrzeuge, Anhänger und Fahrräder (SGF 635.4.11) wird
 aufgehoben.
-
-Anhänger
-
-und
-
-Fahrräder
-
-(SGF
-
-635.4.11)
-
-wird
-
 Art. 4
 1 Dieser Beschluss tritt am 1. Mai 1997 in Kraft.
 2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
