@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "215.1"
 title: "Anwaltsgesetz"
 lang: "de"
-version: "2009-03-01"
-source: "https://zh.odat.ch/cc/215.1-064.html"
+version: "2011-01-01"
+source: "https://zh.odat.ch/cc/215.1-071.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21965"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -73,7 +73,9 @@ Das Obergericht erteilt das Anwaltspatent Bewerberinnen und Bewerbern, welche
 
 <sup>1</sup> Die Aufsichtskommission entzieht der Inhaberin oder dem Inhaber das Anwaltspatent, wenn sie oder er nicht mehr handlungsfähig oder zutrauenswürdig ist und der Schutz des rechtsuchenden Publikums und der Rechtspflege nicht anders gewährleistet werden kann.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen über das Disziplinarverfahren.
+<sup>2</sup> Der Eintrag ins kantonale Anwaltsregister ist nicht Voraussetzung für einen Patententzug.[^7]
+
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen über das Disziplinarverfahren.
 
 ###### § 7 b. Verzicht
 
@@ -99,24 +101,21 @@ Der Erwerb und der Verlust des Anwaltspatentes werden im Amtsblatt veröffentlic
 
 Den Anwaltsberuf übt aus, wer über ein Anwaltspatent verfügt und Personen in Verfahren vor Gericht, anderen Behörden oder gegenüber Dritten vertritt oder in Rechtsfragen berät und dabei unter der Berufsbezeichnung Rechtsanwältin oder Rechtsanwalt oder einer gleichwertigen Bezeichnung auftritt.
 
-###### § 11 Anwaltsmonopol
+###### § 11[^8] Anwaltsmonopol
 
-<sup>1</sup> Das Anwaltsmonopol umfasst die berufsmässige Vertretung von Parteien im Zivil- und Strafprozess vor den zürcherischen Gerichten sowie vor Untersuchungs- und Anklagebehörden und deren Oberinstanzen.
+<sup>1</sup> Den Anwältinnen und Anwälten, die im kantonalen Anwaltsregister eingetragen sind oder Freizügigkeit nach dem BGFA[^5] geniessen, sind folgende Tätigkeiten vorbehalten:
 
-<sup>2</sup> Zur Tätigkeit im Bereich des Anwaltsmonopols sind die Anwältinnen und Anwälte berechtigt, die im kantonalen Anwaltsregister eingetragen sind oder Freizügigkeit nach dem BGFA[^5] geniessen.[^6]
+- a. die Verteidigung und die berufsmässige Vertretung der Privatklägerschaft oder anderer Verfahrensbeteiligter im Strafprozess vor den Strafbehörden,
+- b. die berufsmässige Vertretung im Zivilprozess vor den Schlichtungsbehörden und den Gerichten.
 
-###### § 12 Einschränkungen des Anwaltsmonopols
+<sup>2</sup> Zur Tätigkeit im Bereich des Anwaltsmonopols sind auch berechtigt:
 
-<sup>1</sup> In ihrer beruflichen Eigenschaft sind auch ohne Berechtigung zur Tätigkeit im Bereich des Anwaltsmonopols zur Vertretung zugelassen:
+- a. Vertreterinnen und Vertreter im Sinne von Art. 68 Abs. 2 lit. d ZPO[^9] vor den Miet- und Arbeitsgerichten bis zu einem Streitwert von Fr. 30 000,
+- b. Vertreterinnen und Vertreter nach Art. 27 SchKG[^10] in Angelegenheiten des summarischen Verfahrens nach Art. 251 ZPO[^9].
 
-- a. die Angestellten einer Arbeitgeber- oder Arbeitnehmerorganisation, der eine Partei angehört, im einfachen und raschen Verfahren gemäss Art. 343 OR[^7],
-- b. die Angestellten von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes[^8] in Streitigkeiten nach diesem Gesetz,
-- c. die Angestellten einer Vermieter- oder Mieterorganisation, der eine Partei angehört, in Streitigkeiten aus Miet- und Pachtverhältnissen über Wohn- und Geschäftsräume, deren Streitwert 20 000 Franken nicht übersteigt.
+<sup>3</sup> Vom Anwaltsmonopol ausgenommen ist die nicht berufsmässige Verteidigung im Übertretungsstrafverfahren.
 
-<sup>2</sup> Vom Anwaltsmonopol ausgenommen sind:
-
-- a. das summarische Verfahren,
-- b. die Verfahren betreffend Anfechtung der Kündigung und Erstreckung von Miet- und Pachtverhältnissen.
+###### § 12[^11]
 
 ###### § 13 Aufsicht
 
@@ -155,7 +154,7 @@ Anwältinnen und Anwälte, die dem BGFA[^5] nicht unterstehen, verwenden
 
 <sup>1</sup> Die Aufsichtskommission über die Anwältinnen und Anwälte besteht aus je sieben Mitgliedern und Ersatzmitgliedern.
 
-<sup>2</sup> Eine juristische Sekretärin oder ein juristischer Sekretär des Obergerichts führt die juristische Kanzlei.
+<sup>2</sup> Eine Gerichtsschreiberin oder ein Gerichtsschreiber des Obergerichts führt die juristische Kanzlei.[^8]
 
 ###### § 19 Wahl
 
@@ -204,7 +203,7 @@ An den Entscheiden der Aufsichtskommission wirken, unter Vorbehalt abweichender 
 
 <sup>1</sup> Entscheide werden nach mündlicher Beratung gefällt.
 
-<sup>2</sup> Die juristische Sekretärin oder der juristische Sekretär hat beratende Stimme.
+<sup>2</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber hat beratende Stimme.[^8]
 
 <sup>3</sup> Bei Einstimmigkeit können die Entscheide auf dem Zirkularweg gefasst werden.
 
@@ -216,7 +215,7 @@ An den Entscheiden der Aufsichtskommission wirken, unter Vorbehalt abweichender 
 
 ###### § 26 Ergänzende Vorschriften
 
-Ergänzend gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^9] über das Verwaltungsverfahren.
+Ergänzend gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^12] über das Verwaltungsverfahren.
 
 ## 4. Führung des Anwaltsregisters und der Liste gemäss Art. 28 BGFA[^5]
 
@@ -246,7 +245,7 @@ Ergänzend gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^9] über
 
 <sup>1</sup> Das Verfahren wird eingeleitet
 
-- a. auf Grund einer schriftlichen Verzeigung oder einer Meldung gemäss Art. 15 BGFA[^5] oder § 39,
+- a. aufgrund einer schriftlichen Verzeigung oder einer Meldung gemäss Art. 15 BGFA[^5] oder § 39,
 - b. von Amtes wegen, wenn die Aufsichtskommission Tatsachen wahrnimmt, die den Verdacht auf einen Disziplinartatbestand begründen.
 
 <sup>2</sup> Der verzeigenden Person wird der Eingang der Verzeigung bestätigt. Weitere Verfahrensrechte kommen ihr nicht zu.
@@ -290,21 +289,21 @@ Eine Anwältin oder ein Anwalt kann die Aufsichtskommission schriftlich um Entbi
 
 # V. Kosten, Parteientschädigung und Rechtsschutz
 
-###### § 36 Kosten
+###### § 36[^8] Kosten
 
-Zur Deckung der Kosten der Verfahren nach diesem Gesetz erbringen die Beteiligten die in § 201 des Gerichtsverfassungsgesetzes[^10] vorgesehenen Leistungen.
+Zur Deckung der Kosten der Verfahren nach diesem Gesetz bezahlen die Beteiligten Gebühren und die Auslagen.
 
 ###### § 37 Kostenauflage und Parteientschädigung
 
-<sup>1</sup> Die Kostenauflage und Parteientschädigung richtet sich nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^9] über das Verwaltungsverfahren.
+<sup>1</sup> Die Kostenauflage und Parteientschädigung richtet sich nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^12] über das Verwaltungsverfahren.
 
-<sup>2</sup> Die Kosten des Disziplinarverfahrens und des Verfahrens betreffend Entzug des Anwaltspatents werden nach den Bestimmungen der Strafprozessordnung auferlegt. Im Falle eines Verzichts auf das Anwaltspatent und bei dessen Wiedererteilung trägt die Kosten jedoch stets die betroffene Anwältin oder der betroffene Anwalt.
+<sup>2</sup> Die Kosten des Disziplinarverfahrens und des Verfahrens betreffend Entzug des Anwaltspatents werden nach den Bestimmungen der Strafprozessordnung[^13] auferlegt. Im Falle eines Verzichts auf das Anwaltspatent und bei dessen Wiedererteilung trägt die Kosten jedoch stets die betroffene Anwältin oder der betroffene Anwalt.
 
 <sup>3</sup> In den Verfahren, die auf eine Meldung gemäss Art. 15 BGFA[^5] oder § 39 hin eröffnet worden sind, werden den Meldepflichtigen keine Kosten auferlegt.
 
 ###### § 38 Beschwerde
 
-Gegen die in Anwendung des BGFA[^5] oder dieses Gesetzes ergangenen Anordnungen kann beim Verwaltungsgericht Beschwerde nach Massgabe der §§ 41 ff. des Verwaltungsrechtspflegegesetzes[^9]
+Gegen die in Anwendung des BGFA[^5] oder dieses Gesetzes ergangenen Anordnungen kann beim Verwaltungsgericht Beschwerde nach Massgabe der §§ 41 ff. des Verwaltungsrechtspflegegesetzes[^12]
 
 erhoben werden.
 
@@ -315,15 +314,15 @@ erhoben werden.
 <sup>1</sup> Gerichts- und Verwaltungsbehörden des Kantons und der Gemeinden melden der Aufsichtskommission Wahrnehmungen,
 
 - a. die den Verdacht begründen, dass eine Anwältin oder ein Anwalt gegen die Berufsregeln oder andere Bestimmungen dieses Gesetzes oder des BGFA[^5] verstossen hat,
-- b. auf Grund deren die Löschung im Anwaltsregister, in der Liste gemäss Art. 28 BGFA[^5] oder im Anwaltsverzeichnis oder der Entzug des Anwaltspatents in Frage kommt.
+- b. aufgrund deren die Löschung im Anwaltsregister, in der Liste gemäss Art. 28 BGFA[^5] oder im Anwaltsverzeichnis oder der Entzug des Anwaltspatents in Frage kommt.
 
-<sup>2</sup> Hat die Untersuchungsbehörde auf Grund eines Strafverfahrens Meldung erstattet, teilt sie der Aufsichtskommission den Endentscheid des Strafverfahrens mit.
+<sup>2</sup> Hat die Untersuchungsbehörde aufgrund eines Strafverfahrens Meldung erstattet, teilt sie der Aufsichtskommission den Endentscheid des Strafverfahrens mit.
 
 ###### § 40 Verletzung des Anwaltsmonopols
 
 <sup>1</sup> Wer im Bereich des Anwaltsmonopols tätig ist, ohne dazu berechtigt zu sein, wird durch das Statthalteramt mit Busse bis 20 000 Franken bestraft.
 
-<sup>2</sup> . . .[^11]
+<sup>2</sup> . . .[^14]
 
 ###### § 41[^6] Erfolgsbeteiligung
 
@@ -333,7 +332,7 @@ Wer vor Beendigung eines Rechtsstreites gewerbsmässig und gegen die Einräumung
 
 <sup>1</sup> Wer ohne im Besitz eines Anwaltspatents zu sein die Berufsbezeichnung Rechtsanwältin oder Rechtsanwalt oder eine gleichwertige Bezeichnung verwendet, wird durch das Statthalteramt mit Busse bis 5000 Franken bestraft.
 
-<sup>2</sup> . . .[^11]
+<sup>2</sup> . . .[^14]
 
 # VII. Schluss- und Übergangsbestimmungen
 
@@ -341,16 +340,16 @@ Wer vor Beendigung eines Rechtsstreites gewerbsmässig und gegen die Einräumung
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^12]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^15]
 - b. Die
 
 # Zivilprozessordnung
 
-vom 13. Juni 1976: . . .[^12]
+vom 13. Juni 1976: . . .[^15]
 
 ###### § 44 Anwaltspatente nach bisherigem Recht
 
-Die bei Inkrafttreten dieses Gesetzes bestehenden zürcherischen Anwaltspatente sind im Kanton jenen gleichgestellt, die auf Grund dieses Gesetzes erteilt werden.
+Die bei Inkrafttreten dieses Gesetzes bestehenden zürcherischen Anwaltspatente sind im Kanton jenen gleichgestellt, die aufgrund dieses Gesetzes erteilt werden.
 
 ###### § 45 Zulassung zur Tätigkeit im Bereich des Anwaltsmonopols nach bisherigem Recht
 
@@ -385,7 +384,7 @@ Anwältinnen und Anwälte, die mit Geschäftsadresse im Kanton den Anwaltsberuf 
 
 <sup>2</sup> Die Verordnung gemäss lit. c bedarf der Genehmigung durch den Kantonsrat. Die Gebühren für die Parteivertretung sollen nach Massgabe der zur Erledigung des Rechtsstreites notwendigen Bemühungen sowie unter Berücksichtigung des Streitwertes oder Interessenwertes bemessen werden.
 
-<sup>3</sup> Grundlage für die Bemessung der Staatsgebühren gemäss Abs. 1 lit. g bilden die Schwierigkeit des Falles, der Zeitaufwand der Behörde und das tatsächliche Interesse der gesuchstellenden Person. Die Gebühren und Kosten können in einer einheitlichen Gebühr zusammengefasst werden.[^13]
+<sup>3</sup> Grundlage für die Bemessung der Staatsgebühren gemäss Abs. 1 lit. g bilden die Schwierigkeit des Falles, der Zeitaufwand der Behörde und das tatsächliche Interesse der gesuchstellenden Person. Die Gebühren und Kosten können in einer einheitlichen Gebühr zusammengefasst werden.[^16]
 
 ###### § 49 Aufhebung bisherigen Rechts
 
@@ -407,11 +406,13 @@ Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Rechtsanwaltsberuf v
 [^4]: ABl 2003, 754.
 [^5]: SR 935.61.
 [^6]: Fassung gemäss G vom 27. Oktober 2008 (OS 64, 105; ABl 2008, 1). In Kraft seit 1. März 2009.
-[^7]: SR 220.
-[^8]: SR 151.1.
-[^9]: LS 175.2.
-[^10]: LS 211.1.
-[^11]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
-[^12]: Text siehe OS 59, 72.
-[^13]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 105; ABl 2008, 1). In Kraft seit 1. März 2009.
-[^14]: Vgl. BGE vom 10. Dezember 2004 (2P.4/2004).
+[^7]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 573; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^8]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 573; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^9]: SR 272.
+[^10]: SR 281.1.
+[^11]: Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 573; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^12]: LS 175.2.
+[^13]: SR 312.0.
+[^14]: Aufgehoben durch G über die Anpassung an den geänderten allgemeinen Teil des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006 (OS 61, 391; ABl 2005, 1483). In Kraft seit 1. Januar 2007.
+[^15]: Text siehe OS 59, 72.
+[^16]: Eingefügt durch G vom 27. Oktober 2008 (OS 64, 105; ABl 2008, 1). In Kraft seit 1. März 2009.
