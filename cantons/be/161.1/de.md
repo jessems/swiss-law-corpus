@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/123991/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/123997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -1791,6 +1791,25 @@ Artikel 99, Ziffer 2, Anhang II, zu Art. 39a (Gesetz vom 20. Juni 1995 über die
 Regierungsrates und der Verwaltung [Organisationsgesetz; OrG; BSG 152.01])
 Artikel 99, Ziffer 4 (Gesetz vom 28. März 2006 über die Regierungsstatthalterinnen und
 Regierungsstatthalter [RStG; BSG 152.321])
+RRB Nr. 591 vom 21. 4. 2010 (BAG 10–44):
+Inkraftsetzung der Justizreform
+1. Gesetz vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG)
+1.1 Das Gesetz vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG) tritt – unter Vorbehalt der nachfolgenden Festlegungen – am 1.
+Januar 2011 in Kraft.
+1.2 Artikel 99 Ziffer 5 GSOG (Personalgesetz vom 16. September 2004 [PG; BSG 153.01]) tritt,
+soweit Artikel 19 Absatz 1 PG betreffend, am 1. Juni 2010 in Kraft.
+1.3 Die Artikel 12, 15, 17, 19, 21, 22, 25, 29, 39 Absatz 1 und Absatz 2 Buchstaben e und l, 52
+Absatz 1, 60, 62 Absatz 1, 64, 66 Absatz 1, 82 Absatz 1, 83 Absatz 1, 86, 94, 99 Ziffer 1 (Gesetz
+vom 5. Mai 1980 über die politischen Rechte [GPR; BSG 141.1]), 99 Ziffer 2 (Gesetz vom 20.
+Juni 1995 über die Organisation des Regierungsrates und der Verwaltung [Organisationsgesetz;
+OrG, BSG 152.01] Anhang II zu Artikel 39a) sowie 99 Ziffer 4 (Gesetz vom 28. März 2006 über
+die Regierungsstatthalterinnen und Regierungsstatthalter [RStG; BSG 152.321]) GSOG sind
+gestützt auf den Regierungsratsbeschluss Nr. 1885 vom 28. Oktober 2009 am 1. Januar 2010
+vorzeitig in Kraft getreten.
+1.4 Über das Inkrafttreten von Artikel 99 Ziffer 3 GSOG (Datenschutzgesetz vom 19. Februar 1986
+[KDSG; BSG 152.04]) beschliesst der Regierungsrat zu einem späteren Zeitpunkt.
 Anhang
 11.6.2009 G
-BAG 09–147, in Kraft am 1. 1. 2010
+BAG 09–147, in Kraft am 1. 1. 2010 bzw. 1. 1. 2011
