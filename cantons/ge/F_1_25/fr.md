@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/170803/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/170804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ Art. 1B (14)
 Art. 2 Consultation des dossiers
 1 Les dossiers de police ne peuvent être remis en communication qu’aux fonctionnaires de police, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire,
 au conseiller d’Etat chargé du département de la sécurité, de la police et de l’environnement(16), au secrétaire général et aux secrétaires adjoints de ce département. (14)
-2 Ils peuvent aussi être communiqués au procureur général, aux procureurs, aux substituts, aux juges d’instruction, aux juges juristes présidant le Tribunal de la jeunesse, au juge des
-enfants, ainsi que, dans le cas visé à l’article 3C, au président de la Chambre d’accusation.(14)
+2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président de la chambre pénale de recours de la Cour de justice dans le cas
+prévu à l’article 3C.(18)
 3 Le département de la sécurité, de la police et de l’environnement (16), sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du
 Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 Art. 3 Formalités
@@ -66,18 +66,16 @@ chef de la police.
 4 S’il fait droit à une requête autre qu’une demande d’accès, le chef de la police communique sa décision, une fois devenue définitive, aux autorités et organes auxquels les données
 considérées avaient le cas échéant été communiquées par ses services en application de l’article 2, alinéa 2, ainsi que des articles 4 et 6, à moins que le requérant n’y ait manifestement
 aucun intérêt légitime.
-Art. 3C (14) Recours
-1 Les décisions prises par le chef de la police en application des articles 3A et 3B peuvent être déférées dans les 30 jours dès leur notification au président de la Chambre d’accusation.
-2 Le président de la Chambre d’accusation saisi d’un recours peut ordonner d’office ou sur requête l’appel en cause de tiers dont les intérêts légitimes sont susceptibles d’être affectés
-par la communication des renseignements contenus dans les dossiers et fichiers de la police.
-3 Il doit inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.
-4 Dans la mesure où la décision attaquée est fondée sur l’article 3A, alinéa 2, seuls le président de la Chambre d’accusation et le préposé cantonal à la protection des données et à la
-transparence sont autorisés à consulter le dossier de police ou le fichier de renseignements de l’intéressé. Il leur appartient de prendre les mesures nécessaires au maintien de la
+Art. 3C (18) Recours
+1 Les décisions prises par le chef de la police en application des articles 3A et 3B peuvent être déférées dans les 30 jours dès leur notification à la chambre administrative de la Cour de
+justice.
+2 La chambre administrative de la Cour de justice saisie d’un recours peut ordonner d’office ou sur requête l’appel en cause de tiers dont les intérêts légitimes sont susceptibles d’être
+affectés par la communication des renseignements contenus dans les dossiers et fichiers de la police.
+3 Elle doit inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure en cours.
+4 Dans la mesure où la décision attaquée est fondée sur l’article 3A, alinéa 2, seuls la chambre administrative de la Cour de justice et le préposé cantonal à la protection des données
+et à la transparence sont autorisés à consulter le dossier de police ou le fichier de renseignements de l’intéressé. Il leur appartient de prendre les mesures nécessaires au maintien de la
 confidentialité des données auxquelles ils ont ainsi accès.
 5 La procédure se déroule à huis clos. Elle est gratuite, sauf en cas d’emploi abusif de procédure ou de procédé téméraire.
-6 Les décisions du président de la Chambre d’accusation sont sujettes à recours conformément aux articles 56A et suivants de la loi sur l’organisation judiciaire, du 22 novembre 1941,
-et à la loi sur la procédure administrative, du 12 septembre 1985. Il appartient au Tribunal administratif de prendre les mesures nécessaires au maintien de la confidentialité des
-données auxquelles il a ainsi accès.
 
 Chapitre II Communication des renseignements
 Art. 4 Communication des renseignements
@@ -95,8 +93,8 @@ i) les communes genevoises pour les naturalisations;
 j) le service de protection des mineurs et l’autorité tutélaire en vue de l’application du code civil et de la loi sur les violences domestiques, du 16 septembre 2005; (17)
 k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005. (17)
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2)
-
 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
+
 Art. 5 Demande de renseignements
 1 Seul un fonctionnaire désigné nommément ou son remplaçant peut obtenir des renseignements comme il est dit à l’article 4. Ce fonctionnaire et son remplaçant doivent avoir été
 agréés préalablement par le chef de la police.
@@ -116,8 +114,8 @@ Art. 7 Consultation
 1 Toute personne peut demander, après avoir justifié de son identité, à consulter sa fiche de contravention dans les locaux du service des contraventions.
 Communication
 
-2 Le service des contraventions est autorisé à communiquer photocopie de la fiche de contravention aux autorités désignées aux articles 2, 4 et 6, aux juridictions pénales, au Tribunal
-administratif et au service des autorisations de commerce.
+2 Le service des contraventions est autorisé à communiquer photocopie de la fiche de contravention aux autorités désignées aux articles 2, 4 et 6, aux juridictions pénales, à la chambre
+administrative de la Cour de justice(19) et au service du commerce.
 3 Dans ce dernier cas, la demande doit être signée par le chef du service ou son remplaçant.
 
 Chapitre IV Certificats de bonne vie et mœurs
@@ -214,10 +212,14 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 18.06.2010
+26.09.2010
+01.01.2011
 
 11.11.2008
 18.05.2010
 31.08.2010
+01.01.2011
+01.01.2011
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -240,3 +242,5 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 15. n.t. : rectification selon 7C/1, B 2 05 (4/1d)
 16. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2)
 17. n. : 4/1k; n.t. : 4/1j
+18. n.t. : 2/2, 3C; a. : 3A/4
+19. n.t. : rectification selon 7C/1, B 2 05 (7/2)
