@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "833.21"
 title: "Gesetz über die Einigungsämter"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/103960/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/103965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19988"
 format: "pdf"
 ---
@@ -123,11 +123,11 @@ Einberufung
 
 Berufszweig vertraut sind, welchem die Parteien angehören. Bei der Bestimmung der Mitglieder ist zudem
 die Parität der Arbeitgeber und Arbeitnehmer zu beachten.
-3 Für den Ausstand und die Ablehnung der Mitglieder des Einigungsamtes sind die entsprechenden
+3 Für den Ausstand und die Ablehnung der Mitglieder des Einigungsamtes sind die Artikel 47 bis 51 der
 
-Artikel [Fassung vom 28. 3. 2006] der Zivilprozessordnung [BSG 271.1] für den Kanton Bern sinngemäss
-anwendbar. Das Einigungsamt wird nötigenfalls von der Volkswirtschaftsdirektion durch Mitglieder
-benachbarter Einigungsämter ergänzt.
+Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO) [SR 272] sinngemäss anwendbar.
+[Fassung vom 11. 6. 2009] Das Einigungsamt wird nötigenfalls von der Volkswirtschaftsdirektion durch
+Mitglieder benachbarter Einigungsämter ergänzt.
 Art. 14
 Säumnis der Mitglieder
 1 Mitglieder und Ersatzmitglieder, welche ohne genügende rechtzeitige Entschuldigung den Sitzungen
@@ -151,10 +151,11 @@ Grundsätze des Verfahrens
 1 Die Verhandlungen vor dem Einigungsamt sind öffentlich. Aus wichtigen Gründen kann der Präsident
 
 die Öffentlichkeit ausschliessen.
-2 Für das Verfahren ist die Zivilprozessordnung [BSG 271.1] für den Kanton Bern sinngemäss anwendbar.
+2 Für das Verfahren ist die Schweizerische Zivilprozessordnung [SR 272] sinngemäss anwendbar.
 
-Zur Vertretung der Parteien sind auch ständige Mitarbeiter der betreffenden Arbeitgeber- und
-Arbeitnehmerverbände sowie Mitarbeiter in leitender Stellung der beteiligten Arbeitgeber zugelassen.
+[Fassung vom 11. 6. 2009] Zur Vertretung der Parteien sind auch ständige Mitarbeiter der betreffenden
+Arbeitgeber- und Arbeitnehmerverbände sowie Mitarbeiter in leitender Stellung der beteiligten Arbeitgeber
+zugelassen.
 3 Zur Wahrung berechtigter Interessen der einen oder anderen Partei kann das Einigungsamt das
 
 Akteneinsichtsrecht beschränken.
@@ -258,3 +259,6 @@ Arbeitsmarktgesetz, BAG 03–117 (Art. 38), in Kraft am 1. 1. 2004
 28.3.2006 G
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
 2010
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97),[BAG 10–5], in Kraft am 1. 1. 2011
