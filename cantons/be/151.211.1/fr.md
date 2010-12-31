@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211.1"
 title: "Geschäftsordnung für den Grossen Rat"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/128678/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/128681/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22922"
 format: "pdf"
 ---
@@ -335,7 +335,8 @@ Accès à la salle
 
 a
 
-les membres du Grand Conseil et du Conseil-exécutif;
+les membres du Grand Conseil, du Conseil-exécutif et de la Direction de la magistrature; [Teneur
+du 19. 1. 2009]
 
 b
 
@@ -344,7 +345,8 @@ lorsque leur fonction l'exige;
 
 c
 
-les personnes qui accompagnent un conseiller ou une conseillère d'Etat;
+les personnes qui accompagnent les membres du Conseil-exécutif et de la Direction de la
+magistrature; [Teneur du 19. 1. 2009]
 
 d
 
@@ -623,9 +625,9 @@ d'exécuter les autres affaires que lui confie le Grand Conseil.
 4. Députation [Titre selon teneur du 15. 3. 1994]
 Art. 33 [Teneur du 9. 2. 2004]
 Composition
+
 Les députés du Jura bernois et les députés francophones du cercle électoral Bienne-Seeland forment la
 Députation.
-
 Art. 34 [Teneur du 2. 9. 1996]
 Droits de participation
 1 Pour que la députation puisse faire usage du droit de participation qui lui est conféré par l'article 16d,
@@ -683,10 +685,10 @@ Récusation
 1 Les dispositions qui régissent la récusation des membres du Grand Conseil valent également pour les
 
 commissions.
+
 2 En cas de litige, la commission tranche.
 
 Art. 38
-
 Votes
 1 Les dispositions sur la procédure de vote au Grand Conseil sont applicables par analogie. Le quorum
 
@@ -749,11 +751,11 @@ procès-verbal intégral des délibérations. [Teneur du 15. 3. 1994]
 
 des décisions élargi. Le procès-verbal des décisions élargi consigne au moins les noms des personnes
 présentes et des personnes absentes, la teneur des propositions, un résumé des délibérations et la teneur
+
 des décisions. [Teneur du 2. 9. 1996]
 5 La commission approuve le procès-verbal tacitement ou expressément. [Ancien alinéa 4]
 
 Art. 43
-
 Utilisation des procès-verbaux et des documents
 1 Les procès-verbaux des commissions sont remis aux membres de la commission, à la Direction
 
@@ -821,7 +823,6 @@ dossier à son représentant ou sa représentante.
 
 Art. 47 [Teneur du 19. 1. 2009]
 Cas particulier [Teneur du 19. 1. 2009]
-
 En cas d’urgence, le président ou la présidente du Grand Conseil peut confier le préavis d'une affaire au
 Bureau ou à une commission existante.
 Art. 48
@@ -868,6 +869,7 @@ des tâches et veille à la préparation administrative et au déroulement des s
 chancellerie du Grand Conseil.
 Art. 56 [Teneur du 9. 2. 2004]
 Secrétariat du parlement
+
 1 Le Secrétariat du parlement tient le secrétariat des commissions permanentes.
 2 Il conseille les députés et députées, les commissions spéciales et d’autres organes parlementaires dans
 
@@ -953,8 +955,8 @@ de rédaction avant le vote final.
 4 Les membres permanents de la Commission de rédaction touchent les mêmes jetons de présence que
 
 les membres du Grand Conseil. [Introduit le 9. 2. 2004]
-IV. Objets des débats
 
+IV. Objets des débats
 1. Mandat [Teneur du 9. 2. 2004]
 Art. 60 [Teneur du 9. 2. 2004]
 Dépôt, attribution
@@ -1024,8 +1026,8 @@ Bureau. [Introduit le 9. 2. 2004]
 
 Art. 62
 Interventions relatives à des affaires internes du Grand Conseil
-Si l'intervention porte sur une affaire interne du Grand Conseil, le Bureau la transmet à l'organe du Grand
 
+Si l'intervention porte sur une affaire interne du Grand Conseil, le Bureau la transmet à l'organe du Grand
 Conseil considéré comme compétent pour qu'il y réponde. Les articles 61 et 63 à 69 sont applicables par
 analogie.
 Art. 63
@@ -1089,8 +1091,8 @@ qu'ils l'exécutent.
 2 L'intervention doit être exécutée dans les deux ans. Sur demande motivée, le Grand Conseil peut
 
 prolonger ce délai de deux ans au plus.
-Art. 68
 
+Art. 68
 Rapport, classement
 1 Le Conseil-exécutif présente chaque année un rapport sur l'état d'avancement du traitement et de
 
@@ -1218,8 +1220,8 @@ apporter des rectifications.
 
 en informe le Grand Conseil. Pendant qu'il ou elle s'exprime, un des autres membres de la présidence
 dirige les débats.
-Art. 78
 
+Art. 78
 Octroi de la parole
 1 Les rapporteurs présentent tout d'abord le rapport et les propositions de la commission. Ils expriment
 
@@ -1286,8 +1288,8 @@ reprises à la discipline parlementaire.
 3 Si l'orateur ou l'oratrice fait une réclamation contre le retrait de parole, le Grand Conseil statue sans
 
 discussion.
-Art. 81
 
+Art. 81
 Déclaration personnelle
 Si une députée ou un député est attaqué personnellement, il ou elle a le droit de répliquer brièvement.
 Art. 82
@@ -1345,8 +1347,8 @@ Discussion par article
 
 Art. 87
 Discussion des initiatives accompagnées d'un contre-projet
-1 ... [Abrogé le 2. 9. 1996]
 
+1 ... [Abrogé le 2. 9. 1996]
 2 Si le Conseil-exécutif, la commission consultative ou des députés opposent un contre-projet à l'initiative,
 
 le contre-projet est discuté en premier.
@@ -1414,7 +1416,6 @@ Ordre des votes
 
 propositions principales. Lorsque les amendements contiennent des valeurs numériques, on oppose
 d'abord les valeurs les plus proches. La proposition de la commission est mise aux voix en dernier,
-
 conformément à ces règles.
 2 Lorsqu'il y a plus de deux propositions principales, on met d'abord successivement aux voix à titre
 
@@ -1468,8 +1469,8 @@ Art. 97
 ... [Abrogé le 15. 3. 1994]
 Art. 98
 Egalité des voix
-1 Le président ou la présidente ne vote pas. [Teneur du 15. 3. 1994]
 
+1 Le président ou la présidente ne vote pas. [Teneur du 15. 3. 1994]
 2 En cas d'égalité des suffrages, le président ou la présidente a voix prépondérante. Il ou elle peut motiver
 
 son vote.
@@ -1480,10 +1481,7 @@ VII. Elections
 Art. 99
 Procédure
 1 Les élections ont lieu à bulletin secret. Le président ou la présidente participe au vote.
-2 Les élections à des postes à plein temps et celles à des postes à temps partiel doivent faire l'objet de
-
-scrutins séparés; de même, pour les postes à temps partiel, chaque taux d'occupation doit faire l'objet d'un
-scrutin séparé. [Teneur du 6. 6. 2000]
+2 ... [Abrogé le 19. 1. 2009]
 3 Pour chaque tour de scrutin, les scrutateurs et scrutatrices distribuent les bulletins en les comptant.
 
 [Alinéas 3 à 5 correspondent aux anciens alinéas 2 à 4]
@@ -1494,6 +1492,9 @@ et déterminent les résultats. Le Bureau statue sur la validité des bulletins,
 5 Si le nombre de bulletins rentrés est supérieur au nombre de bulletins distribués, le scrutin est nul. Il doit
 
 être recommencé. [Alinéas 3 à 5 correspondent aux anciens alinéas 2 à 4]
+6 Le président ou la présidente du Grand Conseil porte à la connaissance du Grand Conseil le résultat de
+
+l'élection. [Introduit le 19. 1. 2009]
 Art. 100 à 102
 ... [Abrogés le 19. 1. 2009]
 VIII. Procès-verbal
@@ -1540,7 +1541,6 @@ l'approbation formelle du procès-verbal des décisions.
 5 Les décisions adoptées par le Grand Conseil ne peuvent pas être modifiées par la voie de la
 
 rectification.
-
 Art. 105
 Procès-verbal intégral des débats et publication
 1 Tous les débats sont enregistrés sur bandes magnétiques et consignés intégralement dans un procès-
@@ -1591,9 +1591,9 @@ vu le chiffre II de la modification du règlement du Grand Conseil (RGC) du 15 m
 arrête:
 1. Les articles 94, 94a, 95, 96 et 98 du règlement du Grand Conseil du canton de Berne (RGC),
 dans sa teneur du 15 mars 1994, entrent en vigueur le 4 septembre 1995.
+
 2. Les articles 94, 95, 96, 97 et 98 du règlement du Grand Conseil du canton de Berne (RGC), dans
 sa teneur du 9 mai 1989, sont abrogés le 4 septembre 1995.
-
 2.9.1996 R
 ROB 96–121; en vigueur dès le 1. 1. 1997
 31.8.1998 R
@@ -1628,7 +1628,7 @@ les articles 9, 12, alinéa 3, 27, 33, 34, 65, 66, 69 et 94a, alinéa 2.
 13.6.2005 R
 ROB 05–138; en vigueur dès le 1. 6. 2006
 10.4.2008 D
-ROB 08–46; D sur l’adaptation à la loi sur le Tribunal fédéral de décrets et du règlement du Grand Conseil;
+ROB 08–46; D sur l'adaptation à la loi sur le Tribunal fédéral de décrets et du règlement du Grand Conseil;
 en vigueur dès le 1. 1. 2009
 19.1.2009 R
-ROB 09–87; en vigueur dès le 1. 6. 2010
+ROB 09–87; en vigueur dès le 1. 6. 2010 et le 1. 1. 2011 (art. 21 et 99)
