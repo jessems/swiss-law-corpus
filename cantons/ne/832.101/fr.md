@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.101"
 title: "Règlement d'exécution de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton"
 lang: "fr"
-version: "2008-02-06"
-source: "https://www.lexfind.ch/tolv/61076/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
 format: "pdf"
 ---
@@ -20,12 +20,15 @@ aux établissements spécialisés
 pour enfants et adolescents du canton
 
 Etat au
-6 février 2008
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
 adolescents du canton, du 22 novembre 19671), et ses modifications des 13
-octobre 19752) et 22 juin 19873);
+2)
+3)
+octobre 1975 et 22 juin 1987 ;
 vu le préavis de la commission cantonale des établissements spécialisés pour
 enfants et adolescents et de la commission cantonale de lutte contre la
 drogue;
@@ -57,7 +60,6 @@ requête de l'établissement ou service, après enquête du service des
 – de la commission cantonale des établissements spécialisés pour enfants et
 adolescents, pour les établissements spécialisés pour enfants et
 adolescents et les services d'action éducative en milieu ouvert;
-
 RLN XIV 113
 1)
 RSN 832.10
@@ -82,8 +84,8 @@ d'isolement dans les établissements spécialisés pour enfants et adolescents.
 Aide financière
 
 Art. 36) L'aide financière aux établissements spécialisés pour enfants et
-adolescents, aux services d'action éducative en milieu ouvert et aux centres de
-traitement et d'information pour toxicomanes est fixée:
+adolescents, aux services d'action éducative en milieu ouvert et aux centres
+de traitement et d'information pour toxicomanes est fixée:
 a) conformément à la loi et au présent règlement, s'il s'agit de frais de
 construction, d'agrandissement ou de rénovation;
 b) conformément à la loi, au présent règlement et aux directives du
@@ -96,7 +98,9 @@ judiciaire.
 Ecoles
 spécialisées
 
-Art. 3a7) Pour les écoles spécialisées transférées au Département de
+7)
+
+Art. 3a Pour les écoles spécialisées transférées au Département de
 l’éducation, de la culture et des sports, à savoir le Centre pédagogique de
 Malvilliers, le secteur «enfance et adolescence» du Centre régional
 d’apprentissages spécialisés Berne, Jura, Neuchâtel (CERAS) et le secteur
@@ -116,9 +120,9 @@ nécessaires à la bonne marche de l'établissement.
 
 Il doit être muni:
 
-a) du titre requis par la législation cantonale en matière d'enseignement public,
-si l'établissement dispense à ses pensionnaires un enseignement assimilé à
-celui qu'ils recevraient dans une école publique;
+a) du titre requis par la législation cantonale en matière d'enseignement
+public, si l'établissement dispense à ses pensionnaires un enseignement
+assimilé à celui qu'ils recevraient dans une école publique;
 b) du diplôme d'éducateur spécialisé ou du brevet
 l'établissement ne dispense pas ledit enseignement.
 
@@ -174,12 +178,19 @@ Art. 710)
 
 b) stagiaires
 
-Art. 811)
+Art. 8
+
+11)
 
 B. Des centres de traitement et d'information pour toxicomanes
 Personnel
 
-Art. 912) 1Le personnel médical, éducatif et social doit posséder la formation,
+12)
+
+1
+
+Art. 9
+Le personnel médical, éducatif et social doit posséder la formation,
 l'expérience et les aptitudes nécessaires à la bonne marche de tels centres.
 2
 
@@ -274,8 +285,8 @@ largement pour les services d'action éducative en milieu ouvert et les
 centres de traitement et d'information pour toxicomanes;
 c) pour les établissements spécialisés pour enfants et adolescents et centres
 de traitement pour toxicomanes, la liste des enfants, adolescents et adultes
-qui ne sont pas des cas ambulatoires, mentionnant expressément les noms,
-prénoms, date de naissance, commune de domicile légal, période de
+qui ne sont pas des cas ambulatoires, mentionnant expressément les
+noms, prénoms, date de naissance, commune de domicile légal, période de
 placement et nombre de journées passées par chacun d'eux dans
 l'institution;
 d) pour les services d'action éducative en milieu ouvert, la liste des enfants et
@@ -330,10 +341,13 @@ présent règlement.
 Si une personne morale ou une corporation de droit public exploite plusieurs
 établissements, la participation de l'Etat fait l'objet d'un calcul spécial pour
 chacun d'eux.
+17)
+
 Aide au-delà de
 l'âge de 20 ans
 
-Art. 1517) Le subside d'exploitation est versé pour chaque pensionnaire en
+Art. 15
+Le subside d'exploitation est versé pour chaque pensionnaire en
 principe jusqu'à l'âge de 20 ans révolus. Sur demande dûment motivée,
 renouvelable annuellement, le SDES peut déroger à ce principe pour autant
 que le pensionnaire poursuive notamment un apprentissage ou des études.
@@ -341,9 +355,15 @@ que le pensionnaire poursuive notamment un apprentissage ou des études.
 Charges prises en
 considération
 
-Art. 1618) 1Sont prises en considération les charges réelles occasionnées par
+Art. 16
+Sont prises en considération les charges réelles occasionnées par
 une gestion judicieuse et économique et dûment comptabilisée, qu'elles soient
 couvertes par l'établissement lui-même ou par un fonds qui en dépend.
+
+18)
+
+1
+
 2
 
 Sont notamment pris en considération:
@@ -364,7 +384,6 @@ préalablement admises par le SDES;
 d) les rentes et allocations versées à d'anciens employés;
 e) la valeur des denrées fournies par une exploitation agricole annexe, mais
 au maximum jusqu'à concurrence des prix du marché;
-
 16)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
@@ -400,9 +419,10 @@ ans par exemple), ou être activés au bilan dans la mesure où ils entraînent
 une plus-value des bâtiments;
 j) les frais d'aménagement extérieurs des bâtiments, dans la mesure où ils
 n'ont pas un caractère luxueux.
-k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de leur
-prix d'acquisition, déduction faite des subventions fédérales ou cantonales
-éventuelles, des dons et du montant de reprise des anciens véhicules;
+k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de
+leur prix d'acquisition, déduction faite des subventions fédérales ou
+cantonales éventuelles, des dons et du montant de reprise des anciens
+véhicules;
 Demeurent réservés les cas spéciaux qui sont négociés avec le SDES;
 l) l'amortissement des biens mobiliers autres que les véhicules à moteur
 jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
@@ -425,11 +445,11 @@ qu'à des manifestations similaires;
 b) les sommes versées aux pensionnaires à titre d'argent de poche;
 c) la valeur des cadeaux faits au personnel, aux stagiaires ou à des
 pensionnaires;
-d) les frais de contribution à l'entretien d'anciens pensionnaires;
 
 6
 
 832.101
+d) les frais de contribution à l'entretien d'anciens pensionnaires;
 e) les montants dont est débité le compte d'exploitation en contrepartie de
 denrées alimentaires ou d'autres bien reçus en cadeaux;
 f) les montants grevant le compte d'exploitation à titre de rendement du
@@ -448,7 +468,6 @@ considération
 En principe, toutes les recettes sont prises en considération,
 qu'elles soient réalisées par l'établissement lui-même ou par un fonds qui en
 dépend.
-
 2
 
 Sont notamment pris en considération:
@@ -487,6 +506,9 @@ si ces exploitations servent principalement à l'approvisionnement de
 l'établissement ou si elles revêtent une grande importance pour l'application de
 mesures éducatives ou pédagogiques.
 
+Participation
+mensuelle
+
 19)
 
 Teneur selon A du 15 août 2007 (FO 2007 N° 61)
@@ -494,17 +516,18 @@ Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 7
 
 832.101
-Participation
-mensuelle
-
 B. Pour les services d'action éducative en milieu ouvert et les Maisons
 des Jeunes
-
 a) Services
 éducatifs en
 milieu ouvert
 
-Art. 2120) 1Les frais d'exploitation pris en charge par l'Etat sont basés sur une
+20)
+
+1
+
+Art. 21
+Les frais d'exploitation pris en charge par l'Etat sont basés sur une
 participation mensuelle. Celle-ci se calcule en divisant les charges
 d'exploitation moins les recettes éventuelles par le nombre de mois
 d'intervention.
@@ -515,7 +538,12 @@ Aucune participation financière n'est demandée aux parents ou répondants.
 b) Maisons des
 Jeunes
 
-Art. 21a21) 1La subvention aux frais d'exploitation est calculée annuellement
+21)
+
+1
+
+Art. 21a
+La subvention aux frais d'exploitation est calculée annuellement
 sur la base des comptes approuvés par le Conseil d'Etat.
 2
 
@@ -532,9 +560,9 @@ spécialisées d'enfants, d'adolescents et d'adultes placés hors de leur canton
 de domicile.
 Durée
 
-Art. 2222) 1Le forfait est versé pour une durée limitée dont le maximum est fixé
-d'entente avec le service des mineurs et des tutelles, et en principe jusqu'à
-l'âge de 20 ans révolus.
+Art. 2222) 1Le forfait est versé pour une durée limitée dont le maximum est
+fixé d'entente avec le service des mineurs et des tutelles, et en principe
+jusqu'à l'âge de 20 ans révolus.
 2
 
 Sur demande dûment motivée, renouvelable selon les modalités définies par
@@ -549,7 +577,9 @@ analogie.
 C. Pour les centres de traitement et d'information pour toxicomanes
 Montant
 
-Art. 2423)
+23)
+
+Art. 24
 
 1
 
@@ -611,17 +641,18 @@ exigées.
 b) extraordinaire
 
 Art. 2725) Si un établissement, service d'action éducative en milieu ouvert,
-centre de traitement ou d'information pour toxicomanes, éprouve des difficultés
-de trésorerie et qu'il est à même de l'établir, il peut obtenir du SDES un ou des
-acomptes provisoires.
+centre de traitement ou d'information pour toxicomanes, éprouve des
+difficultés de trésorerie et qu'il est à même de l'établir, il peut obtenir du SDES
+un ou des acomptes provisoires.
 
 Recours
 
 Art. 2826) Les décisions du SDES peuvent faire l'objet d'un recours au
-département, puis au Tribunal administratif, conformément à la loi sur
+département, puis au Tribunal cantonal, conformément à la loi sur
 l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
 198327), et à la loi sur la procédure et la juridiction administratives, du 27 juin
-197928).
+28)
+1979 .
 
 TITRE VII
 Octroi de subsides en cas de placement dans des établissements
@@ -633,8 +664,8 @@ concordat) en cas de placement ordonné par voie judiciaire.
 2
 
 La demande de garantie financière doit, conformément à la CIIS, parvenir au
-SDES par l’intermédiaire de l’office de liaison compétent du canton dans lequel
-se trouve l’établissement.
+SDES par l’intermédiaire de l’office de liaison compétent du canton dans
+lequel se trouve l’établissement.
 3
 
 Les dispositions des articles 14, 15, 21, 22 et 24 sont applicables.
@@ -646,14 +677,13 @@ spécialisés pour enfants et adolescents, des services d’action éducative en
 milieu ouvert ou des centres de traitement et d’information pour toxicomanes
 sis hors du canton qui ne font pas partie de la liste établie par la CIIS ou du
 concordat, mais pour lesquels un subside cantonal est versé en cas de
-placement d’enfants ou d’adolescents domiciliés dans le canton, ordonné par
-voie judiciaire ou, à défaut, agréé au préalable par le SDES.
 24)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
-26)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 27)
 RSN 152.100
 28)
@@ -661,16 +691,21 @@ RSN 152.130
 29)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 25)
+26)
 
 9
 
 832.101
+placement d’enfants ou d’adolescents domiciliés dans le canton, ordonné par
+voie judiciaire ou, à défaut, agréé au préalable par le SDES.
 
 TITRE VIII
 Frais de construction
 Frais considérés
 
-Art. 30 1Sont considérés comme frais de construction reconnus au sens de la
+1
+
+Art. 30 Sont considérés comme frais de construction reconnus au sens de la
 loi, et pour autant qu'ils concernent des immeubles nécessaires au
 fonctionnement de l'institution, les dépenses pour:
 a) la construction, l'agrandissement ou la transformation de bâtiments, y
@@ -686,9 +721,14 @@ Sont en outre applicables, par analogie et lorsque les projets sont également
 subventionnés par la Confédération, les directives de l'Office des constructions
 fédérales concernant le calcul de la part du coût de construction à considérer
 dans l'octroi des subventions fédérales.
+30)
+
+1
+
 Procédure
 
-Art. 3130) 1Les demandes de subventions à la construction doivent parvenir
+Art. 31
+Les demandes de subventions à la construction doivent parvenir
 au SDES avant d'engager les dépenses.
 
 Documents
@@ -720,10 +760,6 @@ Art. 32 Les décisions de subventions sont rendues conformément à la loi et
 au présent règlement.
 Art. 33 1Les subventions doivent être restituées si l'institution s'écarte du but
 qui a justifié leur octroi ou interrompt son exploitation.
-2
-
-Le montant à restituer est toutefois diminué d'un vingtième par année
-d'exploitation à compter du moment de leur octroi.
 
 30)
 
@@ -732,17 +768,27 @@ d'exploitation à compter du moment de leur octroi.
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
 
 832.101
+2
+
+Le montant à restituer est toutefois diminué d'un vingtième par année
+d'exploitation à compter du moment de leur octroi.
+
 TITRE IX
 Dispositions transitoires et finales
 Entrée en vigueur
 
-Art. 34 1Le présent règlement entre en vigueur le 1er janvier 1989 et est
+1
+
+er
+
+Art. 34 Le présent règlement entre en vigueur le 1 janvier 1989 et est
 applicable aux demandes de subventions relatives à l'exercice 1988.
 2
 
 Il abroge le règlement d'exécution de la loi sur l'aide financière aux
 établissements spécialisés pour enfants et adolescents du canton, du 1er
-novembre 196831).
+31)
+novembre 1968 .
 Exécution
 
 Art. 3532) 1Le département est chargé de veiller à l'exécution du présent
