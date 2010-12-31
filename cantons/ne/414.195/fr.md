@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.195"
 title: "Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/61522/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/61523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ avec certificat fédéral de capacité (CFC)
 
 Etat au
 er
-1 janvier 2010
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -146,7 +146,7 @@ par l'Etat de Neuchâtel.
 Recours
 
 Art. 1011) Les décisions rendues en application du présent arrêté peuvent
-faire l'objet d'un recours au département, puis auprès du Tribunal administratif,
+faire l'objet d'un recours au département, puis auprès du Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives, du 27
 juin 197912).
 
@@ -165,7 +165,9 @@ N° 39) avec effet rétroactif au 1 janvier 2010
 10)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 11)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N°51) avec effet au 1 janvier 2011
 12)
 RSN 152.130
 13)
