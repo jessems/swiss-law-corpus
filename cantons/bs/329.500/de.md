@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "329.500"
 title: "Beschluss des Regierungsrates betreffend Genehmigung des Pflegeheim-Rahmenvertrages"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/15842/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/15845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3698"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Der Kanton gewährt Vertragsheimen mit einem hohen Liegenschaftsaufwand oder mit
 Bewohner in einer vertretbaren Höhe gehalten werden können.
 
 1
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -112,7 +112,7 @@ Die Vertragsheime gewährleisten die Pflege und Betreuung von Personen, die aus 
 mehr in der angestammten Umgebung bleiben können, aber keine Spitalpflege benötigen gemäss den in «Grundangebot und Basisqualität in
 
 3
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -192,7 +192,7 @@ Die aktuellen Tagestaxen können bei der Abteilung Langzeitpflege erfragt
 werden (Tel. 061 205 32 52 oder E-Mail: sekretariat.alp@bs.ch).
 
 5
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -290,7 +290,7 @@ auf den bisherigen Wert einen Zuschlag von CHF 2.– pro Jahr, maximal
 aber den Einheitswert.
 
 7
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -356,7 +356,7 @@ sind betragsmässig auf die Höhe von drei entgangenen HE-Monatszahlungen beschr
 Heim an die Abteilung Langzeitpflege zu entrichten.
 
 9
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -420,7 +420,7 @@ Liegen die tatsächlichen Kosten für Unterhalt und Reparaturen unterhalb dieses
 Fremdkapitals zu verwenden.
 
 11
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -493,7 +493,7 @@ Pflege und Betreuung:
 Alltagsgestaltung und Aktivierung: 0,02 Stellen/Platz
 
 13
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -563,7 +563,7 @@ Folgende Abrechnungs- und Zahlungsmodalitäten werden vereinbart:
 Die Auszahlung der Liegenschaftsbeiträge erfolgt in der Regel jährlich in zwei Raten. Anfang Jahr erfolgt eine Akontozahlung, in der Jahresmitte die Differenzzahlung.
 
 15
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -632,7 +632,7 @@ dass sich die subventionierten Vertragsheime in Berücksichtigung ihrer
 in guten Treuen eingegangenen Verpflichtungen, namentlich gegenüber den Mitarbeitenden, der neuen Lage anpassen können.
 
 17
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -665,15 +665,20 @@ Ist eine Verständigung nicht möglich, so entscheidet ein aus drei Personen bes
 Fall eine Richterin oder einen Richter, die zusammen ihre Vorsitzende
 bzw. ihren Vorsitzenden bestimmen. Können sie sich hierüber nicht
 einigen, so wird das Präsidium durch die Präsidentin bzw. den Präsidenten des baselstädtischen Verwaltungsgerichts bezeichnet. Im Übrigen
-gelten die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit (SG 222.200).
-13.4 Gerichtsstand
-Der Gerichtsstand ist Basel.
+gelten die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit (SG 222.200).2)
+
+2)
+
+Ziff. 19.3 Abs. 2: Dieses Konkordat ist mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung (ZPO) hinfällig geworden.
 
 18
 
 Pflegeheim-Rahmenvertrag
 
 329.500
+
+13.4 Gerichtsstand
+Der Gerichtsstand ist Basel.
 
 14. Anhang
 Der Anhang ist Bestandteil des Vertrages. Er umfasst folgenden
@@ -691,7 +696,7 @@ Der Präsident: Richard Widmer
 Die Geschäftsführerin: Claudia Roche
 
 19
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -752,14 +757,14 @@ Der Regierungsrat des Kantons Basel-Stadt beschliesst:
 Das Gesundheitsdepartement wird zur Unterzeichnung des Nachtrags Nr. 1 zum Pflegeheim-Rahmenvertrag für die Jahre 2007 bis 2011
 vom 20./14. November 2006 zwischen dem Verband der gemeinnützigen Basler Alters- und Pflegeheime (VAP) einerseits und dem Kanton
 Basel-Stadt andererseits ermächtigt.
-Dieser Beschluss ist zu publizieren.2)
+Dieser Beschluss ist zu publizieren.3)
 
-2)
+3)
 
 Wirksam seit 25. 11. 2007.
 
 21
-1. 1. 2010 83
+1. 5. 2011 87
 
 329.500
 
@@ -796,3 +801,235 @@ Der Präsident: Richard Widmer
 Die Geschäftsführerin: Claudia Roche
 
 22
+
+Pflegeheim-Rahmenvertrag
+
+329.500
+
+Nachtrag 2 zum Pflegeheim Rahmenvertrag 2007–2011
+
+Regierungsratsbeschluss betreffend Genehmigung
+des Nachtrags Nr. 2 zum Pflegeheim-Rahmenvertrag
+für die Jahre 2007–2011
+Vom 2. Dezember 2008
+Der Regierungsrat des Kantons Basel-Stadt genehmigt den Nachtrag Nr. 2 zum Pflegeheim-Rahmenvertrag für die Jahre 2007–2011
+(Anpassung der Pflegeheimtaxen gemäss Ziff. 5.7 des PflegeheimRahmenvertrages 2007–2011).
+Dieser Beschluss ist zu publizieren.4)
+
+4)
+
+Wirksam seit 7. 12. 2010.
+
+23
+1. 5. 2011 87
+
+329.500
+
+Spitalexterne Kranken- und Betagtenpflege
+
+Nachtrag Nr. 2 zum Pflegeheim-Rahmenvertrag
+für die Jahre 2007 bis 2011
+Vom 28./26. November 2008
+Das Gesundheitsdepartement des Kantons Basel-Stadt und der Verband der gemeinnützigen Basler Alters- und Pflegeheime (VAP) beschliessen:
+Ziff. 3 (Änderung)
+Die Aufwandentschädigung des VAP für Nicht-Mitglieder wird auf
+50% des Mitgliederbeitrages des VAP festgelegt (bisher CHF 60 pro
+Pflegeplatz). Nicht-Mitglieder des VAP erhalten von diesem Gelegenheit, ihr Einverständnis zu vorliegendem Nachtrag Nr. 2 zu bekunden
+oder diesen abzulehnen. Der VAP informiert die Abteilung Langzeitpflege über den Entscheid der Nicht-Mitglieder, welche dem Pflegeheim-Rahmenvertrag beigetreten sind.
+Ziff. 5.3 Tagestaxen (Änderung)
+Per 1. Januar 2009 wird der Taxanteil Liegenschaftskosten für diejenigen Vertragsheime um CHF 1 pro Pflegetag erhöht, für welche bisher
+ein Taxanteil von CHF 27 pro Pflegetag vereinbart ist. Der Einheitswert des Taxanteiles für Liegenschaftskosten beträgt neu CHF 28 pro
+Pflegetag. Die Erträge aus dem Taxanteil Liegenschaftskosten dürfen
+ausschliesslich für Liegenschaftszwecke verwendet werden.
+Per 1. Januar 2009 wird der Einheitswert des Taxanteiles für Hotellerie und Betreuung um CHF 3.94 auf CHF 135.50 pro Pflegetag erhöht.
+Bei Heimen, deren Taxanteil für Hotellerie und Betreuung noch unter
+dem Einheitswert liegt, werden die Taxen zusätzlich um die gemäss
+Ziff. 5.3 des Pflegeheim-Rahmenvertrages vereinbarten Schritte erhöht.
+Per 1. Januar 2009 wird der Einheitswert des Taxanteils Pflege um
+CHF 1 auf CHF 34.50 pro RUG-Punkt erhöht. Bei Heimen, deren Taxanteil Pflege noch unter dem Einheitswert liegt, werden die Taxen zusätzlich um die gemäss Ziff. 5.3 des Pflegeheim-Rahmenvertrages vereinbarten Schritte erhöht.
+Grundlage für die Diskussion allfälliger weiterer Anpassungen der
+Taxen an die Teuerung bildet der Juni-Wert 2008 (110.1) des Basler
+Index der Konsumentenpreise (Basis Mai 2000 = 100).
+
+24
+
+Pflegeheim-Rahmenvertrag
+
+329.500
+
+Ziff. 5.5 Vorübergehende Abwesenheit oder unfreiwilliger Austritt
+(neue Fassung)
+Bei vorübergehender Abwesenheit der Bewohnerin oder des Bewohners darf maximal die Tagestaxe der Pflegstufe 0 (exkl. allfällige
+Zuschläge für besondere Leistungsaufträge), abzüglich Verpflegungskostenanteil in Höhe von CHF 10 pro Tag, in Rechnung gestellt werden. Ein- und Austrittstag gelten nicht als vorübergehende Abwesenheit.
+Steht fest, dass eine Bewohnerin oder ein Bewohner nach einer Abwesenheit (z.B. Spitalaufenthalt) nicht mehr ins Heim zurückkehren
+kann oder verstirbt eine Bewohnerin oder ein Bewohner im Heim, ist
+die Tagestaxe bis und mit dem Tage der Räumung des Zimmers geschuldet. Nach dem Todestag darf maximal die Tagestaxe der Pflegestufe 0 (exkl. allfällige Zuschläge für besondere Leistungsaufträge), abzüglich Verpflegungskostenanteil in Höhe von CHF 10 pro Tag, in
+Rechnung gestellt werden.
+Bei freiwilligem Austritt einer Bewohnerin oder eines Bewohners
+gelten die Bestimmungen des Heimvertrages.
+Ziff. 7.3 Qualitätsindikatoren (neu)
+Der VAP stelllt dem Gesundheitsdepartement das Datenset der
+RAI-Qualitätsindikatoren (Total 22 Indikatoren) pro Vertragsheim
+zur Verfügung und aktualisiert diese jährlich. Die RAI-Indikatoren
+werden vom Gesundheitsdepartement ausschliesslich für interne
+Zwecke (Aufsicht, Qualitätsmonitoring) verwendet. Die Daten dürfen
+ohne schriftliche Zustimmung des VAP einerseits und der einzelnen Institutionen andererseits nicht an Dritte weitergegeben werden.
+Dieser Nachtrag Nr. 2 wird in drei Originalen ausgefertigt und unterzeichnet. Beide Vertragsparteien erhalten je ein Original, ein Original
+ist für die Staatskanzlei bestimmt.
+Dieser Nachtrag ist zu publizieren; er wird am 1. Januar 2009 wirksam.
+Basel, 28. November 2008
+Gesundheitsdepartement des Kantons Basel-Stadt
+Der Vorsteher: Dr. Carlo Conti
+Der Leiter Gesundheitsversorgung: Guido Speck
+Basel, 26. November 2008
+Verband der gemeinnützigen
+Basler Alters- und Pflegeheime
+Der Präsident: Richard Widmer
+Die Geschäftsführerin: Claudia Roche
+
+25
+1. 5. 2011 87
+
+329.500
+
+Spitalexterne Kranken- und Betagtenpflege
+
+Regierungsratsbeschluss betreffend Genehmigung des
+Nachtrages Nr. 3 zum Pflegeheim-Rahmenvertrag 2007–2011
+Vom 23. November 2010
+Der Regierungsrat hat den Nachtrag Nr. 3 zum Pflegeheim-Rahmenvertrag 2007–2011 zwischen dem Kanton Basel-Stadt und dem Verband der gemeinnützigen Basler Alters- und Pflegeheime vom 14. 11.
+2006 / 20. 11. 2006 genehmigt.5)
+
+5)
+
+Wirksam seit 28. 11. 2010.
+
+26
+
+329.500
+
+Pflegeheim-Rahmenvertrag
+
+Nachtrag Nr. 3 zum Pflegeheim-Rahmenvertrag
+für die Jahre 2007 bis 2011
+Vom 25. November 2010
+Das Gesundheitsdepartement des Kantons Basel-Stadt und der Verband der gemeinnützigen Basler Alters- und Pflegeheime (VAP) beschliessen:
+Ziff. 4.4 (Änderung)
+Die folgende Passage wird ersatzlos gestrichen:
+«Die Anzahl Wartepositionen pro Warteliste wird von der Abteilung
+Langzeitpflege so begrenzt, dass die Wartefrist von Personen zu Hause
+nach Möglichkeit nicht länger als 120 Tage dauern soll. Wartezeiten in
+Spitälern sollen nach Möglichkeit nicht länger als 60 Tage dauern.»
+Ziff. 5.2 Anwendung des RAI-Systems erhält folgende, neue Fassung
+Die Vertragsheime wenden das RAI-System (Resident Assessment
+Instrument) an. Die Bewohnerinnen und Bewohner werden, basierend
+auf einer individuellen Pflegebedarfsabklärung mittels Minimum Data
+Set (MDS), Version 01/07, einer von 12 Pflegestufen (CH-Index 2011)
+zugeordnet.
+Für die einzelnen Pflegeaufwandgruppen gelten die folgenden
+Index-Werte:
+Pflegestufe
+
+CH-Index 2011
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+
+0.095
+0.285
+0.476
+0.666
+0.856
+1.046
+1.237
+1.427
+1.617
+1.807
+1.998
+2.188
+
+Die Vertragsheime verpflichten sich, die bewohnerbezogene Datenerhebung (MDS) nach bestem Wissen und Gewissen vorzunehmen.
+Die MDS-Datenerhebung erfolgt:
+– Bei Eintritt einer Bewohnerin, eines Bewohners
+– Periodisch nach 6 Monaten (Teilerhebung)
+– Periodisch nach 12 Monaten (Vollerhebung)
+– Bei einer signifikanten Statusveränderung (Vollerhebung).
+
+27
+1. 5. 2011 87
+
+329.500
+
+Spitalexterne Kranken- und Betagtenpflege
+
+Für einmalige Kurzaufenthalterinnen und -aufenthalter erfolgt eine
+vereinfachte Erfassung des Pflegebedarfs (Kurz-MDS), die auf dem
+RUG-ADL-Index beruht.
+Ziff. 5.3 Tagestaxen (Änderung)
+Per 1. Januar 2011 wird der Taxanteil Liegenschaftskosten für die
+Vertragsheime um CHF 2.00 pro Pflegetag erhöht, für welche bisher
+ein Taxanteil von CHF 28.00 pro Pflegetag vereinbart ist. Der Einheitswert des Taxanteiles für Liegenschaftskosten beträgt neu CHF 30.00
+pro Pflegetag. Die Erträge aus dem Taxanteil Liegenschaftskosten dürfen ausschliesslich für Liegenschaftszwecke verwendet werden.
+Per 1. Januar 2011 wird der Einheitswert des Taxanteiles für Hotellerie und Betreuung um CHF 1.50 auf CHF 137.00 pro Pflegetag erhöht.
+Bei Heimen, deren Taxanteil für Hotellerie und Betreuung noch unter
+dem Einheitswert liegt, werden die Taxen zusätzlich um die gemäss
+Ziff. 5.3 des Pflegeheim-Rahmenvertrages vereinbarten Schritte erhöht.
+Per 1. Januar 2011 wird der Einheitswert des Taxanteils Pflege auf
+der Basis des CH-Index 2011 auf CHF 93.60 pro RUG-Punkt festgelegt.
+Ziff. 5.6 Hilflosenentschädigung der IV/AHV (neuer 3. Absatz)
+Diese Bestimmung regelt das Verhältnis zwischen den Vertragsheimen und dem Kanton Basel-Stadt. Sie entfaltet keine Wirkung auf
+Dritte.
+Ziff. 6.1 Zweckbindung für Liegenschaftszwecke (neuer 2. Absatz)
+Für die Berechnung der Liegenschaftskosten von Heimen die mit
+Zustimmung des Gesundheitsdepartementes (Abteilung Langzeitpflege) substantielle Investitionen tätigen (Sanierungen, Umbauten
+etc.), kann anstelle der Stichtag-Berechnung die Berücksichtigung der
+tatsächlichen, im betreffenden Jahr nachgewiesenen Hypothekarzinsbelastung vereinbart werden.
+Ziff. 6.2 Ausrichtung von Liegenschaftsbeiträgen (neue Fassung)
+Übersteigen die ermittelten Liegenschaftskosten pro Tag und
+Pflegeplatz (= kalkulierte Liegenschaftskosten pro Jahr dividiert durch
+die kalkulierte Anzahl Pflegetage bei einer Auslastung von 97%) den
+Einheitswert von CHF 30.00 pro Pflegetag, so wird der darüber hinaus
+gehende Teil der Liegenschaftskosten in Form eines Liegenschaftsbeitrages (Objektsubvention) an das Heim vom Kanton finanziert. Ausgerichtet wird der überschiessende Betrag multipliziert mit den kalkulierten Pflegetagen.
+
+28
+
+329.500
+
+Pflegeheim-Rahmenvertrag
+
+Ziff. 8.1 Personaldotation (neue Fassung 1. Absatz)
+Pflege und Betreuung:
+0.13 Stelle pro Pflegeplatz, plus
+0.369 Stellen pro RUG-Punkt
+Alltagsgestaltung und Aktivierung:
+0.02 Stellen/Platz
+Dieser Nachtrag Nr. 3 wird in drei Originalen ausgefertigt und unterzeichnet. Beide Vertragsparteien erhalten je ein Original, ein Original
+ist für die Staatskanzlei bestimmt.
+Dieser Nachtrag ist zu publizieren; er wird am 1. Januar 2011 wirksam.
+Basel, 25. November 2010
+Gesundheitsdepartement
+des Kantons Basel-Stadt
+Dr. Carlo Conti
+Vorsteher
+Dr. Konrad Widmer
+Leiter Gesundheitsversorgung
+Basel, 25. November 2010
+Verband der gemeinnützigen
+Basler Alters- und Pflegeheime
+Richard Widmer
+Präsident
+Claudia Roche
+Geschäftsführerin
+
+29
+1. 5. 2011 87
