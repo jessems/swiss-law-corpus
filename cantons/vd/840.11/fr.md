@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11"
 title: "LOI sur le logement"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3e40a52e-5835-435a-9559-b82e21f1cb79/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ade5bd82-b0ba-47c2-abb6-19e7c121dd72/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23610"
 format: "portal-html"
 ---
@@ -196,7 +196,7 @@ décrète
 
 ###### Art. 19[^15]
 
-<sup>1</sup> L'Etat est au bénéfice d'une hypothèque légale, conformément aux articles 188 à 190 de la loi d'introduction du Code civil, pour toutes les prestations qu'il fournit en vertu de la présente loi, notamment pour les prêts, subventions, cautionnements ou autres garanties, prises en charge d'intérêts, cessions gratuites de terrains, remboursement de leur prix ou pour les impôts non payés en vertu de l'exonération. La créance est imprescriptible.
+<sup>1</sup> L'Etat est au bénéfice d'une hypothèque légale, conformément au code de droit privé judiciaire vaudois[^16] , pour toutes les prestations qu'il fournit en vertu de la présente loi, notamment pour les prêts, subventions, cautionnements ou autres garanties, prises en charge d'intérêts, cessions gratuites de terrain, remboursements de leur prix ou pour les impôts non payés en vertu de l'exonération. La créance est imprescriptible.
 
 <sup>2</sup> L'hypothèque s'éteint si elle n'est pas inscrite au Registre foncier dans les six mois dès la convention, sur réquisition de l'autorité compétente, indiquant le nom du débiteur, les immeubles grevés et le montant de la garantie, accompagnée d'une copie de la convention certifiée conforme à l'original par le chef du service en charge du logement (ci-après : le service). Elle subsiste tant que dure la créance. Les communes jouissent également de la garantie hypothécaire prévue ci-dessus. L'inscription est requise par la municipalité.
 
@@ -220,7 +220,7 @@ décrète
 
 <sup>3</sup> Dans tous les autres cas, le prix d'achat se calcule d'après le prix d'achat du terrain, sans intérêts, et la valeur de la construction au moment du transfert. La valeur de la construction ne peut toutefois excéder le coût net de l'immeuble et des travaux en plus-value autorisés par l'OCL , moins les amortissements de vétusté prévus par les dispositions légales, provisions, réserves et le report à nouveau du compte de pertes et profits.
 
-###### Art. 22[^16]
+###### Art. 22[^17]
 
 <sup>1</sup> Les dispositions d'application précisent les catégories de logements pouvant bénéficier des mesures de la présente loi et fixent les autres conditions, notamment l'amortissement, les limites du coût de construction, le contrôle de la qualité des plans et de la construction, l'échelonnement éventuel des travaux, les locataires admissibles, le nombre de pièces et de personnes par logement, le montant du loyer, les limites de revenus, les conditions de domicile, les limitations à la sous-location, la restriction du droit d'aliéner, l'utilisation du droit de superficie, les conditions de transfert de propriété, le droit d'emption, le droit de préemption, les mentions au Registre foncier, la représentation de l'Etat et des communes dans les sociétés bénéficiaires, les mesures de contrôle fixées par l'autorité compétente, les limites de rendement et de rémunération des fonds propres.
 
@@ -228,15 +228,15 @@ décrète
 
 <sup>3</sup> Le département, par son service en charge du logement, peut déléguer aux autorités communales les tâches de contrôle des conditions d'occupation, la révision de la comptabilité, la surveillance de l'administration et de la gérance des immeubles construits ou rénovés avec l'appui financier du canton et de la commune.
 
-###### Art. 22a[^17]
+###### Art. 22a[^18]
 
 <sup>1</sup> Les autorités cantonales fournissent, gratuitement et sur demande motivée, au service en charge du logement ou, par son intermédiaire, à l'autorité communale au bénéfice d'une délégation de compétences, les informations dont il a besoin pour atteindre le but qui lui incombe en vertu de la présente loi.
 
 ## Chapitre III Exonérations fiscales et autres
 
-###### Art. 23[^18]
+###### Art. 23[^19]
 
-<sup>1</sup> Les personnes morales remplissant les conditions de la présente loi, celles de ses dispositions d'application[^19] et de l'article 90g de la loi sur les impôts directs cantonaux (LI) du 4 juillet 2000[^20] sont exonérées, totalement ou partiellement, du droit de mutation sur l'achat de leur immeuble et de l'impôt complémentaire sur les immeubles.
+<sup>1</sup> Les personnes morales remplissant les conditions de la présente loi, celles de ses dispositions d'application[^20] et de l'article 90g de la loi sur les impôts directs cantonaux (LI) du 4 juillet 2000[^21] sont exonérées, totalement ou partiellement, du droit de mutation sur l'achat de leur immeuble et de l'impôt complémentaire sur les immeubles.
 
 <sup>2</sup> En outre, ces personnes morales bénéficient de l'exonération de l'impôt sur le bénéfice et le capital afférents aux logements dont la construction a été terminée après le 1er janvier 1961 et qui répondent aux conditions de la présente loi et ses dispositions d'application.
 
@@ -246,17 +246,17 @@ décrète
 
 <sup>5</sup> Les particuliers remplissant les conditions de la présente loi et de ses dispositions d'application sont exonérés du droit de mutation afférent à l'achat de tout immeuble affecté à la construction de logements à loyer modéré.
 
-###### Art. 24[^21]
+###### Art. 24[^22]
 
 <sup>1</sup> Les demandes d'exonération formulées en application de l'article précédent sont adressées au département en charge des finances qui statue après avoir reçu les renseignements nécessaires du département.
 
 ###### Art. 25
 
-<sup>1</sup> Les actes, tels que les conventions, reconnaissances de dettes, réquisitions au Registre foncier, titres hypothécaires, etc., établis conformément à la présente loi et à ses dispositions d'exécution[^19] , sont exonérés du droit de timbre cantonal[^22] et de tous émoluments.
+<sup>1</sup> Les actes, tels que les conventions, reconnaissances de dettes, réquisitions au Registre foncier, titres hypothécaires, etc., établis conformément à la présente loi et à ses dispositions d'exécution[^20] , sont exonérés du droit de timbre cantonal[^23] et de tous émoluments.
 
 ###### Art. 26
 
-<sup>1</sup> L'exonération de l'impôt foncier communal sans défalcation[^23] est du ressort des communes.
+<sup>1</sup> L'exonération de l'impôt foncier communal sans défalcation[^24] est du ressort des communes.
 
 ## Chapitre IV Prise en charge par les pouvoirs publics d'une partie de l'intérêt ou de l'amortissement et péréquation des loyers
 
@@ -268,17 +268,17 @@ décrète
 
 <sup>3</sup> Le propriétaire peut être contraint, aux même conditions, de renoncer momentanément à une partie de la rémunération admise pour ses fonds propres.
 
-<sup>4</sup> Le Conseil d'Etat fixe les modalités d'exécution[^24] .
+<sup>4</sup> Le Conseil d'Etat fixe les modalités d'exécution[^25] .
 
-###### Art. 28[^25]
+###### Art. 28[^26]
 
 <sup>1</sup> L'aide financière à la pierre est une contribution à fonds perdu destinée à diminuer la charge locative de l'immeuble.
 
-<sup>2</sup> Elle est versée aux propriétaires prévus à l'article 12 de la loi pour la construction ou la rénovation des logements à loyers modérés[^26] .
+<sup>2</sup> Elle est versée aux propriétaires prévus à l'article 12 de la loi pour la construction ou la rénovation des logements à loyers modérés[^27] .
 
 <sup>3</sup> L'aide à la pierre est octroyée, en principe, pour une durée de 15 ans. L'approbation du budget annuel de l'Etat par le Grand Conseil est réservée.
 
-<sup>4</sup> Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire[^24] .
+<sup>4</sup> Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire[^25] .
 
 ###### Art. 29
 
@@ -298,17 +298,17 @@ décrète
 
 <sup>1</sup> Les dispositions de l'article 27 sont applicables dans le cadre de l'encouragement à l'acquisition de maisons familiales et de logements en propriété, mais non celles des articles 28 et 29.
 
-###### Art. 32[^27]
+###### Art. 32[^28]
 
 <sup>1</sup> L'autorité compétente peut octroyer une aide financière sous forme de prêts sans intérêts pour la transformation, l'agrandissement ou la création de logements dans les volumes existants des maisons d'habitation construites dans les zones périphériques.
 
 <sup>2</sup> L'autorité compétente peut octroyer des prêts sans intérêts pour le financement de la construction ou la rénovation de la partie immobilière d'habitats destinés à l'accueil de personnes âgées.
 
-<sup>3</sup> Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire[^24] .
+<sup>3</sup> Le Conseil d'Etat fixe les modalités d'exécution et les conditions d'occupation par voie réglementaire[^25] .
 
 ## Chapitre V Evaluation
 
-###### Art. 32a[^28]
+###### Art. 32a[^29]
 
 <sup>1</sup> Le Conseil d'Etat fait procéder régulièrement à l'évaluation des effets et de l'efficacité des mesures prises en application de la présente loi et de ses règlements d'application dans un rapport qu'il met à la disposition du Grand Conseil.
 
@@ -318,17 +318,17 @@ décrète
 
 ###### Art. 33
 
-<sup>1</sup> Les infractions à la présente loi, ainsi qu'à ses dispositions d'application générales ou spéciales, sont passibles d'une amende de 20 à 20'000 francs. La poursuite a lieu conformément à la loi sur la répression des contraventions[^29] .
+<sup>1</sup> Les infractions à la présente loi, ainsi qu'à ses dispositions d'application générales ou spéciales, sont passibles d'une amende de 20 à 20'000 francs. La poursuite a lieu conformément à la loi sur la répression des contraventions[^30] .
 
 <sup>2</sup> Les facilités accordées peuvent en outre être immédiatement supprimées ou suspendues pour une durée indéterminée aux sociétés, organes et particuliers fautifs, cette suppression ou cette suspension ne pouvant entraîner aucune augmentation de loyer ni réalisation de baux.
 
-<sup>3</sup> La restitution des sommes versées par l'Etat ou par les communes peut être exigée sans délai, de même que le paiement des impôts non payés en vertu de l'exonération. La décision de restitution a force exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et faillite[^30] .
+<sup>3</sup> La restitution des sommes versées par l'Etat ou par les communes peut être exigée sans délai, de même que le paiement des impôts non payés en vertu de l'exonération. La décision de restitution a force exécutoire au sens de l'article 80, alinéa 2, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et faillite[^31] .
 
 <sup>4</sup> La poursuite des infractions tombant sous le coup de la loi pénale reste réservée.
 
 # Titre IV Dispositions transitoires et finales
 
-###### Art. 34 …[^31]
+###### Art. 34 …[^32]
 
 ###### Art. 35
 
@@ -338,9 +338,9 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat peut décider que l'Etat participe aux charges causées par la construction de nouveaux logements en vertu des dispositions fédérales concernant l'encouragement à la construction de logements.
 
-###### Art. 37 …[^32]
+###### Art. 37 …[^33]
 
-###### Art. 38 …[^33]
+###### Art. 38 …[^34]
 
 [^1]: Loi fédérale du 04.10.1974 encourageant la construction et l’accession à la propriété de logements (RS 843)
 [^2]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 2; entrée en vigueur au 01.10.2006)
@@ -357,25 +357,25 @@ décrète
 [^13]: Historique: Modif. 3 du 28.03.2006 (Modification Art. 17; entrée en vigueur au 01.10.2006)
 [^14]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 4; entrée en vigueur au 01.10.2006)
 [^15]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 2; entrée en vigueur au 01.10.2006) / Modif. 6 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^16]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006; Introduction Al. 3; entrée en vigueur au 01.10.2006)
-[^17]: Historique: Modif. 3 du 28.03.2006 (Introduction Art. 22a; entrée en vigueur au 01.10.2006)
-[^18]: Historique: Modif. 1 du 04.07.2000 (Modification Al. 1,2; entrée en vigueur au 01.01.2001) / Modif. 3 du 28.03.2006 (Modification Al. 1,2; entrée en vigueur au 01.10.2006; Abrogation Al. 3; entrée en vigueur au 01.10.2006)
-[^19]: Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1) et règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics (BLV 840.11.2)
-[^20]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^21]: Historique: Modif. 3 du 28.03.2006 (Modification Art. 24; entrée en vigueur au 01.10.2006)
-[^22]: Loi du 10.12.2013 sur le droit de timbre (BLV 652.11)
-[^23]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
-[^24]: Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1)
-[^25]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1-3; entrée en vigueur au 01.10.2006; Introduction Al. 4; entrée en vigueur au 01.10.2006)
-[^26]: Cette loi n'existe pas. Il s'agit en fait de l'art. 12 de la présente loi
-[^27]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006; Introduction Al. 2,3; entrée en vigueur au 01.10.2006)
-[^28]: Historique: Modif. 3 du 28.03.2006 (Introduction Art. 32a; entrée en vigueur au 01.10.2006)
-[^29]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^30]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^31]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 34; entrée en vigueur au 01.10.2006)
-[^32]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 37; entrée en vigueur au 01.10.2006)
-[^33]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 38; entrée en vigueur au 01.10.2006)
-[^34]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^16]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^17]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006; Introduction Al. 3; entrée en vigueur au 01.10.2006)
+[^18]: Historique: Modif. 3 du 28.03.2006 (Introduction Art. 22a; entrée en vigueur au 01.10.2006)
+[^19]: Historique: Modif. 1 du 04.07.2000 (Modification Al. 1,2; entrée en vigueur au 01.01.2001) / Modif. 3 du 28.03.2006 (Modification Al. 1,2; entrée en vigueur au 01.10.2006; Abrogation Al. 3; entrée en vigueur au 01.10.2006)
+[^20]: Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1) et règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics (BLV 840.11.2)
+[^21]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^22]: Historique: Modif. 3 du 28.03.2006 (Modification Art. 24; entrée en vigueur au 01.10.2006)
+[^23]: Loi du 10.12.2013 sur le droit de timbre (BLV 652.11)
+[^24]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+[^25]: Règlement du 24.07.1991 d'application de la loi du 09.09.1975 sur le logement (BLV 840.11.1)
+[^26]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1-3; entrée en vigueur au 01.10.2006; Introduction Al. 4; entrée en vigueur au 01.10.2006)
+[^27]: Cette loi n'existe pas. Il s'agit en fait de l'art. 12 de la présente loi
+[^28]: Historique: Modif. 3 du 28.03.2006 (Modification Al. 1; entrée en vigueur au 01.10.2006; Introduction Al. 2,3; entrée en vigueur au 01.10.2006)
+[^29]: Historique: Modif. 3 du 28.03.2006 (Introduction Art. 32a; entrée en vigueur au 01.10.2006)
+[^30]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^31]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^32]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 34; entrée en vigueur au 01.10.2006)
+[^33]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 37; entrée en vigueur au 01.10.2006)
+[^34]: Historique: Modif. 3 du 28.03.2006 (Abrogation Art. 38; entrée en vigueur au 01.10.2006)
 [^35]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 [^36]: Voir l'organigramme de l'Etat de Vaud
 [^37]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
