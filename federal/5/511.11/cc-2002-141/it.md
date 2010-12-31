@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Ordinanza del 10 aprile 2002 sul reclutamento (OREC)"
 short: "OREC"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20100101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,16 @@ sul reclutamento
 511.11
 
 (OREC)
-del 10 aprile 2002 (Stato 1° gennaio 2010)
+del 10 aprile 2002 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 8 capoversi 1 e 2, 16 capoverso 2, 41 capoverso 3,
-120 capoverso 1, 144 capoverso 1, 148h e 150 capoverso 1 della legge militare
+120 capoverso 1, 144 capoverso 1 e 150 capoverso 1 della legge militare
 del 3 febbraio 19951 (LM);
-visti gli articoli 19 capoverso 1 e 70 capoverso 1 della legge federale del
-17 giugno 19942 sulla protezione civile;
-visto l’articolo 79 capoverso 1 della legge del 6 ottobre 19953 sul servizio civile,
+visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20022
+sulla protezione della popolazione e sulla protezione civile;
+visto l’articolo 79 capoverso 1 della legge federale del 6 ottobre 19953
+sul servizio civile sostitutivo,4
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -55,24 +56,25 @@ una domanda d’ammissione al servizio militare non armato.
 
 2 Il reclutamento degli Svizzeri all’estero è disciplinato dall’ordinanza del 24 set-
 
-tembre 20044 sull’obbligo di prestare servizio militare degli Svizzeri all’estero e
-delle persone con doppia cittadinanza.5
+tembre 20045 sull’obbligo di prestare servizio militare degli Svizzeri all’estero e
+delle persone con doppia cittadinanza.6
 
 RU 2002 723
 1
 RS 510.10
 2
-[RU 1994 2626, 1995 1227 allegato n. 9, 1996 1445 all. n. 14. RU 2003 4187 art. 76
-n. 1 ]. Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione
-civile (RS 520.1).
+RS 520.1
 3
 RS 824.0
 4
-RS 511.13
+Nuovo testo giusta il n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 5
+RS 511.13
+6
 Nuovo testo giusta l’art. 7 dell’O del 24 set. 2004 sull’obbligo di prestare servizio
 militare degli Svizzeri all’estero e delle persone con doppia cittadinanza, in vigore
-dal 1° gen. 2005 (RS 511.13).
+dal 1° gen. 2005 (RU 2004 4357).
 
 1
 
@@ -83,7 +85,7 @@ Obbligo militare
 3 Il
 
 reclutamento delle candidate al Servizio della Croce Rossa è disciplinato
-dall’ordinanza del 19 ottobre 19946 sul Servizio della Croce Rossa.
+dall’ordinanza del 19 ottobre 19947 sul Servizio della Croce Rossa.
 Art. 2
 
 Obiettivi del reclutamento
@@ -106,12 +108,11 @@ trattare gli annunci di volontari per il servizio militare o il servizio di prot
 
 d.
 
-verificare l’idoneità delle persone soggette all’obbligo di leva al servizio
-militare o al servizio di protezione civile;
+verificare l’idoneità delle persone soggette all’obbligo di leva al servizio militare o al servizio di protezione civile;
 
 e.
 
-attribuire7 le persone soggette all’obbligo di leva all’esercito o alla protezione civile oppure renderne possibile l’ammissione al servizio civile;
+attribuire8 le persone soggette all’obbligo di leva all’esercito o alla protezione civile oppure renderne possibile l’ammissione al servizio civile;
 
 f.
 
@@ -136,8 +137,8 @@ centri di reclutamento regionali e le zone di reclutamento sono stabilite nell�
 
 integralmente o parzialmente al di fuori dei centri di reclutamento.
 
-6
 7
+8
 
 2
 
@@ -197,7 +198,10 @@ Oggetto della giornata informativa
 
 1 Nell’ambito della giornata informativa, i partecipanti sono informati segnatamente
 
-in merito:
+in merito:9
+
+9
+
 a.
 
 alle basi legali, ai compiti e agli impieghi dell’esercito, del servizio civile,
@@ -214,8 +218,20 @@ alla tassa d’esenzione dall’obbligo militare;
 
 d.
 
-allo svolgimento delle giornate di reclutamento.
+allo svolgimento delle giornate di reclutamento;
 
+Nuovo testo giusta il n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+
+3
+
+511.11
+
+Obbligo militare
+
+e.10 alle conseguenze di situazioni personali non ordinate secondo l’articolo 66
+capoverso 3 dell’ordinanza del 19 novembre 200311 concernente l’obbligo di
+prestare servizio militare (OOPSM).
 2 Nell’ambito della giornata informativa sono rilevati i dati personali necessari in
 
 vista delle giornate di reclutamento, segnatamente:
@@ -223,12 +239,7 @@ a.
 
 i dati relativi alla salute, mediante un questionario medico compilato in precedenza;
 
-3
-
-511.11
 b.
-
-Obbligo militare
 
 le date auspicate dai partecipanti per le giornate di reclutamento e l’inizio
 dell’istruzione militare.
@@ -248,7 +259,7 @@ in materia di protezione civile del loro Cantone di domicilio.
 
 a.
 
-lo Stato maggiore di condotta dell'esercito (SMCOEs)8, per quanto riguarda
+lo Stato maggiore di condotta dell'esercito (SMCOEs)12, per quanto riguarda
 il servizio militare;
 
 b.
@@ -259,19 +270,37 @@ civile.
 3 La domanda è accolta se non vi si oppone alcun motivo valido. Sono considerati
 
 motivi validi segnatamente:
-a.
-
-il superamento del limite massimo d’età stabilito dall’articolo 8 capoverso 2
-LM al momento dell’annuncio oppure prima della partecipazione alle giornate di reclutamento;
-
+a.13 il compimento del 25° anno d’età prima della fine dell’anno civile in cui la
+persona si è annunciata o avrebbe partecipato alle giornate di reclutamento, a
+meno che si dichiari disposta ad adempiere il totale obbligatorio di giorni di
+servizio d’istruzione come militare in ferma continuata entro la fine
+dell’anno civile in cui compirà 34 anni;
 b.
+
+10
+11
+12
+
+13
+
+4
 
 una manifesta inabilità al servizio;
 
-c.
+Introdotta dal n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+RS 512.21
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
+tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 
-un motivo d’esclusione ai sensi degli articoli 21–23 LM;
+511.11
 
+Reclutamento
+
+c.14 situazioni personali non ordinate secondo l’articolo 66 capoverso 3
+OOPSM15;
 d.
 
 i bisogni dell’esercito o della protezione civile.
@@ -286,20 +315,8 @@ Chiamata
 Sono chiamate a partecipare alle giornate di reclutamento:
 a.
 
-8
-
-4
-
 tutte le persone soggette all’obbligo di leva che nell’anno in corso compiono
 i 19 anni;
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
-
-511.11
-
-Reclutamento
 
 b.
 
@@ -312,6 +329,24 @@ c.
 le persone soggette all’obbligo di leva più giovani, che hanno compiuto i
 18 anni e desiderano assolvere anticipatamente la scuola reclute.
 
+Art. 8a16
+
+Motivi di non reclutamento
+
+1 Lo Stato maggiore di condotta dell’esercito esamina:
+
+a.
+
+se sussistono motivi per un non reclutamento secondo l’articolo 21 capoverso 1 LM;
+
+b.
+
+le domande di ammissione secondo l’articolo 21 capoverso 2 LM.
+
+2 Provvede a una prassi decisionale uniforme.
+3 La procedura è retta dalla legge federale del 20 dicembre 196817 sulla procedura
+amministrativa.
+
 Art. 9
 
 Differimento della partecipazione alle giornate di reclutamento
@@ -323,14 +358,32 @@ sono presentate al comando di circondario del Cantone di domicilio.
 
 sino al compimento del 22º anno d’età; dopodichè possono essere autorizzati soltanto differimenti di un anno al massimo e unicamente se una partecipazione non è
 possibile per motivi medici. Nell’anno in cui la persona soggetta all’obbligo di leva
+
+14
+15
+16
+17
+
+Nuovo testo giusta il n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+RS 512.21
+Introdotto dal n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+RS 172.021
+
+5
+
+511.11
+
+Obbligo militare
+
 compie i 25 anni, la partecipazione può essere differita soltanto all’interno di tale
-anno.9
+anno.18
 2 Se la domanda di differimento è accolta, deve essere contemporaneamente stabilita
 
 una nuova data per la partecipazione alle giornate di reclutamento.
 3 Del rimanente, per il differimento della partecipazione alle giornate di reclutamen-
 
-to sono applicabili le prescrizioni dell’O del 19 novembre 200310 concernente l'obbligo di prestare servizio militare (OOPSM).11
+to sono applicabili le prescrizioni dell’OOPSM19.20
 Art. 10
 
 Durata e computo
@@ -356,33 +409,27 @@ ritorno.
 
 4 Chi è licenziato anticipatamente senza un apprezzamento completo dell’idoneità al
 
-servizio deve ripetere integralmente le giornate di reclutamento.12
+servizio deve ripetere integralmente le giornate di reclutamento.21
+5 Del rimanente, per il computo delle giornate di reclutamento e per il licenziamento
 
-9
-10
-11
-12
-
-Introdotto dall’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RS 511.22). Nuovo
-testo giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007 (RU 2007 389).
-RS 512.21
-Introdotto dall’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RS 511.22).
-Introdotto dall’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RS 511.22).
-
-5
-
-511.11
-
-Obbligo militare
-
-5 Del rimanente, per il computo delle giornate di reclutamento sono applicabili le
-prescrizioni dell’OOPSM13.14
-
+per motivi particolari sono applicabili gli articoli 12 e 25 OOPSM22.23
 Art. 11
 
 Oggetto delle giornate di reclutamento
 
 Durante le giornate di reclutamento:
+
+18
+
+19
+20
+
+21
+22
+23
+
+6
+
 a.
 
 è valutato il profilo attitudinale delle persone soggette all’obbligo di leva;
@@ -395,10 +442,26 @@ c.
 
 sono fornite informazioni in merito all’istruzione dei quadri e alle funzioni
 di quadro dell’esercito e della protezione civile;
+Introdotto dall’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RU 2004 5299).
+Nuovo testo giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
+(RU 2007 389).
+RS 512.21
+Introdotto dall’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RU 2004 5299).
+Nuovo testo giusta il n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+Introdotto dall’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RU 2004 5299).
+RS 512.21
+Introdotto dall’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RU 2004 5299).
+Nuovo testo giusta il n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
+
+511.11
+
+Reclutamento
 
 d.
 
-le persone soggette all’obbligo di leva sono attribuite15 all’esercito o alla
+le persone soggette all’obbligo di leva sono attribuite24 all’esercito o alla
 protezione civile oppure sono affidate alle autorità d’ammissione al servizio
 civile o sono dichiarate inabili al servizio;
 
@@ -406,7 +469,7 @@ e.
 
 sono stabiliti la data d’inizio e il luogo dell’istruzione militare, dell’istruzione di protezione civile o del primo servizio civile.
 
-Art. 1216
+Art. 1225
 
 Profilo attitudinale
 
@@ -414,12 +477,8 @@ Profilo attitudinale
 
 leva sono sottoposte, nell’ambito di procedure di test, a esami e accertamenti riguardanti:
 
-13
-14
-15
-16
-
-6
+24
+25
 
 a.
 
@@ -440,25 +499,13 @@ loro inclinazioni;
 
 d.
 
-la loro psiche: lo stato di salute psichica, il grado di assenza di disturbi
-ansiosi, di autoconsapevolezza e di resistenza allo stress, nonché la stabilità
+la loro psiche: lo stato di salute psichica, il grado di assenza di disturbi ansiosi, di autoconsapevolezza e di resistenza allo stress, nonché la stabilità
 emotiva e la socievolezza;
 
 e.
 
 la loro competenza sociale: il comportamento e la sensibilità di cui le persone soggette all’obbligo di leva danno prova nella società, nella comunità e
 nel gruppo;
-RS 512.21
-Introdotto dall’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RS 511.22).
-Nuova espr. giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
-(RU 2007 389). Di detta modifica é stato tenuto conto in tutto il presente testo
-Nuovo testo giusta l’all. 3 dell’O del 24 nov. 2004 concernente l’apprezzamento medico
-dell’idoneità al servizio e dell’idoneità a prestare servizio, in vigore dal 1° gen. 2005
-(RS 511.12).
-
-511.11
-
-Reclutamento
 
 f.
 
@@ -472,13 +519,25 @@ il loro potenziale di base per funzioni di quadro:
 2. per un impiego come sottufficiali superiori o ufficiali,
 3. l’idoneità di base dei quadri alla funzione di quadro a contratto temporaneo.
 
+Nuova espr. giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
+(RU 2007 389). Di detta mod. é tenuto conto in tutto il presente testo
+Nuovo testo giusta l’all. 3 dell’O del 24 nov. 2004 concernente l’apprezzamento medico
+dell’idoneità al servizio e dell’idoneità a prestare servizio, in vigore dal 1° gen. 2005
+(RU 2004 4955).
+
+7
+
+511.11
+
+Obbligo militare
+
 2 Per funzioni speciali che pongono esigenze elevate alle persone soggette
 all’obbligo di leva per quanto concerne le attitudini fisiche, intellettuali e psichiche
 nonché la formazione preliminare, possono essere eseguiti ulteriori esami attitudinali
 e speciali. Gli esami hanno luogo durante le giornate di reclutamento, sempre che le
 condizioni locali e il tempo a disposizione lo consentano.
 
-Art. 12a17
+Art. 12a26
 
 Accertamenti, esami e analisi
 
@@ -495,7 +554,12 @@ le tabelle di valutazione;
 
 c.
 
-gli esami speciali.
+gli esami speciali;
+
+d.27
+
+quale procedura di controllo secondo gli articoli 10–12 dell’ordinanza del
+19 dicembre 200128 sui controlli di sicurezza relativi alle persone è applicabile alle persone soggette all’obbligo di leva a dipendenza della propria funzione.
 
 2 Tutti gli accertamenti devono essere articolati in maniera da consentire all’autorità
 
@@ -517,54 +581,59 @@ b.
 
 gli esami da sostenere e le tabelle di valutazione.
 
-Art. 12b18
+Art. 12b29
 
 Profilo attitudinale per il servizio di promovimento della pace
 
 I contenuti degli esami per il reclutamento in vista del servizio di promovimento
 della pace corrispondono ai contenuti degli esami del profilo attitudinale in virtù
+dell’articolo 12, tenendo conto dei requisiti specifici per l’impiego nel servizio di
+promovimento della pace.
 
-17
+26
 
-18
+27
+28
+29
+
+8
 
 Introdotto dall’all. 3 dell’O del 24 nov. 2004 concernente l’apprezzamento medico
 dell’idoneità al servizio e dell’idoneità a prestare servizio, in vigore dal 1° gen. 2005
-(RS 511.12).
+(RU 2004 4955).
+Introdotto dal n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+RS 120.4
 Introdotto dall’all. 3 dell’O del 24 nov. 2004 concernente l’apprezzamento medico
 dell’idoneità al servizio e dell’idoneità a prestare servizio, in vigore dal 1° gen. 2005
-(RS 511.12).
-
-7
+(RU 2004 4955).
 
 511.11
 
-Obbligo militare
+Reclutamento
 
-dell’articolo 12, tenendo conto dei requisiti specifici per l’impiego nel servizio di
-promovimento della pace.
 Art. 13
 
 Idoneità al servizio
 
-1 Chi, sulla base del proprio profilo attitudinale, soddisfa i requisiti per il servizio
+1 È abile al servizio militare la persona che, sulla base del proprio profilo attitudina-
 
-militare è abile al servizio militare.
-2 Chi, sulla base del proprio profilo attitudinale, non soddisfa i requisiti per il servi-
-
-zio militare, ma soddisfa i requisiti per il servizio di protezione civile, è idoneo al
+le, soddisfa i requisiti per il servizio militare e riguardo alla quale non sussiste alcun
+motivo per un non reclutamento secondo l’articolo 21 capoverso 1 LM né alcun
+motivo d’impedimento per la cessione dell’arma personale secondo l’articolo 113
+LM.30
+2 Chi, sulla base del proprio profilo attitudinale, non soddisfa i requisiti per il servizio militare, ma soddisfa i requisiti per il servizio di protezione civile, è idoneo al
 servizio di protezione civile.
 3 È dichiarato inabile al servizio chi non soddisfa né i requisiti per il servizio militare
 
 né quelli per il servizio di protezione civile.
 4 La valutazione dell’idoneità medica al servizio militare o al servizio di protezione
 
-civile si fonda sull’ordinanza del 9 settembre 199819 concernente l’apprezzamento
-medico dell’idoneità al servizio e dell’idoneità a prestare servizio nonché sull’ordinanza del 5 dicembre 200320 sull’apprezzamento medico delle persone soggette
-all’obbligo di prestare servizio di protezione civile.21
+civile si fonda sull’ordinanza del 9 settembre 199831 concernente l’apprezzamento
+medico dell’idoneità al servizio e dell’idoneità a prestare servizio nonché sull’ordinanza del 5 dicembre 200332 sull’apprezzamento medico delle persone soggette
+all’obbligo di prestare servizio di protezione civile.33
 Art. 14
 
-Attribuzione22 delle persone soggette all’obbligo di leva
+Attribuzione34 delle persone soggette all’obbligo di leva
 
 1 Sono attribuite all’esercito le persone abili al servizio militare; è fatta salva l’am-
 
@@ -572,7 +641,7 @@ missione al servizio civile.
 2 Sono attribuite alla protezione civile le persone idonee al servizio di protezione
 
 civile.
-3 I volontari sono attribuiti23 all’organizzazione per la quale sono stati dichiarati
+3 I volontari sono attribuiti35 all’organizzazione per la quale sono stati dichiarati
 
 idonei al servizio e si sono annunciati.
 Art. 15
@@ -583,46 +652,49 @@ Attribuzione a una funzione
 
 fine del reclutamento le persone soggette all’obbligo di leva attribuite
 all’esercito o alla protezione civile sono attribuite a una funzione dell’esercito o
-della protezione civile. Per l’attribuzione sono considerati:24
-a.
+della protezione civile. Per l’attribuzione sono considerati:36
 
-19
+30
+31
 
-20
-21
-22
-23
-24
+32
+33
+34
+35
+36
 
-8
-
-il profilo attitudinale della persona soggetta all’obbligo di leva;
-
+Nuovo testo giusta il n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5971).
 [RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1]. Ora: l’O del
 24 nov. 2004 concernente l’apprezzamento medico dell’idoneità al servizio e
-dell’idoneità a prestare servizio (RS 511.12).
+dell’idoneità a prestare servizio (RU 2004 4955).
 RS 520.15
 Nuovo testo giusta l’art. 24 dell’O del 5 dic. 2003 sull’apprezzamento medico delle
-persone soggette all’obbligo di prestare servizio di protezione civile (RS 520.15).
+persone soggette all’obbligo di prestare servizio di protezione civile (RU 2003 5179).
 Nuova espr. giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
-(RU 2007 389). Di detta modifica é stato tenuto conto in tutto il presente testo
+(RU 2007 389). Di detta mod. é tenuto conto in tutto il presente testo
 Nuova espr. giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
 (RU 2007 389).
 Nuovo testo giusta il n. III 2 dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5099).
 
-Reclutamento
+9
 
 511.11
+a.
 
-b.25 il profilo delle esigenze delle singole funzioni dell’esercito e della protezione civile;
-c.26 i bisogni dell’esercito e della protezione civile;
+Obbligo militare
+
+il profilo attitudinale della persona soggetta all’obbligo di leva;
+
+b.37 il profilo delle esigenze delle singole funzioni dell’esercito e della protezione civile;
+c.38 i bisogni dell’esercito e della protezione civile;
 d.
 
 nella misura del possibile, gli interessi della persona soggetta all’obbligo di
 leva;
 
-e.27 nella misura del possibile, le capacità che la persona soggetta all’obbligo di
+e.39 nella misura del possibile, le capacità che la persona soggetta all’obbligo di
 leva ha acquisito in corsi d’istruzione premilitare.
 2 L’attribuzione avviene sulla base di un colloquio di reclutamento tra la persona
 
@@ -630,7 +702,7 @@ soggetta all’obbligo di leva e un rappresentante del centro di reclutamento, d
 quale le possibilità di attribuzione sono discusse in funzione dei pertinenti criteri.
 3 L’attribuzione, la data d’inizio e il luogo dell’istruzione sono comunicati per scritto
 alla persona soggetta all’obbligo di leva immediatamente dopo il colloquio di reclutamento.
-4 ...28
+4 …40
 
 Sezione 4: Chiamata in servizio per la scuola reclute
 Art. 16
@@ -643,31 +715,31 @@ circondario del Cantone di domicilio.
 essere contemporaneamente stabilita una nuova data per la scuola reclute.
 4 Del rimanente, per il differimento della scuola reclute sono applicabili le prescri-
 
-zioni dell’OOPSM29.30
+zioni dell’OOPSM41.42
 
-25
-26
-27
-28
-29
-30
+37
+38
+39
+40
+41
+42
+
+10
 
 Nuovo testo giusta il n. III 2 dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5099).
 Nuovo testo giusta il n. III 2 dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5099).
 Introdotta dall’art. 9 n. 1 dell’O del 26 nov. 2003 concernente l’istruzione premilitare,
-in vigore dal 1° gen. 2004 (RS 512.15).
+in vigore dal 1° gen. 2004 (RU 2003 4599).
 Abrogato dal n. III 2 dell’O del 9 nov. 2005, con effetto dal 1° gen. 2006
 (RU 2005 5099).
 RS 512.21
-Nuovo testo giusta l’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RS 511.22).
-
-9
+Nuovo testo giusta l’art. 44 dell’O del 10 dic. 2004 sui controlli militari (RU 2004 5299).
 
 511.11
 
-Obbligo militare
+Reclutamento
 
 Capitolo 3: Servizio militare non armato per motivi di coscienza
 Sezione 1: Domanda
@@ -731,11 +803,11 @@ a partecipare alle ispezioni.
 tenuto a prestare servizio militare con l’arma, fintanto che la sua domanda non sia
 stata accolta.
 
-10
+11
 
 511.11
 
-Reclutamento
+Obbligo militare
 
 Sezione 2: Trattazione della domanda
 Art. 20
@@ -764,7 +836,7 @@ Art. 21
 
 Procedura
 
-1 La procedura è retta dalla legge federale del 20 dicembre 196831 sulla procedura
+1 La procedura è retta dalla legge federale del 20 dicembre 196843 sulla procedura
 
 amministrativa, nella misura in cui la presente ordinanza non disponga diversamente.
 2 L’autorità di decisione sente i richiedenti. Può chiedere informazioni, documenti e
@@ -793,28 +865,28 @@ notifica scritta.
 3 Su proposta delle autorità militari cantonali, esso nomina i membri della commis-
 
 sione per un periodo di quattro anni.
-4 ...32
+4 …44
 
-31
-32
+43
+44
+
+12
 
 RS 172.021
 Abrogato dal n. II 35 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
 del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
 effetto dal 1° gen. 2007 (RU 2006 4705).
 
-11
-
 511.11
 
-Obbligo militare
+Reclutamento
 
 Sezione 3: Effetti dell’autorizzazione
 Art. 23
 
 Incorporazione
 
-Chi è stato ammesso a prestare il servizio militare non armato è attribuito33 a una
+Chi è stato ammesso a prestare il servizio militare non armato è attribuito45 a una
 funzione che non richiede il porto di un’arma personale.
 Art. 24
 
@@ -859,35 +931,41 @@ la loro psiche;
 
 e.
 
-la loro competenza sociale.
+la loro competenza sociale;
 
+f.46 la loro situazione personale secondo l’articolo 66 capoverso 3 OOPSM47.
 2 Il DDPS disciplina i contenuti degli esami e degli accertamenti. Può ordinare
 
 ulteriori esami e accertamenti necessari per l’impiego speciale nel servizio di promovimento della pace.
+
+45
+46
+47
+
+Nuova espr. giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
+(RU 2007 389).
+Introdotta dal n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+RS 512.21
+
+13
+
+511.11
+
+Obbligo militare
+
 3 I Cantoni possono far partecipare i candidati a funzioni di quadro della protezione
 
 civile agli esami e agli accertamenti di cui al capoverso 1.
 4 I giorni necessari al rilevamento dell’idoneità per una funzione di quadro, nei quali
 
 i candidati devono presentarsi personalmente, sono considerati come servizio
-33
-
-12
-
-Nuova espr. giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
-(RU 2007 389).
-
-511.11
-
-Reclutamento
-
 d’istruzione, eccezion fatta per il rilevamento dell’idoneità alla funzione di quadro a
 contratto temporaneo.
 5 I giorni necessari per il rilevamento dell’idoneità al servizio di promovimento della
 
 pace non sono considerati come servizio d’istruzione o servizio civile.
 
-Capitolo 5: 34 ...
+Capitolo 5: 48 …
 Art. 27 e 27a
 
 Capitolo 6: Disposizioni finali
@@ -917,15 +995,29 @@ Abrogazione e modifica del diritto vigente
 
 a.
 
-l’ordinanza del 17 agosto 199435 concernente il reclutamento delle persone
+l’ordinanza del 17 agosto 199449 concernente il reclutamento delle persone
 soggette all’obbligo di leva;
 
 b.
 
-l’ordinanza del 16 settembre 199636 sul servizio militare non armato per
-motivi di coscienza.
+l’ordinanza del 16 settembre 199650 sul servizio militare non armato per motivi di coscienza.
 
 2 Le modifiche del diritto vigente sono disciplinate nell’allegato 2.
+
+48
+49
+50
+
+14
+
+Abrogata dal n. 3 dell'all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
+con effetto dal 1° gen. 2010 (RU 2009 6667).
+[RU 1994 2446, 1996 2676 art. 14 3270, 1999 2893, 2000 1227 all. n. II 12]
+[RU 1996 2676]
+
+511.11
+
+Reclutamento
 
 Art. 30
 
@@ -933,22 +1025,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2002.
 
-34
-35
-36
-
-Abrogata dal n. 3 dell'all. 36 dell'O del 16 dic. 2009 sui sistemi d’informazione militari,
-con effetto dal 1° gen. 2010 (RS 510.911).
-[RU 1994 2446, 1996 2676 art. 14 3270, 1999 2893, 2000 1227 all. n. II 12]
-[RU 1996 2676]
-
-13
+15
 
 511.11
 
 Obbligo militare
 
-Allegato 137
+Allegato 151
 (art. 3 cpv. 1)
 
 Ubicazioni dei centri di reclutamento e zone di reclutamento
@@ -996,9 +1079,9 @@ Germanofoni dei Cantoni di Svitto,
 Glarona, Appenzello Esterno, Appenzello
 Interno, San Gallo e Grigioni
 
-37
+51
 
-14
+16
 
 Lingua
 
@@ -1021,152 +1104,23 @@ Ginevra e Giura
 Nuovo testo giusta il n. II dell’O del 31 gen. 2007, in vigore dal 1° gen. 2008
 (RU 2007 389).
 
-511.11
-
 Reclutamento
 
+511.11
 Allegato 2
 (art. 29 cpv. 2)
 
 Modifica del diritto vigente
-Le seguenti ordinanze sono modificate come segue:
+…52
 
-1. Ordinanza del 13 dicembre 199938 sull’organizzazione del
-Dipartimento federale della difesa, della protezione della popolazione
-e dello sport (OOrg-DDPS)
-Art. 7 lett. a n. 1
-...
+52
 
-2. Ordinanza del 21 ottobre 1987 39 sul promovimento della ginnastica
-e dello sport
-Art. 35 cpv. 2
-...
-
-3. Ordinanza del 9 settembre 1998 40 concernente l’apprezzamento
-medico dell’idoneità al servizio e dell’idoneità a prestare servizio
-Art. 9 cpv. 2 e 3
-...
-Art. 14 cpv. 2 lett. a
-...
-Art. 16 cpv. 1 lett. a e b frase introduttiva
-Concerne soltanto il testo tedesco.
-Art. 18 cpv. 1
-...
-38
-39
-40
-
-[RU 2000 330, 2001 124 art. 12 cpv. 1, 2002 723 all. 2 n. 1 1453, 2003 237.
-RU 2003 1808 art. 17 cpv. 1]
-RS 415.01. La modifica qui appresso é inserita nell’O menzionata.
-[RU 1998 2656, 2002 723 all. 2 n. 3. RU 2004 4955 art. 17 cpv. 1].
-
-15
-
-511.11
-
-Obbligo militare
-
-Art. 22 lett. a
-...
-Art. 25 lett. a
-...
-Art. 40 cpv. 1 lett. a n. 2–3, lett. b n. 2–5, lett. c n. 2–4 e 6
-Abrogati
-Art. 40 cpv. 3
-...
-Art. 41
-
-Cambiamento di funzione e d’attribuzione
-
-1 Concerne soltanto il testo tedesco e francese.
-
-...
-Appendice 2 lett. A n. 2–3, B n. 2–5, C n. 2–4 e 6
-Abrogati
-
-4. Ordinanza del 20 settembre 1999 41 concernente la durata
-dell’obbligo di prestare servizio militare, i servizi d’istruzione nonché le
-promozioni e mutazioni nell’esercito
-Art. 2 cpv. 1 lett. b
-...
-Art. 4 cpv. 2
-...
-Art. 45 cpv. 2 lett. d
-...
-
-41
-
-16
-
-[RU 1999 2903, 2001 190 2197 all. n. II 7. RU 2003 4609 art. 84 lett. a]
-
-Reclutamento
-
-511.11
-
-Art. 60 cpv. 1–4
-...
-2 Concerne soltanto il testo tedesco.
-
-...
-Appendice 6
-Competenza e procedura per la chiamata
-Sezione 2:
-Competenza e procedura
-N . 1 colonne 2 e 4
-...
-Appendice 7
-Procedura e competenze per il differimento del servizio
-e il servizio anticipato
-N. 1 colonne 3, 4, 5 e 7
-...
-
-5. Ordinanza del 16 novembre 1994 42 sull’organizzazione dell’esercito
-(OOE)
-Art. 12 cpv. 3
-...
-Art. 35 cpv. 2 lett. f
-...
-
-6. Ordinanza del 19 ottobre 1994 43 sulla protezione civile
-Art. 19b
-...
-Art. 19c
-...
-42
-43
-
-[RU 1995 706, 1996 163 I-III, 2000 85 2860, 2001 3333. RU 2003 4731 art. 8 lett. a]
-[RU 1994 2646, 1997 2779 II 33 2833 art. 67, 1998 2677, 1999 4 art. 28 cpv. 1.
-RU 2003 5147 art. 42 lett. a]
+Le modifiche possono essere consultate alla RU 2002 723.
 
 17
 
 511.11
 
-Obbligo militare
-
-7. Ordinanza del 10 novembre 1993 44 sull’assicurazione militare
-(OAM)
-Art. 28 cpv. 1
-...
-
-8. Ordinanza del 24 dicembre 1959 45 sulle indennità per perdita di
-guadagno (OIPG)
-Titolo prima dell’art. 12b
-
-III. Indennità per le giornate di reclutamento e i servizi di avanzamento
-Art. 12b
-...
-
-44
-45
-
 18
 
-RS 833.11. La modifica qui appresso é inserita nell’O menzionata.
-[RU 1959 2240, 1964 332, 1969 324, 1973 2153, 1976 63, 1978 420, 1981 1020 art. 5,
-1983 919 art. 5, 1987 1397, 1989 1233, 1990 1108, 1991 2123, 1992 1842, 1994 2177,
-1996 2685 appendice 3 n. 9, 1999 1854, 2002 3350 3942, 2003 5215 n. II, 2004 4377.
-RU 2005 1251 art. 44 lett. a]
+Obbligo militare
