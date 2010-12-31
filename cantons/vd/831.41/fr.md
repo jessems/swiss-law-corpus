@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.41"
 title: "LOI sur les Retraites Populaires"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8974c0b0-6e91-4f8c-bef3-d8f7c66a7deb/html"
+version: "2011-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ad58e2c3-a650-4634-84a2-2caa90229a9e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23231"
 format: "portal-html"
 ---
@@ -83,9 +83,9 @@ décrète
 
 <sup>2</sup> Un expert technique est chargé de contrôler le bilan technique annuel. Il établit un rapport qu'il adresse au Conseil d'Etat.
 
-<sup>3</sup> En cas de découvert du bilan technique, l'article 12, lettre g) s'applique. Le montant nécessaire est d'abord prélevé sur le fonds de compensation. En cas d'insuffisance du fonds, l'Etat supporte l'intérêt du découvert à un taux supérieur de ¼ % au taux technique.
+<sup>3</sup> …
 
-<sup>4</sup> En contrepartie du risque assumé selon l'alinéa 3 ci-dessus, les RP versent à l'Etat une contribution annuelle correspondant à 0.25% de la différence entre le montant de la réserve de fluctuation de valeurs nécessaire et celui de la réserve effective au bouclement des comptes de l'exercice précédent. Le Conseil d'Etat règle les modalités, après consultation des RP.
+<sup>4</sup> …
 
 ###### Art. 11a Mesures[^4]
 
@@ -118,7 +118,7 @@ décrète
 
 <sup>1</sup> Les RP sont administrées par un conseil d'administration composé d'un président et de six membres nommés par le Conseil d'Etat pour quatre ans et rééligibles.
 
-<sup>2</sup> Leur mandat ne peut être prolongé au-delà de l'année où ils atteignent leur 65e anniversaire ; sa durée est limitée à seize ans. Les années passées au conseil d'administration par un conseiller d'Etat en exercice ne sont pas prises en compte.
+<sup>2</sup> Leur mandat ne peut être prolongé au-delà de l'année où ils atteignent leur 70e anniversaire ; sa durée est limitée à seize ans. Les années passées au conseil d'administration par un Conseiller d'Etat en exercice ne sont pas prises en compte.
 
 <sup>3</sup> Le conseil d'administration s'organise lui-même notamment en désignant son vice-président et son secrétaire. Ce dernier peut être pris en dehors des membres du conseil.
 
