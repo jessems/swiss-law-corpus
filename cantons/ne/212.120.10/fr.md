@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120.10"
 title: "Loi sur le partenariat enregistré"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/56678/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/56679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10722"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le partenariat enregistré
 
 Etat au
 er
-1 janvier 2007
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 8 de la Constitution fédérale de la Confédération suisse, du 18 avril
@@ -73,7 +73,9 @@ L'un des partenaires doit avoir son domicile civil dans le canton.
 Sous réserve des dispositions de la section 2 du présent chapitre, chacun des
 partenaires doit établir qu'il n'est ni marié ni déjà lié par une déclaration de
 partenariat, en Suisse ou à l'étranger.
-FO 2004 No 10
+o
+
+FO 2004 N 10
 1)
 RS 101
 2)
@@ -136,14 +138,13 @@ Section 3: Procédure
 Réception de la
 déclaration
 
-Art. 9 La déclaration de partenariat est reçue en la forme authentique par un
-notaire habilité à instrumenter dans le canton.
-
 Registre cantonal
 des partenariats
 1. Déclaration de
 partenariat
 
+Art. 9 La déclaration de partenariat est reçue en la forme authentique par un
+notaire habilité à instrumenter dans le canton.
 Art. 10 1La chancellerie d'Etat tient un registre cantonal des déclarations de
 partenariat ou de leur reconnaissance.
 2
@@ -280,12 +281,12 @@ CHAPITRE 5
 Voies de droit
 Recours
 
-Art. 22 1Les décisions de la chancellerie d'Etat peuvent faire l'objet d'un
-recours au Tribunal administratif.
+Art. 225) 1Les décisions de la chancellerie d'Etat peuvent faire l'objet d'un
+recours au Tribunal cantonal.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+administratives (LPJA), du 27 juin 19796).
 
 CHAPITRE 6
 Dispositions transitoires et finales
@@ -312,45 +313,30 @@ Le Conseil d'Etat règle les modalités d'application de la présente loi.
 
 Il arrête les divers émoluments et débours de chancellerie y relatifs.
 
-Modification du
-Art. 25 La loi instituant un impôt sur les successions et sur les donations
-droit antérieur
-entre vifs, du 1er octobre 20026), est modifiée comme suit:
-1. Loi instituant un
-impôt sur les
-successions et
-Art. 9, al. 1, let. a7)
-sur les
-donations entre
-vifs
 5)
 6)
-7)
 
 4
 
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.130
-RSN 633.0
-Texte inséré dans ladite L
 
 212.120.10
-Le code de procédure civile, du 30 septembre 19918), est modifié
-comme suit:
+Modification du
+Art. 25 La loi instituant un impôt sur les successions et sur les donations
+droit antérieur
+entre vifs, du 1er octobre 20027), est modifiée comme suit:
+1. Loi instituant un
+impôt sur les
+successions et
+Art. 9, al. 1, let. a8)
+sur les
+donations entre
+vifs
 
-2. Code de
-Art. 26
-procédure civile
-
-Art. 236, al. 1, let. d (nouvelle)9)
-3. Code de
-procédure
-pénale
-neuchâtelois
-
-Art. 27 Le code de procédure pénale neuchâtelois, du 19 avril 194510), est
-modifié comme suit:
-Art. 147, al. 1, ch. 111)
-
+Art. 26 à 279)
 4. Loi sur la
 procédure et la
 juridiction
@@ -358,16 +344,15 @@ administratives
 (LPJA)
 
 Art. 28 La loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 197912), est modifiée comme suit:
-Art. 16, let. a13)
+juin 197910), est modifiée comme suit:
+Art. 16, let. a11)
 
 5. Loi concernant Art. 29 La loi concernant la perception de droits de mutation sur les transferts
-la perception de
-immobiliers, du 20 novembre 199114), est modifiée comme suit:
+la perception de immobiliers, du 20 novembre 199112), est modifiée comme suit:
 droits de
 mutation sur les
 transferts
-Art. 8, let. f15)
+Art. 8, let. f13)
 immobiliers
 6. Loi concernant
 la Caisse de
@@ -377,7 +362,7 @@ Neuchâtel
 (LCP)
 
 Art. 30 La loi concernant la Caisse de pensions de l'Etat de Neuchâtel (LCP),
-du 19 mars 199016), est modifiée comme suit:
+du 19 mars 199014), est modifiée comme suit:
 
 Référendum
 facultatif
@@ -389,7 +374,7 @@ entrée en vigueur
 
 Art. 32
 
-Art. 58a (nouveau)17)
+Art. 58a (nouveau)15)
 
 1
 
@@ -402,41 +387,42 @@ Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 Loi promulguée par le Conseil d'Etat le 23 juin 2004. L'entrée en vigueur est
 fixée avec effet au 1er juillet 2004.
 
-8)
+7)
 
-RSN 251.1
-Texte inséré dans ledit code
+RSN 633.0
+Texte inséré dans ladite L
+9)
+er
+Abrogés par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 10)
-RSN 322.0
-11)
-Texte inséré dans ledit code
-12)
 RSN 152.130
+11)
+Texte inséré dans ladite L
+12)
+RSN 635.0
 13)
 Texte inséré dans ladite L
 14)
-RSN 635.0
+RSN 152.551
 15)
 Texte inséré dans ladite L
-16)
-RSN 152.551
-17)
-Texte inséré dans ladite L
-9)
+8)
 
 5
 
 212.120.10
 
-LOI SUR LE PARTENARIAT ENREGISTRE
+LOI SUR LE PARTENARIAT ENREGISTRÉ
 TABLE DES MATIERES
 Articles
 
 CHAPITRE 1
 
 Dispositions générales
-But et objet .............................................................
-Principes .................................................................
+But et objet ................................................................................
+1
+Principes ....................................................................................
+2
 
 CHAPITRE 2
 
@@ -446,114 +432,103 @@ enregistrement
 Section 1
 
 Conditions et empêchements
-Conditions ..............................................................
-Pièces à produire ...................................................
-Empêchements .......................................................
+Conditions .................................................................................
+3
+Pièces à produire .......................................................................
+4
+Empêchements ..........................................................................
+5
 
 Section 2
-
-16
-17
-18
-19
-20
-21
-22
-
-Dispositions transitoires et finales
-Durée de la vie commune .......................................
-Conseil d'Etat .........................................................
-Modification du droit antérieur
-
-6
-
-14
-15
-
-Voies de droit
-Recours ..................................................................
-
-CHAPITRE 6
-
-10
-11
-12
-13
-
-Fin du partenariat enregistré et radiation
-Principe ..................................................................
-Fin du partenariat
-1. Requête commune ............................................
-2. Requête unilatérale ............................................
-Radiation du partenariat .........................................
-Effets de la radiation du partenariat ........................
-Avance des frais .....................................................
-
-CHAPITRE 5
-
-9
-
-Effets du partenariat enregistré
-Relations entre partenaires et l'Etat .......................
-Relations entre partenaires ....................................
-
-CHAPITRE 4
-
-6
-7
-8
-
-Procédure
-Réception de la déclaration ....................................
-Registre cantonal des partenariats
-1. Déclaration de partenariat .................................
-2. Partenariats reconnus ........................................
-Attestation d'inscription ...........................................
-Accessibilité ............................................................
-
-CHAPITRE 3
-
-3
-4
-5
 
 Reconnaissance et enregistrement des
 déclarations de partenariat ou des mariages entre
 couples de même sexe enregistrés en Suisse ou
 à l'étranger
-Reconnaissance .....................................................
-Enregistrement .......................................................
-Durée d'enregistrement ..........................................
+Reconnaissance ........................................................................
+6
+Enregistrement ..........................................................................
+7
+Durée d'enregistrement .............................................................
+8
 
 Section 3
 
-1
-2
+Procédure
+Réception de la déclaration .......................................................
+9
+Registre cantonal des partenariats
+1. Déclaration de partenariat .....................................................
+10
+2. Partenariats reconnus ...........................................................
+11
+Attestation d'inscription ..............................................................
+12
+Accessibilité ...............................................................................
+13
 
+CHAPITRE 3
+
+Effets du partenariat enregistré
+Relations entre partenaires et l'Etat ...........................................
+14
+Relations entre partenaires ........................................................
+15
+
+CHAPITRE 4
+
+Fin du partenariat enregistré et radiation
+Principe .....................................................................................
+16
+Fin du partenariat
+1. Requête commune ................................................................
+17
+2. Requête unilatérale ...............................................................
+18
+Radiation du partenariat ............................................................
+19
+Effets de la radiation du partenariat ...........................................
+20
+Avance des frais ........................................................................
+21
+
+CHAPITRE 5
+
+Voies de droit
+Recours .....................................................................................
+22
+
+CHAPITRE 6
+
+Dispositions transitoires et finales
+Durée de la vie commune ..........................................................
 23
+Conseil d'Etat ............................................................................
 24
+Modification du droit antérieur
+
+6
 
 212.120.10
 1. Loi instituant un impôt sur les successions et
-sur les donations entre vifs ................................
-2. Code de procédure civile ...................................
-3. Code de procédure pénale neuchâtelois ...........
-4. Loi sur la procédure et la juridiction
-administratives (LPJA) .......................................
-5. Loi concernant la perception de droits de
-mutation sur les transferts immobiliers ..............
-6. Loi concernant la Caisse de pensions de l'Etat
-de Neuchâtel (LCP) ...........................................
-Référendum facultatif .............................................
-Publication et entrée en vigueur .............................
-
+sur les donations entre vifs ....................................................
 25
+2. Abrogé ..................................................................................
 26
+3. Abrogé ..................................................................................
 27
+4. Loi sur la procédure et la juridiction
+administratives (LPJA) ..........................................................
 28
+5. Loi concernant la perception de droits de
+mutation sur les transferts immobiliers ..................................
 29
+6. Loi concernant la Caisse de pensions de l'Etat
+de Neuchâtel (LCP) ...............................................................
 30
+Référendum facultatif .................................................................
 31
+Publication et entrée en vigueur ................................................
 32
 
 7
