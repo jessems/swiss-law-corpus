@@ -1,410 +1,776 @@
 ---
 jurisdiction: "BE"
 number: "873.11"
-title: "Gesetz über die Gebäudeversicherung"
+title: "Gebäudeversicherungsgesetz"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/101504/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/101518/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19774"
 format: "pdf"
 ---
 
 873.11
-6 juin 1971
+9 juin 2010
 
 Loi
-sur l'assurance immobilière
+sur l'assurance immobilière (LAIm)
 Le Grand Conseil du canton de Berne,
+en application des articles 31, alinéa 3 et 95 de la Constitution cantonale [RSB 101.1],
 sur proposition du Conseil-exécutif,
-décrète:
-I. Assurance immobilière du canton de Berne
-Article premier
-Statut juridique
-L'«Assurance immobilière du canton de Berne», dénommée ci-après l'assurance immobilière, est une
-personne morale autonome de droit public; son siège est à Berne.
+arrête:
+1. Dispositions générales
+Art. 1
+Objet
+La présente loi règle l'assurance contre les dommages causés par le feu ou dus aux éléments naturels
+des bâtiments et des objets assimilés aux bâtiments dans le canton de Berne, ainsi que les tâches et
+l'organisation incombant à l'Assurance immobilière Berne (AIB).
 Art. 2
-Organisation
-1 L'assurance immobilière est gérée par les organes suivants, placés sous la surveillance du Conseil-
+Objectifs d'effet
+L'assurance contre les dommages causés par le feu ou dus aux éléments naturels des bâtiments dans le
+canton de Berne est notamment axée sur les objectifs d'effet suivants:
+a
 
-exécutif:
-1. le conseil d'administration et son comité directeur;
-2. la direction;
-3. l'organe de contrôle.
-2 Le Conseil-exécutif nomme le conseil d'administration; il approuve en outre les dispositions d'exécution
+primes d'assurances avantageuses et conformes aux risques,
 
-relatives aux articles 9, 2e alinéa, 12, 1er alinéa, 13, 3e alinéa, et 33 de la loi, ainsi que le règlement de
-service de l'assurance immobilière.
-II. Obligation d'assurance
+b
+
+faible risque de dommages causés par le feu ou dus aux éléments naturels.
+
 Art. 3
-Assurance obligatoire
-Les bâtiments sis dans le canton de Berne doivent être assurés auprès de l'assurance immobilière pour
-les risques qu'elle assure; ils ne doivent pas être assurés ailleurs pour les mêmes risques.
+Forme juridique de l'Assurance immobilière Berne (AIB)
+L'AIB est un établissement autonome de droit public doté de la personnalité juridique et dont le siège se
+trouve dans le canton de Berne; elle doit être inscrite au registre du commerce.
 Art. 4
-Assurance facultative
-Le propriétaire peut assurer les constructions assimilées aux immeubles auprès de l'assurance
-immobilière pour les risques qu'elle assure. Il ne peut les assurer ailleurs.
+Monopole de l'Assurance immobilière
+L'assurance contre les dommages causés par le feu ou dus aux éléments naturels de tous les bâtiments
+sis dans le canton de Berne incombe à l'AIB.
 Art. 5
-Début de l'obligation d'assurance
-Les constructions nouvelles, les annexes, installations, transformations et rénovations importantes du
-bâtiment doivent être assurées dès le début des travaux. Lorsqu'il s'agit de modifications peu importantes,
-l'obligation d'assurances débute à l'achèvement des travaux.
+Mandat de prestations de l'AIB
+1 L'AIB assure les bâtiments sur le territoire cantonal, veille au maintien de la sécurité incendie et à la
+
+prévention des dommages causés par le feu ou dus aux éléments naturels selon la loi du 20 janvier 1994
+sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP) [RSB 871.11] et assume d'autres
+tâches qui lui sont attribuées par la législation.
+2 Dans le cadre de la liberté d'action que lui confère la loi, elle propose une couverture d'assurance
+
+conforme au marché, à des conditions aussi avantageuses que possible, et définit ses prestations de
+services en fonction des attentes générales des propriétaires de bâtiments.
 Art. 6
-Début de l'assurance
-L'assurance débute au moment où la demande d'assurance a été remise à l'office compétent ou à la
-poste.
+Principes entrepreneuriaux de l'AIB
+1 L'AIB est gérée selon les principes de l'économie d'entreprise.
+2 Elle peut accomplir tous les actes juridiques qui ont un rapport direct ou indirect avec son mandat de
+
+prestations ou qui conviennent à le promouvoir. Elle peut notamment fonder des sociétés, participer à
+celles-ci ou collaborer d'une autre manière avec des tiers, acquérir, gérer et aliéner des immeubles et
+emprunter de l'argent sur le marché.
+
 Art. 7
-Extinction de l'obligation d'assurance et de l'assurance
+Activités accessoires de l'AIB
+1 En sus des tâches précitées, l'AIB peut exercer des activités accessoires, dans la mesure où celles-ci
 
-L'obligation d'assurance et l'assurance d'un bâtiment prennent fin avec sa démolition ou après un
-dommage total, même lorsque le bâtiment est reconstruit.
-III. Valeurs d'assurance
+sont liées à ses activités principales, notamment,
+a
+
+la liquidation de sinistres pour des tiers,
+
+b
+
+la fourniture de prestations de services dans le domaine des infrastructures,
+
+c
+
+la fourniture de conseils dans le domaine de la prévention des dommages,
+
+d
+
+l'estimation de bâtiments.
+
+2 Le prix des activités accessoires ne peut pas être réduit par des produits de l'assurance obligatoire.
+3 Les activités accessoires doivent être accomplies par des sociétés autonomes selon la loi fédérale du 30
+
+mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations, CO) [RS 220] dont la
+création doit être approuvée par le Conseil-exécutif.
+2. Assurance obligatoire contre les dommages causés par le feu ou dus aux éléments naturels
+2.1 Obligation et couverture d'assurance
 Art. 8
-Valeurs d'assurance
-1 Les bâtiments sont assurés à la valeur à neuf; les articles 26, 2e alinéa, et 30 sont réservés.
-2 Pour de justes motifs, l'assurance immobilière peut assurer un bâtiment à sa valeur aux prix du jour ou
-
-convenir avec le propriétaire d'une autre somme d'assurance.
+Assurance obligatoire
+Les bâtiments sis dans le canton de Berne doivent être assurés auprès de l'AIB contre le feu et les
+dommages dus aux éléments naturels.
 Art. 9
-Etablissement des valeurs d'assurance
-1 Les valeurs d'assurance s'établissent d'après les prix moyens usuels dans la localité.
-2 L'assurance immobilière édicte les dispositions relatives au mode d'établissement des valeurs
+Début de l'obligation d'assurance
+1 Les constructions nouvelles, les annexes, les aménagements et les transformations importantes ainsi
 
-d'assurance et à l'attribution des frais.
+que les rénovations importantes de bâtiments doivent être assurés dès le début des travaux.
+2 Lorsqu'il s'agit de modifications peu importantes, l'obligation d'assurance débute à l'achèvement des
+
+travaux.
 Art. 10
-Adaptation des valeurs d'assurance
-Si les frais de construction changent de plus de 5 %, l'assurance immobilière adapte, dans la mesure
-nécessaire, les valeurs d'assurance au nouvel état de choses.
-IV. Financement
+Début et extinction de la couverture d'assurance
+1 La couverture d'assurance débute au moment où la demande d'assurance a été remise à l'AIB.
+2 Elle prend fin avec la démolition ou après un dommage total du bâtiment.
+
 Art. 11
-Principes
-1 L'assurance immobilière se procure les moyens nécessaires en percevant des primes.
-2 Ces moyens doivent être affectés exclusivement à l'accomplissement des tâches de l'assurance
+Refus d'admission et exclusion
+1 L'AIB peut refuser l'admission d'un bâtiment dans l'assurance, entièrement ou pour certains risques, ou
 
-immobilière.
+peut exclure entièrement ou pour certains risques un bâtiment de l'assurance, s'il présente des risques
+particulièrement élevés de dommage, notamment
+a
+
+lorsque son installation de chauffage ou son installation électrique présente des défauts
+importants;
+
+b
+
+lorsqu'il ne dispose pas des installations de protection et d'extinction prescrites;
+
+c
+
+lorsque son état défectueux augmente considérablement les risques de dommage ou
+
+d
+
+lorsqu'il est fortement exposé aux éléments naturels et s'il a été à plusieurs reprises touché par
+des dommages naturels d'une certaine importance.
+
+2 Avant de décider un refus d'admission ou une exclusion, le ou la propriétaire du bâtiment doit être
+
+sommée de prendre dans un délai approprié les mesures supportables nécessaires pour éliminer les
+défauts.
+2.2 Valeurs d'assurances
 Art. 12
-Primes
-1 L'assurance immobilière répartit les bâtiments en classes et fixe pour chacune d'elles le taux des
 
-primes.
-2 Les primes doivent être fixées de telle manière que les recettes suffisent à couvrir les dommages, à
+Valeurs d'assurances
+1 Les bâtiments doivent en principe être assurés par l'AIB à la valeur à neuf.
+2 Pour de justes motifs, notamment inhérents à une dépréciation considérable ou à un grand besoin
 
-entretenir un fonds de réserve approprié et à verser des subsides convenables pour la prévention des
-sinistres et la lutte contre ceux-ci.
+d'entretien de l'objet, l'AIB peut assurer des bâtiments à une valeur différente de la valeur à neuf.
+3 Lors de la fixation des valeurs d'assurance, il convient de se baser sur les prix moyens conformes à
+
+l'usage local.
+4 Le Conseil-exécutif détermine les catégories de valeurs et leur calcul par voie d'ordonnance.
+
 Art. 13
-Supplément de prime
-1 Lorsqu'un bâtiment est exposé à un risque accru d'incendie, d'explosion ou de dommages dus aux
-
-éléments, un supplément de prime est perçu.
-2 Si le risque accru de dommages dus au feu, à l'explosion, ou aux éléments s'étend à des bâtiments
-
-voisins, le supplément de prime est dû pour ces derniers également.
-3 L'assurance immobilière établit le tarif des suppléments.
-
+Adaptation générale des valeurs d'assurance
+Si les coûts de construction varient de plus de cinq pour cent, l'AIB peut adapter les valeurs d'assurance à
+ces coûts.
+2.3 Primes d'assurance
 Art. 14
-Augmentation et diminution des risques
-1 Le propriétaire est tenu de déclarer toute augmentation importante de risque à l'assurance immobilière
+Principes pour l'encaissement des primes
+1 L'AIB perçoit des primes d'assurance auprès des propriétaires de bâtiments en veillant à une solidarité
 
-dans le délai d'un mois.
-2 Si le propriétaire n'a pas déclaré l'augmentation importante de risque, l'assurance immobilière réclame
+convenable.
+2 Les primes doivent être fixées de sorte à ce que les recettes suffisent à couvrir les dommages et les
 
-après coup les primes et suppléments de primes qui lui ont échappé.
-3 En cas de diminution des risques, les primes et suppléments de primes seront rectifiés à partir du
+frais de réassurance, à accumuler des réserves et des provisions suffisantes et à octroyer des
+contributions appropriées pour la prévention.
+3 Les bases de calcul des primes d'assurance sont d'une part la valeur d'assurance et d'autre part, les
 
-moment où le propriétaire a annoncé la modification par écrit à l'assurance immobilière.
-
+risques de dommage d'un bâtiment.
 Art. 15
-Prescription des primes
-Les primes et suppléments de primes qui ont échappé à l'assurance immobilière ou qu'elle a perçus à tort
-peuvent être réclamés au plus pour l'année en cours et pour les cinq années antérieures.
+Tarif des primes
+1 L'AIB répartit les bâtiments en classes et fixe pour chacune d'elles le taux des primes de base.
+2 Une surprime est perçue si un bâtiment est exposé à un risque élevé de dommage causé par le feu ou
+
+dû aux éléments naturels.
+3 L'AIB édicte le tarif des primes.
+
 Art. 16
-Primes en cas d'exclusion et de refus d'admission
+Modification des risques
+1 Le ou la propriétaire du bâtiment doit annoncer à l'AIB toute augmentation de risque importante dans le
+
+délai d'un mois. Si l'augmentation de risque résulte d'une appréciation différente de la situation des
+dangers dans une carte des dangers, l'annonce n'est pas nécessaire.
+2 Si le ou la propriétaire du bâtiment a omis d'annoncer une augmentation de risque importante, l'AIB
+
+réclame a posteriori les primes qui lui ont échappé; elle peut en outre réduire ses prestations en cas de
+sinistre, dans la mesure où l'augmentation du risque et l'annonce omise ont amplifié le dommage.
+3 En cas de diminution de risque, les primes doivent être rectifiées à partir du moment où le ou la
+
+propriétaire du bâtiment a annoncé la modification à l'AIB.
+Art. 17
+Prescription
+Les primes qui ont échappé à l'AIB ou qu'elle a perçues à tort peuvent être réclamées au plus pour
+l'année en cours et pour les cinq années antérieures.
+Art. 18
+Exclusion et refus d'admission
 1 L'exclusion partielle de l'assurance ou le refus partiel d'admettre le bâtiment à l'assurance ne dispense
 
-pas le propriétaire d'acquitter les primes et suppléments de primes.
-2 En cas d'exclusion totale ou de refus total d'admission, les primes et suppléments de primes doivent
+pas le ou la propriétaire du bâtiment du paiement de l'intégralité de la prime.
+2 En cas d'exclusion totale ou de refus total d'admission, les primes doivent être payées encore pendant
 
-être acquittés encore pendant deux ans.
-Art. 17
-Prime partielle
-1 Si l'assurance ne court que pendant une partie de l'année, les primes et suppléments de primes ne
+deux ans, pour garantir les droits des créanciers et créancières gagistes selon l'article 41, alinéa 3.
 
-doivent être acquittés que pour cette période. Les mois commencés sont comptés intégralement.
-2 En cas de dommage, les primes et suppléments de primes sont dus entièrement pour l'année en cours.
-
-Art. 18
-Mainlevée d'opposition
-Les bordereaux de primes sont assimilés à un jugement exécutoire au sens de l'article 80 de la loi
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite [RS 281.1].
 Art. 19
-Droit de gage légal
-Les montants des primes font l'objet d'un droit de gage légal au sens de l'article 109, chiffre 3, de la loi
-bernoise d'introduction au Code civil suisse [RSB 211.1].
+Mainlevée définitive de l'opposition
+Les bordereaux de primes entrés en force sont assimilés à des jugements exécutoires au sens de l'article
+80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP) [RS 281.1].
 Art. 20
-Responsabilité pour les primes en cas de mutation
-L'acquéreur d'un bâtiment répond envers l'assurance immobilière des primes et suppléments de primes
-encore dus.
+Hypothèque légale
+Une hypothèque légale au sens de l'article 109, alinéa 2, chiffre 3 de la loi du 28 mai 1911 sur
+l'introduction du Code civil suisse (LiCCS) [RSB 211.1] grève le bâtiment assuré pour les créances de
+primes.
 Art. 21
-Réassurance
-L'assurance immobilière peut conclure des contrats de réassurance ou participer à un pool ou à des
-institutions de réassurance.
+Responsabilité pour les primes impayées
+L'acquéreur ou l'acquéreuse d'un bâtiment répond envers l'AIB des primes encore dues des deux
+dernières années.
+2.4 Prestations d'assurance
 Art. 22
-Fonds de réserve
-L'assurance immobilière entretient un fonds de réserve correspondant à ses engagements.
-V. Prestations d'assurance
-1. Risques assurés
+Risques assurés
+1. Dommages causés par le feu
+1 Les bâtiments sont assurés contre les dommages qui sont survenus accidentellement par
+
+a
+
+le feu, la fumée ou la chaleur,
+
+b
+
+la foudre,
+
+c
+
+l'explosion.
+
+2 Des dommages dus à l'usure ou à l'utilisation normale d'un bâtiment ou d'une partie de bâtiment ne sont
+
+pas couverts.
+3 Les dommages à des bâtiments, qui ont été occasionnés par la chute d'engins aériens ou de leur fret,
+
+ne sont couverts que dans la mesure où aucun tiers n'est tenu de les réparer.
 Art. 23
-Assurance contre l'incendie
-1 Les bâtiments sont assurés contre les dommages dus:
+2. Dommages dus aux éléments naturels
+1 Les bâtiments sont assurés contre les dommages ayant pour cause
 
-1. au feu, à la fumée ou à la chaleur;
-2. à la foudre;
-3. à l'explosion;
+a
 
-4. aux météores.
-2 Ne sont pas couverts les dommages dus à l'usure ou à l'utilisation normale d'un bâtiment ou d'une partie
+un ouragan,
 
-de bâtiment.
-3 Les dommages causés à des bâtiments par la chute d'aéronefs ou de leur fret ne sont couverts par
+b
 
-l'assurance immobilière que lorsque aucun tiers n'est tenu de les réparer.
+la grêle,
+
+c
+
+des crues ou des inondations,
+
+d
+
+un glissement de neige, une avalanche ou le poids de la neige,
+
+e
+
+un glissement de terrain, une chute de pierres, un éboulement ou une coulée de boue.
+
+2 Ne sont pas couverts les dommages qui sont dus
+
+a
+
+à des influences naturelles continues sans action d'une violence extraordinaire;
+
+b
+
+à des eaux souterraines ou au refoulement de canalisations, quelle que soit leur cause;
+
+c
+
+à la nature défavorable du terrain, à une construction défectueuse ou à un entretien insuffisant.
+
+3 Les dommages qui étaient prévisibles et que le ou la propriétaire de maison aurait pu éviter par des
+
+mesures raisonnables ne sont pas non plus couverts.
 Art. 24
-Assurance des dommages dus aux éléments
-1 Les bâtiments sont assurés contre les dommages ayant pour cause:
+Exclusions
+1 Ne sont pas couverts les dommages qui ont pour cause directe ou indirecte
 
-1. l'ouragan;
-2. la grêle;
-3. les hautes eaux et l'inondation;
-4. les avalanches, le poids et le glissement de la neige;
-5. les chutes de pierres, les glissements de terrains.
-2 Ne sont pas des dommages dus aux éléments et ne sont pas couverts:
+a
 
-1. les dommages qui ne sont pas dus à une action d'une violence extraordinaire ou qui résultent
-d'une action continue, tels que la pression du terrain ou les effets de l'humidité;
-2. les dommages qui étaient prévisibles et qui auraient pu être évités en prenant à temps les
-mesures que l'on pouvait exiger, tels que dommages dus à la nature défavorable du terrain, à
-des fondations inappropriées, à un travail ou une construction défectueux ou à un entretien
-insuffisant du bâtiment.
+une modification de la structure nucléaire,
+
+b
+
+des météorites,
+
+c
+
+un tremblement de terre,
+
+d
+
+des événements de guerre, le terrorisme ou des troubles intérieurs,
+
+e
+
+de l'eau de lacs artificiels,
+
+f
+
+des mesures ou des exercices de l'armée, de la police ou d'organisations de protection civile,
+
+g
+
+des actes de vandalisme.
+
+2 Le Conseil-exécutif peut inclure par voie d'ordonnance certains des risques exclus de la couverture
+
+selon l'alinéa 1 dans les assurances complémentaires selon les articles 44 s., si cela est opportun et
+possible à des conditions économiquement supportables.
+2.5 Calcul des prestations d'assurance
 Art. 25
-Risques exclus
-Ne sont pas couverts les dommages à des bâtiments qui ont pour cause directe ou indirecte une
-modification de la structure nucléaire, un tremblement de terre, l'eau des lacs artificiels, les mesures ou
-exercices militaires ou d'organismes de protection civile, les troubles intérieurs et les événements de
-guerre.
-2. Calcul des prestations
+Dommage total
+1 En cas de reconstruction d'un bâtiment assuré à la valeur à neuf, après un dommage total, l'AIB
+
+rembourse la valeur à neuf due et indexée, pour autant que la dépréciation du bâtiment au moment du
+dommage ne dépasse pas 40 pour cent.
+2 Si la dépréciation dépasse 40 pour cent de la valeur à neuf, l'AIB rembourse la valeur à neuf moins la
+
+perte de valeur dépassant 40 pour cent.
+3 Dans le cas de bâtiments pour lesquels une valeur d'assurance divergente de la valeur à neuf a été
+
+fixée, le remboursement en cas de dommage total est limité à la valeur d'assurance fixée.
+4 Pour les objets voués à la démolition, l'article 27 est réservé.
+
 Art. 26
-Reconstruction
-1 En cas de reconstruction, l'assurance immobilière couvre les dommages au bâtiment à la valeur à neuf
-
-en se fondant sur les valeurs d'assurance établies, pour autant que la dépréciation du bâtiment au moment
-du sinistre ne dépasse pas 40 %.
-2 Si la dépréciation dépasse 40 % de la valeur à neuf, l'assurance immobilière couvre la valeur aux prix du
-
-jour, ainsi que 40 % de la valeur à neuf.
-Art. 27
 Dommages partiels
-En cas de dommages partiels, les articles 26 et 31 s'appliquent par analogie.
+1 Si un bâtiment n'est endommagé que partiellement, le remboursement sera déterminé en fonction de la
+
+valeur d'assurance, dans la proportion de la valeur de la partie endommagée par rapport à celle de la
+partie non endommagée.
+2 L'article 25 est applicable par analogie. Lors de la détermination du remboursement, il convient de
+
+prendre en considération dans une mesure appropriée des frais de reconstruction plus chers.
+3 En cas de dommages à des bâtiments inachevés, le remboursement versé à la reconstruction est limité
+
+à la valeur des éléments et installations bâtis au moment du dommage.
+Art. 27
+Objets voués à la démolition
+1 Pour les bâtiments qui devraient être démolis, destinés à être démolis ou que leur état de délabrement
+
+rend inutilisables, le remboursement se limite à la valeur de démolition en cas de dommage total, même si
+le bâtiment est reconstruit.
+2 En cas de dommages partiels à de tels objets, l'AIB rembourse les frais d'une réparation de fortune, à
+
+condition qu'elle soit indiquée, mais au maximum la valeur de démolition.
 Art. 28
-Bâtiments inachevés
-En cas de dommages à des bâtiments inachevés, l'indemnité de reconstruction se limite à la valeur des
-éléments et installations construits au moment du sinistre, dans la mesure où elle doit être prise en
-considération pour établir les valeurs d'assurance.
+Indemnité de moins-value
+Une indemnité de dépréciation équitable peut être accordée pour des dégâts qui ne peuvent pas être
+réparés ou dont les frais de réparation sont manifestement disproportionnés.
 Art. 29
-Cas spéciaux
-a Valeur aux prix du jour, sommes d'assurance convenues
+Absence de reconstruction
+1 Si un bâtiment n'a pas été reconstruit dans les trois ans suivant le dommage, le remboursement ne peut
 
-1 Pour les bâtiments assurés à la valeur aux prix du jour, l'indemnité de reconstruction est limitée à cette
+dépasser la valeur vénale. Dans des cas particuliers, l'AIB peut prolonger le délai de reconstruction de
+deux ans au maximum.
+2 Si la valeur vénale du bâtiment dépasse les coûts de reconstruction, ce sont ces derniers qui sont
 
-valeur.
-2 Pour les bâtiments au sujet desquels une autre somme d'assurance a été convenue, l'indemnité se
+remboursés.
 
-limite, en cas de dommage total, à la somme d'assurance convenue.
 Art. 30
-b Objets voués à la démolition
-1 Pour les bâtiments destinés à être démolis ou que leur état de délabrement rend inutilisables,
-
-l'indemnité se limite à la valeur de démolition, même si ces bâtiments sont reconstruits.
-2 En cas de dommages partiels à de tels objets, l'assurance immobilière rembourse les frais d'une
-
-réparation de fortune, à condition qu'elle soit indiquée, mais au maximum la valeur de démolition.
-Art. 31
-Non-reconstruction
-1 Si un bâtiment n'a pas été reconstruit dans les trois ans qui ont suivi le sinistre, l'indemnité ne doit pas
-
-dépasser sa valeur vénale. Dans des cas spéciaux, l'assurance immobilière peut prolonger le délai de
-reconstruction de deux ans au maximum.
-2 Si la valeur vénale du bâtiment dépasse l'indemnité de reconstruction, c'est cette indemnité qui est
-
-accordée.
-Art. 32
 Prestations complémentaires
-L'assurance immobilière rembourse en outre:
-1. les frais de démolition et de déplacement nécessaires en tant qu'ils concernent le bâtiment, mais
-à concurrence de 10 % de l'indemnité au maximum;
-2. les frais des mesures nécessaires pour protéger les parties du bâtiment qui subsistent. Si ces
-mesures ne servent pas uniquement à protéger les restes du bâtiment ou d'une partie du
-bâtiment, l'assurance immobilière ne rembourse que les frais afférents à cette protection;
-3. les dommages aux bâtiments assurés de l'assurance immobilière s'ils se sont produits en
-combattant un sinistre;
-4. les dommages aux cultures s'ils se sont produits en combattant un sinistre, mais à concurrence
-de 5 % de l'indemnité au maximum.
+1 L'AIB rembourse en outre
+
+a
+
+les frais de démolition, de déblaiement et de décontamination nécessaires, pour autant qu'ils
+concernent le bâtiment, mais seulement jusqu'à concurrence de dix pour cent du montant du
+dommage;
+
+b
+
+les frais des mesures nécessaires pour protéger les parties de bâtiment qui subsistent;
+
+c
+
+les dommages à des bâtiments assurés auprès de l'AIB, s'ils ont été causés par la lutte contre
+l'événement dommageable;
+
+d
+
+les dommages aux cultures, s'ils ont été causés par la lutte contre l'événement dommageable,
+mais seulement jusqu'à concurrence de cinq pour cent du montant du dommage.
+
+2 Si les mesures selon l'alinéa 1, lettre b ne servent pas uniquement à protéger les restes du bâtiment,
+
+l'AIB ne rembourse que les frais afférents à cette protection.
+Art. 31
+Franchises
+1 Dans son tarif des primes, l'AIB peut obliger de manière générale les propriétaires de bâtiments à
+
+supporter eux-mêmes en cas de sinistre au plus dix pour cent du montant du dommage, jusqu'à
+concurrence d'un montant représentant deux pour cent de la somme d'assurance.
+2 Elle peut en outre imposer des franchises individuelles aux propriétaires de bâtiments particulièrement
+
+exposés, représentant au plus 20 pour cent du montant du dommage, jusqu'à concurrence d'un montant
+représentant cinq pour cent de la somme d'assurance.
+Art. 32
+Dommage provoqué fautivement
+1 Le ou la propriétaire de bâtiment qui a provoqué le dommage intentionnellement perd tout droit à une
+
+indemnité.
+2 Si le ou la propriétaire a agi par négligence grave, l'AIB peut réduire l'indemnité dans une proportion
+
+correspondant au degré de la faute.
 Art. 33
-Participation au dommage
-L'assurance immobilière peut décréter qu'en cas de sinistre, chaque propriétaire doit supporter lui-même
-une partie du dommage. Elle fixe le montant de cette participation.
+Exigibilité et demeure
+1 L'indemnité est exigible, lorsque le dommage est réparé ou qu'il est décidé définitivement qu'il ne sera
+
+pas réparé.
+2 Lors de grands dommages, l'AIB peut, sur requête du ou de la propriétaire du bâtiment, effectuer des
+
+paiements d'acomptes en fonction de l'avancement des travaux.
+3 Passé 30 jours après l'exigibilité de l'indemnité, l'AIB paie au ou à la propriétaire du bâtiment un intérêt
+
+moratoire de cinq pour cent par année.
 Art. 34
-Perte ou réduction de l'indemnité
-1 Le propriétaire qui a provoqué le sinistre intentionnellement perd tout droit à une indemnité.
-2 Si le propriétaire a provoqué le dommage par une grave négligence, l'assurance immobilière peut
-
-réduire l'indemnité dans une proportion correspondant au degré de la faute.
-Art. 35
-Intérêt
-L'assurance immobilière décide si et dans quelle mesure les indemnités d'assurance portent intérêt.
-Art. 36
 Péremption
-Les droits à des indemnités qui ne sont pas exercés dans les deux années qui suivent le sinistre sont
+Les droits à des indemnités qui ne sont pas exercés dans les deux années qui suivent le dommage sont
 périmés.
-
-VI. Marche à suivre en cas de sinistre
-Art. 37
-Déclaration du sinistre
-Tout sinistre doit être déclaré immédiatement.
-Art. 38
+2.6 Procédure en cas de sinistre
+Art. 35
+Déclaration de sinistre
+Tout sinistre doit être déclaré à l'AIB immédiatement.
+Art. 36
 Obligation de sauvetage
-1 Le propriétaire sinistré est tenu de faire son possible pour restreindre le dommage.
-2 S'il y manque, l'assurance immobilière peut réduire l'indemnité du montant dont elle eût été diminuée s'il
+1 En cas de sinistre, le ou la propriétaire du bâtiment doit prendre les mesures requises pour restreindre le
 
-avait accompli son devoir.
-3 L'assurance immobilière est tenue de rembourser au propriétaire les frais engagés pour restreindre le
+dommage.
+2 Si le ou la propriétaire du bâtiment y manque fautivement, l'AIB peut réduire l'indemnité du montant dont
 
-dommage et qui n'apparaissent pas manifestement inappropriés, même si les mesures prises sont restées
-sans succès.
-Art. 39
-Etablissement de la cause du dommage
-1 Une enquête officielle devra établir la cause du dommage et les responsabilités éventuelles.
-2 L'assurance immobilière peut consulter le dossier de l'enquête dès que l'état de l'instruction le permet.
+elle eût été diminuée s'il ou elle avait rempli son obligation.
+3 L'AIB est tenue de rembourser au ou à la propriétaire du bâtiment les frais engagés pour restreindre le
 
-Art. 40
+dommage et qui n'apparaissent pas manifestement inappropriés, même si les mesures prises n'ont pas eu
+le succès escompté.
+Art. 37
+Enquête officielle
+1 Une enquête officielle doit établir la cause du dommage et les éventuelles responsabilités.
+2 L'AIB peut consulter le dossier de l'instruction dès que l'état de celle-ci le permet.
+
+Art. 38
 Evaluation du dommage
-1 L'assurance immobilière évalue le dommage à ses frais.
-2 L'article 9, 1er alinéa, est applicable par analogie.
+1 L'AIB évalue le montant du dommage à ses frais.
+2 Elle se base sur des prix moyens conformes à l'usage local, ainsi que sur la valeur d'assurance fixée
 
-Art. 41
+dans la police.
+Art. 39
 Motifs de rejet
-L'assurance immobilière peut rejeter une demande d'indemnité;
-1. lorsque, par faute, le dommage est déclaré tardivement, ou s'il est déclaré après sa réparation;
-2. lorsque, avant l'évaluation du dommage et sans l'autorisation de l'assurance immobilière, le
-propriétaire a effectué au bâtiment endommagé des modifications qui n'étaient pas destinées à
-restreindre les dégâts ni exigées pour des raisons de police.
-VII. Droit de recours
+L'exception des cas selon les articles 32 et 34, l'AIB peut aussi rejeter une demande d'indemnité
+a
+
+si le dommage est déclaré tardivement de manière fautive, ou s'il est déclaré après sa réparation;
+
+b
+
+si le ou la propriétaire du bâtiment, avant l'évaluation du dommage et sans l'autorisation de l'AIB,
+a effectué des modifications importantes au bâtiment endommagé, qui n'étaient pas destinées à
+restreindre le dommage ni justifiées par des motifs de police.
+
+2.7 Recours contre la personne responsable
+Art. 40
+1 Si un tiers est responsable du dommage, les droits du ou de la propriétaire du bâtiment à des
+
+dommages-intérêts passent à l'AIB dans la mesure où celle-ci verse une indemnité. L'AIB a un droit de
+recours contre la personne responsable conformément aux dispositions du CO.
+2 Le ou la propriétaire du bâtiment répond de tout acte par lequel il est porté atteinte à ce droit de l'AIB.
+3 L'AIB peut se constituer partie plaignante et civile au sens de la législation sur la procédure pénale.
+
+2.8 Droits des créanciers et des créancières gagistes
+Art. 41
+1 Même lorsque le ou la propriétaire du bâtiment perd son droit à l'indemnité, l'AIB répond du dommage
+
+jusqu'à concurrence de l'indemnité envers les créanciers et créancières ayant sur l'immeuble un droit de
+gage inscrit au registre foncier, s'ils prouvent que leurs créances ne sont pas couvertes par la fortune du
+ou de la propriétaire du bâtiment.
+2 Dans la mesure où le ou la propriétaire du bâtiment a provoqué le dommage de manière fautive au sens
+
+de l'article 32, il ou elle doit restituer entièrement ou partiellement à l'AIB les prestations qu'elle a fournies
+aux créanciers et créancières gagistes conformément à l'alinéa 1.
+3 En cas d'exclusion totale d'un bâtiment de l'assurance ou de refus total d'admission à l'assurance, les
+
+droits des créanciers et créancières gagistes sont encore garantis pendant deux ans.
+4 Les droits des créanciers et créancières gagistes selon l'article 822 du Code civil suisse du 10
+
+décembre 1907 (CC) [RS 210] sont réservés.
+2.9 Contributions à la prévention
 Art. 42
-Recours
-1 Si un tiers est responsable du dommage, les droits du propriétaire à des dommages-intérêts passent à
+1 L'AIB affecte une part de ses recettes de primes à la prévention des dommages causés par le feu ou
 
-l'assurance immobilière dans la mesure où elle verse une indemnité. L'assurance immobilière a un droit de
-recours contre le responsable conformément aux dispositions du Code des obligations [RS 220].
-2 Le propriétaire répond de tout acte par lequel il porte atteinte à ce droit de l'assurance immobilière.
-3 L'assurance immobilière est assimilée à un lésé au sens du Code de procédure pénale [RSB 321.1] .
+dus aux éléments naturels. Le conseil d'administration de l'AIB décide de la part pour la prévention qui
+devra être facturée aux propriétaires de maisons l'année suivante.
+2 Les compagnies d'assurance privées qui assurent le mobilier contre l'incendie et les dommages dus aux
 
-VIII. Exclusion et refus d'admission
+éléments naturels dans le canton de Berne peuvent être astreintes à verser des contributions annuelles
+complémentaires. Le Conseil-exécutif fixe la contribution à la prévention par voie d'ordonnance.
+3 La loi fédérale du 17 décembre 2004 sur la surveillance des entreprises d'assurance (loi sur la
+
+surveillance des assurances, LSA) [RS 961.01] est déterminante pour le calcul et l'affectation de la
+contribution à la prévention des compagnies d'assurances privées.
+2.10 Voies de droit
 Art. 43
-Exclusion et refus d'admission
-Tant qu'il y a péril, l'assurance immobilière peut exclure, entièrement ou pour certains risques, les
-immeubles particulièrement exposés à l'incendie, aux déprédations de la chaleur ou de la fumée, à
-l'explosion, ou gravement menacés par les éléments. Elle peut aussi refuser d'admettre ces immeubles à
-l'assurance.
-IX. Droits des créanciers ayant un droit de gage sur l'immeuble
+1 En cas de litige entre l'AIB et le ou la propriétaire du bâtiment, l'AIB rend une décision selon la loi du 23
 
+mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
+2 Les décisions de l'AIB peuvent être attaquées par un recours devant la Direction de l'économie publique.
+3 Au surplus, la LPJA est applicable.
+4 La compétence des tribunaux civils pour statuer sur les litiges au sens des articles 40 et 51 est
+
+réservée.
+3. Assurances complémentaires
 Art. 44
-Droits en faveur des créanciers ayant un droit de gage sur l'immeuble
-1 Même lorsque le propriétaire perd son droit à l'indemnité, l'assurance immobilière répond, en cas de
+Objet des assurances complémentaires
+L'AIB peut proposer des assurances complémentaires
+a
 
-sinistre, jusqu'à concurrence de l'indemnité, envers les créanciers ayant sur l'immeuble un droit de gage
-inscrit au registre foncier, s'ils prouvent que leurs créances ne sont pas couvertes par la fortune du
-propriétaire.
-2 Le propriétaire est tenu de restituer à l'assurance immobilière les prestations qu'elle a faites aux
+pour des objets assimilés à des bâtiments,
 
-créanciers ayant un droit de gage sur l'immeuble conformément au premier alinéa.
-3 En cas d'exclusion totale d'un bâtiment ou de refus total d'admission à l'assurance, les droits des
+b
 
-créanciers ayant un droit de gage sur l'immeuble demeurent garantis pendant deux ans.
-4 Les droits des créanciers qui découlent de l'article 822 du Code civil [RS 210] sont garantis.
+pour l'amélioration de ses couvertures et prestations obligatoires,
 
-X. Police du feu et subsides d'extinction
+c
+
+pour les alentours de bâtiments,
+
+d
+
+pour la couverture de dommages exclus selon l'article 24,
+
+e
+
+pour la couverture de dégâts d'eau à des bâtiments.
+
 Art. 45
-... [Abrogé le 20. 1. 1994]
+Conditions-cadres
+1 Les dispositions concernant l'assurance obligatoire sont applicables par analogie aux assurances
+
+complémentaires. La loi fédérale du 2 avril 1908 sur le contrat d'assurance (loi sur le contrat d'assurance,
+LCA) [RS 221.229.1]s'applique en tant que droit supplétif.
+2 Le prix des assurances complémentaires ne peut pas être réduit par des produits de l'assurance
+
+obligatoire.
+3 Les offres selon l'article 44, lettres a à d peuvent, celle selon l‘article 44, lettre e doit émaner de sociétés
+
+selon l'article 7, alinéa 3.
+4 Le Conseil-exécutif règle les modalités des assurances complémentaires par voie d'ordonnance.
+
+4. Organisation de l'AIB
+4.1 Organes, personnel et responsabilité
 Art. 46
-Subsides d'extinction
-L'assurance immobilière et les compagnies d'assurance privées qui assurent le mobilier contre l'incendie
-dans le canton peuvent être astreintes à verser des subsides annuels à la prévention des sinistres et à la
-lutte contre ceux-ci.
-XI. Voies de droit
+Organes
+Les organes de l'AIB sont le conseil d'administration, la direction et l'organe de révision.
 Art. 47
-... [Abrogé le 10. 4. 2008]
+Conseil d'administration
+1 Le conseil d'administration se compose de sept membres au maximum.
+2 Le Conseil-exécutif nomme les membres du conseil d'administration pour un mandat de trois ans et en
+
+désigne le président ou la présidente.
+3 Il peut en tout temps révoquer des membres du conseil d'administration, pour de justes motifs.
+
 Art. 48
-1 Les décisions rendues par l’assurance immobilière sont susceptibles de recours devant la Direction de
+Tâches du conseil d'administration
+1 Le conseil d'administration a les tâches intransmissibles et inaliénables suivantes:
 
-l’économie publique. [Teneur du 10. 4. 2008]
-2 Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]
+a
 
-est applicable. [Teneur du 10. 4. 2008]
-3 La compétence du juge civil pour statuer sur les litiges au sens de l'article 42 de la présente loi est
+mise en œuvre de la stratégie du propriétaire définie par le Conseil-exécutif dans la stratégie de
+l'entreprise,
 
-réservée. [Ancien alinéa 2]
-XII. Dispositions finales et transitoires
+b
+
+direction suprême de l'AIB et édiction des instructions nécessaires, notamment par rapport au
+management de risques,
+
+c
+
+fixation de l'organisation et édiction du règlement d'organisation,
+
+d
+
+conception de la comptabilité dans le cadre de l'article 56, du contrôle financier et de la
+planification financière,
+
+e
+
+nomination, surveillance et révocation des membres de la direction de l'entreprise,
+
+f
+
+établissement du rapport de gestion et des comptes annuels.
+
+2 Il peut assigner la préparation et l'exécution de ses décisions ou la surveillance d'affaires à des comités
+
+ou à des membres individuels.
 Art. 49
-Amélioration de la couverture et des prestations de l'assurance
-L'assurance immobilière peut, avec l'autorisation du Grand Conseil, adhérer à un concordant ou à un pool
-ou prendre d'autres mesures appropriées afin d'améliorer la couverture d'assurance prévue aux articles 23
-à 25 ou les prestations conformes aux articles 26 à 32.
+Direction de l'entreprise
+1 Le conseil d'administration confie la gestion des affaires à la direction. Il détermine les postes requis
+
+pour la gestion des affaires, définit leurs tâches et règle l'établissement de rapports ainsi que la
+représentation de l'AIB vers l'extérieur.
+2 La direction assume la responsabilité opérationnelle.
+3 Elle peut nommer d'autres personnes habilitées à représenter l'AIB.
+
 Art. 50
-Concours de l'Etat et des communes
-L'Etat et les communes peuvent être appelés à concourir à l'exécution de la présente loi.
+Organe de révision
+1 Le Conseil-exécutif nomme un organe de révision externe pour la durée de deux exercices; la
+
+reconduction est autorisée.
+2 L'organe de révision vérifie si
+
+a
+
+les comptes annuels correspondent aux prescriptions légales, aux consignes du conseil
+d'administration et aux normes reconnues;
+
+b
+
+la proposition du conseil d'administration au Conseil-exécutif concernant l'affectation du résultat
+du bilan correspond aux prescriptions légales et aux consignes du Conseil-exécutif,
+
+c
+
+un système de contrôle interne efficace, qui tient compte des risques spécifiques de l'AIB, est en
+place.
+
 Art. 51
-Compétences pénales des communes
-Le Grand Conseil désigne les cas dans lesquels les peines prévues par les dispositions d'exécution de la
-présente loi peuvent être prononcées par l'autorité communale compétente, en vertu des dispositions du
-décret concernant le pouvoir répressif des communes.
+Rapports juridiques avec les organes et le personnel
+Les rapports juridiques de l'AIB avec les membres du conseil d'administration et la direction, ainsi que le
+personnel sont soumis au droit privé.
 Art. 52
+Responsabilité
+1 Les membres du conseil d'administration et de la direction et l'organe de révision répondent en vertu
 
-Droit applicable
-1 Les obligations de l'assurance immobilière et des propriétaires se règlent d'après le droit sous le régime
+des articles 752 ss CO du dommage qu'ils causent intentionnellement ou par négligence.
+2 Les litiges découlant de la responsabilité des membres du conseil d'administration, de la direction et de
 
-duquel elles ont pris naissance.
-2 Les valeurs d'assurance en vigueur sur la base de la loi antérieure le demeurent jusqu'à une nouvelle
+l'organe de révision sont du ressort des tribunaux civils. Le canton a, dans une telle procédure, la position
+d'un actionnaire et d'un créancier social.
+3 Au surplus, la responsabilité est régie par la législation sur le personnel et déterminée en procédure de
 
-estimation; elles font également règle pour établir la valeur à neuf.
+droit administratif.
+4.2 Ressources et gestion financières
 Art. 53
-Décret d'exécution
-Le Grand Conseil édicte dans un décret [RSB 873.111]les dispositions d'exécution se rapportant aux
-articles 1, 2, 3, 4, 5, 6, 8, 13, 22, 23, 26, 27, 30, 37, 39, 40, 43, 44, 46, 50, 51 et 54 de cette loi.
+Financement
+L'AIB se procure les fonds nécessaires avant tout par les primes d'assurance.
 Art. 54
+Etendue de la responsabilité
+1 L'AIB répond de ses engagements sans restriction, dans le cadre de la présente loi.
+2 Le canton n'assume aucune responsabilité subsidiaire des engagements de l'AIB.
+
+Art. 55
+Couverture des risques
+1 L'AIB garantit durablement sa solvabilité et accumule des provisions et réserves en fonction de ses
+
+engagements.
+2 Elle peut utiliser d'autres instruments qui sont appropriés pour couvrir ses risques de manière suffisante.
+
+Elle peut notamment conclure des contrats de réassurance, participer à un pool ou à des institutions de
+réassurance ou émettre des emprunts.
+3 Elle peut conclure des contrats de coassurance réciproques avec des assurances privées, pour la
+
+couverture de grands risques.
+Art. 56
+Présentation des comptes
+1 La reddition des comptes de l'AIB présente l'état de sa fortune, sa situation financière et ses résultats.
+
+L'AIB se conforme en l'occurrence aux principes généralement admis dans le commerce (art. 957 ss CO).
+2 Les règles concernant l'établissement du bilan et les règles d'évaluation découlant des principes de
+
+reddition des comptes doivent être divulguées.
+3 L'état de fortune, la situation financière et les résultats des sociétés autonomes selon l'article 7, alinéa 3
+
+doivent être pris en compte dans la reddition des comptes dans un compte consolidé selon les principes
+de consolidation reconnus.
+4.3 Surveillance
+Art. 57
+1 L'AIB est soumise à la surveillance du Conseil-exécutif, qui utilise notamment pour ce faire les
+
+instruments selon l'alinéa 2.
+2 Le Conseil-exécutif
+
+a
+
+décide et vérifie périodiquement la stratégie du propriétaire avec les objectifs stratégiques pour le
+conseil d'administration;
+
+b
+
+règle la surveillance et les comptes rendus de l'AIB;
+
+c
+
+fixe le profil des exigences pour les membres du conseil d'administration;
+
+d
+
+nomme les membres du conseil d'administration et son président ou sa présidente et les
+révoque;
+
+e
+
+décide la décharge du conseil d'administration;
+
+f
+
+nomme l'organe de révision et le révoque;
+
+g
+
+prend connaissance du rapport de l'organe de révision;
+
+h
+
+approuve le rapport de gestion et les comptes annuels;
+
+i
+
+approuve l'affectation du bénéfice comptable.
+
+3 La réglementation de la surveillance et des comptes rendus selon l'alinéa 2, lettre b doit aussi prendre
+
+en compte les sociétés autonomes selon l'article 7, alinéa 3.
+
+5. Exécution
+Art. 58
+Compétence, participation du canton et des communes
+1 L'AIB est compétente pour l'exécution de la présente loi.
+2 Elle peut mettre à contribution les services cantonaux et communaux pour des actes d'exécution.
+
+Art. 59
+Dispositions d'exécution
+Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
+6. Dispositions transitoires et dispositions finales
+Art. 60
+Droit déterminant
+1 Les cas de sinistres qui se sont produits avant l'entrée en vigueur de la présente loi sont réglés selon
+
+l'ancien droit. La procédure est régie par le nouveau droit.
+2 Les valeurs d'assurance fixées définitivement sur la base de l'ancienne législation continuent d'être
+
+valables jusqu'à ce qu'elles fassent l'objet d'une nouvelle estimation.
+Art. 61
+Conseil d'administration de l'AIB en fonction
+Le conseil d'administration de l'AIB en fonction lors de l'entrée en vigueur de la présente loi assume les
+fonctions du conseil d'administration jusqu'à la fin de la durée des fonctions selon les articles 48 et 49.
+Art. 62
+Modification d'un acte législatif
+La loi du 20 janvier 1994 sur la protection contre le feu et sur les sapeurs-pompiers (LPFSP) [RSB 871.11]
+est modifiée comme suit:
+Art. 63
+Abrogation d'actes législatifs
+Les actes législatifs suivants sont abrogés:
+1. loi du 6 janvier 1971 sur l'assurance immobilière (RSB 873.11),
+2. décret du 3 février 1971 concernant l'assurance immobilière (RSB 873.111),
+3. dispositions d'exécution du 18 août 1998 concernant la loi et le décret sur l'assurance
+immobilière (RSB 873.111.1).
+Art. 64
 Entrée en vigueur
-Le Conseil-exécutif fixe la date d'entrée en vigueur [1. 1. 1972]de la présente loi. A cette date seront
-abrogés la loi sur l'assurance cantonale des bâtiments contre l'incendie du 1er mars 1914 et les arrêtés du
-Grand Conseil suivants:
-–
-
-Arrêté du Grand Conseil concernant l'allocation d'indemnités supplémentaires pour bâtiments
-incendiés, du 19 mars 1918;
-
-–
-
-Arrêté du Grand Conseil portant révision générale des estimations de bâtiments et relèvement
-des sommes assurées, du 18 novembre 1946.
-
-Berne, 3 février 1971
+Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+Berne, le 9 juin 2010
 Au nom du Grand Conseil,
-le président: Cattin
-le chancelier e. r.: Kehrli
+le président: Fischer
+le chancelier: Nuspliger
+ACE no 1725 du 1er décembre 2010:
+entrée en vigueur dès le 1er janvier 2011
 Appendice
-6.6.1971 L
-BL 1971/182; en vigueur dès le 1. 1. 1972
-Modifications
-17.9.1992 D
-BL 1992/346; en vigueur dès le 15. 12. 1992
-20.1.1994 L
-ROB 94–68; L sur la protection contre le feu et les services de défense (art. 52); en vigueur dès le 1. 1.
-1995
-10.4.2008 L
-ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+9.6.2010 L
+ROB 10–114; en vigueur dès le 1. 1. 2011
