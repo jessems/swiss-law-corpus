@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "270.110"
 title: "Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/82284/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82287/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16695"
 format: "pdf-layout"
 ---
@@ -103,68 +103,47 @@ Die Kantonalbank ist Hinterlegungsstelle gemäss SchKG. Der Regierungsrat kann w
 
 # III. Gerichtsbehörden
 
-###### § 12[^20] Summarisches Verfahren
+###### § 12[^20] Richterliche Behörden
 
-<sup>1</sup> Der Einzelrichter entscheidet im summarischen Verfahren über:
+Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich nach der Justizverordnung und der Schweizerischen Zivilprozessordnung, soweit nichts anderes bestimmt ist.
 
-- 1. die Zulassung eines nachträglichen Rechtsvorschlages (Art. 77 SchKG);
-- 2. die Rechtsöffnung (Art. 80-82, 84 und 279 SchKG);
-- 3. die Aufhebung und Einstellung einer Betreibung (Art. 85 SchKG);
-- 4. die Aufnahme eines Güterverzeichnisses und die Anordnung vorsorglicher Massnahmen (Art. 83, 162, 170, 183 SchKG);
-- 5. die Konkurseröffnung (Art. 166, 188, 190-192 und 309 SchKG);
-- 6. die Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);
-- 7. die Anordnung und Einstellung der Liquidation einer Verlassenschaft (Art. 193 und 196 SchKG);
-- 8. den Widerruf des Konkurses (Art. 195 und 332 SchKG);
-- 9. die Einstellung des Konkursverfahrens und die Anordnung des summarischen Konkursverfahrens (Art. 230 und 231 SchKG);
-- 10. den Schluss des Konkursverfahrens (Art. 268 SchKG);
-- 11. die Bewilligung eines Arrestes (Art. 272 SchKG) und die Auferlegung oder Änderung einer Arrestkaution (Art. 273 SchKG);
-- 12. die Bewilligung des Rechtsvorschlages, wenn das Vorliegen neuen Vermögens strittig ist (Art. 265a SchKG);
-- 13. Einsprachen gegen den Arrestbefehl (Art. 278 SchKG);
-- 14. die Anerkennung eines ausländischen Konkursdekretes sowie die Anordnung sichernder Massnahmen, die Anerkennung eines ausländischen Kollokationsplanes, eines ausländischen Nachlassvertrages oder eines ähnlichen Verfahrens (Art. 166 ff. IPRG).
+###### § 13[^21] Ordentliches und vereinfachtes Verfahren
 
-<sup>2</sup> Er entscheidet ferner über die einseitige Vollstreckbarerklärung im Sinne von Art. 31 ff. LugUe, sofern diese ausserhalb des Betreibungsverfahrens beantragt wird; der Rekurs bleibt vorbehalten.
+Das Bezirksgericht beurteilt einzelrichterlich ohne Rücksicht auf den Streitwert die folgenden Betreibungs- und Konkursstreitigkeiten:
 
-###### § 13[^21] Beschleunigtes Verfahren
+- a) Klagen auf Anfechtung der Ansprüche Dritter an Arrestgegenständen;
+- b) Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG) und Klagen Dritter, welche aufgrund von Art. 268a OR die Herausgabe von Retentionsgegenständen verlangen;
+- c) Widerspruchsklagen (Art. 107, 108 SchKG) sowie Klagen über die Lasten auf einer zu versteigernden Liegenschaft (Art. 140 SchKG);
+- d) Klagen über den Anschluss von Ehegatten, Kindern, Mündeln, Verbeiständeten und Pfründern an einer Pfändung (Art. 111 SchKG, Art. 334 ZGB, Art. 529 OR) sowie Einsprachen von Ehegatten und Kindern des Schuldners gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
+- e) Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplanes (Art. 148, 157 SchKG);
+- f) Klagen über Eigentumsansprachen und Anfechtung des Kollokationsplanes im Konkurs und im Verfahren betreffend Nachlassvertrag mit Vermögensabtretung (Art. 242, 250, 251 und 321 SchKG);
+- g) Anfechtungsklagen (Art. 214, 286-288 SchKG);
+- h) Klagen auf Anhebung oder Einstellung der Betreibung (Art. 85a SchKG).
 
-Der Einzelrichter entscheidet im beschleunigten Verfahren ohne Rücksicht auf den Streitwert die nachstehenden Betreibungs- und Konkursstreitigkeiten:
+###### § 14[^22] Summarisches Verfahren
 
-- 1. Klagen auf Anfechtung der Ansprüche Dritter an Arrestgegenständen;
-- 2. Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG) und Klagen Dritter, welche aufgrund von Art. 268a OR die Herausgabe von Retentionsgegenständen verlangen;
-- 3. Widerspruchsklagen (Art. 107, 108 SchKG) sowie Klagen über die Lasten auf einer zu versteigernden Liegenschaft (Art. 140 SchKG);
-- 4. Klagen über den Anschluss von Ehegatten, Kindern, Mündeln, Verbeiständeten und Pfründern an einer Pfändung (Art. 111 SchKG, Art. 334 ZGB, Art. 529 OR) sowie Einsprachen von Ehegatten und Kindern des Schuldners gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
-- 5. Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplanes (Art. 148, 157 SchKG);
-- 6. Klagen über die Feststellung neuen Vermögens (Art. 265a SchKG);
-- 7. Klagen über Eigentumsansprachen und Anfechtung des Kollokationsplanes im Konkurs und im Verfahren betreffend Nachlassvertrag mit Vermögensabtretung (Art. 242, 250, 251 und 321 SchKG);
-- 8. Anfechtungsklagen (Art. 214, 286-288 SchKG);
-- 9. Klagen auf Anhebung oder Einstellung der Betreibung (Art. 85a SchKG).
+Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren nebst den in Art. 251 der Schweizerischen Zivilprozessordnung erwähnten Angelegenheiten:
 
-###### § 14[^22] Ordentliches Verfahren
-
-Im ordentlichen Prozess, jedoch unter Umgehung des Sühneverfahrens, werden, vorbehältlich abweichender Regelung, beurteilt:
-
-- 1. Klagen auf Aberkennung einer Forderung (Art. 83 SchKG);
-- 2. Klagen auf Zahlung einer Wechselforderung (Art. 184 SchKG);
-- 3. Klagen auf Anerkennung eines Forderungsrechts im Arrestverfahren (Art. 279 SchKG).
+- a) Anerkennung eines ausländischen Konkursdekretes sowie Anordnung sichernder Massnahmen, Anerkennung eines ausländischen Kollokationsplanes, eines ausländischen Nachlassvertrages oder eines ähnlichen Verfahrens (Art. 166 bis 175 IPRG);
+- b) einseitige Vollstreckbarerklärung im Sinne von Art. 31 LugÜ, sofern diese ausserhalb des Betreibungsverfahrens beantragt wird; der Rekurs bleibt vorbehalten.
 
 ###### § 15[^23] Nachlassverfahren
 
 Nachlassbehörde nach Art. 293-350 SchKG ist das Kantonsgericht.
 
-###### § 15a[^24] Verwaltungsgericht
-
-Das Verwaltungsgericht beurteilt Haftungsklagen gegen den Kanton im Sinne von Art. 5 SchKG.
+###### § 15a[^24]
 
 ###### § 16[^25] Betreibung gegen öffentlich-rechtliche Körperschaften
 
-Das Justizdepartement besorgt die Verrichtungen des Betreibungsamtes bei Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
+Das Sicherheitsdepartement besorgt die Verrichtungen des Betreibungsamtes bei Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
 
 ###### § 17[^26] Formulare
 
 Der Betreibungs- und Konkursinspektor beschafft die Formulare für häufige Vorkehren in Schuldbetreibungs- und Konkurssachen für alle Stellen des Kantons.
 
-###### § 18[^27] Vorbehalt der Gerichts- und Zivilprozessordnung
+###### § 18[^27] Vorbehalt der Justizverordnung und der Schweizerischen Zivilprozessordnung
 
-Im übrigen gelten die Bestimmungen der Gerichtsordnung und der Zivilprozessordnung.
+Im Übrigen gelten die Bestimmungen der Justizverordnung und der Schweizerischen Zivilprozessordnung.
 
 # IV. Schlussbestimmungen
 
@@ -186,7 +165,7 @@ Diese Verordnung wird dem fakultativen Referendum im Sinne von § 31 Abs. 1 der 
 
 <sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^34]
 
-[^1]: GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (Abl 1996 1733) und vom 27. Oktober 1999 (Abl 1999 1630).
+[^1]: GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19-165), vom 27. Oktober 1999 (GS 19-448) und vom 18. November 2009 (Justizverordnung, GS 22-82x).
 [^2]: Ingress in der Fassung vom 27. Oktober 1993.
 [^3]: SR 281.1.
 [^4]: SR 282.11.
@@ -205,18 +184,18 @@ Diese Verordnung wird dem fakultativen Referendum im Sinne von § 31 Abs. 1 der 
 [^17]: Gliederungstitel in der Fassung vom 12. Dezember 1996.
 [^18]: Bisheriger § 8 wurde zu § 10, Fassung (Abs. 1 und 2 und Randtitel neu) vom 12, Dezember 1996.
 [^19]: § 11 neu eingefügt am 12. Dezember 1996, in Kraft getreten am 1. Januar 1998 (Abl 1997 1828).
-[^20]: Bisheriger § 10 wurde zu § 12, Fassung (Abs. 1 Ziff. 2, 8, 12, 13 und 14 neu) vom 12. Dezember 1996. Abs 2 neu eingefügt am 27. Oktober 1993.
-[^21]: Bisheriger § 11 wurde zu § 13, Fassung (Ziff. 1, 2, 3, 6, 7 und 9 neu) vom 12. Dezember 1996.
-[^22]: Bisheriger § 12 wurde zu § 14, Fassung (Ingress und Ziff. 3 neu) vom 12. Dezember 1996.
+[^20]: Fassung vom 18. November 2009.
+[^21]: Fassung vom 18. November 2009.
+[^22]: Fassung vom 18. November 2009.
 [^23]: Bisheriger § 13 wurde zu § 15, Fassung (neu) vom 12. Dezember 1996.
-[^24]: Neu eingefügt am 27. Oktober 1999.
-[^25]: Bisherige §§ 14 und 16, wurden zu §§ 16 und 18, Fassung vom 12. Dezember 1996.
+[^24]: Aufgehoben am 18. November 2009.
+[^25]: Fassung vom 18. November 2009.
 [^26]: Fassung vom 12. Dezember 1996.
-[^27]: Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
+[^27]: Fassung vom 18. November 2009.
 [^28]: Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 [^29]: GS 8-47, 9-204, 13-77, 162, 14-82.
 [^30]: GS 2-291.
 [^31]: GS 16-56.
 [^32]: Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 [^33]: Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
-[^34]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391) und vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846).
+[^34]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
