@@ -3,113 +3,196 @@ jurisdiction: "BE"
 number: "812.562"
 title: "Verordnung über die Pflegetaxen in der kantonalen jugendpsychiatrischen Klinik Neuhaus, Ittigen"
 lang: "de"
-version: "1975-01-01"
-source: "https://www.lexfind.ch/tolv/105239/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/105262/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20124"
 format: "pdf"
 ---
 
+1
+
 812.562
-11. Dezember 1974
 
 Verordnung
 über die Pflegetaxen in der kantonalen jugendpsychiatrischen Klinik
 Neuhaus, Ittigen
+vom 11.12.1974 (Stand 01.01.2011)
+
 Der Regierungsrat des Kantons Bern,
-in Ausführung von Artikel 47 des Spitalgesetzes vom 2. Dezember 1973 [Aufgehoben durch
-Spitalversorgungsgesetz vom 5. 6. 2005, BSG 812.11; BAG 05–141],
+in Ausführung von Artikel 47 des Spitalgesetzes vom 2. Dezember 1973 1),
 auf Antrag der Direktion des Gesundheitswesens,
 beschliesst:
 Art. 1
+1
 Für jedes Kind ist eine Pflegetaxe zu entrichten.
 Art. 2
-1 In der Klinik gibt es nur eine Verpflegungsklasse.
-2 Ärztliche Behandlung, Pflege, Unterkunft und Nahrung sind in der Pflegetaxe inbegriffen.
-3 Für die Nahrung ist das jeweils gültige Verpflegungsreglement massgebend.
-4 Die zahlungspflichtige Person, Behörde oder Versicherungseinrichtung hat der Klinik neben der
+1
+In der Klinik gibt es nur eine Verpflegungsklasse.
+2
 
-Pflegetaxe zu vergüten:
+Ärztliche Behandlung, Pflege, Unterkunft und Nahrung sind in der Pflegetaxe
+inbegriffen.
+3
+
+Für die Nahrung ist das jeweils gültige Verpflegungsreglement massgebend.
+
+4
+
+Die zahlungspflichtige Person, Behörde oder Versicherungseinrichtung hat
+der Klinik neben der Pflegetaxe zu vergüten:
 a
-
-notwendige ausserordentliche Leistungen für Behandlung und Pflege;
-
 b
 
-notwendige Auslagen für teure Arzneimittel sowie für Untersuchungen und Behandlungen
-ausserhalb der Klinik;
-
+notwendige ausserordentliche Leistungen für Behandlung und Pflege;
+notwendige Auslagen für teure Arzneimittel sowie für Untersuchungen und
+Behandlungen ausserhalb der Klinik;
 c
-
 Aufwendungen für Reparatur und Ersatz von beschädigtem Heiminventar.
+5
+In besondern Fällen kann der Chefarzt verfügen, dass auf die Vergütung der
+in Absatz 4 Buchstabe c genannten Aufwendungen ganz oder teilweise verzichtet wird.
+6
 
-5 In besondern Fällen kann der Chefarzt verfügen, dass auf die Vergütung der in Absatz 4 Buchstabe c
+Andere Sonderleistungen und Auslagen, namentlich solche, die nicht mit der
+psychiatrischen Behandlung in Zusammenhang stehen, hat die zahlungspflichtige Person, Behörde oder Versicherungseinrichtung nur zu vergüten, wenn sie
+ihnen zugestimmt hat. Artikel 9 bleibt vorbehalten.
 
-genannten Aufwendungen ganz oder teilweise verzichtet wird.
-6 Andere Sonderleistungen und Auslagen, namentlich solche, die nicht mit der psychiatrischen
+1)
 
-Behandlung in Zusammenhang stehen, hat die zahlungspflichtige Person, Behörde oder
-Versicherungseinrichtung nur zu vergüten, wenn sie ihnen zugestimmt hat. Artikel 9 bleibt vorbehalten.
+Aufgehoben, jetzt Spitalversorgungsgesetz vom 13. 6. 2013; BSG 812.11
+* Änderungstabellen am Schluss des Erlasses
+1974 d 371 | f 384
+
+812.562
+
+2
+
 Art. 3
-1 Der Mindestbetrag der Pflegetaxe wird durch besondern Regierungsratsbeschluss festgesetzt.
-2 Für Kinder ohne Wohnsitz im Kanton Bern ist eine erhöhte Mindesttaxe zu bezahlen.
-3 Im Rahmen des Unterschiedes zwischen dem Mindestansatz und den Selbstkosten der Klinik wird die
+1
+Der Mindestbetrag der Pflegetaxe wird durch besondern Regierungsratsbeschluss festgesetzt.
+2
 
-Pflegetaxe unter Berücksichtigung von Einkommen, Vermögen, Anwartschaften, Zahl und Alter der
-Familienglieder sowie anderer wirtschaftlicher Verhältnisse des Kranken und der zu seinem Unterhalt
-Verpflichteten festgesetzt.
-4 Die Artikel 4–8 bleiben vorbehalten.
+Für Kinder ohne Wohnsitz im Kanton Bern ist eine erhöhte Mindesttaxe zu bezahlen.
+3
+
+Im Rahmen des Unterschiedes zwischen dem Mindestansatz und den Selbstkosten der Klinik wird die Pflegetaxe unter Berücksichtigung von Einkommen,
+Vermögen, Anwartschaften, Zahl und Alter der Familienglieder sowie anderer
+wirtschaftlicher Verhältnisse des Kranken und der zu seinem Unterhalt Verpflichteten festgesetzt.
+4
+
+Die Artikel 4–8 bleiben vorbehalten.
 
 Art. 4
-1 Für alle Kinder, die auf Kosten bernischer Fürsorgebehörden oder Jugendgerichte verpflegt werden, ist
+1
+Für alle Kinder, die auf Kosten bernischer Fürsorgebehörden oder des
+Kantons Bern verpflegt werden, ist die für Kinder mit Wohnsitz im Kanton Bern
+geltende Taxe zu bezahlen. *
+2
 
-die für Kinder mit Wohnsitz im Kanton Bern geltende Taxe zu bezahlen.
-2 Die Pflegetaxe für Kinder, die auf Kosten einer öffentlichen oder privaten Versicherungseinrichtung
-
-verpflegt werden, ist, soweit tunlich, durch Vertrag mit dem Versicherer festzusetzen. Es sind dabei
-kostendeckende Ansätze anzustreben.
+Die Pflegetaxe für Kinder, die auf Kosten einer öffentlichen oder privaten Versicherungseinrichtung verpflegt werden, ist, soweit tunlich, durch Vertrag mit
+dem Versicherer festzusetzen. Es sind dabei kostendeckende Ansätze anzustreben.
 Art. 5
-In besondern Fällen kann die Aufsichtskommission den persönlichen oder wirtschaftlichen Verhältnissen
-der zahlungspflichtigen Personen durch Herabsetzung oder Erhöhung der Pflegetaxe Rechnung tragen.
-
+1
+In besondern Fällen kann die Aufsichtskommission den persönlichen oder
+wirtschaftlichen Verhältnissen der zahlungspflichtigen Personen durch Herabsetzung oder Erhöhung der Pflegetaxe Rechnung tragen.
 Art. 6
-1 Beurlaubten Kindern kann die Pflegetaxe für die Zeit ihrer Abwesenheit ermässigt werden. Eine
+1
+Beurlaubten Kindern kann die Pflegetaxe für die Zeit ihrer Abwesenheit ermässigt werden. Eine Herabsetzung ist ausgeschlossen, wenn die Abwesenheit weniger als drei aufeinanderfolgende Tage dauert.
+2
 
-Herabsetzung ist ausgeschlossen, wenn die Abwesenheit weniger als drei aufeinanderfolgende Tage
-dauert.
-2 Für Kinder, die nur während des Tages oder der Nacht in der Klinik betreut werden, kann die Pflegetaxe
-
-ebenfalls ermässigt werden.
+Für Kinder, die nur während des Tages oder der Nacht in der Klinik betreut
+werden, kann die Pflegetaxe ebenfalls ermässigt werden.
 Art. 7
-1 Die festgesetzte Pflegetaxe ist monatlich oder vierteljährlich zu bezahlen.
-2 Ein- und Austrittstage werden in der Regel als ganze Tage gezählt.
+1
+Die festgesetzte Pflegetaxe ist monatlich oder vierteljährlich zu bezahlen.
+2
+
+Ein- und Austrittstage werden in der Regel als ganze Tage gezählt.
+
+3
+
+812.562
 
 Art. 8
-Eine Kostengutsprache, die nicht durch eine andere gültige Gutsprache ersetzt wird, kann nur
-zurückgezogen werden, wenn gleichzeitig das Kind aus der Klinik zurückgenommen und in Verhältnisse
-versetzt wird, die hinreichende Sicherheit dafür bieten, dass es durch sein Verhalten weder sich selbst
-noch andere gefährdet.
+1
+Eine Kostengutsprache, die nicht durch eine andere gültige Gutsprache ersetzt wird, kann nur zurückgezogen werden, wenn gleichzeitig das Kind aus
+der Klinik zurückgenommen und in Verhältnisse versetzt wird, die hinreichende
+Sicherheit dafür bieten, dass es durch sein Verhalten weder sich selbst noch
+andere gefährdet.
 Art. 9
-1 Alle Kinder haben die vorgeschriebene Bekleidung mitzubringen.
-2 Was fehlt oder mangelhaft ist, kann von der Klinik auf Kosten der zahlungspflichtigen Person oder
+1
+Alle Kinder haben die vorgeschriebene Bekleidung mitzubringen.
+2
 
-Behörde angeschafft oder ersetzt werden, wenn trotz Aufforderung nicht innerhalb eines Monats
-nachgeliefert wird.
-3 Unterhalt und Ersatz der Kleider fallen bei Fürsorgekindern und bei minderbemittelten Selbstzahlern zu
+Was fehlt oder mangelhaft ist, kann von der Klinik auf Kosten der zahlungspflichtigen Person oder Behörde angeschafft oder ersetzt werden, wenn trotz
+Aufforderung nicht innerhalb eines Monats nachgeliefert wird.
+3
 
-Lasten der Klinik.
-4 Verfügt ein mittelloses Kind beim Austritt aus der Klinik über keine ordentliche Bekleidung mehr, so wird
+Unterhalt und Ersatz der Kleider fallen bei Fürsorgekindern und bei minderbemittelten Selbstzahlern zu Lasten der Klinik.
+4
 
-es von der Klinik auf ihre Kosten mit dem Nötigen ausgestattet.
+Verfügt ein mittelloses Kind beim Austritt aus der Klinik über keine ordentliche
+Bekleidung mehr, so wird es von der Klinik auf ihre Kosten mit dem Nötigen
+ausgestattet.
 Art. 10
-1 Diese Verordnung tritt am 1. Januar 1975 in Kraft.
-2 Mit ihrem Inkrafttreten werden alle widersprechenden Vorschriften aufgehoben, insbesondere die
+1
+Diese Verordnung tritt am 1. Januar 1975 in Kraft.
+2
 
-Verordnung vom 27. Dezember 1968 über die Kostgelder in der kantonalen kinderpsychiatrischen Station
-Neuhaus, Ittigen.
+Mit ihrem Inkrafttreten werden alle widersprechenden Vorschriften aufgehoben, insbesondere die Verordnung vom 27. Dezember 1968 über die Kostgelder in der kantonalen kinderpsychiatrischen Station Neuhaus, Ittigen.
+
 Bern, 11. Dezember 1974
+
 Im Namen des Regierungsrates
 Der Präsident: Blaser
 Der Staatsschreiber: Josi
-Anhang
-11.12.1974 V
-GS 1974/371, in Kraft am 1. 1. 1975
+
+812.562
+
+4
+
+Änderungstabelle - nach Beschluss
+Beschluss
+11.12.1974
+27.10.2010
+
+Inkrafttreten
+01.01.1975
+01.01.2011
+
+Element
+Erlass
+Art. 4 Abs. 1
+
+Änderung
+Erstfassung
+geändert
+
+BAG-Fundstelle
+1974 d 371 | f 384
+10-108
+
+5
+
+812.562
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 4 Abs. 1
+
+Beschluss
+11.12.1974
+27.10.2010
+
+Inkrafttreten
+01.01.1975
+01.01.2011
+
+Änderung
+Erstfassung
+geändert
+
+BAG-Fundstelle
+1974 d 371 | f 384
+10-108
