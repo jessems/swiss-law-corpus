@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21.01"
 title: "Règlement d’exécution de la loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/171490/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/171491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31041"
 format: "pdf"
 ---
@@ -202,7 +202,7 @@ b) l’annulation de la session d’examens.
 Art. 24 Réclamations
 1 Le résultat de l’examen peut faire l’objet d’une réclamation écrite au président de la commission, dans un délai de 30 jours, à compter de la communication du procès-verbal
 d’examen.
-2 Il peut être recouru dans un délai de 30 jours, auprès du Tribunal administratif, contre la décision du président de la commission.
+2 Il peut être recouru dans un délai de 30 jours, auprès de la chambre administrative de la Cour de justice (33), contre la décision du président de la commission.
 Art. 25(29) Délivrance du certificat de capacité
 Le service délivre un certificat de capacité contresigné par le président de la commission au candidat qui a réussi l'examen.
 
@@ -667,10 +667,12 @@ R d’exécution de la loi sur la restauration, le débit de boissons et l’hé
 10.03.2010
 18.05.2010
 03.11.2010
+01.01.2011
 
 01.06.2010
 18.05.2010
 11.11.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 43/2
@@ -712,3 +714,4 @@ a. : 1/3
 30. n.t. : 14, 16
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 32. n.t. : 31/1, 38, 56, 57/1
+33. n.t. : rectification selon 7C/1, B 2 05 (24/2)
