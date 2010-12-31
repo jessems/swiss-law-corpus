@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.300"
 title: "Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/44756/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44759/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8316"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ cate per analogia le prescrizioni della LPC 6), della relativa ordinanza sussidi
 5) RS 831.30
 6) RS 831.30
 
-1.1.2008
+1.1.2011
 
 1
 
@@ -73,23 +73,25 @@ invalidità
 Limitazione del
 rimborso
 
-Art. 4
-In caso di soggiorno in un istituto vengono computate al massimo le
-tariffe massime stabilite dal Cantone per gli istituti da esso sostenuti con
-sussidi (case per anziani e di cura) rispettivamente le tasse da esso
-stabilite (istituzioni per invalidi).
+Art. 4 3)
+In caso di soggiorno in un istituto vengono computate al massimo la
+partecipazione alle spese massima degli ospiti stabilita dal Governo per le
+case per anziani e di cura e per le unità di cura che figurano nell'elenco
+delle case di cura (case per anziani e di cura), rispettivamente le tariffe per
+le strutture per persone andicappate stabilite nella legge sulla promozione
+delle persone andicappate.
 Art. 5
 Per le spese personali di persone che vivono permanentemente o per un
 lungo periodo in un istituto o in un ospedale viene concessa una percentuale del 27 percento dell'importo per il fabbisogno vitale generale per
 persone sole.
-Art. 6 3)
+Art. 6 4)
 Per beneficiari di rendite di vecchiaia in istituti o ospedali, nel primo anno
 di beneficio l'importo della sostanza deve essere computato quale reddito
 in ragione di un quinto.
 Art. 7
 1
 Ai beneficiari di prestazioni complementari annue vengono rimborsate
-nell'ambito della LPC 4) le spese comprovate dovute a malattia e
+nell'ambito della LPC 5) le spese comprovate dovute a malattia e
 invalidità, insorte nell'anno in corso.
 2
 Il rimborso di spese dovute a malattia e invalidità comprende spese che
@@ -99,29 +101,32 @@ Art. 8
 Il rimborso di spese dovute a malattia e invalidità è limitato ad al massimo:
 a) 25 000 franchi all'anno per le seguenti persone che vivono a casa:
 1. persone sole e vedove;
-2. coniugi o partner registrati di persone che vivono in un istituto o
-in un ospedale;
-b) 50 000 franchi all'anno per coniugi che vivono a casa;
-c) 10 000 franchi all'anno per orfani di entrambi i genitori che vivono a
-casa;
 1
 
 1) RS 831.301
 2) RS 831.10
-3) Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
-4) RS 831.30
+3) Testo giusta articolo 47 della legge sulla cura degli ammalati, CSC 506.000,
+
+entrato in vigore il 1° gennaio 2011
+4) Testo giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
+5) RS 831.30
 
 2
 
-1.1.2008
+1.1.2011
 
 Legge cantonale sulle prestazioni complementari
 
 544.300
 
-d)
+2.
 
-6 000 franchi all'anno per persone che vivono in un istituto o in un
+coniugi o partner registrati di persone che vivono in un istituto o
+in un ospedale;
+b) 50 000 franchi all'anno per coniugi che vivono a casa;
+c) 10 000 franchi all'anno per orfani di entrambi i genitori che vivono a
+casa;
+d) 6 000 franchi all'anno per persone che vivono in un istituto o in un
 ospedale.
 2
 Per le persone che vivono a casa e hanno diritto a un assegno per grandi
@@ -167,24 +172,14 @@ legge compete alla Cassa di compensazione AVS.
 2
 Le spese amministrative risultanti dall'attuazione sono a carico della
 Confederazione e del Cantone.
-Art. 13
-I comuni forniscono alla Cassa di compensazione AVS le informazioni Partecipazione
-dei comuni
-necessarie all'attuazione della presente legge.
-1
-
-1.1.2008
+1.1.2011
 
 3
 
 544.300
 
-Legge cantonale sulle prestazioni complementari
-Le agenzie AVS adempiono ai compiti che si presentano nei comuni
-secondo le istruzioni della Cassa di compensazione AVS.
-3
-I comuni si assumono le relative spese amministrative.
-2
+Partecipazione
+dei comuni
 
 Informazione
 
@@ -196,6 +191,17 @@ informazioni
 Obbligo di
 segretezza
 
+Legge cantonale sulle prestazioni complementari
+
+Art. 13
+1
+I comuni forniscono alla Cassa di compensazione AVS le informazioni
+necessarie all'attuazione della presente legge.
+2
+Le agenzie AVS adempiono ai compiti che si presentano nei comuni
+secondo le istruzioni della Cassa di compensazione AVS.
+3
+I comuni si assumono le relative spese amministrative.
 Art. 14
 La Cassa di compensazione AVS informa adeguatamente le possibili persone aventi diritto sulle prestazioni complementari.
 Art. 15
@@ -224,8 +230,6 @@ segreto nei confronti di terzi.
 III.
 Opposizione
 
-Ricorso
-
 4
 
 Rimedi giuridici
@@ -233,15 +237,16 @@ Rimedi giuridici
 Art. 18
 Contro decisioni della Cassa di compensazione AVS gli interessati possono sollevare opposizione entro 30 giorni dalla comunicazione della
 decisione all'autorità decidente in forma scritta o – se si presentano personalmente – in forma orale.
-Art. 19
-Contro le decisioni su opposizione della Cassa di compensazione AVS
-può essere presentato ricorso entro 30 giorni dalla comunicazione della
-1.1.2008
+
+1.1.2011
 
 Legge cantonale sulle prestazioni complementari
 
 544.300
 
+Art. 19
+Contro le decisioni su opposizione della Cassa di compensazione AVS Ricorso
+può essere presentato ricorso entro 30 giorni dalla comunicazione della
 decisione su opposizione al Tribunale amministrativo del Cantone dei
 Grigioni.
 
@@ -268,6 +273,6 @@ Entrata in vigore
 3) AGS 1966, 147
 4) Posta in vigore il 1° gen. 2008 con DG del 27 nov. 2007
 
-1.1.2008
+1.1.2011
 
 5

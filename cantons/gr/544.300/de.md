@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "544.300"
 title: "Gesetz über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/44756/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/44759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8316"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Vorschriften des ELG 6), der gestützt darauf erlassenen Verordnung
 7) SR 831.301
 8) SR 831.10
 
-1.01.2008
+1.01.2011
 
 1
 
@@ -55,10 +55,11 @@ Vorschriften des ELG 6), der gestützt darauf erlassenen Verordnung
 
 Gesetz über Ergänzungsleistungen
 
-Art. 4
-Kosten in Heimen Bei Aufenthalt in einem Heim werden höchstens die vom Kanton für die
-von ihm mit Beiträgen unterstützten Heime festgelegten Maximaltarife
-(Alters- und Pflegeheime) beziehungsweise die von ihm festgelegten Taxen (Behinderteneinrichtungen) angerechnet.
+Art. 4 1)
+Kosten in Heimen Bei Aufenthalt in einem Heim werden höchstens die von der Regierung
+für die auf der Pflegeheimliste aufgeführten Alters- und Pflegeheime und
+Pflegegruppen festgelegten maximalen Kostenbeteiligungen der Bewohner (Alters- und Pflegeheime) beziehungsweise die im Gesetz über die
+Förderung von Menschen mit Behinderungen festgelegten Tarife für Behinderteneinrichtungen angerechnet.
 
 Persönliche
 Auslagen
@@ -74,7 +75,7 @@ Vergütung
 
 Art. 5
 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben, wird für persönliche Auslagen ein Anteil des Betrages für den allgemeinen Lebensbedarf für Alleinstehende von 27 Prozent gewährt.
-Art. 6 1)
+Art. 6
 Für Altersrentnerinnen und Altersrentner in Heimen oder Spitälern ist der
 Vermögensverzehr im ersten Bezugsjahr mit einem Fünftel zu berechnen.
 Art. 7
@@ -95,20 +96,21 @@ c) 10 000 Franken im Jahr für zu Hause lebende Vollwaisen,
 d) 6 000 Franken im Jahr für Personen, die in einem Heim oder Spital
 leben,
 begrenzt.
-2
-Bei zu Hause lebenden Personen mit einem Anspruch auf eine Hilflosenentschädigung der IV oder der Unfallversicherung erhöht sich der Höchstbetrag nach Absatz 1 Buchstabe a bei schwerer Hilflosigkeit auf 90 000
 
-1) Fassung gemäss Artikel 47 Krankenpflegegesetz; BR 506.000
+1) Fassung gemäss Artikel 47 Krankenpflegegesetz, BR 506.000, am 1. Januar
+
+2011 in Kraft getreten
 2) SR 831.30
 
 2
 
-1.01.2008
+1.01.2011
 
 Gesetz über Ergänzungsleistungen
 
 544.300
 
+Bei zu Hause lebenden Personen mit einem Anspruch auf eine Hilflosenentschädigung der IV oder der Unfallversicherung erhöht sich der Höchstbetrag nach Absatz 1 Buchstabe a bei schwerer Hilflosigkeit auf 90 000
 Franken, soweit die Kosten für Pflege und Betreuung durch die Hilflosenentschädigung nicht gedeckt sind.
 3
 Der Höchstbetrag wird auch bei Bezügerinnen und Bezügern einer Hilflosenentschädigung der AHV, die vorher eine Hilflosenentschädigung der
@@ -116,6 +118,8 @@ IV bezogen haben, nach Absatz 2 erhöht.
 4
 Ändert der Bund die Mindesthöhe der Krankheits- und Behinderungskosten, gelten diese geänderten Ansätze als kantonale Höchstbeiträge für
 die Krankheits- und Behinderungskosten.
+2
+
 Art. 9
 Pflichtleistungen, die im Rahmen von obligatorischen Sozialversicherun- Wirtschaftliche
 zweckgen erbracht wurden, gelten als wirtschaftlich und zweckmässig. Kosten und
@@ -124,8 +128,7 @@ für Behandlungen, die ausserhalb des Leistungskatalogs einer obligatori- Leistu
 schen Sozialversicherung liegen, werden in der Regel nicht vergütet.
 2
 Kosten für Leistungen, die ausserhalb des Geltungsbereiches von Sozialversicherungen erbracht wurden, werden ausnahmsweise vergütet, wenn
-die medizinische Notwendigkeit, die Wirtschaftlichkeit und
-Zweckmässigkeit nachgewiesen sind.
+die medizinische Notwendigkeit, die Wirtschaftlichkeit und Zweckmässigkeit nachgewiesen sind.
 1
 
 Art. 10
@@ -152,23 +155,20 @@ Art. 13
 Die Gemeinden erteilen der AHV-Ausgleichskasse die für den Vollzug Mitwirkung der
 Gemeinden
 dieses Gesetzes notwendigen Auskünfte.
-2
-Die AHV-Zweigstellen nehmen die in den Gemeinden anfallenden Aufgaben nach Weisung der AHV-Ausgleichskasse wahr.
-3
-Die Gemeinden tragen die damit verbundenen Verwaltungskosten.
 
-1.01.2008
+1.01.2011
 
 3
 
 544.300
 
 Gesetz über Ergänzungsleistungen
+Die AHV-Zweigstellen nehmen die in den Gemeinden anfallenden Aufgaben nach Weisung der AHV-Ausgleichskasse wahr.
+3
+Die Gemeinden tragen die damit verbundenen Verwaltungskosten.
+2
 
 Information
-
-Art. 14
-Die AHV-Ausgleichskasse informiert die möglichen anspruchsberechtigten Personen in angemessener Weise über die Ergänzungsleistungen.
 
 Verfahren
 
@@ -176,6 +176,8 @@ Auskunftspflicht
 
 Schweigepflicht
 
+Art. 14
+Die AHV-Ausgleichskasse informiert die möglichen anspruchsberechtigten Personen in angemessener Weise über die Ergänzungsleistungen.
 Art. 15
 Gesuche um Gewährung einer Ergänzungsleistung sind bei der Gemeindezweigstelle am Wohnsitz des Gesuchstellers einzureichen. Nach Überprüfung der persönlichen und finanziellen Verhältnisse ist das Gesuch an
 die AHV-Ausgleichskasse weiterzuleiten, welche darüber entscheidet.
@@ -195,8 +197,6 @@ Die mit dem Vollzug des Gesetzes betrauten Organe haben Dritten gegenüber Versc
 III.
 Einsprache
 
-Beschwerde
-
 4
 
 Rechtsmittel
@@ -205,18 +205,19 @@ Art. 18
 Gegen Verfügungen der AHV-Ausgleichskasse können die Betroffenen innerhalb von 30 Tagen seit Mitteilung des Entscheides schriftlich oder - bei
 persönlicher Vorsprache - mündlich bei der verfügenden Stelle Einsprache
 erheben.
-Art. 19
-Gegen Einspracheentscheide der AHV-Ausgleichskasse kann innerhalb
-von 30 Tagen seit Mitteilung des Einspracheentscheides Beschwerde an
-das Verwaltungsgericht des Kantons Graubünden erhoben werden.
 
-1.01.2008
+1.01.2011
 
 Gesetz über Ergänzungsleistungen
 
-IV.
-
 544.300
+
+Art. 19
+Gegen Einspracheentscheide der AHV-Ausgleichskasse kann innerhalb Beschwerde
+von 30 Tagen seit Mitteilung des Einspracheentscheides Beschwerde an
+das Verwaltungsgericht des Kantons Graubünden erhoben werden.
+
+IV.
 
 Schlussbestimmungen
 
@@ -237,6 +238,6 @@ zes 4).
 3) AGS 1966, 147
 4) Mit RB vom 27. November 2007 auf den 1. Januar 2008 in Kraft gesetzt.
 
-1.01.2008
+1.01.2011
 
 5
