@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "843.12"
 title: "Décret concernant l'encouragement à la transformation et à la modernisation de logements anciens"
 lang: "fr"
-version: "1994-09-01"
-source: "https://www.lexfind.ch/tolv/61906/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/224943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11700"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Décret
 concernant l'encouragement à la transformation
 et à la modernisation de logements anciens
 
+Etat au
+1er janvier 2011
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 11 mai 1994,
 décrète:
@@ -27,8 +30,8 @@ But
 Article premier Dans le but de soutenir des emplois dans le secteur de la
 construction et de maintenir certains loyers à des montants raisonnables, l'Etat
 et les communes encouragent la transformation et la modernisation de
-logements anciens d'immeubles locatifs en prenant à charge chaque année
-une partie des intérêts de l'investissement exigé par les travaux.
+logements anciens d'immeubles locatifs en prenant à charge chaque année une
+partie des intérêts de l'investissement exigé par les travaux.
 
 Aides publiques
 
@@ -36,16 +39,14 @@ Art. 2 1L'Etat et les communes prennent en charge la moitié de l'intérêt du
 capital investi pendant quinze ans.
 2
 
-L'Etat et la commune du lieu de situation de l'immeuble participent à part
-égale à l'aide apportée. La commune donne un préavis sur les projets qui la
+L'Etat et la commune du lieu de situation de l'immeuble participent à part égale
+à l'aide apportée. La commune donne un préavis sur les projets qui la
 concernent.
 3
-
-Le solde des intérêts incombe au propriétaire. Celui-ci peut bénéficier de
-l'aide des pouvoirs publics même si le financement de l'opération intervient
-grâce à des fonds propres.
+Le solde des intérêts incombe au propriétaire. Celui-ci peut bénéficier de l'aide
+des pouvoirs publics même si le financement de l'opération intervient grâce à
+des fonds propres.
 4
-
 L'intérêt du capital investi (emprunts et fonds propres) pris en considération le
 sera au taux pratiqué par la Banque cantonale neuchâteloise pour les prêts
 hypothécaires en premier rang.
@@ -64,7 +65,6 @@ Sont notamment considérés comme tels:
 – la réfection du toit;
 – l'aménagement de cuisines, de toilettes, de salles de bains et de douches.
 3
-
 Les travaux doivent être entrepris et achevés dans les deux ans à compter de
 la décision d'aide cantonale.
 Montant des
@@ -73,6 +73,7 @@ par logement
 
 Art. 4 1Le montant pris en considération dans le calcul de l'aide est de 80.000
 francs au maximum par logement.
+
 FO 1994 No 50
 
 1
@@ -90,9 +91,9 @@ Valeurs limites
 Art. 5 1La valeur du logement rénové ne doit pas dépasser le coût de revient
 d'un logement neuf.
 2
-
 Le Conseil d'Etat détermine ces valeurs en fonction des critères retenus dans
 la loi sur l'aide au logement, du 17 décembre 19852).
+
 Prise en
 considération
 
@@ -103,38 +104,31 @@ Année de
 construction ou de
 rénovation
 
-Art. 7 Seuls les immeubles construits avant le 1er janvier 1970 et qui n'ont
-pas fait l'objet de travaux de rénovation importants depuis dix ans peuvent
-bénéficier de la présente aide.
+Art. 7 Seuls les immeubles construits avant le 1er janvier 1970 et qui n'ont pas
+fait l'objet de travaux de rénovation importants depuis dix ans peuvent bénéficier
+de la présente aide.
 
 Amortissement
 
-Art. 8 L'amortissement des capitaux investis subventionnés s'étalera sur
-vingt-cinq ans au maximum. Il ne peut être reporté sur les loyers que pour la
-moitié, le solde étant à la charge du propriétaire.
+Art. 8 L'amortissement des capitaux investis subventionnés s'étalera sur vingtcinq ans au maximum. Il ne peut être reporté sur les loyers que pour la moitié,
+le solde étant à la charge du propriétaire.
 
 Loyers
 
 Art. 9 1Les loyers des logements après rénovation seront déterminés en
 retenant:
-–
-–
-–
-–
-
-le loyer avant rénovation;
-la part des frais d'intérêts laissée à la charge du propriétaire;
-la moitié des frais d'amortissement des capitaux investis subventionnés;
-les frais d'entretien et d'exploitation générés par la rénovation.
-
+– le loyer avant rénovation;
+– la part des frais d'intérêts laissée à la charge du propriétaire;
+– la moitié des frais d'amortissement des capitaux investis subventionnés;
+– les frais d'entretien et d'exploitation générés par la rénovation.
 2
-
 Les travaux à plus-value non subventionnés peuvent être répercutés sur les
 loyers selon le code des obligations.
+
 Aides fédérales
 
-Art. 10 Les propriétaires qui exécutent des travaux de rénovation générant
-une plus-value au sens du présent décret pour un montant d'investissement
+Art. 10 Les propriétaires qui exécutent des travaux de rénovation générant une
+plus-value au sens du présent décret pour un montant d'investissement
 supérieur à 40.000 francs par logement doivent solliciter l'octroi des
 abaissements à fonds perdu prévus par la loi fédérale encourageant la
 construction et l'accession à la propriété du logement, du 4 octobre 19743).
@@ -144,12 +138,9 @@ Surveillance
 Art. 11 1Les nouveaux loyers sont soumis à la surveillance de l'Etat pendant
 quinze ans. Ils ne peuvent être augmentés sans autorisation.
 2
-
 A l'échéance des quinze ans, le propriétaire a la faculté de reporter sur les
-loyers la part des frais d'intérêts qui n'est plus supportée par les pouvoirs
-publics.
+loyers la part des frais d'intérêts qui n'est plus supportée par les pouvoirs publics.
 3
-
 Cette restriction sera mentionnée au registre foncier.
 
 Renonciation à
@@ -157,6 +148,7 @@ l'aide
 
 Art. 12 1Le bénéficiaire de l'aide accordée par les pouvoirs publics ne peut y
 renoncer durant une période de dix ans.
+
 1)
 2)
 3)
@@ -178,10 +170,9 @@ Financement
 Art. 13 1Par la présente action, l'Etat encourage la rénovation de 250
 logements jusqu'au 31 décembre 1995 au plus tard.
 2
-
 Ces logements seront pris en considération dans le cadre de l'initiative
-populaire "davantage de logements à loyer modéré", acceptée le 23 mars
-1992.
+populaire "davantage de logements à loyer modéré", acceptée le 23 mars 1992.
+
 Répartition
 
 Art. 14 Selon les besoins manifestés, le Conseil d'Etat veille à une juste
@@ -194,13 +185,16 @@ présent décret et désigne le département chargé de son exécution.
 
 Procédure
 
-Art. 16 1Le département statue sur les demandes d'aide qui lui sont
+Art. 164) 1Le département statue sur les demandes d'aide qui lui sont
 adressées.
 2
 
-Ses décisions peuvent faire l'objet d'un recours au Tribunal administratif,
-conformément à la loi sur la procédure et la juridiction administratives, du 27
-juin 19794).
+La procédure est régie par la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 19795).
+3
+
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+cantonal, conformément à la LPJA.
 Exécution
 
 Art. 17
@@ -217,7 +211,9 @@ Décret promulgué par le Conseil d'Etat le 31 août 1994. L'entrée en vigueur 
 fixée avec effet au 1er septembre 1994.
 
 4)
+5)
 
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 RSN 152.130
 
 3
