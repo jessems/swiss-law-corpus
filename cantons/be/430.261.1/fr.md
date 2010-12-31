@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/116279/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/116293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 24 août 2005
 
 Ordonnance
-pour l’élection des délégués de la Caisse d’assurance du corps
+pour l'élection des délégués de la Caisse d'assurance du corps
 enseignant bernois (OE CACEB)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 29, alinéa 4 et l’article 46, alinéa 1 de la loi du 14 décembre 2004 sur la Caisse d’assurance du
+vu l'article 29, alinéa 4 et l'article 46, alinéa 1 de la loi du 14 décembre 2004 sur la Caisse d'assurance du
 corps enseignant bernois (LCACEB) [RSB 430.261],
-sur proposition de la Direction de l’instruction publique,
+sur proposition de la Direction de l'instruction publique,
 arrête:
 1. Dispositions générales
 1.1 Cercles électoraux et droit de vote
@@ -157,7 +157,7 @@ Tâches
 Le comité directeur est responsable de l’organisation et de la conduite de l’assemblée de cercle électoral
 et veille dans la mesure du possible à ce que le nombre de candidatures soit suffisant pour les élections
 des délégués.
-2. Organisation et conduite de l’assemblée de cercle électoral
+2. Organisation et conduite de l'assemblée de cercle électoral
 Art. 13
 Calendrier
 1 Le comité directeur invite les électeurs et les électrices à l’assemblée de cercle électoral
@@ -417,7 +417,7 @@ Berne, le 24 août 2005
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe [Teneur du 11. 11. 2009]
+Annexe [Teneur du 22. 12. 2010]
 Commune
 
 Cercle électoral
@@ -802,10 +802,6 @@ Berne
 
 Berne-Ville
 
-Albligen
-
-Berne-Sud
-
 Allmendingen
 
 Berne-Sud
@@ -918,6 +914,10 @@ Rüschegg
 
 Berne-Sud
 
+Schwarzenburg [Introduit le 1. 12. 2010]
+
+Berne-Sud
+
 Tägertschi
 
 Berne-Sud
@@ -927,10 +927,6 @@ Toffen
 Berne-Sud
 
 Trimstein
-
-Berne-Sud
-
-Wahlern
 
 Berne-Sud
 
@@ -1178,10 +1174,6 @@ Bleienbach
 
 Haute-Argovie
 
-Bollodingen
-
-Haute-Argovie
-
 Busswil bei Melchnau
 
 Haute-Argovie
@@ -1234,19 +1226,11 @@ Inkwil
 
 Haute-Argovie
 
-Kleindietwil
-
-Haute-Argovie
-
 Koppigen
 
 Haute-Argovie
 
 Langenthal
-
-Haute-Argovie
-
-Leimiswil
 
 Haute-Argovie
 
@@ -1762,10 +1746,6 @@ Büren an der Aare
 
 Seeland
 
-Busswil bei Büren
-
-Seeland
-
 Diessbach bei Büren
 
 Seeland
@@ -1979,15 +1959,19 @@ Appendice
 ROB 05–105; en vigueur dès le 1. 6. 2005
 Modifications
 1.11.2006 O
-ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+ROB 06–127 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2007
-
 24.10.2007 O
-ROB 07–131 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+ROB 07–131 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2008
 15.10.2008 O
-ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d’administration des faillites en
+ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
 2010
+
 11.11.2009 O
 ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
+1.12.2010 O
+ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
+22.12.2010 O
+ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
