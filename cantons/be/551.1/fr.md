@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/111686/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/111693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -58,19 +58,19 @@ difficile. [Teneur du 11. 3. 2007]
 Art. 2
 Police judiciaire
 La police judiciaire prend les mesures nécessaires à la poursuite d'actes punissables et les mesures
-provisoires nécessaires à une poursuite pénale efficace conformément aux dispositions du Code de
-procédure pénale.
+provisoires nécessaires à une poursuite pénale efficace conformément aux dispositions du code de
+procédure pénale suisse du 5 octobre 2007 (CPP) [FF 2007 6583] [Teneur du 27. 10. 2010] .
 Art. 3 [Teneur du 4. 9. 2008]
 Police de sécurité [Teneur du 11. 3. 2007]
-1 La police de sécurité accomplit les tâches définies à l’article 1, alinéa 1, lettres a, b et c ainsi qu’à
+1 La police de sécurité accomplit les tâches définies à l'article 1, alinéa 1, lettres a, b et c ainsi qu'à l'article
 
-l’article 1, alinéa 2. Il lui incombe en particulier d’empêcher la commission imminente d’actes punissables
-ou d’interrompre la commission de tels actes.
+1, alinéa 2. Il lui incombe en particulier d'empêcher la commission imminente d'actes punissables ou
+d'interrompre la commission de tels actes.
 2 La Police cantonale est compétente pour ordonner la surveillance de la correspondance par
 
-télécommunication (identification des usagers et données relatives au trafic) en dehors d’une procédure
-pénale afin de retrouver des personnes disparues. L’autorisation du juge est régie par les prescriptions du
-Code de procédure pénale du 15mars 1995 (CPP) [RSB 321.1].
+télécommunication (identification des usagers et données relatives au trafic) en dehors d'une procédure
+pénale afin de retrouver des personnes disparues. L'autorisation du juge est régie par les prescriptions du
+code de procédure pénale suisse [Teneur du 27. 10. 2010] .
 Art. 4
 Police routière
 La police routière accomplit les tâches relevant de la surveillance, de la régulation et de la signalisation
@@ -124,7 +124,7 @@ cantonale ainsi qu’aux directives techniques de la Police cantonale.
 5 Le Conseil-exécutif règle par voie d’ordonnance les conditions mentionnées aux alinéas 2 et 3. Il peut
 
 habiliter la Direction de la police et des affaires militaires à préciser certains détails.
-3. Accomplissement des tâches de police de sécurité, de police routière et d’autres tâches de
+3. Accomplissement des tâches de police de sécurité, de police routière et d'autres tâches de
 police communale [Teneur du 11. 3. 2007]
 3.1 Généralités [Introduit le 11. 3. 2007]
 Art. 9 [Teneur du 11. 3. 2007]
@@ -431,8 +431,7 @@ Principes
 tâches de la police, sous réserve des dispositions d'autres lois.
 2 La poursuite des actes punissables ainsi que les mesures provisoires nécessaires à une poursuite
 
-pénale efficace sont régies par le Code de procédure pénale, sous réserve des dispositions fédérales sur
-la procédure pénale.
+pénale efficace sont régies par le code de procédure pénale suisse [Teneur du 27. 10. 2010] .
 Art. 27
 Appréhension, contrôle d'identité
 1 Pour écarter un danger menaçant la sécurité et l'ordre public, ou aux conditions définies à l'article
@@ -541,8 +540,8 @@ d'office jusqu'à la décision sur ce point, mais au plus de 14 jours. Le tribun
 du dépôt d'une demande, puis de sa décision, l'autorité de police ainsi que la personne touchée par les
 mesures.
 Art. 30
-Avis de recherche
 
+Avis de recherche
 1 La Police cantonale [Teneur du 11. 3. 2007] lance un avis de recherche au sujet d'une personne dont le
 
 lieu de séjour est inconnu
@@ -596,9 +595,9 @@ d
 
 lorsque cette mesure sert à garantir l'exécution d'un renvoi, d'une expulsion ou d'une extradition.
 
-2 Les dispositions du Code de procédure pénale et la privation de liberté liée à l'assistance à l'exécution
+2 Les dispositions du code de procédure pénale suisse [Teneur du 27. 10. 2010] et la privation de liberté
 
-(art. 56) sont réservées.
+liée à l'assistance à l'exécution (art. 56) sont réservées.
 Art. 33
 2. Traitement des personnes retenues sous la garde de la Police cantonale [Teneur du 11. 3. 2007]
 La personne placée sous la garde de la Police cantonale [Teneur du 11. 3. 2007] en vertu de la présente
@@ -626,21 +625,22 @@ par décision judiciaire en vertu d'une autre loi.
 
 garde peut être prolongée pendant sept jours au plus à compter de l'appréhension. Les autorités
 compétentes doivent prendre immédiatement les mesures nécessaires pour que la privation de liberté soit
-réduite à un minimum. Le juge de l'arrestation ou, pour les mineurs, le Tribunal des mineurs peuvent
-ordonner des mesures substitutives. [Introduit le 14. 9. 2004]
-Art. 35
+réduite à un minimum. Le tribunal des mesures de contrainte peut [Teneur du 27. 10. 2010] ordonner des
+mesures substitutives. [Introduit le 14. 9. 2004]
 
+Art. 35
 4. Décision judiciaire
 1 Lorsqu'une personne est privée de liberté en vertu de la présente loi, la Police cantonale [Teneur du 11.
 
 3. 2007] requiert le plus vite possible une décision judiciaire concernant l'admissibilité et la prolongation de
 
 la privation de liberté.
-2 Les compétences concernant la garde et la garde prolongée sont régies par les prescriptions du Code
+2 La procédure et les compétences concernant la garde et la garde prolongée sont régies par les
 
-de procédure pénale sur la garde à vue et la détention provisoire, sous réserve des dispositions de la
-législation spéciale. Pour les mineurs, la loi du 21 janvier 1993 sur le régime applicable aux mineurs
-délinquants (LRM) [RSB 322.1] est applicable. [Teneur du 14. 9. 2004]
+prescriptions du code de procédure pénale suisse sur l'arrestation provisoire et la détention provisoire,
+sous réserve des dispositions de la législation spéciale. Pour les mineurs, elles sont régies par la loi
+fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (procédure pénale applicable
+aux mineurs, PPMin) [FF 2009 1705] . [Teneur du 27. 10. 2010]
 Art. 36
 Fouille de personnes
 1 La Police cantonale [Teneur du 11. 3. 2007] peut fouiller une personne
@@ -675,9 +675,9 @@ la surface ou dans les orifices et cavités du corps qu'il est possible d'examin
 Le déshabillage de la personne n'est admissible que s'il est indispensable pour écarter un danger
 menaçant la vie ou l'intégrité corporelle.
 3 En règle générale, une personne est fouillée par une personne du même sexe.
-4 Les dispositions du Code de procédure pénale concernant la fouille et l'examen de personnes sont
+4 Les dispositions du code de procédure pénale suisse [Teneur du 27. 10. 2010] concernant la fouille et
 
-réservées.
+l'examen de personnes sont réservées.
 Art. 37
 Fouille d'objets mobiliers
 1 La Police cantonale [Teneur du 11. 3. 2007] peut fouiller des véhicules ou d'autres objets mobiliers
@@ -709,6 +709,7 @@ Perquisition
 1 La Police cantonale [Teneur du 11. 3. 2007] peut pénétrer dans une maison, un appartement ou un local
 
 sans l'accord de l'ayant droit et perquisitionner uniquement
+
 a
 
 pour écarter un danger menaçant gravement la sécurité et l'ordre public;
@@ -795,6 +796,7 @@ personnes font valoir un droit sur un objet à restituer ou qu'il subsiste un do
 un délai est imparti aux intéressés pour obtenir une décision judiciaire quant à leur droit à la restitution. A
 l'échéance de ce délai, l'ordonnance de conservation est levée et l'objet est restitué à la personne à
 laquelle l'objet avait été enlevé.
+
 3 La restitution porte sur le produit de la réalisation de l'objet si celui-ci a été réalisé.
 
 Art. 44
@@ -842,6 +844,7 @@ Recours aux armes à feu
 1. si elle est dangereusement attaquée ou menacée d'une attaque dangereuse imminente,
 2. si d'autres personnes sont dangereusement attaquées ou menacées d'une attaque dangereuse
 imminente,
+
 3. si la mission ne peut être remplie qu'en faisant usage de l'arme, en particulier
 a
 
@@ -880,9 +883,10 @@ Principe
 
 du 11. 3. 2007] est régi par les dispositions de la loi du 19 février 1986 sur la protection des données
 (LCPD) [RSB 152.04] [Teneur du 31. 3. 2008] , sauf disposition contraire du droit fédéral ou d'une loi
+spéciale [Teneur du 27. 10. 2010] .
+2 Le code de procédure pénale suisse [Teneur du 27. 10. 2010] s'applique par analogie à la procédure et
 
-spéciale, en particulier du Code de procédure pénale.
-2 Le Code de procédure pénale s'applique par analogie à la procédure et aux voies de recours.
+aux voies de recours.
 3 Sauf disposition contraire de la législation et à moins qu'une conservation plus longue ne soit dans
 
 l'intérêt des personnes concernées, les données de police sont détruites, dans l'ampleur nécessaire, après
@@ -915,6 +919,7 @@ des communes [Teneur du 11. 3. 2007] . Les obligations particulières de garder 
 
 Art. 51
 Enregistrements d'images et de sons lors de manifestations de masse
+
 1 Lors de manifestations publiques ou dans le contexte de telles manifestations, la Police cantonale
 
 [Teneur du 11. 3. 2007] peut filmer ou photographier des personnes ou des groupes de personnes et
@@ -934,7 +939,6 @@ Art. 51b [Introduit le 4. 9. 2008]
 
 procéder à la vidéosurveillance interne et externe de bâtiments cantonaux publics librement accessibles
 s’il existe un besoin de protection accru et que cette mesure est requise pour protéger le bâtiment et ses
-
 utilisateurs et utilisatrices.
 2 Les droits découlant de celui de disposer des locaux sont exercés par les Directions, la Chancellerie
 
@@ -965,17 +969,20 @@ Art. 51d [Introduit le 4. 9. 2008]
 L’utilisation d’appareils d’enregistrement ou de transmission d’images doit être signalée clairement.
 Art. 51e [Introduit le 4. 9. 2008]
 5. Analyse
-1 Les images enregistrées sont analysées en cas de dénonciation, de plainte pénale ou d’indices concrets
+1 Les images enregistrées sont analysées en cas de dénonciation, de plainte pénale ou d'indices concrets
 
-de la commission d’un acte punissable et s’il faut s’attendre à ce que l’enregistrement puisse servir de
+de la commission d'un acte punissable et s'il faut s'attendre à ce que l'enregistrement puisse servir de
 preuve. Dans le cas contraire, les enregistrements ne sont pas traités et sont détruits après 100 jours.
-2 L’analyse est faite par la Police cantonale.
-3 Si l’analyse fait apparaître des indices concrets de la commission d’autres actes punissables qui ne sont
+2 L'analyse est faite par la Police cantonale.
+3 Si l'analyse fait apparaître des indices concrets de la commission d'autres actes punissables qui ne sont
 
 pas en rapport avec le fait à élucider, les données correspondantes seront également analysées.
-4 Après analyse, les données sont traitées selon les dispositions du Code de procédure pénale.
+4 Après analyse, les données sont traitées selon les dispositions du code de procédure pénale suisse
+
+[Teneur du 27. 10. 2010] .
 
 Art. 51f [Introduit le 4. 9. 2008]
+
 6. Ordonnance
 Le Conseil-exécutif règle les détails par voie d’ordonnance. Il définit en particulier
 a
@@ -1012,7 +1019,6 @@ Systèmes de traitement des données de la Police cantonale
 1 La Police cantonale se sert de systèmes de traitement des données adéquats pour l'accomplissement
 
 de ses tâches légales et pour le contrôle de la gestion de ses affaires.
-
 2 Elle peut se servir de ces systèmes pour traiter des données personnelles particulièrement dignes de
 
 protection et des profils de la personnalité.
@@ -1125,7 +1131,6 @@ exercice des droits civils.
 3 Dans les cas prévus par la loi, un certificat de bonnes mœurs est établi avec les informations
 
 complémentaires définies dans la loi.
-
 Art. 55
 Rapport d'informations
 1 La Police cantonale établit des rapports d'informations à l'intention des autorités pénales et des services
@@ -1187,7 +1192,6 @@ d’interventions dans le cadre des articles 12d à 12f. [Teneur du 11. 3. 2007]
 3 La responsabilité et la réparation morale sont exclues dans le cas de mesures licites exécutées contre
 
 des personnes par les organes de police du canton et des communes en vertu de l’article 24. Dans ces
-
 cas, une indemnité peut cependant être versée pour des raisons d’équité. [Teneur du 11. 3. 2007]
 4 ... [Abrogé le 11. 3. 2007]
 
@@ -1254,7 +1258,6 @@ Art. 63
 Dispositions d'exécution
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires de la présente loi.
 Art. 64
-
 Abrogation d'un acte législatif
 Le décret du 27 janvier 1920 sur la police locale est abrogé.
 Art. 65
@@ -1273,7 +1276,10 @@ actuellement L cantonale du 27. 3. 2006 sur la circulation routière (LCCR); RSB
 5. Loi du 16 mars 1995 sur les préfets et les préfétes (LPr) [Abrogée par L du 28. 3. 2006 sur les
 préfets et les préfètes (LPr); RSB 152.321]
 
-6. Code de procédure pénale du 15 mars 1995 (CPP) [RSB 321.1]
+6. Code de procédure pénale du 15 mars 1995 (CPP) [Abrogé par L du 11. 6. 2009 portant
+introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure
+pénale applicable aux mineurs (LiCPM); RSB 271.1]
+
 Art. 66
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
@@ -1287,6 +1293,7 @@ Appendice
 8.6.1997 L
 ROB 97–135; en vigueur dès le 1. 1. 1998
 Modifications
+
 11.6.2001 L
 ROB 01–84 (art. 88); L sur l'aide sociale (LASoc); en vigueur dès le 1. 1. 2002
 25.3.2002 L
@@ -1299,13 +1306,12 @@ ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2
 11.03.2007 L
 ROB 07–91; en vigueur dès le 1. 1. 2008
 Dispositions transitoires
-
 1. La Police cantonale transfère dans son corps les membres des polices communales aux
 conditions cumulatives suivantes:
 a
 
-Les membres des polices communales disposent d’une formation conforme aux
-exigences de l’Institut suisse de police ou sont titulaires d’un brevet fédéral
+Les membres des polices communales disposent d'une formation conforme aux
+exigences de l'Institut suisse de police ou sont titulaires d'un brevet fédéral
 professionnel de policier.
 
 b
@@ -1318,15 +1324,15 @@ La commune concernée commande des prestations pour une part au moins équivalen
 aux ressources humaines transférées.
 
 2. Le personnel transféré à la Police cantonale est rémunéré selon le système cantonal. Lors de
-l’intégration dans une classe de traitement, il est tenu compte autant que faire se peut de la
+l'intégration dans une classe de traitement, il est tenu compte autant que faire se peut de la
 rétribution antérieure.
 Des solutions particulières sont réservées pour les cadres des polices communales.
 3. Les premières personnes de contact de la Police cantonale pour les communes de Berne,
-Biel/Bienne, Langenthal et Berthoud sont designées d’entente entre le canton et ces communes.
+Biel/Bienne, Langenthal et Berthoud sont designées d'entente entre le canton et ces communes.
 4. Les contrats déjà conclus entre le canton et certaines communes sont résiliés selon les
 conditions fixées dans ces contrats. Au cas où le nouveau calcul rend la même prestation plus
-chère ou moins chère qu’auparavant, le contrat doit être adapté dans les deux ans qui suivent
-l’entrée en vigueur de la présente modification.
+chère ou moins chère qu'auparavant, le contrat doit être adapté dans les deux ans qui suivent
+l'entrée en vigueur de la présente modification.
 5. Le transfert entre communes et canton de la responsabilité des interventions se fait comme suit:
 a
 
@@ -1347,22 +1353,26 @@ d
 autres communes disposant de leur propre police communale: à une date à convenir
 entre le canton et chacune de ces communes, au plus tard le 1er janvier 2011.
 
-6. Pour certaines communes, le Conseil-exécutif peut, pour de justes motifs, prolonger d’une année
+6. Pour certaines communes, le Conseil-exécutif peut, pour de justes motifs, prolonger d'une année
 au maximum les délais prévus au chiffre 5 ci-dessus.
-7. Le Conseil-exécutif est habilité à prolonger d’un an le contrat de police judiciaire liant le canton et
+7. Le Conseil-exécutif est habilité à prolonger d'un an le contrat de police judiciaire liant le canton et
 la commune de Berne, si se produit le cas prévu au chiffre 6.
-8. Les dispositions de la section 3.2 de la loi sur la police s’appliquent aux communes concernées
+8. Les dispositions de la section 3.2 de la loi sur la police s'appliquent aux communes concernées
 par le chiffre 5 ci-dessus uniquement à partir du transfert de la responsabilité des interventions.
-Jusqu’à ce moment-là, les communes accomplissent les tâches prévues par la présente loi selon
+Jusqu'à ce moment-là, les communes accomplissent les tâches prévues par la présente loi selon
 la réglementation actuelle des compétences.
 31.3.2008 L
 ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
 4.9.2008 L
 ROB 09–24; en vigueur dès le 1. 7. 2009
+
 Dispositions transitoires
-1. Les appareils d’enregistrement ou de transmission d’images au sens de l’article 51a déjà
-installés à la date d’entrée en vigueur de la présente modification doivent être mis hors service
+1. Les appareils d'enregistrement ou de transmission d'images au sens de l'article 51a déjà installés
+à la date d'entrée en vigueur de la présente modification doivent être mis hors service
 immédiatement.
-2. Pour les appareils déjà installés, la vidéosurveillance au sens de l’article 51b requiert une
-décision dans un délai de trois mois après l’entrée en vigueur de la présente modification; cette
+2. Pour les appareils déjà installés, la vidéosurveillance au sens de l'article 51b requiert une
+décision dans un délai de trois mois après l'entrée en vigueur de la présente modification; cette
 décision doit être publiée avec une indication des voies de droit.
+27.10.2010 O
+ROB 10–109; O sur les adaptations de lois relevant de la technique législative dans le cadre de la
+réorganisation de l'administration de la justice et des tribunaux; en vigueur dès le 1. 1. 2011
