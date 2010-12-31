@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
 short: "OCOV"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20090101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ organici volatili
 814.018
 
 (OCOV)
-del 12 novembre 1997 (Stato 1° gennaio 2009)
+del 12 novembre 1997 (Stato 1° gennaio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35a e 35c della legge federale del 7 ottobre 19831 sulla protezione
@@ -107,7 +107,9 @@ Controlli
 
 presso le persone soggette al pagamento della tassa, quelle che devono redigere un
 bilancio dei COV e quelle che presentano una domanda di restituzione della tassa.
+2 Su richiesta, devono essere fornite alle autorità esecutive tutte le informazioni non-
 
+ché presentati tutti i documenti necessari all’esecuzione della presente ordinanza.
 2
 3
 4
@@ -121,19 +123,14 @@ Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
 (RU 2008 1765).
 Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
-Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
-(RU 2008 1765).
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Di detta modifica è stato tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
 
 Tassa d’incentivazione sui composti organici volatili
 
 814.018
-
-2 Su richiesta, devono essere fornite alle autorità esecutive tutte le informazioni non-
-
-ché presentati tutti i documenti necessari all’esecuzione della presente ordinanza.
 
 Sezione 3:7 Aliquota della tassa
 Art. 78
@@ -171,11 +168,6 @@ Esenzione dalla tassa grazie a provvedimenti per ridurre le emissioni
 COV impiegati in impianti stazionari ai sensi dell’articolo 2 capoverso 1 e
 dell’allegato 1 cifra 32 dell’ordinanza del 16 dicembre 19859 contro l’inquinamento
 atmosferico (OIAt) sono esenti dalla tassa fino al 31 dicembre 2012 se:
-
-7
-8
-9
-
 a
 
 la quantità delle emissioni annue di COV di detti impianti è stata ridotta, a
@@ -186,25 +178,31 @@ b.
 
 il dispositivo di abbattimento degli effluenti gassosi (dispositivo di abbattimento) impiegato a tal fine è tecnicamente in buono stato e disponibile
 durante il periodo d’esercizio secondo i valori indicati qui di seguito:
+1. nel caso di impianti di recupero: 93 per cento,
+2. nel caso di altri dispositivi di abbattimento: 95 per cento.10
+
+1bis Se, a causa di un evento straordinario, durante un anno d’esercizio non è stata
+raggiunta la disponibilità del dispositivo di abbattimento richiesta secondo il capo-
+
+7
+8
+9
+10
 
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
 Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
 (RU 2008 1765).
 RS 814.318.142.1
+Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
 
 3
 
 814.018
-1.
-2.
 
 Protezione dell’equilibrio ecologico
 
-nel caso di impianti di recupero: 93 per cento,
-nel caso di altri dispositivi di abbattimento: 95 per cento.10
-
-1bis Se, a causa di un evento straordinario, durante un anno d’esercizio non è stata
-raggiunta la disponibilità del dispositivo di abbattimento richiesta secondo il capoverso 1 lettera b, i COV emessi al di fuori dei periodi di interruzione di detto dispositivo sono esenti dalla tassa. 11
+verso 1 lettera b, i COV emessi al di fuori dei periodi di interruzione di detto dispositivo sono esenti dalla tassa. 11
 1ter Se, a causa della sostituzione del dispositivo di abbattimento, durante un anno
 
 d’esercizio non è stata raggiunta la disponibilità del dispositivo di abbattimento
@@ -261,23 +259,6 @@ delle dogane può autorizzare altre forme.
 
 Direzione generale delle dogane può derogare ai capoversi 1 e 2.
 
-10
-11
-12
-13
-
-4
-
-Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
-(RU 2008 1765).
-Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-
-Tassa d’incentivazione sui composti organici volatili
-
-814.018
-
 Sezione 5: Riscossione della tassa sul territorio nazionale
 Art. 11
 
@@ -285,7 +266,22 @@ Annuncio
 
 Le persone che fabbricano COV devono annunciarsi presso la Direzione generale
 delle dogane. Quest’ultima tiene un registro.
+
+11
+12
+13
+
+4
+
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+
+Tassa d’incentivazione sui composti organici volatili
+
 Art. 12
+
+814.018
 
 Nascita del credito fiscale
 
@@ -332,6 +328,15 @@ Calcolo della tassa
 
 Determinante per il calcolo della tassa è la quantità di COV al momento in cui sorge
 il credito fiscale.
+Art. 15
+
+Tassazione e termine di pagamento
+
+1 La Direzione generale delle dogane stabilisce, mediante decisione, l’ammontare
+
+della tassa.
+2 Il termine di pagamento è di 30 giorni.
+3 In caso di ritardo nel pagamento, è riscosso un interesse di mora.
 
 14
 15
@@ -342,19 +347,9 @@ Introdotto dal n. I dell’O del 14 dic. 1998 (RU 1999 604).
 5
 
 814.018
-Art. 15
+Art. 16
 
 Protezione dell’equilibrio ecologico
-
-Tassazione e termine di pagamento
-
-1 La Direzione generale delle dogane stabilisce, mediante decisione, l’ammontare
-
-della tassa.
-2 Il termine di pagamento è di 30 giorni.
-3 In caso di ritardo nel pagamento, è riscosso un interesse di mora.
-
-Art. 16
 
 Riscossione posticipata della tassa
 
@@ -381,9 +376,9 @@ ad ogni azione ufficiale con la quale si fa valere il credito fiscale presso la
 persona soggetta al pagamento.
 
 3 Dopo ogni interruzione, il termine di prescrizione decorre da capo.
-4 Il credito fiscale si prescrive definitivamente in quindici anni dalla fine dell’anno
+4 Il credito fiscale si prescrive definitivamente in 15 anni dalla fine dell’anno civile
 
-civile in cui è sorto.
+in cui è sorto.
 
 Sezione 6: Restituzione della tassa
 Art. 18
@@ -403,25 +398,28 @@ importi di almeno 300 franchi in relazione con l’esportazione di COV.
 
 collettiva di restituzione. L’importo della restituzione è versato al rappresentante
 designato dal gruppo.17
+4 L’avente diritto deve provare l’avvenuto pagamento della tassa.18
+5 Le domande di restituzione, ad eccezione di quelle che riguardano l’esportazione,
+
+possono essere presentate soltanto dopo la chiusura dell’anno d’esercizio.
 
 16
 17
+18
 
 6
 
 Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
 (RU 2008 1765).
 Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
+(RU 2008 1765).
 
 Tassa d’incentivazione sui composti organici volatili
 
-814.018
-
-4 L’avente diritto deve provare l’avvenuto pagamento della tassa.18
-5 Le domande di restituzione, ad eccezione di quelle che riguardano l’esportazione,
-
-possono essere presentate soltanto dopo la chiusura dell’anno d’esercizio.
 Art. 19
+
+814.018
 
 Decadenza del diritto alla restituzione
 
@@ -451,7 +449,7 @@ alla Direzione generale delle dogane, se concerne COV esportati.
 a.
 
 le quantità di COV dichiarate sui documenti di esportazione, che sono state
-esportate durante un periodo massimo di 12 mesi;
+esportate durante un periodo massimo di dodici mesi;
 
 b.
 
@@ -472,12 +470,6 @@ Autorizzazione
 
 di COV temporaneamente non gravati dalla tassa alle persone che per almeno 50 t di
 COV all’anno si impegnano:
-
-18
-19
-20
-21
-
 a.
 
 a utilizzarle o trattarle in modo che non possano pervenire nell’ambiente;
@@ -487,8 +479,18 @@ b.
 
 a esportarle.21
 
-Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
-(RU 2008 1765).
+1a Essa può concedere detta autorizzazione anche alle persone che utilizzano princi-
+
+palmente soltanto:
+a.
+
+19
+20
+21
+
+stirene, se esse provano di utilizzare annualmente almeno una tonnellata di
+tale sostanza; oppure
+
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
 Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
 Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
@@ -497,17 +499,9 @@ Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 200
 7
 
 814.018
+b.
 
 Protezione dell’equilibrio ecologico
-
-1a Essa può concedere detta autorizzazione anche alle persone che utilizzano principalmente soltanto:
-
-a.
-
-stirene, se esse provano di utilizzare annualmente almeno una tonnellata di
-tale sostanza; oppure
-
-b.
 
 un’altra sostanza secondo l’allegato 1 della presente ordinanza, se esse provano di utilizzare annualmente almeno una tonnellata di tale sostanza e che,
 attraverso la trasformazione chimica indotta dalla procedura di utilizzazione,
@@ -545,30 +539,7 @@ doganale conformemente all’articolo 34 capoverso 3 della legge del 18 marzo
 200527 sulle dogane deve provare che, al momento della dichiarazione doganale
 originaria, vi era già un’autorizzazione per l’acquisto di COV temporaneamente non
 gravati dalla tassa.
-
-22
-23
-24
-25
-26
-27
-
-8
-
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
-Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
-(RU 2002 3117).
-Abrogato dal n. I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
-Introdotto dal n. 43 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
-RS 631.0
-
-Tassa d’incentivazione sui composti organici volatili
-
 Art. 22b28
-
-814.018
 
 Presentazione di un bilancio dei COV incompleto
 
@@ -579,6 +550,30 @@ dall’inizio dell’anno d’esercizio successivo.
 2 La Direzione generale delle dogane stabilisce una proroga per la presentazione di
 
 un bilancio dei COV completo.
+22
+23
+24
+25
+26
+27
+28
+
+8
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 3049).
+Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002
+(RU 2002 3117).
+Abrogato dal n. I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
+Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
+Introdotto dal n. 43 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+RS 631.0
+Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
+
+Tassa d’incentivazione sui composti organici volatili
+
+814.018
+
 3 Per le tasse che secondo l’articolo 22 capoverso 2 sono da pagare posticipatamente
 
 sulla base del bilancio presentato oltre il termine di scadenza è dovuto un interesse di
@@ -617,12 +612,6 @@ in occasione della comunicazione dei nuovi premi per l’anno di distribuzione.
 4 Gli assicuratori distribuiscono equamente il prodotto di un anno a tutte le persone
 
 che al 1° gennaio dell’anno di distribuzione:
-
-28
-29
-30
-31
-
 a.
 
 sono assoggettate all’obbligo d’assicurazione secondo la LAMal o secondo
@@ -632,11 +621,24 @@ b.
 
 sono domiciliate o dimorano abitualmente in Svizzera.
 
-Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
+5 Gli
+
+assicuratori comunicano all’Ufficio federale della sanità pubblica, entro il
+20 marzo dell’anno di distribuzione, il numero delle persone che soddisfano i presupposti secondo il capoverso 4.
+6 Il prodotto della tassa è versato agli assicuratori, in rapporto alla loro quota, entro il
+
+31 maggio dell’anno di distribuzione.32
+29
+30
+31
+32
+
 Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
 (RU 2008 1765).
 RS 832.10
 RS 833.1
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011
+(RU 2010 2175).
 
 9
 
@@ -644,11 +646,6 @@ RS 833.1
 
 Protezione dell’equilibrio ecologico
 
-5 Gli assicuratori comunicano all’Ufficio federale della sanità pubblica, entro il
-20 marzo dell’anno di distribuzione, il numero delle persone che soddisfano i presupposti secondo il capoverso 4.
-6 Il prodotto della tassa è versato agli assicuratori, in rapporto alla loro quota, entro il
-
-30 aprile dell’anno di distribuzione.
 7 Per l’onere da loro assunto, gli assicuratori sono indennizzati con gli interessi di
 
 cui beneficiano in seguito al versamento anticipato della loro quota del prodotto
@@ -668,9 +665,9 @@ Entrata in vigore e prima riscossione della tassa d’incentivazione
 1 La presente ordinanza entra in vigore il 1° gennaio 1998.
 2 La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima
 
-volta il 1° gennaio 2000.32
+volta il 1° gennaio 2000.33
 
-32
+33
 
 10
 
@@ -680,12 +677,12 @@ Nuovo testo giusta il n. I dell’O del 14 dic. 1998 (RU 1999 604).
 
 Tassa d’incentivazione sui composti organici volatili
 
-Allegato 133
+Allegato 134
 (art. 2 lett. a)
 
 Elenco delle sostanze (composti organici volatili, COV,
 che sono soggetti alla tassa)
-N. di tariffa34
+N. di tariffa35
 
 COV
 
@@ -734,35 +731,35 @@ benzene
 benzina e sue frazioni (miscele d’idrocarburi
 diversi
 principalmente non aromatici)
-bis (2-etossietil) etere (dietilen glicol dietil
 112-36-7
+bis (2-etossietil) etere (dietilen glicol dietil
 etere, dietil carbitolo)
 bis (2-metossietil) etere (dietilene glicol dimetil 111-96-6
 etere, dimetil carbitolo)
 butan-1-olo (alcole butilico)
 71-36-3
-butan-2-olo (alcole sec-butilico)
 78-92-2
+butan-2-olo (alcole sec-butilico)
 n-butano
 106-97-8
 butanone (etilmetilchetone, metiletilchetone)
 78-93-3
-4-butirrolattone (tetrahydro-2-furanon)
 96-48-0
+4-butirrolattone (tetrahydro-2-furanon)
 2-n-butossietanolo
 111-76-2
 2-(2-n-butossietossi) etanolo (etere mono112-34-5
 butilico di dietilenglicole)
-1-n-butossipropan-2-olo
 5131-66-8
+1-n-butossipropan-2-olo
 1-tert-butossipropan-2-olo
 57018-52-7
-butossipropanolo (miscele di isomeri)
 diversi
+butossipropanolo (miscele di isomeri)
 cicloesano
 110-82-7
 
-35
+36
 
 ex 2909.1999
 ex 2909.1999
@@ -777,9 +774,9 @@ ex 2909.4999
 ex 2909.4999
 ex 2909.4999
 2902.1190
-33
 34
 35
+36
 
 N.-CAS
 
@@ -787,7 +784,7 @@ N.-CAS
 
 Nuovo testo giusta il n. II dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009
 (RU 2008 1765 3433).
-RS 632.10, All.
+RS 632.10 allegato
 «x» qui sta per «a» ciò significa che solo le sostanze esplicitamente menzionate e
 corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
 
@@ -1025,12 +1022,12 @@ Frazioni sino a 240 °C.
 
 Protezione dell’equilibrio ecologico
 
-Allegato 236
+Allegato 237
 (art. 2 lett. b)
 
 Elenco dei prodotti (miscele o oggetti importati contenenti COV
 soggetti alla tassa)
-N. di tariffa37
+N. di tariffa38
 
 Prodotto(i)/Gruppo(i) di prodotti
 
@@ -1074,7 +1071,7 @@ Prodotti per concia organici sintetici; prodotti per concia inorganici;
 preparazioni per concia, anche contenenti prodotti per concia naturali;
 preparazioni enzimatiche per preconcia:
 
-38
+39
 
 1000
 2000
@@ -1095,9 +1092,9 @@ ex 2209. 0000
 9000
 3202.
 
-36
 37
 38
+39
 
 14
 
