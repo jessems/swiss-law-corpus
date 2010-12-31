@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Règlement du 20 novembre 2006 du Tribunal fédéral (RTF)"
 short: "RTF"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20090101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-834-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ du Tribunal fédéral
 173.110.131
 
 (RTF)
-du 20 novembre 2006 (Etat le 1er janvier 2009)
+du 20 novembre 2006 (Etat le 1er janvier 2011)
 
 Le Tribunal fédéral,
 vu les art. 13 et 15, al. 1, let. a de la loi du 17 juin 2005 sur le Tribunal fédéral
@@ -461,7 +461,8 @@ Art. 23
 Obligation de remise
 (art. 13 LTF)
 
-Lorsque le total des rétributions, défraiement compris, provenant d’activités accessoires autorisées ou non soumises à autorisation, excède 10 000 francs par an, l’excédent doit être versé à la caisse du Tribunal fédéral.
+Lorsque le total des rétributions, défraiement compris, provenant d’activités accessoires autorisées ou non soumises à autorisation, excède 10 000 francs par an,
+l’excédent doit être versé à la caisse du Tribunal fédéral.
 
 Chapitre 4
 Art. 24
@@ -643,7 +644,8 @@ droit à la vie et à la liberté personnelle (art. 10 Cst.);
 
 d.
 
-protection de la sphère privée, droit au mariage et à la famille, liberté d’opinion et d’information, liberté des médias (art. 13, 14, 16 et 17 Cst.);
+protection de la sphère privée, droit au mariage et à la famille, liberté
+d’opinion et d’information, liberté des médias (art. 13, 14, 16 et 17 Cst.);
 
 e.
 
@@ -669,11 +671,11 @@ procédure judiciaire, privation de liberté (art. 29 à 31 Cst.).
 
 3 La première Cour de droit public traite les recours en matière pénale contre les
 
-décisions incidentes relevant de la procédure pénale.
+décisions incidentes et contre les ordonnances de non-entrée en matière ou de classement relevant de la procédure pénale. 15
 4 Elle traite, par voie d’action, les conflits de compétence entre autorités fédérales et
-
 autorités cantonales (art. 120, al. 1, let. a, LTF) ainsi que les contestations de droit
 public entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF).
+
 Art. 30
 
 Deuxième Cour de droit public
@@ -682,6 +684,8 @@ Deuxième Cour de droit public
 1 La deuxième Cour de droit public traite les recours en matière de droit public et les
 
 recours constitutionnels subsidiaires dans les domaines suivants:
+
+15
 
 10
 
@@ -715,14 +719,16 @@ la planification, l’expropriation ou la construction d’installations),
 15. droit public du travail,
 16. agriculture,
 17. chasse et pêche,
-18. loteries et jeux de hasard,
-19. surveillance des banques, des assurances, des bourses, des cartels et des
-prix,
+Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
 
 Règlement du Tribunal fédéral
 
 173.110.131
 
+18. loteries et jeux de hasard,
+19. surveillance des banques, des assurances, des bourses, des cartels et des
+prix,
 20. commerce extérieur,
 21. professions libérales.
 2 Pour autant que le litige ne puisse pas être attribué à un autre domaine du droit, la
@@ -731,7 +737,7 @@ deuxième Cour de droit public traite les recours en matière de droit public et
 recours constitutionnels subsidiaires relatifs aux droits fondamentaux suivants:
 a.
 
-protection des enfants et des jeunes (art. 11 Cst.15);
+protection des enfants et des jeunes (art. 11 Cst.16);
 
 b.
 
@@ -764,7 +770,7 @@ liberté syndicale (art. 28 Cst.).
 3 La deuxième Cour de droit public traite par voie d’action les prétentions portant
 
 sur des dommages-intérêts ou sur une indemnité à titre de réparation morale résultant de l’activité officielle de personnes visées à l’art. 1, al. 1, let. a à c, de la loi du
-14 mars 1958 sur la responsabilité16 (art. 120, al. 1, let. c, LTF).
+14 mars 1958 sur la responsabilité17 (art. 120, al. 1, let. c, LTF).
 Art. 31
 
 Première Cour de droit civil
@@ -797,32 +803,34 @@ f.
 
 propriété intellectuelle;
 
-g.
+g. 18 arbitrage international;
 
-arbitrage;
+16
+17
+18
 
+RS 101
+RS 170.32
+Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+
+11
+
+173.110.131
 h.
+
+Autorités judiciaires fédérales
 
 tenue des registres et décisions sur la reconnaissance et l’exécution de décisions ainsi que sur l’entraide en matière civile selon l’art. 72, al. 2, let. b,
 ch.1 et 2, LTF dans les domaines prévus aux let. a à g ci-dessus.
 
 2 La première Cour de droit civil traite, par voie d’action, les contestations de droit
 
-civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) et
-les recours en matière de droit public contre des actes normatifs cantonaux (art. 82,
-let. b, LTF) relevant de son domaine de compétence.
-15
-16
-
-RS 101
-RS 170.32
-
-11
-
-173.110.131
+civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF)
+ainsi que dans ses domaines de compétence les recours en matière de droit public
+contre des actes normatifs cantonaux (art. 82, let. b, LTF) et les recours contre les
+sentences arbitrales selon l’art. 389 du code de procédure civile (CPC)19. 20
 Art. 32
-
-Autorités judiciaires fédérales
 
 Deuxième Cour de droit civil
 (art. 22 LTF)
@@ -852,9 +860,10 @@ tenue des registres et décisions sur la reconnaissance et l’exécution de dé
 LTF dans les domaines prévus aux let. a à c ci-dessus.
 
 2 La deuxième Cour de droit civil traite, par voie d’action, les contestations de droit
-civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF) et
-les recours en matière de droit public contre des actes normatifs cantonaux (art. 82,
-let. b, LTF) relevant de son domaine de compétence.
+civil entre Confédération et cantons ou entre cantons (art. 120, al. 1, let. b, LTF)
+ainsi que dans ses domaines de compétence les recours en matière de droit public
+contre des actes normatifs cantonaux (art. 82, let. b, LTF) et les recours contre les
+sentences arbitrales selon l’art. 389 CPC21.22
 
 Art. 33
 
@@ -862,22 +871,37 @@ Cour de droit pénal
 (art. 22 LTF)
 
 La Cour de droit pénal traite les recours en matière pénale ainsi que les recours en
-matière de droit public et les recours constitutionnels subsidiaires dans les domaines
-suivants:
+matière de droit public et les recours constitutionnels subsidiaires en matière pénaledans les domaines suivants: 23
 a.
+19
+20
+21
+22
+23
+
+12
 
 droit pénal matériel (y compris l’exécution des peines et des mesures);
+RS 272
+Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+RS 272
+Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+
+Règlement du Tribunal fédéral
 
 b.
+
+173.110.131
 
 procédure pénale (sauf les recours contre les décisions incidentes relevant de
 la procédure pénale);
 
-c.
-
-les recours relevant de la procédure pénale contre des décisions finales (y
-compris les classements de la procédure).
-
+c. 24 les décisions finales à l’exception des ordonnances de non-entrée en matière
+ou de classement de la procédure.
 Art. 34
 
 Première Cour de droit social
@@ -889,25 +913,13 @@ a.
 
 assurance-invalidité;
 
-b.17 assurance-accidents;
-
-17
-
-12
-
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6415).
-
-Règlement du Tribunal fédéral
-
-173.110.131
-
-c.18 assurance-chômage;
-d.19 assurance sociale cantonale;
-e.20 allocations familiales;
-f.21 aide sociale et aide dans des situations de détresse selon l’art. 12 Cst.22;
-g.23 assurance militaire;
-h.24 personnel du secteur public.
+b.25 assurance-accidents;
+c.26 assurance-chômage;
+d.27 assurance sociale cantonale;
+e.28 allocations familiales;
+f.29 aide sociale et aide dans des situations de détresse selon l’art. 12 Cst.30;
+g.31 assurance militaire;
+h.32 personnel du secteur public.
 Art. 35
 
 Deuxième Cour de droit social
@@ -915,6 +927,17 @@ Deuxième Cour de droit social
 
 La deuxième Cour de droit social traite les recours en matière de droit public et les
 recours constitutionnels subsidiaires dans les domaines suivants:
+
+24
+25
+26
+27
+28
+29
+30
+31
+32
+
 a.
 
 assurance-vieillesse et survivants;
@@ -931,34 +954,10 @@ d.
 
 assurance-maladie;
 
-e.
-
-prévoyance professionnelle (art. 73 et 74 de la LF du 25 juin 1982 sur la
-prévoyance professionnelle, vieillesse, survivants et invalidité25);
-
-f.26 prestations complémentaires.
-
-Section 3
-Art. 36
-
-Délimitation des compétences et collaboration
-Délimitation des compétences
-(art. 22 LTF)
-
-1 La question juridique prépondérante détermine l’attribution d’une affaire à une
-
-cour.
-
-18
-19
-20
-21
-22
-23
-24
-25
-26
-
+Nouvelle teneur selon le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6415).
 Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
 Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
@@ -972,16 +971,31 @@ Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis l
 1er janv. 2009 (RO 2008 6415).
 Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6415).
-RS 831.40
-Introduite par le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6415).
 
 13
 
 173.110.131
+e.
 
 Autorités judiciaires fédérales
 
+prévoyance professionnelle (art. 73 et 74 de la LF du 25 juin 1982 sur la
+prévoyance professionnelle, vieillesse, survivants et invalidité33);
+
+f.34 prestations complémentaires.
+
+Section 3
+
+Délimitation des compétences et collaboration
+
+Art. 36
+
+Délimitation des compétences
+(art. 22 LTF)
+
+1 La question juridique prépondérante détermine l’attribution d’une affaire à une
+
+cour.
 2 Il est possible de déroger aux règles d’attribution lorsque la nature de la cause et sa
 
 connexité avec d’autres affaires le justifient. En pareils cas, les présidents des cours
@@ -989,7 +1003,7 @@ concernées se mettent d’accord.
 3 En cas de divergences de vues entre les cours, le président du Tribunal fédéral
 
 tranche.
-4 ... 27.
+4 ... 35.
 
 Art. 37
 
@@ -1021,14 +1035,26 @@ Position et tâches
 (art. 24 LTF)
 
 1 Chaque juge ordinaire a droit à ce qu’un greffier lui soit attribué à titre personnel.
+33
+34
+35
+
+14
+
+RS 831.40
+Introduite par le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6415).
+Abrogé par le ch. I de l'O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
+(RO 2008 6415).
+
+Règlement du Tribunal fédéral
+
+173.110.131
+
 2 Les greffiers prêtent serment devant la cour de remplir fidèlement leurs devoirs. Le
 
 serment peut être remplacé par une promesse solennelle.
 3 Ils accomplissent les tâches suivantes:
-
-27
-
-14
 
 a.
 
@@ -1050,13 +1076,6 @@ e.
 
 Ils communiquent par écrit le dispositif des arrêts lorsqu’ils ont été rendus
 en audience de délibération (art. 60, al. 2, LTF) ou lorsque la décision complète ne peut pas être notifiée immédiatement après son prononcé.
-
-Abrogé par le ch. I de l'O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
-(RO 2008 6415).
-
-Règlement du Tribunal fédéral
-
-173.110.131
 
 f.
 
@@ -1112,6 +1131,13 @@ Composition des cours appelées à statuer
 2 Il tient compte, en plus des dispositions légales impératives, notamment des critè-
 
 res et circonstances suivants:
+
+15
+
+173.110.131
+
+Autorités judiciaires fédérales
+
 a.
 
 équilibre de la charge de travail des juges; à cet égard, le surcroît de travail
@@ -1139,12 +1165,6 @@ f.
 
 absences dues notamment à la maladie, aux vacances, etc.
 
-15
-
-173.110.131
-
-Autorités judiciaires fédérales
-
 3 Le président désigne en même temps que le juge rapporteur les autres juges appe-
 
 lés à statuer.
@@ -1153,8 +1173,8 @@ lés à statuer.
 
 désigne après l’avoir entendu, cela en accord avec le président de la cour à laquelle
 il appartient.
-Art. 4128
-Art. 4229
+Art. 4136
+Art. 4237
 
 Transparence et contrôle de la composition de la cour appelée
 à statuer
@@ -1180,6 +1200,21 @@ Préparation des séances
 (art. 58 LTF)
 
 1 Les présidents des cours convoquent les séances en fixant l’ordre du jour.
+
+36
+37
+
+16
+
+Abrogé par le ch. I de l'O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
+(RO 2008 6415).
+Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6415).
+
+Règlement du Tribunal fédéral
+
+173.110.131
+
 2 En règle générale, l’ordre du jour est envoyé au moins six jours ouvrables avant la
 
 séance.
@@ -1195,21 +1230,6 @@ Placement et délibération
 
 selon leur ordre d’ancienneté au Tribunal et, en cas d’élection à la même date, selon
 leur âge.
-
-28
-29
-
-16
-
-Abrogé par le ch. I de l'O du TF du 24 nov. 2008, avec effet au 1er janv. 2009
-(RO 2008 6415).
-Nouvelle teneur selon le ch. I de l'O du TF du 24 nov. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6415).
-
-Règlement du Tribunal fédéral
-
-173.110.131
-
 2 Lors de la délibération, le président donne d’abord la parole au juge rapporteur
 
 puis aux autres juges. Il s’exprime en dernier.
@@ -1257,9 +1277,21 @@ b.
 du greffier.
 
 3 Les dispositifs portent la signature du greffier.
-4 En cas d’empêchement d’un juge, le doyen de fonction de la cour qui est présent
 
+17
+
+173.110.131
+
+Autorités judiciaires fédérales
+
+4
+
+En cas de notification électronique, les arrêts et les dispositifs portent la signature
+électronique du greffier. 38
+
+5 39 En cas d’empêchement d’un juge, le doyen de fonction de la cour qui est présent
 signe; en cas d’empêchement du greffier, son remplaçant signe.
+
 Art. 48
 
 Tenue
@@ -1267,12 +1299,6 @@ Tenue
 
 Lors des audiences publiques du Tribunal, les juges et les greffiers et, en cas de
 débats, les représentants des parties portent des vêtements noirs.
-
-17
-
-173.110.131
-
-Autorités judiciaires fédérales
 
 Titre 3
 Chapitre 1
@@ -1289,6 +1315,12 @@ Secrétaire général
 
 scientifiques.
 2 Relèvent notamment de sa compétence:
+
+38
+39
+40
+
+18
 
 a.
 
@@ -1319,7 +1351,7 @@ les publications du Tribunal, l’information et les relations avec le public se
 g.
 
 les décisions relatives au personnel prévues dans l’ordonnance du 27 août
-2001 sur le personnel du Tribunal fédéral30, ainsi que la préparation des décisions relatives au personnel relevant de la compétence de la Commission
+2001 sur le personnel du Tribunal fédéral40, ainsi que la préparation des décisions relatives au personnel relevant de la compétence de la Commission
 administrative;
 
 h.
@@ -1331,6 +1363,14 @@ i.
 
 toutes les autres affaires que lui attribuent les ordonnances ou les règlements
 ou que les organes de direction lui confient.
+Introduit par le ch. I de l'O du TF du 9 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6387).
+Anciennement al. 4.
+RS 172.220.114
+
+Règlement du Tribunal fédéral
+
+173.110.131
 
 3 Il peut déléguer certaines compétences ou domaines d’activité à des cadres.
 
@@ -1350,17 +1390,7 @@ Services
 deux lieux où siègent les cours.
 2 Les services sont dirigés de manière centralisée depuis le siège du Tribunal fédéral.
 
-30
-
-18
-
-RS 172.220.114
-
-Règlement du Tribunal fédéral
-
 Art. 52
-
-173.110.131
 
 Signature
 (art. 13 et 26 LTF)
@@ -1385,12 +1415,12 @@ Art. 54
 Commission de recours
 Composition
 
-(art. 35, al. 1, LPers31; art. 28, al. 2, LTF)
+(art. 35, al. 1, LPers41; art. 28, al. 2, LTF)
 
 1 La Commission de recours se compose de trois juges ordinaires.
 2 Pour les recours prévus à l’art. 81 de l’ordonnance du 27 août 2001 sur le person-
 
-nel du Tribunal fédéral32, la Commission de recours se compose de trois juges et de
+nel du Tribunal fédéral42, la Commission de recours se compose de trois juges et de
 deux représentants nommés par le personnel.
 3 Le juge le plus ancien dans la fonction préside la Commission.
 
@@ -1398,53 +1428,48 @@ Art. 55
 
 Compétence
 
-(art. 35, al. 1, LPers33; art. 13 et 28, al. 2, LTF)
+(art. 35, al. 1, LPers43; art. 13 et 28, al. 2, LTF)
 
 La Commission de recours statue sur les litiges prévus aux dispositions suivantes:
-
-31
-32
-33
-34
-35
-36
-
-a.
-
-art. 81 de l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral34;
-
-b.
-
-art. 28 LTF et art. 64 du présent règlement relatif à la transparence dans l’administration;
-
-c.
-
-art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant
-application de la loi fédérale sur l’archivage35;
-
-d.
-
-art. 19 des directives du 6 novembre 2006 concernant la chronique de
-l’activité judiciaire du Tribunal fédéral36.
+41
+42
+43
 
 Loi du 24 mars 2000 sur le personnel de la Confédération (RS 172.220.1)
 RS 172.220.114
 Loi du 24 mars 2000 sur le personnel de la Confédération (RS 172.220.1)
-RS 172.220.114
-RS 152.21
-RS 173.110.133
 
 19
 
 173.110.131
-Art. 56
 
 Autorités judiciaires fédérales
+
+a.
+
+art. 81 de l’ordonnance du 27 août 2001 sur le personnel du Tribunal fédéral44;
+
+b.
+
+art. 28 LTF et art. 64 du présent règlement relatif à la transparence dans
+l’administration;
+
+c.
+
+art. 16 de l’ordonnance du 27 septembre 1997 du Tribunal fédéral portant
+application de la loi fédérale sur l’archivage45;
+
+d.
+
+art. 1546 des directives du 6 novembre 2006 concernant la chronique de
+l’activité judiciaire du Tribunal fédéral47.
+
+Art. 56
 
 Procédure
 (art. 13 LTF)
 
-La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative37 (art. 1, al. 2, let. b, et 44 ss).
+La procédure de recours est régie par les dispositions de la loi fédérale du 20 décembre 1968 sur la procédure administrative48 (art. 1, al. 2, let. b, et 44 ss).
 
 Titre 4
 
@@ -1485,7 +1510,26 @@ Recueil officiel
 2 La cour compétente décide de la publication.
 3 Le recueil officiel contient un répertoire des matières.
 
+44
+45
+46
+47
+48
+
+20
+
+RS 172.220.114
+RS 152.21
+Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les
+publications officielles (RS 170.512).
+RS 173.110.133
+RS 172.021
+
+Règlement du Tribunal fédéral
+
 Art. 59
+
+173.110.131
 
 Internet
 (art. 27 LTF)
@@ -1511,17 +1555,7 @@ Mise à disposition du public
 Le rubrum et le dispositif de tous les arrêts sont mis à la disposition du public au
 siège du Tribunal fédéral pendant 30 jours ouvrables avec les noms des parties pour
 autant que la loi n’exige pas qu’ils soient rendus anonymes.
-37
-
-20
-
-RS 172.021
-
-Règlement du Tribunal fédéral
-
 Art. 61
-
-173.110.131
 
 Travail des médias
 (art. 27 LTF)
@@ -1553,12 +1587,20 @@ Communication et personne chargée des relations avec les médias
 
 La personne chargée de la communication et des relations avec les médias conseille
 et assiste la présidence et les cours en matière de communication interne et externe.
+
+21
+
+173.110.131
 Art. 64
+
+Autorités judiciaires fédérales
 
 Principe de la transparence
 (art. 28 LTF)
 
-1 Le service compétent pour établir un document officiel administratif peut en autoriser l’accès conformément à la loi du 17 décembre 2004 sur la transparence38.
+1 Le service compétent pour établir un document officiel administratif peut en auto-
+
+riser l’accès conformément à la loi du 17 décembre 2004 sur la transparence49.
 2 En règle générale, il est répondu oralement aux demandes orales et par écrit aux
 
 demandes écrites.
@@ -1569,30 +1611,17 @@ transmise sans délai au secrétariat général.
 5 Le secrétariat général se prononce sur une demande écrite par une décision sou-
 
 mise à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la
-procédure administrative39.
+procédure administrative50.
 6 L’autorité de recours est la Commission de recours du Tribunal fédéral. Sa déci-
 
 sion est définitive.
-
-38
-39
-
-RS 152.3
-RS 172.021
-
-21
-
-173.110.131
-
-Autorités judiciaires fédérales
-
 7 Le conseiller au sens de l’art. 20 de l’ordonnance du 24 mai 2006 sur la transpa-
 
-rence40 est la personne chargée de la protection des données du Tribunal fédéral.
+rence51 est la personne chargée de la protection des données du Tribunal fédéral.
 Elle est également compétente pour la rédaction du rapport.
 8 Les émoluments sont fixés conformément au règlement du 31 mars 2006 du Tribu-
 
-nal fédéral sur les émoluments administratifs41. Lorsque celui-ci ne contient pas de
+nal fédéral sur les émoluments administratifs52. Lorsque celui-ci ne contient pas de
 dispositions topiques, les émoluments sont fixés selon le tarif des émoluments de
 l’annexe 1 de l’ordonnance sur la transparence.
 9 Pour le surplus, l’ordonnance du 24 mai 2006 sur la transparence est applicable par
@@ -1608,26 +1637,49 @@ Art. 65
 Abrogation du droit en vigueur
 
 Les règlements suivants sont abrogés:
+
+49
+50
+51
+52
+53
+54
+55
+
+22
+
 1.
 
-Règlement du 14 décembre 1978 du Tribunal fédéral42;
+Règlement du 14 décembre 1978 du Tribunal fédéral53;
 
 2.
 
-Règlement du 16 novembre 1999 du Tribunal fédéral des assurances43;
+Règlement du 16 novembre 1999 du Tribunal fédéral des assurances54;
 
 3.
 
 Règlement du 22 février 1993 sur les activités accessoires des membres du
-Tribunal fédéral44;
+Tribunal fédéral55;
+
+RS 152.3
+RS 172.021
+RS 152.31
+RS 173.110.210.2
+[RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1,
+2004 2343, 2005 483, 2006 2343]
+[RO 1999 3019, 2001 965 3287 art. 13]
+[RO 1993 1352]
+
+Règlement du Tribunal fédéral
 
 4.
 
-Règlement du 16 mars 1993 sur les activités accessoires des membres du
-Tribunal fédéral des assurances45.
-
 Art. 66
 
+173.110.131
+
+Règlement du 16 mars 1993 sur les activités accessoires des membres du
+Tribunal fédéral des assurances56.
 Dispositions transitoires
 
 1 Les autorisations d’exercer une activité accessoire délivrées aux juges ordinaires
@@ -1642,19 +1694,14 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2007.
 
-40
-41
-42
-43
-44
-45
+56
 
-22
-
-RS 152.31
-RS 173.110.210.2
-[RO 1979 46, 1991 378, 1993 3165, 1994 80 294, 2000 2191, 2001 3258 art. 88 ch. 1,
-2004 2343, 2005 483, 2006 2343]
-[RO 1999 3019, 2001 965 3287 art. 13]
-[RO 1993 1352]
 [RO 1993 1355]
+
+23
+
+173.110.131
+
+24
+
+Autorités judiciaires fédérales
