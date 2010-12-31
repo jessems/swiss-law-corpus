@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.510"
 title: "Loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/60929/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60931/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11530"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le statut de la fonction publique (LSt)
 
 Etat au
 er
-1 janvier 2009
+1 janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 3 mai 1995,
@@ -78,16 +78,22 @@ communes ou par d'autres personnes morales et reconnus par l'Etat.
 
 Sont réservés les statuts particuliers prévus par des lois spéciales.
 
-FO 1995 No 51
+o
+
+FO 1995 N 51
 
 1
 
 152.510
 b) exceptions
 
-Art. 4 1Seules les dispositions de la présente loi relatives au traitement
-(art. 52 à 59) s'appliquent aux conseillers d'Etat et aux magistrats de l'ordre
-judiciaire.
+1)
+
+1
+
+Art. 4
+Seules les dispositions de la présente loi relatives au traitement (art.
+52 à 59) s'appliquent aux conseillers d'Etat.
 2
 
 Les conditions d'engagement des stagiaires et des apprentis sont
@@ -150,13 +156,20 @@ publiques
 a) ont l'exercice des droits civils;
 b) n'ont pas été déclarées incapables de remplir une charge et une fonction
 officielle par décision d'une autorité judiciaire.
+
+1)
+
+2
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+
+152.510
 2
 
 Les mineurs capables de discernement peuvent toutefois être engagés à titre
 provisoire.
-2
-
-152.510
 3
 
 En raison des exigences de la fonction, l'engagement provisoire et la
@@ -165,12 +178,12 @@ notamment à l'âge, à l'état de santé, aux aptitudes, aux connaissances et �
 formation; ils peuvent dépendre du résultat d'un examen ou d'un stage.
 4
 
-Les domaines et fonctions qui relèvent de la puissance publique sont réservés
-aux ressortissants suisses. Le Conseil d'Etat en établit la liste.
+Les domaines et fonctions qui relèvent de la puissance publique sont
+réservés aux ressortissants suisses. Le Conseil d'Etat en établit la liste.
 Durée des
 fonctions
 
-Art. 111) 1Les titulaires de fonctions publiques sont en principe nommés pour
+Art. 112) 1Les titulaires de fonctions publiques sont en principe nommés pour
 une durée indéterminée.
 2
 
@@ -190,7 +203,8 @@ nomination estime qu'elle ne se justifie pas.
 Durant la période probatoire, chaque partie peut signifier son congé à l'autre
 moyennant un avertissement donné par écrit au moins deux mois à l'avance
 pour la fin d'un mois. Le congé ne doit pas être abusif, au sens de l'article 336
-du code des obligations2).
+3)
+du code des obligations .
 4
 
 La durée de l'engagement provisoire peut être prolongée à cinq ans pour le
@@ -241,18 +255,19 @@ sa nomination précédente; il reçoit le traitement fixé par le Conseil d'Etat
 Si, durant la période probatoire, ou dans l'année qui suit la promotion lorsque
 celle-ci n'a pas été précédée d'une telle période, l'intéressé se révèle inapte à
 remplir sa nouvelle fonction, une réintégration dans une fonction et une classe
-de traitement équivalentes à celles qui étaient les siennes auparavant lui est
-offerte dans la mesure où l'état des fonctions le permet.
-
-1)
 2)
+3)
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 RS 220
 
 3
 
 152.510
+de traitement équivalentes à celles qui étaient les siennes auparavant lui est
+offerte dans la mesure où l'état des fonctions le permet.
 4
 
 A défaut, ou en cas de refus, il est mis fin aux rapports de service par la voie
@@ -324,12 +339,11 @@ Le Conseil d'Etat arrête les modalités de participation aux cours facultatifs.
 
 Secret de fonction
 
-Art. 203) 1Il est interdit aux titulaires de fonctions publiques de divulguer des
-faits dont ils ont eu connaissance dans l'exercice de leur activité officielle et qui
-doivent rester secrets en raison de leur nature, des circonstances ou
+Art. 204) 1Il est interdit aux titulaires de fonctions publiques de divulguer des
+faits dont ils ont eu connaissance dans l'exercice de leur activité officielle et
+qui doivent rester secrets en raison de leur nature, des circonstances ou
 d'instructions spéciales.
-
-3)
+4)
 
 4
 
@@ -350,7 +364,7 @@ Ces obligations subsistent après la cessation des fonctions.
 Le fonctionnaire qui s'adresse directement à la commission de gestion et des
 finances du Grand Conseil ne peut être poursuivi pour violation du secret de
 fonction s'il lui a été impossible d'agir utilement par voie hiérarchique.
-Communication de Art. 21
+Communication de Art. 215)
 renseignements
 
 1
@@ -359,46 +373,52 @@ Dans l'intérêt public ou en vue d'assurer la bonne marche de
 l'administration ou de l'enseignement, le Conseil d'Etat fixe les règles régissant
 la communication de renseignements ou de documents à l'intérieur des
 départements et des services, ainsi qu'à des tiers.
-
 2
 
-Les dispositions de la loi cantonale sur la protection de la personnalité, du 14
-décembre 19824), et de son règlement d'exécution, du 20 juin 19885), sont
-réservées.
+Abrogé
+
 Dénonciation
 
-Art. 22 Les titulaires de fonctions publiques qui acquièrent, dans l'exercice de
-leurs fonctions, la connaissance d'une infraction qui se poursuit d'office en
-informent le ministère public, conformément à l'article 6 du code de procédure
-pénale neuchâtelois6), par la voie hiérarchique.
+Art. 226) Les titulaires de fonctions publiques qui acquièrent, dans l'exercice
+de leurs fonctions, la connaissance d'une infraction se poursuivant d'office,
+sont tenus d'en aviser sans délai le ministère public.
+2
+
+Ils procèdent par la voie hiérarchique.
 
 Déposition en
 justice
 
-Art. 23 1Les titulaires de fonctions publiques ne peuvent déposer en justice
-en qualité de partie, de témoin ou d'expert sur des faits dont ils ont eu
-connaissance dans l'exercice de leur activité officielle qu'avec l'autorisation
-écrite de l'autorité de nomination. Cette autorisation reste nécessaire après la
-cessation des rapports de service.
+7)
+
+1
+
+Art. 23
+Les titulaires de fonctions publiques ne peuvent déposer en justice
+sur des faits dont ils ont eu connaissance dans l'exercice de leur activité
+officielle qu'avec l'autorisation écrite de l'autorité de nomination. Cette
+autorisation reste nécessaire après la cessation des rapports de service.
 2
 
 L'autorisation ne peut être refusée qu'aux conditions fixées à l'article 23,
-alinéa 1, de la loi sur la procédure et la juridiction administratives (LPJA), du 27
-juin 19797).
+alinéa 1, de la loi sur la procédure et la juridiction administratives (LPJA), du
+27 juin 19798).
 3
 
 Les mêmes règles s'appliquent à la production de pièces et à la remise
 d'attestations.
 4
 
-L'audition des auteurs de rapports et de dénonciations par les juridictions
+L'audition des auteurs de rapports et de dénonciations par les autorités
 pénales du canton n'est pas soumise à autorisation.
 Interdiction
 d'accepter des
 dons ou autres
 avantages
 
-Art. 24 1Il est interdit aux titulaires de fonctions publiques de solliciter,
+1
+
+Art. 24 Il est interdit aux titulaires de fonctions publiques de solliciter,
 d'accepter ou de se faire promettre pour eux ou pour autrui, en raison de leur
 situation officielle, des dons ou autres avantages qui pourraient compromettre
 l'indépendance nécessaire à l'accomplissement de leurs tâches.
@@ -412,25 +432,27 @@ d'accepter ou de se faire promettre des dons ou autres avantages.
 Il est interdit aux titulaires de fonctions publiques de prendre un intérêt
 pécuniaire direct ou indirect aux fournitures, aux soumissions et aux autres
 travaux qui intéressent leur employeur ou l'un de ses établissements.
+Horaire de travail
 
-4)
+Art. 25 Le Conseil d'Etat fixe la durée et l'horaire du travail des titulaires de
+fonctions publiques.
 5)
 6)
 7)
+8)
 
-RSN 150.30
-RSN 150.31
-RSN 322.0
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 RSN 152.130
 
 5
 
 152.510
-Horaire de travail
-
-Art. 25 Le Conseil d'Etat fixe la durée et l'horaire du travail des titulaires de
-fonctions publiques.
-
 Heures
 supplémentaires
 
@@ -448,19 +470,19 @@ Le Conseil d'Etat arrête les exceptions, notamment en déterminant les
 fonctions qui ne bénéficient pas des compensations prévues à l'alinéa 2.
 Jours fériés
 
-Art. 27 1Sont fériés pour les titulaires de fonctions publiques, en sus des jours
-fériés légaux, les jours désignés par le Conseil d'Etat.
+Art. 27 1Sont fériés pour les titulaires de fonctions publiques, en sus des
+jours fériés légaux, les jours désignés par le Conseil d'Etat.
 2
 
-Les titulaires de fonctions publiques qui, dans le cadre de leur horaire régulier,
-doivent travailler ces jours-là ont droit à des congés d'une durée au moins
-équivalente.
+Les titulaires de fonctions publiques qui, dans le cadre de leur horaire
+régulier, doivent travailler ces jours-là ont droit à des congés d'une durée au
+moins équivalente.
 Absences
 
 Art. 28 1En cas d'absence pour cause de maladie, d'accident, de service
-militaire, de service de protection civile, ou pour un autre cas de force majeure,
-les titulaires de fonctions publiques doivent immédiatement informer l'autorité
-dont ils dépendent directement.
+militaire, de service de protection civile, ou pour un autre cas de force
+majeure, les titulaires de fonctions publiques doivent immédiatement informer
+l'autorité dont ils dépendent directement.
 2
 
 Ils peuvent être tenus de justifier le motif de leur absence et, au besoin, de se
@@ -468,7 +490,9 @@ faire examiner par un médecin désigné par l'autorité de nomination selon les
 modalités arrêtées par le Conseil d'Etat.
 Travaux spéciaux
 
-Art. 29 1Lorsque les besoins de l'administration l'exigent, les titulaires de
+1
+
+Art. 29 Lorsque les besoins de l'administration l'exigent, les titulaires de
 fonctions publiques peuvent être chargés temporairement de travaux spéciaux
 étrangers à leurs fonctions, mais sauf circonstances exceptionnelles, en
 rapport avec leurs aptitudes et leurs connaissances professionnelles.
@@ -494,7 +518,6 @@ Charges publiques Art. 31
 
 Les titulaires de fonctions publiques peuvent exercer des charges
 publiques dans les limites fixées par la Constitution et la loi.
-
 2
 
 Lorsque l'exercice d'une charge publique entraîne une absence de plus de
@@ -505,14 +528,14 @@ vacances ou d'accomplir des heures de travail compensatoires.
 
 L'accomplissement d'un mandat de caractère syndical est assimilé à
 l'exercice d'une charge publique.
-
-6
-
-152.510
 4
 
 Le Conseil d'Etat peut assimiler aux charges publiques d'autres charges
 d'intérêt public.
+
+6
+
+152.510
 Droit d'association
 
 Art. 32 Le droit d'association est garanti aux titulaires de fonctions publiques
@@ -536,7 +559,12 @@ prise d'un domicile en un lieu déterminé.
 Poursuites
 pénales
 
-Art. 358) 1Si un titulaire de fonction publique est poursuivi pénalement en
+9)
+
+1
+
+Art. 35
+Si un titulaire de fonction publique est poursuivi pénalement en
 raison d'un crime ou d'un délit intentionnel, il en avise immédiatement l'autorité
 dont il dépend.
 2
@@ -559,7 +587,6 @@ b) un domicile particulier;
 c) le port d'un uniforme;
 d) l'occupation d'un logement déterminé;
 e) la prise de repas dans l'établissement où ils travaillent.
-
 2
 
 Dans l'éventualité mentionnée à la lettre d, le Conseil d'Etat fixe
@@ -573,15 +600,17 @@ CHAPITRE 3
 Cessation des rapports de service
 Causes
 
-Art. 379) Les rapports de service des titulaires de fonctions publiques
+Art. 3710) Les rapports de service des titulaires de fonctions publiques
 prennent fin par:
 a) le décès;
 b) la retraite;
 c) l'invalidité;
 d) la démission;
 e) la suppression de poste;
-8)
+f) le renvoi pour de justes motifs ou pour raisons graves;
+g) la démission résultant d'une incompatibilité de fonction.
 9)
+10)
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
@@ -589,14 +618,12 @@ Teneur selon L du 25 janvier 2005 (FO 2005 N° 10)
 7
 
 152.510
-f) le renvoi pour de justes motifs ou pour raisons graves;
-g) la démission résultant d'une incompatibilité de fonction.
 Mise à la retraite
 a) en général
 
 Art. 38 1Les titulaires de fonctions publiques sont mis d'office à la retraite à la
 fin du mois au cours duquel ils atteignent l'âge fixé par la loi fédérale sur
-l'assurance-vieillesse et survivants (LAVS), du 20 décembre 194610), pour
+l'assurance-vieillesse et survivants (LAVS), du 20 décembre 194611), pour
 l'ouverture du droit à une rente de vieillesse simple.
 2
 
@@ -605,18 +632,20 @@ l'appréciation du Conseil d'Etat, et dans la mesure où elles font ajourner le
 versement de leur rente de vieillesse, les femmes sont admises à poursuivre
 leur activité jusqu'à la fin du mois au cours duquel elles atteignent l'âge de 65
 ans.
+1
 b) directeurs et
-Art. 39 1Les directeurs et les membres du personnel enseignant ou
+Art. 39 Les directeurs et les membres du personnel enseignant ou
 membres du
 administratif des établissements d'enseignement public sont mis d'office à la
 personnel
 retraite à la clôture de l'année scolaire qui se termine durant l'année civile au
 enseignant et
-cours de laquelle ils atteignent l'âge indiqué à l'article précédent.
 administratif
-des établisse2
+cours de laquelle ils atteignent l'âge indiqué à l'article précédent.
+des établisse- 2
 ments d'enseig- L'article 38, alinéa 2, est applicable par analogie.
 nement public
+
 c) professions
 pénibles
 
@@ -632,10 +661,10 @@ décidée par
 l'autorité de
 nomination
 
-Art. 4111) 1L'autorité de nomination peut mettre à la retraite anticipée, totale
+Art. 4112) 1L'autorité de nomination peut mettre à la retraite anticipée, totale
 ou partielle, dès la fin du mois au cours duquel ils atteignent l'âge de 55 ans,
 les titulaires de fonctions publiques qui, sans être invalides au sens de la loi
-concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars 199012),
+concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars 199013),
 ne sont plus à même de remplir convenablement leurs fonctions, sans qu'il y
 ait faute de leur part.
 2
@@ -646,7 +675,9 @@ décision appartient au Conseil d’Etat sur préavis des Conseils communaux,
 des comités scolaires ou des comités scolaires régionaux concernés.
 Invalidité
 
-Art. 42 1En cas d'incapacité totale de travail, les rapports de service prennent
+1
+
+Art. 42 En cas d'incapacité totale de travail, les rapports de service prennent
 fin deux ans après le début de celle-ci.
 2
 
@@ -656,28 +687,29 @@ l'autorité de nomination peut prolonger les rapports de service.
 3
 
 L'octroi d'une rente entière d'invalidité en application de la loi fédérale sur
-l'assurance-invalidité (LAI), du 19 juin 195913), met toutefois toujours fin aux
+l'assurance-invalidité (LAI), du 19 juin 195914), met toutefois toujours fin aux
 rapports de service.
+Démission et
+départ anticipé à
+la retraite
 
-10)
+1
+
+Art. 43 En cas de démission ou de départ anticipé à la retraite, les titulaires
+de fonctions publiques avertissent par écrit l'autorité qui les a nommés:
+11)
 
 RS 831.10
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
-12)
-RSN 152.551
 13)
+RSN 152.551
+14)
 RS 831.20
-11)
+12)
 
 8
 
 152.510
-Démission et
-Art. 43 1En cas de démission ou de départ anticipé à la retraite, les titulaires
-départ anticipé à la
-de fonctions publiques avertissent par écrit l'autorité qui les a nommés:
-retraite
-
 a) six mois à l'avance pour la fin d'un semestre scolaire, dans le cas des
 directeurs des établissements d'enseignement public et du personnel
 enseignant de l'université;
@@ -695,7 +727,12 @@ L'article 12 est réservé.
 Suppression de
 poste
 
-Art. 4414) 1La décision par laquelle l'autorité de nomination supprime un poste
+15)
+
+1
+
+Art. 44
+La décision par laquelle l'autorité de nomination supprime un poste
 n'est pas susceptible de recours.
 1bis
 
@@ -718,9 +755,9 @@ trois mois de traitement lui est versée.
 
 Si aucun poste ou fonction ne peut être proposé au titulaire de fonction
 publique, ou s'il a un motif fondé de refuser le poste ou la fonction qui lui est
-offert, une indemnité supplémentaire égale à un mois de traitement par tranche
-de cinq années de service ininterrompu lui est allouée en sus de l'indemnité
-prévue à l'alinéa 3.
+offert, une indemnité supplémentaire égale à un mois de traitement par
+tranche de cinq années de service ininterrompu lui est allouée en sus de
+l'indemnité prévue à l'alinéa 3.
 Renvoi pour justes Art. 45 1Si des raisons d'inaptitude, de prestations insuffisantes, de
 motifs ou raisons
 manquements graves ou répétés aux devoirs de service ou d'autres raisons
@@ -743,28 +780,27 @@ dépendent de sa volonté ou lorsque les exigences de la fonction ne sont pas
 remplies à satisfaction, le chef de service doit en avertir par écrit l'intéressé
 après l'avoir entendu et lui fixer un délai raisonnable pour s'améliorer. Il lui en
 suggère autant que possible certains moyens.
+2
 
-14)
+Faute d'amélioration constatée dans le délai imparti, le chef de service
+transmet le dossier à l'autorité de nomination avec ses observations.
+15)
 
 Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
 
 9
 
 152.510
-2
-
-Faute d'amélioration constatée dans le délai imparti, le chef de service
-transmet le dossier à l'autorité de nomination avec ses observations.
 3
 
 Il en informe par écrit l'intéressé en mentionnant les faits ou omissions qui lui
 sont reprochés.
 c) procédure
 
-Art. 47 Avant de prendre sa décision, l'autorité de nomination entend
+Art. 4716) Avant de prendre sa décision, l'autorité de nomination entend
 l'intéressé en lui indiquant les faits ou omissions qui lui sont reprochés, ainsi
 que les moyens de défense dont il dispose, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197915), en
+procédure et la juridiction administratives (LPJA), du 27 juin 1979, en
 particulier son droit de consulter le dossier et de se faire assister d'un
 mandataire.
 
@@ -806,7 +842,7 @@ résultant d'une
 incompatibilité de
 fonction
 
-Art. 49a16) 1En cas d'incompatibilité de fonction avec la qualité de député-e
+Art. 49a17) 1En cas d'incompatibilité de fonction avec la qualité de député-e
 ou de député-e suppléant-e du Grand Conseil, le ou la titulaire de fonction
 publique est réputé-e démissionnaire de facto de son poste.
 2
@@ -827,20 +863,21 @@ Prescription
 Art. 50 1L'autorité ne peut prendre une décision au sens de l'article 48 plus
 d'une année après avoir reçu le dossier du chef de service et en tous les cas
 plus de cinq ans après que les faits se sont produits.
-
-15)
-16)
-
-10
-
-RSN 152.130
-Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
-
-152.510
 2
 
 Si ces faits sont punissables pénalement, l'autorité peut statuer tant que la
 prescription de l'action pénale n'est pas acquise.
+16)
+17)
+
+10
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
+
+152.510
 3
 
 Il ne peut plus être fait état des faits qui ont motivé un blâme ou un
@@ -849,10 +886,10 @@ jour où ils ont été prononcés.
 Suspension
 provisoire
 
-Art. 51 1Lorsque la bonne marche de l'administration ou des établissements
-d'enseignement public l'exige, l'autorité de nomination peut, à titre provisoire,
-ordonner à un titulaire de fonction publique de suspendre immédiatement son
-activité.
+Art. 5118) 1Lorsque la bonne marche de l'administration ou des
+établissements d'enseignement public l'exige, l'autorité de nomination peut, à
+titre provisoire, ordonner à un titulaire de fonction publique de suspendre
+immédiatement son activité.
 2
 
 Si les faits invoqués paraissent constituer une violation grave des devoirs de
@@ -864,9 +901,8 @@ Si la suspension s'avère ensuite injustifiée, le titulaire de fonction publiqu
 droit au traitement dont il a été privé, avec intérêts moratoires.
 4
 
-En dérogation à l'article 40 de la loi sur la procédure et la juridiction
-administratives, les recours contre les décisions concernant la suspension
-provisoire n'ont pas d'effet suspensif.
+En dérogation à l'article 40 LPJA, les recours contre les décisions concernant
+la suspension provisoire n'ont pas d'effet suspensif.
 
 CHAPITRE 4
 Traitement
@@ -884,9 +920,9 @@ Le titulaire de fonction publique qui ne doit qu'une partie de son temps à ses
 fonctions reçoit un traitement réduit en proportion.
 3
 
-Les communes et les autres personnes morales intéressées ne peuvent servir
-un supplément de traitement en espèces au personnel de leurs établissements
-d'enseignement public.
+Les communes et les autres personnes morales intéressées ne peuvent
+servir un supplément de traitement en espèces au personnel de leurs
+établissements d'enseignement public.
 Montant
 
 Art. 53 1Les limites minimales et maximales du traitement annuel des
@@ -907,6 +943,12 @@ pour la fonction.
 4
 
 Le Conseil d'Etat fixe les règles d'évolution du traitement.
+
+18)
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 
 11
 
@@ -942,16 +984,16 @@ Section 2: Allocations diverses
 Allocation de
 renchérissement
 
-Art. 56 1Le Conseil d'Etat verse annuellement aux titulaires de fonctions
+Art. 5619) 1Le Conseil d'Etat verse annuellement aux titulaires de fonctions
 publiques une allocation de renchérissement adaptée à l'indice suisse des prix
-à la consommation le 1er janvier sur la base de cet indice au 30 novembre
+à la consommation le 1er janvier sur la base de cet indice au 31 mai
 précédent.
 2
 
 Lorsque la situation économique et la situation financière du canton l'exigent
 ou lorsque le taux d'inflation est élevé, le Conseil d'Etat peut, après
-consultation des associations du personnel, ne compenser que partiellement le
-renchérissement pour une durée de deux ans au maximum.
+consultation des associations du personnel, ne compenser que partiellement
+le renchérissement pour une durée de deux ans au maximum.
 3
 
 Le Conseil d'Etat est autorisé à adapter les traitements en fonction de
@@ -966,7 +1008,7 @@ par la législation cantonale sur les allocations familiales.
 Allocation
 complémentaire
 
-Art. 5817) 1Les titulaires de fonctions publiques qui assument une obligation
+Art. 5820) 1Les titulaires de fonctions publiques qui assument une obligation
 légale d'entretien pour leurs enfants ont droit à une allocation complémentaire
 par enfant dont le montant est fixé par le Conseil d'Etat.
 2
@@ -977,6 +1019,11 @@ Ce montant est réexaminé périodiquement.
 
 Chaque enfant
 complémentaire.
+
+19)
+20)
+
+12
 
 ne
 
@@ -992,26 +1039,27 @@ une
 
 seule
 
+er
+
 allocation
 
+Teneur selon L du 7 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+er
+Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1 janvier
+2009
+
+152.510
 4
 
 L'allocation complémentaire est proportionnelle au temps de travail effectué
 par le titulaire de fonction publique concerné et est versée au prorata des jours
-17)
-
-12
-
-Teneur selon L du 3 septembre 2008 (RSN 822.10; FO 2008 N° 43) avec effet au 1er janvier
-2009
-
-152.510
 de travail lorsque le début ou la cessation d'activité intervient au cours d'un
 mois.
 5
 
 L'article 3, alinéa 1, de la loi fédérale sur les allocations familiales (LAFam),
-du 24 mars 200618), est applicable par analogie.
+21)
+du 24 mars 2006 , est applicable par analogie.
 6
 
 L'allocation n'est pas versée aux maîtres de l'Ecole d'ingénieurs ETS, des
@@ -1024,12 +1072,12 @@ après 20 et 30 ans d'activité au service de l'Etat, d'un établissement de l'E
 ou d'un établissement d'enseignement public.
 2
 
-Le Conseil d'Etat fixe le montant de la prime de fidélité et les modalités de son
-versement.
+Le Conseil d'Etat fixe le montant de la prime de fidélité et les modalités de
+son versement.
 3
 
-A la demande du titulaire de fonction publique intéressé et pour autant que les
-besoins du service le permettent, la prime de fidélité peut être convertie en
+A la demande du titulaire de fonction publique intéressé et pour autant que
+les besoins du service le permettent, la prime de fidélité peut être convertie en
 jours de vacances supplémentaires.
 
 Section 3: Autres prestations pécuniaires
@@ -1059,29 +1107,28 @@ professionnelle
 Art. 62 Les titulaires de fonctions publiques sont assurés contre les
 conséquences économiques de la retraite, du décès et de l'invalidité
 conformément à la loi concernant la Caisse de pensions de l'Etat de Neuchâtel
-(LCP), du 19 mars 199019).
+(LCP), du 19 mars 199022).
 
 Accidents
 
 Art. 63 1Les titulaires de fonctions publiques sont assurés contre les
 accidents professionnels et non professionnels et contre les maladies
-professionnelles conformément aux prescriptions de la loi fédérale sur
-l'assurance-accidents (LAA), du 20 mars 198120).
-2
 
-Les primes de l'assurance contre les accidents non professionnels sont à leur
-charge.
-18)
+21)
+22)
 
 RS 836.2
 RSN 152.551
-20)
-RS 832.20
-19)
 
 13
 
 152.510
+professionnelles conformément aux prescriptions de la loi fédérale sur
+l'assurance-accidents (LAA), du 20 mars 198123).
+2
+
+Les primes de l'assurance contre les accidents non professionnels sont à leur
+charge.
 Autres assurances Art. 64
 
 Le Conseil d'Etat peut souscrire des assurances supplémentaires et
@@ -1094,10 +1141,10 @@ Frais de
 remplacement
 
 Art. 65 Les frais de remplacement des directeurs et du personnel enseignant
-des établissements d'enseignement public en cas de maladie, d'accident ou de
-maternité sont couverts en principe par la caisse régie par la loi sur la Caisse
-cantonale de remplacement du personnel des établissements d'enseignement
-public, du 2 octobre 196821).
+des établissements d'enseignement public en cas de maladie, d'accident ou
+de maternité sont couverts en principe par la caisse régie par la loi sur la
+Caisse cantonale de remplacement du personnel des établissements
+d'enseignement public, du 2 octobre 196824).
 
 CHAPITRE 5
 Pension de retraite
@@ -1110,11 +1157,14 @@ concernant la Caisse de pensions de l'Etat de Neuchâtel.
 Professions
 pénibles
 
-Art. 67 1Lorsqu'ils font valoir le droit à la retraite que leur confère l'article 40,
+Art. 67 Lorsqu'ils font valoir le droit à la retraite que leur confère l'article 40,
 les titulaires de fonctions publiques exerçant une activité particulièrement
 pénible ont droit à la pension de retraite ordinaire prévue par la loi concernant
 la Caisse de pensions de l'Etat de Neuchâtel. Ils reçoivent en outre un
 supplément temporaire selon les modalités fixées par le Conseil d'Etat.
+
+1
+
 2
 
 S'ils prennent une retraite anticipée, ils ont droit à la pension de retraite
@@ -1142,8 +1192,18 @@ Art. 69 1En cas de retraite anticipée décidée par l'autorité de nomination,
 conformément à l'article 41, les titulaires de fonctions publiques ont droit:
 a) à la pension de retraite anticipée ou, s'ils en remplissent déjà les conditions,
 à la pension de retraite ordinaire prévue par la loi concernant la Caisse de
-pensions de l'Etat de Neuchâtel, lorsque la mise à la retraite intervient après
-l'âge de 60 ans;
+pensions de l'Etat de Neuchâtel, lorsque la mise à la retraite intervient
+après l'âge de 60 ans;
+
+23)
+24)
+
+14
+
+RS 832.20
+RSN 410.423.1
+
+152.510
 b) à la pension de retraite fixée par le Conseil d'Etat, lorsque la mise à la
 retraite intervient plus tôt.
 2
@@ -1151,13 +1211,6 @@ retraite intervient plus tôt.
 Dans ce dernier cas, le surplus de dépense qui en résulte pour la Caisse de
 pensions est financé par l'Etat.
 
-21)
-
-14
-
-RSN 410.423.1
-
-152.510
 CHAPITRE 6
 Autres droits
 Vacances
@@ -1190,16 +1243,16 @@ Pour des motifs importants admis par le Conseil d'Etat, les titulaires
 de fonctions publiques peuvent obtenir de l'autorité dont ils dépendent
 directement des congés payés spéciaux de courte durée.
 
-b) de longue durée Art. 73
+b) de longue
+durée
 
 1
 
-L'autorité qui a nommé peut accorder des congés prolongés aux
+Art. 73 L'autorité qui a nommé peut accorder des congés prolongés aux
 titulaires de fonctions publiques qui désirent suspendre leur activité soit pour
 accepter une mission d'intérêt général, soit pour compléter et améliorer leur
-formation professionnelle, soit pour d'autres raisons sérieuses, pour autant que
-la bonne marche de l'administration n'ait pas à en souffrir.
-
+formation professionnelle, soit pour d'autres raisons sérieuses, pour autant
+que la bonne marche de l'administration n'ait pas à en souffrir.
 2
 
 L'autorité qui a nommé décide dans chaque cas la mesure dans laquelle:
@@ -1221,40 +1274,46 @@ Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra êtr
 partagé avec le père pour autant que la mère y consente.
 d) parental
 
-Art. 74a22) 1Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
+25)
+
+1
+
+Art. 74a
+Les titulaires de fonctions publiques ont le droit d’obtenir du ou de
 la chef-fe de service un congé parental non payé d’une durée maximale de
 trois mois.
-2
 
-D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction
-publique peut continuer d’occuper son poste à un taux d’activité réduit pendant
-son congé parental.
-
-22)
+25)
 
 Introduit par L du 19 février 2008 (FO 2008 N° 16)
 
 15
 
 152.510
+2
+
+D’entente avec le ou la chef-fe de service, le ou la titulaire de fonction
+publique peut continuer d’occuper son poste à un taux d’activité réduit pendant
+son congé parental.
 e) d'adoption
 
-Art. 7523) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
+Art. 7526) Lorsqu’un enfant est accueilli en vue d’adoption ou est adopté, un
 congé de quatre mois avec maintien du traitement est accordé à la mère ou au
 père. Lorsqu’il s’agit d’un couple relevant du budget de l’Etat, le congé peut, le
 cas échéant, être partagé entre les conjoints.
 
-f) sabbatique pour Art. 75a24) 1Après cinq années d'activité ininterrompue, les membres de la
-les membres de
+f) sabbatique
+Art. 75a27) 1Après cinq années d'activité ininterrompue, les membres de la
+pour les
 direction et du personnel enseignant d'un établissement d'enseignement public
-la direction et
-ont le droit d'obtenir de l'autorité de nomination dont ils dépendent directement
-du personnel
-enseignant des un congé non payé d'une durée maximum de douze mois.
-établissements 2
-d'enseignement Ce droit est renouvelable à l'échéance de chaque nouvelle période de cinq
+membres de la
+direction et du ont le droit d'obtenir de l'autorité de nomination dont ils dépendent directement
+personnel
+un congé non payé d'une durée maximum de douze mois.
+enseignant des 2
+établissements Ce droit est renouvelable à l'échéance de chaque nouvelle période de cinq
+d'enseignement années d'activité ininterrompue.
 public
-années d'activité ininterrompue.
 3
 
 Abrogé
@@ -1268,10 +1327,12 @@ différer l'octroi du congé pour une durée d'une année au maximum.
 
 Au surplus, le Conseil d'Etat fixe les modalités du congé sabbatique par voie
 réglementaire.
-Temps consacré à
+Temps consacré à Art. 75b28)
 l'allaitement
 
-Art. 75b25) 1Lorsque la mère allaite son enfant sur le lieu de son travail, le
+1
+
+Lorsque la mère allaite son enfant sur le lieu de son travail, le
 temps consacré à l'allaitement est réputé temps de travail.
 2
 
@@ -1281,7 +1342,7 @@ Conséquences
 d’un congé longue
 durée
 
-Art. 75c26) Les mesures nécessaires pour pallier les conséquences du congé
+Art. 75c29) Les mesures nécessaires pour pallier les conséquences du congé
 non payé dans le domaine des assurances sociales et de la prévoyance
 professionnelle incombent au ou à la titulaire de fonction publique, qui en
 assume également les coûts.
@@ -1294,13 +1355,28 @@ Les titulaires de fonctions publiques peuvent demander à l'autorité
 dont ils dépendent directement un certificat portant sur la nature et la durée
 des rapports de service, ainsi que sur la qualité de leur travail et de leur
 conduite.
-
 2
 
 A la demande expresse du titulaire de fonction publique, le certificat ne porte
 que sur la nature et la durée des rapports de service.
 
+26)
+
+Teneur selon L du 19 février 2008 (FO 2008 N° 16)
+er
+Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1 janvier 2006 et
+modifié par L du 19 février 2008 (FO 2008 N° 16)
+28)
+Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
+29)
+Introduit par L du 19 février 2008 (FO 2008 N° 16)
+27)
+
+16
+
+152.510
 TITRE III
+
 Application de la loi
 Dispositions
 d'exécution
@@ -1311,21 +1387,6 @@ après avoir sollicité les avis prévus par cette dernière.
 
 Il peut déléguer une partie de ses attributions et permettre d'en faire de même
 aux autres autorités chargées de l'application de la présente loi.
-
-23)
-
-Teneur selon L du 19 février 2008 (FO 2008 N° 16)
-Introduit par L du 27 septembre 2005 (FO 2005 N° 79) avec effet au 1er janvier 2006 et
-modifié par L du 19 février 2008 (FO 2008 N° 16)
-25)
-Introduit par L du 31 octobre 2006 (FO 2006 N° 85)
-26)
-Introduit par L du 19 février 2008 (FO 2008 N° 16)
-24)
-
-16
-
-152.510
 Service du
 personnel
 
@@ -1349,7 +1410,9 @@ employeurs et des
 associations du
 personnel
 
-Art. 79 1Le Conseil d'Etat consulte les communes, les autres employeurs et
+1
+
+Art. 79 Le Conseil d'Etat consulte les communes, les autres employeurs et
 les associations du personnel:
 a) sur toute question de portée générale concernant le personnel, ses
 conditions de travail et de traitement ainsi que sur les questions de principe
@@ -1360,17 +1423,18 @@ b) sur tout projet de dispositions d'exécution générales de la présente loi.
 La consultation des associations du personnel s'effectue au sein d'une
 commission de travail.
 Pouvoir de
-Art. 80 1Les chefs de service sont habilités à prendre toutes les décisions
 décision
+a) chefs de
+service
+
+Art. 80 1Les chefs de service sont habilités à prendre toutes les décisions
 que la marche du service requiert.
-a) chefs de service
 2
 
 Ils ont notamment la compétence d'ordonner l'accomplissement de travaux
 spéciaux (art. 29), d'adresser l'avertissement préalable (art. 46), de se
 prononcer sur les congés de courte durée (art. 72), de maternité (art. 74) et
 d'adoption (art. 75).
-
 3
 
 Pour les fonctions qui ne comprennent pas de chef de service, les pouvoirs
@@ -1386,12 +1450,26 @@ d'une autre autorité.
 
 Recours
 
-Art. 8227) 1Toute décision prise en vertu de la présente loi par une autorité
+Art. 82
+Toute décision prise en vertu de la présente loi par une autorité
 subordonnée ou par un chef de service concernant la situation d'un titulaire de
 fonction publique peut faire l'objet d'un recours au département compétent,
-puis au Tribunal administratif conformément à la loi sur la procédure et la
-juridiction administratives, du 27 juin 1979, et à la loi sur l'organisation du
-Conseil d'Etat et de l'administration cantonale, du 22 mars 198328).
+
+30)
+
+30)
+
+1
+
+Teneur selon L du 5 novembre 2008 (FO 2008 N° 52) et L du 27 janvier 2010 (FO 2010 N°
+er
+5) avec effet au 1 janvier 2011
+
+17
+
+152.510
+puis au Tribunal cantonal conformément à la LPJA et à la loi sur l'organisation
+du Conseil d'Etat et de l'administration cantonale (LCE), du 22 mars 1983.
 2
 
 Les recours contre les décisions concernant la marche du service rendues au
@@ -1402,101 +1480,57 @@ Les décisions du Conseil d'Etat relatives à la retraite anticipée (art. 41), 
 fin des rapports de service suite à une suppression de poste (art. 44), au
 renvoi pour justes motifs ou raisons graves (art. 45), au blâme et au
 déplacement dans un autre poste ou une autre fonction (art. 48) et à la
-27)
-28)
-
-Teneur selon L du 5 novembre 2008 (FO 2008 N° 52)
-RSN 152.100
-
-17
-
-152.510
 suspension provisoire (art. 51) peuvent faire l'objet d'un recours au Tribunal
-administratif.
+cantonal.
 Procédure
 
-Art. 83 Sous réserve des dispositions particulières de la présente loi, la loi
-sur la procédure et la juridiction administratives, du 27 juin 197929), est
-applicable.
+31)
+
+Art. 83
+Sous réserve des dispositions particulières de la présente loi, la
+LPJA est applicable.
 
 TITRE IV
 Dispositions transitoires et finales
 Anciens rapports
 de service
 
-Art. 84 1Dès l'entrée en vigueur de la présente loi, les rapports de service
+Art. 8432) 1Dès l'entrée en vigueur de la présente loi, les rapports de service
 existants se poursuivent conformément au nouveau droit.
 2
 
-Les procédures disciplinaires et les procédures de renvoi ouvertes avant
-l'entrée en vigueur de la présente loi sont régies jusqu'à leur clôture par
-l'ancien droit.
+Abrogé
+
 3
 
-La situation du personnel auxiliaire engagé sous l'empire de l'ancien droit est
-réglée par le Conseil d'Etat.
-Plafonnement de
-l'allocation de
-renchérissement
+Abrogé
+33)
 
-Art. 85 Pour les années 1996 et 1997, le Conseil d'Etat peut limiter le
-montant de l'allocation de renchérissement à hauteur de celle due pour un
-traitement annuel brut de 95.200 francs.
-
+Art. 85
 Ancienne
 allocation de
 ménage
 
-Art. 86 1Les titulaires de fonctions publiques sans enfant à charge qui
-bénéficiaient encore de l'allocation de ménage réduite selon le décret portant
-réduction temporaire du traitement des titulaires de fonctions publiques, du 16
-novembre 1993, recevront en lieu et place de celle-ci une allocation mensuelle
-de 90 francs en 1996, de 60 francs en 1997 et de 30 francs en 1998.
+Art. 8634)
+
+1
+
+Abrogé
+
 2
 
 Les titulaires de fonctions publiques ayant un seul enfant à charge lors de
 l'entrée en vigueur de la présente loi recevront, en sus de l'allocation
 complémentaire mentionnée à l'article 58, l'allocation mensuelle prévue à
 l'alinéa 1 du présent article.
-Pension de
-retraite:
-professions
-pénibles
+Art. 8735)
+Art. 8836)
 
-Art. 8730) Le supplément temporaire prévu à l'article 67, alinéa 1, in fine, est à
-la charge de la Caisse de pensions de l'Etat jusqu'au 31 décembre 2006
-conformément à l'article 118 de la loi sur la Caisse de pensions de l'Etat de
-Neuchâtel.
+Abrogation du
+droit antérieur
 
-Dispositions
-modifiées
-
-Art. 88 Les articles 28, alinéa 2, et 31, lettre d, de la loi sur la procédure et la
-juridiction administratives, du 27 juin 197931), sont abrogés et remplacés par
-les dispositions suivantes:
-Art. 2832)
-Art. 3133)
-
-29)
-
-RSN 152.130
-Teneur selon L du 7 décembre 2005 (FO 2005 N° 96)
-31)
-RSN 152.130
-32)
-Texte inséré dans ladite loi
-33)
-Texte inséré dans ladite loi
-30)
-
-18
-
-152.510
-Abrogation du droit Art. 89
-antérieur
-
-La loi concernant le statut général du personnel relevant du budget de
-l'Etat, du 4 février 198134), est abrogée.
+Art. 89 La loi concernant le statut général du personnel relevant du budget
+de l'Etat, du 4 février 198137), est abrogée.
 
 Référendum
 
@@ -1507,6 +1541,32 @@ entrée en vigueur
 
 Art. 91 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi.
+31)
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+33)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+34)
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+35)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+36)
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+37)
+RLN VII 984
+32)
+
+18
+
+152.510
 2
 
 Il fixe la date de son entrée en vigueur.
@@ -1520,13 +1580,10 @@ articles 27, 49 à 68a, 75 à 78, 104b et 104f, alinéa 2.
 Par arrêté du 18 décembre 1996, le Conseil d'Etat a fixé au 1er janvier 1997
 l'entrée en vigueur des articles 34, 40, 52 à 55, 67 et 87 (FO 1996 N° 97).
 
-34)
-
-RLN VII 984
-
 19
 
 152.510
+
 Tableau des traitements versés par l'Etat
 aux titulaires de fonctions publiques
 (art. 53 de la loi sur le statut de la fonction publique)
@@ -1535,10 +1592,10 @@ Traitements annuels de base au 1er janvier 2001
 (en francs, indice des prix à la consommation de référence 101,1, de
 novembre 2000, selon base 100 de mai 2000).
 1. Conseillère ou conseiller d'Etat ........................
-2.35)
-3. Fonctionnaires ...............................................
+2.38)
+3. Fonctionnaires ..............................................
 4. Membres d'une direction d'école .....................
-5. Personnel enseignant ......................................
+5. Personnel enseignant .....................................
 – professeur à l'Université
 6. Supplément extraordinaire ..............................
 
@@ -1549,32 +1606,37 @@ novembre 2000, selon base 100 de mai 2000).
 130.580.– 170.980.–
 jusqu'à 31.100.–
 
-7. Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
+er
+
+7. Les traitements annuels de base au 1 janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 2% hors indexation pour le calcul
 des traitements versés dès le 1er janvier 2002.
 8. Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3% hors indexation pour le calcul
-des traitements versés dès le 1er janvier 2003.
+er
+des traitements versés dès le 1 janvier 2003.
 9. Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3,33% hors indexation pour le
-calcul des traitements versés dès le 1er janvier 200736).
+calcul des traitements versés dès le 1er janvier 200739).
 10.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 3,66% hors indexation pour le
-calcul des traitements versés dès le 1er janvier 200837).
+calcul des traitements versés dès le 1er janvier 200840).
 11.Les traitements annuels de base au 1er janvier 2001, tels qu'ils sont
 définis ci-devant, sont augmentés de 4% hors indexation pour le calcul
-des traitements versés dès le 1er janvier 200938).
+des traitements versés dès le 1er janvier 200941).
 
-35)
+38)
 
-Abrogé par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1er janvier 2008
+er
+
+Abrogé par L du 30 janvier 2007 (FO 2007 N° 11) avec effet au 1 janvier 2008
 Teneur selon L du 2 décembre 2003 (FO 2003 N° 95), L du 7 décembre 2005 (FO 2005 N°
 96) et L du 5 décembre 2006 (FO 2006 N° 95)
-37)
+40)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
-38)
+41)
 Introduit par L du 5 décembre 2006 (FO 2006 N° 95)
-36)
+39)
 
 20
 
@@ -1587,15 +1649,15 @@ TITRE PREMIER
 
 Dispositions générales
 
-But ........................................................................................................
-Politique du personnel ..........................................................................
+But .....................................................................................................
+Politique du personnel ........................................................................
 Champ d'application
-a) en général ........................................................................................
-b) exceptions ........................................................................................
-Etablissements créés par l'Etat ............................................................
-Autres institutions .................................................................................
-Contrats de droit privé ..........................................................................
-Définition ...............................................................................................
+a) en général .....................................................................................
+b) exceptions .....................................................................................
+Etablissements créés par l'Etat ..........................................................
+Autres institutions ...............................................................................
+Contrats de droit privé ........................................................................
+Définition ............................................................................................
 
 TITRE II
 
@@ -1611,40 +1673,40 @@ TITRE II
 Titulaires de fonctions publiques
 
 CHAPITRE PREMIER Nomination et promotion
-Autorité compétente .............................................................................
-Conditions d'accès aux fonctions publiques .........................................
-Durée des fonctions ..............................................................................
-Engagement provisoire .........................................................................
-Offre publique d'emploi .........................................................................
-Promotion .............................................................................................
+Autorité compétente ...........................................................................
+Conditions d'accès aux fonctions publiques .......................................
+Durée des fonctions ...........................................................................
+Engagement provisoire ......................................................................
+Offre publique d'emploi ......................................................................
+Promotion ...........................................................................................
 
 CHAPITRE 2
 
 Droits et devoirs
 
-Exercice de la fonction .........................................................................
-Devoirs des cadres ...............................................................................
+Exercice de la fonction .......................................................................
+Devoirs des cadres ............................................................................
 Formation professionnelle:
-a) principe ............................................................................................
-b) rôle de l'Etat .....................................................................................
-c) modalités ..........................................................................................
-Secret de fonction .................................................................................
-Communication de renseignement .......................................................
-Dénonciation .........................................................................................
-Déposition en justice ............................................................................
-Interdiction d'accepter des dons ou autres avantages .........................
-Horaire de travail ..................................................................................
-Heures supplémentaires .......................................................................
-Jours fériés ...........................................................................................
-Absences ..............................................................................................
-Travaux spéciaux ..................................................................................
-Activités accessoires ............................................................................
-Charges publiques ................................................................................
-Droit d'association ................................................................................
-Inventions .............................................................................................
-Domicile ................................................................................................
-Poursuites pénales ...............................................................................
-Autres dispositions ...............................................................................
+a) principe ..........................................................................................
+b) rôle de l'Etat ...................................................................................
+c) modalités .......................................................................................
+Secret de fonction ..............................................................................
+Communication de renseignement .....................................................
+Dénonciation ......................................................................................
+Déposition en justice ..........................................................................
+Interdiction d'accepter des dons ou autres avantages ........................
+Horaire de travail ................................................................................
+Heures supplémentaires ....................................................................
+Jours fériés ........................................................................................
+Absences ...........................................................................................
+Travaux spéciaux ...............................................................................
+Activités accessoires ..........................................................................
+Charges publiques .............................................................................
+Droit d'association ..............................................................................
+Inventions ...........................................................................................
+Domicile .............................................................................................
+Poursuites pénales .............................................................................
+Autres dispositions .............................................................................
 
 CHAPITRE 3
 
@@ -1680,31 +1742,31 @@ CHAPITRE 3
 
 Cessation des rapports de service
 
-Causes .................................................................................................
+Causes ...............................................................................................
 Mise à la retraite
-a) en général ........................................................................................
 
 37
-38
+
 21
 
 152.510
+a) en général .....................................................................................
 b) directeurs et membres du personnel enseignant et administratif
-des établissements d'enseignement public ......................................
-c) professions pénibles ........................................................................
-Retraite anticipée décidée par l'autorité de nomination ........................
-Invalidité ...............................................................................................
-Démission et départ anticipé à la retraite .............................................
-Suppression de poste ...........................................................................
+des établissements d'enseignement public ....................................
+c) professions pénibles ......................................................................
+Retraite anticipée décidée par l'autorité de nomination ......................
+Invalidité .............................................................................................
+Démission et départ anticipé à la retraite ...........................................
+Suppression de poste ........................................................................
 Renvoi pour justes motifs ou raisons graves
-a) principe ............................................................................................
-b) avertissement préalable ...................................................................
-c) procédure .........................................................................................
-d) décision ............................................................................................
-e) en cas de renvoi d'un membre du personnel enseignant ................
-Démission résultant d'un incompatibilité de fonction ............................
-Prescription ...................................................................................... ....
-Suspension provisoire ..........................................................................
+a) principe ..........................................................................................
+b) avertissement préalable .................................................................
+c) procédure ......................................................................................
+d) décision .........................................................................................
+e) en cas de renvoi d'un membre du personnel enseignant ...............
+Démission résultant d'un incompatibilité de fonction ..........................
+Prescription .................................................................................... ...
+Suspension provisoire ........................................................................
 
 CHAPITRE 4
 
@@ -1714,12 +1776,15 @@ Section 1
 
 Généralités
 
-Composition ..........................................................................................
-Montant .................................................................................................
-Supplément extraordinaire ....................................................................
-Autres dispositions ...............................................................................
+Composition .......................................................................................
+Montant ..............................................................................................
+Supplément extraordinaire .................................................................
+Autres dispositions .............................................................................
 
 Section 2
+
+60
+61
 
 62
 63
@@ -1734,51 +1799,40 @@ Section 2
 Autres droits
 
 Vacances
-a) en général ........................................................................................
+a) en général .....................................................................................
 b) pour les membres de direction et du personnel enseignant des
-établissements d'enseignement public ............................................
+établissements d'enseignement public ..........................................
 Congés
-a) de courte durée ................................................................................
-b) de longue durée ...............................................................................
+a) de courte durée .............................................................................
 22
-
-60
-61
-
-Pension de retraite
-
-En général ............................................................................................
-Professions pénibles ............................................................................
-En cas de départ anticipé à la retraite ..................................................
-En cas de retraite anticipée décidée par l'autorité de nomination ........
-
-CHAPITRE 6
 
 56
 57
 58
 59
 
-Assurances
+Pension de retraite
 
-Prévoyance professionnelle .................................................................
-Accidents ..............................................................................................
-Autres assurances ................................................................................
-Frais de remplacement .........................................................................
+En général ..........................................................................................
+Professions pénibles ..........................................................................
+En cas de départ anticipé à la retraite ................................................
+En cas de retraite anticipée décidée par l'autorité de nomination .......
 
-CHAPITRE 5
+CHAPITRE 6
 
 52
 53
 54
 55
 
-Autres prestations pécuniaires
+Assurances
 
-Compétences du Conseil d'Etat ...........................................................
-Rétribution spéciale ..............................................................................
+Prévoyance professionnelle ...............................................................
+Accidents ...........................................................................................
+Autres assurances .............................................................................
+Frais de remplacement ......................................................................
 
-Section 4
+CHAPITRE 5
 
 45
 46
@@ -1789,14 +1843,12 @@ Section 4
 50
 51
 
-Allocations diverses
+Autres prestations pécuniaires
 
-Allocation de renchérissement .............................................................
-Allocations familiales ............................................................................
-Allocation complémentaire ...................................................................
-Prime de fidélité ....................................................................................
+Compétences du Conseil d'Etat .........................................................
+Rétribution spéciale ............................................................................
 
-Section 3
+Section 4
 
 39
 40
@@ -1805,20 +1857,31 @@ Section 3
 43
 44
 
+Allocations diverses
+
+Allocation de renchérissement ...........................................................
+Allocations familiales ..........................................................................
+Allocation complémentaire .................................................................
+Prime de fidélité .................................................................................
+
+Section 3
+
+38
+
 70
 71
 72
-73
 
 152.510
-c) de maternité .....................................................................................
-d) parental ............................................................................................
-e) d'adoption .........................................................................................
+b) de longue durée .............................................................................
+c) de maternité ..................................................................................
+d) parental .........................................................................................
+e) d'adoption ......................................................................................
 f) sabbatique pour les membres de la direction et du personnel
-enseignant des établissements d'enseignement public ...................
-Temps consacré à l'allaitement ............................................................
-Conséquences d'un congé longue durée .............................................
-Certificat de travail ................................................................................
+enseignant des établissements d'enseignement public .................
+Temps consacré à l'allaitement ..........................................................
+Conséquences d'un congé longue durée ...........................................
+Certificat de travail .............................................................................
 
 TITRE III
 
@@ -1829,17 +1892,18 @@ TITRE III
 
 Application de la loi
 
-Dispositions d'exécution .......................................................................
-Service du personnel ............................................................................
-Consultation des employeurs et des associations du personnel ..........
-Pouvoir de décision ..............................................................................
-a) chefs de service ...............................................................................
-b) chef du service du personnel ...........................................................
-Recours ................................................................................................
-Procédure .............................................................................................
+Dispositions d'exécution .....................................................................
+Service du personnel .........................................................................
+Consultation des employeurs et des associations du personnel .........
+Pouvoir de décision ............................................................................
+a) chefs de service .............................................................................
+b) chef du service du personnel .........................................................
+Recours .............................................................................................
+Procédure ..........................................................................................
 
 TITRE IV
 
+73
 74
 74a
 75
@@ -1854,14 +1918,14 @@ TITRE IV
 
 Dispositions transitoires et finales
 
-Anciens rapports de service .................................................................
-Plafonnement de l'allocation de renchérissement ................................
-Ancienne allocation de ménage ...........................................................
-Pension de retraite: profession pénibles ..............................................
-Dispositions modifiées ..........................................................................
-Abrogation du droit antérieur ................................................................
-Référendum ..........................................................................................
-Promulgation et entrée en vigueur ........................................................
+Anciens rapports de service ...............................................................
+Abrogé ................................................................................................
+Ancienne allocation de ménage .........................................................
+Abrogé ................................................................................................
+Abrogé ................................................................................................
+Abrogation du droit antérieur ..............................................................
+Référendum .......................................................................................
+Promulgation et entrée en vigueur .....................................................
 
 84
 85
