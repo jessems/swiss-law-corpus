@@ -4,8 +4,8 @@ sr: "941.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394"
 title: "Legge federale del 9 giugno 1977 sulla metrologia"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2394_2394_2394-20070101-it-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2394_2394_2394-20110101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sulla metrologia
 
 941.20
 
-del 9 giugno 1977 (Stato 1° gennaio 2007)
+del 9 giugno 1977 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2 e 40 della Costituzione federale1;
@@ -61,6 +61,10 @@ b.
 
 le unità SI derivate, giusta l’articolo 4;
 
+c.
+
+le unità indipendenti dal SI, giusta l’articolo 5;
+
 RU 1977 2394
 1
 [CS 1 3]
@@ -68,28 +72,23 @@ RU 1977 2394
 FF 1976 I 321
 3
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
+(RU 1993 3149; FF 1993 I 609).
 4
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
+(RU 1993 3149; FF 1993 I 609).
 
 1
 
 941.20
+d.
 
 Commercio
-
-c.
-
-le unità indipendenti dal SI, giusta l’articolo 5;
-
-d.
 
 i multipli e i sottomultipli decimali delle unità SI, giusta l’articolo 6.
 
 2 Il Consiglio federale disciplina i particolari nell’ordinanza del 23 novembre 19945
-sulle unità.
 
+sulle unità.
 Art. 3
 
 Unità di base del Sistema internazionale
@@ -157,6 +156,7 @@ Obbligo d’utilizzare le unità legali
 
 gnati dal Consiglio federale secondo l’articolo 9 capoverso 1, sono utilizzate le unità
 legali.
+2 Le grandezze fisiche sono espresse in unità legali:
 
 5
 6
@@ -168,9 +168,7 @@ RS 0.941.291
 
 941.20
 
-Metrologia – LF
-
-2 Le grandezze fisiche sono espresse in unità legali:
+Metrologia. LF
 
 a.
 
@@ -231,17 +229,20 @@ per la determinazione ufficiale di fatti inerenti a grandezze fisiche.
 2 Il dipartimento designato dal Consiglio federale disciplina le condizioni d’ammis-
 
 sione e, se del caso, definisce i principi di costruzione degli istrumenti di misurazione.
+3 Chiunque utilizza strumenti di misurazione ha l’obbligo di accertarsi che l’ammis-
 
+sione prescritta è stata concessa, che le prove di conformità sono state fornite o che,
+se del caso, la verificazione è stata eseguita entro i termini stabiliti.
 7
 8
 9
 
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
+(RU 1993 3149; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
+(RU 1993 3149; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
+(RU 1993 3149; FF 1993 I 609).
 
 3
 
@@ -249,10 +250,6 @@ Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 199
 
 Commercio
 
-3 Chiunque utilizza strumenti di misurazione ha l’obbligo di accertarsi che l’ammis-
-
-sione prescritta è stata concessa, che le prove di conformità sono state fornite o che,
-se del caso, la verificazione è stata eseguita entro i termini stabiliti.
 4 Chiunque utilizza metodi di controllo metrologico ha l’obbligo di accertarsi che
 
 l’ammissione prescritta è stata concessa o che, se del caso, le prove di conformità
@@ -302,13 +299,13 @@ cazione.
 4
 
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
+(RU 1993 3149; FF 1993 I 609).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
+(RU 1993 3149; FF 1993 I 609).
 
 941.20
 
-Metrologia – LF
+Metrologia. LF
 
 Capo quinto: Lavori di ricerca e sviluppo nella metrologia
 Art. 12
@@ -363,7 +360,7 @@ della presente legge spetta all’Ufficio federale di metrologia
 
 La designazione dell’unità amministrativa e della sua abbreviazione è stata adattata
 in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni
-(RS 170.512.1). Di detta modifica è stato tenuto conto in tutto il presente testo.
+(RS 170.512.1). Di detta mod. è stato tenuto conto in tutto il presente testo.
 
 5
 
@@ -410,8 +407,55 @@ dà consultazioni e provvede a perizie;
 
 h.
 
-esegue, nei limiti delle sue possibilità e verso rimunerazione, lavori per terzi.
-Per lavori importanti, è necessaria l’approvazione del dipartimento competente.
+...16
+
+Art. 17a17
+
+Prestazioni commerciali
+
+1 L’Ufficio federale di metrologia può fornire a terzi prestazioni commerciali se
+
+queste:
+a.
+
+sono strettamente correlate ai compiti principali;
+
+b.
+
+non pregiudicano l’adempimento dei compiti principali; e
+
+c.
+
+non richiedono considerevoli risorse materiali o di personale supplementari.
+
+2 Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a
+
+prezzi che consentano almeno di coprire i costi. Il Dipartimento federale di giustizia
+e polizia può concedere deroghe per singole prestazioni, a condizione di non entrare
+in tal modo in concorrenza con l’economia privata.
+
+13
+14
+15
+16
+17
+
+6
+
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3149; FF 1993 I 609).
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3149; FF 1993 I 609).
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3149; FF 1993 I 609).
+Abrogata dal n. 6 dell'all. alla LF del 18 giu. 2010, con effetto dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+Introdotto dal n. 6 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5003; FF 2009 6281).
+
+941.20
+
+Metrologia. LF
 
 Art. 18
 
@@ -437,23 +481,6 @@ esamina, dal profilo tecnico, le opposizioni alle decisioni del METAS.
 
 3 Il Consiglio federale disciplina l’organizzazione e i compiti della commissione.
 
-13
-14
-15
-
-6
-
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
-
-941.20
-
-Metrologia – LF
-
 Sezione 3. Disposizioni comuni
 Art. 19
 1 Gli organi esecutivi hanno diritto all’informazione e all’assistenza gratuite e al
@@ -462,7 +489,7 @@ libero accesso agli oggetti da sorvegliare.
 
 non soddisfano i requisiti della legge e vietarne o limitarne la messa in circolazione o
 il loro impiego. Parimenti, può vietare l’utilizzazione dei metodi di controllo
-metrologico che non soddisfano i requisiti della legge.16
+metrologico che non soddisfano i requisiti della legge.18
 
 Sezione 4. Emolumenti
 Art. 20
@@ -470,14 +497,28 @@ Il Consiglio federale emana le tariffe degli emolumenti riscossi dagli uffici di
 lavori eseguiti per ordine di terzi.
 
 Capo settimo: Disposizioni penali
-Art. 2117
+Art. 2119
 
 Strumenti di misurazione e metodi di controllo illeciti
 
 Chiunque contraffà strumenti di misurazione verificati,
 chiunque, intenzionalmente o per negligenza, utilizza strumenti di misurazione o
 metodi di controllo che non rispondono ai requisiti prescritti,
-è punito con la multa, purché non risulti adempiuta una fattispecie più grave.18
+18
+19
+
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3149; FF 1993 I 609).
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
+(RU 1993 3149; FF 1993 I 609).
+
+7
+
+941.20
+
+Commercio
+
+è punito con la multa, purché non risulti adempiuta una fattispecie più grave.20
 Art. 22
 
 Violazione delle prescrizioni disciplinanti l’indicazione della quantità
@@ -486,26 +527,8 @@ e del prezzo
 Chiunque, intenzionalmente o per negligenza, fa indicazioni false di quantità,
 chiunque omette le indicazioni di quantità e di prezzo previste nell’articolo 11 o
 chiunque mette in commercio beni preimballati che non sono conformi alle prescrizioni di riempitura,
-
-16
-17
-18
-
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1994
-(RU 1993 3149 3151; FF 1993 I 609).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del
-13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-
-7
-
-941.20
-
-Commercio
-
 è punito con una multa sino a 20 000 franchi, purché non risulti adempiuta una
-fattispecie più grave.19
+fattispecie più grave.21
 Art. 23
 
 Infrazioni commesse nell’azienda
@@ -540,27 +563,28 @@ Opposizioni
 1 Contro le decisioni del METAS l’interessato può fare opposizione per scritto a
 
 detto ufficio entro trenta giorni dalla notificazione.
+
+20
+21
+
+8
+
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
+2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+
+941.20
+
+Metrologia. LF
+
 2 L’opposizione deve contenere le conclusioni dell’opponente, come anche i fatti e i
 
 mezzi di prova che la giustificano.
 3 Il METAS provvede alle inchieste necessarie. Prima di decidere trasmette l’opposi-
 
 zione, per parere tecnico, alla Commissione federale di metrologia.
-Art. 2620
-
-19
-20
-
-8
-
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Abrogato dal n. 134 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-
-941.20
-
-Metrologia – LF
+Art. 2622
 
 Capo nono: Disposizioni finali
 Art. 27
@@ -572,7 +596,7 @@ Art. 28
 
 Abrogazione
 
-La legge federale del 24 giugno 190921 sui pesi e sulle misure è abrogata.
+La legge federale del 24 giugno 190923 sui pesi e sulle misure è abrogata.
 Art. 29
 
 Disposizioni transitorie
@@ -580,8 +604,8 @@ Disposizioni transitorie
 1 Il Consiglio federale stabilisce termini adeguati durante i quali è ancora autorizzato
 
 l’uso di singole unità indicate negli articoli 4 a 14 della legge federale del 24 giugno
-190922 sui pesi e sulle misure e di altre unità abituali.
-2 L’uso di strumenti di misurazione verificati secondo l’articolo 25 della legge federale del 24 giugno 190923 sui pesi e sulle misure è permesso fino alla scadenza dei
+190924 sui pesi e sulle misure e di altre unità abituali.
+2 L’uso di strumenti di misurazione verificati secondo l’articolo 25 della legge federale del 24 giugno 190925 sui pesi e sulle misure è permesso fino alla scadenza dei
 termini stabiliti nelle corrispondenti ordinanze.
 
 Art. 30
@@ -591,17 +615,20 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 197824
+Data dell’entrata in vigore: 1° gennaio 197826
 
-21
 22
 23
 24
+25
+26
 
+Abrogato dal n. 134 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [CS 10 3; RU 1949 II 1564, 1958 613]
 [CS 10 3; RU 1949 II 1564, 1958 613, 1977 2394 art. 28]
 [CS 10 3; RU 1949 II 1564, 1958 613, 1977 2394 art. 28]
-DCF del 23 nov. 1977 (RU 1977 2404).
+DCF del 23 nov. 1977
 
 9
 

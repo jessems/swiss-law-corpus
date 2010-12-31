@@ -4,8 +4,8 @@ sr: "941.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394"
 title: "Loi fédérale du 9 juin 1977 sur la métrologie"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2394_2394_2394-20070101-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2394_2394_2394/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2394_2394_2394-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la métrologie
 
 941.20
 
-du 9 juin 1977 (Etat le 1er janvier 2007)
+du 9 juin 1977 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, et 40 de la constitution1,
@@ -83,7 +83,7 @@ RO 1977 2394
 FF 1976 I 313
 3
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
 
 1
 
@@ -248,11 +248,11 @@ au besoin, définit les principes de construction des instruments de mesurage.
 8
 
 Introduite par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1994
-(RO 1993 3149 3151; FF 1993 I 757).
+(RO 1993 3149; FF 1993 I 757).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
 
 3
 
@@ -312,9 +312,9 @@ dans la formation des prix.
 4
 
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
 
 941.20
 
@@ -415,15 +415,17 @@ il élabore les prescriptions nécessaires à la détermination, à la transmiss
 d.13 il examine des instruments de mesurage et des méthodes de contrôle métrologique, et décide de leur conformité, de leur approbation et, le cas échéant,
 de leur vérification;
 e.14 il conseille et instruit le personnel des offices cantonaux de vérification, établit des directives destinées à ces offices et contrôle leurs instruments de mesurage;
-f.
 
 11
 
 12
 13
 14
+15
 
 6
+
+f.
 
 il surveille l’exécution de la loi dans les cantons;
 
@@ -433,23 +435,48 @@ il donne des consultations et fait des expertises;
 
 h.
 
-il exécute, dans les limites de ses possibilités et contre rémunération, les travaux qui lui sont confiés par des tiers. Pour les travaux importants,
-l’agrément du département compétent est requis.
+...15
 
 La désignation de l’unité administrative et de son abréviation a été adaptée en application
 de l’art. 16 de l’O du du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Il a été tenu compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
 Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
+Abrogée par par le ch. 6 de l'annexe à la LF du 18 juin 2010, avec effet au 1er janv. 2011
+(RO 2010 5003; FF 2009 6525).
 
 941.20
 
 Métrologie – LF
 
+Art. 17a16
+
+Prestations commerciales
+
+1 Le METAS peut fournir des prestations commerciales à des tiers pour autant que
+
+ces prestations remplissent les conditions suivantes:
+a.
+
+elles sont liées étroitement à ses tâches principales;
+
+b.
+
+elles n’entravent pas l’exécution de ses tâches principales;
+
+c.
+
+elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
+
+2 Les prestations commerciales sont fournies à des prix permettant au moins de
+
+couvrir les coûts calculés sur la base d’une comptabilité analytique. Le Département
+fédéral de justice et police peut autoriser des dérogations pour certaines prestations à
+condition qu’elles n’entrent pas en concurrence avec le secteur privé.
 Art. 18
 
 Commission fédérale de métrologie
@@ -483,9 +510,23 @@ ont libre accès aux objets à contrôler.
 2 Le Conseil fédéral peut faire retirer du marché les instruments de mesurage qui ne
 
 satisfont pas aux exigences de la loi et interdire ou restreindre leur mise en circulation ainsi que leur utilisation. De même, il peut interdire l’utilisation des méthodes de
-contrôle métrologique qui ne satisfont pas aux exigences de la loi.15
+contrôle métrologique qui ne satisfont pas aux exigences de la loi.17
+
+16
+17
+
+Introduit par le ch. 6 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
+
+7
+
+941.20
 
 Section 4
+
+Commerce
 
 Emoluments
 
@@ -494,28 +535,17 @@ Le Conseil fédéral fixe les tarifs des émoluments que perçoivent les offices
 édicte les prescriptions que le METAS doit appliquer pour calculer ses émoluments
 ou le prix des travaux qu’il exécute pour le compte de tiers.
 
-15
-
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
-
-7
-
-941.20
-
-Commerce
-
 Chapitre 7
 
 Dispositions pénales
 
-Art. 2116
+Art. 2118
 
 Instruments de mesurage et méthodes de contrôle illégaux
 
 Quiconque falsifie des instruments de mesurage vérifiés,
 quiconque, intentionnellement ou par négligence, utilise des instruments de mesurage ou des méthodes de contrôle qui ne répondent pas aux exigences prescrites,
-est puni de l’amende, à moins que l’infraction n’ait un caractère criminel.17
+est puni de l’amende, à moins que l’infraction n’ait un caractère criminel.19
 Art. 22
 
 Violation des prescriptions régissant la déclaration des quantités
@@ -527,7 +557,7 @@ quiconque omet la déclaration obligatoire de quantité et de prix prévue à l�
 quiconque met en circulation des marchandises préemballées dont le contenu n’est
 pas conforme aux prescriptions de remplissage,
 est puni d’une amende de 20 000 francs au plus, à moins que l’infraction n’ait un
-caractère criminel.18
+caractère criminel.20
 Art. 23
 
 Infractions commises dans une entreprise
@@ -542,6 +572,24 @@ personnes physiques qui ont commis l’acte.
 
 ment ou par négligence et en violation d’une obligation juridique, omet de prévenir
 une infraction commise par le subordonné, le mandataire ou le représentant ou d’en
+
+18
+19
+20
+
+8
+
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1994 (RO 1993 3149; FF 1993 I 757).
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+
+941.20
+
+Métrologie – LF
+
 supprimer les effets, tombe sous le coup des dispositions pénales applicables à
 l’auteur ayant agi intentionnellement ou par négligence.
 3 Lorsque le chef d’entreprise, l’employeur, le mandant ou le représenté est, une per-
@@ -554,22 +602,6 @@ Art. 24
 Compétence
 
 La poursuite pénale incombe aux cantons.
-16
-17
-18
-
-8
-
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1994 (RO 1993 3149 3151; FF 1993 I 757).
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l'art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-
-941.20
-
-Métrologie – LF
 
 Chapitre 8
 
@@ -589,7 +621,7 @@ moyens de preuve à l’appui.
 
 METAS procède aux enquêtes nécessaires. Avant de statuer, il soumet
 l’opposition pour avis technique à la Commission fédérale de métrologie.
-Art. 2619
+Art. 2621
 
 Chapitre 9
 
@@ -604,15 +636,30 @@ Art. 28
 
 Abrogation des dispositions en vigueur
 
-La loi fédérale du 24 juin 1909 sur les poids et mesures20 est abrogée.
+La loi fédérale du 24 juin 1909 sur les poids et mesures22 est abrogée.
 Art. 29
 
 Dispositions transitoires
 
 1 Le Conseil fédéral fixe le délai pendant lequel l’usage des unités énumérées aux
 
-art. 4 à 14 de la loi fédérale du 24 juin 1909 sur les poids et mesures21 et d’autres
+art. 4 à 14 de la loi fédérale du 24 juin 1909 sur les poids et mesures23 et d’autres
 unités usuelles est encore autorisé.
+21
+22
+23
+
+Abrogé par le ch. 134 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[RS 10 3; RO 1949 II 1634, 1958 613]
+[RS 10 3; RO 1949 II 1634, 1958 613]
+
+9
+
+941.20
+
+Commerce
+
 2 L’utilisation des instruments de mesurage vérifiés conformément à l’art. 25 de la
 
 loi précitée demeure autorisée jusqu’à l’expiration des délais fixés par les ordonnances d’exécution.
@@ -623,23 +670,10 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 197822
+Date de l’entrée en vigueur: 1er janvier 197824
 
-19
-20
-21
-22
-
-Abrogé par le ch. 134 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-[RS 10 3; RO 1949 II 1634, 1958 613]
-[RS 10 3; RO 1949 II 1634, 1958 613]
-ACF du 23 nov. 1977 (RO 1977 2404)
-
-9
-
-941.20
+24
 
 10
 
-Commerce
+ACF du 23 nov. 1977
