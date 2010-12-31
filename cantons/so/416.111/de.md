@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "416.111"
 title: "Gesetz über die Berufsbildung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/79962/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/79963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16142"
 format: "pdf"
 ---
 
 416.111
 Gesetz über die Berufsbildung (GBB)
-Vom 3. September 2008 (Stand 1. Januar 2009)
+Vom 3. September 2008 (Stand 1. Januar 2011)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 66 des Bundesgesetzes über die Berufsbildung vom
@@ -418,6 +418,8 @@ c)
 trifft geeignete Massnahmen für die Qualitätssicherung und -entwicklung;
 d)
 berät den Regierungsrat in allen Fragen der beruflichen Bildung.
+e)*
+führt zur Steuerung und Entwicklung des Bildungswesens eine Bildungsstatistik; es bestimmt die zu erhebenden Daten in den Bereichen Lernende, Bildungsabschlüsse, Schulpersonal und Bildungsausgaben sowie die zuständige Stelle für die Datenbearbeitung; der Datenschutz richtet sich nach der Informations- und Datenschutzgesetzgebung.
 § 45
 Amt
 1
@@ -455,22 +457,19 @@ den Kommissionen angemessen vertreten sein.
 3
 Der Regierungsrat kann für den Vollzug weitere Organe einsetzen und
 deren Obliegenheiten regeln.
+8
+
+416.111
 § 47
 Prüfungskommission der Berufsbildung
 1
 Die Prüfungskommission der Berufsbildung
 a)
 ernennt die für die Durchführung der Prüfungen und anderen Qualifikationsverfahren verantwortlichen Personen;
-
-8
-
-416.111
 b)
-c)
-
 überwacht die Organisation und die Durchführung der Qualifikationsverfahren;
+c)
 übernimmt weitere ihr vom Regierungsrat oder Departement übertragene Aufgaben.
-
 § 48
 Schulkommissionen
 1
@@ -518,6 +517,10 @@ Beitrag der Standortgemeinde an Bauten
 1
 Die Standortgemeinde übernimmt zehn Prozent der dem Kanton nach
 Abzug des anteiligen Bundesbeitrages verbleibenden Kosten für kantonseigene Bauten, die der Berufsbildung dienen.
+
+9
+
+416.111
 § 52
 Beiträge an Bildungsangebote und Massnahmen Dritter
 1
@@ -525,13 +528,8 @@ Für Bildungsangebote und Massnahmen, die Dritte im Auftrag des Kantons durchfü
 des Bundes Beiträge.
 2
 Die Beiträge werden in der Regel in Form von Pauschalen ausgerichtet.
-9
-
-416.111
 3
-
 Der Regierungsrat legt die Ansätze fest.
-
 § 53
 Beiträge an überbetriebliche Kurse
 1
@@ -575,6 +573,10 @@ Der Regierungsrat legt die Entschädigung der Organe für die Qualifikationsverf
 5
 Der Kanton leistet Beiträge an ausserkantonale Qualifikationsverfahren,
 wenn im Kanton keine solchen durchgeführt werden.
+
+10
+
+416.111
 § 57
 Beiträge an höhere Berufsbildung und Weiterbildung
 1
@@ -588,15 +590,10 @@ die berufsorientierte und die allgemeine Weiterbildung;
 d)
 ausserkantonale Angebote, insbesondere wenn kein gleichwertiges
 Angebot im Kanton besteht.
-10
-
-416.111
 2
-3
-
 Der Regierungsrat legt die Ansätze fest.
+3
 Vorbehalten bleiben interkantonale Vereinbarungen.
-
 § 58
 Investitionsbeiträge
 1
@@ -629,6 +626,9 @@ Für Anerkennungsverfahren und andere Zusatzleistungen können Gebühren erhoben
 5
 Das Grundangebot der Berufs-, Studien- und Laufbahnberatung ist unentgeltlich.
 
+11
+
+416.111
 9. Rechtspflege
 § 62
 Grundsatz
@@ -637,22 +637,11 @@ Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz
 über den Rechtsschutz in Verwaltungssachen vom 15. November 1970 1) und
 dem Gesetz über die Gerichtsorganisation vom 13. März 19772), soweit das
 vorliegende Gesetz nichts anderes bestimmt.
-
-1)
-2)
-
-BGS 124.11.
-BGS 125.12.
-
-11
-
-416.111
-Der Rechtsschutz bei Anständen aus dem Anstellungsvertrag richtet sich
-nach § 53 des Gesetzes über das Staatspersonal vom 27. September 19921)
-beziehungsweise nach § 48 des Gesetzes über die Gerichtsorganisation
-vom 13. März 19772).
 2
-
+Der Rechtsschutz bei Anständen aus dem Anstellungsvertrag richtet sich
+nach § 53 des Gesetzes über das Staatspersonal vom 27. September 19923)
+beziehungsweise nach § 48 des Gesetzes über die Gerichtsorganisation
+vom 13. März 19774).
 § 63
 Rechtsmittelinstanzen
 1
@@ -682,13 +671,29 @@ Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 Aufhebung bisherigen Rechts
 1
 Das Gesetz über die Berufsbildung und die Erwachsenenbildung vom
-1. Dezember 19853) wird aufgehoben.
+1. Dezember 19855) wird aufgehoben.
 § 68
 Bestehende Rechtsverhältnisse
 1
 Bestehende Rechtsverhältnisse, welche mit diesem Gesetz oder seinen
 Vollzugsbestimmungen in Widerspruch stehen, sind innerhalb von drei
 Jahren nach Inkrafttreten anzupassen.
+
+1)
+2)
+3)
+4)
+5)
+
+12
+
+BGS 124.11.
+BGS 125.12.
+BGS 126.1.
+BGS 125.12.
+GS 90, 284 (BGS 416.111).
+
+416.111
 § 69
 Vollzug
 1
@@ -701,12 +706,43 @@ Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 19. Dezember 2008 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2009.
 Publiziert im Amtsblatt vom 9. Januar 2009.
-1)
-2)
-3)
 
-12
+13
 
-BGS 126.1.
-BGS 125.12.
-GS 90, 284 (BGS 416.111).
+416.111
+Änderungstabelle - Nach Beschluss
+Beschluss
+03.11.2010
+
+14
+
+Inkrafttreten
+01.01.2011
+
+Element
+§ 44 Abs. 1, e)
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 105
+
+416.111
+Änderungstabelle - Nach Artikel
+Element
+§ 44 Abs. 1, e)
+
+Beschluss
+03.11.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 105
+
+15
