@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.52"
 title: "Verordnung über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/28833/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6103"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ Bundesgesetzgebung über den Natur- und Heimatschutz;
 in Erwägung:
 Mit Beschluss vom 9. Juni 1975 wurde im Staatswald La Chanéaz auf dem
 Gebiet der Gemeinde Montagny-les-Monts das Pilzreservat La Chanéaz
-errichtet, mit dem Ziel, wissenschaftliche Studien der Pilzökologie in
-einem typischen Wald des Mittellandes durchführen zu können.
+errichtet, mit dem Ziel, wissenschaftliche Studien der Pilzökologie in einem
+typischen Wald des Mittellandes durchführen zu können.
 Während der letzten 34 Jahre lag die Zuständigkeit für die
 wissenschaftlichen Arbeiten, die der freiburgische Pilzverein lanciert hatte,
 bei der Eidgenössischen Forschungsanstalt für Wald, Schnee und
@@ -52,27 +52,29 @@ Pilzreservat La Chanéaz – V
 721.1.52
 
 Ein Pilzreservat, dessen Flächen seit bald 35 Jahren sich selbst überlassen
-sind, ist einmalig; aufgrund zahlreicher wissenschaftlicher Publikationen
-ist das Reservat europaweit bekannt und anerkannt. Damit die
-Langzeitstudien abgeschlossen werden können, ist eine Fläche der
-heutigen Ausdehnung nicht mehr vonnöten. Der Erhalt eines für die
-Diversität der verschiedenen Lebensräume repräsentativen Teils des
-gegenwärtigen Reservats dient als Kontrollfläche in der Zukunft. Diese
-Fläche wird es auch ermöglichen, die Reaktionen der Pilze auf
-Umwelteinflüsse ohne den Faktor des Pilzsammelns zu untersuchen.
-Auf dem Pilzlehrpfad, der 1992 in Zusammenarbeit mit der WSL
-gegründet wurde und dem Reservat angegliedert ist, wurden bisher 240
-Führungen für Organisationen, Vereine und insbesondere Schulklassen
-durchgeführt. Mit seinem Angebot an geführten und individuellen
-Besichtigungen sowie an Wechselausstellungen erfüllt der Pilzlehrpfad die
-wichtige Aufgabe, interessierten Personen Wissen über die Ökologie der
-Grosspilze zu vermitteln.
+sind, ist einmalig; aufgrund zahlreicher wissenschaftlicher Publikationen ist
+das Reservat europaweit bekannt und anerkannt. Damit die Langzeitstudien
+abgeschlossen werden können, ist eine Fläche der heutigen Ausdehnung
+nicht mehr vonnöten. Der Erhalt eines für die Diversität der verschiedenen
+Lebensräume repräsentativen Teils des gegenwärtigen Reservats dient als
+Kontrollfläche in der Zukunft. Diese Fläche wird es auch ermöglichen, die
+Reaktionen der Pilze auf Umwelteinflüsse ohne den Faktor des
+Pilzsammelns zu untersuchen.
+Auf dem Pilzlehrpfad, der 1992 in Zusammenarbeit mit der WSL gegründet
+wurde und dem Reservat angegliedert ist, wurden bisher 240 Führungen für
+Organisationen, Vereine und insbesondere Schulklassen durchgeführt. Mit
+seinem Angebot an geführten und individuellen Besichtigungen sowie an
+Wechselausstellungen erfüllt der Pilzlehrpfad die wichtige Aufgabe,
+interessierten Personen Wissen über die Ökologie der Grosspilze zu
+vermitteln.
 Auf Antrag der Direktion der Institutionen und der Land- und
 Forstwirtschaft,
 
 beschliesst:
 Art. 1
-1 Als «Pilzreservat La Chanéaz» wird das Gebiet von 3,6 ha Wald
+1
+
+Als «Pilzreservat La Chanéaz» wird das Gebiet von 3,6 ha Wald
 nordöstlich des Punktes 574 bezeichnet, dessen Aussengrenzen durch die
 Waldwege vorgegeben sind. Die Zentrumskoordinaten des Perimeters sind:
 566.690/183.510.
@@ -80,15 +82,16 @@ Waldwege vorgegeben sind. Die Zentrumskoordinaten des Perimeters sind:
 «Pilzreservat» und einem Plan versehen sind.
 3 Für die Dauer des Reservats wird ein Pilzlehrpfad zur Vermittlung von
 Wissen über die Lebensgemeinschaft zwischen dem Wald und den Pilzen
-errichtet. Es werden regelmässig Führungen durchgeführt, und während
-der Pilzsaison wird für einen Informationsbetrieb gesorgt.
+errichtet. Es werden regelmässig Führungen durchgeführt, und während der
+Pilzsaison wird für einen Informationsbetrieb gesorgt.
 Art. 2
+1
+
 Im Reservat ist das Sammeln, Ausreissen und Zerstören von Pilzen
 untersagt.
 2 Das gegenwärtige Reservat und die ehemaligen Versuchsflächen bleiben
 der Eidgenössischen Forschungsanstalt für Wald, Schnee und Landschaft
 (WSL) für Forschungsarbeiten jederzeit zugänglich.
-1
 
 2
 
@@ -113,10 +116,8 @@ für den Pilzlehrpfad tätig sind und durch das Amt für Wald, Wild und
 Fischerei gebührend ausgewiesen sind.
 Art. 4
 1 Wer gegen ein Verbot nach Artikel 2 verstösst, wird mit Busse bestraft.
-2
+2 Die Strafe wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 
-Die Strafe wird vom Oberamtmann nach der Strafprozessordnung
-ausgesprochen.
 Art. 5
 Der Beschluss vom 12. Oktober 1999 über das Pilzreservat Chanéaz,
 Gemeinde Montagny, Staatswald La Chanéaz (SGF 721.1.52) wird

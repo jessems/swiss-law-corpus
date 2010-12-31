@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.52"
 title: "Verordnung über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/28833/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/28835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6103"
 format: "pdf"
 ---
@@ -31,27 +31,26 @@ protection de la nature et du paysage ;
 Considérant :
 Par arrêté du 9 juin 1975 était créée, sur le territoire de la commune de
 Montagny-les-Monts, dans la forêt domaniale de la Chanéaz, la réserve
-mycologique La Chanéaz, afin que des études scientifiques approfondies
-de l'écologie des champignons dans une forêt type du Plateau puissent être
+mycologique La Chanéaz, afin que des études scientifiques approfondies de
+l'écologie des champignons dans une forêt type du Plateau puissent être
 menées.
 Durant les trente-quatre dernières années, les travaux scientifiques
 commencés par la Société fribourgeoise de mycologie ont été repris et
 menés par l'Institut fédéral de recherches sur la forêt, la neige et le paysage
 (ci-après : WSL). Ces recherches, effectuées sur les placettes réparties sur
 l'ensemble de la réserve mycologique de 75 hectares, sont quasiment
-achevées, mis à part sur une placette où la recherche porte sur l'influence
-de l'azote via le système racinaire (mycorhizes). Toutes les placettes où les
+achevées, mis à part sur une placette où la recherche porte sur l'influence de
+l'azote via le système racinaire (mycorhizes). Toutes les placettes où les
 études sont terminées ont été bornées, afin que ces zones très documentées
 soient conservées pour d'éventuelles recherches complémentaires se
-
+fondant sur les travaux aujourd'hui achevés. Beaucoup de données acquises
+doivent encore être publiées.
 1
 
 Réserve mycologique La Chanéaz – O
 
 721.1.52
 
-fondant sur les travaux aujourd'hui achevés. Beaucoup de données acquises
-doivent encore être publiées.
 Une réserve mycologique dont les surfaces n'ont pas été touchées durant
 près de trente-cinq ans est un fait unique qui, en raison des nombreuses
 publications scientifiques, est connu et reconnu en Europe. Cependant,
@@ -74,9 +73,10 @@ forêts,
 Arrête :
 Art. 1
 1 Est déclaré « réserve mycologique La Chanéaz » l'intérieur du périmètre
-de 3,6 ha de forêt sis au nord-est du point 574, dont le pourtour est
-délimité par les chemins forestiers. Les coordonnées centrales du périmètre
-sont : 566.690/183.510.
+
+de 3,6 ha de forêt sis au nord-est du point 574, dont le pourtour est délimité
+par les chemins forestiers. Les coordonnées centrales du périmètre sont :
+566.690/183.510.
 2 Ce périmètre est signalé par des écriteaux mentionnant « Réserve
 mycologique » et comprenant un plan.
 3 Un sentier mycologique didactique servant à la vulgarisation des
@@ -87,6 +87,11 @@ Art. 2
 1 A l'intérieur de la réserve, la cueillette, l'arrachage et la destruction des
 
 champignons sont interdits.
+La réserve actuelle et ses anciennes placettes restent en tout temps
+accessibles à l'Institut fédéral de recherches sur la forêt, la neige et le
+paysage (WSL) pour ses travaux.
+
+2
 
 2
 
@@ -94,27 +99,24 @@ Réserve mycologique La Chanéaz – O
 
 721.1.52
 
-2
+3 Les autres travaux d'organismes ou de personnes privées à l'intérieur de la
 
-La réserve actuelle et ses anciennes placettes restent en tout temps
-accessibles à l'Institut fédéral de recherches sur la forêt, la neige et le
-paysage (WSL) pour ses travaux.
-3 Les autres travaux d'organismes ou de personnes privées à l'intérieur de
-la réserve ou sur les anciennes placettes font l'objet d'une autorisation
+réserve ou sur les anciennes placettes font l'objet d'une autorisation
 particulière du Service des forêts et de la faune.
 Art. 3
 1 Le personnel forestier et les gardes-faune sont tenus, en vertu de leurs
 
 fonctions, de dénoncer les contrevenants aux dispositions de la présente
 ordonnance.
-2 Ce droit peut être conféré aux personnes actives dans la réserve ou pour
-le sentier didactique et dûment légitimées par le Service des forêts et de la
+2 Ce droit peut être conféré aux personnes actives dans la réserve ou pour le
+sentier didactique et dûment légitimées par le Service des forêts et de la
 faune.
 Art. 4
-1 La personne qui contrevient à l'une des interdictions énoncées dans
+1
+
+La personne qui contrevient à l'une des interdictions énoncées dans
 l'article 2 est passible d'une amende.
-2 La peine est prononcée par le préfet, conformément au code de procédure
-pénale.
+2 La peine est prononcée par le préfet, conformément à la loi sur la justice.
 Art. 5
 L'arrêté du 12 octobre 1999 concernant la réserve mycologique La
 Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de
