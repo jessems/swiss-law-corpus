@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/173387/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/173388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -340,7 +340,8 @@ Art. 45 Décision d'adjudication
 L'autorité adjudicatrice rend une décision d'adjudication sommairement motivée, notifiée soit par publication, soit par courrier aux soumissionnaires, avec mention des voies de recours.
 L'article 52 s'applique au surplus pour la publication de la décision d'adjudication des marchés soumis aux traités internationaux.
 Art. 46 Conclusion du contrat
-Le contrat ne peut être conclu avec l'adjudicataire qu'au terme du délai de recours et, en cas de recours, que si le Tribunal administratif n'a pas accordé au recours l'effet suspensif.
+Le contrat ne peut être conclu avec l'adjudicataire qu'au terme du délai de recours et, en cas de recours, que si la chambre administrative de la Cour de justice (4) n'a pas accordé au
+recours l'effet suspensif.
 
 Chapitre VI Interruption de la procédure et révocation de l'adjudication
 Art. 47 Interruption de la procédure
@@ -358,8 +359,8 @@ l'intéressé, avec mention des voies de recours.
 Titre IV Dispositions spécifiques aux marchés soumis aux traités internationaux
 Art. 49 Délais
 1 Dans le cadre d'une procédure sélective, le délai de remise des dossiers de candidature est fixé au minimum à 25 jours.
-2 Dans le cadre d'une procédure sélective ou ouverte, le délai de remise des offres est fixé au minimum à 40 jours.
 
+2 Dans le cadre d'une procédure sélective ou ouverte, le délai de remise des offres est fixé au minimum à 40 jours.
 3 Les délais des alinéas 1 et 2 peuvent être réduits pour de justes motifs, mais en aucun cas être inférieurs à 10 jours.
 Art. 50 Prestataires admis à soumissionner
 Sont admis à soumissionner les prestataires qui remplissent les conditions des articles 31 à 33 et qui ont leur domicile ou leur siège :
@@ -409,9 +410,9 @@ e) l'adjudication;
 f) la révocation de l'adjudication;
 g) la sanction.
 Art. 56 Délais de recours
-1 Le recours est adressé au Tribunal administratif dans les 10 jours dès la notification de la décision.
+1 Le recours est adressé à la chambre administrative de la Cour de justice (4) dans les 10 jours dès la notification de la décision.
 2 Pour les décisions prononçant une sanction prévue à l'article 2, alinéa 1, lettres c et d, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics,
-du 12 juin 1997, le délai de recours au Tribunal administratif est de 30 jours.
+du 12 juin 1997, le délai de recours à la chambre administrative de la Cour de justice(4) est de 30 jours.
 Art. 57 Motifs de recours
 1 Le recours peut être formé :
 a) pour violation du droit, y compris l'excès ou l'abus de pouvoir d'appréciation;
@@ -420,7 +421,8 @@ b) pour constatation inexacte ou incomplète de faits pertinents.
 Art. 58 Effet suspensif
 1 Le recours n'a pas d'effet suspensif, sauf le recours contre une sanction prévue à l'article 2, alinéa 1, lettres c et d, de la loi autorisant le Conseil d'Etat à adhérer à l'accord
 intercantonal sur les marchés publics, du 12 juin 1997.
-2 L'effet suspensif peut être accordé par le Tribunal administratif pour autant que le recours paraisse suffisamment fondé et qu'aucun intérêt public ou privé prépondérant ne s'y oppose.
+2 L'effet suspensif peut être accordé par la chambre administrative de la Cour de justice (4) pour autant que le recours paraisse suffisamment fondé et qu'aucun intérêt public ou privé
+prépondérant ne s'y oppose.
 
 Titre VI Dispositions finales et transitoires
 Art. 59 Commissions consultatives
@@ -445,168 +447,149 @@ ANNEXE 1a(3)
 Seuils en F (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
 
 Marchés de
+Autorités adjudicatrices
+
 construction
 (valeur totale de l'ouvrage)
-
-Marchés de
-fournitures
-
-Marchés de
-services
+8 700 000 F
 
 Cantons
 
-8 700 000 F
 (5 000 000 DTS)
-
-350 000 F
-(200 000 DTS)
-
-350 000 F
-(200 000 DTS)
-
-Autorités et entreprises publiques dans les secteurs de l’eau, de
-l’énergie, des transports et des télécommunications
-
 8 700 000 F
-(5 000 000 DTS)
 
-700 000 F
-(400 000 DTS)
-
-700 000 F
-(400 000 DTS)
-
-Autorités adjudicatrices
-
-ANNEXE 1b(3)
-Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération
-sur certains aspects relatifs aux marchés publics
-Marchés de
-construction
-(valeur totale de l'ouvrage)
+Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
 
 Marchés de
+
+Marchés de
+
 fournitures
 
-Marchés de
 services
+
+350 000 F
+
+350 000 F
+
+(200 000 DTS) (200 000 DTS)
+700 000 F
+
+(5 000 000 DTS)
+
+700 000 F
+
+(400 000 DTS) (400 000 DTS)
+
+ANNEXE 1b(3)
+Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la Confédération sur certains aspects relatifs aux marchés publics
+Marchés de
+Marchés
+de
+
+Marchés
+de
+
+(valeur totale
+de l'ouvrage)
+
+fournitures
+
+services
+
+8 700 000 F
+
+350 000 F
+
+350 000 F
+
+construction
+
+Autorités adjudicatrices
 
 Communes
 
+(6 000 000 €) (240 000 €) (240 000 €)
 8 700 000 F
-(6 000 000 €)
 
-350 000 F
-(240 000 €)
-
-350 000 F
-(240 000 €)
-
-Entreprises privées ayant des droits spéciaux ou exclusifs dans les
-secteurs de l’eau, de l’énergie et du transport
-
-8 700 000 F
-(6 000 000 €)
+Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
 
 700 000 F
-(480 000 €)
 
-700 000 F
-(480 000 €)
-
-Entreprises publiques ou privées ayant des droits spéciaux ou
-exclusifs dans le secteur du transport ferroviaire et dans le secteur
+8 000 000 F
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
 énergétique (approvisionnement en gaz et en chaleur)
 
-8 000 000 F
-(5 000 000 €)
-
 640 000 F
-(400 000 €)
-
-640 000 F
-(400 000 €)
-
-Entreprises publiques ou privées ayant des droits spéciaux ou
-exclusifs dans le secteur des télécommunications*
 
 8 000 000 F
-(5 000 000 €)
 
 960 000 F
-(600 000 €)
 
-960 000 F
-(600 000 €)
-
-Autorités adjudicatrices
-
-*Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
-
-ANNEXE 2
 Seuils en F pour des procédures applicables aux marchés non soumis aux traités internationaux
 Marchés de construction
-Types de
-procédure
-
-Marchés de
-fournitures
-
-Marchés de
-services
+Marchés de Marchés de
 
 Second
-œuvre
 
 Gros œuvre
+
+fournitures
+
+services
+
+œuvre
+
 et génie civil
 
 Procédure de gré à gré
 
-jusqu’à
-100 000 F
-
-jusqu’à
-150 000 F
-
-jusqu’à
-150 000 F
-
-jusqu’à
-300 000 F
-
 Procédure sur invitation
 
 jusqu’à
-250 000 F
 
 jusqu’à
-250 000 F
 
 jusqu’à
-250 000 F
 
 jusqu’à
+
+100 000 F
+
+150 000 F 150 000 F
+
+300 000 F
+
+jusqu’à
+
+jusqu’à
+
+jusqu’à
+
+jusqu’à
+
+250 000 F
+
+250 000 F 250 000 F
+
 500 000 F
 
-Procédure ouverte
+dès
+Procédure ouverte /
 Procédure sélective
 
-dès
 250 000 F
 
 dès
-250 000 F
 
 dès
-250 000 F
+
+250 000 F 250 000 F
 
 dès
 500 000 F
 
 ANNEXE 3
-
 Liste des marchés de construction soumis aux traités internationaux
 Classification centrale des produits (CPC)
 n° de référence
@@ -638,118 +621,110 @@ n° de référence
 
 517
 
-8. Location et crédit-bail portant sur des équipements de construction ou de démolition, travaux du
-personnel compris
+8. Location et crédit-bail portant sur des équipements de construction ou de démolition, travaux du personnel compris
 
 518
 
 ANNEXE 4
 
+960 000 F
+
+(5 000 000 €) (600 000 €) (600 000 €)
+
+ANNEXE 2
+
+Types de
+
+640 000 F
+
+(5 000 000 €) (400 000 €) (400 000 €)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications Ce secteur est exempté
+(ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
+
+procédure
+
+700 000 F
+
+(6 000 000 €) (480 000 €) (480 000 €)
+
 Liste des marchés de services soumis aux traités internationaux
-Classification centrale des produits (CPC)
+Classification centrale
+des produits (CPC)
 n° de référence
 1.
-
-Entretien au sens large (entretien, inspection, réparations)
-
-6112, 6122, 633, 886
-
 2.
-
-Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du
-trafic postal et du transport ferroviaire
-
-712 (sauf 71235), 7512, 87304
-
 3.
-
-Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de
-courrier
-
-73 (sauf 7321)
-
 4.
 
+Entretien au sens large (entretien, inspection, réparations)
+Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
+Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
 Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
 
+6112, 6122, 633, 886
+712 (sauf 71235), 7512,
+87304
+73 (sauf 7321)
 71235, 7321
 
-5.
+5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
+satellite)
 
-Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie,
-de radiomessagerie et de télécommunication par satellite)
+752 (sauf 7524, 7525,
+7526)
 
-752 (sauf 7524, 7525, 7526)
-
-6.
-
-Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à
-l'émission, à la vente, à l'achat ou au transfert de titres ou d'autres instruments financiers, ainsi que
-des services fournis par des banques centrales
+6. Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à l'émission, à la vente, à l'achat ou au transfert de
+titres ou d'autres instruments financiers, ainsi que des services fournis par des banques centrales
 
 811, 812, 814
 
 7.
+8.
+9.
+10.
+11.
 
 Services informatiques et services connexes
+Services comptables, d'audit et de tenue de livres
+Etudes de marché et sondages
+Conseil en gestion et services connexes
+Architecture, aménagement urbain et architecture paysagère
+
+12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
+concernant des projets de construction
+13.
+
+Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
 
 84
-
-8.
-
-Services comptables, d'audit et de tenue de livres
-
 862
-
-9.
-
-Etudes de marché et sondages
-
 864
-
-10. Conseil en gestion et services connexes
-
 865, 866*
-
-11. Architecture, aménagement urbain et architecture paysagère
-
+867
+867
 867
 
-12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère
-scientifique et technique, essais techniques et analyses concernant des projets de construction
-
+14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques pour
+autant qu'ils ne concernent pas des projets de construction
 867
+15.
 
-13. Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir
-différentes propositions de solutions)
-
-867
-
-14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère
-scientifique et technique, essais et analyses techniques pour autant qu'ils ne concernent pas des
-projets de construction
-
-867
-
-15. Publicité, information et relations publiques
-
-871
+Publicité, information et relations publiques
 
 16. Nettoyage de bâtiments et gestion de propriétés
+17.
+18.
 
+Edition et impression
+Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
+*à l'exclusion des services d'arbitrage et de conciliation
+
+871
 874, 82201
 à 82206
-
-17. Edition et impression
-
 88442
-
-18. Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et
-services analogues
-
 94
-
-*à l'exclusion des services d'arbitrage et de conciliation
 
 RSG
 
@@ -770,12 +745,15 @@ Entrée en vigueur
 02.04.2008
 03.03.2010
 11.06.2010
+01.01.2011
 
 10.04.2008
 11.03.2010
 01.07.2010
+01.01.2011
 
 Modifications :
 1. n. : 42/1f
 2. n.t. : 42/1f
 3. n.t. : annexe 1a, annexe 1b
+4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
