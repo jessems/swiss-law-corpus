@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/102747/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/102764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -106,10 +106,12 @@ halten sind, zu schweigen.
 hierzu ihre ausdrückliche Zustimmung erteilen oder wenn das Erfüllen der Sozialhilfeaufgaben es
 zwingend erfordert.
 3 Vorbehalten bleiben Mitteilungspflichten und Mitteilungsrechte gemäss besonderer Gesetzgebung.
-4 Von der Mitteilungspflicht an die Untersuchungsbehörde gemäss Artikel 201 des Gesetzes vom 15.
+4 Die mit dem Vollzug dieses Gesetzes befassten Personen sind von der Anzeigepflicht an die
 
-März 1995 über das Strafverfahren (StrV) [BSG 321.1] sind die mit dem Vollzug dieses Gesetzes
-befassten Personen befreit.
+Staatsanwaltschaft nach Artikel 48 Absatz 1 des Einführungsgesetzes vom 11. Juni 2009 zur
+Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1]
+befreit, soweit es sich nicht um Verbrechen im Zusammenhang mit dem Bezug von Sozialhilfeleistungen
+handelt. [Fassung vom 11. 6. 2009]
 Art. 9
 Subsidiarität
 1 Die Sozialhilfe beachtet den Grundsatz der Subsidiarität.
@@ -137,8 +139,8 @@ Kanton
 2 Er sorgt für die Bereitstellung, Finanzierung, Koordination und Überprüfung der erforderlichen
 
 Leistungsangebote.
-Art. 13
 
+Art. 13
 Regierungsrat
 Der Regierungsrat
 a
@@ -314,8 +316,8 @@ Art. 22
 Individuelle Leistungsangebote
 Die individuellen Leistungsangebote umfassen Leistungen der persönlichen und der wirtschaftlichen Hilfe.
 Art. 23
-Anspruch
 
+Anspruch
 1 Jede bedürftige Person hat Anspruch auf persönliche und wirtschaftliche Hilfe.
 2 Als bedürftig gilt, wer für seinen Lebensunterhalt nicht hinreichend oder nicht rechtzeitig aus eigenen
 
@@ -378,8 +380,8 @@ Art. 29
 Die persönliche Hilfe wird in Form von Beratung, Betreuung, Vermittlung und Information gewährt.
 3. Wirtschaftliche Hilfe
 Art. 30
-Grundsatz
 
+Grundsatz
 1 Die wirtschaftliche Hilfe deckt der bedürftigen Person den Grundbedarf für den Lebensunterhalt und
 
 ermöglicht ihr die angemessene Teilnahme am sozialen Leben.
@@ -464,8 +466,8 @@ sind, deren Realisierung im Zeitpunkt des Gesuchs nicht möglich oder nicht zumu
 2 Die Hilfe kann von der Abtretung von Forderungen an die Gemeinde abhängig gemacht werden.
 
 Art. 35
-Hilfe bei Integrationsmassnahmen
 
+Hilfe bei Integrationsmassnahmen
 1 Der Sozialdienst prüft mit der bedürftigen Person Massnahmen, die zur beruflichen oder sozialen
 
 Integration beitragen können.
@@ -530,7 +532,6 @@ Sozialdienst kann in diesem Fall beim Versicherer die Auszahlung an ihn verlange
 4 Personen, die ihre Bedürftigkeit in grober Weise selbst verschuldet haben, müssen die bezogene
 
 wirtschaftliche Hilfe zurückerstatten, sobald sie dazu in der Lage sind.
-
 5 Personen, die unrechtmässig wirtschaftliche Hilfe bezogen haben, sind zu deren Rückerstattung samt
 
 Zins verpflichtet.
@@ -598,7 +599,6 @@ Rückerstattungsanspruch mehr.
 5 Der Rückerstattungsanspruch, der durch ein Grundpfand sichergestellt ist, unterliegt keiner Verjährung.
 
 5. Zuständigkeit
-
 Art. 46
 Wohnsitz- und Aufenthaltsgemeinde
 1. Allgemeines [Fassung vom 20. 1.2009]
@@ -669,8 +669,8 @@ Leistungskraft zu bemessen. Sie werden dem Lastenausgleich als Einnahme gutgesch
 Festsetzungsverfahren und die Befreiung von der Beitragspflicht.
 6. Verfahren
 Art. 49
-Gesuch
 
+Gesuch
 1 Das Verfahren zur Gewährung der Sozialhilfe wird in der Regel auf Gesuch hin und in Ausnahmefällen
 
 von Amtes wegen eröffnet.
@@ -728,7 +728,6 @@ Institutionelle Leistungsangebote
 1 Die institutionellen Leistungsangebote umfassen stationäre und nichtstationäre Leistungen,
 
 insbesondere der Vorsorge, Beratung und Betreuung, Pflege und Therapie, Unterbringung, Erziehung und
-
 Bildung, Beschäftigung und Integration.
 2 Die Leistungen werden von öffentlichen oder privaten Trägerschaften erbracht (Leistungserbringer).
 3 Die institutionellen Leistungsangebote sind bei ausgewiesenem Bedarf grundsätzlich allen Personen mit
@@ -1116,15 +1115,17 @@ ZGB) [BSG 211.1]
 Kinder [BSG 213.22]
 3. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
 Massnahmen der persönlichen Fürsorge (FFEG) [BSG 213.316]
-4. Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG) [BSG 322.1]
+4. Jugendrechtspflegegesetz vom 21. Januar 1993 (JRPG) [Aufgehoben durch EG vom 11. 6. 2009
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG 271.1]
+
 5. Polizeigesetz vom 8. Juni 1997 (PolG) [BSG 551.1]
 Art. 89
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Gesetz vom 3. Dezember 1961 über das Fürsorgewesen,
+
 2. Dekret vom 17. September 1968 über die Aufwendungen des Staates und der Gemeinden für
 Fürsorgeheime,
-
 3. Verordnung vom 29. Juni 1962 über die Aufwendungen des Staates und der Gemeinden für
 besondere Wohlfahrts- und Fürsorgeeinrichtungen,
 4. Verordnung vom 13. März 1974 über die Bekämpfung des Alkoholismus,
@@ -1155,3 +1156,6 @@ BAG 06–39, in Kraft am 1. 1. 2007
 2010
 20.1.2009 EG
 zum Ausländer- und zum Asylgesetz, BAG 09–78 (Art. 15), in Kraft am 1. 1. 2010
+11.6.2009 EG
+zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
+97),[BAG 10–5], in Kraft am 1. 1. 2011
