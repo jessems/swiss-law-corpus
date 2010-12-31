@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.06"
 title: "Règlement fixant le tarif des émoluments du service de la mensuration officielle"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/177129/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31573"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 13 décembre 2006
 (Entrée en vigueur : 21 décembre 2006)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
-vu les articles 94, alinéa 2 et 154 de la loi d’application du code civil et du code des obligations, du 7 mai 1981,
+vu les articles 179, alinéa 2, et 235 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (4),
 arrête :
 
 Chapitre I Dispositions générales
@@ -93,6 +93,7 @@ b) par adresse supplémentaire, plaque comprise
 50 F
 
 Art. 6 Extrait officiel : plans du registre foncier et plans d’ensemble
+Il est perçu pour les extraits de plans sur papier ou supports transparents, avec titre et mention « reproduction réservée » :
 1 re copie copie suppl.
 a) format A4/A3
 
@@ -112,7 +113,6 @@ c) format B1
 
 15 F
 
-Il est perçu pour les extraits de plans sur papier ou supports transparents, avec titre et mention « reproduction réservée » :
 Art. 7 Autres extraits
 Il est perçu pour les documents ci-dessous :
 a) état descriptif certifié conforme d’un immeuble du domaine public
@@ -178,12 +178,15 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 03.11.2010
+01.01.2011
 
 11.11.2008
 18.05.2010
 11.11.2010
+01.01.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1/1, 1/3, 9, 12)
 2. n.t. : rectification selon 7C/1, B 2 05 (12)
 3. n.t. : 10/1b
+4. n.t. : rectification selon 7C/1, B 2 05 (cons.)
