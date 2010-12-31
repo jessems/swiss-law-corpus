@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "312.611"
 title: "Vollziehungsverordnung zum Konkordat über die Ausübung des Viehhandels"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83173/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/83174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16839"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ im Viehhandel und Art. 5, 6 der Verfügung des Eidgenössischen Volkswirtschafts
 3
 Die Kurskosten gehen zulasten der Kursteilnehmer.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 1
 
@@ -76,24 +76,24 @@ Die Viehinspektoren haben bis Mitte Januar des folgenden Jahres dem Sekretariat 
 der gleichen Frist haben die Fleischschauer die Gesundheitsscheine der an die
 Schlachtbank gelieferten Tiere dem Sekretariat des Departements des Innern
 einzusenden.
-§8
-1
-Die Organe der Seuchenpolizei (§ 3 Abs. 3) haben dem zuständigen Bezirksamte von allen Widerhandlungen gegen die Vorschriften über den Viehhandel Anzeige zu erstatten.
+§88
+Die Organe der Seuchenpolizei (§ 3 Abs. 3) zeigen der zuständigen Staatsanwaltschaft der Bezirke Widerhandlungen gegen die Vorschriften über den Viehhandel an.
 2
 Zuständig zur Ahndung von Übertretungen des Viehhandelskonkordates (§ 26
-Abs. 2) sind die Bezirksämter.
+Abs. 2) sind die Staatsanwaltschaften der Bezirke.
+1
 
-§9
-Ausfällung und der Einzug der Strafen erfolgen durch die Bezirksämter gemäss
-den Vorschriften über die Verhängung von Geldbussen.
+§99
+Das Übertretungsstrafverfahren und der Bezug der Bussen richten sich nach
+den Vorschriften der Schweizerischen Strafprozessordnung10 und der Justizverordnung.11
 2
 Die Geldbussen fallen je zur Hälfte in die Bezirkskasse und in den Viehkassafonds.
 1
 
-§ 10 8
+§ 10 12
 1
-Die Bezirksämter haben jeden Monat die ausgefällten Bussen dem kantonalen
-Departement des Innern anzuzeigen.
+Die Staatsanwaltschaften der Bezirke haben ihre Entscheide dem Departement
+des Innern zu eröffnen.
 2
 Wird eine Busse von Betroffenen bestritten, so ist das Departement des Innern
 befugt, Einsicht in den Strafuntersuch zu nehmen, Aktenergänzungen zu verlangen und sich bei den Gerichtsverhandlungen vertreten zu lassen.
@@ -104,10 +104,11 @@ befugt, Einsicht in den Strafuntersuch zu nehmen, Aktenergänzungen zu verlangen
 § 11
 Das Verzeichnis der ausgestellten Viehhandelspatente ist im Amtsblatt zu veröffentlichen.
 § 12
-Diese Verordnung tritt, nach Genehmigung durch das Eidgenössische Volkswirtschaftsdepartement,9 rückwirkend auf den 1. Januar 1944 in Kraft.10
+Diese Verordnung tritt, nach Genehmigung durch das Eidgenössische Volkswirtschaftsdepartement,13 rückwirkend auf den 1. Januar 1944 in Kraft.14
 
 1
-GS 12-358 mit Änderungen vom 17. März 1988 (GS 17-776) und vom 17. Juni 2008 (GS 2222l).
+GS 12-358 mit Änderungen vom 17. März 1988 (GS 17-776), vom 17. Juni 2008 (GS 22-22l)
+und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131o)..
 2
 SRSZ 312.610.
 3
@@ -121,14 +122,23 @@ Abs. 1 in der Fassung vom 17. Juni 2008.
 7
 Fassung vom 17. Juni 2008.
 8
-Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
+Fassung vom 7. Dezember 2010.
 9
+Abs. 1 in der Fassung vom 7. Dezember 2010.
+10
+SR 312.
+11
+SRSZ 231.110.
+12
+Abs. 1 in der Fassung vom 7. Dezember 2010 und Abs. 2 in der Fassung vom 17. Juni 2008.
+13
 Das Eidgenössische Volkswirtschaftsdepartement erklärte nachträglich, dass diese Verordnung
 ohne seine Genehmigung in Kraft treten könne.
-10
-Änderungen vom 17. März 1988 sind am 1. Februar 1989 und vom 17. Juni 2008 am 1. Juli
-2008 (Abl 2008 1339) in Kraft getreten
+14
+Änderungen vom 17. März 1988 sind am 1. Februar 1989, vom 17. Juni 2008 am 1. Juli
+2008 (Abl 2008 1339) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in
+Kraft getreten.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2011
 
 3
