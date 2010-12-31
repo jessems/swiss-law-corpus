@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.751"
 title: "Verordnung über die Abschlussprüfung an den Bezirksschulen und den ordentlichen Übertritt an die Mittelschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.751/versions/395/show_as_json"
+version: "2011-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.751/versions/926/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/138"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Abschlussprüfung an den Bezirksschulen und den ordentli
 
 (Verordnung Bezirksschulabschlussprüfung, V BAP)
 
-Vom 13.11.1972 (Stand 01.08.2010)
+Vom 13.11.1972 (Stand 01.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Die Abschlussprüfung ist bestanden, wenn der arithmetisch auf eine Dezimalstelle gerundete Mittelwert aller Erfahrungs- und Prüfungsnoten (Abschlussnote) wenigstens 4 beträgt. \*
 
-<sup>2</sup> Die Erfahrungsnote bestimmt sich aus dem auf eine Viertelsnote gerundeten Mittelwert der entsprechenden Fachnoten im Zwischenbericht und im Zeugnis der 4. Klasse. Die Fachnoten in den Fächern Musik und Bildnerisches Gestalten werden dabei zu einer Erfahrungsnote zusammengefasst. \*
+<sup>2</sup> Die Erfahrungsnote ist die entsprechende Zeugnisnote der 4. Klasse. Die Zeugnisnoten in den Fächern Musik und Bildnerisches Gestalten werden dabei zu einer Erfahrungsnote zusammengefasst. \*
 
 <sup>3</sup> Die Leistungen an den einzelnen Prüfungen werden in Viertelsnoten bewertet. Die Prüfungsnote im Fach Französisch ist der auf eine Viertelsnote gerundete Mittelwert der Noten der beiden Teilprüfungen.
 
@@ -121,7 +121,7 @@ beschliesst:
 
 <sup>4</sup> Die Inspektoren folgen den mündlichen Prüfungen und teilen ihre Wahrnehmungen, Anregungen und Anträge der kantonalen Prüfungskommission in einem schriftlichen Bericht mit. \*
 
-<sup>5</sup> Die Resultate der Abschlussprüfung sind regelmässig vom Statistischen Amt in Zusammenarbeit mit dem Departement Bildung, Kultur und Sport fachweise auszuwerten. \*
+<sup>5</sup> Die Resultate der Abschlussprüfung sind regelmässig von Statistik Aargau in Zusammenarbeit mit dem Departement Bildung, Kultur und Sport fachweise auszuwerten. \*
 
 ###### § 10 \* Schriftliche Prüfungen
 
@@ -225,6 +225,8 @@ Bd. 8 S. 341
 | 19.05.2010 | 01.08.2010 | § 4a Abs. 2 | geändert | 2010 S. 111 |
 | 19.05.2010 | 01.08.2010 | § 4b Abs. 1 | geändert | 2010 S. 111 |
 | 19.05.2010 | 01.08.2010 | § 5 | totalrevidiert | 2010 S. 111 |
+| 08.09.2010 | 01.01.2011 | § 9 Abs. 5 | geändert | 2010/5-22 |
+| 20.10.2010 | 01.01.2011 | § 4a Abs. 2 | geändert | 2010/5-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -244,6 +246,7 @@ Bd. 8 S. 341
 | § 4a | 10.06.1998 | 01.08.1998 | eingefügt | 1998 S. 185 |
 | § 4a Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 111 |
 | § 4a Abs. 2 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 111 |
+| § 4a Abs. 2 | 20.10.2010 | 01.01.2011 | geändert | 2010/5-22 |
 | § 4b | 10.06.1998 | 01.08.1998 | eingefügt | 1998 S. 185 |
 | § 4b Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 111 |
 | § 4b Abs. 3 | 13.02.2008 | 01.08.2008 | geändert | 2008 S. 100 |
@@ -260,6 +263,7 @@ Bd. 8 S. 341
 | § 9 Abs. 3 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 737 |
 | § 9 Abs. 4 | 16.06.1980 | 01.01.1981 | geändert | Bd. 10 S. 153 |
 | § 9 Abs. 5 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 758 |
+| § 9 Abs. 5 | 08.09.2010 | 01.01.2011 | geändert | 2010/5-22 |
 | § 10 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 737 |
 | § 11 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 737 |
 | § 11 Abs. 3 | 16.06.1980 | 01.01.1981 | geändert | Bd. 10 S. 153 |
