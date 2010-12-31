@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "rm"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/47775/rm"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/47777/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart las scolas popularas dal chantun
 Grischun (lescha da scola)
-acceptada dal pievel ils 29 da november 2000 1)
+acceptada dal pievel ils 26 da november 2000 1)
 
 I.
 
@@ -410,6 +410,15 @@ recurs tar il departament entaifer 10 dis.
 La regenza relascha in'ordinaziun da promoziun 3).
 1
 
+Art. 24
+Durant l'onn da scola ha lieu in di da visita public che duai surtut dar als Di da visita
+geniturs invista a la lavur en scola. Il cussegl da scola po ordinar ultra da
+quai autras occurrenzas che promovan il contact tranter geniturs e scola.
+Art. 25
+Las instituziuns responsablas fundeschan atgnas bibliotecas per scolaras e Biblioteca
+per scolars u guardan che quellas e che quels possian retrair cudeschs
+adattads da bibliotecas.
+
 1) tras l'art. 7 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
 
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
@@ -426,24 +435,15 @@ schaner 2009
 
 Lescha da scola
 
-Di da visita
-
-Art. 24
-Durant l'onn da scola ha lieu in di da visita public che duai surtut dar als
-geniturs invista a la lavur en scola. Il cussegl da scola po ordinar ultra da
-quai autras occurrenzas che promovan il contact tranter geniturs e scola.
-
-Biblioteca
-
-Art. 25
-Las instituziuns responsablas fundeschan atgnas bibliotecas per scolaras e
-per scolars u guardan che quellas e che quels possian retrair cudeschs
-adattads da bibliotecas.
-
 IV.
 Finamiras
 
 Organisaziun
+
+Dumbers
+maximals e
+minimals
+1. princip
 
 8
 
@@ -485,29 +485,24 @@ classas sco er en furma integrativa.
 L'organisaziun da las classas pitschnas sco er l'assegnaziun, la midada u
 la reintegraziun da las scolaras e dals scolars vegnan regladas da la
 regenza en in'ordinaziun speziala.
-
-1-1-2011
-
-Lescha da scola
-
 4
-
-421.000
-
 La scola reala e la scola secundara cumpiglian mintgamai trais classas.
-
 Art. 28
-1
-Ina partiziun da scola primara na dastga per regla betg dumbrar dapli Dumbers
-maximals e
+Ina partiziun da scola primara na dastga per regla betg dumbrar dapli
 che:
-minimals
-1. princip
 28 scolaras e scolars tar ina partiziun d'ina classa;
 24 scolaras e scolars tar ina partiziun da duas u da trais classas;
 20 scolaras e scolars tar ina partiziun da quatter u da tschintg
 classas;
 16 scolaras e scolars tar ina scola cumplessiva.
+1
+
+1-1-2011
+
+Lescha da scola
+
+421.000
+
 2
 Ina partiziun da la classa pitschna na dastga per regla betg dumbrar dapli
 che:
@@ -533,45 +528,47 @@ Scolas primaras e classas pitschnas na dastgan per regla betg dumbrar
 main che 5, scolas realas betg main che 7, scolas secundaras betg main
 che 10 e partiziuns da lavurs a maun e d'economia da chasa betg main che
 5 scolaras e scolars.
+
 Art. 29
 La regenza po conceder ina permissiun excepziunala limitada, premess 2. excepziuns
 ch'il dumber minimal na vegn betg cuntanschì temporarmain e premess
 ch'i na sa betg vegnir pretendì da las scolaras e dals scolars da frequentar
 in'autra scola. La permissiun per surpassar temporarmain il dumber
 maximal vegn concedida dal departament 1).
+Art. 30
+Admissiun e midada en la scola secundara u en la scola reala (stgalim Admissiun en la
+secundara e
+superiur da la scola populara) vegnan fatgas resguardond l'adattaziun da scola
+reala
+las scolaras e dals scolars. La regenza regla en in'ordinaziun la procedura
+d'admissiun 2).
+2 3)
+Giudicaments negativs d'admissiun sin basa d'ina protesta da la
+cumissiun d'assegnaziun sco er decisiuns d'assegnaziun da las persunas
 1) tras l'art. 8 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
 
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 conceder ina permissiun excepziunala limitada delegada a l'uffizi; entrà en vigur
 il 1. da schaner 2009
+2) DG 421.200
+3) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+(LGA); CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
 1-1-2011
 
 9
 
 421.000
 
-Admissiun en la
-scola secundara e
-reala
+Lescha da scola
+d'instrucziun da la scola secundara pon vegnir contestads entaifer 10 dis
+tar l'inspecturat da scola cumpetent.
+3 1)
+Cunter decisiuns da l'inspecturat da scola che concernan la procedura
+d'admissiun poi vegnir fatg recurs entaifer 10 dis tar il departament.
 
 Scolas secundaras
 da vallada
 
-Lescha da scola
-
-Art. 30
-Admissiun e midada en la scola secundara u en la scola reala (stgalim
-superiur da la scola populara) vegnan fatgas resguardond l'adattaziun da
-las scolaras e dals scolars. La regenza regla en in'ordinaziun la procedura
-d'admissiun 1).
-2 2)
-Giudicaments negativs d'admissiun sin basa d'ina protesta da la
-cumissiun d'assegnaziun sco er decisiuns d'assegnaziun da las persunas
-d'instrucziun da la scola secundara pon vegnir contestads entaifer 10 dis
-tar l'inspecturat da scola cumpetent.
-3 3)
-Cunter decisiuns da l'inspecturat da scola che concernan la procedura
-d'admissiun poi vegnir fatg recurs entaifer 10 dis tar il departament.
 Art. 31
 Per mantegnair la cultura dal Grischun talian e sco preparaziun per la
 scola media po la regenza renconuscher mintgamai ina scola secundara en
@@ -597,7 +594,7 @@ d'engaschament
 
 Las persunas d'instrucziun da las scolas publicas
 
-Art. 32 4)
+Art. 32 2)
 1
 Sco persuna d'instrucziun da la scola primara po vegnir engaschà tgi che
 posseda la patenta grischuna da magistra u da magister, in diplom
@@ -605,16 +602,21 @@ renconuschì en Svizra u ina permissiun da dar scola concedida da l'uffizi.
 2
 Sco persuna d'instrucziun da classas pitschnas, da la scola reala, da la
 scola secundara e sco persuna d'instrucziun spezialisada po vegnir
-1) DG 421.200
-2) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+engaschà tgi che posseda in diplom renconuschì en Svizra u da la regenza
+ubain ina permissiun da dar scola concedida da l'uffizi.
+3
+... 3)
 
-(LGA); CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
-3) versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG
+1) versiun tenor l'art. 19bis cifra 1 da la lescha davart las scolas medias, DG
 
 425.000; entrà en vigur il 1. da settember 2008
-4) versiun tenor l'art. 26 da la lescha davart la scola auta da pedagogia; DG
+2) versiun tenor l'art. 26 da la lescha davart la scola auta da pedagogia; DG
 
 427.200; entrà en vigur il 1. da schaner 2006
+3) abolì tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935;
+
+PCG 2004/2005, 643; mess en vigur cun CR dal 1. da mars 2005 per il
+cumenzament da l'onn da scola 2005/2006
 
 10
 
@@ -624,26 +626,21 @@ Lescha da scola
 
 421.000
 
-engaschà tgi che posseda in diplom renconuschì en Svizra u da la regenza
-ubain ina permissiun da dar scola concedida da l'uffizi.
-3
-... 1)
 Art. 33
-2)Il departament po retrair la permissiun d'instruir e remartgar la retratga Retratga da la
+1 1)
+Il departament po retrair la permissiun d'instruir e remartgar la retratga Retratga da la
 en il diplom d'instrucziun, sche la qualificaziun per instruir manca. Sche permissiun
 d'instruir
 las relaziuns sa midan essenzialmain, po il departament revocar la retratga
 ed emetter per la persuna pertutgada in diplom d'instrucziun senza
 remartga.
-2 3)
+2 2)
 Il departament po communitgar la retratga e la reconcessiun da la
 permissiun d'instruir a las autoritads ch'engaschan persunas d'instrucziun
 entaifer il chantun ed annunziar quai al post ch'è incumbensà da manar ina
 glista naziunala davart persunas d'instrucziun senza permissiun d'instruir.
 3
-… 4)
-1
-
+… 3)
 Art. 34
 1
 Las persunas d'instrucziun èn emploiadas da las instituziuns ch'èn Relaziun
@@ -659,17 +656,14 @@ relaziun d'engaschament da vegnir fatga per la fin da l'onn da scola. Ella
 sto vegnir communitgada en scrit a la persuna d'instrucziun
 respectivamain a l'instituziun responsabla fin la fin da favrer.
 
-1) abolì tenor CCG dals 21 d'october 2004; M dals 22 da zercladur 2004, 935;
+1) versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna
 
-PCG 2004/2005, 643; mess en vigur cun CR dal 1. da mars 2005 per il
-cumenzament da l'onn da scola 2005/2006
-2) versiun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna
 interchantunala davart la renconuschientscha da certificats da scolaziun dals 25
 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da schaner 2007
-3) integraziun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la renconuschientscha da certificats da scolaziun
+2) integraziun tenor l'art. 1 da la lescha davart l'adattaziun da relaschs a la cunvegna interchantunala davart la renconuschientscha da certificats da scolaziun
 dals 25 d'avrigl 2006; CUL 2006, FUC 2006_1797; entrà en vigur il 1. da
 schaner 2007
-4) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
+3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 CUL 2006, FUC 3315; entrà en vigur il 1. da schaner 2007
 1-1-2011
 
