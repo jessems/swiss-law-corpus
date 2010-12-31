@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "161.221"
 title: "Verordnung über die Vergütung von Inkonvenienzen"
 lang: "de"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/1405/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/1406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/514"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Inkonvenienzen
 (Inkonvenienzverordnung)
-Vom 27. Februar 2002 (Stand 1. November 2004)
+Vom 27. Februar 2002 (Stand 1. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 1 lit. c des Dekrets über die Löhne des kantonalen Personals
@@ -195,23 +195,18 @@ An Stelle von Entschädigungen gemäss § 6 erhalten eine jährliche Pauschalent
 a)
 Polizeioffiziere
 Fr. 2'100.–
-b)
-Staatsanwältinnen/Staatsanwälte
-Fr. 2'500.–
-c)
-Jugendanwältinnen/Jugendanwälte
-Fr. 4'500.–
-d)
-Bezirksamtmänner, Bezirksamtmann-Stellvertreterinnen
-und -Stellvertreter, Untersuchungsrichterinnen und richter der Bezirksämter
+b) 2) Oberstaatsanwältinnen/Oberstaatsanwälte,
+Staatsanwältinnen/ Staatsanwälte, Assistenz-Staatsanwältinnen/Assistenz-Staatsanwälte und Jugendanwältinnen/Jugendanwälte
 Fr. 4'000.–
+c) 3) ...
+d) 3) ...
 e)
 Mitglieder der Anstaltsleitungen Jugendheim Aarburg
 und Strafanstalt Lenzburg
 Fr. 2'000.–
 2
 Die Anstellungsbehörde kann an Stelle einer Barauszahlung Freizeit in gleichem
-Umfang gewähren. 2)
+Umfang gewähren. 1)
 § 11
 Pikettdienst von Mitgliedern des kantonalen Führungsstabes
 1
@@ -237,7 +232,7 @@ Fr. 1'800.–;
 d)
 für den ganzjährigen Unterhalt von Kantonsbeziehungsweise Nationalstrassen als Strassenmeister:
 Fr. 3'000.–.
-e) 3) für den ganzjährigen Elektrodienst an Kantonsbeziehungsweise Nationalstrassen:
+e) 1) für den ganzjährigen Elektrodienst an Kantonsbeziehungsweise Nationalstrassen:
 Fr. 1'900.–.
 
 1
@@ -245,17 +240,14 @@ Fr. 1'900.–.
 1)
 
 2)
-
 3)
 
 4
 
 Fassung gemäss Verordnung vom 8. September 2004, in Kraft seit 1. November 2004
 (AGS 2004 S. 116).
-Eingefügt durch Verordnung vom 8. September 2004, in Kraft seit 1. November 2004
-(AGS 2004 S. 116).
-Eingefügt durch Verordnung vom 8. September 2004, in Kraft seit 1. November 2004
-(AGS 2004 S. 116).
+Fassung vom 9. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010 S. 202)
+Aufgehoben am 9. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010 S. 202)
 
 161.221
 § 13
@@ -305,8 +297,8 @@ Aufhebung geltenden Rechts
 Es werden aufgehoben:
 a)
 Verordnung über die Abgeltung von Nacht-, Samstags- und Sonntagsdienst
-sowie von Pikett- und Bereitschaftsdienst in staatlichen Anstalten vom
-26. Oktober 1981 1);
+sowie von Pikett- und Bereitschaftsdienst in staatlichen Anstalten vom 26.
+Oktober 1981 1);
 
 1)
 
@@ -316,7 +308,6 @@ AGS Bd. 10 S. 477; Bd. 12 S. 255; Bd. 13 S. 11
 
 161.221
 b)
-
 c)
 
 Verordnung über das Dienstverhältnis und die Besoldung der Handwerker,
