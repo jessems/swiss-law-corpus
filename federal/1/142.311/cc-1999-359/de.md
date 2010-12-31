@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20081212-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1
 142.311
 
 (Asylverordnung 1, AsylV 1)
-vom 11. August 1999 (Stand am 12. Dezember 2008)
+vom 11. August 1999 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG2),
@@ -279,8 +279,7 @@ nimmt diese deren vollständige Personalien auf;
 
 b.
 
-weist sie sie der nächstgelegenen Empfangsstelle zu und benachrichtigt
-diese; und
+weist sie sie der nächstgelegenen Empfangsstelle zu und benachrichtigt diese; und
 
 c.
 
@@ -354,16 +353,15 @@ welchem der Abflug in die Schweiz erfolgt ist, als Land der direkten Einreise.
 
 a.
 
-enge die asylsuchende Person enge Beziehungen zu Personen hat, die in der
+die asylsuchende Person enge Beziehungen zu Personen hat, die in der
 Schweiz leben; oder
 
 b.
 
 die Schweiz für die Durchführung des Asylverfahrens aufgrund der Verordnung (EG) Nr. 343/200323 zuständig ist und die asylsuchende Person nicht
-direkt aus ihrem Heimat- oder Herkunftsstaat an die Schweizer Grenze
-gelangt ist, aber glaubhaft macht, dass sie diesen Staat aus einem Grund
-nach Artikel 3 Absatz 1 AsylG verlassen hat und ohne Verzug an die
-Schweizer Grenze gelangt ist.24
+direkt aus ihrem Heimat- oder Herkunftsstaat an die Schweizer Grenze gelangt ist, aber glaubhaft macht, dass sie diesen Staat aus einem Grund nach
+Artikel 3 Absatz 1 AsylG verlassen hat und ohne Verzug an die Schweizer
+Grenze gelangt ist.24
 
 3 Das BFM kann eine Einreise aus humanitären Gründen bewilligen; dies gilt auch
 
@@ -436,9 +434,9 @@ Aufenthalt in der Empfangsstelle
 1 Die asylsuchende Person hat sich in der Empfangsstelle den Behörden zur Verfü-
 
 gung zu halten.
-2 Die Dauer des Aufenthalts in den Empfangsstellen beträgt höchstens 60 Tage.30
+2 Die Dauer des Aufenthalts beträgt höchstens 90 Tage. Liegen triftige Gründe vor,
 
-Liegen triftige Gründe vor, so kann der Aufenthalt um einige Tage verlängert werden.
+so kann der Aufenthalt um einige Tage verlängert werden.30
 Art. 16a31
 
 Unterbringung in Aussenstellen bei besonderen Situationen
@@ -462,8 +460,8 @@ SR 142.311.23
 Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
 Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
-(AS 2006 931).
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5773).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
 
@@ -532,7 +530,7 @@ Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 SR 142.311.23
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
-Aufgehoben durch Ziff . I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
@@ -699,9 +697,7 @@ Rechtsvertretung oder an Dritte dürfen erst nach Abschluss des erstinstanzliche
 Verfahrens und nur mit dem Einverständnis der asylsuchenden Person erfolgen.
 3 Verhindert
 
-die Vertretung der Hilfswerke durch ihr Verhalten eine ordnungsgemässe Durchführung der Anhörung, so wird sie von der befragenden Person
-ermahnt. Zeigt die Mahnung keine Wirkung, so kann die befragende Person die
-Vertretung der Hilfswerke von der Anhörung ausschliessen. Die Gründe eines all-
+die Vertretung der Hilfswerke durch ihr Verhalten eine ordnungsgemässe Durchführung der Anhörung, so wird sie von der befragenden Person ermahnt. Zeigt die Mahnung keine Wirkung, so kann die befragende Person die Vertretung der Hilfswerke von der Anhörung ausschliessen. Die Gründe eines allfälli-
 
 42
 
@@ -714,7 +710,8 @@ Asylverordnung 1
 
 142.311
 
-fälligen Ausschlusses werden im Protokoll festgehalten. Die Vertretung der Hilfswerke kann zum Vorfall Stellung nehmen.
+gen Ausschlusses werden im Protokoll festgehalten. Die Vertretung der Hilfswerke
+kann zum Vorfall Stellung nehmen.
 4 Wird die Vertretung der Hilfswerke von der Anhörung ausgeschlossen, so kann die
 
 Anhörung ohne deren Anwesenheit zu Ende geführt werden. Die Anhörung entfaltet
@@ -737,8 +734,7 @@ BFM beim Kanton eine Stellungnahme einholen.43
 3 Alle Personen, die vom Kanton mit der Vorbereitung von Asylentscheiden betraut
 
 werden, unterliegen der gleichen Sorgfalts- und Verschwiegenheitspflicht wie das
-Bundespersonal. In fachlicher Hinsicht sind sie an die Anordnungen des BFM
-gebunden.
+Bundespersonal. In fachlicher Hinsicht sind sie an die Anordnungen des BFM gebunden.
 Art. 2844
 
 Stellungnahme des Hochkommissariates der Vereinten Nationen
@@ -895,11 +891,11 @@ Art. 3354
 53
 54
 
-Aufgehoben durch Ziff . I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
 Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
 SR 101
-Aufgehoben durch Ziff . I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
 
 13
@@ -1022,8 +1018,9 @@ Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
 Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
 (AS 2007 5577).
-SR 811.112.1
-SR 811.112.16
+[AS 1982 563, 1995 4367, 1999 2643. AS 2008 6007 Anhang 1 Ziff. 1]. Siehe heute: die
+V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
+[AS 1979 1298. AS 2008 6007 Anhang 1 Ziff. 9]. Siehe heute: die V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
 
 15
 
