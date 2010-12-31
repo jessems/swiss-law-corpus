@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "721.0"
 title: "Loi sur le registre neuchâtelois des architectes, des ingénieurs civils, des urbanistes et des aménagistes"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/54696/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/224818/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10285"
 format: "pdf"
 ---
@@ -15,9 +15,12 @@ mars
 1996
 
 Loi
-sur le registre neuchâtelois des architectes,
-des ingénieurs civils, des urbanistes
-et des aménagistes (Loi sur le registre)
+sur le registre neuchâtelois des architectes, des
+ingénieurs civils, des urbanistes et des aménagistes
+(Loi sur le registre)
+
+Etat au
+1er janvier 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 24 août 1994, et d'une commission
@@ -26,19 +29,18 @@ décrète:
 
 But
 
-Article premier Le registre neuchâtelois des architectes, des ingénieurs
-civils, des urbanistes et des aménagistes (ci-après: le registre) a pour but de
-garantir, dans l'intérêt public, la qualification professionnelle des personnes
-appelées à établir ou à faire exécuter des plans, ainsi que la qualité de leurs
-prestations.
+Article premier Le registre neuchâtelois des architectes, des ingénieurs civils,
+des urbanistes et des aménagistes (ci-après: le registre) a pour but de garantir,
+dans l'intérêt public, la qualification professionnelle des personnes appelées à
+établir ou à faire exécuter des plans, ainsi que la qualité de leurs prestations.
 
 Personnes
 autorisées à
 déposer des plans
 
-Art. 2 1Sont seules autorisées à établir, signer ou faire exécuter, dans le
-cadre de leurs compétences, les plans exigés par la législation fédérale et
-cantonale, les personnes:
+Art. 2 1Sont seules autorisées à établir, signer ou faire exécuter, dans le cadre
+de leurs compétences, les plans exigés par la législation fédérale et cantonale,
+les personnes:
 a) inscrites au registre;
 b) au bénéfice d'une autorisation particulière;
 c) autorisées dans un autre canton qui accorde la réciprocité aux personnes
@@ -75,13 +77,13 @@ Conseil d'Etat.
 
 Il en est de même des personnes qui sont inscrites au registre suisse des
 ingénieurs, des architectes et des techniciens, registre A ou B du REG
+(Fondation suisse des registres des ingénieurs, des architectes et des
+techniciens).
 FO 1996 No 26
 
 1
 
 721.0
-(Fondation suisse des registres des ingénieurs, des architectes et des
-techniciens).
 b) motifs de refus
 
 Art. 4 L'inscription est refusée aux personnes:
@@ -95,10 +97,10 @@ d'origine ou de provenance.
 c) radiation
 
 Art. 5 La radiation d'une personne inscrite au registre est ordonnée:
-a) lorsque les conditions de l'inscription ne sont plus réunies, ou lorsqu'il
-survient un motif de refus;
-b) lorsque la personne est incapable d'exercer sa profession, ou qu'elle
-manque gravement à ses devoirs professionnels;
+a) lorsque les conditions de l'inscription ne sont plus réunies, ou lorsqu'il survient
+un motif de refus;
+b) lorsque la personne est incapable d'exercer sa profession, ou qu'elle manque
+gravement à ses devoirs professionnels;
 c) lorsque la personne se prête à des signatures de complaisance.
 
 Interdiction de
@@ -106,18 +108,18 @@ déposer des plans
 
 Art. 6 Une interdiction de déposer des plans dans le canton peut être
 prononcée à l'égard des personnes visées à l'article 2, alinéa 1, lettre c, de la
-présente loi, lorsqu'elles se trouvent dans une situation qui justifierait le refus
-de leur inscription au registre ou leur radiation.
+présente loi, lorsqu'elles se trouvent dans une situation qui justifierait le refus de
+leur inscription au registre ou leur radiation.
 
 Extension des
 effets de
 l'inscription
 
-Art. 7 Pour autant qu'elles justifient des connaissances nécessaires et
-qu'elles offrent toute garantie quant à la qualité de leurs prestations, les
-personnes inscrites au registre peuvent obtenir que les effets de leur
-inscription soient étendus à l'exécution de mandats étrangers au domaine de
-compétence reconnu à leur catégorie professionnelle.
+Art. 7 Pour autant qu'elles justifient des connaissances nécessaires et qu'elles
+offrent toute garantie quant à la qualité de leurs prestations, les personnes
+inscrites au registre peuvent obtenir que les effets de leur inscription soient
+étendus à l'exécution de mandats étrangers au domaine de compétence
+reconnu à leur catégorie professionnelle.
 
 Autorisation
 particulière
@@ -128,10 +130,10 @@ déterminé dans le canton peuvent, si elles remplissent les conditions de
 l'inscription, être mises au bénéfice d'une autorisation particulière.
 2
 
-Aux conditions prévues à l'article 7, les personnes inscrites au registre
-peuvent également être mises au bénéfice d'une autorisation particulière pour
-l'exécution d'un mandat étranger au domaine de compétences reconnu à leur
-catégorie professionnelle.
+Aux conditions prévues à l'article 7, les personnes inscrites au registre peuvent
+également être mises au bénéfice d'une autorisation particulière pour l'exécution
+d'un mandat étranger au domaine de compétences reconnu à leur catégorie
+professionnelle.
 3
 
 Aux mêmes conditions, une autorisation particulière peut être accordée à des
@@ -142,19 +144,36 @@ Art. 9 L'inscription d'une personne au registre et sa radiation, de même que
 l'interdiction de déposer des plans dans le canton ou l'octroi d'une autorisation
 particulière, sont du ressort du département désigné par le Conseil d'Etat.
 
+Procédure et voies Art. 9a1)
+de droit
+
+1
+
+La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19792).
+
+1)
+2)
+
+2
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+RSN 152.130
+
+721.0
+2
+
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+cantonal.
 Dispositions
 d'exécution
 
 Art. 10 1Le Conseil d'Etat arrête pour le surplus les dispositions d'exécution
 nécessaires.
-
 2
 
-721.0
-2
-
-Il définit notamment la procédure d'inscription au registre, et fixe le montant
-des émoluments dus.
+Il définit notamment la procédure d'inscription au registre, et fixe le montant des
+émoluments dus.
 Dispositions
 transitoires
 
@@ -164,8 +183,8 @@ leur inscription et seront réinscrites sans frais au nouveau registre, à leur
 demande, si elles satisfont aux nouvelles exigences.
 2
 
-Si elles n'y satisfont pas, elles pourront bénéficier d'un délai pour s'adapter,
-cas échéant pour compléter leur formation.
+Si elles n'y satisfont pas, elles pourront bénéficier d'un délai pour s'adapter, cas
+échéant pour compléter leur formation.
 3
 
 Le Conseil d'Etat pourra exceptionnellement fixer des conditions et modalités
@@ -176,8 +195,8 @@ Art. 12 La présente loi est soumise au référendum facultatif.
 
 Promulgation
 
-Art. 13 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
+Art. 13 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution
+de la présente loi.
 2
 
 Il fixe la date de son entrée en vigueur.
