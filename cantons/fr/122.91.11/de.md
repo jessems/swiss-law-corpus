@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/26201/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/26203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
@@ -120,7 +120,6 @@ oder der Gesamtwert einschliesslich des geschätzten Restwerts, wenn
 die Laufzeit länger als zwölf Monate dauert;
 b) bei Verträgen mit unbestimmter Laufzeit: die monatliche Rate
 multipliziert mit 48.
-
 Art. 6
 Beteiligte Unternehmen
 Der Auftraggeber kann vom Anbieter genauere Angaben verlangen über:
@@ -199,6 +198,7 @@ f) Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits
 erbrachter Leistungen müssen dem ursprünglichen Anbieter vergeben
 werden, weil nur dadurch die Austauschbarkeit mit bereits
 vorhandenem Material oder Dienstleistungen gewährleistet ist.
+
 4
 
 Öffentliches Beschaffungswesen – R
@@ -272,10 +272,11 @@ Art. 12
 
 Form (Art. 13 Bst. a IVöB)
 
-1 Im offenen oder selektiven Verfahren werden die Aufträge im Amtsblatt
+1 Im offenen oder selektiven Verfahren werden die Ausschreibungen auf
 
-und im Informationssystem über das öffentliche Beschaffungswesen in der
-Schweiz (www.simap.ch) ausgeschrieben.
+der vom Verein simap.ch geführten Internetplattform für öffentliche
+Beschaffungen (www.simap.ch) veröffentlicht. Im Amtsblatt erscheint
+gleichzeitig ein Hinweis auf die Veröffentlichung der Ausschreibungen.
 2…
 3 Im Einladungsverfahren sowie im freihändigen Verfahren erfolgt die
 Einladung zur Einreichung von Angeboten durch direkte Mitteilung. Im
@@ -296,13 +297,14 @@ erfolgen.
 Zusammenfassung in dieser Sprache beigefügt. Die Zusammenfassung
 enthält folgende Angaben:
 a) den Namen und die Adresse des Auftraggebers;
-b) die geforderte Leistung;
+
 6
 
 Öffentliches Beschaffungswesen – R
 
 122.91.11
 
+b) die geforderte Leistung;
 c) die Frist für die Einreichung des Antrags auf Teilnahme im selektiven
 Verfahren oder für die Einreichung des Angebots;
 d) die Adresse, bei der die Ausschreibungsunterlagen verlangt werden
@@ -344,18 +346,19 @@ Ausschreibungsunterlagen
 1 Die Ausschreibungsunterlagen enthalten folgende Angaben:
 
 a) Name und Adresse des Auftraggebers;
-b) Art und Umfang des Auftrags;
 7
 
 Öffentliches Beschaffungswesen – R
 
 122.91.11
 
+b)
 c)
 d)
 e)
 f)
 
+Art und Umfang des Auftrags;
 Varianten und Auftragsdauer;
 Stelle, bei der zusätzliche Auskünfte eingeholt werden können;
 Sprache der Angebote und der Unterlagen;
@@ -391,7 +394,6 @@ fehlen, auf der Grundlage der in der Schweiz angewandten technischen
 Normen definiert.
 2 Anforderungen oder Hinweise in Bezug auf besondere Handelsmarken
 oder Handelsnamen, Patente, Muster oder Typen sowie auf einen
-bestimmten Ursprung oder Produzenten sind nicht zulässig, es sei denn,
 1
 
 8
@@ -400,6 +402,7 @@ bestimmten Ursprung oder Produzenten sind nicht zulässig, es sei denn,
 
 122.91.11
 
+bestimmten Ursprung oder Produzenten sind nicht zulässig, es sei denn,
 dass es keine hinreichend genaue oder verständliche Art und Weise der
 Beschreibung des Beschaffungsbedarfs gibt, und sofern in den
 Ausschreibungsunterlagen die Worte « oder gleichwertig » einbezogen
@@ -442,13 +445,13 @@ a) im offenen Verfahren zur Entgegennahme der Angebote: 40 Tage ab
 der Veröffentlichung der Ausschreibung;
 b) für die Entgegennahme eines Gesuches zur Teilnahme an einem
 selektiven Verfahren ohne ständige Listen: 25 Tage ab der
-Veröffentlichung der Ausschreibung. Die Frist für die Entgegennahme
 9
 
 Öffentliches Beschaffungswesen – R
 
 122.91.11
 
+Veröffentlichung der Ausschreibung. Die Frist für die Entgegennahme
 eines Angebots darf nicht weniger als 40 Tage ab der Zustellung der
 Einladung zur Angebotseingabe betragen;
 c) im selektiven Verfahren mit Verwendung ständiger Listen für die
@@ -681,10 +684,10 @@ Bekanntmachung des Zuschlags
 
 1 Für Aufträge im Staatsvertragsbereich veröffentlicht jeder Auftraggeber
 
-spätestens 72 Tage nach dem Zuschlag eine Mitteilung, die im Amtsblatt
-und im Informationssystem über das öffentliche Beschaffungswesen in der
-Schweiz (www.simap.ch) zu erscheinen hat. Die Mitteilung enthält
-folgende Angaben:
+spätestens 72 Tage nach dem Zuschlag eine Mitteilung auf der vom Verein
+simap.ch geführten Internetplattform für öffentliche Beschaffungen
+(www.simap.ch). Im Amtsblatt erscheint gleichzeitig ein Hinweis auf die
+Mitteilung. Die Mitteilung enthält folgende Angaben:
 a) Art des Vergabeverfahrens;
 
 14
@@ -730,14 +733,12 @@ Wiederholung des Verfahrens wird den Anbietern sofort schriftlich und
 begründet mitgeteilt. Sie geben den Anbietern keinerlei Anrecht auf
 Entschädigung.
 2 Der Abbruch oder die Wiederholung des Verfahrens wird den Anbietern
-sofort schriftlich und begründet mitgeteilt. Sie geben den Anbietern
+sofort mit Begründung schriftlich mitgeteilt und auf der vom Verein
+simap.ch geführten Internetplattform für öffentliche Beschaffungen
+(www.simap.ch) veröffentlicht. Im Amtsblatt erscheint gleichzeitig ein
+Hinweis auf die Veröffentlichung.
+3 Der Abbruch oder die Wiederholung des Verfahrens gibt den Anbietern
 keinerlei Anrecht auf Entschädigung.
-Art. 34a Eröffnung von Verfügungen (Art. 13 Bst. g und h IVöB)
-Der Auftraggeber eröffnet Verfügungen durch persönliche Zustellung
-oder durch Veröffentlichung im Amtsblatt.
-2 Die Verfügungen des Auftraggebers werden summarisch begründet und
-mit einer Rechtsmittelbelehrung versehen.
-1
 
 15
 
@@ -745,9 +746,12 @@ mit einer Rechtsmittelbelehrung versehen.
 
 122.91.11
 
-3
-
-Auf Gesuch hin gibt der Auftraggeber dem nicht berücksichtigten
+Art. 34a Eröffnung von Verfügungen (Art. 13 Bst. g und h IVöB)
+1 Der Auftraggeber eröffnet Verfügungen durch persönliche Zustellung
+oder durch Veröffentlichung im Amtsblatt.
+2 Die Verfügungen des Auftraggebers werden summarisch begründet und
+mit einer Rechtsmittelbelehrung versehen.
+3 Auf Gesuch hin gibt der Auftraggeber dem nicht berücksichtigten
 Anbieter folgende Angaben bekannt:
 a) das angewendete Verfahren;
 b) den Namen des berücksichtigten Anbieters;
@@ -776,15 +780,6 @@ Die Auftraggeber können kontrollieren oder kontrollieren lassen, ob die
 Bestimmungen über den Arbeitsschutz, die Arbeitsbedingungen und die
 Gleichbehandlung von Frau und Mann eingehalten werden. Auf Verlangen
 müssen die Anbieter die Einhaltung nachweisen.
-2. KAPITEL
-Übrige öffentliche Beschaffungen
-Art. 38
-
-Grundsätze
-
-1 Für die öffentlichen Aufträge ausserhalb des Staatsvertragsbereichs (Art.
-
-7 Abs. 1bis IVöB) gelten die Bestimmungen:
 
 16
 
@@ -792,6 +787,12 @@ Grundsätze
 
 122.91.11
 
+2. KAPITEL
+Übrige öffentliche Beschaffungen
+Art. 38
+Grundsätze
+1 Für die öffentlichen Aufträge ausserhalb des Staatsvertragsbereichs (Art.
+7 Abs. 1bis IVöB) gelten die Bestimmungen:
 a) der Interkantonalen Vereinbarung;
 b) dieses Reglements, mit Ausnahme der Artikel 15 Abs. 1 Bst. k, 18
 Abs. 3, 19 und 32.
@@ -822,7 +823,15 @@ a) 250 000 Franken liegt für Bauaufträge für den Ausbau;
 b) 250 000 Franken liegt für Lieferaufträge;
 c) 250 000 Franken liegt für Dienstleistungsaufträge;
 d) 500 000 Franken liegt für Bauaufträge für den Rohbau.
+
+17
+
+Öffentliches Beschaffungswesen – R
+
+122.91.11
+
 3 Die Aufträge über den Schwellenwerten nach Absatz 2 werden nach dem
+
 offenen Verfahren oder dem selektiven Verfahren vergeben. Das
 freihändige Verfahren wird nur angewandt, wenn die Voraussetzungen
 nach Artikel 9 erfüllt sind.
@@ -830,12 +839,6 @@ Art. 42
 …
 
 Ausschreibung
-
-17
-
-Öffentliches Beschaffungswesen – R
-
-122.91.11
 
 Art. 43
 Fristen
@@ -866,17 +869,22 @@ Abschluss des Verfahrens aufbewahrt.
 a) die Ausschreibung;
 b) die Ausschreibungsunterlagen;
 c) das Offertöffnungsprotokoll;
-d) die Korrespondenz über das Vergabeverfahren;
-e) Verfügungen im Rahmen des Vergabeverfahrens;
-f) das berücksichtigte Angebot;
-g) Berichte über die im Staatsvertragsbereich freihändig vergebenen
-Aufträge (Art. 9 Abs. 2).
-
 18
 
 Öffentliches Beschaffungswesen – R
 
+d)
+e)
+f)
+g)
+
 122.91.11
+
+die Korrespondenz über das Vergabeverfahren;
+Verfügungen im Rahmen des Vergabeverfahrens;
+das berücksichtigte Angebot;
+Berichte über die im Staatsvertragsbereich freihändig vergebenen
+Aufträge (Art. 9 Abs. 2).
 
 4. KAPITEL
 Wettbewerb
@@ -910,17 +918,17 @@ werden.
 Schritte gegen den fehlbaren Anbieter.
 1
 
-6. KAPITEL
-Schlussbestimmungen
-Art. 50
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
 19
 
 122.91.11
 
 Öffentliches Beschaffungswesen – R
 
+6. KAPITEL
+Schlussbestimmungen
+Art. 50
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
 a) das Reglement vom 16. April 1974 über die Ausschreibung und
 Vergebung von Arbeiten und Lieferungen für den Staat (SGF
 122.91.41);
@@ -956,7 +964,7 @@ Montage und Bau von Fertigbauten
 Arbeiten spezialisierter Bauunternehmen
 Einrichtungsarbeiten von Installationen
 Ausbauarbeiten und Endfertigung von Bauten
-Miete oder Leasing von Bau- oder AbbruchAusrüstungen inbegriffen Personalleistungen
+Miete oder Leasing von Bau- oder Abbruch-
 
 Zentrale ProdukteKlassifikation
 (CPC)
@@ -970,16 +978,16 @@ Referenznummer
 516
 517
 518
-
-Anhang 2
-Nachweise
-1. Handelsregisterauszug
 20
 
 Öffentliches Beschaffungswesen – R
 
 122.91.11
 
+Ausrüstungen inbegriffen Personalleistungen
+Anhang 2
+Nachweise
+1. Handelsregisterauszug
 2. Betreibungsregisterauszug
 3. Erklärung über Anzahl und Funktion der in den drei Jahren vor der
 Ausschreibung im Unternehmen beschäftigten Personen
@@ -1027,15 +1035,16 @@ Ausschreibung vorangegangenen drei Jahren
 Anbieterin im Falle der Auftragserteilung entsprechende Kredite
 gewährt werden
 14. Bankgarantie
-15. Letzter Prüfungsbericht der Revisionsstelle bei juristischen Personen
-16. Strafregisterauszug der verantwortlichen Führungskräfte sowie der für
-die Ausführung des ausgeschriebenen Auftrags vorgesehenen
-verantwortlichen Personen
-17. Nachweis der Bezahlung von Sozialabgaben und Steuern
 21
 
 Öffentliches Beschaffungswesen – R
 
 122.91.11
+
+15. Letzter Prüfungsbericht der Revisionsstelle bei juristischen Personen
+16. Strafregisterauszug der verantwortlichen Führungskräfte sowie der für
+die Ausführung des ausgeschriebenen Auftrags vorgesehenen
+verantwortlichen Personen
+17. Nachweis der Bezahlung von Sozialabgaben und Steuern
 
 22
