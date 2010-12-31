@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "857.100"
 title: "Legge sul rilancio dell’occupazione e sul sostegno ai disoccupati"
 lang: "it"
-version: "2010-04-30"
-source: "https://www.lexfind.ch/tolv/129341/it"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/129343/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23026"
 format: "pdf"
 ---
@@ -382,21 +382,24 @@ Le contravvenzioni deﬁnite dalla LADI, dalla LC e dal precedente capoverso son
 designata dal Consiglio di Stato.
 [34]
 3
-È applicabile la legge di procedura per le contravvenzioni del 19 dicembre 1994.
+È applicabile la legge del 20 aprile 2010 di procedura per le contravvenzioni.
 [35]
 4
 Resta riservato l’art. 36 Laps per quanto concerne le prestazioni agli indipendenti disoccupati.
 Delitti
-1
 Art. 29
+2 [36]
+...
+
+1
+
 I delitti definiti dalla legislazione federale sono perseguiti dall’autorità giudiziaria.
-2
-Per la denuncia all’autorità giudiziaria fa stato il Codice di procedura penale.
+
 Capitolo VI
 Rimedi giuridici
-[36]
-Rimedi giuridici
 [37]
+Rimedi giuridici
+[38]
 1
 Art. 30
 Contro le decisioni emesse in materia di assicurazione contro la disoccupazione, riservate
@@ -412,7 +415,7 @@ entro 30 giorni dall’intimazione.
 
 Contro le altre decisioni emesse in applicazione della presente legge e della LC è dato ricorso al Consiglio
 di Stato entro 15 giorni dall’intimazione.
-[38]
+[39]
 4
 Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
 5
@@ -421,12 +424,12 @@ Art. 31
 
 …
 
-[39]
+[40]
 Capitolo VII
 Disposizioni transitorie, abrogative e finali
 
 Norma transitoria
-[40]
+[41]
 Art. 32
 Le domande d’incentivo all’assunzione relative a rapporti di lavoro con inizio eﬀettivo prima
 dell’entrata in vigore del nuovo articolo 3 cpv. 3 sono regolate dal diritto previgente.
@@ -439,8 +442,8 @@ Entrata in vigore
 Art. 34
 Decorsi i termini per l’esercizio del diritto di referendum, il Consiglio di Stato ordina la
 pubblicazione della presente legge nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-[41]
 [42]
+[43]
 2
 Il Consiglio di Stato ne ﬁssa la data di entrata in vigore
 , dopo l’approvazione
@@ -512,6 +515,7 @@ Art. modificato dalla L 20.12.2000; in vigore dal 16.2.2001 - BU 2001, 41.
 [40]
 [41]
 [42]
+[43]
 
 Art. introdotto dalla L 23.2.2010; in vigore dal 30.4.2010 - BU 2010, 163.
 Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
@@ -527,8 +531,9 @@ Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modifica: BU 2001, 41.
 Art. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
 Cpv. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
-Cpv. modificato dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
+Cpv. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 261; precedente modifica: BU 2003, 23.
 Cpv. introdotto dalla L 5.6.2000; in vigore dal 1.2.2003 - BU 2003, 23.
+Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 259.
 Nota marginale modificata dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33.
 Art. modificato dalla L 20.3.2007; in vigore dal 1.1.2008 - BU 2008, 33; precedente modifica: BU 2003, 23.
 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 41.
