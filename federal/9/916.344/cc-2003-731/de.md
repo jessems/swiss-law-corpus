@@ -5,16 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/731"
 title: "Verordnung vom 26. November 2003 über Höchstbestände in der Fleisch- und Eierproduktion (Höchstbestandesverordnung, HBV)"
 short: "HBV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20040101-de-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/731/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-731-20110101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-916.344
 Verordnung
-über Höchstbestände in der Fleisch- und Eierproduktion
+über Höchstbestände in der
+Fleisch- und Eierproduktion
+
+916.344
+
 (Höchstbestandesverordnung, HBV)
-vom 26. November 2003 (Stand am 22. Dezember 2003)
+vom 26. November 2003 (Stand am 1. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 46 Absätze 1 und 3, 47 Absatz 2 und 177 Absatz 1
@@ -68,6 +71,16 @@ e.
 
 Mastschweine oder Mastjager (ab 30 kg);
 
+AS 2003 4933
+1
+SR 910.1
+
+1
+
+916.344
+
+Landwirtschaft
+
 f.
 
 18 000
@@ -79,16 +92,6 @@ g.
 18 000
 
 Mastpoulets (ab 43 Masttagen);
-
-AS 2003 4933
-1
-SR 910.1
-
-1
-
-916.344
-
-Landwirtschaft
 
 h.
 
@@ -157,21 +160,22 @@ b.
 
 Ferkel und Jager (bis 30 kg), die im eigenen Betrieb produziert werden.
 
-Art. 5
+Art. 52
 
-Betriebsgemeinschaften
+Betriebsgemeinschaften und Betriebszweiggemeinschaften
 
-Bei Betriebsgemeinschaften gelten die Höchstbestandeslimiten nach den Artikeln 2–4
-einzeln für jeden beteiligten Betrieb.
-Art. 6
-
-Betriebszweiggemeinschaften
-
-Bei Betriebszweiggemeinschaften gelten die Höchstbestandeslimiten nach den
-Artikeln 2–4 sowohl für die Gesamtheit der Betriebszweiggemeinschaft als auch
-einzeln für jeden beteiligten Betrieb.
+Bei Betriebsgemeinschaften und Betriebszweiggemeinschaften gelten die Höchstbestandeslimiten nach den Artikeln 2–4 einzeln für jeden beteiligten Betrieb.
+Art. 63
 
 2
+3
+
+2
+
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5881).
+Aufgehoben durch Ziff. I der V vom 27. Okt. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5881).
 
 Höchstbestandesverordnung
 
@@ -184,7 +188,7 @@ Art. 7
 1 Für die Betriebe, die den ökologischen Leistungsnachweis erbringen, ohne dass sie
 
 Hofdünger an Dritte abgeben, ergibt sich die Obergrenze des erlaubten Tierbestandes aus den Anforderungen des ökologischen Leistungsnachweises nach Anhang 1
-Ziffer 2.1 Absätze 2 und 3 der Direktzahlungsverordnung vom 7. Dezember 19982.
+Ziffer 2.1 Absätze 2 und 3 der Direktzahlungsverordnung vom 7. Dezember 19984.
 2 Liegt die Obergrenze über den Beständen nach den Artikeln 2–4, so müssen die
 
 Betriebe, mit dem dafür vorgesehenen Formular bei der zuständigen kantonalen
@@ -202,6 +206,9 @@ Art. 8
 Allgemeine Bestimmungen
 
 Ausnahmebewilligungen nach den Artikeln 9 und 10 werden nur erteilt, wenn:
+
+4
+
 a.
 
 der Betrieb, von dem die Nebenprodukte stammen, nachweisen kann, dass
@@ -225,24 +232,21 @@ e.
 die zuständige kantonale Behörde bestätigt, dass der bauliche und stoffliche
 Gewässerschutz auf dem Schweinehaltungsbetrieb erfüllt ist.
 
-Art. 9
-
-Verwertung von Nebenprodukten aus der Milchverarbeitung
-
-Das Bundesamt erteilt Schweinehaltungsbetrieben, welche Nebenprodukte aus der
-Milchverarbeitung verwerten, auf Gesuch hin eine Ausnahmebewilligung, wenn die
-eingesetzten Nebenprodukte mindestens 30 Prozent des Energiebedarfes der
-Schweine decken.
-2
-
 SR 910.13
 
 3
 
 916.344
-Art. 10
+Art. 95
 
 Landwirtschaft
+
+Verwertung von Nebenprodukten aus der Milchverarbeitung
+
+Das Bundesamt erteilt Schweinehaltungsbetrieben, die Nebenprodukte aus der
+Milchverarbeitung verwerten, auf Gesuch hin eine Ausnahmebewilligung, wenn die
+eingesetzten Nebenprodukte mindestens 25 Prozent des Energiebedarfs der Schweine decken.
+Art. 10
 
 Verwertung von Schlacht-, Metzgerei- oder andern
 Nahrungsmittelnebenprodukten
@@ -256,9 +260,8 @@ die Entsorgungsaufgabe im regionalen öffentlichen Interesse liegt;
 
 b.
 
-allfällig vorhandene Anlagen für die Behandlung und Aufbereitung der
-Nebenprodukte die Anforderungen der Verordnung vom 3. Februar 19933
-über die Entsorgung tierischer Abfälle und der Artikel 40–47 der Tierseuchenverordnung vom 27. Juni 19954 erfüllen;
+allfällig vorhandene Anlagen für die Behandlung und Aufbereitung der Nebenprodukte die Anforderungen der Verordnung vom 3. Februar 19936 über
+die Entsorgung tierischer Abfälle und der Artikel 40–47 der Tierseuchenverordnung vom 27. Juni 19957 erfüllen;
 
 c.
 
@@ -287,7 +290,25 @@ Maximaler Tierbestand
 
 Bewilligungen nach den Artikeln 8–11 werden in jedem Fall höchstens für
 200 Prozent des einfachen Höchstbestandes erteilt.
+5
+6
+
+7
+
+4
+
+Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5881).
+[AS 1993 920, 1996 1215 Ziff. II, 1998 1575 Anhang Ziff. 2, 1999 1523 Anhang Ziff. 2,
+2001 259 Ziff. II 1337 Anhang Ziff. 4, 2002 4325 Art. 5. AS 2004 3079 Art. 43 Abs. 1].
+Siehe heute: die V vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten (SR 916.441.22).
+SR 916.401
+
+Höchstbestandesverordnung
+
 Art. 13
+
+916.344
 
 Gesuchseinreichung
 
@@ -300,18 +321,6 @@ Ausnahmebewilligung
 
 Bundesamt erteilt die Ausnahmebewilligung entsprechend der Menge der
 verwerteten Nebenprodukte.
-
-3
-4
-
-4
-
-SR 916.441.22
-SR 916.401
-
-Höchstbestandesverordnung
-
-916.344
 
 2 Die Bewilligung ist auf fünf Jahre befristet. Spätestens drei Monate vor ihrem
 
@@ -329,7 +338,7 @@ Wiederaufstockung von abgebauten oder stillgelegten Betrieben
 Art. 15
 1 Betriebe,
 
-die in den Jahren 1993 und 1994 Beiträge nach der BetriebsStilllegungsverordnung vom 13. Januar 19935 erhalten haben, dürfen, ohne Bewilligung des Bundesamtes während 20 Jahren nach dem Abbau oder der Stilllegung,
+die in den Jahren 1993 und 1994 Beiträge nach der BetriebsStilllegungsverordnung vom 13. Januar 19938 erhalten haben, dürfen, ohne Bewilligung des Bundesamtes während 20 Jahren nach dem Abbau oder der Stilllegung,
 den Tierbestand nicht wieder aufstocken bzw. die Produktion nicht wieder aufnehmen.
 
 2 Das Bundesamt kann eine Bewilligung zur Wiederaufstockung des Tierbestandes
@@ -345,12 +354,19 @@ Art. 16
 Abgabenerhebung
 
 Das Bundesamt erhebt eine Abgabe, wenn mehr Tiere gehalten werden als:
+a.
+
+8
+
+dies dem höchstzulässigen Gesamtbestand entspricht;
+
+[AS 1993 865 1598 Anhang 2 Ziff. 5, 1994 784. AS 1995 217 Ziff. I 2]
 
 5
 
-a.
+916.344
 
-dies dem höchstzulässigen Gesamtbestand entspricht;
+Landwirtschaft
 
 b.
 
@@ -361,14 +377,7 @@ c.
 nach einem Abbau der Tierbestände auf Grund einer Stilllegungsaktion vom
 Bundesamt verfügt wurde.
 
-[AS 1993 865 1598 Anhang 2 Ziff. 5, 1994 784. AS 1995 217 Ziff. I 2]
-
-5
-
-916.344
 Art. 17
-
-Landwirtschaft
 
 Höhe der Abgabe
 
@@ -468,27 +477,23 @@ Bewilligung von Neu- und Umbauten
 Die zuständigen kantonalen Behörden bewilligen Neu- und Umbauten maximal für
 Höchstbestände nach den Artikeln 2–4, es sei denn, das Bundesamt habe vorgängig
 einen höheren Bestand auf Grund der Artikel 7–12 zugesichert.
-Art. 21
-
-Aufhebung bisherigen Rechts
-
-Die Höchstbestandesverordnung vom 7. Dezember 19986 wird aufgehoben.
 
 6
-
-6
-
-[AS 1999 452, 2000 403]
 
 Höchstbestandesverordnung
 
-Art. 22
+Art. 21
 
 916.344
 
+Aufhebung bisherigen Rechts
+
+Die Höchstbestandesverordnung vom 7. Dezember 19989 wird aufgehoben.
+Art. 22
+
 Übergangsbestimmungen
 
-1 Die nach der Betriebs-Stilllegungsverordnung vom 13. Januar 19937 auf 20 Jahre
+1 Die nach der Betriebs-Stilllegungsverordnung vom 13. Januar 199310 auf 20 Jahre
 
 befristeten und als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch
 eingetragenen Anmerkungen über die Begrenzungen der Tierbestände bleiben
@@ -505,8 +510,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-7
+9
+10
 
+[AS 1999 452, 2000 403]
 [AS 1993 865 1598 Anhang 2 Ziff. 5, 1994 784. AS 1995 217 Ziff. I 2]
 
 7
