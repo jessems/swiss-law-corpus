@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.111"
 title: "Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85659/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/85661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17414"
 format: "pdf-layout"
 ---
@@ -208,7 +208,7 @@ Das Bildungsdepartement ist wie folgt gegliedert:
   - - Amt für Berufs- und Studienberatung,
   - - Amt für Kultur.
 
-###### § 13 5. Sicherheitsdepartement
+###### § 13[^4] 5. Sicherheitsdepartement
 
 Das Sicherheitsdepartement ist wie folgt gegliedert:
 
@@ -216,9 +216,9 @@ Das Sicherheitsdepartement ist wie folgt gegliedert:
   - - Departementssekretariat.
 - b) Ämter:
   - - Rechts- und Beschwerdedienst,
-  - - Staatsanwaltschaft,
-  - - Jugendanwaltschaften I - III sowie IV,
-  - - Verhöramt,
+  - - Oberstaatsanwaltschaft,
+  - - Kantonale Staatsanwaltschaft
+  - - Jugendanwaltschaft,
   - - Kantonspolizei,
   - - Amt für Justizvollzug,
   - - Amt für Militär, Feuer- und Zivilschutz.
@@ -267,16 +267,17 @@ Das Umweltdepartement ist wie folgt gegliedert:
 
 ###### § 17 1. Aufhebung bisherigen Rechts
 
-Die Verordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 16. Juni 1992[^4] wird aufgehoben.
+Die Verordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 16. Juni 1992[^5] wird aufgehoben.
 
 ###### § 18 2. Veröffentlichung, Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2008 in Kraft.[^5]
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2008 in Kraft.[^6]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-144 mit Änderung vom 18. Juni 2008 (VVzPBG, GS 22-19a).
+[^1]: GS 21-144 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19a) und vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131h).
 [^2]: SRSZ 143.110.
 [^3]: Bst. b in der Fassung vom 18. Juni 2008.
-[^4]: GS 18-237.
-[^5]: Abl 2007 1712; Änderung vom 18. Juni 2008 ist am 1. Juli 2008 (Abl 2008 1323) in Kraft getreten.
+[^4]: Bst. b in der Fassung vom 7. Dezember 2010.
+[^5]: GS 18-237.
+[^6]: Abl 2007 1712; Änderungen vom 18. Juni 2008 sind am 1. Juli 2008 (Abl 2008 1323) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
