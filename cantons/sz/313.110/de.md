@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "313.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/82596/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/82597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16749"
 format: "pdf-layout"
 ---
@@ -203,7 +203,7 @@ Die Erhebung von Gebühren und Entschädigungen richtet sich nach der kantonalen
 
 ###### § 23a[^17] Strafbestimmung
 
-Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit Haft oder Busse bestraft, sofern nicht ein mit einer höheren Strafe bedrohter Straftatbestand des Bundesrechts erfüllt ist.
+Wer einem Feuer- oder Feuerwerksverbot nach § 14a zuwiderhandelt, wird mit Busse bestraft, sofern nicht ein mit einer höheren Strafe bedrohter Straftatbestand des Bundesrechts erfüllt ist.
 
 ###### § 24[^18] Strafverfahren
 
@@ -267,7 +267,7 @@ Es werden aufgehoben:
 
 <sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-[^1]: GS 19-329 mit Änderungen vom 16. Oktober 2002 (GesundheitsV, GS 20-379) und vom 14. November 2004 (GS 20-604), vom 28. März 2007 (Umsetzung NFA, GS 115d), vom 19. September 2007 (PBG, GS 21-146h) und vom 18. Februar 2009 (KOBV, GS 22-60c).
+[^1]: GS 19-329 mit Änderungen vom 16. Oktober 2002 (GesundheitsV, GS 20-379), vom 14. November 2004 (GS 20-604), vom 28. März 2007 (Umsetzung NFA, GS 21-115d), vom 19. September 2007 (PBG, GS 21-146h), vom 18. Februar 2009 (KOBV, GS 22-60c) und vom 18. November 2009 (Justizverordnung, GS 22-82z).
 [^2]: SR 921.0 (WaV: SR 921.1).
 [^3]: SRSZ 100.000.
 [^4]: SRSZ 210.100.
@@ -283,10 +283,10 @@ Es werden aufgehoben:
 [^14]: SRSZ 234.110.
 [^15]: Fassung vom 14. November 2004 (Bisherige Abs. 2 und 3 aufgehoben).
 [^16]: SRSZ 173.111.
-[^17]: Neu eingefügt am 14. November 2004.
+[^17]: Fassung vom 18. November 2009.
 [^18]: Abs. 2 in der Fassung vom 18. Februar 2009.
 [^19]: GS 15-399.
 [^20]: GS 18-357.
 [^21]: SRSZ 761.110.
 [^22]: SRSZ 782.120.
-[^23]: Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514), vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986).
+[^23]: Am 1. Januar 1999 (Abl 1999 8) in Kraft getreten; Änderungen vom 16. Oktober 2002 am 1. Januar 2004 (Abl 2003 1514), vom 14. November 2004 am 1. Januar 2005 (Abl 2005 147), vom 28. März 2007 am 1. Januar 2008 (Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 18. Februar 2009 am 1. September 2009 (Abl 2009 1986) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
