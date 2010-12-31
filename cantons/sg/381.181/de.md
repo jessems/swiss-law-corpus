@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/181076/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/181081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -52,23 +52,11 @@ Pflegeheimplätze Auflagen
 
 Riederenholz, Wohnheim für
 Betagte
-Bürgerspital St.Gallen Altersheim
+Altersheim Singenberg
 
 St.Gallen
 
 25
-
-St.Gallen
-
-42
-
-Bürgerspital St.Gallen Pflegeheim
-
-St.Gallen
-
-74
-
-Altersheim Singenberg
 
 St.Gallen
 
@@ -116,6 +104,18 @@ St.Gallen
 
 130
 
+Kursana Residenz
+
+St.Gallen
+
+64
+
+Alterswohnheim Raphael
+
+St.Gallen
+
+14
+
 1
 Wahlkreis St.Gallen 7
 alle
@@ -141,24 +141,12 @@ Pflegestufen
 alle
 Pflegestufen
 
-Kursana Residenz
-
-St.Gallen
-
-64
-
-alle
-Pflegestufen
-
-Alterswohnheim Raphael
-
-St.Gallen
-
-14
-
 Wienerberg Wohn- und Pflegehaus St.Gallen
 
 63
+
+alle
+Pflegestufen
 
 Alters- und Pflegeheim
 Notkerianum
@@ -236,45 +224,46 @@ St.Gallen
 
 108
 
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
+Alters- und Pflegeheim Bürgerspital St.Gallen
+St.Gallen
 
-«la vita» Seniorenzentrum Goldach Goldach
+131
 
-68
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
 
 2
 Wahlkreis Rorschach8
-
+«la vita» Seniorenzentrum Goldach Goldach
 Pflegeheim der Region Rorschach
+
+68
 
 Rorschacherberg 104
 
@@ -335,7 +324,7 @@ Alters- und Pflegeheim Fahr
 
 St.Margrethen
 
-70
+80
 
 alle
 Pflegestufen
@@ -369,26 +358,29 @@ Alters- und Pflegeheim Hof Haslach Au
 
 Alters- und Pflegeheim Städtli
 
-42
-
 Berneck
 
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
-alle
-Pflegestufen
+42
 
 Alterswohn- und Pflegeheim
 Verahus
-Alters- und Pflegeheim Rheinauen
 
 Balgach
 
 52
+
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+alle
+Pflegestufen
+
+Alters- und Pflegeheim Rheinauen
 
 Diepoldsau
 
@@ -548,8 +540,12 @@ Weesen
 
 43
 
-alle
-Pflegestufen
+Alters- und Pflegeheim St.Josef
+
+Weesen
+
+13
+
 alle
 Pflegestufen
 alle
@@ -613,12 +609,8 @@ alle
 Pflegestufen
 alle
 Pflegestufen
-
-Alters- und Pflegeheim St.Josef
-
-Weesen
-
-13
+alle
+Pflegestufen
 
 Alters- und Pflegezentrum
 Kreuzstift
@@ -676,7 +668,7 @@ Schmerikon
 
 Altersheim Bürgerspital Rapperswil Rapperswil
 
-29
+41
 
 Verein Pflegewohnungen
 Rapperswil-Jona Spinnereistrasse
@@ -708,15 +700,16 @@ Jona
 
 8
 
-Alters- und Pflegeheim Alpenblick Eschenbach
-Altersheim Berg
+Pension Mürtschen
 
-17
+Eschenbach
+
+42
+
+Altersheim Berg
 
 St.Gallenkappel 29
 
-alle
-Pflegestufen
 alle
 Pflegestufen
 alle
@@ -867,16 +860,15 @@ Dörfli Seniorenwohnsitz AG
 
 Schwarzenbach
 
-21
+25
 
 Betreuungs- und Pflegezentrum
 Wolfgang
+Wohn- und Pflegeheim Christa
 
 Oberuzwil
 
 46
-
-Wohn- und Pflegeheim Christa
 
 Oberuzwil
 
@@ -922,7 +914,7 @@ Pflegewohnung Flurhofstrasse
 
 Wil
 
-8
+15
 
 Pflegewohnung Bergholzstrasse 16a Wil
 
@@ -979,19 +971,19 @@ Pflegestufen
 1695; in Vollzug ab 1. September2005. Geändert durch Nachtrag vom
 3. Oktober 2006, nGS 42-15; II. Nachtrag vom 19. Dezember 2006, nGS 4249; III. Nachtrag vom 30. Mai 2007, nGS 42-97; IV. Nachtrag vom
 18. Dezember 2007, nGS 43-64; V. Nachtrag vom 10. Juni 2008, nGS 43136; VI. Nachtrag vom 3. Februar 2009, nGS 44-71; VII. Nachtrag vom
-22. Dezember 2009, nGS 45-28; VIII. Nachtrag vom 15. Juni 2010, nGS 4576.
+22. Dezember 2009, nGS 45-28; VIII. Nachtrag vom 15. Juni 2010, nGS 4576; IX. Nachtrag vom 23. November 2010, nGS 46-16.
 2 SR 832.10.
 3 sGS 331.11.
 4 nGS 33-26 (sGS 381.181).
 5 SR 832.10.
 6 SR 172.021.
-7 Fassung gemäss VIII. Nachtrag
+7 Fassung gemäss IX. Nachtrag
 8 Fassung gemäss VIII. Nachtrag
-9 Fassung gemäss VII. Nachtrag
+9 Fassung gemäss IX. Nachtrag
 10 Fassung gemäss VI. Nachtrag.
 11 Fassung gemäss VIII. Nachtrag.
-12 Fassung gemäss VIII. Nachtrag
+12 Fassung gemäss IX. Nachtrag
 13 Fassung gemäss VIII. Nachtrag
 14 Änderung des Namens (bisheriger Name: Pflegeheim Loreto).
-15 Fassung gemäss VII. Nachtrag
+15 Fassung gemäss IX. Nachtrag
 16 Änderung des Namens (bisheriger Name: Pflegeheim Wil).
