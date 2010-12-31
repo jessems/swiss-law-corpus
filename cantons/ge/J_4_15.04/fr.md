@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 15.04"
 title: "Règlement sur les collectes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177224/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31582"
 format: "pdf"
 ---
@@ -102,7 +102,7 @@ ont encaissées et ne pénètrent ni dans les établissements publics, ni chez l
 6 Toute infraction(2) aux prescriptions du présent article entraîne, outre l’application des sanctions prévues à l’article 15, l’interdiction de faire appel au concours d’enfants pour une
 vente ultérieure.
 Art. 14(8) Recours
-Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours au Tribunal administratif dans les 30 jours.
+Les décisions prises en application du présent règlement peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (11) dans les 30 jours.
 Art. 15(9) Sanctions
 Indépendamment des sanctions administratives prévues par le présent règlement, les contrevenants sont passibles de l'amende, sans préjudice de plus fortes peines en cas de crime
 ou de délit.
@@ -148,9 +148,11 @@ Entrée en vigueur
 
 17.10.2007
 18.05.2010
+01.01.2011
 
 01.12.2007
 18.05.2010
+01.01.2011
 
 Modifications :
 1. n.t. : 12
@@ -165,3 +167,4 @@ Création du RSG
 a. : 12
 9. n.t. : 1, 3/1, 4/1, 4/3, 6/1, 8/1, 9/1, 10/1, 11/1, 15
 10. n.t. : rectification selon 7C/1, B 2 05 (3/1, 13/1, 13/2)
+11. n.t. : rectification selon 7C/1, B 2 05 (14)
