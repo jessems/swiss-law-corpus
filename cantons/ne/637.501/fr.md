@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.501"
 title: "Arrêté d'exécution des prescriptions fédérales sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60523/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/60524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11453"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ des prescriptions fédérales sur la taxe d'exemption
 de l'obligation de servir (ATEO)
 
 Etat au
-24 mai 2006
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO), du 12
@@ -56,7 +57,9 @@ a) toute modification d'une taxation, quant à son quantum ou quant à sa durée
 notamment toute taxation intermédiaire à laquelle il a été procédé à l'égard
 d'un assujetti sur le plan de l'impôt fédéral direct ou sur celui de l'impôt
 direct cantonal;
-FO 2003 No 33
+o
+
+FO 2003 N 33
 1)
 RS 661
 2)
@@ -106,20 +109,23 @@ qui, en vertu des dispositions régissant l'un de ces impôts, constituent un
 élément du revenu net;
 3. une procédure pour cause de soustraction de l'impôt fédéral direct ou de
 l'impôt direct cantonal.
-Art. 8 Le Tribunal administratif statue sur les recours interjetés en vertu de la
+Art. 85) Le Tribunal cantonal statue sur les recours interjetés en vertu de la
 législation fédérale en matière de taxe d'exemption de l'obligation de servir.
 Art. 9 La procédure de recours est déterminée par la législation fédérale et,
 subsidiairement, par la loi cantonale sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+administratives (LPJA), du 27 juin 19796).
 Art. 10 L'administration cantonale de la taxe militaire est chargée des
 opérations de recouvrement de la taxe.
 Art. 11 Lorsqu'une taxe n'est pas payée dans le second délai supplémentaire
 prévu à l'article 33, alinéa 1, LTEO ou que son recouvrement paraît menacé,
-
 5)
+6)
 
 2
 
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
 
 637.501
@@ -129,7 +135,7 @@ attributions des consulats, pour:
 2. s'opposer à la délivrance ou à la prolongation du passeport, le cas échéant
 au visa ou à d'autres papiers de légitimation;
 3. dénoncer l'assujetti au ministère public.
-Art. 126) 1Le chef ou la cheffe du Département de la justice, de la sécurité et
+Art. 127) 1Le chef ou la cheffe du Département de la justice, de la sécurité et
 des finances statue, sous réserve des attributions des consulats, sur les
 demandes de remise de la taxe, des émoluments de sommation et des autres
 frais.
@@ -149,8 +155,8 @@ Dans cette éventualité, notamment en cas de soustraction d'une taxe dont la
 perception a été omise ou qui a été remboursée ou remise à tort, la décision
 appartient à l'administration cantonale de la taxe militaire, qui dispose des
 moyens d'investigation attribués aux autorités de taxation.
-Art. 15 1Lorsque l'administration cantonale de la taxe militaire estime que les
-conditions requises pour prononcer une peine privative de liberté sont
+Art. 158) 1Lorsque l'administration cantonale de la taxe militaire estime que
+les conditions requises pour prononcer une peine privative de liberté sont
 remplies, elle transmet le dossier au ministère public, qui est chargé de la
 poursuite pénale.
 2
@@ -162,25 +168,10 @@ taxation.
 
 Lorsque l'assujetti qui a fait l'objet d'un prononcé administratif demande à être
 jugé par un tribunal, l'administration cantonale de la taxe militaire transmet le
-dossier au tribunal de police compétent en vertu des dispositions du code de
-procédure pénale et avertit le ministère public dont, sauf décision contraire de
-ce dernier, elle prend la place aux débats. Le prononcé administratif tient lieu
-de réquisition au sens de l'article 178 du code de procédure pénale7).
-Art. 168) 1Sous réserve des dispositions de l'article 55, alinéa 2, OTEO,
+dossier au ministère public.
+Art. 169) 1Sous réserve des dispositions de l'article 55, alinéa 2, OTEO,
 l'administration cantonale de la taxe militaire peut ouvrir simultanément une
 procédure en rappel de taxe et une procédure pénale.
-
-6)
-7)
-8)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RSN 322.0
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
-
-637.501
 2
 
 Cette administration soumet à l'approbation du chef ou de la cheffe du
@@ -190,11 +181,23 @@ qu'elle prend en vertu des articles 15 et 16.
 
 Elle pourvoit elle-même à leur exécution.
 
+7)
+8)
+9)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+3
+
+637.501
 Art. 17 L'administration cantonale de la taxe militaire procède au règlement
 des comptes entre la Confédération et le canton.
 Art. 18 Les motifs et la procédure de récusation sont déterminés par la LPJA.
 Art. 19 L'arrêté d'exécution des prescriptions fédérales sur
-d'exemption du service militaire, du 3 février 19619), est abrogé.
+d'exemption du service militaire, du 3 février 196110), est abrogé.
 Art. 20
 
 la
@@ -210,7 +213,7 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+10)
 
 4
 
