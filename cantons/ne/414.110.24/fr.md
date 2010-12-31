@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.24"
 title: "Règlement concernant la formation de Designer dipl. ES, orientation Design de produit, spécialisation Objets horlogers"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/63977/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/63979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12228"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Règlement
 concernant la formation de Designer dipl. ES, orientation
 Design de produit, spécialisation Objets horlogers
+
+Etat au
+er
+1 janvier 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -88,7 +92,6 @@ disciplinaires
 
 de l'EAA adresse un avertissement à la personne concernée. En cas de
 récidive, l'exclusion peut être prononcée.
-
 2
 
 Les modalités de gestion des absences sont fixées dans des directives
@@ -103,7 +106,6 @@ plusieurs branches.
 Les étudiants au bénéfice d'une dispense d'enseignement d'une branche ou
 de plusieurs branches peuvent être dispensés des évaluations
 correspondantes.
-
 3
 
 Les modalités d'obtention d'une dispense sont fixées par la direction de l'EAA.
@@ -129,12 +131,10 @@ Un stage en entreprise fait partie intégrante du plan d'études détaillé. Ce
 stage se déroule dans une entreprise horlogère disposant d'un département de
 design horloger ou dans une agence de design horloger, en Suisse ou à
 l'étranger. Ce stage fait l'objet d'une évaluation notée.
-
 4
 
 Les modalités du stage en entreprise sont fixées dans des directives arrêtées
 par la direction de l'EAA.
-
 Début, durée et
 Art. 8
 mode de formation
@@ -148,12 +148,10 @@ La formation débute à la rentrée scolaire d'août.
 La durée de la formation s'étend sur deux années scolaires découpées en
 quatre semestres auxquels s'ajoutent douze semaines consacrées à l'examen
 de diplôme.
-
 3
 
 A l'exception du stage en entreprise, la formation se déroule en école à plein
 temps.
-
 4
 
 L'enseignement est dispensé selon un mode de cours continus constitués de
@@ -175,7 +173,6 @@ ES", orientation "Design de produit", spécialisation "Objets horlogers".
 Un plan d'études détaillé fixe les branches enseignées et précise pour
 chacune d'elles la dotation horaire, conformément au "plan d'études cadre du
 design et des arts visuels".
-
 3
 
 Un programme d'enseignement définit les objectifs généraux et le cadre
@@ -193,12 +190,10 @@ orales ou de travaux personnels.
 
 La branche "Atelier central" du plan d'études détaillé fait obligatoirement
 l'objet d'un examen en fin d'année (fin des semestres 2 et 4).
-
 3
 
 La branche "Anglais" du plan d'études détaillé fait obligatoirement l'objet d'une
 certification internationale externe en fin de formation.
-
 4
 
 Les épreuves écrites, les épreuves orales et les travaux personnels ont un
@@ -251,7 +246,6 @@ branches
 
 La moyenne générale semestrielle de toutes les branches s'obtient en
 calculant la moyenne de toutes les moyennes semestrielles de branche.
-
 Moyennes
 annuelles de
 branche
@@ -269,13 +263,11 @@ MAA = (4MNA + NEA) / 5
 MAA : moyenne annuelle de la branche "Atelier central"
 MNA : moyenne des notes obtenues durant l'année dans la branche "Atelier
 central"
-
 NEA : note de l'examen de fin d'année dans la branche "Atelier central"
 3
 
 Dans la branche "Atelier central", cinq notes au minimum sont requises en
 plus de la note de l'examen de fin d'année.
-
 Moyenne générale Art. 16 1Au terme de chaque année (fin des semestres 2 et 4), une moyenne
 annuelle de toutes
 générale annuelle de toutes les branches est calculée sur la base des
@@ -374,7 +366,6 @@ les notes obtenues durant la formation peuvent être prises en compte.
 
 Des directives arrêtées par la direction de l'EAA fixent les composantes et les
 modalités de l'examen de diplôme.
-
 Admission à la
 session de
 l'examen de
@@ -425,7 +416,6 @@ est de 4.0 au moins.
 
 Les pondérations attribuées sont fixées dans des directives arrêtées par la
 direction de l'EAA.
-
 Répétition de
 l'examen de
 diplôme
@@ -481,7 +471,6 @@ entreprise" de 4.0 au moins.
 
 En cas de non-satisfaction à la condition b) ci-dessus, le diplôme est remis au
 moment où la certification internationale est acquise.
-
 3
 
 En cas de non-satisfaction à la condition c) ci-dessus, le diplôme est remis
@@ -489,15 +478,15 @@ lorsque les étudiants sont en mesure d'attester d'une activité professionnelle
 au sein d'une entreprise horlogère disposant d'un département de design
 horloger ou d'une agence de design horloger, d'une durée équivalente au
 double du stage obligatoire en entreprise.
+Titre, orientation et
+spécialisation du
+diplôme
 
 6
 
 414.110.24
-Titre, orientation et Art. 31 1Les étudiants qui ont réuni toutes les conditions d'obtention reçoivent
-spécialisation du
+Art. 31 1Les étudiants qui ont réuni toutes les conditions d'obtention reçoivent
 un diplôme qui les autorise à porter le titre de "Designer diplômée ES" /
-diplôme
-
 "Designer diplômé ES".
 2
 
@@ -529,15 +518,14 @@ TITRE VIII
 Dispositions finales
 Voies de recours
 
-Art. 33 1Les décisions prises en application du présent règlement peuvent
+Art. 334) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, dans les trente jours, en deux exemplaires, auprès du
 Département de l'éducation, de la culture et des sports, puis auprès du
-Tribunal administratif.
+Tribunal cantonal.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
 conclusions et les moyens de preuve éventuels.
-
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979,
@@ -550,5 +538,11 @@ Art. 34 1Le présent règlement entre en vigueur au début de la rentrée scolai
 
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 systématique de la législation neuchâteloise.
+
+4)
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 7
