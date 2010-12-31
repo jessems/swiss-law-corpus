@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/126241/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/126256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -149,39 +149,42 @@ Anwendung der Personalgesetzgebung.
 
 der Staatskanzlei. Sie berät und unterstützt die anderen Direktionen, die Staatskanzlei und die
 Personalverantwortlichen der Kantonsverwaltung in allen Fragen des Personalwesens.
-4 Die Direktionen und die Staatskanzlei vollziehen die regierungsrätliche Personalpolitik in ihrem
+4 Die Direktionen, die Staatskanzlei, das Obergericht, das Verwaltungsgericht und die
 
-Zuständigkeitsbereich. Sie fördern und überwachen insbesondere den zweckmässigen Personaleinsatz
-sowie die Weiterbildung.
+Generalstaatsanwaltschaft vollziehen die regierungsrätliche Personalpolitik in ihrem Zuständigkeitsbereich.
+Sie fördern und überwachen insbesondere den zweckmässigen Personaleinsatz sowie die Weiterbildung.
+[Fassung vom 11. 6. 2009]
 5 Die Vorgesetzten sind für einen zweckmässigen, wirtschaftlichen und sozial verantwortbaren
 
 Personaleinsatz verantwortlich.
-Art. 7
+Art. 7 [Fassung vom 11. 6. 2009]
 Steuerungsinstrumente
-Der Regierungsrat schafft Instrumente zur Überwachung und Steuerung der Personalkosten- und der
 
-Stellenentwicklung.
+Der Regierungsrat und die Justizleitung schaffen Instrumente zur Überwachung und Steuerung der
+Personalkosten und der Stellenentwicklung und stimmen diese aufeinander ab.
 1.3 Mitwirkung und Sozialpartnerschaft
 Art. 8
 Personalverbände
-1 Der Regierungsrat oder die von ihm bestimmten Organisationseinheiten informieren die
+1 Der Regierungsrat oder die von ihm bestimmten Organisationseinheiten sowie die Justizleitung
 
-Personalverbände rechtzeitig über alle wichtigen Personalangelegenheiten, insbesondere über Pläne für
-umfassende Reorganisationen und die Aufhebung von Stellen in grösserem Umfang.
+informieren die Personalverbände rechtzeitig über alle wichtigen Personalangelegenheiten, insbesondere
+über Pläne für umfassende Reorganisationen und die Aufhebung von Stellen in grösserem Umfang.
+[Fassung vom 11. 6. 2009]
 2 Der Regierungsrat oder seine Delegation hört die Personalverbände an, bevor er wesentliche
 
 Bestimmungen über das Arbeitsverhältnis erlässt, ändert oder aufhebt sowie bevor er die jährlichen
 Gehaltsmassnahmen beschliesst.
-3 Eine Delegation des Regierungsrates führt nach Bedarf Gespräche mit den Personalverbänden.
+3 Eine Delegation des Regierungsrates oder der Justizleitung führt nach Bedarf Gespräche mit den
 
+Personalverbänden. [Fassung vom 11. 6. 2009]
 Art. 9
 ... [Aufgehoben am 2. 4. 2008]
-Art. 10
+Art. 10 [Fassung vom 11. 6. 2009]
 Betriebskommissionen
 Für die Behandlung betrieblicher Personalangelegenheiten können die Direktionen, die Staatskanzlei, die
-Anstalten und die Ämter durch Reglement eigene Betriebskommissionen einsetzen. Eine
-Betriebskommission wird auch eingesetzt, wenn es mindestens die Hälfte aller Mitarbeiterinnen und
-Mitarbeiter verlangt.
+Gerichtsbehörden, die Staatsanwaltschaft, die Anstalten und die Ämter durch Reglement eigene
+Betriebskommissionen einsetzen. Eine Betriebskommission wird auch eingesetzt, wenn es mindestens die
+Hälfte aller Mitarbeiterinnen und Mitarbeiter verlangt.
 Art. 11
 Beilegung von kollektiven Arbeitskonflikten
 1 Der Kanton, die Personalverbände sowie die Mitarbeiterinnen und Mitarbeiter streben an,
@@ -222,8 +225,8 @@ Umsetzung solcher Massnahmen mitzuhelfen.
 Gehaltszahlungspflicht.
 2. Begründung, Änderung und Beendigung des Arbeitsverhältnisses
 2.1 Allgemeine Bestimmungen
-Art. 13
 
+Art. 13
 Voraussetzungen für die Begründung eines Arbeitsverhältnisses
 1 Die Begründung eines Arbeitsverhältnisses setzt persönliche und fachliche Eignung voraus.
 2 Weiter gehende Voraussetzungen der besonderen Gesetzgebung bleiben vorbehalten.
@@ -288,8 +291,8 @@ Befristung vorgesehen werden.
 
 werden. Ohne Unterbruch an-einandergereihte befristete Arbeitsverhältnisse, die zusammen über fünf
 Jahre dauern, gelten als ein unbefristetes Arbeitsverhältnis.
-Art. 17 [Fassung vom 2. 4. 2008]
 
+Art. 17 [Fassung vom 2. 4. 2008]
 Abweichende Regelungen für Personalkategorien
 Der Regierungsrat kann in begründeten Fällen für bestimmte Personalkategorien von diesem Gesetz
 abweichende Regelungen erlassen, namentlich für Personal in Ausbildung sowie für Praktikantinnen und
@@ -306,6 +309,9 @@ die Bemessung des Gehalts, die Regelung von Nebenbeschäftigung, Ferien und Urla
 ist, sind es die Direktionen oder die Staatskanzlei im Einvernehmen mit der zuständigen Stelle der
 Finanzdirektion. Der Arbeitsvertrag wird im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion
 abgeschlossen, wenn die Finanzdirektion betroffen ist.
+4 Das Obergericht, das Verwaltungsgericht oder die Generalstaatsanwaltschaft sind in ihrem jeweiligen
+
+Bereich zuständig für den Abschluss punktuell abweichender Arbeitsverträge. [Eingefügt am 11. 6. 2009]
 Art. 19
 Anstellungsbehörde [Fassung vom 2. 4. 2008]
 1 Anstellungsbehörden sind der Regierungsrat, die Justizleitung, das Obergericht, das
@@ -316,23 +322,18 @@ Rechtspersönlichkeit. [Fassung vom 11. 6. 2009]
 2 Der Regierungsrat kann seine Befugnis auf die Direktionen und die Staatskanzlei übertragen. Diese
 
 können die Befugnis durch Verordnung an ihnen unterstellte Organisationseinheiten übertragen.
-3 Das Obergericht kann seine Befugnis auf die erstinstanzlichen Gerichte übertragen.
+3 Das Obergericht kann seine Befugnis auf die Regionalgerichte [Fassung vom 11. 6. 2009] übertragen.
 
 Art. 20
 Aufsichtsbehörde
 1 Aufsichtsbehörde ist in der Regel die Anstellungsbehörde [Fassung vom 2. 4. 2008] .
-2 Aufsichtsbehörden sind jedoch
+2 Aufsichtsbehörden sind jedoch die Direktionen bzw. die Staatskanzlei, wenn die Anstellungsbehörde
 
-a
+eine unterstellte Organisationseinheit ist. [Fassung vom 11. 6. 2009]
+3 Artikel 13 des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der
 
-die Direktionen bzw. die Staatskanzlei, wenn die Anstellungsbehörde [Fassung vom 2. 4. 2008]
-eine unterstellte Organisationseinheit ist, sowie
-
-b
-
-die Abteilungen des Obergerichts bzw. des Verwaltungsgerichts für ihre Angestellten. [Fassung
-vom 2. 4. 2008]
-
+Staatsanwaltschaft (GSOG [BSG 161.1]) bezeichnet die Aufsichtsbehörden der Gerichtsbehörden und der
+Staatsanwaltschaft. [Eingefügt am 11. 6. 2009]
 Art. 21
 Stellenbesetzung
 1 Der Regierungsrat regelt das Verfahren für die Besetzung offener Stellen.
@@ -351,12 +352,12 @@ weiteren Probezeit einen Monat.
 3 Die Probezeit dauert unter Vorbehalt von Absatz 4 höchstens sechs Monate. Erfolgt während der
 
 Probezeit keine Kündigung, wird das Arbeitsverhältnis definitiv.
+
 4 Verkürzt sich die Beurteilungszeit infolge Abwesenheit vom Arbeitsplatz, kann die Anstellungsbehörde
 
 [Fassung vom 2. 4. 2008] die Probezeit entsprechend verlängern.
 
 2.2.2 Änderung des Arbeitsverhältnisses
-
 Art. 23
 1 Die Anstellungsbehörde kann den Angestellten unter Beibehaltung des bisherigen Gehalts
 
@@ -420,12 +421,14 @@ werden.
 Abgangsentschädigung (Art. 32), wobei die Abgangsentschädigung den gesetzlich vorgesehenen
 Maximalbetrag nicht überschreiten darf. Überdies können Beiträge an die Kosten einer externen
 Unterstützung bei der beruflichen Neuorientierung gewährt werden.
+
 3 Soweit nicht der Regierungsrat als Anstellungsbehörde für den Abschluss der Austrittsvereinbarung
 
 zuständig ist, sind es die Direktionen oder die Staatskanzlei im Einvernehmen mit der zuständigen Stelle
-der Finanzdirektion. Die Austrittsvereinbarung wird im Einvernehmen mit der Justiz-, Gemeinde- und
-Kirchendirektion abgeschlossen, wenn die Finanzdirektion betroffen ist.
-
+der Finanzdirektion sowie für ihren jeweiligen Bereich das Obergericht, das Verwaltungsgericht, die
+übrigen verwaltungsunabhängigen Verwaltungsjustizbehörden und die Generalstaatsanwaltschaft. Die
+Austrittsvereinbarung wird im Einvernehmen mit der Justiz-, Gemeinde- und Kirchendirektion
+abgeschlossen, wenn die Finanzdirektion betroffen ist. [Fassung vom 11. 6. 2009]
 Art. 28
 Kündigung zur Unzeit
 1 Nach Ablauf der Probezeit darf die Anstellungsbehörde [Fassung vom 2. 4. 2008] das Arbeitsverhältnis
@@ -498,6 +501,7 @@ wird und die oder der Angestellte nicht im Sinn von Artikel 23 versetzt werden k
 
 und Entlassungen infolge Aufhebung von Stellen nach Möglichkeit zu vermeiden oder durch Finanzierung
 von flankierenden Massnahmen sozial verträglich zu gestalten.
+
 Art. 31
 Zumutbarkeit
 1 Eine andere Stelle ist zumutbar, wenn folgende Voraussetzungen kumulativ erfüllt sind:
@@ -567,11 +571,11 @@ Bei Kündigung des Arbeitsverhältnisses nach Artikel 30 gelten Personen als unv
 wenn ihnen keine andere zumutbare Stelle im Sinn von Artikel 31 angeboten worden ist.
 Art. 35
 Vorsorgerechtliche Verschuldensfeststellung
+
 1 Kündigt die Anstellungsbehörde [Fassung vom 2. 4. 2008] das Arbeitsverhältnis, wird festgestellt, ob die
 
 Entlassung im Sinn der Anspruchsvoraussetzungen für besondere vorsorgerechtliche Leistungen bzw. für
 die Abgangsentschädigung unverschuldet ist oder nicht. Diese Feststellung ist für die Vorsorgeeinrichtung
-
 unter Vorbehalt des Entscheides der BVG-Rechtspflegeinstanzen verbindlich.
 2 Zuständig für die Verschuldensfeststellung ist die Direktion oder die Staatskanzlei im Einvernehmen mit
 
@@ -582,6 +586,9 @@ Kirchendirektion festgestellt, wenn die Finanzdirektion betroffen ist.
 
 Die zuständige Behörde gemäss Absatz 2 kann den Entscheid der Verschuldensfeststellung an den
 Regierungsrat überweisen, wenn das Verschulden verwaltungsintern umstritten ist.
+4 Die übrigen Anstellungsbehörden nach Artikel 19 stellen das Verschulden zusammen mit der Kündigung
+
+fest. [Eingefügt am 11. 6. 2009]
 Art. 36
 Finanzierung der Kosten
 Der Kanton ersetzt der BPK bzw. der BLVK die aus den besonderen Rentenansprüchen nach Artikel 33
@@ -590,45 +597,50 @@ Mehraufwand.
 2.3 Arbeitsverhältnis der hauptamtlichen Behördenmitglieder und der Geistlichen
 Art. 37
 Wahlorgane, Amtsdauer
-1 Wahlorgane der hauptamtlichen Behördenmitglieder sind das Volk, der Grosse Rat oder das
+1 Wahlorgane der hauptamtlichen Behördenmitglieder sind das Volk oder der Grosse Rat [Fassung vom
 
-Obergericht. Die Wahlorgane der Geistlichen werden durch die besondere Gesetzgebung bestimmt.
+11. 6. 2009]. Die Wahlorgane der Geistlichen werden durch die besondere Gesetzgebung bestimmt.
 2 Das Arbeitsverhältnis der hauptamtlichen Behördenmitglieder wird unter Vorbehalt abweichender
 
 gesetzlicher Regelungen auf eine Amtsdauer von vier Jahren begründet. Erfolgt die Wahl während der
 Amtsdauer, so gilt sie bis zu deren Ablauf.
 Art. 38
 Aufsichtsbehörde
-1 Aufsichtsbehörden über die hauptamtlichen Behördenmitglieder sind
+1 Aufsichtsbehörden über die hauptamtlichen Behördenmitglieder sind [Absatz 1 Fassung vom 11. 6. 2009]
 
 a
 
-die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts, des
-Verwaltungsgerichts, der übrigen verwaltungsunabhängigen Verwaltungsjustizbehörden und für
-die Generalprokuratorin oder den Generalprokurator,
+die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts und des
+Verwaltungsgerichts sowie für die Generalstaatsanwältin oder den Generalstaatsanwalt und die
+stellvertretenden Generalstaatsanwältinnen und Generalstaatsanwälte,
 
 b
 
-das Obergericht oder dessen Abteilungen für die Mitglieder der erstinstanzlichen Gerichte, der
-Untersuchungsbehörden und der Staatsanwaltschaft, soweit es ihre Funktionen als Organe der
-Rechtspflege betrifft,
+das Obergericht für die hauptamtlichen Behördenmitglieder des kantonalen
+Zwangsmassnahmengerichts, des Wirtschaftsstrafgerichts, des Jugendgerichts und der
+regionalen Gerichtsbehörden,
 
 c
 
-die Oberaufsichtskommission des Grossen Rates für die Staatsschreiberin oder den
-Staatsschreiber, für die Ratssekretärin oder den Ratssekretär und für die Beauftragte oder den
-Beauftragten für Datenschutz, [Fassung vom 31. 3. 2008]
+das Verwaltungsgericht für die Mitglieder der übrigen verwaltungsunabhängigen
+Verwaltungsjustizbehörden,
 
 d
+
+die Oberaufsichtskommission des Grossen Rates für die Staatsschreiberin oder den
+Staatsschreiber, für die Ratssekretärin oder den Ratssekretär und für die Beauftragte oder den
+Beauftragten für Datenschutz,
+
+e
 
 die Finanzkommission [Fassung vom 19. 1. 2009] des Grossen Rates für die Vorsteherin oder den
 Vorsteher der Finanzkontrolle,
 
-e
+f
 
 der Regierungsrat für die übrigen durch das Volk gewählten Personen,
 
-f
+g
 
 die durch die besondere Gesetzgebung bezeichneten Behörden.
 
@@ -638,14 +650,13 @@ Kirchendirektion.
 Art. 39
 Beendigung mit Ablauf der Amtsdauer
 1 Das Arbeitsverhältnis endet mit Ablauf der Amtsdauer.
-2 Wenn das Obergericht ein hauptamtliches Behördenmitglied nicht wieder zu wählen gedenkt, setzt es
 
-die davon betroffene Person mindestens sechs Monate vor Ablauf der Amtsdauer unter Angabe der
-Gründe in Kenntnis. Die fristgerechte Ankündigung ist Voraussetzung für die Gültigkeit einer
-Nichtwiederwahl.
+2 Wenn die Justizkommission gedenkt, dem Grossen Rat die Nichtwiederwahl eines hauptamtlichen
+
+Behördenmitglieds vorzuschlagen, setzt sie die davon betroffene Person vor Ablauf der Amtsdauer unter
+Angabe der Gründe in Kenntnis. [Fassung vom 11. 6. 2009]
 Art. 40
 Rücktritt während der Amtsdauer
-
 Hauptamtliche Behördenmitglieder und Geistliche, die während der Amtsdauer zurücktreten wollen,
 haben mindestens drei Monate vor dem gewünschten Austrittstermin bei der Aufsichtsbehörde den
 Rücktritt einzureichen. Die Aufsichtsbehörde entscheidet über dessen Annahme. Er ist zu gewähren, wenn
@@ -656,11 +667,11 @@ Abberufung von Behördenmitgliedern
 1 Die Beendigung des Arbeitsverhältnisses während der Amtsdauer erfolgt mit Urteil des
 
 Abberufungsgerichts auf Antrag der zuständigen Behörde.
-2 Als Abberufungsgericht amtet für die Mitglieder und Ersatzmitglieder des Verwaltungsgerichts, die
+2 Als Abberufungsgericht amtet für die Mitglieder des Verwaltungsgerichts, des kantonalen
 
-Mitglieder des Schiedsgerichts in Sozialversicherungsstreitigkeiten, die Mitglieder der erstinstanzlichen
-Gerichte, die Untersuchungsbehörden sowie die Mitglieder der Staatsanwaltschaft das Obergericht. In
-allen anderen Fällen ist das Verwaltungsgericht zuständig.
+Zwangsmassnahmengerichts, des Wirtschaftsstrafgerichts, des Jugendgerichts und der regionalen
+Gerichtsbehörden das Obergericht. In allen anderen Fällen ist das Verwaltungsgericht zuständig. [Fassung
+vom 11. 6. 2009]
 3 Die Behörde nach Absatz 4 beantragt die Abberufung, wenn Unfähigkeit, dauerhaft ungenügende
 
 Leistungen, schwere oder wiederholte Pflichtverletzung oder ein anderer wichtiger Grund die Fortsetzung
@@ -669,19 +680,8 @@ der Amtsführung unzumutbar machen.
 
 a
 
-die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts und des
-Verwaltungsgerichts, für die Mitglieder der erstinstanzlichen Gerichte, für die Generalprokuratorin
-oder den Generalprokurator, für die Untersuchungsrichterinnen und -richter, für die
-Prokuratorinnen und Prokuratoren, für die Jugendgerichtspräsidentinnen und -präsidenten, für
-die Jugendstaatsanwältinnen und -anwälte, für die Mitglieder des Schiedsgerichts in
-Sozialversicherungsstreitigkeiten, für die vollamtlichen Richterinnen und Richter sowie die
-Mitglieder der Steuerrekurskommission, für die Präsidentin, den Präsidenten und die Mitglieder
-[Fassung 22. 11. 2007] , der Enteignungsschätzungskommission, der
-Bodenverbesserungskommission und der Rekurskommission für Massnahmen gegenüber
-Fahrzeugführern, für die Ersatzrichterinnen und -richter des Obergerichts und des
-Verwaltungsgerichts, für die nebenamtlichen Richterinnen und Richter sowie für die Präsidentin
-oder den Präsidenten und die Mitglieder der Rekurskommission für fürsorgerische
-Freiheitsentziehungen,
+die Justizkommission des Grossen Rates für die Mitglieder der Gerichtsbehörden und der
+Staatsanwaltschaft gemäss GSOG, [Fassung vom 11. 6. 2009]
 
 b
 
@@ -721,6 +721,7 @@ Besondere Lastenverteilung bei Geistlichen
 Kanton die von ihm gemäss Artikel 32 ausgerichtete Abgangsentschädigung oder den von ihm gemäss
 Artikel 36 geleisteten Ersatz der Mehrleistungen der BPK ganz oder teilweise zurück. [Fassung vom 2. 4.
 2008]
+
 2 Der Regierungsrat legt den durch die Kirchgemeinde dem Kanton zu erstattenden Anteil fest.
 
 3. Allgemeine Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter
@@ -773,7 +774,6 @@ Kostenersatz
 
 gezogen, übernimmt der Arbeitgeber auf Gesuch hin die Gerichts- und Anwaltskosten ganz oder teilweise
 nach Massgabe des Verschuldens.
-
 2 Die Gerichts- oder Anwaltskosten können als Vorschuss geleistet werden.
 
 Art. 52
@@ -831,9 +831,9 @@ Amtsgeheimnis, Aussagen vor Gericht
 1 Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, über die Angelegenheiten zu schweigen, die ihnen
 
 in ihrer dienstlichen Stellung zur Kenntnis gelangen und die ihrer Natur nach oder nach besonderer
-
 Vorschrift geheim zu halten sind. Diese Verpflichtung bleibt auch nach Beendigung des
 Arbeitsverhältnisses bestehen.
+
 2 Über diese Angelegenheiten dürfen Mitarbeiterinnen und Mitarbeiter vor Gerichten, vor andern
 
 verwaltungsunabhängigen Justizbehörden, in erstinstanzlichen Verwaltungsverfahren sowie im
@@ -910,8 +910,8 @@ anzunehmen oder sich versprechen zu lassen.
 4.1 Gehalt
 4.1.1 Allgemeine Bestimmungen
 Art. 62
-
 Gehaltsanspruch
+
 1 Die Mitarbeiterinnen und Mitarbeiter haben während der Dauer des Arbeitsverhältnisses Anspruch auf
 
 ein Gehalt und gegebenenfalls auf Zulagen.
@@ -986,8 +986,8 @@ Unterhaltsleistungen erhalten, die auf Vertrag oder Urteil beruhen, werden diese
 bisherigen Umfang längstens drei Monate weiter ausgerichtet.
 4.1.2 Gehaltssystem
 Art. 68
-
 Gehaltsbestandteile
+
 1 Das Gehalt setzt sich zusammen aus dem Grundgehalt und einem individuell festgelegten
 
 Gehaltsbestandteil.
@@ -1047,7 +1047,6 @@ Genereller Gehaltsaufstieg
 
 Kaufkraft, anheben. Er berücksichtigt dabei die Verhältnisse auf dem Arbeitsmarkt, die
 Teuerungsentwicklung und die Finanzlage des Kantons.
-
 2 Auf den generellen Gehaltsaufstieg besteht kein Anspruch.
 
 Art. 75
@@ -1107,16 +1106,16 @@ Regierungsrat oder durch die von ihm ermächtigte Organisationseinheit festgeleg
 4.1.4 Sonderregelungen
 Art. 81
 Gerichtsbehörden
-1 Die Mitglieder des Obergerichts, die Mitglieder des Verwaltungsgerichts, die vollamtlichen Richterinnen
+1 Die Mitglieder des Obergerichts, des Verwaltungsgerichts, die Präsidentin oder der Präsident sowie die
 
-und Richter [Fassung vom 22. 11 .2007] der Steuerrekurskommission, die Generalprokuratorin oder der
-Generalprokurator sind in der höchsten Gehaltsklasse eingereiht.
+Vizepräsidentin oder der Vizepräsident der Steuerrekurskommission, die Generalstaatsanwältin oder der
+Generalstaatsanwalt sind in der höchsten Gehaltsklasse eingereiht. [Fassung vom 11. 6. 2009]
 2 Die Präsidentin oder der Präsident des Obergerichts bzw. des Verwaltungsgerichts erhalten eine
 
 jährliche Zulage von 4000 Franken. Der Regierungsrat kann diesen Betrag der Teuerung anpassen.
-
 Art. 82
 Staatsschreiberin oder Staatsschreiber
+
 1 Die Staatsschreiberin oder der Staatsschreiber ist in der höchsten Gehaltsklasse eingereiht.
 2 Sie oder er erhält eine persönliche Aufwandentschädigung von jährlich 5000 Franken. Der
 
@@ -1183,9 +1182,9 @@ Aufgaben oder für die länger dauernde Vertretung eine funktionsbezogene Zulage
 2 Der Regierungsrat regelt die Höhe und die Voraussetzungen zur Gewährung der Zulagen durch
 
 Verordnung.
-
 4.2.4 Arbeitsmarktzulage
 Art. 88
+
 1 Lassen sich Anstellungen bei Angehörigen bestimmter Berufsgruppen oder einzelner Funktionen auf
 
 Grund der Arbeitsmarktlage nur durch entsprechende Erhöhung des Gehalts weiterführen oder neu
@@ -1245,9 +1244,9 @@ nachgewiesen ist.
 5 Der Regierungsrat regelt das Nähere durch Verordnung. Er regelt namentlich die Zuständigkeiten sowie
 
 die Form und die Modalitäten der Rückzahlungsverpflichtung.
-
 4.5 Vergünstigungen und weitere Leistungen [Fassung vom 2. 4. 2008]
 Art. 93a [Eingefügt am 2. 4. 2008]
+
 Vergünstigungen
 1 Der Regierungsrat kann den Mitarbeiterinnen und Mitarbeitern Vergünstigungen zukommen lassen,
 
@@ -1303,9 +1302,9 @@ Alter, Tod und Invalidität.
 
 werden.
 6. Haftung
-
 Art. 100
 Staatshaftung
+
 1 Der Kanton haftet für den Schaden, den die Mitarbeiterinnen und Mitarbeiter und die nebenamtlich
 
 Tätigen in Ausübung ihrer amtlichen Tätigkeit Dritten widerrechtlich zugefügt haben.
@@ -1367,10 +1366,10 @@ und im Doppel einzureichen.
 
 Art. 104a [Eingefügt am 10. 4. 2008]
 2. bei Ansprüchen gegen Organisationen oder Personen ausserhalb der Kantonsverwaltung
-
 1 Hat sich der anspruchsbegründende Sachverhalt im Rahmen der Aufgabenerfüllung einer Organisation
 
 oder Person gemäss Artikel 101 ereignet, so sind Begehren auf Schadenersatz oder Genugtuung an die
+
 jeweilige Organisation oder Person zu richten. Diese erlässt eine Verfügung.
 2 Gegen die Verfügung kann beim Verwaltungsgericht Beschwerde nach den Vorschriften des VRPG
 
@@ -1384,11 +1383,8 @@ Klage beim Verwaltungsgericht geltend zu machen. Vorbehalten bleibt Absatz 2.
 2 Entsprechende Ansprüche aus der Amtstätigkeit von Mitgliedern des Verwaltungsgerichts sind durch
 
 Klage beim Obergericht geltend zu machen.
-3 Auf eine Klage darf erst eingetreten werden, wenn sich die Klägerin oder der Kläger vorgängig erfolglos
-
-an den Regierungsrat gewandt hat oder wenn dieser das Begehren nicht innert 90 Tagen seit Einreichung
-beantwortet hat.
-4 Das Forderungsbegehren an den Regierungsrat unterbricht die Verjährung.
+3 ... [Aufgehoben am 11. 6. 2009]
+4 ... [Aufgehoben am 11. 6. 2009]
 
 Art. 105
 Ergänzende und konkurrierende Vorschriften
@@ -1433,11 +1429,11 @@ Verfahren
 2 Beschwerden gegen die Kündigung von Arbeitsverhältnissen und gegen die vorläufige Einstellung
 
 haben keine aufschiebende Wirkung, ausser die instruierende Behörde ordne sie an.
-
 3 ... [Aufgehoben am 10. 4. 2008]
 
 8. Vollzug
 Art. 109
+
 Verordnung des Regierungsrates
 1 Der Regierungsrat erlässt die Ausführungsbestimmungen.
 2 Er kann Regelungsbefugnisse, die ihm durch dieses Gesetz übertragen sind, ganz oder teilweise an die
@@ -1498,10 +1494,10 @@ Bis zum Erlass einer Regelung gemäss Artikel 80 werden die nebenamtlich tätige
 bisherigen Vorschriften entschädigt
 Art. 114
 Hängige Verfahren
-
 Hängige Verfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt. Die
 Rechtsmittel richten sich nach neuem Recht.
 Art. 115
+
 Umsetzung des Ergebnisses der Volksabstimmung vom 28. November 2004
 1. Für den Fall, dass der am 16. April 2004 eingereichte «Volksvorschlag für ein gerechtes Lohnsystem»
 in der Volksabstimmung angenommen wird, tritt Artikel 72 mit folgendem Wortlaut in Kraft:
@@ -1559,10 +1555,11 @@ Folgende Erlasse werden geändert:
 und Mann (EG GIG) [BSG 152.072]:
 3. Gesetz vom 30. Juni 1993 über die bernische Pensionskasse (BPKG) [BSG 153.41]:
 4. Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21]:
-
 5. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
-(GOG) [BSG 161.1]:
+(GOG) [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft; BSG 161.1]:
 6. Gemeindegesetz vom 16. März 1998 (GG) [BSG 170.11]:
+
 7. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen [BSG 410.11]:
 8. Gesetz vom 19. Februar 1990 über die Schifffahrt und die Besteuerung der Schiffe
 (Schifffahrtsgesetz): [BSG 767.1]
@@ -1739,10 +1736,10 @@ Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
 BAG 08–108, in Kraft am 1. 1. 2009
 III.
 Übergangsbestimmung
-
 1. Vor dem 31. Dezember 2008 mit Verfügung begründete Arbeitsverhältnisse werden ohne
 weiteres nach neuem Recht weitergeführt. Sie werden jedoch durch einen öffentlich-rechtlichen
 Vertrag ersetzt, wenn sie eine Änderung erfahren.
+
 2. Mitarbeitende, die mit der Neuregelung dieses Gesetzes für Familien- und Betreuungszulage ab
 1. Januar 2009 gegenüber der bisherigen Regelung für Kinder- und Betreuungszulage
 schlechtergestellt werden, haben für ihre vor dem 1. Januar 2009 geborenen Kinder Anspruch
@@ -1759,4 +1756,4 @@ Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
 über den Grossen Rat, BAG 09–86 (II.), in Kraft am 1. 6. 2010
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
-am 1. 6. 2010
+am 1. 6. 2010 (Art. 19) bzw. 1. 1. 2011; RRB Nr. 591 vom 21. 4. 2010; BAG 10–44
