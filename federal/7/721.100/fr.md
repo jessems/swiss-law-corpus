@@ -4,8 +4,8 @@ sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
 title: "Loi fédérale du 21 juin 1991 sur l'aménagement des cours d'eau (Loi sur l’aménagement des cours d’eau, LACE)"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20080801-fr-pdf-a.pdf"
+version: "2011-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20110101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ sur l’aménagement des cours d’eau
 
 721.100
 
-du 21 juin 1991 (Etat le 1er août 2008)
+du 21 juin 1991 (Etat le 1er janvier 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 24 et 24bis de la constitution1
+vu les art. 24 et 24bis de la constitution1,
 vu le message du Conseil fédéral du 25 mai 19882,
 arrête:
 
@@ -59,8 +59,8 @@ d’autres domaines, globalement et dans leur interaction.
 
 RO 1993 234
 1
-[RS 1 3; RO 1976 715]. Aux dispositions mentionnées correspond actuellement l’art. 76
-de la Cst. du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1976 715]. Aux disp. mentionnées correspond actuellement l’art. 76 de la
+Cst. du 18 avr. 1999 (RS 101).
 2
 FF 1988 II 1293
 
@@ -69,7 +69,7 @@ FF 1988 II 1293
 721.100
 Art. 4
 
-Travaux publics
+Police des eaux et économie hydraulique
 
 Exigences
 
@@ -79,12 +79,9 @@ tenus de façon à maintenir la protection contre les crues à un niveau constan
 particulier en ce qui concerne la capacité d’écoulement.
 2 Lors d’interventions dans les eaux, leur tracé naturel doit être autant que possible
 
-respecté ou, à défaut, reconstitué. Les eaux et les rives doivent être aménagées de
-façon à ce que:
-a.
-
-elles puissent accueillir une faune et une flore diversifiées;
-
+respecté ou, à défaut, reconstitué. Les eaux et l’espace réservé aux eaux doivent être
+aménagés de façon à ce que:3
+a.4 ils puissent accueillir une faune et une flore diversifiées;
 b.
 
 les interactions entre eaux superficielles et eaux souterraines soient maintenues autant que possible;
@@ -112,7 +109,7 @@ Section 3
 
 Prestations financières de la Confédération
 
-Art. 63
+Art. 65
 
 Indemnités afférentes aux mesures de protection contre les crues
 
@@ -122,44 +119,46 @@ Indemnités afférentes aux mesures de protection contre les crues
 inhérents à l’eau.
 2 Elle accorde des indemnités notamment pour:
 
+a.
+
 3
+4
+5
 
 2
 
-a.
-
 la construction, la remise en état et le remplacement d’ouvrages et d’installations de protection;
 
+Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur
+depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur
+depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
+financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+
+Aménagement des cours d’eau. LF
+
 b.
+
+721.100
 
 l’établissement de cadastres et de cartes des dangers, l’aménagement et
 l’exploitation de stations de mesures ainsi que la mise sur pied de services
 d’alerte, pour assurer la sécurité des agglomérations et des voies de communication.
 
-Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
-
-Aménagement des cours d’eau – LF
-
-Art. 74
-
-721.100
-
-Aides financières pour la revitalisation des eaux
-
-Dans les limites des crédits alloués, la Confédération peut accorder des aides financières destinées à revitaliser des eaux auxquelles des ouvrages ont porté atteinte.
-Art. 85
+Art. 76
+Art. 87
 
 Forme des contributions
 
-1 La Confédération alloue aux cantons les aides financières et les indemnités sous la
+1 La Confédération alloue les indemnités aux cantons sous la forme de contributions
 
-forme de contributions globales, sur la base de conventions-programmes.
-2 Des indemnités et des aides financières peuvent être allouées individuellement aux
+globales, sur la base de conventions-programmes.
+2 Des indemnités peuvent être allouées aux cantons au cas par cas pour des projets
 
-cantons, pour des projets particulièrement onéreux.
-Art. 96
+particulièrement onéreux.
+Art. 98
 
 Conditions d’allocation des contributions
 
@@ -171,7 +170,7 @@ bon rapport entre les coûts et l’utilité.
 
 Conseil fédéral règle les conditions et édicte des dispositions concernant
 notamment le montant des contributions et les dépenses imputables.
-Art. 107
+Art. 109
 
 Mise à disposition des fonds
 
@@ -187,32 +186,28 @@ disposition par le biais d’arrêtés de crédit spéciaux.
 importants sur une période prolongée sont soumis à l’Assemblée fédérale dans un
 message spécial.
 
-4
-
-5
-
 6
-
 7
+8
 
+9
+
+Abrogé par le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), avec effet au
+1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur
+depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
 Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
-Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 3
 
 721.100
 
-Travaux publics
+Police des eaux et économie hydraulique
 
 Section 4
 
@@ -270,27 +265,27 @@ Cantons
 
 Les cantons effectuent les autres relevés nécessaires à l’exécution de la présente loi
 et en communiquent les résultats aux services fédéraux compétents.
-
-4
-
-Aménagement des cours d’eau – LF
-
 Art. 15
-
-721.100
 
 Répartition des frais
 
 Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans
 celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral de l’environnement, des
-transports, de l’énergie et de la communication8 (département) tranche lorsque les
+
+4
+
+Aménagement des cours d’eau. LF
+
+721.100
+
+transports, de l’énergie et de la communication10 (département) tranche lorsque les
 intéressés ne parviennent pas à s’entendre.
 
 Section 6
 
 Procédure
 
-Art. 169
+Art. 1611
 
 Voies de droit
 
@@ -305,7 +300,7 @@ l’exécution de la présente loi l’exige, les cantons peuvent exercer le dro
 d’expropriation ou le conférer à des tiers.
 2 Dans leurs prescriptions d’exécution, les cantons peuvent déclarer la loi fédérale
 
-du 20 juin 1930 sur l’expropriation10 applicable. Ils prévoient que:
+du 20 juin 1930 sur l’expropriation12 applicable. Ils prévoient que:
 a.
 
 le gouvernement cantonal statue sur les oppositions non réglées;
@@ -326,30 +321,8 @@ Art. 18
 
 Abrogation et modification du droit en vigueur
 
-1. Les art. 1 à 3, 4 à 12 et 13 de la loi fédérale du 22 juin 187711
-sur la police des eaux sont abrogés.
-2. La loi fédérale du 22 juin 1877 sur la police des eaux est modifiée comme il suit:
-Art. 12bis
-...
-8
-9
-10
-11
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. 66 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-RS 711
-RS 721.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-5
-
-721.100
-
-Travaux publics
-
-Art. 1912
+…13
+Art. 1914
 Art. 20
 
 Référendum et entrée en vigueur
@@ -357,13 +330,30 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199313
-
+10
+11
 12
 13
+14
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+Nouvelle teneur selon le ch. 66 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+RS 711
+Les mod. peuvent être consultées au RO 1993 234.
+Abrogé par le ch. II 29 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+
+5
+
+721.100
+Date de l’entrée en vigueur: 1er janvier 199315
+
+15
 
 6
 
-Abrogé par le ch. II 29 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-ACF du 13 janv. 1993 (RO 1993 239)
+ACF du 13 janv. 1993
+
+Police des eaux et économie hydraulique
