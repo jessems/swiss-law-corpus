@@ -1,207 +1,453 @@
 ---
 jurisdiction: "ZG"
 number: "531.1"
-title: "Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz und über die baulichen Massnahmen im Zivilschutz"
+title: "Einführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/107170/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/107190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20308"
 format: "pdf"
 ---
 
+Kanton Zug
+
 531.1
 
-Einführungsgesetz zu den Bundesgesetzen
-über den Zivilschutz und über die baulichen
-Massnahmen im Zivilschutz
-vom 25. März 19651)
+Einführungsgesetz zum Bundesgesetz über den
+Bevölkerungsschutz und den Zivilschutz
+(EG BZG)
+Vom 30. September 2010 (Stand 1. Januar 2011)
+
 Der Kantonsrat des Kantons Zug,
-zur Einführung des Bundesgesetzes über den Zivilschutz vom 23. März 19622)
-und des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz vom
-4. Oktober 19633), gestützt auf § 41 Bst. b der Kantonsverfassung4),
+gestützt auf Art. 75 Abs. 3 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungsschutz- und Zivilschutzgesetz;
+BZG) vom 4. Oktober 20021), die Verordnung über den Zivilschutz (Zivilschutzverordnung; ZSV)2), die Verordnung vom 5. Dezember 2003 über die
+ärztliche Beurteilung der Schutzdienstpflichtigen (VABS)3) sowie auf
+§ 41 Bst. b) der Kantonsverfassung4),
 beschliesst:
-I. Zuständigkeit
-§1
-1. Im Allgemeinen
+
+1. Allgemeine Bestimmungen
+§ 1
+Gegenstand
 1
-Zuständige kantonale Behörde für die Vollziehung der beiden Bundesgesetze ist, soweit dieses Gesetz nichts anderes vorschreibt, der Regierungsrat.
+Dieses Gesetz vollzieht das Bundesgesetz über den Bevölkerungsschutz
+und den Zivilschutz in den Belangen des Zivilschutzes.
+§ 2
+Zuständigkeit
+1
+Der Kanton trägt die Kosten für die Ausbildung, den Einsatz, das Material
+und die Einrichtungen sowie die vom Zivilschutz ständig genutzten Anlagen
+in den Gemeinden.
 2
-Der Regierungsrat kann auf dem Wege der Verordnung bestimmte Aufgaben der Sicherheitsdirektion5) oder, soweit es in der Natur der Aufgabe liegt,
-einer andern Direktion zur erstinstanzlichen Behandlung übertragen.
-3
-Der Sicherheitsdirektion5) ist das Amt für Zivilschutz und Militär6) unterstellt, dessen Aufgaben der Regierungsrat in einer Verordnung7) regelt.
-GS 19, 45
+Für die Ausbildung des Zivilschutzes führt der Kanton das Ausbildungszentrum Schönau in Cham.
+
+1)
+2)
+3)
+4)
+
 SR 520.1
-3)
-SR 520.2
-4)
+SR 520.11
+SR 520.15
 BGS 111.1
+
+GS 30, 755
+
+1
+
+531.1
+2. Schutzdienst
+§ 3
+Ärztliche Beurteilung der Dienstfähigkeit
+1
+Das Amt für Zivilschutz und Militär bezeichnet Vertrauensärztinnen und
+Vertrauensärzte gemäss Verordnung über die ärztliche Beurteilung von
+Schutzdienstpflichtigen5).
+2
+Vertrauensärztinnen und Vertrauensärzte stellen ihren Aufwand beim Amt
+für Zivilschutz in Rechnung. Die Entschädigung richtet sich nach den Ansätzen der Militärversicherung.
+§ 4
+Übernahme von Kader- und Spezialistenfunktionen
+1
+Zur Abklärung ihrer Befähigung können Schutzdienstpflichtige, die für
+Kader oder Spezialistenfunktionen vorgesehen sind, Eignungstests unterzogen werden. Die Zivilschutzkommandantin oder der Zivilschutzkommandant weist die Schutzdienstpflichtigen den entsprechenden Organisationen
+zur Abklärung zu.
+2
+Diese Schutzdienstpflichtigen sind verpflichtet, Auskünfte über ihre Person (Straf- und evtl. Betreibungsregisterauszüge) sowie Referenzen beizubringen.
+3
+Sie können die Zivilschutzkommandantin oder den Zivilschutzkommandanten schriftlich ermächtigen, Registerauszüge, Referenzen und personenbezogene Informationsberichte einzuholen. Die Kosten gehen zu Lasten des
+Kantons.
+§ 5
+Massnahme bei Störung von Diensten
+1
+Angehörige des Zivilschutzes oder Dritte, die in schwerwiegender Weise
+Ausbildungsdienste oder Einsätze stören, können von der Einheitskommandantin oder vom Einheitskommandanten weggewiesen werden.
+2
+Wer sich der Wegweisung widersetzt, kann mit polizeilicher Gewalt weggeführt und ferngehalten werden.
+3
+Weggewiesene Dienstpflichtige können zur Nachholung des ganzen
+Kurses oder eines Teiles davon aufgeboten werden.
+§ 6
+Strafverfolgung
+1
+Die Kader aller Stufen melden die Verletzung von Strafbestimmungen des
+BZG unverzüglich auf dem Dienstweg dem Amt für Zivilschutz und Militär.
 5)
-Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
-6)
-Fassung gemäss Änderung vom 26. Sept. 2006 (GS 28, 797); in Kraft am 1. Jan. 2007.
-7)
-Siehe VV vom 20. Sept. 1965 zu den Vorschriften über den Zivilschutz (BGS 531.11).
-1)
-2)
 
-1
-2. A. – 1. 1. 2009 – 6
+2
+
+SR 520.15
 
 531.1
-§2
-2. Im Besonderen
-a) Schadenersatzansprüche
-Über Schadenersatzansprüche nach Art. 79 des Bundesgesetzes über den
-Zivilschutz entscheidet im Sinne von § 9 Abs. 2 des Gerichtsorganisationsgesetzes1) das Kantonsgericht oder der Gerichtspräsident als Einzelrichter.
-§3
-b) Strafverfolgung
-Die Strafverfolgung obliegt den ordentlichen Strafbehörden.
+2
 
-II. Beiträge und Entschädigungen
-§ 42)
-1. Massnahmen nach Zivilschutzgesetz
+In leichten Fällen kann das Amt für Zivilschutz und Militär auf die Einleitung eines Strafverfahrens verzichten; es kann die betroffene Person verwarnen.
+
+3. Organisation des Zivilschutzes
+§ 7
+Verordnungskompetenzen des Regierungsrats
 1
-An die vom Bund nach Art. 55 des Bundesgesetzes über den Zivilschutz
-anerkannten Kosten der Zivilschutzmassnahmen der Gemeinden leistet der
-Kanton einen Beitrag in der Höhe von 50 Prozent der nach Abzug des
-Bundesbeitrages der Gemeinde verbleibenden Kosten.
-2
-Wird die Zivilschutzorganisation dem Kanton übertragen, trägt der Kanton die nach Abzug des Bundesbeitrages verbleibenden Kosten.3)
-§ 4bis 4)
-2. Ausbildungszentrum
+Der Regierungsrat regelt in der Verordnung
+a) die Aufgaben und Zuständigkeiten des Amtes für Zivilschutz und Militär;
+b) die Gliederung und den Betrieb der Zivilschutzorganisation;
+c) die Ausbildung;
+d) das Verfahren zur Übernahme von Kaderfunktionen;
+e) die Alarmorganisation in Friedenszeiten;
+f)
+die Gebühren für die Benützung des Ausbildungszentrums;
+g) die Bearbeitung von zivilschutzrelevanten Daten gemäss § 14 Abs. 1;
+h) das elektronische Abrufverfahren gemäss § 14 Abs. 2;
+i)
+die Bearbeitung der Daten für die Zuweisungsplanung gemäss § 16
+Abs. 1;
+k) die Bekanntgabe der für die Zuweisungsplanung erforderlichen Daten
+in einem elektronischen Abrufverfahren gemäss § 16 Abs. 2.
+§ 8
+Zuständigkeiten der Sicherheitsdirektion
 1
-An die Betriebs- und Verwaltungskosten des Zivilschutz-Ausbildungszentrums Schönau leisten die Gemeinden einen Beitrag in der Höhe von 50
-Prozent der nach Abzug des Bundesbeitrages dem Kanton verbleibenden
-Kosten nach Massgabe der Teilnehmerzahl.2)
+Die Sicherheitsdirektion übt die Aufsicht über den Vollzug der Zivilschutzgesetzgebung aus.
 2
-Reservierte, aber nicht belegte Kursplätze werden den betreffenden Gemeinden mit 1⁄3 der effektiven Kurskosten pro Teilnehmer und Kurstag, nach
-Abzug des Bundesbeitrages, in Rechnung gestellt. Ärztlich Dispensierte sind
-von der Verrechnung ausgenommen.3)
+Für die Zivilschutzorganisation
+a) ernennt sie die Zivilschutzkommandantin oder den Zivilschutzkommandanten;
+b) ernennt und befördert sie weitere Offizierspersonen;
+c) entscheidet sie über die Einsätze zu Gunsten der Gemeinschaft und
+legt dafür die Rahmenbedingungen fest.
 3
-Für Teilnehmer der kantonalen Zivilschutzorganisation trägt der Kanton
-die Kosten.3)
-
-BGS 161.1
-Fassung gemäss Änderung vom 29. Aug. 1996 (GS 25, 397); in Kraft am 1. Jan. 1997.
-3)
-Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 275); in Kraft am 1. Jan. 2002.
-4)
-Eingefügt durch Änderung vom 5. Juli 1986 (GS 22, 797).
-1)
-2)
-
-2
-
-531.1
-§5
-3. Bauliche Massnahmen
-1
-Die Gemeinden kontrollieren die Pflichtschutzräume periodisch. Der
-Eigentümer des Schutzraumes hat diese Kontrollen zu ermöglichen und zu
-unterstützen.1)
-2
-Der Kanton und die Gemeinden übernehmen je zur Hälfte die nach
-Abzug des Bundesbeitrages verbleibenden anerkannten Kosten für die der
-Öffentlichkeit dienenden baulichen Massnahmen im Sinne der Art. 5 und 6
-des Bundesgesetzes über die baulichen Massnahmen im Zivilschutz.
-3
-Der Eigentümer des Schutzraumes ist verpflichtet, die Schutzraumausrüstung zu unterhalten. Fehlende oder beschädigte Teile hat er auf eigene
-Kosten unverzüglich zu ersetzen.2)
+Im baulichen Zivilschutz
+a) beschliesst sie über die Steuerung des Schutzraumbaues;
+b) legt sie die Höhe der Ersatzabgaben für nicht gebaute Schutzräume
+nach den Vorgaben des Bundes generell fest.
 4
-In Gemeinden, welche die Zivilschutzmassnahmen dem Kanton übertragen haben, ist der Kanton für den Vollzug verantwortlich und trägt die Kosten der baulichen Massnahmen.2)
-§6
-5. Vergütungen
-Vergütungen an Schutzdienstpflichtige werden im Rahmen der Bundesgesetzgebung von der aufbietenden Behörde ausgerichtet.
+Sie kann mit dem Bund und den Kantonen Vereinbarungen treffen über die
+Ausbildung von Angehörigen des Zivilschutzes, über interkantonale Hilfeleistungen sowie über die Beschaffung und Verwendung von Material.
+3
 
-III. Rechtsmittel
-§ 72)
-Grundsatz
-Die Rechtspflege richtet sich unter Vorbehalt der nachfolgenden Bestimmungen nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)3).
-§ 84)
+531.1
+§ 9
+Aufgaben des Amtes für Zivilschutz und Militär
+1
+Das Amt für Zivilschutz und Militär vollzieht den baulichen Zivilschutz.
+2
+Es plant die Steuerung des Schutzraumbaus sowie die Zuweisung der Bevölkerung an die Schutzräume für den Ereignisfall.
+3
+Es betreibt das Ausbildungszentrum, das zugerischen Partnerorganisationen des Bevölkerungsschutzes unentgeltlich zur Verfügung gestellt und an
+Dritte vermietet werden kann.
+4
+Es entscheidet über den Ausschluss und die Wiederzulassung von Schutzdienstpflichtigen, die zu einer Freiheitsstrafe verurteilt worden sind. Sie
+sind verpflichtet, entsprechende Verurteilungen dem Amt zu melden. Für
+den Entscheid über die Wiederzulassung kann es einen polizeilichen Informationsbericht einholen.
+§ 10
+
+Aufgaben der Zivilschutzkommandantin oder des
+Zivilschutzkommandanten
+1
+Die Zivilschutzkommandantin oder der Zivilschutzkommandant ist verantwortlich für die Anliegen der Angehörigen des Zivilschutzes.
+2
+Sie oder er entscheidet über
+a) den freiwilligen Schutzdienst;
+b) die Zuteilung von Schutzdienstpflichtigen an andere Kantone oder deren Übernahme von andern Kantonen;
+c) Gesuche um Dienstverschiebungen und Urlaube.
+3
+Sie oder er erlässt die Aufgebote zu den Aus-, Weiterbildungs- und Wiederholungskursen.
+
+4. Dienstleistungen
+§ 11
+Einsätze bei Katastrophen und Notlagen
+1
+Zuständig zur Aufbietung von Zivilschutzformationen sind
+a) die Stabschefin oder der Stabschef des kantonalen Führungsstabes
+bzw. die Stellvertretung für die ganze Zivilschutzorganisation während längstens sieben Einsatztagen;
+b) die Leiterin oder der Leiter des Katastrophenstabes bzw. ihre Stellvertretung für maximal 500 Angehörige des Zivilschutzes während längstens drei Einsatztagen;
+c) die Zivilschutzkommandantin oder der Zivilschutzkommandant bzw.
+ihre Stellvertretung für maximal 500 Angehörige des Zivilschutzes
+während längstens drei Einsatztagen;
+4
+
+531.1
+d)
+
+die Einsatzleiterin oder der Einsatzleiter der Zuger Polizei für maximal 100 Angehörige des Zivilschutzes während längstens drei Einsatztagen;
+e) die Einsatzleiterin und der Einsatzleiter der gemeindlichen Feuerwehr
+und der Stützpunktfeuerwehr für maximal 100 Angehörige des Zivilschutzes während längstens drei Einsatztagen;
+f)
+die Stabschefin oder der Stabschef des Gemeindeführungsstabes
+(GFS) für die im GFS eingeteilten Angehörigen des Zivilschutzes für
+die Dauer des Einsatzes.
+2
+Einsätze bis zur Dauer eines Monats bewilligt die Sicherheitsdirektion;
+längere Einsätze unterliegen der Bewilligung durch den Regierungsrat.
+3
+Aufgebote gemäss Abs. 1 Bst. b) sowie Buchstaben d) und e) erfolgen in
+Absprache mit der Zivilschutzkommandantin resp. dem Zivilschutzkommandanten oder der diensthabenden Pikettoffiziersperson.
+§ 12
+Einsätze für Aufräum- und Instandstellungsarbeiten
+1
+Einsätze für Aufräum- und Instandstellungsarbeiten werden mit Ausnahme
+von Einsätzen bei Katastrophen und Notlagen als Ausbildungs- oder Wiederholungskurse geplant.
+§ 13
+Einsätze zu Gunsten der Gemeinschaft
+1
+Gesuche um Einsatz des Zivilschutzes sind in der Regel bis Ende des ersten Quartals des dem geplanten Einsatz vorangehenden Jahres beim Amt für
+Zivilschutz und Militär einzureichen.
+2
+Es legt in Fällen von Einsätzen innerhalb oder ausserhalb des Kantons Zug
+die Koordination und die Leitung des Einsatzes fest.
+3
+Ein Rechtsanspruch auf den Einsatz des Zivilschutzes besteht nicht.
+4
+Die Kosten für den Einsatz können Gesuchstellenden in Rechnung gestellt
+werden. Der Regierungsrat regelt die Einzelheiten in der Verordnung.
+
+5. Kontrolle der Dienstpflichtigen; Beschaffung, Unterhalt und
+Wartung von Fahrzeugen, Material und Alarmierungsanlagen
+§ 14
+Kontrollführung
+1
+Die zur Kontrollführung zuständigen Stellen des Zivilschutzes können zur
+Erfüllung ihrer gesetzlichen Aufgaben zivilschutzrelevante Daten von Zivilschutzdienstpflichtigen bearbeiten.
+
+5
+
+531.1
+2
+
+Die Gemeinden geben dem Amt für Zivilschutz und Militär die für die
+Kontrollführung erforderlichen Daten von Schutzdienstpflichtigen in einem
+elektronischen Abrufverfahren unentgeltlich bekannt.
+3
+Personendaten dürfen nur in einem gesicherten informationstechnischen
+Umfeld elektronisch übermittelt und bearbeitet werden.
+4
+Bei einem Wohnsitzwechsel in einen andern Kanton werden die
+Kontrollakten der neu zuständigen Zivilschutzorganisation übermittelt.
+§ 15
+
+Beschaffung, Unterhalt und Wartung von Fahrzeugen, Material
+und Alarmierungsanlagen
+1
+Material kann zusammen mit andern Kantonen oder mit Partnerorganisationen des Bevölkerungsschutzes beschafft werden.
+2
+Der Kanton trägt die Kosten für die Beschaffung, den Unterhalt und die
+Wartung der Fahrzeuge und des Materials sowie für den Unterhalt und die
+Wartung der Alarmierungsanlagen.
+3
+Dafür können Beiträge aus den Ersatzabgaben für den Schutzraumbau verwendet werden.
+
+6. Schutzbauten
+§ 16
+Zuweisungsplanung
+1
+Das Amt für Zivilschutz und Militär bearbeitet die für die Zuweisungsplanung notwendigen Daten.
+2
+Die Gemeinden geben dem Amt für Zivilschutz und Militär die Daten für
+die Zuweisungsplanung in einem elektronischen Abrufverfahren unentgeltlich bekannt.
+§ 17
+Prüfung der Schutzraumbaupflicht; Ersatzabgabe
+1
+Das Amt für Zivilschutz und Militär verfügt im Einzelfall den Bau eines
+Schutzraumes oder legt die Ersatzabgabe fest.
+§ 18
+Bauausführung
+1
+Die zuständigen Gemeindebehörden koordinieren das Baubewilligungsverfahren mit dem Amt für Zivilschutz und Militär in Bezug auf die Schutzraumbauten.
+
+6
+
+531.1
+2
+
+Das Amt für Zivilschutz und Militär bewilligt den Bau der Schutzräume,
+allenfalls unter Auflagen, und kann die Bauherrschaft zur Leistung von Sicherheiten verpflichten.
+§ 19
+Unterhaltspflicht
+1
+Die Eigentümerinnen und Eigentümer oder ihre Vertretungen haben bei
+der periodischen Kontrolle der Schutzräume mitzuwirken.
+2
+Von der Schutzraumkontrolle festgestellte Mängel haben sie innerhalb der
+angesetzten Frist auf eigene Kosten zu beheben und fehlende oder beschädigte Teile zu ersetzen.
+3
+Das Amt für Zivilschutz und Militär setzt die Ersatzvornahme an.
+§ 20
+Schutzanlagen
+1
+Die Sicherheitsdirektion legt in Absprache mit der Gesundheitsdirektion
+und gemäss Vorgaben des Bundes den Bedarf an Kommandoposten, Bereitstellungsanlagen sowie für genügend Patientenbetten in geschützten Sanitätsstellen und geschützten Spitälern fest.
+2
+Das Amt für Zivilschutz und Militär sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung der Anlagen und stellt ihre
+Betriebsbereitschaft sicher.
+§ 21
+Nicht ständig genutzte Anlagen
+1
+Anlagen wie Kommandoposten, geschützte Sanitätsstellen, Bereitstellungsanlagen usw., die vom Zivilschutz nicht dauernd genutzt werden, sind
+von den Einwohnergemeinden zu unterhalten und zu warten.
+
+7. Gebühren und Materialersatz
+§ 22
+Gebührenpflichtige Verwaltungshandlungen
+1
+Gebührenpflichtig sind:
+a) Verwarnungen bei unterlassenem Einrücken;
+b) Verwarnungen bei Wegweisungen aus Ausbildungskursen und Einsätzen;
+c) Mahnung wegen verspäteter Abgabe von persönlichem Material;
+d) Aufwand der Schutzraumkontrolle, wenn Pflichtige nicht anwesend
+waren und sie nicht zehn Tage vor dem Kontrolltermin um eine Verschiebung ersucht hatten;
+
+7
+
+531.1
+e)
+
+Nachkontrollen am Schutzraum, wenn die Mängel nicht ordnungsgemäss behoben wurden.
+2
+Der Ersatz von Gegenständen, wie der Verlust des Dienstbüchleins oder
+von persönlichem Material, erfolgt zu den Gestehungskosten. Dazu kommen die Bearbeitungsgebühren.
+§ 23
+Ersatz von Material
+1
+Wer persönliches Material oder Korpsmaterial entwendet, zerstört oder
+verliert, ist zu dessen Ersatz verpflichtet.
+2
+Die Strafverfolgung bleibt vorbehalten.
+
+8. Rechtspflege
+§ 24
 Entscheide betreffend persönliche Dienstpflicht
 1
 Gegen Entscheide betreffend
-a) die freiwillige Aufnahme in die Schutzdienstpflicht und die Entlassung
-daraus;
-b) die Einteilung in eine Formation und die Zuteilung in die Reserve;
-Fassung gemäss Änderung vom 29. Aug. 1996 (GS 25, 397); in Kraft am 1. Jan. 1997.
-Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 275); in Kraft am 1. Jan. 2002.
-3)
-BGS 162.1
-4)
-Fassung gemäss Änderung vom 28. Aug. 2008 (GS 28, 933); in Kraft am 1. Jan. 2009.
-1)
-2)
-
-3
-2. A. – 1. 1. 2009 – 6
-
-531.1
-c) die vorzeitige Entlassung zugunsten einer Partnerorganisation;
-d) den Ausschluss aus der Zivilschutzdienstpflicht,
+a) freiwillige Aufnahme in den Schutzdienst und die Entlassung daraus,
+b) die Einteilung in eine Formation oder die Zuteilung in die Reserve,
+c) die vorzeitige Entlassung zugunsten einer Partnerorganisation,
+d) den Ausschluss aus dem Schutzdienst,
 kann bei der verfügenden Instanz Einsprache erhoben werden.
 2
-Einspracheentscheide können innert 20 Tagen nach Mitteilung mit
-Beschwerde bei der Sicherheitsdirektion angefochten werden.
+Einspracheentscheide können innert 20 Tagen nach Mitteilung mit Verwaltungsbeschwerde bei der Sicherheitsdirektion angefochten werden.
 3
 Beschwerdeentscheide der Sicherheitsdirektion können innert 30 Tagen
 nach Mitteilung mit Beschwerde beim Bundesverwaltungsgericht angefochten werden.
-§ 91)
-Entscheide über die Schutzraumbau- und -unterhaltspflicht
-resp. über Ersatzbeitragsleistungen
-Gegen Entscheide über die Schutzraumbau- und -unterhaltspflicht resp.
-über Ersatzbeitragsleistungen kann bei der verfügenden Instanz Einsprache
-erhoben werden.
-§ 101)
-Entscheid über Schadenersatzansprüche
-und Rückforderungen
+§ 25
+Entscheide im Baubewilligungsverfahren
 1
-Die Sicherheitsdirektion entscheidet über Schadenersatzansprüche und
-Rückforderungen für Schäden, die während kantonalen oder kommunalen
-Dienstleistungen entstanden sind.
-2
-Ihr Entscheid kann bei der für den Zivilschutz zuständigen Stelle des
-Bundes angefochten werden.
+Das Baubewilligungs- und Einspracheverfahren, soweit es Schutzraumbauten betrifft, richtet sich nach den Bestimmungen des kantonalen Planungs- und Baugesetzes.
+§ 26
 
-IV. Übergangs- und Schlussbestimmungen
-§ 112)
-Übergangsbestimmungen
+Entscheide betreffend Ersatzabgabe und Unterhaltspflichten von
+Schutzräumen
 1
-Die eingenommenen und verfügbaren Ersatzbeiträge werden innerhalb
-von zwei Jahren seit Übernahme der Zivilschutzmassnahmen durch den Kanton, der Staatskasse, zugunsten Gebundenes Kapital Konto 2391.20 Reserve
-für Zivilschutzaufwendungen überwiesen.
+Gegen Entscheide betreffend Ersatzabgabe und Unterhaltspflichten von
+Schutzräumen kann Einsprache erhoben werden.
 2
-§ 4 Abs. 1 gilt längstens bis zum 31. Dezember 2003.
-3
-§ 4bis Abs. 1 und 2 gelten längstens bis zum 31. Dezember 2003.
-1)
-2)
-
-4
-
-Fassung gemäss Änderung vom 28. Aug. 2008 (GS 29, 933); in Kraft am 1. Jan. 2009.
-Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 275); in Kraft am 1. Jan. 2002.
+Einspracheentscheide können mit Verwaltungsbeschwerde beim Regierungsrat angefochten werden.
+8
 
 531.1
-§ 121)
-Vollziehungsverordnung
-Der Regierungsrat erlässt die zur Vollziehung der beiden Bundesgesetze
-sowie des vorliegenden Gesetzes erforderliche Verordnung2).
-§ 131)
-Inkrafttreten
+§ 27
+Rechtsmittel gegen Entscheide des Regierungsrats
 1
-Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung sofort in Kraft.
+Beschwerdeentscheide des Regierungsrats im Baubewilligungsverfahren,
+soweit diese Schutzraumbauten betreffen, sowie Beschwerdeentscheide gemäss § 26 Abs. 2 können beim Bundesverwaltungsgericht angefochten werden.
+§ 28
+Entscheide über Schadenersatzansprüche und Rückforderungen
+1
+Die Sicherheitsdirektion entscheidet über Schadenersatzansprüche und
+Rückgriffsforderungen für Schäden, die während kantonalen Dienstleistungen entstanden sind.
 2
-Auf denselben Zeitpunkt wird das Gesetz über die Tragung der Kosten
-des baulichen Luftschutzes vom 31. März 19523) aufgehoben.
+Ihr Entscheid kann bei der für den Zivilschutz zuständigen Stelle des Bundes angefochten werden.
 
-Fassung gemäss Änderung vom 27. Sept. 2001 (GS 27, 275); in Kraft am 1. Jan. 2002.
-BGS 531.11
-3)
-GS 16, 575
+9. Schlussbestimmungen
+§ 29
+
+Änderung bisherigen Rechts1)
+
+§ 30
+Aufhebung bisherigen Rechts
+1
+Mit In-Kraft-Treten dieses Gesetzes sind aufgehoben
+a) das Einführungsgesetz zu den Bundesgesetzen über den Zivilschutz
+und über die baulichen Massnahmen im Zivilschutz vom 25. März
+19652);
+b) der Kantonsratsbeschluss betreffend die Versorgung der Zivilbevölkerung mit Verbandsmaterial für den Kriegsfall vom 2. Mai 19633).
+
 1)
 2)
+3)
 
-5
-2. A. – 1. 1. 2009 – 6
+Die Änderungen sind in den entsprechenden Erlassen publiziert.
+GS 19, 452
+GS 18, 465
+
+9
+
+531.1
+§ 31
+In-Kraft-Treten
+1
+Dieses Gesetz unterliegt dem fakultativen Referendum gemäss § 34
+Kantonsverfassung.
+2
+Es tritt nach unbenutztem Ablauf der Referendumsfrist oder nach Annahme durch das Volk am 1. Januar des folgenden Jahres in Kraft1).
+
+1)
+
+10
+
+In-Kraft-Treten am 1. Jan. 2011
+
+531.1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.09.2010
+
+Inkrafttreten
+01.01.2011
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 30, 755
+
+11
+
+531.1
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+12
+
+Beschluss
+30.09.2010
+
+Inkrafttreten
+01.01.2011
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 30, 755
