@@ -3,18 +3,15 @@ jurisdiction: "NW"
 number: "521.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden (Anhang 1)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/182285/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/182290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32208"
 format: "pdf"
 ---
 
-521.11_Anhang_1
-Steuerverordnung
+521.11_Anhang_1 zur Steuerverordnung
 1
 1 .1
-
-Anhang zur
 
 Bewertung von Naturalbezügen
 Naturaleinkünfte von Unselbstständigerwerbenden 6
@@ -52,19 +49,20 @@ Fahrkosten 9
 
 1.
 
-Fahrräder, Motorfahrräder und Motorräder
-mit gelbem Kontrollschild
+Fahrräder, Motorfahrräder und Motorräder mit
+gelbem Kontrollschild
 
 Fr.
+
+700.
+
+je Jahr
+
+2.
 
 Motorräder mit weissem Kontrollschild
 
 Fr.
-
-2.
-
-700.
-je Jahr
 
 .40
 
@@ -106,39 +104,25 @@ Bei auswärtiger Verpflegung beziehungsweise Schicht- oder Nachtarbeit:
 
 a)
 
-b)
-
-2.
-
-voller Abzug
-
-halber Abzug
-
-je Hauptmahlzeit bzw. Tag
+voller Abzug je Hauptmahlzeit bzw. Tag
 
 Fr.
 
 15.
 
-im Jahr
-
 Fr.
 
 3200.
-
-je Hauptmahlzeit bzw. Tag
 
 Fr.
 
 7.50
 
-im Jahr
-
 Fr.
 
 1600.
 
-im Tag
+voller Abzug im Tag
 
 Fr.
 
@@ -150,17 +134,23 @@ Fr.
 
 6400.
 
-im Tag
-
 Fr.
 
 22.50
 
-im Jahr
-
 Fr.
 
 4800.
+
+im Jahr
+
+b)
+
+halber Abzug je Hauptmahlzeit bzw. Tag
+
+im Jahr
+
+2.
 
 Bei auswärtigem Wochenaufenthalt:
 
@@ -168,12 +158,15 @@ a)
 
 b)
 
-voller Abzug
+gekürzter
+Abzug
 
-gekürzter Abzug
+im Tag
 
-Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden
-Hauptmahlzeiten nur ein halber Abzug zulässig ist.
+im Jahr
+
+Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden Hauptmahlzeiten nur
+ein halber Abzug zulässig ist.
 
 3 .3
 
@@ -247,9 +240,9 @@ Ausgleichszuschlag
 
 45 %
 
-9%
-
 5
+
+9%
 
 Wertschriftenverwaltungskosten 3
 
@@ -263,19 +256,25 @@ Der Pauschalabzug bei einer ärztlich angeordneten, lebensnotwendigen Diät betr
 Der Pauschalabzug für behinderungsbedingte Kosten beträgt für Bezügerinnen und Bezüger einer
 Hilflosenentschädigung:
 
-1. Behinderung leichten Grades:
+1.
+
+Behinderung leichten Grades:
 
 Fr.
 
 2 500.
 
-2. Behinderung mittleren Grades:
+2.
+
+Behinderung mittleren Grades:
 
 Fr.
 
 5 000.
 
-3. Behinderung schweren Grades:
+3.
+
+Behinderung schweren Grades:
 
 Fr.
 
@@ -284,14 +283,20 @@ Fr.
 Unabhängig vom Bezug einer Hilflosenentschädigung können einen Pauschalabzug von Fr. 2 500. geltend
 machen:
 
-1. Gehörlose;
+1.
 
-2. Nierenkranke, die sich einer Dialyse unterziehen müssen.
+Gehörlose;
+
+2.
+
+Nierenkranke, die sich einer Dialyse unterziehen müssen.
 
 7
-7 .1
 
 Besondere Steuerwerte
+
+7 .1
+
 Steuerwerte des Viehbestandes 2
 
 Die Steuerwerte des Viehbestandes sind grundsätzlich nach den Richtlinien der Schweizerischen
@@ -373,7 +378,7 @@ gemäss § 84 der Steuerverordnung 5 Prozent. 7
 
 2
 
-... 7
+7
 
 Der Vergütungszinssatz für Vorauszahlungen gemäss Art. 238 Abs. 3 des Steuergesetzes beträgt 2,5
 Prozent. 6
@@ -383,33 +388,32 @@ Der Ausgleichszinssatz gemäss Art. 238 Abs. 5 des Steuergesetzes beträgt 2,5 P
 Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.
 4
 
-9
+9 10
 
 Quellensteuern
 
-9 .1
+9.1
 
 Abzüge für Berufskosten; Zweitverdienerabzug
 
-Die Pauschale für die Berufskosten beträgt 5 Prozent des Bruttolohnes, höchstens jedoch Fr. 7 000. je Jahr.
-Beim zweitverdienenden Ehegatten wird zusätzlich zu Abs. 1 Fr. 1 000. in Abzug gebracht.
+Die Pauschale für die Berufskosten beträgt 5 Prozent des Bruttolohnes, höchstens jedoch Fr. 7 000. je Jahr,
+und der Abzug für Fahrkosten und auswärtige Verpflegung Fr. 3 900..
+Beim zweitverdienenden Ehegatten wird zusätzlich zu Abs. 1 Fr. 1 100. in Abzug gebracht.
 
-9 .2
+9.2
 
-Versicherungsprämien 7
+Versicherungsprämien
 
 Der Abzug für Versicherungsprämien wird in folgendem Ausmass angerechnet:
 1.
 
-AHV/IV/EO-Beiträge: 5,05 %;
+AHV/IV/EO-Beiträge: 5,15 %;
 
-2. 8
+2. Beiträge an die Arbeitslosenkasse: bis Fr. 126 000. 1,25 %, höchstens Fr. 1 575., Fr. 126 001. bis Fr.
+315 000. 0,5 %, höchstens Fr. 945.;
+3.
 
-Beiträge an die Arbeitslosenkasse: bis Fr. 126 000. 1,0 %, höchstens Fr. 1 260.;
-
-3. 8
-
-Beiträge an die Nichtberufsunfallversicherung: 1,4 %, höchstens Fr. 1 764.;
+Beiträge an die Nichtberufsunfallversicherung: 1,3 %, höchstens Fr. 1 638.;
 
 4.
 
@@ -425,22 +429,23 @@ Ledige: 3 %, höchstens Fr. 1 700.;
 
 b)
 
-Verheiratete: 5 %, höchstens Fr. 3 300., zuzüglich Fr. 700. je Kind.
+Verheiratete: 5 %, höchstens Fr. 3 500., zuzüglich Fr. 700. je Kind.
 
-9 .3
+9.3
 
-Abzüge für Familienlasten 7
+Abzüge für Familienlasten
 
-Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes betragen Fr. 5 000. für jedes Kind.
+Die Abzüge für Familienlasten gemäss Art. 39 des Steuergesetzes betragen Fr. 5 400. (Kinderabzug)
+zuzüglich Fr. 3 000. (Eigenbetreuungsabzug) für jedes Kind.
 
 9.4
 
-Steuerfuss 9
+Steuerfuss
 
-Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2008 ein
-Steuerfuss von 5,19 Einheiten zugrunde gelegt.
+Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2010 ein
+Steuerfuss von 5,11 Einheiten zugrunde gelegt.
 
-9 .5
+9.5
 
 Quellensteuertarife
 
@@ -465,3 +470,5 @@ Dezember 2005
 2008
 9 Fassung gemäss Regierungsratsbeschluss vom 25. November 2008, A 2008, 2379; in Kraft seit 1.
 Januar 2009
+10 Fassung gemäss Regierungsratsbeschluss vom 16. November 2010, A 2010, 2003; in Kraft seit 1.
+Januar 2011
