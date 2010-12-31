@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "498.100"
 title: "Gesetz über den Schutz von Pflanzen und Pilzen"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/46014/de"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/46018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8596"
 format: "pdf"
 ---
@@ -72,7 +72,7 @@ Männertreu
 1) B vom 10. Juni 1974, 158; GRP 1974/75, 47 und 96 (erste Lesung), 205 (zweite
 
 Lesung)
-1.07.2008
+1.01.2011
 
 1
 
@@ -168,7 +168,7 @@ Fieberklee
 
 2
 
-1.07.2008
+1.01.2011
 
 Gesetz über den Schutz von Pflanzen und Pilzen
 Narcissus, weisse Arten
@@ -237,7 +237,7 @@ Die Regierung kann das Verzeichnis der geschützten Pflanzen für das Änderunge
 ganze Kantonsgebiet oder Teile desselben ändern.
 Art. 5
 Die Regierung kann im Einvernehmen mit den Gemeinden Pflanzen- Pflanzenschutzgebiete bezeichnen, in welchen das Ausreissen, Ausgraben und schutzgebiete
-1.07.2008
+1.01.2011
 
 3
 
@@ -298,7 +298,7 @@ ausdehnen sowie für einzelne besonders gefährdete Pilzarten ein befriste1) Nun
 
 4
 
-1.07.2008
+1.01.2011
 
 Gesetz über den Schutz von Pflanzen und Pilzen
 
@@ -328,9 +328,9 @@ Die Aufsichtsorgane werden auf ihre Aufgabe vorbereitet.
 1
 
 Art. 16
-1
-Wer diesem Gesetz oder gestützt darauf erlassenen Vorschriften oder StrafbestimVerfügungen zuwiderhandelt, wird mit Haft oder Busse bestraft. 2) In mungen
-leichten Fällen kann eine Verwarnung ausgesprochen werden.
+1 2)
+Wer diesem Gesetz oder gestützt darauf erlassenen Vorschriften oder StrafbestimVerfügungen zuwiderhandelt, wird mit Busse bestraft. In leichten Fällen mungen
+kann eine Verwarnung ausgesprochen werden.
 2
 Bei der Strafzumessung ist dem Wert der allenfalls erlangten widerrechtlichen Vermögensvorteile Rechnung zu tragen.
 3
@@ -342,48 +342,48 @@ Widerrechtlich gesammelte, feilgebotene oder erworbene Pflanzen und
 Pilze sind einzuziehen.
 
 1) BR 498.250
-2) Zulässige Strafe richtet sich nach Art. 4 Abs. 1 StPO, BR 350.000, (nur noch
+2) Fassung gemäss Anhang Ziffer 7 EGzStPO, KA 2010 2404; am 1. Januar 2011
 
-Busse)
-1.07.2008
+in Kraft getreten
+1.01.2011
 
 5
 
 498.100
 
-Gesetz über den Schutz von Pflanzen und Pilzen
-
 Verfahren
-
-1
-
-1)Art.
 
 Vollzug
 
 Inkrafttreten
 
-17
-Das Verfahren bei Übertretungen dieses Gesetzes und der Vorschriften
-des Bundes über den Pflanzenschutz richtet sich nach den Bestimmungen
-der Strafprozessordnung 2) über das Strafverfahren vor Verwaltungsbehörden.
+Gesetz über den Schutz von Pflanzen und Pilzen
+
+Art. 17 1)
+1
+Das Verfahren bei Übertretungen gemäss Artikel 16 dieses Gesetzes und
+der Vorschriften des Bundes über den Pflanzenschutz richtet sich nach den
+Bestimmungen über das Strafverfahren vor Verwaltungsbehörden.
 2
-Zuständige Verwaltungsbehörde ist das Amt für Polizeiwesen.
+Zuständige Verwaltungsbehörde ist das für Umweltschutz zuständige
+Departement.
+3
+Übertretungen gemäss Artikel 16 dieses Gesetzes können auch im
+Ordnungsbussenverfahren nach kantonalem Recht geahndet werden.
 Art. 18
-Die Regierung vollzieht dieses Gesetz und erlässt die nötigen Ausführungsbestimmungen 3). Sie sorgt im Benehmen mit den Gemeinden und
+Die Regierung vollzieht dieses Gesetz und erlässt die nötigen Ausführungsbestimmungen 2). Sie sorgt im Benehmen mit den Gemeinden und
 den interessierten Organisationen insbesondere für die Verbreitung der
 Idee des Pflanzen- und Pilzschutzes und für die Bekanntmachung der Vorschriften durch geeignete Massnahmen.
 Art. 19
 Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft. Es hebt das
-Gesetz über den Pflanzenschutz vom 17. März 1963 4) auf.
+Gesetz über den Pflanzenschutz vom 17. März 1963 3) auf.
 
-1) Fassung gemäss Revision durch Art. 1 Ziff. 8 Gesetz über die Anpassung von
+1) Fassung gemäss Anhang Ziffer 7 EGzStPO, KA 2010 2404; am 1. Januar 2011
 
-Gesetzen an Art. 6 Ziff. 1 EMRK und Art. 98a OG; AGS 1995, 3408
-2) BR 350.000; vgl. dazu GrV über das Verwaltungsstrafverfahren, BR 350.490
-3) BR 498.150
-4) AGS 1963, 325, und 1970, 204 (neues Verzeichnis der geschützten Pflanzen)
+in Kraft getreten
+2) BR 498.150
+3) AGS 1963, 325, und 1970, 204 (neues Verzeichnis der geschützten Pflanzen)
 
 6
 
-1.07.2008
+1.01.2011
