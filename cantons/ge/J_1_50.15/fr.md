@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.15"
 title: "Contrat-type de travail pour les jeunes gens au pair mineurs"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/177581/fr"
+version: "2011-01-01"
+source: "https://www.lexfind.ch/tolv/177582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31617"
 format: "pdf"
 ---
@@ -562,12 +562,14 @@ CT de travail pour les jeunes gens au pair mineurs
 17.01.2006
 16.10.2007
 08.12.2009
+01.01.2011
 
 01.07.2001
 01.07.2004
 01.01.2006
 01.01.2008
 01.01.2010
+01.01.2011
 
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 16/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
@@ -578,3 +580,4 @@ Modifications :
 3. n.t. : 18/1
 4. n.t. : 18/1, note
 5. n. : 1/4, 20/4; n.t. : 1/1, 18/1, 20/2, 20/3
+6. n.t. : rectification selon 7C/1, B 2 05 (33)
