@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "312.11"
 title: "LOI sur les contraventions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e3145fe1-e151-4fc6-a9df-02b7f5cf1cd8/html"
+version: "2011-01-02"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/312.11?id=1b6bc951-dbb8-4926-aae9-8e0fdcc46bc3"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23004"
 format: "portal-html"
 ---
@@ -170,13 +170,12 @@ décrète
 
 <sup>2</sup> Ne sont pas applicables aux contraventions réprimées par la législation cantonale :
 
-| Art. 20.– | Expertise obligatoire en cas de doute sur l'état mental de l'inculpé. |
-|---|---|
-| Art. 12.– | Intention. |
-| Art. 22, al.1 in fine.– | Délit impossible. |
-| Art. 56.– à 61.– | Mesures thérapeutiques et internement. |
-| Art. 66.– | Cautionnement préventif. |
-| Art. 67.– à 67b.– | Peines accessoires. |
+- Art. 20 : Expertise obligatoire en cas de doute sur l'état mental de l'inculpé,
+- Art. 12 : Intention,
+- Art. 22, al. 1 in fine : Délit impossible,
+- Art. 56 à 61: Mesures thérapeutiques et internement,
+- Art. 66 : Cautionnement préventif,
+- Art. 67 à 67b : Peines accessoires.
 
 ###### Art. 21 Montant de l'amende
 
@@ -186,11 +185,7 @@ décrète
 
 ## Chapitre II Opposition et communication
 
-###### Art. 22 Opposition[^5]
-
-<sup>1</sup> L'article 354 du CPP s'applique par analogie à l'opposition à l'encontre d'une ordonnance préfectorale.
-
-<sup>2</sup> Le procureur général peut former opposition. Il peut déléguer cette compétence.
+###### Art. 22 …[^5]
 
 # Titre III Sentences municipales
 
@@ -198,9 +193,9 @@ décrète
 
 ###### Art. 23 Dispositions générales du Code pénal
 
-<sup>1</sup> Les dispositions générales du Code pénal ne sont pas applicables aux sentences municipales, sous réserve des articles 35, 36,106 et 109.
+<sup>1</sup> Les dispositions générales du Code pénal[^6] ne sont pas applicables aux sentences municipales, sous réserve des articles 35, 36,106 et 109.
 
-###### Art. 23a Confiscation de valeurs patrimoniales et créance compensatrice[^6]
+###### Art. 23a Confiscation de valeurs patrimoniales et créance compensatrice[^7]
 
 <sup>1</sup> L'autorité municipale prononce la confiscation des valeurs patrimoniales qui sont le résultat d'une infraction.
 
@@ -208,7 +203,7 @@ décrète
 
 <sup>3</sup> Lorsque les valeurs patrimoniales à confisquer ne sont plus disponibles, l'autorité municipale ordonne leur remplacement par une créance compensatrice d'un montant équivalent.
 
-<sup>4</sup> Les articles 70 et suivants du Code pénal sont, pour le surplus, applicables par analogie.
+<sup>4</sup> Les articles 70 et suivants du Code pénal[^6] sont, pour le surplus, applicables par analogie.
 
 ###### Art. 24 Frais
 
@@ -228,7 +223,7 @@ décrète
 
 <sup>3</sup> En ce qui concerne l'exécution d'un travail d'intérêt général, l'autorité municipale est compétente notamment pour :
 
-- a. fixer les modalités de l'exécution du travail d'intérêt général (art. 38 CP ) ;
+- a. fixer les modalités de l'exécution du travail d'intérêt général (art. 38 CP[^6] ) ;
 - b. modifier les modalités fixées en vue de l'exécution du travail d'intérêt général ;
 - c. prononcer un avertissement formel à l'endroit du contrevenant qui ne respecte pas les modalités fixées en vue de l'exécution du travail d'intérêt général (art. 39 CP) ;
 - d. convertir le travail d'intérêt général en amende, lorsqu'en dépit d'un avertissement formel, le contrevenant ne respecte pas les modalités fixées en vue de l'exécution du travail d'intérêt général.
@@ -273,7 +268,7 @@ décrète
 
 ###### Art. 32 Exécution de la peine privative de liberté de substitution
 
-<sup>1</sup> Dans la mesure où le contrevenant ne paie pas l'amende et que celle-ci est inexécutable par la voie de la poursuite pour dettes, la peine privative de liberté de substitution prévue dans la sentence municipale est exécutoire. L'article 36, alinéa 3 du Code pénal est applicable par analogie.
+<sup>1</sup> Dans la mesure où le contrevenant ne paie pas l'amende et que celle-ci est inexécutable par la voie de la poursuite pour dettes, la peine privative de liberté de substitution prévue dans la sentence municipale est exécutoire. L'article 36, alinéa 3 du Code pénal[^6] est applicable par analogie.
 
 # Titre IV Dispositions transitoires et finales
 
@@ -294,5 +289,5 @@ décrète
 [^3]: Historique: Modif. 1 du 09.11.2010 (Introduction Art. 10a; entrée en vigueur au 01.01.2011)
 [^4]: Loi fédérale du 20.06.2003 régissant la condition pénale des mineurs (RS 311.1)
 [^5]: Historique: Modif. 1 du 09.11.2010 (Abrogation Art. 22; entrée en vigueur au 01.01.2011)
-[^6]: Historique: Modif. 1 du 09.11.2010 (Introduction Art. 23a; entrée en vigueur au 01.01.2011)
-[^7]: Code pénal suisse du 21.12.1937, RS 311.0
+[^6]: Code pénal suisse du 21.12.1937, RS 311.0
+[^7]: Historique: Modif. 1 du 09.11.2010 (Introduction Art. 23a; entrée en vigueur au 01.01.2011)
