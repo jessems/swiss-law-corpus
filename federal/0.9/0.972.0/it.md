@@ -4,22 +4,20 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.)"
 lang: "it"
-version: "2006-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20061222/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20061222-it-xml.xml"
+version: "2011-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20110107/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20110107-it-xml-3.xml"
 format: "akn"
 ---
 
 0.972.0
 
-<sup></sup>RU **1978** 840; FF **1977** I 1137
-
-Traduzione
+RU **1978** 840; FF **1977** I 1137
 
 Accordo<br>per l’istituzione di un Fondo internazionale<br>di sviluppo agricolo
 
 Conchiuso a Roma il 13 giugno 1976<br>Approvato dall’Assemblea federale il 24 giugno 1977[^1]<br>Ratificato con strumento depositato dalla Svizzera il 21 ottobre 1977<br>Entrato in vigore per la Svizzera il 30 novembre 1977
 
-(Stato 16 febbraio 2006)
+(Stato 7 gennaio 2011)
 
 *Preambolo*
 
@@ -553,7 +551,7 @@ Modifiche
 
 29. *Modifica dei paragrafi 1–4, 7, 11 e 25–29.* Le procedure definite nei paragrafi 1–4, 7, 11 e 25–29 del presente allegato possono talora essere modificate con la maggioranza dei due terzi del totale dei voti del Consiglio dei Governatori. Salvo diversa decisione, tutte le modifiche relative ai paragrafi 1–4, 7, 11 e 25–29 entrano in vigore con effetto immediato al momento stesso dell’adozione.
 
-Campo d’applicazione dell’Accordo il 12 ottobre 2004
+Campo d’applicazione il 7 gennaio 2011
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -567,6 +565,7 @@ Campo d’applicazione dell’Accordo il 12 ottobre 2004
 | Armenia | 23 marzo | 1993 A | 23 marzo | 1993 |
 | Austria | 12 dicembre | 1977 | 12 dicembre | 1977 |
 | Azerbaigian | 11 aprile | 1994 A | 11 aprile | 1994 |
+| Bahama | 28 febbraio | 2008 A | 28 febbraio | 2008 |
 | Bangladesh | 9 maggio | 1977 | 30 novembre | 1977 |
 | Barbados | 13 dicembre | 1978 A | 13 dicembre | 1978 |
 | Belgio | 9 dicembre | 1977 | 9 dicembre | 1977 |
@@ -655,6 +654,7 @@ Campo d’applicazione dell’Accordo il 12 ottobre 2004
 | Mali | 30 settembre | 1977 | 30 novembre | 1977 |
 | Malta | 23 settembre | 1977 | 30 novembre | 1977 |
 | Marocco | 16 dicembre | 1977 | 16 dicembre | 1977 |
+| Marshall, Isole | 18 febbraio | 2009 A | 18 febbraio | 2009 |
 | Mauritania | 26 giugno | 1979 A | 26 giugno | 1979 |
 | Maurizio | 29 gennaio | 1979 A | 29 gennaio | 1979 |
 | Messico | 31 ottobre | 1977 | 30 novembre | 1977 |
@@ -723,7 +723,7 @@ Campo d’applicazione dell’Accordo il 12 ottobre 2004
 | Zimbabwe | 22 gennaio | 1981 A | 22 gennaio | 1981 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
-[^1]: RS 972.0
+[^1]: RU 1978 838
 [^2]: Abrogata dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, con effetto dal 20 feb. 1997 (RU 2008 3765).
 [^3]: Originaria Sez. 3. Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^4]: Nuovo testo giusta la Risoluzione 100/XX del Consiglio dei Governatori del 21 feb. 1997, in vigore dal 21 feb. 1997 (RU 2008 3765).

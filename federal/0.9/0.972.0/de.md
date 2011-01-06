@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Vereinbarung vom 13. Juni 1976 über die Errichtung des Internationalen Fonds für landwirtschaftliche Entwicklung (mit Anlagen)"
 lang: "de"
-version: "2006-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20061222/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20061222-de-xml.xml"
+version: "2011-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20110107/de/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20110107-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1978** 840; BBl **1977** I 1241
 
 Übersetzung
 
-Vereinbarung<br>über die Errichtung des Internationalen Fonds<br>für landwirtschaftliche Entwicklung
+Vereinbarung <br>über die Errichtung des Internationalen Fonds <br>für landwirtschaftliche Entwicklung
 
 Abgeschlossen in Rom am 13. Juni 1976 <br>Von der Bundesversammlung genehmigt am 24. Juni 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Oktober 1977 <br>In Kraft getreten für die Schweiz am 30. November 1977
 
-(Stand am 22. Dezember 2006)
+(Stand am 7. Januar 2011)
 
 *Präambel*
 
@@ -334,7 +334,7 @@ c) Der Präsident setzt alle Mitglieder und den Depositar über angenommene Ä
 
 ###### Art. 13 Schlussbestimmungen
 
-## Abschnitt 1 – Unterzeichnung, Ratifikation und Annahme, Genehmigung<br>und Beitritt
+## Abschnitt 1 – Unterzeichnung, Ratifikation und Annahme, Genehmigung <br>und Beitritt
 
 - a) Die vorliegende Vereinbarung soll durch die in Anlage I dieser Vereinbarung aufgeführten Staaten anlässlich der Konferenz der Vereinten Nationen über die Errichtung des Fonds paraphiert und am Sitz der Vereinten Nationen in New York durch die in der genannten Anlage aufgeführten Staaten unterzeichnet werden, sobald die Einzahlungen der ebenfalls aufgeführten Erstbeiträge in frei konvertierbarer Währung wenigstens den Gegenwert von 1 Milliarde US‑Dollar (zum Kurs vom 10. Juni 1976) erreicht haben. Ist diese Bedingung bis zum 30. September 1976 nicht erfüllt, wird die anlässlich genannter Konferenz gebildete Vorbereitende Kommission bis zum 31. Januar 1977 eine Sitzung der in Anlage I aufgeführten Staaten einberufen. Diese können mit Zweidrittelsmehrheit jeder Kategorie den obenvermerkten Betrag ermässigen; sie können auch andere Bedingungen zur Eröffnung der Unterzeichnung der vorliegenden Vereinbarung festlegen.
 - b) Die Unterzeichnerstaaten werden mit der Hinterlegung einer Ratifikations‑, Annahme‑ oder Genehmigungsurkunde zur Vertragspartei; die in Anlage I aufgeführten Nichtunterzeichnerstaaten werden mit der Hinterlegung einer Beitrittserklärung zur Vertragspartei. Die Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunden der Staaten aus Kategorie I und II zeigen die Höhe des Erstbeitrages an, zu dessen Zahlung sie sich verpflichteten. Die Unterzeichnung und die Hinterlegung der Ratifikations‑, Annahme‑, Genehmigungs‑ oder Beitrittsurkunden kann seitens dieser Staaten innert Jahresfrist nach Inkrafttreten der vorliegenden Vereinbarung erfolgen.
@@ -376,7 +376,7 @@ Anlage I
 | Australien Belgien Dänemark Deutschland Finnland Frankreich Irland Italien Japan Kanada Luxemburg Neuseeland Niederlande Norwegen Österreich Schweden Schweiz Spanien Vereinigtes Königreich [tab]Grossbritannien [tab]und Nordirland Vereinigte Staaten [tab]von Amerika | Algerien Gabun Indonesien Irak Iran Katar Kuwait Libyen Nigeria Saudi-Arabien Venezuela Vereinigte Arabische [tab]Emirate | Ägypten Äthiopien Argentinien Bangladesch Bolivien Botswana Brasilien Chile Costa Rica Dominikanische Republik Ekuador El Salvador Ghana Griechenland Guatemala Guinea Haiti Honduras Indien Israel[^25] Jamaika Kamerun Kapverden Kenia Kolumbien Kongo (Brazzaville) Kongo (Kinshasa) Korea (Süd) Kuba Liberia Mali Malta Marokko Mexiko Nicaragua Pakistan |
 |  |  | Panama Papua-Neuguinea Peru Portugal Philippinen Rumänien Rwanda Sambia Senegal Serbien Sierra Leone Somalia Sri Lanka Sudan Swasiland Syrien Tansania Thailand Tschad Tunesien Türkei Uganda Uruguay |
 
-# Zweiter Teil – Zusagen von Erstbeiträgen<sup>a</sup>
+# Zweiter Teil – Zusagen von Erstbeiträgen<sup><sup>a</sup></sup>
 
 (Die Anmerkungen finden sich am Schluss)
 
@@ -384,7 +384,7 @@ Anlage I
 |---|---|---|---|---|---|
 | Kategorie I |  |  |  |  |  |
 | Australien | australische Dollar | 8 000 000 | <sup>c</sup> | 8 609 840 |  |
-| Belgien | belgischer Franken<br>US-Dollar | 500 000 000<br>1 000 000 | ⎫<br>⎬<br>⎭ | c | 11 930 855 |
+| Belgien | belgischer Franken <br>US-Dollar | 500 000 000<br>1 000 000 | ⎫<br>⎬<br>⎭ | c | 11 930 855 |
 | Dänemark | US-Dollar | 7 500 000 | <sup>c</sup> | 6 559 163 |  |
 | [tab]Deutschland | US-Dollar | 55 000 000 | <sup>c d</sup> | 48 100 525 |  |
 | Finnland | Markkas | 12 000 000 | <sup>c</sup> | 2 692 320 |  |
@@ -395,13 +395,13 @@ Anlage I
 | Kanada | kanadische Dollar | 33 000 000 | <sup>c</sup> | 29 497 446 |  |
 | Luxemburg | Sonderziehungsrechte | 320 000 | <sup>c</sup> | 320 000 |  |
 | Neuseeland | neuseeländischer Dollar | 2 000 000 | <sup>c</sup> | 1 721 998 |  |
-| Niederlande | Gulden<br>US-Dollar | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ |  | 34 594 265 |
-| Norwegen | norwegische Krone<br>US-Dollar | 75 000 000<br>9 981 851 | ⎫<br>⎬<br>⎭ | <sup>c</sup> ** | 20 612 228 |
+| Niederlande | Gulden <br>US-Dollar | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ |  | 34 594 265 |
+| Norwegen | norwegische Krone <br>US-Dollar | 75 000 000<br>9 981 851 | ⎫<br>⎬<br>⎭ | <sup>c</sup> ** | 20 612 228 |
 | Österreich | US-Dollar | 4 800 000 | <sup>c</sup> | 4 197 864 |  |
-| Schweden | schwedische Krone<br>US-Dollar | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ | *** | 22 325 265 |
+| Schweden | schwedische Krone <br>US-Dollar | 100 000 000<br>3 000 000 | ⎫<br>⎬<br>⎭ | *** | 22 325 265 |
 | Schweiz | Schweizer Franken | 22 000 000 | <sup>c</sup> | 7 720 790 |  |
 | Spanien | US-Dollar | 2 000 000 | <sup>e</sup> | 1 749 110 |  |
-| Vereinigtes Königreich [tab]Grossbritannien [tab]und Nordirland | Pfund Sterling | 18 000 000 |  | 27 894 780 |  |
+| Vereinigtes Königreich [tab]Grossbritannien[tab]und Nordirland | Pfund Sterling | 18 000 000 |  | 27 894 780 |  |
 | Vereinigte Staaten [tab]von Amerika | US-Dollar | 200 000 000 |  | 174 911 000 |  |
 | Zwischentotal | 496 149 059 |  |  |  |  |
 | Kategorie II |  |  |  |  |  |
@@ -429,19 +429,19 @@ Anlage I
 | Ghana | US-Dollar | 100 000 |  | 87 456 |  |
 | Guinea | Syli | 25 000 000 | <sup>c</sup> |  | 1 012 145 |
 | Honduras | US-Dollar | 25 000 |  | 21 864 |  |
-| Indien | US-Dollar<br>indische Rupie | 2 500 000<br>Gegenwert von<br>2 500 000<br>US-Dollar |  | 2 186 388 | 2 186 388 |
+| Indien | US-Dollar <br>indische Rupie | 2 500 000<br>Gegenwert von<br>2 500 000<br>US-Dollar |  | 2 186 388 | 2 186 388 |
 | Israel | israelisches Pfund | Gegenwert von<br>150 000<br>US-Dollar | <sup>c g</sup> |  | 131 183 |
 | Jugoslawien | jugoslawischer Dinar | Gegenwert von<br>300 000<br>US-Dollar |  |  | 262 367 |
 | Kamerun | US-Dollar | 10 000 |  | 8 746 |  |
 | Kenia | kenianischer Shilling | Gegenwert von<br>1 000 000<br>US-Dollar |  |  | 874 555 |
-| Korea (Süd) | US-Dollar<br>Won | 100 000<br>Gegenwert von<br>100 000<br>US-Dollar |  | 87 456 | 87 456 |
+| Korea (Süd) | US-Dollar <br>Won | 100 000<br>Gegenwert von<br>100 000<br>US-Dollar |  | 87 456 | 87 456 |
 | Mexiko | US-Dollar | 5 000 000 |  | 4 372 775 |  |
 | Nicaragua | Cordoba | 200 000 |  |  | 24 894 |
-| Pakistan | US-Dollar<br>pakistanische Rupie | 500 000<br>Gegenwert von<br>500 000<br>US-Dollar |  | 437 278 | 437 278 |
+| Pakistan | US-Dollar <br>pakistanische Rupie | 500 000<br>Gegenwert von<br>500 000<br>US-Dollar |  | 437 278 | 437 278 |
 | Philippinen | US-Dollar<sup>h</sup> | 250 000 | <sup>h</sup> | 43 728 | 174 911 |
 | Rumänien | Lei | Gegenwert von<br>1 000 000<br>US-Dollar |  |  | 874 555 |
 | Sierra Leone | Leone | 20 000 |  |  | 15 497 |
-| Sri Lanka | US-Dollar<br>Rupie von Sri Lanka | 500 000<br>Gegenwert von<br>500 000<br>US-Dollar |  | 437 278 | 437 278 |
+| Sri Lanka | US-Dollar <br>Rupie von Sri Lanka | 500 000<br>Gegenwert von<br>500 000<br>US-Dollar |  | 437 278 | 437 278 |
 | Syrien | syrisches Pfund | 500 000 |  |  | 111 409 |
 | Tansania | tansanischer Shilling | 300 000 |  |  | 31 056 |
 | Thailand | US-Dollar | 100 000 |  | 87 456 |  |
@@ -459,15 +459,15 @@ Anlage I
 
 Anmerkungen
 
-| <sup>a</sup> | Es bleibt, wo vorgeschrieben, die Erteilung der Zustimmung des Gesetzgebers<br>vorbehalten. |
+| <sup>a</sup> | Es bleibt, wo vorgeschrieben, die Erteilung der Zustimmung des Gesetzgebers <br>vorbehalten. |
 |---|---|
-| <sup>b</sup> | Sonderziehungsrechte des Internationalen Währungs-Fonds mit Bewertung am<br>10. Juni 1976. Diese Gegenwerte werden lediglich im Zusammenhang mit Abschnitt 2a) von Artikel 5 der Vereinbarung zu Informationszwecken aufgeführt, unter der <br>Voraussetzung, dass die zugesagten Erstbeträge, gemäss Abschnitt 2a) von Artikel 4 der Vereinbarung, in Höhe und Währung wie vom betreffenden Staat angegeben, zahlbar sind. |
+| <sup>b</sup> | Sonderziehungsrechte des Internationalen Währungs-Fonds mit Bewertung am <br>10. Juni 1976. Diese Gegenwerte werden lediglich im Zusammenhang mit Abschnitt 2a) von Artikel 5 der Vereinbarung zu Informationszwecken aufgeführt, unter der <br>Voraussetzung, dass die zugesagten Erstbeträge, gemäss Abschnitt 2a) von Artikel 4 der Vereinbarung, in Höhe und Währung wie vom betreffenden Staat angegeben, zahlbar sind. |
 | <sup>c</sup> | Zahlbar in drei Raten. |
 | <sup>d</sup> | Einschliesslich eines zusätzlichen Beitrags von 3 Millionen US-Dollar, der unter dem Vorbehalt der notwendigen Budgetvorkehrungen für das Finanzjahr 1977 angekündigt wurde. |
 | <sup>e</sup> | Zahlbar in Raten. |
 | <sup>f</sup> | Zu verwenden auf argentinischem Hoheitsgebiet zur Bezahlung von Gütern und <br>Dienstleistungen, deren der Fonds bedarf. |
 | <sup>g</sup> | Für technische Zusammenarbeit verwendbar. |
-| <sup>h</sup> | Davon wurden 200 000 US-Dollar unter Vorbehalt einer späteren Bestätigung<br>angekündigt. Ebenso bedürfen das Zahlungsverfahren und die dazu verwendete Währung der Bestätigung. Dieser Betrag wurde deshalb vorläufig in der Kolonne der nicht frei konvertierbaren Währungen eingetragen. |
+| <sup>h</sup> | Davon wurden 200 000 US-Dollar unter Vorbehalt einer späteren Bestätigung <br>angekündigt. Ebenso bedürfen das Zahlungsverfahren und die dazu verwendete Währung der Bestätigung. Dieser Betrag wurde deshalb vorläufig in der Kolonne der nicht frei konvertierbaren Währungen eingetragen. |
 | <sup>i</sup> | Entspricht 1 011 776 023 US-Dollar vom 10. Juni 1976. |
 | * | Die effektiv gezahlte Summe beträgt 127 500 000 französische Franken. |
 | ** | Die effektiv gezahlte Summe beträgt 130 000 000 norwegische Kronen. |
@@ -475,7 +475,7 @@ Anmerkungen
 
 Anlage II
 
-# Verteilung der Stimmen und Wahl der Mitglieder<br>des Verwaltungsrates
+# Verteilung der Stimmen und Wahl der Mitglieder <br>des Verwaltungsrates
 
 1. Der Gouverneursrat bestimmt in Übereinstimmung mit den in Absatz 29 dieser Anlage dargelegten Verfahren in angemessenen Zeitabständen die Verteilung der Sitze der Mitglieder und der stellvertretenden Mitglieder des Fonds, und er berücksichtigt hierbei i) die Notwendigkeit, die Beschaffung von Mitteln für den Fonds fortzusetzen und zu fördern, ii) die Notwendigkeit, eine gerechte geografische Verteilung der betreffenden Sitze sicherzustellen und iii) die Rolle der in der Entwicklung befindlichen Mitgliedstaaten bei der Leitung des Fonds.
 
@@ -558,9 +558,9 @@ Abstimmung im Verwaltungsrat
 
 29. *Änderung der Absätze 1 bis 4, 7, 11 und 25 bis 29**.* Die Verfahren nach den Absätzen 1 bis 4, 7, 11 und 25 bis 29 dieser Anlage können von Zeit zu Zeit mit einer Zweidrittelmehrheit der Gesamtstimmenzahl des Gouverneursrates abgeändert werden. Sofern nicht anders vereinbart, wird jegliche Änderung der Absätze 1 bis 4, 7, 11 und 25 bis 29 mit ihrer Annahme wirksam.
 
-Geltungsbereich am 12. Oktober 2004
+Geltungsbereich am 7. Januar 2011
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 13. Dezember | 1978 B | 13. Dezember | 1978 |
 | Ägypten | 11. Oktober | 1977 | 30. November | 1977 |
@@ -573,7 +573,7 @@ Geltungsbereich am 12. Oktober 2004
 | Armenien | 23. März | 1993 B | 23. März | 1993 |
 | Aserbaidschan | 11. April | 1994 B | 11. April | 1994 |
 | Äthiopien | 7. September | 1977 | 30. November | 1977 |
-| Australien | 21. Oktober | 1977 | 30. November | 1977 |
+| Bahamas | 28. Februar | 2008 B | 28. Februar | 2008 |
 | Bangladesch | 9. Mai | 1977 | 30. November | 1977 |
 | Barbados | 13. Dezember | 1978 B | 13. Dezember | 1978 |
 | Belgien | 9. Dezember | 1977 | 9. Dezember | 1977 |
@@ -592,7 +592,7 @@ Geltungsbereich am 12. Oktober 2004
 | Costa Rica | 16. November | 1978 | 16. November | 1978 |
 | Côte d’Ivoire | 19. Januar | 1982 B | 19. Januar | 1982 |
 | Dänemark | 28. Juni | 1977 | 30. November | 1977 |
-| Deutschland* | 14. Oktober | 1977 | 30. November | 1977 |
+| Deutschland | 14. Oktober | 1977 | 30. November | 1977 |
 | Dominica | 29. Januar | 1980 B | 29. Januar | 1980 |
 | Dominikanische Republik | 29. Dezember | 1977 B | 29. Dezember | 1977 |
 | Dschibuti | 14. Dezember | 1977 B | 14. Dezember | 1977 |
@@ -634,6 +634,7 @@ Geltungsbereich am 12. Oktober 2004
 | Katar | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Kenia | 10. November | 1977 | 30. November | 1977 |
 | Kirgisistan | 10. September | 1993 B | 10. September | 1993 |
+| Kiribati | 23. Februar | 2005 B | 23. Februar | 2005 |
 | Kolumbien | 16. Juli | 1979 B | 16. Juli | 1979 |
 | Komoren | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Kongo (Brazzaville) | 27. Juli | 1978 | 27. Juli | 1978 |
@@ -656,6 +657,7 @@ Geltungsbereich am 12. Oktober 2004
 | Mali | 30. September | 1977 | 30. November | 1977 |
 | Malta | 23. September | 1977 | 30. November | 1977 |
 | Marokko | 16. Dezember | 1977 | 16. Dezember | 1977 |
+| Marshallinseln | 18. Februar | 2009 B | 18. Februar | 2009 |
 | Mauretanien | 26. Juni | 1979 B | 26. Juni | 1979 |
 | Mauritius | 29. Januar | 1979 B | 29. Januar | 1979 |
 | Mazedonien | 26. Januar | 1994 B | 26. Januar | 1994 |
@@ -668,10 +670,11 @@ Geltungsbereich am 12. Oktober 2004
 | Nepal | 5. Mai | 1978 B | 5. Mai | 1978 |
 | Neuseeland | 10. Oktober | 1977 | 30. November | 1977 |
 | Nicaragua | 28. Oktober | 1977 | 30. November | 1977 |
-| Niederlande* | 29. Juli | 1977 | 30. November | 1977 |
+| Niederlande<sup>a</sup> | 29. Juli | 1977 | 30. November | 1977 |
 | [tab]Aruba | 1. Januar | 1986 | 1. Januar | 1986 |
 | Niger | 13. Dezember | 1977 B | 13. Dezember | 1977 |
 | Nigeria | 25. Oktober | 1977 | 30. November | 1977 |
+| Niue | 20. Juli | 2006 B | 20. Juli | 2006 |
 | Norwegen | 8. Juli | 1977 | 30. November | 1977 |
 | Oman | 19. April | 1983 B | 19. April | 1983 |
 | Österreich | 12. Dezember | 1977 | 12. Dezember | 1977 |
@@ -684,9 +687,6 @@ Geltungsbereich am 12. Oktober 2004
 | Portugal | 30. November | 1978 | 30. November | 1978 |
 | Ruanda | 29. November | 1977 | 30. November | 1977 |
 | Rumänien* | 25. November | 1977 | 30. November | 1977 |
-| St. Kitts und Nevis | 21. Januar | 1986 B | 21. Januar | 1986 |
-| St. Lucia | 9. Oktober | 1980 B | 9. Oktober | 1980 |
-| St. Vincent und die Grenadinen | 8. März | 1990 B | 8. März | 1990 |
 | Salomoninseln | 13. März | 1981 B | 13. März | 1981 |
 | Sambia | 16. Dezember | 1977 B | 16. Dezember | 1977 |
 | Samoa | 13. Dezember | 1977 B | 13. Dezember | 1977 |
@@ -701,6 +701,9 @@ Geltungsbereich am 12. Oktober 2004
 | Somalia | 8. September | 1977 | 30. November | 1977 |
 | Spanien | 27. November | 1978 | 27. November | 1978 |
 | Sri Lanka | 23. März | 1977 | 30. November | 1977 |
+| St. Kitts und Nevis | 21. Januar | 1986 B | 21. Januar | 1986 |
+| St. Lucia | 9. Oktober | 1980 B | 9. Oktober | 1980 |
+| St. Vincent und die Grenadinen | 8. März | 1990 B | 8. März | 1990 |
 | Südafrika | 14. Februar | 1997 B | 14. Februar | 1997 |
 | Sudan | 12. Dezember | 1977 | 12. Dezember | 1977 |
 | Suriname | 15. Februar | 1983 B | 15. Februar | 1983 |
@@ -726,8 +729,9 @@ Geltungsbereich am 12. Oktober 2004
 | Zentralafrikanische Republik | 11. Dezember | 1978 B | 11. Dezember | 1978 |
 | Zypern | 20. Dezember | 1977 B | 20. Dezember | 1977 |
 | * | [tab]Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org > Enregistrement et <br>Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
+| <sup>a</sup> | Für das Königreich in Europa. |  |  |  |
 
-[^1]: SR 972.0
+[^1]: AS 1978 838
 [^2]: Aufgehoben durch die Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, mit Wirkung seit 20. Febr. 1997 (AS 2008 3765).
 [^3]: Ursprünglich Abschn. 4. Fassung gemäss Ziff. I der Resolution 86/XVIII des Gourverneursrats vom 26. Jan. 1995, in Kraft seit 20. Febr. 1997 (AS 2008 3765).
 [^4]: Fassung gemäss Resolution 100/XX des Gourverneursrats vom 21. Febr. 1997, in Kraft seit 21. Febr. 1997 (AS 2008 3765).
