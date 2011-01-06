@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accord du 13 juin 1976 portant création du Fonds international de développement agricole (avec annexes)"
 lang: "fr"
-version: "2006-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20061222/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20061222-fr-xml.xml"
+version: "2011-01-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20110107/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20110107-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>portant création du Fonds international<br>de développement agricole
 
 Conclu à Rome le 13 juin 1976<br>Approuvé par l’Assemblée fédérale le 24 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 21 octobre 1977<br>Entré en vigueur pour la Suisse le 30 novembre 1977
 
-(État le 22 décembre 2006)
+(État le 7 janvier 2011)
 
 *Préambule*
 
@@ -555,7 +555,7 @@ Modifications
 
 29. *Modification des par. 1 à 4, 7, 11 et 25 à 29**.* Les procédures énoncées aux par. 1 à 4, 7, 11 et 25 à 29 de la présente annexe peuvent être modifiées de temps à autre à la majorité des deux tiers du nombre total des voix du Conseil des gouverneurs. Sauf décision contraire, toute modification des par. 1 à 4, 7, 11 et 25 à 29 prend effet dès son adoption.
 
-Champ d’application le 12 octobre 2004
+Champ d’application le 7 janvier 2011
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -571,6 +571,7 @@ Champ d’application le 12 octobre 2004
 | Arménie | 23 mars | 1993 A | 23 mars | 1993 |
 | Autriche | 12 décembre | 1977 | 12 décembre | 1977 |
 | Azerbaïdjan | 11 avril | 1994 A | 11 avril | 1994 |
+| Bahamas | 28 février | 2008 A | 28 février | 2008 |
 | Bangladesh | 9 mai | 1977 | 30 novembre | 1977 |
 | Barbade | 13 décembre | 1978 A | 13 décembre | 1978 |
 | Belgique | 9 décembre | 1977 | 9 décembre | 1977 |
@@ -628,6 +629,7 @@ Champ d’application le 12 octobre 2004
 | Haïti | 19 décembre | 1977 A | 19 décembre | 1977 |
 | Honduras | 13 décembre | 1977 | 13 décembre | 1977 |
 | Îles Cook | 25 mars | 1993 A | 25 mars | 1993 |
+| Îles Marshall | 18 février | 2009 A | 18 février | 2009 |
 | Îles Salomon | 13 mars | 1981 A | 13 mars | 1981 |
 | Inde | 28 mars | 1977 | 30 novembre | 1977 |
 | Indonésie | 27 septembre | 1977 | 30 novembre | 1977 |
@@ -643,6 +645,7 @@ Champ d’application le 12 octobre 2004
 | Kazakhstan | 25 septembre | 1998 A | 25 septembre | 1998 |
 | Kenya | 10 novembre | 1977 | 30 novembre | 1977 |
 | Kirghizistan | 10 septembre | 1993 A | 10 septembre | 1993 |
+| Kiribati | 23 février | 2005 A | 23 février | 2005 |
 | Koweït | 29 juillet | 1977 | 30 novembre | 1977 |
 | Laos | 13 décembre | 1978 A | 13 décembre | 1978 |
 | Lesotho | 13 décembre | 1977 A | 13 décembre | 1977 |
@@ -670,6 +673,7 @@ Champ d’application le 12 octobre 2004
 | Nicaragua | 28 octobre | 1977 | 30 novembre | 1977 |
 | Niger | 13 décembre | 1977 A | 13 décembre | 1977 |
 | Nigéria | 25 octobre | 1977 | 30 novembre | 1977 |
+| Nioué | 20 juillet | 2006 A | 20 juillet | 2006 |
 | Norvège | 8 juillet | 1977 | 30 novembre | 1977 |
 | Nouvelle-Zélande | 10 octobre | 1977 | 30 novembre | 1977 |
 | Oman | 19 avril | 1983 A | 19 avril | 1983 |
