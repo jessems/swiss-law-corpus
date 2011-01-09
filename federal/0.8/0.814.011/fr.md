@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2009-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20090811/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20090811-fr-pdf-a.pdf"
+version: "2011-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20110110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20110110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 9 juillet 2003
 Entré en vigueur pour la Suisse le 16 février 2005
 
-(Etat le 11 août 2009)
+(Etat le 10 janvier 2011)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention-cadre des Nations Unies sur les changements climatiques (ci-après dénommée la «Convention»),
@@ -1135,7 +1135,7 @@ Pays en transition vers une économie de marché.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 11 août 20094
+Champ d’application le 10 janvier 20114
 Etats parties
 
 Ratification
@@ -1166,6 +1166,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -1177,8 +1178,6 @@ Chili
 Chine
 Hong Kong
 Macao
-Chypre
-Colombie
 
 31 juillet
 1er avril
@@ -1205,6 +1204,7 @@ Colombie
 16 avril
 8 août
 23 août
+20 août
 15 août
 31 mars
 18 octobre
@@ -1216,8 +1216,6 @@ Colombie
 30 août
 8 avril
 14 janvier
-16 juillet
-30 novembre
 
 4
 
@@ -1250,6 +1248,7 @@ Entrée en vigueur
 2007 A
 2003 A
 2002
+2009 A
 2002
 2005 A
 2001 A
@@ -1261,8 +1260,6 @@ Entrée en vigueur
 2002
 2003
 2008
-1999 A
-2001 A
 
 16 février
 30 juin
@@ -1289,6 +1286,7 @@ Entrée en vigueur
 15 juillet
 16 février
 16 février
+18 novembre
 16 février
 29 juin
 16 février
@@ -1300,8 +1298,6 @@ Entrée en vigueur
 16 février
 16 février
 14 janvier
-16 février
-16 février
 
 2005
 2005
@@ -1328,6 +1324,7 @@ Entrée en vigueur
 2007
 2005
 2005
+2009
 2005
 2005
 2005
@@ -1339,9 +1336,9 @@ Entrée en vigueur
 2005
 2005
 2008
-2005
-2005
 
+RO 2004 5230, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959 et
+2011 469.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1354,11 +1351,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Chypre
+Colombie
 Comores
-Communauté européenne
-(CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
@@ -1402,15 +1397,9 @@ Inde
 Indonésie
 Iran
 
+16 juillet
+30 novembre
 10 avril
-
-2008 A
-
-9 juillet
-
-2008
-
-31 mai
 12 février
 23 mars
 27 avril
@@ -1454,7 +1443,11 @@ Iran
 3 décembre
 22 août
 
-2002
+Entrée en vigueur
+
+1999 A
+2001 A
+2008 A
 2007 A
 2005 A
 2005 A
@@ -1499,6 +1492,8 @@ Iran
 2005 A
 
 16 février
+16 février
+9 juillet
 13 mai
 21 juin
 26 juillet
@@ -1543,6 +1538,8 @@ Iran
 20 novembre
 
 2005
+2005
+2008
 2007
 2005
 2005
@@ -1596,6 +1593,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Iraq
 Irlande
 Islande
 Israël
@@ -1640,8 +1638,8 @@ Nauru*
 Népal
 Nicaragua
 Niger
-Nigéria
 
+28 juillet
 31 mai
 23 mai
 15 mars
@@ -1686,12 +1684,12 @@ Nigéria
 16 septembre
 18 novembre
 30 septembre
-10 décembre
 
 28
 
 Entrée en vigueur
 
+2009 A
 2002
 2002 A
 2004
@@ -1736,8 +1734,8 @@ Entrée en vigueur
 2005 A
 1999
 2004
-2004 A
 
+26 octobre
 16 février
 16 février
 16 février
@@ -1782,8 +1780,8 @@ Entrée en vigueur
 15 décembre
 16 février
 16 février
-10 mars
 
+2009
 2005
 2005
 2005
@@ -1828,7 +1826,6 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
 
 0.814.011
 
@@ -1839,6 +1836,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Nigéria
 Nioué
 Norvège
 Nouvelle-Zélandeb
@@ -1872,6 +1870,7 @@ Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Sainte-Lucie
+Saint-Marin
 Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
@@ -1882,9 +1881,8 @@ Sierra Leone
 Singapour
 Slovaquie
 Slovénie
-Soudan
-Sri Lanka
 
+10 décembre
 6 mai
 30 mai
 19 décembre
@@ -1918,6 +1916,7 @@ Sri Lanka
 22 juillet
 8 avril
 20 août
+28 avril
 31 décembre
 27 novembre
 25 avril
@@ -1928,11 +1927,10 @@ Sri Lanka
 12 avril
 31 mai
 2 août
-2 novembre
-3 septembre
 
 Entrée en vigueur
 
+2004 A
 1999
 2002
 2002
@@ -1966,6 +1964,7 @@ Entrée en vigueur
 2004 A
 2008 A
 2003
+2010 A
 2004
 2000
 2008 A
@@ -1976,9 +1975,8 @@ Entrée en vigueur
 2006 A
 2002
 2002
-2004 A
-2002 A
 
+10 mars
 16 février
 16 février
 16 février
@@ -2012,6 +2010,7 @@ Entrée en vigueur
 16 février
 7 juillet
 16 février
+27 juillet
 31 mars
 16 février
 24 juillet
@@ -2022,9 +2021,8 @@ Entrée en vigueur
 11 juillet
 16 février
 16 février
-16 février
-16 février
 
+2005
 2005
 2005
 2005
@@ -2058,6 +2056,7 @@ Entrée en vigueur
 2005
 2008
 2005
+2010
 2005
 2005
 2008
@@ -2066,8 +2065,6 @@ Entrée en vigueur
 2005
 2007
 2006
-2005
-2005
 2005
 2005
 29
@@ -2081,6 +2078,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Somalie
+Soudan
+Sri Lanka
 Suède
 Suisse
 Suriname
@@ -2088,6 +2088,7 @@ Swaziland
 Syrie
 Tadjikistan
 Tanzanie
+Tchad
 Thaïlande
 Timor-Leste
 Togo
@@ -2098,6 +2099,7 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne (UE)*
 Uruguay
 Vanuatu
 Venezuela
@@ -2106,6 +2108,9 @@ Yémen
 Zambie
 Zimbabwe
 
+26 juillet
+2 novembre
+3 septembre
 31 mai
 9 juillet
 25 septembre
@@ -2113,6 +2118,7 @@ Zimbabwe
 27 janvier
 29 décembre
 26 août
+18 août
 28 août
 14 octobre
 2 juillet
@@ -2123,6 +2129,7 @@ Zimbabwe
 28 mai
 16 novembre
 12 avril
+31 mai
 5 février
 17 juillet
 18 février
@@ -2135,6 +2142,9 @@ Zimbabwe
 
 Entrée en vigueur
 
+2010 A
+2004 A
+2002 A
 2002
 2003
 2006 A
@@ -2142,6 +2152,7 @@ Entrée en vigueur
 2006 A
 2008 A
 2002 A
+2009 A
 2002
 2008 A
 2004 A
@@ -2152,6 +2163,7 @@ Entrée en vigueur
 2009 A
 1998
 2004
+2002
 2001
 2001 A
 2005 A
@@ -2160,6 +2172,9 @@ Entrée en vigueur
 2006
 2009 A
 
+24 octobre
+16 février
+16 février
 16 février
 16 février
 24 décembre
@@ -2167,6 +2182,7 @@ Entrée en vigueur
 27 avril
 29 mars
 16 février
+17 novembre
 16 février
 12 janvier
 16 février
@@ -2179,12 +2195,16 @@ Entrée en vigueur
 16 février
 16 février
 16 février
+16 février
 19 mai
 16 février
 16 février
 5 octobre
 28 septembre
 
+2010
+2005
+2005
 2005
 2005
 2006
@@ -2192,6 +2212,7 @@ Entrée en vigueur
 2006
 2009
 2005
+2009
 2005
 2009
 2005
@@ -2200,6 +2221,7 @@ Entrée en vigueur
 2005
 2005
 2009
+2005
 2005
 2005
 2005
