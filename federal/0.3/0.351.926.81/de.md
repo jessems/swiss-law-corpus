@@ -4,8 +4,8 @@ sr: "0.351.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/211"
 title: "Abkommen vom 26. Oktober 2004 über die Zusammenarbeit zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits zur Bekämpfung von Betrug und sonstigen rechtswidrigen Handlungen, die ihre finanziellen Interessen beeinträchtigen (mit Schlussakte)"
 lang: "de"
-version: "2009-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20090408/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20090408-de-pdf-a.pdf"
+version: "2011-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20110110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20110110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Abgeschlossen am 26. Oktober 2004
 Von der Bundesversammlung genehmigt am 17. Dezember 20041
 Provisorisch angewendet ab 8. April 20092
 
-(Stand am 8. April 2009)
+(Stand am 10. Januar 2011)
 
 Die Schweizerische Eidgenossenschaft
 einerseits
@@ -1152,7 +1152,7 @@ Abk. mit der EG
 Stand des Ratifikationsprozesses und
 Stand der vorläufigen Anwendung des Abkommens zwischen
 der Schweiz und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
-(Art. 44 Abs. 3)
+(Art. 44 Abs. 3), am 10. Januar 201113
 Mitgliedstaat
 
 Ratifikation
@@ -1161,7 +1161,7 @@ Belgien
 Bulgarien
 Dänemark
 Deutschland
-Europäische Gemeinschaft
+Europäische Union
 Estland
 Finnland
 Frankreich
@@ -1196,21 +1196,15 @@ Zypern
 15.01.2009
 12.04.2007
 
-Inkrafttreten
+13
 
-Vorläufig angewendet ab:
-
-08.04.2009
-09.04.2009
-08.04.2009
-15.04.2009
-08.04.2009
-
+20.04.2010
 09.06.2005
 16.02.2007
 29.01.2009
 14.05.2008
 23.06.2006
+21.12.2009
 06.09.2006
 11.06.2008
 03.04.2008
@@ -1224,12 +1218,25 @@ Vorläufig angewendet ab:
 27.04.2006
 25.01.2008
 
+Vorläufig angewendet ab:
+
 08.04.2009
+09.04.2009
+08.04.2009
+06.01.2011
+15.04.2009
+08.04.2009
+
+21.03.2010
+08.04.2009
+19.01.2010
 08.04.2009
 08.04.2009
 08.04.2009
 
 20.04.2009
+
+AS 2011 693
 
 25
 
