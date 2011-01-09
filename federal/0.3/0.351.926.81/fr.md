@@ -4,8 +4,8 @@ sr: "0.351.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/211"
 title: "Accord de coopération du 26 octobre 2004 entre la Confédération suisse, d'une part, et la Communauté européenne et ses États membres, d'autre part, pour lutter contre la fraude et toute autre activité illégale portant atteinte à leurs intérêts financiers (avec acte final)"
 lang: "fr"
-version: "2009-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20090408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20090408-fr-pdf-a.pdf"
+version: "2011-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20110110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20110110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclu le 26 octobre 2004
 Approuvé par l’Assemblée fédérale le 17 décembre 20041
 Appliqué provisoirement dès le 8 avril 20092
 
-(Etat le 8 avril 2009)
+(Etat le 10 janvier 2011)
 
 La Confédération suisse,
 d’une part,
@@ -210,7 +210,6 @@ Rapport avec d’autres accords
 Le présent titre n’affecte ni les dispositions applicables à l’entraide judiciaire en
 matière pénale, ni les obligations plus étendues dans le domaine de l’assistance
 administrative ou les dispositions plus avantageuses d’arrangements bilatéraux ou
-multilatéraux de coopération entre les parties contractantes, notamment le Protocole
 
 4
 
@@ -219,6 +218,7 @@ aux intérêts financiers. Ac. avec la CE
 
 0.351.926.81
 
+multilatéraux de coopération entre les parties contractantes, notamment le Protocole
 additionnel relatif à l’assistance administrative mutuelle en matière douanière du
 9 juin 19973.
 Art. 8
@@ -267,17 +267,18 @@ requérante au cours d’une période donnée impose des charges administratives
 b)
 
 l’autorité de la partie contractante requérante n’a pas épuisé les sources habituelles d’information qu’elle aurait pu, selon les circonstances, utiliser pour
-obtenir les informations demandées sans risquer de nuire à l’obtention du
-résultat recherché.
 
 RS 0.632.401.02
 
 5
 
 0.351.926.81
-Art. 11
 
 Entraide judiciaire
+
+obtenir les informations demandées sans risquer de nuire à l’obtention du
+résultat recherché.
+Art. 11
 
 Services centraux
 
@@ -317,7 +318,6 @@ requise, aux documents et aux renseignements au sens du par. 1 en possession des
 autorités de cette partie contractante qui se réfèrent à des activités illégales précises
 tombant dans le champ d’application du présent accord. Ces agents sont autorisés à
 prendre des copies de ladite documentation.
-
 6
 
 Lutte contre la fraude et toute autre activité illégale portant atteinte
@@ -1158,20 +1158,18 @@ application.
 
 22
 
-0.351.926.81
-
 Lutte contre la fraude et toute autre activité illégale portant atteinte
 aux intérêts financiers. Ac. avec la CE
+
+0.351.926.81
 
 Etat des ratifications et
 de l’application provisoire de l’Accord entre
 la Suisse et la Communauté européenne et ses Etats membres
-(art. 44, al. 3)
+(art. 44, al. 3), le 10 janvier 20116
 Etats membres
 
 Ratification
-
-Entré en vigueur
 
 Appliqué provisoirement dès le:
 
@@ -1180,8 +1178,7 @@ Autriche
 Belgique
 Bulgarie
 Chypre
-Communauté
-européenne
+Union européenne
 Danemark
 Espagne
 Estonie
@@ -1212,28 +1209,30 @@ Slovénie
 13.10.2008
 25.01.2008
 19.12.2008
-
-08.04.2009
-
 08.11.2006
 16.11.2007
 03.03.2005
 15.01.2009
 12.04.2007
 
+09.04.2009
+
+6
+
+08.04.2009
+08.04.2009
+
+06.01.2011
 15.04.2009
 08.04.2009
 
-09.04.2009
-
-08.04.2009
-
 31.03.2006
-
+20.04.2010
 09.06.2005
 16.02.2007
 29.01.2009
 14.05.2008
+21.12.2009
 06.09.2006
 11.06.2008
 25.07.2006
@@ -1244,12 +1243,15 @@ Slovénie
 04.05.2007
 21.12.2005
 
+21.03.2010
 08.04.2009
-
+19.01.2010
 08.04.2009
 20.04.2009
 08.04.2009
 08.04.2009
+
+RO 2011 693
 
 23
 

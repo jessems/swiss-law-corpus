@@ -4,8 +4,8 @@ sr: "0.351.926.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/211"
 title: "Accordo del 26 ottobre 2004 di cooperazione fra la Confederazione Svizzera, da un lato, e la Comunità europea e i suoi Stati membri dall'altro, per lottare contro la frode e ogni altra attività illecita che leda i loro interessi finanziari (con Atto finale)"
 lang: "it"
-version: "2009-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20090408/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20090408-it-pdf-a.pdf"
+version: "2011-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/211/20110110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-211-20110110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Concluso il 26 ottobre 2004
 Approvato dall’Assemblea federale il 17 dicembre 20041
 Applicato provvisoriamente dall’8 aprile 20092
 
-(Stato 8 aprile 2009)
+(Stato 10 gennaio 2011)
 
 La Confederazione Svizzera,
 da un lato,
@@ -60,7 +60,7 @@ RU 2009 1299; FF 2004 5273
 RU 2009 1297
 2
 Stato delle ratifiche e dell’applicazione provvisoria dell’Acc. fra la Svizzera e la
-Comunità europea e i suoi Stati membri (art. 44, par. 3) in all.
+Comunità europea e i suoi Stati membri (art. 44 par. 3) in all.
 
 1
 
@@ -1128,8 +1128,9 @@ un elenco indicativo dei territori in cui il presente accordo trova applicazione
 
 Assistenza giudiziaria
 
-Stato delle ratifiche e dell’applicazione provvisoria dell’Accordo fra la Svizzera
-e la Comunità europea e i suoi Stati membri (art. 44 par. 3)
+Stato delle ratifiche e
+dell’applicazione provvisoria dell’Accordo fra la Svizzera e
+la Comunità europea e i suoi Stati membri (art. 44 par. 3), il 10 gennaio 20116
 Stati membri
 
 Ratifica
@@ -1144,6 +1145,7 @@ Estonia
 Finlandia
 Francia
 Germania
+Grecia
 Irlanda
 Italia
 Lettonia
@@ -1174,23 +1176,18 @@ Ungheria
 12.04.2007
 29.09.2008
 
+6
+
 24
 
-Entrata in vigore
+RU 2011 693
 
-Applicazione provvisoria dal:
-
-08.04.2009
-08.04.2009
-
-15.04.2009
-08.04.2009
-09.04.2009
-
+20.04.2010
 09.06.2005
 16.02.2007
 29.01.2009
 14.05.2008
+21.12.2009
 06.09.2006
 11.06.2008
 27.04.2006
@@ -1203,7 +1200,18 @@ Applicazione provvisoria dal:
 23.10.2008
 31.03.2006
 
+Applicazione provvisoria dal:
+
 08.04.2009
+08.04.2009
+06.01.2011
+15.04.2009
+08.04.2009
+09.04.2009
+
+21.03.2010
+08.04.2009
+19.01.2010
 20.04.2009
 08.04.2009
 
