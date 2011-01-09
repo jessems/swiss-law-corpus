@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocollo di Kyoto dell' 11 dicembre 1997 della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (con all.)"
 lang: "it"
-version: "2009-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20090811/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20090811-it-pdf-a.pdf"
+version: "2011-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20110110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20110110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 2 giugno 20032
 Ratificato con strumenti depositati dalla Svizzera il 9 luglio 2003
 Entrato in vigore per la Svizzera il 16 febbraio 2005
 
-(Stato 11 agosto 2009)
+(Stato 10 gennaio 2011)
 
 Le Parti del presente Protocollo,
 in qualità di Parti della Convenzione quadro delle Nazioni Unite sui cambiamenti
@@ -73,10 +73,9 @@ Art. 2
 1. Ogni Parte inclusa nell’Allegato I, nell’adempiere agli impegni quantificati di
 limitazione e di riduzione delle emissioni previsti all’articolo 3, al fine di promuovere
 lo sviluppo sostenibile:
+a)
 
 2
-
-a)
 
 attua e/o elabora politiche e misure, conformemente alle proprie circostanze
 nazionali, come:
@@ -104,22 +103,22 @@ viii) limitazione e/o riduzione delle emissioni di metano attraverso il recupero
 e l’uso nella gestione dei rifiuti, come pure nella produzione, nel
 trasporto e nella distribuzione di energia;
 
+Cambiamenti climatici. Prot. di Kyoto
+
 b)
+
+0.814.011
 
 coopera con le altre Parti incluse nell’Allegato I per rafforzare l’efficacia
 individuale e combinata delle politiche e misure adottate a titolo del presente
 articolo, conformemente all’articolo 4 paragrafo 2 lettera e comma i della
-
-Cambiamenti climatici. Prot. di Kyoto
-
-0.814.011
-
 Convenzione. A tal fine, dette Parti danno vita ad iniziative per condividere
 esperienze e scambiare informazioni su politiche e misure, in particolar modo
 sviluppando sistemi per migliorare la loro compatibilità, trasparenza ed efficacia. La Conferenza delle Parti, nella sua funzione di riunione delle Parti del
 Protocollo, esamina, nella sua prima sessione o quanto prima possibile, i
 mezzi per facilitare tale cooperazione, tenendo conto di tutte le informazioni
 pertinenti.
+
 2. Le Parti incluse nell’Allegato I cercano di limitare o ridurre le emissioni di gas ad
 effetto serra non inclusi nel Protocollo di Montreal generati da combustibili utilizzati
 nel trasporto aereo e marittimo, di concerto con l’Organizzazione internazionale
@@ -152,15 +151,15 @@ del presente Protocollo, deve aver ottenuto, entro il 2005, progressi dimostrabi
 all’assorbimento dei pozzi risultanti da attività umane direttamente legate alla variazione nella destinazione d’uso dei terreni e delle foreste, limitatamente alla forestazione, riforestazione e alla deforestazione dopo il 1990, calcolate come variazioni
 verificabili delle quantità di carbonio nel corso di ogni periodo di adempimento, sono
 utilizzate dalle Parti incluse nell’Allegato I per adempiere agli impegni assunti ai
-sensi del presente articolo. Sia le emissioni di gas ad effetto serra dalle fonti che gli
-assorbimenti dei pozzi associati a dette attività, sono comunicati in modo trasparente e
-verificabile ed esaminati a norma degli articoli 7 e 8.
 3
 
 0.814.011
 
 Protezione dell'equilibrio ecologico
 
+sensi del presente articolo. Sia le emissioni di gas ad effetto serra dalle fonti che gli
+assorbimenti dei pozzi associati a dette attività, sono comunicati in modo trasparente e
+verificabile ed esaminati a norma degli articoli 7 e 8.
 4. Precedentemente alla prima sessione della Conferenza delle Parti, nella sua
 funzione di riunione delle Parti del presente Protocollo, ogni Parte inclusa nell’Allegato I fornisce all’Organo sussidiario per l’assistenza scientifica e tecnologica, per
 esame, i dati per determinare il livello di quantità di carbonio nel 1990 e permettere
@@ -202,15 +201,15 @@ nell’Allegato B, di emissioni antropiche aggregate dei gas ad effetto serra di
 all’Allegato A, espresse in biossido di carbonio-equivalente e relative al 1990 o
 all’anno o al periodo di riferimento ai sensi del paragrafo 5, moltiplicata per cinque.
 Per il calcolo della quantità assegnata, le Parti incluse nell’Allegato I per le quali la
-variazione nella destinazione d’uso dei terreni e delle foreste costituiva nel 1990 una
-fonte netta di emissione di gas ad effetto serra includono nelle emissioni relative al
-1990 o ad altro periodo di riferimento le emissioni antropiche aggregate, espresse in
 4
 
 Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
+variazione nella destinazione d’uso dei terreni e delle foreste costituiva nel 1990 una
+fonte netta di emissione di gas ad effetto serra includono nelle emissioni relative al
+1990 o ad altro periodo di riferimento le emissioni antropiche aggregate, espresse in
 biossido di carbonio-equivalente, meno le quantità assorbite dai pozzi nel 1990,
 derivanti dalla variazione nella destinazione d’uso dei terreni.
 8. Tutte le Parti incluse nell’Allegato I possono utilizzare il 1995 come anno di
@@ -246,15 +245,14 @@ Art. 4
 1. Tutte le Parti incluse nell’Allegato I che abbiano concordato di adempiere
 congiuntamente agli impegni assunti a norma dell’articolo 3 sono considerate adempienti se il totale delle loro emissioni antropiche aggregate, espresse in biossido di
 carbonio-equivalente, di gas ad effetto serra indicati nell’Allegato A non supera la
-quantità loro assegnata, calcolata in funzione degli impegni quantificati di limitazione
-e di riduzione delle emissioni elencate nell’Allegato B e conformemente alle
-
 5
 
 0.814.011
 
 Protezione dell'equilibrio ecologico
 
+quantità loro assegnata, calcolata in funzione degli impegni quantificati di limitazione
+e di riduzione delle emissioni elencate nell’Allegato B e conformemente alle
 disposizioni dell’articolo 3. Il rispettivo livello di emissione assegnato a ciascuna
 delle Parti dell’accordo è stabilito nell’accordo.
 2. Le Parti di tale accordo notificano al Segretariato il contenuto dell’accordo alla
@@ -292,14 +290,14 @@ approvate dalla Conferenza delle Parti nella sua terza sessione. Laddove tali me
 conformi alle metodologie concordate dalla Conferenza delle Parti, nella sua funzione
 di riunione delle Parti del presente Protocollo, nella sua prima sessione. Sulla base,
 inter alia, del lavoro del Gruppo intergovernativo sui cambiamenti climatici e delle
-raccomandazioni fornite dall’Organo sussidiario per l’assistenza scientifica e tecnologica, la Conferenza delle Parti, nella sua funzione di riunione delle Parti del presente
-Protocollo, esamina regolarmente e, se opportuno, rivede le metodologie, le rettifiche
-6
+raccomandazioni fornite dall’Organo sussidiario per l’assistenza scientifica e tecno6
 
 Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
+logica, la Conferenza delle Parti, nella sua funzione di riunione delle Parti del presente
+Protocollo, esamina regolarmente e, se opportuno, rivede le metodologie, le rettifiche
 e le correzioni, tenendo pienamente conto delle decisioni pertinenti della Conferenza
 delle Parti. Ogni revisione delle metodologie o delle rettifiche e correzioni si effettua
 al solo fine di accertare il rispetto degli impegni assunti a norma dell’articolo 3 per
@@ -350,14 +348,13 @@ unità di riduzione delle emissioni, a norma del presente articolo.
 4. Se, da una Parte inclusa nell’Allegato I, sorgesse una questione relativa
 all’attuazione delle prescrizioni di cui al presente articolo, sollevata in conformità con
 le disposizioni di cui all’articolo 8, la vendita e l’acquisto di unità di riduzione delle
-emissioni possono continuare dopo che la questione è stata sollevata, a condizione che
-
 7
 
 0.814.011
 
 Protezione dell'equilibrio ecologico
 
+emissioni possono continuare dopo che la questione è stata sollevata, a condizione che
 nessuna Parte utilizzi dette unità per adempiere ai propri impegni a norma
 dell’articolo 3 finché non sia risolta la questione relativa al rispetto delle obbligazioni.
 Art. 7
@@ -398,13 +395,13 @@ adottate dalla Conferenza delle Parti, nella sua funzione di riunione delle Part
 presente Protocollo, a norma del paragrafo 4 infra. Le informazioni comunicate a
 norma dell’articolo 7 paragrafo 1 da ciascuna delle Parti incluse nell’Allegato I
 vengono esaminate come parte della compilazione annuale degli inventari delle
-emissioni e delle quantità assegnate e della relativa contabilità. Inoltre, le informa8
+8
 
 Cambiamenti climatici. Prot. di Kyoto
 
 0.814.011
 
-zioni fornite da ciascuna Parte inclusa nell’Allegato I, a norma dell’articolo 7 paragrafo 2, sono esaminate come parte dell’esame delle comunicazioni nazionali.
+emissioni e delle quantità assegnate e della relativa contabilità. Inoltre, le informazioni fornite da ciascuna Parte inclusa nell’Allegato I, a norma dell’articolo 7 paragrafo 2, sono esaminate come parte dell’esame delle comunicazioni nazionali.
 2. I gruppi di esperti sono coordinati dal Segretariato e costituiti da esperti scelti tra
 quelli nominati dalle Parti della Convenzione e, a seconda dei casi, dalle organizzazioni intergovernative, conformemente alle indicazioni a tal fine fornite dalla Conferenza delle Parti.
 3. L’esame permette una valutazione tecnica completa e dettagliata di tutti gli aspetti
@@ -447,7 +444,6 @@ ed economiche. Tali esami sono coordinati con gli esami pertinenti previsti dall
 Convenzione, in particolare quelli richiesti all’articolo 4 paragrafo 2 lettera d e
 all’articolo 7 paragrafo 2 lettera a della Convenzione. Sulla base di detti esami, la
 Conferenza delle Parti, nella sua funzione di riunione delle Parti del presente Protocollo, adotta le misure necessarie.
-
 9
 
 0.814.011
@@ -1213,7 +1209,7 @@ Paesi in transizione verso un’economia di mercato.
 
 Cambiamenti climatici. Prot. di Kyoto
 
-Campo d'applicazione il 11 agosto 20095
+Campo d'applicazione il 10 gennaio 20115
 Stati partecipanti
 
 Ratifica
@@ -1242,6 +1238,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
@@ -1250,15 +1247,13 @@ Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
+Ciad
 Cile
 Cina
 Hong Kong
 Macao
 Cipro
 Colombia
-Comore
-Comunità europea (CE/UE/CEE)*
-Congo (Brazzaville)
 
 1° aprile
 16 febbraio
@@ -1283,6 +1278,7 @@ Congo (Brazzaville)
 16 aprile
 8 agosto
 23 agosto
+20 agosto
 15 agosto
 31 marzo
 18 ottobre
@@ -1291,15 +1287,13 @@ Congo (Brazzaville)
 17 dicembre
 10 febbraio
 15 novembre
+18 agosto
 26 agosto
 30 agosto
 8 aprile
 14 gennaio
 16 luglio
 30 novembre
-10 aprile
-31 maggio
-12 febbraio
 
 5
 
@@ -1328,6 +1322,7 @@ Entrata in vigore
 2007 A
 2003 A
 2002
+2009 A
 2002
 2005 A
 2001 A
@@ -1336,15 +1331,13 @@ Entrata in vigore
 2002
 2006 A
 2001
+2009 A
 2002
 2002
 2003
 2008
 1999 A
 2001 A
-2008 A
-2002
-2007 A
 
 30 giugno
 17 maggio
@@ -1369,6 +1362,7 @@ Entrata in vigore
 15 luglio
 16 febbraio
 16 febbraio
+18 novembre
 16 febbraio
 29 giugno
 16 febbraio
@@ -1377,15 +1371,13 @@ Entrata in vigore
 16 febbraio
 11 maggio
 16 febbraio
+17 novembre
 16 febbraio
 16 febbraio
 16 febbraio
 14 gennaio
 16 febbraio
 16 febbraio
-9 luglio
-16 febbraio
-13 maggio
 
 2005
 2005
@@ -1410,6 +1402,7 @@ Entrata in vigore
 2007
 2005
 2005
+2009
 2005
 2005
 2005
@@ -1418,18 +1411,17 @@ Entrata in vigore
 2005
 2006
 2005
+2009
 2005
 2005
 2005
 2008
 2005
 2005
-2008
-2005
-2007
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2004 5229, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959 e 2011 469.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 25
 
@@ -1442,6 +1434,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Comore
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
@@ -1484,10 +1478,10 @@ Honduras
 India
 Indonesia
 Iran
-Irlanda
-Islanda
-Isole Cook
+Iraq
 
+10 aprile
+12 febbraio
 23 marzo
 27 aprile
 8 novembre
@@ -1530,14 +1524,14 @@ Isole Cook
 26 agosto
 3 dicembre
 22 agosto
-31 maggio
-23 maggio
-27 agosto
+28 luglio
 
 26
 
 Entrata in vigore
 
+2008 A
+2007 A
 2005 A
 2005 A
 2002
@@ -1580,10 +1574,10 @@ Entrata in vigore
 2002 A
 2004
 2005 A
-2002
-2002 A
-2001
+2009 A
 
+9 luglio
+13 maggio
 21 giugno
 26 luglio
 16 febbraio
@@ -1626,10 +1620,10 @@ Entrata in vigore
 16 febbraio
 3 marzo
 20 novembre
-16 febbraio
-16 febbraio
-16 febbraio
+26 ottobre
 
+2008
+2007
 2005
 2005
 2005
@@ -1672,9 +1666,7 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
-2005
+2009
 
 0.814.011
 
@@ -1685,6 +1677,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Irlanda
+Islanda
+Isole Cook
 Isole Marshall
 Israele
 Italia
@@ -1727,10 +1722,10 @@ Nicaragua
 Niger
 Nigeria
 Niue
-Norvegia
-Nuova Zelandab
-Oman
 
+31 maggio
+23 maggio
+27 agosto
 11 agosto
 15 marzo
 31 maggio
@@ -1773,12 +1768,12 @@ Oman
 30 settembre
 10 dicembre
 6 maggio
-30 maggio
-19 dicembre
-19 gennaio
 
 Entrata in vigore
 
+2002
+2002 A
+2001
 2003
 2004
 2002
@@ -1821,10 +1816,10 @@ Entrata in vigore
 2004
 2004 A
 1999
-2002
-2002
-2005 A
 
+16 febbraio
+16 febbraio
+16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
@@ -1867,10 +1862,10 @@ Entrata in vigore
 16 febbraio
 10 marzo
 16 febbraio
-16 febbraio
-16 febbraio
-19 aprile
 
+2005
+2005
+2005
 2005
 2005
 2005
@@ -1913,9 +1908,6 @@ Entrata in vigore
 2005
 2005
 2005
-2005
-2005
-2005
 27
 
 0.814.011
@@ -1927,6 +1919,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Norvegia
+Nuova Zelandab
+Oman
 Paesi Bassic
 Pakistan
 Palau
@@ -1954,6 +1949,7 @@ Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
 Samoa
+San Marino
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1963,16 +1959,15 @@ Singapore
 Siria
 Slovacchia
 Slovenia
+Somalia
 Spagna
 Sri Lanka
 Sudafrica
 Sudan
-Suriname
-Svezia
-Svizzera
-Swaziland
-Tagikistan
 
+30 maggio
+19 dicembre
+19 gennaio
 31 maggio
 11 gennaio
 10 dicembre
@@ -2000,6 +1995,7 @@ Tagikistan
 31 dicembre
 13 marzo
 27 novembre
+28 aprile
 25 aprile
 22 luglio
 20 luglio
@@ -2009,20 +2005,19 @@ Tagikistan
 27 gennaio
 31 maggio
 2 agosto
+26 luglio
 31 maggio
 3 settembre
 31 luglio
 2 novembre
-25 settembre
-31 maggio
-9 luglio
-13 gennaio
-29 dicembre
 
 28
 
 Entrata in vigore
 
+2002
+2002
+2005 A
 2002
 2005 A
 1999 A
@@ -2050,6 +2045,7 @@ Entrata in vigore
 2004
 2003
 2000
+2010 A
 2008 A
 2002
 2001 A
@@ -2059,16 +2055,15 @@ Entrata in vigore
 2006 A
 2002
 2002
+2010 A
 2002
 2002 A
 2002 A
 2004 A
-2006 A
-2002
-2003
-2006 A
-2008 A
 
+16 febbraio
+16 febbraio
+19 aprile
 16 febbraio
 11 aprile
 16 febbraio
@@ -2096,6 +2091,7 @@ Entrata in vigore
 31 marzo
 16 febbraio
 16 febbraio
+27 luglio
 24 luglio
 16 febbraio
 16 febbraio
@@ -2105,16 +2101,15 @@ Entrata in vigore
 27 aprile
 16 febbraio
 16 febbraio
+24 ottobre
 16 febbraio
 16 febbraio
 16 febbraio
 16 febbraio
-24 dicembre
-16 febbraio
-16 febbraio
-13 aprile
-29 marzo
 
+2005
+2005
+2005
 2005
 2005
 2005
@@ -2142,6 +2137,7 @@ Entrata in vigore
 2005
 2005
 2005
+2010
 2008
 2005
 2005
@@ -2151,15 +2147,11 @@ Entrata in vigore
 2006
 2005
 2005
+2010
 2005
 2005
 2005
 2005
-2006
-2005
-2005
-2006
-2009
 
 0.814.011
 
@@ -2170,6 +2162,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
 Tanzania
 Thailandia
 Timor-Leste
@@ -2183,6 +2180,7 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
+Unione europea (UE)*
 Uruguay
 Uzbekistan
 Vanuatu
@@ -2192,6 +2190,11 @@ Yemen
 Zambia
 Zimbabwe
 
+25 settembre
+31 maggio
+9 luglio
+13 gennaio
+29 dicembre
 26 agosto
 28 agosto
 14 ottobre
@@ -2205,6 +2208,7 @@ Zimbabwe
 12 aprile
 25 marzo
 21 agosto
+31 maggio
 5 febbraio
 12 ottobre
 17 luglio
@@ -2216,6 +2220,11 @@ Zimbabwe
 
 Entrata in vigore
 
+2006 A
+2002
+2003
+2006 A
+2008 A
 2002 A
 2002
 2008 A
@@ -2229,6 +2238,7 @@ Entrata in vigore
 2004
 2002 A
 2002 A
+2002
 2001
 1999
 2001 A
@@ -2238,6 +2248,11 @@ Entrata in vigore
 2006
 2009 A
 
+24 dicembre
+16 febbraio
+16 febbraio
+13 aprile
+29 marzo
 16 febbraio
 16 febbraio
 12 gennaio
@@ -2254,12 +2269,18 @@ Entrata in vigore
 16 febbraio
 16 febbraio
 16 febbraio
+16 febbraio
 19 maggio
 16 febbraio
 16 febbraio
 5 ottobre
 28 settembre
 
+2006
+2005
+2005
+2006
+2009
 2005
 2005
 2009
@@ -2268,6 +2289,7 @@ Entrata in vigore
 2005
 2005
 2009
+2005
 2005
 2005
 2005

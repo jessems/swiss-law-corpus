@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen)"
 lang: "de"
-version: "2009-08-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20090811/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20090811-de-pdf-a.pdf"
+version: "2011-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20110110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20110110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Juli 2003
 Inkrafttreten für die Schweiz am 16. Februar 2005
 
-(Stand am 11. August 2009)
+(Stand am 10. Januar 2011)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -98,7 +98,7 @@ Verkehrsbereich;
 
 SR 0.814.021
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -178,7 +178,7 @@ und im Übergang zur Marktwirtschaft befindliche Vertragspartei, die ihre erste
 nationale Mitteilung nach Artikel 12 des Übereinkommens noch nicht vorgelegt hat,
 4
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -249,7 +249,7 @@ in der Vereinbarung vorgesehenes eigenes Emissionsniveau verantwortlich.
 
 6
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -340,7 +340,7 @@ jährliches Verzeichnis der anthropogenen Emissionen von nicht durch das Montrea
 
 8
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -422,7 +422,7 @@ Weitere Überprüfungen finden rechtzeitig und in regelmässigen Abständen stat
 
 10
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -512,7 +512,7 @@ Vertragsparteien, die entwickelte Länder sind, und die anderen in Anhang II des
 
 12
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -604,7 +604,7 @@ Art. 13
 dient als Tagung der Vertragsparteien dieses Protokolls.
 2. Vertragsparteien des Übereinkommens, die nicht Vertragsparteien dieses Protokolls sind, können an den Beratungen jeder Tagung der als Tagung der Vertragspar14
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -707,7 +707,7 @@ ein Drittel der anwesenden Vertragsparteien widerspricht. Die Zulassung und Teil
 
 0.814.011
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 nahme von Beobachtern
 schäftsordnung.
@@ -788,7 +788,7 @@ hinterlegt. Eine nach Absatz 3 beschlossene Änderung tritt für die Vertragspar
 die sie angenommen haben, am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu
 18
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -858,7 +858,7 @@ des Protokolls gleichzeitig auszuüben.
 
 20
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 
@@ -906,7 +906,7 @@ Geschehen zu Kyoto am 11. Dezember 1997.
 
 22
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 0.814.011
 Anhang A
@@ -1040,7 +1040,7 @@ Sonstige
 
 0.814.011
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 Anhang B
 
@@ -1143,9 +1143,9 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 0.814.011
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
-Geltungsbereich am 11. August 20095
+Geltungsbereich am 10. Januar 20115
 Vertragsstaaten
 
 Ratifikation
@@ -1177,6 +1177,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
@@ -1190,9 +1191,6 @@ Côte d’Ivoire
 Dänemarka
 Deutschland
 Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
 
 12. Januar
 2005
@@ -1236,6 +1234,8 @@ Ecuador
 2003 B
 23. August
 2002
+20. August
+2009 B
 15. August
 2002
 31. März
@@ -1262,12 +1262,6 @@ Ecuador
 2002
 25. Januar
 2005 B
-12. Februar
-2002 B
-12. März
-2002 B
-13. Januar
-2000
 
 12. April
 2005
@@ -1316,6 +1310,7 @@ Ecuador
 2005
 16. Februar
 2005
+18. November 2009
 16. Februar
 2005
 29. Juni
@@ -1342,17 +1337,11 @@ Ecuador
 2005
 25. April
 2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2004 5231, 2005 2239 4789, 2006 3029, 2007 4471, 2008 4607, 2009 3959 und
+2011 469. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 27
 
@@ -1367,11 +1356,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Fidschi
 Finnland
 Frankreich*
@@ -1389,6 +1380,7 @@ Haiti
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -1409,20 +1401,18 @@ Kirgisistan
 Kiribati*
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
 
+12. Februar
+2002 B
+12. März
+2002 B
+13. Januar
+2000
 30. November 1998
 28. Juli
 2005 B
 14. Oktober
 2002
-
-16. Februar
-26. Oktober
-16. Februar
-
 31. Mai
 2002
 17. September 1998
@@ -1454,6 +1444,8 @@ Korea (Nord-)
 26. August
 2002 B
 3. Dezember 2004
+28. Juli
+2009 B
 22. August
 2005 B
 31. Mai
@@ -1490,13 +1482,19 @@ Korea (Nord-)
 30. November 2001 B
 10. April
 2008 B
-12. Februar
-2007 B
-23. März
-2005 B
-27. April
-2005 B
 
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+26. Oktober
+2005
+16. Februar
+2005
 16. Februar
 2005
 16. Februar
@@ -1533,6 +1531,8 @@ Korea (Nord-)
 2005
 3. März
 2005
+26. Oktober
+2009
 20. November 2005
 16. Februar
 2005
@@ -1571,22 +1571,12 @@ Korea (Nord-)
 2005
 9. Juli
 2008
-13. Mai
-2007
-21. Juni
-2005
-26. Juli
-2005
 
 28
 
-2005
-2005
-2005
-
 0.814.011
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 Vertragsstaaten
 
@@ -1595,6 +1585,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1637,10 +1630,13 @@ Niger
 Nigeria
 Niue
 Norwegen
-Oman
-Österreich
-Pakistan
 
+12. Februar
+2007 B
+23. März
+2005 B
+27. April
+2005 B
 8. November 2002
 30. Mai
 2007
@@ -1707,13 +1703,13 @@ Pakistan
 1999
 30. Mai
 2002
-19. Januar
-2005 B
-31. Mai
-2002
-11. Januar
-2005 B
 
+13. Mai
+2007
+21. Juni
+2005
+26. Juli
+2005
 16. Februar
 2005
 28. August
@@ -1795,12 +1791,6 @@ Pakistan
 2005
 16. Februar
 2005
-19. April
-2005
-16. Februar
-2005
-11. April
-2005
 29
 
 0.814.011
@@ -1814,6 +1804,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Oman
+Österreich
+Pakistan
 Palau
 Panama
 Papua-Neuguinea
@@ -1828,6 +1821,7 @@ Russland*
 Salomoninseln
 Sambia
 Samoa
+San Marino
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
@@ -1840,6 +1834,7 @@ Simbabwe
 Singapur
 Slowakei
 Slowenien
+Somalia
 Spanien
 Sri Lanka
 St. Kitts und Nevis
@@ -1854,12 +1849,13 @@ Tadschikistan
 Tansania
 Thailand
 Timor-Leste
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
 
+19. Januar
+2005 B
+31. Mai
+2002
+11. Januar
+2005 B
 10. Dezember 1999 B
 5. März
 1999
@@ -1882,6 +1878,8 @@ Tunesien
 7. Juli
 2006
 27. November 2000
+28. April
+2010 B
 25. April
 2008 B
 31. Januar
@@ -1905,6 +1903,8 @@ Tunesien
 2002
 2. August
 2002
+26. Juli
+2010 B
 31. Mai
 2002
 3. September 2002 B
@@ -1928,16 +1928,13 @@ Tunesien
 2002
 14. Oktober
 2008 B
-2. Juli
-2004 B
-14. Januar
-2008 B
-28. Januar
-1999
-15. November 2001
-22. Januar
-2003 B
 
+19. April
+2005
+16. Februar
+2005
+11. April
+2005
 16. Februar
 2005
 16. Februar
@@ -1966,6 +1963,8 @@ Tunesien
 2006
 16. Februar
 2005
+27. Juli
+2010
 24. Juli
 2008
 1. Mai
@@ -1989,6 +1988,8 @@ Tunesien
 2005
 16. Februar
 2005
+24. Oktober
+2010
 16. Februar
 2005
 16. Februar
@@ -2016,22 +2017,12 @@ Tunesien
 2005
 12. Januar
 2009
-16. Februar
-2005
-13. April
-2008
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
 
 30
 
 0.814.011
 
-Klimaänderungen - Prot. von Kyoto
+Klimaänderungen. Prot. von Kyoto
 
 Vertragsstaaten
 
@@ -2040,6 +2031,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
 Türkei
 Turkmenistan
 Tuvalu
@@ -2063,6 +2060,17 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+2. Juli
+2004 B
+14. Januar
+2008 B
+28. Januar
+1999
+18. August
+2009 B
+15. November 2001
+22. Januar
+2003 B
 28. Mai
 2009 B
 11. Januar
@@ -2106,57 +2114,67 @@ Zypern
 16. Juli
 1999 B
 
+16. Februar
+2005
+13. April
+2008
+16. Februar
+2005
+17. November 2009
+16. Februar
+2005
+16. Februar
+2005
 26. August
+2009
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 16. Februar
+2005
 19. Mai
+2005
 26. April
+2005
 16. Februar
+2005
 7. März
+2007
 7. März
+2007
 2. Januar
+2007
 4. April
+2006
 4. April
+2006
 7. März
+2007
 7. März
+2007
 16. Februar
+2005
 16. Juni
+2008
 16. Februar
+2005
 
 *
 
 a
 b
 c
-
-2009
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2007
-2007
-2007
-2006
-2006
-2007
-2007
-2005
-2008
-2005
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
