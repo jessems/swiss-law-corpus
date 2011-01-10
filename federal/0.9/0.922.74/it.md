@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convenzione internazionale del 2 dicembre 1946 che regola la caccia alla balena (con All.)"
 lang: "it"
-version: "2009-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20090922/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20090922-it-pdf-a.pdf"
+version: "2011-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20110111/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20110111-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19802
 Adesione svizzera notificata il 29 maggio 1980
 Entrata in vigore per la Svizzera il 29 maggio 1980
 
-(Stato 22 settembre 2009)
+(Stato 11 gennaio 2011)
 
 I Governi, i cui rappresentanti debitamente autorizzati hanno firmato la presente
 Convenzione,
@@ -44,11 +44,12 @@ il 18 giugno 1937, e dei protocolli del medesimo, firmati a Londra il 24 giugno 
 e il 26 novembre 1945 e,
 Avendo deciso di conchiudere una convenzione destinata ad assicurare la conservazione appropriata delle popolazioni di balene e desiderando offrire all’industria
 baleniera la possibilità di svilupparsi in maniera metodica,
+Hanno convenuto quanto segue:
 RU 1980 1072; FF 1979 III 603
 1
 Traduzione dal testo originale inglese.
 2
-Art. 1 del DF del 4 mar. 1980 (RU 1980 1071)
+Art. 1 del DF del 4 mar. 1980 (RU 1980 1071).
 
 1
 
@@ -56,7 +57,6 @@ Art. 1 del DF del 4 mar. 1980 (RU 1980 1071)
 
 Caccia
 
-Hanno convenuto quanto segue:
 Art. I
 1. La presente Convenzione comprende l’allegato che ne è parte integrante. Qualsiasi riferimento alla «Convenzione» concerne parimenti l’allegato, sia nella
 ver-sione attuale, sia nella versione eventualmente modificata giusta le disposizioni
@@ -94,6 +94,8 @@ periti o consulenti.
 elaborerà il suo regolamento interno. Essa deciderà alla maggioranza semplice dei
 membri votanti; tuttavia, la maggioranza di tre quarti dei membri votanti sarà richiesta per le decisioni prese in virtù dell’articolo V. Il regolamento interno potrà disporre che le decisioni siano prese anche fuori seduta.
 3. La Commissione potrà designare il proprio segretario e il proprio personale.
+4. La Commissione potrà creare, facendo capo ai propri membri, periti e consulenti,
+tutti i comitati che riterrà opportuni per adempiere le funzioni demandabili.
 
 3
 4
@@ -109,8 +111,6 @@ Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
-4. La Commissione potrà creare, facendo capo ai propri membri, periti e consulenti,
-tutti i comitati che riterrà opportuni per adempiere le funzioni demandabili.
 5. Ogni Governo determinerà e assumerà le spese del suo rappresentante nella
 Commissione, come anche quelle dei periti e consulenti che l’accompagneranno.
 6. Dato che talune istituzioni specializzate dell’Organizzazione delle Nazioni Unite
@@ -150,10 +150,16 @@ scientifici o altre informazioni pertinenti sulle balene e la caccia alla balena
 Art. V
 1.5 La Commissione potrà modificare di quando in quando le disposizioni dell’allegato adottando, per quanto attiene alla conservazione e all’utilizzazione delle risorse
 baleniere, regolamenti concernenti:
-a)
+
 5
 
+a)
+
 le specie protette e non protette;
+
+b)
+
+le stagioni autorizzate e vietate;
 
 Modificato dal Prot. del 19 nov. 1956 alla Conv. internazionale che regola la caccia alla
 balena.
@@ -163,10 +169,6 @@ balena.
 0.922.74
 
 Caccia
-
-b)
-
-le stagioni autorizzate e vietate;
 
 c)
 
@@ -223,9 +225,6 @@ e degli interessi dell’industria baleniera.
 3. Una modificazione siffatta entrerà in vigore, nei confronti dei Governi contraenti,
 novanta giorni dopo la data di notificazione da parte della Commissione a ciascun
 Governo contraente; tuttavia
-
-4
-
 a)
 
 se un Governo presenta alla Commissione un’obiezione contro la modificazione nel termine menzionato, la sua entrata in vigore nei confronti dei
@@ -248,11 +247,13 @@ revoche d’obiezioni ai Governi contraenti, ciascuno di questi essendo tenuto
 a confermare la ricezione delle notificazioni relative alle modificazioni,
 obiezioni o revoche d’obiezioni.
 
+4. Nessuna modificazione entrerà in vigore innanzi il 1° luglio 1949.
+4
+
 Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
-4. Nessuna modificazione entrerà in vigore innanzi il 1° luglio 1949.
 Art. VI
 La Commissione potrà formulare, di quando in quando, in favore di uno qualsiasi o
 di tutti i Governi contraenti, raccomandazioni circa le questioni riguardanti sia le
@@ -287,6 +288,8 @@ potere per procurarsele.
 Art. IX
 1. Ogni Governo contraente adotterà tutti i provvedimenti utili per assicurare
 l’applicazione delle disposizioni della presente Convenzione e punire le infrazioni
+commesse nel corso d’operazioni effettuate da persone o navi sottoposte alla sua
+giurisdizione.
 
 5
 
@@ -294,8 +297,6 @@ l’applicazione delle disposizioni della presente Convenzione e punire le infra
 
 Caccia
 
-commesse nel corso d’operazioni effettuate da persone o navi sottoposte alla sua
-giurisdizione.
 2. Nessun premio, o altro incentivo commisurato ai risultati del lavoro, verrà versato
 ai cannonieri e agli equipaggi delle baleniere per ogni balena la cui cattura è vietata
 dalla presente Convenzione.
@@ -331,6 +332,7 @@ Governi contraenti potrà, entro un mese dalla data in cui avrà ricevuto, dal G
 depositario, copia della detta notificazione, rendere noto il suo recesso secondo la
 medesima procedura, e la Convenzione cesserà di valere nei suoi confronti a contare
 dal 30 giugno dello stesso anno.
+La presente Convenzione recherà la data nella quale essa è aperta alla firma, e rimarrà aperta alla firma per un periodo di quattordici giorni dopo tale data.
 
 6
 
@@ -338,7 +340,6 @@ Regolamentazione della caccia alla balena. Conv. internaz.
 
 0.922.74
 
-La presente Convenzione recherà la data nella quale essa è aperta alla firma, e rimarrà aperta alla firma per un periodo di quattordici giorni dopo tale data.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato la presente
 Convenzione.
 Fatto a Washington il 2 dicembre 1946, in lingua inglese, l’originale dovendo essere
@@ -359,9 +360,10 @@ Allegato6
 
 8
 
-La versione riveduta dell’All. della Conv., modificata nell’estate 1981 ed il
+La versione riveduta dell’all. alla Conv., modificata nell’estate 1981 ed il
 14 ott. 2002, non è pubblicata nella RS. Il testo originale inglese può essere ottenuto
-all’Ufficio veterinario federale, 3000 Berna 6 (RU 1980 1072, 1982 168, 2003 3831).
+all’Ufficio veterinario federale, 3000 Berna 6 (RU 1980 1072, 1982 168, 2003 3831,
+2011 833).
 
 0.922.74
 

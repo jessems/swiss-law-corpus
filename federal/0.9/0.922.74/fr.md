@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine (avec annexe)"
 lang: "fr"
-version: "2009-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20090922/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20090922-fr-pdf-a.pdf"
+version: "2011-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20110111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20110111-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 4 mars 19802
 Adhésion de la Suisse notifiée le 29 mai 1980
 Entrée en vigueur pour la Suisse le 29 mai 1980
 
-(Etat le 22 septembre 2009)
+(Etat le 11 janvier 2011)
 
 Les Gouvernements dont les représentants dûment autorisés ont signé la présente
 Convention,
@@ -348,7 +348,7 @@ Annexe5
 
 Non publiées au RO, cette annexe et ses modifications ne figurent pas dans le présent
 recueil. On peut en obtenir le texte original anglais auprès de l’Office vétérinaire fédéral,
-3000 Berne 6. (Voir RO 1980 1072, 1982 168, 2003 3831).
+3003 Berne. (Voir RO 1980 1072, 1982 168, 2003 3831, 2011 833).
 
 Réglementation de la chasse à la baleine – Conv. internat.
 
