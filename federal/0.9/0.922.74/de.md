@@ -4,8 +4,8 @@ sr: "0.922.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072"
 title: "Internationales Übereinkommen vom 2. Dezember 1946 zur Regelung des Walfangs (mit Anhang)"
 lang: "de"
-version: "2009-09-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20090922/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20090922-de-pdf-a.pdf"
+version: "2011-01-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072/20110111/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-1072_1072_1072-20110111-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. März 19802
 Beitritt der Schweiz notifiziert am 29. Mai 1980
 In Kraft getreten für die Schweiz am 29. Mai 1980
 
-(Stand am 22. September 2009)
+(Stand am 11. Januar 2011)
 
 Die Regierungen, deren ordnungsgemäss bevollmächtigte Vertreter dieses Übereinkommen unterzeichnet haben,
 in Anerkennung des Interesses, das die Nationen der Welt daran haben, den kommenden Generationen den grossen natürlichen Reichtum zu erhalten, den die Walbestände darstellen;
@@ -99,7 +99,7 @@ und Berater werden durch die betreffende Regierung festgesetzt und beglichen.
 
 Geändert durch das Protokoll vom 19. November 1956 zum Internationalen Übereinkommen zur Regelung des Walfangs.
 
-Regelung des Walfangs – Internat. Übereink.
+Regelung des Walfangs. Internat. Übereink.
 
 0.922.74
 
@@ -149,9 +149,6 @@ b.
 
 Fang- und Schonzeiten;
 
-c.
-
-offene und gesperrte Gewässer, einschliesslich die Festlegung von Schutzgebieten;
 Geändert durch das Protokoll vom 19. November 1956 zum Internationalen Übereinkommen zur Regelung des Walfangs.
 
 3
@@ -159,6 +156,10 @@ Geändert durch das Protokoll vom 19. November 1956 zum Internationalen Überein
 0.922.74
 
 Jagd
+
+c.
+
+offene und gesperrte Gewässer, einschliesslich die Festlegung von Schutzgebieten;
 
 d.
 
@@ -233,7 +234,7 @@ einer jeden Benachrichtigung über Änderungen, Einsprüche und Rückzüge.
 
 4
 
-Regelung des Walfangs – Internat. Übereink.
+Regelung des Walfangs. Internat. Übereink.
 
 0.922.74
 
@@ -309,14 +310,13 @@ Rücktritt erklären, ausser Kraft tritt.
 
 6
 
-Regelung des Walfangs – Internat. Übereink.
+Regelung des Walfangs. Internat. Übereink.
 
 0.922.74
 
 Dieses Übereinkommen trägt das Datum, an dem es zur Unterzeichnung aufgelegt
 wurde, und es liegt von da an während einer Frist von 14 Tagen zur Unterzeichnung
 auf.
-
 Zeugnis dessen haben die Unterzeichneten, dazu ordnungsgemäss bevollmächtigt,
 dieses Übereinkommen unterzeichnet.
 Gegeben zu Washington am 2. Dezember 1946 in einem Original in englischer
@@ -338,12 +338,12 @@ Anhang5
 8
 
 Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht. Der englische
-Originaltext ist beim Bundesamt für Veterinärwesen, 3000 Bern 6, erhältlich
-(AS 1980 1072, 1982 168, 2003 3831).
+Originaltext ist beim Bundesamt für Veterinärwesen, 3003 Bern, erhältlich
+(AS 1980 1072, 1982 168, 2003 3831 und 2011 833).
 
 0.922.74
 
-Regelung des Walfangs – Internat. Übereink.
+Regelung des Walfangs. Internat. Übereink.
 
 Geltungsbereich am 22. September 20096
 Vertragsstaaten
@@ -547,102 +547,105 @@ EDA (http://www.eda.admin.ch/vertraege).
 
 0.922.74
 
-Vertragsstaaten
-
 Jagd
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
 Kambodscha
-1. Juni
 Kamerun
-14. Juni
 Kenia
-2. Dezember
 Kiribati
-28. Dezember
 Kongo (Brazzaville)
-29. Mai
 Korea (Süd-)
-29. Dezember
 Kroatien
-10. Januar
 Laos
-22. Mai
 Litauen
-25. November
 Luxemburg
-10. Juni
 Mali
-17. August
 Marokko
-12. Februar
 Marshallinseln
-1. Juni
 Mauretanien
-23. Dezember
 Mexiko**
-30. Juni
 Monaco**
-15. März
 Mongolei
-16. Mai
 Nauru
-15. Juni
 Neuseeland**
-15. Juni
 Nicaragua
-5. Juni
 Niederlande**
-14. Juni
 Aruba
-9. Januar
 Niederländische Antillen
-14. Juni
 Norwegen**
-3. März
 Oman
-15. Juli
 Österreich
-20. Mai
 Palau
-8. Mai
 Panama
-12. Juni
 Peru* **
-18. Juni
 Polen
-17. April
 Portugal
-14. Mai
 Rumänien
-9. April
 Russland
-11. September
 Salomoninseln
-10. Mai
 San Marino**
-16. April
 Schweden**
-15. Juni
 Schweiz
-29. Mai
 Senegal
-15. Juli
 Slowakei
-22. März
 Slowenien
-20. September
 Spanien**
-6. Juli
 St. Kitts und Nevis
-24. Juni
 St. Lucia
-29. Juni
-St. Vincent und die Grenadinen 22. Juli
+St. Vincent und die Grenadinen
 Südafrika
+
+1. Juni
+14. Juni
+2. Dezember
+28. Dezember
+29. Mai
+29. Dezember
+10. Januar
+22. Mai
+25. November
+10. Juni
+17. August
+12. Februar
+1. Juni
+23. Dezember
+30. Juni
+15. März
+16. Mai
+15. Juni
+15. Juni
+5. Juni
+14. Juni
+9. Januar
+14. Juni
+3. März
+15. Juli
+20. Mai
+8. Mai
+12. Juni
+18. Juni
+17. April
+14. Mai
+9. April
+11. September
+10. Mai
+16. April
+15. Juni
+29. Mai
+15. Juli
+22. März
+20. September
+6. Juli
+24. Juni
+29. Juni
+22. Juli
 5. Mai
+
 10
 
 Inkrafttreten
@@ -787,7 +790,7 @@ Inkrafttreten
 
 0.922.74
 
-Regelung des Walfangs – Internat. Übereink.
+Regelung des Walfangs. Internat. Übereink.
 
 Vertragsstaaten
 
