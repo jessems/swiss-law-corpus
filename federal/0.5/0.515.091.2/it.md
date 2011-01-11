@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protocollo sul divieto o la limitazione dell'impiego di mine, trappole e altri dispositivi nella versione modificata il 3 maggio 1996 (Protocollo II, nella versione modificata il 3 maggio 1996), allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato"
 lang: "it"
-version: "2008-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20080618/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20080618-it-pdf-a.pdf"
+version: "2011-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20110112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20110112-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -26,7 +26,7 @@ Approvato dall’Assemblea federale il 8 dicembre 19972
 Ratificato con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrato in vigore per la Svizzera il 3 dicembre 1998
 
-(Stato 14 settembre 2008)
+(Stato 12 gennaio 2011)
 
 Art. 1
 
@@ -284,8 +284,7 @@ a)
 
 tali armi non siano poste in una zona il cui perimetro è segnato, che è sorvegliata da personale militare e protetta da una recinzione o da altri mezzi
 alfine di impedire efficacemente ai civili di penetrarvi. La segnalazione
-dev’essere riconoscibile e durevole e deve almeno poter essere vista da
-chiunque si trova nelle immediate vicinanze di questa zona; e
+dev’essere riconoscibile e durevole e deve almeno poter essere vista da chiunque si trova nelle immediate vicinanze di questa zona; e
 
 b)
 
@@ -936,7 +935,7 @@ dell’articolo 8 della Convenzione.
 
 Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Campo d'applicazione il 14 settembre 20088
+Campo d'applicazione il 12 gennaio 20118
 Stati partecipanti
 
 Ratifica
@@ -967,19 +966,20 @@ Corea (Sud)*
 Costa Rica
 Croazia
 Danimarca*
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Estonia
 Filippine
 Finlandia*
 Francia*
+Gabon
+Georgia
 Germania*
+Giamaica
 Giappone
 Giordania
 Grecia*
-Guatemala
-Honduras
-India
 
 28 agosto
 21 ottobre
@@ -1006,19 +1006,20 @@ India
 17 dicembre
 25 aprile
 30 aprile
+21 giugno
 14 agosto
 26 gennaio
 20 aprile
 12 giugno
 3 aprile
 23 luglio
+22 settembre
+8 giugno
 2 maggio
+25 settembre
 10 giugno
 6 settembre
 20 gennaio
-29 ottobre
-30 ottobre
-2 settembre
 
 8
 
@@ -1051,18 +1052,19 @@ Entrata in vigore
 1998
 2002
 1997
+2010
 2000
 2000
 2000
 1997
 1998
 1998
+2010
+2009
 1997
+2008
 1997
 2000
-1999
-2001
-2003
 1999
 
 28 febbraio
@@ -1090,22 +1092,24 @@ Entrata in vigore
 17 giugno
 25 ottobre
 3 dicembre
+21 dicembre
 14 febbraio
 26 luglio
 20 ottobre
 3 dicembre
 3 dicembre
 23 gennaio
+22 marzo
+8 dicembre
 3 dicembre
+25 marzo
 3 dicembre
 6 marzo
 20 luglio
-29 aprile
-30 aprile
-2 marzo
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2004 358, 2006 813, 2008 4123 e 2011 527.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 1999
@@ -1132,19 +1136,20 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 1999
 2002
 1998
+2010
 2001
 2000
 2000
 1998
 1998
 1999
+2011
+2009
 1998
+2009
 1998
 2001
 1999
-2002
-2004
-2000
 
 0.515.091.2
 
@@ -1156,7 +1161,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Guatemala
+Guinea-Bissau
+Honduras
+India
 Irlanda*
+Islanda
 Israele*
 Italia*
 Lettonia
@@ -1187,6 +1197,7 @@ Portogallo
 Regno Unito*
 Romania
 Russia*
+Saint Vincent e Grenadine
 Santa Sede
 Seicelle
 Senegal
@@ -1194,12 +1205,13 @@ Sierra Leone
 Slovacchia
 Slovenia
 Spagna
-Sri Lanka
-Stati Uniti*
-Sudafrica*
-Svezia*
 
+29 ottobre
+6 agosto
+30 ottobre
+2 settembre
 27 marzo
+22 agosto
 30 ottobre
 13 gennaio
 22 agosto
@@ -1230,6 +1242,7 @@ Svezia*
 11 febbraio
 25 agosto
 2 marzo
+6 dicembre
 22 luglio
 8 giugno
 29 novembre
@@ -1237,14 +1250,15 @@ Svezia*
 30 novembre
 3 dicembre
 27 gennaio
-24 settembre
-24 maggio
-26 giugno
-16 luglio
 
 Entrata in vigore
 
+2001
+2008
+2003
+1999
 1997
+2008
 2000
 1999
 2002
@@ -1275,6 +1289,7 @@ Entrata in vigore
 1999
 2003
 2005
+2010
 1997
 2000
 1999
@@ -1282,12 +1297,13 @@ Entrata in vigore
 1999
 2002
 1998
-2004
-1999
-1998
-1997
 
+29 aprile
+6 febbraio
+30 aprile
+2 marzo
 3 dicembre
+22 febbraio
 30 aprile
 13 luglio
 22 febbraio
@@ -1318,6 +1334,7 @@ Entrata in vigore
 11 agosto
 25 febbraio
 2 settembre
+6 giugno
 22 gennaio
 8 dicembre
 29 maggio
@@ -1325,12 +1342,13 @@ Entrata in vigore
 30 maggio
 3 giugno
 3 dicembre
-24 marzo
-24 novembre
-26 dicembre
-3 dicembre
 
+2002
+2009
+2004
+2000
 1998
+2009
 2001
 1999
 2003
@@ -1361,6 +1379,7 @@ Entrata in vigore
 1999
 2004
 2005
+2011
 1998
 2000
 2000
@@ -1368,11 +1387,6 @@ Entrata in vigore
 2000
 2003
 1998
-2005
-1999
-1998
-1998
-
 19
 
 0.515.091.2
@@ -1384,6 +1398,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Sri Lanka
+Stati Uniti*
+Sudafrica*
+Svezia*
 Svizzera*
 Tagikistan
 Tunisia
@@ -1394,6 +1412,10 @@ Ungheria*
 Uruguay
 Venezuela
 
+24 settembre
+24 maggio
+26 giugno
+16 luglio
 24 marzo
 12 ottobre
 23 marzo
@@ -1408,6 +1430,10 @@ Venezuela
 
 Entrata in vigore
 
+2004
+1999
+1998
+1997
 1998
 1999
 2006
@@ -1418,6 +1444,10 @@ Entrata in vigore
 1998
 2005
 
+24 marzo
+24 novembre
+26 dicembre
+3 dicembre
 3 dicembre
 12 aprile
 23 settembre
@@ -1428,6 +1458,10 @@ Entrata in vigore
 18 febbraio
 19 ottobre
 
+2005
+1999
+1998
+1998
 1998
 2000
 2006
