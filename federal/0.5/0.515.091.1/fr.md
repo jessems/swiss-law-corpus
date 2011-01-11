@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Protocole additionnel du 13 octobre 1995 à la Convention sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination. Protocole relatif aux armes à laser aveuglantes (Protocole IV)"
 lang: "fr"
-version: "2009-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20090714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20090714-fr-pdf-a.pdf"
+version: "2011-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20110112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20110112-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,11 +23,11 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19971
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entré en vigueur pour la Suisse le 24 septembre 1998
 
-(Etat le 14
+(Etat le 12
 
 Art. 1
 
-juillet 2009)
+janvier 2011)
 
 Protocole additionnel
 
@@ -74,17 +74,7 @@ Le présent Protocole entre en vigueur ainsi qu’il est prévu aux par. 3 et 4 
 de la Convention3.
 (Suivent les signatures)
 
-3
-
-2
-
-RS 0.515.091
-
-Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. add.
-
-0.515.091.1
-
-Champ d’application le 14 août 20094
+Champ d’application le 12 janvier 20114
 Etats parties
 
 Ratification
@@ -94,6 +84,7 @@ succession (S)
 Afrique du Sud*
 Albanie
 Allemagne*
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
 Australie*
@@ -108,6 +99,103 @@ Bulgarie
 Burkina Faso
 Cambodge
 Cameroun
+
+26 juin
+28 août
+27 juin
+23 août
+7 décembre
+21 octobre
+22 août
+27 juillet
+6 septembre
+13 septembre
+10 mars
+21 septembre
+11 octobre
+4 octobre
+3 décembre
+26 novembre
+25 mars
+7 décembre
+
+3
+4
+
+2
+
+Entrée en vigueur
+
+1998
+2002
+1997
+2010
+2007
+1998
+1997
+1998
+2000
+2000
+1999
+2001
+2001
+1999
+1998
+2003
+1997
+2006
+
+26 décembre
+28 février
+30 juillet
+23 février
+7 juin
+21 avril
+30 juillet
+27 janvier
+6 mars
+13 mars
+10 septembre
+21 mars
+11 avril
+4 avril
+3 juin
+26 mai
+30 juillet
+7 juin
+
+1998
+2003
+1998
+2011
+2008
+1999
+1998
+1999
+2001
+2001
+1999
+2002
+2002
+2000
+1999
+2004
+1998
+2007
+
+RS 0.515.091
+RO 2003 4089, 2006 811, 2007 4399, 2009 3877 et 2011 467.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. add.
+
+Etats parties
+
+Ratification
+Déclaration de
+succession (S)
+
 Canada*
 Cap-Vert
 Chili
@@ -124,192 +212,13 @@ Estonie
 Etats-Unis*
 Finlande
 France
+Gabon
 Géorgie
 Grèce*
 Guatemala
 Guinée-Bissau
 Honduras
 Hongrie
-
-26 juin
-28 août
-27 juin
-7 décembre
-21 octobre
-22 août
-27 juillet
-6 septembre
-13 septembre
-10 mars
-21 septembre
-11 octobre
-4 octobre
-3 décembre
-26 novembre
-25 mars
-7 décembre
-5 janvier
-16 septembre
-15 octobre
-4 novembre
-22 juillet
-6 mars
-17 décembre
-25 avril
-30 avril
-26 janvier
-16 décembre
-19 janvier
-20 avril
-21 janvier
-11 janvier
-30 juin
-14 juillet
-5 août
-30 août
-6 août
-30 octobre
-30 janvier
-
-4
-
-Entrée en vigueur
-
-1998
-2002
-1997
-2007
-1998
-1997
-1998
-2000
-2000
-1999
-2001
-2001
-1999
-1998
-2003
-1997
-2006
-1998
-1997
-2003
-1998
-2003
-2000
-1998
-2002
-1997
-2000
-2003
-1998
-2000
-2009
-1996
-1998
-2006
-1997
-2002
-2008
-2003
-1998
-
-26 décembre
-28 février
-30 juillet
-7 juin
-21 avril
-30 juillet
-27 janvier
-6 mars
-13 mars
-10 septembre
-21 mars
-11 avril
-4 avril
-3 juin
-26 mai
-30 juillet
-7 juin
-30 juillet
-30 juillet
-15 avril
-4 mai
-22 janvier
-6 septembre
-17 juin
-25 octobre
-30 juillet
-26 juillet
-16 juin
-30 juillet
-20 octobre
-21 juillet
-30 juillet
-30 décembre
-14 janvier
-30 juillet
-28 février
-6 février
-30 avril
-30 juillet
-
-1998
-2003
-1998
-2008
-1999
-1998
-1999
-2001
-2001
-1999
-2002
-2002
-2000
-1999
-2004
-1998
-2007
-1998
-1998
-2004
-1999
-2004
-2000
-1999
-2002
-1998
-2000
-2004
-1998
-2000
-2009
-1998
-1998
-2007
-1998
-2003
-2009
-2004
-1998
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-3
-
-0.515.091.1
-
-Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
-
-Etats parties
-
-Ratification
-Déclaration de
-succession (S)
-
 Inde
 Irlande*
 Islande
@@ -331,30 +240,30 @@ Malte
 Maroc
 Maurice
 Mexique
-Moldova
-Mongolie
-Monténégro
-Nauru
-Nicaragua
-Niger
-Norvège
-Nouvelle-Zélande
-Ouzbékistan
-Pakistan
-Panama
-Paraguay
-Pays-Bas* a
-Pérou
-Philippines
-Pologne*
-Portugal
-République tchèque
-Roumanie
-Royaume-Uni*
-Russie
-Saint-Siège
-Serbie
 
+5 janvier
+16 septembre
+15 octobre
+4 novembre
+22 juillet
+6 mars
+17 décembre
+25 avril
+30 avril
+26 janvier
+16 décembre
+19 janvier
+20 avril
+21 janvier
+11 janvier
+30 juin
+22 septembre
+14 juillet
+5 août
+30 août
+6 août
+30 octobre
+30 janvier
 2 septembre
 27 mars
 22 août
@@ -376,34 +285,34 @@ Serbie
 19 mars
 24 décembre
 10 mars
-8 septembre
-6 avril
-23 octobre
-12 novembre
-5 décembre
-18 septembre
-20 avril
-8 janvier
-29 septembre
-5 décembre
-26 mars
-3 décembre
-25 mars
-3 juillet
-12 juin
-23 septembre
-12 novembre
-10 août
-25 août
-11 février
-9 septembre
-22 juillet
-12 août
 
-4
+0.515.091.1
 
 Entrée en vigueur
 
+1998
+1997
+2003
+1998
+2003
+2000
+1998
+2002
+1997
+2000
+2003
+1998
+2000
+2009
+1996
+1998
+2010
+2006
+1997
+2002
+2008
+2003
+1998
 1999
 1997
 2008
@@ -425,30 +334,30 @@ Entrée en vigueur
 2002
 2002
 1998
-2000
-1999
-2006 S
-2001
-2000
-2007
-1998
-1998
-1997
-2000
-1997
-2008
-1999
-1997
-1997
-2004
-2001
-1998
-2003
-1999
-1999
-1997
-2003
 
+30 juillet
+30 juillet
+15 avril
+4 mai
+22 janvier
+6 septembre
+17 juin
+25 octobre
+30 juillet
+26 juillet
+16 juin
+30 juillet
+20 octobre
+21 juillet
+30 juillet
+30 décembre
+22 mars
+14 janvier
+30 juillet
+28 février
+6 février
+30 avril
+30 juillet
 2 mars
 30 juillet
 22 février
@@ -470,30 +379,30 @@ Entrée en vigueur
 19 septembre
 24 juin
 10 septembre
-8 mars
-6 octobre
-3 juin
-12 mai
-5 juin
-18 mars
-20 octobre
-30 juillet
-30 juillet
-5 juin
-30 juillet
-3 juin
-25 septembre
-30 juillet
-30 juillet
-23 mars
-12 mai
-10 février
-25 février
-11 août
-9 mars
-30 juillet
-12 février
 
+1998
+1998
+2004
+1999
+2004
+2000
+1999
+2002
+1998
+2000
+2004
+1998
+2000
+2009
+1998
+1998
+2011
+2007
+1998
+2003
+2009
+2004
+1998
 2000
 1998
 2009
@@ -515,31 +424,11 @@ Entrée en vigueur
 2002
 2003
 1998
-2001
-1999
-2006
-2002
-2001
-2008
-1998
-1998
-1998
-2001
-1998
-2009
-1999
-1998
-1998
-2005
-2002
-1999
-2004
-1999
-2000
-1998
-2004
+3
 
-Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. add.
+0.515.091.1
+
+Prévention de la guerre. Lois et coutumes de la guerre. Neutralité
 
 Etats parties
 
@@ -547,6 +436,32 @@ Ratification
 Déclaration de
 succession (S)
 
+Moldova
+Mongolie
+Monténégro
+Nauru
+Nicaragua
+Niger
+Norvège
+Nouvelle-Zélande
+Ouzbékistan
+Pakistan
+Panama
+Paraguay
+Pays-Bas* a
+Pérou
+Philippines
+Pologne*
+Portugal
+Qatar
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni*
+Russie
+Saint-Siège
+Saint-Vincent-et-les Grenadines
+Serbie
 Seychelles
 Sierra Leone
 Slovaquie
@@ -560,6 +475,32 @@ Turquie
 Ukraine
 Uruguay
 
+8 septembre
+6 avril
+23 octobre
+12 novembre
+5 décembre
+18 septembre
+20 avril
+8 janvier
+29 septembre
+5 décembre
+26 mars
+3 décembre
+25 mars
+3 juillet
+12 juin
+23 septembre
+12 novembre
+16 novembre
+21 juin
+10 août
+25 août
+11 février
+9 septembre
+22 juillet
+6 décembre
+12 août
 8 juin
 30 septembre
 30 novembre
@@ -577,10 +518,36 @@ Uruguay
 
 a
 
-0.515.091.1
+4
 
 Entrée en vigueur
 
+2000
+1999
+2006 S
+2001
+2000
+2007
+1998
+1998
+1997
+2000
+1997
+2008
+1999
+1997
+1997
+2004
+2001
+2009
+2010
+1998
+2003
+1999
+1999
+1997
+2010
+2003
 2000
 2004
 1999
@@ -594,6 +561,32 @@ Entrée en vigueur
 2003
 1998
 
+8 mars
+6 octobre
+3 juin
+12 mai
+5 juin
+18 mars
+20 octobre
+30 juillet
+30 juillet
+5 juin
+30 juillet
+3 juin
+25 septembre
+30 juillet
+30 juillet
+23 mars
+12 mai
+16 mai
+21 décembre
+10 février
+25 février
+11 août
+9 mars
+30 juillet
+6 juin
+12 février
 8 décembre
 30 mars
 30 mai
@@ -607,6 +600,32 @@ Entrée en vigueur
 28 novembre
 18 mars
 
+2001
+1999
+2006
+2002
+2001
+2008
+1998
+1998
+1998
+2001
+1998
+2009
+1999
+1998
+1998
+2005
+2002
+2010
+2010
+1999
+2004
+1999
+2000
+1998
+2011
+2004
 2000
 2005
 2000
@@ -626,6 +645,10 @@ RO. Les textes en français et en anglais pourront être consultés à l’adres
 des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
+
+Interdiction ou limitation de l’emploi de certaines armes classiques - Prot. add.
+
+0.515.091.1
 
 Déclaration suisse5
 La Suisse déclare que les dispositions du protocole IV relatif aux armes à laser

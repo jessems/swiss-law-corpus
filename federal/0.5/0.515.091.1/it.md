@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Protocollo aggiuntivo del 13 ottobre 1995 alla Convenzione sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato. «Protocollo relativo alle armi laser accecanti» (Protocollo IV)"
 lang: "it"
-version: "2009-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20090714/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20090714-it-pdf-a.pdf"
+version: "2011-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20110112/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20110112-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 dicembre 19972
 Ratificato con strumenti depositati dalla Svizzera il 24 marzo 1998
 Entrato in vigore per la Svizzera il 24 settembre 1998
 
-(Stato 14 luglio 2009)
+(Stato 12 gennaio 2011)
 
 Art. 1
 
@@ -87,7 +87,7 @@ Divieto o limitazione dell’impiego di talune armi classiche. Prot. aggiuntivo
 
 0.515.091.1
 
-Campo d'applicazione il 14 luglio 20095
+Campo d'applicazione il 12 gennaio 20115
 Stati partecipanti
 
 Ratifica
@@ -95,6 +95,7 @@ Dichiarazione di
 successione (S)
 
 Albania
+Antigua e Barbuda
 Arabia Saudita
 Argentina
 Australia*
@@ -119,22 +120,22 @@ Colombia
 Costa Rica
 Croazia
 Danimarca
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Estonia
 Filippine
 Finlandia
 Francia
+Gabon
 Georgia
 Germania*
 Giamaica
 Giappone
 Grecia*
-Guatemala
-Guinea-Bissau
-Honduras
 
 28 agosto
+23 agosto
 7 dicembre
 21 ottobre
 22 agosto
@@ -159,26 +160,26 @@ Honduras
 17 dicembre
 25 aprile
 30 aprile
+21 giugno
 16 dicembre
 26 gennaio
 20 aprile
 12 giugno
 11 gennaio
 30 giugno
+22 settembre
 14 luglio
 27 giugno
 25 settembre
 10 giugno
 5 agosto
-30 agosto
-6 agosto
-30 ottobre
 
 5
 
 Entrata in vigore
 
 2002
+2010
 2007
 1998
 1997
@@ -203,22 +204,22 @@ Entrata in vigore
 1998
 2002
 1997
+2010
 2003
 2000
 2000
 1997
 1996
 1998
+2010
 2006
 1997
 2008
 1997
 1997
-2002
-2008
-2003
 
 28 febbraio
+23 febbraio
 7 giugno
 21 aprile
 30 luglio
@@ -243,22 +244,22 @@ Entrata in vigore
 17 giugno
 25 ottobre
 30 luglio
+21 dicembre
 16 giugno
 26 luglio
 20 ottobre
 30 luglio
 30 luglio
 30 dicembre
+22 marzo
 14 gennaio
 30 luglio
 25 marzo
 30 luglio
 30 luglio
-28 febbraio
-6 febbraio
-30 aprile
 
 2003
+2011
 2008
 1999
 1998
@@ -283,21 +284,21 @@ Entrata in vigore
 1999
 2002
 1998
+2010
 2004
 2000
 2000
 1998
 1998
 1998
+2011
 2007
 1998
 2009
 1998
 1998
-2003
-2009
-2004
 
+RU 2003 4089, 2006 811, 2007 4399, 2009 3877 e 2011 467.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -313,6 +314,9 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Guatemala
+Guinea-Bissau
+Honduras
 India
 Irlanda*
 Islanda
@@ -347,18 +351,17 @@ Paraguay
 Perù
 Polonia*
 Portogallo
+Qatar
 Regno Unito*
 Romania
 Russia
+Saint Vincent e Grenadine
 Santa Sede
 Seicelle
-Serbia
-Sierra Leone
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
 
+30 agosto
+6 agosto
+30 ottobre
 2 settembre
 27 marzo
 22 agosto
@@ -393,22 +396,21 @@ Sri Lanka
 3 luglio
 23 settembre
 12 novembre
+16 novembre
 11 febbraio
 25 agosto
 9 settembre
+6 dicembre
 22 luglio
 8 giugno
-12 agosto
-30 settembre
-30 novembre
-3 dicembre
-19 gennaio
-24 settembre
 
 4
 
 Entrata in vigore
 
+2002
+2008
+2003
 1999
 1997
 2008
@@ -443,18 +445,17 @@ Entrata in vigore
 1997
 2004
 2001
+2009
 1999
 2003
 1999
+2010
 1997
 2000
-2003
-2004
-1999
-2002
-1998
-2004
 
+28 febbraio
+6 febbraio
+30 aprile
 2 marzo
 30 luglio
 22 febbraio
@@ -489,18 +490,17 @@ Entrata in vigore
 30 luglio
 23 marzo
 12 maggio
+16 maggio
 11 agosto
 25 febbraio
 9 marzo
+6 giugno
 30 luglio
 8 dicembre
-12 febbraio
-30 marzo
-30 maggio
-3 giugno
-30 luglio
-24 marzo
 
+2003
+2009
+2004
 2000
 1998
 2009
@@ -535,17 +535,13 @@ Entrata in vigore
 1998
 2005
 2002
+2010
 1999
 2004
 2000
+2011
 1998
 2000
-2004
-2005
-2000
-2003
-1998
-2005
 
 Divieto o limitazione dell’impiego di talune armi classiche. Prot. aggiuntivo
 
@@ -555,6 +551,12 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Serbia
+Sierra Leone
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
 Stati Uniti*
 Sudafrica*
 Svezia*
@@ -567,6 +569,12 @@ Ungheria
 Uruguay
 Uzbekistan
 
+12 agosto
+30 settembre
+30 novembre
+3 dicembre
+19 gennaio
+24 settembre
 21 gennaio
 26 giugno
 15 gennaio
@@ -587,6 +595,12 @@ a
 
 Entrata in vigore
 
+2003
+2004
+1999
+2002
+1998
+2004
 2009
 1998
 1997
@@ -599,6 +613,12 @@ Entrata in vigore
 1998
 1997
 
+12 febbraio
+30 marzo
+30 maggio
+3 giugno
+30 luglio
+24 marzo
 21 luglio
 26 dicembre
 30 luglio
@@ -611,6 +631,12 @@ Entrata in vigore
 18 marzo
 30 luglio
 
+2004
+2005
+2000
+2003
+1998
+2005
 2009
 1998
 1998
