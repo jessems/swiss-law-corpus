@@ -4,8 +4,8 @@ sr: "0.515.091.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/608"
 title: "Zusatzprotokoll vom 13. Oktober 1995 zu dem Übereinkommen über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können. Protokoll über blindmachende Laserwaffen (Protokoll IV)"
 lang: "de"
-version: "2009-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20090714/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20090714-de-pdf-a.pdf"
+version: "2011-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/608/20110112/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-608-20110112-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Dezember 19972
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 In Kraft getreten für die Schweiz am 24. September 1998
 
-(Stand am 14. Juli 2009)
+(Stand am 12. Januar 2011)
 
 Art. 1
 
@@ -45,7 +45,7 @@ ihrer Streitkräfte und andere praktische Massnahmen.
 
 AS 2003 4087; BBl 1997 IV 1
 1
-Der französische Originaltext fndet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 2 Abs. 1 des BB vom 8. Dez. 1997 (AS 2003 4085)
 3
@@ -78,9 +78,9 @@ SR 0.515.091
 
 0.515.091.1
 
-Blindmachende Laserwaffen – Zusatzprot.
+Blindmachende Laserwaffen. Zusatzprot.
 
-Geltungsbereich am 14. Juli 20095
+Geltungsbereich am 12. Januar 20115
 Vertragsstaaten
 
 Ratifikation
@@ -88,6 +88,7 @@ Ratifikation
 Inkrafttreten
 
 Albanien
+Antigua und Barbuda
 Argentinien
 Australien*
 Bangladesch
@@ -103,11 +104,13 @@ China
 Costa Rica
 Dänemark
 Deutschland*
+Dominikanische Republik
 Ecuador
 El Salvador
 Estland
 Finnland
 Frankreich
+Gabun
 Georgien
 Griechenland*
 Guatemala
@@ -124,11 +127,11 @@ Japan
 Kambodscha
 Kamerun
 Kanada*
-Kasachstan
-Kap Verde
 
 28. August
 2002
+23. August
+2010
 21. Oktober
 1998
 22. August
@@ -152,6 +155,8 @@ Kap Verde
 1997
 27. Juni
 1997
+21. Juni
+2010
 16. Dezember 2003
 26. Januar
 2000
@@ -161,6 +166,7 @@ Kap Verde
 1996
 30. Juni
 1998
+22. September 2010
 14. Juli
 2006
 5. August
@@ -190,12 +196,11 @@ Kap Verde
 7. Dezember 2006
 5. Januar
 1998
-8. Juli
-2009
-16. September 1997
 
 28. Februar
 2003
+23. Februar
+2011
 21. April
 1999
 30. Juli
@@ -225,6 +230,7 @@ Kap Verde
 1998
 30. Juli
 1998
+21. Dezember 2010
 16. Juni
 2004
 26. Juli
@@ -234,6 +240,8 @@ Kap Verde
 30. Juli
 1998
 30. Dezember 1998
+22. März
+2011
 14. Januar
 2007
 30. Juli
@@ -266,15 +274,12 @@ Kap Verde
 2007
 30. Juli
 1998
-8. Januar
-2010
-30. Juli
-1998
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2003 4089, 2006 811, 2007 4399, 2009 3877 und 2011 467.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 3
 
@@ -288,6 +293,9 @@ Ratifikation
 
 Inkrafttreten
 
+Kap Verde
+Kasachstan
+Katar
 Kolumbien
 Kroatien
 Lettland
@@ -330,8 +338,11 @@ Seychellen
 Sierra Leone
 Slowakei
 Slowenien
-Spanien
 
+16. September 1997
+8. Juli
+2009
+16. November 2009
 6. März
 2000
 25. April
@@ -398,9 +409,13 @@ Spanien
 30. September 2004
 30. November 1999
 3. Dezember 2002
-19. Januar
-1998
 
+30. Juli
+1998
+8. Januar
+2010
+16. Mai
+2010
 6. September 2000
 25. Oktober
 2002
@@ -475,14 +490,12 @@ Spanien
 2000
 3. Juni
 2003
-30. Juli
-1998
 
 4
 
 0.515.091.1
 
-Blindmachende Laserwaffen – Zusatzprot.
+Blindmachende Laserwaffen. Zusatzprot.
 
 Vertragsstaaten
 
@@ -490,7 +503,9 @@ Ratifikation
 
 Inkrafttreten
 
+Spanien
 Sri Lanka
+St. Vincent und die Grenadinen
 Südafrika*
 Tadschikistan
 Tschechische Republik
@@ -504,7 +519,10 @@ Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
 
+19. Januar
+1998
 24. September 2004
+6. Dezember 2010
 26. Juni
 1998
 12. Oktober
@@ -528,8 +546,12 @@ Zypern
 22. Juli
 2003
 
+30. Juli
+1998
 24. März
 2005
+6. Juni
+2011
 26. Dezember 1998
 12. April
 2000
@@ -552,14 +574,15 @@ Zypern
 2004
 
 *
+
 a
 
 Vorbehalte und Erklärungen.
-Für das Königreich in Europa.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Für das Königreich in Europa.
 
 Schweizerische Erklärung6
 Die Schweiz erklärt, dass sie das Protokoll IV über blindmachende Laserwaffen
