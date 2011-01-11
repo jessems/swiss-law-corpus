@@ -4,8 +4,8 @@ sr: "0.515.091.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/23"
 title: "Protocole sur l'interdiction ou la limitation de l'emploi des mines, pièges et autres dispositifs, tel qu'il a été modifié le 3 mai 1996 (Protocole II, tel qu'il a été modifié le 3 mai 1996), annexé à la Convention sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination"
 lang: "fr"
-version: "2008-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20080618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20080618-fr-pdf-a.pdf"
+version: "2011-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/23/20110112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-23-20110112-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,9 +25,11 @@ Approuvé par l’Assemblée fédérale le 8 décembre 19971
 Instrument de ratification déposé par la Suisse le 24 mars 1998
 Entré en vigueur pour la Suisse le 3 décembre 1998
 
-(Etat le 14 septembre 2008)
+(Etat le 12
 
 Art. 1
+
+janvier 2011)
 
 Protocole modifié
 
@@ -92,12 +94,11 @@ du contact d’une personne ou d’un véhicule.
 
 2.
 
-Par «mine mise en place à distance», une mine qui n’est pas directement
-mise en place, mais qui est lancée par une pièce d’artillerie, un missile, un
-lance-roquettes, un mortier ou un engin similaire, ou larguée d’un aéronef.
-Les mines lancées à moins de 500 mètres par un système basé à terre ne sont
-pas considérées comme étant «mises en place à distance», à condition
-qu’elles soient utilisées conformément à l’art. 5 et aux autres articles pertinents du présent Protocole.
+Par «mine mise en place à distance», une mine qui n’est pas directement mise en place, mais qui est lancée par une pièce d’artillerie, un missile, un lance-roquettes, un mortier ou un engin similaire, ou larguée d’un aéronef. Les
+mines lancées à moins de 500 mètres par un système basé à terre ne sont pas
+considérées comme étant «mises en place à distance», à condition qu’elles
+soient utilisées conformément à l’art. 5 et aux autres articles pertinents du
+présent Protocole.
 
 3.
 
@@ -124,7 +125,7 @@ Par «objectif militaire», dans la mesure où des biens sont visés, tout bien 
 par sa nature, son emplacement, sa destination ou son utilisation apporte une
 contribution effective à l’action militaire et dont la destruction totale ou par-
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -229,7 +230,7 @@ des armes auxquelles s’applique le présent article. Par précautions possible
 
 4
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -356,7 +357,7 @@ d)
 
 à des installations, du matériel, des fournitures ou des transports sanitaires;
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -482,7 +483,7 @@ ou entretenus conformément à l’art. 3 et au par. 2 de l’art. 5 du présent
 
 8
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -587,7 +588,7 @@ connus dans la zone où la force ou la mission s’acquitte de ses tâches
 
 RS 0.120
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -716,7 +717,7 @@ d)
 examine l’évolution des technologies afin de protéger la population civile
 des effets des mines qui frappent sans discrimination.
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -821,7 +822,7 @@ l’environnement, autant que faire se peut.
 
 14
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
@@ -852,8 +853,10 @@ disposition.
 3. Spécifications concernant l’autodestruction et l’autodésactivation
 a)
 
-Toutes les mines antipersonnel mises en place à distance doivent être conçues et fabriquées de manière à ce qu’il n’y ait plus de 10 % des mines activées qui ne se détruisent pas d’elles-mêmes dans les 30 jours suivant la mise
-en place. Chaque mine doit également être dotée d’un dispositif complémentaire d’autodésactivation conçu et fabriqué de manière à ce que, du
+Toutes les mines antipersonnel mises en place à distance doivent être
+conçues et fabriquées de manière à ce qu’il n’y ait plus de 10 % des mines
+activées qui ne se détruisent pas d’elles-mêmes dans les 30 jours suivant la
+mise en place. Chaque mine doit également être dotée d’un dispositif complémentaire d’autodésactivation conçu et fabriqué de manière à ce que, du
 fait de son fonctionnement combiné avec celui du mécanisme d’autodestruction, il n’y ait pas plus d’une mine activée sur 1000 qui fonctionne encore en tant que mine 120 jours après la mise en place.
 
 b)
@@ -916,7 +919,7 @@ espacement: les signaux devraient être placés autour du champ de mines ou
 d’une zone minée à une distance suffisante pour pouvoir être vus en tout
 point par un civil qui approche de la zone.»
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 Appendice
@@ -938,11 +941,11 @@ l’art. 8 de la Convention.
 
 18
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 0.515.091.2
 
-Champ d’application le 14 septembre 20087
+Champ d’application le 12 janvier 20117
 Etats parties
 
 Ratification
@@ -981,13 +984,12 @@ Estonie
 Etats-Unis*
 Finlande*
 France*
+Gabon
+Géorgie
 Grèce*
 Guatemala
+Guinée-Bissau
 Honduras
-Hongrie*
-Inde
-Irlande*
-Israël*
 
 26 juin
 28 août
@@ -1022,12 +1024,11 @@ Israël*
 24 mai
 3 avril
 23 juillet
+22 septembre
+8 juin
 20 janvier
 29 octobre
-30 octobre
-30 janvier
-2 septembre
-27 mars
+6 août
 30 octobre
 
 7
@@ -1067,13 +1068,12 @@ Entrée en vigueur
 1999
 1998
 1998
+2010
+2009
 1999
 2001
+2008
 2003
-1998
-1999
-1997
-2000
 
 26 décembre
 28 février
@@ -1108,12 +1108,11 @@ Entrée en vigueur
 24 novembre
 3 décembre
 23 janvier
+22 mars
+8 décembre
 20 juillet
 29 avril
-30 avril
-3 décembre
-2 mars
-3 décembre
+6 février
 30 avril
 
 1998
@@ -1149,14 +1148,14 @@ Entrée en vigueur
 1999
 1998
 1999
+2011
+2009
 1999
 2002
+2009
 2004
-1998
-2000
-1998
-2001
 
+RO 2004 359, 2006 813, 2008 4123 et 2011 527.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1171,7 +1170,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Hongrie*
+Inde
+Irlande*
+Islande
+Israël*
 Italie*
+Jamaïque
 Japon
 Jordanie
 Lettonie
@@ -1200,24 +1205,24 @@ Pérou
 Philippines
 Pologne
 Portugal
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni*
 Russie*
 Saint-Siège
+Saint-Vincent-et-les Grenadines
 Sénégal
 Seychelles
 Sierra Leone
-Slovaquie
-Slovénie
-Sri Lanka
-Suède*
-Suisse*
-Tadjikistan
-Tunisie
-Turkménistan
 
+30 janvier
+2 septembre
+27 mars
+22 août
+30 octobre
 13 janvier
+25 septembre
 10 juin
 6 septembre
 22 août
@@ -1246,28 +1251,28 @@ Turkménistan
 12 juin
 14 octobre
 31 mars
+21 juin
 10 août
 25 août
 11 février
 2 mars
 22 juillet
+6 décembre
 29 novembre
 8 juin
 30 septembre
-30 novembre
-3 décembre
-24 septembre
-16 juillet
-24 mars
-12 octobre
-23 mars
-19 mars
 
 20
 
 Entrée en vigueur
 
+1998
 1999
+1997
+2008
+2000
+1999
+2008
 1997
 2000
 2002
@@ -1296,24 +1301,24 @@ Entrée en vigueur
 1997
 2003
 1999
+2010
 1998
 2003
 1999
 2005
 1997
+2010
 1999
 2000
 2004
-1999
-2002
-2004
-1997
-1998
-1999
-2006
-2004
 
+3 décembre
+2 mars
+3 décembre
+22 février
+30 avril
 13 juillet
+25 mars
 3 décembre
 6 mars
 22 février
@@ -1342,24 +1347,24 @@ Entrée en vigueur
 3 décembre
 14 avril
 30 septembre
+21 décembre
 10 février
 25 février
 11 août
 2 septembre
 22 janvier
+6 juin
 29 mai
 8 décembre
 30 mars
-30 mai
-3 juin
-24 mars
-3 décembre
-3 décembre
-12 avril
-23 septembre
-19 septembre
 
+1998
+2000
+1998
+2009
+2001
 1999
+2009
 1998
 2001
 2003
@@ -1388,35 +1393,45 @@ Entrée en vigueur
 1998
 2004
 1999
+2010
 1999
 2004
 1999
 2005
 1998
+2011
 2000
 2000
 2005
-2000
-2003
-2005
-1998
-1998
-2000
-2006
-2004
 
-Interdiction ou limitation de l'emploi de certaines armes classiques - Prot.
+Interdiction ou limitation de l'emploi de certaines armes classiques. Prot.
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Slovaquie
+Slovénie
+Sri Lanka
+Suède*
+Suisse*
+Tadjikistan
+Tunisie
+Turkménistan
 Turquie
 Ukraine*
 Uruguay
 Venezuela
 
+30 novembre
+3 décembre
+24 septembre
+16 juillet
+24 mars
+12 octobre
+23 mars
+19 mars
 2 mars
 15 décembre
 18 août
@@ -1428,16 +1443,40 @@ Venezuela
 
 Entrée en vigueur
 
+1999
+2002
+2004
+1997
+1998
+1999
+2006
+2004
 2005
 1999
 1998
 2005
 
+30 mai
+3 juin
+24 mars
+3 décembre
+3 décembre
+12 avril
+23 septembre
+19 septembre
 2 septembre
 15 juin
 18 février
 19 octobre
 
+2000
+2003
+2005
+1998
+1998
+2000
+2006
+2004
 2005
 2000
 1999
