@@ -4,8 +4,8 @@ sr: "0.192.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058"
 title: "Convention européenne du 24 avril 1986 sur la reconnaissance de la personnalité juridique des organisations internationales non gouvernementales"
 lang: "fr"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20070130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20070130-fr-pdf-a.pdf"
+version: "2011-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20110113/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20110113-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,30 +13,31 @@ Texte original
 
 0.192.111
 
-Convention européenne sur la reconnaissance
-de la personnalité juridique des organisations
-internationales non gouvernementales
+Convention européenne
+sur la reconnaissance de la personnalité juridique des
+organisations internationales non gouvernementales
 Conclue à Strasbourg le 24 avril 1986
 Approuvée par l’Assemblée fédérale le 20 juin 19901
 Instrument de ratification déposé par la Suisse le 24 septembre 1990
 Entrée en vigueur pour la Suisse le 1er janvier 1991
 
-(Etat le 30 janvier 2007)
+(Etat le 13 janvier 2011)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres, afin notamment de sauvegarder et de promouvoir les idéaux et
 les principes qui sont leur patrimoine commun;
-Reconnaissant que les organisations internationales non gouvernementales exercent
+reconnaissant que les organisations internationales non gouvernementales exercent
 une activité utile à la communauté internationale notamment dans les domaines
 scientifique, culturel, charitable, philanthropique, de la santé et de l’éducation et
 contribuent à la réalisation des buts et principes de la Charte des Nations Unies2 et
 du Statut du Conseil de l’Europe;
-Désirant établir dans leurs relations mutuelles les règles fixant les conditions de la
+désirant établir dans leurs relations mutuelles les règles fixant les conditions de la
 reconnaissance de la personnalité juridique de ces organisations afin de faciliter leur
 fonctionnement au niveau européen,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
+
 Art. 1
 La présente Convention s’applique aux associations, fondations et autres institutions
 privées (ci-après dénommées ONG) qui remplissent les conditions suivantes:
@@ -73,19 +74,20 @@ Art. 2
 (1) La personnalité et la capacité juridiques d’une ONG telles qu’elles sont acquises
 dans la Partie dans laquelle elle a son siège statutaire sont reconnues de plein droit
 dans les autres Parties.
-(2) Lorsqu’elles sont dictées par un intérêt public essentiel, les restrictions, limitations ou procédures spéciales prévues pour l’exercice des droits découlant de la capacité juridique par la législation de la Partie dans laquelle la reconnaissance a lieu,
-sont applicables aux ONG établies dans une autre Partie.
+(2) Lorsqu’elles sont dictées par un intérêt public essentiel, les restrictions, limitations ou procédures spéciales prévues pour l’exercice des droits découlant de la
+capacité juridique par la législation de la Partie dans laquelle la reconnaissance a
+lieu, sont applicables aux ONG établies dans une autre Partie.
 Art. 3
 (1) La preuve de l’acquisition de la personnalité et de la capacité juridiques est
 fournie par la présentation des statuts ou d’autres actes constitutifs de l’ONG. De
 tels actes seront accompagnés des pièces établissant l’autorisation administrative,
 l’enregistrement ou toute autre forme de publicité dans la Partie qui a accordé la
-personnalité et la capacité. Dans une Partie qui ne connaît pas de procédure de publicité, l’acte constitutif de l’ONG sera dûment certifié par une autorité compétente.
-Lors de la signature ou du dépôt de l’instrument de ratification, d’approbation,
+personnalité et la capacité. Dans une Partie qui ne connaît pas de procédure de
+publicité, l’acte constitutif de l’ONG sera dûment certifié par une autorité compétente. Lors de la signature ou du dépôt de l’instrument de ratification, d’approbation,
 d’acceptation ou d’adhésion, l’Etat concerné indiquera l’identité de cette autorité au
 Secrétaire Général du Conseil de l’Europe.
-(2) Pour faciliter l’application du paragraphe 1, une Partie peut prévoir un système
-de publicité facultatif dispensant les ONG d’apporter la preuve prévue par le paragraphe précédent pour chaque acte qu’elles accomplissent.
+(2) Pour faciliter l’application du par. 1, une Partie peut prévoir un système de
+publicité facultatif dispensant les ONG d’apporter la preuve prévue par le paragraphe précédent pour chaque acte qu’elles accomplissent.
 Art. 4
 Dans chaque Partie, l’application de la présente Convention ne peut être écartée que
 lorsque l’ONG qui invoque la présente Convention par son objet, par son but ou par
@@ -117,7 +119,7 @@ près le Secrétaire Général du Conseil de l’Europe.
 2
 
 Reconnaissance de la personnalité juridique
-des organisations internationales non gouvernementales – Conv. européenne
+des organisations internationales non gouvernementales. Conv. européenne
 
 0.192.111
 
@@ -200,11 +202,11 @@ invité à adhérer à la présente Convention.
 4
 
 Reconnaissance de la personnalité juridique
-des organisations internationales non gouvernementales – Conv. européenne
+des organisations internationales non gouvernementales. Conv. européenne
 
 0.192.111
 
-Champ d'application le 30 janvier 20074
+Champ d’application le 13 janvier 20114
 Etats parties
 
 Ratification
@@ -218,6 +220,7 @@ Chypre
 France*
 Grèce
 Macédoine
+Pays-Basa
 Portugal
 Royaume-Uni
 Guernesey
@@ -232,6 +235,7 @@ Suisse
 26 novembre
 30 juin
 13 juillet
+21 février
 28 octobre
 3 février
 8 décembre
@@ -239,8 +243,6 @@ Suisse
 7 octobre
 16 septembre
 24 septembre
-
-*
 
 Entrée en vigueur
 
@@ -250,6 +252,7 @@ Entrée en vigueur
 1999
 1989
 2000
+2007
 1991
 1989
 1989
@@ -259,32 +262,37 @@ Entrée en vigueur
 1990
 
 1er août
-1992
-1991
 1er janvier
 1er juillet
-2004
 1er mars
-2000
-1991
 1er janvier
-1er novembre 2000
+1er novembre
+1er juin
 1er février
+1er janvier
+1er janvier
+1er janvier
+1er février
+1er janvier
+1er janvier
+
 1992
 1991
-1er janvier
-1er janvier
+2004
+2000
 1991
-1er janvier
+2000
+2007
+1992
+1991
+1991
 1991
 1994
-1er février
-1er janvier
 1994
-1er janvier
 1991
 
-Réserves et déclarations, voir ci-après.
+* Réserves et déclarations, voir ci-après.
+a Pour le Royaume en Europe.
 
 Réserve et déclaration
 France
@@ -300,8 +308,9 @@ l’exercice d’une «activité effective dans au moins deux Etats» (art. 1a):
 
 4
 
-Une version du champ d’application mise à jour est publiée sur le site web
-du DFAE (http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 1990 2061, 1994 1092, 2003 3261, 2007 589 et 2011 607.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 5
 
