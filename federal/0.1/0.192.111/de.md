@@ -4,8 +4,8 @@ sr: "0.192.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058"
 title: "Europäisches Übereinkommen vom 24. April 1986 über die Anerkennung der Rechtspersönlichkeit internationaler nichtstaatlicher Organisationen"
 lang: "de"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20070130/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20070130-de-pdf-a.pdf"
+version: "2011-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20110113/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20110113-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 1990
 In Kraft getreten für die Schweiz am 1. Januar 1991
 
-(Stand am 30. Januar 2007)
+(Stand am 13. Januar 2011)
 
 Präambel
 Die Mitgliedstaaten des Europarates, die dieses Übereinkommen unterzeichnen –
@@ -48,9 +48,10 @@ c.
 
 dass sie eine Tätigkeit ausüben, die sich in mindestens zwei Staaten auswirkt, und
 
-AS 1990 2058; BB1 1989 III 1557
+AS 1990 2058; BBl 1989 III 1557
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1990 2057
 3
@@ -87,8 +88,8 @@ fakultatives System der Bekanntmachung vorsehen, das die NGO davon befreit, für
 jede von ihnen vorgenommene Rechtshandlung den in Absatz 1 vorgesehenen
 Beweis zu erbringen.
 Art. 4
-Die Anwendung dieses Übereinkommens kann in jeder Vertragspartei nur ausgeschlossen werden, wenn die NGO, die sich auf dieses Übereinkommen beruft, durch
-ihr Ziel, ihren Zweck oder ihre tatsächlich ausgeübte Tätigkeit
+Die Anwendung dieses Übereinkommens kann in jeder Vertragspartei nur ausgeschlossen werden, wenn die NGO, die sich auf dieses Übereinkommen beruft,
+durch ihr Ziel, ihren Zweck oder ihre tatsächlich ausgeübte Tätigkeit
 
 2
 
@@ -103,7 +104,7 @@ die Beziehungen zu einem anderen Staat oder die Wahrung des Weltfriedens
 und der internationalen Sicherheit gefährdet.
 
 Anerkennung der Rechtspersönlichkeit internationaler
-nichtstaatlicher Organisationen – Europäisches Übereinkommen
+nichtstaatlicher Organisationen. Europäisches Übereinkommen
 
 0.192.111
 
@@ -143,7 +144,7 @@ dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschn
 von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
 4
 
-SR 0. 192.030
+SR 0.192.030
 
 3
 
@@ -159,7 +160,8 @@ Vorbehalte zu diesem Übereinkommen sind nicht zulässig.
 Art. 10
 (1) Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
 Generalsekretär des Europarats gerichtete Notifikation kündigen.
-(2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
+(2) Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär
+folgt.
 Art. 11
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und
 jedem Staat, der diesem Übereinkommen beigetreten ist,
@@ -190,20 +192,22 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 0.192.111
 
 Anerkennung der Rechtspersönlichkeit internationaler
-nichtstaatlicher Organisationen – Europäisches Übereinkommen
+nichtstaatlicher Organisationen. Europäisches Übereinkommen
 
-Geltungsbereich des Übereinkommens am 30. Januar 20075
+Geltungsbereich am 13. Januar 20115
 Vertragsstaaten
 
 Ratifikation
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Belgien
 Frankreich*
 Griechenland
 Mazedonien
+Niederlandea
 Österreich
 Portugal
 Schweiz
@@ -214,67 +218,63 @@ Insel Man
 Jersey
 Zypern
 
-4. September
-26. November
+4. September 1990
+26. November 1999
 30. Juni
+1989
 13. Juli
+2000
+21. Februar
+2007
 27. April
+1992
 28. Oktober
-24. September
-16. September
+1991
+24. September 1990
+16. September 1993 U
 3. Februar
-8. Dezember
+1989
+8. Dezember 1989
 3. Februar
+1989
 7. Oktober
+1993
 17. März
+2004
+
+1. Januar
+1991
+1. März
+2000
+1. Januar
+1991
+1. November 2000
+1. Juni
+2007
+1. August
+1992
+1. Februar
+1992
+1. Januar
+1991
+1. Januar
+1994
+1. Januar
+1991
+1. Januar
+1991
+1. Januar
+1991
+1. Februar
+1994
+1. Juli
+2004
 
 *
-
-In-Kraft-Treten
-
-1990
-1999
-1989
-2000
-1992
-1991
-1990
-1993 U
-1989
-1989
-1989
-1993
-2004
-
-1. Januar
-1. März
-1. Januar
-1. November
-1. August
-1. Februar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Februar
-1. Juli
-
-1991
-2000
-1991
-2000
-1992
-1992
-1991
-1994
-1991
-1991
-1991
-1994
-2004
+a
 
 Vorbehalte und Erklärungen siehe hiernach.
+Für das Königreich in Europa.
 
 Vorbehalte und Erklärungen
 Frankreich
@@ -284,15 +284,12 @@ abweichen.
 Sie empfiehlt im Hinblick auf eine Harmonisierung, das Übereinkommen durch eine
 Zusatzvereinbarung zu ergänzen, welche den Interpretationsspielraum der Vertragsparteien in diesen Punkten präzisiert.
 Zunächst hält die Französische Republik in Erwartung der geforderten Harmonisierung fest:
-1. Folgende Organisationen erfüllen die Voraussetzungen des Übereinkommens,
-wonach sie «einen nicht auf Gewinn ausgerichteten Zweck von internationalem
-Nutzen haben» und «eine Tätigkeit ausüben, die sich in mindestens zwei Staaten
-auswirkt» (Art. 1a):
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1990 2062, 1994 1092, 2003 3261, 2007 589 und 2011 607. Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -300,6 +297,10 @@ EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 Internationale Organisationen
 
+1. Folgende Organisationen erfüllen die Voraussetzungen des Übereinkommens,
+wonach sie «einen nicht auf Gewinn ausgerichteten Zweck von internationalem
+Nutzen haben» und «eine Tätigkeit ausüben, die sich in mindestens zwei Staaten
+auswirkt» (Art. 1a):
 –
 
 NGO mit beratender Funktion beim Europarat oder bei den internationalen
