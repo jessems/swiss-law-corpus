@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.250.1"
 title: "Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz"
 lang: "de"
-version: "2010-11-30"
-source: "https://www.lexfind.ch/tolv/86072/de"
+version: "2011-01-13"
+source: "https://www.lexfind.ch/tolv/86076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17509"
 format: "pdf-layout"
 ---
@@ -45,9 +45,66 @@ Dieses Konkordat verwendet die folgenden Begriffe:
 
 <sup>3</sup> Die Prüfung des Gesuches um Amtshilfe richtet sich nach dem Recht des angefragten Kantons.
 
-# II. Unterstützungseinsätze[^3]
+# II. Unterstützungseinsätze
 
-###### Art. 4 – 12[^4]
+###### Art. 4 Voraussetzungen
+
+Hat ein Ereignis oder ein Anlass einen ausserordentlichen Umfang oder grenzüberschreitenden Charakter, wie namentlich eine Katastrophe, ein Grossereignis, eine drohende schwerwiegende oder bereits eingetretene Beeinträchtigung der inneren Sicherheit, ein Grossanlass oder ein Einsatz verkehrs- oder kriminalpolizeilicher Art, und ist ein Kanton nicht in der Lage, dies mit seinem Polizeikorps allein zu bewältigen, kann er die anderen Kantone um Unterstützung ersuchen.
+
+###### Art. 5 Pflicht zur Unterstützung
+
+<sup>1</sup> Ein ersuchter Kanton ist nach Massgabe des Korpsbestandes seiner Polizei zur Unterstützung verpflichtet, soweit er nicht vordringlich eigene Aufgaben zu erfüllen hat.
+
+<sup>2</sup> Sind die Voraussetzungen gemäss Art. 4 nicht gegeben, kann frei über ein Gesuch um Unterstützung entschieden werden.
+
+###### Art. 6 Inhalt der Unterstützung
+
+Für einen Unterstützungseinsatz werden
+
+- a) einem Polizeikorps (Einsatzkorps) Mitarbeitende anderer Polizeikorps (Unterstützungskorps) für einen einzelnen Einsatz oder für eine begrenzte Zeit zur Unterstützung unterstellt oder Material zur Verfügung gestellt;
+- b) gemäss Art. 36 Abs. 1 für ein mehrere Kantone betreffendes Ereignis der Einsatzraum festgelegt, soweit notwendig eine gemeinsame Einsatzleiterin oder ein gemeinsamer Einsatzleiter bestimmt und ihr oder ihm alle eingesetzten Mitarbeitenden unterstellt sowie Material zugeteilt.
+
+###### Art. 7 Gesuchsverfahren und -vorbereitung
+
+<sup>1</sup> Die zuständige Behörde des betroffenen Kantons richtet ihr Gesuch an die zuständigen Behörden des ersuchten Kantons bzw. der ersuchten Kantone oder im Fall von Art. 6 Bst. b an die Zentralschweizer Polizeidirektorinnen- und -direktorenkonferenz (ZPDK).
+
+<sup>2</sup> Die Vorbereitung des Gesuches erfolgt gemäss Art. 37.
+
+<sup>3</sup> In dringenden Fällen kann das Gesuch nachträglich gestellt werden.
+
+###### Art. 8 Rechtliche Stellung der Polizeiorgane
+
+<sup>1</sup> Unterstützungseinsätze erfolgen gemäss dem Recht des Einsatzortes.
+
+<sup>2</sup> Die eingesetzten Polizeiorgane haben die gleichen Befugnisse und Pflichten wie die Polizeiorgane des Kantons des Einsatzortes.
+
+<sup>3</sup> Personalrechtlich unterstehen sie dem Kanton, der sie angestellt hat.
+
+###### Art. 9 Aufsicht
+
+<sup>1</sup> Ein Unterstützungseinsatz gemäss Art. 6 Bst. a steht unter der Aufsicht der zuständigen Behörde des Kantons des Einsatzortes.
+
+<sup>2</sup> Ein Unterstützungseinsatz gemäss Art. 6 Bst. b sowie die Einsatzleiterin oder der Einsatzleiter stehen unter der Aufsicht der ZPDK. Diese kann die Aufsicht einer Delegation übertragen, der ihre Präsidentin oder ihr Präsident sowie die ZPDK-Mitglieder der Einsatzraum-Kantone angehören.
+
+###### Art. 10 Rechtspflege
+
+Für die Rechtspflege sind unter Vorbehalt von Art. 11 die Behörden des Kantons des Einsatzortes zuständig.
+
+###### Art. 11 Haftung
+
+<sup>1</sup> Der Kanton des Einsatzortes haftet gemäss seinem Recht gegenüber Dritten für Schaden, der diesen im Rahmen des Unterstützungseinsatzes entstanden ist.
+
+<sup>2</sup> Für den Schaden, den ausserkantonale Polizeikräfte bei ihrem Einsatz dem Kanton des Einsatzortes, dem Kanton des Unterstützungskorps oder dem Kanton des Einsatzkorps widerrechtlich zufügen, haftet der Kanton, bei dem sie angestellt sind, sofern sie vorsätzlich oder grobfahrlässig gehandelt haben.
+
+<sup>3</sup> Die Mitarbeitenden haften nach dessen Recht nur gegenüber dem Kanton, bei dem sie angestellt sind.
+
+###### Art. 12 Abgeltung
+
+<sup>1</sup> Bei einem Unterstützungseinsatz gemäss Art. 6 Bst. a hat der Kanton des Einsatzkorps dem Unterstützungskorps die entstandenen Kosten für Personal, Fahrzeuge und Material gemäss IKAPOL-Ansätzen zu vergüten.
+
+<sup>2</sup> Bei einem Unterstützungseinsatz gemäss Art. 6 Bst. b tragen die Kantone, die dem Einsatzraum angehören, zu gleichen Teilen die gemäss den Ansätzen der Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) vom 6. April/9. November 2006 entstandenen Kosten für Personal, Fahrzeuge und Material, die zu ihren Gunsten eingesetzt oder auf Reserve gestellt werden.
+
+<sup>3</sup> Kosten für die Unterstützung, die von anderen geleistet wird, werden gemäss Abs. 2 aufgeteilt.
 
 # III. Weitere polizeiliche Befugnisse
 
@@ -67,7 +124,7 @@ Dieses Konkordat verwendet die folgenden Begriffe:
 
 <sup>1</sup> Die Polizeiorgane sind im Einzelfall befugt, im ganzen Konkordatsraum gemäss ihrem eigenen Recht unaufschiebbare Massnahmen zu treffen, um eingetretene und nicht anders zu beseitigende Störungen oder unmittelbar drohende Gefahren für die öffentliche Sicherheit und Ordnung zu beseitigen oder abzuwehren. Die örtlich zuständige Polizei ist so bald als möglich zu informieren.
 
-<sup>2</sup> Erfolgt der Einsatz bei Verstössen gegen Bundesrecht, kann das eingreifende Polizeiorgan direkt an die zuständige Behörde rapportieren sowie auf der Stelle Ordnungsbussen nach dem Ordnungsbussengesetz (OBG)[^5] zu Gunsten der örtlich zuständigen Polizei erheben.
+<sup>2</sup> Erfolgt der Einsatz bei Verstössen gegen Bundesrecht, kann das eingreifende Polizeiorgan direkt an die zuständige Behörde rapportieren sowie auf der Stelle Ordnungsbussen nach dem Ordnungsbussengesetz (OBG)[^3] zu Gunsten der örtlich zuständigen Polizei erheben.
 
 <sup>3</sup> Soweit der Einsatz nicht ohne weitere Ermittlungen mit einer Ordnungsbusse oder einem Rapport abgeschlossen werden kann, hat das eingreifende Polizeiorgan so bald als möglich die örtlich zuständige Polizei beizuziehen und ihr die bisherigen Erkenntnisse zu übergeben.
 
@@ -109,7 +166,7 @@ Dieses Konkordat verwendet die folgenden Begriffe:
 
 ###### Art. 19 Abgeltung
 
-<sup>1</sup> Die Abgeltung erfolgt nach den Grundsätzen der Art. 21 sowie 25 bis 30 der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 24. Juni 2005 (IRV).[^6]
+<sup>1</sup> Die Abgeltung erfolgt nach den Grundsätzen der Art. 21 sowie 25 bis 30 der Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 24. Juni 2005 (IRV).[^4]
 
 <sup>2</sup> Die Vereinbarung regelt die Einzelheiten.
 
@@ -265,9 +322,9 @@ Beschlüsse gemäss Bst. b – d können an eine Delegation gemäss Art. 9 Abs. 
 
 ###### Art. 39 Inkrafttreten
 
-<sup>1</sup> Das Konkordat tritt, mit Ausnahme von Abschnitt II., in Kraft, sobald vier Kantone ihren Beitritt erklärt haben.[^7]
+<sup>1</sup> Das Konkordat tritt, mit Ausnahme von Abschnitt II., in Kraft, sobald vier Kantone ihren Beitritt erklärt haben.[^5]
 
-<sup>2</sup> Abschnitt II. tritt in Kraft, sobald dem Konkordat alle sechs Zentralschweizer-Kantone beigetreten sind.[^8]
+<sup>2</sup> Abschnitt II. tritt in Kraft, sobald dem Konkordat alle sechs Zentralschweizer-Kantone beigetreten sind.[^6]
 
 ###### Art. 40 Aufnahme in Rechtssammlung, Publikation
 
@@ -297,19 +354,17 @@ Bestehende Vereinbarungen der Kantone werden durch dieses Konkordat ohne andersl
 
 ###### Art. 44 Aufhebung bisherigen Rechts
 
-Sobald Abschnitt II. dieses Konkordates in Kraft getreten ist, tritt das Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^9] ausser Kraft.
+Sobald Abschnitt II. dieses Konkordates in Kraft getreten ist, tritt das Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August 1978[^7] ausser Kraft.
 
 ###### Art. 45 Streitbeilegung
 
-Zur Beilegung von Streitigkeiten über dieses Konkordat oder auf dieses gestützte Vereinbarungen gilt das Verfahren gemäss Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 4. Juni 2005 (IRV).[^10]
+Zur Beilegung von Streitigkeiten über dieses Konkordat oder auf dieses gestützte Vereinbarungen gilt das Verfahren gemäss Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 4. Juni 2005 (IRV).[^8]
 
 [^1]: GS 22-116.
 [^2]: SR 101.
-[^3]: Abschnitt II. ist nicht in Kraft (Abl 2010 2778).
-[^4]: Art. 4 – 12 sind nicht in Kraft (Abl 2010 2778).
-[^5]: SR 741.03.
-[^6]: SRSZ 180.110.1.
-[^7]: 30. November 2010 (Abl 2010 2778).
-[^8]: Abschnitt II. ist nicht in Kraft (Abl 2010 2778).
-[^9]: GS 17-297.
-[^10]: SRSZ 180.110.1.
+[^3]: SR 741.03.
+[^4]: SRSZ 180.110.1.
+[^5]: 30. November 2010 (Abl 2010 2778).
+[^6]: Abschnitt II. ist am 13. Januar 2011 in Kraft getreten. Die Parlamente der Konkordatskantone haben ihren Beitritt wie folgt beschlossen: Luzern 18. November 2010, Uri 31. März 2010, Schwyz 15. September 2010, Obwalden 21. Mai 2010, Nidwalden 9. Juni 2010 und Zug 30. September 2010.
+[^7]: GS 17-297.
+[^8]: SRSZ 180.110.1.
