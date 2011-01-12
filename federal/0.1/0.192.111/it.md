@@ -4,8 +4,8 @@ sr: "0.192.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058"
 title: "Convenzione europea del 24 aprile 1986 sul riconoscimento della personalità giuridica delle organizzazioni internazionali non governative"
 lang: "it"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20070130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20070130-it-pdf-a.pdf"
+version: "2011-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/2058_2058_2058/20110113/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-2058_2058_2058-20110113-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 giugno 19902
 Istrumento di ratificazione depositato dalla Svizzera il 24 settembre 1990
 Entrata in vigore per la Svizzera il 1° gennaio 1991
 
-(Stato 30 gennaio 2007)
+(Stato 13 gennaio 2011)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa firmatari della presente Convenzione,
@@ -31,9 +31,8 @@ un’attività utile alla comunità internazionale, in particolare nel settore s
 culturale, caritativo, filantropico, della salute e dell’educazione e contribuiscono
 all’attuazione degli scopi e dei principi dello Statuto delle Nazioni Unite3 e dello
 Statuto dei Consiglio d’Europa,
-desiderosi dì stabilire nelle loro reciproche relazioni norme che stabiliscano le
-condizioni del riconoscimento della personalità giuridica di queste organizzazioni
-per agevolare il loro funzionamento a livello europeo,
+desiderosi dì stabilire nelle loro reciproche relazioni norme che stabiliscano le condizioni del riconoscimento della personalità giuridica di queste organizzazioni per
+agevolare il loro funzionamento a livello europeo,
 hanno convenuto quanto segue:
 Art. 1
 La presente Convenzione si applica alle associazioni, fondazioni e altre istituzioni
@@ -121,7 +120,7 @@ b.
 la firma con riserva di ratificazione, di accettazione o di approvazione, seguita dalla ratificazione, dall’accettazione o dall’approvazione.
 
 Personalità giuridica delle organizzazioni internazionali
-non governative – Conv. europea
+non governative. Conv. europea
 
 0.192.111
 
@@ -206,9 +205,9 @@ ogni Stato invitato ad aderire alla presente Convenzione.
 0.192.111
 
 Personalità giuridica delle organizzazioni internazionali
-non governative – Conv. europea
+non governative. Conv. europea
 
-Campo d'applicazione il 30 gennaio 20075
+Campo d’applicazione il 13 gennaio 20115
 Stati partecipanti
 
 Ratifica
@@ -221,6 +220,7 @@ Cipro
 Francia*
 Grecia
 Macedonia
+Paesi Bassia
 Portogallo
 Regno Unito
 Guernesey
@@ -235,6 +235,7 @@ Svizzera
 26 novembre
 30 giugno
 13 luglio
+21 febbraio
 28 ottobre
 3 febbraio
 8 dicembre
@@ -242,8 +243,6 @@ Svizzera
 7 ottobre
 16 settembre
 24 settembre
-
-*
 
 Entrata in vigore
 
@@ -253,6 +252,7 @@ Entrata in vigore
 1999
 1989
 2000
+2007
 1991
 1989
 1989
@@ -262,23 +262,37 @@ Entrata in vigore
 1990
 
 1° agosto
-1992
-1° gennaio 1991
+1° gennaio
 1° luglio
-2004
 1° marzo
-2000
-1° gennaio 1991
-1° novembre 2000
-1° febbraio 1992
-1° gennaio 1991
-1° gennaio 1991
-1° gennaio 1991
-1° febbraio 1994
-1° gennaio 1994
-1° gennaio 1991
+1° gennaio
+1° novembre
+1° giugno
+1° febbraio
+1° gennaio
+1° gennaio
+1° gennaio
+1° febbraio
+1° gennaio
+1° gennaio
 
-Riserve e dichiarazioni, vedi qui appresso.
+1992
+1991
+2004
+2000
+1991
+2000
+2007
+1992
+1991
+1991
+1991
+1994
+1994
+1991
+
+* Riserve e dichiarazioni, vedi qui appresso.
+a Per il Regno in Europa.
 
 Riserva e dichiarazione
 Francia
@@ -296,17 +310,19 @@ un’«attività effettiva in almeno due Stati» (art. 1a):
 5
 
 le ONG con statuto consultivo presso il Consiglio d’Europa o presso le istituzioni internazionali appartenenti al sistema delle Nazioni Unite o le ONG
-con statuto d’osservatore presso i Comitati Direttori della cooperazione
-intergovernativa del Consiglio d’Europa.
+RU 1990 2061, 1994 1092, 2003 3261, 2007 589 e 2011 607.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 5
 
 0.192.111
-–
 
 Organizzazioni internazionali
+
+con statuto d’osservatore presso i Comitati Direttori della cooperazione
+intergovernativa del Consiglio d’Europa.
+–
 
 le organizzazioni private a scopo non lucrativo che esercitano un’attività in
 almeno due Stati e la cui pubblica utilità è stata riconosciuta in base al diritto
