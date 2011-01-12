@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.250"
 title: "Kantonsratsbeschluss über den Beitritt zum Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz (Polizeikonkordat Zentralschweiz)"
 lang: "de"
-version: "2010-11-30"
-source: "https://www.lexfind.ch/tolv/86066/de"
+version: "2011-01-13"
+source: "https://www.lexfind.ch/tolv/86069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17508"
 format: "pdf-layout"
 ---
@@ -25,4 +25,4 @@ beschliesst:
 
 [^1]: GS 22-115.
 [^2]: SRSZ 100.000.
-[^3]: Teilinkraftsetzung (ohne Abschnitt II.) am 30. November 2010 (Abl 2010 2778).
+[^3]: Teilinkraftsetzung (ohne Abschnitt II.) am 30. November 2010 (Abl 2010 2778). Abschnitt II. ist per 13. Januar 2011 in Kraft gesetzt.
