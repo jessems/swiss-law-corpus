@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "520.250.1"
 title: "Konkordat über die Grundlagen der Polizei-Zusammenarbeit in der Zentralschweiz"
 lang: "de"
-version: "2010-11-30"
-source: "https://www.lexfind.ch/tolv/86072/de"
+version: "2011-01-13"
+source: "https://www.lexfind.ch/tolv/86076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17509"
 format: "pdf"
 ---
@@ -22,7 +22,6 @@ Art. 1
 
 Zweck und Geltungsbereich
 
-1
 Dieses Konkordat enthält die rechtsetzenden Vorschriften, nach denen sich die
 interkantonale Polizei-Zusammenarbeit in der Zentralschweiz richtet.
 2
@@ -33,6 +32,7 @@ Unterstützungseinsätze (Abschnitt II.) und die weiteren polizeilichen Befugnis
 3
 Die Bestimmungen über die polizeiliche Zusammenarbeit mittels Vereinbarung
 (Abschnitt IV.) sind anwendbar, wenn Kantone miteinander Zusammenarbeitsvereinbarungen abschliessen.
+1
 
 Art. 2
 
@@ -47,7 +47,6 @@ Art. 3
 
 Amtshilfe
 
-1
 Die Polizeikorps sind verpflichtet, sich gegenseitig die notwendigen Unterlagen
 und Informationen zur Verfügung zu stellen, soweit es sich um die Erfüllung von
 Aufgaben handelt, die sich aus diesem Konkordat oder aus einer darauf gestützten Vereinbarung ergeben.
@@ -57,26 +56,142 @@ Kantons Amtshilfe zu leisten.
 3
 Die Prüfung des Gesuches um Amtshilfe richtet sich nach dem Recht des
 angefragten Kantons.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
 520.250.1
-II. Unterstützungseinsätze 3
-Art. 4 – 12 4
+II. Unterstützungseinsätze
+Art. 4
+
+Voraussetzungen
+
+Hat ein Ereignis oder ein Anlass einen ausserordentlichen Umfang oder grenzüberschreitenden Charakter, wie namentlich eine Katastrophe, ein Grossereignis,
+eine drohende schwerwiegende oder bereits eingetretene Beeinträchtigung der
+inneren Sicherheit, ein Grossanlass oder ein Einsatz verkehrs- oder kriminalpolizeilicher Art, und ist ein Kanton nicht in der Lage, dies mit seinem Polizeikorps
+allein zu bewältigen, kann er die anderen Kantone um Unterstützung ersuchen.
+Art. 5
+
+Pflicht zur Unterstützung
+
+Ein ersuchter Kanton ist nach Massgabe des Korpsbestandes seiner Polizei zur
+Unterstützung verpflichtet, soweit er nicht vordringlich eigene Aufgaben zu
+erfüllen hat.
+2
+Sind die Voraussetzungen gemäss Art. 4 nicht gegeben, kann frei über ein
+Gesuch um Unterstützung entschieden werden.
+1
+
+Art. 6
+
+Inhalt der Unterstützung
+
+Für einen Unterstützungseinsatz werden
+a) einem Polizeikorps (Einsatzkorps) Mitarbeitende anderer Polizeikorps (Unterstützungskorps) für einen einzelnen Einsatz oder für eine begrenzte Zeit zur
+Unterstützung unterstellt oder Material zur Verfügung gestellt;
+b) gemäss Art. 36 Abs. 1 für ein mehrere Kantone betreffendes Ereignis der
+Einsatzraum festgelegt, soweit notwendig eine gemeinsame Einsatzleiterin
+oder ein gemeinsamer Einsatzleiter bestimmt und ihr oder ihm alle eingesetzten Mitarbeitenden unterstellt sowie Material zugeteilt.
+Art. 7
+
+Gesuchsverfahren und -vorbereitung
+
+Die zuständige Behörde des betroffenen Kantons richtet ihr Gesuch an die
+zuständigen Behörden des ersuchten Kantons bzw. der ersuchten Kantone oder
+im Fall von Art. 6 Bst. b an die Zentralschweizer Polizeidirektorinnen- und
+-direktorenkonferenz (ZPDK).
+2
+Die Vorbereitung des Gesuches erfolgt gemäss Art. 37.
+3
+In dringenden Fällen kann das Gesuch nachträglich gestellt werden.
+1
+
+Art. 8
+
+Rechtliche Stellung der Polizeiorgane
+
+Unterstützungseinsätze erfolgen gemäss dem Recht des Einsatzortes.
+Die eingesetzten Polizeiorgane haben die gleichen Befugnisse und Pflichten
+wie die Polizeiorgane des Kantons des Einsatzortes.
+3
+Personalrechtlich unterstehen sie dem Kanton, der sie angestellt hat.
+1
+2
+
+2
+
+520.250.1
+Art. 9
+
+Aufsicht
+
+Ein Unterstützungseinsatz gemäss Art. 6 Bst. a steht unter der Aufsicht der
+zuständigen Behörde des Kantons des Einsatzortes.
+2
+Ein Unterstützungseinsatz gemäss Art. 6 Bst. b sowie die Einsatzleiterin oder
+der Einsatzleiter stehen unter der Aufsicht der ZPDK. Diese kann die Aufsicht
+einer Delegation übertragen, der ihre Präsidentin oder ihr Präsident sowie die
+ZPDK-Mitglieder der Einsatzraum-Kantone angehören.
+1
+
+Art. 10
+
+Rechtspflege
+
+Für die Rechtspflege sind unter Vorbehalt von Art. 11 die Behörden des Kantons
+des Einsatzortes zuständig.
+Art. 11
+
+Haftung
+
+Der Kanton des Einsatzortes haftet gemäss seinem Recht gegenüber Dritten für
+Schaden, der diesen im Rahmen des Unterstützungseinsatzes entstanden ist.
+2
+Für den Schaden, den ausserkantonale Polizeikräfte bei ihrem Einsatz dem
+Kanton des Einsatzortes, dem Kanton des Unterstützungskorps oder dem Kanton
+des Einsatzkorps widerrechtlich zufügen, haftet der Kanton, bei dem sie angestellt sind, sofern sie vorsätzlich oder grobfahrlässig gehandelt haben.
+3
+Die Mitarbeitenden haften nach dessen Recht nur gegenüber dem Kanton, bei
+dem sie angestellt sind.
+1
+
+Art. 12
+
+Abgeltung
+
+Bei einem Unterstützungseinsatz gemäss Art. 6 Bst. a hat der Kanton des
+Einsatzkorps dem Unterstützungskorps die entstandenen Kosten für Personal,
+Fahrzeuge und Material gemäss IKAPOL-Ansätzen zu vergüten.
+2
+Bei einem Unterstützungseinsatz gemäss Art. 6 Bst. b tragen die Kantone, die
+dem Einsatzraum angehören, zu gleichen Teilen die gemäss den Ansätzen der
+Vereinbarung über die interkantonalen Polizeieinsätze (IKAPOL) vom 6. April/
+9. November 2006 entstandenen Kosten für Personal, Fahrzeuge und Material,
+die zu ihren Gunsten eingesetzt oder auf Reserve gestellt werden.
+3
+Kosten für die Unterstützung, die von anderen geleistet wird, werden gemäss
+Abs. 2 aufgeteilt.
+1
 
 III. Weitere polizeiliche Befugnisse
 Art. 13
 
 Grenzüberschreitende polizeiliche Handlungen
 
-1
 Die Polizeiorgane sind befugt, auf ihrem Kantonsgebiet begonnene polizeiliche
 Handlungen auf dem Hoheitsgebiet der anderen Kantone fortzusetzen, wenn die
 örtlich zuständige Polizei wegen der besonderen Dringlichkeit nicht zuvor unterrichtet werden konnte oder nicht rechtzeitig zur Stelle ist, um den Einsatz zu
 übernehmen.
-2
+
+1
+
+SRSZ 1.1.2015
+
+3
+
+520.250.1
 Die örtlich zuständige Polizei ist über den Einsatz sowie die getroffenen Massnahmen so bald als möglich zu informieren. Sobald sie es verlangt, ist der Einsatz einzustellen.
 3
 Das die Kantonsgrenze überschreitende Polizeiorgan kann direkt an die zuständige Behörde rapportieren.
@@ -87,6 +202,7 @@ Vereinbarungen zwischen Kantonen.
 5
 Die Rechtspflege richtet sich nach dem anwendbaren Recht, die Haftung nach
 Art. 11.
+2
 
 Art. 14
 
@@ -99,7 +215,7 @@ Die örtlich zuständige Polizei ist so bald als möglich zu informieren.
 2
 Erfolgt der Einsatz bei Verstössen gegen Bundesrecht, kann das eingreifende
 Polizeiorgan direkt an die zuständige Behörde rapportieren sowie auf der Stelle
-Ordnungsbussen nach dem Ordnungsbussengesetz (OBG)5 zu Gunsten der örtlich zuständigen Polizei erheben.
+Ordnungsbussen nach dem Ordnungsbussengesetz (OBG)3 zu Gunsten der örtlich zuständigen Polizei erheben.
 3
 Soweit der Einsatz nicht ohne weitere Ermittlungen mit einer Ordnungsbusse
 oder einem Rapport abgeschlossen werden kann, hat das eingreifende Polizeiorgan so bald als möglich die örtlich zuständige Polizei beizuziehen und ihr die
@@ -111,9 +227,6 @@ Kantonen.
 Für die Rechtspflege sind die Behörden des Einsatzortes zuständig. Die Haftung richtet sich nach Art. 11.
 1
 
-2
-
-520.250.1
 IV. Formen der interkantonalen Zusammenarbeit mittels Vereinbarungen
 
 A. Übertragung von Aufgaben (Leistungskauf)
@@ -121,14 +234,17 @@ Art. 15
 
 Zweck
 
-1
 Die Kantone können im hoheitlichen und nicht-hoheitlichen Bereich zusammenarbeiten, indem sie in einer Vereinbarung die Erfüllung von Aufgaben einem
 oder mehreren Kantonen gegen Entschädigung zur selbstständigen Erfüllung
 übertragen (Leistungskauf).
 2
 Der die Aufgabe wahrnehmende Kanton wird als Leistungserbringer bezeichnet,
 der die Aufgabenerfüllung übertragende Kanton als Leistungskäufer.
+1
 
+4
+
+520.250.1
 Art. 16
 
 Grundsätze der Aufgabenerfüllung
@@ -146,10 +262,10 @@ Art. 17
 
 Mitsprache
 
-1
 Die Organisation der zu erbringenden Leistung ist Sache des Leistungserbringers.
 2
 Die Vereinbarung kann eine Mitsprache des Leistungskäufers vorsehen.
+1
 
 Art. 18
 
@@ -168,20 +284,15 @@ Die Vereinbarung kann eine von Abs. 1 abweichende Haftungsregelung treffen.
 Abs. 2 ist in diesem Fall sinngemäss anwendbar.
 1
 
-SRSZ 1.2.2011
-
-3
-
-520.250.1
 Art. 19
 
 Abgeltung
 
-1
 Die Abgeltung erfolgt nach den Grundsätzen der Art. 21 sowie 25 bis 30 der
-Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 24. Juni 2005 (IRV).6
+Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 24. Juni 2005 (IRV).4
 2
 Die Vereinbarung regelt die Einzelheiten.
+1
 
 Art. 20
 
@@ -190,6 +301,11 @@ Aufsicht
 Die Aufgabenerfüllung steht unabhängig des Erfüllungsortes ausschliesslich
 unter der Aufsicht der zuständigen Behörde des Leistungserbringers. An diese
 sind Vorbringen des Leistungskäufers zu richten.
+SRSZ 1.1.2015
+
+5
+
+520.250.1
 Art. 21
 1
 2
@@ -227,9 +343,6 @@ Das Dienstkorps ist zuständig für die Organisation, die Aus- und Weiterbildung
 gemäss den Grundsätzen der Fachgremien sowie für die materielle Ausrüstung
 des Interkantonalen Polizeidienstes. Ausgenommen davon ist die persönliche
 Ausrüstung, welche jedes Korps für seine Mitarbeitenden stellt.
-4
-
-520.250.1
 Art. 25
 
 Zugang zu den Leistungen
@@ -245,13 +358,16 @@ Art. 26
 
 Rechtsstellung der Mitarbeitenden
 
-1
 Die Mitarbeitenden des Interkantonalen Polizeidienstes haben die Befugnisse
 und Pflichten wie die Mitarbeitenden des Dienstkorps. Sie wenden bei ihren
 Amtshandlungen die für das Dienstkorps geltenden Vorschriften an.
 2
 Personalrechtlich unterstehen sie dem Kanton, der sie angestellt hat.
+1
 
+6
+
+520.250.1
 Art. 27
 
 Rechtspflege
@@ -261,30 +377,29 @@ Art. 28
 
 Haftung
 
-1
 Wenn die Vereinbarung nichts anderes regelt, richtet sich die Haftung nach
 Art. 11.
 2
 Verbleibt ein ungedeckter Schaden, decken ihn die Vereinbarungskantone in
 dem Verhältnis, wie ihnen vom Interkantonalen Polizeidienst im Durchschnitt
 der vergangenen fünf Jahre Leistungen erbracht wurden.
+1
 
 Art. 29
 
 Finanz- und Rechnungswesen
 
-1
 Das Dienstkorps führt für den Interkantonalen Polizeidienst eine separate
 Rechnung und Leistungserfassung.
 2
 Das Budget und die Jahresrechnung des Interkantonalen Polizeidienstes werden jährlich von den Direktionen der Vereinbarungskantone im Sinne einer Planungsgrundlage genehmigt. Die Budgethoheit der zuständigen Organe wird
 davon nicht berührt.
+1
 
 Art. 30
 
 Abgeltung und Lastenausgleich; Investitionen
 
-1
 Jeder Vereinbarungskanton trägt seine Personalkosten. Weicht der gemäss
 Art. 23 Bst. c eingebrachte Bestand im Jahresdurchschnitt um mehr als 10%
 von dem für einen Kanton erbrachten Anteil an Leistungen ab, ist die Abweichung geldmässig auszugleichen. Berechnungsgrundlage ist die Summe der
@@ -292,15 +407,9 @@ Personalkosten der Mitarbeitenden des Interkantonalen Polizeidienstes.
 2
 Die Sachkosten des Dienstkorps werden den Vereinbarungskantonen gemäss
 ihren Leistungsbezügen verrechnet.
-
-SRSZ 1.2.2011
-
-5
-
-520.250.1
-Der Kanton des Dienstkorps finanziert die Investitionen. Die Vereinbarungskantone tragen die Investitionen durch Übernahme von Abschreibungs- und Zinskosten gemäss ihren Leistungsbezügen.
-
 3
+Der Kanton des Dienstkorps finanziert die Investitionen. Die Vereinbarungskantone tragen die Investitionen durch Übernahme von Abschreibungs- und Zinskosten gemäss ihren Leistungsbezügen.
+1
 
 Art. 31
 
@@ -318,6 +427,12 @@ Bericht.
 2
 Die Vereinbarung legt die Berichtspunkte fest.
 1
+
+SRSZ 1.1.2015
+
+7
+
+520.250.1
 
 C. Vereinbarungen mit Nicht-Konkordatskantonen
 Art. 33
@@ -350,20 +465,10 @@ Sicherheit und wahrt die regionalen Interessen gegenüber anderen Kantonen
 und dem Bund.
 3
 Im Rahmen dieses Konkordates ist sie das strategische Organ der PolizeiZusammenarbeit der Zentralschweiz und zuständig für:
-1
-
-6
-
-520.250.1
-a)
-b)
-c)
-d)
-
-die allgemeine Förderung der Polizei-Zusammenarbeit in der Zentralschweiz;
-die ihr in diesem Konkordat übertragenen Aufgaben;
-den Erlass ihrer Geschäftsordnung;
-die periodische Berichterstattung an die Zentralschweizer Regierungskonferenz (ZRK) über den Vollzug dieses Konkordates und die Polizei-Zusammenarbeit in der Zentralschweiz, sowie die Information der Öffentlichkeit.
+a) die allgemeine Förderung der Polizei-Zusammenarbeit in der Zentralschweiz;
+b) die ihr in diesem Konkordat übertragenen Aufgaben;
+c) den Erlass ihrer Geschäftsordnung;
+d) die periodische Berichterstattung an die Zentralschweizer Regierungskonferenz (ZRK) über den Vollzug dieses Konkordates und die Polizei-Zusammenarbeit in der Zentralschweiz, sowie die Information der Öffentlichkeit.
 4
 Die ZPDK ist beschlussfähig, wenn mindestens 2/3 ihrer stimmberechtigtenMitglieder anwesend sind. Sie beschliesst mit der Mehrheit der anwesenden
 Stimmberechtigten. Jedes Mitglied hat eine Stimme. In dringenden Fällen kann
@@ -373,11 +478,15 @@ Beschlüsse gemäss Art. 36 Abs. 1 und Art. 36 Abs. 2 Bst. d haben einstimmig
 zu erfolgen; ein Präsidialentscheid ist in diesen Fällen ausgeschlossen.
 6
 Beschlüsse auf dem Zirkularweg sind möglich, sofern kein Mitglied eine Sitzung verlangt.
+1
+
+8
+
+520.250.1
 Art. 36
 
 b) bei Unterstützungseinsätzen
 
-1
 Die ZPDK ist im Zusammenhang mit Art. 6 Bst. b zuständig für:
 a) die Festlegung des Einsatzraumes und der Mannschaftskontingente;
 b) soweit notwendig die Bestimmung einer Einsatzleiterin oder eines Einsatzleiters;
@@ -399,6 +508,7 @@ und 2 um höchstens 40% tieferen Abgeltungsregelung.
 3
 Die ZPDK vermittelt bei Streitigkeiten über finanzielle Entschädigungen und
 Schadenersatzansprüche und unterbreitet den beteiligten Kantonen Vergleichsvorschläge. Scheitert die Vermittlung, findet das Verfahren gemäss Art. 45 statt.
+1
 
 Art. 37
 
@@ -407,13 +517,7 @@ Zentralschweizer Polizeikommandantenkonferenz (ZPKK)
 Die Polizeikommandantinnen und -kommandanten der Kantone bilden die
 Zentralschweizer Polizeikommandantenkonferenz (ZPKK). Sie konstituiert sich
 selbst.
-1
-
-SRSZ 1.2.2011
-
-7
-
-520.250.1
+2
 Die ZPKK ist im Rahmen dieses Konkordates das vorbereitende Organ der
 ZPDK und zuständig für:
 a) die Koordination der Vorbereitung von Unterstützungseinsätzen;
@@ -424,7 +528,7 @@ c) den Erlass ihrer von der ZPDK zu genehmigenden Geschäftsordnung.
 Die ZPKK ist beschlussfähig, wenn mindestens 2/3 ihrer stimmberechtigten
 Mitglieder anwesend sind. Sie beschliesst mit der Mehrheit der anwesenden
 Stimmberechtigten. Jedes Mitglied hat eine Stimme.
-2
+1
 
 VI. Schlussbestimmungen
 Art. 38
@@ -433,7 +537,14 @@ Depositar
 
 Die Staatskanzlei des Kantons Nidwalden ist Depositar dieses Konkordates
 sowie aller auf dieses Konkordat gestützten Vereinbarungen.
-2
+
+1
+
+SRSZ 1.1.2015
+
+9
+
+520.250.1
 Die Kantone ratifizieren ihren Beitritt gegenüber dem Depositar. Er notifiziert
 den Kantonen die eingegangenen Beitrittserklärungen sowie das Inkrafttreten
 des Konkordates oder die darauf gestützten Vereinbarungen.
@@ -441,28 +552,28 @@ des Konkordates oder die darauf gestützten Vereinbarungen.
 Der Depositar informiert den Bund gemäss Art. 48 Abs. 3 der Bundesverfassung über das Konkordat sowie die darauf gestützten Vereinbarungen.
 4
 Er ist besorgt für die Archivierung der Akten der ZPDK und der ZPKK im Staatsarchiv Nidwalden.
-1
+2
 
 Art. 39
 
 Inkrafttreten
 
-1
 Das Konkordat tritt, mit Ausnahme von Abschnitt II., in Kraft, sobald vier
-Kantone ihren Beitritt erklärt haben.7
+Kantone ihren Beitritt erklärt haben.5
 2
-Abschnitt II. tritt in Kraft, sobald dem Konkordat alle sechs ZentralschweizerKantone beigetreten sind.8
+Abschnitt II. tritt in Kraft, sobald dem Konkordat alle sechs ZentralschweizerKantone beigetreten sind.6
+1
 
 Art. 40
 
 Aufnahme in Rechtssammlung, Publikation
 
-1
 Dieses Konkordat wird in die Rechtssammlungen der beigetretenen Kantone
 aufgenommen.
 2
 Kantone, die Vereinbarungen gestützt auf dieses Konkordat abgeschlossen
 haben, veröffentlichen diese gemäss ihrem Recht.
+1
 
 Art. 41
 
@@ -470,9 +581,6 @@ Bestehende Vereinbarungen
 
 Bestehende Vereinbarungen der Kantone werden durch dieses Konkordat ohne
 anderslautende Regelung weder geändert noch aufgehoben.
-8
-
-520.250.1
 Art. 42
 
 Beendigung des Konkordates
@@ -501,41 +609,43 @@ auf das Konkordat gestützten Vereinbarungen, die vor der Änderung in Kraft
 getreten sind.
 1
 
+10
+
+520.250.1
 Art. 44
 
 Aufhebung bisherigen Rechts
 
 Sobald Abschnitt II. dieses Konkordates in Kraft getreten ist, tritt das Konkordat
 über die polizeiliche Zusammenarbeit in der Zentralschweiz vom 25. August
-19789 ausser Kraft.
+19787 ausser Kraft.
 Art. 45
 
 Streitbeilegung
 
 Zur Beilegung von Streitigkeiten über dieses Konkordat oder auf dieses gestützte
-Vereinbarungen gilt das Verfahren gemäss Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 4. Juni 2005 (IRV).10
+Vereinbarungen gilt das Verfahren gemäss Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich vom 4. Juni 2005 (IRV).8
 1
 
 GS 22-116.
 SR 101.
 3
-Abschnitt II. ist nicht in Kraft (Abl 2010 2778).
-4
-Art. 4 – 12 sind nicht in Kraft (Abl 2010 2778).
-5
 SR 741.03.
-6
+4
 SRSZ 180.110.1.
-7
+5
 30. November 2010 (Abl 2010 2778).
-8
-Abschnitt II. ist nicht in Kraft (Abl 2010 2778).
-9
+6
+Abschnitt II. ist am 13. Januar 2011 in Kraft getreten. Die Parlamente der Konkordatskantone
+haben ihren Beitritt wie folgt beschlossen: Luzern 18. November 2010, Uri 31. März 2010,
+Schwyz 15. September 2010, Obwalden 21. Mai 2010, Nidwalden 9. Juni 2010 und Zug 30.
+September 2010.
+7
 GS 17-297.
-10
+8
 SRSZ 180.110.1.
 2
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
-9
+11
