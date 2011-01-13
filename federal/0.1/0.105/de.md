@@ -4,14 +4,13 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2008-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20080125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20080125-de-pdf-a.pdf"
+version: "2011-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20110114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20110114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.105
+Übersetzung1
 
 Übereinkommen
 gegen Folter und andere grausame, unmenschliche
@@ -21,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986
 In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 25. Januar 2008)
+(Stand am 14. Januar 2011)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -40,13 +39,13 @@ in dem Wunsch, dem Kampf gegen Folter und andere grausame, unmenschliche
 oder erniedrigende Behandlung oder Strafe in der ganzen Welt grössere Wirksamkeit zu verleihen, sind wie folgt übereingekommen:
 
 AS 1987 1307; BBl 1985 III 285
-1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
 Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 des BB vom 6. Okt. 1986 (AS 1987 1306).
 3
 SR 0.120
+1
 
 1
 
@@ -588,7 +587,7 @@ Abschriften dieses Übereinkommens.
 
 Folter und andere grausame Behandlung
 
-Geltungsbereich am 25. Januar 20084
+Geltungsbereich am 14. Januar 20114
 Vertragsstaaten
 
 Ratifikation
@@ -635,7 +634,6 @@ Dänemark**
 Deutschland* **
 Dschibuti
 Ecuador*
-El Salvador
 
 1. April
 1987
@@ -694,8 +692,6 @@ El Salvador
 5. November 2002 B
 30. März
 1988
-17. Juni
-1996 B
 
 26. Juni
 1987
@@ -759,13 +755,11 @@ El Salvador
 5. Dezember 2002
 29. April
 1988
-17. Juli
-1996
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
+2005 1907, 2006 2967, 2008 647 und 2011 509. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 15
 
@@ -784,6 +778,7 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+El Salvador
 Estland
 Finnland**
 Frankreich* **
@@ -823,10 +818,9 @@ Lesotho
 Lettland
 Libanon
 Liberia
-Libyen
-Liechtenstein
-Litauen
 
+17. Juni
+1996 B
 21. Oktober
 1991 B
 30. August
@@ -895,12 +889,9 @@ Litauen
 5. Oktober
 2000
 22. September 2004 B
-16. Mai
-1989 B
-2. November 1990
-1. Februar
-1996 B
 
+17. Juli
+1996
 20. November 1991
 29. September 1989
 26. Juni
@@ -966,11 +957,6 @@ Litauen
 4. November 2000
 22. Oktober
 2004
-15. Juni
-1989
-2. Dezember 1990
-2. März
-1996
 
 16
 
@@ -989,6 +975,9 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Libyen
+Liechtenstein
+Litauen
 Luxemburg* **
 Madagaskar
 Malawi
@@ -1012,26 +1001,25 @@ Neuseeland*
 Nicaragua
 Niederlandec * **
 Aruba
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Niger
 Nigeria
 Norwegen**
-Österreich* **
+Österreich*
+Pakistan*
 Panama*
 Paraguay
 Peru
 Philippinen
 Polen
 Portugal
-Rumänien
-Russland
-Sambia
-San Marino
-Saudi-Arabien*
-Schweden**
-Schweiz
-Senegal
 
+16. Mai
+1989 B
+2. November 1990
+1. Februar
+1996 B
 29. September 1987
 13. Dezember 2005
 11. Juni
@@ -1065,6 +1053,7 @@ Senegal
 21. Dezember 1988
 21. Dezember 1988
 21. Dezember 1988
+21. Dezember 1988
 5. Oktober
 1998 B
 28. Juni
@@ -1073,6 +1062,8 @@ Senegal
 1986
 29. Juli
 1987
+23. Juni
+2010
 24. August
 1987
 12. März
@@ -1085,19 +1076,12 @@ Senegal
 1989
 9. Februar
 1989
-18. Dezember 1990 B
-3. März
-1987
-7. Oktober
-1998 B
-27. November 2006
-23. September 1997 B
-8. Januar
-1986
-2. Dezember 1986
-21. August
-1986
 
+15. Juni
+1989
+2. Dezember 1990
+2. März
+1996
 29. Oktober
 1987
 12. Januar
@@ -1141,6 +1125,8 @@ Senegal
 1989
 20. Januar
 1989
+20. Januar
+1989
 4. November 1998
 28. Juli
 2001
@@ -1148,6 +1134,8 @@ Senegal
 1987
 28. August
 1987
+23. Juli
+2010
 23. September 1987
 11. April
 1990
@@ -1159,20 +1147,7 @@ Senegal
 1989
 11. März
 1989
-17. Januar
-1991
-26. Juni
-1987
-6. November 1998
-27. Dezember 2006
-23. Oktober
-1997
-26. Juni
-1987
-26. Juni
-1987
-26. Juni
-1987
+
 17
 
 0.105
@@ -1190,6 +1165,15 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Ruanda
+Rumänien
+Russland
+Sambia
+San Marino
+Saudi-Arabien*
+Schweden**
+Schweiz
+Senegal
 Serbien
 Seychellen*
 Sierra Leone
@@ -1218,18 +1202,20 @@ Uruguay
 Usbekistan
 Venezuela
 Vereinigte Staaten*
-Vereinigtes Königreich*
-Anguilla
-Bermudas
-Britische Jungferninseln
-Falklandinseln
-Gibraltar
-Guernsey
-Insel Man
-Jersey
-Kaimaninseln
-Montserrat
 
+15. Dezember 2008 B
+18. Dezember 1990 B
+3. März
+1987
+7. Oktober
+1998 B
+27. November 2006
+23. September 1997 B
+8. Januar
+1986
+2. Dezember 1986
+21. August
+1986
 12. März
 2001 N
 5. Mai
@@ -1281,18 +1267,23 @@ Montserrat
 1991
 21. Oktober
 1994
-8. Dezember 1988
-8. Dezember 1988
-8. Dezember 1992
-8. Dezember 1988
-8. Dezember 1988
-8. Dezember 1988
-8. Dezember 1992
-8. Dezember 1988
-8. Dezember 1992
-8. Dezember 1988
-8. Dezember 1988
 
+14. Januar
+2009
+17. Januar
+1991
+26. Juni
+1987
+6. November 1998
+27. Dezember 2006
+23. Oktober
+1997
+26. Juni
+1987
+26. Juni
+1987
+26. Juni
+1987
 27. April
 1992
 4. Juni
@@ -1343,24 +1334,6 @@ Montserrat
 28. August
 1991
 20. November 1994
-7. Januar
-1989
-7. Januar
-1989
-8. Dezember 1992
-7. Januar
-1989
-7. Januar
-1989
-7. Januar
-1989
-8. Dezember 1992
-8. Dezember 1988
-8. Dezember 1992
-7. Januar
-1989
-7. Januar
-1989
 
 18
 
@@ -1377,29 +1350,68 @@ Nachfolgeerklärung
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Vereinigtes Königreich*
+Anguilla
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Gibraltar
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
-8. Dezember 1988
-St. Helena und Nebengebiete (Ascension und Tristan da Cunha) 8. Dezember 1988
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
 Turks- und Caicosinseln*
-8. Dezember 1988
 Zypern
-18. Juli
-1991
-*
-**
 
-a
+8. Dezember 1988
+8. Dezember 1988
+8. Dezember 1992
+8. Dezember 1988
+8. Dezember 1988
+8. Dezember 1988
+8. Dezember 1992
+8. Dezember 1988
+8. Dezember 1992
+8. Dezember 1988
+8. Dezember 1988
 
-b
+7. Januar
+1989
+7. Januar
+1989
+8. Dezember 1992
+7. Januar
+1989
+7. Januar
+1989
+7. Januar
+1989
+8. Dezember 1992
+8. Dezember 1988
+8. Dezember 1992
+7. Januar
+1989
+7. Januar
+1989
 
-c
-
-Inkrafttreten
+8. Dezember 1988
 
 7. Januar
 
 1989
+
+8. Dezember 1988
+8. Dezember 1988
+18. Juli
+1991
 
 7. Januar
 7. Januar
@@ -1409,20 +1421,27 @@ Inkrafttreten
 1989
 1991
 
+*
+**
+
+a
+
+b
+
+c
+
 Vorbehalte und Erklärungen.
-Einwendungen siehe hiernach.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereikommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
-bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen
-seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund
+der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit dem 20.
+Dezember 1999 auch in der SAR Macau anwendbar.
 Für das Königreich in Europa.
 
 19
@@ -1462,15 +1481,17 @@ Italien
 Japan
 Kamerun
 Kanada
+Kasachstan
+Korea (Süd-)
 Kroatien
 Liechtenstein
 Luxemburg
-Malta
 
 5
 
 20
 
+Malta
 Marokko
 Mexiko
 Monaco
@@ -1498,7 +1519,6 @@ Tschechische Republik
 Tunesien
 Türkei
 Uganda
-Ukraine
 Ungarn
 Uruguay
 Venezuela
