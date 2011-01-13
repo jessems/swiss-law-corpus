@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2008-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20080125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20080125-fr-pdf-a.pdf"
+version: "2011-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20110114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20110114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19861
 Instrument de ratification déposé par la Suisse le 2 décembre 1986
 Entrée en vigueur pour la Suisse le 26 juin 1987
 
-(Etat le 25 janvier 2008)
+(Etat le 14
+
+janvier 2011)
 
 Les Etats parties à la présente Convention,
 Considérant que, conformément aux principes proclamés dans la Charte des Nations
@@ -591,7 +593,7 @@ certifiée conforme de la présente Convention à tous les Etats.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 25 janvier 20083
+Champ d’application le 14 janvier 20113
 Etats parties
 
 Ratification
@@ -637,8 +639,6 @@ Chine*
 Hong Konga
 Macaob
 Chypre
-Colombie
-Congo (Brazzaville)
 
 1er avril
 10 décembre
@@ -675,8 +675,6 @@ Congo (Brazzaville)
 6 juin
 13 décembre
 18 juillet
-8 décembre
-30 juillet
 
 3
 
@@ -719,8 +717,6 @@ Entrée en vigueur
 1997
 1999
 1991
-1987
-2003 A
 
 26 juin
 9 janvier
@@ -757,8 +753,6 @@ Entrée en vigueur
 1er juillet
 20 décembre
 17 août
-7 janvier
-29 août
 
 1987
 1999
@@ -795,9 +789,9 @@ Entrée en vigueur
 1997
 1999
 1991
-1988
-2003
 
+RO 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
+2005 1907, 2006 2967, 2008 647 et 2011 509.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -815,6 +809,8 @@ Signature sans
 réserve de
 ratification (Si)
 
+Colombie
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
@@ -855,9 +851,9 @@ Kirghizistan
 Koweït*
 Lesotho
 Lettonie
-Liban
-Libéria
 
+8 décembre
+30 juillet
 18 mars
 9 janvier
 11 novembre
@@ -898,11 +894,11 @@ Libéria
 8 mars
 12 novembre
 14 avril
-5 octobre
-22 septembre
 
 Entrée en vigueur
 
+1987
+2003 A
 1996 A
 1995 A
 1993
@@ -943,9 +939,9 @@ Entrée en vigueur
 1996 A
 2001 Si
 1992 A
-2000
-2004 A
 
+7 janvier
+29 août
 17 avril
 8 février
 11 décembre
@@ -986,9 +982,9 @@ Entrée en vigueur
 7 avril
 12 décembre
 14 mai
-4 novembre
-22 octobre
 
+1988
+2003
 1996
 1995
 1993
@@ -1029,8 +1025,6 @@ Entrée en vigueur
 1996
 2001
 1992
-2000
-2004
 15
 
 0.105
@@ -1047,6 +1041,8 @@ Signature sans
 réserve de
 ratification (Si)
 
+Liban
+Libéria
 Libye
 Liechtenstein
 Lituanie
@@ -1076,20 +1072,20 @@ Norvège**
 Nouvelle-Zélande*
 Ouganda
 Ouzbékistan
+Pakistan*
 Panama*
 Paraguay
 Pays-Bas* ** c
-Antilles néerlandaises
 Aruba
+Curaçao
+Sint Maarten
 Pérou
 Philippines
 Pologne
 Portugal
-Qatar*
-République tchèque
-Roumanie
-Royaume-Uni*
 
+5 octobre
+22 septembre
 16 mai
 2 novembre
 1er février
@@ -1119,8 +1115,10 @@ Royaume-Uni*
 10 décembre
 3 novembre
 28 septembre
+23 juin
 24 août
 12 mars
+21 décembre
 21 décembre
 21 décembre
 21 décembre
@@ -1128,15 +1126,13 @@ Royaume-Uni*
 18 juin
 26 juillet
 9 février
-11 janvier
-22 février
-18 décembre
-8 décembre
 
 16
 
 Entrée en vigueur
 
+2000
+2004 A
 1989 A
 1990
 1996 A
@@ -1166,8 +1162,10 @@ Entrée en vigueur
 1989
 1986 A
 1995 A
+2010
 1987
 1990
+1988
 1988
 1988
 1988
@@ -1175,11 +1173,9 @@ Entrée en vigueur
 1986 A
 1989
 1989
-2000 A
-1993 S
-1990 A
-1988
 
+4 novembre
+22 octobre
 15 juin
 2 décembre
 2 mars
@@ -1209,8 +1205,10 @@ Entrée en vigueur
 9 janvier
 26 juin
 28 octobre
+23 juillet
 23 septembre
 11 avril
+20 janvier
 20 janvier
 20 janvier
 20 janvier
@@ -1218,11 +1216,9 @@ Entrée en vigueur
 26 juin
 25 août
 11 mars
-10 février
-1er janvier
-17 janvier
-7 janvier
 
+2000
+2004
 1989
 1990
 1996
@@ -1252,18 +1248,16 @@ Entrée en vigueur
 1990
 1987
 1995
+2010
 1987
 1990
+1989
 1989
 1989
 1989
 1988
 1987
 1989
-1989
-2000
-1993
-1991
 1989
 
 0.105
@@ -1282,6 +1276,10 @@ ratification (Si)
 
 Entrée en vigueur
 
+Qatar*
+République tchèque
+Roumanie
+Royaume-Uni*
 Anguilla
 Bermudes
 Gibraltar
@@ -1299,6 +1297,7 @@ Sainte-Hélène et dépendances
 (Ascension et Tristan
 da Cunha)
 Russie
+Rwanda
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
@@ -1319,12 +1318,11 @@ Tchad
 Thaïlande*
 Timor-Leste
 Togo*
-Tunisie*
-Turkménistan
-Turquie*
-Ukraine
-Uruguay*
 
+11 janvier
+22 février
+18 décembre
+8 décembre
 8 décembre
 8 décembre
 8 décembre
@@ -1333,6 +1331,10 @@ Uruguay*
 8 décembre
 8 décembre
 
+2000 A
+1993 S
+1990 A
+1988
 1988
 1992
 1988
@@ -1341,6 +1343,10 @@ Uruguay*
 1988
 1988
 
+10 février
+1er janvier
+17 janvier
+7 janvier
 7 janvier
 8 décembre
 7 janvier
@@ -1349,6 +1355,10 @@ Uruguay*
 7 janvier
 7 janvier
 
+2000
+1993
+1991
+1989
 1989
 1992
 1989
@@ -1383,6 +1393,7 @@ Uruguay*
 
 8 décembre
 3 mars
+15 décembre
 27 novembre
 26 juin
 1er août
@@ -1403,14 +1414,10 @@ Uruguay*
 2 octobre
 16 avril
 18 novembre
-23 septembre
-25 juin
-2 août
-24 février
-24 octobre
 
 1988
 1987
+2008 A
 2006
 2002 A
 2001 A
@@ -1431,14 +1438,10 @@ Uruguay*
 2007 A
 2003 A
 1987
-1988
-1999 A
-1988
-1987
-1986
 
 7 janvier
 26 juin
+14 janvier
 27 décembre
 26 juillet
 31 août
@@ -1459,14 +1462,10 @@ Uruguay*
 1er novembre
 16 mai
 18 décembre
-23 octobre
-25 juillet
-1er septembre
-26 juin
-26 juin
 
 1989
 1987
+2009
 2006
 2002
 2001
@@ -1487,11 +1486,6 @@ Uruguay*
 2007
 2003
 1987
-1988
-1999
-1988
-1987
-1987
 17
 
 0.105
@@ -1508,10 +1502,20 @@ Signature sans
 réserve de
 ratification (Si)
 
+Tunisie*
+Turkménistan
+Turquie*
+Ukraine
+Uruguay
 Venezuela
 Yémen
 Zambie
 
+23 septembre
+25 juin
+2 août
+24 février
+24 octobre
 29 juillet
 5 novembre
 7 octobre
@@ -1529,14 +1533,29 @@ c
 
 Entrée en vigueur
 
+1988
+1999 A
+1988
+1987
+1986
 1991
 1991 A
 1998 A
 
+23 octobre
+25 juillet
+1er septembre
+26 juin
+26 juin
 28 août
 5 décembre
 6 novembre
 
+1988
+1999
+1988
+1987
+1987
 1991
 1991
 1998
@@ -1583,6 +1602,7 @@ Cameroun
 Canada
 Chili
 Chypre
+Corée (Sud)
 Costa Rica
 Croatie
 Danemark
@@ -1603,6 +1623,7 @@ Italie
 4
 
 Japon
+Kazakhstan
 Liechtenstein
 Luxembourg
 Malte
@@ -1633,7 +1654,6 @@ Suisse4
 Togo
 Tunisie
 Turquie
-Ukraine
 Uruguay
 Venezuela
 
