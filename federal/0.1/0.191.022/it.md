@@ -4,8 +4,8 @@ sr: "0.191.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062"
 title: "Protocollo di firma facoltativa del 24 aprile 1963 alla Convenzione di Vienna sulle relazioni consolari concernente l'acquisto della cittadinanza"
 lang: "it"
-version: "2007-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062/20070119/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2062_2062_2062-20070119-it-pdf-a.pdf"
+version: "2011-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062/20110114/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2062_2062_2062-20110114-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 23 marzo 19902
 Strumento d’adesione depositato dalla Svizzera il 12 giugno 1992
 Entrato in vigore per la Svizzera il 12 luglio 1992
 
-(Stato 19 gennaio 2007)
+(Stato 14 gennaio 2011)
 
 Gli Stati parte al presente Protocollo e alla Convenzione di Vienna sulle relazioni
 consolari3,
@@ -42,8 +42,7 @@ cittadinanza dello Stato di residenza semplicemente per effetto della sua legisl
 Art. III
 Il presente Protocollo è aperto alla firma di tutti gli Stati che diverranno Parti alla
 Convenzione, come segue: fino al 31 ottobre 1963, al Ministero federale degli Affari
-esteri dell’Austria, e successivamente, fino al 31 marzo 1964, alla sede
-dell’Organizzazione delle Nazioni Unite a Nuova York.
+esteri dell’Austria, e successivamente, fino al 31 marzo 1964, alla sede dell’Organizzazione delle Nazioni Unite a Nuova York.
 
 RU 1992 2062; FF 1987 III 307
 1
@@ -68,8 +67,7 @@ Il presente Protocollo rimane aperto all’adesione di tutti gli Stati che diver
 Parti alla Convenzione. Gli strumenti d’adesione saranno depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
 Art. VI
 1. Il presente Protocollo entra in vigore lo stesso giorno della Convenzione oppure il
-trentesimo giorno che segue quello del deposito del secondo strumento di ratificazione del Protocollo o di adesione allo stesso presso il Segretario generale
-dell’Organizzazione delle Nazioni Unite, se questo giorno cade più tardi.
+trentesimo giorno che segue quello del deposito del secondo strumento di ratificazione del Protocollo o di adesione allo stesso presso il Segretario generale dell’Organizzazione delle Nazioni Unite, se questo giorno cade più tardi.
 2. Per ogni Stato che l’avrà ratificato o vi avrà aderito dopo che sia entrato in vigore
 conformemente al paragrafo 1 del presente articolo, il Protocollo entra in vigore il
 trentesimo giorno dopo il deposito, da parte di detto Stato, dello strumento di ratificazione o di adesione.
@@ -82,8 +80,7 @@ le firme apposte al presente Protocollo e il deposito degli strumenti di ratific
 
 b)
 
-il giorno in cui il presente Protocollo entra in vigore, conformemente
-all’articolo VI.
+il giorno in cui il presente Protocollo entra in vigore, conformemente all’articolo VI.
 
 Art. VIII
 L’originale del presente Protocollo, i cui testi cinese, francese, inglese, russo e
@@ -101,13 +98,14 @@ Fatto a Vienna il ventiquattro aprile millenovecentosessantatre.
 
 Acquisto della cittadinanza
 
-Campo d'applicazione il 19 gennaio 20074
+Campo d’applicazione il 14 gennaio 20114
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Belgio
+Botswana
 Bulgaria
 Corea (Sud)
 Danimarca
@@ -136,17 +134,18 @@ Niger
 Norvegia
 Nuova Zelandaa
 Oman
-Paesi Bassi*
-Antille olandesi
+Paesi Bassi* b
 Aruba
+Curaçao
+Sint Maarten
 Panama
 Paraguay
 Senegal
 Siria
 Suriname
-Svezia
 
 9 settembre
+12 maggio
 11 luglio
 7 marzo
 15 novembre
@@ -178,18 +177,19 @@ Svezia
 17 dicembre
 17 dicembre
 17 dicembre
+17 dicembre
 28 agosto
 23 dicembre
 29 aprile
 21 giugno
 11 settembre
-19 marzo
 
 4
 
 Entrata in vigore
 
 1970 A
+2008 A
 1989 A
 1977 A
 1972
@@ -221,14 +221,15 @@ Entrata in vigore
 1985 A
 1985
 1985
+1985
 1967
 1969 A
 1966 A
 1965 A
 1980 A
-1974
 
 9 ottobre
+11 giugno
 10 agosto
 6 aprile
 15 dicembre
@@ -260,14 +261,15 @@ Entrata in vigore
 16 gennaio
 16 gennaio
 16 gennaio
+16 gennaio
 27 settembre
 22 gennaio
 17 marzo
 17 marzo
 11 ottobre
-18 aprile
 
 1970
+2008
 1989
 1977
 1972
@@ -299,15 +301,16 @@ Entrata in vigore
 1986
 1986
 1986
+1986
 1967
 1970
 1967
 1967
 1980
-1974
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1992 2064, 2001 467, 2007 587 e 2011 605.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 3
 
@@ -320,33 +323,40 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Svezia
 Svizzera
 Thailandia
 Tunisia
 
+19 marzo
 12 giugno
 15 aprile
 24 gennaio
 
 *
 a
+b
 
 Entrata in vigore
 
+1974
 1992 A
 1999 A
 1968 A
 
+18 aprile
 12 luglio
 15 maggio
 23 febbraio
 
+1974
 1992
 1999
 1968
 
 Riserve e dichiarazioni, vedi qui appresso.
-Il Prot. non s'applica alle Isole Tokelau.
+Il Prot. non s’applica alle Isole Tokelau.
+Al regno in Europa.
 
 Dichiarazione
 Paesi Bassi

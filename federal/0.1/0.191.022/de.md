@@ -4,8 +4,8 @@ sr: "0.191.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062"
 title: "Fakultativprotokoll vom 24. April 1963 über den Erwerb der Staatsangehörigkeit zum Wiener Übereinkommen über konsularische Beziehungen"
 lang: "de"
-version: "2007-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062/20070119/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2062_2062_2062-20070119-de-pdf-a.pdf"
+version: "2011-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062/20110114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2062_2062_2062-20110114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 23. März 19902
 Schweizerische Beitrittsurkunde hinterlegt am 12. Juni 1992
 In Kraft getreten für die Schweiz am 12. Juli 1992
 
-(Stand am 19. Januar 2007)
+(Stand am 14. Januar 2011)
 
 Die dieses Protokolls und des Wiener Übereinkommens3 über konsularische
 Beziehungen,
@@ -37,15 +37,15 @@ Bedeutung, nämlich «die Konsularbeamten, die Bediensteten des Verwaltungs- ode
 technischen Personals und die Mitglieder des dienstlichen Hauspersonals».
 Art. II
 Mitglieder der konsularischen Vertretung, die nicht Angehörige des Empfangsstaates sind, sowie die mit ihnen im gemeinsamen Haushalt lebenden Familienangehörigen erwerben nicht lediglich kraft der Rechtsvorschriften des Empfangsstaates dessen Staatsangehörigkeit.
-Art. III
-Dieses Protokoll liegt für alle Staaten, die Vertragsparteien des Übereinkommens
-werden, wie folgt zur Unterzeichnung auf: bis zum 3 1. Oktober 1963 im BundesAS 1992 2062; BBl 1987 III 352
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+
+AS 1992 2062; BBl 1987 III 352
+1
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1992 2056
 3
 SR 0.191.02
-1
 
 1
 
@@ -53,10 +53,13 @@ SR 0.191.02
 
 Diplomatische und konsularische Beziehungen. Sondermissionen
 
-ministerium für Auswärtige Angelegenheiten der Republik Österreich und danach
+Art. III
+Dieses Protokoll liegt für alle Staaten, die Vertragsparteien des Übereinkommens
+werden, wie folgt zur Unterzeichnung auf: bis zum 3 1. Oktober 1963 im Bundesministerium für Auswärtige Angelegenheiten der Republik Österreich und danach
 bis zum 31. März 1964 am Sitz der Vereinten Nationen in New York.
 Art. IV
-Dieses Protokoll bedarf der Ratifizierung. Die Ratifikationsurkunden sind beim Generalsekretär der Vereinten Nationen zu hinterlegen.
+Dieses Protokoll bedarf der Ratifizierung. Die Ratifikationsurkunden sind beim
+Generalsekretär der Vereinten Nationen zu hinterlegen.
 Art. V
 Dieses Protokoll liegt zum Beitritt für alle Staaten auf, die Vertragsparteien des
 Übereinkommens werden. Die Beitrittsurkunden sind beim Generalsekretär der Vereinten Nationen zu hinterlegen.
@@ -65,8 +68,8 @@ Art. VI
 dreissigsten Tag nach dem Zeitpunkt in Kraft, an dem die zweite Ratifikations- oder
 Beitrittsurkunde zu dem Protokoll beim Generalsekretär der Vereinten Nationen
 hinterlegt worden ist, je nachdem, welcher Tag später liegt.
-2. Für jeden Staat, der dieses Protokoll nach seinem gemäss Absatz 1 erfolgten Inkrafttreten ratifiziert oder ihm beitritt, tritt es am dreissigsten Tag nach Hinterlegung
-seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
+2. Für jeden Staat, der dieses Protokoll nach seinem gemäss Absatz 1 erfolgten
+Inkrafttreten ratifiziert oder ihm beitritt, tritt es am dreissigsten Tag nach Hinterlegung seiner eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. VII
 Der Generalsekretär der Vereinten Nationen notifiziert allen Staaten, die Vertragsparteien des Übereinkommens werden:
 a)
@@ -78,27 +81,38 @@ b)
 den Tag, an dem dieses Protokoll gemäss Artikel VI in Kraft tritt.
 
 Art. VIII
-Das Original dieses Protokolls, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen in Artikel 111 bezeichneten Staaten beglaubigte Abschriften.
+Das Original dieses Protokolls, dessen chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten Nationen hinterlegt; dieser übermittelt allen in Artikel 111
+bezeichneten Staaten beglaubigte Abschriften.
+
+2
+
+Erwerb der Staatsangehörigkeit. Zum Wiener Übereink. über
+konsularische Beziehungen
+
+0.191.022
+
 Zu Urkund dessen haben die unterzeichneten, von ihren Regierungen hierzu gehörig
 befugten Bevollmächtigten dieses Protokoll unterschrieben.
 Erstellt in Wien am 24. April 1963.
 (Es folgen die Unterschriften)
 
-2
+3
 
 0.191.022
 
-Erwerb der Staatsangehörigkeit. Zum Wiener Übereink. über
-konsularische Beziehungen
+Diplomatische und konsularische Beziehungen. Sondermissionen
 
-Geltungsbereich des Übereinkommens am 19. Januar 20074
+Geltungsbereich am 14. Januar 20114
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
 Ägypten
 Belgien
+Botsuana
 Bulgarien
 Dänemark
 Deutschland
@@ -122,9 +136,10 @@ Marokko
 Nepal
 Neuseelanda
 Nicaragua
-Niederlande*
+Niederlandeb*
 Aruba
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Niger
 Norwegen
 Oman
@@ -134,213 +149,208 @@ Philippinen
 Schweden
 Schweiz
 Senegal
-Suriname
 
 21. Juni
-9. September
+1965 B
+9. September 1970 B
+12. Mai
+2008 B
 11. Juli
-15. November
-7. September
+1989 B
+15. November 1972
+7. September 1971
 4. März
+1964
 21. Oktober
+1991 B
 2. Juli
+1980
 23. Februar
+1965 B
 4. Oktober
-28. November
+1963
+28. November 1977 B
 4. Juni
+1982 B
 14. Januar
+1970 B
 5. Juni
+1975 B
 1. Juni
+1978 B
 25. Juni
+1969
 1. Juli
+1965 B
 7. März
+1977 B
 9. August
+1973 B
 17. Februar
+1967 B
 23. Februar
+1981 B
 23. Februar
-28. September
-5. September
+1977 B
+28. September 1965 B
+5. September 2003 B
 9. Januar
-17. Dezember
-17. Dezember
-17. Dezember
+1990 B
+17. Dezember 1985 B
+17. Dezember 1985
+17. Dezember 1985
+17. Dezember 1985
 21. Juni
+1978 B
 13. Februar
+1980
 31. Mai
+1974 B
 28. August
-23. Dezember
-15. November
+1967
+23. Dezember 1969 B
+15. November 1965 B
 19. März
+1974
 12. Juni
+1992 B
 29. April
-11. September
+1966 B
+
+17. März
+1967
+9. Oktober
+1970
+11. Juni
+2008
+10. August
+1989
+15. Dezember 1972
+7. Oktober
+1971
+17. März
+1967
+20. November 1991
+1. August
+1980
+17. März
+1967
+17. März
+1967
+28. Dezember 1977
+4. Juli
+1982
+13. Februar
+1970
+5. Juli
+1975
+1. Juli
+1978
+25. Juli
+1969
+17. März
+1967
+6. April
+1977
+8. September 1973
+17. März
+1967
+25. März
+1981
+25. März
+1977
+17. März
+1967
+5. Oktober
+2003
+8. Februar
+1990
+16. Januar
+1986
+16. Januar
+1986
+16. Januar
+1986
+16. Januar
+1986
+21. Juli
+1978
+14. März
+1980
+30. Juni
+1974
+27. September 1967
+22. Januar
+1970
+17. März
+1967
+18. April
+1974
+12. Juli
+1992
+17. März
+1967
 
 4
 
-In-Kraft-Treten
+4
 
-1965 B
-1970 B
-1989 B
-1972
-1971
-1964
-1991 B
-1980
-1965 B
-1963
-1977 B
-1982 B
-1970 B
-1975 B
-1978 B
-1969
-1965 B
-1977 B
-1973 B
-1967 B
-1981 B
-1977 B
-1965 B
-2003 B
-1990 B
-1985 B
-1985
-1985
-1978 B
-1980
-1974 B
-1967
-1969 B
-1965 B
-1974
-1992 B
-1966 B
-1980 B
-
-17. März
-9. Oktober
-10. August
-15. Dezember
-7. Oktober
-17. März
-20. November
-1. August
-17. März
-17. März
-28. Dezember
-4. Juli
-13. Februar
-5. Juli
-1. Juli
-25. Juli
-17. März
-6. April
-8. September
-17. März
-25. März
-25. März
-17. März
-5. Oktober
-8. Februar
-16. Januar
-16. Januar
-16. Januar
-21. Juli
-14. März
-30. Juni
-27. September
-22. Januar
-17. März
-18. April
-12. Juli
-17. März
-11. Oktober
-
-1967
-1970
-1989
-1972
-1971
-1967
-1991
-1980
-1967
-1967
-1977
-1982
-1970
-1975
-1978
-1969
-1967
-1977
-1973
-1967
-1981
-1977
-1967
-2003
-1990
-1986
-1986
-1986
-1978
-1980
-1974
-1967
-1970
-1967
-1974
-1992
-1967
-1980
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-3
+AS 1992 2064, 2001 467, 2007 587 und 2011 605. Eine aktualisierte Fassung des
+Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 0.191.022
 
-Diplomatische und konsularische Beziehungen. Sondermissionen
+Erwerb der Staatsangehörigkeit. Zum Wiener Übereink. über
+konsularische Beziehungen
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Suriname
 Syrien
 Thailand
 Tunesien
 
+11. September 1980 B
 21. Juni
-15. April
-24. Januar
-
-*
-a
-
-In-Kraft-Treten
-
 1965 B
+15. April
 1999 B
+24. Januar
 1968 B
 
+11. Oktober
 17. März
 15. Mai
 23. Februar
 
+*
+a
+b
+
+1980
 1967
 1999
 1968
 
 Vorbehalte und Erklärungen siehe hiernach.
 Das Protokoll gilt nicht für die Tokelau-Inseln.
+Für das Königreich in Europa.
 
 Erklärungen
 Niederlande
 Das Königreich der Niederlande legt die Worte, «nicht lediglich kraft der Rechtsvorschriften des Empfangsstaats» in Artikel 11 des Protokolls dahingehend aus, dass
 der Erwerb der Staatsangehörigkeit durch Abstammung nicht als Erwerb der Staatsangehörigkeit lediglich kraft dieser Rechtsvorschriften betrachtet wird.
 
-4
+5
+
+0.191.022
+
+6
+
+Diplomatische und konsularische Beziehungen. Sondermissionen
