@@ -4,8 +4,8 @@ sr: "0.191.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062"
 title: "Protocole de signature facultative du 24 avril 1963 à la Convention de Vienne sur les relations consulaires concernant l'acquisition de la nationalité"
 lang: "fr"
-version: "2007-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062/20070119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2062_2062_2062-20070119-fr-pdf-a.pdf"
+version: "2011-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2062_2062_2062/20110114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2062_2062_2062-20110114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,26 +21,31 @@ Approuvé par l’Assemblée fédérale le 23 mars 19901
 Instrument d’adhésion déposé par la Suisse le 12 juin 1992
 Entré en vigueur pour la Suisse le 12 juillet 1992
 
-(Etat le 19 janvier 2007)
+(Etat le 14
+
+janvier 2011)
 
 Les Etats parties au présent Protocole et à la Convention2 de Vienne
 sur les relations consulaires,
-ci-après dénommée «la Convention», qui a été adoptée par la Conférence des Nations Unies tenue à Vienne du 4 mars au 22 avril 1963,
+ci-après dénommée «la Convention», qui a été adoptée par la Conférence des
+Nations Unies tenue à Vienne du 4 mars au 22 avril 1963,
 Exprimant leur désir d’établir entre eux des normes relatives à l’acquisition de la
 nationalité par les membres du poste consulaire et les membres de leur famille
 vivant à leur foyer,
 Sont convenus des dispositions suivantes:
 Art. I
 Aux fins du présent Protocole, l’expression «membres du poste consulaire» a le sens
-qui lui est donné dans l’alinéa g du paragraphe 1 de l’article premier de la Convention, c’est-à-dire qu’elle s’entend des «fonctionnaires consulaires, employés consulaires et membres du personnel de service».
+qui lui est donné dans l’al. g du par. 1 de l’art. 1 de la Convention, c’est-à-dire
+qu’elle s’entend des «fonctionnaires consulaires, employés consulaires et membres
+du personnel de service».
 Art. II
 Les membres du poste consulaire qui n’ont pas la nationalité de l’Etat de résidence
 et les membres de leur famille vivant à leur foyer n’acquièrent pas la nationalité de
 cet Etat par le seul effet de sa législation.
 Art. III
 Le présent Protocole sera ouvert à la signature de tous les Etats qui deviendront
-Parties à la Convention de la manière suivante: jusqu’au 31 octobre 1963 au Ministère fédéral des Affaires étrangères de la République d’Autriche, et ensuite, jus
-qu’au 31 mars 1964 au Siège de l’Organisation des Nations Unies à New York.
+Parties à la Convention de la manière suivante: jusqu’au 31 octobre 1963 au Ministère fédéral des Affaires étrangères de la République d’Autriche, et ensuite, jusqu’au
+31 mars 1964 au Siège de l’Organisation des Nations Unies à New York.
 
 RO 1992 2062; FF 1987 III 344
 1
@@ -65,21 +70,21 @@ cette seconde date est plus éloignée, le trentième jour suivant la date de d�
 second instrument de ratification du Protocole ou d’adhésion à ce Protocole auprès
 du Secrétaire général de l’Organisation des Nations Unies.
 2. Pour chaque Etat qui ratifiera le présent Protocole ou y adhérera après son entrée
-en vigueur conformément au paragraphe 1 du présent article, le Protocole entrera en
-vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification
-ou d’adhésion.
+en vigueur conformément au par. 1 du présent article, le Protocole entrera en vigueur
+le trentième jour après le dépôt par cet Etat de son instrument de ratification ou
+d’adhésion.
 Art. VII
 Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats
 qui peuvent devenir Parties à la Convention:
 a)
 
 les signatures apposées au présent Protocole et le dépôt des instruments de
-ratification ou d’adhésion, conformément aux articles III, IV et V;
+ratification ou d’adhésion, conformément aux art. III, IV et V;
 
 b)
 
 la date à laquelle le présent Protocole entrera en vigueur, conformément à
-l’article VI.
+l’art. VI.
 
 Art. VIII
 L’original du présent Protocole, dont les textes anglais, chinois, espagnol, français et
@@ -96,7 +101,7 @@ Fait à Vienne, le vingt-quatre avril mil neuf cent soixante-trois.
 
 Acquisition de la nationalité – Protocole
 
-Champ d'application le 19 janvier 20073
+Champ d’application le 14 janvier 20113
 Etats parties
 
 Ratification
@@ -104,6 +109,7 @@ Adhésion (A)
 
 Allemagne
 Belgique
+Botswana
 Bulgarie
 Corée (Sud)
 Danemark
@@ -131,18 +137,19 @@ Nouvelle-Zélandea
 Oman
 Panama
 Paraguay
-Pays-Bas*
-Antilles néerlandaises
+Pays-Bas* b
 Aruba
+Curaçao
+Sint Maarten
 Philippines
 République dominicaine
 Sénégal
 Suède
 Suisse
-Suriname
 
 7 septembre
 9 septembre
+12 mai
 11 juillet
 7 mars
 15 novembre
@@ -173,12 +180,12 @@ Suriname
 17 décembre
 17 décembre
 17 décembre
+17 décembre
 15 novembre
 4 mars
 29 avril
 19 mars
 12 juin
-11 septembre
 
 3
 
@@ -186,6 +193,7 @@ Entrée en vigueur
 
 1971
 1970 A
+2008 A
 1989 A
 1977 A
 1972
@@ -216,15 +224,16 @@ Entrée en vigueur
 1985 A
 1985
 1985
+1985
 1965 A
 1964
 1966 A
 1974
 1992 A
-1980 A
 
 7 octobre
 9 octobre
+11 juin
 10 août
 6 avril
 15 décembre
@@ -255,15 +264,16 @@ Entrée en vigueur
 16 janvier
 16 janvier
 16 janvier
+16 janvier
 17 mars
 17 mars
 17 mars
 18 avril
 12 juillet
-11 octobre
 
 1971
 1970
+2008
 1989
 1977
 1972
@@ -294,15 +304,16 @@ Entrée en vigueur
 1986
 1986
 1986
+1986
 1967
 1967
 1967
 1974
 1992
-1980
 
+RO 1992 2064, 2001 467, 2007 587 et 2011 605.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 3
 
@@ -315,38 +326,45 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suriname
 Syrie
 Thaïlande
 Tunisie
 
+11 septembre
 21 juin
 15 avril
 24 janvier
 
 *
 a
+b
 
 Entrée en vigueur
 
+1980 A
 1965 A
 1999 A
 1968 A
 
+11 octobre
 17 mars
 15 mai
 23 février
 
+1980
 1967
 1999
 1968
 
 Réserves et déclarations, voir ci-après.
 Le protocole n’est pas applicable aux Iles Tokelau.
+Pour le Royaume en Europe.
 
 Déclaration
 Pays-Bas
 Le Royaume des Pays-Bas interprète les mots «n’acquièrent pas la nationalité de cet
-Etat par le seul effet de sa législation», figurant à l’article II du protocole, comme
+Etat par le seul effet de sa législation», figurant à l’art. II du protocole, comme
 signifiant que l’acquisition de la nationalité par filiation n’est pas assimilée à
 l’acquisition de la nationalité par le seul effet de la législation de l’Etat de résidence.
 
