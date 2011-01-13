@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2009-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20091124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20091124-de-pdf-a.pdf"
+version: "2011-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20110114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20110114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 24. November 2009)
+(Stand am 14. Januar 2011)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -101,7 +101,7 @@ SR 0.211.230.02
 In der AS nicht publiziert.
 SR 0.822.728.2
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie - Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
 
 0.107.2
 
@@ -205,7 +205,7 @@ an, vorbehaltlich der im Recht des ersuchten Staates vorgesehenen Bedingungen.
 
 4
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie - Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
 
 0.107.2
 
@@ -313,7 +313,7 @@ Recht unvereinbar.
 
 6
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie - Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
 
 0.107.2
 
@@ -395,7 +395,7 @@ Beitrittsurkunde in Kraft.
 
 8
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie - Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
 
 0.107.2
 
@@ -437,7 +437,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 24. November 20099
+Geltungsbereich am 14. Januar 20119
 Vertragsstaaten
 
 Ratifikation
@@ -629,12 +629,13 @@ Estland
 
 10
 
+AS 2006 5451, 2007 1325, 2008 615, 2009 57 7099 und 2011 511.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
 
 0.107.2
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie - Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
 
 Vertragsstaaten
 
@@ -645,9 +646,12 @@ Inkrafttreten
 
 Frankreich**
 Gabun
+Gambia
 Georgien
 Griechenland
 Guatemala
+Guinea-Bissau
+Guyana
 Heiliger Stuhl
 Honduras
 Indien
@@ -683,22 +687,24 @@ Madagaskar
 Malawi
 Malediven
 Mali
+Malta
 Marokko
-Mauretanien
-Mazedonien
-Mexiko
-Moldau*
 
 5. Februar
 2003
 1. Oktober
 2007
+8. April
+2010
 28. Juni
 2005 B
 22. Februar
 2008
 9. Mai
 2002
+1. November 2010
+30. Juli
+2010 B
 24. Oktober
 2001
 8. Mai
@@ -756,26 +762,24 @@ Moldau*
 2002
 16. Mai
 2002 B
+28. September 2010
 2. Oktober
 2001
-23. April
-2007 B
-17. Oktober
-2003
-15. März
-2002
-12. April
-2007
 
 5. März
 2003
 1. November 2007
+8. Mai
+2010
 28. Juli
 2005
 22. März
 2008
 9. Juni
 2002
+1. Dezember 2010
+30. August
+2010
 18. Januar
 2002
 8. Juni
@@ -839,15 +843,10 @@ Moldau*
 2002
 16. Juni
 2002
+28. Oktober
+2010
 18. Januar
 2002
-23. Mai
-2007
-17. November 2003
-15. April
-2002
-12. Mai
-2007
 11
 
 0.107.2
@@ -861,6 +860,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mauretanien
+Mazedonien
+Mexiko
+Moldau*
 Monaco
 Mongolei
 Montenegro
@@ -870,7 +873,10 @@ Nepal
 Nicaragua
 Niederlanded
 Aruba
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
+Nigeria
 Norwegen**
 Oman*
 Österreich**
@@ -882,6 +888,7 @@ Polen
 Portugal
 Ruanda
 Rumänien
+Saudi-Arabien
 Schweden* **
 Schweiz
 Senegal
@@ -898,15 +905,15 @@ Syrien*
 Tadschikistan
 Tansania
 Thailand
-Timor-Leste
-Togo
-Tschad
-Tunesien
-Türkei*
-Turkmenistan
-Uganda
-Ukraine
 
+23. April
+2007 B
+17. Oktober
+2003
+15. März
+2002
+12. April
+2007
 24. September 2008
 27. Juni
 2003
@@ -923,8 +930,37 @@ Ukraine
 2005
 17. Oktober
 2006
+
+23. Mai
+2007
+17. November 2003
+15. April
+2002
+12. Mai
+2007
+24. Oktober
+2008
+27. Juli
+2003
+3. Juni
+2006
+6. April
+2003
+16. Mai
+2002
+20. Februar
+2006
+2. Januar
+2005
+23. September 2005
+17. Oktober
+2006
+
+10. Oktober
+2010
 26. Oktober
 2004
+27. September 2010
 2. Oktober
 2001
 17. September 2004 B
@@ -946,6 +982,8 @@ Ukraine
 2002 B
 18. Oktober
 2001
+18. August
+2010 B
 19. Januar
 2007
 19. September 2006
@@ -970,39 +1008,12 @@ Ukraine
 2003 B
 11. Januar
 2006 B
-16. April
-2003 B
-2. Juli
-2004
-28. August
-2002
-13. September 2002
-19. August
-2002
-28. März
-2005 B
-30. November 2001 B
-3. Juli
-2003
 
-24. Oktober
-2008
-27. Juli
-2003
-3. Juni
-2006
-6. April
-2003
-16. Mai
-2002
-20. Februar
-2006
-2. Januar
-2005
-23. September 2005
-17. Oktober
-2006
+10. Oktober
+2010
 26. November 2004
+27. Oktober
+2010
 18. Januar
 2002
 17. Oktober
@@ -1024,6 +1035,7 @@ Ukraine
 2002
 18. Januar
 2002
+18. September 2010
 19. Februar
 2007
 19. Oktober
@@ -1052,26 +1064,12 @@ Ukraine
 2003
 11. Februar
 2006
-16. Mai
-2003
-2. August
-2004
-28. September 2002
-13. Oktober
-2002
-19. September 2002
-28. April
-2005
-18. Januar
-2002
-3. August
-2003
 
 12
 
 0.107.2
 
-Verkauf von Kindern, Kinderprostitution und Kinderpornografie - Prot.
+Verkauf von Kindern, Kinderprostitution und Kinderpornografie. Prot.
 
 Vertragsstaaten
 
@@ -1080,6 +1078,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Timor-Leste
+Togo
+Tschad
+Tunesien
+Türkei*
+Turkmenistan
+Uganda
+Ukraine
+Ungarn**
 Uruguay
 Usbekistan
 Vanuatu
@@ -1089,6 +1096,22 @@ Vereinigtes Königreich
 Vietnam
 Zypern**
 
+16. April
+2003 B
+2. Juli
+2004
+28. August
+2002
+13. September 2002
+19. August
+2002
+28. März
+2005 B
+30. November 2001 B
+3. Juli
+2003
+24. Februar
+2010
 3. Juli
 2003
 23. Dezember 2008 B
@@ -1103,14 +1126,38 @@ Zypern**
 6. April
 2006
 
-3. August
-23. Januar
-17. Juni
-8. Juni
-23. Januar
-20. März
+16. Mai
+2003
+2. August
+2004
+28. September 2002
+13. Oktober
+2002
+19. September 2002
+28. April
+2005
 18. Januar
+2002
+3. August
+2003
+24. März
+2010
+3. August
+2003
+23. Januar
+2009
+17. Juni
+2007
+8. Juni
+2002
+23. Januar
+2003
+20. März
+2009
+18. Januar
+2002
 6. Mai
+2006
 
 *
 **
@@ -1120,17 +1167,8 @@ b
 c
 d
 
-2003
-2009
-2007
-2002
-2003
-2009
-2002
-2006
-
-Vorbehalte und Erklärungen
-Einwendungen
+Vorbehalte und Erklärungen.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,

@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2009-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20091124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20091124-fr-pdf-a.pdf"
+version: "2011-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20110114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20110114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 24
+(Etat le 14
 
-novembre 2009)
+janvier 2011)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -443,7 +443,7 @@ tous les Etats qui l’ont signée.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 24 novembre 20097
+Champ d’application le 14 janvier 20117
 Etats parties
 
 Ratification
@@ -457,6 +457,7 @@ Allemagne**
 Andorre
 Angola
 Antigua-et-Barbuda
+Arabie Saoudite
 Argentine*
 Arménie
 Australie
@@ -487,8 +488,6 @@ Chypre**
 Colombie*
 Comores
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Sud)*
 
 19 septembre
 30 juin
@@ -498,6 +497,7 @@ Corée (Sud)*
 30 avril
 24 mars
 30 avril
+18 août
 25 septembre
 30 juin
 8 janvier
@@ -528,8 +528,6 @@ Corée (Sud)*
 11 novembre
 23 février
 27 octobre
-11 novembre
-24 septembre
 
 7
 
@@ -545,6 +543,7 @@ Entrée en vigueur
 2001
 2005 A
 2002
+2010 A
 2003
 2005
 2007
@@ -575,8 +574,6 @@ Entrée en vigueur
 2003
 2007 A
 2009 A
-2001 A
-2004
 
 19 octobre
 30 juillet
@@ -586,6 +583,7 @@ Entrée en vigueur
 18 janvier
 24 avril
 30 mai
+18 septembre
 25 octobre
 30 juillet
 8 février
@@ -616,8 +614,6 @@ Entrée en vigueur
 11 décembre
 23 mars
 27 novembre
-18 janvier
-24 octobre
 
 2002
 2003
@@ -627,6 +623,7 @@ Entrée en vigueur
 2002
 2005
 2002
+2010
 2003
 2005
 2007
@@ -657,9 +654,8 @@ Entrée en vigueur
 2003
 2007
 2009
-2002
-2004
 
+RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099 et 2011 511.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -673,6 +669,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Congo (Kinshasa)
+Corée (Sud)*
 Costa Rica
 Croatie
 Cuba
@@ -687,11 +685,15 @@ Estonie
 Etats-Unis*
 France**
 Gabon
+Gambie
 Géorgie
 Grèce
 Guatemala
+Guinée-Bissau
 Guinée équatoriale
+Guyana
 Honduras
+Hongrie**
 Inde
 Iran
 Iraq
@@ -711,13 +713,9 @@ Libye
 Lituanie
 Macédoine
 Madagascar
-Malawi
-Maldives
-Mali
-Maroc
-Mauritanie
-Mexique
 
+11 novembre
+24 septembre
 9 avril
 13 mai
 25 septembre
@@ -732,11 +730,15 @@ Mexique
 23 décembre
 5 février
 1er octobre
+8 avril
 28 juin
 22 février
 9 mai
+1er novembre
 7 février
+30 juillet
 8 mai
+24 février
 16 août
 26 septembre
 24 juin
@@ -756,15 +758,11 @@ Mexique
 5 août
 17 octobre
 22 septembre
-7 octobre
-10 mai
-16 mai
-2 octobre
-23 avril
-15 mars
 
 Entrée en vigueur
 
+2001 A
+2004
 2002
 2002
 2001
@@ -779,11 +777,15 @@ Entrée en vigueur
 2002
 2003
 2007
+2010
 2005 A
 2008
 2002
+2010
 2003 A
+2010 A
 2002 A
+2010
 2005
 2007 A
 2008 A
@@ -803,13 +805,9 @@ Entrée en vigueur
 2004 A
 2003
 2004
-2009
-2002
-2002 A
-2001
-2007 A
-2002
 
+18 janvier
+24 octobre
 9 mai
 13 juin
 18 janvier
@@ -824,11 +822,15 @@ Entrée en vigueur
 23 janvier
 5 mars
 1er novembre
+8 mai
 28 juillet
 22 mars
 9 juin
+1er décembre
 7 mars
+30 août
 8 juin
+24 mars
 16 septembre
 26 octobre
 24 juillet
@@ -848,14 +850,10 @@ Entrée en vigueur
 5 septembre
 17 novembre
 22 octobre
-7 novembre
-10 juin
-16 juin
-18 janvier
-23 mai
-15 avril
 
 2002
+2004
+2002
 2002
 2002
 2003
@@ -869,11 +867,15 @@ Entrée en vigueur
 2003
 2003
 2007
+2010
 2005
 2008
 2002
+2010
 2003
+2010
 2002
+2010
 2005
 2007
 2008
@@ -893,12 +895,6 @@ Entrée en vigueur
 2004
 2003
 2004
-2009
-2002
-2002
-2002
-2007
-2002
 11
 
 0.107.2
@@ -910,6 +906,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Malawi
+Maldives
+Mali
+Malte
+Maroc
+Mauritanie
+Mexique
 Moldova*
 Monaco
 Mongolie
@@ -919,6 +922,7 @@ Namibie
 Népal
 Nicaragua
 Niger
+Nigéria
 Norvège**
 Oman*
 Ouganda
@@ -927,6 +931,8 @@ Panama
 Paraguay
 Pays-Bas d
 Aruba
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
 Pérou
 Philippines
 Pologne
@@ -945,17 +951,14 @@ Slovaquie
 Slovénie
 Soudan
 Sri Lanka
-Suède* **
-Suisse
-Syrie*
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Timor-Leste
-Togo
-Tunisie
 
+7 octobre
+10 mai
+16 mai
+28 septembre
+2 octobre
+23 avril
+15 mars
 12 avril
 24 septembre
 27 juin
@@ -965,6 +968,7 @@ Tunisie
 20 janvier
 2 décembre
 26 octobre
+27 septembre
 2 octobre
 17 septembre
 30 novembre
@@ -973,6 +977,86 @@ Tunisie
 18 août
 23 août
 17 octobre
+
+2009
+2002
+2002 A
+2010
+2001
+2007 A
+2002
+2007
+2008
+2003
+2006 S
+2003 A
+2002
+2006
+2004 A
+2004
+2010
+2001
+2004 A
+2001 A
+2008 A
+2001
+2003
+2005
+2006
+
+7 novembre
+10 juin
+16 juin
+28 octobre
+18 janvier
+23 mai
+15 avril
+12 mai
+24 octobre
+27 juillet
+3 juin
+6 avril
+16 mai
+20 février
+2 janvier
+26 novembre
+27 octobre
+18 janvier
+17 octobre
+18 janvier
+23 janvier
+18 janvier
+18 septembre
+23 septembre
+17 octobre
+
+2009
+2002
+2002
+2010
+2002
+2007
+2002
+2007
+2008
+2003
+2006
+2003
+2002
+2006
+2005
+2004
+2010
+2002
+2004
+2002
+2009
+2002
+2003
+2005
+2006
+
+10 octobre
 8 mai
 28 mai
 4 février
@@ -991,38 +1075,8 @@ Tunisie
 23 septembre
 2 novembre
 22 septembre
-19 janvier
-19 septembre
-15 mai
-5 août
-24 avril
-28 août
-11 janvier
-16 avril
-2 juillet
-13 septembre
 
-12
-
-Entrée en vigueur
-
-2007
-2008
-2003
-2006 S
-2003 A
-2002
-2006
-2004 A
-2004
-2001
-2004 A
-2001 A
-2008 A
-2001
-2003
-2005
-2006
+2010
 2002
 2002
 2005
@@ -1041,34 +1095,8 @@ Entrée en vigueur
 2004
 2004 A
 2006
-2007
-2006
-2003 A
-2002 A
-2003 A
-2002
-2006 A
-2003 A
-2004
-2002
 
-12 mai
-24 octobre
-27 juillet
-3 juin
-6 avril
-16 mai
-20 février
-2 janvier
-26 novembre
-18 janvier
-17 octobre
-18 janvier
-23 janvier
-18 janvier
-18 septembre
-23 septembre
-17 octobre
+10 octobre
 8 juin
 28 juin
 4 mars
@@ -1087,34 +1115,8 @@ Entrée en vigueur
 23 octobre
 2 décembre
 22 octobre
-19 février
-19 octobre
-15 juin
-5 septembre
-24 mai
-28 septembre
-11 février
-16 mai
-2 août
-13 octobre
 
-2007
-2008
-2003
-2006
-2003
-2002
-2006
-2005
-2004
-2002
-2004
-2002
-2009
-2002
-2003
-2005
-2006
+2010
 2002
 2002
 2005
@@ -1133,16 +1135,10 @@ Entrée en vigueur
 2004
 2004
 2006
-2007
-2006
-2003
-2002
-2003
-2002
-2006
-2003
-2004
-2002
+
+12
+
+Entrée en vigueur
 
 0.107.2
 
@@ -1154,6 +1150,16 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Suède* **
+Suisse
+Syrie*
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande
+Timor-Leste
+Togo
+Tunisie
 Turkménistan
 Turquie*
 Ukraine
@@ -1163,6 +1169,16 @@ Venezuela
 Vietnam
 Yémen
 
+19 janvier
+19 septembre
+15 mai
+5 août
+24 avril
+28 août
+11 janvier
+16 avril
+2 juillet
+13 septembre
 28 mars
 19 août
 3 juillet
@@ -1182,6 +1198,16 @@ d
 
 Entrée en vigueur
 
+2007
+2006
+2003 A
+2002 A
+2003 A
+2002
+2006 A
+2003 A
+2004
+2002
 2005 A
 2002
 2003
@@ -1191,6 +1217,16 @@ Entrée en vigueur
 2001
 2004 A
 
+19 février
+19 octobre
+15 juin
+5 septembre
+24 mai
+28 septembre
+11 février
+16 mai
+2 août
+13 octobre
 28 avril
 19 septembre
 3 août
@@ -1200,6 +1236,16 @@ Entrée en vigueur
 18 janvier
 15 janvier
 
+2007
+2006
+2003
+2002
+2003
+2002
+2006
+2003
+2004
+2002
 2005
 2002
 2003
