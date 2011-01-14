@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/194"
 title: "Ordinanza dell'UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (OMFT)"
 short: "OMFT"
 lang: "it"
-version: "2010-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20100215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20100215-it-pdf-a.pdf"
+version: "2011-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20110115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20110115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza dell’UFAG
 concernente le misure fitosanitarie a carattere temporaneo
 (OMFT)
-del 25 febbraio 2004 (Stato 15 febbraio 2010)
+del 25 febbraio 2004 (Stato 15 gennaio 2011)
 
 L’Ufficio federale dell’agricoltura,
 visti gli articoli 4 capoverso 2 e 41 capoverso 6 dell’ordinanza del 28 febbraio 20011
@@ -96,8 +96,8 @@ dell’organismo nocivo.
 2
 
 Nuovo testo giusta il n. I lett. a dell’O dell’UFAG del 1° ott. 2008 (RU 2008 4521).
-Aggiornato dal n. I dell'O dell'UFAG del 3 feb. 2010, in vigore dal 15 feb. 2010
-(RU 2010 537).
+Aggiornato dai n. I delle O dell'UFAG del 3 feb. 2010 (RU 2010 537) e del 23 dic. 2010,
+in vigore dal 15 gen. 2011 (RU 2011 25).
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -253,17 +253,11 @@ iv) sono state prese le misure fitosanitarie del caso sulla superficie di
 vegetazione in un raggio di 2 metri dalle piante infette.
 4.
 
-6
-
 Qualora siano riscontrati segni indicanti la presenza dell’organismo nocivo
 sulle piante in luoghi diversi da quelli di produzione, sono adottate le misure
 idonee almeno a tenere sotto controllo la diffusione dell’organismo nocivo.
 Esse possono comprendere la delimitazione della zona interessata in cui
 sono adottate le misure.
-
-Misure fitosanitarie a carattere temporaneo
-
-916.202.1
 
 Sezione 2
 Misure volte a impedire l’introduzione e la diffusione del virus del
@@ -290,11 +284,11 @@ Il Servizio fitosanitario federale effettua indagini per riscontrare la presenza
 virus del mosaico del pepino negli impianti adibiti alla produzione di pomodori e di
 piante di pomodoro.
 
-7
+6
+
+Misure fitosanitarie a carattere temporaneo
 
 916.202.1
-
-Agricoltura
 
 Appendice della sezione 2
 Condizioni di cui ai paragrafi II e III
@@ -324,11 +318,11 @@ c. sono stato oggetto di un controllo ufficiale per riscontrare la presenza
 del virus del mosaico del pepino, effettuato su campioni rappresentativi
 con metodi adeguati, e sono risultate indenni dal virus suddetto.
 
-8
-
-Misure fitosanitarie a carattere temporaneo
+7
 
 916.202.1
+
+Agricoltura
 
 Sezione 3
 Misure volte a impedire l’introduzione e la diffusione di Thrips palmi
@@ -337,11 +331,11 @@ I fiori recisi di Orchidaceae originari della Thailandia possono essere importat
 a condizione che siano rispettate le misure fissate nell’appendice della presente
 sezione. Dette misure si applicano soltanto alle partite che hanno lasciato la Thailandia dopo il 1° aprile 2004.
 
-9
+8
+
+Misure fitosanitarie a carattere temporaneo
 
 916.202.1
-
-Agricoltura
 
 Appendice della sezione 3
 Ai fini dell’applicazione delle disposizioni del paragrafo I, devono essere rispettate le seguenti misure fitosanitarie:
@@ -367,14 +361,14 @@ trattamento di fumigazione effettuato prima dell’esportazione.
 
 3.
 
-10
-
 Le ispezioni sui fiori recisi di Orchidaceae sono effettuate conformemente
 alle disposizioni di cui all’articolo 10 OPV.
 
-Misure fitosanitarie a carattere temporaneo
+9
 
 916.202.1
+
+Agricoltura
 
 Sezione 4
 Misure volte a impedire l’introduzione e la diffusione
@@ -425,11 +419,11 @@ V
 L’UFAG può chiedere ai Cantoni interessati di effettuare indagini volte a riscontrare
 la presenza dell’organismo nocivo sul loro territorio o a determinare eventuali indizi
 di contaminazione da parte dello stesso. La presenza, presunta o accertata,
-11
+10
+
+Misure fitosanitarie a carattere temporaneo
 
 916.202.1
-
-Agricoltura
 
 dell’organismo nocivo deve essere notificata immediatamente all’UFAG da parte dei
 servizi competenti dei Cantoni interessati.
@@ -442,11 +436,11 @@ VII
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
 31 ottobre 2011.
 
-12
-
-Misure fitosanitarie a carattere temporaneo
+11
 
 916.202.1
+
+Agricoltura
 
 Appendice della sezione 4
 I.
@@ -494,11 +488,12 @@ della zona focolaio.
 Nei casi in cui diverse zone cuscinetto si sovrappongano o siano vicine dal
 punto di vista geografico, si dovrà definire una zona delimitata più ampia
 che includa le varie zone delimitate e le zone tra di esse.
-13
+
+12
+
+Misure fitosanitarie a carattere temporaneo
 
 916.202.1
-
-Agricoltura
 
 2.
 
@@ -538,11 +533,11 @@ tutti i vegetali di una stessa partita al momento della piantagione e un
 controllo della presenza dell’organismo con ispezioni adeguate durante
 il periodo di possibile presenza nelle galle infestate.
 
-14
-
-Misure fitosanitarie a carattere temporaneo
+13
 
 916.202.1
+
+Agricoltura
 
 Sezione 5
 Misure volte a impedire l’introduzione e la diffusione di Rhynchophorus
@@ -551,47 +546,89 @@ I
 Ai fini della presente sezione, si intende per:
 a.
 
-organismo nocivo: Rhynchophorus ferrugineus (Olivier);
+organismo specificato: Rhynchophorus ferrugineus (Olivier);
 
 b.
 
-piante sensibili: vegetali, ad eccezione dei frutti e delle sementi, il cui fusto
-alla base ha un diametro superiore a 5 cm, di Areca catechu, Arenga pinnata, Borassus flabellifer, Calamus merillii, Caryota maxima, Caryota cumingii, Cocos nucifera, Corypha gebanga, Corypha elata, Elaeis guineensis,
+vegetali sensibili: piante, ad eccezione dei frutti e delle sementi, il cui fusto
+alla base ha un diametro superiore a 5 cm, di Areca catechu, Arecastrum
+romanzoffianum (Cham) Becc, Arenga pinnata, Borassus flabellifer, Brahea
+armata, Butia capitata, Calamus merillii, Caryota maxima, Caryota cumingii, Chamaerops humilis, Cocos nucifera, Corypha gebanga, Corypha elata,
+Elaeis guineensis, Howea forsteriana, Jubea chilensis, Livistona australis,
 Livistona decipiens, Metroxylon sagu, Oreodoxa regia, Phoenix canariensis,
-Phoenix dactylifera, Phoenixtheophrasti, Phoenix sylvestris, Sabal umbraculifera, Trachycarpus fortunei e Washingtonia spp.;
+Phoenix dactylifera, Phoenix theophrasti, Phoenix sylvestris, Sabal umbraculifera, Trachycarpus fortunei e Washingtonia spp.;
 
 c.
 
-luogo di produzione: luogo di produzione definito dalla norma internazionale per le misure fitosanitarie n. 5 approvata dalla FAO;
+luogo di produzione: luogo di produzione definito dalla norma internazionale per le misure fitosanitarie n. 53;
 
 d.
 
-Comunità: Paesi diversi dagli Stati membri della Comunità europea, tranne i
-loro territori d’oltremare;
+UE: Stati membri dell’Unione europea, tranne i loro territori d’oltremare;
 
 e.
 
-Paesi terzi: Paesi diversi dagli Stati membri della Comunità europea, tuttavia compresi i territori d’oltremare degli Stati membri della Comunità.
+Paesi terzi: Paesi diversi dagli Stati membri dell’UE, compresi i territori
+d’oltremare degli Stati membri dell’UE.
 
 II
-Sono vietate l’introduzione e la diffusione dell’organismo nocivo.
+Sono vietate l’introduzione e la diffusione dell’organismo specificato.
 III
-Possono essere importate da Paesi terzi solo le piante sensibili:
+Possono essere importati da Paesi terzi solo i vegetali sensibili che:
+
+3
+
+14
+
 a.
 
-che soddisfano le esigenze specifiche di cui al punto 1 dell’appendice della
+soddisfano le esigenze specifiche di cui al numero 1 dell’appendice I della
 presente sezione; e
 
 b.
 
-che al momento dell’ingresso in Svizzera o nella Comunità sono sottoposte a
-un controllo fitosanitario ufficiale per riscontrare la presenza dell’organismo
-nocivo e ne sono dichiarate indenni.
+al momento dell’ingresso in Svizzera o nell’UE sono sottoposti a un controllo fitosanitario ufficiale per riscontrare la presenza dell’organismo specificato e ne sono dichiarati indenni.
+
+ISPM No. 5: Glossary of phytosanitary terms, FAO.
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
 
 IV
-I vegetali prodotti in Svizzera o nella Comunità o importati da Paesi terzi conformemente al paragrafo III possono essere spostati dal loro luogo di produzione,
+I vegetali sensibili prodotti in Svizzera o nell’UE o importati da Paesi terzi conformemente al paragrafo III possono essere spostati dal loro luogo di produzione,
 compresi, se necessario, i centri di giardinaggio, soltanto se soddisfano le condizioni
-di cui al punto 2 dell’appendice della presente sezione.
+di cui al numero 2 dell’appendice I della presente sezione.
+V
+L’UFAG può chiedere ai Cantoni interessati di partecipare alle indagini ufficiali
+volte a riscontrare la presenza dell’organismo specificato sui vegetali di Palmae o a
+determinare eventuali indizi di contaminazione dei suddetti vegetali da parte di tale
+organismo sul loro territorio.
+La presenza, presunta o accertata, dell’organismo specificato è notificata immediatamente all’UFAG da parte dei servizi competenti dei Cantoni interessati. L’UFAG
+notifica alla Commissione europea, entro cinque giorni, l’effettiva rilevazione
+dell’organismo specificato in una zona in cui la sua presenza non era stata ancora
+riscontrata.
+Alla fine di ogni anno, i Cantoni interessati trasmettono all’UFAG la lista aggiornata
+delle zone delimitate definite conformemente al paragrafo VI, corredata della loro
+descrizione e localizzazione su carta.
+VI
+Qualora dai risultati delle indagini di cui al paragrafo V, dalle notifiche alla Commissione europea o da informazioni di qualsiasi altra origine si rilevino indizi della
+presenza dell’organismo specificato, sono immediatamente prese le seguenti misure:
+a.
+
+definizione di una zona delimitata conformemente al numero 1 dell’appendice II;
+
+b.
+
+elaborazione e attuazione di un piano d’azione in tale zona delimitata conformemente al numero 3 dell’appendice II, comprese le misure ufficiali di
+cui al numero 2 dell’appendice II.
+
+Quando è stata definita una zona delimitata ed elaborato un piano d’azione, l’UFAG
+ne informa la Commissione europea entro un mese dalla notifica di cui al paragrafo
+V. In tale contesto esso trasmette una descrizione della zona delimitata interessata,
+corredata di una carta, nonché il suddetto piano d’azione.
+Il piano d’azione e le misure tecniche sono attuate da agenti o da operatori debitamente autorizzati e che dispongono delle competenze tecniche richieste, oppure
+almeno sotto la diretta supervisione degli enti ufficiali competenti.
 
 15
 
@@ -599,15 +636,36 @@ di cui al punto 2 dell’appendice della presente sezione.
 
 Agricoltura
 
-V
-L’UFAG può chiedere ai Cantoni interessati di effettuare indagini ufficiali volte a
-riscontrare la presenza dell’organismo nocivo sul loro territorio o a determinare
-eventuali indizi di contaminazione da parte dello stesso. La presenza, presunta o
-accertata, dell’organismo nocivo deve essere notificata immediatamente all’UFAG
-da parte dei servizi competenti dei Cantoni interessati.
-VI
+VII
+Non è necessario definire una zona delimitata conformemente al paragrafo VI lettera
+a qualora dalle indagini di cui al paragrafo V, dalle notifiche alla Commissione
+europea o dalle informazioni di qualsiasi altra origine sia comprovato:
+a.
+
+che i vegetali risultati infestati facciano parte unicamente di una partita di
+vegetali sensibili e siano ubicati al centro di una zona con un raggio di
+10 km nella quale l’organismo specificato non era stato precedentemente
+riscontrato;
+
+b.
+
+la partita sia stata introdotta all’interno della zona interessata da non più di
+cinque mesi e fosse già infestata al momento dell’introduzione; e
+
+c.
+
+prendendo in considerazione principi scientifici validi, la biologia dell’organismo specificato, il livello di contaminazione, il periodo dell’anno e la
+particolare distribuzione dei vegetali sensibili nel Cantone interessato, non si
+sia manifestato alcun rischio di diffusione dell’organismo specificato dal
+momento dell’introduzione della partita contaminata nella zona in questione.
+
+In tali casi viene elaborato un piano d’azione conformemente al numero 3
+dell’appendice II, ma senza definire una zona delimitata e limitando le misure ufficiali di cui al numero 3 dell’appendice II alla distruzione del materiale infestato, alla
+realizzazione di un’indagine approfondita in una zona di almeno 10 km attorno al
+focolaio d’infestazione nonché a misure volte a tracciare il relativo materiale vegetale.
+VIII
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
-31 ottobre 2010.
+30 novembre 2012.
 
 16
 
@@ -615,44 +673,54 @@ Misure fitosanitarie a carattere temporaneo
 
 916.202.1
 
-Appendice della sezione 5
+Appendice I della sezione 5
 1.
 
 Esigenze specifiche relative all’importazione
-Le piante sensibili originarie di Paesi terzi devono essere scortate dal certificato di cui all’articolo 8 OPV il quale attesta nella rubrica «Dichiarazione
-supplementare» che le piante sensibili, comprese quelle raccolte in habitat
-naturali:
-a. sono state coltivate per tutto il loro ciclo di vita in un Paese in cui non è
-nota la presenza dell’organismo nocivo; oppure
-b. sono state coltivate per tutto il loro ciclo di vita in luoghi di produzione
-che il servizio fitosanitario nazionale del Paese di origine ha riconosciuto indenni conformemente alle pertinenti norme internazionali per le
-misure fitosanitarie; il nome della zona indenne è menzionato nella
+I vegetali sensibili originari di Paesi terzi devono essere scortati dal certificato di cui all’articolo 9 capoverso 1 OPV, il quale attesta nella rubrica
+«Dichiarazione supplementare» che i vegetali sensibili, compresi quelli raccolti in habitat naturali:
+a. sono stati coltivati per tutto il loro ciclo di vita in un Paese in cui non è
+nota la presenza dell’organismo specificato; oppure
+b. sono stati coltivati per tutto il loro ciclo di vita in luoghi di produzione
+che il servizio fitosanitario nazionale del Paese di origine ha riconosciuto indenni conformemente alle pertinenti norme internazionali per
+le misure fitosanitarie4; il nome della zona indenne è menzionato nella
 rubrica «Luogo d’origine»; oppure
-c. durante un periodo di almeno un anno prima dell’esportazione sono state coltivate in un luogo di produzione:
-i) registrato e controllato dal servizio fitosanitario nazionale nel Paese d’origine,
+c. sono stati coltivati, durante un periodo di almeno un anno prima
+dell’esportazione, in un luogo di produzione:
+i) registrato e controllato dal servizio fitosanitario nazionale nel
+Paese di origine,
 ii) in cui i vegetali erano situati in un sito a protezione fisica totale
-per impedire l’introduzione dell’organismo nocivo oppure sottoposti ad applicazione di trattamenti preventivi adeguati,
-iii) in cui non è stato osservato alcun segno dell’organismo nocivo nel
-corso dei controlli ufficiali effettuati almeno ogni tre mesi e
+per impedire l’introduzione dell’organismo specificato oppure sottoposti ad applicazione di trattamenti preventivi adeguati,
+iii) in cui non è stato osservato alcun segno dell’organismo specificato
+nel corso dei controlli ufficiali effettuati almeno ogni tre mesi e
 immediatamente prima dell’esportazione.
 
 2.
 
 Condizioni relative alla messa in commercio
-Tutte le piante sensibili originarie della Svizzera, della Comunità o importate
-conformemente al paragrafo III della presente sezione possono essere
-messe in commercio sul territorio svizzero solo se scortate dal passaporto
-delle piante di cui all’allegato 8 OPV rilasciato conformemente agli articoli 20–22 OPV e se:
-a. sono state coltivate per tutto il loro ciclo di vita in Svizzera, nella
-Comunità o in un Paese terzo in cui non è nota la presenza dell’organismo nocivo; oppure
-b. sono state coltivate per tutto il loro ciclo di vita in luoghi di produzione
-che il servizio fitosanitario nazionale di uno Stato membro della Comunità o di un Paese terzo ha riconosciuto indenni conformemente alle
-pertinenti norme internazionali per le misure fitosanitarie; oppure
-c. sono state coltivate in un luogo di produzione in Svizzera o nella
-Comunità durante un periodo di due anni prima di essere nuovamente
-messe in commercio durante i quali:
-i) le piante sensibili erano situate in un sito a protezione fisica totale
-per impedire l’introduzione dell’organismo nocivo oppure sottoposte ad applicazione di trattamenti preventivi adeguati, e
+Tutti i vegetali sensibili originari della Svizzera, dell’UE o importati conformemente al paragrafo III possono essere messi in commercio sul territorio svizzero solo se scortati dal passaporto fitosanitario di cui all’allegato 9
+OPV rilasciato conformemente agli articoli 34–36 OPV e se:
+a. sono stati coltivati per tutto il loro ciclo di vita in Svizzera, nell’UE o in
+un Paese terzo in cui non è nota la presenza dell’organismo specificato;
+oppure
+b. sono stati coltivati per tutto il loro ciclo di vita in luoghi di produzione
+che il servizio fitosanitario nazionale di uno Stato membro dell’UE o di
+un Paese terzo ha riconosciuto indenni conformemente alle pertinenti
+norme internazionali per le misure fitosanitarie5; oppure
+c. sono stati coltivati in un luogo di produzione in Svizzera o nell’UE
+durante un periodo di due anni prima di essere nuovamente messi in
+commercio durante i quali:
+
+4
+
+5
+
+ISPM No. 4: Requirements for the establishment of pest free areas; ISPM No. 10:
+Requirements for the establishment of pest free places of production and pest free
+production sites, FAO.
+ISPM No. 4: Requirements for the establishment of pest free areas; ISPM No. 10:
+Requirements for the establishment of pest free places of production and pest free
+production sites, FAO.
 
 17
 
@@ -660,22 +728,114 @@ per impedire l’introduzione dell’organismo nocivo oppure sottoposte ad appli
 
 Agricoltura
 
-ii)
+i)
 
 d.
 
 18
 
-non è stato osservato alcun segno dell’organismo nocivo nel corso
-dei controlli ufficiali effettuati almeno ogni tre mesi; oppure
-qualora importate conformemente al punto 1 lettera c della presente
-appendice, sono state coltivate dal momento dell’importazione in Svizzera o dell’introduzione nella Comunità in un luogo di produzione
-durante un periodo di almeno un anno prima di essere nuovamente
-messe in commercio, durante il quale:
-i) le piante sensibili erano situate in un sito a protezione fisica totale
-per impedire l’introduzione dell’organismo nocivo oppure sottoposte ad applicazione di trattamenti preventivi adeguati, e
-ii) non è stato osservato alcun segno dell’organismo nocivo nel corso
-dei controlli ufficiali effettuati almeno ogni tre mesi.
+i vegetali sensibili erano situati in un sito a protezione fisica totale
+per impedire l’introduzione dell’organismo specificato oppure sottoposti ad applicazione di trattamenti preventivi adeguati, e
+ii) non è stato osservato alcun segno dell’organismo specificato nel
+corso dei controlli ufficiali effettuati almeno ogni tre mesi; oppure
+qualora importati conformemente al numero 1 lettera c della presente
+appendice, sono stati coltivati dal momento dell’importazione in Svizzera o dell’introduzione nell’UE in un luogo di produzione durante un
+periodo di almeno un anno prima di essere nuovamente messi in commercio, durante il quale:
+i) i vegetali sensibili erano situati in un sito a protezione fisica totale
+per impedire l’introduzione e la diffusione dell’organismo specificato, e
+ii) non è stato osservato alcun segno dell’organismo specificato nel
+corso dei controlli ufficiali effettuati almeno ogni tre mesi.
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+Appendice II della sezione 5
+1.
+
+Definizione delle zone delimitate
+Procedura:
+a. le zone delimitate di cui al paragrafo VI consistono nelle seguenti parti:
+i) una zona infestata dove la presenza dell’organismo specificato è
+stata confermata e che comprende tutti i vegetali sensibili che presentano sintomi causati dall’organismo specificato e, se necessario, tutti i vegetali che appartengono alla stessa partita al momento
+della piantagione,
+ii) una zona cuscinetto con un limite di almeno 10 km al di là del confine della zona infestata;
+nei casi in cui diverse zone cuscinetto si sovrappongano o siano vicine
+dal punto di vista geografico, si dovrà definire una zona delimitata più
+ampia che includa le varie zone delimitate e le zone tra di esse;
+b. la delimitazione esatta delle zone di cui alla lettera a è basata su principi
+scientifici validi, sulla biologia dell’organismo specificato, sul livello di
+contaminazione, sul periodo dell’anno e sulla particolare distribuzione
+dei vegetali sensibili nel Cantone interessato;
+c. se la presenza dell’organismo specificato è confermata al di fuori della
+zona infestata, la delimitazione delle zone dovrà essere modificata di
+conseguenza;
+d. qualora, in base alle ispezioni annuali di cui al paragrafo V, l’organismo specificato non sia rilevato in una zona delimitata per un periodo
+di tre anni, tale zona è revocata e le misure previste al numero 2 della
+presente appendice non sono più necessarie.
+
+2.
+
+Misure ufficiali nelle zone delimitate
+Le misure ufficiali da adottare nelle zone delimitate conformemente al
+paragrafo VI sono, segnatamente, le seguenti:
+a. adeguate misure volte all’eradicazione dell’organismo specificato, in
+particolare:
+i) distruzione, oppure, se del caso, risanamento meccanico completo
+dei vegetali sensibili contaminati,
+ii) misure volte a prevenire la diffusione dell’organismo specificato
+durante gli interventi di distruzione o risanamento mediante
+l’applicazione di trattamenti chimici nelle immediate vicinanze,
+iii) trattamento adeguato dei vegetali sensibili contaminati,
+iv) se del caso, impiego di tecniche di cattura massale con trappole a
+feromone nelle zone infestate,
+v) se del caso, sostituzione di vegetali sensibili con vegetali resistenti,
+vi) qualsiasi altra misura che possa contribuire all’eradicazione
+dell’organismo specificato;
+b. misure relative al monitoraggio intensivo per verificare la presenza
+dell’organismo specificato tramite ispezioni e metodi adeguati, comprese le trappole a feromone almeno nelle zone infestate;
+19
+
+916.202.1
+
+Agricoltura
+
+c.
+
+se del caso, misure specifiche per affrontare qualsiasi particolarità o
+complicazione che possa essere ragionevolmente ritenuta in grado di
+prevenire, impedire o ritardare l’attuazione delle misure, in particolare
+quelle relative all’accessibilità e all’eliminazione adeguata di tutti i
+vegetali sensibili, infestati o sospetti, indipendentemente dalla loro ubicazione, dal fatto che siano di proprietà pubblica o privata o dalla persona o ente che ne è responsabile.
+
+3.
+
+Elaborazione e attuazione dei piani d’azione
+Il piano d’azione di cui al paragrafo VI lettera b contiene una descrizione
+dettagliata delle misure ufficiali adottate o che si prevede di adottare allo
+scopo di eradicare l’organismo specificato. Comprende inoltre un termine
+entro cui attuare ciascuna di tali misure. Il piano d’azione tiene conto della
+norma internazionale per le misure fitosanitarie n. 96 e si basa su un approccio integrato conformemente ai principi fissati dalla norma internazionale
+per le misure fitosanitarie n. 147.
+Nelle zone delimitate di cui al paragrafo VI lettera a, per le quali i risultati
+delle indagini annuali degli ultimi tre anni evidenziano che l’eradicazione
+dell’organismo specificato entro il periodo supplementare di un anno non è
+possibile, il piano d’azione e la relativa attuazione si concentrano innanzitutto sul contenimento e sulla soppressione dell’organismo specificato nella
+zona infestata, mantenendo l’eradicazione come obiettivo di più lungo termine.
+Il piano d’azione comprende almeno le misure ufficiali di cui al numero 2.
+Nell’ambito del piano d’azione occorre esaminare tutte le misure di cui al
+numero 2 lettera a e illustrare i motivi che hanno portato alla selezione delle
+misure da attuare, descrivendo la situazione, i dati scientifici e i criteri alla
+base della scelta di tali misure.
+
+6
+7
+
+20
+
+ISPM No. 9: Guidelines for Pest Eradication Programme, FAO.
+ISPM No. 14: The Use of Integrated Measures in a Systems Approach for Pest Risk
+Management, FAO.
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -726,7 +886,7 @@ V
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
 31 ottobre 2010.
 
-19
+21
 
 916.202.1
 
@@ -779,7 +939,7 @@ b. che il servizio fitosanitario nazionale ha riconosciuto indenne conformemente
 c. in cui tutte le partite sono state controllate e trovate esenti dal viroide
 del potato spindle tuber viroid, prima dello spostamento; oppure
 
-20
+22
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -794,7 +954,7 @@ sono tali che le piante madri associate e le piante specificate resteranno
 esenti dal viroide dell’affusolametno dei tuberi di patata prima dello
 spostamento.
 
-21
+23
 
 916.202.1
 
@@ -848,7 +1008,7 @@ IV
 I vegetali prodotti in Svizzera o nella Comunità o importati da Paesi terzi conformemente al paragrafo III possono essere messi in commercio soltanto se soddisfano
 le condizioni di cui al punto 2 dell’appendice della presente sezione.
 
-22
+24
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -864,7 +1024,7 @@ VI
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
 31 ottobre 2010.
 
-23
+25
 
 916.202.1
 
@@ -911,7 +1071,7 @@ c. sono originari di un luogo di produzione in cui non è stato osservato
 alcun segno dell’organismo nocivo nel corso dei controlli ufficiali effettuati nei due anni precedenti la messa in commercio o immediatamente
 prima dello spostamento.
 
-24
+26
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -924,211 +1084,444 @@ I
 Ai fini della presente sezione, si intende per:
 a.
 
-piante specificate: vegetali destinati alla piantagione, diversi dalle sementi,
-di Acer spp., Aesculus hippocastanum, Alnus spp., Betula spp., Carpinus
-spp., Citrus spp., Corylus spp., Fagus spp., Lagerstroemia spp., Malus spp.,
-Platanus spp., Populus spp., Prunus spp., Pyrus spp., Salix spp. e Ulmus
-spp;
+vegetali specificati: piante destinate alla piantagione, ad eccezione delle
+sementi, di Acer spp., Aesculus hippocastanum, Alnus spp., Betula spp.,
+Carpinus spp., Citrus spp., Corylus spp., Fagus spp., Lagerstroemia spp.,
+Malus spp., Platanus spp., Populus spp., Prunus spp., Pyrus spp., Salix spp.
+e Ulmus spp;
 
 b.
 
-luogo di produzione: luogo di produzione definito dalla norma internazionale per le misure fitosanitarie n. 5 della FAO «Glossario dei termini fitosanitari», ovvero un terreno o un insieme di campi gestito come singola unità
-di produzione di vegetali (un luogo di produzione può comprendere siti di
-produzione gestiti separatamente a fini fitosanitari);
+luogo di produzione: luogo di produzione definito dalla norma internazionale per le misure fitosanitarie n. 58, ovvero un terreno o un insieme di
+campi gestito come singola unità di produzione di vegetali (un luogo di produzione può comprendere siti di produzione gestiti separatamente a fini fitosanitari);
 
 c.
 
-Comunità: Stati membri della Comunità europea, tranne i loro territori
-d’oltremare;
+UE: Stati membri dell’Unione europea, tranne i loro territori d’oltremare;
 
 d.
 
-Paesi terzi: Paesi diversi dagli Stati membri della Comunità, tuttavia compresi i territori d’oltremare degli Stati membri della Comunità.
+Paesi terzi: Paesi diversi dagli Stati membri dell’UE, compresi i territori
+d’oltremare degli Stati membri dell’UE europea.
 
 II
-Fermo restando le disposizioni di cui agli articoli 5 capoverso 1, 9 capoverso 1 e 23
-capoverso 1 OPV, le piante specificate importate da Paesi terzi dove Anoplophora
-chinensis (Forster) è notoriamente presente possono essere introdotte in Svizzera
+Ferme restando le disposizioni di cui agli articoli 9 capoversi 1 e 4 e 16 capoverso 1
+OPV, i vegetali specificati importati da Paesi terzi, Cina esclusa, dove Anoplophora
+chinensis (Forster) è notoriamente presente possono essere introdotti in Svizzera
 solo se:
 a.
 
-soddisfano le esigenze specifiche di cui al punto I dell’appendice della presente sezione; e
+soddisfano le esigenze specifiche relative all’importazione di cui al punto I
+parte A numero 1 dell’appendice della presente sezione; e
 
 b.
 
-al momento dell’ingresso in Svizzera o nella Comunità sono sottoposte a un
-controllo fitosanitario ufficiale per riscontrare la presenza di Anoplophora
-chinensis (Forster) e non è stato osservato alcun segno di tale organismo.
+al momento dell’importazione sono stati sottoposti a un controllo fitosanitario ufficiale per riscontrare la presenza di Anoplophora chinensis (Forster),
+conformemente al punto I parte A numero 2 dell’appendice della presente
+sezione e non è stato osservato alcun segno di tale organismo.
 
 III
-Qualora le piante specificate siano importate dalla Comunità, va appurato se sono
-originarie di zone delimitate dove Anoplophora chinensis (Forster) è notoriamente
-presente. In caso affermativo esse possono essere introdotte solo se:
+1 Ferme restando le disposizioni di cui agli articoli 9 capoversi 1 e 4 e 16 capo-
+
+verso 1 OPV, i vegetali specificati provenienti dalla Cina possono essere introdotti
+in Svizzera solo se:
 a.
 
-3
+8
 
-provengono da zone delimitate ai sensi della decisione 2008/840/CE della
-Commissione del 7 novembre 20083;
-GU L 300, 11.11.2008, pag. 36.
+soddisfano le esigenze specifiche relative all’importazione di cui al punto I
+parte B numero 1 dell’appendice della presente sezione;
+ISPM No. 5: Glossary of Phytosanitary Terms, FAO.
 
-25
-
-916.202.1
-b.
-
-Agricoltura
-
-soddisfano le esigenze specifiche di cui al punto II dell’appendice della presente sezione.
-
-IV
-1 Le piante specificate importate conformemente al paragrafo II da Paesi terzi dove
-
-Anoplophora chinensis (Forster) è notoriamente presente possono essere messe in
-commercio solo se soddisfano le esigenze specifiche di cui al punto III numero 1
-dell’appendice della presente sezione.
-2 Le
-
-piante specificate originarie di zone delimitate all’interno della Comunità,
-definite conformemente al paragrafo III lettera a, possono essere messe in commercio solo se soddisfano le esigenze specifiche di cui al punto III numero 2
-dell’appendice della presente sezione.
-V
-L’UFAG può chiedere ai Cantoni interessati di effettuare indagini volte a riscontrare
-la presenza di Anoplophora chinensis (Forster) sul loro territorio o a determinare
-eventuali indizi di contaminazione da parte dello stesso. La presenza, presunta o
-accertata, dell’organismo nocivo deve essere notificata immediatamente all’UFAG
-da parte dei servizi competenti dei Cantoni interessati.
-VI
-Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
-31 ottobre 2011.
-
-26
-
-Misure fitosanitarie a carattere temporaneo
-
-916.202.1
-
-Appendice della sezione 8
-I.
-
-Esigenze specifiche relative all’importazione di piante specificate
-originarie di Paesi terzi
-
-1.
-
-Fermo restando quanto disposto dall’allegato 3 parte A punti 9, 9.2 e 18
-OPV e dall’allegato 4 parte A sezione I punti 14, 15, 17, 18, 19.2, 20, 22.1,
-22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 e 46 OPV, le piante
-specificate originarie di Paesi terzi in cui l’Anoplophora chinensis (Forster)
-è notoriamente presente devono essere scortate dal certificato di cui
-all’articolo 8 capoverso 1 OPV, il quale attesta nella rubrica «Dichiarazione
-supplementare» che i vegetali:
-a. sono stati coltivati per tutto il loro ciclo di vita in un luogo di produzione situato in una zona indenne da organismi nocivi stabilita conformemente alle norme internazionali per le misure fitosanitarie; il nome
-di tale zona è menzionato nella rubrica «luogo di origine»; oppure
-b. sono stati coltivati, per un periodo di almeno due anni prima di essere
-esportati, in un luogo di produzione riconosciuto indenne dall’Anoplophora chinensis (Forster) conformemente alle norme internazionali per
-le misure fitosanitarie applicabili in materia:
-i) che è registrato e controllato dall’organismo nazionale per la protezione dei vegetali del Paese di origine, e
-ii) che è stato sottoposto a due ispezioni ufficiali annuali per riscontrare la presenza di Anoplophora chinensis (Forster), effettuate in
-momenti opportuni, le quali non hanno rivelato alcun segno di tale
-organismo, e
-iii) dove i vegetali sono stati coltivati in un sito:
-– a protezione fisica totale per impedire l’introduzione di Anoplophora chinensis (Forster), o
-– in cui si applicano opportuni trattamenti preventivi e che è
-circondato da una zona cuscinetto con un raggio di almeno 2
-km in cui sono effettuate annualmente indagini ufficiali per
-riscontrare la presenza di Anoplophora chinensis (Forster) in
-momenti opportuni. Nel caso in cui siano riscontrati segni di
-Anoplophora chinensis (Forster), vengono immediatamente
-prese misure di eradicazione per ristabilire una zona cuscinetto indenne da tale organismo nocivo, e
-iv) in cui immediatamente prima dell’esportazione, le partite sono
-state sottoposte a un’ispezione ufficiale meticolosa per riscontrare
-la presenza di Anoplophora chinensis (Forster), in particolare alle
-radici e al fusto dei vegetali. Se del caso, tale ispezione include un
-campionamento distruttivo.
-
-2.
-
-Le piante specificate importate conformemente al numero 1 vengono ispezionate meticolosamente sul luogo d’importazione di cui all’articolo 9 OPV
-o in un altro luogo adeguato ai sensi dell’articolo 10 capoverso 5 OPV.
-I metodi d’ispezione applicati assicurano il rilevamento di eventuali segni di
-Anoplophora chinensis (Forster), in particolare alle radici e al fusto dei
 27
 
 916.202.1
 
 Agricoltura
 
-vegetali. Se del caso, tale ispezione include un campionamento distruttivo.
-Se le piante specificate soddisfano le esigenze specifiche relative all’importazione, l’Ufficio federale dell’agricoltura rilascia un passaporto delle piante
-ai sensi dell’articolo 21 capoverso 1 OPV.
-II.
+b.
 
-Esigenze specifiche relative all’importazione di piante specificate
-originarie di zone delimitate all’interno della Comunità
-Le piante specificate originarie di zone delimitate ai sensi del paragrafo III
-possono essere importate solo se sono scortate da un passaporto delle piante
-CE allestito e rilasciato conformemente alla direttiva 92/105/CEE della
-Commissione del 3 dicembre 19924 e se, prima di essere messe in commercio, sono state coltivate per un periodo di almeno due anni in un luogo di
-produzione:
-i) che è registrato conformemente alla direttiva 92/90/CEE della Commissione del 3 novembre 19925; e
-ii) che è stato sottoposto annualmente a due ispezioni ufficiali meticolose
-per riscontrare la presenza di Anoplophora chinensis (Forster), effettuate in momenti opportuni, le quali non hanno rivelato alcun segno di
-tale organismo; se del caso, tali ispezioni includono un campionamento
-distruttivo; e
-iii) dove i vegetali sono stati coltivati in un sito:
-– a protezione fisica totale per impedire l’introduzione di Anoplophora chinensis (Forster), o
-– in cui si applicano opportuni trattamenti preventivi e che è circondato da una zona cuscinetto con un raggio di almeno 2 km in cui
-sono effettuate annualmente indagini ufficiali per riscontrare la
-presenza di Anoplophora chinensis (Forster) in momenti opportuni. Nel caso in cui siano riscontrati segni di Anoplophora chinensis
-(Forster), vengono immediatamente prese misure di eradicazione
-per ristabilire una zona cuscinetto indenne da tale organismo
-nocivo.
+al momento dell’importazione sono ispezionati dall’organismo ufficiale
+responsabile, conformemente al punto I parte B numero 2 dell’appendice
+della presente sezione per verificare la presenza di Anoplophora chinensis
+(Forster) e non è riscontrata alcuna traccia di tale organismo;
 
-III.
+c.
 
-Condizioni relative alla messa in commercio
+provengono da un luogo di produzione identificato da un unico numero di
+registrazione assegnato dall’organismo nazionale cinese per la protezione
+dei vegetali, incluso nella versione più recente del registro conformemente
+alla decisione 2008/840/CE della Commissione del 7 novembre 20089,
+modificata da ultimo dalla decisione 2010/380/UE della Commissione del
+7 luglio 201010, concernente le misure di emergenza per impedire l’introduzione nell’Unione di Anoplophora chinensis (Forster), e soddisfano tutte
+le condizioni di detta decisione.
 
-1.
+2 I vegetali specificati originari della Cina non possono essere introdotti in Svizzera
 
-Le piante specificate, importate da Paesi terzi dove Anoplophora chinensis
-(Forster) è notoriamente presente, possono essere messe in commercio solo
-se scortate dal passaporto delle piante di cui al punto I numero 2 della presente appendice o da un passaporto sostitutivo conformemente all’articolo 22 OPV.
+se:
+a.
 
-2.
+sono piante del genere Acer L.; oppure
 
-Le piante specificate importate da zone delimitate all’interno della Comunità
-definite ai sensi del paragrafo III possono essere messe in commercio solo se
-scortate dal passaporto delle piante CE di cui al punto II o da un passaporto
-sostitutivo conformemente all’articolo 22 OPV.
+b.
 
-4
-5
+sono originari di un luogo di produzione di cui al capoverso 1 lettera c,
+riguardo al quale la Svizzera possiede informazioni secondo cui tale luogo di
+produzione non soddisfa più le esigenze specifiche di cui al punto II parte B
+numero 1 lettera b dell’appendice della presente sezione o se la presenza di
+Anoplophora chinensis (Forster) è stata individuata su vegetali specificati
+originari di tale luogo di produzione.
+
+IV
+Qualora i vegetali specificati siano importati dall’UE, va appurato se sono originari
+di zone delimitate dove Anoplophora chinensis (Forster) è notoriamente presente. In
+caso affermativo essi possono essere introdotti solo se:
+a.
+
+provengono da zone delimitate definite ai sensi della decisione 2008/840/CE
+della Commissione11, modificata da ultimo dalla decisione 2010/380/UE
+della Commissione12;
+
+b.
+
+soddisfano le condizioni di cui al punto II numero 1 dell’appendice della
+presente sezione.
+
+V
+I vegetali specificati originari di zone delimitate in Svizzera definite ai sensi del
+paragrafo VI possono essere messi in commercio solo se soddisfano le condizioni di
+cui al punto II numero 1 dell’appendice della presente sezione.
+
+9
+10
+11
+12
 
 28
 
+GU L 300, 11.11.2008, pag. 36.
+GU L 174, 09.07.2010, pag. 46.
+GU L 300, 11.11.2008, pag. 36.
+GU L 174, 09.07.2010, pag. 46.
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+VI
+1 Su istruzioni dell’UFAG i Cantoni interessati effettuano indagini ufficiali volte a
+
+riscontrare la presenza di Anoplophora chinensis (Forster) sul loro territorio o a
+determinare eventuali indizi di contaminazione delle piante ospiti da parte dello
+stesso. La presenza, anche solo presunta, di Anoplophora chinensis (Forster) è
+notificata immediatamente all’UFAG.
+2 In caso di presenza accertata, il servizio cantonale competente:
+
+a.
+
+definisce delle zone delimitate, composte da una zona contaminata e da una
+zona cuscinetto, conformemente al punto III numero 1 dell’appendice della
+presente sezione;
+
+b.
+
+prende, all’interno delle zone delimitate, le misure ufficiali previste al punto III numero 2 dell’appendice della presente sezione.
+
+VII
+1 I vegetali specificati originari di zone delimitate all’interno dell’UE definite con-
+
+formemente al paragrafo IV lettera a e i vegetali specificati coltivati in zone delimitate in Svizzera definite conformemente al paragrafo VI capoverso 2 lettera a possono essere messi in commercio solo se soddisfano le condizioni di cui al punto II
+numero 1 dell’appendice della presente sezione.
+2 I vegetali specificati importati da Paesi terzi conformemente al paragrafo II o dalla
+
+Cina conformemente al paragrafo III dove Anoplophora chinensis (Forster) è notoriamente presente possono essere messi in commercio solo se soddisfano le condizioni di cui al punto II numero 2 dell’appendice della presente sezione.
+VIII
+Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
+30 aprile 2012.
+
+29
+
+916.202.1
+
+Agricoltura
+
+Appendice della sezione 8
+I.
+
+Esigenze specifiche relative all’importazione di vegetali specificati
+originari di Paesi terzi
+
+Parte A
+Importazioni da Paesi terzi, Cina esclusa
+1.
+
+13
+
+14
+
+30
+
+Fermo restando quanto disposto dall’allegato 3 parte A numeri 9, 9.2 e 18
+OPV e dall’allegato 4 parte A numero I numeri 14, 15, 17, 18, 19.2, 20,
+22.1, 22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 e 46 OPV, i
+vegetali specificati originari di Paesi terzi in cui Anoplophora chinensis
+(Forster) è notoriamente presente devono essere scortati dal certificato di cui
+all’articolo 9 capoverso 1 OPV, il quale attesta nella rubrica «Dichiarazione
+supplementare» che i vegetali:
+a. sono stati coltivati per tutto il loro ciclo di vita in un luogo di produzione situato in una zona indenne da Anoplophora chinensis (Forster),
+stabilita dall’organismo nazionale per la protezione dei vegetali del
+paese di origine conformemente alle pertinenti norme internazionali per
+le misure fitosanitarie13. Il nome di tale zona è menzionato alla rubrica
+«Luogo di origine»; oppure
+b. sono stati coltivati, per un periodo di almeno due anni prima di essere
+esportati, in un luogo di produzione riconosciuto indenne da Anoplophora chinensis (Forster) conformemente alle pertinenti norme internazionali per le misure fitosanitarie14:
+i) che è registrato e controllato dall’organismo nazionale per la protezione dei vegetali del Paese di origine, e
+ii) che è stato sottoposto a due ispezioni ufficiali annuali per riscontrare la presenza di Anoplophora chinensis (Forster), effettuate in
+momenti opportuni, le quali non hanno rivelato alcun segno di tale
+organismo, e
+iii) dove i vegetali sono stati coltivati in un sito:
+– a protezione fisica totale per impedire l’introduzione di Anoplophora chinensis (Forster), oppure
+– in cui si applicano opportuni trattamenti preventivi e che è
+circondato da una zona cuscinetto con un raggio di almeno 2
+km in cui sono effettuate annualmente indagini ufficiali per
+riscontrare la presenza di Anoplophora chinensis (Forster) in
+momenti opportuni. Nel caso in cui siano riscontrati segni di
+Anoplophora chinensis (Forster), vengono immediatamente
+prese misure di eradicazione per ristabilire una zona cuscinetto indenne, e
+ISPM No. 4: Requirements for the establishment of pest free areas; ISPM No. 10:
+Requirements for the establishment of pest free places of production and pest free
+production sites, FAO.
+ISPM No. 4: Requirements for the establishment of pest free areas; ISPM No. 10:
+Requirements for the establishment of pest free places of production and pest free
+production sites, FAO.
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+iv) in cui, immediatamente prima dell’esportazione, le partite sono
+state sottoposte a un’ispezione ufficiale meticolosa per riscontrare
+la presenza di Anoplophora chinensis (Forster), in particolare alle
+radici e al fusto dei vegetali. Detta ispezione include un campionamento distruttivo su ciascuna partita. Le dimensioni del campione sottoposto ad ispezione devono essere tali da permettere
+almeno il rilevamento dell’1 per cento della contaminazione con
+un livello di affidabilità del 99 per cento.
+2.
+
+I vegetali specificati importati conformemente al numero 1 vengono ispezionati meticolosamente sul luogo d’importazione di cui all’articolo 16 OPV o
+in un altro luogo adeguato ai sensi dell’articolo 18 capoverso 3 OPV. I metodi d’ispezione applicati assicurano il rilevamento di eventuali segni di
+Anoplophora chinensis (Forster), in particolare alle radici e al fusto dei
+vegetali. L’ispezione include un campionamento distruttivo mirato su ciascuna partita. Le dimensioni del campione sottoposto ad ispezione devono
+essere tali da permettere almeno il rilevamento dell’1 per cento della contaminazione con un livello di affidabilità del 99 per cento. Se i vegetali specificati soddisfano le esigenze specifiche relative all’importazione, l’UFAG
+rilascia un passaporto fitosanitario ai sensi dell’articolo 35 capoverso 1
+OPV.
+
+Parte B
+Importazioni dalla Cina
+1.
+
+Fermo restando quanto disposto dall’allegato 3 parte A numeri 9, 9.2 e 18
+OPV e dall’allegato 4 parte A sezione I numeri 14, 15, 17, 18, 19.2, 20, 22.1,
+22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43, 44 e 46 OPV, i vegetali
+specificati originari della Cina sono scortati dal certificato di cui all’articolo
+9 capoverso 1 OPV, il quale attesta nella rubrica «Dichiarazione supplementare» che i vegetali:
+a. sono stati coltivati per tutto il loro ciclo di vita in un luogo di produzione registrato e controllato dall’organismo nazionale cinese per la
+protezione dei vegetali e situato in una zona indenne da Anoplophora
+chinensis (Forster), stabilita da detto organismo conformemente alle
+pertinenti norme internazionali per le misure fitosanitarie15. Il nome di
+tale zona è menzionato alla rubrica «Luogo di origine»; oppure
+b. sono stati coltivati, per un periodo di almeno due anni prima di essere
+esportati, in un luogo di produzione riconosciuto indenne da Anoplophora chinensis (Forster) conformemente alle pertinenti norme internazionali per le misure fitosanitarie16:
+
+15
+
+ISPM No. 4: Requirements for the establishment of pest free areas; ISPM No. 10: Requirements for the establishment of pest free places of production and pest free production
+sites, FAO.
+ISPM No. 4: Requirements for the establishment of pest free areas; ISPM No. 10: Requirements for the establishment of pest free places of production and pest free production
+sites, FAO.
+
+16
+
+31
+
+916.202.1
+
+Agricoltura
+
+i)
+
+c.
+2.
+
+che è registrato e controllato dall’organismo nazionale per la protezione dei vegetali del Paese di origine, e
+ii) che è stato sottoposto a due ispezioni ufficiali annuali per riscontrare la presenza di Anoplophora chinensis (Forster), effettuate in
+momenti opportuni, le quali non hanno rivelato alcun segno di tale
+organismo, e
+iii) dove i vegetali sono stati coltivati in un sito:
+– a protezione fisica totale per impedire l’introduzione di Anoplophora chinensis (Forster), oppure
+– in cui si applicano opportuni trattamenti preventivi e che è
+circondato da una zona cuscinetto con un raggio di almeno
+2 km in cui sono effettuate annualmente indagini ufficiali per
+riscontrare la presenza di Anoplophora chinensis (Forster) in
+momenti opportuni. Nel caso in cui siano riscontrati segni di
+Anoplophora chinensis (Forster), vengono immediatamente
+prese misure di eradicazione per ristabilire una zona cuscinetto indenne, e
+iv) in cui, immediatamente prima dell’esportazione, le partite sono
+state sottoposte a un’ispezione ufficiale meticolosa, che include un
+campionamento distruttivo mirato su ciascuna partita, per riscontrare la presenza di Anoplophora chinensis (Forster), in particolare
+alle radici e al fusto dei vegetali. Le dimensioni del campione sottoposto ad ispezione devono essere tali da permettere almeno il
+rilevamento dell’1 per cento della contaminazione con un livello di
+affidabilità del 99 per cento;
+il numero di registrazione del luogo di produzione.
+
+I vegetali specificati importati conformemente al numero 1 vengono ispezionati meticolosamente sul luogo d’importazione di cui all’articolo 16 OPV o
+in un altro luogo adeguato ai sensi dell’articolo 18 capoverso 3 OPV. I
+metodi d’ispezione applicati, tra i quali il campionamento distruttivo mirato
+su ciascuna partita, assicurano il rilevamento di eventuali segni di Anoplophora chinensis (Forster), in particolare alle radici e al fusto dei vegetali. Le
+dimensioni del campione sottoposto ad ispezione devono essere tali da permettere almeno il rilevamento dell’1 per cento della contaminazione con un
+livello di affidabilità del 99 per cento.
+Il campionamento distruttivo succitato è condotto al tasso previsto nella
+tabella di seguito riportata:
+Numero dei vegetali nella partita
+
+Tasso di campionamento distruttivo
+(numero di vegetali da tagliare)
+
+da 1 a 4500
+
+10 % della partita
+
+> 4500
+
+450
+
+Se i vegetali specificati adempiono le esigenze specifiche relative
+all’importazione, l’UFAG rilascia un passaporto fitosanitario ai sensi
+dell’articolo 35 capoverso 1 OPV.
+32
+
+Misure fitosanitarie a carattere temporaneo
+
+916.202.1
+
+II.
+
+Condizioni relative alla messa in commercio dei vegetali specificati
+
+1.
+
+I vegetali specificati originari di zone delimitate all’interno dell’UE ai sensi
+del paragrafo IV o di zone delimitate in Svizzera ai sensi del paragrafo VI
+capoverso 2 possono essere messi in commercio solo se:
+a. sono scortate:
+i) da un passaporto fitosanitario CE allestito e rilasciato conformemente alle disposizioni della direttiva 92/105/CEE della Commissione del 3 dicembre 199217, se si tratta di vegetali importati
+dall’UE, oppure
+ii) da un passaporto fitosanitario svizzero allestito e rilasciato conformemente alle disposizioni dell’articolo 34 OPV, se si tratta di
+vegetali coltivati in Svizzera; e
+b. prima di essere messi in commercio sono stati coltivati per un periodo
+di almeno due anni in un luogo di produzione:
+i) che è registrato conformemente alla direttiva 92/90/CEE della
+Commissione del 3 novembre 199218 o all’articolo 29 OPV, e
+ii) che è stato sottoposto annualmente a due ispezioni ufficiali meticolose per riscontrare la presenza di Anoplophora chinensis (Forster), effettuate in momenti opportuni, le quali non hanno rivelato
+alcun segno di tale organismo; se del caso, tali ispezioni includono
+un campionamento distruttivo, e
+iii) dove i vegetali sono stati coltivati in un sito:
+– a protezione fisica totale per impedire l’introduzione di Anoplophora chinensis (Forster), oppure
+– in cui si applicano opportuni trattamenti preventivi e che è
+circondato da una zona cuscinetto con un raggio di almeno
+2 km al di là del confine della zona infestata in cui sono effettuate annualmente indagini ufficiali per riscontrare la presenza di Anoplophora chinensis (Forster) in momenti opportuni.
+Nel caso in cui siano riscontrati segni di Anoplophora chinensis (Forster), vengono immediatamente prese misure di eradicazione per ristabilire una zona cuscinetto indenne.
+
+2.
+
+I vegetali specificati, importati da Paesi terzi dove Anoplophora chinensis
+(Forster) è notoriamente presente, possono essere messi in commercio solo
+se scortati dal passaporto fitosanitario di cui al punto I parte A numero 2, o
+al punto I parte B numero 2 della presente appendice.
+
+III.
+
+Definizione delle zone delimitate e delle misure ufficiali
+
+1.
+
+Definizione delle zone delimitate:
+a. le zone delimitate di cui al paragrafo VI capoverso 2 lettera a consistono nelle seguenti parti:
+
+17
+18
+
 GU L 4, 08.01.1993, pag. 22.
 GU L 344, 26.11.1992, pag. 38.
+
+33
+
+916.202.1
+
+Agricoltura
+
+i)
+
+b.
+
+c.
+
+d.
+
+2.
+
+una zona infestata dove la presenza di Anoplophora chinensis
+(Forster) è stata confermata e che comprende tutti i vegetali sensibili che presentano sintomi causati da tale organismo e, se necessario, tutti i vegetali che appartengono alla stessa partita al momento
+della piantagione,
+ii) una zona cuscinetto con un raggio di almeno 2 km al di là del confine della zona infestata;
+la delimitazione esatta delle zone di cui alla lettera a è basata su principi
+scientifici validi, sulla biologia dell’organismo Anoplophora chinensis
+(Forster), sul livello di contaminazione, sul periodo dell’anno e sulla
+particolare distribuzione dei vegetali sensibili nell’area interessata e sulle prove dell’insediamento di tale organismo nocivo. In caso di prima
+segnalazione di tale organismo in una zona e in seguito a un’indagine di
+delimitazione, è possibile ridurre il raggio della zona cuscinetto a una
+distanza tuttavia non inferiore a 1 km al di là del confine della zona
+infestata;
+qualora la presenza di Anoplophora chinensis (Forster) sia confermata
+al di fuori della zona infestata, la delimitazione delle zone è modificata
+di conseguenza oppure si adottano immediatamente misure di eradicazione per ristabilire una zona cuscinetto indenne da tale organismo
+nocivo;
+qualora, in base alle ispezioni annuali di cui al numero 2 lettera b, Anoplophora chinensis (Forster) non sia rilevata in una zona delimitata per
+un periodo di quattro anni, tale delimitazione è revocata e le misure di
+cui al numero 2 non sono più applicabili.
+
+Misure ufficiali
+Le misure ufficiali da adottare nelle zone delimitate conformemente al
+paragrafo VI capoverso 2 lettera b comprendono almeno:
+a. nella zona infestata, misure adeguate volte a eradicare Anoplophora
+chinensis (Forster), inclusi l’abbattimento e la distruzione dei vegetali
+infestati e dei vegetali con tracce di Anoplophora chinensis (Forster),
+comprese le radici, da effettuare annualmente prima del 30 aprile;
+b. nella zona infestata e nella zona cuscinetto, un monitoraggio intensivo
+per verificare la presenza di Anoplophora chinensis (Forster) tramite
+ispezioni delle piante ospiti effettuate annualmente in momenti opportuni.
+
+34
 
 916.202.1
 
 Misure fitosanitarie a carattere temporaneo
 
-Allegato 26
+Allegato 219
 (art. 2)
 
 Sezione 1
-Importazione di vegetali di Chamaecyparis Spach, Juniperus L. e Pinus
-L., nanizzati naturalmente o artificialmente, originari del Giappone
+Importazione di vegetali di Chamaecyparis Spach, Juniperus L.
+e Pinus L., nanizzati naturalmente o artificialmente,
+originari del Giappone
 I
 L’importazione di vegetali di Chamaecyparis Spach, Juniperus L. e Pinus L., ad
 eccezione dei frutti e delle sementi, originari del Giappone necessita di un’autorizzazione. Quest’ultima viene rilasciata dall’UFAG su presentazione di una domanda, se
-il richiedente dispone di un locale idoneo alla quarantena di cui al punto 10
+il richiedente dispone di un locale idoneo alla quarantena di cui al numero 10
 dell’appendice della presente sezione.
 II
 I vegetali suddetti devono soddisfare le condizioni fissate nell’appendice della
-presente sezione, oltre o in deroga ai requisiti previsti nell’allegato 1, nell’allegato 2
-e nell’allegato 4 parte A, sezione I, punto 43 OPV.
+presente sezione, oltre o in deroga ai requisiti previsti negli allegati 1, 2 e 4 parte A
+sezione I numero 43 OPV.
 III
 Il regime d’autorizzazione è applicabile durante i periodi seguenti:
 Vegetali
@@ -1137,27 +1530,27 @@ Periodi
 
 Chamaecyparis
 
-fino al 31 dicembre 2010
+dal 1° gennaio 2011 al 31 dicembre 2020
 
 Juniperus
 
-dal 1° novembre 2008 al 31 marzo 2009
-dal 1° novembre 2009 al 31 marzo 2010
+dal 1° novembre al 31 marzo di ogni anno
+fino al 31 dicembre 2020
 
 Pinus
 
-fino al 31 dicembre 2010
+dal 1° gennaio 2011 al 31 dicembre 2020
 
 IV
-Le presenti disposizioni sono riesaminate al più tardi entro il 31 ottobre 2010.
+Le presenti disposizioni sono riesaminate al più tardi entro il 30 novembre 2020.
 
-6
+19
 
 Aggiornato dal n. I dell'O dell’UFAG del 10 feb. 2005 (RU 2005 1121), dal n. I lett. b
-dell'O dell'UFAG del 1° ott. 2008 (RU 2008 4521) e dal n. I dell'O dell'UFAG del
-3 feb. 2010, in vigore dal 15 feb. 2010 (RU 2010 537).
+dell'O dell'UFAG del 1° ott. 2008 (RU 2008 4521), dai n. I delle O dell'UFAG del
+3 feb. 2010 (RU 2010 537) e del 23 dic. 2010, in vigore dal 15 gen. 2011 (RU 2011 25).
 
-29
+35
 
 916.202.1
 
@@ -1214,7 +1607,7 @@ iv) Popillia japonica Newman;
 v) qualsiasi altro organismo nocivo la cui presenza è sconosciuta in
 Svizzera;
 
-30
+36
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -1270,7 +1663,7 @@ Zucc., avere un portinnesto ottenuto da materiale ufficialmente riconosciuto san
 d. devono recare ciascuno un marchio specifico ed esclusivo, notificato
 all’organismo ufficiale di protezione dei vegetali del Giappone, che
 consenta di identificare il vivaio riconosciuto, nonché l’anno di invasatura.
-31
+37
 
 916.202.1
 
@@ -1325,7 +1718,7 @@ strutture adeguate, sufficienti per tenere sotto controllo gli organismi
 nocivi e conservare il materiale secondo modalità atte ad eliminare
 qualsiasi rischio di diffusione di organismi nocivi;
 
-32
+38
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -1365,26 +1758,26 @@ pertinenti disposizioni dell’ordinanza suddetta, e tale passaporto sia stato
 fissato sul materiale, sull’imballaggio o sul veicolo che trasporta il materiale.
 Il passaporto delle piante deve indicare il nome del Paese d’origine.
 
-33
+39
 
 916.202.1
 
 Agricoltura
 
 Sezione 2
-Importazione di vegetali di Chamaecyparis Spach, Juniperus L. e Pinus
-L., nanizzati naturalmente o artificialmente, originari della Repubblica
-di Corea
+Importazione di vegetali di Chamaecyparis Spach, Juniperus L.
+e Pinus L., nanizzati naturalmente o artificialmente,
+originari della Repubblica di Corea
 I
 L’importazione di vegetali di Chamaecyparis Spach, Juniperus L. e Pinus L., ad
 eccezione dei frutti e delle sementi, originari della Repubblica di Corea necessita di
 un’autorizzazione. Quest’ultima viene rilasciata dall’UFAG su presentazione di una
 domanda, se il richiedente dispone di un locale idoneo alla quarantena di cui al
-punto 10 dell’appendice della presente sezione.
+numero 10 dell’appendice della presente sezione.
 II
 I vegetali suddetti devono soddisfare le condizioni fissate nell’appendice della
-presente sezione, oltre o in deroga ai requisiti previsti nell’allegato 1, nell’allegato 2
-e nell’allegato 4 parte A, sezione I, punto 43 OPV.
+presente sezione, oltre o in deroga ai requisiti previsti negli allegati 1, 2 e 4 parte A
+sezione I numero 43 OPV.
 III
 Il regime d’autorizzazione è applicabile durante i periodi seguenti:
 Vegetali
@@ -1393,21 +1786,21 @@ Periodi
 
 Chamaecyparis
 
-fino al 31 dicembre 2010
+dal 1° gennaio 2011 al 31 dicembre 2020
 
 Juniperus
 
-dal 1° novembre 2008 al 31 marzo 2009
-dal 1° novembre 2009 al 31 marzo 2010
+dal 1° novembre al 31 marzo di ogni anno
+fino al 31 dicembre 2020
 
 Pinus
 
-fino al 31 dicembre 2010
+dal 1° gennaio 2011 al 31 dicembre 2020
 
 IV
-Le presenti disposizioni sono riesaminate al più tardi entro il 31 ottobre 2010.
+Le presenti disposizioni sono riesaminate al più tardi entro il 30 novembre 2020.
 
-34
+40
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -1465,7 +1858,7 @@ iv) Popillia japonica Newman;
 v) qualsiasi altro organismo nocivo la cui presenza è sconosciuta in
 Svizzera;
 
-35
+41
 
 916.202.1
 
@@ -1524,7 +1917,7 @@ all’organismo ufficiale di protezione dei vegetali della Repubblica di
 Corea, che consenta di identificare il vivaio riconosciuto, nonché l’anno
 di invasatura.
 
-36
+42
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -1576,7 +1969,7 @@ strutture adeguate, sufficienti per tenere sotto controllo gli organismi
 nocivi e conservare il materiale secondo modalità atte ad eliminare
 qualsiasi rischio di diffusione di organismi nocivi;
 
-37
+43
 
 916.202.1
 
@@ -1615,7 +2008,7 @@ suddetta, e tale passaporto sia stato fissato sul materiale, sull’imballaggio 
 sul veicolo che trasporta il materiale. Il passaporto delle piante deve indicare
 il nome del Paese d’origine.
 
-38
+44
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -1623,9 +2016,9 @@ Misure fitosanitarie a carattere temporaneo
 
 Sezione 3
 Importazione di patate destinate al consumo originarie dell’Egitto
-per la campagna 2010
+per la campagna 2011
 I
-Ai fini della presente sezione, si intende per:
+Ai fini della presente sezione e/o della sua appendice, si intende per:
 a.
 
 patate: tuberi di Solanum tuberosum L. destinati al consumo;
@@ -1637,17 +2030,18 @@ solanacearum (Smith) Yabuuchi et al.];
 
 c.
 
-decisione europea: decisione 2004/4/CE della Commissione del 22 dicembre 20037 che autorizza gli Stati membri ad adottare, a titolo provvisorio,
+decisione europea: decisione 2004/4/CE della Commissione del 22 dicembre 200320 che autorizza gli Stati membri ad adottare, a titolo provvisorio,
 misure d’emergenza contro la propagazione di Pseudomonas solanacearum
-(Smith) Smith per quanto riguarda l’Egitto, modificata da ultimo dalla decisione 2009/839/CE del 13 novembre 20098;
+(Smith) Smith per quanto riguarda l’Egitto, modificata da ultimo dalla decisione 2010/714/UE del 26 novembre 201021;
 
 d.
 
-direttiva europea: direttiva 98/57/CE del Consiglio del 20 luglio 19989 concernente la lotta contro Ralstonia solanacearum (Smith) Yabuuchi et al.;
+direttiva europea: direttiva 98/57/CE del Consiglio del 20 luglio 199822
+concernente la lotta contro Ralstonia solanacearum (Smith) Yabuuchi et al.;
 
 e.
 
-Comunità: Stati membri della Comunità europea;
+UE: Stati membri dell’Unione europea;
 
 f.
 
@@ -1661,17 +2055,17 @@ bacini;
 h.
 
 zona indenne da organismi nocivi riconosciuta: settore o bacino, indenne ai
-sensi della norma internazionale per le misure fitosanitarie n. 4 della FAO
-«Condizioni per l’istituzione di zone indenni da organismi nocivi», riconosciuto tale rispetto a Pseudomonas dalla Comunità ai sensi della decisione
-europea e identificato con un codice individuale ufficiale.
+sensi della Norma internazionale per le misure fitosanitarie n. 423, riconosciuto tale rispetto a Pseudomonas dall’UE ai sensi della decisione europea e
+identificato con un codice individuale ufficiale.
 
 II
 1 L’importazione di patate originarie dell’Egitto necessita di un’autorizzazione.
 2 L’UFAG rilascia l’autorizzazione su presentazione di una domanda unicamente:
 
-7
-8
-9
+20
+21
+22
+23
 
 a.
 
@@ -1679,21 +2073,21 @@ per partite superiori a 25 tonnellate;
 
 b.
 
-per patate provenienti da zone indenni da organismi nocivi riconosciute dalla
-Comunità e conformi alle esigenze di cui all’appendice della presente
+per patate provenienti da zone indenni da organismi nocivi riconosciute
+dall’UE e che soddisfano le esigenze di cui all’appendice della presente
 sezione; e
 
 c.
 
 se il richiedente s’impegna a rispettare le disposizioni previste nella presente
-sezione che lo riguardano, in particolare quelle di cui ai punti 1 lettera c, 2,
-3 e 5, lettera b dell’appendice.
-
+sezione che lo riguardano, in particolare quelle di cui ai numeri 1 lettera c, 2,
+3 e 5 lettera b dell’appendice.
 GU L 2, 06.01.2004, pag. 50.
-GU L 301, 17.11.2009, pag. 52.
+GU L 310, 26.11.2010, pag. 14.
 GU L 235, 21.08.1998, pag. 1.
+ISPM No. 4: Requirements for the Establishment of Pest free Areas, FAO.
 
-39
+45
 
 916.202.1
 
@@ -1704,36 +2098,36 @@ III
 
 a.
 
-costituite da patate che hanno soddisfatto tutte le condizioni definite al punto
-1 dell’appendice della presente sezione: e
+costituite da patate che hanno soddisfatto tutte le esigenze definite al numero
+1 dell’appendice della presente sezione, e
 
 b.
 
 che al loro ingresso in Svizzera sono state oggetto di un controllo fitosanitario approfondito, in seguito al quale le patate esaminate sono risultate
 indenni da organismi nocivi particolarmente pericolosi, segnatamente da
-Pseudomonas,
+Pseudomonas.
 
-2 Se, in seguito agli esami di cui ai punti 2 lettere a–c o 3 dell’appendice della pre-
+2 Se, in seguito agli esami di cui ai numeri 2 lettere a - c o 3 dell’appendice della
 
-sente sezione, partite di patate risultano contaminate da Pseudomonas, sono applicabili le misure descritte al punto 2 lettera d.
+presente sezione, partite di patate risultano contaminate da Pseudomonas, sono
+applicabili le misure descritte al numero 2 lettera d.
 IV
-1 Le zone, per le quali una partita introdotta in Svizzera o nella Comunità ai sensi
+1 Le zone, per le quali una partita introdotta in Svizzera o nell’UE ai sensi della
 
-della decisione europea è risultata contaminata da Pseudomonas, sottostanno alla
-disposizioni previste al punto 5 lettera b e, se del caso, lettera c.
+decisione europea è risultata contaminata da Pseudomonas, sottostanno alla disposizioni previste al numero 5 lettera b e, se del caso, c.
 2 Indipendentemente dal loro Paese di destinazione dal momento che si tratta di
 
-partite di patate introdotte in Svizzera o nella Comunità ai sensi della decisione
-europea, la deroga al divieto d’importazione di cui alla presente sezione cessa di
-applicarsi non appena siano state intercettate sei partite di patate in seguito
-all’individuazione di tuberi contaminati da Pseudomonas e sia stato stabilito che le
-intercettazioni hanno dimostrato che il metodo d’identificazione delle zone indenni
-da organismi nocivi in Egitto o le procedure di sorveglianza ufficiale in Egitto non
-siano state sufficienti a prevenire il rischio di introduzione di Pseudomonas in Svizzera e/o nella Comunità.
+partite di patate introdotte in Svizzera o nell’UE ai sensi della decisione europea, la
+deroga al divieto d’importazione di cui alla presente sezione cessa di applicarsi non
+appena siano state intercettate sei partite di patate in seguito all’individuazione di
+tuberi contaminati da Pseudomonas e sia stato stabilito che le intercettazioni hanno
+dimostrato che il metodo d’identificazione delle zone indenni da organismi nocivi in
+Egitto o le procedure di sorveglianza ufficiale in Egitto non sono stati sufficienti a
+prevenire il rischio di introduzione di Pseudomonas in Svizzera e/o nell’UE.
 V
-Le presenti disposizioni sono riesaminate al più tardi entro il 20 dicembre 2010.
+Le presenti disposizioni sono riesaminate al più tardi entro il 20 dicembre 2011.
 
-40
+46
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -1743,33 +2137,35 @@ Appendice della sezione 3
 Disposizioni applicabili alle patate originarie dell’Egitto che beneficiano
 dell’autorizzazione prevista dal paragrafo II della presente sezione
 Oltre alle esigenze applicabili alle patate fissate negli allegati 1 e 2 parte A e
-nell’allegato 4 parte A sezione I OPV, ad eccezione di quelle previste ai sensi
-dell’allegato 4 parte A sezione I punto 25.8, devono essere rispettate le misure
+nell’allegato 4 parte A sezione I OPV, a eccezione di quelle previste ai sensi
+dell’allegato 4 parte A sezione I numero 25.8, devono essere rispettate le misure
 seguenti:
 1.
 
 a.
 b.
 
-le patate sono state prodotte in Egitto in campi situati in una zona
-indenne da organismi nocivi riconosciuta;
-le patate di cui al punto 1 lettera a sono state, in Egitto:
-i) ottenute da patate, di origine comunitaria diretta o ottenute in precedenza da tali patate, prodotte in una zona indenne da organismi
+le patate sono state prodotte in campi situati in una zona indenne da
+organismi nocivi riconosciuta in Egitto;
+le patate di cui al numero 1 lettera a sono state, in Egitto:
+i) ottenute da patate con origine diretta dall’UE o ottenute in precedenza da tali patate, prodotte in una zona indenne da organismi
 nocivi riconosciuta e che, immediatamente prima di essere piantate, sono state sottoposte ad analisi ufficiali secondo il sistema di
-prove stabilito nella direttiva europea e sono risultate indenni da
-Pseudomonas in tali analisi,
+prove dell’UE stabilito nella direttiva europea e sono risultate
+indenni da Pseudomonas in tali analisi,
 ii) sottoposte a ispezioni ufficiali sul campo durante il ciclo vegetativo, per individuare eventuali sintomi causati da Pseudomonas e
 sono risultate esenti da questi sintomi nel corso di tali ispezioni;
-immediatamente prima della raccolta, un campione di 500 tuberi
-per 5 feddan (=2,02 ettari) o 200 tuberi per feddan (=0,41 ettari) o
-relativa frazione per i campi di patate più piccoli è prelevato per
-effettuare esami di laboratorio, comprendenti una prova d’incubazione e un’ispezione visiva di tuberi tagliati allo scopo di individuare eventuali sintomi causati da Pseudomonas, ed è dichiarato
-esente da questi sintomi in tali ispezioni,
+immediatamente prima della raccolta è prelevato un campione di
+500 tuberi per 5 feddan (=2,02 ettari) o 200 tuberi per feddan
+(=0,41 ettari) o relativa frazione per i campi di patate più piccoli
+per effettuare esami di laboratorio, comprendenti una prova
+d’incubazione e un’ispezione visiva di tuberi tagliati allo scopo di
+individuare eventuali sintomi causati da Pseudomonas, ed è
+dichiarato esente da questi sintomi in tali ispezioni,
 iii) trasportate in centri di condizionamento ufficialmente riconosciuti
 dalle autorità egiziane per il trattamento esclusivo di patate
-ammesse ad essere esportate nella Comunità o in Svizzera durante
-la campagna di esportazione 2009/2010 e, al loro arrivo in questi
-centri di condizionamento:
+ammesse ad essere esportate nell’UE o in Svizzera durante la
+campagna di esportazione 2010/2011 e, al loro arrivo al centro di
+condizionamento riconosciuto:
 – accompagnate da documenti che hanno scortato il carico dal
 campo di raccolta, attestanti l’origine del carico secondo le
 zone di cui al punto 1 lettera a; tali documenti sono conservati
@@ -1782,7 +2178,7 @@ secondo un tasso di campionamento del 10 per cento di sacchi
 e di 40 tuberi ispezionati per sacco per i sacchi da 70 kg o
 equivalenti e del 50 per cento di sacchi e di 40 tuberi ispezionati per sacco per i sacchi da 1 o 1,5 tonnellate. Anteriormente al rilascio della prima autorizzazione per l’importazione di patate originarie dell’Egitto viene trasmesso
 
-41
+47
 
 916.202.1
 
@@ -1820,7 +2216,7 @@ viii) raccolte, manipolate e insaccate separatamente, compresa l’utilizzazione
 ove possibile, e in ogni caso per zona quale zona indenne da organismi nocivi riconosciuta,
 ix) preparate in lotti, costituiti ciascuno unicamente da patate raccolte
 in un’unica zona quale zona indenne da organismi nocivi riconosciuta,
-42
+48
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -1886,7 +2282,7 @@ sono sottoposti ad analisi conformemente al punto 3;
 i controlli fitosanitari approfonditi di cui al punto 2 prevedono inoltre
 analisi intese ad individuare un’infezione latente conformemente al
 sistema di cui al punto 1 lettera b punto vi) della presente appendice su
-43
+49
 
 916.202.1
 
@@ -1921,7 +2317,7 @@ b.
 
 c.
 
-44
+50
 
 l’UFAG provvede affinché gli siano trasmesse le informazioni concernenti le modalità e i risultati delle ispezioni visive di cui al punto lettera b) punti ii – v), nonché delle analisi di cui al punto 1 lettera b)
 punto vi). Previa consultazione della Commissione europea, l’elenco
