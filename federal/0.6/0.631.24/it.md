@@ -4,13 +4,14 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2009-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20091003/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20091003-it-pdf-a.pdf"
+version: "2011-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20110116/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20110116-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.631.24
 Traduzione1
+
+0.631.24
 
 Convenzione
 relativa all’ammissione temporanea
@@ -19,31 +20,32 @@ Approvata dall’Assemblea federale il 21 settembre 19942
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 3 ottobre 2009)
+(Stato 16 gennaio 2011)
 
 Preambolo
 Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
-Constatando l’attuale insoddisfacente situazione dovuta al moltiplicarsi e alla
+constatando l’attuale insoddisfacente situazione dovuta al moltiplicarsi e alla
 dispersione delle convenzioni doganali internazionali relative all’ammissione temporanea,
-Considerando che questa situazione potrebbe ulteriormente aggravarsi se altri casi di
+considerando che questa situazione potrebbe ulteriormente aggravarsi se altri casi di
 ammissione temporanea formassero oggetto di normativa internazionale,
-Tenuto conto dei voti espressi dai rappresentanti del commercio e da altri ambienti
+tenuto conto dei voti espressi dai rappresentanti del commercio e da altri ambienti
 interessati che auspicano l’adozione di facilitazioni per l’espletamento delle formalità relative all’ammissione temporanea,
-Considerando che la semplificazione e l’armonizzazione dei regimi doganali, in
+considerando che la semplificazione e l’armonizzazione dei regimi doganali, in
 particolare l’adozione di uno strumento internazionale unico raggruppante tutte le
 convenzioni esistenti in materia di ammissione temporanea, possono facilitare agli
 operatori l’accesso alle disposizioni internazionali vigenti in proposito e contribuire
 efficacemente allo sviluppo del commercio internazionale e di altre forme di scambi
 internazionali,
-Convinte che uno strumento internazionale in cui figurino disposizioni uniformi in
+convinte che uno strumento internazionale in cui figurino disposizioni uniformi in
 materia di ammissione temporanea possa arrecare notevoli vantaggi agli scambi
 internazionali e garantire una maggiore semplificazione e armonizzazione dei regimi
 doganali, che costituisce uno dei principali obiettivi del Consiglio di cooperazione
 doganale,
-Decise a facilitare l’ammissione temporanea semplificando e armonizzando le relative procedure, perseguendo obiettivi di carattere economico, umanitario, culturale,
+decise a facilitare l’ammissione temporanea semplificando e armonizzando le relative procedure, perseguendo obiettivi di carattere economico, umanitario, culturale,
 sociale o turistico,
-Considerando che l’adozione di modelli standardizzati di titoli di ammissione temporanea, in quanto documenti doganali internazionali corredati di una garanzia
-
+considerando che l’adozione di modelli standardizzati di titoli di ammissione temporanea, in quanto documenti doganali internazionali corredati di una garanzia
+internazionale, contribuisce a facilitare la procedura di ammissione temporanea
+quando siano richiesti un documento doganale e una garanzia,
 RU 1995 4685; FF 1994 II 1
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -57,9 +59,7 @@ RU 1995 4683
 
 Ordinamento generale
 
-internazionale, contribuisce a facilitare la procedura di ammissione temporanea
-quando siano richiesti un documento doganale e una garanzia,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 
 Capitolo I
 Disposizioni di carattere generale
@@ -1648,7 +1648,7 @@ K. Attrazioni da fiera, per quanto il funzionamento o la manutenzione di tale ma
 
 Ordinamento generale
 
-Allegato B.3.
+Allegato B.3.10
 
 Allegato relativo ai contenitori, alle palette, agli imballaggi,
 ai campioni e alle altre merci importate
@@ -1688,7 +1688,12 @@ vi) che ha un volume interno di almeno un metro cubo;
 il termine «contenitore» comprende gli accessori e l’attrezzatura del contenitore in base alla sua categoria, a condizione che siano trasportati con il contenitore. Il termine «contenitore» non comprende i veicoli, gli accessori o i
 pezzi staccati dei veicoli, gli imballaggi e le palette. Le «carrozzerie amovibili» sono assimilate ai contenitori;
 
+10
+
 38
+
+Aggiornato dalla mod. approvata dal DFF il 20 lug. 2010 ed entrata in vigore per la
+Svizzera il 16 gen. 2011 (RU 2010 4161).
 
 Ammissione temporanea
 
@@ -1875,28 +1880,28 @@ conformemente all’articolo 27 della presente convenzione, le convenzioni e dis
 –
 
 convenzione europea relativa al regime doganale delle palette utilizzate per
-trasporti internazionali, Ginevra, 9 dicembre 196010;
+trasporti internazionali, Ginevra, 9 dicembre 196011;
 
 –
 
-convenzione doganale relativa all’importazione temporanea degli imballaggi, Bruxelles, 6 ottobre 196011;
+convenzione doganale relativa all’importazione temporanea degli imballaggi, Bruxelles, 6 ottobre 196012;
 
 –
 
-articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale relativa ai contenitori, Ginevra, 2 dicembre 197212;
+articoli da 2 a 11 e allegati 1, (paragrafi 1 e 2) 2 e 3 della convenzione doganale relativa ai contenitori, Ginevra, 2 dicembre 197213;
 
 –
 
 articoli 3, 5 e 6 (1.b e 2) della convenzione internazionale per facilitare
 l’importazione dei campioni commerciali e del materiale pubblicitario,
-Ginevra, 7 novembre 195213,
+Ginevra, 7 novembre 195214,
 negli scambi tra le Parti contraenti che hanno accettato il presente allegato e che
 sono Parti contraenti delle predette convenzioni.
 
-10
 11
 12
 13
+14
 
 42
 
@@ -1932,29 +1937,20 @@ Ordinamento generale
 Appendice II
 
 Disposizioni relative alla marcatura dei contenitori
-1. Sui contenitori, in un punto adeguato e ben visibile, devono essere apposte, in
-modo duraturo, le seguenti indicazioni:
+1. Conformemente alla norma internazionale ISO 6346 i contenitori devono recare,
+in un posto adeguato, in modo ben visibile e indelebile, le seguenti indicazioni:
 a)
 
-identificazione del proprietario o dell’utilizzatore principale;
+la designazione del proprietario o del detentore nonché il numero individuale
+e il numero di controllo del contenitore, come previsto dalla norma ISO
+6346 e dai relativi allegati;
 
 b)
 
-marchi e numeri d’identificazione del contenitore adottati dal proprietario o
-dall’utilizzatore, e
+il peso effettivo del contenitore, compreso l’equipaggiamento saldamente
+fissato.
 
-c)
-
-tara del contenitore, comprese tutte le attrezzature fisse.
-
-2. Il paese di appartenenza del contenitore può essere indicato per intero o per
-mezzo del codice di paese ISO alfa-2 previsto nella norma internazionale ISO 3166
-o con la sigla in uso per indicare il paese d’immatricolazione degli autoveicoli per la
-circolazione stradale internazionale. Ogni paese può subordinare l’impiego sui
-contenitori del suo nome o della sua sigla all’osservanza delle disposizioni della
-propria legislazione nazionale. L’identificazione del proprietario o dell’utilizzatore
-può essere effettuata indicandone il nome o con una sigla, consacrata dall’uso,
-esclusi i simboli quali emblemi o bandiere.
+2. ...
 3. Affinché i marchi e i numeri d’identificazione figuranti sui contenitori possano
 considerarsi iscritti in modo duraturo, quando venga utilizzato un foglio di plastica
 devono essere soddisfatte le seguenti condizioni:
@@ -2147,15 +2143,15 @@ Art. 8
 Al momento della sua entrata in vigore il presente allegato, conformemente
 all’articolo 27 della presente convenzione, abroga e sostituisce la convenzione
 doganale relativa al materiale ricreativo destinato alla gente di mare (Bruxelles,
-1° dicembre 196414, la convenzione doganale relativa all’importazione temporanea
-di materiale scientifico (Bruxelles, Il giugno 196815, e la convenzione doganale
+1° dicembre 196415, la convenzione doganale relativa all’importazione temporanea
+di materiale scientifico (Bruxelles, Il giugno 196816, e la convenzione doganale
 relativa all’importazione temporanea di materiale pedagogico (Bruxelles, 8 giugno
-197016, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
+197017, negli scambi tra le Parti contraenti che hanno accettato il presente allegato e
 che sono Parti contraenti delle predette convenzioni.
 
-14
 15
 16
+17
 
 RS 0.631.145.273
 RS 0.631.242.011
@@ -2367,9 +2363,9 @@ Art. 7
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, le disposizioni degli
 articoli da 2 a 5 della convenzione sulle facilitazioni doganali a favore del turismo,
-(Nuova York, 4 giugno 195417, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
+(Nuova York, 4 giugno 195418, negli scambi tra le Parti contraenti che hanno accettato il presente allegato che sono Parti contraenti della suddetta convenzione.
 
-17
+18
 
 54
 
@@ -2615,10 +2611,10 @@ Al momento della sua entrata in vigore il presente allegato abroga e sostituisce
 conformemente all’articolo 27 della presente convenzione, il Protocollo aggiuntivo
 alla convenzione sulle facilitazioni doganali a favore del turismo, relativo
 all’importazione di documenti e di materiale di propaganda turistica, (Nuova York, 4
-giugno 195418, negli scambi tra le Parti contraenti che hanno accettato il presente
+giugno 195419, negli scambi tra le Parti contraenti che hanno accettato il presente
 allegato e che sono Parti contraenti del predetto Protocollo.
 
-18
+19
 
 RS 0.631.250.211
 
@@ -2971,15 +2967,15 @@ Art. 11
 Al momento della sua entrata in vigore il presente allegato abroga e sostituisce,
 conformemente all’articolo 27 della presente convenzione, la convenzione doganale
 relativa all’importazione temporanea dei veicoli stradali privati (Nuova York,
-4 giugno 195419), la convenzione doganale relativa all’importazione temporanea dei
-veicoli stradali commerciali (Ginevra, 18 maggio 195620) e la convenzione doganale
+4 giugno 195420), la convenzione doganale relativa all’importazione temporanea dei
+veicoli stradali commerciali (Ginevra, 18 maggio 195621) e la convenzione doganale
 relativa alla temporanea importazione per uso privato di aerei e delle imbarcazioni
-da diporto (Ginevra, 18 maggio 195621), negli scambi tra le Parti contraenti che
+da diporto (Ginevra, 18 maggio 195622), negli scambi tra le Parti contraenti che
 hanno accettato il presente allegato e che sono Parti contraenti delle predette convenzioni.
 
-19
 20
 21
+22
 
 68
 
@@ -3172,7 +3168,7 @@ allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
 Ordinamento generale
 
-Campo d’applicazione il 5 febbraio 200722
+Campo d’applicazione della Convenzione il 5 febbraio 200723
 Stati partecipanti
 
 Ratifica
@@ -3189,7 +3185,6 @@ Ceca, Repubblica*
 Cile*
 Cina*
 Cipro*
-Comunità europea (CE/UE/CEE)*
 Croazia*
 Danimarca*
 Estonia*
@@ -3218,6 +3213,7 @@ Portogallo*
 Regno Unito*
 Romania*
 Russia*
+Slovacchia*
 
 8 maggio
 2 settembre
@@ -3230,7 +3226,6 @@ Russia*
 3 marzo
 27 agosto
 25 ottobre
-18 giugno
 1° marzo
 18 giugno
 17 gennaio
@@ -3259,8 +3254,9 @@ Russia*
 18 giugno
 26 novembre
 18 aprile
+22 settembre
 
-22
+23
 
 74
 
@@ -3277,7 +3273,6 @@ Entrata in vigore
 2004 A
 1993 A
 2004 A
-1997
 1999 A
 1997
 1996 A
@@ -3306,6 +3301,7 @@ Entrata in vigore
 1997
 2002 A
 1996 A
+2000 A
 
 8 agosto
 2 dicembre
@@ -3318,7 +3314,6 @@ Entrata in vigore
 3 giugno
 27 novembre
 25 gennaio
-18 settembre
 1° giugno
 18 settembre
 17 aprile
@@ -3347,9 +3342,10 @@ Entrata in vigore
 18 settembre
 26 febbraio
 18 luglio
+22 dicembre
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1998
 1998
@@ -3362,7 +3358,6 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2004
 1993
 2005
-1997
 1999
 1997
 1996
@@ -3391,6 +3386,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1997
 2003
 1996
+2000
 
 0.631.24
 
@@ -3401,7 +3397,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Slovacchia*
 Slovenia*
 Spagna*
 Sudafrica*
@@ -3411,9 +3406,9 @@ Tagikistan*
 Turchia*
 Ucraina*
 Ungheria*
+Unione europea (UE)*
 Zimbabwe*
 
-22 settembre
 23 ottobre
 18 giugno
 18 maggio
@@ -3423,6 +3418,7 @@ Zimbabwe*
 15 dicembre
 22 giugno
 31 gennaio
+18 giugno
 17 novembre
 
 *
@@ -3432,7 +3428,6 @@ a
 Entrata in vigore
 
 2000 A
-2000 A
 1997
 2004 A
 1997 A
@@ -3441,9 +3436,9 @@ Entrata in vigore
 2004
 2004 A
 2005
+1997
 1992
 
-22 dicembre
 23 gennaio
 18 settembre
 18 agosto
@@ -3453,9 +3448,9 @@ Entrata in vigore
 15 marzo
 22 settembre
 30 aprile
+18 settembre
 27 novembre
 
-2000
 2001
 1997
 2004
@@ -3465,6 +3460,7 @@ Entrata in vigore
 2005
 2004
 2005
+1997
 1993
 
 Riserve e dichiarazioni.
@@ -3474,7 +3470,7 @@ consultato presso la Direzione generale delle dogane, Sezione degli affari inter
 Amministrazione doganale.
 
 Riserve e dichiarazioni
-Svizzera23
+Svizzera24
 La Svizzera ha accettato i seguenti allegati con riserve:
 Allegato A
 Allegato B.1
@@ -3488,7 +3484,7 @@ Allegato B.9
 Allegato C
 Allegato D
 
-23
+24
 
 relativo ai titoli di ammissione temporanea (Carnet ATA,
 Carnet CPD).
@@ -3516,12 +3512,12 @@ Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
 Ordinamento generale
 
 La Convenzione si applica anche al Principato del Liechtenstein, finché esso rimane
-vincolato alla Confederazione Svizzera da un Trattato di unione doganale24.
+vincolato alla Confederazione Svizzera da un Trattato di unione doganale25.
 
-Campo d’applicazione degli allegati il 10 aprile 200625
+Campo d’applicazione degli allegati il 10 aprile 200626
 
-24
 25
+26
 
 76
 
