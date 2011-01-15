@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen)"
 lang: "de"
-version: "2009-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20091003/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20091003-de-pdf-a.pdf"
+version: "2011-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20110116/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20110116-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1995
 In Kraft getreten für die Schweiz am 11. August 1995
 
-(Stand am 3. Oktober 2009)
+(Stand am 16. Januar 2011)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens, das im Rahmen des Rates für die
@@ -927,14 +927,14 @@ Appendix I to Annex A
 Vordruck des Carnets ATA
 Das Carnet ATA wird in englischer oder französischer Sprache und im Bedarfsfall
 in einer zweiten Sprache gedruckt.
-Die Masse des Carnets ATA sind 396  210 mm und die der Trennabschnitte
-297  210 mm.
+Die Masse des Carnets ATA sind 396 × 210 mm und die der Trennabschnitte
+297 × 210 mm.
 
 Model of ATA carnet
 The ATA carnet shall be printed in English or French and may also be printed in a
 second language.
-The size of the ATA carnet shall be 396  210 mm and that of the vouchers
-297  210 mm.
+The size of the ATA carnet shall be 396 × 210 mm and that of the vouchers
+297 × 210 mm.
 
 24
 
@@ -1589,7 +1589,7 @@ Wartung erfordert besondere Techniken sowie Fähigkeiten oder Kenntnisse.
 
 Zollordnung im Allgemeinen
 
-Anlage B.3.
+Anlage B.3.10
 
 Anlage über Behälter, Paletten, Umschliessungen, Muster und
 andere im Rahmen eines Handelsgeschäfts eingeführte Waren
@@ -1631,7 +1631,12 @@ zusammen befördert werden.
 Der Begriff «Behälter» schliesst weder Fahrzeuge noch deren Zubehör oder
 Ersatzteile noch Umschliessungen oder Paletten ein. Abnehmbare Karosserien gelten als Behälter;
 
+10
+
 38
+
+Bereinigt gemäss der vom EFD am 20. Juli 2010 angenommenen Änd., in Kraft getreten
+für die Schweiz am 16. Jan. 2011 (AS 2010 4061).
 
 Vorübergehende Verwendung
 
@@ -1804,30 +1809,30 @@ die folgenden Abkommen und Bestimmungen in den Beziehungen zwischen den
 Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der
 genannten Abkommen sind, ausser Kraft und tritt an deren Stelle:
 
-10
 11
 12
 13
+14
 
 42
 
 –
 
-Europäisches Abkommen über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden, Genf, 9. Dezember 196010;
+Europäisches Abkommen über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden, Genf, 9. Dezember 196011;
 
 –
 
 Zollabkommen über die vorübergehende Einfuhr von Umschliessungen,
-Brüssel, 6. Oktober 196011;
+Brüssel, 6. Oktober 196012;
 
 –
 
 Artikel 2 bis 11 und Anlagen 1 (Absätze 1 und 2) bis 3 des Zollabkommens
-über Behälter, Genf, 2. Dezember 197212;
+über Behälter, Genf, 2. Dezember 197213;
 
 –
 
-Artikel 3, 5 und 6 (1.b und 2) des Internationalen Abkommens zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, Genf, 7. November 195213.
+Artikel 3, 5 und 6 (1.b und 2) des Internationalen Abkommens zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, Genf, 7. November 195214.
 
 SR 0.631.250.12
 SR 0.631.244.53
@@ -1861,28 +1866,19 @@ Zollordnung im Allgemeinen
 Anhang II
 
 Vorschriften über die Kennzeichnung der Behälter
-(1) Die Behälter müssen an einer geeigneten, gut sichtbaren Stelle eine dauerhafte
-Aufschrift mit den folgenden Angaben tragen:
+(1) Die Behälter müssen gemäss internationaler Norm ISO 6346 an einer geeigneten, gut sichtbaren Stelle eine dauerhafte Aufschrift mit den folgenden Angaben
+tragen:
 a)
 
-die Bezeichnung des Eigentümers oder Halters;
+Die Bezeichnung des Eigentümers oder Halters, die Einzelnummer und die
+Kontrollziffer des Behälters wie es die Norm ISO 6346 und ihre Anlagen
+vorsehen.
 
 b)
 
-die dem Behälter vom Eigentümer oder Halter gegebenen Erkennungszeichen und Erkennungsnummern,
+Das Eigengewicht des Behälters einschliesslich der fest angebrachten Ausrüstung.
 
-c)
-
-das Eigengewicht des Behälters einschliesslich der fest angebrachten Ausrüstung.
-
-(2) Das Land, in dem der Behälter beheimatet ist, kann ausgeschrieben oder mit
-dem Ländercode ISO Alpha-2 nach der Internationalen Norm ISO 3166 oder mit
-dem im internationalen Kraftfahrzeugverkehr verwendeten Nationalitätszeichen
-angegeben werden. Jedes Land kann die Verwendung seines Namens oder seines
-Zeichens auf dem Behälter von der Beachtung seiner nationalen Rechtsvorschriften
-abhängig machen. Der Eigentümer oder Halter kann entweder mit seinem vollen
-Namen oder mit einer feststehenden Kennzeichnung ausgewiesen werden, wobei
-aber Sinnbilder wie Embleme oder Flaggen ausgeschlossen sind.
+(2) …
 (3) Damit die Erkennungszeichen und Erkennungsnummern auf den Behältern bei
 Verwendung von Kunststoff-Folien als dauerhaft gelten können, müssen die folgenden Voraussetzungen erfüllt sein:
 a)
@@ -2059,15 +2055,15 @@ Art. 7
 Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
 Art. 8
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
-das Zollabkommen über Betreuungsgut für Seeleute, Brüssel, 1. Dezember 196414,
+das Zollabkommen über Betreuungsgut für Seeleute, Brüssel, 1. Dezember 196415,
 das Zollübereinkommen über die vorübergehende Einfuhr von wissenschaftlichem
-Gerät, Brüssel, 11. Juni 196815, und das Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material, Brüssel, 8. Juni 197016, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und
+Gerät, Brüssel, 11. Juni 196816, und das Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material, Brüssel, 8. Juni 197017, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und
 Vertragsparteien der genannten Zollabkommen sind, ausser Kraft und tritt an deren
 Stelle.
 
-14
 15
 16
+17
 
 SR 0.631.145.273
 SR 0.631.242.011
@@ -2274,11 +2270,11 @@ Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
 Art. 7
 Diese Anlage setzt mit ihrem Inkrafttreten nach Artikel 27 des Übereinkommens die
 Artikel 2 und 5 des Abkommens über die Zollerleichterungen im Reiseverkehr, New
-York, 4. Juni 195417, in den Beziehungen zwischen den Vertragsparteien, die diese
+York, 4. Juni 195418, in den Beziehungen zwischen den Vertragsparteien, die diese
 Anlage angenommen haben und Vertragsparteien des genannten Abkommens sind,
 ausser Kraft und tritt an deren Stelle.
 
-17
+18
 
 54
 
@@ -2529,11 +2525,11 @@ Der Anhang dieser Anlage ist Bestandteil dieser Anlage.
 Art. 7
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
 das Zusatzprotokoll zum Abkommen über die Zollerleichterungen im Reiseverkehr,
-betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, New York, 4. Juni 195418, in den Beziehungen zwischen den Vertragsparteien,
+betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, New York, 4. Juni 195419, in den Beziehungen zwischen den Vertragsparteien,
 die diese Anlage angenommen haben und Vertragsparteien des genannten Protokolls
 sind, ausser Kraft und tritt an dessen Stelle.
 
-18
+19
 
 SR 0.631.250.211
 
@@ -2883,14 +2879,14 @@ einlegen.
 Art. 11
 Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
 das Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge,
-New York, 4. Juni 195419, das Zollabkommen über die vorübergehende Einfuhr
-gewerblicher Strassenfahrzeuge, Genf, 18. Mai 195620 und das Zollabkommen über
-die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch, Genf, 18. Mai 195621, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der genannten
+New York, 4. Juni 195420, das Zollabkommen über die vorübergehende Einfuhr
+gewerblicher Strassenfahrzeuge, Genf, 18. Mai 195621 und das Zollabkommen über
+die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch, Genf, 18. Mai 195622, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der genannten
 Zollabkommen sind, ausser Kraft und tritt an deren Stelle.
 
-19
 20
 21
+22
 
 68
 
@@ -3079,7 +3075,7 @@ Artikel 2 dieser Anlage in Bezug auf die teilweise Befreiung von den Eingangsabg
 
 Zollordnung im Allgemeinen
 
-Geltungsbereich am 5. Februar 200722
+Geltungsbereich am 5. Februar 200723
 Vertragsstaaten
 
 Ratifikation
@@ -3131,8 +3127,8 @@ Schweiz*
 8. Mai
 1998
 2. September 1998 B
-9. Januar
 1992 B
+9. Januar
 7. Mai
 1998 B
 18. Juni
@@ -3195,8 +3191,8 @@ Schweiz*
 1997
 8. Oktober
 2004 B
-8. Januar
 2001 B
+8. Januar
 7. Juni
 1995 B
 21. April
@@ -3232,8 +3228,8 @@ Schweiz*
 27. November 1993
 1. Juni
 1999
-16. Oktober
 1999
+16. Oktober
 11. August
 1995
 26. Mai
@@ -3262,7 +3258,7 @@ Schweiz*
 11. August
 1995
 
-22
+23
 
 74
 
@@ -3295,8 +3291,8 @@ Zypern*
 
 17. November 1992
 22. September 2000 B
-23. Oktober
 2000 B
+23. Oktober
 18. Juni
 1997
 18. Mai
@@ -3311,8 +3307,8 @@ Zypern*
 2005
 18. Juni
 1997
-25. Oktober
 2004 B
+25. Oktober
 
 27. November 1993
 22. Dezember 2000
@@ -3341,7 +3337,7 @@ bei der Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Ber
 eingesehen werden.
 
 Vorbehalte und Erklärungen
-Schweiz23
+Schweiz24
 Die Schweiz hat folgende Anlagen mit Vorbehalten angenommen:
 Anlage A
 Anlage B.1
@@ -3354,7 +3350,7 @@ Anlage B.8
 Anlage B.9
 Anlage C
 Anlage D
-23
+24
 
 über Zollpapiere für die vorübergehende Verwendung (Carnets
 ATA, Carnets CPD).
@@ -3383,12 +3379,12 @@ Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
 Zollordnung im Allgemeinen
 
 Das Übereinkommen gilt für das Fürstentum Liechtenstein, solange dieses durch
-einen Zollanschlussvertrag24 an die Schweizerische Eidgenossenschaft gebunden ist.
+einen Zollanschlussvertrag25 an die Schweizerische Eidgenossenschaft gebunden ist.
 
-Geltungsbereich der Anlagen am 10. April 200625
+Geltungsbereich der Anlagen am 10. April 200626
 
-24
 25
+26
 
 76
 

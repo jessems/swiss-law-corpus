@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes)"
 lang: "fr"
-version: "2009-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20091003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20091003-fr-pdf-a.pdf"
+version: "2011-01-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20110116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20110116-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,32 +20,32 @@ Approuvée par l’Assemblée fédérale le 21 septembre 19941
 Instrument de ratification déposé par la Suisse le 11 mai 1995
 Entrée en vigueur pour la Suisse le 1er août 1995
 
-(Etat le 3 octobre 2009)
+(Etat le 16 janvier 2011)
 
 Préambule
 Les Parties contractantes à la présente Convention, élaborée sous les auspices du
 Conseil de coopération douanière,
-Constatant que la situation actuelle de multiplication et dispersion des Conventions
+constatant que la situation actuelle de multiplication et dispersion des Conventions
 douanières internationales d’admission temporaire n’est pas satisfaisante,
-Considérant que cette situation pourrait encore s’aggraver dans l’avenir lorsque des
+considérant que cette situation pourrait encore s’aggraver dans l’avenir lorsque des
 nouveaux cas d’admission temporaire devront faire l’objet d’une réglementation internationale,
-Compte tenu des vœux exprimés par les représentants du commerce et par d’autres
+compte tenu des vœux exprimés par les représentants du commerce et par d’autres
 milieux intéressés qui souhaitent voir faciliter l’accomplissement des formalités
 relatives à l’admission temporaire,
-Considérant que la simplification et l’harmonisation des régimes douaniers, et en
+considérant que la simplification et l’harmonisation des régimes douaniers, et en
 particulier, l’adoption d’un instrument international unique qui engloberait toutes les
 Conventions existantes en matière d’admission temporaire peuvent faciliter aux utilisateurs l’accès aux dispositions internationales en vigueur en matière d’admission
 temporaire et contribuer de façon efficace au développement du commerce international et d’autres formes d’échanges internationaux,
-Convaincus qu’un instrument international proposant des dispositions uniformes en
+convaincus qu’un instrument international proposant des dispositions uniformes en
 matière d’admission temporaire peut apporter des avantages substantiels aux échanges internationaux et assurer un plus haut degré de simplification et d’harmonisation
 des régimes douaniers, ce qui constitue Fun des objectifs essentiels du Conseil de
 coopération douanière,
-Décidées à faciliter l’admission temporaire par la simplification et l’harmonisation
+décidées à faciliter l’admission temporaire par la simplification et l’harmonisation
 des procédures en poursuivant des objectifs d’ordre économique, humanitaire, culturel, social ou touristique,
-Considérant que l’adoption de modèles normalisés de titres d’admission temporaire,
+considérant que l’adoption de modèles normalisés de titres d’admission temporaire,
 en tant que documents douaniers internationaux assortis d’une garantie internationale, contribue à la facilitation de la procédure d’admission temporaire lorsqu’un
 document douanier et une garantie sont exigés,
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 
 RO 1995 4685; FF 1994 II 1
 1
@@ -1675,7 +1675,7 @@ spécialisées.
 
 Régime général
 
-Annexe B.3.
+Annexe B.3. 9
 
 Annexe relative aux conteneurs, palettes, emballages,
 échantillons et autres marchandises importées
@@ -1719,7 +1719,12 @@ terme «conteneur» ne comprend pas les véhicules, les accessoires ou pièces
 détachées des véhicules, les emballages ni les palettes. Les «carrosseries
 amovibles» sont assimilées aux conteneurs;
 
+9
+
 38
+
+Mise à jour selon la mod. approuvée par le DFF le 20 juillet 2010 et entrée en vigueur
+pour la Suisse le 16 janv. 2011 (RO 2010 4061).
 
 Admission temporaire
 
@@ -1778,10 +1783,9 @@ avec un conteneur pour être réexportés isolément ou avec un autre conteneur,
 39
 
 0.631.24
+c)
 
 Régime général
-
-c)
 
 les pièces détachées importées en vue de la réparation des conteneurs placés
 en admission temporaire en vertu du point b) du présent article;
@@ -1903,30 +1907,30 @@ A son entrée en vigueur, la présente Annexe, abrogera et remplacera, conformé
 –
 
 Convention européenne relative au régime douanier des palettes utilisées
-dans les transports internationaux, Genève, 9 décembre 19609
+dans les transports internationaux, Genève, 9 décembre 196010
 
 –
 
 Convention douanière relative à l’importation temporaire des emballages,
-Bruxelles, 6 octobre 196010
+Bruxelles, 6 octobre 196011
 
 –
 
 art. 2 à 11 et Annexes 1 (par. 1 et 2) à 3 de la Convention douanière relative
-aux conteneurs, Genève, 2 décembre 197211
+aux conteneurs, Genève, 2 décembre 197212
 
 –
 
 art. 3, 5 et 6 (1.b et 2) de la Convention internationale pour faciliter
 l’importation des échantillons commerciaux et du matériel publicitaire,
-Genève, 7 novembre 195212
+Genève, 7 novembre 195213
 dans les relations entre les Parties contractantes ayant accepté la présente Annexe et
 qui sont Parties contractantes auxdites Conventions.
 
-9
 10
 11
 12
+13
 
 42
 
@@ -1962,30 +1966,18 @@ Régime général
 Appendice II
 
 Dispositions relatives au marquage des conteneurs
-1. Les indications suivantes, inscrites de façon durable devront être apposées en un
-endroit approprié et bien visible, sur les conteneurs:
+1. Les indications suivantes, inscrites de façon durable, devront être apposées en un
+endroit approprié et bien visible sur les conteneurs, conformément à la Norme internationale ISO 6346:
 a)
 
-identification du propriétaire ou de l’exploitant principal;
+identification du propriétaire ou de l’exploitant principal et numéro individuel et chiffre de contrôle du conteneur ainsi que prévu dans la norme
+ISO 6346 et ses annexes;
 
 b)
 
-marques et numéros d’identification du conteneur adoptés par le propriétaire
-ou l’exploitant, et
-
-c)
-
 tare du conteneur, y compris tous les équipements fixés à demeure.
 
-2. Le pays auquel le conteneur est rattaché pourra être indiqué, soit en toutes lettres,
-soit au moyen du Code du pays ISO alpha-2 prévu dans la norme internationale
-ISO 3166, soit encore au moyen du signe distinctif utilisé pour indiquer le pays
-d’immatriculation des véhicules automobiles en circulation routière internationale.
-Chaque pays pourra subordonner l’emploi sur les conteneurs de son nom ou de son
-signe au respect des dispositions de sa législation nationale. L’identification du
-propriétaire ou de l’exploitant pourra être assurée soit par l’indication de son nom,
-soit par un sigle consacré par l’usage, à l’exclusion des symboles tels qu’emblèmes
-ou drapeaux.
+2. ...
 3. Pour que les marques et les numéros d’identification figurant sur les conteneurs
 puissent être considérés comme inscrits de façon durable lorsqu’une feuille en
 matière plastique est utilisée, les conditions ci-après doivent être remplies:
@@ -2175,13 +2167,13 @@ Admission temporaire
 Art. 7
 Les appendices à la présente Annexe font partie intégrante de celle-ci.
 Art. 8
-A son entrée en vigueur, la présente Annexe, conformément à l’Art. 27 de la présente Convention, abrogera et remplacera la Convention douanière relative au matériel de bien-être destiné aux gens de mer, Bruxelles, 1er décembre 196413, la Convention douanière relative à l’importation temporaire de matériel scientifique,
-Bruxelles, 11 juin 196814, et la Convention douanière relative à l’importation temporaire de matériel pédagogique, Bruxelles, 8 juin 197015, dans les relations entre les
+A son entrée en vigueur, la présente Annexe, conformément à l’Art. 27 de la présente Convention, abrogera et remplacera la Convention douanière relative au matériel de bien-être destiné aux gens de mer, Bruxelles, 1er décembre 196414, la Convention douanière relative à l’importation temporaire de matériel scientifique,
+Bruxelles, 11 juin 196815, et la Convention douanière relative à l’importation temporaire de matériel pédagogique, Bruxelles, 8 juin 197016, dans les relations entre les
 Parties contractantes ayant accepté la présente Annexe et qui sont Parties contractantes auxdites Conventions.
 
-13
 14
 15
+16
 
 RS 0.631.145.273
 RS 0.631.242.011
@@ -2393,11 +2385,11 @@ Les appendices à la présente Annexe font partie intégrante de celle-ci.
 Art. 7
 A son entrée en vigueur, la présente Annexe abrogera et remplacera, conformément
 à l’art. 27 de la présente Convention, les dispositions des art. 2 et 5 de la Convention
-sur les facilités douanières en faveur du tourisme, New York, 4 juin 195416, dans les
+sur les facilités douanières en faveur du tourisme, New York, 4 juin 195417, dans les
 relations entre les Parties contractantes ayant accepté la présente Annexe et qui sont
 Parties contractantes à ladite Convention.
 
-16
+17
 
 54
 
@@ -2642,10 +2634,10 @@ Art. 7
 A son entrée en vigueur, la présente Annexe abrogera et remplacera, conformément
 à l’art. 27 de la présente Convention, le Protocole additionnel à la Convention sur les
 facilités douanières en faveur du tourisme, relatif à l’importation de documents et de
-matériel de propagande touristique, New York, 4 juin 195417, dans les relations entre
+matériel de propagande touristique, New York, 4 juin 195418, dans les relations entre
 les Parties contractantes ayant accepté la présente Annexe et qui sont Parties contractantes audit Protocole.
 
-17
+18
 
 RS 0.631.250.211
 
@@ -3002,15 +2994,15 @@ de la présente Annexe.
 Art. 11
 A son entrée en vigueur, cette Annexe abrogera et remplacera, conformément à
 l’Art. 27 de la présente Convention, la Convention douanière relative à l’importation
-temporaire des véhicules routiers privés, New York, 4 juin 195418, la Convention
+temporaire des véhicules routiers privés, New York, 4 juin 195419, la Convention
 douanière relative à l’importation temporaire des véhicules routiers commerciaux,
-Genève, 18 mai 195619, et la Convention douanière relative à l’importation temporaire pour usage privé des embarcations de plaisance et des aéronefs, Genève,
-18 mai 195620, dans les relations entre les Parties contractantes ayant accepté cette
+Genève, 18 mai 195620, et la Convention douanière relative à l’importation temporaire pour usage privé des embarcations de plaisance et des aéronefs, Genève,
+18 mai 195621, dans les relations entre les Parties contractantes ayant accepté cette
 Annexe et qui sont Parties contractantes auxdites Conventions.
 
-18
 19
 20
+21
 
 68
 
@@ -3205,7 +3197,7 @@ Annexe, en ce qui concerne la suspension partielle des taxes à l’importation.
 
 Régime général
 
-Champ d’application le 5 février 200721
+Champ d’application de la convention le 5 février 200722
 Etats parties
 
 Ratification
@@ -3223,8 +3215,6 @@ Bulgarie*
 Chili*
 Chine*
 Chypre*
-Communauté européenne
-(CE/UE/CEE)*
 Croatie*
 Danemark*
 Espagne*
@@ -3251,6 +3241,8 @@ Pakistan*
 Pays-Bas*
 Pologne*
 Portugal*
+République tchèque*
+Roumanie*
 
 18 mai
 8 mai
@@ -3264,47 +3256,6 @@ Portugal*
 3 mars
 27 août
 25 octobre
-
-2004 A
-1998
-1997
-1998 A
-1992 A
-1994 A
-1998 A
-1997
-2003 A
-2004 A
-1993 A
-2004 A
-
-18 août
-8 août
-18 septembre
-2 décembre
-27 novembre
-29 décembre
-7 août
-18 septembre
-11 juin
-3 juin
-27 novembre
-25 janvier
-
-2004
-1998
-1997
-1998
-1993
-1994
-1998
-1997
-2003
-2004
-1993
-2005
-
-18 juin
 1er mars
 18 juin
 18 juin
@@ -3331,8 +3282,27 @@ Portugal*
 18 juin
 12 septembre
 18 juin
+24 novembre
+26 novembre
 
+22
+
+74
+
+Entrée en vigueur
+
+2004 A
+1998
 1997
+1998 A
+1992 A
+1994 A
+1998 A
+1997
+2003 A
+2004 A
+1993 A
+2004 A
 1999 A
 1997
 1997
@@ -3359,8 +3329,21 @@ Portugal*
 1997
 1995 A
 1997
+1999
+2002 A
 
+18 août
+8 août
 18 septembre
+2 décembre
+27 novembre
+29 décembre
+7 août
+18 septembre
+11 juin
+3 juin
+27 novembre
+25 janvier
 1er juin
 18 septembre
 18 septembre
@@ -3387,8 +3370,21 @@ Portugal*
 18 septembre
 12 décembre
 18 septembre
+24 février
+26 février
 
+2004
+1998
 1997
+1998
+1993
+1994
+1998
+1997
+2003
+2004
+1993
+2005
 1999
 1997
 1997
@@ -3415,15 +3411,11 @@ Portugal*
 1997
 1995
 1997
-
-21
-
-74
-
-Entrée en vigueur
+2000
+2003
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 0.631.24
 
@@ -3434,8 +3426,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-République tchèque*
-Roumanie*
 Royaume-Uni*
 Russie*
 Slovaquie*
@@ -3445,10 +3435,9 @@ Suisse*
 Tadjikistan*
 Turquie*
 Ukraine*
+Union européenne (UE)*
 Zimbabwe*
 
-24 novembre
-26 novembre
 18 juin
 18 avril
 22 septembre
@@ -3458,14 +3447,13 @@ Zimbabwe*
 27 août
 15 décembre
 22 juin
+18 juin
 17 novembre
 
 *
 
 Entrée en vigueur
 
-1999
-2002 A
 1997
 1996 A
 2000 A
@@ -3475,10 +3463,9 @@ Entrée en vigueur
 1997 A
 2004
 2004 A
+1997
 1992
 
-24 février
-26 février
 18 septembre
 18 juillet
 22 décembre
@@ -3488,10 +3475,9 @@ Entrée en vigueur
 27 novembre
 15 mars
 22 septembre
+18 septembre
 27 novembre
 
-2000
-2003
 1997
 1996
 2000
@@ -3501,6 +3487,7 @@ Entrée en vigueur
 1997
 2005
 2004
+1997
 1993
 
 Réserves et déclarations.
@@ -3509,12 +3496,20 @@ auprès de la Direction générale des douanes, section des affaires internation
 3003 Berne.
 
 Réserves et déclarations
-Suisse22
+Suisse23
 La Suisse a accepté les annexes suivantes avec réserves:
 Annexe A
-
+Annexe B.1
+Annexe B.2
+Annexe B.3
+Annexe B.5
+Annexe B.6
 Annexe B.7
 Annexe B.8
+Annexe B.9
+Annexe C
+Annexe D
+23
 
 relative aux titres d’admission temporaire (carnets ATA,
 carnets CPD).
@@ -3531,18 +3526,9 @@ relative aux effets personnels des voyageurs et aux marchandises
 importées dans un but sportif.
 relative au matériel de propagande touristique.
 relative aux marchandises importées en trafic frontalier.
-
-Annexe B.9
-
 relative aux marchandises importées dans un but humanitaire.
-
-Annexe B.1
-Annexe B.2
-Annexe B.3
-Annexe B.5
-Annexe B.6
-
-22
+relative aux moyens de transport.
+relative aux animaux.
 
 Art. 1 al. 1 let. b de l’AF du 21 sept. 1994 (RO 1995 4683).
 
@@ -3550,21 +3536,15 @@ Art. 1 al. 1 let. b de l’AF du 21 sept. 1994 (RO 1995 4683).
 
 0.631.24
 
-Annexe C
-Annexe D
-
 Régime général
 
-relative aux moyens de transport.
-relative aux animaux.
-
 La convention étend ses effets à la Principauté du Liechtenstein aussi longtemps que
-celle-ci est liée à la Confédération suisse par un traité d’union douanière23.
+celle-ci est liée à la Confédération suisse par un traité d’union douanière24.
 
-Champ d’application des annexes24 le 10 avril 2006
+Champ d’application des annexes25 le 10 avril 2006
 
-23
 24
+25
 
 76
 
