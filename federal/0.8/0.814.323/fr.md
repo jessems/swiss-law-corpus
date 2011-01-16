@@ -4,8 +4,8 @@ sr: "0.814.323"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503"
 title: "Protocole du 31 octobre 1988 à la Convention sur la pollution atmosphérique transfrontière à longue distance de 1979, relatif à la lutte contre les émissions d'oxydes d'azote ou leurs flux transfrontières (avec annexe et déclaration)"
 lang: "fr"
-version: "2007-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20070531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20070531-fr-pdf-a.pdf"
+version: "2011-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20110117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20110117-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvé par l’Assemblée fédérale le 22 juin 19901
 Instrument de ratification déposé par la Suisse le 18 septembre 1990
 Entré en vigueur pour la Suisse le 14 février 1991
 
-(Etat le 31 mai 2007)
+(Etat le 17
+
+janvier 2011)
 
 Les Parties,
 Résolues à appliquer la Convention2 sur la pollution atmosphérique transfrontière à
@@ -1230,8 +1232,7 @@ Déclarent:
 8
 
 Les Etats signataires de la présente Déclaration procéderont dès que possible, et au plus tard en 1998, à une réduction de leur taux annuel d’émissions
-d’oxydes d’azote de l’ordre de 30 pour cent, en se fondant pour calculer
-cette réduction sur le taux d’émissions d’une année au choix comprise entre
+d’oxydes d’azote de l’ordre de 30 pour cent, en se fondant pour calculer cette réduction sur le taux d’émissions d’une année au choix comprise entre
 1980 et 1986.
 
 Adopté par l’Organe exécutif de la Convention à l’occasion de sa sixième session
@@ -1267,7 +1268,7 @@ Suivent les signatures
 Pollution atmosphérique transfrontière à longue distance –
 Prot. du 1988
 
-Champ d'application le 31 mai 20079
+Champ d'application le 17 janvier 20119
 Etats parties
 
 Ratification
@@ -1275,6 +1276,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Albanie
 Allemagne
 Autriche
 Bélarus
@@ -1282,8 +1284,7 @@ Belgique
 Bulgarie
 Canada
 Chypre
-Communauté européenne
-(CE/UE/CEE)
+Croatie
 Danemark* a
 Espagne
 Estonie
@@ -1297,8 +1298,9 @@ Italie
 Liechtenstein
 Lituanie
 Luxembourg
+Macédoine
 Norvège
-Pays-Basb
+Pays-Bas* b
 République tchèque
 Royaume-Uni*
 Akrotiri et Dhekelia
@@ -1307,7 +1309,10 @@ Ile de Man
 Jersey
 Russie
 Slovaquie
+Slovénie
+Suède
 
+16 juin
 16 novembre
 15 janvier
 8 juin
@@ -1315,30 +1320,7 @@ Slovaquie
 30 mars
 25 janvier
 2 septembre
-
-1990
-1990
-1989
-2000
-1989
-1991
-2004 A
-
-14 février
-1991
-14 février
-1991
-14 février
-1991
-6 février
-2001
-14 février
-1991
-25 avril
-1991
-1er décembre 2004
-
-17 décembre
+3 mars
 1er mars
 4 décembre
 7 mars
@@ -1352,6 +1334,7 @@ Slovaquie
 24 mars
 26 mai
 4 octobre
+10 mars
 11 octobre
 11 octobre
 30 septembre
@@ -1362,8 +1345,22 @@ Slovaquie
 15 octobre
 21 juin
 28 mai
+5 janvier
+27 juillet
 
-1993 A
+9
+
+Entrée en vigueur
+
+2009 A
+1990
+1990
+1989
+2000
+1989
+1991
+2004 A
+2008 A
 1993
 1990
 2000 A
@@ -1377,6 +1374,7 @@ Slovaquie
 1994
 2006 A
 1990
+2010 A
 1989
 1989
 1993 S
@@ -1387,63 +1385,81 @@ Slovaquie
 1990
 1989
 1993 S
+2006 A
+1990
 
-17 mars
+14 septembre 2009
+14 février
+1991
+14 février
+1991
+14 février
+1991
+6 février
+2001
+14 février
+1991
+25 avril
+1991
+1er décembre 2004
+1er juin
+2008
 30 mai
+1993
 4 mars
+1991
 5 juin
-14 février
-14 février
-14 février
-28 juillet
-10 février
-15 janvier
-17 août
-22 juin
-24 août
-14 février
-14 février
-14 février
-1er janvier
-14 février
-14 février
-14 février
-14 février
-14 février
-14 février
-1er janvier
-
-9
-
-Entrée en vigueur
-
-1994
-1993
-1991
 2000
+14 février
 1991
+14 février
 1991
+14 février
 1991
+28 juillet
 1998
+10 février
 1992
+15 janvier
 1995
+17 août
 1992
+22 juin
 1994
+24 août
 2006
+14 février
 1991
+8 juin
+2010
+14 février
 1991
+14 février
 1991
+1er janvier
 1993
+14 février
 1991
+14 février
 1991
+14 février
 1991
+14 février
 1991
+14 février
 1991
+14 février
 1991
+1er janvier
 1993
+5 avril
+2006
+14 février
+1991
 
+RO 1991 1522, 2004 4355, 2007 5205 et 2011 621.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 21
 
@@ -1458,15 +1474,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Slovénie
-Suède
+Entrée en vigueur
+
 Suisse
 Ukraine
+Union européenne
 
-5 janvier
-27 juillet
-18 septembre
+18 septembre 1990
 24 juillet
+1989
+17 décembre 1993 A
+
+14 février
+14 février
+17 mars
 
 *
 
@@ -1475,22 +1496,9 @@ b
 
 22
 
-Entrée en vigueur
-
-2006 A
-1990
-1990
-1989
-
-5 avril
-14 février
-14 février
-14 février
-
-2006
 1991
 1991
-1991
+1994
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
