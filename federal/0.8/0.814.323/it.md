@@ -4,8 +4,8 @@ sr: "0.814.323"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503"
 title: "Protocollo del 31 ottobre 1988 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso la frontiera a lunga distanza, relativo alla riduzione delle emissioni di ossidi d'azoto o dei loro flussi attraverso le frontiere (con All. e Dichiarazione)"
 lang: "it"
-version: "2007-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20070531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20070531-it-pdf-a.pdf"
+version: "2011-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20110117/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20110117-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 22 giugno 19902
 Ratificato con strumento depositato dalla Svizzera il 18 settembre 1990
 Entrato in vigore per la Svizzera il 14 febbraio 1991
 
-(Stato 31 maggio 2007)
+(Stato 17 gennaio 2011)
 
 Le Parti,
 Decise ad applicare la Convenzione3 sull’inquinamento atmosferico attraverso le
@@ -46,7 +46,6 @@ grandi fonti fisse esistenti,
 Riconosciuto che le conoscenze tecniche e scientifiche in materia evolvono e che è
 necessario tener conto di tale evoluzione nell’esaminare l’applicazione del presente
 Protocollo e nel decidere la futura linea di condotta,
-
 RU 1991 1503; FF 1990 I 19
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -105,7 +104,7 @@ termico è di almeno 50 MW;
 RS 0.814.32
 RS 0.814.322
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 0.814.323
@@ -225,7 +224,7 @@ Procedura di revisione
 vigore del presente Protocollo.
 4
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 Art. 6
@@ -351,7 +350,7 @@ a tutte le Parti, il più presto possibile dopo la loro adozione.
 
 6
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 Art. 12
@@ -425,7 +424,7 @@ Fatto a Sofia il trentuno ottobre millenovecentoottantotto.
 
 8
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 0.814.323
@@ -550,7 +549,7 @@ L’esperienza con questo tipo di combustione è limitata.
 
 0.814.323
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 Tavola 1
@@ -811,7 +810,7 @@ Processi diversi dalla combustione – Produzione di acido nitrico
 permette di mantenere le concentrazioni di NOx negli effluenti non diluiti al di sotto
 12
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 0.814.323
@@ -921,7 +920,7 @@ California, USA, a partire dai modelli
 
 0.814.323
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 Tavola 3
@@ -1103,7 +1102,7 @@ rinunciato a fornire una valutazione comparativa della riduzione del consumo.
 
 0.814.323
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 Tabella 5
@@ -1227,7 +1226,7 @@ flussi attraverso le frontiere, al di là di quanto previsto dal Protocollo.
 
 Adottato dall’organo esecutivo della Conv. nella sua sesta sessione (31 ott.–4 nov. 1988).
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 0.814.323
@@ -1245,7 +1244,7 @@ Fatto a Sofia, il 31 ottobre 1988.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 31 maggio 200710
+Campo d'applicazione il 17 gennaio 201110
 Stati partecipanti
 
 Ratifica
@@ -1253,6 +1252,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Austria
 Belarus
 Belgio
@@ -1260,7 +1260,7 @@ Bulgaria
 Canada
 Ceca, Repubblica
 Cipro
-Comunità europea (CE/UE/CEE)
+Croazia
 Danimarca* a
 Estonia
 Finlandia
@@ -1272,8 +1272,9 @@ Italia
 Liechtenstein
 Lituania
 Lussemburgo
+Macedonia
 Norvegia
-Paesi Bassi b
+Paesi Bassi* b
 Regno Unito*
 Akrotiri e Dhekelia
 Guernesey
@@ -1287,6 +1288,7 @@ Stati Uniti
 Svezia
 Svizzera
 
+16 giugno
 15 gennaio
 8 giugno
 8 novembre
@@ -1294,7 +1296,7 @@ Svizzera
 25 gennaio
 30 settembre
 2 settembre
-17 dicembre
+3 marzo
 1° marzo
 7 marzo
 1° febbraio
@@ -1306,6 +1308,7 @@ Svizzera
 24 marzo
 26 maggio
 4 ottobre
+10 marzo
 11 ottobre
 11 ottobre
 15 ottobre
@@ -1327,6 +1330,7 @@ Svizzera
 
 Entrata in vigore
 
+2009 A
 1990
 1989
 2000
@@ -1334,7 +1338,7 @@ Entrata in vigore
 1991
 1993 S
 2004 A
-1993 A
+2008 A
 1993
 2000 A
 1990
@@ -1346,6 +1350,7 @@ Entrata in vigore
 1994
 2006 A
 1990
+2010 A
 1989
 1989
 1990
@@ -1361,6 +1366,7 @@ Entrata in vigore
 1990
 1990
 
+14 settembre
 14 febbraio
 14 febbraio
 6 febbraio
@@ -1368,7 +1374,7 @@ Entrata in vigore
 25 aprile
 1° gennaio
 1° dicembre
-17 marzo
+1° giugno
 30 maggio
 5 giugno
 14 febbraio
@@ -1380,6 +1386,7 @@ Entrata in vigore
 22 giugno
 24 agosto
 14 febbraio
+8 giugno
 14 febbraio
 14 febbraio
 14 febbraio
@@ -1395,9 +1402,11 @@ Entrata in vigore
 14 febbraio
 14 febbraio
 
+RU 1991 1522, 2004 4355, 2007 5205 e 2011 621.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
+2009
 1991
 1991
 2001
@@ -1405,7 +1414,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1991
 1993
 2004
-1994
+2008
 1993
 2000
 1991
@@ -1417,6 +1426,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1994
 2006
 1991
+2010
 1991
 1991
 1991
@@ -1432,7 +1442,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1991
 1991
 
-Inquinamento atmosferico attraverso le frontiere a lunga distanza –
+Inquinamento atmosferico attraverso le frontiere a lunga distanza.
 Prot. del 1988
 
 Stati partecipanti
@@ -1444,9 +1454,11 @@ successione (S)
 
 Ucraina
 Ungheria
+Unione europea
 
 24 luglio
 12 novembre
+17 dicembre
 
 *
 
@@ -1459,12 +1471,15 @@ Entrata in vigore
 
 1989
 1991
+1993 A
 
 14 febbraio
 10 febbraio
+17 marzo
 
 1991
 1992
+1994
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono

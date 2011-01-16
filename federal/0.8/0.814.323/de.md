@@ -4,8 +4,8 @@ sr: "0.814.323"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503"
 title: "Protokoll vom 31. Oktober 1988 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die Bekämpfung von Emissionen von Stickstoffoxiden oder ihres grenzüberschreitenden Flusses (mit Anhang und Erkl.)"
 lang: "de"
-version: "2007-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20070531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20070531-de-pdf-a.pdf"
+version: "2011-01-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1503_1503_1503/20110117/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1503_1503_1503-20110117-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 18. September 1990
 In Kraft getreten für die Schweiz am 14. Februar 1991
 
-(Stand am 31. Mai 2007)
+(Stand am 17. Januar 2011)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen3 über weiträumige grenzüberschreitende Luftverunreinigung durchzuführen,
@@ -40,8 +40,6 @@ im Bewusstsein, dass die schädlichen Auswirkungen von Emissionen von Stickstoff
 entschlossen, wirksame Massnahmen zur Bekämpfung und Verringerung der jährlichen nationalen Emissionen von Stickstoffoxiden oder ihres grenzüberschreitenden
 Flusses zu ergreifen, insbesondere durch Anwendung geeigneter nationaler Emissionsgrenzwerte für neue bewegliche und neue grössere ortsfeste Quellen sowie durch
 Nachrüstung bestehender grösserer ortsfester Quellen,
-in der Erkenntnis, dass sich die wissenschaftlichen und technischen Kenntnisse über
-diese Fragen weiterentwickeln und dass diese Entwicklung bei der Überprüfung der
 
 AS 1991 1503; BBl 1990 I 20
 1
@@ -58,6 +56,8 @@ SR 0.814.32
 
 Schutz des ökologischen Gleichgewichts
 
+in der Erkenntnis, dass sich die wissenschaftlichen und technischen Kenntnisse über
+diese Fragen weiterentwickeln und dass diese Entwicklung bei der Überprüfung der
 Anwendung dieses Protokolls und bei der Entscheidung über weitere Massnahmen
 zu berücksichtigen ist,
 in der Erkenntnis, dass die Ausarbeitung eines auf kritischen Belastungen beruhenden Lösungsansatzes die Erstellung einer wirkungsorientierten wissenschaftlichen
@@ -108,6 +108,13 @@ Luftverunreinigung betreffend die langfristige Finanzierung des Programms
 Übertragung von luftverunreinigenden Stoffen in Europa (EMEP) definierte
 Gebiet;
 
+SR 0.814.32
+SR 0.814.322
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
+
+0.814.323
+
 5.
 
 bedeutet «Vertragsparteien» die Vertragsparteien dieses Protokolls, soweit
@@ -117,13 +124,6 @@ der Zusammenhang nichts anderes erfordert;
 
 bedeutet «Kommission» die Wirtschaftskommission der Vereinten Nationen
 für Europa;
-
-SR 0.814.32
-SR 0.814.322
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
-
-0.814.323
 
 7.
 
@@ -142,7 +142,8 @@ bedeutet «grössere neue ortsfeste Quelle» jede neue ortsfeste Quelle, deren
 thermische Eingangsleistung mindestens 50 MW beträgt;
 
 10. bedeutet «grössere Kategorie von Quellen» jede Kategorie von Quellen, die
-luftverunreinigende Stoffe in Form von Stickstoffoxiden emittieren oder emittieren können, einschliesslich der im technischen Anhang beschriebenen
+luftverunreinigende Stoffe in Form von Stickstoffoxiden emittieren oder
+emittieren können, einschliesslich der im technischen Anhang beschriebenen
 Kategorien, und die mindestens 10 v. H. der gesamten jährlichen Emissionen
 von Stickstoffoxiden des Landes erzeugen, gemessen oder berechnet im ersten Kalenderjahr, das auf den Tag des Inkrafttretens dieses Protokolls folgt,
 und danach alle vier Jahre;
@@ -166,21 +167,22 @@ angibt, der durchschnittliche jährliche nationale grenzüberschreitende Fluss o
 durchschnittlichen jährlichen nationalen Emissionen von Stickstoffoxiden dieser
 Vertragspartei in der Zeit vom 1. Januar 1987 bis zum 1. Januar 1996 den grenzüberschreitenden Fluss oder die nationalen Emissionen im Kalenderjahr 1987 nicht
 übersteigen.
-(2) Ausserdem werden die Vertragsparteien spätestens zwei Jahre nach dem Tag des
-Inkrafttretens dieses Protokolls insbesondere
-a.
-
-nationale Emissionsgrenzwerte auf grössere neue ortsfeste Quellen und/oder
-Kategorien von Quellen sowie auf wesentlich veränderte ortsfeste Quellen in
-grösseren Kategorien von Quellen anwenden und zwar auf der Grundlage
-der besten verfügbaren Technologien, die wirtschaftlich vertretbar sind, und
-unter Berücksichtigung des technischen Anhangs;
 
 3
 
 0.814.323
 
 Schutz des ökologischen Gleichgewichts
+
+(2) Ausserdem werden die Vertragsparteien spätestens zwei Jahre nach dem Tag des
+Inkrafttretens dieses Protokolls insbesondere
+a)
+
+nationale Emissionsgrenzwerte auf grössere neue ortsfeste Quellen und/oder
+Kategorien von Quellen sowie auf wesentlich veränderte ortsfeste Quellen in
+grösseren Kategorien von Quellen anwenden und zwar auf der Grundlage
+der besten verfügbaren Technologien, die wirtschaftlich vertretbar sind, und
+unter Berücksichtigung des technischen Anhangs;
 
 b)
 
@@ -219,10 +221,15 @@ Technologieaustausch
 Gesetzen, sonstigen Vorschriften und Gepflogenheiten den Austausch von Technologien zur Verringerung der Emissionen von Stickstoffoxiden, insbesondere durch
 die Förderung
 a)
+4
 
 des kommerziellen Austausches verfügbarer Technologien;
 
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
+
 b)
+
+0.814.323
 
 direkter Kontakte und der Zusammenarbeit der Industrien, einschliesslich
 Gemeinschaftsunternehmen;
@@ -237,13 +244,6 @@ der Gewährung technischer Unterstützung.
 
 (2) Mit der Förderung der unter den Buchstaben a bis d bezeichneten Tätigkeiten
 schaffen die Vertragsparteien günstige Voraussetzungen, indem sie Kontakte und
-
-4
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
-
-0.814.323
-
 Zusammenarbeit zwischen geeigneten Organisationen und Personen des privaten
 und öffentlichen Sektors erleichtern, die Technologien, Planungs- und Konstruktionsdienste, Ausrüstung oder Finanzierung zur Verfügung stellen können.
 (3) Vertragsparteien beginnen spätestens sechs Monate nach dem Tag des Inkrafttretens dieses Protokolls mit der Prüfung von Verfahren zur Schaffung günstigerer
@@ -277,6 +277,12 @@ die Auswirkungen von Emissionen von Stickstoffoxiden auf Menschen,
 pflanzliches und tierisches Leben, Gewässer, Böden und Materialien festzustellen und zu quantifizieren, wobei die Wirkung von Stickstoffoxiden, die
 aus anderen Quellen als der Ablagerung aus der Luft stammen, zu berücksichtigen ist;
 
+5
+
+0.814.323
+
+Schutz des ökologischen Gleichgewichts
+
 b)
 
 die geographische Verteilung empfindlicher Gebiete zu ermitteln;
@@ -286,12 +292,6 @@ c)
 Messsysteme und Modelle einschliesslich abgestimmter Verfahren zur Berechnung von Emissionen zu entwickeln, um den weiträumigen Transport
 von Stickstoffoxiden und ähnlichen verunreinigenden Stoffen zu quantifizieren;
 
-5
-
-0.814.323
-
-Schutz des ökologischen Gleichgewichts
-
 d)
 
 Leistungs- und Kostenschätzungen von Technologien zur Bekämpfung von
@@ -300,7 +300,8 @@ Emissionen von Stickstoffoxiden zu verfeinern und die Entwicklung verbesserter o
 e)
 
 im Rahmen eines auf kritischen Belastungen beruhenden Lösungsansatzes
-Methoden zur Zusammenführung wissenschaftlicher, technischer und wirtschaftlicher Daten zu entwickeln, um geeignete Bekämpfungsstrategien bestimmen zu können.
+Methoden zur Zusammenführung wissenschaftlicher, technischer und wirtschaftlicher Daten zu entwickeln, um geeignete Bekämpfungsstrategien
+bestimmen zu können.
 
 Art. 7
 
@@ -348,7 +349,14 @@ f)
 
 (2) Diese Informationen werden nach Möglichkeit entsprechend einem einheitlichen
 Berichtssystem übermittelt.
+
+6
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
+
 Art. 9
+
+0.814.323
 
 Berechnungen
 
@@ -356,13 +364,6 @@ Das EMEP stellt dem Exekutivorgan rechtzeitig vor dessen jährlichen Sitzungen
 Berechnungen des Stickstoffhaushalts sowie des grenzüberschreitenden Flusses und
 der Ablagerungen von Stickstoffoxiden im geographischen Anwendungsbereich des
 EMEP zur Verfügung, wobei geeignete Modelle verwendet werden. In Gebieten
-
-6
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
-
-0.814.323
-
 ausserhalb des geographischen Anwendungsbereichs des EMEP werden Modelle
 verwendet, die im Hinblick auf die besonderen Verhältnisse der dort gelegenen
 Vertragsparteien geeignet sind.
@@ -397,19 +398,19 @@ Beilegung von Streitigkeiten
 
 Entsteht zwischen zwei oder mehr Vertragsparteien eine Streitigkeit über die Auslegung oder Anwendung dieses Protokolls, so bemühen sich diese Vertragsparteien
 um eine Lösung durch Verhandlungen oder durch ein anderes Verfahren der Beilegung, das für die Streitparteien annehmbar ist.
+
+7
+
+0.814.323
 Art. 13
+
+Schutz des ökologischen Gleichgewichts
 
 Unterzeichnung
 
 (1) Dieses Protokoll liegt vom 1. bis zum 4. November 1988 in Sofia und danach
 bis zum 5. Mai 1989 am Sitz der Vereinten Nationen in New York für die Mitgliedstaaten der Kommission, für Staaten, die in der Kommission nach Absatz 8 der
-Entschliessung 36 (IV) des Wirtschafts- und Sozialrats vom 28. März 1947 beraten7
-
-0.814.323
-
-Schutz des ökologischen Gleichgewichts
-
-den Status haben, sowie für die Organisationen der regionalen Wirtschaftsintegration, die von den souveränen Staaten, die Mitglieder der Kommission sind, gebildet
+Entschliessung 36 (IV) des Wirtschafts- und Sozialrats vom 28. März 1947 beratenden Status haben, sowie für die Organisationen der regionalen Wirtschaftsintegration, die von den souveränen Staaten, die Mitglieder der Kommission sind, gebildet
 werden und für die Aushandlung, den Abschluss und die Anwendung internationaler
 Übereinkünfte über Angelegenheiten zuständig sind, die in den Geltungsbereich
 dieses Protokolls fallen, zur Unterzeichnung auf, vorausgesetzt, dass die betreffenden Staaten und Organisationen Vertragsparteien des Übereinkommens sind.
@@ -439,7 +440,14 @@ Kraft.
 nach der Hinterlegung der sechzehnten Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde dieses Protokoll ratifizieren, annehmen oder genehmigen oder
 ihm beitreten, tritt das Protokoll am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch
 die betreffende Vertragspartei in Kraft.
+
+8
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
+
 Art. 16
+
+0.814.323
 
 Rücktritt
 
@@ -448,14 +456,7 @@ zu dem dieses Protokoll für sie in Kraft getreten ist, durch eine an den Deposi
 gerichtete schriftliche Notifikation von dem Protokoll zurücktreten. Der Rücktritt
 wird am neunzigsten Tag nach dem Eingang der Notifikation bei dem Depositar
 oder zu einem in der Rücktrittsnotifikation angegebenen späteren Zeitpunkt wirksam.
-
-8
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
-
 Art. 17
-
-0.814.323
 
 Verbindliche Wortlaute
 
@@ -523,7 +524,7 @@ enthaltenen Angaben zu den Kosten sollten daher eher unter dem Aspekt gesehen we
 wie sich die Kosten der einzelnen Technologien relativ zueinander verhalten, und nicht so
 sehr als absolute Zahlen.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
 
 0.814.323
 
@@ -759,9 +760,9 @@ Standortspezifische Faktoren und grosse Ungewissheit hinsichtich der Nachrüstun
 Bei kleinen Anlagen (10 MW–100 MW) besteht grössere Unsicherheit hinsichtlich der
 oben angegebenen Daten.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
-
 0.814.323
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
 
 Gasförmige Brennstoffe
 Anlage Typa)
@@ -781,7 +782,6 @@ O2
 %
 
 10 MWc)
-
 bis
 300 MW
 
@@ -878,7 +878,7 @@ Verkehr der mit Katalysatoren ausgerüsteten Fahrzeuge hängt davon ab, dass unv
 
 14
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
 
 0.814.323
 
@@ -1044,7 +1044,7 @@ Werte der ECE R. 15-04 – stehen in Tabelle 4.
 
 0.814.323
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
 
 Tabelle 4
 Geschätzte Verringerungen der HC- und CO-Emissionen von
@@ -1207,7 +1207,7 @@ Es ist immer noch erforderlich, auf breiter Basis die Verfügbarkeit neuer Baute
 prüfen.
 Die Differenz erklärt sich aus der Bekämpfung der Partikelemissionen und anderen Überlegungen.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
 
 0.814.323
 
@@ -1235,20 +1235,14 @@ Begrüssend, dass die Vertragsparteien des Übereinkommens das Protokoll auf der
 in der Erwägung, dass über die im Protokoll vorgesehenen Massnahmen hinaus
 sofortige und wirksame Verringerungen der NOx-Emissionen erforderlich sind,
 erklären wie folgt:
+1.
 
 9
-
-1.
 
 Die Unterzeichner dieser Erklärung werden so schnell wie möglich und spätestens bis 1998 eine Verringerung der nationalen Stickstoffoxidemissionen
 in der Grössenordnung von 30 Prozent durchführen, wobei zur Berechnung
 der Verringerung das Niveau eines Jahres zwischen 1980–1986 zugrunde
 gelegt wird.
-
-2.
-
-Die Unterzeichner fordern die anderen Vertragsparteien des Übereinkommens, die das Protokoll unterzeichnen werden, auf, gemeinsam mit ihnen
-alles zu tun, um ihre nationalen Stickstoffoxidemissionen oder deren grenz-
 
 Das vom Exekutivorgan des Übereink. auf seiner 6. Sitzung (31. Okt. bis 4. Nov. 1988)
 angenommen werden soll.
@@ -1259,7 +1253,11 @@ angenommen werden soll.
 
 Schutz des ökologischen Gleichgewichts
 
-überschreitenden Flüsse über die im Protokoll vorgeschriebenen Verpflichtungen hinaus wesentlich zu begrenzen und zu verringern.
+2.
+
+Die Unterzeichner fordern die anderen Vertragsparteien des Übereinkommens, die das Protokoll unterzeichnen werden, auf, gemeinsam mit ihnen
+alles zu tun, um ihre nationalen Stickstoffoxidemissionen oder deren grenzüberschreitenden Flüsse über die im Protokoll vorgeschriebenen Verpflichtungen hinaus wesentlich zu begrenzen und zu verringern.
+
 3.
 
 Die Unterzeichner betonen die Notwendigkeit, im Rahmen des Übereinkommens sowie auf der Grundlage der laufenden Arbeit gemeinsam wirksame Massnahmen zu ergreifen, um wesentliche Verringerungen der VOCEmissionen zu erreichen.
@@ -1270,34 +1268,38 @@ Geschehen zu Sofia, den 31. Oktober 1988.
 
 20
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot. von 1988
-
 0.814.323
 
-Geltungsbereich 31. Mai 200710
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot. von 1988
+
+Geltungsbereich am 17. Januar 201110
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Albanien
 Belarus
 Belgien
 Bulgarien
 Dänemark* a
 Deutschland
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Finnland
 Frankreich
 Griechenland
 Irland
 Italien
 Kanada
+Kroatien
 Liechtenstein
 Litauen
 Luxemburg
+Mazedonien
 Niederlande* b
 Norwegen
 Österreich
@@ -1311,162 +1313,134 @@ Tschechische Republik
 Ukraine
 Ungarn
 Vereinigte Staaten
-Vereinigtes Königreich*
-Akrotiri und Dhekelia
-Guernsey
-Insel Man
-Jersey
 
+16. Juni
+2009 B
 8. Juni
-8. November
+1989
+8. November 2000
 30. März
+1989
 1. März
-16. November
+1993
+16. November 1990
 7. März
-
-1989
-2000
-1989
-1993
-1990
 2000 B
-
-14. Februar
-6. Februar
-14. Februar
-30. Mai
-14. Februar
-5. Juni
-
-1991
-2001
-1991
-1993
-1991
-2000
-
-17. Dezember
+17. Dezember 1993 B
 1. Februar
+1990
 20. Juli
+1989
 29. April
+1998
 17. Oktober
+1994
 19. Mai
+1992
 25. Januar
+1991
+3. März
+2008 B
 24. März
+1994
 26. Mai
+2006 B
 4. Oktober
+1990
+10. März
+2010 B
 11. Oktober
+1989
 11. Oktober
+1989
 15. Januar
+1990
 21. Juni
+1989
 27. Juli
-18. September
+1990
+18. September 1990
 28. Mai
+1993 N
 5. Januar
-4. Dezember
-30. September
+2006 B
+4. Dezember 1990
+30. September 1993 N
 24. Juli
-12. November
+1989
+12. November 1991
 13. Juli
-15. Oktober
-15. Oktober
-15. Oktober
-15. Oktober
-15. Oktober
+1989
 
-1993 B
-1990
-1989
-1998
-1994
-1992
+14. September 2009
+14. Februar
 1991
-1994
-2006 B
-1990
-1989
-1989
-1990
-1989
-1990
-1990
-1993 N
-2006 B
-1990
-1993 N
-1989
+6. Februar
+2001
+14. Februar
 1991
-1989
-1990
-1990
-1990
-1990
-1990
-
+30. Mai
+1993
+14. Februar
+1991
+5. Juni
+2000
 17. März
+1994
 14. Februar
+1991
 14. Februar
+1991
 28. Juli
-15. Januar
-17. August
-25. April
-22. Juni
-24. August
-14. Februar
-14. Februar
-14. Februar
-14. Februar
-14. Februar
-14. Februar
-14. Februar
-1. Januar
-5. April
-4. März
-1. Januar
-14. Februar
-10. Februar
-14. Februar
-14. Februar
-14. Februar
-14. Februar
-14. Februar
-14. Februar
-
-1994
-1991
-1991
 1998
+15. Januar
 1995
+17. August
 1992
+25. April
 1991
+1. Juni
+2008
+22. Juni
 1994
+24. August
 2006
+14. Februar
 1991
+8. Juni
+2010
+14. Februar
 1991
+14. Februar
 1991
+14. Februar
 1991
+14. Februar
 1991
+14. Februar
 1991
+14. Februar
 1991
+1. Januar
 1993
+5. April
 2006
+4. März
 1991
+1. Januar
 1993
+14. Februar
 1991
+10. Februar
 1992
-1991
-1991
-1991
-1991
-1991
+14. Februar
 1991
 
 10
 
-In-Kraft-Treten
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1991 1523, 2004 4355, 2007 5205 und 2011 621. Eine aktualisierte Fassung des
+Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 21
 
@@ -1480,9 +1454,38 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Vereinigtes Königreich*
+Akrotiri und Dhekelia
+Guernsey
+Insel Man
+Jersey
 Zypern
 
-2. September
+15. Oktober
+1990
+15. Oktober
+1990
+15. Oktober
+1990
+15. Oktober
+1990
+15. Oktober
+1990
+2. September 2004 B
+
+14. Februar
+1991
+14. Februar
+1991
+14. Februar
+1991
+14. Februar
+1991
+14. Februar
+1991
+1. Dezember 2004
 
 *
 
@@ -1491,17 +1494,9 @@ b
 
 22
 
-In-Kraft-Treten
-
-2004 B
-
-1. Dezember
-
-2004
-
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 Das Prot. ist nicht anwendbar auf die Färöer Inseln und Grönland.
