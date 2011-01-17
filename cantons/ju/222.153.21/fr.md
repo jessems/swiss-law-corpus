@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "222.153.21"
 title: "Contrat-type de travail pour le personnel d'exploitation et de maison dans l'agriculture"
 lang: "fr"
-version: "2009-04-21"
-source: "https://www.lexfind.ch/tolv/49404/fr"
+version: "2011-01-18"
+source: "https://www.lexfind.ch/tolv/49405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9319"
 format: "pdf"
 ---
@@ -265,7 +265,7 @@ D'un commun accord, l'indemnité de pension peut aussi consister en
 prestations en nature.
 Salaire
 
-Art. 139) 1 Le salaire brut contractuel minimum de référence est fixé à 3 110
+Art. 139) 1 Le salaire brut contractuel minimum de référence est fixé à 3 140
 francs par mois, 13ème salaire inclus.12)13)
 2
 
@@ -652,9 +652,10 @@ a) logement et nourriture :
 b) entretien du linge :
 Salaire brut de référence en espèces :
 
-3 110.- 990.- 60.2 060.-
+3 140.--
 
-Modulation du salaire brut de référence en espèces (art. 13, al. 3)
+990.-60.-2 090.--
+
 a) le salaire brut de référence en espèces est modulé à la baisse
 lorsque l'employé n'a pas encore atteint l'âge de 25 ans et à la
 hausse lorsqu'il est âgé de 50 ans au moins :
@@ -662,14 +663,29 @@ moins de 19 ans :
 de 19 à 24 ans :
 dès 50 ans :
 
-- 412.- 206.+ 206.-
++
+
+418.-209.-209.--
 
 b) le salaire brut de référence en espèces est modulé à la baisse
 lorsque la durée de l'engagement est inférieure à 10 mois :
 moins de 6 mois :
 de 6 à 9 mois :
 
-- 412.- 206.-
+-
+
+418.-209.--
+
++
+
+209.-104.50
+209.--
+
++
+
+627.--
+
+Modulation du salaire brut de référence en espèces (art. 13, al. 3)
 
 c) le salaire brut de référence en espèces vaut lorsque l'employé a
 terminé avec succès un apprentissage ou lorsqu'il dispose d'un
@@ -683,9 +699,6 @@ brevet fédéral d'agriculteur ou d'agricultrice, brevet fédéral de
 paysanne :
 maîtrise fédérale d'agriculteur ou d'agricultrice, diplôme
 supérieur de paysanne :
-
-+ 1 030.-
-
 d) le salaire brut de référence en espèces est modulé à la hausse
 lorsque l'employé peut se prévaloir d'une expérience
 professionnelle d'une année au moins :
@@ -693,9 +706,14 @@ professionnelle d'une année au moins :
 3 ans d'expérience au moins :
 5 ans d'expérience au moins :
 
-+ 103.+ 206.+ 309.-
++ 1 045.--
 
-- 206.- 103.+ 206.+ 618.-
++
++
++
+
+104.50
+209.-313.50
 
 12
 
@@ -731,11 +749,13 @@ RS 832.10
 Nouvelle teneur selon le ch. l du contrat-type de travail du 5 décembre 2006, en vigueur
 depuis le 1er janvier 2007
 13)
-Nouvelle teneur selon le ch. l du contrat-type de travail du 21 avril 2009
+Nouvelle teneur selon le ch. l du contrat-type de travail du 21 avril 2009. Nouvelle teneur
+selon le ch. l du contrat-type de travail du 18 janvier 2011
 14)
 Introduit par le ch. l du contrat-type de travail du 21 avril 2009
 15)
-Nouvelle teneur de l'annexe selon le ch. l du contrat-type de travail du 21 avril 2009
+Nouvelle teneur de l'annexe selon le ch. l du contrat-type de travail du 21 avril 2009.
+Nouvelle teneur de l'annexe selon le ch. l du contrat-type de travail du 18 janvier 2011
 2)
 
 13
