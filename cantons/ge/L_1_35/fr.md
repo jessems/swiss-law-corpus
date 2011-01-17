@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2010-08-05"
-source: "https://www.lexfind.ch/tolv/176539/fr"
+version: "2011-01-18"
+source: "https://www.lexfind.ch/tolv/176540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -29,7 +29,8 @@ Art. 2 (19) Conditions de l’autorisation
 1 La délivrance d’autorisations de construire selon les normes d’une zone de développement est subordonnée, sous réserve des demandes portant sur des objets de peu d’importance
 ou provisoires, à l’approbation préalable par le Conseil d’Etat :
 a) d’un plan localisé de quartier au sens de l’article 3, assorti d’un règlement;
-b) des conditions particulières applicables au projet, conformément aux articles 4 et 5.
+b) des conditions particulières applicables au projet, conformément aux articles 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de
+développement de la 5e zone résidentielle. (30)
 2 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de
 quartier :
 a) dans les périmètres de développement de la 5 e zone résidentielle;
@@ -103,8 +104,8 @@ c) la répartition du coût des terrains destinés à des installations d’int�
 d) les garanties (notamment servitudes, engagements financiers) fixées dans chaque cas particulier pour assurer la réalisation de l’ensemble et, le cas échéant, les remaniements
 parcellaires nécessaires.
 2 A défaut de règlement de quartier adopté spécialement ou de conventions particulières, les dispositions du règlement type annexé au règlement d’exécution de la présente loi sont
-applicables et le Conseil d’Etat fixe de cas en cas les participations aux frais d’équipement et les conditions relatives à la limitation des loyers ou des prix.
 
+applicables et le Conseil d’Etat fixe de cas en cas les participations aux frais d’équipement et les conditions relatives à la limitation des loyers ou des prix.
 3 En règle générale, les prestations prévues à l’alinéa 1, lettres a et c, sont assurées par le paiement d’une taxe d’équipement calculée en fonction des frais d’équipement public du
 quartier considéré, de l’importance et de la destination des constructions et installations projetées.
 4 En exécution de l’alinéa 1, lettre d, et de l’article 3, alinéa 2, lettre b, le Conseil d’Etat peut exiger, soit par règlement de quartier, soit par décision particulière, que soit réalisé un
@@ -210,8 +211,8 @@ b) ouverture d’une nouvelle procédure d’opposition, ou
 c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 12, dernière phrase.
 L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (21)
 10 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
-celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 9. (21)
 
+celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 9. (21)
 Recours
 
 11 Le recours contre l’adoption du plan est régi par l’article 35 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (21)
@@ -330,12 +331,14 @@ Entrée en vigueur
 18.09.2009
 07.03.2010
 18.05.2010
+19.11.2010
 
 30.05.2006
 31.07.2007
 24.11.2009
 05.08.2010
 18.05.2010
+18.01.2011
 
 Modifications :
 1. n.t. : 1, 7
@@ -372,3 +375,4 @@ n.t. : 3/3, 3/11-12
 27. n. : 2/3, 12/3; n.t. : 2/2
 28. n. : 3/1f; n.t. : 3/5
 29. n.t. : rectification selon 7C/1, B 2 05 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12)
+30. n.t. : 2/1b
