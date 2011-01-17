@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178808/fr"
+version: "2011-01-18"
+source: "https://www.lexfind.ch/tolv/178809/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -107,7 +107,7 @@ représentant d’organisations se vouant statutairement à la défense des droi
 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux.
 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel.
 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la
-Cour de justice (7).
+Cour de justice (8).
 6 Cette commission du secret professionnel est rattachée administrativement au département.
 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
 Art. 13 Communes
@@ -225,7 +225,7 @@ Art. 35 Admission des patients dans les institutions de santé
 d’internement selon le code pénal suisse.
 2 La privation de liberté à des fins d’assistance est réglée par le code civil et par la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006. L’admission des
 personnes faisant l’objet d’une mesure thérapeutique ou d’un internement est régie par le code pénal suisse et la loi d’application du code pénal suisse et d’autres lois fédérales en
-matière pénale, du 27 août 2009 (7).
+matière pénale, du 27 août 2009 (8).
 Art. 36 Sortie d’une institution de santé
 1 Le patient peut quitter à tout moment une institution de santé. Cette dernière a le droit de lui demander une confirmation écrite de sa décision, après l’avoir clairement informé des
 risques ainsi encourus.
@@ -470,7 +470,7 @@ actuelle de cette autorisation.(4)
 [Art. 76, 77] (4)
 Art. 78(4) Durée du droit de pratique
 Un professionnel de la santé qui entend exercer son activité au-delà de 70 ans doit en faire la demande à la direction générale de la santé en présentant un certificat médical. Le droit
-de pratiquer peut être prolongé pour 3 ans, puis d’année en année jusqu’à 80 ans.
+de pratiquer peut être prolongé pour 3 ans, puis d'année en année.(7)
 Art. 79 Inscription dans les registres
 1 Le département tient, par profession, un registre dans lequel sont inscrites les autorisations délivrées.
 2 Les registres sont publics.
@@ -723,7 +723,7 @@ Art. 124 Activités pouvant mettre en danger la santé
 humaine, comme les soins corporels ou esthétiques, voire les interdire lorsqu’un intérêt prépondérant de santé publique l’exige.
 2 Dans ce cas, il fixe des prescriptions en matière d’hygiène, de moyens utilisés et de protection des mineurs.
 3 Il peut charger le département de régler le détail de cette matière.
-4 Les mesures et sanctions administratives visées aux articles 126 et 127, alinéa 1, lettre c, sont applicables. (4)
+4 Les mesures et sanctions administratives visées aux articles 126 et 127, alinéa 1, lettre d, sont applicables. (7)
 Art. 125 Hygiène générale
 1 L’Etat et les communes veillent, dans les limites de leurs compétences, au maintien de l’hygiène sur les places, dans les rues, les écoles, les plages, les établissements et
 emplacements de bains publics, ainsi que les cimetières sis sur leur territoire.
@@ -837,12 +837,12 @@ m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’E
 Art. 135 (6) Voies de droit
 1 Les décisions prises par le médecin cantonal et le pharmacien cantonal en vertu de l’article 127, alinéa 1, lettre c, de la présente loi peuvent faire l’objet d’un recours préalable dans
 les 30 jours auprès de la commission de surveillance.
-2 Le plaignant, au sens de l’article 8, alinéa 1, de la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, ne peut pas recourir
-contre les sanctions administratives prononcées par le département ou le médecin cantonal et le pharmacien cantonal.
+2 Sont réservées les décisions prises par le médecin cantonal et le pharmacien cantonal, en vertu de l'article 127, concernant les professionnels de la santé et les institutions de santé,
+qui peuvent faire l'objet d'un recours préalable dans les 10 jours auprès de la commission de surveillance.(7)
 
 Chapitre XII Dispositions finales et transitoires
-Art. 136 Clause abrogatoire
 
+Art. 136 Clause abrogatoire
 Sont abrogées :
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
@@ -888,10 +888,12 @@ Entrée en vigueur
 
 04.12.2009
 26.09.2010
+19.11.2010
 01.01.2011
 
 01.04.2010
 01.01.2011
+18.01.2011
 01.01.2011
 
 Modifications et commentaire :
@@ -904,4 +906,5 @@ n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 1
 a. : 75/1d, 76, 77
 5. n. : 101/5
 6. n.t. : 135
-7. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2)
+7. n.t. : 78 phr. 2, 124/4, 135/2
+8. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2)
