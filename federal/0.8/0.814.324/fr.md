@@ -4,8 +4,8 @@ sr: "0.814.324"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/465"
 title: "Protocole du 14 juin 1994 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif à une nouvelle réduction des émissions de soufre (avec annexes)"
 lang: "fr"
-version: "2007-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/20070709/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-20070709-fr-pdf-a.pdf"
+version: "2011-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/20110119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-20110119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvé par l’Assemblée fédérale le 22 septembre 19971
 Instrument de ratification déposé par la Suisse le 23 janvier 1998
 Entré en vigueur pour la Suisse le 5 août 1998
 
-(Etat le 9 juillet 2007)
+(Etat le 19
+
+janvier 2011)
 
 Les Parties,
 décidées à donner effet à la Convention sur la pollution atmosphérique transfrontière
@@ -182,10 +184,8 @@ Protection de l'équilibre écologique
 13. on entend par «combustible» toute substance combustible, solide, liquide ou
 gazeuse, à l’exception des ordures ménagères et des déchets toxiques ou
 dangereux;
-14. on entend par «source fixe de combustion» tout appareil technique ou
-groupe d’appareils techniques situés en un même endroit et dégageant ou
-pouvant dégager des gaz résiduaires à travers une cheminée commune, où
-l’on procède à l’oxydation de combustibles en vue d’utiliser la chaleur produite;
+14. on entend par «source fixe de combustion» tout appareil technique ou groupe d’appareils techniques situés en un même endroit et dégageant ou pouvant dégager des gaz résiduaires à travers une cheminée commune, où l’on
+procède à l’oxydation de combustibles en vue d’utiliser la chaleur produite;
 15. on entend par «grande source fixe de combustion nouvelle» toute source fixe
 de combustion dont la construction ou la modification notable est autorisée
 après le 31 décembre 1995 et dont l’apport thermique, lorsqu’elle fonctionne
@@ -1339,10 +1339,9 @@ d)
 
 Protection de l'équilibre écologique
 
-La combustion en lit fluidisé, mise au point pour l’anthracite et le lignite, s’accommode aussi d’autres combustibles solides, tels que le
-coke de pétrole et des combustibles pauvres comme les déchets, la
-tourbe et le bois. On peut réduire encore les émissions en intégrant aux
-foyers un dispositif de réglage de la combustion par adjonction de
+La combustion en lit fluidisé, mise au point pour l’anthracite et le lignite, s’accommode aussi d’autres combustibles solides, tels que le coke de pétrole et des combustibles pauvres comme les déchets, la tourbe
+et le bois. On peut réduire encore les émissions en intégrant aux foyers
+un dispositif de réglage de la combustion par adjonction de
 chaux/calcaire aux matériaux constitutifs du lit. La puissance installée
 totale des CLF a atteint environ 30 000 MWth (250 à 350 installations),
 y compris 8000 MWth dans la gamme des puissances supérieures à
@@ -1926,11 +1925,7 @@ Valeur limite d’émission
 2000–400
 (diminution linéaire)
 
-40 (pour 100–167
-MWth
-40–90 (accroissement
-linéaire pour
-167–500 MWth
+40 (pour 100–167 MWth
 
 >500
 
@@ -1991,6 +1986,10 @@ i
 0,05
 0,2
 
+40–90 (accroissement
+linéaire pour
+167–500 MWth
+
 Pollution atmosphérique transfrontière à longue distance - Prot.
 
 0.814.324
@@ -2032,13 +2031,7 @@ formé par ces deux installations doit être considéré comme une seule unité.
 mg SO2/Nm3 aux conditions de référence: température 273° K, pression 101,3 kPa,
 après correction pour tenir compte de la teneur en vapeur d’eau.
 
-31
-
-0.814.324
-
-Protection de l'équilibre écologique
-
-Champ d'application le 9 juillet 20079
+Champ d'application le 19 janvier 20119
 Etats parties
 
 Ratification
@@ -2050,30 +2043,8 @@ Belgique
 Bulgarie*
 Canada
 Chypre
-Communauté européenne
-(CE/UE/CEE)*
 Croatie
 Danemarka
-Espagne
-Finlande
-France
-Grèce
-Hongrie
-Irlande
-Italie
-Liechtenstein
-Luxembourg
-Monaco
-Norvège
-Pays-Bas*b
-République tchèque
-Royaume-Uni
-Ile de Man
-Jersey
-Slovaquie
-Slovénie
-Suède
-Suisse
 
 3 juin
 27 août
@@ -2081,6 +2052,12 @@ Suisse
 5 juillet
 8 juillet
 26 avril
+27 avril
+25 août
+
+9
+
+Entrée en vigueur
 
 1998
 1998
@@ -2088,6 +2065,8 @@ Suisse
 2005
 1997
 2006 A
+1999
+1997
 
 1er septembre 1998
 25 novembre 1998
@@ -2099,10 +2078,50 @@ Suisse
 1998
 25 juillet
 2006
+26 juillet
+1999
+5 août
+1998
 
-24 avril
-27 avril
-25 août
+RO 2003 3363, 2007 4775 et 2011 699.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
+
+31
+
+0.814.324
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Espagne
+Finlande
+France
+Grèce
+Hongrie
+Irlande
+Italie
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Monaco
+Norvège
+Pays-Bas*b
+République tchèque
+Royaume-Uni
+Ile de Man
+Jersey
+Slovaquie
+Slovénie
+Suède
+Suisse
+Union européenne*
+
 7 août
 8 juin
 12 juin
@@ -2111,7 +2130,9 @@ Suisse
 4 septembre
 14 septembre
 27 août
+22 avril
 14 juin
+10 mars
 9 avril
 3 juillet
 30 mai
@@ -2123,10 +2144,17 @@ Suisse
 7 mai
 19 juillet
 23 janvier
+24 avril
 
-1998
-1999
-1997
+*
+
+a
+b
+
+32
+
+Entrée en vigueur
+
 1997
 1998
 1997
@@ -2135,7 +2163,9 @@ Suisse
 1998
 1998
 1997
+2008 A
 1996
+2010 A
 2002 A
 1995
 1995
@@ -2147,10 +2177,8 @@ Suisse
 1998
 1995
 1998
+1998
 
-5 août
-26 juillet
-5 août
 5 août
 6 septembre
 5 août
@@ -2159,7 +2187,9 @@ Suisse
 3 décembre
 13 décembre
 5 août
+21 juillet
 5 août
+8 juin
 8 juillet
 5 août
 5 août
@@ -2171,21 +2201,8 @@ Suisse
 5 août
 5 août
 5 août
+5 août
 
-*
-
-a
-b
-
-9
-
-32
-
-Entrée en vigueur
-
-1998
-1999
-1998
 1998
 1998
 1998
@@ -2194,13 +2211,16 @@ Entrée en vigueur
 1998
 1998
 1998
+2008
 1998
+2010
 2002
 1998
 1998
 1998
 1998
 2003
+1998
 1998
 1998
 1998
@@ -2214,6 +2234,3 @@ http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 Le protocole ne s’applique pas aux Iles Féroé et au Groenland.
 Pour le Royaume en Europe.
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).

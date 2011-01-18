@@ -4,8 +4,8 @@ sr: "0.814.324"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/465"
 title: "Protokoll vom 14. Juni 1994 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die weitere Verringerung von Schwefelemissionen (mit Anhängen)"
 lang: "de"
-version: "2007-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/20070709/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-20070709-de-pdf-a.pdf"
+version: "2011-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/20110119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-20110119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 22. September 19972
 Ratifikationsurkunde von der Schweiz hinterlegt am 23. Januar 1998
 In Kraft getreten für die Schweiz am 5. August 1998
 
-(Stand am 9. Juli 2007)
+(Stand am 19. Januar 2011)
 
 Die Vertragsparteien
 entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung durchzuführen3;
@@ -74,16 +74,16 @@ unter Berücksichtigung der verfügbaren wissenschaftlichen und technischen Date
 auf die Umwelt sowie über die Kosten für deren Bekämpfung;
 in dem Bewusstsein, dass neben den Schwefelemissionen auch Emissionen von
 Stickstoffoxiden und Ammoniak zur Versauerung der Umwelt führen;
-in Anbetracht dessen, dass aufgrund des am 9. Mai 19924 in New York angenommenen Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen
-vereinbart wurde, nationale Politiken einzuführen und entsprechende Massnahmen
-zur Bekämpfung der Klimaänderungen zu ergreifen, wodurch eine Verringerung der
+in Anbetracht dessen, dass aufgrund des am 9. Mai 19924 in New York angenommenen Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen vereinbart wurde, nationale Politiken einzuführen und entsprechende Massnahmen zur
+Bekämpfung der Klimaänderungen zu ergreifen, wodurch eine Verringerung der
 Schwefelemissionen herbeigeführt werden dürfte;
 in Bekräftigung der Notwendigkeit, eine umweltverträgliche und nachhaltige Entwicklung sicherzustellen;
-in Anerkennung der Notwendigkeit, die Wissenschaft und technische Zusammenarbeit fortzusetzen, um den auf kritischen Einträgen und kritischen Werten beruhenden Lösungsansatz weiter auszuarbeiten, einschliesslich der Bemühungen zur
-Bewertung verschiedener luftverunreinigender Stoffe und verschiedenartiger Auswirkungen auf die Umwelt, auf Materialien und auf die menschliche Gesundheit;
+in Anerkennung der Notwendigkeit, die Wissenschaft und technische Zusammenarbeit fortzusetzen, um den auf kritischen Einträgen und kritischen Werten beruhenden
+Lösungsansatz weiter auszuarbeiten, einschliesslich der Bemühungen zur Bewertung
+verschiedener luftverunreinigender Stoffe und verschiedenartiger Auswirkungen auf
+die Umwelt, auf Materialien und auf die menschliche Gesundheit;
 unter Hervorhebung der Tatsache, dass wissenschaftliche und technische Kenntnisse
-weiter fortschreiten und dass es notwendig sein wird, diese Entwicklungen zu berücksichtigen, wenn die Angemessenheit der aufgrund dieses Protokolls eingegangenen Verpflichtungen überprüft und über künftige Massnahmen entschieden
-wird;
+weiter fortschreiten und dass es notwendig sein wird, diese Entwicklungen zu berücksichtigen, wenn die Angemessenheit der aufgrund dieses Protokolls eingegangenen Verpflichtungen überprüft und über künftige Massnahmen entschieden wird;
 in Anerkennung des am 8. Juli 19855 in Helsinki angenommenen Protokolls betreffend die Verringerung von Schwefelemissionen oder ihres grenzüberschreitenden
 Flusses um mindestens 30 von Hundert sowie der von zahlreichen Staaten bereits
 ergriffenen Massnahmen, die eine Verringerung der Schwefelemissionen bewirkt
@@ -96,7 +96,7 @@ haben,
 SR 0.814.01
 SR 0.814.321
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.324
 
@@ -157,9 +157,8 @@ schädliche Auswirkungen auf Rezeptoren wie Menschen, Pflanzen, Ökosysteme oder
 
 10. bedeutet «kritische Schwefeldeposition» eine quantitative Schätzung der
 Exposition gegenüber oxidierten Schwefelverbindungen unter Berücksichtigung der durch Aufnahme und Deposition basischer Kationen verursachten
-Auswirkungen, unterhalb deren nach dem heutigen Wissensstand keine
-signifikanten schädlichen Auswirkungen auf bestimmte empfindliche Teile
-der Umwelt auftreten;
+Auswirkungen, unterhalb deren nach dem heutigen Wissensstand keine signifikanten schädlichen Auswirkungen auf bestimmte empfindliche Teile der
+Umwelt auftreten;
 6
 
 SR 0.814.322
@@ -183,8 +182,7 @@ Verbrennungsquelle, deren Bau oder wesentliche Veränderung nach dem
 31. Dezember 1995 genehmigt wird und deren thermische Nennleistung
 mindestens 50 MWth beträgt. Die zuständigen nationalen Behörden entscheiden darüber, ob eine Veränderung wesentlich ist oder nicht, unter Berücksichtigung solcher Faktoren wie die Vorteile für die Umwelt infolge der
 Veränderung;
-16. bedeutet «grössere bestehende ortsfeste Verbrennungsquelle» jede bestehende ortsfeste Verbrennungsquelle, deren thermische Nennleistung mindestens
-50 MWth beträgt;
+16. bedeutet «grössere bestehende ortsfeste Verbrennungsquelle» jede bestehende ortsfeste Verbrennungsquelle, deren thermische Nennleistung mindestens 50 MWth beträgt;
 17. bedeutet «Gasöl» jedes Erdölerzeugnis innerhalb von HS 2710 oder jedes
 Erdölerzeugnis, das aufgrund seines Destillationsbereichs in die Kategorie
 der Mitteldestillate fällt, die zur Verwendung als Brennstoff bestimmt sind
@@ -200,7 +198,7 @@ Verbrennungsanlagen eingebracht und im gleichen Zeitraum verbraucht
 wird;
 4
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.324
 
@@ -264,7 +262,8 @@ Schutz des ökologischen Gleichgewichts
 felgehalt, einschliesslich der kombinierten Verwendung von hoch schwefelhaltigem mit schwefelarmem oder schwefelfreiem Brennstoff;
 –
 
-Massnahmen zur Anwendung der besten verfügbaren Technologien zur Emissionsbekämpfung, die keine unverhältnismässig hohen Kosten verursachen.
+Massnahmen zur Anwendung der besten verfügbaren Technologien zur
+Emissionsbekämpfung, die keine unverhältnismässig hohen Kosten verursachen.
 
 5. Mit Ausnahme der Vertragsparteien, die dem Abkommen über Luftqualität von
 1991 zwischen den Vereinigten Staaten und Kanada unterliegen, wird jede Vertragspartei zumindest
@@ -299,17 +298,13 @@ um die Annahme kostenwirksamer Lösungsansätze zur Verringerung der Schwefelemi
 7. Die Vertragsparteien dieses Protokolls können auf eine Tagung des Exekutivorgans entsprechend den Regeln und Bedingungen, die von diesem auszuarbeiten und
 anzunehmen sind, entscheiden, ob zwei oder mehr Vertragsparteien die in Anhang II
 enthaltenen Verpflichtungen gemeinsam erfüllen dürfen. Diese Regeln und Bedingungen müssen die Einhaltung der in Absatz 2 enthaltenen Verpflichtungen gewährleisten und auch die Erreichung der in Absatz 1 genannten Umweltziele fördern.
+8. Die Vertragsparteien beginnen vorbehaltlich des Ergebnisses der ersten Überprüfung nach Artikel 8 und spätestens ein Jahr nach Abschluss dieser ersten Überprü6
 
-6
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.324
 
-8. Die Vertragsparteien beginnen vorbehaltlich des Ergebnisses der ersten
-Überprüfung nach Artikel 8 und spätestens ein Jahr nach Abschluss dieser ersten
-Überprüfung Verhandlungen über weitere Verpflichtungen zur Verringerung der
-Emissionen.
+fung Verhandlungen über weitere Verpflichtungen zur Verringerung der Emissionen.
 Art. 3
 
 Technologieaustausch
@@ -361,17 +356,18 @@ a)
 das tatsächliche Niveau der Schwefelemissionen sowie der Immissionskonzentrationen und Depositionen von oxidiertem Schwefel und anderen versauernden Verbindungen, wobei bei den Vertragsparteien innerhalb des geographischen Anwendungsbereichs des EMEP der EMEP-Arbeitsplan
 berücksichtigt wird, und
 
+b)
+
+die durch Depositionen von oxidiertem Schwefel und anderen versauernden
+Verbindungen entstandenen Auswirkungen.
+
 7
 
 0.814.324
-b)
-
 Art. 5
 
 Schutz des ökologischen Gleichgewichts
 
-die durch Depositionen von oxidiertem Schwefel und anderen versauernden
-Verbindungen entstandenen Auswirkungen.
 Berichterstattung
 
 1. Jede Vertragspartei übermittelt dem Exekutivorgan über den Exekutivsekretär der
@@ -391,11 +387,10 @@ c)
 die Durchführung sonstiger Verpflichtungen, die sie aufgrund dieses Protokolls übernommen hat,
 
 im Einklang mit einem von den Vertragsparteien auf einer Tagung des Exekutivorgans gefassten Beschluss über Form und Inhalt der Informationen. Die Bestimmungen dieses Beschlusses werden, falls erforderlich, überprüft, um zusätzliche
-Elemente bezüglich Form und/oder Inhalt der in den Bericht aufzunehmenden
-Informationen festzustellen.
+Elemente bezüglich Form und/oder Inhalt der in den Bericht aufzunehmenden Informationen festzustellen.
 2. Jede Vertragspartei innerhalb des geographischen Anwendungsbereichs des
 EMEP übermittelt an EMEP über den Exekutivsekretär der Kommission in regelmässigen Abständen, die vom EMEP-Lenkungsorgan festzulegen und von den
-Vertragsparteien auf einer Tagung des Exekutivorgans zu genehmigen sind, Informationen über das Niveau der Schwefelemissionen mit der vom EMEPLenkungsorgan bestimmten zeitlichen und räumlichen Auflösung.
+Vertragsparteien auf einer Tagung des Exekutivorgans zu genehmigen sind, Informationen über das Niveau der Schwefelemissionen mit der vom EMEP-Lenkungsorgan bestimmten zeitlichen und räumlichen Auflösung.
 3. Rechtzeitig vor jeder Jahrestagung des Exekutivorgans legt EMEP Informationen
 vor über
 a)
@@ -412,21 +407,20 @@ EMEP stellen auf Anfrage des Exekutivorgans ähnliche Informationen zur Verfügu
 5. Die Vertragsparteien sorgen dafür, dass auf den Tagungen des Exekutivorgans in
 regelmässigen Abständen überarbeitete Informationen über berechnete und international optimierte Zuteilungen von Emissionsverringerungen für die Staaten innerhalb des geographischen Anwendungsbereichs des EMEP mit Hilfe integrierter
 Bewertungsmodelle vorgelegt werden, um im Sinne des Artikels 2 Absatz 1 dieses
+Protokolls den Unterschied zwischen den tatsächlichen Depositionen oxidierter
+Schwefelverbindungen und den kritischen Eintragswerten weiter zu verringern.
 
 8
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
+
+Art. 6
 
 0.814.324
 
-Protokolls den Unterschied zwischen den tatsächlichen Depositionen oxidierter
-Schwefelverbindungen und den kritischen Eintragswerten weiter zu verringern.
-Art. 6
-
 Forschung, Entwicklung und Überwachung
 
-Die Vertragsparteien fördern die Forschung, Entwicklung, Überwachung und
-Zusammenarbeit in Bezug auf
+Die Vertragsparteien fördern die Forschung, Entwicklung, Überwachung und Zusammenarbeit in Bezug auf
 a)
 
 die internationale Harmonisierung der Methoden zur Festlegung der kritischen Einträge und der kritischen Werte sowie die Ausarbeitung von Verfahren für eine derartige Harmonisierung;
@@ -438,8 +432,8 @@ die Verbesserung der Überwachungsmethoden und -systeme sowie der Modellierung v
 c)
 
 Strategien zur weiteren Verringerung der Schwefelemissionen auf der
-Grundlage der kritischen Einträge und der kritischen Werte sowie der technischen Entwicklungen und der Verbesserung integrierter Bewertungsmodelle zur Berechnung international optimierter Zuteilungen von Emissionsverringerungen unter Berücksichtigung einer ausgewogenen Verteilung
-der Kosten der Emissionsverringerungen;
+Grundlage der kritischen Einträge und der kritischen Werte sowie der technischen Entwicklungen und der Verbesserung integrierter Bewertungsmodelle zur Berechnung international optimierter Zuteilungen von Emissionsverringerungen unter Berücksichtigung einer ausgewogenen Verteilung der
+Kosten der Emissionsverringerungen;
 
 d)
 
@@ -468,16 +462,15 @@ Exekutivorgans Bericht und kann ihnen die von ihm für geeignet gehaltenen Empfe
 Empfehlungen können die Vertragsparteien unter Berücksichtigung der Umstände
 einer Angelegenheit und entsprechend den Gepflogenheiten des Übereinkommens
 beschliessen und verlangen, dass Massnahmen getroffen werden, um die vollständige Einhaltung dieses Protokolls sicherzustellen, einschliesslich Massnahmen zur
-
-9
+Unterstützung einer Vetragspartei bei der Einhaltung des Protokolls und zur Förderung der Ziele des Protokolls.
+3. Auf der ersten Tagung des Exekutivorgans nach Inkrafttreten dieses Protokolls
+fassen die Vertragsparteien einen Beschluss, durch den die Struktur und die Auf9
 
 0.814.324
 
 Schutz des ökologischen Gleichgewichts
 
-Unterstützung einer Vetragspartei bei der Einhaltung des Protokolls und zur Förderung der Ziele des Protokolls.
-3. Auf der ersten Tagung des Exekutivorgans nach Inkrafttreten dieses Protokolls
-fassen die Vertragsparteien einen Beschluss, durch den die Struktur und die Aufgaben des Durchführungsausschusses sowie die Verfahren festgelegt werden, die der
+gaben des Durchführungsausschusses sowie die Verfahren festgelegt werden, die der
 Ausschuss bei der Überprüfung der Einhaltung des Protokolls zugrundelegt.
 4. Die Anwendung des Verfahrens zur Überprüfung der Einhaltung lässt Artikel 9
 dieses Protokolls unberührt.
@@ -487,16 +480,15 @@ Art. 8
 des Exekutivorgans
 
 1. Nach Artikel 10 Absatz 2 Buchstabe a des Übereinkommens überprüfen die
-Vertragsparteien auf den Tagungen des Exekutivorgans die von den Vertragsparteien und EMEP vorgelegten Informationen, die Daten über die Auswirkungen durch
-Schwefeldispositionen und Depositionen anderer versauernder Verbindungen sowie
-die in Artikel 7 Absatz 1 dieses Protokolls bezeichneten Berichte des Durchführungsausschusses.
+Vertragsparteien auf den Tagungen des Exekutivorgans die von den Vertragsparteien und EMEP vorgelegten Informationen, die Daten über die Auswirkungen
+durch Schwefeldispositionen und Depositionen anderer versauernder Verbindungen
+sowie die in Artikel 7 Absatz 1 dieses Protokolls bezeichneten Berichte des Durchführungsausschusses.
 2. a)
 
 Auf den Tagungen des Exekutivorgans überprüfen die Vetragsparteien
 laufend die in diesem Protokoll aufgeführten Verpflichtungen, darunter
-i) ihre Verpflichtungen im Zusammenhang mit ihren berechneten und
-international optimierten Zuteilungen von Emissionsverringerungen,
-wie in Artikel 5 Absatz 5 vorgesehen, und
+i) ihre Verpflichtungen im Zusammenhang mit ihren berechneten und international optimierten Zuteilungen von Emissionsverringerungen, wie
+in Artikel 5 Absatz 5 vorgesehen, und
 ii) die Angemessenheit der Verpflichtungen und die Fortschritte, die zur
 Erreichung der in diesem Protokoll festgelegten Ziele gemacht wurden;
 
@@ -508,9 +500,8 @@ wirtschaftlichen Bedingungen und der Erfüllung der Verpflichtungen hinsichtlich
 
 c)
 
-im Zusammenhang mit diesen Überprüfungen bemüht sich jede Vertragspartei, deren Verpflichtungen hinsichtlich der in Anhang II festgelegten Obergrenzen für Schwefelemissionen nicht mit den für sie berechneten und international optimierten Zuteilungen der Emissionsverringerungen, die zur
-Verringerung des Unterschieds um mindestens 60 % zwischen den Schwefeldepositionen im Jahr 1990 und den kritischen Schwefeldepositionen innerhalb des geographischen Anwendungsbereichs des EMEP erforderlich
-sind, übereinstimmen, nach Kräften, den geänderten Verpflichtungen nachzukommen;
+im Zusammenhang mit diesen Überprüfungen bemüht sich jede Vertragspartei, deren Verpflichtungen hinsichtlich der in Anhang II festgelegten Obergrenzen für Schwefelemissionen nicht mit den für sie berechneten und international optimierten Zuteilungen der Emissionsverringerungen, die zur Verringerung des Unterschieds um mindestens 60 % zwischen den Schwefeldepositionen im Jahr 1990 und den kritischen Schwefeldepositionen innerhalb
+des geographischen Anwendungsbereichs des EMEP erforderlich sind, übereinstimmen, nach Kräften, den geänderten Verpflichtungen nachzukommen;
 
 d)
 
@@ -518,13 +509,7 @@ die Verfahren, Methoden und der Zeitplan für die Überprüfungen werden
 von den Vertragsparteien auf einer Tagung des Exekutivorgans festgelegt.
 Die erste Überprüfung dieser Art muss 1997 beendet sein.
 
-10
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
 Art. 9
-
-0.814.324
 
 Beilegung von Streitigkeiten
 
@@ -532,6 +517,12 @@ Beilegung von Streitigkeiten
 Auslegung oder Anwendung dieses Protokolls bemühen sich die betroffenen Vertragsparteien um eine Beilegung der Streitigkeit durch Verhandlungen oder andere
 friedliche Mittel ihrer Wahl. Die Streitparteien unterrichten das Exekutivorgan über
 ihre Streitigkeit.
+10
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
+
+0.814.324
+
 2. Bei der Ratifikation, der Annahme oder der Genehmigung dieses Protokolls oder
 beim Beitritt zum Protokoll oder jederzeit danach kann eine Vertragspartei, die
 keine Organisation der regionalen Wirtschaftsintegration ist, in einer dem Verwahrer
@@ -565,13 +556,7 @@ Kommission besteht aus einer jeweils gleichen Anzahl von durch die betreffenden
 Parteien oder, falls mehrere Parteien des Vergleichsverfahrens eine Streitgenossenschaft bilden, durch die Gesamtheit dieser Parteien ernannten Mitgliedern sowie
 einem Vorsitzenden, der gemeinsam von den so ernannten Mitgliedern gewählt
 wird. Die Kommission fällt einen Spruch mit Empfehlungscharakter, den die Parteien nach Treu und Glauben prüfen.
-
-11
-
-0.814.324
 Art. 10
-
-Schutz des ökologischen Gleichgewichts
 
 Anhänge
 
@@ -583,6 +568,12 @@ Art. 11
 
 1. Jede Vertragspartei kann Änderungen dieses Protokolls vorschlagen. Jede Vertragspartei des Übereinkommens kann eine Anpassung in Anhang II des Protokolls
 vorschlagen, um ihren Namen zusammen mit Emissionswerten, Obergrenzen für
+11
+
+0.814.324
+
+Schutz des ökologischen Gleichgewichts
+
 Schwefelemissionen und dem Vomhundertsatz der Emissionsverringerungen einfügen zu lassen.
 2. Diese vorgeschlagenen Änderungen und Anpassungen werden dem Exekutivsekretär der Kommission schriftlich vorgelegt, der sie an alle Vertragsparteien
 weiterleitet. Die Vertragsparteien erörtern die vorgeschlagenen Änderungen und
@@ -609,13 +600,6 @@ wird für die Vertragspartei mit Hinterlegung einer Annahmeurkunde beim Verwahre
 6. Anpassungen in Anhang II bedürfen der einvernehmlichen Annahme durch die
 auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien; sie werden für
 alle Vertragsparteien dieses Protokolls am neunzigsten Tag nach dem Zeitpunkt
-
-12
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-0.814.324
-
 wirksam, zu dem der Exekutivsekretär der Kommission den betreffenden Vertragsparteien die Annahme der Anpassung schriftlich notifiziert hat.
 Art. 12
 
@@ -623,18 +607,18 @@ Unterzeichnung
 
 1. Dieses Protokoll liegt am 14. Juni 1994 in Oslo und danach bis zum 12. Dezember 1994 am Sitz der Vereinten Nationen in New York für die Mitgliedstaaten der
 Kommission, für Staaten, die in der Kommission nach Absatz 8 der Entschliessung
-36 (IV) des Wirtschafts- und Sozialrats vom 28. März 1947 beratenden Status
-haben, sowie für Organisationen der regionalen Wirtschaftsintegration, die von
-souveränen Staaten, die Mitglieder der Kommission sind, gebildet werden und für
-die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte
-in Angelegenheiten zuständig sind, die in den Geltungsbereich dieses Protokolls
-fallen, zur Unterzeichnung auf, vorausgesetzt, dass die betreffenden Staaten und
-Organisationen Vertragsparteien des Übereinkommens und in Anhang II aufgeführt
-sind.
+36 (IV) des Wirtschafts- und Sozialrats vom 28. März 1947 beratenden Status haben, sowie für Organisationen der regionalen Wirtschaftsintegration, die von souveränen Staaten, die Mitglieder der Kommission sind, gebildet werden und für die
+12
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
+
+0.814.324
+
+Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte in
+Angelegenheiten zuständig sind, die in den Geltungsbereich dieses Protokolls fallen,
+zur Unterzeichnung auf, vorausgesetzt, dass die betreffenden Staaten und Organisationen Vertragsparteien des Übereinkommens und in Anhang II aufgeführt sind.
 2. Solche Organisationen der regionalen Wirtschaftsintegration üben in Angelegenheiten, die in ihren Zuständigkeitsbereich fallen, in ihrem eigenen Namen die Rechte
-aus und nehmen die Pflichten wahr, die dieses Protokoll ihren Mitgliedstaaten
-überträgt. In diesen Fällen sind die Mitgliedstaaten dieser Organisationen nicht
-berechtigt, solche Rechte einzeln auszuüben.
+aus und nehmen die Pflichten wahr, die dieses Protokoll ihren Mitgliedstaaten überträgt. In diesen Fällen sind die Mitgliedstaaten dieser Organisationen nicht berechtigt, solche Rechte einzeln auszuüben.
 Art. 13
 
 Ratifikation, Annahme, Genehmigung und Beitritt
@@ -661,12 +645,7 @@ beim Verwahrer in Kraft.
 nach der Hinterlegung der sechzehnten Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunde dieses Protokoll ratifizieren, annehmen, genehmigen oder ihm
 beitreten, tritt das Protokoll am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde durch
 die betreffende Vertragspartei in Kraft.
-13
-
-0.814.324
 Art. 16
-
-Schutz des ökologischen Gleichgewichts
 
 Rücktritt
 
@@ -675,7 +654,13 @@ zu dem dieses Protokoll für sie in Kraft getreten ist, durch eine an den Verwah
 gerichtete schriftliche Notifikation von dem Protokoll zurücktreten. Der Rücktritt
 wird am neunzigsten Tag nach dem Eingang der Notifikation bei dem Verwahrer
 oder zu einem in der Rücktrittsnotifikation angegebenen späteren Zeitpunkt wirksam.
+
+13
+
+0.814.324
 Art. 17
+
+Schutz des ökologischen Gleichgewichts
 
 Verbindliche Wortlaute
 
@@ -688,7 +673,7 @@ Geschehen zu Oslo am 14. Juni 1994
 
 14
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.324
 Anhang I
@@ -1036,16 +1021,15 @@ Gemeinschaft
 
 Aufgrund des Beitritts Monacos ist diese Anpassung am 18. April 2002 in Kraft getreten.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.324
 
 Anmerkungen
 1
 Stellt eine Vertragspartei vor dem Jahr 2005 zu einem Zeitpunkt fest, dass sie wegen
-eines besonders harten Winters, eines besonders trockenen Sommers oder eines
-unvorhergesehenen kurzfristigen Kapazitätsverlustes im Energieversorgungssystem im
-Inland oder in einem Nachbarstaat nicht in der Lage ist, ihren Verpflichtungen aus diesem
+eines besonders harten Winters, eines besonders trockenen Sommers oder eines unvorhergesehenen kurzfristigen Kapazitätsverlustes im Energieversorgungssystem im Inland
+oder in einem Nachbarstaat nicht in der Lage ist, ihren Verpflichtungen aus diesem
 Anhang nachzukommen, so kann sie diese erfüllen, indem sie den Durchschnittswert ihrer
 jährlichen Schwefelemissionen in dem betreffenden Jahr, dem Vorjahr und dem folgenden Jahr ermittelt; jedoch darf der Emissionswert in einem einzigen Jahr die Obergrenze
 für Schwefelemissionen um nicht mehr als 20 % übersteigen.
@@ -1055,8 +1039,7 @@ melden.
 Bei Griechenland und Portugal stützen sich die angegebenen Vom-Hundert-Sätze der
 Emissionsverringerung auf die für das Jahr 2000 berechneten Obergrenzen.
 3
-Die Zahlen für Monaco wurden anlässlich der 19. Session des Exekutivorgans
-angenommen.
+Die Zahlen für Monaco wurden anlässlich der 19. Session des Exekutivorgans angenommen.
 4
 Europäischer Teil innerhalb des Anwendungsgebiets des EMEP.
 
@@ -1075,15 +1058,14 @@ Das folgende SOMA wird für die Zwecke dieses Protokolls angegeben:
 SOMA Südost-Kanada
 Es handelt sich um eine Fläche von 1 Million km2, die folgendes umfasst: sämtliche
 Gebiete der Provinzen Prince-Edward-Island, Neuschottland und New Brunswick,
-das gesamte Gebiet der Provinz Quebec südlich einer geraden Linie zwischen
-Havre–St. Pierre an der Nordküste des St.-Lorenz-Golfs und dem Punkt, an dem die
-Grenze Quebec/Ontario auf die Küstenlinie der James-Bucht trifft, sowie das gesamte Gebiet der Provinz Ontario südlich einer geraden Linie zwischen dem Punkt, an
-dem die Grenze Ontario/Quebec die Küstenlinie der James-Bucht schneidet, und
+das gesamte Gebiet der Provinz Quebec südlich einer geraden Linie zwischen Havre–St. Pierre an der Nordküste des St.-Lorenz-Golfs und dem Punkt, an dem die
+Grenze Quebec/Ontario auf die Küstenlinie der James-Bucht trifft, sowie das gesamte Gebiet der Provinz Ontario südlich einer geraden Linie zwischen dem Punkt,
+an dem die Grenze Ontario/Quebec die Küstenlinie der James-Bucht schneidet, und
 dem Fluss Nipigon in der Nähe des Nordufers des Oberen Sees.
 
 18
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.324
 Anhang IV
@@ -1100,14 +1082,7 @@ Kosten der Technologien zur Bekämpfung der Emissionen, die in amtlichen Unterla
 3. Sofern nichts anderes angegeben ist, beruhen die aufgeführten Massnahmen zur
 Emissionsverringerung in den meisten Fällen auf der in mehreren Jahren gewonnenen praktischen Erfahrung und gelten als die am besten eingeführten und wirtschaftlich günstigsten verfügbaren Technologien. Allerdings machen die sich fortlaufend
 erweiternden Erfahrungen mit emissionsarmen Massnahmen und Technologien in
-neuen
-Anlagen
-sowie
-Nachrüstung
-bestehender
-Anlagen
-eine
-regelmässige Überprüfung dieses Anhangs erforderlich.
+neuen Anlagen sowie Nachrüstung bestehender Anlagen eine regelmässige Überprüfung dieses Anhangs erforderlich.
 4. Der Anhang führt zwar eine Reihe von Massnahmen und Technologien in einer
 grossen Bandbreite von Kosten und Leistungen auf, doch kann er nicht als vollständige Liste der Emissionsbekämpfungsmöglichkeiten betrachtet werden. Überdies
 hängt die Entscheidung für die Bekämpfungsmassnahmen und -technologien im
@@ -1158,24 +1133,23 @@ Gewinnung, Verarbeitung und Verteilung fossiler Brennstoffe;
 vi) Abfallbehandlung und -entsorgung, z. B. thermische Behandlung kommunaler und industrieller Abfälle.
 8. Die Gesamtdaten (1990) für die ECE-Region zeigen, dass ca. 88 % der gesamten
 Schwefelemissionen aus Verbrennungsverfahren (20 % aus industrieller Verbrennung), 5 % aus Produktionsprozessen und 7 % aus Ölraffinerien stammen. In vielen
-Ländern ist der Kraftwerkesektor die Hauptquelle der Schwefelemissionen. In
-einigen Ländern ist der Industriesektor (einschliesslich Raffinerien) ebenfalls eine
+Ländern ist der Kraftwerkesektor die Hauptquelle der Schwefelemissionen. In einigen Ländern ist der Industriesektor (einschliesslich Raffinerien) ebenfalls eine
 bedeutende Quelle dieser Emissionen. Zwar sind die Emissionen aus Raffinerien in
 der ECE-Region verhältnismässig gering, doch sind deren Auswirkungen auf die
 Schwefelemissionen aus anderen Quellen erheblich wegen des Schwefels in den
 Ölprodukten. Im allgemeinen verbleiben 60 % des in den Rohprodukten vorhandenen Schwefels in den Endprodukten, 30 % werden als Elementarschwefel zurückgewonnen und 10 % aus den Raffinerieschornsteinen ausgestossen.
 
-20
-
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
-
-0.814.324
-
 III. Allgemeine Möglichkeiten zur Verringerung
 der bei der Verbrennung entstehenden Schwefelemissionen:
 9. Zur Verringerung der Schwefelemissionen sind folgende allgemeine Möglichkeiten vorhanden:
 
+20
+
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
+
 8
+
+0.814.324
 
 i)
 
@@ -1193,9 +1167,7 @@ Technische Möglichkeiten:
 a) Brennstoffumstellung
 Die bei der Verbrennung erzeugten Schwefelemissionen sind unmittelbar auf den Schwefelgehalt des verwendeten Brennstoffs zurückzuführen. Eine Brennstoffumstellung (z. B. von schwefelreicher auf schwefelarme Kohle und/oder flüssige Brennstoffe oder von Kohle auf Gas)
 führt zu geringeren Schwefelemissionen, doch kann es gewisse Einschränkungen geben, wie etwa durch die Verfügbarkeit schwefelarmer
-Brennstoffe und die Anpassungsfähigkeit vorhandener Verbrennungssysteme an unterschiedliche Brennstoffe. In vielen ECE-Ländern werden derzeit einige Kohle- oder Ölverbrennungsanlagen durch gasbefeuerte Verbrennungsanlagen ersetzt. Mit zwei unterschiedlichen
-Brennstoffen zu betreibende Anlagen können die Brennstoffumstellung
-erleichtern.
+Brennstoffe und die Anpassungsfähigkeit vorhandener Verbrennungssysteme an unterschiedliche Brennstoffe. In vielen ECE-Ländern werden derzeit einige Kohle- oder Ölverbrennungsanlagen durch gasbefeuerte Verbrennungsanlagen ersetzt. Mit zwei unterschiedlichen Brennstoffen zu betreibende Anlagen können die Brennstoffumstellung erleichtern.
 b) Brennstoffreinigung
 Die Reinigung von Erdgas entspricht dem Stand der Technik und wird
 weitgehend aus betrieblichen Gründen angewandt.
@@ -1205,6 +1177,8 @@ Die Entschwefelung flüssiger Brennstoffe (leichte und mittlere Fraktion) ist eb
 Die Entschwefelung schwerer Fraktionen ist technisch möglich, doch
 sollten die Rohöleigenschaften nicht ausser Betracht gelassen werden.
 Die Entschwefelung der Rückstände aus der atmosphärischen Destillation (Rückstände aus atmosphärischen Rohöldestinationsanlagen) zur
+Herstellung von schwefelarmem Brennstofföl wird jedoch nicht gemeinhin angewandt; die Verarbeitung schwefelarmer Rohöle ist deshalb für gewöhnlich vorzuziehen. Hydrokracken und Technologien zur
+Brennstoffumwandlung sind ausgereift und verbinden einen hohen Entschwefelungsgrad mit einer erhöhten Ausbeute an Leichtprodukten. Die
 
 Die Möglichkeiten unter Ziffer i Buchstaben a und b sind in die Energiestruktur und
 -politik einer Vertragspartei des Übereinkommens integriert. Der Stand der Umsetzung,
@@ -1216,8 +1190,6 @@ die Wirksamkeit und die Kosten pro Sektor sind hier nicht berücksichtigt.
 
 Schutz des ökologischen Gleichgewichts
 
-Herstellung von schwefelarmem Brennstofföl wird jedoch nicht gemeinhin angewandt; die Verarbeitung schwefelarmer Rohöle ist deshalb für gewöhnlich vorzuziehen. Hydrokracken und Technologien zur
-Brennstoffumwandlung sind ausgereift und verbinden einen hohen Entschwefelungsgrad mit einer erhöhten Ausbeute an Leichtprodukten. Die
 Anzahl der Raffinerien mit fortschrittlichen Konversionsanlagen ist
 noch gering. Diese Raffinerien gewinnen charakteristischerweise 80–
 90 % des eingesetzten Schwefels zurück und wandeln sämtliche Reststoffe in Leichtprodukte oder andere vermarktbare Produkte um. Für
@@ -1261,28 +1233,30 @@ Voraussichtliche künftige Werte
 <1 (Küstenbereiche)
 <2 (Hohe See)
 
-Durch Reinigung von Steinkohle mit den derzeit verfügbaren Technologien können ca. 50 % des anorganischen Schwefels (je nach den
-Eigenschaften der Kohle), jedoch kein organischer Schwefel zurückgewonnen werden. Zur Zeit werden wirksamere Technologien entwickelt, die jedoch höhere Investitionen und Kosten erfordern. Demzufolge ist die Wirksamkeit der Entschwefelung durch Kohlereinigung im
-Vergleich zur Rauchgasentschwefelung begrenzt. Es kann länderspezifische Optimierungspotentiale für die beste Kombination aus Brennstoffreinigung und Rauchgasreinigung geben.
+Durch Reinigung von Steinkohle mit den derzeit verfügbaren Technologien können ca. 50 % des anorganischen Schwefels (je nach den Eigenschaften der Kohle), jedoch kein organischer Schwefel zurückgewonnen werden. Zur Zeit werden wirksamere Technologien entwickelt, die
+jedoch höhere Investitionen und Kosten erfordern. Demzufolge ist die
+Wirksamkeit der Entschwefelung durch Kohlereinigung im Vergleich
+zur Rauchgasentschwefelung begrenzt. Es kann länderspezifische Optimierungspotentiale für die beste Kombination aus Brennstoffreinigung
+und Rauchgasreinigung geben.
 Moderne Verbrennungstechnologien
 Zu den Verbrennungstechnologien mit verbessertem thermischem Wirkungsgrad und verringerten Schwefelemissionen gehören folgende:
 Wirbelschichtfeuerung, stationäre Wirbelschichtfeuerung, zirkulierende
 Wirbelschichtfeuerung und Druckwirbelschichtfeuerung; Gas- und
 Dampfturbinenprozess mit integrierter Brennstoffvergasung und kombiniertem Gas- und Dampfturbinenprozess.
 Stationäre Verbrennungsturbinen können in die Feuerungssysteme bei
-konventionellen Kraftwerken integriert werden, wodurch der Gesamtwirkungsgrad um 5–7 % erhöht werden kann, was z. B. zu einer
-beträchtlichen Verringerung der SO2-Emissionen führt. Allerdings wer-
+konventionellen Kraftwerken integriert werden, wodurch der Gesamtwirkungsgrad um 5–7 % erhöht werden kann, was z. B. zu einer beträchtlichen Verringerung der SO2-Emissionen führt. Allerdings werden
+grundlegende Veränderungen an der bestehenden Feuerungsanlage erforderlich.
+Die Wirbelschichtfeuerung ist eine Verbrennungstechnologie für Steinkohle und Braunkohle, die aber auch andere feste Brennstoffe wie etwa
+Petrolkoks und minderwertige Brennstoffe wie etwa Abfall, Torf und
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 d)
 
+e)
+
 0.814.324
 
-den grundlegende Veränderungen an der bestehenden Feuerungsanlage
-erforderlich.
-Die Wirbelschichtfeuerung ist eine Verbrennungstechnologie für Steinkohle und Braunkohle, die aber auch andere feste Brennstoffe wie etwa
-Petrolkoks und minderwertige Brennstoffe wie etwa Abfall, Torf und
 Holz verbrennen kann. Die Emissionen können zusätzlich durch eine in
 das System integrierte Verbrennungsregelung verringert werden, indem
 dem Schichtmaterial Kalk/Kalkstein beigegeben wird. Die gesamte installierte Leistung der Wirbelschichtfeuerung beträgt etwa 30 000
@@ -1291,8 +1265,7 @@ Schwierigkeiten verursachen; eine Weiterentwicklung ist deshalb erforderlich.
 Zum Verfahren des Gas- und Dampfturbinenprozesses mit integrierter
 Brennstoffvergasung gehört eine Kohlevergasung und ein Kombiprozess mit einer Gas- und Dampfturbine. Die vergaste Kohle wird in der
 Verbrennungskammer der Gasturbine verbrannt. Die Begrenzung der
-Schwefelemissionen wird durch eine dem Stand der Technik entsprechende Rohgasreinigungsanlage für den Gasturbineneintrittsstrom erreicht. Diese Technologie gibt es auch für Schwerölrückstände und
-Bitumenemulsionen. Die installierte Leistung beträgt derzeit ca.
+Schwefelemissionen wird durch eine dem Stand der Technik entsprechende Rohgasreinigungsanlage für den Gasturbineneintrittsstrom erreicht. Diese Technologie gibt es auch für Schwerölrückstände und Bitumenemulsionen. Die installierte Leistung beträgt derzeit ca.
 1000 MWel, (5 Anlagen).
 Kraftwerke mit kombinierter Gas- und Dampfturbinentechnik, die Erdgas als Brennstoff mit einer Energieeffizienz von ca. 48 bis 52 % verwenden, befinden sich derzeit in der Planung.
 Änderungen der Verfahren und der Art der Verbrennung
@@ -1306,19 +1279,16 @@ thermische Leistung gesenkt wird, das Verhältnis Ca/S hoch und die
 Schwefelrückhaltung gering ist. Schwierigkeiten bei der Weiterverwendung der Abfallprodukte müssen ebenfalls berücksichtigt werden,
 so dass diese Lösung gewöhnlich nur als Zwischenmassnahme und für
 kleinere Anlagen genutzt werden soll (Tabelle 2).
-
+Rauchgasentschwefelungsverfahren
+Diese Verfahren zielen auf die Abscheidung der bereits gebildeten
+Schwefeloxide ab und werden auch als Sekundärmassnahmen bezeichnet. Abgasreinigungstechnologien nach dem Stand der Technik basieren alle auf der Entfernung des Schwefels durch nasse, trockene, halbtrockene und katalytische chemische Prozesse.
+Um ein möglichst wirksames Programm zur Verringerung von Schwefelemissionen zu erreichen, das über die unter Ziffer i genannten Massnahmen hinausgeht, soll eine Kombination der unter Ziffer ii aufgeführten technologischen Möglichkeiten ins Auge gefasst werden.
 23
 
 0.814.324
 
 Schutz des ökologischen Gleichgewichts
 
-e)
-
-Rauchgasentschwefelungsverfahren
-Diese Verfahren zielen auf die Abscheidung der bereits gebildeten
-Schwefeloxide ab und werden auch als Sekundärmassnahmen bezeichnet. Abgasreinigungstechnologien nach dem Stand der Technik basieren alle auf der Entfernung des Schwefels durch nasse, trockene, halbtrockene und katalytische chemische Prozesse.
-Um ein möglichst wirksames Programm zur Verringerung von Schwefelemissionen zu erreichen, das über die unter Ziffer i genannten Massnahmen hinausgeht, soll eine Kombination der unter Ziffer ii aufgeführten technologischen Möglichkeiten ins Auge gefasst werden.
 In einigen Fällen können die Optionen zur Verringerung von Schwefelemissionen auch zu einer Verringerung der Emissionen von CO2, NOX
 und anderen verunreinigenden Stoffen führen.
 Bei öffentlichen Kraftwerken, Anlagen mit Kraftwärmekopplung und
@@ -1326,8 +1296,8 @@ Fernwärmeanlagen werden u.a. folgende Rauchgasentschwefelungsverfahren angewend
 (trocken); Wellman-Lord-Ver-fahren; Ammoniakwaschverfahren und
 kombinierte NOX-SOX-Abgasreinigung (Aktivkohleverfahren und
 kombinierte katalytische NOX/SOX-Abgasreinigung). Im Sektor Stromerzeugung umfassen die Kalk/Kalkstein-Verfahren und die Sprühabsorption 85 % beziehungsweise 10 % der installierten Anlagenkapazität.
-Einige neue Rauchgasentschwefelungsverfahren, wie z. B. die Elektronenstrahlver-fahren und das Verfahren Mark 13A, befinden sich noch
-in der Erprobungsphase.
+Einige neue Rauchgasentschwefelungsverfahren, wie z. B. die Elektronenstrahlverfahren und das Verfahren Mark 13A, befinden sich noch in
+der Erprobungsphase.
 Tabelle 2 zeigt den Wirkungsgrad der oben genannten Sekundärmassnahmen; die Zahlen beruhen auf praktischen Erfahrungen, die in zahlreichen in Betrieb befindlichen Anlagen gewonnen wurden. Die installierte Leistung und die mögliche Leistungsspanne sind ebenfalls
 angegeben. Trotz vergleichbarer Eigenschaften einiger Technologien
 zur Bekämpfung von Schwefelemissionen können orts- oder anlagenspezifische Bedingungen zum Ausschluss einer bestimmten Technik
@@ -1469,7 +1439,7 @@ Tabelle 2
 Emissionen von Schwefeloxiden, die durch den Einsatz technologischer Optionen bei mit fossilen Brennstoffen
 betriebenen Kesseln erreicht wurden
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 <400
 <1,1
@@ -1611,18 +1581,17 @@ Kombinierte Katalyse1
 27
 
 Anmerkungen
-1 Bei hohem Schwefelgehalt im Brennstoff muss die Reinigungsleistung angepasst werden. Diese Möglichkeit kann jedoch verfahrensspezifisch sein.
-Die Verfügbarkeit solcher Verfahren liegt gewöhnlich bei 95 %
+1 Bei hohem Schwefelgehalt im Brennstoff muss die Reinigungsleistung angepasst werden. Diese Möglichkeit kann jedoch verfahrensspezifisch sein. Die Verfügbarkeit solcher Verfahren liegt gewöhnlich bei 95 %
 2 Begrenzte Anwendbarkeil bei stark schwefelhaltigen Brennstoffen.
 3 Emissionen in mg/m3 (Normaldruck und -temperatur), trocken, 6 % Sauerstoff bei festen Brennstoffen, 3 % Sauerstoff bei flüssigen Brennstoffen.
-4 Der Umwandlungsfaktor hängt von den Eigenschaften des Brennstoffs, dem spezifischen Brenngasvolumen und dem Wirkungsgrad des Kessels ab
-(verwendete Umwandlungsfaktoren (m3/kWhel, Wirkungsgrad: 36 %); Steinkohle: 3,50; Braunkohle: 4,20; Schweröl: 2,80).
+4 Der Umwandlungsfaktor hängt von den Eigenschaften des Brennstoffs, dem spezifischen Brenngasvolumen und dem Wirkungsgrad des Kessels ab (verwendete
+Umwandlungsfaktoren (m3/kWhel, Wirkungsgrad: 36 %); Steinkohle: 3,50; Braunkohle: 4,20; Schweröl: 2,80).
 5 Die spezifischen Investitionskosten beziehen sich auf eine kleine Auswahl von Anlagen.
 6 Die spezifischen Investitionskosten umfassen auch Entstickungsprozesse.
-Die Tabelle wurde insbesondere für grosse Feuerungsanlagen im öffentlichen Sektor zusammengestellt. Die Bekämpfungsmöglichkeiten sind jedoch auch auf
-andere Sektoren mit ähnlichen Abgasen anwendbar.
+Die Tabelle wurde insbesondere für grosse Feuerungsanlagen im öffentlichen Sektor zusammengestellt. Die Bekämpfungsmöglichkeiten sind jedoch auch auf andere
+Sektoren mit ähnlichen Abgasen anwendbar.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.324
 
@@ -1699,7 +1668,7 @@ Eine Überwachung des Schwefel-Natrium-Verhältnisses ist erforderlich,
 d. h. Beseitigung von Schwefel in Form neutraler Salze und Zugabe von schwefelfreiem
 Natriumgemisch.
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 0.814.324
 
@@ -1740,9 +1709,8 @@ VI. Überwachung und Berichterstattung
 der Luftverunreinigung ergriffenen Massnahmen gehören gesetzliche und sonstige
 Vorschriften, positive und negative wirtschaftliche Anreize sowie technologische
 Anforderungen (beste verfügbare Technologie).
-18. Im allgemeinen werden Emissionsnormen für jede Emissionsquelle nach folgenden Kriterien festgelegt: Anlagengrösse, Betriebszustand, Verbrennungstechnologie, Brennstoffart und Alt- oder Neuanlage. Eine andere, ebenfalls benutzte
-Lösung besteht darin, für die Verringerung der gesamten Schwefelemissionen aus
-einer Gruppe von Quellen Ziele zu setzen und die Entscheidung zu ermöglichen, wo
+18. Im allgemeinen werden Emissionsnormen für jede Emissionsquelle nach folgenden Kriterien festgelegt: Anlagengrösse, Betriebszustand, Verbrennungstechnologie, Brennstoffart und Alt- oder Neuanlage. Eine andere, ebenfalls benutzte Lösung besteht darin, für die Verringerung der gesamten Schwefelemissionen aus einer
+Gruppe von Quellen Ziele zu setzen und die Entscheidung zu ermöglichen, wo
 Massnahmen zum Erreichen dieser Ziele zu treffen sind (Bubblekonzept).
 19. Anstrengungen zur Verringerung der Schwefelemissionen auf die in den nationalen Gesetzen festgelegten Werte sind durch ein ständiges Überwachungs- und
 Berichterstattungssystem zu kontrollieren und den Überwachungsbehörden zu
@@ -1795,7 +1763,7 @@ betrifft auch den Ort der Messung innerhalb des Systems.
 
 0.814.324
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
 Anhang V
 
@@ -1890,16 +1858,16 @@ Schutz des ökologischen Gleichgewichts
 
 Anmerkungen
 1
-Als Richtschnur für Anlagen mit einer Mehrstoff-Verbrennungsanlage, in der gleichzeitig zwei oder mehr verschiedene Brennstoffe eingesetzt werden, setzen die
-zuständigen Behörden Emissionsgrenzwerte fest unter Berücksichtigung der für jeden
-einzelnen Brennstoff gültigen Emissionsgrenzwert in Spalte ii, der von jedem einzelnen
-Brennstoff erzeugten Feuerungswärmeleistung und, bei Raffinerien, der jeweiligen
-anlagenspezifischen Merkmale. Bei Raffinerien darf solch ein kombinierter Grenzwert
-unter keinen Umständen 1700 mg SO2/Nm3 übersteigen.
+Als Richtschnur für Anlagen mit einer Mehrstoff-Verbrennungsanlage, in der gleichzeitig
+zwei oder mehr verschiedene Brennstoffe eingesetzt werden, setzen die zuständigen
+Behörden Emissionsgrenzwerte fest unter Berücksichtigung der für jeden einzelnen
+Brennstoff gültigen Emissionsgrenzwert in Spalte ii, der von jedem einzelnen Brennstoff
+erzeugten Feuerungswärmeleistung und, bei Raffinerien, der jeweiligen anlagenspezifischen Merkmale. Bei Raffinerien darf solch ein kombinierter Grenzwert unter keinen
+Umständen 1700 mg SO2/Nm3 übersteigen.
 Insbesondere gelten die Grenzwerte nicht für folgende Anlagen:
 – Anlagen, in denen die Verbrennungsprodukte zur direkten Erwärmung, Trocknung
-oder zu anderen Behandlungsmethoden von Gegenständen oder Materialien,
-z. B. Nachwärmöfen. Öfen zur Wärmebehandlung, verwendet werden;
+oder zu anderen Behandlungsmethoden von Gegenständen oder Materialien,z. B.
+Nachwärmöfen. Öfen zur Wärmebehandlung, verwendet werden;
 – Nachverbrennungsanlagen, d. h. jeder technische Apparat zur Reinigung von Abgasen
 durch Verbrennung, der nicht als unabhängige Verbrennungsanlage betrieben wird;
 – Anlagen zur Wiedergewinnung von Katalysatoren zum Kracken;
@@ -1909,11 +1877,12 @@ durch Verbrennung, der nicht als unabhängige Verbrennungsanlage betrieben wird;
 – Winderhitzer;
 – Abfallverbrennungsanlagen;
 – Anlagen, die durch Diesel-, Benzin- und Gasmotoren oder durch Gasturbinen angetrieben werden, ungeachtet des verwendeten Brennstoffs.
-In dem Fall, dass eine Vertragspartei aufgrund des hohen Schwefelgehalts in den einheimischen festen oder flüssigen Brennstoffen die in Spalte ii festgelegten Emissionsgrenzwerte nicht einhalten kann, kann sie die in Spalte iii festgelegten Entschwefelungsraten oder einen Höchstgrenzwert von 800 mg SO2/Nm3 (vorzugsweise jedoch nicht
-mehr als 650 mg SO2/Nm3) anwenden. Die Vertragspartei meldet dem Durchführungsausschuss eine solche Anwendung in dem Kalenderjahr, in dem sie erfolgt.
-Werden zwei oder mehr einzelne neue Anlagen derart errichtet, dass unter Berücksichtigung der technischen und wirtschaftlichen Faktoren ihre Abgase nach Ansicht der
-zuständigen Behörden durch einen gemeinsamen Schornstein ausgestossen werden
-können, so wird eine solche Gesamtanlage als eine Einheit betrachtet.
+In dem Fall, dass eine Vertragspartei aufgrund des hohen Schwefelgehalts in den einheimischen festen oder flüssigen Brennstoffen die in Spalte ii festgelegten Emissionsgrenzwerte nicht einhalten kann, kann sie die in Spalte iii festgelegten Entschwefelungsraten
+oder einen Höchstgrenzwert von 800 mg SO2/Nm3 (vorzugsweise jedoch nicht mehr als
+650 mg SO2/Nm3) anwenden. Die Vertragspartei meldet dem Durchführungsausschuss
+eine solche Anwendung in dem Kalenderjahr, in dem sie erfolgt.
+Werden zwei oder mehr einzelne neue Anlagen derart errichtet, dass unter Berücksichtigung der technischen und wirtschaftlichen Faktoren ihre Abgase nach Ansicht der zuständigen Behörden durch einen gemeinsamen Schornstein ausgestossen werden können, so
+wird eine solche Gesamtanlage als eine Einheit betrachtet.
 2
 mg SO2/Nm3 wird bei einer Temperatur von 273° K und einem Druck von 101,3 kPa
 nach Abzug des Wasserdampfgehalts bestimmt.
@@ -1922,9 +1891,9 @@ nach Abzug des Wasserdampfgehalts bestimmt.
 
 0.814.324
 
-Weiträumige grenzüberschreitende Luftverunreinigung – Prot.
+Weiträumige grenzüberschreitende Luftverunreinigung. Prot.
 
-Geltungsbereich am 9. Juli 200710
+Geltungsbereich am 19. Januar 201110
 Vertragsstaaten
 
 Ratifikation
@@ -1936,8 +1905,7 @@ Belgien
 Bulgarien*
 Dänemarka
 Deutschland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland
 Frankreich
 Griechenland
@@ -1946,7 +1914,9 @@ Italien
 Kanada
 Kroatien
 Liechtenstein
+Litauen
 Luxemburg
+Mazedonien
 Monaco
 Niederlande*b
 Norwegen
@@ -1970,15 +1940,6 @@ Zypern
 1997
 3. Juni
 1998
-
-6. Februar
-2001
-3. Oktober
-2005
-5. August
-1998
-1. September 1998
-
 24. April
 1998
 8. Juni
@@ -1995,8 +1956,12 @@ Zypern
 1999
 27. August
 1997
+22. April
+2008 B
 14. Juni
 1996
+10. März
+2010 B
 9. April
 2002 B
 30. Mai
@@ -2025,6 +1990,13 @@ Zypern
 26. April
 2006 B
 
+6. Februar
+2001
+3. Oktober
+2005
+5. August
+1998
+1. September 1998
 5. August
 1998
 6. September 1998
@@ -2040,8 +2012,12 @@ Zypern
 1999
 5. August
 1998
+21. Juli
+2008
 5. August
 1998
+8. Juni
+2010
 8. Juli
 2002
 5. August
@@ -2078,15 +2054,15 @@ b
 
 10
 
-Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und
-englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+http://treaties.un.org/Home.aspx eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Das Protokoll findet keine Anwendung auf die Färöer Inseln und Grönland.
 Für das Königreich in Europa.
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 2003 336, 2007 4775 und 2011 699. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 33
 
