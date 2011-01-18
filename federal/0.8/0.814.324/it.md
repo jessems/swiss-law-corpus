@@ -4,8 +4,8 @@ sr: "0.814.324"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/465"
 title: "Protocollo del 14 giugno 1994 alla Convenzione del 1979 sull'inquinamento atmosferico transfrontaliero a lunga distanza, relativo all'ulteriore riduzione delle emissioni di zolfo (con allegati)"
 lang: "it"
-version: "2007-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/20070709/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-20070709-it-pdf-a.pdf"
+version: "2011-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/465/20110119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-465-20110119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 22 settembre 19972
 Ratificato dalla Svizzera con strumento depositato il 23 gennaio 1998
 Entrato in vigore per la Svizzera il 5 agosto 1998
 
-(Stato 9 luglio 2007)
+(Stato 19 gennaio 2011)
 
 Le Parti alla presente Convenzione,
 decise ad attuare la Convenzione sull’inquinamento atmosferico transfrontaliero a
@@ -112,7 +112,8 @@ per «Convenzione» si intende la Convenzione sull’inquinamento atmosferico tr
 RS 0.814.01
 RS 0.814.321
 
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
@@ -173,8 +174,7 @@ espresse in chilotonnellate di anidride solforosa (o diossido di zolfo)
 provenienti dalle navi utilizzate per i trasporti internazionali fuori dalle acque territoriali;
 13. per «combustibile» si intende ogni sostanza combustibile, solida, liquida o
 gassosa, ad eccezione dei rifiuti domestici e dei rifiuti tossici o pericolosi;
-14. per «fonte fissa di combustione» si intende ogni apparecchio tecnico o
-gruppo di apparecchi ubicati nello stesso luogo e che emettono o sono in
+
 6
 
 RS 0.814.322
@@ -185,6 +185,8 @@ RS 0.814.322
 
 Protezione dell’equilibrio ecologico
 
+14. per «fonte fissa di combustione» si intende ogni apparecchio tecnico o
+gruppo di apparecchi ubicati nello stesso luogo e che emettono o sono in
 grado di emettere gas residuali mediante un camino comune, nei quali
 avviene l’ossidazione dei combustibili per utilizzare il calore prodotto;
 15. per «nuova grande fonte fissa di combustione» si intende ogni fonte fissa di
@@ -220,15 +222,16 @@ Obblighi fondamentali
 1. Le Parti contraenti controllano e riducono le emissioni di zolfo al fine di proteggere la salute e l’ambiente da ogni effetto nocivo, in particolare dall’acidificazione, e
 di vigilare, in ogni modo possibile, senza che ne conseguano costi eccessivi, affinché
 i depositi dei composti ossidati dello zolfo non superino a lungo termine i carichi
-critici relativi allo zolfo espressi, nell’allegato I, in depositi critici, tenuto conto delle
-conoscenze scientifiche attuali.
 
 4
 
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
+critici relativi allo zolfo espressi, nell’allegato I, in depositi critici, tenuto conto delle
+conoscenze scientifiche attuali.
 2. In un primo tempo, le Parti contraenti devono, almeno, ridurre e stabilizzare le
 loro emissioni di zolfo annuali rispettando i tempi e i livelli specificati nell’allegato II.
 3. Inoltre, ogni Parte contraente:
@@ -289,14 +292,14 @@ d’emissione restrittivi almeno quanto quelli specificati nell’allegato V;
 b)
 
 applicare, entro il 1° luglio 2004, possibilmente senza che ciò comporti costi
-eccessivi, valori limite d’emissione restrittivi almeno quanto quelli specificati nell’allegato V, alle grandi fonti fisse di combustione esistenti con una potenza superiore a 500 MWth, tenendo conto della durata utile rimanente di un
-impianto, calcolata a decorrere dalla data di entrata in vigore del presente
-5
+eccessivi, valori limite d’emissione restrittivi almeno quanto quelli specifica5
 
 0.814.324
 
 Protezione dell’equilibrio ecologico
 
+ti nell’allegato V, alle grandi fonti fisse di combustione esistenti con una potenza superiore a 500 MWth, tenendo conto della durata utile rimanente di un
+impianto, calcolata a decorrere dalla data di entrata in vigore del presente
 Protocollo, oppure applicare limiti d’emissione equivalenti o altre disposizioni adeguate, a condizione che permettano di raggiungere i tetti per le emissioni di zolfo specificati nell’allegato II, per avvicinarsi, in seguito, ai carichi critici indicati nell’allegato I; e applicare entro il 1° luglio 2004 i valori
 limite d’emissione o i limiti d’emissione alle grandi fonti fisse di combustione esistenti con una potenza fra 50 e 500 MWth, ispirandosi all’allegato V;
 c)
@@ -324,6 +327,9 @@ Scambio di tecnologia
 pratiche nazionali, lo scambio di tecnologie e di tecniche, comprese quelle che
 permettono d’aumentare l’efficacia energetica, lo sfruttamento delle energie rinnovabili e il trattamento dei combustibili a basso tenore di zolfo al fine di ridurre le
 emissioni di zolfo, promuovendo in particolare:
+
+6
+
 a)
 
 lo scambio commerciale delle tecnologie disponibili;
@@ -340,15 +346,13 @@ d)
 
 la concessione di assistenza tecnica.
 
-2. Per promuovere le attività specificate nel paragrafo 1 del presente articolo, le
-Parti contraenti creano le condizioni favorevoli facilitando i contatti e la cooperazione fra le organizzazioni e le persone competenti che, tanto nel settore privato quanto
-
-6
-
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
+2. Per promuovere le attività specificate nel paragrafo 1 del presente articolo, le
+Parti contraenti creano le condizioni favorevoli facilitando i contatti e la cooperazione fra le organizzazioni e le persone competenti che, tanto nel settore privato quanto
 in quello pubblico, sono in grado di fornire tecnologia, servizi di ricerca e
 d’ingegneria, materiale o mezzi finanziari.
 3. Entro sei mesi dall’entrata in vigore del presente Protocollo, le Parti contraenti
@@ -409,14 +413,14 @@ che le Parti contraenti adotteranno nel quadro di una sessione dell’Organo ese
 Se necessario i termini di questa decisione saranno rivisti per determinare ogni
 elemento supplementare relativo alla forma e/o al contenuto delle informazioni da
 comunicare.
-2. Ogni Parte contraente situata nella zona geografica d’attività dell’EMEP comunica a quest’ultimo, attraverso il Segretario esecutivo della Commissione che funge da
-intermediario, a intervalli stabiliti dall’Organo direttivo dell’EMEP e approvati dalle
 7
 
 0.814.324
 
 Protezione dell’equilibrio ecologico
 
+2. Ogni Parte contraente situata nella zona geografica d’attività dell’EMEP comunica a quest’ultimo, attraverso il Segretario esecutivo della Commissione che funge da
+intermediario, a intervalli stabiliti dall’Organo direttivo dell’EMEP e approvati dalle
 Parti contraenti in occasione di una sessione dell’Organo esecutivo, informazioni
 relative ai livelli delle emissione di zolfo, sulla base della risoluzione temporale e
 spaziale specificata dall’Organo direttivo dell’EMEP.
@@ -470,21 +474,23 @@ comprensione degli effetti più generali che le emissioni di zolfo hanno sulla
 salute, sull’ambiente, in particolare l’acidificazione, e sui materiali, compresi i monumenti di significato storico e culturale, tenendo conto della relazione tra gli ossidi di zolfo, gli ossidi d’azoto, l’ammoniaca, i composti organici
 volatili e l’ozono troposferico;
 
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
+
+0.814.324
+
 e)
 
 tecnologie di riduzione delle emissioni e tecnologie e tecniche adeguate per
 permettere una maggiore efficacia energetica, i risparmi energetici e lo sfruttamento delle energie rinnovabili;
 
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
-
 f)
-
-Art. 7
-
-0.814.324
 
 valutazione economica dei vantaggi risultanti dalla riduzione delle emissioni
 di zolfo per l’ambiente e la salute pubblica.
+
+Art. 7
+
 Rispetto delle disposizioni
 
 1. È istituito un Comitato d’applicazione incaricato d’esaminare se il presente
@@ -522,15 +528,14 @@ b)
 
 per gli esami va tenuto conto delle informazioni scientifiche più aggiornate
 disponibili relative all’acidificazione, in particolare di quelle relative al
-calcolo dei carichi critici, dei progressi tecnologici, dell’evoluzione della situazione economica e della misura in cui gli obblighi relativi al livello delle
-emissioni vengono rispettati;
-
 9
 
 0.814.324
 
 Protezione dell’equilibrio ecologico
 
+calcolo dei carichi critici, dei progressi tecnologici, dell’evoluzione della situazione economica e della misura in cui gli obblighi relativi al livello delle
+emissioni vengono rispettati;
 c)
 
 nel quadro di detti esami, ogni Parte contraente, i cui obblighi relativi ai tetti
@@ -581,15 +586,16 @@ pendente presso la Corte internazionale di Giustizia o il tribunale arbitrale, s
 che le Parti contraenti coinvolte non convengano altrimenti.
 5. Fatto salvo un accordo fra le Parti coinvolte in una controversia sullo strumento
 da adottare giusta il paragrafo 2, se, alla scadenza di un termine di dodici mesi a
-decorrere dalla data alla quale una Parte ha notificato alla Controparte l’esistenza di
-una controversia, le Parti coinvolte non hanno trovato un accordo per comporre la
-loro controversia utilizzando gli strumenti previsti dal paragrafo 1, la controversia
 10
 
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
+decorrere dalla data alla quale una Parte ha notificato alla Controparte l’esistenza di
+una controversia, le Parti coinvolte non hanno trovato un accordo per comporre la
+loro controversia utilizzando gli strumenti previsti dal paragrafo 1, la controversia
 diverrà oggetto di una procedura di conciliazione su domanda di una delle Parti
 coinvolte.
 6. Conformemente al paragrafo 5 è istituita una Commissione di conciliazione.
@@ -630,17 +636,18 @@ consenso delle Parti contraenti presenti in una sessione dell’Organo esecutivo
 emendamento relativo a uno dei detti allegati entra in vigore, per ogni Parte
 contraente che non ha fatto pervenire al Depositario la notifica conformemente alle
 disposizioni di cui al paragrafo 5, il novantesimo giorno a decorrere dalla data in cui
-il Segretario esecutivo della Commissione ne fa comunicazione, a condizione che
-detta notifica non sia stata inoltrata da almeno sedici Parti contraenti.
-5. Ogni Parte contraente che non può approvare l’emendamento di un allegato non
-contemplato dal paragrafo 3 più sopra lo notifica in forma scritta al Depositario
-entro novanta giorni a decorrere dalla data della comunicazione dell’adozione
+
 11
 
 0.814.324
 
 Protezione dell’equilibrio ecologico
 
+il Segretario esecutivo della Commissione ne fa comunicazione, a condizione che
+detta notifica non sia stata inoltrata da almeno sedici Parti contraenti.
+5. Ogni Parte contraente che non può approvare l’emendamento di un allegato non
+contemplato dal paragrafo 3 più sopra lo notifica in forma scritta al Depositario
+entro novanta giorni a decorrere dalla data della comunicazione dell’adozione
 dell’emendamento. Il Depositario informa senza indugio tutte le Parti contraenti
 della notifica ricevuta. Una Parte contraente può in ogni momento sostituire la
 notifica precedentemente data con l’accettazione e per detta Parte contraente
@@ -684,19 +691,20 @@ Depositario
 
 Gli strumenti di ratifica, d’accettazione, d’approvazione o di adesione sono depositati presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che
 svolge le funzioni di Depositario.
+12
+
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
+
 Art. 15
+
+0.814.324
 
 Entrata in vigore
 
 1. Il presente Protocollo entra in vigore il novantesimo giorno a decorrere dalla data
 di deposito presso il Depositario del sedicesimo strumento di ratifica, d’accettazione,
 d’approvazione o di adesione.
-12
-
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
-
-0.814.324
-
 2. Nei confronti di ogni Stato o organizzazione giusta il paragrafo 1 dell’articolo 12,
 che ratifica, accetta o approva il presente Protocollo, o vi aderisce, dopo il deposito
 del sedicesimo strumento di ratifica, d’accettazione, d’approvazione o d’adesione, il
@@ -739,7 +747,8 @@ Depositi critici di zolfo
 
 0.814.324
 
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 Allegato II
 
@@ -1101,9 +1110,11 @@ Le cifre relative a Monaco sono state adottate in occasione della diciannovesima
 dell’Organo esecutivo.
 Parte europea all’interno della zona dell’EMEP.
 
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
+
 Allegato III
 
 Zone di gestione degli ossidi di zolfo (ZGOS)
@@ -1159,7 +1170,8 @@ all’ambiente, in particolare, di evitare l’estensione dell’inquinamento ad
 
 18
 
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
@@ -1248,16 +1260,17 @@ leggere e medie).
 La desolforazione delle frazioni pesanti è tecnicamente fattibile, ma è
 necessario tenere conto anche delle proprietà del petrolio greggio. La
 desolforazione dei residui presenti nell’atmosfera (prodotti di base delle
-colonne d’unità di distillazione atmosferica del petrolio greggio) per ottenere un combustibile petrolifero a basso tenore di zolfo non è tuttavia
 
 I mezzi i) a) e b) sono parte integrante della struttura e della politica energetiche di una
 Parte alla Convenzione. Il loro grado di applicazione, la loro efficacia e i loro costi per
 settore non sono stati esaminati in questa sede.
 
-Inquinamento atmosferico transfrontaliero a lunga distanza – Prot.
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
+colonne d’unità di distillazione atmosferica del petrolio greggio) per ottenere un combustibile petrolifero a basso tenore di zolfo non è tuttavia
 pratica corrente. In generale è preferibile trattare greggio a basso tenore
 di zolfo. L’idrocracking e le tecniche di conversione totale sono attualmente a buon punto e associano una forte riduzione dello zolfo a un
 rendimento migliore dei prodotti leggeri. Le raffinerie che effettuano
@@ -1313,10 +1326,7 @@ letto fluido (CLF); a letto in ebollizione (CLFB); a letto circolante
 È possibile integrare turbine fisse a gas nei sistemi di combustione delle
 centrali elettriche tradizionali. Ciò permette di migliorare il rendimento
 generale dal 5 al 7 per cento abbinandolo, per esempio, a una riduzione
-sensibile delle emissioni di SO2. Tuttavia detta integrazione richiede
-una modifica sostanziale delle caldaie.
-La combustione a letto fluido, messa a punto per l’antracite e la lignite,
-è un processo valido anche per altri combustibili solidi, come il coke di
+
 21
 
 0.814.324
@@ -1327,6 +1337,10 @@ d)
 
 Protezione dell’equilibrio ecologico
 
+sensibile delle emissioni di SO2. Tuttavia detta integrazione richiede
+una modifica sostanziale delle caldaie.
+La combustione a letto fluido, messa a punto per l’antracite e la lignite,
+è un processo valido anche per altri combustibili solidi, come il coke di
 petrolio e combustibili poveri quali i rifiuti, la torba e il legno.
 Un’ulteriore riduzione delle emissioni è resa possibile dall’integrazione
 nei forni di un dispositivo che regoli la combustione aggiungendo calce
@@ -1453,10 +1467,12 @@ volanti
 
 194 000
 
+sino a 90
+
 Potenza totale disponibile
 (CEE Eur) (MWth)
 
-sino a 90
+95
 
 Assorbimento a secco
 per polverizzazione2
@@ -1465,16 +1481,14 @@ per polverizzazione2
 
 0,1–1
 
-Rendimento energetico
-(kWel/103m3/h)
-
-95
-
 Lavaggio1
 
 6–10
 
 sino a 60
+
+Rendimento energetico
+(kWel/103m3/h)
 
 Iniezione d’additivi
 
@@ -1487,22 +1501,11 @@ Tabella 2
 Livelli di emissione di anidride solforosa raggiunti grazie a tecniche di riduzione applicata a caldaie alimentate
 con combustibili di origine fossile
 
-Inquinamento atmosferico transfrontaliero a lunga distanza –
-Protocollo alla Convenzione del 1979
-
-200–3005
-mg/m3 3
-
-Grassi d’ammoniaca
-
-200–2705
+Inquinamento atmosferico transfrontaliero a lunga distanza. Prot. alla Conv. del 1979
 
 mg/m3 3
 
-Tipo di sottoprodotti
-
-Investimenti specifici
-(Costi Ecu [1990] / kWel)
+mg/m3 3
 
 <400
 <1,7
@@ -1524,15 +1527,6 @@ Olio combustibile pesante4
 
 Antracite4
 
-g/kWhel
-
-2000
-
-200
-
-Potenza totale disponibile
-(CHE Eur) (MWth)
-
 <400
 <1,1
 (<200, 1 % S) <0,6
@@ -1545,20 +1539,69 @@ Potenza totale disponibile
 <4
 (<200, 1 % S) <0,7
 
+<400
+<1,1
+(<200, 1 % S) <0,6
+
+<400
+<1,7
+(<200, 1 % S) <0,8
+
+<400
+<1,4
+(<200, 1 % S) <0,7
+
+mg/m3 3
+
+700
+
+g/kWhel
+
+200–3005
+
+200–2705
+
+Investimenti specifici
+(Costi Ecu [1990] / kWel)
+g/kWhel
+
+280–3205, 6
+
+S elementare
+Acido solforico
+(99 % in volume)
+
+Grassi d’ammoniaca
+
+Tipo di sottoprodotti
+
 g/kWhel
 
 S elementare
 Acido solforico
 (99 % in volume)
 
+2000
+
+200
+
+Potenza totale disponibile
+(CHE Eur) (MWth)
+
+4–8
+
 10–15
 
 3–10
+
+95
 
 Rendimento energetico
 (kWel/103m3/h)
 
 95
+
+Carbone attivo1
 
 sino a 90
 
@@ -1586,31 +1629,10 @@ g/kWhel
 
 mg/m3 3
 
-g/kWhel
-
-<400
-<1,1
-(<200, 1 % S) <0,6
-
-<400
-<1,7
-(<200, 1 % S) <0,8
-
-<400
-<1,4
-(<200, 1 % S) <0,7
-
-mg/m3 3
-
 320–3505, 6
 
 Acido solforico
 (70 % in peso)
-
-S elementare
-Acido solforico
-(99 % in volume)
-280–3205, 6
 
 1300
 
@@ -1620,28 +1642,19 @@ Acido solforico
 
 Estrazione catalitica combinata1
 
-700
-
-4–8
-
-95
-
-Carbone attivo1
-
 0.814.324
 
 0.814.324
 
 25
 
-2
-3
-4
-
 Per i combustibili a forte tenore di zolfo, il grado di desolforazione deve essere adeguato. Ciò può tuttavia dipendere dalla natura dei processi adottati.
 Applicabilità di detti processi: in generale 95 %.
+2
 Possibilità d’applicazione limitata per i combustibili a forte tenore di zolfo.
+3
 Emissioni in mg/m3 (PTN), a secco, 6 % d’ossigeno per i combustibili solidi, 3 % d’ossigeno per i combustibili liquidi.
+4
 Il fattore di conversione dipende dalle caratteristiche del combustibile, dal volume specifico dei fumi e dal rendimento termico della caldaia
 (fattori di conversione applicati [m3/kWel, rendimento termico: 36 %]: antracite: 3,50; lignite: 4,2; olio combustibile pesante: 2,80).
 5
@@ -1655,8 +1668,7 @@ altri settori dove le emissioni di fumi sono comparabili.
 
 Note
 
-Inquinamento atmosferico transfrontaliero a lunga distanza –
-Protocollo alla Convenzione del 1979
+Inquinamento atmosferico transfrontaliero a lunga distanza. Prot. alla Conv. del 1979
 
 0.814.324
 
@@ -1703,8 +1715,8 @@ tempi dei cicli di gestione previsti. La tabella si limita dunque ad
 
 26
 
-nquinamento atmosferico transfrontaliero a lunga distanza –
-Protocollo alla Convenzione del 1979
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
@@ -1836,8 +1848,8 @@ economici d’incitamento o di dissuasione, nonché esigenze tecniche (necessit�
 utilizzare la migliore tecnica disponibile).
 28
 
-nquinamento atmosferico transfrontaliero a lunga distanza –
-Protocollo alla Convenzione del 1979
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
@@ -1987,8 +1999,8 @@ i
 
 90
 
-nquinamento atmosferico transfrontaliero a lunga distanza –
-Protocollo alla Convenzione del 1979
+Inquinamento atmosferico transfrontaliero a lunga distanza.
+Prot. alla Conv. del 1979
 
 0.814.324
 
@@ -2034,7 +2046,7 @@ dopo correzione per tenere conto del tenore di vapore acqueo.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 9 luglio 200710
+Campo d'applicazione il 19 gennaio 201110
 Stati partecipanti
 
 Ratifica
@@ -2046,7 +2058,6 @@ Bulgaria*
 Canada
 Ceca, Repubblica
 Cipro
-Comunità europea (CE/UE/CEE)*
 Croazia
 Danimarcaa
 Finlandia
@@ -2056,7 +2067,9 @@ Grecia
 Irlanda
 Italia
 Liechtenstein
+Lituania
 Lussemburgo
+Macedonia
 Monaco
 Norvegia
 Paesi Bassib *
@@ -2069,6 +2082,7 @@ Spagna
 Svezia
 Svizzera
 Ungheria
+Unione europea*
 
 27 agosto
 8 novembre
@@ -2076,7 +2090,6 @@ Ungheria
 8 luglio
 19 giugno
 26 aprile
-24 aprile
 27 aprile
 25 agosto
 8 giugno
@@ -2086,7 +2099,9 @@ Ungheria
 4 settembre
 14 settembre
 27 agosto
+22 aprile
 14 giugno
+10 marzo
 9 aprile
 3 luglio
 30 maggio
@@ -2099,6 +2114,7 @@ Ungheria
 19 luglio
 23 gennaio
 11 marzo
+24 aprile
 
 Entrata in vigore
 
@@ -2108,7 +2124,6 @@ Entrata in vigore
 1997
 1997
 2006 A
-1998
 1999
 1997
 1998
@@ -2118,7 +2133,9 @@ Entrata in vigore
 1998
 1998
 1997
+2008 A
 1996
+2010 A
 2002 A
 1995
 1995
@@ -2131,6 +2148,7 @@ Entrata in vigore
 1995
 1998
 2002
+1998
 
 25 novembre
 6 febbraio
@@ -2138,7 +2156,6 @@ Entrata in vigore
 5 agosto
 5 agosto
 25 luglio
-5 agosto
 26 luglio
 5 agosto
 6 settembre
@@ -2148,7 +2165,9 @@ Entrata in vigore
 3 dicembre
 13 dicembre
 5 agosto
+21 luglio
 5 agosto
+8 giugno
 8 luglio
 5 agosto
 5 agosto
@@ -2161,6 +2180,7 @@ Entrata in vigore
 5 agosto
 5 agosto
 9 giugno
+5 agosto
 
 1998
 2001
@@ -2168,7 +2188,6 @@ Entrata in vigore
 1998
 1998
 2006
-1998
 1999
 1998
 1998
@@ -2178,7 +2197,9 @@ Entrata in vigore
 1998
 1998
 1998
+2008
 1998
+2010
 2002
 1998
 1998
@@ -2191,6 +2212,7 @@ Entrata in vigore
 1998
 1998
 2002
+1998
 
 * Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
@@ -2204,5 +2226,6 @@ b Al Regno in Europa.
 
 32
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 2003 3363, 2007 4775 e 2011 699.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
