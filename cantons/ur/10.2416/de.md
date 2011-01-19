@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2416"
 title: "REGLEMENT über die Maturaarbeit an der Kantonalen Mittelschule Uri"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/90595/de"
+version: "2011-01-20"
+source: "https://www.lexfind.ch/tolv/90597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18240"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.2416
 REGLEMENT
 über die Maturaarbeit an der Kantonalen Mittelschule Uri
-(vom 22. Juni 2009 1 ; Stand am 1. August 2009)
+(vom 22. Juni 2009 1 ; Stand am 20. Januar 2011)
 
 Der Mittelschulrat,
 gestützt auf Artikel 28a des Reglements vom 5. September 2002 über die
@@ -37,31 +37,39 @@ Begriff
 
 Die Maturaarbeit besteht aus drei Teilen: der Arbeit, dem Arbeitsprozess
 und der Präsentation.
-Artikel 3
+Artikel 3 3
 
 Aufgabe
 a) Grundsatz
 
-1 Lernende müssen, um zur Maturitätsprüfung zugelassen zu werden, allein
+1 Schülerinnen und Schüler müssen, um zur Maturitätsprüfung zugelassen
 
-oder in einer Gruppe eine grössere, eigenständige, schriftliche oder schriftlich kommentierte Arbeit (im Folgenden: Maturaarbeit) erstellen und mündlich präsentieren.
-2 Repetentinnen oder Repetenten des Maturajahres, die bereits eine genügende Maturaarbeit abgegeben haben, müssen keine neue Maturaarbeit
-verfassen.
+zu werden, allein oder zu zweit eine grössere, eigenständige, schriftliche
+oder schriftlich kommentierte Arbeit (im Folgenden: Maturaarbeit) erstellen
+und mündlich präsentieren.
+2 Repetentinnen oder Repetenten des Maturajahres ist es freigestellt, ab
+Ende Juni bis zum Abgabetermin im Repetitionsjahr eine neue Maturaarbeit
+zu verfassen.
+
+___________
+1
+
+AB vom 17. Juli 2009
+RB 10.2414
+3
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+2
+
+1
+
+10.2416
 Artikel 4
 
 b) Inhalt
 
 1 Die Lernenden:
-___________
-1
-2
 
-AB vom 17. Juli 2009
-RB 10.2414
-
-1
-
-10.2416
 a) stellen sich eine angemessene Aufgabe, definieren die Ziele der Arbeit
 und wählen ein sinnvolles methodisches Vorgehen;
 b) arbeiten über einen längeren Zeitraum selbstständig, teilen die zur Verfügung stehende Zeit ein und nutzen sie zielgerichtet;
@@ -75,7 +83,7 @@ Artikel 5
 
 c) Umfang und Form
 
-1 Die Arbeit umfasst grundsätzlich zwischen 3 500 und 6 500 Wörter 3 . Part-
+1 Die Arbeit umfasst grundsätzlich zwischen 3 500 und 6 500 Wörter 4 . Part-
 
 nerarbeiten umfassen mindestens 7 000 Wörter.
 2 Die Arbeitsergebnisse und -prozesse sind in schriftlicher Form festzuhalten.
@@ -95,45 +103,50 @@ Schulleitung
 der Maturaarbeit festzulegen und Ausnahmen zu bewilligen.
 Artikel 7
 
-Koordinationsgruppe Maturaarbeit
+Koordinationsgruppe Maturaarbeit (KOG MATA) 5
 
 1 Die Schulleitung ernennt für jeweils zwei Jahre eine «Koordinationsgruppe
 
 Maturaarbeit (KOG MATA)».
-2 Die Koordinationsgruppe besteht aus zwei bis vier Vertretungen der Leh-
+2 Die KOG MATA besteht aus zwei bis vier Vertretungen der Lehrerschaft
 
-rerschaft und einem Mitglied der Schulleitung.
+und einem Mitglied der Schulleitung. 6
+___________
+4
+
+Dies entspricht ungefähr 10 bis 20 Schreibmaschinenseiten mit Schriftgrösse 12 (exkl.
+Tabellen, Abbildungen und Anhang mit Ergänzungsmaterial).
+5
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+6
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+
+2
+
+10.2416
 3 Sie ist verantwortlich für die Qualitätssicherung und die Qualitätsentwick-
 
 lung im Bereich der Maturaarbeiten. Ihre diesbezüglichen Projekte werden
 mit den Zielsetzungen der Schulleitung und den Anliegen der Lehrpersonen
 abgestimmt.
-4 Darüber hinaus berät die Koordinationsgruppe die Schulleitung bei deren
-Zuständigkeiten um die Maturaarbeit.
-___________
-3
-
-Dies entspricht ungefähr 10 bis 20 Schreibmaschinenseiten mit Schriftgrösse 12 (exkl.
-Tabellen, Abbildungen und Anhang mit Ergänzungsmaterial).
-
-2
-
-10.2416
+4 Darüber hinaus berät die KOG MATA die Schulleitung bei deren Zuständigkeiten um die Maturaarbeit. 7
 4. Abschnitt:
 
 Ablauf
 
-Artikel 8
+Artikel 8 8
 
 Thema der Maturaarbeit und Begleitperson
 
-1 Die Lernenden wählen den Themenbereich der gewünschten Maturaarbeit
+1 Die Schülerinnen und Schüler wählen den Themenbereich der gewünsch-
 
-und schlagen ihn der Koordinationskommission vor. Gleichzeitig können sie
-die betreuende Lehrperson beantragen; es besteht indessen kein Anspruch
-auf eine bestimmte Begleitperson.
-2 Die Themen und die zuständigen Lehrpersonen sind vor den Weihnachtsferien der 5. Gymnasialklasse bestimmt. Der Rektor ordnet auf Antrag der
-Koordinationsgruppe die Begleitpersonen den Lernenden zu.
+ten Maturaarbeit und schlagen ihn der KOG MATA vor. Gleichzeitig können
+sie die betreuende Lehrperson beantragen; es besteht indessen kein Anspruch auf eine bestimmte Begleitperson.
+2 Die Themen und die zuständigen Lehrpersonen sind vor Ende des ersten
+Semesters der 5. Gymnasialklasse bestimmt. Der Rektor ordnet auf Antrag
+der KOG MATA die Begleitpersonen den Lernenden zu.
 Artikel 9
 
 Betreuung
@@ -158,7 +171,19 @@ Präsentation
 2 Die Präsentation dauert in der Regel 20 Minuten, bei Partnerarbeiten in
 
 der Regel 30 Minuten.
-Artikel 12
+___________
+7
+
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+8
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+
+3
+
+10.2416
+Artikel 12 9
 
 Abschlussgespräch
 
@@ -166,17 +191,9 @@ Abschlussgespräch
 
 gespräch von 15 bis 30 Minuten zwischen der betreuenden Lehrperson,
 dem Koreferenten oder der Koreferentin und den Lernenden statt.
-2 Im Gespräch gibt die betreuende Lehrperson den Lernenden die Gesamtnote für die Maturaarbeit bekannt und begründet sie.
-3 An diesem Gespräch können nach Bedarf noch Fragen zur Arbeit und zur
+2 An diesem Gespräch können nach Bedarf noch Fragen zur Arbeit und zur
 Präsentation gestellt werden.
-
-3
-
-10.2416
-4 Nach dem Abschlussgespräch, in der Regel nach zwei Wochen, wird die
-
-Gesamtnote schriftlich eröffnet, die in das Maturazeugnis aufgenommen
-werden wird.
+3 Im Gespräch gibt die betreuende Lehrperson den Lernenden die Gesamtnote für die Maturaarbeit bekannt und begründet sie.
 5. Abschnitt:
 
 Beurteilung
@@ -186,10 +203,10 @@ Artikel 13
 Grundsatz
 
 1 Die drei Teile der Maturaarbeit werden je einzeln benotet.
-2 Die Gesamtnote ergibt sich aus dem Durchschnitt der Note der Arbeit, des
+2 Die Gesamtnote ergibt sich aus dem gewichteten Mittelwert der Note der
 
-Arbeitsprozesses und der Präsentation. Sie wird in halben oder in ganzen
-Noten ausgedrückt.
+Arbeit, des Arbeitsprozesses und der Präsentation. Sie wird in halben oder
+in ganzen Noten ausgedrückt. 10
 Artikel 14
 
 Vorgehen
@@ -200,16 +217,29 @@ Präsentation. Arbeit und Präsentation werden zusätzlich durch eine Koreferent
 2 Die betreuende Lehrperson schlägt der Koreferentin oder dem Koreferenten die Note vor. Bei Meinungsverschiedenheiten gilt das arithmetische Mittel.
 3 Ergibt die Berechnung einen Wert, der genau zwischen einer halben und
 einer ganzen Note liegt, entscheidet die betreuende Lehrperson, ob die Gesamtnote auf- oder abzurunden ist.
-Artikel 15
+Artikel 15 11
 
 Gewichtung
 
 Die Gewichtung der Arbeit, des Arbeitsprozesses und der Präsentation hat
 sich in folgenden Bandbreiten zu bewegen:
-a) für Untersuchungen:
+
+___________
+9
+
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+10
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+11
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
 
 4
 
+10.2416
+a) für Untersuchungen:
 Teilleistung
 
 Gewichtung
@@ -219,19 +249,13 @@ Arbeitsprozess
 10 – 20 %
 
 Arbeit
-Inhalt
 
-40 – 50 %
-
-Form
-
-10 – 20 %
+50 – 70 %
 
 Präsentation
 
 20 – 30 %
 
-10.2416
 b) für gestalterische und musikalische Arbeiten:
 Teilleistung
 
@@ -241,18 +265,12 @@ Arbeitsprozess
 
 10 – 20 %
 
-Produkte
-Werk
+Produkte (Werk und Portfolio)
 
-30 – 40 %
+50 – 70 %
 
-Portfolio
-Inhalt
-Form
 Präsentation
 
-10 – 20 %
-10 %
 20 – 30 %
 
 c) für Partnerarbeiten:
@@ -273,28 +291,24 @@ Maturitätsprüfungen zuzulassen.
 
 Schlussbestimmungen
 
-Artikel 17
+Artikel 17 12
 
 Rechtsmittel
 
-1 Verfügungen
-
-der Schulleitung, die sich auf dieses Reglement stützen,
-können innert zehn Tagen seit der schriftlichen Eröffnung bei der Maturitätsprüfungskommission angefochten werden.
-2 Erstinstanzliche Entscheidungen der Maturitätsprüfungskommission können innert zehn Tagen seit der schriftlichen Eröffnung mit Einsprache angefochten werden.
-3 Im Übrigen richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege 4 .
+Der Rechtsschutz richtet sich nach den Bestimmungen des MPR.
 Artikel 18
 …
 
 Änderung bisherigen Rechts
 
-5
+13
 
 ___________
-4
-5
+12
 
-RB 2.2345
+Fassung gemäss MSRB vom 20. Januar 2011, in Kraft gesetzt auf den 20. Januar 2011
+(AB vom 8. April 2011).
+13
 Die Änderungen wurden in den entsprechenden Erlass eingefügt.
 
 5
