@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2010-12-02"
-source: "https://www.lexfind.ch/tolv/179742/fr"
+version: "2011-01-20"
+source: "https://www.lexfind.ch/tolv/179743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -62,7 +62,8 @@ t) la commission du cinéma;
 u) la commission cantonale d’aide au sport;
 v) la commission cantonale de la petite enfance;
 w) la commission de l'éducation spécialisée;
-x) la commission consultative du Fonds cantonal d'art contemporain.
+x) la commission consultative du Fonds cantonal d'art contemporain;
+y) la commission consultative de soutien scolaire aux élèves en difficultés. (4)
 Art. 4 Département de la sécurité, de la police et de l’environnement
 Dépendent du département de la sécurité, de la police et de l’environnement :
 a) la commission consultative de l'intégration;
@@ -108,9 +109,9 @@ g) la commission d'attribution instituée par l'article 19 de la loi sur les dé
 h) la chambre des architectes et des ingénieurs;
 i) la commission consultative pour la mise en soumission et l'adjudication des mandats liés à la construction;
 j) la commission consultative instituée par le règlement sur la passation des marchés publics.
+
 Art. 6 Département de l’intérieur et de la mobilité
 Dépendent du département de l’intérieur et de la mobilité :
-
 a) la commission technique et financière concernant le service du feu;
 b) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers;
 c) la commission de l'équipement et du matériel des sapeurs-pompiers;
@@ -199,8 +200,8 @@ La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
-d) représente, cas échéant, la commission.
 
+d) représente, cas échéant, la commission.
 Art. 16 Secrétariat
 Le département auquel la commission est rattachée pourvoit aux besoins en matière de secrétariat.
 Art. 17 Délégation de tâches
@@ -279,8 +280,8 @@ Art. 31 Conseil d’Etat
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports annuels d’activité des commissions, dans les 4 semaines qui suivent
 leur réception.
 Art. 32 Chancellerie d’Etat et départements
-1 La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
 
+1 La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
 2 A cet effet, la chancellerie d’Etat gère une base de données contenant :
 a) le nom de chaque commission officielle et le département auquel elle est rattachée;
 b) les nom, prénom, sexe, date de naissance, qualités et adresse des membres;
@@ -325,8 +326,13 @@ Entrée en vigueur
 09.06.2010
 02.12.2010
 
+12.01.2011
+
+20.01.2011
+
 Modifications :
 1. n. : 7/k
 2. n.t. : 3/c
 3. n. : (d. : 24/5 >> 24/6) 24/5;
 a. : 6/k (d. : 6/l-w >> 6/k-v)
+4. n. : 3/y
