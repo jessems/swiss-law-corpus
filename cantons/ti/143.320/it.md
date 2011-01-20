@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "143.320"
 title: "Regolamento sulle competenze e procedure per l’utilizzo dell’importo assegnato dalla Confederazione al Cantone per l’integrazione delle persone ammesse provvisoriamente e dei rifugiati riconosciuti"
 lang: "it"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/128760/it"
+version: "2011-01-21"
+source: "https://www.lexfind.ch/tolv/128763/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22940"
 format: "pdf"
 ---
@@ -80,13 +80,15 @@ d)
 redigere i rapporti di cui all’art. 11.
 
 Direzione di progetto
+[2]
 Art. 7
 La direzione di progetto è competente a:
 a) decidere gli orientamenti strategici del progetto;
 b) definire il mandato complementare a SOS Ticino per l’offerta delle misure di cui all’art. 3 lett. a) e b);
 c)
 deﬁnire i mandati, e scegliere i mandatari, per l’oﬀerta di nuove misure di integrazione e di
-collocamento lavorativo di cui all’art. 3 lett. c) e d), limitatamente a importi fino a fr. 10’000.--.
+collocamento lavorativo di cui all’art. 3 lett. c) e d), per importi ﬁno a fr. 50 000.--; oﬀerte per importi
+superiori sono deliberate dal Consiglio di Stato tramite risoluzione governativa.
 Ufficio del sostegno sociale e dell’inserimento
 Art. 8
 L’Uﬃcio del sostegno sociale e dell’inserimento è competente per la gestione ﬁnanziaria
@@ -99,14 +101,11 @@ b)
 stipulare il contratto di prestazione complementare con il SOS, scelto in virtù dell’art. 4 cpv.1, e i
 contratti di prestazione con altri partner esterni scelti sulla base degli art. 7 lett. c) e 10 cpv. 2.
 Dipartimento della sanità e della socialità
-1
+[3]
 Art. 10
 Il Dipartimento è competente per l’applicazione del presente Regolamento, avvalendosi della
 Divisione dell’azione sociale e delle famiglie e del suo Uﬃcio del sostegno sociale e dell’inserimento, della
 direzione di progetto e del coordinatore operativo.
-2
-Il Dipartimento è quindi competente a decidere i mandati per l’oﬀerta, se non già esistente, di misure di
-integrazione e di collocamento lavorativo di cui all’art. 3 lett. c) e d), per gli importi compresi fra i fr. 10’000.- e i fr. 50’000.--; offerte per importi superiori sono deliberate dal Consiglio di Stato.
 Informazione
 Art. 11
 Semestralmente, entro la ﬁne di marzo ed entro la ﬁne di settembre, la Direzione di progetto
@@ -115,13 +114,17 @@ all’integrazione degli stranieri e alla lotta contro il razzismo, un rapporto 
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-[2]
+[4]
 entra immediatamente in vigore.
 
 Pubblicato nel BU 2009, 192.
 
 [1]
 [2]
+[3]
+[4]
 
 Art. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 463.
+Art. modificato dal R 18.1.2011; in vigore dal 21.1.2011 - BU 2011, 51.
+Art. modificato dal R 18.1.2011; in vigore dal 21.1.2011 - BU 2011, 51.
 Entrata in vigore: 5 maggio 2009 - BU 2009, 192.
