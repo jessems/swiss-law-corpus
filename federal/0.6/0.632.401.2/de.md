@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protokoll Nr. 2 vom 22. Juli 1972 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse (mit Tabellen)"
 lang: "de"
-version: "2010-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20100217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20100217-de-pdf-a.pdf"
+version: "2011-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20110122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20110122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. Oktober 19722
 Schweizerische. Ratifikation mitgeteilt am 21. Dezember 1972
 In Kraft getreten am 1. Januar 1973
 
-(Stand am 17. Februar 2010)
+(Stand am 22. Januar 2011)
 
 Art. 1
 
@@ -54,9 +54,8 @@ AS 1972 3163; BBl 1972 II 653
 Fassung gemäss Art. 1 Ziff. 2 des Abk. vom 26. Okt. 2004 zwischen der Schweizerischen
 Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abk. zwischen
 der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft
-vom 22. Juli 1972 in Bezug auf die Bestimmungen über landwirtschaftliche
-Verarbeitungserzeugnisse, von der BVers genehmigt am 8. Dez. 2004, in Kraft seit
-30. März 2005 (AS 2005 1533; BBl 2004 5965).
+vom 22. Juli 1972 in Bezug auf die Bestimmungen über landwirtschaftliche Verarbeitungserzeugnisse, von der BVers genehmigt am 8. Dez. 2004, in Kraft seit 30. März 2005
+(AS 2005 1533; BBl 2004 5965).
 2
 Art. 1 Abs. 1 des BB vom 3. Okt. 1972 (AS 1972 3111)
 3
@@ -315,12 +314,12 @@ ex .10
 2202
 
 .90
+
+.90
 ex.90
 2208
 .90
 ex.90
-
-.90
 
 5
 
@@ -718,15 +717,12 @@ Speiseessig
 2209
 
 Tabelle III8
-Referenzpreise der EU und der Schweiz auf dem Inlandmarkt
+Referenzpreise der EU und der Schweiz auf dem Inlandsmarkt
 Landwirtschaftlicher
 Rohstoff
-Referenzpreis
-Schweizer
-Inlandmarkt
 
 Weichweizen
-Hartweizena
+Hartweizen
 Roggen
 Gerste
 Mais
@@ -735,33 +731,35 @@ Vollmilchpulver
 Magermilchpulver
 Butter
 Weisszucker
-Eierb
+Eier
 Kartoffeln, frisch
-Pflanzliche Fettec
-a
-b
-c
+Pflanzenfette
 
 8
 
 10
 
-Referenzpreis
-EU-Inlandmarkt
+Art. 4 Abs. 1
+auf Schweizer
+Seite angewendet
 
-Art. 4 (1)
-angewendet in
-der Schweiz
-Unterschied
-Referenzpreis
-Schweiz/EU
-
-Art. 3 (3)
+Art. 3 Abs. 3
+auf EU-Seite
 angewendet
-in der EU
-Unterschied
-Referenzpreis
+
+Referenzpreisdifferenz
 Schweiz/EU
+
+Referenzpreisdifferenz
+Schweiz/EU
+
+Referenzpreis auf
+dem Inlandsmarkt
+der Schweiz
+
+Referenzpreis auf
+dem Inlandsmarkt
+der EU
 
 Fr. je 100 kg
 Eigengewicht
@@ -775,46 +773,46 @@ Eigengewicht
 € per 100 kg
 Eigengewicht
 
-48.35
+48.05
 –
-43.12
-–
-–
-101.91
-630.22
-438.91
-1049.06
+41.45
 –
 –
-42.70
-–
-
-18.28
-–
-13.56
+97.00
+611.55
+428.95
+1055.15
 –
 –
-38.54
-355.18
-291.45
-418.47
-–
-–
-19.69
+43.20
 –
 
-30.05
+28.20
+–
+27.40
+–
+–
+54.50
+362.40
+297.60
+480.10
+–
+–
+28.60
+–
+
+19.85
 1.20
-29.55
+14.05
 –
 –
-63.35
-275.05
-147.45
-630.60
+42.50
+249.15
+131.35
+575.05
 –
 38.00
-23.00
+14.60
 170.00
 
 0.00
@@ -831,14 +829,8 @@ Eigengewicht
 0.00
 0.00
 
-Preisunterschied auf der Basis von Lagerhaltungskosten.
-Preisunterschied auf der Grundlage der Grenzbelastung bei der Einfuhr gemäss der
-Schweizer Tarifnummer 0407.0010.
-Preisunterschied auf der Grundlage der Grenzbelastung bei der Einfuhr gemäss der
-Schweizer Tarifnummer 1512.1998.
-
-Fassung gemäss Art. 1 des Beschlusses Nr. 1/2010 des Gemischten Ausschusses
-vom 28. Jan. 2010, in Kraft seit 17. Febr. 2010 (AS 2010 4917).
+Fassung gemäss Art. 1 Bst. a des Beschlusses Nr. 1/2011 des Gemischten Ausschusses
+vom 14. Jan. 2011, in Kraft seit 22. Jan. 2011 (AS 2011 1217).
 
 Prot. Nr. 2
 
@@ -857,60 +849,30 @@ Grundbeträge für die landwirtschaftlichen Rohstoffe, die bei der Berechnung
 der Agrarteilbeträge berücksichtigt werden:
 Landwirtschaftlicher Rohstoff
 
-Art. 3 (2)
-angewendet
-in der Schweiz
-Grundbetrag
+auf Schweizer Seite
+angewendeter Grundbetrag
+(Art. 3 Abs. 2)
 
-Weichweizen
-Hartweizen
-Roggen
-Gerste
-Mais
-Weichweizenmehl
-Vollmilchpulver
-Magermilchpulver
-Butter
-Weisszucker
-Eier
-Kartoffeln, frisch
-Pflanzliche Fette
+auf EU-Seite
+angewendeter Grundbetrag
+(Art. 4 Abs. 2)
 
-c)
+Fr. je 100 kg Eigengewicht
 
-1901.9099
-1904.9020
-1905.9040
-2103.2000
-ex 2103.9000
-2104.1000
-2106.9010
-2106.9024
-2106.9029
-2106.9030
-2106.9040
-2106.9099
+€ per 100 kg Eigengewicht
 
-10
-
-Fr. je 100 kg
-Eigengewicht
-
-€ per 100 kg
-Eigengewicht
-
-26.00
+17.00
 1.00
-25.00
+12.00
 –
 –
-54.00
-234.00
-125.00
-536.00
+36.00
+212.00
+112.00
+489.00
 –
 32.00
-20.00
+12.00
 145.00
 
 0.00
@@ -927,44 +889,59 @@ Eigengewicht
 0.00
 0.00
 
+Weichweizen
+Hartweizen
+Roggen
+Gerste
+Mais
+Weichweizenmehl
+Vollmilchpulver
+Magermilchpulver
+Butter
+Weisszucker
+Eier
+Kartoffeln, frisch
+Pflanzenfette
+
+c)
+
 Der Zoll für die in der folgenden Tabelle genannten Waren ist gleich Null.
 Schweizerische Zollposition10
 
+1901.9099
+1904.9020
+1905.9040
+2103.2000
+ex 2103.9000
+2104.1000
+2106.9010
+2106.9024
+2106.9029
+2106.9030
+2106.9040
+2106.9099
+ex 2202.9090
+2208.9010
+2208.9099
+
 9
 
-Art. 4 (2)
-angewendet
-in der EU
-Grundbetrag
+10
 
 Anmerkungen
 
 ausgenommen Mango-Chutney, flüssig
 
+Milcherzeugnisse der Positionen 0401 und 0402
+enthaltend
+
 Bereinigt durch Art. 1 der Beschlüsse Nr. 2/2006 des Gemischten Ausschusses vom
-31. Jan. 2006 (AS 2006 1163), Nr. 1/2009 des Gemischten Ausschusses vom
-14. Jan. 2009 (AS 2009 1709) und Nr. 1/2010 des Gemischten Ausschusses vom
-28. Jan. 2010, in Kraft seit 17. Febr. 2010 (AS 2010 4917).
+31. Jan. 2006 (AS 2006 1163) und Art. 1 Bst. b des Beschlusses Nr. 1/2011 des Gemischten Ausschusses vom 14. Jan. 2011, in Kraft seit 22. Jan. 2011 (AS 2011 1217).
 SR 632.10 Anhang
 
 11
 
 0.632.401.2
-
-Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
-
-Schweizerische Zollposition
-
-Anmerkungen
-
-ex 2202.9090
-
-Milcherzeugnisse der Positionen 0401 und 0402
-enthaltend
-
-2208.9010
-2208.9099
-
 d)
 
 Mit der Anwendung dieses Protokolls werden die Zölle für die in der folgenden Tabelle aufgeführten Waren in drei einheitlichen jährlichen Schritten auf
@@ -978,6 +955,8 @@ Zollposition
 e)
 
 12
+
+Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 Zoll ab Inkrafttreten
 
@@ -1061,25 +1040,38 @@ ex
 
 0403.1020
 
+9
+
 6
 
-12
+15
 
-12
+15
 
-8
-
-8
-
-8
-
-8
-
+15
 85
 
 20
 
 18
+
+15
+
+20
+
+Zucker
+
+12
+
+12
+
+8
+
+8
+
+8
+
+8
 
 Weichwei- Vollmilch- MagerButter
 zenmehl pulver
@@ -1095,20 +1087,6 @@ Weichweizen
 
 Schweizerische Anmerkungen
 Zollposition
-
-9
-
-15
-
-15
-
-15
-
-15
-
-20
-
-Zucker
 
 Eier
 
@@ -1196,9 +1174,9 @@ Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 85
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 9
 
@@ -1388,9 +1366,9 @@ Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 15
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 45
 
@@ -1605,9 +1583,9 @@ Zucker
 
 6
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 55
 
@@ -1883,9 +1861,9 @@ Zucker
 
 50
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 55
 
@@ -2152,9 +2130,9 @@ ex
 
 22
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 50
 
@@ -2441,9 +2419,9 @@ Zucker
 
 5
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 45
 
@@ -2481,6 +2459,8 @@ frisch
 Fette
 
 0.632.401.2
+
+Gerste
 
 Mais
 
@@ -2531,32 +2511,29 @@ Mais
 ex
 1902.4010
 
-30
+1902.4090
 
 160
 
 ex
 1902.4010
 
-130
+30
 
 60
 
-30
+130
 
 1902.3000
 
-1902.4090
-
-Gerste
-
-kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
-
-Hartweizen Roggen
-
+30
 60
 
 Sonstige
+
+Hartweizen Roggen
+
+kg Rohstoff je 100 kg Eigengewicht des Enderzeugnisses
 
 Weichweizen
 
@@ -2652,9 +2629,9 @@ ex
 
 3
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 1905.2030
 
@@ -2747,17 +2724,33 @@ bis höchstens 15 GHT
 ex
 1905.3190
 
-50
+20
 
-50
+20
 
-50
+20
+
+20
 
 50
 
 20
 
+20
+
+20
+
+20
+
 15
+
+Zucker
+
+50
+
+50
+
+50
 
 Weichwei- Vollmilch- MagerButter
 zenmehl pulver
@@ -2810,22 +2803,6 @@ Schweizerische Anmerkungen
 Zollposition
 
 Prot. Nr. 2
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-20
-
-Zucker
 
 Eier
 
@@ -2921,9 +2898,9 @@ Mais
 
 8
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 80
 
@@ -3176,9 +3153,9 @@ Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 20
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 35
 
@@ -3370,9 +3347,9 @@ Zucker
 
 10
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 75
 
@@ -3603,9 +3580,9 @@ Zollbehandlung gemäss den Abkommen mit der EWG und der EGKS
 
 5
 
-Butter
-Weichwei- Vollmilch- Magermilchpulzenmehl pulver
-ver
+Weichwei- Vollmilch- MagerButter
+zenmehl pulver
+milchpulver
 
 25
 
@@ -3679,18 +3656,18 @@ ex
 
 301
 
+60
 35
 
 35
+
+10
+
+5
 
 35
 
 Zucker
-
-60
-5
-
-10
 
 10
 
