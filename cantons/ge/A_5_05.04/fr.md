@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "A 5 05.04"
-title: "Arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2009 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale"
+title: "Arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2010 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale"
 lang: "fr"
-version: "2010-02-04"
-source: "https://www.lexfind.ch/tolv/179665/fr"
+version: "2011-01-22"
+source: "https://www.lexfind.ch/tolv/179666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31844"
 format: "pdf"
 ---
 
 Arrêté constatant le nombre d'électeurs et
 électrices de chaque commune au 31 décembre
-2009 et fixant le nombre de signatures requis
+2010 et fixant le nombre de signatures requis
 pour l'aboutissement d'un référendum municipal
 ou d'une initiative municipale
 (ArESRIM)
@@ -19,112 +19,110 @@ ou d'une initiative municipale
 A 5 05.04
 
 Tableau historique
-du 27 janvier 2010
-(Entrée en vigueur : 4 février 2010)
+du 19 janvier 2011
+(Entrée en vigueur : 22 janvier 2011)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT,
 vu les articles 59, alinéa 1, et 68B, alinéa 1, de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu les articles 5, 86A et 91, alinéa 5, de la loi sur l'exercice des droits politiques, du 15 octobre 1982,
 arrête :
-1 Le nombre des électeurs et électrices au 31 décembre 2009 et le nombre de signatures pour l'aboutissement d'un référendum municipal ou d'une initiative municipale sont les
-suivants :
+Art. 1
+Le nombre des électeurs et électrices au 31 décembre 2010 et le nombre de signatures pour l'aboutissement d'un référendum municipal ou d'une initiative municipale sont les suivants :
 Communes
 Aire-la-Ville
 
 Nombre d’électeurs Nombre de signatures
-771
+784
 
-155
+157
 
 Anières
 
-1 509
+1 524
 
-302
+305
 
 Avully
 
-1 272
+1 260
 
-255
+252
 
 Avusy
 
-941
+956
 
-189
+192
 
 Bardonnex
 
-1 550
+1 545
 
-310
+309
 
 Bellevue
 
-1 736
+1 779
 
-348
+356
 
 Bernex
 
-6 884
+6 960
 
 1 000
 
 Carouge
 
-13 199
+13 299
 
-1 320
+1 330
 
 Cartigny
 
-580
+584
 
 150
 
 Céligny
 
-406
+407
 
-122
+123
 
 Chancy
 
-738
+765
 
-150
+153
 
 Chêne-Bougeries
 
-7 127
+7 181
 
 1 000
 
 Chêne-Bourg
 
-5 519
+5 611
 
 1 000
 
-Choulex
-
-700
+690
 
 150
 
 Collex-Bossy
 
-989
+1 000
 
-198
+200
 
 Collonge-Bellerive
 
-4 941
+4 994
 
-989
+999
 
 Cologny
 
@@ -134,175 +132,183 @@ Cologny
 
 Confignon
 
-2 841
+2 897
 
-569
+580
 
 Corsier
 
-1 193
+1 227
 
-239
+246
 
 Dardagny
 
-876
+962
 
-176
+193
 
 Genève
 
-116 313
+116 554
 
 4 000
 
 Genthod
 
-1 628
+1 615
 
-326
+323
 
 Grand-Saconnex
 
-6 128
+6 437
 
 1 000
 
+Choulex
+
 Gy
 
-291
+311
 
-88
+94
 
 Hermance
 
-587
+595
 
 150
 
 Jussy
 
-828
+821
 
-166
+165
 
 Laconnex
 
-452
+448
 
-136
+135
 
-19 235
+19 572
 
-1 924
+1 958
 
 Lancy
 Meinier
 
-1 324
+1 366
 
-265
+274
 
 Meyrin
 
-13 409
+13 555
 
-1 341
+1 356
 
 Onex
 
-12 371
+12 476
 
-1 238
+1 248
 
 Perly-Certoux
 
-2 061
+2 056
 
-413
+412
 
 Plan-les-Ouates
 
-6 461
+6 642
 
 1 000
 
 Pregny-Chambésy
 
-1 820
+1 805
 
-364
+361
 
 Presinge
 
-445
+436
 
-134
+131
 
 Puplinge
 
-1 517
+1 503
 
-304
+301
 
 Russin
 
-318
+319
 
 96
 
 Satigny
 
-2 191
+2 364
 
-439
+473
 
 Soral
 
-486
+494
 
-146
+149
 
 Thônex
 
-9 273
+9 365
 
 1 000
 
 Troinex
 
-1 510
+1 521
 
-302
+305
 
 Vandœuvres
 
-1 670
+1 707
 
-334
+342
 
 Vernier
 
-21 560
+21 955
 
-2 156
+2 200
 
 Versoix
 
-7 493
+7 583
 
 1 000
 
 Veyrier
 
-6 665
+6 806
 
 1 000
 
-2 Le présent arrêté est publié dans la Feuille d'avis officielle, le Recueil systématique officiel de la législation genevoise et le Recueil authentique des lois et actes du gouvernement de
-la République et canton de Genève.
-3 Les chiffres figurant ci-dessus sont valables pour tout référendum municipal et toute initiative municipale dont le lancement a lieu après la publication du présent arrêté.
-4 Les chiffres figurant ci-dessus sont valables jusqu'à la publication du prochain arrêté.
+Art. 2
+Le présent arrêté est publié dans la Feuille d'avis officielle, le Recueil systématique officiel de la législation genevoise et le Recueil authentique des lois et actes du gouvernement de la
+République et canton de Genève.
+Art. 3
+Les chiffres figurant ci-dessus sont valables pour tout référendum municipal et toute initiative municipale dont le lancement a lieu après la publication du présent arrêté.
+Art. 4
+Les chiffres figurant ci-dessus sont valables jusqu'à la publication du prochain arrêté.
+Art. 5
+L’arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2009 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum
+municipal ou d'une initiative municipale, du 27 janvier 2010, est abrogé.
 
 RSG
 
@@ -310,7 +316,7 @@ Intitulé
 
 A 5 05.04
 
-ACE constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2009 et fixant le
+ACE constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2010 et fixant le
 nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale
 
 Modification : néant
@@ -321,4 +327,4 @@ d'adoption
 Entrée en
 vigueur
 
-27.01.2010 04.02.2010
+19.01.2011 22.01.2011
