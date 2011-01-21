@@ -4,8 +4,8 @@ sr: "0.784.405.226.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/902"
 title: "Abkommen vom 11. Oktober 2007 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft im audiovisuellen Bereich zur Festlegung der Voraussetzungen und Bedingungen für die Beteiligung der Schweizerischen Eidgenossenschaft am Gemeinschaftsprogramm MEDIA 2007 (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/902/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-902-20100801-de-pdf-a.pdf"
+version: "2011-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/902/20110122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-902-20110122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Vorläufig angewendet ab dem 1. September 2007
 Von der Bundesversammlung genehmigt am 12. Juni 20091
 In Kraft getreten am 1. August 20102
 
-(Stand am 1. August 2010)
+(Stand am 22. Januar 2011)
 
 Die Schweizerische Eidgenossenschaft,
 nachstehend «die Schweiz» genannt, einerseits,
@@ -258,7 +258,7 @@ Alvaro Mendonça E Moura
 
 Fernmeldeverkehr
 
-Anhang I
+Anhang I7
 Art. 1
 
 Freier Empfang und ungehinderte Weiterverbreitung
@@ -266,26 +266,83 @@ von Fernsehsendungen
 
 1. Die Schweiz gewährleistet in ihrem Hoheitsgebiet den freien Empfang und die
 ungehinderte Weiterverbreitung von Fernsehsendungen, die der Rechtshoheit eines
-Mitgliedstaats der Europäischen Union unterworfen sind, nach Massgabe der Richtlinie 89/552/EWG des Rates vom 3. Oktober 19897 zur Koordinierung bestimmter
-Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der
-Fernsehtätigkeit (nachstehend Richtlinie «Fernsehen ohne Grenzen» genannt), und
-zwar folgendermassen:
+Mitgliedstaats der Union unterworfen sind, nach Massgabe der Richtlinie
+2010/13/EU des Europäischen Parlaments und des Rates vom 10. März 20108 zur
+Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten
+über die Bereitstellung audiovisueller Mediendienste (nachstehend «Richtlinie über
+audiovisuelle Mediendienste» genannt), und zwar folgendermassen:
 Die Schweiz behält das Recht:
 a)
 
-die Weiterverbreitung von Sendungen eines der Rechtshoheit eines Mitgliedstaats der Gemeinschaft unterworfenen Fernsehveranstalters auszusetzen, der in offensichtlicher, ernster und schwerwiegender Weise gegen die in
-den Artikeln 22 und 22a der Richtlinie «Fernsehen ohne Grenzen» niedergelegten Regeln zum Schutz von Minderjährigen und der menschlichen Würde
-verstossen hat;
+die Weiterverbreitung von Sendungen eines der Rechtshoheit eines Mitgliedstaats der Union unterworfenen Fernsehveranstalters auszusetzen, der
+in offensichtlicher, ernster und schwerwiegender Weise gegen die in Artikel 27 Absatz 1 oder 2 und/oder in Artikel 6 der Richtlinie über audiovisuelle Mediendienste niedergelegten Regeln zum Schutz von Minderjährigen und der menschlichen Würde verstossen hat;
 
 b)
 
-gegen einen Fernsehveranstalter, der in einem Mitgliedstaat der Gemeinschaft niedergelassen ist, dessen Tätigkeit aber ganz oder vorwiegend auf
-das Hoheitsgebiet der Schweiz ausgerichtet ist, Massnahmen zu ergreifen,
-wenn der Fernsehveranstalter sich in diesem Mitgliedstaat in der Absicht
-niedergelassen hat, sich den Regelungen zu entziehen, die auf ihn anwendbar wären, wenn er im Gebiet der Schweiz niedergelassen wäre. Diese Bedingungen werden im Lichte der einschlägigen Rechtsprechung des Gerichtshofs der Europäischen Gemeinschaften ausgelegt.
+die ihrer Rechtshoheit unterworfenen Fernsehveranstalter zur Einhaltung detaillierterer oder strengerer Vorschriften in den durch die Richtlinie über audiovisuelle Mediendienste koordinierten Bereichen zu verpflichten, sofern
+solche Vorschriften verhältnismässig und nichtdiskriminierend sind.
 
-2. In den in Absatz 1 genannten Fällen werden die Massnahmen nach einem Meinungsaustausch im Rahmen des durch dieses Abkommen eingesetzten Gemischten
-Ausschusses getroffen.
+2. In Fällen, in denen die Schweiz:
+a)
+
+ihr Recht nach Absatz 1 Buchstabe b in Anspruch genommen hat, um im
+Allgemeininteresse liegende detailliertere oder strengere Vorschriften zu erlassen; und
+
+b)
+
+zu dem Schluss gelangt, dass ein der Rechtshoheit eines anderen Mitgliedstaats der Union unterworfener Fernsehveranstalter Fernsehprogramme erbringt, die ganz oder vorwiegend auf ihr Gebiet ausgerichtet sind;
+
+kann sie sich mit dem Mitgliedstaat, dessen Rechtshoheit der Fernsehveranstalter
+unterworfen ist, in Verbindung setzen, um für auftretende Schwierigkeiten eine
+beiderseits zufrieden stellende Lösung zu finden. Auf begründetes Ersuchen der
+Schweiz fordert der Mitgliedstaat, dessen Rechtshoheit der Fernsehveranstalter
+
+7
+8
+
+6
+
+Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/2011 des gemischten Ausschusses EUSchweiz vom 21. Jan. 2011, in Kraft seit 22. Jan. 2011 (AS 2011 1599).
+ABl. L 298 vom 17.10.1989, S. 23. Geändert durch die Richtlinie 97/36/EG des Europäischen Parlaments und des Rates vom 30. Juni 1997 (ABl. L 202 vom 30.7.1997, S. 60),
+zuletzt geändert durch die Richtlinie 2007/65/EG des Europäischen Parlaments und des
+Rates vom 11. Dezember 2007 (ABl. L 332 vom 18.12.2007, S. 27) und kodifiziert durch
+die Richtlinie 2010/13/EU des Europäischen Parlaments und des Rates vom 10. März
+2010 zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste) (ABl. L 95 vom 15.4.2010, S. 1).
+
+Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
+
+0.784.405.226.8
+
+unterworfen ist, diesen auf, die betreffenden im Allgemeininteresse liegenden Bestimmungen einzuhalten. Der Mitgliedstaat, dessen Rechtshoheit der Fernsehveranstalter unterworfen ist, unterrichtet die Schweiz binnen zwei Monaten über die im
+Anschluss an das Ersuchen erzielten Ergebnisse. Die Schweiz oder der Mitgliedstaat
+kann die Kommission ersuchen, die betroffenen Parteien zur Erörterung des Falls zu
+einer Ad-hoc-Sitzung mit der Kommission am Rande einer Sitzung des Kontaktausschusses einzuladen.
+3. Kommt die Schweiz zu dem Schluss:
+a)
+
+dass die aufgrund der Anwendung des Absatzes 2 erzielten Ergebnisse nicht
+zufrieden stellend sind; und
+
+b)
+
+dass der betreffende Fernsehveranstalter sich in dem Mitgliedstaat, dessen
+Rechtshoheit er unterworfen ist, niedergelassen hat, um die strengeren Bestimmungen in den von der Richtlinie über audiovisuelle Mediendienste erfassten Bereichen, denen er unterliegen würde, wenn er in der Schweiz niedergelassen wäre, zu umgehen;
+
+so kann sie gegen den betreffenden Fernsehveranstalter angemessene Massnahmen
+ergreifen.
+Diese Massnahmen müssen objektiv erforderlich sein, auf nichtdiskriminierende
+Weise angewandt werden sowie verhältnismässig zur Erreichung der damit verfolgten Ziele sein.
+4. Die Schweiz darf Massnahmen gemäss Absatz 1 Buchstabe a oder Absatz 3
+dieses Artikels nur ergreifen, wenn die folgenden Voraussetzungen erfüllt sind:
+a)
+
+sie hat dem Gemischten Ausschuss und dem Mitgliedstaat, in dem der Fernsehveranstalter niedergelassen ist, ihre Absicht mitgeteilt, derartige Massnahmen zu ergreifen, und die Gründe dargelegt, auf die sie ihre Beurteilung
+stützt; und
+
+b)
+
+der Gemischte Ausschuss hat entschieden, dass die Massnahmen verhältnismässig und nichtdiskriminierend sind und dass insbesondere die Beurteilungen der Schweiz gemäss den Absätzen 2 und 3 zutreffend begründet sind.
+
 Art. 2
 
 Ereignisse von erheblicher gesellschaftlicher Bedeutung
@@ -301,15 +358,10 @@ getroffen hat oder treffen wird.
 
 7
 
-6
-
-ABl. L 298 vom 17.10.1989, S. 23. Geändert durch die Richtlinie 97/36/EG des Europäischen Parlaments und des Rates (ABl. L 202 vom 30.7.1997, S. 60).
-
-Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
-
+0.784.405.226.8
 Art. 3
 
-0.784.405.226.8
+Fernmeldeverkehr
 
 Förderung der Verbreitung und Herstellung europäischer Werke
 
@@ -324,18 +376,17 @@ Bis zum 30. November 2009 gelten weiterhin die Bestimmungen in Anhang II
 Artikel 1 des Abkommens vom 26. Oktober 2004 zwischen der Schweizerischen
 Eidgenossenschaft und der Europäischen Gemeinschaft im Bereich audiovisuelle
 Medien über die Festlegung der Voraussetzungen und Bedingungen für die Beteiligung der Schweizerischen Eidgenossenschaft an den Gemeinschaftsprogrammen
-MEDIA Plus und MEDIA-Fortbildung8.
+MEDIA Plus und MEDIA-Fortbildung9.
+
+9
 
 8
 
 ABl. L 90 vom 28.3.2006, S. 22.
 
-7
+Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
 
 0.784.405.226.8
-
-Fernmeldeverkehr
-
 Anhang II
 
 Finanzieller Beitrag der Schweiz zum Programm MEDIA 2007
@@ -373,10 +424,10 @@ Jahr 2013
 
 2.
 
-Die Verordnung (EG, Euratom) Nr. 1605/2002 des Rates vom 25. Juni 20029
+Die Verordnung (EG, Euratom) Nr. 1605/2002 des Rates vom 25. Juni 200210
 über die Haushaltsordnung für den Gesamthaushaltsplan der Europäischen
 Gemeinschaften und die Verordnung (EG, Euratom) Nr. 2342/2002 der
-Kommission vom 23. Dezember 200210 mit Durchführungsbestimmungen
+Kommission vom 23. Dezember 200211 mit Durchführungsbestimmungen
 zur Verordnung (EG, Euratom) Nr. 1605/2002 des Rates finden Anwendung; dies gilt insbesondere für die Verwaltung des finanziellen Beitrags der
 Schweiz.
 
@@ -404,20 +455,21 @@ Kommission, wenn diese zu einem späteren Zeitpunkt erfolgt. Bei verspäteter Za
 für den offen stehenden Betrag berechnet. Als Zinssatz wird der am Fälligkeitstag geltende Zinssatz der Europäischen Zentralbank für ihre Geschäfte
 in Euro, erhöht um 3,5 Prozentpunkte, angewandt.
 
-9
+10
 
 ABl. L 248 vom 16.9.2002, S. 1. Geändert durch die Verordnung (EG, Euratom)
 Nr. 1995/2006 (ABl. L 390 vom 30.12.2006, S. 1).
 ABl. L 357 vom 31.12.2002, S. 1. Zuletzt geändert durch die Verordnung (EG, Euratom)
 Nr. 478/2007 der Kommission (ABl. L 111 vom 28.04.2007, S. 13).
 
-10
+11
 
-8
-
-Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
+9
 
 0.784.405.226.8
+
+Fernmeldeverkehr
+
 Anhang III
 
 Finanzkontrolle der schweizerischen Teilnehmer am Programm
@@ -456,17 +508,17 @@ Kontrollen an Ort und Stelle
 
 1. Im Rahmen dieses Abkommens ist die Kommission (sowie OLAF) berechtigt,
 auf schweizerischem Hoheitsgebiet Kontrollen und Überprüfungen an Ort und Stelle
-nach Massgabe der Verordnung (EG, Euratom) Nr. 2185/96 des Rates vom 11. November 199611 betreffend die Kontrollen und Überprüfungen vor Ort durch die
+nach Massgabe der Verordnung (EG, Euratom) Nr. 2185/96 des Rates vom 11. November 199612 betreffend die Kontrollen und Überprüfungen vor Ort durch die
 
-11
+12
+
+10
 
 ABl. L 292 vom 15.11.1996, S. 2.
 
-9
+Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
 
 0.784.405.226.8
-
-Fernmeldeverkehr
 
 Kommission zum Schutz der finanziellen Interessen der Europäischen Gemeinschaften vor Betrug und anderen Unregelmässigkeiten durchzuführen.
 2. Die Kommission bereitet die an Ort und Stelle durchgeführten Kontrollen und
@@ -505,20 +557,19 @@ Die aufgrund dieses Anhangs übermittelten oder erhaltenen Informationen unterli
 vergleichbaren Informationen nach schweizerischem Recht und nach den entsprechenden Vorschriften für die Organe der Gemeinschaft zukommt. Diese Informationen dürfen nur an Personen weitergegeben werden, die in den Gemeinschaftsorganen, den Mitgliedstaaten oder der Schweiz aufgrund ihrer amtlichen Eigenschaft
 davon Kenntnis erhalten dürfen, und zu keinem anderen Zweck als zur Gewährleistung eines wirksamen Schutzes der finanziellen Interessen der Vertragsparteien
 verwendet werden.
-10
-
-Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
-
-Art. 6
+11
 
 0.784.405.226.8
+Art. 6
+
+Fernmeldeverkehr
 
 Administrative Massnahmen und Sanktionen
 
 Unbeschadet der Anwendung des schweizerischen Strafrechts kann die Kommission
 gemäss der Verordnung (EG, Euratom) Nr. 1605/2002 des Rates, der Verordnung
 (EG, Euratom) Nr. 2342/2002 der Kommission und der Verordnung (EG, Euratom)
-Nr. 2988/95 des Rates vom 18. Dezember 199512 über den Schutz der finanziellen
+Nr. 2988/95 des Rates vom 18. Dezember 199513 über den Schutz der finanziellen
 Interessen der Europäischen Gemeinschaften zu administrativen Massnahmen und
 Sanktionen greifen.
 Art. 7
@@ -535,15 +586,15 @@ Verzug benennt. Die Vollstreckung erfolgt nach den Vorschriften des schweizerisc
 die der Gerichtshof der Europäischen Gemeinschaften und das Gericht erster Instanz
 aufgrund einer Schiedsklausel fällen, sind unter den gleichen Bedingungen vollstreckbare Titel.
 
+13
+
 12
 
 ABl. L 312 vom 23.12.1995, S. 1.
 
-11
+Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
 
 0.784.405.226.8
-
-Fernmeldeverkehr
 
 Schlussakte
 
@@ -574,11 +625,11 @@ Bernhard Marfurt
 
 Alvaro Mendonça E Moura
 
-12
-
-Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
+13
 
 0.784.405.226.8
+
+Fernmeldeverkehr
 
 Gemeinsame Erklärung der Vertragsparteien zur Begründung
 eines im beiderseitigen Interesse liegenden Dialogs auf dem Gebiet
@@ -589,7 +640,7 @@ Dialogs von beiderseitigem Interesse ist. Die beiden Vertragsparteien erklären,
 dieser Dialog sowohl im Rahmen des durch das Abkommen eingesetzten Gemischten Ausschusses als auch, sofern angebracht und nach Bedarf, in anderen Foren
 stattfinden soll. Die beiden Vertragsparteien erklären, dass in diesem Sinne Vertreter
 der Schweiz zu Sitzungen am Rande der Sitzungen des durch die Richtlinie
-97/36/EG des Europäischen Parlaments und des Rates vom 30. Juni 199713 zur
+97/36/EG des Europäischen Parlaments und des Rates vom 30. Juni 199714 zur
 Änderung der Richtlinie 89/552/EWG des Rates zur Koordinierung bestimmter
 Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Ausübung der
 Fernsehtätigkeit eingerichteten «Kontaktausschusses» eingeladen werden können.
@@ -606,31 +657,38 @@ zur Mitarbeit der Schweiz in den Ausschüssen
 Der Rat kommt überein, dass die Vertreter der Schweiz bei den sie betreffenden
 Fragen als Beobachter an den Sitzungen der Ausschüsse und Sachverständigengruppen des Programms MEDIA teilnehmen. Diese Ausschüsse und Sachverständigengruppen stimmen jedoch in Abwesenheit der Vertreter der Schweiz ab.
 
+14
+
+14
+
+ABl. L 202 vom 30.7.1997, S. 60.
+
+Beteiligung am Gemeinschaftsprogramm MEDIA 2007. Abk. mit der EG
+
+0.784.405.226.8
+
 Erklärung des Rates
 zu Anhang I des Abkommens
 Im Interesse des ordnungsgemässen Funktionierens des Abkommens:
 i)
 
-13
-
 wird entsprechend den Verpflichtungen, welche die Schweiz in Bezug auf
 den freien Empfang und die ungehinderte Weiterverbreitung eingegangen
-ABl. L 202 vom 30.7.1997, S. 60.
-
-13
-
-0.784.405.226.8
-
-Fernmeldeverkehr
-
 ist, den Fernsehsendungen, die der Rechtshoheit der Schweiz unterworfen
 sind, die gleiche Behandlung zuteil, welche die Schweiz den Fernsehsendungen, die der Rechtshoheit eines Mitgliedstaats der Gemeinschaft unterworfen sind, gemäss Artikel 1 des genannten Anhangs zukommen lässt;
-ii)
 
-14
+ii)
 
 werden entsprechend den Verpflichtungen, welche die Schweiz eingegangen
 ist, um die Anwendung der Bestimmungen über Massnahmen zu erleichtern,
 mit denen die Mitgliedstaaten die Rundfunkübertragung von Ereignissen
 von erheblicher gesellschaftlicher Bedeutung sicherstellen, die Massnahmen,
 die die Schweiz diesbezüglich trifft oder zu treffen gedenkt, genauso behandelt wie Massnahmen, die die Mitgliedstaaten gemäss Artikel 3a der Richtlinie «Fernsehen ohne Grenzen» treffen.
+
+15
+
+0.784.405.226.8
+
+16
+
+Fernmeldeverkehr

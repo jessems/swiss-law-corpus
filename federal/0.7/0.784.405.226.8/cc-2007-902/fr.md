@@ -4,8 +4,8 @@ sr: "0.784.405.226.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/902"
 title: "Accord du 11 octobre 2007 entre la Confédération suisse et la Communauté européenne dans le domaine de l'audiovisuel, établissant les termes et conditions pour la participation de la Confédération suisse au programme communautaire MEDIA 2007 (avec annexes et acte final)"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/902/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-902-20100801-fr-pdf-a.pdf"
+version: "2011-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/902/20110122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-902-20110122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Appliqué provisoirement dès le 1er septembre 2007
 Approuvé par l’Assemblée fédérale le 12 juin 20091
 Entré en vigueur le 1er août 20102
 
-(Etat le 1er août 2010)
+(Etat le 22 janvier 2011)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse», d’une part,
@@ -127,9 +127,8 @@ Art. 4
 Procédures
 
 1. Les conditions et les modalités de présentation, d’évaluation et de sélection des
-candidatures des institutions, organisations et particuliers de la Suisse sont les
-mêmes que celles applicables aux institutions, organisations et particuliers éligibles
-des Etats membres de la Communauté.
+candidatures des institutions, organisations et particuliers de la Suisse sont les mêmes que celles applicables aux institutions, organisations et particuliers éligibles des
+Etats membres de la Communauté.
 2. Conformément aux dispositions pertinentes de la décision établissant le programme MEDIA 2007, la Commission des Communautés européennes (ci-après
 dénommée «la Commission») peut prendre en considération les experts suisses
 lorsqu’elle nomme des experts indépendants pour l’aider à évaluer les projets.
@@ -241,7 +240,8 @@ Langues
 
 Le présent Accord est rédigé en double exemplaire en langues allemande, anglaise,
 bulgare, danoise, espagnole, estonienne, finnoise, française, grecque, hongroise,
-italienne, lettone, lituanienne, maltaise, néerlandaise, polonaise, portugaise, roumaine, slovaque, slovène, suédoise et tchèque, chacun de ces textes faisant également foi.
+italienne, lettone, lituanienne, maltaise, néerlandaise, polonaise, portugaise, roumaine, slovaque, slovène, suédoise et tchèque, chacun de ces textes faisant également
+foi.
 En foi de quoi, les plénipotentiaires ont apposé leur signature au bas du présent
 Accord.
 Fait à Bruxelles, le onze octobre deux mille sept.
@@ -262,7 +262,7 @@ Alvaro Mendonça E Moura
 
 Télécommunications
 
-Annexe I
+Annexe I7
 Art. 1
 
 Liberté de réception et de retransmission en matière
@@ -270,28 +270,87 @@ de radiodiffusion
 
 1. La Suisse assure la liberté de réception et de retransmission sur son territoire à
 l’égard des émissions de télévision relevant de la compétence d’un Etat membre de
-la Communauté, telle que déterminée en vertu de la directive 89/552/CEE du Conseil du 3 octobre 1989 visant à la coordination de certaines dispositions législatives,
-réglementaires et administratives des Etats membres relatives à l’exercice d’activités
-de radiodiffusion télévisuelle7 (ci-après dénommée directive «télévision sans frontières»), selon les modalités suivantes:
-la Suisse conserve le droit de:
+l’Union, telle que déterminée en vertu de la directive 2010/13/UE du Parlement
+européen et du Conseil du 10 mars 2010 visant à la coordination de certaines dispositions législatives, réglementaires et administratives des Etats membres relatives à
+la fourniture de services de médias audiovisuels8 (ci-après «la directive Services de
+médias audiovisuels») selon les modalités suivantes:
+La Suisse conserve le droit:
 a)
 
-suspendre la retransmission des émissions d’un organisme de radiodiffusion
-télévisuelle relevant de la compétence d’un Etat membre de la Communauté
-qui a enfreint d’une manière manifeste, sérieuse et grave les règles en
-matière de protection des mineurs et de la dignité humaine telles qu’énoncées aux articles 22 et 22bis de la directive «télévision sans frontières»;
+de suspendre la retransmission des émissions d’un organisme de radiodiffusion télévisuelle relevant de la compétence d’un Etat membre de l’Union qui
+a enfreint d’une manière manifeste, sérieuse et grave les règles en matière de
+protection des mineurs et de la dignité humaine telles qu’énoncées à
+l’art. 27, par. 1 ou 2, et/ou à l’art. 6 de la directive Services de médias audiovisuels;
 
 b)
 
-prendre des mesures à l’encontre d’un organisme de radiodiffusion télévisuelle établi sur le territoire d’un Etat membre de la Communauté, mais dont
-l’activité est entièrement ou principalement tournée vers le territoire suisse,
-lorsque cet établissement a eu lieu en vue de se soustraire aux règles qui
-seraient applicables à cet organisme s’il était établi sur le territoire de la
-Suisse. Ces conditions seront interprétées à la lumière de la jurisprudence
-pertinente de la Cour de justice des Communautés européennes.
+d’exiger des organismes de radiodiffusion relevant de sa compétence qu’ils
+respectent des règles plus détaillées ou plus strictes dans les domaines coordonnés par la directive Services de médias audiovisuels, pour autant que ces
+règles soient proportionnées et non discriminatoires.
 
-2. Dans les cas visés au paragraphe 1 du présent article, les mesures seront prises
-après échange de vues au sein du comité mixte institué par le présent Accord.
+2. Dans le cas où la Suisse:
+a)
+
+a exercé, conformément au par. 1, point b), sa faculté d’adopter des règles
+plus détaillées ou plus strictes d’intérêt public général et
+
+b)
+
+estime qu’un organisme de radiodiffusion relevant de la compétence d’un
+Etat membre de l’Union fournit une émission télévisée destinée entièrement
+ou principalement à son territoire,
+
+elle peut s’adresser à l’Etat membre compétent en vue de parvenir à une solution
+mutuellement satisfaisante aux éventuels problèmes rencontrés. Après réception
+d’une demande motivée émanant de la Suisse, l’Etat membre compétent demande à
+l’organisme de radiodiffusion de se conformer aux règles d’intérêt public général en
+question. L’Etat membre compétent informe dans les deux mois la Suisse des résultats obtenus à la suite de cette demande. La Suisse ou l’Etat membre peuvent de7
+8
+
+6
+
+Mise à jour selon l’art. 1 de la D no 1/2011 du comité mixte UE-Suisse du 21 janv. 2011,
+en vigueur depuis le 22 janv. 2011 (RO 2011 1599).
+JO L 298 du 17.10.1989, p. 23. Directive telle que modifiée par la directive 97/36/CE du
+Parlement européen et du Conseil du 30 juin 1997 (JO L 202 du 30.7.1997, p. 60), modifiée en dernier lieu par la directive 2007/65/CE du Parlement européen et du Conseil du
+11 déc. 2007 (JO L 332 du 18.12.2007, p. 27), et telle que codifiée dans la directive
+2010/13/UE du Parlement européen et du Conseil du 10 mars 2010 visant à la coordination de certaines dispositions législatives, réglementaires et administratives des Etats
+membres relatives à la fourniture de services de médias audiovisuels (directive Services
+de médias audiovisuels) dans sa version publiée au JO L 95 du 15.4.2010, p. 1.
+
+Participation au programme communautaire MEDIA 2007. Ac. avec la CE
+
+0.784.405.226.8
+
+mander à la Commission d’inviter les parties concernées à participer à une réunion
+ad hoc avec la Commission en marge du comité de contact afin d’examiner l’affaire.
+3. Lorsque la Suisse estime:
+a)
+
+que les résultats obtenus par l’application du par. 2 ne sont pas satisfaisants
+et
+
+b)
+
+que l’organisme de radiodiffusion en question s’est établi sur le territoire de
+l’Etat membre compétent afin de contourner les règles plus strictes, dans les
+domaines coordonnés par la présente directive, qui lui seraient applicables
+s’il était installé en Suisse,
+
+elle peut adopter des mesures appropriées à l’encontre de l’organisme de radiodiffusion concerné.
+Ces mesures doivent être objectivement nécessaires, appliquées de manière non
+discriminatoire, et proportionnées au regard des objectifs poursuivis.
+4. La Suisse ne peut prendre des mesures en application du par. 1, point a), ou du
+par. 3 du présent article que si toutes les conditions ci-après sont remplies:
+a)
+
+elle a notifié au comité mixte et à l’Etat membre dans lequel l’organisme de
+radiodiffusion est établi son intention de prendre de telles mesures, en justifiant les motifs sur lesquels elle fonde son évaluation; et
+
+b)
+
+le comité mixte a décidé que ces mesures sont proportionnées et non discriminatoires et, en particulier, que l’évaluation faite par la Suisse conformément aux par. 2 et 3 est correctement fondée.»
+
 Art. 2
 
 Evénements d’importance majeure pour la société
@@ -304,26 +363,20 @@ l’art. 3bis de la directive «télévision sans frontières».
 2. Conformément aux dispositions de l’art. 3bis de la directive «télévision sans
 frontières», la Suisse informe la Commission européenne des mesures prises ou
 envisagées à cet égard.
-
-7
-
-6
-
-JO L 298 du 17.10.1989, p. 23. Directive modifiée par la directive 97/36/CE du Parlement
-européen et du Conseil (JO L 202 du 30.7.1997, p. 60).
-
-Participation au programme communautaire MEDIA 2007. Ac. avec la CE
-
 Art. 3
-
-0.784.405.226.8
 
 Promotion de la distribution et de la production d’œuvres
 européennes
 
 Aux fins de la mise en œuvre des mesures relatives à la promotion et à la distribution d’œuvres européennes, la définition d’une œuvre européenne est celle qui figure
 à l’art. 6 de la directive «télévision sans frontières».
+
+7
+
+0.784.405.226.8
 Art. 4
+
+Télécommunications
 
 Dispositions transitoires
 
@@ -332,18 +385,17 @@ Avant le 30 novembre 2009, les dispositions de l’art. 1 de l’annexe II de l�
 26 octobre 2004 entre la Confédération suisse et la Communauté européenne dans le
 domaine de l’audiovisuel, établissant les termes et conditions pour la participation
 de la Confédération suisse aux programmes communautaires MEDIA Plus et
-MEDIA-Formation8, restent applicables.
+MEDIA-Formation9, restent applicables.
+
+9
 
 8
 
 JO L 90 du 28.3.2006, p.22.
 
-7
+Participation au programme communautaire MEDIA 2007. Ac. avec la CE
 
 0.784.405.226.8
-
-Télécommunications
-
 Annexe II
 
 Contribution financière de la Suisse au programme MEDIA 2007
@@ -383,9 +435,8 @@ Année 2013
 
 Le règlement (CE, Euratom) no 1605/2002 du Conseil du 25 juin 2002
 portant règlement financier applicable au budget général des Communautés
-européennes9 et le règlement (CE, Euratom) nº 2342/2002 de la Commission
-du 23 décembre 2002 établissant les modalités d’exécution du règlement
-(CE, Euratom) nº 1605/2002 du Conseil10 ’s’appliquent, notamment à la gestion de la contribution de la Suisse.
+européennes10 et le règlement (CE, Euratom) nº 2342/2002 de la Commission du 23 décembre 2002 établissant les modalités d’exécution du règlement (CE, Euratom) nº 1605/2002 du Conseil11 ’s’appliquent, notamment à
+la gestion de la contribution de la Suisse.
 
 3.
 
@@ -408,19 +459,20 @@ l’appel de fonds si celui-ci est envoyé plus tard par la Commission. Tout ret
 par la Suisse sur le montant dû à la date d’échéance. Le taux d’intérêt correspond au taux appliqué par la Banque centrale européenne, à la date
 d’échéance, pour ses opérations en euros, majoré de 3,5 points de pourcentage.
 
-9
 10
-
-8
+11
 
 JO L 248 du 16.9.2002, p. 1. Règlement modifié par le règlement (CE, Euratom)
 n° 1995/2006 (JO L 390 du 30.12.2006, p. 1).
 JO L 357 du 31.12.2002, p. 1. Règlement modifié en dernier lieu par le règlement (CE,
 Euratom) nº 478/2007 de la Commission (JO L 111 du 28.4.2007, p. 13).
 
-Participation au programme communautaire MEDIA 2007. Ac. avec la CE
+9
 
 0.784.405.226.8
+
+Télécommunications
+
 Annexe III
 
 Contrôle financier relatif aux participants suisses au programme
@@ -458,26 +510,27 @@ Art. 3
 Contrôles sur place
 
 1. Dans le cadre du présent Accord, la Commission (et l’OLAF) sont autorisés à
-effectuer des contrôles et vérifications sur place sur le territoire suisse, conformément aux conditions et modalités du règlement (CE, Euratom) no 2185/96 du Conseil du 11 novembre 1996 relatif aux contrôles et vérifications sur place effectués
-par la Commission pour la protection des intérêts financiers des Communautés
-européennes contre les fraudes et autres irrégularités11.
+effectuer des contrôles et vérifications sur place sur le territoire suisse, conformément aux conditions et modalités du règlement (CE, Euratom) no 2185/96 du
+Conseil du 11 novembre 1996 relatif aux contrôles et vérifications sur place effectués par la Commission pour la protection des intérêts financiers des Communautés
+européennes contre les fraudes et autres irrégularités12.
 
-11
+12
+
+10
 
 JO L 292 du 15.11.1996, p. 2.
 
-9
+Participation au programme communautaire MEDIA 2007. Ac. avec la CE
 
 0.784.405.226.8
-
-Télécommunications
 
 2. Les contrôles et vérifications sur place sont préparés et conduits par la Commission en collaboration étroite avec le Contrôle fédéral des finances suisse ou avec les
 autres autorités suisses compétentes désignées par le Contrôle fédéral des finances
 suisse, qui sont informés en temps utile de l’objet, du but et de la base juridique des
 contrôles et vérifications, de manière à pouvoir apporter toute l’aide nécessaire. À
 cet effet, les agents des autorités compétentes suisses peuvent participer aux contrôles et vérifications sur place.
-3. Si les autorités suisses concernées le souhaitent, elles peuvent effectuer les contrôles et vérifications sur place conjointement avec la Commission.
+3. Si les autorités suisses concernées le souhaitent, elles peuvent effectuer les
+contrôles et vérifications sur place conjointement avec la Commission.
 4. Lorsque les participants au programme MEDIA 2007 s’opposent à un contrôle ou
 à une vérification sur place, les autorités suisses prêtent aux contrôleurs de la Commission, en conformité avec les dispositions nationales, l’assistance nécessaire pour
 permettre l’accomplissement de leur mission de contrôle et de vérification sur place.
@@ -514,14 +567,14 @@ Mesures et sanctions administratives
 Sans préjudice de l’application du droit pénal suisse, des mesures et des sanctions
 administratives pourront être imposées par la Commission conformément au règlement (CE, Euratom) no 1605/2002 du Conseil, au règlement (CE, Euratom) no
 2342/2002 de la Commission et au règlement (CE, Euratom) no 2988/95 du Conseil
-10
-
-Participation au programme communautaire MEDIA 2007. Ac. avec la CE
+11
 
 0.784.405.226.8
 
+Télécommunications
+
 du 18 décembre 1995 relatif à la protection des intérêts financiers des Communautés
-européennes12.
+européennes13.
 Art. 7
 
 Recouvrement et exécution
@@ -535,15 +588,15 @@ lieu selon les règles de la procédure suisse. La légalité de la décision fo
 exécutoire est soumise au contrôle de la Cour de justice des Communautés européennes. Les arrêts de la Cour de justice des Communautés européennes et du Tribunal de première instance prononcés en vertu d’une clause compromissoire ont
 force exécutoire sous les mêmes conditions.
 
+13
+
 12
 
 JO L 312 du 23.12.1995, p. 1.
 
-11
+Participation au programme communautaire MEDIA 2007. Ac. avec la CE
 
 0.784.405.226.8
-
-Télécommunications
 
 Acte final
 
@@ -573,11 +626,11 @@ Bernhard Marfurt
 
 Alvaro Mendonça E Moura
 
-12
-
-Participation au programme communautaire MEDIA 2007. Ac. avec la CE
+13
 
 0.784.405.226.8
+
+Télécommunications
 
 Déclaration commune
 des parties contractantes sur le développement d’un dialogue d’intérêt
@@ -591,7 +644,7 @@ représentants de la Suisse pourront être invités à des réunions en marge de
 du «comité de contact» établi par la directive 97/36/CE du Parlement européen et du
 Conseil du 30 juin 1997 modifiant la directive 89/552/CEE du Conseil visant à la
 coordination de certaines dispositions législatives, réglementaires et administratives
-des Etats membres relatives à l’exercice d’activités de radiodiffusion télévisuelle13.
+des Etats membres relatives à l’exercice d’activités de radiodiffusion télévisuelle14.
 
 Déclaration commune
 des parties contractantes sur l’adaptation de l’accord à la nouvelle
@@ -614,29 +667,34 @@ relative à l’annexe I de l’accord
 Pour le bon fonctionnement de l’accord:
 i)
 
-13
+14
+
+14
 
 parallèlement à l’engagement pris par la Suisse en ce qui concerne la liberté
 de réception et de retransmission en matière de radiodiffusion, les émissions
 de télévision relevant de la compétence de la Suisse se verront octroyer le
 JO L 202 du 30.7.1997, p. 60.
 
-13
+Participation au programme communautaire MEDIA 2007. Ac. avec la CE
 
 0.784.405.226.8
-
-Télécommunications
 
 même traitement que celui appliqué par la Suisse aux émissions de télévision
 relevant de la compétence d’un Etat membre de la Communauté, tel que
 prévu à l’art. 1 de l’annexe I;
 ii)
 
-14
-
 parallèlement à l’engagement pris par la Suisse de faciliter l’application des
 dispositions relatives aux mesures prises par les Etats membres pour assurer
-l’accès à la radiodiffusion des événements d’importance majeure pour la
-société, un traitement égal à celui réservé aux mesures envisagées par les
-Etats membres en vertu de l’art. 3bis de la directive «télévision sans frontières» est accordé aux mesures prises ou envisagées par la Suisse à cet
-égard.
+l’accès à la radiodiffusion des événements d’importance majeure pour la société, un traitement égal à celui réservé aux mesures envisagées par les Etats
+membres en vertu de l’art. 3bis de la directive «télévision sans frontières» est
+accordé aux mesures prises ou envisagées par la Suisse à cet égard.
+
+15
+
+0.784.405.226.8
+
+16
+
+Télécommunications
