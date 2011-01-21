@@ -4,8 +4,8 @@ sr: "0.784.405.226.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/902"
 title: "Accordo dell' 11 ottobre 2007 tra la Confederazione Svizzera e la Comunità europea nel settore audiovisivo che stabilisce le modalità e le condizioni della partecipazione della Confederazione Svizzera al programma comunitario MEDIA 2007 (con all. e atto finale)"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/902/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-902-20100801-it-pdf-a.pdf"
+version: "2011-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/902/20110122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-902-20110122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Applicato provvisoriamente dal 1° settembre 2007
 Approvato dall'Assemblea federale il 12 giugno 20091
 Entrato in vigore il 1° agosto 20102
 
-(Stato 1° agosto 2010)
+(Stato 22 gennaio 2011)
 
 La Confederazione Svizzera,
 in seguito denominata «Svizzera», da una parte,
@@ -255,37 +255,96 @@ Alvaro Mendonça E Moura
 
 Telecomunicazioni
 
-Allegato I
+Allegato I7
 Art. 1
-
 Libertà di ricezione e di ritrasmissione di trasmissioni televisive
-
 1. La Svizzera garantisce libertà di ricezione e di ritrasmissione nel suo territorio
-delle trasmissioni televisive soggette alla giurisdizione di uno Stato membro della
-Comunità, determinata conformemente alla direttiva n. 89/552/CEE del Consiglio,
-del 3 ottobre 19897, relativa al coordinamento di determinate disposizioni legislative, regolamentari e amministrative degli Stati Membri concernenti l’esercizio delle
-attività televisive (di seguito «direttiva televisione senza frontiere») secondo le
-modalità seguenti:
+delle trasmissioni televisive soggette alla giurisdizione di uno Stato membro
+dell’Unione, determinata conformemente alla direttiva 2010/13/UE del Parlamento
+europeo e del Consiglio, del 10 marzo 20108, relativa al coordinamento di determinate disposizioni legislative, regolamentari e amministrative degli Stati membri
+concernenti la fornitura di servizi di media audiovisivi (di seguito denominata «direttiva sui servizi di media audiovisivi»), secondo le modalità seguenti:
 La Svizzera conserva il diritto di:
 a)
 
-sospendere la ritrasmissione dei programmi di un’emittente televisiva soggetta alla giurisdizione di uno Stato membro della Comunità che abbia violato in misura manifesta, seria e grave le disposizioni relative alla tutela dei
-minori e della dignità umana di cui agli articoli 22 e 22bis della direttiva
-«televisione senza frontiere»;
+sospendere la ritrasmissione dei programmi di un’emittente televisiva soggetta alla giurisdizione di uno Stato membro dell’Unione che abbia violato
+in misura manifesta, seria e grave le disposizioni relative alla tutela dei
+minori e della dignità umana di cui all’articolo 27 paragrafo 1 o 2 e/o
+all’articolo 6 della direttiva sui servizi di media audiovisivi; e
 
 b)
 
-prendere provvedimenti nei confronti di un’emittente televisiva che, pur
-avendo stabilito la propria sede sul territorio di uno Stato membro della
-Comunità, dirige in tutto o in parte la propria attività verso il territorio svizzero laddove la scelta di stabilirsi in tale Stato membro sia stata compiuta al
-fine di sottrarsi alla legislazione che sarebbe stata applicata ove essa si fosse
-stabilita sul territorio della Svizzera. Queste condizioni sono interpretate alla
-luce della pertinente giurisprudenza della Corte di giustizia delle Comunità
-europee.
+disporre che le emittenti televisive soggette alla sua giurisdizione rispettino
+norme più particolareggiate o più rigorose nei settori coordinati dalla direttiva sui servizi di media audiovisivi purché tali norme siano proporzionate e
+non discriminatorie.
 
-2. Nei casi di cui al paragrafo 1 del presente articolo i provvedimenti sono adottati
-in seguito a scambi di opinioni nell’ambito del comitato misto istituito dal presente
-accordo.
+2. Se la Svizzera:
+a)
+
+ha esercitato la facoltà ai sensi del paragrafo 1 lettera b di adottare norme più
+particolareggiate o più rigorose di interesse pubblico generale; e
+
+b)
+
+ritiene che un’emittente soggetta alla giurisdizione di uno Stato membro
+dell’Unione fornisca una trasmissione televisiva interamente o prevalentemente destinata al proprio territorio;
+
+può contattare lo Stato membro che esercita la giurisdizione al fine di conseguire
+una soluzione reciprocamente soddisfacente per qualsiasi problema sorto. Alla
+ricezione di una richiesta motivata presentata dalla Svizzera, lo Stato membro che ha
+giurisdizione chiede all’emittente di ottemperare alle norme d’interesse pubblico
+generale in questione. Lo Stato membro che esercita la giurisdizione comunica alla
+Svizzera entro due mesi i risultati ottenuti a seguito della richiesta. La Svizzera o lo
+Stato membro possono chiedere alla Commissione di invitare le parti interessate ad
+7
+8
+
+6
+
+Aggiornato dall’art. 1 della Dec. n. 1/2011 del comitato misto UE-Svizzera del 21 gen.
+2011, in vigore dal 22 gen. 2011 (RU 2011 1599).
+GU L 298 del 17.10.1989, pag. 23. Direttiva modificata dalla direttiva 97/36/CE del
+Parlamento europeo e del Consiglio, del 30 giu. 1997 (GU L 202 del 30.7.1997, pag. 60)
+e modificata da ultimo dalla direttiva 2007/65/CE del Parlamento europeo e del Consiglio, dell’11 dic. 2007 (GU L 332 del 18.12.2007, pag. 27), nonché codificata dalla direttiva 2010/13/UE del Parlamento europeo e del Consiglio, del 10 mar. 2010, relativa al
+coordinamento di determinate disposizioni legislative, regolamentari e amministrative
+degli Stati membri concernenti la fornitura di servizi di media audiovisivi (direttiva sui
+servizi di media audiovisivi, GU L 95 del 15.4.2010, pag. 1).
+
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
+
+0.784.405.226.8
+
+una riunione ad hoc con la Commissione organizzata a margine del comitato di
+contatto per esaminare il caso.
+3. Se la Svizzera ritiene:
+a)
+
+che i risultati conseguiti mediante l’applicazione del paragrafo 2 non siano
+soddisfacenti; e
+
+b)
+
+che l’emittente in questione si sia stabilita nello Stato membro che esercita la
+giurisdizione per eludere, nei settori coordinati dalla direttiva sui servizi di
+media audiovisivi, le norme più rigorose che le sarebbero applicabili se fosse
+stabilita in Svizzera;
+
+può adottare misure appropriate nei confronti dell’emittente interessata.
+Siffatte misure devono essere obiettivamente necessarie, applicate in modo non
+discriminatorio e proporzionate agli obiettivi perseguiti.
+4. La Svizzera può adottare misure in applicazione del paragrafo 1 lettera a o del
+paragrafo 3 del presente articolo solo alle seguenti condizioni:
+a)
+
+la Svizzera ha notificato al comitato misto e allo Stato membro nel quale
+l’emittente televisiva è stabilita la propria intenzione di adottare tali misure,
+illustrando i motivi sui quali fonda la sua valutazione; e
+
+b)
+
+il comitato misto ha deciso che dette misure sono proporzionate e non
+discriminatorie, e in particolare che le valutazioni effettuate dalla Svizzera ai
+sensi dei paragrafi 2 e 3 sono correttamente motivate.
+
 Art. 2
 
 Eventi di particolare rilevanza per la società
@@ -299,19 +358,7 @@ frontiere».
 2. Conformemente alle disposizioni dell’articolo 3bis della direttiva «televisione
 senza frontiere», la Svizzera notifica alla Commissione europea le misure adottate o
 che intende adottare in materia.
-
-7
-
-6
-
-GU L 298 del 17.10.1989, pag. 23. Direttiva modificata dalla direttiva n. 97/36/CE del
-Parlamento europeo e del Consiglio (GU L 202 del 30.07.1997, pag. 60).
-
-Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
-
 Art. 3
-
-0.784.405.226.8
 
 Promozione della distribuzione e della produzione di opere europee
 
@@ -325,20 +372,25 @@ Disposizioni transitorie
 L’articolo 1 del presente allegato si applica a partire dal 30 novembre 2009.
 Prima del 30 novembre 2009, restano applicabili le disposizioni dell’articolo 1,
 dell’allegato II, dell’accordo del 26 ottobre 2004 tra la Confederazione Svizzera e la
-Comunità europea nel settore audiovisivo che stabilisce modalità e condizioni della
-partecipazione della Confederazione Svizzera ai programmi comunitari MEDIA
-Plus e MEDIA Formazione8.
-
-8
-
-GU L 90 del 28.03.2006, pag. 22.
-
 7
 
 0.784.405.226.8
 
 Telecomunicazioni
 
+Comunità europea nel settore audiovisivo che stabilisce modalità e condizioni della
+partecipazione della Confederazione Svizzera ai programmi comunitari MEDIA
+Plus e MEDIA Formazione9.
+
+9
+
+8
+
+GU L 90 del 28.03.2006, pag. 22.
+
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
+
+0.784.405.226.8
 Allegato II
 
 Contributo finanziario della Svizzera al programma
@@ -378,8 +430,8 @@ Anno 2013
 2.
 
 Il regolamento (CE, Euratom) n. 1605/2002 del Consiglio, del 25 giugno
-20029, che stabilisce il regolamento finanziario applicabile al bilancio generale delle Comunità europee e il regolamento (CE, Euratom) n. 2342/2002
-della Commissione, del 23 dicembre 200210, recante modalità d’esecuzione
+200210, che stabilisce il regolamento finanziario applicabile al bilancio generale delle Comunità europee e il regolamento (CE, Euratom) n. 2342/2002
+della Commissione, del 23 dicembre 200211, recante modalità d’esecuzione
 del regolamento (CE, Euratom) n. 1605/2002 del Consiglio si applicano, in
 particolare, alla gestione del contributo della Svizzera.
 
@@ -402,20 +454,21 @@ pagamento del contributo darà luogo a un pagamento di interessi, da parte
 della Svizzera, sull’importo dovuto a decorrere dalla data di scadenza. Il tasso di interesse è pari al tasso applicato alla data della scadenza dalla Banca
 centrale europea per le sue operazioni in euro, maggiorato di 3,5 punti percentuali.
 
-9
 10
-
-8
+11
 
 GU L 248 del 16.09.2002, pag. 1 Regolamento modificato dal regolamento
-(CE, Euratom) n. 1995/2006, del 13 dicembre 2006 (GU L 390 del 30.12.2006, pag. 1).
+(CE, Euratom) n. 1995/2006, del 13 dic. 2006 (GU L 390 del 30.12.2006, pag. 1).
 GU L 357 del 31.12.2002, pag. 1. Regolamento modificato dal regolamento
 (CE, Euratom) n. 478/2007 della Commissione, del 23 apr. 2007 (GU L 111 del
 28.04.2007, pag. 13).
 
-Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
+9
 
 0.784.405.226.8
+
+Telecomunicazioni
+
 Allegato III
 
 Controllo finanziario dei partecipanti svizzeri al programma
@@ -455,18 +508,18 @@ Controlli sul posto
 
 1. Nel quadro dell’accordo, la Commissione (e l’OLAF) è autorizzata ad effettuare
 sul territorio svizzero controlli e verifiche sul posto, conformemente al regolamento
-(Euratom, CE) n. 2185/96 del Consiglio, dell’11 novembre 199611, relativo ai controlli e alle verifiche sul posto effettuati dalla Commissione ai fini della tutela degli
+(Euratom, CE) n. 2185/96 del Consiglio, dell’11 novembre 199612, relativo ai controlli e alle verifiche sul posto effettuati dalla Commissione ai fini della tutela degli
 interessi finanziari delle Comunità europee contro le frodi e altre irregolarità.
 
-11
+12
+
+10
 
 GU L 292 del 15.11.1996, pag. 2.
 
-9
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
 0.784.405.226.8
-
-Telecomunicazioni
 
 2. I controlli e le verifiche sul posto sono preparati e svolti dalla Commissione in
 stretta collaborazione con il Controllo federale delle finanze della Svizzera o con le
@@ -514,13 +567,13 @@ Fatta salva l’applicazione del diritto penale svizzero, la Commissione può im
 misure e sanzioni amministrative in conformità al regolamento (CE, Euratom)
 n. 1605/2002, al regolamento (CE, Euratom) n. 2342/2002 e al regolamento (CE,
 
-10
-
-Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
+11
 
 0.784.405.226.8
 
-Euratom) n. 2988/95 del Consiglio, del 18 dicembre 199512, relativo alla protezione
+Telecomunicazioni
+
+Euratom) n. 2988/95 del Consiglio, del 18 dicembre 199513, relativo alla protezione
 degli interessi finanziari delle Comunità europee.
 Art. 7
 
@@ -538,15 +591,15 @@ della Corte di giustizia delle Comunità europee e del Tribunale di primo grado
 pronunciate in virtù di una clausola compromissoria hanno forza esecutiva alle
 stesse condizioni.
 
+13
+
 12
 
 GU L 312 del 23.12.1995, pag. 1.
 
-11
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
 0.784.405.226.8
-
-Telecomunicazioni
 
 Atto finale
 
@@ -578,11 +631,11 @@ Bernhard Marfurt
 
 Alvaro Mendonça E Moura
 
-12
-
-Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
+13
 
 0.784.405.226.8
+
+Telecomunicazioni
 
 Dichiarazione comune delle parti contraenti sullo sviluppo di un
 dialogo di interesse reciproco relativo alla politica audiovisiva
@@ -592,7 +645,7 @@ dell’accordo, sia in altre sedi, ove si dimostri opportuno e necessario. Le du
 dichiarano che in questo spirito i rappresentanti della Svizzera potranno essere
 invitati a riunioni organizzate a margine delle riunioni del «comitato di contatto»
 istituito dalla direttiva 97/36/CE del Parlamento europeo e del Consiglio, del
-30 giugno 199713, che modifica la direttiva 89/552/CE del Consiglio relativa al
+30 giugno 199714, che modifica la direttiva 89/552/CE del Consiglio relativa al
 coordinamento di determinate disposizioni legislative, regolamentari e amministrative degli Stati Membri concernenti l’esercizio delle attività televisive.
 
 Dichiarazione comune delle parti contraenti sull’adeguamento
@@ -613,7 +666,9 @@ Dichiarazione del Consiglio sull’allegato I dell’accordo
 Ai fini del corretto funzionamento del presente accordo:
 i)
 
-13
+14
+
+14
 
 in conformità all’impegno assunto dalla Svizzera in merito alla libertà di
 ricezione e di ritrasmissione di trasmissioni televisive, le emittenti televisive
@@ -623,17 +678,22 @@ degli Stati membri della Comunità, come previsto all’articolo 1 del presente
 allegato.
 GU L 202 del 30.07.1997, pag. 60.
 
-13
+Partecipazione al programma comunitario MEDIA 2007. Acc . con la CE
 
-0.784.405.226.8
 ii)
 
-14
-
-Telecomunicazioni
+0.784.405.226.8
 
 in conformità all’impegno assunto dalla Svizzera di facilitare l’applicazione
 delle disposizioni relative a misure adottate dagli Stati membri per assicurare
 la trasmissione di eventi di particolare rilevanza per la società, alle misure
 adottate o previste dalla Svizzera in materia viene riservato lo stesso trattamento accordato alle misure degli Stati membri previste all’articolo 3bis della
 direttiva «televisione senza frontiere».
+
+15
+
+0.784.405.226.8
+
+16
+
+Telecomunicazioni
