@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Legge federale del 20 giugno 2003 sul sistema d'informazione per il settore degli stranieri e dell'asilo (LSISA)"
 short: "LSISA"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20110101-it-pdf-a.pdf"
+version: "2011-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20110124/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-301-20110124-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge federale
 sul sistema d’informazione per il settore degli stranieri
 e dell’asilo
 (LSISA)
-del 20 giugno 2003 (Stato 1° gennaio 2011)
+del 20 giugno 2003 (Stato 24 gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 121 capoverso 1 della Costituzione federale1;
@@ -73,34 +73,50 @@ seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 200
 1
 
 142.51
-Art. 3
 
 Cittadinanza. Domicilio. Dimora
+
+Art. 3
 
 Scopo del sistema d’informazione
 
 1 Il sistema d’informazione serve al trattamento uniforme dei dati relativi all’identità
 
 degli stranieri, incluse le persone nel settore dell’asilo.
-2 Il sistema coadiuva l’Ufficio federale nell’adempimento dei seguenti compiti nel
+2 Il sistema coadiuva l’UFM nell’adempimento dei seguenti compiti nel settore degli
 
-settore degli stranieri:12
+stranieri:12
 a.
 
 gestione dei fascicoli delle persone registrate;
 
 b.
 
-rilascio di permessi per le persone registrate;
+rilascio di carte di soggiorno per le persone registrate, comprese le carte di
+soggiorno contenenti dati biometrici;13
 
-c.13 controllo delle condizioni d’entrata e di dimora degli stranieri secondo le
-disposizioni della LStr14, dell’Accordo del 21 giugno 199915 tra la Confederazione Svizzera, da una parte, e la Comunità europea (CE) e i suoi Stati
+c.14 controllo delle condizioni d’entrata e di dimora degli stranieri secondo le
+disposizioni della LStr15, dell’Accordo del 21 giugno 199916 tra la Confederazione Svizzera, da una parte, e la Comunità europea (CE) e i suoi Stati
 membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla
-libera circolazione), dell’Accordo del 21 giugno 200116 di emendamento
+libera circolazione), dell’Accordo del 21 giugno 200117 di emendamento
 della Convenzione istitutiva dell’Associazione europea di libero scambio,
 degli Accordi di associazione alla normativa di Schengen e degli Accordi di
 associazione alla normativa di Dublino; gli accordi di associazione a Schengen e Dublino sono menzionati nell’allegato;
 d.
+
+12
+
+13
+
+14
+
+15
+16
+17
+18
+19
+
+2
 
 rilascio e controllo dei visti;
 
@@ -114,36 +130,25 @@ organizzazione di misure volte a promuovere l’integrazione degli stranieri;
 
 g.
 
-compiti di cui alla LCit17;
+compiti di cui alla LCit18;
 
 h.
 
 registrazione dei dati personali concernenti misure di respingimento;
 
-i.18 applicazione dell’Accordo sulla libera circolazione e dell’Accordo del
-21 giugno 2001 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio.
-3 Il
+i.19
 
-sistema coadiuva l’UFM nell’adempimento dei seguenti compiti nel settore
-dell’asilo:19
+applicazione dell’Accordo sulla libera circolazione e dell’Accordo del
+21 giugno 2001 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio;
 
-12
-
-13
-
-14
-15
-16
-17
-18
-
-19
-
-2
-
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
+Nuovo testo giusta l'art. 2 n. 2 del DF del 18 giu. 2010 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati
+biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175;
+FF 2010 51).
+Nuovo testo giusta l'art. 2 n. 2 del DF del 18 giu. 2010 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati
+biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175;
+FF 2010 51).
 Nuovo testo giusta il n. 2 dell’all. alla LF del 13 giu. 2008 (Complementi nel quadro della
 trasposizione degli Acc. d’associazione alla normativa di Schengen e Dublino), in vigore
 dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c).
@@ -154,23 +159,22 @@ RS 141.0
 Nuovo testo giusta il n. 2 dell’all. alla LF del 13 giu. 2008 (Complementi nel quadro della
 trasposizione degli Acc. d’associazione alla normativa di Schengen e Dublino), in vigore
 dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c).
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
 
 Sistema d’informazione per il settore degli stranieri e dell’asilo
 
 142.51
 
+j.20 agevolazione delle procedure mediante un accesso elettronico ai fascicoli del
+settore degli stranieri dell’UFM.
+3 Il
+
+sistema coadiuva l’UFM nell’adempimento dei seguenti compiti nel settore
+dell’asilo:21
 a.
 
 gestione dei fascicoli delle persone registrate;
 
-b.
-
-rilascio di documenti di viaggio svizzeri nonché di permessi per le persone
-registrate;
-
+b.22 rilascio di documenti di viaggio svizzeri e di carte di soggiorno per le persone registrate, compresi i documenti di viaggio svizzeri e le carte di soggiorno contenenti dati biometrici;
 c.
 
 acquisizione di documenti di viaggio e organizzazione della partenza
@@ -179,27 +183,70 @@ nell’ambito delle procedure di espulsione e di allontanamento;
 d.
 
 rimborso dei costi di assistenza sociale sopportati dai Cantoni giusta la
-LAsi20;
+LAsi23;
 
 e.
 
 organizzazione di misure volte a promuovere l’integrazione delle persone
 nel settore dell’asilo;
 
-f.21 valutazione delle misure sociopolitiche sostenute dall’UFM;
+f.24 valutazione delle misure sociopolitiche sostenute dall’UFM;
 g.
 
 applicazione dell’obbligo di rimborso e di garanzia giusta gli articoli 85–87
 della LAsi;
 
-h.22 determinazione dello Stato competente per lo svolgimento della procedura
-d’asilo secondo gli Accordi di associazione alla normativa di Dublino.
+h.25 determinazione dello Stato competente per lo svolgimento della procedura
+d’asilo secondo gli Accordi di associazione alla normativa di Dublino;
+i.26 agevolazione della procedura d’asilo mediante un accesso elettronico ai
+fascicoli dei richiedenti l’asilo.
 4 Il sistema serve inoltre all’allestimento di statistiche, al controllo della procedura e
 
 dell’esecuzione e alla tenuta della contabilità.
+
+20
+
+21
+
+22
+
+23
+24
+
+25
+
+26
+
+Introdotta dal n. I 2 della LF del 18 giu. 2010 che adegua disposizioni concernenti
+la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011
+(RU 2011 95; FF 2010 51).
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+Nuovo testo giusta l'art. 2 n. 2 del DF del 18 giu. 2010 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati
+biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175;
+FF 2010 51).
+RS 142.31
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+Introdotta dal n. 2 dell’all. alla LF del 13 giu. 2008 (Complementi nel quadro della
+trasposizione degli Acc. d’associazione alla normativa di Schengen e Dublino), in vigore
+dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c).
+Introdotta dal n. I 2 della LF del 18 giu. 2010 che adegua disposizioni concernenti
+la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011
+(RU 2011 95; FF 2010 51).
+
+3
+
+142.51
+
+Cittadinanza. Domicilio. Dimora
+
 5 Il numero di assicurato di cui all’articolo 50c della legge federale del 20 dicembre
 
-194623 sull’assicurazione per la vecchiaia e per i superstiti serve allo scambio elettronico di dati tra i registri ufficiali di persone.24
+194627 sull’assicurazione per la vecchiaia e per i superstiti serve allo scambio elettronico di dati tra i registri ufficiali di persone.28
 Art. 4
 
 Contenuto del sistema d’informazione
@@ -210,61 +257,77 @@ a.
 
 l’identità delle persone registrate;
 
+abis.29 dati biometrici (immagine del viso e impronte digitali);
 b.
 
-i compiti specifici dell’UFM di cui all’articolo 3 capoversi 2 e 3.25
+i compiti specifici dell’UFM di cui all’articolo 3 capoversi 2 e 3;
+
+c.
+
+...
+
+d.30
+
+un sottosistema con i fascicoli in forma elettronica delle procedure del settore degli stranieri e dell’asilo. 31
 
 2 Nel sistema d’informazione possono essere trattati dati personali degni di partico-
 
 lare protezione e profili della personalità giusta l’articolo 3 lettere c e d della legge
-federale del 19 giugno 199226 sulla protezione dei dati (LPD), nella misura in cui ciò
+federale del 19 giugno 199232 sulla protezione dei dati (LPD), nella misura in cui ciò
 sia indispensabile all’adempimento dei compiti di cui all’articolo 3.
-
-20
-21
-
-22
-
-23
-24
-25
-
-26
-
-RS 142.31
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-Introdotta dal n. 2 dell’all. alla LF del 13 giu. 2008 (Complementi nel quadro della
-trasposizione degli Acc. d’associazione alla normativa di Schengen e Dublino), in vigore
-dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c).
-RS 831.10
-Introdotto dal n. 1 dell’all. alla LF del 23 giu. 2006 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RU 2006 4165; FF 2006 397).
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-RS 235.1
-
-3
-
-142.51
 Art. 5
-
-Cittadinanza. Domicilio. Dimora
 
 Responsabilità
 
 1 L’UFM è responsabile della sicurezza del sistema d’informazione e della legalità
 
-del trattamento dei dati personali.27
-2 …28
+del trattamento dei dati personali.33
+2 …34
 
-Art. 629
+27
+28
+29
+
+30
+
+31
+
+32
+33
+
+34
+
+4
+
+RS 831.10
+Introdotto dal n. 1 dell’all. alla LF del 23 giu. 2006 sull’armonizzazione dei registri,
+in vigore dal 1° gen. 2008 (RU 2006 4165; FF 2006 397).
+Introdotta dall'art. 2 n. 2 del DF del 18 giu. 2010 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati
+biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175;
+FF 2010 51).
+Introdotta dal n. I 2 della LF del 18 giu. 2010 che adegua disposizioni concernenti
+la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011
+(RU 2011 95; FF 2010 51).
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+Abrogato dal n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla
+fusione degli uffici federali IMES e UFR, con effetto dal 29 mag. 2006 (RU 2006 1941).
+
+Sistema d’informazione per il settore degli stranieri e dell’asilo
+
+Art. 635
+
+142.51
 
 Diritto d’accesso e diritto di rettifica
 
-1 Le richieste d’accesso ai dati personali (art. 8 LPD30) e di rettifica (art. 5 cpv. 2
+1 Le richieste d’accesso ai dati personali (art. 8 LPD36) e di rettifica (art. 5 cpv. 2
 
 LPD) vanno indirizzate all’UFM.
 2 I ricorsi sono retti dall’articolo 25 LPD; vanno interposti all’UFM.
@@ -277,11 +340,11 @@ Autorità competenti
 1 L’UFM, in collaborazione con i servizi federali di cui all’articolo 9 capoverso 1
 
 lettere e ed f, nonché capoverso 2 lettera e, come pure con i Cantoni, tratta i dati
-personali nel sistema d’informazione.31
-2 Si accerta dell’esattezza dei dati personali da esso trattati (art. 5 LPD32).33
+personali nel sistema d’informazione.37
+2 Si accerta dell’esattezza dei dati personali da esso trattati (art. 5 LPD38).39
 3 Secondo
 
-l’accordo del 6 novembre 196334 tra la Svizzera e il Principato del
+l’accordo del 6 novembre 196340 tra la Svizzera e il Principato del
 Liechtenstein sul trattamento dei cittadini di un terzo Stato nel Principato del
 Liechtenstein per quanto concerne la polizia degli stranieri e sulla collaborazione
 nell’ambito di quest’ultima, le autorità del Principato del Liechtenstein competenti
@@ -290,27 +353,34 @@ in materia di stranieri sono considerate come autorità cantonali.
 4 Il Consiglio federale determina quali dati personali possono essere trattati nel
 
 sistema d’informazione dalle autorità di cui al capoverso 1.
+Art. 7a41
 
-27
+Trattamento dei dati biometrici per le carte di soggiorno e accesso
+agli stessi
 
-28
-29
+1 Per adempiere i loro compiti legali, le autorità o i servizi seguenti possono inserire
 
-30
-31
+direttamente dati biometrici nel sistema d’informazione:
 
-32
-33
+35
 
-34
+36
+37
 
-4
+38
+39
 
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-Abrogato dal n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla
-fusione degli uffici federali IMES e UFR, con effetto dal 29 mag. 2006 (RU 2006 1941).
+40
+41
+
+a.
+
+l’UFM;
+
+b.
+
+le autorità che rilasciano carte di soggiorno.
+
 Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
 seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
 (RU 2006 1941).
@@ -323,12 +393,39 @@ Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LS
 seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
 (RU 2006 1941).
 RS 0.142.115.143
+Introdotto dall'art. 2 n. 2 del DF del 18 giu. 2010 che approva e traspone nel diritto
+svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati
+biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175;
+FF 2010 51).
 
-Sistema d’informazione per il settore degli stranieri e dell’asilo
-
-Art. 835
+5
 
 142.51
+
+Cittadinanza. Domicilio. Dimora
+
+2 La registrazione dei dati biometrici e la loro trasmissione al servizio incaricato
+
+dell’allestimento delle carte di soggiorno possono essere parzialmente o interamente
+affidate a terzi.
+3 Per adempiere i loro compiti legali, le autorità o i servizi seguenti possono acce-
+
+dere ai dati biometrici del sistema d’informazione:
+a.
+
+l’UFM;
+
+b.
+
+le autorità che rilasciano carte di soggiorno.
+
+4 Le autorità trasmettono al servizio incaricato dell’allestimento delle carte di sog-
+
+giorno i dati necessari.
+5 Nell’ambito dell’assistenza amministrativa, l’UFM può trasmettere i dati biometri-
+
+ci ad altre autorità al fine di consentire l’identificazione di vittime di incidenti, catastrofi naturali e atti violenti, nonché di persone scomparse.
+Art. 842
 
 Dati relativi a ricorsi
 
@@ -344,66 +441,63 @@ Procedura di richiamo
 1 L’UFM può permettere alle seguenti autorità di accedere con procedura di richia-
 
 mo ai dati del settore degli stranieri che ha trattato o ha fatto trattare nel sistema
-d’informazione:36
+d’informazione:43
+a.44 autorità cantonali e comunali competenti in materia di stranieri, autorità cantonali e comunali di polizia, autorità cantonali di aiuto sociale e autorità cantonali preposte al mercato del lavoro e alle questioni in materia di cittadinanza, per l’adempimento dei loro compiti in materia di stranieri, nonché
+autorità cantonali e comunali di polizia, per l’identificazione di persone;
 
-35
+42
 
-36
+43
 
-37
-38
+44
 
-39
+45
 
-a.
-
-autorità cantonali e comunali competenti in materia di stranieri, autorità cantonali di polizia e autorità cantonali preposte al mercato del lavoro e alle
-questioni in materia di cittadinanza, per l’adempimento dei loro compiti in
-materia di stranieri, nonché autorità cantonali di polizia, per l’identificazione
-di persone;
+6
 
 b.
 
-… 37
+… 45
 
 c.
 
 autorità federali competenti in materia di sicurezza interna e di polizia:
-1. esclusivamente per l’identificazione delle persone nell’ambito di
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 che adegua disposizioni concernenti
+la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011 (RU 2011
+95; FF 2010 51).
+Abrogato dal n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla
+fusione degli uffici federali IMES e UFR, con effetto dal 29 mag. 2006 (RU 2006 1941).
+
+Sistema d’informazione per il settore degli stranieri e dell’asilo
+
+1.
+
+2.
+
+142.51
+
+esclusivamente per l’identificazione delle persone nell’ambito di
 scambi di informazioni di polizia, inchieste di polizia di sicurezza e di
 polizia giudiziaria, procedure d’estradizione, assistenza giudiziaria e
 amministrativa, perseguimento ed esecuzione penali in via sostitutiva,
 lotta al riciclaggio di denaro, al traffico di stupefacenti e alla criminalità
 organizzata, controllo di documenti d’identità, ricerche di persone
 scomparse e controllo delle registrazioni RIPOL ai sensi dell’ordinanza
-RIPOL del 19 giugno 199538,
-2. per la verifica delle misure di respingimento a tutela della sicurezza
+RIPOL del 19 giugno 199546,
+per la verifica delle misure di respingimento a tutela della sicurezza
 interna ed esterna della Svizzera secondo la legge federale del 21 marzo
-199739 sulle misure per la salvaguardia della sicurezza interna;
+199747 sulle misure per la salvaguardia della sicurezza interna;
 
 d.
 
 autorità di ricorso della Confederazione, per l’istruzione dei ricorsi interposti
 presso di esse;
-
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-Abrogato dal n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla
-fusione degli uffici federali IMES e UFR, con effetto dal 29 mag. 2006 (RU 2006 1941).
-[RU 1995 3641, 1996 2685 appendice 3 n. 3, 2000 2951, 2002 3151 art. 60 n. 3,
-2004 4813 all. n. 8, 2006 937. RU 2008 5013 art. 24]. Vedi ora l’O RIPOL del
-15 ott. 2008, in vigore dal 5 dic. 2008 (RS 361.0).
-RS 120
-
-5
-
-142.51
-
-Cittadinanza. Domicilio. Dimora
 
 e.
 
@@ -430,60 +524,54 @@ i.
 autorità fiscali cantonali, per l’adempimento dei loro compiti in materia di
 riscossione dell’imposta alla fonte;
 
-j.40 uffici dello stato civile e relative autorità di vigilanza: per l’identificazione
+j.48 uffici dello stato civile e relative autorità di vigilanza: per l’identificazione
 delle persone in relazione con eventi di stato civile, per la preparazione della
 celebrazione del matrimonio o della registrazione dell’unione domestica
-nonché per evitare l’elusione del diritto in materia di stranieri giusta gli articoli 97a capoverso 1 del Codice civile41 e 6 capoverso 2 della legge del
-18 giugno 200442 sull’unione domestica registrata.
+nonché per evitare l’elusione del diritto in materia di stranieri giusta gli articoli 97a capoverso 1 del Codice civile49 e 6 capoverso 2 della legge del
+18 giugno 200450 sull’unione domestica registrata.
+
+46
+
+47
+48
+
+49
+50
+
+[RU 1995 3641, 1996 2685 appendice 3 n. 3, 2000 2951, 2002 3151 art. 60 n. 3,
+2004 4813 all. n. 8, 2006 937. RU 2008 5013 art. 24]. Vedi ora l’O RIPOL del
+15 ott. 2008, in vigore dal 5 dic. 2008 (RS 361.0).
+RS 120
+Introdotta dal n. II 1 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
+caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
+2159).
+RS 210
+RS 211.231
+
+7
+
+142.51
+
+Cittadinanza. Domicilio. Dimora
+
 2 L’UFM
 
 può permettere alle seguenti autorità di accedere con procedura di
-richiamo ai dati del settore degli stranieri che ha trattato o ha fatto trattare nel sistema d’informazione:43
-
-40
-
-41
-42
-43
-
-44
-
-6
-
-a.
-
-autorità cantonali e comunali competenti in materia di stranieri, autorità cantonali di polizia, autorità cantonali di assistenza sociale e autorità cantonali
-preposte al mercato del lavoro, per l’adempimento dei loro compiti in materia di asilo, nonché autorità cantonali di polizia, per l’identificazione di persone;
-
+richiamo ai dati del settore degli stranieri che ha trattato o ha fatto trattare nel sistema d’informazione:51
+a.52 autorità cantonali e comunali competenti in materia di stranieri, autorità cantonali e comunali di polizia, autorità cantonali di aiuto sociale e autorità cantonali preposte al mercato del lavoro, per l’adempimento dei loro compiti in
+materia di asilo, nonché autorità cantonali e comunali di polizia, per l’identificazione di persone;
 b.
 
-… 44
+… 53
 
 c.
 
 autorità federali competenti in materia di sicurezza interna e di polizia:
 1. esclusivamente per l’identificazione delle persone nell’ambito di scambi di informazioni di polizia, inchieste di polizia di sicurezza e di polizia giudiziaria, procedure d’estradizione, assistenza giudiziaria e amministrativa, perseguimento ed esecuzione penali in via sostitutiva, lotta al
-riciclaggio di denaro, al traffico di stupefacenti e alla criminalità organizzata, controllo di documenti d’identità, ricerche di persone scomparIntrodotta dal n. II 1 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
-caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
-2159).
-RS 210
-RS 211.231
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-Abrogato dal n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla
-fusione degli uffici federali IMES e UFR, con effetto dal 29 mag. 2006 (RU 2006 1941).
-
-Sistema d’informazione per il settore degli stranieri e dell’asilo
-
-2.
-
-142.51
-
-se, controllo delle registrazioni RIPOL ai sensi dell’ordinanza RIPOL
+riciclaggio di denaro, al traffico di stupefacenti e alla criminalità organizzata, controllo di documenti d’identità, ricerche di persone scomparse, controllo delle registrazioni RIPOL ai sensi dell’ordinanza RIPOL
 del 19 giugno 1995 e valutazione dell’indegnità ai sensi dell’articolo 53
 della LAsi,
-per l’adempimento dei compiti di cui all’articolo 99 della LAsi;
+2. per l’adempimento dei compiti di cui all’articolo 99 della LAsi;
 
 d.
 
@@ -507,10 +595,35 @@ h.
 
 autorità fiscali cantonali, per i loro compiti in materia di riscossione dell’imposta alla fonte;
 
-i.45 uffici dello stato civile e relative autorità di vigilanza: per l’identificazione
+i.54 uffici dello stato civile e relative autorità di vigilanza: per l’identificazione
 delle persone in relazione con eventi di stato civile, per la preparazione della
 celebrazione del matrimonio o della registrazione dell’unione domestica
-nonché per evitare l’elusione del diritto in materia di stranieri giusta gli articoli 97a capoverso 1 del Codice civile e 6 capoverso 2 della legge del
+nonché per evitare l’elusione del diritto in materia di stranieri giusta gli arti51
+
+52
+
+53
+54
+
+8
+
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+Nuovo testo giusta il n. I 2 della LF del 18 giu. 2010 che adegua disposizioni concernenti
+la registrazione di dati nel settore della migrazione, in vigore dal 24 gen. 2011 (RU 2011
+95; FF 2010 51).
+Abrogato dal n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla
+fusione degli uffici federali IMES e UFR, con effetto dal 29 mag. 2006 (RU 2006 1941).
+Introdotta dal n. II 1 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
+caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
+2159).
+
+Sistema d’informazione per il settore degli stranieri e dell’asilo
+
+142.51
+
+coli 97a capoverso 1 del Codice civile e 6 capoverso 2 della legge del
 18 giugno 2004 sull’unione domestica registrata.
 Art. 10
 
@@ -518,7 +631,7 @@ Concessione dell’accesso
 
 1 La decisione relativa alla concessione dell’accesso al sistema d’informazione alle
 
-autorità di cui all’articolo 9 spetta all’UFM.46
+autorità di cui all’articolo 9 spetta all’UFM.55
 2 I collaboratori delle autorità che hanno diritto d’accesso al sistema d’informazione
 
 possono accedere, su richiesta, esclusivamente ai dati necessari all’adempimento dei
@@ -531,39 +644,14 @@ Concessione dell’accesso a terzi incaricati
 
 l’UFM o le autorità partecipanti al sistema d’informazione menzionate
 nell’articolo 7 capoverso 1 affidano a un terzo, in virtù di un’autorizzazione legale,
-l’adempimento di compiti giusta la LStr47, la legge sull’asilo48 o la legge sulla
-cittadinanza49, l’ufficio federale competente ai sensi dell’articolo 3 capoversi 2 o 3
+l’adempimento di compiti giusta la LStr56, la legge sull’asilo57 o la legge sulla
+cittadinanza58, l’ufficio federale competente ai sensi dell’articolo 3 capoversi 2 o 3
 può concedere a questo terzo di accedere, mediante procedura di richiamo, ai dati
-
-45
-
-46
-
-47
-48
-49
-
-Introdotta dal n. II 1 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
-caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
-2159).
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-RS 142.20
-RS 142.31
-RS 141.0
-
-7
-
-142.51
-
-Cittadinanza. Domicilio. Dimora
-
 personali trattati nel sistema d’informazione necessari all’adempimento dei suoi
-compiti legali.50
+compiti legali.59
 2 L’UFM si assicura che i terzi incaricati rispettino le prescrizioni applicabili in
 
-materia di protezione dei dati e di sicurezza informatica.51
+materia di protezione dei dati e di sicurezza informatica.60
 3 Il Consiglio federale disciplina i particolari.
 
 Sezione 4: Comunicazione dei dati
@@ -574,53 +662,21 @@ Ripresa da parte dei Cantoni
 1 Il Dipartimento federale di giustizia e polizia può autorizzare le autorità cantonali,
 
 per fini di razionalizzazione, a riprendere nei loro sistemi d’informazione i dati di
-persone per le quali sono competenti giusta la LStr52, la legge sull’asilo53 o la legge
-sulla cittadinanza54.55
-2 La richiesta va indirizzata all’UFM.56
-
-Art. 13
-
-Comunicazione di serie di dati o elenchi elettronici
-
-1 L’UFM può comunicare alle seguenti autorità od organizzazioni, per l’adempi-
-
-mento dei loro compiti legali, sotto forma di serie di dati o elenchi elettronici, i dati
-personali del settore degli stranieri che ha trattato o ha fatto trattare nel sistema
-d’informazione:57
-a.
-
-autorità di cui all’articolo 9 capoverso 1;
-
-b.
-
-autorità federale cui compete l’allestimento della statistica giusta la legge
-federale del 9 ottobre 199258 sulla statistica federale;
-
-c.
-
-terzi incaricati giusta l’articolo 11.
-
-2 L’UFM può comunicare alle seguenti autorità od organizzazioni, per l’adempi-
-
-mento dei loro compiti legali, sotto forma di serie di dati o elenchi elettronici, i dati
-
-50
-51
-
-52
-53
-54
+persone per le quali sono competenti giusta la LStr61, la legge sull’asilo62 o la legge
+sulla cittadinanza63.64
 55
+
 56
-
 57
-
 58
+59
+60
 
-8
+61
+62
+63
+64
 
-Nuovo testo giusta il n. II 2 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore
-dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
 Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
 seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
 (RU 2006 1941).
@@ -632,17 +688,59 @@ dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
 Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
 seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
 (RU 2006 1941).
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-RS 431.01
+RS 142.20
+RS 142.31
+RS 141.0
+Nuovo testo giusta il n. II 2 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore
+dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
 
-Sistema d’informazione per il settore degli stranieri e dell’asilo
+9
 
 142.51
 
+Cittadinanza. Domicilio. Dimora
+
+2 La richiesta va indirizzata all’UFM.65
+
+Art. 13
+
+Comunicazione di serie di dati o elenchi elettronici
+
+1 L’UFM può comunicare alle seguenti autorità od organizzazioni, per l’adempi-
+
+mento dei loro compiti legali, sotto forma di serie di dati o elenchi elettronici, i dati
+personali del settore degli stranieri che ha trattato o ha fatto trattare nel sistema
+d’informazione:66
+a.
+
+autorità di cui all’articolo 9 capoverso 1;
+
+b.
+
+autorità federale cui compete l’allestimento della statistica giusta la legge
+federale del 9 ottobre 199267 sulla statistica federale;
+
+c.
+
+terzi incaricati giusta l’articolo 11.
+
+2 L’UFM può comunicare alle seguenti autorità od organizzazioni, per l’adempi-
+
+mento dei loro compiti legali, sotto forma di serie di dati o elenchi elettronici, i dati
 personali del settore dell’asilo che ha trattato o ha fatto trattare nel sistema
-d’informazione:59
+d’informazione:68
+
+65
+
+66
+
+67
+68
+
+69
+
+10
+
 a.
 
 autorità di cui all’articolo 9 capoverso 2;
@@ -658,7 +756,7 @@ terzi incaricati giusta l’articolo 11;
 
 d.
 
-Organizzazione svizzera d’aiuto ai rifugiati, per il coordinamento dei compiti che la LAsi60 affida alle istituzioni di soccorso autorizzate;
+Organizzazione svizzera d’aiuto ai rifugiati, per il coordinamento dei compiti che la LAsi69 affida alle istituzioni di soccorso autorizzate;
 
 e.
 
@@ -671,68 +769,61 @@ Cassa di compensazione svizzera e casse di compensazione cantonali, per
 l’adempimento dei loro compiti in materia di finanziamento dei contributi
 minimi dell’AVS per i richiedenti l’asilo senza attività lucrativa.
 
-Art. 1461
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+RS 431.01
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+RS 142.31
+
+Sistema d’informazione per il settore degli stranieri e dell’asilo
+
+Art. 1470
+
+142.51
 
 Comunicazione nel caso specifico
 
 Nel caso specifico, l’UFM può, su richiesta scritta e motivata, comunicare ad altre
 autorità i dati personali del sistema d’informazione di cui esse necessitano per
 l’adempimento dei loro compiti legali.
-Art. 1562
+Art. 1571
 
 Comunicazione all’estero
 
-La comunicazione di dati all’estero è retta dall’articolo 6 LPD63, dagli articoli 105–
-107, 111a–111d, 111i LStr64 nonché dagli articoli 97, 98, 102abis 65, 102b
-e 102c66 LAsi67.
-
-59
-
-60
-61
-
-62
-
-63
-64
-65
-66
-67
-
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-RS 142.31
-Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
-seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
-(RU 2006 1941).
-Nuovo testo giusta il n. 2 dell’all. alla LF del 13 giu. 2008 (Complementi nel quadro della
-trasposizione degli Acc. d’associazione alla normativa di Schengen e Dublino), in vigore
-dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c).
-RS 235.1
-RS 142.20; vedi anche art. 127 LStr.
-Vedi RS 362 art. 3 n. 2 e cifra V della mod. del 16 dic. 2005 della LAsi (RU 2006 4745).
-Vedi RS 362 art. 3 n. 2.
-RS 142.31
-
-9
-
-142.51
-
-Cittadinanza. Domicilio. Dimora
+La comunicazione di dati all’estero è retta dall’articolo 6 LPD72, dagli articoli 105–
+107, 111a–111d, 111i LStr73 nonché dagli articoli 97, 98, 102abis 74, 102b
+e 102c75 LAsi76.
 
 Sezione 5: Disposizioni esecutive
 Art. 16
 
 Obbligo di vigilanza dell’organo di controllo cantonale
 
-L’organo di controllo cantonale (art. 37 cpv. 2 LPD68) sorveglia che sia rispettata la
+L’organo di controllo cantonale (art. 37 cpv. 2 LPD77) sorveglia che sia rispettata la
 protezione dei dati nella sua sfera di competenza.
 Art. 17
 
 Disposizioni esecutive
 
 Il Consiglio federale emana le disposizioni esecutive. Disciplina segnatamente:
+
+70
+
+71
+
+72
+73
+74
+75
+76
+77
+
 a.
 
 le categorie dei dati personali trattati e i diritti d’accesso (diritti di consultazione e di trattamento);
@@ -750,13 +841,32 @@ d.
 l’anonimizzazione e la distruzione dei dati personali una volta trascorsa la
 durata di conservazione.
 
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in
+seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006
+(RU 2006 1941).
+Nuovo testo giusta il n. 2 dell’all. alla LF del 13 giu. 2008 (Complementi nel quadro della
+trasposizione degli Acc. d’associazione alla normativa di Schengen e Dublino), in vigore
+dal 12 dic. 2008 (RU 2008 5407 5405 art. 2 lett. c).
+RS 235.1
+RS 142.20; vedi anche art. 127 LStr.
+Vedi RS 362 art. 3 n. 2 e cifra V della mod. del 16 dic. 2005 della LAsi (RU 2006 4745).
+Vedi RS 362 art. 3 n. 2.
+RS 142.31
+RS 235.1
+
+11
+
+142.51
+
+Cittadinanza. Domicilio. Dimora
+
 Sezione 6: Disposizioni finali
 Art. 18
 
 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
-…69
+…78
 Art. 19
 
 Referendum ed entrata in vigore
@@ -764,15 +874,13 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 29 maggio 200670
+Data dell’entrata in vigore: 29 maggio 200679
 
-68
-69
-70
+78
+79
 
-10
+12
 
-RS 235.1
 Le modifiche possono essere consultate alla RU 2006 1931.
 DCF del 12 apr. 2006.
 
@@ -780,45 +888,45 @@ DCF del 12 apr. 2006.
 
 Sistema d’informazione per il settore degli stranieri e dell’asilo
 
-Allegato71
+Allegato80
 (art. 3 cpv. 2 lett. c)
 
 1. Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-71
+80
 
-72
-73
-74
-75
-76
+81
+82
+83
+84
+85
 
 a.
 
-Accordo del 26 ottobre 200472 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 200481 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 200473 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 200482 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i Comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 200474 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200483 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 200575 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 200584 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 200876 tra la Confederazione Svizzera, l’Unione
+Protocollo del 28 febbraio 200885 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’Accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della
@@ -834,7 +942,7 @@ RS 0.360.598.1
 RS 0.360.314.1
 RS 0.360.514.1. Non ancora pubblicato.
 
-11
+13
 
 142.51
 
@@ -843,35 +951,35 @@ Cittadinanza. Domicilio. Dimora
 2. Accordi di associazione alla normativa di Dublino
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-77
-78
-79
-80
+86
+87
+88
+89
 
-12
+14
 
 a.
 
-Accordo del 26 ottobre 200477 tra la Confederazione Svizzera e la Comunità
+Accordo del 26 ottobre 200486 tra la Confederazione Svizzera e la Comunità
 europea sui criteri e i meccanismi per determinare lo Stato competente per
 l’esame di una domanda di asilo presentata in uno degli Stati membri o in
 Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 200478 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200487 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda d’asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 200879 tra tra la Confederazione Svizzera e la
+Protocollo del 28 febbraio 200888 tra tra la Confederazione Svizzera e la
 Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una
 domanda di asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 200880 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 200889 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
