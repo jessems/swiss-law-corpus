@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.234"
 title: "Vertrag zwischen dem Regierungsrat des Kantons Schaffhausen und der Pädagogischen Hochschule Zürich über die Zusammenarbeit der Pädagogischen Hochschule Schaffhausen mit der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/70965/de"
+version: "2011-01-24"
+source: "https://www.lexfind.ch/tolv/70966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14053"
 format: "pdf"
 ---
@@ -86,25 +86,25 @@ Die Pädagogische Hochschule Schaffhausen führt den Zusatz "eine Partnerschule 
 
 Schaffhauser Rechtsbuch 1997
 
-410.234
-
 Zusammenarbeit der PH Schaffhausen und der PH Zürich
+
+410.234
 
 dieser Zusammenarbeitsvertrag oder ein Nachfolgevertrag mit entsprechender Regelung zur Namensführung in Kraft ist.
 
 5.
 
-Gegenseitige Einsitznahme
+Austausch 1)
 
 Die Rektorin oder der Rektor der Pädagogischen Hochschule
-Schaffhausen nimmt mit beratender Stimme Einsitz in der erweiterten Schulleitung der Pädagogischen Hochschule Zürich. Sie oder
-er hat das Recht, von der engeren Schulleitung angehört zu werden und dieser Anträge zu stellen.
+Schaffhausen hat das Recht, von der Hochschulleitung der Pädagogischen Hochschule Zürich angehört zu werden und dieser Antrag zu stellen.
+Sie oder er erhält Traktandenliste und Protokoll der Sitzungen der
+Hochschulleitung der Pädagogischen Hochschule Zürich. Daneben
+organisiert die Pädagogische Hochschule Zürich einmal pro Semester ein Treffen, das dem Austausch dient. Die jeweilige Traktandenliste wird gemeinsam erstellt.
 Die Pädagogische Hochschule Zürich hat Anspruch auf eine Vertretung mit Stimmrecht in der Aufsichtskommission der Pädagogischen Hochschule Schaffhausen.
 Auf der Ebene der Fachgruppen wird eine enge Zusammenarbeit
 der Dozierenden angestrebt. Die Dozierenden der Pädagogischen
-Hochschule Schaffhausen nehmen mit Stimmrecht Einsitz in den
-Fachbereichen bzw. Fachgruppen der Pädagogischen Hochschule
-Zürich.
+Hochschule Schaffhausen nehmen mit Stimmrecht in den Fachbereichen der Pädagogischen Hochschule Zürich Einsitz.
 
 6.
 
@@ -122,18 +122,20 @@ Schaffhauser Erziehungsrates geregelt. Es richtet sich nach den
 Bestimmungen über die Zulassung zum Studium an der Pädagogischen Hochschule Zürich.
 Die Pädagogische Hochschule Schaffhausen kann in Absprache
 mit der Schulleitung der Pädagogischen Hochschule Zürich auf die
-Durchführung eigener Aufnahmeprüfungen im Rahmen des Zulassungsverfahrens verzichten und ihren Prüfungskandidatinnen und
--kandidaten die Teilnahme an den Prüfungen der Pädagogischen
-Hochschule Zürich ermöglichen.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 3
 
 410.234
 
 Zusammenarbeit der PH Schaffhausen und der PH Zürich
+
+Durchführung eigener Aufnahmeprüfungen im Rahmen des Zulassungsverfahrens verzichten und ihren Prüfungskandidatinnen und
+-kandidaten die Teilnahme an den Prüfungen der Pädagogischen
+Hochschule Zürich ermöglichen.
 
 8.
 
@@ -166,18 +168,19 @@ Vergleichbare Studienleistungen werden gegenseitig anerkannt.
 
 Forschung
 
-Die Pädagogische Hochschule Schaffhausen betreibt keine eigenständige Forschungsabteilung. Schaffhauser Dozierende und Studierende sind berechtigt, sich nach Möglichkeit an den Forschungsprojekten der Pädagogischen Hochschule Zürich zu beteiligen und eigene Forschungsthemen einzubringen. Ein Anspruch
-auf Mitwirkung oder Berücksichtigung von Vorschlägen besteht
-nicht.
+Die Pädagogische Hochschule Schaffhausen betreibt keine eigenständige Forschungsabteilung. Schaffhauser Dozierende und Stu-
 
 4
 
 Schaffhauser Rechtsbuch 1997
 
-410.234
-
 Zusammenarbeit der PH Schaffhausen und der PH Zürich
 
+410.234
+
+dierende sind berechtigt, sich nach Möglichkeit an den Forschungsprojekten der Pädagogischen Hochschule Zürich zu beteiligen und eigene Forschungsthemen einzubringen. Ein Anspruch
+auf Mitwirkung oder Berücksichtigung von Vorschlägen besteht
+nicht.
 Die Mitwirkung von Schaffhauser Dozierenden und Studierenden
 ist unter anteilsmässiger finanzieller Beteiligung des Kantons
 Schaffhausen möglich. Die Schulleitung der Pädagogischen Hochschule Schaffhausen entscheidet aufgrund der zur Verfügung stehenden Kredite über die Mitwirkung.
@@ -210,6 +213,16 @@ Dozierende
 Die Anstellung von Dozierenden und die Vergabe von Lehraufträgen an der Pädagogischen Hochschule Schaffhausen obliegen den
 zuständigen Organen des Kantons Schaffhausen.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2011
+
+5
+
+410.234
+
+Zusammenarbeit der PH Schaffhausen und der PH Zürich
+
 14.
 
 Qualitätsmanagement
@@ -217,16 +230,6 @@ Qualitätsmanagement
 Die Pädagogische Hochschule Schaffhausen richtet sich in Bezug
 auf das Qualitätsmanagement nach den Rahmenbedingungen und
 Standards der Pädagogischen Hochschule Zürich.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2008
-
-5
-
-410.234
-
-Zusammenarbeit der PH Schaffhausen und der PH Zürich
 
 15.
 
@@ -263,22 +266,19 @@ Schiedspersonen bezeichnen gemeinsam ein drittes Mitglied des
 Schiedsgerichts, das den Vorsitz führt. Im Übrigen bestimmt sich
 das Verfahren nach den einschlägigen Bestimmungen des Gerichtsverfassungsgesetzes und der Zivilprozessordnung des Kantons Zürich (LS 211.1 und 271).
 Die Entscheide des Schiedsgerichts sind endgültig.
-
-19.
-
-Vertragsänderung und Kündigung
-
-Dieser Zusammenarbeitsvertrag kann unter Einhaltung einer Kündigungsfrist von drei Jahren schriftlich jeweils auf den 30. Septem-
-
 6
 
 Schaffhauser Rechtsbuch 1997
 
-410.234
-
 Zusammenarbeit der PH Schaffhausen und der PH Zürich
 
-ber gekündigt werden. Einvernehmliche Vertragsänderungen bleiben vorbehalten.
+19.
+
+410.234
+
+Vertragsänderung und Kündigung
+
+Dieser Zusammenarbeitsvertrag kann unter Einhaltung einer Kündigungsfrist von drei Jahren schriftlich jeweils auf den 30. September gekündigt werden. Einvernehmliche Vertragsänderungen bleiben vorbehalten.
 
 20.
 
@@ -286,9 +286,12 @@ Inkrafttreten
 
 Dieser Vertrag tritt am 1. Januar 2003 in Kraft.
 
+Fussnoten:
+1) Fassung von Ziff. 5 vom 18./24. Januar 2011, in Kraft getreten am 24. Januar 2011 (Amtsblatt 2011, S. 146).
+
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2011
 
 7
 
