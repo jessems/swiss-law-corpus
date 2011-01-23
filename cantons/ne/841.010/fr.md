@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.010"
 title: "Règlement d'exécution de la loi sur l'aide au logement"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63787/fr"
+version: "2011-01-24"
+source: "https://www.lexfind.ch/tolv/63789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12182"
 format: "pdf"
 ---
@@ -17,8 +17,11 @@ décembre
 Règlement d'exécution
 de la loi sur l'aide au logement
 
+Etat au
+24 janvier 2011
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'aide au logement, du 30 janvier 20081),
+vu la loi sur l'aide au logement (LAL2), du 30 janvier 20081),
 arrête :
 
 CHAPITRE 1
@@ -70,7 +73,9 @@ Art. 4 Le département assume ses tâches par l'office cantonal du logement.
 L'office du logement est, dans les limites fixées à l'article 34, alinéa 2, de la loi,
 l'autorité compétente au sens du présent règlement.
 
-FO 2008 No 58
+o
+
+FO 2008 N 58
 1)
 RSN 841.00
 
@@ -151,29 +156,33 @@ solidaires.
 
 Prêts
 
-Art. 10 1Dans la mesure où le marché des capitaux ne permet pas d'assurer
-le financement d'un projet, l'Etat peut octroyer des prêts garantis par gage
-immobilier.
+Art. 102) 1Dans la mesure où un maître d'ouvrage d'utilité publique ne peut
+assurer la part du financement permettant d'obtenir un crédit auprès d'un
+institut financier, l'Etat peut octroyer des prêts garantis par gage immobilier.
 2
 
-Le prêt se monte au maximum à 15% de la totalité du coût de l'opération,
+Le prêt se monte au maximum à 20% de la totalité du coût de l'opération,
 terrain compris, estimé à la valeur réelle.
 3
 
 Le taux du prêt peut être fixé jusqu'à concurrence du taux d'intérêt de
 référence.
+2)
+
+2
+
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
+
+841.010
 4
 
 Les prêts octroyés par l'Etat ont une durée, en principe, de 25 ans.
 
-2
-
-841.010
 Prise en charge
 d'intérêts
 
-Art. 11 1Lors de rénovations d'immeubles, l'Etat peut prendre en charge une
-partie des intérêts du crédit accordé à un maître d'ouvrage d'utilité publique,
+Art. 113) 1Lors de rénovations d'immeubles, l'Etat peut prendre en charge tout
+ou partie des intérêts du crédit accordé à un maître d'ouvrage d'utilité publique,
 pour une durée de 20 ans au maximum.
 2
 
@@ -237,6 +246,14 @@ Les projets prévoyant la mise à disposition du terrain par la commune ou des
 particuliers, sous forme de droit de superficie, peuvent bénéficier des aides de
 l'Etat si la rente afférente au droit de superficie est conforme à l'article 8 du
 présent règlement.
+
+3)
+
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
+
+3
+
+841.010
 Fonds propres
 
 Art. 17 Les fonds propres de la coopérative d’habitation ou de la fondation
@@ -248,9 +265,6 @@ Mesures
 
 Art. 18 1Les immeubles construits avec l'aide des pouvoirs publics doivent
 satisfaire au minimum au standard MINERGIE.
-3
-
-841.010
 2
 
 Pour les rénovations, ce principe doit être considéré comme un objectif à
@@ -322,6 +336,10 @@ du présent règlement.
 
 Toute modification apportée au projet avant la mise à l'enquête doit être
 approuvée par l'office.
+
+4
+
+841.010
 Examen
 
 Art. 23
@@ -336,12 +354,8 @@ Il peut mandater une commission ad hoc pour l’examen préalable.
 
 Requête définitive
 
-4
-
-Art. 24 1La requête définitive est accompagnée d'un dossier comprenant les
+Art. 244) 1La requête définitive est accompagnée d'un dossier comprenant les
 pièces suivantes:
-
-841.010
 a) une copie du permis de construire définitif et exécutoire; l'ouvrage autorisé
 doit répondre aux directives techniques prévues par l'article 13 du présent
 règlement;
@@ -351,9 +365,9 @@ officiel;
 d) les plans d'exécution à l'échelle du 1:100 ou du 1:50 de chaque niveau, les
 coupes et les dessins de toutes les façades;
 e) le descriptif du bâtiment (matériaux, systèmes d'isolation, équipements);
-f) une copie du certificat MINERGIE ou, en cas de rénovation, un justificatif
-énergétique attestant que les conditions du standard MINERGIE ne
-pourraient pas être respectées;
+f) une copie du certificat MINERGIE provisoire ou, en cas de rénovation, un
+justificatif énergétique attestant que les conditions du standard MINERGIE
+ne pourraient pas être respectées;
 g) le calcul du volume de construction;
 h) la récapitulation des coûts de réalisation établie selon les différents CFC
 (code des frais de construction);
@@ -371,12 +385,13 @@ Toute modification ultérieure des plans doit être approuvée par l'office
 cantonal du logement avant l'exécution des travaux.
 Décision
 
-Art. 25 1L'Etat décide du type d'aide(s) accordée(s) au sens du chapitre 2 du
+Art. 255) 1L'Etat décide du type d'aide(s) accordée(s) au sens du chapitre 2 du
 présent règlement.
 2
 
-L'Etat peut cumuler les aides et ainsi contribuer à l'abaissement des loyers
-d'un immeuble de 10% au maximum.
+L'Etat peut cumuler, dans des cas particuliers, les aides jusqu'à 20% au
+maximum du coût global de l'opération et ainsi contribuer à l'abaissement des
+loyers d'un immeuble.
 3
 
 L'Etat peut, exceptionnellement, augmenter sa participation à 15% au
@@ -386,21 +401,29 @@ rénovation particulièrement défavorables.
 Fixation du revenu
 locatif
 
-Art. 26 Le revenu locatif initial des immeubles aidés par l'Etat est fixé, en
+Art. 266) Le revenu locatif initial des immeubles aidés par l'Etat est fixé, en
 principe annuellement, par l'office cantonal du logement et ne peut être
 supérieur aux éléments suivants:
+4)
+5)
+6)
+
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
+
+5
+
+841.010
 a) l'intérêt des fonds propres est fixé par l'office en fonction de son
 appréciation du marché; il ne peut toutefois excéder de plus de 1% celui du
 taux hypothécaire de référence;
 b) l'intérêt du capital emprunté calculé sur la base du taux hypothécaire de
 référence;
-c) un amortissement d'au moins 1% du capital emprunté;
+c) un amortissement d'au moins 1% du capital emprunté ou, en cas de prise
+en charge d'intérêts, selon le contrat de prêt hypothécaire;
 d) un quota de 1,7% du décompte final, représentant notamment les frais
 d'entretien et d'administration, les impôts, ainsi que les assurances.
-
-5
-
-841.010
 Fonds de
 régulation des
 loyers
@@ -419,11 +442,11 @@ loyers, après consultation de la commune du lieu de situation de l'immeuble.
 
 L'Etat peut édicter des directives sur la gestion du fonds.
 
-Variation du
-revenu locatif
+Surveillance des
+loyers
 
-Art. 28 1Le revenu locatif ne peut être modifié qu'en cas de variation des
-éléments composant le revenu locatif.
+Art. 287) 1Le revenu locatif ne peut être modifié sans l'autorisation du
+Département de la gestion du territoire.
 2
 
 La décision de l'Etat en matière d'application de la dégressivité des aides
@@ -460,6 +483,13 @@ Art. 31 1Les bénéficiaires de l'aide des pouvoirs publics transmettent,
 annuellement, à l'office cantonal du logement l’état locatif, le décompte de
 gérance, le bilan, le compte d'exploitation, le compte de pertes et profits et les
 pièces justificatives.
+7)
+
+6
+
+Teneur selon A du 24 janvier 2011 (FO 2011 N° 4) avec effet immédiat
+
+841.010
 2
 
 Les personnes morales bénéficiaires de l'aide tiennent la comptabilité en
@@ -473,14 +503,11 @@ Représentation
 des pouvoirs
 publics
 
-6
-
 Art. 32 L'Etat et la commune concernée, si celle-ci accorde son aide, peuvent
 être représentés au comité ou dans les organes de direction des coopératives
 ou des fondations, propriétaires d'immeubles construits ou rénovés avec l'aide
 des pouvoirs publics.
 
-841.010
 Restrictions à la
 propriété
 
