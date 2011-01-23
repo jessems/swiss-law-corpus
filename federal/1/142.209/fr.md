@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/763"
 title: "Ordonnance du 24 octobre 2007 sur les émoluments perçus en application de la loi sur les étrangers et l'intégration (Tarif des émoluments LEI, Oem-LEI)"
 short: "Oem-LEI"
 lang: "fr"
-version: "2010-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20100405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20100405-fr-pdf-a.pdf"
+version: "2011-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/763/20110124/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-763-20110124-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la loi sur les étrangers
 142.209
 
 (Tarif des émoluments LEtr, Oem-LEtr)
-du 24 octobre 2007 (Etat le 5 avril 2010)
+du 24 octobre 2007 (Etat le 24 janvier 2011)
 
 Le Conseil fédéral,
 vu l’art. 123, al. 2, de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)1,
@@ -115,12 +115,18 @@ Section 2
 
 Emoluments cantonaux
 
-Art. 8
+Art. 86
 
 Tarifs maximums des émoluments cantonaux
 
-1 Les tarifs maximums des émoluments cantonaux s’élèvent à:
+1 Les tarifs maximaux des émoluments cantonaux liés à des autorisations relevant du
+
+droit des étrangers s’élèvent à:
 Fr.
+
+6
+
+2
 
 a.
 
@@ -129,14 +135,26 @@ d’autorisation
 
 95
 
-pour l’autorisation de séjour de courte durée, de séjour ou pour frontalier, ou son renouvellement
+b.
+
+pour l’autorisation de séjour de courte durée, de séjour ou frontalière, ou son renouvellement
 
 95
+
+c.
 
 pour l’autorisation de prise d’emploi, de changement de canton, de
 place ou de profession (décisions internes)
 
 95
+
+Nouvelle teneur selon le ch. 1 de l'annexe à l'O du 17 déc. 2010, en vigueur depuis le
+24 janv. 2011 (RO 2011 99).
+
+Tarif des émoluments LEtr
+
+142.209
+Fr.
 
 d.
 
@@ -147,103 +165,121 @@ pour l’octroi d’une autorisation d’établissement
 e.
 
 pour la prolongation de l’autorisation de séjour de courte durée, de
-séjour ou pour frontalier
+séjour ou frontalière
 
-95
+75
 
-b.
-c.
+pour la prolongation de la validité de l’autorisation pour étrangers
+établis
 
-2
+65
 
-Tarif des émoluments LEtr
+pour la prolongation du délai pendant lequel l’autorisation d’établissement d’un étranger séjournant hors de Suisse demeure valable
 
-142.209
-Fr.
+65
 
-j.6
+pour la prolongation du titre de séjour pour les personnes admises à
+titre provisoire
+
+40
+
+i.
+
+pour la demande d’un extrait du casier judiciaire
+
+25
+
+j.
 
 pour le changement d’adresse dans le système d’information central
 sur la migration (SYMIC)
 
 25
 
-g.
-
-pour la prolongation du délai pendant lequel l’autorisation d’établissement d’un étranger séjournant hors de Suisse demeure valable
-
-65
-
-h.
-
-pour la prolongation du livret pour étrangers pour les personnes admises à titre provisoire
-
-65
-
-i.
-
-pour le remplacement du livret pour étrangers
-
-65
-
-j.
-
-pour le changement d’une adresse à l’intérieur de la commune de
-domicile et pour le changement d’adresse d’un frontalier
-
-25
-
 k.
 
-pour toute autre modification du livret pour étrangers
+pour la confirmation de l’annonce d’un travailleur ou d’un indépendant
 
-65
+25
 
 l.
 
-pour la demande d’un extrait du casier judiciaire
+pour l’examen de toute autre modification d’un titre de séjour
 
-25
+40
 
-m. pour la confirmation de l’annonce d’un travailleur ou d’un indépendant
+f.
+g.
+h.
 
-25
+m. pour l’établissement d’un duplicata de titre de séjour
 
-2 Les étrangers qui peuvent se prévaloir des dispositions de l’accord sur la libre
+40
 
-circulation des personnes7 ou de la Convention instituant l’AELE8, paient un émolument de 65 francs au maximum pour les prestations visées à l’al. 1, let. a, b, c et e.
-3 Les personnes célibataires de moins de 18 ans qui peuvent se prévaloir des dispo-
+2 Les
 
-sitions de l’accord sur la libre circulation des personnes ou de la Convention instituant l’AELE, paient pour les prestations visées à l’al. 1, let. j et l, un émolument de
-12 fr. 50 et de 30 francs au maximum dans les autres cas.
-4 Si des étrangers, qui peuvent se prévaloir des dispositions de l’accord sur la libre
+tarifs maximaux des émoluments cantonaux liés à l’établissement et à la
+production de titres de séjour s’élèvent à:
+Fr.
+
+a.
+b.
+
+pour l’établissement, le remplacement et toute autre modification
+d’un titre de séjour biométrique
+
+22
+
+pour l’établissement, le remplacement et toute autre modification
+d’un titre de séjour non biométrique
+
+10
+
+3 Les tarifs maximaux des émoluments cantonaux liés au relevé et à la saisie des
+
+données biométriques s’élèvent à 20 francs.
+4 Les étrangers qui peuvent se prévaloir de l’accord du 21 juin 1999 sur la libre
+
+circulation des personnes7 ou de la Convention du 4 janvier 1960 instituant
+l’Association européenne de libre-échange (AELE)8 paient un émolument de
+65 francs au maximum pour l’ensemble des prestations liées, d’une part, à la procédure d’autorisation en vertu de l’al. 1, let. a, b, c ou e, et, d’autre part, à
+l’établissement et à la production de titres de séjour en vertu de l’al. 2, let. b.
+5 Si des étrangers qui peuvent se prévaloir des dispositions de l’accord sur la libre
 
 circulation des personnes ou de la Convention instituant l’AELE produisent une
-assurance d’autorisation (al. 1, let. a), l’autorité cantonale compétente leur délivre
-gratuitement l’autorisation de séjour de courte durée, de séjour ou d’établissement.
-5 Pour les décisions rendues et les prestations fournies à plus de douze personnes
+assurance d’autorisation (al. 1, let. a), l’autorité cantonale compétente ne prélève pas
+d’émolument supplémentaire.
 
-réunies, un émolument de groupe uniforme est perçu. Il s’élève au plus au montant
-correspondant à douze émoluments individuels.
-6 Des émoluments peuvent être prélevés pour des décisions de refus. Leur montant
-
-est calculé en fonction du travail effectué.
-
-6
 7
 8
 
-Nouvelle teneur selon le ch. I 2 de l'O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
 RS 0.142.112.681
 RS 0.632.31
 
 3
 
 142.209
-Art. 9
 
 Droit de cité. Etablissement. Séjour
+
+6 Les personnes célibataires de moins de 18 ans qui peuvent se prévaloir des disposi-
+
+tions de l’accord sur la libre circulation des personnes ou de la Convention instituant
+l’AELE paient un émolument de 30 francs au maximum pour l’ensemble des prestations liées, d’une part, aux procédures d’autorisation en vertu de l’al. 1, let. a à h, l et
+m, et, d’autre part, à l’établissement et à la production du titre de séjour visés à
+l’al. 2, let. b. Pour les prestations visées à l’al. 1, let. i et j, l’émolument s’élève à
+12 francs 50 au maximum.
+7 Les al. 4 à 6 s’appliquent par analogie aux membres étrangers de la famille d’un
+
+ressortissant suisse qui peuvent se prévaloir de l’art. 42, al. 2, LEtr.
+8 Pour les décisions et les prestations concernant plus de douze personnes réunies, un
+
+émolument de groupe est perçu. Il s’élève au plus au montant correspondant à douze
+émoluments visés aux al. 1, 4, 6 et 7.
+9 Des émoluments peuvent être prélevés pour des décisions de refus. Leur montant
+
+est calculé en fonction du travail effectué.
+Art. 9
 
 Détermination des émoluments par les cantons
 
@@ -284,10 +320,23 @@ tarifs selon l’art. 8; l’ODM le prélève directement auprès des cantons.10
 bases suivantes:
 a.
 
+9
+10
+
+4
+
 la moyenne des effectifs de la population résidante de nationalité étrangère
 au 31 décembre de l’année précédente et au 31 août de l’année courante, et
 
+RS 142.201
+Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
+
+Tarif des émoluments LEtr
+
 b.
+
+142.209
 
 les frais annuels de l’ODM pour la constitution, l’exploitation et l’amortissement du SYMIC et pour l’exécution de la LEtr, pour autant qu’aucun
 émolument spécial ne soit prévu à cet effet dans la présente ordonnance.
@@ -305,19 +354,6 @@ en application de l’ordonnance du 24 octobre 2007 relative à l’admission, a
 et à l’exercice d’une activité lucrative11 et qui s’adressent à l’employeur, sont à la
 charge de ce dernier.
 
-9
-10
-11
-
-4
-
-RS 142.201
-Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
-RS 142.201
-
-Tarif des émoluments LEtr
-
 Section 4
 
 Emoluments perçus pour l’établissement des visas
@@ -325,8 +361,6 @@ Emoluments perçus pour l’établissement des visas
 Art. 1212
 
 Emoluments
-
-142.209
 
 1 Le montant des émoluments est fixé en francs suisses et correspond aux montants
 
@@ -362,6 +396,13 @@ pour un visa pour enfant de 6 ans et plus mais de moins de 12 ans
 2 L’ODM ou le DFAE, dans le cadre de sa compétence en matière de visa, peut,
 
 dans certains cas, réduire ou supprimer les émoluments:
+
+11
+12
+13
+14
+15
+
 a.
 
 afin de protéger des intérêts culturels ou sportifs, des intérêts en matière de
@@ -371,6 +412,21 @@ d’intérêt public essentiels pour la Suisse, ou
 b.
 
 pour des raisons humanitaires. 15
+
+RS 142.201
+Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
+RS 142.204
+Nouvelle teneur selon le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+Nouvelle teneur selon le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+
+5
+
+142.209
+
+Droit de cité. Etablissement. Séjour
 
 3 ... 16
 4 Sont réservés les émoluments prévus dans les accords internationaux.
@@ -385,28 +441,7 @@ Visas délivrés gratuitement
 
 a.
 
-12
-13
-14
-15
-16
-
 enfants de moins de 6 ans;
-
-Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
-RS 142.204
-Nouvelle teneur selon le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
-(RO 2010 1205).
-Nouvelle teneur selon le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
-(RO 2010 1205).
-Abrogé par le ch. II de l'O du 12 mars 2010, avec effet au 5 avril 2010 (RO 2010 1205).
-
-5
-
-142.209
-
-Droit de cité. Etablissement. Séjour
 
 b.
 
@@ -430,6 +465,15 @@ chercheurs ressortissants de pays tiers pour lesquels la recommandation
 
 ebis. 19 représentants d’organisations à but non lucratif âgés de 25 ans au plus participant à des manifestations organisées par des organisations à but non
 lucratif;
+
+16
+17
+18
+
+19
+
+6
+
 f.
 
 boursiers des Ecoles polytechniques fédérales, de la Commission fédérale
@@ -458,7 +502,20 @@ k.
 
 membres du Comité olympique;
 
+Abrogé par le ch. II de l'O du 12 mars 2010, avec effet au 5 avril 2010 (RO 2010 1205).
+RS 192.12
+Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter
+la délivrance par les Etats membres de visas uniformes de court séjour pour les
+chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans
+la Communauté (JO L 289 du 3.11.2005, p. 23).
+Introduite par le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
+(RO 2010 1205).
+
+Tarif des émoluments LEtr
+
 l.
+
+142.209
 
 ressortissants étrangers mariés avec un citoyen suisse ou vivant en partenariat enregistré avec un citoyen suisse;
 
@@ -467,29 +524,6 @@ l’AELE suivants:
 1. son conjoint et leurs descendants de moins de 21 ans ou à charge,
 2. ses ascendants et ceux de son conjoint qui sont à charge,
 3. dans le cas d'un étudiant, son conjoint et leurs enfants à charge.20
-
-17
-18
-
-19
-20
-
-6
-
-RS 192.12
-Recommandation du Parlement européen et du Conseil du 28 sept. 2005 visant à faciliter
-la délivrance par les Etats membres de visas uniformes de court séjour pour les
-chercheurs ressortissants de pays tiers se déplaçant aux fins de recherche scientifique dans
-la Communauté (JO L 289 du 3.11.2005, p. 23).
-Introduite par le ch. II de l'O du 12 mars 2010, en vigueur depuis le 5 avril 2010
-(RO 2010 1205).
-Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
-
-Tarif des émoluments LEtr
-
-142.209
-
 2 Après entente avec le DFAE, l’ODM peut assujettir à l’émolument les titulaires de
 passeports officiels lorsque ces derniers ont été:
 
@@ -522,9 +556,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
+20
 21
 22
 
+Nouvelle teneur selon le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
 Introduit par le ch. I 2 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 [RO 1987 784, 1995 5266, 1998 847, 2002 3985, 2003 1380 art. 18 ch. 2, 2004 1569
