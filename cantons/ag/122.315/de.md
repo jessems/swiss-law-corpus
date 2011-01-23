@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.315"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 und seinen Ausführungsbestimmungen"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/4914/de"
+version: "2011-01-24"
+source: "https://www.lexfind.ch/tolv/4915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1344"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Vollziehungsverordnung zum Bundesgesetz über die
 Ausländerinnen und Ausländer vom 16. Dezember 2005
 und seinen Ausführungsbestimmungen (VAuG)
-Vom 14. November 2007 (Stand 1. Mai 2009)
+Vom 14. November 2007 (Stand 24. Januar 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 98 Abs. 3 und 124 Abs. 2 des Bundesgesetzes über die
@@ -81,11 +81,10 @@ a)
 sie führt ein Verzeichnis (Register) der sich in der Gemeinde aufhaltenden
 Ausländerinnen und Ausländer, die einer ausländerrechtlichen Bewilligung
 bedürfen,
-b)
-sie überwacht die korrekte An- und Abmeldung der Ausländerinnen und
+b) 1) sie überwacht die korrekte An- und Abmeldung der Ausländerinnen und
 Ausländer und sorgt dafür, dass diese Verlängerungsgesuche form- und
-fristgerecht einreichen. Bei der Abmeldung ins Ausland hat sie den
-Ausländerausweis zuhanden des MKA einzuziehen,
+fristgerecht einreichen. Sie kann bei der Erneuerung der Ausweise auf ein
+Vorsprechen der Ausländerinnen und Ausländer bestehen,
 c)
 sie leitet alle Bewilligungsgesuche mit Bericht und Antrag an das MKA
 weiter,
@@ -106,7 +105,7 @@ sie besorgt das Inkasso für die Gebühren für die vom MKA ausgestellten
 Ausländerausweise und überweist dem MKA den Kantonsanteil,
 h)
 sie kontrolliert die gemäss Art. 18 Abs. 1 der Verordnung über Zulassung,
-Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007 1)
+Aufenthalt und Erwerbstätigkeit (VZAE) vom 24. Oktober 2007 2)
 übermittelten Meldescheine der gewerbsmässigen Beherberger.
 2
 Das MKA kann nach vorgängiger Anhörung der Gemeinden Weisungen erlassen.
@@ -121,16 +120,18 @@ strafrechtliche Urteile im Sinne von Art. 82 Abs. 1 VZAE direkt dem MKA.
 1
 
 1)
+2)
 
 2
 
+Fassung vom 17. November 2010, in Kraft seit 24. Januar 2011 (AGS 2010/5-28)
 SR 142.201
 
 122.315
 2. Besondere Vorschriften
 § 7 1)
 
-...
+…
 
 § 8
 Höchstzahlen
@@ -222,11 +223,9 @@ Wegweisung angeordnet wird, eine Höchstgebühr von Fr. 600.–.
 Erhoben werden ausserdem für
 a)
 den Widerruf der Bewilligung, die ordentliche Wegweisung und die
-administrative Sanktion gemäss Art. 122 AuG eine Höchstgebühr von Fr.
-600.–,
-b)
-die Androhung einer Massnahme gemäss lit. a oder die Verwarnung eine
-Höchstgebühr von Fr. 400.–,
+administrative Sanktion gemäss Art. 122 AuG eine Höchstgebühr von
+Fr. 600.–,
+b) 2) die Verwarnung eine Höchstgebühr von Fr. 400.–,
 c)
 die Verlängerung der Ausreisefrist die für die Aufenthaltsbewilligung
 vorgesehene Gebühr,
@@ -239,10 +238,12 @@ sind damit auch die Kosten für Vorbereitung und Anfahrtsweg.
 1
 
 1)
+2)
 
 4
 
 SR 142.209
+Fassung vom 17. November 2010, in Kraft seit 24. Januar 2011 (AGS 2010/5-28)
 
 122.315
 § 13
@@ -264,61 +265,16 @@ eine befristete Grenzgängerbewilligung Fr. 250.–,
 f)
 eine Bewilligung des Wechsels der Stelle oder des Wechsels von der
 unselbständigen zur selbständigen Erwerbstätigkeit bis Fr. 250.–.
-§ 14
-Gebühren der Gemeinde
-1
-Die Gemeinden erheben, vorbehältlich der gebotenen Gleichstellung von
-ausländischen Personen, denen ein Freizügigkeitsrecht zukommt, mit
-Schweizerinnen und Schweizern, für
-a) 1) ...
-b) 2) ...
-c)
-das Ausfüllen der Formulare zur Erlangung eines Reisedokuments oder eines
-Rückreisevisums die vom Bund vorgesehene Maximalgebühr (Art. 17 der
-Verordnung über die Ausstellung von Reisedokumenten für ausländische
-Personen [RDV] vom 27. Oktober 2004 3)).
-2
-Personen, welche für ihren Lebensunterhalt nicht hinreichend aus eigenen Mitteln
-aufkommen können, sind auf Gesuch von der Entrichtung einer Gebühr gemäss Abs.
-1 lit. c ausgenommen. Das Gesuch ist unter Beilage der erforderlichen Beweismittel
-zu begründen.
-3
-Von den eingenommenen Gebühren gemäss Abs. 1 lit. c beansprucht der Kanton
-die Hälfte für die Deckung seiner Aufwendungen.
-4
-Die Erhebung zusätzlicher kommunaler Gebühren gemäss Dekret über Gebühren
-für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom
-28. Oktober 1975 4) bleibt im Rahmen des Bundesrechts vorbehalten.
-
-1)
-
-2)
-
-3)
-4)
-
-Aufgehoben durch Ziff. II. der Verordnung zum Gesetz über die Einwohner- und
-Objektregister sowie das Meldewesen (Register- und Meldeverordnung, RMV) vom
-11. März 2009, in Kraft seit 1. Mai 2009 (AGS 2009 S. 88).
-Aufgehoben durch Ziff. II. der Verordnung zum Gesetz über die Einwohner- und
-Objektregister sowie das Meldewesen (Register- und Meldeverordnung, RMV) vom
-11. März 2009, in Kraft seit 1. Mai 2009 (AGS 2009 S. 88).
-SR 143.5
-SAR 661.710
-
-5
-
-122.315
+§ 14 1) …
 § 15
 Gemeinde- und Kantonsanteil
 1
-Der Gemeinde fällt von der Gebühr, die sie gestützt auf § 5 Abs. 1 lit. g bezieht,
-nach Abzug von Fr. 20.– ein Drittel zu. Die verbleibenden zwei Drittel und der
-vorab in Abzug gebrachte Betrag entsprechen dem Kantonsanteil.
+Der Gemeinde fällt von der Bewilligungsgebühr, die sie gestützt auf § 5 Abs. 1 lit.
+g bezieht, nach Abzug von Fr. 12.– ein Drittel zu. Die verbleibenden zwei Drittel
+und der vorab in Abzug gebrachte Betrag entsprechen dem Kantonsanteil. 2)
 2
-Der in Abzug gebrachte Betrag von Fr. 20.– dient der Abgeltung von Auslagen des
-MKA wie Bundesgebühren für Datenbearbeitung, Ausweisherstellungs- und
-Versandkosten.
+Der in Abzug gebrachte Betrag von Fr. 12.– dient der Abgeltung von Auslagen des
+MKA wie Bundesgebühren für Datenbearbeitung. 2)
 
 4. Schluss- und Übergangsbestimmungen
 § 16
@@ -327,6 +283,17 @@ Versandkosten.
 Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Verfahren richten
 sich nach den Bestimmungen dieser Verordnung, soweit Art. 126 AuG keine
 abweichende Regelung vorsieht.
+
+1)
+2)
+
+Aufgehoben am 17. November 2010, in Kraft seit 24. Januar 2011 (AGS 2010/5-28)
+Fassung vom 17. November 2010, in Kraft seit 24. Januar 2011 (AGS 2010/5-28)
+
+5
+
+122.315
+
 § 17
 Publikation und Inkrafttreten
 1
