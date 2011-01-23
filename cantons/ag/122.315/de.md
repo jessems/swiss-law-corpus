@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.315"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 und seinen Ausführungsbestimmungen"
 lang: "de"
-version: "2009-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/298/show_as_json"
+version: "2011-01-24"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.315/versions/996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1344"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer
 
 (VAuG)
 
-Vom 14.11.2007 (Stand 01.05.2009)
+Vom 14.11.2007 (Stand 24.01.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -48,7 +48,7 @@ beschliesst:
 <sup>1</sup> Der Kontrollstelle obliegen folgende Aufgaben
 
 - a) sie führt ein Verzeichnis (Register) der sich in der Gemeinde aufhaltenden Ausländerinnen und Ausländer, die einer ausländerrechtlichen Bewilligung bedürfen,
-- b) sie überwacht die korrekte An- und Abmeldung der Ausländerinnen und Ausländer und sorgt dafür, dass diese Verlängerungsgesuche form- und fristgerecht einreichen. Bei der Abmeldung ins Ausland hat sie den Ausländerausweis zuhanden des MKA einzuziehen,
+- b) \* sie überwacht die korrekte An- und Abmeldung der Ausländerinnen und Ausländer und sorgt dafür, dass diese Verlängerungsgesuche form- und fristgerecht einreichen. Sie kann bei der Erneuerung der Ausweise auf ein Vorsprechen der Ausländerinnen und Ausländer bestehen,
 - c) sie leitet alle Bewilligungsgesuche mit Bericht und Antrag an das MKA weiter,
 - d) sie fertigt Kopien der Ausweispapiere an und stellt diese dem MKA unentgeltlich zu,
 - e) sie meldet dem MKA Adress-, Zivilstands- und Namensänderungen der Ausländerinnen und Ausländer, deren Trennung vom Ehegatten oder der Ehegattin beziehungsweise von der eingetragenen Partnerin oder dem eingetragenen Partner, Geburten und Todesfälle sowie weitere meldepflichtige Daten,
@@ -113,7 +113,7 @@ beschliesst:
 <sup>3</sup> Erhoben werden ausserdem für
 
 - a) den Widerruf der Bewilligung, die ordentliche Wegweisung und die administrative Sanktion gemäss Art. 122 AuG eine Höchstgebühr von Fr. 600.–,
-- b) die Androhung einer Massnahme gemäss lit. a oder die Verwarnung eine Höchstgebühr von Fr. 400.–,
+- b) \* die Verwarnung eine Höchstgebühr von Fr. 400.–,
 - c) die Verlängerung der Ausreisefrist die für die Aufenthaltsbewilligung vorgesehene Gebühr,
 - d) Bestätigungen und Verpflichtungserklärungen Fr. 40.–.
 
@@ -130,25 +130,13 @@ beschliesst:
 - e) eine befristete Grenzgängerbewilligung Fr. 250.–,
 - f) eine Bewilligung des Wechsels der Stelle oder des Wechsels von der unselbständigen zur selbständigen Erwerbstätigkeit bis Fr. 250.–.
 
-###### § 14 Gebühren der Gemeinde
-
-<sup>1</sup> Die Gemeinden erheben, vorbehältlich der gebotenen Gleichstellung von ausländischen Personen, denen ein Freizügigkeitsrecht zukommt, mit Schweizerinnen und Schweizern, für
-
-- a) \* …
-- b) \* …
-- c) das Ausfüllen der Formulare zur Erlangung eines Reisedokuments oder eines Rückreisevisums die vom Bund vorgesehene Maximalgebühr (Art. 17 der Verordnung über die Ausstellung von Reisedokumenten für ausländische Personen [RDV] vom 27. Oktober 2004[^5]).
-
-<sup>2</sup> Personen, welche für ihren Lebensunterhalt nicht hinreichend aus eigenen Mitteln aufkommen können, sind auf Gesuch von der Entrichtung einer Gebühr gemäss Abs. 1 lit. c ausgenommen. Das Gesuch ist unter Beilage der erforderlichen Beweismittel zu begründen.
-
-<sup>3</sup> Von den eingenommenen Gebühren gemäss Abs. 1 lit. c beansprucht der Kanton die Hälfte für die Deckung seiner Aufwendungen.
-
-<sup>4</sup> Die Erhebung zusätzlicher kommunaler Gebühren gemäss Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^6] bleibt im Rahmen des Bundesrechts vorbehalten.
+###### § 14 \* …
 
 ###### § 15 Gemeinde- und Kantonsanteil
 
-<sup>1</sup> Der Gemeinde fällt von der Gebühr, die sie gestützt auf § 5 Abs. 1 lit. g bezieht, nach Abzug von Fr. 20.– ein Drittel zu. Die verbleibenden zwei Drittel und der vorab in Abzug gebrachte Betrag entsprechen dem Kantonsanteil.
+<sup>1</sup> Der Gemeinde fällt von der Bewilligungsgebühr, die sie gestützt auf § 5 Abs. 1 lit. g bezieht, nach Abzug von Fr. 12.– ein Drittel zu. Die verbleibenden zwei Drittel und der vorab in Abzug gebrachte Betrag entsprechen dem Kantonsanteil. \*
 
-<sup>2</sup> Der in Abzug gebrachte Betrag von Fr. 20.– dient der Abgeltung von Auslagen des MKA wie Bundesgebühren für Datenbearbeitung, Ausweisherstellungs- und Versandkosten.
+<sup>2</sup> Der in Abzug gebrachte Betrag von Fr. 12.– dient der Abgeltung von Auslagen des MKA wie Bundesgebühren für Datenbearbeitung. \*
 
 # 4. Schluss- und Übergangsbestimmungen
 
@@ -183,6 +171,11 @@ Dr. Grünenfelder
 | 11.03.2009 | 01.05.2009 | § 7 | aufgehoben | 2009 S. 88 |
 | 11.03.2009 | 01.05.2009 | § 14 Abs. 1, lit. a) | aufgehoben | 2009 S. 88 |
 | 11.03.2009 | 01.05.2009 | § 14 Abs. 1, lit. b) | aufgehoben | 2009 S. 88 |
+| 17.11.2010 | 24.01.2011 | § 5 Abs. 1, lit. b) | geändert | 2010/5-28 |
+| 17.11.2010 | 24.01.2011 | § 12 Abs. 3, lit. b) | geändert | 2010/5-28 |
+| 17.11.2010 | 24.01.2011 | § 14 | aufgehoben | 2010/5-28 |
+| 17.11.2010 | 24.01.2011 | § 15 Abs. 1 | geändert | 2010/5-28 |
+| 17.11.2010 | 24.01.2011 | § 15 Abs. 2 | geändert | 2010/5-28 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -190,13 +183,16 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | Erlass | 14.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 488 |
 | Ingress | 11.03.2009 | 01.05.2009 | geändert | 2009 S.89 |
+| § 5 Abs. 1, lit. b) | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
 | § 7 | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
+| § 12 Abs. 3, lit. b) | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
+| § 14 | 17.11.2010 | 24.01.2011 | aufgehoben | 2010/5-28 |
 | § 14 Abs. 1, lit. a) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
 | § 14 Abs. 1, lit. b) | 11.03.2009 | 01.05.2009 | aufgehoben | 2009 S. 88 |
+| § 15 Abs. 1 | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
+| § 15 Abs. 2 | 17.11.2010 | 24.01.2011 | geändert | 2010/5-28 |
 
 [^1]: SR 142.20
 [^2]: SAR 122.400
 [^3]: SR 142.201
 [^4]: SR 142.209
-[^5]: SR 143.5
-[^6]: SAR 661.710
