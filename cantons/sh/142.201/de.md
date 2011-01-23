@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "142.201"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausländerinnen und Ausländer vom 16. Dezember 2005 und dem Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit vom 21. Juni 1999"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/70828/de"
+version: "2011-01-24"
+source: "https://www.lexfind.ch/tolv/70830/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14025"
 format: "pdf"
 ---
@@ -80,26 +80,38 @@ ben, die Gesetz oder Verordnung einer anderen Behörde zuweist.
 Die Einwohnerkontrollen der Gemeinden wirken bei den Verfahren
 für die Bewilligungserteilung sowie bei den Kontrollen über die erteilten Bewilligungen und den Bestand der Ausländerinnen und
 Ausländer mit.
+11)
 
-III. Gebühren
-Gebühren
+Ausstellung des
+Ausländerausweises
 
 2
 
-§5
-1 Die Gebührenpflicht sowie die Gebührenbemessung und das Inkasso richten sich nach den Bestimmungen der eidgenössischen
-4)
-Gebührenverordnung zum AuG und des Freizügigkeitsabkommens.
+§ 4a
+1
+Das Gesuch um Ausstellung eines Ausländerausweises ist zusammen mit dem Gesuch um eine Ersterteilung sowie Verlängerung bei der Wohngemeinde einzureichen. Die gesuchstellende
+Person muss bei der Gemeinde persönlich vorsprechen. Vorbehal3)
+ten bleibt Art. 71f Abs. 2 VZAE .
 2
-Für die nach kantonalem Recht festzusetzenden Gebühren findet
-7)
-die Verwaltungsgebührenverordnung Anwendung.
+Die gesuchstellende Person kann eine digitale Fotografie mitbringen. Die ausstellende Behörde prüft die Qualität der Fotografie
+und entscheidet endgültig, ob diese den Anforderungen genügt.
+3 Das weitere Verfahren richtet sich nach den Bestimmungen des
+Bundesrechts.
 
 Schaffhauser Rechtsbuch 1997
 
+Vollziehungsverordnung-AuG
+
 142.201
 
-Vollziehungsverordnung-AuG
+III. Gebühren
+12)
+
+§5
+4)
+Im Rahmen des Bundesrechts richten sich die Gebührenpflicht,
+die Gebührenbemessung und das Inkasso nach der Verwaltungs7)
+gebührenverordnung .
 10)
 
 §6
@@ -108,9 +120,13 @@ Abrechnung hierüber mit dem Migrationsamt und Passbüro werden Abrechnung
 den Gemeinden übertragen.
 §7
 1 Die Einwohnergemeinde, in der die Ausländerin oder der Auslän- Aufteilung der
-Gebühren
-der gemeldet ist, erhält einen Viertel der Gebühren.
-2 Die Gebühren für die von den Zollorganen ausgestellten Ausflugs- und Sammelausflugsscheine fallen zur Hälfte an diese Organe.
+der gemeldet ist, erhält einen Viertel der Gebühren im Zusammen- Gebühren
+hang mit ausländerrechtlichen Bewilligungen (Bewilligungsgebühren). Die Gebühren im Zusammenhang mit der Ausstellung und
+Herstellung von Ausländerausweisen (Ausstellungsgebühr) sowie
+im Zusammenhang mit der Abnahme und der Erfassung biometrischer Daten (Biometrieerfassungsgebühr) gehen an das Migrati12)
+ons-amt und Passbüro.
+2
+Die Gebühren für die von den Zollorganen ausgestellten Ausflugs- und Sammelausflugsscheine fallen zur Hälfte an diese Organe.
 
 IV. Schlussbestimmungen
 §8
@@ -127,16 +143,6 @@ bisherigen
 und Niederlassung der Ausländer vom 26. März 1931 und dem
 Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit vom 21. Juni
 1999 (Kantonale Fremdenpolizeiverordnung) vom 4. Juni 2002.
-§ 10
-Diese Verordnung tritt am 1. Januar 2009 in Kraft.
-2 Sie ist im Amtsblatt zu veröffentlichen 9) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-
-Fussnoten:
-1) SR 142.20.
-2) SR 142.513.
-3) SR 142.201.
-4) SR 142.209.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -148,20 +154,28 @@ Schaffhauser Rechtsbuch 1997
 
 Vollziehungsverordnung-AuG
 
-5)
-6)
-7)
-8)
+§ 10
+Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 9)
-10)
+2
+Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+1
+
+Fussnoten:
+1) SR 142.20.
+2) SR 142.513.
+3) SR 142.201.
+4) SR 142.209.
+5) SR 142.203.
+6) SHR 142.200.
+7) SHR 172.201.
+8) SHR 172.200.
+9) Amtsblatt 2008, S. 1937.
+10) Fassung gemäss RRB vom 2. September 2009, in Kraft getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
+11) Eingefügt durch RRB vom 18. Januar 2011, in Kraft getreten
+am 24. Januar 2011 (Amtsblatt 2011, S. 87).
+12) Fassung gemäss RRB vom 18. Januar 2011, in Kraft getreten am 24. Januar 2011 (Amtsblatt 2011, S. 87).
 
 4
-
-SR 142.203.
-SHR 142.200.
-SHR 172.201.
-SHR 172.200.
-Amtsblatt 2008, S. 1937.
-Fassung gemäss RRB vom 2. September 2009, in Kraft getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 
 Schaffhauser Rechtsbuch 1997
