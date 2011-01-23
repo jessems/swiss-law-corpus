@@ -3,157 +3,242 @@ jurisdiction: "GR"
 number: "618.150"
 title: "Gebührentarif zur Ausländer- und Asylgesetzgebung"
 lang: "rm"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/43882/rm"
+version: "2011-01-24"
+source: "https://www.lexfind.ch/tolv/43890/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8165"
 format: "pdf"
 ---
 
 618.150
 
-Tariffa da taxas tar la legislaziun davart las
-persunas estras e davart ils fatgs d'asil 1)
-2)sa basond sin l'art. 45 da la constituziun chantunala 3),
+Tariffa da taxas tar la legislaziun davart las persunas estras
+e davart ils fatgs d'asil *
+dals 27-10-1998 (versiun dals 24-01-2011)
 
+sa basond sin l'art. 45 da la constituziun chantunala1), *
 relaschada da la regenza ils 27 d'october 1998
 
-I.
-
-Taxas
-
+1. Taxas
 Art. 1
-Sco taxas chantunalas per persunas estras vegni incassà en
-spezial:
-a) las tariffas maximalas da la confederaziun, nua che talas èn
-previsas per permissiuns, per disposiziuns u per acts
-uffizials
-b) per la permissiun provisorica da la midada da plazza, da
-professiun e da chantun
-c) per l'emissiun d'ina carta da cunfin
-per la prolungaziun da quella
-d) per attests d'excursiun e per attests collectivs d'excursiun
-e) 4)per il consentiment u per la refusa da transfurmar ina
-permissiun da dimora curta da la CE en ina permissiun da
-dimora permanenta da la CE, ina permissiun da dimora
-permanenta da la CE en ina permissiun da domicil da la CE
-ed ina permissiun per 1 onn en ina permissiun da domicil
-
-francs
-
-36.–
-25.–
-20.–
-20.–
-
-30.–
-
-Art. 2
-Las taxas da chanzlia importan:
-a) 5)per registrar l'annunzia e la partenza sco er midadas dal
-stadi civil e d'adressa, per trametter suenter las scrittiras a
-persunas estras ch'èn partidas senza annunziar la partenza,
-1) versiun tenor l'art. 49 cifra 3 da l'ordinaziun tar la lescha introductiva tar la
-
-legislaziun davart las persunas estras e davart ils fatgs d'asil, DG 618.110; entrà
-en vigur il 1. d'avust 2009
-2) versiun tenor l'art. 49 cifra 3 da l'ordinaziun tar la lescha introductiva tar la
-legislaziun davart las persunas estras e davart ils fatgs d'asil, DG 618.110; entrà
-en vigur il 1. d'avust 2009
-3) DG 110.100
-4) versiun tenor CR dals 4 da zercladur 2002
-5) versiun tenor CR dals 4 da zercladur 2002
-1-1-2010
-
 1
-
-618.150
-
-Tariffa da taxas tar la L davart las persunas estras e davart ils fatgs d'asil
-
+Sco taxas chantunalas per persunas estras vegni incassà en spezial:
+a)
+las tariffas maximalas da la confederaziun, nua che talas èn previsas per
+permissiuns, per disposiziuns u per acts uffizials
 b)
+per la permissiun provisorica da la midada da plazza, da professiun e da
+chantun: fr. 36.–
+c) * …
+d) * …
+e) * per il consentiment u per la refusa da transfurmar ina permissiun da dimora
+curta da la CE en ina permissiun da dimora permanenta da la CE, ina
+permissiun da dimora permanenta da la CE en ina permissiun da domicil da la
+CE ed ina permissiun per 1 onn en ina permissiun da domicil: fr. 30.–
 
-II.
+1)
 
-per emetter attestaziuns da la polizia da persunas estras sin
-dumonda, per visar ina decleraziun da garanzia, per retrair
-il passaport ordaifer las uras da biro regularas, per
-l'incassament en cas da mancanza da rembursaments da
-taxas, per las admoniziuns, per l'invit da prender suenter la
-controlla sanitara da cunfin u en cas ch'in document
-d'identitad n'è betg vegnì consegnà, per dar infurmaziuns,
-per consegnar actas en il rom d'ina procedura d'invista da
-las actas
-per acts uffizials urgents
+DG 110.100
 
-20.–
-30.–
+* tabellas da las modificaziuns a la fin dal relasch
 
-Repartiziun da las taxas
-
-Art. 3
-Cun resalva da las excepziuns qua sutvart van las taxas da permissiun a
-favur dal chantun.
-Art. 4
-1 1)
-A la vischnanca da dimora vegn attribuì per sia funcziun sco polizia
-locala in quart da las taxas da permissiun tenor l'artitgel 1 alinea 1 litera a.
-2
-En cas d'ina midada da lieu entaifer la durada da la permissiun po la
-nova vischnanca da dimora incassar mo la taxa da chanzlia tenor l'artitgel
-4.
-3 2)
-La vischnanca retira sia part da las taxas, la quala vegn deducida tar la
-facturaziun da la taxa chantunala, directamain a chaschun da l'incassament
-da las taxas.
-Art. 5
-Las taxas per ils attests d'excursiun e per ils attests collectivs d'excursiun
-van mintgamai per la mesadad a favur da l'uffizi emettent e dal chantun.
-
-III.
-
-Dispensaziun e reducziun da las taxas
-
-Art. 6 3)
 1
-Per burgaisas e per burgais dal Liechtenstein èn tut las taxas da la polizia
-da persunas estras reducidas per la mesadad.
-2
-Naginas taxas na vegnan incassadas per las cunfinarias e per ils
-cunfinaris dal Liechtenstein senza obligaziun d'annunzia en il senn da
-l'artitgel 2 alinea 2 da la cunvegna tranter la Svizra ed il principadi da
-1) versiun tenor CR dals 4 da zercladur 2002
-2) versiun tenor CR dals 4 da zercladur 2002
-3) versiun tenor CR dals 4 da zercladur 2002
-
-2
-
-1-1-2010
-
-Tariffa da taxas tar la L davart las persunas estras e davart ils fatgs d'asil
 
 618.150
+Art. 2
+1
+Las taxas da chanzlia importan:
+a) * per registrar l'annunzia da l'arriv e da la partenza sco er midadas dal stadi civil
+e d'adressa, per trametter suenter las scrittiras a persunas estras ch'èn partidas
+senza annunziar la partenza, per emetter attestaziuns da la polizia da persunas
+estras sin dumonda, per visar ina decleraziun d'obligaziun, per retrair il
+passaport ordaifer las uras da biro regularas, per l'incassament en cas da
+mancanza da rembursaments da taxas, per las admoniziuns, per dar
+infurmaziuns, per consegnar actas en il rom d'ina procedura d'invista da las
+actas: fr. 20.–
+b)
+per acts uffizials urgents: fr. 30.–
 
-Liechtenstein davart il stadi da la polizia da persunas estras da las
-burgaisas e dals burgais dals dus pajais en l'auter pajais dals 6 da
-november 1963.
-Art. 7
-1 1)
-La direcziun dal post da servetsch è autorisada d'ordinar en cas
-motivads la reducziun u la dispensaziun da la taxa chantunala, sche
-circumstanzas spezialas recumondan quai.
+2. Repartiziun da las taxas
+Art. 3
+1
+Cun resalva da las excepziuns qua sutvart van las taxas da permissiun a favur dal
+chantun.
+Art. 4 *
+1
+A la vischnanca da dimora vegn attribuì per sia funcziun sco polizia locala in quart
+da las taxas da permissiun tenor l'artitgel 8 alinea 1 da l'ordinaziun davart las taxas
+tar la LEst ed in quart da la taxa d'emissiun per documents da legitimaziun betg
+biometrics per persunas estras tenor l'artitgel 8 alinea 2 litera b da l'ordinaziun davart
+las taxas tar la LEst.
 2
-En cas che tut la taxa chantunala vegn dispensada, croda la part
-communala medemamain.
+Tar la calculaziun da la part da las taxas da las vischnancas ston vegnir deducids
+preliminarmain da la taxa da permissiun 5 francs sco part da las taxas dal SIMIC.
+Art. 5 *
+
+…
+
+3. Dispensaziun e reducziun da las taxas
+Art. 6 *
+1
+Per burgaisas e per burgais dal Liechtenstein èn tut las taxas da permissiun
+reducidas per la mesadad. *
+2
+Naginas taxas na vegnan incassadas per las cunfinarias e per ils cunfinaris dal
+Liechtenstein senza obligaziun d'annunzia en il senn da l'artitgel 2 alinea 2 da la
+cunvegna tranter la Svizra ed il principadi da Liechtenstein davart il stadi da la
+polizia da persunas estras da las burgaisas e dals burgais dals dus pajais en l'auter
+pajais dals 6 da november 1963.
+
+2
+
+618.150
+Art. 7
+1
+La direcziun dal post da servetsch è autorisada d'ordinar en cas motivads la
+reducziun u la dispensaziun da la taxa chantunala, sche circumstanzas spezialas
+recumondan quai. *
+2
+En cas che tut la taxa chantunala vegn dispensada, croda la part communala
+medemamain.
 Art. 8
-L'uffizi cun dretg da retrair la taxa è liber da decider davart la
-dispensaziun da la taxa da chanzlia.
+1
+L'uffizi cun dretg da retrair la taxa è liber da decider davart la dispensaziun da la
+taxa da chanzlia.
 Art. 9
-Questa tariffa da taxas entra en vigur il 1. da december 1998. Ella
-remplazza la tariffa da taxas da la regenza dals 6 da fanadur 1987 2).
+1
+Questa tariffa da taxas entra en vigur il 1. da december 1998. Ella remplazza la
+tariffa da taxas da la regenza dals 6 da fanadur 1987 1).
 
-1) versiun tenor CR dals 4 da zercladur 2002
-2) CUL 1987, 1816, DG 618.150
+1)
 
-1-1-2010
+CUL 1987, 1816
 
 3
+
+618.150
+
+Tabella da las modificaziuns - tenor conclus
+Conclus
+27-10-1998
+04-06-2002
+04-06-2002
+04-06-2002
+30-06-2009
+30-06-2009
+11-01-2011
+11-01-2011
+11-01-2011
+11-01-2011
+11-01-2011
+11-01-2011
+
+4
+
+Entrada en vigur
+01-12-1998
+01-06-2002
+01-06-2002
+01-06-2002
+01-08-2009
+01-08-2009
+24-01-2011
+24-01-2011
+24-01-2011
+24-01-2011
+24-01-2011
+24-01-2011
+
+Element
+relasch
+Art. 1 al. 1, e)
+Art. 6
+Art. 7 al. 1
+titel dal relasch
+ingress
+Art. 1 al. 1, c)
+Art. 1 al. 1, d)
+Art. 2 al. 1, a)
+Art. 4
+Art. 5
+Art. 6 al. 1
+
+Modificaziun
+emprima versiun
+midada
+revisiun totala
+midada
+midada
+midada
+aboliziun
+aboliziun
+midada
+revisiun totala
+aboliziun
+midada
+
+Publicaziun en la CUL
+-
+
+618.150
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+titel dal relasch
+ingress
+Art. 1 al. 1, c)
+Art. 1 al. 1, d)
+Art. 1 al. 1, e)
+Art. 2 al. 1, a)
+Art. 4
+Art. 5
+Art. 6
+Art. 6 al. 1
+Art. 7 al. 1
+
+Conclus
+27-10-1998
+30-06-2009
+30-06-2009
+11-01-2011
+11-01-2011
+04-06-2002
+11-01-2011
+11-01-2011
+11-01-2011
+04-06-2002
+11-01-2011
+04-06-2002
+
+Entrada en vigur
+01-12-1998
+01-08-2009
+01-08-2009
+24-01-2011
+24-01-2011
+01-06-2002
+24-01-2011
+24-01-2011
+24-01-2011
+01-06-2002
+24-01-2011
+01-06-2002
+
+Modificaziun
+emprima versiun
+midada
+midada
+aboliziun
+aboliziun
+midada
+midada
+revisiun totala
+aboliziun
+revisiun totala
+midada
+midada
+
+Publicaziun en la CUL
+-
+
+5
