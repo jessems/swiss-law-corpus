@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "177.301"
 title: "Reglement über die Prüfungen für die Zulassung zum Anwaltsberuf"
 lang: "de"
-version: "2009-12-16"
-source: "https://www.lexfind.ch/tolv/3896/de"
+version: "2011-01-24"
+source: "https://www.lexfind.ch/tolv/3898/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1138"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 1
 
 177.301
@@ -50,7 +50,8 @@ vier Jahre und ist identisch mit derjenigen des Grossen Rates.
 Wählbar sind ausschliesslich Personen, die im Kanton Appenzell I.Rh. nach Art. 4
 BGFA zur Ausübung des Rechtsanwaltsberufes befugt sind oder diesbezüglich
 
-1 Mit Revisionen vom 11. September 2007, 17. August 2009 und 16. Dezember 2009.
+1 Mit Revisionen vom 11. September 2007, 17. August 2009, 16. Dezember 2009 und 24. Januar
+2011.
 2 Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom
 23. Juni 2000 (SR 935.61).
 3 Abgeändert (Abs. 2) durch Beschluss der Anwaltskammer vom 11. September 2007. Abgeändert
@@ -61,7 +62,7 @@ Wahl,
 Zusammensetzung,
 Amtsdauer
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 177.301
 
@@ -99,7 +100,8 @@ abgelegt haben. Eine entsprechende Tätigkeit in einem anderen Kanton kann ganz
 oder teilweise angerechnet werden. In jedem Fall sind mindestens sechs Monate in
 einer der nachfolgenden Stellen zu absolvieren:
 a) auf der Gerichtskanzlei Appenzell I.Rh.;
-b) im Rechtsdienst der Ratskanzlei des Kantons Appenzell I.Rh.;
+b) im Rechtsdienst der Verwaltung des Kantons Appenzell I.Rh. (Ratskanzlei,
+Staatsanwaltschaft);
 c) bei einem im Anwaltsregister des Kantons Appenzell I.Rh. eingetragenen Anwalt.
 2
 
@@ -116,14 +118,16 @@ c) Ausweise über das Anwaltspraktikum;
 d) Strafregisterauszug;
 e) Betreibungsregisterauszug;
 f) Handlungsfähigkeitszeugnis;
-g) Erklärung des Kandidaten, dass Behörden und Private gegenüber der Kommission zur Überprüfung der Zulassungsvoraussetzungen vom Amts- und Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht gewähren können.
-1 Angefügt (Abs. 2) durch Beschluss der Anwaltskammer vom 17. August 2009.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2009
+1 Angefügt (Abs. 2) durch Beschluss der Anwaltskammer vom 17. August 2009. Abgeändert (Abs. 1
+lit. b) durch Beschluss der Anwaltskammer vom 24. Januar 2011.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 3
 
 177.301
 
+g) Erklärung des Kandidaten, dass Behörden und Private gegenüber der Kommission zur Überprüfung der Zulassungsvoraussetzungen vom Amts- und Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht gewähren können.
 Art. 7
 Das Anwaltsexamen wird in der Regel zweimal pro Jahr durchgeführt. Die ordentlichen Termine sind:
 a) im Frühling mit einer Anmeldefrist bis zum 1. Februar;
@@ -169,22 +173,21 @@ Stunden.
 
 Der mündliche Prüfungsteil ist öffentlich.
 
-3
-
-Der mündliche Prüfungsteil ist bestanden, wenn er insgesamt als genügend bewertet wird.
-
 1 Abgeändert (Abs. 1) durch Beschluss der Anwaltskammer vom 16. Dezember 2009.
 2 Abgeändert (Abs. 1) durch Beschluss der Anwaltskammer vom 16. Dezember 2009.
 
 Mündlicher
 Prüfungsteil
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 177.301
 
 4
 
+3
+
+Der mündliche Prüfungsteil ist bestanden, wenn er insgesamt als genügend bewertet wird.
 Art. 11
 Bestehen,
 Nichtbestehen,
@@ -249,17 +252,17 @@ Die Zulassung zur Eignungsprüfung richtet sich nach Art. 31 BGFA.
 
 Gesuche um Zulassung zur Eignungsprüfung sind der Prüfungskommission bis
 zum 1. Februar beziehungsweise 1. August einzureichen.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
+5
+
+177.301
+
 3
 
 Dem Gesuch sind beizulegen:
 a) Darstellung des beruflichen Werdegangs und der erworbenen Berufskenntnisse;
 b) nach Art. 31 Abs. 1 BGFA erforderliche Bescheinigungen;
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2009
-5
-
-177.301
-
 c) Erklärung des Gesuchstellers, dass Behörden und Private gegenüber der Kommission zur Überprüfung der Zulassungsvoraussetzungen vom Amts- und Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht gewähren können.
 Art. 15
 1
@@ -311,7 +314,7 @@ Im Übrigen richten sich die Durchführung und der Gegenstand des Prüfungsgespr
 Durchführung
 und Wiederholung
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2009
+Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 177.301
 
