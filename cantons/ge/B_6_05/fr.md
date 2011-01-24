@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176002/fr"
+version: "2011-01-25"
+source: "https://www.lexfind.ch/tolv/176003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -111,8 +111,10 @@ Veyrier
 2 Chaque commune constitue une corporation de droit public.
 3 Les limites d’une commune ne peuvent être modifiées que par une loi.
 Art. 2 Autonomie communale
-L’autonomie communale s’exerce dans les limites de l’ordre juridique et plus particulièrement des compétences cantonales et fédérales, ainsi que du pouvoir de surveillance auquel la
+1 L’autonomie communale s’exerce dans les limites de l’ordre juridique et plus particulièrement des compétences cantonales et fédérales, ainsi que du pouvoir de surveillance auquel la
 commune est soumise.
+2 Lorsqu'un projet de portée législative ou réglementaire de rang cantonal concerne spécifiquement une ou plusieurs communes, l'Association des communes genevoises, la Ville de
+Genève et les communes particulièrement concernées sont en règle générale consultées. (35)
 Art. 3 Organes
 La commune a pour organes :
 a) un conseil municipal;
@@ -206,11 +208,11 @@ plus de
 Art. 6 Nombre des conseillers municipaux
 Le Conseil d’Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque commune en se fondant sur l’état de la population au 31 décembre de
 l’année précédant l’élection.
+
 Art. 7 Incompatibilités
 a) magistrats communaux
 
 1 Les conseillers administratifs, les maires et les adjoints des communes de plus de 800 habitants ne peuvent pas siéger au conseil municipal.
-
 b) fonctionnaires communaux
 
 2 Les fonctionnaires communaux peuvent faire partie du conseil municipal sous réserve d’une disposition contraire du statut du personnel.
@@ -296,11 +298,11 @@ Art. 19 Quorum de présence
 Naturalisations
 
 2 La délibération qui porte sur l’examen d’une demande de naturalisation a lieu en présence de la majorité des membres du conseil.
+
 Art. 20 Quorum de vote
 Majorité simple
 
 1 En règle générale, les décisions du conseil municipal sont prises à la majorité simple.
-
 Majorité qualifiée
 
 2 Les délibérations portant sur la clause d’urgence, l’achat ou la vente d’immeubles, l’échange ou le partage de biens communaux, la constitution de servitudes ou d’autres droits réels,
@@ -390,10 +392,10 @@ m) les projets de construction, de transformation ou de démolition d’immeuble
 à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus; (9)
 n) l’expropriation pour cause d’utilité publique communale;
 o) la modification des limites du territoire de la commune;
+
 p) les plans d’utilisation du sol et leurs règlements d’application; (3)
 q) le préavis à donner sur la modification des limites de zones de constructions de la commune;
 r) le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction; (16)
-
 s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu en cinquième zone dont la surface de plancher habitable excède 25% de la surface du
 terrain;
 t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
@@ -476,10 +478,10 @@ au Tribunal fédéral contre la décision du conseil municipal sur la validité 
 cas échéant, être approuvé lors de la même séance.
 3 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 vaut décision de refus de l’initiative sans contreprojet.
 4 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement.
+
 Art. 36D(5) Acceptation
 1 Le maire ou le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois après la décision sur la prise en considération. Le conseil municipal se
 prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
-
 2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans
 contreprojet.
 Art. 36E (5) Refus
@@ -561,10 +563,10 @@ c) de présenter au conseil municipal le budget annuel 2 semaines au moins avant
 d) de présenter au conseil municipal 2 semaines au moins avant la délibération, le compte de fonctionnement, le compte d’investissement, le compte de variation de la fortune et
 le compte rendu financier qui doit contenir le bilan et les tableaux demandés par le département chargé de la surveillance des communes (ci-après : le département);(9)
 e) de présenter au conseil municipal un rapport administratif annuel;
+
 f) d’assermenter les agents de la police municipale, les contrôleurs municipaux du stationnement ainsi que les autres personnes qui sont tenues au secret par une disposition
 légale expresse; (12)
 g) d’exécuter les délibérations du conseil municipal;
-
 h) de préaviser sur tous les objets qui ne sont pas expressément de la compétence du conseil municipal;
 i) d’accepter les donations ou legs faits avec ou sans destination, s’ils ne contiennent ni charge ni condition ou ne consistent qu’en biens meubles;
 j) d’opérer des placements financiers;
@@ -599,7 +601,8 @@ signatures du maire et d’un conseiller administratif délégué.
 lettre k.
 5 Le conseil administratif peut, pour des cas précis, déléguer ses compétences de représentation. Cette délégation est en tout temps révocable.
 
-Titre IV Groupements intercommunaux
+Titre IV(35) Intercommunalité
+Chapitre I(35) Groupements intercommunaux
 Art. 51 Définition
 Sous la dénomination de groupement intercommunal (ci-après : groupement), deux ou plusieurs communes peuvent unir leurs efforts en vue d’assurer en commun des tâches
 déterminées relevant de leurs compétences.
@@ -639,6 +642,38 @@ Art. 60 Dissolution
 1 La dissolution du groupement s’opère par décisions des conseils municipaux des communes membres, approuvées par le Conseil d’Etat.
 2 La liquidation est faite par les organes du groupement.
 
+Chapitre II(35) Association des communes genevoises
+Art. 60A(35) Nature juridique, composition et but
+1 L’Association des communes genevoises est un groupement intercommunal spécial doté de la personnalité juridique dont sont membres toutes les communes du canton.
+2 Elle a pour but de défendre, promouvoir et représenter les intérêts des communes. Elle étudie et traite tout dossier susceptible de répondre aux besoins de l’ensemble ou d’une partie
+de ses membres ou des groupements intercommunaux. Elle exécute en outre les tâches que lui confère la législation.
+3 La qualité de membre de l’Association des communes genevoises est sans préjudice des droits des communes d'entretenir des relations directes avec d'autres pouvoirs publics.
+
+4 L’Association des communes genevoises est seule responsable de ses dettes, sous réserve des garanties que les communes peuvent devoir souscrire à son profit à l’égard de
+l’institution de prévoyance auprès de laquelle son personnel est affilié.
+Art. 60B(35) Statuts
+1 L’organisation et le fonctionnement de l’Association des communes genevoises sont définis par les statuts du 9 juin 2010, annexés à la présente loi.
+2 Les statuts peuvent être modifiés sur décision de l’assemblée générale de l’Association des communes genevoises, moyennant approbation par le Grand Conseil.
+Art. 60C(35) Décisions de l’Association des communes genevoises sujettes à opposition des conseils municipaux
+1 Les conseils municipaux des communes peuvent s’opposer aux décisions de l’Association des communes genevoises portant sur :
+a) la modification de ses statuts;
+b) le montant des contributions annuelles des communes en sa faveur;
+c) les domaines de subventionnement du Fonds intercommunal, prises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale
+et le développement de l’intercommunalité, du 3 avril 2009.
+2 Les décisions précitées sont invalidées si, dans les 45 jours suivant leur communication aux communes, elles sont rejetées par les conseils municipaux :
+a) de deux tiers au moins des communes, ou
+b) d’un tiers au moins des communes, si ces communes représentent au moins la moitié de la population du canton.
+3 Les conseils municipaux se prononcent par voie de résolution.
+4 Le délai de 45 jours au sens de l’alinéa 2 ne court pas en dehors des deux périodes prévues à l’article 13, alinéa 1.
+5 La procédure d’opposition des conseils municipaux contre les décisions de l’Association des communes genevoises est précisée par un règlement adopté par son assemblée
+générale.
+Art. 60D(35) Surveillance cantonale
+1 Sont soumis à l'approbation du Conseil d’Etat :
+a) les règlements adoptés par l’Association des communes genevoises;
+b) les décisions prises par l’Association des communes genevoises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale et le
+développement de l’intercommunalité, du 3 avril 2009.
+2 Le Conseil d'Etat doit statuer dans le plus bref délai.
+
 Titre V Surveillance de l’Etat
 Chapitre I Dispositions générales
 Art. 61 Autorité de surveillance
@@ -648,7 +683,6 @@ Le Conseil d’Etat peut se faire représenter aux séances du conseil municipal
 Art. 63 Information aux communes
 1 Les départements doivent informer les communes des problèmes de portée générale concernant ces dernières, notamment avant de prendre toute décision d’exécution.
 2 A leur demande, les autorités communales doivent être entendues.
-
 Art. 64 Préavis
 Lorsque le préavis qu’une commune est appelée à donner conformément à la législation en vigueur ne peut pas être suivi, le département concerné est tenu de l’en informer par écrit,
 avec motifs à l’appui.
@@ -697,9 +731,10 @@ f) le règlement du conseil municipal fixant la procédure des délibérations;
 g) la création d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune.
 2 Le Conseil d’Etat statue sur toutes les annulations totales ou partielles de délibérations.
 3 Le Conseil d’Etat peut statuer sur toute autre délibération, soit en se saisissant du dossier, soit sur renvoi du département.
+
 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun.
 5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce dernier communique sa décision au conseil administratif ou au maire de
-la commune, qui peut recourir à la chambre administrative de la Cour de justice (35) dans un délai de 30 jours.
+la commune, qui peut recourir à la chambre administrative de la Cour de justice (36) dans un délai de 30 jours.
 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 Art. 71(4) Naturalisations
 Les délibérations relatives aux naturalisations sont approuvées par le Conseil d’Etat.
@@ -730,7 +765,6 @@ Art. 75 Approbation des comptes
 1 Le compte de fonctionnement, le compte d’investissements, le financement des investissements, le compte de variation de la fortune, le bilan et le compte rendu financier doivent
 être approuvés par le conseil municipal le 15 mai au plus tard.(9)
 2 Ce délai est fixé au 30 septembre pour la Ville de Genève.
-
 Art. 76(9) Inscription d’office
 1 Lorsqu’une charge que la loi rend obligatoire pour une commune n’a pas été portée au budget de fonctionnement, le Conseil d’Etat invite le conseil municipal à l’y inscrire.
 2 En cas de refus, le Conseil d’Etat par arrêté inscrit d’office cette charge au budget de fonctionnement de la commune; il en prévoit la couverture, soit en réduisant lui-même les
@@ -776,6 +810,7 @@ b) la révocation dans les cas prévus à l’article 84.
 Art. 84 Révocation
 1 Le Conseil d’Etat révoque, par décision motivée, les conseillers administratifs, maires et adjoints :
 a) pour refus d’obéir aux ordres qui leur ont été adressés par le Conseil d’Etat, dans les limites constitutionnelles et légales;
+
 b) pour malversation constatée;
 c) pour refus de remplir leurs fonctions;
 d) pour négligence grave dans l’exercice de leurs fonctions;
@@ -788,9 +823,9 @@ Art. 85(15) En général
 Les recours contre les décisions administratives des autorités communales sont régis par les articles 56A et suivants de la loi d’organisation judiciaire, du 22 novembre 1941, et la loi
 sur la procédure administrative, du 12 septembre 1985.
 Art. 86(15) Délibérations
-1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (35), ce recours est communiqué au Conseil d’Etat, qui a accès
+1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
-2 La chambre administrative de la Cour de justice (35) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de
+2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de
 l’article 67 de la présente loi.
 Art. 86A(15)(a) Personnel communal
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au
@@ -805,7 +840,11 @@ Art. 88 Entrée en vigueur
 2 L’article 5 entre en vigueur par arrêté du Conseil d’Etat pour l’organisation des élections municipales prévues en 1987.
 3 Les articles 7 et 9, alinéa 2, entrent en vigueur après les élections municipales prévues en 1987.
 Art. 89 Dispositions transitoires
-Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
+1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
+Modification du 19 novembre 2010
+
+2 L’Association des communes genevoises, telle qu’instaurée par l’article 60A, reprend l’intégralité des actifs et passifs de l’association de droit privé à laquelle elle succède, en date du
+25 janvier 2011.(35)
 
 RSG
 
@@ -893,7 +932,7 @@ Entrée en vigueur
 18.05.2010
 02.07.2010
 31.08.2010
-01.01.2011
+19.11.2010
 
 09.06.2009
 —
@@ -901,6 +940,10 @@ Entrée en vigueur
 18.05.2010
 31.08.2010
 31.08.2010
+25.01.2011
+
+01.01.2011
+
 01.01.2011
 
 Modifications :
@@ -943,4 +986,6 @@ a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.
 32. n.t. : rectification selon 7C/1, B 2 05 (49/1)
 33. n.t. : 68, 70, 74/2, 74/4; a. : 69
 34. n.t. : rectification selon 7C/1, B 2 05 (25/5, 86A/1)
-35. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2)
+35. n. : 2/2, chap. I du titre IV, chap. II du titre IV, 60A, 60B, 60C, 60D, 89/2;
+n.t. : titre IV
+36. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2)
