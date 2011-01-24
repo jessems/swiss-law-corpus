@@ -4,8 +4,8 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Convenzione del 21 maggio 1974 relativa alla distribuzione dei segnali portatori di programmi trasmessi via satellite"
 lang: "it"
-version: "2008-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20080325/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20080325-it-pdf-a.pdf"
+version: "2011-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20110125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20110125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 giugno 19922
 Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993
 Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 25 marzo 2008)
+(Stato 25 gennaio 2011)
 
 Gli Stati contraenti,
 constatando che l’utilizzazione di satelliti per la distribuzione di segnali portatori di
@@ -39,12 +39,6 @@ in particolare di non ostacolare in alcun modo una più ampia accettazione della
 Convenzione di Roma dei 26 ottobre 19613 che concede una protezione agli artisti
 interpreti o esecutori, ai produttori di fonogrammi e agli organismi di radiodiffusione,
 hanno convenuto quanto segue:
-Art. 1
-Ai fini della presente convenzione:
-i)
-
-per «segnale» si intende qualunque vettore prodotto elettronicamente ed atto
-a trasmettere dei programmi;
 
 RU 1993 2725; FF 1989 III 413
 1
@@ -57,9 +51,17 @@ RS 0.231.171
 1
 
 0.231.173
-ii)
 
 Diritti d’autore
+
+Art. 1
+Ai fini della presente convenzione:
+i)
+
+per «segnale» si intende qualunque vettore prodotto elettronicamente ed atto
+a trasmettere dei programmi;
+
+ii)
 
 per «programma» si intende qualunque insieme di immagini, di suoni o di
 immagini e suoni, registrato o non, incorporato in segnali destinati ad essere
@@ -97,10 +99,6 @@ tale legislazione o della sua modifica.
 3. L’impegno previsto al precedente paragrafo 1) non viene esteso alla distribuzione
 di segnali derivati provenienti da segnali già distribuiti da un distributore al quale i
 segnali emessi erano destinati.
-Art. 3
-La presente convenzione non è applicabile qualora i segnali emessi dall’organismo
-di origine, o per suo conto, siano destinati alla ricezione diretta, proveniente dal
-satellite, da parte del pubblico in generale.
 
 2
 
@@ -108,6 +106,10 @@ Distribuzione dei segnali portatori di programmi trasmessi via satellite
 
 0.231.173
 
+Art. 3
+La presente convenzione non è applicabile qualora i segnali emessi dall’organismo
+di origine, o per suo conto, siano destinati alla ricezione diretta, proveniente dal
+satellite, da parte del pubblico in generale.
 Art. 4
 Nessuno Stato contraente è obbligato ad applicare le misure previste dall’articolo 2
 paragrafo 1), qualora i segnali distribuiti sul suo territorio, da parte di un distributore
@@ -133,6 +135,13 @@ produttori di fonogrammi o agli organismi di radiodiffusione, in virtù delle le
 Art. 7
 La presente convenzione non dovrà in alcun modo essere interpretata come limitativa della competenza di ogni Stato contraente di applicare la legislazione nazionale
 per impedire qualunque abuso di monopolio.
+
+3
+
+0.231.173
+
+Diritti d’autore
+
 Art. 8
 1. Fatta eccezione per le disposizioni dei paragrafi 2) e 3), non è ammessa alcuna
 riserva alla presente convenzione.
@@ -142,12 +151,6 @@ Segretario generale dell’Organizzazione delle Nazioni Unite, dichiarare che pe
 sua applicazione la condizione prevista all’articolo 2 paragrafo 1) («nel caso in cui
 l’organismo di origine appartenga ad un altro Stato contraente»), verrà considerata
 come sostituita dalla seguente condizione: «nel caso in cui i segnali emessi provengano dal territorio di un altro Stato contraente».
-3
-
-0.231.173
-
-Diritti d’autore
-
 3. a)
 
 Ciascuno Stato contraente che, alla data del 21 maggio 1974, limiti o escluda
@@ -173,13 +176,6 @@ firmatari e sarà aperta all’adesione degli Stati di cui al paragrafo 1).
 Segretario generale dell’Organizzazione delle Nazioni Unite.
 4. È inteso che nel momento in cui uno Stato viene vincolato dalla presente convenzione, deve essere in grado, in conformità con la sua legislazione nazionale, di dare
 effetto alle disposizioni della convenzione.
-Art. 10
-1. La presente convenzione entrerà in vigore tre mesi dopo il deposito del quinto
-strumento di ratifica, di accettazione o di adesione.
-2. La presente convenzione entrerà in vigore, nei confronti di ciascuno Stato che
-ratifichi o accetti la presente convenzione o vi aderisca dopo il deposito del quinto
-strumento di ratifica, di accettazione o di adesione, tre mesi dopo il deposito del suo
-strumento.
 
 4
 
@@ -191,6 +187,13 @@ Distribuzione dei segnali portatori di programmi trasmessi via satellite
 
 0.231.173
 
+Art. 10
+1. La presente convenzione entrerà in vigore tre mesi dopo il deposito del quinto
+strumento di ratifica, di accettazione o di adesione.
+2. La presente convenzione entrerà in vigore, nei confronti di ciascuno Stato che
+ratifichi o accetti la presente convenzione o vi aderisca dopo il deposito del quinto
+strumento di ratifica, di accettazione o di adesione, tre mesi dopo il deposito del suo
+strumento.
 Art. 11
 1. Ogni Stato contraente avrà la facoltà di denunciare la presente convenzione
 mediante una notifica scritta depositata presso il Segretario generale dell’Organizzazione delle Nazioni Unite.
@@ -226,10 +229,6 @@ la ricezione delle notifiche di denuncia.
 
 4. Il Segretario generale dell’Organizzazione delle Nazioni Unite trasmetterà due
 esemplari certificati conformi della presente convenzione a ciascuno Stato menzionato all’articolo 9 paragrafo 1).
-In fede di che, i sottoscritti, debitamente autorizzati a tale scopo hanno firmato la
-presente Convenzione.
-Fatto a Bruxelles il 21 maggio 1974.
-(Seguono le firme)
 
 5
 
@@ -237,7 +236,18 @@ Fatto a Bruxelles il 21 maggio 1974.
 
 Diritti d’autore
 
-Campo d'applicazione 25 marzo 20085
+In fede di che, i sottoscritti, debitamente autorizzati a tale scopo hanno firmato la
+presente Convenzione.
+Fatto a Bruxelles il 21 maggio 1974.
+(Seguono le firme)
+
+6
+
+Distribuzione dei segnali portatori di programmi trasmessi via satellite
+
+0.231.173
+
+Campo d'applicazione il 25 gennaio 20115
 Stati partecipanti
 
 Ratifica
@@ -252,6 +262,7 @@ Bahrein
 Bosnia e Erzegovina
 Costa Rica
 Croazia
+El Salvador
 Germania*
 Giamaica
 Grecia
@@ -261,6 +272,7 @@ Kenya
 Macedonia
 Marocco
 Messico
+Moldova
 Montenegro
 Nicaragua
 Oman
@@ -275,8 +287,6 @@ Slovenia
 Stati Uniti
 Svizzera
 Togo
-Trinidad e Tobago*
-Vietnam
 
 13 settembre
 26 luglio
@@ -285,6 +295,7 @@ Vietnam
 12 gennaio
 25 marzo
 26 luglio
+22 aprile
 25 maggio
 12 ottobre
 22 luglio
@@ -294,6 +305,7 @@ Vietnam
 2 settembre
 31 marzo
 18 marzo
+28 luglio
 23 ottobre
 1° dicembre
 18 dicembre
@@ -308,8 +320,8 @@ Vietnam
 7 dicembre
 24 giugno
 10 marzo
-1° agosto
-12 ottobre
+
+5
 
 Entrata in vigore
 
@@ -320,6 +332,7 @@ Entrata in vigore
 1994 S
 1999 A
 1993 S
+2008 A
 1979
 1999 A
 1991 A
@@ -329,6 +342,7 @@ Entrata in vigore
 1997 S
 1983
 1976
+2008 A
 2006 S
 1975 A
 2007 A
@@ -343,80 +357,111 @@ Entrata in vigore
 1984
 1993
 2003 A
+
+13 dicembre
+26 ottobre
+6 agosto
+1° maggio
+6 marzo
+25 giugno
+8 ottobre
+22 luglio
+25 agosto
+12 gennaio
+22 ottobre
+7 aprile
+7 luglio
+25 agosto
+17 novembre
+30 giugno
+25 agosto
+28 ottobre
+3 giugno
+25 agosto
+18 marzo
+25 settembre
+7 agosto
+11 marzo
+25 luglio
+20 gennaio
+27 aprile
+27 aprile
+25 giugno
+7 marzo
+24 settembre
+10 giugno
+
+1993
+1990
+1982
+2007
+1992
+1999
+1991
+2008
+1979
+2000
+1991
+2008
+1981
+1979
+1991
+1983
+1979
+2008
+2006
+1979
+2008
+1985
+1985
+1996
+2001
+1989
+1992
+2005
+1991
+1985
+1993
+2003
+
+RU 1993 2730, 2004 1129, 2008 3701 e 2011 523.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+7
+
+0.231.173
+
+Diritti d’autore
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Trinidad e Tobago*
+Vietnam
+
+1° agosto
+12 ottobre
+
+*
+
+8
+
+Entrata in vigore
+
 1996 A
 2005 A
 
-13 dicembre 1993
-26 ottobre
-1990
-6 agosto
-1982
-1° maggio
-2007
-6 marzo
-1992
-25 giugno
-1999
-8 ottobre
-1991
-25 agosto
-1979
-12 gennaio
-2000
-22 ottobre
-1991
-7 aprile
-2008
-7 luglio
-1981
-25 agosto
-1979
-17 novembre 1991
-30 giugno
-1983
-25 agosto
-1979
-3 giugno
-2006
-25 agosto
-1979
-18 marzo
-2008
-25 settembre 1985
-7 agosto
-1985
-11 marzo
-1996
-25 luglio
-2001
-20 gennaio
-1989
-27 aprile
-1992
-27 aprile
-2005
-25 giugno
-1991
-7 marzo
-1985
-24 settembre 1993
-10 giugno
-2003
 1° novembre 1996
 12 gennaio
 2006
 
-*
-
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul Sito Internet della Organizzazione mondiale della proprietà
+possono consultare sul sito Internet dell'Organizzazione mondiale della proprietà
 intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-5
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-6

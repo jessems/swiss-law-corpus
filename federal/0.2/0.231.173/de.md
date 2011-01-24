@@ -4,8 +4,8 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Übereinkommen vom 21. Mai 1974 über die Verbreitung der durch Satelliten übertragenen programmtragenden Signale"
 lang: "de"
-version: "2008-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20080325/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20080325-de-pdf-a.pdf"
+version: "2011-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20110125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20110125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Ratifikationsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 25. März 2008)
+(Stand am 25. Januar 2011)
 
 Die Vertragsstaaten,
 im Bewusstsein, dass die Verwendung von Satelliten für die Verbreitung programmtragender Signale sowohl im Umfang als auch in der geographischen Reichweite
@@ -48,7 +48,7 @@ geeigneten Träger;
 
 AS 1993 2725; BBl 1989 III 477
 1
-Art. 1 Abs. 1 Bst. d des BB vom 4. Juni 1992 (AS 1993 2634).
+Art. 1 Abs. 1 Bst. d des BB vom 4. Juni 1992 (AS 1993 2634)
 2
 SR 0.231.171
 
@@ -116,8 +116,8 @@ oder,
 
 iii) falls es sich um das Hoheitsgebiet eines Vertragsstaats handelt, der nach der
 bestehenden Übung der Generalversammlung der Vereinten Nationen als
-Entwicklungsland angesehen wird, ein von den ausgestrahlten Signalen
-getragenes Programm tragen, vorausgesetzt, dass die Verbreitung ausschliesslich zu Zwecken des Unterrichts, einschliesslich der Erwachsenenbildung, oder der wissenschaftlichen Forschung geschieht.
+Entwicklungsland angesehen wird, ein von den ausgestrahlten Signalen getragenes Programm tragen, vorausgesetzt, dass die Verbreitung ausschliesslich zu Zwecken des Unterrichts, einschliesslich der Erwachsenenbildung,
+oder der wissenschaftlichen Forschung geschieht.
 Art. 5
 Kein Vertragsstaat ist verpflichtet, dieses Übereinkommen auf Signale anzuwenden,
 die vor dem Inkrafttreten dieses Übereinkommens für den betreffenden Staat ausgestrahlt worden sind.
@@ -141,23 +141,18 @@ Urheberrecht
 
 die Signale vom Hoheitsgebiet eines anderen Vertragsstaats aus ausgestrahlt werden» ersetzt angesehen werden.
 (3) a) Jeder Vertragsstaat, der am 21. Mal 1974 den Schutz hinsichtlich der
-Verbreitung von programmtragenden Signalen durch Draht, Kabel oder
-andere ähnliche Verbindungsmittel an einen öffentlichen Abonnentenkreis
-beschränkt oder ausschliesst, kann durch eine beim Generalsekretär der Vereinten Nationen zu hinterlegende schriftliche Notifikation erklären, dass er,
-soweit und solange seine innerstaatlichen Rechtsvorschriften den Schutz
-beschränken oder ausschliessen, dieses Übereinkommen auf solche Verbreitungen nicht anwenden wird.
+Verbreitung von programmtragenden Signalen durch Draht, Kabel oder andere ähnliche Verbindungsmittel an einen öffentlichen Abonnentenkreis beschränkt oder ausschliesst, kann durch eine beim Generalsekretär der Vereinten Nationen zu hinterlegende schriftliche Notifikation erklären, dass er,
+soweit und solange seine innerstaatlichen Rechtsvorschriften den Schutz beschränken oder ausschliessen, dieses Übereinkommen auf solche Verbreitungen nicht anwenden wird.
 b)
 
 Jeder Staat, der eine Notifikation nach Buchstabe a) hinterlegt hat, hat dem
 Generalsekretär der Vereinten Nationen jede Änderung seiner innerstaatlichen Rechtsvorschriften, durch die der Vorbehalt nach dem genannten
-Buchstaben unanwendbar oder in seiner Tragweite eingeschränkt wird,
-innerhalb von sechs Monaten nach ihrem Inkrafttreten schriftlich zu notifizieren.
+Buchstaben unanwendbar oder in seiner Tragweite eingeschränkt wird, innerhalb von sechs Monaten nach ihrem Inkrafttreten schriftlich zu notifizieren.
 
 Art. 9
 (1) Dieses Übereinkommen wird beim Generalsekretär der Vereinten Nationen
 hinterlegt. Es liegt bis zum 31. März 1975 für jeden Staat zur Unterzeichnung auf,
-der Mitglied der Vereinten Nationen, einer der mit den Vereinten Nationen in
-Beziehung gebrachten Sonderorganisationen oder der Internationalen AtomenergieOrganisation oder Vertragspartei des Statuts des Internationalen Gerichtshofs3 ist.
+der Mitglied der Vereinten Nationen, einer der mit den Vereinten Nationen in Beziehung gebrachten Sonderorganisationen oder der Internationalen AtomenergieOrganisation oder Vertragspartei des Statuts des Internationalen Gerichtshofs3 ist.
 (2) Dieses Übereinkommen bedarf der Ratifikation oder Annahme durch die Unterzeichnerstaaten. Es steht jedem der in Absatz 1 bezeichneten Staaten zum Beitritt
 offen.
 (3) Die Ratifikations-, Annahme- oder Beitrittsurkunden werden beim Generalsekretär der Vereinten Nationen hinterlegt.
@@ -193,8 +188,7 @@ Weltorganisation für geistiges Eigentum nach Konsultierung der beteiligten Regi
 Sprache hergestellt.
 (3) Der Generalsekretär der Vereinten Nationen notifiziert den in Artikel 9 Absatz 1
 bezeichneten Staaten sowie dem Generaldirektor der Organisation der Vereinten
-Nationen für Erziehung, Wissenschaft und Kultur, dem Generaldirektor der Weltorganisation für geistiges Eigentum, dein Generaldirektor des Internationalen
-Arbeitsamts und dem Generalsekretär der Internationalen Fernmelde-Union
+Nationen für Erziehung, Wissenschaft und Kultur, dem Generaldirektor der Weltorganisation für geistiges Eigentum, dein Generaldirektor des Internationalen Arbeitsamts und dem Generalsekretär der Internationalen Fernmelde-Union
 i)
 
 die Unterzeichnungen dieses Übereinkommens,
@@ -209,8 +203,7 @@ v)
 
 den Eingang der Notifikationen von Kündigungen.
 
-(4) Der Generalsekretär der Vereinten Nationen übermittelt allen in Artikel 9
-Absatz 1 bezeichneten Staaten zwei beglaubigte Abschriften dieses Übereinkommens.
+(4) Der Generalsekretär der Vereinten Nationen übermittelt allen in Artikel 9 Absatz 1 bezeichneten Staaten zwei beglaubigte Abschriften dieses Übereinkommens.
 Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
 dieses Übereinkommen unterschrieben.
 Geschehen zu Brüssel am 21. Mai 1974.
@@ -222,13 +215,12 @@ Geschehen zu Brüssel am 21. Mai 1974.
 
 Urheberrecht
 
-Geltungsbereich des Übereinkommens am 25. März 20084
+Geltungsbereich am 25. Januar 20114
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -238,6 +230,7 @@ Bahrain
 Bosnien und Herzegowina
 Costa Rica
 Deutschland*
+El Salvador
 Griechenland
 Honduras
 Italien*
@@ -247,6 +240,7 @@ Kroatien
 Marokko
 Mazedonien
 Mexiko
+Moldau
 Montenegro
 Nicaragua
 Oman
@@ -257,13 +251,11 @@ Portugal
 Ruanda
 Russland
 Schweiz
-Serbien und Montenegro
+Serbien
 Singapur
 Slowenien
 Togo
 Trinidad und Tobago*
-Vereinigte Staaten
-Vietnam
 
 13. September 1993 B
 26. Juli
@@ -276,6 +268,8 @@ Vietnam
 1999 B
 25. Mai
 1979
+22. April
+2008 B
 22. Juli
 1991 B
 7. Januar
@@ -293,6 +287,8 @@ Vietnam
 2. September 1997 N
 18. März
 1976
+28. Juli
+2008 B
 23. Oktober
 2006 N
 1. Dezember 1975 B
@@ -319,9 +315,6 @@ Vietnam
 2003 B
 1. August
 1996 B
-7. Dezember 1984
-12. Oktober
-2005 B
 
 13. Dezember 1993
 26. Oktober
@@ -334,6 +327,8 @@ Vietnam
 1999
 25. August
 1979
+22. Juli
+2008
 22. Oktober
 1991
 7. April
@@ -351,6 +346,8 @@ Vietnam
 17. November 1991
 25. August
 1979
+28. Oktober
+2008
 3. Juni
 2006
 25. August
@@ -378,21 +375,51 @@ Vietnam
 10. Juni
 2003
 1. November 1996
-7. März
-1985
-12. Januar
-2006
-
-*
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
-Eigentum: http://www.wipo.int/treaties/fr/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
-
 6
+
+AS 1993 2730, 2004 1129, 2008 3701 und 2011 523. Eine aktualisierte Fassung des
+Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
+
+Verbreitung der durch Satelliten übertragenen programmtragenden Signale
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Vereinigte Staaten
+Vietnam
+
+7. Dezember 1984
+12. Oktober
+2005 B
+
+7. März
+12. Januar
+
+*
+
+0.231.173
+
+1985
+2006
+
+Vorbehalte und Erklärungen siehe hiernach.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
+Eigentum: http://www.wipo.int/treaties/fr/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+7
+
+0.231.173
+
+8
+
+Urheberrecht
