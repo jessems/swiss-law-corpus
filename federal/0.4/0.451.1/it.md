@@ -4,8 +4,8 @@ sr: "0.451.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/153"
 title: "Convenzione delle Nazioni Unite del 17 giugno 1994 sulla lotta contro la desertificazione nei Paesi gravemente colpiti dalla siccità e/o dalla desertificazione, in particolare in Africa (con Allegati)"
 lang: "it"
-version: "2007-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20070614/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20070614-it-pdf-a.pdf"
+version: "2011-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20110126/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20110126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 27 settembre 19952
 Ratificata con strumenti depositati dalla Svizzera il 19 gennaio 1996
 Entrata in vigore per la Svizzera il 26 dicembre 1996
 
-(Stato 2 settembre 2007)
+(Stato 26 gennaio 2011)
 
 Le Parti della presente Convenzione,
 affermando che gli esseri umani nelle zone colpite o minacciate sono al centro delle
@@ -98,7 +98,7 @@ loro difficile adempiere pienamente gli obblighi imposti dalla presente Convenzi
 
 RS 0.120; FF 2001 1135
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -171,7 +171,8 @@ produzione delle risorse terree;
 
 d)
 
-l’espressione «attenuazione degli effetti della siccità» designa le attività connesse alla previsione della siccità e miranti a ridurre la vulnerabilità della
+l’espressione «attenuazione degli effetti della siccità» designa le attività
+connesse alla previsione della siccità e miranti a ridurre la vulnerabilità della
 società e dei sistemi naturali di fronte alla siccità nel quadro della lotta contro la desertificazione;
 
 e)
@@ -220,7 +221,7 @@ k)
 l’espressione «Paesi sviluppati Parte» designa i Paesi sviluppati Parte e le
 organizzazioni d’integrazione economica regionale composte di Paesi sviluppati.
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Art. 2
 
@@ -283,8 +284,7 @@ mettere a punto una strategia a lungo termine coerente a tutti i livelli.
 2. Per raggiungere l’obiettivo della presente Convenzione, le Parti:
 a)
 
-adottano un approccio integrato vertente sugli aspetti fisici, biologici e
-socio-economici della desertificazione e della siccità;
+adottano un approccio integrato vertente sugli aspetti fisici, biologici e socio-economici della desertificazione e della siccità;
 
 b)
 
@@ -335,7 +335,7 @@ a)
 accordare debita priorità alla lotta contro la desertificazione e all’attenuazione della siccità, e a devolvervi risorse sufficienti in rapporto con la loro
 situazione e i loro mezzi;
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -446,7 +446,7 @@ competenti, sia in entrambi i modi simultaneamente.
 3. Le Parti promuovono gli organi, fondi e programmi del sistema delle Nazioni
 Unite e le altre organizzazioni intergovernative competenti, gli istituti d’insegna8
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -561,7 +561,7 @@ alla diffusione d’informazioni e alle risorse finanziarie.
 
 10
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Art. 13
 
@@ -681,19 +681,18 @@ scambiano e comunicano apertamente e tempestivamente la totalità delle
 informazioni che emanano da tutte le fonti pubbliche che concernono la lotta
 contro la desertificazione e l’attenuazione degli effetti della siccità; e
 
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
+
 g)
+
+Art. 17
+
+0.451.1
 
 fatte salve le disposizioni delle loro legislazioni e/o delle loro politiche
 nazionali, scambiano informazioni sulle conoscenze tradizionali e locali
 provvedendo ad assicurare debitamente la protezione e facendo profittare in
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
-
 modo adeguato la popolazione locale interessata dei vantaggi che ne risultano, in modo equo e secondo modalità stabilite di comune intesa.
-Art. 17
-
 Ricerca-sviluppo
 
 1. Le Parti s’impegnano, a seconda delle loro rispettive capacità, a favorire la
@@ -750,15 +749,16 @@ g)
 permettono di accrescere le risorse idriche disponibili nelle zone colpite, per
 il tramite segnatamente della provocazione artificiale della pioggia.
 
-2. Le priorità in materia di ricerca per le differenti regioni e subregioni, che variano
-in funzione della situazione locale, dovrebbero essere indicate nei programmi
-d’azione. La Conferenza delle Parti riesamina periodicamente tali priorità, fondandosi sui pareri del Comitato della scienza e della tecnologia.
 13
 
 0.451.1
-Art. 18
 
 Protezione della natura e del paesaggio
+
+2. Le priorità in materia di ricerca per le differenti regioni e subregioni, che variano
+in funzione della situazione locale, dovrebbero essere indicate nei programmi
+d’azione. La Conferenza delle Parti riesamina periodicamente tali priorità, fondandosi sui pareri del Comitato della scienza e della tecnologia.
+Art. 18
 
 Trasferimento, acquisizione, adattamento e approntamento
 di tecnologie
@@ -806,21 +806,20 @@ disposizioni per garantire una protezione adeguata ed effettiva dei diritti di
 proprietà intellettuale,
 
 2. Le Parti, a seconda delle loro rispettive capacità e conformemente alle loro legislazioni e/o alle loro politiche nazionali, proteggono, si adoperano per promuovere e
+14
+
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
+
+0.451.1
+
 utilizzano in particolare le tecnologie, conoscenze, capacità operative e pratiche
 tradizionali e locali. A tal fine si impegnano a:
 a)
 
-14
-
 repertoriare tali tecnologie, conoscenze, capacità operative e pratiche nonché
 le loro utilizzazioni potenziali, con la partecipazione delle popolazioni locali,
-e diffondere le informazioni corrispondenti, secondo quanto conviene, co-
+e diffondere le informazioni corrispondenti, secondo quanto conviene, cooperando con le organizzazioni intergovernative e non governative competenti;
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
-
-operando con le organizzazioni intergovernative e non governative competenti;
 b)
 
 assicurare che tali tecnologie, conoscenze, capacità operative e pratiche siano adeguatamente protette e che le popolazioni locali profittino direttamente,
@@ -871,6 +870,12 @@ d)
 
 incoraggiando l’utilizzazione e la diffusione delle conoscenze, capacità operative e pratiche delle popolazioni locali nell’ambito dei programmi di cooperazione tecnica, ogni volta ciò sia possibile;
 
+15
+
+0.451.1
+
+Protezione della natura e del paesaggio
+
 e)
 
 adattando se necessario le tecnologie ecologicamente razionali e i metodi
@@ -880,11 +885,6 @@ f)
 
 fornendo un’istruzione appropriata relativa all’utilizzazione delle fonti energetiche sostitutive, in particolare delle fonti energetiche rinnovabili, e fornendo debite tecnologie al fine, segnatamente, di ridurre la dipendenza nei
 riguardi della legna da ardere;
-15
-
-0.451.1
-
-Protezione della natura e del paesaggio
 
 g)
 
@@ -945,20 +945,21 @@ il pubblico;
 d)
 
 approntano e scambiano materiale educativo e di sensibilizzazione del pubblico, possibilmente nelle lingue locali, scambiano e distaccano esperti per
-istruire il personale dei Paesi in sviluppo colpiti, Parli della presente Convenzione, all’attuazione di programmi educativi e di sensibilizzazione, e
-traggono pienamente profitto dal materiale educativo disponibile negli organismi internazionali competenti;
+istruire il personale dei Paesi in sviluppo colpiti, Parli della presente Con-
 
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
+
+0.451.1
+
+venzione, all’attuazione di programmi educativi e di sensibilizzazione, e
+traggono pienamente profitto dal materiale educativo disponibile negli organismi internazionali competenti;
 e)
 
 valutano i bisogni in materia di educazione nelle zone colpite, elaborano
 programmi scolastici appropriati e sviluppano a seconda dei bisogni programmi educativi e d’alfabetizzazione degli adulti e le possibilità offerte a
 ciascuno, in particolare alle ragazze e alle donne, per identificare, conservare
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
-
 nonché utilizzare e gestire durevolmente le risorse naturali delle zone colpite; e
+
 f)
 
 elaborano programmi partecipativi pluridisciplinari che integrano la sensibilizzazione ai problemi di desertificazione e di siccità nei sistemi d’educazione e nei programmi d’insegnamento extrascolastici, d’istruzione degli
@@ -999,19 +1000,18 @@ c)
 
 facilitare grazie alla cooperazione internazionale il trasferimento di tecnologia, di conoscenze e di capacità operative; e
 
+17
+
+0.451.1
 d)
+
+Protezione della natura e del paesaggio
 
 studiare, in cooperazione con i Paesi in sviluppo colpiti, Parti della presente
 Convenzione, metodi innovatori e possibili incentivazioni per mobilizzare e
 convogliare risorse, comprese quelle di fondazioni, organizzazioni non governative e altri enti del settore privato, in particolare le conversioni di crediti e di altri mezzi innovatori che permettano di accrescere il finanziamento
 riducendo l’onere del debito esterno dei Paesi in sviluppo colpiti, Parti della
 presente Convenzione, in particolare di quelli che si trovano in Africa.
-
-17
-
-0.451.1
-
-Protezione della natura e del paesaggio
 
 3. I Paesi in sviluppo colpiti. Parti della presente Convenzione, tenuto conto dei loro
 mezzi, s’impegnano a mobilizzare risorse finanziarie adeguate per attuare i loro
@@ -1054,6 +1054,12 @@ di tecnologia, i Paesi Parte sviluppati aiuteranno in modo significativo i Paesi
 sviluppo colpiti, Parti della presente Convenzione, particolarmente quelli d’Africa,
 ad adempiere pienamente i loro obblighi secondo la Convenzione. Nell’adempiere i
 loro obblighi, i Paesi Parte sviluppati dovrebbero tenere pienamente conto del fatto
+18
+
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
+
+0.451.1
+
 che lo sviluppo economico e sociale e l’eliminazione della povertà sono le prime
 priorità dei Paesi in sviluppo colpiti, Parti della presente Convenzione, particolarmente quelli d’Africa.
 Arti. 21
@@ -1062,12 +1068,6 @@ Meccanismi finanziari
 
 1. La Conferenza delle Parti favorisce la disponibilità di meccanismi finanziari ed
 incoraggia tali meccanismi ad adoperarsi per provvedere affinché i Paesi in sviluppo
-18
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
-
 colpiti, Parti della presente Convenzione, in particolare quelli che si trovano in
 Africa, dispongano di un massimo di fondi per attuare la Convenzione. A tal fine la
 Conferenza delle Parti prevede tra l’altro, in vista della loro adozione, metodi e
@@ -1110,12 +1110,6 @@ razionale di tutte le risorse finanziarie disponibili. Fanno pure capo a process
 locali e al settore privato, per trovare fondi, per elaborare e attuare programmi ed
 assicurare ai gruppi a livello locale l’accesso ai finanziamenti. Queste azioni possono esser perfezionate mediante un coordinamento migliore e una programmazione
 flessibile da parte di coloro che forniscono un aiuto.
-4. Per migliorare l’efficacia e l’efficienza dei meccanismi finanziari esistenti, un
-meccanismo mondiale incaricato di incoraggiare le azioni che permettono di mobilizzare e convogliare, a profitto dei Paesi in sviluppo colpiti, Parti della presente
-Convenzione, risorse finanziarie importanti, segnatamente per il trasferimento di
-tecnologia sotto forma di doni e/o a condizioni di favore o ad altre condizioni, è
-istituito dalla presente Convenzione. Questo Meccanismo mondiale funziona sotto
-l’autorità e la condotta della Conferenza delle Parti ed è responsabile nei suoi confronti.
 
 19
 
@@ -1123,6 +1117,12 @@ l’autorità e la condotta della Conferenza delle Parti ed è responsabile nei 
 
 Protezione della natura e del paesaggio
 
+4. Per migliorare l’efficacia e l’efficienza dei meccanismi finanziari esistenti, un
+meccanismo mondiale incaricato di incoraggiare le azioni che permettono di mobilizzare e convogliare, a profitto dei Paesi in sviluppo colpiti, Parti della presente
+Convenzione, risorse finanziarie importanti, segnatamente per il trasferimento di
+tecnologia sotto forma di doni e/o a condizioni di favore o ad altre condizioni, è
+istituito dalla presente Convenzione. Questo Meccanismo mondiale funziona sotto
+l’autorità e la condotta della Conferenza delle Parti ed è responsabile nei suoi confronti.
 5. La Conferenza delle Parti designa, in occasione della sua prima sessione,
 un’organizzazione per insediarvi il Meccanismo mondiale. La Conferenza delle Parti
 e l’organizzazione designata convengono delle modalità relative a tale Meccanismo
@@ -1171,6 +1171,10 @@ particolare essa:
 
 20
 
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
+
+0.451.1
+
 a)
 
 fa regolarmente il punto sull’attuazione della Convenzione e sul funzionamento degli accordi istituzionali alla luce dell’esperienza acquisita ai livelli
@@ -1182,10 +1186,6 @@ s’adopera per promuovere e facilita lo scambio d’informazioni sulle misure
 adottate dalle Parti, e stabilisce il modo di presentazione delle informazioni
 da sottoporre in virtù dell’articolo 26, stabilisce lo scadenzario secondo il
 quale queste devono essere comunicate, esamina i rapporti e formula raccomandazioni in merito;
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
 
 c)
 
@@ -1238,6 +1238,12 @@ chiede per scritto, a condizione che tale domanda goda del sostegno di almeno un
 terzo delle Parti, nei tre mesi che seguono la sua comunicazione alle Parti da parte
 del Segretariato permanente.
 6. Ad ogni sessione ordinaria la Conferenza delle Parti elegge un Ufficio. La struttura e le funzioni dell’Ufficio sono definite nel regolamento interno. Per designare
+21
+
+0.451.1
+
+Protezione della natura e del paesaggio
+
 l’Ufficio occorre tener debitamente conto della necessità di garantire una ripartizione geografica equa ed una rappresentanza adeguata dei Paesi Parte colpiti, in particolare di quelli che si trovano in Africa.
 7. L’Organizzazione delle Nazioni Unite e le istituzioni specializzate delle Nazioni
 Unite nonché qualsiasi altro Stato membro di una di queste organizzazioni o dotato
@@ -1245,12 +1251,6 @@ dello statuto di osservatore presso una di queste organizzazioni, che non è Par
 della Convenzione, possono essere rappresentati alle sessioni della Conferenza delle
 Parti a titolo d’osservatori. Qualsiasi organo o organismo, nazionale o internazionale, governativo o non governativo, che è competente negli ambiti interessati dalla
 Convenzione e che ha comunicato al Segretariato permanente che desidera essere
-21
-
-0.451.1
-
-Protezione della natura e del paesaggio
-
 rappresentato ad una sessione della Conferenza delle Parti a titolo d’osservatore può
 esservi ammesso a tal titolo, sempreché un terzo almeno delle Parti presenti non
 sollevi obiezione. L’ammissione e la partecipazione di osservatori sono disciplinate
@@ -1299,7 +1299,14 @@ assegnargli.
 
 3. In occasione della sua prima sessione, la Conferenza delle Parti designa un
 Segretariato permanente e prende le disposizioni per assicurarne il funzionamento.
+
+22
+
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
+
 Art. 24
+
+0.451.1
 
 Comitato della scienza e della tecnologia
 
@@ -1309,13 +1316,6 @@ sulle questioni tecnologiche relative alla lotta contro la desertificazione e l�
 ordinarie della Conferenza delle Parti. È un organo pluridisciplinare aperto alla
 partecipazione di tutte le Parti. È composto di rappresentanti dei governi che fanno
 autorità nel loro ambito di competenza. La Conferenza delle Parti stabilisce il mandato del Comitato in occasione della sua prima sessione.
-
-22
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
-
 2. La Conferenza delle Parti allestisce e tiene aggiornato uno schedario di esperti
 indipendenti in possesso di conoscenze specializzate e di un’esperienza negli ambiti
 interessati. Tale schedario è allestito a partire dalle candidature presentate per scritto dalle Parti, tenuto conto della necessità di un approccio pluridisciplinare e di
@@ -1397,7 +1397,7 @@ all’interpretazione o all’attuazione della Convenzione.
 2. Quando ratifica, accetta o approva la Convenzione o vi aderisce oppure in qualsiasi altro momento successivo, qualsiasi Parte che non sia un’organizzazione
 24
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -1496,7 +1496,7 @@ conformemente al paragrafo 1 entra in vigore sei mesi dopo la data in cui il dep
 eccezione di:
 26
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -1599,7 +1599,7 @@ strumento di ratifica, d’accettazione, d’approvazione o d’adesione.
 
 28
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -1711,7 +1711,7 @@ e)
 
 difficoltà socio-economiche esacerbate dal deterioramento e dalla fluttuazione dei termini di scambio, dall’indebitamento esterno e dall’instabilità politica, che provocano migrazioni interne, regionali e internazionali;
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -1840,7 +1840,7 @@ all’elaborazione dei programmi d’azione nazionali, subregionali e regionali.
 
 32
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Art. 8
 
@@ -1943,7 +1943,7 @@ i) nel promuovere la ricerca nonché la raccolta, l’elaborazione e lo scambio 
 della desertificazione,
 ii) nel migliorare i mezzi nazionali di ricerca nonché la raccolta, l’elaborazione, lo scambio e l’analisi d’informazioni, per migliorare la comprensione del fenomeno e metter in pratica i risultati delle analisi, e
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -2073,7 +2073,7 @@ meteorologico e idrologico, compresa la costituzione di reti per la raccolta e
 la valutazione di dati, la riunione di informazioni e la sorveglianza dei progetti, il coordinamento delle attività di ricerca-sviluppo e la definizione di un
 ordine di priorità in questo campo;
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -2196,7 +2196,7 @@ sono parimenti membri degli organi dirigenti delle istituzioni finanziarie regio
 subregionali pertinenti, incluse la Banca africana di sviluppo e il Fondo africano di
 sviluppo, incoraggiano gli sforzi miranti a conferire la necessaria priorità e attenzio38
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -2317,7 +2317,7 @@ I Paesi Parte africani ottemperano al presente allegato, conformemente alla Conv
 
 40
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -2399,7 +2399,7 @@ essere associati a questo processo.
 
 42
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Art. 4
 
@@ -2524,7 +2524,7 @@ Queste attività possono anche consistere nel:
 
 44
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -2636,7 +2636,7 @@ fornendo altre informazioni che possono essere utili per stabilire o migliorare 
 
 0.451.1
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Allegato III
 
@@ -2756,7 +2756,7 @@ la considerazione degli aspetti demografici in rapporto con la desertificazione 
 la creazione o il consolidamento dei quadri istituzionali e giuridici che permettano di applicare la Convenzione e intesi, tra l’altro, a decentralizzare le
 strutture e le funzioni amministrative legate alla desertificazione e alla siccità, con la partecipazione delle comunità colpite e della società in generale.
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Art. 5
 
@@ -2858,7 +2858,7 @@ c)
 
 fornendo altre informazioni utili per stabilire o migliorare i processi di coordinamento.
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 Allegato IV
@@ -3004,7 +3004,7 @@ f)
 
 la ricerca, la formazione e la sensibilizzazione del pubblico.
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Art. 7
 
@@ -3066,7 +3066,7 @@ settentrionale.
 
 Protezione della natura e del paesaggio
 
-Campo di applicazione il 2 settembre 20076
+Campo di applicazione il 26 gennaio 20116
 Stati partecipanti
 
 Ratifica
@@ -3105,13 +3105,12 @@ Cambogia
 Camerun
 Canada
 Capo Verde
-CE/CEE/UE*
+Ceca, Repubblica
 Ciad
 Cile
 Cina
 Cipro
 Colombia
-Comore
 
 1° novembre
 27 aprile
@@ -3146,13 +3145,12 @@ Comore
 29 maggio
 1° dicembre
 8 maggio
-26 marzo
+25 gennaio
 27 settembre
 11 novembre
 18 febbraio
 29 marzo
 8 giugno
-3 marzo
 
 6
 
@@ -3193,13 +3191,12 @@ Entrata in vigore
 1997
 1995
 1995
-1998
+2000 A
 1996
 1997
 1997
 2000 A
 1999
-1998
 
 26 dicembre
 26 luglio
@@ -3234,16 +3231,16 @@ Entrata in vigore
 27 agosto
 26 dicembre
 26 dicembre
-24 giugno
+24 aprile
 26 dicembre
 9 marzo
 19 maggio
 27 giugno
 6 settembre
-1° giugno
 
+RU 2003 841, 2008 623 e 2011 695.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (http://www.dfae.admin.ch/trattati).
 
 1996
 2000
@@ -3278,23 +3275,23 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1997
 1996
 1996
-1998
+2000
 1996
 1998
 1997
 2000
 1999
-1998
 
 0.451.1
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -3305,6 +3302,7 @@ Croazia
 Cuba
 Danimarca
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -3336,11 +3334,10 @@ Honduras
 India
 Indonesia
 Iran
+Iraq
 Irlanda
-Islanda
-Isole Cook
-Israele
 
+3 marzo
 12 luglio
 12 settembre
 29 dicembre
@@ -3351,6 +3348,7 @@ Israele
 13 marzo
 22 dicembre
 8 dicembre
+26 giugno
 6 settembre
 7 luglio
 27 giugno
@@ -3382,13 +3380,12 @@ Israele
 17 dicembre
 31 agosto
 29 aprile
+28 maggio
 31 luglio
-3 giugno
-21 agosto
-26 marzo
 
 Entrata in vigore
 
+1998
 1999
 1997
 2003 A
@@ -3398,6 +3395,7 @@ Entrata in vigore
 2000
 1997
 1995
+1997 A
 1997 A
 1995
 1995
@@ -3430,11 +3428,10 @@ Entrata in vigore
 1996
 1998
 1997
+2010 A
 1997
-1997 A
-1998 A
-1996
 
+1° giugno
 10 ottobre
 11 dicembre
 28 marzo
@@ -3445,6 +3442,7 @@ Entrata in vigore
 11 giugno
 26 dicembre
 8 marzo
+24 settembre
 26 dicembre
 26 dicembre
 25 settembre
@@ -3476,11 +3474,10 @@ Entrata in vigore
 17 marzo
 29 novembre
 28 luglio
+26 agosto
 29 ottobre
-1° settembre
-19 novembre
-26 dicembre
 
+1998
 1999
 1997
 2004
@@ -3491,6 +3488,7 @@ Entrata in vigore
 1997
 1996
 1998
+1997
 1996
 1996
 1997
@@ -3522,10 +3520,8 @@ Entrata in vigore
 1997
 1998
 1997
+2010
 1997
-1997
-1998
-1996
 55
 
 0.451.1
@@ -3537,6 +3533,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Islanda
+Isole Cook
+Isole Marshall
+Israele
 Italia
 Kasakstan
 Kenya
@@ -3560,7 +3560,6 @@ Maldive
 Mali
 Malta
 Marocco
-Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -3579,10 +3578,11 @@ Niger
 Nigeria
 Niue
 Norvegia
-Nuova Zelanda* a
-Oman
-Paesi Bassi* b
 
+3 giugno
+21 agosto
+2 giugno
+26 marzo
 23 giugno
 9 luglio
 24 giugno
@@ -3606,7 +3606,6 @@ Paesi Bassi* b
 31 ottobre
 30 gennaio
 7 novembre
-2 giugno
 7 agosto
 23 gennaio
 3 aprile
@@ -3625,14 +3624,15 @@ Paesi Bassi* b
 8 luglio
 14 agosto
 30 agosto
-7 settembre
-23 luglio
-27 giugno
 
 56
 
 Entrata in vigore
 
+1997 A
+1998 A
+1998 A
+1996
 1997
 1997
 1997
@@ -3656,7 +3656,6 @@ Entrata in vigore
 1995
 1998
 1996
-1998 A
 1996
 1996
 1995
@@ -3675,10 +3674,11 @@ Entrata in vigore
 1997
 1998 A
 1996
-2000 A
-1996 A
-1995
 
+1° settembre
+19 novembre
+31 agosto
+26 dicembre
 21 settembre
 7 ottobre
 22 settembre
@@ -3702,7 +3702,6 @@ Entrata in vigore
 26 dicembre
 30 aprile
 5 febbraio
-31 agosto
 26 dicembre
 26 dicembre
 26 dicembre
@@ -3721,10 +3720,11 @@ Entrata in vigore
 6 ottobre
 12 novembre
 26 dicembre
-6 dicembre
-26 dicembre
-26 dicembre
 
+1997
+1998
+1998
+1996
 1997
 1997
 1997
@@ -3748,7 +3748,6 @@ Entrata in vigore
 1996
 1998
 1997
-1998
 1996
 1996
 1996
@@ -3767,19 +3766,19 @@ Entrata in vigore
 1997
 1998
 1996
-2000
-1996
-1996
 
 0.451.1
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Nuova Zelanda* a
+Oman
+Paesi Bassi* b
 Pakistan
 Palau
 Panama
@@ -3794,20 +3793,19 @@ Isole Vergini britanniche
 Montserrat
 Sant’Elena (con Ascension)
 Rep. Centrafricana
-Repubblica Ceca
-Repubblica Dominicana
 Romania
 Ruanda
 Russia
 Saint Kitts e Nevis
-Salomon, Isole
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
 Samoa
 San Marino
-San Vincenzo e Grenadine
-Santa-Lucia
 São Tomé e Príncipe
 Seicelle
 Senegal
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -3823,9 +3821,10 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-Tagikistan
-Tanzania
 
+7 settembre
+23 luglio
+27 giugno
 24 febbraio
 15 giugno
 4 aprile
@@ -3840,20 +3839,19 @@ Tanzania
 24 dicembre
 18 ottobre
 5 settembre
-25 gennaio
-26 giugno
 19 agosto
 22 ottobre
 29 maggio
 30 giugno
+2 luglio
+16 marzo
 16 aprile
 21 agosto
 23 luglio
-16 marzo
-2 luglio
 8 luglio
 26 giugno
 26 luglio
+18 dicembre
 25 settembre
 26 aprile
 10 giugno
@@ -3869,11 +3867,12 @@ Tanzania
 12 dicembre
 19 gennaio
 7 ottobre
-16 luglio
-19 giugno
 
 Entrata in vigore
 
+2000 A
+1996 A
+1995
 1997
 1999 A
 1996
@@ -3888,20 +3887,19 @@ Entrata in vigore
 1996
 1996
 1996
-2000 A
-1997 A
 1998 A
 1998
 2003 A
 1997 A
+1997 A
+1998
 1999 A
 1998 A
 1999 A
 1998
-1997 A
-1998
 1997
 1995
+2007 A
 1997
 1999 A
 1997
@@ -3917,9 +3915,10 @@ Entrata in vigore
 1995
 1996
 1996
-1997 A
-1997
 
+6 dicembre
+26 dicembre
+26 dicembre
 25 maggio
 13 settembre
 26 dicembre
@@ -3934,20 +3933,19 @@ Entrata in vigore
 16 gennaio
 16 gennaio
 26 dicembre
-24 aprile
-24 settembre
 17 novembre
 20 gennaio
 27 agosto
 28 settembre
+30 settembre
+14 giugno
 15 luglio
 19 novembre
 21 ottobre
-14 giugno
-30 settembre
 6 ottobre
 24 settembre
 26 dicembre
+17 marzo
 24 dicembre
 25 luglio
 8 settembre
@@ -3963,9 +3961,10 @@ Entrata in vigore
 26 dicembre
 26 dicembre
 5 gennaio
-14 ottobre
-17 settembre
 
+2000
+1996
+1996
 1997
 1999
 1996
@@ -3980,20 +3979,19 @@ Entrata in vigore
 1997
 1997
 1996
-2000
-1997
 1998
 1999
 2003
 1997
-1999
-1998
-1999
-1998
 1997
+1998
+1999
+1998
+1999
 1998
 1997
 1996
+2008
 1997
 1999
 1997
@@ -4008,8 +4006,6 @@ Entrata in vigore
 2000
 1996
 1996
-1997
-1997
 1997
 57
 
@@ -4022,8 +4018,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Tagikistan
+Tanzania
 Thailandia
-Timor Est
+Timor-Leste
 Togo
 Tonga
 Trinidad e Tobago
@@ -4034,6 +4032,7 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
+Unione europea*
 Uruguay
 Uzbekistan
 Vanuatu
@@ -4043,6 +4042,8 @@ Yemen
 Zambia
 Zimbabwe
 
+16 luglio
+19 giugno
 7 marzo
 20 agosto
 4 ottobre
@@ -4055,6 +4056,7 @@ Zimbabwe
 27 agosto
 25 giugno
 13 luglio
+26 marzo
 17 febbraio
 31 ottobre
 10 agosto
@@ -4070,6 +4072,8 @@ b
 
 Entrata in vigore
 
+1997 A
+1997
 2001 A
 2003 A
 1995
@@ -4082,6 +4086,7 @@ Entrata in vigore
 2002 A
 1997
 1999 A
+1998
 1999 A
 1995
 1999
@@ -4091,6 +4096,8 @@ Entrata in vigore
 1996
 1997
 
+14 ottobre
+17 settembre
 5 giugno
 18 novembre
 26 dicembre
@@ -4103,6 +4110,7 @@ Entrata in vigore
 25 novembre
 23 settembre
 11 ottobre
+24 giugno
 18 maggio
 26 dicembre
 8 novembre
@@ -4112,6 +4120,8 @@ Entrata in vigore
 26 dicembre
 22 dicembre
 
+1997
+1997
 2001
 2003
 1996
@@ -4124,6 +4134,7 @@ Entrata in vigore
 2002
 1997
 1999
+1998
 1999
 1996
 1999
@@ -4134,8 +4145,8 @@ Entrata in vigore
 1997
 
 Riserve e dichiarazioni vedi qui appresso
-La Convenzione non è applicabile a Tokelau.
-La Convenzione si applica al Regno in Europa.
+La Conv. non è applicabile a Tokelau.
+La Conv. si applica al Regno in Europa.
 
 Riserve e dichiarazioni
 Algeria
@@ -4147,100 +4158,10 @@ Austria
 L’Austria dichiara conformemente all’articolo 28 che accetta i due mezzi di composizione delle controversie menzionati nel paragrafo 2 in quanto obbligatori nei
 confronti di ogni parte che considera obbligatorio uno dei mezzi di composizione
 delle controversie summenzionati o ambedue.
-Comunità europea
-Conformemente alle disposizioni del Trattato che istituisce la Comunità economica
-europea, nella sua versione modificata dall’Atto unico europeo e dal Trattato
+
 58
 
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
-
-0.451.1
-
-sull’Unione europea, la Comunità è competente per prendere misure volte alla
-protezione dell’ambiente e segnatamente alla lotta contro la desertificazione. La
-Comunità è inoltre competente nell’ambito dell’agricoltura. È competente per firmare accordi internazionali in questi ambiti e nel quadro della cooperazione allo sviluppo. Tale competenza è esclusiva nell’ambito del commercio. Il seguente elenco
-degli atti legislativi e delle azioni comunitarie volte a contribuire alla lotta contro la
-desertificazione illustra le competenze della Comunità.
-In futuro, la Comunità potrà assumere responsabilità supplementari mediante
-l’adozione di strumenti legislativi o di cooperazione più specifici vertenti sulla lotta
-contro la desertificazione.
-Elenco degli atti legislativi e delle azioni comunitarie volte a contribuire alla
-lotta contro la desertificazione
-Strumenti generici
-Risoluzione del Consiglio e dei rappresentanti dei governi degli Stati membri, riuniti
-in sede di Consiglio, del 1º febbraio 1993, riguardante un programma comunitario di
-politica ed azione a favore dell’ambiente e di uno sviluppo sostenibile (GU C 138
-del 17.5.1993, pag. 1)
-Comunicazione della Commissione al Consiglio e al Parlamento europei relativa alla
-politica di cooperazione allo sviluppo nella prospettiva del 2000 [SEC(92) 915
-definitivo]
-Strumenti finanziari
-Regolamento (CEE) n. 4254/88 del Consiglio del 19 dicembre 1988 recante disposizioni di applicazione del regolamento (CEE) n. 2052/88 per quanto riguarda il
-Fondo europeo di sviluppo regionale (GU L 374 del 31.12.1988, pag. 15)
-Regolamento (CEE) n. 4256/88 del Consiglio del 19 dicembre 1988 recante disposizioni d’applicazione del regolamento (CEE) n. 2052/88 per quanto riguarda il
-FEAOG, sezione orientamento (GU L 374 del 31.12.1988, pag. 25)
-Regolamento (CEE) n. 443/92 del Consiglio, del 25 febbraio 1992, riguardante
-l’aiuto finanziario e tecnico per i paesi in via di sviluppo dell’America latina e
-dell’Asia nonché la cooperazione economica con tali paesi (GU L 52 del 27.2.1992,
-pag. 1)
-Regolamento (CEE) n. 1762/92 del Consiglio, del 29 giugno 1992, concernente
-l’applicazione dei protocolli relativi alla cooperazione finanziaria e tecnica conclusi
-dalla Comunità con i paesi terzi mediterranei (GU L 181 dell’1.7.1992, pag. 1)
-Regolamento (CEE) n. 1763/92 del Consiglio, del 29 giugno 1992, relativo alla
-cooperazione finanziaria con tutti i paesi terzi mediterranei (GU L 181
-dell’1.7.1992, pag. 5)
-Regolamento (CEE) n. 1973/92 del Consiglio, del 21 maggio 1992, che istituisce
-uno strumento finanziario per l’ambiente (LIFE) (GU L 206 del 22.7.1992, pag. 1)
-Regolamento (CE) n. 1164/94 del Consiglio, del 16 maggio 1994, che istituisce un
-Fondo di coesione (GU L 130 del 25.5.1994, pag. 1)
-
-59
-
-0.451.1
-
-Protezione della natura e del paesaggio
-
-Regolamento (CE) n. 3062/95 del Consiglio, del 20 dicembre 1995, relativo a delle
-azioni nel campo delle foreste tropicali (GU L 327 del 30.12.1995, pag. 9)
-Decisione del Consiglio e della Commissione, del 25 febbraio 1991, relativa alla
-conclusione della quarta Convenzione ACP-CEE. 91/400/CECA, CEE (GU L 229
-del 7.8.1991, pag. 1)
-Comunicazione della Commissione conformemente al regolamento (CEE)
-n. 1973/92 del Consiglio, del 21 maggio 1992, che istituisce uno strumento finanziario per l’ambiente (LIFE), relativa alle azioni prioritarie da attuare nel 1995 (GU
-C 139 del 21.5.1994, pag. 4)
-Regolamento (CE) n. 722/97 del Consiglio del 22 aprile 1997 concernente talune
-azioni realizzate nei paesi in sviluppo nel settore dell’ambiente nel contesto dello
-sviluppo sostenibile (GU L 108 del 25.4.1997, pag. 1)
-Regolamento (CEE) n. 1118/88 del Consiglio del 25 aprile 1988 che istituisce
-un’azione comune specifica intesa a promuovere lo sviluppo agricolo in talune
-regioni della Spagna (GU L 107 del 28.4.1988, pag. 3)
-Regolamento (CEE) n. 1610/89 del Consiglio del 29 maggio 1989 recante norme
-d’applicazione del regolamento (CEE) n. 4256/88 per quanto riguarda l’azione di
-sviluppo e la valorizzazione delle foreste nelle zone rurali della Comunità (GU
-L 165 del 15.6.1989, pag. 3)
-Regolamento (CEE) n. 3906/89 del Consiglio, del 18 dicembre 1989, relativo
-all’aiuto economico a favore della Repubblica di Ungheria e della Repubblica popolare di Polonia (GU L 375 del 23.12.1989)
-Regolamento (CEE) n. 2078/92 del Consiglio, del 30 giugno 1992, relativo a metodi
-di produzione agricola compatibili con le esigenze di protezione dell’ambiente e con
-la cura dello spazio naturale (GU L 215 del 30.7.1992, pag. 85)
-Regolamento (CEE) n. 2080/92 del Consiglio, del 30 giugno 1992, che istituisce un
-regime comunitario di aiuti alle misure forestali nel settore agricolo (GU L 215 del
-30.7.1992, pag. 96)
-Regolamento (CEE) n. 2158/92 del Consiglio, del 23 luglio 1992, relativo alla
-protezione delle foreste nella Comunità contro gli incendi (GU L 217 del 31.7.1992,
-pag. 3)
-Programmi specifici per la ricerca
-Decisione 89/625/CEE del Consiglio, del 20 novembre 1989 relativa a due programmi specifici di ricerca e di sviluppo tecnologico nel settore dell’ambiente STEP
-e EPOCH (1989-1992) (GU L 359 dell’8.12.1989, pag. 9)
-Decisione 91/354/CEE del Consiglio, del 7 giugno 1991 relativa ad un programma
-specifico di ricerca e di sviluppo tecnologico nel settore dell’ambiente (1990-1994)
-(GU L 192 del 16.7.1991, pag. 9)
-Decisione 94/911/CE del Consiglio, del 15 dicembre 1994, che adotta un programma specifico di ricerca, di sviluppo tecnologico e di dimostrazione nel settore
-dell’ambiente e del clima (1994-1998) (GU L 361 del 31.12.1994, pag. 1)
-
-60
-
-Lotta contro la desertificazione – Conv. delle Nazioni Unite
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
 
 0.451.1
 
@@ -4273,7 +4194,7 @@ di fornire contributi determinati di finanziamento al Fondo mondiale per l’amb
 o al Meccanismo mondiale, finalizzati alla realizzazione degli obiettivi della Convenzione o a qualsiasi altro scopo.
 3. Gestione fondiaria negli Stati Uniti. – Gli Stati Uniti si definiscono «Paese sviluppato Parte» ai sensi dell’articolo 1 della Convenzione e ritengono di non essere
 tenuti a elaborare un programma d’azione nazionale in applicazione della sezione 1
-61
+59
 
 0.451.1
 
@@ -4292,5 +4213,96 @@ di conciliazione svolta in virtù dell’articolo 28 paragrafo 6, né dalle cons
 conclusioni o raccomandazioni formulate nell’ambito di una tale procedura. Gli Stati
 Uniti non riconoscono né accettano la competenza della Corte internazionale di
 Giustizia per nessuna controversia relativa alla presente Convenzione.
+Unione europea
+Conformemente alle disposizioni del Trattato che istituisce la Comunità economica
+europea, nella sua versione modificata dall’Atto unico europeo e dal Trattato
+sull’Unione europea, la Comunità è competente per prendere misure volte alla
+protezione dell’ambiente e segnatamente alla lotta contro la desertificazione. La
+Comunità è inoltre competente nell’ambito dell’agricoltura. È competente per firmare accordi internazionali in questi ambiti e nel quadro della cooperazione allo sviluppo. Tale competenza è esclusiva nell’ambito del commercio. Il seguente elenco
+degli atti legislativi e delle azioni comunitarie volte a contribuire alla lotta contro la
+desertificazione illustra le competenze della Comunità.
+In futuro, la Comunità potrà assumere responsabilità supplementari mediante
+l’adozione di strumenti legislativi o di cooperazione più specifici vertenti sulla lotta
+contro la desertificazione.
+Elenco degli atti legislativi e delle azioni comunitarie volte a contribuire alla
+lotta contro la desertificazione
+Strumenti generici
+Risoluzione del Consiglio e dei rappresentanti dei governi degli Stati membri, riuniti
+in sede di Consiglio, del 1º febbraio 1993, riguardante un programma comunitario di
+politica ed azione a favore dell’ambiente e di uno sviluppo sostenibile (GU C 138
+del 17.5.1993, pag. 1)
+Comunicazione della Commissione al Consiglio e al Parlamento europei relativa alla
+politica di cooperazione allo sviluppo nella prospettiva del 2000 [SEC(92) 915
+definitivo]
+
+60
+
+Lotta contro la desertificazione. Conv. delle Nazioni Unite
+
+0.451.1
+
+Strumenti finanziari
+Regolamento (CEE) n. 4254/88 del Consiglio del 19 dicembre 1988 recante disposizioni di applicazione del regolamento (CEE) n. 2052/88 per quanto riguarda il
+Fondo europeo di sviluppo regionale (GU L 374 del 31.12.1988, pag. 15)
+Regolamento (CEE) n. 4256/88 del Consiglio del 19 dicembre 1988 recante disposizioni d’applicazione del regolamento (CEE) n. 2052/88 per quanto riguarda il
+FEAOG, sezione orientamento (GU L 374 del 31.12.1988, pag. 25)
+Regolamento (CEE) n. 443/92 del Consiglio, del 25 febbraio 1992, riguardante
+l’aiuto finanziario e tecnico per i paesi in via di sviluppo dell’America latina e
+dell’Asia nonché la cooperazione economica con tali paesi (GU L 52 del 27.2.1992,
+pag. 1)
+Regolamento (CEE) n. 1762/92 del Consiglio, del 29 giugno 1992, concernente
+l’applicazione dei protocolli relativi alla cooperazione finanziaria e tecnica conclusi
+dalla Comunità con i paesi terzi mediterranei (GU L 181 dell’1.7.1992, pag. 1)
+Regolamento (CEE) n. 1763/92 del Consiglio, del 29 giugno 1992, relativo alla
+cooperazione finanziaria con tutti i paesi terzi mediterranei (GU L 181
+dell’1.7.1992, pag. 5)
+Regolamento (CEE) n. 1973/92 del Consiglio, del 21 maggio 1992, che istituisce
+uno strumento finanziario per l’ambiente (LIFE) (GU L 206 del 22.7.1992, pag. 1)
+Regolamento (CE) n. 1164/94 del Consiglio, del 16 maggio 1994, che istituisce un
+Fondo di coesione (GU L 130 del 25.5.1994, pag. 1)
+Regolamento (CE) n. 3062/95 del Consiglio, del 20 dicembre 1995, relativo a delle
+azioni nel campo delle foreste tropicali (GU L 327 del 30.12.1995, pag. 9)
+Decisione del Consiglio e della Commissione, del 25 febbraio 1991, relativa alla
+conclusione della quarta Convenzione ACP-CEE. 91/400/CECA, CEE (GU L 229
+del 7.8.1991, pag. 1)
+Comunicazione della Commissione conformemente al regolamento (CEE)
+n. 1973/92 del Consiglio, del 21 maggio 1992, che istituisce uno strumento finanziario per l’ambiente (LIFE), relativa alle azioni prioritarie da attuare nel 1995 (GU
+C 139 del 21.5.1994, pag. 4)
+Regolamento (CE) n. 722/97 del Consiglio del 22 aprile 1997 concernente talune
+azioni realizzate nei paesi in sviluppo nel settore dell’ambiente nel contesto dello
+sviluppo sostenibile (GU L 108 del 25.4.1997, pag. 1)
+Regolamento (CEE) n. 1118/88 del Consiglio del 25 aprile 1988 che istituisce
+un’azione comune specifica intesa a promuovere lo sviluppo agricolo in talune
+regioni della Spagna (GU L 107 del 28.4.1988, pag. 3)
+Regolamento (CEE) n. 1610/89 del Consiglio del 29 maggio 1989 recante norme
+d’applicazione del regolamento (CEE) n. 4256/88 per quanto riguarda l’azione di
+sviluppo e la valorizzazione delle foreste nelle zone rurali della Comunità (GU
+L 165 del 15.6.1989, pag. 3)
+
+61
+
+0.451.1
+
+Protezione della natura e del paesaggio
+
+Regolamento (CEE) n. 3906/89 del Consiglio, del 18 dicembre 1989, relativo
+all’aiuto economico a favore della Repubblica di Ungheria e della Repubblica popolare di Polonia (GU L 375 del 23.12.1989)
+Regolamento (CEE) n. 2078/92 del Consiglio, del 30 giugno 1992, relativo a metodi
+di produzione agricola compatibili con le esigenze di protezione dell’ambiente e con
+la cura dello spazio naturale (GU L 215 del 30.7.1992, pag. 85)
+Regolamento (CEE) n. 2080/92 del Consiglio, del 30 giugno 1992, che istituisce un
+regime comunitario di aiuti alle misure forestali nel settore agricolo (GU L 215 del
+30.7.1992, pag. 96)
+Regolamento (CEE) n. 2158/92 del Consiglio, del 23 luglio 1992, relativo alla
+protezione delle foreste nella Comunità contro gli incendi (GU L 217 del 31.7.1992,
+pag. 3)
+Programmi specifici per la ricerca
+Decisione 89/625/CEE del Consiglio, del 20 novembre 1989 relativa a due programmi specifici di ricerca e di sviluppo tecnologico nel settore dell’ambiente STEP
+e EPOCH (1989-1992) (GU L 359 dell’8.12.1989, pag. 9)
+Decisione 91/354/CEE del Consiglio, del 7 giugno 1991 relativa ad un programma
+specifico di ricerca e di sviluppo tecnologico nel settore dell’ambiente (1990-1994)
+(GU L 192 del 16.7.1991, pag. 9)
+Decisione 94/911/CE del Consiglio, del 15 dicembre 1994, che adotta un programma specifico di ricerca, di sviluppo tecnologico e di dimostrazione nel settore
+dell’ambiente e del clima (1994-1998) (GU L 361 del 31.12.1994, pag. 1)
 
 62
