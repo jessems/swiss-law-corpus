@@ -3,454 +3,204 @@ jurisdiction: "OW"
 number: "853.211"
 title: "Ausführungsbestimmungen über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/67332/de"
+version: "2011-01-26"
+source: "https://gdb.ow.ch/api/de/texts_of_law/853.211/versions/210/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13125"
-format: "pdf"
+format: "lexwork"
 ---
 
 853.211
-Ausführungsbestimmungen
-über die Vergütung von Krankheits- und
-Behinderungskosten bei den Ergänzungsleistungen
-vom 6. Dezember 2010 1
+
+Ausführungsbestimmungen<br>über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen
+
+vom 06.12.2010 (Stand 26.01.2011)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 14 des Bundesgesetzes über die
-Ergänzungsleistungen zur Alter-, Hinterlassenen- und Invalidenversicherung
-(ELG) vom 6. Oktober 2006 2,
-gestützt auf Artikel 5 Absatz 3 des Gesetzes über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung vom 25. Oktober 2007 3,
+
+in Ausführung von Artikel 14 des Bundesgesetzes über die Ergänzungsleistungen zur Alter-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006[^1],
+
+gestützt auf Artikel 5 Absatz 3 des Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 25. Oktober 2007[^2],
+
 beschliesst:
-I. Allgemeine Bestimmungen
 
-Art. 1
+# 1. Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Diese Ausführungsbestimmungen umschreiben die nach ELG anerkannten
-Krankheits-, Behinderungs- und Hilfsmittelkosten sowie deren Vergütung.
-Art. 2
+<sup>1</sup> Diese Ausführungsbestimmungen umschreiben die nach ELG anerkannten Krankheits-, Behinderungs- und Hilfsmittelkosten sowie deren Vergütung.
 
-Tagestaxen
+###### Art. 2 Tagestaxen
 
-Tagestaxen von Heimen oder Spitälern nach Art. 2 Abs. 1 des kantonalen
-Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung sind die Hotel- und Betreuungskosten sowie der
-Pflegebeitrag nach Art. 25a Abs. 5 des Bundesgesetzes über die
-Krankenversicherung (KVG) vom 18. März 1994 4.
-Art. 3
+<sup>1</sup> Tagestaxen von Heimen oder Spitälern nach Art. 2 Abs. 1 des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sind die Hotel- und Betreuungskosten sowie der Pflegebeitrag nach Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^3].
 
-Beizug von Fachstellen
+###### Art. 3 Beizug von Fachstellen
 
-Die Ausgleichskasse Obwalden als Vollzugsstelle kann zur Abklärung des
-Bedarfs von Leistungen (Art. 13, 15, 16 und 20 Abs. 1 Bst. c dieser
-Ausführungsbestimmungen), der Eignung von Personen (Art. 14 und 15
-dieser Ausführungsbestimmungen) und Institutionen (Art. 11 Abs. 2 und 15
-dieser Ausführungsbestimmungen), Fachstellen beiziehen.
-Art. 4
+<sup>1</sup> Die Ausgleichskasse Obwalden als Vollzugsstelle kann zur Abklärung des Bedarfs von Leistungen (Art. 13, 15, 16 und 20 Abs. 1 Bst. c dieser Ausführungsbestimmungen), der Eignung von Personen (Art. 14 und 15 dieser Ausführungsbestimmungen) und Institutionen (Art. 11 Abs. 2 und 15 dieser Ausführungsbestimmungen), Fachstellen beiziehen.
 
-Frist für die Geltendmachung
+###### Art. 4 Frist für die Geltendmachung
 
-1
+<sup>1</sup> Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden vergütet, sofern sie innerhalb von 15 Monaten geltend gemacht werden (Art. 15 ELG), die Voraussetzungen zum Bezug von Ergänzungsleistungen nach Art. 4 bis 6 ELG und dieser Ausführungsbestimmungen erfüllt sind.
 
-Ausgewiesene Krankheits-, Behinderungs- und Hilfsmittelkosten werden
-vergütet, sofern sie innerhalb von 15 Monaten geltend gemacht werden
-(Art. 15 ELG), die Voraussetzungen zum Bezug von Ergänzungsleistungen
-nach Art. 4 bis 6 ELG und dieser Ausführungsbestimmungen erfüllt sind.
+<sup>2</sup> Die Vollzugsstelle ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen.
 
-2
+###### Art. 5 Wirtschaftlichkeit
 
-Die Vollzugsstelle ist ermächtigt,
-Rechnungsstellung abzustellen.
-Art. 5
+<sup>1</sup> Pflichtleistungen, die von Versicherern der obligatorischen Sozialversicherungen angerechnet wurden, gelten als wirtschaftlich und zweckmässig.
 
-allgemein
+###### Art. 6 Anerkennung von Kosten nach Erbringungsort
 
-auf
+<sup>1</sup> In der Schweiz entstandene Krankheits-, Behinderungs- und Hilfsmittelkosten werden vergütet.
 
-das
+<sup>2</sup> Im Ausland entstandene Kosten werden nur vergütet, wenn sie während eines Auslandaufenthalts notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland erbracht werden können.
 
-Datum
+<sup>3</sup> Im Ausland entstandene Kosten für Bade- und Erholungskuren werden nicht vergütet.
 
-der
+# 2. Anerkannte Kosten
 
-Wirtschaftlichkeit
+###### Art. 7 Versicherung mit wählbaren Franchisen
 
-Pflichtleistungen,
-die
-von
-Versicherern
-der
-obligatorischen
-Sozialversicherungen angerechnet wurden, gelten als wirtschaftlich und
-zweckmässig.
+<sup>1</sup> Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^4] gewählt, so wird höchstens eine Kostenbeteiligung nach Art. 103 KVV vergütet.
 
-1
-2
-3
-4
+###### Art. 8 Zahnbehandlungskosten
 
-ABl 2010, 2382
-SR 831.30
-GDB 853.2
-SR 832.10
+<sup>1</sup> Es werden grundsätzlich nur Kosten von Behandlungen durch Zahnärzte und Zahnärztinnen mit Bewilligung zur Berufsausübung im jeweiligen Kanton berücksichtigt.
 
-AB über die Vergütung von Krankheits- und
-Behinderungskosten bei den Ergänzungsleistungen
-Art. 6
+<sup>2</sup> Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
 
-853.211
+<sup>3</sup> Kosten für einen Zahnersatz (Kronen, Brücken, Prothesen) werden nur berücksichtigt, wenn dieser entweder durch einen Zahnarzt oder eine Zahnärztin eingegliedert wird oder dies durch einen Zahntechniker oder eine Zahntechnikerin (jedoch nur bei Voll- oder Teilprothesen, keine Kronen oder Brücken) erfolgt, der oder die zur selbstständigen Berufsausübung befugt ist.
 
-Anerkennung von Kosten nach Erbringungsort
+<sup>4</sup> Liegen die Kosten einer Zahnbehandlung (eingeschlossen Labor) voraussichtlich höher als 3 000 Franken, so ist der Vollzugsstelle vor der Behandlung ein Kostenvoranschlag nach UV/MV/IV-Tarif einzureichen. Wurde eine Behandlung von über 3 000 Franken ohne Genehmigung des Kostenvoranschlags durchgeführt, werden höchstens 3 000 Franken vergütet, sofern im Nachhinein nicht mehr feststellbar ist, ob die Behandlung wirtschaftlich und zweckmässig durchgeführt wurde.
 
-1
+###### Art. 9 Diätkosten
 
-In der Schweiz entstandene
-Hilfsmittelkosten werden vergütet.
+<sup>1</sup> Ausgewiesene Mehrkosten für von einem Arzt oder einer Ärztin verordnete lebensnotwendige Diät für Personen, die weder in einem Heim noch Spital leben, gelten als Krankheitskosten. Es wird ein jährlicher Pauschalbetrag von 2 100 Franken vergütet.
 
-Krankheits-,
+###### Art. 10 Kosten bei vorübergehendem Aufenthalt in einem Spital
 
-Behinderungs-
+<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach Art. 64 Abs. 5 KVG nicht vergütet.
 
-und
+###### Art. 11 Kosten von Erholungskuren und -aufenthalten
 
-2
+<sup>1</sup> Von den Unterkunfts- und Verpflegungskosten für ärztlich verordnete Kuren nach einem Spitalaufenthalt in Kurhäusern, die vom Branchenverband der schweizerischen Krankenversicherer santésuisse anerkannt sind, wird höchstens eine Tagestaxe gemäss Art. 2 Abs. 1 Bst. b des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung berücksichtigt. Ein angemessener Selbstbehalt für Verpflegung und allfällige Leistungen Dritter wird angerechnet.
 
-Im Ausland entstandene Kosten werden nur vergütet, wenn sie während
-eines Auslandaufenthalts notwendig werden oder wenn die medizinisch
-indizierten Massnahmen nur im Ausland erbracht werden können.
+<sup>2</sup> Kosten von Erholungsaufenthalten zur Entlastung von Angehörigen werden berücksichtigt, wenn der Aufenthalt in einem anerkannten Heim, Spital oder einer von der Vollzugsstelle als geeignet bezeichneten Institution erfolgt.
 
-3
+###### Art. 12 Kosten bei vorübergehendem Aufenthalt in einem Heilbad
 
-Im Ausland entstandene Kosten für Bade- und Erholungskuren werden
-nicht vergütet.
-II. Anerkannte Kosten
+<sup>1</sup> Von den Kosten für eine ärztlich verordnete und in einem nach KVG anerkannten Heilbad durchgeführte Badekur wird höchstens eine Tagestaxe gemäss Art. 2 Abs. 1 Bst. b des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung berücksichtigt. Ein angemessener Selbstbehalt für Verpflegung und allfällige Leistungen Dritter wird angerechnet.
 
-Art. 7
+###### Art. 13 Kosten für hauswirtschaftliche Hilfe und Begleitung zu Hause
 
-Versicherung mit wählbaren Franchisen
+<sup>1</sup> Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt durch anerkannte Organisationen der Krankenpflege und Hilfe zu Hause nach Art. 51 KVV werden vergütet. Bei einem nach den Einkommens- oder Vermögensverhältnissen abgestuften Tarif wird nur der tiefste Tarif angerechnet.
 
-Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung
-über die Krankenversicherung (KVV) vom 27. Juni 1995 5 gewählt, so wird
-höchstens eine Kostenbeteiligung nach Art. 103 KVV vergütet.
-Art. 8
+<sup>2</sup> Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt werden bis höchstens 4 800 Franken pro Kalenderjahr vergütet, wenn die Hilfe von einer Person erbracht wird, welche nicht im gleichen Haushalt lebt oder nicht über eine anerkannte Organisation der Krankenpflege und Hilfe zu Hause eingesetzt wird. Pro Stunde werden höchstens 25 Franken vergütet.
 
-Zahnbehandlungskosten
+###### Art. 14 Kosten für Pflege und Betreuung zu Hause
 
-1
+<sup>1</sup> Kosten für Pflege und Betreuung zu Hause nach Art. 7 der Krankenpflege-Leistungsverordnung vom 29. September 1995[^5], die infolge Alter, Invalidität, Unfall oder Krankheit notwendig sind, werden vergütet.
 
-Es werden grundsätzlich nur Kosten von Behandlungen durch Zahnärzte
-und Zahnärztinnen mit Bewilligung zur Berufsausübung im jeweiligen Kanton
-berücksichtigt.
+<sup>2</sup> Anwendbar ist der Tarif, welcher zwischen den Versicherern und den Leistungserbringern gilt.
 
-2
+###### Art. 15 Kosten für direkt angestelltes Pflegepersonal
 
-Für die Vergütung ist der Unfall-, Militär- und Invalidenversicherungs-Tarif
-(UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der
-UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
-3
+<sup>1</sup> Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügern und Bezügerinnen mit einer Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit nur für jenen Teil der Pflege und Betreuung vergütet, die nicht durch eine anerkannte Organisation der Krankenpflege und Hilfe zu Hause im Sinne von Art. 51 KVV erbracht werden kann.
 
-Kosten für einen Zahnersatz (Kronen, Brücken, Prothesen) werden nur
-berücksichtigt, wenn dieser entweder durch einen Zahnarzt oder eine
-Zahnärztin eingegliedert wird oder dies durch einen Zahntechniker oder eine
-Zahntechnikerin (jedoch nur bei Voll- oder Teilprothesen, keine Kronen oder
-Brücken) erfolgt, der oder die zur selbstständigen Berufsausübung befugt
-ist.
+<sup>2</sup> Die Vollzugsstelle legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Organisation der Krankenpflege und Hilfe zu Hause erbracht werden kann, sowie das Anforderungsprofil der anzustellenden Person fest. Wird diese Stelle nicht beigezogen oder werden deren Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet.
 
-4
+###### Art. 16 Kosten für Pflege und Betreuung durch Familienangehörige
 
-Liegen die Kosten einer Zahnbehandlung (eingeschlossen Labor)
-voraussichtlich höher als 3 000 Franken, so ist der Vollzugsstelle vor der
-Behandlung ein Kostenvoranschlag nach UV/MV/IV-Tarif einzureichen.
-Wurde eine Behandlung von über 3 000 Franken ohne Genehmigung des
-Kostenvoranschlags durchgeführt, werden höchstens 3 000 Franken
-vergütet, sofern im Nachhinein nicht mehr feststellbar ist, ob die Behandlung
-wirtschaftlich und zweckmässig durchgeführt wurde.
-Art. 9
+<sup>1</sup> Kosten für Pflege und Betreuung, die durch Familienangehörige erbracht wird, werden nur vergütet, wenn die betreffenden Familienangehörigen:
 
-Diätkosten
+- a. nicht in der EL-Berechnung eingeschlossen sind; und
+- b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 
-Ausgewiesene Mehrkosten für von einem Arzt oder einer Ärztin verordnete
-lebensnotwendige Diät für Personen, die weder in einem Heim noch Spital
-leben, gelten als Krankheitskosten. Es wird ein jährlicher Pauschalbetrag
-von 2 100 Franken vergütet.
-Art. 10
+<sup>2</sup> Je Stunde werden 25 Franken vergütet. Die Kosten werden im ausgewiesenen Umfang, höchstens aber in der Höhe des Erwerbsausfalls vergütet.
 
-Kosten bei vorübergehendem Aufenthalt in einem Spital
+<sup>3</sup> Die Vollzugsstelle legt den Umfang der Pflege und Betreuung fest.
 
-Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung
-nach Art. 64 Abs. 5 KVG nicht vergütet.
-Art. 11
-1
+<sup>4</sup> Bei der Berechnung der Entschädigung wird die Hilflosenentschädigung bei schwerer Hilflosigkeit zu zwei Dritteln und bei mittlerer Hilflosigkeit zur Hälfte angerechnet.
 
-Kosten von Erholungskuren und -aufenthalten
+###### Art. 17 Kosten für Pflege und Betreuung in Tagesstrukturen
 
-Von den Unterkunfts- und Verpflegungskosten für ärztlich verordnete Kuren
-nach einem Spitalaufenthalt in Kurhäusern, die vom Branchenverband der
-schweizerischen Krankenversicherer santésuisse anerkannt sind, wird
-höchstens eine Tagestaxe gemäss Art. 2 Abs. 1 Bst. b des kantonalen
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesheimen und Beschäftigungsstätten werden vergütet:
 
-5
+- a. an invalide Personen bis höchstens 45 Franken pro Tag, wenn sich die Person mehr als fünf Stunden pro Tag dort aufhält;
+- b. an altersrentenbeziehende Personen höchstens bis zum Betrag gemäss Art. 2 Abs. 1 Bst. b des kantonalen Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 
-SR 832.102
+<sup>2</sup> Keine Kosten werden vergütet:
 
-AB über die Vergütung von Krankheits- und
-Behinderungskosten bei den Ergänzungsleistungen
+- a. bei Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 ELG,
+- b. bei Beschäftigung mit einer Entlöhnung.
 
-853.211
+###### Art. 18 Verhältnis zur Hilflosenentschädigung
 
-Gesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung berücksichtigt. Ein angemessener Selbstbehalt für
-Verpflegung und allfällige Leistungen Dritter wird angerechnet.
-2
+<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG, so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den ausgewiesenen Pflege- und Betreuungskosten nach den Art. 14 bis 16 dieser Ausführungsbestimmungen abgezogen. Der Mindestbetrag nach Art. 14 Abs. 3 ELG darf jedoch nicht unterschritten werden.
 
-Kosten von Erholungsaufenthalten zur Entlastung von Angehörigen werden
-berücksichtigt, wenn der Aufenthalt in einem anerkannten Heim, Spital oder
-einer von der Vollzugsstelle als geeignet bezeichneten Institution erfolgt.
-Art. 12
+<sup>2</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
 
-Kosten bei vorübergehendem Aufenthalt in einem Heilbad
+<sup>3</sup> Absatz 1 und 2 gelten sinngemäss für Bezügerinnen und Bezüger einer Hilflosenentschädigung der AHV, die vorher eine Hilflosenentschädigung nach Art. 14 Abs. 5 ELG der IV bezogen haben.
 
-Von den Kosten für eine ärztlich verordnete und in einem nach KVG
-anerkannten Heilbad durchgeführte Badekur wird höchstens eine Tagestaxe
-gemäss Art. 2 Abs. 1 Bst. b des kantonalen Gesetzes über
-Ergänzungsleistungen
-zur
-Alters-,
-Hinterlassenenund
-Invalidenversicherung berücksichtigt. Ein angemessener Selbstbehalt für
-Verpflegung und allfällige Leistungen Dritter wird angerechnet.
-Art. 13
+###### Art. 19 Transportkosten
 
-Kosten für hauswirtschaftliche Hilfe und Begleitung zu Hause
+<sup>1</sup> Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz durch einen Notfalltransport oder durch eine notwendige Verlegung entstanden sind. Vergütet werden auch ausgewiesene Kosten für Transporte zum nächstgelegenen medizinischen Behandlungsort.
 
-1
+<sup>2</sup> Vergütet werden die Kosten, die den Preisen der öffentlichen Transportmittel (2. Klasse) für Fahrten auf dem direkten Weg entsprechen. Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines andern Transportmittels angewiesen, so werden diese Kosten vergütet. Für private Personenwagen werden höchsten 70 Rappen pro Kilometer erstattet.
 
-Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt
-durch anerkannte Organisationen der Krankenpflege und Hilfe zu Hause
-nach Art. 51 KVV werden vergütet. Bei einem nach den Einkommens- oder
-Vermögensverhältnissen abgestuften Tarif wird nur der tiefste Tarif
-angerechnet.
+<sup>3</sup> Für Personen in Tagesstrukturen werden ausgewiesene Transportkosten in medizinische Behandlungsorte gemäss Absatz 2 vergütet.
 
-2
+<sup>4</sup> Kosten für Fahrbegleitungen werden nicht vergütet.
 
-Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt
-werden bis höchstens 4 800 Franken pro Kalenderjahr vergütet, wenn die
-Hilfe von einer Person erbracht wird, welche nicht im gleichen Haushalt lebt
-oder nicht über eine anerkannte Organisation der Krankenpflege und Hilfe
-zu Hause eingesetzt wird. Pro Stunde werden höchstens 25 Franken
-vergütet.
-Art. 14
+###### Art. 20 Hilfsmittel und Hilfsgeräte
 
-Kosten für Pflege und Betreuung zu Hause
+<sup>1</sup> Bezüger und Bezügerinnen von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 Bst. f ELG Anspruch auf:
 
-1
+- a. die Vergütung der Anschaffungskosten für:
+  -  kostspielige orthopädische Änderungen/Schuhzurichtungen an Konfektionsschuhen,
+  -  automatische Zusätze zu Sanitäreinrichtungen, sofern eine versicherte Person ohne diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist;
+- b. die leihweise Abgabe folgender Hilfsmittel oder Hilfsgeräte:
+  -  Elektrobetten, sofern ärztlich bescheinigt ist, dass ein Elektrobett für die Hauspflege notwendig ist,
+  -  Krankenheber, sofern ärztlich bescheinigt ist, dass ein Krankenheber für die Hauspflege notwendig ist,
+  -  Aufzugständer (Bettgalgen);
+- c. weiterer Hilfsmittel und Hilfsgeräte, die von der Vollzugsstelle bei ausgewiesenem Bedarf anerkannt werden.
 
-Kosten für Pflege und Betreuung zu Hause nach Art. 7 der KrankenpflegeLeistungsverordnung vom 29. September 1995 6, die infolge Alter, Invalidität,
-Unfall oder Krankheit notwendig sind, werden vergütet.
+<sup>2</sup> Die Pflegehilfs- und Behandlungsgeräte werden abgesehen von kostspieligen orthopädischen Änderungen/Schuhzurichtungen an Konfektionsschuhen nur für die Hauspflege abgegeben.
 
-2
+<sup>3</sup> Bezüger und Bezügerinnen von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung in der Höhe eines Drittels des Kostenbeitrags der AHV bei Hilfsmitteln:
 
-Anwendbar ist der Tarif, welcher zwischen den Versicherern und den
-Leistungserbringern gilt.
-Art. 15
+- a. die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978[^6] aufgeführt sind und
+- b. an welche die AHV einen Kostenbeitrag geleistet hat.
 
-Kosten für direkt angestelltes Pflegepersonal
+<sup>4</sup> Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
 
-1
+# 3. Schlussbestimmungen
 
-Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden
-Bezügern und Bezügerinnen mit einer Hilflosenentschädigung für schwere
-oder mittelschwere Hilflosigkeit nur für jenen Teil der Pflege und Betreuung
-vergütet, die nicht durch eine anerkannte Organisation der Krankenpflege
-und Hilfe zu Hause im Sinne von Art. 51 KVV erbracht werden kann.
+###### Art. 21 Aufhebung bisherigen Rechts
 
-2
+<sup>1</sup> Die Ausführungsbestimmungen zur Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen vom 28. Juni 2005[^7] werden aufgehoben.
 
-Die Vollzugsstelle legt die Pflege und Betreuung, die im konkreten Fall
-nicht von einer anerkannten Organisation der Krankenpflege und Hilfe zu
-Hause erbracht werden kann, sowie das Anforderungsprofil der
-anzustellenden Person fest. Wird diese Stelle nicht beigezogen oder werden
-deren Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet.
-Art. 16
+###### Art. 22 Inkrafttreten
 
-Kosten für Pflege und Betreuung durch Familienangehörige
+<sup>1</sup> Diese Ausführungsbestimmungen treten unter Vorbehalt der Genehmigung durch den Bund[^8] am 1. Januar 2011 in Kraft.
 
-1
+OGS 2010, 84
 
-Kosten für Pflege und Betreuung, die durch Familienangehörige erbracht
-wird, werden nur vergütet, wenn die betreffenden Familienangehörigen:
-a. nicht in der EL-Berechnung eingeschlossen sind; und
-b. durch die Pflege und Betreuung eine länger dauernde, wesentliche
-Erwerbseinbusse erleiden.
+# Änderungstabelle - Nach Beschluss
 
-6
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.12.2010 | 26.01.2011 | Erlass | Erstfassung | OGS 2010, 84 |
 
-SR 832.112.31
+# Änderungstabelle - Nach Artikel
 
-AB über die Vergütung von Krankheits- und
-Behinderungskosten bei den Ergänzungsleistungen
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2010 | 26.01.2011 | Erstfassung | OGS 2010, 84 |
 
-853.211
-
-2
-
-Je Stunde werden 25 Franken vergütet. Die Kosten werden im
-ausgewiesenen Umfang, höchstens aber in der Höhe des Erwerbsausfalls
-vergütet.
-
-3
-
-Die Vollzugsstelle legt den Umfang der Pflege und Betreuung fest.
-
-4
-
-Bei der Berechnung der Entschädigung wird die Hilflosenentschädigung bei
-schwerer Hilflosigkeit zu zwei Dritteln und bei mittlerer Hilflosigkeit zur Hälfte
-angerechnet.
-Art. 17
-
-Kosten für Pflege und Betreuung in Tagesstrukturen
-
-1
-
-Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesheimen und
-Beschäftigungsstätten werden vergütet:
-a. an invalide Personen bis höchstens 45 Franken pro Tag, wenn sich die
-Person mehr als fünf Stunden pro Tag dort aufhält;
-b. an altersrentenbeziehende Personen höchstens bis zum Betrag gemäss
-Art. 2 Abs. 1 Bst. b des kantonalen Gesetzes über Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung.
-2
-
-Keine Kosten werden vergütet:
-a. bei Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach
-Art. 10 Abs. 2 ELG,
-b. bei Beschäftigung mit einer Entlöhnung.
-Art. 18
-
-Verhältnis zur Hilflosenentschädigung
-
-1
-
-Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG, so
-wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung
-von den ausgewiesenen Pflege- und Betreuungskosten nach den Art. 14 bis
-16 dieser Ausführungsbestimmungen abgezogen. Der Mindestbetrag nach
-Art. 14 Abs. 3 ELG darf jedoch nicht unterschritten werden.
-
-2
-
-Hat die Krankenversicherung für ihre Vergütung von Pflege- und
-Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder
-der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im
-Umfang der Anrechnung nicht von den ausgewiesenen Kosten abgezogen.
-
-3
-
-Absatz 1 und 2 gelten sinngemäss für Bezügerinnen und Bezüger einer
-Hilflosenentschädigung der AHV, die vorher eine Hilflosenentschädigung
-nach Art. 14 Abs. 5 ELG der IV bezogen haben.
-Art. 19
-
-Transportkosten
-
-1
-
-Ausgewiesene Transportkosten werden vergütet, soweit sie in der Schweiz
-durch einen Notfalltransport oder durch eine notwendige Verlegung
-entstanden sind. Vergütet werden auch ausgewiesene Kosten für
-Transporte zum nächstgelegenen medizinischen Behandlungsort.
-
-2
-
-Vergütet werden die Kosten, die den Preisen der öffentlichen
-Transportmittel (2. Klasse) für Fahrten auf dem direkten Weg entsprechen.
-Ist die versicherte Person wegen ihrer Behinderung auf die Benützung eines
-andern Transportmittels angewiesen, so werden diese Kosten vergütet. Für
-private Personenwagen werden höchsten 70 Rappen pro Kilometer erstattet.
-
-3
-
-Für Personen in Tagesstrukturen werden ausgewiesene Transportkosten in
-medizinische Behandlungsorte gemäss Absatz 2 vergütet.
-
-4
-
-Kosten für Fahrbegleitungen werden nicht vergütet.
-
-Art. 20
-1
-
-Hilfsmittel und Hilfsgeräte
-
-Bezüger und Bezügerinnen von Ergänzungsleistungen haben im Rahmen
-von Art. 14 Abs. 1 Bst. f ELG Anspruch auf:
-a. die Vergütung der Anschaffungskosten für:
-1. kostspielige orthopädische Änderungen/Schuhzurichtungen an
-Konfektionsschuhen;
-
-AB über die Vergütung von Krankheits- und
-Behinderungskosten bei den Ergänzungsleistungen
-
-853.211
-
-2. automatische Zusätze zu Sanitäreinrichtungen, sofern eine
-versicherte Person ohne diesen Behelf allein nicht zur betreffenden
-Körperhygiene fähig ist;
-b. die leihweise Abgabe folgender Hilfsmittel oder Hilfsgeräte:
-1. Elektrobetten, sofern ärztlich bescheinigt ist, dass ein Elektrobett für
-die Hauspflege notwendig ist;
-2. Krankenheber, sofern ärztlich bescheinigt ist, dass ein Krankenheber
-für die Hauspflege notwendig ist;
-3. Aufzugständer (Bettgalgen).
-c. weiterer Hilfsmittel und Hilfsgeräte, die von der Vollzugsstelle bei
-ausgewiesenem Bedarf anerkannt werden.
-2
-
-Die Pflegehilfs- und Behandlungsgeräte werden abgesehen
-kostspieligen
-orthopädischen
-Änderungen/Schuhzurichtungen
-Konfektionsschuhen nur für die Hauspflege abgegeben.
-
-von
-an
-
-3
-
-Bezüger und Bezügerinnen von Ergänzungsleistungen haben zudem
-Anspruch auf eine Vergütung in der Höhe eines Drittels des Kostenbeitrags
-der AHV bei Hilfsmitteln:
-a. die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch
-die Altersversicherung vom 28. August 1978 7 aufgeführt sind und
-b. an welche die AHV einen Kostenbeitrag geleistet hat.
-4
-Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und
-Gebrauchstrainingskosten gelten sinngemäss die Vorschriften der
-Invalidenversicherung.
-
-III. Schlussbestimmungen
-
-Art. 21
-
-Aufhebung bisherigen Rechts
-
-Die Ausführungsbestimmungen zur Verordnung über die Vergütung von
-Krankheits- und Behinderungskosten bei den Ergänzungsleistungen vom
-28. Juni 2005 8 werden aufgehoben.
-Art. 22
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten unter Vorbehalt der Genehmigung
-durch den Bund 9 am 1. Januar 2011 in Kraft.
-
-7
-8
-9
-
-SR 831.135.1
-ABl 2005, 876
-Genehmigt vom Eidgenössischen Departement des Innern am 26. Januar 2011
+[^1]: SR 831.30
+[^2]: GDB 853.2
+[^3]: SR 832.10
+[^4]: SR 832.102
+[^5]: SR 832.112.31
+[^6]: SR 831.135.1
+[^7]: OGS 2005, 43
+[^8]: Genehmigt vom Eidgenössischen Departement des Innern am 26. Januar 2011
