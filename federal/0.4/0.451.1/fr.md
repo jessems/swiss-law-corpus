@@ -4,8 +4,8 @@ sr: "0.451.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/153"
 title: "Convention des Nations Unies du 17 juin 1994 sur la lutte contre la désertification dans les pays gravement touchés par la sécheresse et/ou la désertification, en particulier en Afrique (avec annexes)"
 lang: "fr"
-version: "2007-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20070614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20070614-fr-pdf-a.pdf"
+version: "2011-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20110126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20110126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19951
 Instrument de ratification déposé par la Suisse le 19 janvier 1996
 Entrée en vigueur pour la Suisse le 26 décembre 1996
 
-(Etat le 2 septembre 2007)
+(Etat le 26
+
+janvier 2011)
 
 Les Parties à la présente Convention,
 affirmant que les êtres humains dans les zones touchées ou menacées sont au centre
@@ -95,7 +97,7 @@ en particulier en Afrique, des moyens efficaces, notamment des ressources financ
 
 2
 
-RS 0.120; FF 2001 1170
+RS 0.120
 
 Lutte contre la désertification - Conv. des Nations Unies
 
@@ -110,7 +112,8 @@ développement, et l’importance d’une pleine participation tant des hommes q
 femmes à tous les niveaux aux programmes de lutte contre la désertification et
 d’atténuation des effets de la sécheresse,
 insistant sur le rôle spécial joué par les organisations non gouvernementales et autres
-grands groupements dans les programmes de lutte contre la désertification et d’atténuation des effets de la sécheresse,
+grands groupements dans les programmes de lutte contre la désertification et
+d’atténuation des effets de la sécheresse,
 ayant présents à l’esprit les rapports entre la désertification et d’autres problèmes
 environnementaux de dimension mondiale avec lesquels la communauté internationale et les communautés nationales sont aux prises,
 ayant aussi présente à l’esprit la contribution que la lutte contre la désertification
@@ -464,6 +467,7 @@ Nations Unies et les autres organisations intergouvernementales compétentes, le
 gouvernementales en mesure de coopérer, conformément à leur mandat et à leurs
 capacités, à appuyer l’élaboration, la mise en œuvre et le suivi des programmes
 d’action.
+
 8
 
 Lutte contre la désertification - Conv. des Nations Unies
@@ -514,8 +518,8 @@ f)
 prévoir la participation effective aux niveaux local, national et régional
 d’organisations non gouvernementales et des populations locales, et en particulier des utilisateurs des ressources, notamment des cultivateurs et des
 pasteurs et des organisations qui les représentent, en faisant une place aussi
-large aux femmes qu’aux hommes, à la planification des politiques, à la
-prise des décisions ainsi qu’à la mise en œuvre et à l’examen des programmes d’action nationaux; et
+large aux femmes qu’aux hommes, à la planification des politiques, à la prise des décisions ainsi qu’à la mise en œuvre et à l’examen des programmes
+d’action nationaux; et
 
 g)
 
@@ -1501,7 +1505,6 @@ proposés et adoptés selon la procédure prévue à l’art. 30 pour les amende
 Convention, étant entendu toutefois que toute nouvelle annexe concernant la mise en
 œuvre au niveau régional ou tout amendement à une annexe concernant la mise en
 œuvre au niveau régional doit, pour être adopté, recueillir la majorité des deux tiers
-des voix des Parties de la région concernée présentes et votantes comme le prévoit
 
 26
 
@@ -1509,6 +1512,7 @@ Lutte contre la désertification - Conv. des Nations Unies
 
 0.451.1
 
+des voix des Parties de la région concernée présentes et votantes comme le prévoit
 cet article. L’adoption ou l’amendement d’une annexe est notifié à toutes les Parties
 par le dépositaire.
 2. Toute annexe, autre qu’une nouvelle annexe concernant la mise en œuvre au
@@ -1550,7 +1554,6 @@ d’une voix.
 2. Dans les domaines relevant de leur compétence, les organisations d’intégration
 économique régionale disposent, pour exercer leur droit de vote, d’un nombre de
 voix égal au nombre de leurs Etats membres qui sont Parties à la Convention. Ces
-
 27
 
 0.451.1
@@ -3124,7 +3127,7 @@ de l’Afrique du Nord.
 
 Lutte contre la désertification - Conv. des Nations Unies
 
-Champ d'application le 2 septembre 20075
+Champ d'application le 26 janvier 2011, complément5
 Etats parties
 
 Ratification
@@ -3326,17 +3329,21 @@ Colombie
 2000
 1999
 
+RO 2003 843, 2008 623 et 2011 695.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 55
 
 0.451.1
 
+Protection de la nature et du paysage
+
 Etats parties
 
-Communauté européenne
-(CE/UE/CEE)*
+Ratification
+Adhésion (A)
+
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -3377,17 +3384,12 @@ Hongrie
 Iles Cook
 Iles Marshall
 Inde
+Iraq
 Indonésie
 Iran
 Irlande
-56
+Islande
 
-Protection de la nature et du paysage
-
-Ratification
-Adhésion (A)
-
-26 mars
 3 mars
 12 juillet
 12 septembre
@@ -3428,13 +3430,16 @@ Adhésion (A)
 21 août
 2 juin
 17 décembre
+28 mai
 31 août
 29 avril
 31 juillet
+3 juin
+
+56
 
 Entrée en vigueur
 
-1998
 1998
 1999
 1997
@@ -3475,99 +3480,77 @@ Entrée en vigueur
 1998 A
 1998 A
 1996
+2010 A
 1998
 1997
 1997
+1997 A
 
-24 juin
 1er juin
+1998
 10 octobre
-11 décembre
+1999
+11 décembre 1997
 28 mars
-15 novembre
-5 avril
-2 juin
-4 janvier
-11 juin
-26 décembre
-10 septembre
-8 mars
-26 décembre
-25 septembre
-19 janvier
-26 décembre
-26 décembre
-26 décembre
-15 février
-25 septembre
-24 novembre
-26 décembre
-10 septembre
-26 décembre
-26 décembre
-21 octobre
-27 mars
-3 août
-26 août
-9 décembre
-21 septembre
-25 septembre
-26 décembre
-24 septembre
-26 décembre
-23 septembre
-11 octobre
-19 novembre
-31 août
-17 mars
-29 novembre
-28 juillet
-29 octobre
-
-1998
-1998
-1999
-1997
 2004
-1999
+15 novembre 1999
+5 avril
 1998
+2 juin
 1997
+4 janvier
 2001
+11 juin
 1997
-1996
-1997
+26 décembre 1996
+10 septembre 1997
+8 mars
 1998
-1996
-1997
+26 décembre 1996
+25 septembre 1997
+19 janvier
 1999
-1996
-1996
-1996
+26 décembre 1996
+26 décembre 1996
+26 décembre 1996
+15 février
 2001
-1997
-1998
-1996
-1997
-1996
-1996
+25 septembre 1997
+24 novembre 1998
+26 décembre 1996
+10 septembre 1997
+26 décembre 1996
+26 décembre 1996
+21 octobre
 1999
+27 mars
 1997
+3 août
 1997
+26 août
 1997
-1998
-1997
-1997
-1996
-1997
-1996
-1997
+9 décembre 1998
+21 septembre 1997
+25 septembre 1997
+26 décembre 1996
+24 septembre 1997
+26 décembre 1996
+23 septembre 1997
+11 octobre
 1999
+19 novembre 1998
+31 août
 1998
-1998
+17 mars
 1997
-1998
+26 août
+2010
+29 novembre 1998
+28 juillet
 1997
+29 octobre
 1997
+1er septembre 1997
 
 0.451.1
 
@@ -3578,7 +3561,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Islande
 Israël
 Italie
 Jamaïque
@@ -3623,8 +3605,8 @@ Nicaragua
 Niger
 Nigéria
 Nioué
+Norvège
 
-3 juin
 26 mars
 23 juin
 12 novembre
@@ -3669,10 +3651,10 @@ Nioué
 19 janvier
 8 juillet
 14 août
+30 août
 
 Entrée en vigueur
 
-1997 A
 1996
 1997
 1997 A
@@ -3717,40 +3699,56 @@ Entrée en vigueur
 1996
 1997
 1998 A
+1996
 
-1er septembre 1997
-26 décembre 1996
-21 septembre 1997
+26 décembre
+21 septembre
 10 mars
-1998
-10 décembre 1998
+10 décembre
 19 janvier
-1997
 7 octobre
-1997
-22 septembre 1997
-18 décembre 1997
-7 décembre 1998
-25 septembre 1997
-26 décembre 1996
-26 décembre 1996
+22 septembre
+18 décembre
+7 décembre
+25 septembre
+26 décembre
+26 décembre
 19 janvier
-2003
-26 décembre 1996
+26 décembre
 31 mai
-1998
-26 décembre 1996
+26 décembre
 28 mars
-2000
 23 octobre
-2003
 5 mai
-1997
 4 juin
+23 septembre
+23 septembre
+26 décembre
+
+1996
+1997
+1998
+1998
+1997
+1997
+1997
+1997
+1998
+1997
+1996
+1996
+2003
+1996
+1998
+1996
+2000
+2003
+1997
 2002
-23 septembre 1997
-23 septembre 1997
-26 décembre 1996
+1997
+1997
+1996
+
 26 décembre
 30 avril
 5 février
@@ -3771,6 +3769,7 @@ Entrée en vigueur
 26 décembre
 6 octobre
 12 novembre
+26 décembre
 
 1996
 1998
@@ -3792,6 +3791,7 @@ Entrée en vigueur
 1996
 1997
 1998
+1996
 57
 
 0.451.1
@@ -3803,7 +3803,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Norvège
 Nouvelle-Zélande* a
 Oman
 Ouganda
@@ -3837,6 +3836,7 @@ Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -3849,7 +3849,6 @@ Suède
 Suisse
 Suriname
 
-30 août
 7 septembre
 23 juillet
 25 juin
@@ -3883,6 +3882,7 @@ Suriname
 21 août
 8 juillet
 26 juillet
+18 décembre
 26 juin
 25 septembre
 26 avril
@@ -3899,7 +3899,6 @@ Suriname
 
 Entrée en vigueur
 
-1996
 2000 A
 1996 A
 1997
@@ -3933,6 +3932,7 @@ Entrée en vigueur
 1998 A
 1998
 1995
+2007 A
 1997
 1997
 1999 A
@@ -3944,10 +3944,6 @@ Entrée en vigueur
 1995
 1996
 2000 A
-
-26 décembre
-
-1996
 
 26 décembre
 23 septembre
@@ -3981,6 +3977,7 @@ Entrée en vigueur
 19 novembre
 6 octobre
 26 décembre
+17 mars
 24 septembre
 24 décembre
 25 juillet
@@ -4025,6 +4022,7 @@ Entrée en vigueur
 1998
 1998
 1996
+2008
 1997
 1997
 1999
@@ -4061,6 +4059,7 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne *
 Uruguay
 Vanuatu
 Venezuela
@@ -4084,6 +4083,7 @@ Zimbabwe
 31 mars
 14 septembre
 27 août
+26 mars
 17 février
 10 août
 29 juin
@@ -4113,6 +4113,7 @@ Entrée en vigueur
 1998
 1998 A
 2002 A
+1998
 1999 A
 1999
 1998 A
@@ -4136,6 +4137,7 @@ Entrée en vigueur
 29 juin
 13 décembre
 25 novembre
+24 juin
 18 mai
 8 novembre
 27 septembre
@@ -4159,6 +4161,7 @@ Entrée en vigueur
 1998
 1998
 2002
+1998
 1999
 1999
 1998
@@ -4189,20 +4192,6 @@ ci-mentionnés, ou les deux.
 
 Protection de la nature et du paysage
 
-Communauté Européenne
-Conformément aux dispositions du traité instituant la Communauté économique
-européenne, tel qu’il a été modifié par l’Acte unique européen et le traité sur l’Union
-européenne, la Communauté est compétente pour prendre des mesures portant sur la
-protection de l’environnement, et notamment pour la lutte contre la désertification.
-La Communauté est également compétente dans le domaine de l’agriculture. Elle est
-compétente pour signer des accords internationaux dans ces domaines et dans le
-cadre de la coopération au développement. Cette compétence est exclusive dans le
-domaine du commerce. La liste des actes législatifs et des actions communautaires
-énumérés ci-après illustre les compétences de la Communauté.
-À l’avenir, la Communauté pourra prendre des responsabilités supplémentaires en
-adoptant des instruments législatifs ou de coopération plus spécifiques portant sur la
-lutte contre la désertification.
-
 Liste des actes législatifs et des actions communautaires contribuant à
 la lutte contre la désertification
 Instruments généraux
@@ -4226,13 +4215,6 @@ des protocoles relatifs à la coopération financière et technique conclus par 
 Règlement (CEE) no 1763/92 du Conseil, du 29 juin 1992, relatif à la coopération
 financière intéressant l’ensemble des pays tiers méditerranéens (JO L 181 du
 1.7.1992, p. 5)
-
-60
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
 Règlement (CEE) no 1973/92 du Conseil, du 21 mai 1992, portant création d’un
 instrument financier pour l’environnement (Life) (JO L 206 du 22.7.1992, p. 1)
 Règlement (CE) no 1164/94 du Conseil, du 16 mai 1994, instituant le Fonds de
@@ -4245,6 +4227,13 @@ Communication de la Commission conformément au règlement (CEE) no 1973/92
 du Conseil, du 21 mai 1992, portant création d’un instrument financier pour
 l’environnement (Life), relative aux actions prioritaires à mettre en œuvre en 1995
 (JO C 139 du 21.5.1994, p. 4)
+
+60
+
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
+
 Règlement (CE) no 722/97 du Conseil, du 22 avril 1997, relatif à des actions réalisées dans les pays en développement dans le domaine de l’environnement dans le
 contexte du développement durable (JO L 108 du 25.4.1997, p. 1)
 Règlement (CEE) no 1118/88 du Conseil, du 25 avril 1988, concernant des mesures
@@ -4265,24 +4254,23 @@ Programmes spécifiques de recherche
 Décision 89/625/CEE du Conseil, du 20 novembre 1989, adoptant deux programmes
 spécifiques de recherche et de développement technologique dans le domaine de
 l’environnement – Step et Epoch (JO L 359 du 8.12.1989, p. 9)
-Décision 91/354/CEE du Conseil, du 7 juin 1991, adoptant un programme spécifique de recherche et de développement technologique dans le domaine de l’environnement (JO L 192 du 16.7.1991, p. 9)
-
-61
-
-0.451.1
-
-Protection de la nature et du paysage
-
+Décision 91/354/CEE du Conseil, du 7 juin 1991, adoptant un programme spécifique de recherche et de développement technologique dans le domaine de
+l’environnement (JO L 192 du 16.7.1991, p. 9)
 Décision 94/911/CE du Conseil, du 15 décembre 1994, arrêtant un programme spécifique de recherche, de développement technologique et de démonstration dans le
 domaine de l’environnement et du climat (1994–1998) (JO L 361 du 31.12.1994,
 p. 1)
-
 Etats-Unis d’Amérique
 Ententes:
 1. Aide étrangère. – En tant que «pays développé» au sens de l’art. 6 de la convention et de ses annexes, les Etats-Unis considèrent qu’ils ne sont tenus d’aucune obligation particulière de fournir des fonds ou d’autres ressources quelles qu’elles
 soient, y compris technologiques, aux «pays touchés » tels que ceux-ci sont définis à
 l’art. 1 de la convention. Les Etats-Unis considèrent que la ratification de la convention ne modifie pas leurs mécanismes juridiques internes de détermination des
 financements ou programmes relatifs à l’aide étrangère.
+61
+
+0.451.1
+
+Protection de la nature et du paysage
+
 2. Ressources et mécanismes financiers. – Les Etats-Unis interprètent les dispositions des art. 20 et 21 de la Convention comme n’imposant aucune obligation de
 fournir des niveaux spécifiques de financement au Fonds pour l’environnement
 mondial, ou au Mécanisme mondial, en vue de réaliser les objectifs de la Convention, ou à toute autre fin.
@@ -4304,12 +4292,6 @@ aucun différend découlant de la présente Convention.
 Guatemala
 La République du Guatemala déclare que, pour le règlement de tout différent concernant l’interprétation ou la mise en œuvre de la convention, elle reconnaît comme
 obligatoire, dans ses relations avec toute partie acceptant la même obligation,
-62
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
 l’arbitrage conformément à la procédure adoptée, aussitôt que possible, par la Conférence des Parties dans une annexe. La présente déclaration demeurera en vigueur
 jusqu’à l’expiration d’un délai de trois mois à compter du dépôt, auprès du dépositaire, de la notification écrite de sa révocation.
 Koweït
@@ -4321,10 +4303,30 @@ Le Gouvernement néo-zélandais déclare que toute annexe supplémentaire visant
 l’application de la Convention au niveau régional ou toute modification à une
 annexe visant l’application de la Convention au niveau régional n’entrera en vigueur
 en ce qui concerne la Nouvelle-Zélande que lorsque le Gouvernement néo-zélandais
+
+62
+
+Lutte contre la désertification - Conv. des Nations Unies
+
+0.451.1
+
 aura déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion à cet égard.
 Pays-Bas
 Le Royaume des Pays-Bas déclare, conformément au par. 2 de l’art. 28 de la convention, qu’il accepte de considérer comme obligatoires les deux moyens de règlement mentionnés dans ledit paragraphe dans ses relations avec toute partie acceptant
 l’un des deux ou les deux moyens de règlement.
+Union Européenne
+Conformément aux dispositions du traité instituant la Communauté économique
+européenne, tel qu’il a été modifié par l’Acte unique européen et le traité sur l’Union
+européenne, la Communauté est compétente pour prendre des mesures portant sur la
+protection de l’environnement, et notamment pour la lutte contre la désertification.
+La Communauté est également compétente dans le domaine de l’agriculture. Elle est
+compétente pour signer des accords internationaux dans ces domaines et dans le
+cadre de la coopération au développement. Cette compétence est exclusive dans le
+domaine du commerce. La liste des actes législatifs et des actions communautaires
+énumérés ci-après illustre les compétences de la Communauté.
+À l’avenir, la Communauté pourra prendre des responsabilités supplémentaires en
+adoptant des instruments législatifs ou de coopération plus spécifiques portant sur la
+lutte contre la désertification.
 
 63
 
