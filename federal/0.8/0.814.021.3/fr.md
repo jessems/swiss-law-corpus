@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2010-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20100318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20100318-fr-pdf-a.pdf"
+version: "2011-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20110127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20110127-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 18 mars 2010)
+(Etat le 27 janvier 2011)
 
 Art. 1
 
@@ -128,12 +128,13 @@ ratification, d’acceptation ou d’approbation.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 18 mars 20103
+Champ d’application le 27 janvier 20113
 Etats parties
 
 Ratification
 Adhésion (A)
-Succession (S)
+Déclaration de
+succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -168,13 +169,10 @@ Cameroun
 Canada
 Cap-Vert
 Chili
+Chine
+Hong Kong
+Macao
 Chypre
-Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
-Corée (Sud)
 
 17 juin
 11 novembre
@@ -209,13 +207,10 @@ Corée (Sud)
 27 mars
 31 juillet
 17 juin
+19 mai
+19 mai
+19 mai
 2 juin
-16 juin
-2 décembre
-19 octobre
-23 mars
-13 décembre
-19 août
 
 3
 
@@ -256,13 +251,10 @@ Entrée en vigueur
 1998
 2001 A
 1998
+2010
+2010
+2010
 2003
-2003 A
-2002 A
-2001 A
-2005 A
-2001 A
-1998
 
 15 septembre
 9 février
@@ -297,13 +289,10 @@ Entrée en vigueur
 10 novembre
 29 octobre
 10 novembre
+17 août
+17 août
+17 août
 31 août
-14 septembre
-2 mars
-17 janvier
-21 juin
-13 mars
-10 novembre
 
 2004
 2005
@@ -338,14 +327,13 @@ Entrée en vigueur
 1999
 2001
 1999
+2010
+2010
+2010
 2003
-2003
-2003
-2002
-2005
-2002
-1999
 
+RO 2003 3291, 2004 3923, 2005 2343, 2006 845 3359, 2007 5085, 2009 3721,
+2010 1463 et 2011 697.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -357,8 +345,15 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Succession (S)
+Déclaration de
+succession (S)
 
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
+Corée (Sud)
 Costa Rica
 Croatie
 Cuba
@@ -396,13 +391,13 @@ Iles Salomon
 Inde
 Indonésie
 Iran
-Iraq
-Irlande
-Islande
-Israël
-Italie
-Jamaïque
 
+16 juin
+2 décembre
+19 octobre
+23 mars
+13 décembre
+19 août
 1er décembre
 8 septembre
 12 septembre
@@ -440,15 +435,15 @@ Jamaïque
 3 mars
 26 janvier
 17 octobre
-25 juin
-6 octobre
-8 février
-28 mai
-1er mai
-24 septembre
 
 Entrée en vigueur
 
+2003 A
+2002 A
+2001 A
+2005 A
+2001 A
+1998
 2005
 2000
 2005
@@ -486,13 +481,13 @@ Entrée en vigueur
 2003 A
 2006
 2001
-2008 A
-2005
-2000
-2003
-2001
-2003 A
 
+14 septembre
+2 mars
+17 janvier
+21 juin
+13 mars
+10 novembre
 1er mars
 7 décembre
 11 décembre
@@ -530,13 +525,13 @@ Entrée en vigueur
 1er juin
 26 avril
 15 janvier
-23 septembre
-4 janvier
-8 mai
-26 août
-30 juillet
-23 décembre
 
+2003
+2003
+2002
+2005
+2002
+1999
 2006
 2000
 2005
@@ -574,12 +569,6 @@ Entrée en vigueur
 2003
 2006
 2002
-2008
-2006
-2000
-2003
-2001
-2003
 5
 
 0.814.021.3
@@ -590,8 +579,15 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Succession (S)
+Déclaration de
+succession (S)
 
+Iraq
+Irlande
+Islande
+Israël
+Italie
+Jamaïque
 Japon
 Jordanie
 Kenya
@@ -599,6 +595,7 @@ Kirghizistan
 Kiribati
 Koweït
 Laos
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -620,6 +617,7 @@ Moldova
 Monaco
 Mongolie
 Monténégro
+Mozambique
 Namibie
 Nauru
 Niger
@@ -628,15 +626,13 @@ Nioué
 Norvège
 Nouvelle-Zélande
 Tokelau
-Oman
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos
-Panama
-Paraguay
-Pays-Bas
 
+25 juin
+6 octobre
+8 février
+28 mai
+1er mai
+24 septembre
 30 août
 3 février
 12 juillet
@@ -644,6 +640,7 @@ Pays-Bas
 9 août
 13 juin
 28 juin
+15 avril
 14 juin
 31 juillet
 30 novembre
@@ -665,6 +662,7 @@ Pays-Bas
 26 juillet
 28 mars
 23 octobre
+11 novembre
 1er octobre
 10 septembre
 8 octobre
@@ -673,19 +671,17 @@ Pays-Bas
 30 décembre
 3 juin
 3 juin
-19 janvier
-23 novembre
-31 octobre
-2 septembre
-29 mai
-5 mars
-27 avril
-21 février
 
 6
 
 Entrée en vigueur
 
+2008 A
+2005
+2000
+2003
+2001
+2003 A
 2002
 1999
 2000
@@ -693,6 +689,7 @@ Entrée en vigueur
 2004 A
 2003 A
 2006 A
+2010 A
 2002
 2000 A
 2004 A
@@ -714,6 +711,7 @@ Entrée en vigueur
 2001
 2002
 2006 S
+2010 A
 2007
 2004 A
 1999
@@ -722,15 +720,13 @@ Entrée en vigueur
 1998
 1999
 1999
-2005
-1999 A
-2006
-2005
-2001 A
-1999
-2001
-2000
 
+23 septembre
+4 janvier
+8 mai
+26 août
+30 juillet
+23 décembre
 28 novembre
 10 novembre
 10 octobre
@@ -738,6 +734,7 @@ Entrée en vigueur
 7 novembre
 11 septembre
 26 septembre
+14 juillet
 12 septembre
 29 octobre
 28 février
@@ -759,6 +756,7 @@ Entrée en vigueur
 24 octobre
 26 juin
 3 juin
+9 février
 30 décembre
 9 décembre
 6 janvier
@@ -767,15 +765,13 @@ Entrée en vigueur
 10 novembre
 10 novembre
 10 novembre
-19 avril
-21 février
-29 janvier
-1er décembre
-27 août
-10 novembre
-26 juillet
-21 mai
 
+2008
+2006
+2000
+2003
+2001
+2003
 2002
 1999
 2000
@@ -783,6 +779,7 @@ Entrée en vigueur
 2004
 2003
 2006
+2010
 2002
 2000
 2005
@@ -804,6 +801,7 @@ Entrée en vigueur
 2001
 2002
 2006
+2011
 2007
 2004
 2000
@@ -812,14 +810,6 @@ Entrée en vigueur
 1999
 1999
 1999
-2005
-2000
-2007
-2005
-2001
-1999
-2001
-2000
 
 0.814.021.3
 
@@ -829,8 +819,17 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Succession (S)
+Déclaration de
+succession (S)
 
+Oman
+Ouganda
+Ouzbékistan
+Pakistan
+Palaos
+Panama
+Paraguay
+Pays-Bas
 Pérou
 Philippines
 Pologne
@@ -866,15 +865,15 @@ Suriname
 Swaziland
 Syrie
 Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Timor-Leste
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
 
+19 janvier
+23 novembre
+31 octobre
+2 septembre
+29 mai
+5 mars
+27 avril
+21 février
 20 mai
 23 mai
 6 décembre
@@ -910,17 +909,17 @@ Tunisie
 16 décembre
 30 novembre
 7 mai
-6 décembre
-30 mai
-23 juin
-16 septembre
-26 novembre
-26 novembre
-10 juin
-19 octobre
 
 Entrée en vigueur
 
+2005
+1999 A
+2006
+2005
+2001 A
+1999
+2001
+2000
 2008 A
 2006
 1999
@@ -956,15 +955,15 @@ Entrée en vigueur
 2005 A
 1999 A
 2009 A
-2002
-2001
-2003
-2009 A
-2001
-2003
-1999
-1999
 
+19 avril
+21 février
+29 janvier
+1er décembre
+27 août
+10 novembre
+26 juillet
+21 mai
 18 août
 21 août
 5 mars
@@ -1000,15 +999,15 @@ Entrée en vigueur
 16 mars
 28 février
 5 août
-6 mars
-28 août
-22 septembre
-15 décembre
-24 février
-24 février
-10 novembre
-17 janvier
 
+2005
+2000
+2007
+2005
+2001
+1999
+2001
+2000
 2008
 2006
 2000
@@ -1044,14 +1043,6 @@ Entrée en vigueur
 2006
 2000
 2009
-2003
-2001
-2003
-2009
-2002
-2004
-1999
-2000
 7
 
 0.814.021.3
@@ -1062,8 +1053,17 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Succession (S)
+Déclaration de
+succession (S)
 
+Tanzanie
+Tchad
+Thaïlande
+Timor-Leste
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
 Turkménistan
 Turquie
 Tuvalu
@@ -1075,6 +1075,14 @@ Vietnam
 Yémen
 Zambie
 
+6 décembre
+30 mai
+23 juin
+16 septembre
+26 novembre
+26 novembre
+10 juin
+19 octobre
 28 mars
 24 octobre
 31 août
@@ -1092,6 +1100,14 @@ Zambie
 
 Entrée en vigueur
 
+2002
+2001
+2003
+2009 A
+2001
+2003
+1999
+1999
 2008 A
 2003
 2000
@@ -1103,6 +1119,14 @@ Entrée en vigueur
 2001 A
 2007 A
 
+6 mars
+28 août
+22 septembre
+15 décembre
+24 février
+24 février
+10 novembre
+17 janvier
 26 juin
 24 janvier
 29 novembre
@@ -1120,6 +1144,14 @@ anglais pourront être consultés à l’adresse du site Internet des Nations Un
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
+2003
+2001
+2003
+2009
+2002
+2004
+1999
+2000
 2008
 2004
 2000
