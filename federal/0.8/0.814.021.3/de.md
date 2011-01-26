@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2010-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20100318/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20100318-de-pdf-a.pdf"
+version: "2011-01-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20110127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20110127-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 18. März 2010)
+(Stand am 27. Januar 2011)
 
 Art. 1
 
@@ -121,7 +121,7 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 18. März 20104
+Geltungsbereich am 27. Januar 20114
 Vertragsstaaten
 
 Ratifikation
@@ -159,13 +159,13 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
+China
+Hongkong
+Macau
 Cook-Inseln
 Costa Rica
 Dänemark
 Deutschland
-Dominica
-Dominikanische Republik
-Dschibuti
 
 17. Juni
 2004 B
@@ -217,16 +217,17 @@ Dschibuti
 18. Oktober 2001
 17. Juni
 1998
+19. Mai
+2010
+19. Mai
+2010
+19. Mai
+2010
 22. Dezember 2003 B
 1. Dezember 2005
 24. September 2003
 5. Januar
 1999
-7. März
-2006 B
-1. Oktober 2009 B
-30. Juli
-1999 B
 
 15. September
 18. Oktober
@@ -257,20 +258,17 @@ Dschibuti
 9. Februar
 16. Januar
 10. November
+17. August
+17. August
+17. August
 23. März
 1. März
 23. Dezember
 10. November
-5. Juni
-30. Dezember
-10. November
 
 4
 
 4
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
 
 2004
 2000
@@ -301,13 +299,16 @@ des EDA (http://www.eda.admin.ch/vertraege).
 2003
 2002
 1999
+2010
+2010
+2010
 2004
 2006
 2003
 1999
-2006
-2009
-1999
+
+AS 2003 3291, 2004 3923, 2005 2343, 2006 845 3359, 2007 5085, 2009 3721, 2010 1463
+und 2011 697. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
 
@@ -321,6 +322,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
 Eritrea
@@ -361,9 +365,12 @@ Katar
 Kenia
 Kirgisistan
 Kiribati
-Kolumbien
-Komoren
 
+7. März
+2006 B
+1. Oktober 2009 B
+30. Juli
+1999 B
 16. Februar
 2007 B
 8. Dezember 2000 B
@@ -438,81 +445,94 @@ Komoren
 2003
 9. August
 2004 B
-16. Juni
-2003 B
-2. Dezember 2002 B
 
+5. Juni
+30. Dezember
+10. November
 17. Mai
-2007
 8. März
-2001
 3. Oktober
-2005
 10. Juli
-2003
 15. Februar
-2001
 20. Mai
-2007
-16. September 2001
+16. September
 23. Oktober
-2003
 4. März
-2001
 29. Juli
-2008
 10. Oktober
-2000
-6. November 2005
-10. November 1999
+6. November
+10. November
 27. April
-2006
 21. April
-2002
 10. Februar
-2003
-10. November 1999
+10. November
 27. Juni
-2000
 3. August
-2008
-13. Dezember 2007
+13. Dezember
 1. Juni
-2003
 26. April
-2006
-23. September 2008
+23. September
 15. Januar
-2002
 4. Januar
-2006
 8. Mai
-2000
 26. August
-2003
 30. Juli
-2001
-23. Dezember 2003
-28. November 2002
+23. Dezember
+28. November
 22. Juli
-2001
-10. November 1999
+10. November
 1. Mai
-2007
-19. November 2009
-10. November 1999
+19. November
+10. November
 29. Oktober
-2001
 29. April
-2009
 10. Oktober
-2000
 11. August
+7. November
+
+2006
+2009
+1999
+2007
+2001
+2005
 2003
-7. November 2004
-14. September 2003
-2. März
+2001
+2007
+2001
 2003
+2001
+2008
+2000
+2005
+1999
+2006
+2002
+2003
+1999
+2000
+2008
+2007
+2003
+2006
+2008
+2002
+2006
+2000
+2003
+2001
+2003
+2002
+2001
+1999
+2007
+2009
+1999
+2001
+2009
+2000
+2003
+2004
 
 5
 
@@ -528,6 +548,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
@@ -536,6 +558,7 @@ Kroatien
 Kuba
 Kuwait
 Laos
+Lesotho
 Lettland
 Libanon
 Liberia
@@ -558,6 +581,7 @@ Moldau
 Monaco
 Mongolei
 Montenegro
+Mosambik
 Namibia
 Nauru
 Neuseeland
@@ -567,11 +591,10 @@ Niger
 Nigeria
 Niue
 Norwegen
-Oman
-Österreich
-Pakistan
-Palau
 
+16. Juni
+2003 B
+2. Dezember 2002 B
 19. Oktober
 2001 B
 23. März
@@ -585,6 +608,8 @@ Palau
 2003 B
 28. Juni
 2006 B
+15. April
+2010 B
 14. Juni
 2002
 31. Juli
@@ -624,6 +649,7 @@ Palau
 2002
 23. Oktober
 2006 N
+11. November 2010 B
 1. Oktober
 2007
 10. September 2004 B
@@ -638,85 +664,96 @@ Palau
 27. September 2001
 22. Dezember 2003 B
 30. Dezember 1998
-19. Januar
-2005
-7. August
-2000
-2. September 2005
-29. Mai
-2001 B
 
+14. September
+2. März
 17. Januar
-2002
 21. Juni
-2005
 13. März
-2002
-10. November 1999
-7. Dezember 2000
-11. Dezember 2005
-11. September 2003
-26. September 2006
-12. September 2002
+10. November
+7. Dezember
+11. Dezember
+11. September
+26. September
+14. Juli
+12. September
 29. Oktober
-2000
 28. Februar
-2005
 22. März
-2004
 15. Juni
-2004
-10. November 1999
+10. November
 16. April
-2002
 28. Mai
-2009
 24. Januar
-2002
-26. Dezember 2001
+26. Dezember
 5. Juni
-2003
 21. März
-2004
 27. April
-2003
 20. Oktober
-2005
 22. Juni
-2003
-29. November 1999
+29. November
 26. Oktober
-2006
 25. Februar
-2002
 22. August
-2005
 24. Oktober
-2001
 26. Juni
-2002
 3. Juni
-2006
-30. Dezember 2007
-9. Dezember 2004
-10. November 1999
-10. November 1999
+9. Februar
+30. Dezember
+9. Dezember
+10. November
+10. November
 21. Mai
-2000
 6. Januar
-2000
-26. Dezember 2001
+26. Dezember
 21. März
-2004
-10. November 1999
-19. April
-2005
-5. November 2000
-1. Dezember 2005
-27. August
-2001
+10. November
 
 6
+
+2003
+2003
+2002
+2005
+2002
+1999
+2000
+2005
+2003
+2006
+2010
+2002
+2000
+2005
+2004
+2004
+1999
+2002
+2009
+2002
+2001
+2003
+2004
+2003
+2005
+2003
+1999
+2006
+2002
+2005
+2001
+2002
+2006
+2011
+2007
+2004
+1999
+1999
+2000
+2000
+2001
+2004
+1999
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
 
@@ -730,6 +767,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Oman
+Österreich
+Pakistan
+Palau
 Panama
 Paraguay
 Peru
@@ -769,11 +810,14 @@ Tansania
 Thailand
 Timor-Leste
 Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
 
+19. Januar
+2005
+7. August
+2000
+2. September 2005
+29. Mai
+2001 B
 5. März
 1999
 27. April
@@ -840,13 +884,11 @@ Tschechische Republik
 2003
 16. September 2009 B
 26. November 2001
-26. November 2003
-10. Juni
-1999
-30. Mai
-2001
-5. November 1999
 
+19. April
+5. November
+1. Dezember
+27. August
 10. November
 26. Juli
 18. August
@@ -886,11 +928,11 @@ Tschechische Republik
 22. September
 15. Dezember
 24. Februar
-24. Februar
-10. November
-28. August
-3. Februar
 
+2005
+2000
+2005
+2001
 1999
 2001
 2008
@@ -930,10 +972,6 @@ Tschechische Republik
 2003
 2009
 2002
-2004
-1999
-2001
-2000
 
 7
 
@@ -949,6 +987,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
@@ -966,6 +1008,12 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+26. November 2003
+10. Juni
+1999
+30. Mai
+2001
+5. November 1999
 19. Oktober 1999
 24. Oktober 2003
 28. März
@@ -992,6 +1040,10 @@ Zypern
 2. Juni
 2003
 
+24. Februar
+10. November
+28. August
+3. Februar
 17. Januar
 24. Januar
 26. Juni
@@ -1013,6 +1065,10 @@ Zypern
 
 8
 
+2004
+1999
+2001
+2000
 2000
 2004
 2008
@@ -1031,7 +1087,6 @@ Zypern
 2003
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
