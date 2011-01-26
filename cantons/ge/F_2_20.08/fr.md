@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 20.08"
 title: "Règlement relatif à la délivrance de renseignements et de documents, ainsi qu'à la perception de diverses taxes, par l'office cantonal de la population et les communes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/169630/fr"
+version: "2011-01-27"
+source: "https://www.lexfind.ch/tolv/169632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30871"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ du 23 janvier 1974
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les étrangers, du 16 décembre 2005; (19)
-vu l'ordonnance du Conseil fédéral sur les émoluments perçus en application de la loi fédérale sur les étrangers, du 24 octobre 2007 (ci-après : l’ordonnance), (19)
+vu l'ordonnance du Conseil fédéral sur les émoluments perçus en application de la loi fédérale sur les étrangers, du 24 octobre 2007 (ci-après : l’ordonnance fédérale), (19)
 arrête :
 
 Chapitre I Dispositions générales
@@ -109,7 +109,7 @@ d) pour l'établissement d'un duplicata des certificats mentionnés aux lettres 
 50 F
 
 Art. 6 (19) Taxes pour étrangers prévues par le droit fédéral
-1 L’office perçoit les taxes cantonales suivantes conformément à l'ordonnance : (20)
+1 L’office perçoit les taxes cantonales suivantes conformément à l'ordonnance fédérale : (20)
 a) pour l’autorisation habilitant à délivrer un visa ou pour l’assurance d’une autorisation
 
 95 F
@@ -122,7 +122,10 @@ c) pour l’autorisation de prise d’emploi
 
 95 F(20)
 
-d)
+d) pour la prolongation de l'autorisation de séjour de courte durée, de séjour ou frontalière
+
+75 F(22)
+
 e) pour l’autorisation d’établissement
 
 95 F
@@ -135,9 +138,9 @@ g) pour la prolongation du délai pendant lequel l’autorisation d’établisse
 
 65 F
 
-h) pour la modification ou le remplacement (duplicata) du livret pour étranger
+h) pour l'examen de toute modification ou le remplacement (duplicata) d'un titre de séjour
 
-65 F
+40 F(22)
 
 i) pour le changement d’une adresse à l’intérieur du canton, par personne ou pour une famille
 
@@ -149,28 +152,46 @@ j) pour le changement des adresses d’un frontalier
 
 k) pour la prolongation de l’admission provisoire
 
-65 F
+40 F(22)
 
-l) pour la modification ou le remplacement (duplicata) d’un livret pour étrangers des personnes admises provisoirement
+l) pour les confirmations d'annonce des travailleurs
 
-65 F
+25 F(22)
 
-m) pour les confirmations d'annonce des travailleurs
+m) pour la prolongation du délai de départ
 
-25 F
+25 F(22)
 
-n) pour la prolongation du délai de départ
+2 Les tarifs des émoluments liés à l'établissement et à la production de titres de séjour s'élèvent à :
+a) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour biométrique
 
-25 F(20)
+22 F
 
-2 Les personnes célibataires de moins de 18 ans, paient un émolument de 18 F pour les prestations visées à l'alinéa 1, lettres i et j, et de 45 F au maximum dans les autres cas. Celles
-qui peuvent se prévaloir de l'accord sur la libre circulation des personnes, du 21 juin 1999, ou de la Convention instituant l'Association européenne de libre-échange, du 4 janvier 1960,
-paient respectivement un émolument de 12 F et de 30 F au maximum. Il n’est pas perçu de taxe pour une naissance.
-3 Les étrangers qui peuvent se prévaloir des dispositions de l'accord sur la libre circulation des personnes, du 21 juin 1999, ou de la Convention instituant l'Association européenne de
-libre-échange, du 4 janvier 1960, paient un émolument de 65 F au maximum pour les prestations visées à l'alinéa 1, lettres a, b et c.
+b) pour l'établissement, le remplacement et toute autre modification d'un titre de séjour non biométrique 10 F(22)
+3 Les tarifs des émoluments liés au relevé et à la saisie des données biométriques s'élèvent à 20 F. (22)
+4 Les étrangers qui peuvent se prévaloir de l’Accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation
+des personnes, du 21 juin 1999, ou de la Convention instituant l'Association européenne de libre-échange, du 4 janvier 1960, paient un émolument de 65 F au maximum pour
+l'ensemble des prestations liées d'une part à la procédure d'autorisation en vertu de l'alinéa 1, lettre a, b, c ou d, et d'autre part à l'établissement et à la production de titres de séjour en
+vertu de l'alinéa 2, lettre b. (22)
+5 Il n'est pas prélevé d'émolument supplémentaire pour les étrangers pouvant se prévaloir des dispositions de l’Accord entre la Confédération suisse, d’une part, et la Communauté
+européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes, du 21 juin 1999, ou de la Convention instituant l'Association européenne de libre-échange, du 4
+janvier 1960, qui produisent une assurance d'autorisation (al. 1, lettre a). (22)
+6 Les personnes célibataires de moins de 18 ans paient un émolument de 18 F pour les prestations visées à l'alinéa 1, lettres i et j, et bénéficient d'une réduction de 50% pour les
+prestations visées à l'alinéa 1, lettres a à h et k. Il n'est pas perçu de taxe pour une naissance.(22)
+7 Les personnes célibataires de moins de 18 ans qui peuvent se prévaloir des dispositions de l’Accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses
+Etats membres, d’autre part, sur la libre circulation des personnes, du 21 juin 1999, et de la Convention instituant l'Association européenne de libre-échange, du 4 janvier 1960, paient
+un émolument de 30 F au maximum pour l'ensemble des prestations liées d'une part aux procédures d'autorisation en vertu de l'alinéa 1, lettres a à g, et d'autre part à l'établissement et
+à la production du titre de séjour visé à l'alinéa 2, lettre b. Pour les prestations visées à l'alinéa 1, lettres i et j, l'émolument s'élève à 12 F au maximum.(22)
+8 Les alinéas 4, 5 et 7 s'appliquent par analogie aux membres étrangers de la famille d'un ressortissant suisse qui peuvent se prévaloir de l'article 42, alinéa 2, de la loi fédérale sur les
+étrangers, du 16 décembre 2005. (22)
+9 Pour les décisions et les prestations concernant plus de 12 personnes réunies, un émolument de groupe est perçu. Il s'élève au montant correspondant à 12 émoluments visés aux
+alinéas 1, 4, 5 et 7.(22)
 Art. 7 (14) Autres taxes pour étrangers
 Les taxes suivantes sont en outre perçues :
-a) (15)
+a) pour l'envoi du titre de séjour en courrier recommandé
+
+5 F(22)
+
 b) pour la délivrance d’un sauf-conduit
 
 50 F(19)
@@ -207,12 +228,13 @@ i) pour la délivrance d’autorisations collectives de séjour et de travail, v
 40 F
 
 Art. 7A (19) Droit fédéral
-Les taxes pour étrangers sont pour le surplus soumises aux dispositions générales de l'ordonnance.
+Les taxes pour étrangers sont pour le surplus soumises aux dispositions générales de l'ordonnance fédérale.
 
 Chapitre III Dispositions finales et transitoires
 Art. 8 Clause abrogatoire
 Les règlements suivants sont abrogés :
 a) le règlement fixant les émoluments à payer pour renseignements fournis par le bureau du contrôle de l’habitant, du 5 décembre 1934;
+
 b) le règlement relatif aux taxes perçues par le département de justice et police (bureau du contrôle de l’habitant) pour la délivrance de divers documents, du 23 mars 1956;
 c) le règlement sur les taxes perçues en matière de police des étrangers, du 4 décembre 1962.
 Art. 9 Entrée en vigueur
@@ -282,8 +304,10 @@ vigueur
 27.08.2009
 
 18.05.2010
+19.01.2011
 
 18.05.2010
+27.01.2011
 
 Modifications :
 1. n.t. : 4/c
@@ -309,3 +333,6 @@ a. : 7/c
 20. n. : (d. : 4/3 >> 4/4) 4/3, 6/1n;
 n.t. : intitulé du règlement, 1, 2, 3, 4/1 phr. 1, 4/1a, 4/1b, 4/2, 5, 6/1 phr. 1, 6/1c
 21. n.t. : rectification selon 7C/1, B 2 05 (1/5)
+22. n. : 6/1d, 6/4, 6/5, 6/6, 6/7, 6/8, 6/9, 7/a;
+n.t. :6/1h, 6/1k, 6/2, 6/3;
+a. : 6/1l (d. : 6/1m-n >> 6/1l-m)
