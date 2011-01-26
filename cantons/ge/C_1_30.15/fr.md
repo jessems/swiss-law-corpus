@@ -1,621 +1,691 @@
 ---
 jurisdiction: "GE"
 number: "C 1 30.15"
-title: "Règlement sur le personnel hospitalo-universitaire"
+title: "Règlement sur la collaboration hospitalo-universitaire et le statut du corps professoral"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/179432/fr"
+version: "2011-01-27"
+source: "https://www.lexfind.ch/tolv/179434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31814"
 format: "pdf"
 ---
 
-Règlement sur le personnel hospitalouniversitaire
-(RPHU)
+Règlement sur la collaboration hospitalouniversitaire et le statut du corps professoral
+(RCHU)
 
 C 1 30.15
 
 Tableau historique
-du 9 mars 2009
-(Entrée en vigueur : 17 mars 2009)
+du 19 janvier 2011
+(Entrée en vigueur : 27 janvier 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 38 de la loi sur l’université, du 13 juin 2008;
-vu la proposition conjointe du rectorat de l'Université de Genève et des Hôpitaux universitaires de Genève,
+vu la proposition conjointe du rectorat de l’Université de Genève et du conseil d’administration des Hôpitaux universitaires de Genève,
 arrête :
 
-Préambule
-Conformément à l’article 38, alinéa 1, de la loi sur l’université, du 13 juin 2008 (ci-après : la loi), le présent règlement contient des dispositions particulières relatives à l’unité principale
-d’enseignement et de recherche dans le domaine de la médecine (ci-après : l’UPER de médecine). Il s’applique aux membres du corps professoral et du corps des collaborateurs de
-l’enseignement et de la recherche de l’université qui exercent également des fonctions aux Hôpitaux universitaires de Genève.
-Il n’est que provisoire, dans la mesure où un règlement définitif sera proposé ultérieurement par le rectorat et les Hôpitaux universitaires de Genève au Conseil d’Etat.
+Titre I Dispositions générales
+Chapitre I Objet et champ d’application
+Art. 1 Objet
+Le présent règlement régit la collaboration entre l’unité principale d’enseignement et de recherche de médecine (ci-après : l’unité principale) de l’Université de Genève (ci-après :
+l’Université) et les Hôpitaux universitaires de Genève (ci-après : Hôpitaux), ainsi que le statut des membres du corps professoral hospitalo-universitaire.
+Art. 2 Convention de coopération
+1 La collaboration entre l’unité principale et les Hôpitaux fait parallèlement l’objet d’une convention de coopération entre l’Université et les Hôpitaux.
+2 L’unité principale et les Hôpitaux ont une vocation conjointe à dispenser un enseignement de haut niveau, à poursuivre des recherches à la pointe de la science biomédicale et à
+dispenser des soins de proximité et de référence de très haute qualité sur le plan régional et international.
+3 La convention de coopération doit permettre la mise en œuvre des orientations stratégiques communes à l’Université et aux Hôpitaux au sein de la communauté genevoise, régionale
+et internationale. La collaboration avec d’autres Hautes écoles suisses ou étrangères et des réseaux d’hôpitaux universitaires est intégrée à la convention de coopération permettant
+ainsi la coordination entre l’unité principale et les Hôpitaux.
+4 Sont compétents pour l’adoption de celle-ci le rectorat de l’Université (ci‑après : rectorat) et le conseil d’administration des Hôpitaux (ci-après : conseil d’administration), après avoir
+recueilli l’avis du décanat de l’unité principale (ci-après : décanat) et du comité de direction des Hôpitaux (ci‑après : comité de direction).
+5 Cette convention fixe les droits et les obligations de l’unité principale et des Hôpitaux en ce qui concerne leur collaboration et définit le cadre, la période et les conditions dans lesquels
+sont mises en œuvre leurs prestations réciproques pour les missions qui leur incombent et dont la réalisation nécessite leur partenariat.
+6 La convention décrit et énumère leurs prestations et engagements réciproques, en établit les conditions de modifications éventuelles, précise les moyens inhérents à l’offre de
+prestations dans l’ensemble des domaines de partenariat concernés ainsi que les outils de réalisation et de contrôle.
+7 Cette convention définit en outre les grandes orientations de développement de la collaboration entre l’unité principale et les Hôpitaux et la planification de cette collaboration.
+Art. 3 Corps professoral hospitalo-universitaire
+1 Le corps professoral hospitalo-universitaire est composé des membres du corps professoral de l’unité principale qui exercent simultanément une fonction aux Hôpitaux et qui sont
+visés à l’article 5.
+2 Les rapports de service des membres du corps professoral hospitalo-universitaire sont soumis au présent règlement ainsi que :
+a) pour ce qui a trait à leurs fonctions à l’Université :
+1° à la loi sur l’instruction publique du 6 novembre 1940,
+2° à la loi sur l’université, du 13 juin 2008,
+3° à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21
+décembre 1973, et aux règlements qui en découlent,
+4° au règlement sur le personnel de l’Université pour autant que les règles du présent règlement n’en disposent pas autrement;
+b) pour ce qui a trait à leurs fonctions aux Hôpitaux :
+1° à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997,
+2° à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21
+décembre 1973, et à ses règlements d’application,
+3° à la loi sur les établissements publics médicaux, du 19 septembre 1980, ainsi que
+4° à la réglementation interne des Hôpitaux, notamment le règlement des services médicaux des Hôpitaux, le statut du personnel des Hôpitaux et le règlement sur l’exercice
+de l’activité privée des Hôpitaux.
 
-Chapitre I Champ d’application
-Art. 1 Champ d’application
-Les membres du corps professoral et du corps des collaborateurs de l’enseignement et de la recherche (ci-après : corps enseignant) qui exercent également des fonctions aux Hôpitaux
-universitaires de Genève sont soumis aux dispositions :
-a) de la loi sur l’instruction publique, du 6 novembre 1940, pour ce qui a trait à l’exercice de leur fonction à l’université;
-b) de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers (2), du 21
-décembre 1973;
-c) de la loi sur l’université, du 13 juin 2008;
-d) de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (2), du 4 décembre 1997, pour ce qui a trait à
-l’exercice de leur fonction aux Hôpitaux universitaires de Genève;
-e) de la loi sur les établissements publics médicaux, du 19 septembre 1980;
-f) du règlement sur le personnel de l’université, pour autant que les règles du présent règlement n’en disposent pas autrement;
-g) du présent règlement.
+Chapitre II Doyen de l’unité principale de médecine, directeur du domaine de la formation et de la
+recherche au sein des Hôpitaux
+Art. 4 Compétences et nomination
+1 Le doyen de l’unité principale siège au comité de direction.
+2 Au sein des Hôpitaux, le doyen de l’unité principale exerce la fonction de directeur du domaine de la formation et de la recherche.
+3 Les champs de compétences du directeur du domaine de la formation et de la recherche concernent en particulier la mise en œuvre de la formation pré-graduée ainsi que le
+développement de la recherche clinique translationnelle.
+4 La nomination du doyen de l’unité principale est du ressort du recteur sur proposition du conseil participatif de l’unité principale et après préavis du collège des professeurs ordinaires.
+La nomination du directeur du domaine de la formation et de la recherche est du ressort du conseil d’administration. Les nominations interviennent d’un commun accord entre le recteur
+et le conseil d’administration.
+5 Le doyen de l’unité principale exerce sa fonction de directeur du domaine de la formation et de la recherche aux Hôpitaux au sein du comité de direction. Une fois nommé, et pour
+cette partie de sa fonction, il répond au président du comité de direction. Le cahier des charges est approuvé conjointement par le recteur pour les aspects liés à sa fonction
+universitaire et le président du comité de direction pour les aspects liés à sa fonction hospitalière.
 
-Chapitre II Dispositions générales applicables aux membres du corps enseignant
-Art. 2 Cahier des charges hospitalo-universitaire
-1 Pour les membres du corps enseignant de l’UPER de médecine qui exercent simultanément une fonction hospitalière dans les Hôpitaux universitaires de Genève (ci-après : corps
-hospitalo-universitaire), les tâches sont définies et décrites dans un cahier des charges unique qui fixe notamment les tâches hospitalières et d’enseignement et de recherche, les
-compétences en matière de gestion et d’administration, le taux d’activité ainsi que les délégations prévues.
-2 Le cahier des charges est rédigé initialement par le chef de département hospitalier et le directeur du département académique. Le cahier des charges des membres du corps
-enseignant hospitalo-universitaire est approuvé par le président du comité de direction des Hôpitaux universitaires de Genève et par le doyen de l’UPER de médecine.
-3 Le cahier des charges est réactualisé en cas de modification des conditions d’exercice de la fonction et au moins lors de chaque renouvellement du mandat universitaire.
-Art. 3 Activités privées des médecins
-Les activités privées des médecins membres du corps hospitalo-universitaire effectuées au sein des Hôpitaux universitaires de Genève sont régies par la loi sur les établissements
-publics médicaux, du 19 septembre 1980 (articles 11A et 11B), et par le règlement des Hôpitaux universitaires de Genève sur l’exercice de l’activité privée du corps médical.
-Art. 4 Professeurs ordinaires et professeurs associés en médecine
-Pour autant que l'emploi combiné aux Hôpitaux universitaires de Genève et à l’UPER de médecine atteigne le plein temps, la fonction de professeur ordinaire correspond à un 4/10 e du
-temps plein à l'université et celle de professeur associé à un maximum de 3/10e du temps plein. Ces fonctions peuvent être exercées à titre bénévole.
-Art. 5 Autorités de surveillance
-Tous les membres du corps hospitalo-universitaire qui fournissent des soins doivent être au bénéfice d’une autorisation de pratique délivrée par le département des affaires régionales,
-de l’économie et de la santé(1). A ce titre, ils relèvent de la compétence de la commission de surveillance des professions de la santé et des droits des patients et du département
-précité.
+Chapitre III Corps professoral hospitalo-universitaire
+Art. 5 Composition
+Les membres du corps professoral hospitalo-universitaire sont :
+a) le professeur ordinaire, médecin-chef de service;
+b) le professeur associé, médecin-chef de service;
+c) le professeur ordinaire, médecin adjoint agrégé, avec ou sans responsabilité d’unité;
+d) le professeur associé, médecin adjoint agrégé, avec ou sans responsabilité d’unité;
+e) le professeur ordinaire ou associé, médecin hospitalo-universitaire;
+f) le professeur titulaire, médecin hospitalo-universitaire.
+Art. 6 Acte d’engagement et cahier des charges
+1 Les membres du corps professoral hospitalo-universitaire visés à l’article 5 sont mis au bénéfice d’un acte d’engagement établi conjointement entre les Hôpitaux et l’Université.
+2 Les fonctions des membres du corps professoral hospitalo-universitaire sont définies et décrites dans un cahier des charges conjoint adopté par les Hôpitaux et l’Université. Ce cahier
+des charges fixe notamment les tâches hospitalières, d’enseignement, de recherche, les compétences en matière de gestion et d’administration, et le taux d’activité.
+3 Le cahier des charges est actualisé en cas de modification des conditions d’exercice de la fonction et au moins lors de chaque renouvellement de mandat.
 
-Chapitre III Dispositions applicables aux membres du corps professoral
-Section 1 Procédure de nomination
-Art. 6 Nomination et résiliation
-1 Les membres du corps professoral hospitalo-universitaire sont nommés par la rectrice ou le recteur après concertation avec le président du conseil d’administration des Hôpitaux
-universitaires de Genève, sur proposition du décanat de l’UPER de médecine et du comité de direction des Hôpitaux universitaires de Genève. La nomination à la fonction professorale
-et la nomination à la fonction hospitalière correspondante doivent intervenir de manière simultanée.
-2 Les prestations des membres du corps enseignant hospitalo-universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie conjointement par l'université et
-les Hôpitaux universitaires de Genève.
-3 Pour les professeurs ordinaires et les professeurs associés de l’UPER de médecine appelés à exercer simultanément des fonctions hospitalières, la nomination est liée à l’activité
-hospitalière. Quelle que soit la durée du mandat, la cessation de l’exercice des fonctions hospitalières entraîne d’office celle de l’activité professorale correspondante.
-4 Pour les membres du corps professoral qui exercent simultanément la fonction de médecin chef de service, le rectorat et le décanat de l’UPER de médecine sont consultés avant
-toute résiliation des rapports de service par les Hôpitaux universitaire de Genève, conformément à la loi sur les établissements publics médicaux, du 19 septembre 1980.
-5 Le comité de direction des Hôpitaux universitaires de Genève est consulté dans le cadre des procédures de renouvellement ou de non-renouvellement des membres du corps
-professoral concernés.
-6 L’appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d’organisation et de gestion.
-7 Les candidats à une fonction relevant du corps enseignant impliquant l’exercice d’une profession de la santé au sens de la loi sur la santé, du 7 avril 2006, ne peuvent être nommés
-que s’ils sont au bénéfice de l’autorisation de pratique délivrée par le département des affaires régionales, de l’économie et de la santé(1).
-8 L’autorité de nomination prend les mesures qui s’imposent en cas de limitation, de retrait ou de révocation du droit de pratique. Le cas échéant, elle peut prononcer une suspension du
-membre du corps enseignant avec ou sans traitement d’une durée équivalente au droit de pratique. En cas de révocation du droit de pratique, l’autorité de nomination révoque le
-mandat du membre du corps enseignant.
-Art. 7 Commission de structure
-1 Pour les postes de professeurs de l’UPER de médecine qui impliquent l'exercice simultané d'une fonction hospitalière dans les Hôpitaux universitaires de Genève, la commission de
-structure chargée de l'enquête préalable est composée de 8 à 10 membres, dont au moins :
-a) 1 membre du conseil d'administration des Hôpitaux universitaires de Genève nommé par celui-ci;
-b) 1 membre du comité de direction des Hôpitaux universitaires de Genève nommé par celui-ci;
-c) 1 membre des milieux professionnels concernés désigné par ceux-ci;
-d) 5 membres du collège des professeurs ordinaires de l’UPER de médecine nommés par celui-ci.
-La moitié au moins des membres de la commission de structure doivent exercer une fonction au sein des Hôpitaux universitaires de Genève. La commission de structure consulte des
-experts extérieurs.
-2 Préalablement aux travaux de la commission de structure, le décanat de l’UPER de médecine et la direction des Hôpitaux universitaires de Genève proposent de concert :
-a) les priorités et les objectifs du poste en tenant compte des exigences académiques, de la politique des soins et des ressources attribuées à l'entité concernée;
-b) la composition de la commission de structure en veillant à une représentation adéquate du domaine concerné;
-c) la présidence de la commission de structure.
-3 Lors de son enquête préalable, la commission de structure établit, notamment, la nécessité :
-a) de restructurer la subdivision concernée;
-b) de maintenir, de transformer ou de supprimer le poste;
+Titre II Dispositions applicables au corps professoral hospitalo-universitaire
+Chapitre I Conditions générales de travail
+Art. 7 Principes généraux
+Les Hôpitaux et l’Université veillent à :
+a) créer les conditions qui permettent aux membres du corps professoral hospitalo-universitaire de travailler dans un climat de respect et de tolérance, exempt de toute
+discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les
+convictions religieuses ou politiques;
+b) réaliser l’égalité entre femmes et hommes dans les faits;
 
-c) de redéfinir le cahier des charges du poste.
-Elle veille à la coordination régionale.
-4 Par ailleurs, si la commission de structure l'estime opportun, elle peut procéder à un appel d'offres, par voie d'annonce, dont le but est de déterminer l'intérêt suscité par l'ouverture
-d'une procédure de nomination.
-5 Dans la règle, la commission de structure commence ses travaux 3 ans avant le départ à la retraite d'un professeur ou dès l'annonce du départ d'une autre nature d'un professeur.
-Elle remet son rapport 6 mois après le début des travaux.
-6 Le rapport de la commission de structure est soumis pour préavis au décanat de l’UPER de médecine et à la direction des Hôpitaux universitaires de Genève. Il est soumis avec les
-préavis susmentionnés au vote du collège des professeurs ordinaires de l’UPER au plus tard 9 mois après le début des travaux de la commission de structure. Il est transmis pour
-approbation au rectorat et au conseil d'administration des Hôpitaux universitaires de Genève, accompagné des préavis requis et du résultat du vote.
-Art. 8 Commission de nomination
-1 Pour les postes de professeurs de l’UPER de médecine qui impliquent l'exercice simultané d'une fonction hospitalière dans les Hôpitaux universitaires de Genève, la commission est
-composée de 8 à 10 membres, dont au moins :
-a) 1 membre du conseil d'administration des Hôpitaux universitaires de Genève nommé par celui-ci;
-b) 1 membre du comité de direction des Hôpitaux universitaires de Genève nommé par celui-ci;
-c) 1 membre des milieux professionnels concernés désigné par ceux-ci;
-d) 5 membres du collège des professeurs ordinaires de l’UPER de médecine nommés par celui-ci;
-e) le doyen ou son représentant.
-La moitié au moins des membres de la commission doivent exercer une fonction au sein des Hôpitaux universitaires de Genève. La commission comprend au moins une femme.
-2 Outre les membres visés à l'alinéa 1, la commission comprend également 2 experts extérieurs à l'université et aux Hôpitaux universitaires de Genève, désignés par le rectorat sur
-proposition de l’UPER de médecine.
-3 La commission est présidée par le doyen de l’UPER de médecine, ou par une personne désignée conjointement par lui et le président du comité de direction des Hôpitaux
-universitaires de Genève. Lors d’une procédure ouverte par inscription publique, le représentant de la délégation à l’égalité participe en tout temps à l’examen des candidatures.
-4 Dans la règle, la commission commence ses travaux dès l'approbation du rapport de la commission de structure. Elle remet son rapport au plus tard 12 mois après le début de ses
-travaux.
-5 La commission examine tous les dossiers de candidature remplissant les conditions formelles de l'inscription. Un candidat qui ne remplit pas les conditions formelles posées par
-l'inscription est informé, dans les meilleurs délais, du motif de son irrecevabilité. Celle-ci ne produit pas d'effet si elle peut être immédiatement levée.
-6 La commission peut associer à ses travaux, à titre consultatif, d'autres membres du corps professoral. Elle demande l'avis de collaborateurs concernés et d'étudiants sur les aptitudes
-pédagogiques des candidats.
-7 Dans l'examen des candidatures, la commission évalue les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion.
-8 Les experts ne participent pas au vote mais rédigent un rapport indépendant.
-9 Dans la règle, le rapport final de la commission propose deux candidatures rangées par ordre de préférence. La proposition d'une seule candidature n'est autorisée qu'à titre
-exceptionnel et que si de justes motifs le justifient. Le rapport est transmis au décanat de l’UPER de médecine et au comité de direction des Hôpitaux universitaires de Genève,
-accompagné des rapports des experts, pour préavis. Le rapport final, accompagné des rapports des experts et des préavis susmentionnés, est ensuite soumis au vote du collège des
-professeurs ordinaires de l’UPER de médecine et du conseil d'administration des Hôpitaux universitaires de Genève.
+c) garantir la liberté académique au sens de l’article 5 de la loi sur l’université, du 13 juin 2008;
+d) utiliser et développer le potentiel des membres du corps professoral hospitalo-universitaire en fonction de leurs aptitudes et de leurs qualifications;
+e) prendre en considération, dans la mesure du possible et en tenant compte des impératifs des missions confiées aux structures, les obligations familiales des membres du corps
+professoral hospitalo-universitaire en développant des moyens permettant de mieux concilier vie familiale et vie professionnelle.
+Art. 8 Protection de la personnalité
+1 Les conflits en matière de protection de la personnalité opposant un membre du corps professoral hospitalo-universitaire et un membre de l’Université ou des Hôpitaux sont régis par
+les dispositions de l’institution de provenance de celui qui n’appartient pas au corps professoral hospitalo-universitaire.
+2 Les conflits en matière de protection de la personnalité opposant deux membres du corps professoral hospitalo-universitaire sont régis par les dispositions du règlement sur le
+personnel de l’Université relatives au processus de médiation et à la procédure d’investigation, applicables par analogie.
+3 Les compétences que le règlement sur le personnel de l’Université en matière de protection de la personnalité attribue au rectorat sont exercées conjointement par celui-ci et par le
+comité de direction.
+4 Les coûts des processus sont pris en charge à parts égales par l’Université et par les Hôpitaux.
+5 En matière de contentieux, les décisions de classement et les décisions constatant l’existence ou non d’une violation des droits de la personnalité peuvent faire l’objet d’une opposition
+devant le rectorat et le comité de direction selon les règles de procédure prévues par le règlement sur le personnel de l’Université. Le rectorat et le comité de direction rendent
+conjointement une décision sur opposition.
+Art. 9 Limite d’âge
+1 La limite d’âge des membres du corps professoral hospitalo-universitaire est fixée à 65 ans. Les membres du corps professoral hospitalo-universitaire qui ont atteint la limite d’âge
+peuvent solliciter auprès du président du comité de direction une prolongation de leur mandat hospitalier jusqu’à la fin de l’année universitaire durant laquelle ils atteignent cette limite.
+2 Afin de conserver la collaboration d’un membre du corps professoral hospitalo-universitaire difficilement remplaçable à brève échéance, sur proposition du décanat de l’unité principale
+et du comité de direction et avec l’accord de l’intéressé, le conseil d’administration et le rectorat, ce dernier avec l’autorisation du Conseil d’Etat, peuvent autoriser, à titre exceptionnel,
+dans l’intérêt des deux institutions, le dépassement de l’âge de la retraite fixée à l’alinéa 1, mais pas au-delà de 67 ans. L’intéressé reçoit le traitement fixé pour la fonction qu’il occupe.
+3 Au-delà de 67 ans, le règlement sur le personnel de l’Université fixe les conditions du dépassement de l’âge de la retraite dans le cadre de l’exercice de la seule fonction
+professorale.
+Art. 10 Etat de santé
+1 Le membre du corps professoral hospitalo-universitaire doit jouir d’un état de santé lui permettant de remplir les devoirs de sa fonction.
+2 Il peut en tout temps être soumis à un examen médical pratiqué sous la responsabilité d’un médecin conseil.
+3 Suite à un examen médical, le médecin conseil requis remet à l’intéressé et aux directions des ressources humaines des deux établissements une attestation d'aptitude, d'aptitude
+sous condition, ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation. Le secret médical est réservé.
+Art. 11 Activités du corps professoral hospitalo-universitaire
+1 Les membres du corps professoral hospitalo-universitaire partagent, en règle générale, leur temps entre l’activité hospitalière, l’enseignement pré et post-grade, la formation continue,
+la recherche, et les tâches administratives et de gestion liées à leur fonction hospitalo-universitaire, ainsi que les activités de service à la Cité.
+2 Toutefois, ils peuvent exercer une activité accessoire, une activité privée, une autre activité lucrative ou une activité extérieure selon les articles 33 et suivants.
+Art. 12 Entrée en fonction
+1 Lorsque l’entrée en fonction a lieu en cours d’année académique, mais avant le 31 mars, la durée du mandat est calculée comme si cette entrée en fonction avait eu lieu le 1 er
+octobre précédent.
+2 Lorsque l’engagement a lieu après le 31 mars, il n’est pas tenu compte des mois précédant le 1 er octobre de la même année pour le calcul de la durée du mandat.
+Art. 13 Exercice d’un mandat électif
+1 Les conditions de l’exercice d’un mandat électif à l’extérieur de l’Université et des Hôpitaux font l’objet d’un accord préalable entre le membre du corps professoral hospitalouniversitaire concerné, le rectorat et le président du comité de direction.
+2 Cet accord fixe notamment le temps de congé nécessaire et une éventuelle réduction de traitement.
+Art. 14 Responsabilité civile et pénale
+1 La responsabilité pour actes illicites commis par un membre du corps professoral hospitalo-universitaire est régie par la loi sur la responsabilité de l’Etat et des communes, du 24
+février 1989.
+2 Indépendamment des sanctions disciplinaires qui peuvent leur être infligées, les membres du corps professoral hospitalo-universitaire qui enfreignent leurs devoirs de service restent
+passibles des peines prévues par les dispositions pénales fédérales et cantonales.
+Art. 15 Dossier administratif
+1 Tout membre du corps professoral hospitalo-universitaire peut prendre connaissance de l’ensemble des rapports administratifs le concernant.
+2 Aucun document ne peut être utilisé contre un membre du corps professoral hospitalo-universitaire sans que celui-ci en ait eu connaissance et qu’un délai lui ait été fixé pour faire part
+de son point de vue.
+3 Toutefois, même si une pièce est utilisée, sa consultation peut être refusée si l’intérêt des deux institutions ou des intérêts privés prépondérants l’exigent. Dans ce cas, le membre du
+corps professoral hospitalo-universitaire peut solliciter un résumé présentant les passages pertinents.
+4 Après un délai de 10 ans, ces documents ne peuvent plus être invoqués.
+Art. 16 Information syndicale
+1 L’information syndicale dans les locaux de l’Université est régie par les dispositions y relatives du règlement sur le personnel de l’Université.
+2 L’information syndicale dans les locaux des Hôpitaux est régie par les dispositions y relatives du statut du personnel des Hôpitaux.
 
-Section 2 Procédure de renouvellement et de non‑renouvellement
-Art. 9 Conditions
-1 Le renouvellement du mandat d'un professeur ordinaire et d’un professeur associé est subordonné aux conditions suivantes :
-a) que l’enseignement dispensé et les recherches entreprises correspondent aux exigences fixées par le rectorat dans le cadre de la procédure d’appréciation des aptitudes
-pédagogiques, scientifiques, d’organisation et de gestion du corps enseignant;
-b) que le membre du corps professoral hospitalo-universitaire ait assumé à satisfaction les tâches hospitalières qui lui ont été confiées (responsabilité de service, centre ou unité)
-y inclus les activités de gestion administrative et des ressources humaines;
+Chapitre II Devoirs des membres du corps professoral hospitalo-universitaire
+Art. 17 Respect de l’intérêt de l’Université et des Hôpitaux
+Les membres du corps professoral hospitalo-universitaire sont tenus au respect de l’intérêt des deux institutions et doivent s’abstenir de tout ce qui peut leur porter préjudice.
+Art. 18 Attitude générale
+Les membres du corps professoral hospitalo-universitaire doivent, par leur attitude :
+a) entretenir des relations dignes et correctes avec leurs supérieurs, leurs collègues et leurs subordonnés; permettre et faciliter la collaboration entre ces personnes;
+b) établir des contacts empreints de compréhension et de tact avec les patients, les étudiants et le public;
+c) justifier et renforcer la considération et la confiance dont les Hôpitaux, l’Université et la communauté hospitalo-universitaire doivent être l’objet.
+Art. 19 Devoirs d’autorité
+Les membres du corps professoral hospitalo-universitaire chargés de fonctions d’autorité sont tenus :
+a) d’organiser le travail de leur structure et de leurs subordonnés;
+b) de diriger leurs subordonnés, d’en coordonner et contrôler l’activité;
+c) de veiller à la réalisation des tâches incombant à leur structure;
+d) d’assurer l’exécution ou la transmission des décisions qui leur sont notifiées;
+e) d’informer leurs subordonnés du fonctionnement des deux institutions et de leur entité;
+f) de veiller à la protection de la personnalité des membres du personnel.
+Art. 20 Exécution du travail
+1 Les membres du corps professoral hospitalo-universitaire doivent remplir tous les devoirs de leur fonction consciencieusement et avec diligence.
+2 Ils doivent assurer une présence régulière et appropriée à l’Université et aux Hôpitaux compte tenu de l’exécution de leur cahier des charges. Ils doivent participer aux séances des
+collèges et des commissions auxquels ils appartiennent.
+3 Ils s’entraident et se suppléent lors de leurs absences.
+Art. 21 Domicile
+Le comité de direction et le rectorat peuvent exiger des membres du corps professoral hospitalo-universitaire l’obligation de résidence dans le canton de Genève si l’intérêt public le
+commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.
+Art. 22 Absences
+Pour tous les membres du corps professoral hospitalo-universitaire les obligations en cas d’absence sont régies par les dispositions y relatives du statut du personnel des Hôpitaux et
+du règlement sur le personnel de l’Université.
+
+Art. 23 Interdiction d’accepter des dons
+Il est interdit aux membres du corps professoral hospitalo-universitaire de solliciter ou d’accepter pour eux-mêmes, ou pour autrui, des dons ou autres avantages qui pourraient
+compromettre l’indépendance nécessaire à l’accomplissement de leurs tâches.
+Art. 24 Secret de fonction et secret médical
+Secret de fonction
+
+1 Les membres du corps professoral hospitalo-universitaire sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions
+dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, ne leur permet pas de les communiquer à
+autrui.
+2 L’obligation de garder le secret de fonction subsiste après la cessation des rapports de service.
+3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal sans préjudice du prononcé de sanctions disciplinaires.
+4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.
+5 Le règlement sur le personnel de l'Université et la loi sur les établissements publics médicaux, du 19 septembre 1980, déterminent l'autorité habilitée à lever le secret de fonction.
+Secret médical
+
+6 Pour les membres du corps professoral hospitalo-universitaire, les règles relatives au secret médical sont définies par les articles 87 et 88 de la loi sur la santé, du 7 avril 2006.
+
+Chapitre III Vacances
+Art. 25 Vacances
+1 Les membres du corps professoral hospitalo-universitaire ont droit pour l’ensemble de leurs activités à 6 semaines de vacances par année civile.
+2 Chaque jour ouvré de vacances correspond à un jour de travail.
+3 L’exercice vacances correspond à l’année civile.
+4 Les membres du corps professoral hospitalo-universitaire qui n’ont été qu’une partie de l’année au service de l’Université et/ou des Hôpitaux ont droit à des vacances annuelles
+proportionnelles à la durée de leur activité.
+5 En matière de réduction, de dates et de plans, de droits et d’obligations, les dispositions en vigueur au sein des Hôpitaux et à l’Université sont applicables.
+
+Chapitre IV Congés
+Art. 26 Congés
+En matière de congés, les dispositions en vigueur aux Hôpitaux et à l’Université s’appliquent. Il n’y a pas de cumul possible de congés dû à l’addition des fonctions universitaires et
+hospitalières.
+Art. 27 Congés scientifiques
+1 Après chaque période de 6 années d’activité professorale, un membre du corps professoral hospitalo-universitaire concerné peut prétendre à un congé scientifique continu de 6 mois
+à plein traitement, ou de 12 mois à demi-traitement.
+2 Le rectorat et le président du comité de direction accordent le congé scientifique en tenant compte des nécessités de l’enseignement, du fonctionnement du service, des intérêts des
+deux institutions et du contenu du projet d’activité présenté dans le cadre de la demande.
+3 Un rapport d’activités est déposé auprès du rectorat, du décanat de l’unité principale et du comité de direction, dans les 3 mois qui suivent le terme du congé.
+Art. 28 Congés extraordinaires sans traitement
+1 Le rectorat et le président du comité de direction peuvent, si la bonne marche des deux institutions le permet, accorder à tout membre du corps professoral hospitalo-universitaire un
+congé sans traitement d’une durée de 3 mois à 1 an au maximum, renouvelable trois fois au cours d’une carrière et à des intervalles de 4 ans au minimum. Ces conditions de
+renouvellement ne s’appliquent pas à un congé sans traitement n’excédant pas 3 mois.
+2 La demande de congé doit être présentée 6 mois à l’avance, sauf cas d’urgence.
+3 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès le retour
+en fonction.
+4 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d’activité rémunérée de nature concurrente sans l’accord du rectorat et du président du comité de direction.
+5 A l’expiration du congé, le droit au travail est garanti.
+6 Les membres du corps professoral hospitalo-universitaire qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction.
+
+Chapitre V Assurances
+Art. 29 Assurance-accidents
+1 La couverture contre les accidents professionnels et non professionnels est régie par la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
+2 Les primes d’assurance contre les accidents non professionnels sont à la charge du membre du corps professoral hospitalo-universitaire.
+3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas échéant, par les dispositions en vigueur au sein des deux
+établissements.
+
+Chapitre VI Cumul des charges
+Art. 30 Cumul des charges des membres du corps professoral hospitalo-universitaire
+Un membre du corps professoral hospitalo-universitaire peut être nommé, dans le cadre d’une activité accessoire, dans une autre université ou haute école pour un mandat ne
+dépassant pas 20% de son taux d’activité, sur une moyenne annuelle. Cette activité accessoire est régie par les articles 33 et suivants.
+
+Chapitre VII Propriété intellectuelle
+Art. 31 Propriété intellectuelle
+1 A l’exception des droits d’auteur sur les publications, l’Université et les Hôpitaux sont co-titulaires à parts égales des droits de propriété intellectuelle sur toutes les créations
+intellectuelles ainsi que sur les résultats de recherche, y compris les programmes informatiques, obtenus dans l’exercice de leurs fonctions par les membres du corps professoral
+hospitalo-universitaire.
+2 Dans le cadre des recherches impliquant des membres du corps professoral hospitalo-universitaire, la valorisation de la recherche se fait conformément à l’accord en vigueur entre
+l’Université et les Hôpitaux.
+Art. 32 Répartition des revenus
+Les bénéfices tirés de la valorisation des résultats de la recherche sont, après déduction des frais externes engendrés (notamment frais éventuels de brevets), répartis comme suit :
+a) pour la tranche de bénéfices reçus par les institutions hospitalo-universitaires allant jusqu’à 50 000 F :
+– 50% pour le(s) inventeur(s),
+– 25% pour les structures hospitalo-universitaires (groupe(s) de recherche, éventuellement département et/ou section) auxquelles est (sont) rattaché(s) le(s) inventeur(s),
+répartis à parts égales,
+– 25% pour l’Université et pour les Hôpitaux répartis à parts égales;
+pour la tranche de bénéfices reçus par les institutions hospitalo-universitaires au-delà de 50 000 F :
+– 1/3 pour le(s) inventeur(s),
+– 1/3 pour les structures hospitalo-universitaires (groupe(s) de recherche, éventuellement département et/ou section) auxquelles est (sont) rattaché(s) le(s) inventeur(s),
+répartis à parts égales,
+– 1/3 pour l’Université et les Hôpitaux répartis à parts égales.
+
+Chapitre VIII Activités accessoires, autres activités lucratives, activités extérieures et activités privées
+Section 1 Activités accessoires des membres du corps professoral hospitalo-universitaire à charge complète
+Art. 33 Définition
+1 Sont définies comme activités accessoires les activités rémunérées, exercées par le membre du corps professoral hospitalo-universitaire à charge complète, pour le compte d’un tiers
+et en dehors de son cahier des charges, et effectuées à l’extérieur des Hôpitaux et de l’Université. Elles sont en rapport avec son domaine clinique, d’enseignement et de recherche.
+2 Les activités accessoires de nature non médicale en rapport avec la fonction hospitalo-universitaire, exercées à l’extérieur des Hôpitaux et de l’Université, doivent répondre aux
+conditions de l’article 34. Il peut notamment s’agir d’un mandat d’enseignement, de conseil, d’expertise, d’arbitrage ou d’administrateur.
+3 Les activités accessoires de nature médicale en rapport avec la fonction hospitalo-universitaire, exercées à l’extérieur des Hôpitaux et de l’Université, sont régies par l’article 89,
+
+alinéa 5, du règlement des services médicaux.
+Art. 34 Conditions d’exercice des activités accessoires non médicales
+1 Les activités accessoires que peut exercer un membre du corps professoral hospitalo-universitaire doivent être compatibles avec sa fonction hospitalo-universitaire et l’exercice de
+son mandat ainsi qu’avec les règles d’éthique et de déontologie des deux institutions.
+2 L’exercice d’une activité accessoire est soumis à l’autorisation préalable et conjointe du comité de direction des Hôpitaux et du rectorat qui en arrêtent les conditions. Les autorisations
+sont attribuées pour une durée d’une année renouvelable.
+3 Le membre du corps professoral hospitalo-universitaire exerce ces activités en son nom et sous sa propre responsabilité.
+4 L’ensemble des activités privées etaccessoires exercées par le membre du corps professoral hospitalo-universitaire durant le temps dû aux institutions ne doit pas dépasser 20% de
+son taux d’activité hospitalo-universitaire, sur une moyenne annuelle.
+5 Une réduction du taux d’activité peut être exigée si l’exercice d’activités accessoires empiète sur celui de l’activité hospitalo-universitaire.
+6 Les infrastructures des Hôpitaux et de l’Université ne peuvent pas être utilisées pour les besoins des activités accessoires, sauf autorisation préalable du doyen de l’unité principale,
+respectivement du président du comité de direction des Hôpitaux. Dans ces cas, les frais encourus sont facturés par les Hôpitaux et l’Université et doivent leur être remboursés.
+7 Le membre du corps professoral hospitalo-universitaire qui n’a pas acquitté les montants dus pour l’utilisation des infrastructures dans les délais doit verser un intérêt moratoire de
+5%.
+Art. 35 Information
+Les membres du corps professoral hospitalo-universitaire doivent fournir sur demande tous les renseignements nécessaires liés à l’exercice de leurs activités accessoires .
+Art. 36 Valorisation de la propriété intellectuelle
+L’Université et les Hôpitaux ont droit à une participation financière équitable au profit tiré de l’exploitation commerciale du résultat d’une activité accessoire exercée par le membre du
+corps professoral hospitalo-universitaire. Celui-ci s’oblige à informer le comité de direction et le rectorat de toute valorisation du résultat de ses activités accessoires.
+
+Section 2 Autres activités lucratives des membres du corps professoral hospitalo-universitaire à charge complète
+Art. 37 Conditions
+1 Le comité de direction et le rectorat peuvent autoriser à titre exceptionnel un membre du corps professoral hospitalo-universitaire à charge complète à exercer, pour son compte ou
+pour le compte d’un tiers, une activité lucrative qui n’est pas en rapport avec son domaine clinique, d’enseignement et de recherche.
+2 Cette activité ne doit pas porter préjudice à l’exercice des activités du membre du corps professoral hospitalo-universitaire au sein des deux institutions.
+3 Une réduction du taux d’activité peut être opérée lorsque cette autre activité lucrative empiète notablement sur l’activité hospitalo-universitaire de la personne concernée.
+Art. 38 Information
+Le comité de direction et le rectorat peuvent en tout temps exiger du membre du corps professoral hospitalo-universitaire des informations complémentaires concernant l’exercice de ses
+autres activités lucratives.
+
+Section 3 Activités extérieures des membres du corps professoral hospitalo-universitaire à charge partielle
+Art. 39 Activités extérieures des membres du corps professoral hospitalo-universitaire à charge partielle
+1 Un membre du corps professoral hospitalo-universitaire à charge partielle ne peut pas exercer une activité extérieure incompatible avec sa fonction ou qui peut porter préjudice à
+l’accomplissement de ses devoirs.
+2 L’exercice de toute activité extérieure rémunérée doit être annoncé au décanat, au comité de direction et au rectorat, de même que toute modification intervenue dans son exercice.
+3 Lorsque cette activité est de nature médicale les conditions de l’article 89 du règlement des services médicaux s’appliquent.
+4 Les infrastructures des Hôpitaux et de l’Université ne peuvent pas être utilisées pour les besoins des activités extérieures, sauf autorisation préalable du doyen de l’unité principale,
+respectivement du président du comité de direction des Hôpitaux. Dans ces cas, les frais encourus sont facturés par les Hôpitaux et l’Université et doivent leur être remboursés.
+5 Le membre du corps professoral hospitalo-universitaire qui n’a pas acquitté les montants dus pour l’utilisation de l’infrastructure dans les délais doit verser un intérêt moratoire de 5%.
+Art. 40 Information
+Le comité de direction et le rectorat peuvent en tout temps exiger du membre du corps professoral hospitalo-universitaire des informations complémentaires concernant l’exercice de
+son activité extérieure.
+
+Section 4 Activités privées des membres du corps professoral hospitalo-universitaire
+Art. 41 Activités privées des membres du corps professoral hospitalo-universitaire
+1 L’activité privée effectuée au sein des Hôpitaux est soumise à la loi sur les établissements publics médicaux, du 19 septembre 1980, et au règlement concernant l’exercice de l’activité
+privée du corps médical.
+2 Les activités privées exercées au sein de l’unité principale sont régies par le règlement concernant l’exercice de l’activité privée au sein de la section de médecine dentaire.
+3 Au sein des Hôpitaux, le produit des expertises effectuées par les membres du corps professoral hospitalo-universitaire est soumis aux dispositions du règlement concernant
+l’exercice de l’activité privée du corps médical.
+
+Chapitre IX Sanctions disciplinaires
+Art. 42 Sanctions disciplinaires
+1 Les membres du corps professoral hospitalo-universitaire qui enfreignent leurs devoirs de service ou de fonction peuvent faire l’objet des sanctions prévues par la loi générale relative
+au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux du 4 décembre 1997, respectivement par le règlement sur le personnel de
+l’Université.
+2 La procédure est régie par les règles de l’établissement concerné par la violation des devoirs de service ou de fonction.
+
+Chapitre X Fin des rapports de service
+Art. 43 Résiliation des rapports de service par les établissements
+La résiliation des rapports de service des membres du corps professoral hospitalo-universitaire par les Hôpitaux et/ou l’Université est régie par les règles de l’établissement qui procède
+à la résiliation. La résiliation du mandat hospitalier entraîne automatiquement celle du mandat académique et vice versa. Demeurent réservées les dispositions de l’article 72, alinéas 2
+et 3, applicables par analogie.
+Art. 44 Résiliation des rapports de service par les membres du corps professoral hospitalo-universitaire
+Les membres du corps professoral hospitalo-universitaire peuvent résilier leurs rapports de service ou ne pas en demander le renouvellement; ils doivent en informer le doyen de l’unité
+principale et le président du comité de direction au moins un an à l’avance s’il s’agit d’un professeur médecin-chef de service ou d’un professeur ordinaire, et 6 mois à l’avance pour
+l’ensemble des autres membres du corps professoral hospitalo-universitaire. La résiliation du mandat hospitalier entraîne automatiquement celle du mandat académique et vice versa.
+Art. 45 Invalidité
+1 Le recteur de l’Université et le Conseil d’administration peuvent mettre fin aux rapports de service lorsqu’un membre du corps professoral hospitalo-universitaire n’est plus en mesure,
+pour des raisons de santé ou d’invalidité, de remplir les devoirs de sa fonction.
+2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser l’intéressé dans l’Université ou dans les établissements publics médicaux.
+Art. 46 Non-renouvellement
+La procédure de non-renouvellement et ses effets sont réglés au chapitre XVI du présent titre.
+
+Chapitre XI Contentieux
+Art. 47 Contentieux
+Le contentieux est régi par les règles de procédure de l’établissement qui rend la décision susceptible d’être attaquée.
+
+Chapitre XII Statut des membres du corps professoral hospitalo-universitaire
+Art. 48 Professeur ordinaire, médecin-chef de service
+1 Le professeur ordinaire, médecin-chef de service, est responsable dans les domaines qui lui sont attribués, au sein d’une subdivision de l’unité principale et des Hôpitaux, de la
+clinique, de l’enseignement, de la recherche et des tâches de gestion et d’organisation qui y sont liées. Ses activités médicales sont soumises au règlement des services médicaux.
+
+2 Il est nommé pour une première période de 4 ans au maximum; la nomination est renouvelable pour des périodes successives de 7 ans au maximum.
+3 Pendant la première année du premier mandat, chacune des parties peut mettre fin aux rapports de service moyennant un préavis de 6 mois.
+4 Dans la règle, il exerce sa fonction hospitalo-universitaire à temps plein.
+5 La fonction de professeur ordinaire ne peut être exercée à plus de 4/10 du temps plein au maximum. Elle peut être exercée à titre bénévole.
+Art. 49 Professeur associé, médecin-chef de service
+1 Le professeur associé, médecin-chef de service, est responsable dans un domaine spécifique, au sein d’une subdivision de l’unité principale et des Hôpitaux, de la clinique, de
+l’enseignement, de la recherche et des tâches de gestion et d’organisation qui y sont liées. Ses activités médicales sont soumises au règlement des services médicaux.
+2 Il est nommé pour une première période de 4 ans au maximum; la nomination est renouvelable pour des périodes successives de 5 ans au maximum.
+3 Pendant la première année du premier mandat, chacune des parties peut mette fin aux rapports de service moyennant un préavis de 6 mois.
+4 Dans la règle, il exerce sa fonction hospitalo-universitaire à temps plein.
+5 La fonction de professeur associé ne peut être exercée à plus de 3/10 du temps plein au maximum. Elle peut être exercée à titre bénévole.
+Art. 50 Professeur ordinaire, médecin adjoint agrégé, avec ou sans responsabilité d’unité
+1 Le professeur ordinaire, médecin adjoint agrégé avec ou sans responsabilité d’unité, est responsable dans un domaine spécifique, au sein d’une subdivision de l’unité principale et des
+Hôpitaux, de la clinique, de l’enseignement, de la recherche et des tâches de gestion et d’organisation qui y sont liées. Ses activités médicales sont soumises au règlement des
+services médicaux.
+2 Il est nommé pour une première période de 4 ans au maximum; la nomination est renouvelable pour des périodes successives de 7 ans au maximum.
+3 Dans la règle, il exerce sa fonction hospitalo-universitaire à temps plein.
+4 La fonction de professeur ordinaire ne peut être exercée à plus de 4/10 du temps plein au maximum. Elle peut être exercée à titre bénévole.
+Art. 51 Professeur associé, médecin adjoint agrégé, avec ou sans responsabilité d’unité
+1 Le professeur associé, médecin adjoint agrégé avec ou sans responsabilité d’unité, est responsable dans un domaine spécifique, au sein d’une subdivision de l’unité principale et des
+Hôpitaux, de la clinique, de l’enseignement, de la recherche et des tâches de gestion et d’organisation qui y sont liées. Ses activités médicales sont soumises au règlement des
+services médicaux.
+2 Il est nommé pour une première période de 4 ans au maximum; la nomination est renouvelable pour des périodes successives de 5 ans au maximum.
+3 Dans la règle, il exerce sa fonction hospitalo-universitaire à temps plein.
+4 La fonction de professeur associé ne peut être exercée à plus de 3/10 du temps plein au maximum. Elle peut être exercée à titre bénévole.
+Art. 52 Professeur ordinaire ou associé, médecin hospitalo-universitaire
+1 Le professeur ordinaire ou associé, médecin hospitalo-universitaire, est responsable dans les domaines qui lui sont attribués ou dans un domaine spécifique, au sein d’une
+subdivision de l’unité principale et des Hôpitaux, de l’enseignement, de la recherche et dans une moindre mesure des activités cliniques et/ou d’autres missions qui lui seraient confiées
+par le comité de direction des Hôpitaux. Ces dernièressont exercées au sein des Hôpitaux en conformité avec le règlement des services médicaux.
+2 Il est nommé pour une première période de 4 ans au maximum; la nomination est renouvelable pour des périodes successives de 5 ans au maximum pour les professeurs associés
+et de 7 ans au maximum pour les professeurs ordinaires.
+3 Dans la règle, il exerce sa fonction hospitalo-universitaire à temps plein.
+4 La fonction de médecin hospitalo-universitaire ne peut être exercée au sein des Hôpitaux à plus de 3/10 du temps plein au maximum pour un professeur associé et à plus de 4/10 du
+temps plein au maximum pour un professeur ordinaire. Elle peut être exercée à titre bénévole.
+Art. 53 Professeur titulaire, médecin hospitalo-universitaire
+1 Le professeur titulaire, médecin hospitalo-universitaire, est une personnalité nommée par appel, au sein d’une subdivision de l’unité principale et des Hôpitaux, pour y dispenser un
+enseignement et/ou participer à la recherche et exercer une activité hospitalière au sein des Hôpitaux en tant que médecin hospitalo-universitaire. Il pratique son activité principale en
+dehors de l’Université et des Hôpitaux. Son activité médicale est soumise au règlement des services médicaux.
+2 Sa nomination est liée à sa visibilité dans son domaine d’expertise et/ou à l’opportunité de tisser des liens avec d’autres institutions hospitalo-universitaires, les hôpitaux cantonaux ou
+les organismes internationaux.
+3 Il est nommé pour une première période de 4 ans au maximum; la nomination est renouvelable pour des périodes successives de 5 ans au maximum.
+4 Il exerce sa fonction hospitalo-universitaire à temps partiel.
+5 Ses fonctions de professeur titulaire, médecin hospitalo-universitaire, peuvent être exercées à titre bénévole.
+
+Chapitre XIII Autorité de nomination
+Art. 54 Autorité de nomination
+1 Le recteur et le conseil d’administration sont les autorités de nomination.
+2 Ils nomment et renouvellent les mandats des membres du corps professoral hospitalo-universitaire par un acte de nomination ou de renouvellement. Le cahier des charges est
+annexé à l’acte.
+
+Chapitre XIV Procédure de nomination
+Art. 55 Conditions générales
+Les candidats aux fonctions professorales doivent être titulaires d’un doctorat ou d’un titre jugé équivalent.
+
+Section 1 Procédure de nomination des professeurs ordinaires et des professeurs associés, hospitalo-universitaires
+Art. 56 Commission paritaire de prospective et de planification hospitalo-universitaire
+1 L’unité principale et les Hôpitaux instituent une commission paritaire de prospective et de planification hospitalo-universitaire chargée, lors de la vacance ou de la création d’un
+nouveau poste professoral hospitalo-universitaire :
+a) de faire le bilan du fonctionnement des structures concernées en identifiant les points forts et ceux nécessitant une amélioration en termes de soins, d’enseignement pré et
+post-gradué, de formation continue et de recherche;
+b) de se prononcer quant au positionnement hospitalo-universitaire des structures concernées, en tenant compte des interactions transversales entre services ainsi que des
+relations nationales et internationales avec une référence obligatoire aux collaborations lémaniques;
+c) de proposer des modifications structurelles visant à améliorer la performance clinique, académique et/ou médico-économique de la structure concernée;
+d) d’examiner le maintien, la création, la suppression ou la transformation des postes professoraux hospitalo-universitaires;
+e) de faire toute proposition ou concertation utile à l’amélioration de la coopération entre les deux institutions.
+2 Chaque rapport de la commission est soumis, muni du préavis du collège des professeurs ordinaires, pour approbation au rectorat et au conseil d’administration.
+3 Mis à part les objectifs généraux énumérés, la commission se charge d’étudier des objectifs spécifiques sur mandat écrit du président du comité de direction et du doyen de l’unité
+principale.
+4 La commission est composée de membres permanents et temporaires. La désignation des membres permanents visés à l’alinéa 5, lettres b et d, fait l’objet de l’approbation du
+rectorat et du conseil d’administration.
+5 Les membres permanents sont les suivants :
+a) le président du comité de direction;
+b) 3 autres membres du comité de direction, dont le directeur médical;
+c) le doyen de l’unité principale;
+d) 3 autres membres du décanat;
+e) le président de l’Association des médecins adjoints des Hôpitaux ou son délégué;
+f) le président de la section de médecine clinique;
+g) le président de l’Association des médecins de Genève ou son délégué.
+6 La commission est co-présidée par le président du comité de direction des Hôpitaux et par le doyen de l’unité principale.
+7 La commission peut mandater des groupes de travail ad hoc par discipline, chaque fois que cela s’avère nécessaire.
+8 La commission peut également inclure sans droit de vote, et au titre de membres temporaires, 1 à 3 représentants d’autres institutions hospitalo-universitaires, nommés par le
+président du comité de direction et le doyen de l’unité principale.
+9 La commission se réunit en séance ordinaire au moins une fois par trimestre. La présidence peut la convoquer en séance extraordinaire. Un bureau de la commission est chargé du
+travail préparatoire des séances ordinaires.
+Art. 57 Mise au concours
+Un poste professoral hospitalo-universitaire peut être mis au concours :
+
+a) s’il est proposé par le décanat et le comité de direction sur proposition du collège des professeurs ordinaires, à condition qu’il soit prévu par le rapport de la commission
+paritaire de prospective et de planification hospitalo-universitaire. Cette mise au concours doit être approuvée par le rectorat et par le président du conseil d’administration;
+b) s’il est proposé de concert par le rectorat et le président du conseil d’administration en accord avec le doyen de l’unité principale et le président du comité de direction.
+Art. 58 Ouverture de la procédure de nomination
+1 La procédure de nomination s’ouvre par une inscription publique.
+2 Exceptionnellement, la procédure de nomination d’un professeur ordinaire ou d’un professeur associé peut s’ouvrir par voie d’appel selon les conditions définies à l’article 64.
+3 La nomination à une fonction de professeur ordinaire, médecin-adjoint agrégé avec ou sans responsabilité d’unité, ne peut avoir lieu au sein d’un service clinique que lorsque le chef
+de service du service concerné est déjà professeur ordinaire.
+4 La fonction de professeur ordinaire peut également être pourvue par une décision de promotion conformément à l’article 66, alinéa 1.
+5 La fonction de professeur associé peut également être pourvue par une décision de promotion conformément à l’article 66, alinéa 2.
+Art. 59 Commission de nomination
+1 Lors de l’ouverture d’une procédure de nomination, une commission de nomination composée comme suit est mise sur pied :
+a) membres avec droit de vote :
+– 3 membres du collège des professeurs ordinaires proposés par celui‑ci,
+– le doyen de l’unité principale ou son représentant ayant un rang de professeur ordinaire à l’unité principale,
+– 1 membre de la direction des Hôpitaux désigné par le président du comité de direction,
+– 1 membre de l’Association des médecins de Genève désigné par celle-ci,
+– 1 des professeurs de la commission paritaire de prospective et de planification hospitalo-universitaire proposé par celle-ci,
+– 1 membre du conseil d’administration désigné par le président du conseil d’administration, sur proposition du président du comité de direction;
+b) sans droit de vote : 2 experts extérieurs aux 2 institutions hospitalo-universitaires, dont l’un au moins est issu d’une université étrangère, désignés par le rectorat sur
+proposition du doyen de l’unité principale et du président du comité de direction. L’un des 2 experts est en principe membre du sexe sous représenté.
+2 La moitié des membres de la commission doit œuvrer au sein des Hôpitaux. De plus, la commission doit inclure parmi ses membres avec droit de vote, au moins 1 membre du sexe
+sous représenté.
+3 La composition de la commission de nomination est approuvée par le rectorat et par le président du comité de direction des Hôpitaux.
+4 La commission est présidée par le doyen de l’unité principale ou par un des professeurs ordinaires de l’unité principale désigné par lui et par le président du comité de direction. Elle
+travaille dans le cadre du mandat préalablement fixé par la commission de prospective et de planification hospitalo-universitaire.
+5 Lors d’une procédure ouverte par inscription publique, le représentant de la délégation à l’égalité des chances entre femmes et hommes participe en tout temps à l’examen des
+candidatures.
+Art. 60 Examen et proposition de nomination
+1 La commission examine tous les dossiers de candidature remplissant les conditions formelles de l’inscription. Un candidat qui ne remplit pas ces conditions est informé, dans les
+meilleurs délais, du motif de son irrecevabilité. Celle-ci ne produit pas d’effet si elle peut être immédiatement levée.
+2 La commission sollicite l’avis des collaborateurs de l’enseignement et de la recherche, et des étudiants sur les aptitudes pédagogiques des candidats et les mentionne dans son
+rapport final.
+3 L’examen des candidatures est effectué sur la base des critères suivants qui doivent être explicitement abordés dans le rapport final :
+a) adéquation du dossier de candidature avec le cahier des charges du poste concerné;
+b) compétences cliniques;
+c) aptitudes à l’enseignement pré et post-gradué;
+d) aptitude à la recherche;
+e) capacités de management, de gestion et d’administration;
+f) visibilité dans le domaine concerné pour contribuer au rayonnement des deux institutions.
+4 Dans la règle, le rapport final de la commission propose 2 candidatures rangées par ordre de préférence. La proposition d’une seule candidature n’est autorisée qu’à titre
+exceptionnel et sur la base de justes motifs.
+5 Les experts ne participent pas au vote mais rédigent un rapport indépendant.
+6 La commission soumet le rapport final, accompagné des rapports des experts, et des préavis du doyen de l’unité principale et du président du comité de direction, au collège des
+professeurs ordinaires.
+7 Le collège des professeurs ordinaires préavise la proposition. Ce préavis est sanctionné par un vote à bulletin secret.
+Art. 61 Examen par le rectorat et par le conseil d’administration
+1 Le dossier complet de la procédure de nomination, contenant obligatoirement le rapport de la commission de nomination, les rapports indépendants des experts extérieurs, le préavis
+du collège des professeurs ordinaires, les positions du décanat et du comité de direction ainsi que le cahier des charges, est transmis au rectorat pour examen et décision du recteur
+ainsi qu’au conseil d’administration pour examen et décision.
+2 Ensemble, ils s’assurent :
+a) que la procédure s’est déroulée conformément aux exigences du présent règlement;
+b) qu’une attention suffisante a été accordée aux critères visés à l’article 60, alinéa 3.
+3 Avant de se prononcer sur la proposition de nomination, le rectorat et le conseil d’administration peuvent inviter le doyen de l’unité principale et le président du comité de direction à
+procéder à toute démarche qui leur semble utile pour compléter les conclusions du rapport de nomination.
+Art. 62 Information aux candidats
+Le président du conseil d’administration et le recteur de l’Université informent les candidats qui remplissent les conditions formelles :
+a) de l’issue de leur candidature;
+b) du nom de la personne retenue.
+Art. 63 Décision du recteur et du conseil d’administration
+1 Si le recteur et le conseil d’administration approuvent la candidature rangée en première position, ils procèdent à la nomination.
+2 Si le recteur et le conseil d’administration n’approuvent pas la candidature rangée en première position, le candidat rangé en seconde position peut être nommé après consultation du
+décanat et du comité de direction.
+3 Si aucun des 2 candidats n’est retenu d’un commun accord par le recteur et le conseil d’administration, la suspension de la procédure de nomination dans l’attente d’une nouvelle
+proposition de nomination, ou la clôture de la procédure de nomination sont prononcées, après consultation du décanat et du comité de direction.
+4 En cas de divergence persistante entre le recteur et le conseil d’administration, une commission de coordination et d’arbitrage est mandatée par le recteur et le conseil
+d’administration.
+5 La commission de coordination et d’arbitrage est composée :
+a) du président de l’académie suisse des sciences médicales qui la préside;
+b) du recteur de l’Université;
+c) du doyen de l’unité principale;
+d) des 2 secrétaires généraux des départements chargés de l’instruction publique et de la santé;
+e) du président du comité de direction des Hôpitaux;
+f) du directeur médical des Hôpitaux.
+6 La commission s’organise librement. Elle se détermine par un vote sur la candidature à proposer. Le recteur et le conseil d'administration entérinent cette proposition par la
+nomination du candidat.
+Art. 64 Appel
+1 Avec l’approbation du conseil d’administration et du rectorat, la procédure de nomination pour un professeur ordinaire ou un professeur associé peut exceptionnellementavoir lieu par
+voie d’appel. L’une des 3 conditions suivantes doit être réalisée :
+a) les Hôpitaux et l’Université entendent s’assurer la collaboration en tant que professeur ordinaire ou associé hospitalo-universitaire d’une personnalité qui s’est particulièrement
+distinguée dans son domaine de compétence clinique;
+b) la procédure permet de favoriser la promotion du sexe sous-représenté en vue de donner la préférence à la personne qui appartient à celui-ci;
+c) la procédure de nomination préalablement tentée s’est soldée par un échec.
+2 La proposition de nomination doit obtenir, en cas d’appel, l’approbation à la majorité des deux tiers des votants du collège des professeurs ordinaires de l’unité principale, siégeant
+avec un quorum des deux tiers de ses membres.
+3 Si le quorum n’est pas atteint, le rectorat et le comité de direction peuvent exceptionnellement autoriser l’organisation d’un vote par correspondance ou par voie électronique à la
+condition que la proposition ait été préalablement débattue au collège des professeurs ordinaires. Dans ce cas, les règles d’un quorum de deux tiers des membres du collège, et d’une
+majorité des deux tiers des votants restent applicables.
+4 Les articles 59, 60 et 61 sont applicables par analogie.
+5 Le recteur et le conseil d’administration procèdent à la nomination. L’article 63, alinéa 3, est applicable par analogie.
+
+Section 2 Procédure de nomination des professeurs titulaires
+Art. 65 Professeur titulaire hospitalo-universitaire
+1 Les professeurs titulaires hospitalo-universitaires sont nommés par voie d’appel conformément à l’article 64 appliqué par analogie.
+2 La proposition de nomination doit obtenir l’approbation à la majorité des deux tiers des votants du collège des professeurs ordinaires de l’unité principale.
+3 Les articles 59, 60, alinéas 2, 3, 5 et 6, et 61 sont applicables par analogie.
+4 Le recteur et le conseil d’administration procèdent à la nomination. L’article 63, alinéa 3, est applicable par analogie.
+
+Chapitre XV Promotion des professeurs associés hospitalo-universitaires à la fonction de professeur
+ordinaire hospitalo-universitaire
+Art. 66 Conditions
+1 Une procédure de promotion à l’ordinariat pour un professeur associé , médecin adjoint agrégé avec ou sans responsabilité d’unité, est possible pour autant que le chef du service
+concerné soit déjà professeur ordinaire.
+2 Une fois le premier mandat d’un professeur associé hospitalo-universitaire accompli et sur proposition du décanat et du comité de direction, le collège des professeurs ordinaires peut
+proposer au rectorat et au conseil d’administration, à la majorité des deux tiers des votants, siégeant avec un quorum des deux tiers de ses membres, sa promotion en qualité de
+professeur ordinaire hospitalo-universitaire.
+3 Si le quorum n’est pas atteint, le rectorat et le comité de direction, peuvent exceptionnellement autoriser l’organisation d’un vote par correspondance ou par voie électronique à la
+condition que la proposition ait été préalablement débattue au collège des professeurs ordinaires. Dans ce cas, les règles d’un quorum de deux tiers des membres du collège, et d’une
+majorité des deux tiers des votants restent applicables.
+4 Les articles 59, 60, alinéas 2, 3, 5 et 6, et 61 sont applicables par analogie à la procédure de promotion.
+5 Le recteur et le conseil d’administration procèdent à la nomination. L’article 63, alinéa 3, est applicable par analogie.
+
+Chapitre XVI Procédure de renouvellement et de non-renouvellement de mandat du corps professoral
+hospitalo-universitaire
+Art. 67 Conditions
+1 Le renouvellement est subordonné aux conditions suivantes :
+a) que le membre du corps professoral hospitalo-universitaire assume à satisfaction les tâches hospitalières qui lui ont été confiées y inclus les activités de gestion administrative
+et des ressources humaines conformément aux exigences de la fonction;
+b) que les aptitudes pédagogiques, scientifiques, d’organisation et de gestion hospitalo-universitaires correspondent aux exigences de la fonction;
 c) que le membre du corps professoral hospitalo-universitaire soit en mesure de continuer son activité hospitalo-universitaire compte tenu du taux et de la nature de sa charge;
-d) qu’en cas de financement assuré par des fonds privés celui-ci puisse couvrir le mandat renouvelé.
+d) que les activités accessoires, les activités extérieures et l’activité privée qu’exerce le membre du corps professoral hospitalo-universitaire soient compatibles avec l’exercice de
+son mandat et ne portent pas préjudice à l’accomplissement de sa charge hospitalo-universitaire;
+e) que l’exercice de la fonction s’accompagne d’une activité de perfectionnement clinique, pédagogique et scientifique.
 2 Une décision de ne pas renouveler un mandat doit être fondée sur un grief ou une carence au sens de l’alinéa 1.
-Art. 10 Commission de renouvellement ou de non-renouvellement
-1 L’UPER de médecine désigne pour une durée renouvelable de 4 ans au maximum une commission de renouvellement ou de non-renouvellement des mandats des membres du corps
-professoral.
-2 La commission est constituée de membres du corps professoral. Elle comprend au moins un membre du décanat de l’UPER de médecine et un représentant des Hôpitaux
-universitaires de Genève. Sa composition est approuvée par le doyen de l’UPER de médecine et par le président du comité de direction des Hôpitaux universitaires de Genève.
-Art. 11 Examen par la commission
-1 La commission formule les propositions de renouvellement ou de non‑renouvellement des mandats des professeurs ordinaires et des professeurs associés.
-2 La commission examine lors de chaque renouvellement le rapport établi par le membre du corps professoral qui rend compte de ses activités d’enseignement et de recherche, des
-évaluations qui y sont liées, de ses activités cliniques et des tâches administratives et de gestion qui lui sont confiées, compte tenu du cahier des charges en vigueur au moment du
-renouvellement ou du non-renouvellement.
+Art. 68 Commission hospitalo-universitaire de renouvellement
+1 Pour les membres du corps professoral hospitalo-universitaire, le renouvellement est évalué par une commission permanente incluant :
+a) le doyen de l’unité principale;
+b) le président du comité de direction des Hôpitaux;
+c) 2 membres professeurs ordinaires désignés de concert par le président du comité de direction et par le doyen de l’unité principale parmi les professeurs de la section de
+médecine clinique, pour une durée de 4 ans, renouvelable;
+d) le président de la section de médecine clinique.
+2 Les présidents de la section de médecine dentaire et de médecine fondamentale sont consultés pour les professeurs ordinaires ou associés, médecins hospitalo-universitaires visés
+à l’article 51.
+3 La commission est présidée par le doyen de l’unité principale. Le choix des 2 membres visés à l’alinéa 1, lettre c, doit être avalisé par le rectorat et par le conseil d’administration.
+Art. 69 Examen par la commission
+1 La commission formule les propositions de renouvellement ou de non- renouvellement des mandats des membres du corps professoral hospitalo-universitaire.
+2 La commission examine lors de chaque renouvellement le rapport établi par le membre du corps professoral hospitalo-universitaire qui rend compte de ses activités hospitalières,
+d’enseignement et de recherche, des évaluations qui y sont liées et des tâches administratives qui lui sont confiées (activités de gestion administrative et de gestion des ressources
+humaines), compte tenu de son cahier des charges en vigueur. Elle examine également le cahier des charges. Le rapport mentionne également les activités accessoires, les activités
+privées, les activités extérieures, et les autres activités lucratives, qu’il a été amené à exercer en cours de mandat.
 3 La commission peut entendre les candidats au renouvellement. Elle peut proposer des modifications de leur cahier des charges.
-Art. 12 Procédure
-1 Lors du premier renouvellement d’un mandat de professeur ordinaire ou de professeur associé, la commission peut associer à ses travaux, avec voix consultative, d'autres membres
-du corps professoral; elle sollicite l'avis des collaborateurs de l'enseignement et de la recherche, des membres du personnel administratif et technique, et des étudiants. L'avis des 3
-corps est joint à son rapport.
-2 Les propositions de renouvellement de mandat sont obligatoirement soumises au vote à bulletin secret du collège des professeurs ordinaires avant décision du recteur prise en
-concertation avec le président du conseil d’administration des Hôpitaux universitaires de Genève.
-3 Lorsque les conditions de renouvellement ne lui paraissent pas toutes remplies, la commission doit entendre le membre du corps professoral concerné.
-4 Une proposition de la commission de ne pas renouveler un mandat de professeur ordinaire ou associé est obligatoirement soumise au vote au bulletin secret du collège des
-professeurs ordinaires siégeant avec un quorum des deux tiers de ses membres.
-5 Si le quorum n’est pas atteint, le rectorat peut exceptionnellement autoriser l’organisation d’un vote par correspondance ou par voie électronique à la condition que la proposition ait
-été préalablement débattue au collège des professeurs ordinaires. Dans ce cas, le quorum de deux tiers des membres du collège reste applicable.
-6 Le comité de direction des Hôpitaux universitaires de Genève formule un préavis. Les conclusions de la procédure d'appréciation hospitalo-universitaire font partie du dossier.
-Art. 13 Notification
-1 Une décision de non-renouvellement du mandat doit être signifiée à l’intéressé par le recteur après concertation avec le président du conseil d’administration des Hôpitaux
-universitaires de Genèveau moins 1 an avant son terme s’il s’agit d’un professeur ordinaire, et 6 mois s’il s’agit d’un professeur associé.
-2 Si le délai prévu à l'alinéa 1 n'a pas été observé, le membre du corps professoral non renouvelé dans ses fonctions peut revendiquer une prolongation des rapports de service dans la
+4 Le directeur médical établit un rapport à l’attention du président du comité de direction sur les activités cliniques du membre concerné du corps professoral hospitalo-universitaire.
+Art. 70 Procédure
+1 Lors du premier renouvellement d’un mandat de professeur ordinaire, associé ou titulaire hospitalo-universitaire, la commission sollicite l’avis des collaborateurs de l’enseignement et
+de la recherche, des membres du personnel administratif et technique, et des étudiants. L’avis des 3 corps est joint à son rapport.
+2 Les propositions de renouvellement de mandat sont obligatoirement soumises au vote à bulletin secret du collège des professeurs ordinaires de l’unité principale avant décision du
+recteur et du conseil d’administration.
+3 Lorsque les conditions de renouvellement ne lui paraissent pas toutes remplies, la commission doit entendre le membre du corps hospitalo-universitaire concerné.
+4 Une proposition de la commission de ne pas renouveler un mandat de professeur ordinaire ou associé hospitalo-universitaire est obligatoirement soumise au vote au bulletin secret
+du collège des professeurs ordinaires de l’unité principale siégeant avec un quorum des deux tiers de ses membres. L’exigence du quorum n’est pas requise pour les propositions de
+non-renouvellement d’un mandat de professeur titulaire hospitalo-universitaire.
+5 Si le quorum n’est pas atteint, le rectorat et le comité de direction peuvent exceptionnellement autoriser l’organisation d’un vote par correspondance ou par voie électronique à la
+condition que la proposition ait été préalablement débattue au collège des professeurs ordinaires. Dans ce cas, le quorum des deux tiers des membres du collège reste applicable.
+Art. 71 Décision et notification
+1 Le résultat du vote du collège des professeurs ordinaires de l’unité principale est transmis au recteur et au conseil d’administration pour décision.
+2 Une décision de non-renouvellement du mandat doit être signifiée à l’intéressé au moins 1 an avant son terme s’il s’agit d’un professeur ordinaire, et 6 mois s’il s’agit d’un professeur
+associé, ou d’un professeur titulaire.
+3 Si le délai prévu à l’alinéa 2 n’a pas été observé, le membre du corps professoral non renouvelé dans ses fonctions peut revendiquer une prolongation des rapports de service, dans la
 mesure nécessaire au respect du délai de notification.
-Art. 14 Renouvellement conditionnel
+Art. 72 Effets de la décision de non-renouvellement
+1 Pour le professeur ordinaire ou associé, médecin-chef de service, le non-renouvellement du mandat professoral entraîne d’office le non-renouvellement du mandat hospitalier
+correspondant. Le non-renouvellement du mandat hospitalier entraîne d’office le non-renouvellement du mandat professoral correspondant.
+2 Pour le professeur ordinaire ou associé, médecin-adjoint agrégé avec ou sans responsabilité d’unité, le non-renouvellement du mandat hospitalo-universitaire lié à la perte de l’activité
+professorale n’entraîne pas d’office celle de l’exercice des fonctions hospitalières. L’intéressé conserve alors une fonction hospitalière de médecin-adjoint sans responsabilité d’unité
+selon le règlement des services médicaux. En revanche, le non-renouvellement de son mandat hospitalo-universitaire lié à la perte de son activité hospitalière entraîne, dans la règle, le
+non-renouvellement du mandat académique.
+3 Pour les autres catégories de membres du corps professoral hospitalo-universitaire, le non-renouvellement du mandat hospitalo-universitaire lié à la perte de l’activité professorale ou
+à la perte de l’activité hospitalière n’entraîne pas d’office d’effet sur leur activité dans l’autre institution. Chacune des institutions détermine s’il peut conserver ou non son statut auprès
+d’elle pour la part de l’activité à laquelle il n’a pas été mis fin.
+Art. 73 Renouvellement conditionnel
 1 Lorsqu’il ressort de la procédure de renouvellement que des difficultés ou des lacunes sont apparues au cours du mandat antérieur, et qu’elles pourraient être surmontées à brefs
-délais, le recteur de l’université, sur proposition du doyen de l’UPER de médecine et du président du comité de direction des Hôpitaux universitaires de Genève et après concertation
-avec le président du conseil d’administration des Hôpitaux universitaires de Genève, peut prendre une décision de renouvellement conditionnel pour une période inférieure à la durée du
-mandat.
-2 Dans ce cas, la commission procède à un nouvel examen après 1 an et propose de confirmer le professeur pour le terme ordinaire de son mandat académique ou de renoncer
-définitivement au renouvellement en tenant compte des délais fixés par le règlement sur le personnel de l’université. Cette décision est par la suite soumise pour approbation au recteur
-de l’Université qui consulte le président du conseil d’administration des Hôpitaux universitaires de Genève.
+délais, le recteur et le conseil d’administration, sur proposition du doyen de l’unité principale et du président du comité de direction, peuvent prendre une décision de renouvellement
+conditionnel pour une période inférieure à la durée du mandat.
+2 Dans ce cas, la commission procède à un nouvel examen après 1 an et propose de confirmer le professeur pour le terme ordinaire de son mandat hospitalo-universitaire ou de
+renoncer définitivement au renouvellement en tenant compte des délais fixés par l’article 71. L’avis de la commission est par la suite soumis au recteur et au conseil d’administration
+pour décision.
 
-Chapitre IV Dispositions applicables aux membres du corps des collaborateurs de l’enseignement et de la
-recherche hospitalo-universitaires
-Art. 15 Autorité de nomination
-1 Le rectorat est l’autorité de nomination.
-2 Cette compétence est déléguée au décanat de l’UPER de médecine s’agissant de la nomination des maîtres assistants, des post-doctorants, des assistants, des auxiliaires de
-recherche et d’enseignement et des chercheurs invités. L’autorité de nomination nomme et renouvelle les mandats des membres du corps des collaborateurs de l’enseignement et de la
-recherche par un acte de nomination. Le cahier des charges est signé par l’intéressé et annexé à l’acte.
+Chapitre XVII Traitement des membres du corps professoral hospitalo-universitaire
+Art. 74 Champ d’application
+1 Le présent chapitre fixe les traitements et indemnités des membres du corps professoral hospitalo-universitaire.
+2 Sont applicables, pour le surplus, les dispositions de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des
+établissements hospitaliers, du 21 décembre 1973.
+Art. 75 Echelle des traitements
+Le traitement des membres du corps professoral hospitalo-universitaire, en lien avec la combinaison de leurs fonctions hospitalières et universitaires, en particulier les catégories et les
+classes de traitement, est fixé selon les dispositions suivantes :
+pour la partie académique du mandat :
+Classe Position
+a) professeur ordinaire
 
-Art. 16 Procédures de nomination, de renouvellement,
-de non‑renouvellement, de prolongation ou de promotion
-Les dispositions du règlement sur le personnel de l’université concernant les procédures de nomination, de renouvellement, de non-renouvellement, de prolongation ou de promotion
-des membres du corps des collaborateurs de l’enseignement et de la recherche de l’université sont applicables aux membres du corps des collaborateurs de l’enseignement et de la
-recherche de l’UPER de médecine qui exercent simultanément une fonction hospitalière dans les Hôpitaux universitaires de Genève.
+30
 
-Chapitre V Traitements des médecins des établissements publics médicaux qui exercent simultanément
-des fonctions à l’université
-Art. 17 Fonctions et rangement
-Les combinaisons de fonctions hospitalières et universitaires et leur rangement dans les catégories correspondantes sont fixées par l’article 21.
-Art. 18 Echelle des traitements
-Dans les autres subdivisions de l’UPER de médecine, ou lorsque les tâches hospitalières ne comportent pas de soins aux malades, les traitements des médecins-enseignants sont
-rangés dans les catégories 2 et 3 visées à l’article 22.
-Art. 19 Charges salariales
-Les traitements cités à l’article 18, les annuités, les charges sociales et autres prestations, prévues par les dispositions de la loi, sont pris en charge par les établissements publics
-médicaux d’une part et l’université d’autre part, selon les proportions déterminées à l’article 22.
-Art. 20 Caisse de prévoyance
-Les membres du corps enseignant universitaire qui exercent simultanément des fonctions hospitalières sont affiliés à la caisse de prévoyance du personnel enseignant de l'instruction
-publique et des fonctionnaires de l'administration du canton de Genève (CIA) et à la caisse de prévoyance du personnel des établissements publics médicaux du canton de Genève
-(CEH), pour les parts de leurs traitements afférant à chacun de ces employeurs.
-Art. 21 Combinaisons des fonctions
-Catégories
+0 à 22
 
-Fonctions hospitalières
+b) professeur associé
 
-Fonctions universitaires
+25
 
-1.1.1. à 1.1.2.
+0 à 22
 
-(1 ou 2 h)
+c) professeur titulaire
 
-1.2.1. à 1.2.2. Médecin adjoint A
+23
 
-Chargé de cours 3
+0 à 22
 
-(1 ou 2 h)
+pour la partie hospitalière du mandat :
+Classe Position
+d) médecin chef de service
 
-2.1.1. à 2.1.2. Médecin responsable d’unité ou adjoint de division Chargé de cours 3
+30
 
-(1 ou 2 h)
+0 à 22
 
-2.2.1. à 2.2.2. Médecin responsable d’unité ou adjoint de division Chargé de cours 4
+e) médecin adjoint agrégé avec responsabilité d’unité
 
-(1 ou 2 h)
+28
 
-2.3.1. —
+0 à 22
 
-Médecin responsable d’unité ou adjoint de division Professeur associé
+f) médecin adjoint agrégé sans responsabilité d’unité
 
-2.4.1. à 2.4.2. Médecin chef adjoint de clinique ou d’institut
+27
 
-Chargé de cours 3
+0 à 22
 
-(1 ou 2 h)
+g) médecin hospitalo-universitaire
 
-2.5.1. à 2.5.2. Médecin chef adjoint de clinique ou d’institut
+23/25/30 0 à 22
 
-Chargé de cours 4
+Art. 76 Prises en charge
+Les traitements visés à l’article 75, les annuités, les charges sociales et autres prestations prévues par les divers lois et règlements applicables pour ce qui a trait à leurs fonctions à
+l’Université ou aux Hôpitaux, selon l’article 3, alinéa 2, sont pris en charge par l’Université d’une part et par les Hôpitaux d’autre part, selon la part incombant à chacun.
+Art. 77 Caisses de prévoyances
+Les membres du corps professoral hospitalo-universitaire sont affiliés à la CIA et à la CEH pour les parts de leurs traitements afférant à chacun de ces employeurs.
 
-(1 ou 2 h)
-
-2.6.1. —
-
-Professeur associé
-
-Médecin chef adjoint de clinique ou d’institut
-
-3.1.1. à 3.1.2. Médecin chef de division
-
-Chargé de cours 3
-
-(1 ou 2 h)
-
-3.2.1. à 3.2.2. Médecin chef de division
-
-Chargé de cours 4
-
-(1 ou 2 h)
-
-3.3.1. —
-
-Médecin chef de division
-
-Professeur associé
-
-3.4.1. —
-
-Médecin chef de division
-
-Professeur ordinaire
-
-4.1.1. à 4.1.2. Médecin chef de centre
-
-Chargé de cours 3
-
-(1 ou 2 h)
-
-4.2.1. à 4.2.2. Médecin chef de centre
-
-Chargé de cours 4
-
-(1 ou 2 h)
-
-4.3.1. —
-
-Médecin chef de centre
-
-Professeur associé
-
-4.4.1. —
-
-Médecin chef de centre
-
-Professeur ordinaire
-
-5.1.1. à 5.1.2. Médecin chef de clinique ou d’institut
-
-Chargé de cours 4
-
-5.2.1. —
-
-Médecin chef de clinique ou d’institut
-
-5.3.1. à 5.3.4. Médecin chef de clinique ou d’institut
-
-Professeur ordinaire
-
-Art. 22 Traitements globaux et répartition des charges salariales
-Catégories
-
-Bases de calculs
-Etablissements hospitaliers
-
-1
-
-Coefficient 2
-
-Université
-
-Cl. + Niv. 3 Coefficient 4 Cl. + Niv. 5
-
-1.1.1.
-
-cl. 25-1 = cl. 24 24.0 à 24.22
-
-1/12
-
-20.0 à 20.22
-
-1.1.2.
-
-cl. 25-1 = cl. 24 24.0 à 24.22
-
-2/12
-
-20.0 à 20.22
-
-1.2.1.
-
-cl. 27-1 = cl. 26 26.0 à 26.22
-
-1/10
-
-23.22
-
-1.2.2.
-
-cl. 27-1 = cl. 26 26.0 à 26.22
-
-2/10
-
-23.22
-
-2.1.1.
-
-cl. 28-1 = cl. 27 27.0 à 27.22
-
-1/10
-
-23.22
-
-2.1.2.
-
-cl. 28-1 = cl. 27 27.0 à 27.22
-
-2/10
-
-23.22
-
-2.2.1.
-
-cl. 28-1 = cl. 27 27.0 à 27.22
-
-1/8
-
-23.22
-
-2.2.2.
-
-cl. 28-1 = cl. 27 27.0 à 27.22
-
-2/8
-
-23.22
-
-2.3.1.
-
-cl. 28-2 = cl. 26 26.2 à 26.22
-
-3/10
-
-25.0 à 25.22
-
-2.4.1.
-
-cl. 29-1 = cl. 28 28.0 à 28.22
-
-1/10
-
-23.22
-
-2.4.2.
-
-cl. 29-1 = cl. 28 28.0 à 28.22
-
-2/10
-
-23.22
-
-2.5.1.
-
-cl. 29-1 = cl. 28 28.0 à 28.22
-
-1/8
-
-23.22
-
-2.5.2.
-
-cl. 29-1 = cl. 28 28.0 à 28.22
-
-2/8
-
-23.22
-
-2.6.1.
-
-cl. 27-2 = cl. 27 27.2 à 27.22
-
-3/10
-
-25.0 à 25.22
-
-3.1.1.
-
-cl. 29-1 = cl. 28 28.4 à 28.22
-
-1/10
-
-23.22
-
-3.1.2.
-
-cl. 29-1 = cl. 28 28.4 à 28.22
-
-2/10
-
-23.22
-
-3.2.1.
-
-cl. 29-1 = cl. 28 28.4 à 28.22
-
-1/8
-
-23.22
-
-3.2.2.
-
-cl. 29-1 = cl. 28 28.4 à 28.22
-
-2/8
-
-23.22
-
-(1 ou 2 h)
-
-3.3.1.
-
-cl. 29-1 = cl. 28 28.4 à 28.22
-
-3/10
-
-25.0 à 25.22
-
-3.4.1.
-
-cl. 29-3 = cl. 26 26.4 à 26.22
-
-4/10
-
-30.0 à 30.22
-
-4.1.1.
-
-cl. 29-1 = cl. 28 28.6 à 28.22
-
-1/10
-
-23.22
-
-4.1.2.
-
-cl. 29-1 = cl. 28 28.6 à 28.22
-
-2/10
-
-23.22
-
-4.2.1.
-
-cl. 29-1 = cl. 28 28.6 à 28.22
-
-1/8
-
-23.22
-
-4.2.2.
-
-cl. 29-1 = cl. 28 28.6 à 28.22
-
-2/8
-
-23.22
-
-4.3.1.
-
-cl. 29-3 = cl. 26 26.8 à 26.22
-
-4/10
-
-25.0 à 25.22
-
-4.4.1.
-
-cl. 29-3 = cl. 26 26.6 à 26.22
-
-5/10
-
-30.0 à 30.22
-
-5.1.1.
-
-cl. 31-1 = cl. 30
-
-30.22
-
-1/8
-
-23.22
-
-5.1.2.
-
-cl. 31-1 = cl. 30
-
-30.22
-
-2/8
-
-23.22
-
-5.2.1.
-
-cl. 31-3 = cl. 28
-
-28.22
-
-4/10
-
-25.4 à 25.22
-
-5.3.1.
-
-cl. 31-3 = cl. 28
-
-28.22
-
-4/10
-
-30.0 à 30.22
-
-5.3.2.
-
-cl. 31-3 = cl. 28
-
-28.22
-
-5/10
-
-30.0 à 30.22
-
-5.3.3.
-
-cl. 31-3 = cl. 28
-
-28.22
-
-6/10
-
-30.0 à 30.22
-
-5.3.4.
-
-cl. 31-3 = cl. 28
-
-28.22
-
-7/10
-
-30.0 à 30.22
-
-N.B. – Les classes et niveaux de traitement des colonnes 2, 3 et 5 se réfèrent à l’article 2 de la loi concernant le traitement et les diverses prestations alloués aux membres du
-personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers(2), du 21 décembre 1973.
-
-Chapitre VI Dispositions finales et transitoires
-Art. 23 Entrée en vigueur
-Le présent règlement entre en vigueur simultanément à la loi sur l’université, du 13 juin 2008.
+Titre III Dispositions finales et transitoires
+Art. 78 Clause abrogatoire
+Le règlement sur le personnel hospitalo-universitaire, du 9 mars 2009, est abrogé.
+Art. 79 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
+Art. 80 Dispositions transitoires concernant les rapports de service existants et les procédures en cours
+1 Les membres du corps professoral hospitalo-universitaire nommés sous l'empire de l'ancien droit sont soumis aux dispositions du présent règlement dès son entrée en vigueur.
+2 En matière de rapports de service existants, le présent règlement est applicable aux procédures en cours au moment de son entrée en vigueur.
+3 En fonction de l'état d'avancement d’une procédure de nomination, de renouvellement, de non-renouvellement ou de promotion d’un membre du corps professoral hospitalouniversitaire, le recteur et le conseil d'administration peuvent autoriser le déroulement de l'une ou l'autre des étapes selon l'ancienne procédure pour autant que cela ne porte pas
+préjudice aux intérêts de l'Université et des Hôpitaux.
+4 Les procédures de résiliation des rapports de service, de même que les procédures disciplinaires engagées contre des membres du corps professoral hospitalo-universitaire avant
+l'entrée en vigueur du présent règlement sont traitées conformément aux dispositions de l'ancien droit.
 
 RSG
 
@@ -623,22 +693,12 @@ Intitulé
 
 C 1 30.15
 
-R sur le personnel hospitalo‑universitaire
+R sur la collaboration hospitalo-universitaire et le statut du corps professoral
+
+Modification : néant
 
 Date d'adoption
+19.01.2011
 
 Entrée en vigueur
-
-09.03.2009
-
-17.03.2009
-
-18.05.2010
-31.08.2010
-
-18.05.2010
-31.08.2010
-
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (5, 6/7)
-2 n.t. : rectification selon 7C/1, B 2 05 (1/b, 1/d, 22)
+27.01.2011
