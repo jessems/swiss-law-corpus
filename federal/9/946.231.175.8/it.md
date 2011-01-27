@@ -4,8 +4,8 @@ sr: "946.231.175.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/62"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Tunisia"
 lang: "it"
-version: "2011-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110119-it-pdf-a.pdf"
+version: "2011-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Tunisia
-del 19 gennaio 2011 (Stato 19 gennaio 2011)
+del 19 gennaio 2011 (Stato 28 gennaio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -136,7 +136,7 @@ La presente ordinanza entra in vigore il 19 gennaio 2011 con effetto sino al
 
 Commercio con l'estero
 
-Allegato
+Allegato3
 (art. 1 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
@@ -169,14 +169,18 @@ Kais Ben Ali, fratello maggiore del Presidente; free-shop, alcool, a Sousse e Mo
 Djalila Ben Ali, sorella del Presidente; restauro, settore immobili.
 Hayet Ben Ali, sorella del Presidente.
 Moncef Ben Ali, fratello del Presidente, deceduto.
-Sofiane Ben Ali, figlio di Moncef, marito di una figlia di Hédi Jilani.
+3
 
 4
+
+Aggiornato dal n. I dell'O del DFAE del 28 gen. 2011, in vigore dal 28 gen. 2011
+(RU 2011 507).
 
 Provvedimenti nei confronti di talune persone originarie della Tunisia
 
 946.231.175.8
 
+Sofiane Ben Ali, figlio di Moncef, marito di una figlia di Hédi Jilani.
 Famiglia Trabelsi
 Leila Trabelsi, moglie del Presidente; Associazione caritatevole «Besma» (handicappati) e «Saïda» (lotta contro il cancro).
 Belhassen Trabelsi (1963), fratello di Leïla, coniugato con una figlia di Hédi Jilani.
@@ -184,11 +188,16 @@ Compagnie aeree e hotel Karthago, Nouvelair, Tunisia Airport Services; radio
 privata «Mosaïque», canale televisivo «Carthage»; distribuzione di materiale informatico, immobili. Acquisto della Banca di Tunisia (BT).
 Delocalizzazione di una parte del suo Gruppo a Sharm el Sheik in Egitto.
 Mourad Trabelsi, fratello di Leïla, presidente del club di pallavolo di Sidi Bou Said.
-Mehdi Trabelsi, figlio di Belhassen, rappresentante di Lacoste.
 Imed Trabelsi, nipote di Leïla, figlio del defunto Mohamed Naceur, Bricorama.
 Sindaco di La Goulette.
 Associazione caritatevole «Noor» (ipovedenti).
 Samira Trabelsi, sorella di Leïla, moglie di Montassar Meherzi.
+Moncef Ben Mohamed Trabelsi
+Mohamed Ennacer Ben Mohamed Trabelsi
+Mohamed El Adel Ben Mohamed Trabelsi
+Moez Ben Moncef Trabelsi
+Houssem Ben Mohamed Ennacer Trabelsi
+Jalila Bent Mohamed Trabelsi
 Famiglia El Materi
 Moncef El Materi, direttore generale del gruppo farmaceutico Adwya, presidente
 del Consiglio di amministrazione di Nestlé.
@@ -202,11 +211,6 @@ malati di cancro bisognosi.
 Famiglia Mabrouk ereditieri di una tradizione industriale e finanziaria
 Marouane Mabrouk,
 Mohamed Ali Mabrouk, fratello di Marouane
-Ismaïl Mabrouk, fratello di Marouane.
-Alimentari (Monoprix, Géant, Sotubi, Sotuchoc), automobili (società Italcar e le
-Moteur, che rappresentano Alfa Romeo, Lancia, Fiat, Iveco, Mercedes, Hyundai),
-finanza (Assicurazioni GAT, Banca BIAT), comunicazione (Orange Tunisie, Planète
-Tunisie), turismo (Tunisian Travel Services, Fly International Airways).
 
 5
 
@@ -214,6 +218,11 @@ Tunisie), turismo (Tunisian Travel Services, Fly International Airways).
 
 Commercio con l'estero
 
+Ismaïl Mabrouk, fratello di Marouane.
+Alimentari (Monoprix, Géant, Sotubi, Sotuchoc), automobili (società Italcar e le
+Moteur, che rappresentano Alfa Romeo, Lancia, Fiat, Iveco, Mercedes, Hyundai),
+finanza (Assicurazioni GAT, Banca BIAT), comunicazione (Orange Tunisie, Planète
+Tunisie), turismo (Tunisian Travel Services, Fly International Airways).
 Famiglia Chiboub
 Slim Chiboub (1959), marito di una figlia del Presidente.
 Afif Chiboub, fratello di Slim
@@ -231,16 +240,31 @@ Taoufik Chaïbi, direttore generale del gruppo Ulysse Trading & Industrial Compa
 (UTIC).
 Tre poli di attività: imballaggi, turismo (Ulysse Djerba), distribuzione (Carrefour,
 Champion). Zio di Slim Chiboub, genero del Presidente.
-Il Gruppo Amen, fondato all’inizio del secolo da Brahim Ben Yedder, è stato
-sviluppato dai suoi figli Béchir Ben Yedder e Rachid Ben Yedder.
-Finanza (Amen Bank, Amen Invest), assicurazioni (Comar et Hayett), sanità
-(Clinica El Amen, Clinica la Marsa), agroalimentare (caffé, olio, commerci), alberghi (hotel Magestic, hotel Dar Saïd e ristorante Dar Zarrouk a Sidi Bou Said, hotel
-Palace nel centro della città), beni d’equipaggiamento (Parenin, concessionario di
-Caterpillar, Atlas Copco et John Deere).
+Brahim Ben Yedder, fondatore del gruppo Amen all’inizio del secolo.
+Béchir Ben Yedder, figlio di Brahim e
+Rachid Ben Yedder, figlio di Brahim che hanno sviluppato il gruppo.
+Gruppo Amen: Finanza (Amen Bank, Amen Invest), assicurazioni (Comar e Hayett),
+sanità (Clinica El Amen, Clinica la Marsa), agroalimentare (caffé, olio, commerci),
+alberghi (hotel Magestic, hotel Dar Saïd e ristorante Dar Zarrouk a Sidi Bou Said,
+hotel Palace nel centro della città), beni d’equipaggiamento (Parenin, concessionario
+di Caterpillar, Atlas Copco e John Deere).
 Bassam Loukil, concessionario di Citroën, Mazda.
 Mohamed Ben Jemâa, concessionario di BMW.
 Moncef Mzabi, concessionnario di Renault, Nissan.
+
+6
+
+Provvedimenti nei confronti di talune persone originarie della Tunisia
+
+946.231.175.8
+
 Aziz Miled, associato di Belhassen Trabelsi (Nouvelair, TTS, Karthago), presidente
 di Laico Hotels Management Cpy, CIPA, Marina di Gammarth.
 
-6
+7
+
+946.231.175.8
+
+8
+
+Commercio con l'estero

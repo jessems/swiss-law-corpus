@@ -4,15 +4,15 @@ sr: "946.231.175.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/62"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Tunesien"
 lang: "de"
-version: "2011-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110119-de-pdf-a.pdf"
+version: "2011-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.175.8
 Verordnung
 über Massnahmen gegen gewisse Personen aus Tunesien
-vom 19. Januar 2011 (Stand am 19. Januar 2011)
+vom 19. Januar 2011 (Stand am 28. Januar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -139,7 +139,7 @@ Diese Verordnung tritt am 19. Januar 2011 in Kraft und gilt bis zum 18. Januar
 
 Aussenhandel
 
-Anhang
+Anhang3
 (Art. 1 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen, gegen
@@ -172,15 +172,20 @@ Kais Ben Ali, älterer Bruder des Präsidenten, free-shops, Alkohol, in Sousse u
 Monastir.
 Djalila Ben Ali, Schwester des Präsidenten, Restauration, Immobilien.
 Hayet Ben Ali, Schwester des Präsidenten.
-Moncef Ben Ali, Bruder des Präsidenten, verstorben.
-Sofiane Ben Ali, Sohn von Moncef, verheiratet mit einer der Töchter von Hédi
-Jilani.
+3
+
 4
+
+Bereinigt gemäss Ziff. I der V des EDA vom 28. Jan. 2011, in Kraft seit 28. Jan. 2011
+(AS 2011 507).
 
 Massnahmen gegen gewisse Personen aus Tunesien
 
 946.231.175.8
 
+Moncef Ben Ali, Bruder des Präsidenten, verstorben.
+Sofiane Ben Ali, Sohn von Moncef, verheiratet mit einer der Töchter von Hédi
+Jilani.
 Familie Trabelsi
 Leila Trabelsi, Gattin des Präsidenten, karitative Vereinigungen «Besma» (Behinderte) und «Saïda» (Krebsbekämpfung).
 Belhassen Trabelsi (1963), Bruder von Leïla, verheiratet mit einer der Töchter von
@@ -190,11 +195,16 @@ Immobilien. Kauf der Bank von Tunesien (BT).
 Delokalisierung eines Teils seiner Gruppe nach Charm El Cheikh in Ägypten.
 Mourad Trabelsi, Bruder von Leila, Präsident des Volley-Ball-Clubs von Sidi Bou
 Said.
-Mehdi Trabelsi, Sohn von Belhassen, Vertreter von Lacoste.
 Imed Trabelsi, Neffe von Leila, Sohn des verstorbenen Mohamed Naceur, Bricorama.
 Bürgermeister von La Goulette.
 Karitative Vereinigung «Noor» (Sehbehinderte).
 Samira Trabelsi, Schwester von Leila, Gattin von Montassar Meherzi.
+Moncef Ben Mohamed Trabelsi
+Mohamed Ennacer Ben Mohamed Trabelsi
+Mohamed El Adel Ben Mohamed Trabelsi
+Moez Ben Moncef Trabelsi
+Houssem Ben Mohamed Ennacer Trabelsi
+Jalila Bent Mohamed Trabelsi
 Familie El Materi
 Moncef El Materi, Generaldirektor der Pharmagruppe Adwya, Präsident des Verwaltungsrates von Nestlé.
 Tahar El Materi, Bruder von Moncef.
@@ -204,12 +214,6 @@ Holding», tätig im Autohandel (VW, Audi, Renault Truck, Porsche), in der Press
 Shipping Cruise), Finanzen (Bank Zitouna) und Landwirtschaft.
 Parlamentsabgeordneter.
 Vereinigung «Dar El Materi» zur Unterstützung durch Unterkunft und psychologische Betreuung von notleidenden Krebskranken.
-Familie Mabrouk Erben einer industriellen und finanziellen Tradition
-Marouane Mabrouk,
-Mohamed Ali Mabrouk, Bruder von Marouane,
-Ismaïl Mabrouk, Bruder von Marouane.
-Lebensmittel (Monoprix, Géant, Sotubi, Sotuchoc,), Fahrzeuge (Italcar und le
-Moteur, die Alfa Roméo, Lancia, Fiat, Iveco, Mercedes, Hyundai vertreten), Finanzen (GAT-Versicherungen, Bank BIAT), Kommunikation (Orange Tunesien, Planète Tunisie), Tourismus (Tunisian Travel Services, Fly International Airways).
 
 5
 
@@ -217,6 +221,12 @@ Moteur, die Alfa Roméo, Lancia, Fiat, Iveco, Mercedes, Hyundai vertreten), Fina
 
 Aussenhandel
 
+Familie Mabrouk Erben einer industriellen und finanziellen Tradition
+Marouane Mabrouk,
+Mohamed Ali Mabrouk, Bruder von Marouane,
+Ismaïl Mabrouk, Bruder von Marouane.
+Lebensmittel (Monoprix, Géant, Sotubi, Sotuchoc,), Fahrzeuge (Italcar und le
+Moteur, die Alfa Roméo, Lancia, Fiat, Iveco, Mercedes, Hyundai vertreten), Finanzen (GAT-Versicherungen, Bank BIAT), Kommunikation (Orange Tunesien, Planète Tunisie), Tourismus (Tunisian Travel Services, Fly International Airways).
 Familie Chiboub
 Slim Chiboub (1959), Gatte einer Tochter des Präsidenten.
 Afif Chiboub, Bruder von Slim, «spezialisiert in Kommissionen bei grossen öffentlichen Vergabungen».
@@ -234,17 +244,29 @@ Taoufik Chaïbi, Generaldirektor der Gruppe Ulysse Trading & Industrial Company
 (UTIC).
 Drei Hauptaktivitäten: Verpackung, Tourismus (Ulysse Djerba), Vertrieb (Carrefour, Champion)
 Onkel von Slim Chiboub, Schwiegersohn des Präsidenten.
-Gruppe Amen, von Brahim Ben Yedder Anfang des Jahrhunderts gegründet, ist von
-dessen Söhnen Béchir Ben Yedder und Rachid Ben Yedder weiterentwickelt worden.
-Finanzen (Amen Bank, Amen Invest), Versicherungen (Comar und Hayett),
-Gesundheit (Klinik El Amen, Klinik la Marsa), Lebensmittelbranche (Kaffee, Öle,
-Handel), Hotellerie (Hotel Magestic, Hotel Dar Saïd und Restaurant Dar Zarrouk in
-Sidi Bou Said, Hotel Palace im Stadtzentrum), Ausrüstungsgegenstände (Parenin,
-Konzessionär von Caterpillar, Atlas Copco et John Deere).
+Brahim Ben Yedder, Gründer der Gruppe Amen Anfang des Jahrhunderts.
+Béchir Ben Yedder, Sohn von Brahim und
+Rachid Ben Yedder, Sohn von Brahim, welche die Gruppe weiterentwickelt haben.
+Gruppe Amen: Finanzen (Amen Bank, Amen Invest), Versicherungen (Comar und
+Hayett), Gesundheit (Klinik El Amen, Klinik la Marsa), Lebensmittelbranche (Kaffee, Öle, Handel), Hotellerie (Hotel Magestic, Hotel Dar Saïd und Restaurant Dar
+Zarrouk in Sidi Bou Said, Hotel Palace im Stadtzentrum), Ausrüstungsgegenstände
+(Parenin, Konzessionär von Caterpillar, Atlas Copco und John Deere).
+6
+
+Massnahmen gegen gewisse Personen aus Tunesien
+
+946.231.175.8
+
 Bassam Loukil, Konzessionär von Citroën, Mazda.
 Mohamed Ben Jemâa, Konzessionär von BMW.
 Moncef Mzabi, Konzessionär von Renault, Nissan.
 Aziz Miled, assoziierter Partner von Belhassen Trabelsi (Nouvelair, TTS, Karthago), Präsident von Laico Hotels Management Cpy, CIPA, Marina
 de Gammarth.
 
-6
+7
+
+946.231.175.8
+
+8
+
+Aussenhandel
