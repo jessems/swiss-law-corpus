@@ -4,8 +4,8 @@ sr: "946.231.175.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/62"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Tunisie"
 lang: "fr"
-version: "2011-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110119-fr-pdf-a.pdf"
+version: "2011-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/62/20110128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-62-20110128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la Tunisie
-du 19 janvier 2011 (Etat le 19 janvier 2011)
+du 19 janvier 2011 (Etat le 28 janvier 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -149,7 +149,7 @@ La présente ordonnance entre en vigueur le 19 janvier 2011 et a effet jusqu’a
 
 Commerce extérieur
 
-Annexe
+Annexe3
 (art. 1, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -182,7 +182,12 @@ Hayet Ben Ali, soeur du Président.
 Moncef Ben Ali, frère du Président, décédé.
 Sofiane Ben Ali, fils de Moncef, époux d’une des filles de Hédi Jilani.
 
+3
+
 4
+
+Mise à jour selon le ch. I de l'O du DFAE du 28 janv. 2011, en vigueur depuis le
+28 janv. 2011 (RO 2011 507).
 
 Mesures à l’encontre de certaines personnes originaires de Tunisie
 
@@ -196,12 +201,17 @@ Compagnies aériennes et hôtels Karthago, Nouvelair, Tunisia Airport Services;
 Radio privée «Mosaïque», TV chaîne «Carthage»; distribution de matériel informatique, immobilier. Rachat de la Banque de Tunisie (BT).
 Délocalisation d’une partie de son groupe à Charm El Cheikh en Egypte.
 Mourad Trabelsi, frère de Leïla, président du Club de volley-ball de Sidi Bou Said.
-Mehdi Trabelsi, fils de Belhassen, représentant de Lacoste.
 Imed Trabelsi, neveu de Leïla, fils de Mohamed Naceur, décédé.
 Bricorama
 Maire de La Goulette.
 Association caritative «Noor» (malvoyants).
 Samira Trabelsi, sœur de Leïla, épouse de Montassar Meherzi.
+Moncef Ben Mohamed Trabelsi
+Mohamed Ennacer Ben Mohamed Trabelsi
+Mohamed El Adel Ben Mohamed Trabelsi
+Moez Ben Moncef Trabelsi
+Houssem Ben Mohamed Ennacer Trabelsi
+Jalila Bent Mohamed Trabelsi
 Famille El Materi
 Moncef El Materi, PDG de Adwya (groupe pharma), président du Conseil
 d’administration de Nestlé.
@@ -215,11 +225,6 @@ cancéreux nécessiteux.
 Famille Mabrouk, héritiers d’une tradition industrielle et financière
 Marouane Mabrouk,
 Mohamed Ali Mabrouk, frère de Marouane
-Ismaïl Mabrouk, frère de Marouane
-Alimentaire (Monoprix, Géant, Sotubi, Sotuchoc,), automobiles (société Italcar et le
-Moteur qui représentent Alfa Roméo, Lancia, Fiat, Iveco, Mercedes, Hyundai),
-finance (Assurances GAT, Banque BIAT), communication (Orange Tunisie, Planète
-Tunisie), tourisme (Tunisian Travel Services, Fly International Airways).
 
 5
 
@@ -227,6 +232,11 @@ Tunisie), tourisme (Tunisian Travel Services, Fly International Airways).
 
 Commerce extérieur
 
+Ismaïl Mabrouk, frère de Marouane
+Alimentaire (Monoprix, Géant, Sotubi, Sotuchoc,), automobiles (société Italcar et le
+Moteur qui représentent Alfa Roméo, Lancia, Fiat, Iveco, Mercedes, Hyundai),
+finance (Assurances GAT, Banque BIAT), communication (Orange Tunisie, Planète
+Tunisie), tourisme (Tunisian Travel Services, Fly International Airways).
 Famille Chiboub
 Slim Chiboub (1959), époux d’une fille du Président.
 Afif Chiboub, frère de Slim
@@ -244,17 +254,30 @@ Taoufik Chaïbi, PDG du groupe Ulysse Trading & Industrial Company (UTIC).
 Trois pôle d’activité:Emballage, tourisme (Ulysse Djerba), distribution (Carrefour,
 Champion).
 Oncle de Slim Chiboub, gendre du Président.
-Groupe Amen, fondé au début du siècle par Brahim Ben Yedder, a été développé
-par ses fils Béchir Ben Yedder et Rachid Ben Yedder
-Finance (Amen Bank, Amen Invest), Assurances (Comar et Hayett), santé (Clinique
-El Amen, Clinique la Marsa), agroalimentaire (café, huilerie, négoce), hôtellerie
-(hôtel Magestic, hôtel Dar Saïd et le restaurant Dar Zarrouk à Sidi Bou Said, hôtel
-Palace au centre ville), Biens d’équipement (Parenin concessionnaire de Caterpillar,
-Atlas Copco et John Deere).
+Brahim Ben Yedder, fondateur du groupe Amen au début du siècle,
+Béchir Ben Yedder, fils de Brahim et
+Rachid Ben Yedder, fils de Brahim qui ont développé ce groupe.
+Groupe Amen: Finance (Amen Bank, Amen Invest), Assurances (Comar et Hayett),
+santé (Clinique El Amen, Clinique la Marsa), agroalimentaire (café, huilerie,
+négoce), hôtellerie (hôtel Magestic, hôtel Dar Saïd et le restaurant Dar Zarrouk à
+Sidi Bou Said, hôtel Palace au centre ville), Biens d’équipement (Parenin concessionnaire de Caterpillar, Atlas Copco et John Deere).
 Bassam Loukil, concessionnaire de Citroën, Mazda.
 Mohamed Ben Jemâa, concessionnaire de BMW.
 Moncef Mzabi, concessionnaire de Renault, Nissan.
+
+6
+
+Mesures à l’encontre de certaines personnes originaires de Tunisie
+
+946.231.175.8
+
 Aziz Miled, associé de Belhassen Trabelsi (Nouvelair, TTS, Karthago), président de
 Laico Hotels Management Cpy, CIPA, Marina de Gammarth.
 
-6
+7
+
+946.231.175.8
+
+8
+
+Commerce extérieur
