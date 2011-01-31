@@ -3,95 +3,26 @@ jurisdiction: "LU"
 number: "28b"
 title: "Statistikverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/61621/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/61626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11645"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-28b
-
-Titel
-
+Nr. 28b
 Statistikverordnung
-
-Abkürzung
-Datum
-
-11. Dezember 2007
-
-Inkrafttreten
-
-1. Januar 2008
-
-Fundstelle
-
-G 2007 488
-
-Änderungen
-
-Tabelle (36KB)
-
-Rechtstext
-
-HTML
-
-PDF (104KB)
-
-Tabelle der Änderungen der Statistikverordnung vom 11. Dezember 2007 (G 2007 488)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Verordnung über
-den öffentlichen
-Verkehr
-
-20. 10. 09
-
-—
-
-G 2009 309
-
-§2
-
-geändert
-
-1
-
-SRL Nr. 28b
-Statistikverordnung
-vom 11. Dezember 2007*
+vom 11. Dezember 2007* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 12 Absatz 2, 13 Absätze 1 und 2 sowie 20 Absatz 2 des
-Statistikgesetzes vom 13. Februar 20061,
+Statistikgesetzes vom 13. Februar 2006 1,
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
 §1
 
 Zweck
+
 Diese Verordnung regelt
 a. die Anwendbarkeit des Statistikgesetzes auf Dritte,
 b. die Bezeichnung der zentralen Statistikstelle,
@@ -108,10 +39,11 @@ j. die Veröffentlichungen.
 
 Anwendbarkeit des Statistikgesetzes auf Dritte
 
-Das Statistikgesetz vom 13. Februar 20062 ist auch anwendbar auf
+Das Statistikgesetz vom 13. Februar 2006 2 ist auch anwendbar auf
 a. die Gebäudeversicherung des Kantons Luzern,
 b. die Luzerner Pensionskasse,
-
+c. das Luzerner Kantonsspital und die Luzerner Psychiatrie im Rahmen der ihnen vom
+Kanton übertragenen Aufgaben,
 * G 2007 488
 1
 SRL Nr. 28a
@@ -122,42 +54,41 @@ SRL Nr. 28a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 28b
 
-c. das Luzerner Kantonsspital und die Luzerner Psychiatrie im Rahmen der ihnen vom
-Kanton übertragenen Aufgaben,
 d. die Wirtschaftsförderung Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben,
 e. die Ausgleichskasse Luzern im Rahmen der ihr vom Kanton übertragenen Aufgaben,
-f. den Verkehrsverbund Luzern3.
+f. den Verkehrsverbund Luzern 3.
 
 §3
 
 Statistische Tätigkeiten
 
 Als statistische Tätigkeiten der dem Statistikgesetz unterstellten Organe gelten jene statistischen Tätigkeiten, die einen öffentlichen Charakter haben. Nicht als statistische Tätigkeiten gelten Arbeiten, die ausschliesslich der internen administrativen Aufgabenerfüllung dienen, namentlich Tätigkeiten im Rahmen von Geschäftskontrollen oder von
-Controllingaufgaben, sowie wissenschaftliche medizinische Studien des Luzerner Kantonsspitals, der Luzerner Psychiatrie und der Kantonsärztlichen Dienste.
+Controllingaufgaben, sowie wissenschaftliche medizinische Studien des Luzerner Kantonsspitals, der Luzerner Psychiatrie und der Dienststelle Gesundheit des Kantons 4.
 
 §4
 
 Zentrale Statistikstelle
+
 Die öffentlich-rechtliche Anstalt «Lustat Statistik Luzern» ist die zentrale Statistikstelle
 gemäss § 7 des Statistikgesetzes.
 
 §5
 
 Erstellung des Mehrjahresprogramms
-Die dem Statistikgesetz unterstellten Organe sind verpflichtet, der zentralen Statistikstelle auf Anfrage Informationen über Ziel, Inhalt und Art der geplanten statistischen
-Tätigkeiten sowie über die geplanten Ressourcen zu liefern.
+
 1
 
+Die dem Statistikgesetz unterstellten Organe sind verpflichtet, der zentralen Statistikstelle auf Anfrage Informationen über Ziel, Inhalt und Art der geplanten statistischen
+Tätigkeiten sowie über die geplanten Ressourcen zu liefern.
 2
 
 Die zentrale Statistikstelle stellt den Entwurf des Mehrjahresprogramms den dem Statistikgesetz unterstellten Organen, den Gemeinden und dem Bundesamt für Statistik zur
 Stellungnahme zu.
-3
 
+3
 Die zentrale Statistikstelle legt dem Regierungsrat im zweitletzten Quartal der Legislaturperiode das Mehrjahresprogramm für die nächste Legislaturperiode zum Beschluss
 vor.
 4
-
 Die im Mehrjahresprogramm aufgeführten statistischen Tätigkeiten des Kantons werden vor Ablauf der Legislaturperiode in geeigneter Form veröffentlicht und zu Beginn
 der neuen Legislaturperiode dem Kantonsrat zur Kenntnis gebracht.
 5
@@ -168,6 +99,9 @@ in den Integrierten Finanz- und Aufgabenplan des Kantons aufgenommen.
 3
 Eingefügt durch Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem
 1. Januar 2010 (G 2009 309).
+4
+Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die
+Bezeichnung «Kantonsärztliche Dienste» durch «Dienststelle Gesundheit des Kantons» ersetzt.
 
 Nr. 28b
 
@@ -271,7 +205,7 @@ Wer statistische Daten zur Schaffung eines kommerziellen Mehrwertes verwendet, b
 2
 
 Die Vereinbarung enthält die Höhe der zusätzlichen Vergütung gemäss § 2 Absatz 2
-der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle4 und mindestens folgende Auflagen:
+der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle 5 und mindestens folgende Auflagen:
 a. die Festlegung des Verwendungsumfangs,
 b. die Verpflichtung, dass
 – der Inhalt der Daten nicht verändert wird,
@@ -292,7 +226,7 @@ Die dem Statistikgesetz unterstellten kantonalen Verwaltungsorgane sind verpflic
 die zentrale Statistikstelle über geplante Veröffentlichungen statistischer Ergebnisse und
 Analysen zu informieren.
 
-4
+5
 
 G 2007 493 (SRL Nr. 28c)
 
