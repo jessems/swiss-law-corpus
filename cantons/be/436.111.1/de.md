@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.1"
 title: "Verordnung über die Universität"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/114229/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/114263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21035"
 format: "pdf"
 ---
@@ -35,47 +35,56 @@ die ständigen Dienstleistungen, [Fassung vom 4. 7. 2001]
 
 c
 
-die Nebenbeschäftigungen innerhalb des Fachgebiets, [Die Buchstaben c bis g entsprechen den
-bisherigen Buchstaben b bis f]
+die Nebenbeschäftigungen innerhalb des Fachgebiets, [Die Buchstaben c bis f entsprechen den
+bisherigen Buchstaben b bis e]
 
 d
 
 das Verfahren der Anstellung [Fassung vom 15. 10. 2008] von ordentlichen und
-ausserordentlichen Professorinnen und Professoren, [Die Buchstaben c bis g entsprechen den
-bisherigen Buchstaben b bis f]
+ausserordentlichen Professorinnen und Professoren, [Die Buchstaben c bis f entsprechen den
+bisherigen Buchstaben b bis e]
 
 e
 
-die Gewährung von Forschungs- und Bildungsurlauben, [Die Buchstaben c bis g entsprechen den
-bisherigen Buchstaben b bis f]
+die Gewährung von Forschungs- und Bildungsurlauben, [Die Buchstaben c bis f entsprechen den
+bisherigen Buchstaben b bis e]
 
 f
 
-die Zulassungsbedingungen zum Studium und die Immatrikulationspflicht, [Die Buchstaben c bis g
-entsprechen den bisherigen Buchstaben b bis f]
+die Zulassungsbedingungen zum Studium und die Immatrikulationspflicht, [Die Buchstaben c bis f
+entsprechen den bisherigen Buchstaben b bis e]
 
 g
 
-die Hochschulplanung und die Berichterstattung, [Die Buchstaben c bis g entsprechen den
-bisherigen Buchstaben b bis f]
+die Zulassungsbeschränkung zum Studium, [Fassung vom 22. 12. 2010]
 
 h
 
-die Forschungsaufträge, die Forschungsbeiträge und die weiteren Dienstleistungen, [Fassung
-vom 4. 7. 2001]
+Hochschulplanung und die Berichterstattung, [Die Buchstaben h bis m entsprechen den bisherigen
+Buchstaben g bis l]
 
 i
 
-die Ausgabenbefugnisse und die Vermögensverwaltung, [Die Buchstaben i bis l entsprechen den
-bisherigen Buchstaben g bis i]
+die Forschungsaufträge, die Forschungsbeiträge und die weiteren Dienstleistungen, [Die
+Buchstaben h bis m entsprechen den bisherigen Buchstaben g bis l]
 
 k
 
-die Gebühren, [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben g bis i]
+die Ausgabenbefugnisse und die Vermögensverwaltung, [Die Buchstaben h bis m entsprechen den
+bisherigen Buchstaben g bis l]
 
 l
 
-die Rekurskommission. [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben g bis i]
+die Gebühren, [Die Buchstaben h bis m entsprechen den bisherigen Buchstaben g bis l]
+
+m die Rekurskommission, [Die Buchstaben h bis m entsprechen den bisherigen Buchstaben g bis l]
+n
+
+den Inhalt der Studien- und Promotionsreglemente, [Eingefügt am 22. 12. 2010]
+
+o
+
+das Disziplinarrecht. [Eingefügt am 22. 12. 2010]
 
 Art. 2 [Fassung vom 28. 6. 2006]
 Akademisches Jahr, Semester
@@ -87,6 +96,7 @@ sich in zwei Semester.
 31. Juli.
 Art. 3
 Information über Forschungsergebnisse
+
 1 Forschung bleibt bis zum Zeitpunkt, in dem die Ergebnisse der Öffentlichkeit, namentlich durch
 
 Publikation, zugänglich gemacht werden, grundsätzlich vertraulich.
@@ -125,12 +135,23 @@ Anwendbares Recht
 kantonale Personalgesetzgebung.
 2 Die Universitätsleitung kann im Rahmen dieser Verordnung und der Personalgesetzgebung ein
 
-personalrechtliches Reglement erlassen, in dem sie namentlich Altersgrenzen oder Beschäftigungsgrade
-für Dozenten- oder Assistentenkategorien festlegt.
-3 Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte fallen unter den
+personalrechtliches Reglement erlassen, in dem sie namentlich [Fassung vom 22. 12. 2010]
+a
 
-Geltungsbereich dieser Verordnung, soweit sie nicht der Spitalgesetzgebung unterstehen. [Eingefügt am
-17. 12. 2008]
+Altersgrenzen oder Beschäftigungsgrade für Dozenten- oder Assistentenkategorien festlegt,
+
+b
+
+für Angehörige von Organisationseinheiten, die ständige Dienstleistungen erbringen, oder
+weiteren besonderen Personalkategorien arbeitszeitliche Bedingungen regelt.
+
+3 Die Regelung der Arbeitsbedingungen gemäss Absatz 2 Buchstabe b richtet sich nach den Grundsätzen
+
+der Spitalgesetzgebung. [Fassung vom 22. 12. 2010]
+4 Oberärztinnen und Oberärzte sowie Assistenzärztinnen und Assistenzärzte fallen unter den
+
+Geltungsbereich dieser Verordnung, soweit sie nicht der Spitalgesetzgebung unterstehen. [Fassung vom
+22. 12. 2010]
 
 Art. 5a [Eingefügt am 12. 3. 2008]
 Stellenbewirtschaftung
@@ -149,15 +170,24 @@ Regel unbefristet an. [Fassung vom 15. 10. 2008]
 Art. 6a [Eingefügt am 17. 12. 2008]
 Befristung
 Soweit Assistenzprofessorinnen und Assistenzprofessoren, Lehrbeauftragte, Assistentinnen und
+
 Assistenten sowie durch Drittmittel oder durch befristete Mittel finanzierte Mitarbeiterinnen und Mitarbeiter
 befristet angestellt werden, gilt Artikel 16a Absatz 2 des Personalgesetzes vom 16. September 2004
 (Personalgesetz, PG [BSG 153.01]) nicht.
+Art. 6b [Eingefügt am 22. 12. 2010]
+Kündigung befristetes Arbeitsverhältnis
+1 Das befristete Arbeitsverhältnis endet mit dem Ablauf der vereinbarten Dauer.
+2 Unter Wahrung einer Frist von drei Monaten kann es von der Mitarbeiterin oder dem Mitarbeiter ohne
+
+Grund schriftlich jeweils auf Ende eines Monats gekündigt werden.
+3 Die Universitätsleitung kann das befristete Arbeitsverhältnis unter Wahrung einer Frist von drei Monaten
+
+jeweils auf Ende eines Monats kündigen, sofern triftige Gründe vorliegen.
 Art. 7 [Fassung vom 18. 5. 2005]
 Gehalt
 Die Universitätsleitung legt auf Antrag des zuständigen Instituts, der zuständigen Fakultät oder einer
 anderen zuständigen Organisationseinheit das Anfangsgehalt einer Mitarbeiterin oder eines Mitarbeiters
 im Rahmen der Personalgesetzgebung fest.
-
 Art. 8
 Personalarbeit
 1 Die Mitarbeiterinnen und Mitarbeiter mit Vorgesetztenfunktion sind für Auswahl, Führung, Betreuung und
@@ -203,24 +233,7 @@ g
 die Oberärztinnen I und die Oberärzte I. [Fassung vom 17. 12. 2008]
 
 Art. 10
-Dienstort, Arbeitsplatzverlegung
-1 Die Dozentinnen und Dozenten leisten ihre Arbeit grundsätzlich in den Räumlichkeiten der Universität.
-2 Erbringt eine Dozentin oder ein Dozent die ausserhalb der Universität leistbare Arbeit an einem selbst
-
-gewählten Arbeitsplatz, muss sie oder er innert kurzer Zeit an der Universität erreichbar sein.
-3 Dauert eine Abwesenheit während der Vorlesungszeit des Semesters aus sachlichen Gründen länger
-
-als fünf Arbeitstage nacheinander, kann die Dekanin oder der Dekan beziehungsweise die Präsidentin
-oder der Präsident der Konferenz der gesamtuniversitären Einheiten eine Arbeitsplatzverlegung bis zu
-höchstens zehn Arbeitstagen nacheinander bewilligen. [Fassung vom 13. 4. 2005]
-4 Während der Vorlesungszeit des Semesters darf der Arbeitsplatz insgesamt während höchstens zehn
-
-Arbeitstagen verlegt werden. Aus wichtigen Gründen können von der Rektorin oder vom Rektor
-Ausnahmen bewilligt werden. [Fassung vom 4. 7. 2001]
-5 Vorbehalten bleiben Abwesenheiten infolge von reglementarischen Lehrveranstaltungen. [Entspricht dem
-
-bisherigen Absatz 4]
-
+... [Aufgehoben am 22. 12. 2010]
 Art. 11
 Ferien
 Die Dozentinnen und Dozenten beziehen ihre Ferien grundsätzlich während der vorlesungsfreien Zeit.
@@ -229,12 +242,12 @@ Abgeltung von Guthaben und Langzeitkonto
 1 Die Dozentinnen und Dozenten sind von der Regelung betreffend finanzieller Abgeltung von Ferien- und
 
 Zeitguthaben gemäss Artikel 129a und 129b der Personalverordnung vom 18. Mai 2005 (PV [BSG
+
 153.011.1]) ausgenommen.
 2 Sie sind auch von der Regelung betreffend Langzeitkonti gemäss Artikel 160a ff. PV ausgenommen.
 
 2.2 Ordentliche Professorinnen und Professoren
 Art. 12
-
 Voraussetzungen
 Die Anstellung als ordentliche Professorin oder als ordentlicher Professor setzt voraus
 a
@@ -265,33 +278,30 @@ beziehungsweise als Mitdirektorin oder Mitdirektor ein Institut oder eine andere
 
 Art. 14
 Anstellung [Fassung vom 15. 10. 2008]
-1 Der Regierungsrat stellt die ordentlichen Professorinnen und Professoren an. [Fassung vom 15. 10. 2008]
+1 Die Universitätsleitung [Fassung vom 22. 12. 2010] stellt die ordentlichen Professorinnen und Professoren
 
-Das Verfahren der Anstellung [Fassung vom 15. 10. 2008] richtet sich nach Artikel 60 bis 71.
-2 Der Regierungsrat legt im Anstellungsbeschluss [Fassung vom 15. 10. 2008] den Lehr- und
+an. [Fassung vom 15. 10. 2008] Das Verfahren der Anstellung [Fassung vom 15. 10. 2008] richtet sich nach
+Artikel 60 bis 71.
+2 Sie legt im Anstellungsbeschluss [Fassung vom 15. 10. 2008] den Lehr- und Forschungsauftrag sowie die
 
-Forschungsauftrag sowie die weiteren Aufgaben, namentlich einen allfälligen Dienstleistungsauftrag, fest.
-3 Die Universitätsleitung legt im Einvernehmen mit der Erziehungsdirektion das Anfangsgehalt einer
+weiteren Aufgaben, namentlich einen allfälligen Dienstleistungsauftrag, fest.
+3 Sie legt das Anfangsgehalt einer ordentlichen Professorin oder eines ordentlichen Professors fest.
 
-ordentlichen Professorin oder eines ordentlichen Professors fest.
+[Fassung vom 22. 12. 2010]
 4 Sie kann einer ordentlichen Professorin oder einem ordentlichen Professor bei der Anstellung [Fassung
 
 vom 15. 10. 2008] einen angemessenen Beitrag an die Umzugskosten gewähren.
 
-Art. 15
+Art. 15 [Fassung vom 22. 12. 2010]
 Beitrag an den Einkauf in die Pensionskasse
 1. Grundsatz
 1 Die Universitätsleitung kann einer ordentlichen Professorin oder einem ordentlichen Professor bei der
 
-Anstellung [Fassung vom 15. 10. 2008] einen Beitrag für den Einkauf in die Bernische Pensionskasse
-gewähren, wenn die Einkaufssumme abzüglich der Austrittsleistungen früherer Vorsorgeeinrichtungen 40
-Prozent des Anfangsjahresgehalts (13 Monatsgehälter, ohne Sozialzulagen) übersteigt.
-2 Der Beitragssatz liegt bei höchstens 5/9 der Einkaufssumme. Der Höchstbetrag beträgt 200 000
+Anstellung ausnahmsweise einen Beitrag für den Einkauf in die Bernische Pensionskasse gewähren.
+2 Austrittsleistungen früherer Vorsorgeeinrichtungen sind an die Bernische Pensionskasse zu überweisen.
+3 Der Beitrag darf 200 000 Franken und den selbst geleisteten Einkauf der anzustellenden Person nicht
 
-Franken.
-3 Bei einer Beitragsgewährung muss die ordentliche Professorin oder der ordentliche Professor in jedem
-
-Fall eine Einkaufssumme von 40 Prozent ihres oder seines Anfangsjahresgehalts selbst übernehmen.
+überschreiten.
 Art. 16
 2. Gewährung als Darlehen
 1 Der Beitrag an den Einkauf in die Bernische Pensionskasse wird als zinsloses Darlehen der Universität
@@ -301,29 +311,34 @@ gewährt.
 
 Universitätsleitung, und der ordentlichen Professorin als Darlehensnehmerin oder dem ordentlichen
 Professor als Darlehensnehmer geregelt.
-3 Das Darlehen ist bei Auflösung des Anstellungsverhältnisses vor Erreichen der Altersgrenze
+3 Das Darlehen ist bei Auflösung des Anstellungsverhältnisses während der ersten drei Jahre nach
 
-zurückzuzahlen. Die rückzahlungspflichtige Summe vermindert sich je vollendetes Dienstjahr um fünf
-Prozent des gesamten Darlehens.
-4 Das Darlehen wird bei Erreichen der Altersgrenze, bei Tod oder bei Invalidität der Darlehensnehmerin
+Anstellung vollständig zurückzuzahlen. Ab dem vierten Jahr nach der Anstellung vermindert sich die
+rückzahlungspflichtige Summe je vollendetes Dienstjahr seit Stellenantritt um fünf Prozent des gewährten
+Beitrags. [Fassung vom 22. 12. 2010]
+4 Bei Erreichen der Altersgrenze, bei Tod oder bei Invalidität der Darlehensnehmerin oder des
 
-oder des Darlehensnehmers in einen nicht rückzahlbaren Beitrag umgewandelt.
+Darlehensnehmers wird das Darlehen nicht zurückgefordert und abgeschrieben. [Fassung vom 22. 12.
+2010]
 
 Art. 17
 Auflösungsfrist und -termin, Altersgrenze
-1 Die ordentliche Professorin oder der ordentliche Professor sowie der Regierungsrat können das
+1 Die ordentliche Professorin oder der ordentliche Professor sowie die Universitätsleitung [Fassung vom
 
-Anstellungsverhältnis unter Wahrung einer Frist von sechs Monaten jeweils auf Ende eines Semesters
-auflösen.
-2 Der Regierungsrat kann einer ordentlichen Professorin oder einem ordentlichen Professor aus einem
+22. 12. 2010] können das Anstellungsverhältnis unter Wahrung einer Frist von sechs Monaten jeweils auf
 
-wichtigen Grund eine kürzere Frist gewähren oder einen anderen Termin genehmigen.
+Ende eines Semesters auflösen.
+2 Die Universitätsleitung [Fassung vom 22. 12. 2010] kann einer ordentlichen Professorin oder einem
+
+ordentlichen Professor aus einem wichtigen Grund eine kürzere Frist gewähren oder einen anderen
+Termin genehmigen.
 3 Die ordentlichen Professorinnen und Professoren treten spätestens auf Ende des Semesters zurück, in
 
 dem sie ihr 65. Altersjahr vollenden.
-4 Der Regierungsrat kann aus sachlichen Gründen den Rücktritt auf Ende des Monats bewilligen, in dem
+4 Die Universitätsleitung [Fassung vom 22. 12. 2010] kann aus sachlichen Gründen den Rücktritt auf Ende
 
-die ordentliche Professorin oder der ordentliche Professor das 65. Altersjahr vollendet.
+des Monats bewilligen, in dem die ordentliche Professorin oder der ordentliche Professor das 65.
+Altersjahr vollendet.
 Art. 18
 Funktionszulagen
 1 Die Rektorin oder der Rektor erhält eine Funktionszulage von 40 000 Franken jährlich. Die
@@ -366,15 +381,43 @@ Anstellung [Fassung vom 15. 10. 2008]
 1 Die Universitätsleitung stellt die ausserordentlichen Professorinnen und Professoren an. [Fassung vom
 
 15. 10. 2008] Das Verfahren der Anstellung [Fassung vom 15. 10. 2008] richtet sich nach Artikel 60 bis 71.
+
 2 Die Universitätsleitung legt im Anstellungsvertrag [Fassung vom 15. 10. 2008] den Lehr- und
 
 Forschungsauftrag sowie die weiteren Aufgaben, namentlich einen allfälligen Dienstleistungsauftrag, fest.
 3 Sie kann einer ausserordentlichen Professorin oder einem ausserordentlichen Professor bei der
 
 Anstellung [Fassung vom 15. 10. 2008] einen angemessenen Beitrag an die Umzugskosten gewähren.
+Art. 21a [Eingefügt am 22. 12. 2010]
+Beitrag an den Einkauf in die Pensionskasse
+1. Grundsatz
+1 Die Universitätsleitung kann einer ausserordentlichen Professorin oder einem ausserordentlichen
+
+Professor bei der Anstellung ausnahmsweise einen Beitrag für den Einkauf in die Bernische
+Pensionskasse gewähren.
+2 Austrittsleistungen früherer Vorsorgeeinrichtungen sind an die Bernische Pensionskasse zu überweisen.
+3 Der Beitrag darf 200 000 Franken und den selbst geleisteten Einkauf der anzustellenden Person nicht
+
+überschreiten.
+Art. 21b [Eingefügt am 22. 12. 2010]
+2. Gewährung als Darlehen
+1 Der Beitrag an den Einkauf in die Bernische Pensionskasse wird als zinsloses Darlehen der Universität
+
+gewährt.
+2 Die Gewährung des Darlehens wird durch Vertrag zwischen der Universität, handelnd durch die
+
+Universitätsleitung, und der ausserordentlichen Professorin als Darlehensnehmerin oder dem
+ausserordentlichen Professor als Darlehensnehmer geregelt.
+3 Das Darlehen ist bei Auflösung des Anstellungsverhältnisses während der ersten drei Jahre nach
+
+Anstellung vollständig zurückzuzahlen. Ab dem vierten Jahr nach der Anstellung vermindert sich die
+rückzahlungspflichtige Summe je vollendetes Dienstjahr seit Stellenantritt um fünf Prozent des gewährten
+Beitrags.
+4 Bei Erreichen der Altersgrenze, bei Tod oder bei Invalidität der Darlehensnehmerin oder des
+
+Darlehensnehmers wird das Darlehen nicht zurückgefordert und abgeschrieben.
 Art. 22
 Auflösungstermin, Altersgrenze
-
 1 Die ausserordentliche Professorin oder der ausserordentliche Professor sowie die Universitätsleitung
 
 können das Anstellungsverhältnis unter Wahrung einer Frist von sechs Monaten jeweils auf Ende eines
@@ -402,6 +445,7 @@ werden.
 2 Die Errichtung der Assistenzprofessuren mit „tenure track“ erfolgt durch die Universitätsleitung auf
 
 Antrag der zuständigen Fakultät.
+
 3 Die Fakultät hat dem Antrag einen Strukturbericht gemäss Artikel 60 beizulegen. Die
 
 Strukturentscheidung gemäss Artikel 61 und 62 wird in diesen Fällen um höchstens fünf Jahre
@@ -438,7 +482,6 @@ Aufgaben
 4 Sie sind innerhalb ihres Forschungs- und Lehrauftrags selbständig und verantwortlich.
 
 Art. 26a [Eingefügt am 27. 8. 2003]
-
 Evaluation der Assistenzprofessorinnen und Assistenzprofessoren mit „tenure track“
 1 Die Leistungen der Assistenzprofessorinnen und Assistenzprofessoren mit „tenure track“ werden
 
@@ -500,7 +543,6 @@ Dienstleistung im Rahmen ihres Instituts oder einer anderen Organisationseinheit
 2 Sie sind innerhalb ihres Lehr- und Forschungsauftrags selbständig und verantwortlich.
 
 Art. 32
-
 Anstellung [Fassung vom 15. 10. 2008]
 1 Hauptamtliche Dozentinnen und Dozenten stehen zur Universität in einem ganz- oder teilzeitlichen
 
@@ -528,6 +570,7 @@ Art. 33a [Fassung vom 17. 12. 2008]
 Für die Oberärztinnen I und Oberärzte I gelten grundsätzlich die Bestimmungen über die hauptamtlichen
 Dozentinnen und Dozenten.
 2.6 Lehrbeauftragte
+
 Art. 34
 Lehrauftrag
 1 Lehrbeauftragte haben im Nebenamt einen Lehrauftrag an der Universität.
@@ -536,17 +579,19 @@ Lehrauftrag
 
 Art. 35
 Anstellung
-1 Der Anstellungsvertrag [Fassung vom 15. 10. 2008] von Lehrbeauftragten darf von der
+1 Der Anstellungsvertrag von Lehrbeauftragten darf von der Personalgesetzgebung abweichende
 
-Personalgesetzgebung abweichende Regelungen treffen hinsichtlich Auflösungsterminen, -fristen und gründen, Nebenbeschäftigungen, Ferien, Urlaubs, Lohnfortzahlung bei Krankheit oder Unfall sowie
-bezahlten Geburtsurlaubs.
+Regelungen treffen hinsichtlich Gehalt, Betreuungszulagen, Auflösungstermine, -fristen und -gründe,
+Nebenbeschäftigungen, Ferien, Urlaub, Lohnfortzahlung bei Krankheit oder Unfall sowie bezahlten
+Geburtsurlaub. [Fassung vom 22. 12. 2010]
 2 Die zwingenden Mindestansprüche gemäss Schweizerischem Obligationenrecht sind gewährleistet.
 
 Art. 36
 Entschädigung
 1 Lehrbeauftragte mit einem bezahlten Lehrauftrag werden pro Jahreswochenstunde, Blockkurs oder
 
-Einzelstunde entschädigt. Sozialzulagen und 13. Monatsgehalt werden nicht ausgerichtet.
+Einzelstunde entschädigt. Betreuungszulagen und 13. Monatsgehalt werden nicht ausgerichtet. Die
+Ausrichtung von Familienzulagen richtet sich nach Bundesrecht. [Fassung vom 22. 12. 2010]
 2 Die Universitätsleitung legt die Entschädigungsansätze durch Reglement fest.
 
 Art. 37
@@ -556,7 +601,6 @@ Erziehungsdirektion nach den Vorschriften über die Fortbildung der Lehrerschaft
 Fortbildungsurlaub stellen, im Einvernehmen mit der Erziehungsdirektion einen bezahlten Urlaub
 gewähren.
 Art. 38
-
 Privatrechtlicher Auftrag
 Ein befristeter Lehrauftrag kann durch privatrechtlichen Auftrag erteilt werden.
 2.7 Gastdozentinnen und Gastdozenten
@@ -578,6 +622,7 @@ Pauschalbetrag.
 3. Assistentinnen und Assistenten
 3.1 Gemeinsame Bestimmungen
 Art. 41 [Fassung vom 17. 12. 2008]
+
 Kategorien
 Assistentinnen und Assistenten sind
 a
@@ -627,7 +672,6 @@ Assistentinnen und Assistenten mit Dissertation sowie Assistenzärztinnen und As
 Art. 43
 Ziel
 Die Assistenz dient der wissenschaftlichen Weiterqualifizierung und dem Erwerb beruflicher Erfahrung.
-
 Art. 44
 Voraussetzungen
 1 Die Anstellung als Oberassistentin oder als Oberassistent setzt ein Doktorat voraus.
@@ -656,6 +700,7 @@ dafür verwendet werden.
 
 Weiterqualifizierung. Sie sind in der Regel berechtigt, die für die fachliche Qualifikation notwendige Ausund Weiterbildung im Rahmen ihrer Arbeitszeit zu absolvieren.
 Art. 46
+
 Befristung
 1 Die Dauer der Anstellung als Oberassistentin oder Oberassistent, Oberärztin II oder Oberarzt II,
 
@@ -686,10 +731,9 @@ Aufgaben
 1 Wissenschaftliche Assistentinnen und Assistenten arbeiten in Lehre, Forschung und gegebenenfalls
 
 Dienstleistung ihres Instituts oder einer anderen Organisationseinheit mit.
+2 Ausnahmsweise können sie eine Dissertation verfassen. Für diese Arbeit kann mindestens ein Drittel
 
-2 In begründeten Fällen kann das Verfassen einer Dissertation vereinbart werden. Für diese Arbeit kann
-
-ein Drittel der Arbeitszeit verwendet werden.
+der Arbeitszeit verwendet werden. Die Universität regelt die Einzelheiten. [Fassung vom 22. 12. 2010]
 Art. 46d [Eingefügt am 17. 12. 2008]
 Befristung
 Die Dauer der Anstellung als wissenschaftliche Assistentin oder wissenschaftlicher Assistent ist,
@@ -735,7 +779,6 @@ Die Dauer der Anstellung als Hilfsassistentin oder als Hilfsassistent ist, unabh
 Beschäftigungsgrad, auf höchstens vier Jahre befristet.
 4. Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter
 Art. 49
-
 ... [Aufgehoben am 15. 10. 2008]
 Art. 49a [Eingefügt am 17. 12. 2008]
 Befristung
@@ -775,7 +818,7 @@ Krankentaggeldversicherung abschliessen.
 Drittmittelkonto zu finanzieren.
 3 Durch Drittmittel finanzierte Mitarbeiterinnen und Mitarbeiter beteiligen sich an der Prämie zu gleichen
 
-Teilen wie durch Staatsmittel finanzierte Angestellte. [Eingefügt am 17. 12. 2008]
+Teilen wie durch Staatsmittel finanzierte Angestellte.
 Art. 52
 Auflösung des Arbeitsverhältnisses [Fassung vom 17. 12. 2008]
 1 Die Universitätsleitung hat für die Auflösung des Anstellungsverhältnisses triftige Gründe anzugeben.
@@ -852,6 +895,7 @@ Dienstleistungen abgewichen werden, wenn für Lehre oder Forschung ein erheblich
 
 und die Zahlungsmodalitäten.
 Art. 52c [Eingefügt am 4. 7. 2001]
+
 Anteil an Organisationseinheit
 1 Im Leistungsauftrag der Organisationseinheiten mit ständiger Dienstleistung wird die
 
@@ -869,8 +913,8 @@ Leistungsentgelte
 1 Aus dem einer Organisationseinheit zustehenden Anteil aus dem Dienstleistungsertrag können nach
 
 Massgabe des Dekrets vom 19. November 1997 über die Grundsätze der Gehaltsordnung und weiterer
-Leistungen für die Mitarbeiterinnen und Mitarbeiter der Universität [BSG 436.111] (UniD) persönliche
-Leistungsentgelte ausgerichtet werden.
+Leistungen für die Mitarbeiterinnen und Mitarbeiter der Universität [Aufgehoben durch Änderung Gesetz über
+die Universität, BSG 436.11; BAG 11–11] (UniD) persönliche Leistungsentgelte ausgerichtet werden.
 2 Die Arbeitgeberbeiträge für die Sozialversicherungen gehen zu Lasten des Anteils, welcher der
 
 Organisationseinheit zusteht.
@@ -887,7 +931,6 @@ Dozentinnen und Dozenten sowie von Assistentinnen und Assistenten.
 
 Assistenten, die Nebenbeschäftigungen von weiteren Mitarbeiterinnen und Mitarbeitern sowie die
 Ausübung öffentlicher Ämter richten sich nach der Personalgesetzgebung.
-
 3 Die privatärztliche Tätigkeit der in den Universitätsspitälern tätigen ordentlichen Professorinnen und
 
 Professoren richtet sich nach den Bestimmungen der Spitalgesetzgebung.
@@ -942,12 +985,10 @@ e
 
 ... [Aufgehoben am 17. 12. 2008]
 
-2 Die anderen Nebenbeschäftigungen von ordentlichen Professorinnen und Professoren, namentlich
+2 Die anderen Nebenbeschäftigungen, namentlich Mandate in der Beratung oder in der Weiter- und
 
-Mandate [Fassung vom 17. 12. 2008] in der Beratung oder in der Weiter- und Fortbildung sowie
-Verwaltungsrats- und Stiftungsratsmandate [Fassung vom 17. 12. 2008] , bedürfen einer Bewilligung der
-Erziehungsdirektion, solche von übrigen Dozentinnen und Dozenten sowie von Assistentinnen und
-Assistenten einer Bewilligung der Universitätsleitung.
+Fortbildung, Verwaltungsrats- und Stiftungsratsmandate, bedürfen einer Bewilligung der
+Universitätsleitung. [Fassung vom 22. 12. 2010]
 3 Teilzeitlich tätige Dozentinnen und Dozenten oder Assistentinnen und Assistenten benötigen nur dann
 
 eine Bewilligung, wenn die zeitliche Beanspruchung der Nebenbeschäftigungen und der dienstlichen
@@ -978,16 +1019,18 @@ Beschäftigungsgrad entsprechend herabzusetzen.
 
 Art. 57
 Selbstdeklaration
-1 Die ordentlichen Professorinnen und Professoren haben der Rektorin oder dem Rektor jährlich in Form
+1 Die ordentlichen und ausserordentlichen [Fassung vom 22. 12. 2010] Professorinnen und Professoren
 
-einer Selbstdeklaration über ihre Nebenbeschäftigungen Auskunft zu geben. [Fassung vom 12. 3. 2008]
+haben der Rektorin oder dem Rektor jährlich in Form einer Selbstdeklaration über ihre
+Nebenbeschäftigungen Auskunft zu geben. [Fassung vom 12. 3. 2008]
 2 Sie haben auf einem Formular die im Berichtsjahr ausgeführten Nebenbeschäftigungen, die dafür
 
 aufgewendete Zeit, die Erträge daraus sowie die dafür beanspruchte Infrastruktur zu melden.
-3 Die Rektorin oder der Rektor erstellt jährlich einen Bericht über die Nebenbeschäftigungen der
+3 Die Rektorin oder der Rektor erstellt jährlich einen Bericht über sämtliche Nebenbeschäftigungen der
 
-ordentlichen Professorinnen und Professoren. Die Erziehungsdirektion genehmigt den Bericht und leitet
-allfällige Massnahmen ein. [Fassung vom 12. 3. 2008]
+ordentlichen und ausserordentlichen Professorinnen und Professoren. Die Universitätsleitung genehmigt
+den Bericht und leitet allfällige Massnahmen ein. Sie stellt der Erziehungsdirektion eine Kopie des Berichts
+zur Kenntnisnahme zu. [Fassung vom 22. 12. 2010]
 4 Die übrigen Dozentinnen und Dozenten sowie die Assistentinnen und Assistenten haben der Rektorin
 
 oder dem Rektor jährlich in Form einer Selbstdeklaration über ihre Nebenbeschäftigungen Auskunft zu
@@ -1046,7 +1089,6 @@ werden, erarbeitet die betroffene Fakultät einen Strukturbericht zuhanden der U
 Professuren mit einem medizinischen Dienstleistungsauftrag an den Organisationseinheiten gemäss
 Anhang 2 hat mindestens eine Vertreterin oder ein Vertreter der Leitung des betroffenen Spitals oder des
 betroffenen Dienstes in der Strukturkommission Einsitz mit Stimmrecht. [Fassung vom 1. 9. 2004]
-
 2 Bei Freiwerden einer Professur ist insbesondere aufzuzeigen, ob und aus welchen Gründen diese
 
 unverändert wiederbesetzt, verändert, namentlich der Lehr- und Forschungsauftrag neu umschrieben,
@@ -1060,34 +1102,31 @@ den Zielen und Vorgaben des Regierungsrates und der Leistungsvereinbarung, sind 
 
 für die Erarbeitung des Strukturberichts zuständig.
 Art. 61
-Strukturentscheidung
-1. Ordentliche Professur
-1 Die Universitätsleitung prüft den Strukturbericht. Sie beschliesst die unveränderte Wiederbesetzung
+Strukturentscheidung [Fassung vom 22. 12. 2010]
+1 Die Universitätsleitung prüft den Strukturbericht. Sie beschliesst die unveränderte Wiederbesetzung, die
 
-einer ordentlichen Professur und setzt die Erziehungsdirektion davon in Kenntnis. Bei einer ordentlichen
-Professur mit einem medizinischen Dienstleistungsauftrag an einer Organisationseinheit gemäss Anhang
-2 wird zusätzlich die Gesundheits- und Fürsorgedirektion in Kenntnis gesetzt. [Fassung vom 1. 9. 2004]
-2 Sie stellt der Erziehungsdirektion Antrag auf Veränderung, Aufhebung oder Schaffung einer ordentlichen
+Veränderung, die Aufhebung oder die Schaffung einer ordentlichen oder einer ausserordentlichen
+Professur. [Fassung vom 22. 12. 2010]
+2 Bei einer ordentlichen oder ausserordentlichen Professur mit einem medizinischen
 
-Professur.
-3 Die Erziehungsdirektion prüft den Antrag und stellt dem Regierungsrat Antrag auf Veränderung,
+Dienstleistungsauftrag an einem Universitätsspital beschliesst die Universitätsleitung im Einvernehmen mit
+der Spitalleitung gestützt auf den Vertrag gemäss Artikel 53 UniG. [Fassung vom 22. 12. 2010]
+3 ... [Aufgehoben am 22. 12. 2010]
 
-Aufhebung oder Schaffung einer ordentlichen Professur. Bei ordentlichen Professuren mit einem
-medizinischen Dienstleistungsauftrag an den Organisationseinheiten gemäss Anhang 2 erfolgt der Antrag
-gemeinsam mit der Gesundheits- und Fürsorgedirektion. [Fassung vom 1. 9. 2004]
 Art. 62
-2. Ausserordentliche Professur
-Die Universitätsleitung prüft den Strukturbericht und beschliesst die unveränderte Wiederbesetzung,
-Veränderung, Aufhebung oder Schaffung einer ausserordentlichen Professur.
+... [Aufgehoben am 22. 12. 2010]
 2. Besetzung einer ordentlichen oder ausserordentlichen Professur
 Art. 63 [Fassung vom 27. 8. 2003]
+
 Ausschreibung
 1 Nach dem Beschluss über die unveränderte Wiederbesetzung, Veränderung oder Schaffung einer
 
 ordentlichen oder ausserordentlichen Professur schreibt die Rektorin oder der Rektor die Stelle aus.
-2 Eine Ausschreibung unterbleibt, wenn die Anstellung [Fassung vom 15. 10. 2008] einer bisherigen
+2 Eine Ausschreibung unterbleibt, wenn die Anstellung einer bisherigen Assistenzprofessorin oder eines
 
-Assistenzprofessorin oder eines bisherigen Assistenzprofessors mit „tenure track“ vorgesehen ist.
+bisherigen Assistenzprofessors mit «tenure track» vorgesehen ist sowie im Falle einer internen
+Beförderung von einer Assistenz- oder assoziierten Professur zu einer ausserordentlichen Professur oder
+von einer ausserordentlichen Professur zu einer ordentlichen Professur. [Fassung vom 22. 12. 2010]
 Art. 64
 Vorbereitung des Anstellungsantrags [Fassung vom 15. 10. 2008]
 1 Für die Vorbereitung des Anstellungsantrag setzt die betroffene Fakultät eine Anstellungskommission
@@ -1181,25 +1220,18 @@ mindestens zwei auswärtige Gutachten über die Kandidatinnen und Kandidaten.
 4 Bei gesamtuniversitären Professuren ist die der betreffenden Einheit zugeordnete ständige Kommission
 
 für den Beschluss des Anstellungsantrags [Fassung vom 15. 10. 2008] zuständig.
-Art. 66
+Art. 66 [Fassung vom 22. 12. 2010]
 Anstellungsantrag
 1. Ordentliche Professur [Fassung vom 15. 10. 2008]
-1 Die Universitätsleitung prüft den Anstellungsantrag [Fassung vom 15. 10. 2008] für die Besetzung einer
+1 Die Universitätsleitung prüft den Anstellungsantrag für die Besetzung einer ordentlichen Professur und
 
-ordentlichen Professur und stellt der Erziehungsdirektion Antrag auf Aufnahme von
-Anstellungsverhandlungen [Fassung vom 15. 10. 2008] mit einer bestimmten Kandidatin oder einem
-bestimmten Kandidaten.
-2 Nach Genehmigung durch die Erziehungsdirektion werden die Anstellungsverhandlungen [Fassung vom
+nimmt die Anstellungsverhandlungen mit einer bestimmten Kandidatin oder einem bestimmten Kandidaten
+auf.
+2 Folgt die Universitätsleitung dem Anstellungsantrag nicht, so hat sie dies zu begründen.
+3 Bei ordentlichen Professuren mit einem medizinischen Dienstleistungsauftrag an den
 
-15. 10. 2008] aufgenommen. Bei ordentlichen Professuren mit einem medizinischen Dienstleistungsauftrag
-
-an den Organisationseinheiten gemäss Anhang 2 ist zusätzlich die Genehmigung durch die Gesundheits-
-
-und Fürsorgedirektion erforderlich. [Fassung vom 1. 9. 2004]
-3 Beabsichtigt die Erziehungsdirektion, eine nicht vorgeschlagene Kandidatin oder einen nicht
-
-vorgeschlagenen Kandidaten in das Anstellungsverfahren [Fassung vom 15. 10. 2008] aufzunehmen, so
-gibt sie der Universität Gelegenheit zur Stellungnahme.
+Organisationseinheiten gemäss Anhang 2 richtet sich das Zusammenwirken und das Einigungsverfahren
+nach dem Vertrag gemäss Artikel 53 UniG mit dem betroffenen Spital.
 Art. 67
 2. Ausserordentliche Professur
 Die Universitätsleitung prüft den Anstellungsantrag [Fassung vom 15. 10. 2008] für die Besetzung einer
@@ -1214,33 +1246,25 @@ Kandidatin oder dem Kandidaten.
 
 betroffenen Fakultät, bei gesamtuniversitären Professuren die Präsidentin oder der Präsident der der
 betreffenden Einheit zugeordneten ständigen Kommission teil.
-3 Bei ordentlichen Professuren lädt die Rektorin oder der Rektor eine Vertreterin oder einen Vertreter der
-
-Erziehungsdirektion ein. Bei ordentlichen und ausserordentlichen Professuren mit einem medizinischen
-Dienstleistungsauftrag an den Organisationseinheiten gemäss Anhang 2 lädt die Rektorin oder der Rektor
-eine Vertreterin oder einen Vertreter der Gesundheits- und Fürsorgedirektion ein. [Fassung vom 1. 9. 2004]
+3 ... [Aufgehoben am 22. 12. 2010]
 4 Die Rektorin oder der Rektor zieht bei Bedarf weitere Vertreterinnen oder Vertreter, namentlich der
 
 betroffenen Fakultäten oder kantonaler Direktionen, bei.
 5 Den eingeladenen Kandidatinnen und Kandidaten werden die Reise- und Aufenthaltsspesen vergütet.
 
-Art. 69
+Art. 69 [Fassung vom 22. 12. 2010]
 Anstellung
 1. Ordentliche Professur [Fassung vom 15. 10. 2008]
-1 Nach Abschluss der Anstellungsverhandlungen [Fassung vom 15. 10. 2008] und Zusage der Kandidatin
+1 Nach Abschluss der Anstellungsverhandlungen und Zusage der Kandidatin oder des Kandidaten stellt
 
-oder des Kandidaten stellt die Universitätsleitung der Erziehungsdirektion Antrag auf Anstellung [Fassung
-vom 15. 10. 2008] der Kandidatin zur ordentlichen Professorin beziehungsweise des Kandidaten zum
-ordentlichen Professor.
-2 Die Erziehungsdirektion prüft den Antrag und stellt dem Regierungsrat Antrag auf Anstellung [Fassung
+die Universitätsleitung die Kandidatin als ordentliche Professorin oder den Kandidaten als ordentlichen
+Professor an.
+2 Der Anstellungsvertrag wird der Erziehungsdirektion zur Kenntnis gebracht. Bei Professuren mit
 
-vom 15. 10. 2008] einer ordentlichen Professorin oder eines ordentlichen Professors. Bei ordentlichen
-
-Professuren mit einem medizinischen Dienstleistungsauftrag an den Organisationseinheiten gemäss
-Anhang 2 stellt die Erziehungsdirektion gemeinsam mit der Gesundheits- und Fürsorgedirektion Antrag.
-[Fassung vom 1. 9. 2004]
-
+medizinischem Dienstleistungsauftrag wird er zusätzlich der Gesundheits- und Fürsorgedirektion zur
+Kenntnis gebracht.
 Art. 70
+
 2. Ausserordentliche Professur
 Nach Abschluss der Anstellungsverhandlungen und Zusage der Kandidatin oder des Kandidaten stellt die
 Universitätsleitung die Kandidatin zur ausserordentlichen Professorin beziehungsweise den Kandidaten
@@ -1254,7 +1278,6 @@ V. Forschungs- und Bildungsurlaube
 1. Gemeinsame Bestimmungen
 Art. 72
 Grundsatz
-
 1 Die Universitätsleitung kann einer Dozentin oder einem Dozenten im Einvernehmen mit der zuständigen
 
 Fakultät einen Forschungs- oder Bildungsurlaub gewähren.
@@ -1281,7 +1304,8 @@ des Berichts an die Erziehungsdirektion weiter.
 Art. 74
 Gehaltskürzung
 Während des Bezugs eines Urlaubs wird das Monatsgehalt einer Dozentin oder eines Dozenten,
-einschliesslich des 13. Monatsgehalts, um zehn Prozent gekürzt. Die Sozialzulagen werden nicht gekürzt.
+einschliesslich des 13. Monatsgehalts, um zehn Prozent gekürzt. Die Familien- und Betreuungszulagen
+[Fassung vom 22. 12. 2010] werden nicht gekürzt.
 Art. 75
 Stellvertretung
 1 Die Dozentin oder der Dozent hat im Einvernehmen mit dem Institut oder einer anderen
@@ -1344,9 +1368,9 @@ Ausserordentlicher Forschungsurlaub
 1 Die Erziehungsdirektion kann der Rektorin oder dem Rektor beziehungsweise den Vizerektorinnen oder
 
 Vizerektoren nach Ablauf ihrer Amtstätigkeit einen ausserordentlichen Forschungsurlaub gewähren.
-2 Die Universitätsleitung kann den Dekaninnen oder Dekanen von grossen Fakultäten nach Ablauf ihrer
+2 Die Universitätsleitung kann den Dekaninnen oder Dekanen [Fassung vom 22. 12. 2010] nach Ablauf
 
-Amtstätigkeit einen ausserordentlichen Forschungsurlaub gewähren.
+ihrer Amtstätigkeit einen ausserordentlichen Forschungsurlaub gewähren.
 3. Übrige Dozentinnen und Dozenten
 Art. 82
 Grundsatz
@@ -1385,12 +1409,11 @@ oder teilweise zurückzuzahlen.
 2 Die Rückzahlungsverpflichtung gilt nicht bei Bezug eines ausserordentlichen Forschungsurlaubs sowie
 
 bei Tod oder Invalidität der Dozentin oder des Dozenten.
-
 Art. 85
 Umfang
 Tritt die Dozentin oder der Dozent während des Urlaubs oder innerhalb von zwei Jahren nach Bezug des
-Urlaubs aus dem Kantonsdienst aus, ist das während des Urlaubs bezogene Gehalt (ohne Sozialzulagen)
-wie folgt zurückzuzahlen:
+Urlaubs aus dem Kantonsdienst aus, ist das während des Urlaubs bezogene Gehalt (ohne Familien- und
+Betreuungszulagen [Fassung vom 22. 12. 2010] ) wie folgt zurückzuzahlen:
 a
 
 bei Austritt während des Urlaubs: 100 Prozent,
@@ -1408,18 +1431,16 @@ Befreiung
 Bedeutet die Rückzahlungsverpflichtung eine besondere Härte für die Dozentin oder den Dozenten, kann
 die Universitätsleitung im Einvernehmen mit der Erziehungsdirektion teilweise oder ganz auf die
 Rückforderung verzichten.
-VI. Zulassung an die Universität
+VI. Zulassung an die Universität und Disziplinarbestimmungen [Titel Fassung vom 22. 12. 2010]
 1. Zulassungsbedingungen für das Studium
 Art. 87
 Für alle Studiengänge anerkannte Ausweise
 1 Folgende Vorbildungs- und Studienausweise berechtigen zur Zulassung zu allen Studiengängen im
 
-Lizenziats- oder Bachelorstudium und zum medizinischen Studiengang: [Einleitungssatz Fassung vom 28. 6.
-2006]
-
+Bachelorstudium: [Einleitungssatz Fassung vom 22. 12. 2010]
 a
 
-eidgenössische Maturität,
+eidgenössische Maturität oder eidgenössisch anerkannte Maturität, [Fassung vom 22. 12. 2010]
 
 b
 
@@ -1428,12 +1449,12 @@ Schweizerischen Maturitätskommission, [Fassung vom 28. 6. 2006]
 
 c
 
-kantonale oder kantonal anerkannte gymnasiale Maturität, die schweizerisch anerkannt ist,
-[Fassung vom 28. 6. 2006]
+... [Aufgehoben am 22. 12. 2010]
 
 d
 
-Bachelor einer schweizerischen universitären Hochschule, [Eingefügt am 28. 6. 2006]
+Bachelor einer schweizerischen universitären Hochschule, Fachhochschule oder pädagogischen
+Hochschule, [Fassung vom 22. 12. 2010]
 
 e
 
@@ -1451,8 +1472,8 @@ Studienrichtung, sofern die in den Studienreglementen gestellten zusätzlichen A
 werden. [Eingefügt am 28. 6. 2006]
 4 Bei den medizinischen Studiengängen bleiben weitere Zulassungsvoraussetzungen nach Bundesrecht
 
-sowie die Bestimmungen betreffend ausländische Studienanwärterinnen und Studienanwärter in Anhang 4
-vorbehalten. [Fassung vom 17. 12. 2008]
+sowie die Bestimmungen betreffend ausländische Studienanwärterinnen und Studienanwärter in Anhang 3
+[Fassung vom 22. 12. 2010] vorbehalten. [Fassung vom 17. 12. 2008]
 Art. 88
 Weitere schweizerische Ausweise
 1. Grundsatz
@@ -1464,17 +1485,16 @@ werden.
 
 alle nichtmedizinischen Studiengänge anerkannt.
 Art. 89 [Fassung vom 28. 6. 2006]
-
 2. Anerkennung
 1 Der Anhang 1 enthält diejenigen schweizerischen Vorbildungs- und Studienausweise, die für alle nicht
 
-medizinischen Lizenziats- und Bachelorstudiengänge anerkannt oder teilanerkannt oder für einzelne nicht
-medizinische Lizenziats- und Bachelorstudiengänge anerkannt werden.
+medizinischen Bachelorstudiengänge [Fassung vom 22. 12. 2010] anerkannt oder teilanerkannt oder für
+einzelne nicht medizinische Bachelorstudiengänge [Fassung vom 22. 12. 2010] anerkannt werden.
 2 Nicht im Anhang 1 aufgeführte weitere schweizerische Vorbildungs- und Studienausweise überprüft die
 
 Universitätsleitung unter Berücksichtigung von gesamtschweizerischen Richtlinien auf ihre Gleichwertigkeit
 mit einer schweizerischen gymnasialen Maturität. Sie kann einen Ausweis für alle nicht medizinischen
-Lizenziats- und Bachelorstudiengänge anerkennen oder teilanerkennen.
+Bachelorstudiengänge [Fassung vom 22. 12. 2010] anerkennen oder teilanerkennen.
 Art. 90
 3. Aufnahmeprüfung
 1 Die Universitätsleitung legt bei teilanerkannten Vorbildungs- und Studienausweisen den Umfang der
@@ -1492,18 +1512,25 @@ anerkannt oder teilanerkannt werden.
 2 Teilanerkannte Vorbildungs- und Studienausweise werden nach Bestehen einer Aufnahmeprüfung für
 
 alle nichtmedizinischen Studiengänge anerkannt.
-3 Bei den medizinischen Studiengängen richtet sich die Zulassung von ausländischen Vorbildungs- und
+3 Ein Bachelorabschluss mit mindestens dreijähriger Ausbildung oder ein Masterabschluss in einem
 
-Studienausweisen nach Bundesrecht.
+akademischen Studiengang einer anerkannten ausländischen Universität berechtigen zur Zulassung zu
+allen Bachelorstudiengängen, für die keine Zulassungsbeschränkung gilt. Artikel 97 bleibt vorbehalten.
+[Fassung vom 22. 12. 2010]
+4 Bei den medizinischen Studiengängen richtet sich die Zulassung von ausländischen Vorbildungs- und
+
+Studienausweisen nach Bundesrecht. [Entspricht dem bisherigen Absatz 3]
 Art. 92
 2. Anerkennung
 1 Die Universitätsleitung legt unter Berücksichtigung der Gleichwertigkeit mit einer schweizerischen
 
 gymnasialen Maturität und gesamtschweizerischen Richtlinien fest, welche ausländischen Vorbildungsund Studienausweise für alle nichtmedizinischen Studiengänge anerkannt oder teilanerkannt werden.
 2 Vorbehalten bleiben direkt anwendbare völkerrechtliche Verträge.
-3 Die Universitätsleitung erlässt bernische Richtlinien über die anerkannten und teilanerkannten
+3 Die Universitätsleitung erlässt ein Reglement über die anerkannten und teilanerkannten ausländischen
 
-ausländischen Vorbildungs- und Studienausweise. Diese sind universitätsintern zu veröffentlichen.
+Vorbildungs- und Studienausweise und bezeichnet darin die anerkannten ausländischen Universitäten
+
+gemäss Artikel 91 Absatz 3. [Fassung vom 22. 12. 2010]
 Art. 93
 3. Aufnahmeprüfung
 1 Die Universitätsleitung legt bei teilanerkannten ausländischen Vorbildungs- und Studienausweisen den
@@ -1515,46 +1542,34 @@ Ergänzungsprüfungen der Universität Bern [BSG 436.73].
 3 Die Universitätsleitung kann auch die durch die Schweizerische Hochschulrektorenkonferenz
 
 durchgeführte Aufnahmeprüfung anerkennen.
-Art. 94
-4. Sprachkenntnisse [Fassung vom 4. 7. 2001]
-1 Die Universitätsleitung kann den Nachweis genügender Sprachkenntnisse in der Unterrichtssprache
-
-verlangen. [Fassung vom 4. 7. 2001]
-2 ... [Aufgehoben am 4. 7. 2001]
-3 ... [Aufgehoben am 4. 7. 2001]
-
+Art. 94 [Fassung vom 22. 12. 2010]
+4. Sprachkenntnisse
+Die Universität kann den Nachweis genügender Sprachkenntnisse in der Unterrichtssprache verlangen.
 Art. 95
 ... [Aufgehoben am 12. 3. 2008]
-
-Art. 96
+Art. 96 [Fassung vom 22. 12. 2010]
 Gaststudierende
-1 Inhaberinnen und Inhaber eines nicht anerkannten oder nicht überprüften Vorbildungs- oder
+1 Studierende, die an einer anerkannten Hochschule eingeschrieben sind, können als Gaststudierende
 
-Studienausweises können aufgrund des Abgangszeugnisses oder der Beurlaubungsbestätigung einer
-anderen Hochschule als Gaststudierende im bisherigen oder in einem verwandten Studiengang
-immatrikuliert werden, sofern sie an der betreffenden Hochschule mindestens während zwei Semestern
-eingeschrieben waren.
-2 Die Immatrikulation als Gaststudierende oder als Gaststudierender berechtigt nicht zum Ablegen von
+immatrikuliert werden.
+2 Die Dauer des Gaststudiums beträgt höchstens zwei Semester.
+3 Die Immatrikulation berechtigt zum Besuch von Veranstaltungen und zum Ablegen einzelner
 
-reglementarischen Leistungskontrollen [Fassung vom 28. 6. 2006] . Vorbehalten bleiben Vereinbarungen mit
-der betreffenden Hochschule.
-3 Die Dauer des Gaststudiums beträgt höchstens zwei Semester. Die Universitätsleitung kann diese in
-
-begründeten Fällen höchstens um zwei weitere Semester verlängern.
-Art. 97
-Fortsetzung des Studiums
-1 Ein als ausreichend beurteilter Ausweis über einen erfolgreich absolvierten Studienabschnitt an einer
-
-anderen schweizerischen Hochschule wird für die Fortsetzung des Studiums im gleichen Studiengang,
-unabhängig vom Vorbildungs- oder Studienausweis, anerkannt.
-2 Die Fakultät oder eine entsprechende weitere Organisationseinheit entscheidet über die Anrechnung
-
-von bereits erbrachten Studienleistungen.
-Art. 98
+Leistungskontrollen. Davon ausgenommen sind Veranstaltungen und Leistungskontrollen der
+Studiengänge mit Zulassungsbeschränkung.
+Art. 97 [Fassung vom 22. 12. 2010]
+Anrechnung von Studienleistungen und Einstufung
+Die Fakultät oder eine entsprechende weitere Organisationseinheit entscheidet über die Anrechnung von
+bereits erbrachten Studienleistungen sowie über die Einstufung im Studium.
+Art. 98 [Fassung vom 22. 12. 2010]
 Nichtzulassung
-Wer an einer anderen Hochschule infolge Nichtbestehens von Leistungskontrollen [Fassung vom 28. 6.
-2006] endgültig vom Weiterstudium in einem Studiengang ausgeschlossen worden ist, wird nicht zum
-Studium in diesem Studiengang zugelassen.
+1 Ein endgültiger Ausschluss in einem Studiengang infolge Nichtbestehens von Leistungskontrollen an der
+
+Universität Bern oder an einer anderen Hochschule schliesst eine Zulassung zum Studium im gleichen
+Studiengang aus.
+2 Ein Ausschluss gemäss Absatz 1 muss im Rahmen des Immatrikulationsverfahrens der Universität
+
+bekanntgegeben werden.
 2. Pflicht zur Immatrikulation
 Art. 99
 Studium
@@ -1568,11 +1583,307 @@ Vereinbarung Teile ihres Studiums an der Universität Bern absolvieren.
 Art. 100
 Doktorstudium
 1 Die Doktorandinnen und Doktoranden müssen sich immatrikulieren.
+
 2 Die Universitätsleitung kann Doktorandinnen und Doktoranden, die keine Leistungen der Universität
 
 beanspruchen, auf Gesuch hin von der Immatrikulationspflicht befreien.
-3 Im Promotionssemester müssen alle Doktorandinnen und Doktoranden immatrikuliert sein.
+3 ... [Aufgehoben am 22. 12. 2010]
 
+3. Zulassungsbeschränkungen für das Studium [Eingefügt am 22. 12. 2010]
+3.1 Allgemeines [Eingefügt am 22. 12. 2010]
+Art. 100a [Eingefügt am 22. 12. 2010]
+Geltungsbereich
+1 Die Zulassungsbeschränkungen gelten für das Studium der Human-, Zahn- und Veterinärmedizin sowie
+
+der Sportwissenschaft an der Universität Bern.
+2 Die verschiedenen Studienprogramme der Sportwissenschaft gelten als Studiengänge im Sinne von
+
+Artikel 29c Absatz 1 UniG.
+3 Werden Zulassungsbeschränkungen zum Studium der Sportwissenschaft angeordnet, so bestimmt der
+
+Regierungsrat, für welche Studienprogramme diese gelten.
+Art. 100b [Eingefügt am 22. 12. 2010]
+Aufnahmekapazität
+1 Der Regierungsrat legt auf Antrag der Universitätsleitung und nach Anhörung der Vereinigung der
+
+Studierenden die maximale Aufnahmekapazität für das erste Jahr der Bachelorstudiengänge der Human-,
+Zahn- und Veterinärmedizin sowie der Sportwissenschaft fest.
+2 Er schöpft dabei die Lehrkapazität der betroffenen Fakultät hinsichtlich Personal, Räumlichkeiten,
+
+Finanzmittel und Infrastruktur aus und trägt den Klinikkapazitäten Rechnung.
+3 Bei veränderten Verhältnissen wird jeweils die Aufnahmekapazität ab dem nächstfolgenden Studienjahr
+
+entsprechend angepasst.
+4 Aufgrund der Aufnahmekapazität im Bachelorstudiengang legt die Universitätsleitung die konkrete
+
+Anzahl der Studienplätze für jedes Studienjahr fest.
+Art. 100c [Eingefügt am 22. 12. 2010]
+Zulassungsbeschränkungen zum Bachelorstudiengang
+1 Der Regierungsrat kann unter den Voraussetzungen von Artikel 29c UniG beschliessen, dass die
+
+Zulassung für die Bachelorstudiengänge beschränkt ist und ein Eignungstest absolviert werden muss.
+2 Der Eignungstest wird bei den medizinischen Studiengängen erst durchgeführt, wenn nach erfolgten
+
+Umleitungen an andere Universitäten die Anzahl Voranmeldungen die Aufnahmekapazität um einen vom
+Regierungsrat festzulegenden Prozentsatz überschreitet.
+3 Der Eignungstest wird bei den Studiengängen der Sportwissenschaft erst durchgeführt, wenn die Anzahl
+
+Voranmeldungen die Aufnahmekapazität um einen vom Regierungsrat festzulegenden Prozentsatz
+überschreitet.
+Art. 100d [Eingefügt am 22. 12. 2010]
+Zulassungsbeschränkungen zum Masterstudiengang
+1 Erlässt der Regierungsrat Zulassungsbeschränkungen für medizinische Bachelorstudiengänge, so
+
+erlässt er die entsprechenden Zulassungsbeschränkungen auch für den darauffolgenden
+Masterstudiengang.
+2 Bei Zulassungsbeschränkungen zum Masterstudiengang werden die Studierenden bevorzugt, die den
+
+Bachelorstudiengang in Bern absolviert haben.
+Art. 100e [Eingefügt am 22. 12. 2010]
+Unterbruch des Studiums
+1 Wer das Studium länger als fünf Jahre unterbrochen hat, hat keinen Anspruch auf einen Studienplatz
+
+und muss den Eignungstest wiederholen.
+2 Bei ausreichender Qualifikation kann die Universitätsleitung auf Antrag der Fakultät eine Person
+
+ausnahmsweise zum Studium wieder zulassen.
+
+3.2 Zulassung zum Bachelorstudiengang [Eingefügt am 22. 12. 2010]
+Art. 100f [Eingefügt am 22. 12. 2010]
+Eignungstest
+1 Der Eignungstest dient der Abklärung der Eignung für den angestrebten Studiengang.
+2 Wer sich vorangemeldet hat, hat sich unter Voraussetzung der Einführung von
+
+Zulassungsbeschränkungen dem Eignungstest zu unterziehen.
+3 Für medizinische Studiengänge richtet sich die Zulassung von ausländischen Studienanwärterinnen und
+
+Studienanwärtern zum Eignungstest nach Anhang 3.
+Art. 100g [Eingefügt am 22. 12. 2010]
+Organisation und Durchführung
+1 Für medizinische Bachelorstudiengänge ist die im Rahmen der Schweizerischen Universitätskonferenz
+
+bestimmte Stelle mit der Organisation und Durchführung der Eignungstests und dem anschliessenden
+Zuteilungsverfahren beauftragt. Die Koordination mit den anderen Kantonen, die einen Eignungstest
+durchführen, ist gewährleistet.
+2 Für sportwissenschaftliche Bachelorstudiengänge bezeichnet die Universitätsleitung die mit der
+
+Durchführung der Eignungstests und dem anschliessenden Zuteilungsverfahren beauftragte Stelle.
+Art. 100h [Eingefügt am 22. 12. 2010]
+Beitrag an die Kosten
+1 Studienanwärterinnen und -anwärter haben sich mit 200 Franken an den Kosten der Durchführung des
+
+Tests zu beteiligen.
+2 Dieser Beitrag ist spätestens 45 Tage vor dem Testtermin an die zuständige Stelle zu entrichten. Wer
+
+den Beitrag nicht innert dieser Frist bezahlt, wird nicht zum Test zugelassen. Die entsprechende
+Anmeldung gilt als zurückgezogen.
+3 Wer lediglich das Testergebnis des Vorjahres gemäss Artikel 100l anrechnen lässt, hat keinen Beitrag
+
+an die Kosten zu entrichten.
+Art. 100i [Eingefügt am 22. 12. 2010]
+Zuteilung der Studienplätze und -orte
+1 Die Studienplätze werden gestützt auf die Testergebnisse zugeteilt.
+2 Bei den medizinischen Studiengängen werden die Studienanwärterinnen und -anwärter auf diejenigen
+
+Universitäten verteilt, die auch einen Eignungstest durchführen.
+3 Bei der Zuteilung der Studienorte gemäss Absatz 2 wird nach Möglichkeit den Wünschen der
+
+Studienanwärterinnen und -anwärter entsprochen. Es werden dabei vorab das Testergebnis, ferner der
+Wohnsitz und in Ausnahmefällen die persönlichen Verhältnisse berücksichtigt.
+4 Die Vorschriften über die Immatrikulation an der Universität Bern bleiben vorbehalten.
+
+Art. 100k [Eingefügt am 22. 12. 2010]
+Abgewiesene Studienanwärterinnen und -anwärter
+1. Testwiederholung
+1 Studienanwärterinnen und -anwärter, die aufgrund des Tests keinen Studienplatz erhalten haben,
+
+können sich wieder für das Studium voranmelden und den Test wiederholen.
+2 Sie werden gleich behandelt wie erstmals angemeldete Studienanwärterinnen und -anwärter. Nur das
+
+letzterzielte Testergebnis zählt.
+Art. 100l [Eingefügt am 22. 12. 2010]
+2. Ohne Testwiederholung
+1 Studienanwärterinnen und -anwärter für einen medizinischen Studiengang, die sich im Jahr, das ihrer
+
+Testabsolvierung folgt, erneut für das Studium voranmelden, können auf eine Testwiederholung
+verzichten. Das im Vorjahr erzielte Testergebnis wird angerechnet.
+2 Das im Vorjahr erzielte Testergebnis wird auf eine Skala umgerechnet, die jener des Tests des
+
+laufenden Jahres gleichwertig ist. Massgebend ist der auf diese Weise berechnete Wert.
+
+Art. 100m [Eingefügt am 22. 12. 2010]
+Unregelmässigkeiten während des Tests
+1 Wer den ordnungsgemässen Testablauf stört, kann durch die Aufsichtsperson von der weiteren
+
+Teilnahme am Test ausgeschlossen werden. Als Testergebnis der Studienanwärterin oder des
+Studienanwärters zählt das bis zum Ausschluss erzielte Testergebnis.
+2 Wer das Testergebnis durch Unredlichkeiten zu beeinflussen versucht, kann durch die Aufsichtsperson
+
+von der weiteren Teilnahme am Test ausgeschlossen werden. Unredlichkeiten sind namentlich das
+Verwenden unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnittes ausserhalb der dafür
+zugestandenen Zeit.
+3 Wird eine Studienanwärterin oder ein Studienanwärter wegen Unredlichkeit von der weiteren Teilnahme
+
+am Test ausgeschlossen oder werden Unredlichkeiten nach Abschluss des Tests festgestellt, gilt ein
+Testergebnis von null Punkten.
+4 Diese Bestimmungen sind beim Eignungstest für medizinische Studiengänge unabhängig vom
+
+jeweiligen Testort auf alle Studienanwärterinnen und -anwärter anwendbar, die als Studienort erster Wahl
+die Universität Bern angegeben haben.
+Art. 100n [Eingefügt am 22. 12. 2010]
+Zulassungsverfügung
+1 Für den Bachelorstudiengang der Human-, Zahn- oder Veterinärmedizin eröffnet die Universitätsleitung
+
+jenen Personen den Entscheid über die Zulassung mittels Verfügung, die entweder als Studienort erster
+Wahl die Universität Bern angegeben haben oder denen an der Universität Bern ein Studienplatz zugeteilt
+wird.
+2 Die Universitätsleitung eröffnet den Studienanwärterinnen und -anwärtern für den Bachelorstudiengang
+
+der Sportwissenschaft mittels Verfügung den Entscheid über die Zulassung.
+Art. 100o [Eingefügt am 22. 12. 2010]
+Bestätigung der Studienaufnahme
+1 Wer zugelassen ist, muss innerhalb der angesetzten Frist bestätigen, dass sie oder er das Studium auf
+
+den angegebenen Zeitpunkt hin aufnehmen wird.
+2 Die Frist beträgt mindestens zehn Tage.
+3 Bleibt die Bestätigung aus, gilt die Zulassungsverfügung als aufgehoben, und der Studienplatz ist frei
+
+verfügbar.
+4 Freigewordene Studienplätze werden nach dem Verfahren gemäss Artikel 100i Studienanwärterinnen
+
+und -anwärtern der gleichen Testkohorte zugeteilt, die noch keinen Studienplatz erhalten haben.
+5 Der Anspruch auf den erteilten Studienplatz in Sportwissenschaft kann auch für das darauffolgende
+
+Studienjahr geltend gemacht werden.
+Art. 100p [Eingefügt am 22. 12. 2010]
+Studienwechsel bei medizinischen Bachelorstudiengängen
+1 Für Studierende, die in einen Bachelorstudiengang der Human-, Zahn- und Veterinärmedizin mit
+
+Zulassungsbeschränkungen aufgenommen werden möchten, gilt Folgendes:
+a
+
+Studierende der Human- und Zahnmedizin, die innerhalb der Universität Bern in den anderen
+medizinischen Studiengang wechseln möchten und nach dem in dieser Verordnung
+beschriebenen Verfahren zum Bachelorstudiengang zugelassen wurden, können ab erfolgreich
+abgeschlossenem zweiten Studienjahr zum angestrebten Studiengang zugelassen werden,
+sofern sie die Zulassungsvoraussetzungen für den angestrebten Studiengang erfüllen und
+Studienplätze vorhanden sind. Sie haben bei der Vergabe der Studienplätze gegenüber
+Studierenden von anderen Universitäten Vorrang.
+
+b
+
+Studierende der Human- und Zahnmedizin von anderen Universitäten, die nach dem in dieser
+Verordnung beschriebenen Verfahren zum Bachelorstudiengang zugelassen wurden, können ab
+erfolgreich abgeschlossenem zweiten Studienjahr in denselben Studiengang zugelassen werden,
+sofern sie die übrigen Zulassungsvoraussetzungen erfüllen und Studienplätze vorhanden sind.
+Sie können gleichzeitig den medizinischen Studiengang wechseln, sofern sie die
+Zulassungsvoraussetzungen für den angestrebten Studiengang erfüllen und Studienplätze
+vorhanden sind.
+
+c
+
+Studierende von anderen Universitäten sowie Studierende, die innerhalb der Universität Bern
+den medizinischen Studiengang wechseln möchten und nicht nach dem in dieser Verordnung
+beschriebenen Verfahren zugelassen wurden, können ab erfolgreich abgeschlossenem zweiten
+Studienjahr zugelassen werden, sofern sie die übrigen Zulassungsvoraussetzungen erfüllen und
+Studienplätze vorhanden sind. Studierende der Medizin der Universität Bern haben bei der
+Vergabe der Studienplätze gegenüber Medizinstudierenden von anderen Universitäten Vorrang.
+
+d
+
+Ein Standortwechsel innerhalb der Vetsuisse-Fakultät ist ab abgeschlossenem ersten
+Studienjahr möglich, sofern die übrigen Zulassungsvoraussetzungen erfüllt und Studienplätze
+vorhanden sind. Erbrachte Leistungen können angerechnet werden.
+
+e
+
+Ein Wechsel zwischen dem Studiengang der Veterinärmedizin und demjenigen der Human- oder
+Zahnmedizin ist ab abgeschlossenem ersten Studienjahr möglich, sofern die übrigen
+Zulassungsvoraussetzungen erfüllt und Studienplätze vorhanden sind. Erbrachte Leistungen
+können angerechnet werden.
+
+2 Die Universität regelt die Einzelheiten zu der Zuteilung der Studienplätze gemäss Absatz 1 in ihren
+
+Richtlinien.
+Art. 100q [Eingefügt am 22. 12. 2010]
+Studienwechsel bei Bachelorstudiengängen der Sportwissenschaft
+Für Studierende, die in ein Bachelorstudiengang der Sportwissenschaft mit Zulassungsbeschränkungen
+aufgenommen werden möchten, gilt Folgendes:
+a
+
+Studierende, die innerhalb der Universität Bern das Bachelorstudienprogramm wechseln
+möchten und nach dem in dieser Verordnung beschriebenen Verfahren zum
+Bachelorstudiengang zugelassen wurden, können zum angestrebten Studienprogramm
+zugelassen werden.
+
+b
+
+Studierende eines Bachelorstudienprogramms der Sportwissenschaft der Universität Bern, für
+das die Zulassung nicht beschränkt war, können zum angestrebten Bachelorstudienprogramm
+zugelassen werden, sofern sie den Eignungstest absolvieren und aufgrund ihres Testergebnisses
+einen Studienplatz zugewiesen erhalten.
+
+c
+
+Studierende der Sportwissenschaft von anderen Universitäten können zum angestrebten
+Bachelorstudienprogramm zugelassen werden, sofern sie die Zulassungsvoraussetzungen der
+Universität Bern erfüllen, den Eignungstest absolvieren und aufgrund ihres Testergebnisses
+einen Studienplatz zugewiesen erhalten und im Falle einer Einstufung in höhere Semester dort
+Studienplätze vorhanden sind.
+
+d
+
+Der Eignungstest kann erlassen werden, falls die Studierenden einen äquivalenten Test einer
+anderen Universität bestanden haben.
+
+3.3 Zulassung zum medizinischen Masterstudiengang [Eingefügt am 22. 12. 2010]
+Art. 100r [Eingefügt am 22. 12. 2010]
+1 Zu einem Masterstudiengang der Human-, Zahn- und Veterinärmedizin mit Zulassungsbeschränkungen
+
+wird zugelassen, wer über einen Bachelorabschluss oder einen äquivalenten Abschluss in der
+entsprechenden Studienrichtung verfügt.
+2 Anspruch auf einen Studienplatz haben Personen, die im vorangehenden Semester in Bern das
+
+Bachelorstudium (B Med, B Med Dent oder B Vet Med) erfolgreich abgeschlossen haben, sowie Personen,
+die aufgrund von Vereinbarungen mit anderen Hochschulen übernommen werden müssen.
+3 Bestehen weitere Studienplätze, so teilt die Universität sie gemäss ihren Richtlinien zu.
+
+4. Disziplinarrecht [Eingefügt am 22. 12. 2010]
+Art. 100s [Eingefügt am 22. 12. 2010]
+
+1 Ein Verstoss gegen die Disziplinarordnung liegt vor, wenn Studierende gegen die Haus- oder
+
+Studienordnung oder bei Gelegenheit ihres Studiums gegen Verbote oder Gebote der Rechtsordnung
+verstossen.
+2 Bei einem leichten Verstoss gegen die Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der
+
+Wissenschaft kann die Dekanin oder der Dekan der zuständigen Fakultät der fehlbaren Person einen
+Verweis erteilen.
+3 Bei einem schweren oder wiederholten Verstoss gegen die Disziplinarordnung oder gegen den
+
+Grundsatz der Lauterkeit der Wissenschaft sind folgende Sanktionen möglich:
+a
+
+Die Rektorin oder der Rektor kann der fehlbaren Person einen Verweis erteilen.
+
+b
+
+Die Universitätsleitung kann einen Ausschluss von einzelnen Lehrveranstaltungen oder von der
+Benützung einzelner Universitätseinrichtungen für die Dauer von einem oder mehreren
+Semestern verfügen, wobei diese Massnahmen miteinander verbunden werden können.
+
+c
+
+Die Universitätsleitung kann einen vorübergehenden oder dauerhaften Ausschluss vom Studium
+an der Universität verfügen.
+
+4 Wenn die Umstände es erfordern, kann die Rektorin oder der Rektor zusätzlich oder anstelle der in
+
+Absatz 3 vorgesehenen Sanktionen weitere, im Interesse der Aufrechterhaltung des regulären
+Universitätsbetriebs liegende Massnahmen treffen.
+5 Weitere rechtliche Massnahmen, namentlich die Einleitung einer Strafverfolgung oder der Entzug von
+
+Titeln, bleiben vorbehalten.
 VII. Hochschulplanung und Berichterstattung
 Art. 101
 Grundsatz
@@ -1595,7 +1906,9 @@ Leitbild
 2 Das Leitbild enthält insbesondere die allgemeinen Zielsetzungen der Universität. Es nimmt Bezug auf
 
 wissenschaftliche und gesellschaftliche Bedürfnisse.
-3 Der Regierungsrat beschliesst das Leitbild auf Antrag der Erziehungsdirektion.
+3 Der Senat [Fassung vom 22. 12. 2010] beschliesst das Leitbild auf Antrag der Universitätsleitung
+
+[Fassung vom 22. 12. 2010] .
 
 Art. 103
 Ziele und Vorgaben
@@ -1605,12 +1918,13 @@ und Dienstleistung sowie die finanziellen Eckwerte fest. Sie bezeichnen die Fach
 bisherigen Umfang weitergeführt oder abgebaut werden sollen.
 2 Zur Vorbereitung der Ziele und Vorgaben des Regierungsrates erarbeitet die Erziehungsdirektion
 
-zusammen mit der Universitätsleitung sowie den Fakultäten und der Konferenz der gesamtuniversitären
-Einheiten ein Zielportfolio dieser Organisationseinheiten und der Gesamtuniversität.
+zusammen mit der Universitätsleitung sowie den Fakultäten [Fassung vom 22. 12. 2010] ein Zielportfolio
+dieser Organisationseinheiten und der Gesamtuniversität.
 3 Der Regierungsrat beschliesst die Ziele und Vorgaben auf Antrag der Erziehungsdirektion.
 4 Die Ziele und Vorgaben des Regierungsrates werden periodisch, in der Regel alle vier Jahre,
 
 überarbeitet und den neuen Gegebenheiten angepasst.
+
 Art. 104
 Leistungsvereinbarung
 1 Aufgrund der Ziele und Vorgaben des Regierungsrates schliesst die Erziehungsdirektion mit der
@@ -1629,10 +1943,9 @@ Aufbaugebiete und Abbaugebiete.
 Art. 105
 Mehrjahresplan
 1 Die Universitätsleitung erarbeitet den Mehrjahresplan, der vom Senat beschlossen wird.
-2 Der Mehrjahresplan enthält die Aufträge an die Fakultäten und die Konferenz der gesamtuniversitären
+2 Der Mehrjahresplan enthält die Aufträge an die Fakultäten [Fassung vom 22. 12. 2010] für die
 
-Einheiten für die Leistungserbringung in Lehre, Forschung und Dienstleistung sowie die dafür
-vorgesehenen Mittel.
+Leistungserbringung in Lehre, Forschung und Dienstleistung sowie die dafür vorgesehenen Mittel.
 Art. 106
 Geschäftsbericht
 1 Die Universitätsleitung erstellt jährlich einen Geschäftsbericht, der vom Senat verabschiedet wird.
@@ -1644,7 +1957,6 @@ Belange auf das akademische Jahr.
 
 Art. 107
 Leistungsbericht
-
 1 Die Universitätsleitung erstellt ein Jahr vor Ablauf der Leistungsvereinbarung einen Leistungsbericht, der
 
 vom Senat verabschiedet wird.
@@ -1672,6 +1984,7 @@ Die Annahme von Forschungsbeiträgen über 50 000 Franken jährlich, die nicht v
 Nationalfonds stammen, bedürfen der Genehmigung der Universitätsleitung. Die Genehmigung trägt der
 Wissenschaftsfreiheit Rechnung.
 Art. 107c [Eingefügt am 4. 7. 2001]
+
 Treuhänderische Verwaltung
 Die Universitätsleitung kann Mittel, die einen Zusammenhang mit der Erfüllung universitärer Aufgaben
 haben, zur treuhänderischen Verwaltung entgegennehmen. Sie schliesst hierzu Verträge ab.
@@ -1706,7 +2019,6 @@ Vermögen der Universität.
 2 Sie sind gesondert ins Inventar der Universität aufzunehmen.
 
 Art. 107g [Eingefügt am 4. 7. 2001]
-
 Versicherung
 Durch Drittmittel finanzierte Tätigkeiten sind in die Versicherung der Betriebshaftpflicht der Universität
 einzuschliessen. Spezielle Risiken sind zu Lasten der Drittmittel separat zu versichern.
@@ -1725,6 +2037,7 @@ IX. Gebühren
 1. Gebühren für das Studium
 Art. 110
 Anmelde- und Einschreibgebühr
+
 1 Die Gebühr für die Anmeldung zum Studium beträgt 100 Franken.
 2 Die Einschreibgebühr beträgt 100 Franken.
 3 Führt die Anmeldung zur Immatrikulation, gilt die Anmeldegebühr als Einschreibgebühr.
@@ -1769,56 +2082,40 @@ Gebühr gemäss Artikel 112 Absatz 3.
 Art. 114
 Verwaltungsgebühren
 Die Studierenden haben für besondere Leistungen ausserhalb des ordentlichen Immatrikulations- oder
-Beurlaubungsverfahrens eine Gebühr von höchstens 50 Franken zu bezahlen.
-Art. 115
+Beurlaubungsverfahrens eine Gebühr von höchstens 100 Franken [Fassung vom 22. 12. 2010] zu bezahlen.
+Art. 115 [Fassung vom 22. 12. 2010]
 Prüfungsgebühren
-1 Die Fakultäten und die entsprechenden weiteren Organisationseinheiten legen in ihren
+1 Für alle Studiengänge mit Ausnahme der medizinischen betragen die Gebühren für das Ablegen
 
-Studienreglementen die Gebühren für die Leistungskontrollen sowie deren Erhebungs- und
-Rückzahlungsmodalitäten fest. [Fassung vom 28. 6. 2006]
-2 Die Gebühren für das Ablegen sämtlicher Leistungskontrollen betragen für einen Studiengang: [Absatz 2
+sämtlicher Leistungskontrollen im Lizentiatsstudium 600 Franken und im Bachelor- und Masterstudium je
+300 Franken.
+2 Für die Studiengänge der Human- oder der Zahnmedizin betragen die Gebühren für das Ablegen
 
-Fassung vom 28. 6. 2006]
+sämtlicher Leistungskontrollen im Bachelor- und im Masterstudium je 600 Franken.
+3 Für die Studiengänge der Veterinärmedizin betragen die Gebühren für das Ablegen der
 
-a
+Leistungskontrollen 200 Franken pro Studienjahr.
+4 Bei Abbruch des Studiums werden in der Regel keine Gebühren zurückerstattet. Über Ausnahmen
 
-im Lizenziatsstudium höchstens 600 Franken,
+entscheidet die Dekanin oder der Dekan.
+5 Die Fakultäten und die entsprechenden weiteren Organisationseinheiten legen in ihren
 
-b
-
-im Bachelorstudium höchstens 300 Franken,
-
-c
-
-im Masterstudium höchstens 300 Franken.
-
-3 Bei Abbruch des Studiums werden in der Regel keine Gebühren zurückerstattet. Über Ausnahmen
-
-entscheidet die Dekanin oder der Dekan. [Fassung vom 28. 6. 2006]
-4 Zieht eine Kandidatin oder ein Kandidat die Anmeldung zu einer Leistungskontrolle rechtzeitig zurück, ist
-
-ihr oder ihm die bezahlte Gebühr zurückzuerstatten. Die Frist zum rechtzeitigen Rückzug der Anmeldung
-wird in den Studienreglementen festgelegt. [Fassung vom 28. 6. 2006]
-5 Bei den medizinischen Studiengängen richten sich die Prüfungsgebühren nach Bundesrecht.
-
+Studienreglementen die Erhebungs- und Rückzahlungsmodalitäten für die Prüfungsgebühren fest.
 2. Weitere Gebühren und Abgaben
 Art. 116
 Doktorandinnen und Doktoranden
+
 1 Die zur Immatrikulation verpflichteten Doktorandinnen und Doktoranden bezahlen eine
 
 Einschreibgebühr von 100 Franken.
 2 Die Doktorandengebühr beträgt 200 Franken pro Semester.
 
-Art. 117
-Promotion
-1 Die Fakultäten können in ihren Studienreglementen Gebühren für die Promotion festlegen.
-2 Diese dürfen den Gesamtbetrag von 600 Franken nicht überschreiten.
-
+Art. 117 [Fassung vom 22. 12. 2010]
+Promotion und Habilitation
+Die Erziehungsdirektion legt die Gebühren für die Promotion und die Habilitation gemäss Artikel 65b UniG
+fest.
 Art. 118
-Habilitation
-1 Die Fakultäten können in ihren Habilitationsreglementen Gebühren für die Habilitation festlegen.
-2 Diese dürfen den Gesamtbetrag von 600 Franken nicht überschreiten.
-
+... [Aufgehoben am 22. 12. 2010]
 Art. 119
 Auskultantinnen und Auskultanten
 Auskultantinnen und Auskultanten bezahlen für den Besuch von Lehrveranstaltungen folgende Gebühren
@@ -1831,27 +2128,25 @@ bis zu zwei Semesterwochenstunden:
 drei bis fünf Semesterwochenstunden:
 ab sechs Semesterwochenstunden:
 
-Art. 120
-Mitarbeiterinnen und Mitarbeiter
-
 100 Franken,
 300 Franken,
 600 Franken.
 
+Art. 120
+Mitarbeiterinnen und Mitarbeiter
 Die Mitarbeiterinnen und Mitarbeiter, mit Ausnahme der als Studierende immatrikulierten
 Hilfsassistentinnen und Hilfsassistenten, entrichten zur Unterstützung der im Universitätsstatut
 bezeichneten sozialen und kulturellen Einrichtungen jährlich eine Abgabe von einem Promille ihres
-Jahresgehaltes (13 Monatsgehälter, ohne Sozialzulagen).
+Jahresgehaltes (13 Monatsgehälter, ohne Familien- und Betreuungszulagen [Fassung vom 22. 12. 2010] ).
 3. Gebührenbefreiung
 Art. 121
 1 An einer anderen Hochschule immatrikulierte Studierende, die aufgrund einer Vereinbarung Teile ihres
 
 Studiums an der Universität Bern absolvieren, sind von der Anmelde-, Einschreib-, Studien- und
 Semestergebühr befreit.
-2 Bundesstipendiatinnen und Bundesstipendiaten sowie Austauschstipendiatinnen und
+2 Bundesstipendiatinnen und Bundesstipendiaten, Austauschstipendiatinnen und Austauschstipendiaten
 
-Austauschstipendiaten sind von der Anmelde- und Einschreibgebühr und der Studien- oder
-Doktorandengebühr befreit.
+sowie Empfängerinnen und Empfänger eines Master Grants der Universität Bern sind von der Anmeldeund Einschreibgebühr und der Studien- oder Doktorandengebühr befreit. [Fassung vom 22. 12. 2010] .
 4. Verwendung der durch die Fakultäten erhobenen Gebühren
 Art. 122
 Gebühren für Leistungskontrollen [Fassung vom 28. 6. 2006]
@@ -1867,9 +2162,56 @@ Habilitationen.
 
 5. Gebühren für ständige Dienstleistungen [Eingefügt am 3. 11. 2004]
 Art. 122a [Eingefügt am 3. 11. 2004]
-Die Erziehungsdirektion erlässt Tarife für die ständigen Dienstleistungen der Universität gemäss Artikel 68
-UniG [BSG 436.11]. Sie kann Tarifvereinbarungen verbindlich erklären, die zwischen Tarifpartnern im
-Gesundheitswesen und in der Tiermedizin getroffen werden.
+Die Universitätsleitung [Fassung vom 22. 12. 2010] erlässt Tarife für die ständigen Dienstleistungen der
+Universität gemäss Artikel 68 UniG [BSG 436.11]. Sie kann Tarifvereinbarungen verbindlich erklären, die
+zwischen Tarifpartnern im Gesundheitswesen und in der Tiermedizin getroffen werden.
+
+IXa. Studien- und Promotionsreglemente [Eingefügt am 22. 12. 2010]
+Art. 122b [Eingefügt am 22. 12. 2010]
+1. Inhalt der Reglemente
+1 Die Fakultäten erlassen Studien- und Promotionsreglemente.
+2 Diese enthalten, unter Vorbehalt eidgenössischer und kantonaler Regelungen, mindestens
+
+Bestimmungen über
+a
+
+Studienziele und -voraussetzungen,
+
+b
+
+Struktur des Studiums,
+
+c
+
+die Studienberatung,
+
+d
+
+die Prüfungen,
+
+e
+
+die Anerkennung anderer Studienleistungen,
+
+f
+
+die Anforderungen für die Verleihung von Diplomen, Lizentiaten und Promotion.
+
+3 Die Studienreglemente sehen in Bezug auf die einzelnen Studiengänge Regelstudienzeiten für
+
+Vollzeitstudierende vor.
+Art. 122c [Eingefügt am 22. 12. 2010]
+2. Studienzeitbeschränkung und -verlängerung
+1 Die Studienreglemente können die Dauer der einzelnen Studiengänge und Studienabschnitte
+
+beschränken.
+2 Aus wichtigen Gründen ist die Studienzeit angemessen zu verlängern. Als wichtige Gründe gelten dabei
+
+namentlich Krankheit, Schwangerschaft, Kinderbetreuung, studienbezogene Praktika ausserhalb der
+Studienpläne, auswärtige Studienaufenthalte, Sprachkurse für Fremdsprachige, Militärdienst, Zivildienst
+und Erwerbstätigkeit.
+3 Beurlaubungen werden auf die Studienzeit nicht angerechnet.
+
 X. Rekurskommission
 Art. 123
 Stellung
@@ -1901,6 +2243,7 @@ Wahl, Amtsdauer
 
 Art. 126
 Beschlussfähigkeit und -fassung
+
 1 Die Rekurskommission ist beschlussfähig, wenn mindestens drei Mitglieder anwesend sind.
 2 Sie entscheidet mit der Mehrheit der Stimmen der Anwesenden.
 3 Die Präsidentin oder der Präsident stimmt mit. Sie oder er hat bei Stimmengleichheit den Stichentscheid.
@@ -1918,31 +2261,9 @@ Besoldung und Versicherung der Dozentinnen und Dozenten der Universität [Aufgeh
 Universität vom 5. 9. 1996, BSG 436.11] abgeschlossen worden sind, vermindert sich die
 rückzahlungspflichtige Summe weiterhin je vollendetes Dienstjahr um vier Prozent.
 Art. 129
-2. Befristung von Assistenzen
-Die Anstellungsdauer derjenigen Assistentinnen und Assistenten, die vor dem 1. September 1998 in ein
-Anstellungsverhältnis zur Universität getreten sind, richtet sich nach Artikel 15 Absatz 1 der Verordnung
-vom 17. September 1980 über die Anstellung und Besoldung der Assistenten an der Universität
-[Aufgehoben, vgl. Art. 133] .
+... [Aufgehoben am 22. 12. 2010]
 Art. 130
-3. Forschungsurlaub
-1 Bei den am 1. Januar 1999 über 55jährigen ordentlichen Professorinnen und Professoren richtet sich
-
-der Turnus für die Gewährung von Forschungsurlauben weiterhin nach Artikel 14 Absatz 1 des Dekrets
-vom 10. Dezember 1991 über die Besoldung und Versicherung der Dozentinnen und Dozenten der
-Universität [Aufgehoben durch G über die Universität vom 5. 9. 1996, BSG 436.11] .
-2 Die nach Artikel 14 Absatz 2 des Dekrets vom 10. Dezember 1991 über die Besoldung und
-
-Versicherung der Dozentinnen und Dozenten der Universität in Regierungsratsbeschlüssen zugesicherten
-ausserordentlichen Forschungssemester bleiben erhalten.
-3 Die Vizedekaninnen oder Vizedekane der Rechts- und wirtschaftswissenschaftlichen Fakultät werden
-
-bezüglich des ausserordentlichen Forschungsurlaubs bis zum Neubeschluss des Grossen Rates über die
-Schaffung und Aufhebung der Fakultäten auf Beginn des Studienjahres 2000/2001 gleich behandelt wie
-die Dekaninnen oder Dekane von grossen Fakultäten.
-4 Die nebenamtlichen ausserordentlichen Professorinnen und Professoren nach Artikel 21 des Gesetzes
-
-vom 7. Februar 1954 über die Universität [BSG 436.11] werden bezüglich Forschungsurlaube gleich
-behandelt wie ausserordentliche Professorinnen und Professoren.
+... [Aufgehoben am 22. 12. 2010]
 Art. 131
 4. Studienzeitbeschränkung
 Die Studienreglemente sehen bei der Einführung einer Studienzeitbeschränkung für diejenigen
@@ -1950,7 +2271,6 @@ Studierenden, die das Studium bereits begonnen haben, angemessene Übergangsfris
 Art. 132
 Änderung bestehender Erlasse
 Folgende Erlasse werden geändert:
-
 1. Verordnung vom 12. Mai 1993 über das öffentliche Dienstrecht (Personalverordnung, PV)
 [Aufgehoben durch Personalgesetz vom 16. 9. 2004; BSG 153.01, jetzt Personalverordnung vom 18. 5.
 2005; BSG 153.011.1]:
@@ -1971,6 +2291,7 @@ Universität Bern,
 Universität,
 5. Verordnung vom 31. August 1982 über die Kollegiengelder und Gebühren an der Universität
 Bern,
+
 6. Verordnung vom 13. November 1984 über die Wahl von Professoren an der Universität,
 7. Verordnung vom 3. Juli 1985 über die Entschädigungen für Dienstreisen von Dozenten und
 Mitarbeitern der Universität,
@@ -2000,7 +2321,6 @@ für Lehrkräfte, die an der Universität einen nebenamtlichen Lehrauftrag ausü
 
 17. Dezember 1997 in Widerspruch stehen, sind aufgehoben.
 Art. 135
-
 Inkrafttreten
 Diese Verordnung tritt am 1. September 1998 in Kraft.
 Bern, 27. Mai 1998
@@ -2009,22 +2329,22 @@ Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 Anhang 1 [Fassung vom 28. 6. 2006]
 zu Artikel 89 Absatz 1 Universitätsverordnung
-Anerkennung weiterer schweizerischer Vorbildungs- und Studienausweise für das Lizenziats- und
-Bachelorstudium an der Universität
+Anerkennung weiterer schweizerischer Vorbildungs- und Studienausweise für das
+Bachelorstudium an der Universität [Titel Fassung vom 22. 12. 2010]
 1. Anerkennung für alle nicht medizinischen Bachelorstudiengänge
 1.1 Nicht schweizerisch anerkannte gymnasiale Maturität, sofern von einer schweizerischen
 Hochschule für den Hochschulzugang anerkannt.
-1.2 Abschluss einer schweizerischen Fachhochschule.
+1.2 ... [Aufgehoben am 22. 12. 2010]
 1.3 Sekundarlehrer- oder Bezirkslehrerpatent, sofern aufgrund einer Hochschulausbildung an einer
 schweizerischen Hochschule erworben.
 1.4 Bernisches Primarlehrerpatent mit fünfjähriger Ausbildung.
 1.5 Ausserkantonales Primarlehrerpatent mit fünfjähriger Ausbildung, sofern von einer
 schweizerischen Hochschule für den Hochschulzugang anerkannt.
+
 1.6 Stufendiplom der bernischen Lehrerinnen- und Lehrerbildung.
-1.7 Diplom der Pädagogischen Hochschule für die Vorschulstufe und Primarstufe sowie die
-Sekundarstufe I.
-1.8 Bachelorabschluss einer schweizerischen Pädagogischen Hochschule.
-2. Teilanerkennung für alle nicht medizinischen Lizenziatsund Bachelorstudiengänge
+1.7 ... [Aufgehoben am 22. 12. 2010]
+1.8 ... [Aufgehoben am 22. 12. 2010]
+2. Teilanerkennung für alle nicht medizinischen Lizenziats- und Bachelorstudiengänge
 2.1 Nicht schweizerisch anerkannte gymnasiale Maturität, sofern nicht von einer schweizerischen
 Hochschule für den Hochschulzugang anerkannt.
 2.2 Diplom einer Höheren Technischen Lehranstalt (HTL) oder einer Höheren Wirtschafts- und
@@ -2039,7 +2359,6 @@ schweizerischen Hochschule für den Hochschulzugang anerkannt.
 3.2
 
 3.3
-
 3.4
 
 Kirchlich-theologische Maturität der Kantone Bern
@@ -2061,20 +2380,20 @@ Ausbildung bei mindestens zweijähriger Lehrtätigkeit: und der Psychologie.
 Anhang 2 [Fassung vom 17. 12. 2008]
 zu den Artikeln 60 Absatz 1, 61 Absatz 1 und 3, 64 Absatz 2 und 3, 66 Absatz 2, 68 Absatz 3 und 69
 Absatz 2
-
 Organisationseinheiten mit medizinischem Dienstleistungsauftrag
 Folgende Organisationseinheiten können eine Professur mit medizinischem Dienstleistungsauftrag führen:
 I. Einheiten mit medizinischem Leistungsauftrag am Inselspital
 1. Departement Intensivmedizin, Notfallmedizin und Anästhesiologie (DINA)
 1.1 Universitätsklinik für Intensivmedizin
 1.2 Universitätsklinik für Anästhesiologie und Schmerztherapie
-1.3 Notfallzentrum
+1.3 Universitäres Notfallzentrum [Fassung vom 22. 12. 2010]
 2. Departement Frau, Kind und Endokrinologie (DFKE)
 2.1 Universitätsklinik für Frauenheilkunde
 2.2 Universitätsklinik für Kinderheilkunde
 2.3 Universitätsklinik für Kinderchirurgie
 2.4 Universitätspoliklinik für Endokrinologie, Diabetologie und Klinische Ernährung
 3. Departement Dermatologie, Urologie, Rheumatologie, Nephrologie (DURN)
+
 3.1 Universitätsklinik für Dermatologie
 3.2 Universitätsklinik für Rheumatologie, Klinische Immunologie und Allergologie
 3.3 Universitätsklinik für Urologie
@@ -2098,7 +2417,6 @@ I. Einheiten mit medizinischem Leistungsauftrag am Inselspital
 7.1 Universitätsklinik für Hämatologie und Hämatologisches Zentrallabor
 7.2 Universitätsklinik für Radio-Onkologie
 7.3 Universitätsklinik für Medizinische Onkologie
-
 7.4 Universitätsklinik für Infektiologie
 7.5 Universitätsinstitut für Klinische Chemie
 7.6 Universitätsinstitut für Immunologie
@@ -2112,6 +2430,7 @@ I. Einheiten mit medizinischem Leistungsauftrag am Inselspital
 9.2 Universitätsinstitut für Diagnostische und Inverventionelle Neuroradiologie
 9.3 Universitätsklinik für Nuklearmedizin
 10. Klinik, welcher vorübergehend departementale Funktionen zukommen (DAIM)
+
 10.1 Universitätsklinik für Allgemeine Innere Medizin
 II. Weitere Einheiten mit medizinischem Dienstleistungsauftrag
 1. Spital Bern-Ziegler: Universitäre Klinik für Geriatrie des Kantons Bern
@@ -2120,12 +2439,11 @@ II. Weitere Einheiten mit medizinischem Dienstleistungsauftrag
 2.2 ... [Aufgehoben am 12. 3. 2008]
 2.3 Direktion Kinder- und Jugendpsychiatrie
 Anhang 3 [Eingefügt am 17. 12. 2008]
-Bei Zulassungsbeschränkungen zum Studium der Human-, Zahn- und Veterinärmedizin können die
+I. Bei Zulassungsbeschränkungen zum Studium der Human-, Zahn- und Veterinärmedizin können die
 folgenden ausländischen Studienanwärterinnen und Studienanwärter zur Eignungsprüfung zugelassen
 werden:
 1. Staatsangehörige aus Liechtenstein,
 2. in der Schweiz oder in Liechtenstein niedergelassene Ausländerinnen und Ausländer,
-
 3. Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
 a
 
@@ -2165,7 +2483,17 @@ Anhang 1, Art. 3 § 6 [SR 0.142.112.681]),
 
 4. Ausländerinnen und Ausländer, deren Eltern in der Schweiz Diplomatenstatus geniessen,
 5. in der Schweiz anerkannte Flüchtlinge.
+II. Dabei gelten folgende Voraussetzungen: [Eingefügt am 22. 12. 2010]
+1. Die Ausländerinnen und Ausländer nach Ziffern 1 bis 4 müssen spätestens am Tag der von der
+Schweizerischen Universitätskonferenz festgelegten Anmeldefrist für das Medizinstudium im
+Besitz der Dokumente sein, auf denen ihre Zugangsberechtigung zum Medizinstudium beruht.
+Der Vorbildungsausweis kann nachgereicht werden.
+2. Asylsuchende müssen spätestens am Tag der von der Schweizerischen Universitätskonferenz
+festgelegten Anmeldefrist für das Medizinstudium in der Schweiz ein Asylgesuch gestellt haben.
+Das Gesuch muss spätestens am letzten Tag der Immatrikulationsfrist der Universität, an der sie
+einen Studienplatz zugeteilt erhalten, gutgeheissen worden sein.
 Die allgemeinen Zulassungsbedingungen der Universität Bern bleiben vorbehalten.
+
 Anhang 4
 27.5.1998 V
 BAG 98–34, in Kraft am 1. 9. 1998
@@ -2187,7 +2515,6 @@ den Regierungsrat am 19. September 2001 in Anwendung von Artikel 27 Absatz 1 des
 berichtigt.]
 
 Am 1. Januar 2002:
-
 Artikel 1, 52a bis 52d, 107a bis 107g und Übergangsbestimmung (Ziffer III). [Durch den Regierungsrat am
 19. September 2001 in Anwendung von Artikel 27 Absatz 1 des Publikationsgesetzes berichtigt.]
 
@@ -2221,6 +2548,7 @@ dem sie das 65. Altersjahr vollenden, zurücktreten.
 gleichwertig. Die Universität bescheinigt auf Gesuch hin die Gleichwertigkeit. Inhaberinnen und
 Inhaber eines Lizenziats oder Diploms sind berechtigt, anstelle des bisherigen Titels den
 Mastertitel zu führen.
+
 Inkrafttreten*
 Diese Änderung tritt mit Ausnahme von Ziffer I Artikel 2 und Übergangsbestimmung Ziffer IV.1 am 1.
 September 2006 in Kraft. Ziffer I Artikel 2 und Übergangsbestimmung Ziffer IV.1 treten am 1. August 2007
@@ -2241,3 +2569,14 @@ angerechnet.
 4. Für wissenschaftliche Assistentinnen und Assistenten, deren Anstellungsbeginn unter dem
 bisherigen Recht erfolgt ist, gilt bezüglich der Maximalanstellungsdauer das bisherige Recht.
 Unterbrechen sie die Anstellung für mehr als sechs Monate, gilt anschliessend das neue Recht.
+22.12.2010 V
+BAG 11–10, in Kraft am 1. 2. 2011
+Übergangsbestimmungen
+1. Bestehende Arbeitsverhältnisse werden ab Inkrafttreten dieser Änderung nach neuem Recht
+weitergeführt.
+2. Die Zuständigkeiten für laufende Anstellungsverfahren für ordentliche und ausserordentliche
+Professorinnen und Professoren richten sich ab Inkrafttreten dieser Änderung nach neuem
+Recht.
+3. Personen, die beim Inkrafttreten dieser Änderung in einem Studiengang der Human- oder
+Zahnmedizin studieren, bezahlen für das zukünftige Ablegen von Leistungskontrollen pro
+Studienjahr höchstens 200 Franken.
