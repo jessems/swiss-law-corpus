@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "703"
 title: "Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61044/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/61049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11550"
 format: "pdf"
 ---
@@ -36,19 +36,18 @@ G 1997 311
 
 Änderungen
 
-Tabelle (21KB)
+Tabelle (86KB)
 
 Rechtstext
 
 HTML
 
-PDF (159KB)
+PDF (254KB)
 
-Anhang (18KB)
+Anhang (118KB)
 
-Tabelle der Änderungen der Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über
-den Schutz der Gewässer (Kantonale Gewässerschutzverordnung) vom 23. September 1997 (G
-1997 311)
+Tabelle der Änderungen der Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den
+Schutz der Gewässer (Kantonale Gewässerschutzverordnung) vom 23. September 1997 (G 1997 311)
 Nr. der
 Änderung
 
@@ -184,8 +183,6 @@ G 2007 445
 24. 4. 07
 11. 12. 07
 
-1
-
 geändert
 
 geändert
@@ -210,17 +207,19 @@ I. Aufgaben kantonaler Behörden
 §1
 
 Regierungsrat
-Der Regierungsrat übt die Oberaufsicht über den Vollzug des Gewässerschutzrechtes
-aus.
+
 1
 
+Der Regierungsrat übt die Oberaufsicht über den Vollzug des Gewässerschutzrechtes
+aus.
 2
 
 Er legt mit seinem Entscheid über Wasserbauprojekte nach § 22b des Wasserbaugesetzes vom 30. Januar 19792 die notwendigen gewässerschutzrechtlichen Auflagen fest.3
 3
+
 Weitere Aufgaben des Regierungsrates sind im Gesetz und in den folgenden Bestimmungen festgehalten.
 
-* G 1997 311
+* G 1997 311; Abkürzung KGSchV
 1
 SRL Nr. 702. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 2
@@ -245,16 +244,18 @@ Es legt bei seinem Entscheid über Wasserbauprojekte im vereinfachten Projektbew
 §3
 
 Dienststelle Umwelt und Energie5
+
+1
+
 Die Dienststelle Umwelt und Energie6 ist die kantonale Gewässerschutzfachstelle im
 Sinn von Artikel 49 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer vom
 24. Januar 19917 (GSchG).
-1
-
 2
 
 Sie vollzieht das eidgenössische und das kantonale Gewässerschutzrecht, soweit das
 Gesetz oder die Verordnung nicht eine andere Stelle als zuständig erklären.
 3
+
 Sie gibt Stellungnahmen zu Geschäften von Departementen, Dienststellen und Gemeinden ab, wenn diese für den Vollzug des Gewässerschutzrechtes zuständig sind.
 
 § 48
@@ -296,9 +297,10 @@ Nr. 703
 3
 
 2
+
 Sie stellen der Dienststelle Umwelt und Energie die Daten zur Verfügung, die diese für
 den Vollzug des Gewässerschutzrechtes braucht; insbesondere
-a. die Dienststelle Lebensmittelkontrolle und Verbraucherschutz11 die Untersuchungsergebnisse von Wasser- und Abwasserproben,
+a. die Dienststelle Lebensmittelkontrolle und Veterinärwesen11 die Untersuchungsergebnisse von Wasser- und Abwasserproben,
 b. die Gebäudeversicherung des Kantons Luzern die für die Kontrolle der Tankanlagen
 erforderlichen Gebäudedaten,
 c. die Dienststelle Landwirtschaft und Wald die gewässerschutzrelevanten Daten aus
@@ -330,15 +332,17 @@ a. Inventar der nutzbaren Grundwasservorkommen und Quellen,
 b. Inventar der Wasserversorgungsanlagen,
 c. Inventar der Wasserentnahmen.
 2
+
 Sie erstellt weitere Inventare, die für den Vollzug der Gewässerschutzvorschriften erforderlich sind, insbesondere13
 a. das Inventar der Einleitungen von verschmutztem Abwasser in ein Gewässer,
 b. das Inventar der Abwasservorbehandlungsanlagen in Industrie- und Gewerbebetrieben,
 c. das Inventar der Grundwasserschutzzonen und -areale,
-
+d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für
+Trinkwasser- und Brauchwasserzwecke,
 11
-Gemäss Änderung vom 5. Juni 2007 der Verordnung über die Aufgaben der Departemente und der
-Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Januar 2008
-(G 2007 177), wurde die Bezeichnung «Kantonales Amt für Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+
+Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die
+Bezeichnung « Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt.
 12
 Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 166).
 13
@@ -348,8 +352,6 @@ Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G
 
 Nr. 703
 
-d. das Inventar der Wassernutzungen aus ober- und unterirdischen Gewässern für
-Trinkwasser- und Brauchwasserzwecke,
 e. das Inventar der hydrogeologischen Daten aus Bohrungen, Grabungen usw.
 3
 
@@ -358,10 +360,11 @@ Die Inventare sind laufend nachzuführen.
 §9
 
 Grundlagenerhebung und Gewässerüberwachung
-Die Dienststelle Umwelt und Energie erhebt in Zusammenarbeit mit den kantonalen
-Behörden die für den Vollzug des Gewässerschutzes notwendigen Grundlagen.14
+
 1
 
+Die Dienststelle Umwelt und Energie erhebt in Zusammenarbeit mit den kantonalen
+Behörden die für den Vollzug des Gewässerschutzes notwendigen Grundlagen.14
 2
 
 Sie überwacht die ober- und die unterirdischen Gewässer hinsichtlich des physikalischen, chemischen und biologischen Zustands.
@@ -372,7 +375,6 @@ Sie macht die Resultate der Erhebungen und der Überwachung in geeigneter Form a
 § 10
 
 Information
-
 Die zuständige Behörde informiert die Öffentlichkeit über den Stand des Gewässerschutzes, den Zustand der Gewässer und die Auswirkungen der getroffenen Massnahmen.
 
 III. Erhaltung von Gewässern und Abwasserbeseitigung
@@ -385,6 +387,7 @@ Die Dienststelle Umwelt und Energie erarbeitet in Zusammenarbeit mit den kantona
 Behörden Grundlagen zur ökologischen Aufwertung beeinträchtigter Fliessgewässer und
 Seeufer.15
 2
+
 Die Gemeinden fördern im Rahmen ihrer Nutzungs- und Entwässerungsplanung die
 Sicherstellung von Flächen für die Versickerung und den Wasserrückhalt. Sie sorgen dafür, dass der Anteil versiegelter Flächen möglichst gering gehalten wird.
 
@@ -408,14 +411,12 @@ a. die Einleitung von verschmutztem, von vorbehandeltem und von nicht verschmutz
 b. die Einleitung von verschmutztem oder vorbehandeltem Abwasser in eine Meteorwasserleitung,
 c. die Einleitung von nicht verschmutztem Abwasser in eine Abwasserreinigungsanlage.
 2
+
 Die Gemeinde bewilligt die Einleitung von nicht verschmutztem Abwasser in eine Meteorwasserleitung.
 
 § 13
 
 Versickernlassen von Abwasser
-
-1
-
 Zuständig für die Erteilung einer Bewilligung für das Versickernlassen ist
 a. bei verschmutztem Abwasser: die Dienststelle Umwelt und Energie,
 b. bei nicht verschmutztem Abwasser:
@@ -424,7 +425,10 @@ b. bei nicht verschmutztem Abwasser:
 – bei Betrieben, die dem Plangenehmigungsverfahren nach der eidgenössischen
 Arbeitsgesetzgebung unterstellt sind: die Dienststelle Wirtschaft und Arbeit17,
 – in besonders gefährdeten Bereichen: die Dienststelle Umwelt und Energie.
+1
+
 2
+
 Die Dienststelle Umwelt und Energie erlässt Richtlinien über die Versickerung von
 nicht verschmutztem Abwasser.
 
@@ -459,8 +463,10 @@ Gewässerschutzbereiche
 
 Die Dienststelle Umwelt und Energie teilt das Kantonsgebiet in Gewässerschutzbereiche ein und erstellt die Gewässerschutzkarten.
 2
+
 Die Karten sind laufend nachzutragen und können von Interessierten für das Kantonsgebiet in der Dienststelle Umwelt und Energie und für das Gemeindegebiet in den Gemeinden eingesehen werden.20
 3
+
 Die Karten über die Gewässerschutzbereiche können gegen Gebühr an Interessierte
 abgegeben werden.
 
@@ -494,11 +500,9 @@ und Energie publiziert werden.
 § 2621
 
 Grundwasserschutzareale
-
-1
-
 Die Pläne für Grundwasserschutzareale sind durch das Bau-, Umwelt- und Wirtschaftsdepartement zusammen mit den dazugehörigen Nutzungsbeschränkungen während 30 Tagen in den betroffenen Gemeinden öffentlich aufzulegen. Die Auflage ist öffentlich bekannt zu machen. In der Bekanntmachung ist auf die Einsprachemöglichkeit
 während der Auflagefrist hinzuweisen.
+1
 
 20
 21
@@ -511,9 +515,11 @@ Nr. 703
 7
 
 2
+
 Den betroffenen Grundeigentümern und Bewirtschaftern sind der Plan des Schutzareals
 und die Nutzungsbeschränkungen mit dem Hinweis auf die Einsprachemöglichkeit während der Auflagefrist zuzustellen.
 3
+
 Einsprachen gegen die Ausscheidung des Schutzareals sind während der Auflagefrist
 mit einem Antrag und dessen Begründung schriftlich bei der in der öffentlichen Bekanntmachung und in der Zustellung an die Grundeigentümer und Bewirtschafter angegebenen Behörde einzureichen. Diese versucht, die Einsprachen gütlich zu erledigen.
 4
@@ -524,7 +530,6 @@ Nutzungsbeschränkungen fest und entscheidet über allfällige Einsprachen.
 § 27
 
 Nutzungsplanung
-
 Die Grundwasserschutzzonen und -areale sind im Zonenplan als orientierender Planungsinhalt darzustellen.
 
 § 28
@@ -552,6 +557,7 @@ Die Dienststelle Umwelt und Energie erlässt Richtlinien über die generellen En
 1
 
 2
+
 Sie legt in einem Dringlichkeitsplan fest, welche Gemeinden in welchem Zeitraum den
 GEP zu erstellen haben.
 3
@@ -587,11 +593,12 @@ e. die Regelung der Finanzierung der Siedlungsentwässerung nach dem Verursacher
 § 3123
 
 Projektgenehmigungen und Sanierungsverfügungen
+
+1
+
 Die Dienststelle Umwelt und Energie genehmigt Projekte
 a. für Abwasserreinigungsanlagen, Regenbecken (Spezialbauwerke) und Verbandsleitungen,
 b. für kommunale Anlagen und Leitungen sowie für private Abwasserleitungen; in diesen Fällen kann die Dienststelle die Genehmigungsbefugnis Gemeinden übertragen.
-1
-
 2
 
 Die Gemeinde genehmigt Projekte für Hausanschlüsse.
@@ -610,7 +617,6 @@ des Planungs- und Baugesetzes vom 7. März 198924 und § 64 Absatz 3 der Planung
 § 32
 
 Sonderfälle
-
 Die Dienststelle Umwelt und Energie
 a. kann die Vorbehandlung oder die Reinigung von Abwasser gemäss § 22 Absatz 3
 EGGSchG verfügen,
@@ -637,13 +643,14 @@ Bodenschutz
 § 3326
 
 Aufgaben der Dienststelle Umwelt und Energie
+
+1
+
 Die Dienststelle Umwelt und Energie
 a. nimmt zuhanden der Gemeinde Stellung zu Gesuchen um Ausnahmeregelungen für
 Anschlüsse an die Kanalisation,27
 b. entscheidet über die Zulassung von Abfalldünger,
 c. stellt die erhobenen Betriebsdaten dem landwirtschaftlichen Datenpool zur Verfügung.
-1
-
 2
 
 Sie erarbeitet in ihrem Aufgabenbereich die notwendigen Merkblätter für den Vollzug.
@@ -653,6 +660,9 @@ Kreise an.
 § 3428
 
 Aufgaben der Dienststelle Landwirtschaft und Wald
+
+1
+
 Die Dienststelle Landwirtschaft und Wald
 a. führt die Düngerberatung zum Vollzug der Artikel 14 und 27 GSchG durch,
 b. kontrolliert die gemäss der Verordnung über landwirtschaftliche Begriffe und die
@@ -665,7 +675,6 @@ f. genehmigt die Hofdüngerabnahmeverträge und kontrolliert deren Einhaltung,
 g. schreibt die Kapazität der Lagereinrichtungen für Hofdünger vor und kontrolliert sie,
 h. berät die Landwirte beim Einsatz von phosphor- und stickstoffreduziertem Futter
 und kontrolliert die Einhaltung der Vereinbarungen,
-1
 
 26
 
@@ -712,11 +721,10 @@ VIII. Schadendienste und Gewässerschutzpolizei
 § 36
 
 Schadendienste
-
-1
-
 Die Dienststelle Umwelt und Energie organisiert den Schadendienst, soweit dieser
 nicht bereits durch die Umweltschutzgesetzgebung geregelt ist.32
+1
+
 2
 
 Sie bestimmt die Betriebe, die einen eigenen Schadendienst zu führen haben.33
@@ -731,6 +739,7 @@ Gewässerschutzpolizei
 Die Dienststelle Umwelt und Energie organisiert die Gewässerschutzpolizei.
 
 31
+
 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
 der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
 2004 (G 2004 76), wurde die Bezeichnung «Landwirtschaftsamt» durch «Dienststelle Landwirtschaft und
@@ -759,21 +768,22 @@ Die Gebühreneinnahmen müssen langfristig den Aufwand für die Siedlungsentwäs
 1
 
 2
+
 Bei der Berechnung der Aufwendungen sind insbesondere zu berücksichtigen:
 a. die Art und die Menge des erzeugten Abwassers,
 b. die zur Substanzerhaltung der Anlagen erforderlichen Abschreibungen,
 c. die Zinsen,
 d. der geplante Investitionsbedarf für Unterhalt, Sanierung und Ersatz sowie für Anpassungen an gesetzliche Anforderungen oder für betriebliche Optimierungen.
 3
+
 Die Rückstellungen sind gemäss der vom Regierungsrat erlassenen Richtlinie zu bilden. Die Regierungsstatthalterinnen und -statthalter prüfen die Bildung der Rückstellungen periodisch.35
 
 § 40
 
 Gebührenerhebung durch die Gemeinden
-
+Die Gemeinden erheben Anschlussgebühren und jährlich wiederkehrende Betriebsgebühren.
 1
 
-Die Gemeinden erheben Anschlussgebühren und jährlich wiederkehrende Betriebsgebühren.
 2
 
 Gemeinden, die allgemeine Steuermittel für die Finanzierung der Siedlungsentwässerung beiziehen müssen, haben
@@ -790,14 +800,16 @@ Eingefügt durch Änderung vom 29. Oktober 2004, in Kraft seit dem 1. Januar 200
 Nr. 703
 
 3
+
 Für die Umrechnung der Entwässerungsobjekte in Einwohnergleichwerte ist die Tabelle im Anhang dieser Verordnung massgebend.
 
 § 41
 
 Maximalansatz
-Der Regierungsrat legt den Maximalansatz der Gebühren für die Finanzierung der Abwasserentsorgung fest.36
+
 1
 
+Der Regierungsrat legt den Maximalansatz der Gebühren für die Finanzierung der Abwasserentsorgung fest.36
 2
 
 Der Maximalansatz pro Kubikmeter Frischwasser beträgt Fr. 3.20.37
@@ -815,6 +827,7 @@ die Finanzierung beizuziehen.
 § 4239
 
 Datenermittlung
+
 Die Dienststelle Landwirtschaft und Wald ermittelt aufgrund des landwirtschaftlichen
 Datenpools die Betriebe mit Nutztierhaltung, welche Überbestände aufweisen. Liegen
 über einen meldepflichtigen Betrieb keine Betriebsstrukturdaten vor, sorgt die Dienststelle für deren Erhebung.
@@ -822,11 +835,10 @@ Datenpools die Betriebe mit Nutztierhaltung, welche Überbestände aufweisen. Li
 § 4340
 
 Verfahren
-
-1
-
 Die Dienststelle Landwirtschaft und Wald stellt je Betrieb den Überbestand an Tieren
 für das Referenzjahr fest und teilt dies den betroffenen Tierhaltern mit.
+1
+
 2
 
 Sie verfügt die Abgabe gemäss § 34 EGGSchG.
@@ -837,6 +849,7 @@ Ein weiteres Sanktionsverfahren kann erst nach Ablauf einer Frist von sechs Mona
 eingeleitet werden.
 
 36
+
 Fassung gemäss Änderung vom 16. September 2003, in Kraft seit dem 1. Januar 2004
 (G 2003 301).
 37
@@ -863,7 +876,6 @@ Die Vollzugsverordnung zum Einführungsgesetz zum eidgenössischen Gewässerschu
 § 45
 
 Inkrafttreten
-
 Die Verordnung tritt am 1. Januar 1998 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 23. September 1997
