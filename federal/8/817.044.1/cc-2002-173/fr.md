@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordonnance du DFI du 27 mars 2002 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20090801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20090801-fr-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20110201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.044.1
 
 (Ordonnance sur les jouets, OSJo)
-du 27 mars 2002 (Etat le 1er août 2009)
+du 27 mars 2002 (Etat le 1er février 2011)
 
 Le Département fédéral de l’intérieur,
 vu les art. 31, al. 5, et 43, al. 3, de l’ordonnance du 23 novembre 2005 sur les
@@ -294,9 +294,16 @@ Disposition transitoire de la modification du 13 juillet 200913
 Les jouets contenant un ou plusieurs aimants ou composants magnétiques ou consistant en un ou en plusieurs aimants ou composants magnétiques (jouets magnétiques)
 peuvent être remis au consommateur selon l’ancien droit jusqu’au 31 juillet 2010.
 
+Disposition transitoire de la modification du 13 janvier 201114
+Les jouets qui ne satisfont pas à l’annexe 4 dans la version de la modification du
+13 janvier 2011 de la présente ordonnance, peuvent être fabriqués, importés et remis
+au consommateur selon l’ancien droit jusqu’au 1er août 2011.
+
 13
+14
 
 RO 2009 3575
+RO 2011 303
 
 5
 
@@ -304,7 +311,7 @@ RO 2009 3575
 
 Denrées alimentaires et objets usuels
 
-Annexe 114
+Annexe 115
 (art. 1)
 
 Produits qui ne sont pas considérés comme jouets au sens
@@ -346,7 +353,7 @@ puzzles de plus de 500 pièces, sans modèle, destinés aux spécialistes;
 
 armes à air comprimé;
 
-10. feux d’artifice, y compris les amorces à percussion15;
+10. feux d’artifice, y compris les amorces à percussion16;
 11. frondes et lance-pierres;
 12. jeux de fléchettes à pointe métallique;
 13. fours électriques, fers à repasser ou autres produits fonctionnels alimentés
@@ -362,8 +369,8 @@ par une tension nominale supérieure à 24 volts;
 20. répliques factices d’armes à feu;
 21. bijoux de fantaisie pour enfants.
 
-14
 15
+16
 
 6
 
@@ -375,7 +382,7 @@ A l’exception des amorces à percussion conçues spécialement pour des jouets
 
 Jouets
 
-Annexe 216
+Annexe 217
 (art. 3 et 7, al. 1, 4 et 6)
 
 Exigences essentielles de sécurité auxquelles doivent satisfaire
@@ -408,7 +415,7 @@ Exigences particulières
 
 1. Propriétés physiques
 
-16
+17
 
 a.
 
@@ -525,21 +532,21 @@ b.
 
 Lors de leur utilisation, les jouets ne doivent pas libérer les substances mentionnées ci-après au-delà des valeurs limites quotidiennes suivantes:
 – 0,2
-μg antimoine;
+g antimoine;
 – 0,1
-μg arsenic;
+g arsenic;
 – 25,0
-μg baryum;
+g baryum;
 – 0,6
-μg cadmium;
+g cadmium;
 – 0,3
-μg chrome;
+g chrome;
 – 0,7
-μg plomb;
+g plomb;
 – 0,5
-μg mercure;
+g mercure;
 – 5,0
-μg sélénium.
+g sélénium.
 
 c.
 
@@ -567,29 +574,28 @@ Denrées alimentaires et objets usuels
 
 f.
 
-Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 196717
-et de l’art. 3 de la directive 1999/45/CE du 31 mai 199918 en quantités risquant de nuire à la santé des enfants. L’OFSP peut autoriser l’emploi de plus
+Les jouets ne doivent pas contenir de substances ou de préparations dangereuses au sens de l’art. 2, al. 2, de la directive 67/548/CEE du 27 juin 196718
+et de l’art. 3 de la directive 1999/45/CE du 31 mai 199919 en quantités risquant de nuire à la santé des enfants. L’OFSP peut autoriser l’emploi de plus
 grandes quantités de ces substances ou de ces préparations lorsqu’elles sont
 indispensables au fonctionnement du jouet. Il limite les autorisations dans le
 temps et les publie dans la Feuille officielle suisse du commerce.
 
 g.
 
-Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques19 sont réservées.
+Les prescriptions de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques20 sont réservées.
 
-h.20 les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des
-esters phtaliques (plastifiants) suivants: di-(2-éthylhexyl)phtalate (DEHP21),
-dibutylphtalate (DBP22) et butylbenzylphtalate (BBP23).
-i.24 les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir
+h.21 les jouets ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des
+esters phtaliques (plastifiants) suivants: di-(2-éthylhexyl)phtalate (DEHP22),
+dibutylphtalate (DBP23) et butylbenzylphtalate (BBP24).
+i.25 les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir
 plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants)
-suivants: di-isononylphtalate (DINP25), di-isodecylphtalate (DIDP26) et di-noctylphtalate (DNOP27).
+suivants: di-isononylphtalate (DINP26), di-isodecylphtalate (DIDP27) et di-noctylphtalate (DNOP28).
 4. Propriétés électriques et thermiques
-
-17
 
 18
 
 19
+
 20
 21
 22
@@ -598,6 +604,7 @@ suivants: di-isononylphtalate (DINP25), di-isodecylphtalate (DIDP26) et di-nocty
 25
 26
 27
+28
 
 10
 
@@ -650,18 +657,18 @@ directement accessibles ne causent pas de brûlures lors d’un contact.
 
 d.
 
-Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension28 sont applicables.
+Pour le reste, les dispositions de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension29 sont applicables.
 
 5. Hygiène
 Les jouets doivent être conçus et fabriqués de façon à ce que les risques d’infection,
 de maladie et de contamination puissent être évités.
 6. Radioactivité
 Les jouets ne doivent contenir ni éléments ni substances radioactives sous des formes ou dans des proportions susceptibles de nuire à la santé des enfants. Pour le
-reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection29 sont
+reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection30 sont
 applicables.
 
-28
 29
+30
 
 RS 734.26
 RS 814.501
@@ -672,7 +679,7 @@ RS 814.501
 
 Denrées alimentaires et objets usuels
 
-Annexe 330
+Annexe 331
 (art. 3)
 
 Etiquetage
@@ -710,12 +717,13 @@ que le jouet ne devrait être utilisé que sous la surveillance d’un adulte.
 
 c.
 
-Les avertissements et les modes d’emploi doivent être rédigés dans les trois
-langues officielles. Ils peuvent être remplacés par des pictogrammes internationalement reconnus.
+Les avertissements et les modes d’emploi doivent être rédigés au moins dans
+les langues officielles du lieu où le jouet est mis sur le marché. Ils peuvent
+être remplacés par des pictogrammes internationalement reconnus.
 
 2. Jouets non destinés aux enfants de moins de 36 mois
 
-30
+31
 
 12
 
@@ -735,8 +743,9 @@ dans le mode d’emploi.
 Mise à jour selon le ch. II 4 de l’O du DFI du 28 juin 2005 sur l’abrogation et la
 modification d’ordonnances en lien avec l’entrée en vigueur de la loi sur les produits
 chimiques (RO 2005 3389), le ch. II al. 2 de l’O du DFI du 23 nov. 2005
-(RO 2005 6585), le ch. I de l'O de l’OFSP du 7 oct. 2008 (RO 2008 4647) et le ch. I al. 1
-de l'O de l'OFSP du 13 juillet 2009, en vigueur depuis le 1er août 2009 (RO 2009 3575).
+(RO 2005 6585), le ch. I de l’O de l’OFSP du 7 oct. 2008 (RO 2008 4647), le ch. I al. 1
+des l’O de l’OFSP du 13 juillet 2009 (RO 2009 3575) et du 13 janv. 2011, en vigueur
+depuis le 1er fév. 2011 (RO 2011 303).
 
 Jouets
 
@@ -835,101 +844,116 @@ Les jouets nautiques visés à l’annexe 2, ch. II 1, let. e, doivent porter la
 
 Jouets
 
-Annexe 431
+Annexe 432
 (art. 4 et 8a, al. 2)
 
-Normes techniques s’appliquant à la sécurité des jouets32
+Normes techniques s’appliquant à la sécurité des jouets33
 Numéro
 
 Titre
 
-Réf. JOCE
-S
+Réf. dans JOUE
 
-EN 71-1:2005+A8:2009
+EN 71-1:2005+A9:2009
 
 Sécurité des jouets – Partie 1: Propriétés
 mécaniques et physiquesa)
-a) Dans le cas des jouets projectiles dont le bout
-est muni d’une ventouse, l’exigence énoncée
-au point 7.17.1 (b), selon laquelle le test de
-tension est effectué conformément au point
-8.4.2.3., ne couvre pas le risque d’asphyxie
+a) Dans le cas des jouets projectiles dont
+le bout est muni d’une ventouse,
+l’exigence énoncée au point 7.17.1 (b),
+selon laquelle le test de tension est
+effectué conformément au point 8.4.2.3.,
+ne couvre pas le risque d’asphyxie
 présenté par ces jouets.
 Sécurité des jouets – Partie 2: Inflammabilité
-Sécurité des jouets – Partie 3: Migration
-de certains éléments
 
-2009/C 99/04
+JO C 236 du
+1.9.2010, p. 3
+JO L 96 du
+11.4.2007, p. 18
 
 EN 71-2:2006+A1:2007
 EN 71-3:1994
 avec rectificatif AC:2002,
 amendement A1:2000
 et rectificatif AC:2000
-EN 71-4:1990
-avec amendements
-A1:1998, A2:2003 et
-A3:2007
+EN 71-4:2009
 EN 71-5:1993
 avec amendement
-A1:2006
-EN 71-6:1994
+A1:2006 et A2:2009
 EN 71-7:2002
-EN 71-8:2003
-avec amendement
-A1:2006 et A2:2005
-EN 62115:2005
-
-31
+EN 71-8:2003+A4:2009
 
 32
 
-2008/C 237/13
+33
 
-2008/C 237/13
-2006/C 258/07
-
+Sécurité des jouets – Partie 3: Migration
+de certains éléments
 Sécurité des jouets – Partie 4: Coffrets
-d’expériences chimiques et d’activités connexes
-
-2007/C 232/11
-
-Sécurité des jouets – Partie 5: Jeux chimiques
-(coffrets), autres que les coffrets d’expériences
-chimiques
-Sécurité des jouets – Partie 6: Symbole
-graphique d’avertissement sur l’âge
+d’expériences chimiques et d’activités
+connexes
+Sécurité des jouets – Partie 5: Jeux
+chimiques (coffrets), autres que les coffrets
+d’expériences chimiques
 Sécurité des jouets – Partie 7: Peintures
 au doigt – Exigences et méthodes d’essai
 Sécurité des jouets – Partie 8: Balançoires,
-toboggans et jouets d’activité similaires à usage
-familial en extérieur et en intérieur
-Jouets électriques – Sécurité
-(IEC 62115 + A1:2004 [modifié])
+toboggans et jouets d’activité similaires à
+usage familial en extérieur et en intérieurb)
+b) Les exigences relatives aux risques de
+blessures causées par l’impact des éléments de balançoire ont été supprimées
+dans la norme EN 71-8:2003+A4:2009.
+En l’absence de ces exigences et de la
+méthode d’essai appropriée, il est présumé
+que les balançoires sont conformes aux
+exigences essentielles uniquement si un
+organisme responsable de l’évaluation de
+la conformité a établi, avant leur mise sur
+le marché, une attestation de type.
 
-2005/C 188/02
-2006/C 258/07
-2005/C 188/02
-2005/C 188/02
-2006/C 258/07
-(en suspens)
-2006/C 56/03
+JO C 236 du
+1.9.2010, p. 3
+JO C 236 du
+1.9.2010, p. 3
+JO C 236 du
+1.9.2010, p. 3
+JO C 236 du
+1.9.2010, p. 3
+JO C 236 du
+1.9.2010, p. 3
+JO C 236 du
+1.9.2010, p.3
+JO C 236 du
+1.9.2010, p.3
 
 Introduite par le ch. II al. 3 de l’O du DFI du 23 nov. 2005 (RO 2005 6585). Nouvelle
-teneur selon le ch. I al. 2 de l’O de l’OFSP du 13 juillet 2009, en vigueur depuis le
-1er août 2009 (RO 2009 3575).
+teneur selon le ch. I al. 2 de l’O de l’OFSP du 13 juillet 2011, en vigueur depuis le
+1er fév. 2011 (RO 2011 303). Voir aussi la disp. trans. de cette mod. ci-devant.
 Les normes référencées dans ce tableau sont disponibles auprès du Centre suisse
 d’information pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour
-(tél.: 052 224 54 54, Internet: www.snv.ch), sauf les normes électrotechniques,
-qui sont disponibles auprès de l’Association suisse des électriciens (ASE),
-Diffusion des normes et imprimés, Luppmenstrasse 1, 8320 Fehraltorf
-(tél.: 01 956 11 65/66, Internet: www.electrosuisse.ch).
+(www.snv.ch), sauf les normes électrotechniques, qui sont disponibles auprès de
+l’Association suisse des électriciens (ASE), Diffusion des normes et des imprimés,
+Luppmenstrasse 1, 8320 Fehraltorf (www.electrosuisse.ch).
 
 15
 
 817.044.1
 
-16
-
 Denrées alimentaires et objets usuels
+
+Numéro
+
+Titre
+
+Réf. dans JOUE
+
+EN 62115:2005
+
+Jouets électriques – Sécurité
+(IEC 62115 + A1:2004 [modifié])
+
+JO C 236 du
+1.9.2010, p. 1
+
+16
