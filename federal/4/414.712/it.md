@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordinanza del DEFR del 2 settembre 2005 concernente i cicli di studio, gli studi postdiploma e i titoli delle scuole universitarie professionali"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20090501-it-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20110201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 concernente i cicli di studio, gli studi postdiploma e i titoli
 delle scuole universitarie professionali
-del 2 settembre 2005 (Stato 1° maggio 2009)
+del 2 settembre 2005 (Stato 1° febbraio 2011)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 7 capoverso 3, 8 capoverso 2 lettere a e c nonché 16 capoverso 3 della
@@ -117,7 +117,7 @@ della formazione professionale e della tecnologia (UFFT), Effingerstrasse 27, 30
 oppure consultate sul sito della Conferenza svizzera dei direttori cantonali della pubblica
 educazione (www.edk.ch).
 
-Cicli di studio, gli studi postdiploma e i titoli delle scuole
+Cicli di studio, studi postdiploma e titoli delle scuole
 universitarie professionali
 
 Art. 7
@@ -177,7 +177,7 @@ Campi specifici (Fields of Study)
 
 Cicli di studio con bachelor (Bachelor Degree Programmes)
 
-Tecnica e tecnologia
+a. Tecnica e tecnologia
 dell’informazione
 (Engineering and IT)
 
@@ -191,8 +191,9 @@ Ingegneria informatica (Computer Science)
 Telecomunicazioni (Telecommunications)
 Tecnica dei sistemi (Systems Engineering)
 Ingegneria gestionale (Engineering and Management)
+Aviazione (Aviation)
 
-Architettura, edilizia e
+b. Architettura, edilizia e
 progettazione (Architecture,
 Construction and Planning)
 
@@ -203,8 +204,9 @@ Ingegneria civile (Civil Engineering)
 Tecnica del legno (Wood Engineering)
 Geomatica (Geomatics)
 
-Chimica e scienze della vita
-(Chemistry and Life Sciences)
+c. Chimica e scienze della vita
+(Chemistry and Life
+Sciences)
 
 Chimica (Chemistry)
 Biotecnologia (Biotechnology)
@@ -212,16 +214,36 @@ Tecnologia alimentare (Food Technology)
 Scienze della vita (Life Technologies)
 Ingegneria ambientale (Environmental Engineering)
 Enologia (Oenology)
+Tecnologie delle scienze della vita (Life Sciences
+Technologies)
+Scienze molecolari della vita (Molecular Life Sciences)
 
-Agricoltura ed economia
+d. Agricoltura ed economia
 forestale
 (Agriculture and Forestry)
 
 Agronomia (Agronomy)
 Economia forestale (Forestry)
 
-Economia e servizi (Business,
-Management and Services)
+3
+
+4
+
+Nuovo testo giusta il n. I dell’O del DFE del 13 gen. 2011, in vigore dal 1° feb. 2011
+(RU 2011 289).
+
+Cicli di studio, studi postdiploma e titoli delle scuole
+universitarie professionali
+
+414.712
+
+Campi specifici (Fields of Study)
+
+Cicli di studio con bachelor (Bachelor Degree Programmes)
+
+e. Economia e servizi
+(Business, Management
+and Services)
 
 Economia aziendale (Business Administration)
 Diritto economico (Business Law)
@@ -229,26 +251,10 @@ Facility Management
 Economia alberghiera (Hospitality Management)
 Turismo (Tourism)
 Informatica di gestione (Business Information Technology)
-
-3
-
-4
-
-Nuovo testo giusta il n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1503).
-
-Cicli di studio, gli studi postdiploma e i titoli delle scuole
-universitarie professionali
-
-Campi specifici (Fields of Study)
-
-414.712
-
-Cicli di studio con bachelor (Bachelor Degree Programmes)
-
 Informazione e documentazione (Information Science)
 Comunicazione (Communication)
-Design
+
+f. Design
 
 Comunicazione visiva (Visual Communication)
 Design industriale e dei prodotti (Product and Industrial
@@ -256,7 +262,7 @@ Design)
 Architettura d’interni (Interior Design)
 Conservazione (Conservation)
 
-Sanità (Health)
+g. Sanità (Health)
 
 Cure infermieristiche (Nursing)
 Fisioterapia (Physiotherapy)
@@ -264,12 +270,13 @@ Ergoterapia (Occupational Therapy)
 Ostetrica (Midwifery)
 Alimentazione e dietetica (Nutrition and Dietetics)
 
-Lavoro sociale (Social Work)
+h. Lavoro sociale (Social Work)
 
 Lavoro sociale (Social Work)
 
-Musica, teatro e altre arti
-(Music, Theatre and other Arts)
+i. Musica, teatro e altre arti
+(Music, Theatre and
+other Arts)
 
 Musica (Music)
 Musica e movimento (Music and Movement)
@@ -277,14 +284,15 @@ Teatro (Theatre)
 Arti figurative (Fine Arts)
 Mediazione in arte e design (Art and Design
 Communication)
+Cinema (Cinema)
 
-Psicologia applicata (Applied
-Psychology)
+j. Psicologia applicata
+(Applied Psychology)
 
 Psicologia applicata (Applied Psychology)
 
-Linguistica applicata (Applied
-Linguistics)
+k. Linguistica applicata
+(Applied Linguistics)
 
 Traduzione (Translation)
 
