@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113619/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/113629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -530,8 +530,8 @@ verabschiedet den Geschäftsbericht zuhanden der Erziehungsdirektion,
 
 l
 
-beschliesst das Budget der Pädagogischen Hochschule im Rahmen der kantonalen
-Finanzvorgaben,
+entscheidet über die Errichtung, Zusammenlegung und Aufhebung von Instituten, [Fassung vom
+22.12. 2010]
 
 m ist der Erziehungsdirektion gegenüber für die Einhaltung des Budgets verantwortlich,
 n
@@ -861,7 +861,7 @@ Regierungsrat
 
 a
 
-genehmigt das Statut,
+... [Aufgehoben am 22. 12. 2010]
 
 b
 
@@ -870,7 +870,7 @@ Grundausbildungen sowie Vorbereitungskursen für Grundausbildungen,
 
 c
 
-entscheidet über die Errichtung, Zusammenlegung und Aufhebung von Instituten,
+... [Aufgehoben am 22. 12. 2010]
 
 d
 
@@ -1133,7 +1133,8 @@ Art. 81
 Folgende Erlasse werden geändert:
 1. Volksschulgesetz vom 19. März 1992 (VSG [BSG 432.210]):
 2. Gesetz vom 5. September 1996 über die Universität (UniG [BSG 436.11]):
-3. Gesetz vom 7. Februar 1954 über die Universität [BSG 436.11]:
+3. Gesetz vom 7. Februar 1954 über die Universität [Aufgehoben durch Änderung Gesetz über die
+Universität, BSG 436.11; BAG 11–11]:
 4. Gesetz vom 19. Juni 2003 über die Berner Fachhochschule (FaG [BSG 435.411]):
 5. Gesetz vom 23. November 2000 über den Beitritt des Kantons Bern zum interkantonalen
 Konkordat zur Schaffung einer gemeinsamen Pädagogischen Hochschule der Kantone Bern,
@@ -1169,10 +1170,10 @@ Art. 83
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 8. September 2004
+
 Im Namen des Grossen Rates
 Der Präsident: Dätwyler
 Der Staatsschreiber: Nuspliger
-
 RRB Nr. 1906 vom 8. Juni 2005:
 Inkraftsetzung auf den 1. September 2005
 Anhang
@@ -1185,3 +1186,5 @@ Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
 Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+3.6.2010 G
+über die Universität, BAG 11–11 (II.), in Kraft am 1. 2. 2011
