@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.211"
 title: "Règlement du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2010-11-17"
-source: "https://www.lexfind.ch/tolv/45848/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/45850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8565"
 format: "pdf"
 ---
@@ -750,23 +750,7 @@ commission.
 Les fonctions de la commission expirent au terme de son mandat et dans
 tous les cas à la fin de la législature.
 
-Commission de
-rédaction
-
-Art. 46 1 Sur proposition des groupes, le Bureau nomme une commission
-de rédaction de cinq membres pour la durée de la législature.
-2
-
-Elle examine les projets de revisions constitutionnelles et de lois après la
-première lecture, et après la seconde si le Parlement le décide. Le Bureau
-peut lui soumettre également d’autres textes, notamment les décrets d’une
-certaine importance. Elle n’a pas qualité pour apporter des modifications
-d’ordre matériel. Il lui est loisible de s’adjoindre des experts.
-3
-
-Le président de la commission parlementaire chargée de l’examen du
-projet fait partie de la commission de rédaction à titre non permanent et
-avec voix consultative.
+Art. 466)
 Commission
 d’enquête
 
@@ -781,15 +765,11 @@ Forme
 
 Art. 48 1 L’initiative parlementaire est déposée par écrit, signée et
 accompagnée d’un exposé des motifs, sur le bureau du président.
-
-13
-
-171.211
-
 2
 
 Elle est traitée au plus tard quatre mois après avoir été déposée, à moins
 que le Parlement n’en décide autrement.
+
 Commission
 
 Art. 49 1 La commission chargée d’examiner l’initiative peut proposer d’en
@@ -800,6 +780,10 @@ cantonale.
 
 L’auteur d’une initiative parlementaire siège au sein de la commission
 avec voix consultative s’il n’en fait pas partie à un autre titre.
+
+13
+
+171.211
 
 Consultation du
 Gouvernement
@@ -846,10 +830,6 @@ plenum.
 Durant les vacances parlementaires, les délais de traitement des
 interventions parlementaires sont suspendus.
 
-14
-
-171.211
-
 Motion et
 postulat
 
@@ -869,6 +849,9 @@ figurent.
 Les motions et les postulats liés à un objet en délibération sont portés
 simultanément à l’ordre du jour de la séance.
 
+14
+
+171.211
 5
 
 Sur proposition d’un député ou du Gouvernement, le Parlement peut
@@ -903,10 +886,6 @@ ouverte que sur décision du Parlement.
 Lorsqu’une motion ou un postulat est susceptible de fractionnement, les
 divers points peuvent donner lieu à des votes séparés, moyennant l’accord
 de l’auteur ou du député qui a développé cette intervention.
-
-15
-
-171.211
 10
 
 Réalisation
@@ -920,13 +899,17 @@ s’agit d’une motion et dans les douze mois s’il s’agit d’un postulat.
 
 L’auteur d’une motion ou d’un postulat siège au sein de la commission
 avec voix consultative s’il n’en fait pas partie à un autre titre.
-
 3
 
 Le Gouvernement dresse, dans un rapport bisannuel, l’état de réalisation
 des motions et des postulats acceptés par le Parlement. Les postulats sont
 réputés réalisés lorsque le rapport du Gouvernement est remis aux
 députés.
+
+15
+
+171.211
+
 Interpellation
 
 Art. 55 1 L’interpellation, écrite et signée, est déposée sur le bureau du
@@ -965,16 +948,14 @@ dans un délai de deux mois.
 
 L’auteur d’une question écrite déclare ensuite s’il est satisfait,
 partiellement satisfait ou non satisfait de la réponse.
+
+Question orale
+
 4
 
 La discussion est ouverte si douze députés le demandent à main levée.
 
-16
-
-171.211
 5
-
-Question orale
 
 La question écrite ne donne lieu à aucun vote.
 
@@ -993,6 +974,9 @@ La discussion n’est pas ouverte.
 L’auteur d’une question orale déclare ensuite s’il est satisfait,
 partiellement satisfait ou non satisfait de la réponse.
 
+16
+
+171.211
 4
 
 Résolution
@@ -1028,11 +1012,6 @@ au Bureau ou à une commission qui doit statuer dans les deux ans.
 Lorsque le Parlement veut exercer ses compétences en matière fédérale,
 prévues à l’article 84, lettres o et p, de la Constitution cantonale2), il adopte
 une motion interne.
-
-17
-
-171.211
-
 SECTION 8 : Votes
 Mise aux voix
 
@@ -1053,6 +1032,10 @@ S’il y a plus de deux propositions principales, elles sont mises aux voix
 ensemble et chaque député ne peut voter que pour l’une d’entre elles. Si
 aucune n’atteint la majorité absolue, celle qui a obtenu le moins de voix est
 éliminée. En cas d’égalité, le président décide de la proposition à éliminer.
+
+17
+
+171.211
 2
 
 On continue à voter sur les propositions restantes jusqu’à ce que l’une
@@ -1085,11 +1068,6 @@ Le système de vote électronique compte et enregistre les suffrages
 exprimés lors de tous les scrutins. Le secrétariat conserve toutes les
 données du vote jusqu'à la fin de la législature. Les résultats détaillés de
 chaque vote sont publics.
-
-18
-
-171.211
-
 5
 
 Le résultat du vote est affiché sur au moins un écran électronique. Le
@@ -1111,10 +1089,15 @@ procès-verbal.
 Le vote secret a lieu si quinze députés présents en font la demande.
 Dans ce cas, les écrans électroniques n'affichent que le résultat global du
 vote.
+
 9
 
 Lorsque le vote nominal et le scrutin secret sont demandés pour un
 même objet, le Parlement choisit le mode de vote au scrutin secret.
+
+18
+
+171.211
 10
 
 En ce qui concerne les recours en grâce, le vote a lieu au scrutin secret
@@ -1148,10 +1131,6 @@ Procédure
 
 Art. 665) 1 Les bulletins de vote sont déposés ensemble dans l’urne. Ils
 sont détruits après la séance.
-
-19
-
-171.211
 2
 
 Si le nombre de bulletins rentrés excède celui des bulletins délivrés, le
@@ -1167,7 +1146,6 @@ ni des bulletins nuls. Sont déclarés nuls les bulletins illisibles ou
 équivoques et les bulletins contenant une mention étrangère à la
 désignation des candidats. Les suffrages donnés à une personne non
 éligible ne sont pas pris en compte.
-
 5
 
 Si le nombre de candidats ayant obtenu la majorité absolue dépasse
@@ -1178,6 +1156,10 @@ voix sont éliminés.
 Le premier tour du scrutin est libre. Dès le deuxième tour, seules
 demeurent éligibles les personnes ayant obtenu au moins une voix lors du
 premier tour.
+
+19
+
+171.211
 7
 
 A l'issue du deuxième tour et de chaque tour suivant, les candidats qui
@@ -1201,11 +1183,6 @@ des suppléants de la commission des recours en matière d’impôts, des
 membres et des suppléants de la commission de la protection des
 données à caractère personnel et des membres de la commission du
 fonds de péréquation.
-
-20
-
-171.211
-
 SECTION 10 : Dispositions finales
 Révision
 
@@ -1227,6 +1204,10 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : André Henzelin
 Le vice-chancelier : Jean-Claude Montavon
 
+20
+
+171.211
+
 1)
 2)
 3)
@@ -1234,6 +1215,7 @@ Le vice-chancelier : Jean-Claude Montavon
 4)
 
 5)
+6)
 
 RSJU 171.21
 RSJU 101
@@ -1242,6 +1224,8 @@ Nouvelle teneur selon le ch. l du règlement du 13 décembre 2006, en vigueur de
 Introduit par le ch. l du règlement du 13 décembre 2006, en vigueur depuis le 1er mars
 2007
 Nouvelle teneur selon le ch. l du règlement du 17 novembre 2010
+Abrogé par l'article 17 de la loi du 17 novembre 2010 concernant l'usage de la langue
+française, en vigueur depuis le 1er février 2011 (RSJU 170.61)
 
 21
 
@@ -1305,7 +1289,7 @@ Commission de l’économie ....................................................
 Commission de la santé .............................................................................................. 43
 Commission de la formation ........................................................................................ 44
 Commissions spéciales ............................................................................................... 45
-Commission de rédaction ............................................................................................ 46
+(article 46 abrogé)
 Commission d’enquête ................................................................................................ 47
 SECTION 6 : Initiative parlementaire
 Forme .......................................................................................................................... 48
