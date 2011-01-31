@@ -3,110 +3,47 @@ jurisdiction: "LU"
 number: "917"
 title: "Verordnung über die kontrollierte Ursprungsbezeichnung für Weine"
 lang: "de"
-version: "2010-10-01"
-source: "https://www.lexfind.ch/tolv/57359/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/57364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10854"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-917
-
-Titel
-
-Verordnung über die kontrollierte Ursprungsbezeichnung für Weine
-
-Abkürzung
-Datum
-
-7. Juli 2009
-
-Inkrafttreten
-
-1. August 2009
-
-Fundstelle
-
-G 2009 241
-
-Änderungen
-
-Tabelle (34KB)
-
-Rechtstext
-
-HTML
-
-PDF (102KB)
-
-Anhang 1 (48KB)
-Anhang 2 (36KB)
-Anhang 3 (59KB)
-
-Tabelle der Änderungen der Verordnung über die kontrollierte Ursprungsbezeichnung für Weine
-vom 7. Juli 2009 (G 2009 241)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-
-Änderung
-
-21. 9. 10
-
-K 2010 2711
-
-G 2010 230
-
-§§ 6, 7, 9, 11
-
-geändert
-
-SRL Nr. 917
+Nr. 917
 Verordnung
 über die kontrollierte Ursprungsbezeichnung
 für Weine
-vom 7. Juli 2009*
+vom 7. Juli 2009* (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 178 Absatz 2 des Bundesgesetzes über die Landwirtschaft vom
 29. April 19981, die Artikel 19 und 21 der Verordnung über den Rebbau und die Einfuhr
-von Wein vom 14. November 20072 und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 19983,
+von Wein vom 14. November 20072 und auf § 133 der Kantonalen Landwirtschaftsverordnung vom 3. November 1998 3,
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes,
 beschliesst:
 
 §1
+
 Kontrollierte Ursprungsbezeichnung
 Die Bezeichnungen «Kontrollierte Ursprungsbezeichnung» (KUB) oder «Appellation
 d’Origine Contrôlée» (AOC) dürfen nur verwendet werden, wenn die Voraussetzungen
 gemäss den §§ 2–9 erfüllt sind.
+
 §2
 
 Abgrenzung des Produktionsgebietes
-
+Im Kanton Luzern bestehen die Weinregionen Seetal, Surental/Sempachersee, Vierwaldstättersee und Wiggertal.
 1
 
-Im Kanton Luzern bestehen die Weinregionen Seetal, Surental/Sempachersee, Vierwaldstättersee und Wiggertal.
 2
 Rebflächen, aus denen Weine mit kontrollierter Ursprungsbezeichnung (KUB-/AOCWeine) gewonnen werden sollen, müssen sich in einer Weinregion befinden.
+
+§3
+
+Weinbezeichnungen
+Auf der Hauptetikette der Weinflaschen muss die Bezeichnung «KUB Luzern» oder
+«AOC Luzern» aufgeführt werden.
+1
 
 * G 2009 241
 1
@@ -120,19 +57,12 @@ SRL Nr. 903
 
 Nr. 917
 
-§3
-
-Weinbezeichnungen
-
-1
-
-Auf der Hauptetikette der Weinflaschen muss die Bezeichnung «KUB Luzern» oder
-«AOC Luzern» aufgeführt werden.
 2
 
 Als zusätzliche Weinbezeichnungen dürfen der Kanton, die Weinregion, die Gemeinde
 oder der Gemeindeteil und die Reblage verwendet werden.
 3
+
 Für Mischungen von Weinen aus verschiedenen Weinregionen darf nur der Kanton, für
 Mischungen von Weinen aus verschiedenen Gemeinden oder Gemeindeteilen dürfen nur
 der Kanton und die Weinregion und für Mischungen von Weinen aus verschiedenen
@@ -142,11 +72,10 @@ zusätzliche Weinbezeichnungen verwendet werden.
 §4
 
 Rebsorten
-
-1
-
 KUB-/AOC-Weine dürfen nur aus den Rebsorten, die im Anhang 1 aufgeführt sind,
 sowie deren Mischungen hergestellt werden.
+1
+
 2
 
 Die verarbeiteten Rebsorten sind auf der Flasche anzugeben.
@@ -154,7 +83,6 @@ Die verarbeiteten Rebsorten sind auf der Flasche anzugeben.
 §5
 
 Anbaumethoden
-
 Die Trauben, die für die Herstellung von KUB-/AOC-Weinen verwendet werden, müssen aus Rebflächen stammen, die nach einer der im Anhang 2 aufgeführten Anbaumethoden bewirtschaftet werden.
 
 § 64
@@ -162,6 +90,7 @@ Die Trauben, die für die Herstellung von KUB-/AOC-Weinen verwendet werden, müs
 Mindestzuckergehalt
 Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
 für die einzelnen zugelassenen Rebsorten festgelegte natürliche Mindestzuckergehalt.
+
 1
 
 2
@@ -171,15 +100,20 @@ Die Dienststelle veröffentlicht ihre Verfügung über die Mindestzuckergehalte 
 § 75
 
 Maximale Flächenerträge
+Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
+für die einzelnen zugelassenen Rebsorten festgelegte Höchstertrag pro Flächeneinheit.
 
 1
 
-Für KUB-/AOC-Weine gilt der von der Dienststelle Landwirtschaft und Wald jährlich
-für die einzelnen zugelassenen Rebsorten festgelegte Höchstertrag pro Flächeneinheit.
 2
+
 Die Dienststelle veröffentlicht ihre Verfügung über die Höchsterträge im Luzerner
 Kantonsblatt.
 
+§8
+Methoden der Weinbereitung
+KUB-/AOC-Weine müssen nach den im Anhang 3 aufgeführten anerkannten Methoden
+der guten önologischen Herstellungspraxis bereitet sein.
 4
 Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
 (G 2010 230).
@@ -189,22 +123,15 @@ Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2
 
 Nr. 917
 
-§8
-
 3
-Methoden der Weinbereitung
-
-KUB-/AOC-Weine müssen nach den im Anhang 3 aufgeführten anerkannten Methoden
-der guten önologischen Herstellungspraxis bereitet sein.
 
 §9
 
 Analyse und sensorische Prüfung
-
-1
-
 Die Produzentinnen und Produzenten sind verpflichtet, ihre KUB-/AOC-Weine der
 Dienststelle Landwirtschaft und Wald stichprobenweise für eine Analyse und eine sensorische Prüfung zur Verfügung zu stellen.
+1
+
 2
 
 Die analytische Prüfung umfasst mindestens die Kriterien Alkoholgehalt und gesamte
@@ -215,12 +142,13 @@ Die sensorische Prüfung umfasst die Kriterien Aussehen, Geruch, Geschmack und G
 4
 
 Für die Durchführung der analytischen und der sensorischen Prüfung zieht die Dienststelle Landwirtschaft und Wald Fachleute sowie die Dienststelle Lebensmittelkontrolle
-und Verbraucherschutz bei und erlässt die nötigen Weisungen.6
+und Veterinärwesen6 bei und erlässt die nötigen Weisungen. 7
+
 5
 
 Die Dienststelle Landwirtschaft und Wald teilt den Entscheid über das Ergebnis der
 analytischen und der sensorischen Prüfung der Dienststelle Lebensmittelkontrolle und
-Verbraucherschutz mit.7
+Veterinärwesen mit. 8
 
 § 10
 
@@ -229,41 +157,45 @@ Die Kosten für die analytische und die sensorische Prüfung sowie die administr
 Aufwendungen gehen zulasten der Produzentinnen und Produzenten.
 
 § 11
+
 Weinspezifische Begriffe
 Es gelten die folgenden Begriffsbestimmungen:
 a. Auslese/Sélection/Selezione: KUB-/AOC-Wein, der aus Trauben überdurchschnittlicher Qualität stammt oder einem speziellen Kelterungsverfahren unterzogen wurde.
 b. Schloss/Château/Castello: repräsentatives Gebäude im Anbaugebiet, das traditionsgemäss als Schloss bezeichnet wird, mit Reben und Verarbeitungsräumen.
-c. ...8
-
-6
-Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
-(G 2010 230).
-7
-Eingefügt durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230).
-8
-Aufgehoben durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
-(G 2010 230).
-
-4
+c. ... 9
 
 § 12
 
-Nr. 917
 Rechtsschutz
 
 Die Entscheide der Dienststelle Landwirtschaft und Wald können nach den Vorschriften
-des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19729 angefochten werden.
+des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 10 angefochten werden.
+6
+Gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34), wurde die
+Bezeichnung «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» durch «Dienststelle Lebensmittelkontrolle und Veterinärwesen» ersetzt.
+7
+Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
+(G 2010 230).
+8
+Eingefügt durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010 (G 2010 230).
+9
+Aufgehoben durch Änderung vom 21. September 2010, in Kraft seit dem 1. Oktober 2010
+(G 2010 230).
+10
+SRL Nr. 40
+
+4
+
+Nr. 917
 
 § 13
 
 Aufhebung eines Erlasses
-
-Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 200410 wird aufgehoben.
+Die Verordnung über die kontrollierte Ursprungsbezeichnung für Weine vom 19. Oktober 200411 wird aufgehoben.
 
 § 14
 
 Inkrafttreten
-
 Die Verordnung tritt am 1. August 2009 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 7. Juli 2009
@@ -271,13 +203,13 @@ Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
 
-9
+11
 
-SRL Nr. 40
 G 2004 453 (SRL Nr. 917)
 
-10
+Nr. 917
 
+5
 Anhang 1
 
 Verzeichnis der zugelassenen Rebsorten
@@ -286,13 +218,21 @@ Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC)
 sind folgende Rebsorten zugelassen:
 
 1. Weisswein-Sorten
-1. Chardonnay
-2. Gewürztraminer
-3. Grüner Veltliner
-4. Johanniter
-5. Müller-Thurgau / Riesling-Silvaner
-6. Muscat Oliver
-7. Pinot gris / Grauburgunder
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+
+Chardonnay
+Gewürztraminer
+Grüner Veltliner
+Johanniter
+Müller-Thurgau / Riesling-Silvaner
+Muscat Oliver
+Pinot gris / Grauburgunder
 
 8. Pinot blanc / Weissburgunder
 9. Riesling
@@ -317,8 +257,7 @@ sind folgende Rebsorten zugelassen:
 
 12. Maréchal Foch
 13. Merlot
-14. Pinot noir / Blauburgunder /
-Clevner
+14. Pinot noir / Blauburgunder /Clevner
 15. Regent
 16. St. Laurent
 17. Zweigelt
@@ -327,16 +266,23 @@ Clevner
 20. Millot-Foch
 21. Galotta
 
+6
+
+Nr. 917
 Anhang 2
 
 Verzeichnis der zugelassenen Anbaumethoden
 (§ 5)
 Für die Produktion von Weinen mit kontrollierter Ursprungsbezeichnung (KUB/AOC)
 sind folgende Anbaumethoden zugelassen:
+
 1. Stickelbau
 2. Drahtbau im Direktzug
 3. Drahtbau in Querterrassenlagen
 
+Nr. 917
+
+7
 Anhang 3
 
 Verzeichnis der zugelassenen Methoden der
@@ -369,6 +315,10 @@ Höchstwert von 0,6 mg/l,
 Luft: Verwendung von Kohlendioxid, Argon oder Stickstoff, auch gemischt,
 11. Zusatz von Kohlendioxid, sofern der Kohlendioxidgehalt des so behandelten Weins
 2 g/l nicht übersteigt,
+
+8
+
+Nr. 917
 
 12. Klärung durch einen oder mehrere der folgenden önologischen Stoffe:
 a. Speisegelatine,
@@ -406,6 +356,10 @@ durch Umkehrosmose oder Vakuumverdampfung,
 Traubenmost und rektifiziertem konzentriertem Traubenmost,
 26. zur Weinsteinstabilisierung des Weins: Behandlung durch Elektrodialyse,
 27. Anwendung von Eichenspänen.
+
+Nr. 917
+
+9
 
 II. Grenzen und Bedingungen bestimmter
 önologischer Verfahren
