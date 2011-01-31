@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20100101-de-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20110201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 1. Januar 2010)
+vom 10. November 2004 (Stand am 1. Februar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -108,9 +108,8 @@ Stoffe und Zubereitungen, die als Lebensmittelzusatzstoffe verwendet werden;
 
 h.
 
-Stoffe und Zubereitungen, die in Mengen eingeführt werden, die dem Verwendungszweck angemessen und so klein sind, dass keine Gefahr einer
-Beeinträchtigung der Gesundheit des Menschen oder der Umwelt besteht,
-und die zu folgenden Zwecken eingeführt werden:
+Stoffe und Zubereitungen, die in Mengen eingeführt werden, die dem Verwendungszweck angemessen und so klein sind, dass keine Gefahr einer Beeinträchtigung der Gesundheit des Menschen oder der Umwelt besteht, und
+die zu folgenden Zwecken eingeführt werden:
 1. zu Analyse- und Forschungszwecken, oder
 2. von einer Einzelperson zum eigenen persönlichen Gebrauch.
 
@@ -140,9 +139,8 @@ den Namen und die Adresse des Importeurs;
 c.
 
 den Namen und die Identität des Stoffes oder den Namen, die Identität und
-den Gehalt (in Prozent) aller Inhaltsstoffe der Zubereitung (chemische
-Namen inklusive CAS-Nummern), für welche diese Verordnung gilt, und
-die entsprechenden Handelsnamen;
+den Gehalt (in Prozent) aller Inhaltsstoffe der Zubereitung (chemische Namen inklusive CAS-Nummern), für welche diese Verordnung gilt, und die
+entsprechenden Handelsnamen;
 
 d.
 
@@ -196,8 +194,7 @@ mitgeteilt hat; und
 
 c.
 
-das PIC-Sekretariat die PIC-Vertragsparteien im Sinne von Artikel 10
-Absatz 10 der PIC-Konvention über die Antwort informiert hat.
+das PIC-Sekretariat die PIC-Vertragsparteien im Sinne von Artikel 10 Absatz 10 der PIC-Konvention über die Antwort informiert hat.
 
 Art. 4
 
@@ -332,11 +329,9 @@ Zusammenarbeit der Behörden
 
 Informationsverfahren die Stellungnahmen derjenigen Bundesämter ein, deren
 Aufgabenbereiche berührt sind.
-2 Die
+2 Die Bundesämter informieren sich laufend gegenseitig über Tatsachen und Er-
 
-Bundesämter informieren sich laufend gegenseitig über Tatsachen und
-Erkenntnisse, die im Zusammenhang mit der Umsetzung der PIC-Konvention stehen.
-
+kenntnisse, die im Zusammenhang mit der Umsetzung der PIC-Konvention stehen.
 3 Das BAFU kann von der Eidgenössischen Zollverwaltung die zum Vollzug dieser
 
 Verordnung erforderlichen Angaben aus den Zollanmeldungen von ein- und ausgeführten Stoffen und Zubereitungen verlangen.8
@@ -353,8 +348,7 @@ Notifikation von Rechtsvorschriften
 1 Das
 
 BAFU notifiziert dem PIC-Sekretariat schriftlich Rechtsvorschriften der
-Schweiz, die bestimmte Stoffe oder Zubereitungen verbieten oder strengen
-Beschränkungen unterstellen (Anhang 1).
+Schweiz, die bestimmte Stoffe oder Zubereitungen verbieten oder strengen Beschränkungen unterstellen (Anhang 1).
 
 2 Die Notifikation erfolgt spätestens 90 Tage, nachdem die entsprechende Rechts-
 
@@ -371,25 +365,24 @@ bezeichneten Behörde die Ausfuhr. Die Ausfuhrnotifikation muss die in Anlage V
 der PIC-Konvention aufgeführten Informationen enthalten.
 2 Die Notifikation der Ausfuhr hat zu erfolgen:
 
-a.
-
 8
 
-bei der erstmaligen Ausfuhr, nachdem der Stoff oder die Zubereitung in
-Anhang 1 aufgenommen worden ist: spätestens 15 Tage vor der Ausfuhr;
+a.
+
+bei der erstmaligen Ausfuhr, nachdem der Stoff oder die Zubereitung in Anhang 1 aufgenommen worden ist: spätestens 15 Tage vor der Ausfuhr;
+
+b.
+
+bei späteren Ausfuhren: spätestens 15 Tage vor der ersten Ausfuhr eines jeden Kalenderjahres.
 
 Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 
 5
 
 814.82
-b.
 
 Schutz des ökologischen Gleichgewichts
-
-bei späteren Ausfuhren: spätestens 15 Tage vor der ersten Ausfuhr eines
-jeden Kalenderjahres.
 
 3 Trifft innert 30 Tagen nach Absendung der Ausfuhrnotifikation keine Bestätigung
 
@@ -436,18 +429,6 @@ Verfügung.
 
 bringt in Anhang 1 die entsprechenden Anmerkungen an.
 
-9
-
-6
-
-Die Liste kann beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter der Internetadresse http://www.umwelt-schweiz.ch abgerufen
-werden.
-
-814.82
-
-PIC-Verordnung
-
 4. Abschnitt: Schlussbestimmungen
 Art. 16
 
@@ -460,6 +441,18 @@ gen erlassen.
 
 ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten
 übertragen.
+9
+
+6
+
+Die Liste kann beim BAFU, 3003 Bern, gegen Verrechnung bezogen, kostenlos
+eingesehen oder unter der Internetadresse http://www.umwelt-schweiz.ch abgerufen
+werden.
+
+814.82
+
+PIC-Verordnung
+
 Art. 1710
 
 Vollzug durch die Zollstellen und Beizug des BAFU
@@ -490,7 +483,7 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 12
 
 Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 SR 813.153.1
 Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
 von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
@@ -557,62 +550,58 @@ Industriechemikalie
 
 Industriechemikalie
 
+Acephat
+
+30560-19-1
+
+Pestizid
+
 Aldrin #
 
 309-00-2
 
 Pestizid
 
-Arsen
+Ametryn
+
+834-12-8
+
+Pestizid
+
+Arsen und Arsenverbindungen
 
 7440-38-2
+und weitere
+
+Pestizid
 
 2,4,5-Trichlorphenoxyacetylverbindungen
 2-(2,4,5-Trichlorphenoxy)-propionsäure
 und ihre Salze
-2-(2,4,5-Trichlorphenoxy)-propionyl-verbindungen
+2-(2,4,5-Trichlorphenoxy)-propionylverbindungen
 
 Asbest:
-
-Industriechemikalie
-
 Aktinolith #
-
-77536-66-4
-
 Anthophyllith #
-
-77536-67-5
-
 Amosit #
-
-12172-73-5
-
 Krokydolith #
-
-12001-28-4
-
 Tremolit #
-
-77536-68-6
-
 Chrysotil
-
-12001-29-5
-
-Benzidin und seine Salze
-
-92-87-5
 
 13
 
 8
 
 Industriechemikalie
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+77536-68-6
+12001-29-5
 
-Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Fassung gemäss Ziff. II der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
+(AS 2011 113).
 
 814.82
 
@@ -623,6 +612,24 @@ Stoff/Zubereitung
 Relevante CASNummer(n)
 
 Kategorie
+
+Atrazin
+
+1912-24-9
+
+Pestizid
+
+Bensultap
+
+17606-31-4
+
+Pestizid
+
+Benzidin und seine Salze
+
+92-87-5
+
+Industriechemikalie
 
 Benzol
 
@@ -642,9 +649,12 @@ Brommethan
 
 Industriechemikalie
 
-Cadmium
+Cadmium und Cadmiumverbindungen
 
 7440-43-9
+und weitere
+
+Industriechemikalie
 
 Chlordan #
 
@@ -668,9 +678,15 @@ Cholinchlorid
 
 Pestizid
 
+Cyanazin
+
+21725-46-2
+
 DDD
 
 72-54-8
+
+Pestizid
 
 DDE
 
@@ -684,7 +700,13 @@ DDT #
 
 Pestizid
 
-Di-μ-oxo-di-n-butyl-stannylhydroxoboran
+Dimethenamid
+
+87674-68-8
+
+Pestizid
+
+Di--oxo-di-n-butyl-stannylhydroxoboran
 (DBB)
 
 75113-37-0
@@ -721,6 +743,12 @@ Dieldrin #
 
 Pestizid
 
+Endosulfan
+
+115-29-7
+
+Pestizid
+
 Endrin
 
 72-20-8
@@ -731,16 +759,51 @@ Ethylenoxid #
 
 75-21-8
 
-Pestizid
-
 FCKW: Alle vollständig halogenierten
 Fluorchlorkohlenwasserstoffe mit
 bis zu 3 C-Atomen
 
+Pestizid
 Industriechemikalie
 
+Fenitrothion
+
+122-14-5
+
+Pestizid
+
+Fentinacetat
+
+900-95-8
+
+Pestizid
+
+9
+
+814.82
+
+Schutz des ökologischen Gleichgewichts
+
+Stoff/Zubereitung
+
+Relevante CASNummer(n)
+
+Kategorie
+
+Flurenol
+
+467-69-6
+
+Pestizid
+
+Furathiocarb
+
+65907-30-4
+
+Pestizid
+
 Halogenierte Naphthaline (C10HnX8-n mit
-X=Halogen und 0 ≤ n ≤ 7)
+X=Halogen und 0  n  7)
 
 Industriechemikalie
 
@@ -774,18 +837,6 @@ Hexachlorbenzol #
 
 Pestizid
 
-9
-
-814.82
-
-Stoff/Zubereitung
-
-Schutz des ökologischen Gleichgewichts
-
-Relevante CASNummer(n)
-
-Kategorie
-
 HFBKW: Alle teilweise halogenierten
 bromhaltigen Fluorkohlenwasserstoffe
 mit bis zu 3 C-Atomen
@@ -816,9 +867,27 @@ Lindan #
 
 Pestizid
 
+Malathion
+
+121-75-5
+
+Pestizid
+
+Methidathion
+
+950-37-8
+
+Pestizid
+
 Methoxychlor
 
 72-43-5
+
+Pestizid
+
+Methylparathion #
+
+298-00-0
 
 Pestizid
 
@@ -829,17 +898,24 @@ Mirex
 Pestizid,
 Industriechemikalie
 
+Monolinuron
+
+1746-81-2
+
+Pestizid
+
 Monomethyldibromdiphenylmethan
 
 99688-47-8
 
-Monomethyldichlordiphenylmethan
-Monomethyltetrachlordiphenylmethan
-
-Industriechemikalie
 Industriechemikalie
 
 76253-60-6
+
+Industriechemikalie
+
+Monomethyldichlordiphenylmethan
+Monomethyltetrachlordiphenylmethan
 
 Industriechemikalie
 
@@ -852,6 +928,18 @@ Nonylphenolethoxylate
 
 Pestizid,
 Industriechemikalie
+
+10
+
+814.82
+
+PIC-Verordnung
+
+Stoff/Zubereitung
+
+Relevante CASNummer(n)
+
+Kategorie
 
 Octabromdiphenylether
 
@@ -867,19 +955,46 @@ Octylphenolethoxylate
 Pestizid,
 Industriechemikalie
 
+Paraquat
+
+4685-14-7
+
+Pestizid
+
 Parathion #
 
 56-38-2
 
+Pestizid
+
 Pentabromdiphenylether
 
-Pestizid
 Industriechemikalie
 
 Pentachlorphenol und seine Salze sowie
 Pentachlorphenoxyverbindungen #
 
 87-86-5
+
+Pestizid, Industriechemikalie
+
+Perfluoroctansulfonate (PFOS)
+C8F17SO2X
+(X = OH, Metallsalz (O–M+), Halide,
+Amide und andere Derivate,
+einschliesslich Polymere)
+
+1763-23-1
+2795-39-3
+und weitere
+
+Industriechemikalie
+
+Permethrin
+
+52645-53-1
+
+Pestizid
 
 Perthane
 
@@ -904,35 +1019,26 @@ Polychlorierte Biphenyle (PCB) #
 
 Industriechemikalie
 
-10
-
-Pestizid, Industriechemikalie
-
-814.82
-
-PIC-Verordnung
-
-Stoff/Zubereitung
-
-Relevante CASNummer(n)
-
 Polychlorierte Terphenyle (PCT) #
 
 61788-33-8
+
+Industriechemikalie
+Pestizid
 
 Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
 Alkyl-Quecksilberverbindungen und
 Alkyloxyalkyl- und Arylquecksilberverbindungen #
-
-Kategorie
-
-Industriechemikalie
-Pestizid
-
 Quintozen
 
 82-68-8
+
+Pestizid
+
+Simazin
+
+122-34-9
 
 Pestizid
 
@@ -942,11 +1048,23 @@ Strobane
 
 Pestizid
 
+11
+
+814.82
+
+Schutz des ökologischen Gleichgewichts
+
+Stoff/Zubereitung
+
+Relevante CASNummer(n)
+
+Kategorie
+
 Teeröle
 
 8001-58-9,
 61789-28-4,
-84650-04-4,
+4650-04-4,
 90640-84-9,
 65996-91-0,
 90640-80-5,
@@ -974,11 +1092,20 @@ Toxaphen (Camphechlor) #
 
 Pestizid
 
+Trichlorfon
+
+52-68-6
+
+Pestizid
+
 Tris(2,3-dibrompropyl)phosphat #
 
 126-72-7
 
 Industriechemikalie
+
+Tetrachlorphenol und seine Salze sowie
+Tetrachlorphenoxyverbindungen
 
 Tris-azidirinyl-phosphinoxid
 
@@ -986,14 +1113,31 @@ Tris-azidirinyl-phosphinoxid
 
 Industriechemikalie
 
-Tetrachlorphenol und seine Salze sowie
-Tetrachlorphenoxyverbindungen
+Vamidothion
 
-11
+2275-23-2
+
+Pestizid
+
+Zineb
+
+12122-67-7
+
+Pestizid
+
+Zinnorganische Dreifachverbindungen,
+einschliesslich alle TributylzinnVerbindungen #
+
+56-35-9
+und weitere
+
+Pestizid
+
+12
 
 814.82
 
-Schutz des ökologischen Gleichgewichts
+PIC-Verordnung
 
 Anhang 214
 (Art. 2 Abs. 1 Bst b)
@@ -1128,17 +1272,17 @@ Alkyl-Quecksilberverbindungen und
 Alkyloxyalkyl- und Arylquecksilberverbindungen
 14
 
-12
-
 Pestizid
 Pestizid
 
 Fassung gemäss Ziff. I der V des BAFU vom 19. Okt. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5431).
 
+13
+
 814.82
 
-PIC-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 Stoff/Zubereitung
 
@@ -1239,17 +1383,18 @@ Asbest:
 – Tremolit
 
 Industriechemikalie
+
+14
+
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
 77536-68-6
 
-13
-
 814.82
 
-Schutz des ökologischen Gleichgewichts
+PIC-Verordnung
 
 Stoff/Zubereitung
 
@@ -1312,4 +1457,10 @@ Die Texte dieser Dokumente können beim BAFU, 3003 Bern gegen Verrechnung
 bezogen oder kostenlos eingesehen. Sie sind auch über folgenden Link zu finden:
 http://www.pic.int/en/Table7.htm
 
-14
+15
+
+814.82
+
+16
+
+Schutz des ökologischen Gleichgewichts
