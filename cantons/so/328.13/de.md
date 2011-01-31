@@ -3,145 +3,132 @@ jurisdiction: "SO"
 number: "328.13"
 title: "Verordnung über die Begnadigung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/75540/de"
+version: "2011-02-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/328.13/versions/3646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15050"
-format: "pdf"
+format: "lexwork"
 ---
 
 328.13
+
 Verordnung über die Begnadigung
-RRB vom 22. Dezember 1972 (Stand 1. Januar 2011)
+
+Vom 22.12.1972 (Stand 01.02.2011)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 394 b, 395, 396 und 401 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 und § 225 Absatz 4 der Strafprozessordnung (StPO) vom 7 Juni 1970
+
+gestützt auf Artikel 381 ff. des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 und § 41 Absatz 4 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung (EG StPO) vom 10. März 2010[^1]\*
+
 beschliesst:
 
-A. Begnadigungsgesuch und Zuständigkeit
-§ 1.
-Legitimation
-Das Begnadigungsgesuch kann nach Artikel 395 StGB und § 223 Absatz 1
-StPO gestellt werden:
-a) vom Verurteilten;
-b) von seinem gesetzlichen Vertreter;
-c) mit Einwilligung des Verurteilten von seinem Verteidiger, seinem Ehe1
-gatten oder eingetragenen Partner. )
-§ 2.
-Zuständigkeit
-Zuständig zur Begnadigung sind nach § 222 StPO.
-a) der Kantonsrat inbezug auf Urteile, durch die eine Zuchthaus- oder
-eine 6 Monate übersteigende Gefängnisstrafe ausgesprochen oder eibis 2
-ne Massnahme im Sinne der Artikel 42 und 100 ) StGB angeordnet
-wurde;
-b) der Regierungsrat in allen übrigen Fällen, mit Einschluss der Kostennachlassgesuche im Zusammenhang mit Strafurteilen.
+# 1. Begnadigungsgesuch und Zuständigkeit
 
-B. Allgemeine Bestimmungen
-§ 3.
-Gesuchseinreichung
-1
-Das Begnadigungsgesuch ist schriftlich und mit Begründung einzureichen.
-2
-Ein Verurteilter, der sich in einer Anstalt aufhält, kann das Gesuch mündlich an den Anstaltsleiter richten, der es schriftlich abfasst und durch den
-Verurteilten unterzeichnen lässt (§ 224 Abs. 1 StPO).
+###### § 1 Legitimation
 
-________________
-1
+<sup>1</sup> Das Begnadigungsgesuch kann nach Artikel 382 Absatz 1 StGB und § 39 Absatz 1 EG StPO gestellt werden:\*
 
-)
-)
+- a) vom Verurteilten;
+- b) von seinem gesetzlichen Vertreter;
+- c)\* mit Einwilligung des Verurteilten von seinem Verteidiger, seinem Ehegatten oder eingetragenen Partner.
 
-2
+###### § 2\* Zuständigkeit
 
-§ 1 Buchstabe c Fassung vom 23. Oktober 2006 Notariatsverordnung.
-Vgl. BG vom 18. März 1971.
+<sup>1</sup> Zuständig zur Begnadigung sind nach § 38 Absatz 2 EG StPO:
 
-1
+- a) der Kantonsrat in Bezug auf Urteile, durch die eine zwei Jahre übersteigende Freiheitsstrafe ausgesprochen wurde;
+- b) der Regierungsrat in allen übrigen Fällen.
 
-328.13
-§ 4.
-Bearbeitung
-1
-1
-Die Staatskanzlei ) bearbeitet die Begnadigungsgesuche. Es erhebt die
-Akten und Informationen und stellt dem Regierungsrat Antrag.
-2
+# 2. Allgemeine Bestimmungen
 
-§ 5. ) Aufschiebende Wirkung
-Die Staatskanzlei kann dem Gesuch die aufschiebende Wirkung erteilen.
-§ 6.
-Verweigerung der aufschiebenden Wirkung
-1
-Einem Begnadigungsgesuch wird in der Regel keine aufschiebende Wirkung zuerkannt, wenn es bei vorläufiger Prüfung als aussichtslos erscheint
-oder wenn der Verurteilte, für den es gestellt wird, eine Freiheitsstrafe
-verbüsst.
-2
-Dem Gesuch eines Verurteilten, der eine Freiheitsstrafe von weniger als 6
-Monaten zu verbüssen und die Strafe noch nicht angetreten hat, wird in
-der Regel keine aufschiebend e Wirkung zuerkannt, wenn es nicht innert
-30 Tagen seit Rechtskraft des Urteils gestellt wird.
-§ 7.
-Rekursrecht
-Gegen die Verweigerung der aufschiebenden Wirkung kann innert
-10 Tagen an das Verwaltungsgericht Rekurs eingereicht werden.
-§ 8.
-Bedingungen
-1
-Die Begnadigung kann an Bedingungen geknüpft werden. Für diese
-Bedingungen und den Widerruf der bedingten Begnadigung gelten sinngemäss die Regeln des StGB über den bedingten Strafvollzug; die Bewährungsfrist beträgt mindestens 1 Jahr.
-2
-Über den Widerruf der bedingten Begnadigung befindet der Regierungsrat.
-§ 9.
-Anordnung des Strafvollzuges
-Bei Ablehnung des Begnadigungsgesuches oder bei Widerruf einer be3
-dingt ausgesprochenen Begnadigung hat das Departement des Innern )
-unter Vorbehalt von § 220 StPO den Strafvollzug ungesäumt anzuordnen.
-§ 10. Neues Gesuch
-Ist die Begnadigungsbehörde auf ein Gesuch nicht eingetreten oder hat sie
-es abgewiesen, so kann sie, wenn innert Jahresfrist ein Wiedererwägungsgesuch oder ein neues Begnadigungsgesuch gestellt wird, Nichteintreten
-beschliessen.
+###### § 3 Gesuchseinreichung
 
-________________
-1
+<sup>1</sup> Das Begnadigungsgesuch ist schriftlich und mit Begründung einzureichen.
 
-)
-)
-)
+<sup>2</sup> Ein Verurteilter, der sich in einer Anstalt aufhält, kann das Gesuch mündlich an den Anstaltsleiter richten, der es schriftlich abfasst und durch den Verurteilten unterzeichnen lässt (§ 40 Abs. 1 EG StPO).\*
 
-2
-3
+###### § 4 Bearbeitung
 
-2
+<sup>1</sup> Die Staatskanzlei[^2] bearbeitet die Begnadigungsgesuche. Sie erhebt die Akten und Informationen und stellt dem Regierungsrat Antrag.
 
-Neue Zuständigkeit vom 28. September 2010.
-§ 5 Fassung vom 28. September 2010.
-Bezeichnung gemäss Departementszusammenlegung vom 27. Juni 1995.
+###### § 5\* Aufschiebende Wirkung
 
-328.13
-C. Besondere Verfahrensvorschriften
-I. Verfahren vor dem Kantonsrat
-§ 11. Grundlagen des Verfahrens
-Das Verfahren vor der Begnadigungskommission und vor dem Kantonsrat
-richtet sich nach den Vorschriften des Geschäftsreglementes des Kantonsrates.
-§ 12. Begnadigungskommission
-Der Antrag des Regierungsrates wird vorerst von der Begnadigungskommission behandelt. Sie stellt ihrerseits dem Kantonsrat Antrag.
+<sup>1</sup> Die Staatskanzlei kann dem Gesuch die aufschiebende Wirkung erteilen.
 
-II. Verfahren vor dem Regierungsrat
-§ 13. Grundlagen des Verfahrens
-Der Regierungsrat entscheidet über die in seine Kompetenz fallenden
-Begnadigungen (§ 2 lit. b) nach seinem Geschäftsreglement.
+###### § 6 Verweigerung der aufschiebenden Wirkung
 
-D. Schlussbestimmungen
-§ 14. Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 1973 in Kraft. )
+<sup>1</sup> Einem Begnadigungsgesuch wird in der Regel keine aufschiebende Wirkung zuerkannt, wenn es bei vorläufiger Prüfung als aussichtslos erscheint oder wenn der Verurteilte, für den es gestellt wird, eine Freiheitsstrafe verbüsst.
 
-________________
-1
+<sup>2</sup> Dem Gesuch eines Verurteilten, der eine Freiheitsstrafe von weniger als 6 Monaten zu verbüssen und die Strafe noch nicht angetreten hat, wird in der Regel keine aufschiebend e Wirkung zuerkannt, wenn es nicht innert 30 Tagen seit Rechtskraft des Urteils gestellt wird.
 
-)
+###### § 7 Rekursrecht
 
-Inkrafttreten der Änderungen vom:
-- 23. Oktober 2006 am 1. Januar 2007;
-- 28. September 2010 am 1. Januar 2011.
+<sup>1</sup> Gegen die Verweigerung der aufschiebenden Wirkung kann innert 10 Tagen an das Verwaltungsgericht Rekurs eingereicht werden.
 
-3
+###### § 8 Bedingungen
+
+<sup>1</sup> Die Begnadigung kann an Bedingungen geknüpft werden. Für diese Bedingungen und den Widerruf der bedingten Begnadigung gelten sinngemäss die Regeln des StGB über den bedingten Strafvollzug; die Bewährungsfrist beträgt mindestens 1 Jahr.
+
+<sup>2</sup> Über den Widerruf der bedingten Begnadigung befindet der Regierungsrat.
+
+###### § 9\* Anordnung des Strafvollzuges
+
+<sup>1</sup> Bei Ablehnung des Begnadigungsgesuches oder bei Widerruf einer bedingt ausgesprochenen Begnadigung hat das Departement des Innern unter Vorbehalt von § 27 EG StPO den Strafvollzug ungesäumt anzuordnen.
+
+###### § 10 Neues Gesuch
+
+<sup>1</sup> Ist die Begnadigungsbehörde auf ein Gesuch nicht eingetreten oder hat sie es abgewiesen, so kann sie, wenn innert Jahresfrist ein Wiedererwägungsgesuch oder ein neues Begnadigungsgesuch gestellt wird, Nichteintreten beschliessen.
+
+# 3. Besondere Verfahrensvorschriften
+
+## 3.1. Verfahren vor dem Kantonsrat
+
+###### § 11 Grundlagen des Verfahrens
+
+<sup>1</sup> Das Verfahren vor der Begnadigungskommission und vor dem Kantonsrat richtet sich nach den Vorschriften des Geschäftsreglementes des Kantonsrates.
+
+###### § 12 Begnadigungskommission
+
+<sup>1</sup> Der Antrag des Regierungsrates wird vorerst von der Begnadigungskommission behandelt. Sie stellt ihrerseits dem Kantonsrat Antrag.
+
+## 3.2. Verfahren vor dem Regierungsrat
+
+###### § 13 Grundlagen des Verfahrens
+
+<sup>1</sup> Der Regierungsrat entscheidet über die in seine Kompetenz fallenden Begnadigungen (§ 2 lit. b) nach seinem Geschäftsreglement.
+
+# 4. Schlussbestimmungen
+
+###### § 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1973 in Kraft.
+
+GS 85, 1141
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 22.12.1972 | 01.01.1973 | Erlass | Erstfassung | GS 85, 1141 |
+| 23.10.2006 | 01.01.2007 | § 1 Abs. 1, c) | geändert | - |
+| 28.09.2010 | 01.01.2011 | § 5 | totalrevidiert | - |
+| 09.11.2010 | 01.02.2011 | Ingress | geändert | - |
+| 09.11.2010 | 01.02.2011 | § 1 Abs. 1 | geändert | - |
+| 09.11.2010 | 01.02.2011 | § 2 | totalrevidiert | - |
+| 09.11.2010 | 01.02.2011 | § 3 Abs. 2 | geändert | - |
+| 09.11.2010 | 01.02.2011 | § 9 | totalrevidiert | - |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.12.1972 | 01.01.1973 | Erstfassung | GS 85, 1141 |
+| Ingress | 09.11.2010 | 01.02.2011 | geändert | - |
+| § 1 Abs. 1 | 09.11.2010 | 01.02.2011 | geändert | - |
+| § 1 Abs. 1, c) | 23.10.2006 | 01.01.2007 | geändert | - |
+| § 2 | 09.11.2010 | 01.02.2011 | totalrevidiert | - |
+| § 3 Abs. 2 | 09.11.2010 | 01.02.2011 | geändert | - |
+| § 5 | 28.09.2010 | 01.01.2011 | totalrevidiert | - |
+| § 9 | 09.11.2010 | 01.02.2011 | totalrevidiert | - |
+
+[^1]: BGS 321.3.
+[^2]: Neue Zuständigkeit vom 28. September 2010.
