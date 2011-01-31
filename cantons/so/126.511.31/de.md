@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/79611/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/79612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-RRB vom 23. September 2002 (Stand 1. Januar 2011)
+RRB vom 23. September 2002 (Stand 1. Februar 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 451 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 1992 )
@@ -581,7 +581,8 @@ am 1. Januar 2006, jene betreffend 'Finanzausgleich' und 'Finanzausgleichskommis
 - 27. Januar 2009 am 1. April 2009;
 - 8. März 2010 am 1. Juli 2010;
 - 20. April 2010 am 1. September 2010;
-- 28. September 2010 am 1. Januar 2011.
+- 28. September 2010 am 1. Januar 2011;
+- 9. November 2010 am 1. Februar 2011.
 
 126.511.31
 Anhang 1
@@ -811,7 +812,9 @@ Gerichte )
 3
 
 Kategorie 3: 120 Franken pro Sitzung
-Arbeitsgerichte
+4
+
+... )
 Kategorie 4: 140 Franken pro Sitzung
 Amtsgerichte
 Jugendgericht
@@ -829,7 +832,8 @@ ________________
 )
 )
 )
-
+4
+)
 2
 3
 
@@ -838,6 +842,8 @@ ________________
 Zeile 2 angefügt am 20. April 2010.
 Abschnitt 'Staatskanzlei' angefügt am 28. September 2010.
 Abschnitt 'Gerichte' angefügt am 27. Januar 2009.
+Abschnitt 'Gerichte' Kategorie 3 'Arbeitsgerichte' aufgehoben am 9. November
+2010.
 
 126.511.31
 Anhang 2
@@ -1140,18 +1146,12 @@ bis 700
 
 126.511.31
 Franken
-Arbeitsgericht
-Arbeitsrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
-unabhängig von deren Dauer und der Anzahl Fälle
+1
 
-150
-
+... )
 Jugendgericht
 Jugendrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
 unabhängig von deren Dauer und der Anzahl Fälle
-
-200
-
 Steuergericht
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 jährlich
@@ -1186,6 +1186,8 @@ Selbständigerwerbende als Stellvertretung des Aktuars oder der
 Aktuarin: für die Formulierung der an der Sitzung gefällten Urteile;
 pro Sitzung
 
+200
+
 25‘000
 
 1‘000
@@ -1205,6 +1207,13 @@ pro Sitzung
 230
 
 345
+
+________________
+1
+
+)
+
+Abschnitt 'Arbeitsgericht' aufgehoben am 9. November 2010.
 
 17
 
