@@ -4,8 +4,8 @@ sr: "0.142.305"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/464_464_464"
 title: "Accordo europeo del 16 ottobre 1980 sul trasferimento della responsabilità relativa ai rifugiati (con. All.)"
 lang: "it"
-version: "2006-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/464_464_464/20060223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-464_464_464-20060223-it-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/464_464_464/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-464_464_464-20110201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 ottobre 19852
 Istrumenti di ratificazione depositati dalla Svizzera il 13 gennaio 1986
 Entrato in vigore per la Svizzera il 1° marzo 1986
 
-(Stato 30 maggio 2006)
+(Stato 1° febbraio 2011)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Accordo,
@@ -239,8 +239,8 @@ notifica da parte del Segretario Generale.
 Art. 13
 Senza pregiudizio alle disposizioni dell’Articolo 12, il presente Accordo si applicherà a ciascuna Parte tenuto conto delle stesse limitazioni e riserve applicabili ai suoi
 obblighi ai sensi della Convenzione relativa allo status dei rifugiati del 28 luglio
-1951 o, a seconda del caso, del Protocollo relativo allo status dei rifugiati del 31
-gennaio 19677
+1951 o, a seconda del caso, del Protocollo relativo allo status dei rifugiati del
+31 gennaio 19677
 Art. 14
 1. Qualsiasi Stato potrà, al momento della firma o del deposito del suo strumento di
 ratifica, accettazione, approvazione o adesione, dichiarare di avvalersi di una o
@@ -306,7 +306,8 @@ il deposito di ogni strumento di ratifica, accettazione, approvazione o adesione
 
 c.
 
-ogni data di entrata in vigore del presente Accordo, conformemente agli Articoli 10, 11 e 12;
+ogni data di entrata in vigore del presente Accordo, conformemente agli
+Articoli 10, 11 e 12;
 
 d.
 
@@ -335,24 +336,20 @@ Allegato
 Riserve
 Ai sensi del paragrafo 1 dell’articolo 14 del presente Accordo, qualsiasi Stato potrà
 dichiarare:
+1. che, per quanto lo concerne, il trasferimento di responsabilità in ottemperanza
+alle disposizioni del paragrafo 1 dell’articolo 2, non si verificherà in quanto esso ha
+autorizzato il rifugiato a restare sul proprio territorio per un periodo che supera la
+validità del documento di viaggio, esclusivamente per motivi di studio o di addestramento;
+2. che esso non accetterà una richiesta di riammissione presentata sulla base delle
+disposizioni del paragrafo 2 dell’articolo 4.
 
 8
-
-1.
-
-che, per quanto lo concerne, il trasferimento di responsabilità in ottemperanza alle disposizioni del paragrafo 1 dell’articolo 2, non si verificherà in quanto esso ha autorizzato il rifugiato a restare sul proprio territorio per un periodo che supera la validità del documento di viaggio, esclusivamente per
-motivi di studio o di addestramento;
-
-2.
-
-che esso non accetterà una richiesta di riammissione presentata sulla base
-delle disposizioni del paragrafo 2 dell’articolo 4.
 
 0.142.305
 
 Trasferimento della responsabilità
 
-Campo d'applicazione il 23 febbraio 20068
+Campo d’applicazione il 1° febbraio 20118
 Stati partecipanti
 
 Ratifica
@@ -364,8 +361,8 @@ Finlandia
 Germania*
 Italia*
 Norvegia
-Paesi Bassi
-Polonia
+Paesi Bassia
+Polonia*
 Portogallo
 Regno Unito*
 Guernesey
@@ -394,6 +391,10 @@ Svizzera
 13 gennaio
 
 *
+
+a
+
+8
 
 Entrata in vigore
 
@@ -448,44 +449,21 @@ Entrata in vigore
 1980
 1986
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+Per il Regno in Europa
 
-Riserve e dichiarazioni
-Germania
-In virtù dell’articolo 14 paragrafo 1 dell’Accordo, qualsiasi Stato può dichiarare che:
-1. il trasferimento di responsabilità secondo l’articolo 2 paragrafo 1 non avverrà per
-il solo motivo di aver autorizzato il rifugiato a soggiornare sul suo territorio per una
-durata eccedente la validità del titolo di viaggio, unicamente a fini di studio o di
-formazione;
-2. non accetterà una domanda di riammissione presentata in base alle disposizioni
-dell’articolo 4 paragrafo 2.
-La Repubblica federale di Germania associa alla sua ratifica le riserve di cui alle
-cifre 1 e 2.
-Italia
-Stesse dichiarazioni della Germania.
-
-8
-
-Una versione del campo di applicazione aggiornata è pubblicata sul sito internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+Vedi RU 1986 472, 1987 377, 1988 1605, 2002 3984, 2006 2015 e 2011 807. Una
+versione del campo di applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 9
 
 0.142.305
 
-Rifugiati
-
-Regno Unito
-Art. 2 paragrafo 1
-L’accordo è ratificato con la seguente riserva - fatta anche per i baliaggi di Jersey e
-Guernesey e per l’isola di Man – giusta le disposizioni dell’articolo 14 paragrafo 1
-dell’accordo: il Regno Unito dichiara che, per quanto lo concerne, il trasferimento di
-responsabilità di cui al paragrafo 1 dell’articolo 2 non si verificherà in quanto esso
-ha autorizzato il rifugiato a restare sul proprio territorio per un periodo che supera la
-validità del documento di viaggio, esclusivamente per motivi di studio o di formazione.
-Romania
-Stesse dichiarazioni della Germania.
-Spagna
-Stesse dichiarazioni della Germania.
-
 10
+
+Rifugiati

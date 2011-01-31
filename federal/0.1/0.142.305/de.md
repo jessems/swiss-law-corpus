@@ -4,8 +4,8 @@ sr: "0.142.305"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/464_464_464"
 title: "Europäische Vereinbarung vom 16. Oktober 1980 über den Übergang der Verantwortung für Flüchtlinge (mit Anhang)"
 lang: "de"
-version: "2006-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/464_464_464/20060223/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-464_464_464-20060223-de-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/464_464_464/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-464_464_464-20110201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Januar 1986
 In Kraft getreten für die Schweiz am 1. März 1986
 
-(Stand am 30. Mai 2006)
+(Stand am 1. Februar 2011)
 
 Präambel
 Die Mitgliedstaaten des Europarates, Unterzeichner dieser Vereinbarung,
@@ -37,13 +37,14 @@ Geist die Bedingungen genauer zu regeln, unter denen die Verantwortung für die
 Ausstellung eines Reiseausweises von einer Vertragspartei auf eine andere übergeht;
 halten es für wünschenswert, diese Frage zwischen den Mitgliedstaaten des Europarates einheitlich zu regeln,
 und vereinbaren:
+
 Art. 1
 Im Sinne dieser Vereinbarung bezeichnet:
 a.
 
 der Ausdruck «Flüchtling» eine Person, auf die das Abkommen vom 28. Juli
-19514 über die Rechtsstellung der Flüchtlinge oder das Protokoll vom 31.
-Januar 19675 über die Rechtsstellung der Flüchtlinge anwendbar ist;
+1951 4 über die Rechtsstellung der Flüchtlinge oder das Protokoll vom
+31. Januar 19675 über die Rechtsstellung der Flüchtlinge anwendbar ist;
 
 AS 1986 464; BBl 1984 III 1014
 1
@@ -62,7 +63,7 @@ SR 0.142.301
 
 0.142.305
 
-Flüchtlinge
+Migration
 
 b.
 
@@ -81,10 +82,12 @@ Vereinbarung ist und in dem sich der Flüchtling, der Inhaber eines vom
 Erststaat ausgestellten Reiseausweises ist, aufhält.
 
 Art. 2
-1. Der Übergang der Verantwortung gilt als erfolgt, sobald sich der Flüchtling während eines Zeitraumes von zwei Jahren tatsächlich und ununterbrochen im Zweitstaat
-mit Zustimmung von dessen Behörden aufgehalten hat, oder zu einem früheren
-Zeitpunkt, wenn der Zweitstaat dem Flüchtling gestattet hat, ständig oder über die
-Gültigkeitsdauer des Reiseausweises hinaus, in seinem Hoheitsgebiet zu bleiben.
+1. Der Übergang der Verantwortung gilt als erfolgt, sobald sich der Flüchtling
+während eines Zeitraumes von zwei Jahren tatsächlich und ununterbrochen im
+Zweitstaat mit Zustimmung von dessen Behörden aufgehalten hat, oder zu einem
+früheren Zeitpunkt, wenn der Zweitstaat dem Flüchtling gestattet hat, ständig oder
+über die Gültigkeitsdauer des Reiseausweises hinaus, in seinem Hoheitsgebiet zu
+bleiben.
 Der Zeitraum von zwei Jahren beginnt mit dem Zeitpunkt, in dem der Flüchtling im
 Hoheitsgebiet des Zweitstaates aufgenommen worden ist oder, wenn dieser Zeitpunkt
 nicht festgestellt werden kann, mit dem Zeitpunkt, in dem sich der Flüchtling bei den
@@ -92,7 +95,8 @@ Behörden des Zweitstaates gemeldet hat.
 2. Für die Berechnung des Zeitraums nach Absatz 1 dieses Artikels:
 a.
 
-werden Aufenthalte, die nur für Studium, Ausbildung oder ärztliche Behandlung bewilligt worden sind, nicht mit eingerechnet;
+werden Aufenthalte, die nur für Studium, Ausbildung oder ärztliche
+Behandlung bewilligt worden sind, nicht mit eingerechnet;
 
 b.
 
@@ -108,22 +112,24 @@ zugunsten des Flüchtlings getroffen worden ist;
 d.
 
 werden die Zeiträume mit eingerechnet, während derer der Flüchtling das
-Hoheitsgebiet des Zweitstaates vorübergehend für nicht eher als drei aufeinander folgende Monate oder bei mehreren Malen während nicht mehr als
-insgesamt sechs Monaten verlässt, wobei der Aufenthalt wegen dieser Abwesenheiten nicht als unterbrochen oder vorläufig aufgegeben gilt.
+Hoheitsgebiet des Zweitstaates vorübergehend für nicht mehr als drei aufeinander folgende Monate oder bei mehreren Malen während nicht mehr als
+insgesamt sechs Monaten verlässt, wobei der Aufenthalt wegen dieser
+Abwesenheiten nicht als unterbrochen oder vorläufig aufgegeben gilt.
 
 3. Der Übergang der Verantwortung gilt auch dann als erfolgt, wenn die Wiederaufnahme im Erststaat aufgrund von Artikel 4 nicht mehr verlangt werden kann.
 Art. 3
 1. Bis zum Übergang der Verantwortung wird der Reiseausweis durch den Erststaat
 verlängert oder erneuert.
-2. Der Flüchtling muss den Zweitstaat nicht verlassen, um die Verlängerung oder
-Erneuerung seines Reiseausweises zu erlangen, und er kann sich zu diesem Zweck an
-die diplomatischen Missionen oder konsularischen Posten des Erststaates wenden.
+
 2
 
-Übergang der Verantwortung für Flüchtlinge
+Übergang der Verantwortung für Flüchtlinge. Vereinb.
 
 0.142.305
 
+2. Der Flüchtling muss den Zweitstaat nicht verlassen, um die Verlängerung oder
+Erneuerung seines Reiseausweises zu erlangen, und er kann sich zu diesem Zweck an
+die diplomatischen Missionen oder konsularischen Posten des Erststaates wenden.
 Art. 4
 1. Solange der Übergang der Verantwortung gemäss Artikel 2 Absätze 1 und 2 nicht
 erfolgt ist, wird der Flüchtling jederzeit im Hoheitsgebiet des Erststaates wieder
@@ -153,8 +159,16 @@ Nach dem Übergang der Verantwortung erleichtert der Zweitstaat im Interesse der
 Familienzusammenführung und aus humanitären Gründen die Aufnahme des Ehegatten des Flüchtlings und dessen minderjähriger oder von ihm abhängiger Kinder in
 seinem Hoheitsgebiet.
 Art. 7
-Die zuständigen Verwaltungsbehörden der Vertragsparteien können für die Anwendung dieser Vereinbarung direkt miteinander verkehren. Jeder Staat gibt diese Behörden durch eine an das Generalsekretariat des Europarates gerichtete Notifikation
-zum Zeitpunkt bekannt, in dem er der Verbindlichkeit dieser Vereinbarung zustimmt.
+Die zuständigen Verwaltungsbehörden der Vertragsparteien können für die Anwendung dieser Vereinbarung direkt miteinander verkehren. Jeder Staat gibt diese
+Behörden durch eine an das Generalsekretariat des Europarates gerichtete Notifikation zum Zeitpunkt bekannt, in dem er der Verbindlichkeit dieser Vereinbarung
+zustimmt.
+
+3
+
+0.142.305
+
+Migration
+
 Art. 8
 1. Keine Bestimmung dieser Vereinbarung beeinträchtigt Rechte oder Vorteile, die
 dem Flüchtling unabhängig von dieser Vereinbarung eingeräumt worden sind oder
@@ -162,13 +176,6 @@ werden könnten.
 2. Keine Bestimmung dieser Vereinbarung darf so ausgelegt werden, als hindere sie
 eine der Vertragsparteien, die Vorteile aus dieser Vereinbarung auch Personen
 zugutekommen zu lassen, die die vorgesehenen Bedingungen nicht erfüllen.
-
-3
-
-0.142.305
-
-Flüchtlinge
-
 3. Beziehen sich Bestimmungen bilateraler Abkommen, die zwischen Vertragsparteien abgeschlossen worden sind, auf den Übergang der Verantwortung für die
 Ausstellung von Reiseausweisen gemäss dem Übereinkommen vom 28. Juli 19516
 über die Rechtsstellung der Flüchtlinge oder auf die Wiederaufnahme der Flüchtlinge
@@ -189,8 +196,8 @@ und sie später ratifizieren, annehmen oder genehmigen.
 
 2. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarates hinterlegt.
 Art. 10
-1. Diese Vereinbarung tritt am ersten Tag des Monates in Kraft, der nach Ablauf eines
-Monates nach dem Tag folgt, an dem zwei Mitgliedstaaten des Europarates ihre
+1. Diese Vereinbarung tritt am ersten Tag des Monates in Kraft, der nach Ablauf
+eines Monates nach dem Tag folgt, an dem zwei Mitgliedstaaten des Europarates ihre
 Zustimmung zur Verbindlichkeit der Vereinbarung gemäss den Bestimmungen von
 Artikel 9 bekundet haben.
 2. Für jeden Mitgliedstaat, der seine Zustimmung zur Verbindlichkeit der Vereinbarung später bekundet, tritt die Vereinbarung am ersten Tag des Monats in Kraft, der
@@ -199,26 +206,20 @@ Ratifikations-, Annahme oder Genehmigungsurkunde folgt.
 Art. 11
 1. Nach Inkrafttreten dieser Vereinbarung kann das Ministerkomitee des Europarates
 jeden Staat, der nicht Mitglied des Europarates, aber Vertragsstaat des Abkommens
-vom 28. Juli 19517 über die Rechtsstellung der Flüchtlinge oder des Protokolls vom
-31. Januar 19678 über die Rechtsstellung der Flüchtlinge ist, einladen, der Vereinbarung beizutreten. Für den Beschluss zur Einladung bedarf es der in Artikel 20
-Buchstabe d der Satzung9 vorgesehenen Mehrheit und der Einstimmigkeit der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben.
-
 6
-7
-8
-9
 
 4
 
 SR 0.142.30
-SR 0.142.30
-SR 0.142.301
-SR 0.192.030
 
-Übergang der Verantwortung für Flüchtlinge
+Übergang der Verantwortung für Flüchtlinge. Vereinb.
 
 0.142.305
 
+vom 28. Juli 19517 über die Rechtsstellung der Flüchtlinge oder des Protokolls vom
+31. Januar 19678 über die Rechtsstellung der Flüchtlinge ist, einladen, der Vereinbarung beizutreten. Für den Beschluss zur Einladung bedarf es der in Artikel 20
+Buchstabe d der Satzung 9 vorgesehenen Mehrheit und der Einstimmigkeit der
+Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Komitee haben.
 2. Für jeden beitretenden Staat tritt die Vereinbarung am ersten Tag des Monats in
 Kraft, der nach Ablauf eines Monats nach dem Tag der Hinterlegung der Beitrittsurkunde beim Generalsekretär des Europarates folgt.
 Art. 12
@@ -243,16 +244,16 @@ Art. 14
 erklären, dass er von einem oder beiden Vorbehalten, die im Anhang zu dieser
 Vereinbarung aufgeführt sind, Gebrauch machen wird. Andere Vorbehalte sind nicht
 zulässig.
-2. Jeder Vertragsstaat, der aufgrund des vorstehenden Absatzes einen Vorbehalt
-gemacht hat, kann diesen ganz oder teilweise durch eine an den Generalsekretär des
-Europarates gerichtete Notifikation zurückziehen. Der Rückzug wird mit dem Eingang der Notifikation beim Generalsekretär wirksam.
-3. Eine Partei, die einen Vorbehalt hinsichtlich einer Bestimmung dieser Vereinbarung
-gemacht hat, kann von keiner anderen Partei die Anwendung dieser Bestimmung
-fordern; hat die Partei den Vorbehalt jedoch teilweise oder bedingt gemacht, kann sie
-die Anwendung der Bestimmung fordern, soweit sie diese angenommen hat.
+
+7
+8
+9
 10
 11
 
+SR 0.142.30
+SR 0.142.301
+SR 0.192.030
 SR 0.142.30
 SR 0.142.301
 
@@ -260,17 +261,30 @@ SR 0.142.301
 
 0.142.305
 
-Flüchtlinge
+Migration
 
+2. Jeder Vertragsstaat, der aufgrund des vorstehenden Absatzes einen Vorbehalt
+gemacht hat, kann diesen ganz oder teilweise durch eine an den Generalsekretär des
+Europarates gerichtete Notifikation zurückziehen. Der Rückzug wird mit dem Eingang der Notifikation beim Generalsekretär wirksam.
+3. Eine Partei, die einen Vorbehalt hinsichtlich einer Bestimmung dieser Vereinbarung
+gemacht hat, kann von keiner anderen Partei die Anwendung dieser Bestimmung
+fordern; hat die Partei den Vorbehalt jedoch teilweise oder bedingt gemacht, kann sie
+die Anwendung der Bestimmung fordern, soweit sie diese angenommen hat.
 Art. 15
 1. Schwierigkeiten bezüglich der Auslegung und Anwendung dieser Vereinbarung
 werden durch direkte Absprache zwischen den zuständigen Verwaltungsbehörden
 und, wenn notwendig, auf diplomatischem Wege geregelt.
-2. Jede Streitigkeit zwischen Vertragsparteien bezüglich der Auslegung oder Anwendung dieser Vereinbarung, die nicht durch Verhandlung oder mit anderen Mitteln
-beigelegt werden konnte, wird auf Antrag einer an der Streitigkeit beteiligten Vertragspartei einem Schiedsgerichtsverfahren unterworfen. Jede der Parteien bezeichnet
-einen Schiedsrichter, die beiden Schiedsrichter bezeichnen einen dritten Schiedsrichter. Hat eine der Parteien innert drei Monaten nach dem Antrag auf ein Schiedsgerichtsverfahren ihren Schiedsrichter nicht bezeichnet, so wird dieser auf Ersuchen
-der anderen Partei durch den Präsidenten des Europäischen Gerichtshofes für Menschenrechte bezeichnet. Ist der Präsident des Europäischen Gerichtshofes für Menschenrechte Staatsangehöriger einer der an der Streitigkeit beteiligten Parteien, so
-obliegt die Bezeichnung dem Vizepräsidenten des Gerichtshofes oder, wenn der
+2. Jede Streitigkeit zwischen Vertragsparteien bezüglich der Auslegung oder
+Anwendung dieser Vereinbarung, die nicht durch Verhandlung oder mit anderen
+Mitteln beigelegt werden konnte, wird auf Antrag einer an der Streitigkeit beteiligten
+Vertragspartei einem Schiedsgerichtsverfahren unterworfen. Jede der Parteien
+bezeichnet einen Schiedsrichter, die beiden Schiedsrichter bezeichnen einen dritten
+Schiedsrichter. Hat eine der Parteien innert drei Monaten nach dem Antrag auf ein
+Schiedsgerichtsverfahren ihren Schiedsrichter nicht bezeichnet, so wird dieser auf
+Ersuchen der anderen Partei durch den Präsidenten des Europäischen Gerichtshofes
+für Menschenrechte bezeichnet. Ist der Präsident des Europäischen Gerichtshofes für
+Menschenrechte Staatsangehöriger einer der an der Streitigkeit beteiligten Parteien,
+so obliegt die Bezeichnung dem Vizepräsidenten des Gerichtshofes oder, wenn der
 Vizepräsident Staatsangehöriger einer der an der Streitigkeit beteiligten Parteien ist,
 dem ältesten Mitglied des Gerichtshofes, das nicht Staatsangehöriger einer der an der
 Streitigkeit beteiligten Parteien ist. Dasselbe Verfahren wird angewendet, wenn sich
@@ -284,12 +298,16 @@ Art. 16
 Monaten nach dem Tag des Eingangs der Notifikation beim Generalsekretär folgt.
 3. Die Rechte und Vorteile, die Flüchtlinge aufgrund dieser Vereinbarung erworben
 haben oder im Begriffe sind zu erwerben, werden durch die Kündigung dieser Vereinbarung nicht betroffen.
-Art. 17
-Der Generalsekretär des Europarates notifiziert den Mitgliedstaaten des Europarates
-und jedem Staat, der dieser Vereinbarung beigetreten ist:
 
 6
 
+Übergang der Verantwortung für Flüchtlinge. Vereinb.
+
+0.142.305
+
+Art. 17
+Der Generalsekretär des Europarates notifiziert den Mitgliedstaaten des Europarates
+und jedem Staat, der dieser Vereinbarung beigetreten ist:
 a.
 
 jede Unterzeichnung;
@@ -309,10 +327,6 @@ d.
 jede andere Handlung, Notifizierung oder Mitteilung im Zusammenhang mit
 dieser Vereinbarung.
 
-Übergang der Verantwortung für Flüchtlinge
-
-0.142.305
-
 Zu Urkund dessen haben die gehörig befugten Unterzeichneten diese Vereinbarung
 unterzeichnet.
 Geschehen zu Strassburg, am 16. Oktober 1980, in französischer und englischer
@@ -326,7 +340,7 @@ wird, dieser Vereinbarung beizutreten, eine beglaubigte Abschrift.
 
 0.142.305
 
-Flüchtlinge
+Migration
 
 Anhang
 
@@ -343,28 +357,29 @@ Studien- oder Ausbildungszwecken gestattet hat, sich über die Gültigkeitsdauer
 
 2.
 
-dass er ein Ersuchen um Wiederaufnahme, das aufgrund von Artikel 4 Absatz
-2 gestellt wird, nicht annehmen wird.
+dass er ein Ersuchen um Wiederaufnahme, das aufgrund von Artikel 4
+Absatz 2 gestellt wird, nicht annehmen wird.
 
 0.142.305
 
-Übergang der Verantwortung für Flüchtlinge
+Übergang der Verantwortung für Flüchtlinge. Vereinb.
 
-Geltungsbereich am 23. Februar 200612
+Geltungsbereich am 1. Februar 201112
 Vertragsstaaten
 
 Ratifikation
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+In-Kraft-Treten
 
 Dänemark
 Deutschland*
 Finnland
 Italien*
-Niederlande
+Niederlandea
 Norwegen
-Polen
+Polen*
 Portugal
 Rumänien*
 Schweden
@@ -376,113 +391,82 @@ Insel Man
 Jersey
 
 17. Januar
+1984
 25. Januar
+1995
 4. Juli
-8. November
+1990
+8. November 1985
 7. März
+1985
 16. Oktober
+1980 U
 20. April
+2005
 10. März
+1982
 19. Juli
+2000
 16. Oktober
+1980 U
 13. Januar
+1986
 21. Mai
+1987
 1. Oktober
+1986
 1. Oktober
+1986
 1. Oktober
+1986
 1. Oktober
+1986
+
+1. März
+1984
+1. März
+1995
+1. September 1990
+1. Januar
+1986
+1. Mai
+1985
+1. Dezember 1980
+1. Juni
+2005
+1. Mai
+1982
+1. September 2000
+1. Dezember 1980
+1. März
+1986
+1. Juli
+1987
+1. Dezember 1986
+1. Dezember 1986
+1. Dezember 1986
+1. Dezember 1986
 
 *
 
-In-Kraft-Treten
-
-1984
-1995
-1990
-1985
-1985
-1980 U
-2005
-1982
-2000
-1980 U
-1986
-1987
-1986
-1986
-1986
-1986
-
-1. März
-1. März
-1. September
-1. Januar
-1. Mai
-1. Dezember
-1. Juni
-1. Mai
-1. September
-1. Dezember
-1. März
-1. Juli
-1. Dezember
-1. Dezember
-1. Dezember
-1. Dezember
-
-1984
-1995
-1990
-1986
-1985
-1980
-2005
-1982
-2000
-1980
-1986
-1987
-1986
-1986
-1986
-1986
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Deutschland
-Gestützt auf Artikel 14 Absatz 1 dieser Vereinbarung kann jeder erklären:
-1. dass für ihn der Übergang der Verantwortung gemäss Artikel 2 Absatz 1 nicht
-allein aus dem Grunde stattfinden soll, dass er dem Flüchtling lediglich zu Studienoder Ausbildungszwecken gestattet hat, sich über die Gültigkeitsdauer des Reiseausweises hinaus in seinem Hoheitsgebiet aufzuhalten;
-2. dass er ein Ersuchen um Wiederaufnahme, das aufgrund von Artikel 4 Absatz 2
-gestellt wird, nicht annehmen wird.
-Die Bundesrepublik Deutschland fügt Ratifikationsurkunde die Vorbehalte gemäss
-diesen Absätzen 1 und 2 bei.
-Italien
-Gleiche Erklärungen wie Deutschland.
+a
 
 12
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
+Für das Königreich in Europa.
+
+AS 1986 472, 1987 377, 1988 1605, 2002 3984, 2006 2015 und 2011 807. Eine
+aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 9
 
 0.142.305
 
-Flüchtlinge
-
-Rumänien
-Gleiche Erklärungen wie Deutschland.
-Spanien
-Gleiche Erklärungen wie Deutschland.
-Vereinigtes Königreich
-Artikel 2 Absatz 1
-Die Vereinbarung wird mit dem Vorbehalt, der auch in Bezug auf die Bailiwicks
-Jersey, Guernsey und die Insel Man gemacht ist, ratifiziert, dass das Vereinigte
-Königreich nach Artikel 14 Absatz 1 der Vereinbarung erklärt, dass für es der Übergang der Verantwortung gemäss Artikel 2 Absatz 1 der Vereinbarung nicht allein
-aus dem Grund stattfinden soll, dass es dem Flüchtling lediglich aus Studien oder
-Ausbildungszwecken gestattet hat, sich über die Gültigkeitsdauer des Reiseausweises
-hinaus in seinem Hoheitsgebiet aufzuhalten.
-
 10
+
+Migration
