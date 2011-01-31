@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110101-fr-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2011)
+du 4 avril 2007 (Etat le 1er février 2011)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -777,8 +777,9 @@ le ch. I des O de la DGD du 29 juillet 2009 (RO 2009 3945), du 28 août 2009
 (RO 2010 3443), le ch. II de l’O du DFF du 4 août 2010 (RO 2010 3503), le ch. I des O
 de la DGD du 30 août 2010 (RO 2010 3979), du 28 sept. 2010 (RO 2010 4479), de l’O du
 DFF du 14 oct. 2010 (RO 2010 4607), des O de la DGD du 28 oct. 2010 (RO 2010 5015),
-du 26 nov. 2010 (RO 2010 5831), de l’O du DFF du 13 déc. 2010 (RO 2010 6389) et de
-l’O de la DGD du 29 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2011 111).
+du 26 nov. 2010 (RO 2010 5831), de l’O du DFF du 13 déc. 2010 (RO 2010 6389), des O
+de la DGD du 29 déc. 2010 (RO 2011 111) et du 31 janv. 2011, en vigueur depuis le
+1er féc. 2011 (RO 2011 489).
 RS 632.10 annexe
 
 11
@@ -1294,7 +1295,7 @@ exempt
 2.—
 1.85
 —.50
-––.50
+exempt
 
 —.60
 
@@ -1304,9 +1305,9 @@ exempt
 
 4.—
 
-5.––
+3.––
 
-1.50
+exempt
 
 20.—
 20.—
@@ -1543,7 +1544,7 @@ pour l’affouragement
 4.50
 
 10.—
-7.80
+4.80
 
 10.—
 
