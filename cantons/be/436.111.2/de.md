@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/114116/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/114121/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -647,10 +647,14 @@ für die Immatrikulation, Verlängerung der Immatrikulation, Beurlaubung und Exm
 das Herbstsemester jeweils bis zum 31. August und für das Frühjahrssemester bis zum 31.
 Januar.
 
-5 In begründeten Fällen kann ein Gesuch um verspätete Voranmeldung bis zehn Tage vor
+5 Für Studiengänge, für welche Zulassungsbeschränkungen erlassen werden können, gilt als Frist für die
 
-Vorlesungsstart gestellt werden. Die Einhaltung von Anmeldefristen für allenfalls erforderliche
-Ergänzungsprüfungen und Sprachtests bleibt vorbehalten.
+Voranmeldung für das Herbstsemester jeweils der 15. Februar. [Fassung vom 1. 2. 2011]
+6 Bei Studiengängen, für welche keine Zulassungsbeschränkungen erlassen werden können, kann in
+
+begründeten Fällen ein Gesuch um verspätete Voranmeldung bis zehn Tage vor Vorlesungsstart gestellt
+werden. Die Einhaltung von Anmeldefristen für allenfalls erforderliche Ergänzungsprüfungen und
+Sprachtests bleibt vorbehalten. [Eingefügt am 1. 2. 2011]
 Art. 51
 Korrespondenz
 1 Die Korrespondenz zwischen der Universität und den Studierenden erfolgt per Post oder auf
@@ -672,6 +676,7 @@ einzureichen, ansonsten auf das mit dem Formular verbundene Begehren nicht einge
 4 Das Risiko der Nichtzustellbarkeit von Korrespondenz der Universität tragen die Gesuchstellerinnen und
 
 Gesuchsteller bzw. die Studierenden. [Absätze 3–5 entsprechen den bisherigen Absätzen 1–3]
+
 5 Die Universitätsleitung erlässt die notwendigen Ausführungsbestimmungen, insbesondere über die
 
 Gestaltung von Formularen, Kontrollblatt, Immatrikulationsbelege, Testatheft und Legitimationskarte.
@@ -742,9 +747,9 @@ Wenn in einem universitären Gremium über grundlegende Strukturveränderungen e
 Einheit beraten wird, steht Vertreterinnen oder Vertretern dieser Einheit das Anhörungsrecht zu.
 2. Mitwirkung und Mitbestimmung auf gesamtuniversitärer Ebene
 Art. 55
+
 Vertretung der Fakultäten
 1 Die Fakultäten sind in allen gesamtuniversitären Gremien angemessen vertreten.
-
 2 Das Verfahren der Entsendung von Vertreterinnen und Vertretern der Fakultäten richtet sich nach den
 
 Fakultätsreglementen. Das zuständige universitäre Wahlorgan weicht nur aus triftigen Gründen vom
@@ -804,10 +809,10 @@ Studierenden in den Fakultätskollegien vor.
 mindestens je zwei Vertreterinnen oder Vertreter und der Christkatholisch-theologischen Fakultät
 mindestens eine Vertreterin oder ein Vertreter der Assistentinnen und Assistenten und der Studierenden
 an.
+
 3 Die Vertretung der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis eUniG
 
 richtet sich nach den Fakultätsreglementen.
-
 Art. 61
 Mitwirkung und Mitbestimmung in fakultären Kommissionen
 1 Die Fakultätsreglemente sehen die angemessene Vertretung der Dozentinnen und Dozenten gemäss
@@ -882,7 +887,6 @@ erklärten Vereinigungen und für die Studierenden nach den Statuten der Vereini
 
 gewählt. Wiederwahl ist möglich.
 Art. 65
-
 Aufgaben
 1 Der Senat
 
@@ -1090,6 +1094,7 @@ erfüllt die weiteren, ihr oder ihm durch die Universitätsgesetzgebung und die 
 2 Sie oder er ist für alle gesamtuniversitären Aufgaben zuständig, die keinem anderen Organ übertragen
 
 sind.
+
 Art. 70
 3. Vizerektorinnen oder Vizerektoren
 1 Die Vizerektorinnen oder Vizerektoren beraten, unterstützen und entlasten die Rektorin oder den Rektor
@@ -1150,6 +1155,7 @@ Zusammensetzung
 1 Die Ständigen Kommissionen bestehen aus der oder dem Vorsitzenden und mindestens zehn, jedoch
 
 höchstens 24 weiteren, auf vier Jahre gewählten Mitgliedern. Wiederwahl ist möglich.
+
 2 In der Regel führen Mitglieder der Universitätsleitung den Vorsitz in den Fachkommissionen und den
 
 Kommissionen der Zentralen Dienste.
@@ -1243,10 +1249,10 @@ Leistungsauftrag.
 
 1.3.2 Spezialkommissionen
 Art. 76
+
 1 Die Universitätsleitung kann Spezialkommissionen zur Vorbereitung von Geschäften einsetzen, die
 
 keiner Ständigen Kommission übertragen sind.
-
 2 Die Spezialkommissionen bestehen aus der oder dem Vorsitzenden und mindestens fünf, in der Regel
 
 höchstens zwölf weiteren, auf höchstens vier Jahre gewählten Mitgliedern. Wiederwahl ist möglich.
@@ -1333,6 +1339,7 @@ i
 die Förderung ihres wissenschaftlichen Nachwuchses.
 
 Art. 80
+
 Zusammensetzung der Fakultätskollegien, der Ständigen Ausschüsse und der Departementskonferenzen
 1 Den Fakultätskollegien gehören alle ordentlichen und ausserordentlichen Professorinnen und
 
@@ -1421,7 +1428,6 @@ und Erwerbstätigkeit.
 
 gleichwertige Ersatzveranstaltungen angeboten werden.
 Art. 85
-
 Habilitationsreglemente
 Die Fakultäten erlassen reglementarische Bestimmungen über die Voraussetzungen für die Habilitation
 (Habilitationsreglemente).
@@ -1546,7 +1552,6 @@ Verpflegungsautomaten wird eine kostendeckende Gebühr erhoben.
 
 Benützung von Bibliotheken ist nur zulässig, sofern der Universitätsbetrieb dadurch nicht beeinträchtigt
 wird. Die Gebühren sind kostendeckend auszugestalten und richten sich nach besonderem Reglement.
-
 3 Ausnahmsweise, namentlich bei Veranstaltungen von besonderem universitärem oder kulturellem
 
 Interesse, können die Gebühren für die Benützung der universitären Infrastruktur durch Dritte reduziert
@@ -1596,15 +1601,16 @@ genannten noch weitere Personen dem Fakultätskollegium angehören dürfen, kön
 Regelung bis Ende Akademisches Jahr 2000/2001 beibehalten.
 Art. 102
 3. Studienzeitbeschränkungen
+
 Die Studienreglemente sehen bei der Einführung von Studienzeitbeschränkungen für die bereits an der
 Universität immatrikulierten Studierenden Übergangsfristen vor.
 Art. 103
-
 4. Konferenz der Lehrerbildungsinstitutionen
 Bis zur Inkraftsetzung der gesetzlichen Bestimmungen über die Kantonale Konferenz der Lehrerinnenund Lehrerbildung gemäss Artikel 50 UniG [BSG 436.11 vom 5. 9. 1996] nimmt die Konferenz der
 Lehrerbildungsinstitutionen gemäss Artikel 4 Absatz 2 des Gesetzes vom 7. Februar 1954 über die
-Universität [BSG 436.11 vom 7. 2. 1954] die Mitwirkungs- und Mitbestimmungsrechte der Kantonalen
-Konferenz der Lehrerinnen- und Lehrerbildung wahr.
+Universität [Aufgehoben durch Änderung Gesetz über die Universität, BSG 436.11; BAG 11–11] die
+Mitwirkungs- und Mitbestimmungsrechte der Kantonalen Konferenz der Lehrerinnen- und Lehrerbildung
+wahr.
 Art. 104
 Inkrafttreten
 1 Das Universitätsstatut tritt unter Vorbehalt von Absatz 2 am 1. März 1998 in Kraft.
@@ -1645,12 +1651,12 @@ BAG 08–20, in Kraft am 1. 3. 2008
 Übergangsbestimmung:
 Die bisherigen Inhaberinnen und Inhaber von Titularprofessuren, die hauptamtlich angestellt und habilitiert
 sind, erhalten per 1. März 2008 grundsätzlich anstelle der Titularprofessur die assoziierte Professur. Über
+
 Ausnahmen aus wichtigen Gründen entscheidet die Universitätsleitung.
 Die übrigen bisherigen Titularprofessorinnen und Titularprofessoren behalten ihren bisherigen Titel.
 25.6.2008 St
 BAG 08–79, in Kraft am 1. 9. 2008
 17.6.2009 St
-
 BAG 09–70, in Kraft am 1. 8. 2009
 Übergangsbestimmungen
 1. Die bisher im Rahmen der Konferenz der gesamtuniversitären Einheiten (KGE) bestehenden
@@ -1670,3 +1676,5 @@ Präsidentin oder den Präsidenten des Forums für Allgemeine Ökologie.
 Antrags- bzw. Vorschlagsrecht gemäss den Artikeln 16, 16a und 17 UniSt zu.
 5. Die Universitätsleitung schliesst mit dem Forum für Allgemeine Ökologie eine
 Leistungsvereinbarung ab.
+1.2.2011 St
+BAG 11–19, in Kraft am 1. 2. 2011
