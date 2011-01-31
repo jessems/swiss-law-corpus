@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124730/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/124740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -8068,102 +8068,9 @@ Taxpunkte
 1.
 
 Tarife des Amts für
-Umweltkoordination und Energie
-[Ziffer 1 Fassung vom 26. 10. 2005]
+Umweltkoordination und Energie ...
+[Aufgehoben am 24. 11. 2010]
 
-1.1
-
-Kontrolle und besondere
-Dienstleistungen gemäss
-Umweltschutzgesetz (USG [SR
-814.01]), mit Ausnahme der
-Erhebungen im Sinne von Art. 44
-USG; die Gebühren bemessen sich
-nach dem Zeitaufwand.
-
-1.2
-
-Bereich Energie
-
-1.3
-
-a
-
-Ausnahmebewilligungen kWerte
-
-b
-
-Ausnahmebewilligungen bei
-der verbrauchsabhängigen
-Heizkostenabrechnung (VHKA)
-
-c
-
-Bewilligungen gemäss der
-kantonalen Energieverordnung
-(kEnV) sowie der
-Bundesenergiegesetzgebung
-
-100
-
-50 bis 200
-
-50 bis 200
-
-Bereich Rohrleitungen
-Für Bewilligungen für den Bau und
-den Betrieb der Rohrleitungsanlagen
-unter kantonaler Aufsicht gemäss
-Artikel 41 bis 43 des eidgenössischen
-Rohrleitungsgesetzes [SR 746.1]
-werden folgende Gebühren erhoben:
-a
-
-Bearbeitungsgebühr für
-Aufwendungen im
-Zusammenhang mit
-Plangenehmigungsverfahren
-für unter der Aufsicht des
-Bundes stehende
-Rohrleitungsanlagen
-
-b
-
-Bewilligungen für den Bau von
-Rohrleitungsanlagen
-
-c
-
-Bewilligungen für den Betrieb
-von Rohrleitungsanlagen
-
-1000 bis 20 000
-
-600 bis 3000
-
-200 bis 500
-
-d
-
-Bewilligungen für Bauvorhaben
-Dritter innerhalb der
-gesetzlichen Mindestabstände
-einer bestehenden oder in
-Ausführung begriffenen
-Rohrleitungsanlage
-
-100 bis 500
-
-Die Kosten für die Tätigkeit des
-Eidgenössischen
-Rohrleitungsinspektorates oder
-anderer Kontrollstellen im
-Zusammenhang mit der
-Begutachtung von Gesuchen und der
-Durchführung der Bau- und
-Betriebsaufsicht werden von der
-zuständigen Instanz den
-Gesuchstellenden direkt verrechnet.
 2.
 
 Tarife des Amtes für
@@ -8222,7 +8129,6 @@ Bodenbedeckung,
 Einzelobjekte, Rohrleitungen,
 Hoheitsgrenzen, dauernde
 Bodenverschiebungen
-[Fassung vom 22. 9. 2010]
 
 8
 2
@@ -8231,6 +8137,8 @@ Bodenverschiebungen
 12
 3
 0.75
+
+[Fassung vom 22. 9. 2010]
 
 -
 
@@ -8334,6 +8242,14 @@ Toleranzstufe 3
 
 Toleranzstufen 4 und 5
 
+c
+
+Informationsebene
+Bodenbedeckung,
+Einzelobjekte, Rohrleitungen,
+Hoheitsgrenzen, dauernde
+Bodenverschiebungen,
+
 1.2
 0.4
 0.1
@@ -8342,18 +8258,13 @@ Toleranzstufen 4 und 5
 0.6
 0.15
 
-c
-
-Informationsebene
-Bodenbedeckung,
-Einzelobjekte, Rohrleitungen,
-Hoheitsgrenzen, dauernde
-Bodenverschiebungen,
 [Fassung vom 22. 9. 2010]
 
 -
 
 Toleranzstufen 1 und 2
+
+2.4
 
 -
 
@@ -8367,7 +8278,6 @@ d
 
 Informationsebene Höhen
 
-2.4
 0.8
 0.2
 
@@ -8427,8 +8337,6 @@ oder wenn sich der Bezüger namhaft
 an der Erstellung der Amtlichen
 Vermessung beteiligt hat.
 
-gebührenfrei
-
 2.1.6
 
 Gebühren nach Ziffer 2.1.3 können
@@ -8443,6 +8351,8 @@ Gewerbliche Nutzung von
 Vermessungsdaten
 Die Gebühren richten sich nach den
 Vorschriften des Bundes.
+
+gebührenfrei
 
 2.3
 
@@ -8477,13 +8387,15 @@ usw.)
 
 Zugriff mit Informatikmitteln auf
 geografische Daten je Kalenderjahr
+
+200 bis 1 000
+
 Die Jahresgebühr wird zu Beginn des
 Kalenderjahrs fällig. Wird das
 Zugriffsrecht nicht auf Beginn des
 Kalenderjahres erteilt, ist die
 Jahresgebühr im ersten Jahr pro rata
 temporis geschuldet.
-
 2.6
 
 Zugriff mit Informatikmitteln auf das
@@ -8498,8 +8410,6 @@ temporis geschuldet.
 a
 
 Banken
-
-200 bis 1 000
 
 Bemessungsgrundlage der Gebühr ist
 das Hypothekarvolumen im Kanton
@@ -8523,14 +8433,13 @@ b
 
 Gebäudeversicherung
 
-c
-
-Gemeinden [Fassung vom 14.
-
 0.008 Promille des
 Hypothekarvolumens
 5 000
 
+c
+
+Gemeinden [Fassung vom 14.
 10. 2009]
 
 Bemessungsgrundlage bildet die
@@ -8572,8 +8481,6 @@ e
 
 Notarinnen oder Notare
 
-2 000
-
 Haben mehrere Notarinnen bzw.
 Notare eines Büros mit gemeinsamer
 Buchhaltung Zugriff auf GRUDIS,
@@ -8593,6 +8500,8 @@ f
 Versorgungs- und
 Entsorgungswerke [Fassung
 vom 14. 10. 2009]
+
+2 000
 
 Bemessungsgrundlage bildet die
 Anzahl der durch das Werk
@@ -8643,6 +8552,10 @@ Bearbeitungskosten pro Stunde
 
 2.9
 
+2.10
+
+2.11
+
 40 bis 200
 
 90
@@ -8666,10 +8579,6 @@ Ausschreibungsunterlagen
 bis 2 Prozent des
 Vergabepreises
 100 bis 500
-
-2.10
-
-2.11
 
 Werkvertragswesen
 a
@@ -8701,13 +8610,13 @@ c
 Vermietung von technischen
 Instrumenten
 
-d
-
-Kleinbezüge
-
 5 bis 25
 5 bis 25
 50 bis 250 pro Tag
+
+d
+
+Kleinbezüge
 
 10 bis 50
 
@@ -8756,7 +8665,6 @@ Behandlung mutwilliger
 Einsprachen
 
 gebührenfrei
-
 400 bis 4 000
 
 200 bis 2 000
@@ -8786,15 +8694,15 @@ a
 Behandlung unerledigter,
 aufwändiger Einsprachen
 
-300 bis 5 000
-
-nach Zeitaufwand
-
 b
 
 Behandlung von
 Ausnahmegesuchen, pro
 Gesuch
+
+300 bis 5 000
+
+nach Zeitaufwand
 
 50
 
@@ -8808,6 +8716,9 @@ Gewässerschutzgesetzgebung
 
 Wasserbaubewilligungen,
 Wasserbaupolizeibewilligungen:
+
+3.3.8
+
 a
 
 Pauschal-/Grundgebühr
@@ -8816,11 +8727,13 @@ b
 
 Bearbeitungsgebühr
 
-3.3.8
-
 Spezialfälle im öffentlichen Interesse
 (z. B. Konzessionen für
 Wärmepumpen)
+
+120
+100 bis 2 000
+gebührenfrei
 
 3.4
 
@@ -8844,10 +8757,6 @@ c
 
 mit Benützung Ladekran und
 Abstützrohren.
-
-120
-100 bis 2 000
-gebührenfrei
 
 250
 310
@@ -8893,14 +8802,13 @@ Betriebsstunde
 
 Umstellungen der Wehrtore aufgrund
 spezieller Begehren
-a
-
-Grundpauschale
-
-150
 
 3.6
 3.7
+
+a
+
+Grundpauschale
 
 b
 
@@ -8921,6 +8829,7 @@ zusätzlicher Aufwand während
 der Nacht pro Stunde (22 bis 6
 Uhr)
 
+150
 120
 
 150
@@ -8934,6 +8843,8 @@ a
 
 Gewässerschutzbewilligungen
 
+100 bis 4 000
+
 b
 
 Stichprobenweise
@@ -8942,7 +8853,6 @@ zu keinen Beanstandungen
 führen und die nachfolgend
 nicht speziell geregelt sind.
 
-100 bis 4 000
 gebührenfrei
 
 Für Leistungen, die im Rahmen der
@@ -8955,6 +8865,8 @@ werden.
 3.8
 
 3.9
+
+3.10
 
 ARA-Beratung und ARA-Kontrolle:
 Gebührenfrei sind die periodischen
@@ -8992,17 +8904,6 @@ b
 Bewilligungen gemäss Art. 19
 des Abfallgesetzes [BSG 822.1]
 
-200 bis 500
-200 bis 800
-300 bis 800
-100 bis 800
-
-200 bis 3 000
-
-200 bis 1 500
-
-3.10
-
 c
 
 Betriebsbewilligungen für
@@ -9020,6 +8921,21 @@ Bewilligungen für
 Gemeindesammelstellen
 
 Materialentnahmen (pro 100 m3)
+Die Gebühr beträgt mindestens 500,
+maximal 20 000 Taxpunkte
+
+3.11
+
+Tankanlagen
+
+200 bis 500
+200 bis 800
+300 bis 800
+100 bis 800
+
+200 bis 3 000
+
+200 bis 1 500
 
 1 000 bis 3 000
 
@@ -9029,11 +8945,6 @@ Materialentnahmen (pro 100 m3)
 
 1 bis 5
 
-Die Gebühr beträgt mindestens 500,
-maximal 20 000 Taxpunkte
-3.11
-
-Tankanlagen
 a
 
 Tankbewilligungen: der tiefere
@@ -9123,6 +9034,13 @@ pro Stunde
 Tankkontrollfahrzeuge, pro
 Stunde
 
+300 bis 1 000
+
+150 bis 500
+
+150 bis 500
+50 bis 100
+
 –
 
 Saug- und
@@ -9137,13 +9055,6 @@ Stunde
 –
 
 Mobile Ölabscheider, pro Tag
-
-300 bis 1 000
-
-150 bis 500
-
-150 bis 500
-50 bis 100
 
 100 bis 300
 
@@ -9200,11 +9111,7 @@ Ziffer 3.12.5.
 
 Personalaufwand
 
-2 bis 6
-
-5 bis 10
-
-50 bis 120
+3.12.6
 
 a
 
@@ -9216,12 +9123,20 @@ b
 
 pro Hauptmahlzeit
 
-3.12.6
-
 Brandfälle: Bei Brandfällen gilt dieser
 Tarif nur, soweit die Gesetzgebung
 über das Feuerwehrwesen keine
 Anwendung findet.
+
+2 bis 6
+
+5 bis 10
+
+50 bis 120
+
+30 bis 120
+
+25
 
 3.12.7
 
@@ -9281,10 +9196,6 @@ Bestimmungen des Bundes
 über die von ihm
 subventionierten
 Untersuchungen.
-
-30 bis 120
-
-25
 
 e
 
@@ -9370,10 +9281,11 @@ Art. 37 WBG [BSG 751.11]
 
 Pauschal-/Grundgebühr
 
-300 bis 3 000
 –
 
 Bearbeitungsgebühr
+
+300 bis 3 000
 
 e Gewässerfeststellungsverfügungen
 gemäss Art. 38 WBV [BSG
@@ -10134,9 +10046,9 @@ BAG 96–41, in Kraft am 1. 8. 1996
 26.6.1996 V
 über das Vernehmlassungs- und das Mitberichtsverfahren, BAG 96–49 (Art. 27), in Kraft am 1. 8. 1996
 9.10.1996 V
+
 über die Aufnahmeprüfungen der Universität Bern, BAG 96–85 (II.), in Kraft am 1. 1. 1997
 23.10.1996 V
-
 Fleischkontrollverordnung, BAG 96–96 (Art. 15), in Kraft am 1. 1. 1997
 23.10.1996 V
 BAG 96–97, in Kraft am 1. 1. 1997
@@ -10186,9 +10098,9 @@ BAG 99–51, in Kraft am 1. 8. 1999
 BAG 99–53, in Kraft am 1. 8. 1999
 20.10.1999 V
 BAG 99–90, in Kraft am 1. 1. 2000
+
 27.10.1999 V
 BAG 99–92, in Kraft am 1. 1. 2000
-
 27.10.1999 V
 betreffend die Einführung der Änderung des Schweizerischen Zivilgesetzbuches vom 26. Juni 1998, BAG
 99–94 (Art. 36), in Kraft am 1. 1. 2000
@@ -10238,9 +10150,9 @@ BAG 02–86, in Kraft am 1. 1. 2003
 BAG 03–4, in Kraft am 1. 1. 2003
 27.11.2002 V
 über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 03–5 (Art. 18), in Kraft am 1. 1.
+
 2003
 11.12.2002 V
-
 BAG 03–9, in Kraft am 1. 1. 2003
 18.12.2002 V
 über die Ausnahmen der Zulassungseinschränkung von Leistungserbringerinnen und Leistungserbringern
@@ -10290,9 +10202,9 @@ Organisationsverordnung FIN, BAG 05–35 (II.), in Kraft am 1. 7. 2005
 5.4.2005 V
 über die kantonalen Fachmittelschulen mit Fachmaturität, BAG 05–32 (Art. 63), in Kraft am 1. 8. 2005
 25.5.2005 V
+
 Rebbauverordnung, BAG 05–57 (II.), in Kraft am 1. 9. 2005
 24.8.2005 V
-
 BAG 05–104, in Kraft am 1. 11. 2005
 Übergangsbestimmung
 Die Jahresgebühr für bereits erteilte Zugriffsrechte auf das Grundstückdateninformationssystem gemäss
@@ -10344,9 +10256,9 @@ Mittelschulverordnung, BAG 08–57 (II.), in Kraft am 1. 8. 2008
 20.8.2008 V
 BAG 08–94, in Kraft am 1. 11. 2008
 17.9.2008 V
+
 über die Familienzulagen, BAG 08–107 (Art. 20), in Kraft am 1. 1. 2009
 22.10.2008 V
-
 Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
 2910.2008 V
 Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
@@ -10393,3 +10305,5 @@ BAG 10–76, in Kraft am 1. 1. 2011
 über die beruflichen Tätigkeiten im Gesundheitswesen, BAG 10–96 (II.), in Kraft am 1. 1. 2011
 27.10.2010 V
 BAG 10–108, in Kraft am 1. 1. 2011
+24.11.2010 V
+BAG 10–104, in Kraft am 1. 2. 2011
