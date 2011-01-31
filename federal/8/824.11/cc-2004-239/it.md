@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordinanza del DEFR del 15 aprile 2004 sulle prestazioni in denaro a favore delle persone che prestano servizio civile"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20100401-it-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20110201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ delle persone che prestano servizio civile
 
 824.11
 
-del 15 aprile 2004 (Stato 1° aprile 2010)
+del 15 aprile 2004 (Stato 1° febbraio 2011)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 65 capoverso 1 dell’ordinanza dell’11 settembre 19961 sul servizio
@@ -39,39 +39,30 @@ computabili, ma al massimo 240 franchi per impiego.
 Art. 33
 
 Vitto
-(art. 29 cpv. 1 lett. c LSC)
+(art. 29 cpv. 1 lett. c e 2 LSC)
 
-1 Se
+1 Se non è in grado di offrire il vitto alla persona che presta servizio civile, l’istituto
+d’impiego le versa per ogni giorno di servizio computabile:
 
-la persona che presta servizio civile consuma i pasti al proprio alloggio,
-l’istituto d’impiego le versa per ogni giorno di servizio computabile:
 a.
 
-3,50 franchi per la colazione;
+4 franchi per la colazione;
 
 b.
 
-10 franchi per il pranzo;
+9 franchi per il pranzo;
 
 c.
 
-8 franchi per la cena.
+7 franchi per la cena.
 
-2 Se la persona che presta servizio civile non può consumare i pasti al proprio allog-
+2 Esso non deve versare alla persona che presta servizio civile prestazioni in denaro
 
-gio durante i giorni di lavoro, l’istituto d’impiego le versa per ogni giorno di servizio
-computabile:
-a.
+per la colazione del primo giorno e per la cena dell’ultimo giorno di servizio civile.
+3 Per i corsi d’introduzione di un giorno predisposti dall’organo d’esecuzione del
 
-8 franchi per la colazione;
-
-b.
-
-19 franchi per il pranzo;
-
-c.
-
-15 franchi per la cena.
+servizio civile, i costi del pranzo sono a carico di quest’ultimo. Per questi giorni esso
+non versa alla persona che presta servizio civile altre indennità per il vitto.
 
 RU 2004 2083
 1
@@ -79,25 +70,20 @@ RS 824.01
 2
 LF del 6 ott. 1995 sul servizio civile (RS 824.0).
 3
-Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1127).
+Nuovo testo giusta il n. I dell’O del DFE del 14 dic. 2010, in vigore dal 1° feb. 2011
+(RU 2011 159).
 
 1
 
 824.11
+Art. 44
 
 Prestazione di lavoro di pubblico interesse
-
-3 Per i corsi d’introduzione di un giorno predisposti dall’organo d’esecuzione del
-
-servizio civile, i costi del pranzo sono a carico di quest’ultimo. Per questi giorni esso
-non versa alla persona che presta servizio civile altre indennità per il vitto.
-Art. 44
 
 Utilizzazione dell’alloggio privato
 (art. 29 cpv. 1 lett. d LSC e 66 cpv. 2 OSCi)
 
-L’istituto d’impiego versa per ogni giorno di servizio computabile 11,50 franchi per
+L’istituto d’impiego versa per ogni giorno di servizio computabile 5 franchi per
 l’utilizzazione dell’alloggio privato alla persona che presta servizio civile.
 Art. 5
 
@@ -135,38 +121,48 @@ cena).
 
 tari che operano al suo interno e che si assumono parzialmente o totalmente i costi di
 vitto e altre spese, come anche ai volontari che non ricevono alcuna indennità.
-
-4
-5
-6
-
-2
-
-Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2010
-(RU 2009 1127).
-Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2010
-(RU 2009 1127).
-Nuovo testo giusta il n. I dell’O del DFE del 2 ago. 2007 (RU 2007 3783).
-
-Prestazioni in denaro a favore delle persone che prestano servizio civile
-
 Art. 7
-
-824.11
 
 Diritto vigente: abrogazione
 
 L’ordinanza del DFE del 15 luglio 19927 sull’esecuzione della prestazione di lavoro
 degli obiettori di coscienza (OPL-DFE) è abrogata.
+
+4
+5
+6
+7
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFE del 14 dic. 2010, in vigore dal 1° feb. 2011
+(RU 2011 159).
+Nuovo testo giusta il n. I dell’O del DFE del 6 mar. 2009, in vigore dal 1° apr. 2010
+(RU 2009 1127).
+Nuovo testo giusta il n. I dell’O del DFE del 2 ago. 2007 (RU 2007 3783).
+[RU 1992 1537]
+
+Prestazioni in denaro a favore delle persone che prestano servizio civile
+
+Art. 7a8
+
+824.11
+
+Disposizione transitoria relativa alla modifica del 14 dicembre 2010
+
+Per gli impieghi che sono stati concordati prima dell’entrata in vigore della modifica
+del 14 dicembre 2010, le prestazioni in denaro per il vitto e per l’utilizzazione
+dell’alloggio privato sono disciplinate dal diritto vigente.
 Art. 8
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2004.
 
-7
+8
 
-[RU 1992 1537]
+Introdotto dal n. I dell’O del DFE del 14 dic. 2010, in vigore dal 1° feb. 2011
+(RU 2011 159).
 
 3
 

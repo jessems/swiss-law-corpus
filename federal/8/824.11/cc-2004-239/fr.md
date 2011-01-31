@@ -4,8 +4,8 @@ sr: "824.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/239"
 title: "Ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20100401-fr-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/239/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-239-20110201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des personnes effectuant le service civil
 
 824.11
 
-du 15 avril 2004 (Etat le 1er avril 2010)
+du 15 avril 2004 (Etat le 1er février 2011)
 
 Le Département fédéral de l’économie,
 vu l’art. 65, al. 1, de l’ordonnance du 11 septembre 1996 sur le service civil (OSCi)1,
@@ -38,39 +38,31 @@ service pris en compte, mais au maximum 240 francs par affectation.
 Art. 33
 
 Nourriture
-(art. 29, al. 1, let. c, LSC)
+(art. 29, al. 1, let. c, et 2, LSC)
 
-1 Si
+1 Si l’établissement d’affectation n’est pas en mesure de nourrir la personne effec-
 
-la personne en service prend ses repas dans son logement, l’établissement
-d’affectation lui verse par jour de service pris en compte:
+tuant le service civil, il lui verse par jour de service pris en compte:
 a.
 
-3 fr. 50 pour le petit déjeuner;
+4 francs pour le petit déjeuner;
 
 b.
 
-10 francs pour le repas de midi;
-
-c.
-
-8 francs pour le souper.
-
-2 Si la personne en service ne peut prendre ses repas dans son logement pendant les
-
-jours de travail, l’établissement d’affectation lui verse par jour de service pris en
-compte:
-a.
-
-8 francs pour le petit déjeuner;
+9 francs pour le repas de midi;
 
 b.
 
-19 francs pour le repas de midi;
+7 francs pour le souper.
 
-c.
+2 Aucune prestation en espèces n’est due à la personne en service pour le petit
 
-15 francs pour le souper.
+déjeuner le premier jour et pour le souper le dernier jour de la période de service
+civil.
+3 Lorsque l’organe d’exécution du service civil organise des cours d’introduction
+
+d’un jour, il prend en charge les frais du repas de midi. Il ne verse pas d’autres
+indemnités de repas à la personne en service ces jours-là.
 
 RO 2004 2083
 1
@@ -78,26 +70,21 @@ RS 824.01
 2
 LF du 6 oct. 1995 sur le service civil (RS 824.0).
 3
-Nouvelle teneur selon le ch. I de l'O du DFE du 6 mars 2009, en vigueur depuis le
-1er avril 2010, à l’exception de l’al. 3 en vigueur depuis le 1er avril 2009 (RO 2009 1127).
+Nouvelle teneur selon le ch. I de l'O du DFE du 14 déc. 2010, en vigueur depuis le
+1er fév. 2011 (RO 2011 159).
 
 1
 
 824.11
+Art. 44
 
 Travail d'intérêt général
 
-3 Les jours où ont lieu des cours d’introduction d’un jour, l’organe d’exécution du
-
-service civil prend en charge les frais du repas de midi. Il ne verse pas d’autres
-indemnités de repas à la personne en service ces jours-là.
-Art. 44
-
 Utilisation du logement privé
-(art. 29, al. 1, let. d, LSC, et art. 66, al. 2, OSCi)
+(art. 29, al. 1, let. d, LSC et 66, al. 2, OSCi)
 
 Pour chaque jour de service pris en compte, l’établissement d’affectation verse
-11 fr. 50 à la personne en service qui utilise son logement privé.
+5 francs à la personne en service qui utilise son logement privé.
 Art. 5
 
 Déplacements quotidiens
@@ -133,38 +120,49 @@ déjeuner et 4 francs pour le dîner et le souper).
 volontaire œuvrant au sein de son établissement et prenant lui-même en charge
 partiellement ou totalement ses frais de nourriture et autres dépenses ou encore à un
 volontaire ne recevant aucune indemnisation.
-
-4
-5
-6
-
-2
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 6 mars 2009, en vigueur depuis le
-1er avril 2010 (RO 2009 1127).
-Nouvelle teneur selon le ch. I de l'O du DFE du 6 mars 2009, en vigueur depuis le
-1er avril 2010 (RO 2009 1127).
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 août 2007 (RO 2007 3783).
-
-Prestations en espèces en faveur des personnes effectuant le service civil
-
 Art. 7
-
-824.11
 
 Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 15 juillet 1992 sur l’exécution de l’astreinte au travail
 pour les objecteurs de conscience7 est abrogée.
+
+4
+5
+6
+7
+
+2
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 14 déc. 2010, en vigueur depuis le
+1er fév. 2011 (RO 2011 159).
+Nouvelle teneur selon le ch. I de l'O du DFE du 6 mars 2009, en vigueur depuis le
+1er avril 2010 (RO 2009 1127).
+Nouvelle teneur selon le ch. I de l’O du DFE du 2 août 2007 (RO 2007 3783).
+[RO 1992 1537]
+
+Prestations en espèces en faveur des personnes effectuant le service civil
+
+Art. 7a8
+
+824.11
+
+Disposition transitoire relative à la modification du
+14 décembre 2010
+
+Pour les affectations faisant l’objet d’une convention établie avant l’entrée en
+vigueur de la modification du 14 décembre 2010, les prestations en espèces pour la
+nourriture et l’utilisation du logement privé sont fonction de l’ancien droit.
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2004.
 
-7
+8
 
-[RO 1992 1537]
+Introduit par le ch. I de l'O du DFE du 14 déc. 2010, en vigueur depuis le
+1er fév. 2011 (RO 2011 159).
 
 3
 
