@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordinanza del DATEC del 5 ottobre 2007 sulla radiotelevisione"
 lang: "it"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20100501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20100501-it-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20110201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ sulla radiotelevisione
 
 784.401.11
 
-del 5 ottobre 2007 (Stato 1° maggio 2010)
+del 5 ottobre 2007 (Stato 1° febbraio 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
-visto l’articolo 73 capoverso 2 della legge federale del 24 marzo 20061 sulla
-radiotelevisione (LRTV);
-visti gli articoli 2 capoverso 4, 27 capoverso 6, 39 capoverso 2, 45 capoverso 2, 46
-capoverso 3, 49 capoverso 2, 50 capoversi 2 e 3, 55, 56 capoverso 2 e 74
-capoverso 3 dell’ordinanza del 9 marzo 20072 sulla radiotelevisione (ORTV),
+visto l’articolo 73 capoverso 2 della legge federale del 24 marzo 20061
+sulla radiotelevisione (LRTV);
+visti gli articoli 2 capoverso 4, 9, 27 capoverso 6, 39 capoverso 2, 45 capoverso 2,
+46 capoverso 3, 49 capoverso 2, 50 capoversi 2 e 3, 55, 56 capoverso 2 e 74
+capoverso 3 dell’ordinanza del 9 marzo 20072 sulla radiotelevisione (ORTV),3
 ordina:
 
 Capitolo 1:
@@ -70,12 +70,229 @@ RU 2007 4705
 RS 784.40
 2
 RS 784.401
+3
+Nuovo testo giusta il n. I dell'O del DATEC del 7 gen. 2011, in vigore dal 1° feb. 2011
+(RU 2011 297).
 
 1
 
 784.401.11
 
 Telecomunicazione
+
+Capitolo 1a:4 Obblighi di diffusione
+(art. 9 cpv. 1 lett. b ORTV)
+
+Art. 1a
+
+Oggetto
+
+Il presente capitolo disciplina gli obblighi delle emittenti di cui all’articolo 9 capoverso 1 ORTV in relazione ai comunicati e alle revoche d’allerta soggetti all’obbligo
+di diffusione secondo l’organo specializzato competente di cui all’articolo 9 capoverso 1 dell’ordinanza del 18 agosto 20105 sull’allarme (OAll).
+Art. 1b
+
+Definizioni
+
+Nel presente capitolo si intende per:
+a.
+
+allerta soggetta all’obbligo di diffusione secondo l’organo specializzato
+competente di cui all’articolo 9 capoverso 1 OAll6:
+1. allerta di livello 4 e 5 conformemente all’articolo 2 capoverso 2 OAll in
+combinato disposto con l’articolo 10 capoverso 1 OAll,
+2. notifiche di terremoto conformemente all’articolo 2 capoverso 2 OAll
+in combinato disposto con l’articolo 10 capoverso 3 OAll;
+
+b.
+
+revoca dell’allerta: informazioni relative alla revoca dell’allerta soggette
+all’obbligo di diffusione;
+
+c.
+
+ordine di diffusione: ordine contenente tutte le informazioni necessarie per la
+diffusione o la revoca dell’allerta. In particolare:
+1. in caso di allerta
+– da diffondere alla prossima occasione: la versione standard del
+testo dell’allerta
+– da diffondere il più presto possibile: anche la versione breve del
+testo dell’allerta,
+2. in caso di revoca dell’allerta: il testo della revoca dell’allerta.
+
+Art. 1c
+
+Prontezza
+
+Le emittenti assicurano la prontezza necessaria per la diffusione o la revoca
+dell’allerta. In particolare:
+
+4
+5
+6
+
+2
+
+a.
+
+definiscono le relative procedure interne;
+
+b.
+
+definiscono e aggiornano le coordinate di contatto per l’inoltro degli ordini
+di diffusione e le trasmettono all’Ufficio federale della protezione della
+popolazione (UFPP);
+
+c.
+
+provvedono alla formazione dei collaboratori incaricati.
+
+Introdotto dal n. I dell'O del DATEC del 7 gen. 2011, in vigore dal 1° feb. 2011
+(RU 2011 297).
+RS 520.12
+RS 520.12
+
+Radiotelevisione. O del DATEC
+
+Art. 1d
+
+784.401.11
+
+Accettazione dell’ordine di diffusione
+
+1 Le emittenti accettano l’ordine di diffusione nella misura in cui e non appena le
+
+loro redazioni siano operative.
+2 Esse verificano l’autenticità dell’ordine di diffusione.
+3 Esse confermano senza indugio all’UFPP il ricevimento dell’ordine di diffusione.
+
+Art. 1e
+
+Momento della diffusione
+
+1 Le emittenti diffondono i comunicati di allerta di norma in prossimità di una tra-
+
+smissione d’informazione.
+2 I comunicati di allerta da diffondere alla prossima occasione sono trasmessi come
+
+segue:
+a.
+
+una prima diffusione di norma entro due ore dal ricevimento dell’ordine di
+diffusione;
+
+b.
+
+due repliche di norma entro le due ore successive alla prima diffusione.
+
+3 I comunicati di allerta da diffondere il più presto possibile sono trasmessi come
+
+segue:
+a.
+
+una prima diffusione di norma entro 30 minuti dal ricevimento dell’ordine di
+diffusione;
+
+b.
+
+due repliche di norma entro l’ora successiva alla prima diffusione. Nel caso
+di notifiche di terremoto non sono trasmesse repliche.
+
+4 La revoca dell’allerta è diffusa alla prossima occasione conformemente al capo-
+
+verso 2 lettera a.
+Art. 1f
+
+Modalità di diffusione
+
+1 In caso di comunicato di allerta da diffondere alla prossima occasione, le emittenti
+
+radiofoniche danno lettura della versione standard invariata del testo dell’allerta.
+2 In caso di comunicato di allerta da diffondere il più presto possibile, danno lettura
+
+della versione standard del testo dell’allerta rielaborata dalla redazione qualora
+l’inserimento in una trasmissione in corso lo giustifichi.
+3 In caso di revoca dell’allerta danno lettura del testo invariato della revoca
+dell’allerta.
+4 In caso di comunicato di allerta da diffondere alla prossima occasione, le emittenti
+
+televisive trasmettono una schermata con il testo standard dell’allerta e ne danno
+contemporaneamente lettura.
+5 In caso di comunicato di allerta da diffondere il più presto possibile, trasmettono la
+
+versione breve del testo dell’allerta sotto forma di testo scorrevole sullo schermo
+oppure danno lettura della versione standard del testo dell’allerta rielaborata dalla
+redazione qualora l’inserimento in una trasmissione in corso lo giustifichi.
+6 In caso di revoca dell’allerta trasmettono una schermata con il testo della revoca
+
+dell’allerta e ne danno contemporaneamente lettura.
+3
+
+784.401.11
+Art. 1g
+
+Telecomunicazione
+
+Lingua
+
+1 In linea di massima le emittenti diffondono il testo dell’allerta nella lingua princi-
+
+pale delle loro trasmissioni.
+2 La SSR traduce il testo dell’allerta qualora esso sia trasmesso sul suo canale
+
+romancio. Non è responsabile di eventuali errori di traduzione.
+Art. 1h
+
+Separazione dal programma redazionale
+
+1 Un comunicato di allerta deve essere separato dal programma redazionale attra-
+
+verso un segnale acustico e/o ottico uniforme.
+2 LʼUfficio federale delle comunicazioni (UFCOM) sceglie il segnale acustico ed
+
+ottico d’intesa con le emittenti.
+3 Il capoverso 1 non si applica nel caso di comunicati di allerta da diffondere il più
+
+presto possibile.
+Art. 1i
+
+Regioni di diffusione
+
+1 LʼUFCOM definisce le regioni di diffusione d’intesa con l’UFPP e gli organi
+
+specializzati.
+2 Le emittenti trasmettono il comunicato di allerta solo se hanno ricevuto il relativo
+ordine di diffusione.
+3 La SSR diffonde i comunicati di allerta nei seguenti programmi:
+
+a.
+
+nel primo e terzo programma radiofonico7 di ciascuna regione linguistica e
+nel programma radiofonico di lingua romancia8;
+
+b.
+
+nel primo e secondo programma televisivo di ciascuna regione linguistica e
+nel programma d’informazione della Svizzera tedesca.
+
+Art. 1j
+
+Mediazione
+
+L’UFCOM funge da mediatore nelle controversie tra le emittenti e l’UFPP nonché
+nelle controversie tra le emittenti e gli organi specializzati competenti.
+
+7
+8
+
+4
+
+Art. 4 cpv. 1 della concessione SSR SRG idée suisse del 28 nov. 2007 (concessione SSR;
+FF 2007 7709).
+Art. 4 cpv. 3 della concessione SSR.
+
+Radiotelevisione. O del DATEC
+
+784.401.11
 
 Capitolo 2:
 Presentazione dei conti e contabilità di emittenti concessionarie ad
@@ -88,7 +305,7 @@ Requisiti per l’allestimento del conto annuale
 
 1 L’allestimento del conto annuale di emittenti concessionarie è retto per analogia
 
-dalle disposizioni del Codice delle obbligazioni3 sulla contabilità commerciale delle
+dalle disposizioni del Codice delle obbligazioni9 sulla contabilità commerciale delle
 società anonime. L’UFCOM può emanare istruzioni complementari, in particolare
 per garantire la completezza dei dati e per valutare il patrimonio e le transazioni
 commerciali.
@@ -122,19 +339,19 @@ Art. 4
 Rapporto dell’ufficio di revisione
 (art. 27 cpv. 6 ORTV)
 
-La revisione del conto annuale deve soddisfare i requisiti del Codice delle obbligazioni4.
+La revisione del conto annuale deve soddisfare i requisiti del Codice delle obbligazioni10.
 
-3
-4
-
-2
+9
+10
 
 RS 220
 RS 220
 
-Radiotelevisione. O del DATEC
+5
 
 784.401.11
+
+Telecomunicazione
 
 Sezione 2:
 Prescrizioni supplementari per emittenti con partecipazione al canone
@@ -188,17 +405,19 @@ gramma con diritto d’accesso soltanto se è tecnicamente inevitabile.
 
 comunicazione non possono modificarne né il contenuto, né la forma, né i tempi
 previsti dall’emittente. Fa eccezione la diffusione di comunicazioni necessarie per
-3
+6
+
+Radiotelevisione. O del DATEC
 
 784.401.11
 
-Telecomunicazione
-
 l’attività e di comunicati ordinati dalle autorità ai sensi dell’articolo 8 capoverso 3
 LRTV.
-3 Nella valutazione soggettiva prevista dalle raccomandazioni5 ITU-R-BT.500-11
-(immagine) e ITU-R-BS.1116-1 (suono), la qualità dell’immagine e del suono di un
-programma con diritto d’accesso deve raggiungere almeno il valore 4.
+3 Il risultato della valutazione soggettiva della qualità delle immagini e dell’audio di
+
+un programma con diritti d’accesso effettuata conformemente alle raccomandazioni UIT-R-BT.500-12 (qualità immagini) e UIT-R-BS.1116-1 (qualità audio)
+dell’Unione internazionale delle telecomunicazioni11 deve corrispondere almeno a
+3,6. Fanno eccezione i programmi televisivi destinati alla ricezione mobile.12
 4 Se sospetta che i requisiti di qualità di cui al capoverso 3 non siano soddisfatti,
 
 l’UFCOM può pretendere che il fornitore di servizi di telecomunicazione misuri la
@@ -230,31 +449,32 @@ nella trasmissione analogica su linea di programmi radiofonici diffusi originari
 2bis Su domanda, l’UFCOM può esonerare un fornitore di servizi di telecomunicazione dall’obbligo di diffondere servizi abbinati, nella misura in cui, per motivi
 tecnici, la diffusione richiede una spesa sproporzionata. Il fornitore di servizi di
 telecomunicazione esonerato da tale obbligo informa annualmente l’UFCOM sullo
-stato della tecnica.6
+stato della tecnica.13
 3 Il fornitore di servizi di telecomunicazione deve assicurare il rispetto delle disposizioni del presente articolo soltanto nella misura in cui abbia un reale influsso sugli
 aspetti tecnici della trasmissione.
 
+11
+12
+13
+
+Il contenuto delle raccomandazioni può essere consultato su: http://www.itu.int
+Nuovo testo giusta il n. I dell'O del DATEC del 7 gen. 2011, in vigore dal 1° feb. 2011
+(RU 2011 297).
+Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+
+7
+
+784.401.11
 Art. 9
+
+Telecomunicazione
 
 Attribuzione dei canali per la diffusione analogica su linea
 (art. 55 ORTV)
 
 Qualora, nell’ambito della diffusione analogica, un fornitore di servizi di telecomunicazione determini l’attribuzione dei canali negli apparecchi di ricezione, deve
 diffondere sui primi canali:
-
-5
-6
-
-4
-
-Unione Internazionale delle Telecomunicazioni (www.itu.int)
-Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
-(RU 2010 1505).
-
-Radiotelevisione. O del DATEC
-
-784.401.11
-
 a.
 
 i programmi della SSR destinati alle regioni linguistiche ai sensi dell’articolo 59 capoverso 1 lettera a LRTV, nella regione linguistica alla quale sono
@@ -271,7 +491,7 @@ Art. 10
 1 Ha diritto a un contributo secondo l’articolo 57 capoverso 1 LRTV l’emittente le
 
 cui spese d’esercizio annue per la diffusione del programma e il trasporto del
-segnale d’emissione superano 0.57 franchi per utente.7
+segnale d’emissione superano 0.57 franchi per utente.14
 2 Queste spese d’esercizio comprendono i costi sostenuti dall’emittente per:
 
 a.
@@ -297,7 +517,9 @@ Le emittenti di programmi con diritto d’accesso possono ricevere contributi ag
 investimenti secondo l’articolo 58 LRTV per le seguenti tecnologie di diffusione via
 etere:
 
-7
+14
+
+8
 
 a.
 
@@ -314,12 +536,11 @@ Digital Video Broadcasting for Handheld Terminals (DVB-H).
 Nuovo testo giusta il n. I dell’O del DATEC del 16 set. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4737).
 
-5
+Radiotelevisione. O del DATEC
+
+Art. 1215
 
 784.401.11
-Art. 128
-
-Telecomunicazione
 
 Investimenti computabili
 (art. 51 cpv. 2 ORTV)
@@ -334,13 +555,13 @@ b.
 
 la pianificazione e la realizzazione di reti di diffusione.
 
-Art. 12a9
+Art. 12a16
 
 Partecipazione agli investimenti di terzi
 
 La partecipazione, da parte di un’emittente, agli investimenti in una rete di trasmettitori realizzata da terzi (art. 51 cpv. 1 lett. b ORTV) deve avvenire sotto forma di
 prestito.
-Art. 12b10
+Art. 12b17
 
 Utilizzo dei contribuiti agli investimenti conforme allo scopo
 previsto
@@ -374,22 +595,22 @@ a partire dal quale la tecnologia di diffusione è da considerarsi finanziabile 
 diritto dell’emittente al contributo decade. Il valore limite è espresso in numero di
 persone che dispongono di un apparecchio di ricezione adeguato nella zona di copertura.
 
-8
+15
+16
+17
+
+Nuovo testo giusta il n. I dell’O del DATEC del 12 apr. 2010, in vigore dal
+1° mag. 2010 (RU 2010 1505).
+Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
+(RU 2010 1505).
+
 9
-10
-
-6
-
-Nuovo testo giusta il n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
-(RU 2010 1505).
-Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
-(RU 2010 1505).
-Introdotto dal n. I dell’O del DATEC del 12 apr. 2010, in vigore dal 1° mag. 2010
-(RU 2010 1505).
-
-Radiotelevisione. O del DATEC
 
 784.401.11
+
+Telecomunicazione
 
 3 Il contributo viene versato per l’ultima volta nell’anno in cui è raggiunto il valore
 
@@ -442,11 +663,11 @@ quali devono essere pubblicati i valori di determinati programmi.
 
 grammi radiotelevisivi.
 
-7
+10
+
+Radiotelevisione. O del DATEC
 
 784.401.11
-
-Telecomunicazione
 
 Capitolo 5: Avvenimenti di grande importanza sociale
 Art. 17
@@ -460,24 +681,24 @@ Capitolo 6: Entrata in vigore
 Art. 18
 La presente ordinanza entra in vigore il 1° novembre 2007.
 
-Disposizione transitoria della modifica del 16 settembre 200911
+Disposizione transitoria della modifica del 16 settembre 200918
 Ha diritto a un contributo secondo l’articolo 57 capoverso 1 LRTV l’emittente
 titolare di una concessione secondo l’articolo 10 capoversi 1 e 3 della legge federale
-del 21 giugno 199112 sulla radiotelevisione le cui spese d’esercizio annue per la
+del 21 giugno 199119 sulla radiotelevisione le cui spese d’esercizio annue per la
 diffusione del programma e il trasporto del segnale d’emissione superano
 0.75 franchi per utente di 15 anni e più.
 
-11
-12
-
-8
+18
+19
 
 RU 1992 601
 RU 2009 4737
 
+11
+
 784.401.11
 
-Radiotelevisione. O del DATEC
+Telecomunicazione
 
 Allegato 1
 (art. 16 cpv. 4)
@@ -555,11 +776,11 @@ Totale persone/sesso/età/
 (5 gruppi)/formazione conclusa
 (4 gruppi)/totale economie domestiche
 
-9
+12
 
 784.401.11
 
-Telecomunicazione
+Radiotelevisione. O del DATEC
 
 3. Radio (misura)
 Unità di misura
@@ -615,11 +836,12 @@ Totale persone/sesso/età/
 (5 gruppi)/formazione conclusa
 (4 gruppi)/totale economie domestiche
 
-10
-
-Radiotelevisione. O del DATEC
+13
 
 784.401.11
+
+Telecomunicazione
+
 Allegato 2
 (art. 17 cpv. 1)
 
@@ -648,7 +870,7 @@ Finale della coppa svizzera di calcio
 –
 
 Finali dei tornei europei di calcio per squadre di club (Champions League,
-Coppa Uefa13), in caso di partecipazione di una squadra svizzera
+Coppa Uefa20), in caso di partecipazione di una squadra svizzera
 
 3. Hockey su ghiaccio
 –
@@ -697,14 +919,8 @@ Tour de Suisse
 
 8. Festa federale di lotta svizzera e dei giochi alpestri
 
-13
+20
+
+14
 
 Ora: Europa League
-
-11
-
-784.401.11
-
-12
-
-Telecomunicazione

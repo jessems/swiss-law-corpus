@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Ordonnance du DETEC du 5 octobre 2007 sur la radio et la télévision"
 lang: "fr"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20100501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20100501-fr-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20110201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ sur la radio et la télévision
 
 784.401.11
 
-du 5 octobre 2007 (Etat le 1er mai 2010)
+du 5 octobre 2007 (Etat le 1er février 2011)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
-vu l’art. 73, al. 2, de la loi fédérale du 24 mars 2006 sur la radio et
-la télévision (LRTV)1,
-vu les art. 2, al. 4, 27, al. 6, 39, al. 2, 45, al. 2, 46, al. 3, 49, al. 2, 50, al. 2 et 3, 55, 56,
-al. 2, et 74, al. 3, de l’ordonnance du 9 mars 2007 sur la radio et
-la télévision (ORTV)2,
+vu l’art. 73, al. 2, de la loi fédérale du 24 mars 2006 sur la radio et la télévision
+(LRTV)1,
+vu les art. 2, al. 4, 9, 27, al. 6, 39, al. 2, 45, al. 2, 46, al. 3, 49, al. 2, 50, al. 2 et 3, 55, 56,
+al. 2, et 74, al. 3, de l’ordonnance du 9 mars 2007 sur la radio et la télévision
+(ORTV)2,3
 arrête:
 
 Chapitre 1
@@ -71,12 +71,211 @@ RO 2007 4705
 RS 784.40
 2
 RS 784.401
+3
+Nouvelle teneur selon le ch. I de l’O du DETEC du 7 janv. 2011, en vigueur depuis le
+1er fév. 2011 (RO 2011 297).
 
 1
 
 784.401.11
 
 Télécommunications
+
+Chapitre 1a4 Obligations de diffuser
+(art. 9, al. 1, let. b, ORTV)
+
+Art. 1a
+
+Objet
+
+Le présent chapitre fixe les obligations des diffuseurs au sens de l’art. 9, al. 1, ORTV
+en ce qui concerne les alertes et les levées d’alerte émises par l’organe spécialisé
+compétent défini à l’art 9, al. 1, de l’ordonnance du 18 août 2010 sur l’alarme (OAL)5.
+Art. 1b
+
+Définitions
+
+Les termes suivants sont utilisés dans le présent chapitre:
+a.
+
+Les alertes devant être diffusées, émises par l’organe spécialisé compétent
+défini à l’art. 9, al. 1, OAL6, sont:
+1. des messages d’alerte pour des dangers de niveau 4 ou 5, tels que définis
+à l’art. 2, al. 2, OAL, en relation avec l’art. 10, al. 1, OAL;
+2. des avis de séisme, tels que définis à l’art. 2, al. 2, OAL, en relation avec
+l’art. 10, al. 3, OAL.
+
+b.
+
+Les levées de l’alerte sont des messages devant être diffusés pour avertir
+qu’une alerte a été levée.
+
+c.
+
+L’ordre de diffusion comporte toutes les informations nécessaires à la diffusion d’une alerte ou d’un message de levée d’alerte. Il contient notamment:
+1. s’il s’agit d’une alerte
+– devant être diffusée à la prochaine occasion: le libellé standard
+– devant être diffusée le plus rapidement possible: le libellé standard
+et une version abrégée;
+2. s’il s’agit d’un message de levée d’alerte: le libellé de celui-ci.
+
+Art. 1c
+
+Disponibilités
+
+Les diffuseurs garantissent les disponibilités nécessaires à la diffusion des alertes et
+des messages de levée d’alerte, notamment:
+
+4
+5
+6
+
+2
+
+a.
+
+en déterminant le processus interne;
+
+b.
+
+en définissant et en actualisant les coordonnées nécessaires pour la remise des
+ordres de diffusion et en les transmettant à l’Office fédéral de la protection de
+la population (OFPP);
+
+c.
+
+en formant les collaborateurs compétents.
+
+Introduit par le ch. I de l’O du DETEC du 7 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 297).
+RS 520.12
+RS 520.12
+
+Radio et télévision - O du DETEC
+
+Art. 1d
+
+784.401.11
+
+Réception des ordres de diffusion
+
+1 Les diffuseurs réceptionnent immédiatement l’ordre de diffusion, pour autant que la
+
+rédaction soit ouverte.
+2 Ils vérifient l’authenticité de l’ordre de diffusion.
+3 Ils confirment immédiatement à l’OFPP la bonne réception de l’ordre de diffusion.
+
+Art. 1e
+
+Moment de la diffusion
+
+1 Les diffuseurs diffusent généralement une alerte dans le cadre d’une émission
+
+d’information.
+2 Si l’alerte doit être diffusée à la prochaine occasion, les diffuseurs le font:
+
+a.
+
+une première fois, généralement dans les deux heures qui suivent la réception
+de l’ordre de diffusion;
+
+b.
+
+par deux répétitions dans les deux heures suivant la première diffusion.
+
+3 Si l’alerte doit être diffusée le plus rapidement possible, ils le font:
+
+a.
+
+une première fois, généralement dans les 30 minutes qui suivent la réception
+de l’ordre de diffusion;
+
+b.
+
+par deux répétitions dans l’heure suivant la première diffusion. Les annonces
+de tremblement de terre ne sont pas répétées.
+
+4 Ils diffusent le message de levée d’alerte à la prochaine occasion, conformément à
+
+l’al. 2, let. a.
+Art. 1f
+
+Mode de diffusion
+
+1 S’il s’agit d’une alerte devant être diffusée à la prochaine occasion, les radios
+
+donnent lecture du libellé standard, sans modification.
+2 S’il s’agit d’une alerte devant être diffusée le plus rapidement possible, elles don-
+
+nent lecture du libellé standard après un éventuel remaniement rédactionnel, si
+l’insertion dans une émission en cours le justifie.
+3 S’il s’agit d’une levée d’alerte, elles donnent lecture du libellé de la levée d’alerte,
+
+sans modification.
+4 S’il s’agit d’une alerte devant être diffusée à la prochaine occasion, les diffuseurs de
+
+programmes TV diffusent le libellé standard sous la forme d’un tableau avec image et
+texte, et donnent lecture du libellé standard.
+5 S’il s’agit d’une alerte devant être diffusée le plus rapidement possible, ils diffusent
+une version abrégée du message dans une barre défilante ou donnent lecture du libellé
+standard après un éventuel remaniement rédactionnel, si l’insertion dans une émission
+en cours le justifie.
+6 S’il s’agit d’une levée d’alerte, ils diffusent le libellé du message sous la forme d’un
+
+tableau avec image et texte, et donnent lecture du libellé de la levée d’alerte.
+
+3
+
+784.401.11
+Art. 1g
+
+Télécommunications
+
+Langue
+
+1 Les diffuseurs diffusent l’alerte dans la langue principale du programme.
+2 La SSR traduit le libellé de l’alerte qui est diffusée dans son programme en ro-
+
+manche. Elle n’est toutefois pas responsable d’éventuelles erreurs de traduction.
+Art. 1h
+
+Séparation de la partie rédactionnelle du programme
+
+1 L’alerte
+
+est séparée de la partie rédactionnelle du programme par un signal
+d’identification acoustique ou optique.
+
+2 L’Office fédéral de la communication (OFCOM) détermine le signal d’identifica-
+
+tion acoustique ou optique en collaboration avec les diffuseurs.
+3 L’al. 1 ne s’applique pas à une alerte devant être diffusée le plus rapidement pos-
+
+sible.
+Art. 1i
+
+Régions de diffusion
+
+1 L’OFCOM définit les régions de diffusion, en collaboration avec l’OFPP et les
+
+organes spécialisés.
+2 Les diffuseurs diffusent l’alerte seulement après avoir reçu un ordre de diffusion.
+3 La SSR diffuse l’alerte:
+
+a.
+
+dans ses premiers et troisièmes programmes de radio régionaux-linguistiques7, ainsi que dans le programme de radio en romanche8;
+
+b.
+
+dans ses premiers et deuxièmes programmes de télévision régionaux-linguistiques ainsi que dans le programme d’information de Suisse alémanique.
+
+Art. 1j
+
+Médiation
+
+L’OFCOM fait office de médiateur en cas de litige entre des diffuseurs et l’OFPP ou
+entre des diffuseurs et les organes spécialisés compétents.
 
 Chapitre 2
 Présentation des comptes et tenue de la comptabilité par les diffuseurs
@@ -90,7 +289,20 @@ Exigences en matière de comptes annuels
 
 1 Les diffuseurs concessionnaires établissent les comptes annuels selon les disposi-
 
-tions du code des obligations 3 relatives à la comptabilité commerciale qui sont
+tions du code des obligations 9 relatives à la comptabilité commerciale qui sont
+7
+8
+
+4
+
+Art. 4, al. 1, de la concession SRG SSR idée suisse du 28 nov. 2007 (Concession SSR;
+FF 2007 8023).
+Art. 4, al. 3, de la concession SSR
+
+Radio et télévision - O du DETEC
+
+784.401.11
+
 applicables aux sociétés anonymes. L’OFCOM peut édicter des directives complémentaires, notamment pour garantir l’intégralité des données ainsi que pour évaluer le
 patrimoine et les transactions commerciales.
 2 L’OFCOM établit un plan comptable obligatoire pour la présentation des comptes
@@ -125,19 +337,7 @@ Rapport de l’organe de révision
 (art. 27, al. 6, ORTV)
 
 La révision des comptes annuels doit être conforme aux dispositions du code des
-obligations4.
-
-3
-4
-
-2
-
-RS 220
-RS 220
-
-Radio et télévision - O du DETEC
-
-784.401.11
+obligations10.
 
 Section 2
 Prescriptions supplémentaires applicables aux diffuseurs ayant droit
@@ -153,6 +353,18 @@ effectives, économiquement fondées, qui ont été fournies aux conditions usue
 marché et qui sont nécessaires pour accomplir le mandat de prestations. Le prix des
 prestations comptabilisées doit correspondre à celui pratiqué par un tiers pour des
 prestations similaires.
+9
+10
+
+RS 220
+RS 220
+
+5
+
+784.401.11
+
+Télécommunications
+
 Les impôts communaux et cantonaux, l’impôt fédéral direct et la redevance de
 concession ne sont pas considérés comme des coûts d’exploitation.
 
@@ -192,22 +404,34 @@ Qualité suffisante
 (art. 45 ORTV)
 
 1 La diffusion d’un programme à accès garanti ne peut être différée par un fournisseur
+
 de services de télécommunication que si le retard est techniquement inévitable.
 2 S’agissant de la diffusion d’un programme à accès garanti, les fournisseurs de
 
 services de télécommunication ne peuvent modifier ni le contenu, ni la forme, ni
 l’agencement du programme prévus par le diffuseur. Cette disposition ne s’applique
-3
-
-784.401.11
-
-Télécommunications
-
 ni à la diffusion de communications nécessaires à l’exploitation, ni aux communiqués
 émanant des autorités visés à l’art. 8, al. 3, LRTV.
 3 La qualité de l’image et du son d’un programme à accès garanti doit atteindre au
 
-moins la valeur 4 résultant de l’évaluation subjective effectuée selon les recommandations5 ITU-R-BT.500-11 (image) et ITU-R-BS.1116-1 (son).
+moins la valeur de 3,6 résultant de l’évaluation subjective effectuée selon les
+recommandations ITU-R-BT.500-12 (image) et ITU-R-BS.1116-1 (son) de l’Union
+internationale des télécommunications11. Sont exceptés les programmes de télévision
+destinés à la réception mobile. 12
+
+11
+12
+
+6
+
+Le texte de ces recommandations peut être consulté à l’adresse http://www.itu.int.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 7 janv. 2011, en vigueur depuis le
+1er fév. 2011 (RO 2011 297).
+
+Radio et télévision - O du DETEC
+
+784.401.11
+
 4 S’il
 
 suspecte que la condition de qualité énoncée à l’al. 3 n’est pas remplie,
@@ -244,7 +468,7 @@ diffusés originellement en mode numérique.
 2bis Sur demande, l’OFCOM peut dispenser un fournisseur de services de télécommunication de l’obligation de diffuser des services associés lorsque, pour des raisons
 techniques, cela nécessite un investissement disproportionné. Le fournisseur de
 services de télécommunication dispensé de l’obligation de transmettre informe
-annuellement l’OFCOM de l’état de la technique.6
+annuellement l’OFCOM de l’état de la technique.13
 3 Un fournisseur de services de télécommunication ne doit satisfaire aux obligations
 
 énoncées dans le présent article que dans la mesure où il possède une réelle influence
@@ -258,18 +482,7 @@ Lorsqu’un fournisseur de services de télécommunication détermine l’occupa
 canaux dans les appareils de réception en vue d’une diffusion analogique, il doit
 diffuser sur les premiers canaux:
 
-5
-6
-
-4
-
-Union internationale des télécommunications (www.itu.int)
-Introduit par le ch. I de l'O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
-(RO 2010 1505).
-
-Radio et télévision - O du DETEC
-
-784.401.11
+13
 
 a.
 
@@ -281,7 +494,16 @@ b.
 les programmes mentionnés à l’art. 59, al. 1, let. b, LRTV qui disposent d’une
 concession assortie d’un mandat de prestations, dans leur zone de desserte.
 
+Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
+
+7
+
+784.401.11
+
 Section 2
+
+Télécommunications
 
 Soutien à la diffusion de programmes de radio
 
@@ -290,7 +512,7 @@ Art. 10
 1 Un diffuseur a droit à une contribution visée à l’art. 57, al. 1, LRTV lorsque la
 
 diffusion du programme et le transport du signal vers l’émetteur engendrent des coûts
-d’exploitation annuels supérieurs à 0,57 franc par personne desservie.7
+d’exploitation annuels supérieurs à 0,57 franc par personne desservie.14
 2 Les coûts d’exploitation comprennent les coûts assumés par le diffuseur pour:
 
 a.
@@ -314,9 +536,6 @@ Technologies de transmission soutenues
 (art. 50, al. 2, ORTV)
 
 Les diffuseurs de programmes avec un accès garanti peuvent recevoir une contribution aux investissements, prévue à l’art. 58 LRTV, pour les technologies de diffusion hertziennes terrestres suivantes:
-
-7
-
 a.
 
 Terrestrial Digital Audio Broadcasting (T-DAB);
@@ -329,20 +548,18 @@ c.
 
 Digital Video Broadcasting for Handheld Terminals (DVB-H).
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 16 sept. 2009, en vigueur depuis le
-1er oct. 2009 (RO 2009 4737).
-
-5
-
-784.401.11
-Art. 128
-
-Télécommunications
+Art. 1215
 
 Investissements imputables
 (art. 51, al. 2, ORTV)
 
 Au titre de l’investissement, sont prises en compte les dépenses consenties pour:
+
+14
+15
+
+8
+
 a.
 
 les installations destinées à la diffusion, au conditionnement technique et au
@@ -352,13 +569,22 @@ b.
 
 la planification et la construction des réseaux de diffusion.
 
-Art. 12a9
+Nouvelle teneur selon le ch. I de l’O du DETEC du 16 sept. 2009, en vigueur depuis le
+1er oct. 2009 (RO 2009 4737).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le
+1er mai 2010 (RO 2010 1505).
+
+Radio et télévision - O du DETEC
+
+Art. 12a16
+
+784.401.11
 
 Participations aux investissements d’un tiers
 
 Lorsqu’un diffuseur participe aux investissements d’un tiers qui établit un réseau
 d’émetteurs (art. 51, al. 1, let. b, ORTV), il doit le faire sous la forme d’un prêt.
-Art. 12b10
+Art. 12b17
 
 Utilisation de la contribution d’investissement conformément
 au but prévu
@@ -392,24 +618,6 @@ desserte donnée et donc à quel moment le droit du diffuseur de recevoir une co
 la zone de desserte, disposent d’un appareil de réception adéquat.
 3 La contribution est versée la dernière fois dans l’année où la valeur limite fixée dans
 la décision d’allocation a été atteinte.
-
-8
-9
-10
-
-6
-
-Nouvelle teneur selon le ch. I de l'O du DETEC du 12 avril 2010, en vigueur depuis le
-1er mai 2010 (RO 2010 1505).
-Introduit par le ch. I de l'O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
-(RO 2010 1505).
-Introduit par le ch. I de l'O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
-(RO 2010 1505).
-
-Radio et télévision - O du DETEC
-
-784.401.11
-
 4 Le nombre de personnes disposant d’un appareil adéquat est déterminé sur la base
 
 des données collectées par la Fondation pour les études d’audience.
@@ -419,10 +627,26 @@ des données collectées par la Fondation pour les études d’audience.
 par le diffuseur ou au moment du premier versement d’une indemnité du diffuseur à
 des tiers. La date la plus précoce est déterminante.
 
+16
+17
+
+Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
+Introduit par le ch. I de l’O du DETEC du 12 avril 2010, en vigueur depuis le 1er mai 2010
+(RO 2010 1505).
+
+9
+
+784.401.11
+
+Télécommunications
+
 Chapitre 4
-Art. 15
 
 Publication des résultats des études d’audience
+
+Art. 15
+
 Données relatives à la réception
 (art. 74, al. 2, let. a, ORTV)
 
@@ -461,13 +685,7 @@ pour quelles combinaisons d’unités de mesures et de caractéristiques.
 
 télévision doit également être indiquée.
 
-7
-
-784.401.11
-
 Chapitre 5
-
-Télécommunications
 
 Evénements d’importance majeure pour la société
 
@@ -478,30 +696,36 @@ Art. 17
 
 permanent du Conseil de l’Europe.
 
+10
+
+Radio et télévision - O du DETEC
+
 Chapitre 6
+
+784.401.11
 
 Entrée en vigueur
 
 Art. 18
 La présente ordonnance entre en vigueur le 1er novembre 2007.
 
-Disposition transitoire de la modification du 16 septembre 200911
+Disposition transitoire de la modification du 16 septembre 200918
 Un diffuseur titulaire d’une concession selon l’art. 10, al. 1 et 3, de la loi fédérale du
-21 juin 1991 sur la radio et la télévision12 a droit à une contribution visée à l’art. 57,
+21 juin 1991 sur la radio et la télévision19 a droit à une contribution visée à l’art. 57,
 al. 1, LRTV lorsque la diffusion du programme et le transport du signal vers l’émetteur engendrent des coûts d’exploitation annuels supérieurs à 0,75 franc par personne
 desservie, âgée de 15 ans au moins.
 
-11
-12
-
-8
+18
+19
 
 RO 2009 4737
 RO 1992 601
 
+11
+
 784.401.11
 
-Radio et télévision - O du DETEC
+Télécommunications
 
 Annexe 1
 (art. 16, al. 4)
@@ -563,17 +787,17 @@ Pénétration quotidienne en %
 Utilisation
 en minutes
 
+12
+
 Jours de la semai- Total personnes/sexe/âge (5 groupes)/
 ne: détail/
 formation terminée (4 groupes)/total
 lun–ven/sam–dim/ foyers
 lun–dim
 
-9
-
 784.401.11
 
-Télécommunications
+Radio et télévision - O du DETEC
 
 3. Radio (mesure)
 Unité de mesure
@@ -608,8 +832,6 @@ Pénétration quotidienne en %
 Utilisation
 en minutes
 
-10
-
 Jours de la semai- Total personnes/sexe/âge (5 groupes)/
 ne: détail/
 formation terminée (4 groupes)/total
@@ -617,9 +839,12 @@ lun–ven/
 ménages
 sam–dim/lun–dim
 
-Radio et télévision - O du DETEC
+13
 
 784.401.11
+
+Télécommunications
+
 Annexe 2
 (art. 17, al. 1)
 
@@ -648,7 +873,7 @@ Finale de la Coupe suisse de football
 –
 
 Matchs de la finale des championnats européens des clubs (Champions
-League, Coupe UEFA)13 en cas de participation de clubs suisses
+League, Coupe UEFA)20 en cas de participation de clubs suisses
 
 3. Hockey sur glace
 –
@@ -684,7 +909,9 @@ Fed Cup (finale en cas de participation de la Suisse)
 
 6. Ski alpin
 
-13
+20
+
+14
 
 –
 
@@ -696,9 +923,10 @@ Championnat du monde de ski alpin
 
 Actuellement «UEFA Europa League».
 
-11
+Radio et télévision - O du DETEC
 
 784.401.11
+
 7. Cyclisme
 –
 
@@ -706,6 +934,10 @@ Tour de Suisse
 
 8. Fête fédérale de lutte et de jeux alpestres
 
-12
+15
+
+784.401.11
+
+16
 
 Télécommunications
