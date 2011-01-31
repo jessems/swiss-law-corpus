@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111.1"
 title: "Arrêté fixant les normes applicables en matière d'aide sociale"
 lang: "fr"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/49266/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/49268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9297"
 format: "pdf"
 ---
@@ -47,7 +47,6 @@ envers des tiers tenus à lui fournir des prestations.
 1
 
 850.111.1
-
 SECTION 2 : Couverture des besoins de base
 Forfait pour
 l'entretien
@@ -66,16 +65,37 @@ Art. 4 1 Le forfait mensuel pour l'entretien est déterminé en fonction du
 nombre de personnes faisant ménage commun.
 2
 
-Les montants forfaitaires sont les suivants :
+Les montants forfaitaires sont les suivants4) :
 
 Nombre de personnes dans le ménage
 1 personne
+
+977.-
+
 2 personnes
+
+1 495.-
+
 3 personnes
+
+1 818.-
+
 4 personnes
+
+2 090.-
+
 5 personnes
+
+2 364.-
+
 6 personnes
+
+2 638.-
+
 7 personnes
+
+2 912.-
+
 par personne supplémentaire
 c) Réduction et
 suppression des
@@ -83,7 +103,8 @@ prestations
 
 Forfait mensuel
 Francs
-960.1 469.1 786.2 054.2 323.2 592.2 861.269.-
+
+274.-
 
 Art. 5 1 Lorsque le comportement du bénéficiaire justifie une réduction des
 prestations, le forfait pour l'entretien peut être réduit de 15 % au maximum.
@@ -106,11 +127,13 @@ les chaussures, le coiffeur, l'argent de poche, etc., en lieu et place du forfai
 pour l'entretien. Ce montant est de 255 francs.
 2
 
-Pour les requérants incarcérés dans une prison jurassienne, le montant
-forfaitaire est de 150 francs.
+850.111.1
+
 2
 
-850.111.1
+Pour les requérants incarcérés dans une prison jurassienne, le montant
+forfaitaire est de 150 francs.
+
 3
 
 En cas d'activité professionnelle ou occupationnelle, d'éventuels frais de
@@ -135,7 +158,7 @@ base
 
 Art. 8 Pour l’assurance obligatoire des soins, les bénéficiaires de l’aide
 sociale ont droit à la réduction totale des primes (art. 10, lettre b, de
-l’ordonnance concernant la réduction des primes dans l’assurance-maladie2).
+l’ordonnance concernant la réduction des primes dans l’assurance-maladie2)).
 
 b) Participations
 et franchise
@@ -168,16 +191,16 @@ circonstancielles
 Art. 12 Les prestations circonstancielles sont versées en raison de besoins
 particuliers en rapport avec la situation économique et familiale du bénéficiaire.
 
+3
+
+850.111.1
+
 1. Montant pour
 les repas à
 l'extérieur
 
 Art. 13 Le montant supplémentaire alloué pour les repas qui ne peuvent être
 pris à domicile est de 8 francs par repas principal.
-
-3
-
-850.111.1
 
 2. Frais de
 déplacement
@@ -230,13 +253,13 @@ a) l'entretien pour le mois suivant le départ conformément au montant versé
 jusque-là, sous déduction des frais de l'ancien logement;
 b) les frais de déménagement;
 c) le premier loyer mensuel au nouveau domicile;
+4
+
+850.111.1
 d) les articles d’aménagement du nouveau logement immédiatement
 indispensables;
 e) à titre exceptionnel, la prise en charge de la garantie de loyer du nouveau
 logement exigible avant le déménagement.
-4
-
-850.111.1
 2
 
 L’autorité d’aide sociale vérifie si le nouveau loyer est agréé par l'autorité
@@ -291,15 +314,15 @@ d'insertion, tels que notamment frais de déplacement, frais de garde des
 enfants et toutes autres dépenses indispensables à la bonne réalisation de la
 mesure sont pris en considération.
 
+5
+
+850.111.1
+
 8. Frais
 funéraires
 
 Art. 21 Afin de garantir des funérailles décentes au bénéficiaire, il peut être
 alloué un montant maximum de 4 000 francs.
-
-5
-
-850.111.1
 
 Supplément
 d'intégration
@@ -357,6 +380,11 @@ d'incitation
 Art. 25 1 La personne qui participe à une mesure d'insertion touche, en sus du
 montant maximum de l'aide matérielle auquel elle a droit, le supplément
 d'intégration prévu à l'article 22, alinéa 2.
+
+6
+
+850.111.1
+
 2
 
 Lorsque le bénéficiaire cesse son activité en raison de maladie ou d'accident
@@ -366,10 +394,6 @@ supprimé après 15 jours consécutifs d'inactivité.
 
 Lorsque le bénéficiaire cesse volontairement son activité, le montant incitatif
 est suspendu ou supprimé avec effet immédiat.
-6
-
-850.111.1
-
 4
 
 Lorsque le montant forfaitaire incitatif est indûment perçu, il est sujet à
@@ -420,6 +444,11 @@ Art. 29 1 Si l'unité d'assistance comprend un ou plusieurs mineurs, les
 revenus réalisés par eux ne sont pris en considération qu'à concurrence des
 frais qu'ils occasionnent personnellement et inscrits au budget de l'aide
 matérielle de l'unité.
+
+7
+
+850.111.1
+
 2
 
 Les prestations périodiques destinées à l'entretien des enfants, telles que les
@@ -428,11 +457,6 @@ sociales doivent être utilisées pour l'entretien des enfants, de même que, da
 les limites de l'article 320, alinéa 1, du Code civil suisse3), les versements en
 capital, dommages-intérêts et autres prestations semblables appartenant aux
 enfants.
-
-7
-
-850.111.1
-
 3
 
 Si les apports périodiques des enfants sont supérieurs à leurs parts de frais
@@ -485,6 +509,10 @@ Art. 34 1 Le parent en ligne directe ascendante ou descendante avec le
 bénéficiaire est tenu de fournir des aliments à ce dernier s'il dispose d'un
 revenu annuel déterminant supérieur à 60 000 francs pour une personne
 seule, et à 80 000 francs pour une personne mariée.
+
+8
+
+850.111.1
 2
 
 Les montants ci-dessus sont augmentés de 10 000 francs par enfant mineur
@@ -493,10 +521,6 @@ ou en formation à charge.
 
 Le revenu déterminant se calcule en additionnant le revenu imposable et la
 part de la fortune imposable convertie en revenu.
-
-8
-
-850.111.1
 4
 
 Un montant de 100 000 francs pour une personne seule, de 150 000 francs
@@ -554,20 +578,18 @@ Art. 36 1 Pour un enfant ne présentant pas de difficultés particulières plac�
 dans une famille d'accueil sans formation en éducation spécialisée, le montant
 admis à la répartition des dépenses de l'action sociale s'élève à 1 000 francs
 par mois.
-2
-
-Un supplément éducatif de 300 francs par mois est octroyé pour chaque
-enfant.
-
-3
-
-Si des motifs particuliers dûment établis justifient une prise en charge plus
-lourde, le supplément éducatif de 300 francs peut être doublé.
 
 9
 
 850.111.1
+2
 
+Un supplément éducatif de 300 francs par mois est octroyé pour chaque
+enfant.
+3
+
+Si des motifs particuliers dûment établis justifient une prise en charge plus
+lourde, le supplément éducatif de 300 francs peut être doublé.
 b) Placement
 dans une famille
 spécialisée
@@ -637,9 +659,16 @@ Le chancelier : Sigismond Jacquod
 1)
 2)
 3)
+4)
 
 RSJU 850.1
 RSJU 832.115
 RS 210
+Nouveaux montants selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur depuis le 1er
+février 2011
 
 11
+
+850.111.1
+
+12
