@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/173"
 title: "Ordinanza del DFI del 27 marzo 2002 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG)"
 short: "OSG"
 lang: "it"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20090801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20090801-it-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/173/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-173-20110201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la sicurezza dei giocattoli
 817.044.1
 
 (Ordinanza sui giocattoli, OSG)
-del 27 marzo 2002 (Stato 1° agosto 2009)
+del 27 marzo 2002 (Stato 1° febbraio 2011)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 31 capoverso 5 e 43 capoverso 3 dell’ordinanza del
@@ -288,11 +288,17 @@ I giocattoli che contengono o consistono di uno o più magneti o componenti magn
 (giocattoli magnetici) possono essere consegnati ai consumatori secondo il diritto
 anteriore fino al 31 luglio 2010.
 
+Disposizione transitoria della modifica del 13 gennaio 201114
+I giocattoli non conformi all’allegato 4 nella versione modificata del 13 gennaio 2011
+della presente ordinanza possono essere fabbricati, importati e consegnati ai consumatori secondo il diritto anteriore fino al 1° agosto 2011.
+
 12
 13
+14
 
 RU 2008 4647
 RU 2009 3575
+RU 2011 303
 
 5
 
@@ -304,7 +310,7 @@ Allegato 1
 (art. 1)
 
 Prodotti che non valgono come giocattoli
-ai sensi dell’articolo 43 capoverso 1 ODerr14
+ai sensi dell’articolo 43 capoverso 1 ODerr15
 1.
 
 decorazioni natalizie;
@@ -343,7 +349,7 @@ puzzle di oltre 500 pezzi, senza modello, destinati agli specialisti;
 
 armi ad aria compressa;
 
-10. fuochi d’artificio, compresi gli inneschi a percussione15;
+10. fuochi d’artificio, compresi gli inneschi a percussione16;
 11. fionde e lanciasassi;
 12. giochi con freccette a punte metalliche;
 13. forni elettrici, ferri da stiro e altri prodotti funzionali alimentati con tensione
@@ -358,8 +364,8 @@ superiore a 24 volt;
 20. imitazioni fedeli di armi da fuoco reali;
 21. bigiotteria per bambini.
 
-14
 15
+16
 
 6
 
@@ -371,7 +377,7 @@ Ad eccezione degli inneschi a percussione destinati specialmente ai giocattoli.
 
 Giocattoli
 
-Allegato 216
+Allegato 217
 (art. 3 e 7 cpv. 1, 4 e 6)
 
 Requisiti essenziali di sicurezza per giocattoli
@@ -406,7 +412,7 @@ Rischi particolari
 
 1. Proprietà fisiche
 
-16
+17
 
 a.
 
@@ -526,9 +532,9 @@ da formare miscele di aria-vapore infiammabili o esplosive.
 
 3. Requisiti chimici
 
-17
-
 18
+
+19
 
 a.
 
@@ -540,21 +546,21 @@ b.
 La tolleranza biologica giornaliera delle sostanze qui di seguito elencate
 relativa all’utilizzazione di giocattoli non deve oltrepassare i seguenti limiti:
 – 0,2
-μg di antimonio;
+g di antimonio;
 – 0,1
-μg di arsenico;
+g di arsenico;
 – 25,0
-μg di bario;
+g di bario;
 – 0,6
-μg di cadmio;
+g di cadmio;
 – 0,3
-μg di cromo;
+g di cromo;
 – 0,7
-μg di piombo;
+g di piombo;
 – 0,5
-μg di mercurio;
+g di mercurio;
 – 5,0
-μg di selenio.
+g di selenio.
 
 c.
 
@@ -576,8 +582,8 @@ e.
 f.
 
 I giocattoli non devono contenere sostanze o preparati pericolosi ai sensi
-dell’articolo 2 capoverso 2 della direttiva 67/548/CEE del 27 giugno 196717 e
-dell’articolo 3 della direttiva 99/45/CE del 31 maggio 199918 in quantità che
+dell’articolo 2 capoverso 2 della direttiva 67/548/CEE del 27 giugno 196718 e
+dell’articolo 3 della direttiva 99/45/CE del 31 maggio 199919 in quantità che
 possano nuocere alla salute dei bambini che li usano. L’UFSP può autorizzare
 l’impiego di maggiori quantità di tali sostanze o preparati, qualora ciò si renda
 GU L 196 del 16 ago. 1967, p. 1, modificata l’ultima volta dalla direttiva 2001/59/CE del
@@ -603,16 +609,16 @@ indispensabile al funzionamento di un giocattolo. Esso limita nel tempo
 l’autorizzazione e la pubblica nel Foglio ufficiale svizzero di commercio.
 g.
 
-Sono fatte salve le prescrizioni dell’ordinanza del 18 maggio 200519 sulla
+Sono fatte salve le prescrizioni dell’ordinanza del 18 maggio 200520 sulla
 riduzione dei rischi inerenti ai prodotti chimici.
 
-h.20 I giocattoli non devono contenere più dello 0,1 per cento in massa (valore
+h.21 I giocattoli non devono contenere più dello 0,1 per cento in massa (valore
 limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di
-bis(2-etilesile) (DEHP21), ftalato di dibutile (DBP22) e ftalato di butilbenzile
-(BBP23).
-i.24 I giocattli che possono essere messi in bocca dai bambini non devono contenere più dello 0,1 per cento in massa (valore limite addizionato) dei seguenti
-esteri dell’acido ftalico: ftalato di diisononile (DINP25), ftalato di diisodecile
-(DIDP26) e ftalato di diottile (DNOP27).
+bis(2-etilesile) (DEHP22), ftalato di dibutile (DBP23) e ftalato di butilbenzile
+(BBP24).
+i.25 I giocattli che possono essere messi in bocca dai bambini non devono contenere più dello 0,1 per cento in massa (valore limite addizionato) dei seguenti
+esteri dell’acido ftalico: ftalato di diisononile (DINP26), ftalato di diisodecile
+(DIDP27) e ftalato di diottile (DNOP28).
 4. Proprietà elettriche e termiche
 a.
 
@@ -634,7 +640,7 @@ accessibili.
 
 d.
 
-Per il resto si applicano le disposizioni dell’ordinanza del 9 aprile 199728 sui
+Per il resto si applicano le disposizioni dell’ordinanza del 9 aprile 199729 sui
 prodotti elettrici a bassa tensione.
 
 5. Igiene
@@ -642,8 +648,7 @@ I giocattoli devono essere progettati e fabbricati in modo da evitare pericoli d
 6. Radioattività
 I giocattoli non devono contenere nuclidi o sostanze radioattive sotto forme o
 proporzioni che possono nuocere alla salute del bambino. Oltre a ciò sono applicabili
-le disposizioni dell’ordinanza del 22 giugno 199429 sulla radioprotezione.
-19
+le disposizioni dell’ordinanza del 22 giugno 199430 sulla radioprotezione.
 20
 21
 22
@@ -654,6 +659,7 @@ le disposizioni dell’ordinanza del 22 giugno 199429 sulla radioprotezione.
 27
 28
 29
+30
 
 10
 
@@ -673,7 +679,7 @@ RS 814.501
 
 Giocattoli
 
-Allegato 330
+Allegato 331
 (art. 3)
 
 Etichettatura
@@ -692,6 +698,12 @@ Nel caso di giocattoli di piccole dimensioni e di giocattoli composti da
 elementi di piccole dimensioni, queste indicazioni possono essere apposte su
 un’etichetta o su un foglio informativo. Occorre richiamare l’attenzione
 sull’utilità di conservare l’etichetta o il foglio informativo.
+
+c.
+
+Le avvertenze e le modalità d’uso devono essere redatte almeno nelle lingue
+ufficiali del luogo in cui il giocattolo è immesso in commercio. Possono
+essere sostituite da pittogrammi internazionalmente usati.
 
 II.
 
@@ -715,15 +727,26 @@ c.
 Le avvertenze e le modalità d’uso devono essere redatte nelle tre lingue ufficiali. Possono essere sostituite da pittogrammi internazionalmente usati.
 
 2. Giocattoli non destinati a bambini di età inferiore ai 36 mesi
-
-30
-
 a.
+
+31
 
 I giocattoli non destinati a bambini di età inferiore ai 36 mesi devono recare
 un’avvertenza come «pericolosi per bambini di età inferiore ai 36 mesi» o
 «non indicato per bambini di età inferiore ai tre anni» o un corrispondente
 pittogramma internazionalmente usato.
+
+Aggiornato dal n. II 4 dell’O del DFI del 28 giu. 2005 concernente l’abrogazione e la
+modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici
+(RU 2005 3389), dal n. II cpv. 2 dell’O del DFI del 23 nov. 2005 (RU 2005 6585), dal n. I
+dell’O dell’UFSP del 7 ott. 2008 (RU 2008 4647), dai n. I cpv. 1 delle O dell’UFSP del
+13 lug. 2009 (RU 2009 3575) e del 13 gen. 2011, in vigore dal 1° feb. 2011 (RU 2011 303).
+
+11
+
+817.044.1
+
+Derrate alimentari e oggetti d'uso
 
 b.
 
@@ -731,18 +754,7 @@ L’avvertenza di cui alla lettera a deve essere completata da un’indicazione 
 rischi che motivano questa esclusione. Tale indicazione può anche risultare
 dalle istruzioni per l’uso.
 
-Aggiornato dal n. II 4 dell’O del DFI del 28 giu. 2005 concernente l’abrogazione e la
-modifica di ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici
-(RU 2005 3389), dal n. II cpv. 2 dell’O del DFI del 23 nov. 2005 (RU 2005 6585), dal n. I
-dell’O dell’UFSP del 7 ott. 2008 (RU 2008 4647) e dal n. I cpv. 1 dell’O dell’UFSP del
-13 lug. 2009, con effetto dal 1° ago. 2009 (RU 2009 3575).
-
-11
-
-817.044.1
 c.
-
-Derrate alimentari e oggetti d'uso
 
 La lettera a non si applica ai giocattoli le cui funzioni, dimensioni, caratteristiche e proprietà o altri elementi ne escludono manifestamente la destinazione ai bambini di età inferiore ai 36 mesi.
 
@@ -802,12 +814,15 @@ devono contenere le seguenti indicazioni:
 – le precauzioni da adottare;
 – una descrizione dei rischi legati all’utilizzazione del giocattolo;
 – le prime cure urgenti in caso di incidenti gravi;
-– un’avvertenza precisante che tali giocattoli devono essere tenuti lontani
-dalla portata dei bambini piccoli.
 
 Giocattoli
 
 817.044.1
+
+–
+
+un’avvertenza precisante che tali giocattoli devono essere tenuti lontani
+dalla portata dei bambini piccoli.
 
 b.
 
@@ -845,89 +860,128 @@ tocca il fondo e sotto sorveglianza».
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 431
+Allegato 432
 (art. 4 e 8a cpv. 2)
 
-Norme tecniche per la sicurezza dei giocattoli32
+Norme tecniche per la sicurezza dei giocattoli33
 Numero
 
 Titolo
 
-EN 71-1:2005+A8:2009
+EN 71-1:2005+A9:2009
 
 Sicurezza dei giocattoli – Parte 1: Proprietà
-2009/C 99/04
 meccaniche e fisichea)
-a) Nel caso dei giocattoli a proiettile muniti di
-2008/C 237/13
-ventosa come area di impatto, il requisito
-di cui al punto 7.17.1 (b) in base al quale la prova
-di trazione viene eseguita conforme-mente al
-punto 8.4.2.3., non copre il rischio
+
+Riferimenti
+Gazzetta Ufficiale
+CE
+
+GU C 236
+dell’1.9.2010,
+pag. 3
+a) Nel caso di giocattoli a proiettile muniti
+GU L 96
+di ventosa come area di impatto, il requisito
+dell’11.4.2007,
+pag. 18
+di cui al punto 7.17.1 (b) in base al quale la
+prova di trazione viene eseguita conformemente
+al punto 8.4.2.3., non copre il rischio
 di asfissia che presentano tali giocattoli.
-Sicurezza dei giocattoli – Parte 2:
-2008/C 237/13
-Infiammabilità
-
 EN 71-2:2006+A1:2007
-
-EN 71-3:1994
+Sicurezza dei giocattoli – Parte 2: InfiamGU C 236
+mabilità
+dell’1.9.2010,
+pag. 3
 Sicurezza dei giocattoli – Parte 3: Migrazione
-con corrigendum AC:2002, di certi elementi
+GU C 236
+EN 71-3:1994
+dell’1.9.2010,
+con corrigendum AC:2002, di alcuni elementi
+pag. 3
 emendamento A1:2000
 e corrigendum AC:2000
-EN 71-4:1990
-Sicurezza dei giocattoli – Parte 4: Valigette
-con emendamenti A1:1998, per esperimenti chimici e attività connesse
-A2:2003 e A3:2007
+EN 71-4:2009
+Sicurezza dei giocattoli – Parte 4: Set
+GU C 236
+sperimentali per chimica e attività connesse
+dell’1.9.2010,
+pag. 3
 EN 71-5:1993
-Sicurezza dei giocattoli – Parte 5: Giochi chimici
-con emendamento
-(set), escluse valigette per esperimenti chimici
-A1:2006
-EN 71-6:1994
-Sicurezza dei giocattoli – Parte 6: Simbolo
-grafico per l’etichettatura di avvertenze sull’età
+Sicurezza dei giocattoli – Parte 5: Giochi
+GU C 236
+con emendamenti A1:2006 chimici (set), esclusi i set sperimentali per
+dell’1.9.2010,
+pag. 3
+e A2:2009
+chimica
 EN 71-7:2002
-Sicurezza dei giocattoli – Parte 7: Pitture a dito
-–Requisiti e metodi di prova
-EN 71-8:2003
+Sicurezza dei giocattoli – Parte 7: Pitture
+GU C 236
+a dito – Requisiti e metodi di prova
+dell’1.9.2010,
+pag. 3
+GU C 236
+EN 71-8:2003+A4:2009
 Sicurezza dei giocattoli – Parte 8: Altalene,
-con emendamenti
-scivoli e altri giocattoli simili per uso domestico
-A1:2006 e A2:2005
-all’aperto e in casa
-EN 62115:2005
-Sicurezza dei giocattoli elettrici (IEC 62115
-con emendamento A1:2004 [modificato])
-
-31
-
+dell’1.9.2010,
+scivoli e giocattoli di attività similari ad uso
+pag. 3
+familiare per interno ed esternob)
+b) Nella norma EN 71-8:2003+A4:2009 sono
+GU C 236
+stati soppressi i requisiti relativi al rischio
+dell’1.9.2010,
+pag. 3
+di lesione causato dall’impatto con elementi
+di altalena. In assenza di tali requisiti e
+di un metodo di prova appropriato, si presume
+che le altalene siano conformi ai requisiti
+essenziali di sicurezza solo se un organismo
 32
+
+33
 
 14
 
+Introdotto dal n. II cpv. 3 dell’O del DFI del 23 nov. 2005 (RU 2005 6585). Nuovo testo
+giusta il n. I cpv. 2 dell’O dell’UFSP del 13 gen. 2011, in vigore dal 1° feb. 2011
+(RU 2011 303). Vedi anche le disp. trans. di detta mod. qui avanti.
+I testi delle presenti norme, escluse quelle elettrotecniche, possono essere ottenuti presso il
+Centro svizzero d’informazione sulle norme tecniche (switec), Bürglistrasse 29,
+8400 Winterthur; www.snv.ch.
+Le norme elettrotecniche sono ottenibili presso l’Associazione svizzera degli
+elettrotecnici (ASE), Vendita norme e stampati, Luppmenstrasse 1, 8320 Fehraltdorf;
+www. electrosuisse.ch).
+
+817.044.1
+
+Giocattoli
+
+Numero
+
+EN 62115:2005
+
+Titolo
+
 Riferimenti
-Gazzetta ufficiale
+Gazzetta Ufficiale
 CE
 
-2006/C 258/07
+di valutazione della conformità autorizzato ha
+rilasciato, prima della loro immissione sul
+mercato, un certificato di omologazione.
+Sicurezza dei giocattoli elettrici
+GU C 236
+(IEC 62115 + A1:2004 [modificato])
+dell’1.9.2010,
+pag. 3
 
-2007/C 232/11
-2005/C 188/02
-2006/C 258/07
-2005/C 188/02
-2005/C 188/02
-2006/C 258/07
-(pendente)
-2006/C 56/03
+15
 
-Introdotto dal n. II cpv. 3 dell’O del DFI del 23 nov. 2005 (RU 2005 6585). Nuovo testo
-giusta il n. II dell’O dell’UFSP del 7 ott. 2008 (RU 2008 4647 4941) e dal n. I cpv. 2 dell’O
-dell’UFSP del 13 lug. 2009, in vigore dal 1° ago. 2009 (RU 2009 3575).
-I testi delle presenti norme, escluse quelle elettrotecniche, possono essere ottenuti presso
-il Centro svizzero d’informazione sulle norme tecniche (switec), Bürglistrasse 29,
-8400 Winterthur (telefono: 052 224 54 54; www.snv.ch). Le norme elettrotecniche sono
-ottenibili presso l’Associazione svizzera degli elettrotecnici (ASE),
-Vendita norme e stampati, Luppmenstrasse 1, 8320 Fehraltdorf
-(telefono: 044 956 11 65/66; www. electrosuisse.ch).
+817.044.1
+
+16
+
+Derrate alimentari e oggetti d'uso
