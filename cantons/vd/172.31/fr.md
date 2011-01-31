@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.31"
 title: "LOI sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131199/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/131218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23321"
 format: "pdf"
 ---
 
-Adopté le 12.11.2001, entrée en vigueur le 01.01.2003 - Etat au 01.01.2009 (en vigueur)
+Adopté le 12.11.2001, entrée en vigueur le 01.01.2003 - Etat au 01.02.2011 (en vigueur)
 
 LOI
 sur le personnel de l'Etat de Vaud
@@ -68,6 +68,8 @@ c.
 d.
 e.
 f.
+Art. 5
+1
 
 le Conseil d'Etat et, pour les fonctions judiciaires le Tribunal cantonal et le Tribunal administratif ;
 le Service du personnel ;
@@ -75,13 +77,11 @@ la Commission paritaire ;
 les Commissions du personnel ;
 le Tribunal de prud'hommes de l'Administration cantonale ;
 l'Organe de conciliation et d'arbitrage.
-
-Art. 5
-
 Conseil d'Etat
 a) Politique du personnel
-1
+
 Le Conseil d'Etat définit la politique du personnel.
+
 2
 
 Celle-ci a notamment pour but de créer des conditions de travail adéquates pour favoriser l'engagement de collaborateurs
@@ -92,20 +92,22 @@ mobilité professionnelle dans l'optique d'assurer des prestations efficaces et 
 Le Conseil d'Etat prend les mesures nécessaires à la protection de la santé et de la personnalité des collaborateurs, en
 particulier par des dispositions de lutte contre le harcèlement Aet le mobbing. Il définit les mesures propres à garantir
 l'égalité de traitement et l'égalité des chances entre femmes et hommes.
-b) Compétence résiduelle
+
+172.31
 Art. 6
+
+L. personnel de l'Etat
+
+b) Compétence résiduelle
+
 1
+
 En plus de celles qui lui sont expressément attribuées par la présente loi, le Conseil d'Etat exerce toutes les compétences
 qui ne relèvent pas formellement d'une autre autorité.
 2
 
 Sur des objets particuliers, il peut déléguer sa compétence aux chefs de département, aux chefs de service ou au Service
 du personnel.
-
-172.31
-
-L. personnel de l'Etat
-
 Art. 7
 Tribunal cantonal et Tribunal administratif
 1
@@ -140,7 +142,9 @@ Art. 9
 
 Commission paritaire
 a) Composition
+
 1
+
 La Commission paritaire (ci-après : COPAR) comprend treize membres, dont douze sont nommés dès le début et pour la
 durée de la législature par le Conseil d'Etat après son renouvellement. Les membres peuvent être reconduits.
 2
@@ -152,17 +156,22 @@ suppléants ; les associations du personnel reconnues désignent six membres et 
 
 Les modalités de fonctionnement, ainsi que la procédure devant la COPAR, sont précisées par voie de règlement A.
 
-b) Compétences
 Art. 10
 1
+
+b) Compétences
+
 La COPAR :
 a. rend une décision sur recours lorsque la présente loi lui attribue cette compétence;
 b. se prononce sur tout objet que le Conseil d'Etat ou les associations du personnel lui soumettent pour avis.
+
 Art. 11
 
 Commissions du personnel
 a) Principe
+
 1
+
 Dans chaque département, grand service ou entité administrative, les collaborateurs peuvent constituer une commission du
 personnel.
 2
@@ -173,14 +182,22 @@ ainsi que de la hiérarchie.
 
 Un règlement Adéfinit le mode de désignation des membres des commissions du personnel, leur composition et leur
 fonctionnement. Il précise les moyens matériels dont elles disposent et les décharges qui sont accordées à leurs membres.
-b) Compétences
+
+Engagement, statut, rapports de service personnel de l'Etat
+
 Art. 12
 1
+
+172.31
+
+b) Compétences
+
 La commission du personnel a notamment pour tâches de :
 a. se prononcer spontanément ou sur demande sur tout objet qui concerne le personnel ou la marche du
 département, du grand service ou de l'entité administrative;
 b. assister le collaborateur auprès de l'autorité compétente;
 c. soumettre à l'autorité compétente des propositions d'amélioration des conditions de travail.
+
 Art. 13
 Les associations du personnel
 1
@@ -194,22 +211,24 @@ dispositions différentes.
 
 Il leur octroie des moyens, notamment sous forme de décharges, qu'il détermine après discussion avec elles.
 
-Engagement, statut, rapports de service personnel de l'Etat
-
-172.31
-
 Art. 14
 
 Tribunal de prud'hommes de l'Administration cantonale
 a) Compétences
+
 1
+
 Sauf dispositions contraires de la présente loi ou des lois spéciales, le Tribunal de prud'hommes de l'Administration
 cantonale (ci-après : le Tribunal A) connaît, à l'exclusion de toute autre juridiction, de toute contestation relative à
 l'application de la présente loi, ainsi que de la loi fédérale sur l'égalité entre femmes et hommes (Leg B).
-b) Composition et organisation 2
 Art. 15
+
+b) Composition et organisation 2
+
 1
+
 Le Tribunal a son siège à Lausanne.
+
 2
 
 Il est formé :
@@ -256,10 +275,14 @@ La loi d'organisation judiciaire est applicable.
 
 Un règlement Bprécise les modalités de fonctionnement et d'organisation.
 
-c) Procédure 4
 Art. 16
+
+c) Procédure 4
+
 1
+
 La procédure est régie par les articles 103 et suivants du code de droit privé judiciaire vaudois A.
+
 2
 
 Le for de l'action est à Lausanne.
@@ -277,10 +300,14 @@ La loi fédérale sur l'égalité entre femmes et hommes Best réservée.
 
 Il n'y a pas de féries annuelles dans les contestations prévues à l'article 14.
 
+172.31
+
+L. personnel de l'Etat
+
 6
 
 La procédure est gratuite lorsque la valeur litigieuse est inférieure à Fr. 30'000.–. L'article 108 du Code de procédure
-civile suisse (CPC) Cest applicable.
+civile suisse (CPC)Aest applicable.
 7
 
 Lorsque la valeur litigieuse excède Fr. 30'000.–, les parties avancent la totalité des frais d'administration des preuves et de
@@ -298,11 +325,9 @@ La valeur litigieuse se détermine conformément aux articles 91 à 94 du CPC.
 L'Etat est représenté par l'autorité dont la décision est contestée ou par celle qu'il désigne.
 
 Chapitre III
-
-Engagements et transferts
-
 SECTION I
 
+Engagements et transferts
 ENGAGEMENTS
 
 Art. 17
@@ -322,11 +347,7 @@ Autorités d'engagement
 1
 Le Conseil d'Etat engage les chefs de service, ainsi que les personnes appelées à occuper des fonctions dirigeantes ou
 exposées dont il arrête la liste.
-
-172.31
 2
-
-L. personnel de l'Etat
 
 Les services sont compétents pour les autres fonctions. Un règlement fixe le détail.
 
@@ -350,14 +371,14 @@ mois le temps d'essai.
 Un entretien d'appréciation a lieu au cours de cette période.
 
 SECTION II
-
-TRANSFERTS
-
 Art. 21
 
+TRANSFERTS
 Transferts
 a) Principes
+
 1
+
 L'autorité d'engagement peut charger le collaborateur d'autres tâches répondant à ses aptitudes ou convenir avec lui d'un
 transfert ou le transférer :
 a. par entente réciproque, notamment lorsque le collaborateur le demande ou que le transfert s'inscrit dans un plan
@@ -369,21 +390,26 @@ c. lorsque l'organisation du travail et les besoins du service l'exigent.
 
 En principe, les transferts dans le cadre de l'application des lettres b et c n'entraînent pas de diminution de salaire.
 
-b) Procédures
 Art. 22
+
+b) Procédures
+
 1
+
 En cas de transfert au sens de l'article 21, lettre a, un nouveau contrat est conclu. En règle générale, le collaborateur n'est
 pas soumis à un nouveau temps d'essai.
 2
 
 Le transfert au sens de l'article 21, lettres b et c fait l'objet d'une décision.
 
+Engagement, statut, rapports de service personnel de l'Etat
+
 Chapitre IV
-
-Droits des collaborateurs
-
 SECTION I
 
+172.31
+
+Droits des collaborateurs
 SALAIRE ET PRIMES
 
 Art. 23
@@ -427,11 +453,6 @@ Art. 26
 Salaire initial et augmentation annuelle
 1
 Le Conseil d'Etat détermine les critères qui président à la fixation du salaire initial.
-
-Engagement, statut, rapports de service personnel de l'Etat
-
-172.31
-
 2
 
 Au début de chaque année civile et après au moins six mois d'activité, le collaborateur obtient une augmentation annuelle
@@ -480,6 +501,11 @@ Assurances sociales
 1
 Les assurances du personnel contre les risques de la vieillesse, du décès, de l'invalidité, de la maladie et de l'accident sont
 régies par les lois et règlements spéciaux en la matière.
+
+172.31
+
+L. personnel de l'Etat
+
 Art. 32
 Allocations familiales
 1
@@ -531,10 +557,7 @@ Les services sont compétents pour accorder un congé de courte durée, notammen
 
 Le Conseil d'Etat peut instaurer des congés prolongés. Un règlement Adétermine les conditions et les modalités d'octroi.
 
-172.31
 SECTION III
-
-L. personnel de l'Etat
 
 ENTRETIEN D'APPRÉCIATION ET FORMATION
 
@@ -576,6 +599,11 @@ Le Conseil d'Etat est compétent pour adopter la convention.
 La convention mentionne l'autorité qui assure le suivi et le contrôle des subventions et définit notamment le mandat du
 CEP, les modalités de facturation des cours et les conditions d'engagement du personnel du CEP. Elle est conclue pour une
 durée minimale de deux ans, mais au maximum pour cinq ans.
+
+Engagement, statut, rapports de service personnel de l'Etat
+
+172.31
+
 Art. 37b 3
 1
 
@@ -634,11 +662,7 @@ Le Conseil d'Etat peut instaurer d'autres congés formation de durée plus impor
 
 Un règlement Adéfinit les modalités et précise l'étendue de ces droits.
 
-Engagement, statut, rapports de service personnel de l'Etat
-
 SECTION IV
-
-172.31
 
 RESPONSABILITÉS CIVILE ET PÉNALE
 
@@ -674,6 +698,11 @@ Art. 43
 Entretien de service
 1
 Le collaborateur peut en tout temps solliciter de son supérieur un entretien de service.
+
+172.31
+
+L. personnel de l'Etat
+
 Art. 44
 Liberté de domicile
 1
@@ -736,11 +765,6 @@ Engagements et devoirs du collaborateur
 1
 Le collaborateur s'engage à fournir des prestations de qualité. Il accomplit ses tâches dans un souci d'efficacité et de
 conscience professionnelle. Il travaille dans un esprit d'entraide et de collaboration.
-
-172.31
-
-L. personnel de l'Etat
-
 2
 
 Le collaborateur doit agir, en toutes circonstances, de manière professionnelle et conformément aux intérêts de l'Etat et du
@@ -767,6 +791,9 @@ Art. 52
 Paix du travail et recours à la grève
 1
 Les collaborateurs et l'Etat respectent la paix du travail.
+
+Engagement, statut, rapports de service personnel de l'Etat
+
 2
 
 La grève est licite aux conditions cumulatives suivantes :
@@ -783,15 +810,17 @@ Les collaborateurs qui s'abstiennent de travailler, dans le respect de l'alinéa
 
 En cas d'irrespect des conditions fixées à l'alinéa 2, le Conseil d'Etat prend les mesures appropriées.
 
+172.31
+
 5
 
 Un service minimum est assuré dans les secteurs où un arrêt de travail mettrait en péril les prestations indispensables à la
 population. Le Conseil d'Etat détermine les secteurs d'activité et prévoit les modalités du service minimum.
 Art. 53
-Organe de conciliation et d'arbitrage
+Organe de conciliation et d'arbitrage 5
 1
-L'organe de conciliation est composé de trois personnes désignées pour quatre ans par le Tribunal cantonal au début de
-chaque législature.
+L'organe de conciliation est composé de trois personnes désignées pour la durée de la législature par le Tribunal cantonal
+au début de chaque législature.
 2
 
 Dès sa saisine, l'organe de conciliation convoque les parties, à savoir les représentants de l'employeur et ceux des
@@ -838,27 +867,31 @@ Invalidité
 1
 Le contrat de travail prend automatiquement fin dès le jour précédant le droit à une prestation d'invalidité totale et
 définitive.
-
-Engagement, statut, rapports de service personnel de l'Etat
-
-172.31
-
 2
 
 En cas d'invalidité partielle, l'autorité d'engagement adapte le contrat de travail. Si le collaborateur n'est plus à même
 d'exercer son activité antérieure, un autre poste correspondant à ses capacités lui est proposé. En cas d'impossibilité, le
 contrat est résilié moyennant le préavis prévu à l'article 59, alinéa 1.
 Art. 58
+1
+
+Pendant le temps d'essai, chaque partie peut résilier librement le contrat moyennant un préavis de sept jours.
+
+Art. 59
+1
 
 Résiliation
 a) Pendant le temps d'essai
-1
-Pendant le temps d'essai, chaque partie peut résilier librement le contrat moyennant un préavis de sept jours.
+
 b) Après le temps d'essai
-Art. 59
-1
+
 Sauf accord différent, le collaborateur ou l'autorité d'engagement peut résilier le contrat moyennant un préavis d'un mois
 pour la fin d'un mois la première année et de trois mois pour la fin d'un mois dès la deuxième année.
+
+172.31
+
+L. personnel de l'Etat
+
 2
 
 Le Conseil d'Etat peut convenir de délais plus longs et de modalités de départ particulières pour certaines catégories de
@@ -938,16 +971,16 @@ Transformation de la nomination en contrat de droit administratif
 Dès l'entrée en vigueur de la présente loi, les personnes nommées en application de la loi du 9 juin 1947 sur le statut
 général des fonctions publiques cantonales, ainsi que celles qui le sont en vertu d'autres dispositions de la législation
 vaudoise, sont engagées par contrat de droit administratif.
-
-172.31
-
-L. personnel de l'Etat
-
 Art. 65
 Modifications législatives ultérieures
 1
 Le Conseil d'Etat soumettra au Grand Conseil, dans un délai d'une année dès l'entrée en vigueur de la présente loi, les
 modifications législatives nécessaires pour adapter les autres dispositions légales relatives au personnel.
+
+Engagement, statut, rapports de service personnel de l'Etat
+
+172.31
+
 Art. 66
 Les procédures statutaires en cours
 1
@@ -1005,12 +1038,12 @@ Entrée en vigueur : 01.01.2003, à l'exception des articles 24, alinéas 1 et 2
 entrés en vigueur le 01.12.2008 (arrêté du 28.11.2008 relatif à la mise en oeuvre de la nouvelle politique salariale de l'Etat
 de Vaud - RSV 172.320.1).
 
+en vigueur
+Etat au 01.02.2011
+
 Tableau des modifications ( LPers-VD )
 
 172.31
-
-en vigueur
-Etat au 01.01.2009
 
 Loi sur le personnel de l'Etat de Vaud (LPers-VD)
 EMPL :
@@ -1047,13 +1080,6 @@ le 01.12.2008 (arrêté du 28.11.2008 relatif à la mise en oeuvre de la nouvell
 
 modif. en
 
-(RA/FAO 2003 880)
-
-ev le 01.01.2004
-
-(RA/FAO 2003 880)
-
-bloc le 17.12.2003
 EMPL :
 03.12.2003 am 5461
 
@@ -1070,6 +1096,14 @@ En vigueur le
 
 Etat
 Abrogation
+
+(RA/FAO 2003 880)
+
+ev le 01.01.2004
+
+(RA/FAO 2003 880)
+
+bloc le 17.12.2003
 
 Alinéa(s)
 
@@ -1122,12 +1156,37 @@ bloc le 17.12.2008
 Actes liés
 Art.
 37a
-37b
-37c
-37d
-37e
 
 Alinéa(s)
+
+Etat
+Introduction
+
+historique
+
+37b
+
+Introduction
+
+historique
+
+37c
+
+Introduction
+
+historique
+
+37d
+
+Introduction
+
+historique
+
+37e
+
+Introduction
+
+historique
 
 172.31-04
 
@@ -1135,20 +1194,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-
 (RA/FAO 26.01.2010)
-
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
@@ -1162,10 +1208,60 @@ Art.
 Alinéa(s)
 1,6,7,9
 
+172.31-05
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 14.12.2010)
+
+historique
+
+ev le 01.02.2011
+
+(RA/FAO 04.02.2011)
+
+bloc le 30.11.2010
+Actes liés
+Art.
+53
+
+Alinéa(s)
+1
+
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+172.31-06
+
+modif. en
+
+(RA/FAO 13.05.2014)
+
+ev le 01.09.2014
+
+(RA/FAO 26.08.2014)
+
+bloc le 29.04.2014
+Actes liés
+Art.
+16
+
+Alinéa(s)
+11
+
+En vigueur le
+
+Etat
+Introduction
 
 historique
 
@@ -1179,15 +1275,16 @@ lien vers acte en vigueur
 
 Loi sur le personnel de l'Etat de Vaud (LPers-VD)
 du 12.11.2001
+
 Art. 5 lien vers article
 Comm. A : Règlement du 09.12.2002 relatif à la gestion des conflits de travail et à la lutte contre le harcèlement
-( RSV 172.31.7)
+(RSV 172.31.7)
 
 Art. 9 lien vers article
-Comm. A : Règlement du 09.12.2002 sur la Commission paritaire ( RSV 172.31.3)
+Comm. A : Règlement du 09.12.2002 sur la Commission paritaire (RSV 172.31.3)
 
 Art. 11 lien vers article
-Comm. A : Règlement du 09.12.2002 sur la Commission paritaire ( RSV 172.31.3)
+Comm. A : Règlement du 09.12.2002 sur la Commission paritaire (RSV 172.31.3)
 
 Art. 14 lien vers article
 Comm. A : Règlement du 09.12.2002 sur le Tribunal des Prud'hommes de l'Administration cantonale ( RSV
@@ -1195,13 +1292,13 @@ Comm. A : Règlement du 09.12.2002 sur le Tribunal des Prud'hommes de l'Administ
 Comm. B : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
 
 Art. 15 lien vers article
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 Comm. B : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
 
 Art. 16 lien vers article
-Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. A : Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 Comm. B : Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
-Comm. C : Code de procédure civile du 14.12.1966 ( RSV 270.11)
 
 Art. 24 lien vers article
 Comm. A : Par arrêté du 09.12.2002, le Conseil d’Etat a réservé l’entrée en vigueur des articles 24,
@@ -1212,6 +1309,7 @@ Comm. A : Par arrêté du 09.12.2002, le Conseil d’Etat a réservé l’entré
 alinéas 1 et 2, 25, alinéa 4 et 26, alinéa 3, 2ème phrase de la présente loi à une date ultérieure.
 
 Art. 26 lien vers article
+
 Comm. A : Par arrêté du 09.12.2002, le Conseil d’Etat a réservé l’entrée en vigueur des articles 24,
 alinéas 1 et 2, 25, alinéa 4 et 26, alinéa 3, 2ème phrase de la présente loi à une date ultérieure.
 
@@ -1219,31 +1317,31 @@ Art. 30 lien vers article
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 
 Art. 35 lien vers article
-Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (
-RSV 172.31.1)
+Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud
+(RSV 172.31.1)
 
 Art. 39 lien vers article
-Comm. A : Règlement du 09.12.2002 sur la formation continue ( RSV 172.31.2)
+Comm. A : Règlement du 09.12.2002 sur la formation continue (RSV 172.31.2)
 
 Art. 40 lien vers article
 Comm. A : Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents ( RSV 170.11)
 
 Art. 45 lien vers article
-Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (
-RSV 172.31.1)
+Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud
+(RSV 172.31.1)
 
 Art. 47 lien vers article
 Comm. A : Code fédéral des obligations du 30.03.1911 (RS 220)
 
 Art. 49 lien vers article
-Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (
-RSV 172.31.1)
+Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud
+(RSV 172.31.1)
 
 Art. 53 lien vers article
-Comm. A : Règlement du 09.12.2002 sur l'organe de conciliation et d'arbitrage ( RSV 172.31.5)
+Comm. A : Règlement du 09.12.2002 sur l'organe de conciliation et d'arbitrage (RSV 172.31.5)
 
 Art. 55 lien vers article
-Comm. A : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
+Comm. A : Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (RSV 172.43)
 
 Art. 60 lien vers article
 Comm. A : Code fédéral des obligations du 30.03.1911 (RS 220)
@@ -1252,5 +1350,6 @@ Art. 61 lien vers article
 Comm. A : Code fédéral des obligations du 30.03.1911 (RS 220)
 
 Art. 68 lien vers article
+
 Comm. A : Voir arrêté du 28.11.2008 relatif à la mise en Å“uvre de la nouvelle politique salariale de l’Etat de
-Vaud ( RSV 172.320.1)
+Vaud (RSV 172.320.1)
