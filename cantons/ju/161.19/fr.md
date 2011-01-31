@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.19"
 title: "Ordonnance concernant les élections communales"
 lang: "fr"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/47659/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/47660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8969"
 format: "pdf"
 ---
@@ -42,8 +42,8 @@ Electeurs
 Art. 2 1 Sont électeurs en matière communale :
 a) les Suisses âgés de dix-huit ans, domiciliés depuis trente jours dans la
 commune;
-b) les étrangers âgés de dix-huit ans, domiciliés dans le Canton depuis dix
-ans et dans la commune depuis trente jours.3)
+b) les étrangers âgés de dix-huit ans et domiciliés en Suisse depuis dix ans,
+dans le Canton depuis un an et dans la commune depuis trente jours.3)16)
 2
 
 Sont électeurs en matière bourgeoise tous les bourgeois domiciliés dans la
@@ -115,8 +115,9 @@ parenté
 Art. 5 1 Ne peuvent faire partie ensemble d'une autorité communale :
 a) les parents du sang et alliés en ligne directe;
 b) les frères ou sœurs, germains, utérins ou consanguins;
-c) les époux, les alliés en ligne collatérale au deuxième degré, ainsi que les
-conjoints de frères ou sœurs.
+c)16) les époux, les partenaires enregistrés, les alliés en ligne collatérale au
+deuxième degré, ainsi que les conjoints ou les partenaires enregistrés de
+frères ou sœurs.
 
 2
 
@@ -137,7 +138,7 @@ concerne le conseil général.
 5
 
 L'exclusion pour cause d'alliance ne cesse pas du fait de la dissolution du
-mariage.
+mariage ou du partenariat enregistré.16)
 6
 
 Le Service des communes peut, pour de justes motifs, autoriser des
@@ -207,14 +208,12 @@ communal.
 
 Temps du scrutin
 
-Art. 93) 1 Le scrutin est ouvert, du vendredi au dimanche, aux heures fixées
-par le conseil communal.
+Art. 93) 1 Les locaux de vote doivent être ouverts le dimanche de 10 à 12
+heures.16)
 2
 
-Il doit être ouvert, au moins, dans les temps suivants :
+Le conseil communal peut en outre fixer l'ouverture dès le vendredi.16)
 
-a) le samedi, pendant une heure;
-b) le dimanche, de 10 à 12 heures.
 3
 
 Le bureau électoral suspend les opérations à l'heure précise fixée et déclare
@@ -232,16 +231,16 @@ Art. 11 1 Pour les élections générales prévues à l'article 21, le Service d
 communes procède à la publication dans le Journal officiel. Dans les autres
 cas, le conseil communal convoque les électeurs par publication dans le
 Journal officiel et selon l'usage local.
+2
+
+La convocation est publiée, au plus tard, dans l'édition du Journal officiel de
+la huitième semaine précédant le jour du scrutin; elle indique le genre,
+l'horaire et le lieu du scrutin et de l'éventuel ballottage.16)
 
 4
 
 161.19
 
-2
-
-La convocation est publiée, au plus tard, dans l'édition du Journal officiel de
-la sixième semaine précédant le jour du scrutin; elle indique le genre, l'horaire
-et le lieu du scrutin et de l'éventuel ballottage.
 Publication des
 listes et actes
 de candidature
@@ -282,9 +281,8 @@ auprès de l'administration communale. Les frais y relatifs sont à la charge de
 personnes ou organisations qui les ont commandés.
 Manière de voter
 
-Art. 143) Le vote à l'urne, à domicile, préalable et par correspondance est
-réglé par les articles 18 à 24 de l'ordonnance d'exécution6) de la loi sur les
-droits politiques.
+Art. 143)16) Le vote à l'urne et par correspondance est réglé par les articles 18
+à 24 de l'ordonnance d'exécution6) de la loi sur les droits politiques.
 Art. 15 à 175)
 
 Secret du vote
@@ -294,9 +292,6 @@ Art. 18 1 Le secret du vote doit être assuré.
 
 …5)
 
-5
-
-161.19
 3
 
 …5)
@@ -306,6 +301,10 @@ Art. 18 1 Le secret du vote doit être assuré.
 …5)
 
 Art. 195)
+5
+
+161.19
+
 Bulletins nuls
 
 Art. 20 Sont nuls :
@@ -317,17 +316,16 @@ d) les bulletins qui n'expriment pas clairement la volonté de l'électeur;
 e) les bulletins qui portent des signes qui permettent de reconnaître l'auteur;
 f) les bulletins qui portent des mentions étrangères au scrutin;
 g) …5)
-h) les bulletins qui, envoyés par correspondance, sont contenus dans une
-enveloppe de transmission dont l'expéditeur ne correspond pas à la carte
-d'électeur.
+h) …17)
 SECTION 3 : Autres dispositions
 
 Calendrier des
 élections
 
-Art. 21 1 L'élection des conseils généraux, celle des conseils communaux,
-celle des maires, celle des présidents et, le cas échéant, celle du viceprésident des assemblées ont lieu le même jour, soit le dernier dimanche de
-novembre, deux ans après l'élection du Parlement.
+Art. 21 1 L'élection des conseils généraux, des conseils communaux, des
+maires, des présidents et vice-présidents des assemblées a lieu le même
+jour, soit l'avant-dernier dimanche d'octobre, deux ans après l'élection du
+Parlement.16)
 2
 
 Le règlement de la commune bourgeoise fixe le calendrier des élections
@@ -352,10 +350,6 @@ Circonscription
 
 Art. 23 La commune forme en principe une seule circonscription électorale.
 
-6
-
-161.19
-
 Dépouillement
 
 Art. 243) Le dépouillement est effectué conformément aux articles 26 et
@@ -366,6 +360,10 @@ scrutin
 
 Art. 25 Un scrutin n'est en principe valable que si le nombre des bulletins
 timbrés ne dépasse pas celui des cartes de vote rentrées.
+
+6
+
+161.19
 
 Constatation et
 publication des
@@ -416,8 +414,9 @@ matériel mentionné à l'alinéa 1 doit être détruit.
 Durée des
 fonctions
 
-Art. 29 La durée des fonctions est de quatre ans, sauf dispositions fédérales
+Art. 2916) La durée des fonctions est de cinq ans, sauf dispositions fédérales
 ou cantonales contraires.
+
 7
 
 161.19
@@ -451,7 +450,7 @@ Dépôt et contenu
 des listes
 
 Art. 31 1 Les listes de candidats doivent être remises au conseil communal le
-lundi de la quatrième semaine qui précède l'élection, jusqu'à 18 heures.
+lundi de la sixième semaine qui précède l'élection, jusqu'à 18 heures.16)
 2
 
 Une liste ne peut porter plus de noms qu'il n'y a de sièges à pourvoir.
@@ -490,8 +489,8 @@ Corrections et
 compléments
 
 Art. 34 1 Les candidats qui déclinent leur candidature le font savoir au conseil
-communal par écrit jusqu'au vendredi à 18 heures de la quatrième semaine
-qui précède l'élection.
+communal par écrit jusqu'au vendredi à 18 heures de la sixième semaine qui
+précède l'élection.16)
 
 8
 
@@ -692,7 +691,7 @@ Actes de
 candidature
 
 Art. 48 1 Les actes de candidature doivent être remis au conseil communal le
-lundi de la quatrième semaine qui précède l'élection, jusqu'à 18 heures.
+lundi de la sixième semaine qui précède l'élection, jusqu'à 18 heures.16)
 2
 
 L'acte de candidature indique le nom, le prénom, l'année de naissance, la
@@ -725,10 +724,9 @@ La candidature, une fois signée, ne peut plus être déclinée.
 
 L'article 61 est réservé.
 
-Art. 50 Si un candidat devient inéligible entre le lundi qui précède l'élection et
-la clôture du scrutin, l'élection est annulée et reportée au deuxième dimanche
-suivant. Le conseil communal prend les mesures nécessaires et fixe les
-délais.
+Art. 5016) Si un candidat devient inéligible entre le lundi qui précède l'élection
+et la clôture du scrutin, l'élection est annulée et reportée. Le conseil
+communal prend les mesures nécessaires et fixe les délais.
 
 12
 
@@ -834,17 +832,15 @@ une élection complémentaire à la majorité relative.
 
 Vacance
 pendant la
-période
-administrative
+législature
 
-Art. 60 1 En cas de vacance pendant une période administrative, il est
-procédé à une élection complémentaire selon le système majoritaire à deux
-tours.
+Art. 6016) 1 En cas de vacance pendant la législature, il est procédé à une
+élection complémentaire selon le système majoritaire à deux tours.
 2
 
 Défaut de liste
 
-Les personnes élues le sont pour la fin de la période administrative.
+Les personnes élues le sont pour la fin de la législature.
 
 Art. 61 Si aucun acte de candidature n'est déposé, l'élection se fait à la
 majorité relative. Les électeurs peuvent donner leurs suffrages à toute
@@ -858,6 +854,7 @@ d'organisation
 Art. 62 Dans les cas non visés aux articles 30 et 47, le règlement
 d'organisation peut prévoir que l'élection des autorités et des fonctionnaires a
 lieu en assemblée, selon les dispositions dudit règlement.
+
 14
 
 161.19
@@ -945,7 +942,6 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le chancelier : Joseph Boinay
-
 1)
 2)
 3)
@@ -979,6 +975,12 @@ Nouvelle teneur selon le ch. l de l'ordonnance du 6 septembre 2005
 15)
 Nouvelle teneur selon le ch. l de l'ordonnance du 20 juin 2006, en vigueur depuis le
 1er septembre 2006
+16)
+Nouvelle teneur selon le ch. l de l'ordonnance du 11 janvier 2011, en vigueur depuis le
+1er février 2011
+17)
+Abrogée par le ch. l de l'ordonnance du 11 janvier 2011, en vigueur depuis le 1er février
+2011
 10)
 
 16
