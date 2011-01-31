@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31"
 title: "LOI sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8b1aca05-b05e-4e33-ace1-ff00c54b8dc2/html"
+version: "2011-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/54e32a45-6a61-42ae-9263-e5b4c45f8900/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23321"
 format: "portal-html"
 ---
@@ -489,7 +489,7 @@ décrète
 
 ###### Art. 53 Organe de conciliation et d'arbitrage[^23]
 
-<sup>1</sup> L'organe de conciliation est composé de trois personnes désignées pour quatre ans par le Tribunal cantonal au début de chaque législature.
+<sup>1</sup> L'organe de conciliation est composé de trois personnes désignées pour la durée de la législature par le Tribunal cantonal au début de chaque législature.
 
 <sup>2</sup> Dès sa saisine, l'organe de conciliation convoque les parties, à savoir les représentants de l'employeur et ceux des collaborateurs. Il tente la conciliation aussi longtemps qu'une solution amiable est envisageable. En cas d'échec, il délivre un acte de non-conciliation.
 
