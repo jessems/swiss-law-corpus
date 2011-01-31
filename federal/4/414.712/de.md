@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Verordnung des WBF vom 2. September 2005 über Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20090501-de-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20110201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Titel an Fachhochschulen
 
 414.712
 
-vom 2. September 2005 (Stand am 1. Mai 2009)
+vom 2. September 2005 (Stand am 1. Februar 2011)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 7 Absatz 3, 8 Absatz 2 Buchstaben a und c und
@@ -24,8 +24,7 @@ verordnet:
 
 1. Abschnitt: Gegenstand
 Art. 1
-Diese Verordnung bestimmt die Studiengänge an Fachhochschulen, regelt die
-Mindestanforderungen an Nachdiplomstudien, die zu einem Weiterbildungsmasterdiplom führen, und legt die entsprechenden Titel fest.
+Diese Verordnung bestimmt die Studiengänge an Fachhochschulen, regelt die Mindestanforderungen an Nachdiplomstudien, die zu einem Weiterbildungsmasterdiplom führen, und legt die entsprechenden Titel fest.
 
 2. Abschnitt: Studiengänge
 Art. 2
@@ -177,7 +176,7 @@ Fachbereiche (Fields of Study)
 
 Bachelorstudiengänge (Bachelor Degree Programmes)
 
-Technik und Informationstechnologie
+a. Technik und Informationstechnologie
 (Engineering and IT)
 
 Elektrotechnik (Electrical Engineering)
@@ -190,8 +189,9 @@ Informatik (Computer Science)
 Telekommunikation (Telecommunications)
 Systemtechnik (Systems Engineering)
 Wirtschaftsingenieurwesen (Engineering and Management)
+Aviatik (Aviation)
 
-Architektur, Bau- und
+b. Architektur, Bau- und
 Planungswesen
 (Architecture, Construction
 and Planning)
@@ -203,51 +203,47 @@ Bauingenieurwesen (Civil Engineering)
 Holztechnik (Wood Engineering)
 Geomatik (Geomatics)
 
-Chemie und Life Sciences
-(Chemistry and Life Sciences)
-
+c. Chemie und Life Sciences
 Chemie (Chemistry)
-Biotechnologie (Biotechnology)
+(Chemistry and Life Sciences) Biotechnologie (Biotechnology)
 Lebensmitteltechnologie (Food Technology)
 Life Technologies
 Umweltingenieurwesen (Environmental Engineering)
 Önologie (Oenology)
-
-Land- und Forstwirtschaft
+Life Sciences Technologies
+Molecular Life Sciences
+d. Land- und Forstwirtschaft
 (Agriculture and Forestry)
+
+3
+
+4
 
 Agronomie (Agronomy)
 Forstwirtschaft (Forestry)
 
-Wirtschaft und Dienstleistungen
-(Business, Management and
-Services)
+Fassung gemäss Ziff. I der V des EVD vom 13. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 289).
 
-Betriebsökonomie (Business Administration)
+Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen
+
+Fachbereiche (Fields of Study)
+
+414.712
+
+Bachelorstudiengänge (Bachelor Degree Programmes)
+
+e. Wirtschaft und Dienstleistun- Betriebsökonomie (Business Administration)
+gen (Business, Management
 Wirtschaftsrecht (Business Law)
+and Services)
 Facility Management
 Hotellerie (Hospitality Management)
 Tourismus (Tourism)
 Wirtschaftsinformatik (Business Information Technology)
 Information und Dokumentation (Information Science)
 Kommunikation (Communication)
-
-3
-
-4
-
-Fassung gemäss Ziff. I der V des EVD vom 17. März 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1503).
-
-Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen
-
-414.712
-
-Fachbereiche (Fields of Study)
-
-Bachelorstudiengänge (Bachelor Degree Programmes)
-
-Design
+f. Design
 
 visuelle Kommunikation (Visual Communication)
 Produkt- und Industriedesign (Product and Industrial
@@ -255,7 +251,7 @@ Design)
 Innenarchitektur (Interior Design)
 Konservierung (Conservation)
 
-Gesundheit (Health)
+g. Gesundheit (Health)
 
 Pflege (Nursing)
 Physiotherapie (Physiotherapy)
@@ -263,13 +259,14 @@ Ergotherapie (Occupational Therapy)
 Hebamme (Midwifery)
 Ernährung und Diätetik (Nutrition and Dietetics)
 
-soziale Arbeit (Social Work)
+h. soziale Arbeit (Social Work)
 
 soziale Arbeit (Social Work)
 
-Musik, Theater und
+i. Musik, Theater und
 andere Künste
-(Music, Theatre and other Arts)
+(Music, Theatre and
+other Arts)
 
 Musik (Music)
 Musik und Bewegung (Music and Movement)
@@ -277,13 +274,14 @@ Theater (Theatre)
 bildende Kunst (Fine Arts)
 Vermittlung von Kunst und Design
 (Art and Design Communication)
+Film (Cinema)
 
-angewandte Psychologie
+j. angewandte Psychologie
 (Applied Psychology)
 
 angewandte Psychologie (Applied Psychology)
 
-angewandte Linguistik
+k. angewandte Linguistik
 (Applied Linguistics)
 
 Übersetzen (Translation)

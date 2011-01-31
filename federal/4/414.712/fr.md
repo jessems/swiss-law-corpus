@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordonnance du DEFR du 2 septembre 2005 concernant les filières d'études, les études postgrades et les titres dans les hautes écoles spécialisées"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20090501-fr-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20110201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFE
 concernant les filières d’études, les études postgrades
 et les titres dans les hautes écoles spécialisées
-du 2 septembre 2005 (Etat le 1er mai 2009)
+du 2 septembre 2005 (Etat le 1er février 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 7, al. 3, 8, al. 2, let. a et c, et 16, al. 3, de la loi du 11 septembre 1996
@@ -190,7 +190,7 @@ Domaines d’études (Fields of Study)
 
 Filières d’études du cycle bachelor (Bachelor Degree Programmes)
 
-Technique et technologies
+a. Technique et technologies
 de l’information
 (Engineering and IT)
 
@@ -205,8 +205,9 @@ Informatique (Computer Science)
 Télécommunications (Telecommunications)
 Systèmes industriels (Systems Engineering)
 Ingénierie de gestion (Engineering and Management)
+Aviation (Aviation)
 
-Architecture, construction
+b. Architecture, construction
 et planification (Architecture,
 Construction and
 Planning)
@@ -218,29 +219,28 @@ Génie civil (Civil Engineering)
 Technique du bois (Wood Engineering)
 Géomatique (Geomatics)
 
-Chimie et sciences de la vie
-(Chemistry and Life Sciences)
-
+c. Chimie et sciences de la vie
 Chimie (Chemistry)
-Biotechnologie (Biotechnology)
+(Chemistry and Life Sciences) Biotechnologie (Biotechnology)
 Technologie alimentaire (Food Technology)
 Technologies du vivant (Life Technologies)
 Gestion de la nature (Environmental Engineering)
 Œnologie (Oenology)
-
-Agriculture et économie
+Technologies des sciences de la vie (Life Sciences Technologies)
+Sciences moléculaires de la vie (Molecular Life Sciences)
+d. Agriculture et économie
 forestière
 (Agriculture and Forestry)
-
-Agronomie (Agronomy)
-Foresterie (Forestry)
 
 3
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 mars 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1503).
+Agronomie (Agronomy)
+Foresterie (Forestry)
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 13 janv. 2011, en vigueur depuis le
+1er fév. 2011 (RO 2011 289).
 
 Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
 
@@ -250,7 +250,7 @@ Domaines d’études (Fields of Study)
 
 Filières d’études du cycle bachelor (Bachelor Degree Programmes)
 
-Economie et services
+e. Economie et services
 (Business, Management and
 Services)
 
@@ -264,7 +264,7 @@ Informatique de gestion (Business Information Technology)
 Information documentaire (Information Science)
 Communication (Communication)
 
-Design
+f. Design
 
 Communication visuelle (Visual Communication)
 Design industriel et de produits (Product and Industrial
@@ -272,7 +272,7 @@ Design)
 Architecture d’intérieur (Interior Design)
 Conservation (Conservation)
 
-Santé (Health)
+g. Santé (Health)
 
 Soins infirmiers (Nursing)
 Physiothérapie (Physiotherapy)
@@ -280,11 +280,11 @@ Ergothérapie (Occupational Therapy)
 Sage-femme (Midwifery)
 Nutrition et diététique (Nutrition and Dietetics)
 
-Travail social (Social Work)
+h. Travail social (Social Work)
 
 Travail social (Social Work)
 
-Musique, arts de la scène
+i. Musique, arts de la scène
 et autres arts (Music, Theatre
 and other Arts)
 
@@ -293,13 +293,14 @@ Musique et mouvement (Music and Movement)
 Théâtre (Theatre)
 Arts visuels (Fine Arts)
 Médiation en art et design (Art and Design Communication)
+Cinéma (Cinema)
 
-Psychologie appliquée
+j. Psychologie appliquée
 (Applied Psychology)
 
 Psychologie appliquée (Applied Psychology)
 
-Linguistique appliquée
+k. Linguistique appliquée
 (Applied Linguistics)
 
 Traduction (Translation)
