@@ -3,15 +3,14 @@ jurisdiction: "GE"
 number: "J 1 50.41"
 title: "Convention collective cadre dans le commerce de détail 2008-2010"
 lang: "fr"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/169681/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/169682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30876"
 format: "pdf"
 ---
 
 Convention collective cadre dans le commerce de
-détail
-2008-2010
+détail 2008-2010
 (CCT-CD)
 
 J 1 50.41
@@ -108,7 +107,7 @@ Jours fériés
 1 er janvier, Vendredi-Saint, Lundi de Pâques, Ascension, Lundi de Pentecôte, Jeûne genevois (a), Noël, 31 décembre.
 Ces jours fériés sont payés y compris pour le personnel rétribué à l’heure. Pour ce dernier, l’indemnisation des jours fériés s’élève à 3,5% du salaire minimum conventionnel.
 Le personnel peut être occupé le 31 décembre avec compensations spéciales (cf. article 12 ci-après).
-7.2. Le 1er août est un jour férié officiel conformément à la législation fédérale. Il est payé pour autant que ce soit un jour habituel de travail.
+7.2. Le 1 er août est un jour férié officiel conformément à la législation fédérale. Il est payé pour autant que ce soit un jour habituel de travail.
 7.3. L’obligation de libérer le personnel les jours fériés ne s’applique pas aux entreprises au bénéfice de dispositions dérogatoires selon la loi cantonale sur les heures de fermeture
 des magasins (LHFM) et/ou la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (LTr.)
 Les entreprises au bénéfice de ces dérogations demeurent tenues d’allouer à leur personnel les compensations prévues par ces dispositions et la présente convention.
@@ -117,7 +116,6 @@ de 5 heures, il sera compensé, pendant la semaine précédente ou suivante et i
 heures consécutives coïncidant avec un jour de travail.
 En outre, pour le travail les jours fériés, sauf justifié par des raisons techniques ou économiques le rendant indispensable, l’employeur accorde au travailleur une majoration de
 salaire de 50% (article 19 LTr).
-
 8.
 
 Dimanches
@@ -251,16 +249,15 @@ Maternité et adoption
 sur les allocations pour perte de gain en cas de service et de maternité.
 15.3. Dès le 4 e mois de grossesse, la femme enceinte a droit à un repos quotidien de 12 heures et à une pause supplémentaire de 10 minutes toutes les 2 heures.
 15.4. Dès le 6 e mois de grossesse, la femme enceinte ne doit pas travailler plus de 4 heures par jour en station debout. Des chaises et un local de repos doivent être à disposition.
-
 16. Harcèlement sexuel et psychologique
 L’employeur veille à la protection de la personnalité de l’employé par des mesures de prévention et d’information.
 Toute forme de harcèlement est interdite.
 Chaque employé a droit à un traitement correct et respectueux de la part de ses supérieurs et de ses collègues et des clients, dans le cadre de son activité professionnelle,
 permettant de garantir le respect et l’intégrité de la personnalité.
-
 Par comportement discriminatoire, on entend tout comportement importun de caractère sexuel ou tout autre comportement fondé sur l’appartenance sexuelle, qui porte atteinte à
 la dignité de la personne sur son lieu de travail, en particulier le fait de proférer des menaces, de promettre des avantages, d’imposer des contraintes ou d’exercer des pressions
 de toute nature sur une personne en vue d’obtenir d’elle des faveurs de nature sexuelle (article 4 de la loi fédérale sur l’égalité entre hommes et femmes).
+
 L’employeur examine avec diligence toutes plaintes relatives à l’atteinte aux droits de la personnalité de l’employé, notamment celles concernant le harcèlement sexuel et le
 harcèlement psychologique (mobbing), et prendra les sanctions qui s’imposent contre la personne qui aura porté préjudice à l’employé.
 17.
@@ -274,12 +271,12 @@ personnel des employés.
 L’employeur veille au maintien et au développement des compétences professionnelles des employés en encourageant la formation continue.
 19. Paix du travail
 La paix du travail sera maintenue pendant la durée de validité de la présente convention, pour tous les rapports de travail réglés par ladite convention.
-20.(1) Rémunération
+20.(2) Rémunération
 La fixation des salaires individuels tiendra compte du poste occupé, de l’expérience professionnelle, de la formation suivie, de l’engagement personnel et des capacités
 particulières du collaborateur.
 L’égalité des hommes et des femmes pour un travail de valeur égale est garantie.
 Tout jour d’essai effectué doit être rémunéré.
-Les salaires annuels suivants sont des minima et comprennent les gratifications, primes et commissions prévues contractuellement. Ils sont divisés par 12 ou 13 selon la
+Les salaires annuels suivants sont des minimums et comprennent les gratifications, primes et commissions prévues contractuellement. Ils sont divisés par 12 ou 13 selon la
 politique salariale de l’entreprise.
 Les employeurs ont l’obligation de verser, mensuellement, au minimum 95% du 12 e ou du 13 e des salaires annuels prescrits ci-après. Le solde du salaire annuel est payable
 au plus tard le 31 décembre de l’année concernée.
@@ -310,21 +307,21 @@ Employé(e) en 3 e année d’apprentissage
 
 Employé(e) sans CFC
 
-44 650 F
+44 880 F
 
 –
 
 Employé(e) sans CFC
 et 5 ans de pratique professionnelle
 
-45 830 F
+46 080 F
 
 –
 
 Employé(e) avec diplôme
 d’assistant(e) du commerce de détail
 
-45 080 F
+45 360 F
 
 –
 
@@ -332,27 +329,27 @@ Employé(e) avec diplôme
 d’assistant(e) du commerce de détail
 et 5 ans de pratique professionnelle
 
-46 310 F
+46 560 F
 
 –
 
 Employé(e) avec CFC
 
-46 500 F
+46 800 F
 
 –
 
 Employé(e) avec CFC
 et 5 ans de pratique professionnelle
 
-47 730 F
+48 000 F
 
 Personnel temporaire
 –
 
 Employé(e) sans CFC
 
-20,45 F à l’heure
+20,55 F à l’heure
 
 En dessous de 18 ans le salaire
 peut être de 10% inférieur
@@ -360,9 +357,9 @@ peut être de 10% inférieur
 
 Employé(e) avec CFC
 
-21,30 F à l’heure
+21,40 F à l’heure
 
-Ces salaires sont réputés indexés à l’indice des prix suisses à la consommation de juin 2008.
+Ces salaires sont réputés indexés à l’indice des prix suisses à la consommation de juin 2010.
 21.
 
 Adaptation des salaires
@@ -403,9 +400,9 @@ Peines conventionnelles
 22.9. En cas de violation des obligations conventionnelles, la CPP a la compétence d’infliger des amendes aux employeurs et aux employés.
 22.10. Selon la gravité de l’infraction, la peine peut aller de la lettre d’avertissement à une amende de 6 000 F. En cas de récidive, d’absence de réaction aux demandes de la CPP
 ou de refus du contrôle paritaire, cette peine peut être portée à 10 000 F.
-
 22.11. En cas d’absence de déclaration aux caisses de compensation AVS (travail au noir), la peine conventionnelle est égale au montant total des charges sociales soustraites,
 mais au minimum de 5 000 F.
+
 22.12. La commission paritaire professionnelle impose aux employeurs et/ou employés pour lesquels les contrôles ont prouvé le non-respect de leurs obligations conventionnelles, la
 prise en charge des frais de contrôle et de procédure y relatifs.
 22.13. La décision de la CPP est notifiée à l’employeur et/ou l’employé par lettre recommandée. La décision peut être contestée en faisant opposition auprès de la Chambre des
@@ -466,14 +463,14 @@ Convention collective cadre dans le commerce de détail 2008-2010
 
 01.03.2008
 
-a.
-
-ad 7.1 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi
-additionnelle à la loi du 28.12.1821 sur les jours de fête légale et les jours fériés du 10.05.1844)
-
 21.01.2009
+24.11.2010
 
 01.03.2009
+01.02.2011
 
-Modification :
+a. ad 7.1 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale et
+les jours fériés du 10.05.1844)
+Modifications :
 1. n.t.: 20
+2. n.t.: 20
