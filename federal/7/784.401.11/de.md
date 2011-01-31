@@ -4,8 +4,8 @@ sr: "784.401.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/673"
 title: "Verordnung des UVEK vom 5. Oktober 2007 über Radio und Fernsehen"
 lang: "de"
-version: "2010-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20100501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20100501-de-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/673/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-673-20110201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,15 +14,15 @@ Verordnung des UVEK
 
 784.401.11
 
-vom 5. Oktober 2007 (Stand am 1. Mai 2010)
+vom 5. Oktober 2007 (Stand am 1. Februar 2011)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
-gestützt auf Artikel 73 Absatz 2 des Bundesgesetzes vom 24. März 20061 über
-Radio und Fernsehen (RTVG)
-und die Artikel 2 Absatz 4, 27 Absatz 6, 39 Absatz 2, 45 Absatz 2, 46 Absatz 3,
+gestützt auf Artikel 73 Absatz 2 des Bundesgesetzes vom 24. März 20061
+über Radio und Fernsehen (RTVG)
+und die Artikel 2 Absatz 4, 9, 27 Absatz 6, 39 Absatz 2, 45 Absatz 2, 46 Absatz 3,
 49 Absatz 2, 50 Absätze 2 und 3, 55, 56 Absatz 2 und 74 Absatz 3 der Radio- und
-Fernsehverordnung vom 9. März 20072 (RTVV)
+Fernsehverordnung vom 9. März 20072 (RTVV),3
 verordnet:
 
 1. Kapitel: Änderung meldepflichtiger Sachverhalte
@@ -71,12 +71,223 @@ AS 2007 4705
 SR 784.40
 2
 SR 784.401
+3
+Fassung gemäss Ziff. I der V des UVEK vom 7. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 297).
 
 1
 
 784.401.11
 
 Fernmeldeverkehr
+
+1a. Kapitel:4 Verbreitungspflichten
+(Art. 9 Abs. 1 Bst. b RTVV)
+
+Art. 1a
+
+Gegenstand
+
+Dieses Kapitel regelt die Pflichten der Veranstalter nach Artikel 9 Absatz 1 RTVV
+in Bezug auf die von der nach Artikel 9 Absatz 1 der Alarmierungsverordnung vom
+18. August 20105 (AV) zuständigen Fachstelle als verbreitungspflichtig eingestuften
+Warnungen und Entwarnungen.
+Art. 1b
+
+Begriffe
+
+In diesem Kapitel werden folgende Begriffe verwendet:
+a.
+
+Warnungen sind von der nach Artikel 9 Absatz 1 AV6 zuständigen Fachstelle als verbreitungspflichtig eingestufte:
+1. Warnungen der Stufe 4 und 5 nach Artikel 2 Absatz 2 der AV in Verbindung mit Artikel 10 Absatz 1 AV,
+2. Erdbebenmeldungen nach Artikel 2 Absatz 2 in Verbindung mit Artikel 10 Absatz 3 AV.
+
+b.
+
+Entwarnungen sind verbreitungspflichtige Informationen darüber, dass eine
+Warnung aufgehoben worden ist.
+
+c.
+
+Ein Verbreitungsauftrag umfasst die Gesamtheit der für die Verbreitung einer Warnung beziehungsweise einer Entwarnung notwendigen Informationen. Er enthält insbesondere:
+1. im Falle einer Warnung:
+– die bei nächster Gelegenheit verbreitet werden muss: die Standardfassung des Warntexts,
+– die so schnell als möglich verbreitet werden muss; zusätzlich eine
+Kurzfassung des Warntexts,
+2. im Falle einer Entwarnung: den Text der Entwarnung.
+
+Art. 1c
+
+Bereitschaft
+
+Die Veranstalter gewährleisten die für die Verbreitung der Warnungen und der
+Entwarnungen notwendige Bereitschaft, indem sie insbesondere:
+
+4
+5
+6
+
+2
+
+a.
+
+den betriebsinternen Prozess definieren;
+
+b.
+
+die für den Eingang der Verbreitungsaufträge notwendigen Kontaktdaten
+definieren und aktualisieren und diese dem Bundesamt für Bevölkerungsschutz (BABS) bekanntgeben;
+
+c.
+
+die zuständigen Mitarbeiterinnen und Mitarbeiter ausbilden.
+Eingefügt durch Ziff. I der V des UVEK vom 7. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 297).
+SR 520.12
+SR 520.12
+
+Radio und Fernsehen. V des UVEK
+
+Art. 1d
+
+784.401.11
+
+Entgegennahme des Verbreitungsauftrags
+
+1 Die Veranstalter nehmen den Verbreitungsauftrag entgegen, sofern und sobald ihre
+
+Redaktionen besetzt sind.
+2 Sie verifizieren die Echtheit des Verbreitungsauftrags.
+3 Sie bestätigen dem BABS unverzüglich den Eingang des Verbreitungsauftrags.
+
+Art. 1e
+
+Verbreitungszeitpunkt
+
+1 Die Veranstalter verbreiten eine Warnung in der Regel im Umfeld einer Nachrich-
+
+tensendung.
+2 Sie verbreiten eine bei nächster Gelegenheit zu verbreitende Warnung wie folgt:
+
+a.
+
+erstmalig in der Regel innerhalb von zwei Stunden nach Eingang des
+Verbreitungsauftrags;
+
+b.
+
+mittels zweier Wiederholungen in der Regel innerhalb der auf die erste
+Verbreitung folgenden zwei Stunden.
+
+3 Sie verbreiten eine so schnell als möglich zu verbreitende Warnung wie folgt:
+
+a.
+
+erstmalig in der Regel innerhalb von 30 Minuten nach Eingang des Verbreitungsauftrags;
+
+b.
+
+mittels zweier Wiederholungen in der Regel innerhalb der auf die erste
+Verbreitung folgenden Stunde. Bei Erdbebenmeldungen erfolgen keine
+Wiederholungen.
+
+4 Sie verbreiten Entwarnungen bei nächster Gelegenheit nach Absatz 2 Buchstabe a.
+
+Art. 1f
+
+Verbreitungsart
+
+1 Radioveranstalter verlesen im Falle einer Warnung, die bei nächster Gelegenheit
+
+verbreitet werden muss, die Standardfassung des Warntexts in unveränderter Form.
+2 Sie verlesen im Falle einer Warnung, die so schnell als möglich verbreitet werden
+
+muss, die Standardfassung des Warntexts nach einer redaktionellen Bearbeitung,
+wenn sich dies im Hinblick auf die Einbettung in eine laufende Sendung rechtfertigt.
+3 Sie verlesen im Falle einer Entwarnung den Text der Entwarnung in unveränderter
+Form.
+4 Fernsehveranstalter verbreiten im Falle einer Warnung, die bei nächster Gelegen-
+
+heit verbreitet werden muss, die Standardfassung des Warntexts in Form einer BildText-Tafel und sie verlesen den Warntext.
+5 Sie verbreiten im Falle einer Warnung, die so schnell als möglich verbreitet wer-
+
+den muss, die Kurzfassung des Warntexts als Lauftext oder sie verlesen die Standardfassung des Warntexts nach einer redaktionellen Bearbeitung, wenn sich dies im
+Hinblick auf die Einbettung in eine laufende Sendung rechtfertigt.
+6 Sie verbreiten im Falle einer Entwarnung den Text der Entwarnung in Form einer
+
+Bild-Text-Tafel und verlesen den Text der Entwarnung.
+
+3
+
+784.401.11
+Art. 1g
+
+Fernmeldeverkehr
+
+Sprache
+
+1 Die Veranstalter verbreiten den Warntext grundsätzlich in derjenigen Sprache, in
+
+der sie hauptsächlich senden.
+2 Die SRG übersetzt den Warntext, wenn er in ihrem rätoromanischen Programm
+
+verbreitet wird. Sie ist dabei nicht verantwortlich für allfällige Übersetzungsfehler.
+Art. 1h
+
+Trennung vom redaktionellen Teil des Programms
+
+1 Eine Warnung wird vom redaktionellen Teil des Programms durch ein einheit-
+
+liches akustisches beziehungsweise optisches Erkennungssignal getrennt.
+2 Das Bundesamt für Kommunikation (BAKOM) bestimmt das akustische und das
+
+optische Erkennungssignal in Zusammenarbeit mit den Veranstaltern.
+3 Absatz 1 gilt nicht für Warnungen, die so schnell als möglich verbreitet werden
+
+müssen.
+Art. 1i
+
+Verbreitungsregionen
+
+1 Das BAKOM definiert in Zusammenarbeit mit dem BABS und den Fachstellen die
+
+Verbreitungsregionen.
+2 Die Veranstalter verbreiten die Warnung, sofern sie einen Verbreitungsauftrag
+
+erhalten haben.
+3 Die SRG verbreitet die Warnungen in folgenden Programmen:
+
+a.
+
+in ihren ersten und dritten sprachregionalen Radioprogrammen7 sowie im
+rätoromanischen Radioprogramm8;
+
+b.
+
+in ihren ersten und zweiten sprachregionalen Fernsehprogrammen sowie im
+Informationsprogramm der deutschsprachigen Schweiz.
+
+Art. 1j
+
+Vermittlung
+
+Das BAKOM vermittelt bei Streitigkeiten zwischen den Veranstaltern und dem
+BABS sowie bei Streitigkeiten zwischen den Veranstaltern und den zuständigen
+Fachstellen.
+
+7
+8
+
+4
+
+Art. 4 Abs. 1 der Konzession SRG SSR idée suisse vom 28. Nov. 2007 (Konzession SRG;
+BBl 2007 8557).
+Art. 4 Abs. 3 der Konzession SRG.
+
+Radio und Fernsehen. V des UVEK
+
+784.401.11
 
 2. Kapitel:
 Rechnungslegung und Buchführung von konzessionierten
@@ -89,7 +300,7 @@ Anforderungen an die Jahresrechnung
 
 1 Für die Erstellung der Jahresrechnung von konzessionierten Veranstaltern gelten
 
-die Bestimmungen des Obligationenrechts3 über die kaufmännische Buchführung
+die Bestimmungen des Obligationenrechts9 über die kaufmännische Buchführung
 für Aktiengesellschaften sinngemäss. Das BAKOM kann ergänzende Weisungen
 erlassen, namentlich zur Gewährleistung der Vollständigkeit und für die Bewertung
 von Vermögen und Geschäftsvorfällen.
@@ -124,20 +335,20 @@ Art. 4
 Bericht der Revisionsstelle
 (Art. 27 Abs. 6 RTVV)
 
-Die Revision der Jahresrechnung muss den Anforderungen des Obligationsrechts4
+Die Revision der Jahresrechnung muss den Anforderungen des Obligationsrechts10
 genügen.
 
-3
-4
-
-2
+9
+10
 
 SR 220
 SR 220
 
-Radio und Fernsehen. V des UVEK
+5
 
 784.401.11
+
+Fernmeldeverkehr
 
 2. Abschnitt:
 Zusätzliche Vorschriften für Veranstalter mit Gebührenanteil
@@ -192,11 +403,11 @@ Ausreichende Qualität
 
 dienstanbieterin nur so weit verzögert werden, als es technisch unvermeidbar ist.
 
-3
+6
+
+Radio und Fernsehen. V des UVEK
 
 784.401.11
-
-Fernmeldeverkehr
 
 2 Bei
 
@@ -206,8 +417,9 @@ Ausstrahlung von betriebsnotwendigen Mitteilungen und von behördlich angeordnet
 
 3 Die Qualität von Bild und Ton eines zugangsberechtigten Programms muss bei der
 
-subjektiven Beurteilung nach den Empfehlungen5 ITU-R-BT.500-11 (Bild) und
-ITU-R-BS.1116-1 (Ton) mindestens den Wert 4 erreichen.
+subjektiven Beurteilung nach den Empfehlungen ITU-R-BT.500-12 (Bild) und ITUR-BS.1116-1 (Ton) der Internationalen Fernmeldeunion11 mindestens den Wert 3.6
+erreichen. Ausgenommen sind Fernsehprogramme, die für den mobilen Empfang
+bestimmt sind.12
 4 Bei Verdacht auf Nichterfüllung der Qualitätsanforderung nach Absatz 3 kann das
 
 BAKOM von der Fernmeldedienstanbieterin verlangen, dass sie die Signalqualität
@@ -238,25 +450,27 @@ erstverbreitet werden.
 2bis Das BAKOM kann eine Fernmeldedienstanbieterin auf Gesuch hin von der
 Verbreitung von gekoppelten Diensten entbinden, soweit ihr dies aus technischen
 Gründen nur mit unverhältnismässigem Aufwand möglich ist. Die von der Verbreitungspflicht befreite Fernmeldedienstanbieterin informiert das BAKOM jährlich
-über den Stand der Technik.6
+über den Stand der Technik.13
 3 Eine Fernmeldedienstanbieterin ist nur so weit für die Einhaltung der Verpflich-
 
 tungen nach diesem Artikel verantwortlich, als sie tatsächlich Einfluss auf die technische Übertragung besitzt.
 
-5
-6
+11
+12
+13
 
-4
-
-Internationale Fernmeldeunion (www.itu.int)
+Der Text dieser Empfehlungen kann unter http://www.itu.int eingesehen werden.
+Fassung gemäss Ziff. I der V des UVEK vom 7. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 297).
 Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
 (AS 2010 1505).
 
-Radio und Fernsehen. V des UVEK
-
-Art. 9
+7
 
 784.401.11
+Art. 9
+
+Fernmeldeverkehr
 
 Kanalbelegung bei leitungsgebundener analoger Verbreitung
 (Art. 55 RTVV)
@@ -279,7 +493,7 @@ Art. 10
 1 Ein Veranstalter hat Anrecht auf einen Beitrag nach Artikel 57 Absatz 1 RTVG,
 
 wenn sein jährlicher Betriebsaufwand für die Verbreitung des Programms und die
-Zuführung des Sendesignals mehr als 0.57 Franken je versorgte Person beträgt.7
+Zuführung des Sendesignals mehr als 0.57 Franken je versorgte Person beträgt.14
 2 Dieser Betriebsaufwand setzt sich zusammen aus den Kosten des Veranstalters für:
 
 a.
@@ -303,7 +517,9 @@ Förderungswürdige Übertragungstechnologien
 Investitionsbeiträge nach Artikel 58 RTVG können Veranstalter von Programmen
 mit einem Zugangsrecht für die folgenden drahtlos-terrestrischen Verbreitungstechnologien erhalten:
 
-7
+14
+
+8
 
 a.
 
@@ -320,12 +536,11 @@ Digital Video Broadcasting for Handheld Terminals (DVB-H).
 Fassung gemäss Ziff. I der V des UVEK vom 16. Sept. 2009, in Kraft seit 1. Okt. 2009
 (AS 2009 4737).
 
-5
+Radio und Fernsehen. V des UVEK
+
+Art. 1215
 
 784.401.11
-Art. 128
-
-Fernmeldeverkehr
 
 Anrechenbare Investitionen
 (Art. 51 Abs. 2 RTVV)
@@ -339,14 +554,14 @@ b.
 
 die Planung und die Errichtung von Verbreitungsnetzen.
 
-Art. 12a9
+Art. 12a16
 
 Beteiligungen an Investitionen eines Dritten
 
 Beteiligt sich ein Veranstalter an den Investitionen eines Dritten, der ein Sendernetz
 errichtet (Art. 51 Abs. 1 Bst. b RTVV), so hat dies in Form eines Darlehens zu
 erfolgen.
-Art. 12b10
+Art. 12b17
 
 Bestimmungsgemässe Verwendung der Investitionsbeiträge
 
@@ -377,11 +592,9 @@ nologie im Versorgungsgebiet als finanzierbar gilt und wann der Anspruch des
 Veranstalters auf den Beitrag endet. Der Grenzwert wird ausgedrückt in der Anzahl
 Personen, die im Versorgungsgebiet über ein geeignetes Empfangsgerät verfügen.
 
-8
-9
-10
-
-6
+15
+16
+17
 
 Fassung gemäss Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
 (AS 2010 1505).
@@ -390,9 +603,11 @@ Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai
 Eingefügt durch Ziff. I der V des UVEK vom 12. April 2010, in Kraft seit 1. Mai 2010
 (AS 2010 1505).
 
-Radio und Fernsehen. V des UVEK
+9
 
 784.401.11
+
+Fernmeldeverkehr
 
 3 Der Beitrag wird letztmals in dem Jahr ausbezahlt, in dem der in der Beitragsver-
 
@@ -442,11 +657,11 @@ die Werte für welche Programme veröffentlicht werden müssen.
 
 programmen ausgewiesen werden.
 
-7
+10
+
+Radio und Fernsehen. V des UVEK
 
 784.401.11
-
-Fernmeldeverkehr
 
 5. Kapitel: Ereignisse von erheblicher gesellschaftlicher Bedeutung
 Art. 17
@@ -462,23 +677,23 @@ Ständigen Ausschuss des Europarats.
 Art. 18
 Diese Verordnung tritt am 1. November 2007 in Kraft.
 
-Übergangsbestimmung der Änderung vom 16. September 200911
-Ein Veranstalter mit einer Konzession nach Artikel 10 Absatz 1 und 3 des Bundesgesetzes vom 21. Juni 199112 über Radio und Fernsehen hat Anrecht auf einen
+Übergangsbestimmung der Änderung vom 16. September 200918
+Ein Veranstalter mit einer Konzession nach Artikel 10 Absatz 1 und 3 des Bundesgesetzes vom 21. Juni 199119 über Radio und Fernsehen hat Anrecht auf einen
 Beitrag nach Artikel 57 Absatz 1 RTVG, wenn sein jährlicher Betriebsaufwand für
 die Verbreitung des Programms und die Zuführung des Sendesignals mehr als
 0.75 Franken je versorgte Person ab 15 Jahren beträgt.
 
-11
-12
-
-8
+18
+19
 
 AS 2009 4737
 AS 1992 601
 
+11
+
 784.401.11
 
-Radio und Fernsehen. V des UVEK
+Fernmeldeverkehr
 
 Anhang 1
 (Art. 16 Abs. 4)
@@ -538,15 +753,15 @@ einzeln/Mo–Fr/
 in %
 Nutzung in Minuten Sa–So/Mo–So
 
+12
+
 Total Personen/Geschlecht/Alter
 (5 Gruppen)/abgeschlossene Ausbildung
 (4 Gruppen)/Total Haushalte
 
-9
-
 784.401.11
 
-Fernmeldeverkehr
+Radio und Fernsehen. V des UVEK
 
 3. Radio (Messung)
 Masseinheit
@@ -588,15 +803,15 @@ in %
 einzeln/Mo–Fr/
 Nutzung in Minuten Sa–So/Mo–So
 
-10
-
 Total Personen/Geschlecht/Alter
 (5 Gruppen)/abgeschlossene Ausbildung
 (4 Gruppen)/Total Haushalte
 
+13
+
 784.401.11
 
-Radio und Fernsehen. V des UVEK
+Fernmeldeverkehr
 
 Anhang 2
 (Art. 17 Abs. 1)
@@ -622,7 +837,7 @@ Final des schweizerischen Fussball-Cups
 
 –
 
-Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup13) bei schweizerischer Beteiligung
+Finalspiele der Europäischen Fussball-Vereinsmeisterschaften (ChampionsLeague, UEFA-Cup20) bei schweizerischer Beteiligung
 
 3. Eishockey
 –
@@ -671,14 +886,8 @@ Tour de Suisse
 
 8. Eidgenössisches Schwing- und Älplerfest
 
-13
+20
+
+14
 
 Heute: Europa League
-
-11
-
-784.401.11
-
-12
-
-Fernmeldeverkehr
