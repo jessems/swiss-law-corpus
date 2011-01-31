@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2010-12-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20101225/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20101225-it-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20110201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 25 dicembre 2010)
+del 2 ottobre 2000 (Stato 1° febbraio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -102,9 +102,10 @@ Dichiarazione obbligatoria
 
 siano soggetti al blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza
 indugio alla SECO.
-2 Le persone e le istituzioni che sono a conoscenza di risorse economiche presumi-
+2 Le persone e le istituzioni che sono a conoscenza di risorse economiche pre-
 
-bilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3 capoverso 1 devono dichiararli senza indugio alla SECO.15
+sumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 3
+capoverso 1 devono dichiararli senza indugio alla SECO.15
 3 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
 
 averi e delle risorse economiche bloccati.16
@@ -153,8 +154,8 @@ Art. 4b20
 
 Esecuzione del blocco delle risorse economiche
 
-Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di
-beni di lusso.
+Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro
+fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di lusso.
 Art. 5
 
 Definizioni
@@ -290,8 +291,8 @@ http://www.un.org/sc/committees/1267/removed.shtml
 6
 
 Nuovo testo giusta il n. I dell’O del DFE del 17 nov. 2010, in vigore dal 29 nov. 2010
-(RU 2010 5255). Vedi anche la mod. del 21 dic. 2010, in vigore dal 25 dic. 2010
-(RU 2011 49).
+(RU 2010 5255). Vedi anche le mod. del 21 dic. 2010 (RU 2011 49) e del 13 gen. 2011,
+in vigore dal 1° feb. 2011 (RU 2011 321).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono
 essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni, Effingerstrasse 27, 3003 Berna. L’all. 2 e le sue modifiche si possono consultare anche
@@ -2209,6 +2210,7 @@ Title: na Designation: na DOB: 30 Mar. 1972 POB: Bordj el Kiffane, Algeria
 Good quality a.k.a.: a) Akli Amine Mohamed b) Killech Shamir c) Kali Sami Low
 quality a.k.a.: Elias Nationality: na Passport no.: na National identification no.:
 na Address: of no fixed address in Italy Listed on: 25 Jun. 2003 (amended on
+12 Apr. 2006, 17 Oct. 2007) Other information: In January 2003 sentenced in Italy
 44
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -2216,7 +2218,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-12 Apr. 2006, 17 Oct. 2007) Other information: In January 2003 sentenced in Italy
 to 4 years imprisonment. Review pursuant to Security Council resolution 1822
 (2008) was concluded on 15 Jun. 2010.
 QI.A.236.08. Name: 1: HAMID 2: ABDALLAH 3: AHMAD 4: AL-ALI
@@ -2258,13 +2259,13 @@ Title: na Designation: na DOB: 29 Apr. 1949 POB: Uneizah, Saudi Arabia Good
 quality a.k.a.: a) Aqeel Abdulaziz Al-Aqil b) Ageel Abdulaziz A. Alageel Low
 quality a.k.a.: na Nationality: Saudi Arabian Passport no.: a) Passport number C
 1415363 - issued on 21 May 2000 (16/2/1421H) b) Passport number E 839024,
+issued on 3 Jan. 2004, expired on 8 Nov. 2008 National identification no.: na
 45
 
 946.203
 
 Commercio con l’estero
 
-issued on 3 Jan. 2004, expired on 8 Nov. 2008 National identification no.: na
 Address: Saudi Arabia (as at Apr. 2009) Listed on: 6 Jul. 2004 (amended on
 23 Apr. 2007, 17 Jul. 2009) Other information: Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 19 Oct. 2009.
@@ -2305,6 +2306,7 @@ imprisonment. Was extradited to Tunisia on 13 Mar. 2006. Review pursuant to
 Security Council resolution 1822 (2008) was concluded on 22 Apr. 2010.
 QI.A.94.03. Name: 1: MONDHER 2: BEN MOHSEN 3: BEN ALI 4: ALBAAZAOUI
 Title: na Designation: na DOB: 18 Mar. 1967 POB: Kairouan, Tunisia Good
+quality a.k.a.: na Low quality a.k.a.: Hamza Nationality: Tunisian Passport no.:
 46
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -2312,7 +2314,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-quality a.k.a.: na Low quality a.k.a.: Hamza Nationality: Tunisian Passport no.:
 Tunisian passport number K602878, issued on 5 Nov. 1993, expired on 9 June 2001
 National identification no.: na Address: Via di Saliceto n.51/9, Bologna, Italy
 Listed on: 25 Jun. 2003 (amended on 20 Dec. 2005, 17 Oct. 2007, 10 Aug. 2009)
@@ -2350,13 +2351,13 @@ was concluded on 6 May 2010.
 QI.A.231.07. Name: 1: SALEM 2: NOR ELDIN 3: AMOHAMED 4: AL-DABSKI
 Title: na Designation: na DOB: 1963 POB: Tripoli, Libyan Arab Jamahiriya Good
 quality a.k.a.: a) Abu Al-Ward b) Abdullah Ragab Low quality a.k.a.: Abu Naim
-Nationality: Libyan Passport no.: Libyan passport 1990/345751 National identifi47
+Nationality: Libyan Passport no.: Libyan passport 1990/345751 National identification no.: na Address: Bab Ben Ghasheer, Tripoli, Libyan Arab Jamahiriya Listed
+47
 
 946.203
 
 Commercio con l’estero
 
-cation no.: na Address: Bab Ben Ghasheer, Tripoli, Libyan Arab Jamahiriya Listed
 on: 8 Jun. 2007 Other information: Mother’s name is Kalthoum Abdul Salam AlShaftari. Review pursuant to Security Council resolution 1822 (2008) was concluded
 on 24 Nov. 2009.
 QI.A.132.03. Name: 1: ASCHRAF 2: AL-DAGMA 3: na 4: na
@@ -2392,6 +2393,9 @@ a.k.a.: na Low quality a.k.a.: na Nationality: Tunisian Passport no.: Tunisian
 passport number L851940, issued on 9 Sep. 1998, expired on 8 Sep. 2003 National
 identification no.: na Address: Via Plebiscito 3, Cermona, Italy Listed on: 12 Nov.
 2003 (amended on 20 Dec. 2005, 31 Jul. 2006, 21 Dec. 2007) Other information:
+Sentenced to seven years and six months of imprisonment by the Court of first
+instance of Cremona on 15 Jul. 2006. This sentence was appealed and a new trial
+will be held by the Court of Appeal of Brescia. Detained in Italy as of Sep. 2007.
 48
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -2399,9 +2403,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-Sentenced to seven years and six months of imprisonment by the Court of first
-instance of Cremona on 15 Jul. 2006. This sentence was appealed and a new trial
-will be held by the Court of Appeal of Brescia. Detained in Italy as of Sep. 2007.
 Review pursuant to Security Council resolution 1822 (2008) was concluded on
 22 Apr. 2010.
 QI.A.13.01. Name: 1: ALI MOHAMED 2: ABDUL AZIZ 3: AL ZAR’ANI 4: AL
@@ -2439,14 +2440,15 @@ custody in the United Kingdom as at October 2009. Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 22 Apr. 2010.
 QI.A.228.06. Name: 1: MOHAMMED 2: AL GHABRA 3: na 4: na
 Title: na Designation: na DOB: 1 Jun. 1980 POB: Damascus, Syrian Arab Republic Good quality a.k.a.: na Low quality a.k.a.: na Nationality: British Passport
+no.: British passport number 094629366 National identification no.: na Address:
+East London, United Kingdom Listed on: 12 Dec. 2006 Other information:
+
 49
 
 946.203
 
 Commercio con l’estero
 
-no.: British passport number 094629366 National identification no.: na Address:
-East London, United Kingdom Listed on: 12 Dec. 2006 Other information:
 Review pursuant to Security Council resolution 1822 (2008) was concluded on
 5 Oct. 2009.
 QI.A.160.04. Name: 1: FETHI 2: BEN HASSEN 3: BEN SALEM 4: ALHADDAD
@@ -2487,15 +2489,15 @@ QI.A.254.08. Name: 1: ABD AL-RAHMAN 2: MUHAMMAD 3: JAFFAR 4: ’ALI
 Title: na Designation: na DOB: 15 Jan. 1968 POB: Muharraq, Bahrain Good
 quality a.k.a.: a) Abd al-Rahman Muhammad Jaffir b) Abd al-Rahman Muhammad
 Jafir ’Ali c) Abd al-Rahman Jaffir Ali d) Abdul Rahman Mohamed Jaffer Ali e)
-Abdulrahman Mohammad Jaffar Low quality a.k.a.: a) ’Ali Al-Khal b) Abu Mu50
+Abdulrahman Mohammad Jaffar Low quality a.k.a.: a) ’Ali Al-Khal b) Abu Muhammad Al-Khal Nationality: Bahraini Passport no.: na National identification
+no.: na Address: na Listed on: 10 Oct. 2008 Other information: Bahrain-based
+50
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-hammad Al-Khal Nationality: Bahraini Passport no.: na National identification
-no.: na Address: na Listed on: 10 Oct. 2008 Other information: Bahrain-based
 financier and facilitator for Al-Qaida (listed under permanent reference number
 QE.A.4.01). In Jan. 2008, convicted by the Bahraini High Criminal Court for financing terrorism, undergoing terrorist training, facilitating the travel of others to receive
 terrorist training abroad, and for membership in a terrorist organization. Released
@@ -2534,14 +2536,14 @@ QI.A.176.04. Name: 1: IMAD 2: BEN BECHIR 3: BEN HAMDA 4: ALJAMMALI
 Title: na Designation: na DOB: 25 Jan. 1968 POB: Menzel Temine, Tunisia Good
 quality a.k.a.: na Low quality a.k.a.: na Nationality: Tunisian Passport no.:
 Tunisian passport number K693812, issued on 23 Apr. 1999, expired on 22 Apr.
+2004 National identification no.: na Address: via Dubini, n. 3, Gallarate, Varese,
+Italy Listed on: 23 Jun. 2004 (amended on 20 Dec. 2005, 31 Jul. 2006, 17 Oct.
 51
 
 946.203
 
 Commercio con l’estero
 
-2004 National identification no.: na Address: via Dubini, n. 3, Gallarate, Varese,
-Italy Listed on: 23 Jun. 2004 (amended on 20 Dec. 2005, 31 Jul. 2006, 17 Oct.
 2007) Other information: Fiscal Code: JMM MDI 68A25 Z352D. Currently imprisoned in Tunis (Tunisia). Italian Judicial Authorities have issued a warrant of
 arrest against him, which had not been executed as of Sep. 2007. Review pursuant to
 Security Council resolution 1822 (2008) was concluded on 9 Apr. 2010.
@@ -2579,6 +2581,7 @@ issued on 4 Apr. 1999 National identification no.: Jordanian identity card numbe
 on: 23 Sep. 2003 (amended on 2 Jul. 2007, 18 Jul. 2007, 13 Aug. 2007) Other
 information: Reportedly deceased in June 2006. Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 29 Jul. 2010.
+
 52
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
