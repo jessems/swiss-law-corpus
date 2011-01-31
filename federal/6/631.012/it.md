@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110101-it-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° gennaio 2011)
+del 4 aprile 2007 (Stato 1° febbraio 2011)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -768,8 +768,8 @@ della DGD del 29 giu. 2010 (RU 2010 2961), 29 lug. 2010 (RU 2010 3443), dal n. I
 dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I delle O del DGD del 30 ago.
 2010 (RU 2010 3979), del 28 set. 2010 (RU 2010 4479), dell’O del DFF del 14 ott. 2010
 (RU 2010 4607), delle O della DGD del 28 ott. 2010 (RU 2010 5015), del 26 nov. 2010
-(RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010 6389) e della DGD del 29
-dic. 2010, in vigore dal 1° gen. 2011 (RU 2011 111).
+(RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010 6389), della DGD del 29
+dic. 2010 (RU 2011 111) e del 31 gen. 2011, in vigore dal 1° feb. 2011 (RU 2011 489).
 RS 632.10 all.
 
 11
@@ -1251,7 +1251,7 @@ esenti
 2.—
 1.85
 —.50
-––.50
+esente
 
 —.60
 
@@ -1261,9 +1261,9 @@ esenti
 
 4.––
 
-5.––
+3.––
 
-1.50
+esente
 
 20.—
 
@@ -1605,7 +1605,7 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-7.80
+4.80
 
 10.—
 10.—
@@ -3687,19 +3687,18 @@ corde, cordoncini, nastri
 e cinghie
 per la torcitura o la
 tessitura
+per la torcitura o la
+tessitura
+per l’avvolgimento a
+spirale
 
 ––.50
 10.––
 
 ––.50
 55.—
-
-per la torcitura o la
-tessitura
-per l’avvolgimento a
-spirale
-
 40.—
+10.––
 
 per l’avvolgimento a
 spirale
@@ -3714,9 +3713,6 @@ corde, cordoncini, nastri
 e cinghie
 
 30.—
-
-10.––
-
 ––.50
 
 37
