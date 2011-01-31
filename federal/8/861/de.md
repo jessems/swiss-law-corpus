@@ -4,8 +4,8 @@ sr: "861"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
 title: "Bundesgesetz vom 4. Oktober 2002 über Finanzhilfen für familienergänzende Kinderbetreuung (KBFHG)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20070101-de-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/31/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-31-20110201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kinderbetreuung
 
 861
 
-vom 4. Oktober 2002 (Stand am 13. Juni 2006)
+vom 4. Oktober 2002 (Stand am 1. Februar 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 116 Absatz 1 der Bundesverfassung1,
@@ -37,7 +37,7 @@ finanziell beteiligen.
 2. Abschnitt: Finanzhilfen
 Art. 2
 
-Empfänger
+Empfängerinnen und Empfänger4
 
 1 Die Finanzhilfen können ausgerichtet werden an:
 
@@ -48,16 +48,11 @@ Kindertagesstätten;
 b.
 
 Einrichtungen für die schulergänzende Betreuung von Kindern bis zum Ende
-der obligatorischen Schulzeit; und
+der obligatorischen Schulzeit;
 
 c.
 
-Strukturen für die Koordination der Betreuung in Tagesfamilien.
-
-2 Die Finanzhilfen werden in erster Linie für neue Institutionen gewährt. Sie können
-
-auch für bestehende Institutionen gewährt werden, die ihr Angebot wesentlich
-erhöhen.
+Strukturen für die Koordination der Betreuung in Tagesfamilien; und
 
 AS 2003 229
 1
@@ -66,6 +61,9 @@ SR 101
 BBl 2002 4219
 3
 BBl 2002 4262
+4
+Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
 
 1
 
@@ -73,18 +71,21 @@ BBl 2002 4262
 
 Schutz der Familie
 
+d.5 natürliche Personen, Kantone, Gemeinden und weitere juristische Personen
+für Projekte mit Innovationscharakter im Bereich der familienergänzenden
+Betreuung von Kindern im Vorschulalter.
+2 Die Finanzhilfen werden in erster Linie für neue Institutionen gewährt. Sie können
+auch für bestehende Institutionen gewährt werden, die ihr Angebot wesentlich
+erhöhen.
+
 Art. 3
 
 Voraussetzungen
 
-1 Die Finanzhilfen können Kindertagesstätten und Einrichtungen für die schulergän-
+1 Die
 
-zende Betreuung gewährt werden:
-a.
-
-die als juristische Personen organisiert und nicht gewinnorientiert sind, oder
-die von der öffentlichen Hand getragen sind;
-
+Finanzhilfen können Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung gewährt werden:
+a.6 die von natürlichen Personen, Kantonen, Gemeinden oder weiteren juristischen Personen geführt werden;
 b.
 
 deren Finanzierung langfristig, mindestens aber für sechs Jahre, gesichert
@@ -105,7 +106,44 @@ b.
 
 die Förderung der Ausbildung der Tagesfamilien.
 
+3 Die Finanzhilfen für Projekte mit Innovationscharakter können gewährt werden,
+
+wenn:
+
+5
+6
+7
+
+2
+
+a.
+
+das Projekt Modellcharakter für die Weiterentwicklung der familienergänzenden Betreuung von Kindern im Vorschulalter hat und zur Schaffung von
+Betreuungsplätzen beiträgt;
+
+b.
+
+das Projekt von den Kantonen oder Gemeinden, in denen es realisiert wird,
+finanziell unterstützt wird; und
+
+c.
+
+die Kantone oder Gemeinden, die ein Gesuch um Finanzhilfen stellen oder
+ein von Dritten durchgeführtes Projekt mit Innovationscharakter mitfinanzieren, die familienergänzende Betreuung von Kindern im Vorschulalter finanziell gesamthaft weiterhin mindestens im selben Umfang unterstützen wie
+im Kalenderjahr vor dem Projektbeginn.7
+
+Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
+Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
+Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
+
+Finanzhilfen für familienergänzende Kinderbetreuung. BG
+
 Art. 4
+
+861
 
 Verfügbare Mittel
 
@@ -115,45 +153,77 @@ Form eines mehrjährigen Verpflichtungskredits.
 2 Aufwand und Personal für den Vollzug werden aus den Mitteln nach Absatz 1
 
 finanziert.
+2bis Für Projekte mit Innovationscharakter dürfen höchstens 15 Prozent der mittels
+
+Verpflichtungskredit zur Verfügung gestellten Mittel eingesetzt werden.8
 3 Übersteigen die Gesuche die zur Verfügung stehenden Mittel, so erlässt das Eid-
 
 genössische Departement des Innern eine Prioritätenordnung; dabei wird eine ausgewogene regionale Verteilung angestrebt.
-Art. 5
+Art. 59
 
 Bemessung und Dauer der Finanzhilfen
 
-1 Die Finanzhilfen decken höchstens einen Drittel der Investitions- und Betriebskos-
+1 Die Finanzhilfen an Kindertagesstätten und Einrichtungen für die schulergänzende
 
-ten und dürfen pro Platz und Jahr 5000 Franken nicht übersteigen.
-2 Sie werden höchstens während drei Jahren ausgerichtet.
+Betreuung decken höchstens einen Drittel der Investitions- und Betriebskosten. Sie
+dürfen pro Platz und Jahr 5000 Franken nicht übersteigen.
+2 Die Finanzhilfen an Strukturen für die Koordination der Betreuung in Tagesfami-
 
-3. Abschnitt: Verfahren4
-Art. 6
+lien decken höchstens einen Drittel der Kosten der Massnahme nach Artikel 3 Absatz 2 Buchstabe a oder b.
+3 Die Finanzhilfen für Projekte mit Innovationscharakter decken höchstens einen
 
-Beitragsgesuch und Entscheid
+Drittel der Kosten des Projekts einschliesslich seiner Evaluation.
+4 Die Finanzhilfen werden während höchstens drei Jahren ausgerichtet.
 
-1 Beitragsgesuche sind beim Bundesamt für Sozialversicherung (Bundesamt) einzu-
+3. Abschnitt: Verfahren10
+Art. 611
 
-reichen.
+Gesuche um Finanzhilfen
 
-4
+1 Gesuche um Finanzhilfen sind beim Bundesamt für Sozialversicherungen (BSV)
 
-2
+einzureichen.
+2 Kindertagesstätten und Einrichtungen für die schulergänzende Betreuung müssen
 
+das Gesuch vor der Betriebsaufnahme oder vor der Erhöhung des Angebots einreichen.
+3 Strukturen für die Koordination der Betreuung in Tagesfamilien müssen das Ge-
+
+such vor Beginn der Durchführung der Massnahme einreichen.
+
+8
+9
+10
+11
+
+Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
+Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
 Fassung gemäss Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
 
-Finanzhilfen für familienergänzende Kinderbetreuung. BG
+3
 
 861
 
-2 Gesuche um Finanzhilfe an Kindertagesstätten und Einrichtungen für die schul-
+Schutz der Familie
 
-ergänzende Betreuung sind vor der Betriebsaufnahme der Institution oder vor der
-Erhöhung des Angebots einzureichen.
-3 Das Bundesamt entscheidet nach Anhörung der zuständigen Behörde des Kantons.
+4 Natürliche Personen, Kantone, Gemeinden und weitere juristische Personen müs-
 
-Art. 75
+sen das Gesuch vor Beginn des Projekts mit Innovationscharakter einreichen.
+Art. 712
+1 Das BSV entscheidet durch Verfügung über die Gesuche der Kindertagesstätten,
+
+der Einrichtungen für die schulergänzende Betreuung und der Strukturen für die
+Koordination der Betreuung in Tagesfamilien; es hört vorher die zuständige Behörde
+des Kantons an.
+2 Das BSV gewährt Finanzhilfen für Projekte mit Innovationscharakter aufgrund von
+
+Leistungsverträgen. Bei Projekten, die von einer natürlichen Person, einer Gemeinde
+oder einer weiteren juristischen Person durchgeführt werden, hört es vorher die
+zuständige Behörde des Kantons an.
 
 4. Abschnitt: Evaluation
 Art. 8
@@ -172,20 +242,19 @@ Referendum, Geltungsdauer und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es gilt während der Dauer von acht Jahren.
 3 Der Bundesrat bestimmt das Inkrafttreten.
+4 Die Geltungsdauer des Gesetzes wird bis zum 31. Januar 2015 letztmals verlän-
 
-Datum des Inkrafttretens: 1. Febr. 20036
+gert.13
+Datum des Inkrafttretens: 1. Febr. 200314
 
-5
-6
-
-Aufgehoben durch Anhang Ziff. 121 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-BRB vom 9. Dez. 2002 (AS 2003 231). Dieses Gesetz gilt bis zum 31. Jan. 2011.
-
-3
-
-861
+12
+13
+14
 
 4
 
-Schutz der Familie
+Fassung gemäss Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
+Eingefügt durch Ziff. I des BG vom 1. Okt. 2010, in Kraft vom 1. Febr. 2011 bis
+31. Jan. 2015 (AS 2011 307; BBl 2010 1627).
+BRB vom 9. Dez. 2002. Dieses Gesetz gilt bis zum 31. Jan. 2011.
