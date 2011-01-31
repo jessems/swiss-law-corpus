@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/114403/de"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/114414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -56,10 +56,17 @@ Wirkungen wissenschaftlicher Tätigkeit.
 4 Sie erbringt Dienstleistungen, die im Zusammenhang mit ihrer Bildungs- und Forschungsaufgabe
 
 stehen.
+5 Sie fördert den Wissens- und Innovationstransfer und leistet einen wirkungsvollen Beitrag zur
+
+Nachhaltigen Entwicklung. [Eingefügt am 3. 6. 2010]
+6 Sie führt eine wissenschaftliche Bibliothek, die ihren Angehörigen und der Öffentlichkeit zugänglich ist.
+
+[Eingefügt am 3. 6. 2010]
+
 Art. 3
 Statut, Leitbild
-1 Die Universität gibt sich ein Universitätsstatut.
-2 Sie erarbeitet ein Leitbild.
+1 Die Universität erlässt das Universitätsstatut. [Fassung vom 3. 6. 2010]
+2 Sie gibt sich ein Leitbild. [Fassung vom 3. 6. 2010]
 3 Sie erlässt die zur Erfüllung ihrer Aufgaben erforderlichen Reglemente.
 
 Art. 4
@@ -68,7 +75,7 @@ Titel, Bescheinigungen
 
 a
 
-Lizentiate und Diplome,
+Bachelor- und Mastertitel sowie Lizenziate und Diplome, [Fassung vom 3. 6. 2010]
 
 b
 
@@ -86,14 +93,13 @@ das Ehrendoktorat für hervorragende Leistungen in Wissenschaft oder Beruf,
 
 b
 
-die Titularprofessur für wissenschaftlich qualifizierte und verdiente Privatdozentinnen und
-Privatdozenten sowie Lehrbeauftragte,
+... [Aufgehoben am 3. 6. 2010]
 
 c
 
 die Honorarprofessur für Persönlichkeiten in wissenschaftlichem Beruf oder öffentlicher Stellung.
 
-3 Sie kann, soweit erforderlich, weitere Titel schaffen.
+3 Sie kann im Universitätsstatut weitere Titel schaffen. [Fassung vom 3. 6. 2010]
 4 Sie entzieht einen Titel
 
 a
@@ -107,8 +113,10 @@ bei Begehung einer schweren Straftat in Ausübung der wissenschaftlichen Tätigk
 5 Sie stellt für erbrachte Studienleistungen Bescheinigungen aus.
 
 Art. 5
-Evaluation
-1 Die Universität überprüft regelmässig die Qualität von Lehre, Forschung und Dienstleistung.
+Qualitätssicherung und -entwicklung [Fassung vom 3. 6. 2010]
+1 Die Universität überprüft, sichert und entwickelt [Fassung vom 3. 6. 2010] regelmässig die Qualität von
+
+Lehre, Forschung und Dienstleistung.
 2 Der Regierungsrat regelt die Grundzüge.
 
 Art. 6
@@ -131,16 +139,9 @@ d
 
 Gymnasien. [Fassung vom 27. 3. 2007]
 
-2 Sie arbeitet zusammen mit
+2 Sie arbeitet mit den Universitätsspitälern sowie mit weiteren Spitälern zusammen. [Fassung vom 3. 6.
 
-a
-
-den Universitätsspitälern und weiteren Spitälern,
-
-b
-
-der Universitätsbibliothek.
-
+2010]
 3 Sie fördert den Austausch von Studierenden, Forschenden und Lehrenden aus dem In- und Ausland.
 4 Sie fördert die gegenseitige Anerkennung von Studienleistungen und Abschlüssen aus dem In- und
 
@@ -161,9 +162,9 @@ informiert sie regelmässig über Schwerpunkte und Ergebnisse ihrer Tätigkeit.
 II. Angehörige der Universität
 1. Gemeinsame Bestimmungen
 Art. 9
+
 Begriff
 1 Angehörige der Universität sind die Studierenden sowie die Mitarbeiterinnen und Mitarbeiter.
-
 2 Mitarbeiterinnen und Mitarbeiter sind
 
 a
@@ -179,12 +180,13 @@ c
 die weiteren Mitarbeiterinnen und Mitarbeiter.
 
 Art. 10
-Wissenschaftsfreiheit
+Freiheit und Verantwortung der Wissenschaft [Fassung vom 3. 6. 2010]
 1 Die Freiheit von Forschung und Lehre ist gewährleistet.
-2 Lernfreiheit besteht im Rahmen der Studienreglemente und Studienpläne.
-3 Forschungsuntersuchungen am Menschen sind zum Schutz der Versuchspersonen einer
+2 Die Studierenden werden darauf vorbereitet, nach wissenschaftlichen Methoden und Erkenntnissen
 
-Ethikkommission zu unterbreiten. Der Regierungsrat regelt die Grundzüge durch Verordnung.
+sowie nach ethischen Grundsätzen zu handeln. [Fassung vom 3. 6. 2010]
+3 Lernfreiheit besteht im Rahmen der Studienreglemente und Studienpläne. [Fassung vom 3. 6. 2010]
+
 Art. 11
 Sprachen
 1 Die deutsche und französische Landessprache sind gleichberechtigt.
@@ -217,12 +219,12 @@ der Neuordnung der Studien,
 
 b
 
-der Evaluation und
+der Qualitätssicherung und -entwicklung sowie [Fassung vom 3. 6. 2010]
 
 c
 
-der Vorbereitung der Anstellung [Fassung vom 2. 4. 2008] von ordentlichen Professorinnen und
-Professoren.
+der Vorbereitung der Anstellung [Fassung vom 2. 4. 2008] von ordentlichen und
+ausserordentlichen [Fassung vom 3. 6. 2010] Professorinnen und Professoren.
 
 Art. 14
 Information, Anträge
@@ -247,20 +249,20 @@ eigenen wissenschaftlichen Beitrag geleistet haben.
 2. Mitarbeiterinnen und Mitarbeiter
 2.1 Allgemeine Bestimmungen
 Art. 18
-Dienstrecht, Gehalt, Anstellung
+Personalrecht, Gehalt, Anstellung [Fassung vom 3. 6. 2010]
 1 Soweit dieses Gesetz und seine Ausführungsbestimmungen keine besonderen Vorschriften über die
 
-Anstellung der Mitarbeiterinnen und Mitarbeiter enthalten, gilt die Gesetzgebung über das öffentliche
-Dienstrecht.
-2 Der Grosse Rat legt die Grundzüge der Gehaltsordnung für die Mitarbeiterinnen und Mitarbeiter durch
+Anstellung der Mitarbeiterinnen und Mitarbeiter enthalten, gilt die Personalgesetzgebung [Fassung vom 3.
+6. 2010].
+2 ... [Aufgehoben am 3. 6. 2010]
+3 Der Regierungsrat regelt das Nähere zum Gehalt und zur Anstellung sowie die Zuständigkeiten
 
-Dekret fest.
-3 Der Regierungsrat regelt das Nähere zum Gehalt und zur Anstellung durch Verordnung. Er kann für die
-
-in Forschung und Lehre tätigen Mitarbeiterinnen und Mitarbeiter Regelungen vorsehen, die vom
-Personalgesetz abweichen; dies gilt für Befristungen des Angestelltenverhältnisses, die Bemessung des
+[Fassung vom 3. 6. 2010] durch Verordnung. Er kann für die in Forschung und Lehre tätigen
+Mitarbeiterinnen und Mitarbeiter Regelungen vorsehen, die von der Personalgesetzgebung [Fassung vom
+3. 6. 2010] abweichen; dies gilt für Befristungen des Angestelltenverhältnisses, die Bemessung des
 Gehalts innerhalb der gesetzlichen Höchstbeträge, Fristen und Termine für die Beendigung des
 Angestelltenverhältnisses sowie Folgen von dessen Beendigung. [Fassung vom 2. 4. 2008]
+
 Art. 19
 Nebenbeschäftigung
 1 Nebenbeschäftigungen sind bewilligungspflichtig. Sie dürfen die dienstliche Tätigkeit und den
@@ -298,6 +300,7 @@ die fachliche und fächerübergreifende Fortbildung ihrer Mitarbeiterinnen und M
 
 entsprechenden Fortbildung verpflichtet.
 2.2 Dozentinnen und Dozenten
+
 Art. 21
 Kategorien
 1 Dozentinnen und Dozenten sind
@@ -308,15 +311,15 @@ die ordentlichen Professorinnen und Professoren,
 
 b
 
-die Titularprofessorinnen und Titularprofessoren,
+die ausserordentlichen Professorinnen und Professoren, [Fassung vom 3. 6. 2010]
 
 c
 
-die Assistenzprofessorinnen und Assistenzprofessoren,
+die hauptamtlichen Dozentinnen und Dozenten, [Fassung vom 3. 6. 2010]
 
 d
 
-die Privatdozentinnen und Privatdozenten,
+die Assistenzprofessorinnen und Assistenzprofessoren, [Fassung vom 3. 6. 2010]
 
 e
 
@@ -333,35 +336,45 @@ Art. 22
 Forschungs- und Bildungsurlaube
 1 Die Universität kann Dozentinnen und Dozenten Forschungs- oder Bildungsurlaube gewähren.
 2 Über den Forschungs- oder Bildungsurlaub ist Rechenschaft abzulegen.
+3 Der Regierungsrat regelt das Nähere, insbesondere die Einzelheiten zur Gewährung von Forschungs-
 
+und Bildungsurlauben sowie den Umfang der Gehaltskürzung und der Rückzahlungspflicht, durch
+Verordnung. [Eingefügt am 3. 6. 2010]
 Art. 23
-Ordentliche Professorinnen und Professoren
-1. Anstellung [Fassung vom 2. 4. 2008]
-1 Die Besetzung einer ordentlichen Professur setzt einen Bedarfsnachweis voraus.
+Ordentliche und ausserordentliche Professorinnen und Professoren [Fassung vom 3. 6. 2010]
+1 Die Besetzung einer ordentlichen oder ausserordentlichen [Fassung vom 3. 6. 2010] Professur setzt
+
+einen Bedarfsnachweis voraus.
 2 Die Fakultät schlägt geeignete Kandidatinnen oder Kandidaten vor. Bei nichtfakultären ordentlichen
 
 Professuren bestimmt das Universitätsstatut, welches Organ oder welche Kommission für die Vorbereitung
 zuständig ist.
-3 Die Universitätsleitung führt nach Absprache mit der Erziehungsdirektion die Anstellungsverhandlung
+3 ... [Aufgehoben am 3. 6. 2010]
 
-[Fassung vom 2. 4. 2008] mit der Kandidatin oder dem Kandidaten.
+Art. 24 [Fassung vom 3. 6. 2010]
+2. Beitrag an den Einkauf in eine Pensionskasse
+1 Bei der Anstellung von ordentlichen oder ausserordentlichen Professorinnen und Professoren kann die
 
-Art. 24
-2. Beitrag an den Einkauf in die Pensionskasse
-1 Die Universität kann bei der Anstellung [Fassung vom 2. 4. 2008] von ordentlichen Professorinnen und
+Universität ausnahmsweise Beiträge für den Einkauf in eine Pensionskasse gewähren.
+2 Der Beitrag darf 200 000 Franken und den selbst geleisteten Einkauf der anzustellenden Person nicht
 
-Professoren ausnahmsweise einen angemessenen Beitrag als Darlehen an den Einkauf in die
-Pensionskasse gewähren.
-2 Der Grosse Rat legt die Grundsätze durch Dekret fest.
+überschreiten.
+3 Der gewährte Beitrag ist bei Auflösung des Anstellungsverhältnisses während der ersten drei Jahre
+
+nach der Anstellung vollständig zurückzuzahlen. Bei einer späteren Auflösung des
+Anstellungsverhältnisses vermindert sich die rückzahlungspflichtige Summe je vollendetes Dienstjahr um
+fünf Prozent des gewährten Beitrags.
+4 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 Art. 25
 Assistenzprofessorinnen und Assistenzprofessoren
 Die Dauer der Anstellung von Assistenzprofessorinnen und Assistenzprofessoren ist befristet.
 Art. 26
 Interessenvertretung
-Die Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis f können sich zur Wahrung
-ihrer Interessen in einem Verein zusammenschliessen. Dieser nimmt ihre Mitwirkungs- und
-Mitbestimmungsrechte wahr.
+Die Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben c bis f [Fassung vom 3. 6. 2010]
+können sich zur Wahrung ihrer Interessen in einem Verein zusammenschliessen. Dieser nimmt ihre
+Mitwirkungs- und Mitbestimmungsrechte wahr.
+
 2.3 Assistentinnen und Assistenten
 Art. 27
 Grundsätze
@@ -373,14 +386,13 @@ Arbeiten zu verwenden, namentlich für Promotion und Habilitation.
 4 Der Regierungsrat legt die Kategorien der Assistentinnen und Assistenten fest.
 
 Art. 28
-
 Interessenvertretung
 Die Assistentinnen und Assistenten können sich zur Wahrung ihrer Interessen in einem Verein
 zusammenschliessen. Dieser nimmt ihre Mitwirkungs- und Mitbestimmungsrechte wahr.
 3 Studierende
-Art. 29
-Zulassung
-1 Als Studierende oder Studierender wird zugelassen, wer
+Art. 29 [Fassung vom 3. 6. 2010]
+Zulassung zum Bachelor- und zum Master-Studiengang
+1 Als Studentin oder Student wird zu einem Bachelor-Studiengang zugelassen, wer
 
 a
 
@@ -388,19 +400,103 @@ einen eidgenössischen oder eidgenössisch anerkannten Maturitätsausweis besitz
 
 b
 
-sich über eine als gleichwertig anerkannte Vorbildung ausweist oder
+Inhaberin oder Inhaber eines Bachelortitels einer schweizerischen universitären Hochschule,
+Fachhochschule oder pädagogischen Hochschule ist,
 
 c
 
-eine Aufnahmeprüfung bestanden hat. Eine abgeschlossene Berufsmaturität wird angemessen
-berücksichtigt.
+sich über eine als gleichwertig anerkannte Vorbildung ausweist,
 
-2 Der Regierungsrat legt die Zulassungsbedingungen fest und regelt die Aufnahmeprüfungen. [Fassung
+d
 
-vom 27. 3. 2007]
-3 Das Universitätsstatut regelt das Verfahren der Zulassung, insbesondere die Voranmeldung und die
+einen Berufsmaturitätsausweis zusammen mit dem Ausweis über bestandene
+Ergänzungsprüfungen der Schweizerischen Maturitätskommission besitzt oder
 
-Immatrikulation, und das Verfahren der Exmatrikulation.
+e
+
+sich über eine teilweise anerkannte Vorbildung ausweist und die Aufnahmeprüfung bestanden
+hat.
+
+2 Die Universität regelt die Aufnahmebedingungen und das Aufnahmeverfahren gemäss Absatz 1
+
+Buchstabe f durch Reglement. [Buchstabe f tritt zu einem späteren Zeitpunkt in Kraft.]
+3 Ein Bachelortitel einer schweizerischen universitären Hochschule oder ein gleichwertiger Abschluss
+
+berechtigen zur Zulassung zu allen Master-Studiengängen in der entsprechenden Studienrichtung.
+4 Ein Bachelortitel einer schweizerischen universitären Hochschule oder ein gleichwertiger Abschluss
+
+berechtigen zur Zulassung zu allen Master-Studiengängen in einer anderen Studienrichtung, sofern die in
+den Studienreglementen gestellten zusätzlichen Anforderungen erfüllt werden.
+5 Ein endgültiger Ausschluss in einem Studiengang infolge Nichtbestehens von Leistungskontrollen an
+
+einer anderen Hochschule schliesst eine Zulassung zum Studium im gleichen Studiengang aus. Der
+Regierungsrat kann Ausnahmen durch Verordnung vorsehen.
+6 Die Zulassungsvoraussetzungen nach Bundesrecht bleiben vorbehalten.
+7 Die Universität regelt das Nähere zur Gleichwertigkeit gemäss den Absätzen 1, 3 und 4 durch
+
+Reglement.
+Art. 29a [Eingefügt am 3. 6. 2010]
+Zulassung zur Weiterbildung
+Die Universität regelt die Zulassung zu ihren Weiterbildungsangeboten in den Weiterbildungsreglementen.
+Art. 29b [Eingefügt am 3. 6. 2010]
+Verfahren
+Das Universitätsstatut regelt das Verfahren der Anmeldung und der Immatrikulation sowie das Verfahren
+der Exmatrikulation.
+Art. 29c [Eingefügt am 3. 6. 2010]
+
+Zulassungsbeschränkungen
+1. Grundsatz
+1 Die Zulassung kann für die Studiengänge der Medizin sowie der Sportwissenschaften beschränkt
+
+werden, sofern
+a
+
+die Universität geeignete Massnahmen zur Vermeidung von Beschränkungen ergriffen hat,
+
+b
+
+die Ressourcen des Kantons und der Universität eine Verbesserung der Aufnahmefähigkeit nicht
+zulassen,
+
+c
+
+ein ordnungsgemässes Studium nicht mehr sichergestellt werden kann und
+
+d
+
+die Koordination mit den anderen Universitäten gewährleistet ist.
+
+2 Die Beschränkungen dürfen nur so lange andauern und nur so weit gehen, als dies die vorhandenen
+
+Kapazitäten in den betroffenen Studiengängen erfordern.
+Art. 29d [Eingefügt am 3. 6. 2010]
+2. Eignung
+1 Bei Zulassungsbeschränkungen zum Bachelor-Studiengang entscheidet die Eignung der
+
+Studienanwärterinnen und Studienanwärter über die Zulassung.
+2 Die Eignungsabklärung erfolgt vor Aufnahme des Bachelor-Studiengangs durch fachbezogene
+
+Eignungsverfahren.
+3 Bei Zulassungsbeschränkungen zum Master-Studiengang entscheidet in erster Linie der Studienort des
+
+Bachelor-Studiengangs über die Zulassung.
+4 Der Regierungsrat regelt das Nähere durch Verordnung.
+
+Art. 29e [Eingefügt am 3. 6. 2010]
+3. Anordnung
+1 Der Regierungsrat beschliesst die Zulassungsbeschränkungen auf Antrag der Universitätsleitung jeweils
+
+für ein Jahr.
+2 Die Vereinigung der Studierenden ist anzuhören.
+
+Art. 29f [Eingefügt am 3. 6. 2010]
+4. Ausländische Studienanwärterinnen und Studienanwärter
+1 Bei Zulassungsbeschränkungen können für ausländische Studienanwärterinnen und Studienanwärter
+
+ohne Niederlassungsbewilligung besondere Zulassungsbedingungen festgelegt werden, insbesondere
+betreffend Wohnsitz, Ausländerstatus und Vorbildungsausweis.
+2 Der Regierungsrat regelt das Nähere durch Verordnung.
+
 Art. 30
 Studiendauer
 1 Die Studienpläne sind so auszugestalten, dass Vollzeitstudierende ihr Studium in der Regelzeit, die
@@ -426,7 +522,9 @@ Rechtspersönlichkeit.
 Studierenden sein.
 Art. 32
 2. Aufgaben, Finanzierung
-1 Die Vereinigung der Studierenden vertritt die Anliegen und Interessen der Studierenden.
+1 Die Vereinigung der Studierenden vertritt die auf die Ausbildung bezogenen Anliegen und Interessen der
+
+Studierenden. Sie ist dabei parteipolitisch und konfessionell neutral. [Fassung vom 3. 6. 2010]
 2 Sie kann den Studierenden und weiteren Angehörigen der Universität Dienstleistungen und kulturelle
 
 Veranstaltungen anbieten.
@@ -435,9 +533,10 @@ Veranstaltungen anbieten.
 Finanzierung der Vereinigung der Studierenden.
 III. Organisation
 1. Allgemeine Bestimmungen
-Art. 33
+Art. 33 [Fassung vom 3. 6. 2010]
 Gliederung der Universität
-Die Universität besteht aus folgenden Organisationseinheiten:
+1 Die Universität besteht aus folgenden Organisationseinheiten:
+
 a
 
 Gesamtuniversität,
@@ -453,6 +552,9 @@ Instituten,
 d
 
 weiteren Organisationseinheiten.
+
+2 Der Regierungsrat beschliesst über die Schaffung und Aufhebung von Fakultäten.
+3 Im Übrigen regelt die Universität die Organisation im Universitätsstatut und in den Reglementen.
 
 Art. 34
 Organe
@@ -493,7 +595,9 @@ die Rekurskommission.
 2.1 Senat
 Art. 35
 Stellung, Zusammensetzung
-1 Der Senat ist das oberste Organ der Universität.
+1 Der Senat ist das oberste rechtsetzende Organ der Universität und unterstützt die Universitätsleitung bei
+
+der Erfüllung des Leistungsauftrags des Regierungsrates. [Fassung vom 3. 6. 2010]
 2 Dem Senat gehören an
 
 a
@@ -514,12 +618,13 @@ eine Delegierte oder ein Delegierter der interfakultären und gesamtuniversitär
 
 e
 
-... [Aufgehoben am 8. 9. 2004]
+vier Delegierte der Studentinnen und Studenten, wobei pro Fakultät nur eine Person Einsitz
+nimmt, [Fassung vom 3. 6. 2010]
 
 f
 
-je zwei Delegierte der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben b bis
-e, der Assistentinnen und Assistenten sowie der Studierenden.
+je zwei Delegierte der Dozentinnen und Dozenten gemäss Artikel 21 Absatz 1 Buchstaben c bis e
+und der Assistentinnen und Assistenten. [Fassung vom 3. 6. 2010]
 
 3 Kleine Fakultäten können anstelle der Dekanin oder des Dekans eine andere Delegierte oder einen
 
@@ -529,61 +634,70 @@ anderen Delegierten in den Senat entsenden.
 
 Art. 36
 Zuständigkeiten
-1 Der Senat
+1 Der Senat [Absatz 1 Fassung vom 3. 6. 2010]
 
 a
 
-erlässt das Universitätsstatut;
+erlässt das Universitätsstatut,
 
 b
 
-erlässt die gesamtuniversitären Reglemente;
+erlässt die gesamtuniversitären Reglemente, namentlich über die Finanzen,
 
 c
 
-erarbeitet das Leitbild;
+erlässt das Leitbild,
 
 d
 
-nimmt Stellung zu Fragen von gesamtuniversitärer Bedeutung;
+genehmigt die Weiterbildungsreglemente der Fakultäten,
 
 e
 
-beschliesst den Mehrjahres- und Finanzplan;
+genehmigt die Fakultätsreglemente,
 
 f
 
-verabschiedet den Geschäftsbericht und den Leistungsbericht;
+genehmigt den Mehrjahresplan der Universität,
 
 g
 
-trifft die wesentlichen Beschlüsse über die Organisation, soweit damit nicht die Schaffung,
-Veränderung und Aufhebung von ordentlichen Professuren verbunden ist;
+nimmt Stellung zum Leistungsauftrag des Regierungsrates an die Universität,
 
 h
 
-stellt Antrag für die Wahl beziehungsweise Anstellung [Fassung vom 2. 4. 2008] der Mitglieder der
-Universitätsleitung;
+genehmigt den Geschäftsbericht,
 
 i
 
-wählt die Mitglieder der ständigen Kommissionen und genehmigt die Geschäftsordnungen der
-ständigen Kommissionen;
+nimmt Kenntnis von den weiteren Berichten gemäss Artikel 60,
 
 k
 
-wählt die Delegierten in wissenschafts- und hochschulpolitische Gremien;
+nimmt Stellung zu Fragen von gesamtuniversitärer Bedeutung,
 
 l
 
-genehmigt die Statuten der Vereinigung der Studierenden;
+wirkt bei der Wahl oder Anstellung der Mitglieder der Universitätsleitung mit,
 
-m verleiht die Honorarprofessur;
+m wählt die Mitglieder der ständigen Kommissionen und genehmigt deren Geschäftsordnungen,
 n
 
-schafft weitere Titel;
+wählt die Delegierten in wissenschafts- und hochschulpolitische Gremien,
 
 o
+
+genehmigt die Statuten der Vereinigung der Studierenden,
+
+p
+
+verleiht die Honorarprofessur,
+
+q
+
+schafft weitere Titel,
+
+r
 
 entzieht Titel.
 
@@ -593,7 +707,10 @@ entzieht Titel.
 Art. 37
 Stellung, Zusammensetzung
 1 Die Universitätsleitung ist das Führungs- und Koordinationsorgan der Universität.
-2 Sie setzt sich zusammen aus
+2 Sie ist gegenüber dem Regierungsrat für die Erfüllung des Leistungsauftrags verantwortlich. [Fassung
+
+vom 3. 6. 2010]
+3 Sie besteht aus höchstens sieben Mitgliedern. Sie setzt sich zusammen aus [Eingefügt am 3. 6. 2010]
 
 a
 
@@ -601,73 +718,90 @@ der Rektorin oder dem Rektor,
 
 b
 
-zwei Vizerektorinnen oder Vizerektoren,
+den Vizerektorinnen oder Vizerektoren und
 
 c
 
-der akademischen Direktorin oder dem akademischen Direktor und der Verwaltungsdirektorin
-oder dem Verwaltungsdirektor.
+der Verwaltungsdirektorin oder dem Verwaltungsdirektor.
 
-Art. 38
-Amtsdauer, Beschäftigungsgrad
-1 Die Amtsdauer der Rektorin oder des Rektors sowie der Vizerektorinnen oder Vizerektoren beträgt vier
+Art. 38 [Fassung vom 3. 6. 2010]
 
-Jahre. Wiederwahl ist möglich.
-2 Die Rektorin oder der Rektor ist ganzzeitlich, die Vizerektorinnen oder Vizerektoren sind in dieser
+Wahl und Amtsdauer
+1 Der Regierungsrat stellt die Verwaltungsdirektorin oder den Verwaltungsdirektor an und wählt die
 
-Funktion zu mindestens 50 Prozent tätig.
+übrigen Mitglieder der Universitätsleitung für eine Amtsdauer von vier Jahren.
+2 Wiederwahl ist möglich.
+3 Die Erziehungsdirektion bestimmt das Verfahren für die Anstellung oder die Wahl der Mitglieder der
+
+Universitätsleitung. Die Erziehungsdirektion und der Senat stellen gemeinsam Antrag für die Anstellung
+oder die Wahl der Mitglieder der Universitätsleitung.
+4 Bezüglich Rücktritt, Abberufung und Nichtwiederwahl gelten die Bestimmungen der
+
+Personalgesetzgebung sinngemäss, wobei das Verwaltungsgericht die Abberufung von gewählten
+Mitgliedern der Universitätsleitung auf Antrag des Regierungsrates verfügt.
 Art. 39
 Zuständigkeiten
 1. Universitätsleitung
-1 Die Universitätsleitung
+1 Die Universitätsleitung [Absatz 1 Fassung vom 3. 6. 2010]
 
 a
 
-koordiniert Lehre, Forschung und Dienstleistung;
+setzt den Leistungsauftrag des Regierungsrates um,
 
 b
 
-vollzieht die Beschlüsse der kantonalen Behörden und des Senats;
+koordiniert Lehre, Forschung und Dienstleistung,
 
 c
 
-erarbeitet den Mehrjahres- und Finanzplan;
+vollzieht die Beschlüsse des Senats,
 
 d
 
-erarbeitet den Geschäftsbericht und den Leistungsbericht;
+beschliesst den Mehrjahresplan der Universität,
 
 e
 
-führt den Finanzhaushalt der Universität;
+beschliesst den Geschäftsbericht,
 
 f
 
-verwaltet das Vermögen der Universität;
+beschliesst die weiteren Berichte gemäss Artikel 60,
 
 g
 
-stellt die Mitarbeiterinnen und Mitarbeiter mit Ausnahme der ordentlichen Professorinnen und
-Professoren an; [Fassung vom 2. 4. 2008]
+führt den Finanzhaushalt der Universität,
 
 h
 
-beschliesst über die Schaffung, Veränderung und Aufhebung von Stellen mit Ausnahme der
-ordentlichen Professuren;
+stellt die Mitarbeiterinnen und Mitarbeiter an,
 
 i
 
-beschliesst über die Organisation, soweit dieses Gesetz nicht andere Zuständigkeiten vorsieht;
+beschliesst über die Schaffung, Veränderung und Aufhebung von Stellen,
 
 k
 
-genehmigt die Studienpläne;
+beschliesst über die Organisation, soweit dieses Gesetz nicht andere Zuständigkeiten vorsieht,
 
 l
 
-stellt ein fächerübergreifendes Lehrangebot sicher;
+genehmigt die Studienpläne,
 
-m erteilt die Lehrbefugnis und verleiht die Titularprofessur.
+m stellt ein fächerübergreifendes Lehrangebot sicher,
+n
+
+erteilt die Lehrbefugnis und verleiht Titel, soweit die Universitätsgesetzgebung dies vorsieht,
+
+o
+
+schliesst mit den Fakultäten Leistungsvereinbarungen gestützt auf den Leistungsauftrag des
+Regierungsrates ab,
+
+p
+
+beschliesst über die Zulassung zum Studium.
+
 2 Sie erfüllt die weiteren Aufgaben, die ihr durch die Universitätsgesetzgebung übertragen sind.
 
 Art. 40
@@ -709,23 +843,33 @@ Art. 44
 
 a
 
-wählt die Dekanin oder den Dekan;
+wählt die Dekanin oder den Dekan,
 
 b
 
-erlässt das Fakultätsreglement;
+erlässt das Fakultätsreglement,
 
 c
 
-erlässt die Studienreglemente;
+erlässt die Studienreglemente,
 
 d
 
-verleiht Lizentiate, Diplome und Doktorate;
+erlässt die Weiterbildungsreglemente, [Fassung vom 3. 6. 2010]
 
 e
 
-stellt Antrag für die Lehrbefugnis und die Titularprofessur.
+verleiht Bachelor- und Mastertitel sowie Lizenziate, Diplome und Doktorate, [Fassung vom 3. 6.
+2010]
+
+f
+
+stellt Antrag für die Lehrbefugnis und die Verleihung weiterer Titel, [Eingefügt am 3. 6. 2010]
+
+g
+
+ist verantwortlich für die Umsetzung der Leistungsvereinbarung mit der Universitätsleitung.
+[Eingefügt am 3. 6. 2010]
 
 2 Es erfüllt die weiteren Aufgaben, die ihm durch die Universitätsgesetzgebung übertragen sind.
 
@@ -750,6 +894,7 @@ Art. 47
 Departemente
 Institute oder andere Organisationseinheiten können für die bessere Erfüllung ihrer Aufgaben zu
 Departementen zusammengefasst werden.
+
 Art. 48
 Interfakultäre und gesamtuniversitäre Einheiten
 1 Die interfakultäre oder gesamtuniversitäre Einheit erfüllt ihre Aufgaben in Zusammenarbeit mit dem
@@ -792,7 +937,6 @@ Forschung und Lehre nicht beeinträchtigen.
 3 Der Regierungsrat sieht bei Aufträgen ab einer bestimmten Auftragssumme eine Genehmigungspflicht
 
 vor.
-
 4 Er bezeichnet die Organisationseinheiten, die ein ständiges Dienstleistungsangebot gegenüber der
 
 Öffentlichkeit aufrechterhalten müssen, und umschreibt dessen Umfang.
@@ -809,64 +953,46 @@ Aufgaben in Lehre und Forschung ab.
 Art. 54
 2. Verhältnis zur Universität
 1 Die Universitätsspitäler unterstehen der Spitalgesetzgebung.
-2 Für die Anstellung [Fassung vom 2. 4. 2008] und das Angestelltenverhältnis der in den
+2 Für die Anstellung und das Angestelltenverhältnis der an den Universitätsspitälern tätigen ordentlichen
 
-Universitätsspitälern tätigen ordentlichen Professorinnen und Professoren gilt dieses Gesetz. Die
-privatärztliche Tätigkeit richtet sich nach den Bestimmungen der Spitalgesetzgebung.
+und ausserordentlichen Professorinnen und Professoren gilt dieses Gesetz. Die medizinische
+
+Dienstleistungs- und Führungsfunktion richtet sich nach den für die Universitätsspitäler geltenden
+Erlassen. [Fassung vom 3. 6. 2010]
 3 Für die Anstellung und das Angestelltenverhältnis der in den Universitätsspitälern tätigen
 
 Mitarbeiterinnen und Mitarbeiter mit universitärem Auftrag gelten die Bestimmungen der
 Universitätsspitäler. Das Universitätsstatut regelt das Verhältnis dieser Mitarbeiterinnen und Mitarbeiter zur
 Universität, insbesondere bezüglich der Mitwirkung und Mitbestimmung.
-4 Der Regierungsrat beschliesst über die Schaffung, Veränderung und Aufhebung von ordentlichen
+4 Die Universitätsleitung beschliesst im Einvernehmen mit dem betroffenen Universitätsspital über die
 
-Professuren der Universitätsspitäler sowie über die damit verbundenen Veränderungen der Organisation.
-Die Spitalleitungen beschliessen über die Schaffung, Veränderung und Aufhebung der übrigen Stellen mit
-universitärem Auftrag im Rahmen der Leistungsvereinbarung.
-Art. 55
-3. Verordnung
-Der Regierungsrat regelt die Beziehungen zwischen der Universität und den Universitätsspitälern sowie
-der Erziehungsdirektion und der Gesundheits- und Fürsorgedirektion durch Verordnung. Er regelt
-insbesondere das Zusammenwirken dieser Institutionen bei
+Schaffung, Veränderung und Aufhebung sowie über die Besetzung von ordentlichen und
+ausserordentlichen Professuren mit einem medizinischen Dienstleistungsauftrag an einem
+Universitätsspital. [Fassung vom 3. 6. 2010]
+5 Die Spitalleitungen beschliessen über die Schaffung, Veränderung und Aufhebung der übrigen Stellen
+
+mit universitärem Auftrag im Rahmen ihres Leistungsauftrags. [Eingefügt am 3. 6. 2010]
+Art. 55 [Fassung vom 3. 6. 2010]
+3. Vertrag zwischen Universität und Universitätsspitälern
+Die Universität und die Universitätsspitäler regeln ihre Beziehungen untereinander in den Verträgen
+gemäss Artikel 53. Sie legen das Verfahren bei Uneinigkeit fest und regeln das Zusammenwirken,
+insbesondere bei
 a
 
-Entscheidungen über die Organisation,
+der Anstellung der ordentlichen und ausserordentlichen Professorinnen und Professoren mit
+medizinischem Dienstleistungsauftrag an einem Universitätsspital sowie bei der Auflösung der
+Anstellung,
 
 b
 
-der Anstellung [Fassung vom 2. 4. 2008] der in den Universitätsspitälern tätigen ordentlichen
-Professorinnen und Professoren,
-
-c
-
-der Schaffung, Veränderung und Aufhebung von ordentlichen Professuren,
-
-d
-
-der Übertragung und Ausübung von Leitungsfunktionen im administrativen, im ärztlichen und im
-akademischen Bereich,
-
-e
-
-der Gewährung von Forschungs- und Bildungsurlauben,
-
-f
-
-der Planung und Finanzierung.
+der Gewährung von Forschungs- und Bildungsurlauben.
 
 Art. 56
-Universitätsbibliothek
-1 Die Übertragung von Aufgaben im Bibliothekswesen an die Universitätsbibliothek erfolgt durch Vertrag
-
-zwischen dem Regierungsrat und der Universitätsbibliothek.
-2 Die Universität schliesst mit der Universitätsbibliothek gestützt auf diesen Vertrag eine
-
-Leistungsvereinbarung.
+... [Aufgehoben am 3. 6. 2010]
 V. Hochschulplanung und Finanzierung
 Art. 57
 Finanzrecht
 Für den Finanzhaushalt der Universität gilt die Finanzhaushaltgesetzgebung, soweit dieses Gesetz keine
-
 besonderen Vorschriften enthält.
 Art. 58
 Hochschulplanung
@@ -898,6 +1024,7 @@ Universität eine Leistungsvereinbarung ab. [Fassung vom 8. 9. 2004]
 3 ... [Aufgehoben am 19. 6. 2003]
 
 Art. 60
+
 Berichterstattung
 Die Universität erstellt
 a
@@ -930,9 +1057,8 @@ Vereinbarungen über Hochschulbeiträge
 2 Die Beiträge sind unter angemessener Berücksichtigung der Kosten der einzelnen Studiengänge und
 
 der Standortvorteile grundsätzlich kostendeckend festzulegen.
-
 Art. 65
-Gebühren für die Ausbildung [Fassung vom 29. 11. 2000]
+2. Studiengebühren [Fassung vom 3. 6. 2010]
 1 Die Universität erhebt für ihre Leistungen in der Ausbildung Gebühren.
 2 Die Studiengebühren betragen 500 bis 1000 Franken pro Semester. [Fassung vom 29. 11. 2000]
 3 Für Studierende, welche die durch das Studienreglement vorgesehene Studiendauer ohne wichtigen
@@ -942,9 +1068,31 @@ Grund überschreiten, können die Studiengebühren höchstens bis zur Kostendeck
 
 zusätzliche, grundsätzlich kostendeckende und marktgerechte Gebühren erhoben werden. [Fassung vom
 29. 11. 2000]
-5 Der Regierungsrat regelt Erhebung und Verwendung von Prüfungsgebühren und die Gebühren für
+5 Für ausländische Studierende ohne Niederlassungsbewilligung können unter Berücksichtigung
 
-Auskultantinnen und Auskultanten. [Eingefügt am 29. 11. 2000]
+internationaler Abkommen kostendeckende Gebühren erhoben werden. [Eingefügt am 3. 6. 2010]
+6 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
+
+der Erziehungsdirektion übertragen. [Eingefügt am 3. 6. 2010]
+Art. 65a [Eingefügt am 3. 6. 2010]
+3. Doktorats- und Auskultantengebühren
+1 Die Doktoratsgebühren betragen 100 bis 500 Franken pro Semester.
+2 Die Gebühren für Auskultantinnen und Auskultanten betragen höchstens 150 Franken pro
+
+Semesterwochenstunde und höchstens 1200 Franken pro Semester.
+3 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
+
+der Erziehungsdirektion übertragen.
+Art. 65b [Eingefügt am 3. 6. 2010]
+
+4. Prüfungs-, Promotions- und Habilitationsgebühren
+1 Die Gebühren für das Ablegen sämtlicher Leistungskontrollen betragen für einen Studiengang
+
+höchstens 600 Franken.
+2 Die Gebühren für die Promotion und die Habilitation betragen je höchstens 600 Franken.
+3 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
+
+der Erziehungsdirektion übertragen.
 Art. 66
 Kursgelder
 1 Die Universität erhebt für ihre Leistungen in der Weiter- und Fortbildung Kursgelder. Diese sind
@@ -957,25 +1105,66 @@ Gebühren für soziale und kulturelle Einrichtungen
 1 Die Universität kann von den Benützerinnen und Benützern sowie von ihren Angehörigen Gebühren für
 
 soziale und kulturelle Einrichtungen sowie den Sport erheben.
-2 Das Universitätsstatut bezeichnet die entsprechenden Einrichtungen. Der Regierungsrat bestimmt die
+2 Für die Mitarbeiterinnen und Mitarbeiter der Universität beträgt die Gebühr pro Jahr höchstens ein
 
-Höhe der Gebühren.
+Promille des Jahresgehalts. [Fassung vom 3. 6. 2010]
+3 Für die Studierenden beträgt die Gebühr pro Semester zusätzlich zu den Studiengebühren höchstens
+
+vier Prozent der Studiengebühren. [Eingefügt am 3. 6. 2010]
+4 Der Regierungsrat bezeichnet durch Verordnung die entsprechenden Einrichtungen und regelt die
+
+Gebühren. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen. [Eingefügt am
+3. 6. 2010]
+
 Art. 68
 Ständige Dienstleistungen
-1 Die Universität erhebt für die ständigen Dienstleistungen Gebühren. Diese sind grundsätzlich
+1. Gebühren [Fassung vom 3. 6. 2010]
+1 Die Universität erhebt für die ständigen Dienstleistungen Gebühren. Diese sind n der Regel [Fassung
 
-kostendeckend und marktgerecht festzulegen.
-2 Die Erziehungsdirektion erlässt die Tarife. Sie kann Tarifvereinbarungen verbindlich erklären, die
+vom 3. 6. 2010] kostendeckend und marktgerecht festzulegen.
+2 Ist eine Dienstleistung für Forschung und Lehre wichtig und können bei einem kostendeckenden Preis
 
-zwischen Tarifpartnern im Gesundheitswesen und in der Tiermedizin getroffen werden.
-3 Der Regierungsrat bestimmt, unter welchen Voraussetzungen ständige Dienstleistungen im Rahmen
+nachweislich nicht genügend Dienstleistungsaufträge erzielt werden, kann vom Grundsatz der
+Kostendeckung abgewichen werden. [Fassung vom 3. 6. 2010]
+3 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann Tarifvereinbarungen verbindlich
 
-des Vermögens der Universität gemäss Artikel 69 Absatz 2 bewirtschaftet werden können. In der Regel ist
-eine Kostenrechnung zu führen. [Fassung vom 30. 4. 1997]
-4 Der Grosse Rat legt durch Dekret die Grundsätze für die Ausrichtung von Leistungsentgelten fest, die
+erklären, die zwischen Tarifpartnerinnen und Tarifpartnern im Gesundheitswesen und in der Tiermedizin
+getroffen werden. Er kann diese Befugnisse ganz oder teilweise der Erziehungsdirektion oder der
+Universitätsleitung übertragen. [Fassung vom 3. 6. 2010]
+4 ... [Aufgehoben am 3. 6. 2010]
 
-den massgeblich am Dienstleistungsauftrag beteiligten Mitarbeiterinnen und Mitarbeitern als Entgelt für
-besondere Leistungen zukommen können.
+Art. 68a [Eingefügt am 3. 6. 2010]
+2. Leistungsentgelte, Voraussetzungen
+Mitarbeiterinnen und Mitarbeitern von Instituten mit ständigem Dienstleistungsauftrag kann ein
+persönliches Leistungsentgelt ausgerichtet werden, wenn
+a
+
+die Wettbewerbsfähigkeit der Universität auf dem Arbeitsmarkt im betreffenden Fachbereich
+sonst nicht gewährleistet werden kann,
+
+b
+
+das Institut einen finanziellen Überschuss gemäss Artikel 68b Absatz 2 erzielt und
+
+c
+
+die Mitarbeiterin oder der Mitarbeiter eine besondere Verantwortung für die Erfüllung des
+Leistungsauftrags des Instituts im Dienstleistungsbereich trägt und besondere Leistungen
+erbringt.
+
+Art. 68b [Eingefügt am 3. 6. 2010]
+3. Leistungsentgelte, Höhe
+
+1 Die Grundlage für die Berechnung der Leistungsentgelte ist die Kostenrechnung des Instituts, bezogen
+
+auf die Dienstleistung.
+2 Die Universitätsleitung legt, gestützt auf den Leistungsauftrag des Regierungsrates, die massgebliche
+
+Deckungsbeitragsstufe des Instituts sowie den Anteil des Überschusses fest, der dem Institut insgesamt
+für Leistungsentgelte höchstens zur Verfügung steht.
+3 Die Höhe des persönlichen Leistungsentgelts beträgt höchstens die Hälfte des Jahresgehalts der
+
+betreffenden Mitarbeiterin oder des betreffenden Mitarbeiters.
 Art. 69
 Drittmittel
 1 Als Drittmittel gelten namentlich
@@ -1000,37 +1189,42 @@ eigenen selbständigen Rechnung. [Fassung vom 30. 4. 1997]
 Zinserträge finanziert. Im Falle von Überschüssen kann die Universität damit besondere
 Forschungsvorhaben finanzieren. [Fassung vom 30. 4. 1997]
 Art. 70
+Geistiges Eigentum [Fassung vom 3. 6. 2010]
+1 Immaterielle Arbeitsergebnisse, welche die Mitarbeiterinnen und Mitarbeiter in Erfüllung ihrer
 
-Erträge aus Immaterialgüterrechten [Fassung vom 19. 6. 2003]
-1 Als Drittmittel gelten die Erträge aus der Verwertung von Immaterialgüterrechten, die im Rahmen des
-
-Grundauftrags von Mitarbeiterinnen und Mitarbeitern entstanden sind. [Fassung vom 19. 6. 2003]
+dienstrechtlichen Verpflichtungen sowie in Ausübung der beruflichen Tätigkeit schaffen, gelten ohne
+Weiteres als der Universität abgetreten. [Fassung vom 3. 6. 2010]
 2 Ist das Urheber- oder Patentrecht im Rahmen einer Nebenbeschäftigung entstanden, so werden die
 
 Erträge aus der Verwertung wie Erträge aus Nebenbeschäftigungen behandelt.
-Art. 71
+3 Bei einer dienstrechtlichen Verpflichtung für verschiedene Arbeitgeberinnen oder Arbeitgeber wird das
+
+Recht an den immateriellen Arbeitsergebnissen vertraglich geregelt. [Eingefügt am 3. 6. 2010]
+Art. 71 [Fassung vom 3. 6. 2010]
 Legate und unselbständige Stiftungen
-Die Universität begünstigende Legate und unselbständige Stiftungen im Sinn des Finanzhaushaltgesetzes
-gehören zum Vermögen der Universität. Die Universitätsleitung ist für ihre Annahme zuständig.
+1 Legate und unselbstständige Stiftungen, die Private der Universität freiwillig für einen bestimmten
+
+Verwendungszweck übertragen, sind deren Vermögen ohne eigene Rechtspersönlichkeit.
+2 Die Universitätsleitung ist für die Annahme zuständig.
+3 Legate und unselbstständige Stiftungen, deren Zweckbestimmung entfällt oder nicht mehr sachgerecht
+
+verfolgt werden kann, können durch die Erziehungsdirektion auf Antrag der Universitätsleitung mit anderen
+Legaten oder unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt werden.
+4 Die Erziehungsdirektion kann auf Antrag der Universitätsleitung in den Fällen von Absatz 3 die
+
+Zweckbestimmung von Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn eine
+Zusammenlegung nach Absatz 3 nicht möglich ist.
 VI. Kantonale Behörden
-Art. 72
+Art. 72 [Fassung vom 3. 6. 2010]
 Grosser Rat
-1 Der Grosse Rat
+1 Der Grosse Rat übt die Oberaufsicht aus.
+2 Er nimmt Kenntnis vom Geschäftsbericht der Universität und erfüllt die weiteren Aufgaben, die ihm
 
-a
-
-beschliesst über die Schaffung und Aufhebung der Fakultäten und bezeichnet die grossen
-Fakultäten gemäss Artikel 35 Absatz 2 Buchstabe c;
-
-b
-
-behandelt den Geschäftsbericht der Universität.
-
-2 Er erfüllt die weiteren Aufgaben, die ihm durch dieses Gesetz übertragen sind.
-
+durch dieses Gesetz übertragen sind.
 Art. 73
 Regierungsrat
 1 Der Regierungsrat übt die Aufsicht über die Universität aus.
+
 2 Der Regierungsrat [Fassung vom 8. 9. 2004]
 
 a
@@ -1069,28 +1263,18 @@ stellt die ordentlichen Professorinnen und Professoren an. [Fassung vom 2. 4. 20
 
 Art. 74
 Erziehungsdirektion
-1 Die Erziehungsdirektion übt die direkte Aufsicht über die Universität aus.
-2 Sie genehmigt
+1 Die Erziehungsdirektion übt die direkte Aufsicht über die Universität aus. Die Universität ist verpflichtet,
 
-a
-
-die Reglemente des Senats,
-
-b
-
-die Fakultätsreglemente,
-
-c
-
-die Studienreglemente.
-
+der Erziehungsdirektion Auskünfte zu erteilen, Einsicht in sämtliche Akten zu gewähren, Zutritt zu den
+Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen, soweit dies für die Wahrnehmung
+der Aufsicht erforderlich ist. [Fassung vom 3. 6. 2010]
+2 Die Erziehungsdirektion genehmigt die Studienreglemente. [Fassung vom 3. 6. 2010]
 3 Sie erfüllt die weiteren Aufgaben, die ihr durch die Universitätsgesetzgebung übertragen sind.
 4 Sie ist für alle Angelegenheiten zuständig, die nicht der Universität oder einer anderen kantonalen oder
 
 eidgenössischen Behörde übertragen sind.
 VII. Verfahren, Rechtspflege, Straf- und Disziplinarrecht [Fassung vom 8. 9. 2004]
 Art. 75
-
 Verfahren
 Soweit dieses Gesetz keine besonderen Vorschriften enthält, gilt das Gesetz über die
 Verwaltungsrechtspflege [BSG 155.21].
@@ -1102,9 +1286,9 @@ Beschwerde bei einer Rekurskommission erhoben werden.
 2 Gegen Beschwerdeentscheide der Rekurskommission kann Beschwerde beim Verwaltungsgericht
 
 geführt werden. [Fassung vom 10. 4. 2008]
-3 Gegen Verfügungen des Senats und der Universitätsleitung kann Beschwerde bei der
+3 Gegen Verfügungen des Senats, der Universitätsleitung und der Rektorin oder des Rektors [Fassung
 
-Erziehungsdirektion geführt werden.
+vom 3. 6. 2010] kann Beschwerde bei der Erziehungsdirektion geführt werden.
 4 Bei Beschwerden gegen Ergebnisse von Prüfungen ist die Rüge der Unangemessenheit unzulässig.
 
 Art. 77
@@ -1115,14 +1299,24 @@ Art. 78
 Strafbestimmung
 Wer unbefugt eine Einrichtung als Universität bezeichnet oder einen Titel gemäss Artikel 4 führt, wird mit
 Busse [Fassung vom 14. 12. 2004] bestraft.
-Art. 78a [Eingefügt am 8. 9. 2004]
+Art. 78a [Fassung vom 3. 6. 2010]
 Disziplinarrecht
-1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt das Statut das Disziplinarrecht der
 
-Universität.
-2 Studierende, die schwer oder wiederholt gegen die Disziplinarordnung oder gegen den Grundsatz der
+1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt der Regierungsrat das Disziplinarrecht
 
-Lauterkeit der Wissenschaft verstossen, können vom Studium an der Universität ausgeschlossen werden.
+der Universität durch Verordnung.
+2 Die Universitätsleitung kann gegen Studierende, die schwer oder wiederholt gegen die
+
+Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der Wissenschaft verstossen, folgende
+Sanktionen ergreifen:
+a
+
+Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung einzelner
+Universitätseinrichtungen für die Dauer von einem oder mehreren Semestern,
+
+b
+
+vorübergehender oder dauerhafter Ausschluss vom Studium an der Universität.
 
 VIII. Übergangs- und Schlussbestimmungen
 Art. 79
@@ -1139,7 +1333,7 @@ Verordnungen
 
 a
 
-die Grundzüge der Evaluation,
+die Grundzüge der Qualitätssicherung und -entwicklung, [Fassung vom 3. 6. 2010]
 
 b
 
@@ -1151,37 +1345,23 @@ die Nebenbeschäftigungen,
 
 d
 
-das Verfahren für die Anstellung [Fassung vom 2. 4. 2008] der ordentlichen Professorinnen und
-Professoren,
+das Verfahren für die Anstellung der ordentlichen und ausserordentlichen Professorinnen und
+Professoren, [Fassung vom 3. 6. 2010]
 
 e
 
-die Gewährung von Forschungs- und Bildungsurlauben,
+die Planung, Steuerung und Finanzierung, [Fassung vom 3. 6. 2010]
 
 f
 
-die Zulassungsbedingungen zum Studium,
+die Organisation der Rekurskommission und die Wahl ihrer Mitglieder, [Fassung vom 3. 6. 2010]
 
-g
-
-Aufträge und Beiträge Dritter sowie ständige Dienstleistungen,
-
-h
-
-die Hochschulplanung und die Finanzierung,
-
-i
-
-die Gebühren und die Drittmittel,
-
-k
-
-die Organisation der Rekurskommission und die Wahl ihrer Mitglieder.
-
+g-k ... [Aufgehoben am 3. 6. 2010]
 Art. 82
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-1. Gesetz vom 7. Februar 1954 über die Universität [BSG 436.11]:
+1. Gesetz vom 7. Februar 1954 über die Universität [Aufgehoben durch Änderung Gesetz über die
+Universität, BSG 436.11; BAG 11–11]:
 2. Gesetz vom 10. November 1987 über den Finanzhaushalt [Aufgehoben durch G vom 26. 3.
 2002 über die Steuerung von Finanzen und Leistungen, BSG 620.0](Finanzhaushaltgesetz, FHG):
 Art. 83
@@ -1191,6 +1371,7 @@ Folgende Erlasse werden aufgehoben:
 2. Dekret vom 10. Dezember 1991 über die Dienstleistungen und Drittmittel der Universität,
 3. Dekret vom 10. Dezember 1991 über die Besoldung und Versicherung der Dozentinnen und
 Dozenten der Universität.
+
 Art. 84
 Inkraftsetzung
 1 Der Regierungsrat setzt dieses Gesetz, nach Bedarf zeitlich gestaffelt, in Kraft.
@@ -1242,6 +1423,7 @@ Artikel 83 Ziffer 2 des Gesetzes vom 5. September 1996 über die Universität (A
 vom 10. Dezember 1991 über die Dienstleistungen und Drittmittel der Universität) wird auf den 1. Januar
 2002 in Kraft gesetzt.
 Anhang
+
 5.9.1996 G
 BAG 97–66, in Kraft am 1. 1. 1998
 Änderungen
@@ -1261,6 +1443,47 @@ Spitalversorgungsgesetz, BAG 05–106 (Art. 109), in Kraft am 1. 1. 2006
 Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
 2.4.2008 G
 Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
-
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+3.6.2010 G
+BAG 11–11, in Kraft am 1. 2. 2011
+Übergangsbestimmungen
+1. Die Zuständigkeiten für laufende Anstellungsverfahren für ordentliche und ausserordentliche
+Professorinnen und Professoren der Universität richten sich ab Inkrafttreten dieser Änderung
+nach dem neuen Recht.
+2. Die nach bisherigem Recht besetzten Funktionen innerhalb der Universitätsleitung entsprechen
+bis zum Ende der laufenden Amtszeit den Funktionen nach dem neuen Recht.
+3. Die Leistungsaufträge an die Universität, die Berner Fachhochschule und die Pädagogische
+Hochschule gemäss dem bisherigen Recht gelten für die vorgesehene Geltungsdauer
+sinngemäss weiter.
+4. Der Regierungsrat legt für die Universität, die Berner Fachhochschule und die Pädagogische
+Hochschule den jeweiligen Zeitpunkt des Übergangs zu der Finanzierung gemäss dieser
+Änderung fest. Die Verbindlicherklärung des Finanzplans wird auf diesen Zeitpunkt aufgehoben.
+5. Er beschliesst auf den Zeitpunkt des Übergangs zur Finanzierung nach dieser Änderung die
+Eröffnungsbilanzen der jeweiligen Hochschule. Darin werden die Rücklagen gemäss Besonderer
+Rechnung ausgewiesen.
+6. Die im Jahr des Übergangs gemäss Ziffer 5 eingereichten Geschäftsberichte richten sich nach
+dem bisherigen Recht und werden gemäss dem bisherigen Recht geprüft und behandelt.
+
+7. Die Zuständigkeiten für den Beschluss und die Genehmigung des Statuts und der Reglemente,
+die nach dem Inkrafttreten dieser Änderung in Kraft treten, richten sich nach dem neuen Recht.
+Das Gesetz wird wie folgt in Kraft gesetzt (RRB Nr. 1858 vom 22.12.2010):
+1. Die vom Grossen Rat am 3. Juni 2010 beschlossene Änderung des Gesetzes vom 5.
+September 1996 über die Universität (Universitätsgesetz, UniG; BSG 436.11) tritt unter
+Vorbehalt von Ziffer 2 am 1. Februar 2011 in Kraft.
+2. Die folgenden Änderungen werden vom Regierungsrat zu einem späteren Zeitpunkt in
+Kraft gesetzt:
+Ziffer Artikel 29 Absatz 1 Buchstabe f, Artikel 52, Artikel 57 bis 60a, Artikel 62 bis
+I.:
+63, Artikel 69 und Artikel 73 Absatz 2
+Ziffer 1. Gesetz vom 19. Juni 2003 über die Berner Fachhochschule (FaG; BSG
+II.: 435.411)
+Ziffer 2. Gesetz vom 8. September 2004 über die deutschsprachige Pädagogische
+II.: Hochschule (PHG; BSG 436.91):
+Artikel 3, Artikel 5, Artikel 18, Artikel 19, Artikel 22, Artikel 27a, Artikel 29,
+Artikel 30, Artikel 31a, Artikel 36, Artikel 37 Absatz 1 Buchstaben a bis k und
+m bis u, Artikel 37 Absatz 2, Artikel 39, Artikel 45 bis 50c, Artikel 53 bis 56,
+Artikel 58 bis 60, Artikel 61 Absatz 1 Buchstabe d, Artikel 61 Absatz 2 bis 4,
+Artikel 61a, Artikel 62, Artikel 66 und Artikel 71.
+3. Die Beschlüsse gemäss Ziffer IV., 4. und 5. (Übergangsbestimmungen) fasst der Regierungsrat
+zu einem späteren Zeitpunkt.

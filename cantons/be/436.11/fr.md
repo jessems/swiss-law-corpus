@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/114403/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/114414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ vu l'article 44 de la Constitution cantonale [RSB 101.1],
 sur proposition du Conseil-exécutif,
 arrête:
 I. Principes généraux
-Article premier
+Art. 1
 Dispositions fondamentales
 1 Le canton entretient une université.
 2 L'Université de Berne est un établissement de droit public doté de la personnalité juridique. Elle est
@@ -56,10 +56,17 @@ et les effets de l'activité scientifique.
 4 Elle fournit des services dans les domaines qui participent de ses mandats de recherche et de
 
 formation.
+5 Elle encourage le transfert de connaissances et d'innovation et apporte une contribution efficace au
+
+développement durable. [Introduit le 3. 6. 2010]
+6 Elle gère une bibliothèque scientifique accessible à la communauté universitaire et au public. [Introduit le
+
+3. 6. 2010]
+
 Art. 3
 Statuts, programme général
-1 L'Université se dote de statuts.
-2 Elle élabore un programme général.
+1 L'Université édicte ses statuts. [Teneur du 3. 6. 2010]
+2 Elle se dote d'un programme général. [Teneur du 3. 6. 2010]
 3 Elle édicte les règlements nécessaires à l'exécution des tâches qui lui sont assignées.
 
 Art. 4
@@ -68,7 +75,7 @@ Grades, titres, attestations
 
 a
 
-licence et diplôme,
+bachelor et master ainsi que licence et diplôme, [Teneur du 3. 6. 2010]
 
 b
 
@@ -87,15 +94,14 @@ science ou à la profession;
 
 b
 
-professeur(e) titulaire à des privat-docents ou des chargés de cours présentant les qualifications
-scientifiques requises et s'étant distingués par leur activité scientifique;
+... [Abrogée le 3. 6. 2010]
 
 c
 
 professeur(e) honoraire à des personnalités exerçant une profession scientifique ou une fonction
 publique.
 
-3 Si nécessaire, elle peut créer d'autres grades et titres.
+3 Elle peut créer d'autres grades et titres dans ses statuts. [Teneur du 3. 6. 2010]
 4 Elle retire un grade ou un titre à toute personne
 
 a
@@ -109,8 +115,10 @@ qui a commis une infraction grave dans l'exercice de son activité scientifique;
 5 Elle délivre des attestations des études accomplies.
 
 Art. 5
-Evaluation
-1 L'Université évalue régulièrement la qualité de son enseignement, de sa recherche et de ses services.
+Assurance et développement de la qualité [Teneur du 3. 6. 2010]
+1 L'Université évalue, garantit et développe régulièrement [Teneur du 3. 6. 2010] la qualité de son
+
+enseignement, de sa recherche et de ses services.
 2 Le Conseil-exécutif définit les principes de la réglementation applicable à l'évaluation.
 
 Art. 6
@@ -134,16 +142,7 @@ d
 
 avec les gymnases. [Teneur du 27. 3. 2007]
 
-2 Elle collabore
-
-a
-
-avec les hôpitaux universitaires et avec d'autres hôpitaux,
-
-b
-
-avec la bibliothèque universitaire.
-
+2 Elle collabore avec les hôpitaux universitaires et avec d'autres hôpitaux. [Teneur du 3. 6. 2010]
 3 Elle favorise les échanges d'étudiants et d'étudiantes, de chercheurs et de chercheuses ainsi que
 
 d'enseignants et d'enseignantes à l'intérieur de la Suisse ou avec d'autres pays.
@@ -164,8 +163,8 @@ régulièrement le public des priorités et des résultats de son activité.
 
 II. Communauté universitaire
 1. Dispositions communes
-Art. 9
 
+Art. 9
 Composition
 1 La communauté universitaire comprend les étudiants et les étudiantes ainsi que le personnel
 
@@ -185,13 +184,15 @@ c
 des autres collaborateurs et collaboratrices de l'Université.
 
 Art. 10
-Liberté académique
+Liberté et responsabilité académiques [Teneur du 3. 6. 2010]
 1 La liberté de l'enseignement et la liberté de la recherche sont garanties.
-2 La liberté des études existe dans les limites des règlements d'études et des programmes d'études.
-3 Les expériences menées sur des personnes doivent être soumises à une commission d'éthique chargée
+2 Les étudiants et les étudiantes sont préparés à agir conformément aux méthodes et aux connaissances
 
-de protéger les sujets d'expériences. Le Conseil-exécutif règle les principes applicables à l'expérimentation
-par voie d'ordonnance.
+scientifiques ainsi que dans le respect des principes éthiques. [Teneur du 3. 6. 2010]
+3 La liberté des études existe dans les limites des règlements d'études et des programmes d'études.
+
+[Teneur du 3. 6. 2010]
+
 Art. 11
 Langues
 1 L'allemand et le français sont placés sur un pied d'égalité.
@@ -225,20 +226,20 @@ de la refonte des règlements d'études,
 
 b
 
-des actions d'évaluation et
+de l'assurance et du développement de la qualité et [Teneur du 3. 6. 2010]
 
 c
 
 des travaux préparatoires pour l'engagement [Teneur du 2. 4. 2008] des professeurs et
-professeures ordinaires.
+professeures ordinaires et extraordinaires [Teneur du 3. 6. 2010] .
 
 Art. 14
 Informations, propositions
 Les membres de la communauté universitaire sont informés des affaires les concernant par la direction de
 l'Université, les décanats, les instituts et les autres services compétents. Ils peuvent également interroger
 ces services et leur soumettre des propositions.
-Art. 15
 
+Art. 15
 Institutions sociales ou culturelles
 1 L'Université peut gérer ou soutenir des institutions sociales ou culturelles ouvrant pour les membres de
 
@@ -256,21 +257,18 @@ Toute personne ayant contribué à une publication scientifique doit y être cit
 2. Personnel universitaire
 2.1 Dispositions générales
 Art. 18
-Statut, traitements, engagement
-1 Le statut du personnel universitaire est régi par la législation sur le statut général de la fonction publique
+Législation sur le personnel, traitements, engagement [Teneur du 3. 6. 2010]
+1 Le statut du personnel universitaire est régi par la législation sur le personnel [Teneur du 3. 6. 2010] si la
 
-si la présente loi ou ses textes d'application ne fixent pas de dispositions particulières en la matière.
-2 Le Grand Conseil fixe par voie de décret les principes de la réglementation applicable en matière de
+présente loi ou ses textes d'application ne fixent pas de dispositions particulières en la matière.
+2 ... [Abrogé le 3. 6. 2010]
+3 Le Conseil-exécutif règle par voie d'ordonnance les modalités d'application concernant les traitements et
 
-traitements.
-3 Le Conseil-exécutif règle par voie d’ordonnance les modalités d’application concernant les traitements
-
-et l’engagement. Pour le personnel exerçant des activités de recherche et d’enseignement, il peut prévoir
-des réglementations dérogeant à la loi sur le personnel; cela vaut pour la durée des rapports de travail
-d’employé, le montant du traitement dans le cadre des plafonds légaux, les termes et les délais de
-résiliation des rapports de travail d’employé ainsi que les conséquences de cette résiliation. [Teneur du 2.
-4. 2008]
-
+l'engagement ainsi que les compétences [Teneur du 3. 6. 2010] . Pour le personnel exerçant des activités
+de recherche et d'enseignement, il peut prévoir des réglementations dérogeant à la législation sur le
+personnel [Teneur du 3. 6. 2010] ; cela vaut pour la durée des rapports de travail d'employé, le montant du
+traitement dans le cadre des plafonds légaux, les termes et les délais de résiliation des rapports de travail
+d'employé ainsi que les conséquences de cette résiliation. [Teneur du 2. 4. 2008]
 Art. 19
 Activité annexe
 1 Le personnel universitaire ne peut exercer d'activité annexe sans autorisation. Cette activité ne doit pas
@@ -319,15 +317,15 @@ les professeurs et professeures ordinaires,
 
 b
 
-les professeurs et professeures titulaires,
+les professeurs et professeures extraordinaires, [Teneur du 3. 6. 2010]
 
 c
 
-les professeurs assistants et professeures assistantes,
+les enseignants et enseignantes à titre principal, [Teneur du 3. 6. 2010]
 
 d
 
-les privat-docents,
+les professeurs assistants et professeures assistantes, [Teneur du 3. 6. 2010]
 
 e
 
@@ -347,38 +345,47 @@ Congé de recherche ou de formation
 une activité de recherche ou de formation.
 2 Le congé doit faire l'objet d'un compte rendu.
 
+Le Conseil-exécutif règle par voie d'ordonnance les modalités d'application, notamment concernant l'octroi
+d'un congé de recherche ou de formation ainsi que l'étendue de la réduction salariale et de l'obligation de
+rembourser. [Introduit le 3. 6. 2010]
 Art. 23
-Professorat ordinaire
-1. Engagement [Teneur du 2. 4. 2008]
-1 Les charges de professorat ordinaire ne sont pourvues que s'il est établi que l'engagement d'un
+Professeurs et professeures ordinaires et extraordinaires [Teneur du 3. 6. 2010]
+1 Les charges de professorat ordinaire ou extraordinaire [Teneur du 3. 6. 2010] ne sont pourvues que s'il
 
-professeur ou d'une professeure répond à un besoin.
+est établi que l'engagement d'un professeur ou d'une professeure répond à un besoin.
 2 La faculté propose des candidats ou candidates appropriés pour ces charges. Les statuts de l'Université
 
 désignent l'organe ou la commission chargée de préparer le recrutement des professeurs ou professeures
-ordinaires qui ne sont pas rattachés à une faculté.
-3 En accord avec la Direction de l'instruction publique, la direction de l'Université conduit les négociations
+ordinaires ou extraordinaires [Teneur du 3. 6. 2010] qui ne sont pas rattachés à une faculté.
+3 ... [Abrogé le 3. 6. 2010]
 
-avec les candidats ou candidates.
-Art. 24
-2. Participation au financement du rachat à la caisse de pension
-1 Lors de l'engagement [Teneur du 2. 4. 2008] à un professorat ordinaire, l'Université peut
+Art. 24 [Teneur du 3. 6. 2010]
+2. Participation au financement du rachat à la caisse de pension [Teneur du 3. 6. 2010]
+1 Lors de l'engagement d'un professeur ou d'une professeure ordinaire ou extraordinaire, l'Université peut
 
-exceptionnellement aider la personne nommée à financer la somme de rachat qu'elle doit verser à la
-caisse de pension en lui consentant un prêt d'un montant approprié.
-2 Le Grand Conseil définit par voie de décret les principes régissant l'octroi de prêts.
+exceptionnellement aider la personne engagée à financer la somme de rachat dans une caisse de
+pension.
+2 Le montant de la participation ne doit pas dépasser 200 000 francs ni la somme de rachat prise en
+
+charge par la personne engagée.
+3 Si l'engagement est résilié durant les trois premières années après qu'il a débuté, le montant versé doit
+
+être remboursé intégralement. Si l'engagement est résilié ultérieurement, la somme à rembourser est
+réduite de cinq pour cent du montant octroyé par année de service accomplie.
+4 Le Conseil-exécutif fixe les modalités d'application par voie d'ordonnance.
 
 Art. 25
 Professeurs assistants et professeures assistantes
 Les professeurs assistants et les professeures assistantes sont engagés pour une durée déterminée.
 Art. 26
 Association d'intérêts
-Les enseignants et les enseignantes visés à l'article 21, 1er alinéa, lettres b à f peuvent constituer une
-association pour défendre leurs intérêts. L'association exerce leurs droits de participation et de codécision.
+Les enseignants et les enseignantes visés à l'article 21, alinéa 1, lettres c à f [Teneur du 3. 6. 2010]
+
+peuvent constituer une association pour défendre leurs intérêts. L'association exerce leurs droits de
+participation et de codécision.
 2.3 Assistants et assistantes
 Art. 27
 Principes
-
 1 Les assistants et les assistantes participent aux activités d'enseignement, de recherche et de services
 
 de l'Université.
@@ -394,9 +401,9 @@ Association d'intérêts
 Les assistants et les assistantes peuvent constituer une association pour défendre leurs intérêts. Celle-ci
 exerce leurs droits de participation et de codécision.
 3. Etudiants et étudiantes
-Art. 29
-Accès à l'Université
-1 Ont accès aux études universitaires toutes les personnes
+Art. 29 [Teneur du 3. 6. 2010]
+Admission aux études de bachelor et de master [Teneur du 3. 6. 2010]
+1 Ont accès aux études de bachelor toutes les personnes
 
 a
 
@@ -405,19 +412,102 @@ Confédération,
 
 b
 
-qui possèdent un titre de fin d'études reconnu équivalent ou
+qui possèdent un titre de bachelor d'une université, d'une haute école spécialisée ou d'une haute
+école pédagogique suisse,
 
 c
 
-qui ont réussi l'examen d'admission. Il est équitablement tenu compte de la possession de la
-maturité professionnelle.
+qui possèdent un titre de fin d'études équivalent reconnu,
 
-2 Le Conseil-exécutif définit les conditions d’admission et règle les examens d’admission. [Teneur du 27.
+d
 
-3. 2007]
-3 Les statuts de l'Université régissent la procédure d'admission, notamment les modalités de
+qui possèdent un certificat de maturité professionnelle complété d'un certificat d'examen
+complémentaire, délivré par la Commission suisse de maturité,
 
-préinscription et d'immatriculation et la procédure d'exmatriculation.
+e
+
+qui possèdent un titre de fin d'études partiellement reconnu et ont réussi l'examen d'admission.
+
+2 L'Université règle les conditions et la procédure d'admission visée à l'alinéa 1, lettre f dans un
+
+règlement.
+3 Un titre de bachelor délivré par une haute école universitaire suisse ou un titre de fin d'études équivalent
+
+donnent accès à tous les cursus de master de la branche d'études correspondante.
+4 Un titre de bachelor d'une haute école universitaire suisse ou un titre de fin d'études équivalent donnent
+
+accès à tous les cursus de master d'une autre branche d'études, pour autant que les exigences
+complémentaires fixées dans les règlements d'études soient remplies.
+5 Toute personne exclue définitivement d'une filière d'études dans une autre haute école suite à un échec
+
+à des contrôles de connaissances n'est pas admise à cette filière d'études à l'Université de Berne. Le
+Conseil-exécutif peut prévoir des exceptions par voie d'ordonnance.
+6 Les conditions d'admission prévues par le droit fédéral sont réservées.
+7 L'Université règle les modalités d'application concernant l'équivalence des titres visés aux alinéas 1, 3 et
+
+4 dans un règlement.
+Art. 29a [Introduit le 3. 6. 2010]
+Admission aux offres de formation continue
+L'Université règle l'accès à ses offres de formation continue dans les règlements de formation continue.
+Art. 29b [Introduit le 3. 6. 2010]
+Procédure
+
+Les statuts de l'Université régissent la procédure d'inscription et d'immatriculation ainsi que la procédure
+d'exmatriculation.
+Art. 29c [Introduit le 3. 6. 2010]
+Restrictions d'admission
+1. Principe
+1 L'admission aux études de médecine et en sciences sportives peut être limitée
+
+a
+
+si l'Université a pris les dispositions propres à éviter les restrictions;
+
+b
+
+si les ressources dont disposent le canton et l'Université ne permettent pas d'améliorer la
+capacité d'accueil;
+
+c
+
+si la formation ne peut plus être assurée dans des conditions satisfaisantes et si
+
+d
+
+la coordination avec les autres universités est assurée.
+
+2 Ces mesures ne doivent pas être plus restrictives que ne l'exige la capacité d'accueil dont dispose
+
+l'Université dans les disciplines considérées et elles ne doivent être maintenues qu'aussi longtemps que
+cette capacité est insuffisante.
+Art. 29d [Introduit le 3. 6. 2010]
+2. Aptitude
+1 En cas de restrictions d'admission aux études de bachelor, l'admission des candidats et candidates
+
+dépend de leurs aptitudes.
+2 La sélection est opérée avant l'admission aux études de bachelor sur la base d'une procédure d'aptitude
+
+organisée dans la discipline considérée.
+3 En cas de restrictions d'admission aux études de master, l'admission est avant tout déterminée par le
+
+lieu où les études de bachelor ont été effectuées.
+4 Le Conseil-exécutif règle les modalités d'application par voie d'ordonnance.
+
+Art. 29e [Introduit le 3. 6. 2010]
+3. Institution
+1 Sur proposition de la direction de l'Université, le Conseil-exécutif arrête les restrictions d'admission pour
+
+une année.
+2 L'Association des étudiants et des étudiantes est préalablement consultée.
+
+Art. 29f [Introduit le 3. 6. 2010]
+4. Candidats et candidates étrangers
+1 Si l'accès aux études est limité, des conditions d'admission particulières peuvent être fixées pour les
+
+candidats et les candidates étrangers non titulaires d'un permis d'établissement, notamment en ce qui
+concerne le domicile, le statut d'étranger et le titre de fin d'études requis.
+2 Le Conseil-exécutif règle les modalités d'application par voie d'ordonnance.
+
 Art. 30
 Durée des études
 1 Les programmes d'études doivent être conçus de telle façon que les étudiants et les étudiantes à plein
@@ -446,7 +536,8 @@ Art. 32
 2. Tâches, financement
 1 L'Association des étudiants et des étudiantes représente les étudiants et les étudiantes et défend leurs
 
-intérêts.
+intérêts pour les questions relatives à la formation. Elle est neutre sur le plan politique et confessionnel.
+[Teneur du 3. 6. 2010]
 2 Elle peut proposer des services et des activités culturelles à l'intention des étudiants et étudiantes et des
 
 autres membres de la communauté universitaire.
@@ -455,9 +546,10 @@ autres membres de la communauté universitaire.
 en financer les activités.
 III. Organisation
 1. Dispositions générales
-Art. 33
+Art. 33 [Teneur du 3. 6. 2010]
 Structure
-L'Université comprend les unités administratives suivantes:
+1 L'Université comprend les unités administratives suivantes:
+
 a
 
 organes centraux,
@@ -473,6 +565,9 @@ instituts,
 d
 
 autres unités administratives.
+
+2 Le Conseil-exécutif arrête la création et la suppression de facultés.
+3 Au surplus, l'Université règle son organisation dans ses statuts et dans ses règlements.
 
 Art. 34
 Organes
@@ -512,7 +607,10 @@ la commission de recours.
 2.1 Sénat
 Art. 35
 Statut, composition
-1 Le sénat est l'organe suprême de l'Université.
+1 Le sénat est l'organe législatif suprême de l'Université et soutient la direction de l'Université dans
+
+l'accomplissement du mandat de prestations du Conseil-exécutif. [Teneur du 3. 6. 2010]
+
 2 Le sénat comprend
 
 a
@@ -534,13 +632,14 @@ centrales,
 
 e
 
-... [Abrogée le 8. 9. 2004]
+quatre représentants ou représentantes des étudiants et des étudiantes, une seule personne par
+faculté pouvant y siéger, [Teneur du 3. 6. 2010]
 
 f
 
-deux représentants ou représentantes des enseignants et enseignantes visés à l'article 21, 1er
-alinéa, lettres b à e, deux représentants ou représentantes des assistants et des assistantes et
-deux représentants ou représentantes des étudiants et des étudiantes.
+deux représentants ou représentantes des enseignants et enseignantes visés à l'article 21,
+alinéa 1, lettres c à e et deux représentants ou représentantes des assistants et des assistantes.
+[Teneur du 3. 6. 2010]
 
 3 Au lieu de leur doyen ou de leur doyenne, les petites facultés peuvent envoyer une autre personne les
 
@@ -551,7 +650,7 @@ représenter au sénat.
 consultative.
 Art. 36
 Compétences
-1 Le sénat
+1 Le sénat [Alinéa 1 selon teneur du 3. 6. 2010]
 
 a
 
@@ -559,57 +658,66 @@ a
 
 b
 
-édicte les règlements généraux de l'Université;
+édicte les règlements généraux de l'Université, notamment celui sur les finances;
 
 c
 
-élabore le programme général;
+édicte le programme général;
 
 d
 
-donne son avis sur les questions concernant l'Université dans son ensemble;
+approuve les règlements de formation continue des facultés;
 
 e
 
-arrête le plan pluriannuel et le plan financier;
+approuve les règlements des facultés;
 
 f
 
-adopte le rapport de gestion et le rapport sur l'exécution de prestations;
+approuve le plan pluriannuel de l'Université;
 
 g
 
-arrête les décisions de fond relatives à l'organisation de l'Université dans la mesure où elles
-n'impliquent ni la création, ni la transformation, ni la suppression de charges de professorat
-ordinaire;
+donne son avis sur le mandat de prestations confié par le Conseil-exécutif à l'Université;
 
 h
 
-fait des propositions pour la désignation ou l'engagement [Teneur du 2. 4. 2008] des membres de
-la direction de l'Université;
+approuve le rapport de gestion;
 
 i
 
-désigne les membres des commissions permanentes et approuve les règlements internes
-desdites commissions;
+prend connaissance des autres rapports visés à l'article 60;
 
 k
+
+donne son avis sur les questions concernant l'Université dans son ensemble;
+
+l
+
+participe à l'engagement ou à la désignation des membres de la direction de l'Université;
+
+m désigne les membres des commissions permanentes et approuve les règlements internes
+desdites commissions;
+n
 
 désigne les personnes qui représentent l'Université au sein des organismes chargés de la
 politique scientifique et de la politique universitaire;
 
-l
+o
 
 approuve les statuts de l'Association des étudiants et des étudiantes;
 
-m confère le titre de professeur ou de professeure honoraire;
-n
+p
 
-crée d'autres grades et titres;
+confère le titre de professeur ou de professeure honoraire;
 
-o
+q
 
-retire un titre ou un grade.
+créé d'autres grades ou titres;
+
+r
+
+retire un grade ou un titre.
 
 2 Il remplit les autres tâches qui lui sont assignées par la législation sur l'Université.
 
@@ -617,7 +725,10 @@ retire un titre ou un grade.
 Art. 37
 Statut, composition
 1 La direction de l'Université est l'organe de direction et de coordination de l'Université.
-2 Elle comprend
+2 Elle répond de l'accomplissement du mandat de prestations envers le Conseil-exécutif. [Teneur du 3. 6.
+
+2010]
+3 Constituée de sept membres au maximum, elle comprend [Introduit le 3. 6. 2010]
 
 a
 
@@ -625,72 +736,92 @@ le recteur ou la rectrice,
 
 b
 
-les deux vice-recteurs ou vice-rectrices,
+les vice-recteurs ou vice-rectrices et
 
 c
 
-le directeur ou la directrice académique et le directeur administratif ou la directrice administrative.
+le directeur administratif ou la directrice administrative.
 
-Art. 38
-Durée du mandat, degré d'occupation
-1 Le recteur ou la rectrice et les vice-recteurs ou vice-rectrices sont désignés pour quatre ans. Leur
+Art. 38 [Teneur du 3. 6. 2010]
+Désignation et durée du mandat [Teneur du 3. 6. 2010]
+1 Le Conseil-exécutif engage le directeur administratif ou la directrice administrative et désigne les autres
 
-mandat peut être renouvelé.
-2 La charge de recteur ou rectrice est exercée à plein temps, celle de vice-recteur ou vice-rectrice au
+membres de la direction de l'Université pour une durée de quatre ans.
+2 Le mandat peut être renouvelé.
+3 La Direction de l'instruction publique définit la procédure régissant l'engagement ou la désignation des
 
-moins à mi-temps.
+membres de la direction de l'Université. La Direction de l'instruction publique et le sénat présentent
+ensemble une proposition en vue de l'engagement ou de la désignation des membres de la direction de
+l'Université.
+4 En matière de résiliation, de révocation et de non reconduction du mandat, les dispositions de la
+
+législation sur le personnel sont applicables par analogie. Le Tribunal administratif arrête, sur proposition
+du Conseil-exécutif, la révocation des membres désignés de la direction de l'Université.
 Art. 39
 Compétences
 1. Direction de l'Université
-1 La direction de l'Université
+1 La direction de l'Université [Alinéa 1 selon teneur du 3. 6. 2010]
 
 a
 
-coordonne l'enseignement, la recherche et les services;
+met en œuvre le mandat de prestations du Conseil-exécutif;
 
 b
 
-exécute les décisions des autorités cantonales et du sénat;
+coordonne l'enseignement, la recherche et les services;
 
 c
 
-élabore le plan pluriannuel et le plan financier;
+exécute les décisions du sénat;
 
 d
 
-élabore le rapport de gestion et le rapport sur l'exécution de prestations;
+arrête le plan pluriannuel de l'Université;
 
 e
 
-gère les finances de l'Université;
+arrête le rapport de gestion;
 
 f
 
-gère le patrimoine de l'Université;
+arrête les autres rapports visés à l'article 60;
 
 g
 
-engage [Teneur du 2. 4. 2008] le personnel universitaire à l'exception des professeurs et
-professeures ordinaires;
+gère les finances de l'Université;
 
 h
 
-statue sur la création, la transformation et la suppression des postes, à l'exception des charges
-de professorat ordinaire;
+engage les collaborateurs et les collaboratrices;
 
 i
 
-statue sur l'organisation de l'Université si la présente loi n'en dispose pas autrement;
+statue sur la création, la transformation et la suppression des postes;
 
 k
 
-approuve les programmes d'études;
+statue sur l'organisation de l'Université, pour autant que la présente loi n'en dispose pas
+autrement;
 
 l
 
-garantit un enseignement interdisciplinaire;
+approuve les programmes d'études;
 
-m délivre l'autorisation d'enseigner et le titre de professeur ou de professeure titulaire.
+m garantit un enseignement interdisciplinaire;
+n
+
+délivre l'autorisation d'enseigner et les grades et les titres dans la mesure où la législation sur
+l'Université le prévoit;
+
+o
+
+conclut avec les facultés des conventions de prestations basées sur le mandat de prestations du
+Conseil-exécutif;
+
+p
+
+statue sur l'admission aux études.
+
 2 Elle remplit les autres tâches qui lui sont assignées par la législation sur l'Université.
 
 Art. 40
@@ -699,6 +830,7 @@ Art. 40
 2 Il ou elle traite toutes les questions concernant l'Université dans son ensemble qui ne sont du ressort
 
 d'aucun autre organe.
+
 2.3 Commissions permanentes
 Art. 41
 1 Des commissions permanentes sont instituées pour des domaines d'activité concernant l'Université
@@ -744,12 +876,22 @@ c
 
 d
 
-délivre les licences, les diplômes et les doctorats;
+édicte les règlements de formation continue; [Teneur du 3. 6. 2010]
 
 e
 
-propose à l'organe compétent de délivrer l'autorisation d'enseigner ou le titre de professeur ou
-professeure titulaire.
+délivre les grades de bachelor et de master, les licences, les diplômes et les doctorats; [Teneur
+du 3. 6. 2010]
+
+f
+
+propose à l'organe compétent de délivrer l'autorisation d'enseigner et d'autres grades ou titres;
+[Introduite le 3. 6. 2010]
+
+g
+
+est chargé de la mise en œuvre de la convention de prestations conclue avec la direction de
+l'Université. [Introduite le 3. 6. 2010]
 
 2 Il remplit les autres tâches qui lui sont assignées par la législation sur l'Université.
 
@@ -764,6 +906,7 @@ autre organe.
 
 doyenne.
 4. Instituts
+
 Art. 46
 1 L'institut exerce des activités de recherche, d'enseignement et de services dans son domaine. Il remplit
 
@@ -798,7 +941,6 @@ l'Université.
 Art. 50
 ... [Abrogé le 8. 9. 2004]
 IV. Collaboration de l'Université avec des tiers
-
 Art. 51
 Conventions, participation
 Afin de s'acquitter au mieux de sa mission, l'Université peut
@@ -825,6 +967,7 @@ approbation.
 
 public et définit la nature desdits services.
 Art. 53 [Teneur du 5. 6. 2005]
+
 Hôpitaux universitaires
 1. Attribution de tâches
 1 L’Université conclut avec les hôpitaux universitaires bernois ou d’autres prestataires des conventions
@@ -838,59 +981,42 @@ exécutif de trancher.
 Art. 54
 2. Rapports avec l'Université
 1 Les hôpitaux universitaires sont soumis à la législation sur les hôpitaux.
-2 L'engagement [Teneur du 2. 4. 2008] et le statut des professeurs et professeures ordinaires qui exercent
+2 L'engagement et le statut des professeurs et professeures ordinaires et extraordinaires exerçant au sein
 
-dans les hôpitaux universitaires sont soumis à la présente loi. L'activité privée des médecins est régie par
-la législation sur les hôpitaux.
+d'un hôpital universitaire sont régis par la présente loi. Les fonctions de prestations et de direction dans le
+domaine médical sont régies par les actes législatifs en vigueur pour les hôpitaux universitaires. [Teneur
+du 3. 6. 2010]
 3 L'engagement et le statut des collaborateurs et collaboratrices investis d'un mandat universitaire et
 
 exerçant dans les hôpitaux universitaires sont régis par la réglementation de ces hôpitaux. Les statuts de
 l'Université règlent les rapports entre ces personnes et l'Université, notamment leurs droits de participation
 et de codécision.
-4 Le Conseil-exécutif statue sur la création, la transformation et la suppression de charges de professorat
+4 La direction de l'Université statue, d'entente avec l'hôpital universitaire concerné, sur la création, la
 
-ordinaire dans les hôpitaux universitaires, de même que sur les réorganisations qui les assortissent. Les
-directions des hôpitaux statuent sur la création, la transformation ou la suppression des autres postes
-assortis d'un mandat universitaire dans les limites de la convention de prestations.
-Art. 55
-3. Ordonnance
-Le Conseil-exécutif règle par voie d'ordonnance les rapports entre les hôpitaux universitaires et
-l'Université, la Direction de l'instruction publique et la Direction de la santé publique et de la prévoyance
-sociale. Il réglemente notamment leur collaboration en ce qui concerne
+transformation et la suppression ainsi que sur l'occupation de charges de professorat ordinaire et
+extraordinaire assorties d'un mandat de prestations médicales dans un hôpital universitaire. [Teneur du 3.
+6. 2010]
+5 Les directions des hôpitaux statuent sur la création, la transformation et la suppression des autres
+
+postes assortis d'un mandat universitaire dans la limite de leur mandat de prestations. [Introduit le 3. 6.
+2010]
+
+Art. 55 [Teneur du 3. 6. 2010]
+3. Convention entre l'Université et les hôpitaux universitaires [Teneur du 3. 6. 2010]
+L'Université et les hôpitaux universitaires règlent leurs relations mutuelles dans les conventions visées à
+l'article 53. Ils y définissent la procédure à suivre en cas de désaccord et y réglementent leur collaboration,
+notamment en ce qui concerne
 a
 
-les décisions en matière d'organisation;
+l'engagement des professeurs et professeures ordinaires et extraordinaires investis d'un mandat
+de prestations médicales dans un hôpital universitaire ainsi que la résiliation de l'engagement,
 
 b
 
-l'engagement [Teneur du 2. 4. 2008] des professeurs et professeures ordinaires qui exercent dans
-les hôpitaux universitaires;
-
-c
-
-la création, la transformation et la suppression de charges de professorat ordinaire;
-
-d
-
-l'attribution et l'exercice de fonctions de direction dans les domaines administratif, médical et
-académique;
-
-e
-
-l'octroi de congés destinés à une activité de recherche ou de formation;
-
-f
-
-le financement et l'établissement du plan de développement.
+l'octroi de congés destinés à une activité de recherche ou de formation.
 
 Art. 56
-Bibliothèque universitaire
-1 Les tâches bibliothécaires attribuées à la bibliothèque universitaire sont régies par une convention
-
-conclue entre le Conseil-exécutif et la bibliothèque universitaire.
-2 Sur la base de cette convention, l'Université conclut une convention de prestations avec la bibliothèque
-
-universitaire.
+... [Abrogé le 3. 6. 2010]
 V. Financement et plan de développement des hautes écoles
 Art. 57
 Législation financière
@@ -946,7 +1072,6 @@ Art. 61
 Gestion des postes
 Dans le cadre des moyens à sa disposition, l'Université gère les postes occupés par le personnel
 universitaire selon un système qui lui est propre.
-
 Art. 62 [Teneur du 19. 6. 2003]
 Compte spécial
 1 L'Université tient un compte spécial.
@@ -969,8 +1094,17 @@ universités.
 2 En règle générale, les contributions doivent couvrir les frais et tenir suffisamment compte du coût des
 
 différentes filières de formation et des avantages liés à l'implantation d'une université.
+Art. 64a [Introduit le 3. 6. 2010]
+Taxes
+1. Taxe pour la procédure d'aptitude
+1 Si l'accès aux études est limité, une taxe de 100 à 500 francs peut être exigée des candidats et
+
+candidates aux études pour la procédure d'aptitude à la discipline considérée.
+2 Le Conseil-exécutif règle la taxe par voie d'ordonnance. Il peut déléguer partiellement ou totalement
+
+cette compétence à la Direction de l'instruction publique.
 Art. 65
-Taxes pour les activités de formation [Teneur du 29. 11. 2000]
+2. Taxes d'études [Teneur du 3. 6. 2010]
 1 L'Université prélève des taxes pour les activités de formation qu'elle organise.
 2 Le montant des taxes d'études est de 500 à 1000 francs par semestre. [Teneur du 29. 11. 2000]
 3 Pour les étudiants et les étudiantes dépassant sans juste motif la durée d'étude prévue dans le
@@ -980,9 +1114,33 @@ règlement d'études, les taxes peuvent être augmentées, sans toutefois dépas
 
 marché pour les cours complémentaires nécessaires à l'admission dans la filière choisie. [Teneur du 29.
 11. 2000]
-5 Le Conseil-exécutif réglemente le prélèvement et l'utilisation des taxes d'examen ainsi que les taxes
+5 Des taxes couvrant les coûts peuvent, dans le respect des traités et accords internationaux, être
 
-prélevées auprès des auditeurs et des auditrices. [Introduit le 29. 11. 2000]
+prélevées pour les étudiants et étudiantes étrangers non titulaires d'un permis d'établissement. [Teneur du
+3. 6. 2010]
+6 Le Conseil-exécutif règle les taxes par voie d'ordonnance. Il peut déléguer partiellement ou totalement
+
+cette compétence à la Direction de l'instruction publique. [Introduit le 3. 6. 2010]
+Art. 65a [Introduit le 3. 6. 2010]
+3. Taxe de doctorat et taxes prélevées auprès des auditeurs et auditrices
+1 La taxe de doctorat est comprise entre 100 et 500 francs par semestre.
+2 Les taxes prélevées auprès des auditeurs et des auditrices s'élèvent au maximum à 150 francs par
+
+heure de cours hebdomadaire sur un semestre et à 1200 francs au maximum par semestre.
+3 Le Conseil-exécutif règle les taxes par voie d'ordonnance. Il peut déléguer partiellement ou totalement
+
+cette compétence à la Direction de l'instruction publique.
+Art. 65b [Introduit le 3. 6. 2010]
+4. Taxes d'examen, de promotion et d'habilitation
+1 Les taxes prélevées pour l'ensemble des contrôles de connaissances s'élèvent au maximum, par filière
+
+d'études, à 600 francs.
+2 La taxe prélevée pour la promotion et celle prélevée pour l'habilitation s'élèvent au maximum à 600
+
+francs chacune.
+3 Le Conseil-exécutif règle les taxes par voie d'ordonnance. Il peut déléguer partiellement ou totalement
+
+cette compétence à la Direction de l'instruction publique.
 Art. 66
 Participation financière
 1 L'Université prélève une participation financière pour les cours de formation continue et complémentaire
@@ -997,27 +1155,65 @@ Taxes de financement des institutions sociales et culturelles
 1 L'Université peut prélever des taxes auprès des utilisateurs et utilisatrices et auprès des membres de la
 
 communauté universitaire pour financer des institutions sociales et culturelles et des activités sportives.
-2 Les statuts de l'Université mentionnent les institutions concernées. Le Conseil-exécutif fixe le montant
+2 Pour le personnel universitaire, la taxe annuelle s'élève au maximum à un pour mille du traitement
 
-des taxes.
+annuel. [Teneur du 3. 6. 2010]
+3 Pour les étudiants et les étudiantes, la taxe semestrielle à verser en plus des taxes d'études s'élève au
+
+maximum à quatre pour cent du montant des taxes d'études. [Introduit le 3. 6. 2010]
+4 Le Conseil-exécutif désigne par voie d'ordonnance les institutions concernées et règle le montant des
+
+taxes. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l'instruction
+publique. [Introduit le 3. 6. 2010]
+
 Art. 68
 Services permanents
+1. Emoluments [Teneur du 3. 6. 2010]
 1 L'Université prélève des émoluments [Teneur du 8. 9. 2004] pour les services permanents qu'elle fournit.
 
 En règle générale, les taxes doivent couvrir la totalité des coûts et s'aligner sur les tarifs du marché.
+2 Il peut être dérogé au principe de couverture totale des coûts si un service revêt de l'importance pour la
 
-2 La Direction de l'instruction publique fixe les tarifs auxquels ces services sont rétribués. Elle peut
+recherche et l'enseignement et s'il s'avère que le nombre de mandats de prestations de services pouvant
+être obtenus à un prix couvrant les coûts est insuffisant. [Teneur du 3. 6. 2010]
+3 Le Conseil-exécutif règle les émoluments par voie d'ordonnance. Il peut déclarer obligatoires des
 
-déclarer obligatoires des conventions tarifaires conclues avec les services de santé ou avec les services
-de médecine vétérinaire.
-3 Le Conseil-exécutif définit à quelles conditions des services permanents peuvent être gérés dans le
+conventions tarifaires conclues avec les services de santé ou avec les services de médecine vétérinaire. Il
+peut déléguer partiellement ou totalement ces compétences à la Direction de l'instruction publique ou à la
+direction de l'Université. [Teneur du 3. 6. 2010]
+4 ... [Abrogé le 3. 6. 2010]
 
-cadre de la fortune de l'Université conformément à l'article 69, 2e alinéa. En règle générale, les services
-permanents sont soumis à une comptabilité analytique. [Teneur du 30. 4. 1997]
-4 Le Grand Conseil fixe par voie de décret les principes de la réglementation applicable à la rémunération
+Art. 68a [Introduit le 3. 6. 2010]
+2. Rémunération, conditions
+Les membres du personnel des instituts investis d'un mandat permanent de prestations de services
+peuvent percevoir une rémunération individualisée si
+a
 
-des prestations spéciales fournies par des membres du personnel ayant contribué de manière
-déterminante à l'exécution du mandat de prestation de services.
+la compétitivité de l'Université sur le marché du travail dans le domaine concerné ne peut être
+garantie autrement;
+
+b
+
+l'institut réalise un excédent financier conformément à l'article 68b, alinéa 2 et si
+
+c
+
+le membre du personnel concerné assume une responsabilité particulière dans
+l'accomplissement du mandat de prestations de services de l'institut et qu'il fournit des
+prestations spéciales.
+
+Art. 68b [Introduit le 3. 6. 2010]
+3. Rémunération, montant
+1 Le calcul de la rémunération des prestations repose sur la comptabilité analytique de l'institut, en
+
+fonction de la prestation.
+2 La direction de l'Université fixe, sur la base du mandat de prestations du Conseil-exécutif, le niveau de
+
+marge contributive déterminant de l'institut et la part maximale de l'excédent qui revient à l'institut pour la
+rémunération des prestations.
+3 La rémunération individualisée des membres du personnel concernés s'élève au plus à la moitié de leur
+
+propre traitement annuel.
 Art. 69
 Contributions de tiers
 1 Sont considérés comme des contributions de tiers notamment
@@ -1042,34 +1238,40 @@ dans le cadre d'une comptabilité propre distincte. [Teneur du 30 .4. 1997]
 L'Université peut financer des projets de recherche spéciaux au moyen du solde des recettes provenant
 des intérêts. [Teneur du 30. 4. 1997]
 Art. 70
-Recettes provenant de droits de la propriété immatérielle [Teneur du 19. 6. 2003]
-1 Sont considérées comme des contributions de tiers les recettes provenant de droits de la propriété
+Propriété intellectuelle [Teneur du 3. 6. 2010]
+1 Les résultats immatériels du travail que les collaborateurs et les collaboratrices créent dans l'exécution
 
-immatérielle acquis dans le cadre de l'engagement de collaborateurs ou de collaboratrices à l'Université.
-[Teneur du 19. 6. 2003]
+de leurs obligations de service et dans l'exercice de leur fonction sont considérés comme ayant été cédés
+à l'Université sans autre formalité. [Teneur du 3. 6. 2010]
+
 2 Si les droits d'auteur ou le brevet ont été acquis dans le cadre d'une activité annexe, les recettes
 
 dégagées par leur exploitation sont gérées comme des recettes d'activités annexes.
-Art. 71
+3 Dans le cas d'obligations de service envers plusieurs employeurs, les droits concernant les résultats
+
+immatériels du travail sont réglés contractuellement. [Introduit le 3. 6. 2010]
+Art. 71 [Teneur du 3. 6. 2010]
 Legs et fondations non autonomes
-Les legs et les fondations non autonomes au sens de la loi sur les finances dont bénéficie l'Université font
-partie intégrante du patrimoine universitaire. La direction de l'Université est habilitée à les accepter.
+1 Les legs et les fondations non autonomes sont des patrimoines de l'Université sans personnalité
+
+juridique que des particuliers lui ont cédés, volontairement et pour une affectation déterminée.
+2 Il appartient à la direction de l'Université d'accepter ces legs et fondations.
+3 La Direction de l'instruction publique peut, sur proposition de la direction de l'Université, joindre à
+
+d'autres legs ou fondations non autonomes ayant respectivement une affectation ou un but semblables les
+legs ou les fondations non autonomes qui n'ont plus d'objet ou dont le but ne peut plus être
+convenablement poursuivi.
+4 Elle peut, sur proposition de la direction de l'Université, modifier ou compléter l'affectation de legs ou le
+
+but de fondations non autonomes lorsqu'il est impossible de procéder à une fusion conformément à
+l'alinéa 3.
 VI. Autorités cantonales
-Art. 72
+Art. 72 [Teneur du 3. 6. 2010]
 Grand Conseil
-1 Le Grand Conseil
+1 Le Grand Conseil exerce la haute surveillance.
+2 Il prend connaissance du rapport de gestion de l'Université et accomplit les autres tâches qui lui sont
 
-a
-
-statue sur la création et la suppression des facultés et désigne les grandes facultés visées à
-l'article 35, 2e alinéa, lettre c ;
-
-b
-
-traite le rapport de gestion de l'Université.
-
-2 Il remplit les autres tâches qui lui sont assignées par la présente loi.
-
+assignées par la présente loi.
 Art. 73
 Conseil-exécutif
 1 L'Université est placée sous la surveillance du Conseil-exécutif.
@@ -1107,29 +1309,23 @@ h
 
 engage [Teneur du 2. 4. 2008] les professeurs et les professeures ordinaires.
 
-3 Il remplit les autres tâches qui lui sont assignées par voie de loi ou de décret.
+3 Il accomplit les autres tâches qui lui sont assignées par la législation sur l'Université. [Teneur du 3. 6.
+
+2010]
 
 Art. 74
 Direction de l'instruction publique
-1 La Direction de l'instruction publique assure la surveillance directe sur l'Université.
-2 Elle approuve
+1 La Direction de l'instruction publique exerce la surveillance directe sur l'Université. L'Université est tenue
 
-a
-
-les règlements édictés par le sénat,
-
-b
-
-les règlements d'organisation des facultés,
-
-c
-
-les règlements d'études.
-
+de renseigner la Direction de l'instruction publique, de lui donner accès aux dossiers ainsi qu'aux
+installations et de la soutenir dans tous les domaines pour autant que ces mesures soient nécessaires à
+l'exercice de la surveillance. [Teneur du 3. 6. 2010]
+2 La Direction de l'instruction publique approuve les règlements d'études. [Teneur du 3. 6. 2010]
 3 Elle remplit les autres tâches qui lui sont assignées par la législation sur l'Université.
 4 Elle traite toutes les affaires qui ne sont du ressort ni de l'Université, ni d'une autre autorité cantonale ou
 
 fédérale.
+
 VII. Procédure, voies de droit, disposition pénale et droit disciplinaire [Teneur du 8. 9. 2004]
 Art. 75
 Procédure
@@ -1145,7 +1341,7 @@ organes des facultés ou d'autres unités administratives.
 commission de recours. [Teneur du 10. 4. 2008]
 3 Recours peut être formé auprès de la Direction de l'instruction publique contre les décisions émanant du
 
-sénat ou de la direction de l'Université.
+sénat, de la direction de l'Université ou du recteur ou de la rectrice [Teneur du 3. 6. 2010] .
 4 Le grief d'inopportunité n'est pas recevable dans les recours formés contre des résultats d'examen.
 
 Art. 77
@@ -1156,12 +1352,24 @@ Art. 78
 Disposition pénale
 Toute personne qui confère sans autorisation le titre d'université à une institution ou s'arroge un titre
 relevant de l'article 4 est punie de l'amende [Teneur du 14. 12. 2004] .
-Art. 78a [Introduit le 8. 9. 2004]
+Art. 78a [Teneur du 3. 6. 2010]
 Droit disciplinaire
-1 Afin d’assurer le bon fonctionnement de l’Université, les statuts prévoient des règles disciplinaires.
-2 Les étudiants et les étudiantes qui commettent des infractions graves ou répétées au règlement
+1 Afin d'assurer le bon fonctionnement de l'Université, le Conseil-exécutif règle le droit disciplinaire de
 
-disciplinaire ou qui violent le principe de l’intégrité de la science peuvent être exclus de l’Université.
+l'Université par voie d'ordonnance.
+2 La direction de l'Université peut prendre à l'encontre des étudiants et des étudiantes qui commettent des
+
+infractions graves ou répétées au règlement disciplinaire ou qui violent le principe d'intégrité de la science
+les sanctions suivantes:
+a
+
+exclusion de certains cours et interdiction d'utiliser certaines installations de l'Université pour une
+durée d'un ou plusieurs semestres,
+
+b
+
+exclusion temporaire ou définitive de l'Université.
+
 VIII. Dispositions transitoires et finales
 Art. 79
 Rapports de service existants
@@ -1173,11 +1381,11 @@ Le Conseil-exécutif édicte les dispositions transitoires nécessaires.
 Art. 81
 Ordonnances
 1 Le Conseil-exécutif édicte les dispositions d'exécution.
-2 Il réglemente notamment
+2 Il édicte en particulier les dispositions concernant [Teneur du 3. 6. 2010]
 
 a
 
-les principes applicables à l'évaluation,
+les principes applicables à l'assurance et au développement de la qualité, [Teneur du 3. 6. 2010]
 
 b
 
@@ -1189,36 +1397,26 @@ les activités annexes,
 
 d
 
-la procédure d'engagement [Teneur du 2. 4. 2008] des professeurs et professeures ordinaires,
+la procédure d'engagement des professeurs et professeures ordinaires et extraordinaires,
+[Teneur du 3. 6. 2010]
 
 e
 
-l'octroi de congés destinés à des activités de recherche et de formation,
+le plan de développement, le pilotage et le financement, [Teneur du 3. 6. 2010]
 
 f
 
-les conditions d'admission aux études,
+l'organisation de la commission de recours et la désignation de ses membres, [Teneur du 3. 6.
+2010]
 
-g
-
-les mandats et les fonds alloués par des tiers ainsi que les services permanents,
-
-h
-
-le financement et l'établissement du plan de développement des hautes écoles,
-
-i
-
-les taxes, les émoluments et les contributions de tiers, [Teneur du 8. 9. 2004]
-
+g à ... [Abrogées le 3. 6. 2010]
 k
-
-l'organisation de la commission de recours et la désignation de ses membres.
-
 Art. 82
 Modification de textes législatifs
 Les textes législatifs ci-après sont modifiés:
-1. Loi du 7 février 1954 sur l'Université [RSB 436.11]
+1. Loi du 7 février 1954 sur l'Université [Abrogée par la modification du 3. 6. 2010 de la loi du 5. 9.
+1996 sur l 'Université (LUni); RSB 436.11, ROB 11–11]
+
 2. Loi du 10 novembre 1987 sur les finances (LF) [Abrogée par L du 26. 3. 2002 sur le pilotage des
 finances et des prestations (LFP); RSB 620.0]
 
@@ -1251,9 +1449,8 @@ chiffre 2, article 83, chiffre 1, article 84.
 2. Le 1er septembre 1998: article 22 à article 24, article 29, article 54, 3e alinéa, article 63, article
 76, article 83, chiffre 3.
 3. L'article 34, 1er alinéa, lettre f, l'article 50 et l'article 83, chiffre 2 entreront en vigueur sur la base
-d'un arrêté séparé. [L’article 34, alinéa 1, lettre f et l'article 50 de la loi du 5 septembre 1996 sur
-l’Université n’entreront jamais en vigueur puisqu’ils sont abrogés par la présente loi. ROB 05–65 (art.
-81)]
+d'un arrêté séparé. [L'article 34, alinéa 1, lettre f et l'article 50 de la loi du 5 septembre 1996 sur
+l'Université n'entreront jamais en vigueur puisqu'ils sont abrogés par la présente loi. ROB 05–65 (art. 81)]
 
 4. L'article 82, chiffre 1 concernant la modification de la loi du 7 février 1954 sur l'Université entre en
 vigueur comme suit:
@@ -1297,7 +1494,6 @@ certain âge, les professeurs extraordinaires à titre accessoire pourront être
 leur titre.
 ACE no 1987 du 27 juin 2001
 L'article 83, chiffre 2 de la loi sur l'Université (LUni) (abrogation du décret du 10 décembre 1991 sur les
-
 prestations de services de l'Université et les contributions de tiers) entre en vigueur le 1er janvier 2002.
 Appendice
 5.9.1996 L
@@ -1313,6 +1509,7 @@ ROB 03–114 (art. 69); L sur la Haute école spécialisée bernoise (LHESB); en
 8.9.2004 L
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
+
 14.12.2004 L
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 5.6.2005 L
@@ -1323,3 +1520,27 @@ ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8.
 ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+3.6.2010 L
+ROB 11–11; en vigueur dès le 1. 2. 2011 [ACE no 1858 du 22. 12. 2010]
+Dispositions transitoires
+1. Les compétences relatives aux procédures d'engagement en cours de professeurs et
+professeures ordinaires et extraordinaires de l'Université sont, à compter de l'entrée en vigueur
+de la présente modification, régies par le nouveau droit.
+2. Les fonctions occupées jusqu'à présent au sein de la direction de l'Université conformément à
+l'ancien droit correspondent jusqu'à la fin du mandat aux fonctions prévues par le nouveau droit.
+3. Les mandats de prestations confiés à l'Université, à la Haute école spécialisée bernoise et à la
+Haute école pédagogique selon l'ancien droit continuent de s'appliquer par analogie pour la
+durée prévue.
+4. Le Conseil-exécutif fixe pour l'Université, la Haute école spécialisée bernoise et la Haute école
+pédagogique la date du passage au mode de financement prévu par la présente modification. La
+déclaration donnant force obligatoire au plan financier est annulée à cette même date.
+5. Il arrête au moment du passage au nouveau mode de financement selon la présente modification
+les bilans d'ouverture de chacune des hautes écoles. Les bilans d'ouverture contiennent les
+réserves figurant au compte spécial.
+6. Les rapports de gestion présentés durant l'année où le passage au nouveau mode de
+financement mentionné au chiffre 5 a lieu sont régis par l'ancien droit et examinés et traités
+conformément à l'ancien droit.
+7. Les compétences pour l'arrêt et l'approbation des statuts et des règlements qui s'appliqueront
+après l'entrée en vigueur de la présente modification sont régies par le nouveau droit.
+Le Conseil-exécutif arrêtera ultérieurement les décisions visées aux points 4. et 5. du chiffre IV.
+(dispositions transitoires).
