@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110101-de-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Januar 2011)
+vom 4. April 2007 (Stand am 1. Februar 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -717,31 +717,30 @@ brutto
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
 der OZD vom 6. Juni 2007 (AS 2007 2883), Ziff. 1 der V des EFD vom 29. Juni 2007
-(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom
-24. Juli 2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom
-27 Sept. 2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom
-31. Okt. 2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der
-OZD vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des
-EFD vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008
-(AS 2008 3219), vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008
-(AS 2008 4147), vom 30. Sept. 2008 (AS 2008 4693), vom 29. Okt. 2008
-(AS 2008 5161), vom 26. Nov. 2008 (AS 2008 5991), der V des EFD vom 19. Dez. 2008
-(AS 2009 87), der V der OZD vom 23. Dez. 2008 (AS 2009 89), vom 30. Jan. 2009
-(AS 2009 579), vom 27. Febr. 2009 (AS 2009 1021), vom 25. März 2009
-(AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom 27. Mai 2009
-(AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des EFD vom
-17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009 3945), vom
-28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25. Nov. 2009
-(AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS 2010 531),
-vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
+(AS 2007 3413), Ziff. I der V der OZD vom 30. Juni 2007 (AS 2007 3415), vom 24. Juli
+2007 (AS 2007 3721), vom 31. Aug. 2007 (AS 2007 4311), der V des EFD vom 27 Sept.
+2007 (AS 2007 4643), der V der OZD vom 28. Sept. 2007 (AS 2007 4645), vom 31. Okt.
+2007 (AS 2007 5257), der V des EFD vom 17. Dez. 2007 (AS 2008 3), der V der OZD
+vom 27. Febr. 2008 (AS 2008 687), vom 29. Mai 2008 (AS 2008 2625), der V des EFD
+vom 30. Juni 2008 (AS 2008 3157), der V der OZD vom 30. Juni 2008 (AS 2008 3219),
+vom 28. Juli 2008 (AS 2008 3677), vom 29. Aug. 2008 (AS 2008 4147), vom 30. Sept.
+2008 (AS 2008 4693), vom 29. Okt. 2008 (AS 2008 5161), vom 26. Nov. 2008 (AS 2008
+5991), der V des EFD vom 19. Dez. 2008 (AS 2009 87), der V der OZD vom 23. Dez.
+2008 (AS 2009 89), vom 30. Jan. 2009 (AS 2009 579), vom 27. Febr. 2009 (AS 2009
+1021), vom 25. März 2009 (AS 2009 1507), vom 29. April 2009 (AS 2009 1837), vom
+27. Mai 2009 (AS 2009 2619), vom 28. Juni 2009 (AS 2009 3549) und Ziff. II der V des
+EFD vom 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 2009
+3945), vom 28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25.
+Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS
+2010 531), vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
 28. April 2010 (AS 2010 2053), vom 26. Mai 2010 (AS 2010 2211), der V des EFD vom
-26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961), vom
-29. Juli 2010 (AS 2010 3443), Ziff. II der V des EFD vom 4. Aug. 2010 (AS 2010 3503),
-Ziff. I der V der OZD vom 30. Aug. 2010 (AS 2010 3979), vom 28. Sept. 2010
-(AS 2010 4479), der V des EFD vom 14. Okt. 2010 (AS 2010 4607), der V der OZD
-vom 28. Okt. 2010 (AS 2010 5015), vom 26. Nov. 2010 (AS 2010 5831), der V des EFD
-vom 13. Dez. 2010 (AS 2010 6389) und der V der OZD vom 29. Dez. 2010, in Kraft seit
-1. Jan. 2011 (AS 2011 111).
+26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961), vom 29. Juli
+2010 (AS 2010 3443), Ziff. II der V des EFD vom 4. Aug. 2010 (AS 2010 3503), Ziff. I
+der V der OZD vom 30. Aug. 2010 (AS 2010 3979), vom 28. Sept. 2010 (AS 2010 4479),
+der V des EFD vom 14. Okt. 2010 (AS 2010 4607), der V der OZD vom 28. Okt. 2010
+(AS 2010 5015), vom 26. Nov. 2010 (AS 2010 5831), der V des EFD vom 13. Dez. 2010
+(AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011 111) und vom 31. Jan.
+2011, in Kraft seit 1. Febr. 2011 (AS 2011 489).
 SR 632.10 Anhang
 
 631.012
@@ -1210,13 +1209,13 @@ brutto
 2.—
 1.85
 —.50
-––.50
+frei
 ––.60
 2.50
 frei
 4.––
-5.––
-1.50
+3.––
+frei
 20.—
 20.—
 20.—
@@ -1363,8 +1362,7 @@ Mengkorn oder Triticale,
 geschält oder gerollt
 29 22 – – – von Hirse
 29 22 – – – von Hirse
-29 32 Anders bearbeitete Getreidekörner
-von Gerste
+29 32 – – – von Gerste
 29 32 – – – von Gerste
 
 16
@@ -1425,9 +1423,6 @@ Zwecken
 
 40.—
 
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1436,13 +1431,16 @@ Nahrungsmitteln mit
 Futtermittelanfall
 zur menschlichen
 Ernährung ohne
+Futtermittelanfall
+zur Herstellung von
+Nahrungsmitteln mit
 Futtermittelanfall
 
 40.—
+10.—
 1.—
 10.—
-7.80
-10.—
+4.80
 
 631.012
 
@@ -1452,36 +1450,10 @@ Tarifnummer
 
 Warenbezeichnung
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-
-10.—
-
 29 99 – – – von anderem Getreide
-
-zu technischen
-Zwecken
-zur menschlichen
-Ernährung, jedoch nicht
-zur Teilentfettung
-zur Teilentfettung für
-die menschliche
-Ernährung
-zu technischen
-Zwecken
-
-10.—
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-
-1.50
-
+29 99 – – – von anderem Getreide
+30 89 – Weizenkeime, ganz, gequetscht,
+in Flocken oder gemahlen
 30 89 – Weizenkeime
 30 89 – Getreidekeime, ganz, gequetscht,
 in Flocken oder gemahlen
@@ -1493,23 +1465,10 @@ Malz, auch geröstet
 – geröstet
 20 12 – – nicht zerkleinert
 20 93 – – anderes
-
+1107.
 1107.
 1107.
 1108.
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-29 99 – – – von anderem Getreide
-
-30 89 – Weizenkeime, ganz, gequetscht,
-in Flocken oder gemahlen
-
-1107.
-
-Verwendung
 
 10 12
 20 12
@@ -1525,7 +1484,30 @@ Stärke
 11 90 – Weizenstärke
 12 90 – Maisstärke
 12 90 – Maisstärke
+13 90 – Kartoffelstärke
 
+Verwendung
+
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zu technischen
+Zwecken
+zur menschlichen
+Ernährung, jedoch nicht
+zur Teilentfettung
+zur Teilentfettung für
+die menschliche
+Ernährung
+zu technischen
+Zwecken
+
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1549,11 +1531,20 @@ zur Herstellung von
 Dextrin und Glukose
 zu anderen technischen
 Zwecken
+zu technischen
+Zwecken
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+10.—
+10.—
 26.13
 28.80
 10.—
 
+1.50
 10.—
 
 1.50
@@ -1566,6 +1557,7 @@ frei
 1.70
 1.—
 1.50
+1.—
 
 17
 
@@ -1577,7 +1569,6 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
-13 90 – Kartoffelstärke
 14 90 – Maniokstärke
 19 99 – andere Stärken
 1201.
@@ -1603,8 +1594,6 @@ zu technischen
 Zwecken
 zu technischen
 Zwecken
-zu technischen
-Zwecken
 zur Ölgewinnung und
 industriellen Herstellung von Produkten der
 Tarifnummer 2103.9000
@@ -1616,7 +1605,6 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-1.—
 1.—
 1.—
 —.10
