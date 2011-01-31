@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.111.2"
 title: "Statut der Universität Bern"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/114116/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/114121/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21025"
 format: "pdf"
 ---
@@ -624,30 +624,34 @@ disciplinaires.
 
 Art. 50 [Teneur du 22. 11. 2006]
 Délais
-1 L’inscription préalable a lieu pour un semestre d’automne ou un semestre de printemps.
-2 L’immatriculation et la prolongation de l’immatriculation ont lieu pour le semestre d’automne et pour le
+1 L'inscription préalable a lieu pour un semestre d'automne ou un semestre de printemps.
+2 L'immatriculation et la prolongation de l'immatriculation ont lieu pour le semestre d'automne et pour le
 
 semestre de printemps (immatriculation semestrielle).
-3 L’inscription préalable et l’immatriculation pour le premier semestre d’études bachelor n’ont lieu que pour
+3 L'inscription préalable et l'immatriculation pour le premier semestre d'études bachelor n'ont lieu que pour
 
-le semestre d’automne.
+le semestre d'automne.
 4 Les délais à respecter sont les suivants:
 
 a
 
-au plus tard le 30 avril pour l’inscription préalable au semestre d’automne et au plus tard le 15
-décembre pour l’inscription préalable au semestre de printemps,
+au plus tard le 30 avril pour l'inscription préalable au semestre d'automne et au plus tard le 15
+décembre pour l'inscription préalable au semestre de printemps,
 
 b
 
 immatriculation, prolongation de l'immatriculation, obtention d'un congé et exmatriculation: au
-plus tard le 31 août pour le semestre d’automne et au plus tard le 31 janvier pour le semestre de
+plus tard le 31 août pour le semestre d'automne et au plus tard le 31 janvier pour le semestre de
 printemps.
 
-5 Dans des cas dûment motivés, une demande tardive d’inscription préalable peut être présentée au plus
+5 Dans les filières d'études pour lesquelles des restrictions d'admission peuvent être fixées, le délai
 
-tard dix jours avant le début des cours. L’observation de délais d’inscription à d’éventuels examens
-complémentaires et tests linguistiques requis est réservée.
+d'inscription préalable au semestre d'automne est le 15 février. [Teneur du 1. 2. 2011]
+6 Dans les filières d'études pour lesquelles des restrictions d'admission ne peuvent pas être fixées, une
+
+demande tardive d'inscription préalable peut, dans des cas dûment motivés, être présentée au plus tard
+dix jours avant le début des cours. L'observation des délais d'inscription à d'éventuels examens
+complémentaires et tests linguistiques requis est réservée. [Introduit le 1. 2. 2011]
 Art. 51
 Correspondance
 1 L'Université et les étudiants et étudiantes correspondent par courrier postal ou par courrier électronique
@@ -665,6 +669,7 @@ soumises à un devoir de discrétion particulier ne doivent pas être transmises
 formulaires d'inscription comprenant plusieurs filières d'études sont renvoyés au requérant ou à la
 requérante. Ils doivent ensuite être remplis correctement ou complétés dans le délai fixé, faute de quoi le
 souhait formulé sur le formulaire ne sera pas pris en considération. [Anciens alinéas 1 à 3]
+
 4 Le requérant ou la requérante ou l'étudiant ou l'étudiante assume le risque que le courrier de l'Université
 
 soit perdu ou ne lui soit pas acheminé. [Anciens alinéas 1 à 3]
@@ -735,9 +740,9 @@ Droit d'être entendu en cas de restructuration
 Si une assemblée universitaire délibère au sujet d'une restructuration fondamentale d'une unité
 universitaire, les représentants et les représentantes de cette unité ont le droit d'être entendus.
 2. Participation et codécision au niveau de l'Université dans son ensemble
+
 Art. 55
 Représentation des facultés
-
 1 Les facultés sont représentées de manière adéquate dans tous les assemblées universitaires centrales.
 2 La procédure de délégation de représentants et de représentantes des facultés est régie par le
 
@@ -796,10 +801,10 @@ visé à l'article 21, 1er alinéa, lettres bà eLUni [RSB 436.11], des assistan
 
 assistants et des assistantes ainsi que des étudiants et étudiantes, et les conseils des petites facultés au
 moins deux. Celui de la Faculté de théologie catholique chrétienne en comprend au moins un ou une.
+
 3 La représentation du corps enseignant visé à l'article 21, 1er alinéa, lettres bà eLUni [RSB 436.11] est
 
 régie par les règlements d'organisation des facultés.
-
 Art. 61
 Participation et codécision dans les commissions facultaires
 1 Les règlements d'organisation des facultés prévoient la représentation équitable du corps enseignant
@@ -871,11 +876,11 @@ facultés pour les représentants et représentantes des facultés, [Teneur du 1
 associations reconnues par le sénat pour le corps enseignant visé à l'article 21, 1er alinéa, lettres bà eLUni
 [RSB 436.11] ainsi que pour les assistants et les assistantes et par les statuts de l'Association des
 étudiants et des étudiantes pour la communauté estudiantine.
+
 5 ... [Abrogé le 17. 6. 2009]
 6 Les membres du sénat qui n'en font pas partie d'office sont désignés pour deux ans. Leur mandat est
 
 renouvelable.
-
 Art. 65
 Tâches
 1 Le sénat
@@ -964,6 +969,7 @@ le directeur ou la directrice académique et le directeur administratif ou la di
 2 Le recteur ou la rectrice édicte un règlement interne et réglemente l'organisation de la direction de
 
 l'Université en détail, en particulier
+
 a
 
 le mode de fonctionnement de la direction de l'Université,
@@ -1087,7 +1093,6 @@ interne.
 
 d'aucun autre organe.
 Art. 70
-
 3. Vice-recteurs ou vice-rectrices
 1 Les vice-recteurs ou vice-rectrices conseillent, soutiennent et déchargent le recteur ou la rectrice dans
 
@@ -1146,6 +1151,7 @@ Composition
 1 Les commissions permanentes se composent du président ou de la présidente et d'au moins dix mais
 
 au maximum 24 autres membres désignés pour quatre ans. Les mandats sont renouvelables.
+
 2 En règle générale, les commissions spécialisées et les commissions des services centraux sont
 
 présidées par des membres de la direction de l'Université.
@@ -1238,6 +1244,7 @@ moyens attribués.
 
 1.3.2 Commissions spéciales
 Art. 76
+
 1 La direction de l'Université peut instituer des commissions spéciales chargées de préparer des affaires
 
 qui ne sont attribuées à aucune commission permanente.
@@ -1331,7 +1338,6 @@ de promouvoir leur propre relève universitaire.
 
 Art. 80
 Composition des conseils de faculté, des comités permanents et des conférences de département
-
 1 Les conseils de faculté se composent de tous les professeurs et professeures ordinaires et
 
 extraordinaires [Teneur du 17. 6. 2009] ainsi que des représentants et représentantes du corps enseignant
@@ -1414,6 +1420,7 @@ Peuvent notamment être considérés comme de justes motifs, une maladie, une gr
 d'enfants, les stages liées à la formation et ne s'inscrivant pas dans le programme d'études, les séjours
 d'études à l'étranger, les cours linguistiques pour personnes de langue étrangère, le service militaire, le
 service civil ou une activité lucrative.
+
 3 Les congés octroyés ne comptent pas dans la durée des études.
 4 Toute limitation du nombre de places aux cours comptant pour les examens est illicite, dans la mesure
 
@@ -1607,8 +1614,9 @@ Art. 103
 Jusqu'à l'entrée en vigueur des dispositions légales concernant la Conférence cantonale des institutions
 de formation du personnel enseignant prévues par l'article 50 LUni [RSB 436.11 du 5. 9. 1996] , la
 Conférence des institutions de formation des enseignants visée à l'article 4, 2e alinéa de la loi du 7 février
-1954 sur l'Université [RSB 436.11 du 7. 2. 1954] exerce les droits de participation et de codécision dévolus
-à la Conférence cantonale des institutions de formation du personnel enseignant.
+1954 sur l'Université [Abrogée par la modification du 3. 6. 2010 de la loi du 5. 9. 1996 sur l 'Université (LUni);
+RSB 436.11, ROB 11–11] exerce les droits de participation et de codécision dévolus à la Conférence
+cantonale des institutions de formation du personnel enseignant.
 Art. 104
 Entrée en vigueur
 1 Les statuts de l'Université entrent en vigueur, sous réserve du 2e alinéa, le 1er mars 1998.
@@ -1645,11 +1653,11 @@ ROB 07–14; en vigueur dès le 1. 2. 2007
 ROB 07–125; en vigueur dès le 1. 1. 2008
 6.2.2008 St
 ROB 08–20; en vigueur dès le 1. 3. 2008
-Disposition transitoire
 
+Disposition transitoire
 Les personnes qui détiennent actuellement le titre de professeur ou de professeure titulaire, exercent leur
-fonction à titre principal et sont au bénéfice d’une habilitation, obtiennent en remplacement de ce titre celui
-de professeur associé ou professeure associée au 1er mars 2008. La direction de l’Université statue sur
+fonction à titre principal et sont au bénéfice d'une habilitation, obtiennent en remplacement de ce titre celui
+de professeur associé ou professeure associée au 1er mars 2008. La direction de l'Université statue sur
 les exceptions pour des motifs importants.
 Les autres professeurs et professeures titulaires actuellement en exercice continuent de porter leur titre.
 25.6.2008 St
@@ -1657,21 +1665,23 @@ ROB 08–79; en vigueur dès le 1. 9. 2008
 17.6.2009 St
 ROB 09–70; en vigueur dès le 1. 8. 2009
 Dispositions transitoires
-1. Les droits de participation exercés jusqu’ici dans le cadre de la Conférence des unités
+1. Les droits de participation exercés jusqu'ici dans le cadre de la Conférence des unités
 universitaires centrales (CUC), dans la mesure où ils concernent le Centre de coordination
-interfacultaire pour l’écologie générale (CCIEG), sont en principe exercés par le Forum
-d’écologie générale à compter de l’annulation de la CUC et jusqu’au règlement définitif de la
-subordination organisationnelle du Forum d’écologie générale et de la CCIEG.
-2. Le Forum d’écologie générale peut siéger dans des assemblées universitaires importantes pour
+interfacultaire pour l'écologie générale (CCIEG), sont en principe exercés par le Forum d'écologie
+générale à compter de l'annulation de la CUC et jusqu'au règlement définitif de la subordination
+organisationnelle du Forum d'écologie générale et de la CCIEG.
+2. Le Forum d'écologie générale peut siéger dans des assemblées universitaires importantes pour
 le travail de la CCIEG, notamment dans la Commission des finances et de planification et la
-Commission d’assurance et de développement de la qualité. Quant à sa représentation dans
-d’autres assemblées, la décision appartient à l’organe de désignation des membres de
-l’assemblée concernée. Les personnes représentant la CUC au sein des assemblées
-universitaires à l’entrée en vigueur des présentes dispositions transitoires continuent d’assumer
-cette fonction en tant que représentants et représentantes du Forum d’écologie générale.
-3. Le président ou la présidente du Forum d’écologie générale représente ce dernier au sénat
-conformément à l’article 64, alinéa 2, lettre d StUni.
-4. Le Forum d’écologie générale jouit du droit de proposition prévu aux articles 16, 16a et 17 StUni
-pour le domaine de l’écologie générale.
-5. La direction de l’Université conclut une convention de prestations avec le Forum d’écologie
+Commission d'assurance et de développement de la qualité. Quant à sa représentation dans
+d'autres assemblées, la décision appartient à l'organe de désignation des membres de
+l'assemblée concernée. Les personnes représentant la CUC au sein des assemblées
+universitaires à l'entrée en vigueur des présentes dispositions transitoires continuent d'assumer
+cette fonction en tant que représentants et représentantes du Forum d'écologie générale.
+3. Le président ou la présidente du Forum d'écologie générale représente ce dernier au sénat
+conformément à l'article 64, alinéa 2, lettre d StUni.
+4. Le Forum d'écologie générale jouit du droit de proposition prévu aux articles 16, 16a et 17 StUni
+pour le domaine de l'écologie générale.
+5. La direction de l'Université conclut une convention de prestations avec le Forum d'écologie
 générale.
+1.2.2011 St
+ROB 11–19; en vigueur dès le 1. 2. 2011
