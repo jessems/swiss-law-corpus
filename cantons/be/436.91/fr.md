@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113619/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/113629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -353,7 +353,7 @@ Art. 29
 Procédure d’admission
 Les statuts règlent la procédure d’admission, notamment l’inscription préalable, l’immatriculation et
 l’exmatriculation.
-3.3.2 Restrictions d’admission
+3.3.2 Restrictions d'admission
 Art. 30
 Principe
 1 Sur proposition du conseil de l’école, le Conseil-exécutif peut fixer des restrictions d’admission pour
@@ -455,7 +455,7 @@ la commission de recours.
 2 Les statuts peuvent instituer d’autres organes.
 
 4.2 La Haute école pédagogique dans son ensemble
-4.2.1 Conseil de l’école
+4.2.1 Conseil de l'école
 Art. 36
 Statut, composition et désignation des membres
 1 Le conseil de l’école est l’organe de direction stratégique de la Haute école pédagogique. Il répond de la
@@ -494,7 +494,7 @@ Le mandat peut être renouvelé deux fois. Les membres du corps enseignant ainsi
 séances du conseil de l’école avec voix consultative.
 Art. 37
 Compétences
-1 Le conseil de l’école
+1 Le conseil de l'école
 
 a
 
@@ -506,11 +506,11 @@ b
 
 c
 
-édicte les règlements d’études et d’examens;
+édicte les règlements d'études et d'examens;
 
 d
 
-approuve le règlement de la direction de l’école;
+approuve le règlement de la direction de l'école;
 
 e
 
@@ -518,7 +518,7 @@ arrête la charte;
 
 f
 
-élabore avec la Direction de l’instruction publique les objectifs et les directives à l’intention du
+élabore avec la Direction de l'instruction publique les objectifs et les directives à l'intention du
 Conseil-exécutif;
 
 g
@@ -528,7 +528,7 @@ Conseil-exécutif;
 
 h
 
-conclut le contrat de prestations avec la Direction de l’instruction publique;
+conclut le contrat de prestations avec la Direction de l'instruction publique;
 
 i
 
@@ -537,22 +537,21 @@ directives cantonales;
 
 k
 
-adopte le rapport de gestion à l’intention de la Direction de l’instruction publique;
+adopte le rapport de gestion à l'intention de la Direction de l'instruction publique;
 
 l
 
-décide du budget de la Haute école pédagogique dans le cadre des consignes budgétaires du
-canton;
+statue sur la création, le regroupement et la suppression d'instituts; [Teneur du 3. 6. 2010]
 
-m répond du respect du budget envers la Direction de l’instruction publique;
+m répond du respect du budget envers la Direction de l'instruction publique;
 n
 
-adopte le rapport de mise en oeuvre du contrat de prestations à l’intention de la Direction de
-l’instruction publique;
+adopte le rapport de mise en oeuvre du contrat de prestations à l'intention de la Direction de
+l'instruction publique;
 
 o
 
-engage [Teneur du 2. 4. 2008] les responsables d’instituts sur proposition du recteur ou de la
+engage [Teneur du 2. 4. 2008] les responsables d'instituts sur proposition du recteur ou de la
 rectrice;
 
 p
@@ -565,11 +564,11 @@ engage [Teneur du 2. 4. 2008] le recteur ou la rectrice;
 
 r
 
-approuve les statuts de l’Association des étudiants et des étudiantes;
+approuve les statuts de l'Association des étudiants et des étudiantes;
 
 s
 
-conclut les accords sur les prestations avec l’Université et la Haute école spécialisée bernoise;
+conclut les accords sur les prestations avec l'Université et la Haute école spécialisée bernoise;
 
 t
 
@@ -645,7 +644,7 @@ m statue sur toutes les affaires concernant la Haute école pédagogique dans so
 autant qu’elles ne soient du ressort d’aucun autre organe.
 2 Les statuts règlent les modalités de détail.
 
-4.2.3 Direction de l’école
+4.2.3 Direction de l'école
 Art. 40
 1 La direction de la Haute école pédagogique se compose du recteur ou de la rectrice, des responsables
 
@@ -702,6 +701,7 @@ affaires concernant l’institut qui ne sont déléguées à aucun autre organe.
 3 Les statuts règlent les modalités de détail.
 
 5. Plan de développement, financement, rapports
+
 Art. 45
 Plan de développement
 1 Le plan de développement de la Haute école pédagogique relève à la fois de la compétence du canton
@@ -761,7 +761,6 @@ Dans le cadre des moyens mis à sa disposition, la Haute école pédagogique gè
 personnel selon un système qui lui est propre.
 Art. 52
 Accords sur la participation au financement des hautes écoles
-
 1 Le Conseil-exécutif conclut avec d’autres cantons des accords sur la participation au financement des
 
 hautes écoles.
@@ -825,7 +824,6 @@ de leurs taxes d’études, qu’ils versent en plus de celles-ci.
 taxe pour certaines catégories de personnel de la Haute école pédagogique.
 Art. 58
 Contributions de tiers
-
 1 Sont considérés comme contributions de tiers notamment
 
 a
@@ -877,23 +875,23 @@ Conseil-exécutif
 
 a
 
-approuve les statuts;
+... [Abrogée le 3. 6. 2010]
 
 b
 
-statue sur la création, le regroupement et la suppression de filières d’études dans les formations
+statue sur la création, le regroupement et la suppression de filières d'études dans les formations
 de base ainsi que de cours préparatoires aux formations de base;
 
 c
 
-statue sur la création, le regroupement et la suppression d’instituts;
+... [Abrogée le 3. 6. 2010]
 
 d
 
 prend connaissance du rapport sur la mise en oeuvre du contrat de prestations de la Haute école
 pédagogique.
 
-2 Il règle par voie d’ordonnance en particulier
+2 Il règle par voie d'ordonnance en particulier
 
 a
 
@@ -905,23 +903,22 @@ les taxes et les émoluments,
 
 c
 
-la rétribution des membres du conseil de l’école,
+la rétribution des membres du conseil de l'école,
 
 d
 
-l’admission et les restrictions d’admission,
+l'admission et les restrictions d'admission,
 
 e
 
-l’administration de la Haute école pédagogique.
+l'administration de la Haute école pédagogique.
 
 3 Il accomplit les autres tâches qui lui sont assignées par la législation sur la Haute école pédagogique.
-4 Il peut déléguer, en partie ou en totalité, à la Direction de l’instruction publique ou au conseil de la Haute
+4 Il peut déléguer, en partie ou en totalité, à la Direction de l'instruction publique ou au conseil de la Haute
 
-école pédagogique, les compétences visées à l’alinéa 2, lettres a, b, d et e et à l’alinéa 3.
+école pédagogique, les compétences visées à l'alinéa 2, lettres a, b, d et e et à l'alinéa 3.
 Art. 62
 Direction de l’instruction publique
-
 1 La Direction de l’instruction publique
 
 a
@@ -993,9 +990,9 @@ Le Grand Conseil peut rattacher à la Haute école pédagogique des institutions
 enseignant régies par le droit privé, dont les filières de formation conduisent à des diplômes reconnus au
 niveau fédéral.
 Art. 68
-
 Aides financières
 1 Le canton accorde des aides financières aux institutions affiliées de formation du corps enseignant.
+
 2 Les aides financières accordées par étudiant ou étudiante correspondent en principe aux contributions
 
 prévues aux articles 8 à 10 de l’accord intercantonal du 4 juin 1998 sur les hautes écoles spécialisées
@@ -1063,10 +1060,10 @@ direction de la Haute école pédagogique.
 
 Art. 74
 Personnel
-
 1 Les exigences requises en matière de qualifications pour le personnel des institutions affiliées de
 
 formation du corps enseignant sont réglées dans les accords sur les prestations conclus entre les
+
 institutions et la Haute école pédagogique.
 2 Au surplus, le personnel des institutions affiliées de formation du corps enseignant n’est pas tenu aux
 
@@ -1133,21 +1130,23 @@ Examens du brevet d’enseignement secondaire
 
 Sekundarlehramt de l’Université de Berne peuvent passer les examens conformément à l’ancien droit
 jusqu’au 31 août 2006 au plus tard.
-
 2 La commission des examens du brevet d’enseignement secondaire est responsable de l’organisation et
 
 du déroulement des épreuves et des leçons probatoires.
+
 3 La période de fonction de la commission des examens du brevet d’enseignement secondaire se termine
 
 le 31 août 2006.
 Art. 81
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Loi du 19 mars 1992 sur l’école obligatoire (LEO): [RSB 432.210]
-2. Loi du 5 septembre 1996 sur l’Université (LUni): [RSB 436.11]
-3. Loi du 7 février 1954 sur l’Université: [RSB 436.11]
+1. Loi du 19 mars 1992 sur l'école obligatoire (LEO): [RSB 432.210]
+2. Loi du 5 septembre 1996 sur l'Université (LUni): [RSB 436.11]
+3. Loi du 7 février 1954 sur l'Université: [Abrogée par la modification du 3. 6. 2010 de la loi du 5. 9. 1996
+sur l 'Université (LUni); RSB 436.11, ROB 11–11]
+
 4. Loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB): [RSB 435.411]
-5. Loi du 23 novembre 2000 concernant l’adhésion du canton de Berne au concordat intercantonal
+5. Loi du 23 novembre 2000 concernant l'adhésion du canton de Berne au concordat intercantonal
 créant une Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (HEPBEJUNE): [RSB 439.28]
 Art. 82
 Abrogation d’actes législatifs
@@ -1180,11 +1179,11 @@ Art. 83
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 Berne, le 8 septembre 2004
-
 Au nom du Grand Conseil,
 le président: Dätwyler
 le chancelier: Nuspliger
 ACE no 1906 du 8 juin 2005:
+
 entrée en vigueur le 1er septembre 2005
 Appendice
 8. 9.2004 L
@@ -1196,3 +1195,5 @@ ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8.
 ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+3.6.2010 L
+ROB 11–11 (II.); L sur l'Université (LUni); en vigueur dès le 1. 2. 2011 [ACE no 1858 du 22. 12. 2010]
