@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Verordnung des VBS vom 9. Dezember 2003 über das militärische Personal (V Mil Pers)"
 short: "V Mil Pers"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20090101-de-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20110201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 172.220.111.310.2
 
 (V Mil Pers)
-vom 9. Dezember 2003 (Stand am 1. Januar 2009)
+vom 9. Dezember 2003 (Stand am 1. Februar 2011)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 (VBS),
@@ -257,10 +257,8 @@ Art. 8
 Anstellungsvoraussetzungen für Fachberufsunteroffiziere
 
 Als Fachberufsunteroffiziere können Personen angestellt werden, die:
-a.
-
-einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG10 oder einen gleichwertigen Abschluss einer staatlich anerkannten Schule vorweisen;
-
+a.10 einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG11 oder einen mindestens gleichwertigen Abschluss einer
+staatlich anerkannten Schule vorweisen;
 b.
 
 Kenntnisse in einer zweiten Landessprache aufweisen;
@@ -296,12 +294,13 @@ Als Berufssoldaten können Personen angestellt werden, die:
 
 10
 11
+12
 
 4
 
 a.
 
-einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG11 oder einen mindestens gleichwertigen Abschluss einer
+einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG12 oder einen mindestens gleichwertigen Abschluss einer
 staatlich anerkannten Schule vorweisen;
 
 b.
@@ -313,6 +312,15 @@ c.
 
 einen Mannschaftsgrad bekleiden;
 
+Fassung gemäss Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+SR 412.10
+SR 412.10
+
+Militärisches Personal
+
+172.220.111.310.2
+
 d.
 
 gute Qualifikationen aus den bisherigen Militärdienstleistungen besitzen;
@@ -320,12 +328,6 @@ gute Qualifikationen aus den bisherigen Militärdienstleistungen besitzen;
 e.
 
 einen untadeligen Leumund besitzen;
-SR 412.10
-SR 412.10
-
-Militärisches Personal
-
-172.220.111.310.2
 
 f.
 
@@ -336,27 +338,38 @@ g.
 den Führerausweis der Kategorie B besitzen.
 
 4. Abschnitt: Zeitmilitärs
-Art. 10
-Als Zeitmilitärs können Personen angestellt werden, die:
+Art. 1013
+1 Als Zeitmilitärs können Personen angestellt werden, die:
+
 a.
 
-Angehörige der Armee sind;
+einen Fähigkeitsausweis einer Berufslehre von mindestens dreijähriger Dauer nach dem BBG14 oder einen mindestens gleichwertigen Abschluss einer
+staatlich anerkannten Schule vorweisen;
 
 b.
 
-gute Qualifikationen aus den bisherigen Militärdienstleistungen besitzen;
+Angehörige der Armee sind;
 
 c.
 
-einen untadeligen Leumund besitzen;
+gute Qualifikationen aus den bisherigen Militärdienstleistungen besitzen;
 
 d.
 
-als tauglich für die Berufsversicherung der Militärversicherung erklärt worden sind; und
+einen untadeligen Leumund besitzen;
 
 e.
 
+als tauglich für die Berufsversicherung der Militärversicherung erklärt worden sind; und
+
+f.
+
 eine Eignungsabklärung für Zeitmilitärs bestanden haben.
+
+2 Der Chef der Armee kann in begründeten Ausnahmefällen und bei ausgewiesenem
+
+Bedarf des Arbeitgebers andere berufliche Qualifikationen im Sinne von Absatz 1
+Buchstabe a anerkennen.
 
 3. Kapitel: Grundausbildung und Personalentwicklung
 (Art. 4 und 5 BPV)
@@ -366,27 +379,15 @@ Art. 11
 1 Die Grundausbildung für Berufsoffiziere, ausgenommen Berufsmilitärpilotinnen
 
 und -piloten, Berufsbordoperateure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und -fotografen, besteht aus dem Bachelor-Studiengang Berufsoffizier
-an der ETH Zürich oder dem Diplomlehrgang oder der Militärschule 1 der Militärakademie an der ETH Zürich nach der Verordnung vom 24. September 200412 über
-die Militärakademie an der ETH Zürich. Der Chef der Armee kann in begründeten
-Ausnahmefällen von dieser Regel abweichen.13
-2 Die Grundausbildung für Berufsmilitärpilotinnen und -piloten, Berufsbordopera-
+an der ETH Zürich oder dem Diplomlehrgang oder den Militärschulen 1 und 2 der
+Militärakademie an der ETH Zürich nach der Verordnung vom 24. September
 
-teure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und -fotografen wird
-in der MFV14 geregelt.
-3 Die Grundausbildung für Berufsunteroffiziere besteht aus dem Grundausbildungs-
-
-lehrgang nach der Verordnung vom 9. Dezember 199615 über die Berufsunteroffiziersschule der Armee. Der Chef der Armee kann in begründeten Ausnahmefällen
-von dieser Regel abweichen.
-12
 13
 14
-15
 
-SR 414.131.1
-Fassung gemäss Ziff. I der V des VBS vom 12. Dez. 2006 (AS 2006 5273).
-SR 512.271
-[1997 553. AS 2005 2505 Art. 11]. Heute: die V des VBS vom 23. Juni 2005 über die
-Berufsunteroffiziersschule der Armee (SR 512.413).
+Fassung gemäss Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+SR 412.10
 
 5
 
@@ -394,6 +395,16 @@ Berufsunteroffiziersschule der Armee (SR 512.413).
 
 Bundespersonal
 
+200415 über die Militärakademie an der ETH Zürich. Der Chef der Armee kann in
+begründeten Ausnahmefällen von dieser Regel abweichen.16
+2 Die Grundausbildung für Berufsmilitärpilotinnen und -piloten, Berufsbordopera-
+
+teure, Berufs-FLIR-Operateure sowie Berufsbordfotografinnen und -fotografen wird
+in der MFV17 geregelt.
+3 Die Grundausbildung für Berufsunteroffiziere besteht aus dem Grundausbildungs-
+
+lehrgang nach der Verordnung vom 9. Dezember 199618 über die Berufsunteroffiziersschule der Armee. Der Chef der Armee kann in begründeten Ausnahmefällen
+von dieser Regel abweichen.
 4 Die Grundausbildungen für Fachberufsoffiziere und -unteroffiziere sowie Berufs-
 
 soldaten sind bedarfsorientiert und funktionsbezogen. Sie finden während der Anstellungsdauer statt. Der Chef der Armee regelt die Einzelheiten.
@@ -417,11 +428,30 @@ behalten sie ihre Anstellungsbedingungen für längstens drei Jahre.
 
 3 Berufsoffiziere, denen die Funktion als Chef Grundlagen militärisches Personal
 
-Verteidigung, als Chef Einsatz- und Laufbahnsteuerung Verteidigung, Chef Einsatzund Laufbahnsteuerung Teilstreitkraft Heer, Chef Einsatz- und Laufbahnsteuerung
-Teilstreitkraft Luftwaffe oder als Stabschef Generalstabsschule und Chef Lehrgänge
-zugewiesen wird, behalten ihre bisherigen Anstellungsbedingungen, solange sie die
-neue Funktion ausüben.16
+Verteidigung, als Chef Einsatz- und Laufbahnsteuerung Verteidigung, Chef Einsatzund Laufbahnsteuerung Teilstreitkraft Heer oder Chef Einsatz- und Laufbahnsteuerung Teilstreitkraft Luftwaffe zugewiesen wird, behalten ihre bisherigen Anstellungsbedingungen, solange sie die neue Funktion ausüben.19
+
+15
+16
+17
+18
+19
+
+6
+
+SR 414.131.1
+Fassung gemäss Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+SR 512.271
+[1997 553. AS 2005 2505 Art. 11]. Heute: die V des VBS vom 23. Juni 2005 über die
+Berufsunteroffiziersschule der Armee (SR 512.413).
+Eingefügt durch Ziff. I der V des VBS vom 5. Juli 2005 (AS 2005 2693). Fassung gemäss
+Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011 (AS 2011 271).
+
+Militärisches Personal
+
 Art. 13
+
+172.220.111.310.2
 
 Einsatzgruppen
 
@@ -449,16 +479,6 @@ Zusatzausbildung
 1 Die Zusatzausbildung befähigt die Berufsmilitärs für die Übernahme von Aufga-
 
 ben in einer höheren Einsatzgruppe oder Funktion.
-16
-
-6
-
-Eingefügt durch Ziff. I der V des VBS vom 5. Juli 2005 (AS 2005 2693).
-
-Militärisches Personal
-
-172.220.111.310.2
-
 2 Sie kann durch Kommandierungen zu ausländischen Armeen oder internationalen
 
 Organisationen oder durch ein Nachdiplomstudium ergänzt werden.
@@ -476,10 +496,10 @@ dienstlichen Bedürfnissen eingesetzt werden. Beim Vorliegen wichtiger Gründe
 kann im Einzelfall davon abgesehen werden.
 2 Zu den Einsätzen im Ausland gehören Ausbildungen im Truppenverband sowie
 
-Friedensförderungs- und Assistenzdienste.17
+Friedensförderungs- und Assistenzdienste.20
 3 Einsätze zur Friedensförderung erfolgen nach der Verordnung vom 2. Dezember
 
-200518 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe.19
+200521 über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe.22
 Art. 17
 
 Versetzungen
@@ -487,7 +507,23 @@ Versetzungen
 1 Den Berufsoffizieren, einschliesslich der höheren Stabsoffiziere, und den Berufs-
 
 unteroffizieren werden eine Funktion und ein Arbeitsort zugewiesen. Der Arbeitgeber kann die Zuweisung jederzeit ändern; die Änderung ist schriftlich mitzuteilen.
-Die Funktion soll in der Regel während mindestens drei Jahren ausgeübt werden.
+
+20
+21
+22
+
+Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2005 (AS 2005 2693).
+SR 172.220.111.9
+Fassung gemäss Ziff. I der V des VBS vom 12. Dez. 2006 (AS 2006 5273).
+
+7
+
+172.220.111.310.2
+
+Bundespersonal
+
+Es ist darauf zu achten, dass die Funktion während vier bis sechs Jahren ausgeübt
+werden kann.23
 2 Berufsoffizieren und -unteroffizieren wird ein neuer Arbeitsort zugewiesen, wenn
 sie ihre Funktion dort voraussichtlich länger als ein Jahr erfüllen. Die Zuweisung ist
 sechs Monate vor Antritt am Arbeitsort schriftlich mitzuteilen.
@@ -497,25 +533,11 @@ len zugewiesen. Massgebend ist der vom Chef der Armee genehmigte Stellenplan.
 Berufsoffiziere und -unteroffiziere, die eine nichtmilitärische Stelle besetzen, verlieren den Status als Berufsoffizier oder Berufsunteroffizier nach drei Jahren.
 4 Versetzungen von Berufsoffizieren und Berufsunteroffizieren im Rahmen einer
 
-vom Chef der Armee genehmigten Projektarbeit oder einer beruflichen Weiterbildung sollen in der Regel nicht länger als drei Jahre dauern.
+vom Chef der Armee genehmigten Projektarbeit oder einer beruflichen Weiterbildung sollen nicht länger als drei Jahre dauern.24
 5 Eine Versetzung auf eine Stelle ausserhalb des Bereichs Verteidigung kann nur im
 
 Einvernehmen mit dem Generalsekretariat VBS erfolgen.
-
-17
-18
-19
-
-Fassung gemäss Ziff. I der V des VBS vom 5. Juli 2005 (AS 2005 2693).
-SR 172.220.111.9
-Fassung gemäss Ziff. I der V des VBS vom 12. Dez. 2006 (AS 2006 5273).
-
-7
-
-172.220.111.310.2
 Art. 18
-
-Bundespersonal
 
 Wohnort
 
@@ -544,7 +566,22 @@ durch entsprechende Freizeit ausgeglichen.
 4 Die Arbeitszeit der Fachberufsoffiziere, -unteroffiziere und Berufssoldaten richtet
 
 sich nach dem Bundespersonalrecht.
+
+23
+24
+
+8
+
+Fassung gemäss Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+Fassung gemäss Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+
+Militärisches Personal
+
 Art. 20
+
+172.220.111.310.2
 
 Zeitmilitärs
 
@@ -574,12 +611,6 @@ mindestens zwei Wochen Ferien während der Schulferien.
 
 ten Schule.
 
-8
-
-Militärisches Personal
-
-172.220.111.310.2
-
 7. Kapitel: Spesen
 (Art. 72 BPV)
 
@@ -604,10 +635,16 @@ Bereichs beibehält oder aus persönlichen Gründen aus dem vorgeschriebenen Woh
 
 heit oder Unfall wird die unbenutzte Unterkunft nach Absatz 1 während höchstens
 drei Monaten vergütet, wenn sie reserviert bleibt und bezahlt werden muss.
+
+9
+
+172.220.111.310.2
+
+Bundespersonal
+
 4 Nach Zuweisung eines neuen Arbeitsortes, mit Ausnahme des ersten Arbeitsortes
 
-nach der Grundausbildung, haben die Berechtigten nach Absatz 1 während höchstens sechs Jahren Anspruch auf eine zusätzliche Vergütung für Mehrauslagen.
-Dauert die Versetzung mangels geeigneter Nachfolge länger, so wird die Anspruchsdauer jeweils um ein Jahr verlängert, längstens jedoch bis zum Ende der Versetzung.20
+nach der Grundausbildung, haben die Berechtigten nach Absatz 1 während höchstens sechs Jahren Anspruch auf eine zusätzliche Vergütung für Mehrauslagen.25
 5 Die Ansätze der Vergütungen richten sich nach Anhang 1.
 6 Anwärterinnen und Anwärter haben nur Anspruch auf die Vergütung nach Ab-
 
@@ -625,17 +662,7 @@ sofern es der Dienst erfordert und die Platzverhältnisse erlauben.
 2 Für die Unterkunft in Kasernen und anderen Gebäuden des Bundes wird eine
 
 Vergütung nach Anhang 1 ausgerichtet.
-
-20
-
-Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
-
-9
-
-172.220.111.310.2
-Art. 2421
-
-Bundespersonal
+Art. 2426
 
 Vergütung für Zwischenmahlzeit bei Nachtarbeit
 
@@ -643,7 +670,7 @@ Berufsoffiziere, einschliesslich höherer Stabsoffiziere, und Berufsunteroffizie
 haben Anspruch auf die Vergütung für Zwischenmahlzeit bei Nachtarbeit nach
 Anhang 1, wenn sie in Schulen und Kursen zwischen 20.00 Uhr und 06.30 Uhr
 während mindestens drei Stunden dienstlich beansprucht sind.
-Art. 24a22
+Art. 24a27
 
 Mahlzeitenvergütung bei Früh- und Abendarbeit am Arbeitsort
 
@@ -669,7 +696,22 @@ bis zum 18. Altersjahr an den Arbeits- oder Einsatzort.
 endfahrten nur Anspruch auf Vergütung für wöchentlich eine zusätzliche Dienstfahrt
 an den Wohnort oder eine Besuchsreise des Ehe- oder Lebenspartners und der
 Kinder bis zum 18. Altersjahr an den Arbeitsort.
+25
+26
+27
+
+10
+
+Fassung gemäss Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
+Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
+
+Militärisches Personal
+
 Art. 26
+
+172.220.111.310.2
 
 Vergütung für die Benützung privater Motorfahrzeuge
 für Berufsmilitärpilotinnen und -piloten, Berufsbordoperateure,
@@ -688,18 +730,6 @@ tin und Anwärter zum Berufsmilitärpiloten mit der Aufnahme des militärischen
 Flugdienstes, für alle übrigen mit der Brevetierung, frühestens jedoch mit Ablauf der
 Probezeit.
 
-21
-22
-
-10
-
-Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
-Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
-
-Militärisches Personal
-
-172.220.111.310.2
-
 2. Abschnitt: Fachberufsoffiziere, -unteroffiziere und Berufssoldaten
 Art. 27
 1 Fachberufsoffiziere,
@@ -714,7 +744,7 @@ Vergütung nach Anhang 1 ausgerichtet.
 
 Mahlzeitenvergütung nach Anhang 1, wenn sie in Schulen, Kursen und Lehrgängen
 am Arbeitsort vor 05.30 Uhr oder nach 20.30 Uhr dienstlich beansprucht sind.
-Während der Grundausbildung besteht kein Anspruch.23
+Während der Grundausbildung besteht kein Anspruch.28
 3 Die übrigen Vergütungen für Auslagen richten sich nach der BPV.
 
 3. Abschnitt: Zeitmilitärs
@@ -729,22 +759,8 @@ am Arbeitsort ausbezahlt werden. Die Vergütung richtet sich nach Anhang 1.
 Einsätzen mit der Truppe ausserhalb des Arbeitsortes sowie während der
 Grundausbildung und Weiterbildung weist der Arbeitgeber eine angemessene Unterkunft zu und regelt die Verpflegung.
 
-3 Für
+28
 
-betrieblich notwendige Mahlzeiten bei der Truppe werden die effektiven
-Kosten nach der Verordnung des VBS vom 12. Dezember 199524 über die Verwaltung der Armee (VVA-VBS) zurückerstattet.
-3bis Zeitmilitärs haben Anspruch auf die Mahlzeitenvergütung nach Anhang 1, wenn
-sie in Schulen, Kursen und Lehrgängen am Arbeitsort vor 05.30 Uhr oder nach
-20.30 Uhr dienstlich beansprucht sind. Während der Grundausbildung besteht kein
-Anspruch.25
-4 Die übrigen Vergütungen für Auslagen richten sich nach der BPV.
-
-23
-24
-25
-
-Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
-SR 510.301.1
 Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
 
 11
@@ -752,6 +768,16 @@ Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
 172.220.111.310.2
 
 Bundespersonal
+
+3 Für
+
+betrieblich notwendige Mahlzeiten bei der Truppe werden die effektiven
+Kosten nach der Verordnung des VBS vom 12. Dezember 199529 über die Verwaltung der Armee (VVA-VBS) zurückerstattet.
+3bis Zeitmilitärs haben Anspruch auf die Mahlzeitenvergütung nach Anhang 1, wenn
+sie in Schulen, Kursen und Lehrgängen am Arbeitsort vor 05.30 Uhr oder nach
+20.30 Uhr dienstlich beansprucht sind. Während der Grundausbildung besteht kein
+Anspruch.30
+4 Die übrigen Vergütungen für Auslagen richten sich nach der BPV.
 
 8. Kapitel: Persönliches Dienstfahrzeug
 (Art. 71 BPV)
@@ -767,6 +793,10 @@ Halter des Fahrzeuges im Sinne der Strassenverkehrsgesetzgebung.
 2 Der Halter muss das Fahrzeug ökonomisch und ökologisch sinnvoll verwenden. Er
 
 kann es gegen Pauschalentschädigung privat benützen.
+3 Der Einsatz von Repräsentationsfahrzeugen richtet sich nach den Artikeln 14–16
+
+der Verordnung vom 23. Februar 200531 über die Fahrzeuge des Bundes und ihre
+Führer und Führerinnen.32
 Art. 30
 
 Zuteilung von persönlichen Dienstfahrzeugen
@@ -794,7 +824,25 @@ Berufsunteroffiziersanwärterinnen und -anwärtern während des Grundausbildungs
 2 Die Zuteilung von persönlichen Dienstfahrzeugen für hauptamtliche höhere Stabs-
 
 offiziere richtet sich nach Artikel 71 Absatz 2 Buchstabe a BPV.
+
+29
+30
+31
+32
+
+12
+
+SR 510.301.1
+Eingefügt durch Ziff. I der V des VBS vom 6. Dez. 2007 (AS 2007 6631).
+SR 514.31
+Eingefügt durch Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+
+Militärisches Personal
+
 Art. 31
+
+172.220.111.310.2
 
 Fachstelle Personenwagen
 
@@ -816,13 +864,6 @@ Fahrzeugzuteilung
 
 braucht-, Pool- oder Mietwagen zu. Für anspruchsberechtigte Anwärterinnen und
 Anwärter wird kein Neuwagen beschafft.
-
-12
-
-Militärisches Personal
-
-172.220.111.310.2
-
 2 Wird ein Neuwagen beschafft, so können die Personen nach Artikel 30 Absatz 1
 
 ein Fahrzeug auswählen. Dieses muss den Ansätzen nach Artikel 32 sowie den
@@ -856,6 +897,13 @@ des Halters, so muss dieser die entstandenen Kosten übernehmen.
 
 in den Fällen nach Absatz 4 zu Uneinigkeiten, so erlässt die FSPW eine Verfügung
 über die Kosten, insbesondere über die Differenz der linearen Abschreibung zum
+
+13
+
+172.220.111.310.2
+
+Bundespersonal
+
 Marktwert. Die FSPW kann ein Gutachten eines Sachverständigen der Vereinigung
 der Automobil-Experten der Schweiz einholen.
 Art. 35
@@ -871,23 +919,60 @@ nach Artikel 25.
 
 die Höhe der monatlichen Pauschale des Halters für Privatfahrten im Einvernehmen
 mit dem Generalsekretariat VBS und der Eidgenössischen Finanzverwaltung fest.
-Art. 36
+4 Für Dienstfahrten ist das persönliche Dienstfahrzeug zu verwenden. Der öffent-
 
-Fahrberechtigung bei privater Verwendung
+liche Verkehr kann im Einzelfall genutzt werden, wenn dies zweckmässig ist und es
+der dienstliche Bedarf zulässt.33
+5 Für Fahrten zwischen Wohnort und Arbeits- oder Einsatzort ist das persönliche
 
-1 Zu Privatfahrten nach Artikel 35 Absatz 3 sind alle im Haushalt des Halters leben-
+Dienstfahrzeug zu verwenden. Die für diese Fahrten benötigte Zeit gilt nicht als
+Arbeitszeit nach Artikel 19.34
+Art. 35a35
 
-den Familienangehörigen, einschliesslich der Lebenspartnerin oder des Lebenspartners, berechtigt.
+Fahrberechtigung bei Dienstfahrten
 
-13
+1 Bei Dienstfahrten führt der Halter das persönliche Dienstfahrzeug selber.
+2 Dem Chef der Armee, dem Kommandant Heer und dem Kommandant Luftwaffe
+
+wird je ein persönlicher Fahrer oder eine persönliche Fahrerin zugeteilt.
+3 Die übrigen Halter dürfen bei Dienstfahrten ein Fahrer oder eine Fahrerin nur
+
+einsetzen, wenn die Fahrt in direktem Zusammenhang mit einer dienstlichen Verrichtung der Truppe steht oder wenn die Aufgabenerfüllung oder die Sicherheit den
+Einsatz dringend erfordert. Eingesetzt werden dürfen nur Angehörige der Armee, die
+in der dienstleistenden Truppe als Fahrer oder Fahrerin eingeteilt, jedoch nicht
+Durchdiener sind.
+4 Für Fahrten zwischen Wohnort und Arbeits- oder Einsatzort dürfen keine Fahrer
+
+und Fahrerinnen eingesetzt werden.
+
+33
+34
+35
+
+14
+
+Eingefügt durch Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+Eingefügt durch Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+Eingefügt durch Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+
+Militärisches Personal
+
+Art. 3636
 
 172.220.111.310.2
 
-Bundespersonal
+Fahrberechtigung bei privater Verwendung
 
-2 Ferienfahrten und Lernfahrten von Familienangehörigen sind nur in Begleitung des
+1 Zu Privatfahrten nach Artikel 35 Absatz 2 berechtigt sind neben dem Halter auch
 
-Halters gestattet.
+alle in seinem Haushalt lebenden Angehörigen, einschliesslich der Lebenspartnerin
+oder des Lebenspartners.
+2 Ferienfahrten und Lernfahrten von Angehörigen sind nur in Begleitung des Halters
+
+gestattet.
 Art. 37
 
 Immatrikulation
@@ -910,17 +995,34 @@ Haftung
 
 1 Die Haftung des Halters bei privater Verwendung des Fahrzeuges richtet sich nach
 
-den Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195826.
+den Bestimmungen des Strassenverkehrsgesetzes vom 19. Dezember 195837.
 2 Der Bund übernimmt das Haftpflicht- und Kaskorisiko für Dienst- und Privatfahr-
 
 ten.
 3 Bei beruflicher Verwendung des persönlichen Dienstfahrzeuges haftet der Halter
 
 gegenüber dem Bund nach den Bestimmungen des Verantwortlichkeitsgesetzes vom
-14. März 195827.
+14. März 195838.
 4 Im Milizdienst richtet sich die Haftung des Halters gegenüber dem Bund nach den
 
-Bestimmungen des Militärgesetzes vom 3. Februar 199528.
+Bestimmungen des Militärgesetzes vom 3. Februar 199539.
+
+36
+37
+38
+39
+
+Fassung gemäss Ziff. I der V des VBS vom 12. Jan. 2011, in Kraft seit 1. Febr. 2011
+(AS 2011 271).
+SR 741.01
+SR 170.32
+SR 510.10
+
+15
+
+172.220.111.310.2
+
+Bundespersonal
 
 9. Kapitel: Schlussbestimmungen
 Art. 39
@@ -928,37 +1030,18 @@ Art. 39
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-
-26
-27
-28
-29
-30
-
-14
-
 1.
 
-Verordnung des VBS vom 24. Oktober 200129 über das Instruktionskorps
+Verordnung des VBS vom 24. Oktober 200140 über das Instruktionskorps
 (IKV-VBS);
 
 2.
 
-Verordnung des VBS vom 3. Dezember 199130 über das Überwachungsgeschwader (UeG-V VBS);
-
-SR 741.01
-SR 170.32
-SR 510.10
-[AS 2002 49]
-[AS 1992 21]
-
-Militärisches Personal
-
-172.220.111.310.2
+Verordnung des VBS vom 3. Dezember 199141 über das Überwachungsgeschwader (UeG-V VBS);
 
 3.
 
-Verordnung des VBS vom 30. November 199531 über die Instruktorenwagen
+Verordnung des VBS vom 30. November 199542 über die Instruktorenwagen
 (VIW-VBS).
 
 Art. 40
@@ -995,18 +1078,21 @@ Art. 43
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+40
+41
+42
 
-31
+16
 
+[AS 2002 49]
+[AS 1992 21]
 [AS 1996 573, 2002 2833]
-
-15
 
 172.220.111.310.2
 
-Bundespersonal
+Militärisches Personal
 
-Anhang 132
+Anhang 143
 (Art. 22–24a, 26–28)
 
 Ansätze der Vergütungen
@@ -1071,13 +1157,11 @@ Die Vergütung für die dienstliche Benützung privater Motorfahrzeuge nach Arti
 10.—
 
 Für die übrigen Spesen gelten die Artikel 41 ff. der Verordnung des EFD vom
-6. Dezember 200133 zur Bundespersonalverordnung (VBPV), insbesondere:
+6. Dezember 200144 zur Bundespersonalverordnung (VBPV), insbesondere:
 
-32
+43
 
-33
-
-16
+44
 
 –
 
@@ -1096,9 +1180,12 @@ V des VBS vom 15. Okt. 2008 (AS 2008 4957) und vom 23. Sept. 2009, in Kraft seit
 1. Jan. 2009 (AS 2009 5171).
 SR 172.220.111.31
 
-Militärisches Personal
+17
 
 172.220.111.310.2
+
+Bundespersonal
+
 Anhang 2
 (Art. 32)
 
@@ -1126,6 +1213,8 @@ Einsatzgruppe 3
 Einsatzgruppe 2
 Einsatzgruppe 1
 
+18
+
 Berufsunteroffiziere
 
 Einsatzgruppe 5
@@ -1133,11 +1222,3 @@ Einsatzgruppe 4
 Einsatzgruppe 3
 Einsatzgruppe 2
 Einsatzgruppe 1
-
-17
-
-172.220.111.310.2
-
-18
-
-Bundespersonal
