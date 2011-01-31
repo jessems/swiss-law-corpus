@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124730/fr"
+version: "2011-02-01"
+source: "https://www.lexfind.ch/tolv/124740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -8277,89 +8277,20 @@ Points
 
 Emoluments de l'Office de la
 coordination environnementale
-et de l'énergie [Chiffre 1 selon
-teneur du 26. 10. 2005]
+et de l'énergie
 
 1.1
 
-Mesures de contrôle et
-prestations spéciales au sens de
-la loi sur la protection de
-l'environnement (LPE), à
-l'exception des enquêtes au sens
-de l'article 44 LPE [RS 814.01];
-les émoluments se calculent
-selon le temps requis.
+... [Abrogé le 24. 11. 2010]
 
 1.2
 
-Energie
+... [Abrogé le 24. 11. 2010]
 
 1.3
 
-a Demandes de dérogation
-concernant le coefficient K
+... [Abrogé le 24. 11. 2010]
 
-100
-
-bDemandes de dérogation en
-matière de décompte individuel
-des frais de chauffage (DIFC)
-
-50 à 200
-
-c Autorisations au sens de
-l'ordonnance cantonale sur
-l'énergie (OCEn) et de la
-législation fédérale en la matière
-
-50 à 200
-
-Conduites
-Autorisations relatives à la
-construction et à l'exploitation
-d'installations de conduites
-placées sous la surveillance
-cantonale au sens des articles 41
-à 43 de la loi fédérale sur les
-installations de transport par
-conduites [RS 746.1]:
-a Emolument de traitement pour 1000 à 20 000
-les dépenses liées à la procédure
-d'approbation des plans
-d'installations de conduites
-placées sous surveillance
-fédérale
-
-b Autorisations relatives à la
-construction d'installations de
-conduites
-
-600 à 3000
-
-cAutorisations relatives à
-l'exploitation d'installations de
-conduites
-
-200 à 500
-
-d Autorisations relatives à des
-100 à 500
-constructions projetées par des
-tiers dans les limites des
-distances minimales légales d'une
-installation existante ou en voie
-de réalisation
-Les frais découlant de l'activité
-exercée par l'Inspection fédérale
-des pipelines ou d'autres services
-de contrôle en rapport avec
-l'expertise des requêtes et
-l'exécution de la surveillance de la
-construction et de l'exploitation
-sont facturés directement au
-requérant par l'autorité
-compétente.
 2.
 
 Emoluments de l'Office de
@@ -8427,7 +8358,6 @@ conduites, limites
 territoriales, territoires
 en mouvement
 permanent
-
 –
 
 niveaux de tolérance 1 et 2
@@ -8509,12 +8439,13 @@ niveaux de tolérance 1 et 2
 
 niveau de tolérance 3
 
-1,2
-0,4
-
 –
 
 niveaux de tolérance 4 et 5
+
+1,2
+0,4
+0,1
 
 b
 
@@ -8533,8 +8464,6 @@ niveaux de tolérance 3
 –
 
 niveaux de tolérance 4 et 5
-
-0,1
 
 1,8
 0,6
@@ -8586,8 +8515,6 @@ canton (à l'exception des
 corporations publics
 indépendants),
 
-gratuit
-
 b
 
 les communes municipales,
@@ -8604,6 +8531,8 @@ communes [RSB 170.11],
 c
 
 les écoles,
+
+gratuit
 
 d
 
@@ -8659,12 +8588,12 @@ a
 premier fichier de données,
 par commande
 
-135
-
 b
 
 tout fichier supplémentaire
 de la même commande
+
+135
 
 60
 
@@ -8744,7 +8673,6 @@ cTeneur Communes
 du 14.
 10.
 2009
-
 La base de calcul est le nombre
 de membres (P) de la commune
 au 31 décembre de l'année
@@ -8792,6 +8720,10 @@ e
 
 Notaires
 
+12* √ Ρ
+
+2000
+
 Si plusieurs notaires d'une étude
 avec comptabilité commune ont
 accès à GRUDIS, l'émolument se
@@ -8803,11 +8735,6 @@ l'étude commune avec accès à
 GRUDIS. Sont déterminantes les
 conditions au 31 décembre de
 l'année précédente.
-
-12* √ Ρ
-
-2000
-
 fTeneur Centrales
 du 14. d'approvisionnement et
 10.
@@ -8822,7 +8749,6 @@ L'émolument se
 calcule selon la
 formule suivante:
 36* √ Ρ
-
 Sont déterminantes les conditions
 au 31 décembre de l'année
 précédente pour le nombre de
@@ -8871,6 +8797,10 @@ Frais de préparation par heure
 
 2.10
 
+2.11
+
+3.
+
 90
 
 Marchés publics
@@ -8906,10 +8836,6 @@ frais de traitement
 jusqu'à 4 pour mille de la somme
 du décompte
 
-2.11
-
-3.
-
 Divers
 a
 
@@ -8931,7 +8857,6 @@ petites quantités
 
 5 à 25
 5 à 25
-
 50 à 250 par jour
 
 10 à 50
@@ -8949,6 +8874,8 @@ subventions
 
 Réceptions et contrôles donnant
 lieu à des contestations
+
+100 à 500
 
 3.3
 
@@ -8978,8 +8905,6 @@ b
 
 traitement d'oppositions
 téméraires
-
-100 à 500
 
 gratuit
 400 à 4000
@@ -9023,12 +8948,12 @@ traitement d'oppositions
 non liquidées, exigeant
 beaucoup de travail
 
-selon le temps requis
-
 b
 
 traitement de demandes de
 dérogation, par demande
+
+selon le temps requis
 
 50
 
@@ -9042,6 +8967,9 @@ matière de protection des eaux
 
 Permis d'aménagement des eaux,
 autorisations de police des eaux:
+
+3.3.8
+
 a
 
 Emolument forfaitaire de
@@ -9051,12 +8979,15 @@ b
 
 Emolument de traitement
 
-3.3.8
-
 Cas particuliers servant l'intérêt
 public (p. ex. octroi de
 concessions pour pompes à
 chaleur)
+
+120
+
+100 à 2000
+gratuit
 
 3.4
 
@@ -9080,11 +9011,6 @@ c
 
 avec utilisation du treuil et
 des stabilisateurs
-
-120
-
-100 à 2000
-gratuit
 
 250
 310
@@ -9138,10 +9064,6 @@ du Jura, par heure d'exploitation
 
 3.5
 
-3.6
-
-3.7
-
 Actionnement des vannes sur
 demande spéciale
 a
@@ -9162,17 +9084,21 @@ dehors des heures de
 travail (17 h à 22 h et 6 h à
 8 h), par heure
 
-d
-
-frais supplémentaires
-durant la nuit (22 h à 6 h),
-par heure
-
 150
 
 120
 
 150
+
+d
+
+3.6
+
+3.7
+
+frais supplémentaires
+durant la nuit (22 h à 6 h),
+par heure
 
 200
 
@@ -9207,6 +9133,8 @@ occasionnellement, dans le cadre
 des dispositions légales.
 3.8
 
+3.9
+
 Conseils et contrôles STEP: sont
 gratuits les contrôles périodiques
 des installations de plus de 100
@@ -9226,14 +9154,6 @@ Autres STEP
 c
 
 Contrôles supplémentaires
-
-200 à 500
-200 à 800
-300 à 800
-
-3.9
-
-3.10
 
 d
 
@@ -9259,6 +9179,19 @@ des décharges bioactives
 et des décharges pour
 résidus stabilisés
 
+200 à 500
+200 à 800
+300 à 800
+100 à 800
+
+200 à 3000
+
+200 à 1500
+
+1000 à 3000
+
+3.10
+
 d
 
 Autorisations d'exploiter
@@ -9269,14 +9202,6 @@ e
 
 Autorisations de postes de
 collecte communaux
-
-100 à 800
-
-200 à 3000
-
-200 à 1500
-
-1000 à 3000
 
 100 à 750
 
@@ -9323,13 +9248,6 @@ d
 Décisions concernant des
 citernes (mise hors service)
 
-113 à 2700
-
-250
-
-300
-100
-
 e
 
 Décisions rendues en cas
@@ -9356,6 +9274,17 @@ chimiques
 
 Intervention de véhicules du
 canton
+
+113 à 2700
+
+250
+
+300
+
+100
+
+0,2 à 0,5
+
 a
 
 Emolument de base
@@ -9364,8 +9293,6 @@ b
 
 Tarif horaire ou journalier
 (sans le personnel)
-
-0,2 à 0,5
 
 50 à 2000
 
@@ -9423,7 +9350,6 @@ interventions des véhicules
 nautiques de l'Office des
 eaux et des déchets
 nécessitées par un sinistre.
-
 c
 
 En plus, par kilomètre
@@ -9442,6 +9368,9 @@ détenteurs de véhicules.
 3.12.3
 
 Intervention d'engins
+
+2à6
+
 a
 
 Barrage flottant, avec
@@ -9496,16 +9425,6 @@ calcule conformément aux
 principes énoncés dans la
 présente ordonnance.
 
-2à6
-
-5 à 10
-
-50 à 120
-
-30 à 120
-
-25
-
 3.13
 
 Laboratoire de la protection des
@@ -9531,6 +9450,14 @@ méthodes d'investigation
 servant de base au tarif, il
 convient d'adapter les taux
 par analogie.
+
+5 à 10
+
+50 à 120
+
+30 à 120
+
+25
 
 c
 
@@ -9590,6 +9517,7 @@ dénoncés au juge pénal.
 
 Emoluments de l'Office des
 ponts et chaussées
+
 aTeneur Décisions en matière
 du 29. de police de
 10.
@@ -9652,13 +9580,14 @@ sens de l'article 37 LAE
 Emolument forfaitaire
 de base
 
-300 à 3000
 –
-
-e
 
 Emolument de
 traitement
+
+300 à 3000
+
+e
 
 Décisions statuant sur la
 qualification des eaux au
@@ -9671,12 +9600,11 @@ sens de l'article 38 OAE
 Emolument forfaitaire
 de base
 
+300 à 2000
 –
 
 Emolument de
 traitement
-
-300 à 2000
 
 fTeneur Intervention
 du 29. souterraine sous une
@@ -9726,6 +9654,10 @@ Elaboration de la décision
 Emolument forfaitaire de
 base
 
+–
+
+Emolument de traitement
+
 10–40
 
 5–30
@@ -9733,10 +9665,6 @@ base
 5 à 15
 
 120
-
-–
-
-Emolument de traitement
 
 100 à 800
 
@@ -9764,6 +9692,8 @@ Tarifs de l'Office des
 immeubles et des
 constructions
 
+30 à 1000
+
 7.1 [Introduit le 20. 10. 2004]
 
 Autorisation de poser une
@@ -9781,8 +9711,6 @@ d'une conduite
 
 Décisions concernant l'utilisation
 de voies d'eau publiques
-
-30 à 1000
 
 200 à 2000
 
@@ -9828,7 +9756,6 @@ de plus de 50 000 francs à 250
 
 de plus de 250 000 francs à 500 750
 000 francs
-
 de plus de 500 000 francs à 1
 000 000 francs
 
@@ -9858,6 +9785,8 @@ Tutelle
 
 Institution ou révocation d'une
 tutelle ou d'un conseil légal
+
+100
 
 3.2
 
@@ -9890,8 +9819,6 @@ Chaque pupille verse en outre un
 supplément calculé en fonction
 de sa fortune nette selon le
 barème suivant:
-
-100
 
 20
 
@@ -9929,7 +9856,6 @@ de plus de 600 000 francs à 700 380
 000 francs
 de plus de 700 000 francs à 800 430
 000 francs
-
 de plus de 800 000 francs à 900 490
 000 francs
 de plus de 900 000 francs à 1
@@ -10034,8 +9960,6 @@ de plus de 500 000 francs à 1
 
 200
 
-4.9
-
 de plus de 1 000 000 francs à 2
 000 000 francs
 
@@ -10044,6 +9968,8 @@ de plus de 1 000 000 francs à 2
 de plus de 2 000 000 francs
 
 500
+
+4.9
 
 Travaux préparatoires en vue
 d'un inventaire successoral
@@ -10136,14 +10062,16 @@ construire ordinaire: un
 pour mille des frais de
 construction
 
-100 à 20 000
-
 –
 
 Demande de permis de
 construire générale: 0,7
 pour mille des frais de
 construction
+
+100 à 20 000
+
+700 à 14 000
 
 –
 
@@ -10153,8 +10081,6 @@ d'exécution), consécutive
 à l'octroi d'un permis
 général: 0,5 pour mille des
 frais de construction
-
-700 à 14 000
 
 500 à 10 000
 
@@ -10252,6 +10178,8 @@ de jeu ou une machine à sous à
 jetons dans un établissement
 d'hôtellerie et de restauration
 
+150 à 500
+
 8.3.3
 
 Emolument annuel pour tout
@@ -10294,8 +10222,6 @@ nette jusqu'à 50 000 francs
 de plus de 50 000 francs à 100
 000 francs
 
-150 à 500
-
 80
 
 de plus de 100 000 francs à 200 135
@@ -10324,9 +10250,6 @@ francs, mais au maximum de
 supérieure à 500 000 francs
 étant comptée pour un million de
 francs.
-
-540
-
 10.
 
 Divers
@@ -10335,10 +10258,14 @@ Divers
 
 ...
 
+540
+
 10.2
 
 Autorisation de transport de
 cadavre
+
+40
 
 10.3
 
@@ -10358,8 +10285,6 @@ faveur de sociétés d'assurance
 10.6 [Abrogé le 25. 10. 1995]
 
 ...
-
-40
 
 Appendice
 22.2.1995 O
@@ -10399,10 +10324,10 @@ ROB 96–96; (art. 15); O sur le contrôle des viandes; en vigueur dès le 1. 1.
 23.10.1996 O
 ROB 96–97; en vigueur dès le 1. 1. 1997
 20.11.1996 O
-
 ROB 97–1; en vigueur dès le 1. 2. 1997
 11.12.1996 O
 ROB 97–10; en vigueur dès le 1. 1. 1997
+
 18.12.1996 O
 ROB 97–16; en vigueur dès le 1. 4. 1997
 26.2.1997 O
@@ -10452,10 +10377,10 @@ ROB 99–92; en vigueur dès le 1. 1. 2000
 ROB 99–94 (art. 36); O sur l'introduction des modifications du 26 juin 1998 du Code civil suisse; en
 vigueur dès le 1. 1. 2000
 17.11.1999 O
-
 ROB 00–2 (art. 7); O sur la réclame extérieure et la réclame routière; en vigueur dès le 1. 3. 2000
 19.1.2000 O
 ROB 00–16; en vigueur dès le 1. 4. 2000 et le 1. 8. 2000
+
 5.7.2000 O
 ROB 00–60; en vigueur dès le 1. 10. 2000
 20.9.2000 O
@@ -10505,10 +10430,10 @@ ROB 03–5 (art. 18); O sur l'organisation et les tâches de la Direction de l'i
 d'organisation INS, OO INS); en vigueur dès le 1. 1. 2003
 11.12.2002 O
 ROB 03–9; en vigueur dès le 1. 1. 2003
-
 18.12.2002 O
 ROB 03–11 (art. 7); O sur les exceptions à la limitation de l'admission des fournisseurs de prestations à
 pratiquer à la charge de l'assurance-maladie obligatoire (O sur les exceptions à l'admission des
+
 fournisseurs de prestations, OEA); en vigueur dès le 1. 1. 2003
 22.1.2003 O
 ROB 03–19; en vigueur dès le 1. 4. 2003
@@ -10559,9 +10484,9 @@ l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
 ROB 05–25; en vigueur dès le 1. 6. 2005
 5.4.2005 O
 ROB 05–32 (art. 63); O sur les écoles cantonales de maturité spécialisée (OEMSp); en vigueur dès le 1. 8.
-
 2005
 27.4.2005 O
+
 ROB 05–35 (II); O sur l'organisation et les tâches de la Direction des finances (O d'organisation FIN, OO
 FIN); en vigueur dès le 1. 7. 2005
 25.5.2005 O
@@ -10614,9 +10539,9 @@ ROB 07–93; en vigueur dès le 1. 11. 2007
 17.10.2007 O
 ROB 07–108; en vigueur dès le 1. 1. 2008
 7.11.2007 O
-
 ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 7.5.2008 O
+
 ROB 08–57 (II.); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 2.7.2008 O
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
@@ -10667,9 +10592,9 @@ ROB 10–10; en vigueur dès le 1. 3. 2010
 ROB 10–60 (II.); O sur l'harmonisation des registres officiels (OReg); en vigueur dès le 1. 9. 2010
 25.8.2010 O
 ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
-
 22.9.2010 O
 ROB 10–71; en vigueur dès le 1. 1. 2011
+
 22.9.2010 O
 ROB 10–76; en vigueur dès le 1. 1. 2011
 27.10.2010 O
@@ -10678,3 +10603,5 @@ OSP); en vigueur dès le 1. 1. 2011
 27.10.2010 O
 ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
 tribunaux; en vigueur dès le 1. 1. 2011
+24.11.2010 O
+ROB 10–104; en vigueur dès le 1. 2. 2011
