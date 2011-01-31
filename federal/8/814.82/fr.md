@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20100101-fr-pdf-a.pdf"
+version: "2011-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20110201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ sur la procédure de consentement préalable en connaissance de cause
 applicable à certains produits chimiques qui font l’objet
 d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er janvier 2010)
+du 10 novembre 2004 (Etat le 1er février 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -397,7 +397,7 @@ a.
 s’agissant de la première exportation suivant l’inscription de la substance ou
 de la préparation à l’annexe 1: au plus tard 15 jours avant l’exportation;
 Nouvelle teneur selon le ch. 46 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 5
 
@@ -514,7 +514,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 12
 
 Nouvelle teneur selon le ch. 46 de l'annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005 sur l’abrogation et la modification
 du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
@@ -531,7 +531,7 @@ Annexe 113
 
 Substances et préparations interdites ou strictement
 réglementées en Suisse
-Les substances et préparations suivies du symbole # sont également soumises à la
+Les substances et les préparations suivies du symbole # sont également soumises à la
 procédure PIC (annexe 2).
 Substance/préparation
 
@@ -540,7 +540,7 @@ correspondant(s)
 
 Catégorie
 
-1,1,1-trichloroéthane
+1,1,1-Trichloroéthane
 
 71-55-6
 
@@ -585,15 +585,85 @@ industriel
 Produit à usage
 industriel
 
+Composés de trichloro-2,4,5 phénoxyacétyle
+Acide (trichloro-2,4,5 phénoxy)-2
+propionique et ses sels
+Composés de (trichloro-2,4,5 phénoxy)-2
+propionyle
+
+Acéphate
+
+30560-19-1
+
+Pesticide
+
 Aldrine #
 
 309-00-2
 
 Pesticide
 
-Arsenic
+Amétryne
+
+834-12-8
+
+Pesticide
+
+Arsenic et composés de l’arsenic
 
 7440-38-2
+et autres
+
+Pesticide
+
+Amiante:
+actinolite #
+anthophyllite #
+amosite #
+crocidolite #
+13
+
+8
+
+77536-66-4
+77536-67-5
+12172-73-5
+12001-28-4
+
+Produit à usage
+industriel
+
+Nouvelle teneur selon le ch. II de l’O du 10 déc. 2010, en vigueur depuis le
+1er fév. 2011 (RO 2011 113).
+
+814.82
+
+Ordonnance PIC
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
+trémolite #
+chrysotile
+
+77536-68-6
+12001-29-5
+
+Catégorie
+
+Atrazine
+
+1912-24-9
+
+Pesticide
+
+Bensultap
+
+17606-31-4
+
+Pesticide
 
 Benzidine et ses sels
 
@@ -615,37 +685,24 @@ Binapacryl #
 
 Pesticide
 
-Composés de trichloro-2,4,5 phénoxyacétyle
-Acide (trichloro-2,4,5 phénoxy)-2 propionique et ses sels
-Composés de (trichloro-2,4,5 phénoxy)-2
-propionyle
+Bromométhane
 
-13
+74-83-9
 
-8
+Produit à usage
+industriel
 
-Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005 sur l’abrogation et la modification
-du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
-1er août 2005 (RO 2005 2695).
-
-814.82
-
-Ordonnance PIC
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Cadmium
+Cadmium et composés du cadmium
 
 7440-43-9
+et autres
+
+Produit à usage
+industriel
 
 Chlordane #
 
 57-74-9
-
-Catégorie
 
 Pesticide
 
@@ -665,24 +722,16 @@ industriel
 Chlorure de choline
 
 Pesticide
-Produit à usage
-industriel
 
-Créosotes
+Cyanazine
 
-8001-58-9,
-61789-28-4,
-84650-04-4,
-90640-84-9,
-65996-91-0,
-90640-80-5,
-65996-85-2,
-8021-39-4,
-122384-78-5
+21725-46-2
 
 DDD
 
 72-54-8
+
+Pesticide
 
 DDE
 
@@ -696,7 +745,13 @@ DDT #
 
 Pesticide
 
-Di-μ-oxo-di-n-butyl-stannylhydroxoborane
+Diméthènamide
+
+87674-68-8
+
+Pesticide
+
+Di--oxo-di-n-butyl-stannylhydroxoborane
 (DBB)
 
 75113-37-0
@@ -734,6 +789,12 @@ Dieldrine #
 
 Pesticide
 
+Endosulfane
+
+115-29-7
+
+Pesticide
+
 Endrine
 
 72-20-8
@@ -746,12 +807,63 @@ Oxyde d’éthylène #
 
 Pesticide
 
-Naphtalines halogénées (C10HnX8-n,
-avec X=halogène et 0 ≤ n ≤ 7)
-HCH (mélanges d’isomères) #
+9
+
+814.82
+
+Substance/préparation
+
+Protection de l’équilibre écologique
+
+N° CAS
+correspondant(s)
+
+Tous les chlorofluorocarbures totalement
+halogénés avec au plus 3 atomes de carbone
+(CFC)
+Fénitrothion
+
+Catégorie
 
 Produit à usage
 industriel
+122-14-5
+
+Pesticide
+
+Acétate de fentine
+
+900-95-8
+
+Pesticide
+
+Flurénol
+
+467-69-6
+
+Pesticide
+
+Furathiocarbe
+
+65907-30-4
+
+Pesticide
+
+Naphtalines halogénées (C10HnX8-n, avec
+X=halogène et 0  n  7)
+
+Produit à usage
+industriel
+
+Tous les fluorocarbures bromés totalement
+halogénés avec au plus 3 atomes de carbone
+(halons)
+
+Produit à usage
+industriel
+
+HCH (mélanges d’isomères) #
+
 608-73-1
 
 Pesticide
@@ -774,6 +886,20 @@ Hexachlorobenzène #
 
 Pesticide
 
+Tous les fluorocarbures bromés partiellement
+halogénés avec au plus 3 atomes de carbone
+(HBFC)
+
+Produit à usage
+industriel
+
+Tous les chlorofluorocarbures partiellement
+halogénés avec au plus 3 atomes de carbone
+(HCFC)
+
+Produit à usage
+industriel
+
 Isodrine
 
 465-73-6
@@ -785,22 +911,22 @@ Kélévane
 4234-79-1
 
 Pesticide
-9
-
-814.82
-
-Protection de l’équilibre écologique
-
-Substance/préparation
-
-N° CAS
-correspondant(s)
-
-Catégorie
 
 Lindane #
 
 58-89-9
+
+Pesticide
+
+Malathion
+
+121-75-5
+
+Pesticide
+
+Méthidathion
+
+950-37-8
 
 Pesticide
 
@@ -810,12 +936,25 @@ Méthoxychlore
 
 Pesticide
 
+Méthylparathion #
+
+298-00-0
+
+Pesticide
+
 Mirex
 
 2385-85-5
 
-Pesticide, produit
-à usage industriel
+Pesticide,
+produit à usage
+industriel
+
+Monolinuron
+
+1746-81-2
+
+Pesticide
 
 Monométhyldibromodiphénylméthane
 
@@ -824,8 +963,21 @@ Monométhyldibromodiphénylméthane
 Produit à usage
 industriel
 
+10
+
+814.82
+
+Ordonnance PIC
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
 Monométhyldichlorodiphénylméthane
 Monométhyltétrachlorodiphénylméthane
+
+Catégorie
 
 Produit à usage
 industriel
@@ -859,13 +1011,13 @@ industriel
 
 Octylphénol éthoxylate
 
-Pesticide, produit
-à usage industriel
+Pesticide,
+produit à usage
+industriel
 
-Composés du mercure, y compris
-composés inorganiques et
-composés du type alkylmercure,
-alkyl-oxyalkyle et arylmercure #
+Paraquat
+
+4685-14-7
 
 Pesticide
 
@@ -875,28 +1027,96 @@ Parathion #
 
 Pesticide
 
-Quintozène
-
-82-68-8
-
-Pesticide
-
 Pentabromodiphényléther
 
 Produit à usage
 industriel
 
-Pentachlorophénol et ses sels ainsi que
-composés de pentachlorophénoxy #
+Pentachlorophénol et ses sels et composés
+de pentachlorophénoxy #
 
 87-86-5
 
-Pesticide, produit
-à usage industriel
+Pesticide, produit à
+usage industriel
+
+Sulfonates de perfluorooctane (PFOS)
+C8F17SO2X
+(X = OH, sel métallique [O–M+],
+halogénure, amide ou autres dérivés,
+y compris les polymères)
+
+1763-23-1
+2795-39-3
+et autres
+
+Produit à usage
+industriel
+
+Perméthrine
+
+52645-53-1
+
+Pesticide
 
 Perthane
 
 72-56-0
+
+Pesticide
+
+Biphényles polybromés (PBB) #
+
+36355-01-8
+(hexa-)
+27858-07-7
+(octa-)
+13654-09-6
+(deca-)
+
+Produit à usage
+industriel
+
+11
+
+814.82
+
+Protection de l’équilibre écologique
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+Biphényles polychlorés (PCB) #
+
+1336-36-3
+
+Produit à usage
+industriel
+
+Terphényles polychlorés (PCT) #
+
+61788-33-8
+
+Produit à usage
+industriel
+
+Composés du mercure, y compris composés
+inorganiques, composés du type alkylmercure, alkyloxyalkyle et arylmercure #
+Quintozène
+
+Pesticide
+
+82-68-8
+
+Pesticide
+
+Simazine
+
+122-34-9
 
 Pesticide
 
@@ -906,27 +1126,40 @@ Strobane
 
 Pesticide
 
+Créosotes
+
+8001-58-9,
+61789-28-4,
+84650-04-4,
+90640-84-9,
+65996-91-0,
+90640-80-5,
+65996-85-2,
+8021-39-4,
+122384-78-5
+
+Produit à usage
+industriel
+
 Télodrine
 
 297-78-9
 
 Pesticide
 
-10
+Tétrachlorure de carbone
 
-814.82
+56-23-5
 
-Ordonnance PIC
+Produit à usage
+industriel
 
-Substance/préparation
+Trichlorfon
 
-N° CAS
-correspondant(s)
+52-68-6
 
-Catégorie
+Pesticide
 
-Tétrachlorophénol et ses sels ainsi que
-composés de tétrachlorophénoxy
 Toxaphène (camphechlore) #
 
 8001-35-2
@@ -947,133 +1180,28 @@ Oxyde de tris(1-aziridinyl)phosphine
 Produit à usage
 industriel
 
-Amiante
+Vamidothion
 
-Produit à usage
-industriel
+2275-23-2
 
-Crocidolite #
+Pesticide
 
-12001-28-4
+Zinèbe
 
-Produit à usage
-industriel
+12122-67-7
 
-Amosite #
+Pesticide
 
-12172-73-5
+Composés triorganostanniques, y compris
+tous les composés du tributylétain #
 
-Produit à usage
-industriel
+56-35-9
+et autres
 
-Anthophyllite #
+Pesticide
 
-77536-67-5
-
-Produit à usage
-industriel
-
-Actinolite #
-
-77536-66-4
-
-Produit à usage
-industriel
-
-Trémolite #
-
-77536-68-6
-
-Produit à usage
-industriel
-
-Chrysotile
-
-12001-29-5
-
-Produit à usage
-industriel
-
-Biphényles polybromés (PBB) #
-
-36355-01-8
-(hexa-)
-27858-07-7
-(octa-)
-13654-09-6
-(deca-)
-
-Produit à usage
-industriel
-
-Biphényles polychlorés (PCB) #
-
-1336-36-3
-
-Produit à usage
-industriel
-
-Terphényles polychlorés (PCT) #
-
-61788-33-8
-
-Produit à usage
-industriel
-
-Tous les chlorofluorocarbures totalement
-halogénés avec au plus 3 atomes de carbone
-(CFC)
-
-Produit à usage
-industriel
-
-Tous les fluorocarbures bromés totalement
-halogénés avec au plus 3 atomes de carbone
-(halons)
-
-Produit à usage
-industriel
-
-11
-
-814.82
-
-Substance/préparation
-
-Protection de l’équilibre écologique
-
-N° CAS
-correspondant(s)
-
-Catégorie
-
-Tous les chlorofluorocarbures partiellement
-halogénés avec au plus 3 atomes de carbone
-(HCFC)
-
-Produit à usage
-industriel
-
-Tous les fluorocarbures bromés partiellement
-halogénés avec au plus 3 atomes de carbone
-(HBFC)
-
-Produit à usage
-industriel
-
-Tétrachlorure de carbone
-
-56-23-5
-
-Produit à usage
-industriel
-
-Bromométhane
-
-74-83-9
-
-Produit à usage
-industriel
+Tétrachlorophénol et ses sels et
+composés de tétrachlorophénoxy
 
 12
 
