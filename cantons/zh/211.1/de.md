@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125444/de"
+version: "2011-02-02"
+source: "https://www.lexfind.ch/tolv/125454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Vorbehalt besonderer Bestimmungen auch auf das Zivil- und Straf- Zivil- und
 recht des Kantons sowie auf das Übertretungsstrafrecht der Gemein- Strafrecht
 den Anwendung.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 1
 
@@ -129,7 +129,7 @@ c. des Jugendgerichts.
 § 11. 1 Das Obergericht kann auf Antrag eines Bezirksgerichts Ersatzmitglieder
 Ersatzmitglieder ernennen. Es bestimmt deren Befugnisse.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 3
 
@@ -206,7 +206,7 @@ aus der Gruppe der Vermietenden und der Mietenden beigezogen.
 3 Bei Streitigkeiten aus landwirtschaftlicher Pacht werden je eine
 Beisitzende oder ein Beisitzender aus der Gruppe der Verpachtenden
 und der Pachtenden beigezogen.
-§ 17. 1 Die Bezirksgerichte stellen die leitenden und die übrigen Juristisches und
+§ 17. 1 Die Bezirksgerichte stellen die Leitenden und die übrigen Juristisches und
 Gerichtsschreiberinnen oder -schreiber sowie das administrative Per- administratives
 Personal
 sonal an.
@@ -231,7 +231,7 @@ d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. 
 e. Streitigkeiten nach dem Mitwirkungsgesetz vom 17. Dezember
 199336 (Art. 243 Abs. 2 lit. e ZPO).
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 5
 
@@ -335,7 +335,7 @@ der Einweisung, der Ablehnung des Entlassungsgesuches, der Zurück- a. Fürsorge
 behaltung oder der Rückversetzung in die Anstalt (Art. 314 a, 397 a– Freiheitsentziehung
 397 f, 405 a, 406 ZGB22 und § 117 i EG zum ZGB15).
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 7
 
@@ -395,7 +395,7 @@ GOG
 2 Die Kantonsratskommission gemäss Art. 75 Abs. 1 Satz 2 KV5
 schreibt die Stellen öffentlich aus und prüft die Kandidaturen.
 3 Wählbar ist, wer in einem Unternehmen als Inhaberin oder Inhaber oder in leitender Stellung tätig ist oder während mindestens zehn
-Jahren eine solche Stellung bekleidet hat.
+Jahren eine solche Stellung bekleidet hat.*
 § 37. Die Plenarversammlung wählt nach der Gesamterneuerung Präsidien
 für den Rest des Kalenderjahres und je am Jahresende für das folgende
 Jahr eines seiner Mitglieder als Präsidentin oder Präsidenten sowie die
@@ -422,10 +422,11 @@ der Ersatzmitglieder
 
 § 41. Das Obergericht stellt die Generalsekretärin oder den Gene- Juristisches und
 ralsekretär, die stellvertretenden Generalsekretärinnen oder -sekre- administratives
-täre, die leitenden und die übrigen Gerichtsschreiberinnen oder -schrei- Personal
+täre, die Leitenden und die übrigen Gerichtsschreiberinnen oder -schrei- Personal
 ber sowie das administrative Personal an.
-
-1. 1. 11 - 71
+* Aufgehoben durch Urteil des Bundesgerichts 1C_415/2010 vom 2. Februar
+2011.
+1. 10. 11 - 74
 
 9
 
@@ -524,7 +525,7 @@ b. die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem
 Gleichstellungsgesetz,
 c. die Paritätischen Schlichtungsbehörden in Miet- und Pachtsachen.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 11
 
@@ -613,7 +614,7 @@ Geschäftsgericht angegliedert.
 führung
 2 Das Bezirksgericht regelt die Geschäftsführung der Schlichtungsbehörde.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 13
 
@@ -699,7 +700,7 @@ Justizverwalanderes Gesetz es vorsieht.
 tungsorgane
 a. Allgemeines
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 15
 
@@ -754,7 +755,7 @@ die Geschäftsleitung.
 2 Sie oder er überwacht die Pflichterfüllung der Mitglieder des
 Gerichts und der Gerichtskanzlei und sorgt für beförderliche Erledigung der Geschäfte.
 § 78. Die Generalsekretärin oder der Generalsekretär des Ober- Stabsstellen
-gerichts sowie die leitenden Gerichtsschreiberinnen oder -schreiber
+gerichts sowie die Leitenden Gerichtsschreiberinnen oder -schreiber
 sind Stabsstellen des jeweiligen Gerichts. Sie leiten die juristische und
 die administrative Kanzlei.
 
@@ -780,7 +781,7 @@ Bezirksgerichte unterstellten Behörden und Ämter. Es schafft besondere Inspekt
 Gleichstellungsgesetz erstattet dem Obergericht jährlich Bericht über
 ihre Tätigkeit.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 17
 
@@ -874,7 +875,7 @@ den Statthalterämtern zu.
 diese sicherstellt, dass sie dazu fachlich und organisatorisch in der Lage
 ist. Vorbehalten bleiben besondere gesetzliche Regelungen, welche die
 ausschliessliche Zuständigkeit der Statthalterämter vorsehen.
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 19
 
@@ -948,9 +949,9 @@ Tätigkeit länger als acht Jahre zurückliegt.
 § 98. 1 Die Oberstaatsanwaltschaft erteilt das Wahlfähigkeits- b. Erteilung
 und Entzug
 zeugnis an Bewerberinnen oder Bewerber, die
-a. ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a des Anwaltsgesetzes vom 23. Juni 2000 (BGFA)37 abgeschlossen haben und
+a. ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a des Anwaltsgesetzes vom 23. Juni 2000 (BGFA)37 abgeschlossen haben,
 b. über mehrjährige Berufstätigkeit in Rechtspflege oder Advokatur
-in der Schweiz verfügen.
+in der Schweiz verfügen und
 c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 2 Sie entscheidet auf Bericht und Antrag einer Prüfungskommission. Die für das Justizwesen zuständige Direktion ernennt die Mitglieder der Prüfungskommission.
 3 In besonderen Fällen kann die Oberstaatsanwaltschaft der Bewerberin oder dem Bewerber die Kandidatur oder die Fähigkeitsprüfung
@@ -959,7 +960,7 @@ andere Weise den Nachweis für die Fähigkeit und Eignung zur pflichtgemässen A
 4 Die für das Justizwesen zuständige Direktion entzieht einer Staatsanwältin oder einem Staatsanwalt das Wahlfähigkeitszeugnis vorübergehend oder dauernd, wenn diese oder dieser gestützt auf §§ 19 oder
 22 des Personalgesetzes9 entlassen wird. Eine Wiedererteilung ist möglich.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 21
 
@@ -1045,7 +1046,7 @@ a. die Jugendanwältinnen und -anwälte,
 b. die Leitenden Jugendanwältinnen und -anwälte.
 2 Die Oberjugendanwaltschaft ernennt die stellvertretenden Jugendanwältinnen und -anwälte.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 23
 
@@ -1137,7 +1138,7 @@ wenn infolge Ausstands
 a. ein Gericht auch durch den Beizug von Ersatzmitgliedern nicht
 besetzt werden kann, oder
 b. der Beizug von Ersatzmitgliedern nicht angebracht ist.
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 25
 
@@ -1235,7 +1236,7 @@ scheidet über Gesuche um unentgeltliche Rechtspflege vor Einreichung Rechtspfle
 vor Klageder Klage beim Gericht.
 einreichung
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 27
 
@@ -1337,7 +1338,7 @@ f. die Anordnung des öffentlichen Inventars (Art. 580, 585 Abs. 2 und
 Gemeinwesen fällt (Art. 592 ZGB),
 g. die Anordnung der amtlichen Liquidation (Art. 595 ZGB),
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 29
 
@@ -1433,7 +1434,7 @@ b. der Vollstreckung von Anordnungen gemäss Art. 343 Abs. 1 lit. d
 und e ZPO.
 2 Er kann den Vollzug von einem Kostenvorschuss abhängig machen und nötigenfalls die Hilfe der Polizei beanspruchen.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 31
 
@@ -1502,9 +1503,9 @@ Schutz anvertrauten Interessen Strafanzeige erstattet haben, können von anderen
 gegen Nichtanhandnahme- und Einstellungsverfügungen Beschwerde Behörden
 erheben.
 § 155. 1 Im Vorverfahren werden die amtliche Verteidigung und Bestellung
-die oder der unentgeltliche Rechtsbeistand für die Privatklägerschaft der amtlichen
+die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechts- der amtlichen
 Verteidigung
-wie folgt bestellt:
+beistand für die Privatklägerschaft wie folgt bestellt:
 und des unenta. im Verfahren gegen Erwachsene von der Oberstaatsanwaltschaft, geltlichen
 Rechtsbeistands
 b. im Jugendstrafverfahren von der Oberjugendanwaltschaft.
@@ -1519,7 +1520,7 @@ nete Organisation oder Person mit der Durchführung einer Mediation
 beauftragen.
 2 Der Kanton trägt die Kosten des Mediationsverfahrens.
 3 Der Regierungsrat regelt das Verfahren.
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 33
 
@@ -1621,7 +1622,7 @@ und -anwälte, die gemäss Art. 231 Abs. 2 StPO die Fortsetzung der
 Sicherheitshaft beantragen, sind zur Berufungsanmeldung gemäss
 Art. 399 Abs. 1 StPO berechtigt.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 35
 
@@ -1705,7 +1706,7 @@ teilung ankündigt oder nach der Einweisung ein solches einreicht, darf Gesuchs 
 grundsätzlich nicht gegen seinen Willen behandelt werden. Ist in Not- Behandlung
 fällen, insbesondere bei Selbst- oder Fremdgefährdung, eine Behandlung unumgänglich, muss sie verhältnismässig sein und umgehend dokumentiert werden.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 37
 
@@ -1809,7 +1810,7 @@ Rechtsmittels kommt aufschiebende Wirkung zu, sofern der Bezirks- Wirkung
 rat nicht aus besonderen Gründen etwas anderes angeordnet hat.
 2 Die Rechtsmittelinstanz kann anders entscheiden.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 39
 
@@ -1897,7 +1898,7 @@ a. dem Kanton in Zivilverfahren,
 b. Angestellten, wenn wegen ihrer Amtstätigkeit Aufsichtsbeschwerde
 erhoben wurde oder wenn über ihren Ausstand zu entscheiden ist.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 41
 
@@ -1990,7 +1991,7 @@ und sein Personal, insbesondere über Wahl, Organisation und Entlöhnung, bleibe
 4 Die Geschäftsleitung des Kantonsrates legt die Abfindungen für
 die Mitglieder und Ersatzmitglieder des Kassationsgerichts fest.
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 43
 
@@ -2063,6 +2064,6 @@ SR 161.1.
 37 SR 935.61.
 21
 
-1. 1. 11 - 71
+1. 10. 11 - 74
 
 45
