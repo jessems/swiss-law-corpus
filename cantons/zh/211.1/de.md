@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/211.1-071.html"
+version: "2011-02-02"
+source: "https://zh.odat.ch/cc/211.1-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -163,7 +163,7 @@ Das Bezirksgericht entscheidet in Dreierbesetzung (Kollegialgericht). Vorbehalte
 
 ###### § 17 Juristisches und administratives Personal
 
-<sup>1</sup> Die Bezirksgerichte stellen die leitenden und die übrigen Gerichtsschreiberinnen oder -schreiber sowie das administrative Personal an.
+<sup>1</sup> Die Bezirksgerichte stellen die Leitenden und die übrigen Gerichtsschreiberinnen oder -schreiber sowie das administrative Personal an.
 
 <sup>2</sup> Das Obergericht bestimmt die Zahl dieser Stellen.
 
@@ -313,7 +313,7 @@ Der Kantonsrat legt die Zahl der Ersatzmitglieder fest. Für die Wahl der Hälft
 
 <sup>2</sup> Die Kantonsratskommission gemäss Art. 75 Abs. 1 Satz 2 KV[^10] schreibt die Stellen öffentlich aus und prüft die Kandidaturen.
 
-<sup>3</sup> Wählbar ist, wer in einem Unternehmen als Inhaberin oder Inhaber oder in leitender Stellung tätig ist oder während mindestens zehn Jahren eine solche Stellung bekleidet hat.
+<sup>3</sup> Wählbar ist, wer in einem Unternehmen als Inhaberin oder Inhaber oder in leitender Stellung tätig ist oder während mindestens zehn Jahren eine solche Stellung bekleidet hat.\*
 
 ###### § 37 Präsidien
 
@@ -340,7 +340,15 @@ Der Kantonsrat regelt die Entlöhnung der Mitglieder und die Entschädigung der 
 
 ###### § 41 Juristisches und administratives Personal
 
-Das Obergericht stellt die Generalsekretärin oder den Generalsekretär, die stellvertretenden Generalsekretärinnen oder -sekretäre, die leitenden und die übrigen Gerichtsschreiberinnen oder -schreiber sowie das administrative Personal an.
+Das Obergericht stellt die Generalsekretärin oder den Generalsekretär, die stellvertretenden Generalsekretärinnen oder -sekretäre, die Leitenden und die übrigen Gerichtsschreiberinnen oder -schreiber sowie das administrative Personal an.
+
+\* Aufgehoben durch Urteil des Bundesgerichts
+
+1C_415/2010
+
+vom
+
+2. Februar 2011.
 
 ###### § 42 Verordnung über die Organisation
 
@@ -606,7 +614,7 @@ Die gerichtsübergreifenden Justizverwaltungsorgane sind für die Justizverwaltu
 
 ###### § 78 Stabsstellen
 
-Die Generalsekretärin oder der Generalsekretär des Obergerichts sowie die leitenden Gerichtsschreiberinnen oder -schreiber sind Stabsstellen des jeweiligen Gerichts. Sie leiten die juristische und die administrative Kanzlei.
+Die Generalsekretärin oder der Generalsekretär des Obergerichts sowie die Leitenden Gerichtsschreiberinnen oder -schreiber sind Stabsstellen des jeweiligen Gerichts. Sie leiten die juristische und die administrative Kanzlei.
 
 ## 2. Abschnitt: Aufsicht
 
@@ -763,8 +771,8 @@ Der Regierungsrat ernennt aus dem Kreis der ordentlichen und ausserordentlichen 
 
 <sup>1</sup> Die Oberstaatsanwaltschaft erteilt das Wahlfähigkeitszeugnis an Bewerberinnen oder Bewerber, die
 
-- a. ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a des Anwaltsgesetzes vom 23. Juni 2000 (BGFA) <sup>37</sup> abgeschlossen haben und
-- b. über mehrjährige Berufstätigkeit in Rechtspflege oder Advokatur in der Schweiz verfügen.
+- a. ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a des Anwaltsgesetzes vom 23. Juni 2000 (BGFA) <sup>37</sup> abgeschlossen haben,
+- b. über mehrjährige Berufstätigkeit in Rechtspflege oder Advokatur in der Schweiz verfügen und
 - c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 
 <sup>2</sup> Sie entscheidet auf Bericht und Antrag einer Prüfungskommission. Die für das Justizwesen zuständige Direktion ernennt die Mitglieder der Prüfungskommission.
@@ -1206,7 +1214,7 @@ Behörden und Amtsstellen, die in Wahrung der ihrem Schutz anvertrauten Interess
 
 ###### § 155 Bestellung der amtlichen Verteidigung und des unentgeltlichen Rechtsbeistands
 
-<sup>1</sup> Im Vorverfahren werden die amtliche Verteidigung und die oder der unentgeltliche Rechtsbeistand für die Privatklägerschaft wie folgt bestellt:
+<sup>1</sup> Im Vorverfahren werden die amtliche Verteidigung und die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechtsbeistand für die Privatklägerschaft wie folgt bestellt:
 
 - a. im Verfahren gegen Erwachsene von der Oberstaatsanwaltschaft,
 - b. im Jugendstrafverfahren von der Oberjugendanwaltschaft.
