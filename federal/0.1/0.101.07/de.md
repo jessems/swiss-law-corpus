@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protokoll Nr. 7 vom 22. November 1984 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten"
 lang: "de"
-version: "2006-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20060623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20060623-de-pdf-a.pdf"
+version: "2011-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20110203/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20110203-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,14 +22,17 @@ Schweizerische Ratifikationsurkunde hinterlegt am 24. Februar 1988
 In Kraft getreten für die Schweiz am 1. November 1988
 Geändert durch das Protokoll Nr. 11 vom 11. Mai 19943
 
-(Stand am 15. August 2006)
+(Stand am 3. Februar 2011)
 
-Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen entschlossen, weitere Massnahmen zur kollektiven Gewährleistung gewisser Rechte
+Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen –
+entschlossen, weitere Massnahmen zur kollektiven Gewährleistung gewisser Rechte
 und Freiheiten durch die am 4. November 19504 in Rom unterzeichnete Konvention
-zum Schutz der Menschenrechte und Grundfreiheiten (im folgenden als "Konvention" bezeichnet) zu treffen haben folgendes vereinbart:
+zum Schutz der Menschenrechte und Grundfreiheiten (im folgenden als «Konvention» bezeichnet) zu treffen –
+haben folgendes vereinbart:
 Art. 1
 
-Verfahrensrechtliche Schutzvorschriften in Bezug auf die Ausweisung ausländischer Personen
+Verfahrensrechtliche Schutzvorschriften in Bezug
+auf die Ausweisung ausländischer Personen
 
 (1) Eine ausländische Person, die sich rechtmässig im Hoheitsgebiet eines Staates
 aufhält, darf aus diesem nur aufgrund einer rechtmässig ergangenen Entscheidung
@@ -48,14 +51,10 @@ sich zu diesem Zweck vor der zuständigen Behörde oder einer oder mehreren
 von dieser Behörde bestimmten Personen vertreten zu lassen.
 
 (2) Eine ausländische Person kann ausgewiesen werden, bevor sie ihre Rechte nach
-Absatz 1 Buchstaben a, b und c ausgeübt hat, wenn eine solche Ausweisung im Interesse der öffentlichen Ordnung erforderlich ist oder aus Gründen der nationalen
+Absatz 1 Buchstaben a, b und c ausgeübt hat, wenn eine solche Ausweisung im
+Interesse der öffentlichen Ordnung erforderlich ist oder aus Gründen der nationalen
 Sicherheit erfolgt.
-Art. 2
 
-Rechtsmittel in Strafsachen
-
-(1) Wer von einem Gericht wegen einer Straftat verurteilt worden ist, hat das Recht,
-das Urteil von einem übergeordneten Gericht nachprüfen zu lassen. Die Ausübung
 AS 1988 1598; BBl 1986 II 589
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -70,14 +69,21 @@ SR 0.101
 1
 
 0.101.07
+Art. 2
 
 Menschenrechte und Grundfreiheiten
 
+Rechtsmittel in Strafsachen
+
+(1) Wer von einem Gericht wegen einer Straftat verurteilt worden ist, hat das Recht,
+das Urteil von einem übergeordneten Gericht nachprüfen zu lassen. Die Ausübung
 dieses Rechts und die Gründe, aus denen es ausgeübt werden kann, richten sich nach
 dem Gesetz.
-(2) Ausnahmen von diesem Recht sind für Straftaten geringfügiger Art, wie sie durch
-Gesetz näher bestimmt sind, oder in Fällen möglich, in denen das Verfahren gegen
-eine Person in erster Instanz vor dem obersten Gericht stattgefunden hat oder in denen eine Person nach einem gegen ihren Freispruch eingelegten Rechtsmittel verurteilt worden ist.
+(2) Ausnahmen von diesem Recht sind für Straftaten geringfügiger Art, wie sie
+durch Gesetz näher bestimmt sind, oder in Fällen möglich, in denen das Verfahren
+gegen eine Person in erster Instanz vor dem obersten Gericht stattgefunden hat oder
+in denen eine Person nach einem gegen ihren Freispruch eingelegten Rechtsmittel
+verurteilt worden ist.
 Art. 3
 
 Recht auf Entschädigung bei Fehlurteilen
@@ -98,8 +104,9 @@ dem Strafverfahrensrecht eines Staates rechtskräftig verurteilt oder freigespro
 worden ist, in einem Strafverfahren desselben Staates erneut verfolgt oder bestraft
 werden.
 (2) Absatz 1 schliesst die Wiederaufnahme des Verfahrens nach dem Gesetz und
-dem Strafverfahrensrecht des betreffenden Staates nicht aus, falls neue oder neu bekannt gewordene Tatsachen vorliegen oder das vorausgegangene Verfahren schwere,
-den Ausgang des Verfahrens berührende Mängel aufweist.
+dem Strafverfahrensrecht des betreffenden Staates nicht aus, falls neue oder neu
+bekannt gewordene Tatsachen vorliegen oder das vorausgegangene Verfahren
+schwere, den Ausgang des Verfahrens berührende Mängel aufweist.
 (3) Von diesem Artikel darf nicht nach Artikel 15 der Konvention abgewichen werden.
 Art. 5
 
@@ -109,11 +116,6 @@ Hinsichtlich der Eheschliessung, während der Ehe und bei Auflösung der Ehe hab
 Ehegatten untereinander und in ihren Beziehungen zu ihren Kindern gleiche Rechte
 und Pflichten privatrechtlicher Art. Dieser Artikel verwehrt es den Staaten nicht, die
 im Interesse der Kinder notwendigen Massnahmen zu treffen.
-Art. 6
-
-Räumlicher Geltungsbereich
-
-(1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme- oder Genehmigungsurkunde einzelne oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Protokoll Anwendung findet, und erklären, in welchem Umfang er sich verpflichtet, dieses Protokoll auf diese Hoheitsgebiete anzuwenden.
 
 2
 
@@ -121,10 +123,14 @@ Räumlicher Geltungsbereich
 
 Prot. Nr. 7
 
+Art. 6
+
+Räumlicher Geltungsbereich
+
+(1) Jeder Staat kann bei der Unterzeichnung oder bei der Hinterlegung seiner Ratifikations-, Annahme- oder Genehmigungsurkunde einzelne oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Protokoll Anwendung findet, und erklären, in welchem Umfang er sich verpflichtet, dieses Protokoll auf diese Hoheitsgebiete anzuwenden.
 (2) Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere in der
-Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses
-Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von
-zwei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
+Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von zwei
+Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
 (3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen oder geändert werden. Die Rücknahme oder Änderung wird
 am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwei Monaten
@@ -152,20 +158,19 @@ Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, welche die Konve
 unterzeichnet haben, zur Unterzeichnung auf. Es bedarf der Ratifikation, Annahme
 oder Genehmigung. Ein Mitgliedstaat des Europarats kann dieses Protokoll nur ratifizieren, annehmen oder genehmigen, wenn er die Konvention gleichzeitig ratifiziert
 oder sie früher ratifiziert hat. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
+
+3
+
+0.101.07
 Art. 9
+
+Menschenrechte und Grundfreiheiten
 
 Inkrafttreten
 
 (1) Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von zwei Monaten nach dem Tag folgt, an dem sieben Mitgliedstaaten des
 Europarats nach Artikel 8 ihre Zustimmung ausgedrückt haben, durch das Protokoll
 gebunden zu sein.
-
-3
-
-0.101.07
-
-Menschenrechte und Grundfreiheiten
-
 (2) Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Protokoll gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf einen
 Zeitabschnitt von zwei Monaten nach Hinterlegung der Ratifikations-, Annahmeoder Genehmigungsurkunde folgt.
 Art. 10
@@ -203,14 +208,11 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 Prot. Nr. 7
 
-Geltungsbereich am 23. Juni 20065
+Geltungsbereich am 3. Februar 20115
 Vertragsstaaten
 
-Ratifikation
-
-Inkrafttreten
-
 Albaniena
+Andorra
 Armenien
 Aserbaidschan*
 Bosnien und Herzegowina
@@ -234,6 +236,7 @@ Malta
 Mazedoniena
 Moldaua
 Monaco*
+Montenegro
 Norwegena
 Österreich*
 Polen
@@ -246,11 +249,18 @@ Schweiz* a
 Serbien
 Slowakeib
 Sloweniena
-Tschechische Republikb
-Ukrainea
+Spanien*
+5
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 2. Oktober
 1996
+6. Mai
+2008
 26. April
 2002
 15. April
@@ -291,6 +301,8 @@ Ukrainea
 1997
 12. September 1997
 30. November 2005
+6. Juni
+2006 N
 25. Oktober
 1988
 14. Mai
@@ -312,12 +324,12 @@ Ukrainea
 1992
 28. Juni
 1994
-18. März
-1992
-11. September 1997
+16. September 2009
 
 1. Januar
 1997
+1. August
+2008
 1. Juli
 2002
 1. Juli
@@ -355,6 +367,8 @@ Ukrainea
 1. Dezember 1997
 1. Februar
 2006
+6. Juni
+2006
 1. Januar
 1989
 1. November 1988
@@ -374,53 +388,57 @@ Ukrainea
 1. Januar
 1993
 1. September 1994
-1. Januar
-1993
-1. Dezember 1997
+1. Dezember 2009
 
-5
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+AS 2004 2007, 2006 3249 und 2011 805. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 5
 
 0.101.07
 
-Menschenrechte und Grundfreiheiten
-
 Vertragsstaaten
 
-Ratifikation
-
-Inkrafttreten
-
+Tschechische Republikb
+Ukrainea
 Ungarna
 Zypern
-
-5. November 1992
-15. September 2000
-
-1. Februar
-1993
-1. Dezember 2000
+*
 
 a
 
 b
-*
 
+Menschenrechte und Grundfreiheiten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+18. März
+1992
+11. September 1997
+5. November 1992
+15. September 2000
+
+1. Januar
+1993
+1. Dezember 1997
+1. Februar
+1993
+1. Dezember 2000
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Bis zum Inkrafttreten des Prot. Nr. 11 (SR 0.101.09) am 1. Nov. 1998 dehnt dieser Staat
 die Anerkennung der Individualbeschwerde und der obligatorischen Gerichtsbarkeit des
 Gerichtshofes (Art. 34 und 46 der Konvention zum Schutze der Menschenrechte und
-Grundfreiheiten - SR 0.101) auf die Art. 1 - 5 des Prot. Nr. 7 aus.
+Grundfreiheiten – SR 0.101) auf die Art. 1–5 des Prot. Nr. 7 aus.
 18.03.1992: Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechische
 und Slowakische Föderative Republik.
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
 Schweiz6
@@ -446,5 +464,5 @@ Artikel 5 findet weiter Anwendung unter Vorbehalt gewisser Übergangsbestimmunge
 
 Art. 1 Abs. 1 des BB vom 20. März 1987 (AS 1988 1596).
 SR 101
-SR 210; AS 1986 122
+AS 1986 122
 SR 210

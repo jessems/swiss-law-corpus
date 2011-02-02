@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protocollo n. 7 del 22 novembre 1984 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali"
 lang: "it"
-version: "2006-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20060623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20060623-it-pdf-a.pdf"
+version: "2011-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20110203/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20110203-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 24 febbraio 1988
 Entrato in vigore per la Svizzera il 1° novembre 1988
 Emendato dal Protocollo n. 11 dell’11 maggio 19943
 
-(Stato 15 agosto 2006)
+(Stato 3 febbraio 2011)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 Risoluti ad adottare ulteriori misure per assicurare la garanzia collettiva di taluni
@@ -54,9 +54,9 @@ Art. 2
 
 Diritto di ricorso in materia penale
 
-1. Chiunque venga dichiarato colpevole di una infrazione penale da un tribunale ha il
-diritto di sottoporre ad un Tribunale della giurisdizione superiore la dichiarazione di
-colpa o la condanna. L’esercizio di questo diritto, ivi inclusi i motivi per cui esso
+1. Chiunque venga dichiarato colpevole di una infrazione penale da un tribunale ha
+il diritto di sottoporre ad un Tribunale della giurisdizione superiore la dichiarazione
+di colpa o la condanna. L’esercizio di questo diritto, ivi inclusi i motivi per cui esso
 può essere invocato, sarà stabilito per legge.
 RU 1988 1598; FF 1986 II 417
 1
@@ -124,9 +124,8 @@ scadenza di due mesi dalla data di ricezione della dichiarazione da parte del Se
 Prot. n. 7
 
 3. Qualsiasi dichiarazione fatta in virtù dei due paragrafi precedenti potrà essere ritirata o modificata per quel che concerne ogni territorio menzionato in detta dichiarazione, mediante notifica indirizzata al Segretario Generale. Il ritiro o la modifica
-avrà effetto esecutivo a decorrere dal primo giorno del mese successivo alla
-scadenza di un periodo di due mesi dopo la data di ricezione della notifica da parte
-del Segretario Generale.
+avrà effetto esecutivo a decorrere dal primo giorno del mese successivo alla scadenza di un periodo di due mesi dopo la data di ricezione della notifica da parte del
+Segretario Generale.
 4. Una dichiarazione resa conformemente al presente articolo sarà considerata come
 se fosse stata resa conformemente al paragrafo 1 dell’articolo 56 della Convenzione.
 5. Il territorio di qualsiasi Stato cui questo Protocollo si applica in virtù della sua
@@ -144,9 +143,7 @@ Art. 7
 
 Rapporti con la Convenzione
 
-Gli Stati contraenti considerano le disposizioni degli articoli 1 a 6 del presente
-Protocollo quali articoli aggiuntivi alla Convenzione e tutte le disposizioni della
-Convenzione si applicano di conseguenza.
+Gli Stati contraenti considerano le disposizioni degli articoli 1 a 6 del presente Protocollo quali articoli aggiuntivi alla Convenzione e tutte le disposizioni della Convenzione si applicano di conseguenza.
 Art. 8
 
 Firma e ratifica
@@ -163,8 +160,7 @@ Entrata in vigore
 scadenza del periodo di due mesi dopo la data in cui sette Stati membri del Consiglio
 d’Europa avranno espresso il loro consenso al Protocollo secondo le disposizioni di
 cui all’articolo 8.
-2. Per tutti gli Stati membri che esprimeranno ulteriormente il loro consenso al
-Protocollo, esso entrerà in vigore a datare dal primo giorno del mese successivo alla
+2. Per tutti gli Stati membri che esprimeranno ulteriormente il loro consenso al Protocollo, esso entrerà in vigore a datare dal primo giorno del mese successivo alla
 scadenza di un periodo di due mesi dopo la data del deposito degli strumenti di ratifica, di accettazione o di approvazione.
 
 3
@@ -208,12 +204,11 @@ invierà copia conforme a ciascuno Stato membro del Consiglio d’Europa.
 
 Prot. n. 7
 
-Campo d'applicazione il 23 giugno 20065
+Campo d’applicazione il 3 febbraio 20115
 Stati partecipanti
 
-Ratifica
-
 Albaniaa
+Andorra
 Armenia
 Austria*
 Azerbaigian*
@@ -239,6 +234,7 @@ Macedoniaa
 Malta
 Moldovaa
 Monaco*
+Montenegro
 Norvegiaa
 Polonia
 Portogallo*
@@ -249,10 +245,15 @@ San Marino* a
 Serbia
 Slovacchiab
 Sloveniaa
-Svezia* a
-Svizzera* a
+Spagna*
+5
+
+Ratifica
+Dichiarazione di
+successione (S)
 
 2 ottobre
+6 maggio
 26 aprile
 14 maggio
 15 aprile
@@ -278,6 +279,7 @@ Svizzera* a
 15 gennaio
 12 settembre
 30 novembre
+6 giugno
 25 ottobre
 4 dicembre
 20 dicembre
@@ -288,14 +290,12 @@ Svizzera* a
 3 marzo
 18 marzo
 28 giugno
-8 novembre
-24 febbraio
-
-5
+16 settembre
 
 Entrata in vigore
 
 1996
+2008
 2002
 1986
 2002
@@ -321,6 +321,7 @@ Entrata in vigore
 2003
 1997
 2005
+2006 S
 1988
 2002
 2004
@@ -331,95 +332,135 @@ Entrata in vigore
 2004
 1992
 1994
-1985
-1988
+2009
 
-1° gennaio 1997
+1° gennaio
+1° agosto
 1° luglio
-2002
-1° novembre 1988
+1° novembre
 1° luglio
-2002
 1° ottobre
-2002
-1° febbraio 2001
-1° dicembre 2000
-1° febbraio 1998
-1° novembre 1988
-2 settembre 1994
+1° febbraio
+1° dicembre
+1° febbraio
+1° novembre
+2 settembre
 1° luglio
-1996
 1° agosto
-1990
-1° novembre 1988
+1° novembre
 1° luglio
-2000
-1° novembre 1988
-1° novembre 2001
-1° novembre 1988
-1° febbraio 1992
-1° settembre 1997
+1° novembre
+1° novembre
+1° novembre
+1° febbraio
+1° settembre
 1° maggio
-2005
-1° settembre 1995
+1° settembre
 1° luglio
-1989
 1° luglio
-1997
 1° aprile
-2003
-1° dicembre 1997
-1° febbraio 2006
-1° gennaio 1989
+1° dicembre
+1° febbraio
+6 giugno
+1° gennaio
 1° marzo
-2003
 1° marzo
-2005
-1° gennaio 1993
-1° settembre 1994
+1° gennaio
+1° settembre
 1° agosto
-1998
 1° giugno
-1989
 1° giugno
-2004
-1° gennaio 1993
-1° settembre 1994
-1° novembre 1988
-1° novembre 1988
+1° gennaio
+1° settembre
+1° dicembre
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+1997
+2008
+2002
+1988
+2002
+2002
+2001
+2000
+1998
+1988
+1994
+1996
+1990
+1988
+2000
+1988
+2001
+1988
+1992
+1997
+2005
+1995
+1989
+1997
+2003
+1997
+2006
+2006
+1989
+2003
+2005
+1993
+1994
+1998
+1989
+2004
+1993
+1994
+2009
+
+Vedi RU 2004 2007, 2006 3249 e 2011 805. Una versione aggiornata del campo
+d’applicazione è pubblicata sul sito internet del DFAE
 (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 5
 
 0.101.07
 
-Diritti dell'uomo e libertà fondamentali
-
 Stati partecipanti
 
-Ratifica
-
+Svezia* a
+Svizzera* a
 Ucrainaa
 Ungheriaa
-
-11 settembre
-5 novembre
-
 *
 
 a
 
 b
 
+Diritti dell'uomo e libertà fondamentali
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+8 novembre
+24 febbraio
+11 settembre
+5 novembre
+
 Entrata in vigore
 
+1985
+1988
 1997
 1992
 
-1° dicembre 1997
-1° febbraio 1993
+1° novembre
+1° novembre
+1° dicembre
+1° febbraio
+
+1988
+1988
+1997
+1993
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
@@ -428,8 +469,8 @@ d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del d
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Questo Stato estende agli art. 1 a 5 del Prot. n. 7 il riconoscimento del diritto di domanda
 individuale e della giurisdizione obbligatoria della Corte (art. 34 e 46 della Conv. per la
-Salvaguardia dei diritti dell'uomo e delle libertà fondamentali - RS 0.101) fino alla entrata
-in vigore del Prot. No. 11 (RS 0.101.09) il 1° nov. 1998.
+Salvaguardia dei diritti dell’uomo e delle libertà fondamentali - RS 0.101) fino all’entrata
+in vigore del Prot. n. 11 (RS 0.101.09) il 1° nov. 1998.
 18.03.1992: Data di deposito dello strumento di ratificazione della Repubblica federativa
 ceca e slovacca.
 
