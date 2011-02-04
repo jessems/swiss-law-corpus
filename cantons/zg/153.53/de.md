@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.53"
 title: "Informatikverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.53/versions/37/show_as_json"
+version: "2011-02-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.53/versions/742/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21060"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Informatikverordnung
 
 (ITV)
 
-Vom 29. Juni 2004 (Stand 1. Januar 2011)
+Vom 29. Juni 2004 (Stand 5. Februar 2011)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>2</sup> Das AIO nimmt ein Projekt ins Portfolio auf, wenn dessen Notwendigkeit und soweit möglich dessen Wirtschaftlichkeit von der verantwortlichen Direktion oder vom verantwortlichen Amt hinreichend begründet worden sind. Abgelehnte Projekte werden mit einem entsprechenden Vermerk im Portfolio aufgeführt.
 
-<sup>3</sup> Das Portfolio muss vom Regierungsrat, vorgängig zum ordentlichen Budgetierungsprozess, bewilligt werden. Änderungen am Portfolio, welche die Gerichte betreffen, bedürfen der vorgängigen Absprache mit dem zuständigen Obergericht oder Verwaltungsgericht.
+<sup>3</sup> Das Portfolio wird vom Regierungsrat zusammen mit dem Budget bewilligt. Änderungen am Portfolio, welche die Gerichte betreffen, bedürfen der vorgängigen Absprache mit dem zuständigen Obergericht oder Verwaltungsgericht. \*
 
 ###### § 7 Budgetierung
 
@@ -236,6 +236,7 @@ GS 28, 137
 | 28.09.2010 | 01.01.2011 | § 10 Abs. 2 | geändert | GS 30, 597 |
 | 28.09.2010 | 01.01.2011 | § 10 Abs. 3 | eingefügt | GS 30, 597 |
 | 28.09.2010 | 01.01.2011 | § 16a | eingefügt | GS 30, 597 |
+| 01.02.2011 | 05.02.2011 | § 6 Abs. 3 | geändert | GS 31, 47 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -245,6 +246,7 @@ GS 28, 137
 | § 1 Abs. 3 | 28.09.2010 | 01.01.2011 | geändert | GS 30, 597 |
 | § 5 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | GS 30, 597 |
 | § 5 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | GS 30, 597 |
+| § 6 Abs. 3 | 01.02.2011 | 05.02.2011 | geändert | GS 31, 47 |
 | § 10 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | GS 30, 597 |
 | § 10 Abs. 3 | 28.09.2010 | 01.01.2011 | eingefügt | GS 30, 597 |
 | § 16a | 28.09.2010 | 01.01.2011 | eingefügt | GS 30, 597 |
