@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "731.1"
 title: "Gesetz über die Energienutzung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/89192/de"
+version: "2011-02-06"
+source: "https://www.lexfind.ch/tolv/89196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18021"
 format: "pdf"
 ---
@@ -21,17 +21,51 @@ Dieses Gesetz bezweckt:
 2. Förderung der Nutzung erneuerbarer und umweltverträglich produzierter Energien;
 3. Minderung der Abhängigkeit von fossilen Energieträgern;
 4. Vollzug der Energiegesetzgebung des Bundes.
+§ 2 2)
+1
+Kanton, Gemeinden sowie andere Körperschaften und Anstalten des
+öffentlichen Rechtes nehmen in ihrem Bereich eine Vorbildfunktion
+bezüglich der Zwecke dieses Gesetzes wahr.
+2
+Ihre Neubauten und tiefgreifende Umbau- und Sanierungsmassnahmen
+an ihren Gebäuden sind mindestens nach dem Minergie-Standard auszuführen. Bei kantonalen Neubauten ist grundsätzlich der Minergie-PStandard einzuhalten.
+3
+Der Regierungsrat legt die Einzelheiten und bei kleineren Eingriffen die
+Anforderungen für die neu zu erstellenden Bauteile in der Verordnung
+fest.
+4
+Sind diese Anforderungen nachweislich nur mit einem sehr hohen
+Aufwand zu erreichen, kann ausnahmsweise davon abgewichen werden.
 
 Zweck
-
-§ 2
-Kanton, Politische Gemeinden sowie andere Körperschaften und Anstalten des öffentlichen Rechtes streben in ihrem Bereich eine Vorbildfunktion bezüglich der Zwecke dieses Gesetzes an.
 
 Vorbildfunktion
 der öffentlichen
 Hand
 
+1) In Kraft gesetzt auf den 1. April 2005.
+2) Fassung gemäss G vom 27. Oktober 2010, in Kraft gesetzt auf den 6. Februar
+
+2011.
+
+2/2011
+
+1
+
+731.1
+
+Energienutzung - G
+
 II. Fördermassnahmen
+Zusammenarbeit
+
+Information und
+Beratung
+
+Aus- und Weiterbildung
+
+Finanzhilfen
+
 § 3
 1
 Der Kanton arbeitet mit dem Bund, anderen Kantonen, den Politischen
@@ -45,34 +79,11 @@ Beratungstätigkeit unterstützen.
 Kanton und Politische Gemeinden informieren und beraten bezüglich
 der Möglichkeiten einer sparsamen und rationellen Energienutzung sowie
 der Nutzung erneuerbarer und umweltverträglich produzierter Energien.
-
-Zusammenarbeit
-
-Information und
-Beratung
-
-1) In Kraft gesetzt auf den 1. April 2005.
-
-1/2009
-
-1
-
-731.1
-
-Energienutzung - G
-
+2
 Der Kanton führt eine Energiefachstelle und kann Dritte beiziehen.
+3
 Die Politischen Gemeinden gewährleisten eine Energieberatung durch
 eine eigene Beratungsstelle, den Anschluss an eine regionale Beratungsstelle oder durch Beauftragung von geeigneten Fachpersonen.
-2
-3
-
-Aus- und Weiterbildung
-
-Finanzhilfen
-
-Energiefonds
-
 § 5
 1
 Der Kanton fördert die Aus- und Weiterbildung von Personen, die mit
@@ -92,7 +103,17 @@ Dazu gehören insbesondere Massnahmen betreffend:
 1)3
 Die Ausrichtung von Beiträgen ist auf den Rahmen des bewilligten
 Budgetkredites beschränkt.
-§ 6a 2)
+1) Fassung gemäss G vom 10. September 2008 betreffend die Änderung des G
+
+über die Verwaltungsrechtspflege, in Kraft gesetzt auf den 1. Januar 2009.
+
+2
+
+2/2011
+
+Energienutzung - G
+
+§ 6a 1)
 1
 Der Kanton errichtet einen Fonds zur Förderung erneuerbarer Energien
 und der Energieeffizienz.
@@ -105,21 +126,9 @@ sieben bis zehn Millionen Franken zur Verfügung steht.
 4
 Das Departement erlässt ein Förderprogramm.
 
-1) Fassung gemäss G vom 10. September 2008 betreffend die Änderung des G
-
-über die Verwaltungsrechtspflege, in Kraft gesetzt auf den 1. Januar 2009.
-
-2) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
-
-2009.
-
-2
-
-1/2009
-
-Energienutzung - G
-
 731.1
+
+Energiefonds
 
 III. Energiesparmassnahmen
 § 7
@@ -141,28 +150,11 @@ Der Regierungsrat regelt die Berechnung des Standard-Wärmebedarfs
 und die Ausnahmen.
 1
 
-§ 9
+§ 9 2)
 1
 Neubauten und neue Gebäudegruppen mit zentraler Wärmeversorgung
-für fünf oder mehr Nutzeinheiten sind mit den nötigen Geräten zur
+für fünf oder mehr Nutzungseinheiten sind mit den nötigen Geräten zur
 Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser auszurüsten.
-2
-Die Kosten für den Wärmeverbrauch sind zum überwiegenden Teil
-anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
-3
-Der Regierungsrat regelt die Ausnahmen von der Ausrüstungs- und
-Abrechnungspflicht für Bauten und Gebäudegruppen mit geringer installierter Wärmeerzeugerleistung, hohem Anteil erneuerbarer Energie oder
-niedrigem spezifischen Energieverbrauch.
-§ 10
-Für den Einbau von grossen Anlagen zur Kühlung oder Befeuchtung von
-Räumen ist ein Bedarfsnachweis zu erbringen.
-2
-Ausgenommen sind Anlagen, die besonders effizient oder mit erneuerbaren Energien betrieben werden.
-3
-Der Regierungsrat regelt die Einzelheiten.
-1
-
-1/2009
 
 Bauten und
 Anlagen
@@ -171,37 +163,85 @@ Erweiterte
 Anforderungen
 an Neubauten
 
-Verbrauchsabhängige Heizund Warmwasserkostenabrechnung
+Verbrauchsabhängige Heiz- und
+Warmwasserkostenabrechnung
 
-Bedarfsnachweis
-für Kühlung oder
-Befeuchtung
+1) Fassung gemäss G vom 10. September 2008, in Kraft gesetzt auf den 1. Januar
+
+2009.
+
+2) Fassung gemäss G vom 27. Oktober 2010, in Kraft gesetzt auf den 6. Februar
+
+2011.
+
+2/2011
 
 3
 
 731.1
 
+Energienutzung - G
+
+2
+Bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr
+Nutzungseinheiten sind bei einer Gesamterneuerung des Heizungssystems
+oder des Warmwassersystems mit den Geräten zur Erfassung des individuellen Wärmeverbrauchs für Heizung beziehungsweise Warmwasser
+auszurüsten.
+3
+Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind pro
+Gebäude mit Geräten zur Erfassung des Wärmeverbrauchs für Heizung
+auszurüsten, wenn an einem oder mehreren Gebäuden mehr als 75 Prozent
+der Gebäudehülle saniert wird.
+4
+Die Kosten für den Wärmeverbrauch sind zum überwiegenden Teil
+anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
+5
+Der Regierungsrat regelt die Ausnahmen von der Ausrüstungs- und
+Abrechnungspflicht für Bauten und Gebäudegruppen mit geringer
+installierter Wärmeerzeugerleistung, hohem Anteil erneuerbarer Energie
+oder niedrigem spezifischen Energieverbrauch.
+
+Kühlung,
+Befeuchtung,
+Entfeuchtung
+
 Grenzwerte für
 den Elektrizitätsbedarf
 
-Beheizte
-Freiluftbäder
+§ 10 1)
+1
+Zur Kühlung, Befeuchtung oder Entfeuchtung von Räumen sind
+besonders effiziente Anlagen einzusetzen oder die Anlagen sind mit
+erneuerbarer Energie zu betreiben.
+2
+Der Regierungsrat regelt die Einzelheiten.
+§ 11 1)
+Neubauten sowie erhebliche Umbauten und Umnutzungen, welche
+Geschossflächen von insgesamt mehr als 1 000 Quadratmetern für Dienstleistungen, gewerbliche oder öffentliche Nutzungen enthalten, haben für
+diese Flächen die vom Regierungsrat für verbindlich erklärten Grenzwerte
+für den spezifischen Elektrizitätsbedarf für Beleuchtung, Lüftung und
+Kälte einzuhalten.
 
-Elektrizitätserzeugungsanlagen
-mit fossilen
-Brennstoffen
+1) Fassung gemäss G vom 27. Oktober 2010, in Kraft gesetzt auf den 6. Februar
 
-Optimierungsmassnahmen
-bei Grossverbrauchern
+2011.
 
 4
 
+2/2011
+
 Energienutzung - G
 
-§ 11
-Neubauten, welche Geschossflächen von insgesamt mehr als 2 000 Quadratmetern für Dienstleistungen, gewerbliche oder öffentliche Nutzungen
-enthalten, haben für diese Flächen die vom Regierungsrat für verbindlich
-erklärten Grenzwerte für den spezifischen Elektrizitätsbedarf für Beleuchtung, Lüftung und Kälte einzuhalten.
+§ 11a 1)
+1
+Ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung sind
+nicht zulässig, wenn sie:
+1. neu installiert werden,
+2. als Ersatz für ortsfeste Widerstandsheizungen mit Wasserverteilsystem vorgesehen sind oder
+3. als Zusatzheizung eingesetzt werden.
+2
+Sie sind zulässig, wenn sie im begrenzten Umfang als Notheizung oder
+in besonders energieeffizienten Gebäuden eingesetzt werden.
 § 12
 Der Bau neuer und die Sanierung bestehender beheizter Freiluftbäder
 sowie der Ersatz und die wesentliche Änderung der technischen Einrichtungen zu deren Beheizung sind nur zulässig, wenn sie mit erneuerbarer Energie oder mit nicht anderweitig nutzbarer Abwärme betrieben
@@ -210,13 +250,64 @@ werden.
 Elektrische Wärmepumpen dürfen eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
 1
 
-§ 13
+§ 12a 1)
 1
-Der Betrieb von Elektrizitätserzeugungsanlagen mit fossilen Brennstoffen ist nur zulässig, wenn die dabei entstehende Wärme fachgerecht
-und zum überwiegenden Teil genutzt wird.
+Ortsfeste Heizungen im Freien sind ausschliesslich mit erneuerbarer
+Energie oder nicht anders nutzbarer Abwärme zu betreiben.
+2
+Eine Ausnahme kann bewilligt werden, wenn:
+1. die Sicherheit von Personen und Sachen oder der Schutz technischer
+Einrichtungen den Betrieb einer Heizung im Freien erfordert,
+2. bauliche und betriebliche Massnahmen nicht ausführbar oder
+unverhältnismässig sind und
+3. die Heizung im Freien mit einer temperatur- und feuchteabhängigen
+Regelung ausgerüstet ist.
+§ 13 1)
+Werden Elektrizitätserzeugungsanlagen mit fossilen oder erneuerbaren
+Brennstoffen betrieben, ist die dabei entstehende Wärme fachgerecht und
+weitgehend zu nutzen.
 2
 Ausgenommen sind Anlagen, die keine Verbindung zum öffentlichen
-Verteilnetz haben oder Notstrom erzeugen.
+Elektrizitätsverteilnetz haben, Notstrom erzeugen oder für Probeläufe von
+höchstens 50 Stunden pro Jahr betrieben werden.
+1
+
+731.1
+
+Ortsfeste
+elektrische
+Widerstandsheizungen
+
+Beheizte
+Freiluftbäder
+
+Heizungen im
+Freien
+
+Elektrizitätserzeugungsanlagen
+
+1) Fassung gemäss G vom 27. Oktober 2010, in Kraft gesetzt auf den 6. Februar
+
+2011.
+
+2/2011
+
+5
+
+731.1
+
+Optimierungsmassnahmen
+bei Grossverbrauchern
+
+Gebäudeenergieausweis
+
+Auskunftspflicht
+
+Energieplanung
+der Gemeinden
+
+Energienutzung - G
+
 § 14
 1
 Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als
@@ -226,8 +317,36 @@ mehr als einer halben Gigawattstunde sind verpflichtet, ihren Energieverbrauch i
 Sie können von der Einhaltung energietechnischer Vorschriften entbunden werden, wenn sie sich individuell oder in einer Gruppe im Rahmen
 von Zielvereinbarungen zur Reduktion des CO2-Ausstosses oder zur
 effizienten Energienutzung verpflichten.
+§ 14a 1)
+Der Regierungsrat erlässt Vorschriften über die Angabe des Energieverbrauchs von Gebäuden (Gebäudeenergieausweis).
+§ 14b 1)
+1
+Die Politischen Gemeinden sowie die Energieversorgungsunternehmen,
+Energieproduzenten und grossen Energieverbraucher sind verpflichtet,
+den für den Vollzug dieses Gesetzes zuständigen Stellen die dazu
+erforderlichen Auskünfte zu erteilen.
+2
+Die Auskünfte umfassen qualitative und quantitative Informationen über
+die aktuellen und zukünftigen Energieflüsse, die Energieproduktion und
+die Verbraucher. Die Informationen dienen als Grundlage für die Energierichtplanung, die Energieplanung und die Optimierungsmassnahmen bei
+Grossverbrauchern.
+§ 14c 1)
+1
+Im Zusammenhang mit der Nutzung von Abwärme oder erneuerbaren
+Energien kann das Departement einzelne Politische Gemeinden oder die
+Politischen Gemeinden eines zusammenhängenden Energieversorgungsgebietes zur Erstellung einer Energieplanung verpflichten.
+2
+Bei einer Verpflichtung einer oder mehrerer Politischer Gemeinden setzt
+das Departement nach deren Anhörung Ziel, Art und Umfang der Planung,
+bei einer Verpflichtung mehrerer Politischer Gemeinden eines zusammenhängenden Versorgungsgebietes die Organisationsstruktur fest.
 
-1/2009
+1) Fassung gemäss G vom 27. Oktober 2010, in Kraft gesetzt auf den 6. Februar
+
+2011.
+
+6
+
+2/2011
 
 Energienutzung - G
 
@@ -282,9 +401,9 @@ Strafbestimmung
 
 1) 700
 
-1/2009
+2/2011
 
-5
+7
 
 731.1
 
@@ -316,6 +435,6 @@ Zeitpunkt in Kraft.
 
 1) Ausser Kraft gesetzt mit RRB vom 11. November 2008.
 
-6
+8
 
-1/2009
+2/2011
