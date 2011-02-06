@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 3 dicembre 1999"
 lang: "it"
-version: "2010-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20100319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20100319-it-pdf-a.pdf"
+version: "2011-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20110207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20110207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 19 marzo 2010)
+(Stato 7 febbraio 2011)
 
 Art. 1
 
@@ -202,7 +202,7 @@ approvazione.
 Sostanze che impoveriscono lo strato d’ozono.
 Emendamento al Prot. di Montreal del 3 dic. 1999
 
-Campo d'applicazione il 19 marzo 20104
+Campo d'applicazione il 7 febbraio 20114
 Stati partecipanti
 
 Ratifica
@@ -214,11 +214,13 @@ Afghanistan
 Albania
 Algeria
 Andorra
+Antigua e Barbuda
 Argentina
 Armenia
 Australia
 Austria
 Bahamas
+Bangladesh
 Barbados
 Belarus
 Belgio
@@ -236,26 +238,26 @@ Canada
 Ceca, Repubblica
 Centrafricana, Repubblica
 Cile
+Cina
+Hong Kong
+Macao
 Cipro
 Colombia
 Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
-Costa Rica
-Croazia
-Cuba
 
 17 giugno
 25 maggio
 6 agosto
 26 gennaio
+29 giugno
 28 agosto
 18 dicembre
 17 agosto
 23 settembre
 16 marzo
+24 agosto
 10 dicembre
 13 marzo
 6 aprile
@@ -273,16 +275,14 @@ Cuba
 9 maggio
 29 maggio
 3 maggio
+19 maggio
+19 maggio
+19 maggio
 2 settembre
 15 settembre
 2 dicembre
 19 ottobre
 23 marzo
-13 dicembre
-9 gennaio
-1° dicembre
-25 aprile
-12 settembre
 
 4
 
@@ -292,11 +292,13 @@ Entrata in vigore
 2006 A
 2007
 2009 A
+2010 A
 2006
 2008
 2005
 2004
 2005
+2010 A
 2002 A
 2007
 2006
@@ -314,26 +316,26 @@ Entrata in vigore
 2001
 2008
 2000
+2010
+2010
+2010
 2004
 2006 A
 2002 A
 2001 A
 2005 A
-2001 A
-2004
-2008
-2002
-2005
 
 15 settembre
 23 agosto
 4 novembre
 26 aprile
+27 settembre
 26 novembre
 18 marzo
 15 novembre
 22 dicembre
 14 giugno
+22 novembre
 10 marzo
 11 giugno
 5 luglio
@@ -351,26 +353,26 @@ Entrata in vigore
 25 febbraio
 27 agosto
 25 febbraio
+17 agosto
+17 agosto
+17 agosto
 1° dicembre
 14 dicembre
 2 marzo
 25 febbraio
 21 giugno
-13 marzo
-8 aprile
-1° marzo
-24 luglio
-11 dicembre
 
 2004
 2006
 2007
 2009
+2010
 2006
 2009
 2005
 2004
 2005
+2010
 2003
 2007
 2006
@@ -388,17 +390,17 @@ Entrata in vigore
 2002
 2008
 2002
+2010
+2010
+2010
 2004
 2006
 2003
-2002
-2005
-2002
-2004
-2009
 2002
 2005
 
+RU 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723,
+2010 1465 e 2011 831.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
 (http://www.dfae.admin.ch/trattati).
 
@@ -415,6 +417,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Nord)
+Corea (Sud)
+Costa Rica
+Croazia
+Cuba
 Danimarca
 Dominica
 Dominicana, Repubblica
@@ -453,10 +460,12 @@ Israele
 Italia
 Kirghizistan
 Kiribati
-Kuwait
-Laos
-Lettonia
 
+13 dicembre
+9 gennaio
+1° dicembre
+25 aprile
+12 settembre
 24 settembre
 7 marzo
 1° ottobre
@@ -495,14 +504,16 @@ Lettonia
 22 ottobre
 5 ottobre
 9 agosto
-30 luglio
-28 giugno
-9 luglio
 
 6
 
 Entrata in vigore
 
+2001 A
+2004
+2008
+2002
+2005
 2003
 2006 A
 2009
@@ -541,10 +552,12 @@ Entrata in vigore
 2004
 2005
 2004 A
-2007 A
-2006 A
-2004
 
+13 marzo
+8 aprile
+1° marzo
+24 luglio
+11 dicembre
 23 dicembre
 5 giugno
 30 dicembre
@@ -583,10 +596,12 @@ Entrata in vigore
 20 gennaio
 3 gennaio
 7 novembre
-28 ottobre
-26 settembre
-7 ottobre
 
+2002
+2004
+2009
+2002
+2005
 2003
 2006
 2009
@@ -625,9 +640,6 @@ Entrata in vigore
 2005
 2006
 2004
-2007
-2006
-2004
 
 0.814.021.4
 
@@ -641,6 +653,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kuwait
+Laos
+Lesotho
+Lettonia
 Libano
 Liberia
 Liechtenstein
@@ -660,6 +676,7 @@ Moldova
 Monaco
 Mongolia
 Montenegro
+Mozambico
 Namibia
 Nauru
 Niger
@@ -679,10 +696,11 @@ Portogallo
 Qatar
 Regno Unito
 Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
 
+30 luglio
+28 giugno
+15 aprile
+9 luglio
 21 novembre
 30 novembre
 23 dicembre
@@ -702,6 +720,7 @@ Saint Kitts e Nevis
 3 aprile
 24 giugno
 23 ottobre
+11 novembre
 1° ottobre
 10 settembre
 25 agosto
@@ -721,12 +740,13 @@ Saint Kitts e Nevis
 29 gennaio
 12 ottobre
 17 novembre
-7 gennaio
-14 dicembre
-8 gennaio
 
 Entrata in vigore
 
+2007 A
+2006 A
+2010 A
+2004
 2008 A
 2004 A
 2003
@@ -746,6 +766,7 @@ Entrata in vigore
 2003
 2008
 2006 S
+2010 A
 2007
 2004 A
 2005
@@ -765,10 +786,11 @@ Entrata in vigore
 2009
 2001
 2005
-2004 A
-2005
-2009
 
+28 ottobre
+26 settembre
+14 luglio
+7 ottobre
 19 febbraio
 28 febbraio
 22 marzo
@@ -788,6 +810,7 @@ Entrata in vigore
 2 luglio
 22 settembre
 3 giugno
+9 febbraio
 30 dicembre
 9 dicembre
 23 novembre
@@ -807,10 +830,11 @@ Entrata in vigore
 29 aprile
 25 febbraio
 15 febbraio
-6 aprile
-14 marzo
-8 aprile
 
+2007
+2006
+2010
+2004
 2009
 2005
 2004
@@ -830,6 +854,7 @@ Entrata in vigore
 2003
 2008
 2006
+2011
 2007
 2004
 2005
@@ -849,10 +874,6 @@ Entrata in vigore
 2009
 2002
 2006
-2004
-2006
-2009
-
 7
 
 0.814.021.4
@@ -866,6 +887,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ruanda
+Russia
+Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
@@ -906,8 +930,10 @@ Ungheria
 Unione europea
 Uruguay
 Uzbekistan
-Venezuela
 
+7 gennaio
+14 dicembre
+8 gennaio
 12 dicembre
 11 maggio
 4 ottobre
@@ -948,12 +974,14 @@ Venezuela
 25 marzo
 9 settembre
 31 ottobre
-22 dicembre
 
 8
 
 Entrata in vigore
 
+2004 A
+2005
+2009
 2001
 2009 A
 2001
@@ -994,8 +1022,10 @@ Entrata in vigore
 2002
 2003 A
 2006
-2006
 
+6 aprile
+14 marzo
+8 aprile
 12 marzo
 9 agosto
 25 febbraio
@@ -1036,8 +1066,10 @@ Entrata in vigore
 23 giugno
 8 dicembre
 29 gennaio
-22 marzo
 
+2004
+2006
+2009
 2002
 2009
 2002
@@ -1077,7 +1109,6 @@ Entrata in vigore
 2002
 2002
 2003
-2007
 2007
 
 0.814.021.4
@@ -1092,24 +1123,29 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Venezuela
 Vietnam
 Yemen
 Zambia
 
+22 dicembre
 3 dicembre
 13 ottobre
 11 ottobre
 
 Entrata in vigore
 
+2006
 2004
 2009 A
 2007 A
 
+22 marzo
 3 marzo
 11 gennaio
 9 gennaio
 
+2007
 2005
 2010
 2008
@@ -1117,8 +1153,8 @@ Entrata in vigore
 *
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Al Regno in Europa.
