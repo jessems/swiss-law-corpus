@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110201-it-pdf-a.pdf"
+version: "2011-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° febbraio 2011)
+del 7 dicembre 1998 (Stato 7 febbraio 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1250,7 +1250,7 @@ del 14 nov. 2007 (RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 
 3559), dal n. I dell’O del 6 mag. 2009 (RU 2009 2585), dai n. I delle O del DFE del 18
 giu. 2009 (RU 2009 3141), del 21 giu. 2010 (RU 2010 2851), dal n. I delle O del DFE
 del 23 nov. 2010 (RU 2010 5539), del 21 dic. 2010 (RU 2010 6393) e dal n. I dell'O
-dell'UFAG del 21 gen. 2011, in vigore dal 1° feb. 2011 (RU 2011 493).
+dell'UFAG del 21 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 493).
 
 19
 
@@ -5977,6 +5977,10 @@ Animali della specie suina
 9110
 9210
 
+04
+
+Contingente doganale n. 04
+
 76
 
 [1]
@@ -5997,26 +6001,26 @@ n. II cpv. 1 dell’O del 26 nov. 2003 (RU 2003 5397), il n. 5 dell’all. all�
 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e
 altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti
 i prodotti agricoli trasformati (RU 2005 503), il n. 5 dell’all. all’O del 1° mar. 2006
-concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito della soppressione della denaturazione di cereali panificabili (RU
-2006 867), il n. II 11 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995), il n. I cpv. 1
+concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti
+legislativi nell’ambito della soppressione della denaturazione di cereali panificabili
+(RU 2006 867), il n. II 11 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995), il n. I cpv. 1
 dell’O dell’8 nov. 2006 (RU 2006 4845), il n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007
 2327), il n. I dell’O del DFE del 17 ott. 2007 (RU 2007 4971), il n. III 2 dell’O
 dell’UFAG del 27 giu. 2007 (RU 2007 3417), il n. III cpv. 1 dell’O del 14 nov. 2007
 (RU 2007 6225), il n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008 3559), il n. II cpv. 1
-dell'O del 18 nov. 2009 (RU 2009 5871), il n. I dell'O dell'UFAG del 10 giu. 2010
-(RU 2010 2761) e il n. I dell'O del 18 ago. 2010, in vigore dal 1° set. 2010 (RU 2010
-3565).
+dell'O del 18 nov. 2009 (RU 2009 5871), il n. I delle O dell'UFAG del 18 ago. 2010
+(RU 2010 3565) e del 25 gen. 2011, in vigore dal 7 feb. 2011 (RU 2011 365).
 
 49
 
 916.01
 
-Agricoltura
-
 Numero del
 contingente
 doganale
 [1]
+
+Agricoltura
 
 Prodotto
 
@@ -6033,11 +6037,9 @@ doganale
 (pezzo)
 [1]
 
-04
 04.1
 04.2
 
-Contingente doganale n. 04
 ripartito come segue:
 Animali della specie ovina
 Animali della specie caprina
@@ -6122,7 +6124,13 @@ specie bovina
 05.2
 05.3
 
+05.4
+
 50
+
+Carne koscher di animali della specie
+
+0204. 1010
 
 22 500
 
@@ -6130,6 +6138,8 @@ specie bovina
 
 770
 295
+
+20
 
 916.01
 
@@ -6155,28 +6165,8 @@ doganale
 
 [1]
 
-05.4
-
-Carne koscher di animali della specie
 ovina
 
-20
-
-05.5
-
-Carne halal di animali della specie
-Bovina
-
-05.6
-
-Carne halal di animali della specie
-Ovina
-
-05.7
-
-Altre carni
-
-0204. 1010
 2110
 2210
 2310
@@ -6229,6 +6219,21 @@ Altre carni
 2011
 2091
 3011
+3091
+
+05.5
+
+Carne halal di animali della specie
+Bovina
+
+05.6
+
+Carne halal di animali della specie
+Ovina
+
+05.7
+
+Altre carni
 
 350
 
@@ -6262,7 +6267,6 @@ doganale
 
 [1]
 
-3091
 0204. 1010
 2110
 2210
@@ -6309,14 +6313,14 @@ di cui carne del cosiddetto US-Style-Beef: 0201. 2091
 0202. 2091
 3091
 [b] quantità minima
-di cui carne della specie bovina della
 0201. 1011
+di cui carne della specie bovina della
 qualità «high grade», conforme alle
 1091
 disposizioni dell’Ufficio federale
 2011
-delle voci seguenti:
 2091
+delle voci seguenti:
 3011
 3091
 0202. 1011
@@ -6873,8 +6877,8 @@ doganale
 
 [1] È possibile superare il quantitativo previsto dal contingente doganale
 
-7. Disciplinamento del mercato: patate, comprese patate da semina
-e prodotti a base di patate
+7. Disciplinamento del mercato: patate, comprese patate da semina e
+prodotti a base di patate
 Numero del contin- Prodotto
 gente doganale
 
@@ -6898,15 +6902,13 @@ Patate, comprese patate da semina
 
 14.1
 14.1.1
-14.1.2
+14.2
 
 81
-82
 
 Aumento temporaneo del contingente
-doganale per il 201081
-Aumento temporaneo del contingente
-doganale per il 201082
+doganale per il 201181
+Prodotti a base di patate
 
 0701.1010
 9010
@@ -6914,14 +6916,16 @@ doganale per il 201082
 
 18 250
 
-0701.9010
+0710.1010
+9021
+0712.9021
+1105.1011
 
-800
+4 000
 
-3 300
+5 000
 
-Valido dal 10 mag. 2010
-Valido dal 10 giu. 2010
+Valido dal 7 feb. 2011.
 
 57
 
@@ -6944,14 +6948,6 @@ Contingente doganale (tonnellate)
 
 [1]
 
-14.2
-
-Prodotti a base di patate
-
-0710.1010
-9021
-0712.9021
-1105.1011
 2011
 2001.9031
 2004.1012
@@ -6966,9 +6962,6 @@ Prodotti a base di patate
 2093
 9921
 9951
-
-4 000
-
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
 8. Disciplinamento del mercato: ortaggi e legumi
@@ -6993,6 +6986,8 @@ Ortaggi o legumi
 0702.
 
 0703.
+
+0704.
 
 58
 
@@ -7025,6 +7020,11 @@ doganale
 1071
 9010
 9011
+9020
+9021
+9090
+1010
+1011
 
 166.076
 [2]
@@ -7047,8 +7047,6 @@ di tariffa
 
 [1]
 
-0704.
-
 0705.
 
 Contingente
@@ -7056,11 +7054,6 @@ doganale
 (tonnellate)
 [1]
 
-9020
-9021
-9090
-1010
-1011
 1020
 1021
 1090
@@ -7111,6 +7104,11 @@ doganale
 2921
 2930
 2931
+2940
+2941
+2950
+2951
+2960
 
 59
 
@@ -7147,11 +7145,6 @@ doganale
 (tonnellate)
 [1]
 
-2940
-2941
-2950
-2951
-2960
 2961
 2970
 2971
@@ -7202,6 +7195,11 @@ doganale
 2011
 2090
 3010
+3011
+4010
+4011
+4020
+4021
 
 916.01
 
@@ -7226,11 +7224,6 @@ doganale
 (tonnellate)
 [1]
 
-3011
-4010
-4011
-4020
-4021
 4090
 4091
 6011
@@ -7674,7 +7667,7 @@ Caseina
 
 Agricoltura
 
-Allegato 4a83
+Allegato 4a82
 (art. 22a e 22 b–22g)
 
 Prodotti che soggiacciono a prescrizioni specifiche
@@ -7733,7 +7726,7 @@ Voce di tariffa
 
 9110
 
-83
+82
 
 66
 
@@ -9594,7 +9587,7 @@ Designazione della merce
 
 Agricoltura
 
-Allegato 4b84
+Allegato 4b83
 (art. 22e)
 
 Liberazione del contingente doganale dei cereali panificabili
@@ -9612,7 +9605,7 @@ Periodo per l’importazione all’aliquota di dazio
 5 luglio – 31 dicembre
 4 ottobre – 31 dicembre
 
-84
+83
 
 86
 
@@ -9622,7 +9615,7 @@ n. I cpv. 2 dell’O dell’UFAG del 22 feb. 2010, in vigore dal 1° mar. 2010 (
 Importazione di prodotti agricoli
 
 916.01
-Allegato 585
+Allegato 584
 (art. 26)
 
 Eccezioni all’obbligo del permesso generale d’importazione per
@@ -9656,7 +9649,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o con aggiunta di anidride carbonica
 Vino naturale bianco e rosso
 
-85
+84
 
 Quantitativo
 massimo
@@ -9691,7 +9684,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 686
+Allegato 685
 (art. 26)
 
 Importazioni di merci nel traffico viaggiatori non computate
@@ -9727,7 +9720,7 @@ sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età superiore ai
 17 anni
 
-86
+85
 
 88
 
@@ -9753,7 +9746,7 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 16 mag. 2007 (RU 2007 2327).
 
 Importazione di prodotti agricoli
 
-Allegato 787
+Allegato 786
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -9770,7 +9763,7 @@ f.
 g.
 h.
 
-87
+86
 
 Tassa per lotto di
 merci soggetto a
@@ -9807,7 +9800,7 @@ Nuovo testo giusta il n. III cpv. 2 dell’O del 14 nov. 2007, in vigore dal 1°
 
 Agricoltura
 
-Allegato 888
+Allegato 887
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -9832,7 +9825,7 @@ Voce di tariffa
 1517. 9062
 1517. 9067
 
-88
+87
 
 90
 
