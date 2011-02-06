@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2010-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20100319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20100319-fr-pdf-a.pdf"
+version: "2011-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20110207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20110207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 19 mars 2010)
+(Etat le 7 février 2011)
 
 Art. 1
 
@@ -193,7 +193,7 @@ RO 2004 1567
 
 Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application le 19 mars 20105
+Champ d’application le 7 février 20115
 Etats parties
 
 Ratification
@@ -205,11 +205,13 @@ Albanie
 Algérie
 Allemagne
 Andorre
+Antigua-et-Barbuda
 Argentine
 Arménie
 Australie
 Autriche
 Bahamas
+Bangladesh
 Barbade
 Bélarus
 Belgique
@@ -225,19 +227,15 @@ Cambodge
 Cameroun
 Canada
 Chili
+Chine
+Hong Kong
+Macao
 Chypre
 Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
-Corée (Sud)
-Costa Rica
-Croatie
-Cuba
-Danemark
-Dominique
-Egypte
 
 17 juin
 11 novembre
@@ -245,11 +243,13 @@ Egypte
 6 août
 28 octobre
 26 janvier
+29 juin
 28 août
 18 décembre
 17 août
 23 septembre
 16 mars
+24 août
 10 décembre
 13 mars
 6 avril
@@ -265,19 +265,15 @@ Egypte
 21 août
 9 février
 3 mai
+19 mai
+19 mai
+19 mai
 2 septembre
 15 septembre
 2 décembre
 19 octobre
 23 mars
 13 décembre
-9 janvier
-1er décembre
-25 avril
-12 septembre
-24 septembre
-7 mars
-6 mars
 
 5
 
@@ -289,11 +285,13 @@ Entrée en vigueur
 2007
 2002
 2009 A
+2010 A
 2006
 2008
 2005
 2004
 2005
+2010 A
 2002 A
 2007
 2006
@@ -309,19 +307,15 @@ Entrée en vigueur
 2009
 2001
 2000
+2010
+2010
+2010
 2004
 2006 A
 2002 A
 2001 A
 2005 A
 2001 A
-2004
-2008
-2002
-2005
-2003
-2006 A
-2009
 
 15 septembre 2004
 9 février
@@ -333,6 +327,7 @@ Entrée en vigueur
 2003
 26 avril
 2009
+27 septembre 2010
 26 novembre 2006
 18 mars
 2009
@@ -340,6 +335,7 @@ Entrée en vigueur
 22 décembre 2004
 14 juin
 2005
+22 novembre 2010
 10 mars
 2003
 11 juin
@@ -367,6 +363,12 @@ Entrée en vigueur
 2002
 25 février
 2002
+17 août
+2010
+17 août
+2010
+17 août
+2010
 1er décembre 2004
 14 décembre 2006
 2 mars
@@ -377,19 +379,9 @@ Entrée en vigueur
 2005
 13 mars
 2002
-8 avril
-2004
-1er mars
-2009
-24 juillet
-2002
-11 décembre 2005
-23 décembre 2003
-5 juin
-2006
-4 juin
-2009
 
+RO 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723,
+2010 1465 et 2011 831.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -404,6 +396,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Corée (Sud)
+Costa Rica
+Croatie
+Cuba
+Danemark
+Dominique
+Egypte
 El Salvador
 Emirats arabes unis
 Erythrée
@@ -441,15 +440,15 @@ Kirghizistan
 Kiribati
 Koweït
 Laos
-Lettonie
-Liban
-Libéria
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Madagascar
+Lesotho
 
+9 janvier
+1er décembre
+25 avril
+12 septembre
+24 septembre
+7 mars
+6 mars
 13 novembre
 16 février
 5 juillet
@@ -487,19 +486,19 @@ Madagascar
 9 août
 30 juillet
 28 juin
-9 juillet
-21 novembre
-30 novembre
-23 décembre
-17 mars
-22 janvier
-23 mai
-16 janvier
+15 avril
 
 6
 
 Entrée en vigueur
 
+2004
+2008
+2002
+2005
+2003
+2006 A
+2009
 2007 A
 2005 A
 2005 A
@@ -537,15 +536,15 @@ Entrée en vigueur
 2004 A
 2007 A
 2006 A
-2004
-2008 A
-2004 A
-2003
-2004
-2001
-2002 A
-2002 A
+2010 A
 
+8 avril
+1er mars
+24 juillet
+11 décembre
+23 décembre
+5 juin
+4 juin
 11 février
 17 mai
 3 octobre
@@ -583,15 +582,15 @@ Entrée en vigueur
 7 novembre
 28 octobre
 26 septembre
-7 octobre
-19 février
-28 février
-22 mars
-15 juin
-25 février
-21 août
-16 avril
+14 juillet
 
+2004
+2009
+2002
+2005
+2003
+2006
+2009
 2008
 2005
 2005
@@ -629,14 +628,7 @@ Entrée en vigueur
 2004
 2007
 2006
-2004
-2009
-2005
-2004
-2004
-2002
-2002
-2002
+2010
 
 0.814.021.4
 
@@ -647,6 +639,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lettonie
+Liban
+Libéria
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
 Malaisie
 Malawi
 Maldives
@@ -659,6 +659,7 @@ Moldova
 Monaco
 Mongolie
 Monténégro
+Mozambique
 Namibie
 Nauru
 Niger
@@ -682,16 +683,15 @@ Qatar
 République centrafricaine
 République dominicaine
 République tchèque
-Roumanie
-Royaume-Uni
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Siège*
-Saint-Vincent-et-les Grenadines
 
+9 juillet
+21 novembre
+30 novembre
+23 décembre
+17 mars
+22 janvier
+23 mai
+16 janvier
 26 octobre
 27 février
 3 septembre
@@ -704,6 +704,7 @@ Saint-Vincent-et-les Grenadines
 3 avril
 24 juin
 23 octobre
+11 novembre
 1er octobre
 10 septembre
 25 août
@@ -727,18 +728,17 @@ Saint-Vincent-et-les Grenadines
 29 mai
 1er octobre
 9 mai
-17 novembre
-12 octobre
-14 décembre
-7 janvier
-12 décembre
-8 janvier
-23 avril
-5 mai
-11 mai
 
 Entrée en vigueur
 
+2004
+2008 A
+2004 A
+2003
+2004
+2001
+2002 A
+2002 A
 2001
 2009
 2002 A
@@ -751,6 +751,7 @@ Entrée en vigueur
 2003
 2008
 2006 S
+2010 A
 2007
 2004 A
 2005
@@ -774,16 +775,23 @@ Entrée en vigueur
 2008
 2009
 2001
-2005
-2001
-2005
-2004 A
-2001
-2009
-2009 A
-2008 A
-2009 A
 
+7 octobre
+2004
+19 février
+2009
+28 février
+2005
+22 mars
+2004
+15 juin
+2004
+25 février
+2002
+21 août
+2002
+16 avril
+2002
 25 février
 2002
 28 mai
@@ -805,6 +813,8 @@ Entrée en vigueur
 22 septembre 2008
 3 juin
 2006
+9 février
+2011
 30 décembre 2007
 9 décembre 2004
 23 novembre 2005
@@ -846,24 +856,6 @@ Entrée en vigueur
 30 décembre 2009
 25 février
 2002
-15 février
-2006
-25 février
-2002
-14 mars
-2006
-6 avril
-2004
-12 mars
-2002
-8 avril
-2009
-22 juillet
-2009
-3 août
-2008
-9 août
-2009
 7
 
 0.814.021.4
@@ -875,6 +867,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Roumanie
+Royaume-Uni
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -907,9 +908,16 @@ Union européenne
 Uruguay
 Venezuela
 Vietnam
-Yémen
-Zambie
 
+17 novembre
+12 octobre
+14 décembre
+7 janvier
+12 décembre
+8 janvier
+23 avril
+5 mai
+11 mai
 4 octobre
 19 novembre
 8 octobre
@@ -942,17 +950,20 @@ Zambie
 9 septembre
 22 décembre
 3 décembre
-13 octobre
-11 octobre
-
-*
-
-a
 
 8
 
 Entrée en vigueur
 
+2005
+2001
+2005
+2004 A
+2001
+2009
+2009 A
+2008 A
+2009 A
 2001
 2001 A
 2003
@@ -985,9 +996,16 @@ Entrée en vigueur
 2003 A
 2006
 2004
-2009 A
-2007 A
 
+15 février
+25 février
+14 mars
+6 avril
+12 mars
+8 avril
+22 juillet
+3 août
+9 août
 25 février
 25 février
 6 janvier
@@ -1020,8 +1038,78 @@ Entrée en vigueur
 8 décembre
 22 mars
 3 mars
+
+2006
+2002
+2006
+2004
+2002
+2009
+2009
+2008
+2009
+2002
+2002
+2004
+2005
+2002
+2002
+2007
+2002
+2003
+2002
+2004
+2003
+2002
+2002
+2006
+2006
+2009
+2003
+2007
+2009
+2002
+2004
+2004
+2005
+2008
+2004
+2005
+2007
+2002
+2003
+2007
+2005
+
+0.814.021.4
+
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Yémen
+Zambie
+
+13 octobre
+11 octobre
+
+*
+
+a
+
+Entrée en vigueur
+
+2009 A
+2007 A
+
 11 janvier
 9 janvier
+
+2010
+2008
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -1030,37 +1118,10 @@ http://treaties.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
-2002
-2002
-2004
-2005
-2002
-2002
-2007
-2002
-2003
-2002
-2004
-2003
-2002
-2002
-2006
-2006
-2009
-2003
-2007
-2009
-2002
-2004
-2004
-2005
-2008
-2004
-2005
-2007
-2002
-2003
-2007
-2005
-2010
-2008
+9
+
+0.814.021.4
+
+10
+
+Protection de l'équilibre écologique
