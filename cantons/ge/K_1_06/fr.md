@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06"
 title: "Loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2010-07-06"
-source: "https://www.lexfind.ch/tolv/179671/fr"
+version: "2011-02-08"
+source: "https://www.lexfind.ch/tolv/179672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31845"
 format: "pdf"
 ---
@@ -112,8 +112,9 @@ des établissements publics médicaux ou des cliniques privées, respectivement 
 Art. 14 Prestations de maintien à domicile
 Le maintien à domicile des personnes est assuré :
 a) par l'action du médecin traitant ou d'un médecin désigné par lui;
-b) par les prestations des organisations publiques ou privées d'aide et de soins à domicile;
-c) par les prestations des structures intermédiaires, publiques ou privées.
+b) par les prestations fournies par les infirmières et les infirmiers pratiquant à titre indépendant; (2)
+c) par les prestations des organisations publiques ou privées d'aide et de soins à domicile; (2)
+d) par les prestations des structures intermédiaires, publiques ou privées. (2)
 Art. 15 Bénéficiaires
 Les prestations favorisant le maintien à domicile s'adressent à des personnes de tout âge dont l'état de santé, physique ou mental, exige des diagnostics, des soins, des contrôles ou
 des aides temporaires ou durables ainsi qu'à des familles momentanément en difficulté.
@@ -155,17 +156,18 @@ b) les assureurs-maladies;
 c) les indemnités et les aides financières;
 d) les dons et les legs.
 Art. 22 Utilité publique
-Poursuivent un but d'utilité publique les organisations privées d'aide et de soins à domicile et les structures intermédiaires privées qui :
+Poursuivent un but d'utilité publique les organisations privées d'aide et de soins à domicile, les structures intermédiaires privées et les infirmières et infirmiers pratiquant à titre
+indépendant qui : (2)
 a) correspondent aux besoins de la planification sanitaire cantonale;
 b) font partie du réseau de soins;
-c) sont autorisées en qualité d'institution de santé au sens de la loi sur la santé, du 7 avril 2006;
-d) appliquent les tarifs des prestations de maintien à domicile approuvés par le Conseil d'Etat;
+c) sont autorisées en qualité de professionnels de la santé ou d'institution de santé au sens de la loi sur la santé, du 7 avril 2006; (2)
+d) appliquent les tarifs des prestations de maintien à domicile approuvés ou fixés par le Conseil d'Etat; (2)
 e) poursuivent une politique salariale conforme aux conventions collectives, ou, à défaut, répondent aux normes appliquées dans le canton aux professions concernées;
 f) consacrent une part prépondérante de leur activité au maintien à domicile;
-g) offrent à leur personnel une formation continue et permanente adéquate.
-Art. 23 Aides et indemnités financières
-Des indemnités ou des aides financières peuvent être accordées par l'Etat aux organisations d'aide et de soins à domicile ainsi qu'aux structures intermédiaires poursuivant un but
-d'utilité publique, aux conditions prévues par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+g) suivent ou offrent à leur personnel une formation continue et permanente adéquate. (2)
+Art. 23(2) Aides et indemnités financières
+Des indemnités ou des aides financières peuvent être accordées par l'Etat aux organisations d'aide et de soins à domicile, aux infirmières et infirmiers pratiquant à titre indépendant,
+ainsi qu'aux structures intermédiaires poursuivant un but d'utilité publique, aux conditions prévues par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
 Titre V Dispositions finales et transitoires
 Art. 24 Dispositions d'application
@@ -175,11 +177,11 @@ Art. 25 Evaluation
 2 Le Conseil d’Etat décide si une évaluation ultérieure est nécessaire.
 3 Le Conseil d'Etat remet au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 Art. 26 Clause abrogatoire
+
 Les lois suivantes sont abrogées :
 a) la loi sur l'aide à domicile, du 16 février 1992;
 b) la loi sur les centres d'action sociale et de santé, du 21 septembre 2001.
 Art. 27 Entrée en vigueur
-
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Art. 28 Dispositions transitoires
 1 Le département chargé de la santé dispose d'un délai de 2 ans dès l'entrée en vigueur de la présente loi pour mettre en œuvre le dispositif d'accès aux soins.
@@ -202,8 +204,12 @@ Entrée en vigueur
 01.02.2010
 
 06.05.2010
+19.11.2010
 
 06.07.2010
+08.02.2011
 
-Modification :
+Modifications :
 1. n. : 28/2
+2. n. : (d. : 14/b-c >> 14/c-d) 14/b;
+n.t. : 22 phr. 1, 22/c, 22/d, 22/g, 23
