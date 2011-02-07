@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2010-07-04"
-source: "https://www.lexfind.ch/tolv/123314/it"
+version: "2011-02-08"
+source: "https://www.lexfind.ch/tolv/123317/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -284,9 +284,8 @@ Divisioni/Cancelleria
 
 NO
 
-decisione sull’autorizzazione a
-rappresentare lo Stato in cause civili, ai
-sensi dell'articolo 64 a cpv. 4 CPC
+decisione sull'autorizzazione a
+rappresentare lo Stato nelle cause civili
 
 CdS
 
@@ -1088,10 +1087,10 @@ L
 
 27
 
-richiesta di autorizzazione alla Camera dei CdS
-ricorsi penali per la consultazione di atti di
-inchieste penali relative a dipendenti dello
-Stato
+presentazione di autorizzazione ispezione CdS
+e estrazione copie di atti di procedimenti
+penali concernenti dipendenti dello Stato
+(art. 99 e 101 Codice di procedura penale)
 
 SRU
 
@@ -2358,6 +2357,41 @@ DECS
 NO
 
 DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ (DSS)
+VOLUME 2
+L
+
+2.5.4.1.4
+
+4
+
+L
+
+2.5.4.1.4
+
+4
+
+la responsabilità per l’assunzione, la
+gestione e la firma di tutti i rapporti
+contrattuali di lavoro con il personale di
+pulizia
+la responsabilità per l’as​sunzione, la
+gestione e la firma di tutti i rapporti
+contrattuali di lavoro con gli stagiaires
+della struttura dell’Organizzazione sociopsichiatrica cantonale
+
+SL/SRU
+
+Sezione della logistica/
+NO
+Sezione delle risorse umane
+
+SRU
+
+Organizzazione
+sociopsichiatrica cantonale
+
+NO
+
 VOLUME 6
 L
 
@@ -2584,6 +2618,10 @@ vigilanza sanitaria
 
 NO
 
+DSS
+
+DSS
+
 L
 
 6.1.1.1
@@ -2639,10 +2677,6 @@ Sezione sanitaria, salvo i NO
 casi di particolare gravità,
 di competenza del
 Ministero pubblico
-
-DSS
-
-DSS
 
 L
 
@@ -3027,11 +3061,11 @@ L
 
 autorizzazione per supplenze.
 
-DSS
-
 Ufficio di sanità
 
 NO
+
+DSS
 
 L
 
@@ -3167,10 +3201,6 @@ L
 
 85 cpv. 1
 
-autorizzazioni laboratori analisi
-sanitarie.
-revoca dell’autorizzazione.
-
 DSS
 
 Ufficio di sanità
@@ -3182,6 +3212,10 @@ L
 6.1.1.1
 
 85 cpv. 4
+
+autorizzazioni laboratori analisi
+sanitarie.
+revoca dell’autorizzazione.
 
 CdS
 
@@ -3277,6 +3311,12 @@ Farmacista cantonale
 
 NO
 
+autorizzazione a fabbricare
+CdS
+medicamenti secondo la formula
+magistralis, la formula officinalis o una
+propria formula.
+
 L
 
 6.1.1.1
@@ -3331,12 +3371,6 @@ Farmacista cantonale;
 Ufficio di sanità
 
 NO
-
-autorizzazione a fabbricare
-CdS
-medicamenti secondo la formula
-magistralis, la formula officinalis o una
-propria formula.
 
 L
 
@@ -3478,6 +3512,13 @@ Ufficio sanità
 
 NO
 
+CdS
+
+Sezione sanitaria, salvo i NO
+casi di particolare gravità,
+di competenza del
+Ministero pubblico
+
 L
 
 6.1.3.3
@@ -3533,24 +3574,12 @@ Ufficio esazione e condoni NO
 
 L
 
+6.4.2.1
+
 10 cpv. 2
 
 sussidi alle Associazioni che svolgono CdS
 delle attività di aiuto ai genitori.
-
-6.4.2.1
-
-CdS
-
-Istituto
-cantonale
-di anatomia
-patologica
-
-Sezione sanitaria, salvo i NO
-casi di particolare gravità,
-di competenza del
-Ministero pubblico
 
 Sezione istituti e aiuto
 domiciliare
@@ -3633,6 +3662,11 @@ restituzione sussidi.
 Ufficio dell’abitazione
 
 NO
+
+Istituto
+cantonale
+di anatomia
+patologica
 
 CdS
 
@@ -3787,6 +3821,15 @@ DI
 2e3
 10 cpv. 4 istituzione delle formazioni specialistiche CdS
 
+Ufficiale e caposervizio fino NO
+a
+fr. 10'000.–
+Comandante fino a fr.
+30'000.–
+Dipartimento oltre
+SMPP
+NO
+
 L
 
 1.5.4.1
@@ -3807,14 +3850,6 @@ L
 
 L
 
-Ufficiale e caposervizio fino NO
-a
-fr. 10'000.–
-Comandante fino a fr.
-30'000.–
-Dipartimento oltre
-SMPP
-NO
 SMPP
 
 NO
@@ -4067,9 +4102,6 @@ SMPP
 
 NO
 
-adozione dei provvedimenti a spese del
-proprietario
-
 R
 
 1.5.4.3
@@ -4266,20 +4298,34 @@ R
 
 30
 
-autorizzazione all’impiego dei contributi
-sostitutivi
-
 DI
 
 SMPP
 
 NO
 
+adozione dei provvedimenti a spese del
+proprietario
+
+approvazioni in materia di costruzioni
+protette in edifici privati
+
+autorizzazione all’impiego dei contributi
+sostitutivi
+
 R
 
 1.5.4.3
 
 31
+
+R
+
+1.5.4.3
+
+R
+
+1.5.4.3
 
 definizione delle priorità di impiego dei
 contributi sostitutivi
@@ -4289,10 +4335,6 @@ DI
 SMPP
 
 NO
-
-R
-
-1.5.4.3
 
 34 cpv. 1 adozione dei provvedimenti a spese
 e2
@@ -4304,10 +4346,6 @@ SMPP
 
 NO
 
-R
-
-1.5.4.3
-
 35 cpv. 1 adozione dei provvedimenti a spese del
 e2
 privato inadempiente
@@ -4317,9 +4355,6 @@ DI
 SMPP
 
 NO
-
-approvazioni in materia di costruzioni
-protette in edifici privati
 
 VOLUME 2
 L
@@ -4649,14 +4684,12 @@ L
 101 cpv.
 3
 
+concessione proroga per la mancata
+conferma dei dipendenti patriziali
+
 DI
 
 Sezione enti locali
-
-ratifica regolamenti delle aziende
-
-concessione proroga per la mancata
-conferma dei dipendenti patriziali
 
 NO
 
@@ -4669,17 +4702,17 @@ L
 ratifica approvazione, modifica e
 abrogazione regolamenti patriziali
 
-L
-
-2.2.1.1
-
-143
-
 CdS
 
 Sezione enti locali
 
 NO
+
+L
+
+2.2.1.1
+
+143
 
 ratifica risoluzioni assemblee e consiglio DI
 patriziali concernenti prestiti o apertura di
@@ -4688,6 +4721,8 @@ crediti
 Sezione enti locali
 
 NO
+
+ratifica regolamenti delle aziende
 
 VOLUME 3
 L
@@ -4735,12 +4770,16 @@ L
 
 3.3.3.4
 
-25 cpv. 1 concessione pagamento rateale multe
+9
+
+condono multe inflitte da autorità
 amministrative
 
-DI
+CdS
 
-Ufficio esazione e condoni NO
+Divisione della giustizia
+
+NO
 
 VOLUME 4
 L
@@ -4815,8 +4854,10 @@ L
 
 59
 
-pubblicazione procedura di epurazione dei CdS
-diritti reali preesistenti
+pubblicazione procedura di epurazione
+dei diritti reali preesistenti
+
+CdS
 
 Divisione della giustizia
 
@@ -4845,31 +4886,41 @@ L
 
 autorità che infligge la multa
 
-DI
-
-Divisione della giustizia
-
-NO
-
 L
 
 4.1.9.1
 
 2
 
-CdS
+L
 
-Divisione della giustizia
-
-NO
+4.2.1.1
 
 L
 
 4.2.1.1
 
+1 cpv. 2
+let. a
+9, 10
+
 DI
 
-4.2.1.1
+Divisione della giustizia
+
+NO
+
+applicazione della legge sul credito al consumo CdS
+
+Divisione della giustizia
+
+NO
+
+ordine esecuzione pena o misura
+
+DI
+
+NO
 
 trasferimenti per espiazione pene o misure
 
@@ -4879,18 +4930,6 @@ Sez. esecuzione pene e
 misure
 Sez. esecuzione pene e
 misure
-
-NO
-
-L
-
-1 cpv. 2
-let. a
-9, 10
-
-applicazione della legge sul credito al
-consumo
-ordine esecuzione pena o misura
 
 conferimento del diritto di espropriazione CdS
 
@@ -4902,7 +4941,20 @@ approvazione del regolamento organico
 speciale per i consorzi di sistemazione
 delle acque, ecc.
 
+CdS
+
 Sezione degli enti locali
+
+NO
+
+applicazione delle norme federali in
+materia d’indicazione dei prezzi
+
+CdS
+
+Sezione della popolazione,
+Ufficio del commercio e dei
+passaporti
 
 NO
 
@@ -4923,24 +4975,11 @@ L
 25
 
 VOLUME 11
-
-CdS
-
 L
 
 11.4.1.1
 
 2
-
-applicazione delle norme federali in
-materia d’indicazione dei prezzi
-
-CdS
-
-Sezione della popolazione,
-Ufficio dei permessi
-
-NO
 
 DIPARTIMENTO DEL TERRITORIO (DT)
 VOLUME 2
@@ -5167,13 +5206,13 @@ L
 
 42
 
+sospensione dei lavori
+
 DT
 
 Servizi generali
 
 NO
-
-sospensione dei lavori
 
 R
 
@@ -5617,8 +5656,6 @@ arginatura
 
 CdS
 
-DA/DC fino a fr. 100’000.– NO
-
 L
 
 8.5.1.1
@@ -5653,10 +5690,9 @@ L
 
 8.5.1.1
 
-34 cpv. 4 rilascio del permesso per l’uso di trappole DT
-a trabocchetto nelle immediate adiacenze
-di stabili per la cattura d’animali selvatici
-non protetti
+L
+
+DA/DC fino a fr. 100’000.– NO
 
 Ufficio caccia e pesca
 
@@ -5679,13 +5715,14 @@ DA
 
 NO
 
+34 cpv. 4 rilascio del permesso per l’uso di trappole DT
+a trabocchetto nelle immediate adiacenze
+di stabili per la cattura d’animali selvatici
+non protetti
+
 Ufficio caccia e pesca
 
 NO
-
-CdS
-
-L
 
 8.5.1.1
 
@@ -5739,20 +5776,23 @@ L
 
 8.5.1.1
 
-L
-
-8.5.1.1
-
 40 cpv. 1 concessione contributi e sussidi dal fondo DT
 lett. a, d, d’intervento
 e
-41 e seg. ammonimenti o multe in materia di caccia DT
-sino a fr. 20’000.–
 
 Ufficio caccia e pesca fino NO
 a fr. 10’000.– DA sino a fr.
 50’000.–
+
+L
+
+8.5.1.1
+
+41 e seg. ammonimenti o multe in materia di caccia DT
+sino a fr. 20’000.–
+
 DA
+
 NO
 
 L
@@ -5766,6 +5806,8 @@ procedura contravvenzionale
 Ufficio caccia e pesca
 
 NO
+
+CdS
 
 DT
 
@@ -5846,6 +5888,8 @@ depurazione acque
 
 NO
 
+DT
+
 L
 
 9.1.1.2
@@ -5856,16 +5900,24 @@ segg.
 autorizzazione preventiva a costruire
 impianti di fognatura
 
-Sezione protezione aria
-acqua e suolo
-
-NO
-
 L
 
 9.1.1.2
 
 45-50
+
+L
+
+9.1.1.2
+
+L
+
+DT
+
+Sezione protezione aria
+acqua e suolo
+
+NO
 
 ordini di allacciamento alla rete delle
 Dipartimento
@@ -5877,10 +5929,6 @@ Sezione protezione aria
 acqua e suolo
 
 NO
-
-L
-
-9.1.1.2
 
 53
 
@@ -5904,8 +5952,6 @@ equiparabili ad un PGS
 
 NO
 
-L
-
 9.1.1.2
 
 58-73
@@ -5919,10 +5965,6 @@ DT
 DA
 
 SI
-
-DT
-
-DT
 
 L
 
@@ -6364,19 +6406,27 @@ L
 
 32
 
-espropriazione di beni immobili protetti CdS
-e relative rappresentanze processuali
-
 SAI fino a fr. 50’000.–
 SG fino a fr. 100’000.–
 
 NO
+
+espropriazione di beni immobili protetti CdS
+e relative rappresentanze processuali
 
 L
 
 9.3.2.1
 
 8, 9, 10
+
+L
+
+9.3.2.1
+
+L
+
+L
 
 concessione di sussidi per opere di
 CdS
@@ -6388,10 +6438,6 @@ DSTM fino a fr. 100’000.–
 
 NO
 
-L
-
-9.3.2.1
-
 12 cpv. 1 iscrizione a registro fondiario della
 CdS
 menzione di obbligo di restituzione dei
@@ -6400,8 +6446,6 @@ sussidi
 Ufficio dei beni culturali
 
 NO
-
-L
 
 9.3.2.1
 
@@ -6414,8 +6458,6 @@ sussidi
 Ufficio dei beni culturali
 
 NO
-
-L
 
 9.3.2.1
 
@@ -6439,13 +6481,13 @@ Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU
 208; BU 2001, 209; BU 2001, 215; BU 2001, 319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110;
 BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112; BU 2003, 145; BU
 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU
-
 2005, 44; BU 2005, 45; BU 2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005,
 452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211; BU 2006, 259; BU 2006, 308; BU 2006, 429;
 BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; B U 2007, 616; BU 2008, 205; BU
 2008, 703; BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU 2009,
-377; BU 2009, 459; BU 2010, 21; BU 2010, 155; BU 2010, 187; BU 2010, 190; BU 2010, 196.
-L’allegato è aggiornato al 4 giugno 2010.
+377; BU 2009, 459; BU 2010, 21; BU 2010, 155; BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010,
+502; BU 2011, 73; BU 2011, 101.
+L’allegato è aggiornato all’11 febbraio 2011.
 
 [1]
 [2]
