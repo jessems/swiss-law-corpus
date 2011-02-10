@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.110"
 title: "Regolamento di applicazione della Legge sulle commesse pubbliche (LCPubb) del 20 febbraio 2001 e del Concordato intercantonale sugli appalti pubblici (CIAP) del 15 marzo 2001"
 lang: "it"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/125329/it"
+version: "2011-02-11"
+source: "https://www.lexfind.ch/tolv/125332/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22459"
 format: "pdf"
 ---
@@ -950,9 +950,15 @@ Il Consiglio di Stato esercita la funzione di autorità di vigilanza per il tram
 sussidiati e appalti del Dipartimento del territorio.
 
 Sanzioni
+1
 Art. 62
 Le sanzioni previste dall’art. 45 della LCPubb sono pure applicabili per le commesse sottoposte
 ai trattati internazionali.
+2
+Le decisioni di esclusione ai sensi dell’art. 45 LCPubb sono comunicate ai committenti assoggettati alla
+LCPubb tramite pubblicazione sul Foglio uﬃciale e/o sul sito internet dell’Uﬃcio dei lavori sussidiati e degli
+[8]
+appalti.
 Capitolo X
 Norme finali
 Statistica
@@ -987,7 +993,7 @@ c) il Paese d’origine della prestazione;
 d) la disposizione del capoverso 1 secondo cui la commessa è stata aggiudicata mediante incarico diretto.
 Pubblicazione della lista delle commesse
 del Cantone
-[8] 1
+[9] 1
 Art. 64a
 La lista delle commesse pubbliche a invito o incarico con importi superiori a fr. 5000.-- ai sensi
 dell’art. 7 cpv. 3 LCPubb contiene i dati seguenti:
@@ -1017,8 +1023,10 @@ Art. 65
 Entrata in vigore
 Art. 66
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-[9]
+
 entra immediatamente in vigore.
+
+[10]
 
 Pubblicato nel BU 2006, 326.
 
@@ -1090,16 +1098,16 @@ L’avviso di concorso deve contenere le seguenti informazioni:
 (i testi in grassetto sono da riprendere senza modiﬁche, le indicazioni in corsivo sono obbligatoriamente da
 elencare solo quando sono condizioni contrattuali).
 1.
-2.
-3.
-4.
 
 Nome, indirizzo, numeri di telefono e di fax del committente.
+
+2.
+3.
+
 Breve descrizione della fornitura (luogo di fornitura, caratteristiche, quantità principali).
 Il concorso è soggetto [alla LCPubb del 20 febbraio 2001]* o [al CIAP del 15 marzo 2001]* e
 successive norme integrative, e sarà aggiudicato nell’ambito di una procedura libera.
-Criteri e sotto criteri di aggiudicazione, con le rispettive ponderazioni.
-
+4. Criteri e sotto criteri di aggiudicazione, con le rispettive ponderazioni.
 5. Termini di fornitura.
 6. Informazioni su offerte parziali e suddivisione della commessa.
 7. Indicazioni concernenti i requisiti particolari dei concorrenti, o che vietano la formazione di consorzi.
@@ -1178,9 +1186,6 @@ Prestazioni di servizi sottoposte alla legge
 2.
 3.
 4.
-5.
-
-6.
 
 Manutenzione e riparazione (manutenzione, ispezione,
 6112, 6122, 633,
@@ -1196,18 +1201,19 @@ dei trasporto aerei, senza il trasporto per posta
 Trasporto di posta via terra e trasporto di posta aerea (senza
 71235, 7321
 trasporto per ferrovia)
-Telecomunicazioni (senza servizi di telefonia, telex,
-752 (salvo 7524,
-radiotelefonia, servizio di radiochiamata e comunicazione
-7525, 7526
-via satellite
-Prestazioni assicurative e bancarie, ad eccezione di servizi
-811, 812, 814
+
+5.
+
+6.
 
 7.
 8.
 9.
 
+Telecomunicazioni (senza servizi di telefonia, telex,
+radiotelefonia, servizio di radiochiamata e comunicazione
+via satellite
+Prestazioni assicurative e bancarie, ad eccezione di servizi
 finanziari in relazione con l’emissione, la vendita, l’acquisto
 o il trasferimento di titoli o altri strumenti finanziari nonché
 servizi delle banche centrali
@@ -1215,11 +1221,15 @@ Informatica e relative attività
 Contabilità, gestione contabile e controllo
 Ricerca di mercato e sondaggi
 
+752 (salvo 7524,
+7525, 7526
+811, 812, 814
+
 84
 862
 864
 
-[10]
+[11]
 10. Consulenza aziendale e relative attività
 865, 866
 11. Architettura, pianificazione urbana e paesaggistica
@@ -1256,6 +1266,7 @@ servizi sanitari e simili
 [8]
 [9]
 [10]
+[11]
 
 Cpv. modificato dal R 8.6.2010; in vigore dal 1.7.2010 - BU 2010, 211.
 Cpv. modificato dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
@@ -1264,6 +1275,7 @@ Lett. modificata dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157 e 208.
 Cpv. introdotto dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
 Lett. introdotta dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
 Frase modificata dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
+Cpv. introdotto dal R 8.2.2011; in vigore dall’11.2.2011 - BU 2011, 103.
 Art. introdotto dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
 Entrata in vigore: 15.9.2006 - BU 2006, 326.
 Ad eccezione dei servizi d’arbitrato e di conciliazione.
