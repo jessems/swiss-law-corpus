@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Costa d'Avorio"
 lang: "it"
-version: "2011-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110119-it-pdf-a.pdf"
+version: "2011-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Costa d’Avorio
-del 19 gennaio 2011 (Stato 19 gennaio 2011)
+del 19 gennaio 2011 (Stato 15 febbraio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -135,7 +135,7 @@ La presente ordinanza entra in vigore il 19 gennaio 2011 con effetto sino al
 
 Commercio con l'estero
 
-Allegato
+Allegato3
 (art. 1 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
@@ -176,8 +176,12 @@ campagne di disinformazione sulle elezioni presidenziali del 2010.
 Nato intorno al 1957 a Mama
 Consigliere di Laurent Gbagbo per la sicurezza – Ostruzione del processo di pace e di riconciliazione, rifiuto di riconoscere l’autorità del Presidente democraticamente eletto; istigazione dei
 movimenti repressivi e intimidatori.
+3
 
 4
+
+Aggiornato dal n. I dell'O del DFAE del 15 feb. 2011, in vigore dal 15 feb. 2011
+(RU 2011 659).
 
 Provvedimenti nei confronti di talune persone
 originarie della Costa d’Avorio
@@ -653,6 +657,45 @@ Costa d’Avorio; insubordinazione all’autorità del Presidente democraticamen
 Presidente del Comité de Gestion de la Filière Café et Cacao (CGFCC) – Rifiuto di riconoscere
 l’autorità del Presidente democraticamente eletto; concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
 
+86. Philippe Henry Dacoury-Tabley
+Governatore della Banca centrale degli Stati dell’Africa occidentale (BCEAO): rifiuto di
+riconoscere l’autorità del presidente democraticamente eletto; concorso nel finanziamento
+dell’amministrazione illegittima di Laurent Gbagbo.
+
+87. Denis N’Gbé
+Nato il 6 settembre 1956 a Danane; n. di passaporto: PS-AE/094GD07 (scadenza 26 luglio
+2012)
+Direttore nazionale Costa d’Avorio della BCEAO: rifiuto di riconoscere l’autorità del presidente democraticamente eletto; concorso nel finanziamento dell’amministrazione illegittima di
+Laurent Gbagbo.
+
+88. Ibrahim Ezzedine
+Nato il 5 febbraio 1968 a Bariche (Libano); n. di passaporto: 08AB14590 (scadenza 4 ottobre
+2014)
+Imprenditore: concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
+
+89. Roland Dagher
+Nato l’8 maggio 1952 a Bamako (Mali); nn. di passaporto: PD-AE/075FN01 (scadenza
+16 gennaio 2011); 08AA15167 (scadenza 1° dicembre 2013)
+Imprenditore, membro del Consiglio economico e sociale: concorso nel finanziamento
+dell’amministrazione illegittima di Laurent Gbagbo.
+
+90. Oussou Kouassi
+Nato il 1° gennaio 1956 a Oumé; nn. di passaporto: PD-AE/016EU09 (scadenza 31 agosto
+2009); 08AA80739 (scadenza 12 luglio 2014)
+Direttore generale dell’Economia: rifiuto di riconoscere l’autorità del presidente democraticamente eletto; concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
+
+91. Ossey Eugène Amonkou
+Nato il 13 luglio 1960 a Akoupé; n. di passaporto: 04LE10026 (scadenza 19 giugno 2011)
+Direttore generale della Banque nationale d’investissement (BNI): rifiuto di riconoscere
+l’autorità del presidente democraticamente eletto; concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
+
+14
+
+Provvedimenti nei confronti di talune persone
+originarie della Costa d’Avorio
+
+946.231.128.9
+
 B. Persone giuridiche, entità e organismi
 1. PETROCI (Société Nationale d’Opérations Pétrolières de la Côte d’Ivoire)
 Abidjan Plateau, Palazzo les Hévéas – 14 boulevard Carde
@@ -684,13 +727,6 @@ Abidjan Plateau, Avenue Botreau Roussel – Palazzo CRRAE UMOA, dietro la BCEAO,
 fronte alla rue des Banques
 Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
 
-14
-
-Provvedimenti nei confronti di talune persone
-originarie della Costa d’Avorio
-
-946.231.128.9
-
 8. CGFCC (Comité de Gestion de la Filière Café et Cacao)
 Abidjan Plateau – Palazzo CAISTAB, 23° piano
 Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
@@ -706,12 +742,24 @@ Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
 
 11. RTI (Radio Televisione Ivoriana)
 Cocody Boulevard des Martyrs, 08 – BP 883 – Abidjan 08 – Costa d’Avorio
-Istigazione pubblica all’odio e alla violenza mediante implicazione in campagne di disinformazione sulle elezioni presidenziali del 2010.
 
 15
 
 946.231.128.9
 
-16
-
 Commercio con l'estero
+
+Istigazione pubblica all’odio e alla violenza mediante implicazione in campagne di disinformazione sulle elezioni presidenziali del 2010.
+
+12. Caisse d’Epargne de Côte d’Ivoire
+SEDE SOCIALE Abidjan-Plateau, Palazzo SMGL, 11 Avenue Joseph Anoma, 01 BP 6889
+Abidjan 01 RCI Tel.: +225 20 25 43 00 Fax: +225 20 25 53 11 SWIFT: CNCGCIAB – Email:
+info@caissepargne.ci
+Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
+
+13. Banque de l’Habitat de Côte d’Ivoire (BHCI)
+22 Avenue Joseph Anoma – 01 BP 2325 Abidjan 01 Costa d’Avorio Tel.: +225 20 25 39 39
+Fax: +225 20 22 58 18
+Concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
+
+16
