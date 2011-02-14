@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.311"
 title: "Verordnung betreffend die Moorlandschaft Rothenthurm"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/81938/de"
+version: "2011-02-15"
+source: "https://www.lexfind.ch/tolv/81939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16625"
 format: "pdf-layout"
 ---
@@ -13,9 +13,9 @@ format: "pdf-layout"
 
 (Vom 6. September 2007)
 
-Das Justizdepartement des Kantons Schwyz,
+Das Umweltdepartement des Kantons Schwyz,[^2]
 
-gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987,[^2] auf § 13 der Strassenverordnung vom 15. September 1999,[^3] auf § 7 Abs. 2 der Verordnung über den Biotopschutz und den ökologischen Ausgleich vom 24. September 1992,[^4] auf Art. 18a Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^5] sowie auf die Bundesverordnungen über den Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung) vom 28. Oktober 1992,[^6] über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung) vom 21. Januar 1991,[^7] über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) vom 7. September 1994[^8] und über den Schutz von Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung) vom 1. Mai 1996,[^9]
+gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987,[^3] auf § 13 der Strassenverordnung vom 15. September 1999,[^4] auf § 7 Abs. 2 der Verordnung über den Biotopschutz und den ökologischen Ausgleich vom 24. September 1992,[^5] auf Art. 18a Abs. 2 des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^6] sowie auf die Bundesverordnungen über den Schutz der Auengebiete von nationaler Bedeutung (Auenverordnung) vom 28. Oktober 1992,[^7] über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung) vom 21. Januar 1991,[^8] über den Schutz der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) vom 7. September 1994[^9] und über den Schutz von Moorlandschaften von besonderer Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung) vom 1. Mai 1996,[^10]
 
 verordnet:
 
@@ -34,19 +34,20 @@ verordnet:
 - c) Kulturobjekte und besondere Landschaftselemente erhalten werden; und
 - d) die Besucher gelenkt und über den Schutz der Moore und der Moorlandschaft informiert werden.
 
-###### § 2 Zoneneinteilung und Geltungsbereich
+###### § 2[^11] Zoneneinteilung und Geltungsbereich
 
 <sup>1</sup> Das Gebiet wird in folgende Zonen unterteilt:
 
-Empfindlichkeitsstufe[^10]
+Empfindlichkeitsstufe[^12]
 
 | a) Naturschutzzone A | II |
 |---|---|
 | b) Landschaftsschutzzone B | II |
 | c) Strassenkorridor C | III |
 | d) Waldzone D | II |
+| e) Zone öffentlicher Bauten und Anlagen E | III |
 
-<sup>2</sup> Der Nutzungsplan Massstab 1:5 000 vom 6. September 2007 ist Bestandteil dieser Verordnung. Er legt den genauen Grenzverlauf der Moorlandschaft und der verschiedenen Zonen fest.
+<sup>2</sup> Der Nutzungsplan Massstab 1:5 000 vom 9. Februar 2011 ist Bestandteil dieser Verordnung. Er legt den genauen Grenzverlauf der Moorlandschaft und der verschiedenen Zonen fest.
 
 <sup>3</sup> Die Grenzen des Schutzgebietes und die Zonenabgrenzungen werden, soweit erforderlich, in Absprache mit den Grundeigentümern und Bewirtschaftern im Gelände markiert.
 
@@ -60,7 +61,7 @@ Empfindlichkeitsstufe[^10]
 
 <sup>3</sup> Zwischen dem zuständigen Departement sowie einzelnen Grundeigentümern und Bewirtschaftern können im Rahmen der Schutzziele von den Schutzvorschriften abweichende Vereinbarungen getroffen werden.
 
-###### § 4 Allgemeine Verhaltensvorschriften
+###### § 4[^13] Allgemeine Verhaltensvorschriften
 
 <sup>1</sup> Im Schutzgebiet ist untersagt:
 
@@ -72,9 +73,9 @@ Empfindlichkeitsstufe[^10]
 - f) das Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren, ausgenommen im Rahmen der bewilligten Jagd und Fischerei;
 - g) das Pflücken, Ausgraben oder Zerstören von wildwachsenden Pflanzen;
 - h) das Ansiedeln von standortfremden Tieren und Pflanzen;
-- i) das Anpflanzen von Bäumen und Sträuchern, ausgenommen im Wald, im Hofraum und in den bestehenden Gärten.
+- i) das Anpflanzen von Bäumen und Sträuchern, ausgenommen in der Zone E, im Wald, im Hofraum und in den bestehenden Gärten.
 
-<sup>2</sup> Das Befahren der im Nutzungsplan mit einem Fahrverbot gekennzeichneten Strassen mit Motorfahrzeugen aller Art ist verboten. Vom Verbot ausgenommen sind Fahrten, die für die Bewirtschaftung sowie für den Unterhaltsdienst öffentlicher oder privater Versorgungswerke notwendig sind. Die Fahrverbote werden mit dem Signal «Verbot für Motorwagen, Motorräder und Motorfahrräder» (Signal 2.14[^11]) an den im Nutzungsplan bezeichneten Standorten angezeigt und mit der Zusatztafel «Land- und Forstwirtschaftsverkehr gestattet» versehen.
+<sup>2</sup> Das Befahren der im Nutzungsplan mit einem Fahrverbot gekennzeichneten Strassen mit Motorfahrzeugen aller Art ist verboten. Vom Verbot ausgenommen sind Fahrten, die für die Bewirtschaftung sowie für den Unterhaltsdienst öffentlicher oder privater Versorgungswerke notwendig sind. Die Fahrverbote werden mit dem Signal «Verbot für Motorwagen, Motorräder und Motorfahrräder» (Signal 2.14[^14]) an den im Nutzungsplan bezeichneten Standorten angezeigt und mit der Zusatztafel «Land- und Forstwirtschaftsverkehr gestattet» versehen.
 
 <sup>3</sup> Die im Nutzungsplan bezeichneten Radwege sind für Radfahrer besonders geeignete Routen.
 
@@ -102,7 +103,7 @@ Empfindlichkeitsstufe[^10]
 
 <sup>3</sup> Im Übrigen gelten die Planungs- und Bauvorschriften von Bund, Kanton und Gemeinde.
 
-###### § 8 Bewirtschaftung
+###### § 8[^15] Bewirtschaftung
 
 <sup>1</sup> Eine den Schutzzielen angepasste land- und forstwirtschaftliche Nutzung ist zulässig. Vorbehalten bleiben Abs. 2 und 3.
 
@@ -111,7 +112,7 @@ Empfindlichkeitsstufe[^10]
 - a) das Beseitigen von Hecken, Feldgehölzen, Sträuchern, markanten Bäumen und Baumgruppen ausserhalb des Waldes sowie entlang der Bachufer; der periodische und abschnittsweise Niederhaltebetrieb ist gestattet;
 - b) das Entfernen von weiteren landschaftsprägenden oder kulturgeschichtlichen Elementen;
 - c) das Anlegen von neuen Äckern, mehrjährigen Kulturen oder Gärten;
-- d) das Umpflügen und Neuansäen von Streu- und Wiesland;
+- d) das Umpflügen und Neuansäen von Streu- und Wiesland, ausgenommen das Neuansäen von Wiesland in der Zone E;
 - e) das Ausbringen von Düngern und Pflanzenbehandlungsmitteln;
 - f) das Aufforsten oder Anlegen von Baumbeständen ausserhalb des Waldes.
 
@@ -184,7 +185,7 @@ Empfindlichkeitsstufe[^10]
 
 <sup>1</sup> Wo im Nutzungsplan Extensivierungsflächen vorgesehen sind, kann das zuständige Departement mit Grundeigentümern und Bewirtschaftern freiwillige Nutzungsextensivierungen vereinbaren. Solche Extensivierungen werden mit Beiträgen gefördert.
 
-<sup>2</sup> Extensivierungen ausserhalb dieser Flächen werden mit Beiträgen gefördert, wenn sie im Rahmen eines Vernetzungsprojektes nach der Öko-Qualitätsverordnung des Bundes[^12] erfolgen.
+<sup>2</sup> Extensivierungen ausserhalb dieser Flächen werden mit Beiträgen gefördert, wenn sie im Rahmen eines Vernetzungsprojektes nach der Öko-Qualitätsverordnung des Bundes[^16] erfolgen.
 
 <sup>3</sup> Wird ein freiwilliger Extensivierungsvertrag aufgelöst, so darf die ursprüngliche Nutzung wieder aufgenommen werden. Die ursprüngliche Nutzung ist im Vertrag festzuhalten.
 
@@ -199,6 +200,12 @@ Empfindlichkeitsstufe[^10]
 <sup>1</sup> Die Pflege der Waldzone D richtet sich nach den regionalen Waldplänen, welche die Schutzziele zu berücksichtigen haben. Über Zielkonflikte entscheidet der Regierungsrat.
 
 <sup>2</sup> Im Übrigen bleibt die Waldgesetzgebung vorbehalten.
+
+###### § 17a[^21] Zone öffentlicher Bauten und Anlagen E
+
+<sup>1</sup> In der Zone öffentlicher Bauten und Anlagen E sind alle Vorkehren zulässig, die für den Unterhalt der ausserhalb der Moorlandschaft angrenzenden Schulanlage notwendig sind und den Schutzzielen nicht widersprechen.
+
+<sup>2</sup> Insbesondere unzulässig sind Vorkehren, welche die angrenzende alte Letzi beeinträchtigen.
 
 ###### § 18 Pufferzonen
 
@@ -244,15 +251,15 @@ Das zuständige Departement kann Ausnahmen von dieser Verordnung und der gestüt
 
 ###### § 25 Rechtsschutz
 
-Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^14] angefochten werden.
+Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974[^18] angefochten werden.
 
-###### § 26 Strafbestimmungen
+###### § 26[^22] Strafbestimmungen
 
 Mit Haft oder Busse wird bestraft, wer widerrechtlich
 
 - a) Bauten oder Anlagen errichtet, ändert oder erneuert oder Bodenveränderungen vornimmt (§§ 7 und 12);
 - b) das Schutzgebiet befährt oder betritt (§ 13);
-- c) die in §§ 4, 8, 9, 11 und 14 erlassenen Schutzvorschriften verletzt.
+- c) die in §§ 4, 8, 9, 11, 14 und 17a erlassenen Schutzvorschriften verletzt.
 
 ###### § 27 Modellflugplatz
 
@@ -270,11 +277,11 @@ Mit Haft oder Busse wird bestraft, wer widerrechtlich
 Die Teilparzellen KTN 1103.48 bis 1103.57 im Tubenmoos (Einsiedeln) werden vom Bundesrat aus dem Bundesinventar der Flachmoore von nationaler Bedeutung entlassen. Sie können nach dem entsprechenden Bundesratsbeschluss und der Inkraftsetzung des Nutzungsplanes intensiviert, d.h. einer Nutzung gemäss den Bestimmungen der Landschaftsschutzzone B zugeführt werden. Als Kompensation sind nachstehend aufgeführte Flächen wie folgt rückzuführen bzw. zu extensivieren:
 
 - a) Die auf Parzelle KTN 1040 (Einsiedeln) bezeichneten Rückführungsflächen sind zu Streue zurückzuführen. Die Nutzungsumstellung bzw. die entsprechende vertragliche Regelung hat zum Zeitpunkt der Intensivierung zu erfolgen.
-- b) Die auf Teilparzellen 1040.21, 1040.37 und 1040.50 (Einsiedeln) bezeichneten Extensivierungsflächen müssen ab dem Zeitpunkt der Intensivierung als wenig intensiv genutztes Wiesland im Sinne der eidgenössischen Direktzahlungsverordnung vom 7. Dezember 1998[^13] bewirtschaftet werden. Ihre Extensivierung ist nicht freiwillig und kann nicht rückgängig gemacht werden.
+- b) Die auf Teilparzellen 1040.21, 1040.37 und 1040.50 (Einsiedeln) bezeichneten Extensivierungsflächen müssen ab dem Zeitpunkt der Intensivierung als wenig intensiv genutztes Wiesland im Sinne der eidgenössischen Direktzahlungsverordnung vom 7. Dezember 1998[^17] bewirtschaftet werden. Ihre Extensivierung ist nicht freiwillig und kann nicht rückgängig gemacht werden.
 
 ###### § 29 Aufhebung bisherigen Rechts und von öffentlichen Wegen
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnung zum Schutze der Hochmoorebene Biberbrugg-Rothenthurm vom 22. März 1988[^15], die Verordnung zum Schutze des Südteiles (Gemeindegebiet Rothenthurm) der Hochmoorebene Biberbrugg-Rothenthurm vom 28. März 1995[^16] und der Nutzungsplan Ausbau Hauptstrasse Nr. 8, Zweite Altmatt – Dritte Altmatt Süd vom 23. Mai 2006 aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Verordnung zum Schutze der Hochmoorebene Biberbrugg-Rothenthurm vom 22. März 1988[^19], die Verordnung zum Schutze des Südteiles (Gemeindegebiet Rothenthurm) der Hochmoorebene Biberbrugg-Rothenthurm vom 28. März 1995[^20] und der Nutzungsplan Ausbau Hauptstrasse Nr. 8, Zweite Altmatt – Dritte Altmatt Süd vom 23. Mai 2006 aufgehoben.
 
 <sup>2</sup> Öffentliche Wege innerhalb der Schutzgebiete, die im Schutzplan nicht als öffentlich begehbar gekennzeichnet sind, werden aufgehoben. Öffentliche Wegrechte gemäss Wegrodel bleiben bestehen, ausgenommen sind die zeitlichen Einschränkungen gemäss Schutzplan.
 
@@ -282,22 +289,28 @@ Die Teilparzellen KTN 1103.48 bis 1103.57 im Tubenmoos (Einsiedeln) werden vom B
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt publiziert und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie wird rückwirkend auf den 1. September 2007[^17] in Kraft gesetzt.
+<sup>2</sup> Sie wird rückwirkend auf den 1. September 2007[^23] in Kraft gesetzt.
 
-[^1]: GS 21-142.
-[^2]: SRSZ 400.100.
-[^3]: SRSZ 442.110.
-[^4]: SRSZ 721.110.
-[^5]: SR 451.
-[^6]: SR 451.31.
-[^7]: SR 451.32.
-[^8]: SR 451.33.
-[^9]: SR 451.35.
-[^10]: Empfindlichkeitsstufen gemäss der eidgenössischen Lärmschutz-Verordnung vom 15. Dezember 1986, SR 814.41.
-[^11]: Signalisationsverordnung vom 5. September 1979, SR 741.21.
-[^12]: SR 910.14.
-[^13]: SR 910.13.
-[^14]: SRSZ 234.110.
-[^15]: GS 17-767.
-[^16]: GS 19-37.
-[^17]: Abl 2007 1623.
+[^1]: GS 21-142 mit Änderung vom 9. Februar 2011 (GS 23-1).
+[^2]: Ingress in der Fassung vom 9. Februar 2011.
+[^3]: SRSZ 400.100.
+[^4]: SRSZ 442.110.
+[^5]: SRSZ 721.110.
+[^6]: SR 451.
+[^7]: SR 451.31.
+[^8]: SR 451.32.
+[^9]: SR 451.33.
+[^10]: SR 451.35.
+[^11]: Abs. 1 Bst. e (neu) und Abs. 2 in der Fassung vom 9. Februar 2011.
+[^12]: Empfindlichkeitsstufen gemäss der eidgenössischen Lärmschutz-Verordnung vom 15. Dezember 1986, SR 814.41.
+[^13]: Abs. 1 Bst. i in der Fassung vom 9. Februar 2011.
+[^14]: Signalisationsverordnung vom 5. September 1979, SR 741.21.
+[^15]: Abs. 2 Bst. d in der Fassung vom 9. Februar 2011.
+[^16]: SR 910.14.
+[^17]: SR 910.13.
+[^18]: SRSZ 234.110.
+[^19]: GS 17-767.
+[^20]: GS 19-37.
+[^21]: Neu eingefügt am 9. Februar 2011.
+[^22]: Bst. c in der Fassung vom 9. Februar 2011.
+[^23]: Abl 2007 1623. Änderung vom 9. Februar 2011 ist am 15. Februar 2011 (Abl 2011 278) in Kraft getreten.
