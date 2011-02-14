@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Côte d'Ivoire"
 lang: "fr"
-version: "2011-01-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110119-fr-pdf-a.pdf"
+version: "2011-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la Côte d’Ivoire
-du 19 janvier 2011 (Etat le 19 janvier 2011)
+du 19 janvier 2011 (Etat le 15 février 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -149,7 +149,7 @@ La présente ordonnance entre en vigueur le 19 janvier 2011 et a effet jusqu’a
 
 Commerce extérieur
 
-Annexe
+Annexe3
 (art. 1, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -185,16 +185,21 @@ Née le 13 juin 1974 à Abidjan Numéro de passeport: PD - AE 061 FP 04
 Directrice du groupe Cyclone éditeur du journal «Le temps»: Obstruction aux processus de
 paix et de réconciliation par l’incitation publique à la haine et à la violence et par la participation à des campagnes de désinformation en rapport avec l’élection présidentielle de 2010.
 
-7. M. Kadet Bertin
-Né vers 1957 à Mama.
-Conseiller sécurité de M. Gbagbo: Obstruction aux processus de paix et de réconciliation,
-personnalité refusant de se placer sous l’autorité du Président démocratiquement élu. Instigateur des mouvements de répression et d’intimidation.
+3
 
 4
+
+Mise à jour selon le ch. I de l'O du DFAE du 15 fév. 2011, en vigueur depuis le
+15 fév. 2011 (RO 2011 659).
 
 Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
 
 946.231.128.9
+
+7. M. Kadet Bertin
+Né vers 1957 à Mama.
+Conseiller sécurité de M. Gbagbo: Obstruction aux processus de paix et de réconciliation,
+personnalité refusant de se placer sous l’autorité du Président démocratiquement élu. Instigateur des mouvements de répression et d’intimidation.
 
 8. Général Dogbo Blé
 Né le 2 février 1959 à Daloa.
@@ -239,17 +244,17 @@ processus de paix et de réconciliation; responsable de violations graves des dr
 et du droit international humanitaire en Côte d’Ivoire; personnalité militaire refusant de se
 placer sous l’autorité du Président démocratiquement élu.
 
-16. M. Denis Maho Glofiei
-Né dans le Val de Marne
-Responsable du Font de Libération du Grand Ouest (FLGO): Obstruction aux processus de
-paix et de réconciliation par le non désarmement et le refus de se placer sous l’autorité du
-Président démocratiquement élu.
-
 5
 
 946.231.128.9
 
 Commerce extérieur
+
+16. M. Denis Maho Glofiei
+Né dans le Val de Marne
+Responsable du Font de Libération du Grand Ouest (FLGO): Obstruction aux processus de
+paix et de réconciliation par le non désarmement et le refus de se placer sous l’autorité du
+Président démocratiquement élu.
 
 17. Capitaine Anselme Séka Yapo
 Né le 2 mai 1973 à Adzopé
@@ -293,17 +298,17 @@ Né le 23 décembre 1955 à Gagnoa Numéro de passeport: 08AA19843 (date d’exp
 Prétendument Ministre de l’Economie et des Finances: Obstruction au processus de paix et de
 réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo.
 
-24. M. Augustin Kouadio Komoé
-Né le 19 septembre 1961 à Kokomian Numéro de passeport: PD-AE/010GO03 (date
-d’expiration 14 mars 2013)
-Prétendument Ministre des Mines et de l’énergie: Obstruction au processus de paix et de
-réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
-
 6
 
 Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
 
 946.231.128.9
+
+24. M. Augustin Kouadio Komoé
+Né le 19 septembre 1961 à Kokomian Numéro de passeport: PD-AE/010GO03 (date
+d’expiration 14 mars 2013)
+Prétendument Ministre des Mines et de l’énergie: Obstruction au processus de paix et de
+réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
 
 25. Mme Christine Adjobi Nebout ( alias Aya Christine Rosalie Adjobi née
 Nebout)
@@ -347,6 +352,13 @@ réconciliation et refus du résultat de l’élection présidentielle par la pa
 31. Mme Angèle Gnonsoa (alias Zon Sahon)
 Née le 1er janvier 1940 à Taï Numéro de passeport: PD-AE/040ER05 (date d’expiration 28 mai
 2012)
+
+7
+
+946.231.128.9
+
+Commerce extérieur
+
 Prétendument Ministre de l’Enseignement technique: Obstruction au processus de paix et de
 réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo.
 
@@ -354,12 +366,6 @@ réconciliation et refus du résultat de l’élection présidentielle par la pa
 Prétendument Ministre de l’Environnement, des Eaux et Forêts: Obstruction au processus de
 paix et de réconciliation et refus du résultat de l’élection présidentielle par la participation au
 gouvernement illégitime de M. Laurent Gbagbo.
-
-7
-
-946.231.128.9
-
-Commerce extérieur
 
 33. Mme Elisabeth Badjo Djékouri Epouse Dagbo Jeannie
 Né le 24 décembre 1971 à Lakota Numéro de passeports: 08AA15517 (date d’expiration
@@ -401,17 +407,17 @@ Prétendument Ministre de la Culture: Obstruction au processus de paix et de ré
 refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de
 M. Laurent Gbagbo
 
-40. M. Kata Kéké (alias Keke Joseph Kata)
-Né le 1er janvier 1951 à Daloa Numéro de passeport: PD-AE/086FO02 (date d’expiration
-27 février 2011)
-Prétendument Ministre de la Recherche scientifique: Obstruction au processus de paix et de
-réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
-
 8
 
 Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
 
 946.231.128.9
+
+40. M. Kata Kéké (alias Keke Joseph Kata)
+Né le 1er janvier 1951 à Daloa Numéro de passeport: PD-AE/086FO02 (date d’expiration
+27 février 2011)
+Prétendument Ministre de la Recherche scientifique: Obstruction au processus de paix et de
+réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
 
 41. M. Franck Guéi
 Né le 20 février 1967 à Numéro de passeport: PD-AE/082GL12 (date d’expiration 22 décembre 2012)
@@ -452,13 +458,14 @@ M. Laurent Gbagbo
 48. Mme Lago Daléba Loan Odette
 Née le 1er janvier 1955 à Floleu Numéro de passeport: 08AA68945 (date d’expiration 29 avril
 2014)
-Prétendument Secrétaire d’Etat chargé de la vie scolaire et estudiantine: Obstruction au processus de paix et de réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
 
 9
 
 946.231.128.9
 
 Commerce extérieur
+
+Prétendument Secrétaire d’Etat chargé de la vie scolaire et estudiantine: Obstruction au processus de paix et de réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
 
 49. M. Georges Armand Alexis Ouégnin
 Né le 27 août 1953 à Bouaké Numéro de passeport: 08AA59267 (date d’expiration 24 mars
@@ -508,15 +515,16 @@ du Président démocratiquement élu.
 57. Mme Joséphine Suzanne Touré
 Née le 28 février 1972 à Abidjan Numéro de passeports: PD-AE/032GL12 (date d’expiration
 7 décembre 2012); 08AA62264 (date d’expiration 6 avril 2014)
-Membre du Conseil constitutionnel: Obstruction aux processus de paix et de réconciliation,
-refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
-du Président démocratiquement élu.
 
 10
 
 Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
 
 946.231.128.9
+
+Membre du Conseil constitutionnel: Obstruction aux processus de paix et de réconciliation,
+refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
+du Président démocratiquement élu.
 
 58. M. Konaté Navigué
 Né le 4 mars 1974 à Tindara Numéro de passeport: PD-AE/076FE06 (date d’expiration 5 juin
@@ -686,6 +694,47 @@ Président du Comité de Gestion de la Filière Café et Cacao (CGFCC): Personna
 se placer sous l’autorité du Président démocratiquement élu; contribue au financement de
 l’administration illégitime de M. Laurent Gbagbo.
 
+86. M. Philippe Henry Dacoury-Tabley
+Gouverneur de la BCEAO: personnalité refusant de se placer sous l’autorité du Président
+démocratiquement élu; contribue au financement de l’administration illégitime de M. Laurent
+Gbagbo.
+
+87. M. Denis N’Gbé
+Né le 6 septembre 1956, à Danane; numéro de passeport: PS-AE/094GD07 (expiration
+26 juillet 2012)
+Directeur national Côte d’Ivoire de la BCEAO: personnalité refusant de se placer sous
+l’autorité du Président démocratiquement élu; contribue au financement de l’administration
+illégitime de M. Laurent Gbagbo.
+
+88. M. Ibrahim Ezzedine
+Né le 5 février 1968, à Bariche (Liban); numéro de passeport: 08AB14590 (expiration
+4 octobre 2014)
+Entrepreneur: contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
+
+89. M. Roland Dagher
+Né le 8 mai 1952, à Bamako (Mali); numéro de passeports: PD-AE/075FN01 (expiration
+16 janvier 2011); 08AA15167 (expiration 1er décembre 2013)
+Entrepreneur, membre du Conseil économique et social: contribue au financement illégitime de
+M. Laurent Gbagbo.
+
+90. M. Oussou Kouassi
+Né le 1er janvier 1956, à Oumé; numéro de passeports: PD-AE/016EU09 (expiration 31 août
+2009); 08AA80739 (expiration 12 juillet 2014)
+Directeur général de l’Economie: personnalité refusant de se placer sous l’autorité du Président
+démocratiquement élu; contribue au financement de l’administration illégitime de M. Laurent
+Gbagbo.
+
+91. M. Ossey Eugène Amonkou
+Né le 13 juillet 1960, à Akoupé; numéro de passeport: 04LE10026 (expiration 19 juin 2011)
+Directeur général de la Banque nationale d’investissement (BNI): personnalité refusant de se
+placer sous l’autorité du Président démocratiquement élu; contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
+
+14
+
+Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
+
+946.231.128.9
+
 B. Personnes morales, entités et organismes
 1. PETROCI (Société Nationale d’Opérations Pétrolières de la Côte d’Ivoire)
 Abidjan Plateau, Immeuble les Hévéas – 14 boulevard Carde
@@ -721,12 +770,6 @@ Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
 Abidjan Plateau – Immeuble CAISTAB, 23ème étage
 Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
 
-14
-
-Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
-
-946.231.128.9
-
 9. APROCANCI (l’Association des Producteurs de Caoutchouc Naturel de Côte
 d’Ivoire)
 Cocody II Plateau Boulevard Latrille – Sicogi, bloc A Bâtiment D 1er étage
@@ -736,14 +779,25 @@ Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
 Abidjan Plateau, Place de la République – Immeuble EECI, 15ème étage
 Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
 
-11. RTI (Radiodiffusion Télévision ivoirienne)
-Cocody Boulevard des Martyrs, 08 - BP 883 - Abidjan 08 - Côte d’Ivoire
-Incitation publique à la haine et à la violence par la participation à des campagnes de désinformation en rapport avec l’élection présidentielle de 2010.
-
 15
 
 946.231.128.9
 
-16
-
 Commerce extérieur
+
+11. RTI (Radiodiffusion Télévision ivoirienne)
+Cocody Boulevard des Martyrs, 08 - BP 883 - Abidjan 08 - Côte d’Ivoire
+Incitation publique à la haine et à la violence par la participation à des campagnes de désinformation en rapport avec l’élection présidentielle de 2010.
+
+12. Caisse d’Epargne de Côte d’Ivoire
+SIEGE SOCIAL Abidjan-Plateau, Immeuble SMGL, 11 Avenue Joseph Anoma, 01 BP 6889
+Abidjan 01 RCI Tél.: +225 20 25 43 00 Fax: +225 20 25 53 11 SWIFT: CNCGCIAB – Email:
+info@ caissepargne.ci
+Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
+
+13. Banque de l’Habitat de Côte d’Ivoire (BHCI)
+22 Avenue Joseph Anoma – 01 BP 2325 Abidjan 01 Côte d’Ivoire Tel.: +225 20 25 39 39
+Fax: +225 20 22 58 18
+Contribue au financement de l’administration illégitime de M. Laurent Gbagbo.
+
+16
