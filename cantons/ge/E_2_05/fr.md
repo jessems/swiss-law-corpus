@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171575/fr"
+version: "2011-02-15"
+source: "https://www.lexfind.ch/tolv/171576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -740,7 +740,7 @@ Art. 113 Compétence
 
 Titre VII Tribunal administratif de première instance
 Art. 114 Dotation
-1 Le Tribunal administratif de première instance est doté de 3 postes de juge titulaire.
+1 Le Tribunal administratif de première instance est doté de 4 postes de juge titulaire. (8)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal administratif de première instance.
 3 Des juges assesseurs sont rattachés au Tribunal administratif de première instance. Ils sont pris en dehors de l’administration. Le Conseil d’Etat en fixe le nombre.
 Art. 115 Composition
@@ -754,7 +754,7 @@ mars 1981.
 Titre VIII Cour de justice
 Chapitre I Dispositions générales
 Art. 117 Dotation
-1 La Cour de justice est dotée de 31 postes de juge titulaire.
+1 La Cour de justice est dotée de 32 postes de juge titulaire. (8)
 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers.
 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février
@@ -1046,6 +1046,10 @@ Entrée en vigueur
 
 01.01.2011
 
+16.12.2010
+
+15.02.2011
+
 Modifications et commentaire :
 a. ad 144/6 : (autre date d’entrée en vigueur)
 1. n. : 6/1h; n.t. : 117/5, 125/2
@@ -1061,3 +1065,4 @@ a. : 1/j, 10/2a
 7. n. : 89/2;
 n.t. : 86/2 phr. 1, 86/2b, 86/2c, 110/2;
 a. : 88/2
+8. n.t. : 114/1, 117/1
