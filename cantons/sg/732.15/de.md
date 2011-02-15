@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "732.15"
 title: "Kantonsratsbeschluss über den Kantonsstrassenplan"
 lang: "de"
-version: "2010-01-26"
-source: "https://www.lexfind.ch/tolv/77928/de"
+version: "2011-02-16"
+source: "https://www.lexfind.ch/tolv/77933/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15655"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Plan_7.jpg LoRes
 Plan_8.jpg LoRes
 
 Änderungsbestimmungen des VI. Nachtrags vom
-1. Dezember 2009
+1. Dezember 20098
 1. Die Umfahrungsstrasse Wattwil (2. Etappe) wird als Kantonsstrasse
 erster Klasse Nr. 122 Bestandteil des Kantonsstrassennetzes.
 2. Das Teilstück Stegrüti bis zur Einmündung der Kantonsstrasse
@@ -65,7 +65,7 @@ Kantonsstrasse Nr. 13 wird aus dem Kantonsstrassenplan
 gestrichen.
 
 Änderungsbestimmungen des VII. Nachtrags vom
-1. Dezember 2009
+1. Dezember 20099
 1. Die Umfahrungsstrasse Bütschwil wird als Kantonsstrasse erster
 Klasse Nr. 121 Bestandteil des Kantonsstrassennetzes.
 2. Das Teilstück von der Einmündung der Kantonsstrasse Nr. 12 (von
@@ -86,7 +86,7 @@ Finanzausgleichs und der Aufgabenteilung zwischen Bund und
 Kantonen vom 23. September 2007, nGS 43–40 (sGS 813.6);V.
 Nachtrag vom 24. September 2008, nGS 43–157; VI. Nachtrag vom
 1. Dezember 2009, nGS 45–37; VII. Nachtrag vom 1. Dezember 2009,
-nGS 45–38.
+nGS 45–38; VIII. Nachtrag vom 16. Februar 2011, nGS 46–82.
 3 ABl 1986, 1585 und 1706.
 4 sGS 732.1.
 5 sGS 732.1.
