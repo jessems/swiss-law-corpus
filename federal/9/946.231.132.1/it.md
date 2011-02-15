@@ -4,8 +4,8 @@ sr: "946.231.132.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/107"
 title: "Ordinanza del 2 febbraio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Repubblica araba d'Egitto"
 lang: "it"
-version: "2011-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20110211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20110211-it-pdf-a.pdf"
+version: "2011-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20110216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20110216-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Repubblica araba d’Egitto
-del 2 febbraio 2011 (Stato 11 febbraio 2011)
+del 2 febbraio 2011 (Stato 16 febbraio 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -133,7 +133,7 @@ sino al 10 febbraio 2014.
 
 Commercio con l'estero
 
-Allegato
+Allegato3
 (art. 1 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano
@@ -151,5 +151,14 @@ Mohamed Zoheir Mohamed Wahid Garana, già Ministro del Turismo
 Habib Ibrahim El Adli, già Ministro dell’Interno
 Ahmed Ezz, già Segretario dell’Organizzazione nel Partito Nazionale Democratico
 Rachid Mohamed Rachid, già Ministro del Commercio e dell’Industria
+Elham Sayed Salem Sharshar,
+moglie del già Ministro dell’Interno Habib Ibrahim El Adli
+Sherif Habib Ibrahim El Adli,
+figlio del già Ministro dell’Interno Habib Ibrahim El Adli
+
+3
 
 4
+
+Aggiornato dal n. I dell’O del DFAE del 16 feb. 2011, in vigore dal 16 feb. 2011
+(RU 2011 803).
