@@ -4,8 +4,8 @@ sr: "946.231.132.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/107"
 title: "Ordonnance du 2 février 2011 instituant des mesures à l'encontre de certaines personnes originaires de la République arabe d'Egypte"
 lang: "fr"
-version: "2011-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20110211/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20110211-fr-pdf-a.pdf"
+version: "2011-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20110216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20110216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la République arabe d’Egypte
-du 2 février 2011 (Etat le 11 février 2011)
+du 2 février 2011 (Etat le 16 février 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -149,7 +149,7 @@ jusqu’au 10 février 2014.
 
 Commerce extérieur
 
-Annexe
+Annexe3
 (art. 1, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -167,5 +167,14 @@ Mohamed Zoheir Mohamed Wahid Garana, ancien Ministre du Tourisme
 Habib Ibrahim El Adli, ancien Ministre de l’Intérieur
 Ahmed Ezz, ancien Secrétaire de l’Organisation au Partie national démocratique
 Rachid Mohamed Rachid, ancien Ministre du Commerce et de l’Industrie
+Elham Sayed Salem Sharshar,
+épouse de l’ancien Ministre de l’Intérieur Habib Ibrahim El Adli
+Sherif Habib Ibrahim El Adli,
+fils de l’ancien Ministre de l’Intérieur Habib Ibrahim El Adli
+
+3
 
 4
+
+Mise à jour selon le ch. I de l'O du DFAE du 16 fév. 2011, en vigueur depuis le
+16 fév. 2011 (RO 2011 803).
