@@ -4,8 +4,8 @@ sr: "946.231.132.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/107"
 title: "Verordnung vom 2. Februar 2011 über Massnahmen gegen gewisse Personen aus der Arabischen Republik Ägypten"
 lang: "de"
-version: "2011-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20110211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20110211-de-pdf-a.pdf"
+version: "2011-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/107/20110216/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-107-20110216-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über Massnahmen gegen gewisse Personen aus der
 Arabischen Republik Ägypten
-vom 2. Februar 2011 (Stand am 11. Februar 2011)
+vom 2. Februar 2011 (Stand am 16. Februar 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -105,11 +105,9 @@ zum 10-fachen Betrag dieser Gelder oder wirtschaftlichen Ressourcen bestraft.
 2 Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wird mit Busse bis zu
 
 20 000 Franken bestraft.
-3 Das
+3 Das Bundesgesetz vom 22. März 19742 über das Verwaltungsstrafrecht ist an-
 
-Bundesgesetz vom 22. März 19742 über das Verwaltungsstrafrecht ist
-anwendbar. Das Eidgenössische Finanzdepartement ist mit der Verfolgung und
-Beurteilung im Falle von Zuwiderhandlungen beauftragt.
+wendbar. Das Eidgenössische Finanzdepartement ist mit der Verfolgung und Beurteilung im Falle von Zuwiderhandlungen beauftragt.
 
 2
 
@@ -140,7 +138,7 @@ Diese Verordnung tritt am 11. Februar 2011 um 17.30 Uhr in Kraft und gilt bis zu
 
 Aussenhandel
 
-Anhang
+Anhang3
 (Art. 1 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen,
@@ -158,5 +156,14 @@ Mohamed Zoheir Mohamed Wahid Garana, ehemaliger Tourismusminister
 Habib Ibrahim El Adli, ehemaliger Innenminister
 Ahmed Ezz, ehemaliger Organisationssekretär der national-demokratischen Partei
 Rachid Mohamed Rachid, ehemaliger Handels- und Industrieminister
+Elham Sayed Salem Sharshar,
+Ehefrau des ehemaligen Innenministers Habib Ibrahim El Adli
+Sherif Habib Ibrahim El Adli,
+Sohn des ehemaligen Innenministers Habib Ibrahim El Adli
+
+3
 
 4
+
+Bereinigt gemäss Ziff. I der V des EDA vom 16. Febr. 2011, in Kraft seit 16. Febr. 2011
+(AS 2011 803).
