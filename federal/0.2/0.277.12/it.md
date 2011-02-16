@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere"
 lang: "it"
-version: "2008-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20080716/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20080716-it-pdf-a.pdf"
+version: "2011-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20110217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20110217-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 marzo 19652
 Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965
 Entrata in vigore per la Svizzera il 30 agosto 1965
 
-(Stato 16 luglio 2008)
+(Stato 17 febbraio 2011)
 
 Art. I
 1. La presente Convenzione si applica al riconoscimento e all’esecuzione delle sentenze arbitrali emesse, sul territorio di uno Stato diverso da quello dove sono domandati il riconoscimento e l’esecuzione, in controversie tra persone fisiche e giuridiche. Essa è parimente applicabile alle sentenze arbitrali non considerate nazionali
@@ -157,7 +157,7 @@ d’avere effetti tra gli Stati contraenti, nel momento e nella misura in cui sa
 5
 
 RS 0.277.11
-RS 0.277.111
+[CS 12 370; RU 2005 1513. RU 2009 4239]
 
 3
 
@@ -288,7 +288,7 @@ Stati, di cui all’articolo VIII, una copia, certificata conforme, della presen
 Esecuzione delle sentenze artibrali estere.
 Conv. di Nuova York
 
-Campo d’applicazione il 16 luglio 20087
+Campo d’applicazione il 17 febbraio 20117
 Stati partecipanti
 
 Ratifica
@@ -330,7 +330,6 @@ Hong Kong
 Macao
 Cipro*
 Colombia
-Corea (Sud)*
 
 30 novembre
 27 giugno
@@ -366,7 +365,6 @@ Corea (Sud)*
 19 luglio
 29 dicembre
 25 settembre
-8 febbraio
 
 7
 
@@ -406,7 +404,6 @@ Entrata in vigore
 2005
 1980 A
 1979 A
-1973 A
 
 28 febbraio
 25 settembre
@@ -442,7 +439,6 @@ Entrata in vigore
 19 luglio
 29 marzo
 24 dicembre
-9 maggio
 
 2005
 2001
@@ -478,10 +474,12 @@ Entrata in vigore
 2005
 1981
 1979
-1973
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1976 617, 1977 152, 1978 71, 1979 720, 1980 377, 1982 258 1940, 1983 1192, 1984
+309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889, 2007
+13, 2008 4053 e 2011 875.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 7
 
@@ -496,6 +494,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cook, Isole
+Corea (Sud)*
 Costa Rica
 Côte d’Ivoire
 Croazia
@@ -510,6 +510,7 @@ Egitto
 El Salvador
 Emirati Arabi Uniti
 Estonia
+Figi
 Filippine*
 Finlandia
 Francia*
@@ -535,9 +536,9 @@ Irlanda*
 Islanda
 Isole Marshall
 Israele
-Italia
-Kazakstan
 
+12 gennaio
+8 febbraio
 26 ottobre
 1° febbraio
 26 luglio
@@ -552,10 +553,13 @@ Kazakstan
 26 febbraio
 21 agosto
 30 agosto
+27 settembre
 6 luglio
 19 gennaio
 26 giugno
 
+2009 A
+1973 A
 1987
 1991 A
 1993 S
@@ -570,10 +574,13 @@ Kazakstan
 1998
 2006 A
 1993 A
+2010 A
 1967
 1962
 1959
 
+12 aprile
+9 maggio
 24 gennaio
 2 maggio
 8 ottobre
@@ -588,10 +595,13 @@ Kazakstan
 27 maggio
 19 novembre
 28 novembre
+26 dicembre
 4 ottobre
 19 aprile
 24 settembre
 
+2009
+1973
 1988
 1991
 1991
@@ -606,6 +616,7 @@ Kazakstan
 1998
 2006
 1993
+2010
 1967
 1962
 1959
@@ -631,8 +642,6 @@ Kazakstan
 24 gennaio
 21 dicembre
 5 gennaio
-31 gennaio
-20 novembre
 
 1959
 2006 A
@@ -655,8 +664,6 @@ Kazakstan
 2002 A
 2006 A
 1959
-1969 A
-1995 A
 
 24 settembre
 15 marzo
@@ -679,8 +686,6 @@ Kazakstan
 24 aprile
 21 marzo
 7 giugno
-1° maggio
-18 febbraio
 
 1959
 2007
@@ -703,8 +708,6 @@ Kazakstan
 2002
 2007
 1959
-1969
-1996
 
 8
 
@@ -722,6 +725,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Italia
+Kazakstan
 Kenya*
 Kirghizistan
 Kuwait*
@@ -754,15 +759,16 @@ Norvegia*
 Nuova Zelanda*
 Oman
 Paesi Bassi*
-Antille olandesi
+Curaçao
+Sint Maarten
 Suriname
 Pakistan*
 Panama
 Paraguay
 Perù
-Polonia*
-Portogallo*
 
+31 gennaio
+20 novembre
 10 febbraio
 18 dicembre
 28 aprile
@@ -797,15 +803,16 @@ Portogallo*
 24 aprile
 24 aprile
 24 aprile
+24 aprile
 14 luglio
 10 ottobre
 8 ottobre
 7 luglio
-3 ottobre
-18 ottobre
 
 Entrata in vigore
 
+1969 A
+1995 A
 1989 A
 1996 A
 1978 A
@@ -840,13 +847,14 @@ Entrata in vigore
 1964
 1964
 1964
+1964
 2005
 1984 A
 1997 A
 1988 A
-1961
-1994 A
 
+1° maggio
+18 febbraio
 11 maggio
 18 marzo
 27 luglio
@@ -880,14 +888,15 @@ Entrata in vigore
 26 maggio
 23 luglio
 23 giugno
+23 giugno
 23 luglio
 12 ottobre
 8 gennaio
 6 gennaio
 5 ottobre
-1° gennaio
-16 gennaio
 
+1969
+1996
 1989
 1997
 1978
@@ -922,12 +931,11 @@ Entrata in vigore
 1964
 1964
 1964
+1964
 2005
 1985
 1998
 1988
-1962
-1995
 
 9
 
@@ -942,34 +950,40 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia*
+3 ottobre
+Portogallo*
+18 ottobre
 Qatar
 30 dicembre
 Regno Unito*
 24 settembre
 Bermuda*
 14 novembre
-24 settembre
 Gibilterra*
+24 settembre
 Guernesey*
 19 aprile
 Isola di Man*
 22 febbraio
-26 novembre
 Isole Caimane*
+26 novembre
 Jersey
 28 maggio
 Rep. Centrafricana*
 15 ottobre
-13 settembre
 Romania*
+13 settembre
+Ruanda
+31 ottobre
 Russia*
 24 agosto
 Saint Vincent e Grenadine*
 12 settembre
 San Marino
 17 maggio
-14 maggio
 Santa Sede*
+14 maggio
 Senegal
 17 ottobre
 Serbia*
@@ -978,7 +992,7 @@ Singapore*
 21 agosto
 Siria
 9 marzo
-Slovacchia
+Slovacchia*
 28 maggio
 Slovenia
 6 luglio
@@ -1012,21 +1026,19 @@ Ucraina*
 10 ottobre
 Uganda*
 12 febbraio
-5 marzo
 Ungheria*
+5 marzo
 Uruguay
 30 marzo
 Uzbekistan
 7 febbraio
-Venezuela*
-8 febbraio
-Vietnam*
-12 settembre
 
 10
 
 Entrata in vigore
 
+1961
+1994 A
 2002 A
 1975 A
 1979 A
@@ -1037,6 +1049,7 @@ Entrata in vigore
 2002
 1962 A
 1961 A
+2008 A
 1960
 2000 A
 1979 A
@@ -1051,6 +1064,8 @@ Entrata in vigore
 1962
 1970 A
 
+1° gennaio
+16 gennaio
 30 marzo
 23 dicembre
 12 febbraio
@@ -1061,6 +1076,7 @@ Entrata in vigore
 28 maggio
 13 gennaio
 12 dicembre
+29 gennaio
 22 novembre
 11 dicembre
 15 agosto
@@ -1075,6 +1091,8 @@ Entrata in vigore
 8 luglio
 29 dicembre
 
+1962
+1995
 2003
 1975
 1980
@@ -1085,6 +1103,7 @@ Entrata in vigore
 2002
 1963
 1961
+2009
 1960
 2000
 1979
@@ -1113,8 +1132,6 @@ Entrata in vigore
 1962 A
 1983 A
 1996 A
-1995 A
-1995 A
 
 1° febbraio
 1° agosto
@@ -1130,8 +1147,6 @@ Entrata in vigore
 3 giugno
 28 giugno
 7 maggio
-9 maggio
-11 dicembre
 
 1971
 1976
@@ -1147,8 +1162,6 @@ Entrata in vigore
 1962
 1983
 1996
-1995
-1995
 
 0.277.12
 
@@ -1162,9 +1175,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Venezuela*
+Vietnam*
 Zambia
 Zimbabwe
 
+8 febbraio
+12 settembre
 14 marzo
 29 settembre
 
@@ -1173,22 +1190,27 @@ Zimbabwe
 
 Entrata in vigore
 
+1995 A
+1995 A
 2002 A
 1994 A
 
+9 maggio
+11 dicembre
 12 giugno
 28 dicembre
 
+1995
+1995
 2002
 1994
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, ad eccezione di
-quelle della Svizzera. I testi francesi e inglesi si possono consultare sul sito Internet
-dell’Organizzazione della Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e
+inglesi si possono consultare sul sito Internet dell’Organizzazione della Nazioni Unite:
+http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
 
 11
 

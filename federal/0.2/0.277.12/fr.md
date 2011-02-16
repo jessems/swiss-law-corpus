@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères"
 lang: "fr"
-version: "2008-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20080716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20080716-fr-pdf-a.pdf"
+version: "2011-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20110217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20110217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 mars 19651
 Instrument de ratification déposé par la Suisse le 1er juin 1965
 Entrée en vigueur pour la Suisse le 30 août 1965
 
-(Etat le 16 juillet 2008)
+(Etat le 17 février 2011)
 
 Art. I
 1. La présente Convention s’applique à la reconnaissance et à l’exécution des sentences arbitrales rendues sur le territoire d’un Etat autre que celui où la reconnaissance et l’exécution des sentences sont demandées, et issues de différends entre personnes physiques ou morales. Elle s’applique également aux sentences arbitrales qui
@@ -42,7 +42,7 @@ d’être réglée par voie d’arbitrage.
 2. On entend par «convention écrite» une clause compromissoire insérée dans un
 contrat, ou un compromis, signés par les parties ou contenus dans un échange de lettres ou de télégrammes.
 
-RO 1965 799 ; FF 1964 II 625
+RO 1965 799; FF 1964 II 625
 1
 RO 1965 797
 
@@ -104,7 +104,7 @@ Que la sentence porte sur un différend non visé dans le compromis ou n’entra
 des décisions qui dépassent les termes du compromis ou de la clause com-
 
 Reconnaissance et exécution des sentences arbitrales
-étrangères – Conv. de New York
+étrangères. Conv. de New York
 
 0.277.12
 
@@ -156,7 +156,7 @@ produire leurs effets entre les Etats contractants du jour, et dans la mesure, o
 3
 
 RS 0.277.11
-RS 0.277.111
+[RO 46 704, 2005 1513. RO 2009 4239]
 
 3
 
@@ -211,7 +211,7 @@ sont pas, en vertu du système constitutionnel de la fédération, tenus de pren
 RS 0.193.501
 
 Reconnaissance et exécution des sentences arbitrales
-étrangères – Conv. de New York
+étrangères. Conv. de New York
 
 0.277.12
 
@@ -280,11 +280,11 @@ russe font également foi, sera déposée dans les archives de l’Organisation 
 6
 
 Reconnaissance et exécution des sentences arbitrales
-étrangères – Conv. de New York
+étrangères. Conv. de New York
 
 0.277.12
 
-Champ d’application le 16 juillet 20085
+Champ d’application le 17 février 20115
 Etats parties
 
 Ratification
@@ -327,10 +327,6 @@ Chili
 Chine*
 Hong Kong
 Macao
-Chypre*
-Colombie
-Corée (Sud)*
-Costa Rica
 
 30 novembre 2004 A
 3 mai
@@ -391,12 +387,6 @@ Costa Rica
 1997
 19 juillet
 2005
-29 décembre 1980 A
-25 septembre 1979 A
-8 février
-1973 A
-26 octobre
-1987
 
 28 février
 1er août
@@ -431,10 +421,6 @@ Costa Rica
 22 avril
 1er juillet
 19 juillet
-29 mars
-24 décembre
-9 mai
-24 janvier
 
 5
 
@@ -471,11 +457,10 @@ Costa Rica
 1987
 1997
 2005
-1981
-1979
-1973
-1988
 
+La présente publication complète celles qui figurent au RO 1976 617, 1977 151, 1978 71,
+1979 720, 1980 377, 1982 258 1940, 1983 1192, 1984 309, 1985 173, 1986 337,
+1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889, 2007 13, 2008 4053 et 2011 875.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -483,101 +468,83 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.277.12
 
-Etats parties
-
 Procédure civile
+
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Chypre*
+Colombie
+Corée (Sud)*
+Costa Rica
 Côte d’Ivoire
-1er février
 Croatie
-26 juillet
 Cuba*
-30 décembre
-22 décembre
 Danemark*
 Groenland
-12 novembre
 Iles Féroé
-12 novembre
 Djibouti
-14 juin
 Dominique
-28 octobre
 Egypte
-9 mars
 El Salvador
-26 février
 Emirats arabes unis
-21 août
 Equateur*
-3 janvier
 Espagne
-12 mai
 Estonie
-30 août
 Etats-Unis*
-30 septembre
-Tous les territoires dont les EtatsUnis assument les relations internationales
-3 novembre
+Tous les territoires dont les
+Etats-Unis assument les
+relations internationales
+Fidji
+Iles Cook
 Finlande
-19 janvier
-26 juin
 France*
-Tous les territoires de la République française
-26 juin
+Tous les territoires de la
+République française
 Gabon
-15 décembre
 Géorgie
-2 juin
 Ghana
-9 avril
 Grèce*
-16 juillet
 Guatemala*
-21 mars
 Guinée
-23 janvier
 Haïti
-5 décembre
 Honduras
-3 octobre
 Hongrie*
-5 mars
 Iles Marshall
-21 décembre
 Inde*
-13 juillet
 Indonésie*
-7 octobre
 Iran*
-15 octobre
 Irlande*
-12 mai
 Islande
-24 janvier
-Israël
-5 janvier
-Italie
-31 janvier
-Jamaïque*
-10 juillet
-Japon*
-20 juin
-Jordanie*
-15 novembre
-Kazakhstan
-20 novembre
-Kenya*
-10 février
-8
 
-Entrée en vigueur
+29 décembre
+25 septembre
+8 février
+26 octobre
+1er février
+26 juillet
+30 décembre
+22 décembre
+12 novembre
+12 novembre
+14 juin
+28 octobre
+9 mars
+26 février
+21 août
+3 janvier
+12 mai
+30 août
+30 septembre
 
+1980 A
+1979 A
+1973 A
+1987
 1991 A
 1993 S
 1974 A
@@ -594,6 +561,10 @@ Entrée en vigueur
 1993 A
 1970 A
 
+29 mars
+24 décembre
+9 mai
+24 janvier
 2 mai
 8 octobre
 30 mars
@@ -610,6 +581,10 @@ Entrée en vigueur
 28 novembre
 29 décembre
 
+1981
+1979
+1973
+1988
 1991
 1991
 1975
@@ -626,15 +601,46 @@ Entrée en vigueur
 1993
 1970
 
+3 novembre
+27 septembre
+12 janvier
+19 janvier
+26 juin
+
 1970 A
+2010 A
+2009 A
 1962
 1959
 
 1er février
-1971
+26 décembre
+12 avril
 19 avril
+24 septembre
+
+1971
+2010
+2009
 1962
-24 septembre 1959
+1959
+
+26 juin
+15 décembre
+2 juin
+9 avril
+16 juillet
+21 mars
+23 janvier
+5 décembre
+3 octobre
+5 mars
+21 décembre
+13 juillet
+7 octobre
+15 octobre
+12 mai
+24 janvier
 
 1959
 2006 A
@@ -652,13 +658,6 @@ Entrée en vigueur
 2001 A
 1981 A
 2002 A
-1959
-1969 A
-2002 A
-1961 A
-1979
-1995 A
-1989 A
 
 24 septembre
 15 mars
@@ -676,13 +675,6 @@ Entrée en vigueur
 13 janvier
 10 août
 24 avril
-7 juin
-1er mai
-8 octobre
-18 septembre
-13 février
-18 février
-11 mai
 
 1959
 2007
@@ -700,18 +692,15 @@ Entrée en vigueur
 2002
 1981
 2002
-1959
-1969
-2002
-1961
-1980
-1996
-1989
+
+8
+
+Entrée en vigueur
 
 0.277.12
 
 Reconnaissance et exécution des sentences arbitrales
-étrangères – Conv. de New York
+étrangères. Conv. de New York
 
 Etats parties
 
@@ -720,6 +709,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Israël
+Italie
+Jamaïque*
+Japon*
+Jordanie*
+Kazakhstan
+Kenya*
 Kirghizistan
 Koweït*
 Laos
@@ -755,15 +751,14 @@ Ouzbékistan
 Pakistan*
 Panama
 Paraguay
-Pays-Bas*
-Antilles néerlandaises
-Suriname
-Pérou
-Philippines*
-Pologne*
-Portugal*
-Qatar
 
+5 janvier
+31 janvier
+10 juillet
+20 juin
+15 novembre
+20 novembre
+10 février
 18 décembre
 28 avril
 17 juin
@@ -799,17 +794,16 @@ Qatar
 14 juillet
 10 octobre
 8 octobre
-24 avril
-24 avril
-24 avril
-7 juillet
-6 juillet
-3 octobre
-18 octobre
-30 décembre
 
 Entrée en vigueur
 
+1959
+1969 A
+2002 A
+1961 A
+1979
+1995 A
+1989 A
 1996 A
 1978 A
 1998 A
@@ -845,15 +839,14 @@ Entrée en vigueur
 2005
 1984 A
 1997 A
-1964
-1964
-1964
-1988 A
-1967
-1961
-1994 A
-2002 A
 
+7 juin
+1er mai
+8 octobre
+18 septembre
+13 février
+18 février
+11 mai
 18 mars
 27 juillet
 15 septembre
@@ -889,15 +882,14 @@ Entrée en vigueur
 12 octobre
 8 janvier
 6 janvier
-23 juillet
-23 juin
-23 juillet
-5 octobre
-4 octobre
-1er janvier
-16 janvier
-30 mars
 
+1959
+1969
+2002
+1961
+1980
+1996
+1989
 1997
 1978
 1998
@@ -933,14 +925,7 @@ Entrée en vigueur
 2005
 1985
 1998
-1964
-1964
-1964
-1988
-1967
-1962
-1995
-2003
+
 9
 
 0.277.12
@@ -954,6 +939,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pays-Bas*
+Curaçao
+Sint Maarten
+Suriname
+Pérou
+Philippines*
+Pologne*
+Portugal*
+Qatar
 République centrafricaine*
 République dominicaine
 République tchèque
@@ -965,6 +959,7 @@ Guernesey
 Ile de Man
 Iles Cayman
 Jersey
+Rwanda
 Russie*
 Saint-Marin
 Saint-Siège*
@@ -972,7 +967,7 @@ Saint-Vincent-et-les Grenadines*
 Sénégal
 Serbie*
 Singapour*
-Slovaquie
+Slovaquie*
 Slovénie
 Sri Lanka
 Suède
@@ -985,11 +980,16 @@ Tunisie*
 Turquie*
 Ukraine*
 Uruguay
-Venezuela*
-Vietnam*
-Zambie
-Zimbabwe
 
+24 avril
+24 avril
+24 avril
+24 avril
+7 juillet
+6 juillet
+3 octobre
+18 octobre
+30 décembre
 15 octobre
 11 avril
 30 septembre
@@ -1001,6 +1001,7 @@ Zimbabwe
 22 février
 26 novembre
 28 mai
+31 octobre
 24 août
 17 mai
 14 mai
@@ -1021,18 +1022,20 @@ Zimbabwe
 2 juillet
 10 octobre
 30 mars
-8 février
-12 septembre
-14 mars
-29 septembre
-
-*
-**
 
 10
 
 Entrée en vigueur
 
+1964
+1964
+1964
+1964
+1988 A
+1967
+1961
+1994 A
+2002 A
 1962 A
 2002 A
 1993 S
@@ -1044,6 +1047,7 @@ Entrée en vigueur
 1979 A
 1980 A
 2002
+2008 A
 1960
 1979 A
 1975 A
@@ -1064,11 +1068,16 @@ Entrée en vigueur
 1992 A
 1960
 1983 A
-1995 A
-1995 A
-2002 A
-1994 A
 
+23 juillet
+23 juin
+23 juin
+23 juillet
+5 octobre
+4 octobre
+1er janvier
+16 janvier
+30 mars
 13 janvier
 10 juillet
 1er janvier
@@ -1080,6 +1089,7 @@ Entrée en vigueur
 23 mai
 24 février
 28 mai
+29 janvier
 22 novembre
 15 août
 12 août
@@ -1100,11 +1110,16 @@ Entrée en vigueur
 30 septembre
 8 janvier
 28 juin
-9 mai
-11 décembre
-12 juin
-28 décembre
 
+1964
+1964
+1964
+1964
+1988
+1967
+1962
+1995
+2003
 1963
 2002
 1993
@@ -1116,6 +1131,7 @@ Entrée en vigueur
 1979
 1981
 2002
+2009
 1960
 1979
 1975
@@ -1136,6 +1152,44 @@ Entrée en vigueur
 1992
 1961
 1983
+
+0.277.12
+
+Reconnaissance et exécution des sentences arbitrales
+étrangères. Conv. de New York
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Venezuela*
+Vietnam*
+Zambie
+Zimbabwe
+
+8 février
+12 septembre
+14 mars
+29 septembre
+
+*
+**
+
+Entrée en vigueur
+
+1995 A
+1995 A
+2002 A
+1994 A
+
+9 mai
+11 décembre
+12 juin
+28 décembre
+
 1995
 1995
 2002
@@ -1147,3 +1201,11 @@ Les réserves, déclarations et objections ne sont pas publiées au RO. Les text
 et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+
+11
+
+0.277.12
+
+12
+
+Procédure civile

@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2008-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20080716/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20080716-de-pdf-a.pdf"
+version: "2011-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20110217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20110217-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. März 19652
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965
 In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 16. Juli 2008)
+(Stand am 17. Februar 2011)
 
 Art. I
 1. Dieses Übereinkommen ist auf die Anerkennung und Vollstreckung von Schiedssprüchen anzuwenden, die in Rechtsstreitigkeiten zwischen natürlichen oder juristischen Personen in dem Hoheitsgebiet eines anderen Staates als desjenigen ergangen
@@ -100,7 +100,7 @@ a.
 dass die Parteien, die eine Vereinbarung im Sinne des Artikels II geschlossen haben, nach dem Recht, das für sie persönlich massgebend ist, in irgendeiner Hinsicht hierzu nicht fähig waren, oder dass die Vereinbarung nach
 dem Recht, dem die Parteien sie unterstellt haben, oder, falls die Parteien
 
-Anerkennung und Vollstreckung ausländischer Schiedssprüche –
+Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereinkommen von New York
 
 0.277.12
@@ -196,10 +196,10 @@ wirksam.
 4
 
 SR 0.277.11
-SR 0.277.111
+[BS 12 392. AS 46 688, AS 2005 1513. AS 2009 4239].
 SR 0.193.501
 
-Anerkennung und Vollstreckung ausländischer Schiedssprüche –
+Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereinkommen von New York
 
 0.277.12
@@ -286,16 +286,15 @@ Vereinten Nationen hinterlegt.
 
 0.277.12
 
-Anerkennung und Vollstreckung ausländischer Schiedssprüche –
+Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereinkommen von New York
 
-Geltungsbereich am 16. Juli 20086
+Geltungsbereich am 17. Februar 20116
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -307,7 +306,7 @@ Antigua und Barbuda*
 Argentinien*
 Armenien*
 Aserbaidschan
-Australien*
+Australien
 Bahamas
 Bahrain*
 Bangladesch
@@ -326,6 +325,7 @@ Chile
 China*
 Hongkong
 Macau
+Cook-Inseln
 Costa Rica
 Côte d'Ivoire
 Dänemark*
@@ -333,9 +333,6 @@ Färöer
 Grönland
 Deutschland* **
 Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador*
 
 30. November 2004 B
 9. März
@@ -384,6 +381,8 @@ Ecuador*
 1997
 19. Juli
 2005
+12. Januar
+2009 B
 26. Oktober
 1987
 1. Februar
@@ -395,12 +394,6 @@ Ecuador*
 1961
 28. Oktober
 1988 B
-11. April
-2002 B
-14. Juni
-1983 N
-3. Januar
-1962
 
 28. Februar
 2005
@@ -452,6 +445,8 @@ Ecuador*
 1997
 19. Juli
 2005
+12. April
+2009
 24. Januar
 1988
 2. Mai
@@ -465,17 +460,13 @@ Ecuador*
 28. September 1961
 26. Januar
 1989
-10. Juli
-2002
-27. Juni
-1977
-3. April
-1962
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1976 617, 1977 152, 1978 72, 1979 720, 1980 377, 1982 258 1940, 1983 1192,
+1984 309, 1985 173, 1986 337, 1987 712, 1988 2072, 1990 716, 1993 2439, 2004 3889,
+2007 13, 2008 4053 und 2011 875. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 7
 
@@ -487,24 +478,34 @@ Zivilrechtspflege
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Dominikanische Republik
+11. April
+2002 B
+Dschibuti
+14. Juni
+1983 N
+Ecuador*
+3. Januar
+1962
 El Salvador
 26. Februar
 1998
 Estland
 30. August
 1993 B
+Fidschi
+27. September 2010 B
 Finnland
 19. Januar
 1962
 Frankreich*
 26. Juni
 1959
-Alle Hoheitsgebiete der Französi26. Juni
+Alle Hoheitsgebiete der Französischen Republik
+26. Juni
 1959
-schen Republik
 Gabun
 15. Dezember 2006 B
 Georgien
@@ -539,9 +540,9 @@ Indonesien*
 Iran*
 15. Oktober
 2001 B
+Irland*
 12. Mai
 1981 B
-Irland*
 Island
 24. Januar
 2002 B
@@ -587,9 +588,9 @@ Kroatien
 1993 N
 Kuba*
 30. Dezember 1974 B
+Kuwait*
 28. April
 1978 B
-Kuwait*
 Laos
 17. Juni
 1998 B
@@ -599,23 +600,20 @@ Lesotho
 Lettland
 14. April
 1992 B
-Libanon*
-11. August
-1998 B
-Liberia
-16. September 2005 B
-Litauen*
-14. März
-1995 B
-Luxemburg*
-9. September 1983
 8
 
 Inkrafttreten
 
+10. Juli
+2002
+27. Juni
+1977
+3. April
+1962
 27. Mai
 1998
 28. November 1993
+26. Dezember 2010
 19. April
 1962
 24. September 1959
@@ -684,26 +682,24 @@ Inkrafttreten
 11. September 1989
 13. Juli
 1992
-9. November 1998
-15. Dezember 2005
-12. Juni
-1995
-8. Dezember 1983
 
 0.277.12
 
-Anerkennung und Vollstreckung ausländischer Schiedssprüche –
+Anerkennung und Vollstreckung ausländischer Schiedssprüche.
 Übereinkommen von New York
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Libanon*
+Liberia
+Litauen*
+Luxemburg*
 Madagaskar*
 Malaysia*
 Mali
@@ -723,7 +719,8 @@ Nepal*
 Neuseeland*
 Nicaragua
 Niederlande*
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Suriname
 Niger
 Nigeria*
@@ -737,17 +734,16 @@ Peru
 Philippinen*
 Polen*
 Portugal*
+Ruanda
 Rumänien*
 Russland*
-Sambia
-San Marino
-Saudi-Arabien*
-Schweden
-Schweiz
-Senegal
-Serbien*
-Simbabwe
 
+11. August
+1998 B
+16. September 2005 B
+14. März
+1995 B
+9. September 1983
 16. Juli
 1962 B
 5. November 1985 B
@@ -785,6 +781,8 @@ Simbabwe
 1964
 24. April
 1964
+24. April
+1964
 14. Oktober
 1964 B
 17. März
@@ -809,25 +807,17 @@ Simbabwe
 1961
 18. Oktober
 1994 B
+31. Oktober
+2008 B
 13. September 1961 B
 24. August
 1960
-14. März
-2002 B
-17. Mai
-1979 B
-19. April
-1994 B
-28. Januar
-1972
-1. Juni
-1965
-17. Oktober
-1994 B
-12. März
-2001 N
-29. September 1994 B
 
+9. November 1998
+15. Dezember 2005
+12. Juni
+1995
+8. Dezember 1983
 14. Oktober
 1962
 3. Februar
@@ -861,6 +851,8 @@ Simbabwe
 1964
 23. Juni
 1964
+23. Juni
+1964
 23. Juli
 1964
 12. Januar
@@ -887,23 +879,11 @@ Simbabwe
 1962
 16. Januar
 1995
+29. Januar
+2009
 12. Dezember 1961
 22. November 1960
-12. Juni
-2002
-15. August
-1979
-18. Juli
-1994
-27. April
-1972
-30. August
-1965
-15. Januar
-1995
-27. April
-1992
-28. Dezember 1994
+
 9
 
 0.277.12
@@ -914,16 +894,38 @@ Zivilrechtspflege
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Sambia
+14. März
+2002 B
+San Marino
+17. Mai
+1979 B
+Saudi-Arabien*
+19. April
+1994 B
+Schweden
+28. Januar
+1972
+Schweiz
+1. Juni
+1965
+Senegal
+17. Oktober
+1994 B
+Serbien*
+12. März
+2001 N
+Simbabwe
+29. September 1994 B
 Singapur*
 21. August
 1986 B
 Slowakei*
 28. Mai
 1993 N
-Slowenien*
+Slowenien
 6. Juli
 1992 N
 Spanien
@@ -945,23 +947,23 @@ Tansania*
 1964 B
 Thailand
 21. Dezember 1959 B
+Trinidad und Tobago*
 14. Februar
 1966 B
-Trinidad und Tobago*
 Tschechische Republik*
 30. September 1993 N
+Tunesien*
 17. Juli
 1967 B
-Tunesien*
 Türkei*
 2. Juli
 1992 B
 Uganda*
 12. Februar
 1992 B
+Ukraine*
 10. Oktober
 1960
-Ukraine*
 Ungarn*
 5. März
 1962 B
@@ -1001,18 +1003,26 @@ Kaimaninseln*
 26. November 1980 B
 Vietnam*
 12. September 1995 B
-Zentralafrikanische Republik*
-15. Oktober
-1962 B
-Zypern*
-29. Dezember 1980 B
-*
-**
 
 10
 
 Inkrafttreten
 
+12. Juni
+2002
+15. August
+1979
+18. Juli
+1994
+27. April
+1972
+30. August
+1965
+15. Januar
+1995
+27. April
+1992
+28. Dezember 1994
 19. November 1986
 1. Januar
 1993
@@ -1067,14 +1077,47 @@ Inkrafttreten
 24. Februar
 1981
 11. Dezember 1995
+
+0.277.12
+
+Anerkennung und Vollstreckung ausländischer Schiedssprüche.
+Übereinkommen von New York
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik*
+Zypern*
+
+15. Oktober
+1962 B
+29. Dezember 1980 B
+
 13. Januar
-1963
 29. März
+
+*
+**
+
+1963
 1981
 
 Vorbehalte und Erklärungen
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://untreaty.un.org/
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
 bezogen werden.
+
+11
+
+0.277.12
+
+12
+
+Zivilrechtspflege
