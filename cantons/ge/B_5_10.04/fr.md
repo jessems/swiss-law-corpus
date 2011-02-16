@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173795/fr"
+version: "2011-02-17"
+source: "https://www.lexfind.ch/tolv/173796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -362,6 +362,11 @@ en fonction. (14)
 département.(11)
 6 A l’expiration du congé, le droit au travail est garanti.
 7 Les membres du personnel enseignant qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction à la fin des 3 ans.
+8 En dérogation aux alinéas 1, 2 et 6, les membres du corps enseignant qui atteignent l'âge leur donnant droit à une rente temporaire au sens de la loi instaurant des mesures
+d'encouragement à la retraite anticipée, du 15 décembre 1994, entre le 1er septembre et le 31 décembre de l'année concernée et qui remplissent les autres conditions légales
+permettant l'octroi de ladite rente peuvent bénéficier d'un congé extraordinaire sans traitement sur décision de la conseillère ou du conseiller d'Etat chargé du département.(24)
+9 Ce congé sans traitement prend effet à la rentrée scolaire et se termine à la fin du mois durant lequel l'enseignant atteint l'âge requis. Il n'excéde pas la durée comprise entre la
+rentrée scolaire et le 31 décembre de l'année concernée.(24)
 
 Chapitre VI Remise des pièces
 Art. 34 Remise des pièces
@@ -378,7 +383,6 @@ Chapitre VII Traitements
 Art. 36 Compensation – créance
 L’Etat ne peut compenser le traitement avec une créance contre le membre du personnel enseignant que dans la mesure où le traitement est saisissable; toutefois, les créances
 dérivant d’un dommage causé intentionnellement peuvent être compensées sans restriction.
-
 Art. 37 Service obligatoire
 1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoire, le membre du personnel enseignant de nationalité suisse a droit à la totalité de son
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
@@ -451,12 +455,12 @@ c) la classe et le traitement initial;
 d) l'affiliation à la caisse de prévoyance du personnel enseignant.
 2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'une nouvelle lettre de la conseillère ou du conseiller d'Etat chargé du département pour les lettres a et c,
 du secrétaire général, respectivement du directeur général avec l'accord du secrétaire général, lorsque cet accord est exigé par la conseillère ou le conseiller d'Etat, pour la lettre b.
+
 Art. 48(11)
 Art. 49 Affectation
 1 La lettre de nomination, le cas échéant de stabilisation, ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre
 école ou, le cas échéant, dans un autre niveau d'enseignement (primaire ou secondaire, y inclus le tertiaire non HES) que celui pour lequel il a été nommé ou, le cas échéant, stabilisé.
 En principe, un changement d'affectation ne peut entraîner de diminution de salaire. Sont réservés les cas individuels de changements d'affectation intervenant comme alternative à la
-
 résiliation des rapports de service pour motif fondé au sens de l'article129A, alinéa 3, de la loi sur l'instruction publique. (11)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
@@ -536,12 +540,12 @@ que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'embl
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport sur les faits retenus contre lui et sur la sanction envisagée.
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 7 Les statuts de la caisse de prévoyance sont réservés.
+
 Art. 58(7) Suspension provisoire
 1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat peut, de son propre chef ou à la demande de l'intéressé, suspendre
 provisoirement le membre du personnel enseignant auquel une faute, de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction, est reprochée.
 2 Cette décision est notifiée par lettre motivée.
 3 La suspension provisoire peut entraîner la suppression de toutes prestations à la charge de l'Etat.
-
 4 A l'issue de l'enquête administrative, il est veillé à ce que l'intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des
 devoirs de service ou de fonction peut cependant agir rétroactivement au jour d'ouverture de l'enquête administrative.
 Art. 59 Autorité disciplinaire
@@ -619,13 +623,13 @@ décision sur recours ouvre la voie de recours à la chambre administrative de l
 
 Titre III Dispositions relatives aux chargées et chargés d’enseignement
 Chapitre I Définition, engagement, affectation
+
 Art. 66 Chargée et chargé d’enseignement
 Est une chargée ou un chargé d'enseignement la maîtresse ou le maître au bénéfice de tous les titres requis pour l'enseignement et, dans l'enseignement professionnel, de l'expérience
 professionnelle exigée :
 1° qui est en période probatoire en vue d'une nomination;
 2° qui exerce dans l'enseignement professionnel une activité accessoire à l'année parallèlement à une activité professionnelle principale du même domaine;
 3° qui dispense un enseignement professionnel spécialisé pour une durée déterminée;
-
 4° qui exerce une activité d'enseignement à temps partiel inférieure à 50%, sauf dans des situations particulières justifiées.
 Art. 67(10) Autorité d’engagement
 L’engagement d'une chargée ou d'un chargé d'enseignement est du ressort de la direction générale dans l’enseignement primaire. Il relève de la direction d’établissement scolaire dans
@@ -705,13 +709,13 @@ c) si les prestations professionnelles sont jugées insuffisantes. (7)
 les rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
 Art. 78(7) Résiliation avant la fin de l’année scolaire
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
+
 a) avec effet immédiat, en particulier :
 1° en cas de violation grave des devoirs de service ou de fonction;
 b) avec préavis de 3 mois pour la fin d'un mois :
 1° en cas d'inaptitude à remplir les exigences du poste,
 2° en cas d'inaptitude à observer les devoirs liés à la fonction,
 3° en cas de disparition durable d'un motif d'engagement.
-
 Dans ces cas, le département renonce en principe immédiatement aux services de la chargée ou du chargé d'enseignement.
 2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
 Art. 79 Invalidité
@@ -788,12 +792,12 @@ b) l'engagement en qualité de maîtresse ou maître en formation dans l'enseign
 c) la durée de l'engagement qui correspond, en principe, à une année scolaire ou à une période inférieure dûment précisée;
 d) l'indication du traitement;
 e) les conditions de renouvellement ou de non-renouvellement de l'engagement;
+
 f) la charge de l'enseignement et la répartition des heures hebdomadaires;
 g) l'obligation de tenir l'employeur régulièrement informé de la progression de la formation en vue de l'obtention du titre requis, notamment de tout arrêt, suspension, élimination
 ou échec définitif de la formation;(20)
 h) l'affiliation à la caisse de prévoyance. (20)
 3 Le renouvellement éventuel de l'engagement n'implique pas la nécessité de confier à la maîtresse ou au maître en formation dans l'enseignement professionnel le même nombre
-
 d'heures que précédemment.(20)
 
 Chapitre II Traitement, absence pour cause de maladie ou d’accident
@@ -871,12 +875,12 @@ auprès de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
+
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre VI(20) Dispositions relatives aux maîtresses et maîtres stagiaires en responsabilité dans
 l'enseignement secondaire général
-
 Chapitre I(20) Définition, engagement, modalités du stage
 Art. 98(20) Conditions
 1 Peuvent être engagées en tant que maîtresses et maîtres stagiaires en responsabilité toutes les personnes inscrites à la maîtrise universitaire spécialisée en enseignement
@@ -953,6 +957,7 @@ a) prononcé par la supérieure ou le supérieur hiérarchique, en accord avec s
 1° le blâme;
 b) prononcée par la conseillère ou le conseiller d'Etat chargé du département :
 2° la réduction du traitement à l'intérieur de la classe de fonction.
+
 Art. 110 (20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
@@ -1029,11 +1034,11 @@ b) prononcées par la conseillère ou le conseiller d'Etat chargé du départeme
 3° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 122 (20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
+
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
 
 Chapitre IV Fin des rapports de service
 Art. 123 (20) Non-renouvellement
-
 1 Le non-renouvellement de l'engagement d'une suppléante ou d'un suppléant n'est possible que dans les cas suivants :
 a) s'il résulte de l'engagement d'un fonctionnaire ou d'une chargée ou d'un chargé d'enseignement, ou si l'activité exercée par la suppléante ou le suppléant est supprimée;
 b) si la suppléante ou le suppléant cesse de remplir les conditions d'engagement et, en particulier, si elle ou il ne poursuit pas régulièrement sa formation pédagogique
@@ -1111,10 +1116,10 @@ s'avère pas possible.
 4 L'engagement éventuel dans une autre catégorie de personnel enseignant n’implique pas la nécessité de leur confier le même nombre d’heures que précédemment.
 
 Chapitre II(20) Traitement, absence pour cause de maladie et accident
+
 Art. 133 (20) Traitement
 Le traitement est fixé par la loi sur le traitement.
 Art. 134 (20) Absence pour cause de maladie ou d'accident
-
 1 Pendant la première année de service à l'Etat de Genève, le traitement est :
 a) réduit de moitié, en cas d'absence continue ou discontinue pour cause de maladie justifiée excédant :
 1° 2 semaines de travail durant les 3 premiers mois,
@@ -1190,10 +1195,10 @@ Art. 144 (20) Nature de l'engagement
 auxiliaire.
 2 Lorsque la suppléance porte sur une période supérieure à 3 mois, le contrat fait l'objet d'une lettre d'engagement adressée par l'autorité d'engagement.
 3 Les dispositions du titre dixième du code des obligations sont applicables, dans la mesure où le présent règlement n'y déroge pas.
+
 Art. 145 (20) Remise des pièces
 Chaque suppléante ou suppléant auxiliaire reçoit, au moment où son inscription a été enregistrée, tout document pouvant lui être utile pour l'accomplissement de sa tâche, ainsi que les
 indications relatives à sa rémunération.
-
 Art. 146 (20) Condition de réputation, état de santé
 1 La suppléante ou le suppléant auxiliaire doit apporter la preuve de sa bonne réputation.
 2 Les questions relatives à l'état de santé sont régies par l'article 5 du présent règlement.
@@ -1263,12 +1268,12 @@ Titre XI(20) Commission paritaire
 Art. 160 (20) Constitution
 Il est institué un organe paritaire sous la dénomination « commission paritaire ».
 Art. 161 (20) Compétences
+
 1 La commission paritaire a pour but de garantir l’application objective du statut du corps enseignant; elle favorise l’application de la jurisprudence des Tribunaux ou des organes de
 recours, ainsi que de toute mesure que l’expérience ou les circonstances rendent opportune.
 2 Elle a notamment pour mission de :
 a) veiller à la diffusion de toute information concernant l’administration scolaire d’une part et les associations professionnelles d’autre part;
 b) favoriser l’information entre les directions d’enseignement ainsi qu’entre celles-ci et les administrations fédérales, cantonales et municipales;
-
 c) examiner les problèmes relatifs à la formation et au perfectionnement professionnels;
 d) faire toute remarque, critique ou suggestion propre à atteindre les buts assignés à l’organisation de l’administration scolaire;
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
@@ -1400,3 +1405,5 @@ Renumérotation des articles :
 10.11.2010 24.11.2010
 23. n.t. : rectification selon 7C/1, B 2 05 (4/3, 65/1, 65/2, 65/4, 65/6, 80/1, 80/2, 80/4, 80/6, 97/1, 97/2, 97/4, 97/6, 112/1, 112/2, 112/4, 112/6, 127/1, 127/2, 127/4, 127/6, 141/1, 01.01.2011 01.01.2011
 141/2, 141/4, 141/6, 167/2)
+24. n. : 33/8, 33/9
+09.02.2011 17.02.2011
