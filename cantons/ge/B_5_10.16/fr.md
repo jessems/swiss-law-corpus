@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/172504/fr"
+version: "2011-02-17"
+source: "https://www.lexfind.ch/tolv/172505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -284,34 +284,27 @@ h) le 31 décembre.(1)
 2 Les membres du corps enseignant ont congé le 1 er mai.
 Art. 30 Congés spéciaux
 1 Les membres du corps enseignant ont droit aux congés spéciaux suivants :
-a)
-
-mariage ou partenariat enregistré
+a) mariage ou partenariat enregistré
 
 1 semaine avec traitement plein (6)
 
 b) mariage ou partenariat enregistré d’un enfant, d’un frère, d’une sœur, d’un beau-frère, d’une belle-sœur, d’un enfant
-du conjoint ou partenaire enregistré
-Dans les autres cas d’invitation à un mariage ou à un partenariat enregistré, une retenue de la moitié du
-traitement est opérée
-
 1 jour (6)
-
-c)
+du conjoint ou partenaire enregistré
+Dans les autres cas d’invitation à un mariage ou à un partenariat enregistré, une retenue de la moitié du traitement est
+opérée
+c) pour le père : naissance ou adoption d’un enfant
 
 2 semaines (15)
 
-pour le père : naissance ou adoption d’un enfant
-
-d) dècès du conjoint, du partenaire enregistré, du père, de la mère, d’un enfant
+d) dècès du conjoint, du partenaire enregistré, du père, de la mère,
+d’un enfant
 
 1 semaine (6)
 
-e)
+e) décès d’un ascendant ou d’un descendant au 2 e degré
 
 3 jours
-
-décès d’un ascendant ou d’un descendant au 2 e degré
 
 f) décès d’un ascendant ou d’un descendant au 1 er degré du conjoint ou du partenaire enregistré
 
@@ -322,15 +315,11 @@ g) décès d’un ascendant ou descendant au 2 e degré du conjoint ou du parten
 1 jour (6)
 
 d’un neveu, d’une nièce
-h)
-
-décès d’un frère, d’une soeur, d’un beau-frère, d’une belle-soeur, d’un gendre, d’une bru
+h) décès d’un frère, d’une soeur, d’un beau-frère, d’une belle-soeur, d’un gendre, d’une bru
 
 2 jours
 
-i)
-
-décès d’autres personnes : temps nécessaire pour assister aux obsèques
+i) décès d’autres personnes : temps nécessaire pour assister aux obsèques
 
 ½ jour à 1 jour
 
@@ -345,16 +334,11 @@ ou lorsque ces personnes ne font pas ménage commun avec l’intéressé
 2 semaines par année, avec retenue d’un quart du
 traitement(6)
 
-k)
-
-déménagement
+k) déménagement
 
 2 jours
 
-l)
-
-un congé sans retenue de traitement est accordé pour assister aux séances convoquées par les autorités scolaire, politique ou judiciaire concernant un tiers.
-
+l) un congé sans retenue de traitement est accordé pour assister aux séances convoquées par les autorités scolaire, politique ou judiciaire concernant un tiers.
 2 La date du congé coïncide avec l’événement qui le justifie.
 3 L’autorité scolaire est compétente pour fixer, d’entente avec l’intéressé, les modalités du congé.
 Art. 31 Congé maternité et congé parental
@@ -392,18 +376,23 @@ le retour en fonction.(14)
 département.(12)
 6 A l’expiration du congé, le droit à réintégrer la fonction avec le traitement et le taux d’activité précédemment acquis y afférent est garanti.
 7 Les membres du corps enseignant qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leurs fonctions à la fin des 3 ans.
+8 En dérogation aux alinéas 1, 2 et 6, les membres du corps enseignant qui atteignent l'âge leur donnant droit à une rente temporaire au sens de la loi instaurant des mesures
+d'encouragement à la retraite anticipée, du 15 décembre 1994, entre le 1er septembre et le 31 décembre de l'année concernée et qui remplissent les autres conditions légales
+permettant l'octroi de ladite rente peuvent bénéficier d'un congé extraordinaire sans traitement sur décision de la conseillère ou du conseiller d'Etat chargé du département.(24)
+9 Ce congé sans traitement prend effet à la rentrée scolaire et se termine à la fin du mois durant lequel l'enseignant atteint l'âge requis. Il n'excéde pas la durée comprise entre la
+rentrée scolaire et le 31 décembre de l'année concernée.(24)
 Art. 34 Vacances
 1 Sept semaines de vacances, dont trois semaines consécutives au minimum , sont garanties aux membres du corps enseignant. Elles doivent être prises pendant les périodes de
 suspension des cours.(1)
 2 En cas de maladie, d’accident, de maternité ou de service obligatoire ne permettant pas de bénéficier de 7 semaines de vacances, dont 3 semaines de vacances consécutives, les
 jours perdus sont compensés en principe pendant les périodes de suspension des cours.
+
 3 Lorsque l’activité professionnelle s’étend sur moins d’une année académique, le droit aux vacances est proportionnel à la durée du travail effectué, calculé sur une base annuelle de 7
 semaines de vacances.
 
 Chapitre VII Traitement
 Art. 35 Principe
 1 Le traitement des membres du corps enseignant est fixé conformément à la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du
-
 pouvoir judiciaire et des établissements hospitaliers(23), du 21 décembre 1973, et à son règlement d’application, du 17 octobre 1979, sous réserve des dispositions du présent chapitre.
 2 Le membre du corps enseignant a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou de toute autre cause
 dans les limites des dispositions relatives aux congés, aux vacances, aux absences pour maladie, accident, maternité ouservice obligatoire.
@@ -561,7 +550,6 @@ Art. 43 Augmentations annuelles
 1 Les membres du corps enseignant sont mis au bénéfice des augmentations annuelles dès leur engagement. Le traitement minimal correspond à la classe de traitement position 0 de
 l’échelle des traitements, le traitement maximal à la classe de traitement position 22.(14)
 2 Lorsque le traitement initial se situe en dessous de la classe de traitement, le traitement des membres du corps enseignant est coulissé dans sa classe de traitement à l’obtention du
-
 titre requis pour la fonction.
 Art. 44 Réintégration
 1 Les membres du corps enseignant qui réintègrent l’enseignement après une interruption d’une année au plus se voient octroyer la contre-valeur du nombre d’augmentations annuelles
@@ -643,13 +631,13 @@ Chapitre IX Invalidité, résiliation pour motif fondé(9)
 Art. 51 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'un membre du corps enseignant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir les devoirs de sa fonction.(12)
+
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser l’intéressée ou l’intéressé dans une autre fonction.
 3 A moins qu'elle ne soit reconnue d'un commun accord par la conseillère ou le conseiller d'Etat chargé du département, la caisse de prévoyance et le membre du corps enseignant
 concerné, l'incapacité de remplir les devoirs de service doit être constatée à la suite d'un examen médical approfondi pratiqué par le médecin-conseil de l'Etat en collaboration avec le
 médecin de la caisse de prévoyance et le ou les médecins traitants de l'intéressée ou de l'intéressé.(12)
 4 Les statuts de la caisse de prévoyance sont réservés.
 Art. 52(9) Résiliation des rapports de service pour motif fondé
-
 1 La conseillère ou le conseiller d'Etat chargé du département peut, pour motif fondé, résilier les rapports de service d'un membre du corps professoral HES nommé. La décision est
 motivée.(12)
 2 La conseillère ou le conseiller d'Etat chargé du département peut, pour motif fondé, résilier les rapports de service d'un membre du corps enseignant non nommé, dans les cas graves,
@@ -722,6 +710,7 @@ services mettent des panneaux à disposition des organisations.
 Art. 63 Respect de la vie privée
 Le respect par l’employeur de la vie privée des membres du corps enseignant est garanti.
 Art. 63A(9) Entretien de service
+
 1 Un entretien de service entre le membre du personnel enseignant HES et son supérieur hiérarchique a pour objet les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un responsable des ressources humaines soit présent.
 3 La convocation doit parvenir au membre du personnel 10 jours ouvrables avant l’entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du
@@ -730,7 +719,6 @@ l'instruction publique, du 6 novembre 1940, sont envisagées, une représentante
 d'infraction aux devoirs une mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article 129A de la loi sur l’instruction publique, du 6 novembre 1940, sont envisagées
 à titre exceptionnel.
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
-
 5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du
 personnel enseignant dans le délai imparti.
 Art. 64 Résiliation en temps inopportun
@@ -748,7 +736,7 @@ la demande expresse du membre du corps enseignant, le certificat ne porte que su
 Art. 67(16) Recours
 1 Dans les cas prévus aux articles 48, alinéa 1, lettres b et c, 49, alinéa 1, 50 à 53, 58, alinéa 3, 66 et 82, le membre du corps enseignant a le droit de recourir dans les 30 jours contre
 la décision prise à son égard auprès du Tribunal administratif.
-2 Le recours est déposé au greffe du Tribunal administratif.
+2 Le recours est déposé au greffe de la chambre administrative du Tribunal administratif.
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du corps enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours au Tribunal administratif dans les 30 jours dès sa communication.
@@ -804,6 +792,7 @@ Art. 74(1) Période probatoire et formation didactique
 1 Pour la ou le professeur HES, la ou le chargé de cours HES et la ou le chargé d'enseignement HES, la période probatoire est en principe de 2 ans. Elle fait l'objet d'une analyse
 annuelle des prestations par la direction qui tient compte des avis exprimés, conformément aux dispositions fédérales et/ou intercantonales en matière de gestion de qualité et
 d'évaluation interne. La période probatoire peut être raccourcie ou prolongée d'une année au plus. (7)
+
 2 La ou le professeur HES, la ou le chargé de cours HES et la ou le chargé d'enseignement HES peuvent accomplir, durant la période probatoire en emploi, la formation didactique
 exigée selon les dispositions prévues par les instances fédérales et intercantonales.
 Art. 75 Renouvellement
@@ -820,7 +809,7 @@ d) en cas de refus de suivre la formation didactique exigée ou si l’intéress
 e) lorsque l’intéressée ou l'intéressé cesse de remplir une autre condition d’engagement. (1)
 3 En cas de non-renouvellement de l'engagement par l'une ou l'autre des parties, l'avis doit être donné par lettre recommandée ou remis en main propre, au plus tard le 31 mai pour le
 début de l'année académique suivante.(5)
-Art. 76 Nomination – nature de l’engagement
+Art. 76 Nomination – Nature de l’engagement
 La nomination est un acte administratif soumis à l’accord de l’intéressé ou sollicité par lui.
 Art. 77(1) Conditions de nomination
 Pour être nommé professeure ou professeur HES, chargée ou chargé de cours HES ou chargée ou chargé d'enseignement HES, l’intéressée ou l'intéressé doit remplir les conditions
@@ -890,6 +879,7 @@ du corps enseignant, y compris ceux d’autres établissements HES.
 4 Il participe au choix des méthodes d’évaluation et à leur mise en oeuvre.
 5 Il participe à l’élaboration et à la mise en œuvre des mesures de la gestion de qualité et contribue, en particulier par ses suggestions, à l’amélioration des prestations d’enseignement
 aux étudiantes et étudiants et au suivi de leur formation dans l’optique de leur réussite.
+
 Recherche
 
 6 Il assure la responsabilité de projets de recherche appliquée-développement et de transfert de technologies, respectivement de recherche fondamentale et d’expérimentation dans les
@@ -898,7 +888,6 @@ Art. 85 Autres caractéristiques liées à la fonction
 1 La ou le professeur HES exerce son activité principale dans une école genevoise HES.
 2 Il est rattaché, sur le plan administratif, à une école genevoise HES.
 3 La ou le professeur HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
-
 Art. 85A(1) Responsable de filière
 1 Sur mandat, la professeure ou le professeur HES assure en outre l'une des charges suivantes décrites dans un cahier des charges :
 a) responsable de filière ou d'unité d'enseignement et de recherche;
@@ -971,6 +960,7 @@ Art. 91 Autres caractéristiques liées à la fonction
 Chapitre V(17) Professeure ou professeur HES honoraire
 Art. 91A(17) Professeure ou professeur HES honoraire
 1 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut proposer à la professeure ou au professeur HES qui prend sa retraite ou
+
 quitte ses fonctions à la HES-SO Genève, le titre de professeure ou professeur HES honoraire, si elle ou il a apporté une contribution exceptionnelle au rayonnement de la HES-SO
 Genève.
 2 La directrice générale ou le directeur général propose à la conseillère ou au conseiller d’Etat chargé du département (19) la désignation au titre de professeure ou professeur HES
@@ -979,7 +969,6 @@ honoraire.
 par une professeure ou un professeur HES de l’école.
 4 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut autoriser, à titre exceptionnel, les professeures et professeurs HES
 honoraires à poursuivre des travaux de recherche d'envergure selon des modalités définies d'entente entre la direction de l’école, le corps professoral de l’unité de recherche concernée
-
 et la professeure ou le professeur HES honoraire.
 5 Les professeures et professeurs HES honoraires ne peuvent recevoir de traitement sous aucune forme.
 
@@ -1053,13 +1042,13 @@ analogie à l'engagement, au renouvellement et à la nomination.
 4 Une fonction non permanente d'accompagnatrice ou d'accompagnateur HEM est assimilée au vacataire et les dispositions du chapitre I du titre IIIA lui sont applicables par analogie.
 
 Chapitre V(13) Adjointe ou adjoint scientifique
+
 Art. 100 Responsabilités
 1 L’adjointe ou l’adjoint scientifique HES effectue des recherches scientifiques ou artistiques originales dans un domaine hautement spécialisé. (1)
 2 A cet effet, il peut être chargé d’un projet de recherche sur délégation d’une ou d’un professeur HES et être amené à encadrer des assistantes et assistants de recherche HES .
 3 Il participe à des activités d’enseignement dans son domaine de spécialisation, en particulier pour les cours et études postgrades.
 Art. 101 Autres caractéristiques liées à la fonction
 1 L’adjointe ou l’adjoint scientifique HES est un professionnel ou un artiste expérimenté qui s’est spécialisé dans un domaine particulier, en principe par le biais de cours ou études
-
 postgrades.(1)
 2 Son engagement est lié à un projet, financé ou non par un tiers, de recherche appliquée, de recherche fondamentale ou d’expérimentation.
 3 La durée de son engagement, ainsi que le taux d’activité, sont déterminés par la nature et l’étendue du projet. En principe, elle ne dépasse pas trois ans. Dans des cas exceptionnels,
@@ -1130,6 +1119,7 @@ représentants du corps enseignant, dont 6 choisis parmi le corps professoral et
 d’autres personnes en qualité d’experts.(2)
 4 Le secrétariat de la commission est assuré par la direction générale de la Haute Ecole de Genève. (2)
 Art. 105 Durée, désignation, élection
+
 1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er mars suivant.(2)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
 3 La nomination des représentantes et représentants du corps enseignant est faite sur proposition commune des associations ou fédération d'associations professionnelles concernées
@@ -1137,7 +1127,6 @@ qui veillent, de manière concertée, à une représentation équitable des éco
 4 La commission paritaire se réunit au moins une fois par trimestre sur convocation de la présidente ou du président ou en tout temps sur demande de la moitié de ses membres.
 
 Titre V Dispositions finales et transitoires
-
 Art. 106 (2) Dispositions transitoires
 1 Dans les écoles genevoises de la HES-SO et à l'école supérieure des beaux-arts, la phase transitoire de mise en application s'étend du 1 er octobre 2001 au 30 septembre 2006.
 2 Dans les écoles genevoises de la HES-S2, la phase transitoire de mise en application s'étend du 1 er janvier 2005 au 31 décembre 2009.
@@ -1233,6 +1222,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 21. n.t. : 104/1
 22. a. : 38
 23. n.t. : rectification selon 7C/1, B 2 05 (35/1, 39/2, 83/7)
+24. n. : 33/8, 33/9
 
 22.10.2003 30.10.2003
 
@@ -1260,6 +1250,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 28.07.2010
 28.07.2010
 31.08.2010
+09.02.2011
 
 01.01.2009
 09.04.2009
@@ -1271,3 +1262,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 01.03.2010
 05.08.2010
 31.08.2010
+17.02.2011
