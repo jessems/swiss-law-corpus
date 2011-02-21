@@ -5,22 +5,25 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/840"
 title: "Règlement du Tribunal fédéral du 5 décembre 2006 sur la communication électronique avec les parties et les autorités précédentes (RCETF)"
 short: "RCETF"
 lang: "fr"
-version: "2008-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/840/20081027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-840-20081027-fr-pdf-a.pdf"
+version: "2011-02-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/840/20110222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-840-20110222-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 173.110.29
 Règlement du Tribunal fédéral
-sur la communication électronique avec les parties et
-les autorités précédentes
+sur la communication électronique avec les parties
+et les autorités précédentes
 (RCETF)
-du 5 décembre 2006 (Etat le 27 octobre 2008)
+du 5 décembre 2006 (Etat le 22
+
+février 2011)
 
 Le Tribunal fédéral suisse,
 vu les art. 42, al. 4, et 60, al. 3, de la loi du 17 juin 2005 sur le Tribunal fédéral
 (LTF)1,
 arrête:
+
 Art. 1
 
 Objet et champ d’application
@@ -44,22 +47,20 @@ a.
 
 actes judiciaires:
 
-arrêts, dispositifs, décisions et communications du Tribunal fédéral;
-
-b.
-
-plate-forme de distribution
+b.3 plate-forme de distribution
 reconnue:
 
-guichet postal électronique, au sens de
-l’art. 2 de l’ordonnance du 17 octobre
-2007 sur la communication électronique
-dans le cadre d’une procédure administrative3, pouvant fournir notamment les prestations suivantes:
-– fourniture des quittances attestant
-du moment d’une communication
-électronique;
-– mise à disposition de cases postales
-électroniques;
+arrêts, dispositifs, décisions et
+communications du Tribunal fédéral;
+plate-forme de messagerie sécurisée, qui est
+reconnue par le département compétent pour
+la communication électronique avec
+l’administration fédérale et les autorités
+précédentes du Tribunal fédéral, pouvant
+fournir notamment les prestations suivantes:
+– fourniture des quittances attestant du
+moment d’une communication
+électronique,
 
 RO 2006 5677
 1
@@ -68,7 +69,8 @@ RS 173.110
 Nouvelle teneur selon le ch. I de l’O du TF du 23 sept. 2008, en vigueur depuis le
 27 oct. 2008 (RO 2008 4691).
 3
-RS 172.021.2
+Nouvelle teneur selon le ch. I de l’O du TF du 17 janv. 2011, en vigueur depuis le
+22 fév. 2011 (RO 2011 641).
 
 1
 
@@ -76,13 +78,16 @@ RS 172.021.2
 
 Autorités judiciaires fédérales
 
+– protection des documents transmis par
+voie électronique contre des accès non
+autorisés;
 c.
 
 case postale électronique:
 
-case postale installée sur la plate-forme
-de distribution dans laquelle sont déposés
-les messages électroniques en vue de leur
+case postale installée sur la plate-forme de
+distribution dans laquelle sont déposés les
+messages électroniques en vue de leur
 téléchargement;
 
 d.
@@ -91,7 +96,8 @@ signature électronique
 reconnue:
 
 signature électronique conforme à la loi du
-19 décembre 2003 sur la signature électronique (SCSE)4.
+19 décembre 2003 sur la signature
+électronique (SCSE)4.
 
 Art. 35
 
@@ -132,7 +138,6 @@ Exclusion de responsabilité
 
 Le Tribunal fédéral exclut toute responsabilité si la plate-forme de distribution ne
 confirme pas la réception du mémoire dans le délai fixé. L’exclusion de responsabilité vaut tant pour la connexion à la plate-forme de distribution que pour la plateforme elle-même.
-
 4
 5
 
@@ -142,8 +147,8 @@ RS 943.03
 Nouvelle teneur selon le ch. I de l’O du TF du 23 sept. 2008, en vigueur depuis le
 27 oct. 2008 (RO 2008 4691).
 
-Communication électronique avec les parties et
-les autorités précédentes
+Communication électronique avec les parties et les autorités précédentes.
+R du TF
 
 Art. 7
 
@@ -175,7 +180,8 @@ Le présent règlement entre en vigueur le 1er janvier 2007.
 
 6
 
-L’annexe n’est pas publiée au RO.
+L’annexe n’est pas publiée au RO. Elle peut être consultée à l’adresse Internet suivante:
+www.bger.ch > Tribunal fédéral > Communication électronique > Recours électronique.
 
 3
 
