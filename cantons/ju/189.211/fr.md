@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "189.211"
 title: "Ordonnance sur le stage et les examens de notaire"
 lang: "fr"
-version: "2006-12-01"
-source: "https://www.lexfind.ch/tolv/49590/fr"
+version: "2011-02-22"
+source: "https://www.lexfind.ch/tolv/49591/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9366"
 format: "pdf"
 ---
@@ -82,8 +82,8 @@ SECTION 2 : Examens
 Commission des
 examens
 
-Art. 5 1 Une commission des examens est nommée tous les quatre ans
-par le Tribunal cantonal.
+Art. 5 1 Une commission des examens est nommée par le Tribunal
+cantonal pour la durée de la législature.7)
 2
 
 Elle se compose d'un membre au moins du Tribunal cantonal, du
@@ -105,9 +105,8 @@ Désistement
 
 La commission s'organise elle-même.
 
-Art. 6 1 L'examinateur est tenu de se désister, lorsque les conditions de
-l'article 22, alinéa 1, lettre b, de la loi sur le statut des magistrats et
-fonctionnaires2) sont réalisées.
+Art. 6 1 L'examinateur est tenu de se désister dans les cas de récusation
+prévus par le Code de procédure administrative8).7)
 2
 
 Il en va de même lorsque le candidat a accompli une partie de son
@@ -165,68 +164,107 @@ connaissances suffisantes en comptabilité commerciale.
 Première partie
 des examens
 
-Art. 11 La première partie des examens a pour objet :
+Art. 117) La première partie des examens a pour objet :
 Epreuves écrites :
-rédaction d'une consultation ou d'un jugement en matière pénale,
-administrative ou civile.
+Rédaction d'une consultation, d'un avis de droit, d'un jugement ou d'une
+pièce de procédure en matière pénale, administrative ou civile.
 Epreuves orales :
 Les épreuves orales portent sur les branches suivantes :
 Durée de
 l'interrogation
 1.
+
+organisation judiciaire, procédure civile, poursuite
+pour dettes et la faillite
+
+25 min.
+
 2.
+
+droit administratif jurassien (chapitres choisis)
+
+25 min.
+
 3.
+
+droit pénal spécial et procédure pénale
+
+25 min.
+
 4.
 
-organisation judiciaire, procédure civile jurassienne,
-poursuite pour dettes et la faillite
-droit administratif jurassien (chapitres choisis)
-droit pénal spécial et procédure pénale jurassienne
 procédure administrative et droit constitutionnel
 jurassien
 
-25 min.
-25 min.
-25 min.
 20 min.
-
-Les candidats au notariat qui sont déjà titulaires d'un brevet d'avocat
-jurassien sont d'office dispensés de la première partie des examens.
 
 3
 
 189.211
 
+Les candidats au notariat qui sont déjà titulaires d'un brevet d'avocat
+jurassien sont d'office dispensés de la première partie des examens. Les
+titulaires d'un autre brevet d'avocat suisse sont dispensés des épreuves
+écrites ainsi que des épreuves orales mentionnées aux chiffres 1 et 3 cidessus.
 Deuxième partie
 des examens
 
 Art. 12 La deuxième partie des examens a pour objet :
 Epreuves écrites :
-rédaction de deux actes notariés.
+Rédaction de deux actes notariés.
 Epreuves orales :
 Les épreuves orales portent sur les branches suivantes :
 Durée de
 l'interrogation
 1.
+
+droit de la famille (effets généraux du mariage,
+régime matrimoniaux, tutelle, curatelle)
+
+20 min.
+
+droit des successions et droit international privé
+(régimes matrimoniaux et successions)
+
+25 min.
+
+droit réels (propriété foncière, servitudes et
+charges foncières, gages immobiliers et mobiliers)
+
+20 min.
+
+droit des obligations, partie spéciale (vente,
+échange, donation, bail, prêt, mandat,
+cautionnement, rente viagère, contrat d'entretien
+viager)
+
+20 min.
+
+5.
+
+droit commercial et droit de change
+
+25 min.
+
+6.
+
+droit fiscal jurassien
+
+20 min.
+
+7.
+
+législation sur le notariat, y compris la législation
+sur le registre foncier et les us et coutumes
+
+30 min.
+
 2.
 3.
 4.
 
-5.
-6.
-7.
-
 Publicité et durée
 des épreuves
-
-20 min.
-25 min.
-20 min.
-
-20 min.
-25 min.
-20 min.
-30 min.
 
 Art. 13 1 Les examens oraux sont publics. Les travaux écrits se font
 sous surveillance.
@@ -234,26 +272,16 @@ sous surveillance.
 
 Notes
 
-droit de la famille (effets généraux du mariage,
-régime matrimoniaux, tutelle, curatelle)
-droit des successions et droit international privé
-(régimes matrimoniaux et successions)
-droit réels (propriété foncière, servitudes et
-charges foncières, gages immobiliers et mobiliers)
-droit des obligations, partie spéciale (vente,
-échange, donation, bail, prêt, mandat,
-cautionnement, rente viagère, contrat d'entretien
-viager)
-droit commercial et droit de change
-droit fiscal jurassien
-législation sur le notariat, y compris la législation
-sur le registre foncier et les us et coutumes
-
 Chaque épreuve écrite dure six heures.
 
 Art. 14 1 Les notes des candidats sont fixées par la commission, sur la
 proposition de l'examinateur, selon les points d'appréciation de 6 à 1, les
 fractions inférieures ou supérieures à 1/2 n'étant pas admises.
+
+4
+
+189.211
+
 2
 
 Les notes des examens écrits comptent double.
@@ -267,11 +295,6 @@ et si aucune note inférieure à 2 n'a été attribuée.
 Le candidat qui n'a pas obtenu à l'épreuve écrite du premier examen la
 note 3 au moins ne peut se présenter aux épreuves orales. Il est réputé
 avoir échoué.3)
-
-4
-
-189.211
-
 5
 
 Le candidat qui n'a pas obtenu aux épreuves écrites du deuxième
@@ -319,6 +342,10 @@ abrogatoire
 Art. 19 L'ordonnance du 6 mars 1979 sur le stage et les examens de
 notaire est abrogée.
 
+5
+
+189.211
+
 Dispositions
 transitoires
 
@@ -327,11 +354,6 @@ et qui étaient en période de stage au 1er janvier 1979 seront admis à se
 présenter aux examens de notaire dans le Canton s'ils remplissent les
 conditions du règlement bernois sur les examens de notaire du 16
 septembre 1958.
-
-5
-
-189.211
-
 2
 
 L'examen devra être subi dans les cinq ans dès le 1er janvier 1979 et
@@ -359,6 +381,9 @@ Le chancelier : Joseph Boinay
 5)
 6)
 
+7)
+8)
+
 RSJU 189.11
 RSJU 173.11
 Nouvelle teneur selon le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le
@@ -368,5 +393,7 @@ Introduit par le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le 1er
 20 janvier 1982
 Nouvelle teneur selon le ch. l de l'ordonnance du 24 octobre 2006, en vigueur depuis
 le 1er décembre 2006
+Nouvelle teneur selon le ch. l de l'ordonnance du 22 février 2011
+RSJU 175.1
 
 6
