@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Acte constitutif de l'Organisation des Nations Unies pour le développement industriel, du 8 avril 1979 (avec annexes)"
 lang: "fr"
-version: "2007-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20070205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20070205-fr-pdf-a.pdf"
+version: "2011-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20110223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20110223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvé par l’Assemblée fédérale le 20 juin 19801
 Instrument de ratification déposé par la Suisse le 10 février 1981
 Entré en vigueur pour la Suisse le 21 juin 1985
 
-(Etat le 5 février 2007)
+(Etat le 23
+
+février 2011)
 
 Préambule
 Les Etats parties au présent Acte constitutif,
@@ -718,9 +720,8 @@ l’Organisation, à la Convention sur les privilèges et immunités des institu
 immunités des Nations Unies, ceux qui sont définis dans cette dernière
 Convention, à moins que ledit Etat ne notifie au Dépositaire, au moment du
 dépôt de son instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion, qu’il n’appliquera pas cette dernière Convention à l’Organisation; la Convention sur les privilèges et immunités des Nations Unies
-cesse de s’appliquer à l’Organisation trente jours après que ledit Etat en a
-donné notification au Dépositaire;
+d’adhésion, qu’il n’appliquera pas cette dernière Convention à l’Organisation; la Convention sur les privilèges et immunités des Nations Unies cesse de s’appliquer à l’Organisation trente jours après que ledit Etat en a donné
+notification au Dépositaire;
 
 c)
 
@@ -1019,7 +1020,7 @@ recommandations dont lesdites parties tiennent le plus grand compte.
 
 ONUDI
 
-Champ d’application le 5 février 20073
+Champ d’application le 23 février 20113
 Etats parties
 
 Ratification
@@ -1063,8 +1064,6 @@ Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
-Corée (Sud)
-Costa Rica
 
 9 septembre
 24 octobre
@@ -1104,8 +1103,6 @@ Costa Rica
 16 mai
 9 juillet
 14 septembre
-30 décembre
-26 octobre
 
 3
 
@@ -1149,8 +1146,6 @@ Entrée en vigueur
 1983
 1982
 1981
-1980
-1987
 
 21 juin
 24 octobre
@@ -1190,8 +1185,6 @@ Entrée en vigueur
 12 juillet
 8 juillet
 24 juin
-21 juin
-26 octobre
 
 1985
 2000
@@ -1231,11 +1224,11 @@ Entrée en vigueur
 1985
 1985
 1985
-1985
-1987
 
+RO 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063 et
+2011 1029.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.dfae.admin.ch/traites).
 
 21
 
@@ -1248,6 +1241,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
@@ -1291,9 +1286,9 @@ Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
-Koweït
-Laos*
 
+30 décembre
+26 octobre
 4 novembre
 2 juin
 16 mars
@@ -1337,13 +1332,13 @@ Laos*
 3 juin
 13 novembre
 8 avril
-7 avril
-3 juin
 
 22
 
 Entrée en vigueur
 
+1980
+1987
 1981
 1992 A
 1981
@@ -1387,9 +1382,9 @@ Entrée en vigueur
 1997 A
 1981
 1993 A
-1982
-1980
 
+21 juin
+26 octobre
 21 juin
 2 juin
 21 juin
@@ -1433,9 +1428,9 @@ Entrée en vigueur
 3 juin
 21 juin
 8 avril
-30 juillet
-3 septembre
 
+1985
+1987
 1985
 1992
 1985
@@ -1479,8 +1474,6 @@ Entrée en vigueur
 1997
 1985
 1993
-1985
-1985
 
 0.974.11
 
@@ -1491,6 +1484,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Koweït
+Laos*
 Lesotho
 Liban
 Libéria
@@ -1531,12 +1526,12 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
-Pérou
-Philippines
-Pologne
+Curaçao
+Sint Maarten
 
+7 avril
+3 juin
 18 juin
 2 août
 10 mai
@@ -1577,14 +1572,14 @@ Pologne
 10 septembre
 2 décembre
 10 octobre
-10 octobre
 24 décembre
-13 septembre
-7 janvier
-5 mars
+10 octobre
+10 octobre
 
 Entrée en vigueur
 
+1982
+1980
 1981
 1983
 1990
@@ -1625,12 +1620,12 @@ Entrée en vigueur
 1986
 1981
 1980
-1980
 1985
-1982
 1980
-1985
+1980
 
+30 juillet
+3 septembre
 21 juin
 6 août
 10 mai
@@ -1671,12 +1666,12 @@ Entrée en vigueur
 10 septembre
 18 juillet
 21 juin
-21 juin
 1er janvier
 21 juin
 21 juin
-21 juin
 
+1985
+1985
 1985
 1985
 1990
@@ -1717,9 +1712,7 @@ Entrée en vigueur
 1986
 1985
 1985
-1985
 1986
-1985
 1985
 1985
 23
@@ -1733,6 +1726,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Pérou
+Philippines
+Pologne
 Portugal
 Qatar
 République centrafricaine
@@ -1745,6 +1741,7 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -1774,8 +1771,10 @@ Turquie
 Ukraine*
 Uruguay
 Vanuatu
-Venezuela
 
+13 septembre
+7 janvier
+5 mars
 21 mai
 9 décembre
 8 janvier
@@ -1788,6 +1787,7 @@ Venezuela
 11 août
 11 décembre
 30 mars
+11 décembre
 22 février
 24 octobre
 6 décembre
@@ -1817,12 +1817,14 @@ Venezuela
 10 juin
 24 décembre
 17 août
-28 janvier
 
 24
 
 Entrée en vigueur
 
+1982
+1980
+1985
 1984
 1985 A
 1982
@@ -1835,6 +1837,7 @@ Entrée en vigueur
 1982
 1985 A
 1987 A
+2008 A
 1985
 1983
 2000 A
@@ -1864,8 +1867,10 @@ Entrée en vigueur
 1985
 1980
 1987 A
-1983
 
+21 juin
+21 juin
+21 juin
 21 juin
 9 décembre
 9 janvier
@@ -1878,6 +1883,7 @@ Entrée en vigueur
 19 novembre
 11 décembre
 30 mars
+11 décembre
 14 avril
 21 juin
 6 décembre
@@ -1907,8 +1913,10 @@ Entrée en vigueur
 21 juin
 21 juin
 17 août
-21 juin
 
+1985
+1985
+1985
 1985
 1985
 1986
@@ -1921,6 +1929,7 @@ Entrée en vigueur
 1985
 1985
 1987
+2008
 1986
 1985
 2000
@@ -1950,7 +1959,6 @@ Entrée en vigueur
 1985
 1985
 1987
-1985
 
 0.974.11
 
@@ -1961,11 +1969,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Venezuela
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+28 janvier
 6 mai
 29 janvier
 15 mai
@@ -1976,15 +1986,18 @@ Zimbabwe
 Entrée en vigueur
 
 1983
+1983
 1982
 1981
 1985 A
 
+21 juin
 19 juillet
 29 juillet
 21 juin
 21 juin
 
+1985
 1985
 1985
 1985
