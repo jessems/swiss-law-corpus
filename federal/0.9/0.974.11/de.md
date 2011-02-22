@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Satzung der Organisation der Vereinten Nationen vom 8. April 1979 für industrielle Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2007-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20070205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20070205-de-pdf-a.pdf"
+version: "2011-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20110223/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20110223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Februar 1981
 In Kraft getreten für die Schweiz am 21. Juni 1985
 
-(Stand am 5. Februar 2007)
+(Stand am 23. Februar 2011)
 
 Präambel
 Die Vertragsstaaten dieser Satzung,
@@ -114,8 +114,7 @@ c)
 
 sie schafft neue und entwickelt bestehende Konzepte und Ansätze der industriellen Entwicklung auf globaler, regionaler und nationaler Ebene sowie in
 den einzelnen Wirtschaftszweigen und führt im Hinblick auf die Festlegung
-neuer Richtlinien für eine harmonische und ausgewogene industrielle Entwicklung Studien und Untersuchungen durch, wobei sie gebührend berücksichtigt, wie Länder mit verschiedenen sozialökonomischen Systemen
-Industrialisierungsprobleme lösen;
+neuer Richtlinien für eine harmonische und ausgewogene industrielle Entwicklung Studien und Untersuchungen durch, wobei sie gebührend berücksichtigt, wie Länder mit verschiedenen sozialökonomischen Systemen Industrialisierungsprobleme lösen;
 
 d)
 
@@ -125,14 +124,12 @@ Sektor;
 
 e)
 
-sie begünstigt die und beteiligt sich an der Ausarbeitung integrierter und
-interdisziplinärer Ansätze zur beschleunigten Industrialisierung der Entwicklungsländer;
+sie begünstigt die und beteiligt sich an der Ausarbeitung integrierter und interdisziplinärer Ansätze zur beschleunigten Industrialisierung der Entwicklungsländer;
 
 f)
 
 sie stellt ein Forum und ein Instrument dar, das den Entwicklungsländern
-und den Industrieländern zur Verfügung steht für ihre Kontakte, Konsultationen und, auf Ersuchen der beteiligten Länder, für Verhandlungen zur
-Industrialisierung der Entwicklungsländer;
+und den Industrieländern zur Verfügung steht für ihre Kontakte, Konsultationen und, auf Ersuchen der beteiligten Länder, für Verhandlungen zur Industrialisierung der Entwicklungsländer;
 
 g)
 
@@ -172,12 +169,10 @@ sie organisiert und fördert industrielle Ausbildungsprogramme, die den Entwickl
 
 l)
 
-sie berät und unterstützt in enger Zusammenarbeit mit den zuständigen
-Organen der Vereinten Nationen, den Spezialorganisationen und der Internationalen Atomenergie-Agentur die Entwicklungsländer bei der Nutzbarmachung, Erhaltung und örtlichen Verarbeitung ihrer Naturschätze, um die
+sie berät und unterstützt in enger Zusammenarbeit mit den zuständigen Organen der Vereinten Nationen, den Spezialorganisationen und der Internationalen Atomenergie-Agentur die Entwicklungsländer bei der Nutzbarmachung, Erhaltung und örtlichen Verarbeitung ihrer Naturschätze, um die
 Industrialisierung dieser Länder zu fördern;
 
-m) sie stellt Muster- und Demonstrationsanlagen zur Beschleunigung der
-Industrialisierung in bestimmten Wirtschaftszweigen zur Verfügung;
+m) sie stellt Muster- und Demonstrationsanlagen zur Beschleunigung der Industrialisierung in bestimmten Wirtschaftszweigen zur Verfügung;
 n)
 
 sie erarbeitet besondere Massnahmen zur Förderung der Zusammenarbeit
@@ -203,8 +198,7 @@ bereitzustellen;
 
 r)
 
-sie hilft auf Antrag der Regierungen von Entwicklungsländern bei der
-Beschaffung ausländischen Kapitals zur Finanzierung bestimmter Industrievorhaben zu reellen, gerechten und beiderseits annehmbaren Bedingungen.
+sie hilft auf Antrag der Regierungen von Entwicklungsländern bei der Beschaffung ausländischen Kapitals zur Finanzierung bestimmter Industrievorhaben zu reellen, gerechten und beiderseits annehmbaren Bedingungen.
 
 Kapitel II
 Teilnahme
@@ -344,10 +338,7 @@ eingesetzt werden;
 d)
 
 sie ist befugt, mit Zweidrittelmehrheit der anwesenden und abstimmenden
-Mitglieder Abkommen oder Übereinkommen zu beschliessen, die in die
-Zuständigkeit der Organisation fallende Angelegenheiten betreffen, und
-bezüglich solcher Abkommen oder Übereinkommen Empfehlungen an die
-Mitglieder zu richten;
+Mitglieder Abkommen oder Übereinkommen zu beschliessen, die in die Zuständigkeit der Organisation fallende Angelegenheiten betreffen, und bezüglich solcher Abkommen oder Übereinkommen Empfehlungen an die Mitglieder zu richten;
 
 0.974.11
 
@@ -403,8 +394,7 @@ a)
 
 Er überwacht im Auftrag der Konferenz die Durchführung des genehmigten
 Arbeitsprogramms und die Einhaltung des entsprechenden ordentlichen
-Haushalts und Betriebshaushalts sowie die Durchführung anderer
-Beschlüsse der Konferenz;
+Haushalts und Betriebshaushalts sowie die Durchführung anderer Beschlüsse der Konferenz;
 
 7
 
@@ -414,8 +404,7 @@ Wirtschaftliche und technische Zusammenarbeit
 
 b)
 
-er empfiehlt der Konferenz einen Beitragsschlüssel für die Ausgaben im
-ordentlichen Haushalt;
+er empfiehlt der Konferenz einen Beitragsschlüssel für die Ausgaben im ordentlichen Haushalt;
 
 c)
 
@@ -586,18 +575,15 @@ die Organisation zu finanzieren sind.
 UNIDO
 
 2. Der Programm- und Haushaltsausschuss prüft die Vorschläge des Generaldirektors und unterbreitet dem Rat seine Empfehlungen zu dem vorgeschlagenen Arbeitsprogramm und den entsprechenden Voranschlägen für den ordentlichen Haushalt
-und den Betriebshaushalt. Die Empfehlungen des Ausschusses bedürfen zur
-Annahme der Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder.
+und den Betriebshaushalt. Die Empfehlungen des Ausschusses bedürfen zur Annahme der Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder.
 3. Der Rat prüft die Vorschläge des Generaldirektors zusammen mit den Empfehlungen des Programm- und Haushaltsausschusses und verabschiedet das Arbeitsprogramm, den ordentlichen Haushalt und den Betriebshaushalt mit den ihm notwendig
 erscheinenden Änderungen, um sie der Konferenz zur Prüfung und Genehmigung
 vorzulegen. Der Rat verabschiedet diese Vorlagen mit Zweidrittelmehrheit der
 anwesenden und abstimmenden Mitglieder.
 4. a)
 
-Die Konferenz prüft das Arbeitsprogramm sowie den entsprechenden
-ordentlichen Haushalt und Betriebshaushalt, welche ihr vom Rat vorgelegt
-werden, und genehmigt sie mit Zweidrittelmehrheit der anwesenden und
-abstimmenden Mitglieder.
+Die Konferenz prüft das Arbeitsprogramm sowie den entsprechenden ordentlichen Haushalt und Betriebshaushalt, welche ihr vom Rat vorgelegt
+werden, und genehmigt sie mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder.
 
 b)
 
@@ -611,9 +597,8 @@ können und die noch nicht nach den Absätzen 2 und 3 geprüft wurden, können v
 der Konferenz nur genehmigt werden, wenn ihnen ein vom Generaldirektor aufgestellter Kostenvoranschlag beigefügt ist. Entschliessungen, Beschlüsse oder Änderungen, die nach Ansicht des Generaldirektors mit Kosten verbunden sind, können
 von der Konferenz nicht genehmigt werden, bevor der Programm- und Haushaltsausschuss und danach der Rat, die zur gleichen Zeit wie die Konferenz tagen,
 Gelegenheit hatten, nach den Absätzen 2 und 3 tätig zu werden. Der Rat legt seine
-Beschlüsse der Konferenz vor. Die Genehmigung solcher Entschliessungen,
-Beschlüsse und Änderungen durch die Konferenz bedarf der Zweidrittelmehrheit
-aller Mitglieder.
+Beschlüsse der Konferenz vor. Die Genehmigung solcher Entschliessungen, Beschlüsse und Änderungen durch die Konferenz bedarf der Zweidrittelmehrheit aller
+Mitglieder.
 Art. 15
 
 Pflichtbeiträge
@@ -660,8 +645,7 @@ Beziehungen zu den Vereinten Nationen
 
 Die Organisation ist mit den Vereinten Nationen verbunden; sie bildet eine der in
 Artikel 57 der Charta der Vereinten Nationen vorgesehenen Spezialorganisationen.
-Alle nach Artikel 63 der Charta geschlossenen Abkommen bedürfen der Genehmigung durch die Konferenz, die mit Zweidrittelmehrheit der anwesenden und
-abstimmenden Mitglieder auf Empfehlung des Rates erteilt wird.
+Alle nach Artikel 63 der Charta geschlossenen Abkommen bedürfen der Genehmigung durch die Konferenz, die mit Zweidrittelmehrheit der anwesenden und abstimmenden Mitglieder auf Empfehlung des Rates erteilt wird.
 Art. 19
 
 Beziehungen zu anderen Organisationen
@@ -736,10 +720,8 @@ Beilegung von Streitigkeiten und Einholung von Gutachten
 1. a)
 
 Jede Streitigkeit zwischen zwei oder mehr Mitgliedern über die Auslegung
-oder Anwendung dieser Satzung und ihrer Anhänge, die nicht durch Verhandlungen beigelegt werden kann, wird dem Rat unterbreitet, sofern die
-beteiligten Parteien keine andere Art der Beilegung vereinbaren. Ist die
-Streitigkeit für ein nicht im Rat vertretenes Mitglied von besonderer Bedeutung, so hat dieses das Recht, sich nach vom Rat zu beschliessenden Regeln
-vertreten zu lassen.
+oder Anwendung dieser Satzung und ihrer Anhänge, die nicht durch Verhandlungen beigelegt werden kann, wird dem Rat unterbreitet, sofern die beteiligten Parteien keine andere Art der Beilegung vereinbaren. Ist die Streitigkeit für ein nicht im Rat vertretenes Mitglied von besonderer Bedeutung,
+so hat dieses das Recht, sich nach vom Rat zu beschliessenden Regeln vertreten zu lassen.
 13
 
 0.974.11
@@ -818,8 +800,7 @@ Unterzeichnerstaaten. Die Ratifikations-, Annahme- oder Genehmigungsurkunden
 dieser Staaten werden beim Depositar hinterlegt.
 3. Nach dem Inkrafttreten dieser Satzung gemäss Artikel 25 Absatz 1 können die in
 Artikel 3 Buchstabe a bezeichneten Staaten, die diese Satzung nicht unterzeichnet
-haben, sowie Staaten, deren Aufnahmeantrag nach Buchstabe b jenes Artikels
-genehmigt wurde, durch Hinterlegung einer Beitrittsurkunde dieser Satzung beitreten.
+haben, sowie Staaten, deren Aufnahmeantrag nach Buchstabe b jenes Artikels genehmigt wurde, durch Hinterlegung einer Beitrittsurkunde dieser Satzung beitreten.
 Art. 25
 
 Inkrafttreten
@@ -830,13 +811,11 @@ sind, dass diese Satzung in Kraft treten soll.
 2. Diese Satzung tritt in Kraft:
 a)
 
-für Staaten, welche die in Absatz 1 erwähnte Notifikation vorgenommen
-haben, am Tag des Inkrafttretens dieser Satzung,
+für Staaten, welche die in Absatz 1 erwähnte Notifikation vorgenommen haben, am Tag des Inkrafttretens dieser Satzung,
 
 b)
 
-für Staaten, die vor dem Inkrafttreten dieser Satzung eine Ratifikations-,
-Annahme- oder Genehmigungsurkunde hinterlegt, nicht aber die in Absatz 1
+für Staaten, die vor dem Inkrafttreten dieser Satzung eine Ratifikations-, Annahme- oder Genehmigungsurkunde hinterlegt, nicht aber die in Absatz 1
 erwähnte Notifikation vorgenommen haben, am Tag, an dem sie dem Depositar notifizieren, dass die Satzung für sie in Kraft tritt,
 
 c)
@@ -921,8 +900,7 @@ Zu den Verwaltungs-, Forschungs- und sonstigen ordentlichen Ausgaben der
 Organisation zählen Ausgaben
 a) für interregionale und regionale Berater;
 b) für kurzfristige Beratungsdienste durch Beamte der Organisation;
-c) für Sitzungen einschliesslich Fachsitzungen, die in dem aus dem
-ordentlichen Haushalt der Organisation finanzierten Arbeitsprogramm
+c) für Sitzungen einschliesslich Fachsitzungen, die in dem aus dem ordentlichen Haushalt der Organisation finanzierten Arbeitsprogramm
 vorgesehen sind;
 d) für die Unterstützung des Programms, die aus Vorhaben der technischen Hilfe erwachsen, soweit diese Ausgaben der Organisation nicht
 von der die Vorhaben finanzierenden Quelle zurückerstattet werden.
@@ -930,8 +908,7 @@ von der die Vorhaben finanzierenden Quelle zurückerstattet werden.
 2.
 
 Die den vorstehenden Bestimmungen entsprechenden konkreten Vorschläge
-sind anwendbar, nachdem sie gemäss Artikel 14 vom Programm- und Haushaltsausschuss geprüft, vom Rat angenommen und von der Konferenz
-genehmigt worden sind.
+sind anwendbar, nachdem sie gemäss Artikel 14 vom Programm- und Haushaltsausschuss geprüft, vom Rat angenommen und von der Konferenz genehmigt worden sind.
 
 B. Um das Arbeitsprogramm der Organisation auf dem Gebiet der industriellen
 Entwicklung wirksamer zu gestalten, werden mit höchstens 6 Prozent des gesamten
@@ -956,13 +933,14 @@ Tätigkeit dieser Schiedsgerichte und Kommissionen folgende Vorschriften:
 1.
 
 Eröffnung des Verfahrens
-Innerhalb von drei Monaten, nachdem der Rat eine ihm nach Artikel 22
-Absatz 1 Buchstabe a unterbreitete Streitigkeit geprüft hat, oder, wenn er
-diese Prüfung nicht abgeschlossen hat, innerhalb von achtzehn Monaten
-nach Unterbreitung der Streitigkeit können alle Streitparteien dem Generaldirektor innerhalb von einundzwanzig Monaten nach der Unterbreitung notifizieren, dass sie die Streitigkeit einem Schiedsgericht zu unterbreiten wünschen, oder kann jede dieser Parteien dem Generaldirektor notifizieren, dass
-sie die Streitigkeit einer Schlichtungskommission zu unterbreiten wünscht.
-Haben die Parteien eine andere Art der Beilegung vereinbart, so können sie
-dies innerhalb von drei Monaten nach Abschluss dieses besonderen Verfahrens dem Generaldirektor melden.
+Innerhalb von drei Monaten, nachdem der Rat eine ihm nach Artikel 22 Absatz 1 Buchstabe a unterbreitete Streitigkeit geprüft hat, oder, wenn er diese
+Prüfung nicht abgeschlossen hat, innerhalb von achtzehn Monaten nach Unterbreitung der Streitigkeit können alle Streitparteien dem Generaldirektor
+innerhalb von einundzwanzig Monaten nach der Unterbreitung notifizieren,
+dass sie die Streitigkeit einem Schiedsgericht zu unterbreiten wünschen, oder
+kann jede dieser Parteien dem Generaldirektor notifizieren, dass sie die
+Streitigkeit einer Schlichtungskommission zu unterbreiten wünscht. Haben
+die Parteien eine andere Art der Beilegung vereinbart, so können sie dies innerhalb von drei Monaten nach Abschluss dieses besonderen Verfahrens
+dem Generaldirektor melden.
 
 2.
 
@@ -977,8 +955,7 @@ besetzt.
 3.
 
 Verfahren und Tätigkeit
-a) Das Gericht oder die Kommission gibt sich eine Geschäftsordnung.
-Alle Entscheidungen in Verfahrens- oder Sachfragen können von der
+a) Das Gericht oder die Kommission gibt sich eine Geschäftsordnung. Alle Entscheidungen in Verfahrens- oder Sachfragen können von der
 Mehrheit der Mitglieder gefasst werden.
 b) Die Besoldung der Mitglieder des Gerichts oder der Kommission richtet
 sich nach der Finanzordnung der Organisation. Der Generaldirektor
@@ -1006,7 +983,7 @@ Parteien ernstlich zu berücksichtigen haben.
 
 UNIDO
 
-Geltungsbereich vom 5. Februar 20074
+Geltungsbereich am 23. Februar 20114
 Vertragsstaaten
 
 Ratifikation
@@ -1052,8 +1029,6 @@ Dschibuti
 Ecuador
 El Salvador
 Eritrea
-Fidschi
-Finnland
 
 9. September 1981
 9. Januar
@@ -1122,9 +1097,6 @@ Finnland
 1988
 20. Juni
 1995 B
-21. Dezember 1981
-5. Juni
-1981
 
 21. Juni
 1985
@@ -1199,14 +1171,12 @@ Finnland
 1988
 20. Juni
 1995
-30. Dezember 1985
-21. Juni
-1985
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063
+und 2011 1029. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 21
 
@@ -1221,6 +1191,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Fidschi
+Finnland
 Frankreich
 Gabun
 Gambia
@@ -1264,9 +1236,10 @@ Kuwait
 Laos*
 Lesotho
 Libanon
-Liberia
-Libyen
 
+21. Dezember 1981
+5. Juni
+1981
 30. März
 1982
 1. Februar
@@ -1343,11 +1316,10 @@ Libyen
 1981
 2. August
 1983
-10. Mai
-1990
-29. Januar
-1981
 
+30. Dezember 1985
+21. Juni
+1985
 21. Juni
 1985
 6. August
@@ -1431,10 +1403,6 @@ Libyen
 1985
 6. August
 1985
-10. Mai
-1990
-8. August
-1985
 
 22
 
@@ -1449,6 +1417,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Liberia
+Libyen
 Litauen
 Luxemburg
 Madagaskar
@@ -1476,7 +1446,8 @@ Niue
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -1490,11 +1461,11 @@ Peru
 Philippinen
 Polen
 Portugal
-Ruanda
-Rumänien
-Russland
-Sambia
 
+10. Mai
+1990
+29. Januar
+1981
 17. Oktober
 1991 B
 9. September 1983
@@ -1544,6 +1515,8 @@ Sambia
 24. Dezember 1985
 10. Oktober
 1980
+10. Oktober
+1980
 22. August
 1980
 19. Dezember 1980
@@ -1566,14 +1539,11 @@ Sambia
 1985
 21. Mai
 1984
-18. Januar
-1983
-28. November 1980
-22. Mai
-1985
-15. Mai
-1981
 
+10. Mai
+1990
+8. August
+1985
 17. Oktober
 1991
 21. Juni
@@ -1642,6 +1612,8 @@ Sambia
 1985
 21. Juni
 1985
+21. Juni
+1985
 10. September 1986
 18. Juli
 1985
@@ -1653,14 +1625,7 @@ Sambia
 1985
 21. Juni
 1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
+
 23
 
 0.974.11
@@ -1674,6 +1639,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
@@ -1713,11 +1683,15 @@ Ukraine*
 Ungarn
 Uruguay
 Usbekistan
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
 
+18. Januar
+1983
+28. November 1980
+22. Mai
+1985
+15. Mai
+1981
+11. Dezember 2008 B
 22. Februar
 1985
 21. Juni
@@ -1763,7 +1737,7 @@ Vereinigtes Königreich
 1981
 31. Juli
 2003 B
-8. September 1981
+18. September 1981
 13. August
 1986 B
 2. Mai
@@ -1787,14 +1761,16 @@ Vereinigtes Königreich
 24. Dezember 1980
 26. April
 1994 B
-17. August
-1987 B
-28. Januar
-1983
-4. Dezember 1981
-7. Juli
-1983
 
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+11. Dezember 2008
 14. April
 1986
 21. Juni
@@ -1867,14 +1843,6 @@ Vereinigtes Königreich
 1985
 26. April
 1994
-17. August
-1987
-21. Juni
-1985
-1. August
-1985
-21. Juni
-1985
 
 24
 
@@ -1887,33 +1855,51 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+17. August
+1987 B
+28. Januar
+1983
+4. Dezember 1981
+7. Juli
+1983
 6. Mai
+1983
 8. Januar
-28. April
-
-*
-
-Inkrafttreten
-
-1983
 1982
+28. April
 1983
 
+17. August
+21. Juni
+1. August
+21. Juni
 19. Juli
 9. Januar
 21. Juni
 
+*
+
+1987
+1985
+1985
+1985
 1985
 1986
 1985
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 25
