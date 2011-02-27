@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Règlement du Conseil national du 3 octobre 2003 (RCN)"
 short: "RCN"
 lang: "fr"
-version: "2010-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20101129/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20101129-fr-pdf-a.pdf"
+version: "2011-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20110228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20110228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ Règlement du Conseil national
 171.13
 
 (RCN)
-du 3 octobre 2003 (Etat le 29
+du 3 octobre 2003 (Etat le 28
 
-novembre 2010)
+février 2011)
 
 Le Conseil national,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -739,10 +739,15 @@ Art. 28a12
 
 Examen des motions et des postulats par le conseil
 
-Le conseil achève l’examen des motions adoptées par le Conseil des Etats ainsi que
+1 Le conseil achève l’examen des motions adoptées par le Conseil des Etats ainsi que
+
 des motions et des postulats déposés par une commission au plus tard à la deuxième
 session ordinaire suivant leur adoption ou la publication de l’avis du Conseil fédéral.
-Art. 28b13
+2 Si l’auteur d’une motion ou d’un postulat approuve la proposition du Conseil
+
+fédéral relative à son intervention et que cette proposition est combattue au sein du
+conseil, la motion ou le postulat est soumis au vote, sans droit à la parole, à la prochaine session ordinaire. L’art. 46, al. 3 et 4, n’est pas applicable.13
+Art. 28b14
 
 Examen préalable des initiatives parlementaires par le conseil
 
@@ -778,33 +783,27 @@ Procédure d’urgence
 1 Une interpellation ou une question peuvent être déclarées urgentes.
 2 L’urgence est déclarée:
 
+12
+
+13
+14
+
 a.
 
 pour les interpellations, par le bureau, sauf décision contraire du conseil;
 
 b.
 
-pour les questions, par le président; si celui-ci la refuse, le bureau statue. 14
-
-3 Une interpellation urgente doit avoir été déposée au plus tard au début de la troi-
-
-sième séance d’une session de trois semaines. Le Conseil fédéral y répond au cours
-de la même session.
-
-12
-
-13
-
-14
+pour les questions, par le président; si celui-ci la refuse, le bureau statue. 15
 
 Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
 en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir aussi les disp.
 trans. de cette mod. à la fin du présent texte.
+Introduit par le ch. I de l’A du 17 déc. 2010, en vigueur depuis le 28 fév. 2011
+(RO 2011 637; FF 2010 7367 7375).
 Introduit par le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications diverses),
 en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813). Voir aussi les disp.
 trans. de cette modification, à la fin du présent texte.
-Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 11
 
@@ -812,6 +811,10 @@ diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
 
 Assemblée fédérale
 
+3 Une interpellation urgente doit avoir été déposée au plus tard au début de la troi-
+
+sième séance d’une session de trois semaines. Le Conseil fédéral y répond au cours
+de la même session.
 4 Une question urgente doit avoir été déposée au moins une semaine avant la fin
 
 d’une session de trois semaines, et au plus tard le premier jour d’une session d’une
@@ -825,7 +828,7 @@ questions, de 90 minutes au plus, consacrée à l’actualité.
 2 Les questions doivent avoir été déposées par écrit avant la fin de la séance du
 
 matin du mercredi précédent; elles doivent être concises et ne pas comporter de
-développement. 15
+développement. 16
 3 Les questions sont distribuées aux députés avant le début de la séance; elles ne sont
 pas lues à la tribune.
 4 Le représentant du Conseil fédéral répond brièvement, à condition que l’auteur de
@@ -850,7 +853,22 @@ tion sur un événement ou un problème important de politique extérieure ou in
 3 Un projet de déclaration est classé d’office s’il n’a pas été examiné pendant la ses-
 
 sion en cours ou la session suivante.
+
+15
+16
+
+12
+
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
+diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
+
+Règlement du Conseil national
+
 Art. 33
+
+171.13
 
 Déclarations du Conseil fédéral
 
@@ -859,18 +877,7 @@ Déclarations du Conseil fédéral
 un problème important de politique extérieure ou intérieure.
 2 Sur proposition d’un député, le conseil peut décider de débattre de la déclaration.
 
-15
-
-12
-
-Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
-diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
-
-Règlement du Conseil national
-
-171.13
-
-d.16 Programme de la législature
+d.17 Programme de la législature
 Art. 33a
 
 Avis des groupes
@@ -905,13 +912,13 @@ par article) doit faire l’objet d’un débat organisé, conformément à l’
 gée de l’examen préalable commence l’examen du projet d’arrêté.
 3 Chacun des groupes dispose d’un temps de parole d’au moins dix minutes.
 
-e.17 Rapport de gestion du Conseil fédéral
+e.18 Rapport de gestion du Conseil fédéral
 Art. 33cbis
 En règle générale, les membres du Conseil fédéral et le chancelier de la Confédération défendent devant le Conseil national la partie du rapport de gestion du Conseil
 fédéral relative à leur département ou à la Chancellerie.
 
-16
 17
+18
 
 Introduite par le ch. I de l’A du 22 juin 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 3773 5231; FF 2006 1803 1825).
@@ -928,7 +935,7 @@ Section 3
 
 Organisation des séances du conseil
 
-Art. 33d18
+Art. 33d19
 
 Sessions
 
@@ -944,7 +951,7 @@ b.
 chaque année en session spéciale d’une durée maximale d’une semaine, à
 condition qu’un nombre suffisant d’objets soient prêts à être examinés.
 
-2 L’organisation de sessions extraordinaires est réservée (art. 2 LParl19).
+2 L’organisation de sessions extraordinaires est réservée (art. 2 LParl20).
 
 Art. 34
 
@@ -1001,8 +1008,8 @@ autre précision sous un titre générique.
 
 permettre l’élimination de divergences, ou l’examen d’objets ajournés ou le traitement d’interventions.
 
-18
 19
+20
 
 14
 
@@ -1069,7 +1076,7 @@ a.
 
 avant une élection, un vote sur l’ensemble ou un vote final, ou un vote sur
 une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution20;
+députés, conformément à l’art. 159, al. 3, de la Constitution21;
 
 b.
 
@@ -1095,7 +1102,7 @@ qui troublent par leur comportement les délibérations du conseil.
 
 ciplinaire au sens de l’art. 13, al. 1, LParl.
 3 Si la personne concernée fait recours, le conseil tranche sans discussion.
-20
+21
 
 RS 101
 
@@ -1223,8 +1230,8 @@ II:
 
 débat organisé
 
-IIIa:21 débat de groupe
-IIIb:22 débat de groupe réduit
+IIIa:22 débat de groupe
+IIIb:23 débat de groupe réduit
 IV: bref débat
 V: procédure écrite
 2 Lorsqu’il arrête le programme de la session, le bureau décide également des caté-
@@ -1235,9 +1242,9 @@ gories dans lesquelles classer les objets qui seront soumis à délibération.
 s’exprimer sur tout objet soumis à délibération, quelle que soit la catégorie dans
 laquelle il a été classé.
 
-21
-
 22
+
+23
 
 Anciennement ch. III. Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit
 parlementaire. Modifications diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733;
@@ -1281,17 +1288,17 @@ membres le temps de parole qui leur a été attribué.
 à aucun groupe.
 Art. 48
 
-Débat de groupe et bref débat23
+Débat de groupe et bref débat24
 
 1 En débat de groupe, seuls ont droit à la parole les porte-parole des groupes et les
 
 députés ayant déposé une proposition. En débat de groupe réduit, les temps de parole
 applicables au débat d’entrée en matière en vertu de l’art. 44 sont divisés par deux,
-sauf le temps de parole accordé aux autres orateurs visé à l’art. 44, al. 1, let. d. 24
+sauf le temps de parole accordé aux autres orateurs visé à l’art. 44, al. 1, let. d. 25
 2 En bref débat, seuls ont droit à la parole les porte-parole des minorités de commission.
 2bis Lors d’un bref débat traitant de motions ou de postulats déposés par un député ou
 un groupe, le premier député qui a proposé le rejet de l’intervention a droit à la
-parole. 25
+parole. 26
 3 L’art. 46, al. 3 et 4, est réservé en tout état de cause.
 
 Art. 49
@@ -1301,9 +1308,9 @@ Procédure écrite
 1 Il n’y a pas de droit à la parole en procédure écrite.
 2 L’art. 46, al. 3 et 4, est réservé en tout état de cause.
 
-23
 24
 25
+26
 
 18
 
@@ -1347,7 +1354,7 @@ Motion d’ordre
 1 Lorsqu’une motion d’ordre est déposée, le conseil l’examine sur-le-champ.
 2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
 
-discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de développer brièvement. 26
+discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de développer brièvement. 27
 3 Lorsque le conseil approuve une proposition de réexamen, il examine ultérieure-
 
 ment l’article ou le chapitre concerné.
@@ -1371,7 +1378,7 @@ Seconde lecture
 Tout projet de modification du présent règlement fait l’objet de deux lectures, sauf si
 la modification concernée est de portée mineure. Après vérification par la Commission de rédaction, le texte fait l’objet d’un vote final.
 
-26
+27
 
 Nouvelle teneur selon le ch. I de l’A du 3 oct. 2008 (Droit parlementaire. Modifications
 diverses), en vigueur depuis le 2 mars 2009 (RO 2009 733; FF 2008 1687 2813).
@@ -1419,10 +1426,10 @@ Publication des données relatives aux votes
 que scrutin. Les suffrages des députés et le résultat du vote sont affichés sur des
 panneaux électroniques.
 2 Le président communique le résultat du vote.
-3 Le résultat du vote est publié sous la forme d’une liste nominative. 27
+3 Le résultat du vote est publié sous la forme d’une liste nominative. 28
 4 Pour chacun des députés, une des mentions suivantes figure sur la liste nominative:
 
-27
+28
 
 20
 
@@ -1455,8 +1462,8 @@ Règlement du Conseil national
 171.13
 
 une délégation permanente au sens de l’art. 60 LParl ou pour cause de
-maternité, d’accident ou de maladie est considéré comme excusé.28
-5 ...29
+maternité, d’accident ou de maladie est considéré comme excusé.29
+5 ...30
 
 Art. 58
 
@@ -1485,7 +1492,7 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution30.
+la Constitution31.
 
 Art. 60
 
@@ -1515,10 +1522,10 @@ Accès à la salle du conseil et aux salles adjacentes
 1 Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes (anti-
 
 chambres et salles des pas perdus) est réservé:
-28
-
 29
+
 30
+31
 
 Nouvelle teneur selon le ch. I de l’A du 1er oct. 2010 (Députés excusés sur les listes
 nominatives présentant le résultat des votes), en vigueur depuis le 29 nov. 2010
@@ -1606,14 +1613,14 @@ Abrogation du droit en vigueur
 
 171.13
 
-Le règlement du Conseil national du 22 juin 199031 est abrogé.
+Le règlement du Conseil national du 22 juin 199032 est abrogé.
 Art. 64
 
 Dispositions transitoires relatives à la vérification des pouvoirs
 
 1 Jusqu’à l’entrée en vigueur de l’art. 189, al. 1, let. f, de la Constitution dans sa ver-
 
-sion du 12 mars 200032, le conseil, sur proposition du bureau provisoire, se prononce
+sion du 12 mars 200033, le conseil, sur proposition du bureau provisoire, se prononce
 sur les recours déposés contre une décision prise par un gouvernement cantonal
 portant sur la validité de l’élection d’un député.
 2 Le conseil se prononce:
@@ -1638,7 +1645,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-Dispositions transitoires de la modification du 3 octobre 200833
+Dispositions transitoires de la modification du 3 octobre 200834
 1. Disposition transitoire concernant l’art. 15
 Tout groupe ayant droit à des sièges supplémentaires au sein des commissions en
 vertu de l’art. 15, al. 1, let. a, se les voit attribuer à l’entrée en vigueur de la présente
@@ -1647,9 +1654,9 @@ modification pour la durée restante du mandat.
 Les art. 28a et 28b s’appliquent aux initiatives parlementaires, motions et postulats
 qui n’ont pas encore été déposés au moment de l’entrée en vigueur de la modification du 3 octobre 2008.
 
-31
 32
 33
+34
 
 [RO 1990 954, 1991 2158, 1992 505, 1994 362 2150, 1995 530 4358, 1998 782,
 1999 161 2612]

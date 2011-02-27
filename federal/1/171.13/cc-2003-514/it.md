@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/514"
 title: "Regolamento del Consiglio nazionale del 3 ottobre 2003 (RCN)"
 short: "RCN"
 lang: "it"
-version: "2010-11-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20101129/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20101129-it-pdf-a.pdf"
+version: "2011-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/514/20110228/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-514-20110228-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio nazionale
 171.13
 
 (RCN)
-del 3 ottobre 2003 (Stato 29 novembre 2010)
+del 3 ottobre 2003 (Stato 28 febbraio 2011)
 
 Il Consiglio nazionale,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -719,10 +719,15 @@ Art. 28a12
 
 Trattazione delle mozioni e dei postulati nella Camera
 
-Le mozioni accolte dall’altra Camera e le mozioni e i postulati di commissione sono
-trattati definitivamente al più tardi nella seconda sessione ordinaria rispettivamente
-dopo il loro accoglimento e il parere del Consiglio federale.
-Art. 28b13
+1 Le mozioni accolte dall’altra Camera e le mozioni e i postulati di commissione
+
+sono trattati definitivamente al più tardi nella seconda sessione ordinaria rispettivamente dopo il loro accoglimento e il parere del Consiglio federale.
+2 Se la proposta del Consiglio federale circa una mozione o un postulato è condivisa
+
+dall’autore ma è controversa in seno alla Camera, l’intervento in questione è posto in
+votazione, senza il diritto di chiedere la parola, nella sessione ordinaria successiva.
+L’articolo 46 capoversi 3 e 4 non è applicabile.13
+Art. 28b14
 
 Esame preliminare delle iniziative parlamentari nella Camera
 
@@ -758,35 +763,31 @@ Trattazione urgente
 1 Le interpellanze e le interrogazioni possono essere dichiarate urgenti.
 2 La dichiarazione d’urgenza compete:
 
+a.
 12
 
 13
-
 14
 
-a.
-
 all’Ufficio per le interpellanze, salvo decisione contraria della Camera;
-
-b.
-
-al presidente della Camera per le interrogazioni; se il presidente nega
-l’urgenza, l’Ufficio decide definitivamente.14
-
 Introdotto dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans.
 di detta modifica alla fine del presente testo.
+Introdotto dal n. I del D del CN del 17 dic. 2010, in vigore dal 28 feb. 2011
+(RU 2011 637; FF 2010 7133 7141).
 Introdotto dal n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).Vedi anche la disp. trans.
 di detta modifica alla fine del presente testo.
-Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
-modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 
 11
 
 171.13
+b.
 
 Assemblea federale
+
+al presidente della Camera per le interrogazioni; se il presidente nega
+l’urgenza, l’Ufficio decide definitivamente.15
 
 3 Le interpellanze urgenti devono essere presentate il più tardi all’inizio della terza
 
@@ -804,7 +805,7 @@ dedicata a questioni d’attualità; essa può protrarsi fino a 90 minuti al mas
 2 Le domande devono essere presentate per scritto, in termini succinti e senza moti-
 
 vazione, entro il mezzogiorno del mercoledì antecedente, prima della fine della
-seduta della Camera.15
+seduta della Camera.16
 3 Il testo delle domande è distribuito ai deputati prima dell’inizio della seduta; non
 
 ne è data lettura.
@@ -830,11 +831,13 @@ Può accettare il progetto, respingerlo o rinviarlo alla commissione.
 3 Il progetto di dichiarazione è tolto dal ruolo se non viene trattato nella sessione in
 
 corso o in quella successiva.
-
 15
+16
 
 12
 
+Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
+modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 
@@ -852,7 +855,7 @@ o problemi concernenti la politica estera o la politica interna.
 2 Su proposta di un deputato, la Camera può decidere d’aprire la discussione su una
 
 tale dichiarazione.
-d.16 Programma di legislatura
+d.17 Programma di legislatura
 Art. 33a
 
 Parere dei gruppi parlamentari
@@ -888,7 +891,7 @@ deliberazione di dettaglio) si procede a un dibattito organizzato secondo l’ar
 missione incaricata dell’esame preliminare inizi a deliberare sul decreto federale.
 3 Per ogni gruppo parlamentare il tempo di parola è di almeno 10 minuti.
 
-16
+17
 
 Introdotto dal n. I del D del 22 giu. 2007 (Programma di legislatura), in vigore dal
 1° dic. 2007 (RU 2007 3773 5231; FF 2006 1715 1735).
@@ -899,13 +902,13 @@ Introdotto dal n. I del D del 22 giu. 2007 (Programma di legislatura), in vigore
 
 Assemblea federale
 
-e.17 Rapporto di gestione del Consiglio federale
+e.18 Rapporto di gestione del Consiglio federale
 Art. 33cbis
 Di norma, i consiglieri federali e il cancelliere della Confederazione difendono
 dinanzi alla Camera le parti del rapporto di gestione del Consiglio federale concernenti rispettivamente il loro dipartimento e la Cancelleria federale.
 
 Sezione 3: Organizzazione delle sedute della Camera
-Art. 33d18
+Art. 33d19
 
 Sessioni
 
@@ -960,8 +963,8 @@ Ordine del giorno
 
 a.
 
-17
 18
+19
 
 14
 
@@ -1040,12 +1043,12 @@ Numero legale
 
 Il presidente accerta se la Camera è in numero legale:
 
-19
+20
 
 a.
 
 prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale19;
+conformemente all’articolo 159 capoverso 3 della Costituzione federale20;
 
 b.
 
@@ -1188,10 +1191,10 @@ II:
 
 dibattito organizzato
 
-IIIa:20 dibattito dei gruppi
-IIIb:21 dibattito dei gruppi breve
-20
+IIIa:21 dibattito dei gruppi
+IIIb:22 dibattito dei gruppi breve
 21
+22
 
 Originario n. III. Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 Introdotta n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche), in
@@ -1242,24 +1245,24 @@ tempo di parola che loro spetta.
 grua parte del tempo di parola complessivo.
 Art. 48
 
-Dibattito dei gruppi e dibattito breve22
+Dibattito dei gruppi e dibattito breve23
 
 1 Nel dibattito dei gruppi hanno diritto di parola soltanto i portavoce dei gruppi
 
 parlamentari e i proponenti. Nel dibattito dei gruppi ridotto il tempo di parola previsto per il dibattito di entrata in materia dall’articolo 44 è dimezzato, eccezion fatta
 per il tempo di parola assegnato agli altri oratori di cui all’articolo 44 capoverso 1
-lettera d.23
+lettera d.24
 2 Nel dibattito breve, hanno diritto di parola soltanto i relatori delle minoranze delle
 
 commissioni.
 2bis Nel dibattito breve su mozioni e postulati di singoli deputati o di gruppi, ha
 
-diritto di parola il primo deputato che ha proposto la reiezione dell’intervento.24
+diritto di parola il primo deputato che ha proposto la reiezione dell’intervento.25
 3 Rimane salvo in ogni caso l’articolo 46 capoversi 3 e 4.
 
-22
 23
 24
+25
 
 18
 
@@ -1377,11 +1380,11 @@ Pubblicazione dei dati relativi alle votazioni
 
 voti dei deputati e il risultato della votazione appaiono su tabelloni elettronici.
 2 Il presidente comunica il risultato della votazione.
-3 Il risultato è pubblicato sotto forma di elenco nominativo.25
+3 Il risultato è pubblicato sotto forma di elenco nominativo.26
 4 Sull’elenco nominativo si menziona per ogni deputato se:
 
-25
 26
+27
 
 20
 
@@ -1405,7 +1408,7 @@ e.
 
 è scusato; è considerato scusato il deputato che, al più tardi entro l’inizio
 della seduta, ha annunciato la sua assenza per l’intera durata della stessa a
-causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl o a causa di maternità, infortunio o malattia.26
+causa di un mandato conferitogli da una delegazione permanente conformemente all’articolo 60 LParl o a causa di maternità, infortunio o malattia.27
 Nuovo testo giusta il n. I del D del CN del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 733; FF 2008 1583 2665).
 Nuovo testo giusta il n. I del D del CN del 1° ott. 2010 (Assenze giustificate dalle votazioni sugli elenchi nominativi), in vigore dal 29 nov. 2010 (RU 2011 1; 2010 5261 5271).
@@ -1414,7 +1417,7 @@ R del Consiglio nazionale
 
 171.13
 
-5 ...27
+5 ...28
 
 Art. 58
 
@@ -1444,7 +1447,7 @@ c.
 
 nelle votazioni su disposizioni per la cui accettazione è richiesto il consenso
 della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale28.
+della Costituzione federale29.
 
 Art. 60
 
@@ -1474,8 +1477,8 @@ Accesso all’aula della Camera e alle sale laterali
 
 passi perduti e anticamera):
 
-27
 28
+29
 
 a.
 
@@ -1559,14 +1562,14 @@ Art. 63
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio nazionale del 22 giugno 199029 è abrogato.
+Il regolamento del Consiglio nazionale del 22 giugno 199030 è abrogato.
 Art. 64
 
 Disposizioni transitorie per la verifica dei poteri
 
 1 Fino all’entrata in vigore dell’articolo 189 capoverso 1 lettera f della Costituzione
 
-federale nel tenore del 12 marzo 200030, la Camera, su proposta dell’Ufficio provvisorio, decide sui ricorsi elettorali contro le decisioni di un governo cantonale concernenti la validità di un’elezione al Consiglio nazionale.
+federale nel tenore del 12 marzo 200031, la Camera, su proposta dell’Ufficio provvisorio, decide sui ricorsi elettorali contro le decisioni di un governo cantonale concernenti la validità di un’elezione al Consiglio nazionale.
 2 La Camera decide inoltre sui ricorsi:
 
 a.
@@ -1588,7 +1591,7 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-Disposizioni transitorie della modifica del 3 ottobre 200831
+Disposizioni transitorie della modifica del 3 ottobre 200832
 1. Disposizione transitoria dell’articolo 15
 Un gruppo parlamentare che, secondo l’articolo 15 capoverso 1 lettera a, ha diritto a
 seggi supplementari nelle commissioni, li ottiene all’entrata in vigore della presente
@@ -1598,9 +1601,9 @@ Gli articoli 28a e 28b si applicano alle iniziative parlamentari, alle mozioni e
 postulati non ancora presentati al momento dell’entrata in vigore della modifica del
 3 ottobre 2008.
 
-29
 30
 31
+32
 
 [RU 1990 954, 1991 2158, 1992 505; 1994 362 2150, 1995 530 4358, 1998 782,
 1999 161 2612]
