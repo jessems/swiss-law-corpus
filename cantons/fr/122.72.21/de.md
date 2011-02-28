@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20973/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/20975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -81,6 +81,7 @@ vorgenommen.
 2 Diese Einreihung wird in Richtlinien festgehalten, die vom Staatsrat
 genehmigt und den Anstellungsbehörden sowie dem Amt für Personal und
 Organisation zugestellt werden.
+
 Art. 6
 Zuordnung der Arbeitsstellen
 Jede Arbeitsstelle wird einer Referenzfunktion und einer Funktionsklasse
@@ -112,7 +113,7 @@ Inkrafttreten und Veröffentlichung
 2
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-⎯⎯⎯⎯⎯⎯⎯
+
 Einreihung der Funktionen des Personals des Staates Freiburg
 INHALTSVERZEICHNIS
 1 00
@@ -256,7 +257,7 @@ Apotheker – Chemiker
 Pflegepersonal
 Medizinisch-technisches und therapeutisches Personal
 Betriebs- und Hauswirtschaftspersonal
-⎯⎯⎯⎯⎯⎯⎯
+
 
 Abkürzungen
 AAFR
@@ -292,7 +293,6 @@ Gesetz über die Besoldungen des Staatspersonals
 Hochschulausbildung
 Hochschule für Technik und Architektur
 Höhere Technische Lehranstalt
-
 5
 
 Staatspersonal, Einreihung der Funktionen – B
@@ -337,7 +337,7 @@ Universität
 Vereinigung Schweizerischer Bibliothekare
 Kantonales Zeughaus
 Zivilschutz
-⎯⎯⎯⎯⎯⎯⎯
+
 
 Einreihung der Funktionen des Personals des Staates Freiburg
 Die mit dem Buchstaben a bezeichneten Funktionen wurden nach dem
@@ -1900,7 +1900,7 @@ Funktionen :
 
 KL
 
-Logopäde/in
+Logopädin/Logopäde
 Psychomotoriktherapeut/in
 Psychologe/in
 Fachpsychologe/in
@@ -1932,14 +1932,14 @@ Fachfrau/Fachmann Gesundheit
 Krankenpfleger/in FA SRK
 Krankenpfleger/in FA SRK mit
 
-20
+18–21
 20
 21–22
 24
 27–31
 30–33
 
-b
+a
 b
 a
 a
