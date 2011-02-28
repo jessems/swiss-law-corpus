@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502"
 title: "Ordinanza del 2 novembre 1994 sulla sistemazione dei corsi d'acqua (OSCA)"
 short: "OSCA"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20080701-it-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20110301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla sistemazione dei corsi d’acqua
 721.100.1
 
 (OSCA)
-del 2 novembre 1994 (Stato 1° luglio 2008)
+del 2 novembre 1994 (Stato 1° marzo 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 11 della legge federale del 21 giugno 19911 sulla sistemazione dei
@@ -71,27 +71,49 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 Lavori pubblici
 
-Sezione 2: 4 Misure
-Art. 2
+Sezione 2:4 Misure
+Art. 25
 
 Indennità per opere d’ingegneria idraulica
 
-1 Le indennità per misure che non richiedono spese particolari e per l’allestimento
+1 Le indennità per le opere d’ingegneria idraulica e per l’allestimento della documen-
 
-della documentazione di base sui pericoli sono accordate globalmente. L’ammontare
-delle indennità globali è negoziato tra l’Ufficio federale dell’ambiente (Ufficio
-federale) e il Cantone interessato ed è stabilito in base:
+tazione di base sui pericoli sono di norma accordate globalmente. L’ammontare delle
+indennità globali è negoziato tra l’Ufficio federale dell’ambiente (Ufficio federale) e
+il Cantone interessato ed è stabilito in base:
 a.
 
 al potenziale di pericolo e di danno;
 
 b.
 
-all’entità e alla qualità delle misure, nonché alla loro pianificazione.
+all’entità e alla qualità delle misure e della pianificazione.
 
-2 Le indennità per progetti onerosi il cui costo è superiore al milione di franchi sono
+2 Le indennità possono essere accordate nel singolo caso se le misure:
 
-accordate nel singolo caso. I contributi ai costi delle misure sono compresi tra il 35 e
+a.
+
+costano più di 5 milioni di franchi;
+
+b.
+
+interessano più di un Cantone o riguardano le acque sui confini nazionali;
+
+c.
+
+riguardano zone protette od oggetti registrati in inventari nazionali;
+
+d.
+
+richiedono una valutazione tecnica particolarmente complessa o specifica a
+causa delle possibili alternative o per altri motivi; oppure
+
+e.
+
+non erano prevedibili.
+
+3 I contributi ai costi delle misure secondo il capoverso 2 sono compresi tra il 35 e
+
 il 45 per cento e sono stabiliti in base:
 a.
 
@@ -99,16 +121,23 @@ al potenziale di pericolo e di danno;
 
 b.
 
-all’attuazione di un esame completo dei rischi;
+al grado di attuazione di un esame completo dei rischi;
 
 c.
 
-all’entità e alla qualità delle misure, nonché alla loro pianificazione.
+all’entità e alla qualità delle misure e della pianificazione.
 
-3 Se per un Cantone la realizzazione di misure di protezione straordinarie, segnata-
+4 Qualora un Cantone debba adottare misure di protezione straordinarie e particolar-
 
-mente in seguito a danni causati dal maltempo, è particolarmente onerosa, il contributo della Confederazione secondo il capoverso 2 può essere incrementato eccezionalmente a un massimo del 65 per cento dei costi delle misure.
-4 Non è accordata alcuna indennità per:
+mente onerose, segnatamente in seguito a danni causati dal maltempo, il contributo
+della Confederazione secondo il capoverso 3 può, in via eccezionale, essere aumentato sino a un massimo del 65 per cento dei costi delle misure.
+5 Non è accordata alcuna indennità per:
+
+4
+
+5
+
+2
 
 a.
 
@@ -120,7 +149,17 @@ b.
 misure volte a proteggere costruzioni e impianti turistici come teleferiche,
 sciovie, piste da sci e sentieri che si trovano al di fuori degli insediamenti.
 
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 2 dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli
+accordi programmatici nel settore ambientale), in vigore dal 1° mar. 2011 (RU 2011 649).
+
+Sistemazione dei corsi d’acqua
+
 Art. 3
+
+721.100.1
 
 Aiuti finanziari per la rivitalizzazione delle acque
 
@@ -147,19 +186,6 @@ all’importanza delle misure per la diversità biologica.
 
 globalmente. L’ammontare degli aiuti finanziari è negoziato tra l’Ufficio federale e il
 Cantone interessato.
-
-4
-
-2
-
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-
-Sistemazione dei corsi d'acqua
-
-721.100.1
-
 3 Gli aiuti finanziari per progetti onerosi il cui costo è superiore al milione di franchi
 
 sono accordati nel singolo caso. Il contributo ai costi delle misure è compreso tra il
@@ -168,8 +194,8 @@ sono accordati nel singolo caso. Il contributo ai costi delle misure è compreso
 collegamento degli habitat degni di protezione e per l’utilizzazione a scopi ricreativi.
 
 Sezione 3:
-Procedura per la concessione di indennità o aiuti finanziari globali5
-Art. 46
+Procedura per la concessione di indennità o aiuti finanziari globali6
+Art. 47
 
 Domanda
 
@@ -193,7 +219,24 @@ l’efficacia delle misure.
 3 Nel caso delle misure di portata intercantonale, i Cantoni garantiscono il coordina-
 
 mento delle domande con i Cantoni interessati.
-Art. 57
+
+6
+
+7
+
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+
+3
+
+721.100.1
+Art. 58
+
+Lavori pubblici
 
 Accordo programmatico
 
@@ -219,39 +262,16 @@ d.
 il controlling.
 
 3 L’accordo programmatico è stipulato per una durata massima di quattro anni.
-
-5
-
-6
-
-7
-
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-
-3
-
-721.100.1
-
-Lavori pubblici
-
 4 L’Ufficio federale emana direttive relative alla procedura in materia di accordi
 
 programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto
 dell’accordo programmatico.
+Art. 69
+
 Pagamento
 
-Art. 68
-
 Le indennità e gli aiuti finanziari globali sono pagati a rate.
-Art. 79
+Art. 710
 
 Rendicontazione e controllo
 
@@ -268,32 +288,13 @@ b.
 
 l’impiego dei sussidi federali versati.
 
-Art. 810
+Art. 811
 
 Adempimento parziale e sottrazione allo scopo
 
 1 L’Ufficio federale sospende totalmente o in parte i pagamenti rateali nel corso del
 
 programma se il Cantone:
-a.
-
-non adempie all’obbligo di rendicontazione (art. 7 cpv. 1);
-
-b.
-
-cagiona per colpa propria una grave inadempienza nella sua prestazione.
-
-2 Se, dopo la conclusione del programma, risulta che la prestazione è stata eseguita
-
-solo parzialmente, l’Ufficio federale ne esige la corretta esecuzione da parte del
-Cantone, stabilendo un termine adeguato.
-3 Se impianti o installazioni per i quali sono stati accordati aiuti finanziari o indennità
-sono sottratti al loro scopo, l’Ufficio federale può esigere che il Cantone ordini, entro
-un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
-4 Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annul-
-
-lata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 199011 sui
-sussidi (LSu).
 
 8
 
@@ -305,38 +306,53 @@ sussidi (LSu).
 
 4
 
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-RS 616.1
-
-Sistemazione dei corsi d'acqua
-
-Art. 8a12
-
-721.100.1
-
-Limiti finanziari
-
-Indennità e aiuti finanziari sono assegnati e versati nel singolo caso:
 a.
 
-fino a 3 milioni di franchi, dall’Ufficio federale;
+non adempie all’obbligo di rendicontazione (art. 7 cpv. 1);
 
 b.
 
-oltre 3 milioni di franchi, dall’Ufficio federale d’intesa con l’Amministrazione federale delle finanze.
+cagiona per colpa propria una grave inadempienza nella sua prestazione.
+
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+
+Sistemazione dei corsi d’acqua
+
+721.100.1
+
+2 Se, dopo la conclusione del programma, risulta che la prestazione è stata eseguita
+
+solo parzialmente, l’Ufficio federale ne esige la corretta esecuzione da parte del
+Cantone, stabilendo un termine adeguato.
+3 Se impianti o installazioni per i quali sono stati accordati aiuti finanziari o indennità
+sono sottratti al loro scopo, l’Ufficio federale può esigere che il Cantone ordini, entro
+un termine adeguato, la cessazione della sottrazione allo scopo o il suo annullamento.
+4 Se le lacune non sono colmate o la sottrazione allo scopo non cessa o non è annul-
+
+lata, la restituzione è retta dagli articoli 28 e 29 della legge del 5 ottobre 199012 sui
+sussidi (LSu).
+Art. 8a13
+
+Importo soglia
+
+Le indennità assegnate nel singolo caso superiori a 3 milioni di franchi sono decise
+dall’Ufficio federale d’intesa con l’Amministrazione federale delle finanze.
 
 Sezione 4:
 Procedura per la concessione di indennità o aiuti finanziari nel singolo
-caso13
-Art. 914
+caso14
+Art. 915
 
 Domanda
 
@@ -346,7 +362,7 @@ singolo caso.
 2 L’Ufficio federale emana direttive relative alle informazioni e ai documenti riguar-
 
 danti la domanda.
-Art. 1015
+Art. 1016
 
 Concessione e pagamento dei contributi
 
@@ -354,16 +370,6 @@ Concessione e pagamento dei contributi
 
 te decisione o stipula a tal fine un contratto con il Cantone.
 2 L’Ufficio federale paga i sussidi a seconda dello stato di avanzamento del progetto.
-
-Art. 1116
-
-Adempimento parziale e sottrazione allo scopo
-
-1 Se,
-
-nonostante un’intimazione, la misura per la quale sono stati accordati
-un’indennità o un aiuto finanziario non è stata eseguita o è stata eseguita dal Cantone
-solo in modo parziale, l’indennità o l’aiuto finanziario non sono versati o sono ridotti.
 
 12
 13
@@ -374,12 +380,12 @@ solo in modo parziale, l’indennità o l’aiuto finanziario non sono versati o
 
 16
 
+RS 616.1
 Introdotto dal n. I 61 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
-decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+decisionali nell’Amministrazione federale (RU 1996 2243). Nuovo testo giusta il n. I 2
+dell’O del 2 feb. 2011 (adeguamento allo sviluppo degli accordi programmatici nel settore
+ambientale, in vigore dal 1° mar. 2011 (RU 2011 649).
 Introdotto dal n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
 in vigore dal 1° gen. 2008 (RU 2007 5823).
 Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
@@ -392,13 +398,22 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 5
 
 721.100.1
+Art. 1117
 
 Lavori pubblici
+
+Adempimento parziale e sottrazione allo scopo
+
+1 Se,
+
+nonostante un’intimazione, la misura per la quale sono stati accordati
+un’indennità o un aiuto finanziario non è stata eseguita o è stata eseguita dal Cantone
+solo in modo parziale, l’indennità o l’aiuto finanziario non sono versati o sono ridotti.
 
 2 Se
 
 sono stati pagati indennità o aiuti finanziari e il Cantone, nonostante
-un’intimazione, non esegue la misura prevista o lo fa solo in modo parziale, la restituzione è retta dall’articolo 28 LSu17.
+un’intimazione, non esegue la misura prevista o lo fa solo in modo parziale, la restituzione è retta dall’articolo 28 LSu18.
 
 3 Se impianti o installazioni per i quali sono stati accordati indennità o aiuti finanziari
 sono sottratti al loro scopo, l’Ufficio federale può esigere che il Cantone ordini, entro
@@ -406,12 +421,12 @@ un termine adeguato, la cessazione della sottrazione allo scopo o il suo annulla
 4 Se la sottrazione allo scopo non cessa o non è annullata, la restituzione è retta
 
 dall’articolo 29 LSu.
-Art. 1218
+Art. 1219
 
 Rendicontazione e controllo
 
 Per la rendicontazione e il controllo si applica per analogia l’articolo 7.
-Art. 13 a 1519
+Art. 13 a 1520
 
 Capitolo 2: Vigilanza della Confederazione
 Art. 16
@@ -420,14 +435,43 @@ Preavviso relativo a misure di protezione contro le piene
 
 1 I Cantoni, prima di decidere su misure edilizie per la protezione contro le piene in
 
-virtù dell’articolo 3 capoverso 2 della legge, sottopongono il progetto, fatta eccezione per le misure che non richiedono spese particolari, all’Ufficio federale per preavviso.20
+virtù dell’articolo 3 capoverso 2 della legge, sottopongono il progetto, fatta eccezione per le misure che non richiedono spese particolari, all’Ufficio federale per preavviso.21
 2 Devono tuttavia essere obbligatoriamente sottoposti per preavviso i progetti che:
 
 a.
 
+17
+
+18
+19
+
+20
+
+21
+
+6
+
 riguardano le acque sui confini nazionali;
 
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+RS 616.1
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Abrogati dal n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
+finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
+1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+
+Sistemazione dei corsi d’acqua
+
 b.
+
+721.100.1
 
 hanno ripercussioni sulla protezione contro le piene di altri Cantoni o di Stati
 esteri;
@@ -443,33 +487,9 @@ riguardano zone protette od oggetti registrati in inventari nazionali.
 3 Nel caso di altre misure di protezione contro le piene, i Cantoni possono chiedere il
 
 preavviso dell’Ufficio federale.
+4 Il preavviso dell’Ufficio federale può pure fornire indicazioni sul principio e l’am-
 
-17
-18
-
-19
-
-20
-
-6
-
-RS 616.1
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-Abrogati dal n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione
-finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal
-1° gen. 2008 (RU 2007 5823).
-Nuovo testo giusta il n. I 9 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-
-Sistemazione dei corsi d'acqua
-
-721.100.1
-
-4 Il preavviso dell’Ufficio federale può pure fornire indicazioni sul principio e l’ammontare approssimativo di un’eventuale indennità.
-
+montare approssimativo di un’eventuale indennità.
 Art. 17
 
 Documenti
@@ -512,12 +532,23 @@ I servizi federali che prevedono misure le quali influiscono in modo considerevo
 sul deflusso di acque, sul trasporto di sostanze solide o sulla dinamica dei deflussi,
 segnatamente sull’altezza al colmo di piena, o che partecipano al loro finanziamento,
 chiedono il preavviso dell’Ufficio federale prima di prendere una decisione.
-Art. 18a21
+Art. 18a22
 
 Divieto di misure pericolose
 
 L’Ufficio federale può vietare l’adozione di misure che minacciano la protezione
 contro le piene o esigere la loro revoca.
+
+22
+
+Introdotto dal n. 5 dell’all. all’O del 6 dic. 1999 sull’organizzazione del Dipartimento
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (RU 2000 243).
+
+7
+
+721.100.1
+
+Lavori pubblici
 
 Capitolo 3: Esecuzione
 Sezione 1: Esecuzione da parte della Confederazione
@@ -534,18 +565,8 @@ Direttive
 L’Ufficio federale emana direttive segnatamente in materia di:
 a.
 
-21
-
 esigenze per la protezione contro le piene, misure per la protezione contro le
 piene e per la rivitalizzazione delle acque;
-Introdotto dal n. 5 dell’all. all’O del 6 dic. 1999 sull’organizzazione del Dipartimento
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (RS 172.217.1).
-
-7
-
-721.100.1
-
-Lavori pubblici
 
 b.
 
@@ -555,17 +576,17 @@ c.
 
 allestimento del conteggio riguardante indennità e aiuti finanziari.
 
-Art. 20a22
+Art. 20a23
 
 Geoinformazione
 
 L’Ufficio federale stabilisce i modelli di geodati e i modelli di rappresentazione
 minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato
 quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza
-del 21 maggio 200823 sulla geoinformazione.
+del 21 maggio 200824 sulla geoinformazione.
 
 Sezione 2: Esecuzione da parte dei Cantoni
-Art. 2124
+Art. 2125
 
 Regioni pericolose e spazio riservato alle acque
 
@@ -582,7 +603,24 @@ Sorveglianza
 
 I Cantoni esaminano periodicamente la situazione di pericolo delle acque nonché
 l’efficacia delle misure prese per la protezione contro le piene.
+
+23
+24
+25
+
+8
+
+Introdotto dal n. 4 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore dal
+1° lug. 2008 (RU 2008 2809).
+RS 510.620
+Nuovo testo giusta il n. 2 dell’all. 5 all’O del 28 nov. 1998 sulla protezione delle acque,
+in vigore dal 1° gen. 1999 (RU 1998 2863).
+
+Sistemazione dei corsi d’acqua
+
 Art. 23
+
+721.100.1
 
 Manutenzione
 
@@ -594,24 +632,7 @@ Sistemi d’allarme
 
 I Cantoni provvedono alla realizzazione e all’esercizio dei sistemi d’allarme necessari per garantire la sicurezza di centri abitati e vie di comunicazione dai pericoli
 delle acque.
-
-22
-23
-24
-
-8
-
-Introdotto dal n. 4 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione, in vigore dal
-1° lug. 2008 (RS 510.620).
-RS 510.620
-Nuovo testo giusta il n. 2 dell’all. 5 all’O del 28 nov. 1998 sulla protezione delle acque,
-in vigore dal 1° gen. 1999 (RS 814.201).
-
-Sistemazione dei corsi d'acqua
-
 Art. 25
-
-721.100.1
 
 Disposizioni esecutive
 
@@ -630,7 +651,7 @@ rileva i profili dei corsi d’acqua.
 
 federale rileva i dati idrologici fondamentali; appronta e gestisce le
 necessarie stazioni di misurazione. Per quanto consentito dalla sua attività, esso può
-effettuare lavori idrologici per conto di autorità, società e privati fatturando i costi.25
+effettuare lavori idrologici per conto di autorità, società e privati fatturando i costi.26
 
 3 L’Ufficio federale coordina gli inventari dei Cantoni riguardanti opere e installa-
 
@@ -643,6 +664,8 @@ Art. 27
 Studi di base dei Cantoni
 
 1 I Cantoni:
+
+26
 
 a.
 
@@ -665,7 +688,16 @@ e.
 
 documentano i più importanti eventi dannosi; e
 
+Nuovo testo giusta il n. 5 dell’all. all’O del 6 dic. 1999 sull’organizzazione del
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
+(RU 2000 243).
+
+9
+
+721.100.1
 f.
+
+Lavori pubblici
 
 approntano e gestiscono le stazioni di misurazione necessarie nell’interesse
 della protezione contro le piene.
@@ -673,30 +705,14 @@ della protezione contro le piene.
 2 Tengono conto dei lavori e delle direttive tecniche realizzati dalla Confederazione.
 3 Su richiesta, mettono i dati a disposizione dell’Ufficio federale e li rendono acces-
 
-sibili al pubblico in forma adeguata.26
-
-25
-
-26
-
-Nuovo testo giusta il n. 5 dell’all. all’O del 6 dic. 1999 sull’organizzazione del
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni
-(RS 172.217.1).
-Nuovo testo giusta il n. 4 dell'all. 2 all'O del 21 mag. 2008 sulla geoinformazione,
-in vigore dal 1° lug. 2008 (RS 510.620).
-
-9
-
-721.100.1
-
-Lavori pubblici
+sibili al pubblico in forma adeguata.27
 
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Abrogazione del diritto vigente
 
-Il regolamento d’esecuzione dell’8 marzo 187927 per la legge federale del 22 giugno
+Il regolamento d’esecuzione dell’8 marzo 187928 per la legge federale del 22 giugno
 1877 sulla polizia delle acque nelle regioni elevate è abrogato.
 Art. 29
 
@@ -705,7 +721,10 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° dicembre 1994.
 
 27
+28
 
 10
 
+Nuovo testo giusta il n. 4 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione,
+in vigore dal 1° lug. 2008 (RU 2008 2809).
 [RU 1979 3, 1985 685 n. I 17 all. n. 2]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502"
 title: "Verordnung vom 2. November 1994 über den Wasserbau (Wasserbauverordnung, WBV)"
 short: "WBV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20080701-de-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2502_2502_2502/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2502_2502_2502-20110301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 721.100.1
 
 (Wasserbauverordnung, WBV)
-vom 2. November 1994 (Stand am 1. Juli 2008)
+vom 2. November 1994 (Stand am 1. März 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 11 des Bundesgesetzes vom 21. Juni 19911 über den Wasserbau
@@ -68,14 +68,13 @@ Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Fin
 Öffentliche Werke
 
 2. Abschnitt:4 Massnahmen
-Art. 2
+Art. 25
 
 Abgeltungen an wasserbauliche Massnahmen
 
-1 Abgeltungen an Massnahmen ohne besonderen Aufwand und die Erstellung von
+1 Abgeltungen an die wasserbaulichen Massnahmen und die Erstellung von Gefah-
 
-Gefahrengrundlagen werden global gewährt. Die Höhe der globalen Abgeltungen
-wird zwischen dem Bundesamt für Umwelt (Bundesamt) und dem betroffenen Kanton ausgehandelt und richtet sich nach:
+rengrundlagen werden in der Regel global gewährt. Die Höhe der globalen Abgeltungen wird zwischen dem Bundesamt für Umwelt (Bundesamt) und dem betroffenen Kanton ausgehandelt und richtet sich nach:
 a.
 
 dem Gefahren- und Schadenpotenzial;
@@ -84,26 +83,49 @@ b.
 
 dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
 
-2 Abgeltungen an aufwendige Projekte, deren Kosten mehr als eine Million Franken
+2 Abgeltungen können einzeln gewährt werden, wenn die Massnahmen:
 
-betragen, werden einzeln gewährt. Der Beitrag an die Kosten der Massnahmen
-beträgt zwischen 35 und 45 Prozent und richtet sich nach:
+a.
+
+mehr als 5 Millionen Franken kosten;
+
+b.
+
+einen kantonsübergreifenden Bezug aufweisen oder Landesgrenzgewässer
+betreffen;
+
+c.
+
+Schutzgebiete oder Objekte nationaler Inventare berühren;
+
+d.
+
+wegen der möglichen Alternativen oder aus anderen Gründen in besonderem
+Mass eine komplexe oder spezielle fachliche Beurteilung erfordern; oder
+
+e.
+
+unvorhersehbar waren.
+
+3 Der Beitrag an die Kosten der Massnahmen nach Absatz 2 beträgt zwischen 35 und
+
+45 Prozent und richtet sich nach:
 a.
 
 dem Gefahren- und Schadenpotenzial;
 
 b.
 
-der Umsetzung einer umfassenden Risikobetrachtung;
+dem Grad der Umsetzung einer umfassenden Risikobetrachtung;
 
 c.
 
 dem Umfang und der Qualität der Massnahmen sowie von deren Planung.
 
-3 Wird ein Kanton durch ausserordentliche Schutzmassnahmen, namentlich nach
+4 Wird ein Kanton durch ausserordentliche Schutzmassnahmen, namentlich nach
 
-Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 2 ausnahmsweise auf höchstens 65 Prozent der Kosten der Massnahmen erhöht werden.
-4 Keine Abgeltungen werden gewährt an:
+Unwetterschäden, erheblich belastet, so kann der Beitrag nach Absatz 3 ausnahmsweise auf höchstens 65 Prozent der Kosten der Massnahmen erhöht werden.
+5 Keine Abgeltungen werden gewährt an:
 
 a.
 
@@ -112,7 +134,7 @@ gefährdeten Gebieten erforderlich sind;
 
 b.
 
-Massnahmen zum Schutz touristischer Bauten und Anlagen, wie Seilbahnen,
+Massnahmen zum Schutz touristischer Bauten und Anlagen wie Seilbahnen,
 Skilifte, Skipisten oder Wanderwege, die sich ausserhalb des Siedlungsgebietes befinden.
 
 Art. 3
@@ -121,6 +143,18 @@ Finanzhilfen zur Renaturierung von Gewässern
 
 1 Die Höhe der Finanzhilfen zur Renaturierung von Gewässern richtet sich nach:
 
+4
+
+5
+
+2
+
+Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823).
+Fassung gemäss Ziff. I 2 der V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
+
+Wasserbauverordnung
+
 a.
 
 der Länge des renaturierten Gewässers;
@@ -128,6 +162,8 @@ der Länge des renaturierten Gewässers;
 b.
 
 der Länge der Ausdolung;
+
+721.100.1
 
 c.
 
@@ -141,18 +177,6 @@ der Bedeutung der Massnahmen für die biologische Vielfalt.
 
 Die Höhe der Finanzhilfen wird zwischen dem Bundesamt und dem betroffenen
 Kanton ausgehandelt.
-
-4
-
-2
-
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-Wasserbauverordnung
-
-721.100.1
-
 3 Finanzhilfen an aufwendige Projekte, deren Kosten mehr als eine Million Franken
 
 betragen, werden einzeln gewährt. Der Beitrag an die Kosten der Massnahmen
@@ -163,8 +187,8 @@ dynamik, der Vernetzung schützenswerter Lebensräume und der Erholungsnutzung
 dienen.
 
 3. Abschnitt:
-Verfahren bei der Gewährung globaler Abgeltungen oder Finanzhilfen5
-Art. 46
+Verfahren bei der Gewährung globaler Abgeltungen oder Finanzhilfen6
+Art. 47
 
 Gesuch
 
@@ -190,13 +214,33 @@ die Wirksamkeit der Massnahmen.
 
 Massnahmen mit kantonsübergreifender Wirkung stellen die Kantone die
 Koordination der Gesuche mit den betroffenen Kantonen sicher.
-Art. 57
+Art. 58
 
 Programmvereinbarung
 
 1 Das Bundesamt schliesst die Programmvereinbarung mit der zuständigen kanto-
 
 nalen Behörde ab.
+
+6
+
+7
+
+8
+
+Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+3
+
+721.100.1
+
+Öffentliche Werke
+
 2 Gegenstand der Programmvereinbarung sind insbesondere:
 
 a.
@@ -216,35 +260,15 @@ d.
 das Controlling.
 
 3 Die Dauer der Programmvereinbarung beträgt höchstens vier Jahre.
-
-5
-
-6
-
-7
-
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und
-Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-3
-
-721.100.1
-
-Öffentliche Werke
-
 4 Das Bundesamt erlässt Richtlinien über das Vorgehen bei Programmvereinbarun-
 
 gen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
+Art. 69
+
 Auszahlung
 
-Art. 68
-
 Globale Abgeltungen und Finanzhilfen werden in Tranchen ausbezahlt.
-Art. 79
+Art. 710
 
 Berichterstattung und Kontrolle
 
@@ -261,7 +285,7 @@ b.
 
 die Verwendung der ausbezahlten Beiträge.
 
-Art. 810
+Art. 811
 
 Mangelhafte Erfüllung und Zweckentfremdung
 
@@ -279,15 +303,9 @@ eine erhebliche Störung seiner Leistung schuldhaft verursacht.
 2 Stellt sich nach der Programmdauer heraus, dass die Leistung mangelhaft ist, so
 
 verlangt das Bundesamt vom Kanton Nachbesserung; es setzt ihm dafür eine angemessene Frist.
-3 Werden Anlagen oder Einrichtungen, an die Finanzhilfen oder Abgeltungen geleis-
+3 Werden Anlagen oder Einrichtungen, an die Finanzhilfen oder Abgeltungen ge-
 
-tet wurden, ihrem Zweck entfremdet, so kann das Bundesamt vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
-4 Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unter-
-
-lassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den
-Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199011 (SuG).
-
-8
+leistet wurden, ihrem Zweck entfremdet, so kann das Bundesamt vom Kanton ver-
 
 9
 
@@ -303,29 +321,26 @@ Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Fin
 1. Jan. 2008 (AS 2007 5823).
 Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
 1. Jan. 2008 (AS 2007 5823).
-SR 616.1
 
 Wasserbauverordnung
 
-Art. 8a12
-
 721.100.1
+
+langen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
+4 Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unter-
+
+lassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den
+Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 199012 (SuG).
+Art. 8a13
 
 Finanzlimiten
 
-Abgeltungen und Finanzhilfen werden im Einzelfall zugesprochen und ausbezahlt:
-a.
-
-bis 3 Millionen Franken vom Bundesamt;
-
-b.
-
-über 3 Millionen Franken vom Bundesamt im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
+Über Abgeltungen, die einzeln gewährt werden und 3 Millionen Franken übersteigen, entscheidet das Bundesamt im Einvernehmen mit der Eidgenössischen Finanzverwaltung.
 
 4. Abschnitt:
 Verfahren bei der Gewährung von Abgeltungen oder Finanzhilfen
-im Einzelfall13
-Art. 914
+im Einzelfall14
+Art. 915
 
 Gesuch
 
@@ -334,7 +349,7 @@ Gesuch
 beim Bundesamt ein.
 2 Das Bundesamt erlässt Richtlinien über die Angaben und Unterlagen zum Gesuch.
 
-Art. 1015
+Art. 1016
 
 Gewährung und Auszahlung der Beiträge
 
@@ -343,16 +358,7 @@ Gewährung und Auszahlung der Beiträge
 gung fest oder schliesst dazu mit dem Kanton einen Vertrag ab.
 2 Es richtet die Beiträge nach Fortschritt des Projektes aus.
 
-Art. 1116
-
-Mangelhafte Erfüllung und Zweckentfremdung
-
-Erfüllt der Kanton bei einer zugesicherten Abgeltung oder Finanzhilfe die Massnahme trotz Mahnung nicht oder mangelhaft, so wird die Abgeltung oder Finanzhilfe nicht ausbezahlt oder gekürzt.
-2 Sind Abgeltungen oder Finanzhilfen ausbezahlt worden und erfüllt der Kanton
-
-trotz Mahnung die Massnahme nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG17.
 12
-
 13
 
 14
@@ -361,39 +367,41 @@ trotz Mahnung die Massnahme nicht oder mangelhaft, so richtet sich die Rückford
 
 16
 
-17
-
-Eingefügt durch Ziff. I 61 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
-(AS 1996 2243).
+SR 616.1
+Eingefügt durch Ziff. I 61 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung (AS 1996 2243). Fassung gemäss Ziff. I 2 der
+V vom 2. Febr. 2011 (Weiterentwicklung der Programmvereinbarungen im Umweltbereich), in Kraft seit 1. März 2011 (AS 2011 649).
 Eingefügt durch Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
 1. Jan. 2008 (AS 2007 5823).
 Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
 1. Jan. 2008 (AS 2007 5823).
 Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
 1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-SR 616.1
 
 5
 
 721.100.1
+Art. 1117
 
 Öffentliche Werke
 
-3 Werden Anlagen oder Einrichtungen, an die Abgeltungen oder Finanzhilfen geleis-
+Mangelhafte Erfüllung und Zweckentfremdung
 
-tet wurden, ihrem Zweck entfremdet, so kann das Bundesamt vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
+Erfüllt der Kanton bei einer zugesicherten Abgeltung oder Finanzhilfe die Massnahme trotz Mahnung nicht oder mangelhaft, so wird die Abgeltung oder Finanzhilfe nicht ausbezahlt oder gekürzt.
+2 Sind Abgeltungen oder Finanzhilfen ausbezahlt worden und erfüllt der Kanton
+
+trotz Mahnung die Massnahme nicht oder mangelhaft, so richtet sich die Rückforderung nach Artikel 28 SuG18.
+3 Werden Anlagen oder Einrichtungen, an die Abgeltungen oder Finanzhilfen ge-
+
+leistet wurden, ihrem Zweck entfremdet, so kann das Bundesamt vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
 4 Wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so
 
 richtet sich die Rückforderung nach Artikel 29 SuG.
-Art. 1218
+Art. 1219
 
 Berichterstattung und Kontrolle
 
 Für die Berichterstattung und die Kontrolle gilt Artikel 7 sinngemäss.
-Art. 13–1519
+Art. 13–1520
 
 2. Kapitel: Aufsicht des Bundes
 Art. 16
@@ -403,15 +411,40 @@ Stellungnahme zu Massnahmen des Hochwasserschutzes
 1 Bevor die Kantone über bauliche Massnahmen des Hochwasserschutzes nach Arti-
 
 kel 3 Absatz 2 des Gesetzes entscheiden, unterbreiten sie das Projekt dem Bundesamt zur Stellungnahme; davon ausgenommen sind Massnahmen ohne besonderen
-Aufwand.20
+Aufwand.21
 2 In jedem Fall müssen Massnahmen zur Stellungnahme unterbreitet werden, wenn
 
 sie:
 a.
 
+17
+
+18
+19
+
+20
+
+21
+
+6
+
 Landesgrenzgewässer betreffen;
 
+Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+SR 616.1
+Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+Aufgehoben durch Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
+1. Jan. 2008 (AS 2007 5823).
+Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+Wasserbauverordnung
+
 b.
+
+721.100.1
 
 sich auf den Hochwasserschutz anderer Kantone oder des Auslandes auswirken;
 
@@ -429,27 +462,7 @@ desamt um Stellungnahme ersuchen.
 4 Die Stellungnahme kann sich auch dazu äussern, ob und in welcher ungefähren
 
 Höhe eine Abgeltung für die Massnahme voraussichtlich möglich ist.
-
-18
-
-19
-
-20
-
-6
-
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-Aufgehoben durch Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, mit Wirkung seit
-1. Jan. 2008 (AS 2007 5823).
-Fassung gemäss Ziff. I 9 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-Wasserbauverordnung
-
 Art. 17
-
-721.100.1
 
 Unterlagen
 
@@ -491,12 +504,24 @@ Stellungnahme zu anderen Massnahmen
 Bundesstellen, welche Massnahmen vorsehen oder mitfinanzieren, die den Abfluss
 von Wasser, den Transport von Feststoffen oder das Abflussgeschehen, insbesondere Hochwasserspitzen, erheblich beeinflussen, holen vor ihrem Entscheid die
 Stellungnahme des Bundesamtes ein.
-Art. 18a21
+Art. 18a22
 
 Verbot von gefährlichen Massnahmen
 
 Das Bundesamt kann Massnahmen, die den Hochwasserschutz gefährden, verbieten
 oder verlangen, dass sie rückgängig gemacht werden.
+
+22
+
+Eingefügt durch Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+(AS 2000 243).
+
+7
+
+721.100.1
+
+Öffentliche Werke
 
 3. Kapitel: Vollzug
 1. Abschnitt: Vollzug durch den Bund
@@ -513,19 +538,7 @@ Richtlinien
 Das Bundesamt erlässt Richtlinien namentlich über:
 a.
 
-21
-
 die Anforderungen an den Hochwasserschutz, die Massnahmen des Hochwasserschutzes und die Renaturalisierung von Gewässern;
-
-Eingefügt durch Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(SR 172.217.1).
-
-7
-
-721.100.1
-
-Öffentliche Werke
 
 b.
 
@@ -535,15 +548,15 @@ c.
 
 die Erstellung der Abrechnung über die Abgeltungen und Finanzhilfen.
 
-Art. 20a22
+Art. 20a23
 
 Geoinformation
 
 Das Bundesamt gibt die minimalen Geodatenmodelle und Darstellungsmodelle für
-Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200823 als Fachstelle des Bundes bezeichnet ist.
+Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 200824 als Fachstelle des Bundes bezeichnet ist.
 
 2. Abschnitt: Vollzug durch die Kantone
-Art. 2124
+Art. 2125
 
 Gefahrengebiete und Raumbedarf der Gewässer
 
@@ -560,7 +573,24 @@ Art. 22
 
 Die Kantone überprüfen periodisch die Gefahrensituation an den Gewässern und die
 Wirksamkeit der getroffenen Massnahmen des Hochwasserschutzes.
+
+23
+24
+25
+
+8
+
+Eingefügt durch Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft
+seit 1. Juli 2008 (AS 2008 2809).
+SR 510.620
+Fassung gemäss Anhang 5 Ziff. 2 der Gewässerschutzverordnung vom 28. Okt. 1998,
+in Kraft seit 1. Jan. 1999 (AS 1998 2863).
+
+Wasserbauverordnung
+
 Art. 23
+
+721.100.1
 
 Unterhalt
 
@@ -579,22 +609,6 @@ Ausführungsbestimmungen
 Die Kantone erlassen die Ausführungsbestimmungen innert fünf Jahren nach
 Inkrafttreten des Gesetzes.
 
-22
-23
-24
-
-8
-
-Eingefügt durch Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (SR 510.620).
-SR 510.620
-Fassung gemäss Anhang 5 Ziff. 2 der Gewässerschutzverordnung vom 28. Okt. 1998,
-in Kraft seit 1. Jan. 1999 (SR 814.201).
-
-Wasserbauverordnung
-
-721.100.1
-
 4. Kapitel: Grundlagenbeschaffung
 Art. 26
 
@@ -607,7 +621,7 @@ schutzes. Insbesondere nimmt es Profile an Gewässern auf.
 
 dazu erforderlichen Messstationen. Es kann hydrologische Arbeiten für Behörden,
 Gesellschaften und Private gegen Verrechnung der Kosten vornehmen, soweit dies
-der Geschäftsgang erlaubt.25
+der Geschäftsgang erlaubt.26
 3 Das Bundesamt koordiniert die Inventare der Kantone über Bauten und Anlagen,
 
 welche für die Hochwassersicherheit von Bedeutung sind.
@@ -619,6 +633,8 @@ Art. 27
 Grundlagenbeschaffung durch die Kantone
 
 1 Die Kantone:
+
+26
 
 a.
 
@@ -640,7 +656,16 @@ e.
 
 dokumentieren grössere Schadenereignisse; und
 
+Fassung gemäss Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das
+Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+(AS 2000 243).
+
+9
+
+721.100.1
 f.
+
+Öffentliche Werke
 
 richten die im Interesse des Hochwasserschutzes erforderlichen Messstellen
 ein und betreiben sie.
@@ -650,38 +675,26 @@ ein und betreiben sie.
 Richtlinien.
 3 Sie stellen die Daten dem Bundesamt auf Verlangen zur Verfügung und machen
 
-sie der Öffentlichkeit in geeigneter Form zugänglich.26
+sie der Öffentlichkeit in geeigneter Form zugänglich.27
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 8. März 187927 zum Bundesgesetz vom 22. Juni
+Die Vollziehungsverordnung vom 8. März 187928 zum Bundesgesetz vom 22. Juni
 1877 betreffend die Wasserbaupolizei im Hochgebirge wird aufgehoben.
-25
-
-26
-
-Fassung gemäss Anhang Ziff. 5 der Organisationsverordnung vom 6. Dez. 1999 für das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
-(SR 172.217.1).
-Fassung gemäss Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft
-seit 1. Juli 2008 (SR 510.620).
-
-9
-
-721.100.1
 Art. 29
-
-Öffentliche Werke
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Dezember 1994 in Kraft.
 
 27
+28
 
 10
 
+Fassung gemäss Anhang 2 Ziff. 4 der V vom 21. Mai 2008 über Geoinformation, in Kraft
+seit 1. Juli 2008 (AS 2008 2809).
 [BS 4 935; AS 1985 685 Ziff. I 7, 1979 3 Anhang Ziff. 2]
