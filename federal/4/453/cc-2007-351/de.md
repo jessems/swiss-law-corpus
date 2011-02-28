@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
 title: "Artenschutzverordnung vom 18. April 2007 (ASchV)"
 short: "ASchV"
 lang: "de"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20081201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20081201-de-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20110301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,19 @@ Artenschutzverordnung
 453
 
 (ASchV)
-vom 18. April 2007 (Stand am 1. Dezember 2008)
+vom 18. April 2007 (Stand am 1. März 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 14 Absatz 1 des Tierschutzgesetzes vom 16. Dezember 20051,2
-auf Artikel 9 Absatz 2 des Jagdgesetzes vom 20. Juni 19863,
-auf Artikel 6 Absatz 3 des Bundesgesetzes vom 21. Juni 19914 über die Fischerei,
-auf Artikel 20 Absatz 3 des Bundesgesetzes vom 1. Juli 19665 über den Natur- und
+gestützt auf Artikel 14 Absatz 1 des Tierschutzgesetzes vom 16. Dezember 20051,
+auf Artikel 9 Absatz 2 des Jagdgesetzes vom 20. Juni 19862,
+auf Artikel 6 Absatz 3 des Bundesgesetzes vom 21. Juni 19913 über die Fischerei,
+auf Artikel 20 Absatz 3 des Bundesgesetzes vom 1. Juli 19664 über den Natur- und
 Heimatschutz
-sowie in Ausführung des Übereinkommens vom 3. März 19736 über den
-internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen
-(Übereinkommen),
+sowie in Ausführung des Übereinkommens vom 3. März 19735
+über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und
+Pflanzen (CITES) und
+des Internationalen Übereinkommens vom 2. Dezember 19466 zur Regelung
+des Walfangs,7
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -38,7 +40,7 @@ Geltungsbereich
 a.
 
 allen lebenden und toten Tieren nicht domestizierter Arten und Pflanzen
-nach den Anhängen I–III des Übereinkommens;
+nach den Anhängen I–III CITES8;
 
 b.
 
@@ -48,28 +50,32 @@ c.
 
 anderen Erzeugnissen, bei denen aus einem Beleg, der Verpackung, einem
 Warenzeichen oder einer Aufschrift hervorgeht, dass es sich um Teile oder
-Erzeugnisse von Tieren und Pflanzen nach den Anhängen I–III des Übereinkommens handelt;
+Erzeugnisse von Tieren und Pflanzen nach den Anhängen I–III CITES handelt;
 
 d.
 
 Tieren, Pflanzen und Erzeugnissen, für die das Jagdgesetz vom 20. Juni
-1986, das Bundesgesetz vom 21. Juni 1991 über die Fischerei und das Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz besondere
-Massnahmen für den Artenschutz verlangen;
+1986, das Bundesgesetz vom 21. Juni 1991 über die Fischerei und das Bun-
 
 AS 2007 2661
 1
 SR 455
 2
-Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 4619).
-3
 SR 922.0
-4
+3
 SR 923.0
-5
+4
 SR 451
-6
+5
 SR 0.453
+6
+SR 0.922.74
+7
+Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011
+(AS 2011 553).
+8
+Ausdruck gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011
+(AS 2011 553). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 1
 
@@ -77,6 +83,8 @@ SR 0.453
 
 Natur- und Heimatschutz
 
+desgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz besondere
+Massnahmen für den Artenschutz verlangen;
 e.
 
 Tieren, Pflanzen und Erzeugnissen, die in einem Mass eingeführt werden,
@@ -90,7 +98,7 @@ Erzeugnissen nach den Buchstaben a–d verwechselt werden können; und
 g.
 
 Hybriden bis zur vierten Nachkommensgeneration (F4) von Tieren, die in
-den Anhängen I–III des Übereinkommens aufgeführt sind.
+den Anhängen I–III CITES aufgeführt sind.
 
 2 Das
 
@@ -102,9 +110,8 @@ Ausnahmen vom Geltungsbereich
 
 1 Diese Verordnung gilt nicht für das nichtgewerbliche Verleihen, Verschenken oder
 
-Tauschen von konserviertem Tier- und Pflanzenmaterial sowie von lebenden Pflanzen nach den Anhängen I–III des Übereinkommens zwischen Wissenschafterinnen
-und Wissenschaftern sowie wissenschaftlichen Einrichtungen nach Artikel VII
-Absatz 6 des Übereinkommens, sofern:
+Tauschen von konserviertem Tier- und Pflanzenmaterial sowie von lebenden Pflanzen nach den Anhängen I–III CITES zwischen Wissenschafterinnen und Wissenschaftern sowie wissenschaftlichen Einrichtungen nach Artikel VII Absatz 6
+CITES, sofern:
 a.
 
 die beteiligten Wissenschafterinnen und Wissenschafter sowie wissenschaftlichen Einrichtungen vom Bundesamt für Veterinärwesen (BVET) diesbezüglich anerkannt sind; und
@@ -123,25 +130,34 @@ Begriffe
 
 1 In dieser Verordnung bedeuten:
 
-7
-8
+9
 
 2
 
 a.
 
 Pflanzenschutzdienst: Eidgenössischer Pflanzenschutzdienst (Art. 43 der
-Pflanzenschutzverordnung vom 28. Febr. 20017);
+Pflanzenschutzverordnung vom 28. Febr. 20019);
 
 b.
 
-CITES-Kontrolldienst: für die Kontrollen nach dem Übereinkommen
-zuständiges Kontrollorgan des BVET;
+CITES-Kontrolldienst: für die Kontrollen nach dem CITES zuständiges
+Kontrollorgan des BVET;
 
 c.
 
 Fachkommission: die wissenschaftliche Behörde nach Artikel IX Absatz 1
-Buchstabe b des Übereinkommens;
+Buchstabe b CITES;
+
+[AS 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
+Art. 8 Ziff. 2, 2006 2531, 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823
+Ziff. I 20, 2008 4377 Anhang 5 Ziff. 13 5865, 2009 2593 5435, 2010 1057. AS 2010 6167
+Art. 60 Ziff. 1]. Siehe heute: die Pflanzenschutzverordnung vom 27. Okt. 2010 (SR
+916.20).
+
+Artenschutzverordnung
+
+453
 
 d.
 
@@ -151,14 +167,7 @@ oder eingezogene lebende Tiere oder Pflanzen vorübergehend oder unbefristet unt
 e.
 
 anmeldepflichtige Person: Person nach Artikel 26 des Zollgesetzes vom
-18. März 20058;
-
-SR 916.20
-SR 631.0
-
-Artenschutzverordnung
-
-453
+18. März 200510;
 
 f.
 
@@ -179,7 +188,7 @@ i.
 
 Zollstelle: vom BVET im Einvernehmen mit der Eidgenössischen Zollverwaltung festgelegte Zollstelle.
 
-2 Im Übrigen werden die Begriffe nach Artikel I des Übereinkommens verwendet.
+2 Im Übrigen werden die Begriffe nach Artikel I CITES verwendet.
 
 Art. 4
 
@@ -225,26 +234,29 @@ Herstellung von Erzeugnissen verwendet wurden,
 3. das Ursprungsland.
 
 2 Die Post- und die Kurierdienstunternehmen gelten als anmeldepflichtige Personen.
+10
 
-Art. 6
+SR 631.0
 
-Handelsbetriebe
-
-1 Wer gewerbsmässigen Handel (Art. I Bst. c des Übereink.) mit Exemplaren der in
-
-den Anhängen I–III des Übereinkommens genannten Arten treibt, muss eine Bestandeskontrolle führen. Diese hat sämtliche Angaben zu enthalten, die erforderlich sind,
-um nachzuweisen, dass die gehandelten Exemplare in Übereinstimmung mit dem
-Übereinkommen eingeführt oder erworben worden sind.
 3
 
 453
+Art. 6
 
 Natur- und Heimatschutz
 
-2 Über lebendes Pflanzenmaterial, das nach den Bestimmungen des Übereinkom-
+Handelsbetriebe
 
-mens künstlich vermehrt worden ist, einschliesslich Samen, ruhender Zwiebeln und
-Knollen, muss keine Bestandeskontrolle geführt werden.
+1 Wer gewerbsmässigen Handel (Art. I Bst. c CITES) mit Exemplaren der in den
+
+Anhängen I–III CITES genannten Arten treibt, muss eine Bestandeskontrolle führen.
+Diese hat sämtliche Angaben zu enthalten, die erforderlich sind, um nachzuweisen,
+dass die gehandelten Exemplare in Übereinstimmung mit dem CITES eingeführt
+oder erworben worden sind.
+2 Über lebendes Pflanzenmaterial, das nach den Bestimmungen des CITES künstlich
+
+vermehrt worden ist, einschliesslich Samen, ruhender Zwiebeln und Knollen, muss
+keine Bestandeskontrolle geführt werden.
 3 Das
 
 BVET kann gewerbsmässige Handelsbetriebe nach Absatz 1, die häufig
@@ -265,24 +277,19 @@ Informationssystem nach Absatz 3 Buchstabe b einzutragen.
 2. Abschnitt: Voraussetzungen für die Ein-, Durch- und Ausfuhr
 Art. 7
 
-Vom Übereinkommen vorgeschriebene Dokumente
+Vom CITES vorgeschriebene Dokumente
 
-1 Exemplare
+1 Exemplare der in den Anhängen I–III CITES genannten Arten dürfen nur ein- oder
 
-der in den Anhängen I–III des Übereinkommens genannten Arten
-dürfen nur ein- oder durchgeführt werden, wenn die durch das Übereinkommen und
-durch diese Verordnung vorgeschriebenen Bewilligungen oder Bescheinigungen
-vorliegen.
+durchgeführt werden, wenn die durch das CITES und durch diese Verordnung
+vorgeschriebenen Bewilligungen oder Bescheinigungen vorliegen.
+2 Bewilligungen und Bescheinigungen müssen den Vorschriften des CITES entspre-
 
-2 Bewilligungen und Bescheinigungen müssen den Vorschriften des Übereinkom-
+chen und inhaltlich lückenlos den Ursprung der sie begleitenden Sendung nachweisen. Das Original oder eine amtlich beglaubigte Übersetzung muss in einer schweizerischen Amtssprache oder in englischer oder spanischer Sprache abgefasst sein.
+3 Exemplare der in den Anhängen I–III CITES genannten Arten, die in der Schweiz
 
-mens entsprechen und inhaltlich lückenlos den Ursprung der sie begleitenden Sendung nachweisen. Das Original oder eine amtlich beglaubigte Übersetzung muss in
-einer schweizerischen Amtssprache oder in englischer oder spanischer Sprache
-abgefasst sein.
-3 Exemplare der in den Anhängen I–III des Übereinkommens genannten Arten, die
-
-in der Schweiz erzeugt oder aus der Natur entnommen wurden, dürfen nur ausgeführt werden, wenn die erforderlichen Bewilligungen oder Bescheinigungen des
-BVET vorliegen.
+erzeugt oder aus der Natur entnommen wurden, dürfen nur ausgeführt werden, wenn
+die erforderlichen Bewilligungen oder Bescheinigungen des BVET vorliegen.
 Art. 8
 
 Bewilligungspflicht
@@ -294,23 +301,24 @@ Bewilligungspflicht
 a.
 
 die Ein-, Durch- und Ausfuhr von Exemplaren der in den Anhängen I–III
-des Übereinkommens genannten Tierarten;
+CITES genannten Tierarten;
 
 b.
 
-die Ein-, Durch- und Ausfuhr von Exemplaren der in Anhang I des Übereinkommens genannten Pflanzenarten;
+die Ein-, Durch- und Ausfuhr von Exemplaren der in Anhang I CITES
+genannten Pflanzenarten;
 
 c.
 
-die Ausfuhr von Exemplaren der in den Anhängen II und III des Übereinkommens genannten Pflanzenarten;
-
-d.
-
-die Ein-, Durch- und Ausfuhr von Exemplaren der Vogel- und Säugetierarten, die nach dem Jagdgesetz vom 20. Juni 1986 geschützt sind;
+die Ausfuhr von Exemplaren der in den Anhängen II und III CITES genannten Pflanzenarten;
 
 Artenschutzverordnung
 
 453
+
+d.
+
+die Ein-, Durch- und Ausfuhr von Exemplaren der Vogel- und Säugetierarten, die nach dem Jagdgesetz vom 20. Juni 1986 geschützt sind;
 
 e.
 
@@ -319,21 +327,20 @@ die Einfuhr von lebenden Tieren der nicht domestizierten Arten von Säugetieren,
 f.
 
 die Einfuhr von Fischen und Krebsen einschliesslich ihrer Eier, die nach
-Artikel 6 der Verordnung vom 24. November 19939 zum Bundesgesetz über
-die Fischerei (VBGF) als landes- oder standortfremd gelten, soweit Artikel 8
-VBGF keine Befreiung von der Bewilligungspflicht vorsieht.
+Artikel 6 der Verordnung vom 24. November 199311 zum Bundesgesetz
+über die Fischerei (VBGF) als landes- oder standortfremd gelten, soweit Artikel 8 VBGF keine Befreiung von der Bewilligungspflicht vorsieht.
 
 2 Das EVD kann:
 
 a.
 
-für die Einfuhr von Exemplaren der in den Anhängen II und III des Übereinkommens genannten Pflanzenarten eine Bewilligungspflicht vorsehen,
-sofern die Identifikation dieser Exemplare Schwierigkeiten im Vollzug verursacht;
+für die Einfuhr von Exemplaren der in den Anhängen II und III CITES
+genannten Pflanzenarten eine Bewilligungspflicht vorsehen, sofern die Identifikation dieser Exemplare Schwierigkeiten im Vollzug verursacht;
 
 b.
 
-für die Einfuhr von Exemplaren der in den Anhängen II und III des Übereinkommens genannten Tierarten auf die Bewilligungspflicht verzichten, sofern
-die erforderlichen Kontrollen im Inland durchgeführt werden können.
+für die Einfuhr von Exemplaren der in den Anhängen II und III CITES
+genannten Tierarten auf die Bewilligungspflicht verzichten, sofern die erforderlichen Kontrollen im Inland durchgeführt werden können.
 
 Art. 9
 
@@ -354,37 +361,37 @@ Eigentümerin erworben worden sind; und
 
 c.
 
-bei Arten nach Anhang II des Übereinkommens, dass sie nicht in einem
-Land erworben worden sind, welches ein mögliches Ursprungsland dieser
-Art ist.
+bei Arten nach Anhang II CITES, dass sie nicht in einem Land erworben
+worden sind, welches ein mögliches Ursprungsland dieser Art ist.
 
 2 Das EVD kann auf Empfehlung der Konferenz der Vertragsparteien nach Arti-
 
-kel XI des Übereinkommens festlegen, dass für bestimmte nicht lebende Exemplare
-keine Dokumente nach Artikel 7, keine Bewilligungen nach Artikel 8 oder keine
-Anmeldungen nach Artikel 22 erforderlich sind, wenn sie im Reiseverkehr zum
-privaten Gebrauch eingeführt werden. Es legt Höchstmengen fest.
+kel XI CITES festlegen, dass für bestimmte nicht lebende Exemplare keine Dokumente nach Artikel 7, keine Bewilligungen nach Artikel 8 oder keine Anmeldungen
+nach Artikel 22 erforderlich sind, wenn sie im Reiseverkehr zum privaten Gebrauch
+eingeführt werden. Es legt Höchstmengen fest.
 Art. 10
 
 Gesuche
 
 Die Bewilligungsgesuche sind an das BVET zu richten.
-Art. 11
 
-Allgemeine Bewilligungsvoraussetzungen
-
-Bewilligungen nach Artikel 8 Absätze 1 Buchstaben a–d und 2 Buchstabe a werden
-erteilt, sofern die in den Artikeln III–VI des Übereinkommens genannten Voraussetzungen und die Bestimmungen der Artikel 18 und 19 erfüllt sind.
-9
+11
 
 SR 923.01
 
 5
 
 453
-Art. 12
+Art. 11
 
 Natur- und Heimatschutz
+
+Allgemeine Bewilligungsvoraussetzungen
+
+Bewilligungen nach Artikel 8 Absätze 1 Buchstaben a–d und 2 Buchstabe a werden
+erteilt, sofern die in den Artikeln III–VI CITES genannten Voraussetzungen und die
+Bestimmungen der Artikel 18 und 19 erfüllt sind.
+Art. 12
 
 Einfuhrbewilligungen
 
@@ -394,9 +401,8 @@ die für die Fischerei zuständige Bundesbehörde bestätigt, dass die Anforderu
 nach Artikel 6 des Bundesgesetzes vom 21. Juni 1991 über die Fischerei erfüllt sind.
 2 Einfuhrbewilligungen für der Natur entnommene, lebende Tiere von in Anhang I
 
-des Übereinkommens genannten Arten werden erteilt, wenn die im Übereinkommen
-genannten Voraussetzungen erfüllt sind und die Einrichtungen für die Unterbringung
-den Empfehlungen der Fachkommission entsprechen.
+CITES genannten Arten werden erteilt, wenn die im CITES genannten Voraussetzungen erfüllt sind und die Einrichtungen für die Unterbringung den Empfehlungen
+der Fachkommission entsprechen.
 3 Bei Einfuhrbewilligungen legt das BVET den Ort der Kontrolle fest.
 
 Art. 13
@@ -409,27 +415,27 @@ Art. 14
 
 Ausfuhr- und Wiederausfuhrbewilligungen
 
-Wer unter das Übereinkommen fallende Exemplare aus- oder wiederausführen will,
-muss:
+Wer unter das CITES fallende Exemplare aus- oder wiederausführen will, muss:
 a.
 
-bestätigen, dass ihm die Bestimmungen des Übereinkommens bekannt sind;
+bestätigen, dass ihm die Bestimmungen des CITES bekannt sind;
 
 b.
 
-den Nachweis erbringen, dass die Exemplare nicht in Verletzung des Übereinkommens erworben wurden; und
+den Nachweis erbringen, dass die Exemplare nicht in Verletzung des CITES
+erworben wurden; und
 
 c.
 
-für Wiederausfuhren: den Nachweis erbringen, dass die Einfuhr in Übereinstimmung mit dem Übereinkommen erfolgte.
+für Wiederausfuhren: den Nachweis erbringen, dass die Einfuhr in Übereinstimmung mit dem CITES erfolgte.
 
 Art. 15
 
 Vorerwerb
 
-1 Für Exemplare, die erworben wurden, bevor das Übereinkommen auf sie Anwen-
+1 Für Exemplare, die erworben wurden, bevor das CITES auf sie Anwendung fand
 
-dung fand (Vorerwerb), wird eine Einfuhrbewilligung erteilt, wenn eine Vorerwerbsbescheinigung der zuständigen Behörde des Herkunftslandes vorliegt.
+(Vorerwerb), wird eine Einfuhrbewilligung erteilt, wenn eine Vorerwerbsbescheinigung der zuständigen Behörde des Herkunftslandes vorliegt.
 2 Für die Wiederausfuhr solcher Exemplare wird eine Bescheinigung ausgestellt,
 
 wenn der Nachweis erbracht wird, dass bei der Einfuhr eine Vorerwerbsbescheinigung der zuständigen Behörde des Herkunftslandes vorlag.
@@ -437,20 +443,20 @@ wenn der Nachweis erbracht wird, dass bei der Einfuhr eine Vorerwerbsbescheinigu
 
 wenn die Gesuchstellerin oder der Gesuchsteller einen ausreichenden Nachweis für
 den Vorerwerb erbringt.
+
+6
+
+Artenschutzverordnung
+
 Art. 16
+
+453
 
 Dauerbewilligungen
 
 1 Das BVET kann für die Einfuhr bestimmter Kategorien von Exemplaren Dauer-
 
 bewilligungen erteilen.
-
-6
-
-Artenschutzverordnung
-
-453
-
 2 Die Gesuchstellerinnen und Gesuchsteller müssen:
 
 a.
@@ -459,15 +465,15 @@ einen Geschäftssitz im Zollgebiet haben; und
 
 b.
 
-Gewähr dafür bieten, dass sie die Vorschriften des Übereinkommens einhalten.
+Gewähr dafür bieten, dass sie die Vorschriften des CITES einhalten.
 
 Art. 17
 
 Besondere Bescheinigungen
 
-1 Falls die Voraussetzungen von Artikel VII Absatz 3 des Übereinkommens erfüllt
+1 Falls die Voraussetzungen von Artikel VII Absatz 3 CITES erfüllt sind, kann das
 
-sind, kann das BVET für mehrmalige Grenzübertritte Bescheinigungen ausstellen:
+BVET für mehrmalige Grenzübertritte Bescheinigungen ausstellen:
 a.
 
 über den persönlichen Besitz von lebenden Tieren (certificate of ownership);
@@ -480,9 +486,7 @@ c.
 
 für lebende Pflanzen in Ausstellungsgut.
 
-2 Die Exemplare dürfen nicht in Verletzung des Übereinkommens erworben worden
-
-sein.
+2 Die Exemplare dürfen nicht in Verletzung des CITES erworben worden sein.
 3 Lebende Tiere müssen beim BVET registriert werden.
 4 Die Bescheinigungen sind nicht übertragbar.
 
@@ -490,12 +494,12 @@ Art. 18
 
 Besondere Voraussetzungen
 
-1 Hängt das Überleben einer nach Anhang I des Übereinkommens geschützten Tier-
+1 Hängt das Überleben einer nach Anhang I CITES geschützten Tierart wesentlich
 
-art wesentlich davon ab, dass die Tiere in Gefangenschaft gehalten werden, so gelten
-für eine Bewilligung die Voraussetzungen nach Artikel III des Übereinkommens
-auch dann, wenn die Tiere in Gefangenschaft geboren wurden. Das BVET legt die
-Liste der betreffenden Arten nach Anhören der Fachkommission in einer Amtsverordnung fest.
+davon ab, dass die Tiere in Gefangenschaft gehalten werden, so gelten für eine
+Bewilligung die Voraussetzungen nach Artikel III CITES auch dann, wenn die Tiere
+in Gefangenschaft geboren wurden. Das BVET legt die Liste der betreffenden Arten
+nach Anhören der Fachkommission in einer Amtsverordnung fest.
 2 Für die Ein-, Durch- und Ausfuhr von Exemplaren nach Artikel 8 Absatz 1 Buch-
 
 stabe d ist eine Bescheinigung der zuständigen Jagd- und Naturschutzbehörde des
@@ -504,15 +508,18 @@ Ursprungslandes erforderlich, die den legalen Erwerb nachweist.
 
 kel 7 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 2005 oder nach Artikel 10
 des Jagdgesetzes vom 20. Juni 1986 zulässig ist, wird nur bewilligt, wenn eine
-solche Haltebewilligung vorliegt.10
+solche Haltebewilligung vorliegt.12
 Art. 19
 
 Einfuhr von Wild zum Aussetzen
 
 Das BVET bewilligt die Einfuhr jagdbarer Tiere, die zum Aussetzen bestimmt sind,
 wenn das Bundesamt für Umwelt bestätigt, dass:
+a.
 
-10
+12
+
+die Zustimmung der im Bestimmungskanton für die Jagd und den Naturund Heimatschutz zuständigen Behörden vorliegt;
 
 Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4619).
@@ -522,10 +529,6 @@ Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
 453
 
 Natur- und Heimatschutz
-
-a.
-
-die Zustimmung der im Bestimmungskanton für die Jagd und den Naturund Heimatschutz zuständigen Behörden vorliegt;
 
 b.
 
@@ -567,9 +570,9 @@ Beschränkung oder Verbot der Einfuhr
 1 Das EVD kann die Einfuhr lebender Tiere auf bestimmte Altersklassen und auf
 
 bestimmte Jahreszeiten beschränken, sofern dies zur Erhaltung der Art beiträgt.
-2 Es kann wegen nachgewiesener Verletzungen des Übereinkommens auf Empfeh-
+2 Es kann wegen nachgewiesener Verletzungen des CITES auf Empfehlung des
 
-lung des ständigen Ausschusses des Übereinkommens hin vorübergehend die Einfuhr verbieten:
+ständigen Ausschusses des CITES hin vorübergehend die Einfuhr verbieten:
 a.
 
 von Exemplaren bestimmter Arten aus bestimmten Ländern;
@@ -599,7 +602,8 @@ Artikel 7 vorgelegt und in der Zollanmeldung vermerkt werden.
 kehr.
 4 Von der Anmeldepflicht ausgenommen sind Fische und Krebse sowie ihre Eier,
 
-soweit sie nicht nach den Anhängen I–III des Übereinkommens geschützt sind.
+soweit sie nicht nach den Anhängen I–III CITES geschützt sind.
+
 8
 
 Artenschutzverordnung
@@ -607,26 +611,26 @@ Artenschutzverordnung
 453
 
 3. Abschnitt: Vollzugsorganisation
-Art. 22a11
+Art. 22a13
 
 EVD
 
-Das EVD entscheidet über Änderungen der Anhänge I und II des Übereinkommens
-sowie über die Einreichung, den Rückzug und die Änderung von Vorbehalten zu den
-Anhängen I und II des Übereinkommens.
+1 Das EVD entscheidet über Änderungen der Anhänge I und II CITES sowie über
+
+die Einreichung, den Rückzug und die Änderung von Vorbehalten zu den Anhängen
+I und II CITES.
+2 Es entscheidet über Änderungen des Anhangs des Internationalen Übereinkom-
+
+mens vom 2. Dezember 1946 zur Regelung des Walfangs sowie über die Einreichung und den Rückzug von Einsprüchen zu den Änderungen.
 Art. 23
 
 BVET
 
-1 Vollzugsbehörde nach Artikel IX Absatz 1 Buchstabe a des Übereinkommens ist
-
-das BVET.
+1 Vollzugsbehörde nach Artikel IX Absatz 1 Buchstabe a CITES ist das BVET.
 2 Das BVET:
 
-a.
-
-verkehrt mit anderen Vertragsstaaten und dem Sekretariat des Übereinkommens (Art. IX Abs. 2 des Übereink.);
-
+a.14 verkehrt mit anderen Vertragsstaaten und dem Sekretariat des CITES
+(Art. IX Abs. 2 CITES);
 b.
 
 legt im Einvernehmen mit der Zollverwaltung die Zollstellen fest, über die
@@ -655,11 +659,19 @@ physischen Kontrolle,
 3 Weisungen an den Pflanzenschutzdienst erteilt das BVET im Einvernehmen mit
 
 dem Bundesamt für Landwirtschaft.
+Art. 24
 
-11
+Kontrollorgane
 
-Eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 4619).
+1 Kontrollorgane sind:
+
+13
+14
+
+Eingefügt durch Ziff. I der V vom 26. Sept. 2008 (AS 2008 4619). Fassung gemäss Ziff. I
+der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 553).
+Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011
+(AS 2011 553).
 
 9
 
@@ -667,14 +679,8 @@ Eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
 
 Natur- und Heimatschutz
 
-Art. 24
-
-Kontrollorgane
-
-1 Kontrollorgane sind:
-
-a.12 das BVET;
-b.13 …
+a.15 das BVET;
+b.16 …
 c.
 
 der Pflanzenschutzdienst;
@@ -705,9 +711,9 @@ Fachkommission
 
 setzt sich zusammen aus Expertinnen und Experten der Zoologie, Botanik, Wildtierhaltung sowie des zoologischen und botanischen Naturschutzes. Der Bundesrat
 bestimmt die Präsidentin oder den Präsidenten.
-2 Die Fachkommission berät das BVET in allen Fragen, die mit dem Übereinkom-
+2 Die Fachkommission berät das BVET in allen Fragen, die mit dem CITES zusam-
 
-men zusammenhängen, und kann ihm jederzeit Anregungen zum Vollzug des Übereinkommens unterbreiten.
+menhängen, und kann ihm jederzeit Anregungen zum Vollzug des CITES unterbreiten.
 
 4. Abschnitt: Kontrollen und Massnahmen bei den Zollstellen
 Art. 27
@@ -715,11 +721,6 @@ Art. 27
 Kontrollen
 
 1 Die Kontrollen können umfassen:
-
-12
-13
-
-10
 
 a.
 
@@ -734,6 +735,14 @@ Exemplaren, aus denen eine Sendung zusammengesetzt ist; und
 c.
 
 im Zweifelsfall Probenahmen zur Identifikation von Exemplaren.
+
+2 Das BVET kann für die Kosten der Identifikation:
+
+15
+16
+
+10
+
 Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4619).
 Aufgehoben durch Ziff. I der V vom 26. Sept. 2008, mit Wirkung seit 1. Dez. 2008
@@ -742,8 +751,6 @@ Aufgehoben durch Ziff. I der V vom 26. Sept. 2008, mit Wirkung seit 1. Dez. 2008
 Artenschutzverordnung
 
 453
-
-2 Das BVET kann für die Kosten der Identifikation:
 
 a.
 
@@ -805,6 +812,12 @@ Kontrollen wie häufig durchzuführen sind.
 
 werden müssen, sind ihm innert zwei Arbeitstagen zuzuführen. Die Sendungen
 dürfen vor der Durchführung der Kontrolle nicht verändert werden.
+5 Das BVET kann mit zugelassenen Empfängerinnen und Empfängern nach Artikel
+
+101 der Zollverordnung vom 1. November 200617 und mit Lagerhalterinnen und
+17
+
+SR 631.01
 
 11
 
@@ -812,10 +825,7 @@ dürfen vor der Durchführung der Kontrolle nicht verändert werden.
 
 Natur- und Heimatschutz
 
-5 Das BVET kann mit zugelassenen Empfängerinnen und Empfängern nach Artikel
-
-101 der Zollverordnung vom 1. November 200614 und mit Lagerhalterinnen und
-Lagerhaltern, die nach Artikel 52 des Zollgesetzes vom 18. März 200515 ein Zolllager betreiben, den Ort der Kontrolle vereinbaren. In der Vereinbarung ist festzulegen, wie die Exemplare bis zur Kontrolle gelagert werden und welche Aufzeichnungen erforderlich sind.
+Lagerhaltern, die nach Artikel 52 des Zollgesetzes vom 18. März 200518 ein Zolllager betreiben, den Ort der Kontrolle vereinbaren. In der Vereinbarung ist festzulegen, wie die Exemplare bis zur Kontrolle gelagert werden und welche Aufzeichnungen erforderlich sind.
 6 Das BVET kann die Kontrolle von Dokumenten und Sendungen im Einvernehmen
 
 mit der Zollverwaltung den Zollorganen übertragen.
@@ -831,10 +841,9 @@ Art. 31
 
 Zollfreilager
 
-1 Sendungen mit Exemplaren nach den Anhängen I–III des Übereinkommens, die in
+1 Sendungen mit Exemplaren nach den Anhängen I–III CITES, die in Zollfreilager
 
-Zollfreilager eingelagert werden, werden nach den Bestimmungen für die Einfuhr
-kontrolliert.
+eingelagert werden, werden nach den Bestimmungen für die Einfuhr kontrolliert.
 2 Die anmeldepflichtige Person muss Sendungen der Zollstelle bei der Einlagerung
 
 unter Vorlage der notwendigen Bewilligungen und Bescheinigungen anmelden.
@@ -860,11 +869,6 @@ Beanstandung von Sendungen
 
 1 Die Kontrollorgane beanstanden Sendungen:
 
-14
-15
-
-12
-
 a.
 
 die den Vorschriften nicht entsprechen;
@@ -878,18 +882,20 @@ c.
 
 bei denen sich nachträglich herausstellt, dass sie nicht angemeldet worden
 sind.
-SR 631.01
-SR 631.0
-
-Artenschutzverordnung
-
-453
 
 2 Sie verfügen eine der folgenden, den Verhältnissen angemessenen Massnahmen:
 
 a.
 
+18
+
+12
+
 Beschlagnahme;
+
+SR 631.0
+
+Artenschutzverordnung
 
 b.
 
@@ -902,6 +908,8 @@ Rückweisung; oder
 d.
 
 Einziehung.
+
+453
 
 3 Die Kosten für die vorübergehende Unterbringung oder Lagerung von beanstan-
 
@@ -927,12 +935,12 @@ oder
 
 d.
 
-bei der Durchfuhr oder Ausfuhr die durch das Übereinkommen vorgeschriebenen Bewilligungen oder Bescheinigungen fehlen.
+bei der Durchfuhr oder Ausfuhr die durch das CITES vorgeschriebenen
+Bewilligungen oder Bescheinigungen fehlen.
 
 2 Bei der Durchfuhr auf Landesflughäfen beschlagnahmen sie Sendungen, wenn
 
-Exemplare nach Anhang I des Übereinkommens oder lebende Tiere beanstandet
-werden.
+Exemplare nach Anhang I CITES oder lebende Tiere beanstandet werden.
 3 Sie bringen beschlagnahmte Exemplare auf Kosten und Gefahr der anmeldepflich-
 
 tigen Person unter, solange der Entscheid über eine Massnahme nach Artikel 33
@@ -955,8 +963,13 @@ Einziehung
 
 a.
 
-nach den Bestimmungen des Übereinkommens dafür keine Bewilligungen
-und Bescheinigungen ausgestellt werden dürfen; oder
+nach den Bestimmungen des CITES dafür keine Bewilligungen und
+Bescheinigungen ausgestellt werden dürfen; oder
+
+b.
+
+fehlende Dokumente nicht innerhalb der von den Kontrollorganen gesetzten
+Frist vorgelegt werden;
 
 13
 
@@ -964,29 +977,25 @@ und Bescheinigungen ausgestellt werden dürfen; oder
 
 Natur- und Heimatschutz
 
-b.
-
-fehlende Dokumente nicht innerhalb der von den Kontrollorganen gesetzten
-Frist vorgelegt werden;
-
-c.16 es sich um herrenloses Gut handelt.
+c.19 es sich um herrenloses Gut handelt.
 2 Eingezogene
 
 Exemplare werden nach Anhören des Ausfuhrstaates auf dessen
 Kosten an ihn zurückgesandt oder in ein Schutzzentrum oder an einen anderen Ort
-verbracht, der vom BVET als geeignet und mit den Zwecken des Übereinkommens
-vereinbar beurteilt wird.
+verbracht, der vom BVET als geeignet und mit den Zwecken des CITES vereinbar
+beurteilt wird.
 
 3 Soweit eingezogene Exemplare entsorgt werden müssen, sind die Bestimmungen
 
-der Verordnung vom 23. Juni 200417 über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
+der Verordnung vom 23. Juni 200420 über die Entsorgung von tierischen Nebenprodukten zu berücksichtigen.
 Art. 37
 
 Veräusserung
 
-Das BVET kann eingezogene Exemplare veräussern, soweit es das Übereinkommen
-zulässt und falls der Erlös zur Unterstützung von Forschungs- und Umsetzungsprojekten für die Erreichung der Ziele des Übereinkommens, wenn möglich in den
-Ursprungsländern der betroffenen Exemplare, eingesetzt wird.
+Das BVET kann eingezogene Exemplare veräussern, soweit es das CITES zulässt
+und falls der Erlös zur Unterstützung von Forschungs- und Umsetzungsprojekten für
+die Erreichung der Ziele des CITES, wenn möglich in den Ursprungsländern der
+betroffenen Exemplare, eingesetzt wird.
 
 5. Abschnitt: Kontrollen und Massnahmen im Inland
 Art. 38
@@ -995,8 +1004,7 @@ Kontrollen
 
 1 Das BVET oder die von ihm beauftragten Kontrollorgane können den legalen
 
-Erwerb von Exemplaren der in den Anhängen I–III des Übereinkommens genannten
-Arten überprüfen und die Bestandeskontrollen einsehen.
+Erwerb von Exemplaren der in den Anhängen I–III CITES genannten Arten überprüfen und die Bestandeskontrollen einsehen.
 2 Sie können zur Identifikation von Exemplaren Proben entnehmen. Das BVET kann
 
 die Kosten der Identifikation der Eigentümerin oder dem Eigentümer in Rechnung
@@ -1013,12 +1021,13 @@ Art. 39
 
 Massnahmen nach Kontrollen
 
-1 Exemplare der Anhänge I–III des Übereinkommens, für die keine gültigen Doku-
+1 Exemplare der Anhänge I–III CITES, für die keine gültigen Dokumente vorliegen
 
-mente vorliegen oder der Nachweis des legalen Erwerbs fehlt, werden von den
-Kontrollorganen beschlagnahmt.
-16
-17
+oder der Nachweis des legalen Erwerbs fehlt, werden von den Kontrollorganen
+beschlagnahmt.
+
+19
+20
 
 14
 
@@ -1043,7 +1052,7 @@ werden.
 Art. 40
 1 Die Gebühren für Verfügungen und Dienstleistungen des BVET richten sich nach
 
-der Verordnung vom 30. Oktober 198518 über die Gebühren des Bundesamtes für
+der Verordnung vom 30. Oktober 198521 über die Gebühren des Bundesamtes für
 Veterinärwesen.
 2 Die
 
@@ -1064,7 +1073,7 @@ Art. 42
 
 Aufhebung bisherigen Rechts
 
-Die Artenschutzverordnung vom 19. August 198119 wird aufgehoben.
+Die Artenschutzverordnung vom 19. August 198122 wird aufgehoben.
 Art. 43
 
 Übergangsbestimmungen
@@ -1073,8 +1082,8 @@ Art. 43
 
 oder Zollfreilagern befinden, können bis zum 31. Dezember 2007 ohne Bewilligung
 ausgeführt werden.
-18
-19
+21
+22
 
 SR 916.472
 [AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635,
