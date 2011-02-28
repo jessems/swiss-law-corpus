@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/181187/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/181192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -593,7 +593,7 @@ Entscheide, die nach Art. 3 ff. der eidgenössischen Verordnung über das
 Strafregister vom 29. September 2006 50 in das Register einzutragen sind,
 innert sieben Tagen nach Eintritt der Rechtskraft.
 Verkehr mit dem automatisierten Strafregister
-Art. 37.
+Art. 37.51
 1 Die Koordinationsstelle trägt eintragungspflichtige Entscheide im
 automatisierten Strafregister ein. Sie kann andere Stellen zur direkten
 Eintragung ermächtigen.
@@ -603,33 +603,32 @@ a) die Koordinationsstelle;
 b) die Untersuchungsämter und die Jugendanwaltschaft;
 c) die vom Kommando bezeichneten Stellen der Kantonspolizei;
 d) das Amt für Justizvollzug;
-e) das Ausländeramt;
+e) das Migrationsamt;
 f) das Strassenverkehrs- und Schifffahrtsamt.
 3 Die Gerichte und die nach Art. 21 der eidgenössischen Verordnung über das
-Strafregister vom 29. September 2006 51 berechtigten Verwaltungsbehörden
+Strafregister vom 29. September 2006 52 berechtigten Verwaltungsbehörden
 des Staates können über die Koordinationsstelle Auszüge aus dem
 Strafregister einholen.
 
-IX. DNA-Profil-Informationssystem52
+IX. DNA-Profil-Informationssystem53
 Zentrale Stelle
 Art. 38.
 1 Die Gerichte, die Untersuchungsämter, die Jugendanwaltschaft, die Polizei
-sowie das Amt für Justizvollzug melden der zentralen Stelle53 das Eintreten
+sowie das Amt für Justizvollzug melden der zentralen Stelle54 das Eintreten
 der gesetzlichen Voraussetzungen für die Löschung von DNA-Profilen und
-teilen ihr das Löschdatum mit 54.
+teilen ihr das Löschdatum mit 55.
 2
-Bei zustimmungsbedürftigen Löschungen nach Art. 17 des DNA-ProfilGesetzes vom 20. Juni 200355 holen sie vor der Meldung bei der zuständigen
+Bei zustimmungsbedürftigen Löschungen nach Art. 17 des DNA-ProfilGesetzes vom 20. Juni 200356 holen sie vor der Meldung bei der zuständigen
 richterlichen Behörde die Zustimmung ein.
-3
-Die Meldung an die zentrale Stelle erfolgt innert zwanzig Tagen nach
-Eintritt des für die Löschung massgeblichen Ereignisses56.
+3 Die Meldung an die zentrale Stelle erfolgt innert zwanzig Tagen nach
+Eintritt des für die Löschung massgeblichen Ereignisses57.
 
 X. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Geschäftsreglement der Regierung und der Staatskanzlei
 Art. 39.
 Das Geschäftsreglement der Regierung und der Staatskanzlei vom
-7. Dezember 195157wird wie folgt geändert:
+7. Dezember 195158wird wie folgt geändert:
 Sicherheits- und Justizdepartement
 
 Art. 26 Bst. hter, i und k. In den Geschäftskreis des Sicherheitsund Justizdepartementes fallen:
@@ -640,21 +639,21 @@ k)...
 1
 
 b) Verordnung über den Staatsdienst
-Art. 40.
+Art. 40.59
 Die Anhänge 1 und 2 der Verordnung über den Staatsdienst vom 5. März
-199658 werden wie folgt geändert:
+199660 werden wie folgt geändert:
 Anhang 1:
 
 Sicherheits- und Justizdepartement
 Polizeikommandant
-Leiter Ausländeramt
+Leiter Migrationsamt
 Leiter Strassenverkehrs- und Schifffahrtsamt
 Leiter Amt für Justizvollzug
 Erster Staatsanwalt, Leitende Staatsanwälte und Leitender
 Jugendanwalt
 Polizeioffiziere
 Anhang 2:
-Staatsanwaltschaft 59
+Staatsanwaltschaft 61
 Staatsanwälte
 Jugendanwälte
 Sachbearbeiter mit staatsanwaltlichen und jugendanwaltlichen
@@ -665,13 +664,13 @@ Die Staatsanwälte und Jugendanwälte erhalten für Augenscheine
 ausserhalb der Dienstzeit eine pauschale Zulage von Fr. 30.-.
 c) Polizeiverordnung
 Art. 41.
-Die Polizeiverordnung vom 2. Dezember 1980 60 wird wie folgt geändert:
+Die Polizeiverordnung vom 2. Dezember 1980 62 wird wie folgt geändert:
 
 Art. 55 wird aufgehoben.
 Gewahrsam
 a) Durchführung
 
-Art. 56.61
+Art. 56.63
 1
 Jedes unnötige Aufsehen ist zu vermeiden.
 2 Die in Gewahrsam genommene Person ist zu überwachen,
@@ -682,10 +681,10 @@ Art. 58 wird aufgehoben.
 d) Gebührentarif für die Kantons- und Gemeindeverwaltung
 Art. 42.
 Der Gebührentarif für die Kantons- und Gemeindeverwaltung vom 2. Mai
-200062wird wie folgt geändert:
+200064wird wie folgt geändert:
 
 Einführungsgesetz zur Schweizerischen Straf- und
-Jugendstrafprozessordnung vom 3. August 201063
+Jugendstrafprozessordnung vom 3. August 201065
 Nr.
 
 Fr.
@@ -696,7 +695,7 @@ Fr.
 300.- bis 3000.-
 
 Einführungsgesetz zur Schweizerischen Straf- und
-Jugendstrafprozessordnung vom 3. August 201064
+Jugendstrafprozessordnung vom 3. August 201066
 Nr.
 
 Fr.
@@ -725,16 +724,16 @@ Bst. b, Art. 58 Bst. b)
 e) Verordnung über die Gefängnisse und Vollzugsanstalten
 Art. 43.
 Die Verordnung über die Gefängnisse und Vollzugsanstalten vom 13. Juni
-200065 wird wie folgt geändert:
+200067 wird wie folgt geändert:
 
 Ingress. Die Regierung des Kantons St.Gallen erlässt in
 Ausführung von Art. 43, 63 und 64 des Einführungsgesetzes zur
 Schweizerischen Straf- und Jugendstrafprozessordnung vom
-3. August 201066 als Verordnung:
+3. August 201068 als Verordnung:
 b) Leitung
 1. Strafanstalt Saxerriet
 
-Art. 8.67
+Art. 8.69
 1 Der Direktor leitet die Anstalt und vertritt sie nach aussen. Er
 sorgt für:
 a)den gesetzmässigen Strafvollzug in der Anstalt unter
@@ -750,10 +749,10 @@ der Anstalt. Das Amt für Justizvollzug bezeichnet den
 Stellvertreter des Direktors.
 Einweisung
 
-Art. 13.68
+Art. 13.70
 1 Die Einweisung des Gefangenen erfolgt aufgrund eines
 Festnahmebefehls von Polizei oder Staatsanwaltschaft, einer
-Verfügung des Ausländeramtes, eines Entscheids des
+Verfügung des Migrationsamtes, eines Entscheids des
 Zwangsmassnahmengerichtes oder eines Vollzugsauftrags der
 zuständigen Vollzugsbehörde.
 2 Die einweisende Stelle übermittelt dem Gefängnis so bald als
@@ -765,7 +764,7 @@ Gemeingefährlichkeit;
 b)gesundheitliche Einschränkungen.
 Durchsuchung der Gefangenen
 
-Art. 15.69
+Art. 15.71
 1 Der Gefangene hat bei seinem Eintritt alle mitgeführten
 Gegenstände vorzulegen. Er wird von einer Person gleichen
 Geschlechts einer Leibesvisitation unterzogen.
@@ -776,7 +775,7 @@ dessen Anweisung von anderem medizinischen Personal
 durchgeführt.
 Effektenverzeichnis
 
-Art. 17.70
+Art. 17.72
 1
 Über die abgenommenen Gegenstände wird ein Verzeichnis
 aufgenommen, dessen Richtigkeit durch Gefangenenbetreuer
@@ -787,7 +786,7 @@ Mitarbeiter, unterschriftlich bestätigt wird.
 unterschriftlich zu bestätigen.
 Einführung
 
-Art. 18.71
+Art. 18.73
 1 Der Gefangenenbetreuer weist dem Gefangenen die Zelle zu
 und orientiert ihn über den Tagesablauf.
 2 Er macht auf die Gefängnisordnung und besondere
@@ -802,7 +801,7 @@ Folge zu leisten. Er hat alles zu unterlassen, was die Sicherheit
 und Ordnung im Gefängnis gefährdet.
 Verlegung
 
-Art. 18bis.72
+Art. 18bis.74
 1 Wird der Gefangene in ein anderes Gefängnis verlegt, werden
 dem neuen Gefängnis das Einweisungsdokument sowie
 allfällige weitere Akten mit Informationen zur Person und zum
@@ -821,7 +820,7 @@ Massnahmen notwendig werden könnten oder Medikamente
 abzugeben sind.
 Hungerstreik
 
-Art. 31bis.73
+Art. 31bis.75
 1
 Der Gefangenenbetreuer orientiert den Gefängnisarzt, wenn
 der Gefangene aus Protest fastet oder die Aufnahme von Essen
@@ -843,7 +842,7 @@ angeboten und der jederzeitige Zugang zu Getränken
 sichergestellt.
 Gefängnisarzt
 
-Art. 35.74
+Art. 35.76
 1 Gefängnisarzt ist der vom Gesundheitsdepartement auf Antrag
 des Amtes für Justizvollzug bezeichnete Amtsarzt. Er sorgt für
 die ärztliche Betreuung der Gefangenen.
@@ -860,7 +859,7 @@ Medikamente an die einzelnen Gefangenen jederzeit
 nachvollzogen werden kann.
 Schweigepflicht
 
-Art. 36bis.75
+Art. 36bis.77
 1 Die medizinische Betreuung im Rahmen der hausärztlichen
 und psychiatrischen Grundversorgung erfolgt unter Wahrung
 
@@ -879,7 +878,7 @@ Der Arzt stellt sicher, dass Unberechtigte nicht Einsicht in die
 Krankengeschichte des Gefangenen nehmen können.
 Postverkehr
 
-Art. 39.76
+Art. 39.78
 1
 Der Postverkehr des Gefangenen in Untersuchungs-,
 Sicherheits- oder Auslieferungshaft unterliegt der Kontrolle
@@ -889,7 +888,7 @@ Haft wird durch den Gefangenenbetreuer kontrolliert.
 2 Der Postverkehr mit Amtsstellen und dem Verteidiger wird
 inhaltlich nicht überprüft. Art. 235 Abs. 3 und 4 der
 Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober
-200777 bleibt vorbehalten.
+200779 bleibt vorbehalten.
 3 Bei umfangreicher, nicht in deutscher Sprache abgefasster
 Korrespondenz kann die Weiterleitung von der Leistung eines
 Vorschusses für die Übersetzungskosten abhängig gemacht
@@ -901,7 +900,7 @@ weitergeleitet werden.
 Besuch
 a) allgemein
 
-Art. 41.78
+Art. 41.80
 1 Besuche von Gefangenen in Untersuchungs-, Sicherheits- und
 Auslieferungshaft bedürfen der Bewilligung der
 Verfahrensleitung, Besuche von Strafgefangenen und Personen
@@ -922,7 +921,7 @@ Missbrauch oder Gefährdung der Sicherheit eingeschränkt oder
 untersagt werden.
 Aufhebung bisherigen Rechts
 Art. 44.
-1 Die Strafprozessverordnung vom 13. Juni 2000 79 wird aufgehoben.
+1 Die Strafprozessverordnung vom 13. Juni 2000 81 wird aufgehoben.
 Vollzugsbeginn
 Art. 45.
 1 Dieser Erlass wird ab 1. Januar 2011 angewendet.
@@ -940,8 +939,8 @@ Fr.
 
 1
 
-Ordnungsbussengesetz vom 24. Juni 1970 (OBG) 80
-Ordnungsbussenverordnung vom 4. März 1996 (OBV)81
+Ordnungsbussengesetz vom 24. Juni 1970 (OBG) 82
+Ordnungsbussenverordnung vom 4. März 1996 (OBV)83
 
 1.1
 
@@ -951,12 +950,17 @@ Ordnungsbusse geahndet werden (Art. 1 OBV)
 2
 
 Bundesgesetz über die Ausländerinnen und Ausländer vom
-16. Dezember 2005 (AuG)82
+16. Dezember 2005 (AuG)84
 
 2.1
 
 Verletzen der An- oder Abmeldepflichten (Art. 10 bis 16 und Art. 120
-Abs. 1 Bst. a und Abs. 24 AuG):
+Abs. 1 Bst. a und Abs. 285 AuG):
+
+2.1.1
+2.1.2
+2.2
+
 bis 1 Monat
 bis 3 Monate
 Aufnahme einer Erwerbstätigkeit aus pflichtwidriger Unvorsichtigkeit
@@ -972,10 +976,6 @@ Nichteinhalten einer mit der Bewilligung verknüpften Bedingung
 Nichtnachkommen der Mitwirkungspflicht bei der Beschaffung von
 Ausweispapieren (Art. 90 Bst. c und Art. 120 Abs. 1 Bst. e AuG)
 
-2.1.1
-2.1.2
-2.2
-
 2.3
 
 2.4
@@ -984,7 +984,7 @@ Ausweispapieren (Art. 90 Bst. c und Art. 120 Abs. 1 Bst. e AuG)
 3
 
 Bundesgesetz über Waffen, Waffenzubehör und Munition vom
-20. Juni 199783
+20. Juni 199786
 
 3.1
 
@@ -994,7 +994,7 @@ unberechtigte Einfuhr von Hieb- und Stichwaffen in leichten Fällen
 4
 
 Bundesgesetz über die Personenbeförderung vom 20. März
-200984
+200987
 
 4.1
 
@@ -1047,7 +1047,7 @@ Verunreinigung von Anlagen oder Fahrzeugen (Art. 57 Abs. 2 Bst. d)
 30.100.50.-
 
 Verordnung über die Schiffahrt auf schweizerischen
-Gewässern vom 8. November 1978 (BSV)85/BodenseeSchiffahrts-Ordnung vom 13. Januar 1976 (BSO86)
+Gewässern vom 8. November 1978 (BSV)88/BodenseeSchiffahrts-Ordnung vom 13. Januar 1976 (BSO89)
 Nichtmitführen der erforderlichen Ausweise, Abgaswartungsdokumente 20.oder Bewilligungen (Art. 8 BSV; Art. 1.06 BSO) je fehlendes
 Dokument
 Nichtanbringen oder nicht vorschriftsgemässes Anbringen der
@@ -1078,12 +1078,21 @@ Nichtanbringen von Name und Adresse an nicht zulassungspflichtigen
 20.Schiffen (Art. 16 Abs. 2 und 3 BSV; Art. 2.01 Abs. 1 BSO)
 
 5.12
-
-Missachtung der Verbotszeichen A 1 bis A 14 nach Anhang 4 zur BSV
-sowie A 1 bis A 12 nach Anlage B zur BSO
-
 5.13
+5.14
+5.15
 
+5.16
+
+5.17
+5.18
+
+5.18.1
+5.18.2
+5.19
+5.20
+
+Missachtung der Verbotszeichen A 1 bis A 14 nach Anhang 4 zur BSV 50.sowie A 1 bis A 12 nach Anlage B zur BSO
 Festmachen an Schifffahrtszeichen (Art. 9 Abs. 1 BSV; Art. 1.08 Abs. 1 20.BSO).
 Nichtsetzen eines weissen Balles bzw. einer weissen Flagge beim
 30.Fischen mit Schleppangel (Art. 31 Abs. 2 BSV; Art. 3.10 Abs. 2 BSO)
@@ -1100,22 +1109,7 @@ Art. 12.01 ff. BSO):
 mit Maschinenantrieb ohne erforderliche Kategorie A
 150.Segelschiff ohne erforderliche Kategorie D
 120.Nichtdurchführung der Abgasnachuntersuchung (Art. 13.11a und c
-100.BSO) 87
-
-5.14
-5.15
-
-5.16
-
-5.17
-5.18
-
-5.18.1
-5.18.2
-5.19
-5.20
-
-50.-
+100.BSO) 90
 
 5.20.1
 
@@ -1150,7 +1144,7 @@ Behinderung der Schifffahrt beim Baden oder Tauchen im Bereich von 50.Hafeneinfa
 Art. 11.04 BSO)
 Behinderung der Schifffahrt im Bereich von Hafeneinfahrten und
 50.Landestellen (Art. 52 Abs. 3 BSV; Art. 6.10 Abs. 3 und 4 BSO)
-Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 88
+Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 91
 
 5.22
 5.23
@@ -1173,7 +1167,7 @@ Vorschriftswidrige Ablagerung von Abfällen in leichten Fällen
 7
 
 Bundesgesetz über die Betäubungsmittel und die psychotropen
-Stoffe vom 3. Oktober 195189
+Stoffe vom 3. Oktober 195192
 
 7.1
 
@@ -1183,8 +1177,8 @@ einfachen Fällen (Art. 19 a Abs. 1)
 8
 
 Bundesgesetz über den Wald vom 4. Oktober 1991
-(WG)90/Einführungsgesetz zur eidgenössischen
-Waldgesetzgebung (EGzWG)91
+(WG)93/Einführungsgesetz zur eidgenössischen
+Waldgesetzgebung (EGzWG)94
 
 8.1
 
@@ -1199,7 +1193,7 @@ Missachten eines allgemeinen Reitverbots (Art. 15 Abs. 3 Bst. a und
 9
 
 Bundesgesetz über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel vom 20. Juni 198692
+Säugetiere und Vögel vom 20. Juni 198695
 
 9.1
 
@@ -1210,38 +1204,35 @@ Abs. 1 Bst. e und Abs. 2 und 3)
 10
 
 Bundesgesetz über explosionsgefährliche Stoffe vom 25. März
-197793/
+197796/
 Verordnung über explosionsgefährliche Stoffe vom
-27. November 2000 94
-
-10.1
-
-Einfuhr von bodenknallendem Feuerwerk für den Eigengebrauch in
-leichten Fällen (Art. 37 Ziff. 1 des Gesetzes und Art. 31 Abs. 2 Bst. a
-der Verordnung)
+27. November 2000 97
 
 50.-
 
 100.-
 
-100.-
+10.1
 
 10.2
 
+Einfuhr von bodenknallendem Feuerwerk für den Eigengebrauch in
+100.leichten Fällen (Art. 37 Ziff. 1 des Gesetzes und Art. 31 Abs. 2 Bst. a
+der Verordnung)
 Einfuhr von pyrotechnischen Gegenständen zu Vergnügungszwecken 200.mit einem Gesamtgewicht von mehr als 2,5 kg brutto in leichten Fällen
 (Art. 37 Ziff. 1 des Gesetzes und Art. 31 Abs. 2 Bst. a der Verordnung)
 
 11
 
 Bundesgesetz über das Gewerbe der Reisenden vom 23. März
-200195 und eidgenössische Verordnung dazu vom
-4. September 200296
+200198 und eidgenössische Verordnung dazu vom
+4. September 200299
 
 11.1
 
 Nichtmitführen der Ausweiskarte (Art. 14 Abs. 1 Bst. f des Gesetzes;
 Art. 12 der Verordnung)
-Gesundheitsgesetz vom 28. Juni 1979 97
+Gesundheitsgesetz vom 28. Juni 1979 100
 
 20.-
 
@@ -1255,7 +1246,7 @@ Rauchen in allgemein zugänglichen, geschlossenen Räumen
 13
 
 Verordnung über Niederlassung und Aufenthalt vom
-18. November 2008 98
+18. November 2008 101
 
 13.1
 
@@ -1270,7 +1261,7 @@ Mitwirkungspflicht (Art. 3 bis 11):
 bis 3 Monate
 über 3 Monate
 Unwahre Angaben machen (Art. 3 bis 6, 8 und 9)
-Hundegesetz vom 5. Dezember 1985 99
+Hundegesetz vom 5. Dezember 1985 102
 
 50.100.100.-
 
@@ -1295,7 +1286,7 @@ Nichtbeseitigen des Hundekots (Art. 7 Abs. 2)
 
 15
 
-Gesetz über Ruhetag und Ladenöffnung vom 29. Juni 2004 100
+Gesetz über Ruhetag und Ladenöffnung vom 29. Juni 2004 103
 
 15.1
 
@@ -1305,7 +1296,7 @@ Gesetz über Ruhetag und Ladenöffnung vom 29. Juni 2004 100
 
 Ruhestörung an öffentlichen Ruhetagen und Missachtung der
 Ladenöffnungszeiten in leichten Fällen
-Gastwirtschaftsgesetz vom 26. November 1995 101
+Gastwirtschaftsgesetz vom 26. November 1995 104
 
 16.1
 
@@ -1329,7 +1320,7 @@ bis 4 Stunden
 
 100.200.-
 
-Baugesetz vom 6. Juni 1972 102
+Baugesetz vom 6. Juni 1972 105
 
 17.1
 
@@ -1338,9 +1329,11 @@ Anlagen ohne Bewilligung der zuständigen Behörde, wenn die
 Bewilligung nachträglich erteilt werden kann, oder geringfügiges
 Abweichen vom bewilligten Projekt (Art. 78 und 132 )
 
+300.-
+
 18
 
-Fischereigesetz vom 10. Juni 2008103
+Fischereigesetz vom 10. Juni 2008106
 
 18.1
 
@@ -1361,7 +1354,7 @@ Nachweises der Fischereiberechtigung (Art. 30 und 43)
 
 19
 
-Gesetz über den Feuerschutz vom 18. Juni 1968 104
+Gesetz über den Feuerschutz vom 18. Juni 1968 107
 
 19.1
 
@@ -1372,7 +1365,7 @@ nachträglich erteilt werden kann (Art. 15 und 52)
 20
 20.1
 
-Übertretungsstrafgesetz vom 13. Dezember 1984 105
+Übertretungsstrafgesetz vom 13. Dezember 1984 108
 Wegwerfen oder Zurücklassen von Kleinabfällen (Art. 7bis)
 
 20.1.1
@@ -1397,7 +1390,6 @@ Missachten eines Verbots zum Schutz eines Grundstücks (Art. 10):
 20.3.4.1
 20.3.4.2
 20.3.4.3
-20.3.5
 
 Parkieren innerhalb des signalisierten Halteverbots bis 60 Minuten
 Halten innerhalb des signalisierten Halteverbots
@@ -1409,16 +1401,11 @@ mehr als 4, nicht aber mehr als 10 Stunden
 um bis 2 Stunden
 um mehr als 2, nicht aber mehr als 4 Stunden
 um mehr als 4, nicht aber mehr als 10 Stunden
-Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich Bussenansatz
-für überschrittene Parkzeit
-Parkieren ausserhalb von Parkfeldern:
 
+50.200.60.120.80.40.60.100.40.60.100.-
+
+20.3.5
 20.3.6
-
-300.-
-
-50.200.60.120.80.40.60.100.40.60.100.40.-
-
 20.3.6.1
 20.3.6.2
 20.3.6.3
@@ -1426,6 +1413,9 @@ Parkieren ausserhalb von Parkfeldern:
 20.3.7.1
 20.3.7.2
 
+Parkieren ohne Bezahlung der Parkiergebühr, zuzüglich Bussenansatz
+für überschrittene Parkzeit
+Parkieren ausserhalb von Parkfeldern:
 bis 2 Stunden
 um mehr als 2, nicht aber mehr als 4 Stunden
 um mehr als 4, nicht aber mehr als 10 Stunden
@@ -1458,9 +1448,9 @@ Widerhandlungen gegen Gemeindereglemente
 21.9
 21.10
 
-40.60.100.-
+40.-
 
-120.-
+40.60.100.120.-
 
 40.60.100.-
 
@@ -1480,7 +1470,9 @@ Unberechtigtes Campieren auf öffentlichem Grund
 Entsorgung von Hauskehricht in öffentlichen Abfallbehältern, Mulden 100.und Spezialsammelstellen
 
 1 Im Amtsblatt veröffentlicht am 6. Dezember 2010, ABl 2010, 3747 ff.; in
-Vollzug ab 1. Januar2011.
+Vollzug ab 1. Januar2011. Geändert durch Abschnitt II Ziff. 7 des Nachtrags
+zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer vom
+11. Januar 2011, nGS 46-60 (sGS 453.51).
 2 sGS 962.1.
 3 SR 311.0.
 4 Art. 12 Abs. 1 eidgV über die Verwendung von DNA-Profilen im
@@ -1511,11 +1503,11 @@ SR 943.1.
 13. März 1964, SR 822.11.
 15 Art. 39 des BG über die Arbeitsvermittlung und den Personalverleih vom
 6. Oktober 1989, SR 823.11; Art. 117 ff. des Bundesgesetzes über die
+
 Ausländerinnen und Ausländer vom 16. Dezember 2005, SR 142.20 (bei
 Verurteilung von Arbeitsvermittlern).
 16 Art. 115 ff. des Bundesgesetzes über die Ausländerinnen und Ausländer
 vom 16. Dezember 2005, SR 142.20.
-
 17 Art. 115 ff. des Bundesgesetzes über die Ausländerinnen und Ausländer
 vom 16. Dezember 2005, SR 142.20.
 18 Art. 12 des BG über die minimalen Arbeits- und Lohnbedingungen für in
@@ -1584,73 +1576,88 @@ Dritte zu verhindern.
 46 Vgl. Art. 244 Abs. 2 Bst. a der Schweizerischen Strafprozessordnung
 vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 47 SR 311.0; abgekürzt StGB.
+
 48 Art. 62 Abs. 2 des Einführungsgesetzes zur Schweizerischen Straf- und
 Jugendstrafprozessordnung, sGS 962.1.
 49 Siehe Art. 3 Abs. 2 dieses Erlasses.
 50 SR 331.
-
-51 SR 331.
-52 Art. 10 ff. BG über die Verwendung von DNA-Profilen im Strafverfahren
+51 Geändert durch Nachtrag zur V zur Bundesgesetzgebung über die
+Ausländerinnen und Ausländer.
+52 SR 331.
+53 Art. 10 ff. BG über die Verwendung von DNA-Profilen im Strafverfahren
 und zur Identifizierung von unbekannten und vermissten Personen (DNAProfil- Gesetz) vom 20. Juni 2003, SR 363.
-53 Siehe Art. 3 Abs. 2 dieses Erlasses.
-54 Art. 16 bis 19 BG über die Verwendung von DNA-Profilen im
+54 Siehe Art. 3 Abs. 2 dieses Erlasses.
+55 Art. 16 bis 19 BG über die Verwendung von DNA-Profilen im
 Strafverfahren und zur Identifizierung von unbekannten und vermissten
 Personen (DNA-Profil-Gesetz) vom 20. Juni 2003, SR 363; Art. 12 Abs. 1
 eidgV über die Verwendung von DNA-Profilen im Strafverfahren und zur
 Identifizierung von unbekannten oder vermissten Personen (DNA-ProfilVerordnung) vom 3. Dezember 2004, SR 363.1.
-55 SR 363.
-56 Art. 12 Abs. 2 eidgV über die Verwendung von DNA-Profilen im
+56 SR 363.
+57 Art. 12 Abs. 2 eidgV über die Verwendung von DNA-Profilen im
 Strafverfahren und zur Identifizierung von unbekannten oder vermissten
 Personen (DNA-Profil-Verordnung) vom 3. Dezember 2004, SR 363.1.
-57 sGS 141.3.
-58 sGS 143.20.
-59 Art. 14 Abs. 1 Bst. b und c des Einführungsgesetzes zur
+58 sGS 141.3.
+59 Geändert durch Nachtrag zur V zur Bundesgesetzgebung über die
+Ausländerinnen und Ausländer.
+60 sGS 143.20.
+61 Art. 14 Abs. 1 Bst. b und c des Einführungsgesetzes zur
 Schweizerischen Straf- und Jugendstrafprozessordnung, sGS 962.1.
-60 sGS 451.11.
-61 Geändert durch StPV, sGS 962.11.
-62 sGS 821.5.
-63 sGS 962.1.
-64 sGS 962.1.
-65 sGS 962.14.
+62 sGS 451.11.
+63 Geändert durch StPV, sGS 962.11.
+64 sGS 821.5.
+65 sGS 962.1.
 66 sGS 962.1.
-67 Geändert durch StPV, sGS 962.11.
-68 Geändert durch StPV, sGS 962.11.
+67 sGS 962.14.
+68 sGS 962.1.
 69 Geändert durch StPV, sGS 962.11.
-70 Geändert durch StPV, sGS 962.11.
+70 Geändert durch StPV, sGS 962.11; Nachtrag zur V zur
+Bundesgesetzgebung über die Ausländerinnen und Ausländer.
 71 Geändert durch StPV, sGS 962.11.
-72 Eingefügt durch StPV, sGS 962.11.
-73 Eingefügt durch StPV, sGS 962.11.
-74 Geändert durch StPV, sGS 962.11.
+72 Geändert durch StPV, sGS 962.11.
+73 Geändert durch StPV, sGS 962.11.
+74 Eingefügt durch StPV, sGS 962.11.
 75 Eingefügt durch StPV, sGS 962.11.
 76 Geändert durch StPV, sGS 962.11.
-77 SR 312.0.
+77 Eingefügt durch StPV, sGS 962.11.
 78 Geändert durch StPV, sGS 962.11.
-79 nGS 43-161 (nGS 962.11).
-80 SR 741.03.
-81 SR 741.031.
-82 SR 142.20.
-83 SR 514.54.
-84 SR 745.1.
-85 SR 747.201.1.
-86 SR 747.223.1.
-87 Siehe auch Art. 13 der eidgV vom 13. Dezember 1993 über die
+79 SR 312.0.
+80 Geändert durch StPV, sGS 962.11.
+81 nGS 43-161 (nGS 962.11).
+82 SR 741.03.
+83 SR 741.031.
+84 SR 142.20.
+85 Siehe Art. 90a der eidgV über Zulassung, Aufenthalt und
+Erwerbstätigkeit vom 24. Oktober 2007 (SR 142.201; abgekürzt VZAE).
+86 SR 514.54.
+87 SR 745.1.
+88 SR 747.201.1.
+89 SR 747.223.1.
+90 Siehe auch Art. 13 der eidgV vom 13. Dezember 1993 über die
 Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern (SAV),
 SR 747.201.3.
-88 SR 814.01.
-89 SR 812.121.
-90 SR 921.0.
-91 sGS 651.1.
-92 SR 922.0.
-93 SR 941.41.
-94 SR 941.411.
-95 SR 943.1.
-96 SR 943.11.
-97 sGS 311.1.
-98 sGS 453.10.
-99 sGS 456.1.
-100 sGS 552.1.
-101 sGS 553.1.
-102 sGS 731.1.
-103 sGS 854.1.
-104 sGS 871.1.
-105 sGS 921.1.
+91 SR 814.01.
+92 SR 812.121.
+93 SR 921.0.
+94 sGS 651.1.
+95 SR 922.0.
+96 SR 941.41.
+97 SR 941.411.
+98 SR 943.1.
+99 SR 943.11.
+100 sGS 311.1.
+101 sGS 453.10.
+102 sGS 456.1.
+
+103
+104
+105
+106
+107
+108
+
+sGS 552.1.
+sGS 553.1.
+sGS 731.1.
+sGS 854.1.
+sGS 871.1.
+sGS 921.1.
