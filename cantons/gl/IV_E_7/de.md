@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV E/7"
 title: "Reglement über die Ausrichtung von Stipendien und Studiendarlehen"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/37398/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/37401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7404"
 format: "pdf"
 ---
@@ -43,13 +43,12 @@ Verrechnung des Elternbeitrages
 Der Elternbeitrag gemäss den Artikeln 2 und 3 wird im Einzelfall von den
 anerkannten Ausbildungs- und Lebenshaltungskosten abgezogen. Ab dem
 25. Altersjahr wird nur noch der Elternbeitrag nach Vermögen (Art. 3) abgezogen.
-1)
+1) GS IV E/2
+2)
 
-GS IV E/2
+GS VI C/1/1
 
-2) GS VI C/1/1
-
-1. 7. 2001– 26
+1. 5. 2011– 35
 
 1
 
@@ -61,12 +60,14 @@ Art. 5
 Halbwaisen, Scheidungswaisen, Kinder lediger Mütter
 Der zugemutete Beitrag richtet sich nach der Tabelle im Anhang, wobei
 Renten und Alimente vom Reineinkommen abgezogen werden. Die Kinderrenten oder Alimente werden zu 80 Prozent von den anerkannten Ausbildungs- und Lebenshaltungskosten im Sinne von Artikel 2 abgezogen.
-Art. 6
+Art. 6*
 Eigenverdienst der gesuchstellenden Person
-Bei einer elternunabhängigen gesuchstellenden Person (verheiratet oder ab
-dem 25. Lebensjahr) wird der Eigenverdienst der gesuchstellenden Person
-oder deren Ehepartner als zumutbarer Beitrag gemäss Anhang von den
-anrechenbaren Kosten abgezogen.
+1
+
+Der Eigenverdienst der gesuchstellenden Person oder deren Ehepartner
+wird als zumutbarer Beitrag gemäss Anhang von den anrechenbaren Kosten
+abgezogen.
+2 Der Verdienst aus Erwerbstätigkeit bei berufsbegleitenden Ausbildungsgängen, Weiterbildungs- und Fernkursen sowie der direkt aus der Ausbildung erzielte Verdienst (Lehrlingslohn, Praktikumsentschädigung usw.) werden zu 70 Prozent von den anrechenbaren Kosten abgezogen.
 Art. 7
 Eigenvermögen der gesuchstellenden Person
 Bei einer elternunabhängigen gesuchstellenden Person (verheiratet oder ab
@@ -115,13 +116,13 @@ Fr. 1800.–
 Es werden nur die Kosten für öffentliche Verkehrsmittel
 ausgerichtet. Bei Aufenthalt in der Region des Studienortes
 werden nur die ausgewiesenen lokalen/regionalen Reisespesen für die öffentlichen Verkehrsmittel anerkannt.
-Art. 12
-Lebenshaltungskosten pro Jahr
+Art. 12*
+Ausbildungsbedingte Lebenshaltungskosten pro Jahr
 Es werden anerkannt:
 a. Kost und Logis auswärts,
 die tatsächlichen Kosten, höchstens
 b. Mittagessen auswärts,
-die tatsächlichen Kosten,
+die tatsächlichen Kosten (max. 14 Fr. je Tag),
 bei fünf Tagen in der Woche höchstens
 c. Kleider, Wäsche, Versicherungen,
 bei Ausbildungen, die nicht berufsbegleitend sind, pauschal
@@ -134,11 +135,11 @@ Fr. 1000.–
 4. Höhe der Stipendien
 Art. 13
 Berechnung der Stipendien
-1
-Bei der Festlegung der Stipendien wird von den anerkannten Ausbildungskosten ausgegangen, wobei diese jeweils höchstens bis zum folgenden
-Betrag berücksichtigt werden:
+1 Bei der Festlegung der Stipendien wird von den anerkannten Ausbildungs-
 
-7. 5. 2006 – 30/31
+kosten ausgegangen, wobei diese jeweils höchstens bis zum folgenden
+Betrag berücksichtigt werden:
+1. 5. 2011– 35
 
 3
 
@@ -173,10 +174,10 @@ Zum Bezug von Stipendien ist berechtigt, wer die Bedingungen nach Artikel 7 der 
 Art. 17
 Auszahlung
 1 Der Stipendienbetrag wird auf 100 Franken auf- bzw. abgerundet.
-2
-Das Minimalstipendium beträgt 600 Franken und wird noch ausgerichtet,
+2 Das Minimalstipendium beträgt 600 Franken und wird noch ausgerichtet,
 wenn der errechnete Betrag über 400 Franken liegt.
-3 Die Auszahlung des Stipendiums erfolgt erst nach Absolvierung eines ersten Semesters.
+3
+Die Auszahlung des Stipendiums erfolgt erst nach Absolvierung eines ersten Semesters.
 4 Die Stipendien werden nur für die ausgeschriebene Abrechnungsperiode
 ausgerichtet.
 
@@ -191,23 +192,26 @@ IV E/7
 Stipendien werden jeweils für das zurückgelegte und das bevorstehende Semester bei Einreichung der entsprechenden Bestätigungen
 ausgerichtet. Eine nachträgliche Auszahlung von Stipendien ist in der Regel
 nicht möglich.
-Art. 18
-Anlehren, Vorkurse, Fernkurse
-1
-Für Anlehren werden nur Stipendien ausgerichtet, wenn der Vertrag von
+Art. 18*
+Anlehren, Vorkurse
+1 Für Anlehren werden nur Stipendien ausgerichtet, wenn der Vertrag von
+
 der Fachstelle für Berufsbildung genehmigt worden ist.
-2 Vorkurse für eine berufliche Ausbildung werden für die Maximaldauer von
+2
+Vorkurse für eine berufliche Ausbildung werden für die Maximaldauer von
 einem Jahr stipendiert, wenn sie für die nachfolgende Berufslehre vorgeschrieben sind. Voraussetzung für die Stipendierung ist der tatsächliche
 Beginn der Berufslehre. Für Vorkurse, welche durch Schulangebote im Kanton Glarus (10. Schuljahr, Hauswirtschaftlicher Jahreskurs) gleichwertig
 abgedeckt werden, können keine Stipendien gewährt werden.
-3 Vorkurse zu einer höheren Ausbildung werden für die Dauer von höchstens
+3
+Vorkurse zu einer höheren Ausbildung werden für die Dauer von höchstens
 einem Semester stipendiert. Voraussetzung dazu ist die anschliessende
 Aufnahme des vorbereiteten Studiums.
-4 Fernkurse werden in der Regel nicht stipendiert. Über Ausnahmen entscheidet das Departement.
-
-Art. 19
-Weiterbildungskurse
-Weiterbildungskurse werden nur dann stipendiert, wenn sie an einer Tagesschule und während mindestens sechs Monaten besucht werden.
+4 . . . . . .**
+Art. 19*
+Berufsbegleitende Bildungsgänge, Weiterbildungskurse und
+Fernkurse
+Bei der Bemessung des Stipendienanspruches ist die Möglichkeit
+einer parallelen Erwerbstätigkeit angemessen zu berücksichtigen.
 
 5. Ausbildung mehrerer Kinder
 Art. 20
@@ -225,7 +229,9 @@ Art. 21
 Schulpflichtige Kinder und Kleinkinder
 Für schulpflichtige Kinder und Kleinkinder können keine Kosten abgezogen
 werden.
-7. 5. 2006 – 30/31
+** Aufgehoben RR 15. Februar 2011 per 1. März 2011
+
+1. 5. 2011– 35
 
 5
 
@@ -296,22 +302,25 @@ Herbst) Publikation im Amtsblatt des Kantons Glarus.
 Art. 31*
 1 Dieses Reglement tritt auf den 1. März 2001 in Kraft.
 2 Auf diesen Zeitpunkt wird das Reglement vom 15. Februar 1994 über die
-
 Ausrichtung von Stipendien und Studiendarlehen aufgehoben.
-3
-Alle laufenden Stipendien werden nach dem Reglement vom 15. Februar
+3 Alle laufenden Stipendien werden nach dem Reglement vom 15. Februar
 1994 ausbezahlt, sofern durch das neue Reglement eine Verschlechterung
 eintreten würde. Andernfalls wird mit der Frühjahrsabrechnung 2001 das
 vorliegende Reglement angewendet.
 4 Die Auszahlung aller laufenden sowie der neuen Stipendien wird ab
 1. Januar 2004 bis Ende 2007 um 1000 Franken gekürzt.
+
 Änderungen des Reglements:
 RR 11. Nov. 2003 (SBE 9. Bd. Heft 1 S. 26)
 Art. 31 Abs. 4 (n) in Kraft ab 1. Januar 2004
 Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
 (GS II A/3/2): Art. 15, 18 Abs. 1 und 4, 30 in Kraft ab LG 2006
+RR 15. Febr. 2011 (SBE 12. Bd.
+)
+Art. 6, 12 Sachüberschrift und Bst. b, 18 Sachüberschrift und
+Abs. 4 (+), 19 in Kraft ab 1. März 2011
 
-7. 5. 2006 – 30/31
+1. 5. 2011– 35
 
 7
 
@@ -565,6 +574,6 @@ Mehreinkommen
 34 600
 = 500.– mehr
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 9
