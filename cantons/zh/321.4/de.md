@@ -1,196 +1,417 @@
 ---
 jurisdiction: "ZH"
 number: "321.4"
-title: "Verordnung über psychiatrische Gutachten im Strafverfahren"
+title: "Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/125730/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/125735/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22516"
 format: "pdf"
 ---
 
-Verordnung über psychiatrische Gutachten im Strafverfahren
+PPGV
 
 321.4
 
 Verordnung
-über psychiatrische Gutachten im Strafverfahren
-(vom 10. Februar 1999)1
-Der Regierungsrat,
-gestützt auf § 4 des Gesundheitsgesetzes3 und § 110 der Strafprozessordnung2,
-beschliesst:
-§ 1. Diese Verordnung hat den Zweck, die Qualität von psychi- Zweck
-atrischen Gutachten für Strafverfahren und den Vollzug von Strafen
-und Massnahmen zu gewährleisten und auf dem aktuellen Stand der
-forensisch-psychiatrischen Lehre zu halten.
-§ 2. Die Verordnung ist anwendbar auf
-Anwendungsa)4 psychiatrische Gutachten, die im Auftrag von Untersuchungsbehör- bereich
-den im Rahmen von Strafverfahren gegen Erwachsene erstellt werden,
-b) psychiatrische Gutachten, die im Rahmen des Straf- und Massnahmenvollzugs und im Hinblick auf Vollzugsentscheide erstellt
-werden,
-c) Ärztinnen und Ärzte, die solche Gutachten erstatten.
-§ 3. Aufträge für Gutachten dürfen erteilt werden an
-Berechtigung
-Gutachtertäa) die Chefärztinnen oder Chefärzte und leitenden Ärztinnen und zur
-tigkeit
-Ärzte der kantonalen psychiatrischen Kliniken und Polikliniken
-sowie der Kliniken mit einem regionalen Versorgungsauftrag,
-b) die hauptamtlich im forensisch-psychiatrischen Bereich tätigen
-Oberärztinnen und Oberärzte dieser Institutionen,
-c) die vom Regierungsrat bestellten ao. Bezirksarztadjunktinnen und
-ao. Bezirksarztadjunkte für Psychiatrie.
-Ausnahmsweise dürfen andere Ärztinnen und Ärzte, deren Ausbildung und Erfahrung dafür ausreicht, mit der Erstellung solcher Gutachten beauftragt werden, wenn
-a) keine Ärztin und kein Arzt gemäss Abs. 1 den Auftrag in nützlicher
-Frist ausführen kann,
-b) nur eine andere Ärztin oder ein anderer Arzt über die im Einzelfall
-erforderliche besondere Ausbildung oder Erfahrung verfügt,
-c) wenn eine ausserkantonale Begutachtung erforderlich ist.
+über psychiatrische und psychologische Gutachten
+in Straf- und Zivilverfahren (PPGV)
+(vom 1./8. September 2010)1, 2
+Der Regierungsrat und das Obergericht,
+gestützt auf § 123 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG)6 vom 10. Mai 2010 sowie
+§ 31 Abs. 2 des Straf- und Justizvollzugsgesetzes (StJVG) vom 19. Juni
+20068,
+beschliessen:
 
-1. 1. 05 - 47
+A. Allgemeines
+§ 1. Die Verordnung bezweckt die Sicherung der Qualität von Zweck und
+psychiatrischen und psychologischen Gutachten in Straf- und Zivil- Gegenstand
+verfahren. Sie regelt insbesondere
+a. die Zuständigkeit und das Verfahren zur Eintragung von Personen
+in das Sachverständigenverzeichnis,
+b. die Voraussetzungen der Erteilung von Sachverständigenaufträgen
+in Verfahren gemäss § 2,
+c. die Modalitäten der Auftragserteilung und -erfüllung,
+d. die Entschädigung der Sachverständigen.
+§ 2. Die Verordnung gilt für psychiatrische und psychologische Geltungsbereich
+Gutachten, die im Auftrag öffentlicher Organe erstellt werden
+a. in Strafverfahren gegen Erwachsene,
+b. im Justizvollzug im Hinblick auf Vollzugsentscheide,
+c. zur Beurteilung der Glaubhaftigkeit von Aussagen in Straf- und
+Zivilverfahren,
+d. zur gerichtlichen Beurteilung der fürsorgerischen Freiheitsentziehung in Fällen einer möglichen schwerwiegenden Fremdgefährdung
+durch Begehung von Straftaten gemäss Art. 10 Abs. 2 StGB10.
+
+1. 4. 11 - 72
 
 1
 
 321.4
 
-Verordnung über psychiatrische Gutachten im Strafverfahren
+PPGV
 
-Ao. Bezirksarztadjunktinnen
-und ao. Bezirksarztadjunkte für
-Psychiatrie
-1. Voraussetzungen
+B. Fachkommission
+Zusammensetzung
 
-§ 4. Ao. Bezirksarztadjunktinnen oder ao. Bezirksarztadjunkte
-für Psychiatrie haben folgende Anforderungen zu erfüllen:
-a) Anerkennung als Fachärztin oder Facharzt für Psychiatrie FMH
-oder gleichwertige Ausbildung,
-b) Besitz der Praxisbewilligung für den Kanton Zürich,
-c) Erfahrung in der gutachterlichen Tätigkeit,
-d) Guter Leumund und persönliche Eignung als Gutachterin oder
-Gutachter.
-Sie haben eine schriftliche Erklärung abzugeben,
-a) dass sie mit der Vornahme der nötigen Abklärungen über ihren
-Leumund und ihre Eignung einverstanden sind,
-b) dass sie sich zur Fortbildung auf den Gebieten der forensischen
-Psychiatrie und des Strafrechts verpflichten,
-c) Gutachten in Übereinstimmung mit den anerkannten Anforderungen der forensisch-psychiatrischen Lehre zu erstellen.
+§ 3. 1 Obergericht und Regierungsrat setzen eine Fachkommission für psychiatrische und psychologische Begutachtung in Straf- und
+Zivilverfahren ein. Diese besteht aus
+a. zwei Vertretungen der Gerichte, wovon mindestens eine des Obergerichts,
+b. einer Vertretung der Direktion der Justiz und des Innern,
+c. einer Vertretung der Strafverfolgungsbehörden,
+d. der Kantonsärztin oder dem Kantonsarzt,
+e. der Chefärztin oder dem Chefarzt des Psychiatrisch-Psychologischen Dienstes des Amtes für Justizvollzug,
+f. einer Vertretung des Institutes für Rechtsmedizin der Universität
+Zürich,
+g. zwei Vertretungen der ärztlichen Leitungen der forensisch-psychiatrischen Dienste der kantonalen psychiatrischen Kliniken,
+h. einer Ärztin oder einem Arzt und einer psychologischen Psychotherapeutin oder einem psychologischen Psychotherapeuten, je mit
+Bewilligung zur selbstständigen Berufsausübung und mehrjähriger
+Erfahrung in der Gutachtenserstellung,
+i. einer Vertretung der Anwaltschaft.
+2 Es ist auf eine ausgewogene Berücksichtigung der Geschlechter
+zu achten.
+3 Die Mitglieder werden auf die Amtsdauer des Regierungsrates
+gewählt. Das Obergericht wählt die Mitglieder nach lit. a, f, h und i. Der
+Regierungsrat wählt die übrigen Mitglieder.
+4 Eine Vertreterin oder ein Vertreter des Obergerichts führt den
+Vorsitz. Im Übrigen konstituiert sich die Fachkommission selbst.
 
-2. Zulassung
+Aufgaben
 
-§ 5. Bewerberinnen oder Bewerber, die die Voraussetzungen gemäss § 4 erfüllen, werden von der Gesundheitsdirektion für längstens
-fünf Jahre als Kandidatinnen oder Kandidaten für die Wahl zur ao. Bezirksarztadjunktin oder zum ao. Bezirksarztadjunkt für Psychiatrie
-bezeichnet.
-
-3. Gutachtensaufträge
-
-§ 6. Kandidatinnen und Kandidaten können mit der Erstellung
-von Gutachten beauftragt werden, wenn sie diese Tätigkeit unter Aufsicht einer Ärztin oder eines Arztes tun, die oder der für diese Funktion zugelassen und der auftraggebenden Stelle bei Annahme des Auftrags zu nennen ist.
-
-4. Wahl
-
-§ 7. Kandidatinnen und Kandidaten werden dem Regierungsrat
-von der Gesundheitsdirektion zur Wahl als ao. Bezirksarztadjunktin
-oder als ao. Bezirksarztadjunkt für Psychiatrie vorgeschlagen, wenn
-a) sie der Fachkommission zehn Gutachten gemäss § 6 vorlegen, die
-den anerkannten Forderungen der forensisch-psychiatrischen Lehre
-entsprechen,
-b) die Fachkommission auf Grund einer persönlichen Befragung zum
-Schluss kommt, die Kandidatin oder der Kandidat eigne sich für
-die Aufgabe.
-
-5. Widerruf
-der Wahl und
-Einstellung in
-der Funktion
-
-§ 8. Der Regierungsrat widerruft die Wahl zur ao. Bezirksarztadjunktin oder zum ao. Bezirksarztadjunkten für Psychiatrie oder
-untersagt die Ausübung dieser Funktion befristet, wenn die Fachkommission feststellt, dass die Amtsinhaberin oder der Amtsinhaber
+§ 4. 1 Die Fachkommission sorgt für die Qualität der Gutachtenserstellung. Sie hat folgende Aufgaben:
+a. Führung des Sachverständigenverzeichnisses,
+b. Erlass von Richtlinien zur Erteilung von Sachverständigenaufträgen und zur Erstellung von Gutachten,
+c. Überwachung der Einhaltung von Verordnung und Richtlinien,
+d. Information der Auftrag gebenden Organe und der Sachverständigen über die Sachverständigentätigkeit im Bereich der forensischen
+Psychiatrie und Psychologie.
+2 Sie erlässt ein Geschäftsreglement.
 
 2
 
-Verordnung über psychiatrische Gutachten im Strafverfahren
+PPGV
 
 321.4
 
-a) wiederholt Gutachten erstellte oder unter ihrer bzw. seiner Aufsicht erstellen liess, die den anerkannten Anforderungen der forensisch-psychiatrischen Lehre nicht entsprechen,
-b) andere Anforderungen von § 4 nicht mehr erfüllt,
-c) wiederholt Gutachtensaufträge nicht innert angemessener Zeit
-ausführte.
-§ 9. Der Regierungsrat wählt eine Fachkommission für psychi- Fachkommission für
-atrische Begutachtung. Diese besteht aus
-psychiatrische
-a) einer Vertreterin oder einem Vertreter des Institutes für Rechts- Begutachtung
-medizin der Universität,
-1. Zusammenb) zwei Ärztinnen oder Ärzten der forensisch-psychiatrischen Fach- setzung
-einrichtungen,
-c) einer ao. Bezirksarztadjunktin oder einem ao. Bezirksarztadjunkten für Psychiatrie,
-d) einer Vertreterin oder einem Vertreter der zürcherischen Gesellschaft für Psychiatrie,
-e) einer Vertreterin oder einem Vertreter der Anwaltschaft,
-f) je einer Vertreterin oder einem Vertreter der Direktion der Justiz
-und des Innern, der Strafverfolgungsbehörden und des Vollzugsamtes.
-Die Kantonsärztin bzw. der Kantonsarzt oder deren bzw. dessen
-Stellvertretung gehören der Kommission für die Gesundheitsdirektion
-von Amtes wegen an.
-Der Kommission gehören mindestens drei Frauen an.
-Der Regierungsrat wählt aus den ärztlichen Mitgliedern die Präsidentin oder den Präsidenten.
-§ 10. Die Fachkommission
-2. Aufgaben
-a) schlägt der Gesundheitsdirektion Bewerberinnen und Bewerber
-zur Bezeichnung als Kandidatinnen oder Kandidaten gemäss § 5
-vor,
-b) schlägt der Gesundheitsdirektion die Kandidatinnen und Kandidaten zur Wahl als ao. Bezirksarztadjunktinnen oder ao. Bezirksarztadjunkte für Psychiatrie vor,
-c) bezeichnet unter den Ärztinnen und Ärzten gemäss § 3 diejenigen,
-unter deren Aufsicht Kandidatinnen und Kandidaten die verlangte
-Zahl von Gutachten erstellen,
-d) veranlasst die Überprüfung von Gutachten, wenn sie erhebliche
-Zweifel daran hat, dass diese den Anforderungen genügen,
-e) stellt der Gesundheitsdirektion Antrag zum Vorgehen gemäss § 8,
+§ 5. 1 Die Fachkommission ist beschlussfähig, wenn die Mehrheit Beschlussfassung und
+der Mitglieder anwesend ist.
+Ausschüsse
+2 Sie entscheidet mit einfachem Mehr der anwesenden Mitglieder.
+Jedes Mitglied ist zur Stimmabgabe verpflichtet. Die oder der Vorsitzende stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
+3 Die Fachkommission kann für untergeordnete Belange Ausschüsse
+bilden.
+§ 6. Das Obergericht führt das Sekretariat der Fachkommission. Sekretariat
+§ 7. 1 Mitglieder der Fachkommission werden wie folgt entschädigt: Entschädigung
+a. Angehörige eines öffentlichen Organs für Spesen,
+b. andere Mitglieder gemäss § 55 Abs. 2 der Vollzugsverordnung zum
+Personalgesetz vom 19. Mai 19995.
+2 Für besondere Aufträge an einzelne Mitglieder der Fachkommission, insbesondere für die Überprüfung der Qualität von Gutachten
+und die Durchführung von Weiterbildungsveranstaltungen, wird eine
+Entschädigung von Fr. 140 pro Stunde ausgerichtet und die Spesen
+werden vergütet.
+§ 8. Das Obergericht trägt die Kosten der Fachkommission und Kosten
+des Sekretariats.
+§ 9. Die Mitglieder der Kommission unterstehen dem Amts- Amtsgeheimnis
+geheimnis im Sinne von § 51 des Personalgesetzes vom 27. September
+19984.
 
-1. 1. 05 - 47
+C. Sachverständigenverzeichnis
+§ 10. 1 Wer die fachlichen und persönlichen Voraussetzungen für Inhalt
+die Sachverständigentätigkeit gemäss dieser Verordnung erfüllt, wird
+im Sachverständigenverzeichnis eingetragen.
+2 Die Eintragung erfolgt für die Erstellung folgender Arten von
+Gutachten:
+a. Gutachten zur Beurteilung komplexer Problemstellungen oder Risiken, namentlich
+1. bei schweren Gewalt- und Sexualstraftaten,
+2. bei der Anordnung oder Überprüfung einer Verwahrung oder
+stationären Massnahme im Sinne der Art. 64 und 59 Abs. 3 StGB10,
+3. wenn aufgrund der Aktenlage Anzeichen für eine besondere
+oder erhöhte Gemeingefährlichkeit der zu begutachtenden Person bestehen,
+1. 4. 11 - 72
 
 3
 
 321.4
 
-Verordnung über psychiatrische Gutachten im Strafverfahren
+PPGV
 
-f) sorgt für die Fortbildung der psychiatrischen Gutachterinnen und
-Gutachter.
-3. Organisation
+b. Gutachten zur Beurteilung der Glaubhaftigkeit von Aussagen im
+Straf- und Zivilverfahren,
+c. andere Gutachten.
+3 Die Eintragung kann innerhalb einer Art von Gutachten beschränkt werden.
+Eintragungsvoraussetzungen
+a. Grundsatz
 
-§ 11. Die Gesundheitsdirektion erlässt ein Reglement für die
-Tätigkeit der Fachkommission und bestellt deren Sekretariat.
+§ 11. 1 Die Eintragung in das Sachverständigenverzeichnis setzt
+voraus, dass die einzutragende Person
+a. über einen eidgenössischen oder eidgenössisch anerkannten ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügt
+und eine Berufsausübungsbewilligung innehat oder einer Institution gemäss § 15 angehört, oder
+b. über eine Bewilligung des Kantons Zürich zur selbstständigen nicht
+ärztlichen psychotherapeutischen Tätigkeit gemäss § 27 des Gesundheitsgesetzes vom 2. April 20079 verfügt.
+2 Die einzutragende Person muss ausserdem über einen guten Leumund und die persönliche Eignung zur Sachverständigentätigkeit verfügen und ausreichende Erfahrung in der gutachterlichen Tätigkeit
+nachweisen.
+3 Über ausreichende Erfahrung verfügt, wer zehn Gutachten erstellt
+hat, die den Richtlinien der Fachkommission und den Anforderungen
+der forensischen Lehre entsprechen.
 
-Zustellung
-beanstandeter
-Gutachten
+b. Besondere
+Voraussetzungen
 
-§ 12. Die auftraggebenden Stellen lassen der Fachkommission
-eine bezüglich der begutachteten Person anonymisierte Kopie derjenigen Gutachten zukommen, die nach ihrer Meinung den Anforderungen nicht genügen.
-Die Fachkommission ist berechtigt, bei auftraggebenden Stellen
-anonymisierte Kopien von Gutachten anzufordern.
+§ 12. 1 Die Eintragung in das Sachverständigenverzeichnis für die
+Erstellung von Gutachten gemäss § 10 Abs. 2 lit. a steht nur Personen
+offen, die über einen eidgenössischen oder eidgenössisch anerkannten
+ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügen. Sie setzt zusätzlich zu den Voraussetzungen gemäss § 11 voraus,
+dass die einzutragende Person
+a. in leitender Stellung in der forensischen Psychiatrie tätig ist oder
+über mindestens zehn Jahre Berufserfahrung in diesem Bereich
+verfügt,
+b. über besondere forensische Qualifikationen verfügt, wie insbesondere das Zertifikat «Forensische Psychiatrie SGFP» der Schweizerischen Gesellschaft für Forensische Psychiatrie (SGFP), das Diploma of Advanced Studies in Forensic Science (DAS) «Forensic
+Risk Assessment» oder «Forensic Expert Assessment» der Universität Zürich oder gleichwertige von der Fachkommission anerkannte
+Qualifikationen,
+c. mindestens fünf Gutachten im Sinne von § 10 Abs. 2 lit. a verfasst
+hat und
+d. über vertiefte Kenntnisse des Straf- und Massnahmenvollzugs verfügt.
+4
 
-Mitteilung
-über den Beizug
-anderer Gutachter und Gutachterinnen
+PPGV
 
-§ 13. Die auftraggebenden Stellen teilen dem Sekretariat zuhanden der Fachkommission begründet mit, wenn sie gemäss § 3 Abs. 2
-vorgehen.
+321.4
 
-Inkrafttreten
-und Übergangsbestimmungen
+2 Werden neue Zertifikate, Weiterbildungsangebote oder Fachtitel
+im Sinne von Abs. 1 eingeführt, kann die Fachkommission die eingetragenen Sachverständigen verpflichten, innert fünf Jahren entsprechend ergänzende Nachweise zu erbringen. Sie trifft hierfür im Einzelfall die erforderlichen Anordnungen.
+3 Für die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. b wird
+im Sachverständigenverzeichnis eingetragen, wer zusätzlich zu den
+Voraussetzungen gemäss § 11 eine anerkannte Ausbildung als Aussagepsychologin bzw. Aussagepsychologe abgeschlossen hat.
 
-§ 14. Diese Verordnung tritt am 1. April 1999 in Kraft.
-Die in diesem Zeitpunkt im Amt stehenden ao. Bezirksarztadjunktinnen und ao. Bezirksarztadjunkte für Psychiatrie sind vorerst weiterhin zur Tätigkeit als Gutachterinnen und Gutachter befugt. Die
-Gesundheitsdirektion schlägt dem Regierungsrat innert Jahresfrist die
-ao. Bezirksarztadjunktinnen und ao. Bezirksarztadjunkte zur Wiederwahl vor, welche die Voraussetzungen der §§ 4 und 7 erfüllen.
+§ 13. 1 Die Fachkommission lässt eine Person, die sich eintragen c. Kandidatur
+lassen will und die erforderliche Anzahl Gutachten im Sinne der §§ 11
+und 12 nicht vorweisen kann, für längstens fünf Jahre als Kandidatin
+oder Kandidat zu.
+2 Sie trägt die Kandidatinnen und Kandidaten ins Sachverständigenverzeichnis ein. Sie kann diese zur Beurteilung ihrer Eignung persönlich befragen und Abklärungen vornehmen. Sie weist ihnen eine Aufsichtsperson zu, die zur Erstellung von Gutachten gemäss § 10 Abs. 2
+lit. a im Sachverständigenverzeichnis eingetragen ist.
+3 Kandidatinnen und Kandidaten führen Sachverständigenaufträge
+unter Aufsicht aus. Sie weisen bei der Auftragsannahme auf die Aufsichtsperson hin.
+4 Dauert die Aufsicht länger als drei Jahre, ist ein Wechsel der Aufsichtsperson vorzunehmen.
+5 Die Fachkommission kann im Einzelfall auf die Kandidatur verzichten oder die Zahl der erforderlichen Gutachten herabsetzen. Dies
+gilt insbesondere, wenn die besonderen Voraussetzungen im Sinne von
+§ 12 Abs. 1 lit. b nachgewiesen sind.
+§ 14. 1 Wer in das Sachverständigenverzeichnis eingetragen wer- Eintragung
+den will, stellt einen schriftlichen Antrag, unter Beilage der von der a. Verfahren
+Fachkommission bezeichneten Unterlagen. Der Antrag kann auf die
+Sachverständigentätigkeit für bestimmte Fachgebiete oder Aufgabenstellungen beschränkt werden.
+2 Die einzutragende Person erklärt schriftlich, dass sie
+a. mit Abklärungen zu ihrem Leumund und ihrer Eignung einverstanden ist,
+b. sich auf den Gebieten der forensischen Psychiatrie, der Psychologie und des Strafrechts weiterbildet,
+c. Gutachten in Übereinstimmung mit den anerkannten Anforderungen der forensischen Lehre und Forschung erstellt.
+
+1. 4. 11 - 72
+
+5
+
+321.4
+
+PPGV
+
+3 Die Fachkommission kann zur Beurteilung der Qualifikation der
+einzutragenden Person aussenstehende Fachpersonen beiziehen.
+4 Das Verfahren vor der Fachkommission ist kostenlos.
+
+b. Angehörige
+von
+Institutionen
+
+§ 15. 1 Chefärztinnen und Chefärzte, leitende Ärztinnen und Ärzte,
+hauptamtlich im forensisch-psychiatrischen Bereich tätige Oberärztinnen und Oberärzte der kantonalen psychiatrischen Kliniken und Polikliniken sowie der Kliniken mit einem regionalen Versorgungsauftrag
+werden auf Antrag unabhängig von den Voraussetzungen gemäss den
+§§ 11–13 in das Sachverständigenverzeichnis eingetragen, wenn sie sich
+zur Übernahme entsprechender Gutachtensaufträge bereit erklären.
+2 Für die Eintragung in das Sachverständigenverzeichnis gemäss
+§ 10 Abs. 2 lit. a gelten die Voraussetzungen gemäss § 12.
+3 Scheiden Sachverständige aus ihrer Funktion gemäss Abs. 1 aus,
+können sie der Fachkommission schriftlich die Aufrechterhaltung des
+Eintrags beantragen. Die Fachkommission entscheidet im Einzelfall
+über den dafür erforderlichen Erfahrungs- und Eignungsnachweis.
+4 Die Institutionen melden der Fachkommission Veränderungen
+bei der Besetzung der Anstellungen gemäss Abs. 1.
+
+c. Inhalt
+
+§ 16. Die Eintragung enthält folgende Angaben zur Person:
+a. Name, Vornamen, Geburtsdatum, Adresse,
+b. Erreichbarkeit und Verfügbarkeit,
+c. Aus- und Fortbildung, berufliche Qualifikationen, gesundheitsrechtliche Bewilligungen,
+d. Umfang der Sachverständigeneignung gemäss § 10 Abs. 2,
+e. beschränkende Anordnungen gemäss § 22,
+f. eine vorsorgliche Sperrung gemäss § 21.
+
+d. Wirkung
+
+§ 17. 1 Die öffentlichen Organe erteilen die Sachverständigenaufträge an eingetragene Personen.
+2 Sie können Sachverständigenaufträge ausnahmsweise nicht eingetragenen Personen erteilen, wenn
+a. keine eingetragene Person zur Verfügung steht, oder
+b. besondere Umstände es verlangen.
+3 Das öffentliche Organ überzeugt sich von den fachlichen und persönlichen Voraussetzungen der nicht eingetragenen Person. Es meldet
+die Auftragserteilung der Fachkommission und kann deren Einschätzung zur nicht eingetragenen Person einholen.
+4 Die Aufnahme in das Sachverständigenverzeichnis begründet
+keinen Anspruch auf Erteilung und keine Pflicht zur Übernahme von
+Sachverständigenaufträgen.
+6
+
+PPGV
+
+321.4
+
+§ 18. 1 Der Eintrag im Sachverständigenverzeichnis wird gelöscht, e. Löschung
+wenn die eingetragene Person
+a. dies beantragt,
+b. aus der Funktion gemäss § 15 ausscheidet und auf einen Antrag auf
+Aufrechterhaltung des Eintrags verzichtet,
+c. die Voraussetzungen für eine endgültige Aufnahme in das Sachverständigenverzeichnis nach einer Kandidatur nicht erfüllt,
+d. die Eintragungsvoraussetzungen dauerhaft nicht mehr erfüllt.
+2 Gründe für eine Löschung im Sinne von lit. d liegen insbesondere
+vor, wenn die sachverständige Person
+a. wiederholt Gutachten erstellte oder unter ihrer Aufsicht erstellen
+liess, die den Richtlinien der Fachkommission, der einschlägigen
+Rechtsprechung oder den anerkannten Anforderungen der forensischen Lehre nicht entsprechen,
+b. wiederholt Gutachtensaufträge nicht zu den vereinbarten Bedingungen erstellte oder unter ihrer Aufsicht erstellen liess.
+§ 19. 1 Bestehen begründete Zweifel an der fachlichen oder per- Beanstandungen
+sönlichen Eignung einer im Sachverständigenverzeichnis eingetrage- a. Meldung
+nen Person, meldet das öffentliche Organ dies der Fachkommission. bei der Fachkommission
+2 Genügt ein Gutachten den Anforderungen der Richtlinien oder
+der Lehre nicht, stellt das öffentliche Organ der Fachkommission eine
+Kopie zu.
+§ 20. 1 Die Fachkommission prüft beanstandete Gutachten, klärt b. Abklärungen
+ihr mitgeteilte Sachverhalte ab und lädt die betroffene Person zur Stellungnahme ein. Sie kann entsprechende Abklärungen auch von sich
+aus veranlassen.
+2 Sie ist berechtigt, bei den öffentlichen Organen Kopien von Gutachten anzufordern. Steht die fachliche Eignung einer Person infrage,
+kann die Fachkommission aussenstehende Fachpersonen beiziehen.
+3 Betreffen die Abklärungen Angehörige von Institutionen, informiert die Fachkommission deren Leitung. In Fällen schwerwiegender
+Pflichtverletzungen informiert sie überdies die Gesundheitsdirektion.
+4 Die Verfahrenshoheit der zuständigen öffentlichen Organe in
+hängigen Verfahren bleibt gewahrt.
+
+1. 4. 11 - 72
+
+7
+
+321.4
+
+PPGV
+
+c. Vorsorgliche
+Sperrung
+
+§ 21. 1 Liegen Gründe für eine Löschung oder Beschränkung der
+Eintragung vor, kann die Fachkommission für die Dauer der entsprechenden Abklärungen eine vorsorgliche Sperrung der Eintragung
+im Sachverständigenverzeichnis anordnen. Sie kann die vorsorgliche
+Sperrung auf Teile der Sachverständigentätigkeit beschränken.
+2 Die Fachkommission sorgt für die notwendige Information der
+öffentlichen Organe. Personen mit einer vorsorglichen Sperrung werden von den öffentlichen Organen bei der Erteilung von Sachverständigenaufträgen bis zum endgültigen Entscheid nicht berücksichtigt.
+
+d. Beschränkende
+Anordnungen
+
+§ 22. Die Fachkommission kann gestützt auf das Ergebnis ihrer
+Abklärungen die Berechtigung zur Sachverständigentätigkeit dauerhaft einschränken oder mit Auflagen versehen.
+
+Mitteilungen
+
+§ 23. 1 Die Fachkommission teilt der sachverständigen Person
+schriftlich mit Entscheide über
+a. die Aufnahme im Sachverständigenverzeichnis,
+b. die Löschung, Beschränkung oder vorsorgliche Sperrung von Eintragungen im Sachverständigenverzeichnis.
+2 Die Fachkommission teilt bei Beanstandungen das Ergebnis ihrer
+Abklärungen der mitteilenden Behörde schriftlich mit und sorgt, soweit notwendig, für die Information weiterer Auftrag gebender öffentlicher Organe.
+
+Einsicht in das
+Sachverständigenverzeichnis
+
+§ 24. Einsicht in das Sachverständigenverzeichnis haben
+a. öffentliche Organe gemäss § 2,
+b. die eingetragene Person in Bezug auf ihren Eintrag,
+c. Verfahrensparteien sowie die im Kanton Zürich tätigen Anwältinnen und Anwälte, die Personen in Verfahren im Sinne von § 2 vertreten, bei der für das Verfahren zuständigen Behörde,
+d. die Mitglieder der Fachkommission.
+
+Rechtsschutz
+
+§ 25. Gegen Entscheide der Fachkommission oder deren Ausschüsse ist der Rekurs nach §§ 19 ff. VRG3 an die Verwaltungskommission des Obergerichts zulässig.
+
+D. Auftragserteilung und -erfüllung
+§ 26.
+
+Pflichten der
+Auftraggeber
+
+8
 
 1
 
-OS 55, 103.
-321.
-3 810.1.
-4 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 457). In Kraft seit
-1. Januar 2005.
+Die Auftragserteilung erfolgt schriftlich.
+
+PPGV
+
+321.4
+
 2
 
-4
+Sie enthält Angaben
+a. zum Abgabetermin,
+b. zu den Entschädigungsbedingungen,
+c. zu einem allfälligen Kostendach.
+§ 27. 1 Die beauftragte sachverständige Person ist für die fach- Pflichten der
+gerechte Begutachtung persönlich verantwortlich. Eine interne Weiter- Beauftragten
+leitung des Auftrags ist nur mit ausdrücklicher Zustimmung des Auftrag gebenden Organs und nur an sachverständige Personen gemäss
+den §§ 11 und 12 zulässig. Damit geht die Verantwortung über.
+2 Die beauftragte sachverständige Person kann Teile ihrer Aufgabe
+an andere Fachpersonen des gleichen Dienstes oder an externe spezialisierte Fachpersonen delegieren; eine Delegation einzelner Aufgaben
+an andere Fachpersonen ändert nichts an der fachlichen Alleinverantwortung der beauftragten sachverständigen Person für den Inhalt des
+Gutachtens.
+3 Hält die sachverständige Person zusätzliche Abklärungen zum
+Sachverhalt für erforderlich, teilt sie dies dem Auftrag gebenden Organ
+mit.
+4 Die sachverständige Person teilt dem Auftrag gebenden Organ
+Verzögerungen bei der Gutachtenserstellung oder Kostenüberschreitungen frühzeitig mit.
+§ 28. Für die Entschädigung der sachverständigen Person findet Entschädigung
+die Entschädigungsverordnung der obersten Gerichte vom 11. Juni
+20027 Anwendung.
+
+E. Gutachten des Instituts für Rechtsmedizin der Universität Zürich
+§ 29. 1 Dem Institut für Rechtsmedizin können unabhängig von
+Eintragungen seiner Mitarbeitenden im Sachverständigenverzeichnis
+Aufträge für Gutachten gemäss § 10 Abs. 2 lit. c erteilt werden.
+2 Die Gutachten werden in der Hauptverantwortung von Abteilungsleiterinnen und Abteilungsleitern, Oberärztinnen und Oberärzten und
+wissenschaftlichen Mitarbeitenden mbA erstellt, die über einen Facharzttitel für Rechtsmedizin oder Psychiatrie verfügen oder als praktische Ärztinnen und Ärzte FMH mindestens zehn Jahre forensische
+Berufserfahrung und entsprechende Erfahrung in der Gutachtertätigkeit aufweisen.
+3 Im Übrigen gelten die Bestimmungen über die Auftragserteilung
+und -erfüllung sinngemäss.
+
+1. 4. 11 - 72
+
+9
+
+321.4
+
+PPGV
+
+F. Übergangsbestimmung
+§ 30. 1 Die im Zeitpunkt des Inkrafttretens der vorliegenden Verordnung gestützt auf die Verordnung über psychiatrische Gutachten
+im Strafverfahren vom 10. Februar 1999 ernannten ausserordentlichen
+Bezirksarztadjunktinnen und Bezirksarztadjunkte werden im Register
+unter der Rubrik gemäss § 10 Abs. 2 lit. c eingetragen.
+2 Für eine Eintragung in die Rubrik gemäss § 10 Abs. 2 lit. a stellen
+sie der Fachkommission einen schriftlichen Antrag. Diese trifft für den
+Nachweis der Voraussetzungen nach § 12 die erforderlichen Anordnungen im Einzelfall.
+
+1
+
+OS 66, 91; Begründung siehe ABl 2010, 1876.
+Inkrafttreten: 1. März 2011.
+3 LS 175.2.
+4 LS 177.10.
+5 LS 177.111.
+6 LS 211.1.
+7 LS 211.12.
+8 LS 331.
+9 LS 810.1.
+10 SR 311.0.
+2
+
+10
