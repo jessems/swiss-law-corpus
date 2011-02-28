@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/79319/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/79321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -2508,14 +2508,6 @@ BD.B.02.02 Tiefbauamt
 
 BD.B.02.03 Tiefbauamt
 
-BD.B.02.04 Tiefbauamt
-
-BD.B.03.01 Amt für Umwelt und
-Energie
-
-BD.B.03.02 Amt für Umwelt und
-Energie
-
 Verleihung von
 Wassernutzungsrechten
 
@@ -2596,9 +2588,6 @@ oder unter den Gewässern sowie der Vollzugsverordnung zum
 auf oder über Strand- oder
 Gesetz über die Gewässernutzung
 Seeboden
-Bewilligungen für den
-Materialbezug aus
-Oberflächengewässern
 
 Art. 1 der Verordnung über den Leiterin oder Leiter der Sektion
 Materialbezug aus öffentlichen Wasserbau
@@ -2606,6 +2595,7 @@ Gewässern; Art. 5 Bst. c der
 Verordnung zum Vollzugsgesetz
 zur eidgenössischen
 Gewässerschutzgesetzgebung
+BD.B.02.04 Tiefbauamt
 Verfügungen nach dem
 Art. 1 der Strassenverordnung
 Strasseninspektorin oder
@@ -2614,7 +2604,9 @@ Strasseninspektor und Leiterin
 Kantonsstrassen
 oder Leiter des Dienstes für
 Grundstückgeschäfte
+BD.B.03.01 Amt für Umwelt und
 Verfügungen sowie KontrollUmwelt-, Gewässerschutz- und Abteilungsleiterin oder
+Energie
 und Abnahmeberichte im
 Energiegesetzgebung;
 Abteilungsleiter und
@@ -2627,9 +2619,11 @@ Rohrleitungsgesetzgebung;
 Umwelt und Energie
 Landwirtschaftsgesetzgebung;
 Chemikaliengesetzgebung
+BD.B.03.02 Amt für Umwelt und
 Stellungnahmen und Anträge
 Art. 10c Abs. 1 des
 Leiterin oder Leiter der
+Energie
 der Umweltschutzfachstelle
 eidgenössischen
 Abteilung Recht und UVP sowie
@@ -2643,9 +2637,14 @@ Umweltverträglichkeitsprüfung;
 Art. 1 des Regierungsbeschlusses
 zum Grossratsbeschluss über die
 Umweltverträglichkeitsprüfung
-
+12
 Sicherheits- und Justizdepartement (SJD)
+
 Nr.
+
+Bewilligungen für den
+Materialbezug aus
+Oberflächengewässern
 
 Zuständige Dienststelle
 
@@ -2817,7 +2816,7 @@ für Militär und Zivilschutz
 Leiterin oder Leiter des Amtes
 für Militär und Zivilschutz
 
-SJD.B.01.01 Ausländeramt
+SJD.B.01.01 Migrationsamt
 
 Verfügungen betreffend
 Einreise und Aufenthalt
@@ -2825,14 +2824,14 @@ Einreise und Aufenthalt
 Bundesgesetzgebung über die
 Ausländerinnen und Ausländer
 
-SJD.B.01.02 Ausländeramt
+SJD.B.01.02 Migrationsamt
 
 Verfügungen im Asylbereich
 
 Bundesgesetzgebung über die
 Asylgewährung
 
-SJD.B.01.03 Ausländeramt
+SJD.B.01.03 Migrationsamt
 
 Zwangsmassnahmen
 
@@ -2904,15 +2903,24 @@ Abteilungsleiters
 Chefin oder Chef
 Verkehrstechnik
 
+Bundesgesetzgebung über
+Waffen, Waffenzubehör und
+Munition
+
 SJD.B.02.07 Kantonspolizei
 
 Waffenhandelsbewilligung
 
-SJD.B.02.08 Kantonspolizei
+Art. 17 des eidgenössischen
+Waffengesetzes
 
-Verfügung betreffend
-Seriefeuerwaffe, Einzug von
-Waffen
+Chefin oder Chef
+Sicherheitspolizei, Mitarbeiterin
+oder Mitarbeiter der Dienststelle
+Sprengstoff/Waffen
+Kommandantin oder
+Kommandant der
+Kantonspolizei
 
 SJD.B.02.02 Kantonspolizei
 
@@ -2920,22 +2928,39 @@ SJD.B.02.03 Kantonspolizei
 SJD.B.02.04 Kantonspolizei
 SJD.B.02.05 Kantonspolizei
 
-Bundesgesetzgebung über
-Waffen, Waffenzubehör und
-Munition
+SJD.B.02.08 Kantonspolizei
 
-Chefin oder Chef
-Sicherheitspolizei, Mitarbeiterin
-oder Mitarbeiter der Dienststelle
-Sprengstoff/Waffen
-Art. 17 des eidgenössischen
-Kommandantin oder
-Waffengesetzes
-Kommandant der
-Kantonspolizei
+Verfügung betreffend
+Seriefeuerwaffe, Einzug von
+Waffen
+Bewilligung für die
+gewerbsmässige Ausübung von
+Bewachungs-, Ordnungs- und
+Sicherheitsaufgaben
+
 Art. 5, 20 und 31 des
 Chefin oder Chef
 eidgenössischen Waffengesetzes Sicherheitspolizei
+
+SJD.B.03.07 Strassenverkehrs- und
+Schifffahrtsamt
+
+Zulassung von und Aufsicht
+über Fahrlehrpersonen und
+Fahrschulen
+
+SJD.B.04.01 Amt für Militär und
+Zivilschutz
+
+Disziplinarstrafverfügung
+
+Art. 47 ff. der eidgenössischen
+Verordnung über die Zulassung
+von Personen und Fahrzeugen
+zum Strassenverkehr
+Art. 195 Abs. 4 des
+eidgenössischen
+Militärstrafgesetzes
 
 SJD.B.02.09 Kantonspolizei
 
@@ -2957,10 +2982,22 @@ Schifffahrtsamt
 SJD.B.03.06 Strassenverkehrs- und
 Schifffahrtsamt
 
-Bewilligung für die
-gewerbsmässige Ausübung von
-Bewachungs-, Ordnungs- und
-Sicherheitsaufgaben
+SJD.B.04.02 Amt für Militär und
+Zivilschutz
+
+SJD.B.04.03 Amt für Militär und
+Zivilschutz
+
+SJD.B.04.04 Amt für Militär und
+Zivilschutz
+
+SJD.B.04.05 Amt für Militär und
+Zivilschutz
+SJD.B.04.06 Amt für Militär und
+Zivilschutz
+
+SJD.B.04.07 Amt für Militär und
+Zivilschutz
 
 Art. 51bis des Polizeigesetzes; Chefin oder Chef
 Verordnung über die Ausübung Sicherheitspolizei
@@ -3045,71 +3082,30 @@ Schifffahrtszeichen
 Binnenschifffahrtsverordnung;
 Abteilungsleiter
 Art. 5.01 ff. der BodenseeSchifffahrts-Ordnung
-
-SJD.B.03.07 Strassenverkehrs- und
-Schifffahrtsamt
-
-Zulassung von und Aufsicht
-über Fahrlehrpersonen und
-Fahrschulen
-
-SJD.B.04.01 Amt für Militär und
-Zivilschutz
-
-Disziplinarstrafverfügung
-
-SJD.B.04.02 Amt für Militär und
-Zivilschutz
-
-SJD.B.04.03 Amt für Militär und
-Zivilschutz
-
-SJD.B.04.04 Amt für Militär und
-Zivilschutz
-
-SJD.B.04.05 Amt für Militär und
-Zivilschutz
-SJD.B.04.06 Amt für Militär und
-Zivilschutz
-
-SJD.B.04.07 Amt für Militär und
-Zivilschutz
-
-SJD.B.04.08 Amt für Militär und
-Zivilschutz
-
-Art. 47 ff. der eidgenössischen
-Verordnung über die Zulassung
-von Personen und Fahrzeugen
-zum Strassenverkehr
-Art. 195 Abs. 4 des
-eidgenössischen
-Militärstrafgesetzes
-
 Abteilungsleiterin oder
 Abteilungsleiter, Fachleiterin
 oder Fachleiter
 
 Leiterin oder Leiter des Amtes
 für Militär und Zivilschutz und
-Leiterin oder Leiter
-Kreiskommando
+Kreiskommandantin oder
+Kreiskommandant
 Strafverfügung betreffend
 Art. 38 und 39 der
 Leiterin oder Leiter des Amtes
 Kontrollwesen
 eidgenössischen Verordnung über für Militär und Zivilschutz und
-das militärische Kontrollwesen Leiterin oder Leiter
-Kreiskommando
+das militärische Kontrollwesen Kreiskommandantin oder
+Kreiskommandant
 Beschwerdeentscheide gegen
-Art. 39 und 40 der
+Art. 38 und 39 der
 Leiterin oder Leiter des Amtes
 Bussenverfügungen der
 eidgenössischen Verordnung über für Militär und Zivilschutz und
 Sektionschefinnen und
-das militärische Kontrollwesen Leiterin oder Leiter
+das militärische Kontrollwesen Kreiskommandantin oder
 Sektionschefs
-Kreiskommando
+Kreiskommandant
 Umwandlung von Bussen in
 Art. 189 Abs. 6 des
 Leiterin oder Leiter des Amtes
@@ -3117,42 +3113,35 @@ Arrest
 eidgenössischen
 für Militär und Zivilschutz und
 Militärstrafgesetzes
-Leiterin oder Leiter
-Kreiskommando
+Kreiskommandantin oder
+Kreiskommandant
 Verfügungen nach der
 Art. 1 der Verordnung zur
-Leiterin oder Leiter der
+Leiterin oder Leiter
 Bundesgesetzgebung über die Bundesgesetzgebung über die
-Abteilung
 Wehrpflichtersatzabgabe
 Wehrpflichtersatzabgabe
 Wehrpflichtersatzabgabe
 Vorzeitige Entlassung von
 Art. 7 der Verordnung zum
-Leiterin oder Leiter der
+Leiterin oder Leiter Ausbildung
 Schutzdienstpflichtigen
-Koordinationsstelle für
+Zivilschutz
 Einführungsgesetz zur
-Bevölkerungsschutz
 Bundesgesetzgebung über den
 Zivilschutz
 Verfügung über die Abkürzung Art. 3 der Weisungen des
-Leiterin oder Leiter der
+Leiterin oder Leiter Ausbildung
 von Ausbildungsgängen von
 Bundesamtes für
-Abteilung Ausbildung
+Zivilschutz
 Dienstpflichtigen
 Bevölkerungsschutz über die
-Zivilschutz
 Absolvierung und Durchführung
 der Zivilschutzkurse
-Aufhebung von Schutzräumen Art. 49 des eidgenössischen
-Leiterin oder Leiter der
-Bevölkerungs- und
-Abteilung Infrastruktur
-Zivilschutzgesetzes
-Zivilschutz
 
+SJD.B.04.08 Amt für Militär und
+Zivilschutz
 SJD.B.04.09 Amt für Militär und
 Zivilschutz
 
@@ -3167,53 +3156,65 @@ Zivilschutz
 SJD.B.04.13 Amt für Militär und
 Zivilschutz
 
-Festlegung von Art, Anzahl und Art. 24 der Verordnung zum
-Leiterin oder Leiter der
-Ort von Bauten
-Abteilung Infrastruktur
-Einführungsgesetz zur
+SJD.B.04.14 Amt für Militär und
 Zivilschutz
+
+Aufhebung von Schutzräumen
+
+Art. 49 des eidgenössischen
+Leiterin oder Leiter Infrastruktur
+Bevölkerungs- und
+Zivilschutz
+Zivilschutzgesetzes
+Festlegung von Art, Anzahl und Art. 24 der Verordnung zum
+Leiterin oder Leiter Infrastruktur
+Ort von Bauten
+Zivilschutz
+Einführungsgesetz zur
 Bundesgesetzgebung über den
 Zivilschutz
 Anordnung von
 Art. 36 der Verordnung zum
-Leiterin oder Leiter der
+Leiterin oder Leiter Infrastruktur
 Ersatzvornahmen, Festlegung
-Abteilung Infrastruktur
+Zivilschutz
 Einführungsgesetz zur
 von Ausgleichsgebieten,
-Zivilschutz
 Bundesgesetzgebung über den
 Festlegung der Mehrkosten je Zivilschutz
 Schutzplatz
 Verfügung der Gebühr für ein Art. 11 Abs. 2 der
-Leiterin oder Leiter
+Kreiskommandantin oder
 Duplikat-Dienstbüchlein
-eidgenössischen Verordnung über Kreiskommando
+eidgenössischen Verordnung über Kreiskommandant
 das militärische Kontrollwesen
 Verwendung von
 Art. 40bis Abs. 2 der
-Leiterin oder Leiter der
+Leiterin oder Leiter Infrastruktur
 Ersatzbeiträgen
-Abteilung Infrastruktur
-Verordnung zum
 Zivilschutz
+Verordnung zum
 Einführungsgesetz zur
 Bundesgesetzgebung über den
 Zivilschutz
 Zuweisung von
 Art. 6bis Abs. 3 Bst. a der
-Leiterin oder Leiter der
+Leiterin oder Leiter Ausbildung
 Schutzdienstpflichtigen zur
-Abteilung Ausbildung
+Zivilschutz
 Verordnung zum
 Personalreserve
-Zivilschutz
 Einführungsgesetz zur
 Bundesgesetzgebung über den
 Zivilschutz
+Freiwillige Schutzdienstleistung Art. 6 Abs. 2 der Verordnung
+Leiterin oder Leiter Ausbildung
+zum Einführungsgesetz zur
+Zivilschutz
+Bundesgesetzgebung über den
+Zivilschutz
 
-Sicherheits- und Justizdepartement (SJD)
+Gesundheitsdepartement (GD)
 Nr.
 
 Zuständige Dienststelle
@@ -3236,14 +3237,6 @@ Gesundheitsdepartement
 
 GD.A.05
 
-Gesundheitsdepartement
-
-GD.A.06
-
-Gesundheitsdepartement
-
-GD.A.07
-
 Angelegenheit
 Umschreibung
 
@@ -3265,19 +3258,34 @@ für die öffentliche Gesundheit
 Beschlagnahmung bei Gefahr
 Art. 56 des Gesundheitsgesetzes
 für die öffentliche Gesundheit
-Festlegung von Untersuchungs- Art. 3 der Verordnung über den
-und Impfprogrammen
-Schulärztlichen Dienst
-Genehmigung der
-Art. 3 Bst. d der
-Ausbildungsverträge mit
-Spitalorganisationsverordnung
-Schulen der Gesundheitspflege
 
 Kantonsärztin oder Kantonsarzt
 
 Gesundheitsdepartement
 
+Festlegung von Untersuchungs- Art. 3 der Verordnung über den
+und Impfprogrammen
+Schulärztlichen Dienst
+
+Präventivmedizinerin oder
+Präventivmediziner
+
+GD.A.06
+
+Gesundheitsdepartement
+
+Generalsekretärin oder
+Generalsekretär
+
+GD.A.07
+
+Gesundheitsdepartement
+
+Genehmigung der
+Art. 3 Bst. d der
+Ausbildungsverträge mit
+Spitalorganisationsverordnung
+Schulen der Gesundheitspflege
 Erhebung von Strafklagen
 
 GD.A.08
@@ -3303,12 +3311,6 @@ Zentrums für Labormedizin
 Ausübung von Parteirechten in
 Tierschutzstrafverfahren
 
-Kantonsapothekerin oder
-Kantonsapotheker: Heilmittel
-Kantonschemikerin oder
-Kantonschemiker: Lebensmittel
-Leiterin oder Leiter Rechtsdienst
-
 GD.A.11
 
 Gesundheitsdepartement
@@ -3317,6 +3319,9 @@ GD.A.12
 
 Gesundheitsdepartement
 
+GD.B.01.01 Amt für Verbraucherschutz
+und Veterinärwesen
+
 Bezeichnung der amtlichen
 Tierärztinnen und Tierärzte
 sowie der amtlichen
@@ -3324,22 +3329,6 @@ Bieneninspektorinnen und
 Bieneninspektoren
 Erteilung und Entzug von
 Viehhandelspatenten
-
-GD.B.01.01 Amt für Verbraucherschutz
-und Veterinärwesen
-
-Verfügungen im Rahmen der
-Lebensmittelkontrolle
-
-GD.B.01.02 Amt für Verbraucherschutz
-und Veterinärwesen
-
-Verfügungen im Rahmen der
-Lebensmittelkontrolle
-
-GD.B.01.03 Amt für Verbraucherschutz
-und Veterinärwesen
-
 Verfügungen im Rahmen der
 Lebensmittelkontrolle
 
@@ -3354,10 +3343,12 @@ Kantonschemikerin oder
 Kantonschemiker: Lebensmittel
 Kantonsärztin oder Kantonsarzt:
 übrige Fälle
-Präventivmedizinerin oder
-Präventivmediziner
-Generalsekretärin oder
-Generalsekretär
+
+Kantonsapothekerin oder
+Kantonsapotheker: Heilmittel
+Kantonschemikerin oder
+Kantonschemiker: Lebensmittel
+Leiterin oder Leiter Rechtsdienst
 
 Art. 38 Abs. 1 des
 Einführungsgesetzes zur
@@ -3375,14 +3366,6 @@ Art. 1 Abs. 1 des
 Einführungsgesetzes zur
 eidgenössischen
 Lebensmittelgesetzgebung
-Art. 1 Abs. 1 des
-Einführungsgesetzes zur
-eidgenössischen
-Lebensmittelgesetzgebung
-Art. 1 Abs. 1 des
-Einführungsgesetzes zur
-eidgenössischen
-Lebensmittelgesetzgebung
 
 Kantonstierärztin oder
 Kantonstierarzt
@@ -3393,13 +3376,17 @@ Kantonstierarzt
 Kantonstierärztin oder
 Kantonstierarzt
 
-Kantonschemikerin oder
-Kantonschemiker
+GD.B.01.02 Amt für Verbraucherschutz
+und Veterinärwesen
 
-Lebensmittelinspektorin und
-Lebensmittelinspektor sowie
-Lebensmittelkontrolleurin und
-Lebensmittelkontrolleur
+Verfügungen im Rahmen der
+Lebensmittelkontrolle
+
+GD.B.01.03 Amt für Verbraucherschutz
+und Veterinärwesen
+
+Verfügungen im Rahmen der
+Lebensmittelkontrolle
 
 GD.B.01.04 Amt für Verbraucherschutz
 und Veterinärwesen
@@ -3413,7 +3400,40 @@ und Veterinärwesen
 Vollzug eidgenössische
 Chemikaliengesetzgebung
 
-1 In Vollzug ab 1. Februar 2011.
+Art. 1 Abs. 1 des
+Einführungsgesetzes zur
+eidgenössischen
+Lebensmittelgesetzgebung
+Art. 1 Abs. 1 des
+Einführungsgesetzes zur
+eidgenössischen
+Lebensmittelgesetzgebung
+Art. 1 Abs. 1 des
+Einführungsgesetzes zur
+eidgenössischen
+Lebensmittelgesetzgebung
+Art. 31 des Bundesgesetzes über
+den Schutz vor gefährlichen
+Stoffen und Zubereitungen
+
+Kantonschemikerin oder
+Kantonschemiker
+
+Lebensmittelinspektorin und
+Lebensmittelinspektor sowie
+Lebensmittelkontrolleurin und
+Lebensmittelkontrolleur
+Trinkwasserinspektorin und
+Trinkwasserispektor
+
+Kantonschemikerin oder
+Kantonschemiker und
+Chemikalieninspektorin oder
+Chemikalieninspektor
+
+1 In Vollzug ab 1. Februar 2011. Geändert durch Nachtrag vom 22. Februar 2011, nGS 46-52; Abschnitt II Ziff. 2 des
+Nachtrags zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer vom 11. Januar 2011, nGS 46-60 (sGS
+453.51).
 2 sGS 140.1.
 3 sGS 951.1.
 4 sGS 151.2.
@@ -3424,19 +3444,4 @@ Chemikaliengesetzgebung
 9 sGS 161.1.
 10 nGS 45-2 (sGS 141.41).
 11 sGS 140.1.
-
-Art. 1 Abs. 1 des
-Einführungsgesetzes zur
-eidgenössischen
-Lebensmittelgesetzgebung
-Art. 31 des Bundesgesetzes über
-den Schutz vor gefährlichen
-Stoffen und Zubereitungen
-
-Trinkwasserinspektorin und
-Trinkwasserispektor
-
-Kantonschemikerin oder
-Kantonschemiker und
-Chemikalieninspektorin oder
-Chemikalieninspektor
+12 Geändert durch Nachtrag zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer.
