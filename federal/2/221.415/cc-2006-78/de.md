@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Verordnung vom 15. Februar 2006 über das Schweizerische Handelsamtsblatt (Verordnung SHAB, VSHAB)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20100101-de-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20110301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 221.415
 
 (Verordnung SHAB)
-vom 15. Februar 2006 (Stand am 1. Januar 2010)
+vom 15. Februar 2006 (Stand am 1. März 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 931 Absätze 2bis und 3 des Obligationenrechts1,
@@ -113,9 +113,9 @@ Art. 6
 
 Erscheinungsrhythmus
 
-1 Das SHAB erscheint Montag bis Freitag täglich und trägt das Datum des Erschei-
+1 Das SHAB erscheint Montag bis Freitag und trägt das Datum der elektronischen
 
-nungstages.
+Veröffentlichung.3
 2 Das SHAB erscheint nicht an allgemeinen Feiertagen. Als Feiertage gelten Neujahr,
 
 Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Bundesfeiertag,
@@ -133,26 +133,30 @@ Italienisch) veröffentlicht, in der sie beim SHAB eingehen.
 2 Bekanntmachungen können in begründeten Fällen in Englisch veröffentlicht wer-
 
 den.
+
+3
+
+2
+
+Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
+
+Verordnung SHAB
+
 Art. 8
+
+221.415
 
 Form und Zeitpunkt der Veröffentlichung
 
-1 Das SHAB wird gleichentags in gedruckter und in elektronischer Form veröffent-
+1 Das SHAB wird in elektronischer und gedruckter Form veröffentlicht. Die elektro-
 
-licht.
+nische Veröffentlichung erfolgt vor der gedruckten Publikation.4
 2 Die
 
 SHAB-Daten werden vom Herausgeber mit einer elektronischen Signatur
 versehen. Die Signatur muss auf einem qualifizierten Zertifikat einer anerkannten
-
-2
-
-Verordnung SHAB
-
-221.415
-
 Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom
-19. Dezember 20033 über Zertifizierungsdienste im Bereich der elektronischen Signatur beruhen.
+19. Dezember 20035 über Zertifizierungsdienste im Bereich der elektronischen Signatur beruhen.
 Art. 9
 
 Massgebende Fassung
@@ -168,9 +172,9 @@ elektronisch zugestellt. Das SECO stellt dazu interaktive Formulare bereit.
 2 Das SECO kann mit Meldestellen, welche wiederkehrend grössere Datenvolumen
 
 anliefern, direkte Schnittstellen zwischen den Systemen einrichten.
-3 Für Meldungen, die in anderer Form zugestellt werden, wird ein Gebührenzuschlag
+3 Meldungen können in anderer elektronischer Form zugestellt werden, falls kein
 
-erhoben.
+interaktives Formular und keine direkte Schnittstelle zur Verfügung stehen.6
 
 6. Abschnitt: Formen der elektronischen Veröffentlichung
 Art. 11
@@ -180,11 +184,32 @@ Veröffentlichung im Internet
 1 Das SECO veröffentlicht das SHAB im Internet.
 2 Es führt ein Online-Archiv mit einem auf maximal drei Jahre beschränkten Such-
 
-zeitraum. Meldungen über Privatkonkurse sind maximal während einem Jahr zugänglich.
+zeitraum. Meldungen über Privatkonkurse sind maximal während einem Jahr
+zugänglich.
 3 Es stellt Zugriffshilfen zur Verfügung, die eine selektive Suche nach Rubriken und
 
 Einzelmeldungen ermöglichen.
+4 Meldungen, die nicht mehr im Online-Archiv zugänglich sind, können bei der
+
+Schweizerischen Nationalbibliothek7 eingesehen werden.8
+4
+5
+6
+7
+8
+
+Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
+SR 943.03
+Fassung gemäss Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
+http://e-helvetica.nb.admin.ch
+Eingefügt durch Ziff. I der V vom 26. Jan. 2011, in Kraft seit 1. März 2011 (AS 2011 529).
+
+3
+
+221.415
 Art. 12
+
+Ergänzungs- und Ausführungserlasse zum Obligationenrecht
 
 Abonnements von SHAB-Daten in elektronischer Form
 
@@ -194,20 +219,9 @@ strukturierter Form an.
 2 Es ermöglicht eine Auswahl der zu abonnierenden Rubriken, des Intervalls der
 
 Zustellung und des Formats der Daten.
-3 Das SECO kann die Daten professionellen Datenanbietern einen Tag vor dem
+3 …9
 
-Erscheinungstag abgeben.
-
-3
-
-SR 943.03
-
-3
-
-221.415
 Art. 13
-
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
 
 Auflagen für die Verwertung von Daten
 
@@ -216,8 +230,7 @@ Auflagen für die Verwertung von Daten
 folgenden Auflagen:
 a.
 
-Die Daten dürfen nicht vor dem Erscheinungstag weitergegeben oder
-zugänglich gemacht werden.
+…10
 
 b.
 
@@ -269,7 +282,21 @@ elektronisch aufbereitete Daten im Abonnement bezieht.
 2 Die Verwaltungseinheiten der zentralen Bundesverwaltung bezahlen keine Gebüh-
 
 ren.
+9
+10
+
+4
+
+Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. März 2011
+(AS 2011 529).
+Aufgehoben durch Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. März 2011
+(AS 2011 529).
+
+Verordnung SHAB
+
 Art. 15
+
+221.415
 
 Gebühren für Veröffentlichungen
 
@@ -277,25 +304,14 @@ Gebühren für Veröffentlichungen
 2 Soweit diese Verordnung keine besonderen Gebührenregelungen für Veröffentli-
 
 chungen enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung
-vom 8. September 20044.
-
-4
-
-4
-
-SR 172.041.1
-
-Verordnung SHAB
-
+vom 8. September 200411.
 Art. 16
-
-221.415
 
 Abonnementsgebühren
 
 1 Die Gebühren für die Abonnements des SHAB in gedruckter oder elektronischer
 
-Form bestimmen sich nach der Verordnung vom 23. November 2005 5 über die
+Form bestimmen sich nach der Verordnung vom 23. November 2005 12 über die
 Gebühren für den Vertrieb von Publikationen des Bundes.
 2 Die
 
@@ -307,7 +323,7 @@ Art. 17
 
 Aufhebung des bisherigen Rechts
 
-Die Verordnung vom 7. Juni 19376 über das Schweizerische Handelsamtsblatt wird
+Die Verordnung vom 7. Juni 193713 über das Schweizerische Handelsamtsblatt wird
 aufgehoben.
 Art. 18
 
@@ -315,9 +331,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2006 in Kraft.
 
-5
-6
+11
+12
+13
 
+SR 172.041.1
 SR 172.041.11
 [BS 2 725; AS 2000 187 Art. 21 Ziff. 2]
 
@@ -327,12 +345,11 @@ SR 172.041.11
 
 Ergänzungs- und Ausführungserlasse zum Obligationenrecht
 
-Anhang
+Anhang14
 (Art. 15)
 
 Gebühren für Veröffentlichungen
-Die Gebühren verstehen sich inklusive Mehrwertsteuer. Die Millimeterangaben (mm)
-beziehen sich auf das Zeitungsformat.
+Die Gebühren verstehen sich inklusive Mehrwertsteuer.
 
 1
 11
@@ -340,48 +357,33 @@ beziehen sich auf das Zeitungsformat.
 Veröffentlichungen nach Artikel 2 (ohne Bilanzen)
 Generell
 
-(Spaltenbreite 68 mm, Spaltenhöhe von 60 mm)
-Mittels interaktive Formulare
-angelieferte Meldungen nach
-Art. 2
+Mittels interaktiver Formulare
+angelieferte Meldungen (Art. 10 Abs. 1)
 
-In anderer Form angelieferte
-Meldungen nach Art. 2
-(E-Mail, Fax, Brief etc.)
+Tarif pro Meldungsart:
+Konkurse
+Nachlassverträge
+Schuldbetreibungen
+Schuldenrufe
+Abhanden gekommene Werttitel
+
+In anderer elektronischer Form
+angelieferte Meldungen (Art. 10 Abs. 3)
+
+Grundgebühr:
 
 12
 
-Grundgebühr
+Je weitere 50 Zeichen:
 
-Minimaltarif:
-Maximaltarif:
-
-Fr. 20.—
-Fr. 40.—
-
-Je weiteren Millimeter
-
-Minimaltarif:
-Maximaltarif:
-
-Fr. —.30
-Fr. —.60
-
-Grundgebühr
-
-Minimaltarif:
-Maximaltarif:
-
-Fr. 50.—
-Fr. 80.—
-
-Je weiteren Millimeter
-
-Minimaltarif:
-Maximaltarif:
-
-Fr. —.90
-Fr. 1.50
+Fr. 20.–
+Fr. 30.–
+Fr. 25.–
+Fr. 30.–
+Fr. 20.–
+Fr. 60.– (inkl.
+650 Zeichen)
+Fr. 5.–
 
 Schnittstellen
 
@@ -393,47 +395,21 @@ zahlen ermässigte Pauschalbeträge.
 Handelsregistereintragungen
 
 Die Gebühren für die Veröffentlichung von Handelsregistereintragungen im SHAB
-sind in den Handelsregistergebühren gemäss der Verordnung vom 3. Dezember 19547
-über die Gebühren für das Handelsregister enthalten.
-
-7
-
-6
-
-SR 221.411.1
-
-221.415
-
-Verordnung SHAB
+sind in den Handelsregistergebühren gemäss der Verordnung vom 3. Dezember
+195415 über die Gebühren für das Handelsregister enthalten.
 
 2
 
-Bilanzen nach Artikel 2
+Bilanzen nach Art. 2
 
-(4 Spalten über ganze Seite 272 mm, inkl. einer Spaltenhöhe von 60 mm)
-Grundgebühr
+Die Gebühr für die Veröffentlichung von Bilanzen beläuft sich auf 200 Franken pro
+Bilanz und Sprache.
 
-Minimaltarif:
-Maximaltarif:
+14
+15
 
-Fr. 180.—
-Fr. 240.—
+6
 
-Je weiteren Millimeter
-
-Minimaltarif:
-Maximaltarif:
-
-Fr.
-Fr.
-
-3.—
-4.50
-
-7
-
-221.415
-
-8
-
-Ergänzungs- und Ausführungserlasse zum Obligationenrecht
+Bereinigt gemäss Ziff. II der V vom 26. Jan. 2011, in Kraft seit 1. März 2011
+(AS 2011 529).
+SR 221.411.1

@@ -4,8 +4,8 @@ sr: "221.415"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/78"
 title: "Ordonnance du 15 février 2006 sur la Feuille officielle suisse du commerce (Ordonnance FOSC, OFOSC)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20100101-fr-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/78/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-78-20110301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la Feuille officielle suisse du commerce
 221.415
 
 (Ordonnance FOSC)
-du 15 février 2006 (Etat le 1er janvier 2010)
+du 15 février 2006 (Etat le 1er mars 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 931, al. 2bis et 3 du code des obligations1,
@@ -82,7 +82,7 @@ RO 2006 573
 1
 RS 220
 2
-Abrogée par le ch. III 1 de l'O du 18 nov. 2009, avec effet au 1er janv. 2010
+Abrogée par le ch. III 1 de l’O du 18 nov. 2009, avec effet au 1er janv. 2010
 (RO 2009 6149).
 
 1
@@ -90,7 +90,7 @@ Abrogée par le ch. III 1 de l'O du 18 nov. 2009, avec effet au 1er janv. 2010
 221.415
 Art. 3
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
 Communications non exigées par la législation
 
@@ -123,9 +123,9 @@ Art. 6
 
 Fréquence de parution
 
-1 La FOSC paraît chaque jour du lundi au vendredi et porte la date du jour de paru-
+1 La FOSC paraît du lundi au vendredi et porte la date de la publication sous forme
 
-tion.
+électronique.3
 2 La FOSC ne paraît pas les jours de fêtes générales. Sont considérés comme des
 
 jours de fêtes générales le Nouvel-An, le 2 janvier, le Vendredi-Saint, le lundi de
@@ -144,7 +144,12 @@ italien) dans laquelle elles parviennent à la FOSC.
 
 publiées en anglais.
 
+3
+
 2
+
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
+(RO 2011 529).
 
 Ordonnance FOSC
 
@@ -154,13 +159,13 @@ Art. 8
 
 Forme et date de la publication
 
-1 La FOSC est publiée le même jour sous forme imprimée et sous forme électroni-
+1 La FOSC est publiée sous forme électronique et sous forme imprimée. La publica-
 
-que.
+tion sous forme électronique précède celle sous forme imprimée.4
 2 L’éditeur pourvoit les données de la FOSC d’une signature électronique. Cette
 
 signature doit être fondée sur un certificat qualifié émis par un fournisseur de services de certification reconnu au sens de la loi fédérale du 19 décembre 2003 sur les
-services de certification dans le domaine de la signature électronique3.
+services de certification dans le domaine de la signature électronique5.
 Art. 9
 
 Version faisant foi
@@ -178,7 +183,9 @@ tronique. Le SECO établit à cet effet des formulaires interactifs.
 2 Le SECO peut installer des interfaces directes entre ses systèmes et des services
 
 d’annonces qui lui livrent régulièrement des quantités importantes de données.
-3 Un émolument majoré est perçu pour les avis déposés sous une autre forme.
+3 A défaut de formulaire interactif et d’interface directe, les avis peuvent être dépo-
+
+sés sous une autre forme électronique.6
 
 Section 6
 
@@ -195,7 +202,30 @@ au maximum. Les avis concernant les faillites de particuliers sont accessibles p
 3 Il conçoit des fonctions auxiliaires permettant la recherche sélective par rubrique et
 
 par avis.
+4 Les avis qui ne sont plus accessibles dans les archives en ligne peuvent être consul-
+
+tés à la Bibliothèque nationale suisse7.8
+4
+5
+6
+7
+8
+
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
+(RO 2011 529).
+RS 943.03
+Nouvelle teneur selon le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
+(RO 2011 529).
+http://e-helvetica.nb.admin.ch
+Introduit par le ch. I de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
+(RO 2011 529).
+
+3
+
+221.415
 Art. 12
+
+Dispositions complémentaires et d’exécution du CO
 
 Abonnements aux données de la FOSC sous forme électronique
 
@@ -205,19 +235,9 @@ nique et structurée.
 2 Il propose un choix de rubriques d’abonnement, de fréquences de livraisons et de
 
 formats de données.
-3 Le SECO peut remettre les données à des rediffuseurs de données professionnels
+3 …9
 
-un jour avant la date de parution.
-3
-
-RS 943.03
-
-3
-
-221.415
 Art. 13
-
-Dispositions complémentaires et d'exécution du CO
 
 Exigences relatives à l’exploitation des données
 
@@ -226,7 +246,7 @@ Exigences relatives à l’exploitation des données
 conformément aux exigences suivantes:
 a.
 
-les données ne doivent pas être communiquées à des tiers ni rendues accessibles avant la date de parution;
+…10
 
 b.
 
@@ -279,33 +299,35 @@ qui acquiert par abonnement des données sous forme électronique.
 2 Les unités de l’administration fédérale centrale ne paient pas d’émolument ni de
 
 taxe d’abonnement.
+
+9
+10
+
+4
+
+Abrogé par le ch. I de l’O du 26 janv. 2011, avec effet au 1er mars 2011 (RO 2011 529).
+Abrogée par le ch. I de l’O du 26 janv. 2011, avec effet au 1er mars 2011 (RO 2011 529).
+
+Ordonnance FOSC
+
 Art. 15
+
+221.415
 
 Emoluments de publication
 
 1 Les émoluments de publication sont déterminés selon le barème annexé.
 2 Sauf disposition contraire de la présente ordonnance, les émoluments de publica-
 
-tion sont régis par l’ordonnance générale du 8 septembre 2004 sur les émoluments4.
-
-4
-
-4
-
-RS 172.041.1
-
-Ordonnance FOSC
-
+tion sont régis par l’ordonnance générale du 8 septembre 2004 sur les émoluments11.
 Art. 16
-
-221.415
 
 Taxes d’abonnement
 
 1 Les taxes pour les abonnements à la FOSC sous forme imprimée ou sous forme
 
 électronique sont déterminées conformément à l’ordonnance du 23 novembre 2005
-sur les émoluments applicables à la diffusion des publications de la Confédération5.
+sur les émoluments applicables à la diffusion des publications de la Confédération12.
 2 Les unités de l’administration fédérale décentralisée, les autorités intercantonales,
 
 les cantons et les communes bénéficient d’un abonnement gratuit à la FOSC.
@@ -318,16 +340,19 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 7 juin 1937 sur la Feuille officielle suisse du commerce6 est abrogée.
+L’ordonnance du 7 juin 1937 sur la Feuille officielle suisse du commerce13 est
+abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2006.
 
-5
-6
+11
+12
+13
 
+RS 172.041.1
 RS 172.041.11
 [RS 2 714; RO 2000 187 art. 21 ch. 2]
 
@@ -335,14 +360,13 @@ RS 172.041.11
 
 221.415
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
-Annexe
+Annexe14
 (art. 15)
 
 Emoluments de publication
-Les émoluments comprennent la TVA. Les indications en millimètres (mm) se
-réfèrent au format du journal.
+Les émoluments comprennent la TVA.
 
 1
 11
@@ -350,47 +374,34 @@ réfèrent au format du journal.
 Publications au sens de l’art. 2 (sans les bilans)
 En général
 
-(Largeur de colonne 68 mm, hauteur de colonne 60 mm)
-Avis au sens de l’art. 2,
-fournis par formulaire interactif
+Avis remis au moyen du formulaire
+interactif (art. 10, al. 1)
 
-Avis au sens de l’art. 2,
-fournis sous une autre forme
-(e-mail, fax, lettre, etc.)
+Tarif selon le genre
+de la communication:
+Faillites
+Concordats
+Poursuites pour dettes
+Appels aux créanciers
+Titres disparus
+
+Avis remis sous une autre forme
+électronique (art. 10, al. 3)
+
+Emolument de base:
 
 12
 
-Emolument de base
+Par suppléments de 50 signes:
 
-Tarif minimum:
-Tarif maximum:
-
-fr. 20.—
-fr. 40.—
-
-Par millimètre de plus
-
-Tarif minimum:
-Tarif maximum:
-
-fr. —.30
-fr. —.60
-
-Emolument de base
-
-Tarif minimum:
-Tarif maximum:
-
-fr. 50.—
-fr. 80.—
-
-Par millimètre de plus
-
-Tarif minimum:
-Tarif maximum:
-
-fr. —.90
-fr. 1.50
+fr. 20.–
+fr. 30.–
+fr. 25.–
+fr. 30.–
+fr. 20.–
+fr. 60.– (incluant
+650 signes)
+fr. 5.–
 
 Interfaces
 
@@ -403,46 +414,20 @@ Inscriptions provenant du registre du commerce
 
 Le régime des émoluments pour la publication dans la FOSC d’inscriptions au
 registre du commerce est déterminé par l’ordonnance du 3 décembre 1954 sur les
-émoluments en matière de registre du commerce7.
-
-7
-
-6
-
-RS 221.411.1
-
-221.415
-
-Ordonnance FOSC
+émoluments en matière de registre du commerce15.
 
 2
 
 Bilans au sens de l’art. 2
 
-(4 colonnes sur page entière de 272 mm, hauteur de colonne 60 mm)
-Emolument de base
+L’émolument perçu pour la publication de bilans s’élève à 200 francs par bilan et
+par langue.
 
-Tarif minimum:
-Tarif maximum:
+14
+15
 
-fr. 180.—
-fr. 240.—
+6
 
-Par millimètre de plus
-
-Tarif minimum:
-Tarif maximum:
-
-fr.
-fr.
-
-3.—
-4.50
-
-7
-
-221.415
-
-8
-
-Dispositions complémentaires et d'exécution du CO
+Mise à jour selon le ch. II de l’O du 26 janv. 2011, en vigueur depuis le 1er mars 2011
+(RO 2011 529).
+RS 221.411.1
