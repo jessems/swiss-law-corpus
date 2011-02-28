@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "700.11"
 title: "LOI sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/97701/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/97712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19170"
 format: "pdf"
 ---
 
-Adopté le 04.12.1985, entrée en vigueur le 01.01.1987 - Etat au 01.01.2011 (en vigueur)
+Adopté le 04.12.1985, entrée en vigueur le 01.01.1987 - Etat au 01.03.2011 (en vigueur)
 
 LOI
 sur l'aménagement du territoire et les constructions
@@ -27,7 +27,6 @@ décrète
 TITRE I
 
 PRINCIPES GÉNÉRAUX
-
 Art. 1
 Buts de la loi
 1
@@ -80,8 +79,6 @@ Les plans directeurs, les plans d'affectation et les plans de quartier de compé
 modifications de minime importance, sont établis par des personnes qualifiées. L'article 106 est réservé.
 2
 
-3
-
 La qualité d'élaborer les plans d'aménagement est reconnue:
 – aux personnes inscrites au Registre des aménagistes A ou B du REG (Fondation des registres suisses des
 ingénieurs, des architectes et des techniciens);
@@ -89,13 +86,14 @@ ingénieurs, des architectes et des techniciens);
 – aux personnes qui possèdent des connaissances approfondies en la matière et qui ont prouvé leur aptitude à
 résoudre les tâches d'aménagement du territoire.
 
-Ces personnes ne doivent pas dépendre dans leur situation professionnelle d'intérêts économiques particuliers
-incompatibles avec l'intérêt public.
-
 700.11
 
 L. aménagement du territoire
 
+3
+
+Ces personnes ne doivent pas dépendre dans leur situation professionnelle d'intérêts économiques particuliers
+incompatibles avec l'intérêt public.
 Art. 6
 Restrictions au droit de bâtir
 1
@@ -182,6 +180,11 @@ Commission cantonale consultative d'urbanisme et d'architecture 2, 13
 La Commission cantonale consultative d'urbanisme et d'architecture peut être requise par le Conseil d'Etat, ses
 départements, les municipalités ou l'autorité de recours de donner son avis sur toute question relevant de l'urbanisme ou de
 l'architecture, notamment en matière de développement des localités, de plan d'affectation ou de protection des sites.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 2
 
 Nommée pour cinq ans par le Conseil d'Etat, elle est composée de sept membres, dont un président et un vice-président, et
@@ -193,10 +196,6 @@ Elle peut siéger si cinq membres au moins sont présents.
 4
 
 Son secrétariat est assuré par le département.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
 
 Art. 17
 Municipalité 11
@@ -240,11 +239,15 @@ TITRE III
 
 VOIES DE RECOURS
 
+Art. 20
+
 2
 
 …
 
-Art. 21 2
+Art. 21
+
+2
 
 …
 
@@ -256,11 +259,11 @@ Art. 23 2
 
 …
 
-Art. 24 2
+2
 
 …
 
-Art. 20
+Art. 24
 
 TITRE IV
 
@@ -294,6 +297,10 @@ Les autorités coordonnent leurs activités en fonction de l'interdépendance de
 
 Cette collaboration s'exerce de manière que les autorités subordonnées disposent de la liberté d'appréciation nécessaire.
 
+700.11
+
+L. aménagement du territoire
+
 Art. 27
 Données de base
 1
@@ -302,11 +309,6 @@ a. les données naturelles et notamment les terrains se prêtant à l'agricultur
 b. les évolutions démographique et économique et leurs conséquences sur l'occupation du territoire;
 c. l'évolution de l'urbanisation;
 d. les options possibles pour le développement futur.
-
-700.11
-
-L. aménagement du territoire
-
 2
 
 Ils tiennent compte des conceptions et des plans sectoriels de la Confédération, des plans directeurs des cantons voisins,
@@ -386,7 +388,11 @@ Publicité des plans
 1
 Les plans directeurs doivent être accessibles au public en tout temps.
 
+Aménagement du territoire et droit de la construction en général
+
 Chapitre II
+
+700.11
 
 Plan directeur cantonal
 
@@ -395,11 +401,6 @@ But
 1
 Le plan directeur cantonal détermine les objectifs généraux d'aménagement d'intérêt cantonal en vue d'utiliser
 rationnellement le sol, de répartir judicieusement les activités et de sauvegarder la nature et le paysage.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 Art. 34
 Contenu
 1
@@ -414,11 +415,9 @@ de communication, bâtiments publics, gisements de matériaux, de même que les 
 l'approvi-sionnement en eau ou en énergie, à l'épuration des eaux, à l'entreposage et à l'élimination des déchets.
 
 Chapitre III
-
-Plan directeur communal et plan directeur localisé 8
-
 SECTION I
 
+Plan directeur communal et plan directeur localisé 8
 PLAN DIRECTEUR COMMUNAL 8
 
 Art. 35
@@ -479,6 +478,11 @@ But et contenu 8
 1
 Le plan directeur localisé tient compte des options cantonales, régionales et communales de développement ainsi que des
 contraintes liées à la réalité foncière.
+
+700.11
+
+L. aménagement du territoire
+
 2
 
 Il fixe de manière concrète les objectifs et les principes d'aménagement portant notamment sur les espaces publics, les
@@ -496,11 +500,6 @@ Art. 39
 Mode d'établissement
 1
 Plusieurs communes peuvent établir ensemble, de leur propre chef, un plan directeur régional.
-
-700.11
-
-L. aménagement du territoire
-
 2
 
 A la demande de plusieurs communes, le Conseil d'Etat peut imposer l'étude d'un tel plan à des communes contiguës, pour
@@ -561,6 +560,11 @@ Autorités compétentes
 1
 Les plans généraux et partiels d'affectation et les plans de quartier sont établis par la ou les communes dont les territoires
 sont concernés.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 2
 
 Les plans d'affectation cantonaux peuvent être établis par l'Etat dans les cas suivants:
@@ -585,10 +589,6 @@ l'exige.
 2
 
 La procédure est réglée au chapitre IV ci-dessous.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
 
 Art. 47
 Objet des plans et des règlements 8, 14
@@ -642,7 +642,10 @@ Dans l'élaboration et l'application des plans d'affectation, la municipalité f
 
 Pour les installations à forte fréquentation, l'accessibilité par les transports publics doit être garantie.
 
+700.11
 3
+
+L. aménagement du territoire
 
 Les bâtiments et installations à forte génération de trafic de marchandises sont raccordés au rail.
 
@@ -652,11 +655,9 @@ Les alinéas 2 et 3 ne s'appliquent qu'aux constructions nouvelles et pour autan
 possible, raisonnable et sans frais disproportionnés.
 
 Chapitre II
-
-Zones
-
 SECTION I
 
+Zones
 ZONES À BÂTIR
 
 Art. 48
@@ -676,11 +677,6 @@ dans ce délai; l'article 49, alinéa 3, demeure réservé.
 En principe seules les surfaces classées en zone à bâtir entrent dans le calcul des coefficients d'occupation et d'utilisation
 du sol. Les règlements communaux peuvent toutefois prévoir des dispositions spéciales dérogeant à cette règle pour les
 parcelles partiellement situées dans l'une des zones prévues à l'article 54, alinéa 1.
-
-700.11
-
-L. aménagement du territoire
-
 Art. 48a
 Zones à option 8
 1
@@ -734,7 +730,11 @@ réservées.
 Les propriétaires assument en outre les frais d'équipement de leurs parcelles, jusqu'au point de raccordement avec les
 équipements publics.
 
+Aménagement du territoire et droit de la construction en général
+
 SECTION IBIS
+
+700.11
 
 ZONES SPÉCIALES 8
 
@@ -783,11 +783,6 @@ L'affectation ultérieure de tout ou partie d'une zone intermédiaire à la cons
 à la condition qu'une péréquation réelle entre les propriétaires assure l'égalité de traitement dans le périmètre, soit par voie
 conventionnelle, soit par un remaniement parcellaire selon la procédure des articles 98 b à 98 d de la loi sur les
 améliorations foncières A.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 4
 
 La procédure d'affectation de la zone intermédiaire est coordonnée à celle du remaniement parcellaire lorsque celle-ci est
@@ -844,6 +839,11 @@ Obligation de créer une zone agricole ou viticole 7, 8
 1
 Sauf circonstances exceptionnelles, les communes dont une partie du territoire est affectée à l'agriculture ou à la
 viticulture doivent prévoir une zone agricole ou viticole et lui réserver suffisamment de terres cultivables.
+
+700.11
+
+L. aménagement du territoire
+
 2
 
 Les communes peuvent, avant d'adopter une zone agricole ou viticole, fixer un périmètre provisoire comprenant une zone
@@ -894,17 +894,11 @@ remaniement parcellaire.
 
 Les dispositions de la loi sur les améliorations foncières Asont applicables, sous réserve des dispositions de la présente loi.
 
-700.11
-
-L. aménagement du territoire
-
 Chapitre IV
+SECTION I
 
 Procédure d'établissement des plans d'affectation et des plans de quartier de
 compétence municipale 8
-
-SECTION I
-
 PLANS D'AFFECTATION COMMUNAUX
 
 Art. 56
@@ -942,6 +936,11 @@ général d'affectation ou d'un plan partiel s'appliquant à des fractions impor
 
 Les oppositions et les observations auxquelles donne lieu le projet sont déposées par écrit au greffe municipal ou postées à
 son adresse durant le délai d'enquête.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 4
 
 En cas d'observations ou d'oppositions collectives, les intervenants désignent un représentant commun auprès duquel ils
@@ -987,11 +986,6 @@ Adoption partielle par le conseil général ou communal 4, 6, 12
 Le conseil de la commune peut, si les circonstances le justifient, n'adopter qu'une partie du plan et du règlement que la
 municipalité adresse au Service de l'aménagement du territoire pour approbation partielle par le département. Les parties du
 projet non adoptées ou modifiées font alors l'objet d'une nouvelle enquête publique après examen préalable.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 Art. 59a
 Qualité pour recourir du département 11
 1
@@ -1022,6 +1016,10 @@ susceptible d'un recours au Tribunal cantonal. Les articles 31 ss LJPA Asont au 
 3
 
 Le département se prononce préalablement dans un délai de trois mois dès la communication du dossier complet.
+
+700.11
+
+L. aménagement du territoire
 
 4
 
@@ -1094,10 +1092,6 @@ générales du plan d'affectation qui lui sont contraires.
 
 Les dispositions relatives au plan de quartier de compétence municipale sont réservées.
 
-700.11
-
-L. aménagement du territoire
-
 Art. 67
 Procédure d'établissement
 1
@@ -1116,6 +1110,11 @@ Art. 68
 Consultation
 1
 Avant l'élaboration du plan de quartier, la municipalité convoque et entend les propriétaires intéressés.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 Art. 69
 Contenu du plan
 1
@@ -1187,11 +1186,6 @@ Contenu 8
 1
 Le plan de quartier de compétence municipale arrête les conditions régissant les espaces extérieurs, l'implantation et les
 gabarits des constructions applicables à un secteur déterminé du territoire d'une ou de plusieurs communes.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 2
 
 Il équivaut en tout ou partie à un permis de construire lorsqu'il est complété par les éléments d'une demande de permis de
@@ -1202,6 +1196,11 @@ Conformité au plan directeur localisé et au plan d'affectation 8
 Le plan de quartier de compétence municipale est subordonné à l'existence d'un plan directeur localisé approuvé auquel il
 doit être conforme. Il doit respecter les prescriptions du plan d'affectation définies à l'article 47, alinéa premier. Il peut
 s'écarter des autres prescriptions dans la mesure où le règlement d'affectation le prévoit.
+
+700.11
+
+L. aménagement du territoire
+
 Art. 72c
 Procédure 8
 1
@@ -1287,15 +1286,16 @@ dispositions des chapitres I à IV.
 
 Le délai prévu par l'article 53, alinéa 3, est réservé.
 
-700.11
-
-L. aménagement du territoire
-
 Art. 76
 Expropriation matérielle
 1
 L'expropriation matérielle est régie par l'article 22ter, alinéa 3, de la Constitution fédérale A. La loi vaudoise sur
 l'expropriation Best applicable.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 2
 
 En cas de jugement exécutoire condamnant une commune à verser à un propriétaire une indemnité au titre d'expropriation
@@ -1380,9 +1380,9 @@ peut être accordée. Cette décision ne préjuge pas de celle des autorités co
 Lorsque la construction ou l'installation est conforme à l'affectation de la zone ou imposée par sa destination, cette
 autorisation est accordée à condition qu'aucun intérêt public prépondérant ne s'y oppose et que le terrain soit équipé.
 
-Aménagement du territoire et droit de la construction en général
-
 700.11
+
+L. aménagement du territoire
 
 3
 
@@ -1460,26 +1460,31 @@ considération:
 
 Cette réglementation n'est applicable que dans la mesure où le profil et la nature du sol ne sont pas sensiblement modifiés
 et s'il n'en résulte pas d'inconvénient pour le voisinage.
+
+Aménagement du territoire et droit de la construction en général
+
+Art. 85
+
+700.11
+
 Dérogations dans la zone à bâtir 5
 a) Principe
+
 1
+
 Dans la mesure où le règlement communal le prévoit, des dérogations aux plans et à la réglementation y afférente peuvent
 être accordées par la municipalité pour autant que des motifs d'intérêt public ou des circonstances objectives le justifient.
 L'octroi de dérogations ne doit pas porter atteinte à un autre intérêt public ou à des intérêts prépondérants de tiers.
-Art. 85
-
 2
 
 Ces dérogations peuvent être accordées à titre temporaire ou définitif et être assorties de conditions et charges
 particulières.
-
-700.11
-
-L. aménagement du territoire
+Art. 85a
 
 b) Publication 5
-Art. 85a
+
 1
+
 La demande de dérogation est mise à l'enquête publique selon les mêmes modalités que la demande de permis de
 construire (art.109).
 
@@ -1556,6 +1561,11 @@ Normes de construction
 Le règlement cantonal Afixe les normes applicables aux différents genres de constructions et de matériaux utilisés, en vue
 d'assurer la stabilité, la solidité et la salubrité des constructions et de garantir la sécurité des habitants et celle des ouvriers
 pendant l'exécution des travaux. Le droit fédéral est réservé.
+
+700.11
+
+L. aménagement du territoire
+
 2
 
 Le règlement cantonal fixe également les normes en matière d'isolation phonique et thermique, de ventilation, d'éclairage
@@ -1577,11 +1587,6 @@ Consolidation ou démolition
 1
 La municipalité ordonne la consolidation, le cas échéant la démolition, de tout ouvrage menaçant ruine ou présentant un
 danger pour le public ou les habitants.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 2
 
 Les mesures prescrites par la municipalité sont communiquées par écrit au propriétaire et au locataire ou à l'occupant. La
@@ -1649,6 +1654,11 @@ d'utilisation du sol et de la hauteur du bâtiment.
 
 Les bâtiments neufs ou rénovés atteignant des performances énergétiques sensiblement supérieures aux normes en vigueur
 bénéficient d'un bonus supplémentaire de 5% dans le calcul des coefficients d'occupation ou d'utilisation du sol.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 5
 
 Les capteurs solaires implantés dans le terrain ne sont pas pris en compte dans le calcul du coefficient d'occupation du sol
@@ -1658,11 +1668,6 @@ dépasser trois mètres de hauteur sur le sol naturel et de ne pas causer de pr�
 
 L'isolation périphérique nouvelle d'un bâtiment existant peut être posée dans l'espace réglementaire séparant les
 constructions de la limite de propriété.
-
-700.11
-
-L. aménagement du territoire
-
 Art. 98 14
 
 …
@@ -1671,7 +1676,7 @@ Art. 99 14
 
 …
 
-Art. 100 14
+14
 
 …
 
@@ -1682,6 +1687,8 @@ Art. 101 14
 Art. 102 14
 
 …
+
+Art. 100
 
 Chapitre V
 
@@ -1700,6 +1707,7 @@ a. les constructions, les démolitions et les installations de minime importance
 l'activité professionnelle et dont l'utilisation est liée à l'occupation du bâtiment principal;
 b. les aménagements extérieurs, les excavations et les travaux de terrassement de minime importance;
 c. les constructions et les installations mises en place pour une durée limitée.
+
 Le règlement cantonal Amentionne les objets non assujettis à autorisation.
 3
 
@@ -1724,6 +1732,21 @@ Ne sont pas assujettis à autorisation :
 a. les objets ne relevant pas de la souveraineté cantonale;
 b. les objets dispensés d'autorisation par la législation cantonale spéciale.
 
+Art. 103a
+Diagnostic amiante 20
+1
+En cas de travaux de démolition ou de transformation soumis à autorisation et portant sur des immeubles construits
+avant 1991, le requérant joint à sa demande un diagnostic de présence d'amiante pour l'ensemble du bâtiment, accompagné,
+si cette substance est présente et en fonction de sa quantité, de la localisation et de sa forme, d'un
+programme d'assainissement.
+2
+
+La municipalité veille à ce que le diagnostic et l'assainissement soient effectués conformément aux normes édictées en la
+matière par le département en charge des bâtiments de l'Etat.
+3
+
+Sous réserve de l'approbation du propriétaire (ou requérant), les résultats des diagnostics amiante sont rendus publics et
+actualisés sur Internet.
 Art. 104
 Vérifications
 1
@@ -1732,6 +1755,10 @@ et aux plans d'affectation légalisés ou en voie d'élaboration.
 2
 
 Elle vérifie si les autorisations cantonales et fédérales préalables nécessaires ont été délivrées.
+
+700.11
+
+L. aménagement du territoire
 
 3
 
@@ -1760,11 +1787,6 @@ Elaboration des projets de construction
 1
 Les plans de toute construction mise à l'enquête, à l'exception des constructions de minime importance, doivent être
 établis et signés soit par un architecte, soit par un ingénieur pour les plans particuliers relevant de sa spécialité.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 Art. 107
 Architectes reconnus 1, 8
 1
@@ -1821,13 +1843,17 @@ Vaud ainsi que sur le site Internet officiel de l'Etat de Vaud; il indique de fa
 sens de l'article 106, le lieu d'exécution des travaux projetés et, s'il s'agit d'un bâtiment, sa destination, ainsi que les
 dérogations éventuelles demandées.
 3
+4
 
 Le règlement communal peut exiger en outre la pose d'un panneau indiquant l'objet et les dates de l'enquête publique.
 
-4
-
 Les oppositions motivées et les observations sur le projet sont déposées par écrit au greffe municipal dans le délai
 d'enquête, durant lequel elles peuvent être consultées par tous les intéressés.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 5
 
 En cas d'observations ou d'oppositions collectives, les intervenants désignent un représentant commun auprès duquel ils
@@ -1857,11 +1883,6 @@ l'enquête publique. Elle peut les accompagner d'un préavis.
 
 Le délai d'enquête expiré, les oppositions ou les observations auxquelles celle-ci a donné lieu sont immédiatement
 communiquées aux départements intéressés.
-
-700.11
-
-L. aménagement du territoire
-
 Art. 114
 Délai de la décision municipale 2, 16
 1
@@ -1922,6 +1943,11 @@ délais usuels; la municipalité ou, à défaut, le département peut, en ce cas
 
 La péremption ou le retrait du permis de construire entraîne d'office l'annulation des autorisations et des approbations
 cantonales.
+
+700.11
+
+L. aménagement du territoire
+
 Art. 119
 Autorisation préalable d'implantation 3
 1
@@ -1956,11 +1982,6 @@ conditions. La délégation générale aux communes fera l'objet d'un règlement
 communes particulières feront l'objet de décisions qui seront publiées dans la Feuille des avis officiels;
 d. les constructions, les ouvrages, les installations et les équipements soumis à autorisation ou qui doivent être
 approuvés selon des dispositions légales ou réglementaires fédérales ou cantonales.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 2
 
 Les études d'impact sur l'environnement des installations dont l'implantation est prévue en zone à bâtir ou en zone spéciale
@@ -2010,6 +2031,10 @@ La municipalité peut exiger que la direction des travaux soit assumée par un m
 
 Ce droit est également reconnu aux autorités délivrant les autorisations spéciales prévues aux articles 120 et suivants.
 
+Aménagement du territoire et droit de la construction en général
+
+700.11
+
 Art. 125
 Avis de début et d'achèvement des travaux
 1
@@ -2045,11 +2070,7 @@ Conditions d'octroi du permis d'habiter ou d'utiliser
 Le règlement cantonal Afixe les conditions auxquelles doit répondre une construction pour bénéficier d'un permis d'habiter
 ou d'utiliser.
 
-700.11
-
 TITRE VII
-
-L. aménagement du territoire
 
 CONTRAVENTIONS ET EXÉCUTION FORCÉE
 
@@ -2088,7 +2109,6 @@ par l'autorité de recours.
 TITRE VIII
 
 DISPOSITIONS TRANSITOIRES ET FINALES
-
 Art. 133
 Délai pour les plans d'affectation
 1
@@ -2099,6 +2119,11 @@ d'affectation en vigueur sont conformes aux dispositions de ladite loi.
 Simultanément, il impartit aux communes, dont les plans d'affectation ne sont pas conformes à la loi ou qui n'ont pas de
 plan d'affectation, un délai, pouvant aller selon les cas jusqu'à deux ans au maximum, pour adopter un plan répondant aux
 exigences légales. Passé ce délai, l'Etat peut procéder conformément à l'article 45, alinéa 2, lettre d.
+
+700.11
+
+L. aménagement du territoire
+
 Art. 134
 Plans d'affectation non conformes
 1
@@ -2133,11 +2158,6 @@ trois mètres:
 a. les constructions en rapport avec la culture, l'exploitation du sol et l'élevage;
 b. les constructions d'habitation de l'exploitant, de sa famille et de son personnel;
 c. les constructions et les installations d'intérêt public ou indispensables à un service public.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11
-
 4
 
 Tout permis de construire est subordonné à l'autorisation préalable du département. Dans le périmètre de localité, cette
@@ -2176,7 +2196,11 @@ Les modifications liées à la procédure d'adoption et d'approbation des plans 
 qui ont déjà été adoptés par le conseil de la commune, s'agissant des plans d'affectation communaux, ou qui ont été
 approuvés par le département, s'agissant des plans d'affectation cantonaux.
 
+Aménagement du territoire et droit de la construction en général
+
 TITRE X
+
+700.11
 
 DISPOSITIONS TRANSITOIRES DE LA LOI DU 28 SEPTEMBRE 2004 A
 
@@ -2192,12 +2216,12 @@ Le département en charge des affaires intérieures statue sur les recours dirig
 conformément aux dispositions transitoires de l'article 3 de la loi du 4 mars 2003 modifiant la LATC.
 Entrée en vigueur : 01.01.1987
 
+en vigueur
+Etat au 01.03.2011
+
 Tableau des modifications ( LATC )
 
 700.11
-
-en vigueur
-Etat au 01.01.2011
 
 Loi sur l'aménagement du territoire et les constructions (LATC)
 du 04.12.1985
@@ -2217,20 +2241,6 @@ EMPL :
 
 modif. en
 
-(RA/FAO 1986 398)
-
-ev le 01.01.1987
-
-(RA/FAO 1985 538)
-
-3ème débat :
-04.12.1985 am 1236, 1241, 1251
-
-ev le 13.01.1987
-
-(RA/FAO 1986 398)
-
-bloc le 12.11.1986
 EMPL :
 10.11.1986 pm 63
 
@@ -2247,6 +2257,21 @@ En vigueur le
 
 Etat
 Modification
+
+(RA/FAO 1986 398)
+
+ev le 01.01.1987
+
+(RA/FAO 1985 538)
+
+3ème débat :
+04.12.1985 am 1236, 1241, 1251
+
+ev le 13.01.1987
+
+(RA/FAO 1986 398)
+
+bloc le 12.11.1986
 
 Alinéa(s)
 2
@@ -2276,65 +2301,92 @@ EMPL :
 
 Art.
 9
-15
-16
-20
-21
-22
-23
-24
-83
-114
-130
 
 En vigueur le
 
 Etat
 Abrogation
+
+historique
+
 Abrogation
+
+historique
+
 Modification
+
+historique
+
+20
+
 Abrogation
+
+historique
+
+21
+
 Abrogation
+
+historique
+
+22
+
 Abrogation
+
+historique
+
+23
+
 Abrogation
+
+historique
+
+24
+
 Abrogation
-Abrogation
-Modification
-Modification
+
+historique
 
 Alinéa(s)
 2d
+
+15
+16
+
 1
 
+83
+
 3
+
+Abrogation
+
+historique
+
+114
+
 4
+
+Modification
+
+historique
+
+130
+
 2,3
+
+Modification
+
+historique
 
 700.11-03
 
 modif. en
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
 (RA/FAO 1993 248)
 
 ev le 31.08.1993
-3ème débat :
-22.06.1993 pm 1209
 
-(RA/FAO 1993 248)
-
-bloc le 22.06.1993
 EMPL :
 15.06.1993 am 820
 
@@ -2344,36 +2396,55 @@ EMPL :
 2ème débat :
 21.06.1993 pm 1108, 1109
 
+3ème débat :
+22.06.1993 pm 1209
+
 Art.
 88
-88
-118
-119
+
+Alinéa(s)
+1
 
 En vigueur le
 
 Etat
 Modification
+
+88
+
+historique
+
+2
+
 Abrogation
-Modification
+
+historique
+
+118
+
+1,2
+
 Modification
 
-Alinéa(s)
-1
+historique
+
+119
+
 2
-1,2
-2
+
+Modification
+
+historique
+
+(RA/FAO 1993 248)
+
+bloc le 22.06.1993
 
 700.11-04
 
 modif. en
 
 (RA/FAO 1994 38)
-
-historique
-historique
-historique
-historique
 
 ev le 09.02.1994
 
@@ -2385,49 +2456,94 @@ par ACE du 09.02.1994
 Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
 de l'art.6 paragraphe 1 CEDH
 Art.
+56
+
 Alinéa(s)
+
+57
+
+1
+
 En vigueur le
+
 Etat
 Modification
+
 historique
-56
-1
+
 Modification
+
 historique
-57
-3-5
-Modification
-historique
+
 58
-Modification
-historique
+
+3-5
+
 59
-1
-Modification
-historique
 60
-Introduction
-historique
+
+1
+
 60a
 
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
 60
-61
-61
-62
-71
-73
 
 2
+
+Abrogation
+
+historique
+
+61
+
 1-3
+
+Modification
+
+historique
+
+61
+
 4,5
+
+Abrogation
+
+historique
+
+62
+
 1
 
 Abrogation
+
+historique
+
 Modification
-Abrogation
-Abrogation
+
+historique
+
 Modification
-Modification
+
+historique
+
+71
+73
 
 3,4
 
@@ -2436,13 +2552,6 @@ Modification
 modif. en
 
 (RA/FAO 1995 479)
-
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 23.01.1996
 
@@ -2460,22 +2569,33 @@ EMPL :
 
 Art.
 85
-85a
 
 En vigueur le
 
 Etat
 Modification
+
+historique
+
 Introduction
+
+historique
 
 Alinéa(s)
 
-(RA/FAO 1996 21)
+85a
 
 700.11-06
 
 modif. en
 
+(RA/FAO 1996 21)
+
+ev le 30.04.1996
+
+(RA/FAO 1996 21)
+
+bloc le 20.02.1996
 EMPL :
 06.11.1995 pm 2542
 
@@ -2488,73 +2608,150 @@ EMPL :
 
 Art.
 9
-10
-10a
-14
-14a
-46
-56
-56
-57
-58
-59
-60
-60a
-60
-61
-61
-62
-62
-71
-73
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Abrogation
-Abrogation
-Modification
-Modification
+
+historique
+
+10
+
 Modification
 
 historique
+
+10a
+
+Introduction
+
 historique
 
-ev le 30.04.1996
+14
 
-(RA/FAO 1996 21)
+Modification
 
-bloc le 20.02.1996
+historique
+
+14a
+
+Introduction
+
+historique
 
 Alinéa(s)
 2c
 
+46
+
 1
+
+Modification
+
+historique
+
+56
+
 1,2,4
+
+Modification
+
+historique
+
+56
+
 3
+
+Abrogation
+
+historique
+
+57
+
 1
+
+Modification
+
+historique
+
+58
+
 3-5
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+59
+60
+
 1
+
+60a
+60
+
 2
+
+Abrogation
+
+historique
+
+61
+
 1,2
+
+Modification
+
+historique
+
+61
+
 3-5
+
+Abrogation
+
+historique
+
+62
+
 1
+
+Abrogation
+
+historique
+
+62
+
 2,3
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+71
+73
+
 3,4
 
 700.11-07
@@ -2569,27 +2766,6 @@ EMPL :
 
 (RA/FAO 1997 585)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
 ev le 07.04.1998
 
 (RA/FAO 1997 585)
@@ -2600,40 +2776,51 @@ bloc le 05.11.1997
 
 La modification de l'article 55 a donné lieu à un examen de la Commission de rédaction du Grand Conseil le 14.10.1998
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-4
-Introduction
-historique
 51
-2
-Modification
-historique
+
+Alinéa(s)
+4
+
 53
-1 bis
+
+Etat
 Introduction
+
 historique
-55
-1
+
+2
+
 Modification
+
 historique
+
 55
-Abrogation
+
+1 bis
+
+Introduction
+
 historique
+
+55
+
+1
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
 70
+
+En vigueur le
 
 700.11-08
 
 modif. en
-
-EMPL :
-26.01.1998 pm 7177
-
-1er débat :
-26.01.1998 pm7318,
-27.01.1998 am7347,
-pm7381, 7397
 
 (RA/FAO 1998 85)
 
@@ -2649,265 +2836,477 @@ ev le 07.04.1998
 (RA/FAO 1998 85)
 
 bloc le 04.02.1998
+EMPL :
+26.01.1998 pm 7177
+
+1er débat :
+26.01.1998 pm7318,
+27.01.1998 am7347,
+pm7381, 7397
 
 La modification de l'art. 53 al.2 a donné lieu à un examen de la Commission de rédaction du Grand Conseil le 14.10.1998
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Introduction
-Abrogation
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Abrogation
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-
 T4, C3
+
+Etat
+Modification
+
+historique
+
 T5
+
+Modification
+
+historique
+
 T5, C4
+
+Modification
+
+historique
+
 T5, C4, S3
+
+Modification
+
+historique
+
 T4, C3, S1
+
+Introduction
+
+historique
+
 T5, C2, S1BIS
+
+Introduction
+
+historique
+
 T5, C4, S2BIS
+
+Introduction
+
+historique
+
 T4, C3, S2
+
+Introduction
+
+historique
+
 5a
-2
-28
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
 28a
+
+Introduction
+
+historique
+
 29a
-2
-29
+
+Introduction
+
+historique
+
+Abrogation
+
+historique
+
 30
+
+Modification
+
+historique
+
 36
+
+Modification
+
+historique
+
 38a
+
+Introduction
+
+historique
+
 38b
+
+Introduction
+
+historique
+
 43
-1c
+
+Modification
+
+historique
+
+28
+
+29
+
+Alinéa(s)
+
+2
+
+2
+
+En vigueur le
+
 44
-1
+
+1c
+
+Modification
+
+historique
+
 46
-47
-1,2
-48
-48a
-3
-49
+
+1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
 49a
+
+Introduction
+
+historique
+
 50a
-1,2 a-b
-52
-2 c,3
-52
-2,3
-53
-1
-54
-1 bis
-54
-1
-55
-1
-57
-4
-57
-4
-58
-2 bis
-58
-2
-60a
-3
-60a
+
+Introduction
+
+historique
+
+47
+48
+
 1,2
-61
-1 bis,1 ter
-61
-63
-2
-66
-69a
-72a
-72b
-72c
-72d
-3-5
-73
-2
-75
-76a
+
+48a
+49
+
 3
-81
-1
-103
-2
-103
-104a
+
+52
+
+1,2 a-b
+
+Modification
+
+historique
+
+52
+
+2 c,3
+
+Abrogation
+
+historique
+
+53
+
 2,3
-107
+
+Modification
+
+historique
+
+54
+
 1
+
+Modification
+
+historique
+
+54
+
+1 bis
+
+Introduction
+
+historique
+
+55
+
+1
+
+Modification
+
+historique
+
+57
+
+1
+
+Modification
+
+historique
+
+57
+
+4
+
+Introduction
+
+historique
+
+58
+
+4
+
+Modification
+
+historique
+
+58
+
+2 bis
+
+Introduction
+
+historique
+
+60a
+
+2
+
+Modification
+
+historique
+
+60a
+
+3
+
+Abrogation
+
+historique
+
+61
+
+1,2
+
+Modification
+
+historique
+
+61
+
+1 bis,1 ter
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+69a
+
+Introduction
+
+historique
+
+72a
+
+Introduction
+
+historique
+
+72b
+
+Introduction
+
+historique
+
+72c
+
+Introduction
+
+historique
+
+72d
+
+Introduction
+
+historique
+
+63
+66
+
+2
+
+73
+
+3-5
+
+Modification
+
+historique
+
+75
+
+2
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+76a
+81
+
+3
+
+Modification
+
+historique
+
+103
+
+1
+
+Modification
+
+historique
+
+103
+
+2
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+Abrogation
+
+historique
+
+104a
 107
+
+2,3
+
+107
+
+1
+
 107a
-5
 109
+
+5
+
 111
-1
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
 122
+
 1
+
+Modification
+
+historique
+
 132
+
+1
+
+Modification
+
+historique
 
 700.11-09
 
 modif. en
 
+(RA/FAO 2001 795)
+
+ev le 01.01.2002
+
+(RA/FAO 2001 795)
+
+bloc le 05.12.2001
 EMPL :
 04.12.2001 pm 5840
 
 1er débat :
 04.12.2001 pm 6292
 
-(RA/FAO 2001 795)
-
-bloc le 05.12.2001
 2ème débat :
 05.12.2001 pm 6390, 6391,
 6394
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.01.2002
-
-(RA/FAO 2001 795)
-
 L'article 2 prévoit que la dénomination "Département des travaux publics" est remplacée dans l'ensemble de la loi par "Département des
 infrastructures" et "Département de la prévoyance sociale et des assurances" par "Département de la santé et de l'action sociale"
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-1c
-Modification
-historique
 120
-1 a-c
-Modification
-historique
+
+Alinéa(s)
+1c
+
 121
+
+1 a-c
+
+En vigueur le
 
 700.11-10
 
@@ -2918,6 +3317,15 @@ EMPL :
 
 1er débat :
 07.05.2002 am 400, 412
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
 
 (RA/FAO 2002 244)
 
@@ -2940,73 +3348,119 @@ entité cohérente bien séparée du village ou de l'agglomération principale; 
 horticole ou viticole; c) aucune nouvelle construction ne peut être admise à l'exception de dépendances de peu d'importance; les bâtiments existants
 peuvent faire l'objet de changements d'affectation et de transformations".
 Art.
+T5, C2, S3
+
 Alinéa(s)
+
+12
+
 En vigueur le
+
 Etat
 Modification
+
 historique
-T5, C2, S3
+
 1
+
 Modification
+
 historique
+
 12
+
 2
+
 Introduction
+
 historique
-12
-1
-Modification
-historique
+
 36
-1b
-Modification
-historique
-41
-1 abis
-Introduction
-historique
-41
-1,2
-Modification
-historique
-50a
-1 bis
-Introduction
-historique
-50a
-3
-Abrogation
-historique
-50a
+
 1
+
 Modification
+
 historique
-52
+
+41
+
+1b
+
+Modification
+
+historique
+
+41
+
+1 abis
+
 Introduction
+
 historique
-52a
-2
+
+50a
+
+1,2
+
+Modification
+
+historique
+
+50a
+
+1 bis
+
+Introduction
+
+historique
+
+50a
+
+3
+
 Abrogation
+
 historique
+
 52
-1,4
+
+1
+
 Modification
+
 historique
-81
+
 Introduction
+
 historique
+
+52a
+52
+
+2
+
+Abrogation
+
+historique
+
+81
+
+1,4
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
 81a
 
 700.11-11
 
 modif. en
-
-EMPL :
-04.02.2003 pm 6535
-
-1er débat :
-04.02.2003 pm 7013,
-11.02.2003 am 7047, 7059
 
 (RA/FAO 2003 156)
 
@@ -3015,6 +3469,13 @@ ev le 01.01.2004
 (RA/FAO 2003 156)
 
 bloc le 04.03.2003
+EMPL :
+04.02.2003 pm 6535
+
+1er débat :
+04.02.2003 pm 7013,
+11.02.2003 am 7047, 7059
+
 2ème débat :
 04.03.2003 pm 7222, 7228,
 7229
@@ -3026,71 +3487,130 @@ l¿intérieur et de la santé publique » est remplacée par « Le Département 
 Département de l¿agriculture, de l¿industrie et du commerce » est remplacée par « Le Département de l¿économie » à l¿article 12.La dénomination «
 Département de l¿instruction publique et des cultes » est remplacée par « Le Département de la formation et de la jeunesse » à l¿article 14a".
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-1 b,c,d
-Modification
-historique
 10
-1
-Modification
-historique
+
+Alinéa(s)
+1 b,c,d
+
 10a
-Abrogation
-historique
-14
-2
-Modification
-historique
-17
-Introduction
-historique
-17a
-2
-Modification
-historique
-56
-3
-Modification
-historique
-57
-Modification
-historique
-58
-Introduction
-historique
-59a
+
 1
+
+14
+17
+
+2
+
+En vigueur le
+
+Etat
 Modification
+
 historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+17a
+
+Introduction
+
+historique
+
+56
+
+2
+
+Modification
+
+historique
+
+57
+
+3
+
+Modification
+
+historique
+
+58
+
+Modification
+
+historique
+
+59a
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
 60
-Abrogation
-historique
+
+1
+
 60a
+61
+
 1-3
-Modification
-historique
-61
-Introduction
-historique
+
 61a
-4
-Abrogation
-historique
 61
+
+4
+
+Abrogation
+
+historique
+
+73
+
 2-5
+
 Modification
+
 historique
+
 73
+
 2 bis,4 bis
+
 Introduction
+
 historique
-73
 
 700.11-12
 
 modif. en
+
+(RA/FAO 2004 754)
+
+ev le 01.12.2004
 
 (RA/FAO 2004 754)
 
@@ -3104,72 +3624,109 @@ EMPL :
 2ème débat :
 28.09.2004 am 3969
 
-ev le 01.12.2004
-
-(RA/FAO 2004 754)
-
 Art.
 10
-10
-11
-12
-13
-14a
-57
-59
-62
-81
-81a
-121
-121
 
 Alinéa(s)
 1
-2
 
 En vigueur le
 
+Etat
+Modification
+
+historique
+
+10
+
+2
+
+Introduction
+
+historique
+
+11
+
+Abrogation
+
+historique
+
+12
+
+Abrogation
+
+historique
+
+13
+
+Abrogation
+
+historique
+
+14a
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+57
+
 1
+
+59
+62
+
 2-3
+
+Modification
+
+historique
+
+81
+
 5
+
+Introduction
+
+historique
+
+81a
+
 3
+
+Modification
+
+historique
+
+121
+
 1c
+
+Modification
+
+historique
+
+121
+
 1b
+
+Abrogation
+
+historique
 
 700.11-13
 
 modif. en
 
-Etat
-Modification
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-
 (RA/FAO 21.04.2006)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.07.2006
 
@@ -3211,16 +3768,9 @@ ev le 01.09.2006
 bloc le 23.05.2006
 EMPL :
 04.04.2006 pm 9588
+
 Art.
 47
-47a
-97
-97
-98
-99
-100
-101
-102
 
 Alinéa(s)
 1 ch.8
@@ -3232,44 +3782,77 @@ pm 9790
 pm 218
 En vigueur le
 
-3-6
-2
-
-700.11-15
-
-modif. en
+47a
 
 3ème débat :
 23.05.2006 am 408
 
 Etat
 Modification
+
+historique
+
 Introduction
+
+historique
+
+97
+
+3-6
+
 Introduction
+
+historique
+
+97
+
+2
+
 Modification
+
+historique
+
+98
+
 Abrogation
+
+historique
+
+99
+
 Abrogation
+
+historique
+
+100
+
 Abrogation
+
+historique
+
+101
+
 Abrogation
+
+historique
+
+102
+
 Abrogation
+
+historique
+
+700.11-15
+
+modif. en
+bloc le 04.07.2006
 
 (RA/FAO 25.07.2006)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2007
 
 (RA/FAO 10.10.2006)
 
-bloc le 04.07.2006
 EMPL :
 20.06.2006 am 1349
 Art.
@@ -3307,13 +3890,8 @@ En vigueur le
 
 Etat
 Modification
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Introduction
+
+historique
 
 modif. en
 
@@ -3323,31 +3901,63 @@ bloc le 05.09.2006
 
 Art.
 103
-103
-109
-114
-114
-120
-120
-136a
 
 Alinéa(s)
 2
+
+103
+
 3-6
-1-2
-1
-2
-1c
-2
+
+Introduction
 
 historique
+
+109
+
+1-2
+
+Modification
+
 historique
+
+114
+
+1
+
+Modification
+
 historique
+
+114
+
+2
+
+Abrogation
+
 historique
+
+120
+
+1c
+
+Modification
+
 historique
+
+120
+
+2
+
+Introduction
+
 historique
+
+Introduction
+
 historique
-historique
+
+136a
 
 700.11-17
 
@@ -3363,15 +3973,38 @@ bloc le 12.06.2007
 Actes liés
 Art.
 60
-61
-61a
-73
 
 Alinéa(s)
 1
+
+61
+
+Etat
+Modification
+
+historique
+
 t,2
+
+Modification
+
+historique
+
+61a
+
 3
+
+Modification
+
+historique
+
+73
+
 4
+
+Modification
+
+historique
 
 700.11-18
 
@@ -3379,18 +4012,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Modification
-Modification
-Modification
-Modification
-
 (RA/FAO 20.05.2008)
-
-historique
-historique
-historique
-historique
 
 ev le 01.01.2009
 
@@ -3400,15 +4022,38 @@ bloc le 06.05.2008
 Actes liés
 Art.
 60
-61
-61a
-73
 
 Alinéa(s)
 1
+
+61
+
+Etat
+Modification
+
+historique
+
 t,2
+
+Modification
+
+historique
+
+61a
+
 3
+
+Modification
+
+historique
+
+73
+
 4
+
+Modification
+
+historique
 
 700.11-19
 
@@ -3416,18 +4061,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Modification
-Modification
-Modification
-Modification
-
 (RA/FAO 26.01.2010)
-
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
@@ -3482,6 +4116,7 @@ lien vers acte en vigueur
 
 Loi sur l'aménagement du territoire et les constructions (LATC)
 du 04.12.1985
+
 T9
 Comm. A : R 2004 754
 
@@ -3499,34 +4134,35 @@ Art. 8
 
 lien vers article
 
-Comm. A : Décret du 20.05.1987 portant adoption du plan directeur cantonal ( RSV 701.412)
+Comm. A : Décret du 20.05.1987 portant adoption du plan directeur cantonal (RSV 701.412)
 
 Art. 18 lien vers article
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 29 lien vers article
-Comm. A : Décret du 20.05.1987 portant adoption du plan directeur cantonal ( RSV 701.412)
+Comm. A : Décret du 20.05.1987 portant adoption du plan directeur cantonal (RSV 701.412)
 
 Art. 45 lien vers article
 Comm. A : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
 
 Art. 49 lien vers article
 Comm. A : Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
-Comm. B : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. B : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 50 lien vers article
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 51 lien vers article
-Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
+Comm. A : Loi du 29.11.1961 sur les améliorations foncières (RSV 913.11)
 
 Art. 54 lien vers article
+
 Comm. A : Loi fédérale du 04.10.1991 sur les forêts (RS 921.0), Ordonnance du 30.11.1992 sur les forêts
-(RS 921.01), Loi forestière du 19.06.1996 ( RSV 921.01) et Règlement du 08.03.2006
-d'application de la loi forestière du 19.06.1996 ( RSV 921.01.1)
+(RS 921.01), Loi forestière du 08.05.2012 (RSV 921.01) et Règlement du 08.03.2006 d'application
+de la loi forestière du 19.06.1996 (RSV 921.01.1)
 
 Art. 55 lien vers article
-Comm. A : Loi du 29.11.1961 sur les améliorations foncières ( RSV 913.11)
+Comm. A : Loi du 29.11.1961 sur les améliorations foncières (RSV 913.11)
 
 Art. 60 lien vers article
 Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
@@ -3539,10 +4175,10 @@ Comm. A : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 
 
 Art. 76 lien vers article
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-Comm. B : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. B : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 76a lien vers article
-Comm. A : Loi du 25.11.1974 sur l'expropriation ( RSV 710.01)
+Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
 
 Art. 81a lien vers article
 Comm. A : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
@@ -3550,50 +4186,49 @@ Comm. A : Loi du 10.12.1969 sur la protection de la nature, des monuments et des
 Art. 88 lien vers article
 Comm. A : Arrêté du 22.07.1947 relatif à la création d’un fonds destiné à faciliter par l’octroi de subsides à des
 communes ou à des particuliers des solutions satisfaisantes au regard de l’esthétique des
-constructions ( RSV 705.33.1)
+constructions (RSV 705.33.1)
 
 Art. 90 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
+les constructions (RSV 700.11.1)
 
 Art. 95 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
+les constructions (RSV 700.11.1)
 
 Art. 103 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
+les constructions (RSV 700.11.1)
 
 Art. 105 lien vers article
-Comm. A : Voir la loi du 18.11.1969 sur les contraventions ( RSV 312.11) et le Code pénal suisse du
-21.12.1937 (RS 311.0)
+Comm. A : Voir notamment l'art. 130 al.2 de la présente loi et le Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 108 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
+les constructions (RSV 700.11.1)
 
 Art. 111 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
+les constructions (RSV 700.11.1)
 
 Art. 120 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
+les constructions (RSV 700.11.1)
 
 Art. 122 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
+les constructions (RSV 700.11.1)
 
 Art. 128 lien vers article
 Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
 
 Art. 129 lien vers article
 Comm. A : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire et
-les constructions ( RSV 700.11.1)
+les constructions (RSV 700.11.1)
 
 Art. 130 lien vers article
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 Comm. B : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 132 lien vers article
-Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. A : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
