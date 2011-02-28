@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20110101-fr-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20110301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ obligatoire des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er janvier 2011)
+du 29 septembre 1995 (Etat le 1er mars 2011)
 
 Le Département fédéral de l’intérieur,
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 71, al. 4, 75, 77, al. 4 et
@@ -318,9 +318,7 @@ mesures physiques:
 5. hydrothérapie,
 6. massages musculaires et des tissus conjonctifs. 18
 
-1bis
-
-Les mesures visées à l’al 1, let. b, ch. 1, 3 à 5, 7 et 9 peuvent être appliquées
+1bis Les mesures visées à l’al 1, let. b, ch. 1, 3 à 5, 7 et 9 peuvent être appliquées
 individuellement ou en groupes. 19
 
 16
@@ -2822,52 +2820,48 @@ Assurance-maladie
 
 Section 4148 Quote-part des médicaments
 Art. 38a149
-1 La quote-part s’élève à 20 % des coûts qui dépassent la franchise pour:150
+1 La quote-part s’élève à 20 % des coûts dépassant la franchise pour les médica-
 
-a.151 les préparations originales, lorsque les génériques avec lesquels elles sont
-interchangeables figurent dans la liste des spécialités et ont des prix maximum (art. 67, al. 1bis, OAMal) inférieurs d’au moins 20 % à celui de la préparation originale correspondante;
-b.
+ments dont le prix maximal dépasse de plus de 20 % la moyenne des prix maximaux
+du tiers le plus avantageux de tous les médicaments contenant la même substance
+active et figurant sur la liste des spécialités.
+2 Le calcul de la moyenne du tiers le plus avantageux est déterminé par le prix
 
-les préparations co-marketing au sens de l’art. 2, let. c, de l’ordonnance de
-l’Institut suisse des produits thérapeutiques du 9 novembre 2001 sur l’autorisation simplifiée et l’annonce obligatoire des médicaments (OASMéd)152
-correspondant aux préparations originales selon la let. a.
+maximum de l’emballage qui réalise le chiffre d’affaires le plus élevé par dosage
+d’une forme commerciale de tous les médicaments contenant la même substance
+active et inscrits sur la liste des spécialités. Les emballages qui n’engendrent aucun
+chiffre d’affaires sur une période de trois mois consécutifs avant la détermination du
+tiers moyen le plus avantageux de ces médicaments ne sont pas pris en compte.
+3 La détermination de la moyenne du tiers le plus avantageux a lieu le 1er novembre
+ou lors de l’inscription du premier générique sur la liste des spécialités.
+4 Si, pour une préparation originale ou un médicament en co-marketing, le titulaire
 
-2 Lorsque le médecin ou le chiropraticien exige, pour des raisons médicales, expres-
+de l’autorisation abaisse en une fois, après l’échéance du brevet, le prix de fabrique
+au niveau du prix du générique au sens de l’art. 65c, al. 2, OAMal, une quote-part de
+10 % des coûts supérieurs à la franchise s’applique à ce médicament durant les
+24 premiers mois à compter de la baisse du prix.
+5 L’al. 1 n’est pas applicable lorsque le médecin ou le chiropracticien exige expres-
 
-sément, une préparation originale, l’al. 1 n’est pas applicable.153
-3 Le médecin ou le chiropraticien informe le patient lorsqu’au moins un générique
+sément, pour des raisons médicales, une préparation originale.
+6 Le médecin ou le chiropracticien informe le patient lorsqu’au moins un générique
 
-interchangeable avec la préparation originale figure dans la liste des spécialités.154
+interchangeable avec la préparation originale figure dans la liste des spécialités.
 
 Titre 2
 Conditions du droit de fournir des prestations
-155
+150
 Chapitre 1 …
 Art. 39
 
 148
-149
-150
-151
-152
-
-153
-154
-155
-
-42
 
 Introduite par le ch. I de l’O du DFI du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2006 23).
-Voir la disp. fin. mod. 12.12.2005, à la fin du présent texte.
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2005 (RO 2006 21).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2005 (RO 2006 21).
-[RO 2001 3469. RO 2006 3623 art. 43]. Voir actuellement l’O de l’Institut suisse des
-produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et
-l’autorisation de médicaments sur annonce (RS 812.212.23).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2005 (RO 2006 21).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2005 (RO 2006 21).
-Abrogé par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
+149 Nouvelle teneur selon le ch. I de l’O du DFI du 2 fév. 2011, en vigueur depuis le
+1er mars 2011 (RO 2011 657). Voir les disp. trans. de cette mod. à la fin du présent texte.
+150 Abrogé par le ch. I de l’O du DFI du 2 juillet 2002 (RO 2002 3013).
+
+42
 
 Prestations de l’assurance des soins
 
@@ -2877,12 +2871,12 @@ Chapitre 2
 
 Ecoles de chiropratique
 
-Art. 40156
+Art. 40151
 Les écoles de chiropratique reconnues au sens de l’art. 44, al. 1, let. a, OAMal sont
 précisées à l’art. 1 de l’ordonnance du DFI du 20 août 2007 sur les filières d’études
-de chiropratique reconnues offertes par des hautes écoles universitaires étrangères157.
+de chiropratique reconnues offertes par des hautes écoles universitaires étrangères152.
 
-Chapitre 3158 …
+Chapitre 3153 …
 Art. 41
 
 Chapitre 4
@@ -2907,21 +2901,21 @@ nue par l’Association suisse des chefs de laboratoire d’analyses médicales 
 la formation postgraduée en hématologie, chimie clinique, immunologie clinique ou
 microbiologie médicale. Le Département fédéral de l’intérieur détermine l’équivalence d’une formation postgraduée qui ne correspond pas à la réglementation de la
 FAMH.
-4 …159
+4 …154
 
-156
+151
 
 Nouvelle teneur selon l’art. 2 de l’O du DFI du 20 août 2007 sur les filières d’études de
 chiropratique reconnues offertes par des hautes écoles universitaires étrangères
 (RO 2007 4085).
-157 RS 811.115.4
-158 Abrogé par le ch. I de l’O du DFI du 29 juin 1999 (RO 1999 2517).
-159 Abrogé par le ch. I de l’O du DFI du 4 avril 2007 (RO 2007 1367).
+152 RS 811.115.4
+153 Abrogé par le ch. I de l’O du DFI du 29 juin 1999 (RO 1999 2517).
+154 Abrogé par le ch. I de l’O du DFI du 4 avril 2007 (RO 2007 1367).
 
 43
 
 832.112.31
-Art. 43160
+Art. 43155
 
 Assurance-maladie
 
@@ -2939,13 +2933,13 @@ conformément aux conditions fixées à l’art. 42, al. 3;
 
 b.
 
-disposant, pour lesdites analyses, d’une autorisation de l’OFSP pour effectuer des analyses génétiques humaines.161
+disposant, pour lesdites analyses, d’une autorisation de l’OFSP pour effectuer des analyses génétiques humaines.156
 
 2 Certaines analyses figurant dans le chapitre Génétique de la liste des analyses peu-
 
 vent aussi être effectuées dans des laboratoires dont le chef peut justifier d’une formation postgraduée reconnue par la FAMH ou considérée comme équivalente par le
 Département fédéral de l’intérieur, et comprenant la génétique médicale. Les exigences relatives à la formation postgraduée sont définies dans la liste des analyses pour
-chaque analyse (suffixe).162
+chaque analyse (suffixe).157
 
 Titre 3
 
@@ -2957,36 +2951,36 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-160
+155
 
+156
+157
+158
+159
+160
 161
-162
-163
-164
-165
-166
 
 44
 
 a.
 
-l’ordonnance 2 du DFI du 16 février 1965163 sur l’assurance-maladie fixant
+l’ordonnance 2 du DFI du 16 février 1965158 sur l’assurance-maladie fixant
 les contributions des assureurs aux frais de diagnostic et de traitement de la
 tuberculose;
 
 b.
 
-l’ordonnance 3 du DFI du 5 mai 1965164 sur l’assurance-maladie concernant
+l’ordonnance 3 du DFI du 5 mai 1965159 sur l’assurance-maladie concernant
 l’exercice du droit aux subsides fédéraux pour soins médicaux et pharmaceutiques des invalides;
 
 c.
 
-l’ordonnance 4 du DFI du 30 juillet 1965165 sur l’assurance-maladie concernant la reconnaissance et la surveillance des préventoriums admis à recevoir
+l’ordonnance 4 du DFI du 30 juillet 1965160 sur l’assurance-maladie concernant la reconnaissance et la surveillance des préventoriums admis à recevoir
 des assurés mineurs;
 
 d.
 
-l’ordonnance 6 du DFI du 10 décembre 1965166 sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
+l’ordonnance 6 du DFI du 10 décembre 1965161 sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 nov. 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 5283). Voir aussi les disp. fin. de cette modification, à la fin
@@ -3004,51 +2998,51 @@ Prestations de l’assurance des soins
 
 e.
 
-l’ordonnance 7 du DFI du 13 décembre 1965167 sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge
+l’ordonnance 7 du DFI du 13 décembre 1965162 sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge
 par les caisses-maladie reconnues;
 
 f.
 
-l’ordonnance 8 du DFI du 20 décembre 1985168 sur l’assurance-maladie concernant les traitements psychothérapeutiques à la charge des caisses-maladie
+l’ordonnance 8 du DFI du 20 décembre 1985163 sur l’assurance-maladie concernant les traitements psychothérapeutiques à la charge des caisses-maladie
 reconnues;
 
 g.
 
-l’ordonnance 9 du DFI du 18 décembre 1990169 sur l’assurance-maladie concernant certaines mesures diagnostiques ou thérapeutiques à la charge des
+l’ordonnance 9 du DFI du 18 décembre 1990164 sur l’assurance-maladie concernant certaines mesures diagnostiques ou thérapeutiques à la charge des
 caisses-maladie reconnues;
 
 h.
 
-l’ordonnance 10 du DFI du 19 novembre 1968170 sur l’assurance-maladie
+l’ordonnance 10 du DFI du 19 novembre 1968165 sur l’assurance-maladie
 concernant l’admission des médicaments sur la liste des spécialités;
 
 i.
 
-l’ordonnance du DFI du 28 décembre 1989171 sur les médicaments obligatoirement pris en charge par les caisses-maladie reconnues;
+l’ordonnance du DFI du 28 décembre 1989166 sur les médicaments obligatoirement pris en charge par les caisses-maladie reconnues;
 
 k.
 
-l’ordonnance du DFI du 23 décembre 1988172 sur les analyses obligatoirement prises en charge par les caisses-maladie reconnues.
+l’ordonnance du DFI du 23 décembre 1988167 sur les analyses obligatoirement prises en charge par les caisses-maladie reconnues.
 
-Art. 45173
+Art. 45168
 Art. 46
 
-Entrée en vigueur174
+Entrée en vigueur169
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1996.
-2 …175
-3 …176
+2 …170
+3 …171
 
+162
+163
+164
+165
+166
 167
 168
 169
 170
 171
-172
-173
-174
-175
-176
 
 [RO 1965 1213, 1968 838, 1971 1258, 1986 1487 ch. II, 1988 2012, 1993 349,
 1995 890]
@@ -3069,7 +3063,7 @@ Abrogé par le ch. I de l’O du DFI du 26 fév. 1996 (RO 1996 1232).
 
 Assurance-maladie
 
-Disposition finale de la modification du 17 novembre 2003177
+Disposition finale de la modification du 17 novembre 2003172
 Les laboratoires dont le chef a achevé une formation postgraduée reconnue par la
 FAMH, mais ne comprenant pas la génétique médicale, et qui, avant l’entrée en
 vigueur de la présente modification d’ordonnance, effectuaient déjà des analyses
@@ -3077,46 +3071,41 @@ visées à l’art. 43, al. 2, peuvent continuer à pratiquer ces analyses à co
 FAMH ait décerné au chef de laboratoire une attestation confirmant son expérience
 en génétique médicale, conformément au point 8.4 des dispositions transitoires du
 règlement et du programme de formation postgraduée pour spécialiste FAMH en
-analyses de laboratoire médical dans sa version du 1er mars 2001 (complément «diagnostic ADN/ARN»)178.
+analyses de laboratoire médical dans sa version du 1er mars 2001 (complément «diagnostic ADN/ARN»)173.
 
-Disposition finale de la modification du 12 décembre 2005179
-Les assureurs appliquent la réglementation prévue à l’art. 38a d’ici au 1er avril 2006.
-
-Dispositions finales de la modification du 3 juillet 2006180
+Dispositions finales de la modification du 3 juillet 2006174
 1 Du 1er juillet 2006 au 30 septembre 2006, la prise en charge de la tomographie par
 émissions de positron (TEP) est régie par l’annexe 1, ch. 9.2 dans sa teneur du
-9 novembre 2005181.182
-2 Les art. 2 et 3 dans leur teneur du 29 septembre 1995183 s’appliquent aux traite-
+9 novembre 2005175.176
+2 Les art. 2 et 3 dans leur teneur du 29 septembre 1995177 s’appliquent aux traite-
 
 ments psychothérapeutiques commencés avant l’entrée en vigueur de la présente
-modification184.
+modification178.
 
-Dispositions finales de la modification du 4 avril 2007185
+Dispositions finales de la modification du 4 avril 2007179
 1 Les chefs de laboratoire qui ne répondent pas aux exigences de l’art. 42, al. 3, et
 
 qui ont été autorisés en vertu du droit antérieur à effectuer certaines analyses spéciales restent autorisés à le faire après l’entrée en vigueur de la modification du 4 avril
-2007186.
+2007180.
 2 Les demandes d’autorisation pendantes au moment de l’entrée en vigueur de la
 
 modification du 4 avril 2007 sont examinées conformément au droit antérieur.
 
+172
+173
+174
+175
+176
 177
 178
 179
 180
-181
-182
-183
-184
-185
-186
 
 46
 
 RO 2003 5283
 Non publié au RO. Ce règlement peut être consulté à l’Office fédéral des assurances
 sociales, Effingerstrasse 20, 3003 Berne.
-RO 2006 21
 RO 2006 2957
 RO 2006 23
 En vigueur depuis le 1er juillet 2006.
@@ -3129,7 +3118,7 @@ Prestations de l’assurance des soins
 
 832.112.31
 
-Dispositions transitoires de la modification du 19 septembre 2007187
+Dispositions transitoires de la modification du 19 septembre 2007181
 1 L’OFSP réexamine les prix de fabrique des préparations originales inscrites dans la
 
 liste des spécialités entre le 1er janvier 1993 et le 31 décembre 2002 et ceux des
@@ -3171,7 +3160,7 @@ let. b, au 1er janvier 2009.
 
 adapte également les prix des génériques interchangeables conformément aux dispositions en vigueur.
 
-187
+181
 
 RO 2007 4443
 
@@ -3181,7 +3170,7 @@ RO 2007 4443
 
 Assurance-maladie
 
-Dispositions transitoires de la modification du 30 juin 2010188
+Dispositions transitoires de la modification du 30 juin 2010182
 1 Le premier réexamen selon les années définies à l’art. 35b, al. 1, a lieu en 2012.
 2 L’OFSP réexamine en 2010 les prix de fabrique des préparations originales admi-
 
@@ -3196,16 +3185,26 @@ prix prend effet, pour l’une, le 1er novembre 2010, pour l’autre, le 1er nov
 spécialités en 2007 et en 2008, l’art. 35c, al. 6, ne s’applique pas au remboursement
 de l’excédent des recettes.
 
-188
+Dispositions transitoires de la modification du 2 février 2011183
+1 En dérogation à l’art. 38a, al. 3, la détermination de la moyenne du tiers le plus
+avantageux a lieu le 1er juillet en 2011 et le 1er janvier et le 1er novembre en 2012.
+2 A partir du 1er juillet 2011, la quote-part prévue à l’art. 38a, al. 1, s’applique aux
+
+préparations originales et aux médicaments en co-marketing, dont le prix de fabrique, après l’échéance du brevet, a été abaissé en une fois avant le 1er juillet 2009, au
+niveau du prix des génériques au moment de l’expiration du brevet.
+
+182
+183
 
 48
 
 RO 2010 3249
+RO 2011 657
 
 Prestations de l’assurance des soins
 
 832.112.31
-Annexe 1189
+Annexe 1184
 (art. 1)
 
 Prise en charge par l’assurance obligatoire
@@ -3215,7 +3214,7 @@ La présente annexe se fonde sur l’art. 1 de l’ordonnance sur les prestation
 l’assurance des soins. Elle ne contient pas une énumération exhaustive des prestations fournies par les médecins, à la charge ou non de l’assurance-maladie. Elle
 indique:
 
-189
+184
 
 –
 
@@ -3416,7 +3415,7 @@ de l’adiposité
 Oui
 Oui
 
-190
+185
 
 Conditions
 
@@ -3428,7 +3427,7 @@ Pose de l’indication, réalisation, assurance de la qualité et contrôle de s
 comme prévu dans le document «Richtlinien zur operativen Behandlung von
 Übergewicht» du «Swiss Study Group
 for Morbid Obesity» (SMOB) en date du
-9.11.2010190.
+9.11.2010185.
 Réalisation dans des centres qui, de par
 leur organisation et leur personnel, sont
 en mesure de respecter les directives du
@@ -3501,9 +3500,9 @@ donneur, y compris le traitement des
 complications éventuelles ainsi que les
 prestations visées à l’art. 14, al. 1 et 2,
 de la loi fédérale du 8 octobre 2004 sur
-la transplantation191 et à l’art. 12 de
+la transplantation186 et à l’art. 12 de
 l’ordonnance du 16 mars 2007 sur la
-transplantation192.
+transplantation187.
 La responsabilité de l’assureur du
 receveur en cas de décès éventuel du
 donneur est exclue.
@@ -3526,8 +3525,8 @@ Transplantation
 Non
 cœur-poumon
 
-191
-192
+186
+187
 
 52
 
@@ -4370,7 +4369,7 @@ Non
 Greffe de cellules
 souches hématopoïétiques
 
-193
+188
 
 60
 
@@ -4388,7 +4387,7 @@ cellulaire (FACT) «FACT-JACIE
 International Standards for Cellular
 Therapy Product Collection, Processing
 and Administration», 4e édition,
-d’octobre 2008193.
+d’octobre 2008188.
 Les frais de l’opération du donneur sont
 également à la charge de l’assureur du
 receveur, y compris le traitement des
@@ -6672,7 +6671,7 @@ Glucose (FDG):
 1. Dans des centres qui satisfont aux
 directives administratives du
 20 juin 2008 de la Société suisse de
-médecine nucléaire (SSMN)194.
+médecine nucléaire (SSMN)189.
 2. Pour les indications suivantes:
 a. en cardiologie:
 – comme mesure préopératoire
@@ -6680,7 +6679,7 @@ avant une transplantation cardiaque;
 b. en oncologie:
 – selon les directives cliniques de
 la SSMN du 7 avril 2008 pour
-TEP au FDG195.
+TEP au FDG190.
 Non
 Au moyen de F-2-Fluoro-DeoxyGlucose (FDG), pour les indications
 suivantes:
@@ -6699,8 +6698,8 @@ b. en neurologie:
 Avec d’autres isotopes que le
 F-2-Fluoro-Deoxy-Glucose (FDG)
 
-194
-195
+189
+190
 
 1.1.1999
 1.1.1994/
@@ -7134,12 +7133,12 @@ médecin-conseil.
 Prestations de l’assurance des soins
 
 832.112.31
-Annexe 2196
+Annexe 2191
 (art. 20a)
 
 Liste des moyens et appareils (LiMA)
 
-196
+191
 
 Non publiée dans le RO (art. 20a) (voir RO 2009 2821 6083, 2010 2755 5837). L’annexe
 et les modifications peuvent être consultées sur le site Internet de l’office fédéral
@@ -7152,12 +7151,12 @@ www.ofsp.admin.ch > Thèmes > Assurance-maladie > Tarifs et prix.
 
 Assurance-maladie
 
-Annexe 3197
+Annexe 3192
 (art. 28)
 
 Liste des analyses
 
-197
+192
 
 90
 
@@ -7168,12 +7167,12 @@ www.ofsp.admin.ch > Thèmes > Assurance-maladie > Tarifs et prix.
 Prestations de l’assurance des soins
 
 832.112.31
-Annexe 4198
+Annexe 4193
 (art. 29)
 
 Liste des médicaments avec tarif
 
-198
+193
 
 Non publiée dans le RO (voir RO 2005 2875). L’annexe et les modifications peuvent être
 consultées auprès de l’office fédéral de la santé publique (OFSP) à l’adresse internet
