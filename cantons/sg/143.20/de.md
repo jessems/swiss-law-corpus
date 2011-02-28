@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.20"
 title: "Verordnung über den Staatsdienst"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/80374/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/80375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16245"
 format: "pdf"
 ---
@@ -749,7 +749,7 @@ Leiter Amt für Raumentwicklung und Geoinformation
 
 Sicherheits- und Justizdepartement 36
 Polizeikommandant
-Leiter Ausländeramt
+Leiter Migrationsamt
 Leiter Strassenverkehrs- und Schifffahrtsamt
 Leiter Amt für Justizvollzug
 Erster Staatsanwalt, Leitende Staatsanwälte und Leitender Jugendanwalt
@@ -814,8 +814,8 @@ Leiter Rechtsdienst
 Leiter Straf- und Massnahmenvollzug
 Leiter Strafanstalt Saxerriet
 Leiter Massnahmenzentrum Bitzi
-Stellvertretender Leiter Ausländeramt
-Leiter Abteilung Asyl Ausländeramt
+Stellvertretender Leiter Migrationsamt
+Leiter Abteilung Asyl Migrationsamt
 Polizeiunteroffiziere und Polizeibeamte
 
 Strassenverkehrs- und Schifffahrtsamt
@@ -1133,7 +1133,9 @@ III. Nachtrags zum GeschR vom 11. November 2003, nGS 38-91 (sGS
 Abschnitt II Ziff. 2 des VI. Anhangs zum GeschR vom 30. Oktober 2007,
 nGS 42-101 (sGS 141.3); VI. Nachtrag vom 4. Dezember 2007, nGS 43-2;
 Abschnitt III des VII. Nachtrags zum GeschR vom 25. August 2009, nGS 44100 (sGS 141.3); Art. 40 StPV vom 23. November 2010, nGS 46-46 (sGS
-962.11).
+962.11); Abschnitt II Ziff. 3 des Nachtrags zur V zur Bundesgesetzgebung
+über die Ausländerinnen und Ausländer vom 11. Januar 2011, nGS 46-60
+(sGS 453.51).
 2 sGS 140.1.
 3 Fassung gemäss III. Nachtrag.
 4 Fassung gemäss V. Nachtrag.
@@ -1141,9 +1143,9 @@ Abschnitt III des VII. Nachtrags zum GeschR vom 25. August 2009, nGS 44100 (sGS 
 6 sGS 143.2.
 7 Fassung gemäss II. Nachtrag.
 8 Fassung gemäss Nachtrag.
+
 9 Fassung gemäss II. Nachtrag.
 10 Aufgehoben durch II. Nachtrag.
-
 11 Aufgehoben durch II. Nachtrag.
 12 Fassung gemäss IV. Nachtrag.
 13 Aufgehoben durch V. Nachtrag.
@@ -1169,10 +1171,12 @@ Abschnitt III des VII. Nachtrags zum GeschR vom 25. August 2009, nGS 44100 (sGS 
 32 Vgl. Art. 28 AZV, sGS 143.22.
 33 nGS 39-102
 34 nGS 40-50
-35 Geändert durch StPV, sGS 962.11.
+35 Geändert durch StPV, sGS 962.11; Nachtrag zur V zur
+Bundesgesetzgebung über die Ausländerinnen und Ausländer, sGS 453.51.
 36 Geändert durch StPV, sGS 962.11.
 37 Art. 18 PG, sGS 451.1.
-38 Geändert durch VII. Nachtrag zum GeschR.
+38 Geändert durch VII. Nachtrag zum GeschR; Nachtrag zur V zur
+Bundesegesetzgebung über die Ausländerinnen und Ausländer, nGS 453.51.
 39 Art. 14 StP, sGS 962.1; geändert durch StPV, sGS 962.11..
 40 Art. 33 Abs. 1 lit. b GerG, sGS 941.1.
 41 Geändert durch VI. Nachtrag zum GeschR.
