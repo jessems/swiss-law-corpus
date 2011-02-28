@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.352"
 title: "Verordnung über die Laufbahnentscheide an der Volksschule"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/5696/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/5697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Laufbahnentscheide an der Volksschule
 (Promotionsverordnung)
-Vom 19. August 2009 (Stand 1. August 2010)
+Vom 19. August 2009 (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 13a des Schulgesetzes vom 17. März 1981 1),
@@ -32,8 +32,7 @@ Einschulungsklasse sowie eines jeden Schuljahrs der übrigen Angebote für Kinde
 und Jugendliche mit besonderen schulischen Bedürfnissen einen Lernbericht aus.
 2
 Der Lernbericht enthält eine in Worte gefasste Gesamtbeurteilung über die
-Leistungsentwicklung sowie über Stärken und Schwächen in der Sach-, Selbst- und
-Sozialkompetenz.
+Leistungsentwicklung sowie über Stärken und Schwächen in der Sachkompetenz. 2)
 § 2
 b) Zeugnis
 1
@@ -45,8 +44,10 @@ Noten. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenü
 Leistungen.
 
 1)
+2)
 
 SAR 401.100
+Fassung vom 22. Dezember 2010, in Kraft seit 1. März 2011 (AGS 2011/1-4)
 
 AGS 2010 S. 43
 
@@ -60,8 +61,8 @@ Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler am End
 jedes ersten Schulhalbjahrs einen Zwischenbericht aus. Auf ausdrücklichen Wunsch
 der Schülerin, des Schülers oder der Eltern oder wenn bedeutende Veränderungen in
 der Sach-, Sozial- oder Selbstkompetenz der Schülerin beziehungsweise des
-Schülers zu verzeichnen sind, stellt die verantwortliche Lehrperson nebst dem
-Zeugnis auch am Ende des Schuljahrs einen solchen Bericht aus.
+Schülers zu verzeichnen sind, stellt die verantwortliche Lehrperson auch am Ende
+des Schuljahrs einen solchen Bericht aus. 1)
 2
 Der Zwischenbericht enthält eine in Worte gefasste Gesamtbeurteilung über die
 Leistungsentwicklung sowie über Stärken und Schwächen in der Selbst- und
@@ -73,8 +74,8 @@ Schülern, die einen Lernbericht erhalten, erfolgt die Beurteilung der Sachkompe
 in Worten.
 3
 Zwischenberichte sind nicht beschwerdefähig.
-§ 4
 Form der Beurteilungsdokumente
+§ 4
 Das Departement Bildung, Kultur und Sport macht verbindliche Vorgaben zur
 Form der Beurteilungsdokumente, insbesondere des Zeugnisses, der Lern- und
 Zwischenberichte, der Förderplanung und der Festlegung individueller Lernziele.
@@ -103,7 +104,11 @@ Schülerinnen und Schüler können Dokumente, die ihren Lernprozess aus ihrer
 Sicht nachzeichnen, in ihr Beurteilungsdossier geben.
 1
 
+1)
+
 2
+
+Fassung vom 22. Dezember 2010, in Kraft seit 1. März 2011 (AGS 2011/1-4)
 
 421.352
 § 6
@@ -259,9 +264,8 @@ Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
 3
 Wer keine Empfehlung für den gewünschten Schultyp erhält, hat die Möglichkeit,
 sich nach Massgabe einer Prüfung gemäss § 1 Abs. 1 und § 2 Abs. 1 der Verordnung
-über die Übertrittsprüfungen in die Sekundar- und Bezirksschule
-(Übertrittsprüfungsverordnung) vom 17. November 2004 1) für den jeweiligen
-Schultyp an der Oberstufe zu qualifizieren.
+über die Übertrittsprüfungen in die Sekundar- und Bezirksschule (Übertrittsprüfungsverordnung) vom 17. November 2004 1) für den jeweiligen Schultyp an der
+Oberstufe zu qualifizieren.
 1
 
 1)
@@ -289,8 +293,6 @@ Wer nach der Repetition derselben Klasse die Promotionsvoraussetzungen erneut
 nicht erfüllt, wird demjenigen schulischen Angebot für Kinder und Jugendliche mit
 besonderen Bedürfnissen zugewiesen, das den vorhandenen Fähigkeiten und dem
 Leistungsvermögen entspricht.
-§ 16
-
 Übertritt an die Sekundarschule
 a) Empfehlung
 1
@@ -311,6 +313,8 @@ Klasse der Realschule entspricht. Die Schulpflege kann den unmittelbaren Übertr
 in die nächsthöhere Klasse gestatten, wenn das Beurteilungsdossier eine
 ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers
 ausweist.
+§ 16
+
 § 17
 b) Verfahren
 Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein
@@ -321,8 +325,7 @@ Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
 über den prüfungsfreien Übertritt.
 3
 Im Lauf der 1. und 3. Klasse der Realschule besteht überdies die Möglichkeit, sich
-nach Massgabe einer Prüfung gemäss § 2 Abs. 2 und § 6 der
-Übertrittsprüfungsverordnung für den jeweiligen Schultyp zu qualifizieren.
+nach Massgabe einer Prüfung gemäss § 2 Abs. 2 und § 6 der Übertrittsprüfungsverordnung für den jeweiligen Schultyp zu qualifizieren.
 1
 
 6
@@ -348,8 +351,6 @@ Wer am Ende der 1. Klasse die Promotionsvoraussetzungen nicht erfüllt, wird der
 Wer nach Repetition der 2. oder 3. Klasse die Promotionsvoraussetzungen erneut
 nicht erfüllt, wird derjenigen Klasse der Realschule zugewiesen, die an die
 absolvierte Klasse anschliesst.
-§ 19
-
 Übertritt an die Bezirksschule
 a) Empfehlung
 1
@@ -371,6 +372,8 @@ Klasse der Sekundarschule entspricht. Die Schulpflege kann den unmittelbaren
 ausserordentliche Leistungsentwicklung der Schülerin beziehungsweise des Schülers
 ausweist.
 
+§ 19
+
 § 20
 b) Verfahren
 Auf Gesuch der Eltern findet spätestens im Zeitraum Februar bis April ein
@@ -381,8 +384,7 @@ Kommt keine Einigung über die Zuweisung zustande, entscheidet die Schulpflege
 über den prüfungsfreien Übertritt.
 3
 Im Lauf der 1. und 3. Klasse der Sekundarschule besteht überdies die Möglichkeit,
-sich nach Massgabe einer Prüfung gemäss § 2 Abs. 2 und § 6 der
-Übertrittsprüfungsverordnung für die Bezirksschule zu qualifizieren.
+sich nach Massgabe einer Prüfung gemäss § 2 Abs. 2 und § 6 der Übertrittsprüfungsverordnung für die Bezirksschule zu qualifizieren.
 1
 
 7
@@ -428,14 +430,13 @@ Bedürfnissen.
 3
 Kommt keine Einigung zustande, entscheidet die Schulpflege auf Antrag der
 verantwortlichen Lehrperson.
-§ 23
-
 Promotion und Übertritte
 a) Einschulungsklasse
 1
 Wer gemäss Lernbericht nach zwei Jahren das Lernziel der 1. Klasse der
 Primarschule nach Lehrplan erreicht hat, wird aus der Einschulungsklasse in die
 2. Klasse der Primarschule befördert.
+§ 23
 
 8
 
@@ -447,14 +448,17 @@ In der Kleinklasse wird am Ende des Schuljahrs zusätzlich zum Lernbericht
 gemäss § 2 ein Zeugnis erstellt, wenn die Beurteilung für die Zuweisung in eine
 Regelklasse spricht oder die Zuweisung in eine Regelklasse zwischen Eltern und
 Lehrperson strittig ist.
+1bis
+In Fächern, in denen das Lernziel nach Lehrplan erreicht wird, setzen die
+betreffenden Lehrpersonen eine Note im Lernbericht. 1)
 2
 Innerhalb der Kleinklasse gibt es weder eine Beförderung noch eine
 Rückversetzung.
 3
 Im Zeitraum Mitte März bis April überprüft die verantwortliche Kleinklassenlehrperson den Übertritt in eine entsprechende Regelklasse. Sie stellt Antrag
 an die Schulpflege, welche nach Anhörung der Eltern entscheidet.
-§ 25
 c) Integrative Schulung
+§ 25
 Für Schülerinnen und Schüler, die mit heilpädagogischer Unterstützung in
 Regelklassen unterrichtet werden, sind in den Fächern, in denen sie die Lernziele
 nach Lehrplan nicht erreichen können, mindestens für die Dauer der unterstützenden
@@ -483,29 +487,33 @@ individuelle Lernziele festzusetzen.
 Im Übrigen gilt § 25 sinngemäss.
 1
 
-§ 27
 e) Therapie von Lernschwierigkeiten
+§ 27
 Bei Schülerinnen und Schülern, die in einer vom Kanton anerkannten Therapie von
 Lernschwierigkeiten stehen, kann auf Verlangen der Eltern die Benotung in
 einzelnen Fächern ausgesetzt werden.
-2
-Der Leistungsstand in den betreffenden Fächern und der Behandlungsfortschritt in
-der Therapie von Lernschwierigkeiten sind in einem dem Zeugnis beiliegenden
-Lernbericht darzustellen, der von der verantwortlichen Lehrperson und der
-Fachperson für die individuelle Förderung gemeinsam verfasst wird.
+
 1
+
+1)
+
+Eingefügt am 22. Dezember 2010, in Kraft seit 1. März 2011 (AGS 2011/1-4)
 
 9
 
 421.352
-3
+2
 
+Der Leistungsstand in den betreffenden Fächern und der Behandlungsfortschritt in
+der Therapie von Lernschwierigkeiten sind in einem dem Zeugnis beiliegenden
+Lernbericht darzustellen, der von der verantwortlichen Lehrperson und der
+Fachperson für die individuelle Förderung gemeinsam verfasst wird.
+3
 Die Schulpflege entscheidet in diesen Fällen unabhängig vom Notendurchschnitt
 auf Antrag der verantwortlichen Lehrperson über die Promotion. Die Lehrperson hat
 dem Antrag das Zeugnis und den Lernbericht beizulegen.
-
-§ 28
 f) Schülerinnen und Schüler mit besonderen Begabungen
+§ 28
 Für Schülerinnen und Schüler mit besonderen Begabungen, die ein Angebot
 gemäss den §§ 21, 22 oder 24 der Verordnung über die Förderung von Kindern und
 Jugendlichen mit besonderen schulischen Bedürfnissen vom 28. Juni 2000 1)
@@ -528,6 +536,14 @@ Lernbericht.
 Dasselbe gilt für sonderschulbedürftige Schülerinnen und Schüler, die in
 Regelklassen integriert sind.
 
+1)
+
+10
+
+SAR 421.331
+
+421.352
+
 8. Übergangs- und Schlussbestimmungen
 § 30
 Publikation und Inkrafttreten
@@ -543,11 +559,7 @@ BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-
-10
-
-SAR 421.331
+11
 
 Anhang 1
 
@@ -616,7 +628,6 @@ Anhang 2
 Anhang 3
 
 Anhang 3
-
 Realschule
 Kernfächer
 Deutsch
@@ -677,7 +688,6 @@ Anhang 3
 Anhang 4
 
 Anhang 4
-
 Sekundarschule
 Kernfächer
 Deutsch
@@ -736,7 +746,6 @@ Anhang 4
 Anhang 5
 
 Anhang 5
-
 Bezirksschule
 
 *
