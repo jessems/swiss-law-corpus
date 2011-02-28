@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/551.11-069.html"
+version: "2011-03-01"
+source: "https://zh.odat.ch/cc/551.11-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -110,9 +110,9 @@ Der Regierungsrat legt den Einreihungsplan für die Angehörigen des Polizeikorp
 
 Bei der Schaffung neuer und bei wesentlicher Änderung des Aufgabeninhalts bestehender Funktionen ist der Stellenwert nach den im Rahmen des Projekts «Stellenbewertung Kantonspolizei» gültigen Grundsätzen und Richtlinien zu ermitteln.
 
-###### § 16 Beförderung
+###### § 16[^6] Beförderung
 
-Als Beförderung gelten die Verleihung eines höheren Dienstgrades, der Aufstieg in die Leistungsstufen und Leistungsklassen sowie die Verkürzung des Stufenaufstiegs innerhalb der Erfahrungs- und der Leistungsstufen gemäss den Bestimmungen des allgemeinen Personalrechts.
+Als Beförderung gilt die Verleihung eines höheren Dienstgrades.
 
 ###### § 17[^5] Funktionszulage
 
@@ -157,7 +157,7 @@ Den Angehörigen der Kantonspolizei wird die nötige Dienstkleidung auf Staatsko
 
 ###### § 25 Dienstreglement
 
-Der Regierungsrat erlässt ein Dienstreglement über die Grundsätze der Polizeiorganisation und der Ausübung des Polizeidienstes[^6].
+Der Regierungsrat erlässt ein Dienstreglement über die Grundsätze der Polizeiorganisation und der Ausübung des Polizeidienstes[^7].
 
 # III. Schlussbestimmungen
 
@@ -171,7 +171,7 @@ Soweit diese Verordnung keine Vorschriften enthält, ist das allgemeine Personal
 
 ###### § 28 Inkrafttreten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung tritt, vorbehältlich der Genehmigung durch den Kantonsrat[^7], auf den 1. Juli 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt, vorbehältlich der Genehmigung durch den Kantonsrat[^8], auf den 1. Juli 1999 in Kraft.
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung zum Gesetz betreffend das Kantonspolizeikorps vom 8. Mai 1974 aufgehoben.
 
@@ -190,5 +190,6 @@ Soweit diese Verordnung keine Vorschriften enthält, ist das allgemeine Personal
 [^3]: LS 551.1.
 [^4]: LS 177.10.
 [^5]: Fassung gemäss RRB vom 5. November 2008 (OS 63, 595; ABl 2008, 1958). In Kraft seit 1. Januar 2009.
-[^6]: LS 551.111.
-[^7]: Vom Kantonsrat am 8. November 1999 genehmigt.
+[^6]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 133; ABl 2010, 3075). In Kraft seit 1. März 2011.
+[^7]: LS 551.111.
+[^8]: Vom Kantonsrat am 8. November 1999 genehmigt.
