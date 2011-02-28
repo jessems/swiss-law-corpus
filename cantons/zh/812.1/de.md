@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/121378/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/121381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "pdf"
 ---
@@ -24,10 +24,8 @@ beschliesst:
 § 1. 1 Diese Verordnung regelt:
 Gegenstand und
 a. den Umgang mit Heilmitteln (Arzneimittel und Medizinprodukte), Geltungsbereich
-insbesondere die Herstellung, die Abgabe, die Verschreibung
-(Rezepte) sowie die Lagerung,
-b. die Führung und den Betrieb von Apotheken, Drogerien und
-anderen Detailhandelsgeschäften im Sinne von Art. 30 HMG8,
+insbesondere die Herstellung, die Abgabe, die Verschreibung (Rezepte) sowie die Lagerung,
+b. die Führung und den Betrieb von Apotheken, Drogerien und anderen Detailhandelsgeschäften im Sinne von Art. 30 HMG8,
 c. den Vollzug des Betäubungsmittelrechts, soweit er dem Kanton
 obliegt,
 d. die Aufgaben und die Organisation der Kantonalen Ethikkommission.
@@ -43,7 +41,7 @@ verordnung vom 17. Oktober 200110 und im Sinne von Art. 2 Abs. 2 der
 Arzneimittelverordnung vom 17. Oktober 2001 (VAM)11, wenn die
 Gesuchstellerin oder der Gesuchsteller nachweist, dass
 a. die mit der Herstellung betrauten Personen die fachlichen Voraussetzungen erfüllen,
-1. 7. 08 - 61
+1. 4. 11 - 72
 
 1
 
@@ -100,6 +98,7 @@ Betäubungsmittelabhängiger
 § 7. 1 Der Kantonsärztliche Dienst kann Ärztinnen, Ärzten, ambulanten ärztlichen Institutionen und Polikliniken allgemein oder im
 Einzelfall bewilligen, im Rahmen einer ärztlichen Behandlung betäubungsmittelabhängigen Personen Betäubungsmittel zu verschreiben,
 abzugeben und zu verabreichen.
+
 2
 
 Heilmittelverordnung (HMV)
@@ -114,9 +113,8 @@ von der weiteren Behandlung mit Betäubungsmitteln ausschliessen.
 § 8. 1 Die Ärztinnen, Ärzte, ambulanten ärztlichen Institutionen Verzeichnis
 und Polikliniken melden dem Kantonsärztlichen Dienst Beginn und und wissenEnde der Behandlung betäubungsmittelabhängiger Personen mit Betäu- schaftliche
 Auswertung
-bungsmitteln sowie die Personalien der zu Behandelnden. Der Kantonsärztliche Dienst führt ein Verzeichnis der Meldungen. Sofern
-medizinische Gründe es erfordern, kann er anderen Ärztinnen und
-Ärzten daraus Auskunft erteilen.
+bungsmitteln sowie die Personalien der zu Behandelnden. Der Kantonsärztliche Dienst führt ein Verzeichnis der Meldungen. Sofern medizinische Gründe es erfordern, kann er anderen Ärztinnen und Ärzten
+daraus Auskunft erteilen.
 2 Verlauf und Ergebnisse der Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln sind wissenschaftlich zu prüfen.
 Die Ärztinnen, Ärzte, ambulanten ärztlichen Institutionen und Polikliniken melden der von der Gesundheitsdirektion beauftragten Auswertungsstelle die benötigten Daten anonymisiert.
 § 9. Betäubungsmittel müssen in diebstahlsicheren Schränken auf- Lagerung
@@ -138,7 +136,7 @@ e. Art und Menge des abzugebenden Heilmittels.
 anderes verordnet ist oder sich aus den Umständen ergibt, längstens
 ein Jahr, Dauerrezepte längstens zwei Jahre gültig.
 
-1. 7. 08 - 61
+1. 4. 11 - 72
 
 3
 
@@ -156,8 +154,8 @@ von Rezepten
 § 11. 1 Rezepte sind nach den Vorschriften der rezeptausstellenden Person auszuführen. Bei Unstimmigkeiten im Rezept nimmt die
 Abgabestelle mit der rezeptausstellenden Person Kontakt auf. Bei der
 Substitution gilt Art. 52 a des Bundesgesetzes über die Krankenversicherung vom 18. März 199416 auch im überobligatorischen Bereich.
-2 Bei auffälligen Rezepten überzeugt sich die Abgabestelle, dass
-das Rezept von einer berechtigten Person ausgestellt wurde.
+2 Bei auffälligen Rezepten überzeugt sich die Abgabestelle, dass das
+Rezept von einer berechtigten Person ausgestellt wurde.
 3 Auf Rezepten für verschreibungspflichtige Heilmittel sind bei
 jeder Abgabe der Name der Apotheke und das Datum der Abgabe zu
 vermerken.
@@ -208,18 +206,15 @@ Einrichtungen
 sind.
 2 Hinsichtlich Hygiene gelten Art. 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 200515 sinngemäss.
 3 Die Detailhandelsgeschäfte können der Kantonalen Heilmittelkontrolle die Pläne zur vorgängigen Prüfung vorlegen. Handelt es sich
-um Geschäfte, die Tierarzneimittel abgeben, ist das Veterinäramt
-zuständig. Die Prüfung ist gebührenpflichtig.
+um Geschäfte, die Tierarzneimittel abgeben, ist das Veterinäramt zuständig. Die Prüfung ist gebührenpflichtig.
 § 18. 1 Arzneimittel der Abgabekategorien A bis D dürfen nicht Abgabebeschränkungen
 in Selbstbedienung angeboten werden.
 und Vermittlung
 2 Arzneimittel der Abgabekategorien A bis D dürfen nur im Rahmen von Haus- und von Bestandesbesuchen und im Notfall ausserhalb
-der ständigen Geschäftsräume abgegeben werden. Die Kantonale
-Heilmittelkontrolle, bei Tierarzneimitteln das Veterinäramt, können
-die Abgabe an Messen und Ausstellungen bewilligen.
+der ständigen Geschäftsräume abgegeben werden. Die Kantonale Heilmittelkontrolle, bei Tierarzneimitteln das Veterinäramt, können die
+Abgabe an Messen und Ausstellungen bewilligen.
 3 Es ist verboten, Arzneimittel an Personen abzugeben, von denen
-die abgebende Person weiss oder annehmen muss, dass sie sie
-missbräuchlich verwenden.
+die abgebende Person weiss oder annehmen muss, dass sie sie missbräuchlich verwenden.
 4 Die Vermittlung von Arzneimitteln ist nur zulässig, wenn die Vermittelnden selbst befugt sind, die betreffenden Arzneimittel an die
 bestellende Person abzugeben.
 § 19. 1 Detailhandelsgeschäfte bewahren Arzneimittel der Abgabe- Lagerung
@@ -227,7 +222,7 @@ kategorien A bis D getrennt von anderen Waren auf.
 2 Detailhandelsgeschäfte lagern keine Heilmittel, zu deren Abgabe
 oder Verarbeitung sie nicht befugt sind. Ausgenommen sind Rücknahmen von Heilmitteln zur fachgerechten Entsorgung.
 
-1. 7. 08 - 61
+1. 4. 11 - 72
 
 5
 
@@ -252,8 +247,7 @@ Detailhandelsgeschäft aufbewahrt werden. Die einzelnen Rechnungspositionen müs
 Aufzeichnungen
 
 § 22. 1 Sämtliche nach dieser Verordnung geforderten Aufzeichnungen können auch ausschliesslich in elektronischer Form erfolgen.
-Wird eine solche Form gewählt, müssen die Eintragungen datiert,
-unabänderbar gespeichert und jederzeit abrufbar sein.
+Wird eine solche Form gewählt, müssen die Eintragungen datiert, unabänderbar gespeichert und jederzeit abrufbar sein.
 2 Falls nicht anders bestimmt, sind die Aufzeichnungen zehn Jahre
 aufzubewahren. Bei Geschäftsaufgabe ist dafür zu sorgen, dass die
 Aufzeichnungen unter Wahrung des Berufsgeheimnisses zugänglich
@@ -266,8 +260,7 @@ und Arten
 § 23. 1 Apotheken dienen der umfassenden, unmittelbaren und
 fachgerechten Heilmittelversorgung der Bevölkerung.
 2 Es werden folgende Arten von Apotheken unterschieden:
-a. öffentliche Apotheken, die für die Bevölkerung frei zugänglich
-sind,
+a. öffentliche Apotheken, die für die Bevölkerung frei zugänglich sind,
 b. Privatapotheken, die Ärztinnen und Ärzten, Zahnärztinnen und
 Zahnärzten bzw. Tierärztinnen und Tierärzten dazu dienen, die bei
 ihnen in Behandlung stehenden Patientinnen und Patienten bzw.
@@ -280,10 +273,10 @@ von Alters- und Pflegeheimen mit Heilmitteln zu versorgen.
 Öffentliche
 Apotheken
 
-§ 24. 1 Öffentliche Apotheken führen ein Sortiment mit den
-gebräuchlichen Arzneimitteln.
+§ 24. 1 Öffentliche Apotheken führen ein Sortiment mit den gebräuchlichen Arzneimitteln.
 2 An geschlossenen öffentlichen Apotheken ist in gut sichtbarer
 Weise anzugeben, wo im Notfall Heilmittel bezogen werden können.
+
 6
 
 Heilmittelverordnung (HMV)
@@ -299,10 +292,10 @@ erteilt.
 2 Bei Verlegung der Praxis in eine andere Gemeinde erlischt die
 Bewilligung.
 § 26. Wer eine zahnärztliche Privatapotheke führen will, benötigt b. Bewilligung
-eine Detailhandelsbewilligung der Kantonalen Heilmittelkontrolle. für Zahnärztinund ZahnDie Bewilligung wird auf Gesuch hin praxisberechtigten Zahnärztin- nen
+eine Detailhandelsbewilligung der Kantonalen Heilmittelkontrolle. Die für Zahnärztinund ZahnBewilligung wird auf Gesuch hin praxisberechtigten Zahnärztinnen nen
 ärzte
-nen und Zahnärzten sowie Polikliniken erteilt und ermächtigt sie, die
-in der Zahnheilkunde gebräuchlichen Arzneimittel abzugeben.
+und Zahnärzten sowie Polikliniken erteilt und ermächtigt sie, die in der
+Zahnheilkunde gebräuchlichen Arzneimittel abzugeben.
 § 27. Wer eine tierärztliche Privatapotheke führen will, benötigt c. Bewilligung
 eine Detailhandelsbewilligung des Veterinäramtes. Die Bewilligung für Tierärztinund Tierwird auf Gesuch hin praxisberechtigten Tierärztinnen und Tierärzten nen
 ärzte
@@ -323,7 +316,7 @@ eidgenössischen oder eidgenössisch anerkannten ausländischen Arztbzw. Tierarz
 oder einen Arzt, in einem Tierspital durch eine Tierärztin oder einen
 Tierarzt geführt, ist periodisch eine Person mit eidgenössischem oder
 eidgenössisch anerkanntem ausländischen Apothekerdiplom konsiliarisch beizuziehen. Gleiches gilt im Fall von Abs. 1 Satz 2.
-1. 7. 08 - 61
+1. 4. 11 - 72
 
 7
 
@@ -336,46 +329,14 @@ Definition
 
 § 30. Drogerien sind Ladengeschäfte, die Arzneimittel der Abgabekategorien D und E, Medizinprodukte, Chemikalien und weitere
 Drogeriewaren verkaufen.
-
-Befristung
-der Berufsausübungsbewilligung
-
-§ 31. Die Bewilligung zur selbstständigen Tätigkeit als Drogistin
-oder Drogist im Sinne von § 26 GesG2 wird jeweils für zehn Jahre
-erteilt, jedoch längstens bis zum Erreichen des 70. Altersjahres. Nach
-Erreichen des 70. Altersjahres wird die Bewilligung jeweils für längstens drei Jahre erteilt.
-
-Führung, Vertretung und
-Beschäftigung
-unselbstständig
-Tätiger
-
-§ 32. 1 Die fachlich verantwortliche Person muss während der
-Öffnungszeiten in der Regel in der Drogerie persönlich anwesend sein.
-2 Ist die fachlich verantwortliche Person bis zu 14 Wochen innert
-zwölf Monaten abwesend, sorgt sie für eine Vertretung, die über ein
-eidgenössisches oder eidgenössisch anerkanntes ausländisches Drogistendiplom oder über einen eidgenössischen Fähigkeitsausweis verfügt.
-3 Ist die fachlich verantwortliche Person mehr als 14 Wochen innert
-zwölf Monaten abwesend, meldet sie dies der Kantonalen Heilmittelkontrolle und bezeichnet eine neue fachlich verantwortliche Person.
-Die Kantonale Heilmittelkontrolle bewilligt der bezeichneten Person,
-die Drogerie zu führen, wenn diese über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Drogistendiplom verfügt.
-4 Die Vertretung der fachlich verantwortlichen Person im Sinne
-von Abs. 2 sowie die Beschäftigung unselbstständig Tätiger, die ausschliesslich unter der unmittelbaren Aufsicht der fachlich verantwortlichen Person oder deren Vertretung arbeiten, sind nicht bewilligungspflichtig.
+§§ 31 und 32.18
 
 Meldepflicht
 
-§ 33. 1 Selbstständig tätige Personen melden der Kantonalen
-Heilmittelkontrolle Aufnahme, Verlegung und Aufgabe der Tätigkeit
-sowie Namenswechsel.
+§ 33. 1 . . .18
 2 Bei Drogerien mit Betriebsbewilligung im Sinne von § 35 lit. g
 GesG meldet die Person nach § 36 Abs. 1 lit. d GesG2 der Kantonalen
 Heilmittelkontrolle Eröffnung, Verlegung, Namenswechsel und Aufgabe der Drogerie sowie Mitgliederwechsel in der gesamtverantwortlichen Leitung.
-
-8
-
-Heilmittelverordnung (HMV)
-
-812.1
 
 D. Weitere Detailhandelsgeschäfte
 § 34. 1 Die Kantonale Heilmittelkontrolle bewilligt den in Art. 25 a
@@ -383,34 +344,35 @@ VAM11 und das Veterinäramt den in Art. 9 Abs. 1 und 2 TAMV12 genannten Personen
 2 Die Meldepflicht im Sinne von § 33 gilt sinngemäss.
 
 4. Abschnitt: Kantonale Ethikkommission
-§ 35. 1 Nur mit Bewilligung der Kantonalen Ethikkommission Aufgaben
-dürfen durchgeführt werden:
+Aufgaben
 a. Bewilligung
-a. klinische Versuche mit Heilmitteln an menschlichen Lebewesen klinischer
+klinischer
 Versuche
+
+§ 35. 1 Nur mit Bewilligung der Kantonalen Ethikkommission
+dürfen durchgeführt werden:
+a. klinische Versuche mit Heilmitteln an menschlichen Lebewesen
 sowie an deren einzelnen Zellen, Geweben oder Organen,
-b. klinische Versuche der Transplantation menschlicher Organe,
-Gewebe oder Zellen,
+b. klinische Versuche der Transplantation menschlicher Organe, Gewebe oder Zellen,
 c. Forschungsprojekte mit embryonalen Stammzellen.
 2 Für die übrigen medizinischen Forschungsuntersuchungen ist das
 Patientinnen- und Patientengesetz vom 5. April 20043 massgebend.
+
+8
+
+Heilmittelverordnung (HMV)
+
+812.1
+
 § 36. Die Gesundheitsdirektion kann die Kantonale Ethikkom- b. Beurteilungen
 mission mit der Beurteilung weiterer medizinischer und ethischer Fragen im Bereiche des gesamten Gesundheitswesens beauftragen.
 § 37. 1 Der Regierungsrat wählt die aus sechs bis fünfzehn Mit- Wahl und
-gliedern bestehende Kantonale Ethikkommission. Ihre Zusammen- Zusammensetzung richtet sich nach den Bestimmungen der Verordnung über setzung
-klinische Versuche mit Heilmitteln vom 17. Oktober 200114.
+gliedern bestehende Kantonale Ethikkommission. Ihre Zusammenset- Zusammenzung richtet sich nach den Bestimmungen der Verordnung über klini- setzung
+sche Versuche mit Heilmitteln vom 17. Oktober 200114.
 2 Die Kantonale Ethikkommission kann Aufgaben an nach Spitälern oder Disziplinen zusammengesetzte Unterkommissionen delegieren. Die Gesundheitsdirektion wählt die Mitglieder der Unterkommissionen auf Vorschlag der Kantonalen Ethikkommission.
 § 38. Die Kantonale Ethikkommission erlässt für sich und ihre Reglement
 Unterkommissionen ein Organisationsreglement sowie eine Gebüh- und Gebührenrenordnung für die Begutachtung von Forschungsprojekten. Regle- ordnung
 ment und Gebührenordnung bedürfen der Genehmigung der Gesundheitsdirektion.
-
-1. 7. 08 - 61
-
-9
-
-812.1
-
-Heilmittelverordnung (HMV)
 
 5. Abschnitt: Strafbestimmung
 § 39. 1 Mit Busse bis Fr. 10 000 wird bestraft, wer vorsätzlich:
@@ -418,12 +380,18 @@ a. die Befugnisse einer nach dieser Verordnung ausgestellten Bewilligung übersc
 b. Melde-, Kennzeichnungs-, Dokumentations-, Buchführungs-, Aufbewahrungs-, Versorgungs-, Mitwirkungs- oder Anwesenheitspflichten dieser Verordnung verletzt oder vernachlässigt,
 c. Pflichten dieser Verordnung bezüglich Beschaffung, Vermittlung,
 Lagerung, Herstellung, Prüfung, Abgabe und Verschreibung von
-Heilmitteln oder bezüglich Räumlichkeiten und Einrichtungen
-verletzt.
+Heilmitteln oder bezüglich Räumlichkeiten und Einrichtungen verletzt.
 2 Wer fahrlässig handelt, wird mit Busse bis Fr. 5000 bestraft.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
-4 In besonders leichten Fällen kann auf Bestrafung verzichtet
-werden.
+4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
+
+1. 4. 11 - 72
+
+9
+
+812.1
+
+Heilmittelverordnung (HMV)
 
 6. Abschnitt: Schlussbestimmungen
 A. Vollzug
@@ -434,7 +402,7 @@ im Sinne von Art. 27 HMG8 auf längstens zehn Jahre befristet erteilt
 und auf Gesuch hin erneuert, wenn die Voraussetzungen weiterhin
 erfüllt sind.
 2 Die Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie mit Auflagen verbunden werden. Die
-Bewilligungen fallen ohne Weiteres dahin, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber über keine gültige Berufsausübungs- oder Betriebsbewilligung mehr verfügt oder die Tätigkeit aufgibt.
+Bewilligungen fallen ohne Weiteres dahin, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber über keine gültige Berufsausübungsoder Betriebsbewilligung mehr verfügt oder die Tätigkeit aufgibt.
 3 Veränderungen, die eine Anpassung der Bewilligung erforderlich
 machen, sind meldepflichtig.
 
@@ -444,15 +412,11 @@ Ausführungsvorschriften
 
 § 41. 1 Falls nicht anders bestimmt, ist die Kantonale Heilmittelkontrolle für den Vollzug der Heilmittel- und Betäubungsmittelgesetzgebung des Bundes sowie für den Vollzug dieser Verordnung zuständig. Vorbehalten bleiben die Befugnisse der Strafbehörden.
 2 Die zuständigen Stellen sind befugt, die erforderlichen Ausführungsvorschriften zu erlassen.
-10
 
-Heilmittelverordnung (HMV)
+Befugnisse der
+Vollzugsorgane
 
-812.1
-
-§ 42. 1 Wer Heilmittel in Verkehr bringt oder bei klinischen Ver- Befugnisse der
-suchen mit Heilmitteln im Sinne von § 35 Abs. 1 mitwirkt, hat den Voll- Vollzugsorgane
-zugsorganen
+§ 42. 1 Wer Heilmittel in Verkehr bringt oder bei klinischen Versuchen mit Heilmitteln im Sinne von § 35 Abs. 1 mitwirkt, hat den Vollzugsorganen
 a. Auskunft zu erteilen,
 b. Einsicht in die Unterlagen zu geben,
 c. Zutritt zu allen Geschäfts-, Betriebs-, Lager- und Praxisräumen zu
@@ -463,11 +427,19 @@ b. illegale und nicht den Vorschriften entsprechende Heilmittel einzuziehen,
 c. Beweismittel zu erheben,
 d. zu widerrechtlicher Tätigkeit verwendete Räumlichkeiten zu verschliessen,
 e. in Detailhandelsgeschäften oder anderswo entschädigungslos Proben von Heilmitteln zu entnehmen.
+
+10
+
+Heilmittelverordnung (HMV)
+
+812.1
+
 3 Die Wareninhaberin oder der Wareninhaber kann in Fällen gemäss
 Abs. 2 lit. e verlangen, dass ihr oder ihm für entnommene Proben eine
 Quittung ausgestellt wird.
-§ 43. 1 Die Gesundheitsdirektion erlässt eine Gebührenordnung Gebühren
-für das Heilmittelwesen.
+
+§ 43.17 1 Die Gesundheitsdirektion erlässt eine Gebührenord- Gebühren
+nung für das Heilmittelwesen.
 2 Die Gebühr beträgt:
 a. bis Fr. 1000 für eine Detailhandelsbewilligung,
 b. bis Fr. 1000 für eine Herstellungsbewilligung,
@@ -477,24 +449,22 @@ e. bis Fr. 300 für eine Bewilligung im Sinne von Art. 14 BetmG6,
 f. bis Fr. 30 für einen Betäubungsmittelrezeptblock,
 g. bis Fr. 2000 für eine Versandhandelsbewilligung,
 h. bis Fr. 500 für eine Bewilligung zur Abgabe von Arzneimitteln ausserhalb der ständigen Geschäftsräume,
-i. Fr. 800 für eine erstmalige Bewilligung der selbstständigen Tätigkeit als Drogistin oder Drogist und Fr. 200 für Erneuerungen,
-j. bis Fr. 250 für Änderungen und Ergänzungen von Bewilligungen
+i. bis Fr. 250 für Änderungen und Ergänzungen von Bewilligungen
 oder Registrierungen,
+j. bis Fr. 220 pro Stunde für Inspektionen, Inspektionsvorbereitungen
+und -nachbearbeitungen, zusätzliche Erhebungen infolge mangelhafter Unterlagen, Untersuchungen von Warenproben, Beschlagnahmungen, Einziehungen und Entsorgungen sowie für die vorgängige Prüfung der Pläne von Detailhandelsgeschäften, zuzüglich
+Reisespesen, Schreibgebühren und Material,
+k. Fr. 100 bis 300 für Bescheinigungen.
+3 Die Festsetzung der Gebühren gemäss Abs. 2 lit. a, b, c, d, e, g, h,
+i und k richtet sich innerhalb der jeweiligen Ansätze nach dem Zeitaufwand sowie der Bedeutung der Sache. Die Festsetzung des Stundenansatzes gemäss Abs. 2 lit. j richtet sich nach der Bedeutung der Sache.
 
-1. 7. 08 - 61
+1. 4. 11 - 72
 
 11
 
 812.1
 
 Heilmittelverordnung (HMV)
-
-k. bis Fr. 220 pro Stunde für Inspektionen, Inspektionsvorbereitungen
-und -nachbearbeitungen, zusätzliche Erhebungen infolge mangelhafter Unterlagen, Untersuchungen von Warenproben, Beschlagnahmungen, Einziehungen und Entsorgungen sowie für die vorgängige Prüfung der Pläne von Detailhandelsgeschäften, zuzüglich
-Reisespesen, Schreibgebühren und Material,
-l. Fr. 100 bis 300 für Bescheinigungen.
-3 Die Festsetzung der Gebühren gemäss Abs. 2 lit. a, b, c, d, e, g, h,
-j und l richtet sich innerhalb der jeweiligen Ansätze nach dem Zeitaufwand sowie der Bedeutung der Sache. Die Festsetzung des Stundenansatzes gemäss Abs. 2 lit. k richtet sich nach der Bedeutung der Sache.
 
 B. Inkrafttreten
 § 44. Diese Verordnung tritt am 1. Juli 2008 in Kraft.
@@ -517,6 +487,10 @@ LS 810.1.
 14 SR 812.214.2.
 15 SR 817.024.1.
 16 SR 832.10.
+17 Fassung gemäss RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910).
+In Kraft seit 1. März 2011.
+18 Aufgehoben durch RRB vom 24. November 2010 (OS 66, 120; ABl 2010,
+2910). In Kraft seit 1. März 2011.
 2
 
 12
