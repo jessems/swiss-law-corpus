@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "142.21"
 title: "Ausländerrechtliche Gebührenordnung"
 lang: "de"
-version: "2011-01-24"
-source: "https://www.lexfind.ch/tolv/133505/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/133507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23797"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Ausländerrechtliche Gebührenordnung
 
 Die Sicherheitsdirektion,
 gestützt auf die Verordnung des Bundesrates über die Gebühren zum
-Bundesgesetz über die Ausländerinnen und Ausländer vom 24. Oktober 2007 (GebV-AuG)7 sowie auf die kantonale Gebührenordnung für
+Bundesgesetz über die Ausländerinnen und Ausländer vom 24. Oktober 2007 (GebV-AuG)8 sowie auf die kantonale Gebührenordnung für
 die Verwaltungsbehörden vom 30. Juni 19665,
 verfügt:
 
@@ -95,10 +95,13 @@ Herabsetzung und Erlass von Gebühren
 In begründeten Fällen können die Gebühren herabgesetzt
 oder erlassen werden.
 1.9.2 Gebührenfreie Bewilligungen erhalten
-1.9.2.1 Inhaber eines Diplomaten-, Dienst- oder Sonderpasses, ohne Rücksicht auf den Aufenthaltsoder Reisezweck.
-1.9.2.2 Bundesstipendiaten oder Stipendiaten internationaler Organisationen und der bilateralen
-oder multilateralen technischen Zusammenarbeit (vgl. Art. 13 Abs. 1 lit. d–f GebV-AuG7).
-1.9.2.3 Arbeitskräfte im freiwilligen Landdienst, sofern
+1.9.2.1
+Inhaber eines Diplomaten-, Dienst- oder Sonderpasses, ohne Rücksicht auf den Aufenthaltsoder Reisezweck.
+1.9.2.2
+Bundesstipendiaten oder Stipendiaten internationaler Organisationen und der bilateralen
+oder multilateralen technischen Zusammenarbeit (vgl. Art. 13 Abs. 1 lit. d–f GebV-AuG8).
+1.9.2.3
+Arbeitskräfte im freiwilligen Landdienst, sofern
 die Vermittlung durch Agriviva, Archstrasse 2,
 Postfach 138, 8401 Winterthur, erfolgt.
 
@@ -115,36 +118,30 @@ ausländischen Arbeitskräften gleicher Staatszugehörigkeit, die in die Schweiz
 sind, zu unterrichten usw.). Ihre Ehegatten und
 ledigen Kinder unter 18 Jahren sind von den
 Gebühren befreit, wenn sie keiner Erwerbstätigkeit nachgehen.
-1.9.2.5 Neueingereiste Asylsuchende in den ersten
+1.9.2.5
+Neueingereiste Asylsuchende in den ersten
 sechs Monaten.
-1.9.2.6 Vom Bundesamt für Migration anerkannte
+1.9.2.6
+Vom Bundesamt für Migration anerkannte
 Flüchtlinge und vorläufig aufgenommene
-Flüchtlinge, gleichgültig ob sie erwerbstätig oder
-erwerbslos sind, im ersten Ausstellungsjahr.
-1.9.2.7 Personen, welchen vom Bundesrat vorübergehender Schutz gewährt wurde, unabhängig
+Flüchtlinge, gleichgültig ob sie erwerbstätig
+oder erwerbslos sind, im ersten Ausstellungsjahr.
+1.9.2.7
+Personen, welchen vom Bundesrat vorübergehender Schutz gewährt wurde, unabhängig
 davon, ob sie erwerbstätig oder erwerbslos
 sind, im ersten Ausstellungsjahr.
-1.9.2.8 Die Ermächtigung zur Visumerteilung für ausländische Personen, die mit einer Schweizerin
+1.9.2.8
+Die Ermächtigung zur Visumerteilung für ausländische Personen, die mit einer Schweizerin
 oder einem Schweizer verheiratet sind oder in
 eingetragener Partnerschaft leben.
-1.9.2.9 Mitglieder des Olympischen Komitees.
+1.9.2.9
+Mitglieder des Olympischen Komitees.
 1.9.2.10 Kurzaufenthalts-, Aufenthalts-, Niederlassungsund Grenzgängerbewilligung für EU/EFTAStaatsangehörige, sofern eine Zusicherung gemäss Ziff. 2.1 nachstehend vorliegt.
+Die Gebührenbefreiung bezieht sich auf die Bewilligungsgebühr (Ziff. 2) und die Erfassung der biometrischen
+Daten (Ziff. 5.2). Personen, die einen biometrischen Ausländerausweis erhalten, haben die Gebühr für die Ausstellung des Ausländerausweises (Ziff. 5.1) sowie die Zustellgebühr (Ziff. 5.11.6) zu entrichten.11
 Für die Befreiung von den Visumgebühren siehe Anhang II.
-1.9.3
-
-1.9.4
 
 1. 4. 11 - 72
-
-Reduzierte Gebühren
-1.9.3.1 Bei ledigen Kindern unter 18 Jahren wird eine
-reduzierte Gebühr erhoben.
-1.9.3.2 Bei liechtensteinischen Staatsangehörigen wird
-die Hälfte der Gebühr erhoben.
-Für ausländische Familienangehörige von Schweizerinnen
-und Schweizern gelten die gleichen Gebührenansätze
-wie für Ausländerinnen und Ausländer, die sich auf das
-Freizügigkeitsabkommen berufen können.
 
 3
 
@@ -152,14 +149,28 @@ Freizügigkeitsabkommen berufen können.
 
 Ausländerrechtliche Gebührenordnung
 
+1.9.3
+
+Reduzierte Gebühren
+1.9.3.1
+Bei ledigen Kindern unter 18 Jahren wird eine
+reduzierte Gebühr erhoben.
+1.9.3.2
+Bei liechtensteinischen Staatsangehörigen wird
+die Hälfte der Gebühr erhoben.
+1.9.412 Für ausländische Familienangehörige von Schweizerinnen und Schweizern, die im Besitze einer dauerhaften
+Aufenthaltsbewilligung eines Staates sind, mit dem ein
+Freizügigkeitsabkommen abgeschlossen wurde und die
+gestützt auf Art. 71 d Abs. 1 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit vom 24. Oktober
+2007 (VZAE)7 einen nicht biometrischen Ausländerausweis erhalten, gelten die gleichen Gebührenansätze wie
+für Ausländerinnen und Ausländer, die sich auf das Freizügigkeitsabkommen berufen können.
+
 2. Einreise/Aufenthalt/Niederlassung
 2.1
 
 2.2
 
 2.3
-
-2.4
 
 4
 
@@ -184,7 +195,14 @@ Fr. 65.00
 Ledige Kinder unter 18 Jahren
 Fr. 30.00
 Niederlassungsbewilligung (AuG und EG/EFTA)
-2.3.1 Erteilung
+2.3.112 Erteilung:
+2.3.1.1
+AuG
+Fr. 95.00
+Ledige Kinder unter 18 Jahren
+Fr. 40.00
+2.3.1.2
+EG/EFTA
 Fr. 95.00
 Ledige Kinder unter 18 Jahren
 Fr. 30.00
@@ -192,7 +210,20 @@ Fr. 30.00
 Fr. 65.00
 Ledige Kinder unter 18 Jahren
 Fr. 30.00
-2.3.3 Aufrechterhaltung der Niederlassungsbewilligung und Verlängerung der Frist,
+
+Ausländerrechtliche Gebührenordnung
+
+142.21
+
+2.3.3
+
+2.4
+
+2.5
+
+2.6
+
+Aufrechterhaltung der Niederlassungsbewilligung und Verlängerung der Frist,
 während der die Niederlassungsbewilligung
 bei Auslandabwesenheit bestehen bleibt
 Fr. 65.00
@@ -200,35 +231,31 @@ Ledige Kinder unter 18 Jahren
 Fr. 30.00
 Kurzaufenthalts- Aufenthalts- und Grenzgängerbewilligung
 2.4.1 Erteilung:
-2.4.1.1 AuG
+2.4.1.1
+AuG
 Fr. 95.00
 Ledige Kinder unter 18 Jahren
 Fr. 40.00
-2.4.1.2 EG/EFTA
+2.4.1.2
+EG/EFTA
 Fr. 65.00
 Ledige Kinder unter 18 Jahren
 Fr. 30.00
-2.4.1.3 EG/EFTA, sofern Zusicherung
+2.4.1.3
+EG/EFTA, sofern Zusicherung
 (Ziff. 2.1) vorliegt
 kostenlos
 2.4.2 Verlängerung:
-2.4.2.1 AuG
+2.4.2.1
+AuG
 Fr. 75.00
 Ledige Kinder unter 18 Jahren
 Fr. 40.00
-2.4.2.2 EG/EFTA
+2.4.2.2
+EG/EFTA
 Fr. 65.00
 Ledige Kinder unter 18 Jahren
 Fr. 30.00
-
-142.21
-
-Ausländerrechtliche Gebührenordnung
-
-2.5
-
-2.6
-
 Bewilligung des Stellenantritts, des Kantons-, Stellen- und
 Berufswechsels (interne Verfügungen)
 2.5.1 AuG
@@ -258,6 +285,8 @@ Widerruf der Aufenthalts- oder Niederlassungsbewilligung
 Vorübergehende Einstellung der Ausweisung
 Aufhebung der Ausweisung
 
+1. 4. 11 - 72
+
 Fr. 200.00
 
 Fr. 300.00
@@ -265,8 +294,18 @@ Fr. 500.00
 Fr. 60.00
 Fr. 300.00
 
+5
+
+142.21
+
+Ausländerrechtliche Gebührenordnung
+
 4. Ausweis N für Asylsuchende, Ausweis F für vorläufig Aufgenommene und Ausweis S für Schutzbedürftige
 4.1
+
+4.2
+
+6
 
 Ausweis N für Asylsuchende
 Die Ausweise N können jeweils längstens für sechs Monate ausgestellt bzw. um sechs Monate verlängert werden.
@@ -285,20 +324,7 @@ Fr. 40.00
 Fr. 40.00
 (wenn nicht erwerbstätig:
 Gebühren zulasten Sozialamt)
-
-1. 4. 11 - 72
-
-5
-
-142.21
-
-Ausländerrechtliche Gebührenordnung
-
-4.1.6
-
-4.2
-
-Neuausstellung bei Verlust
+4.1.6 Neuausstellung bei Verlust
 Fr. 22.00
 (wenn nicht erwerbstätig:
 Gebühren zulasten Sozialamt)
@@ -323,40 +349,82 @@ Fr. 65.00
 aufgenommene Flüchtlinge und S
 im ersten Ausstellungsjahr)
 kostenlos
-4.2.3 Verlängerung
+
+Ausländerrechtliche Gebührenordnung
+
+4.2.3
+4.2.4
+4.2.5
+
+Verlängerung
+Ausweis für in der Schweiz geborene Kinder
+Stellenantritt und Stellenwechsel
+
+142.21
 Fr. 40.00
-4.2.4 Ausweis für in der Schweiz geborene Kinder Fr. 30.00
-4.2.5 Stellenantritt und Stellenwechsel
+Fr. 30.00
 Fr. 40.00
 
 5. Verschiedenes
-5.1
+5.112
+
 5.2
 5.3
 
-6
-
-Ausstellung des Ausländerausweises AuG
+Ausstellung des Ausländerausweises
+5.1.1 AuG
 Fr. 22.00
+Diese Gebühr ist zusätzlich zu den übrigen
+Gebühren zu entrichten.
+5.1.2 EG/EFTA
+Fr. 10.00
+Diese Gebühr ist zusätzlich zu entrichten zur Gebühr für
+die Niederlassungsbewilligung (Ziff. 2.3), für die Änderung des Ausländerausweises (Ziff. 5.3.1.2) und für die
+Ausstellung eines Duplikatausweises (Ziff. 5.4.2). Bei ledigen Kindern unter 18 Jahren ist die Ausweisgebühr inbegriffen.
 Abnahme und Erfassung biometrischer Daten
 Fr. 20.00
 Mutationen
-5.3.1 Änderung des Ausländerausweises
+5.3.112 Änderung des Ausländerausweises
 (Änderung von Ref.-Nr., Namen, Vornamen,
 Geburtsdatum, Staatsangehörigkeit,
 Einreisedatum, Datum Gesuch oder
 vorläufige Aufnahme, Tätigkeit und/oder
 Arbeitgeber/in bzw. deren Eintrag usw.)
-(AuG und EG/EFTA)
+5.3.1.1
+AuG (Erwachsene und Kinder)
 Fr. 40.00
+5.3.1.2
+EG/EFTA
+Fr. 40.00
+Ledige Kinder unter 18 Jahren
+Fr. 30.00
+5.3.2 Änderung der Adresse innerhalb Kanton
+oder Gemeinde
+5.3.2.1
+AuG (Erwachsene und Kinder)
+Fr. 25.00
+5.3.2.2
+EG/EFTA
+Fr. 25.00
+Ledige Kinder unter 18 Jahren
+Fr. 12.50
+5.3.3 Änderung der Auslandadresse der
+Grenzgänger
+5.3.3.1
+AuG (Erwachsene und Kinder)
+Fr. 25.00
+5.3.3.2
+EG/EFTA
+Fr. 25.00
+Ledige Kinder unter 18 Jahren
+Fr. 12.50
 
-Ausländerrechtliche Gebührenordnung
+1. 4. 11 - 72
+
+7
 
 142.21
-
-5.3.2
-
-5.4
+5.412
 
 5.5
 
@@ -364,27 +432,19 @@ Ausländerrechtliche Gebührenordnung
 
 5.7
 
-Änderung der Adresse innerhalb Kanton
-oder Gemeinde
-5.3.2.1 AuG (Erwachsene und Kinder)
-Fr. 25.00
-5.3.2.2 EG/EFTA
-Fr. 25.00
-Ledige Kinder unter 18 Jahren
-Fr. 12.50
-5.3.3 Änderung der Auslandadresse der
-Grenzgänger
-5.3.3.1 AuG (Erwachsene und Kinder)
-Fr. 25.00
-5.3.3.2 EG/EFTA
-Fr. 25.00
-Ledige Kinder unter 18 Jahren
-Fr. 12.50
-Ersatzausweis (Ausstellung ohne Änderungen)
-5.4.1 AuG
-Fr. 22.00
+5.8
+
+8
+
+Ausländerrechtliche Gebührenordnung
+
+Ausstellung eines Duplikatausweises
+5.4.1 AuG (Erwachsene und Kinder)
+Fr. 40.00
 5.4.2 EG/EFTA
-Fr. 10.00
+Fr. 40.00
+Ledige Kinder unter 18 Jahren
+Fr. 30.00
 Einholen eines Strafregisterauszugs des
 Heimatstaates
 Fr. 25.00
@@ -422,13 +482,12 @@ Fr. 40.00
 Empfehlung an die Schweizer Vertretung
 innert 24 Stunden
 Fr. 50.00
+Verpflichtungserklärung für nicht visumpflichtige
+Ausländer
+Fr. 40.00
 
-1. 4. 11 - 72
+Ausländerrechtliche Gebührenordnung
 
-7
-
-142.21
-5.8
 5.9
 
 5.10
@@ -439,13 +498,8 @@ Fr. 50.00
 
 5.13
 
-8
+142.21
 
-Ausländerrechtliche Gebührenordnung
-
-Verpflichtungserklärung für nicht visumpflichtige
-Ausländer
-Fr. 40.00
 Wiedererwägung im erstinstanzlichen Verfahren bis Fr. 300.00
 Diese Gebühr darf nur erhoben werden, wenn die
 erstinstanzliche Verfügung an einem Mangel leidet,
@@ -491,9 +545,13 @@ Bestätigung des Aufenthaltsstatus und der
 Personalien zuhanden Zivilstandsamt
 Fr. 30.00
 
-Ausländerrechtliche Gebührenordnung
+1. 4. 11 - 72
+
+9
 
 142.21
+
+Ausländerrechtliche Gebührenordnung
 
 6. Gemeindegebühren
 Meldegebühr der Gemeinde für Ausländerinnen und
@@ -514,14 +572,17 @@ Inkrafttreten: 24. Januar 2011.
 4 LS 681.
 5 LS 682.
 6 SR 142.20.
-7 SR 142.209.
-8 SR 143.5.
-9 SR 192.12.
+7 SR 142.201.
+8 SR 142.209.
+9 SR 143.5.
+10 SR 192.12.
+11 Eingefügt durch Vfg. vom 16. Februar 2011 (OS 66, 231; ABl 2011, 547). In
+Kraft seit 1. März 2011.
+12 Fassung gemäss Vfg. vom 16. Februar 2011 (OS 66, 231; ABl 2011, 547). In
+Kraft seit 1. März 2011.
 2
 
-1. 4. 11 - 72
-
-9
+10
 
 142.21
 
@@ -534,7 +595,7 @@ vom 7. Januar 2011
 Übersicht über die Gebühren des Bundes
 A. Die Gebühren des Bundesamts für Migration (BFM) betragen für:
 1. Vorübergehende oder vorzeitige Aufhebung
-eines Einreiseverbots (Art. 10 Abs. 1 GebV-AuG7)
+eines Einreiseverbots (Art. 10 Abs. 1 GebV-AuG8)
 
 Fr. 100
 
@@ -542,7 +603,7 @@ Fr. 100
 (Reiseausweis für anerkannte Flüchtlinge, Pass für ausländische
 Personen, Identitätsausweis; Art. 10, Art. 17 der Verordnung
 über die Ausstellung von Reisedokumenten für ausländische
-vom 20. Januar 2010 Personen, RDV8):
+Personen vom 20. Januar 2010, RDV9):
 Gültigkeitsdauer/Gebühr
 
 Erwachsene
@@ -572,8 +633,7 @@ Fr. 50
 
 b. Identitätsausweis
 
-* In Ausnahmefällen kürzere Gültigkeitsdauer. Die Gültigkeitsdauer eines Reise
-dokuments kann nicht verlängert werden.
+* In Ausnahmefällen kürzere Gültigkeitsdauer. Die Gültigkeitsdauer eines Reisedokuments kann nicht verlängert werden.
 Erwachsene
 
 c. Eintrag einer (einmaligen) Bewilligung
@@ -600,21 +660,6 @@ Fr. 100
 Für Ausländer/innen ohne ausreichende Mittel können die Gebühren herabgesetzt oder erlassen werden.
 Das Inkasso dieser Gebühren erfolgt direkt durch das BFM.
 
-10
-
-Ausländerrechtliche Gebührenordnung
-
-142.21
-
-B. Gebühr für Datenbearbeitungen im Zentralen Migrationsinformationssystems (ZEMIS) (Art. 10 Abs. 2 GebV-AuG7):
-Diese ist in den Gebührensätzen enthalten und wird vom BFM direkt
-bei den Kantonen erhoben. Sie beträgt höchstens Fr. 10 pro Ausländer. Für die Berechnung der Gebühr durch das BFM sind massgebend:
-a. der Durchschnitt der Bestände der ausländischen Wohnbevölkerung am 31. Dezember des Vorjahres und am 31. August des
-laufenden Jahres und
-b. die jährlichen Kosten des BFM für den Aufbau, den Betrieb
-und die Amortisation des ZEMIS und für den Vollzug des
-Ausländergesetzes6, sofern dafür keine besondere Gebühr vorgesehen ist.
-
 1. 4. 11 - 72
 
 11
@@ -622,6 +667,21 @@ Ausländergesetzes6, sofern dafür keine besondere Gebühr vorgesehen ist.
 142.21
 
 Ausländerrechtliche Gebührenordnung
+
+B. Gebühr für Datenbearbeitungen im Zentralen Migrationsinformationssystems (ZEMIS) (Art. 10 Abs. 2 GebV-AuG8):
+Diese ist in den Gebührensätzen enthalten und wird vom BFM direkt
+bei den Kantonen erhoben. Sie beträgt höchstens Fr. 10 pro Ausländer. Für die Berechnung der Gebühr durch das BFM sind massgebend:
+a. der Durchschnitt der Bestände der ausländischen Wohnbevölkerung am 31. Dezember des Vorjahres und am 31. August des
+laufenden Jahres und
+b. die jährlichen Kosten des BFM für den Aufbau, den Betrieb und
+die Amortisation des ZEMIS und für den Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005 (AuG)6, sofern dafür keine besondere Gebühr
+vorgesehen ist.
+
+12
+
+Ausländerrechtliche Gebührenordnung
+
+142.21
 
 Anhang II
 zur ausländerrechtlichen Gebührenordnung
@@ -635,7 +695,7 @@ a. Kindern unter 6 Jahren;
 b. Personen, die sich in offizieller Mission in die Schweiz begeben,
 einschliesslich der Personen, die Vorrechte, Immunitäten und
 Erleichterungen nach Art. 2 Abs. 2 des Gaststaatgesetzes vom
-22. Juni 20079 geniessen;
+22. Juni 200710 geniessen;
 c. Inhaberinnen und Inhabern eines gültigen offiziellen Passes,
 namentlichen eines gültigen Diplomaten-, Dienst- oder Sonderpasses;
 d. Schülerinnen und Schülern, Studierenden, Studierenden in einer
@@ -659,10 +719,11 @@ einreisen;
 i.
 Familienmitgliedern der unter den Buchstaben b–h genannten
 Personen;
-12
+1. 4. 11 - 72
 
-Ausländerrechtliche Gebührenordnung
+13
 
+142.21
 j.
 
 k.
@@ -670,7 +731,9 @@ l.
 
 m.
 
-142.21
+14
+
+Ausländerrechtliche Gebührenordnung
 
 Besucherinnen und Besuchern von schweizerischen Messen und
 Ausstellungen mit internationalem Einzugsgebiet und besonderer
@@ -687,7 +750,3 @@ wird,
 des Ehegatten in aufsteigender Linie, denen Unterhalt gewährt
 wird,
 3. bei Studentinnen/Studenten dem Ehegatten und den Kindern, denen Unterhalt gewährt wird.
-
-1. 4. 11 - 72
-
-13
