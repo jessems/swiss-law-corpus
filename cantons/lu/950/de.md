@@ -3,118 +3,21 @@ jurisdiction: "LU"
 number: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/57249/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/57254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10831"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-950
-
-Titel
-
-Verordnung zum Bundesgesetz über das Messwesen
-
-Abkürzung
-Datum
-
-11. Dezember 2001
-
-Inkrafttreten
-
-1. Januar 2002
-
-Fundstelle
-
-G 2001 481
-
-Änderungen
-
-Tabelle (37KB)
-
-Rechtstext
-
-HTML
-
-PDF (100KB)
-
-Anhang (51KB)
-
-Tabelle der Änderungen der Verordnung zum Bundesgesetz über das Messwesen
-vom 11. Dezember 2001 (G 2001 481)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-
-Änderung
-Änderung
-
-14. 1. 03
-9. 12. 08
-
-—
-—
-
-G 2003 1
-G 2008 472
-
-3.
-4.
-
-Änderung
-Änderung
-
-15. 12. 09
-30. 3. 10
-
-—
-—
-
-G 2009 460
-G 2010 63
-
-§ 1, Anhang
-§4
-Ingress, §§ 6, 7, Anhang
-Anhang
-§7
-
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-SRL Nr. 950
+Nr. 950
 Verordnung
 zum Bundesgesetz über das Messwesen
-vom 11. Dezember 2001*
+vom 11. Dezember 2001* (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni
-19771, auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der
-Kantone im Messwesen vom 15. Februar 20062 und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 3,4
+1977 1, auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der
+Kantone im Messwesen vom 15. Februar 2006 2 und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 2005 3, 4
 auf Antrag des Sicherheitsdepartementes,
 beschliesst:
 
@@ -122,9 +25,10 @@ I. Organisation
 §1
 
 Eichkreise
-Das Kantonsgebiet wird in die vier Eichkreise LU+1, LU+2, LU+3 und LU+4 aufgeteilt.5
+
 1
 
+Das Kantonsgebiet wird in die vier Eichkreise LU+1, LU+2, LU+3 und LU+4 aufgeteilt. 5
 2
 
 Die Gebietsaufteilung ist im Anhang dieser Verordnung festgelegt.
@@ -132,11 +36,11 @@ Die Gebietsaufteilung ist im Anhang dieser Verordnung festgelegt.
 §2
 
 Eichmeisterinnen und Eichmeister
+Für jeden Eichkreis wird eine Eichmeisterin oder ein Eichmeister gewählt. Sie oder er
+ist der Luzerner Polizei 6 angegliedert.
 
 1
 
-Für jeden Eichkreis wird eine Eichmeisterin oder ein Eichmeister gewählt. Sie oder er
-ist der Luzerner Polizei6 angegliedert.
 * G 2001 481
 1
 SR 941.20
@@ -176,6 +80,7 @@ Betrieb
 1
 
 Die öffentlichen Wiegegeräte sind an Werktagen während mindestens acht Stunden offen zu halten. Die Wägezeiten sind an gut sichtbarer Stelle bekannt zu machen.
+
 2
 
 Für jede Wägung ist unentgeltlich ein Waagschein auszustellen.
@@ -183,7 +88,8 @@ Für jede Wägung ist unentgeltlich ein Waagschein auszustellen.
 §6
 
 Benützungsgebühren
-Besitzerinnen und Besitzer öffentlicher Wiegegeräte können Benützungsgebühren erheben.8
+Besitzerinnen und Besitzer öffentlicher Wiegegeräte können Benützungsgebühren
+erheben. 8
 1
 
 2
@@ -221,6 +127,8 @@ f.
 g.
 
 10
+11
+12
 
 Transport der Messmittel zur Eichung von Wiegegeräten
 bis
@@ -269,31 +177,31 @@ bis
 bis
 10 000 kg
 über
-10 000 kg
+10000 kg
 bis
 15 000 kg
 über
-15 000 kg
+15000 kg
 bis
 20 000 kg
 über
-20 000 kg
+20000 kg
 bis
 25 000 kg
 über
-25 000 kg
+25000 kg
 bis
 30 000 kg
 über
-30 000 kg
+30000 kg
 bis
 40 000 kg
 über
-40 000 kg
+40000 kg
 bis
 50 000 kg
 über
-50 000 kg
+50000 kg
 bis
 60 000 kg
 zusätzlich Eichmeister-Fahrspesen pro Kunde
@@ -359,7 +267,7 @@ Fr.
 525.–
 600.–
 680.–
-35.–10
+35.– 10
 
 Fr.
 Fr.
@@ -391,11 +299,13 @@ Fr.
 Fr.
 
 35.–
-40.–
-40.–
+25.– 11
+25.– 12
 100.–
 
 Fassung gemäss Änderung vom 30. März 2010, in Kraft seit dem 1. April 2010 (G 2010 63).
+Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. März 2011 (G 2011 45).
+Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. März 2011 (G 2011 45).
 
 4
 
@@ -429,8 +339,8 @@ Fremdvermietung von Messmitteln
 – je Auftrag bis 100 kg
 – je weitere 100 kg zusätzlich
 – 500-kg-Gewichtstücke, pro Stück
-– Lieferung von Messmitteln nach Aufwand gemässAbsatz
-1h
+– Lieferung von Messmitteln nach Aufwand gemäss
+Absatz 1h
 Messvorschriften für Lebensmittelzähler
 
 Fr.
@@ -484,10 +394,10 @@ IV. Schlussbestimmungen
 §8
 
 Aufhebung bisherigen Rechts
-Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 198711 wird
+Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 1987 13 wird
 aufgehoben.
 
-11
+13
 
 G 1987 304 (SRL Nr. 950)
 
@@ -505,13 +415,18 @@ Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-Anhang1
+6
+
+Nr. 950
+Anhang 14
+
 Die vier Eichkreise umfassen folgende Gebiete:
 Eichkreis LU+1:
 Amt Sursee:
 Amt Willisau:
 
-Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch, Nottwil, Ruswil und Wolhusen
+Gemeinden Buttisholz, Grosswangen, Mauensee, Neuenkirch,
+Nottwil, Ruswil und Wolhusen
 alle Gemeinden
 
 Eichkreis LU+2:
@@ -519,33 +434,32 @@ Amt Sursee:
 
 ohne die Gemeinden Buttisholz, Grosswangen, Mauensee,
 Neuenkirch, Nottwil, Ruswil und Wolhusen
-Eichung der Durchlaufzähler für Lebensmittel im ganzen
-Kanton
+Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
 
-Eichkreis LU+3:2
+Eichkreis LU+3: 15
 Amt Entlebuch:
 Amt Luzern:
 Amt Hochdorf:
 
 alle Gemeinden
-Gemeinden Horw, Kriens, Malters und Schwarzenberg
-sowie Ortsteil Littau der Gemeinde Luzern
+Gemeinden Horw, Kriens, Malters und Schwarzenberg sowie
+Ortsteil Littau der Gemeinde Luzern
 Gemeinde Emmen
 
-Eichkreis LU+4:3
+Eichkreis LU+4: 16
 Amt Hochdorf:
 Amt Luzern:
 
 ohne die Gemeinde Emmen
-ohne die Gemeinden Horw, Kriens, Malters und Schwarzenberg und ohne den Ortsteil Littau der Gemeinde Luzern
-Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
+ohne die Gemeinden Horw, Kriens, Malters und Schwarzenberg
+und ohne den Ortsteil Littau der Gemeinde Luzern
+Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im
+ganzen Kanton
 
-1
-Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009
-(G 2008 472).
-2
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010
-(G 2009 460).
-3
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010
-(G 2009 460).
+14
+15
+16
+
+Fassung gemäss Änderung vom 9. Dezember 2008, in Kraft seit dem 1. Januar 2009 (G 2008 472).
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
+Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
