@@ -3,72 +3,46 @@ jurisdiction: "LU"
 number: "25a"
 title: "Verordnung zum Registergesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/62204/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/62208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11757"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-25a
-
-Titel
-
-Verordnung zum Registergesetz (Registerverordnung)
-
-Abkürzung
-Datum
-
-27. November 2009
-
-Inkrafttreten
-
-1. Januar 2010
-
-Fundstelle
-
-G 2009 431
-
-Änderungen
-Rechtstext
-
-HTML
-
-PDF (93KB)
-
-Anhang 1 (1435KB)
-Anhang 2 (1418KB)
-Anhang 3 (1428KB)
-
-SRL Nr. 25a
+Nr. 25a
 Verordnung
 zum Registergesetz (Registerverordnung)
-vom 27. November 2009*
+vom 27. November 2009* (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9, 10 Absatz 5, 11 Absatz 4, 20 Absatz 3 und 22 des Registergesetzes
-vom 25. Mai 20091,
+vom 25. Mai 2009 1,
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
 §1
+
 Aufbau und Nachführung der kantonalen Einwohnerplattform
+
 Die Gemeinden übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten zum Aufbau und zur Nachführung der
-kantonalen Einwohnerplattform nach § 9 des Registergesetzes vom 25. Mai 20092.
+kantonalen Einwohnerplattform nach § 9 des Registergesetzes vom 25. Mai 2009 2.
+
 §2
+
 Nachführung des kantonalen Gebäude- und Wohnungsregisters
+
 Folgende Stellen übermitteln der zentralen Statistikstelle des Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 10 Absatz 3 des Registergesetzes zur Nachführung des kantonalen Gebäude- und Wohnungsregisters:
 a. die Baubewilligungsbehörden der Gemeinden,
 b. die für die Geoinformation zuständige kantonale Stelle,
 c. die Gebäudeversicherung des Kantons Luzern.
+
 §3
 
 Nachführung des kantonalen Betriebs- und Unternehmensregisters
 
 Die gemäss Anhang 3 berechtigten Stellen übermitteln der zentralen Statistikstelle des
-Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 11 Ab-
-
+Kantons nach deren Weisungen unentgeltlich die erforderlichen Daten gemäss § 11
+Absatz 2 des Registergesetzes zur Nachführung des kantonalen Betriebs- und Unternehmensregisters.
 * G 2009 431
 1
 SRL Nr. 25
@@ -77,17 +51,15 @@ SRL Nr. 25. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 2
 
-Nr. 25a
-
-satz 2 des Registergesetzes zur Nachführung des kantonalen Betriebs- und Unternehmensregisters.
-
 §4
 
+Nr. 25a
 Zugriff auf die kantonalen Register
-Die berechtigten Stellen sowie der Inhalt und die Modalitäten der Zugriffsberechtigung
-auf die Daten der kantonalen Register werden in den Anhängen 1–3 bezeichnet.
+
 1
 
+Die berechtigten Stellen sowie der Inhalt und die Modalitäten der Zugriffsberechtigung
+auf die Daten der kantonalen Register werden in den Anhängen 1–3 bezeichnet.
 2
 
 Es werden die folgenden Zugriffsberechtigungen unterschieden:
@@ -109,20 +81,28 @@ Zugriffsberechtigungen gemäss Absatz 2 erteilt.
 
 Die Nutzung von Schnittstellen zum automatischen Datenaustausch (z.B. WebServices) setzt die Zugriffsberechtigungen «Export» und «Abonnement» voraus.
 5
-Die Zugriffsberechtigungen werden individuell für jene Personen vergeben, die innerhalb der Stelle mit der Erfüllung der entsprechenden gesetzlich verankerten Aufgabe beauftragt sind.
+Die Zugriffsberechtigungen werden individuell für jene Personen vergeben, die innerhalb der Stelle mit der Erfüllung der entsprechenden gesetzlich verankerten Aufgabe
+beauftragt sind.
 6
-Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung dieser Verordnung hinsichtlich der
-Zugriffsberechtigungen.
+Die zugriffsberechtigten Stellen tragen für die aus einem kantonalen Register bezogenen Daten die Verantwortung für die Einhaltung der Vorschriften über den Datenschutz,
+insbesondere von § 5a des Datenschutzgesetzes vom 2. Juli 1990 3, der Informatikgesetzgebung sowie dieser Verordnung hinsichtlich der Zugriffsberechtigungen. 4
 
 §5
-1
 
 Gebühren
 
-Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 20073 zur Anwendung.
+1
+
+Die zentrale Statistikstelle des Kantons erhebt für den Zugriff auf die kantonalen
+Register eine Gebühr. Es kommt dabei § 4 der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle vom 11. Dezember 2007 5 zur
+Anwendung.
 
 3
+4
+5
 
+SRL Nr. 38
+Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
 SRL Nr. 28c
 
 Nr. 25a
@@ -130,6 +110,7 @@ Nr. 25a
 3
 
 2
+
 Stellen, die gemäss den §§ 1–3 zur Datenlieferung verpflichtet und gleichzeitig in den
 Anhängen 1–3 als zugriffsberechtigt aufgeführt sind, sind für diejenigen Register, an
 welche sie Daten liefern müssen, von der Gebühr befreit.
@@ -138,7 +119,8 @@ welche sie Daten liefern müssen, von der Gebühr befreit.
 
 Datenübermittlung für die Erstzuweisung des EWID
 
-Die Gemeinden übermitteln der Schweizerischen Post nach den Weisungen der zentralen Statistikstelle unentgeltlich die für die Erstzuweisung des EWID erforderlichen Daten aus den Einwohnerregistern.
+Die Gemeinden übermitteln der Schweizerischen Post nach den Weisungen der zentralen Statistikstelle unentgeltlich die für die Erstzuweisung des EWID erforderlichen
+Daten aus den Einwohnerregistern.
 
 §7
 
@@ -148,8 +130,9 @@ Kosten der Erstzuweisung des EWID
 
 Die durch die Schweizerische Post in Rechnung gestellten Kosten für die Erstzuweisung des EWID werden gemäss § 22 des Registergesetzes zur Hälfte vom Kanton getragen.
 2
-Der Kanton übernimmt dabei von den durch die Schweizerische Post in Rechnung gestellten Kosten die Grundpauschale für alle Gemeinden sowie variable Kosten in Form
-eines fixen Betrages pro Person in Mehrfamilienhäusern.
+Der Kanton übernimmt dabei von den durch die Schweizerische Post in Rechnung
+gestellten Kosten die Grundpauschale für alle Gemeinden sowie variable Kosten in
+Form eines fixen Betrages pro Person in Mehrfamilienhäusern.
 3
 
 Die Gemeinden tragen die für ihre Gemeinde entstehenden variablen Kosten, die nicht
@@ -169,7 +152,7 @@ Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
 
-Anhang 1
+Anhang 11
 Zugriffsberechtigungen kantonale Einwohnerplattform
 (§ 9 Registergesetz; § 4 Registerverordnung)
 A1-1 Merkmalsgruppen
@@ -268,9 +251,10 @@ X
 X
 
 X
-X
 
 Aliasname
+
+X
 
 X
 
@@ -520,9 +504,9 @@ X
 
 X
 
-–
-
 X
+
+–
 
 Name/Vorname der Eltern bei Geburt des Kindes
 
@@ -654,7 +638,11 @@ X
 
 – = keine Berechtigung
 
+1
+
 X = Berechtigung
+
+Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
 
 A1-2 Ereignisgruppen
 Ereignisgruppen
@@ -738,15 +726,14 @@ Lustat Statistik Luzern
 Zentrale Statistikstelle und registerführende Stelle
 
 Identifikatoren
-AHVN EGID EWID
-
-Ereignisgruppen
-
-Raum
 
 Historie Export
 
 Abo
+
+Ereignisgruppen
+
+Raum
 
 (1)
 
@@ -802,6 +789,8 @@ X
 
 X
 
+AHVN EGID EWID
+
 Gemeinden
 Einwohnerkontrolle
 
@@ -809,7 +798,7 @@ Departemente/Dienststellen (DS)/Abteilungen/öffentlich-rechtliche Anstalten
 Bau-, Umwelt- und Wirtschaftsdepartement
 DS Landwirtschaft und Wald
 
-M7
+M4
 
 –
 
@@ -817,7 +806,7 @@ X
 
 –
 
-B
+B, E
 
 KT
 
@@ -889,48 +878,45 @@ X
 
 X
 
-DS Spitäler
+DS Gesundheit
+DS Lebensmittelkontrolle und Veterinärwesen:
+Veterinärwesen
+
+M5
+
+X
+
+–
+
+–
+
+B
+
+KT
+
+–
+
+X
+
+–
 
 M7
 
 X
 
-–
+X
 
-–
+X
 
-B
-
-KT
-
-–
-
-–
-
-–
-
-Kantonsärztliche Dienste
-
-M5
-
-–
-
-–
-
-–
-
-B
+A, B, D, E
 
 KT
 
-–
+X
 
 X
 
 –
-–
-
-Gesundheits- und Sozialdepartement
 
 DS Soziales und Gesellschaft
 
@@ -950,6 +936,28 @@ KT
 
 –
 
+–
+
+DS Soziales und Gesellschaft: Opferhilfe
+
+M6
+
+–
+
+–
+
+–
+
+B, E
+
+KT
+
+–
+
+–
+
+–
+
 DS Wirtschaft und Arbeit (wira): Arbeitsämter (RAV)
 
 M4
@@ -963,6 +971,8 @@ X
 B
 
 KT
+
+–
 
 –
 
@@ -1010,7 +1020,7 @@ X
 
 Luzerner Kantonsspital: Krebsregister
 
-M3
+M2
 
 X
 
@@ -1018,11 +1028,11 @@ X
 
 –
 
-A, B, E
+A, B, D, E
 
 KT
 
-–
+X
 
 X
 
@@ -1030,19 +1040,19 @@ X
 
 Ausgleichskasse Luzern
 
-M4
+M2
 
 X
 
-–
+X
 
-–
+X
 
-B, E
+B bis F
 
 KT
 
-–
+X
 
 X
 
@@ -1068,9 +1078,11 @@ X
 
 X
 
-Kantonspolizei
+Luzerner Polizei
 
 M2
+
+X
 
 X
 
@@ -1086,23 +1098,41 @@ X
 
 X
 
-Amt für Migration
+Luzerner Polizei: Kantonales Passbüro
 
-M3
-
-X
+M2
 
 X
 
 X
 
-B, D, E
+X
+
+A, B, E, F
 
 KT
 
 X
 
-–
+X
+
+X
+
+Amt für Migration
+
+M2
+
+X
+
+X
+
+X
+
+B bis E
+
+KT
+
+X
 
 –
 
@@ -1196,18 +1226,17 @@ X
 
 –
 
-B, E, F
+A bis F
 
 KT
 
-–
+X
 
 –
 
 –
 
 Schlichtungsbehörde für Miete und Pacht
-Staatsanwaltschaft, Amtsstatthalterämter, Jugendanwaltschaft, Kantonales Untersuchungsrichteramt
 
 M7
 
@@ -1227,7 +1256,9 @@ KT
 
 –
 
-M3
+Staatsanwaltschaft
+
+M2
 
 X
 
@@ -1239,7 +1270,7 @@ B, E
 
 KT
 
-–
+X
 
 –
 
@@ -1325,9 +1356,9 @@ X
 
 –
 
-Grundbuchämter, Grundbuchinspektorat
+Grundbuchämter, Leitung Gruppe Grundbuch
 
-M7
+M2
 
 X
 
@@ -1365,10 +1396,11 @@ X
 
 –
 
-–
+Gesundheits- und Sozialdepartement
 
 Justiz- und Sicherheitsdepartement
-X
+
+–
 
 Gerichte
 
@@ -1386,9 +1418,9 @@ X = Berechtigung
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (9) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
-Anhang 2
+Anhang 2 1
 Zugriffsberechtigungen kantonales Gebäude- und Wohnungsregister
-(§ 10 Registergesetz; § 4 Registerverordnung)
+(§ 10 Registergesetz, § 4 Registerverordnung)
 A2-1 Merkmalsgruppen
 Merkmale (ohne Identifikatoren)
 
@@ -1944,7 +1976,11 @@ Bauprojekte und Baustatistik
 
 – = keine Berechtigung
 
+1
+
 X = Berechtigung
+
+Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
 
 A2-2 Ereignisgruppen
 Ereignisgruppen
@@ -1988,7 +2024,9 @@ Merkmalsgruppe
 Stellen
 
 Identifikatoren
-EGID EWID
+EGID
+
+EWID
 
 Ereignisgruppen
 
@@ -2164,9 +2202,6 @@ X
 
 –
 
-DS Verkehr und Infrastruktur (vif): Planung Strassen,
-Lärmschutz
-
 M5
 
 X
@@ -2182,8 +2217,6 @@ KT
 X
 
 –
-
-DS vif: Naturgefahren
 
 M5
 
@@ -2249,7 +2282,23 @@ KT
 
 –
 
-Kantonspolizei
+M6
+
+X
+
+X
+
+A
+
+KT
+
+X
+
+X
+
+–
+
+Luzerner Polizei
 
 M4
 
@@ -2339,6 +2388,20 @@ X
 
 X
 
+DS Verkehr und Infrastruktur (vif): Planung Strassen,
+Lärmschutz
+DS vif: Naturgefahren
+Bildungs- und Kulturdepartement
+DS Hochschulbildung, Kultur und Sport: Denkmalpflege
+Finanzdepartement
+DS Steuern
+Gesundheits- und Sozialdepartement
+IV-Stelle Luzern
+DS Lebensmittelkontrolle und Veterinärwesen:
+Veterinärwesen
+Justiz- und Sicherheitsdepartement
+
+Gerichte
 Verwaltungsgericht
 
 M4
@@ -2357,7 +2420,7 @@ X
 
 –
 
-Grundbuchämter, Grundbuchinspektorat
+Grundbuchämter, Leitung Gruppe Grundbuch
 
 M4
 
@@ -2393,16 +2456,6 @@ X
 
 –
 
-Bildungs- und Kulturdepartement
-DS Hochschulbildung, Kultur und Sport: Denkmalpflege
-Finanzdepartement
-DS Steuern: Immobilienbewertung
-Gesundheits- und Sozialdepartement
-IV-Stelle Luzern
-Justiz- und Sicherheitsdepartement
-
-Gerichte
-
 – = keine Berechtigung
 
 X = Berechtigung
@@ -2416,9 +2469,9 @@ X = Berechtigung
 (7) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
 (8) Abo: Berechtigung zum automatischen Bezug von Daten und Ereignismeldungen im Abonnement
 
-Anhang 3
+Anhang 3 1
 Zugriffsberechtigungen kantonales Betriebs- und Unternehmensregister
-(§ 11 Registergesetz; § 4 Registerverordnung)
+(§ 11 Registergesetz, § 4 Registerverordnung)
 A3-1 Merkmalsgruppen
 Merkmale (ohne Identifikatoren)
 
@@ -2475,7 +2528,7 @@ X
 
 X
 
-–
+X
 
 X
 
@@ -2667,7 +2720,7 @@ X
 
 X
 
-–
+X
 
 –
 
@@ -2719,12 +2772,6 @@ X
 
 –
 
-Gemeindenummer und -name des Bundesamts für Statistik
-
-Unternehmen
-
-Örtliche Einheiten (Arbeitsstätten)
-
 Betriebsart
 
 X
@@ -2757,7 +2804,7 @@ X
 
 X
 
-–
+X
 
 X
 
@@ -2845,11 +2892,21 @@ X
 
 –
 
+Gemeindenummer und -name des Bundesamts für Statistik
+
+Unternehmen
+
+Örtliche Einheiten (Arbeitsstätten)
+
 Statistische Informationen
 
 – = keine Berechtigung
 
+1
+
 X = Berechtigung
+
+Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 56).
 
 A3-2
 
@@ -3048,7 +3105,7 @@ M5
 
 DS Umwelt und Energie
 
-M4
+M3
 
 X
 X
@@ -3060,7 +3117,7 @@ X
 X
 
 A, B
-–
+A, B
 
 KT
 KT
@@ -3135,7 +3192,11 @@ X
 
 X
 
-Kantonsärztliche Dienste
+DS Gesundheit
+DS Lebensmittelkontrolle und Veterinärwesen:
+Lebensmittelkontrolle
+DS Lebensmittelkontrolle und Veterinärwesen:
+Veterinärwesen
 
 M4
 
@@ -3155,8 +3216,6 @@ X
 
 X
 
-DS Lebensmittelkontrolle und Verbraucherschutz
-
 M4
 
 X
@@ -3174,8 +3233,6 @@ KT
 X
 
 X
-
-Veterinärdienst
 
 M3
 
@@ -3243,9 +3300,6 @@ X
 
 X
 
-–
-–
-
 A, B
 
 KT
@@ -3256,17 +3310,24 @@ X
 
 X
 
-Bildungs- und Kulturdepartement
-
-Gesundheits- und Sozialdepartement
+DS wira: Arbeitslosenkasse
 
 M3
 
 X
 
+X
+
+–
+–
+
 A, B
 
 KT
+
+–
+
+–
 
 –
 
@@ -3330,7 +3391,7 @@ X
 
 –
 
-Kantonspolizei
+Luzerner Polizei
 
 M3
 
@@ -3431,7 +3492,7 @@ X
 
 –
 
-Grundbuchämter, Grundbuchinspektorat
+Grundbuchämter, Leitung Gruppe Grundbuch
 
 M4
 
@@ -3471,13 +3532,9 @@ X
 
 –
 
-DS wira: Arbeitslosenkasse
+Bildungs- und Kulturdepartement
 
-X
-
-–
-
-–
+Gesundheits- und Sozialdepartement
 
 Justiz- und Sicherheitsdepartement
 
@@ -3490,6 +3547,7 @@ X = Berechtigung
 (3) BUR-Nummer: Betriebsidentifikator der örtlichen Einheit im Betriebs- und Unternehmensregister (BUR)
 (4) Eidgenössischer Gebäudeidentifikator
 (5) Bezug von Ereignismeldungen gemäss Anhang A3-2 (beschränkt auf Merkmale gemäss zugewiesener Merkmalsgruppe)
+
 (6) Raum: Gemeinden erhalten die Zugriffsberechtigung für ihr Gemeindegebiet (GD), kantonale Stellen für den ganzen Kanton (KT)
 (7) Historie: Berechtigung, bisherige Verläufe eines Unternehmens oder Betriebs auf den Merkmalen zu verfolgen, für die Zugriffsberechtigung besteht
 (8) Export: Berechtigung zum elektronischen Export von Daten (das Ausdrucken von Listen ist für alle Stellen möglich)
