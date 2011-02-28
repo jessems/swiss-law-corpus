@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20110101-it-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20110301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° gennaio 2011)
+del 29 settembre 1995 (Stato 1° marzo 2011)
 
 Il Dipartimento federale dell’interno,
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -186,42 +186,34 @@ drogheria (D);
 
 c.
 
+10
+11
+12
+
 mezzi e apparecchi:
 1. i prodotti del gruppo 05.12.01. Collare cervicale dell’elenco dei mezzi e
 degli apparecchi,
 2. i prodotti del gruppo 34. Materiale per medicazione, dell’elenco dei
 mezzi e degli apparecchi, se utilizzati per la colonna vertebrale;
 
-d.13 diagnostica per immagini:
-10
-11
-12
-13
-
 Introdotti dal n. I dell’O del DFI del 3 lug. 2006 (RU 2006 2957). Abrogati dal
 n. I dell’O del DFI del 5 giu. 2009, con effetto dal 1° lug. 2009 (RU 2009 2821).
-Nuovo testo giusta il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
 Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5283).
-Introdotta dal n. I dell’O del DFI del 10 lug. 2000 (RU 2000 2546). Nuovo testo
-giusta il n. I dell’O del DFI del 9 dic. 2002 (RU 2002 4253).
 
 3
 
 832.112.31
-1.
-2.
-3.
-4.
 
 Assicurazione contro le malattie
 
-radiografia dello scheletro,
-tomografia computerizzata (TC) dello scheletro,
-risonanza magnetica nucleare (RMN) dello scheletro assiale,
-scintigrafia dello scheletro;
-
+d.13 diagnostica per immagini:
+1. radiografia dello scheletro,
+2. tomografia computerizzata (TC) dello scheletro,
+3. risonanza magnetica nucleare (RMN) dello scheletro assiale,
+4. scintigrafia dello scheletro;
 e.14 prestazioni di fisioterapia di cui all’articolo 5.
 
 Sezione 4:15 Prestazioni farmaceutiche
@@ -257,16 +249,28 @@ prescrizione o mandato medico
 Sezione 1: Fisioterapia
 Art. 5
 1 Sono assunti i costi delle seguenti prestazioni dei fisioterapisti ai sensi degli articoli
+
 46 e 47 OAMal o delle organizzazioni ai sensi dell’articolo 52a OAMal, se effettuate
 previa prescrizione medica e nell’ambito del trattamento di malattie del sistema
 muscoloscheletrico o neurologico o di malattie dei sistemi degli organi interni e dei
 sistemi vascolari, sempreché possano essere trattate con la fisioterapia:16
-
+13
 14
 15
 16
 
 4
+
+Introdotta dal n. I dell’O del DFI del 10 lug. 2000 (RU 2000 2546). Nuovo testo
+giusta il n. I dell’O del DFI del 9 dic. 2002 (RU 2002 4253).
+Introdotta dal n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+(RU 2009 3527 6849 n. I).
+Introdotta dal n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3088).
+Nuovo testo giusta il n. I dell’O del DFI del 27 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6083).
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 a.
 
@@ -276,38 +280,17 @@ b.
 
 misure terapeutiche, di consulenza e di istruzione:
 1. chinesiterapia attiva e passiva,
+2. terapia manuale,
+3. fisioterapia per alleviare la tensione,
+4. fisioterapia respiratoria (comprese le inalazioni di aerosol),
+5. terapia medica di allenamento,
+6. fisioterapia linfologica,
+7. chinesiterapia in acqua,
+8. fisioterapia ippoterapica in caso di sclerosi multipla,
+9. fisioterapia cardio-circolatoria,
+10. fisioterapia uroginecologica e urologica;
 
-Introdotta dal n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
-(RU 2009 3527 6849 n. I).
-Introdotta dal n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3088).
-Nuovo testo giusta il n. I dell’O del DFI del 27 ott. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6083).
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
 c.
-
-832.112.31
-
-terapia manuale,
-fisioterapia per alleviare la tensione,
-fisioterapia respiratoria (comprese le inalazioni di aerosol),
-terapia medica di allenamento,
-fisioterapia linfologica,
-chinesiterapia in acqua,
-fisioterapia ippoterapica in caso di sclerosi multipla,
-fisioterapia cardio-circolatoria,
-fisioterapia uroginecologica e urologica;
 
 misure fisiche:
 1. terapia del caldo e terapia del freddo,
@@ -316,6 +299,8 @@ misure fisiche:
 4. ultrasuoni,
 5. idroterapia,
 6. massaggio muscolare e massaggio del tessuto connettivo.17
+
+832.112.31
 
 1bis Le misure terapeutiche di cui all’articolo 5 capoverso 1 numeri 1, 3–5, 7 e 9
 possono essere eseguite individualmente o in gruppi.18
@@ -333,13 +318,11 @@ ca.
 equivalente a 36 sedute, il medico curante deve informarne il medico di fiducia e
 trasmettergli una proposta debitamente motivata in merito alla continuazione della
 terapia. Il medico di fiducia la esamina e propone se, in quale misura e per quale
-durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.21
 
 17
 18
 19
 20
-21
 
 Nuovo testo giusta il n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2821).
@@ -349,8 +332,6 @@ Introdotto dal n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° lug. 200
 (RU 2009 2821).
 Nuovo testo giusta il n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
 (RU 2009 2821).
-Introdotto dal n. I dell’O del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta
-il n. I dell’O del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
 
 5
 
@@ -358,6 +339,7 @@ il n. I dell’O del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 
 
 Assicurazione contro le malattie
 
+durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.21
 5 Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni
 
 secondo l’articolo 13 della legge federale del 19 giugno 195922 su l’assicurazione per
@@ -393,19 +375,19 @@ durata fino al prossimo rapporto la terapia può essere continuata a carico dell
 5 Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni
 
 secondo l’articolo 13 della legge federale del 19 giugno 195927 su l’assicurazione per
-l’invalidità, i costi per la continuazione di una ergoterapia già iniziata sono assunti,
-dopo il compimento dei 20 anni, in virtù del capoverso 4.28
 
+21
 22
 23
 24
 25
 26
 27
-28
 
 6
 
+Introdotto dal n. I dell’O del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta
+il n. I dell’O del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
 RS 831.20
 Introdotto dal n. I dell’O del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta
 il n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
@@ -415,12 +397,13 @@ Nuovo testo giusta il n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° l
 Introdotto dal n. I dell’O del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta
 il n. I dell’O del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
 RS 831.20
-Introdotto dal n. I dell’O del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta
-il n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
+
+l’invalidità, i costi per la continuazione di una ergoterapia già iniziata sono assunti,
+dopo il compimento dei 20 anni, in virtù del capoverso 4.28
 
 Sezione 3:
 Cure dispensate ambulatoriamente o in una casa di cura29
@@ -457,6 +440,7 @@ sintomi della malattia, la somministrazione dei medicamenti o l’impiego
 d’apparecchi medici come pure i controlli necessari;
 b.
 
+28
 29
 30
 31
@@ -472,15 +456,13 @@ ossigeno, inalazioni, esercizi respiratori semplici, aspirazione),
 5. posa di sonde e di cateteri come pure le cure corrispettive,
 6. cure in caso di emodialisi o di dialisi peritoneale,
 7. somministrazione di medicamenti, in particolare per iniezione o perfusione,
-8. somministrazione enterale e parenterale di soluzioni nutritive,
-9. sorveglianza delle perfusioni e delle trasfusioni come pure d’apparecchi
-che servono al controllo e al mantenimento delle funzioni vitali o di uso
-terapeutico,
 
-Nuovo testo giusta il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+Introdotto dal n. I dell’O del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta
+il n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
 RS 832.10
-Nuovo testo giusta il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 RU 2009 3527 6849 n. I).
 Nuovo testo giusta il n. I dell’O del DFI del 20 dic. 2006 (RU 2006 5769).
 
@@ -490,6 +472,13 @@ Nuovo testo giusta il n. I dell’O del DFI del 20 dic. 2006 (RU 2006 5769).
 
 Assicurazione contro le malattie
 
+8.
+9.
+
+somministrazione enterale e parenterale di soluzioni nutritive,
+sorveglianza delle perfusioni e delle trasfusioni come pure d’apparecchi
+che servono al controllo e al mantenimento delle funzioni vitali o di uso
+terapeutico,
 10. lavaggio, pulitura e medicazione di piaghe (compresi decubiti e ulcere)
 e delle cavità del corpo (comprese cure per pazienti con stoma o
 tracheostoma) come pure la pedicure per diabetici,
@@ -526,13 +515,11 @@ Possono altresì essere fornite esclusivamente durante il giorno o durante la no
 
 capoverso 2 LAMal le prestazioni previste al capoverso 2, effettuate da persone e
 istituti di cui al capoverso 1 lettere a–c secondo la valutazione dei bisogni di cui al
-capoverso 2 lettera a e all’articolo 8 dopo un soggiorno ospedaliero e previa prescrizione di un medico dell’ospedale.38
 33
 34
 35
 36
 37
-38
 
 8
 
@@ -540,17 +527,15 @@ Introdotto dal n. I dell’O del DFI del 20 dic. 2006 (RU 2006 5769).
 Introdotto dal n. I dell’O del DFI del 20 dic. 2006 (RU 2006 5769).
 Nuovo testo giusta il n. I dell’O del DFI del 20 dic. 2006 (RU 2006 5769).
 Introdotto dal n. I dell’O del DFI del 20 dic. 2006 (RU 2006 5769).
-Introdotto dal n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+Introdotto dal n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
-Introdotto dal n. I dell’O del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta
-il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527
-6849 n. I).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
-Art. 7a39
-
 832.112.31
+
+capoverso 2 lettera a e all’articolo 8 dopo un soggiorno ospedaliero e previa prescrizione di un medico dell’ospedale.38
+Art. 7a39
 
 Contributi
 
@@ -633,7 +618,23 @@ per bisogni di cure superiori a 220 minuti: 108.00 franchi.
 caso delle strutture diurne o notturne di cui all’articolo 7 capoverso 2ter,
 l’assicurazione versa per ogni giorno o per ogni notte, per le prestazioni secondo
 l’articolo 7 capoverso 2, i contributi previsti al capoverso 3.
+
+38
+
+39
+
+Introdotto dal n. I dell’O del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta
+il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527
+6849 n. I).
+Introdotto dal n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+(RU 2009 3527 6849 n. I).
+
+9
+
+832.112.31
 Art. 7b40
+
+Assicurazione contro le malattie
 
 Assunzione dei costi per le prestazioni delle cure acute e transitorie
 
@@ -641,20 +642,6 @@ Assunzione dei costi per le prestazioni delle cure acute e transitorie
 
 cure acute e transitorie in funzione della loro quotaparte rispettiva. Il Cantone di
 domicilio fissa per ogni anno civile, al più tardi nove mesi prima dell’inizio dello
-39
-40
-
-Introdotto dal n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
-(RU 2009 3527 6849 n. I).
-Introdotto dal n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
-(RU 2009 3527 6849).
-
-9
-
-832.112.31
-
-Assicurazione contro le malattie
-
 stesso, la quotaparte cantonale per gli abitanti del Cantone. La quotaparte cantonale
 ammonta almeno al 55 per cento.
 2 Il Cantone di domicilio versa la sua quotaparte direttamente al fornitore di presta-
@@ -687,6 +674,15 @@ un mandato medico.44
 bisogni concernenti le prestazioni di cui all’articolo 7 capoverso 2.
 6 La durata della prescrizione o del mandato medico non può superare:
 
+40
+41
+42
+43
+44
+45
+
+10
+
 a.
 
 tre mesi, per pazienti affetti da una malattia acuta;
@@ -698,34 +694,27 @@ sei mesi, per pazienti lungodegenti;
 c.
 
 due settimane, per pazienti che necessitano di cure acute e transitorie.45
-
-6bis Per le persone che ricevono un assegno per grandi invalidi dell’assicurazione
-
-vecchiaia e superstiti, dell’assicurazione invalidità e dell’assicurazione infortuni a
-causa di una grande invalidità di grado medio o elevato, il mandato medico o la prescrizione medica è di durata illimitata per quanto concerne le prestazioni attinenti
-alla grande invalidità. L’assicurato deve comunicare all’assicuratore l’esito della
-41
-42
-43
-44
-45
-
-10
-
+Introdotto dal n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+(RU 2009 3527 6849).
 RS 832.10
 Nuovo testo giusta il n. I dell’O del DFI del 3 lug. 1997, in vigore dal 1° lug. 1998
 (RU 1997 2039).
-Introdotto dal n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+Introdotto dal n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
-Nuovo testo giusta il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
-Nuovo testo giusta il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2010
 (RU 2009 3527 6849 n. I).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
 
+6bis Per le persone che ricevono un assegno per grandi invalidi dell’assicurazione
+
+vecchiaia e superstiti, dell’assicurazione invalidità e dell’assicurazione infortuni a
+causa di una grande invalidità di grado medio o elevato, il mandato medico o la prescrizione medica è di durata illimitata per quanto concerne le prestazioni attinenti
+alla grande invalidità. L’assicurato deve comunicare all’assicuratore l’esito della
 revisione dell’assegno per grandi invalidi. Al termine di una siffatta revisione, il
 mandato medico o la prescrizione medica vanno rinnovati.46
 7 Le prescrizioni e i mandati medici di cui al capoverso 6 lettere a e b possono essere
@@ -771,16 +760,16 @@ Art. 9a51
 
 Introdotto dal n. I dell’O del DFI del 18 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2436).
-Nuovo testo giusta il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
 Introdotto dal n. I dell’O del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta
-il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527
+il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527
 6849 n. I).
 RS 832.10
-Nuovo testo giusta il n. I dell'O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3527 6849 n. I).
 Introdotto dal n. I dell’O del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato
-dal n. I dell'O del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527
+dal n. I dell’O del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527
 6849 n. I).
 
 11
@@ -1007,9 +996,9 @@ Nuovo testo giusta il n. I dell’O del DFI del 21 nov. 2007, in vigore dal 1° 
 RS 832.10
 Introdotto dal n. I dell’O del DFI del 21 nov. 2007 (RU 2007 6839). Nuovo testo giusta
 il n. I dell’O del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-Nuovo testo giusta il n. I dell'O del 2 dic. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 2 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5837).
-Nuova espr. giusta il n. I dell'O del DFI del 14 giu. 2010, in vigore dal 1° lug. 2010
+Nuova espr. giusta il n. I dell’O del DFI del 14 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2755). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del DFI del 27 ott. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6083).
@@ -1189,7 +1178,7 @@ alcuna franchigia.
 
 67
 
-Nuovo testo giusta il n. I dell'O del DFI del 2 dic. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del DFI del 2 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5837).
 
 17
@@ -1405,7 +1394,7 @@ Malignant Hyperthermia Group.
 
 20
 
-Nuovo testo giusta il n. I dell'O del DFI del 14 giu. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del DFI del 14 giu. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2755).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
@@ -2353,7 +2342,7 @@ documenti.
 Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013).
 RS 812.21
 RS 812.212.21
-Abrogato dal n. I dell'O del DFI del 1° lug. 2009, con effetto dal 1° ott. 2009
+Abrogato dal n. I dell’O del DFI del 1° lug. 2009, con effetto dal 1° ott. 2009
 (RU 2009 4251).
 123 Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dal
 n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757).
@@ -2432,13 +2421,13 @@ Francia e Austria. Si può eseguire il paragone con ulteriori Stati.131
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3088).
 Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013).
-Abrogato dal n. I dell'O del DFI del 1° lug. 2009, con effetto dal 1° ott. 2009
+Abrogato dal n. I dell’O del DFI del 1° lug. 2009, con effetto dal 1° ott. 2009
 (RU 2009 4251).
 Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013).
 Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal
-n. I dell'O del DFI del 1° lug. 2009, con effetto dal 1° ott. 2009 (RU 2009 4251).
+n. I dell’O del DFI del 1° lug. 2009, con effetto dal 1° ott. 2009 (RU 2009 4251).
 Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013).
-Nuovo testo giusta il n. I dell'O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
+Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4251).
 
 35
@@ -2522,9 +2511,9 @@ documenti:
 132
 
 Introdotto dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088). Nuovo testo giusta
-il n. I dell'O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
+il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
 133 Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta
-il n. I dell'O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
+il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
 
 36
 
@@ -2581,7 +2570,7 @@ anni che hanno preceduto la scadenza del brevetto secondo l’articolo 65c capov
 
 Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757).
 Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757).
-Nuovo testo giusta il n. I dell'O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
+Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4251).
 
 37
@@ -2643,7 +2632,7 @@ ivi indicato va pagata una tassa annua di 20 franchi.
 Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I
 dell’O del DFI del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6839).
 Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta
-il n. I dell'O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
+il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
 Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I
 dell’O del DFI del 24 set. 2007 (RU 2007 4443 4633).
 Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757).
@@ -2657,29 +2646,51 @@ Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 Sezione 4:143 Aliquota percentuale dei medicamenti
 Art. 38a144
-1 L’aliquota percentuale ammonta al 20 % dei costi eccedenti la franchigia, per:145
+1 Per i medicamenti il cui prezzo massimo supera di almeno il 20 per cento la media
 
-a.146 un preparato originale, quando questo è sostituibile con un generico figurante
-nell’elenco delle specialità e il cui prezzo massimo (art. 67 cpv. 1bis OAMal)
-è inferiore del 20 % almeno rispetto a quello del preparato originale corrispondente;
-b.
+dei prezzi massimi dei prodotti che rientrano nel terzo meno caro di tutti i medicamenti con il medesimo principio attivo figuranti nell’elenco delle specialità,
+l’aliquota percentuale ammonta al 20 per cento dei costi eccedenti la franchigia.
+2 Per il calcolo della media del terzo meno caro, è determinante il prezzo massimo
 
-il medicamento in co-marketing ai sensi dell’articolo 2 lettera c dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 2001147
-concernente l’omologazione semplificata e l’obbligo di notificazione di
-medicamenti (OOSM) corrispondente al preparato originale di cui alla lettera a.
+della confezione che raggiunge la cifra d’affari più elevata per dosaggio di una forma
+commerciale di tutti i medicamenti con il medesimo principio attivo figuranti
+nell’elenco delle specialità. Non sono considerate le confezioni che non generano
+alcuna cifra d’affari per un periodo di tre mesi consecutivi prima della determinazione della media del terzo meno caro dei medicamenti con il medesimo principio
+attivo.
+3 La media del terzo meno caro è determinata il 1° novembre oppure al momento
 
-2 Se
+dell’ammissione del primo generico nell’elenco delle specialità.
+4 Se allo scadere del brevetto il titolare dell’omologazione per un preparato originale
 
-il medico o il chiropratico prescrivono esplicitamente, per motivi d’ordine
-medico, un preparato originale, il capoverso 1 non è applicabile.148
+o per un medicamento in co-marketing riduce in un’unica volta il prezzo di fabbrica
+per la consegna adeguandolo al livello di prezzo del generico secondo l’articolo 65c
+capoverso 2 OAMal, per tale medicamento si applica nei primi 24 mesi di questa
+riduzione di prezzo un’aliquota percentuale pari al 10 per cento dei costi eccedenti la
+franchigia.
+5 Se il medico o il chiropratico prescrive esplicitamente, per motivi d’ordine medico,
 
-3 Il medico o il chiropratico informano il paziente dell’esistenza di almeno un gene-
+un preparato originale, il capoverso 1 non è applicabile.
+6 Il medico o il chiropratico informa il paziente dell’esistenza di almeno un generico
 
-rico figurante nell’elenco delle specialità, idoneo a sostituire il preparato originale.149
+figurante nell’elenco delle specialità, idoneo a sostituire il preparato originale.
 
 Titolo 2: Condizioni per la fornitura di prestazioni
-Capitolo 1:150 …
+Capitolo 1:145 …
 Art. 39
+
+143
+
+Introdotta dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2006 23).
+144 Nuovo testo giusta il n. I dell’O del DFI del 2 feb. 2011, in vigore dal 1° mar. 2011
+(RU 2011 657). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+145 Abrogato dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013).
+
+39
+
+832.112.31
+
+Assicurazione contro le malattie
 
 Capitolo 2: Scuole di chiropratica
 Art. 40
@@ -2689,36 +2700,8 @@ istituti seguenti sono riconosciuti siccome scuole di chiropratica ai sensi
 dell’articolo 44 capoverso 1 lettera a OAMal:
 a.
 
-143
-144
-145
-146
-147
-
-148
-149
-150
-
 Canadian Memorial Chiropractic College
 1900 Bayview Avenue, Toronto, Ontario, M4G 3E6, Canada;
-
-Introdotta dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2006 23).
-Vedi anche le disp. fin. della mod. del 12 dic. 2005 alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2005 (RU 2006 21).
-Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2005 (RU 2006 21).
-[RU 2001 3469. RU 2006 3623 art. 43]. Vedi ora l’O dell’Istituto svizzero per gli agenti
-terapeutici del 2 set. 2006 concernente l’omologazione semplificata di medicamenti e
-l’omologazione di medicamenti con procedura di notifica (RS 812.212.23).
-Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2005 (RU 2006 21).
-Nuovo testo giusta il n. I dell’O del DFI del 12 dic. 2005 (RU 2006 21).
-Abrogato dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013).
-
-39
-
-832.112.31
-
-Assicurazione contro le malattie
 
 b.
 
@@ -2769,14 +2752,27 @@ Texas Chiropractic College
 k.
 
 Western States Chiropractic College
-2900 N.E. 132nd Avenue, Portland, Oregon 97230, USA.151
+2900 N.E. 132nd Avenue, Portland, Oregon 97230, USA.146
 
 2 Oltre agli istituti menzionati al capoverso 1, in singoli casi i Cantoni possono
 
 riconoscere come equivalente un’altra scuola di chiropratica. I Cantoni esaminano la
-scuola e garantiscono l’equivalenza con gli istituti menzionati al capoverso 1.152
+scuola e garantiscono l’equivalenza con gli istituti menzionati al capoverso 1.147
 
-Capitolo 3:153
+146
+
+Nuovo testo giusta il n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2006 23).
+147 Introdotto dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2006 23).
+
+40
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+Capitolo 3:148
+
+832.112.31
 
 …
 
@@ -2791,20 +2787,6 @@ Formazione e perfezionamento
 
 OAMal il conseguimento degli studi universitari in medicina dentaria, medicina
 veterinaria, chimica, biochimica, biologia o microbiologia.
-151
-
-Nuovo testo giusta il n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2006 23).
-152 Introdotto dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2006 23).
-153 Abrogato dal n. I dell’O del DFI del 9 giu. 1999 (RU 1999 2517).
-
-40
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
-
 2 È ritenuto formazione superiore ai sensi dell’articolo 54 capoverso 2 OAMal il
 
 conseguimento del diploma di assistente di laboratorio con formazione speciale
@@ -2816,9 +2798,9 @@ lettera b OAMal quella riconosciuta dall’Associazione svizzera dei direttori d
 clinica o microbiologia medica. Il Dipartimento federale dell’interno (dipartimento)
 decide l’equipollenza di un perfezionamento non rispondente alle norme della
 FAMH.
-4 …154
+4 …149
 
-Art. 43155
+Art. 43150
 
 Esigenze supplementari in materia di genetica medica
 
@@ -2833,12 +2815,30 @@ equipollente dal Dipartimento federale dell’interno;
 
 b.
 
-i quali, per tali analisi, hanno ottenuto un’autorizzazione dell’UFSP di eseguire esami genetici sull’essere umano.156
+i quali, per tali analisi, hanno ottenuto un’autorizzazione dell’UFSP di eseguire esami genetici sull’essere umano.151
 
 2 Singole analisi del capitolo «Genetica» dell’elenco delle analisi possono anche
 
 essere eseguite nei laboratori il cui direttore attesta un perfezionamento riconosciuto
 dalla FAMH o riconosciuto equipollente dal Dipartimento federale dell’interno e
+
+148
+149
+150
+
+Abrogato dal n. I dell’O del DFI del 9 giu. 1999 (RU 1999 2517).
+Abrogato dal n. I dell’O del DFI del 4 apr. 2007 (RU 2007 1367).
+Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
+(RU 2003 5283). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+151 Nuovo testo giusta il n. I dell’O del DFI del 4 apr. 2007 (RU 2007 1367). Vedi anche le
+disp. fin. di detta mod. alla fine del presente testo
+
+41
+
+832.112.31
+
+Assicurazione contro le malattie
+
 comprendente la genetica medica. I requisiti posti al perfezionamento necessario per
 le singole analisi sono definiti nell’elenco delle analisi mediante un suffisso.
 
@@ -2848,91 +2848,70 @@ Art. 44
 Abrogazione del diritto previgente
 
 Sono abrogate:
+
+152
+153
+154
+155
+156
+157
+158
+159
+160
+
+42
+
 a.
 
 l’ordinanza 2 del DFI sull’assicurazione contro le malattie del 16 febbraio
-1965157 che stabilisce i contributi degli assicurati alle spese di diagnosi e di
+1965152 che stabilisce i contributi degli assicurati alle spese di diagnosi e di
 trattamento della tubercolosi;
-
-154
-155
-
-Abrogato dal n. I dell’O del DFI del 4 apr. 2007 (RU 2007 1367).
-Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
-(RU 2003 5283). Vedi anche le disp. fin. di detta modifica alla fine del presente testo.
-156 Nuovo testo giusta il n. I dell’O del DFI del 4 apr. 2007 (RU 2007 1367). Vedi anche le
-disp. fin. di detta modifica alla fine del presente testo
-157 [RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
-
-41
-
-832.112.31
-
-Assicurazione contro le malattie
 
 b.
 
 l’ordinanza 3 del DFI sull’assicurazione contro le malattie del 5 maggio
-1965158 concernente l’esercizio del diritto ai sussidi federali per la cura
+1965153 concernente l’esercizio del diritto ai sussidi federali per la cura
 medica e i medicamenti degli invalidi;
 
 c.
 
 l’ordinanza 4 del DFI sull’assicurazione contro le malattie del 30 luglio
-1965159 concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
+1965154 concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
 
 d.
 
 l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre
-1965160 concernente gli istituti di chiropratica riconosciuti;
+1965155 concernente gli istituti di chiropratica riconosciuti;
 
 e.
 
 l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre
-1965161 concernente le terapie scientificamente riconosciute che devono
+1965156 concernente le terapie scientificamente riconosciute che devono
 essere prese a carico dalle casse malati riconosciute;
 
 f.
 
 l’ordinanza 8 del DFI sull’assicurazione contro le malattie del 20 dicembre
-1985162 concernente i trattamenti psicoterapeutici a carico delle casse malati
+1985157 concernente i trattamenti psicoterapeutici a carico delle casse malati
 riconosciute;
 
 g.
 
 l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre
-1990163 concernente determinati provvedimenti diagnostici e terapeutici a
+1990158 concernente determinati provvedimenti diagnostici e terapeutici a
 carico delle casse malati riconosciute;
 
 h.
 
 l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre
-1968164 concernente l’ammissione di medicamenti nell’elenco delle specialità;
+1968159 concernente l’ammissione di medicamenti nell’elenco delle specialità;
 
 i.
 
-l’ordinanza del DFI del 28 dicembre 1989165 concernente i medicamenti
+l’ordinanza del DFI del 28 dicembre 1989160 concernente i medicamenti
 obbligatoriamente a carico delle casse malati riconosciute;
 
-k.
-
-l’ordinanza del DFI del 23 dicembre 1988166 concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
-
-Art. 45167
-
-158
-159
-160
-161
-162
-163
-164
-165
-166
-167
-
-42
-
+[RU 1965 131, 1970 949, 1971 1719, 1986 1487 n. II]
 [RU 1965 423, 1968 968, 1974 688, 1986 891]
 [RU 1965 612, 1986 1487 n. II]
 [RU 1965 1201, 1986 1487 n. II, 1988 973]
@@ -2941,68 +2920,63 @@ Art. 45167
 [RU 1991 519, 1994 743 1078, 1995 891]
 [RU 1968 1463, 1986 1487]
 [RU 1990 127, 1991 959, 1994 765]
-[RU 1989 374, 1995 750 3688]
-Abrogato dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088).
 
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
-Art. 46
+k.
 
 832.112.31
 
-Entrata in vigore168
+l’ordinanza del DFI del 23 dicembre 1988161 concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
+
+Art. 45162
+Art. 46
+
+Entrata in vigore163
 
 1 La presente ordinanza entra in vigore il 1° gennaio 1996.
-2 …169
-3 …170
+2 …164
+3 …165
 
-Disposizione finale della modifica del 17 novembre 2003171
+Disposizione finale della modifica del 17 novembre 2003166
 I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH non
 comprendente la genetica medica e che, prima dell’entrata in vigore della presente
 modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2
 possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato
 della FAMH che ne certifichi l’esperienza in genetica medica conformemente al
 punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001
-(complemento «diagnostica DNA/RNA»)172.
+(complemento «diagnostica DNA/RNA»)167.
 
-Disposizione finale della modifica del 12 dicembre 2005173
+Disposizione finale della modifica del 12 dicembre 2005168
 Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previsto
 all’articolo 38a al più tardi entro il 1° aprile 2006.
 
-Disposizioni finali della modifica del 3 luglio 2006174
+Disposizioni finali della modifica del 3 luglio 2006169
 1 Per il periodo compreso tra il 1° luglio e il 30 settembre 2006 l’assunzione dei costi
 
 per la tomografia ad emissione di positroni (PET) è effettuata secondo l’allegato 1
-numero 9.2 della versione del 9 novembre 2005175.176
-2 Per i trattamenti psicoterapeutici iniziati prima dell’entrata in vigore della presente
-
-modifica177 si applicano gli articoli 2 e 3 della versione del 29 settembre 1995178.
-
+numero 9.2 della versione del 9 novembre 2005170.171
+161
+162
+163
+164
+165
+166
+167
 168
 169
-170
-171
-172
-173
-174
-175
-176
-177
-178
 
+[RU 1989 374, 1995 750 3688]
+Abrogato dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088).
 Nuovo testo giusta il n. I dell’O del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996
 (RU 1996 1232).
 Abrogato dal n. I dell’O del DFI del 15 gen. 1996 (RU 1996 909).
 Abrogato dal n. I dell’O del DFI del 26 feb. 1996 (RU 1996 1232).
 RU 2003 5283
-Non pubblicato nella RU. Questo regolamento con le disposizioni transitorie può essere
-consultato presso l’UFSP, Schwarzenburgstr. 165, 3003 Berna.
+Non pubblicato nella RU. Questo regolamento con le disp. trans. può essere consultato
+presso l’UFSP, Schwarzenburgstr. 165, 3003 Berna.
 RU 2006 21
 RU 2006 2957
-RU 2006 23
-In vigore dal 1° lug. 2006.
-La modifica entra in vigore il 1° gen. 2007.
-RU 1995 4964
 
 43
 
@@ -3010,17 +2984,21 @@ RU 1995 4964
 
 Assicurazione contro le malattie
 
-Disposizioni finali della modifica del 4 aprile 2007179
+2 Per i trattamenti psicoterapeutici iniziati prima dell’entrata in vigore della presente
+
+modifica172 si applicano gli articoli 2 e 3 della versione del 29 settembre 1995173.
+
+Disposizioni finali della modifica del 4 aprile 2007174
 1 I direttori di laboratori che non soddisfano le esigenze di cui all’articolo 42 capo-
 
 verso 3 e che secondo il diritto anteriore erano autorizzati ad eseguire determinate
 analisi speciali continuano ad esserlo anche dopo l’entrata in vigore della modifica
-del 4 aprile 2007.180
+del 4 aprile 2007.175
 2 Per le domande pendenti al momento dell’entrata in vigore della modifica del
 
 4 aprile 2007 si applica il diritto anteriore.
 
-Disposizioni finali della modifica del 21 settembre 2007181
+Disposizioni finali della modifica del 21 settembre 2007176
 1 L’UFSP
 
 esamina i prezzi di fabbrica per la consegna dei preparati originali
@@ -3046,11 +3024,27 @@ aprile e settembre 2007.
 effetto a partire dal 1° marzo 2008 fino al prezzo medio di fabbrica per la consegna
 calcolato secondo il capoverso 3, se:
 
-179
-180
-181
+170
+171
+172
+173
+174
+175
+176
 
 44
+
+RU 2006 23
+In vigore dal 1° lug. 2006.
+La mod. entra in vigore il 1° gen. 2007.
+RU 1995 4964
+RU 2007 1367
+La mod. entra in vigore il 1° apr. 2007.
+RU 2007 4443
+
+Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
+
+832.112.31
 
 a.
 
@@ -3063,14 +3057,6 @@ fino al 30 novembre 2007 l’azienda non ha presentato domanda di riduzione
 del prezzo di fabbrica per la consegna con effetto a partire dal 1° marzo 2008
 fino a un importo che superi dell’8 per cento al massimo il prezzo di fabbrica
 per la consegna calcolato secondo il capoverso 3.
-
-RU 2007 1367
-La mod. entra in vigore il 1° apr. 2007.
-RU 2007 4443
-
-Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
-
-832.112.31
 
 5 La riduzione di prezzo secondo il capoverso 4 può avvenire progressivamente. Se
 
@@ -3085,13 +3071,26 @@ la riduzione di prezzo su domanda calcolata secondo il capoverso 4 lettera b è 
 
 adegua pure i prezzi dei corrispettivi generici secondo le disposizioni vigenti.
 
+Disposizioni transitorie della modifica del 2 febbraio 2011177
+1 In deroga all’articolo 38a capoverso 3, la media del terzo meno caro è determinata
+
+nel 2011 solo il 1° luglio e nel 2012 il 1° gennaio e il 1° novembre.
+2 Per tutti i preparati originali e i medicamenti in co-marketing il cui prezzo di fab-
+
+brica per la consegna è stato ridotto prima del 1° luglio 2009 in un’unica volta al
+livello di prezzo del generico in vigore allo scadere del brevetto, l’aliquota percentuale secondo l’articolo 38a capoverso 1 è determinata il 1° luglio 2011.
+
+177
+
+RU 2011 657
+
 45
 
 832.112.31
 
 Assicurazione contro le malattie
 
-Allegato 1182
+Allegato 1178
 (art. 1)
 
 Rimunerazione da parte dell’assicurazione obbligatoria delle
@@ -3101,7 +3100,7 @@ Il presente allegato si basa sull’articolo 1 dell’ordinanza sulle prestazion
 contiene quindi un’enumerazione esaustiva delle prestazioni mediche a carico o no
 dell’assicurazione. Nello stesso sono registrate:
 
-182
+178
 
 46
 
@@ -3329,9 +3328,9 @@ endovasale di varici
 
 No
 
-183
-184
-185
+179
+180
+181
 
 Decisione
 valida
@@ -3354,7 +3353,7 @@ dell’obesità (Richtlinien zur operativen
 Behandlung von Übergewicht, solo in
 tedesco) dello Swiss Study Group for
 Morbid Obesity (SMOB) del
-9.11.2010183.
+9.11.2010179.
 Esecuzione in centri che, sulla base della
 loro organizzazione e del personale, sono
 in grado di osservare le direttive dello
@@ -3385,10 +3384,10 @@ donatore, compreso il trattamento per
 eventuali complicazioni, nonché le
 prestazioni secondo l’articolo 14
 capoversi 1 e 2 della legge federale
-dell’8 ottobre 2004184 sul trapianto di
+dell’8 ottobre 2004180 sul trapianto di
 organi, tessuti e cellule (legge sui
 trapianti) e secondo l’articolo 12
-dell’ordinanza del 16 marzo 2007185
+dell’ordinanza del 16 marzo 2007181
 concernente il trapianto di organi,
 tessuti e cellule umani (ordinanza sui
 trapianti).
@@ -4257,7 +4256,7 @@ Sì
 
 Sì
 
-186
+182
 
 58
 
@@ -4270,7 +4269,7 @@ Esecuzione secondo le prescrizioni del
 Therapy (Fact)»: «FACT-JACIE International Standards For Cellular Therapy
 Product Collection, Processing and
 Administration. Fourth edition»
-dell’ottobre 2008186.
+dell’ottobre 2008182.
 Sono incluse le spese d’operazione sul
 donatore, compreso il trattamento di
 eventuali complicazioni, nonché le
@@ -5719,15 +5718,6 @@ a partire dal
 – naevus teleangiectaticus
 – condylomata
 acuminata
-
-Sì
-
-1.1.1993
-
-Sì
-
-1.1.1993
-
 – cicatrici dell’acne
 – cheloide
 Terapia climatica al
@@ -5740,6 +5730,14 @@ per il trattamento dei
 disturbi acuti e cronici
 della cicatrizzazione
 di ferite della pelle
+
+Sì
+
+1.1.1993
+
+Sì
+
+1.1.1993
 
 No
 No
@@ -6432,22 +6430,22 @@ emissione di positroni
 (PET)
 1. Esecuzione nei centri che soddisfano
 le direttive amministrative del
-20 giugno 2008187 della Società svizzera di medicina nucleare (SSMN).
+20 giugno 2008183 della Società svizzera di medicina nucleare (SSMN).
 2. Per le seguenti indicazioni:
 a. in cardiologia:
 – come provvedimento preoperatorio in caso di trapianto cardiaco.
 b. in oncologia:
 – secondo le direttive cliniche
 relative a FDG-PET del
-7 aprile 2008188 della SSMN.
+7 aprile 2008184 della SSMN.
 No
 Mediante F-2- fluorodesossiglucosio
 (FDG), per le indicazioni seguenti:
 
 Magnetoencefalografia
 
-187
-188
+183
+184
 
 80
 
@@ -6890,12 +6888,12 @@ fiducia.
 
 Assicurazione contro le malattie
 
-Allegato 2189
+Allegato 2185
 (art. 20)
 
 Elenco dei mezzi e degli apparecchi (EMAp)
 
-189
+185
 
 86
 
@@ -6907,12 +6905,12 @@ e prezzi.
 Prestazioni dell’assicurazione obbligatoria delle cure medico-sanitarie
 
 832.112.31
-Allegato 3190
+Allegato 3186
 (art. 28)
 
 Elenco delle analisi
 
-190
+186
 
 Non pubblicato nella RU (art. 28) (vedi RU 2009 1669 3173 6083, 2010 2755 5837).
 La modifica può essere consultata al seguente indirizzo Internet http://www.ufsp.admin.ch
@@ -6924,12 +6922,12 @@ La modifica può essere consultata al seguente indirizzo Internet http://www.ufs
 
 Assicurazione contro le malattie
 
-Allegato 4191
+Allegato 4187
 (art. 29)
 
 Elenco dei medicamenti con tariffa
 
-191
+187
 
 88
 
