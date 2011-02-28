@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/611.2-071.html"
+version: "2011-03-01"
+source: "https://zh.odat.ch/cc/611.2-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -575,14 +575,16 @@ Bestimmungen gemäss § 39 lit. d
 | – Investitionsbeiträge an kommunale Tages-sonderschulen | 65 Abs. 2 lit. b 2 |  |
 | – Beiträge an die auswärtige Sonderschulung und -erziehung – Beiträge an den Schulpsychologischen Dienst | 65 Abs. 2 lit. b 3 1 ÜB VSG |  |
 | LS 413.21 | Mittelschulgesetz Staatsbeiträge an ausserkantonale Mittelschulen 34 aufgrund von Vereinbarungen gemäss § 34 |  |
-| LS 413.30 | Gesetz über die Trägerschaft der Berufsschulen – Staatsbeiträge an nichtstaatliche Berufsfachschulen | 2 |
-| – Kostenanteile an übrige Einrichtungen und Veranstaltungen der Berufsschulen | 4 Abs. 1 |  |
+| LS 413.30 | Gesetz über die Trägerschaft der Berufsschulen – Staatsbeiträge an nichtstaatliche Berufsfachschulen – Kostenanteile an übrige Einrichtungen und Veranstaltungen der Berufsschulen | 2 4 Abs. 1 |
+| LS 413.31<sup>[^6]</sup> | Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) – Staatsbeiträge an nichtkantonalen Berufsfachschul- und Berufsmaturitätsunterricht | 36 Abs. 1 |
 | LS 413.41 | Gesetz über die hauswirtschaftliche Fortbildung – Staatsbeiträge an die hauswirtschaftliche Fortbildung | 8 |
 | LS 414.12 | Interkantonale Fachhochschulvereinbarung ab 2005 – Beiträge an die Ausbildungskosten der Studierenden | 3 |
 | LS 414.418 | Interkantonale Vereinbarung über die Hochschule für Heilpädagogik Zürich – Jährlicher Beitrag an die Hochschule | 33 Ziff. 1 |
 | LS 415.17 | Interkantonale Universitätsvereinbarung – Beiträge an die Ausbildungskosten der Studierenden | 3 |
 | LS 415.171 | Interkantonales Konkordat über universitäre Koordination – Beitrag an Kosten der Schweiz. Universitätskonferenz | 4 Abs. 3 |
 | LS 415.22 | Verordnung über das Ruhegehalt der Professorinnen und Professoren der Universität Zürich – Ruhegehälter der Professorinnen und Professoren | Verordnung |
+| SR 613.21<sup>[^6]</sup> | Verordnung über den Finanz- und Lastenausgleich (FiLaV) – Beiträge an den Ressourcenausgleich | Art. 25 und 50 |
+| LS 700.1<sup>[^6]</sup> | Planungs- und Baugesetz (PBG) 217 Abs. 1 – Kostenanteile für Massnahmen zur Erhaltung oder Pflege von Ortsbildern von kantonaler und regionaler Bedeutung |  |
 | LS 722.1 | Strassengesetz – Kostenanteile für den Bau von Gemeindestrassen | 29 Abs. 1 |
 | – Kostenanteile für den Unterhalt von Gemeindestrassen | 30 Abs. 1 |  |
 | – Kostenanteile an die Städte Zürich und Winterthur für den Bau und Unterhalt von Strassen mit überkommunaler Bedeutung | 46 und 47 |  |
@@ -591,6 +593,8 @@ Bestimmungen gemäss § 39 lit. d
 | SR 837.0 | Arbeitslosenversicherungsgesetz des Bundes – Kantonsbeitrag an den Bund für den AVIG-Vollzug | Art. 92 Abs. 7<sup>bis</sup> |
 | LS 851.1 | Sozialhilfegesetz – Wirtschaftliche Hilfe | 44 |
 | LS 852.2 | Gesetz über Jugendheime und Pflegekinderfürsorge – Kostenanteile an von Gemeinden oder privaten Trägern geführte Jugendheime – Beiträge für zürcherische Kinder und Jugendliche in ausserkantonalen Heimen | 7 9b |
+| LS 855.1<sup>[^6]</sup> | Pflegegesetz – Kostenanteile für Leistungen der Akut- und Übergangspflege – Kostenanteile für Pflegeleistungen von Pflegeheimen und ambulanten Leistungserbringern | 10 Abs. 3 15 Abs. 4, i.V. m. 9 Abs. 4 |
+| – Kostenanteile für nichtpflegerische Spitex-Leistungen | 13 Abs. 3, 18 Abs. 1 |  |
 | LS 855.2 | Gesetz über Invalideneinrichtungen für Erwachsene – Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen | 16 Abs. 1 lit. b |
 | LS 915.3 | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft – Beitrag an Betriebskosten der Hochschule | 7 |
 
@@ -599,3 +603,4 @@ Bestimmungen gemäss § 39 lit. d
 [^3]: LS 172.11.
 [^4]: LS 101.
 [^5]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^6]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063). In Kraft seit 1. März 2011.
