@@ -1,91 +1,65 @@
 ---
 jurisdiction: "VD"
 number: "850.527"
-title: "DÉCRET instituant pour les jeunes orphelins pauvres du canton un établissement rural dit \"Orphelinat Desponds-Montagnon\", à Vufflens-la-Ville, et accordant dans ce but au Conseil d'Etat un crédit de 57 500 francs, pour construction d'une maison d'habitation avec dépendances"
+title: "DÉCRET autorisant l'institution \"Orphelinat Desponds-Montagnon\" à vendre son domaine principalement à un agriculteur ainsi qu'à l'Etat de Vaud, et prononçant la dissolution de l'institution dont la fortune sera intégralement versée au Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée"
 lang: "fr"
-version: "1911-05-30"
-source: "https://www.lexfind.ch/tolv/95242/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/95249/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18846"
 format: "pdf"
 ---
 
-Adopté le 18.05.1911, entrée en vigueur le 30.05.1911 - Etat au 01.03.2011 (en vigueur)
+Adopté le 18.01.2011, entrée en vigueur le 01.03.2011 - Etat au 01.03.2011 (en vigueur)
 
 DÉCRET
 850.527
-instituant pour les jeunes orphelins pauvres du canton un établissement rural dit
-"Orphelinat Desponds-Montagnon", à Vufflens-la-Ville, et accordant dans ce but au
-Conseil d'Etat un crédit de 57 500 francs, pour construction d'une maison d'habitation
-avec dépendances
+autorisant l'institution "Orphelinat Desponds-Montagnon" à vendre son domaine
+principalement à un agriculteur ainsi qu'à l'Etat de Vaud, et prononçant la dissolution de
+l'institution dont la fortune sera intégralement versée au Fonds pour la protection de la
+jeunesse et en faveur de l'enfance malheureuse et abandonnée
 (Din-Desponds)
-du 18 mai 1911
+du 18 janvier 2011
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
+vu le décret du Grand Conseil du 18 mai 1911 instituant l'Orphelinat Desponds-Montagnon
+vu l'arrêté du Conseil d'Etat du 12 décembre 1938 instituant un comité de surveillance de l'Orphelinat
+Desponds-Montagnon
 vu le projet de décret présenté par le Conseil d'Etat
 décrète
 
 Art. 1
 1
 
-En exécution de la clause 10 du testament de François Desponds-Montagnon, homologué le 18 mars 1907, par laquelle il
-institue pour son seul et unique héritier l'Etat de Vaud, il est fondé à Vufflens-la-Ville, sous le titre d'Orphelinat
-Desponds-Montagnon, un établissement rural de charité publique.
+L'Orphelinat Desponds-Montagnon, par son Comité de surveillance, est autorisé à vendre son domaine, soit 147'768 m² à
+Monsieur David Goy et Madame Nadine Frossard Goy, demeurant à Vufflens-la-Ville, pour la somme de fr. 1'300'000.–,
+et 27'000 m² à l'Etat de Vaud pour la somme de fr. 93'000.–.
 Art. 2
 1
 
-Le but de l'établissement est de recevoir les jeunes garçons orphelins pauvres du canton pour les élever et leur donner une
-bonne instruction primaire, tout en les astreignant à la culture du domaine ainsi qu'aux travaux agricoles et industriels, en
-vue d'une profession future.
+Le produit de la vente, à savoir fr. 1'393'000.–, est versé au bénéfice de l'institution "Orphelinat Desponds-Montagnon".
+
 Art. 3
 1
 
-Les immeubles provenant de la succession de François Desponds-Montagnon sont propriétés de l'institution; ils sont
-absolument distincts et séparés de ceux de l'Etat et des autres établissements cantonaux de bienfaisance.
+L'institution "Orphelinat Desponds-Montagnon", à Vufflens-la-Ville, créée par décret du Grand Conseil du 18 mai 1911,
+est dissoute au 31 décembre 2010. Son solde actif au bilan est intégralement versé au Fonds pour la protection de la
+jeunesse et en faveur de l'enfance malheureuse et abandonnée.
+2
+
+L'actuel président du Comité de surveillance et le chef du SPJ sont conjointement désignés pour assurer la liquidation de
+l'institution.
 Art. 4
 1
 
-Sont affectés aux dépenses de l'établissement:
- les dons et legs;
- le produit du domaine;
- les intérêts du rentier.
+Le décret du 18 mai 1911 instituant l'Orphelinat Desponds-Montagnon est abrogé.
 
 Art. 5
 1
 
-A
-
-Les conditions d'admission et l'organisation de l'établissement feront l'objet d'un règlement spécial .
-
-Art. 6
-1
-
-L'établissement est placé sous l'administration du Département de l'intérieur.
-
-Art. 7
-1
-
-L'institution est reconnue personne morale. Elle aura, en conséquence, la capacité civile et entre autres le droit de
-posséder, d'aliéner, d'ester en droit, d'acquérir par voie de donation entre vifs ou par dispositions à cause de mort.
-Art. 8
-1
-
-Il est accordé au Conseil d'Etat un crédit de 57 500 francs pour la construction d'un bâtiment d'habitation avec grange,
-écuries et dépendances.
-
-850.527
-
-D. "Orphelinat Desponds-Montagnon"
-
-Art. 9
-1
-
-Cette somme de 57 500 francs sera prélevée sur le fonds-capital de la succession Desponds-Montagnon.
-
-Art. 10
-1
-
-Le Conseil d'Etat est chargé de l'exécution du présent décret.
+Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 84, alinéa 1,
+lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+Entrée en vigueur : 01.03.2011
 
 850.527
 
@@ -94,45 +68,30 @@ Tableau des modifications ( Din-Desponds )
 en vigueur
 Etat au 01.03.2011
 
-Décret instituant pour les jeunes orphelins pauvres du canton un
-établissement rural dit "Orphelinat Desponds-Montagnon", à
-Vufflens-la-Ville, et accordant dans ce but au Conseil d'Etat un
-crédit de 57 500 francs, pour construction d'une maison d'habitation
-avec dépendances (Din-Desponds)
-EMPL :
-16.05.1911 am 402
+Décret autorisant l'institution "Orphelinat Desponds-Montagnon" à
+vendre son domaine principalement à un agriculteur ainsi qu'à l'Etat
+de Vaud, et prononçant la dissolution de l'institution dont la fortune
+sera intégralement versée au Fonds pour la protection de la
+jeunesse et en faveur de l'enfance malheureuse et abandonnée (DinDesponds)
+du 18.01.2011
 
-du 18.05.1911
+(RA/FAO 28.01.2011)
 
-(RA/FAO 1911 162)
+ev le 01.03.2011
 
-1er débat :
-16.05.1911 am 404
-
-2ème débat :
-18.05.1911 am 574
-
-ev le 30.05.1911
-
-(RA/FAO 1911 162)
-
-Tableau des commentaires (Din-Desponds)
+(RA/FAO 18.03.2011)
 
 850.527
+
+Tableau des commentaires (Din-Desponds)
 
 en vigueur
 
 lien vers acte en vigueur
 
-Décret instituant pour les jeunes orphelins pauvres du canton un établissement
-rural dit "Orphelinat Desponds-Montagnon", à Vufflens-la-Ville, et accordant
-dans ce but au Conseil d'Etat un crédit de 57 500 francs, pour construction
-d'une maison d'habitation avec dépendances (Din-Desponds)
-du 18.05.1911
-Art. 5
-
-lien vers article
-
-Comm. A :
-
-Ce règlement n'a jamais été édité
+Décret autorisant l'institution "Orphelinat Desponds-Montagnon" à vendre son
+domaine principalement à un agriculteur ainsi qu'à l'Etat de Vaud, et
+prononçant la dissolution de l'institution dont la fortune sera intégralement
+versée au Fonds pour la protection de la jeunesse et en faveur de l'enfance
+malheureuse et abandonnée (Din-Desponds)
+du 18.01.2011
