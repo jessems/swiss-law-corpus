@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "631.510.3"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82620/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/82621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16753"
 format: "pdf-layout"
 ---
@@ -64,44 +64,51 @@ Die Rektorin oder der Rektor der Teilschule entscheidet über die Aufnahme in ei
 
 ###### Art. 8[^7] Aufnahmevoraussetzungen Studiengang Kindergarten/Unterstufe und Primarstufe
 
-<sup>1</sup> Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten/ Unterstufe und für die Primarstufe setzt eine gymnasiale Maturität, unter Vorbehalt von Abs. 2 ein von der EDK anerkanntes Lehrdiplom, den Abschluss einer Fachhochschule, eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK oder eine anerkannte Fachmaturität für das Berufsfeld Pädagogik voraus.
+<sup>1</sup> Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten/ Unterstufe und für die Primarstufe setzt eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom, den Abschluss einer Fachhochschule, eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK oder eine anerkannte Fachmaturität für das Berufsfeld Pädagogik voraus.
 
 <sup>2</sup> Bewerberinnen und Bewerber, die über
 
-- - eine anerkannte Fachmaturität für das Berufsfeld Gesundheit, Soziales, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater oder Angewandte Psychologie oder
-- - ein Diplom einer dreijährigen anerkannten Diplommittelschule (DMS),
-- - einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
-- - ein Diplom einer anerkannten Handelsmittelschule mit mindestens dreijähriger Berufserfahrung,
-- - ein EDK-anerkanntes Lehrdiplom für den Kindergarten oder ein EDK-anerkanntes Fachlehrdiplom,
-- - einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
+- a) eine anerkannte Fachmaturität für das Berufsfeld Gesundheit, Soziales, Kommunikation und Information (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater oder Angewandte Psychologie oder
+- b) ein Diplom einer dreijährigen anerkannten Diplommittelschule (DMS),
+- c) einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
+- d) eine Berufsmaturität,
+- e) ein Diplom einer anerkannten Handelsmittelschule mit mindestens dreijähriger Berufserfahrung,
+- f) einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
 
 werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe zugelassen, sofern sie vor Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung als Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
 
-<sup>3</sup> Die Aufnahme in ein Diplomerweiterungsstudium für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom für die Primarstufe (Bachelor-Abschluss) voraus. Für die Erweiterungsfächer Französisch, Englisch sowie Ethik und Religion werden auch Lehrpersonen mit einem EDK-anerkannten seminaristischen Lehrdiplom für die Primarstufe zugelassen.
+<sup>3</sup> Die Aufnahme in ein Diplomerweiterungsstudium für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom für die Primarstufe (Bachelor-Abschluss) oder ein EDK-anerkanntes Fachlehrdiplom für die Primarstufe voraus. Für die Erweiterungsfächer Französisch, Englisch sowie Ethik und Religion werden auch Lehrpersonen mit einem EDK anerkannten seminaristischen Lehrdiplom für die Primarstufe zugelassen.
 
 ###### Art. 9[^8] Aufnahmevoraussetzungen Studiengang Sekundarstufe I
 
-<sup>1</sup> Die Aufnahme in die Ausbildung zur Lehrperson für die Sekundarstufe I setzt eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom für die Primarstufe, den Abschluss einer Fachhochschule oder eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK voraus.
+<sup>1</sup> Die Aufnahme in die Ausbildung zur Lehrperson für die Sekundarstufe I setzt eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom für die Primarstufe, ein von der EDK anerkanntes Fachlehrdiplom für die Sekundarstufe I, den Abschluss einer Fachhochschule oder eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK voraus.
 
 <sup>2</sup> Bewerberinnen und Bewerber, die über
 
-- - eine Fachmaturität,
-- - einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
-- - eine Berufsmaturität,
-- - ein EDK-anerkanntes Lehrdiplom für den Kindergarten, ein EDK anerkanntes Fachlehrdiplom oder
-- - einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
+- a) eine Fachmaturität,
+- b) einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
+- c) eine Berufsmaturität,
+- d) ein EDK-anerkanntes Lehrdiplom für den Kindergarten, ein EDK-anerkanntes Fachlehrdiplom für die Primarstufe oder
+- e) einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger Berufserfahrung verfügen,
 
 werden zur Ausbildung zur Lehrperson für die Sekundarstufe I zugelassen, wenn sie ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 bestehen und damit einen Allgemeinwissensstand auf gymnasialem Maturitätsniveau mittels einer Eintrittsprüfung vor Beginn des Studiums ausweisen. Der Fächerkanon und das Niveau der Eintrittsprüfung entsprechen demjenigen der Passerelle von der Berufsmaturität an die universitären Hochschulen.
 
-<sup>3</sup> Die Aufnahme in ein Diplomerweiterungsstudium für die Sekundarstufe I setzt ein von der EDK anerkanntes Lehrdiplom für die Sekundarstufe I oder ein Fachlehrdiplom für die Sekundarstufe II mit Unterrichtsberechtigung für die Sekundarstufe I voraus.
+<sup>3</sup> Die Aufnahme in ein Diplomerweiterungsstudium für die Sekundarstufe I setzt ein von der EDK anerkanntes Lehrdiplom für die Sekundarstufe I, ein von der EDK anerkanntes Fachlehrdiplom für die Sekundarstufe I oder ein Fachlehrdiplom für die Sekundarstufe II mit Unterrichtsberechtigung für die Sekundarstufe I voraus.
 
 ###### Art. 10[^9] Aufnahmevoraussetzungen Studiengang Schulische Heilpädagogik
 
-Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik setzt voraus:
+<sup>1</sup> Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik setzt voraus:
 
 - a) ein anerkanntes Diplom für den Unterricht in die Regelklassen der Vor- oder Volksschulstufe,
 - b) mindestens zwei Jahre unterrichtspraktische Erfahrung im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad an Regelklassen der Vor- oder Volksschulstufe und
-- c) im Teilzeitstudium in der Regel ein bei Studienbeginn bestehendes Anstellungsverhältnis im heilpädagogischen Bereich.
+- c) im Teilzeitstudium eine Bestätigung über ein bereits bestehendes Anstellungsverhältnis oder eine Absichtserklärung über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich.
+
+<sup>2</sup> Bewerberinnen und Bewerber ohne anerkanntes Diplom für den Unterricht an Regelklassen der Vor- oder Volksschulstufe werden mit Auflagen gemäss Absatz 3 zur Ausbildung als Lehrperson in Schulischer Heilpädagogik zugelassen, wenn sie die beiden folgende Bedingungen erfüllen:
+
+- a) Sie verfügen über einen Abschluss in einem verwandten Studienbereich, welcher zumindest der Bachelor-Stufe entspricht oder durch kantonale Behörden als gleichwertig beurteilt wird. Dazu gehören insbesondere entsprechende Diplome in Logopädie, Psychomotoriktherapie, Erziehungswissenschaften, Sozialpädagogik, Sonderpädagogik, Psychologie oder Ergotherapie sowie Bachelordiplome, die im Rahmen des Studiums zur Lehrperson für die Sekundarstufe I erworben wurden.
+- b) Sie haben mindestens zwei Jahre praktische Erfahrung im verwandten Studienbereich und / oder praktische Unterrichtserfahrung im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad.
+
+<sup>3</sup> Die Zulassung von Bewerberinnen und Bewerber ohne anerkanntes Diplom für den Unterricht an Regelklassen erfolgt mit Auflagen. Bis zum Studienabschluss müssen Zusatzleistungen im Umfang von 30 bis 60 ECTS-Punkten erbracht werden, die der Befähigung zum Unterricht an Regelklassen dienen. Sie umfassen mindestens 10 Kreditpunkte im Bereich der Didaktiken und mindestens 10 Kreditpunkte in begleiteter Unterrichtspraxis. Die übrigen Inhalte der Zusatzleistungen (Allgemeine Pädagogik, Pädagogische Psychologie, Erziehungswissenschaften) werden individuell, sur Dossier festgelegt.
 
 ###### Art. 11 Arbeits- und Berufserfahrung
 
@@ -211,18 +218,18 @@ Das erweiterte Aufnahmeverfahren beinhaltet
 
 Am 1. Januar 2011 bereits laufende Aufnahmeverfahren werden nach altem Recht durchgeführt.
 
-[^1]: GS 22-10 mit Änderungen vom 2. April 2009 (GS 22-63) und vom 16. Dezember 2010 (GS 22-135).
+[^1]: GS 22-10 mit Änderungen vom 2. April 2009 (GS 22-63), vom 16. Dezember 2010 (GS 22-135) und vom 10. Februar 2011 (GS 23-2).
 [^2]: Fassung vom 16. Dezember 2010.
 [^3]: Fassung vom 16. Dezember 2010.
 [^4]: Abs. 1 und 2 in der Fassung vom 16. Dezember 2010.
 [^5]: Abs. 1 in der Fassung vom 16. Dezember 2010.
 [^6]: Fassung vom 16. Dezember 2010.
-[^7]: Abs. 3 neu eingefügt am 2. April 2009.
-[^8]: Abs. 3 neu eingefügt am 2. April 2009.
-[^9]: Fassung vom 16. Dezember 2010.
+[^7]: Fassung vom 10. Februar 2011.
+[^8]: Fassung vom 10. Februar 2011.
+[^9]: Fassung vom 10. Februar 2011 (Abs. 2 und 3 neu).
 [^10]: Abs. 3 in der Fassung vom 16. Dezember 2010.
 [^11]: Abs. 3 und 4 in der Fassung vom 16. Dezember 2010.
 [^12]: Abs. 2 aufgehoben am 16. Dezember 2010.
 [^13]: Abs. 2 in der Fassung vom 2. April 2009.
-[^14]: Änderungen vom 2. April 2009 sind am 2. April 2009 (Abl 2009 1143) und vom 16. Dezember 2010 am 1. Januar 2011 in Kraft getreten.
+[^14]: Änderungen vom 2. April 2009 sind am 2. April 2009 (Abl 2009 1143), vom 16. Dezember 2010 am 1. Januar 2011 und vom 10. Februar 2011 am 1. März 2011 (Abl 2011 436) in Kraft getreten.
 [^15]: Neu eingefügt am 16. Dezember 2010.
