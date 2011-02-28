@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/351"
 title: "Ordinanza del 18 aprile 2007 sulla conservazione delle specie (OCS)"
 short: "OCS"
 lang: "it"
-version: "2008-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20081201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20081201-it-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/351/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-351-20110301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,18 @@ sulla conservazione delle specie
 453
 
 (OCS)
-del 18 aprile 2007 (Stato 1° dicembre 2008)
+del 18 aprile 2007 (Stato 1° marzo 2011)
 
 Il Consiglio federale svizzero,
-visto l’articolo 14 capoverso 1 della legge del 16 dicembre 20051 sulla protezione
-degli animali;2
-visto l’articolo 9 capoverso 2 della legge del 20 giugno 19863 sulla caccia;
-visto l’articolo 6 capoverso 3 della legge federale del 21 giugno 19914 sulla pesca;
-visto l’articolo 20 capoverso 3 della legge federale del 1° luglio 19665 sulla
-protezione della natura e del paesaggio;
-in applicazione della Convenzione del 3 marzo 19736 sul commercio internazionale
-delle specie di fauna e di flora selvatiche minacciate di estinzione (Convenzione),
+visto l’articolo 14 capoverso 1 della legge federale del 16 dicembre 20051 sulla
+protezione degli animali;
+visto l’articolo 9 capoverso 2 della legge del 20 giugno 19862 sulla caccia;
+visto l’articolo 6 capoverso 3 della legge federale del 21 giugno 19913 sulla pesca;
+visto l’articolo 20 capoverso 3 della legge federale del 1° luglio 19664 sulla protezione della natura e del paesaggio;
+in applicazione della Convenzione del 3 marzo 19735 sul commercio internazionale
+delle specie di fauna e di flora selvatiche minacciate di estinzione (CITES);
+in applicazione della Convenzione internazionale del 2 dicembre 19466 che regola
+la caccia alla balena,7
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -39,7 +40,7 @@ Campo d’applicazione
 a.
 
 tutti gli animali vivi e morti di specie non addomesticate e le piante di cui
-agli allegati I–III della Convenzione;
+agli allegati I–III della CITES8;
 
 b.
 
@@ -49,38 +50,43 @@ c.
 
 altri prodotti con giustificativo, imballaggio, marca o iscrizione da cui risulti
 che si tratta di parti o di prodotti di animali o piante di cui agli allegati I–III
-della Convenzione;
+della CITES;
 
 d.
 
 animali, piante e prodotti per i quali la legge del 20 giugno 1986 sulla caccia, la legge federale del 21 giugno 1991 sulla pesca e la legge federale del
-1° luglio 1966 sulla protezione della natura e del paesaggio richiedono particolari misure di protezione della specie;
-
-e.
-
-animali, piante e prodotti importati in una quantità tale da rendere dubbio un
-utilizzo sostenibile degli effettivi naturali;
 
 RU 2007 2661
 1
 RS 455
 2
-Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° dic. 2008
-(RU 2008 4619).
-3
 RS 922.0
-4
+3
 RS 923.0
-5
+4
 RS 451
-6
+5
 RS 0.453
+6
+RS 0.922.74
+7
+Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011
+(RU 2011 553).
+8
+Nuova espr. giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011
+(RU 2011 553). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
 453
 
 Protezione della natura e del paesaggio
+
+1° luglio 1966 sulla protezione della natura e del paesaggio richiedono particolari misure di protezione della specie;
+e.
+
+animali, piante e prodotti importati in una quantità tale da rendere dubbio un
+utilizzo sostenibile degli effettivi naturali;
 
 f.
 
@@ -90,7 +96,7 @@ piante e prodotti di cui alle lettere a–d; e
 g.
 
 ibridi fino alla quarta generazione (F4) di animali elencati negli allegati I–III
-della Convenzione.
+della CITES.
 
 2 Il Dipartimento federale dell’economia (DFE) compila un elenco di animali, piante
 
@@ -102,11 +108,11 @@ Deroghe al campo d’applicazione
 1 La presente ordinanza non è applicabile ai prestiti, alle donazioni o agli scambi a
 
 carattere non commerciale, tra uomini di scienza e istituzioni scientifiche secondo
-l’articolo VII paragrafo 6 della Convenzione, di materiale animale o vegetale conservato o di piante vive di cui agli allegati I–III della Convenzione purché:
+l’articolo VII paragrafo 6 della CITES, di materiale animale o vegetale conservato o
+di piante vive di cui agli allegati I–III della CITES purché:
 a.
 
-gli uomini di scienza e le istituzioni scientifiche siano riconosciuti
-dall’Ufficio federale di veterinaria (UFV); e
+gli uomini di scienza e le istituzioni scientifiche siano riconosciuti dall’Ufficio federale di veterinaria (UFV); e
 
 b.
 
@@ -121,24 +127,25 @@ Definizioni
 
 1 Nella presente ordinanza s’intende per:
 
-7
-8
+9
+
+10
 
 2
 
 a.
 
 servizio fitosanitario: il Servizio fitosanitario federale (art. 43 dell’O del
-28 feb. 20017 sulla protezione dei vegetali);
+28 feb. 20019 sulla protezione dei vegetali);
 
 b.
 
 servizio di controllo CITES: l’organo dell’UFV competente per l’esecuzione
-dei controlli previsti dalla Convenzione;
+dei controlli previsti dalla CITES;
 
 c.
 
-commissione scientifica: l’autorità scientifica secondo l’articolo IX paragrafo 1 lettera b della Convenzione;
+commissione scientifica: l’autorità scientifica secondo l’articolo IX paragrafo 1 lettera b della CITES;
 
 d.
 
@@ -148,7 +155,17 @@ sequestro o di confisca.
 e.
 
 persona soggetta all’obbligo di dichiarazione: persona di cui all’articolo 26
-della legge del 18 marzo 20058 sulle dogane;
+della legge del 18 marzo 200510 sulle dogane;
+
+[RU 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
+art. 8 n. 2, 2006 2531, 2007 1469 all. 4 n. 55 2369 4477 n. IV 69 4723 5823 n. I 20, 2008
+4377 all. 5 n. 13 5865, 2009 2593 5435, 2010 1057. RU 2010 6167 art. 60 n. 1]. Vedi ora
+l’O del 27 ott. 2010 sulla protezione dei vegetali (RS 916.20).
+RS 631.0
+
+Conservazione delle specie
+
+453
 
 f.
 
@@ -164,19 +181,12 @@ h.
 
 esportazione: il trasferimento di esemplari nel territorio doganale estero;
 
-RS 916.20
-RS 631.0
-
-Conservazione delle specie
-
 i.
-
-453
 
 Ufficio doganale: l’ufficio doganale designato dall’UFV d’intesa con
 l’Amministrazione federale delle dogane.
 
-2 Per il resto sono utilizzati i termini di cui all’articolo I della Convenzione.
+2 Per il resto sono utilizzati i termini di cui all’articolo I della CITES.
 
 Art. 4
 
@@ -228,15 +238,10 @@ Art. 6
 
 Aziende commerciali
 
-1 Chiunque pratichi il commercio a titolo professionale (art. I lett. c della Conv.) di
+1 Chiunque pratichi il commercio a titolo professionale (art. I lett. c CITES) di
 
 esemplari delle specie di cui agli allegati I–III deve eseguire un controllo degli
 effettivi. Tale controllo deve contenere tutte le indicazioni necessarie per provare
-che gli esemplari immessi in commercio sono stati importati o acquistati in conformità con le disposizioni della Convenzione.
-2 Il controllo degli effettivi non è richiesto per il materiale vegetale vivo che è stato
-
-riprodotto artificialmente secondo le disposizioni della Convenzione, inclusi semi,
-bulbi allo stato di riposo vegetativo e tuberi.
 
 3
 
@@ -244,6 +249,11 @@ bulbi allo stato di riposo vegetativo e tuberi.
 
 Protezione della natura e del paesaggio
 
+che gli esemplari immessi in commercio sono stati importati o acquistati in conformità con le disposizioni della CITES.
+2 Il controllo degli effettivi non è richiesto per il materiale vegetale vivo che è stato
+
+riprodotto artificialmente secondo le disposizioni della CITES, inclusi semi, bulbi
+allo stato di riposo vegetativo e tuberi.
 3 L’UFV può obbligare le aziende commerciali di cui al capoverso 1 che esportano
 
 spesso esemplari:
@@ -264,20 +274,21 @@ informativo elettronico di cui al capoverso 3 lettera b.
 Sezione 2: Condizioni d’importazione, di transito e d’esportazione
 Art. 7
 
-Documenti prescritti dalla Convenzione
+Documenti prescritti dalla CITES
 
-1 Gli esemplari delle specie di cui agli allegati I–III della Convenzione possono
+1 Gli esemplari delle specie di cui agli allegati I–III della CITES possono essere
 
-essere importati o fatti transitare soltanto dietro presentazione dei permessi e dei
-certificati prescritti dalla Convenzione e dalla presente ordinanza.
-2 I permessi e i certificati devono soddisfare le norme della Convenzione e attestare
+importati o fatti transitare soltanto dietro presentazione dei permessi e dei certificati
+prescritti dalla CITES e dalla presente ordinanza.
+2 I permessi e i certificati devono soddisfare le norme della CITES e attestare senza
 
-senza lacune di contenuto l’origine della partita che accompagnano. L’originale o
-una traduzione autenticata devono essere redatti in una lingua ufficiale svizzera o in
+lacune di contenuto l’origine della partita che accompagnano. L’originale o una
+traduzione autenticata devono essere redatti in una lingua ufficiale svizzera o in
 inglese o in spagnolo.
-3 Gli esemplari delle specie menzionate negli allegati I–III della Convenzione prodotti o prelevati dall’ambiente naturale in Svizzera possono essere esportati soltanto
-dietro presentazione dei permessi e dei certificati dell’UFV.
+3 Gli esemplari delle specie menzionate negli allegati I–III della CITES prodotti o
 
+prelevati dall’ambiente naturale in Svizzera possono essere esportati soltanto dietro
+presentazione dei permessi e dei certificati dell’UFV.
 Art. 8
 
 Obbligo del permesso
@@ -289,17 +300,17 @@ Obbligo del permesso
 a.
 
 l’importazione, il transito e l’esportazione di esemplari delle specie animali
-menzionate negli allegati I–III della Convenzione;
+menzionate negli allegati I–III della CITES;
 
 b.
 
 l’importazione, il transito e l’esportazione di esemplari delle specie vegetali
-menzionate nell’allegato I della Convenzione;
+menzionate nell’allegato I della CITES;
 
 c.
 
 l’esportazione di esemplari delle specie vegetali menzionate negli allegati II
-e III della Convenzione;
+e III della CITES;
 
 d.
 
@@ -317,7 +328,7 @@ f.
 453
 
 l’importazione di pesci e gamberi, incluse le loro uova, che secondo
-l’articolo 6 dell’ordinanza del 24 novembre 19939 concernente la legge
+l’articolo 6 dell’ordinanza del 24 novembre 199311 concernente la legge
 federale sulla pesca (OLFP) sono considerate specie di altri Paesi o di altre
 regioni, salvo esenzioni dall’obbligo di autorizzazione di cui all’articolo 8
 OLFP.
@@ -326,13 +337,14 @@ OLFP.
 
 a.
 
-prevedere l’obbligo del permesso per l’importazione di esemplari delle specie vegetali menzionate negli allegati II e III della Convenzione se la loro
+prevedere l’obbligo del permesso per l’importazione di esemplari delle specie vegetali menzionate negli allegati II e III della CITES se la loro
 identificazione causa difficoltà agli organi esecutivi.
 
 b.
 
 prescindere dall’obbligo del permesso per l’importazione di esemplari delle
-specie animali menzionate negli allegati II e III della Convenzione se i controlli richiesti possono essere effettuati nel territorio nazionale.
+specie animali menzionate negli allegati II e III della CITES se i controlli
+richiesti possono essere effettuati nel territorio nazionale.
 
 Art. 9
 
@@ -352,15 +364,13 @@ che sono stati acquistati nel Paese di dimora abituale del proprietario; e
 
 c.
 
-nel caso di specie menzionate nell’allegato II della Convenzione, che non
-sono stati acquistati in uno dei possibili Paesi d’origine di detta specie.
+nel caso di specie menzionate nell’allegato II della CITES, che non sono stati acquistati in uno dei possibili Paesi d’origine di detta specie.
 
 2 Dietro raccomandazione della Conferenza delle Parti secondo l’articolo XI della
 
-Convenzione, il DFE può stabilire che per determinati esemplari morti non sono
-necessari i documenti di cui all’articolo 7, le autorizzazioni di cui all’articolo 8 né le
-dichiarazioni di cui all’articolo 22 se vengono importati ad uso privato nel traffico
-turistico. Il DFE stabilisce i quantitativi massimi.
+CITES, il DFE può stabilire che per determinati esemplari morti non sono necessari
+i documenti di cui all’articolo 7, le autorizzazioni di cui all’articolo 8 né le dichiarazioni di cui all’articolo 22 se vengono importati ad uso privato nel traffico turistico.
+Il DFE stabilisce i quantitativi massimi.
 Art. 10
 
 Domande
@@ -371,7 +381,8 @@ Art. 11
 Condizioni generali per il rilascio dei permessi
 
 I permessi di cui all’articolo 8 capoversi 1 lettere a–d e 2 lettera a sono rilasciati se
-sono soddisfatti i requisiti indicati negli articoli III–VI della Convenzione e le disposizioni degli articoli 18 e 19.
+sono soddisfatti i requisiti indicati negli articoli III–VI della CITES e le disposizioni
+degli articoli 18 e 19.
 Art. 12
 
 Permessi d’importazione
@@ -380,7 +391,7 @@ Permessi d’importazione
 
 se l’autorità federale competente in materia di pesca attesta che i requisiti di cui
 all’articolo 6 della legge federale del 21 giugno 1991 sulla pesca sono soddisfatti.
-9
+11
 
 RS 923.01
 
@@ -392,8 +403,9 @@ Protezione della natura e del paesaggio
 
 2 I permessi d’importazione per gli animali vivi prelevati dall’ambiente naturale
 
-delle specie menzionate nell’allegato I della Convenzione sono rilasciati se i requisiti posti dalla Convenzione sono soddisfatti e le installazioni per la custodia sono
-conformi alle raccomandazioni della commissione scientifica.
+delle specie menzionate nell’allegato I della CITES sono rilasciati se i requisiti posti
+dalla CITES sono soddisfatti e le installazioni per la custodia sono conformi alle
+raccomandazioni della commissione scientifica.
 3 Nei permessi d’importazione l’UFV stabilisce il luogo del controllo.
 
 Art. 13
@@ -406,29 +418,29 @@ Art. 14
 
 Permessi di esportazione e riesportazione
 
-Chiunque intenda esportare o riesportare esemplari contemplati dalla Convenzione
-deve:
+Chiunque intenda esportare o riesportare esemplari contemplati dalla CITES deve:
 a.
 
-attestare di conoscere le disposizioni della Convenzione;
+attestare di conoscere le disposizioni della CITES;
 
 b.
 
 fornire la prova che gli esemplari sono stati acquistati nel rispetto delle
-norme della Convenzione;
+norme della CITES;
 
 c.
 
-per la riesportazione: fornire la prova che l’importazione è avvenuta in conformità con le norme della Convenzione.
+per la riesportazione: fornire la prova che l’importazione è avvenuta in conformità con le norme della CITES.
 
 Art. 15
 
 Acquisto di esemplari preconvenzione
 
-1 Per gli esemplari acquistati prima che la Convenzione fosse applicabile (acquisto
+1 Per gli esemplari acquistati prima che la CITES fosse applicabile (acquisto di
 
-di cosiddetti esemplari preconvenzione), il permesso di importazione è rilasciato
-dietro presentazione di un certificato preconvenzione emesso dall’autorità competente del Paese di provenienza.
+cosiddetti esemplari preconvenzione), il permesso di importazione è rilasciato dietro
+presentazione di un certificato preconvenzione emesso dall’autorità competente del
+Paese di provenienza.
 2 Per la riesportazione di tali esemplari è rilasciato un certificato se viene fornita la
 
 prova che all’importazione è stato presentato un certificato preconvenzione emesso
@@ -436,7 +448,7 @@ dall’autorità competente del Paese di provenienza.
 3 Per l’esportazione di tali esemplari è rilasciato il certificato preconvenzione se il
 
 richiedente fornisce una prova sufficiente del fatto che l’acquisto è stato effettuato
-prima dell’entrata in vigore della Convenzione.
+prima dell’entrata in vigore della CITES.
 Art. 16
 
 Permessi permanenti
@@ -456,7 +468,7 @@ avere una sede sociale nel territorio doganale svizzero; e
 
 b.
 
-garantire l’osservanza delle norme della Convenzione.
+garantire l’osservanza delle norme della CITES.
 
 Conservazione delle specie
 
@@ -466,9 +478,9 @@ Art. 17
 
 Certificati particolari
 
-1 Se i requisiti dell’articolo VII paragrafo 3 della Convenzione sono soddisfatti,
+1 Se i requisiti dell’articolo VII paragrafo 3 della CITES sono soddisfatti, l’UFV può
 
-l’UFV può rilasciare certificati per ripetuti passaggi della frontiera:
+rilasciare certificati per ripetuti passaggi della frontiera:
 a.
 
 sulla proprietà personale di animali vivi (certificate of ownership);
@@ -481,9 +493,7 @@ c.
 
 per piante vive usate nelle esposizioni.
 
-2 Gli esemplari devono essere stati acquistati nel rispetto delle norme della Conven-
-
-zione.
+2 Gli esemplari devono essere stati acquistati nel rispetto delle norme della CITES.
 3 Gli animali vivi devono essere registrati presso l’UFV.
 4 I certificati non sono trasferibili.
 
@@ -493,10 +503,10 @@ Condizioni particolari
 
 1 Se la sopravvivenza di una specie animale protetta in virtù dell’allegato I della
 
-Convenzione dipende essenzialmente dalla tenuta in cattività, le condizioni per il
-rilascio del permesso previste nell’articolo III della Convenzione si applicano anche
-se gli animali sono nati in cattività. L’UFV definisce in un’ordinanza la lista di tali
-specie dopo aver sentito la commissione scientifica.
+CITES dipende essenzialmente dalla tenuta in cattività, le condizioni per il rilascio
+del permesso previste nell’articolo III della CITES si applicano anche se gli animali
+sono nati in cattività. L’UFV definisce in un’ordinanza la lista di tali specie dopo
+aver sentito la commissione scientifica.
 2 Per l’importazione, il transito e l’esportazione degli esemplari di cui all’articolo 8
 
 capoverso 1 lettera d è necessario un certificato dell’autorità competente in materia
@@ -506,7 +516,7 @@ di caccia e di protezione del paesaggio che attesti la legalità dell’acquisto
 di animali vivi la cui detenzione è consentita soltanto con
 un’autorizzazione secondo l’articolo 7 capoverso 3 della legge del 16 dicembre 2005
 sulla protezione degli animali o secondo l’articolo 10 della legge del 20 giugno 1986
-sulla caccia è permessa soltanto a chi dispone di una tale autorizzazione.10
+sulla caccia è permessa soltanto a chi dispone di una tale autorizzazione.12
 Art. 19
 
 Importazione di selvaggina per la messa in libertà
@@ -514,7 +524,7 @@ Importazione di selvaggina per la messa in libertà
 L’UFV autorizza l’importazione di animali cacciabili da mettere in libertà se
 l’Ufficio federale dell’ambiente attesta che:
 
-10
+12
 
 a.
 
@@ -531,7 +541,7 @@ c.
 gli animali sono catturati, tenuti, trasportati e preparati alla rimessa in libertà
 in modo da poter sopravvivere in un territorio di caccia aperto;
 
-Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008
+Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° dic. 2008
 (RU 2008 4619).
 
 7
@@ -571,9 +581,9 @@ Limitazione o divieto d’importazione
 1 Il DFE può limitare l’importazione di animali vivi a determinate fasce di età e
 
 stagioni se tali restrizioni contribuiscono alla conservazione della specie.
-2 In seguito a violazioni comprovate alla Convenzione e dietro raccomandazione del
+2 In seguito a violazioni comprovate alla CITES e dietro raccomandazione del comi-
 
-comitato permanente della stessa, il DFE può vietare temporaneamente l’importazione:
+tato permanente della stessa, il DFE può vietare temporaneamente l’importazione:
 a.
 
 degli esemplari di alcune specie provenienti da determinati Paesi;
@@ -601,7 +611,7 @@ presentati all’ufficio doganale e annotati nella dichiarazione doganale.
 capoverso 2.
 4 L’obbligo di dichiarazione non vale per i pesci, i gamberi e le loro uova, sempre
 
-che non siano protetti in virtù degli allegati I–III della Convenzione.
+che non siano protetti in virtù degli allegati I–III della CITES.
 
 8
 
@@ -610,26 +620,28 @@ Conservazione delle specie
 453
 
 Sezione 3: Organizzazione esecutiva
-Art. 22a11
+Art. 22a13
 
 DFE
 
-Il DFE decide sulle modifiche degli allegati I e II della Convenzione, nonché sul
-deposito, sul ritiro e sulla modifica di riserve agli allegati I e II della Convenzione.
+1 Il DFE decide sulle modifiche degli allegati I e II della CITES nonché sul deposito,
+
+sul ritiro e sulla modifica di riserve agli allegati I e II della CITES.
+2 Esso decide sulle modifiche dell’allegato della Convenzione internazionale del
+
+2 dicembre 1946 che regola la caccia alla balena nonché sul deposito e sul ritiro di
+obiezioni alle modifiche dell’allegato.
 Art. 23
 
 UFV
 
-1 L’organo di gestione ai sensi dell’articolo IX paragrafo 1 lettera a della Conven-
+1 L’organo di gestione ai sensi dell’articolo IX paragrafo 1 lettera a della CITES è
 
-zione è l’UFV.
+l’UFV.
 2 L’UFV:
 
-a.
-
-tratta con gli Stati contraenti e con la Segreteria designata nella Convenzione
-(art. IX par. 2 della Conv.);
-
+a.14 tratta con gli Stati contraenti e con la Segreteria della CITES (art. IX par. 2
+CITES);
 b.
 
 d’intesa con l’Amministrazione delle dogane definisce gli uffici doganali
@@ -658,31 +670,35 @@ controllo fisico,
 3 L’UFV emana d’intesa con l’Ufficio federale dell’agricoltura le direttive per il
 
 servizio fitosanitario.
-Art. 24
 
-Organi di controllo
-
-1 Gli organi di controllo sono:
-
-a.12 l’UFV;
-b.13 …
-c.
-11
-12
 13
+14
 
-il servizio fitosanitario;
-
-Introdotto dal n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619).
-Nuovo testo giusta il n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008
-(RU 2008 4619).
-Abrogata dal n. I dell'O del 26 set. 2008, con effetto dal 1° dic. 2008 (RU 2008 4619).
+Introdotto dal n. I dell’O del 26 set. 2008 (RU 2008 4619). Nuovo testo giusta il n. I
+dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 553).
+Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° mar. 2011
+(RU 2011 553).
 
 9
 
 453
 
 Protezione della natura e del paesaggio
+
+Art. 24
+
+Organi di controllo
+
+1 Gli organi di controllo sono:
+
+a.15 l’UFV;
+b.
+
+…16
+
+c.
+
+il servizio fitosanitario;
 
 d.
 
@@ -714,7 +730,7 @@ membri. Essa si compone di esperti in zoologia, botanica, detenzione di animali
 selvatici, nonché di esperti della protezione della natura in ambito zoologico e botanico. Il Consiglio federale designa il presidente.
 2 La commissione scientifica consiglia l’Ufficio federale in tutte le questioni relative
 
-alla Convenzione e in qualsiasi momento può proporgli suggerimenti riguardanti
+alla CITES e in qualsiasi momento può proporgli suggerimenti riguardanti
 l’esecuzione della stessa.
 
 Sezione 4: Controlli e misure presso gli uffici doganali
@@ -723,6 +739,11 @@ Art. 27
 Controlli
 
 1 I controlli possono comprendere:
+
+15
+16
+
+10
 
 a.
 
@@ -736,10 +757,15 @@ documenti richiesti e gli esemplari di cui è costituita la partita;
 c.
 
 in caso di dubbio, il prelievo di campioni per l’identificazione degli esemplari.
+Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° dic. 2008
+(RU 2008 4619).
+Abrogata dal n. I dell’O del 26 set. 2008, con effetto dal 1° dic. 2008 (RU 2008 4619).
+
+Conservazione delle specie
+
+453
 
 2 L’UFV può:
-
-10
 
 a.
 
@@ -750,11 +776,7 @@ b.
 richiedere alla persona soggetta all’obbligo di dichiarazione il deposito di
 una cauzione per i costi dell’identificazione se si sospetta che il nome scientifico della specie animale o vegetale sia inesatto.
 
-Conservazione delle specie
-
 Art. 28
-
-453
 
 Compiti degli uffici doganali
 
@@ -807,8 +829,18 @@ dell’area ufficiale devono essere portate allo stesso entro due giorni lavorat
 partite non possono essere modificate prima dell’esecuzione del controllo.
 5 Con i destinatari ammessi secondo l’articolo 101 dell’ordinanza del 1° novembre
 
-200614 sulle dogane e con i depositari che gestiscono un deposito doganale secondo
-l’articolo 52 della legge del 18 marzo 200515 sulle dogane, l’UFV può concordare il
+200617 sulle dogane e con i depositari che gestiscono un deposito doganale secondo
+17
+
+RS 631.01
+
+11
+
+453
+
+Protezione della natura e del paesaggio
+
+l’articolo 52 della legge del 18 marzo 200518 sulle dogane, l’UFV può concordare il
 luogo del controllo. Nell’accordo è stabilito come conservare gli esemplari fino al
 controllo e quali annotazioni sono necessarie.
 6 D’intesa
@@ -819,18 +851,6 @@ doganali il controllo dei documenti e delle partite.
 7 La partita che non dà adito a contestazioni viene rilasciata dall’organo di controllo
 
 competente.
-14
-15
-
-RS 631.01
-RS 631.0
-
-11
-
-453
-
-Protezione della natura e del paesaggio
-
 Art. 30
 
 Transito
@@ -841,10 +861,10 @@ Art. 31
 
 Punti franchi doganali
 
-1 Le partite con esemplari menzionati negli allegati I–III della Convenzione imma-
+1 Le partite con esemplari menzionati negli allegati I–III della CITES immagazzina-
 
-gazzinate in depositi franchi doganali vengono controllate secondo le disposizioni
-previste per l’importazione.
+te in depositi franchi doganali vengono controllate secondo le disposizioni previste
+per l’importazione.
 2 La
 
 persona soggetta all’obbligo di dichiarazione deve dichiarare le partite
@@ -871,6 +891,10 @@ Contestazione di partite
 
 1 Gli organi di controllo contestano le partite:
 
+18
+
+12
+
 a.
 
 che non rispettano le prescrizioni;
@@ -882,6 +906,12 @@ nei confronti delle quali si nutre il fondato sospetto che contengano esemplari 
 c.
 
 che in un secondo tempo risultano non dichiarate.
+
+RS 631.0
+
+Conservazione delle specie
+
+453
 
 2 Essi decidono una delle misure seguenti a seconda delle circostanze:
 
@@ -904,14 +934,7 @@ confisca.
 3 I costi della custodia temporanea o dell’immagazzinamento di partite contestate e i
 
 costi di eliminazione sono a carico della persona soggetta all’obbligo di dichiarazione, salvo che la partita sia confiscata o sia presentata una dichiarazione di rinuncia della persona soggetta all’obbligo di dichiarazione o del suo committente.
-
-12
-
-Conservazione delle specie
-
 Art. 34
-
-453
 
 Sequestro
 
@@ -932,11 +955,12 @@ c.
 
 d.
 
-al momento del transito o dell’esportazione mancano i permessi o i certificati previsti dalla Convenzione.
+al momento del transito o dell’esportazione mancano i permessi o i certificati previsti dalla CITES.
 
 2 In caso di transito in aeroporti nazionali, gli organi di controllo sequestrano le
 
-partite se sono stati contestati esemplari menzionati nell’allegato I della Convenzione o animali vivi.
+partite se sono stati contestati esemplari menzionati nell’allegato I della CITES o
+animali vivi.
 3 Essi
 
 custodiscono gli esemplari a spese e a rischio della persona soggetta
@@ -961,29 +985,8 @@ Confisca
 
 a.
 
-secondo le disposizioni della Convenzione non possono essere rilasciati
-permessi né certificati; o
-
-b.
-
-i documenti mancanti non sono stati presentati entro il termine assegnato
-dagli organi di controllo;
-
-c.16 si tratta di un bene senza padrone.
-2 Gli esemplari confiscati vengono rispediti al Paese esportatore a sue spese, previa
-
-consultazione dello stesso, oppure trasferiti in un centro di protezione o in un altro
-luogo che l’UFV giudica adeguato e conforme ai fini della Convenzione.
-3 Qualora gli esemplari confiscati debbano essere eliminati, si deve tener conto delle
-
-disposizioni dell’ordinanza del 23 giugno 200417 concernente l’eliminazione dei
-sottoprodotti di origine animale.
-
-16
-17
-
-Introdotta dal n. I dell'O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619).
-RS 916.441.22
+secondo le disposizioni della CITES non possono essere rilasciati permessi
+né certificati; o
 
 13
 
@@ -991,14 +994,27 @@ RS 916.441.22
 
 Protezione della natura e del paesaggio
 
+b.
+
+i documenti mancanti non sono stati presentati entro il termine assegnato
+dagli organi di controllo;
+
+c.19 si tratta di un bene senza padrone.
+2 Gli esemplari confiscati vengono rispediti al Paese esportatore a sue spese, previa
+
+consultazione dello stesso, oppure trasferiti in un centro di protezione o in un altro
+luogo che l’UFV giudica adeguato e conforme ai fini della CITES.
+3 Qualora gli esemplari confiscati debbano essere eliminati, si deve tener conto delle
+
+disposizioni dell’ordinanza del 23 giugno 200420 concernente l’eliminazione dei
+sottoprodotti di origine animale.
 Art. 37
 
 Alienazione
 
-L’UFV può alienare gli esemplari confiscati se le disposizioni della Convenzione lo
-consentono e se il ricavato può essere utilizzato per sostenere progetti di ricerca e di
-attuazione volti a conseguire gli obiettivi della Convenzione, possibilmente nei Paesi
-di origine degli esemplari in questione.
+L’UFV può alienare gli esemplari confiscati se le disposizioni della CITES lo consentono e se il ricavato può essere utilizzato per sostenere progetti di ricerca e di
+attuazione volti a conseguire gli obiettivi della CITES, possibilmente nei Paesi di
+origine degli esemplari in questione.
 
 Sezione 5: Controlli e misure sul territorio svizzero
 Art. 38
@@ -1008,7 +1024,8 @@ Controlli
 1 L’UFV
 
 o gli organi di controllo da esso incaricati può verificare la legalità
-dell’acquisto degli esemplari delle specie menzionate negli allegati I–III della Convenzione e consultare i registri di controllo degli effettivi.
+dell’acquisto degli esemplari delle specie menzionate negli allegati I–III della
+CITES e consultare i registri di controllo degli effettivi.
 
 2 Per identificare gli esemplari possono prelevare campioni. L’UFV può fatturare i
 
@@ -1024,11 +1041,25 @@ Art. 39
 
 Misure successive ai controlli
 
-1 Gli esemplari menzionati negli allegati I–III della Convenzione per i quali non è
+1 Gli esemplari menzionati negli allegati I–III della CITES per i quali non è presen-
 
-presentato un documento valido o di cui manca la prova dell’acquisto legale vengono sequestrati dagli organi di controllo.
+tato un documento valido o di cui manca la prova dell’acquisto legale vengono
+sequestrati dagli organi di controllo.
 2 Al proprietario degli esemplari sequestrati può essere concesso un mese di tempo
 per presentare i documenti mancanti o fornire la prova dell’acquisto legale.
+
+19
+20
+
+14
+
+Introdotta dal n. I dell’O del 26 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4619).
+RS 916.441.22
+
+Conservazione delle specie
+
+453
+
 3 Se entro tale termine non vengono presentati i documenti richiesti o la prova
 dell’acquisto legale, l’UFV confisca gli esemplari. In casi motivati e su richiesta
 scritta tale termine può essere prorogato.
@@ -1037,20 +1068,9 @@ Sezione 6: Tasse
 Art. 40
 1 Le tasse per le decisioni e le prestazioni di servizio dell’UFV sono disciplinate
 
-nell’ordinanza del 30 ottobre 198518 sulle tasse dell’Ufficio federale di veterinaria.
+nell’ordinanza del 30 ottobre 198521 sulle tasse dell’Ufficio federale di veterinaria.
 2 I costi per le misure disposte in seguito alla contestazione di partite sono a carico
-
 della persona soggetta all’obbligo di dichiarazione.
-18
-
-14
-
-RS 916.472
-
-Conservazione delle specie
-
-453
-
 3 I Cantoni possono riscuotere tasse conformemente al diritto cantonale per le deci-
 
 sioni e le prestazioni rese in esecuzione della presente ordinanza.
@@ -1066,7 +1086,7 @@ Art. 42
 
 Diritto previgente; abrogazione
 
-L’ordinanza del 19 agosto 198119 sulla conservazione delle specie è abrogata.
+L’ordinanza del 19 agosto 198122 sulla conservazione delle specie è abrogata.
 Art. 43
 
 Disposizioni transitorie
@@ -1080,14 +1100,11 @@ permesso fino al 31 dicembre 2007.
 31 dicembre 2007 si trovano in depositi doganali o in depositi franchi doganali ma
 sono stati immagazzinati precedentemente è possibile chiedere un permesso
 d’importazione all’UFV prima di tale data.
-Art. 44
 
-Entrata in vigore
+21
+22
 
-La presente ordinanza entra in vigore il 1° luglio 2007.
-
-19
-
+RS 916.472
 [RU 1981 1248 2072, 1987 1480, 1988 517 art. 20 n. 1, 1990 867, 1991 1635,
 1998 708 n. II 1822 art. 27, 2000 312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33,
 2007 1469 all. 4 n.8]
@@ -1095,7 +1112,12 @@ La presente ordinanza entra in vigore il 1° luglio 2007.
 15
 
 453
-
-16
+Art. 44
 
 Protezione della natura e del paesaggio
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° luglio 2007.
+
+16
