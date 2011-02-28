@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin)"
 short: "OUMin"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20080101-it-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20110301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’utilizzazione dell’imposta sugli oli minerali
 a destinazione vincolata
 (OUMin)
-del 7 novembre 2007 (Stato 1° gennaio 2008)
+del 7 novembre 2007 (Stato 1° marzo 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 48, 49a capoverso 3, 60 e 62a capoverso 3 della legge federale
@@ -124,7 +124,7 @@ servizio dei pagamenti il mandato di pagamento. La Confederazione non si assume
 oneri bancari o interessi legati alle modalità di pagamento.
 2
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 725.116.21
 
@@ -253,7 +253,7 @@ finanze.
 
 RS 814.318.142.1
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 725.116.21
 
@@ -389,7 +389,7 @@ documentabili; al massimo, tuttavia, all’importo fissato dall’Assemblea fede
 
 6
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 Art. 23
 
@@ -420,18 +420,65 @@ della convenzione, come anche la durata di validità.
 3 L’Ufficio federale dei trasporti è competente per l’accompagnamento di progetti
 
 ferroviari o di progetti dei trasporti pubblici.
-4 In
+4 In base alla convenzione sulle prestazioni, l’Ufficio federale competente stabilisce
 
-base alla convenzione sulle prestazioni, d’intesa con l’ente responsabile
-l’Ufficio federale competente fissa le modalità di pagamento dei progetti pronti per
-essere realizzati.
-
+nell’accordo sul finanziamento con l’ente responsabile le modalità di pagamento dei
+provvedimenti pronti per essere realizzati. Può convenire con l’ente responsabile che
+quest’ultimo realizzi i provvedimenti e che il contributo federale sia versato in un
+secondo tempo (prefinanziamento da parte dell’ente responsabile).7
 5 Se a ricevere il pagamento è un’impresa ai sensi della legge federale del 20 dicem-
 
-bre 19577 sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
+bre 19578 sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
 6 L’Ufficio federale dello sviluppo territoriale verifica periodicamente il rispetto
 
 delle convenzioni sulle prestazioni.
+Art. 24a9
+
+Prefinanziamento da parte dell’ente responsabile
+
+1 Il prefinanziamento da parte dell’ente responsabile può essere convenuto se:
+
+7
+8
+9
+
+a.
+
+il provvedimento da realizzare è previsto nel Decreto federale che libera i
+crediti per il programma Traffico d’agglomerato;
+
+b.
+
+il prefinanziamento concerne il contributo federale per un solo provvedimento o un pacchetto di provvedimenti;
+
+c.
+
+il provvedimento o il pacchetto di provvedimenti rispetta i principi di base
+del programma d’agglomerato, in particolare l’ordine di priorità ivi previsto;
+Nuovo testo giusta il n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011
+(RU 2011 491).
+RS 742.101
+Introdotto dal n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
+
+7
+
+725.116.21
+
+Lavori pubblici
+
+d.
+
+l’accordo sul finanziamento prevede che il termine di versamento del contributo federale dipenda dalle condizioni quadro finanziarie del fondo
+infrastrutturale; e
+
+e.
+
+l’accordo sul finanziamento prevede che gli interessi che ne risultano per
+l’ente responsabile non siano assunti dalla Confederazione.
+
+2 L’Ufficio federale competente stabilisce il termine di versamento del contributo
+
+federale. Il termine è fissato nell’accordo sul finanziamento.
 Art. 25
 
 Competenza per progetti urgenti
@@ -443,16 +490,6 @@ finanziario dei progetti urgenti in ambito ferroviario e dei trasporti pubblici.
 
 LFIT sono decisi dall’Ufficio federale competente nel caso di progetti stradali o
 concordati nel caso di progetti ferroviari.
-
-7
-
-RS 742.101
-
-7
-
-725.116.21
-
-Lavori pubblici
 
 Capitolo 5: Contributi non vincolati alle opere
 Art. 26
@@ -496,7 +533,14 @@ b.
 2 Il calcolo delle quote cantonali di cui al capoverso 1 lettera b avviene in base al
 
 modello dell’allegato 5.
+
+8
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+
 Art. 29
+
+725.116.21
 
 Lunghezza delle strade
 
@@ -515,20 +559,9 @@ Oneri stradali
 
 1 Per oneri stradali s’intendono le spese sostenute dai Cantoni per le strade principali
 
-e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN8 per il completamento della rete delle
+e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN10 per il completamento della rete delle
 strade nazionali approvata. Sono determinanti gli ultimi tre anni per i quali sono
 disponibili dati statistici.
-
-8
-
-8
-
-RS 725.111
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
-
-725.116.21
-
 2 Per spese s’intendono le spese di personale, d’amministrazione, di costruzione,
 
 d’esercizio e di manutenzione, di segnaletica e di regolazione del traffico secondo il
@@ -573,6 +606,16 @@ b.
 coli 29 e 30. Il calcolo delle quote cantonali di cui al capoverso 2 lettera b avviene in
 base al modello dell’allegato 5.
 
+10
+
+RS 725.111
+
+9
+
+725.116.21
+
+Lavori pubblici
+
 Capitolo 6: Disposizioni finali
 Art. 32
 
@@ -592,19 +635,13 @@ delle finanze, fissa l’indice, la procedura e la prova del rincaro.
 
 finanze emana le istruzioni necessarie per l’esecuzione della vigilanza finanziaria e
 provvede al coordinamento dell’attività di controllo.
-
-9
-
-725.116.21
 Art. 33
-
-Lavori pubblici
 
 Disposizioni transitorie
 
 1 Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3 e 4
 
-OSN9 si applica, riguardo all’indennizzo, il seguente disciplinamento:
+OSN11 si applica, riguardo all’indennizzo, il seguente disciplinamento:
 a.
 
 per i fondi, la Confederazione è risarcita secondo l’entità della sua partecipazione all’acquisto;
@@ -637,6 +674,16 @@ gestione e al controllo del traffico pesante attraverso le Alpi devono essere re
 
 50 per cento dei costi sostenuti dai Cantoni, tuttavia al massimo al 50 per cento del
 salario annuo di base per persona interessata. In caso di pensionamento anticipato, la
+11
+
+10
+
+RS 725.111
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+
+725.116.21
+
 partecipazione è pari al massimo al 50 per cento del doppio del salario annuo di
 base. Non vi è alcuna partecipazione ai costi relativi al periodo precedente il
 1° luglio 2007 e successivo al 1° gennaio 2011.
@@ -645,65 +692,52 @@ Art. 34
 Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
-
-9
-10
-11
-12
-
-10
-
 1.
 
-Ordinanza del 9 novembre 196510 sulla costruzione e manutenzione delle
+Ordinanza del 9 novembre 196512 sulla costruzione e manutenzione delle
 strade nazionali;
 
 2.
 
-Ordinanza dell’8 aprile 198711 sulle strade principali;
+Ordinanza dell’8 aprile 198713 sulle strade principali;
 
 3.
 
-Ordinanza del 25 aprile 199012 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
-
-RS 725.111
-[RU 1965 1007]
-[RU 1987 725 1278, 1996 2243 3393 app. n. 6 lett. a, 1999 2204 n. II 2387 n. I 3]
-[RU 1990 695, 1996 3393 app. n. 6 lett. b, 1997 1586, 2004 4623 n. II]
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
-
-725.116.21
+Ordinanza del 25 aprile 199014 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
 
 4.
 
-Ordinanza del 9 dicembre 198513 sulla ripartizione delle quote dell’imposta
+Ordinanza del 9 dicembre 198515 sulla ripartizione delle quote dell’imposta
 sugli oli minerali non direttamente vincolate alle opere;
 
 5.
 
-Ordinanza del 6 novembre 199114 sulla separazione dei modi di traffico.
+Ordinanza del 6 novembre 199116 sulla separazione dei modi di traffico.
 
 Art. 35
 
 Modifica del diritto vigente
 
-Ordinanza del 6 marzo 200015 concernente una tassa sul traffico pesante commisurata alle prestazioni
-Art. 40 cpv. 2–5
-...
+…17
 Art. 36
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
+12
 13
 14
 15
+16
+17
 
+[RU 1965 1007]
+[RU 1987 725 1278, 1996 2243 3393 app. n. 6 lett. a, 1999 2204 n. II 2387 n. I 3]
+[RU 1990 695, 1996 3393 app. n. 6 lett. b, 1997 1586, 2004 4623 n. II]
 [RU 1985 1967, 1995 1327, 1996 3393 app. n. 6 lett. c]
 [RU 1991 2404, 1996 3393 app. n. 6 lett. d, 1997 1599, 2004 4625]
-RS 641.811. La modifica qui appresso è inserita nel testo menzionato.
+La modifica può essere consultata alla RU 2007 5987.
 
 11
 
@@ -787,7 +821,7 @@ urbane
 
 65
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 725.116.21
 Allegato 2
@@ -796,7 +830,7 @@ Allegato 2
 Rete delle strade principali cui la Confederazione accorda
 contributi globali
 Numerazione e indicazione dei tratti secondo l’allegato 2 dell’ordinanza del
-18 dicembre 199116 concernente le strade di grande transito
+18 dicembre 199118 concernente le strade di grande transito
 Legenda:
 N
 SN
@@ -844,7 +878,7 @@ BE
 
 10
 
-16
+18
 
 Anschluss N 1 Kirchberg–Langenthal –
 Aegerten–Ktsgr. Aargau
@@ -1164,7 +1198,7 @@ ponderato
 
 49,95
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 Cantone Str. n.
 
@@ -1613,7 +1647,7 @@ ponderato
 426,23
 1.64
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 Cantone Str. n.
 
@@ -2054,7 +2088,7 @@ ponderato
 
 37,87
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 Cantone Str. n.
 
@@ -2483,7 +2517,7 @@ Il tratto Rive droite de la Sarine–Pont de la Poya non è ancora in esercizio.
 L’intero tratto non è ancora in esercizio.
 Il tratto Lugano nord–Lugano (Cassarate) non è ancora in esercizio.
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 725.116.21
 Allegato 3
@@ -2547,7 +2581,7 @@ Bösingen, Schmitten (FR), Wünnewil-Flamatt
 
 22
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 725.116.21
 
@@ -2622,7 +2656,7 @@ Rheinfall, Schaffhausen
 Comune estero: Büsingen am Hochrhein
 24
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 725.116.21
 
@@ -2696,7 +2730,7 @@ Comuni esteri: Campione d’Italia, Lavena Ponte Tresa, Cugliate Fabiasco, March
 
 26
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 725.116.21
 
@@ -2767,7 +2801,7 @@ Vicques
 
 28
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata - O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
 
 725.116.21
 
