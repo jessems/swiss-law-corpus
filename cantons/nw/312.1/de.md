@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "312.1"
 title: "Gesetz über die Volksschule"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/66460/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/66462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12908"
 format: "pdf"
 ---
 
-312.1 Gesetz über die Volksschule (Volksschulgesetz)
+312.1 Gesetz über die Volksschule (Volksschulgesetz, VSG 14 )
 vom 17. April 2002 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 und in Ausführung von Art. 14, 15, 18, 20, 24 und 72 der Kantonsverfassung,
@@ -235,44 +235,48 @@ Festlegung der Organisation und der Angebote der Schulen;
 
 Erlass des Organisationsstatuts;
 
-3.
+3. 14
 
-Genehmigung des Schulprogramms;
+Anstellung und Entlassung der Schulleitung;
 
-4.
-
-Erlass von Hausordnungen;
-
-5.
-
-Anstellung und Entlassung der Schulleitung, der Lehrpersonen und der übrigen Mitarbeitenden sowie deren
-Zuteilung an die Schulen, vorbehalten bleibt Art. 20 Abs. 2 des Bildungsgesetzes 4 ;
-
-6.
-
-Aufsicht und Beurteilung der Schulleitung;
-
-7.
-
-Sicherstellung der Beurteilung der Lehrpersonen;
-
-8.
-
-Aufsicht über den Schulbetrieb; er führt zu diesem Zweck auch Schulbesuche durch;
-
-9.
-
-Anordnung von Massnahmen zur Qualitätsförderung;
-
-10.
+4. 14
 
 Festlegung der Pensen, über welche die Schulleitung in einem Schuljahr verfügen kann;
 
-11.
+5. 14
 
 Zuteilung der finanziellen Mittel, über welche die Schulleitung im Rechnungsjahr verfügen kann;
 
-12.
+6. 14
+
+Genehmigung des Schulprogramms;
+
+7. 14
+
+Erlass von Hausordnungen;
+
+8. 14
+
+Anstellung und Entlassung der Lehrpersonen und der übrigen Mitarbeitenden, vorbehalten bleibt Art. 20 Abs. 2
+des Bildungsgesetzes 4 ;
+
+9. 14
+
+Aufsicht und Beurteilung der Schulleitung;
+
+10. 14
+
+Sicherstellung der Beurteilung der Lehrpersonen;
+
+11. 14
+
+Aufsicht über den Schulbetrieb; er führt zu diesem Zweck auch Schulbesuche durch;
+
+12. 14
+
+Anordnung von Massnahmen zur Qualitätsförderung;
+
+13. 14
 
 Aufsicht über die Einhaltung der Schulpflicht.
 
@@ -281,14 +285,16 @@ Aufsicht über die Einhaltung der Schulpflicht.
 Rat.
 Art. 15
 
-3. Behörden nach Aufhebung der Schulgemeinde
+3. Behörden nach Aufhebung der Schulgemeinde 14
 
-1 Wird eine Schulgemeinde aufgehoben, tritt an die Stelle des Schulrats der Gemeinderat und eine Schulkommission
-von drei bis neun Mitgliedern; die Schulkommission und deren Präsidium sind von den Stimmberechtigten zu wählen,
-wobei mindestens ein Mitglied dem Gemeinderat angehören muss.
-
-2 Der Gemeinderat hat alle Aufgaben des Schulrates; vorbehalten bleiben die Befugnisse, die der Schulkommission
-durch die Gemeindeordnung übertragen werden.
+1 Wird eine Schulgemeinde aufgehoben, treten an die Stelle des Schulrats der Gemeinderat und eine
+Schulkommission.
+2 Der Gemeinderat hat alle Aufgaben des Schulrats, soweit diese nicht durch die Gemeindeordnung der
+Schulkommission übertragen werden. Die Aufgaben gemäss Art. 14 Abs. 2 Ziff. 6–13 sind in jedem Fall der
+Schulkommission zu übertragen.
+3 Die Gemeindeordnung legt fest, ob die Schulkommission vom Gemeinderat oder von den Stimmberechtigten gewählt
+wird. Die Mitgliederzahl wird ebenfalls in der Gemeindeordnung bestimmt. Das für die Schule zuständige Mitglied des
+Gemeinderates präsidiert die Schulkommission.
 
 Art. 16
 
@@ -377,10 +383,10 @@ Art. 19
 
 Schulpräsidentenkonferenz
 
-1 Die Schulpräsidentenkonferenz setzt sich aus den Schulpräsidentinnen und -präsidenten beziehungsweise deren
-Stellvertretung zusammen. Der Bildungsdirektor oder die Bildungsdirektorin nimmt von Amtes wegen an den Sitzungen
-der Schulpräsidentenkonferenz teil.
+1 Die Schulpräsidentenkonferenz setzt sich zusammen aus den Präsidien der Schulräte oder der Schulkommissionen
+beziehungsweise deren Stellvertretung sowie der Bildungsdirektorin oder dem Bildungsdirektor. 14
 2 Die Schulpräsidentenkonferenz konstituiert sich selbst.
+
 3 Die Schulpräsidentenkonferenz koordiniert die Erfüllung der Aufgaben durch die Schulgemeinden und fördert die
 Zusammenarbeit zwischen kommunalen und kantonalen Behörden und Schulen. Sie hat beratende Aufgaben;
 vorbehalten bleiben Entscheidungskompetenzen gemäss Art. 39 Abs. 2 sowie Art. 23 Abs. 3 des Bildungsgesetzes 4 .
@@ -472,9 +478,9 @@ Kindergarten
 
 Primarschule:
 
-17–24
-
 3.
+
+17–24
 
 –
 
@@ -582,9 +588,9 @@ Beginn und Dauer
 
 1 Das Kindergartenangebot umfasst zwei Jahre.
 2 Kinder, die bis zum 30. Juni das vierte Altersjahr vollenden, können auf Beginn des nächsten Schuljahres in den
+
 Kindergarten eintreten. Für diese Kinder ist der Besuch des Kindergartens im ersten Jahr freiwillig.
 3 Kinder, die bis zum 30. Juni das fünfte Altersjahr vollenden, treten auf Beginn des nächsten Schuljahres in den
-
 Kindergarten ein. In begründeten Fällen kann der Eintritt in den Kindergarten um ein Jahr aufgeschoben werden; der
 Regierungsrat regelt hierfür in der Vollzugsverordnung Kriterien, Verfahren und Zuständigkeiten.
 4 Der Übertritt in die Primarschule erfolgt in der Regel nach dem zweiten Jahr. Er kann nach dem ersten oder dritten
@@ -665,9 +671,9 @@ Arten
 1 Die Gemeinden bieten integrative Förderung und Therapien an. Sie können Einschulungsklassen, Aufnahmeklassen
 für neuzugewanderte fremdsprachige Schülerinnen und Schüler sowie Kleinklassen für Schülerinnen und Schüler mit
 besonders hohem Förderbedarf führen.
+
 2 Integrative Förderung ist die gemeinsame Unterstützung der Schülerinnen und Schüler durch die Förder- und
 Regelklassen-Lehrpersonen.
-
 3 Therapie ist die individuelle Unterstützung von Schülerinnen und Schülern mit bestimmten pädagogischen
 Bedürfnissen.
 
@@ -759,9 +765,9 @@ Grundsatz
 1 Zur Überwachung der gesundheitlichen Verhältnisse und zur Prävention richten die Schulträger schulärztliche und
 schulzahnärztliche Dienste ein. Deren Tätigkeit untersteht der fachlichen Aufsicht durch die Kantonsärztin oder den
 Kantonsarzt.
+
 2 Die schulärztlichen und schulzahnärztlichen Dienste führen obligatorische Untersuchungen durch. Die Eltern können
 diese auch durch eine Ärztin oder einen Arzt des persönlichen Vertrauens durchführen lassen.
-
 3 Der Regierungsrat regelt in einer Vollzugsverordnung Aufgaben und Organisation dieser Dienste, insbesondere:
 
 1.
@@ -857,7 +863,6 @@ schriftlicher Verweis;
 3.
 
 Versetzung in eine andere Klasse.
-
 3 Der Schulrat kann auf Antrag der Schulleitung folgende Massnahmen ergreifen:
 
 1.
@@ -942,12 +947,13 @@ Schulbesuch
 
 1 Eltern sowie Dritte, denen eine Schülerin oder ein Schüler vorübergehend anvertraut sind, sind für deren
 regelmässigen Schulbesuch und die Erfüllung der Schulpflicht verantwortlich.
+
 2 Der Regierungsrat regelt in der Vollzugsverordnung das Absenzenwesen, die Dispensation und die Abmeldung aus
 religiösen Gründen.
 
-F.
-
 Schulanlagen 10
+
+F.
 
 Art. 61
 
@@ -958,15 +964,15 @@ Anforderungen, Genehmigungsverfahren, Benützung und Unterhalt 10
 
 Art. 62
 
-… 10
+... 10
 
 Art. 63
 
-… 10
+... 10
 
 Art. 64
 
-… 10
+... 10
 
 III.
 
@@ -1034,7 +1040,6 @@ Art. 71
 
 1 Der Regierungsrat wählt eine Schulkommission für die Heilpädagogische Schule. Dieser obliegt die Aufsicht über die
 Heilpädagogische Schule.
-
 2 Die Schulleitung entscheidet über die Aufnahme in die Heilpädagogische Schule. Vorbehalten bleibt Art. 68 Abs. 2.
 3 Im Übrigen regelt der Regierungsrat den Betrieb der Heilpädagogischen Schule, die Aufgaben der Schulkommission
 und der Schulleitung in einer Vollzugsverordnung.
@@ -1154,8 +1159,8 @@ den Erlass der Leitideen und Lehrpläne sowie der Stundentafeln der öffentliche
 die Beschlussfassung über die Projektgenehmigung der Schulanlagen der Gemeinden gemäss Art. 61.
 
 5 Unter dem Vorbehalt abweichender Bestimmungen übt der Regierungsrat die Aufsicht gemäss den Bestimmungen
-
 des Gemeindegesetzes 2 aus.
+
 Art. 77
 
 Direktion
@@ -1232,13 +1237,13 @@ RECHTSSCHUTZ UND STRAFBESTIMMUNGEN
 Art. 80
 
 Rechtsmittel
-1. Verwaltungsbeschwerde
 
+1. Verwaltungsbeschwerde
 1 Zeugnisse und Entscheide über Beförderungen sowie Übertritte in Gemeindeschulen können binnen 20 Tagen nach
 erfolgter Zustellung mit Beschwerde bei der Direktion angefochten werden.
 2 Alle übrigen Verfügungen und Entscheide von Instanzen der Schulgemeinden, von kantonalen Amtsstellen oder der
-
 Direktion können binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Regierungsrat angefochten werden.
+
 Art. 81
 
 2. Verwaltungsgerichtsbeschwerde
@@ -1293,6 +1298,11 @@ Vorschriften ausbezahlt.
 2 Werden Anlagen, für die Kantonsbeiträge ausgerichtet wurden, nicht mindestens 25 Jahre für Schulzwecke benützt,
 ist der Kantonsbeitrag mit 1/25 je Jahr der Zweckentfremdung zurückzubezahlen.
 
+Art. 84b
+
+4. Wahlverfahren der Behörden nach Aufhebung der Schulgemeinden 14
+
+Gemeindeordnungen, die Art. 15 widersprechen, sind bis spätestens 1. März 2014 anzupassen.
 Art. 85
 
 Aufhebung bisherigen Rechts
@@ -1311,8 +1321,8 @@ Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt unter dem Vorbehalt des Inkrafttretens des Gesetzes vom 17. April 2002 über das Bildungswesen
-(Bildungsgesetz) 9 auf den 1. August 2002 in Kraft.
 
+(Bildungsgesetz) 9 auf den 1. August 2002 in Kraft.
 Endnoten
 1
 
@@ -1332,11 +1342,11 @@ NG 311.1
 
 5
 
-SR 831.20
+…
 
 6
 
-NG 261.
+NG 261.1
 
 7
 
@@ -1365,3 +1375,7 @@ SR 312.0
 13
 
 Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575, in Kraft seit 1. Januar 2011
+
+14
+
+Fassung gemäss Landratsbeschluss vom 15. Dezember 2010, A 2010, 2221; A 2011, 324, in Kraft seit 1. März 2011
