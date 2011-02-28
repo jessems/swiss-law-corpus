@@ -1,19 +1,20 @@
 ---
 jurisdiction: "ZH"
 number: "413.111"
-title: "Mittel- und Berufsschullehrerverordnung"
+title: "Mittelschul- und Berufsschullehrerverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130283/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/130285/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23159"
 format: "pdf"
 ---
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung (MBVO)10
+Mittelschul- und Berufsschullehrerverordnung
+(MBVO)14
 (vom 7. April 1999)1
 Der Regierungsrat beschliesst:
 
@@ -44,13 +45,13 @@ aufweist.
 5 Die Anstellung erfolgt befristet, wenn die Lehrperson die Voraussetzungen von Abs. 3 nicht erfüllt oder wenn das Ende des Arbeitsverhältnisses bereits bei der Anstellung feststeht. Sofern die fachliche
 oder pädagogische Ausbildung nicht abgeschlossen ist, darf die Anstellung insgesamt längstens für sechs Jahre erfolgen.
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 1
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 Besondere
 Aufgaben
@@ -93,7 +94,7 @@ Kantons Zürich oder einer andern gleichwertigen Schule als Lehrperson geleistet
 
 2
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 413.111
 
@@ -127,13 +128,13 @@ Für Fächer mit einer Verpflichtung von 25 oder 26 Wochenlektionen, 1/1020 des 
 – mit Fachabschluss: Lohnklasse 20, Stufe 3.
 Die Vergütung für Kurzlektionen wird mit dem Faktor 0.91 umgerechnet.
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 3
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 b. an Berufsschulen 1/1020 des Jahresgrundlohns:
 – ohne Fachabschluss: Lohnklasse 17, Stufe 3
@@ -177,7 +178,7 @@ Zulage darf 1/880 der Ansätze der Klasse 22 gemäss Anhang zur Verordnung nicht
 
 4
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 413.111
 
@@ -204,13 +205,13 @@ und das Mittelschullehrerreglement vom 13. September 19896 in Kraft.
 Der Regierungsrat erlässt die Überführungsbestimmungen für die Lehrkräfte an den Seminarien und am Technikum Winterthur Ingenieurschule.
 3 Für die Landwirtschaftlichen Schulen bleibt die Berufsschullehrerverordnung vom 1. Oktober 19867 in Kraft.
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 5
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 4 Der Regierungsrat bestimmt den Zeitpunkt der Aufhebung der
 folgenden Erlasse:
@@ -224,9 +225,9 @@ OS 55, 318.
 LS 177.10.
 3 LS 177.11.
 4 LS 177.111.
-5 Aufgehoben; OS 50, 602.
-6 Aufgehoben; OS 50, 690.
-7 LS 413.305.
+5 30. September 2002 (OS 57, 236).
+6 30. September 2002 (OS 57, 237).
+7 16. August 2009 (OS 64, 406).
 8 Genehmigt am 7. Juni 1999.
 9 Eingefügt durch RRB vom 5. Mai 2010 (OS 65, 886; ABl 2010, 985). In Kraft
 seit 1. Januar 2011.
@@ -236,128 +237,128 @@ seit 1. Januar 2011.
 Kraft seit 1. Januar 2011.
 12 Fassung gemäss RRB vom 17. November 2010 (OS 65, 1006; ABl 2010, 2610).
 In Kraft seit 1. Januar 2011.
+13 Eingefügt durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975).
+In Kraft seit 1. März 2011.
+14 Fassung gemäss RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975). In
+Kraft seit 1. März 2011.
+15 Aufgehoben durch RRB vom 7. Dezember 2010 (OS 66, 268; ABl 2010, 2975).
+In Kraft seit 1. März 2011.
 2
 
 6
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 413.111
 
-Anhang zur Mittel- und Berufsschullehrerverordnung
+Anhang zur Mittelschul- und Berufsschullehrerverordnung14
 A. Einreihungsplan (§ 6 a)10
 Folgende Lohnklassen der Personalverordnung (PVO)3 ergeben
 die Basis für den Jahresgrundlohn von Lehrpersonen am Mittelschulen, Berufsschulen und Berufsmittelschulen:
 I. Lehrpersonen gemäss § 3 Abs. 1 lit. a und b
 Klasse 17 Lehrpersonen ohne Fachabschluss und ohne pädagogische
 Ausbildung
-Klasse 18 Lehrpersonen mit Fachabschluss tieferer Stufe als Hochschulabschluss, ohne Lehrdiplom, mit angemessener pädagogischer Ausbildung sowie an Hauswirtschaftskursen der
-kantonalen Mittelschulen für das Fach textile Handarbeit.
+Klasse 18 Lehrpersonen mit Fachabschluss tieferer Stufe als Hochschulabschluss, ohne Lehrdiplom, mit angemessener pädagogischer Ausbildung.14
 Klasse 19 a. an Mittelschulen
-– mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder
+1. mit Fachabschluss tieferer Stufe als Hochschulabschluss und Ausweis über Lehrbefähigung oder
 Eidgenössischem Turn- und Sportlehrerdiplom I,
 Schulmusik I und Zeichnen I
-– mit Lehrdiplom in einem Instrument oder in Sologesang
-– an Hauswirtschaftskursen der kantonalen Mittelschulen für Hauswirtschaftsunterricht/Internatsleitung
+2. mit Lehrdiplom in einem Instrument oder in Sologesang
+3.15
 b. an Berufsschulen für Lehrpersonen mit höchstem
 Fachabschluss und angemessener pädagogischer Ausbildung
-– ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung
-– ohne Diplom der Universität Zürich für das höhere
-Lehramt im allgemein bildenden Unterricht der
-Berufsschulen
-– Fachlehrerdiplom der Universität Zürich
+1. ohne Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung
+2. ohne Diplom der Universität Zürich für das höhere Lehramt im allgemein bildenden Unterricht
+der Berufsschulen
+3. Fachlehrerdiplom der Universität Zürich
 Klasse 20 a. an Mittelschulen
-– mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL)
-
-1. 1. 11 - 71
+1. mit Hochschulabschluss ohne Diplom für das Höhere Lehramt (DHL)
+2.13 an Hauswirtschaftskursen der kantonalen Mittelschulen mit Lehrerdiplom im zu unterrichtenden
+Fach oder mit Fachhochschulabschluss für die
+Oberstufe und Zusatzqualifikation für Sekundarstufe II oder mit gleichwertiger Ausbildung im zu
+unterrichtenden Fach
+1. 4. 11 - 72
 
 7
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 b. an Berufsschulen
-– für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweizerischen Instituts
-für Berufspädagogik (SIBP), Hochschulabschluss
-oder gleichwertiger Ausbildung
-– mit Diplom der Universität Zürich für das Höhere
-Lehramt im allgemein bildenden Unterricht der Berufsschulen
-– mit dem Fähigkeitszeugnis der Universität Zürich
+1. für berufskundlichen und allgemein bildenden
+Unterricht mit Diplom des Schweizerischen Instituts für Berufspädagogik (SIBP), Hochschulabschluss oder gleichwertiger Ausbildung
+2. mit Diplom der Universität Zürich für das Höhere
+Lehramt im allgemein bildenden Unterricht der
+Berufsschulen
+3. mit dem Fähigkeitszeugnis der Universität Zürich
 als Sekundarlehrer sprachlich-historischer bzw.
 mathematisch-naturwissenschaftlicher Richtung für
 Sprach- bzw. Mathematikunterricht
-– mit dem Eidgenössischen Turn- und Sportlehrerdiplom II
+4. mit dem Eidgenössischen Turn- und Sportlehrerdiplom II
 c. an Berufsmittelschulen und kaufmännischen Berufsschulen
-– für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, ohne Diplom für
-das Höhere Lehramt
+1. für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, ohne Diplom
+für das Höhere Lehramt
 Klasse 21 a. an Mittelschulen
-– mit Hochschulabschluss und Diplom für das Höhere
-Lehramt (DHL)
-– mit Eidgenössischem Turn- und Sportlehrerdiplom
-II, Schulmusik II oder Zeichnen II
-– an Hauswirtschaftskursen der kantonalen Mittelschulen für Internatsleitung/Werken
+1. mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL)
+2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, Schulmusik II oder Zeichnen II
+3.15
 b. an Berufsmittelschulen und kaufmännischen Berufsschulen
-– für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, mit Diplom für
-das Höhere Lehramt
-– mit Eidgenössischem Turn- und Sportlehrerdiplom
-II, die zusätzlich für ein Fach mit abgeschlossenem
-Hochschulstudium und Diplom für das Höhere
-Lehramt ausgebildet sind und dieses unterrichten
+1. für Fächer, bei denen ein abgeschlossenes Hochschulstudium Voraussetzung bildet, mit Diplom
+für das Höhere Lehramt
+2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, die zusätzlich für ein Fach mit abgeschlossenem Hochschulstudium und Diplom für das
+Höhere Lehramt ausgebildet sind und dieses unterrichten
 II. Lehrpersonen gemäss § 3 Abs. 1 lit. c
 Klasse 19 b. an Berufsschulen für Lehrpersonen mit Fachabschluss
-– für die Fächer Textverarbeitung und Bürokommunikation
+1. für die Fächer Textverarbeitung und Bürokommunikation
 
 8
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
-–
-–
+2.
+3.
 
 413.111
 
-Instruktoren und Instruktorinnen für die praktische
-Ausbildung an Lehrwerkstätten
+Instruktoren und Instruktorinnen für die praktische Ausbildung an Lehrwerkstätten
 Turnlehrer I
 
 Klasse 21 a. an Mittelschulen
-– Lehrpersonen mit Lehrdiplom in einem Instrument
-oder in Sologesang
+1. Lehrpersonen mit Lehrdiplom in einem Instrument oder in Sologesang
 b. an Berufsschulen
-– für berufskundlichen und allgemein bildenden Unterricht mit Diplom des Schweiz. Instituts für Berufspädagogik (SIBP) oder gleichwertiger Ausbildung
-– mit Diplom der Universität Zürich für das Höhere
+1. für berufskundlichen und allgemein bildenden
+Unterricht mit Diplom des Schweiz. Instituts für
+Berufspädagogik (SIBP) oder gleichwertiger Ausbildung
+2. mit Diplom der Universität Zürich für das Höhere
 Lehramt im allgemein bildenden Unterricht der
 Berufsschulen
-– mit dem Fähigkeitsausweis der Universität Zürich
+3. mit dem Fähigkeitsausweis der Universität Zürich
 als Sekundarlehrer sprachlich-historischer bzw.
-mathematisch-naturwissenschaftlicher Richtung für
-Sprach- bzw. Mathematikunterricht
-– mit dem Eidgenössischen Turn- und Sportlehrerdiplom II
-– Leitung von Lehrwerkstätten
+mathematisch-naturwissenschaftlicher Richtung
+für Sprach- bzw. Mathematikunterricht
+4. mit dem Eidgenössischen Turn- und Sportlehrerdiplom II
+5. Leitung von Lehrwerkstätten
 Klasse 22 a. an Mittelschulen
-– mit Hochschulabschluss und Diplom für das Höhere
-Lehramt (DHL)
-– mit Eidgenössischem Turn- und Sportlehrerdiplom
-II, Schulmusik II oder Zeichnen II
+1. mit Hochschulabschluss und Diplom für das Höhere Lehramt (DHL)
+2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, Schulmusik II oder Zeichnen II
 b. an Berufsmittelschulen und kaufmännischen Berufsschulen
-– für Fächer, bei denen ein abgeschlossenes Hochschulstudium mit Diplom für das Höhere Lehramt
+1. für Fächer, bei denen ein abgeschlossenes Hochschulstudium mit Diplom für das Höhere Lehramt
 Voraussetzung bildet
-– mit Eidgenössischem Turn- und Sportlehrerdiplom
-II, für Lehrpersonen, die zusätzlich für ein Fach mit
-abgeschlossenem Hochschulstudium und Diplom
-für das Höhere Lehramt ausgebildet sind und dieses
-unterrichten
+2. mit Eidgenössischem Turn- und Sportlehrerdiplom II, für Lehrpersonen, die zusätzlich für ein
+Fach mit abgeschlossenem Hochschulstudium und
+Diplom für das Höhere Lehramt ausgebildet sind
+und dieses unterrichten
 c. Schulleitungsmitglieder
 III.11
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 9
 
 413.111
 
-Mittel- und Berufsschullehrerverordnung (MBVO)
+Mittelschul- und Berufsschullehrerverordnung (MBVO)
 
 B. Lohnskala (§ 6)12
 Lohnstufen
