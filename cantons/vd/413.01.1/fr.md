@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "413.01.1"
 title: "RÈGLEMENT d'application de la loi du 9 juin 2009 sur la formation professionnelle"
 lang: "fr"
-version: "2010-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7e55a2ba-5d46-4ed5-b12f-00d52e376095/html"
+version: "2011-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/efcfcc50-8998-4b60-8bcf-219448cfbae6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19342"
 format: "portal-html"
 ---
@@ -585,17 +585,17 @@ arrête
 
 ###### Art. 77 Promotion provisoire[^13]
 
-<sup>1</sup> L'apprenti qui ne remplit pas les conditions de promotion est promu à titre provisoire. Il ne peut être promu à titre provisoire qu'une seule fois au cours de sa formation.
+<sup>1</sup> L'apprenti qui ne remplit pas les conditions de promotion peut, s'il s'agit d'un cas limite ou qu'il fait valoir des circonstances particulières, être promu à titre provisoire par le directeur, sur préavis de la Conférence du corps enseignant, dans le cadre fixé par le département. Il ne peut être promu à titre provisoire qu'une seule fois au cours de sa formation.
 
-<sup>2</sup> Un apprenti promu provisoirement doit obtenir un bulletin suffisant au semestre suivant, faute de quoi il n'est pas autorisé à continuer sa classe.
+<sup>2</sup> Un apprenti promu provisoirement doit obtenir un bulletin suffisant au semestre suivant, faute de quoi il n'est pas autorisé à continuer sa classe. Les cas limites et les circonstances particulières sont appréciés par le directeur, sur préavis de la Conférence du corps enseignant, dans le cadre fixé par le département.
 
-<sup>3</sup> Les cas limites et les circonstances particulières sont appréciés par le directeur, sur préavis de la Conférence du corps enseignant, dans le cadre fixé par le département.
+<sup>3</sup> …
 
 ###### Art. 78 Redoublement[^14]
 
 <sup>1</sup> L'apprenti a droit à un seul redoublement durant sa formation.
 
-<sup>2</sup> Exceptionnellement, un deuxième redoublement peut être autorisé par le directeur, sur préavis de la Conférence du corps enseignant et dans le cadre fixé par le département, si son cas peut être considéré comme limite ou si l'apprenti fait valoir des circonstances particulières.
+<sup>2</sup> Un apprenti qui redouble doit obtenir un bulletin suffisant au premier semestre de l'année répétée, faute de quoi il n'est pas autorisé à continuer sa classe. Les cas limites et les circonstances particulières sont appréciés par le directeur, sur préavis de la Conférence du corps enseignant, dans le cadre fixé par le département.
 
 ## Chapitre IV Cours interentreprises
 
@@ -676,7 +676,7 @@ arrête
 - a. aux apprentis qui, pour de justes motifs, n'ont pas pu se présenter à la session ordinaire ;
 - b. aux apprentis qui sont en échec à la seule partie scolaire des examens finals d'apprentissage.
 
-<sup>2</sup> Le directeur se détermine sur les justes motifs invoqués sur la base des directives du département.
+<sup>2</sup> Le département se détermine sur les justes motifs invoqués.
 
 ###### Art. 93 Candidats selon l'article 32 OFPr
 
