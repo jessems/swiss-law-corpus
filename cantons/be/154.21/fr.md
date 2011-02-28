@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/124740/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/124762/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -3479,15 +3479,17 @@ de CHF 600 001.--
 3
 
 Annexe III [Teneur du 24. 1. 2001]
-Emoluments de la Direction de la santé publique et de la prévoyance sociale
+Tarif des émoluments de la Direction de la santé publique et de la prévoyance sociale [Teneur du 15. 12.
+2010]
+
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
 en fonction du temps sont régis par l'article 8 de la partie générale.
 Points
 1.
 
-Office des personnes âgées
-et handicapées
+Office des personnes
+âgées et handicapées
 
 1.1 [Teneur du 24. 10.
 
@@ -3508,9 +3510,9 @@ délivrée aux foyers
 
 Autorisation d'exercer en
 50 à 200
-qualité de remplaçant(e) d'une
-personne titulaire d'une
-autorisation d'exercer
+qualité de remplaçant(e)
+d'une personne titulaire
+d'une autorisation d'exercer
 
 2001]
 
@@ -3519,11 +3521,13 @@ autorisation d'exercer
 
 Autorisation d'exploiter
 délivrée aux organisations
-d'aide et de soins à domicile
+d'aide et de soins à
+domicile
 
 2.
 
-Office du médecin cantonal
+Office du médecin
+cantonal
 
 2.1 [Teneur du 24. 10.
 
@@ -3537,24 +3541,26 @@ Autorisation d'exercer
 
 2001]
 
-2.1.1 et 2.1.2 [Abrogés ...
+2.1.1 et 2.1.2 [Abrogés
+
+...
+
 le 24. 10. 2001]
 
 2.2 [Teneur du 24. 10.
 2001]
 
+Autorisation d'exercer en
+50 à 200
+qualité de remplaçant(e)
+d'une personne titulaire
+d'une autorisation d'exercer
+
 2.3 [Teneur du 18. 12.
 2002]
 
-Autorisation d'exercer en
-50 à 200
-qualité de remplaçant(e) d'une
-personne titulaire d'une
-autorisation d'exercer
-Autorisation de pratiquer à la
-charge de l'assurancemaladie obligatoire
-
-200 à 600
+Autorisation de pratiquer à 200 à 600
+la charge de l'assurancemaladie obligatoire
 
 2.4 [Teneur du 24. 10.
 
@@ -3568,16 +3574,17 @@ Autorisation d'exploiter
 
 Autorisation délivrée en
 100 à 250
-matière de désinfections et de
-désinfestations
+matière de désinfections et
+de désinfestations
 
 2.6
 
-Autorisation délivrée pour la gratuit
-prescription, la dispensation et
-l'administration de stupéfiants
-entrant dans le traitement des
-toxicomanes
+Autorisation délivrée pour gratuit
+la prescription, la
+dispensation et
+l'administration de
+stupéfiants entrant dans le
+traitement des toxicomanes
 
 2.7
 
@@ -3595,8 +3602,9 @@ gratuit
 2.9 [Introduit le 24. 10.
 
 Mesures de surveillance
-applicables aux activités non
-soumises à autorisation
+applicables aux activités
+non soumises à
+autorisation
 
 200 à 12 000
 
@@ -3622,15 +3630,16 @@ Autorisation d'exercer
 
 Autorisation d'exercer en
 50 à 200
-qualité de remplaçant(e) d'une
-personne titulaire d'une
-autorisation d'exercer
+qualité de remplaçant(e)
+d'une personne titulaire
+d'une autorisation d'exercer
 Autorisation d'exploiter
 
 300 à 600
 
-Autorisation délivrée dans le
-domaine des médicaments
+Autorisation délivrée dans
+le domaine des
+médicaments
 
 300 à 600
 
@@ -3649,14 +3658,12 @@ domaine des médicaments
 3.6 [Teneur du 19. 6.
 2002]
 
-Autorisation délivrée dans le
-domaine des stupéfiants
+Autorisation délivrée dans 300 à 600
+le domaine des stupéfiants
 
 3.7 [Introduit le 26. 11.
 
 Inspections
-
-300 à 600
 
 2008]
 
@@ -3685,9 +3692,7 @@ d
 Drogueries
 3.7.2
 
-Inspections extraordinaires
-
-selon le temps requis
+Inspections extraordinaires selon le temps requis
 
 4.
 
@@ -3697,13 +3702,14 @@ Office des hôpitaux
 
 Autorisation d'exploiter
 300 à 3000
-délivrée aux hôpitaux privés et
-aux autres établissements
-hospitaliers
+délivrée aux hôpitaux
+privés et aux autres
+établissements hospitaliers
 
 5.
 
-Office des affaires sociales
+Office des affaires
+sociales
 
 5.1
 
@@ -3714,9 +3720,9 @@ délivrée aux foyers
 
 Autorisation d'exploiter
 250
-délivrée aux ménages privés
-prenant en charge et soignant
-des toxicomanes
+délivrée aux ménages
+privés prenant en charge et
+soignant des toxicomanes
 
 2004]
 
@@ -3726,24 +3732,28 @@ des toxicomanes
 5.4 [Introduit le 20. 10.
 2004]
 
-6.
-
 200 à 2000
 
-Renseignements fournis aux gratuit
-autorités sociales, aux
-institutions sociales publiques
-et privées et aux particuliers
-dans les domaines relevant
-de la législation sur l'aide
-sociale
+Renseignements fournis
+gratuit
+aux autorités sociales, aux
+institutions sociales
+publiques et privées et aux
+particuliers dans les
+domaines relevant de la
+législation sur l'aide sociale
 Décision concernant les
 gratuit
 demandes d'aide matérielle
-au sens de l'article 3, alinéa 4
-de la loi fédérale du 4 octobre
-1991 sur l'aide aux victimes
-d'infractions (LAVI) [RS 312.5]
+au sens de l'article 3,
+alinéa 4 de la loi fédérale
+du 4 octobre 1991 sur
+l'aide aux victimes
+d'infractions (LAVI) [RS
+312.5]
+
+6.
+
 Laboratoire cantonal
 
 6.1 [Abrogé le 19. 6.
@@ -3752,121 +3762,99 @@ Laboratoire cantonal
 6.2 [Teneur du 22. 11.
 2006]
 
-Contrôles en application de la selon le temps requis
-loi fédérale du 7 octobre 1983
-sur la protection de
-l'environnement (loi sur la
-protection de l'environnement,
-LPE) [RS 814.01] et
-contestations relevant de la
-législation fédérale sur les
-produits chimiques et de
-l'ordonnance du 15 juin 2001
-sur les conseillers à la
-sécurité pour le transport de
-marchandises dangereuses
-par route, par rail ou par voie
-navigable (ordonnance sur les
-conseillers à la sécurité,OCS)
-[RS 741.622]
-
 6.3 [Teneur du 22. 11.
 2006]
 
 6.4 [Abrogé le 22. 11.
-
-Les émoluments perçus pour
-le contrôle des denrées
-alimentaires sont régis par la
-législation fédérale sur les
-denrées alimentaires.
-...
-
 2006]
+
+Contrôles en application de selon le temps requis
+la loi fédérale du 7 octobre
+1983 sur la protection de
+l'environnement (loi sur la
+protection de
+l'environnement, LPE) [RS
+814.01] et contestations
+relevant de la législation
+fédérale sur les produits
+chimiques et de
+l'ordonnance du 15 juin
+2001 sur les conseillers à
+la sécurité pour le transport
+de marchandises
+dangereuses par route, par
+rail ou par voie navigable
+(ordonnance sur les
+conseillers à la
+sécurité,OCS) [RS 741.622]
+Les émoluments perçus
+pour le contrôle des
+denrées alimentaires sont
+régis par la législation
+fédérale sur les denrées
+alimentaires.
+...
 
 6.5 [Teneur du 22. 11.
 2006]
 
-Décision de suspension de la 50
-livraison du lait
+Décision de suspension de 50
+la livraison du lait
 
-6.5.1 à 6.5.6 [Abrogés
+6.5.1 à 6.5.6 [Abrogés le ...
+22. 11. 2006]
+
+6.6 à 6.6.3 [Abrogés le
 
 ...
 
-le 22. 11. 2006]
-
-6.6 [Introduit le 25. 5.
-2005]
-
-Emolument de base annuel
-pour le contrôle du commerce
-des vins des vigneronsencaveurs et des
-vigneronnesencaveuses,
-selon le travail et les frais du
-Laboratoire cantonal et de
-l'Office de l'agriculture et de la
-nature au cours de l'année
-précédente
-
-6.6.1 [Introduit le 25. 5. Exploitations atteignant
-2005]
-jusqu'à 10 hl de vin encavé
-
-50 à 200
-
-6.6.2 [Introduit le 25. 5. Exploitations atteignant
-2005]
-jusqu'à 100 hl de vin encavé
-
-100 à 400
-
-6.6.3 [Introduit le 25. 5. Exploitations atteignant plus
-2005]
-de 100 hl de vin encavé
-
-150 à 600
+15. 12. 2010]
 
 6.7 [Introduit le 25. 5.
 2005]
 
-Emolument de contrôle pour
-le contrôle du commerce des
-vins des vignerons-encaveurs
-et des vigneronnesencaveuses
+Emolument de contrôle
+pour le contrôle du
+commerce des vins des
+vignerons-encaveurs et
+des vigneronnesencaveuses
 
 6.7.1 [Teneur du 22. 11. Contrôle ordinaire
 2006]
 
-6.7.2 [Teneur du 22. 11. Emolument supplémentaire
-2006]
-en cas de contrôle
-extraordinaire
-
 100 plus 1 centime par
 litre de vin encavé
 (max. CHF 800.–)
-100
 
-6.7.3 [Teneur du 22. 11. Contrôle supplémentaire suite selon le temps requis
+6.7.2 [Teneur du 22. 11. Emolument supplémentaire 100
 2006]
-à la constatation de défauts
-6.7.4 [Abrogé le 22. 11. ...
+en cas de contrôle
+extraordinaire
+6.7.3 [Teneur du 22. 11. Contrôle supplémentaire
+2006]
+suite à la constatation de
+défauts
+6.7.4 [Abrogé le 22. 11.
+
+selon le temps requis
+
+...
+
 2006]
 
 7.
 
-Secrétariat général [Teneur
-du 19. 6. 2002]
+Secrétariat général
+[Teneur du 19. 6. 2002]
 
 7.1
 
-Attestation d'entrée en force
-délivrée aux particuliers
-prenant des décisions dans
-l'exécution des tâches
-cantonales qui leur sont
-confiées
+Attestation d'entrée en
+force délivrée aux
+particuliers prenant des
+décisions dans l'exécution
+des tâches cantonales qui
+leur sont confiées
 
 8.
 
@@ -3874,46 +3862,55 @@ Divers
 
 8.1 [Teneur du 24. 10.
 
-Corapports et expertises du
-Collège de santé ou des
+Corapports et expertises
+100 à 10 000
+du Collège de santé ou des
 commissions spécialisées
 
 2001]
 
 gratuit
 
-100 à 10 000
-
 8.2
 
 Autorisations, contrôles et
-50 à 1000
-autres mesures prises dans le
-domaine de la protection de
+autres mesures prises
+dans le domaine de la
+protection de
 l'environnement
+
+50 à 1000
 
 8.3
 
-Corapports et expertises dans 100 à 10 000
-le domaine de la protection de
+Corapports et expertises
+dans le domaine de la
+protection de
 l'environnement
+
+100 à 10 000
 
 8.4
 
 Autorisations, mesures de
+contrôle et autres
+dispositions de la
+Commission d'éthique
+
 200 à 10 000
-contrôle et autres dispositions
-de la Commission d'éthique
 
 8.5 [Introduit le 22. 11.
-2006]
 
-Autorisation pour la mise sur gratuit
-pied de prestations relevant
-de l'aide sociale
-institutionnelle (art. 60 de la loi
-du 11 juin 2001 sur l'aide
-sociale [LASoc] [RSB 860.1])
+Autorisation pour la mise
+gratuit
+sur pied de prestations
+relevant de l'aide sociale
+institutionnelle (art. 60 de la
+loi du 11 juin 2001 sur
+l'aide sociale [LASoc] [RSB
+860.1])
+
+2006]
 
 9.
 
@@ -3924,21 +3921,22 @@ Dispositions communes
 Reconnaissance
 gratuit
 d'autorisations
-extracantonales d'exercer la
-profession selon les
-dispositions [Teneur du 22. 11.
-2006] de la loi fédérale du 6
-octobre 1995 sur le marché
-intérieur (LMI) [RS 943.02]
+extracantonales d'exercer
+la profession selon les
+dispositions [Teneur du 22.
+11. 2006] de la loi fédérale
+du 6 octobre 1995 sur le
+marché intérieur (LMI) [RS
+943.02]
 
 9.2
 
-Les émoluments perçus pour
-le renouvellement ou la
-modification d'autorisations se
-situent dans les mêmes
-limites que celles de leur
-octroi.
+Les émoluments perçus
+pour le renouvellement ou
+la modification
+d'autorisations se situent
+dans les mêmes limites
+que celles de leur octroi.
 
 9.3
 
@@ -3947,14 +3945,15 @@ d'autorisations
 
 9.4
 
-Les émoluments perçus pour
-les inspections prescrites par
-la législation spéciale sont à
-la charge de la personne ou
-de l'établissement inspecté.
-Ils sont fonction du temps et
-du travail investis et peuvent
-être forfaitaires.
+Les émoluments perçus
+pour les inspections
+prescrites par la législation
+spéciale sont à la charge
+de la personne ou de
+l'établissement inspecté. Ils
+sont fonction du temps et
+du travail investis et
+peuvent être forfaitaires.
 
 selon le temps requis
 
@@ -4002,6 +4001,8 @@ dépendante)
 
 Octroi d'une dérogation au taux
 de dépréciation minimal
+
+200 à 2000
 
 2.4
 
@@ -4091,13 +4092,12 @@ zone agricole et octroi d'une
 dérogation au sens des articles
 24 ss et 37a de la loi fédérale sur
 l'aménagement du territoire [RS
-700]
-
-200 à 2000
 
 selon le temps requis
 
 200 à 2000
+
+700]
 
 2.15
 
@@ -4220,6 +4220,8 @@ frais
 
 Décisions en matière d'adoption
 
+350 à 800
+
 3.3
 
 Décisions dispensant du
@@ -4240,8 +4242,6 @@ d'adoptions
 Emoluments de l'Office des
 assurances sociales et de la
 surveillance des fondations
-
-350 à 800
 
 300 à 500
 
@@ -4317,8 +4317,6 @@ francs
 
 500
 
-4.1.7 [Teneur du 21. 10. 2009]
-
 ne dépassant pas 5 000 000
 francs
 
@@ -4328,6 +4326,8 @@ ne dépassant pas 10 000 000
 francs
 
 900
+
+4.1.7 [Teneur du 21. 10. 2009]
 
 ne dépassant pas 20 000 000
 francs
@@ -4422,8 +4422,6 @@ francs
 
 800 à 1600
 
-4.1.10
-
 ne dépassant pas 4 000 000
 francs
 
@@ -4435,6 +4433,7 @@ francs
 1200 à 2500
 
 supérieurs à 5 000 000 francs
+4.1.10
 
 1500 à 3500
 
@@ -4541,15 +4540,15 @@ Reconnaissance d'une caisse de 500 à 1000
 compensation pour allocations
 familiales
 
-200 à 1000
-
-200
-
 4.3.2
 
 Admission d'une caisse de
 compensation pour allocations
 familiales
+
+200 à 1000
+
+200
 
 200 à 500
 
@@ -5059,12 +5058,12 @@ immobilier, de
 
 20
 
+3.3.5
+
 bpour chaque immeuble dans le
 périmètre concerné, en sus, de
 
 10
-
-3.3.5
 
 L'émolument perçu pour
 l'inscription ou la modification
@@ -10605,3 +10604,5 @@ ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'admini
 tribunaux; en vigueur dès le 1. 1. 2011
 24.11.2010 O
 ROB 10–104; en vigueur dès le 1. 2. 2011
+15.12.2010 O
+ROB 11–5 (II.); O sur la viticulture (OVit); en vigueur dès le 1. 3. 2011
