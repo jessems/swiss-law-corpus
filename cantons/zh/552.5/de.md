@@ -1,87 +1,68 @@
 ---
 jurisdiction: "ZH"
 number: "552.5"
-title: "Verordnung über den Vollzug des Sprengstoffrechts des Bundes"
+title: "Kantonale Sprengstoffverordnung"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/552.5-053.html"
+version: "2011-03-01"
+source: "https://zh.odat.ch/cc/552.5-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22126"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über den Vollzug des Sprengstoffrechts des Bundes (Kantonale Sprengstoffverordnung)
+Kantonale Sprengstoffverordnung (KSprstV)
 
-(vom 10. Dezember 1980)[^1]
+(vom 15. Dezember 2010)[^1][^2]
 
 Der Regierungsrat beschliesst:
 
-###### § 1 Rechtsgrundlagen und Begriffe
+###### § 1 Vollzug im Allgemeinen
 
-In den folgenden Bestimmungen bedeutet:
+Die Kantonspolizei vollzieht das Bundesgesetz vom 25. März 1977 über explosionsgefährliche Stoffe (Sprengstoffgesetz; SprstG)[^3] und die Verordnung vom 27. November 2000 über explosionsgefährliche Stoffe (Sprengstoffverordnung; SprstV)[^4]. Abweichende Regelungen dieser Verordnung bleiben vorbehalten.
 
-- a. Gesetz: Bundesgesetz über explosionsgefährliche Stoffe vom 25. März 1977 (Sprengstoffgesetz)[^2],
-- b. Verordnung: Verordnung des Bundesrates über explosionsgefährliche Stoffe vom 26. März 1980 (Sprengstoffverordnung)[^3].
-
-###### § 2 Vollzug im Allgemeinen
-
-<sup>1</sup> Der Vollzug des Sprengstoffrechts des Bundes obliegt der Sicherheitsdirektion[^4], soweit diese Verordnung nichts anderes bestimmt.
-
-<sup>2</sup> Die Sicherheitsdirektion[^4] kann ihre Befugnisse und Aufgaben kantonalen Amtsstellen übertragen, die ihr unterstellt sind.
-
-###### § 3 Feuerpolizeirecht
+###### § 2 Feuerpolizeirecht
 
 Das kantonale Feuerpolizeirecht[^5] bleibt vorbehalten.
 
-###### § 4 Pyrotechnische Gegenstände für Vergnügungszwecke
+###### § 3 Pyrotechnische Gegenstände für Vergnügungszwecke
 
-<sup>1</sup> Der Vollzug der Bestimmungen über pyrotechnische Gegenstände für Vergnügungszwecke obliegt der Feuerpolizei.
+Der Vollzug der Bestimmungen über pyrotechnische Gegenstände für Vergnügungszwecke obliegt der Feuerpolizei.
 
-<sup>2</sup> Die Kompetenzverteilung zwischen kantonaler und örtlicher Feuerpolizei richtet sich dabei nach § 21 der Verordnung über den allgemeinen Brandschutz[^6].
+###### § 4 Prüfungen (Art. 14 Abs. 4 SprstG)
 
-###### § 5 Prüfungen (Art. 14 Abs. 4 des Gesetzes)
+Soweit die Prüfungen zur Erlangung des Ausweises für die Verwendung von Sprengmitteln und pyrotechnischen Gegenständen nicht durch Organisationen der Wirtschaft erfolgen, obliegen sie dem Wissenschaftlichen Dienst der Stadtpolizei Zürich.
 
-Soweit die Prüfungen zur Erlangung der Sprengausweise nicht durch private Organisationen erfolgen, obliegen sie dem Wissenschaftlichen Forschungsdienst der Stadtpolizei Zürich.
+###### § 5 Fabrikationsbetriebe und Herstellerlager (Art. 18 SprstG)
 
-###### § 6 Fabrikationsbetriebe und Herstellerlager (Art. 18 und 24 des Gesetzes)
+Fabrikationsbetriebe für Sprengmittel und pyrotechnische Gegenstände, einschliesslich Herstellerlager, die sich auf dem Betriebsareal befinden, werden wie folgt überwacht:
 
-Die Überwachung der Fabrikationsbetriebe einschliesslich der Herstellerlager, die sich auf dem Betriebsareal befinden, ist mit Ausnahme des der kantonalen Feuerpolizei obliegenden Brandschutzes Sache des kantonalen Amtes für Industrie, Gewerbe und Arbeit.
+- a. im Bereich des Brandschutzes durch die Kantonale Feuerpolizei,
+- b. in den übrigen Bereichen durch das Amt für Wirtschaft und Arbeit.
 
-###### § 7 Arbeitnehmerschutz (Art. 23 des Gesetzes)
+###### § 6 Arbeitnehmerschutz (Art. 23 SprstG)
 
-Der Arbeitnehmerschutz ist Sache des kantonalen Amtes für Industrie, Gewerbe und Arbeit in Zusammenarbeit mit der Schweizerischen Unfallversicherungsanstalt.
+Im Bereich des Arbeitnehmerschutzes werden die Betriebe und Unternehmen vom Amt für Wirtschaft und Arbeit überwacht. Dieses arbeitet dabei mit der Schweizerischen Unfallversicherungsanstalt zusammen.
 
-###### § 8 Zuverlässigkeitsbescheinigung (Art. 29 Abs. 2 der Verordnung)
+###### § 7 Zuverlässigkeitsbescheinigungen (Art. 55 Abs. 1 SprstV)
 
-Die Bescheinigung der Zuverlässigkeit, welche der Bewerber für einen Sprengausweis beizubringen hat, wird von der Kantonspolizei oder den Stadtpolizeien von Zürich und Winterthur ausgestellt.
+Die für Ausbildungskurse und Prüfungen erforderlichen Zuverlässigkeitsbescheinigungen werden von der Kantonspolizei oder den Stadtpolizeien von Zürich und Winterthur ausgestellt.
 
-###### § 9 Historische Anlässe (Art. 15 Abs. 5 des Gesetzes)
+###### § 8 Historische Anlässe (Art. 15 Abs. 5 SprstG)
 
-<sup>1</sup> Die Verwendung von Schiesspulver für die Feier historischer Anlässe oder für ähnliche Bräuche bedarf einer Bewilligung der Polizeibehörde der Gemeinde. Die Bewilligung ist zu verweigern, wenn keine Gewähr für fachgemässe Verwendung besteht.
+<sup>1</sup> Die Verwendung von Schiesspulver für die Feier historischer Anlässe und für ähnliche Bräuche bedarf einer Bewilligung der Polizeibehörde der Gemeinde. Die Bewilligung darf nur erteilt werden, wenn Gewähr für fachgemässe Verwendung besteht.
 
 <sup>2</sup> Die Gemeinden können die Verwendung in ihren Polizeiverordnungen allgemein verbieten.
 
-###### § 10 Rückgabe und Vernichtung von Sprengmitteln (Art. 26 des Gesetzes)
+###### § 9 Rückgabe und Vernichtung von Sprengmitteln (Art. 26 SprstG)
 
-Unbrauchbar gewordene Sprengmittel sind dem Verkäufer zurückzugeben oder dem nächsten Polizeiposten zur Vernichtung abzuliefern.
+Sprengmittel, die in ihrer Wirkungsweise, Brauchbarkeit oder Beständigkeit mangelhaft sind, sind dem Verkäufer zurückzugeben oder dem nächsten Polizeiposten abzuliefern.
 
-###### § 11 Gebühren (Art. 35 der Verordnung)
+###### § 10 Strafverfolgung
 
-Die Gebühren richten sich nach Bundesrecht.
+Die Strafverfolgung von Übertretungen des Sprengstoffrechts des Bundes obliegt den Statthalterämtern.
 
-###### § 12 Strafverfolgung
-
-Die Strafverfolgung von Übertretungen des Sprengstoffrechts des Bundes obliegt, unter Vorbehalt von § 335 der Strafprozessordnung[^7], den Statthalterämtern.
-
-###### § 13 Inkrafttreten
-
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^8].
-
-[^1]: OS 48, 81.
-[^2]: SR 941.41.
-[^3]: SR 941.411.
-[^4]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^5]: LS 861.
-[^6]: LS 861.12.
-[^7]: LS 321.
-[^8]: Vom Bundesrat genehmigt am 30. März 1981. In Kraft seit 1. Mai 1981 (OS 48, 83).
+[^1]: OS 66, 130; Begründung siehe ABl 2010, 3069.
+[^2]: Inkrafttreten: 1. März 2011.
+[^3]: SR 941.41.
+[^4]: SR 941.411.
+[^5]: LS 861.1 ff.
