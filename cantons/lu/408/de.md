@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "408"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/53880/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/53882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10130"
 format: "pdf"
 ---
@@ -32,16 +32,15 @@ G 1999 392
 
 Änderungen
 
-Tabelle (19KB)
+Tabelle (81KB)
 
 Rechtstext
 
 HTML
 
-PDF (135KB)
+PDF (197KB)
 
-Tabelle der Änderungen der Verordnung über die Schuldienste vom 21. Dezember 1999 (G 1999
-392)
+Tabelle der Änderungen der Verordnung über die Schuldienste vom 21. Dezember 1999 (G 1999 392)
 Nr. der
 Änderung
 
@@ -58,6 +57,9 @@ Jahrgang
 Seite
 
 Geänderte Stellen
+
+Art der
+Änderung
 
 1.
 
@@ -79,6 +81,16 @@ G 2002 527
 
 G 2007 501
 
+3.
+
+Änderung
+
+1. 2. 11
+
+—
+
+G 2011 70
+
 §§ 1–8, Titel vor § 17,
 geändert
 §§ 17, 18
@@ -90,11 +102,10 @@ aufgehoben
 geändert
 Titel vor § 16a, §§ 16a–16c,
 Titel vor § 17, §§ 17, 18
-
-1
-
-Art der
-Änderung
+§ 19
+aufgehoben
+§§ 6, 7, 10, 12
+geändert
 
 SRL Nr. 408
 Verordnung
@@ -117,6 +128,7 @@ Dienste.
 1
 
 2
+
 Die pädagogisch-therapeutischen Dienste umfassen die logopädischen Dienste, die
 Therapiestellen für psychomotorische Störungen und die Schulsozialarbeit.2
 3
@@ -153,7 +165,6 @@ für die Schulsozialarbeit.
 § 35
 
 Richtwerte für Stellenerrichtung
-
 Für die Errichtung einer vollamtlichen Schuldienststelle gelten folgende Richtzahlen:
 – Schulpsychologischer Dienst: 1500 Lernende des Kindergartens und der Regel- und
 Kleinklassen der Primarstufe,
@@ -186,12 +197,10 @@ Für ambulante therapeutische Massnahmen, die gemäss dieser Verordnung durchgef
 §5
 
 Fachpersonen
-
-1
-
 Fachpersonen sind Schulpsychologinnen und -psychologen, Schulsozialarbeiterinnen
 und -sozialarbeiter, Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen
 und -therapeuten.8
+1
 
 4
 
@@ -210,19 +219,21 @@ Nr. 408
 3
 
 2
+
 Die Anstellung als Fachperson setzt einen anerkannten Fähigkeitsausweis oder einen
 entsprechenden Hochschulabschluss voraus.
 
 §6
 
 Abklärungen, Beratungen und Behandlungen
-Lehrpersonen achten auf Lern-, Leistungs-, Verhaltens-, Sprach- und psychomotorische Störungen von Lernenden und teilen ihre Feststellungen den Erziehungsberechtigten und den Fachpersonen mit.
+
 1
 
+Lehrpersonen achten auf Lern-, Leistungs-, Verhaltens-, Sprach- und psychomotorische Störungen von Lernenden und teilen ihre Feststellungen den Erziehungsberechtigten und den Fachpersonen mit.
 2
 
-Die Fachpersonen klären je nach ihrem Aufgabenbereich Entwicklungs-, Lern-,
-Leistungs-, Verhaltens-, Sprach- oder psychomotorische Störungen von Kindern und Jugendlichen ab.9
+Die Fachpersonen oder der kantonale Fachdienst klären je nach ihrem Aufgaben- und
+Zuständigkeitsbereich Entwicklungs-, Lern-, Leistungs-, Verhaltens-, Sprach- oder psychomotorische Störungen von Kindern und Jugendlichen ab.9
 3
 
 Sie leiten die Kinder und Jugendlichen im Umgang mit diesen Störungen an und beraten die Erziehungsberechtigten und die Lehrpersonen.10
@@ -230,31 +241,33 @@ Sie leiten die Kinder und Jugendlichen im Umgang mit diesen Störungen an und be
 § 711
 
 Anmeldung zu Abklärungen, Beratungen und Behandlungen
-
-1
-
 Die Erziehungsberechtigten können ihre Kinder bei den Schuldiensten direkt, die
 Lehrpersonen die Lernenden nur im Einverständnis mit den Erziehungsberechtigten anmelden.
-2
-Die Schulleitung oder die Dienststelle Volksschulbildung können Abklärungen, Beratungen und Behandlungen bei den Schuldiensten nach Anhören der Erziehungsberechtigten anordnen.
+1
 
-§ 812
+2
+
+Die Schulleitung oder die Dienststelle Volksschulbildung kann nach Anhören der
+Erziehungsberechtigten Abklärungen, Beratungen und Behandlungen bei den Schuldiensten oder beim kantonalen Fachdienst anordnen.12
+
+§ 813
 
 Aufsicht
-
-Die fachliche und administrative Aufsicht über die Schuldienste der Gemeinden ist Sache der zuständigen Schulpflegen. Die Dienststelle Volksschulbildung kann zur Klärung
-von Fachfragen beigezogen werden.
+Die fachliche und administrative Aufsicht über die Schuldienste der Gemeinden ist
+Sache der zuständigen Schulpflegen. Die Dienststelle Volksschulbildung kann zur Klärung von Fachfragen beigezogen werden.
 
 9
-Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 527), wurde
-Absatz 2 neu gefasst und Absatz 3 eingefügt.
-10
+
+Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 70).
 Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 527), wurde
 Absatz 2 neu gefasst und Absatz 3 eingefügt.
 11
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
 12
+Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 70).
+13
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
+10
 
 4
 
@@ -265,43 +278,44 @@ II. Schuldienste
 §9
 
 Organisation
-
-1
-
 Die schulpsychologischen Dienste der Gemeinden sind zuständig für Lernende, welche
 die Volksschule und die Sonderschulen der Gemeinden besuchen.
+1
+
 2
 
 Zuständig für die schulpsychologischen Aufgaben des Kantons ist die Dienststelle
-Volksschulbildung.13
+Volksschulbildung.14
 3
 
-Die Schulpsychologinnen und -psychologen bilden eine Konferenz, die von der Dienststelle Volksschulbildung einberufen und geleitet wird.14
+Die Schulpsychologinnen und -psychologen bilden eine Konferenz, die von der Dienststelle Volksschulbildung einberufen und geleitet wird.15
 
 § 10
 
 Aufgaben der schulpsychologischen Dienste
 Die schulpsychologischen Dienste
-a. beraten Erziehungsberechtigte, Lehrpersonen, Lernende und Schulbehörden bei erzieherischen, psychischen und schulischen Problemen von Lernenden,
+a. beraten Erziehungsberechtigte, Lehrpersonen, Lernende und Schulbehörden bei
+erzieherischen, psychischen und schulischen Problemen von Lernenden,
 b. klären Schuleignung, Kleinklassen- oder Sonderschulbedürftigkeit, Lern-,
 Leistungs- und Verhaltensstörungen bei Lernenden ab und empfehlen oder beantragen geeignete Massnahmen,
 c. führen Potenzialanalysen zur kognitiven und zur sozial-emotionalen Entwicklung
 durch,
 d. behandeln Lern-, Leistungs- und Verhaltensstörungen von Lernenden,
 e. informieren Erziehungsberechtigte, Lehrpersonen und Schulbehörden über schulpsychologische Probleme von Lernenden,
-f. …15
+f. …16
 g. führen Klasseninterventionen durch,
-h. arbeiten mit den Aufsichtsorganen, den Schulleitungen, den andern Schuldiensten,
-mit Beratungsstellen und dem Kinder- und Jugendpsychiatrischen Dienst zusammen.
+h. arbeiten mit den Aufsichtsorganen, den Schulleitungen, den andern schulpsychologischen Diensten, dem kantonalen Fachdienst, mit Beratungsstellen und dem Kinder- und Jugendpsychiatrischen Dienst zusammen17.
 
-13
+14
 
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
 Aufgehoben durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 501).
-14
+17
+Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 70).
 15
+16
 
 Nr. 408
 
@@ -317,43 +331,48 @@ und Lernende der Volksschule.
 
 2
 
-Zuständig für die logopädischen Aufgaben des Kantons ist die Dienststelle Volksschulbildung16.
+Zuständig für die logopädischen Aufgaben des Kantons ist die Dienststelle Volksschulbildung18.
 3
+
 Die Logopädinnen und Logopäden bilden eine Konferenz, die der Arbeitskoordination
-und der fachlichen Information dient. Sie wird von der Dienststelle Volksschulbildung17
+und der fachlichen Information dient. Sie wird von der Dienststelle Volksschulbildung19
 einberufen und geleitet.
 
 § 12
 
 Logopädische Dienste der Gemeinden
+
+1
+
 Die logopädischen Dienste der Gemeinden sind zuständig für die Erfassung, Abklärung, Beratung und Therapie. Sie
 a. erfassen Kommunikationsstörungen der gesprochenen und geschriebenen Sprache
 sowie Rechenstörungen, sofern diese in Zusammenhang mit der gesprochenen Sprache stehen, ferner Störungen der Stimme und der Stimmresonanz, klären sie ab und
 beurteilen und behandeln sie,
 b. beraten Erziehungsberechtigte, Lehrpersonen und weitere Fach- und Bezugspersonen,
 c. leisten Präventionsarbeit.
-1
-
 2
-Sie arbeiten mit den übrigen Schuldiensten, mit den Kinderärztinnen und -ärzten und
-den Klassenlehrpersonen der zu behandelnden Lernenden zusammen.
+
+Sie arbeiten mit den übrigen Schuldiensten, mit der kantonalen Fachstelle, mit den
+Kinderärztinnen und -ärzten und den Klassenlehrpersonen der zu behandelnden Lernenden zusammen.20
 
 § 13
 
 Aufgaben der Dienststelle Volksschulbildung
-
 Die Dienststelle Volksschulbildung fördert und koordiniert die Logopädie im Kanton
 Luzern. Sie
 a. bearbeitet alle Fragen der Logopädie auf kantonaler Ebene,
 b. unterstützt die Behörden, die Schulleitungen und die Lehrpersonen im Bereich der
 Logopädie.
 
-16
+18
+
 Gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501), wurde
 in den §§ 11, 13, 14, 16 und 19 die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
-17
+19
 Gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501), wurde
 in den §§ 11, 13, 14, 16 und 19 die Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Volksschulbildung» ersetzt.
+20
+Fassung gemäss Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 70).
 
 6
 
@@ -371,18 +390,21 @@ Kinder im Vorschulalter und für Lernende, welche die Volksschule besuchen.
 
 Zuständig für die mit den Therapiestellen für psychomotorische Störungen zusammenhängenden kantonalen Aufgaben ist die Dienststelle Volksschulbildung.
 3
-Die Psychomotoriktherapeutinnen und -therapeuten bilden eine Konferenz, die der Arbeitskoordination und der fachlichen Information dient. Sie wird von der Dienststelle
+
+Die Psychomotoriktherapeutinnen und -therapeuten bilden eine Konferenz, die der
+Arbeitskoordination und der fachlichen Information dient. Sie wird von der Dienststelle
 Volksschulbildung einberufen und geleitet.
 
 § 15
 
 Aufgaben der kommunalen Therapiestellen für psychomotorische Störungen
+
+1
+
 Die kommunalen Therapiestellen für psychomotorische Störungen
 a. erfassen psychomotorische Auffälligkeiten, klären sie ab und beurteilen sie,
 b. behandeln psychomotorische Störungen,
 c. beraten Erziehungsberechtigte, schulische Bezugspersonen sowie andere Fachpersonen.
-1
-
 2
 
 Sie arbeiten mit den übrigen Schuldiensten, mit Kinderärztinnen und -ärzten und den
@@ -391,7 +413,6 @@ Klassenlehrpersonen der zu behandelnden Lernenden zusammen.
 § 16
 
 Aufgaben der Dienststelle Volksschulbildung
-
 Die Dienststelle Volksschulbildung fördert und koordiniert innerhalb des Kantons die
 Therapie von psychomotorischen Störungen. Sie
 a. bearbeitet alle Fragen der Therapie von psychomotorischen Störungen auf kantonaler Ebene,
@@ -399,64 +420,74 @@ b. unterstützt die Behörden, die Schulleitungen und die Lehrpersonen bei der L
 von Problemen, die im Zusammenhang mit der Therapie von psychomotorischen
 Störungen stehen.
 
-4. Schulsozialarbeit18
-§ 16a19
-
-Organisation
-
-1
-
-Die Standortgemeinden der Schulen der Sekundarstufe I gewähren den Lernenden den
-Zugang zur Schulsozialarbeit oder zu einem gleichwertigen Angebot. Die Gemeinden
-können bei dem Schulkreis der Sekundarstufe I, dem sie angeschlossen sind, bei Bedarf
-18
-19
-
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
-
 Nr. 408
 
 7
 
-gegen entsprechende Entschädigung Leistungen für ihre Lernenden der Primarstufe beziehen.
+4. Schulsozialarbeit21
+§ 16a22
+
+Organisation
+Die Standortgemeinden der Schulen der Sekundarstufe I gewähren den Lernenden den
+Zugang zur Schulsozialarbeit oder zu einem gleichwertigen Angebot. Die Gemeinden
+können bei dem Schulkreis der Sekundarstufe I, dem sie angeschlossen sind, bei Bedarf
+gegen entsprechende Entschädigung Leistungen für ihre Lernenden der Primarstufe
+beziehen.
+1
+
 2
 
 Zuständig für die mit der Schulsozialarbeit zusammenhängenden kantonalen Aufgaben
 ist die Dienststelle Volksschulbildung.
 3
 
-Die Schulsozialarbeiterinnen und -sozialarbeiter bilden eine Konferenz, die der Arbeitskoordination und der fachlichen Information dient. Sie wird von der Dienststelle
+Die Schulsozialarbeiterinnen und -sozialarbeiter bilden eine Konferenz, die der
+Arbeitskoordination und der fachlichen Information dient. Sie wird von der Dienststelle
 Volksschulbildung einberufen und geleitet.
 
-§ 16b20
+§ 16b23
 
 Aufgaben der Schulsozialarbeit
-
-1
-
 Die Schulsozialarbeit
 a. unterstützt Lernende, Lehrpersonen, Schulleitungen und Erziehungsberechtigte,
 b. wirkt bei Präventionsprojekten mit,
 c. arbeitet mit und in schwierigen Klassen,
 d. berät bei Konflikten in der Schule.
+1
+
 2
 
 Sie arbeitet mit den übrigen Schuldiensten der Gemeinden, den Schulleitungen und
 weiteren Fachpersonen zusammen.
 
-§ 16c21
+§ 16c24
 
 Aufgaben der Dienststelle Volksschulbildung
-
 Die Dienststelle Volksschulbildung fördert und koordiniert die Schulsozialarbeit innerhalb des Kantons. Sie
 a. bearbeitet alle Fragen der Schulsozialarbeit auf kantonaler Ebene,
 b. unterstützt die Behörden und die Schulleitungen bei der Lösung von Problemen im
 Zusammenhang mit der Schulsozialarbeit.
 
-§ 16d22
+§ 16d25
 
-III. Kosten der Schuldienste der Gemeinden23
+21
+
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
+24
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
+25
+Aufgehoben durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008
+(G 2007 501).
+22
+23
+
+8
+
+Nr. 408
+
+III. Kosten der Schuldienste der Gemeinden26
 § 17
 
 Kostentragung
@@ -465,77 +496,58 @@ Kostentragung
 
 Die Betriebskosten der Schuldienste werden von der jeweiligen Trägerschaft getragen,
 soweit nicht andere Kostenträger Beiträge entrichten.
-
-20
-
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
-Aufgehoben durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 501).
-23
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
-21
-22
-
-8
-
-Nr. 408
-
 2
+
 Gemeinden, die ihre Schuldienste gemeinsam führen, tragen die Kosten unter Vorbehalt anderer Vereinbarungen und von Absatz 3 im Verhältnis der Zahl der Lernenden
-der einzelnen Gemeinden.24
+der einzelnen Gemeinden.27
 3
 
-…25
+…28
 
-§ 1826
+§ 1829
 
 Kantonsbeiträge
-In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung27 gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste mit
+In den vom Kanton gestützt auf § 62 des Gesetzes über die Volksschulbildung30
+gewährten Staatsbeiträgen an die Volksschulen sind die Beiträge an die Schuldienste mit
 Ausnahme der Schulsozialarbeit enthalten.
 1
 
 2
+
 Für die Schulsozialarbeit werden den Standortgemeinden so lange separate Betriebsbeiträge im Rahmen der vom Kantonsrat bewilligten Mittel ausgerichtet, bis diese Kosten in die Normkosten eingerechnet werden können.
 
-§ 19
-
-Tarifverträge mit privaten Institutionen
-
-Mit privaten Institutionen, die mit Bewilligung des Bildungs- und Kulturdepartementes28 an Stelle von Kanton und Gemeinden Aufgaben von Schuldiensten übernehmen,
-schliesst die Dienststelle Volksschulbildung einen Tarifvertrag ab, in dem die Entschädigungshöhe nach den rechtlichen Ansätzen und die Entschädigungsart geregelt werden.
+§ 1931
 
 IV. Schlussbestimmungen
 § 20
 
 Rechtsmittel
-
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung32 und des Gesetzes über die Verwaltungsrechtspflege33 schriftlich und begründet Beschwerde geführt werden.
 1
 
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung29 und des Gesetzes über die Verwaltungsrechtspflege30 schriftlich und begründet Beschwerde geführt werden.
 2
 
 Die Beschwerdefrist beträgt 20 Tage.
 
-24
+26
 
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
 Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 527), wurde
 Absatz 2 neu gefasst und Absatz 3 eingefügt.
-25
+28
 Aufgehoben durch Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 501).
-26
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
-27
-SRL Nr. 400a
-28
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement»
-ersetzt.
 29
-SRL Nr. 400a
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 501).
 30
+SRL Nr. 400a
+31
+Aufgehoben durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 70).
+32
+SRL Nr. 400a
+33
 SRL Nr. 40
+27
 
 Nr. 408
 
@@ -544,10 +556,11 @@ Nr. 408
 9
 Aufhebung bisherigen Rechts
 
-a. Die §§ 1–24 und die §§ 37–40 der Verordnung über die Schuldienste vom 22. Dezember 199231 werden auf den 1. Januar 2000 aufgehoben.
-b. Die §§ 33 und 36 der Verordnung über die Schuldienste32 werden auf den 1. August
+a. Die §§ 1–24 und die §§ 37–40 der Verordnung über die Schuldienste vom
+22. Dezember 199234 werden auf den 1. Januar 2000 aufgehoben.
+b. Die §§ 33 und 36 der Verordnung über die Schuldienste35 werden auf den 1. August
 2000 aufgehoben.
-c. Die §§ 34 und 35 der Verordnung über die Schuldienste33 werden auf den 1. Januar
+c. Die §§ 34 und 35 der Verordnung über die Schuldienste36 werden auf den 1. Januar
 2001 aufgehoben.
 
 § 22
@@ -569,9 +582,9 @@ Im Namen des Regierungsrates
 Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler
 
-31
-32
-33
+34
+35
+36
 
 G 1993 71 (SRL Nr. 549)
 G 1993 71 (SRL Nr. 549)
