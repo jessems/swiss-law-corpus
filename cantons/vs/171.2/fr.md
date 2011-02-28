@@ -1,229 +1,255 @@
 ---
 jurisdiction: "VS"
 number: "171.2"
-title: "Gesetz über den Beitritt zur interkantonalen Vereinbarung über die Aushandlung, Ratifikation, Ausführung und Abänderung der interkantonalen Verträge und Vereinbarungen der Kantone mit dem Ausland"
+title: "Vertrag über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der Kantone mit dem Ausland"
 lang: "fr"
-version: "2002-04-23"
-source: "https://www.lexfind.ch/tolv/96780/fr"
+version: "2011-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.2/versions/1516/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19065"
-format: "pdf"
+format: "lexwork"
 ---
 
 171.2
--1-
 
-Loi
-d'adhésion à la Convention relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités
-des cantons avec l'étranger
-du 17 mai 2001
+Convention relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger[^1]
 
-Le Grand Conseil du canton du Valais
-vu les articles 48 et 56 de la Constitution fédérale;
-vu l'article 38 alinéa 2 de la Constitution cantonale;
-vu l'article 41 de la loi sur l'organisation des Conseils et les rapports entre les
-pouvoirs du 28 mars 1996;
-vu le protocole d'accord concernant l'approbation de la Convention associant
-les Parlements à la négociation des conventions intercantonales et des traités
-des cantons avec l'étranger, du 30 juin 2000;
-sur la proposition du Conseil d'Etat,
-ordonne:
-Article premier
-Le Grand Conseil approuve la Convention intercantonale par laquelle le Valais associe les Parlements à la négociation, à la ratification, à l'exécution et à
-la modification des conventions intercantonales et des traités des cantons avec
-l'étranger.
-Art. 2
-1
-La présente loi est soumise au référendum facultatif.
-2
-Le Conseil d'Etat est chargé de l'exécution de la loi.
-3
-Le Conseil d'Etat publie au Bulletin officiel la présente loi ainsi que la
-Convention. L'entrée en vigueur intervient conformément à l'article 9 de la
-Convention.1
-Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 17 mai 2001.
-La présidente du Grand Conseil: Marie-Thérèse Schwery
-Les secrétaires: Roland Carron, Werner Lagger
-1
+(Convention sur la participation, CoParl)
 
-Entrée en vigueur le 23 avril 2002.
+du 05.03.2010 (état 01.03.2011)
 
-171.2
--2-
+Le canton de Fribourg, le canton de Vaud, le canton du Valais, la République et canton de Neuchâtel, la République et canton de Genève, la République et canton du Jura, (ci-après: les cantons contractants)
 
-Convention
-relative à la négociation, à la ratification,
-à l’exécution et à la modification des conventions
-intercantonales et des traités des cantons avec
-l’étranger
-du 9 mars 2001
+vu l'article 48 de la Constitution fédérale;
 
-Le canton de Fribourg, le canton de Vaud, le canton du Valais, la République
-et canton de Neuchâtel, la République et canton de Genève et la République et
-canton du Jura
-vu les articles 48 de la Constitution fédérale, 45 de la Constitution du canton
-de Fribourg, 52 de la Constitution du canton de Vaud, 38 de la Constitution du
-canton du Valais, 39 de la Constitution de la République et canton de Neuchâtel, 99 de la Constitution de la République et canton de Genève et 84 de la
-Constitution de la République et canton du Jura;
-désireux d’associer les Parlements à la négociation des conventions intercantonales et de leurs traités avec l’étranger, et d’arrêter des règles communes sur
-leur ratification, leur modification et leur exécution,
+vu l'article 100 de la Constitution du canton de Fribourg;
+
+vu l'article 103 de la Constitution du canton de Vaud;
+
+vu l'article 38 de la Constitution du canton du Valais;
+
+vu l'article 56 de la Constitution de la République et canton de Neuchâtel;
+
+vu l'article 99 de la Constitution de la République et canton de Genève;
+
+vu l'article 84 de la Constitution de la République et canton du Jura;
+
+désireux d'associer les Parlements de leurs cantons au processus d'élaboration et à l'exécution de leurs conventions intercantonales et de leurs traités avec l'étranger, et d'arrêter des règles communes sur leur élaboration, leur ratification, leur exécution et leur modification;
+
+considérant que les termes désignant des personnes s'appliquent indifféremment aux femmes et aux hommes;
+
 conviennent de ce qui suit:
-Article premier But
-La présente Convention régit l’intervention des Parlements cantonaux dans la
-négociation, la ratification, l’exécution et la modification des conventions
-intercantonales et des traités des cantons avec l’étranger.
-Art. 2
-Commission chargée de traiter des affaires extérieures
-Le Parlement de chacun des cantons contractants désigne selon les règles qui
-lui sont propres une Commission chargée de traiter des affaires extérieures.
-Art. 3
-Relations entre Parlements et Gouvernements
-1
-Le Gouvernement de chacun des cantons contractants adresse périodiquement un rapport au Parlement sur sa politique extérieure.
-2
-Ce rapport est renvoyé à l’examen de la Commission chargée de traiter des
-affaires extérieures qui, après avoir entendu le Gouvernement et s’être entourée de tous les renseignements utiles, propose au Parlement d’en prendre acte.
-3
-Lorsque le Parlement entend faire une proposition au Gouvernement, il procède selon les règles propres à chaque assemblée.
 
-171.2
--3Art. 4
-Négociations de conventions intercantonales et de traités
-1
-Lors de négociations de conventions intercantonales et de traités du canton
-avec l’étranger, dont l’approbation est soumise au referendum obligatoire ou
-facultatif, le Gouvernement consulte la Commission chargée de traiter des
-affaires extérieures sur les lignes directrices du mandat de négociation, avant
-de les arrêter ou de les modifier.
-2
-La Commission se réunit à huis clos; ses membres sont astreints au secret de
-fonction.
-3
-La Commission fait part au Gouvernement de sa prise de position quant aux
-lignes directrices du mandat de négociation. Le Gouvernement informe la
-Commission sur la poursuite des négociations.
-Art. 5
+# 1 Objet et cadre institutionnel
 
-Commission interparlementaire
+###### Art. 1 Objet de la convention
 
-1
+<sup>1</sup> La présente convention régit l'intervention des Parlements des cantons contractants dans la procédure d'élaboration, de ratification, d'exécution et de modification des conventions intercantonales et des traités avec l'étranger (ci-après: la convention intercantonale ou les conventions intercantonales).
 
-Avant de conclure ou d’amender une convention intercantonale ou un traité
-avec l’étranger auquel sont associés plusieurs cantons, et dont l’approbation
-ou la modification est soumise dans chacun d’eux au referendum obligatoire
-ou facultatif, les cantons contractants conviennent d’instituer une Commission
-interparlementaire composée de sept représentants par canton concerné, désignés par chaque Parlement selon la procédure qu’il applique à la désignation
-de ses commissions.
-2
-La Commission interparlementaire peut prendre position dans un délai suffisant fixé par les Gouvernements sur le résultat des négociations, avant la signature de la convention intercantonale ou du traité.
-3
-La Commission interparlementaire se réunit à huis clos; ses membres sont
-astreints au secret de fonction.
-4
-Les Gouvernements informent la Commission interparlementaire de la suite
-donnée à ses observations au plus tard lors de la signature de la convention.
-La Commission interparlementaire peut toutefois demander aux Gouvernements que cette information lui soit communiquée avant la clôture de ses travaux, et formuler le cas échéant de nouvelles propositions.
-5
-La même information est donnée dans chaque canton concerné à la Commission chargée de traiter des affaires extérieures.
-Art. 6
-Présidence et mode de délibération
-1
-Lors de sa séance constitutive, convoquée en concertation par les bureaux
-des Parlements des cantons concernés, la Commission interparlementaire se
-donne une présidence et une vice-présidence, qu’elle choisit dans la délégation de deux cantons différents.
-2
-Le secrétariat de la Commission interparlementaire et la conservation de ses
-archives sont assurés, à ses frais, par le secrétariat du Parlement du canton qui
-en assume la présidence.
-3
-La Commission interparlementaire prend ses décisions à la majorité des députés présents. Les élections se font toutefois au premier tour à la majorité
-absolue, au second tour à la majorité relative.
+###### Art. 2 Commission chargée de traiter des affaires extérieures
 
-171.2
--44
+<sup>1</sup> Le Parlement de chacun des cantons contractants désigne selon les règles qui lui sont propres une commission chargée de traiter des affaires extérieures (ci-après: commission des affaires extérieures).
 
-Lorsque la Commission prend position sur un projet de convention intercantonale ou de traité, le procès-verbal fait mention du résultat du vote au sein de
-chaque délégation cantonale. Ce résultat est porté à la connaissance des Gouvernements intéressés avec la prise de position de la Commission.
-5
-Les Gouvernements des cantons intéressés aux négociations peuvent se faire
-représenter aux séances de la Commission interparlementaire. Ils ne participent cependant pas aux votes.
-6
-La Commission interparlementaire peut se donner un règlement.
-Art. 7
-Ratification des conventions intercantonales et des traités
-1
-Les conventions intercantonales et les traités des cantons avec l’étranger sont
-soumis après leur signature par les Gouvernements des cantons contractants à
-la ratification du Parlement, conformément à la Constitution de chaque canton.
-2
-La prise de position de la Commission interparlementaire selon l’article précédent est jointe au message adressé aux Parlements.
-Art. 8
-Exécution des conventions intercantonales
-1
-Les cantons contractants conviennent de prévoir dans toute convention
-créant une institution ou un réseau d’institutions intercantonal, dont
-l’approbation est soumise dans chacun d’eux au referendum obligatoire ou
-facultatif, un contrôle parlementaire coordonné sur cette institution ou sur ce
-réseau, dans la mesure où la part du budget annuel prise en charge par chaque
-canton dépasse en moyenne 1'000’000 de francs.
-2
-Ce contrôle coordonné est exercé par une commission interparlementaire, et
-porte au moins :
-a) sur les objectifs stratégiques de l’institution ou du réseau intercantonal et
-leur réalisation, que ceux-ci soient définis ou non dans un mandat de prestations;
-b) sur la planification financière pluriannuelle;
-c) sur le budget annuel de l’institution ou du réseau;
-d) sur ses comptes annuels;
-e) sur l’évaluation des résultats obtenus par l’institution ou par le réseau.
-3
-La composition et les compétences de la commission interparlementaire sont
-précisées dans la convention créant l’institution ou le réseau intercantonal, de
-même que les modalités de son contrôle.
-4
-La commission interparlementaire établit un rapport écrit, au moins une fois
-par an. Ce rapport est transmis aux Parlements concernés.
-5
-Les compétences budgétaires et de contrôle des Parlements cantonaux sont
-réservées.
-Art. 9
-Entrée en vigueur
-1
-La présente Convention entre en vigueur dès que deux cantons au moins y
-auront adhéré, lors de sa publication dans le Recueil officiel des lois et ordonnances de la Confédération et, pour les cantons qui y adhèrent ultérieurement,
-lors de la publication de leur adhésion dans ledit Recueil.
+###### Art. 3 Relations entre Parlements et Gouvernements
 
-171.2
--52
+<sup>1</sup> Le Gouvernement de chacun des cantons contractants informe régulièrement, mais au moins une fois par année, le Parlement de son canton sur ses activités en matière de politique extérieure.
 
-Elle est ouverte à l’adhésion de tous les cantons; leur déclaration d’adhésion
-est communiquée au Conseil fédéral.
-Art. 10
-Durée, reconduction, modification
-1
-La présente Convention est conclue pour une durée initiale de quatre ans.
-Elle se reconduit tacitement pour une durée indéterminée si, un an au moins
-avant son échéance, aucun des cantons contractants n’en demande la modification.
-2
-Lorsqu’un ou plusieurs cantons entendent proposer des modifications à la
-Convention, celles-ci sont soumises à une commission interparlementaire
-désignée conformément à l’article 5.
-3
-La commission interparlementaire prend position sur ces propositions de
-modification selon le mode de délibération défini à l’article 6.
-4
-Lorsque les cantons contractants s’accordent sur une modification de la
-Convention, celle-ci est soumise à l’approbation de leurs Parlements.
-5
-A défaut d’accord sur une modification de la Convention, ou lorsque sa modification n’est pas approuvée par la majorité des cantons contractants avant
-son échéance, la Convention se reconduit tacitement pour une durée indéterminée, sauf pour les parties qui l’auraient dénoncée dans le délai de l’article
-11.
-Art. 11
-Dénonciation
-1
-La présente Convention peut être dénoncée pour la première fois moyennant
-préavis de six mois pour la fin de la quatrième année civile suivant son entrée
-en vigueur, puis moyennant le même préavis, pour la fin de chaque année
-civile; le canton qui la dénonce doit en faire la communication au Conseil
-fédéral.
-2
-Dans la mesure où la Convention a été reconduite pour une durée indéterminée, elle reste en vigueur entre les cantons qui ne l’ont pas dénoncée aussi
-longtemps que ceux-ci sont au nombre de deux au moins.
+<sup>2</sup> Le rapport d'information du Gouvernement est renvoyé à l'examen de la commission des affaires extérieures qui, après avoir entendu le Gouvernement et s'être entouré de tous les renseignements utiles, propose au Parlement d'en prendre acte.
+
+<sup>3</sup> Lorsqu'un Parlement entend faire une proposition au Gouvernement de son canton, il procède en application de sa législation.
+
+###### Art. 4 Bureau interparlementaire de coordination 1. Composition et organisation
+
+<sup>1</sup> Le Bureau interparlementaire de coordination est composé d'un parlementaire et d'un suppléant par canton contractant, désignés selon la législation propre à chaque canton.
+
+<sup>2</sup> Le Bureau désigne son président à tour de rôle parmi ses membres et pour une période de deux ans.
+
+<sup>3</sup> Le Bureau peut disposer d'un secrétariat administratif permanent dont les coûts sont répartis entre les cantons contractants en fonction de leur population.
+
+<sup>4</sup> Pour le reste, il s'organise lui-même et se dote d'un règlement.
+
+###### Art. 5 2. Rôle et compétences
+
+<sup>1</sup> Le Bureau interparlementaire de coordination assure l'échange d'information et la coordination parlementaire relatifs aux affaires intercantonales et internationales qui intéressent les cantons contractants.
+
+<sup>2</sup> Il établit et tient à jour la documentation sur la collaboration intercantonale et les conventions intercantonales qui lient les cantons contractants.
+
+<sup>3</sup> Il est l'interlocuteur interparlementaire de la Conférence des Gouvernements de Suisse occidentale (ci-après: CGSO) et des Conférences régionales spécialisées des chefs de département.
+
+<sup>4</sup> Le procès-verbal des séances du Bureau est adressé aux membres des commissions des affaires extérieures des cantons contractants.
+
+###### Art. 6 3. Information du Bureau
+
+<sup>1</sup> La CGSO et les Conférences régionales spécialisées des chefs de département informent le Bureau interparlementaire de coordination des conventions intercantonales qui sont en cours d'élaboration sous leur égide.
+
+<sup>2</sup> Les Gouvernements des cantons contractants informent le Bureau des autres conventions qui sont en cours d'élaboration.
+
+# 2 Procédure d'adoption et d'adhésion relative aux conventions intercantonales
+
+###### Art. 7 Champ d’application
+
+<sup>1</sup> Les dispositions du présent chapitre sont applicables dans les cas où la conclusion ou la ratification d'une convention intercantonale est soumise à l'approbation du Parlement dans au moins deux des cantons contractants.
+
+<sup>2</sup> Ces dispositions sont applicables aux seuls cantons contractants dans lesquels la conclusion ou la ratification de la convention intercantonale est soumise à l'approbation du Parlement (ci-après: les cantons concernés), même si d'autres cantons contractants prennent part à la convention intercantonale.
+
+<sup>3</sup> Chacun des cantons contractants prenant part à la convention intercantonale détermine en application de sa législation si la conclusion ou la ratification de la convention intercantonale en cause est soumise à l'approbation de son Parlement.
+
+###### Art. 8 Transmission aux Parlements
+
+<sup>1</sup>
+
+A l'issue du processus de négociation, le Gouvernement de chaque canton concerné transmet le projet de convention intercantonale au Parlement, en application de sa législation cantonale.
+
+<sup>2</sup> Les Gouvernements des cantons concernés peuvent convenir que cette transmission sera le fait d'une Conférence régionale spécialisée des chefs de département ou de la CGSO.
+
+###### Art. 9 Commission interparlementaire 1. Institution et compétence
+
+<sup>1</sup> Les Parlements des cantons concernés constituent une commission interparlementaire composée de sept représentants par canton concerné, désignés par chaque Parlement selon la procédure qu'il applique à la désignation de ses commissions. Le Bureau interparlementaire de coordination en informe les Gouvernements des cantons concernés ou la Conférence.
+
+<sup>2</sup> Le Bureau invite les bureaux des Parlements des cantons non parties à la présente convention à envoyer à la commission interparlementaire une délégation de sept représentants par canton dans lequel la conclusion ou la ratification de la convention intercantonale est soumise à l'approbation du Parlement. Ces représentants ont voix consultative.
+
+<sup>3</sup> La commission interparlementaire peut prendre position sur le projet de convention intercantonale, dans un délai suffisant fixé par les Gouvernements des cantons concernés.
+
+###### Art. 10 2. Fonctionnement
+
+<sup>1</sup> La commission interparlementaire est convoquée par le secrétariat du Bureau interparlementaire de coordination.
+
+<sup>2</sup> Les séances de la commission ne sont pas publiques. Ses membres sont astreints au secret de fonction.
+
+<sup>3</sup> Lors de sa séance constitutive, la commission interparlementaire élit un président et un vice-président, qu'elle choisit dans la délégation de deux cantons différents. L'élection a lieu au premier tour à la majorité absolue, au second tour à la majorité relative.
+
+<sup>4</sup> Le secrétariat de la commission interparlementaire et la conservation des archives sont assurés par le secrétariat du Bureau interparlementaire de coordination.
+
+<sup>5</sup> La commission interparlementaire prend ses décisions à la majorité des députés présents des cantons concernés.
+
+<sup>6</sup> La prise de position de la commission interparlementaire est communiquée aux Gouvernements des cantons concernés ou à la Conférence qu'ils désignent. Elle fait mention du résultat du vote au sein de chaque délégation cantonale.
+
+<sup>7</sup> Les représentants des Gouvernements des cantons concernés ou de la Conférence participent aux séances de la commission interparlementaire, avec voix consultative. Le secrétariat du Bureau interparlementaire de coordination informe ces organes de la tenue de la commission interparlementaire et leur envoie, au moins un mois avant la séance, les propositions d'amendements.
+
+<sup>8</sup> La commission interparlementaire peut se doter d'un règlement.
+
+###### Art. 11 3. Retour d'information et nouvelles propositions
+
+<sup>1</sup> Les Gouvernements des cantons concernés ou la Conférence qu'ils ont désignée informent la commission interparlementaire de la suite donnée à sa prise de position avant la signature de la convention intercantonale.
+
+<sup>2</sup> La commission interparlementaire peut, le cas échéant, formuler de nouvelles propositions portant sur les amendements déposés dans le cadre de sa prise de position.
+
+###### Art. 12 Autres modes de participation
+
+<sup>1</sup> Sur préavis de leur commission des affaires extérieures, les bureaux des Parlements des cantons concernés peuvent renoncer à constituer une commission interparlementaire si la concertation permet de constater l'unanimité à ce propos. Ils en informent les Gouvernements des cantons concernés ou la Conférence.
+
+<sup>2</sup> Dans ce cas, chaque Parlement ou sa commission compétente peut prendre position sur le projet de convention intercantonale, dans un délai suffisant fixé par les Gouvernements.
+
+<sup>3</sup> Les Gouvernements des cantons concernés ou la Conférence qu'ils ont désignée informent les membres du Parlement ou de sa commission compétente de la suite donnée à leur prise de position avant la signature de la convention intercantonale.
+
+###### Art. 13 Approbation
+
+<sup>1</sup> Les conventions intercantonales sont soumises, après leur signature par les Gouvernements des cantons concernés, à l'approbation du Parlement, conformément à la législation propre à chaque canton.
+
+<sup>2</sup> La prise de position de la commission interparlementaire ou du Parlement, respectivement de sa commission compétente, complétée par l'information des Gouvernements sur la suite qu'ils y ont donnée, est jointe au message adressé aux Parlements.
+
+# 3 Conventions intercantonales de portée nationale élaborées au sein d'une Conférence suisse
+
+###### Art. 14
+
+<sup>1</sup> Lorsque la Conférence des Gouvernements cantonaux ou une Conférence suisse des chefs cantonaux de département met en consultation un projet de convention intercantonale de portée nationale, la procédure prévue au chapitre 2 de la présente convention est applicable par analogie.
+
+# 4 Contrôle de gestion interparlementaire
+
+###### Art. 15 Principes
+
+<sup>1</sup> En cas de convention créant une institution intercantonale ou une organisation commune, les cantons contractants conviennent de prévoir, dans le cadre de la haute surveillance parlementaire, un contrôle de gestion interparlementaire de cette institution intercantonale ou de cette organisation commune.
+
+<sup>2</sup> Le contrôle de gestion interparlementaire est exercé par une commission interparlementaire de contrôle composée de parlementaires provenant de chaque canton concerné.
+
+<sup>3</sup> La composition et les compétences spécifiques de la commission interparlementaire de contrôle sont précisées dans la convention créant l'institution intercantonale ou l'organisation commune.
+
+<sup>4</sup> Le contrôle de gestion interparlementaire porte dans tous les cas sur les points suivants:
+
+- a) les objectifs stratégiques de l'institution intercantonale ou de l'organisation commune, et leur réalisation;
+- b) la planification financière pluriannuelle;
+- c) le budget et les comptes de l'institution intercantonale ou de l'organisation commune;
+- d) l'évaluation des résultats obtenus par l'institution intercantonale ou de l'organisation commune.
+
+<sup>5</sup> La commission interparlementaire de contrôle établit un rapport écrit, au moins une fois par an. Ce rapport est transmis aux Parlements des cantons concernés.
+
+<sup>6</sup> Les compétences budgétaires et de contrôle des Parlements sont réservées.
+
+<sup>7</sup> Le secrétariat de la commission interparlementaire de contrôle et la conservation de ses archives sont assurés par le secrétariat du Parlement du canton d'accueil.
+
+<sup>8</sup> La commission interparlementaire de contrôle peut se doter d'un règlement de fonctionnement.
+
+###### Art. 16 Compétences générales de la commission interparlementaire de contrôle
+
+<sup>1</sup> La commission interparlementaire de contrôle peut adresser des interpellations, des résolutions ou des postulats aux Gouvernements concernés ou à la Conférence qu’ils ont désignée, par l'intermédiaire de l'organe exécutif de l'institution intercantonale ou de l'organisation commune.
+
+<sup>2</sup> Chaque membre peut déposer par écrit une proposition tendant à l'adoption d'une interpellation, d'une résolution ou d'un postulat.
+
+<sup>3</sup> Toute proposition est portée à l'ordre du jour pour être débattue.
+
+<sup>4</sup> La proposition est adoptée si elle recueille la majorité des votants.
+
+###### Art. 17 Interpellation
+
+<sup>1</sup>
+
+L'interpellation est une demande d'explication motivée sur tout objet relevant de la compétence de l'organe exécutif.
+
+###### Art. 18 Résolution
+
+<sup>1</sup> La résolution est une déclaration ou un vœu à l'intention de l'organe exécutif ou, par son intermédiaire, d'une autre instance, sur tout objet relevant de la compétence de l'organe exécutif.
+
+###### Art. 19 Postulat
+
+<sup>1</sup> Le postulat charge les Gouvernements concernés ou la Conférence qu’ils ont désignée d'examiner l'opportunité d'adopter un acte ou de prendre une mesure sur tout objet relevant de la compétence de l'organe exécutif.
+
+<sup>2</sup> L'organe exécutif adresse à la commission interparlementaire de contrôle, dans un délai de six mois, un rapport indiquant la manière dont les Gouvernements concernés ou la Conférence qu’ils ont désignée ont donné suite au postulat ou les raisons pour lesquelles ils n'entendent pas y donner suite.
+
+# 5 Dispositions finales
+
+###### Art. 20 Adhésion
+
+<sup>1</sup> La présente convention est ouverte à l'adhésion de tous les cantons.
+
+<sup>2</sup> L'adhésion à la présente convention vaut, le cas échéant, dénonciation de la Convention relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités des cantons avec l'étranger, du 9 mars 2001, pour la date de son entrée en vigueur.
+
+###### Art. 21 Entrée en vigueur
+
+<sup>1</sup> La présente convention entre en vigueur le 1<sup>er</sup> janvier de l'année qui suit l'adhésion de cinq cantons parties à la convention précitée du 9 mars 2001.
+
+<sup>2</sup> Pour les cantons qui y adhèrent ultérieurement, la convention entre en vigueur à leur égard le premier jour du deuxième mois qui suit leur déclaration d'adhésion.
+
+<sup>3</sup> La présente convention sera portée à la connaissance du Conseil fédéral à son entrée en vigueur. Il en ira de même des déclarations d'adhésion ultérieures.
+
+###### Art. 22 Durée, modification
+
+<sup>1</sup> La présente convention est conclue pour une durée indéterminée.
+
+<sup>2</sup> Lorsqu'un ou plusieurs cantons entendent proposer des modifications à la convention, celles-ci sont soumises à une commission interparlementaire désignée conformément à l'article 9.
+
+<sup>3</sup> La commission interparlementaire prend position sur ces propositions de modification selon le mode de délibération défini à l'article 10.
+
+<sup>4</sup> Lorsque les cantons contractants s'accordent sur une modification de la présente convention, elle est soumise à l'approbation de leurs Parlements.
+
+###### Art. 23 Dénonciation
+
+<sup>1</sup> La présente convention peut être dénoncée en tout temps moyennant préavis de douze mois.
+
+<sup>2</sup> Le canton qui dénonce la convention porte cette information à la connaissance du Conseil fédéral.
+
+<sup>3</sup> La convention reste en vigueur entre les cantons qui ne l'ont pas dénoncée aussi longtemps que ceux-ci sont au nombre de deux au moins.
+
+RCV BO/Abl. 39/2010, 10/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 05.03.2010 | 01.03.2011 | Acte législatif | première version | BO/Abl. 39/2010, 10/2011 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 05.03.2010 | 01.03.2011 | première version | BO/Abl. 39/2010, 10/2011 |
+
+[^1]: Adhésion par le canton du Valais le 09.09.2010. Entrée en vigueur le 01.03.2011.
