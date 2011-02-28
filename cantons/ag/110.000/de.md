@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/924/show_as_json"
+version: "2011-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1028/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.01.2011)
+Vom 25.06.1980 (Stand 01.03.2011)
 
 Das Aargauer Volk,
 
@@ -147,7 +147,7 @@ gibt sich nachstehende Verfassung:
 
 ###### § 20 l) Wirtschaftsfreiheit
 
-<sup>1</sup> Jeder Schweizer hat das Recht auf freie Wahl und Ausübung eines Berufes und auf freie wirtschaftliche Betätigung.
+<sup>1</sup> Jede Person hat das Recht auf freie Wahl und Ausübung eines Berufes und auf freie wirtschaftliche Betätigung. \*
 
 <sup>2</sup> Vorbehalten sind polizeiliche Bestimmungen, die kantonalen Regalrechte und die nach Massgabe des Bundesrechts zulässigen wirtschaftspolitischen Massnahmen.
 
@@ -1137,6 +1137,7 @@ Bd. 10 S. 561
 | 22.02.2005 | 01.01.2006 | § 29 | totalrevidiert | 2005 S. 552 |
 | 24.10.2006 | 01.07.2008 | § 72 Abs. 1 | geändert | 2008 S. 45 |
 | 24.10.2006 | 01.07.2008 | § 72 Abs. 2 | geändert | 2008 S. 45 |
+| 04.02.2007 | 01.03.2011 | § 20 Abs. 1 | geändert | 2011/1-02 |
 | 18.09.2007 | 01.07.2008 | § 61 Abs. 2 | geändert | 2008 S. 69 |
 | 18.09.2007 | 01.07.2008 | § 61 Abs. 3 | eingefügt | 2008 S. 69 |
 | 18.09.2007 | 01.07.2008 | § 77 Abs. 2 | geändert | 2008 S. 69 |
@@ -1159,6 +1160,7 @@ Bd. 10 S. 561
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.1980 | 01.01.1982 | Erstfassung | Bd. 10 S. 561 |
+| § 20 Abs. 1 | 04.02.2007 | 01.03.2011 | geändert | 2011/1-02 |
 | § 29 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 552 |
 | § 34 Abs. 1 | 21.03.1995 | 14.04.1997 | geändert | 1997 S. 105 |
 | § 38<sup>bis</sup> | 16.03.1999 | 01.10.2002 | eingefügt | 2002 S. 197 |
