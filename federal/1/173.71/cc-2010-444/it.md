@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Legge federale del 19 marzo 2010 sull'organizzazione delle autorità penali della Confederazione (Legge sull'organizzazione delle autorità penali, LOAP)"
 short: "LOAP"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20110101-it-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20110301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 173.71
 
 (Legge sull’organizzazione delle autorità penali, LOAP)
-del 19 marzo 2010 (Stato 1° gennaio 2011)
+del 19 marzo 2010 (Stato 1° marzo 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 123 capoverso 1, 173 capoverso 2 e 191a capoversi 1 e 3
@@ -372,7 +372,7 @@ Nomina e durata della carica
 1 Il procuratore generale e i sostituti procuratori generali sono eletti dall’Assemblea
 
 federale plenaria.
-2 Gli altri procuratori pubblici sono nominati dal procuratore generale.
+
 5
 
 RS 173.110
@@ -383,6 +383,10 @@ RS 173.110
 
 Autorità giudiziarie federali
 
+1bis È eleggibile chiunque abbia diritto di voto in materia federale.6
+2 Gli altri procuratori pubblici sono nominati dal procuratore generale. Questi può
+
+limitare l’eleggibilità alle persone che hanno diritto di voto in materia federale.7
 3 Tutti i procuratori stanno in carica quattro anni. Il mandato decorre dal 1° gennaio
 
 che segue l’inizio della legislatura del Consiglio nazionale.
@@ -419,7 +423,14 @@ Art. 23
 Nomina e composizione dell’autorità di vigilanza
 
 1 L’autorità di vigilanza è eletta dall’Assemblea federale plenaria.
-2 L’autorità di vigilanza conta sette membri e si compone di:
+2 L’autorità di vigilanza
+
+conta sette membri e si compone di:
+
+6
+7
+
+6
 
 a.
 
@@ -434,7 +445,16 @@ c.
 tre specialisti che non facciano parte di un tribunale della Confederazione né
 siano iscritti in un registro cantonale degli avvocati.
 
+Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° mar. 2011 (RU 2011 349;
+FF 2010 3601 3629).
+Per. introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° mar. 2011
+(RU 2011 349; FF 2010 3601 3629).
+
+Legge sull’organizzazione delle autorità penali
+
 Art. 24
+
+173.71
 
 Incompatibilità
 
@@ -451,13 +471,6 @@ Durata della carica
 
 1 I membri dell’autorità di vigilanza stanno in carica quattro anni.
 2 I seggi divenuti vacanti sono riassegnati per il resto del periodo.
-
-6
-
-Legge sull’organizzazione delle autorità penali
-
-173.71
-
 3 I membri del Tribunale federale o del Tribunale penale federale che lasciano la
 
 carica cessano simultaneamente di far parte dell’autorità di vigilanza.
@@ -491,7 +504,7 @@ Art. 28
 
 Ricusazione
 
-Le disposizioni del CPP6 concernenti la ricusazione delle persone che operano in
+Le disposizioni del CPP8 concernenti la ricusazione delle persone che operano in
 seno a un’autorità penale si applicano per analogia ai membri dell’autorità di vigilanza.
 Art. 29
 
@@ -503,6 +516,17 @@ propria attività.
 2 L’autorità di vigilanza può impartire istruzioni generali sull’adempimento dei com-
 
 piti da parte del Ministero pubblico della Confederazione. Sono escluse istruzioni
+
+8
+
+RS 312.0
+
+7
+
+173.71
+
+Autorità giudiziarie federali
+
 nel singolo caso sull’apertura, lo svolgimento e la chiusura di un procedimento,
 come pure istruzioni per l’accusa in giudizio e per l’esercizio di rimedi giuridici.
 3 L’autorità di vigilanza controlla che le istruzioni vengano rispettate e, all’occor-
@@ -516,17 +540,6 @@ Richiesta di informazioni e ispezioni dell’autorità di vigilanza
 
 Confederazione e chiedergli di fornire informazioni e rapporti supplementari sulla
 sua attività.
-
-6
-
-RS 312.0
-
-7
-
-173.71
-
-Autorità giudiziarie federali
-
 2 Le persone incaricate dall’autorità di vigilanza di chiedere informazioni o di effet-
 
 tuare un’ispezione possono consultare gli atti procedurali nella misura in cui
@@ -548,7 +561,7 @@ pubblico della Confederazione eletti dall’Assemblea federale plenaria che abbi
 violato doveri d’ufficio.
 3 Tali decisioni sono impugnabili con ricorso al Tribunale amministrativo federale;
 
-la procedura è retta dalla legge federale del 20 dicembre 19687 sulla procedura
+la procedura è retta dalla legge federale del 20 dicembre 19689 sulla procedura
 amministrativa.
 4 L’autorità di vigilanza sottopone al Consiglio federale il suo progetto di preventivo
 
@@ -565,6 +578,17 @@ Sede
 
 1 Il Tribunale penale federale ha sede a Bellinzona.
 2 Se le circostanze lo giustificano, il Tribunale penale federale può riunirsi altrove.
+
+9
+
+8
+
+RS 172.021
+
+Legge sull’organizzazione delle autorità penali
+
+173.71
+
 3 Il Consiglio federale è autorizzato a concludere con il Cantone Ticino una convenzione sulla partecipazione finanziaria di quest’ultimo alle spese per l’istituzione del
 Tribunale penale federale.
 
@@ -573,11 +597,6 @@ Art. 33
 Composizione
 
 Il Tribunale penale federale si compone di:
-
-7
-
-8
-
 a.
 
 una o più corti penali;
@@ -586,13 +605,7 @@ b.
 
 una o più corti dei reclami penali.
 
-RS 172.021
-
-Legge sull’organizzazione delle autorità penali
-
 Art. 34
-
-173.71
 
 Vigilanza
 
@@ -617,7 +630,8 @@ federale, sempre che il Ministero pubblico della Confederazione non ne abbia def
 
 corti penali giudicano inoltre le cause penali che il Consiglio federale ha
 deferito al Tribunale penale federale in applicazione della legge federale del
-22 marzo 19748 sul diritto penale amministrativo.
+22 marzo 197410 sul diritto penale amministrativo.
+
 Art. 36
 
 Composizione
@@ -625,7 +639,19 @@ Composizione
 1 Le corti penali giudicano nella composizione di tre giudici.
 2 Il presidente della corte giudica quale giudice unico nei casi di cui all’articolo 19
 
-capoverso 2 CPP9. Può delegare questo compito a un altro giudice.
+capoverso 2 CPP11. Può delegare questo compito a un altro giudice.
+
+10
+11
+
+RS 313.0
+RS 312.0
+
+9
+
+173.71
+
+Autorità giudiziarie federali
 
 Sezione 3: Corti dei reclami penali
 Art. 37
@@ -634,47 +660,38 @@ Competenze
 
 1 Le corti dei reclami penali del Tribunale penale federale giudicano i casi in cui il
 
-CPP10 dichiara competente la giurisdizione di reclamo o il Tribunale penale federale.
+CPP12 dichiara competente la giurisdizione di reclamo o il Tribunale penale federale.
 2 Le corti dei reclami penali giudicano inoltre:
+
+12
+13
+14
+15
+16
+17
+18
+19
+20
+
+10
 
 a.
 
-8
-9
-10
-11
-
 i reclami in materia di assistenza giudiziaria internazionale conformemente:
-1. alla legge federale del 20 marzo 198111 sull’assistenza internazionale in
+1. alla legge federale del 20 marzo 198113 sull’assistenza internazionale in
 materia penale,
-
-RS 313.0
-RS 312.0
-RS 312.0
-RS 351.1
-
-9
-
-173.71
-
-Autorità giudiziarie federali
-
-2.
-3.
-4.
-
-alla legge federale del 21 dicembre 199512 concernente la cooperazione
+2. alla legge federale del 21 dicembre 199514 concernente la cooperazione
 con i tribunali internazionali incaricati del perseguimento penale delle
 violazioni gravi del diritto internazionale umanitario,
-alla legge federale del 22 giugno 200113 sulla cooperazione con la
+3. alla legge federale del 22 giugno 200115 sulla cooperazione con la
 Corte penale internazionale,
-alla legge federale del 3 ottobre 197514 relativa al trattato conchiuso
+4. alla legge federale del 3 ottobre 197516 relativa al trattato conchiuso
 con gli Stati Uniti d’America sull’assistenza giudiziaria in materia
 penale;
 
 b.
 
-i reclami loro sottoposti in virtù della legge federale del 22 marzo 197415 sul
+i reclami loro sottoposti in virtù della legge federale del 22 marzo 197417 sul
 diritto penale amministrativo;
 
 c.
@@ -689,18 +706,32 @@ i conflitti di competenza tra la giurisdizione militare e quella ordinaria;
 e.
 
 le contestazioni loro sottoposte per decisione in virtù della legge federale del
-21 marzo 199716 sulle misure per la salvaguardia della sicurezza interna;
+21 marzo 199718 sulle misure per la salvaguardia della sicurezza interna;
 
 f.
 
 le contestazioni loro sottoposte per decisione in virtù della legge federale del
-7 ottobre 199417 sugli Uffici centrali di polizia giudiziaria della Confederazione;
+7 ottobre 199419 sugli Uffici centrali di polizia giudiziaria della Confederazione;
 
 g.
 
-i conflitti di competenza secondo la legge federale dell’8 giugno 192318 concernente le lotterie e le scommesse professionalmente organizzate.
+i conflitti di competenza secondo la legge federale dell’8 giugno 192320 concernente le lotterie e le scommesse professionalmente organizzate.
+
+RS 312.0
+RS 351.1
+RS 351.20
+RS 351.6
+RS 351.93
+RS 313.0
+RS 120
+RS 360
+RS 935.51
+
+Legge sull’organizzazione delle autorità penali
 
 Art. 38
+
+173.71
 
 Composizione
 
@@ -712,64 +743,40 @@ Art. 39
 
 Principio
 
-1 La procedura dinanzi alle corti del Tribunale penale federale è retta dal CPP19 e
+1 La procedura dinanzi alle corti del Tribunale penale federale è retta dal CPP21 e
 
 dalla presente legge.
 2 Sono fatti salvi i casi secondo:
 
 a.
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
-10
 
 gli articoli 35 capoverso 2 e 37 capoverso 2 lettera b; tali casi sono retti dalla
-legge federale del 22 marzo 197420 sul diritto penale amministrativo;
-RS 351.20
-RS 351.6
-RS 351.93
-RS 313.0
-RS 120
-RS 360
-RS 935.51
-RS 312.0
-RS 313.0
-
-Legge sull’organizzazione delle autorità penali
-
-173.71
+legge federale del 22 marzo 197422 sul diritto penale amministrativo;
 
 b.
 
 l’articolo 37 capoverso 2 lettera a; tali casi sono retti dalla legge federale del
-20 dicembre 196821 sulla procedura amministrativa e dalle disposizioni dei
+20 dicembre 196823 sulla procedura amministrativa e dalle disposizioni dei
 pertinenti atti normativi in materia di assistenza giudiziaria;
 
 c.
 
 l’articolo 37 capoverso 2 lettera c; tali casi sono retti dalla legge del
-24 marzo 200022 sul personale federale e dalla legge federale del 20 dicembre 1968 sulla procedura amministrativa;
+24 marzo 200024 sul personale federale e dalla legge federale del 20 dicembre 1968 sulla procedura amministrativa;
 
 d.
 
 l’articolo 37 capoverso 2 lettere e–g; tali casi sono retti dalla legge federale
-del 20 dicembre 1968 sulla procedura amministrativa.23
+del 20 dicembre 1968 sulla procedura amministrativa.25
 
 Art. 40
 
 Revisione, interpretazione e rettifica di decisioni delle corti
 dei reclami penali
 
-1 Gli articoli 121–129 della legge del 17 giugno 200524 sul Tribunale federale si
+1 Gli articoli 121–129 della legge del 17 giugno 200526 sul Tribunale federale si
 
-applicano per analogia alla revisione, all’interpretazione e alla rettifica delle decisioni delle corti dei reclami penali di cui all’articolo 3725 capoverso 2.
+applicano per analogia alla revisione, all’interpretazione e alla rettifica delle decisioni delle corti dei reclami penali di cui all’articolo 3727 capoverso 2.
 2 I motivi che l’istante avrebbe potuto invocare in un ricorso contro la decisione
 
 della Corte dei reclami penali non sono proponibili come motivi di revisione.
@@ -780,6 +787,28 @@ Art. 41
 Composizione del Tribunale
 
 1 Il Tribunale penale federale si compone di 15–35 giudici ordinari.
+21
+22
+23
+24
+25
+26
+27
+
+RS 312.0
+RS 313.0
+RS 172.021
+RS 172.220.1
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+RS 173.110
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+
+11
+
+173.71
+
+Autorità giudiziarie federali
+
 2 L’effettivo è integrato con giudici non di carriera; il loro numero è al massimo pari
 
 alla metà di quello dei giudici ordinari.
@@ -801,25 +830,7 @@ Incompatibilità personale
 penale federale:
 a.
 
-21
-22
-23
-24
-25
-
 i coniugi, i partner registrati e le persone che convivono stabilmente;
-
-RS 172.021
-RS 172.220.1
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-RS 173.110
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-11
-
-173.71
-
-Autorità giudiziarie federali
 
 b.
 
@@ -867,7 +878,13 @@ l’autorizzazione della Commissione amministrativa.
 2 Il Tribunale penale federale determina in un regolamento le condizioni per il
 
 rilascio di tale autorizzazione.
+12
+
+Legge sull’organizzazione delle autorità penali
+
 Art. 46
+
+173.71
 
 Grado di occupazione, rapporto di lavoro e retribuzione
 
@@ -888,13 +905,7 @@ Giuramento e promessa solenne
 piere coscienziosamente il loro dovere.
 2 Prestano giuramento o promessa solenne dinanzi alla Corte plenaria.
 
-12
-
-Legge sull’organizzazione delle autorità penali
-
 Art. 48
-
-173.71
 
 Durata della carica
 
@@ -934,6 +945,13 @@ deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il mag
 3 Il giudice che, all’atto dell’entrata in funzione, risulta già oggetto di un procedimento penale per un reato menzionato nel capoverso 1 può domandare alla Corte
 plenaria che vengano sospesi sia l’arresto sia le citazioni ad udienze. La domanda
 non ha effetto sospensivo.
+
+13
+
+173.71
+
+Autorità giudiziarie federali
+
 4 L’immunità non può essere invocata quando si tratta di una pena detentiva pronun-
 
 ciata con sentenza passata in giudicato la cui esecuzione è stata ordinata già prima
@@ -949,13 +967,7 @@ Regolamento
 
 Il Tribunale penale federale disciplina la sua organizzazione e amministrazione in un
 regolamento.
-
-13
-
-173.71
 Art. 52
-
-Autorità giudiziarie federali
 
 Presidenza
 
@@ -987,8 +999,13 @@ Corte plenaria
 1 La Corte plenaria si compone dei giudici ordinari.
 2 Alla Corte plenaria competono:
 
-a.26 l’emanazione dei regolamenti concernenti l’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause e l’informazione, nonché le
+a.28 l’emanazione dei regolamenti concernenti l’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause e l’informazione, nonché le
 spese procedurali e le indennità di cui all’articolo 73;
+
+28
+
+14
+
 b.
 
 la proposta all’Assemblea federale per la nomina del presidente e del vicepresidente;
@@ -1001,6 +1018,12 @@ durante il periodo di carica;
 d.
 
 l’adozione del rapporto di gestione destinato all’Assemblea federale;
+
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+
+Legge sull’organizzazione delle autorità penali
+
+173.71
 
 e.
 
@@ -1032,17 +1055,6 @@ altri compiti attribuitile per legge.
 3 La Corte plenaria delibera validamente soltanto se alla seduta o alla procedura per
 
 circolazione degli atti partecipano almeno due terzi dei giudici.
-
-26
-
-14
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-Legge sull’organizzazione delle autorità penali
-
-173.71
-
 4 Hanno diritto di voto anche i giudici che esercitano la loro funzione a tempo par-
 
 ziale.
@@ -1103,7 +1115,12 @@ g.
 
 svolgere tutte le altre mansioni amministrative che non rientrano nella competenza della Corte plenaria.
 
+15
+
+173.71
 Art. 55
+
+Autorità giudiziarie federali
 
 Costituzione delle corti
 
@@ -1125,12 +1142,7 @@ bili due volte.
 
 corte con la maggiore anzianità di servizio; se vi sono più giudici con la stessa
 anzianità di servizio, dal più anziano tra di loro.
-15
-
-173.71
 Art. 57
-
-Autorità giudiziarie federali
 
 Votazione
 
@@ -1169,7 +1181,13 @@ Amministrazione
 2 Istituisce i suoi servizi e assume il personale necessario.
 3 Tiene una contabilità propria.
 
+16
+
+Legge sull’organizzazione delle autorità penali
+
 Art. 61
+
+173.71
 
 Segretario generale
 
@@ -1189,14 +1207,7 @@ servizi nell’ambito della logistica.
 3 Il Tribunale penale federale conclude una convenzione con il Consiglio federale
 
 per definire i dettagli della collaborazione tra il Tribunale penale federale e il DFF.
-
-16
-
-Legge sull’organizzazione delle autorità penali
-
 Art. 63
-
-173.71
 
 Informazione
 
@@ -1212,7 +1223,7 @@ Art. 64
 
 Principio della trasparenza
 
-1 La legge del 17 dicembre 200427 sulla trasparenza si applica per analogia al Tribu-
+1 La legge del 17 dicembre 200429 sulla trasparenza si applica per analogia al Tribu-
 
 nale penale federale laddove esso svolga compiti amministrativi.
 2 Il Tribunale penale federale può prevedere che non venga svolta una procedura di
@@ -1226,7 +1237,19 @@ Art. 65
 
 o distaccata il Ministero pubblico della Confederazione si pronunciano, nei casi che
 sottostanno alla giurisdizione federale, su tutti i provvedimenti coercitivi di cui
-all’articolo 18 capoverso 1 CPP28.
+all’articolo 18 capoverso 1 CPP30.
+29
+30
+
+RS 152.3
+RS 312.0
+
+17
+
+173.71
+
+Autorità giudiziarie federali
+
 2 È competente il giudice cantonale dei provvedimenti coercitivi del luogo in cui si
 
 svolge il procedimento.
@@ -1239,18 +1262,6 @@ alla giurisdizione federale, la Confederazione indennizza il Cantone. L’indenn
 definito caso per caso; è stabilito aumentando di un quarto l’importo delle spese
 procedurali che il giudice dei provvedimenti coercitivi fisserebbe in un caso analogo
 sottostante alla giurisdizione cantonale.
-
-27
-28
-
-RS 152.3
-RS 312.0
-
-17
-
-173.71
-
-Autorità giudiziarie federali
 
 Titolo quarto: Disposizioni procedurali integrative
 Art. 66
@@ -1296,7 +1307,13 @@ Interrogatorio dei testimoni da parte della polizia
 
 Il Ministero pubblico della Confederazione può, nel singolo caso, incaricare agenti
 della Polizia giudiziaria federale di interrogare i testimoni.
+18
+
+Legge sull’organizzazione delle autorità penali
+
 Art. 71
+
+173.71
 
 Ricompense
 
@@ -1315,13 +1332,6 @@ Procedura in caso di arresto provvisorio di un contravventore
 
 L’arresto provvisorio di una persona colta in flagranza di contravvenzione o sorpresa
 immediatamente dopo aver commesso una contravvenzione va approvato entro tre
-
-18
-
-Legge sull’organizzazione delle autorità penali
-
-173.71
-
 ore dall’ufficiale di picchetto della Polizia giudiziaria federale o da un agente di
 polizia cui il diritto cantonale abbia conferito tale competenza.
 Art. 73
@@ -1398,6 +1408,12 @@ g.
 
 cauzioni preventive;
 
+19
+
+173.71
+
+Autorità giudiziarie federali
+
 h.
 
 interdizioni dell’esercizio di una professione;
@@ -1408,25 +1424,14 @@ divieti di condurre.
 
 2 Nella sua decisione l’autorità penale della Confederazione designa, in applicazione
 
-degli articoli 31–36 CPP29, il Cantone cui compete l’esecuzione.
+degli articoli 31–36 CPP31, il Cantone cui compete l’esecuzione.
 3 Il Cantone competente prende le decisioni inerenti all’esecuzione.
 4 Il Cantone competente è autorizzato a tenere il ricavato dell’esazione di multe e
 
 dell’esecuzione di pene pecuniarie.
-
-29
-
-RS 312.0
-
-19
-
-173.71
-
-Autorità giudiziarie federali
-
 5 La Confederazione lo indennizza delle spese per l’esecuzione delle pene detentive.
-L’esecuzione è indennizzata secondo le tariffe che il Cantone cui compete l’esecuzione applicherebbe per l’esecuzione di una propria sentenza.
 
+L’esecuzione è indennizzata secondo le tariffe che il Cantone cui compete l’esecuzione applicherebbe per l’esecuzione di una propria sentenza.
 Art. 75
 
 Esecuzione da parte del Ministero pubblico della Confederazione
@@ -1469,33 +1474,34 @@ nominati dal Consiglio federale conformemente al diritto anteriore è retta dal 
 anteriore.
 2 Fino alla conclusione della convenzione di cui all’articolo 62 capoverso 3, la colla-
 
-borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200730 tra il Tribunale federale e il Consiglio federale sulla
-collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25a
-capoverso 3 della legge del 17 giugno 200531 sul Tribunale federale.
-
-30
+borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200732 tra il Tribunale federale e il Consiglio federale sulla
 31
+32
 
 20
 
+RS 312.0
 FF 2007 4827
-RS 173.110
 
 Legge sull’organizzazione delle autorità penali
 
-Art. 79
-
 173.71
+
+collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25a
+capoverso 3 della legge del 17 giugno 200533 sul Tribunale federale.
+Art. 79
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata en vigore: 1° gennaio 201132
+Data dell’entrata en vigore: 1° gennaio 201134
 
-32
+33
+34
 
+RS 173.110
 DCF del 31 mar. 2010
 
 21
@@ -1512,24 +1518,24 @@ I
 Le leggi federali qui appresso sono abrogate:
 1.
 
-legge del 4 ottobre 200233 sul Tribunale penale federale;
+legge del 4 ottobre 200235 sul Tribunale penale federale;
 
 2.
 
-legge federale del 21 giugno 200234 sulle sedi del Tribunale penale federale
+legge federale del 21 giugno 200236 sulle sedi del Tribunale penale federale
 e del Tribunale amministrativo federale
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-...35
+…37
 
-33
-34
 35
+36
+37
 
 22
 
-[RU 2003 2133 2131 art. 3 3543 all. n. II 4 lett. c, 2006 1205 all. n. 4 2197 all. n. 14
-4213 n. I 2, 2010 1881 all. 1 n. II 4]
+[RU 2003 2133 2131 art. 3 3543 all. n. II 4 lett. c, 2006 1205 all. n. 4 2197 all. n. 14 4213
+n. I 2, 2010 1881 all. 1 n. II 4]
 [RU 2003 2163, 2005 4603 art. 5 n. 2]
 Le modifiche possono essere consultate alla RU 2010 3267.
