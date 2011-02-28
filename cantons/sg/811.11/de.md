@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.11"
 title: "Steuerverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/80313/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/80314/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16243"
 format: "pdf"
 ---
@@ -905,7 +905,7 @@ Bestimmungen des Gesetzes über die Durchführung der
 Grundstückschätzung61 massgebend sind, an das kantonale Steueramt;
 d) das Handelsregisteramt jede Eintragung und Löschung im Handelsregister
 an das kantonale Steueramt;
-e) das Ausländeramt und das Amt für Arbeit alle Bewilligungen, die
+e) das Migrationsamt und das Amt für Arbeit alle Bewilligungen, die
 ausländischen Staatsangehörigen erteilt werden, an das kantonale
 Steueramt;
 f) die zuständigen Amtsstellen von Staat und Gemeinden alle Bewilligungen,
@@ -1164,7 +1164,9 @@ Nachtrag vom 12. Dezember 2000, nGS 36-20; Art. 20 VGS vom
 IV. Nachtrag vom 21. Dezember 2004, nGS 40-16; V. Nachtrag vom
 6. Dezember 2005, nGS 41-17; VI. Nachtrag vom 12. Dezember 2006, nGS
 42-23; VII. Nachtrag vom 4. Dezember 2007, nGS 43-45; VIII. Nachtrag vom
-23. Dezember 2008, nGS 44-27.
+23. Dezember 2008, nGS 44-27; Abschnitt II Ziff. 6 des Nachtrags zur V zur
+Bundesgesetzgebung über die Ausländerinnen und Ausländer vom 11. Januar
+2011, nGS 46-60 (sGS 453.51).
 2 sGS 811.1.
 3 Fassung gemäss VIII. Nachtrag.
 4 Fassung gemäss VIII. Nachtrag.
@@ -1198,9 +1200,9 @@ Februar 1993, SR 642.118.1.
 21 Vgl. Art. 662 ff., 764 Abs. 2, Art. 805 und 858 Abs. 2 sowie Art. 960 des
 BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter
 Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+
 22 Fassung gemäss VII. Nachtrag.
 23 Aufgehoben durch VI. Nachtrag.
-
 24 Aufgehoben durch VI. Nachtrag.
 25 Aufgehoben durch VI. Nachtrag.
 26 Aufgehoben durch VIII. Nachtrag.
@@ -1239,7 +1241,8 @@ Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 57 Vgl. Art. 15 Abs. 1 StG.
 58 Vgl. Art. 15 Abs. 2 StG.
 59 Fassung gemäss Nachtrag.
-60 Fassung gemäss III. Nachtrag.
+60 Geändert durch Nachtrag zur V zur Bundesgesetzgebung über die
+Ausländerinnen und Ausländer.
 61 sGS 814.1.
 62 Vgl. Art. 7 Abs. 1 GGA, sGS 0.1.
 63 Aufgehoben durch VIII. Nachtrag.
@@ -1270,10 +1273,10 @@ Eidgenossenschaft vom 18. April 1999, SR 101.
 84 Vgl. Art. 79 ff. VRP, sGS 951.1.
 85 Vgl. Art. 272 f. StG.
 86 Vgl. Art. 5 ff. StP, sGS 962.1.
-87 sGS 815.1.
-88 sGS 911.11.
-89 nGS 29-72 (sGS 811.11).
 
+87
+88
+89
 90
 91
 92
@@ -1285,6 +1288,9 @@ Eidgenossenschaft vom 18. April 1999, SR 101.
 98
 99
 
+sGS 815.1.
+sGS 911.11.
+nGS 29-72 (sGS 811.11).
 nGS 29-70 (sGS 811.1).
 Fassung gemäss Nachtrag.
 nGS 29-70 (sGS 811.1).
