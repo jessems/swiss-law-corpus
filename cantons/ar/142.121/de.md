@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8806/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/8810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Januar 2011)
+vom 31. Mai 2005 (Stand 1. März 2011)
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
+Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
 29. November 20041),
 verordnet:
@@ -1246,8 +1246,7 @@ Departement Bau und Umwelt
 a) * Das Departement Bau und Umwelt ist wie folgt gegliedert:
 1.
 Departementssekretariat, Baukoordinationsdienst und Rechtsdienst: Rechnungswesen
-2.
-Tiefbauamt: Strassenbau; Strassenunterhalt; Wasserbau
+2. * Tiefbauamt: Strassen- und Brückenbau; Strassenunterhalt; Wasserbau
 3.
 Hochbauamt: Neu- und Umbauten; Liegenschaftenverwaltung;
 Gutachten / Beratung
@@ -1259,23 +1258,36 @@ Planungsamt
 b)
 Dem Departement Bau und Umwelt ist zugeordnet:
 1.
---6
+---
+
+20
+
+Ausserrhodische Gesetzessammlung
+
+6
+
+142.121
 
 Departement Volks- und Landwirtschaft *
 
 a) * Das Departement Volks- und Landwirtschaft ist wie folgt gegliedert:
 1.
 Departementssekretariat, öffentlicher Verkehr und Tourismus
-20
-
-Ausserrhodische Gesetzessammlung
-
-142.121
-
 2.
-
+Amt für Wirtschaft, Wirtschaftsförderung: Arbeitsinspektorat;
+Handelsregisteramt
+3.
+Landwirtschaftsamt und Kreditkasse / Strukturbeiträge: Direktzahlungen und Tierzucht
+4.
+Veterinäramt
+5.
+Oberforstamt
 b)
-
+Dem Departement Volks- und Landwirtschaft ist zugeordnet:
+1.
+Arbeitsamt/Arbeitslosenkasse
+2.
+Regionales Arbeitsvermittlungszentrum
 7
 
 Departement Sicherheit und Justiz *
@@ -1285,19 +1297,6 @@ a)
 b)
 8
 
-Amt für Wirtschaft, Wirtschaftsförderung: Arbeitsinspektorat;
-Handelsregisteramt
-3.
-Landwirtschaftsamt und Kreditkasse / Strukturbeiträge: Direktzahlungen und Tierzucht
-4.
-Veterinäramt
-5.
-Oberforstamt
-Dem Departement Volks- und Landwirtschaft ist zugeordnet:
-1.
-Arbeitsamt/Arbeitslosenkasse
-2.
-Regionales Arbeitsvermittlungszentrum
 Das Departement Sicherheit und Justiz ist wie folgt gegliedert:
 1.
 Departementssekretariat
@@ -1328,19 +1327,20 @@ Departementssekretariat: Grundbuch- und Beurkundungsinspektorat; Stiftungsaufsic
 2.
 Amt für Gesellschaft: Fachstelle Bürgerrecht und Zivilstand;
 Fachstelle Asyl und Integration; Fachstelle Familien und Gleichstellung
+21
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 5.
+
+b)
+
 Amt für Kultur: Kantonsbibliothek; Fachstelle Denkmalpflege;
 Fachstelle Kulturförderung
 7.
 Fachstelle für Sozialhilfe und Sozialarbeit
-
-21
-
-142.121
-b)
-
-Ausserrhodische Gesetzessammlung
-
 Dem Departement Inneres und Kultur sind zugeordnet:
 1.
 Beratungsstelle für Flüchtlinge (Fachstelle Asyl und Integration)
@@ -1377,6 +1377,13 @@ Art. 45b * Anordnung
 Administrativuntersuchungen werden vom Regierungsrat angeordnet. Er
 erteilt dem Untersuchungsorgan einen schriftlichen Untersuchungsauftrag
 und gibt den betroffenen Organisationseinheiten die Eröffnung der Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsorgan bekannt.
+
+22
+
+Ausserrhodische Gesetzessammlung
+
+142.121
+
 2
 
 Der Regierungsrat erlässt die erforderlichen Weisungen über Zutritts- und
@@ -1386,12 +1393,6 @@ Sachverhaltes mitzuwirken.
 3
 
 Mit der Untersuchung können Personen ausserhalb der kantonalen Verwaltung beauftragt werden.
-22
-
-Ausserrhodische Gesetzessammlung
-
-142.121
-
 Art. 45c * Durchführung
 1
 
@@ -1423,11 +1424,6 @@ und präsentiert Vorschläge für das weitere Vorgehen.
 
 Der Regierungsrat informiert die in eine Administrativuntersuchung einbezogenen Behörden und Personen über das Ergebnis und entscheidet über
 die Folgen der Administrativuntersuchung.
-4
-
-Die Ergebnisse einer Administrativuntersuchung können zum Anlass für
-die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
-
 1)
 
 bGS 143.1
@@ -1438,6 +1434,11 @@ bGS 143.1
 
 Ausserrhodische Gesetzessammlung
 
+4
+
+Die Ergebnisse einer Administrativuntersuchung können zum Anlass für
+die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
+
 5. Abschnitt: Schlussbestimmung
 Art. 46
 
@@ -1447,9 +1448,9 @@ Inkrafttreten
 
 1
 
-Diese Verordnung tritt mit dem Regierungs- und Verwaltungsorganisationsgesetzin Kraft2).
+Diese Verordnung tritt mit dem Regierungs- und Verwaltungsorganisationsgesetzin Kraft1).
 
-2)
+1)
 
 24
 
@@ -1786,10 +1787,16 @@ geändert
 
 01.01.2011
 
+geändert
+
+15.02.2011
+
+01.03.2011
+
 Art. 44 Abs. 8,
 a)
-
-geändert
+Art. 44 Abs. 5,
+a), 2.
 
 26
 
@@ -1799,6 +1806,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+
 geändert
 
 Fundstelle
@@ -1830,6 +1839,9 @@ Fundstelle
 2010, S. 1507
 1181 / Abl.
 2010, S. 1507
+lf. Nr. 1185 /
+Abl. 2011, S.
+168
 
 Ausserrhodische Gesetzessammlung
 
@@ -2005,7 +2017,6 @@ Art. 44 Abs. 1,
 a)
 Art. 44 Abs. 1,
 a)
-Art. 44 Abs. 2,
 
 11.12.2007
 01.05.2007
@@ -2051,15 +2062,8 @@ geändert
 
 geändert
 
-01.05.2007
-
-01.05.2007
-
-geändert
-
 1181 / Abl.
 2010, S. 1507
-984
 
 27
 
@@ -2068,6 +2072,7 @@ geändert
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 44 Abs. 2,
 a)
 Art. 44 Abs. 2,
 a), 6.
@@ -2079,15 +2084,20 @@ Art. 44 Abs. 4,
 a)
 Art. 44 Abs. 5,
 a)
-Art. 44 Abs. 6
+Art. 44 Abs. 5,
+a), 2.
 
 Beschluss
+01.05.2007
 
 Inkrafttreten
+01.05.2007
 
 Änderung
+geändert
 
 Fundstelle
+984
 
 26.05.2010
 
@@ -2124,6 +2134,14 @@ geändert
 01.01.2011
 
 geändert
+
+15.02.2011
+
+01.03.2011
+
+geändert
+
+Art. 44 Abs. 6
 
 07.12.2010
 
@@ -2201,6 +2219,9 @@ eingefügt
 2010, S. 1507
 1181 / Abl.
 2010, S. 1507
+lf. Nr. 1185 /
+Abl. 2011, S.
+168
 1181 / Abl.
 2010, S. 1507
 1065
