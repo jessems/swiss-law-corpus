@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/118128/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/118135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "pdf"
 ---
@@ -793,8 +793,8 @@ Corps de police 11
 Les municipalités peuvent constituer un corps de police formé d'un ou plusieurs agents.
 2
 
-Ceux-ci doivent être de nationalité suisse, jouir de l'exercice des droits civils, bénéficier d'une bonne réputation et ne pas
-avoir été condamnés pour des actes contraires à la probité ou à l'honneur.
+Ceux-ci doivent être de nationalité suisse au plus tard au moment de leur assermentation, jouir de l'exercice des droits
+civils, bénéficier d'une bonne réputation et ne pas avoir été condamnés pour des actes contraires à la probité ou à l'honneur.
 Art. 69
 Rapports et dénonciations
 1
@@ -4033,6 +4033,31 @@ Art.
 Alinéa(s)
 1
 
+175.11-29
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 11.03.2011)
+
+historique
+
+ev le 01.03.2011
+
+(RA/FAO 11.03.2011)
+
+bloc le 21.12.2010
+Actes liés
+Art.
+68a
+
+Alinéa(s)
+2
+
 En vigueur le
 
 Etat
@@ -4089,7 +4114,7 @@ Art. 45
 
 lien vers article
 
-Comm. A : Loi du 18.11.1969 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
 
 Art. 46
 
@@ -4129,7 +4154,8 @@ lien vers article
 Comm. A : Code civil suisse du 10.12.1907 (RS 210) art. 23 ss
 
 Art. 100 lien vers article
-Comm. A : Code de procédure pénale du 12.09.1967 ( RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (
+RSV 312.01)
 
 Art. 104a lien vers article
 Comm. A : Actuellement Département de la sécurité et de l'environnement, Service des eaux, sols et
@@ -4162,6 +4188,7 @@ Art. 125 lien vers article
 Comm. A : Règlement du 14.12.1979 sur la comptabilité des communes ( RSV 175.31.1)
 
 Art. 128j lien vers article
+
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 138 lien vers article
@@ -4180,7 +4207,7 @@ Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 
 24.05.2005)
 
 Art. 149 lien vers article
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( 173.36)
+Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 155 lien vers article
 Comm. A : Mise à jour par la loi du 03.05.2005 modiﬁant la loi du 28.02.1956 sur les communes (FAO
