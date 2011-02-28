@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "352.2"
 title: "Arrêté relatif à la santé et aux soins en milieu carcéral"
 lang: "fr"
-version: "2009-05-13"
-source: "https://www.lexfind.ch/tolv/62366/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/62367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11787"
 format: "pdf"
 ---
@@ -17,14 +17,16 @@ mai
 Arrêté
 relatif à la santé et aux soins en milieu carcéral
 
+Etat au
+er
+1 mars 2011
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 37 de la loi sur l'exécution des peines privatives de liberté et des
-mesures pour les personnes adultes (LPMA), du 3 octobre 20071);
-vu l'article 18 de l'arrêté sur l'exécution des peines privatives de liberté et des
-mesures pour les personnes adultes (APMA), du 19 décembre 20072);
-vu l’article 10 alinéa e de la loi de santé (LS), du 6 février 19953), stipulant que
-le médecin cantonal est chargé de la surveillance de l'état sanitaire des
-établissements de détention;
+vu la loi sur l'exécution et l'application des peines et mesures pour les
+personnes adultes (LPMPA), du 27 janvier 20101);
+vu l'arrêté sur l'application et l'exécution des peines et mesures pour les
+personnes adultes (APMPA)2);
+vu la loi de santé (LS), du 6 février 19953);
 vu le concordat sur l’exécution des peines privatives de liberté et des mesures
 concernant les adultes et les jeunes adultes dans les cantons latins (Concordat
 latin sur la détention pénale des adultes), du 10 avril 20064);
@@ -47,32 +49,39 @@ Article premier L’organisation des soins et de la prise en charge médicale en
 milieu pénitentiaire à Neuchâtel est inspirée en particulier:
 – des Règles pénitentiaires européennes Recommandation Rec (2006) 2 du
 Comité des Ministres du Conseil de l'Europe, adoptées le 9 janvier 2006;
-– de la recommandation N° R (98) 7 du Comité des Mi nistres aux Etats
+– de la recommandation N° R (98) 7 du Comité des Ministres aux Etats
 membres, relative aux aspects éthiques et organisationnels des soins de
 santé en milieu carcéral du 8 avril 1998;
 – des recommandations émises par le Comité européen pour la prévention de
 la torture et des peines ou traitements inhumains ou dégradants (CPT).
 
-Principe
-
-Art. 2 Les personnes privées de liberté doivent bénéficier des soins médicaux
-et des mesures de prévention et de promotion de la santé équivalents à ceux
-mis en place pour la population en général (principe d’équivalence).
 o
 
 FO 2009 N 19
 1)
-RSN 351.0
+er
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011; RSN
+351.0
 2)
-RSN 351.01
+er
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011; RSN
+351.01
 3)
-RSN 800.1
+er
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011; RSN
+800.1
 4)
 RSN 354.2
 
 1
 
 352.2
+Principe
+
+Art. 2 Les personnes privées de liberté doivent bénéficier des soins médicaux
+et des mesures de prévention et de promotion de la santé équivalents à ceux
+mis en place pour la population en général (principe d’équivalence).
+
 Périmètre du
 dispositif sanitaire
 
@@ -85,7 +94,7 @@ généraux de la
 politique de soins
 et de prévention
 
-Art. 4 1Sous la direction du médecin cantonal et du chef du service
+Art. 45) 1Sous la direction du médecin cantonal et du chef du service
 pénitentiaire, une politique de soins et de mesures de prévention et de
 promotion de la santé est établie auprès des personnes détenues, en
 concertation avec le Centre neuchâtelois de psychiatrie (CNP), l’Hôpital
@@ -125,24 +134,30 @@ sécuritaires émises;
 – hospitalisation: sur décision du médecin traitant, toute personne détenue
 peut être admise à l’Hôpital neuchâtelois ou dans une unité médicale
 pénitentiaire extra-cantonale.
+
+5)
+
+2
+
+er
+
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011
+
+352.2
 b) Soins psychiatriques et psychothérapeutiques:
 – une consultation de psychiatrie et de psychothérapie est régulièrement
 assurée. Une attention particulière est portée au dépistage des risques
 suicidaires et à la prévention du suicide;
-
-2
-
-352.2
 – le personnel soignant répond aux besoins de prise en charge des
-personnes détenues dont l’état mental est en rapport avec leur acte
+personnes détenues dont l'état mental est en rapport avec leur acte
 punissable, sous forme de prise en charge ambulatoire psychiatrique ou
-psychothérapeutique. L’alinéa 3 de l’article 18 de l’APMA est applicable
-pour les thérapies ordonnées par la justice ou par l’autorité d’application;
+psychothérapeutique. L'alinéa 3 de l'article 21 APMPA est applicable
+pour les thérapies ordonnées par la justice ou par l'autorité d'application;
 – cas échéant, un programme de soins, à moyen ou à long terme, est
 assuré;
 – les soins psychiatriques sont prodigués selon les dispositions du
 règlement concernant la protection des patients hospitalisés en milieu
-psychiatrique5) et sous la surveillance de la Commission cantonale de
+psychiatrique6) et sous la surveillance de la Commission cantonale de
 contrôle psychiatrique.
 c) Respect des principes d’éthique médicale et du droit des personnes
 détenues:
@@ -160,8 +175,8 @@ commission d’éthique;
 – toute personne détenue peut adresser une plainte au médecin cantonal
 relative au respect des droits des patients.
 d) Concours de médecins de l’extérieur:
-– dans le cadre de l’article 37 alinéa 2 LPMA, la personne détenue peut
-demander d’être vue par un autre médecin que le médecin de
+– dans le cadre de l'article 60 alinéa 2 LPMPA7), la personne détenue peut
+demander d'être vue par un autre médecin que le médecin de
 l'établissement.
 e) Mesures de prévention et de promotion de santé:
 – le personnel soignant communique à la direction de l’établissement
@@ -171,16 +186,18 @@ de santé des personnes détenues;
 – en ce qui concerne les maladies transmissibles, une information, en
 particulier sur les hépatites, l’infection VIH et le sida, la tuberculose et les
 affections dermatologiques, est diffusée régulièrement à l’intention des
-personnes détenues et du personnel pénitentiaire en collaboration avec
-le médecin cantonal et la direction du service pénitentiaire;
 
-5)
+6)
+7)
 
 RSN 807.301
+RSN 351.0
 
 3
 
 352.2
+personnes détenues et du personnel pénitentiaire en collaboration avec
+le médecin cantonal et la direction du service pénitentiaire;
 – les personnes détenues doivent avoir accès au matériel nécessaire pour
 prévenir la transmission des maladies. Les modalités pratiques sont
 décidées en concertation avec la direction du service pénitentiaire. Cas
@@ -211,7 +228,7 @@ personnel soignant du dispositif sanitaire et le pharmacien en charge de
 l’assistance pharmaceutique.
 
 Responsabilité de
-la directions des
+la direction des
 établissements
 
 Art. 7 1La direction des établissements pénitentiaires veille au respect des
@@ -234,26 +251,21 @@ matière de sécurité, de respect du secret de l’instruction et de confidenti
 En cas de non-respect, le directeur de l’établissement peut proposer au chef
 du service pénitentiaire que l’accréditation de pénétrer dans les établissements
 pénitentiaires soit retirée.
+
+4
+
+352.2
 Secret
 professionnel et
 médical
 
-Art. 9 1La direction et les collaborateurs des établissements pénitentiaires
-sont soumis au secret professionnel selon les articles 20 LSt6), 10 LPMA et 16
-du code de déontologie.
-
-6)
-
-4
-
-RSN 152.510
-
-352.2
+Art. 98) 1La direction et les collaborateurs des établissements pénitentiaires
+sont soumis au secret professionnel selon les articles 20 LSt9), 10 LPMPA et
+16 du code de déontologie.
 2
 
 Le personnel médical et soignant est soumis au secret médical selon l’article
 62 LS.
-
 Evaluation
 annuelle du
 dispositif sanitaire
@@ -274,7 +286,7 @@ en oeuvre du dispositif sanitaire défini par le présent arrêté.
 Abrogation
 
 Art. 12 Le présent arrêté abroge l’arrêté concernant l'assistance médicale
-aux personnes privées de leur liberté, du 7 novembre 19847).
+aux personnes privées de leur liberté, du 7 novembre 198410).
 
 Entrée en vigueur
 
@@ -285,7 +297,14 @@ Conseil d’Etat.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+8)
+9)
+10)
+
+er
+
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011
+RSN 152.510
 
 RLN X 396
 
