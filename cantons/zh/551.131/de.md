@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.131"
 title: "Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/551.131-063.html"
+version: "2011-03-01"
+source: "https://zh.odat.ch/cc/551.131-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21932"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,7 +51,7 @@ Die Dienstzulage beträgt je nach Tätigkeit monatlich:
 
 ###### § 5 Einstufung
 
-<sup>1</sup> Zuständig für die Einstufung in eine Zulagengruppe ist die Direktion. Sie kann ihre Zuständigkeit an das Polizeikommando delegieren.
+<sup>1</sup> Zuständig für die Einstufung in eine Zulagengruppe ist das Polizeikommando.[^3]
 
 <sup>2</sup> Das Polizeikommando weist Bezügerinnen und Bezüger einer Dienstzulage einer niedrigeren Zulagengruppe zu, wenn die Voraussetzungen für die höhere Zulage nicht mehr gegeben sind.
 
@@ -61,7 +61,7 @@ Die Dienstzulage beträgt je nach Tätigkeit monatlich:
 
 ###### § 6 Voraussetzungen
 
-<sup>1</sup> Angehörigen des Polizeikorps kann unter folgenden Voraussetzungen eine Funktionszulage ausgerichtet werden:[^3]
+<sup>1</sup> Angehörigen des Polizeikorps kann unter folgenden Voraussetzungen eine Funktionszulage ausgerichtet werden:[^4]
 
 - a. Die betreffende Person bekleidet mindestens den Grad eines Korporals.
 - b. Ihr ist eine Aufgabe zugeteilt, für die im Stellenwertstufenplan des Beförderungsreglements ein höherer Dienstgrad als Wachtmeister vorgesehen ist.
@@ -71,9 +71,9 @@ Die Dienstzulage beträgt je nach Tätigkeit monatlich:
 
 <sup>3</sup> Bei Stellvertretungen, die bereits bei der Stellenbewertung berücksichtigt wurden, entsteht kein Anspruch auf eine Funktionszulage.
 
-###### § 7 Höhe der Zulage
+###### § 7[^3] Höhe der Zulage
 
-Die Funktionszulage beträgt 75% des Lohnunterschiedes zwischen den Erfahrungsstufenmaxima des bekleideten und des nächsthöheren Dienstgrades.
+Die Funktionszulage beträgt 75% des Lohnunterschiedes zwischen den Lohnstufen 17 der Lohnklassen des bekleideten und des nächsthöheren Dienstgrades.
 
 ###### § 8 Beginn und Ende
 
@@ -81,24 +81,22 @@ Die Funktionszulage beträgt 75% des Lohnunterschiedes zwischen den Erfahrungsst
 
 <sup>2</sup> Sie erlischt mit der Beförderung in den im Stellenwertstufenplan vorgesehenen Dienstgrad oder mit der Zuweisung einer anderen Funktion.
 
-###### § 9 Zuständigkeit
+###### § 9[^3] Zuständigkeit
 
-<sup>1</sup> Die Direktion ist für die Zusprechung der Funktionszulage zuständig.
-
-<sup>2</sup> Sie kann ihre Zuständigkeit an das Polizeikommando delegieren.
+Zuständig für die Zusprechung der Funktionszulage ist das Polizeikommando.
 
 # D. Entschädigung für Motorfahrzeuge
 
-###### § 10 Bezugsberechtigung
+###### § 10[^3] Bezugsberechtigung
 
-Landstationierte und ihnen durch Verfügung der Direktion gleichgestellte Korpsangehörige, die ein eigenes Motorfahrzeug halten und dieses jederzeit für dienstliche Zwecke zur Verfügung stellen müssen, erhalten eine jährliche Entschädigung.
+Landstationierte und ihnen durch Verfügung des Polizeikommandos gleichgestellte Korpsangehörige, die ein Motorfahrzeug jederzeit für dienstliche Zwecke zur Verfügung stellen, erhalten eine jährliche Entschädigung.
 
 *Höhe der Entschädigung*
 
 | § 11. <sup>1</sup>Die jährliche Entschädigung beträgt: für einen Personenwagen | Fr. 300.— |
 |---|---|
 | für ein Motorrad | Fr. 50.— |
-| für ein Kleinmotorrad für die Garage 80% des Nettomietzinses (bei Eigenheimen 80% des Nettomietwertes, höchstens <sup>2</sup>Die Bezügerinnen und Bezüger einer Abs. 1 erhalten den folgenden jährlichen Beitrag an Haftpflichtversicherung: | Fr. 22.50 aber Fr. 870.–) Entschädigung gemäss die Prämie der |
+| für ein Kleinmotorrad für die Garage 80% des Nettomietzinses (bei Eigenheimen 80% des Nettomietwertes, höchstens <sup>2</sup>Die Bezügerinnen und Bezüger einer Entschädigung gemäss Abs. erhalten den folgenden jährlichen Beitrag an versicherung: | Fr. 22.50 aber Fr. 870.–) 1 die Prämie der Haftpflicht |
 | für einen Personenwagen | Fr. 200.— |
 | für ein Kleinmotorrad | Fr. 30.— |
 | für ein Motorrad bis 125 ccm Zylinderinhalt ohne Sozius | Fr. 40.— |
@@ -106,7 +104,7 @@ Landstationierte und ihnen durch Verfügung der Direktion gleichgestellte Korpsa
 | für ein Motorrad über 125 ccm Zylinderinhalt ohne Sozius | Fr. 95.— |
 | mit Sozius | Fr. 150.— |
 
-<sup>3</sup> Die Direktion kann den Bezug der Entschädigung gemäss Abs. 2 weiteren Korpsangehörigen bewilligen.[^3]
+<sup>3</sup> Das Polizeikommando kann den Bezug der Entschädigung gemäss Abs. 2 weiteren Korpsangehörigen bewilligen.[^3]
 
 <sup>4</sup> Schäden an den für Dienstfahrten verwendeten Privatfahrzeugen werden nach den Bestimmungen der staatlichen Kaskoversicherung gedeckt. Ist ein Schaden im Verlauf einer polizeilichen Intervention entstanden, können Selbstbehalt und Bonusverlust ersetzt werden.
 
@@ -118,7 +116,7 @@ Bei Erhöhung der Verkehrsabgaben oder der Versicherungsprämien können die Ans
 
 # E. Entschädigung für das Halten eines Diensthundes
 
-###### § 13[^3] Voraussetzungen
+###### § 13[^4] Voraussetzungen
 
 Anspruch auf Entschädigung haben Angehörige des Polizeikorps, die im Einverständnis mit dem Polizeikommando einen tauglichen eigenen Diensthund halten.
 
@@ -139,15 +137,13 @@ Anspruch auf Entschädigung haben Angehörige des Polizeikorps, die im Einverst�
 
 # F. Abgeltung von Überzeit
 
-###### § 16 Überzeit im ordentlichen Aufgabenbereich
-
-Die gemäss § 23 der Kantonspolizeiverordnung[^4] anfallende Überzeit im ordentlichen Aufgabenbereich wird pauschal durch höchstens zwölf Ruhetage pro Jahr abgegolten. Der Vollzug obliegt dem Polizeikommando.
+###### § 16[^5]
 
 ###### § 17 Überzeit bei ausserordentlichen Einsätzen
 
 <sup>1</sup> Ausserordentliche Einsätze werden von der Kommandantin oder vom Kommandanten angeordnet, wenn eine polizeiliche Aufgabe mit den im Dienst stehenden Korpsangehörigen nicht bewältigt werden kann.
 
-<sup>2</sup> Bei ausserordentlichen Einsätzen werden die Überzeitarbeit und die Nacht-, Samstags- und Sonntagsdienstleistungen gemäss allgemeinem Personalrecht und unabängig von der Ruhetags- und Dienstzulagenregelung abgegolten.
+<sup>2</sup> Bei ausserordentlichen Einsätzen werden die Überzeitarbeit und die Nacht-, Samstags- und Sonntagsdienstleistungen gemäss allgemeinem Personalrecht[^6] und unabhängig von der Zulagenregelung gemäss §§ 3–5 abgegolten.[^3]
 
 <sup>3</sup> Anrechenbar sind
 
@@ -164,5 +160,7 @@ Die gemäss § 23 der Kantonspolizeiverordnung[^4] anfallende Überzeit im orden
 
 [^1]: OS 58, 110.
 [^2]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^3]: Fassung gemäss RRB vom 5. November 2008 (OS 63, 600; ABl 2008, 1958). In Kraft seit 1. Januar 2009.
-[^4]: LS 551.11.
+[^3]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 136; ABl 2010, 3075). In Kraft seit 1. März 2011.
+[^4]: Fassung gemäss RRB vom 5. November 2008 (OS 63, 600; ABl 2008, 1958). In Kraft seit 1. Januar 2009.
+[^5]: Aufgehoben durch RRB vom 15. Dezember 2010 (OS 66, 136; ABl 2010, 3075). In Kraft seit 1. März 2011.
+[^6]: LS 177.10 ff.
