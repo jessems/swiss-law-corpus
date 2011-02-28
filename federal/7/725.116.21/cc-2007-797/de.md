@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV)"
 short: "MinVV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20080101-de-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20110301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zweckgebundenen Mineralölsteuer
 725.116.21
 
 (MinVV)
-vom 7. November 2007 (Stand am 1. Januar 2008)
+vom 7. November 2007 (Stand am 1. März 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 48, 49a Absatz 3, 60 und 62a Absatz 3 des Bundesgesetzes
@@ -299,7 +299,8 @@ Beitragsbemessung
 1 Die prozentualen Anteile der Kantone am Jahreskredit sind in Anhang 2 festgelegt.
 2 Sie bemessen sich nach der gewichteten Strassenlänge, wobei der Faktor Verkehrs-
 
-stärke je nach Verkehrsaufkommen bis zu einem Gewicht acht, der Faktor Höhenlage und Bergstrassencharakter je nach Topografie bis zu einem Gewicht sechs bewertet ist. Der Faktor Höhenlage und Bergstrassencharakter wird viermal höher
+stärke je nach Verkehrsaufkommen bis zu einem Gewicht acht, der Faktor Höhenlage und Bergstrassencharakter je nach Topografie bis zu einem Gewicht sechs
+bewertet ist. Der Faktor Höhenlage und Bergstrassencharakter wird viermal höher
 gewichtet als der Faktor Verkehrsstärke (Art. 14 Abs. 3 IFG).
 3 Das UVEK kann Anhang 2 anpassen, wenn sich einzelne Faktoren geringfügig
 
@@ -416,16 +417,68 @@ Berichterstattung, Zuständigkeiten und Verantwortlichkeiten, Anpassungsmodalit�
 des öffentlichen Verkehrs ist das Bundesamt für Verkehr zuständig.
 4 Gestützt auf die Leistungsvereinbarung vereinbart das zuständige Bundesamt mit
 
-der Trägerschaft für die baureifen Massnahmen die Auszahlungsmodalitäten.
+der Trägerschaft für die baureifen Massnahmen die Auszahlungsmodalitäten in der
+Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die
+Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft).7
 5 Geht
 
 die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom
-20. Dezember 19577, so können bedingt rückzahlbare, zinslose Darlehen gewährt
+20. Dezember 19578, so können bedingt rückzahlbare, zinslose Darlehen gewährt
 werden.
 
 6 Das Bundesamt für Raumentwicklung überprüft die Einhaltung der Leistungsver-
 
 einbarungen periodisch.
+Art. 24a9
+
+Vorfinanzierung durch die Trägerschaft
+
+1 Die Vorfinanzierung durch die Trägerschaft kann vereinbart werden, wenn:
+
+7
+8
+9
+
+a.
+
+das Agglomerationsprogramm im entsprechenden Bundesbeschluss über die
+Freigabe der Mittel für das Programm Agglomerationsverkehr die Massnahme enthält;
+
+b.
+
+die Vorfinanzierung den Bundesbeitrag für eine einzelne Massnahme oder
+ein Massnahmenpaket betrifft;
+
+Fassung gemäss Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
+(AS 2011 491).
+SR 742.101
+Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
+(AS 2011 491).
+
+7
+
+725.116.21
+
+Öffentliche Werke
+
+c.
+
+die Massnahme oder das Massnahmenpaket den Grundgedanken des Agglomerationsprogramms und insbesondere die im Agglomerationsprogramm
+festgehaltene Prioritätensetzung respektiert;
+
+d.
+
+die Finanzierungsvereinbarung vorsieht, dass sich der Termin für die Auszahlung des Bundesbeitrags nach den finanziellen Rahmenbedingungen des
+Infrastrukturfonds richtet; und
+
+e.
+
+die Finanzierungsvereinbarung vorsieht, dass die Zinsen, die der Trägerschaft durch die Vorfinanzierung entstehen, vom Bund nicht übernommen
+werden.
+
+2 Das zuständige Bundesamt bestimmt den Termin für die Ausrichtung des Bundes-
+
+beitrags. Der Termin wird in der Finanzierungsvereinbarung festgelegt.
 Art. 25
 
 Zuständigkeit für dringende Projekte
@@ -444,9 +497,6 @@ Art. 26
 Verwendung
 
 Der nicht werkgebundene Mineralölsteueranteil wird wie folgt verwendet:
-
-7
-
 a.
 
 98 Prozent für allgemeine Beiträge im Strassenwesen;
@@ -455,14 +505,7 @@ b.
 
 2 Prozent für Beiträge an Kantone ohne Nationalstrassen.
 
-SR 742.101
-
-7
-
-725.116.21
 Art. 27
-
-Öffentliche Werke
 
 Härtefälle
 
@@ -475,6 +518,9 @@ Verteilschlüssel für die allgemeinen Beiträge
 1 Die für allgemeine Beiträge im Strassenwesen verfügbaren Mittel werden wie folgt
 
 auf die Kantone verteilt:
+
+8
+
 a.
 
 60 Prozent nach der Strassenlänge, und zwar:
@@ -484,6 +530,10 @@ a.
 b.
 
 40 Prozent nach den Strassenlasten.
+
+Verwendung der zweckgebundenen Mineralölsteuer
+
+725.116.21
 
 2 Die Berechnung der Anteile der Kantone nach Absatz 1 Buchstabe b erfolgt nach
 
@@ -509,15 +559,12 @@ Strassenlasten
 1 Als Strassenlasten gelten die Ausgaben der Kantone für die Haupt- und Kantons-
 
 strassen und für die übrigen dem Motorfahrzeugverkehr geöffneten Strassen sowie
-die Ausgaben der Kantone nach Anhang 1 NSV8 für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die statistische Daten verfügbar sind.
+die Ausgaben der Kantone nach Anhang 1 NSV10 für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die
+statistische Daten verfügbar sind.
 2 Als Ausgaben gelten die gemäss Strassenrechnung geleisteten Aufwendungen für
 
 Personal, Verwaltung, Bau und Ausbau, Betrieb und Unterhalt, Verkehrssignalisation und Verkehrsregelung.
 3 Von den Ausgaben werden als Bundesleistungen abgezogen:
-
-8
-
-8
 
 a.
 
@@ -526,12 +573,6 @@ die Bundesbeiträge an die Kantone nach Anhang 1 NSV für die Fertigstellung des
 b.
 
 die Bundesbeiträge für die Hauptstrassen nach Artikel 16;
-
-SR 725.111
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
-725.116.21
 
 c.
 
@@ -545,11 +586,9 @@ Art. 31
 
 Beiträge an Kantone ohne Nationalstrassen
 
-1 Kantone
+1 Kantone ohne Nationalstrassen sind Appenzell Ausserrhoden und Appenzell In-
 
-ohne Nationalstrassen sind Appenzell Ausserrhoden und Appenzell
-Innerrhoden.
-
+nerrhoden.
 2 Der Anteil für Beiträge an Kantone ohne Nationalstrassen wird wie folgt verteilt:
 
 a.
@@ -564,6 +603,15 @@ b.
 
 und 30. Die Berechnung der Anteile der Kantone nach Absatz 2 Buchstabe b erfolgt
 nach dem Modell in Anhang 5.
+10
+
+SR 725.111
+
+9
+
+725.116.21
+
+Öffentliche Werke
 
 6. Kapitel: Schlussbestimmungen
 Art. 32
@@ -590,25 +638,16 @@ Art. 33
 
 1 Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3
 
-und 4 NSV9 gilt bezüglich Entschädigung folgende Regelung:
+und 4 NSV11 gilt bezüglich Entschädigung folgende Regelung:
 a.
-
-9
 
 Bei Grundstücken ist der Bund in der Höhe seines Anteils beim Erwerb des
 Grundstücks zu entschädigen.
 
-SR 725.111
-
-9
-
-725.116.21
-
-Öffentliche Werke
-
 b.
 
-Bei Bauwerken erfolgt die Entschädigung anteilsmässig aufgrund des seinerzeitigen prozentualen Anteils an den Baukosten des Bauwerks. Massgebend ist der Zeitwert des Bauwerks.
+Bei Bauwerken erfolgt die Entschädigung anteilsmässig aufgrund des seinerzeitigen prozentualen Anteils an den Baukosten des Bauwerks. Massgebend
+ist der Zeitwert des Bauwerks.
 
 c.
 
@@ -629,6 +668,17 @@ Eigentumsübertragung auf den Bund.
 
 die dem Management und der Kontrolle des alpenquerenden Güterschwerverkehrs
 dienen, rückwirkend durch den Bund übernommen werden.
+
+11
+
+10
+
+SR 725.111
+
+Verwendung der zweckgebundenen Mineralölsteuer
+
+725.116.21
+
 7 Die Beteiligung des Bundes an den Sozialplänen der Kantone beträgt 50 Prozent
 
 der Kosten der Kantone, maximal jedoch 50 Prozent des Jahresgrundlohnes pro
@@ -640,36 +690,45 @@ Art. 34
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-
-10
-11
-12
-13
-14
-
-10
-
 1.
 
-Verordnung vom 9. November 196510 betreffend die Aufsicht über Bau und
+Verordnung vom 9. November 196512 betreffend die Aufsicht über Bau und
 Unterhalt der Nationalstrassen;
 
 2.
 
-Verordnung vom 8. April 198711 über die Hauptstrassen;
+Verordnung vom 8. April 198713 über die Hauptstrassen;
 
 3.
 
-Verordnung vom 25. April 199012 über Beiträge an strassenverkehrsbedingte
+Verordnung vom 25. April 199014 über Beiträge an strassenverkehrsbedingte
 Massnahmen gemäss Luftreinhalte-Verordnung;
 
 4.
 
-Verordnung vom 9. Dezember 198513 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
+Verordnung vom 9. Dezember 198515 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
 
 5.
 
-Verkehrstrennungsverordnung vom 6. November 199114.
+Verkehrstrennungsverordnung vom 6. November 199116.
+
+Art. 35
+
+Änderung bisherigen Rechts
+
+…17
+Art. 36
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
+12
+13
+14
+15
+16
+17
 
 [AS 1965 1009]
 [AS 1987 725 1278, 1996 2243 3393 Anhang Ziff. 6 Bst. a, 1999 2204 Ziff. II 2387
@@ -677,27 +736,7 @@ Ziff. I 3]
 [AS 1990 695, 1996 3393 Anhang Ziff. 6 Bst. b, 1997 1586, 2004 4623 Ziff. II]
 [AS 1985 1967, 1995 1327, 1996 3393 Anhang Ziff. 6 Bst. c]
 [AS 1991 2404, 1996 3393 Anhang Ziff. 6 Bst. d, 1997 1599, 2004 4625]
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
-Art. 35
-
-725.116.21
-
-Änderung bisherigen Rechts
-
-Schwerverkehrsabgabeverordnung vom 6. März 200015
-Art. 40 Abs. 2–5
-...
-Art. 36
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-
-15
-
-SR 641.811. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änd. kann unter AS 2007 5987 konsultiert werden.
 
 11
 
@@ -789,7 +828,7 @@ Anhang 2
 (Art. 16 und 17)
 
 Hauptstrassennetz, für das der Bund Globalbeiträge gewährt
-Nummerierung und Streckenbezeichnung nach Anhang 2 der Durchgangsstrassenverordnung vom 18. Dezember 199116
+Nummerierung und Streckenbezeichnung nach Anhang 2 der Durchgangsstrassenverordnung vom 18. Dezember 199118
 Legende:
 N
 SN
@@ -839,7 +878,7 @@ BE
 
 219
 
-16
+18
 
 Anschluss N 1 Kirchberg–Langenthal–
 Aegerten–Ktsgr. Aargau
@@ -2690,7 +2729,8 @@ Montorfano, Villa Guardia, Beregazzo con Figliaro, Capiago Intimiano, Lurate
 Caccivio, Grandate, Casnate con Bernate, Senna Comasco, Luisago, Oltrona di San
 Mamette, Bulgarograsso, Cassina Rizzardi, Fino Mornasco, Brienno
 Lausanne
-Gemeinden: Aubonne, Boussens, Cossonay, Daillens, Mex (VD), Penthalaz, Penthaz, Sullens, Vufflens-la-Ville, Assens, Bioley-Orjulaz, Bottens, Bretigny-surMorrens, Cugy (VD), Echallens, Etagnières, Froideville, Malapalud, Morrens (VD),
+Gemeinden: Aubonne, Boussens, Cossonay, Daillens, Mex (VD), Penthalaz,
+Penthaz, Sullens, Vufflens-la-Ville, Assens, Bioley-Orjulaz, Bottens, Bretigny-surMorrens, Cugy (VD), Echallens, Etagnières, Froideville, Malapalud, Morrens (VD),
 Poliez-le-Grand, Saint-Barthélemy (VD), Villars-Tiercelin, Belmont-sur-Lausanne,
 Cheseaux-sur-Lausanne, Crissier, Epalinges, Jouxtens-Mézery, Lausanne, Le Montsur-Lausanne, Paudex, Prilly, Pully, Renens (VD), Romanel-sur-Lausanne, Cully,
 Grandvaux, Lutry, Savigny, Villette (Lavaux), Aclens, Bremblens, Buchillon, Bussigny-près-Lausanne, Bussy-Chardonney, Chavannes-près-Renens, Chigny, Denens,
