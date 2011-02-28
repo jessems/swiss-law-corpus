@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110201-de-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Februar 2011)
+vom 4. April 2007 (Stand am 1. März 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -739,8 +739,8 @@ Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS
 der V der OZD vom 30. Aug. 2010 (AS 2010 3979), vom 28. Sept. 2010 (AS 2010 4479),
 der V des EFD vom 14. Okt. 2010 (AS 2010 4607), der V der OZD vom 28. Okt. 2010
 (AS 2010 5015), vom 26. Nov. 2010 (AS 2010 5831), der V des EFD vom 13. Dez. 2010
-(AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011 111) und vom 31. Jan.
-2011, in Kraft seit 1. Febr. 2011 (AS 2011 489).
+(AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011 111), vom 31. Jan. 2011
+(AS 2011 489) und vom 24. Febr. 2011, in Kraft seit 1. März 2011 (AS 2011 837).
 SR 632.10 Anhang
 
 631.012
@@ -1214,7 +1214,7 @@ frei
 2.50
 frei
 4.––
-3.––
+2.50
 frei
 20.—
 20.—
@@ -1440,7 +1440,7 @@ Futtermittelanfall
 10.—
 1.—
 10.—
-4.80
+3.60
 
 631.012
 
