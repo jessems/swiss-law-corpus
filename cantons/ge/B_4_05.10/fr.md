@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/169772/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/169773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -81,8 +81,14 @@ d) la direction générale de l'office du personnel de l'Etat, qui comprend :
 1° la direction administration et finances,
 2° la direction développement des ressources humaines;
 e) l'office cantonal de la statistique;
-f) l'office des poursuites;
-g) l'office des faillites.
+f) l'office des poursuites, qui comprend :
+1° la direction de la préexécution,
+2° la direction de l'exécution,
+3° la direction financière,
+4° la direction logistique; (8)
+g) l'office des faillites, qui comprend :
+1° la direction de l'exécution forcée,
+2° la direction administration, finances et logistique. (8)
 2 Les organismes suivants sont rattachés administrativement au département, soit pour lui au secrétariat général :
 a) l'inspection cantonale des finances;
 b) (1)
@@ -102,13 +108,13 @@ a) l'unité de l'enseignement supérieur confié à l'Université de Genève, à
 dépend directement du conseiller d'Etat chargé du département;
 b) le secrétariat général, qui comprend :
 1° le contrôle interne,
+
 2° les finances,
 3° les ressources humaines,
 4° les systèmes d'information administratifs et pédagogiques, service écoles-médias,
 5° la logistique, qui comprend :
 – le service technique,
 – le service de la restauration scolaire,
-
 6° le service de la recherche en éducation,
 7° le service cantonal de la culture,
 8° le service Le Point,
@@ -208,12 +214,12 @@ b) (1)
 c) (1)
 d) les offices de l'état civil;
 e) l'état-major civil cantonal de la défense;
+
 f) le centre d'accueil pour la Genève internationale;
 g) le Club suisse de la presse;
 h) les corps de musique d'Elite et de Landwehr;
 i) (1)
 3 (1)
-
 4 Le département assure le secrétariat des organismes suivants :
 a) la commission d'évaluation de la dangerosité;
 b) (1)
@@ -309,12 +315,12 @@ b) la direction générale de l'action sociale, qui comprend :
 1° le service des prestations complémentaires,
 2° le service de l'assurance-maladie,
 3° le service cantonal d'avance et de recouvrement des pensions alimentaires,
+
 4° le service des tutelles d'adultes;
 c) l'office cantonal de l'emploi, qui comprend :
 1° le service de l'office régional de placement,
 2° le service des mesures pour l'emploi,
 3° le service des employeurs, (3)
-
 4° le service des emplois de solidarité,
 5° le service de la caisse cantonale genevoise de chômage;
 d) l'office cantonal de l'inspection et des relations du travail, qui comprend :
@@ -406,11 +412,13 @@ Entrée en vigueur
 07.12.2010
 22.12.2010
 01.01.2011
+02.03.2011
 
 09.12.2010
 16.12.2010
 01.01.2011
 01.01.2011
+01.03.2011
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -423,3 +431,4 @@ a. : 6/1j, 8/1a 6°, 8/1d 3°, 9/1c (d. : 9/1d >> 9/1c), 9/1c 5°
 5. n.t. : 5/1g 6°
 6. n. : 5/1g 7°; n.t. : 6/1a, 6/1b, 6/1g
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1c 3°)
+8. n.t. : 3/1f, 3/1g
