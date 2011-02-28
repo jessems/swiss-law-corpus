@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/118/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Aargau
-Vom 25. Juni 1980 (Stand 1. Januar 2011)
+Vom 25. Juni 1980 (Stand 1. März 2011)
 
 Das Aargauer Volk,
 in der Absicht,
@@ -34,8 +34,8 @@ Volk und Staatsgewalt
 1
 Die Staatsgewalt geht vom Volke aus. Sie wird durch die Stimmberechtigten und
 die Behörden ausgeübt.
-§ 2
 Ausrichtung der öffentlichen Tätigkeit
+§ 2
 Volk und Behörden richten ihr Handeln am Rechte aus und verhalten sich nach
 Treu und Glauben. Jede öffentliche Tätigkeit muss ihren Zielen angemessen sein.
 
@@ -97,12 +97,10 @@ dürfen die Grundrechte zusätzlich nur so weit eingeschränkt werden, als es da
 besondere öffentliche Interesse erfordert, das diesem Verhältnis zu Grunde liegt.
 1
 
-§ 9
 3. Wahrung der Menschenwürde
+§ 9
 1
 Volk und Behörden achten und schützen die Würde des Menschen.
-§ 10
-
 4. Die einzelnen Grundrechte
 a) Rechtsgleichheit
 1
@@ -119,6 +117,8 @@ Stellung,
 seiner
 Bekenntniszugehörigkeit oder seiner religiösen oder politischen Anschauungen
 benachteiligt oder bevorzugt werden.
+§ 10
+
 2
 
 110.000
@@ -129,8 +129,8 @@ Die Glaubens- und Gewissensfreiheit ist unverletzlich.
 2
 Weltanschauliche Auffassungen und religiöse Vorschriften entbinden nicht von der
 Erfüllung bürgerlicher Pflichten.
-§ 12
 c) Freiheit der Religionsgemeinschaften
+§ 12
 Die Religionsgemeinschaften sind frei in der Gestaltung ihrer Lehre, ihrer
 Organisation und ihres Kultes.
 2
@@ -139,8 +139,8 @@ Angehörigen verschiedener Religionsgemeinschaften und die Rechte der Bürger
 nicht beeinträchtigen.
 1
 
-§ 13
 d) Meinungs- und Informationsfreiheit
+§ 13
 1
 Jedermann hat das Recht, sich seine Meinung frei zu bilden und sie in Wort,
 Schrift, Bild oder in anderer Weise ungehindert zu äussern und zu verbreiten sowie
@@ -156,8 +156,8 @@ Die Zensur ist untersagt.
 5
 Nicht unter den Schutz der Meinungsfreiheit fällt die Aufforderung zu strafbaren
 Handlungen.
-§ 14
 e) Wissenschafts- und Kunstfreiheit
+§ 14
 Die wissenschaftliche Lehre und Forschung sowie die künstlerische Betätigung
 sind frei. Lehre und Forschung haben die Würde der Kreatur zu achten.
 
@@ -214,14 +214,12 @@ beantworten.
 § 20
 l) Wirtschaftsfreiheit
 1
-Jeder Schweizer hat das Recht auf freie Wahl und Ausübung eines Berufes und auf
-freie wirtschaftliche Betätigung.
-2
-Vorbehalten sind polizeiliche Bestimmungen, die kantonalen Regalrechte und die
+Jede Person hat das Recht auf freie Wahl und Ausübung eines Berufes und auf
+freie wirtschaftliche Betätigung 1).
+2 Vorbehalten sind polizeiliche Bestimmungen, die kantonalen Regalrechte und die
 nach Massgabe des Bundesrechts zulässigen wirtschaftspolitischen Massnahmen.
 § 21
 m) Eigentumsgarantie
-1
 Das Eigentum und vermögenswerte Rechte sind gewährleistet. Die Gesetzgebung
 umschreibt ihren Inhalt.
 2
@@ -233,20 +231,23 @@ den Regierungsrat angeordnet werden.
 4
 Bei Enteignungen und Eigentumsbeschränkungen, die einer Enteignung
 gleichkommen, ist volle Entschädigung zu leisten.
+1
+
+1)
+
+4
+
+Fassung vom 4. Februar 2007, in Kraft seit 1. März 2011 (AGS 2011/1-2)
+
+110.000
 § 22
 n) Allgemeine Verfahrensgarantien
 1
 Die Betroffenen haben in behördlichen Verfahren Anspruch auf rechtliches Gehör
 und faire Behandlung.
-
-4
-
-110.000
 2
-
 Unbeholfene dürfen in den Verfahren nicht benachteiligt werden. Wenig
 Bemittelte haben Anspruch auf unentgeltliche Rechtspflege.
-
 § 23
 o) Besondere Verfahrensgarantien
 Jeder, dem die Bewegungsfreiheit entzogen wird, muss unverzüglich und
@@ -261,8 +262,8 @@ verantwortliche Gemeinwesen vollen Ersatz des Schadens und allenfalls
 Genugtuung.
 1
 
-§ 24
 p) Verbot rückwirkender Erlasse
+§ 24
 Die Rückwirkung von Erlassen ist unzulässig, wenn sie zu einer unverhältnismässigen Belastung führt.
 
 1
@@ -290,19 +291,22 @@ die für seine Existenz unerlässlichen Mittel hat.
 Rechtliche Grundlagen
 Für die Erfüllung der Aufgaben, die dem Kanton nicht durch Bundesrecht
 übertragen sind, muss eine verfassungsrechtliche Grundlage gegeben sein.
-2
-Dieser Vorbehalt gilt nicht für die Gemeinden.
-3
-Wenn in diesem Abschnitt der Verfassung die Gemeinden ausdrücklich genannt
-werden, sind sie berechtigt und verpflichtet, die erwähnten Aufgaben
-wahrzunehmen.
+
 1
 
 5
 
 110.000
-§ 27
+2
+
+Dieser Vorbehalt gilt nicht für die Gemeinden.
+Wenn in diesem Abschnitt der Verfassung die Gemeinden ausdrücklich genannt
+werden, sind sie berechtigt und verpflichtet, die erwähnten Aufgaben
+wahrzunehmen.
+3
+
 Öffentliche Ordnung und Sicherheit
+§ 27
 1
 Kanton und Gemeinden gewährleisten die öffentliche Ordnung und Sicherheit. Sie
 schützen insbesondere Leben, Freiheit, Gesundheit und Sittlichkeit. Sie wenden
@@ -346,8 +350,6 @@ auf höhere Fachschulen führen.
 3
 Er sorgt für die allgemein bildende Schulung aller Jugendlichen, auch jener, die
 keinen geregelten Lehrgang durchlaufen.
-4
-Er fördert die Erwachsenenbildung.
 1
 
 1)
@@ -358,16 +360,20 @@ Fassung gemäss Änderung vom 22. Februar 2005, in Kraft seit 1. Januar 2006 (AG
 S. 552).
 
 110.000
+4
+
+Er fördert die Erwachsenenbildung.
 
 § 31
 d) Schulbehörden
-1
 Durch Gesetz werden festgelegt:
 a)
 die Entscheidungsbefugnisse des Erziehungsrates und seine Zuständigkeiten
 als vorberatendes Organ des Regierungsrates,
 b)
 die Zuständigkeiten der Bezirksschulräte und der Schulpflegen.
+1
+
 § 32
 e) Hochschulwesen
 1
@@ -398,8 +404,8 @@ ausgleichende Massnahmen.
 Der Kanton kann Ausbildungsbeiträge gewähren.
 1
 
-§ 35
 h) Grundsätze für den Unterricht an öffentlichen Schulen
+§ 35
 Der Unterricht an öffentlichen Schulen hat das Recht der Eltern auf Erziehung und
 Bildung ihrer Kinder und die Persönlichkeit der Schüler zu achten.
 2
@@ -428,19 +434,19 @@ Ortsbilder sowie historische Stätten und Baudenkmäler.
 3
 Er unterhält Einrichtungen für die Pflege der Wissenschaften, der Künste und des
 Volkstums.
-§ 37
 3. Vielfalt der Information
+§ 37
 Der Kanton erlässt ein Gesetz über die Massenmedien, insbesondere um die
 Vielfalt der Information zu fördern.
 
 1
 
-§ 38
-
 4. Sozialwesen
 a) Familienschutz
 1
 Der Kanton trifft Vorkehren zur Erhaltung und Stärkung der Familie.
+§ 38
+
 § 38bis 1) abis) Jugendbelange
 Der Kanton und die Gemeinden berücksichtigen bei allen ihren Tätigkeiten die
 Anliegen und Bedürfnisse der Jugend.
@@ -463,8 +469,8 @@ Er sorgt für die Milderung der Arbeitslosigkeit und trifft Massnahmen für die
 Umschulung und Weiterbildung.
 1
 
-§ 40
 c) Straf- und Massnahmenvollzug
+§ 40
 Der Kanton regelt durch Gesetz die Grundzüge der Rechte und Pflichten der
 Gefangenen im Straf- und Massnahmenvollzug, der Untersuchungsgefangenen
 sowie der aus fürsorgerischen Gründen Eingewiesenen.
@@ -500,8 +506,6 @@ Medizinalpersonals.
 Er überwacht und koordiniert das Medizinalwesen.
 6
 Er fördert Turnen und Sport.
-§ 42
-
 6. Umweltschutz
 a) Allgemeines
 1
@@ -528,6 +532,8 @@ bedeutsamen Reste der ehemaligen Auengebiete einen Auen-Schutzpark. Dieser
 setzt sich, ausgehend vom Wassertor der Schweiz, aus Teilflächen längs der Flüsse
 Aare und Reuss und ihrer Zuflüsse zusammen. Er weist eine Gesamtfläche von
 mindestens einem Prozent der Kantonsfläche auf. 1)
+§ 42
+
 § 43
 b) Heilquellen
 1
@@ -557,8 +563,8 @@ Der Kanton, die Gemeinden und Gemeindeverbände stellen die geordnete
 Besiedlung des Landes und die zweckmässige Nutzung des Bodens sicher. Sie
 berücksichtigen bei allen ihren Tätigkeiten die Ziele und Erfordernisse der
 Raumplanung.
-§ 46
 b) Öffentliche Sachen
+§ 46
 Der Kanton stellt Vorschriften über die öffentlichen Sachen sowie über deren
 Gebrauch und Nutzung auf.
 
@@ -593,13 +599,12 @@ Verkehrsordnung.
 Der Kanton fördert zusammen mit den Gemeinden den öffentlichen Verkehr.
 1
 
-§ 50
-
 10. Wirtschaftsordnung
 a) Ziele kantonaler Wirtschaftspolitik
 1
 Der Kanton strebt in Zusammenarbeit mit den Sozialpartnern die Wahrung des
 sozialen Friedens und die ausgeglichene Entwicklung der Wirtschaft an.
+§ 50
 
 10
 
@@ -634,8 +639,8 @@ die Förderung der Zusammenarbeit auf genossenschaftlicher Grundlage.
 
 1
 
-§ 52
 c) Wirtschaftspolizeiliche Vorschriften
+§ 52
 Der Kanton erlässt im Rahmen der bundesrechtlichen Vorbehalte und
 Ermächtigungen die Vorschriften, die eine geordnete Ausübung der wirtschaftlichen
 Tätigkeiten sicherstellen.
@@ -698,8 +703,8 @@ vorbehalten.
 Der Kanton regelt durch Gesetz die Ausgabe und die Durchführung von Lotterien
 zu gemeinnützigen oder wohltätigen Zwecken. Er kann nichtstaatliche Lotterien zu
 gemeinnützigen oder wohltätigen Zwecken zulassen.
-§ 56
 g) Obligatorische Versicherungen
+§ 56
 1
 Der Kanton kann durch Gesetz Versicherungen obligatorisch erklären sowie
 Versicherungseinrichtungen schaffen oder unterstützen.
@@ -724,7 +729,6 @@ Stimmrecht
 Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das
 18. Altersjahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen
 Geisteskrankheit oder Geistesschwäche entmündigt sind. 2)
-
 1)
 2)
 
@@ -739,8 +743,8 @@ S. 621).
 
 Das Stimmrecht berechtigt und verpflichtet, an Wahlen und Abstimmungen sowie
 an Gemeindeversammlungen teilzunehmen.
-§ 60
 Ausübung des Stimmrechts
+§ 60
 1
 Das Stimmrecht wird in der Gemeinde ausgeübt, wo der Stimmberechtigte wohnt
 und angemeldet ist. Ausnahmen bestimmt das Gesetz.
@@ -876,8 +880,8 @@ Volksinitiativbegehren werden als allgemeine Anregung oder, sofern sie nicht die
 Totalrevision der Verfassung verlangen, als ausgearbeitete Vorlagen eingereicht.
 Volksinitiativbegehren auf Teilrevision der Verfassung müssen sich auf einen
 einheitlichen Regelungsbereich beschränken.
-§ 65
 Behandlung von Volksinitiativbegehren
+§ 65
 Der Grosse Rat prüft vorweg, ob ein Volksinitiativbegehren den Formvorschriften
 nachkommt, dem Bundesrecht nicht widerspricht und, sofern es sich auf
 Gesetzesrecht bezieht, dem kantonalen Verfassungsrecht gemäss ist. Genügt es
@@ -924,8 +928,8 @@ Die Behörden stellen die rechtmässige und wirksame Tätigkeit des Staates sich
 Sie wahren das öffentliche Interesse.
 2
 Die Organisation der Behörden richtet sich am Grundsatz der Gewaltenteilung aus.
-§ 69
 Wählbarkeit, Unvereinbarkeit und Ausstand
+§ 69
 In den Grossen Rat, in den Regierungsrat, in die Gerichte und in die durch diese
 Verfassung festgesetzten Ämter sind die Stimmberechtigten des Kantons wählbar.
 2
@@ -989,8 +993,8 @@ Der Regierungsrat stellt die ausgewogene Information der Stimmberechtigten im
 Hinblick auf kantonale Volksabstimmungen sicher.
 1
 
-§ 74
 Verpflichtung auf Verfassung und Gesetz
+§ 74
 Die Mitglieder von Behörden und die Beamten werden vor Amtsantritt auf
 Verfassung und Gesetz verpflichtet.
 
@@ -1118,8 +1122,8 @@ Er beschliesst unter Vorbehalt der Zuständigkeiten des Volkes über neue Ausgab
 und die Aufnahme fremder Gelder.
 1
 
-§ 82
 e) Weitere Zuständigkeiten
+§ 82
 Der Grosse Rat
 a)
 genehmigt die internationalen und interkantonalen Verträge, soweit nicht der
@@ -1175,8 +1179,8 @@ a) Konstituierung
 Das Präsidium des Grossen Rates besteht aus dem Präsidenten und zwei
 Vizepräsidenten. Der Präsident und die beiden Vizepräsidenten werden jährlich neu
 gewählt.
-§ 84
 b) Kommissionen und Fraktionen
+§ 84
 Der Grosse Rat kann zur Vorbereitung der Beratungen Kommissionen aus seiner
 Mitte bilden.
 2
@@ -1227,8 +1231,6 @@ Der Regierungsrat wird vom Volk nach dem Mehrheitswahlverfahren bestellt.
 2
 Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung
 angehören.
-§ 89
-
 3. Die Zuständigkeiten des Regierungsrates
 a) Regierungstätigkeiten
 1
@@ -1251,8 +1253,10 @@ e)
 die Vornahme von Wahlen, soweit diese nicht anderen Organen übertragen
 sind.
 
-§ 90
+§ 89
+
 b) Leitung der Verwaltung
+§ 90
 Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt die
 andern Träger von öffentlichen Aufgaben.
 2
@@ -1367,17 +1371,16 @@ Die Gerichte sind unabhängig und nur Gesetz und Recht unterworfen.
 2
 Sie sind gehalten, Erlassen die Anwendung zu versagen, die Bundesrecht oder
 kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
-§ 96
 2. Justizverwaltung und Leitung der Gerichte 1)
+§ 96
 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit
 anderer Behörden plant das Leitungsorgan der Gerichte die Tätigkeiten der Gerichte
 und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen
 Behörden. 1)
 2
 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversammlung angehören.
-1
 
-§ 97
+1
 
 3. Gerichtsorganisation und Verfahrensrecht
 a) Allgemeines
@@ -1398,6 +1401,8 @@ Das Leitungsorgan der Gerichte kann in der Form des Reglements Bestimmungen
 über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die
 Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im
 Dekret festgelegt sein. 3)
+§ 97
+
 1)
 
 2)
@@ -1739,7 +1744,6 @@ eine einzelne Verfassungsbestimmung oder
 b)
 eine Mehrzahl von Verfassungsbestimmungen, die einen einheitlichen
 Regelungsbereich ausmachen.
-§ 123
 
 3. Totalrevisionen
 a) Einleitung einer Totalrevision
@@ -1749,6 +1753,8 @@ Beschlusses des Grossen Rates vorweg, ob eine Totalrevision der Verfassung
 einzuleiten ist.
 2
 Die Totalrevision ist durch einen Verfassungsrat vorzunehmen.
+§ 123
+
 § 124 b) Ausarbeitung durch den Verfassungsrat
 Der Verfassungsrat wird auf Anordnung des Regierungsrates aus allen
 Stimmberechtigten in derselben Mitgliederzahl und auf die gleiche Weise wie der
