@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.003"
 title: "Règlement de fonctionnement de la commission de dangerosité"
 lang: "fr"
-version: "2007-04-23"
-source: "https://www.lexfind.ch/tolv/63158/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/63159/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12025"
 format: "pdf"
 ---
@@ -17,8 +17,13 @@ mars
 Règlement
 de fonctionnement de la commission de dangerosité
 
+Etat au
+er
+1 mars 2011
+
 La commission de dangerosité,
-vu le code de procédure pénale neuchâtelois, du 19 avril 1945;
+vu la loi sur l'application et l'exécution des peines et des mesures pour les
+personnes adultes (LPMPA), du 27 janvier 20101);
 arrête:
 
 Tâches et
@@ -28,7 +33,7 @@ Article premier 1La commission de dangerosité (ci-après: la commission)
 apprécie, lorsqu'il est question d'un placement dans un établissement
 d'exécution des peines ouvert ou de l'octroi d'allègements dans l'exécution, le
 caractère dangereux du détenu pour la collectivité dans les cas où celui-ci est
-condamné pour un crime visé à l'article 64, alinéa 1, du code pénal suisse1)
+condamné pour un crime visé à l'article 64, alinéa 1, du code pénal suisse2).
 2
 
 La commission se prononce sur l'adéquation, sous l'aspect de la dangerosité
@@ -79,6 +84,19 @@ présents.
 
 Lorsque le quorum n’est pas atteint, la commission est convoquée une
 nouvelle fois et délibère alors à la majorité des membres présents.
+
+o
+
+FO 2007 N 31
+1)
+er
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet au 1 mars 2011; RSN 351.0
+2)
+RS 311.0
+
+1
+
+322.003
 Délibération par
 voie de circulation
 
@@ -86,13 +104,6 @@ Art. 5 Dans les cas simples, ou s’il y a urgence, le président peut proposer 
 délibérer par voie de circulation. Toutefois, si l’un de ses membres ne souscrit
 pas à la proposition, la commission se réunit.
 
-FO 2007 No 31
-1)
-RS 311.0
-
-1
-
-322.003
 Saisine
 
 Art. 6 1Le juge, le service pénitentiaire, par son office d'application des
