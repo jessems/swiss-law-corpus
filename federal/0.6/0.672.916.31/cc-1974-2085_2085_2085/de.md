@@ -4,8 +4,8 @@ sr: "0.672.916.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/2085_2085_2085"
 title: "Abkommen vom 30. Januar 1974 zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (mit Verhandlungsprotokoll, Schlussprotokoll und Briefwechsel)"
 lang: "de"
-version: "2007-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2085_2085_2085/20070202/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2085_2085_2085-20070202-de-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2085_2085_2085/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2085_2085_2085-20110301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 16. September 19741
 Ratifikationsurkunden ausgetauscht am 4. Dezember 1974
 In Kraft getreten am 4. Dezember 1974
 
-(Stand am 2. Februar 2007)
+(Stand am 1. März 2011)
 
 Die Schweizerische Eidgenossenschaft
 und
@@ -146,7 +146,8 @@ ansässig, in dem sie ihren gewöhnlichen Aufenthalt hat.
 
 c)
 
-Hat die Person ihren gewöhnlichen Aufenthalt in beiden Vertragsstaaten oder in keinem der Vertragsstaaten, so gilt sie als in dem Vertragsstaat ansässig, dessen Staatsangehörigkeit sie besitzt.
+Hat die Person ihren gewöhnlichen Aufenthalt in beiden Vertragsstaaten
+oder in keinem der Vertragsstaaten, so gilt sie als in dem Vertragsstaat ansässig, dessen Staatsangehörigkeit sie besitzt.
 
 d)
 
@@ -300,11 +301,10 @@ Betriebsstätte zuzurechnenden Gewinne dadurch zu ermitteln, dass der Gesamtgewi
 (6) Auf Grund des blossen Einkaufs von Gütern oder Waren für das Unternehmen
 wird einer Betriebsstätte kein Gewinn zugerechnet.
 (7) Bei Anwendung der vorstehenden Absätze sind die der Betriebsstätte zuzurechnenden Gewinne jedes Jahr auf dieselbe Art zu ermitteln, es sei denn, dass ausreichende Gründe dafür bestehen, anders zu verfahren.
-(8) Dieser Artikel gilt auch für Einkünfte aus der Beteiligung an einer Personengesellschaft oder aus einer Beteiligung als stiller Gesellschafter nach österreichischem
-Recht. Er erstreckt sich auch auf Vergütungen, die ein Gesellschafter einer Personengesellschaft von der Gesellschaft für seine Tätigkeit im Dienst der Gesellschaft,
-für die Gewährung von Darlehen oder für die Überlassung von Wirtschaftsgütern
-bezieht, wenn diese Vergütungen nach dem Steuerrecht des Vertragsstaates, in dem
-die Betriebsstätte gelegen ist, den Einkünften des Gesellschafters aus dieser Betriebsstätte zugerechnet werden.
+(8) Dieser Artikel gilt auch für Einkünfte aus der Beteiligung an einer Personengesellschaft oder aus einer Beteiligung als stiller Gesellschafter nach österreichischem Recht. Er erstreckt sich auch auf Vergütungen, die ein Gesellschafter einer
+Personengesellschaft von der Gesellschaft für seine Tätigkeit im Dienst der Gesellschaft, für die Gewährung von Darlehen oder für die Überlassung von Wirtschaftsgütern bezieht, wenn diese Vergütungen nach dem Steuerrecht des Vertragsstaates,
+in dem die Betriebsstätte gelegen ist, den Einkünften des Gesellschafters aus dieser
+Betriebsstätte zugerechnet werden.
 (9) Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
 6
 
@@ -346,8 +346,7 @@ ein Unternehmen eines Vertragsstaates unmittelbar oder mittelbar an der Geschäf
 b)
 
 dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der
-Kontrolle oder am Kapital eines Unternehmens eines Vertragsstaates und
-eines Unternehmens des anderen Vertragsstaates beteiligt sind,
+Kontrolle oder am Kapital eines Unternehmens eines Vertragsstaates und eines Unternehmens des anderen Vertragsstaates beteiligt sind,
 
 und in diesen Fällen zwischen den beiden Unternehmen hinsichtlich ihrer kaufmännischen oder finanziellen Beziehungen Bedingungen vereinbart oder auferlegt werden, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese
 Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den
@@ -363,12 +362,13 @@ dem anderen Staat besteuert werden.
 
 Doppelbesteuerung
 
-(2) Diese Dividenden dürfen jedoch in dem erstgenannten Vertragsstaat, in dem die
+(2)2 Diese Dividenden dürfen jedoch in dem erstgenannten Vertragsstaat, in dem die
 die Dividenden ausschüttende Gesellschaft ihren Sitz oder Geschäftsleitung hat,
-nach dem Recht dieses Staates besteuert werden; die Steuer darf aber 15 vom
-Hundert des Bruttobetrages der Dividenden nicht übersteigen. Diese Dividenden
-sind jedoch im erstgenannten Vertragsstaat von der Steuer befreit, wenn der Empfänger eine Gesellschaft (jedoch keine Personengesellschaft) ist, die unmittelbar
-über mindestens 20 vom Hundert des Kapitals der die Dividenden zahlenden Gesellschaft verfügt.2
+nach dem Recht dieses Staates besteuert werden; die Steuer darf aber 15 vom Hundert des Bruttobetrages der Dividenden nicht übersteigen. Diese Dividenden sind
+jedoch im erstgenannten Vertragsstaat von der Steuer befreit, wenn der Empfänger
+eine Gesellschaft (jedoch keine Personengesellschaft) ist, die unmittelbar über
+mindestens 20 vom Hundert des Kapitals der die Dividenden zahlenden Gesellschaft
+verfügt.
 (3) Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
 aus Aktien, Genussaktien oder Genussscheinen, Kuxen, Gründeranteilen oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus
 sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Steuerrecht des
@@ -398,11 +398,11 @@ Staates, aus dem sie stammen, den Einkünften aus Darlehen gleichgestellt sind.
 8
 
 Fassung gemäss Art. I des Prot. vom 20. Juli 2000, von der BVers genehmigt am
-18. Juni 2001 und in Kraft getreten am 13. Sept. 2001 (AS 2003 1909 1908; BBl 2000
-5646).
+18. Juni 2001 und in Kraft getreten am 13. Sept. 2001 (AS 2003 1909 1908;
+BBl 2000 5646).
 Fassung gemäss Art. II des Prot. vom 20. Juli 2000, von der BVers genehmigt am
-18. Juni 2001 und in Kraft getreten am 13. Sept. 2001 (AS 2003 1909 1908; BBl 2000
-5646).
+18. Juni 2001 und in Kraft getreten am 13. Sept. 2001 (AS 2003 1909 1908;
+BBl 2000 5646).
 
 Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
 
@@ -440,8 +440,8 @@ Empfänger der Lizenzgebühren in dem anderen Vertragsstaat, aus dem die Lizenzg
 
 4
 
-Fassung gemäss Art. I des Prot. vom 21. März 2006, von der BVers genehmigt am 6. Okt.
-2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312).
+Fassung gemäss Art. I des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 und in Kraft seit 2. Febr. 2007 (AS 2007 1253 1251; BBl 2006 5155).
 
 9
 
@@ -471,22 +471,22 @@ Artikel 22 Absatz 3 genannten beweglichen Vermögens nur in dem Vertragsstaat
 besteuert werden, in dem dieses bewegliche Vermögen nach dem angeführten Artikel besteuert werden darf.
 (3) Gewinne aus der Veräusserung des in den Absätzen 1 und 2 nicht genannten
 Vermögens dürfen nur in dem Vertragsstaat besteuert werden, in dem der Veräusserer ansässig ist.
-(4) Bei einer natürlichen Person, die in einem Vertragsstaat ansässig war und die im
-anderen Vertragsstaat ansässig geworden ist, berührt Absatz 3 nicht das Recht des
-erstgenannten Staates, bei Anteilen an Gesellschaften nach seinen innerstaatlichen
-Rechtsvorschriften bei der Person einen Vermögenszuwachs bis zu ihrem Ansässigkeitswechsel zu besteuern, wenn diese Anteile veräussert werden oder wenn Massnahmen dieser Person zum Verlust des Besteuerungsrechtes des erstgenannten
-Staates führen. Eine Besteuerung ausschliesslich auf Grund des vorgenannten Ansässigkeitswechsels findet nicht statt. Besteuert der erstgenannte Vertragsstaat den
-Vermögenszuwachs nach dem ersten Satz dieses Absatzes, so wird der andere Staat
-bei der Ermittlung des Veräusserungsgewinns als Anschaffungskosten den Betrag zu
-Grunde legen, den der erstgenannte Staat als Erlös angenommen hat.5
+(4)5 Bei einer natürlichen Person, die in einem Vertragsstaat ansässig war und die
+im anderen Vertragsstaat ansässig geworden ist, berührt Absatz 3 nicht das Recht
+des erstgenannten Staates, bei Anteilen an Gesellschaften nach seinen innerstaatlichen Rechtsvorschriften bei der Person einen Vermögenszuwachs bis zu ihrem
+Ansässigkeitswechsel zu besteuern, wenn diese Anteile veräussert werden oder
+wenn Massnahmen dieser Person zum Verlust des Besteuerungsrechtes des erstgenannten Staates führen. Eine Besteuerung ausschliesslich auf Grund des vorgenannten Ansässigkeitswechsels findet nicht statt. Besteuert der erstgenannte
+Vertragsstaat den Vermögenszuwachs nach dem ersten Satz dieses Absatzes, so wird
+der andere Staat bei der Ermittlung des Veräusserungsgewinns als Anschaffungskosten den Betrag zu Grunde legen, den der erstgenannte Staat als Erlös angenommen
+hat.
 
 5
 
 10
 
-Fassung gemäss Art. II des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312). Siehe auch Art. IX Abs. 3
-des genannten Prot.
+Fassung gemäss Art. II des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 und in Kraft seit 2. Febr. 2007 (AS 2007 1253 1251; BBl 2006 5155). Siehe
+auch Art. IX Abs. 3 des genannten Prot.
 
 Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
 
@@ -514,8 +514,7 @@ ansässige Person für eine in dem anderen Vertragsstaat ausgeübte unselbständ
 Arbeit bezieht, nur in dem erstgenannten Staat besteuert werden, wenn
 a)
 
-der Empfänger sich in dem anderen Staat insgesamt nicht länger als 183
-Tage während des betreffenden Steuerjahres aufhält,
+der Empfänger sich in dem anderen Staat insgesamt nicht länger als 183 Tage während des betreffenden Steuerjahres aufhält,
 
 b)
 
@@ -530,12 +529,12 @@ getragen werden, die der Arbeitgeber in dem anderen Staat hat.
 (3) Ungeachtet der vorstehenden Bestimmungen dieses Artikels dürfen Vergütungen für unselbständige Arbeit, die an Bord eines Seeschiffes oder Luftfahrzeuges im
 internationalen Verkehr oder an Bord eines Schiffes, das der Binnenschifffahrt dient,
 ausgeübt wird, in dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
-(4) ...6
+(4) …6
 
 6
 
-Aufgehoben durch Art. III des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und mit Wirkung seit 2. Febr. 2007 (SR 0.672.916.312).
+Aufgehoben durch Art. III des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 und mit Wirkung seit 2. Febr. 2007 (AS 2007 1253 1251; BBl 2006 5155).
 
 11
 
@@ -572,15 +571,15 @@ Arbeit gezahlt werden, nur in diesem Staat besteuert werden.
 
 12
 
-Fassung gemäss Art. IV des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312).
+Fassung gemäss Art. IV des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 und in Kraft seit 2. Febr. 2007 (AS 2007 1253 1251; BBl 2006 5155).
 
 Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
 
 0.672.916.31
 
 Art. 19
-(1) Vergütungen, einschliesslich der Ruhegehälter, die ein Vertragsstaat für ihn
+(1) Vergütungen, einschliesslich der Ruhegehälter, die ein Vertragsstaat für ihm
 erbrachte, gegenwärtige oder frühere Dienstleistungen oder Arbeitsleistungen auszahlt, dürfen in diesem Staat besteuert werden8. Dies gilt auch dann, wenn solche
 Vergütungen von einem Land, von einem Kanton, von einer Gemeinde, einem
 Gemeindeverband oder einer anderen juristischen Person des öffentlichen Rechts
@@ -607,9 +606,6 @@ Schiffe und Luftfahrzeuge dient, dürfen nur in dem Vertragsstaat besteuert werd
 in dem sich der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
 (4) Alle anderen Vermögensteile einer in einem Vertragsstaat ansässigen Person
 dürfen nur in diesem Staat besteuert werden.
-(5) Übt ein Versicherungsunternehmen eines Vertragsstaates seine Tätigkeit in dem
-anderen Vertragsstaat durch eine dort gelegene Betriebsstätte aus, so ist das dieser
-Betriebsstätte zuzurechnende Vermögen dadurch zu ermitteln, dass das Gesamtver-
 
 8
 
@@ -622,7 +618,9 @@ am 21. Sept. 1994 und in Kraft seit 1. Mai 1995 (AS 1995 1323 1322; BBl 1994 II 
 
 Doppelbesteuerung
 
-mögen des Unternehmens im Verhältnis der Rohprämieneinnahmen dieser Betriebsstätte zu den gesamten Rohprämieneinnahmen des Unternehmens aufgeteilt wird.
+(5) Übt ein Versicherungsunternehmen eines Vertragsstaates seine Tätigkeit in dem
+anderen Vertragsstaat durch eine dort gelegene Betriebsstätte aus, so ist das dieser
+Betriebsstätte zuzurechnende Vermögen dadurch zu ermitteln, dass das Gesamtvermögen des Unternehmens im Verhältnis der Rohprämieneinnahmen dieser Betriebsstätte zu den gesamten Rohprämieneinnahmen des Unternehmens aufgeteilt wird.
 (6) Jeder der beiden Vertragsstaaten behält sich das Recht vor, bewegliches Vermögen, an dem eine Nutzniessung bestellt ist, nach seiner eigenen Gesetzgebung zu
 besteuern. Sollte sich daraus eine Doppelbesteuerung ergeben, so werden die zuständigen Behörden der beiden Vertragsstaaten gemäss Artikel 25 vorgehen.
 Art. 23
@@ -631,7 +629,7 @@ Vermögen und dürfen diese Einkünfte oder dieses Vermögen nach diesem Abkomme
 Staat, vorbehaltlich der nachfolgenden Absätze, diese Einkünfte oder dieses Vermögen von der Besteuerung aus; dieser Staat darf aber bei der Festsetzung der Steuer
 für das übrige Einkommen oder das übrige Vermögen dieser Person den Steuersatz
 anwenden, der anzuwenden wäre, wenn die betreffenden Einkünfte oder das betreffende Vermögen nicht von der Besteuerung ausgenommen wären.
-(2) Ungeachtet des Absatzes 1 darf Österreich Einkünfte im Sinne des Artikels 15
+(2)9 Ungeachtet des Absatzes 1 darf Österreich Einkünfte im Sinne des Artikels 15
 Absatz 1 sowie Einkünfte im Sinne des Artikels 19 (ausgenommen Ruhegehälter),
 die eine in Österreich ansässige Person aus ihrer in der Schweiz ausgeübten Arbeit
 aus öffentlichen Kassen der Schweiz bezieht, besteuern. Bezieht eine in Österreich
@@ -640,10 +638,10 @@ Abkommen in der Schweiz und in Österreich besteuert werden dürfen, so rechnet
 Österreich auf die vom Einkommen dieser Person zu erhebende Steuer den Betrag
 an, der der in der Schweiz gezahlten Steuer entspricht; der anzurechnende Betrag
 darf jedoch den Teil der vor der Anrechnung ermittelten Steuer nicht übersteigen,
-der auf die aus der Schweiz bezogenen Einkünfte entfällt.9
-(3) Bezieht eine in der Schweiz ansässige Person Einkünfte, die nach Artikel 1010
-in Österreich besteuert werden dürfen, so gewährt die Schweiz dieser Person auf
-Antrag eine Entlastung. Die Entlastung besteht
+der auf die aus der Schweiz bezogenen Einkünfte entfällt.
+(3) Bezieht eine in der Schweiz ansässige Person Einkünfte, die nach Artikel 1010 in
+Österreich besteuert werden dürfen, so gewährt die Schweiz dieser Person auf Antrag eine Entlastung. Die Entlastung besteht
+a)
 
 9
 10
@@ -651,11 +649,20 @@ Antrag eine Entlastung. Die Entlastung besteht
 
 14
 
-a)
-
 in der Anrechnung der nach Artikel 1011 in Österreich erhobenen Steuer auf
 die vom Einkommen dieser Person geschuldete schweizerische Steuer, wobei der anzurechnende Betrag jedoch den Teil der vor der Anrechnung ermittelten schweizerischen Steuer nicht übersteigen darf, der auf die Einkünfte,
 die in Österreich besteuert werden, entfällt, oder
+
+Fassung gemäss Art. V des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 und in Kraft seit 2. Febr. 2007 (AS 2007 1253 1251; BBl 2006 5155).
+Verweis gemäss Art. V des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 und in Kraft seit 2. Febr. 2007 (AS 2007 1253 1251; BBl 2006 5155).
+Verweis gemäss Art. V des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 und in Kraft seit 2. Febr. 2007 (AS 2007 1253 1251; BBl 2006 5155).
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
+
+0.672.916.31
 
 b)
 
@@ -665,17 +672,6 @@ c)
 
 in einer teilweisen Befreiung der betreffenden Einkünfte von der schweizerischen Steuer, mindestens aber im Abzug der in Österreich erhobenen Steuer
 vom Bruttobetrag der aus Österreich bezogenen Einkünfte.
-
-Fassung gemäss Art. V des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312).
-Verweis gemäss Art. V des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312).
-Verweis gemäss Art. V des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312).
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
-
-0.672.916.31
 
 Die Schweiz wird gemäss den Vorschriften über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung die Art
 der Entlastung bestimmen und das Verfahren ordnen.
@@ -699,15 +695,13 @@ dem erstgenannten Vertragsstaat weder einer Besteuerung noch einer damit zusamme
 als die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen
 andere ähnliche Unternehmen des erstgenannten Staates unterworfen sind oder
 unterworfen werden können.
-(4) In diesem Artikel bedeutet der Ausdruck «Besteuerung» Steuern in der Art und
+(4) In diesem Artikel bedeutet der Ausdruck «Besteuerung» Steuern jeder Art und
 Bezeichnung.
 Art. 25
 (1) Ist eine in einem Vertragsstaat ansässige Person der Auffassung, dass die Massnahmen eines Vertragsstaates oder beider Vertragsstaaten für sie zu einer Besteuerung geführt haben oder führen werden, die diesem Abkommen nicht entspricht, so
 kann sie unbeschadet der nach innerstaatlichem Recht dieser Staaten vorgesehenen
 Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaates unterbreiten, in
 dem sie ansässig ist.
-(2) Hält diese zuständige Behörde die Einwendung für begründet und ist sie selbst
-nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaates so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
 
 15
 
@@ -715,6 +709,8 @@ nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich 
 
 Doppelbesteuerung
 
+(2) Hält diese zuständige Behörde die Einwendung für begründet und ist sie selbst
+nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaates so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
 (3) Die zuständigen Behörden der Vertragsstaaten werden sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens
 entstehen, in gegenseitigem Einvernehmen zu beseitigen. Sie können auch gemeinsam darüber beraten, wie eine Doppelbesteuerung in Fällen, die in dem Abkommen
 nicht behandelt sind, vermieden werden kann.
@@ -723,41 +719,103 @@ Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
 Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung
 zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durchgeführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten
 besteht.
-Art. 26
-(1) a)12 Die zuständigen Behörden der Vertragsstaaten tauschen auf Verlangen die
-gemäss den Steuergesetzgebungen der Vertragsstaaten erhältlichen Auskünfte aus, die notwendig sind zur Durchführung dieses Abkommens sowie zusätzlich zur Durchführung des innerstaatlichen Rechts im Falle von Holdinggesellschaften, sofern unter das Abkommen fallende Steuern betroffen
-sind.
+(5)12 Hat eine Person:
+a)
+
+der zuständigen Behörde eines Vertragsstaats gemäss Absatz 1 einen Fall auf
+der Grundlage unterbreitet, dass die Massnahmen eines Vertragsstaats oder
+beider Vertragsstaaten für sie zu einer Besteuerung geführt haben, die diesem Abkommen nicht entspricht; und sind
+
 b)
 
-Amtshilfe wird auch zur Durchführung des innerstaatlichen Rechts bei Betrugsdelikten gewährt. Die Vertragsstaaten werden in ihrem innerstaatlichen
-Recht die zur Durchführung dieser Bestimmungen erforderlichen Massnahmen ergreifen.
+die zuständigen Behörden nicht in der Lage, eine einvernehmliche Lösung
+im Sinn des Absatzes 2 innerhalb von drei Jahren ab der Vorlage des Falles
+an die zuständige Behörde des anderen Vertragsstaats herbeizuführen;
 
-Jede auf diese Weise ausgetauschte Auskunft soll geheim gehalten und niemandem
-zugänglich gemacht werden, der sich nicht mit der Veranlagung, der Erhebung, der
-Rechtsprechung oder der Strafverfolgung hinsichtlich der unter dieses Abkommen
-fallenden Steuern befasst. Auskünfte, die irgendein Handels- oder Geschäfts-,
-gewerbliches oder Berufsgeheimnis oder ein Geschäftsverfahren offenbaren würden,
-dürfen nicht ausgetauscht werden. Vorbehalten bleiben die im Protokoll genannten
-Einschränkungen des Bankgeheimnisses bei Betrugsdelikten.13
-(2) Die Bestimmungen dieses Artikels dürfen auf keinen Fall dahin ausgelegt werden, dass sie einem der Vertragsstaaten die Verpflichtung auferlegen, Verwaltungsmassnahmen durchzuführen, die von seinen eigenen Vorschriften oder von seiner
-Verwaltungspraxis abweichen oder die seiner Souveränität, seiner Sicherheit, seinen
-allgemeinen Interessen oder dem Ordre public widersprechen, oder Angaben zu
-vermitteln, die nicht auf Grund seiner eigenen und auf Grund der Gesetzgebung des
-ersuchenden Staates beschafft werden können.
+so sind alle ungelösten Streitpunkte dieses Falles auf Ersuchen dieser Person einem
+Schiedsverfahren zuzuleiten. Diese ungelösten Streitpunkte dürfen jedoch dann nicht
+einem Schiedsverfahren zugeleitet werden, wenn in dieser Angelegenheit bereits
+eine Entscheidung durch ein Gericht oder ein Verwaltungsgericht eines der beiden
+Staaten ergangen ist. Sofern nicht eine von diesem Fall unmittelbar betroffene Person die den Schiedsspruch umsetzende Verständigungsregelung ablehnt, ist dieser
+Schiedsspruch für beide Vertragsstaaten bindend und ungeachtet der Fristen des
+innerstaatlichen Rechts der Vertragsstaaten umzusetzen. Die zuständigen Behörden
+der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie das Verfahren nach
+diesem Absatz durchzuführen ist.
+Die Vertragsstaaten können dem aufgrund dieses Absatzes gebildeten Schiedsgericht
+die für die Durchführung des Schiedsverfahrens erforderlichen Informationen zugänglich machen. Die Mitglieder des Schiedsgerichts unterliegen hinsichtlich dieser
+Informationen den Geheimhaltungsvorschriften von Artikel 26 Absatz 2 des Abkommens.
 
 12
-13
 
 16
 
-Siehe auch Art. IX Abs. 4 des Prot. vom 21. März 2006 (SR 0.672.916.312).
-Fassung gemäss Art. VI des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312).
+Eingefügt durch Art. I des Prot. vom 3. Sept. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 1. März 2011 (AS 2011 823 821; BBl 2010 1303).
 
 Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
 
+Art. 2613
+
 0.672.916.31
 
+Informationsaustausch
+
+(1) Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
+die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung
+des innerstaatlichen Rechts betreffend die unter das Abkommen fallenden Steuern
+voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung
+nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1
+nicht eingeschränkt.
+(2) Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates
+beschafften Informationen und dürfen nur den Personen oder Behörden (einschliesslich der Gerichte und der Verwaltungsbehörden) zugänglich gemacht werden, die
+mit der Veranlagung oder der Erhebung, der Vollstreckung oder der Strafverfolgung
+oder mit der Entscheidung von Rechtsmitteln hinsichtlich der in Absatz 1 genannten
+Steuern befasst sind. Diese Personen oder Behörden dürfen die Informationen nur
+für diese Zwecke verwenden. Sie dürfen die Informationen in einem öffentlichen
+Gerichtsverfahren oder in einer Gerichtsentscheidung offen legen. Ungeachtet der
+vorstehenden Bestimmungen kann ein Vertragsstaat die erhaltenen Informationen
+für andere Zwecke verwenden, wenn solche Informationen nach dem Recht beider
+Staaten für solche andere Zwecke verwendet werden dürfen und die zuständige
+Behörde desjenigen Staates, der die Informationen erteilt hat, dieser anderen Verwendung zustimmt.
+(3) Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vertragsstaat:
+a)
+
+Verwaltungsmassnahmen durchzuführen, die von den Gesetzen und der
+Verwaltungspraxis dieses oder des andern Vertragsstaats abweichen;
+
+b)
+
+Informationen zu erteilen, die nach den Gesetzen oder auf dem üblichen
+Verwaltungsweg dieses oder des anderen Vertragsstaats nicht beschafft werden können;
+
+c)
+
+Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbeoder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder
+deren Erteilung dem Ordre public widerspräche.
+
+(4) Ersucht ein Vertragsstaat gemäss diesem Artikel um Informationen, so nutzt der
+andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung der erbetenen Informationen, selbst wenn dieser andere Staat diese Informationen für seine eigenen steuerlichen Zwecke nicht benötigt. Die im vorhergehenden
+Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, wobei
+diese jedoch nicht so auszulegen sind, dass ein Vertragsstaat die Erteilung von
+Informationen nur deshalb ablehnen kann, weil er kein innerstaatliches steuerliches
+Interesse an solchen Informationen hat.
+
+13
+
+Fassung gemäss Art. II des Prot. vom 3. Sept. 2009, von der BVers genehmigt am
+18. Juni 2010 und in Kraft seit 1. März 2011 (AS 2011 823 821; BBl 2010 1303).
+
+17
+
+0.672.916.31
+
+Doppelbesteuerung
+
+(5) Absatz 3 ist in keinem Fall so auszulegen, als könne ein Vertragsstaat die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer
+Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder
+Treuhänder befinden oder weil sie sich auf das Eigentum an einer Person beziehen.
+Ungeachtet des Absatzes 3 oder entgegenstehender Bestimmungen des innerstaatlichen Rechts verfügen die Steuerbehörden des ersuchten Vertragsstaats über die
+Befugnis, die Offenlegung der in diesem Absatz genannten Informationen durchzusetzen.
 Art. 26a14
 (1) Die Vertragsstaaten leisten einander Amtshilfe bei der Vollstreckung von Steueransprüchen betreffend Vergütungen, die eine Person aus unselbständiger Arbeit im
 ersuchten Vertragsstaat erzielt hat, wenn die erhobenen Beträge nach den Gesetzen
@@ -791,6 +849,18 @@ Personen nach den allgemeinen Regeln des Völkerrechts oder auf Grund besonderer
 Vereinbarungen gewährt werden.
 (2) Soweit Einkünfte oder Vermögenswerte wegen der einer Person nach den allgemeinen Regeln des Völkerrechts oder auf Grund besonderer zwischenstaatlicher
 Verträge zustehenden diplomatischen oder konsularischen Vorrechte im Empfangsstaat nicht besteuert werden, steht das Besteuerungsrecht dem Entsendestaat zu.
+
+14
+
+18
+
+Eingefügt durch Art. VII des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 und in Kraft seit 2. Febr. 2007 (AS 2007 1253 1251; BBl 2006 5155).
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
+
+0.672.916.31
+
 (3) Bei Anwendung des Abkommens gelten die Angehörigen einer diplomatischen
 oder konsularischen Vertretung, die ein Vertragsstaat in dem anderen Vertragsstaat
 oder in einem dritten Staat unterhält, und ihnen nahestehende Personen als im Entsendestaat ansässig, wenn sie die Staatsangehörigkeit des Entsendestaates besitzen
@@ -799,25 +869,14 @@ ansässige Personen herangezogen werden.
 (4) Das Abkommen gilt nicht für zwischenstaatliche Organisationen, ihre Organe
 oder Beamten sowie nicht für Angehörige diplomatischer oder konsularischer Vertretungen eines dritten Staates und ihnen nahestehende Personen, die in einem Vertragsstaat anwesend sind, aber in keinem der beiden Vertragsstaaten für Zwecke der
 Steuern vom Einkommen und vom Vermögen wie dort ansässige Personen behandelt werden.
-14
-
-Eingefügt durch Art. VII des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312).
-
-17
-
-0.672.916.31
-
-Doppelbesteuerung
-
 Art. 28
 (1) Werden in einem der beiden Vertragsstaaten die Steuern von Dividenden, Zinsen oder Lizenzgebühren im Abzugswege (an der Quelle) erhoben, so wird das
 Recht zur Vornahme des Steuerabzuges durch dieses Abkommen nicht berührt.
 (2) Die im Abzugswege (an der Quelle) einbehaltene Steuer ist jedoch auf Antrag
 zu erstatten, soweit ihre Erhebung durch das Abkommen eingeschränkt wird. Anstelle einer Erstattung kann bei Lizenzgebühren auf Antrag vom Abzug der Steuer
 abgesehen werden.
-(3) Die Frist für den Antrag auf Erstattung beträgt drei Jahre nach Ablauf des
-Kalenderjahres, in dem die Dividenden, Zinsen oder Lizenzgebühren fällig geworden sind.
+(3) Die Frist für den Antrag auf Erstattung beträgt drei Jahre nach Ablauf des Kalenderjahres, in dem die Dividenden, Zinsen oder Lizenzgebühren fällig geworden
+sind.
 (4) Die Anträge müssen stets eine amtliche Bescheinigung des Staates, in dem der
 Steuerpflichtige ansässig ist, über die Erfüllung der Voraussetzungen für die unbeschränkte Steuerpflicht in diesem Staat enthalten.
 (5) Die zuständigen Behörden werden sich über die weiteren Einzelheiten des
@@ -831,22 +890,21 @@ Personen zustehen, die im erstgenannten Staat ansässig sind.
 geltenden Vorschriften von der Inanspruchnahme der Vorteile eines Doppelbesteuerungsabkommens ausgeschlossen sind, können die in diesem Abkommen vorgesehenen Entlastungen von der Steuer des anderen Vertragsstaates und die in Artikel 23
 vorgesehene Entlastung von der Steuer des Staates, in dem sie ansässig sind, nicht
 beanspruchen.
-Art. 29
-Mit dem Inkrafttreten dieses Abkommens tritt das Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der
-Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen sowie der Erbschaftssteuern vom 12. November 195315 ausser Kraft, soweit es
-sich nach seinem Abschnitt II auf die direkten Steuern bezieht. Seine diesbezüglichen Bestimmungen finden nicht mehr Anwendung auf Steuern, auf die dieses
-Abkommen nach seinem Artikel 30 anzuwenden ist.
 
-15
-
-18
-
-[AS 1954 1083, 1974 2105 Art. 12]
+19
 
 0.672.916.31
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
+Doppelbesteuerung
 
+Art. 29
+Mit dem Inkrafttreten dieses Abkommens tritt das Abkommen zwischen der
+Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung
+der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom
+Vermögen sowie der Erbschaftssteuern vom 12. November 195315 ausser Kraft,
+soweit es sich nach seinem Abschnitt II auf die direkten Steuern bezieht. Seine
+diesbezüglichen Bestimmungen finden nicht mehr Anwendung auf Steuern, auf die
+dieses Abkommen nach seinem Artikel 30 anzuwenden ist.
 Art. 30
 (1) Dieses Abkommen bedarf der Ratifikation. Die Ratifikationsurkunden sollen so
 bald wie möglich in Bern ausgetauscht werden.
@@ -866,6 +924,17 @@ Art. 31
 Dieses Abkommen bleibt in Kraft, solange es nicht von einem der Vertragsstaaten
 gekündigt wird. Jeder Vertragsstaat kann das Abkommen auf diplomatischem Wege
 schriftlich unter Einhaltung einer Frist von sechs Monaten zum Ende eines Kalenderjahres kündigen. In diesem Falle findet das Abkommen letztmals Anwendung:
+
+15
+
+20
+
+[AS 1954 1083, 1974 2105 Art. 12]
+
+0.672.916.31
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
+
 a)
 
 auf die im Abzugswege (an der Quelle) erhobenen Steuern von den Einkünften, die bis zum Ablauf des Jahres, auf dessen Ende die Kündigung ausgesprochen worden ist, zugeflossen sind;
@@ -889,7 +958,7 @@ O. Rossetti
 
 A. Twaroch
 
-19
+21
 
 0.672.916.31
 
@@ -935,7 +1004,7 @@ K. Locher
 
 A. Twaroch
 
-20
+22
 
 Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
 
@@ -947,49 +1016,179 @@ Es besteht Einvernehmen, dass Personen, die Künstler oder Sportler lediglich ve
 können nur die auf die Künstler oder Sportler entfallenden Vergütungen im Sinne
 des Artikels 17 im Auftrittsstaat besteuert werden.
 2. Zu Artikel 26
-2.1 Beide Seiten gehen davon aus, dass aufgrund von Absatz 1 Buchstabe a nur
-solche Informationen ausgetauscht werden, die im Besitz der Steuerbehörden sind
-und nicht die Durchführung von besonderen Untersuchungsmassnahmen notwendig
-machen.
-2.2 Als Holdinggesellschaften gelten in der Schweiz Gesellschaften im Sinne von
-Artikel 28 Absatz 2 des Steuerharmonisierungsgesetzes vom 14. Dezember 199017
-und in Österreich jene Gesellschaften, die den schweizerischen Holdinggesellschaften entsprechen.
-2.3 Es besteht Einvernehmen, dass der Ausdruck «Betrugsdelikt» ein betrügerisches
-Verhalten bedeutet, das nach dem Recht beider Staaten als Steuervergehen gilt und
-mit Freiheitsstrafe bedroht ist.
-2.4 Es besteht Einvernehmen, dass das Bankgeheimnis der Beschaffung von
-Urkundenbeweisen bei Banken und deren Weiterleitung an die zuständige Behörde
-des ersuchenden Staates in Fällen von Betrugsdelikten nicht entgegensteht. Eine
-Auskunftserteilung setzt aber voraus, dass zwischen dem betrügerischen Verhalten
-und der gewünschten Amtshilfemassnahme ein direkter Zusammenhang besteht und
-dass das zur Ahndung des Betrugsdelikts vorgesehene strafrechtliche Verfahren
-eingeleitet worden ist.
-2.5 Beide Seiten stimmen überein, dass die Anwendung der Bestimmungen des
-Artikels 26 Absatz 1 Buchstabe b sowie dieses Protokolls die rechtliche und tatsächliche Reziprozität voraussetzt. Es besteht ferner Einigkeit, dass die Amtshilfe im
-Sinne dieses Absatzes keine Massnahmen einschliesst, die der blossen Beweisausforschung dienen.
+
+16
+
+a)
+
+Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Mittel zur Beschaffung der Informationen ausgeschöpft hat.
+
+b)
+
+Es besteht Einvernehmen darüber, dass die in Artikel 26 vorgesehene Amtshilfe nicht Massnahmen einschliesst, die lediglich der Beweisausforschung
+dienen («fishing expeditions»).
+
+c)
+
+Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden
+Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 26 des Abkommens den Steuerbehörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
+(i) den Namen und die Adresse der in eine Überprüfung oder Untersuchung einbezogenen Person(en) und, sofern verfügbar, weitere Angaben welche die Identifikation dieser Person(en) erleichtern, wie das Geburtsdatum, den Zivilstand oder die Steuernummer;
+(ii) die Zeitperiode, für welche die Informationen verlangt werden;
+(iii) eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich der Form, in der der ersuchende Staat diese Informationen
+vom ersuchten Staat zu erhalten wünscht;
+(iv) den Steuerzweck, für den die Informationen verlangt werden;
+(v) den Namen und die Adresse des mutmasslichen Inhabers der verlangten
+Informationen.
+
+d)
+
+Es besteht im Weiteren Einvernehmen darüber, dass Artikel 26 des Abkommens die Vertragsstaaten nicht dazu verpflichtet, Informationen auf automatischer oder spontaner Basis auszutauschen.
+
+Eingefügt durch Art. VIII des Prot. vom 21. März 2006, von der BVers genehmigt am
+6. Okt. 2006 (AS 2007 1253 1251; BBl 2006 5155). Bereinigt gemäss Art. III des Prot.
+vom 3. Sept. 2009, von der BVers genehmigt am 18. Juni 2010 und in Kraft seit
+1. März 2011 (AS 2011 823 821; BBl 2010 1303).
+
+23
+
+0.672.916.31
+e)
+
+Doppelbesteuerung
+
+Es besteht Einvernehmen darüber, dass im Falle des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten bleiben,
+bevor die Informationen an den ersuchenden Staat übermittelt werden. Es
+besteht im Weiteren Einvernehmen darüber, dass diese Bestimmung dazu
+dient, dem Steuerpflichtigen ein ordnungsgemässes Verfahren zu gewähren
+und nicht bezweckt, den wirksamen Informationsaustausch zu verhindern
+oder übermässig zu verzögern.»
+
 3. Zu Artikel 26a
 Eine Massnahme zur Vereitelung der Einforderung der Steueransprüche liegt auch
 dann vor, wenn die von einer Person aus unselbständiger Arbeit erzielten Einkünfte
 nicht dafür verwendet werden, die darauf lastenden Steuern zu entrichten, obwohl
 diese Person dazu wirtschaftlich in der Lage wäre.
-
-16
-17
-
-Eingefügt durch Art. VIII des Prot. vom 21. März 2006, von der BVers genehmigt am 6.
-Okt. 2006 und in Kraft seit 2. Febr. 2007 (SR 0.672.916.312).
-SR 642.14
-
-21
-
-0.672.916.31
-
-Doppelbesteuerung
-
 4. Für die in Österreich ansässigen und unter Artikel 15 Absatz 1 fallenden Personen leistet die Schweizerische Eidgenossenschaft an das Bundesministerium für
 Finanzen jährlich eine Vergütung in Höhe von 12,5 Prozent der schweizerischen
 Steuereinnahmen aus der unselbständigen Arbeit. Sollte sich die Relation der
 Grenzgängerbewegungen zwischen den Vertragsstaaten wesentlich ändern, so wird
 die Frage eines bilateralen Steuerausgleichs verhandelt werden.
 
-22
+24
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
+
+0.672.916.31
+
+Briefwechsel
+zwischen dem Schweizerischen Bundesrat und
+der Regierung der Republik Österreich betreffend das Abkommen
+vom 30. Januar 1974 zur Vermeidung der Doppelbesteuerung
+auf dem Gebiete der Steuern vom Einkommen und vom Vermögen,
+zuletzt geändert durch das Protokoll vom 21. März 2006 und
+gemäss dem heute unterzeichneten Protokoll17
+
+Exzellenz,
+Ich beehre mich, den Empfang Ihrer Note vom heutigen Tage zu bestätigen, die wie
+folgt lautet:
+«Anlässlich der heutigen Unterzeichnung des Protokolls zu dem am 30. Januar 1974
+in Wien unterzeichneten Abkommen zwischen der Republik Österreich und der
+Schweizerischen Eidgenossenschaft zur Vermeidung der Doppelbesteuerung auf
+dem Gebiete der Steuern vom Einkommen und vom Vermögen, zuletzt geändert
+durch das Protokoll vom 21. März 2006 beehre ich mich, Ihnen im Namen der
+Regierung des Republik Österreich folgendes Verständnis vorzuschlagen:
+Es besteht Einvernehmen darüber, dass zur Auslegung des Artikels 26 neben den im
+Schlussprotokoll angeführten Grundsätzen auch die aus den Kommentaren der
+OECD in der Fassung von Juli 2008, einschliesslich der vom OECD-Sekretariat
+erstellten technischen Note von März 2009 zu Artikel 26 des OECD-Musterabkommens, die diesem Protokoll als Anhang beigefügt ist, abzuleitenden Anwendungsgrundsätze zu berücksichtigen sind.
+Ich wäre dankbar, wenn Sie mir das Einverständnis Ihrer Regierung mit dem Vorstehenden bestätigen; in diesem Fall werden diese Note und Ihre Antwortnote als
+Bestandteil des Abkommens gelten.
+
+17
+
+AS 2011 823 821; BBl 2010 1303
+
+25
+
+0.672.916.31
+
+Doppelbesteuerung
+
+Anhang
+
+Technische Note betreffend Artikel 26 Absatz 5
+des OECD-Musterabkommens
+Artikel 26 Absatz 5 des OECD-Musterabkommens sieht vor, dass das Bankgeheimnis kein Hindernis für den Informationsaustausch für steuerliche Zwecke darstellen
+darf. Artikel 26 sieht auch wichtige Sicherheitsvorkehrungen zum Schutz der Vertraulichkeit von Informationen vor, die sich auf Abgabenpflichtige beziehen.
+Der Standard verpflichtet lediglich zum Informationsaustausch auf Ersuchen. Wenn
+um Informationen ersucht wird, sind sie nur in dem Umfang auszutauschen, als sie
+zur Anwendung oder Durchsetzung des innerstaatlichen Rechts der Vertragspartner
+voraussichtlich erheblich sind. Staaten sind nicht berechtigt, sich an Streifzügen
+(«fishing expeditions») zu beteiligen oder Informationen zu verlangen, die voraussichtlich für die steuerlichen Verhältnisse eines bestimmten Abgabepflichtigen nicht
+von Bedeutung sind. Bei der Formulierung eines Ersuchens sind die zuständigen
+Behörden verhalten, die voraussichtliche Erheblichkeit der Informationen darzulegen. Es wäre beispielsweise nicht zulässig, dass ein Staat wahllos um Informationen
+über Bankkonten seiner Ansässigen bei Kreditinstituten im anderen Staat ersucht.
+Ebenso wäre es einer Steuerverwaltung selbst im Rahmen einer Prüfung des Abgabepflichtigen verwehrt, um Informationen über einen bestimmten Abgabepflichtigen
+zu ersuchen, wenn keine Gebarung oder das Anzeichen einer möglichen Gebarung
+festgestellt wurde, die auf eine Verbindung mit dem anderen Staat schliessen lässt.
+Andererseits kann beispielsweise die zuständige Behörde Informationen über einen
+bestimmten Abgabepflichtigen verlangen, wenn sich im Zuge der Festsetzung der
+Steuerschuld eines bestimmten Abgabepflichtigen der Verdacht ergibt, dass der
+Abgabepflichtige ein Bankkonto im anderen Staat unterhält. Ebenso könnte dies der
+Fall sein, wenn eine Anzahl von Abgabepflichtigen identifiziert wurde, die beispielsweise ausländische Kreditkarten von Banken im anderen Staat besitzen. Der
+ersuchende Staat hätte jedoch zuvor alle innerstaatlichen Mittel, die ihm den Zugang
+zur erbetenen Information ermöglichten, auszuschöpfen. Hinsichtlich weiterer
+Einzelheiten wird auf die Kommentare zu Artikel 26 des OECD-Musterabkommens
+und auf Artikel 5 des Musterabkommens über den Informationsaustausch hingewiesen.
+Werden Informationen ausgetauscht, so unterliegen diese strengen Geheimhaltungsvorschriften. Artikel 26 sieht ausdrücklich vor, dass die ausgetauschten Informationen geheim zu halten sind. Sie dürfen nur für die im Abkommen vorgesehenen
+Zwecke verwendet werden. Im Fall der Verletzung dieser Geheimhaltungsvorschriften sehen das Verwaltungs- und Strafrecht aller Staaten hierfür Sanktionen vor.
+Üblicher Weise wird eine unbefugte Offenbarung von steuerlich erheblichen Informationen, die von einem anderen Staat erhalten wurden, als mit Freiheitsstrafe
+bedrohtes strafrechtliches Vergehen gewertet.
+Wie aus diesen Erläuterungen, die sowohl dem Kommentar zum OECD-Musterabkommen als auch dem OECD – Handbuch über den Informationsaustausch entnommen werden können, ersichtlich ist, erscheint das Bankgeheimnis mit einem
+wirkungsvollen Informationsaustausch nicht unvereinbar. Alle Länder kennen Rege26
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Österreich
+
+0.672.916.31
+
+lungen über das Bankgeheimnis oder über die abgabenrechtliche Geheimhaltung.
+Die Erfüllung des international vereinbarten Standards des Informationsaustausches
+gebietet lediglich beschränkte Ausnahmen von den Bankgeheimnisregelungen und
+dürfte daher das Vertrauen der Bürgerinnen und Bürger in den Schutz ihrer Privatsphäre nicht untergraben.»
+Ich beehre mich, Ihnen bekannt zu geben, dass dieser Vorschlag die Billigung des
+Schweizerischen Bundesrates findet. Ihre heutige Note und meine Antwortnote sind
+somit Bestandteil des Abkommens.
+Genehmigen Sie die Versicherung meiner ausgezeichneten Hochachtung.
+
+27
+
+0.672.916.31
+
+Doppelbesteuerung
+
+Artikel IX Ziffern 2–4 des Protokolls vom 21. März 200618
+2. Dieses Protokoll tritt mit dem Austausch der Ratifikationsurkunden in Kraft und
+seine Bestimmungen finden vorbehaltlich der Ziffern 3 und 4 ab dem 1. Januar 2006
+Anwendung. Bei Personen, für die sich aufgrund dieses Protokolls eine höhere
+Gesamtsteuerbelastung als nach dem bisherigen Stand des Abkommens ergibt, findet
+dieses Protokoll ab dem 1. Januar 2007 Anwendung. Eine allfällige Korrektur erfolgt im Wege der Rückerstattung.
+3. Artikel II ist auf Ansässigkeitswechsel anzuwenden, die ab dem 1. Januar 2004
+stattgefunden haben.
+4. Artikel VI Absatz 1 Buchstabe a ist anwendbar auf Betrugsdelikte, die am oder
+nach dem 1. Januar des auf das Inkrafttreten dieses Revisionsprotokolls folgenden
+Jahres begangen werden.
+
+Artikel IV Ziffer 2 des Protokolls vom 3. September 200919
+2. Dieses Protokoll tritt am ersten Tag des dritten Monats, der dem Monat folgt, in
+dem der Austausch der Ratifikationsurkunden stattgefunden hat, in Kraft und seine
+Bestimmungen finden für Veranlagungsjahre Anwendung, die am oder nach dem
+1. Januar des Jahres beginnen, das jenem Jahr folgt, in dem das Protokoll in Kraft
+getreten ist.
+
+18
+19
+
+28
+
+AS 2007 1253 1251; BBl 2006 5155
+AS 2011 823 821; BBl 2010 1303
