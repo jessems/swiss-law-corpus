@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.122"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/66075/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/66076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12810"
 format: "pdf"
 ---
@@ -84,75 +84,77 @@ AUFNAHMEVORAUSSETZUNGEN
 
 Art. 8
 
-Aufnahmevoraussetzungen Studiengang Kindergarten/Unterstufe und Primarstufe
+Aufnahmevoraussetzungen Studiengang Kindergarten/Unterstufe und Primarstufe 7
 
-1 Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten/ Unterstufe und für die Primarstufe setzt eine
-gymnasiale Maturität, unter Vorbehalt von Absatz 2 ein von der EDK anerkanntes Lehrdiplom, den Abschluss einer
-Fachhochschule, eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der
+1 Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten / Unterstufe und für die Primarstufe setzt eine
+gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom, den Abschluss einer Fachhochschule, eine anerkannte
+Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK oder eine anerkannte
 
-EDK oder eine anerkannte Fachmaturität für das Berufsfeld Pädagogik voraus.
+Fachmaturität für das Berufsfeld Pädagogik voraus.
 2 Bewerberinnen und Bewerber, die über
 
-–
+a.
 
 eine anerkannte Fachmaturität für das Berufsfeld Gesundheit, Soziales, Kommunikation und Information
 (Angewandte Linguistik), Gestaltung und Kunst, Musik und Theater oder Angewandte Psychologie oder
 
-–
+b.
 
 ein Diplom einer dreijährigen anerkannten Diplommittelschule (DMS),
 
-–
+c.
 
 einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
 
-–
+d.
+
+eine Berufsmaturität,
+
+e.
 
 ein Diplom einer anerkannten Handelsmittelschule mit mindestens dreijähriger Berufserfahrung,
 
-–
-
-ein EDK-anerkanntes Lehrdiplom für den Kindergarten oder ein EDK-anerkanntes Fachlehrdiplom,
-
-–
+f.
 
 einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger
 Berufserfahrung verfügen,
 
 werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe zugelassen, sofern sie vor
-Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung
-als Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
+Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung als
+Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
 3 Die Aufnahme in ein Diplomerweiterungsstudium für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom
-für die Primarstufe (Bachelor-Abschluss) voraus. Für die Erweiterungsfächer Französisch, Englisch sowie Ethik und
-Religion werden auch Lehrpersonen mit einem EDK anerkannten seminaristischen Lehrdiplom für die Primarstufe
-zugelassen. 5
+für die Primarstufe (Bachelor-Abschluss) oder ein EDK-anerkanntes Fachlehrdiplom für die Primarstufe voraus. Für die
+Erweiterungsfächer Französisch, Englisch sowie Ethik und Religion werden auch Lehrpersonen mit einem EDK
+anerkannten seminaristischen Lehrdiplom für die Primarstufe zugelassen.
 
 Art. 9
 
-Aufnahmevoraussetzungen Studiengang Sekundarstufe I
+Aufnahmevoraussetzungen Studiengang Sekundarstufe I 7
 
 1 Die Aufnahme in die Ausbildung zur Lehrperson für die Sekundarstufe I setzt eine gymnasiale Maturität, ein von der
-EDK anerkanntes Lehrdiplom für die Primarstufe, den Abschluss einer Fachhochschule oder eine anerkannte
-Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK voraus.
+EDK anerkanntes Lehrdiplom für die Primarstufe, ein von der EDK anerkanntes Fachlehrdiplom für die Sekundarstufe I,
+den Abschluss einer Fachhochschule oder eine anerkannte Berufsmaturität mit einer Ergänzungsprüfung gemäss dem
+Passerellenreglement der EDK voraus.
 2 Bewerberinnen und Bewerber, die über:
 
-–
+a.
 
 eine Fachmaturität,
 
-–
+b.
 
 einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
 
-–
+c.
 
 eine Berufsmaturität,
 
-–
+d.
 
-ein EDK-anerkanntes Lehrdiplom für den Kindergarten, ein EDK anerkanntes Fachlehrdiplom oder
+ein EDK-anerkanntes Lehrdiplom für den Kindergarten, ein EDK-anerkanntes Fachlehrdiplom für die Primarstufe
+oder
 
-–
+e.
 
 einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger
 Berufserfahrung verfügen,
@@ -162,14 +164,15 @@ gemäss Art. 14 bis 18 bestehen und damit einen Allgemeinwissensstand auf gymnas
 einer Eintrittsprüfung vor Beginn des Studiums ausweisen. Der Fächerkanon und das Niveau der Eintrittsprüfung
 entsprechen demjenigen der Passerelle von der Berufsmaturität an die universitären Hochschulen.
 3 Die Aufnahme in ein Diplomerweiterungsstudium für die Sekundarstufe I setzt ein von der EDK anerkanntes
-Lehrdiplom für die Sekundarstufe I oder ein Fachlehrdiplom für die Sekundarstufe II mit Unterrichtsberechtigung für die
-Sekundarstufe I voraus. 5
+Lehrdiplom für die Sekundarstufe I, ein von der EDK anerkanntes Fachlehrdiplom für die Sekundarstufe I oder ein
+Fachlehrdiplom für die Sekundarstufe II mit Unterrichtsberechtigung für die Sekundarstufe I voraus.
 
 Art. 10
 
-Aufnahmevoraussetzungen Studiengang Schulische Heilpädagogik 6
+Aufnahmevoraussetzungen Studiengang Schulische Heilpädagogik 7
 
-Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik setzt voraus:
+1 Die Aufnahme in die Ausbildung zur Lehrperson in Schulischer Heilpädagogik setzt voraus:
+
 a.
 
 ein anerkanntes Diplom für den Unterricht in die Regelklassen der Vor- oder Volksschulstufe,
@@ -181,15 +184,37 @@ Beschäftigungsgrad an Regelklassen der Vor- oder Volksschulstufe und
 
 c.
 
-im Teilzeitstudium in der Regel ein bei Studienbeginn bestehendes Anstellungsverhältnis im heilpädagogischen
-Bereich.
+im Teilzeitstudium eine Bestätigung über ein bereits bestehendes Anstellungsverhältnis oder eine Absichtserklärung
+über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich.
+2 Bewerberinnen oder Bewerber ohne anerkanntes Diplom für den Unterricht an Regelklassen der Vor- oder
+
+Volksschulstufe werden mit Auflagen gemäss Absatz 3 zur Ausbildung als Lehrperson in Schulischer Heilpädagogik
+zugelassen, wenn sie die beiden folgenden Bedingungen erfüllen:
+a.
+
+Sie verfügen über einen Abschluss in einem verwandten Studienbereich, welcher zumindest der Bachelor-Stufe
+entspricht oder durch kantonale Behörden als gleichwertig beurteilt wird. Dazu gehören insbesondere
+entsprechende Diplome in Logopädie, Psychomotoriktherapie, Erziehungswissenschaften, Sozialpädagogik,
+Sonderpädagogik, Psychologie oder Ergotherapie sowie Bachelordiplome, die im Rahmen des Studiums zur
+Lehrperson für die Sekundarstufe I erworben wurden.
+
+b.
+
+Sie haben mindestens zwei Jahre praktische Erfahrung im verwandten Studienbereich und / oder praktische
+Unterrichtserfahrung im Umfang von jährlich mindestens 50 Prozent Beschäftigungsgrad.
+
+3 Die Zulassung von Bewerberinnen und Bewerber ohne anerkanntes Diplom für den Unterricht an Regelklassen
+erfolgt mit Auflagen. Bis zum Studienabschluss müssen Zusatzleistungen im Umfang von 30 bis 60 ECTS-Punkten
+erbracht werden, die der Befähigung zum Unterricht an Regelklassen dienen. Sie umfassen mindestens 10 Kreditpunkte
+im Bereich der Didaktiken und mindestens 10 Kreditpunkte in begleiteter Unterrichtspaxis. Die übrigen Inhalte der
+Zusatzleistungen (Allgemeine Pädagogik, Pädagogische Psychologie, Erziehungswissenschaften) werden individuell,
+sur Dossier festgelegt.
 
 Art. 11
 
 Arbeits- und Berufserfahrung
 
 Die Arbeits- und Berufserfahrung gemäss Art. 8 Absatz 2 und 9 Absatz 2 wird auf der Basis einer Vollzeitanstellung
-
 berechnet. Ausgewiesene kontinuierliche Familienarbeit wird zur Hälfte angerechnet.
 Art. 12
 
@@ -253,8 +278,8 @@ in welchen Fachbereichen eine Eintrittsprüfung zu absolvieren ist und
 c.
 
 welcher Vorbereitungskurs zu besuchen ist.
-
 3 Die Direktionskonferenz erlässt unter Einbezug der Abgeberschulen verbindliche Richtlinien über die Anerkennung
+
 der Vorleistungen in einzelnen Fachbereichen. 6
 
 Art. 16
@@ -336,7 +361,7 @@ Art. 19
 Immatrikulation an einer Teilschule
 
 1 Der Aufnahmeentscheid berechtigt grundsätzlich zur Immatrikulation an allen Teilschulen der PHZ.
-2… 6
+2 ... 6
 3 Melden sich an einer Teilschule mehr Studierende an, als dort Studienplätze zur Verfügung stehen, kann die
 Direktorin oder der Direktor auf Antrag der betroffenen Teilschule eine Zuweisung zu einer anderen Teilschule verfügen.
 Die Auswahl der umzuteilenden Studierenden erfolgt in einem zweistufigen Verfahren:
@@ -344,8 +369,8 @@ Die Auswahl der umzuteilenden Studierenden erfolgt in einem zweistufigen Verfahr
 –
 
 Alle neu eintretenden Studierenden der betroffenen Teilschule werden über die Notwendigkeit einer Umteilung
-informiert und zu einem freiwilligen Wechsel aufgefordert.
 
+informiert und zu einem freiwilligen Wechsel aufgefordert.
 –
 
 Melden sich nicht genügend Freiwillige, werden jene einer andern Teilschule zugeteilt, für die eine Umverteilung
@@ -360,7 +385,6 @@ Art. 20
 Rechtsmittel
 
 1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die
-
 Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 (VRG) 4 beim Bildungsdepartement des Kantons Luzern
 schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2 Die Beschwerdefrist beträgt 30 Tage. 5
@@ -377,9 +401,10 @@ Inkrafttreten
 2 Mit dem Inkrafttreten dieses Reglements wird das Aufnahmereglement der Pädagogischen Hochschule
 Zentralschweiz vom 13. September 2002 aufgehoben.
 
-Übergangsbestimmung für die Änderung vom 16. Dezember 2010 6
-
 Art. 22
+
+Übergangsbestimmung für die Änderung vom
+16. Dezember 2010 6
 
 Am 1. Januar 2011 bereits laufende Aufnahmeverfahren werden nach altem Recht durchgeführt.
 Endnoten
@@ -406,3 +431,7 @@ Fassung gemäss Beschluss des Konkordatsrats vom 2. April 2009, A 2009, 1245
 6
 
 Fassung gemäss Beschluss des Konkordatsrats vom 16. Dezember 2010, A 2011, 105
+
+7
+
+Fassung gemäss Beschluss des Konkordatsrats vom 10. Februar 2011, A 2011, 327; in Kraft seit 1. März 2011
