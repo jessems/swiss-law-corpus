@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20973/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/20975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -142,7 +142,6 @@ Gendarmerie
 Sûreté
 Services généraux
 Prisons
-
 3
 
 Personnel de l'Etat, classification des fonctions – A
@@ -333,7 +332,6 @@ Service archéologique
 Service cantonal des contributions
 Service de l’informatique et des télécommunications
 Université
-
 ———————
 
 Classification des fonctions du personnel de l’Etat de
@@ -1044,8 +1042,8 @@ m
 26
 26
 
-Collaborateur/trice technique EIA
 17–20
+Collaborateur/trice technique EIA
 Chef/fe de secteur EIA
 22–24
 Doyen/ne EIA
@@ -1054,11 +1052,11 @@ Haute Ecole pédagogique (HEP)
 Enseignant/e de musique instrumentale
 17–18 m
 HEP
-Formateur/trice praticien/ne HEP
-Rémunération par
+RémunéraFormateur/trice praticien/ne HEP
+tion par
 indemnité
-Doyen/ne HEP
 28–29
+Doyen/ne HEP
 Recteur/trice HEP
 29–30
 Hautes écoles spécialisées HE (HEF-TG,
@@ -1580,12 +1578,10 @@ Opérateur/trice
 16
 18–20
 22–24
-
-m
-
 15–16
 28
 
+m
 m
 
 m
@@ -1894,14 +1890,14 @@ Gestionnaire en intendance
 m
 m
 
-20
+18–21
 20
 21–22
 24
 27–31
 30–33
 
-c
+m
 c
 m
 m
