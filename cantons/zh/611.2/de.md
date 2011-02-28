@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.2"
 title: "Finanzcontrollingverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132206/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/132208/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23547"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a. der Einhaltung des Haushaltsgleichgewichts,
 b. des sparsamen und wirtschaftlichen Mitteleinsatzes,
 c. des Erhalts der kantonalen Vermögenswerte,
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 1
 
@@ -158,7 +158,7 @@ Nachtragskredit dem Kantonsrat beantragt werden.
 Nachtragskrediten, die in seine Zuständigkeit fallen, spätestens im
 Zeitpunkt des Nachtragskreditsantrages.
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 3
 
@@ -249,7 +249,7 @@ dar:
 a. die Ursachen der Verzögerung der Vorhaben,
 b. die Höhe der beantragten Kreditübertragungen,
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 5
 
@@ -334,7 +334,7 @@ mit den Richtlinien für die Erarbeitung des KEF Umlageschlüssel fest. und
 2 Die Verrechnung der übrigen intern erbrachten Leistungen regeln
 Leistungserbringer und -bezüger miteinander.
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 7
 
@@ -426,7 +426,7 @@ sing) werden als wiederkehrend, jene für Leasing mit Kaufabsicht für Leasing
 2 Im Antrag ist die Wirtschaftlichkeit der Ausgaben für Leasing
 auszuweisen.
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 9
 
@@ -521,7 +521,7 @@ c. gebundene wiederkehrende Ausgaben über jährlich Fr. 200 000,
 sofern sie zulasten eines der im Anhang 1 aufgeführten Konten des
 kantonalen Kontenplans zu verbuchen sind,
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 11
 
@@ -614,7 +614,7 @@ Zuwendungen
 Erbschaften, wenn der Kanton gesetzlicher Erbe ist.
 Dritter
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 13
 
@@ -670,9 +670,11 @@ LS 101.
 4 LS 611.
 5 Fassung gemäss RRB vom 3. November 2010 (OS 65, 804; ABl 2010, 2429). In
 Kraft seit 1. Januar 2011.
+6 Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 138; ABl 2010, 3063).
+In Kraft seit 1. März 2011.
 2
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 15
 
@@ -803,7 +805,7 @@ LS 413.21 Mittelschulgesetz
 Staatsbeiträge an ausserkantonale Mittelschulen 34
 aufgrund von Vereinbarungen gemäss § 34
 
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 17
 
@@ -817,6 +819,11 @@ LS 413.30 Gesetz über die Trägerschaft der Berufsschulen
 – Staatsbeiträge an nichtstaatliche Berufsfachschulen
 – Kostenanteile an übrige Einrichtungen
 und Veranstaltungen der Berufsschulen
+LS 413.316 Einführungsgesetz zum Bundesgesetz
+über die Berufsbildung (EG BBG)
+– Staatsbeiträge an nichtkantonalen
+Berufsfachschul- und
+Berufsmaturitätsunterricht
 LS 413.41 Gesetz über die hauswirtschaftliche Fortbildung
 – Staatsbeiträge an die hauswirtschaftliche
 Fortbildung
@@ -837,21 +844,16 @@ der Professorinnen und Professoren
 der Universität Zürich
 – Ruhegehälter der Professorinnen und
 Professoren
-LS 722.1
+SR 613.216 Verordnung über den
+Finanz- und Lastenausgleich (FiLaV)
+– Beiträge an den Ressourcenausgleich
 
 18
-
-Strassengesetz
-– Kostenanteile für den Bau von Gemeindestrassen
-– Kostenanteile für den Unterhalt
-von Gemeindestrassen
-– Kostenanteile an die Städte Zürich und
-Winterthur für den Bau und Unterhalt von
-Strassen mit überkommunaler Bedeutung
 
 §§
 2
 4 Abs. 1
+36 Abs. 1
 
 8
 
@@ -863,10 +865,7 @@ Strassen mit überkommunaler Bedeutung
 4 Abs. 3
 
 Verordnung
-
-29 Abs. 1
-30 Abs. 1
-46 und 47
+Art. 25 und 50
 
 611.2
 
@@ -874,8 +873,31 @@ Finanzcontrollingverordnung (FCV)
 Nr.
 
 Erlass
+6
 
 §§
+
+LS 700.1
+
+Planungs- und Baugesetz (PBG)
+217 Abs. 1
+– Kostenanteile für Massnahmen zur Erhaltung
+oder Pflege von Ortsbildern von kantonaler und
+regionaler Bedeutung
+
+LS 722.1
+
+Strassengesetz
+– Kostenanteile für den Bau von Gemeindestrassen
+– Kostenanteile für den Unterhalt
+von Gemeindestrassen
+– Kostenanteile an die Städte Zürich und
+Winterthur für den Bau und Unterhalt von
+Strassen mit überkommunaler Bedeutung
+
+29 Abs. 1
+30 Abs. 1
+46 und 47
 
 LS 832.01 Einführungsgesetz
 Krankenversicherungsgesetz
@@ -891,11 +913,7 @@ SR 837.0
 LS 851.1
 LS 852.2
 
-LS 855.2
-
-LS 915.3
-
-1. 1. 11 - 71
+1. 4. 11 - 72
 
 Bundesgesetz über die Familienzulagen
 in der Landwirtschaft
@@ -910,9 +928,6 @@ Gesetz über Jugendheime und Pflegekinderfürsorge
 privaten Trägern geführte Jugendheime
 – Beiträge für zürcherische Kinder und
 Jugendliche in ausserkantonalen Heimen
-Gesetz über Invalideneinrichtungen
-für Erwachsene
-– Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen
 
 Art. 21
 
@@ -923,10 +938,45 @@ Art. 92 Abs. 7bis
 7
 9b
 
+19
+
+611.2
+
+Finanzcontrollingverordnung (FCV)
+
+Nr.
+LS 855.1
+
+Erlass
+6
+
+LS 855.2
+
+LS 915.3
+
+20
+
+Pflegegesetz
+– Kostenanteile für Leistungen
+der Akut- und Übergangspflege
+– Kostenanteile für Pflegeleistungen
+von Pflegeheimen und ambulanten
+Leistungserbringern
+– Kostenanteile für nichtpflegerische
+Spitex-Leistungen
+Gesetz über Invalideneinrichtungen
+für Erwachsene
+– Beiträge an die Kosten der bewilligten Leistungen von ausserkantonalen Einrichtungen
+
+§§
+10 Abs. 3
+15 Abs. 4,
+i.V. m. 9 Abs. 4
+13 Abs. 3,
+18 Abs. 1
+
 16 Abs. 1 lit. b
 
 Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft
 – Beitrag an Betriebskosten der Hochschule
 7
-
-19
