@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "101"
 title: "Verfassung des Kantons Thurgau"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85656/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/85660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17412"
 format: "pdf"
 ---
@@ -54,6 +54,8 @@ Rückwirkung
 
 4. Dezember 1989, in Kraft gesetzt auf den 1. Januar 1990.
 
+2/2011
+
 1
 
 101
@@ -101,6 +103,8 @@ werden, als es der besondere Zweck des Abhängigkeitsverhältnisses erfordert.
 § 9
 Die Grundrechte gelten sinngemäss auch unter Privaten.
 
+2/2011
+
 Kantonsverfassung
 
 101
@@ -142,6 +146,8 @@ gebunden.
 § 16
 Der Staat haftet nach dem Gesetz für den Schaden, der durch seine
 Organe verursacht wird.
+
+2/2011
 
 Rechtsschutz
 
@@ -208,6 +214,8 @@ gemäss G vom 7. März 1991; gewährleistet durch BB am
 
 4
 
+2/2011
+
 Kantonsverfassung
 
 § 21
@@ -249,6 +257,8 @@ unterbreiten.
 Entscheidet sich das Volk für die Abberufung, finden innert drei
 Monaten Neuwahlen statt.
 
+2/2011
+
 101
 
 Mehrheitsprinzip
@@ -277,8 +287,6 @@ Volksinitiativen
 Vorschlagsrecht
 an den Bund
 
-6
-
 Kantonsverfassung
 
 § 26
@@ -302,18 +310,21 @@ Der Grosse Rat befindet über ihre Gültigkeit.
 3
 Der Grosse Rat entscheidet, ob er der Volksinitiative Folge geben will.
 Lehnt er sie ab, ist sie der Volksabstimmung zu unterbreiten.
-4
-Stellt er der Volksinitiative einen Gegenvorschlag gegenüber, ist jene
-Vorlage angenommen, für die sich die Mehrheit ausgesprochen hat. Der
-Volksinitiative und dem Gegenvorschlag kann nicht gleichzeitig zugestimmt werden.
-5
-Werden Volksinitiative und Gegenvorschlag abgelehnt, hat sich jedoch
-die Mehrheit gegen das bisherige Recht ausgesprochen, ist die Vorlage,
-welche mehr Zustimmung gefunden hat, erneut der Volksabstimmung zu
-unterbreiten.
+1)4 Stellt der Grosse Rat der Volksinitiative einen Gegenvorschlag gegenüber, können die Stimmberechtigten beiden Vorlagen zustimmen. In der
+Stichfrage können sie angeben, welcher Vorlage sie den Vorzug geben,
+falls beide angenommen werden.
+1)5 ...
 § 28
 Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die
 Bundesversammlung ausgeübt werden.
+
+1) Fassung gemäss G vom 27. Oktober 2010, in Kraft gesetzt auf den 1. März
+
+2011.
+
+6
+
+2/2011
 
 101
 
@@ -366,6 +377,8 @@ Ausstand
 2) Fassung gemäss G vom 13. August 2008, gewährleistet durch BB am 18. Januar
 
 2010, in Kraft gesetzt auf den 1. Juni 2009.
+
+2/2011
 
 7
 
@@ -433,6 +446,8 @@ gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 
 8
 
+2/2011
+
 101
 
 Kantonsverfassung
@@ -490,6 +505,8 @@ Befugnisse
 1) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember
 
 2010, in Kraft gesetzt auf den 1. Januar 2011.
+
+2/2011
 
 9
 
@@ -555,6 +572,8 @@ Spätestens nach einem Jahr treten sie ausser Kraft.
 1
 Der Regierungsrat unterbreitet den Voranschlag und führt die Staatsrechnung. Er verwaltet die Staatsfinanzen.
 
+2/2011
+
 101
 
 Kantonsverfassung
@@ -616,6 +635,8 @@ Personal
 gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 23. September 2002, in Kraft gesetzt auf den 1. Juni 2004.
 
+2/2011
+
 11
 
 101
@@ -673,6 +694,8 @@ gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 
 12
 
+2/2011
+
 101
 
 Kantonsverfassung
@@ -723,6 +746,8 @@ Aufgaben
 1) Fassung gemäss G vom 17. Juni 2009, gewährleistet durch BB am 8. Dezember
 
 2010, in Kraft gesetzt auf den 1. Januar 2011.
+
+2/2011
 
 13
 
@@ -786,6 +811,8 @@ gemäss G vom 20. Dezember 2000, gewährleistet durch BB am
 
 14
 
+2/2011
+
 101
 
 Kantonsverfassung
@@ -823,6 +850,8 @@ Vorsorge-, Fürsorge- oder Nachsorgeeinrichtungen führen.
 § 66
 Kanton und Gemeinden können innerhalb und ausserhalb des Kantons
 humanitäre Hilfe leisten.
+
+2/2011
 
 Soziale
 Sicherheit
@@ -894,6 +923,8 @@ Der Besuch öffentlicher Schulen ist für Kantonseinwohner unentgeltlich.
 Der Kanton kann Privatschulen oder Erziehungsheime unterstützen.
 Grundsatz und Bestand der öffentlichen Schule müssen gewahrt bleiben.
 
+2/2011
+
 101
 
 Kantonsverfassung
@@ -952,6 +983,8 @@ Bauwesen
 1) Fassung gemäss G vom 10. Februar 1999, gewährleistet durch BB am 28. Juni
 
 2000, in Kraft gesetzt auf den 1. Oktober 2001.
+
+2/2011
 
 17
 
@@ -1012,6 +1045,8 @@ Sie können Versorgungs- oder Kraftwerke führen.
 § 83
 Der Kanton unterhält eine Kantonalbank und eine Anstalt zur obligatorischen Versicherung der Gebäude.
 
+2/2011
+
 101
 
 Kantonsverfassung
@@ -1057,6 +1092,8 @@ Kanton und Gemeinden haben ihren Haushalt sparsam, wirtschaftlich
 und mittelfristig ausgeglichen zu führen. Die Wirtschaftslage ist angemessen zu berücksichtigen.
 2
 Für Voranschlag und Rechnung gilt der Grundsatz der Öffentlichkeit.
+
+2/2011
 
 Steuerhoheit
 
@@ -1120,6 +1157,8 @@ werden.
 2
 Eine Teilrevision kann eine einzelne Bestimmung oder mehrere zusammenhängende Bestimmungen betreffen.
 
+2/2011
+
 101
 
 Kantonsverfassung
@@ -1161,6 +1200,8 @@ die politischen Gemeinden, deren Bestand diese Verfassung gewährleistet.
 3
 Die Neuordnungen gemäss den Absätzen 1 und 2 haben innert 15 Jahren
 nach Inkrafttreten dieser Verfassung zu erfolgen.
+
+2/2011
 
 Weitergeltung
 bisherigen
@@ -1209,3 +1250,5 @@ Zeitpunkt in Kraft.
 4) SR 312.1
 
 22
+
+2/2011
