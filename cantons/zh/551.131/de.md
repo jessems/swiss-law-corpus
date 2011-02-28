@@ -3,219 +3,164 @@ jurisdiction: "ZH"
 number: "551.131"
 title: "Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121278/de"
+version: "2011-03-01"
+source: "https://zh.odat.ch/cc/551.131-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21932"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Zulagen und Entschädigungen bei der Kantonspolizei – Reglement 551.131
+Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei
 
-Reglement
-über die Zulagen und Entschädigungen
-bei der Kantonspolizei
-(vom 14. Mai 2003)1
+(vom 14. Mai 2003)[^1]
+
 Der Regierungsrat beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. 1 Soweit das Reglement keine andere Zuständigkeit vorsieht, Zuständigkeit
-werden die den Angehörigen der Kantonspolizei zu entrichtenden
-Zulagen und Entschädigungen durch das Polizeikommando schriftlich
-festgelegt.
-2 Die Regelung von besonderen, im Reglement nicht ausdrücklich
-umschriebenen Fällen erfolgt durch die Sicherheitsdirektion3.
-§ 2. 1 Dienstzulagen und Funktionszulagen haben Lohncharakter Lohncharakter
-und sind, mit Ausnahme der Funktionszulage für Stellvertretungen
-und Aushilfen, Bestandteil des versicherten Lohns.
-2 Die Dienstzulagen und die Funktionszulagen werden monatlich
-ausbezahlt. Ferienabwesenheit und der Bezug des Dienstaltersgeschenkes unterbrechen die Bezugsberechtigung nicht. Bei Dienstaussetzung wegen Krankheit, Mutterschaftsurlaub, Unfall sowie bei
-anderen unverschuldeten und unfreiwilligen Arbeitsverhinderungen
-richten sich allfällige Kürzungen nach solchen des Lohns.
+# A. Allgemeine Bestimmungen
 
-B. Dienstzulage
-§ 3. 1 Die Korpsangehörigen sowie die Aspirantinnen und Aspi- Grundsatz
-ranten erhalten als teilweisen, pauschalen Ersatz ihrer dienstlichen
-Auslagen sowie als Vergütung für Nacht-, Samstags- und Sonntagsdienst im ordentlichen Aufgabenbereich eine Dienstzulage.
-2 Mit der Dienstzulage werden keine Überzeitleistungen abgegolten.
-§ 4. Die Dienstzulage beträgt je nach Tätigkeit monatlich:
-a. Fr. 664.65
-c. Fr. 501.90
-e. Fr. 339.20
-b. Fr. 583.15
-d. Fr. 420.40
-f. Fr. 257.65
+###### § 1 Zuständigkeit
 
-1. 1. 09 - 63
+<sup>1</sup> Soweit das Reglement keine andere Zuständigkeit vorsieht, werden die den Angehörigen der Kantonspolizei zu entrichtenden Zulagen und Entschädigungen durch das Polizeikommando schriftlich festgelegt.
 
-Ansätze
+<sup>2</sup> Die Regelung von besonderen, im Reglement nicht ausdrücklich umschriebenen Fällen erfolgt durch die Sicherheitsdirektion[^2].
 
-1
+###### § 2 Lohncharakter
 
-551.131 Zulagen und Entschädigungen bei der Kantonspolizei – Reglement
-Einstufung
+<sup>1</sup> Dienstzulagen und Funktionszulagen haben Lohncharakter und sind, mit Ausnahme der Funktionszulage für Stellvertretungen und Aushilfen, Bestandteil des versicherten Lohns.
 
-§ 5. 1 Zuständig für die Einstufung in eine Zulagengruppe ist die
-Direktion. Sie kann ihre Zuständigkeit an das Polizeikommando delegieren.
-2 Das Polizeikommando weist Bezügerinnen und Bezüger einer
-Dienstzulage einer niedrigeren Zulagengruppe zu, wenn die Voraussetzungen für die höhere Zulage nicht mehr gegeben sind.
-3 Bei zeitlich beschränkter Zuweisung eines anderen Arbeitsplatzes mit niedrigerer Dienstzulage wird die bisherige, höhere Zulage für
-zwei weitere Monate ungekürzt ausgerichtet, sofern nachher der angestammte Arbeitsplatz wieder eingenommen wird.
+<sup>2</sup> Die Dienstzulagen und die Funktionszulagen werden monatlich ausbezahlt. Ferienabwesenheit und der Bezug des Dienstaltersgeschenkes unterbrechen die Bezugsberechtigung nicht. Bei Dienstaussetzung wegen Krankheit, Mutterschaftsurlaub, Unfall sowie bei anderen unverschuldeten und unfreiwilligen Arbeitsverhinderungen richten sich allfällige Kürzungen nach solchen des Lohns.
 
-C. Funktionszulage
-Voraussetzungen
+# B. Dienstzulage
 
-§ 6. 1 Angehörigen des Polizeikorps kann unter folgenden Voraussetzungen eine Funktionszulage ausgerichtet werden:4
-a. Die betreffende Person bekleidet mindestens den Grad eines
-Korporals.
-b. Ihr ist eine Aufgabe zugeteilt, für die im Stellenwertstufenplan des
-Beförderungsreglements ein höherer Dienstgrad als Wachtmeister
-vorgesehen ist.
-c. Die Beförderung in den betreffenden Dienstgrad ist nicht möglich.
-2 Bei Stellvertretungen oder Aushilfen kann vom dritten Monat der
-Aufgabenübernahme an eine Funktionszulage ausgerichtet werden.
-Die Frist beginnt bei jeder Stellvertretung oder Aushilfe neu zu laufen.
-3 Bei Stellvertretungen, die bereits bei der Stellenbewertung berücksichtigt wurden, entsteht kein Anspruch auf eine Funktionszulage.
+###### § 3 Grundsatz
 
-Höhe
-der Zulage
+<sup>1</sup> Die Korpsangehörigen sowie die Aspirantinnen und Aspiranten erhalten als teilweisen, pauschalen Ersatz ihrer dienstlichen Auslagen sowie als Vergütung für Nacht-, Samstags- und Sonntagsdienst im ordentlichen Aufgabenbereich eine Dienstzulage.
 
-§ 7. Die Funktionszulage beträgt 75% des Lohnunterschiedes
-zwischen den Erfahrungsstufenmaxima des bekleideten und des
-nächsthöheren Dienstgrades.
+<sup>2</sup> Mit der Dienstzulage werden keine Überzeitleistungen abgegolten.
 
-Beginn
-und Ende
+###### § 4 Ansätze
 
-§ 8. 1 Die Funktionszulage wird auch für die Dauer der im betreffenden Beförderungsreglement vorgesehenen Einarbeitungszeit ausgerichtet.
-2 Sie erlischt mit der Beförderung in den im Stellenwertstufenplan
-vorgesehenen Dienstgrad oder mit der Zuweisung einer anderen
-Funktion.
+Die Dienstzulage beträgt je nach Tätigkeit monatlich:
 
-Zuständigkeit
+- a. Fr. 664.65
+- c. Fr. 501.90
+- e. Fr. 339.20
+- b. Fr. 583.15
+- d. Fr. 420.40
+- f. Fr. 257.65
 
-§ 9. 1 Die Direktion ist für die Zusprechung der Funktionszulage
-zuständig.
-2 Sie kann ihre Zuständigkeit an das Polizeikommando delegieren.
+###### § 5 Einstufung
 
-2
+<sup>1</sup> Zuständig für die Einstufung in eine Zulagengruppe ist das Polizeikommando.[^3]
 
-Zulagen und Entschädigungen bei der Kantonspolizei – Reglement 551.131
+<sup>2</sup> Das Polizeikommando weist Bezügerinnen und Bezüger einer Dienstzulage einer niedrigeren Zulagengruppe zu, wenn die Voraussetzungen für die höhere Zulage nicht mehr gegeben sind.
 
-D. Entschädigung für Motorfahrzeuge
-§ 10. Landstationierte und ihnen durch Verfügung der Direktion Bezugsgleichgestellte Korpsangehörige, die ein eigenes Motorfahrzeug halten berechtigung
-und dieses jederzeit für dienstliche Zwecke zur Verfügung stellen müssen, erhalten eine jährliche Entschädigung.
-§ 11. 1 Die jährliche Entschädigung beträgt:
-Höhe der
-für einen Personenwagen
-Fr. 300.— Entschädigung
-für ein Motorrad
-Fr. 50.—
-für ein Kleinmotorrad
-Fr. 22.50
-für die Garage 80% des Nettomietzinses
-(bei Eigenheimen 80% des Nettomietwertes, höchstens aber Fr. 870.–)
-2 Die Bezügerinnen und Bezüger einer Entschädigung gemäss
-Abs. 1 erhalten den folgenden jährlichen Beitrag an die Prämie der
-Haftpflichtversicherung:
-für einen Personenwagen
-Fr. 200.—
-für ein Kleinmotorrad
-Fr. 30.—
-für ein Motorrad bis 125 ccm Zylinderinhalt
-ohne Sozius
-Fr. 40.—
-mit Sozius
-Fr. 75.—
-für ein Motorrad über 125 ccm Zylinderinhalt
-ohne Sozius
-Fr. 95.—
-mit Sozius
-Fr. 150.—
-3 Die Direktion kann den Bezug der Entschädigung gemäss Abs. 2
-weiteren Korpsangehörigen bewilligen.4
-4 Schäden an den für Dienstfahrten verwendeten Privatfahrzeugen
-werden nach den Bestimmungen der staatlichen Kaskoversicherung
-gedeckt. Ist ein Schaden im Verlauf einer polizeilichen Intervention
-entstanden, können Selbstbehalt und Bonusverlust ersetzt werden.
-5 Erstreckt sich die Bezugsberechtigung nicht auf ein ganzes Jahr,
-werden die Entschädigungen anteilmässig gekürzt. Werden die Kontrollschilder während der Dauer der Bezugsberechtigung hinterlegt,
-entfallen die Entschädigungen für das betreffende Kalenderjahr.
-§ 12. Bei Erhöhung der Verkehrsabgaben oder der Versiche- Erhöhung
-rungsprämien können die Ansätze gemäss § 11 durch die Direktion im der Ansätze
-Einvernehmen mit dem Personalamt angepasst werden.
+<sup>3</sup> Bei zeitlich beschränkter Zuweisung eines anderen Arbeitsplatzes mit niedrigerer Dienstzulage wird die bisherige, höhere Zulage für zwei weitere Monate ungekürzt ausgerichtet, sofern nachher der angestammte Arbeitsplatz wieder eingenommen wird.
 
-1. 1. 09 - 63
+# C. Funktionszulage
 
-3
+###### § 6 Voraussetzungen
 
-551.131 Zulagen und Entschädigungen bei der Kantonspolizei – Reglement
-E. Entschädigung für das Halten eines Diensthundes
-Voraussetzungen
+<sup>1</sup> Angehörigen des Polizeikorps kann unter folgenden Voraussetzungen eine Funktionszulage ausgerichtet werden:[^4]
 
-§ 13.4 Anspruch auf Entschädigung haben Angehörige des
-Polizeikorps, die im Einverständnis mit dem Polizeikommando einen
-tauglichen eigenen Diensthund halten.
+- a. Die betreffende Person bekleidet mindestens den Grad eines Korporals.
+- b. Ihr ist eine Aufgabe zugeteilt, für die im Stellenwertstufenplan des Beförderungsreglements ein höherer Dienstgrad als Wachtmeister vorgesehen ist.
+- c. Die Beförderung in den betreffenden Dienstgrad ist nicht möglich.
 
-Höhe der
-Entschädigung
+<sup>2</sup> Bei Stellvertretungen oder Aushilfen kann vom dritten Monat der Aufgabenübernahme an eine Funktionszulage ausgerichtet werden. Die Frist beginnt bei jeder Stellvertretung oder Aushilfe neu zu laufen.
 
-§ 14. 1 Die Entschädigung beträgt:
-a. die Hälfte des Kaufpreises für den Hund,
-b. pro Tag Fr. 10.30.
-2 Anspruch auf Entschädigung besteht auch während der Ferien,
-beim Bezug eines Dienstaltersgeschenks und bei Dienstaussetzung
-wegen Krankheit, Mutterschaftsurlaub, Unfall sowie bei anderen unverschuldeten und unfreiwilligen Arbeitsverhinderungen.
+<sup>3</sup> Bei Stellvertretungen, die bereits bei der Stellenbewertung berücksichtigt wurden, entsteht kein Anspruch auf eine Funktionszulage.
 
-Dienstverpflichtung
+###### § 7[^3] Höhe der Zulage
 
-§ 15. 1 Wer einen Diensthund hält und dafür eine Entschädigung
-bezieht, ist verpflichtet, an den vom Polizeikommando angeordneten
-Übungen und Prüfungen teilzunehmen.
-2 Der Diensthund ist für sämtliche Polizeieinsätze zur Verfügung zu
-stellen.
+Die Funktionszulage beträgt 75% des Lohnunterschiedes zwischen den Lohnstufen 17 der Lohnklassen des bekleideten und des nächsthöheren Dienstgrades.
 
-F. Abgeltung von Überzeit
-Überzeit im
-ordentlichen
-Aufgabenbereich
+###### § 8 Beginn und Ende
 
-§ 16. Die gemäss § 23 der Kantonspolizeiverordnung2 anfallende
-Überzeit im ordentlichen Aufgabenbereich wird pauschal durch höchstens zwölf Ruhetage pro Jahr abgegolten. Der Vollzug obliegt dem
-Polizeikommando.
+<sup>1</sup> Die Funktionszulage wird auch für die Dauer der im betreffenden Beförderungsreglement vorgesehenen Einarbeitungszeit ausgerichtet.
 
-Überzeit bei
-ausserordentlichen Einsätzen
+<sup>2</sup> Sie erlischt mit der Beförderung in den im Stellenwertstufenplan vorgesehenen Dienstgrad oder mit der Zuweisung einer anderen Funktion.
 
-§ 17. 1 Ausserordentliche Einsätze werden von der Kommandantin oder vom Kommandanten angeordnet, wenn eine polizeiliche Aufgabe mit den im Dienst stehenden Korpsangehörigen nicht bewältigt
-werden kann.
-2 Bei ausserordentlichen Einsätzen werden die Überzeitarbeit und
-die Nacht-, Samstags- und Sonntagsdienstleistungen gemäss allgemeinem Personalrecht und unabängig von der Ruhetags- und Dienstzulagenregelung abgegolten.
-3 Anrechenbar sind
-a. bei Korpsangehörigen, die dienstfrei haben, die gesamte Dauer des
-ausserordentlichen Einsatzes,
-b. bei im Dienst stehenden Korpsangehörigen die Zeit, die über die
-Regelarbeitszeit oder den Schichtdienstturnus hinaus geht.
+###### § 9[^3] Zuständigkeit
 
-4
+Zuständig für die Zusprechung der Funktionszulage ist das Polizeikommando.
 
-Zulagen und Entschädigungen bei der Kantonspolizei – Reglement 551.131
+# D. Entschädigung für Motorfahrzeuge
 
-G. Schlussbestimmungen
-§ 18. 1 Das Reglement tritt rückwirkend auf den 1. Januar 2003 in
-Kraft.
-2 Auf diesen Zeitpunkt wird das Reglement über die Zulagen und
-Entschädigungen bei der Kantonspolizei vom 11. Dezember 1974 aufgehoben.
+###### § 10[^3] Bezugsberechtigung
 
-1
+Landstationierte und ihnen durch Verfügung des Polizeikommandos gleichgestellte Korpsangehörige, die ein Motorfahrzeug jederzeit für dienstliche Zwecke zur Verfügung stellen, erhalten eine jährliche Entschädigung.
 
-OS 58, 110.
-LS 551.11.
-3 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
-seit 1. Mai 2006.
-4 Fassung gemäss RRB vom 5. November 2008 (OS 63, 600; ABl 2008, 1958). In
-Kraft seit 1. Januar 2009.
-2
+*Höhe der Entschädigung*
 
-1. 1. 09 - 63
+| § 11. <sup>1</sup>Die jährliche Entschädigung beträgt: für einen Personenwagen | Fr. 300.— |
+|---|---|
+| für ein Motorrad | Fr. 50.— |
+| für ein Kleinmotorrad für die Garage 80% des Nettomietzinses (bei Eigenheimen 80% des Nettomietwertes, höchstens <sup>2</sup>Die Bezügerinnen und Bezüger einer Entschädigung gemäss Abs. erhalten den folgenden jährlichen Beitrag an versicherung: | Fr. 22.50 aber Fr. 870.–) 1 die Prämie der Haftpflicht |
+| für einen Personenwagen | Fr. 200.— |
+| für ein Kleinmotorrad | Fr. 30.— |
+| für ein Motorrad bis 125 ccm Zylinderinhalt ohne Sozius | Fr. 40.— |
+| mit Sozius | Fr. 75.— |
+| für ein Motorrad über 125 ccm Zylinderinhalt ohne Sozius | Fr. 95.— |
+| mit Sozius | Fr. 150.— |
 
-5
+<sup>3</sup> Das Polizeikommando kann den Bezug der Entschädigung gemäss Abs. 2 weiteren Korpsangehörigen bewilligen.[^3]
+
+<sup>4</sup> Schäden an den für Dienstfahrten verwendeten Privatfahrzeugen werden nach den Bestimmungen der staatlichen Kaskoversicherung gedeckt. Ist ein Schaden im Verlauf einer polizeilichen Intervention entstanden, können Selbstbehalt und Bonusverlust ersetzt werden.
+
+<sup>5</sup> Erstreckt sich die Bezugsberechtigung nicht auf ein ganzes Jahr, werden die Entschädigungen anteilmässig gekürzt. Werden die Kontrollschilder während der Dauer der Bezugsberechtigung hinterlegt, entfallen die Entschädigungen für das betreffende Kalenderjahr.
+
+###### § 12 Erhöhung der Ansätze
+
+Bei Erhöhung der Verkehrsabgaben oder der Versicherungsprämien können die Ansätze gemäss § 11 durch die Direktion im Einvernehmen mit dem Personalamt angepasst werden.
+
+# E. Entschädigung für das Halten eines Diensthundes
+
+###### § 13[^4] Voraussetzungen
+
+Anspruch auf Entschädigung haben Angehörige des Polizeikorps, die im Einverständnis mit dem Polizeikommando einen tauglichen eigenen Diensthund halten.
+
+###### § 14 Höhe der Entschädigung
+
+<sup>1</sup> Die Entschädigung beträgt:
+
+- a. die Hälfte des Kaufpreises für den Hund,
+- b. pro Tag Fr. 10.30.
+
+<sup>2</sup> Anspruch auf Entschädigung besteht auch während der Ferien, beim Bezug eines Dienstaltersgeschenks und bei Dienstaussetzung wegen Krankheit, Mutterschaftsurlaub, Unfall sowie bei anderen unverschuldeten und unfreiwilligen Arbeitsverhinderungen.
+
+###### § 15 Dienstverpflichtung
+
+<sup>1</sup> Wer einen Diensthund hält und dafür eine Entschädigung bezieht, ist verpflichtet, an den vom Polizeikommando angeordneten Übungen und Prüfungen teilzunehmen.
+
+<sup>2</sup> Der Diensthund ist für sämtliche Polizeieinsätze zur Verfügung zu stellen.
+
+# F. Abgeltung von Überzeit
+
+###### § 16[^5]
+
+###### § 17 Überzeit bei ausserordentlichen Einsätzen
+
+<sup>1</sup> Ausserordentliche Einsätze werden von der Kommandantin oder vom Kommandanten angeordnet, wenn eine polizeiliche Aufgabe mit den im Dienst stehenden Korpsangehörigen nicht bewältigt werden kann.
+
+<sup>2</sup> Bei ausserordentlichen Einsätzen werden die Überzeitarbeit und die Nacht-, Samstags- und Sonntagsdienstleistungen gemäss allgemeinem Personalrecht[^6] und unabhängig von der Zulagenregelung gemäss §§ 3–5 abgegolten.[^3]
+
+<sup>3</sup> Anrechenbar sind
+
+- a. bei Korpsangehörigen, die dienstfrei haben, die gesamte Dauer des ausserordentlichen Einsatzes,
+- b. bei im Dienst stehenden Korpsangehörigen die Zeit, die über die Regelarbeitszeit oder den Schichtdienstturnus hinaus geht.
+
+# G. Schlussbestimmungen
+
+###### § 18
+
+<sup>1</sup> Das Reglement tritt rückwirkend auf den 1. Januar 2003 in Kraft.
+
+<sup>2</sup> Auf diesen Zeitpunkt wird das Reglement über die Zulagen und Entschädigungen bei der Kantonspolizei vom 11. Dezember 1974 aufgehoben.
+
+[^1]: OS 58, 110.
+[^2]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^3]: Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 136; ABl 2010, 3075). In Kraft seit 1. März 2011.
+[^4]: Fassung gemäss RRB vom 5. November 2008 (OS 63, 600; ABl 2008, 1958). In Kraft seit 1. Januar 2009.
+[^5]: Aufgehoben durch RRB vom 15. Dezember 2010 (OS 66, 136; ABl 2010, 3075). In Kraft seit 1. März 2011.
+[^6]: LS 177.10 ff.
