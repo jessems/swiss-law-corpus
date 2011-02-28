@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/812.1-061.html"
+version: "2011-03-01"
+source: "https://zh.odat.ch/cc/812.1-072.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -63,7 +63,7 @@ Die Kantonale Heilmittelkontrolle bewilligt die Herstellung von Arzneimitteln im
 
 ###### § 5 Berechtigung zur Anwendung
 
-Personen gemäss Art. 27 a Abs. 2 lit. a, b, d und e VAM[^8] sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
+Personen gemäss Art. 27a Abs. 2 lit. a, b, d und e VAM[^8] sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
 
 ###### § 6 Beschriftung der Arzneimittel
 
@@ -243,23 +243,11 @@ Arzneimittel sind unter der Aufsicht und Verantwortung von Ärztinnen, Ärzten, 
 
 Drogerien sind Ladengeschäfte, die Arzneimittel der Abgabekategorien D und E, Medizinprodukte, Chemikalien und weitere Drogeriewaren verkaufen.
 
-###### § 31 Befristung der Berufsausübungsbewilligung
-
-Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist im Sinne von § 26 GesG[^5] wird jeweils für zehn Jahre erteilt, jedoch längstens bis zum Erreichen des 70. Altersjahres. Nach Erreichen des 70. Altersjahres wird die Bewilligung jeweils für längstens drei Jahre erteilt.
-
-###### § 32 Führung, Vertretung und Beschäftigung unselbstständig Tätiger
-
-<sup>1</sup> Die fachlich verantwortliche Person muss während der Öffnungszeiten in der Regel in der Drogerie persönlich anwesend sein.
-
-<sup>2</sup> Ist die fachlich verantwortliche Person bis zu 14 Wochen innert zwölf Monaten abwesend, sorgt sie für eine Vertretung, die über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Drogistendiplom oder über einen eidgenössischen Fähigkeitsausweis verfügt.
-
-<sup>3</sup> Ist die fachlich verantwortliche Person mehr als 14 Wochen innert zwölf Monaten abwesend, meldet sie dies der Kantonalen Heilmittelkontrolle und bezeichnet eine neue fachlich verantwortliche Person. Die Kantonale Heilmittelkontrolle bewilligt der bezeichneten Person, die Drogerie zu führen, wenn diese über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Drogistendiplom verfügt.
-
-<sup>4</sup> Die Vertretung der fachlich verantwortlichen Person im Sinne von Abs. 2 sowie die Beschäftigung unselbstständig Tätiger, die ausschliesslich unter der unmittelbaren Aufsicht der fachlich verantwortlichen Person oder deren Vertretung arbeiten, sind nicht bewilligungspflichtig.
+§§ 31 und 32.[^15]
 
 ###### § 33 Meldepflicht
 
-<sup>1</sup> Selbstständig tätige Personen melden der Kantonalen Heilmittelkontrolle Aufnahme, Verlegung und Aufgabe der Tätigkeit sowie Namenswechsel.
+<sup>1</sup> . . .[^15]
 
 <sup>2</sup> Bei Drogerien mit Betriebsbewilligung im Sinne von § 35 lit. g GesG meldet die Person nach § 36 Abs. 1 lit. d GesG[^5] der Kantonalen Heilmittelkontrolle Eröffnung, Verlegung, Namenswechsel und Aufgabe der Drogerie sowie Mitgliederwechsel in der gesamtverantwortlichen Leitung.
 
@@ -281,7 +269,7 @@ Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist im Si
 - b. klinische Versuche der Transplantation menschlicher Organe, Gewebe oder Zellen,
 - c. Forschungsprojekte mit embryonalen Stammzellen.
 
-<sup>2</sup> Für die übrigen medizinischen Forschungsuntersuchungen ist das Patientinnen- und Patientengesetz vom 5. April 2004[^15] massgebend.
+<sup>2</sup> Für die übrigen medizinischen Forschungsuntersuchungen ist das Patientinnen- und Patientengesetz vom 5. April 2004[^16] massgebend.
 
 ###### § 36 b. Beurteilungen
 
@@ -289,7 +277,7 @@ Die Gesundheitsdirektion kann die Kantonale Ethikkommission mit der Beurteilung 
 
 ###### § 37 Wahl und Zusammensetzung
 
-<sup>1</sup> Der Regierungsrat wählt die aus sechs bis fünfzehn Mitgliedern bestehende Kantonale Ethikkommission. Ihre Zusammensetzung richtet sich nach den Bestimmungen der Verordnung über klinische Versuche mit Heilmitteln vom 17. Oktober 2001[^16].
+<sup>1</sup> Der Regierungsrat wählt die aus sechs bis fünfzehn Mitgliedern bestehende Kantonale Ethikkommission. Ihre Zusammensetzung richtet sich nach den Bestimmungen der Verordnung über klinische Versuche mit Heilmitteln vom 17. Oktober 2001[^17].
 
 <sup>2</sup> Die Kantonale Ethikkommission kann Aufgaben an nach Spitälern oder Disziplinen zusammengesetzte Unterkommissionen delegieren. Die Gesundheitsdirektion wählt die Mitglieder der Unterkommissionen auf Vorschlag der Kantonalen Ethikkommission.
 
@@ -349,7 +337,7 @@ Die Kantonale Ethikkommission erlässt für sich und ihre Unterkommissionen ein 
 
 <sup>3</sup> Die Wareninhaberin oder der Wareninhaber kann in Fällen gemäss Abs. 2 lit. e verlangen, dass ihr oder ihm für entnommene Proben eine Quittung ausgestellt wird.
 
-###### § 43 Gebühren
+###### § 43[^18] Gebühren
 
 <sup>1</sup> Die Gesundheitsdirektion erlässt eine Gebührenordnung für das Heilmittelwesen.
 
@@ -363,12 +351,11 @@ Die Kantonale Ethikkommission erlässt für sich und ihre Unterkommissionen ein 
 - f. bis Fr. 30 für einen Betäubungsmittelrezeptblock,
 - g. bis Fr. 2000 für eine Versandhandelsbewilligung,
 - h. bis Fr. 500 für eine Bewilligung zur Abgabe von Arzneimitteln ausserhalb der ständigen Geschäftsräume,
-- i. Fr. 800 für eine erstmalige Bewilligung der selbstständigen Tätigkeit als Drogistin oder Drogist und Fr. 200 für Erneuerungen,
-- j. bis Fr. 250 für Änderungen und Ergänzungen von Bewilligungen oder Registrierungen,
-- k. bis Fr. 220 pro Stunde für Inspektionen, Inspektionsvorbereitungen und -nachbearbeitungen, zusätzliche Erhebungen infolge mangelhafter Unterlagen, Untersuchungen von Warenproben, Beschlagnahmungen, Einziehungen und Entsorgungen sowie für die vorgängige Prüfung der Pläne von Detailhandelsgeschäften, zuzüglich Reisespesen, Schreibgebühren und Material,
-- l. Fr. 100 bis 300 für Bescheinigungen.
+- i. bis Fr. 250 für Änderungen und Ergänzungen von Bewilligungen oder Registrierungen,
+- j. bis Fr. 220 pro Stunde für Inspektionen, Inspektionsvorbereitungen und -nachbearbeitungen, zusätzliche Erhebungen infolge mangelhafter Unterlagen, Untersuchungen von Warenproben, Beschlagnahmungen, Einziehungen und Entsorgungen sowie für die vorgängige Prüfung der Pläne von Detailhandelsgeschäften, zuzüglich Reisespesen, Schreibgebühren und Material,
+- k. Fr. 100 bis 300 für Bescheinigungen.
 
-<sup>3</sup> Die Festsetzung der Gebühren gemäss Abs. 2 lit. a, b, c, d, e, g, h, j und l richtet sich innerhalb der jeweiligen Ansätze nach dem Zeitaufwand sowie der Bedeutung der Sache. Die Festsetzung des Stundenansatzes gemäss Abs. 2 lit. k richtet sich nach der Bedeutung der Sache.
+<sup>3</sup> Die Festsetzung der Gebühren gemäss Abs. 2 lit. a, b, c, d, e, g, h, i und k richtet sich innerhalb der jeweiligen Ansätze nach dem Zeitaufwand sowie der Bedeutung der Sache. Die Festsetzung des Stundenansatzes gemäss Abs. 2 lit. j richtet sich nach der Bedeutung der Sache.
 
 ## B. Inkrafttreten
 
@@ -390,5 +377,7 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^12]: SR 812.121.1.
 [^13]: SR 832.10.
 [^14]: SR 817.024.1.
-[^15]: LS 813.13.
-[^16]: SR 812.214.2.
+[^15]: Aufgehoben durch RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
+[^16]: LS 813.13.
+[^17]: SR 812.214.2.
+[^18]: Fassung gemäss RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
