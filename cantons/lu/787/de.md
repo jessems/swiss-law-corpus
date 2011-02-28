@@ -3,872 +3,756 @@ jurisdiction: "LU"
 number: "787"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/59232/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/59234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11210"
 format: "pdf"
 ---
 
-SRL-Nummer
-
-787
-
-Titel
-
-Verordnung über die Schiffahrt
-
-Abkürzung
-Datum
-
-11. Januar 1982
-
-Inkrafttreten
-
-1. Januar 1982
-
-Fundstelle
-
-G 1982 32
-
-Änderungen
-
-Tabelle (38KB)
-
-Rechtstext
-
-HTML
-
-PDF (158KB)
-
-Tabelle der Änderungen der Verordnung über die Schiffahrt vom 11. Januar 1982 (G 1982 32)
-Nr. der
-Änderung
-
-Ändernder Erlass
-
-Datum
-
-Kantonsblatt
-Jahrgang
-Seite
-
-Gesetzessammlung
-Jahrgang
-Seite
-
-Geänderte Stellen
-
-Art der
-Änderung
-
-1.
-2.
-3.
-
-Änderung
-Änderung
-Wasserbauverordnung
-Änderung
-Änderung
-
-19. 4. 02
-26. 9. 03
-23. 3. 04
-
-—
-—
-—
-
-G 2002 106
-G 2003 310
-G 2004 231
-
-§§ 32a, 34a
-§ 27
-§6
-
-eingefügt
-geändert
-geändert
-
-1. 12. 06
-10. 11. 09
-
-—
-—
-
-G 2006 377
-G 2009 369
-
-§§ 29, 45
-§ 16
-
-geändert
-geändert
-
-4.
-5.
-
-SRL Nr. 787
+Nr. 787
 Verordnung
-über die Schiffahrt
-vom 11. Januar 1982*
+über die Schifffahrt
+vom 18. Februar 2011* (Stand 1. März 2011)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschiffahrt vom 3. Oktober
-19751,
-auf die Verordnung des Bundesrates über die Schiffahrt auf schweizerischen Gewässern
-vom 8. November 19782,
-auf § 2 des Gesetzes über die Wasserrechte vom 2. März 18753,
-auf Antrag des Polizeidepartementes,
+gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober
+1975 1, auf Artikel 165 der Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung) vom 8. November 1978 2, auf § 2 des Gesetzes über
+die Wasserrechte vom 2. März 1875 3 sowie auf § 23 Absatz 1 des Gesetzes über den
+Natur- und Landschaftsschutz vom 18. September 1990 4,
+auf Antrag des Justiz- und Sicherheitsdepartementes,
 beschliesst:
 
-I. Gemeinsame Bestimmungen
-1. Geltungsbereich und Zuständigkeit
+I.
+
+Gemeinsame Bestimmungen
+
+1. Zweck, Geltungsbereich und Zuständigkeit
 §1
 
-Geltungsbereich
+Zweck
 
-1
+Die Verordnung regelt den Vollzug des Binnenschifffahrtsrechtes des Bundes sowie die
+Benützung der luzernischen Gewässer durch Schiffe und legt die Zuständigkeiten fest.
 
-Diese Verordnung regelt die Schiffahrt auf den Gewässern des Kantons Luzern, soweit
-nicht Bundesrecht Anwendung findet.
-2
-
-Vorbehalten bleiben ergänzende und abweichende Bestimmungen der interkantonalen
-Vereinbarungen über die Schiffahrt auf dem Vierwaldstättersee, Hallwilersee und Zugersee.
-
-* G 1982 32
+* G 2011 87
 1
 SR 747.201
 2
 SR 747.201.1
 3
-G VI 123 und Z III 347
+G VI 123 und Z III 347. § 2 des Gesetzes über die Wasserrechte vom 2. März 1875 lautet:
+«1 Die öffentlichen Gewässer bilden ein zur allgemeinen Benutzung bestimmtes Gemeingut.
+2
+Die Regelung dieser Benutzung und die Festsetzung besonderer Beschränkungen derselben stehen
+dem Regierungsrat zu.
+3
+Er erlässt zu diesem Behufe Schiffahrts- und Flussverordnungen sowie auch andere zum Schutze der
+öffentlichen Gewässer und ihrer Ufer erforderliche Anordnungen.»
+4
+SRL Nr. 709a
 
 2
-
-Nr. 787
 
 §2
+
+Nr. 787
+Geltungsbereich
+
 1
 
-Nicht schiffbare Gewässer
-
-Als nicht schiffbar gelten alle fliessenden Gewässer.
-
+Die Verordnung gilt auf den öffentlichen Gewässern des Kantons Luzern, soweit nicht
+interkantonale Vereinbarungen Anwendung finden.
 2
-Es können Ausnahmebewilligungen erteilt werden, namentlich zur Ausübung der Fischerei, zum Betrieb einer Fähre, für Fahrten der Pontoniere und nautische Anlässe, für
-Projektierung, Ausführung und Unterhalt von Wasserbauten und von Bauten und Anlagen in den Gewässern wie Stauwehre, Brücken und Leitungen sowie für den Gewässerunterhalt.
-3
 
-Das Einsetzen von Paddelbooten, Kajaks und Faltbooten auf der Reuss ab St.-KarliBrücke flussabwärts und der Kleinen Emme bedarf keiner Ausnahmebewilligung.
+Öffentliche Gewässer im Sinn dieser Verordnung sind alle stehenden oder fliessenden
+Gewässer, die sich für die Schifffahrt eignen und an denen bezüglich der Schifffahrt
+keine privaten dinglichen Rechte nachgewiesen sind.
 
 §3
 
-Zuständige Behörden
-Das Justiz- und Sicherheitsdepartement4 übt die Aufsicht über die Schiffahrt im Kanton Luzern aus.
+Zuständigkeiten
 
 1
 
+Das Justiz- und Sicherheitsdepartement übt die Aufsicht über die Schifffahrt im Kanton
+Luzern aus. Es kann Weisungen erlassen.
+
 2
 
-Soweit weder Bundesrecht noch kantonales Recht eine andere Instanz für zuständig erklären, vollzieht das Strassenverkehrsamt5 die Vorschriften über die Schiffahrt.
+Schifffahrtsbehörde ist das Strassenverkehrsamt. Dieses ist, vorbehältlich anderslautender Bestimmungen, zuständig für den Vollzug aller eidgenössischen und kantonalen
+Vorschriften über die Binnenschifffahrt.
+3
 
-2. Zulassung
+Die Luzerner Polizei sorgt für die öffentliche Sicherheit, Ruhe und Ordnung auf den
+Gewässern. Sie bewilligt die Durchführung nautischer Veranstaltungen nach Artikel 72
+der eidgenössischen Binnenschifffahrtsverordnung vom 8. November 1978 5, erteilt in
+Einzelfällen Sonderbewilligungen für Veranstaltungen auf den Gewässern und stellt
+Schiffe gemäss § 19 sicher.
+4
+
+Die Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation bewilligt Standplätze sowie Anlege- oder Gästeplätze.
+
 §4
 
-Grundsatz
+Begriffe
 
-Für jedes auf dem öffentlichen Gewässer eingesetzte immatrikulationspflichtige Schiff
-ist ein bewilligter Standplatz nachzuweisen.
+In dieser Verordnung bedeutet
+a. «Standplatz»: ein behördlich bewilligter Liegeplatz zum dauernden Stationieren von
+Schiffen,
+b. «Anlegeplatz» und «Gästeplatz»: ein behördlich bewilligter Liegeplatz zum befristeten Anlegen oder Festmachen von Schiffen,
+c. «Wasserungsstelle»: ein behördlich bewilligter Ort mit oder ohne technische Anlage
+zum Wassern oder Auswassern von Schiffen,
+d. «gewerbsmässig»: eine Dienstleistung, die regelmässig gegen Entgelt (Geld- oder
+Naturalleistung) erbracht oder öffentlich angeboten wird.
 
-§5
-1
-
-Standplätze
-Standplätze dienen dem dauernden Anlegen oder Einstellen von Schiffen.
-
-2
-
-Als Standplätze können anerkannt werden:
-a. Wasserplätze in Bootshäfen, Schiffshäusern und an Steganlagen;
-b. bestehende Einzelbojen und Bojenfelder;
-c. Lagerplätze auf Ufergrundstücken;
-d. Lagerplätze auf Binnengrundstücken für höchstens zwei Schiffe, sofern Gewähr geboten ist, dass sie nach jedem Gebrauch aus dem Wasser genommen und an einem
-geeigneten Ort abgestellt werden.
-
-4
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 3, 16 und 21 die Bezeichnung «Sicherheitsdepartement» durch «Justizund Sicherheitsdepartement» ersetzt.
 5
-Gemäss Änderung des Beschlusses über die Zuteilung und Unterstellung der Amtsstellen und Anstalten
-vom 28. Juni 1985, in Kraft seit dem 1. September 1985 (G 1985 145), wurde in den §§ 3, 6, 13, 22,
-23 und 40 die Bezeichnung «Amt für Verkehr» durch «Strassenverkehrsamt» ersetzt.
+
+SR 747.201.1 Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 787
 
-§6
-
 3
-Erteilung der Bewilligung
 
+2. Ausübung der Schifffahrt und Zulassung
+§5
+
+Ausübung der Schifffahrt
+Die Schifffahrt auf den stehenden Gewässern ist im Rahmen der eidgenössischen und
+kantonalen Vorschriften frei.
 1
 
-Für die Bewilligung von Standplätzen ist das Strassenverkehrsamt zuständig. Dieses
-holt die Vernehmlassung der Dienststelle Landwirtschaft und Wald und der Dienststelle
-Umwelt und Energie ein.6
 2
 
-Einzelbewilligungen für Wasserplätze und Lagerplätze auf Ufergrundstücken werden
-nur erteilt, wenn die Benützung einer zentralen Anlage nicht zumutbar ist und keine höherrangigen öffentlichen Interessen entgegenstehen.
+Das Befahren der Fliessgewässer mit Schiffen und Flossen ist untersagt. Für gewerbsmässige Riverrafting-Fahrten können Ausnahmen bewilligt werden.
 3
+Auf der Kleinen Emme und der Reuss ab St.-Karli-Brücke flussabwärts sind ohne
+Bewilligung erlaubt:
+a. Fahrten der Berufsfischerei,
+b. Fahrten der Pontoniere, sofern sie nicht nach der Verordnung über die militärische
+Schifffahrt vom 1. März 2006 6 einer Bewilligung bedürfen,
+c. Fahrten zum Bau und Unterhalt von Anlagen und Leitungen,
+d. motorlose Schlauchboote, Paddelboote, Strandboote und dergleichen.
 
-Die Bewilligung kann befristet und mit Auflagen und Bedingungen verbunden werden.
+§6
 
-4
+Verkehrszulassung
+Für die dauernde Verkehrszulassung eines immatrikulationspflichtigen Schiffes ist ein
+bewilligter Standplatz im Sinn dieser Verordnung nachzuweisen.
+1
 
-Vorbehalten bleibt die Bewilligung der Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation für Bauten und Anlagen gemäss § 32 Absatz 1 des Wasserbaugesetzes vom 30. Januar 19797.8
+2
+Schiffe mit ausserkantonalem oder ausländischem Standort können befristet zugelassen
+werden. Die Bewilligung wird in Form einer Vignette erteilt. Sie gilt vom Ausstellungsdatum bis maximal zum Ende des folgenden Monats und kann innerhalb eines Kalenderjahres nicht erneuert werden.
 
 §7
 
-Entzug der Bewilligung
-Die Bewilligung kann bei missbräuchlicher Benützung und mangelhaftem Unterhalt des
-Standplatzes, bei Nichtbeachten der Auflagen und Bedingungen oder wenn für den vermieteten Standplatz ein unangemessen hoher Mietzins verlangt wird, jederzeit widerrufen werden.
+Standplätze
+
+1
+
+Unter Vorbehalt der notwendigen baurechtlichen Bewilligungen und sofern keine
+überwiegenden Interessen entgegenstehen, können als Standplätze bewilligt werden:
+a. Wasserplätze in Bootshäfen, Schiffshäusern und an Steganlagen,
+b. Einzelbojen und Bojenfelder,
+c. Trockenplätze auf Ufergrundstücken,
+d. Werftbetrieben mit Kollektiv-Schiffsausweis gemäss Artikel 96a der Binnenschifffahrtsverordnung auf Binnengrundstücken höchstens 20 Trockenplätze pro Betrieb.
+2
+
+Die Schifffahrtsbehörde kann Trockenplätze auf Binnengrundstücken für höchstens
+zwei Schiffe pro Grundstück anerkennen, sofern die Halterin oder der Halter den Standort angibt und die verlangten Bestätigungen vorlegt. Schiffe mit Standplatz auf einem
+Binnengrundstück müssen nach jedem Gebrauch ausgewassert und auf dem bewilligten
+Standplatz abgestellt werden.
+
+6
+
+SR 510.755
+
+4
+
+Nr. 787
 
 §8
+
+Anlege- und Gästeplätze
+
+Bei Anlege- und Gästeplätzen ist die Dauer der Erlaubnis zum Stillliegen in der Regel
+angegeben. Unabhängig von dieser Angabe darf dasselbe Schiff im gleichen Hafen pro
+Kalenderjahr während maximal 30 Tagen auf einem Anlege- oder Gästeplatz stillliegen.
+Davon ausgenommen sind Schiffe mit einer gültigen Vignette gemäss § 6 Absatz 2.
+
+§9
+
+Wasserungsstellen
+Kleinere Schiffe wie Segeljollen, Ruderboote und dergleichen dürfen nur an dafür
+geeigneten Stellen ein- und ausgewassert werden. Die Ufer sowie die Pflanzen- und die
+Tierwelt dürfen dabei nicht beeinträchtigt werden.
+1
+
+2
+
+Die übrigen Schiffe sind an den behördlich bewilligten Stellen ein- und auszuwassern.
+
+§ 10
 
 Kennzeichnung der Schiffe
 
 1
 
-Die unter kantonaler Kontrolle stehenden Schiffe dürfen nur mit Kontrollschildern versehen eingesetzt werden. Diese sind beidseitig am Bug des Schiffes gut sichtbar anzubringen.
+Immatrikulationspflichtigen Schiffen werden Kontrollschilder zugeteilt. Diese sind
+beidseitig am Bug des Schiffes gut sichtbar anzubringen.
 2
-
-Die Kontrollschilder werden für die Gültigkeitsdauer des Schiffsausweises abgegeben;
-sie bleiben im Eigentum des Kantons und sind nicht übertragbar.
-3
 
 Beschädigte oder nicht mehr gut lesbare sowie verlorene Kontrollschilder sind vom
-Halter auf seine Kosten zu ersetzen.
-4
-Die Kontrollschilder sind unverzüglich abzuliefern, wenn die Gültigkeit des Schiffsausweises erlischt und wenn das Schiff aus dem Verkehr genommen oder veräussert
-wird.
-
-6
-Fassung gemäss Wasserbauverordnung vom 23. März 2004, in Kraft seit dem 1. April 2004
-(G 2004 231).
-7
-SRL Nr. 760
-8
-Fassung gemäss Wasserbauverordnung vom 23. März 2004, in Kraft seit dem 1. April 2004
-(G 2004 231).
-
-4
-
-Nr. 787
-
-3. Gewerbsmässige Schiffsbetriebe
-§9
-
-Wassersportschulen
-Der gewerbsmässige Betrieb von Motorschiff-Fahrschulen, Segel-, Wasserski-, Surfschulen und ähnlichen Unternehmungen ist bewilligungspflichtig.
-1
-
-2
-
-Die Bewilligung wird erteilt, wenn:
-a. der Ausbildner den Führerausweis zum Führen des entsprechenden Schiffes seit
-mindestens zwei Jahren besitzt;
-b. Gewähr für eine einwandfreie Führung der Schule geboten wird;
-c. die entsprechenden Anlagen vorhanden sind;
-d. eine genügende Haftpflichtversicherung besteht;
-e. keine höherrangigen öffentlichen Interessen, namentlich der Fischerei, der Kursschiffahrt, des Naturschutzes und des Gewässerschutzes, entgegenstehen.
-
-§ 10
-1
-
-Schiffsvermietung
-
-Der gewerbsmässige Betrieb einer Schiffsvermietung ist bewilligungspflichtig.
-
-2
-
-Die Bewilligung wird erteilt, wenn:
-a. der Bewerber über die entsprechenden Anlagen verfügt;
-b. Gewähr für eine einwandfreie Führung des Betriebes geboten wird;
-c. eine genügende Haftpflichtversicherung besteht;
-d. keine höherrangigen öffentlichen Interessen, namentlich der Fischerei, der Kursschiffahrt, des Naturschutzes und des Gewässerschutzes, entgegenstehen.
+Halter oder von der Halterin auf eigene Kosten zu ersetzen.
 
 § 11
 
-Bewilligung
-Die Bewilligung kann mit sachbezüglichen Auflagen und Bedingungen verbunden, befristet oder als widerrufbar erklärt werden.
+Nummernzuteilung
 
-4. Verschiedene Vorschriften
+Es werden folgende Nummernbereiche zugeteilt:
+a. Vierwaldstättersee:
+b. Sempachersee:
+c. Hallwilersee:
+d. Zugersee:
+e. Schiffe auf einem Binnengrundstück:
+
+LU
+LU
+LU
+LU
+LU
+
+1 bis 5 999
+6 000 bis 7 999
+8 000 bis 8 599
+8 600 bis 8 699
+10 000 und höher
+
+3. Erteilung und Entzug der Ausweise
 § 12
-
-Wassern und Anlandnehmen
-
-1
-
-Immatrikulationspflichtige Schiffe dürfen nur an den behördlich bewilligten Wasserungsstellen eingewassert und an Land genommen werden.
-2
-
-Vorbehalten bleiben im Grundbuch eingetragene Leistrechte.
-
+Erteilung
+Die Ausweise für Schiffsführerinnen und -führer sowie für Schiffe werden nach den
+Vorschriften des eidgenössischen Binnenschifffahrtsrechtes erteilt.
 § 13
 1
 
-Badezone
+Führerprüfungen
 
-Die einer Badeanlage vorgelagerte Wasserfläche ist als Badezone zu markieren.
+Die Führerprüfungen werden nach den einschlägigen eidgenössischen Vorschriften und
+interkantonalen Richtlinien durchgeführt.
 
 Nr. 787
 
 5
 
 2
-Das Setzen der Bojen erfolgt auf Anordnung des Strassenverkehrsamtes. Die Kosten
-gehen zu Lasten des Seebadeigentümers.
+
+Die theoretischen Führerprüfungen der Kategorien A und D werden elektronisch abgenommen. Für die praktische Führerprüfung finden die Richtlinien der Vereinigung kantonaler Schifffahrtsämter Anwendung.
+
+3
+
+Die Durchführung der praktischen Prüfung für Segelschiffe (Kategorie D) kann nebenamtlichen Segelexpertinnen und -experten übertragen werden.
 
 § 14
 
-Modellschiffe
-Die Verwendung von Modellschiffen ist nur innerhalb der inneren Uferzone (Art. 53
-Abs. 1 der Verordnung über die Schiffahrt auf schweizerischen Gewässern9) gestattet.
-Die Geschwindigkeit von 10 km/h darf nicht überschritten werden.
+Entzug Schiffsausweis
+
 1
 
-2
+Der Schiffsausweis kann entzogen werden, wenn die mit dessen Erteilung verbundenen
+Beschränkungen oder Auflagen missachtet werden.
 
-Hinsichtlich Gewässer- und Immissionsschutz gelten sinngemäss die bundesrechtlichen
-Bestimmungen.
+2
+Der Schiffsausweis ist zu entziehen, wenn
+a. die Voraussetzungen zur Erteilung nicht mehr bestehen,
+b. die Halterin oder der Halter der Aufforderung zur Schiffsprüfung ohne genügende
+Gründe nicht nachkommt,
+c. die Steuern oder die Gebühren für das Schiff nicht entrichtet werden.
+3
+
+Mit dem Entzug des Schiffsausweises sind auch die Kontrollschilder einzuziehen.
 
 § 15
 
-Segelbretter
-Die Verwendung von Segelbrettern, bestehend aus einem wellenbrettähnlichen
-Schwimmkörper von mehr als 2,5 m Länge mit einem am voll schwenkbaren Mast befestigten Segel (Geräte von der Art des Windsurfers), ist nur bei Tag und klarer Sicht
-gestattet.
+Entzug Schiffsführerausweis
 
-5. Sturmwarn- und Rettungsdienst
+Schiffsführerausweise werden in Anwendung der Artikel 19, 20 und 21 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober 1975 7 entzogen.
+
+4. Verschiedene Vorschriften
 § 16
 
-Auslösung der Signale
-Die Vorsichtsmeldungen und die Sturmwarnung sowie deren Beendigung werden
-durch die vom Justiz- und Sicherheitsdepartement bezeichnete Einsatzzentrale veranlasst.
+Schiffsvermietung
+Die gewerbsmässige Vermietung von Schiffen an Selbstfahrerinnen und -fahrer ist
+bewilligungspflichtig.
 1
 
 2
 
-Die Weitergabe der Meldungen an die Standorte der Blinkscheinwerfer und an die Seerettungsdienste obliegt der Luzerner Polizei.10
+Die Bewilligung wird erteilt, wenn
+a. die erforderlichen Anlagen und Einrichtungen vorhanden sind,
+b. die Vermieterin oder der Vermieter Gewähr für eine einwandfreie Betriebsführung
+bietet,
+c. eine Betriebshaftpflichtversicherung für Personen- und Sachschaden besteht,
+d. keine höherrangigen öffentlichen Interessen, namentlich der Fischerei, des Naturschutzes und des Gewässerschutzes, entgegenstehen.
 
-§ 17
+7
 
-Verhalten
-Bei Vorsichtsmeldung oder Sturmwarnung haben die Schiffsführer die erforderlichen
-Sicherheitsmassnahmen zu treffen.
-
-§ 18
-
-Aufgaben des Rettungsdienstes
-
-Der Rettungsdienst
-– überwacht bei Sturmwarnung das ihm zugewiesene Gewässer;
-– leistet gegenüber Personen, die in Seenot geraten sind, sowie bei Unfällen jeder Art
-Hilfe;
-
-9
-
-SR 747.201.1
-Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-
-10
+SR 747.201
 
 6
 
 Nr. 787
 
-–
+3
+Über die Mieterinnen und Mieter von führerscheinpflichtigen Motorschiffen ist ein
+Verzeichnis zu führen. Auf Verlangen ist den Kontrollorganen in diese Verzeichnisse
+Einsicht zu gewähren. Die Verzeichnisse sind während zweier Jahre aufzubewahren.
+4
 
-benachrichtigt die Polizei und unterstützt diese bei Suchaktionen nach ertrunkenen
-oder vermissten Personen.
+Die Bewilligung gilt nur für Schiffe, die auf den Vermieter oder die Vermieterin eingelöst und im Schiffsausweis als Mietschiffe eingetragen sind. Die Bewilligung kann entzogen werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind,
+die Vorschriften wiederholt und in grober Weise verletzt wurden oder die Auflagen
+missachtet werden.
+
+§ 17
+
+Schleppangelfischerei
+Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone
+gestattet. Für die Schifffahrt gesperrte Wasserflächen dürfen nicht befahren werden.
+
+§ 18
+
+Modellschiffe und -flugzeuge
+
+1
+
+Das Betreiben von Modellschiffen ist ausserhalb der inneren Uferzone und in Naturschutzgebieten nicht gestattet. Die Geschwindigkeit von 10 km/h darf nicht überschritten werden.
+
+2
+
+Rennmässige Veranstaltungen mit motorisierten Modellschiffen sind nicht gestattet.
+
+3
+
+Modellflugzeuge dürfen weder auf noch über einem Gewässer eingesetzt werden.
 
 § 19
 
-Mitwirkung
-Die gewerbsmässigen Schiffsvermieter und die Werften am See sind verpflichtet, unentgeltlich am Rettungsdienst mitzuwirken.
-
-§ 20
-
-Hilfsmittel
+Sicherstellung und Verwertung von Schiffen
 
 1
 
-Jeder Rettungsdienst muss über ein für seine Aufgaben geeignetes Motorschiff, über
-die zu dessen Führung notwendige Besatzung sowie über das für die Hilfeleistung
-zweckmässige Rettungsmaterial verfügen.
+Auf Kosten und Gefahr des Halters oder der Halterin oder des Eigentümers oder der
+Eigentümerin werden von der Luzerner Polizei sichergestellt:
+a. Schiffe, die widerrechtlich eingewassert wurden oder vorschriftswidrig stillliegen,
+b. Schiffe, welche die Schifffahrt behindern oder gefährden oder eine Gefahr für die
+Umwelt bilden und trotz Mahnung nicht entfernt werden.
 2
+Der Halter oder die Halterin oder der Eigentümer oder die Eigentümerin des sichergestellten Schiffes wird aufgefordert, das Schiff binnen 60 Tagen abzuholen. Sind diese
+unbekannt, ergeht die Aufforderung im Luzerner Kantonsblatt.
+3
+Wird der Aufforderung zur Abholung des Schiffes keine Folge geleistet, wird dieses
+verwertet.
+4
 
-Bei öffentlichen Landungsanlagen sowie in unmittelbarer Nähe der Reussbrücken sind
-Rettungsgeräte gut sichtbar anzubringen.
-
-§ 21
-
-Einsatzbereich
-Das Justiz- und Sicherheitsdepartement bestimmt und koordiniert den Einsatzbereich der
-Rettungsdienste.
-
-6. Amtliche Verwahrung
-§ 22
-
-Verwahrungsgründe
-
-Auf Kosten und Gefahr des Halters nimmt das Strassenverkehrsamt in Verwahrung:
-a. Schiffe, die ohne Verkehrsbewilligung im Wasser liegen;
-b. Schiffe, die ohne Bewilligung auf öffentlichem Grund liegen und trotz Mahnung
-vom Halter nicht entfernt werden oder deren Halter unbekannt oder nicht erreichbar
-sind;
-c. die Schiffahrt hindernde Schiffe, die trotz Mahnung vom Halter nicht entfernt werden.
-
-§ 23
-
-Verfahren
-
-1
-
-Der Halter wird von der Verwahrung benachrichtigt und aufgefordert, sein Schiff abzuholen. Ist der Halter unbekannt oder nicht erreichbar, ergeht die Aufforderung im
-Kantonsblatt.
-2
-
-Leistet der Halter binnen 60 Tagen seit der Aufforderung unentschuldbar keine Folge,
-wird das Schiff auf dessen Kosten so gut als möglich verwertet.
+Ein nach Abzug der Kosten verbleibender Erlös aus der Verwertung wird bei der
+Staatskasse des Kantons Luzern hinterlegt. Nach Ablauf von fünf Jahren fällt der Erlös
+an den Kanton.
 
 Nr. 787
 
 7
 
-3
-Der nach Deckung der Verfahrenskosten verbleibende Erlös wird für den Berechtigten
-bei der Staatskasse hinterlegt. Nach Ablauf von fünf Jahren fällt der Erlös an den Kanton.
-4
-Droht unmittelbar Gefahr für den Schiffsverkehr, kann das Strassenverkehrsamt ohne
-vorgängige Mitteilung an den Halter die notwendigen Massnahmen treffen.
+5. Sturmwarn- und Rettungsdienst
+§ 20
 
-7. Entzug der Ausweise
-§ 24
+Sturmwarndienst
+Die Luzerner Polizei gibt die von der zuständigen Bundesstelle veranlassten Vorsichtsmeldungen und Sturmwarnungen sowie deren Beendigung an die Standorte der Blinkscheinwerfer und an die Rettungsdienste weiter.
 
-Schiffsausweis
+§ 21
 
+Rettungsdienste
+Die Rettungsdienste
+a. überwachen bei Sturmwarnung die ihnen zugewiesenen Gewässer,
+b. leisten gegenüber Personen, die in Seenot geraten sind, sowie bei Unfällen jeder Art
+Hilfe,
+c. benachrichtigen die Luzerner Polizei und unterstützen diese bei der Suche nach
+ertrunkenen oder vermissten Personen.
 1
 
-Der Schiffsausweis kann entzogen werden, wenn die mit dem Ausweis verbundenen
-Beschränkungen oder Auflagen nicht beachtet sowie wenn der Ausweis oder die Kontrollschilder missbräuchlich verwendet werden. In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 2
-Der Schiffsausweis muss entzogen werden, wenn die Voraussetzungen zur Erteilung
-nicht mehr erfüllt sind, der Halter der Aufforderung zur Schiffskontrolle ohne entschuldbaren Grund nicht nachkommt oder die Wasserfahrzeugsteuer nicht entrichtet
-wurde.
+Die gewerbsmässigen Schiffsvermieterinnen und -vermieter und die Werften am See
+sind verpflichtet, unentgeltlich am Rettungsdienst mitzuwirken.
 3
 
-Mit dem Entzug des Schiffsausweises sind auch die Kontrollschilder einzuziehen.
+Das Justiz- und Sicherheitsdepartement bestimmt und koordiniert den Einsatzbereich
+der einzelnen Rettungsdienste.
 
-§ 25
+§ 22
 
-Führerausweis
+Rettungsmittel
+Jeder Rettungsdienst muss über ein für seine Aufgaben geeignetes Motorschiff, über
+die zu dessen Führung notwendige Besatzung sowie über das für die Hilfeleistung
+zweckmässige Rettungsmaterial verfügen.
+1
 
-Der Führerausweis wird in Anwendung der Artikel 18 ff. des Bundesgesetzes über die
-Binnenschiffahrt11 entzogen.
-
-8. Gebühren
-§ 26
-
-Gebühren
-
-Die Gebühren für Amtshandlungen im Zusammenhang mit dem Vollzug der Schifffahrtsgesetzgebung richten sich nach der Verordnung über die Gebühren der Staatsverwaltung12 und deren Ausführungsbestimmungen.
-
-11
-12
-
-SR 747.201
-SRL Nr. 681
+2
+Bei öffentlichen Landungsanlagen sowie in unmittelbarer Nähe der Reussbrücken sind
+gut sichtbar Rettungsgeräte anzubringen. Auf öffentlichem Grund sind die Gemeinden,
+bei privaten Anlagen deren Betreiberinnen und Betreiber zuständig für das Anbringen
+der Rettungsgeräte.
 
 8
 
 Nr. 787
 
 II. Besondere Bestimmungen
-1. Sempachersee
-§ 27
+1. Vierwaldstättersee
+§ 23
 
-Zulassung
+Erweiterte Uferzone
 
 1
 
-Kabinenschiffe mit über 5,5 m Länge oder Schiffe mit Wohn- und Schlafeinrichtungen
-dürfen nicht eingesetzt werden.
+Die erweiterte Uferzone erstreckt sich über den Uferabstand von 300 m hinaus
+a. in der Luzerner Seebucht westlich der Linie von der SGV-Station Seeburg
+(Koordinaten 668 850/210 900) zur SGV-Station Wagner-Museum (Koordinaten
+667 750/210 500),
+b. in der Horwer Seebucht nördlich der Linie von der Kantonsgrenze Hergiswil
+(Koordinaten 666 470/205 630) bis Hinterrüti (Koordinaten 667 240/206 160,
+kleiner Hafen).
 2
 
-Die Zahl der Schiffe mit Verbrennungsmotoren ist auf 400 begrenzt. Schiffe mit
-Verbrennungsmotoren, die auf oder am Sempachersee keinen Standplatz haben, dürfen
-nicht eingesetzt werden.
-3
+In der erweiterten Uferzone gelten die bundesrechtlichen Vorschriften über die äussere
+Uferzone.
 
-Das Strassenverkehrsamt kann für gewerbsmässig betriebene Fahrgastschiffe Ausnahmen bewilligen. Die Bewilligung kann befristet und mit Auflagen und Bedingungen
-verbunden werden.13
+§ 24
+
+Längsfahrten
+
+In der inneren Uferzone sind Längsfahrten mit Motorschiffen nur in der erweiterten
+Uferzone der Luzerner Seebucht gestattet.
+
+§ 25
+
+Segelbretter und Drachensegelbretter
+
+1
+
+Die Verwendung von Segelbrettern ist in der erweiterten Uferzone der Luzerner Seebucht untersagt.
+2
+Die Verwendung von Drachensegelbrettern ist auf dem luzernischen Gebiet mit Ausnahme der erweiterten Uferzonen der Luzerner Seebucht und der Horwer Seebucht freigegeben.
+
+§ 26
+
+Interkantonale Vereinbarung
+
+Im Übrigen gelten die Bestimmungen der Interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee vom 20. Juni 1997 8.
+
+8
+
+SRL Nr. 793
+
+Nr. 787
+
+9
+
+2. Sempachersee
+§ 27
+
+Zulassungsverbot
+Nicht zum Verkehr zugelassen werden
+a. Schiffe mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie,
+b. Schiffe mit Wohn- und Schlafeinrichtungen,
+c. Schiffe mit Verbrennungsmotoren mit einer Antriebsleistung von mehr als 70 kW,
+d. Schiffe mit Verbrennungsmotoren, welche die Emissionsgrenzwerte gemäss Ziffer
+7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993 9 nicht erfüllen,
+e. Schiffe mit Maschinenantrieb ohne Standplatz auf oder am Sempachersee,
+f. Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche
+Schwimmkörper,
+g. bewegliche Flosse mit Aufbauten.
+1
+
+2
+
+Die in Absatz 1a festgesetzte Höhe gilt nicht für Arbeitsschiffe sowie für Schiffe, die
+zur Ausübung der Berufsfischerei oder zum gewerbsmässigen Fahrschulunterricht verwendet werden.
 
 § 28
 
-Schiffe ohne Standplatz
+Beschränkung für Schiffe mit Verbrennungsmotoren
+
+Die Zahl der Schiffe mit Verbrennungsmotoren ist auf 400 begrenzt.
+
+§ 29
+
+Zulassungsbewilligung
+Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und
+ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder
+die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin oder auf eine
+einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewerbe
+mit Geschäftsübergabe.
+1
+
+2
+
+Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren, welche zahlenmässig beschränkt sind, wird mit der Zuteilung des Kontrollschildes und der Abgabe des
+Schiffsausweises erteilt.
+
+3
+
+Wird ein Schiff ausser Verkehr gesetzt und nicht innerhalb eines Jahres durch ein anderes ersetzt, verfällt die Zulassungsbewilligung.
+4
+
+Wird ein Halterwechsel nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, ist diese zu entziehen.
+
+9
+
+SR 747.201.3
+
+10
+
+§ 30
+
+Nr. 787
+Befristete Zulassung
 
 1
 
-Motorlose, immatrikulationspflichtige Schiffe ohne Standplatz auf oder am Sempachersee dürfen nur mit einer zusätzlichen Bewilligung verkehren. Diese wird in Form
-von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind.
+Motorlose, immatrikulationspflichtige Schiffe ohne Standplatz auf oder am Sempachersee können nach § 6 Absatz 2 befristet zugelassen werden.
 2
 
 Bei nautischen Veranstaltungen wird die Zulassung für motorlose Schiffe ohne Standplatz in der Veranstaltungsbewilligung geregelt.
 
-§ 2914
+§ 31
 
-Halterwechsel
+Fahren mit Wasserski und ähnlichen Geräten
 
-Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren ist bei einem Halterwechsel nicht übertragbar. Davon ausgenommen ist der Halterwechsel auf Ehegatten
-oder eingetragene Partner und innerhalb der Verwandtschaft in gerader Linie sowie
-beim Bootsgewerbe.
+1
 
-§ 30
+Die Zahl der Zugschiffe zum Wasserskifahren oder zum Fahren mit ähnlichen Geräten
+ist auf 50 begrenzt. Sie bedürfen einer Spezialbewilligung. Diese wird auf Antrag für ein
+Kalenderjahr erteilt, wenn der Motor des Schiffes eine Antriebsleistung von mindestens
+30 kW aufweist.
+2
+Das Fahren mit Wasserski und mit entsprechenden aufblasbaren und ähnlichen Geräten
+ist nur innerhalb folgender Zone (Wasserskizone) gestattet:
+a. Begrenzungslinie seeabwärts: zwischen den Fixpunkten Kirche Nottwil
+(Koordinaten 653 100/220 400) und Kirche Eich (Koordinaten 655 400/222 700),
+b. Begrenzungslinie rund 1,2 km seeaufwärts: zwischen den Fixpunkten Seite Sempach
+Ferienhaus Felber (Koordinaten 656 200/221 650) und Seite Nottwil Einmündung
+des Meienbaches (Ufervorsprung, Koordinaten 654 700/219 900),
+c. Begrenzungslinie gegen Eich und Nottwil: 300 m Uferabstand.
+3
 
-Uferzone
-Die Vorschriften über die äussere Uferzone gelten über den Uferabstand von 300 m
-hinaus ebenfalls für den Trichter von Sursee, begrenzt durch die Koordinaten
-652100/224 500 und 652 200/224700.
+Die gewerbsmässige Ausübung des Wasserski- oder Wakeboard-Sports ist untersagt.
+
+§ 32
+
+Bewilligung für Zugschiffe zum Wasserskifahren
+Die Bewilligung für Zugschiffe zum Wasserskifahren und zum Fahren mit entsprechenden aufblasbaren und ähnlichen Geräten (Bewilligung für Zugschiffe zum Wasserskifahren) wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes anzubringen sind.
 1
 
 2
-Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone
-gestattet.
 
-13
-Eingefügt durch Änderung vom 26. September 2003, in Kraft seit dem 1. November 2003
-(G 2003 310).
-14
-Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
+Personen, die bereits im vorangegangenen Kalenderjahr über eine solche Bewilligung
+verfügten und bis zum 31. März eine neue Bewilligung beantragen, haben bei der Erteilung der Bewilligungen Vorrang.
+
+3
+Die Bewilligung verfällt mit der Ausserverkehrsetzung des Schiffes. Sie kann entzogen
+werden bei Fahrten ausserhalb der erlaubten Zone oder bei Verletzung von Verkehrsregeln mit Gefährdung des Schiffsverkehrs.
 
 Nr. 787
 
-§ 31
+§ 33
 
-9
+11
+Warteliste
+
+1
+
+Das Strassenverkehrsamt führt für die Zulassung von Schiffen mit Verbrennungsmotoren sowie die Bewilligung für Zugschiffe zum Wasserskifahren eine Warteliste.
+2
+
+Für die Erteilung von Bewilligungen ist grundsätzlich die Reihenfolge der Anmeldungen massgebend. Personen mit Wohnsitz im Kanton Luzern haben bei der Vergabe frei
+werdender Plätze Vorrang.
+
+3
+
+Die Bewilligungszusicherung verfällt, wenn innert sechs Monaten kein Schiff immatrikuliert wird.
+
+§ 34
+
 Höchstgeschwindigkeit
 
 Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 40 km/h.
 
-§ 32
-
-Wasserskifahren
-
-1
-
-Die Zahl der Zugschiffe zum Wasserskifahren ist auf 50 begrenzt. Sie bedürfen einer
-Spezialbewilligung.
-2
-
-Das Wasserskifahren ist nur innerhalb folgender Grenzen gestattet:
-Begrenzungslinie seeabwärts: zwischen den Fixpunkten Kirche Nottwil (Koordinaten 653 100/220 400) und Kirche Eich (Koordinaten 655400/222700);
-– Begrenzungslinie ca. 1,2 km seeaufwärts: zwischen den Fixpunkten Seite Sempach,
-Ferienhaus Felber (Koordinaten 656 200/221650) und Seite Nottwil, Einmündung
-des Meienbaches (Ufervorsprung, Koordinaten 654 700/219 900);
-– Begrenzungslinie gegen Eich und Nottwil: 300 m Uferabstand.
-–
-
-§ 32a15
-
-Drachensegeln
-
-Das Drachensegeln ist auf dem Sempachersee freigegeben, ausgenommen im Trichter
-von Sursee.
-
-2. Vierwaldstättersee
-§ 33
-
-Uferzone
-
-1
-
-Die Vorschriften über die äussere Uferzone gelten über den Uferabstand von 300 m
-hinaus für folgende Gebiete:
-a. in der Luzerner Seebucht westlich der Linie von der SGV-Station Seeburg (Koordinaten 668 850/210 900) bis zur SGV-Station Wagner-Museum (Koordinaten
-667 750/210 500);
-b. in der Horwer Seebucht nördlich der Linie Widenbach (Koordinaten
-666 180/206 240) bis Steinbruch (Koordinaten 667240/206160).
-2
-
-Längsfahrten in der inneren Uferzone sind gestattet.
-
-§ 34
-
-Sperrzone für Segelbretter
-
-Die Verwendung von Segelbrettern ist in der Luzerner Seebucht westlich der Linie von
-der SGV-Station Seeburg (Koordinaten 668 850/210 900) bis zur SGV-Station WagnerMuseum (Koordinaten 667 750/210 500) untersagt.
-
-15
-
-Eingefügt durch Änderung vom 19. April 2002, in Kraft seit dem 1. Mai 2002 (G 2002 106).
-
-10
-
-§ 34a16
-
-Nr. 787
-Drachensegeln
-
-Das Drachensegeln ist auf dem luzernischen Gebiet freigegeben, ausgenommen
-a. in der Luzerner Seebucht nördlich der Linie von der SGV-Station Seeburg (Koordinaten 668 850/210 900) bis zur SGV-Station Wagner-Museum (Koordinaten
-667 750/210 500);
-b. in der Horwer Seebucht nördlich der Linie Widenbach (Koordinaten
-666180/206 240) bis Rüti (Koordinaten 667 240/206 160).
-
+3. Hallwilersee
 § 35
 
-Schiffe ohne Standplatz
+Zulassungsverbot
 
 1
 
-Immatrikulationspflichtige Schiffe, die keinen Standplatz im Kanton Luzern haben,
-dürfen nur mit einer zusätzlichen Bewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind.
+Nicht zum Verkehr zugelassen werden
+a. Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie,
+b. Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote sowie ähnliche
+Schwimmkörper,
+c. bewegliche Flosse mit Aufbauten.
 2
-
-Schiffe der Uferkantone, die für den Vierwaldstättersee zugelassen sind, benötigen
-keine zusätzliche Bewilligung.
+Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und Schiffe für Forschungszwecke sowie für schwimmende Geräte für
+Arbeiten auf dem Wasser.
 3
-Bei nautischen Veranstaltungen wird die Zulassung ausserkantonaler Schiffe in der
-Veranstaltungsbewilligung geregelt.
+Das Strassenverkehrsamt kann bei Vorliegen triftiger Gründe für die Berufsfischer
+Ausnahmen von den Höchstmassen bewilligen.
 
 § 36
 
-Interkantonale Vereinbarung
-
-Im übrigen gelten die Bestimmungen der Interkantonalen Vereinbarung.
-
-3. Zugersee
-§ 37
-
-Schleppangelfischerei
-
-Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet.
-
-§ 38
-
-Schiffe ohne Standplatz
-
-Es findet sinngemäss § 35 Anwendung.
-
-§ 39
-
-Interkantonale Vereinbarung
-Im übrigen gelten die Bestimmungen der Interkantonalen Vereinbarung.
-
-16
-
-Eingefügt durch Änderung vom 19. April 2002, in Kraft seit dem 1. Mai 2002 (G 2002 106).
-
-Nr. 787
-
-11
-
-4. Hallwilersee
-§ 40
-
-Zulassungsverbot
-Nicht zum Verkehr zugelassen werden:
-a. Schiffe von mehr als 7,5 m Länge oder mehr als 2,5 m Breite oder mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie;
-b. Amphibienfahrzeuge, Wasserflugzeuge, Luftkissen-, Tragflügel- und Unterseeboote
-sowie ähnliche Schwimmkörper;
-c. bewegliche Flosse mit Aufbauten.
-1
-
-2
-Die Höchstmasse gemäss Absatz 1a gelten nicht für Güterschiffe, Schiffe der öffentlichen Dienste und für Forschungszwecke und schwimmende Geräte für Arbeiten auf dem
-Wasser.
-3
-
-Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die Berufsfischer
-Ausnahmen von diesen Höchstmassen bewilligen.
-
-§ 41
-
-Zahlenmässige Beschränkung
-Die Zahl der Schiffe mit Verbrennungsmotoren und der Segelschiffe wird wie folgt
+Beschränkung der Schiffszahl
+Die Zahl der Schiffe mit Verbrennungsmotoren sowie der Segelschiffe wird wie folgt
 begrenzt:
-a. Schiffe mit Standplatz auf oder am See: 120 Schiffe mit Verbrennungsmotoren, 180
-Segelschiffe;
+a. Schiffe mit bewilligtem Standplatz auf oder am See: 120 Schiffe mit Verbrennungsmotoren, 180 Segelschiffe,
 b. Schiffe ohne Standplatz auf oder am See: 20 in der Schweiz immatrikulierte Segelschiffe ohne Motor.
 1
 
-2
-
-Die zahlenmässige Beschränkung gilt nicht für:
-a. motorlose Segelschiffe ohne Standplatz auf oder am See, die an einer Regatta teilnehmen;
-b. Schiffe der Bootsbauer und der gewerbsmässigen Händler, die einen Kollektivausweis besitzen;
-c. Schiffe der Berufsfischer sowie Schiffe für Forschungszwecke und für öffentliche
-Dienste;
-d. Ruderboote.
-
-§ 42
-
-Saisonbewilligungen
-
-Motorlose Segelschiffe ohne Standplatz auf oder am See dürfen nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste
-Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab 1.
-August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben.
-
 12
 
-§ 43
-
 Nr. 787
-Warteliste
-
-Das Strassenverkehrsamt des Kantons Aargau führt nach Ausschöpfung der Kontingente
-eine Warteliste. Für die Erteilung der Bewilligung ist die Reihenfolge der Anmeldungen
-massgebend. Eine Bewilligungszusicherung verfällt, wenn der an die Reihe kommende
-Gesuchsteller nicht innert sechs Monaten ein Schiff immatrikuliert.
-
-§ 44
-
-Zuteilung der Kennzeichen
-Es werden folgende Kennzeichen zugeteilt:
-– LU 8000–8199 Schiffe mit Maschinenantrieb,
-– LU 8200–8449 Segelschiffe,
-– LU 8450–8549 Ruderboote,
-– LU 8550–8599 übrige Schiffe und Schiffe ohne Standplatz auf oder am See.
-
-§ 45
-
-Zulassungsbewilligung
-Wird ein Schiff ausser Verkehr gesetzt und innert eines Jahres nicht durch ein anderes
-ersetzt, verfällt die Zulassungsbewilligung.
-1
 
 2
+Die Beschränkung gilt nicht für
+a. motorlose Segelschiffe ohne Standplatz auf oder am See, die an einer Regatta teilnehmen,
+b. Schiffe der Bootsbauer und der gewerbsmässigen Händler, die einen Kollektivausweis besitzen,
+c. Schiffe der Berufsfischer sowie Schiffe für Forschungszwecke und für öffentliche
+Dienste,
+d. Ruderboote.
 
-Die Zulassungsbewilligung ist bei einem Halterwechsel nicht übertragbar. Davon ausgenommen ist der Halterwechsel auf Ehegatten oder eingetragene Partner und innerhalb
-der Verwandtschaft in gerader Linie sowie beim Bootsgewerbe.17
-3
+§ 37
 
-Wird ein Halterwechsel gemäss Artikel 97 Absatz 3 der bundesrätlichen Verordnung
-vom 8. November 1978 über die Schiffahrt auf schweizerischen Gewässern18 nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, ist diese zu
-entziehen.
-
-§ 46
-
-Verkehrsbeschränkungen
+Zulassungsbewilligung
 
 1
 
-Schiffe mit Verbrennungsmotoren dürfen bei Nacht nicht verkehren. Das Nachtfahrverbot gilt nicht für Berufsfischer im Berufseinsatz.
+Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und
+ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder
+die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin oder auf eine
+einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewerbe
+mit Geschäftsübergabe.
+2
+
+Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren, welche zahlenmässig beschränkt sind, wird mit der Zuteilung des Kontrollschildes und der Abgabe des
+Schiffsausweises erteilt.
+
+3
+
+Wird ein Schiff ausser Verkehr gesetzt und nicht innerhalb eines Jahres durch ein anderes ersetzt, verfällt die Zulassungsbewilligung.
+4
+
+Wird ein Halterwechsel nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, ist diese zu entziehen.
+
+§ 38
+
+Saisonbewilligung
+
+Motorlose Segelschiffe ohne Standplatz auf oder am See dürfen nur mit einer zusätzlichen Saisonbewilligung verkehren. Diese wird in Form von Vignetten erteilt, die beidseitig am Bug des Schiffes gut sichtbar anzubringen sind. Die Bewilligung für die erste
+Saisonhälfte ist gültig bis zum 31. Juli und diejenige für die zweite Saisonhälfte ab
+1. August. Bei der Bewilligungserteilung für die zweite Saisonhälfte werden zuerst diejenigen Gesuchstellerinnen und Gesuchsteller berücksichtigt, die für die erste Saisonhälfte keine Bewilligung erhalten haben.
+
+§ 39
+
+Warteliste
+
+1
+
+Das Strassenverkehrsamt führt für die Zulassung von Schiffen mit Verbrennungsmotoren und von Segelschiffen eine Warteliste.
+2
+
+Für die Erteilung von Bewilligungen ist grundsätzlich die Reihenfolge der Anmeldungen massgebend. Personen mit Wohnsitz im Kanton Luzern haben bei der Vergabe frei
+werdender Plätze Vorrang.
+
+Nr. 787
+
+13
+
+3
+
+Die Bewilligungszusicherung verfällt, wenn innert sechs Monaten kein Schiff immatrikuliert wird.
+
+§ 40
+
+Verkehrsbeschränkungen
+Schiffe mit Verbrennungsmotoren dürfen bei Nacht nicht verkehren. Das Nachtfahrverbot gilt nicht für die Fahrgastschiffe und die Schiffe der Berufsfischerei im
+Berufseinsatz.
+1
+
 2
 
 Ausserhalb der Uferzone beträgt die zulässige Höchstgeschwindigkeit 20 km/h.
 
 3
 
-Das Fahren mit Wasserski ist untersagt.
-
-§ 47
-1
-
-Einsetzen und Verwenden von Segelbrettern
-Segelbretter dürfen nicht in öffentlichen Badeanlagen eingesetzt werden.
-
-2
-Die Verwendung von Segelbrettern im Umkreis von 150 m um die Landungsanlagen
-der Schiffahrtsgesellschaft ist verboten, wenn deren Schiffe anlegen oder auslaufen.
-17
-18
-
-Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
-SR 747.201.1
-
-Nr. 787
-
-§ 48
-
-13
-Schleppangelfischerei
-
-Zur Ausübung der Schleppangelfischerei sind Längsfahrten in der inneren Uferzone gestattet.
-
-§ 49
-
-Verwendung von Modellschiffen und Modellflugzeugen
-
-Der rennmässige Betrieb mit Modellschiffen sowie die Verwendung von Modellflugzeugen über und auf dem Wasser ist nicht gestattet.
+Das Fahren mit Wasserski und ähnlichen Geräten ist untersagt.
 
 III. Schlussbestimmungen
-§ 50
-
-Übergangsrecht
-
-1
-
-Die kantonalen Betriebsbewilligungen sind bis zum Austausch gültig. Sie sind auf Aufforderung hin auszutauschen. Gleichzeitig erfolgt die Zuteilung der neuen Kontrollschilder.
-2
-
-Schiffe mit einem Standplatz, der den Bestimmungen dieser Verordnung nicht entspricht, können bis 31. Dezember 1984 eingesetzt werden.
-3
-Für gewerbsmässige Schiffsbetriebe, die nach bisherigem Recht ohne Bewilligung geführt werden, gilt die Bewilligungspflicht spätestens ein Jahr nach Inkrafttreten dieser
-Verordnung.
-
-§ 51
+§ 41
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung werden alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere:
-a. Beschluss über die Beschränkung der Fahrgeschwindigkeit und das Wasserskifahren
-auf dem Zugersee vom 16. Juli 196219;
-b. Verordnung über die Schiffsführerausweise für Motor- und Segelboote auf öffentlichen Gewässern vom 20. Juli 197020;
-c. Verordnung über die Schiffahrt auf dem Sempachersee vom 26. März 197321;
-d. Verordnung über einschränkende Massnahmen für die Schiffahrt auf dem Vierwaldstättersee vom 16. April 197322;
-e. Verordnung über die Verwendung von Bade- und Wassersportgeräten auf Gewässern des Kantons Luzern vom 14. Juli 197523;
+Folgende Erlasse werden aufgehoben:
+a. Verordnung über die Schiffahrt vom 11. Januar 1982 10,
+b. Interkantonale Verordnung über die Schiffahrt auf dem Zugersee vom 28. Dezember
+1950 11.
 
-19
+§ 42
 
-V XVI 508
-V XVII 879
-V XVIII 633
-22
-V XVIII 642
-23
-G 1975 151
-20
-21
+Änderung eines Erlasses
+Die Verordnung über den Gebührenbezug des Strassenverkehrsamtes vom 30. Oktober
+2001 12 wird wie folgt geändert:
+§ 25 Unterabsätze b und c
+Die Gebühren betragen für
+b. die Bewilligung für Zugschiffe zum Wasserskifahren auf dem Sempachersee
+(§ 32 Verordnung über die Schifffahrt)
+Fr. 50.–
+Unterabsatz c wird aufgehoben.
+
+§ 43
+
+Übergangsbestimmungen
+
+1
+
+Für ausserkantonale Bewerberinnen und Bewerber, die vor Inkrafttreten dieser Verordnung auf einer Warteliste aufgeführt waren, bleibt der Besitzstand beim Rang gewahrt.
+2
+
+Bereits auf dem Sempachersee zugelassene Schiffe
+a. mit festen Aufbauten von mehr als 1,5 m Höhe über der Wasserlinie,
+b. mit Verbrennungsmotoren mit einer Antriebsleistung über 70 kW,
+10
+11
+12
+
+G 1982 32 (SRL Nr. 787)
+V XIV 530 (SRL Nr. 795)
+SRL Nr. 778
 
 14
 
 Nr. 787
 
-f.
+c. deren Verbrennungsmotoren die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993 13 nicht erfüllen,
+können auf dem See bleiben. Bei einem künftigen Halter-, Schiffs- oder Motorwechsel
+sind die Beschränkungen einzuhalten.
 
-Verordnung über die Schiffahrt auf dem luzernischen Teil des Zugersees vom 29.
-März 197624;
-g. Verordnung über einschränkende Massnahmen für die Schiffahrt auf dem Hallwilersee vom 23. März 198125.
-
-§ 52
+§ 44
 
 Inkrafttreten
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 1982 in Kraft. Sie ist zu veröffentlichen.
+Die Verordnung tritt am 1. März 2011 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 11. Januar 1982
+Luzern, 18. Februar 2011
 Im Namen des Regierungsrates
-Der Schultheiss: Gut
-Der Staatsschreiber: Schwegler
+Der Präsident: Marcel Schwerzmann
+Der Staatsschreiber: Markus Hodel
 
-24
-25
+13
 
-G 1976 54
-G 1981 31
+SR 747.201.3
