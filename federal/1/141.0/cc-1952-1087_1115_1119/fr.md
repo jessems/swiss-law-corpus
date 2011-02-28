@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119"
 title: "Loi fédérale du 29 septembre 1952 sur l'acquisition et la perte de la nationalité suisse (Loi sur la nationalité, LN)"
 short: "LN"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20090101-fr-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1087_1115_1119/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1087_1115_1119-20110301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’acquisition et la perte de la nationalité suisse
 141.0
 
 (Loi sur la nationalité, LN)1
-du 29 septembre 1952 (Etat le 1er janvier 2009)
+du 29 septembre 1952 (Etat le 1er mars 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 43, al. 1, 44 et 68 de la constitution2,3
@@ -43,30 +43,30 @@ avec la mère acquiert la nationalité suisse par l’établissement du rapport 
 RO 1952 1115
 1
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1984, en vigueur depuis le
-1er juillet 1985 (RO 1985 420 423; FF 1984 II 214).
+1er juillet 1985 (RO 1985 420; FF 1984 II 214).
 2
 [RS 1 3; RO 1984 290]. Aux dispositions mentionnées correspondent actuellement les
 art. 37 et 38 de la Constitution du 18 avril 1999 (RS 101).
 3
 Nouvelle teneur selon le ch. IV 1 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 4
 FF 1951 II 665
 5
 Nouvelle teneur selon le ch. II 2 de la LF du 25 juin 1976 modifiant le CC (Filiation),
-en vigueur depuis le 1er janv. 1978 (RO 1977 237 264; FF 1974 II 1).
+en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 6
 Les termes: «ressortissant suisse», «double national», «requérant», «conjoint», «étranger»
 et «Suisse de l’étranger» désignent les personnes des deux sexes.
 7
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 8
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 
 1
 
@@ -128,7 +128,7 @@ acquis s’il est encore mineur et ne devient pas apatride.
 
 Abrogés par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Abrogé par le ch. I de la LF du 14 déc. 1984 (RO 1985 420; FF 1984 II 214).
 
 Acquisition et perte de la nationalité suisse – LF
@@ -187,17 +187,17 @@ la nationalité suisse à 22 ans révolus lorsqu’il a encore une autre nationa
 ou qu’il n’ait déclaré par écrit vouloir conserver la nationalité suisse17
 
 Nouvelle teneur selon le ch. II 2 de la LF du 30 juin 1972 modifiant le CC (Adoption et
-art. 321), en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
+art. 321), en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
 Abrogé par le ch. II 2 de la LF du 25 juin 1976 modifiant le CC (Filiation) (RO 1977 237;
 FF 1974 II 1). Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis
-le 1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+le 1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Introduit par le ch. II 2 de la LF du 30 juin 1972 modifiant le CC (Adoption et art. 321),
-en vigueur depuis le 1er avril 1973 (RO 1972 2873 2882; FF 1971 I 1222).
+en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
 Introduit par le ch. I de la LF du 14 déc. 1984, en vigueur depuis le 1er juillet 1985
-(RO 1985 420 423; FF 1984 II 214).
+(RO 1985 420; FF 1984 II 214).
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1984, en vigueur depuis le
-1er juillet 1985 (RO 1985 420 423; FF 1984 II 214).
+1er juillet 1985 (RO 1985 420; FF 1984 II 214).
 
 3
 
@@ -258,17 +258,17 @@ naturalisation
 4
 
 Nouvelle teneur selon le ch. I de la LF du 14 déc. 1984, en vigueur depuis le
-1er juillet 1985 (RO 1985 420 423; FF 1984 II 214).
+1er juillet 1985 (RO 1985 420; FF 1984 II 214).
 Office fédéral des migrations.
 Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
+(RO 2003 187; FF 2001 3657).
 Nouvelle expression selon le ch. II 1 de l’annexe à la LF du 22 mars 2002 sur l’adaptation
 des dispositions du droit fédéral en matière d’organisation, en vigueur depuis le
-1er fév. 2003 (RO 2003 187 188; FF 2001 3657). Il a été tenu compte de cette
-modification dans tout le présent texte.
+1er fév. 2003 (RO 2003 187; FF 2001 3657). Il a été tenu compte de cette modification
+dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285)
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285)
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -299,8 +299,7 @@ se conforme à l’ordre juridique suisse; et,
 
 d.
 
-ne compromet pas la sûreté intérieure ou extérieure de la
-Suisse.
+ne compromet pas la sûreté intérieure ou extérieure de la Suisse.
 
 Art. 15
 Condition de
@@ -333,17 +332,17 @@ partenaire enregistré d’un ressortissant suisse s’il vit avec lui en parten
 28
 
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285)
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285)
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285)
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285)
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 1034 1043; FF 1987 III 285).
+(RO 1991 1034; FF 1987 III 285).
 Introduit par le ch. 1 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RS 211.231).
+depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
 5
 
@@ -415,15 +414,15 @@ L’octroi par un canton ou une commune du droit de cité d’honneur à
 un étranger, sans l’autorisation fédérale, n’a pas les effets d’une naturalisation.
 
 Introduit par le ch. 1 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur
-depuis le 1er janv. 2007 (RS 211.231).
+depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 Introduit par le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours devant un
-tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911;
 FF 2005 6495 6655).
 Introduit par le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours devant un
-tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911;
 FF 2005 6495 6655).
 Introduit par le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours devant un
-tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911;
 FF 2005 6495 6655).
 
 Acquisition et perte de la nationalité suisse – LF
@@ -484,22 +483,22 @@ une demande même après l’expiration du délai.40
 
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Abrogés par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 
 7
 
@@ -569,24 +568,24 @@ Suisse.
 
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Nouvelle expression selon le ch. II 1 de l’annexe à la LF du 22 mars 2002 sur l’adaptation
 des dispositions du droit fédéral en matière d’organisation, en vigueur depuis le
-1er fév. 2003 (RO 2003 187 188; FF 2001 3657). Il a été tenu compte de cette
-modification dans tout le présent texte.
+1er fév. 2003 (RO 2003 187; FF 2001 3657). Il a été tenu compte de cette modification
+dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -600,10 +599,9 @@ Conjoint d’un
 ressortissant
 suisse
 
-1 Un
+1 Un étranger peut, ensuite de son mariage avec un ressortissant suis-
 
-étranger peut, ensuite de son mariage avec un ressortissant
-suisse, former une demande de naturalisation facilitée si:
+se, former une demande de naturalisation facilitée si:
 a.
 
 il a résidé en Suisse pendant cinq ans en tout;
@@ -660,9 +658,9 @@ tion de temps.
 
 Abrogé par le ch. I de la LF du 14 déc. 1984 (RO 1985 420; FF 1984 II 214). Nouvelle
 teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 1034 1043; FF 1987 III 285).
+(RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 
 9
 
@@ -722,19 +720,19 @@ perdu la nationalité suisse possédait en dernier lieu.
 10
 
 Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 1034 1043; FF 1987 III 285).
+(RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Abrogé par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), avec effet au 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -784,15 +782,21 @@ séjour hors de Suisse avec l’intention d’y revenir.
 
 a déclaré son départ à la police ou a résidé en fait pendant plus de six
 mois hors de Suisse.
+Art. 3759
+Enquêtes
 
 56
 57
 58
+59
 
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Anciennement avant l’art. 32
 RS 210
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
+des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
+(RO 2005 5233; FF 2002 1815).
 
 11
 
@@ -800,12 +804,8 @@ RS 210
 
 Droit de cité. Etablissement. Séjour
 
-Art. 3759
-Enquêtes
-
 Les autorités fédérales peuvent charger l’autorité cantonale de naturalisation d’effectuer les enquêtes nécessaires pour déterminer si le candidat remplit les conditions de la naturalisation.
 Art. 3860
-
 Emoluments
 
 1 Les autorités fédérales, cantonales et communales peuvent percevoir
@@ -818,11 +818,13 @@ Art. 4062
 Art. 41
 Annulation
 
-1 Avec l’assentiment de l’autorité du canton d’origine, l’office peut,
+1 Avec l’assentiment de l’autorité du canton d’origine, l’office peut
 
-dans les cinq ans, annuler la naturalisation ou la réintégration obtenue
-par des déclarations mensongères ou par la dissimulation de faits
-essentiels.
+annuler la naturalisation ou la réintégration obtenue par des déclarations mensongères ou la dissimulation de faits essentiels. 63
+1bis La naturalisation ou la réintégration peut être annulée dans un
+délai de deux ans à compter du jour où l’office a pris connaissance des
+faits déterminants, mais au plus tard huit ans après l’octroi de la nationalité suisse. Un nouveau délai de prescription de deux ans commence
+à courir après tout acte d’instruction communiqué à la personne naturalisée. Les délais sont suspendus pendant la procédure de recours. 64
 2 Dans les mêmes conditions, la naturalisation accordée conformément
 
 aux art. 12 à 17 peut être aussi annulée par l’autorité cantonale.
@@ -831,25 +833,29 @@ aux art. 12 à 17 peut être aussi annulée par l’autorité cantonale.
 nalité suisse aux membres de la famille qui l’ont acquise en vertu de la
 décision annulée.
 
-59
-
 60
 
 61
 62
 
+63
+
+64
+
 12
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
-des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Abrogé par le ch. I de la LF du 14 déc. 1984 (RO 1985 420; FF 1984 II 214).
 Abrogé par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), avec effet au 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009 (Prolongation du délai
+d'annulation de la naturalisation), en vigueur depuis le 1er mars 2011
+(RO 2011 347; FF 2008 1161 1173).
+Introduit par le ch. I de la LF du 25 sept. 2009 (Prolongation du délai d'annulation de la
+naturalisation), en vigueur depuis le 1er mars 2011 (RO 2011 347; FF 2008 1161 1173).
 
 Acquisition et perte de la nationalité suisse – LF
 
@@ -866,12 +872,12 @@ décision
 
 suisse s’il ne réside pas en Suisse et s’il a une nationalité étrangère ou
 l’assurance d’en obtenir une. L’art. 34 s’applique par analogie aux
-mineurs.63
+mineurs.65
 2 La libération est prononcée par l’autorité du canton d’origine.
 3 Le droit de cité cantonal et communal, de même que la nationalité
 
 suisse, se perdent lors de la notification de l’acte de libération.
-Art. 4364
+Art. 4366
 Art. 44
 Enfants
 compris dans
@@ -910,11 +916,11 @@ Emolument
 
 l’examen d’une demande de libération.
 
-63
-64
+65
+66
 
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Abrogé par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 
 13
@@ -928,7 +934,7 @@ Droit de cité. Etablissement. Séjour
 paiement de l’émolument.
 3 L’office ne perçoit aucun émolument pour leur intervention dans la
 
-procédure de libération.65
+procédure de libération.67
 Art. 47
 Ressortissants
 de plusieurs
@@ -958,26 +964,26 @@ canton dont le droit de cité est en cause statue d’office ou sur
 demande.
 2 L’office a également qualité pour présenter la demande.
 
-65
+67
 
 14
 
 Nouvelle teneur selon le ch. II 1 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
+(RO 2003 187; FF 2001 3657).
 
 Acquisition et perte de la nationalité suisse – LF
 
 141.0
 
-IV.66 Traitement de données personnelles
+IV.68 Traitement de données personnelles
 Art. 49a
 Traitement
 des données
 
 1 Pour accomplir les tâches qui lui incombent de par la présente loi,
 
-l’office67 peut traiter des données personnelles, y compris des données
+l’office69 peut traiter des données personnelles, y compris des données
 sensibles sur les opinions religieuses, les activités politiques, la santé,
 les mesures d’aide sociale et les poursuites ou sanctions pénales et
 administratives ainsi que des profils de la personnalité. Pour ce faire, il
@@ -1021,22 +1027,22 @@ tâches.
 
 rend les données personnelles nécessaires à l’instruction des
 recours accessibles au Tribunal administratif fédéral par une procédure d’appel. Le Conseil fédéral définit quelles données peuvent être
-rendues accessibles.68
-
-66
-
-67
+rendues accessibles.70
 
 68
 
+69
+
+70
+
 Introduit par le ch. IV 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 Nouvelle expression selon le ch. II 1 de l’annexe à la LF du 22 mars 2002 sur l’adaptation
 des dispositions du droit fédéral en matière d’organisation (RO 2003 187; FF 2001 3657).
 Il a été tenu compte de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. II 2 de la LF du 20 mars 2008 relative à la mise à jour
-formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
 FF 2007 5789).
 
 15
@@ -1045,19 +1051,19 @@ FF 2007 5789).
 
 Droit de cité. Etablissement. Séjour
 
-V.69 Voies de recours70
-Art. 5071
+V.71 Voies de recours72
+Art. 5073
 Recours devant
 un tribunal
 cantonal
 
 Les cantons instituent des autorités judiciaires qui connaissent des
 recours contre les refus de naturalisation ordinaire en qualité d’autorités cantonales de dernière instance.
-Art. 5172
+Art. 5174
 
 Recours à
 l'échelon
-fédéral73
+fédéral75
 
 1 Les recours contre les décisions cantonales de dernière instance et
 
@@ -1066,13 +1072,13 @@ sont régis par les dispositions générales de la procédure fédérale.
 2 Les
 
 cantons et communes concernés ont également qualité pour
-recourir.74
+recourir.76
 
-3 …75
+3 …77
 
-Art. 52 et 5376
+Art. 52 et 5378
 
-VI.77 Dispositions finales et transitoires
+VI.79 Dispositions finales et transitoires
 Art. 54
 Exécution
 
@@ -1081,35 +1087,37 @@ Exécution
 
 légitimation des ressortissants suisses.
 
-69
-70
 71
-
 72
 73
 
 74
 75
+
 76
+
 77
+78
+79
 
 16
 
 Anciennement ch. IV
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours
-devant un tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+devant un tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911;
 FF 2005 6495 6655).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043; FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Procédure cantonale/Recours
-devant un tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911 5912;
+devant un tribunal cantonal), en vigueur depuis le 1er janv. 2009 (RO 2008 5911;
 FF 2005 6495 6655).
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
 Abrogé par le ch. 2 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Abrogés par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285).
 Anciennement ch. V
 
@@ -1123,18 +1131,18 @@ dispositions
 
 Toutes les dispositions contraires à la présente loi sont abrogées,
 notamment:
-La loi fédérale du 3 décembre 1850 sur l’heimatlosat78;
+La loi fédérale du 3 décembre 1850 sur l’heimatlosat80;
 la loi fédérale du 25 juin 1903 sur la naturalisation des étrangers et la
-renonciation à la nationalité suisse79.
-Art. 5680
-Art. 5781
+renonciation à la nationalité suisse81.
+Art. 5682
+Art. 5783
 
 Non rétroactivité
 
 L’acquisition et la perte de la nationalité suisse sont régies par le droit
 en vigueur au moment où le fait déterminant s’est produit. Les dispositions qui suivent sont réservées.
-Art. 57a82
-Art. 57b83
+Art. 57a84
+Art. 57b85
 
 Annulation du
 mariage d’une
@@ -1143,34 +1151,34 @@ mariage
 
 1 La femme qui a acquis la nationalité suisse par mariage en vertu de
 
-l’art. 3, al. 1, de la présente loi dans la teneur du 29 septembre 195284
+l’art. 3, al. 1, de la présente loi dans la teneur du 29 septembre 195286
 conserve la nationalité suisse après l’annulation du mariage si elle a
 contracté le mariage de bonne foi.
 2 Les enfants issus du mariage déclaré nul restent suisses même si
 
 leurs père et mère n’avaient pas contracté mariage de bonne foi.
 
-78
-79
 80
 81
 82
-
 83
 84
+
+85
+86
 
 [RS 1 91]
 [RS 1 93]
 Abrogé par le ch. II 2 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Nouvelle teneur selon le ch. I de la LF du 23 mars 1990, en vigueur depuis le
-1er janv. 1992 (RO 1991 1034 1043: FF 1987 III 285).
+1er janv. 1992 (RO 1991 1034: FF 1987 III 285).
 Introduit par le ch. I de la LF du 23 mars 1990, (RO 1991 1034; FF 1987 III 285). Abrogé
 par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des personnes
-d’origine suisse et émoluments), avec effet au 1er janv. 2006 (RO 2005 5233 5236;
+d’origine suisse et émoluments), avec effet au 1er janv. 2006 (RO 2005 5233;
 FF 2002 1815).
 Introduit par le ch. I de la LF du 23 mars 1990, en vigueur depuis le 1er janv. 1992
-(RO 1991 1034 1043; FF 1987 III 285).
+(RO 1991 1034; FF 1987 III 285).
 Art. 3 al. 1 dans la teneur du 29 sept. 1952: «1 La femme étrangère acquiert la nationalité
 suisse par son mariage avec un Suisse.»
 
@@ -1180,7 +1188,7 @@ suisse par son mariage avec un Suisse.»
 
 Droit de cité. Etablissement. Séjour
 
-Art. 5885
+Art. 5887
 Réintégration
 d’anciennes
 Suissesses
@@ -1188,13 +1196,13 @@ Suissesses
 1 La
 
 femme qui, avant l’entrée en vigueur de la modification du
-3 octobre 200386, a perdu la nationalité suisse par mariage ou par
+3 octobre 200388, a perdu la nationalité suisse par mariage ou par
 inclusion dans la libération de son mari peut former une demande de
 réintégration.
 
 2 Les art. 18, 24, 25 et 33 à 41 sont applicables par analogie.
 
-Art. 58a87
+Art. 58a89
 Naturalisation
 facilitée des
 enfants de
@@ -1213,23 +1221,23 @@ une demande de naturalisation facilitée s’ils ont des liens étroits avec
 la Suisse.
 4 Les art. 26 et 32 à 41 sont applicables par analogie.
 
-Art. 58b88
-Art. 58c89
+Art. 58b90
+Art. 58c91
 Naturalisation
 facilitée des
 enfants de père
 suisse
 
-85
-
-86
 87
 
 88
-
 89
 
 90
+
+91
+
+92
 
 18
 
@@ -1237,23 +1245,23 @@ suisse
 
 facilitée avant l’âge de 22 ans si les conditions de l’art. 1, al. 2, sont
 réunies et s’il est né avant l’entrée en vigueur de la modification du
-3 octobre 200390.
+3 octobre 200392.
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Avant le 1er janv. 2006 (RO 2005 5233).
 Introduit par le ch. I de la LF du 23 mars 1990, (RO 1991 1034; FF 1987 III 285).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par
 des personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Introduit par le ch. I de la LF du 23 mars 1990 (RO 1991 1034; FF 1987 III 285). Abrogé
 par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des personnes
-d’origine suisse et émoluments), avec effet au 1er janv. 2006 (RO 2005 5233 5236;
+d’origine suisse et émoluments), avec effet au 1er janv. 2006 (RO 2005 5233;
 FF 2002 1815).
 Introduit par le ch. I de la LF du 3 oct. 2003 (Acquisition de la nationalité par des
 personnes d’origine suisse et émoluments), en vigueur depuis le 1er janv. 2006
-(RO 2005 5233 5236; FF 2002 1815).
+(RO 2005 5233; FF 2002 1815).
 Avant le 1er janv. 2006 (RO 2005 5233).
 
 Acquisition et perte de la nationalité suisse – LF
@@ -1269,11 +1277,11 @@ vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
 loi.
-Date de l’entrée en vigueur: 1er janvier 195391
+Date de l’entrée en vigueur: 1er janvier 195393
 
-91
+93
 
-ACF du 30 déc. 1952 (RO 1952 1129)
+ACF du 30 déc. 1952
 
 19
 
