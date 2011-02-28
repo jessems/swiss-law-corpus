@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/464/show_as_json"
+version: "2011-03-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "lexwork"
 ---
@@ -15,9 +15,9 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz
 
 (Organisationsverordnung, OrV)
 
-vom 31.05.2005 (Stand 01.01.2011)
+vom 31.05.2005 (Stand 01.03.2011)
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
+Der Regierungsrat von Appenzell Ausserrhoden,
 
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom 29. November 2004[^1],
 
@@ -591,7 +591,7 @@ verordnet:
 
 - a) \* Das Departement Bau und Umwelt ist wie folgt gegliedert:
   -  Departementssekretariat, Baukoordinationsdienst und Rechtsdienst: Rechnungswesen
-  -  Tiefbauamt: Strassenbau; Strassenunterhalt; Wasserbau
+  -  Tiefbauamt: Strassen- und Brückenbau; Strassenunterhalt; Wasserbau
   -  Hochbauamt: Neu- und Umbauten; Liegenschaftenverwaltung; Gutachten / Beratung
   -  Amt für Umwelt: Wasser und Stoffe; Lärm und Energie; Luft und Boden
   -  Planungsamt
@@ -736,6 +736,7 @@ Lf. Nr. / Abl. 904
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 6 | geändert | 1181 / 2010, S. 1507 |
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 7 | geändert | 1181 / 2010, S. 1507 |
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 8, a) | geändert | 1181 / 2010, S. 1507 |
+| 15.02.2011 | 01.03.2011 | Art. 44 Abs. 5, a), 2. | geändert | 1185 / 2011, S. 168 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -776,6 +777,7 @@ Lf. Nr. / Abl. 904
 | Art. 44 Abs. 4, a) | 24.04.2007 | 01.05.2007 | geändert | 983 |
 | Art. 44 Abs. 4, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 44 Abs. 5, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 44 Abs. 5, a), 2. | 15.02.2011 | 01.03.2011 | geändert | 1185 / 2011, S. 168 |
 | Art. 44 Abs. 6 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 44 Abs. 6, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 |
 | Art. 44 Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
