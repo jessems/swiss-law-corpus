@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/123960/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/123966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ ten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 3 Die Kommandantin oder der Kommandant und die ihr oder ihm
 direkt unterstellten Offizierinnen und Offiziere bilden das Polizeikommando.
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 1
 
@@ -104,9 +104,8 @@ Polizeikorps können zur Schule zugelassen und bei der Kantonspolizei
 ausgebildet werden, sofern sie das Auswahlverfahren der Kantonspolizei oder ein vergleichbares Verfahren abgeschlossen haben.
 2 Die Sicherheitsdirektion legt die Richtlinien für die Grundausbildung und die weitere Ausbildung fest.
 § 11.7 Wer die Polizeischule oder die eidgenössische Fachprüfung Aufnahme in
-als Polizistin oder Polizist erfolgreich absolviert hat, wird durch Ver- das Polizeikorps
-fügung des Polizeikommandos unter Vorbehalt der Leistung des
-Gelübdes als Polizistin oder Polizist in das Polizeikorps aufgenommen.
+als Polizistin oder Polizist erfolgreich absolviert hat, wird durch Verfü- das Polizeikorps
+gung des Polizeikommandos unter Vorbehalt der Leistung des Gelübdes als Polizistin oder Polizist in das Polizeikorps aufgenommen.
 § 12. 1 Ehemalige Korpsangehörige sowie genügend ausgebildete Wiederaktive und ehemalige Angehörige anderer Polizeikorps können unter aufnahme,
 sinngemässer Anwendung der Aufnahmebedingungen nach §§ 8 und Übernahme
 11 in das Polizeikorps aufgenommen werden.6
@@ -127,7 +126,7 @@ B. Einreihung, Beförderung, Zulagen, Vergütungen
 § 14.6 Der Regierungsrat legt den Einreihungsplan für die Ange- Einreihungsplan
 hörigen des Polizeikorps nach den Grundsätzen des allgemeinen Personalrechts fest.
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 3
 
@@ -143,8 +142,7 @@ den im Rahmen des Projekts «Stellenbewertung Kantonspolizei» gültigen Grunds�
 
 Beförderung
 
-§ 16. Als Beförderung gelten die Verleihung eines höheren
-Dienstgrades, der Aufstieg in die Leistungsstufen und Leistungsklassen sowie die Verkürzung des Stufenaufstiegs innerhalb der Erfahrungs- und der Leistungsstufen gemäss den Bestimmungen des allgemeinen Personalrechts.
+§ 16.8 Als Beförderung gilt die Verleihung eines höheren Dienstgrades.
 
 Funktionszulage
 
@@ -178,9 +176,9 @@ Motorfahrzeuge,
 Polizeihunde
 
 § 21.6 Der Staat leistet Korpsangehörigen an die Auslagen für ihre
-privaten Motorfahrzeuge, die sie jederzeit zu dienstlichen Zwecken
-zur Verfügung stellen, angemessene Beiträge. Er leistet einen Beitrag
-für Polizeihunde der Angehörigen der Polizeikorps.
+privaten Motorfahrzeuge, die sie jederzeit zu dienstlichen Zwecken zur
+Verfügung stellen, angemessene Beiträge. Er leistet einen Beitrag für
+Polizeihunde der Angehörigen der Polizeikorps.
 
 4
 
@@ -218,7 +216,7 @@ bisherigen
 Rechts
 betreffend das Kantonspolizeikorps vom 8. Mai 1974 aufgehoben.
 
-1. 7. 10 - 69
+1. 4. 11 - 72
 
 5
 
@@ -244,6 +242,8 @@ LS 177.10.
 Kraft seit 1. Januar 2009.
 7 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 372; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
+8 Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 133; ABl 2010, 3075).
+In Kraft seit 1. März 2011.
 2
 
 6
