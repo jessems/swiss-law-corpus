@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110101-de-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. Januar 2011)
+vom 27. Januar 2005 (Stand am 1. März 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -163,21 +163,21 @@ MMP
 VMP
 BUT
 
-140.60
-253.75
-555.10
+136.70
+245.60
+585.85
 
-143.90
-274.40
-591.00
+130.40
+246.20
+597.60
 
-140.60
-253.75
-555.10
+136.70
+245.60
+585.85
 
-143.90
-274.40
-591.00
+130.40
+246.20
+597.60
 
 EU
 
@@ -192,8 +192,8 @@ EU
 
 2
 
-Bereinigt gemäss Ziff. I der V des EFD vom 23. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2011 7).
+Bereinigt gemäss Ziff. I der V des EFD vom 23. Dez. 2010 (AS 2011 7) und vom
+25. Febr. 2011, in Kraft seit 1. März 2011 (AS 2011 937).
 SR 632.10 Anhang
 
 632.111.723.1
@@ -231,11 +231,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-586.40
+565.80
 
 =
 
-405.10
+393.90
 
 Andere Ausfuhren6
 
@@ -265,11 +265,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-657.30
+586.10
 
 =
 
-414.00
+375.30
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -302,11 +302,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-673.10
+711.50
 
 =
 
-315.00
+242.40
 
 ?
 
@@ -347,16 +347,16 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-716.40
+726.00
 
 =
 
-352.50
+229.80
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert,
 und das Resultat wird um 30 Prozent gekürzt.
 6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
-Wassergehalt von mehr als 60 Gewichtsprozenten aufweist und nach EU-Mitgliedstaaten ausgeführt wird:
+Wassergehalt von mehr als 60 Gewichtsprozent aufweist und nach EU-Mitgliedstaaten ausgeführt wird:
 Zolltarifnummer
 
 Grundstoffbezeichnung
@@ -372,12 +372,12 @@ Herstellung von Speiseeis
 Frischrahm, ausgenommen zur
 Herstellung von Speiseeis
 
-10.50 Fr. je 100 kg Grundstoff
+14.70 Fr. je 100 kg Grundstoff
 
 B
 
 Reduktion der Ansätze gemäss
-den Ziffern 3-5 um 15 %
+den Ziffern 3–5 um 15 %
 
 Ausfuhrbeitragsansätze für andere als Milchgrundstoffe
 
@@ -412,27 +412,27 @@ nach anderen Ländern
 58.06a
 109.70a
 30.25a
-31.90c
-31.90c
-31.90c
-31.90c
-31.90c
-31.90c
-31.90c
-31.90c
+29.60c
+29.60c
+29.60c
+29.60c
+29.60c
+29.60c
+29.60c
+29.60c
 
 150.60a
 58.06a, b
 109.70a
 30.25a
-31.20d
-31.20d
-31.20d
-31.20d
-31.20d
-31.20d
-31.20d
-31.20d
+27.50d
+27.50d
+27.50d
+27.50d
+27.50d
+27.50d
+27.50d
+27.50d
 
 ?
 
@@ -492,20 +492,20 @@ nach anderen Ländern
 14.65f, g
 18.89f
 0.00
-0.22f
+0.00f
 61.61f
-0.30f
-0.66f
-5.61f
+0.00f
+0.00f
+5.50f
 61.61f
 53.55f
-0.66f
+0.00f
 18.89f
 53.55f
 0.00
 0.00
 0.00
-0.30f
+0.00f
 18.89f
 53.55f
 0.00

@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordonnance du DFF du 27 janvier 2005 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110101-fr-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 27 janvier 2005 (Etat le 1er janvier 2011)
+du 27 janvier 2005 (Etat le 1er mars 2011)
 
 Le Département fédéral des finances,
 vu l’art. 4, al. 1 et 6, al. 1 et 2, de l’ordonnance du 22 décembre 2004
@@ -139,8 +139,8 @@ fr./100 kg
 
 Différence
 de prix
-Suisse – autres
-pays
+Suisse –
+autres pays
 fr./100 kg
 
 Aide intérieure Somme
@@ -154,13 +154,13 @@ MMP
 VMP
 BUT
 
-140,60
-253,75
-555,10
+136,70
+245,60
+585,85
 
-143,90
-274,40
-591,00
+130,40
+246,20
+597,60
 
 0,00
 0,00
@@ -168,9 +168,9 @@ BUT
 
 eUE  cUE  d 
 
-140,60
-253,75
-555,10
+136,70
+245,60
+585,85
 
 e monde  c monde  d 
 Somme
@@ -179,9 +179,9 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-143,90
-274,40
-591,00
+130,40
+246,20
+597,60
 
 3. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
@@ -219,14 +219,14 @@ par 100 kg
 
 =
 
-586,40
+565,80
 
 =
 
-405,10
+393,90
 
-Mise à jour selon le ch. I de l'O du DFF du 23 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2011 7).
+Mise à jour selon le ch. I des O du DFF du du 23 déc. 2010 (RO 2011 7) et du
+25 fév. 2011, en vigueur depuis le 1er mars 2011 (RO 2011 937).
 RS 632.10 annexe
 
 632.111.723.1
@@ -262,11 +262,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-657,30
+586,10
 
 =
 
-414,00
+375,30
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -297,11 +297,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-673,10
+711,50
 
 =
 
-315,00
+242,40
 
 Autres exportations7
 
@@ -328,11 +328,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-716,40
+726,00
 
 =
 
-352,50
+229,80
 
 5. Les taux des contributions à l’exportation calculés sont réduits du montant des
 aides intérieures et réduits de 30 %.
@@ -368,7 +368,7 @@ fabrication de glaces comestibles
 Crème fraîche, sauf celle pour la
 fabrication de glaces comestibles
 
-10 fr. 50 par 100 kg de matière de
+14 fr. 70 par 100 kg de matière de
 base
 Réduction de 15 % des taux selon
 ch. 3 à 5
@@ -434,14 +434,14 @@ vers les autres pays
 58.06a
 109.70a
 30.25a
-31.90c
-31.90c
-31.90c
-31.90c
-31.90c
-31.90c
-31.90c
-31.90c
+29.60c
+29.60c
+29.60c
+29.60c
+29.60c
+29.60c
+29.60c
+29.60c
 20.15e
 0.00
 0.00
@@ -469,34 +469,34 @@ vers les autres pays
 58.06a
 109.70a, b
 30.25a
-31.20d
-31.20d
-31.20d
-31.20d
-31.20d
-31.20d
-31.20d
-31.20d
+27.50d
+27.50d
+27.50d
+27.50d
+27.50d
+27.50d
+27.50d
+27.50d
 20.15e
 0.00
 0.00
 14.65f, g
 18.89f
 0.00
-0.22f
+0.00f
 61.61f
-0.30f
-0.66f
-5.61f
+0.00f
+0.00f
+5.50f
 61.61f
 53.55f
-0.66f
+0.00f
 18.89f
 53.55f
 0.00
 0.00
 0.00
-0.30f
+0.00f
 18.89f
 53.55f
 
