@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal)"
 short: "OAMal"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20110101-it-pdf-a.pdf"
+version: "2011-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20110301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione malattie
 832.102
 
 (OAMal)
-del 27 giugno 1995 (Stato 1° gennaio 2011)
+del 27 giugno 1995 (Stato 1° marzo 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -1455,11 +1455,11 @@ sono approntati sentita la commissione competente.
 
 100
 
-Nuovo testo giusta il n. I dell'O del 24 giu. 2009, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011
 (RU 2009 3525 6847 n. II 2).
-101 Introdotta dal n. I dell'O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3525
+101 Introdotta dal n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3525
 6847 n. II 2).
-102 Introdotta dal n. I dell'O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3525
+102 Introdotta dal n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3525
 6847 n. II 2).
 
 22
@@ -1588,7 +1588,7 @@ percentuale, della franchigia (art. 103) e dei contributi ai costi di degenza os
 24
 
 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717).
-Nuovo testo giusta il n. I dell'O del 24 giu. 2009, in vigore dal 1° ago. 2009
+Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° ago. 2009
 (RU 2009 3525). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 
 832.102
@@ -2330,7 +2330,7 @@ Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 199
 (RU 1997 2272).
 Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2272).
-Introdotto dal n. I dell'O del 24 giu. 2009, in vigore dal 1° ago. 2009 (RU 2009 3525).
+Introdotto dal n. I dell’O del 24 giu. 2009, in vigore dal 1° ago. 2009 (RU 2009 3525).
 
 832.102
 
@@ -2755,7 +2755,7 @@ Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 199
 (RU 1997 2272).
 RU 1997 2440
 Introdotto dal n. I dell’O del 17 set. 1997 (RU 1997 2272).
-Abrogato dal n. I dell'O del 24 giu. 2009, con effetto dal 1° gen. 2011
+Abrogato dal n. I dell’O del 24 giu. 2009, con effetto dal 1° gen. 2011
 (RU 2009 3525 6847 n. II 2).
 Introdotto dal n. I 8 dell’O del 18 ago. 2004 (RU 2004 4037).
 Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3573).
@@ -2962,7 +2962,7 @@ Originaria Sezione 3.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6837).
 192 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717).
-193 Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009
+193 Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4245).
 
 43
@@ -3027,11 +3027,11 @@ a.
 
 RS 812.212.5
 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717). Nuovo testo giusta il n. I
-dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
+dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
 196 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717). Nuovo testo giusta il n. I
-dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
+dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
 197 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717). Nuovo testo giusta il n. I
-dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245). Vedi anche le disp.
+dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245). Vedi anche le disp.
 trans. di detta mod. alla fine del presente testo.
 
 44
@@ -3094,8 +3094,8 @@ presi in considerazione.
 198
 199
 
-Introdotto dal n. I dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
-Introdotto dal n. I dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
+Introdotto dal n. I dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
+Introdotto dal n. I dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
 
 45
 
@@ -3160,11 +3160,11 @@ del fabbricante e della ditta di distribuzione fino alla fornitura dal deposito 
 
 Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1717). Vedi anche le disp. fin.
 della mod. del 27 giu. 2007 alla fine del presente testo.
-Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009
+Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4245).
 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717). Vedi anche le disp. fin. di
 detta mod. alla fine del presente testo.
-Abrogato dal n. I dell'O del 1° lug. 2009, con effetto dal 1° ott. 2009 (RU 2009 4245).
+Abrogato dal n. I dell’O del 1° lug. 2009, con effetto dal 1° ott. 2009 (RU 2009 4245).
 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717).
 Vedi anche le disp. fin. della mod. del 2 ott. 2000 alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 2 ott. 2000, in vigore dal 1° gen. 2001
@@ -3235,13 +3235,13 @@ il prezzo indicato nell’elenco in vigore è stato aumentato senza il consenso
 dell’UFSP;
 
 Introdotto dal n. I dell’O del 2 ott. 2000 (RU 2000 2835). Nuovo testo giusta il n. I
-dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245). Vedi anche le disp.
+dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245). Vedi anche le disp.
 trans. di detta mod. alla fine del presente testo.
-Introdotto dal n. I dell’O del 26 giu. 2002 (RU 2002 2129). Abrogato dal n. I dell'O
+Introdotto dal n. I dell’O del 26 giu. 2002 (RU 2002 2129). Abrogato dal n. I dell’O
 del 1° lug. 2009, con effetto dal 1° ott. 2009 (RU 2009 4245).
 Introdotto dal n. I dell’O del 26 giu. 2002 (RU 2002 2129). Nuovo testo giusta il n. I
 dell’O del 26 apr. 2006 (RU 2006 1717).
-Abrogato dal n. I dell'O del 1° lug. 2009, con effetto dal 1° ott. 2009 (RU 2009 4245).
+Abrogato dal n. I dell’O del 1° lug. 2009, con effetto dal 1° ott. 2009 (RU 2009 4245).
 Introdotto dal n. I dell’O del 25 nov. 1996 (RU 1996 3139). Abrogato dal n. I dell’O
 del 2 ott. 2000 (RU 2000 2835).
 
@@ -3302,7 +3302,7 @@ a carico dell’assicuratore.
 
 48
 
-Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009
+Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4245).
 Introdotta dal n. I dell’O del 26 giu. 2002 (RU 2002 2129). Nuovo testo giusta il n. I
 dell’O del 26 apr. 2006 (RU 2006 1717).
@@ -3349,7 +3349,73 @@ sovrappiù.
 quivi indicato va pagata una tassa annua. Questa tassa serve a coprire i costi di pubblicazione dell’elenco delle specialità.
 4 Il dipartimento stabilisce l’ammontare delle tasse.
 
-Sezione 5:224
+Art. 71a224
+
+Assunzione dei costi di un medicamento ammesso nell’elenco delle
+specialità che non rientra nell’informazione professionale approvata
+o nella limitazione
+
+1 L’assicurazione obbligatoria delle cure medico-sanitarie assume i costi di un medi-
+
+camento ammesso nell’elenco delle specialità per un impiego che non rientra
+nell’informazione professionale approvata dall’Istituto o nella limitazione stabilita
+nell’elenco delle specialità secondo l’articolo 73 se:
+a.
+
+l’impiego del medicamento costituisce un presupposto indispensabile per
+l’esecuzione di un’altra prestazione assunta dall’assicurazione obbligatoria
+delle cure medico-sanitarie e tale prestazione è chiaramente predominante;
+oppure
+
+b.
+
+l’impiego del medicamento promette un elevato beneficio terapeutico contro
+una malattia che può avere esito letale per l’assicurato o può provocare danni
+gravi e cronici alla sua salute e, a causa della mancanza di alternative
+terapeutiche, un altro trattamento omologato efficace non è disponibile.
+
+2 L’assicurazione obbligatoria delle cure medico-sanitarie assume i costi del medi-
+
+camento soltanto previa garanzia speciale dell’assicuratore e previa consultazione
+del medico di fiducia.
+3 I costi assunti devono essere proporzionati al beneficio terapeutico. L’assicuratore
+
+stabilisce l’importo della rimunerazione. Il prezzo iscritto nell’elenco delle specialità
+è considerato il prezzo massimo.
+223
+224
+
+Introdotto dal n. I dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
+Introdotto dal n. I dell’O del 2 feb. 2011, in vigore dal 1° mar. 2011 (RU 2011 653).
+
+49
+
+832.102
+Art. 71b225
+
+Assicurazioni contro le malattie
+
+Assunzione dei costi di un medicamento non ammesso
+nell’elenco delle specialità
+
+1 L’assicurazione obbligatoria delle cure medico-sanitarie assume i costi di un medi-
+
+camento pronto per l’uso omologato dall’Istituto, non ammesso nell’elenco delle
+specialità, per un impiego che rientra o non rientra nell’informazione professionale
+se sono adempiute le condizioni di cui all’articolo 71a capoverso 1 lettera a o b.
+2 Essa assume i costi di un medicamento non omologato dall’Istituto, che dev’essere
+
+importato secondo la legge sugli agenti terapeutici, se le condizioni di cui all’articolo 71a capoverso 1 lettera a o b sono adempiute e il medicamento è omologato per
+la corrispondente indicazione da uno Stato con un sistema di omologazione equivalente riconosciuto dall’Istituto.
+3 L’assicurazione obbligatoria delle cure medico-sanitarie assume i costi del medi-
+
+camento soltanto previa garanzia speciale dell’assicuratore e previa consultazione
+del medico di fiducia.
+4 I costi assunti devono essere proporzionati al beneficio terapeutico. L’assicuratore
+
+stabilisce l’importo della rimunerazione.
+
+Sezione 5:226
 Disposizioni comuni per l’Elenco delle analisi, l’Elenco dei medicamenti
 con tariffa e l’Elenco delle specialità
 Art. 72
@@ -3361,34 +3427,35 @@ a.
 
 le radiazioni dall’elenco delle specialità;
 
-b.225 altre modifiche dell’elenco delle specialità;
+b.227 altre modifiche dell’elenco delle specialità;
 c.
 
 le modifiche dell’elenco dei medicamenti con tariffa che non comportano
 una nuova edizione di questo elenco;
 
-d.226 le modifiche dell’elenco delle analisi che hanno effetto all’infuori delle edizioni annuali;
-e.227 le modifiche della lista dei mezzi e degli apparecchi (art. 33 lett. e) che
+d.228 le modifiche dell’elenco delle analisi che hanno effetto all’infuori delle edizioni annuali;
+e.229 le modifiche della lista dei mezzi e degli apparecchi (art. 33 lett. e) che
 hanno effetto all’infuori delle edizioni annuali.
 
-223
-224
+225
+226
 
-Introdotto dal n. I dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4245).
+Introdotto dal n. I dell’O del 2 feb. 2011, in vigore dal 1° mar. 2011 (RU 2011 653).
 Originaria Sezione 4. Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal
 1° gen. 1998 (RU 1997 2272).
-225 Nuovo testo giusta il n. I dell’O del 2 ott. 2000, in vigore dal 1° gen. 2001
+227 Nuovo testo giusta il n. I dell’O del 2 ott. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2835).
-226 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004
+228 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3249).
-227 Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3573).
+229 Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3573).
 
-49
+50
 
 832.102
-Art. 73
 
-Assicurazioni contro le malattie
+Ordinanza
+
+Art. 73
 
 Limitazioni
 
@@ -3402,7 +3469,7 @@ Sentita la commissione competente, l’UFSP può promulgare direttive riguardo l
 forma, il contenuto e i termini d’inoltro delle domande concernenti l’elenco delle
 specialità e le proposte riguardanti l’elenco delle analisi o l’elenco dei medicamenti
 con tariffa.
-Art. 75228
+Art. 75230
 
 Prescrizioni di dettaglio
 
@@ -3445,16 +3512,16 @@ finanziamento) sono regolate nelle convenzioni tariffali o nelle convenzioni par
 zioni convenzionate. L’UFSP può esigere un rapporto concernente l’applicazione
 delle regole sulla garanzia della qualità.
 
-228
+230
 
-50
-
-Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 1° ott. 2009
+Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4245).
+
+51
 
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
 3 Nei campi per i quali non si è potuto stipulare alcuna convenzione oppure laddove
 
@@ -3473,8 +3540,8 @@ Riserva
 1 Gli assicuratori devono garantire l’equilibrio tra le entrate e le uscite per ogni
 
 periodo di finanziamento di due anni. Devono inoltre disporre costantemente di una
-riserva di sicurezza.229
-2 e 3 …230
+riserva di sicurezza.231
+2 e 3 …232
 4 Nell’assicurazione obbligatoria delle cure medico-sanitarie la riserva di sicurezza
 
 dell’assicuratore deve, secondo l’effettivo dei membri, corrispondere per esercizio
@@ -3489,11 +3556,11 @@ più di 150 000
 
 20
 15
-10 .231
+10 .233
 
 5 Gli assicuratori con meno di 50 000 assicurati devono riassicurarsi. È fatta salva
 
-l’assicurazione facoltativa d’indennità giornaliera.232
+l’assicurazione facoltativa d’indennità giornaliera.234
 Art. 79
 
 Garanzia del deficit
@@ -3509,23 +3576,23 @@ invia il preventivo all’UFSP, l’assicuratore deve confermargli che la
 garanzia è mantenuta. L’assicuratore deve avvisare senza indugio l’UFSP della
 denuncia della garanzia.
 
-229
+231
 
 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3249).
-230 Abrogati dal n. I dell’O del 6 giu. 2003 (RU 2003 3249).
-231 Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1717). Vedi anche le disp. fin.
-di detta modi. alla fine della presente testo.
-232 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004
+232 Abrogati dal n. I dell’O del 6 giu. 2003 (RU 2003 3249).
+233 Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1717). Vedi anche le disp. fin.
+di detta mod. alla fine della presente testo.
+234 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3249). Vedi anche disp. fin. di detta mod. alla fine del presente testo.
 
-51
+52
 
 832.102
 
-Assicurazioni contro le malattie
+Ordinanza
 
-Sezione 2:233 Collocamento del patrimonio
+Sezione 2:235 Collocamento del patrimonio
 Art. 80
 
 Campo d’applicazione
@@ -3534,7 +3601,7 @@ Campo d’applicazione
 2 Sono considerati patrimonio degli assicuratori i loro collocamenti di capitali inclusi
 
 i beni immobiliari e le liquidità assegnate ai collocamenti di capitali. I valori delle
-assicurazioni retti dalla legge del 2 aprile 1908234 sul contratto d’assicurazione non
+assicurazioni retti dalla legge del 2 aprile 1908236 sul contratto d’assicurazione non
 sono considerati patrimonio.
 Art. 80a
 
@@ -3574,19 +3641,18 @@ persone indipendenti l’una dall’altra.
 affidati a terzi in un contratto scritto che trasmette all’UFSP per informazione.
 4 Egli mantiene il patrimonio in Svizzera.
 
-233
+235
 
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6155). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-234 RS 221.229.1
+236 RS 221.229.1
 
-52
+53
 
 832.102
-
-Ordinanza
-
 Art. 80c
+
+Assicurazioni contro le malattie
 
 Regolamento di collocamento
 
@@ -3662,14 +3728,14 @@ Limiti dei collocamenti
 
 camenti secondo l’articolo 80d capoverso 1 lettera a sono limitati al 20 per cento del
 patrimonio per debitore, se il debitore è una banca ai sensi della legge
-53
+54
 
 832.102
 
-Assicurazioni contro le malattie
+Ordinanza
 
-dell’8 novembre 1934235 sulle banche o la posta ai sensi della legge federale del
-30 aprile 1997236 sulle poste. I crediti nei confronti della Confederazione, dei Cantoni e degli istituti svizzeri di emissione di obbligazioni fondiarie non sono sottoposti a
+dell’8 novembre 1934237 sulle banche o la posta ai sensi della legge federale del
+30 aprile 1997238 sulle poste. I crediti nei confronti della Confederazione, dei Cantoni e degli istituti svizzeri di emissione di obbligazioni fondiarie non sono sottoposti a
 questi limiti.
 3 I collocamenti secondo l’articolo 80d capoverso 1 lettera c sono limitati al 25 per
 cento del patrimonio.
@@ -3705,7 +3771,7 @@ Collocamenti collettivi
 
 1 I collocamenti secondo l’articolo 80d capoverso 1 possono essere effettuati attra-
 
-verso collocamenti collettivi svizzeri ed esteri ai sensi degli articoli 8, 9 e 119 capoverso 1 della legge federale del 23 giugno 2006237 sugli investimenti collettivi.
+verso collocamenti collettivi svizzeri ed esteri ai sensi degli articoli 8, 9 e 119 capoverso 1 della legge federale del 23 giugno 2006239 sugli investimenti collettivi.
 2 Ogni collocamento collettivo deve:
 
 a.
@@ -3727,19 +3793,19 @@ acquisti relativi, gli interessi degli assicuratori partecipanti siano chiaramen
 rati nel calcolo dei limiti di collocamento. Se un collocamento collettivo è composto
 di diversi tipi di collocamenti giusta l’articolo 80d capoverso 1, o di diverse valute,
 viene ripartito proporzionalmente tra le categorie di collocamento o di valute, se le
-235
-236
 237
-
-54
+238
+239
 
 RS 952.0
 RS 783.0
 RS 951.31
 
+55
+
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
 quote sono verificabili. Se non lo sono, il collocamento collettivo viene interamente
 attribuito al tipo di collocamento al quale si applica il limite più severo.
@@ -3782,7 +3848,7 @@ Art. 80i
 
 Esclusione del prestito di valori mobiliari
 
-Il prestito di valori mobiliari (art. 75 cpv. 2 dell’O del 9 nov. 2005238 sulla sorveglianza), nonché la vendita di titoli con l’impegno di riacquistare successivamente la
+Il prestito di valori mobiliari (art. 75 cpv. 2 dell’O del 9 nov. 2005240 sulla sorveglianza), nonché la vendita di titoli con l’impegno di riacquistare successivamente la
 stessa quantità di titoli dello stesso genere, non sono ammessi.
 
 Sezione 3: Esposizione dei conti
@@ -3811,19 +3877,20 @@ d’indennità giornaliera (art. 75 cpv. 2 LAMal), devono poter presentare i ris
 annui di ogni contratto collettivo.
 3 L’UFSP può dare istruzioni circa la tenuta della contabilità. In mancanza d’istru-
 
-zioni, sono applicabili gli articoli 662a e 957 a 963 del Codice delle obbligazioni239.
-238
-239
+zioni, sono applicabili gli articoli 662a e 957 a 963 del Codice delle obbligazioni241.
+240
+241
+
+56
 
 RS 961.011
 RS 220
 
-55
-
 832.102
-Art. 82
 
-Assicurazioni contro le malattie
+Ordinanza
+
+Art. 82
 
 Piano contabile e regole per la tenuta della contabilità
 
@@ -3878,7 +3945,7 @@ Comunicazioni all’UFSP
 1 Gli assicuratori devono presentare all’UFSP, entro il 31 marzo dell’anno seguente,
 
 il bilancio, i conti d’esercizio e un commento vertente sull’anno contabile precedente. La risoluzione di approvazione dei conti da parte dell’organo competente
-dell’assicuratore può essere trasmessa al più tardi entro il 30 giugno.240
+dell’assicuratore può essere trasmessa al più tardi entro il 30 giugno.242
 2 Gli assicuratori devono presentare all’UFSP, entro il 31 luglio dell’anno contabile
 
 corrente, il preventivo per l’anno contabile seguente.
@@ -3886,18 +3953,17 @@ corrente, il preventivo per l’anno contabile seguente.
 
 stabiliti dall’UFSP.
 
-240
-
-56
+242
 
 Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° gen. 2008
 (RU 2007 3573).
 
+57
+
 832.102
+Art. 85a243
 
-Ordinanza
-
-Art. 85a241
+Assicurazioni contro le malattie
 
 Pubblicazione
 
@@ -3909,23 +3975,23 @@ anno entro il 30 giugno. Lo mettono anche a disposizione di qualsiasi persona in
 so 2 devono essere menzionati nel rapporto di gestione. L’UFSP può dare altre
 istruzioni relative al contenuto del rapporto di gestione.
 3 È inoltre allestito un conto di gruppo nei casi previsti dalle disposizioni del Codice
-delle obbligazioni242 relative alle società anonime.
+delle obbligazioni244 relative alle società anonime.
 
 Sezione 4: Revisione
-Art. 86243
+Art. 86245
 
 Organo di revisione
 
 1 Ogni assicuratore designa un organo di revisione esterno.
 2 Nella misura in cui non vi siano disposizioni speciali applicabili agli assicuratori, si
-applicano per analogia le disposizioni del Codice delle obbligazioni244 sull’ufficio di
+applicano per analogia le disposizioni del Codice delle obbligazioni246 sull’ufficio di
 revisione della società anonima.
 3 Possono fungere da organo di revisione:
 
 a.
 
 persone fisiche e imprese di revisione abilitate in quanto periti revisori ai
-sensi della legge del 16 dicembre 2005245 sui revisori;
+sensi della legge del 16 dicembre 2005247 sui revisori;
 
 b.
 
@@ -3944,11 +4010,13 @@ l’assicuratore deve designarne un altro.
 
 all’organo di revisione.
 
-241
-242
 243
 244
 245
+246
+247
+
+58
 
 Introdotto dal n. I dell’O del 6 giu. 2003 (RU 2003 3249). Nuovo testo giusta il n. I dell’O
 del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5639).
@@ -3958,20 +4026,19 @@ Nuovo testo giusta il n. II 8 dell’all. all’O del 22 ago. 2007 sui revisori,
 RS 220
 RS 221.302
 
-57
-
 832.102
-Art. 87
 
-Assicurazioni contro le malattie
+Ordinanza
+
+Art. 87
 
 Compiti dell’organo di revisione
 
 1 L’organo di revisione effettua ogni anno una revisione ordinaria secondo le dispo-
 
-sizioni del Codice delle obbligazioni246 e della presente ordinanza. Esamina inoltre
+sizioni del Codice delle obbligazioni248 e della presente ordinanza. Esamina inoltre
 se l’amministrazione offre tutte le garanzie d’una gestione corretta e regolare, segnatamente se la sua organizzazione è adeguata e se si attiene alle disposizioni legali e
-interne. In singoli casi, l’UFSP può stabilire altri punti da verificare.247
+interne. In singoli casi, l’UFSP può stabilire altri punti da verificare.249
 2 L’organo di revisione può effettuare revisioni intermedie in loco e senza preavviso,
 segnatamente in caso di dubbi riguardo la tenuta dei conti e l’amministrazione.
 
@@ -3981,12 +4048,12 @@ Rapporti dell’organo di revisione
 
 1 L’organo di revisione stende su ogni revisione annua un rapporto conforme alle
 
-disposizioni del Codice delle obbligazioni248.249
+disposizioni del Codice delle obbligazioni250.251
 2 Due esemplari originali completi e identici di ogni rapporto devono essere trasmes-
 
 si sia al competente organo dell’assicuratore sia all’UFSP. I rapporti sulla revisione
 annua devono essere trasmessi all’UFSP entro il 31 maggio dell’anno seguente e i
-rapporti sulle revisioni intermedie entro tre mesi dalle corrispettive effettuazioni.250
+rapporti sulle revisioni intermedie entro tre mesi dalle corrispettive effettuazioni.252
 3 L’organo di revisione, se constata mancanze, irregolarità, anomalie o altri fatti che
 
 rendono dubbia la sicurezza finanziaria dell’assicuratore o la capacità dello stesso di
@@ -4003,17 +4070,15 @@ Art. 89
 Indicazione dei premi
 
 L’assicuratore deve indicare separatamente per ogni assicurato i premi:
-a.251 dell’assicurazione obbligatoria delle cure medico-sanitarie, scindendo la
+a.253 dell’assicurazione obbligatoria delle cure medico-sanitarie, scindendo la
 parte di premio per il rischio infortuni ivi incluso;
 
-246
-247
 248
 249
 250
 251
-
-58
+252
+253
 
 b.
 
@@ -4033,20 +4098,21 @@ Nuovo testo giusta il n. II 8 dell’all. all’O del 22 ago. 2007 sui revisori,
 1° gen. 2008 (RU 2007 3989).
 Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1717).
 
+59
+
 832.102
-
-Ordinanza
-
 d.
+
+Assicurazioni contro le malattie
 
 degli altri rami d’assicurazione.
 
-Art. 90252
+Art. 90254
 
 Pagamento dei premi
 
 I premi devono essere pagati in anticipo e di regola mensilmente.
-Art. 90a253
+Art. 90a255
 
 Interessi compensativi
 
@@ -4057,10 +4123,10 @@ differenze di premi che l’assicuratore deve risarcire ai sensi dell’articolo
 2 Il tasso sull’interesse compensativo ammonta al 5 per cento all’anno. Per il calcolo
 
 sono applicabili per analogia le disposizioni dell’articolo 7 dell’ordinanza
-dell’11 settembre 2002254 concernente la legge sulla parte generale del diritto delle
+dell’11 settembre 2002256 concernente la legge sulla parte generale del diritto delle
 assicurazioni sociali.
-Art. 90b255
-Art. 90c256
+Art. 90b257
+Art. 90c258
 
 Premi minimi
 
@@ -4083,12 +4149,14 @@ Graduazione dei premi
 della legge, la differenza tra i premi dell’assicurazione ordinaria con copertura degli
 infortuni all’interno di uno stesso Cantone non può superare:
 
-252
-253
 254
 255
 256
 257
+258
+259
+
+60
 
 a.
 
@@ -4096,7 +4164,7 @@ il 15 per cento tra la regione 1 e la regione 2;
 
 b.
 
-il 10 per cento tra la regione 2 e la regione 3.257
+il 10 per cento tra la regione 2 e la regione 3.259
 
 Nuovo testo giusta il n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007
 (RU 2007 3573).
@@ -4107,11 +4175,9 @@ del 24 giu. 2009, con effetto dal 1° ago. 2009 (RU 2009 3525).
 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717).
 Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1717).
 
-59
-
 832.102
 
-Assicurazioni contro le malattie
+Ordinanza
 
 2 Per le persone di cui agli articoli 3, 4 e 5, soggette all’assicurazione svizzera,
 
@@ -4120,21 +4186,21 @@ se è provato che i costi differiscono secondo queste regioni.
 3 Per gli assicurati di cui all’articolo 61 capoverso 3 della legge, la graduazione dei
 
 premi secondo i gruppi d’età è effettuata in base all’anno di nascita.
-Art. 91a258
+Art. 91a260
 
 Riduzione dei premi per assoggettamento a un’altra assicurazione
 
-1 …259
+1 …261
 2 Gli assicuratori riducono, per la durata della copertura degli infortuni, i premi
 
 dell’assicurazione obbligatoria delle cure medico-sanitarie delle persone che hanno
-concluso un’assicurazione obbligatoria secondo la LAINF260.261
+concluso un’assicurazione obbligatoria secondo la LAINF262.263
 3 Gli assicuratori possono ridurre, per la durata della copertura degli infortuni, i
 
-premi dell’assicurazione delle cure medico-sanitarie delle persone che hanno stipulato un’assicurazione facoltativa o per accordo ai sensi della LAINF.262
+premi dell’assicurazione delle cure medico-sanitarie delle persone che hanno stipulato un’assicurazione facoltativa o per accordo ai sensi della LAINF.264
 4 Il premio può essere ridotto soltanto della parte che corrisponde alla copertura
 
-degli infortuni, ma al massimo del 7 per cento.263
+degli infortuni, ma al massimo del 7 per cento.265
 Art. 92
 
 Tariffe dei premi
@@ -4165,14 +4231,12 @@ della legge.
 5 Con l’approvazione delle tariffe dei premi oppure anche dopo, l’UFSP può impartire istruzioni all’assicuratore riguardo la determinazione dei premi degli anni
 seguenti.
 
-258
-259
 260
 261
 262
 263
-
-60
+264
+265
 
 Introdotto dal n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3139).
 Abrogato dal n. I dell’O dell’11 dic. 2000 (RU 2001 138).
@@ -4181,13 +4245,15 @@ Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1717).
 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717).
 Introdotto dal n. I dell’O del 26 apr. 2006 (RU 2006 1717).
 
+61
+
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
-Sezione 1a:264
+Sezione 1a:266
 Premi degli assicurati residenti in uno Stato membro
-della Comunità europea, in Islanda o in Norvegia265
+della Comunità europea, in Islanda o in Norvegia267
 Art. 92a
 
 Riscossione dei premi
@@ -4201,18 +4267,24 @@ Calcolo dei premi
 
 1 L’assicuratore calcola per ogni singolo Stato membro della Comunità europea, per
 
-l’Islanda e per la Norvegia i premi dovuti dagli assicurati che vi risiedono.266
+l’Islanda e per la Norvegia i premi dovuti dagli assicurati che vi risiedono.268
 2 L’assicuratore può graduare i premi all’interno di uno degli Stati di cui al capo-
 
 verso 1 se è provato che i costi differiscono secondo le regioni. Sono consentite al
 massimo tre graduazioni regionali. E’ applicabile l’articolo 61 capoverso 3 della
-legge.267
+legge.269
 3 Per la determinazione dei premi, l’assicuratore considera:
+
+266
+267
+268
+269
+270
 
 a.
 
 per gli assicurati per i quali è previsto un rimborso delle prestazioni in base ad
-importi forfettari secondo gli articoli 94 e 95 del regolamento CEE 574/72268:
+importi forfettari secondo gli articoli 94 e 95 del regolamento CEE 574/72270:
 1. i costi della rimunerazione degli importi forfettari,
 2. un supplemento per la costituzione delle riserve giusta l’articolo 78
 capoverso 4, per la copertura dei costi di amministrazione secondo
@@ -4229,14 +4301,8 @@ i costi effettivi secondo l’articolo 93 del regolamento CEE 574/72:
 capoverso 4, per la costituzione degli accantonamenti secondo l’articolo
 83 capoverso 1, per la copertura dei costi di amministrazione secondo
 l’articolo 84 e per una tassa di rischio secondo l’articolo 4 capoversi 2 e
-5 dell’ordinanza del 12 aprile 1995269 sulla compensazione dei rischi
+5 dell’ordinanza del 12 aprile 1995271 sulla compensazione dei rischi
 nell’assicurazione malattie.
-
-264
-265
-266
-267
-268
 
 Introdotta dal n. I dell’O del 3 lug. 2001 (RU 2002 915).
 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1633).
@@ -4247,14 +4313,15 @@ modalità di applicazione del regolamento (CEE) n. 1408/71 (GU n. L 74 del 27 ma
 1972) (codificato anche mediante il regolamento (CE) n. 118/97 del Consiglio del
 2 dic. 1996); modificato per l’ultima volta mediante il regolamento (CE) n. 307/1999
 del Consiglio dell’8 feb. 1999 (GU n. L 38 del 12 feb. 1999).
-269 RS 832.112.1
+271 RS 832.112.1
 
-61
+62
 
 832.102
-Art. 92c270
 
-Assicurazioni contro le malattie
+Ordinanza
+
+Art. 92c272
 
 Contabilità
 
@@ -4276,7 +4343,7 @@ opzionali). Le franchigie opzionali ammontano a 500, 1000, 1500, 2000 e
 2500 franchi per gli adulti e i giovani adulti, a 100, 200, 300, 400, 500 e 600 franchi
 per gli assicurati che non hanno ancora compiuto 18 anni. Un assicuratore può
 offrire franchigie diverse per gli adulti e i giovani adulti. Le offerte dell’assicuratore
-devono essere valide in tutto il Cantone.271
+devono essere valide in tutto il Cantone.273
 2 L’importo annuo massimo dell’aliquota percentuale corrisponde a quello di cui
 
 all’articolo 103 capoverso 2.
@@ -4294,31 +4361,30 @@ sicurato può scegliere una franchigia superiore solo per l’inizio di un anno 
 2 Il passaggio a una franchigia inferiore o a un’altra forma di assicurazione, come
 
 pure il cambiamento dell’assicuratore, è possibile per la fine di un anno civile e con
-preavviso secondo i termini stabiliti nell’articolo 7 capoversi 1 e 2 della legge.272
+preavviso secondo i termini stabiliti nell’articolo 7 capoversi 1 e 2 della legge.274
 3 L’assicurato che cambia assicuratore secondo l’articolo 7 capoversi 2, 3 e 4 della
 
 legge nel corso dell’anno civile mantiene la franchigia scelta presso il precedente
 assicuratore sempreché il nuovo assicuratore eserciti tale forma di assicurazione.
-L’articolo 103 capoverso 4 si applica per analogia.273
+L’articolo 103 capoverso 4 si applica per analogia.275
 
-270
-271
+272
+273
 
 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1633).
 Nuovo testo giusta il n. I dell’O del 26 mag. 2004, in vigore dal 1° gen. 2005
 (RU 2004 3437).
-272 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
+274 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
 (RU 2003 3249).
-273 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
+275 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
 (RU 2003 3249).
 
-62
+63
 
 832.102
-
-Ordinanza
-
 Art. 95
+
+Assicurazioni contro le malattie
 
 c. Premi
 
@@ -4330,12 +4396,12 @@ ambedue queste forme d’assicurazione contribuiscano alla costituzione delle ri
 e alla compensazione dei rischi nella misura esatta secondo i principi attuariali d’assicurazione.
 
 1bis Gli assicuratori stabiliscono l’ammontare della riduzione del premio in base alle
-esigenze attuariali. Si attengono alle riduzioni massime dei premi stabilite nel capoverso 2bis e nell’articolo 90c.274
-2 …275
+esigenze attuariali. Si attengono alle riduzioni massime dei premi stabilite nel capoverso 2bis e nell’articolo 90c.276
+2 …277
 2bis La riduzione dei premi per anno civile non deve superare il 70 per cento del
 rischio di partecipare ai costi assunto dagli assicurati che hanno scelto una franchigia
-più elevata.276
-3 …277
+più elevata.278
+3 …279
 
 Art. 96
 
@@ -4368,30 +4434,30 @@ gli assicurati possono aderire all’assicurazione con bonus. Il passaggio
 dall’assicurazione ordinaria all’assicurazione con bonus è solo possibile per l’inizio
 di un anno civile.
 
-274
+276
 
 Introdotto dal n. I dell’O del 23 feb. 2000 (RU 2000 889). Nuovo testo giusta il n. I
 dell’O del 26 apr. 2006 (RU 2006 1717).
-275 Abrogato dal n. I dell’O del 26 apr. 2006 (RU 2006 1717).
-276 Introdotto dal n. I dell’O del 6 giu. 2003 (RU 2003 3249). Nuovo testo giusta il n. I
-dell'O del 1° lug. 2009, in vigore dal 1° gen. 2010 (RU 2009 4245).
-277 Abrogato dal n. I dell’O del 23 feb. 2000 (RU 2000 889).
+277 Abrogato dal n. I dell’O del 26 apr. 2006 (RU 2006 1717).
+278 Introdotto dal n. I dell’O del 6 giu. 2003 (RU 2003 3249). Nuovo testo giusta il n. I
+dell’O del 1° lug. 2009, in vigore dal 1° gen. 2010 (RU 2009 4245).
+279 Abrogato dal n. I dell’O del 23 feb. 2000 (RU 2000 889).
 
-63
+64
 
 832.102
 
-Assicurazioni contro le malattie
+Ordinanza
 
 2 Il passaggio a un’altra forma di assicurazione o il cambiamento di assicuratore è
 
 possibile per la fine di un anno civile e con preavviso secondo i termini stabiliti
-nell’articolo 7 capoversi 1 e 2 della legge.278
+nell’articolo 7 capoversi 1 e 2 della legge.280
 3 Se l’assicurato cambia assicuratore secondo l’articolo 7 capoverso 2, 3 o 4 della
 
 legge nel corso dell’anno civile, il nuovo assicuratore deve, se esercita l’assicurazione con bonus e se l’assicurato vi aderisce, computare il periodo durante il quale
 quest’ultimo non ha riscosso alcuna prestazione dall’assicurazione con bonus del
-precedente assicuratore.279
+precedente assicuratore.281
 Art. 98
 
 c. Premi
@@ -4440,22 +4506,22 @@ a. Principio
 
 sono esercitare assicurazioni con scelta limitata dei fornitori di prestazioni.
 
-278
+280
 
 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
 (RU 2003 3249).
-279 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
+281 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
 (RU 2003 3249).
 
-64
+65
 
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
 2 Per le assicurazioni con scelta limitata dei fornitori di prestazioni l’assicuratore può
 
-rinunciare in tutto o in parte alla riscossione dell’aliquota percentuale e della franchigia.280
+rinunciare in tutto o in parte alla riscossione dell’aliquota percentuale e della franchigia.282
 Art. 100
 
 b. Adesione e uscita
@@ -4469,10 +4535,10 @@ scelta limitata dei fornitori di prestazioni.
 3 Il passaggio a un’altra forma di assicurazione o il cambiamento di assicuratore è
 
 possibile per la fine di un anno civile e con preavviso secondo i termini stabiliti
-nell’articolo 7 capoversi 1 e 2 della legge.281
+nell’articolo 7 capoversi 1 e 2 della legge.283
 4 È fatto salvo il cambiamento di assicuratore nel corso dell’anno secondo l’arti-
 
-colo 7 capoversi 2, 3 e 4 della legge.282
+colo 7 capoversi 2, 3 e 4 della legge.284
 Art. 101
 
 c. Premi
@@ -4498,20 +4564,21 @@ dell’assicurazione ordinaria dell’assicuratore considerato.
 
 fornitori di prestazioni fornisce le sue prestazioni ad assicurati presso più assicuratori, per gli assicurati può essere stabilito un premio uniforme.
 
-280
+282
 
 Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2272).
-281 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
+283 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003
 (RU 2003 3249).
-282 Introdotto dal n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003 (RU 2003 3249).
+284 Introdotto dal n. I dell’O del 6 giu. 2003, in vigore dal 1° ott. 2003 (RU 2003 3249).
 
-65
+66
 
 832.102
-Art. 101a283
 
-Assicurazioni contro le malattie
+Ordinanza
+
+Art. 101a285
 
 Forme particolari d’assicurazione per gli assicurati residenti in uno
 Stato membro della Comunità europea, in Islanda o in Norvegia
@@ -4544,32 +4611,32 @@ Franchigia e aliquota percentuale
 
 1 La franchigia prevista nell’articolo 64 capoverso 2 lettera a della legge ammonta a
 
-300 franchi per anno civile.284
+300 franchi per anno civile.286
 2 L’importo annuo massimo dell’aliquota percentuale secondo l’articolo 64 capover-
 
-so 2 lettera b della legge ammonta a 700285 franchi per gli assicurati adulti e a
-350 franchi per gli assicurati che non hanno ancora compiuto 18 anni.286
+so 2 lettera b della legge ammonta a 700287 franchi per gli assicurati adulti e a
+350 franchi per gli assicurati che non hanno ancora compiuto 18 anni.288
 3 Per la riscossione della franchigia e dell’aliquota percentuale è determinante la data
 della cura.
 4 In caso di cambiamento dell’assicuratore nel corso di un anno civile, il nuovo assi-
 
 curatore computa la franchigia e l’aliquota percentuale già fatturate in questo stesso
 
-283
+285
 
 Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2002 915). Nuovo testo giusta il n. I dell’O
 del 22 mag. 2002 (RU 2002 1633).
-284 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 3249).
-285 RU 2003 3991
 286 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3249).
+287 RU 2003 3991
+288 Nuovo testo giusta il n. I dell’O del 6 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 3249).
 
-66
+67
 
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
 anno. Se nessuna franchigia e nessuna aliquota percentuale sono state fatturate, il
 computo sarà effettuato a prova addotta dall’assicurato.
@@ -4577,19 +4644,19 @@ computo sarà effettuato a prova addotta dall’assicurato.
 gli assicuratori possono riscuotere un importo forfetario per la franchigia e l’aliquota
 percentuale in caso di ricorso a prestazioni. Questo importo forfetario ammonta a
 franchi 250 per un periodo di 90 giorni. Esso non può essere offerto in combinazione
-con forme speciali di assicurazione di cui agli articoli 93–101a.287
+con forme speciali di assicurazione di cui agli articoli 93–101a.289
 6 Per gli assicurati residenti in uno Stato membro della Comunità europea, in Islan-
 
 da, nel Liechtenstein o in Norvegia e che in caso di soggiorno in Svizzera hanno
 diritto all’assistenza reciproca internazionale in materia di prestazioni in base
 all’articolo 95a della legge, viene riscosso un importo globale per la franchigia e per
 l’aliquota percentuale. Questo importo ammonta, per un periodo di 30 giorni, a
-92 franchi per gli adulti e a 33 franchi per gli assicurati che non hanno ancora compiuto 18 anni.288
+92 franchi per gli adulti e a 33 franchi per gli assicurati che non hanno ancora compiuto 18 anni.290
 7 I capoversi 1–4 si applicano per analogia agli assicurati che risiedono in uno Stato
 
 membro della Comunità europea, in Islanda o in Norvegia, e che lavorano in Svizzera e agli assicurati che risiedono in Austria, Belgio, Francia, Germania, Paesi Bassi o
-Ungheria e che possono scegliere di farsi curare nello Stato di residenza o in Svizzera ai sensi dell’articolo 95a lettera a della legge.289
-Art. 104290
+Ungheria e che possono scegliere di farsi curare nello Stato di residenza o in Svizzera ai sensi dell’articolo 95a lettera a della legge.291
+Art. 104292
 
 Contributo ai costi di degenza ospedaliera
 
@@ -4620,33 +4687,33 @@ Aumento, riduzione e soppressione della partecipazione ai costi
 costi più alta ai sensi dell’articolo 64 capoverso 6 lettera a della legge e ne stabilisce
 l’ammontare. Può inoltre prevedere una partecipazione ai costi più alta se le prestazioni:
 a.
+289
 
 sono state fornite per un determinato periodo;
 
-287
-
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5075). Vedi anche le disp. fin.
 di detta mod. alla fine del presente testo.
-288 Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2002 915). Nuovo testo giusta il n. I dell’O
+290 Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2002 915). Nuovo testo giusta il n. I dell’O
 del 6 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 3249).
-289 Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2002 915). Nuovo testo giusta il n. I dell’O
+291 Introdotto dal n. I dell’O del 3 lug. 2001 (RU 2002 915). Nuovo testo giusta il n. I dell’O
 del 9 nov. 2005, in vigore dal 1° feb. 2006 (RU 2005 5639).
-290 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
+292 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6161).
 
-67
+68
 
 832.102
-b.
 
-Assicurazioni contro le malattie
+Ordinanza
+
+b.
 
 hanno raggiunto un determinato volume.
 
 1bis Il dipartimento designa i medicamenti per i quali deve essere pagata un’aliquota
 
 percentuale più elevata ai sensi dell’articolo 64 capoverso 6 lettera a e ne stabilisce
-l’entità.291
+l’entità.293
 2 Se
 
 l’aliquota percentuale è aumentata rispetto a quella prevista nell’articolo 64
@@ -4658,11 +4725,11 @@ conta solo per metà nel calcolo dell’importo massimo di cui all’articolo 10
 o soppressa ai sensi dell’articolo 64 capoverso 6 lettera b della legge. Esso stabilisce
 l’ammontare della partecipazione ai costi ridotta.
 3bis Il dipartimento designa le prestazioni di cui all’articolo 64 capoverso 6 lettera d
-della legge, per le quali la franchigia non è dovuta.292
+della legge, per le quali la franchigia non è dovuta.294
 4 Prima di emanare le disposizioni di cui ai capoversi 1, 3 e 3bis, il dipartimento sente
-la commissione competente.293
+la commissione competente.295
 
-Sezione 3a:294
+Capitolo 3a:296
 Mancato pagamento dei premi e delle partecipazioni ai costi
 Art. 105a
 
@@ -4670,7 +4737,7 @@ Interessi di mora
 
 Il tasso degli interessi di mora sui premi scaduti secondo l’articolo 26 capoverso 1
 LPGA è del 5 per cento all’anno.
-Art. 105b295
+Art. 105b297
 
 Procedura di diffida e di esecuzione
 
@@ -4690,13 +4757,11 @@ da altri eventuali pagamenti arretrati.
 con un pagamento tempestivo, l’assicuratore può riscuotere, in misura appropriata,
 spese amministrative, se una misura siffatta è prevista dalle disposizioni generali sui
 diritti e sugli obblighi dell’assicurato.
-291
-292
 293
 294
 295
-
-68
+296
+297
 
 Introdotto dal n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5639).
 Introdotto dal n. I dell’O dell’11 dic. 2000 (RU 2001 138).
@@ -4704,11 +4769,12 @@ Nuovo testo giusta il n. I dell’O dell’11 dic. 2000 (RU 2001 138).
 Introdotta dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3573).
 Vedi anche le disp. fin. della mod. del 27 giu. 2007 alla fine del presente testo.
 
+69
+
 832.102
+Art. 105c298
 
-Ordinanza
-
-Art. 105c296
+Assicurazioni contro le malattie
 
 Sospensione della presa a carico dei costi delle prestazioni
 
@@ -4759,15 +4825,15 @@ europea, in Islanda o in Norvegia
 
 o in Norvegia non paga i premi e le partecipazioni ai costi oggetto di una diffida
 entro il termine supplementare di 30 giorni, l’assicuratore deve sospendere la presa a
-carico dei costi delle prestazioni senza avviare previamente una procedura di esecu296
+carico dei costi delle prestazioni senza avviare previamente una procedura di esecu298
+
+70
 
 Vedi anche le disp. fin. della mod. del 27 giu. 2007 alla fine del presente testo.
 
-69
-
 832.102
 
-Assicurazioni contro le malattie
+Ordinanza
 
 zione. Deve nel contempo informare l’assicurato e l’istituzione di assistenza competente nel luogo di residenza del medesimo in merito alla sospensione.
 2 La sospensione termina non appena sono stati pagati i premi e le partecipazioni ai
@@ -4777,8 +4843,8 @@ costi oggetto di una diffida, nonché gli interessi di mora scaduti.
 
 sono compensare le prestazioni con i premi o le partecipazioni ai costi loro dovuti.
 
-Capitolo 4:297 Riduzione dei premi da parte dei Cantoni
-Art. 106298
+Capitolo 4:299 Riduzione dei premi da parte dei Cantoni
+Art. 106300
 
 Riduzione dei premi da parte dei Cantoni per gli assicurati
 con un permesso di dimora valido per almeno tre mesi
@@ -4790,7 +4856,7 @@ Art. 106a
 
 Riduzione dei premi da parte dei Cantoni per gli assicurati
 che risiedono in uno Stato membro della Comunità europea,
-in Islanda o in Norvegia299
+in Islanda o in Norvegia301
 
 1 Per le seguenti persone la riduzione dei premi è praticata secondo l’articolo 65a
 
@@ -4812,21 +4878,21 @@ i familiari assicurati di una persona assicurata che esercita un’attività luc
 2 All’atto di verificare le modeste condizioni economiche degli assicurati residenti in
 
 uno Stato membro della Comunità europea, in Islanda o in Norvegia, i Cantoni non
-possono prendere in considerazione il reddito e la sostanza netta dei familiari assoggettati alla procedura ai sensi dell’articolo 66a della legge.300
+possono prendere in considerazione il reddito e la sostanza netta dei familiari assoggettati alla procedura ai sensi dell’articolo 66a della legge.302
 
-297
+299
 
 Nuovo testo giusta il n. I dell’O del 3 lug. 2001, in vigore dal 1° giu. 2002
 (RU 2002 915).
-298 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1633).
-299 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1633).
 300 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1633).
+301 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1633).
+302 Nuovo testo giusta il n. I dell’O del 22 mag. 2002 (RU 2002 1633).
 
-70
+71
 
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
 Seconda parte: Assicurazione facoltativa d’indennità giornaliera
 Art. 107
@@ -4839,7 +4905,7 @@ Art. 108
 Tariffa dei premi
 
 L’articolo 92 si applica per analogia.
-Art. 108a301
+Art. 108a303
 
 Pagamento dei premi, interessi di mora e interessi rimunerativi
 
@@ -4857,23 +4923,25 @@ Parte terza: Regole di coordinamento
 Titolo 1: Coordinamento delle prestazioni
 Capitolo 1: Relazioni con altre assicurazioni sociali
 Sezione 1: Limiti dell’obbligo di fornire prestazioni
-Art. 110302
+Art. 110304
 
 Principio
 
 Ove, in un caso d’assicurazione, prestazioni dell’assicurazione malattie concorrano
-con prestazioni di uguale natura dell’assicurazione infortuni secondo la LAINF303,
+con prestazioni di uguale natura dell’assicurazione infortuni secondo la LAINF305,
 dell’assicurazione militare, dell’assicurazione per la vecchiaia e per i superstiti,
-dell’assicurazione per l’invalidità o della legge federale del 25 settembre 1952304
+dell’assicurazione per l’invalidità o della legge federale del 25 settembre 1952306
 sull’indennità di perdita di guadagno per chi presta servizio o in caso di maternità, le
 prestazioni di queste altre assicurazioni sono poziori. È fatto salvo l’articolo 128
-dell’ordinanza del 20 dicembre 1982305 sull’assicurazione contro gli infortuni.
+dell’ordinanza del 20 dicembre 1982307 sull’assicurazione contro gli infortuni.
 
-301
-302
 303
 304
 305
+306
+307
+
+72
 
 Introdotto dal n. I dell’O dell’11 set. 2002 (RU 2002 3908). Nuovo testo giusta il n. I
 dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3573).
@@ -4883,16 +4951,15 @@ RS 832.20
 RS 834.1
 RS 832.202
 
-71
-
 832.102
-Art. 111
 
-Assicurazioni contro le malattie
+Ordinanza
+
+Art. 111
 
 Notifica dell’infortunio
 
-Gli assicurati devono notificare al loro assicuratore-malattie gli infortuni non notificati a un assicuratore-infortuni o all’assicurazione militare.306 Essi devono fornire le
+Gli assicurati devono notificare al loro assicuratore-malattie gli infortuni non notificati a un assicuratore-infortuni o all’assicurazione militare.308 Essi devono fornire le
 informazioni riguardanti:
 a.
 
@@ -4914,8 +4981,8 @@ militare
 
 1 Ove, in caso di malattia o d’infortunio, non è certo se l’obbligo di fornire presta-
 
-zioni spetti all’assicurazione contro gli infortuni secondo la LAINF307 o all’assicurazione militare, l’assicuratore-malattie può anticipare spontaneamente le prestazioni
-che assicura, a condizione che sia garantito il suo pieno diritto alla ripetizione.308
+zioni spetti all’assicurazione contro gli infortuni secondo la LAINF309 o all’assicurazione militare, l’assicuratore-malattie può anticipare spontaneamente le prestazioni
+che assicura, a condizione che sia garantito il suo pieno diritto alla ripetizione.310
 2 Se una persona è assicurata per l’indennità giornaliera presso più assicuratori-
 
 malattie, l’obbligo di anticipare le prestazioni incombe ad ognuno di questi assicuratori.
@@ -4926,30 +4993,30 @@ In relazione con l’assicurazione per l’invalidità
 Se l’assicurato ha chiesto prestazioni sia all’assicuratore-malattie sia all’assicurazione per l’invalidità, l’assicuratore-malattie deve fornire a titolo provvisorio una
 garanzia di pagamento per i costi della cura medico-sanitaria finché sia stabilita
 l’assicurazione che assume il caso.
-Art. 114309
+Art. 114311
 
 Obbligo d’informare
 
 L’assicuratore-malattie che anticipa le prestazioni deve avvertire l’assicurato circa il
 diritto di ricorso reciproco di cui all’articolo 71 LPGA.
 
-306
+308
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3908).
-307 RS 832.20
-308 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+309 RS 832.20
+310 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3908).
-309 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+311 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3908).
 
-72
+73
 
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
-Art. 115310
+Art. 115312
 Art. 116
 
 Tariffe differenti
@@ -5003,17 +5070,17 @@ valevole per lui.
 
 applicando le tariffe valevoli per l’assicuratore tenuto al rimborso, i fornitori di prestazioni devono versargli la differenza.
 
-310
+312
+
+74
 
 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3908).
 
-73
+Ordinanza
 
 832.102
 
-Assicurazioni contro le malattie
-
-Sezione 4:311 Obbligo dell’assicuratore d’informare
+Sezione 4:313 Obbligo dell’assicuratore d’informare
 Art. 120
 L’assicurato deve essere informato sulla comunicazione di dati (art. 84a LAMal) e
 sull’assistenza amministrativa (art. 32 cpv. 2 LPGA e art. 82 LAMal).
@@ -5021,7 +5088,7 @@ Art. 121
 Abrogato
 
 Capitolo 2: Sovrindennizzo
-Art. 122312
+Art. 122314
 1 Trattandosi di prestazioni in natura, vi è sovrindennizzo nella misura in cui, per lo
 
 stesso danno alla salute, le corrispettive prestazioni delle assicurazioni sociali superano segnatamente i limiti seguenti:
@@ -5043,43 +5110,43 @@ l’indennità giornaliera che assicura e l’importo totale delle indennità gi
 assicurate.
 
 …
-Art. 123 a 126313
+Art. 123 a 126315
 Abrogati
 
-311
+313
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3908).
-312 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+314 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3908).
-313 Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3908).
+315 Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3908).
 
-74
+75
 
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
 Parte quarta: Decisione, spese di comunicazione e pubblicazione
-di dati314
-Art. 127315
+di dati316
+Art. 127317
 
 Decisione
 
 L’assicuratore è tenuto a emanare entro 30 giorni le decisioni richieste secondo
 l’articolo 51 capoverso 2 LPGA.
-Art. 128 e 129316
+Art. 128 e 129318
 
-…317
-Art. 130318
+…319
+Art. 130320
 
-Spese di comunicazione e di pubblicazione dei dati319
+Spese di comunicazione e di pubblicazione dei dati321
 
 1 Nei casi di cui all’articolo 84a capoverso 5 della legge, è riscosso un emolumento
 
 se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche
 particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli
-articoli 14 e 16 dell’ordinanza del 10 settembre 1969320 sulle tasse e spese nella
+articoli 14 e 16 dell’ordinanza del 10 settembre 1969322 sulle tasse e spese nella
 procedura amministrativa.
 2 Per le pubblicazioni di cui all’articolo 84a capoverso 3 della legge è riscosso un
 emolumento a copertura delle spese.
@@ -5087,18 +5154,20 @@ emolumento a copertura delle spese.
 
 tato o per altri gravi motivi.
 
-314
-315
 316
 317
 318
 319
 320
+321
+322
+
+76
 
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3908).
-Abrogato dal n. I dell’O del 22 nov. 2000 (RU 2000 2911). Nuovo testo giusta il n. I
-dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3908).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
+(RU 2002 3908).
 Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3908).
 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3908).
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
@@ -5107,15 +5176,13 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 (RU 2002 3908).
 RS 172.041.0
 
-75
-
 832.102
 
-Assicurazioni contro le malattie
+Ordinanza
 
 Parte quinta: Disposizioni finali
 Titolo 1: Disposizioni transitorie
-Art. 131321
+Art. 131323
 Art. 132
 
 Rapporti d’assicurazione esistenti
@@ -5138,11 +5205,11 @@ contratto può essere stipulato con la stessa cassa malati o con un altro assicu
 sensi dell’articolo 11 della legge. Il finanziamento delle prestazioni corrispondenti a
 quelle dell’assicurazione obbligatoria delle cure medico-sanitarie è retto dai principi
 dell’assicurazione sociale malattie. I rapporti d’assicurazione soggiacciono alla
-legge del 2 aprile 1908322 sul contratto d’assicurazione.323
+legge del 2 aprile 1908324 sul contratto d’assicurazione.325
 4 Se una cura iniziata prima del 1° gennaio 1997 continua dopo questa data, la cassa
 
-malati deve mantenere il rapporto d’assicurazione sino alla fine della cura conformemente al diritto previgente.324
-Art. 133325
+malati deve mantenere il rapporto d’assicurazione sino alla fine della cura conformemente al diritto previgente.326
+Art. 133327
 Art. 134
 
 Fornitori di prestazioni
@@ -5157,13 +5224,11 @@ diritto cantonale, entro un anno a contare dall’entrata in vigore della legge.
 zazione della presente ordinanza, hanno conseguito la loro formazione ed esercitato
 a titolo indipendente prima dell’entrata in vigore della legge, possono esercitare a
 
-321
-322
 323
 324
 325
-
-76
+326
+327
 
 Abrogato dal n. IV 51 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
@@ -5172,12 +5237,14 @@ Introdotto dal n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1
 Introdotto dal n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997 (RU 1996 3139).
 Abrogato dal n. I dell’O del 25 giu. 1997 (RU 1997 1639).
 
+77
+
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
 carico dell’assicurazione malattie secondo il nuovo diritto se autorizzati, giusta il
-diritto cantonale, entro quattro anni dall’entrata in vigore della legge.326
+diritto cantonale, entro quattro anni dall’entrata in vigore della legge.328
 3 I laboratori già ammessi in virtù degli articoli 53 e 54 come fornitori di prestazioni
 
 per l’esecuzione di esami genetici possono continuare a effettuare tali esami fino alla
@@ -5189,29 +5256,31 @@ soddisfano le condizioni d’ammissione di cui agli articoli 53 e 54; e
 b.
 
 presentano la domanda d’autorizzazione entro tre mesi dall’entrata in vigore
-dell’ordinanza del 14 febbraio 2007327 sugli esami genetici sull’essere
-umano.328
+dell’ordinanza del 14 febbraio 2007329 sugli esami genetici sull’essere
+umano.330
 
 Art. 135
 
 Garanzia della qualità
 
 Le convenzioni di cui all’articolo 77 capoverso 1 vanno stipulate entro il 31 dicembre 1997.
-Art. 136329
+Art. 136331
 
 Titolo 2: Entrata in vigore
 Art. 137
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-Disposizione finale della modifica del 17 settembre 1997330
-Disposizioni finali della modifica del 23 febbraio 2000331
+Disposizione finale della modifica del 17 settembre 1997332
+Disposizioni finali della modifica del 23 febbraio 2000333
 
-326
-327
 328
 329
 330
 331
+332
+333
+
+78
 
 Nuovo testo giusta il n. I dell’O del 25 nov. 1996, in vigore dal 1° gen. 1997
 (RU 1996 3139).
@@ -5225,24 +5294,22 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Abrogate dal n. IV 51 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
-77
+Ordinanza
 
 832.102
 
-Assicurazioni contro le malattie
-
-Disposizione finale della modifica del 2 ottobre 2000332
+Disposizione finale della modifica del 2 ottobre 2000334
 Per determinati gruppi di medicamenti, l’UFSP può rinunciare durante cinque anni
 al massimo all’adeguamento dei prezzi alla struttura dei prezzi di cui all’articolo 67
 oppure prevedere un adeguamento scaglionato.
 
-Disposizioni finali della modifica del 22 maggio 2002333
-Disposizioni finali della modifica del 26 giugno 2002334
+Disposizioni finali della modifica del 22 maggio 2002335
+Disposizioni finali della modifica del 26 giugno 2002336
 Le procedure pendenti all’entrata in vigore della presente modifica sono rette dal
 nuovo diritto.
 
-Disposizione finale della modifica del 6 giugno 2003335
-Disposizioni finali della modifica del 26 maggio 2004336
+Disposizione finale della modifica del 6 giugno 2003337
+Disposizioni finali della modifica del 26 maggio 2004338
 1 Gli assicuratori devono informare per scritto ogni assicurato entro il 31 ottobre
 
 2004 al più tardi sulle nuove franchigie opzionali e sulle riduzioni dei premi accordate in relazione ad esse.
@@ -5255,19 +5322,17 @@ opzionale possono tuttavia scegliere un’altra franchigia o passare all’assic
 ordinaria se lo comunicano per scritto all’assicuratore al più tardi entro il
 30 novembre 2004.
 
-Disposizioni finali della modifica del 3 dicembre 2004337
+Disposizioni finali della modifica del 3 dicembre 2004339
 1 Per diplomi ai sensi degli articoli 45, 47–49 e 50a si intendono anche i diplomi
 
 rilasciati o ritenuti equipollenti, prima dell’entrata in vigore della presente modifica,
 da un organismo designato in comune dai Cantoni o dal Dipartimento.
-332
-333
 334
 335
 336
 337
-
-78
+338
+339
 
 RU 2000 2835
 Abrogate dal n. IV 51 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
@@ -5278,27 +5343,29 @@ diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 RU 2004 3437
 RU 2004 5075
 
+79
+
 832.102
 
-Ordinanza
+Assicurazioni contro le malattie
 
 2 Per quanto concerne i rapporti assicurativi conclusi prima dell’entrata in vigore
 
 della presente modifica dell’articolo 103 capoverso 5, la normativa previgente si
 applica alla durata contrattuale convenuta, ma al massimo sino al 31 dicembre 2005.
 
-Disposizioni finali della modifica del 9 novembre 2005338
-Disposizioni finali della modifica del 26 aprile 2006339
+Disposizioni finali della modifica del 9 novembre 2005340
+Disposizioni finali della modifica del 26 aprile 2006341
 1 Gli assicuratori devono applicare le prescrizioni di cui all’articolo 6a entro il
 
 1° agosto 2006.
 2 Per gli assicurati il cui obbligo di assicurazione è stato sospeso prima del 1° luglio
 
-2006 a causa del servizio militare, l’articolo 10a si applica nel suo tenore precedente340.
+2006 a causa del servizio militare, l’articolo 10a si applica nel suo tenore precedente342.
 3 Gli articoli 65–65c nonché 66a si applicano ai medicamenti che sono stati ammessi
 
 nell’elenco delle specialità prima dell’entrata in vigore della presente modifica.
-4 …341
+4 …343
 5 Durante i primi due anni civili successivi all’entrata in vigore della presente modi-
 
 fica, invece che alla percentuale secondo l’articolo 78, la riserva di sicurezza deve
@@ -5320,17 +5387,19 @@ tra 50 000 e 150 000
 tra 150 000 e 250 000
 più di 250 000
 
-Disposizioni transitorie della modifica del 27 giugno 2007342
+Disposizioni transitorie della modifica del 27 giugno 2007344
 1 Per i preparati originali ammessi nell’elenco delle specialità prima dell’entrata in
 vigore della presente modifica si applica l’articolo 65a nella versione del 26 aprile
-2006343.
+2006345.
 
-338
-339
 340
 341
 342
 343
+344
+345
+
+80
 
 Abrogate dal n. IV 51 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
@@ -5340,11 +5409,9 @@ Abrogato dal n. I dell’O del 27 giu. 2007, con effetto dal 1° ago. 2007 (RU 2
 RU 2007 3573
 RU 2006 1717
 
-79
+Ordinanza
 
 832.102
-
-Assicurazioni contro le malattie
 
 2 I preparati originali e i generici ammessi nell’elenco delle specialità tra il 1° genna-
 
@@ -5366,12 +5433,12 @@ premi e le partecipazioni ai costi, nonché gli interessi di mora e le spese
 d’esecuzione non pagati, scaduti prima del 1° gennaio 2006, non impediscono un
 cambiamento di assicuratore.
 
-Disposizione transitoria della modifica del 22 agosto 2007344
+Disposizione transitoria della modifica del 22 agosto 2007346
 Le disposizioni della presente ordinanza relative all’ufficio di revisione valgono a
 partire dal primo esercizio annuale che inizia con l’entrata in vigore della presente
 modifica o in seguito.
 
-Disposizioni finali della modifica del 22 ottobre 2008345
+Disposizioni finali della modifica del 22 ottobre 2008347
 1 L’organizzazione menzionata nell’articolo 49 capoverso 2 della legge inizia la sua
 
 attività al più tardi il 31 gennaio 2009. I partner tariffali e i Cantoni comunicano al
@@ -5391,33 +5458,33 @@ strumenti per la sorveglianza dell’evoluzione dei costi e del volume delle pre
 ogni caso ai sensi dell’articolo 59e al più tardi al momento della presentazione della
 prima richiesta di approvazione secondo il capoverso 2.
 
-344
-345
-
-80
+346
+347
 
 RU 2007 3989
 RU 2008 5097
 
-Ordinanza
+81
 
 832.102
 
-Disposizione finale della modifica del 13 marzo 2009346
+Assicurazioni contro le malattie
+
+Disposizione finale della modifica del 13 marzo 2009348
 In collaborazione con l’UFSP, con gli uffici preposti al versamento delle rendite e
 con le competenti rappresentanze svizzere all’estero, l’istituzione comune informa i
 redditieri residenti in uno dei nuovi Stati membri della Comunità europea dell’obbligo di assicurarsi, al più tardi tre mesi dopo l’entrata in vigore del Protocollo del
-27 maggio 2008347 relativo all’estensione dell’Accordo sulla libera circolazione
+27 maggio 2008349 relativo all’estensione dell’Accordo sulla libera circolazione
 delle persone alla Bulgaria e alla Romania, considerata la partecipazione della Bulgaria e della Romania, in qualità di parti contraenti, a seguito alla loro adesione
 all’Unione europea. Queste informazioni valgono d’ufficio per tutti i familiari residenti in uno dei nuovi Stati membri della Comunità europea. La Confederazione
 prende a suo carico le spese d’informazione dell’istituzione comune.
 
-Disposizione transitoria della modifica del 24 giugno 2009348
+Disposizione transitoria della modifica del 24 giugno 2009350
 Per i progetti pilota di cui all’articolo 36a approvati prima dell’entrata in vigore
 della modifica del 24 giugno 2009 la durata di quattro anni è ridotta del tempo già
 trascorso al momento dell’entrata in vigore della presente modifica.
 
-Disposizioni transitorie della modifica del 1° luglio 2009349
+Disposizioni transitorie della modifica del 1° luglio 2009351
 1 L’UFSP esamina se i prezzi di fabbrica per la consegna dei preparati originali
 
 ammessi nell’elenco delle specialità tra il 1° gennaio 1955 e il 31 dicembre 2006
@@ -5441,21 +5508,21 @@ vigenti il 1° ottobre 2009. L’UFSP calcola il prezzo medio di fabbrica per la
 Francia e Austria e lo converte in franchi svizzeri in base al corso medio del cambio
 vigente tra i mesi di aprile e settembre 2009.
 
-346
-347
 348
 349
+350
+351
+
+82
 
 RU 2009 1825
 RS 0.142.112.681.1
 RU 2009 3525
 RU 2009 4245
 
-81
+Ordinanza
 
 832.102
-
-Assicurazioni contro le malattie
 
 4 L’UFSP riduce il prezzo di fabbrica per la consegna dei preparati originali con
 
@@ -5486,14 +5553,14 @@ adeguati dal 1° marzo 2010. Nel quadro di questo riesame straordinario dei prez
 sono considerati economici i generici il cui prezzo di fabbrica per la consegna sia
 inferiore di almeno il 10 per cento rispetto al prezzo medio di fabbrica per la consegna vigente il 1° ottobre 2009 del corrispettivo preparato originale all’estero. Il
 prezzo medio di fabbrica per la consegna è calcolato in base ai prezzi vigenti in
-Austria, Danimarca, Francia, Germania, Paesi Bassi e Regno Unito.350
+Austria, Danimarca, Francia, Germania, Paesi Bassi e Regno Unito.352
 7 Il supplemento attinente al prezzo e il supplemento per imballaggio di cui all’arti-
 
 colo 67 capoverso 1quater di tutti i preparati ammessi nella lista delle specialità fino
 all’entrata in vigore della modifica del 1° luglio 2009 sono riesaminati fino al
 1° gennaio 2010 e adeguati dal 1° marzo 2010.
 
-Disposizioni transitorie della modifica del 3 dicembre 2010351
+Disposizioni transitorie della modifica del 3 dicembre 2010353
 1 Gli assicuratori devono trasmettere all’UFSP, per informazione, il regolamento di
 
 collocamento entro un anno dall’entrata in vigore della modifica del 3 dicembre
@@ -5506,24 +5573,23 @@ la chiusura dei conti annuali del 31 dicembre 2011. I collocamenti giusta l’ar
 
 collocamenti secondo l’articolo 80d capoverso 1 lettera e esistenti al momento
 dell’entrata in vigore della modifica del 3 dicembre 2010.
-350
+352
 
-Nuovo testo giusta il n. I dell'O dell'11 set. 2009, in vigore dal 1° ott. 2009
+Nuovo testo giusta il n. I dell’O dell’11 set. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4759).
-351 RU 2010 6155
+353 RU 2010 6155
 
-82
-
-Ordinanza
+83
 
 832.102
+
+Assicurazioni contro le malattie
+
 Allegato
 
 Abrogazione e modifica di ordinanze
 1. Sono abrogate:
 
-352
-353
 354
 355
 356
@@ -5531,54 +5597,58 @@ Abrogazione e modifica di ordinanze
 358
 359
 360
+361
+362
+
+84
 
 a.
 
-l’ordinanza I del 22 dicembre 1964352 sull’assicurazione contro le malattie
+l’ordinanza I del 22 dicembre 1964354 sull’assicurazione contro le malattie
 concernente la contabilità e il controllo delle casse malati e delle federazioni
 di riassicurazione riconosciute dalla Confederazione, come pure il calcolo
 dei sussidi federali;
 
 b.
 
-l’ordinanza II del 22 dicembre 1964353 sull’assicurazione contro le malattie
+l’ordinanza II del 22 dicembre 1964355 sull’assicurazione contro le malattie
 concernente l’assicurazione collettiva esercitata dalle casse malati riconosciute dalla Confederazione;
 
 c.
 
-l’ordinanza III del 15 gennaio 1965354 sull’assicurazione contro le malattie
+l’ordinanza III del 15 gennaio 1965356 sull’assicurazione contro le malattie
 concernente le prestazioni delle casse malati e delle federazioni di riassicurazione riconosciute dalla Confederazione;
 
 d.
 
-l’ordinanza IV del 15 gennaio 1965355 sull’assicurazione contro le malattie
+l’ordinanza IV del 15 gennaio 1965357 sull’assicurazione contro le malattie
 concernente il riconoscimento, per la medesima, dei certificati cantonali
 d’idoneità rilasciati ai chiropratici;
 
 e.
 
-l’ordinanza V del 2 febbraio 1965356 sull’assicurazione contro le malattie
+l’ordinanza V del 2 febbraio 1965358 sull’assicurazione contro le malattie
 concernente il riconoscimento delle casse malati e delle federazioni di riassicurazione come pure la loro sicurezza finanziaria;
 
 f.
 
-l’ordinanza VI dell’11 marzo 1966357 sull’assicurazione contro le malattie
+l’ordinanza VI dell’11 marzo 1966359 sull’assicurazione contro le malattie
 concernente l’autorizzazione data al personale sanitario ausiliario di esercitare a carico dell’assicurazione contro le malattie;
 
 g.
 
-l’ordinanza VII del 29 marzo 1966358 sull’assicurazione contro le malattie
+l’ordinanza VII del 29 marzo 1966360 sull’assicurazione contro le malattie
 concernente l’autorizzazione data ai laboratori di eseguire analisi a carico
 dell’assicurazione contro le malattie;
 
 h.
 
-l’ordinanza VIII del 30 ottobre 1968359 sull’assicurazione contro le malattie
+l’ordinanza VIII del 30 ottobre 1968361 sull’assicurazione contro le malattie
 concernente la scelta dei medicamenti e delle analisi;
 
 i.
 
-l’ordinanza del 22 novembre 1989360 concernente l’esercizio di altri generi
+l’ordinanza del 22 novembre 1989362 concernente l’esercizio di altri generi
 d’assicurazione da parte delle casse malati riconosciute.
 
 [RU 1964 1329, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 art. 18]
@@ -5593,17 +5663,21 @@ d’assicurazione da parte delle casse malati riconosciute.
 [RU 1968 1282, 1982 2178, 1984 1486, 1986 89, 1988 1563]
 [RU 1989 2430]
 
-83
+Ordinanza
 
 832.102
 
-Assicurazioni contro le malattie
-
 2. a 10.
-...361
+...363
 
-361
-
-84
+363
 
 Le modifiche possono essere consultate alla RU 1995 3867.
+
+85
+
+832.102
+
+86
+
+Assicurazioni contro le malattie
