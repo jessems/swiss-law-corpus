@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.3"
 title: "Arrêté sur l'exécution du travail d'intérêt général"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/55815/fr"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/55816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10514"
 format: "pdf"
 ---
@@ -17,9 +17,14 @@ avril
 Arrêté
 sur l'exécution du travail d'intérêt général
 
+Etat au
+er
+1 mars 2011
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 274 et suivants du code de procédure pénale neuchâtelois
-(CPPN), du 19 avril 19451);
+vu le code pénal (CP), du 21 décembre 19371);
+vu la loi sur l'application et l'exécution des peines et des mesures pour les
+personnes adultes (LPMPA), du 27 janvier 20102);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 sécurité et des finances
 arrête:
@@ -39,8 +44,8 @@ général, dont l'exécution est confiée au canton de Neuchâtel.
 Autorités
 d'application
 
-Art. 2 Le service pénitentiaire, par l'office d'application des peines, est
-l'autorité d'application du présent arrêté.
+Art. 23) Le service pénitentiaire, par l'office d'application des peines et
+mesures, est l'autorité d'application du présent arrêté.
 
 CHAPITRE 2
 Organisation du travail
@@ -60,19 +65,29 @@ Le travail d'intérêt général doit être accompli sur une période fixée de 
 cas par l'autorité d'application, mais qui ne doit pas dépasser:
 a) un an, lorsqu'il est relatif à une contravention;
 b) deux ans, lorsqu'il est relatif à un délit.
+o
+
+FO 2007 N 26
+1)
+er
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011; RS
+311.0
+2)
+er
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011; RSN
+351.0
+3)
+er
+Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011
+
+1
+
+351.3
 3
 
 En tout état de cause, le condamné doit déployer tous les efforts que l'on peut
 raisonnablement exiger de lui pour effectuer le travail d'intérêt général dans les
 plus brefs délais.
-
-FO 2007 No 26
-1)
-RSN 322.0
-
-1
-
-351.3
 Début et fin de
 l'exécution
 
@@ -145,6 +160,10 @@ la justifie immédiatement.
 
 Le condamné adopte un comportement irréprochable durant l'exécution de
 son travail.
+
+2
+
+351.3
 4
 
 Si le condamné ne se présente pas à son travail, les heures ainsi perdues
@@ -154,10 +173,6 @@ doivent être rattrapées même si l'absence a été justifiée.
 Le condamné annonce immédiatement à l'autorité d'application et à
 l'employeur tout changement de domicile survenant pendant la période
 d'exécution du travail d'intérêt général.
-
-2
-
-351.3
 Contrôle
 
 Art. 12 Afin de s'assurer de l'exécution conforme du travail d'intérêt général,
@@ -189,14 +204,14 @@ droit public
 Art. 15 La responsabilité civile des personnes mises à disposition
 d'employeurs de droit public est régie par la loi sur la responsabilité des
 collectivités publiques et de leurs agents (loi sur la responsabilité), du 26 juin
-19892).
+19894).
 
 b) employeur de
 droit privé
 
 Art. 16 1La responsabilité civile des personnes mises à disposition
 d'employeurs de droit privé est régie par le code des obligations, en particulier
-les articles 55, 101 et 321e, CO3).
+les articles 55, 101 et 321e, CO5).
 2
 
 L'Etat n'encourt aucune responsabilité de ce chef.
@@ -223,15 +238,8 @@ Art. 18 Une fois la sanction pénale exécutoire, l'autorité d'application proc
 à l'audition du condamné, oralement ou par écrit, en vue de fixer les modalités
 d'exécution du travail d'intérêt général et d'établir un programme.
 
-Distribution des
-actes
-
-Art. 19 Avant que le travail d'intérêt général ne débute, l'autorité d'application
-communique au condamné, par écrit, les modalités et le programme
-d'exécution du travail d'intérêt général, avec copie à l'employeur.
-
-2)
-3)
+4)
+5)
 
 RSN 150.10
 RS 220
@@ -239,6 +247,13 @@ RS 220
 3
 
 351.3
+Distribution des
+actes
+
+Art. 19 Avant que le travail d'intérêt général ne débute, l'autorité d'application
+communique au condamné, par écrit, les modalités et le programme
+d'exécution du travail d'intérêt général, avec copie à l'employeur.
+
 Modification des
 modalités
 d'exécution
@@ -260,7 +275,7 @@ Art. 21 Lorsque le condamné ne collabore pas avec l'autorité d'application à
 la mise en œuvre du travail d'intérêt général, ne respecte pas les modalités
 d'exécution du travail d'intérêt général ou fait preuve de mauvaise volonté dans
 l'accomplissement du travail, l'autorité d'application lui adresse un
-avertissement formel au sens de l'article 39, alinéa 1, CPS4).
+avertissement formel au sens de l'article 39, alinéa 1, CPS6).
 
 Saisine du juge
 
@@ -289,7 +304,7 @@ Dispositions transitoires et finales
 Abrogation
 
 Art. 24 1Le présent arrêté remplace l'arrêté concernant l'exécution des peines
-sous forme de travail d'intérêt général, du 2 juillet 19975).
+sous forme de travail d'intérêt général, du 2 juillet 19977).
 2
 
 Toutefois, l'arrêté concernant l'exécution des peines sous forme de travail
@@ -309,9 +324,8 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-4)
-5)
+6)
+7)
 
 4
 
