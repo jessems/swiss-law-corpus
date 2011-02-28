@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.14"
 title: "Verordnung über die Gefängnisse und Vollzugsanstalten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/77905/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/77906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15654"
 format: "pdf"
 ---
@@ -198,7 +198,7 @@ Einweisung
 Art. 13.15
 1
 Die Einweisung des Gefangenen erfolgt aufgrund eines Festnahmebefehls
-von Polizei oder Staatsanwaltschaft, einer Verfügung des Ausländeramtes,
+von Polizei oder Staatsanwaltschaft, einer Verfügung des Migrationsamtes,
 eines Entscheids des Zwangsmassnahmengerichtes oder eines
 Vollzugsauftrags der zuständigen Vollzugsbehörde.
 2
@@ -732,7 +732,7 @@ Art. 49.42
 Die Disziplinargewalt üben aus:
 a) der Leiter im Regionalgefängnis Altstätten;
 b) das Polizeikommando in den übrigen Gefängnissen;
-c) das Ausländeramt bei Gefangenen in ausländerrechtlicher Haft;
+c) das Migrationsamt bei Gefangenen in ausländerrechtlicher Haft;
 d) der Direktor in der Strafanstalt Saxerriet und im Massnahmenzentrum
 Bitzi;
 
@@ -812,7 +812,9 @@ Inbetriebnahme dieses Gefängnisses angewendet.
 6. Dezember 2005, nGS 41-6 (sGS 311.5.); II. Nachtrag vom 12. Dezember
 2006, nGS 42-33; Abschnitt II Ziff. 75 des VI. Nachtrags zum GeschR vom
 30. Oktober 2007, nGS 42-101 (sGS 141.3); Art. 43 StPV vom 23. November
-2010, nGS 46-46 (sGS 962.11).
+2010, nGS 46-46 (sGS 962.11); Abschnitt II Ziff. 8 des Nachtrags zur V zur
+Bundesgesetzgebung über die Ausländerinnen und Ausländer vom 11. Januar
+2011, nGS 46-60 (sGS 453.51).
 2 sGS 962.1.
 3 Geändert durch StPV.
 4 Fassung gemäss II Nachtrag.
@@ -826,7 +828,8 @@ Inbetriebnahme dieses Gefängnisses angewendet.
 12 Geändert durch VI. Nachtrag zum GeschR.
 13 Geändert durch VI. Nachtrag zum GeschR.
 14 Fassung gemäss II. Nachtrag.
-15 Geändert durch StPV, sGS 962.11.
+15 Geändert durch StPV, sGS 962.11; Nachtrag zur V zur
+Bundesgesetzgebung über die Ausländerinnen und Ausländer.
 16 Fassung gemäss II. Nachtrag.
 17 Geändert durch StPV, sGS 962.11.
 18 Fassung gemäss II. Nachtrag.
@@ -853,7 +856,8 @@ Inbetriebnahme dieses Gefängnisses angewendet.
 39 Fassung gemäss II. Nachtrag.
 40 Eingefügt durch II. Nachtrag.
 41 Eingefügt durch II. Nachtrag.
-42 Fassung gemäss II Nachtrag.
+42 Geändert durch Nachtrag zur V zur Bundesgesetzgebung über die
+Ausländerinnen und Ausländer.
 43 Eingefügt durch II. Nachtrag.
 44 Eingefügt durch II. Nachtrag.
 45 Eingefügt durch II. Nachtrag.
