@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2006-08-21"
-source: "https://www.lexfind.ch/tolv/121664/de"
+version: "2011-03-01"
+source: "https://www.lexfind.ch/tolv/121669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Rahmenbestimmungen, insbesondere für Promotion und Abschlussprüfungen,
 3. Zuteilung der Schultypen und Maturitätsprofile an die Schulen,
 4.–6.6
 
-1. 10. 06 - 54
+1. 4. 11 - 72
 
 1
 
@@ -65,15 +65,14 @@ möglich.5
 
 Aufgaben
 
-§ 6. 1 Die Schulkommission übt die unmittelbare Aufsicht über
-die Schule aus und nimmt folgende Aufgaben wahr:
-1. Stellungnahme zu Erlassen für die Mittelschulen zuhanden des
-Bildungsrates,
+§ 6. 1 Die Schulkommission übt die unmittelbare Aufsicht über die
+Schule aus und nimmt folgende Aufgaben wahr:
+1. Stellungnahme zu Erlassen für die Mittelschulen zuhanden des Bildungsrates,
 2.5 Antrag auf Ernennung und Entlassung der Mitglieder der Schulleitung zuhanden des Regierungsrates,
 3. Ernennung und Entlassung der Lehrpersonen mit unbefristeter
 Anstellung,
-4. Leistungsbeurteilung der Lehrpersonen in Zusammenarbeit mit
-der Schulleitung,
+4. Leistungsbeurteilung der Lehrpersonen in Zusammenarbeit mit der
+Schulleitung,
 5. Genehmigung des Leitbildes,
 6. Erwahrung der Ergebnisse der Abschlussprüfungen,
 7. Ausschluss einer Schülerin oder eines Schülers aus disziplinarischen Gründen,
@@ -84,9 +83,9 @@ der Schulleitung,
 Stellung und
 Aufgaben
 
-§ 7. 1 Die Schulleitung ist für die pädagogische, administrative
-und finanzielle Führung der Schule verantwortlich und vertritt die
-Schule nach aussen.
+§ 7. 1 Die Schulleitung ist für die pädagogische, administrative und
+finanzielle Führung der Schule verantwortlich und vertritt die Schule
+nach aussen.
 
 2
 
@@ -123,7 +122,7 @@ Schulleitung.
 die Schulkommission.
 5 Der Klassenkonvent entscheidet über Fragen, welche die Schülerinnen und Schüler der Klasse betreffen.
 
-1. 10. 06 - 54
+1. 4. 11 - 72
 
 3
 
@@ -215,7 +214,7 @@ dere über Leistung und Verhalten der Schülerinnen und Schüler.
 Anliegen, welche die Schule betreffen, an die Schulleitung oder an die
 Lehrpersonen wenden.
 
-1. 10. 06 - 54
+1. 4. 11 - 72
 
 5
 
@@ -232,13 +231,14 @@ Direktion regelt die Verteilung.
 
 Schulwoche
 
-§ 24.5 Die Schulen können mit Genehmigung der für das Bildungswesen zuständigen Direktion den Unterricht auf sechs Wochentage oder fünf Wochentage mit schulfreiem Samstag verteilen.
+§ 24.5 Die Schulen können mit Genehmigung der für das Bildungswesen zuständigen Direktion den Unterricht auf sechs Wochentage
+oder fünf Wochentage mit schulfreiem Samstag verteilen.
 
 Anmeldung
 
 § 25. Die Schülerinnen und Schüler können grundsätzlich nach
-freier Wahl an eine Schule angemeldet werden. Bei Überbelegung
-oder bei mangelnder Auslastung einer Schule kann die für das Bildungswesen zuständige Direktion Umteilungen vornehmen.
+freier Wahl an eine Schule angemeldet werden. Bei Überbelegung oder
+bei mangelnder Auslastung einer Schule kann die für das Bildungswesen zuständige Direktion Umteilungen vornehmen.
 
 Unterricht
 
@@ -251,7 +251,9 @@ Lehrplan
 
 § 27. 1 Der Bildungsrat erlässt auf Antrag der Schulkommission
 den Lehrplan, welcher die Ziele und die Stundentafel der obligatorischen Fächer festlegt.
-2 Das Freifachangebot wird von der Schulleitung bestimmt.
+2 Im Lehrplan für das 10. oder 11. Schuljahr ist eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltführung,
+Werken und Nähen in Form eines dreiwöchigen Internatskurses vorzusehen.11
+3 Das Freifachangebot wird von der Schulleitung bestimmt.
 § 28.6
 
 Zusammenarbeit von
@@ -274,15 +276,14 @@ der Lehrerschaft
 § 30 a.10 1 Die an einer Mittelschule unterrichtenden Lehrpersonen bilden die Lehrpersonenkonferenz der Mittelschulen. Diese führt
 höchstens zwei Versammlungen jährlich während der Unterrichtszeit
 durch.
-2 Organe der Lehrpersonenkonferenz sind der Vorstand und die
-Delegiertenversammlung. Deren Kosten sowie die Kosten der Versammlungen trägt der Kanton in Form einer Pauschale.
-
 6
 
 Mittelschulgesetz
 
 413.21
 
+2 Organe der Lehrpersonenkonferenz sind der Vorstand und die
+Delegiertenversammlung. Deren Kosten sowie die Kosten der Versammlungen trägt der Kanton in Form einer Pauschale.
 3 Die Lehrerschaft nimmt zu wichtigen Fragen Stellung, insbesondere
 1. zu Änderungen wesentlicher gesetzlicher Grundlagen,
 2. zu neuen Schulkonzepten.
@@ -301,17 +302,15 @@ Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen dec
 § 32. 1 Die Schulleitung setzt angemessene Gebühren für die Be- Benutzungsgebühren
 nutzung von Einrichtungen und Räumlichkeiten durch Dritte fest.
 2 Die Höhe der Gebühren kann nach dem Benutzungszweck abgestuft werden. Für gemeinnützige Veranstaltungen kann eine Reduktion oder ein Erlass vorgesehen werden.
-§ 33. 1 Der Unterricht ist für Schülerinnen und Schüler mit Schulgeld
-Wohnsitz im Kanton Zürich unentgeltlich.
+§ 33. 1 Der Unterricht ist für Schülerinnen und Schüler mit Wohn- Schulgeld
+sitz im Kanton Zürich unentgeltlich.
 2 Von Schülerinnen und Schülern, die im Kanton Zürich keinen
 Wohnsitz haben, wird ein Schulgeld erhoben. Der Regierungsrat setzt
 die Höhe fest. Er kann den Begriff des Wohnsitzes näher bestimmen
 und weitere Vollziehungsbestimmungen erlassen.
 3 Für besondere Schulformen kann der Regierungsrat eine Beteiligung an den Mehrkosten verlangen.2
-4 Für besondere Veranstaltungen wie Fachwochen, Exkursionen
-und Schulreisen sowie für besondere Aufwendungen im Zusammenhang mit dem fakultativen Unterricht kann eine angemessene Beteiligung an den Kosten verlangt werden.
 
-1. 10. 06 - 54
+1. 4. 11 - 72
 
 7
 
@@ -319,6 +318,8 @@ und Schulreisen sowie für besondere Aufwendungen im Zusammenhang mit dem fakult
 
 Mittelschulgesetz
 
+4 Für besondere Veranstaltungen wie Fachwochen, Exkursionen
+und Schulreisen sowie für besondere Aufwendungen im Zusammenhang mit dem fakultativen Unterricht kann eine angemessene Beteiligung an den Kosten verlangt werden.
 5 An die Kosten für die von den Schülerinnen und Schülern persönlich benötigten Lehrmittel und Unterrichtsmaterialien werden keine
 Beiträge ausgerichtet.
 
@@ -356,10 +357,6 @@ mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens
 zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für
 die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
 2 Die Verordnung3 regelt die Einzelheiten.
-3 Die für das Bildungswesen zuständige Direktion verfügt die Höhe
-der Subvention und legt die Auflagen fest. Sie erhält Einblick in die
-Rechnungsführung dieser Schulen und kann Richtlinien über die
-Kostenrechnung erlassen.
 
 8
 
@@ -367,8 +364,12 @@ Mittelschulgesetz
 
 413.21
 
-§ 38.9 Nichtstaatliche Mittelschulen, die kantonal anerkannte Aufsicht
-Ausbildungsabschlüsse anbieten, unterstehen der Aufsicht des Kantons.
+3 Die für das Bildungswesen zuständige Direktion verfügt die Höhe
+der Subvention und legt die Auflagen fest. Sie erhält Einblick in die
+Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung erlassen.
+
+§ 38.9 Nichtstaatliche Mittelschulen, die kantonal anerkannte Aus- Aufsicht
+bildungsabschlüsse anbieten, unterstehen der Aufsicht des Kantons.
 
 4. Teil: Rechtspflege
 § 39.7 1 Entscheide der Schulorgane kantonaler Mittelschulen un- Rechtspflege
@@ -395,7 +396,7 @@ Stadt Winterthur durch den Staat vom 2. März 1975.
 a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .4
 b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .4
 
-1. 10. 06 - 54
+1. 4. 11 - 72
 
 Änderung bisherigen Rechts
 
@@ -426,6 +427,8 @@ seit 1. Januar 2004 (OS 58, 373).
 9 In Kraft seit 1. Januar 2004 (OS 58, 373).
 10 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 21. August 2006 (OS 61, 219).
+11 Eingefügt durch G vom 2. Juli 2007 (OS 66, 122; ABl 2005, 1389). In Kraft seit
+1. März 2011.
 2
 
 10
