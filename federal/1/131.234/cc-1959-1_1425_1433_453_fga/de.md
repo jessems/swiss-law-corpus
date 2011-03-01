@@ -4,8 +4,8 @@ sr: "131.234"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 24. Mai 1847"
 lang: "de"
-version: "2010-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20101208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20101208-de-pdf-a.pdf"
+version: "2011-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20110302/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20110302-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 der Republik und des Kantons Genf
-vom 24. Mai 1847 (Stand am 8. Dezember 2010)
+vom 24. Mai 1847 (Stand am 2. März 2011)
 
 Das Genfer Volk gibt sich folgende Staatsverfassung:
 
@@ -3621,43 +3621,68 @@ vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
 
 54
 
-Genf
-
 131.234
 
-Inhaltsverzeichnis
-Erster Titel Politische Stellung
-Souveränität ............................................................................................ Art. 1
-Zweiter Titel Persönliche Rechte
-Gleichheit vor dem Gesetz ...................................................................... Art. 2
-Gleichheit zwischen Mann und Frau .................................................. Art. 2 A
-Familie ................................................................................................ Art. 2 B
-Persönliche Freiheit ................................................................................ Art. 3
-Unschuldsvermutung .............................................................................. Art. 4
-Gerichtsstand........................................................................................... Art. 5
-Unverletzlichkeit des Eigentums ............................................................ Art. 6
-Konfiszierung .......................................................................................... Art. 7
-Pressefreiheit ........................................................................................... Art. 8
-Niederlassungsfreiheit ............................................................................ Art. 9
-Unterrichtsfreiheit ................................................................................. Art. 10
-Recht auf Wohnung .......................................................................... Art. 10 A
-Petitionsrecht......................................................................................... Art. 11
-Dritter Titel Persönliche Freiheit und Unverletzlichkeit der Wohnung
-Persönliche Freiheit .............................................................................. Art. 12
-Unverletzlichkeit der Wohnung ............................................................ Art. 13
-Aufgehoben ...................................................................................................Art. 14–37
+Genf
 
-Schuldverhaft ........................................................................................ Art. 38
-Gegenstände gesetzlicher Regelung ..................................................... Art. 39
-Vierter Titel Bürgerrecht
-Bürgerrecht ........................................................................................... Art. 40
-Politische Rechte ................................................................................... Art. 41
-Stimmrecht und Recht zur Unterzeichnung von Initiativen und
-Referenden auf Gemeindeebene für Ausländerinnen und Ausländer.......................................................................................................... Art. 42
-Entzug ................................................................................................... Art. 43
-Aufgehoben .........................................................................................................Art. 44
+Verfassungsgesetz vom 4. Mai 2007
+zur Änderung der Verfassung der Republik und des Kantons Genf
+(Eine neue Verfassung für Genf) (A 2 01)159
 
-Militärdienst .......................................................................................... Art. 45
+Einziger Artikel
+Die Verfassung der Republik und des Kantons Genf vom 24. Mai 1847
+wird durch das Verfassungsgesetz «Eine neue Verfassung für Genf»
+wie folgt ergänzt:
+Art. 1
+Totalrevision
+
+Die Verfassung der Republik und des Kantons Genf vom 24. Mai 1847
+wird einer Totalrevision unterzogen.
+Art. 2
+
+Verfassungsrat
+
+Die Totalrevision wird von einem Verfassungsrat vorbereitet, der
+spätestens ein Jahr nach Inkrafttreten dieses Verfassungsgesetzes
+gewählt wird.
+Art. 3
+
+Verfahren
+
+Spätestens vier Jahre nach seiner Wahl unterbreitet der Verfassungsrat
+dem Generalrat einen Entwurf einer neuen Verfassung. Wird die
+Zustimmung verweigert, so ist die Totalrevision gescheitert.
+Art. 4
+
+Wahl
+
+159
+
+Für die Wahl des Verfassungsrates gelten die Vorschriften für die
+Wahl des Grossen Rates, unter Vorbehalt der nachfolgenden Bestimmungen:
+a.
+
+Der Verfassungsrat setzt sich aus 80 Mitgliedern zusammen.
+
+b.
+
+Das Quorum beträgt 3 Prozent.
+
+c.
+
+Listenverbindungen sind ausgeschlossen.
+
+d.
+
+Die Bestimmungen über die Unvereinbarkeiten und die Amtsdauer finden keine Anwendung.
+
+e.
+
+Die Amtsdauer beginnt mit der konstitutiven Sitzung und endet mit der Annahme der neuen Verfassung oder mit dem
+Scheitern der Totalrevision.
+
+Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
+vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 4, 2010 7945).
 
 55
 
@@ -3665,26 +3690,165 @@ Militärdienst .................................................................
 
 Kantonsverfassungen
 
+Art. 5
+Konstituierende
+Sitzung,
+Geschäftsreglement
+
+1 Der Staatsrat beruft die Mitglieder des Verfassungsrates zur konstitu-
+
+ierenden Sitzung ein; diese wird durch das jüngste Mitglied des Verfassungsrates präsidiert.
+2 Der Verfassungsrat konstituiert sich selber und erlässt ein Geschäfts-
+
+reglement. Er organisiert sich in Form von Kommissionen; eine davon
+ist die Redaktionskommission.
+Art. 6
+Funktionieren
+
+1 Der Verfassungsrat verfügt über ein Generalsekretariat, welches für
+
+die notwendige Unterstützung der Arbeiten sorgt. Das Generalsekretariat setzt sich aus einem Generalsekretär oder einer Generalsekretärin,
+einem juristischen Sekretär oder einer juristischen Sekretärin sowie
+dem Sekretariatspersonal zusammen.
+2 Der Verfassungsrat stellt den Beizug von Sachverständigen sicher.
+3 Der Grosse Rat spricht jährlich im Rahmen des Staatsbudgets die
+
+notwendigen Mittel für das Funktionieren des Verfassungsrates.
+4 Die Mitglieder des Verfassungsrates erhalten die gleichen Entschädi-
+
+gungen wie die Mitglieder des Grossen Rates.
+Art. 7
+Beziehungen zur
+Öffentlichkeit
+
+1 Der Verfassungsrat hört die für Genf repräsentativen Bevölkerungs-
+
+schichten und Gruppierungen an.
+2 Die Sitzungen des Verfassungsrates sind öffentlich. Die Kommissi-
+
+onssitzungen und deren Protokolle sind nicht öffentlich.
+3 Der Verfassungsrat orientiert die Öffentlichkeit regelmässig über das
+
+Ergebnis der Arbeiten.
+Art. 8
+Beziehungen zu
+den Behörden
+
+1 Der Verfassungsrat hat ein Einsichtsrecht in alle für seine Arbeit
+
+notwendigen Dokumente.
+2 Er kann Mitglieder kantonaler und kommunaler Behörden, Magist-
+
+ratspersonen der richterlichen Gewalt und des Rechnungshofes sowie
+die Beamten des Staates und der Gemeinden anhören und von ihnen
+Berichte zu einzelnen Punkten verlangen.
+3 Er informiert regelmässig den Staatsrat sowie den Grossen Rat über
+
+den Fortschritt der Arbeiten.
+
+56
+
+131.234
+
+Genf
+
+Art. 9
+Stellung des
+Staatsrats
+
+1 Die Mitglieder des Staatsrates können nicht Mitglieder des Verfas-
+
+sungsrates sein.
+2 Sie können an den Sitzungen mit beratender Stimme teilnehmen und
+
+verfügen über ein Antragsrecht.
+Art. 10
+Bestimmungen
+der genferischen
+Verfassung
+
+Die Bestimmungen der Verfassung der Republik und des Kantons
+Genf zur Totalrevision der Verfassung finden während der Amtsdauer
+des Verfassungsrates keine Anwendung.
+
+Inkrafttreten
+
+1 Das vorliegende Verfassungsgesetz wird dem Generalrat unterbreitet.
+
+Art. 11
+2 Es tritt am Folgetag seiner Veröffentlichung im offiziellen Amtsblatt
+
+in Kraft.
+3 Es tritt mit dem Inkrafttreten der neuen Verfassung oder bei einem
+
+Scheitern der Totalrevision ausser Kraft.
+
+57
+
+131.234
+
+Kantonsverfassungen
+
+Inhaltsverzeichnis
+Erster Titel Politische Stellung
+Souveränität............................................................................................. Art. 1
+Zweiter Titel Persönliche Rechte
+Gleichheit vor dem Gesetz ...................................................................... Art. 2
+Gleichheit zwischen Mann und Frau .................................................. Art. 2 A
+Familie................................................................................................. Art. 2 B
+Persönliche Freiheit................................................................................. Art. 3
+Unschuldsvermutung .............................................................................. Art. 4
+Gerichtsstand ........................................................................................... Art. 5
+Unverletzlichkeit des Eigentums ............................................................ Art. 6
+Konfiszierung .......................................................................................... Art. 7
+Pressefreiheit ........................................................................................... Art. 8
+Niederlassungsfreiheit ............................................................................. Art. 9
+Unterrichtsfreiheit ................................................................................. Art. 10
+Recht auf Wohnung........................................................................... Art. 10 A
+Petitionsrecht ......................................................................................... Art. 11
+Dritter Titel Persönliche Freiheit und Unverletzlichkeit der Wohnung
+Persönliche Freiheit............................................................................... Art. 12
+Unverletzlichkeit der Wohnung ............................................................ Art. 13
+Aufgehoben .................................................................................................. Art. 14–37
+
+Schuldverhaft ........................................................................................ Art. 38
+Gegenstände gesetzlicher Regelung...................................................... Art. 39
+Vierter Titel Bürgerrecht
+Bürgerrecht ............................................................................................ Art. 40
+Politische Rechte ................................................................................... Art. 41
+Stimmrecht und Recht zur Unterzeichnung von Initiativen und
+Referenden auf Gemeindeebene für Ausländerinnen und Ausländer .......................................................................................................... Art. 42
+Entzug ................................................................................................... Art. 43
+Aufgehoben ........................................................................................................ Art. 44
+
+Militärdienst .......................................................................................... Art. 45
+
+58
+
+Genf
+
+131.234
+
 Fünfter Titel Generalrat
 Generalrat .............................................................................................. Art. 46
 Zuständigkeiten ..................................................................................... Art. 47
-Abstimmungen und Wahlen.................................................................. Art. 48
+Abstimmungen und Wahlen ................................................................. Art. 48
 Amtsantritt. Ergänzungswahlen. Abstimmungen ................................. Art. 49
-Gewählte Kandidaten. Stille Wahl ........................................................ Art. 50
+Gewählte Kandidaten. Stille Wahl........................................................ Art. 50
 Wahl der Abgeordneten in den Ständerat ............................................. Art. 51
 Ausführende Gesetzesbestimmungen ................................................... Art. 52
 Sechster Titel Referendum und Initiative
 I. Kapitel Kantonales Referendum
-Allgemeines........................................................................................... Art. 53
-Obligatorisches Referendum ............................................................. Art. 53 A
+Allgemeines .......................................................................................... Art. 53
+Obligatorisches Referendum............................................................. Art. 53 A
 Obligatorisches Referendum für finanzielle Sanierungsmassnahmen ...................................................................................... Art. 53 B
 Budget ................................................................................................... Art. 54
-Dringlichkeitsklausel............................................................................. Art. 55
+Dringlichkeitsklausel ............................................................................ Art. 55
 Finanzreferendum ................................................................................. Art. 56
 Ausnahmen von der Dringlichkeit ........................................................ Art. 57
 Abstimmung .......................................................................................... Art. 58
 II. Kapitel Gemeindereferendum
-Allgemeines........................................................................................... Art. 59
+Allgemeines .......................................................................................... Art. 59
 Budget ................................................................................................... Art. 60
 Dringlichkeit ......................................................................................... Art. 61
 Abstimmung .......................................................................................... Art. 62
@@ -3692,37 +3856,37 @@ Referendumsfrist. ..............................................................
 III. Kapitel Kantonale Initiative
 Grundsatz .............................................................................................. Art. 64
 Art und Form. Nicht formulierte Initiative ........................................... Art. 65
-Verfassungsinitiative ......................................................................... Art. 65 A
+Verfassungsinitiative......................................................................... Art. 65 A
 Gesetzesinitiative .............................................................................. Art. 65 B
-Ungültigkeitserklärung.......................................................................... Art. 66
-Stellungnahme ....................................................................................... Art. 67
+Ungültigkeitserklärung ......................................................................... Art. 66
+Stellungnahme....................................................................................... Art. 67
 
-56
-
-Genf
+59
 
 131.234
+
+Kantonsverfassungen
 
 Verfahren und Frist ........................................................................... Art. 67 A
 Volksabstimmung ................................................................................. Art. 68
 IV. Kapitel Gemeindeinitiative
 Grundsatz .......................................................................................... Art. 68 A
 Voraussetzungen ............................................................................... Art. 68 B
-Ungültigkeitserklärung ..................................................................... Art. 68 C
-Stellungnahme................................................................................... Art. 68 D
-Verfahren und Fristen ........................................................................Art. 68 E
-Volksabstimmung .............................................................................. Art. 68 F
+Ungültigkeitserklärung...................................................................... Art. 68 C
+Stellungnahme ................................................................................... Art. 68 D
+Verfahren und Fristen ....................................................................... Art. 68 E
+Volksabstimmung ..............................................................................Art. 68 F
 Gesetzliche Bestimmungen zur Ausführung ........................................ Art. 69
 Siebenter Titel Vom Grossen Rat
 I. Kapitel Zusammensetzung und Erwählung des Grossen Rates
-Allgemeines .......................................................................................... Art. 70
+Allgemeines........................................................................................... Art. 70
 Wahl und Dauer des Mandats ............................................................... Art. 71
 Wählbarkeit ........................................................................................... Art. 72
-............................................................................................................................Art. 73
+........................................................................................................................... Art. 73
 
-Unvereinbarkeit..................................................................................... Art. 74
-Gültigkeit der Wahl............................................................................... Art. 75
-Gesetzliche Ausführungsbestimmungen............................................... Art. 76
+Unvereinbarkeit ..................................................................................... Art. 74
+Gültigkeit der Wahl ............................................................................... Art. 75
+Gesetzliche Ausführungsbestimmungen ............................................... Art. 76
 II. Kapitel Befugnisse des Grossen Rates
 Begnadigung ......................................................................................... Art. 77
 Beratungen ............................................................................................ Art. 78
@@ -3730,20 +3894,20 @@ Amnestie .......................................................................
 Steuern und Abgaben ............................................................................ Art. 80
 Veräusserung von Liegenschaften .................................................... Art. 80 A
 Budgetbeschluss .................................................................................... Art. 81
-Rechenschaftsbericht ............................................................................ Art. 82
+Rechenschaftsbericht............................................................................. Art. 82
 Besoldung der Staatsbeamten ............................................................... Art. 83
-Imperatives Mandat .............................................................................. Art. 84
+Imperatives Mandat............................................................................... Art. 84
 III. Kapitel Sitzungen und Beratungsweise des Grossen Rates
-Ort ......................................................................................................... Art. 85
-Ordentliche Sitzungen....................................................................... Art. 85 A
-Ausserordentliche Sessionen ................................................................ Art. 86
-57
+Ort.......................................................................................................... Art. 85
+Ordentliche Sitzungen ....................................................................... Art. 85 A
+Ausserordentliche Sessionen................................................................. Art. 86
+60
+
+Genf
 
 131.234
 
-Kantonsverfassungen
-
-Büro ....................................................................................................... Art. 87
+Büro....................................................................................................... Art. 87
 Gesetzgebungskommission ................................................................... Art. 88
 Vorschlagsrecht der Mitglieder des Grossen Rates .............................. Art. 89
 Rechte der Staatsräte ............................................................................. Art. 90
@@ -3753,39 +3917,39 @@ Vorschlag ohne Beteiligung des Staatsrates .....................................
 Neue Beratung auf Verlangen des Staatsrates ...................................... Art. 94
 Ausschliessung von Dringlichkeit in Finanzsachen ............................. Art. 95
 Neue Ausgabe ....................................................................................... Art. 96
-Finanzielle Deckung.............................................................................. Art. 97
+Finanzielle Deckung ............................................................................. Art. 97
 Öffentlichkeit der Sitzungen ................................................................. Art. 98
-Konkordate und Verträge ...................................................................... Art. 99
+Konkordate und Verträge...................................................................... Art. 99
 Reglement ........................................................................................... Art. 100
 Achter Titel Vom Staatsrat
 I. Kapitel Zusammensetzung und Art der Erwählung des Staatsrats
-Allgemeines......................................................................................... Art. 101
-Wahlverfahren und Dauer des Mandats .............................................. Art. 102
-Aufgehoben ...................................................................................................... Art. 103
+Allgemeines ........................................................................................ Art. 101
+Wahlverfahren und Dauer des Mandats.............................................. Art. 102
+Aufgehoben .......................................................................................................Art. 103
 
 Wählbarkeit ......................................................................................... Art. 104
 Unvereinbarkeit aus verwandtschaftlichen Gründen .......................... Art. 105
 Andere Unvereinbarkeiten .................................................................. Art. 106
-Auswärtige Orden und Pensionen ....................................................... Art. 107
-Aufgehoben ...................................................................................................... Art. 108
+Auswärtige Orden und Pensionen....................................................... Art. 107
+Aufgehoben .......................................................................................................Art. 108
 
-Wahlannahme, Ersatzwahl .................................................................. Art. 109
+Wahlannahme, Ersatzwahl.................................................................. Art. 109
 Amtseid ............................................................................................... Art. 110
-Amtsantritt........................................................................................... Art. 111
+Amtsantritt .......................................................................................... Art. 111
 Proklamation ....................................................................................... Art. 112
-Besoldung ............................................................................................ Art. 113
+Besoldung ........................................................................................... Art. 113
 II. Kapitel Organisation und Befugnisse des Staatsrates
-Büro ..................................................................................................... Art. 114
-Provisorische Verfügungen ................................................................. Art. 115
+Büro..................................................................................................... Art. 114
+Provisorische Verfügungen................................................................. Art. 115
 Promulgation und Ausführung der Gesetze ........................................ Art. 116
-58
-
-Genf
+61
 
 131.234
 
+Kantonsverfassungen
+
 Budget- und Rechnungsvorlage .......................................................... Art. 117
-Verwaltung, Staatskanzlei .................................................................. Art. 118
+Verwaltung, Staatskanzlei ................................................................... Art. 118
 Organisation ........................................................................................ Art. 119
 Beamte und Angestellte ...................................................................... Art. 120
 Zusammenfallende Besoldungen ........................................................ Art. 121
@@ -3793,59 +3957,59 @@ Untere Behörden und deren Ordnung .............................................
 Zeitweilige Kommissionen ................................................................. Art. 123
 Aufsicht über die Gerichte .................................................................. Art. 124
 Polizeiverordnungen ........................................................................... Art. 125
-...................................................................................................................... Art. 125 A
+..................................................................................................................... Art. 125 A
 
 Waffengewalt ...................................................................................... Art. 126
-Ausserordentlicher Aktivdienst .......................................................... Art. 127
+Ausserordentlicher Aktivdienst........................................................... Art. 127
 Auswärtige Beziehungen .................................................................... Art. 128
-Verantwortlichkeit .............................................................................. Art. 129
+Verantwortlichkeit............................................................................... Art. 129
 Neunter Titel Von der richterlichen Gewalt
 I. Kapitel Allgemeine Bestimmungen
 Trennung ............................................................................................. Art. 130
 Ständige Gerichte ................................................................................ Art. 131
-Richterliche Gewalt ............................................................................ Art. 132
+Richterliche Gewalt............................................................................. Art. 132
 Unvereinbarkeiten ............................................................................... Art. 133
-Aufgehoben .......................................................................................................Art. 134
+Aufgehoben ...................................................................................................... Art. 134
 
 Aufsichtsrat über die Gerichte ............................................................ Art. 135
-Aufgehoben ...............................................................................................Art. 136–138
+Aufgehoben .............................................................................................. Art. 136–138
 
 II. Kapitel Gewerbliches Schiedsgericht (Arbeitsgericht)
-Zuständigkeit....................................................................................... Art. 139
+Zuständigkeit ....................................................................................... Art. 139
 Wahl .................................................................................................... Art. 140
-Rechnungshof ..................................................................................... Art. 141
-Aufgehoben ...............................................................................................Art. 142–143
+Rechnungshof ...................................................................................... Art. 141
+Aufgehoben .............................................................................................. Art. 142–143
 
 Zehnter Titel Organisation der Gemeinden
 I. Kapitel Gemeinden und Gemeindebehörden
-Gemeindegrenzen ............................................................................... Art. 144
+Gemeindegrenzen ................................................................................ Art. 144
 Wähler ................................................................................................. Art. 145
 Verwaltung .......................................................................................... Art. 146
-59
+62
+
+Genf
 
 131.234
 
-Kantonsverfassungen
-
 Gemeinderäte ...................................................................................... Art. 147
 Wahl .................................................................................................... Art. 148
-Zusammensetzung ............................................................................... Art. 149
+Zusammensetzung............................................................................... Art. 149
 Öffentlichkeit der Sitzungen ............................................................... Art. 150
 Rechte der Gemeindebeamten ............................................................ Art. 151
 Administrative Räte, Gemeinderäte und Adjunkte ............................. Art. 152
-Gesetzliche Ausführungsbestimmungen ............................................. Art. 153
+Gesetzliche Ausführungsbestimmungen............................................. Art. 153
 II. Kapitel Besondere Bestimmungen über die Stadt Genf
 Gemeinderat ........................................................................................ Art. 154
-Administrativer Rat ............................................................................. Art. 155
+Administrativer Rat............................................................................. Art. 155
 Zuständigkeiten ................................................................................... Art. 156
-Ausgaben ............................................................................................. Art. 157
+Ausgaben............................................................................................. Art. 157
 Titel X A Industrielle Betriebe von Genf
 Grundsätze – Zweck – Sitz ................................................................. Art. 158
 Dotationskapital .............................................................................. Art. 158 A
 Eigentum. Verantwortlichkeit ......................................................... Art. 158 B
 Benutzung von Gemeingut und Abgaben ....................................... Art. 158 C
 Organisation ........................................................................................ Art. 159
-Genehmigungsrecht des Grossen Rates und des Staatsrates............... Art. 160
+Genehmigungsrecht des Grossen Rates und des Staatsrates .............. Art. 160
 Titel X B Verkehr
 I. Kapitel Freiheit der Wahl des Verkehrsmittels
 Wahl des Verkehrsmittels ............................................................... Art. 160 A
@@ -3857,62 +4021,81 @@ Rechts. Leistungsvertrag. Finanzierung. Gesetzliche Ausführungsbestimmungen ...
 Titel X C Umweltschutz
 Grundsatz. Mittel. Mitwirkung ....................................................... Art. 160 D
 Titel X D Energie
-Grundsätze....................................................................................... Art. 160 E
+Grundsätze .......................................................................................Art. 160 E
 
-60
-
-Genf
+63
 
 131.234
 
+Kantonsverfassungen
+
 Titel X E
 Wohnungswesen sowie Schutz der Mieter und Bewohner
-Obligatorisches Referendum............................................................ Art. 160 F
+Obligatorisches Referendum ............................................................Art. 160 F
 Elfter Titel Vom öffentlichen Unterricht
-Allgemeines ........................................................................................ Art. 161
+Allgemeines......................................................................................... Art. 161
 Primarunterricht .................................................................................. Art. 162
 Religionsunterricht .............................................................................. Art. 163
 Zwölfter Titel Kirchenwesen
-Kultusfreiheit ...................................................................................... Art. 164
+Kultusfreiheit....................................................................................... Art. 164
 Organisation der Kirchen .................................................................... Art. 165
 Religiöse Bauten ................................................................................. Art. 166
-Kirche St-Pierre .................................................................................. Art. 167
+Kirche St-Pierre ................................................................................... Art. 167
 Dreizehnter Titel Öffentliche Fürsorge
-Grundsatz und verantwortliche Behörde ............................................ Art. 168
+Grundsatz und verantwortliche Behörde............................................. Art. 168
 Organe ................................................................................................. Art. 169
 Hospice général ................................................................................... Art. 170
 Deckung des Defizits ...................................................................... Art. 170 A
 Ausführungsgesetzgebung. ............................................................. Art. 170 B
 Titel XIII A
 Medizinische Versorgung und öffentliche medizinische Einrichtungen
-Grundsatz und verantwortliche Behörde ............................................ Art. 171
-Institutionen ........................................................................................ Art. 172
+Grundsatz und verantwortliche Behörde............................................. Art. 171
+Institutionen......................................................................................... Art. 172
 Verwaltung. Deckung des Defizits ..................................................... Art. 173
 Ausführungsgesetzgebung .................................................................. Art. 174
 Vierzehnter Titel Verschiedene Bestimmungen
 Haushaltsführung ............................................................................ Art. 174 A
 Verwaltungsorganisation ................................................................ Art. 174 B
-Öffentliche Stiftungen......................................................................... Art. 175
+Öffentliche Stiftungen ......................................................................... Art. 175
 Korporationen ..................................................................................... Art. 176
 Genfer Kantonalbank .......................................................................... Art. 177
-Ausländische Titel und Orden ............................................................ Art. 178
+Ausländische Titel und Orden............................................................. Art. 178
 Jagd ................................................................................................. Art. 178 A
 
-61
+64
+
+Genf
 
 131.234
 
-Kantonsverfassungen
-
 Schutz der öffentlichen Hygiene und der Gesundheit.
 Passivrauchen .................................................................................. Art. 178 B
-Gefährliche Hunde. Verbote und Sicherheitsmassnahmen............. Art. 178 C
+Gefährliche Hunde. Verbote und Sicherheitsmassnahmen ............ Art. 178 C
 Fünfzehnter Titel Revisionsverfahren
-Verfahren............................................................................................. Art. 179
-Aufgehoben ...................................................................................................... Art. 180
+Verfahren ............................................................................................ Art. 179
+Aufgehoben .......................................................................................................Art. 180
 
 Sechzehnter Titel Schlussbestimmungen
-Aufhebungsklausel .............................................................................. Art. 181
-Übergangsbestimmungen .................................................................... Art. 182
+Aufhebungsklausel.............................................................................. Art. 181
+Übergangsbestimmungen.................................................................... Art. 182
+Verfassungsgesetz vom 4. Mai 2007 (A 2 01)
+zur Änderung der Kantonsverfassung
+Totalrevision .........................................................................................................Art. 1
+Verfassungsrat ......................................................................................................Art. 2
+Verfahren ..............................................................................................................Art. 3
+Wahl......................................................................................................................Art. 4
+Konstituierende Sitzung, Geschäftsreglement ......................................................Art. 5
+Funktionieren ........................................................................................................Art. 6
+Beziehungen zur Öffentlichkeit ............................................................................Art. 7
+Beziehungen zu den Behörden .............................................................................Art. 8
+Stellung des Staatsrats ..........................................................................................Art. 9
+Bestimmungen der genferischen Verfassung .....................................................Art. 10
+Inkrafttreten ........................................................................................................Art. 11
 
-62
+65
+
+131.234
+
+66
+
+Kantonsverfassungen

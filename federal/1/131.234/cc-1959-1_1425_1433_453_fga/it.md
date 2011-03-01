@@ -4,8 +4,8 @@ sr: "131.234"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio 1847"
 lang: "it"
-version: "2010-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20101208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20101208-it-pdf-a.pdf"
+version: "2011-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20110302/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20110302-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ de la République et Canton de Genève
 
 131.234
 
-du 24 mai 1847 (Etat le 8 décembre 2010)
+du 24 mai 1847 (Etat le 2 mars 2011)
 
 Le peuple genevois a décrété la constitution suivante:
 
@@ -3494,6 +3494,174 @@ Accepté en votation populaire du 8 fév. 2009. Garanti par l’Ass. féd. le 8 
 
 Constitutions cantonales
 
+Loi constitutionnelle modifiant la constitution de la
+République et canton de Genève
+(Une nouvelle constitution pour Genève) (A 2 01) 157
+Article unique
+La constitution de la République et canton de Genève, du 24 mai 1847,
+est complétée par la loi constitutionnelle «Une nouvelle constitution
+pour Genève» qui suit:
+Art. 1
+Révision totale
+
+La constitution de la République et canton de Genève, du 24 mai 1847,
+est soumise à une révision totale.
+Art. 2
+
+Assemblée
+constituante
+
+La révision totale est opérée par une Assemblée constituante, élue au
+plus tard un an après l’entrée en vigueur de cette loi constitutionnelle.
+Art. 3
+
+Procédure
+
+Au plus tard quatre ans après son élection, l’Assemblée constituante
+soumet au Conseil général un projet de nouvelle constitution. En cas
+de refus, la révision totale a échoué.
+Art. 4
+
+Election
+
+L’Assemblée constituante est élue comme le Grand Conseil, sous
+réserve des règles suivantes:
+a.
+
+elle est composée de 80 membres;
+
+b.
+
+le quorum est de 3 %;
+
+c.
+
+l’apparentement de listes est interdit;
+
+d.
+
+les dispositions relatives aux incompatibilités et à la durée de
+fonction ne s’appliquent pas;
+
+e.
+
+la durée de fonction s’étend de la séance constitutive à
+l’acceptation de la nouvelle constitution ou à l’échec de la révision totale.
+
+Art. 5
+Séance constitutive, règlement
+
+157
+
+52
+
+1 Le Conseil d’Etat convoque les membres de l’Assemblée constituan-
+
+te à la séance constitutive, qui est présidée par le benjamin.
+
+Acceptée en votation populaire du 24 fév. 2008. Garantie par l’Ass. féd. le 2 mars 2011
+(FF 2011 2737 art. 1 ch. 4, 2010 7239).
+
+131.234
+
+Genève
+
+2 L’Assemblée constituante se constitue elle-même et édicte un règle-
+
+ment. Elle s’organise en commissions, dont une commission de rédaction.
+Art. 6
+Fonctionnement
+
+1 L’Assemblée constituante dispose d’un secrétariat général, qui lui
+
+fournit l’appui nécessaire à l’exécution de ses travaux. Le secrétariat
+général est composé d’un secrétaire général, d’un secrétaire-juriste et
+de personnel de secrétariat.
+2 L’Assemblée constituante s’assure le concours d’experts.
+3 Le Grand Conseil vote annuellement, dans le cadre du budget de
+
+l’Etat, les moyens nécessaires au fonctionnement de l’Assemblée
+constituante.
+4 Les
+
+membres de l’Assemblée constituante ont droit aux mêmes
+indemnités que les députés au Grand Conseil.
+Art. 7
+
+Relation avec le
+public
+
+1 L’Assemblée
+
+constituante auditionne les milieux et groupements
+représentatifs de la vie genevoise.
+
+2 Les séances de l’Assemblée constituante sont publiques. Les séances
+
+de commission et leurs procès-verbaux ne sont pas publics.
+3 L’Assemblée
+
+constituante informe régulièrement le public sur
+l’avancement de ses travaux.
+Art. 8
+
+Relations avec
+les autorités
+
+1 L’Assemblée constituante a le droit de consulter tous les documents
+
+nécessaires à ses travaux.
+2 Elle peut auditionner les membres des autorités cantonales et com-
+
+munales, les magistrats du pouvoir judiciaire et de la Cour des comptes, ainsi que les fonctionnaires de l’Etat et des communes, et leur
+demander des rapports sur des objets précis.
+3 Elle informe régulièrement le Conseil d’Etat et le Grand Conseil sur
+
+l’avancement de ses travaux.
+Art. 9
+Position du
+Conseil d’Etat
+
+1 Les membres du Conseil d’Etat ne peuvent pas être membres de
+
+l’Assemblée constituante.
+2 Ils peuvent assister aux séances avec voix consultative et jouissent du
+
+droit de proposition.
+
+53
+
+131.234
+
+Constitutions cantonales
+
+Art. 10
+Dispositions de
+la constitution
+genevoise
+
+Les dispositions de la constitution de la République et canton de
+Genève concernant la révision totale de la constitution ne sont pas
+applicables pendant la durée de fonction de l’Assemblée constituante.
+Art. 11
+
+Entrée en
+vigueur
+
+1 La présente loi constitutionnelle est soumise au Conseil général.
+2 Elle entre en vigueur le lendemain de sa promulgation dans la Feuille
+
+d’avis officielle.
+3 Elle cesse d’être en vigueur avec l’entrée en vigueur de la nouvelle
+
+constitution ou en cas d’échec de la révision totale.
+
+54
+
+131.234
+
+Genève
+
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
 Administration
@@ -3533,15 +3701,14 @@ Arrestation
 – dispositions finales, abrogation de la loi
 sur la liberté individuelle 181a
 Assainissement financier 53 B
+Assemblée constituante 1 à 11 loi cst.
 Assistance publique
 – généralités 168 à 170 B
 – abrogation de l’organisation de 1898, disposition finale 181f
+
 Budget
 – vote du budget, par le Grand Conseil 81
 – dépenses nouvelles 96, 97
-
-52
-
 – présentation par le Conseil d’Etat 117
 – budget des services industriels 160
 – contributions financières de l’Etat aux
@@ -3582,15 +3749,14 @@ Commissions
 – préparation des projets de loi 93
 – commissions temporaires du Conseil
 d’Etat 123
+
+55
+
+131.234
 – commission administrative de l’assistance
 publique 1701
 – commission d’examen des comptes,
 Grand Conseil 80
-
-131.234
-
-Genève
-
 – commission d’examen de l’administration
 de l’Etat, Grand Conseil 82
 – commission spéciale des établissements
@@ -3640,10 +3806,14 @@ communal 61 à 63
 lois etc. 92 à 96
 – surveillance des services industriels
 158, 158 A, 160
+
+56
+
+Constitutions cantonales
+
 – direction de l’assistance publique 168
 – direction des établissements publics
 médicaux 1713, 1731
-
 – préavis lors d’une demande d’établissement d’une corporation religieuse 176
 – titres, décorations étrangers 178
 – serment 110
@@ -3655,7 +3825,8 @@ Conseil général
 Constitution
 – acceptation populaire, lors de révisions
 des constitutions cantonale et fédérale 47
-– revision de la constitution 179, 180
+– revision de la constitution 179
+– nouvelle constitution 1 à 11 loi cst.
 Contrat de prestations
 – transports publics 160 C
 Corporations religieuses, établissement 176
@@ -3684,16 +3855,16 @@ dépenses 54
 nouvelle 60
 – dépenses de la ville de Genève 157
 – dépenses d’un culte 164
+
+131.234
+
+Genève
+
 Détention cf. liberté individuelle 12, 13, 38,
 39
 Domicile
 – inviolabilité 12, 13, 38, 39
 – généralités cf. établissement
-
-53
-
-131.234
-
 Droits
 – politiques
 – droit de suffrage 40 à 45
@@ -3739,6 +3910,7 @@ Eglise
 176
 – enseignement religieux 163
 – suppression du budget des cultes, dispositions finales 181i
+
 Elections, nominations
 – par le peuple
 – Conseil d’Etat 47, 102
@@ -3747,11 +3919,6 @@ Elections, nominations
 – cour des comptes 141
 – administration municipale 146
 – conseils municipaux 148
-
-54
-
-Constitutions cantonales
-
 – conseil administratif (ville de Genève)
 155
 – députés de Genève au Conseil des Etats
@@ -3799,17 +3966,25 @@ Emprunts
 emprunt 97
 – référendum contre un emprunt 54b
 Energie 160 E
-Energie thermique 158
-Environnement
-– protection 160 D
-– transports publics 160 C
-Etablissement
-– liberté 9
+
+57
 
 131.234
 
-Genève
+Constitutions cantonales
 
+Energie thermique 158
+
+Expropriation 6
+
+Environnement
+– protection 160 D
+– transports publics 160 C
+
+Famille 2 B
+
+Etablissement
+– liberté 9
 – condition pour le droit de suffrage
 – cantonal 40, 48
 – communal 145, 148
@@ -3854,14 +4029,14 @@ Exécution
 – ville de Genève 155
 – exécution des lois, etc. 116
 – exécution des règlements de police 125
-Expropriation 6
-Famille 2 B
+
+58
+
 Fonctionnaires
 – nomination, révocation 120
 – organisation des départements, nombre
 d’employés 119
 – cumul de traitements 121
-
 – surveillance 122
 – incompatibilité avec l’ordre judiciaire 133
 – décorations et titres étrangers 178
@@ -3900,6 +4075,11 @@ Grand Conseil 110
 Hygiène publique et santé 178B
 Impôts
 – vote par le Grand Conseil 80
+
+131.234
+
+Genève
+
 – exclusion de la clause d’urgence pour une
 loi d’impôt 95
 – référendum obligatoire en matière d’impôt
@@ -3909,10 +4089,6 @@ loi d’impôt 95
 Incompatibilités
 – Grand Conseil
 – cadres de la fonction publique 74
-
-55
-
-131.234
 – magistratures exécutives et judiciaires
 74
 – Conseil d’Etat
@@ -3952,6 +4128,7 @@ Lois
 – égalité devant la loi 2
 – votations populaires 48
 – initiative cantonale 64 à 68
+
 – initiative municipale 68 A à 68 E
 – initiative des membres du Grand Conseil
 89
@@ -3962,11 +4139,6 @@ Lois
 – préparation des projets de lois 93
 – procédure législative au Grand Conseil 85
 à 100
-
-56
-
-Constitutions cantonales
-
 – promulgation et exécution 116
 – règlements de police 125
 – référendum cantonal 53 à 58
@@ -3986,7 +4158,8 @@ Majorité (système majoritaire)
 et adjoints 152
 – élection des députés de Genève au Conseil
 des Etats 51
-– revision de la constitution 179, 180
+– revision de la constitution 179, 1 à 11 loi
+cst.
 Militaire
 – service militaire obligatoire 45
 – disposition de la force armée 126
@@ -4004,20 +4177,19 @@ Pétition, droit 11
 Peuple
 – souveraineté 1
 – exercice de la souveraineté 46 à 52
+
+59
+
+131.234
 – acceptation par le peuple, élections
 – généralités 47 à 51
-– matière constitutionnelle 179, 180
+– matière constitutionnelle 179
 – demandes populaires cf. initiative
 Police
 – règlements de police 125
 – exercice de la - 125 A
 Pouvoirs, autorités
 – exercice de la souveraineté du peuple 1
-
-131.234
-
-Genève
-
 – autorités de l’Etat
 – Grand Conseil 70 à 100
 – Conseil d’Etat 101 à 129
@@ -4058,6 +4230,11 @@ Publicité
 – débats des conseils communaux 150
 Référendum
 – constitutionnel 47, 49
+
+60
+
+Constitutions cantonales
+
 – aboutissement d’une demande de
 référendum 49
 – cantonal 53 à 58
@@ -4068,7 +4245,6 @@ référendum 49
 – interdiction de la clause d’urgence 95
 – abrogation de la loi sur le référendum facultatif dans le domaine municipal 181
 – abrogation de la loi sur le référendum facultatif 181c
-
 – abrogation de la loi sur le référendum financier 181k
 Religion
 – généralités 164 à 167
@@ -4084,6 +4260,7 @@ Revision
 – de la constitution cantonale
 – principe 47
 – mode 179
+– nouvelle constitution 1 à 11 loi cst.
 – de la Constitution fédérale 47
 Séparation des pouvoirs
 – incompatibilités entre les pouvoirs
@@ -4103,6 +4280,11 @@ municipal 151
 – ville de Genève 155
 Services industriels 158 à 160
 Soins médicaux 171 à 173
+
+131.234
+
+Genève
+
 Station de réalimentation de la nappe du
 Genevois 158 B1
 Surveillance
@@ -4118,10 +4300,6 @@ Surveillance
 – tribunaux 124
 – transports publics 160 C
 – assistance publique 168
-
-57
-
-131.234
 – établissements publics médicaux 1713
 – par le Conseil supérieur de la magistrature
 – par les magistrats de l’ordre judiciaire
@@ -4130,6 +4308,7 @@ Télécommunications
 – prestations des services industriels 1583
 Traités, concordats
 – compétence du Grand Conseil 99
+
 Transport
 – garantie de la liberté du mode de - 160 A
 – transports privés 160 B
@@ -4138,11 +4317,6 @@ Tribunaux
 – généralités, ordre judiciaire 130 à 140
 – dispositions générales 130 à 135
 – surveillance 124
-
-58
-
-Constitutions cantonales
-
 – titres, décorations, etc. 178
 – droit au juge naturel 5
 Vote
@@ -4155,3 +4329,11 @@ Vote
 – votations cf. référendum
 – électeurs communaux 145, 148
 Vote électronique 48
+
+61
+
+131.234
+
+62
+
+Constitutions cantonales
