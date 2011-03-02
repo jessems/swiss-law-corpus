@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/801"
 title: "Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l'exécution des décisions en matière civile et commerciale (Convention de Lugano, CL) (avec prot. et annexes)"
 short: "CL"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110101-fr-pdf-a.pdf"
+version: "2011-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110303-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvée par l’Assemblée fédérale le 11 décembre 20091
 Instrument de ratification déposé par la Suisse le 20 octobre 2010
 Entrée en vigueur pour la Suisse le 1er janvier 2011
 
-(Etat le 3 mai 2011)
+(Etat le 3 mars 2011)
 
 Préambule
 Les Hautes Parties contractantes à la présente Convention,
@@ -66,7 +66,7 @@ RO 2010 5609; FF 2009 1497
 1
 Art. 1 al. 1 de l’AF du 11 déc. 2009 (RO 2010 5601)
 2
-[RO 1991 2436]
+RS 0.275.11
 
 1
 
@@ -169,7 +169,7 @@ Convention où, en vertu du contrat, les services ont été ou auraient dû
 
 c)
 
-la let. a) s’applique si la let. b) ne s’applique pas;
+le point a) s’applique si le point b) ne s’applique pas;
 
 2. en matière d’obligation alimentaire:
 a)
@@ -363,15 +363,15 @@ Conv. de Lugano de 2007
 
 toute responsabilité, à l’exception de celle des dommages corporels aux passagers ou des dommages à leurs bagages:
 a) résultant de l’utilisation ou de l’exploitation des navires, installations ou
-aéronefs, visés au par. 1, let. a), visé ci-dessus, pour autant que, en ce
+aéronefs, visés au par. 1, point a), visé ci-dessus, pour autant que, en ce
 qui concerne les derniers, la loi de l’Etat lié par la présente Convention
 où l’aéronef a été immatriculé n’interdise pas les clauses attributives de
 juridiction dans l’assurance de tels risques,
-b) du fait de marchandises durant un transport visé au par. 1, let. b);
+b) du fait de marchandises durant un transport visé au par. 1, point b);
 
 3.
 
-toute perte pécuniaire liée à l’utilisation ou à l’exploitation des navires, installations ou aéronefs conformément au par. 1, let. a), visé ci-dessus,
+toute perte pécuniaire liée à l’utilisation ou à l’exploitation des navires, installations ou aéronefs conformément au par. 1, point a), visé ci-dessus,
 notamment celle du fret ou du bénéfice d’affrètement;
 
 4.
@@ -455,22 +455,27 @@ Convention, l’employeur est considéré, pour les contestations relatives à l
 Art. 19
 Un employeur ayant son domicile sur le territoire d’un Etat lié par la présente
 Convention peut être attrait:
-1.
 
 8
 
-devant les tribunaux de l’Etat où il a son domicile; ou
+1.
 
-Conv. de Lugano de 2007
+devant les tribunaux de l’Etat où il a son domicile; ou
 
 2.
 
+dans un autre Etat lié par la présente Convention:
+
+Conv. de Lugano de 2007
+
+a)
+b)
+
 0.275.12
 
-dans un autre Etat lié par la présente Convention:
-a) devant le tribunal du lieu où le travailleur accomplit habituellement son
+devant le tribunal du lieu où le travailleur accomplit habituellement son
 travail ou devant le tribunal du dernier lieu où il a accompli habituellement son travail, ou
-b) lorsque le travailleur n’accomplit pas ou n’a pas accompli habituellement son travail dans un même pays, devant le tribunal du lieu où se
+lorsque le travailleur n’accomplit pas ou n’a pas accompli habituellement son travail dans un même pays, devant le tribunal du lieu où se
 trouve ou se trouvait l’établissement qui a embauché le travailleur.
 
 Art. 20
@@ -616,14 +621,14 @@ défendeur a été mis à même de recevoir l’acte introductif d’instance ou
 équivalent en temps utile pour se défendre ou que toute diligence a été faite à cette
 fin.
 
+3. En lieu et place des dispositions du par. 2, l’art. 15 de la convention de La Haye
+du 15 novembre 1965 relative à la signification et à la notification à l’étranger des
 11
 
 0.275.12
 
 Procédure civile
 
-3. En lieu et place des dispositions du par. 2, l’art. 15 de la convention de La Haye
-du 15 novembre 1965 relative à la signification et à la notification à l’étranger des
 actes judiciaires et extrajudiciaires en matière civile et commerciale4 s’applique si
 l’acte introductif d’instance ou un acte équivalent a dû être transmis en exécution de
 cette convention.
@@ -672,10 +677,13 @@ Conv. de Lugano de 2007
 
 Art. 30
 Aux fins de la présente section, une juridiction est réputée saisie:
-1.5 à la date à laquelle l’acte introductif d’instance ou un acte équivalent est
+1.
+
+à la date à laquelle l’acte introductif d’instance ou un acte équivalent est
 déposé auprès de la juridiction, à condition que le demandeur n’ait pas
 négligé par la suite de prendre des mesures qu’il était tenu de prendre pour
-que l’acte soit notifié ou signifié au défendeur; ou
+que l’acte soit notifié ou signifié au demandeur; ou
+
 2.
 
 si l’acte doit être notifié ou signifié avant d’être déposé auprès de la juridiction, à la date à laquelle il est reçu par l’autorité chargée de la notification ou
@@ -713,19 +721,14 @@ recourir à aucune procédure.
 2. En cas de contestation, toute partie intéressée qui invoque la reconnaissance à
 titre principal peut faire constater, selon les procédures prévues aux sections 2 et 3
 du présent titre, que la décision doit être reconnue.
-
-5
-
-RO 2012 777
-
+3. Si la reconnaissance est invoquée de façon incidente devant une juridiction d’un
+Etat lié par la présente Convention, celle-ci est compétente pour en connaître.
 13
 
 0.275.12
 
 Procédure civile
 
-3. Si la reconnaissance est invoquée de façon incidente devant une juridiction d’un
-Etat lié par la présente Convention, celle-ci est compétente pour en connaître.
 Art. 34
 Une décision n’est pas reconnue si:
 1.
@@ -769,16 +772,16 @@ invoquée la reconnaissance d’une décision rendue dans un autre Etat lié par
 ordinaire.
 2. L’autorité judiciaire d’un Etat lié par la présente Convention devant laquelle est
 invoquée la reconnaissance d’une décision rendue en Irlande ou au Royaume-Uni et
+dont l’exécution est suspendue dans l’Etat d’origine du fait de l’exercice d’un
+recours, peut surseoir à statuer.
+
 14
 
 Conv. de Lugano de 2007
 
-0.275.12
-
-dont l’exécution est suspendue dans l’Etat d’origine du fait de l’exercice d’un
-recours, peut surseoir à statuer.
-
 Section 2
+
+0.275.12
 
 Exécution
 
@@ -851,6 +854,8 @@ pour former ce recours.
 2. Lorsque la décision a été rendue en Irlande ou au Royaume-Uni, toute voie de
 recours prévue dans l’Etat d’origine est considérée comme un recours ordinaire pour
 l’application du par. 1.
+3. Cette juridiction peut également subordonner l’exécution à la constitution d’une
+garantie qu’elle détermine.
 
 16
 
@@ -858,8 +863,6 @@ Conv. de Lugano de 2007
 
 0.275.12
 
-3. Cette juridiction peut également subordonner l’exécution à la constitution d’une
-garantie qu’elle détermine.
 Art. 47
 1. Lorsqu’une décision doit être reconnue en application de la présente Convention,
 rien n’empêche le requérant de demander qu’il soit procédé à des mesures provisoires, ou conservatoires, prévues par la loi de l’Etat requis, sans qu’il soit nécessaire
@@ -891,15 +894,15 @@ tout ou en partie de l’assistance judiciaire ou d’une exemption de frais et 
 Art. 51
 Aucune caution ni aucun dépôt, sous quelque dénomination que ce soit, ne peuvent
 être imposés en raison, soit de la qualité d’étranger, soit du défaut de domicile ou de
+résidence dans le pays, à la partie qui demande l’exécution dans un Etat lié par la
+présente Convention d’une décision rendue dans un autre Etat lié par la présente
+Convention.
 17
 
 0.275.12
 
 Procédure civile
 
-résidence dans le pays, à la partie qui demande l’exécution dans un Etat lié par la
-présente Convention d’une décision rendue dans un autre Etat lié par la présente
-Convention.
 Art. 52
 Aucun impôt, droit ou taxe proportionnel à la valeur du litige n’est perçu dans l’Etat
 requis à l’occasion de la procédure tendant à la délivrance d’une déclaration constatant la force exécutoire.
@@ -1174,7 +1177,6 @@ libre-échange auront déposé leurs instruments de ratification.
 du troisième mois qui suivra le dépôt de son instrument de ratification.
 6. Sans préjudice de l’art. 3, par. 3, du protocole no 2, la présente Convention remplace à la date de son entrée en vigueur conformément aux par. 4 et 5, la convention
 concernant la compétence judiciaire et l’exécution des décisions en matière civile et
-commerciale, faite à Lugano le 16 septembre 1988. Toute référence, dans d’autres
 
 23
 
@@ -1182,10 +1184,11 @@ commerciale, faite à Lugano le 16 septembre 1988. Toute référence, dans d’a
 
 Procédure civile
 
+commerciale5, faite à Lugano le 16 septembre 1988. Toute référence, dans d’autres
 instruments, à la convention de Lugano de 1988 s’entend comme une référence à la
 présente Convention.
 7. Dans la mesure où les relations entre les Etats membres de la Communauté
-européenne et les territoires non européens visés à l’art. 70, par. 1, let. b), sont
+européenne et les territoires non européens visés à l’art. 70, par. 1, point b), sont
 concernées, la présente Convention remplace la convention concernant la compétence judiciaire et l’exécution des décisions en matière civile et commerciale, signée à
 Bruxelles le 27 septembre 1968, et le protocole concernant l’interprétation de cette
 convention par la Cour de justice des Communautés européennes, signé à Luxembourg le 3 juin 1971, tels qu’ils ont été modifiés par les conventions d’adhésion à
@@ -1214,7 +1217,7 @@ Convention adressent leur demande au dépositaire. La demande, y compris les
 informations visées aux art. 71 et 72, est accompagnée d’une traduction en anglais et
 en français.
 Art. 71
-1. Tout Etat visé à l’art. 70, par. 1, let. a) et b), souhaitant devenir Partie contractante à la présente Convention:
+1. Tout Etat visé à l’art. 70, par. 1, points a) et b), souhaitant devenir Partie contractante à la présente Convention:
 a)
 
 communique les informations requises pour l’application de la présente
@@ -1227,15 +1230,19 @@ peut présenter des déclarations conformément aux art. I et III du protocole n
 2. Le dépositaire transmet toutes les informations reçues en application du par. 1
 aux autres Parties contractantes, préalablement au dépôt de son instrument d’adhésion par l’Etat concerné.
 
+5
+
 24
+
+RS 0.275.11
 
 Conv. de Lugano de 2007
 
 0.275.12
 
 Art. 72
-1. Tout Etat visé à l’art. 70, par. 1, let. c), souhaitant devenir Partie contractante à la
-présente convention:
+1. Tout Etat visé à l’art. 70, par. 1, point c), souhaitant devenir Partie contractante à
+la présente convention:
 a)
 
 communique les informations requises pour l’application de la présente
@@ -1359,7 +1366,7 @@ toute déclaration reçue en application des art. I à IV du protocole no 1;
 d)
 
 toute communication effectuée en application de l’art. 74, par. 2, de l’art. 77,
-par. 1, et du ch. 4 du protocole no 3.
+par. 1, et du point 4 du protocole no 3.
 
 2. Ces notifications seront accompagnées d’une traduction en anglais et en français.
 Art. 79
@@ -1429,7 +1436,7 @@ qu’il était en mesure de le faire».
 Si la Suisse fait cette déclaration, les autres Parties contractantes appliquent la même
 réserve à l’égard des décisions rendues par les tribunaux suisses.
 2. A l’égard des décisions rendues dans un Etat adhérent visé à l’art. 70, par. 1,
-let. c), les Parties contractantes peuvent, par déclaration, se réserver:
+point c), les Parties contractantes peuvent, par déclaration, se réserver:
 a)
 
 le droit visé au par. 1; et
@@ -1450,15 +1457,15 @@ Les déclarations visées dans le présent protocole peuvent, à tout moment, ê
 traduction en anglais et en français. Les Parties contractantes fournissent une traduction dans leurs langues respectives. Ces retraits prennent effet à compter du premier
 jour du troisième mois suivant la notification.
 
+Protocole no 2
+sur l’interprétation uniforme de la convention et
+sur le comité permanent
+
 29
 
 0.275.12
 
 Procédure civile
-
-Protocole no 2
-sur l’interprétation uniforme de la convention et
-sur le comité permanent
 
 Préambule
 Les Hautes Parties contractantes,
@@ -1488,17 +1495,18 @@ possible des dispositions de la présente Convention, de celles du règlement (C
 no 44/2001 du Conseil qui sont reproduites en substance dans la présente Convention et de celles des autres instruments visés à l’art. 64, par. 1, de la présente
 Convention,
 sont convenues de ce qui suit:
+Art. 1
+1. Tout tribunal appliquant et interprétant la présente Convention tient dûment
+compte des principes définis par toute décision pertinente rendue par les tribunaux
+des Etats liés par la présente Convention et par la Cour de justice des Communautés
+européennes concernant la ou les dispositions en cause ou toute disposition similaire
+
 30
 
 Conv. de Lugano de 2007
 
 0.275.12
 
-Art. 1
-1. Tout tribunal appliquant et interprétant la présente Convention tient dûment
-compte des principes définis par toute décision pertinente rendue par les tribunaux
-des Etats liés par la présente Convention et par la Cour de justice des Communautés
-européennes concernant la ou les dispositions en cause ou toute disposition similaire
 de la convention de Lugano de 1988 et des instruments visés à l’art. 64, par. 1, de la
 présente Convention.
 2. Pour les tribunaux des Etats membres de la Communauté européenne, l’obligation énoncée au par. 1 s’applique sans préjudice des obligations qui leur incombent à
@@ -1525,6 +1533,11 @@ tribunaux de ces Etats.
 2. Une sélection des affaires revêtant un intérêt particulier pour le bon fonctionnement de la présente Convention est effectuée par le greffier de la Cour de justice des
 Communautés européennes, qui présente la jurisprudence sélectionnée à la réunion
 des experts conformément à l’art. 5 du présent protocole.
+3. Jusqu’à ce que le système prévu au par. 1 soit mis en place par la Commission
+des Communautés européennes, la Cour de justice des Communautés européennes
+maintient le système d’échange d’informations établi par le protocole no 2 de la
+convention de Lugano de 1988, pour les décisions rendues en application de la
+présente Convention et de la convention de Lugano de 1988.
 
 31
 
@@ -1532,11 +1545,6 @@ des experts conformément à l’art. 5 du présent protocole.
 
 Procédure civile
 
-3. Jusqu’à ce que le système prévu au par. 1 soit mis en place par la Commission
-des Communautés européennes, la Cour de justice des Communautés européennes
-maintient le système d’échange d’informations établi par le protocole no 2 de la
-convention de Lugano de 1988, pour les décisions rendues en application de la
-présente Convention et de la convention de Lugano de 1988.
 Art. 4
 1. Il est institué un comité permanent, composé des représentants des Parties
 contractantes.
@@ -1555,7 +1563,7 @@ l’art. 67, par. 1, et les propositions législatives conformément au protocol
 –
 
 l’examen des demandes d’adhésion de nouveaux Etats. En particulier, le
-comité peut poser aux Etats adhérents visés à l’art. 70, par. 1, let. c), des
+comité peut poser aux Etats adhérents visés à l’art. 70, par. 1, point c), des
 questions sur leur système judiciaire et la mise en œuvre de la présente
 Convention. Le comité peut également examiner les éventuelles adaptations
 à apporter à la présente Convention pour permettre son application dans les
@@ -1594,16 +1602,17 @@ Art. 5
 un échange de vues sur le fonctionnement de la présente Convention, en particulier
 sur l’évolution de la jurisprudence et les nouvelles dispositions législatives pouvant
 influer sur l’application de la présente Convention.
+2. Cette réunion rassemble des experts des Parties contractantes, des Etats liés par la
+présente Convention, de la Cour de justice des Communautés européennes et de
+l’Association européenne de libre-échange. Elle est ouverte à tout autre expert dont
+la présence est jugée utile.
+
 32
 
 Conv. de Lugano de 2007
 
 0.275.12
 
-2. Cette réunion rassemble des experts des Parties contractantes, des Etats liés par la
-présente Convention, de la Cour de justice des Communautés européennes et de
-l’Association européenne de libre-échange. Elle est ouverte à tout autre expert dont
-la présence est jugée utile.
 3. Tout problème lié au fonctionnement de la convention peut être soumis au comité
 permanent visé à l’art. 4 du présent protocole en vue d’y remédier.
 
@@ -1638,13 +1647,10 @@ visées au par. 3. Ces communications sont accompagnées d’une traduction en a
 Conv. de Lugano de 2007
 
 0.275.12
-Annexe I6
+Annexe I
 
 Les règles de compétence nationales visées à l’art. 3, par. 2, et à l’art. 4, par. 2, de la
 présente Convention sont les suivantes:
-
-6
-
 –
 
 en Belgique: les art. 5 à 14 de la loi du 16 juillet 2004 portant le code de
@@ -1652,7 +1658,7 @@ droit international privé,
 
 –
 
-en Bulgarie: l’art. 4, par. 1, ch. 2, du code de droit international privé,
+en Bulgarie: l’art. 4, par. 1, du code de droit international privé,
 
 –
 
@@ -1668,7 +1674,8 @@ en Allemagne: l’art. 23 du code de procédure civile (Zivilprozessordnung),
 
 –
 
-en Estonie: l’art. 86 du code de procédure civile (tsiviilkohtumenetluse seadustik),
+en Estonie: le par. 86 du code de procédure civile (tsiviilkohtumenetluse
+seadustik),
 
 –
 
@@ -1724,13 +1731,15 @@ l’art. 549 du code de commerce – chap. 13 (Kodiċi tal-kummerċ – Kap. 13)
 
 en Norvège: la section 4 à 3, par. 2, deuxième phrase, de la loi sur les litiges
 (tvisteloven),
-Mise à jour selon le ch. I des mod. communiquées par l’Union europenne le 28 mars 2011
-et par la Suisse le 29 avril 2011 (RO 2011 6059).
 
+–
+
+en Autriche: l’art. 99 de la loi sur la compétence judiciaire (Jurisdiktionsnorm),
 35
 
 0.275.12
 
+6
 7
 
 36
@@ -1739,22 +1748,16 @@ Procédure civile
 
 –
 
-en Autriche: l’art. 99 de la loi sur la compétence judiciaire (Jurisdiktionsnorm),
+en Pologne: les art. 1103 et 1110 du code de procédure civile (Kodeks postępowania cywilnego), dans la mesure où ils fondent la compétence sur la
+résidence du défendeur en Pologne, sur la possession par ce dernier d’un
+bien sis en Pologne ou sur la détention de droits de propriété en Pologne, sur
+le fait que l’objet du litige est situé en Pologne et sur le fait que l’une des
+parties est un citoyen polonais,
 
 –
 
-en Pologne: l’art. 1103, par. 4, du code de procédure civile (Kodeks postępowania cywilnego),
-
-–
-
-au Portugal: l’art. 65, par. 1, let. b, du code de procédure civile (Código de
-Processo Civil), dans la mesure où il peut comprendre des règles de compétence exorbitantes, telles que celle des juridictions du lieu où se trouve la
-succursale, l’agence ou un autre établissement (situé(e) au Portugal) lorsque l’administration centrale (située à l’étranger) est la partie assignée, et
-l’art. 10 du code de procédure du travail (Código de Processo do Trabalho),
-dans la mesure où il peut comprendre des règles de compétence exorbitantes,
-telles que celle des juridictions du lieu de domicile du demandeur dans les
-actions relatives à un contrat de travail intentées par le salarié contre
-l’employeur,
+au Portugal: les art. 65 et 65A du code de procédure civile (Código de Processo Civil) et l’art. 11 du code de procédure du travail (Código de Processo
+de Trabalho),
 
 –
 
@@ -1776,12 +1779,12 @@ privé et les règles de procédure y afférentes,
 
 –
 
-En Suisse: l’art. 4 de la loi fédérale sur le droit international privé7 (for du
-lieu du séquestre/Gerichtsstand des Arrestortes/foro del luogo del sequestro),
+en Suisse6: l’art. 4 de la loi fédérale sur le droit international privé7 (for du
+lieu du séquestre/Gerichtsstand des Arrestortes/foro del luogo del sequestro,
 
 –
 
-en Finlande: le chap. 10, art. 18, par. 1, 1er et 2e alinéas, du code de procédure judiciaire (oikeudenkäymiskaari/rättegångsbalken),
+en Finlande: le chap. 10, art. 1, al. 1, 2e, 3e et 4e phrases du code de procédure judiciaire (oikeudenkäymiskaari/rättegångsbal-ken),
 
 –
 
@@ -1796,25 +1799,23 @@ trouve temporairement au Royaume-Uni;
 b) l’existence au Royaume-Uni de biens appartenant au défendeur, ou
 c) la saisie par le demandeur de biens situés au Royaume-Uni.
 
+Selon la déclaration de la Suisse lors de la ratification.
 RS 291
 
 Conv. de Lugano de 2007
 
 0.275.12
-Annexe II8
+Annexe II
 
 Les juridictions ou autorités compétentes auprès desquelles la requête visée à
 l’art. 39 de la présente Convention est présentée sont les suivantes:
-
-8
-
 –
 
 en Belgique: le tribunal de première instance ou «rechtbank van eerste aanleg» ou «erstinstanzliches Gericht»,
 
 –
 
-en Bulgarie: le «окръжният съд»,
+en Bulgarie: le «Софийски градски съд»,
 
 –
 
@@ -1893,14 +1894,6 @@ matière d’obligation alimentaire, le «Reġistratur tal-Qorti» saisi par le
 –
 
 aux Pays-Bas: le «voorzieningenrechter van de rechtbank»,
-Mise à jour selon le ch. I des mod. communiquées par l’Union europenne le 28 mars 2011
-et par la Suisse le 29 avril 2011 (RO 2011 6059).
-
-37
-
-0.275.12
-
-38
 
 –
 
@@ -1909,6 +1902,13 @@ en Norvège: le «tingrett»,
 –
 
 en Autriche: le «Bezirksgericht»,
+37
+
+0.275.12
+
+8
+
+38
 
 Procédure civile
 
@@ -1934,7 +1934,7 @@ en Slovaquie: le «okresný súd»,
 
 –
 
-en Suisse: le tribunal cantonal de l’exécution/kantonales Vollstreckungsgericht/giudice cantonale dell’esecuzione,
+en Suisse8: le Tribunal cantonal de l’exécution/«kantonales Vollstreckungsgericht/giudice cantonale dell’esecuzione»,
 
 –
 
@@ -1948,25 +1948,24 @@ en Suède: le «Svea hovrätt»,
 
 au Royaume-Uni:
 a) en Angleterre et au Pays de Galles, la «High Court of Justice» ou, s’il
-s’agit d’une décision en matière d’obligation alimentaire, la «Magistrates’ Court» saisie par le «Secretary of State»,
-b) en Écosse, la «Court of Session» ou, s’il s’agit d’une décision en matière d’obligation alimentaire, la «Sheriff Court», saisie par les «Scottish
-Ministers»,
+s’agit d’une décision en matière d’obligation alimentaire, la «Magistrates’ Court» saisie par le Secretary of State,
+b) en Ecosse, la «Court of Session» ou, s’il s’agit d’une décision en
+matière d’obligation alimentaire, la «Sheriff Court», saisie par le Secretary of State,
 c) en Irlande du Nord, la «High Court of Justice» ou, s’il s’agit d’une
 décision en matière d’obligation alimentaire, la «Magistrates’ Court»
-saisie par le «Secretary of State»,
+saisie par le Secretary of State,
 d) à Gibraltar, la «Supreme Court» de Gibraltar ou, s’il s’agit d’une décision en matière d’obligation alimentaire, la «Magistrates’ Court» saisie
-par l’«Attorney General» de Gibraltar.
+par l’Attorney General de Gibraltar.
+
+Selon la déclaration de la Suisse lors de la ratification.
 
 Conv. de Lugano de 2007
 
 0.275.12
-Annexe III9
+Annexe III
 
 Les juridictions devant lesquelles les recours visés à l’art. 43, par. 2, de la présente
 Convention sont portés sont les suivantes:
-
-9
-
 –
 
 en Belgique:
@@ -2000,7 +1999,8 @@ en Grèce: le «Εφετείο»,
 
 –
 
-en Espagne: le Juzgado de Primera Instancia qui a rendu la décision contestée, la Audiencia Provincial statuant sur le recours,
+en Espagne: le «Juzgado de Primera Instancia» qui a rendu la décision
+contestée, pour que la Audiencia Provincial se prononce sur le recours,
 
 –
 
@@ -2045,23 +2045,19 @@ en Hongrie: le tribunal local situé au siège de la juridiction supérieure (à
 Budapest, le «Budai Központi Kerületi Bíróság»); la décision sur le recours
 est prise par la juridiction supérieure (à Budapest, le «Fővárosi Bíróság»),
 
-Mise à jour selon le ch. I des mod. communiquées par l’Union europenne le 28 mars 2011
-et par la Suisse le 29 avril 2011 (RO 2011 6059).
-
-39
-
-0.275.12
-
-40
-
-Procédure civile
-
 –
 
 à Malte: la «Qorti ta’ l-Appell», conformément à la procédure fixée pour les
 recours dans le Kodiċi ta’ Organizzazzjoni u Proċedura Ċivili – Kap.12 ou,
 s’il s’agit d’une décision en matière d’obligation alimentaire, par «ċitazzjoni» devant la «Prim’ Awla tal-Qorti ivili jew il-Qorti tal-Maġistrati ta’
 Għawdex fil-ġurisdizzjoni superjuri tagħha’»,
+39
+
+0.275.12
+
+9
+
+40
 
 –
 
@@ -2070,6 +2066,8 @@ aux Pays-Bas: le «rechtbank»,
 –
 
 en Norvège: le «lagmannsrett»,
+
+Procédure civile
 
 –
 
@@ -2097,7 +2095,7 @@ en Slovaquie: le «okresný súd»,
 
 –
 
-en Suisse: le tribunal cantonal supérieur,
+en Suisse9: le tribunal cantonal supérieur,
 
 –
 
@@ -2118,11 +2116,13 @@ c) en Irlande du Nord, la «High Court of Justice» ou, s’il s’agit d’une
 décision en matière d’obligation alimentaire, la «Magistrates’ Court»;
 d) à Gibraltar, la «Supreme Court» de Gibraltar ou, s’il s’agit d’une décision en matière d’obligation alimentaire, la «Magistrates’ Court».
 
-Conv. de Lugano de 2007
+Selon la déclaration de la Suisse lors de la ratification.
 
 0.275.12
-Annexe IV
 
+Conv. de Lugano de 2007
+
+Annexe IV
 Les recours qui peuvent être formés en vertu de l’art. 44 de la présente Convention
 sont les suivants:
 –
@@ -2152,7 +2152,7 @@ en Estonie: le «kassatsioonikaebus»,
 
 –
 
-en Irlande: le recours sur un point de droit devant la «Supreme Court»,
+en Irlande: le recours sur un point de droit devant la Supreme Court,
 
 –
 
@@ -2160,7 +2160,7 @@ en Islande: un recours devant le «Hæstiréttur»,
 
 –
 
-à Chypre: un recours devant la «Supreme Court»,,
+à Chypre: un recours devant la Supreme Court,
 
 –
 
@@ -2413,33 +2413,15 @@ le tchèque.
 Conv. de Lugano de 2007
 
 0.275.12
-Annexe IX17
+Annexe IX
 
-Les Etats et les règles visés à l’art. II du protocole n° 1 sont les suivants:
+Les Etats et les règles visés à l’art. II du protocole no 1 sont les suivants:
 
 17
 
 –
 
-Allemagne: les art. 68 et 72 à 74 du code de procédure civile (Zivilprozessordnung) concernant la litis denuntiatio,
-
-–
-
-Estonie: l’art. 214, par. 3 et 4, et l’art. 216 du code de procédure civile (tsiviilkohtumenetluse seadustik) concernant la litis denuntiatio,
-
-–
-
-Lettonie: les art. 78 à 81 du code de procédure civile (Civilprocesa likums)
-concernant la litis denuntiatio,
-
-–
-
-Lituanie: l’art. 47 du code de procédure civile (Civilinio proceso kodeksas),
-
-–
-
-Hongrie: les art. 58 à 60 du code de procédure civile (Polgári perrendtartás)
-concernant la litis denuntiatio,
+Allemagne: les art. 68, 72, 73 et 74 du code de procédure civile (Zivilprozessordnung) concernant la litis denuntiatio,
 
 –
 
@@ -2448,15 +2430,14 @@ concernant la litis denuntiatio,
 
 –
 
-Pologne: les art. 84 et 85 du code de procédure civile (Kodeks postępowania
-cywilnego) concernant la litis denuntiatio (przypozwanie),
+Hongrie: les art. 58 à 60 du code de procédure civile (Polgári perrendtartás)
+concernant la litis denuntiatio.
 
 –
 
-Slovénie: l’art. 204 du code de procédure civile (Zakon o pravdnem postopku) concernant la litis denuntiatio.
+Suisse17
 
-Nouvelle teneur selon le ch. II de la mod. adoptée par le Comité permanent le 3 mai 2011
-(RO 2011 6059).
+La déclaration de la Suisse est rayée lors de la ratification.
 
 47
 
@@ -2509,7 +2490,7 @@ Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
 au RO. Les textes en français pourront être consultés à l’adresse du site Internet
 du dépositaire:
-www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html
+http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 La Convention ne s’applique pas aux Iles Féroé ni au Groenland.
@@ -2524,10 +2505,12 @@ pas exercé de recours à l’encontre de la décision alors qu’il était en m
 faire».
 
 18
+
 19
 
 48
 
-RO 2010 5657 et 2011 1215. Une version du champ d’application mise à jour est publiée
-sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 2010 5657 et 2011 1215.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 Art. 1 al. 3 de l’AF du 11 déc. 2009 (RO 2010 5601)
