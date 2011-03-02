@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/801"
 title: "Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen, LugÜ) (mit Prot. und Anhängen)"
 short: "LugÜ"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110101-de-pdf-a.pdf"
+version: "2011-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110303-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 20091
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Oktober 2010
 In Kraft getreten für die Schweiz am 1. Januar 2011
 
-(Stand am 1. Januar 2011)
+(Stand am 3. März 2011)
 
 Präambel
 Die Hohen Vertragsparteien dieses Übereinkommens,
@@ -1949,7 +1949,7 @@ in Irland beim High Court,
 
 –
 
-in Island beim heradsdomur,
+in Island beim héraðsdómur,
 
 –
 
@@ -2307,13 +2307,13 @@ das am 12. Juni 1961 in London unterzeichnete britisch-norwegische Abkommen übe
 der am 17. Juni 1977 in Oslo unterzeichnete deutsch-norwegische Vertrag
 über die gegenseitige Anerkennung und Vollstreckung gerichtlicher Entscheidungen und anderer Schuldtitel in Zivil- und Handelssachen,
 
-[BS 12 378]
-[BS 12 381]
-[BS 12 359]
-[BS 12 363]
-[BS 12 373]
-[AS 1962 894]
-[AS 1962 265]
+SR 0.276.193.321
+SR 0.276.197.411
+SR 0.276.191.361
+SR 0.276.194.541
+SR 0.276.197.141
+SR 0.276.191.721
+SR 0.276.191.632
 
 49
 
@@ -2381,7 +2381,7 @@ Die Erklärung der Schweiz ist anlässlich der Ratifikation gestrichen.
 
 Lugano-Übereinkommen von 2007
 
-Geltungsbereich am 1. Januar 2011
+Geltungsbereich am 3. März 201118
 Vertragsstaaten
 
 Ratifikation
@@ -2390,12 +2390,15 @@ Inkrafttreten
 
 Dänemarka
 Europäische Union*
+Island
 Norwegen
 Schweiz*
 
 24. September 2009
 18. Mai
 2009
+25. Februar
+2011
 1. Juli
 2009
 20. Oktober
@@ -2403,6 +2406,7 @@ Schweiz*
 
 1. Januar
 1. Januar
+1. Mai
 1. Januar
 1. Januar
 
@@ -2412,6 +2416,7 @@ a
 
 2010
 2010
+2011
 2010
 2011
 
@@ -2422,7 +2427,7 @@ http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html
 Das Übereinkommen gilt nicht für die Färöer-Inseln und Grönland
 
 Vorbehalte und Erklärungen
-Schweiz18
+Schweiz19
 Die Schweizerische Eidgenossenschaft behält sich das in Artikel I Absatz 2 des
 Protokolls 1 vorgesehene Recht vor, für die Zustellung von Schriftstücken zwischen
 gerichtlichen Amtspersonen von und nach der Schweiz die Einhaltung abweichender
@@ -2432,7 +2437,10 @@ Protokolls 1, dass sie den folgenden Teilsatz der Bestimmung von Artikel 34 Absa
 keinen Rechtsbehelf eingelegt, obwohl er die Möglichkeit dazu hatte».
 
 18
+19
 
+AS 2010 5660 und 2011 1215. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 Art. 1 Abs. 3 des BB vom 11. Dez. 2009 (AS 2010 5601)
 
 53
