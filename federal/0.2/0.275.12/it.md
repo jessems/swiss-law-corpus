@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/801"
 title: "Convenzione del 30 ottobre 2007 concernente la competenza giurisdizionale, il riconoscimento e l'esecuzione delle decisioni in materia civile e commerciale (Convenzione di Lugano, CLug) (con prot. e all.)"
 short: "CLug"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110101-it-pdf-a.pdf"
+version: "2011-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/801/20110303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-801-20110303-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvata dall’Assemblea federale l’11 dicembre 20091
 Strumento di ratifica depositato dalla Svizzera il 20 ottobre 2010
 Entrata in vigore per la Svizzera il 1° gennaio 2011
 
-(Stato 1° gennaio 2011)
+(Stato 3 marzo 2011)
 
 Preambolo
 Le alte parti contraenti della presente convenzione,
@@ -110,7 +110,7 @@ cittadini.
 
 2
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -219,17 +219,17 @@ qualora si tratti di una domanda riconvenzionale nascente dal contratto o dal
 fatto su cui si fonda la domanda principale, davanti al giudice presso il quale
 è stata proposta la domanda principale;
 
+Conv. di Lugano del 2007
+
 4.
-
-in materia contrattuale, qualora l’azione possa essere riunita con un’azione
-in materia di diritti reali immobiliari proposta contro il medesimo convenuto,
-
-Convenzione di Lugano del 2007
 
 0.275.12
 
+in materia contrattuale, qualora l’azione possa essere riunita con un’azione
+in materia di diritti reali immobiliari proposta contro il medesimo convenuto,
 davanti al giudice dello Stato vincolato dalla presente convenzione in cui
 l’immobile è situato.
+
 Art. 7
 Qualora ai sensi della presente convenzione un giudice di uno Stato vincolato dalla
 presente convenzione abbia competenza per le azioni relative alla responsabilità
@@ -324,7 +324,7 @@ dalla presente convenzione; o
 che riguardi un contratto di assicurazione nella misura in cui esso copre uno
 o più rischi di cui all’articolo 14.
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -429,7 +429,7 @@ ma possieda una succursale, un’agenzia o qualsiasi altra sede d’attività in
 vincolato dalla presente convenzione, il datore di lavoro è considerato, per le controversie relative al loro esercizio, come avente domicilio nel territorio di quest’ultimo Stato.
 8
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -534,7 +534,7 @@ conoscevano o avrebbero dovuto conoscere e che, in tale campo, è ampiamente con
 
 RS 0.232.142.2
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -619,7 +619,7 @@ quello successivamente adito deve rimettere la causa al giudice adito in precede
 
 RS 0.274.131
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -709,7 +709,7 @@ stata impugnata.
 richiesto il riconoscimento di una decisione emessa in Irlanda o nel Regno Unito la
 14
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -789,7 +789,7 @@ che provvede a determinare.
 
 16
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -863,7 +863,7 @@ presente convenzione sono, su istanza di parte, dichiarati esecutivi in un altro
 vincolato dalla presente convenzione conformemente alla procedura contemplata
 18
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -960,7 +960,7 @@ in tutti gli altri casi, se le norme sulla competenza applicate sono conformi a
 quelle stabilite dal titolo II o da una convenzione tra lo Stato d’origine e lo
 Stato richiesto, in vigore al momento in cui l’azione è stata proposta.
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -1050,7 +1050,7 @@ Art. 68
 vigore con i quali gli Stati vincolati dalla presente convenzione si siano impegnati a
 22
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -1155,21 +1155,16 @@ b)
 
 può presentare dichiarazioni a norma degli articoli I e III del protocollo n. 1;
 
+Conv. di Lugano del 2007
+
 c)
-
-fornisce al depositario informazioni riguardanti, in particolare:
-
-Convenzione di Lugano del 2007
-
-1)
-2)
-3)
 
 0.275.12
 
-il suo ordinamento giudiziario, segnatamente sulla nomina e l’indipendenza dei giudici,
-le sue norme di diritto interno di procedura civile e sull’esecuzione delle decisioni,
-le sue norme di diritto internazionale privato e processuale civile.
+fornisce al depositario informazioni riguardanti, in particolare:
+1) il suo ordinamento giudiziario, segnatamente sulla nomina e l’indipendenza dei giudici,
+2) le sue norme di diritto interno di procedura civile e sull’esecuzione delle decisioni,
+3) le sue norme di diritto internazionale privato e processuale civile.
 
 2. Il depositario trasmette le informazioni ricevute conformemente al paragrafo 1
 alle altre parti contraenti prima di invitare lo Stato interessato ad aderire a norma del
@@ -1205,14 +1200,15 @@ esecuzione;
 un protocollo n. 2 relativo all’interpretazione uniforme della convenzione e
 al comitato permanente;
 
-–
-
-un protocollo n. 3 relativo all’applicazione dell’articolo 67 della convenzione;
 25
 
 0.275.12
 
 Procedura civile
+
+–
+
+un protocollo n. 3 relativo all’applicazione dell’articolo 67 della convenzione;
 
 –
 
@@ -1269,16 +1265,16 @@ le comunicazioni fatte ai sensi dell’articolo 74, paragrafo 2, dell’articolo
 paragrafo 1, e del paragrafo 4 del protocollo n. 3.
 
 2. Le notificazioni saranno corredate di una traduzione in lingua inglese e francese.
-Art. 79
-La presente convenzione, redatta in un unico esemplare nelle lingue indicate
-nell’allegato VIII, tutte facenti ugualmente fede, è depositata nell’Archivio federale
 
 26
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
+Art. 79
+La presente convenzione, redatta in un unico esemplare nelle lingue indicate
+nell’allegato VIII, tutte facenti ugualmente fede, è depositata nell’Archivio federale
 svizzero. Il Consiglio federale svizzero provvede a trasmetterne copia certificata
 conforme a ciascuna parte contraente.
 In fede di che, i plenipotenziari sottoscritti hanno apposto la propria firma alla presente convenzione.
@@ -1324,15 +1320,14 @@ in applicazione delle norme di cui all’allegato IX.
 2. Al momento della ratifica, la Comunità europea può dichiarare che le azioni di
 cui all’articolo 6, paragrafo 2, e all’articolo 11 non possono essere richieste in alcuni
 Stati membri, e indicare le norme applicabili.
-
+3. Le decisioni emesse in altri Stati vincolati dalla presente convenzione in virtù
+dell’articolo 6, paragrafo 2, o dell’articolo 11 sono riconosciute ed eseguite negli
 28
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
-3. Le decisioni emesse in altri Stati vincolati dalla presente convenzione in virtù
-dell’articolo 6, paragrafo 2, o dell’articolo 11 sono riconosciute ed eseguite negli
 Stati menzionati ai paragrafi 1 e 2 conformemente al titolo III. Gli effetti nei confronti dei terzi prodotti dalle sentenze rese in tali Stati, in applicazione delle disposizioni dei paragrafi 1 e 2, sono parimenti riconosciuti negli altri Stati vincolati dalla
 presente convenzione.
 Art. III
@@ -1365,15 +1360,15 @@ qualsiasi momento mediante notifica al depositario. La notifica deve essere corr
 alla traduzione nelle rispettive lingue. La revoca acquista efficacia il primo giorno
 del terzo mese successivo alla notifica.
 
-Protocollo n. 2
-relativo all’interpretazione uniforme della convenzione e
-al comitato permanente
-
 29
 
 0.275.12
 
 Procedura civile
+
+Protocollo n. 2
+relativo all’interpretazione uniforme della convenzione e
+al comitato permanente
 
 Preambolo
 Le alte parti contraenti,
@@ -1399,16 +1394,17 @@ disposizioni della presente convenzione e di quelle del regolamento (CE) n. 44/2
 la cui sostanza è recepita nella presente convenzione, e degli altri atti normativi di
 cui all’articolo 64, paragrafo 1, della presente convenzione,
 hanno convenuto quanto segue:
+
+30
+
+Conv. di Lugano del 2007
+
+0.275.12
+
 Art. 1
 1. Nell’applicare e interpretare le disposizioni della presente convenzione, i giudici
 tengono debitamente conto dei principi definiti dalle pertinenti decisioni dei giudici
 degli Stati vincolati dalla convenzione e della Corte di giustizia delle Comunità
-30
-
-Convenzione di Lugano del 2007
-
-0.275.12
-
 europee in relazione a dette disposizioni o a disposizioni analoghe della convenzione
 di Lugano del 1988 o degli atti normativi di cui all’articolo 64, paragrafo 1, della
 presente convenzione.
@@ -1442,8 +1438,6 @@ convenzione e presenterà tale giurisprudenza selezionata alla riunione di esper
 conformità dell’articolo 5 del presente protocollo.
 3. Fino a che la Commissione delle Comunità europee non avrà istituito il sistema
 di cui al paragrafo 1, la Corte di giustizia delle Comunità europee mantiene il sistema di scambio di informazioni previsto dal protocollo n. 2 della convenzione di
-Lugano del 1988 per le decisioni emesse in applicazione di quest’ultima e della
-presente convenzione.
 
 31
 
@@ -1451,6 +1445,8 @@ presente convenzione.
 
 Procedura civile
 
+Lugano del 1988 per le decisioni emesse in applicazione di quest’ultima e della
+presente convenzione.
 Art. 4
 1. È istituito un comitato permanente composto dai rappresentanti delle parti contraenti.
 2. Su richiesta di una parte contraente, il depositario della convenzione convoca il
@@ -1469,9 +1465,7 @@ protocollo n. 3;
 –
 
 esaminare l’adesione di nuovi Stati. In particolare, il comitato può porre, agli
-Stati aderenti di cui all’articolo 70, paragrafo 1, lettera c), domande sui
-rispettivi ordinamenti e sull’attuazione della convenzione. Il comitato può
-inoltre esaminare gli eventuali adeguamenti da apportare alla convenzione
+Stati aderenti di cui all’articolo 70, paragrafo 1, lettera c), domande sui rispettivi ordinamenti e sull’attuazione della convenzione. Il comitato può inoltre esaminare gli eventuali adeguamenti da apportare alla convenzione
 per la sua applicazione negli Stati aderenti;
 
 –
@@ -1498,7 +1492,6 @@ adottare modifiche degli allegati V e VI ai sensi dell’articolo 77, paragrafo 
 revocare le riserve e le dichiarazioni delle parti contraenti, ai sensi del protocollo n. 1, ed effettuare le opportune modifiche all’allegato IX.
 
 3. Il comitato stabilisce il proprio regolamento interno, che ne definisce il funzionamento e il processo decisionale e prevede la possibilità di procedere a consultazioni e prendere decisioni con procedura scritta.
-
 Art. 5
 1. Il depositario può, all’occorrenza, convocare una riunione di esperti per scambiare pareri sul funzionamento della convenzione, specie sullo sviluppo della giurisprudenza e di nuovi atti normativi che possono influire sull’applicazione della
 convenzione.
@@ -1506,7 +1499,7 @@ convenzione.
 convenzione, della Corte di giustizia delle Comunità europee e dell’Associazione
 32
 
-Convenzione di Lugano del 2007
+Conv. di Lugano del 2007
 
 0.275.12
 
@@ -1515,12 +1508,6 @@ giudicata opportuna.
 3. I problemi inerenti al funzionamento della convenzione possono essere sottoposti
 al comitato permanente di cui all’articolo 4 del presente protocollo, per il seguito
 necessario.
-
-33
-
-0.275.12
-
-Procedura civile
 
 Protocollo n. 3
 relativo all’applicazione dell’articolo 67 della convenzione
@@ -1541,14 +1528,17 @@ convenzioni contemplate dall’articolo 67, paragrafo 1.
 4. Le parti contraenti comunicano al depositario il testo delle disposizioni menzionate al paragrafo 3. La comunicazione è corredata di una traduzione in lingua
 inglese e francese.
 
-34
-
-Convenzione di Lugano del 2007
+33
 
 0.275.12
-Allegato I
 
+Procedura civile
+
+Allegato I
 Le norme nazionali sulla competenza di cui all’articolo 3, paragrafo 2, e all’articolo 4, paragrafo 2, della convenzione sono le seguenti:
+
+34
+
 –
 
 in Belgio: gli articoli da 5 a 14 della legge del 16 luglio 2004 sul diritto internazionale privato,
@@ -1632,16 +1622,13 @@ del codice di commercio – Cap. 13 (Kodiċi tal-kummerċ – Kap. 13),
 
 in Norvegia: l’articolo 4–3, secondo comma, seconda frase, della legge sul
 contenzioso (tvisteloven),
-35
 
-0.275.12
+Conv. di Lugano del 2007
 
 6
 7
 
-36
-
-Procedura civile
+0.275.12
 
 –
 
@@ -1650,8 +1637,7 @@ in Austria: l’articolo 99 della legge sulla competenza giurisdizionale (Jurisd
 –
 
 in Polonia: gli articoli 1103 e 1110 del codice di procedura civile (Kodeks
-postępowania cywilnego), nella parte in cui fondano la competenza sulla circostanza che il convenuto risiede in Polonia, possiede beni in Polonia o è
-titolare di diritti di proprietà in Polonia oppure che l’oggetto della causa si
+postępowania cywilnego), nella parte in cui fondano la competenza sulla circostanza che il convenuto risiede in Polonia, possiede beni in Polonia o è titolare di diritti di proprietà in Polonia oppure che l’oggetto della causa si
 trova in Polonia o che una delle parti è cittadina polacca,
 
 –
@@ -1703,13 +1689,18 @@ c) sul sequestro, ottenuto dall’attore, di beni situati nel Regno Unito.
 Secondo la dichiarazione della Svizzera all’atto della ratifica.
 RS 291
 
-Convenzione di Lugano del 2007
+35
 
 0.275.12
-Allegato II
 
+Procedura civile
+
+Allegato II
 I giudici o le autorità competenti dinanzi ai quali deve essere proposta l’istanza di
 cui all’articolo 39 della convenzione sono i seguenti:
+
+36
+
 –
 
 in Belgio: «tribunal de première instance» o «rechtbank van eerste aanleg»
@@ -1802,15 +1793,11 @@ in Norvegia: «tingrett»,
 
 in Austria: «Bezirksgericht»,
 
-37
-
-0.275.12
+Conv. di Lugano del 2007
 
 8
 
-38
-
-Procedura civile
+0.275.12
 
 –
 
@@ -1860,18 +1847,21 @@ l’istanza è trasmessa dall’«Attorney General of Gibraltar».
 
 Secondo la dichiarazione della Svizzera all’atto della ratifica.
 
-Convenzione di Lugano del 2007
+37
 
 0.275.12
-Allegato III
 
+Procedura civile
+
+Allegato III
 I giudici dinanzi ai quali deve essere proposto il ricorso di cui all’articolo 43, paragrafo 2, della convenzione sono i seguenti:
+
+38
+
 –
 
 in Belgio:
-a) per quanto riguarda il ricorso del convenuto: «tribunal de première
-instance» o «rechtbank van eerste aanleg» o «erstinstanzliches
-Gericht»,
+a) per quanto riguarda il ricorso del convenuto: «tribunal de première instance» o «rechtbank van eerste aanleg» o «erstinstanzliches Gericht»,
 b) per quanto riguarda il ricorso dell’istante: «cour d’appel» o «hof van
 beroep»,
 
@@ -1908,8 +1898,7 @@ in Spagna: «Juzgado de Primera Instancia» che ha reso la decisione contestata,
 
 in Francia:
 a) «cour d’appel» per le decisioni che accolgono l’istanza,
-b) presidente del «tribunal de grande instance» per le decisioni che
-respingono l’istanza,
+b) presidente del «tribunal de grande instance» per le decisioni che respingono l’istanza,
 
 –
 
@@ -1943,22 +1932,17 @@ in Lussemburgo: «Cour supérieure de justice» giudicante in appello in materia
 
 in Ungheria: giudice locale con sede presso il tribunale distrettuale (a Budapest, tribunale distrettuale centrale di Buda); il ricorso è assegnato dal tribunale distrettuale (a Budapest, il tribunale della capitale),
 
-39
-
-0.275.12
+Conv. di Lugano del 2007
 
 9
 
-40
-
-Procedura civile
+0.275.12
 
 –
 
 a Malta: «Qorti ta’ l-Appell» conformemente alla procedura stabilita per i
-ricorsi nel «Kodiċi ta’ Organizzazzjoni u Proċedura Ċivili – Kap.12» ovvero, nel caso di procedimenti in materia di obbligazioni alimentari, tramite
-ċitazzjoni dinanzi al «Prim’ Awla tal-Qorti ivili jew il-Qorti tal-Maġistrati
-ta’ Għawdex fil-ġurisdizzjoni superjuri tagħha’»,
+ricorsi nel «Kodiċi ta’ Organizzazzjoni u Proċedura Ċivili – Kap.12» ovvero, nel caso di procedimenti in materia di obbligazioni alimentari, tramite ċitazzjoni dinanzi al «Prim’ Awla tal-Qorti ivili jew il-Qorti tal-Maġistrati ta’
+Għawdex fil-ġurisdizzjoni superjuri tagħha’»,
 
 –
 
@@ -2019,12 +2003,17 @@ d) a Gibilterra, «Supreme Court of Gibraltar» ovvero, nel caso di procedimenti
 
 Secondo la dichiarazione della Svizzera all’atto della ratifica.
 
-Convenzione di Lugano del 2007
+39
 
 0.275.12
-Allegato IV
 
+Procedura civile
+
+Allegato IV
 I ricorsi proponibili in forza dell’articolo 44 della convenzione sono i seguenti:
+
+40
+
 –
 
 in Belgio, Grecia, Spagna, Francia, Italia, Lussemburgo e nei Paesi Bassi:
@@ -2123,11 +2112,9 @@ in Svezia: ricorso all’«Högsta domstolen»,
 
 nel Regno Unito: ulteriore ricorso unico per motivi di diritto.
 
-41
-
 0.275.12
 
-Procedura civile
+Conv. di Lugano del 2007
 
 Allegato V
 Attestato relativo alle decisioni e alle transazioni giudiziarie di cui agli articoli 54
@@ -2160,13 +2147,13 @@ Firma e/o timbro
 
 *
 
-42
-
 Cancellare la dicitura inutile.
+
+41
 
 0.275.12
 
-Convenzione di Lugano del 2007
+Procedura civile
 
 Allegato VI
 Attestato relativo agli atti pubblici di cui all’articolo 57, paragrafo 4 della convenzione concernente la competenza giurisdizionale, il riconoscimento e l’esecuzione
@@ -2198,13 +2185,13 @@ d’origine (art. 57, par. 1, della convenzione)
 Fatto a ………………, data ……………
 Firma e/o timbro
 
-43
+42
+
+Conv. di Lugano del 2007
 
 0.275.12
-
-Procedura civile
-
 Allegato VII
+
 Le convenzioni sostituite ai sensi dell’articolo 65 della convenzione sono, in particolare:
 
 10
@@ -2214,8 +2201,6 @@ Le convenzioni sostituite ai sensi dell’articolo 65 della convenzione sono, in
 14
 15
 16
-
-44
 
 –
 
@@ -2229,9 +2214,7 @@ relativa al riconoscimento e all’esecuzione delle decisioni giudiziarie, e pro
 
 –
 
-la convenzione tra la Confederazione Svizzera ed il Reich tedesco relativa al
-riconoscimento e all’esecuzione delle decisioni giudiziarie e delle sentenze
-arbitrali, firmata a Berna il 2 novembre 192912;
+la convenzione tra la Confederazione Svizzera ed il Reich Germanico relativa al riconoscimento e all’esecuzione delle decisioni giudiziarie e delle sentenze arbitrali, firmata a Berna il 2 novembre 192912;
 
 –
 
@@ -2276,22 +2259,34 @@ civile e commerciale, firmata a Oslo il 17 giugno 1977;
 la convenzione tra la Danimarca, la Finlandia, l’Islanda, la Norvegia e la
 Svezia per il riconoscimento e l’esecuzione di sentenze in materia civile,
 firmata a Copenaghen l’11 ottobre 1977;
-[CS 12 378]
-[CS 12 381]
-[CS 12 359]
-[CS 12 363]
-[CS 12 373]
-[RU 1962 894]
-[RU 1962 265]
+RS 0.276.193.321
+RS 0.276.197.411
+RS 0.276.191.361
+RS 0.276.194.541
+RS 0.276.197.141
+RS 0.276.191.721
+RS 0.276.191.632
 
-Convenzione di Lugano del 2007
-
-–
+43
 
 0.275.12
+–
+
+44
+
+Procedura civile
 
 la convenzione tra il Regno di Norvegia e la Repubblica d’Austria sul riconoscimento e l’esecuzione delle sentenze in materia civile, firmata a Vienna
 il 21 maggio 1984.
+
+Conv. di Lugano del 2007
+
+0.275.12
+Allegato VIII
+
+Le lingue di cui all’articolo 79 della convenzione sono: bulgaro, ceco, danese, estone, finlandese, francese, greco, inglese, islandese, irlandese, italiano, lettone, lituano,
+maltese, norvegese, olandese, polacco, portoghese, rumeno, slovacco, sloveno,
+spagnolo, svedese, tedesco e ungherese.
 
 45
 
@@ -2299,22 +2294,8 @@ il 21 maggio 1984.
 
 Procedura civile
 
-Allegato VIII
-Le lingue di cui all’articolo 79 della convenzione sono: bulgaro, ceco, danese, estone, finlandese, francese, greco, inglese, islandese, irlandese, italiano, lettone, lituano,
-maltese, norvegese, olandese, polacco, portoghese, rumeno, slovacco, sloveno,
-spagnolo, svedese, tedesco e ungherese.
-
-46
-
-Convenzione di Lugano del 2007
-
-0.275.12
 Allegato IX
-
 Gli Stati e le norme di cui all’articolo II del protocollo n. 1 sono:
-
-17
-
 –
 
 Germania: articoli 68, 72, 73 e 74 del codice di procedura civile (Zivilprozessordnung) concernenti la litis denuntiatio;
@@ -2332,25 +2313,19 @@ Ungheria: articoli da 58 a 60 del codice di procedura civile (Polgári perrendta
 
 Svizzera17
 
-Alla ratifica, l’indicazione concernente la Svizzera è stata rimossa.
-
-47
-
-0.275.12
-
-Procedura civile
-
-Campo di applicazione il 1° gennaio 2011
+Campo di applicazione il 3 marzo 201118
 Stati partecipanti
 
 Ratifica
 
 Danimarcaa
+Islanda
 Norvegia
 Svizzera*
 Unione europea*
 
 24 settembre
+25 febbraio
 1° luglio
 20 ottobre
 18 maggio
@@ -2362,16 +2337,19 @@ a
 Entrata in vigore
 
 2009
+2011
 2009
 2010
 2009
 
 1°gennaio
+1° maggio
 1°gennaio
 1°gennaio
 1°gennaio
 
 2010
+2011
 2010
 2011
 2010
@@ -2383,7 +2361,7 @@ http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/chdep/miscel/cvlug2.html
 ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 La convenzione non è applicabile alle Isole Feroe e alla Groenlandia.
 
-Riserve e dichiarazioni della Svizzera18
+Riserve e dichiarazioni della Svizzera19
 Conformemente all’articolo I capoverso 2 del Protocollo n. 1, la Confederazione
 Svizzera si riserva il diritto di esigere l’osservanza di altri modi di trasmissione, tra
 pubblici ufficiali giudiziari, di atti provenienti dalla Svizzera o ad essa destinati.
@@ -2392,8 +2370,15 @@ Svizzera dichiara di non applicare la seguente parte del periodo della disposizi
 dell’articolo 34 capoverso 2: «eccetto qualora, pur avendone avuto la possibilità, egli
 non abbia impugnato la decisione».
 
+17
 18
 
-48
+19
 
-Art. 1 cpv. 3 del DF dell’11 dic. 2009 (RU 2010 5601)
+46
+
+Alla ratifica, l’indicazione concernente la Svizzera è stata rimossa.
+RU 2010 5657 e 2011 1215.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+Art. 1 cpv. 3 del DF dell’11 dic. 2009 (RU 2010 5601).
