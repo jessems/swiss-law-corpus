@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/131"
 title: "Verordnung vom 21. Februar 2011 über Massnahmen gegen gewisse Personen aus Libyen"
 lang: "de"
-version: "2011-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110224/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110224-de-pdf-a.pdf"
+version: "2011-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110304-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Verordnung
 über Massnahmen gegen gewisse Personen aus Libyen
-vom 21. Februar 2011 (Stand am 24. Februar 2011)
+vom 21. Februar 2011 (Stand am 4. März 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -27,6 +27,7 @@ Sperrung von Geldern und wirtschaftlichen Ressourcen
 
 trolle der natürlichen Personen, Unternehmen und Organisationen gemäss Anhang
 befinden, sind gesperrt.
+1bis Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder ihnen Gelder oder wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.2
 2 Ausnahmsweise kann die Direktion für Völkerrecht (DV) des Eidgenössischen
 
 Departements für auswärtige Angelegenheiten (EDA) nach Rücksprache mit den
@@ -47,21 +48,24 @@ Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
 Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
-Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
-
-b.
-
-Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 
 AS 2011 869
 1
 SR 101
+2
+Eingefügt durch Ziff. I der V vom 4. März 2011, in Kraft seit 4. März 2011
+(AS 2011 961).
 
 1
 
 946.231.149.82
 
 Aussenhandel
+
+Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+b.
+
+Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 
 c.
 
@@ -104,19 +108,14 @@ zum 10-fachen Betrag dieser Gelder oder wirtschaftlichen Ressourcen bestraft.
 2 Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wird mit Busse bis zu
 
 20 000 Franken bestraft.
-3 Das Bundesgesetz vom 22. März 19742 über das Verwaltungsstrafrecht ist an-
-
-wendbar. Das EFD ist mit der Verfolgung und Beurteilung im Falle von Zuwiderhandlungen beauftragt.
 
 2
-
-2
-
-SR 313.0
 
 Massnahmen gegen gewisse Personen aus Libyen
 
 946.231.149.82
+
+3 Das Bundesgesetz vom 22. März 19743 über das Verwaltungsstrafrecht ist anwendbar. Das EFD ist mit der Verfolgung und Beurteilung im Falle von Zuwiderhandlungen beauftragt.
 
 4. Abschnitt: Schlussbestimmungen
 Art. 6
@@ -130,6 +129,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 24. Februar 2011 um 18.00 Uhr in Kraft und gilt bis zum
 23. Februar 2014.
+
+3
+
+SR 313.0
 
 3
 
