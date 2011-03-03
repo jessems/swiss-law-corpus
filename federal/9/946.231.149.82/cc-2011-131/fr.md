@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/131"
 title: "Ordonnance du 21 février 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Libye"
 lang: "fr"
-version: "2011-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110224/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110224-fr-pdf-a.pdf"
+version: "2011-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110304-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la Libye
-du 21 février 2011 (Etat le 24 février 2011)
+du 21 février 2011 (Etat le 4 mars 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -30,6 +30,9 @@ Gel des avoirs et des ressources économiques
 1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
 
 sonnes physiques, entreprises et entités citées dans l’annexe sont gelés.
+1bis Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
+
+visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.2
 2 La Direction du droit international public (DDIP) du Département fédéral des
 
 affaires étrangères (DFAE) peut, exceptionnellement, après avoir consulté les services compétents du Secrétariat d’Etat à l’économie (SECO) et du Département fédéral des finances (DFF), autoriser des versements prélevés sur des comptes bloqués,
@@ -48,25 +51,28 @@ paiement, les dépôts, les créances et reconnaissances de dette, les titres et
 titres de dette, les certificats de titres, les obligations, les titres de créances,
 les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
 les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les
-connaissements, les contrats d’assurance, les documents de titrisation de
-parts à des fonds ou à d’autres ressources financières et tout autre instrument
-de financement des exportations;
-
-b.
-
-gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
-l’utilisation des avoirs, à l’exception des actions administratives normales
-effectuées par des instituts financiers;
 
 RO 2011 869
 1
 RS 101
+2
+Introduit par le ch. I de l’O du 4 mars 2011, en vigueur depuis le 4 mars 2011
+(RO 2011 961).
 
 1
 
 946.231.149.82
 
 Commerce extérieur
+
+connaissements, les contrats d’assurance, les documents de titrisation de
+parts à des fonds ou à d’autres ressources financières et tout autre instrument
+de financement des exportations;
+b.
+
+gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
+l’utilisation des avoirs, à l’exception des actions administratives normales
+effectuées par des instituts financiers;
 
 c.
 
@@ -110,11 +116,11 @@ amende de dix fois au plus la valeur de ces avoirs ou ressources économiques.
 2 Quiconque, intentionnellement ou par négligence, viole l’obligation de déclarer est
 
 puni d’une amende de 20 000 francs au plus.
-3 La loi fédérale du 22 mars 1974 sur le droit pénal administratif2 est applicable. Le
+3 La loi fédérale du 22 mars 1974 sur le droit pénal administratif3 est applicable. Le
 
 DFF est chargé de la poursuite et du jugement en cas d’infraction.
 
-2
+3
 
 2
 

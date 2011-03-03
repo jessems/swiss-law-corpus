@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/131"
 title: "Ordinanza del 21 febbraio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Libia"
 lang: "it"
-version: "2011-02-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110224/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110224-it-pdf-a.pdf"
+version: "2011-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110304-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune persone
 originarie della Libia
-del 21 febbraio 2011 (Stato 24 febbraio 2011)
+del 21 febbraio 2011 (Stato 4 marzo 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -27,10 +27,13 @@ Blocco degli averi e delle risorse economiche
 1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle
 
 persone fisiche, delle imprese e delle organizzazioni menzionate nell’allegato.
-2 D’intesa con gli uffici competenti della Segreteria di Stato dell’economia (SECO)
+1bis È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni
 
+che sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi o risorse economiche.2
+2 D’intesa con gli uffici competenti della Segreteria di Stato dell’economia (SECO)
 e del Dipartimento federale delle finanze (DFF), la Direzione del diritto internazionale pubblico (DDIP) del Dipartimento federale degli affari esteri (DFAE) può
 eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per tutelare interessi svizzeri o per prevenire casi di rigore.
+
 Art. 2
 
 Definizioni
@@ -43,21 +46,23 @@ dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
 diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
 accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 
-b.
-
-blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
-l’utilizzazione degli averi, fatte salve le normali operazioni amministrative
-effettuate dagli istituti finanziari;
-
 RU 2011 869
 1
 RS 101
+2
+Introdotto dal n. I dell'O del 4 mar. 2011, in vigore dal 4 mar. 2011 (RU 2011 961).
 
 1
 
 946.231.149.82
 
 Commercio con l'estero
+
+b.
+
+blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
+l’utilizzazione degli averi, fatte salve le normali operazioni amministrative
+effettuate dagli istituti finanziari;
 
 c.
 
@@ -99,11 +104,11 @@ la multa fino a 10 volte il valore di tali averi o risorse economiche.
 2 Chiunque, intenzionalmente o per negligenza, viola l’obbligo di dichiarazione, è
 
 punito con la multa fino a 20 000 franchi.
-3 È applicabile la legge federale del 22 marzo 19742 sul diritto penale amministra-
+3 È applicabile la legge federale del 22 marzo 19743 sul diritto penale amministra-
 
 tivo. Il DFF è incaricato del perseguimento e del giudizio delle infrazioni.
 
-2
+3
 
 2
 
