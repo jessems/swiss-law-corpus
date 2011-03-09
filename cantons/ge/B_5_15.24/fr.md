@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.24"
 title: "Règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale"
 lang: "fr"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/170131/fr"
+version: "2011-03-10"
+source: "https://www.lexfind.ch/tolv/170132/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30913"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Tableau historique
 du 21 février 2007
 (Entrée en vigueur : 1 er mars 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Généralités
@@ -30,12 +30,14 @@ Art. 1 Champ d’application et principes
 chancelier d’Etat. (1)
 2 Les débours, frais de repas, de représentation ou de déplacement et autres dépenses en faveur du personnel sont soumis au principe de l’emploi judicieux et économique des
 moyens. Autrement dit, ils doivent être nécessaires et proportionnés à l’accomplissement des tâches publiques.
-3 Ils doivent être soumis à l'approbation préalable du chef du département ou du chancelier d'Etat qui peut déléguer cette compétence.
+3 Ils doivent être soumis à validation du secrétaire général ou des directeurs généraux. Des directives départementales peuvent déléguer cette compétence aux directeurs et chefs de
+service.(3)
 4 Les frais effectifs sont remboursés sur la base des justificatifs originaux détaillés.
 
 Chapitre II Déplacements
 Art. 2 Principes
-1 Tout déplacement hors du canton de plus d'un jour doit être soumis à l'approbation préalable du chef du département ou du chancelier d'Etat qui peut déléguer cette compétence.
+1 Tout déplacement hors du canton de plus d'un jour doit être soumis à l'approbation préalable du secrétaire général ou des directeurs généraux. Des directives départementales
+peuvent déléguer cette compétence aux directeurs et chefs de service.(3)
 2 Lorsque les nécessités du service l'exigent, les membres du personnel ont droit à des indemnités de déplacement, à l'exclusion de toutes vacations.
 3 Les déplacements professionnels doivent en principe être effectués avec les transports publics. Les déplacements en taxi ne sont remboursés qu’en présence de circonstances
 particulières et moyennant justificatifs. (1)
@@ -179,7 +181,7 @@ d'Etat et l'office du personnel de l’Etat.
 4 En cas d'accident, la prise en charge des dégâts matériels, au sens de l'article 6, n'entrera en considération que pour les seuls types de véhicules donnant lieu à indemnisation,
 conformément au présent article.
 5 Les frais de parking sont inclus dans l’indemnité kilométrique.
-6 Pour les cadres supérieurs de l'administration cantonale, le département intéressé ou la chancellerie d'Etat peuvent fixer une indemnité forfaitaire annuelle supérieure à celles figurant
+6 Pour les cadres supérieurs de l'administration cantonale, le département intéressé ou la chancellerie d'Etat peuventfixer une indemnité forfaitaire annuelle supérieure à celles figurant
 à l'alinéa 1, pour tenir compte de contraintes particulières inhérentes à la fonction.(1)
 Art. 6 Garantie en cas de dégâts matériels
 1 Si le véhicule utilisé lors d'un déplacement professionnel est endommagé par suite d'accident de la circulation, sans qu'un tiers en soit responsable, les frais de réparation sont
@@ -208,7 +210,7 @@ Demeurent réservées les dispositions spéciales relatives aux voitures automob
 Chapitre III Frais de repas et d'hébergement et autres indemnités
 Art. 9 Frais de repas et d'hébergement consécutifs à un déplacement
 1 Si, lors d'un déplacement dans ou à l'extérieur du canton et par suite des exigences du service, le membre du personnel doit exceptionnellement prendre son repas de midi sur place,
-ses frais effectifs sont remboursés à concurrence d'un montant maximal de 30 F, sur présentation des justificatifs détaillés.
+ses frais effectifs sont remboursés à concurrence d'un montant maximal de 35 F, sur présentation des justificatifs détaillés.(3)
 2 Le remboursement du repas du soir n'est possible, selon les mêmes modalités, qu'en cas de retour après 20 heures (arrivée en gare de Genève).
 3 De manière générale, le prix des alcools forts, les articles de tabac ainsi que les pourboires ne sont pas pris en charge par l’Etat.
 4 Les frais d'hébergement remboursés comprennent le prix de la nuit et du petit déjeuner dans un hôtel de catégorie moyenne, sur la base des justificatifs détaillés.
@@ -217,33 +219,26 @@ ses frais effectifs sont remboursés à concurrence d'un montant maximal de 30 F
 Art. 10 Repas de travail
 1 Il s'agit de repas pris lors d'une rencontre agendée tenant lieu exclusivement de séances de travail. Ces repas réunissent en principe des personnes de différents services et
 demeurent de nature exceptionnelle.
-Montants remboursés
-
-2 Le choix du restaurant ainsi que les prix des menus et boissons devant être raisonnables, seuls les frais effectifs sont remboursés, à concurrence d'un montant maximum de 30 F par
-personne.
+2 Le choix du restaurant ainsi que les prix des menus et boissons devant être raisonnables, seuls les frais effectifs sont remboursés, à concurrence d'un montant maximum de 35 F par
+personne.(3)
 Art. 11 Frais de représentation
 1 Sont concernés les frais de repas engagés par un membre du personnel qui, de par sa fonction, a un devoir de représentation envers des tiers, partenaires de l'administration.
-Montants remboursés
-
-2 Le montant maximum admis est de 30 F par personne, selon la note de frais détaillée.
+2 Le montant maximum admis est de 35 F par personne, selon la note de frais détaillée. (3)
 3 Pour les cadres supérieurs de l'administration cantonale, le Conseil d’Etat peut, en sus des remboursements prévus à l'alinéa 1, fixer une indemnité forfaitaire annuelle au titre de frais
 de représentation, pour tenir compte de contraintes particulières inhérentes à la fonction. (1)
 Art. 12 Frais de réception
 1 Sont concernés les apéritifs organisés dans le cadre d’un événement particulier ou d’une cérémonie officielle réunissant des collaborateurs et collaboratrices et des tiers externes à
 l’administration.
-Montants remboursés
-
-2 Le montant maximum admis est de 30 F par personne, selon les frais effectifs et la note de frais détaillée.
-Art. 13(1) Montants supérieurs
-Les montants admis aux articles 10, alinéa 2, 11, alinéa 2, 12, alinéa 2, et 14, alinéa 3, peuvent être augmentés sur autorisation expresse du secrétaire général du département ou de la
-chancellerie d’Etat.
-Art. 14 Frais liés aux apéritifs ou repas de fin d'année et aux départs à la retraite
+2 Le montant maximum admis est de 35 F par personne, selon les frais effectifs et la note de frais détaillée. (3)
+Art. 13(3) Montant supérieur
+Le dépassement du montant admis à l'article 11, alinéa 2, peut être validé jusqu'à un maximum de 50 F par personne par le secrétaire général ou les directeurs généraux. Au-delà de
+50 F, l'autorisation préalable du secrétaire général est requise.
+Art. 14 Frais liés aux apéritifs ou repas de fin d'année
+et aux départs (3)
 1 Une fois par année, un apéritif ou un repas peut être organisé par les services, avec prise en charge par l'Etat d’un montant maximum par personne pour l’une ou l’autre de ces
 occasions.
-2 Pour les départs à la retraite, un apéritif peut être organisé par le service.
-Montants remboursés
-
-3 Le montant pris en charge par l’Etat ne doit pas dépasser 30 F par personne.
+2 Pour les départs, un apéritif peut être organisé par le service. (3)
+3 Le montant pris en charge par l’Etat ne doit pas dépasser 35 F par personne. (3)
 Art. 15 Attentions faites à des membres du personnel
 1 Le département ou la chancellerie d'Etat prend en charge l'envoi de fleurs à un membre du personnel hospitalisé des suites d'une maladie ou d'un accident ou absent de longue date.
 2 Le département ou la chancellerie d'Etat prend en charge une couronne mortuaire lors du décès d'un membre du personnel en activité, de son conjoint ou d'un de ses enfants.
@@ -252,13 +247,14 @@ Chapitre IV Modalités de remboursement
 Art. 16 Modalités de remboursement
 1 Les indemnités sont payées par l'office du personnel de l'Etat, au cours du mois qui suit celui à la fin duquel le décompte des kilomètres parcourus a été fourni par le collaborateur.
 Les indemnités annuelles forfaitaires sont versées à raison de 12 mensualités dans le courant de l'année civile.
-2 Dans tous les cas, la demande de remboursement des frais effectifs doit être établie sur une formule ad hoc accompagnée des pièces justificatives originales; elle doit être signée par
-le bénéficiaire ainsi que par son supérieur hiérarchique direct, et adressée au service autorisé du département ou de la chancellerie d'Etat pour vérification.
-3 La demande de remboursement relative aux articles 10, 11 et 14 mentionne précisément le motif du repas, l'identité et la qualité des participants.
-4 Des avances peuvent être accordées aux membres du personnel lorsque les frais à engager sont importants.
-5 Après l'approbation préalable du chef du département ou du chancelier d'Etat qui peut déléguer cette compétence, la facturation des frais de réception, de représentation ou de repas
-de travail engagés peut être envoyée au département concerné ou à la chancellerie d'Etat.
-6 Les montants des frais sont versés par chaque département concerné, par la chancellerie d'Etat ou par l'office du personnel de l’Etat.
+2 Dans tous les cas, la demande de remboursement des frais effectifs ou de la facture doit être établie sur une formule ad hoc accompagnée des pièces justificatives originales. (3)
+3 La demande de remboursement ou la facture relative aux articles 10, 11 et 14 mentionne précisément le motif du repas, l'identité et la qualité des participants. (3)
+4 Elle doit être signée par le bénéficiaire puis validée par le secrétaire général ou les directeurs généraux. (3)
+5 Des directives départementales peuvent déléguer la compétence de validation aux directeurs et chefs de service. (3)
+6 Après validation, la demande de remboursement est adressée à la direction de support, dépendante du secrétariat général et désignée par directive départementale, pour visa et
+vérification.(3)
+7 Les montants des frais sont versés par chaque département concerné, par la chancellerie d'Etat ou par l'office du personnel de l'Etat. (3)
+8 Des avances peuvent être accordées aux membres du personnel lorsque les frais à engager sont importants. (3)
 
 Chapitre V Dispositions finales et transitoires
 Art. 17 Clause abrogatoire
@@ -286,10 +282,14 @@ personnel de l’administration cantonale
 
 08.10.2008
 28.01.2009
+02.03.2011
 
 14.10.2008
 01.02.2009
+10.03.2011
 
 Modifications :
 1. n. : 5/6, 11/3; n.t. : 1/1, 2/3, 2/5, 13
 2. n.t. : 3/1, 5/1, 5/3
+3. n. : 16/7, 16/8;
+n.t. : 1/3, 2/1, 9/1, 10/2, 11/2, 12/2, 13, 14 (note), 14/2, 14/3, 16/2, 16/3, 16/4, 16/5, 16/6
