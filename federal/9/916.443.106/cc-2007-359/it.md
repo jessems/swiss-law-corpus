@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2011-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110304-it-pdf-a.pdf"
+version: "2011-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110310-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 4 marzo 2011)
+del 16 maggio 2007 (Stato 10 marzo 2011)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -200,7 +200,7 @@ Categoria
 Testo normativo dell’UE
 
 1. artiodattili, perissodattili
-(senza equidae) e proboscidati, carni fresche di animali
+(senza equidae) e proboscidati; carni fresche di animali
 dell’ordine artiodattili,
 perissodattili e proboscidati
 e della famiglia equidae; api
@@ -210,17 +210,19 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 810/2010 della
-Commissione, del 15 settembre 2010, recante modifica al
-regolamento (UE) n. 206/2010 della Commissione che istituisce elenchi di paesi terzi, territori o loro parti autorizzati a
-introdurre nell’Unione europea determinati animali e carni
-fresche e che definisce le condizioni di certificazione veterinaria, GU L 243 del 16.9.2010, pag. 16.
+modificato in ultimo dal regolamento (UE) n. 144/2011 della
+Commissione, del 17 febbraio 2011, recante modifica del
+regolamento (UE) n. 206/2010 che istituisce elenchi di paesi
+terzi, territori o loro parti autorizzati a introdurre nell’Unione
+europea determinati animali e carni fresche e che definisce le
+condizioni di certificazione veterinaria, GU L 44 del 18.2.2011,
+pag. 7, rettificata nella GU L 49 del 24.2.2011, pag. 53.
 Decisione 2007/453/CE della Commissione, del 29 giugno
 2007, che fissa la qualifica sanitaria con riguardo alla BSE di
 uno Stato membro, di un paese terzo o di una delle loro regioni
 sulla base del loro rischio di BSE, GU L 172 del 30.6.2007,
 pag. 84;
-modificata in ultimo dalla decisione 2010/749/UE della Comissione, del 2 dicembre 2010, che modifica la decisione
+modificata in ultimo dalla decisione 2010/749/UE della Commissione, del 2 dicembre 2010, che modifica la decisione
 2007/453/CE per quanto riguarda la qualifica sanitaria relativa
 alla BSE di India, Perú, Panama e Corea del Sud, GU L 318 del
 4.12.2010, pag. 47.
@@ -237,11 +239,12 @@ sorveglianza dei residui presentati da paesi terzi conformemente alla direttiva 
 
 4
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del UFV del 9 nov. 2010 (RU 2010 5097).
-Aggiornato dai n. I delle O del UFV del 25 nov. 2010 (RU 2010 5541), del 6 dic. 2010,
+Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
+Aggiornato dal n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 6 dic. 2010,
 (RU 2010 6289), del 15 dic. 2010 (RU 2010 6397), del 23 dic. 2010 (RU 2011 47), del 10
-dic. 2010 (RU 2010 6291, 2011 345) e dal n. I cpv. 1 dell'O del UFV del 2 mar. 2011, in
-vigore dal 4 mar. 2011 (RU 2011 947).
+dic. 2010 (RU 2010 6291, 2011 345), dal n. I cpv. 1 dell’O dell’UFV del 2 mar. 2011
+(RU 2011 947) e dal n. I dell’O dell’UFV del 4 mar. 2011, in vigore dal 10 mar. 2011
+(RU 2011 955).
 
 916.443.106
 
@@ -876,7 +879,7 @@ Categoria
 Testo normativo dell’UE
 
 1. artiodattili, perissodattili
-(senza equidae) e proboscidati, carni fresche di animali
+(senza equidae) e proboscidati; carni fresche di animali
 dell’ordine artiodattili,
 perissodattili e proboscidati
 e della famiglia equidae; api
@@ -893,18 +896,21 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 810/2010 della
-Commissione, del 15 settembre 2010, recante modifica al
-regolamento (UE) n. 206/2010 della Commissione che istituisce elenchi di paesi terzi, territori o loro parti autorizzati a
-introdurre nell’Unione europea determinati animali e carni
-fresche e che definisce le condizioni di certificazione veterinaria, GU L 243 del 16.9.2010, pag. 16.
+modificato in ultimo dal regolamento (UE) n. 144/2011 della
+Commissione, del 17 febbraio 2011, recante modifica del
+regolamento (UE) n. 206/2010 che istituisce elenchi di paesi
+terzi, territori o loro parti autorizzati a introdurre nell’Unione
+europea determinati animali e carni fresche e che definisce le
+condizioni di certificazione veterinaria, GU L 44 del 18.2.2011,
+pag. 7, rettificata nella GU L 49 del 24.2.2011, pag. 53.
 Regolamento (CE) n. 999/2001 del Parlamento europeo e del
 Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie
 spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 189/2011 della
-Commissione, del 25 febbraio 2011, che modifica gli allegati
-VII e IX del regolamento (CE) n. 999/2001 del Parlamento
-europeo e del Consiglio recante disposizioni per la prevenzione, il controllo e l'eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 53 del 26.02.2011, pag. 56.
+modificato in ultimo dal regolamento (UE) n. 956/2010 della
+Commissione, del 22 ottobre 2010, che modifica l’allegato X
+del regolamento (CE) n. 999/2001 del Parlamento europeo e
+del Consiglio per quanto riguarda l’elenco dei test rapidi,
+GU L 279 del 23.10.2010, pag. 10.
 
 2. equidi
 

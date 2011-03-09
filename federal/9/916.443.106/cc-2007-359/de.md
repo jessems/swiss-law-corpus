@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2011-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110304/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110304-de-pdf-a.pdf"
+version: "2011-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 4. März 2011)
+vom 16. Mai 2007 (Stand am 10. März 2011)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
 vom 18. April 20071 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten (EDAV),
@@ -209,14 +209,13 @@ Verordnung (EU) Nr. 206/2010 der Kommission vom
 Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische
 Union zu-lässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 810/2010 der
-Kommission vom 15. September 2010 zur Änderung der Verordnung (EU) Nr. 206/2010 zur Erstellung von Listen der
-Drittländer, Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die
-Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 243 vom
-16.9.2010, S. 16.
-Entscheidung 2007/453/EG der Kommission vom 29. Juni
-2007 zur Festlegung des BSE-Status von Mitgliedstaaten,
-Drittländern oder Gebieten davon nach ihrem BSE-Risiko,
+zuletzt geändert durch Verordnung (EU) Nr. 144/2011 der
+Kommission vom 17. Februar 2011 zur Änderung der Verordnung (EU) Nr. 206/2010 zur Erstellung von Listen der Drittländer, Gebiete und Teile davon, aus denen das Verbringen
+bestimmter Tiere und bestimmten frischen Fleisches in die
+Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 44 vom
+18.2.2011, S. 7, berichtigt in ABl. L 49 vom 24.2.2011, S. 53.
+Entscheidung 2007/453/EG der Kommission vom
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSE-Risiko,
 ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Beschluss 2010/749/EU der Kommission vom 2. Dezember 2010 zur Änderung der Entscheidung
 2007/453/EG hinsichtlich des BSE-Status von Indien, Peru,
@@ -235,8 +234,9 @@ S. 5.
 Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097).
 Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom
 6. Dez 2010 (AS 2010 6289), vom 15. Dez. 2010 (AS 2010 6397), vom 23. Dez 2010
-(AS 2011 47), vom 10. Dez. 2010 (AS 2010 6291, 2011 345) und Ziff. I Abs. 1 des
-BVET vom 2. März 2011, in Kraft seit 4. März 2011 (AS 2011 947).
+(AS 2011 47), vom 10. Dez. 2010 (AS 2010 6291, 2011 345), Ziff. I Abs. 1 der V des
+BVET vom 2. März 2011 (AS 2011 947) und Ziff. I der V des BVET vom 4. März 2011,
+in Kraft seit 10. März 2011 (AS 2011 955).
 
 916.443.106
 
@@ -798,7 +798,8 @@ EU-Erlass
 
 1. lebende Paarhufer,
 Unpaarhufer (ohne Equiden) und Rüsseltiere;
-frisches Fleisch von Paarhufern, Unpaarhufern, Equiden und Rüsseltieren;
+frisches Fleisch von Paarhufern, Unpaarhufern,
+Equiden und Rüsseltieren;
 Bienen und Hummeln
 
 Richtlinie 2004/68/EG des Rates vom 26. April 2004 zur
@@ -810,8 +811,7 @@ Fassung gemäss ABl. L 139 vom 30.4.2004, S. 321, berichtigt
 in ABl. L 226 vom 25.6.2004, S. 128.
 Verordnung (EU) Nr. 206/2010 der Kommission vom
 12. März 2010 zur Erstellung von Listen der Drittländer,
-Gebiete und Teile davon, aus denen das Verbringen bestimmter
-Tiere und bestimmten frischen Fleisches in die Europäische
+Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 
@@ -825,17 +825,16 @@ Landwirtschaft
 
 EU-Erlass
 
-zuletzt geändert durch Verordnung (EU) Nr. 810/2010 der
-Kommission vom 15. September 2010 zur Änderung der
-Verordnung (EU) Nr. 206/2010 zur Erstellung von Listen der
-Drittländer, Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die
-Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 243 vom
-16.9.2010, S. 16.
+zuletzt geändert durch Verordnung (EU) Nr. 144/2011 der
+Kommission vom 17. Februar 2011 zur Änderung der Verordnung (EU) Nr. 206/2010 zur Erstellung von Listen der Drittländer, Gebiete und Teile davon, aus denen das Verbringen
+bestimmter Tiere und bestimmten frischen Fleisches in die
+Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 44 vom
+18.2.2011, S. 7, berichtigt in ABl. L 49 vom 24.2.2011, S. 53.
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
 und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 189/2011 der
-Kommission vom 25. Februar 2011 zur Änderung der Anhänge
-VII und IX der Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des Rates mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 53 vom 26.2.2011, S. 56.
+zuletzt geändert durch Verordnung (EU) Nr. 956/2010 der
+Kommission vom 22. Oktober 2010 zur Änderung des Anhangs X der Verordnung (EG) Nr. 999/2001 des Europäischen
+Parlaments und des Rates hinsichtlich der Liste der Schnelltests, ABl. L 279 vom 23.10.2010, S. 10.
 2. Equiden
 
 Richtlinie 2009/156/EG des Rates vom 30. November 2009 zur
