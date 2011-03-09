@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110304-fr-pdf-a.pdf"
+version: "2011-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 4 mars 2011)
+du 16 mai 2007 (Etat le 10 mars 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -215,12 +215,13 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73 du
 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement (UE) no 810/2010 de la
-Commission du 15 septembre 2010 portant modification du
+modifié en dernier lieu par le règlement (UE) no 144/2011 de la
+Commission du 17 février 2011 portant modification du
 règlement (UE) no 206/2010 établissant des listes des pays
 tiers, territoires ou parties de pays tiers ou territoires en provenance desquels l’introduction dans l’Union européenne de
 certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de certification
-vétérinaire, JO L 243 du 16.9.2010, p. 16.
+vétérinaire, JO L 44 du 18.2.2011, p. 7, rectifié au JO L 49 du
+24.2.2011, p. 53.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -228,8 +229,8 @@ d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision 2010/749/UE de la
 Commission du 2 décembre 2010 modifiant la décision
 2007/453/CE en ce qui concerne le statut au regard de l’ESB
-de l’Inde, du Pérou, du Panama et de la Corée du Sud, JO L
-318 du 4.12.2010, p. 47.
+de l’Inde, du Pérou, du Panama et de la Corée du Sud,
+JO L 318 du 4.12.2010, p. 47.
 Décision 2004/432/CE de la Commission du 29 avril 2004
 concernant l’approbation des plans de surveillance des résidus
 présentés par les pays tiers conformément à la directive
@@ -246,8 +247,9 @@ directive 96/23/CE du Conseil, JO L 147 du 12.6.2010, p. 5.
 Nouvelle teneur selon le ch. I al. 1 de l'O de l'OVF du 9 nov. 2010 (RO 2010 5097). Mise
 à jour selon le ch. I des O de l'OVF du 25 nov. 2010 (RO 2010 5541), du 6 déc. 2010
 (RO 2010 6289), du 15 déc. 2010 (RO 2010 6397), du 23 déc. 2010 (RO 2011 47), du
-10 déc. 2010 (RO 2010 6291, 2011 345) et le ch. I al. 1 de l'O de l'OVF du 2 mars 2011,
-en vigueur depuis le 4 mars 2011 (RO 2011 947).
+10 déc. 2010 (RO 2010 6291, 2011 345), le ch. I al. 1 de l'O de l'OVF du 2 mars 2011
+(RO 2011 947) et le ch. I de l'O de l'OVF du 4 mars 2011, en vigueur depuis le 10 mars
+2011 (RO 2011 955).
 
 Ordonnance sur les contrôles OITE
 
@@ -911,22 +913,21 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73 du
 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement (UE) no 810/2010 de la
-Commission du 15 septembre 2010 portant modification du
+modifié en dernier lieu par le règlement (UE) no 144/2011 de
+la Commission du 17 février 2011 portant modification du
 règlement (UE) no 206/2010 établissant des listes des pays
 tiers, territoires ou parties de pays tiers ou territoires en provenance desquels l’introduction dans l’Union européenne de
 certains animaux et viandes fraîches est autorisée, et définissant les exigences applicables en matière de certification
-vétérinaire, JO L 243 du 16.9.2010, p. 16.
+vétérinaire, JO L 44 du 18.2.2011, p. 7, rectifié au JO L 49 du
+24.2.2011, p. 53.
 Règlement (CE) no 999/2001 du Parlement européen et du
-Conseil du 22 mai 2001 fixant les règles pour la prévention,
-le contrôle et l’éradication de certaines encéphalopathies
-spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (UE) no 189/2011 de la
-Commission du 25 février 2011 modifiant les annexes VII et
-IX du règlement (CE) no 999/2001 du Parlement européen et
-du Conseil fixant les règles pour la prévention, le contrôle et
-l’éradication de certaines encéphalopathies spongiformes
-transmissibles, JO L 53 du 26.02.2011, p. 56.
+Conseil du 22 mai 2001 fixant les règles pour la prévention, le
+contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
+modifié en dernier lieu par le règlement (CE) no 956/2010 de
+la Commission du 22 octobre 2010 modifiant l’annexe X du
+règlement (CE) no 999/2001 du Parlement européen et du
+Conseil en ce qui concerne la liste des tests rapides, JO L 279
+du 23.10.2010, p. 10.
 
 2. équidés
 
@@ -1022,6 +1023,8 @@ modifiée en dernier lieu par la décision 2010/463/UE de la
 Commission du 20 août 2010 modifiant les décisions
 92/260/CEE, 93/195/CEE, 93/197/CEE et 2004/211/CE en ce
 qui concerne l’admission temporaire, la réadmission après
+exportation temporaire et l’importation de chevaux enregistrés
+ainsi que l’importation de sperme de l’espèce équine en prove-
 
 15
 
@@ -1033,8 +1036,7 @@ Agriculture
 
 Texte législatif de l’UE
 
-exportation temporaire et l’importation de chevaux enregistrés
-ainsi que l’importation de sperme de l’espèce équine en provenance de certaines parties d’Égypte, JO L 220 du 21.8.2010,
+nance de certaines parties d’Égypte, JO L 220 du 21.8.2010,
 p. 74.
 7. volailles; poussins d’un
 jour; œufs à couver; œufs
@@ -1177,28 +1179,25 @@ version du JO L 27 du 29.1.2005, p. 48.
 d’élevage, de léporidés
 sauvages et de mammifères
 terrestres sauvages
+(à l’exclusion des ongulés)
 
 Règlement (CE) no 119/2009 de la Commission du 9 février
 2009 établissant une liste de pays tiers, ou de parties de pays
 tiers, pour l’importation dans la Communauté ou le transit par
-celle-ci de viandes de léporidés sauvages, de certains mammi-
+celle-ci de viandes de léporidés sauvages, de certains mammifères terrestres sauvages et de lapins d’élevage, ainsi que les
 
 17
 
 916.443.106
 
-Agriculture
-
 Catégorie
+
+Agriculture
 
 Texte législatif de l’UE
 
-(à l’exclusion des ongulés)
-
-fères terrestres sauvages et de lapins d’élevage, ainsi que les
 exigences applicables à la certification vétérinaire, version du
 JO L 39 du 10.2.2009, p. 12.
-
 16. produits à base de
 viande; estomacs, vessies et
 boyaux traités destinés à la
