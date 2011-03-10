@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/131"
 title: "Ordinanza del 21 febbraio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Libia"
 lang: "it"
-version: "2011-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110304/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110304-it-pdf-a.pdf"
+version: "2011-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110311-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune persone
 originarie della Libia
-del 21 febbraio 2011 (Stato 4 marzo 2011)
+del 21 febbraio 2011 (Stato 11 marzo 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -50,13 +50,13 @@ RU 2011 869
 1
 RS 101
 2
-Introdotto dal n. I dell'O del 4 mar. 2011, in vigore dal 4 mar. 2011 (RU 2011 961).
+Introdotto dal n. I dell’O del 4 mar. 2011, in vigore dal 4 mar. 2011 (RU 2011 961).
 
 1
 
 946.231.149.82
 
-Commercio con l'estero
+Commercio con l’estero
 
 b.
 
@@ -135,13 +135,14 @@ sino al 23 febbraio 2014.
 
 946.231.149.82
 
-Commercio con l'estero
+Commercio con l’estero
 
-Allegato
+Allegato4
 (art. 1 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali
 si applicano i provvedimenti di cui all’articolo 1
+A. Persone fisiche
 Muammar Gheddafi
 Safia Al Barassi, coniuge di Muammar Gheddafi, nata nel 1952
 Saif al-Islam Gheddafi, figlio di Muammar Gheddafi, nato il 25.06.1972
@@ -170,15 +171,19 @@ Mabroka Farkesh Al Barassi, membro della famiglia di Safia Al Barassi, nato nel
 1954
 Juod Mohamed Farkesh al-Hadad, membro della famiglia di Safia Al Barassi, nato
 il 14.04.1979
-Salma al-Hadad, membro della famiglia di Safia Al Barassi, nata nel 1924
-Bashir Saleh Bashir, capo di gabinetto di Muammar Gheddafi, nato nel 1946
+4
 
 4
+
+Aggiornato dal n. I dell’O del DFAE dell’11 mar. 2011, in vigore dall’11 mar. 2011
+(RU 2011 1195).
 
 Provvedimenti nei confronti di talune persone originarie della Libia
 
 946.231.149.82
 
+Salma al-Hadad, membro della famiglia di Safia Al Barassi, nata nel 1924
+Bashir Saleh Bashir, capo di gabinetto di Muammar Gheddafi, nato nel 1946
 El Badri Ali Salem Ben Hassan, direttore generale della Libyan Arab Airlines, nato
 il 02.09.1947
 Abuzed Dorda, segretario dell’Housing and Services Implementation Board, nato il
@@ -188,11 +193,38 @@ il 01.07.1949
 Abdulftah Sharif, direttore generale della Libyan African Investment Company,
 nato il 24.12.1956
 Mohamed Siala, direttore dell’African Investment Fund, nato il 27.05.1943
+ABDUSSALAM Abdussalam Mohammed, capo dell’antiterrorismo, nato nel 1952
+ASHKAL Al-Barrani, vicedirettore dell’intelligence militare
+ASHKAL Omar, capo del movimento dei comitati rivoluzionari
+Dr. AL-BAGHDADI Abdulqader Mohammed, capo dell’ufficio di collegamento
+dei comitati rivoluzionari, nato il 1° luglio 1950
+DIBRI Abdulqader Yusef, capo della sicurezza personale di Muammar Gheddafi,
+nato nel 1946
+Maggiore Generale JABIR Abu Bakr Yunis, ministro della difesa, nato nel 1952
+MATUQ Matuq Mohammed, segretario per i servizi, nato nel 1956
+GHEDDAFI Saadi, figlio di Muammar Gheddafi, comandante delle forze speciali,
+nato il 25 maggio 1973
+Colonnello AL-SENUSSI Abdullah (Al-Megrahi), direttore dell’intelligence militare, nato nel 1949
+Generale TOHAMI Khaled, direttore dell’ufficio per la sicurezza interna, nato nel
+1946
+FARKASH Mohammed Boucharaya, direttore dell’intelligence nell’ufficio per la
+sicurezza esterna, nato il 1° luglio 1949
+ZARTI Mustafa, vicepresidente del consiglio d’amministrazione della «Libyan
+Investment Authority », nato il 29 marzo 1970
 
+B. Imprese e organizzazioni
+Banca centrale della Libia (BCL)
+Portafoglio di investimenti Libia Africa (LAP), via Jamahiriya, Stabile LAP,
+Casella postale 91330, Tripoli, Libia
+Libyan Foreign Bank (LFB)
+Libyan Housing and Infrastructure Board (HIB), Tajora, Tripoli, Libia
 5
 
 946.231.149.82
 
-6
+Commercio con l’estero
 
-Commercio con l'estero
+Libyan Investment Authority (LIA, altrimenti detta Libyan Arab Foreign Investment Company, LAFICO), I Fateh Tower, 22° piano, ufficio n. 99, Borgaida Street,
+Tripoli, 1103 Libia
+
+6
