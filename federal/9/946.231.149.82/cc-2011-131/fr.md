@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/131"
 title: "Ordonnance du 21 février 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Libye"
 lang: "fr"
-version: "2011-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110304-fr-pdf-a.pdf"
+version: "2011-03-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/131/20110311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-131-20110311-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la Libye
-du 21 février 2011 (Etat le 4 mars 2011)
+du 21 février 2011 (Etat le 11 mars 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -152,7 +152,7 @@ jusqu’au 23 février 2014.
 
 Commerce extérieur
 
-Annexe
+Annexe4
 (art. 1, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -184,26 +184,60 @@ Juod Mohamed Farkesh al-Hadad, membre de la famille de Safia Al Barassi, né le
 14.04.1979
 Salma al-Hadad, membre de la famille de Safia Al Barassi, née en 1924
 Bashir Saleh Bashir, chef de cabinet de Muammar Kadhafi, né en 1946
-El Badri Ali Salem Ben Hassan, directeur général Libyan Arab Airlines, né le
-02.09.1947
-Abuzed Dorda, secrétaire du Housing and Services Implementation Board, né le
-04.04.1944
+
 4
+
+4
+
+Mise à jour selon le ch. I de l'O du DFAE du 11 mars 2011, en vigueur depuis
+le 11 mars 2011 (RO 2011 1195).
 
 Mesures à l’encontre de certaines personnes originaires de la Libye
 
 946.231.149.82
 
+El Badri Ali Salem Ben Hassan, directeur général Libyan Arab Airlines, né le
+02.09.1947
+Abuzed Dorda, secrétaire du Housing and Services Implementation Board, né le
+04.04.1944
 Mohamed El-Huwej, ministre de l’Industrie, de l’Economie et du Commerce, né le
 01.07.1949
 Abdulftah Sharif, directeur général de la Libyan African Investment Company, né
 le 24.12.1956
 Mohamed Siala, directeur de la African Investment Fund, né le 27.05.1943
+ABDUSSALAM Abdussalam Mohammed, chef de la lutte contre le terrorisme, né
+en 1952
+ASHKAL Al-Barrani, directeur adjoint du renseignement militaire
+ASHKAL Omar, chef du mouvement des comités révolutionnaires
+Dr. AL-BAGHDADI Abdulqader Mohammed, chef du bureau de liaison des comités révolutionnaires, né le 1er juillet 1950
+DIBRI Abdulqader Yusef, chef de la sécurité personnelle de Muammar Kadhafi, né
+en 1946
+Général de division JABIR Abu Bakr Yunis, ministre de la défense, né en 1952
+MATUQ Matuq Mohammed, secrétaire chargé des services publics, né en 1956
+KADHAFI Saadi, fils de Muammar Kadhafi, commandant des forces spéciales, né
+le 25 mai 1973
+Colonel AL-SENUSSI Abdullah (Al-Megrahi), directeur du renseignement militaire, né en 1949
+Général TOHAMI Khaled, chef du bureau de la sécurité intérieure, né en 1946
+FARKASH Mohammed Boucharaya, chef du renseignement au bureau de la sécurité extérieure, né le 1er juillet 1949
+ZARTI Mustafa, vice-directeur général de «l’Autorité libyenne d’investissement»,
+né le 29 mars 1970
+
+B. Entreprises et entités
+Banque centrale de Libye (CBL)
+Libya Africa Investment Portfolio (LAP), rue Jamahiriya, Bâtiment du LAP,
+BP 91330, Tripoli, Libye
+Libyan Foreign Bank (LFB)
+Libyan Housing and Infrastructure Board (HIB, Conseil libyen du logement et de
+l’infrastructure), Tajora, Tripoli, Libye
 
 5
 
 946.231.149.82
 
-6
-
 Commerce extérieur
+
+Libyan Investment Authority (LIA, Autorité libyenne d’investissement, alias
+Libyan Arab Foreign Investment Company, LAFICO), Tour Al-Fateh, Tour I,
+22e étage, bureau 99, rue Borgaida, Tripoli, 1103 Libye
+
+6
