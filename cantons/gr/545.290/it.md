@@ -3,84 +3,73 @@ jurisdiction: "GR"
 number: "545.290"
 title: "Verordnung über den \"Bündner Arbeitslosenfonds\""
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/44594/it"
+version: "2011-03-14"
+source: "https://www.lexfind.ch/tolv/263170/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8288"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-545.290
-
 Ordinanza sul "Fondo grigionese per disoccupati"
+
+del 12 novembre 2002 (stato 14 marzo 2011)
+
 emanata dal Governo il 12 novembre 2002
-Art. 1
-1
-Possono essere versati contributi dal "Fondo grigionese per disoccupati" Scopo,
-presupposti
-(fondo) ad assicurati di casse di disoccupazione o a terzi:
-a) se il loro diritto alle prestazioni dell'assicurazione contro la
-disoccupazione si è estinto senza colpa propria e se per questo sono
-venuti a trovarsi in una situazione di bisogno;
-b) per le spese di riqualifica professionale, se gli interessati non riescono
-presumibilmente per lungo tempo o durevolmente a trovare un lavoro
-nella loro professione e se non possono essere ottenuti contributi
-sufficienti da altre fonti e
-c) se ciò può alleviare o evitare la situazione di bisogno nella quale si
-sono venuti a trovare senza colpa.
-2
-Con il fondo possono venire coperte le spese amministrative dell'Ufficio
-cantonale, nonché di terzi che si assumono i compiti di questo servizio e
-della cassa di disoccupazione.
-3
-Dal fondo possono essere prelevati contributi per il perfezionamento e la
-riqualifica professionali e per programmi occupazionali.
-4
-Dal fondo possono essere versate al datore di lavoro partecipazioni alle
-spese per indennità per lavoro ridotto e per intemperie, se le disposizioni
-di legge impediscono che queste indennità vengano finanziate
-dall'assicurazione contro la disoccupazione. I motivi che impediscono
-l'assunzione delle spese da parte dell'assicurazione contro la disoccupazione devono essere scusabili.
-Art. 2
-1
-I mezzi del fondo si compongono del capitale di base, degli interessi e di Mezzi del fondo
-altre donazioni private e pubbliche.
-2
-Per adempiere ai compiti si può fare capo agli interessi e al capitale fino
-a una somma residua di 200 000 franchi.
-3
-Se il capitale del fondo si è ridotto al minimo dei 200 000 franchi, il
-Governo decide sull'ulteriore utilizzo o sullo scioglimento del fondo.
 
-1.1.2009
+###### Art. 1 Scopo, presupposti
 
-1
+<sup>1</sup> Possono essere versati contributi dal "Fondo grigionese per disoccupati" (fondo) ad assicurati di casse di disoccupazione o a terzi:
 
-545.290
+- a) se il loro diritto alle prestazioni dell'assicurazione contro la disoccupazione si è estinto senza colpa propria e se per questo sono venuti a trovarsi in una situazione di bisogno;
+- b) per le spese di riqualifica professionale, se gli interessati non riescono presumibilmente per lungo tempo o durevolmente a trovare un lavoro nella loro professione e se non possono essere ottenuti contributi sufficienti da altre fonti e
+- c) se ciò può alleviare o evitare la situazione di bisogno nella quale si sono venuti a trovare senza colpa.
 
-Competenze
+<sup>2</sup> Con il fondo possono venire coperte le spese amministrative dell'Ufficio cantonale, nonché di terzi che si assumono i compiti di questo servizio e della cassa di disoccupazione.
 
-Entrata in vigore
+<sup>3</sup> Dal fondo possono essere prelevati contributi per il perfezionamento e la riqualifica professionali e per programmi occupazionali.
 
-Fondo grigionese per disoccupati
+<sup>4</sup> Dal fondo possono essere versate al datore di lavoro partecipazioni alle spese per indennità per lavoro ridotto e per intemperie, se le disposizioni di legge impediscono che queste indennità vengano finanziate dall'assicurazione contro la disoccupazione. I motivi che impediscono l'assunzione delle spese da parte dell'assicurazione contro la disoccupazione devono essere scusabili.
 
-Art. 3
-1 1)
-Riguardo ai mezzi del fondo decide:
-a) l'UCIAML fino a 100 000 franchi;
-b) il Dipartimento a partire da 100 000 franchi.
-2
-I dettagli legati all'utilizzo del fondo sono disciplinati dal Dipartimento.
-Art. 4
-La presente ordinanza entra in vigore con la sua pubblicazione.
-2
-Con l'entrata in vigore viene abrogato il decreto governativo sulle prestazioni complementari dal "Fondo grigionese per disoccupati" del
-21 novembre 1977.
-1
+<sup>5</sup> Dal fondo possono essere assunte del tutto o in parte spese di autorità amministrative, organizzazioni e imprese pubbliche o private, se in tal modo possono essere mantenuti posti di lavoro oppure se la fornitura di queste prestazioni rientra per altre ragioni nell'interesse economico del Cantone. \*
 
-1) Testo giusta art. 1 n. 10 dell'ordinanza sulla delega di competenze del Governo
+<sup>6</sup> Dal fondo possono essere prelevati mezzi per casi di responsabilità per i quali il Cantone è tenuto a rispondere nel quadro dell'esecuzione della legge sull'assicurazione contro la disoccupazione. \*
 
-ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
+###### Art. 2 Mezzi del fondo
 
-2
+<sup>1</sup> I mezzi del fondo si compongono del capitale di base, degli interessi e di altre donazioni private e pubbliche.
 
-1.1.2009
+<sup>2</sup> Per adempiere ai compiti si può fare capo agli interessi e al capitale fino a una somma residua di 200 000 franchi.
+
+<sup>3</sup> Se il capitale del fondo si è ridotto al minimo dei 200 000 franchi, il Governo decide sull'ulteriore utilizzo o sullo scioglimento del fondo.
+
+###### Art. 3 Competenze
+
+<sup>1</sup> Riguardo ai mezzi del fondo decide: \*
+
+- a) l'ULAV fino a 100 000 franchi;
+- b) il Dipartimento a partire da 100 000 franchi.
+
+<sup>2</sup> I dettagli legati all'utilizzo del fondo sono disciplinati dal Dipartimento.
+
+###### Art. 4 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore con la sua pubblicazione.
+
+<sup>2</sup> Con l'entrata in vigore viene abrogato il decreto governativo sulle prestazioni complementari dal "Fondo grigionese per disoccupati" del 21 novembre 1977.
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 12.11.2002 | 12.11.2002 | atto normativo | prima versione | - |
+| 28.10.2008 | 01.01.2009 | Art. 3 cpv. 1 | modifica | - |
+| 08.03.2011 | 14.03.2011 | Art. 1 cpv. 5 | introduzione | - |
+| 08.03.2011 | 14.03.2011 | Art. 1 cpv. 6 | introduzione | - |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 12.11.2002 | 12.11.2002 | prima versione | - |
+| Art. 1 cpv. 5 | 08.03.2011 | 14.03.2011 | introduzione | - |
+| Art. 1 cpv. 6 | 08.03.2011 | 14.03.2011 | introduzione | - |
+| Art. 3 cpv. 1 | 28.10.2008 | 01.01.2009 | modifica | - |
