@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2011-02-17"
-source: "https://www.lexfind.ch/tolv/172505/fr"
+version: "2011-03-15"
+source: "https://www.lexfind.ch/tolv/172506/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -414,7 +414,10 @@ Art. 37(14) Traitement initial – enseignement professionnel ou artistique spé
 Exigence d’une expérience professionnelle ou artistique dans le domaine d’enseignement concerné
 
 Le tableau ci-après fixe le traitement initial, selon l'expérience professionnelle ou artistique acquise, sous réserve de l'article 36, alinéa 3, du présent règlement.
-Années d'expérience professionnelle ou artistique après l'obtention du diplôme HES ou équivalent Position dans la classe de traitement
+Années d'expérience professionnelle ou artistique après l'obtention du diplôme HES ou équivalent
+
+Position dans la classe de traitement
+
 3
 
 0
@@ -713,14 +716,15 @@ Art. 63A(9) Entretien de service
 
 1 Un entretien de service entre le membre du personnel enseignant HES et son supérieur hiérarchique a pour objet les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un responsable des ressources humaines soit présent.
-3 La convocation doit parvenir au membre du personnel 10 jours ouvrables avant l’entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du
-personnel enseignant. Dans ce dernier cas, et, lorsqu'une décision de suspension provisoire ou de révocation au sens des articles 130B, alinéa 1, et 130, alinéa 1, lettre c, de la loi sur
-l'instruction publique, du 6 novembre 1940, sont envisagées, une représentante ou un représentant de la hiérarchie supérieure conduit l'entretien. Il en va de même lorsqu'en cas
-d'infraction aux devoirs une mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article 129A de la loi sur l’instruction publique, du 6 novembre 1940, sont envisagées
-à titre exceptionnel.
+3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
-5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du
-personnel enseignant dans le délai imparti.
+5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le
+membre du personnel dans un délai de 14 jours, dès réception du compte rendu de l'entretien de service.(25)
+Procédure écrite
+
+6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas se dérouler dans les locaux de l'administration en raison, notamment,
+de la détention du membre du personnel, de sa disparition, de son absence pour cause de maladie ou d'accident, ou de sa non-comparution alors qu'il a été dûment convoqué.(25)
+7 Le supérieur hiérarchique transmet par écrit au membre du personnel les faits qui lui sont reprochés et lui impartit un délai de 30 jours pour faire ses observations. (25)
 Art. 64 Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l’alinéa 2.
 2 Après l’accouchement, le délai de protection de la mère est de 20 semaines. Le fait d’être enceinte au moment de l’échéance d’un contrat n’empêche pas le renouvellement de ce
@@ -791,8 +795,8 @@ g) l’affiliation à la caisse de prévoyance du personnel.
 Art. 74(1) Période probatoire et formation didactique
 1 Pour la ou le professeur HES, la ou le chargé de cours HES et la ou le chargé d'enseignement HES, la période probatoire est en principe de 2 ans. Elle fait l'objet d'une analyse
 annuelle des prestations par la direction qui tient compte des avis exprimés, conformément aux dispositions fédérales et/ou intercantonales en matière de gestion de qualité et
-d'évaluation interne. La période probatoire peut être raccourcie ou prolongée d'une année au plus. (7)
 
+d'évaluation interne. La période probatoire peut être raccourcie ou prolongée d'une année au plus. (7)
 2 La ou le professeur HES, la ou le chargé de cours HES et la ou le chargé d'enseignement HES peuvent accomplir, durant la période probatoire en emploi, la formation didactique
 exigée selon les dispositions prévues par les instances fédérales et intercantonales.
 Art. 75 Renouvellement
@@ -878,8 +882,8 @@ Enseignement
 du corps enseignant, y compris ceux d’autres établissements HES.
 4 Il participe au choix des méthodes d’évaluation et à leur mise en oeuvre.
 5 Il participe à l’élaboration et à la mise en œuvre des mesures de la gestion de qualité et contribue, en particulier par ses suggestions, à l’amélioration des prestations d’enseignement
-aux étudiantes et étudiants et au suivi de leur formation dans l’optique de leur réussite.
 
+aux étudiantes et étudiants et au suivi de leur formation dans l’optique de leur réussite.
 Recherche
 
 6 Il assure la responsabilité de projets de recherche appliquée-développement et de transfert de technologies, respectivement de recherche fondamentale et d’expérimentation dans les
@@ -959,8 +963,8 @@ Art. 91 Autres caractéristiques liées à la fonction
 
 Chapitre V(17) Professeure ou professeur HES honoraire
 Art. 91A(17) Professeure ou professeur HES honoraire
-1 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut proposer à la professeure ou au professeur HES qui prend sa retraite ou
 
+1 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut proposer à la professeure ou au professeur HES qui prend sa retraite ou
 quitte ses fonctions à la HES-SO Genève, le titre de professeure ou professeur HES honoraire, si elle ou il a apporté une contribution exceptionnelle au rayonnement de la HES-SO
 Genève.
 2 La directrice générale ou le directeur général propose à la conseillère ou au conseiller d’Etat chargé du département (19) la désignation au titre de professeure ou professeur HES
@@ -1042,7 +1046,6 @@ analogie à l'engagement, au renouvellement et à la nomination.
 4 Une fonction non permanente d'accompagnatrice ou d'accompagnateur HEM est assimilée au vacataire et les dispositions du chapitre I du titre IIIA lui sont applicables par analogie.
 
 Chapitre V(13) Adjointe ou adjoint scientifique
-
 Art. 100 Responsabilités
 1 L’adjointe ou l’adjoint scientifique HES effectue des recherches scientifiques ou artistiques originales dans un domaine hautement spécialisé. (1)
 2 A cet effet, il peut être chargé d’un projet de recherche sur délégation d’une ou d’un professeur HES et être amené à encadrer des assistantes et assistants de recherche HES .
@@ -1118,8 +1121,8 @@ représentants du corps enseignant, dont 6 choisis parmi le corps professoral et
 3 La commission s’organise librement. Pour des raisons d'efficacité, elle peut, en particulier, créer des sous-commissions présidées par l’un de ses membres et recourir au service
 d’autres personnes en qualité d’experts.(2)
 4 Le secrétariat de la commission est assuré par la direction générale de la Haute Ecole de Genève. (2)
-Art. 105 Durée, désignation, élection
 
+Art. 105 Durée, désignation, élection
 1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er mars suivant.(2)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
 3 La nomination des représentantes et représentants du corps enseignant est faite sur proposition commune des associations ou fédération d'associations professionnelles concernées
@@ -1223,6 +1226,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 22. a. : 38
 23. n.t. : rectification selon 7C/1, B 2 05 (35/1, 39/2, 83/7)
 24. n. : 33/8, 33/9
+25. n. : 63A/6, 63A/7; n.t. : 63A/3, 63A/5
 
 22.10.2003 30.10.2003
 
@@ -1251,6 +1255,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 28.07.2010
 31.08.2010
 09.02.2011
+02.03.2011
 
 01.01.2009
 09.04.2009
@@ -1263,3 +1268,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 05.08.2010
 31.08.2010
 17.02.2011
+15.03.2011
