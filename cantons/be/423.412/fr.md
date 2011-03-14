@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/117598/fr"
+version: "2011-03-15"
+source: "https://www.lexfind.ch/tolv/117600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -62,17 +62,16 @@ sont importants pour l’encouragement des activités culturelles du canton.
 
 Art. 6
 Institutions culturelles importantes
-Dans la SCC BM, des contrats de subventionnement sont conclus avec les institutions culturelles
-suivantes:
+Au sein de la SCC BM, des contrats de subventionnement sont conclus avec les institutions culturelles
+suivantes: [Teneur du 9. 3. 2011]
 
 a
 
-la Theatergenossenschaft de Berne, qui exploite le Théâtre municipal de Berne,
+la fondation du Konzert Theater Bern, qui exploite le Konzert Theater Bern, [Teneur du 9. 3. 2011]
 
 b
 
-la fondation de l’Orchestre symphonique de Berne, qui exploite l’Orchestre symphonique de
-Berne,
+... [Abrogée le 9. 3. 2011]
 
 c
 
@@ -88,10 +87,10 @@ la fondation du Zentrum Paul Klee de Berne, qui exploite le Zentrum Paul Klee de
 
 Art. 7
 Responsables du financement
-1 Les responsables du financement de la Theatergenossenschaft de Berne, de la fondation de l’Orchestre
+1 Les responsables du financement de la fondation du Konzert Theater Bern [Teneur du 9. 3. 2011] , de la
 
-symphonique de Berne, de la fondation du Musée des Beaux-Arts de Berne et de la fondation du Zentrum
-Paul Klee de Berne sont le canton, la commune municipale de Berne et les communes périphériques.
+fondation du Musée des Beaux-Arts de Berne et de la fondation du Zentrum Paul Klee de Berne sont le
+canton, la commune municipale de Berne et les communes périphériques.
 2 Les responsables du financement de la fondation du Musée historique de Berne sont le canton, la
 
 commune bourgeoise de Berne, la commune municipale de Berne et les communes périphériques.
@@ -203,8 +202,8 @@ Bolligen
 46. Mühlethurnen
 47. Münchenbuchsee
 48. Münchringen
-49. Münsingen
 
+49. Münsingen
 50. Muri bei Bern
 51. Neuenegg
 52. Niedermuhlern
@@ -242,6 +241,14 @@ Bolligen
 Appendice
 28.10.2009 O
 ROB 09–136; en vigueur dès le 1. 1. 2010
-Modification
+Modifications
 1.12.2010 O
 ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
+
+9.3.2011 O
+ROB 11–29; en vigueur dès le 15. 3. 2011
+Dispositions transitoires
+1. Le premier contrat de subventionnement avec la fondation du Konzert Theater Bern est conclu
+au 1er juillet 2011.
+2. Les contrats de subventionnement en cours avec la Theatergenossenschaft de Berne et la
+fondation de l'Orchestre symphonique de Berne restent valables jusqu'au 30 juin 2011.
