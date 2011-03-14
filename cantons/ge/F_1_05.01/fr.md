@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.01"
 title: "Règlement d'application de la loi sur la police"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/179325/fr"
+version: "2011-03-15"
+source: "https://www.lexfind.ch/tolv/179326/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31799"
 format: "pdf"
 ---
@@ -70,10 +70,15 @@ Art. 9 Entretien de service à la demande de la hiérarchie
 disciplinaires.
 2 Le fonctionnaire de police peut se faire accompagner d'un représentant de son syndicat ou d'un membre du corps de police. Il peut demander qu'un responsable des ressources
 humaines soit présent.
-3 La convocation doit parvenir au fonctionnaire de police 10 jours ouvrables avant l'entretien.
+3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (7)
 4 La convocation précise la nature, le motif de l'entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
-5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le fonctionnaire de
-police dans le délai imparti.
+5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le
+membre du personnel dans un délai de 14 jours, dès réception du compte rendu de l'entretien de service.(7)
+Procédure écrite
+
+6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas se dérouler dans les locaux de l'administration en raison, notamment,
+de la détention du membre du personnel, de sa disparition, de son absence pour cause de maladie ou d'accident, ou de sa non-comparution alors qu'il a été dûment convoqué.(7)
+7 Le supérieur hiérarchique transmet par écrit au membre du personnel les faits qui lui sont reprochés et lui impartit un délai de 30 jours pour faire ses observations. (7)
 Art. 10 Reclassement
 1 Lorsque les éléments constitutifs d'un motif fondé de résiliation sont dûment établis lors d'entretiens de service, un reclassement selon l'article 21, alinéa 3, de la loi générale relative
 au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux (6), du 4 décembre 1997, est proposé pour autant qu'un poste soit disponible au
@@ -86,10 +91,10 @@ sein de l'administration et que l'intéressé au bénéfice d'une nomination dis
 réglé conformément aux statuts de la caisse de prévoyance.
 7 Le service des ressources humaines du département, agissant d'entente avec l'office du personnel, est l'organe responsable; en cas de reclassement au sein du corps de police, il
 agit d'entente avec le chef de la police.
+
 Art. 11 Résiliation des rapports de service
 En cas de refus, d'échec ou d'absence du reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
 Art. 12 Perte du statut de policier ou du pouvoir d'autorité
-
 1 Le fonctionnaire de police ou le fonctionnaire doté d'un pouvoir d'autorité peut perdre son statut de policier ou son pouvoir d'autorité lors de son reclassement.
 2 Dans la mesure du possible, le maintien du statut de fonctionnaire de police ou de fonctionnaire doté d'un pouvoir d'autorité est favorisé.
 3 Les mesures nécessaires au changement de statut de l'intéressé sont entreprises dans les plus brefs délais. Tout ce qui a trait à la prévoyance professionnelle est réglé
@@ -159,6 +164,7 @@ Entrée en vigueur
 26.05.2010
 01.06.2010
 31.08.2010
+02.03.2011
 
 27.11.2008
 01.01.2010
@@ -166,6 +172,7 @@ Entrée en vigueur
 03.06.2010
 01.06.2010
 31.08.2010
+15.03.2011
 
 Modifications :
 1. n.t. : 17/5, 17/6
@@ -174,3 +181,4 @@ Modifications :
 4. n.t. : 17 (note), 17/1, 17/5, 17/6
 5. n. : (d. : chap. IX >> chap. XI) chap. IX, (d. : 18 >> 20) 18, chap. X, 19
 6. n.t. : rectification selon 7C/1, B 2 05 (10/1)
+7. n. : 9/6, 9/7; n.t. : 9/3, 9/5
