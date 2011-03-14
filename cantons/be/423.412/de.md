@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/117598/de"
+version: "2011-03-15"
+source: "https://www.lexfind.ch/tolv/117600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -68,11 +68,12 @@ Bedeutende Kulturinstitute
 In der TKK BM werden Subventionsverträge mit folgenden Kulturinstituten abgeschlossen:
 a
 
-Theatergenossenschaft Bern als Betreiberin des Stadttheaters Bern,
+Stiftung Konzert Theater Bern als Betreiberin des Konzert Theaters Bern, [Fassung vom 9. 3.
+2011]
 
 b
 
-Stiftung Berner Symphonieorchester als Betreiberin des Berner Symphonieorchesters,
+... [Aufgehoben am 9. 3. 2011]
 
 c
 
@@ -88,10 +89,10 @@ Stiftung Zentrum Paul Klee Bern als Betreiberin des Zentrums Paul Klee Bern.
 
 Art. 7
 Finanzierungsträger
-1 Verantwortliche Finanzierungsträger der Theatergenossenschaft Bern, der Stiftung Berner
+1 Verantwortliche Finanzierungsträger der Stiftung Konzert Theater Bern [Fassung vom 9. 3. 2011] der
 
-Symphonieorchester, der Stiftung Kunstmuseum Bern und der Stiftung Zentrum Paul Klee Bern sind der
-Kanton, die Einwohnergemeinde Bern sowie die umliegenden Gemeinden.
+Stiftung Kunstmuseum Bern und der Stiftung Zentrum Paul Klee Bern sind der Kanton, die
+Einwohnergemeinde Bern sowie die umliegenden Gemeinden.
 2 Verantwortliche Finanzierungsträger der Stiftung Historisches Museum Bern sind der Kanton, die
 
 Burgergemeinde Bern, die Einwohnergemeinde Bern sowie die umliegenden Gemeinden.
@@ -245,3 +246,10 @@ BAG 09–136, in Kraft am 1. 1. 2010
 1.12.2010 V
 
 über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
+9.3.2011 V
+BAG 11–29, in Kraft am 15. 3. 2011
+Übergangsbestimmungen
+1. Der Subventionsvertrag mit der Stiftung Konzert Theater Bern wird erstmals auf den 1. Juli 2011
+abgeschlossen.
+2. Die laufenden Subventionsverträge mit der Theatergenossenschaft Bern und der Stiftung Berner
+Symphonieorchester bleiben bestehen bis am 30. Juni 2011.
