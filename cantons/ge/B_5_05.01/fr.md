@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/169603/fr"
+version: "2011-03-15"
+source: "https://www.lexfind.ch/tolv/169604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -258,8 +258,7 @@ Art. 33 Congés spéciaux
 1 Les membres du personnel ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
 
-5
-jours (9)
+5 jours (9)
 
 b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint ou du partenaire enregistré
 
@@ -267,13 +266,11 @@ b) mariage ou partenariat enregistré d’un enfant ou d’un enfant du conjoint
 
 c) pour le père : naissance ou adoption d’un enfant, durant l’année qui suit la naissance ou l’accueil de l’enfant
 
-10
-jours (17)
+10 jours (17)
 
 d) dècès du conjoint ou partenaire enregistré
 
-5
-jours (9)
+5 jours (9)
 
 e) décès d’un ascendant ou d’un descendant au 1 er degré
 
@@ -285,7 +282,7 @@ f) décès d’un ascendant ou descendant au 2 e degré
 
 g) décès d’un ascendant ou descendant au 1 er degré du conjoint ou partenaire enregistré
 
-2
+2 jours (9)
 
 h) décès d’un ascendant ou descendant au 2 e degré du conjoint ou partenaire enregistré
 
@@ -311,10 +308,9 @@ m) déménagement (une seule fois par an)
 
 2 jours
 
-jours (9)
-
-n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une obligation
-d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à 6 ans)
+n) 1° maladie grave de père, mère, conjoint, partenaire enregistré, enfant ou d’une personne en faveur de laquelle le membre du personnel remplit une
+obligation d’entretien, et qui fait ménage commun avec lui : 15 jours par année moyennant certificat médical dès le 1er jour (sauf pour les enfants jusqu’à
+6 ans)
 ou 2° lorsque ces personnes ne font pas ménage commun avec le travailleur : 10 jours par année avec retenue d’un quart du traitement (9)
 2 Le supérieur direct est compétent pour fixer, d’entente avec l’intéressé, la date du congé.
 Art. 34 Congé maternité
@@ -346,7 +342,7 @@ Art. 37 Congés sans salaire d’un an
 1 Si la bonne marche du service le permet, un congé sans traitement d'une durée d'une année, renouvelable trois fois au cours d'une carrière et à des intervalles de 4 ans au minimum,
 peut être accordé par le secrétaire général, respectivement le directeur général, à tout fonctionnaire nommé depuis 1 an au moins.(15)
 2 La demande de congé doit être présentée 6 mois d’avance, par la voie hiérarchique, sauf cas d’urgence.
-3 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès leur retour
+3 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès le retour
 en fonction. (16)
 4 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord du chef du département. (15)
 5 A l’expiration du congé, le droit au travail est garanti. Il ne comprend pas la réintégration dans le poste occupé précédemment.
@@ -376,9 +372,9 @@ si l'Etat devait être mis abusivement à contribution en payant le traitement e
 cette période.
 
 Chapitre III Assurances
-
 Art. 42(7)
 Art. 43 Assurance-accidents
+
 1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel.
 3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas échéant, par le règlement concernant les prestations complémentaires
@@ -388,11 +384,15 @@ Chapitre IV Entretien de service – résiliation(11)
 Art. 44(11) Entretien de service
 1 Un entretien de service entre le membre du personnel et son supérieur hiérarchique a pour objet les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un responsable des ressources humaines soit présent.
-3 La convocation doit parvenir au membre du personnel 10 jours ouvrables avant l’entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du
-personnel.
+3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (20)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
-5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du
-personnel dans le délai imparti.
+5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le
+membre du personnel dans un délai de 14 jours, dès réception du compte rendu de l'entretien de service.(20)
+Procédure écrite
+
+6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas se dérouler dans les locaux de l'administration en raison, notamment,
+de la détention du membre du personnel, de sa disparition, de son absence pour cause de maladie ou d'accident, ou de sa non-comparution alors qu'il a été dûment convoqué.(20)
+7 Le supérieur hiérarchique transmet par écrit au membre du personnel les faits qui lui sont reprochés et lui impartit un délai de 30 jours pour faire ses observations. (20)
 Art. 44A(11) Résiliation en temps inopportun
 Les articles 336c et 336d du code des obligations sont applicables par analogie.
 
@@ -452,6 +452,7 @@ examens ont lieu, les candidats qui y sont soumis sont informés des résultats 
 2 L’office du personnel organise ces concours en collaboration avec les départements intéressés. Il peut déléguer cette compétence à une commission d’experts.
 Art. 52 Choix
 1 A compétences et qualités égales, la préférence est donnée aux candidats qui sont déjà fonctionnaires ou employés.
+
 2 Les candidats sont informés de la décision. (15)
 
 Chapitre IV Traitement
@@ -608,7 +609,6 @@ Chapitre IV Assurances
 Art. 81(7)
 
 Chapitre V Fin des rapports de service
-
 Art. 82 Résiliation des rapports de service
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
@@ -753,8 +753,10 @@ vigueur
 03.06.2010
 
 31.08.2010
+02.03.2011
 
 31.08.2010
+15.03.2011
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -787,3 +789,4 @@ a. : 49, 61
 18. n. : 94/2;
 n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 19. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, cons.)
+20. n. : 44/6, 44/7; n.t. : 44/3, 44/5
