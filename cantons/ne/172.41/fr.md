@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.41"
 title: "Loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/54280/fr"
+version: "2011-03-15"
+source: "https://www.lexfind.ch/tolv/54282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10204"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur le fonds d'aide aux communes (LFAC)
 
 Etat au
-er
-1 janvier 2006
+15 mars 2011
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 2001,
@@ -34,8 +33,9 @@ fonds), destiné d'une part à soutenir les communes en situation financière
 difficile, au moyen d'aides dénommées ci-après aides d'investissement et de
 fonctionnement, et d'autre part à encourager les collaborations
 intercommunales et les fusions de communes, au moyen d'aides dénommées
-ci-après aides d'encouragement.
-
+ci-après aides d'encouragement. Les projets de réforme de structures ou
+d'organisations impliquant l'Etat ou initiés par l'Etat et qui bénéficient aux
+communes peuvent également bénéficier d'une aide du fonds.
 2
 
 Le fonds est également mis à contribution dans le cadre de la péréquation
@@ -79,14 +79,18 @@ annuels
 
 Art. 44) Le Conseil d'Etat fixe par voie réglementaire la limite des
 engagements annuels du fonds.
-
 1)
+
 2)
 3)
 4)
 
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+er
+
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
+L du 25 janvier 2011 (FO 2011 N° 5) avec effet au 15 mars 2011
+er
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 RSN 637.20
 Teneur selon L du 3 décembre 2002 (FO 2002 N° 96)
 
@@ -177,7 +181,9 @@ communes intéressées.
 
 2
 
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+er
+
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 
 172.41
 Equité
