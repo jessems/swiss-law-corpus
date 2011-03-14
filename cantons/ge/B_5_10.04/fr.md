@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2011-02-17"
-source: "https://www.lexfind.ch/tolv/173796/fr"
+version: "2011-03-15"
+source: "https://www.lexfind.ch/tolv/173797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -406,13 +406,15 @@ réintégration(7)
 Art. 40(7) Entretien de service
 1 Un entretien de service entre le membre du personnel enseignant et son supérieur hiérarchique a pour objet les manquements aux devoirs du personnel.
 2 Le membre du personnel peut se faire accompagner d'une personne de son choix. Il peut demander qu’un responsable des ressources humaines soit présent.
-3 La convocation doit parvenir au membre du personnel 10 jours ouvrables avant l’entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du
-personnel enseignant. Dans ce dernier cas, et lorsqu'une décision de suspension provisoire ou de révocation au sens des articles 130B, alinéa 1, et 130, alinéa 1, lettre c, de la loi sur
-l'instruction publique sont envisagées, une représentante ou un représentant de la hiérarchie supérieure conduit l'entretien. Il en va de même lorsqu'en cas d'infraction aux devoirs une
-mesure d'éloignement ou une résiliation pour motif fondé au sens de l'article 129A de la loi sur l’instruction publique sont à titre exceptionnel envisagées.
+3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
-5 A la demande d'un des participants, un compte rendu d'entretien est établi. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du
-personnel enseignant dans le délai imparti.
+5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le
+membre du personnel dans un délai de 14 jours, dès réception du compte rendu de l'entretien de service.(25)
+Procédure écrite
+
+6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas se dérouler dans les locaux de l'administration en raison, notamment,
+de la détention du membre du personnel, de sa disparition, de son absence pour cause de maladie ou d'accident, ou de sa non-comparution alors qu'il a été dûment convoqué.(25)
+7 Le supérieur hiérarchique transmet par écrit au membre du personnel les faits qui lui sont reprochés et lui impartit un délai de 30 jours pour faire ses observations. (25)
 Art. 40A(7) Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l'alinéa 2.
 2 Après l'accouchement, le délai de protection de la mère est de 20 semaines.
@@ -454,8 +456,8 @@ b) le taux d'activité;
 c) la classe et le traitement initial;
 d) l'affiliation à la caisse de prévoyance du personnel enseignant.
 2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'une nouvelle lettre de la conseillère ou du conseiller d'Etat chargé du département pour les lettres a et c,
-du secrétaire général, respectivement du directeur général avec l'accord du secrétaire général, lorsque cet accord est exigé par la conseillère ou le conseiller d'Etat, pour la lettre b.
 
+du secrétaire général, respectivement du directeur général avec l'accord du secrétaire général, lorsque cet accord est exigé par la conseillère ou le conseiller d'Etat, pour la lettre b.
 Art. 48(11)
 Art. 49 Affectation
 1 La lettre de nomination, le cas échéant de stabilisation, ne limite pas le droit du département de confier à l'intéressée ou l’intéressé une fonction ou un enseignement dans une autre
@@ -539,8 +541,8 @@ visées à l'article 130, alinéa 1, lettre c, de la loi sur l’instruction pub
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport sur les faits retenus contre lui et sur la sanction envisagée.
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
-7 Les statuts de la caisse de prévoyance sont réservés.
 
+7 Les statuts de la caisse de prévoyance sont réservés.
 Art. 58(7) Suspension provisoire
 1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat peut, de son propre chef ou à la demande de l'intéressé, suspendre
 provisoirement le membre du personnel enseignant auquel une faute, de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction, est reprochée.
@@ -622,8 +624,8 @@ décision sur recours ouvre la voie de recours à la chambre administrative de l
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
 Titre III Dispositions relatives aux chargées et chargés d’enseignement
-Chapitre I Définition, engagement, affectation
 
+Chapitre I Définition, engagement, affectation
 Art. 66 Chargée et chargé d’enseignement
 Est une chargée ou un chargé d'enseignement la maîtresse ou le maître au bénéfice de tous les titres requis pour l'enseignement et, dans l'enseignement professionnel, de l'expérience
 professionnelle exigée :
@@ -707,9 +709,9 @@ c) si les prestations professionnelles sont jugées insuffisantes. (7)
 31 mai pour le début de l'année scolaire suivante.(7)
 4 Dans la mesure où leur engagement a duré, d’une part, plus d’une année scolaire, et d’autre part, a porté sur un poste d’enseignement, les chargées et chargés d’enseignement dont
 les rapports de service ne sont pas renouvelés à fin juin touchent, au mois de septembre suivant, une indemnité correspondant à leur salaire mensuel.
+
 Art. 78(7) Résiliation avant la fin de l’année scolaire
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
-
 a) avec effet immédiat, en particulier :
 1° en cas de violation grave des devoirs de service ou de fonction;
 b) avec préavis de 3 mois pour la fin d'un mois :
@@ -789,10 +791,10 @@ Art. 88 Contrat
 2 La lettre d'engagement mentionne notamment :
 a) la délégation de pouvoir du département à l'autorité d'engagement;
 b) l'engagement en qualité de maîtresse ou maître en formation dans l'enseignement professionnel; (20)
+
 c) la durée de l'engagement qui correspond, en principe, à une année scolaire ou à une période inférieure dûment précisée;
 d) l'indication du traitement;
 e) les conditions de renouvellement ou de non-renouvellement de l'engagement;
-
 f) la charge de l'enseignement et la répartition des heures hebdomadaires;
 g) l'obligation de tenir l'employeur régulièrement informé de la progression de la formation en vue de l'obtention du titre requis, notamment de tout arrêt, suspension, élimination
 ou échec définitif de la formation;(20)
@@ -873,9 +875,9 @@ Art. 97(16) Recours
 auprès de la chambre administrative de la Cour de justice (23).
 2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours, devant la conseillère ou le conseiller d'Etat chargé du département. La
 décision sur recours ouvre la voie de recours auprès de la chambre administrative de la Cour de justice(23).
-
 5 Les décisions du département autres que celles citées aux alinéas 1 et 4 peuvent faire l'objet d'un recours au Conseil d'Etat dans un délai de 30 jours dès leur communication.
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (23) dans les 30 jours dès sa communication.
 
@@ -954,10 +956,10 @@ peut être l'objet.
 Art. 109 (20) Sanctions disciplinaires
 Les sanctions disciplinaires sont les suivantes dans l'ordre croissant de gravité :
 a) prononcé par la supérieure ou le supérieur hiérarchique, en accord avec sa hiérarchie :
+
 1° le blâme;
 b) prononcée par la conseillère ou le conseiller d'Etat chargé du département :
 2° la réduction du traitement à l'intérieur de la classe de fonction.
-
 Art. 110 (20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
@@ -1032,9 +1034,9 @@ a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec s
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction.
+
 Art. 122 (20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
-
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
 
 Chapitre IV Fin des rapports de service
@@ -1116,7 +1118,6 @@ s'avère pas possible.
 4 L'engagement éventuel dans une autre catégorie de personnel enseignant n’implique pas la nécessité de leur confier le même nombre d’heures que précédemment.
 
 Chapitre II(20) Traitement, absence pour cause de maladie et accident
-
 Art. 133 (20) Traitement
 Le traitement est fixé par la loi sur le traitement.
 Art. 134 (20) Absence pour cause de maladie ou d'accident
@@ -1193,9 +1194,9 @@ L'engagement d'une suppléante ou d'un suppléant auxiliaire est du ressort de l
 Art. 144 (20) Nature de l'engagement
 1 L'engagement d'une suppléante ou d'un suppléant auxiliaire fait l'objet d'un contrat de droit privé conclu oralement entre l'autorité d'engagement et la suppléante ou le suppléant
 auxiliaire.
+
 2 Lorsque la suppléance porte sur une période supérieure à 3 mois, le contrat fait l'objet d'une lettre d'engagement adressée par l'autorité d'engagement.
 3 Les dispositions du titre dixième du code des obligations sont applicables, dans la mesure où le présent règlement n'y déroge pas.
-
 Art. 145 (20) Remise des pièces
 Chaque suppléante ou suppléant auxiliaire reçoit, au moment où son inscription a été enregistrée, tout document pouvant lui être utile pour l'accomplissement de sa tâche, ainsi que les
 indications relatives à sa rémunération.
@@ -1267,8 +1268,8 @@ la prestation fournie ainsi que des qualifications professionnelles requises à 
 Titre XI(20) Commission paritaire
 Art. 160 (20) Constitution
 Il est institué un organe paritaire sous la dénomination « commission paritaire ».
-Art. 161 (20) Compétences
 
+Art. 161 (20) Compétences
 1 La commission paritaire a pour but de garantir l’application objective du statut du corps enseignant; elle favorise l’application de la jurisprudence des Tribunaux ou des organes de
 recours, ainsi que de toute mesure que l’expérience ou les circonstances rendent opportune.
 2 Elle a notamment pour mission de :
@@ -1407,3 +1408,5 @@ Renumérotation des articles :
 141/2, 141/4, 141/6, 167/2)
 24. n. : 33/8, 33/9
 09.02.2011 17.02.2011
+25. n. : 40/6, 40/7; n.t. : 40/3, 40/5
+02.03.2011 15.03.2011
