@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2010-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20100316/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20100316-de-pdf-a.pdf"
+version: "2011-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20110315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20110315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 16. März 2010)
+vom 14. März 2008 (Stand am 15. März 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 20071
@@ -437,11 +437,15 @@ Als betriebsnotwendige Vermögenswerte dürfen höchstens berechnet werden:
 sich aufgrund der Abschreibungen nach Absatz 2 per Ende des Geschäftsjahres ergeben; und
 2. das betriebsnotwendige Nettoumlaufvermögen.
 
-b.7 Der Zinssatz für die betriebsnotwendigen Vermögenswerte entspricht der
+b.
+
+Der Zinssatz für die betriebsnotwendigen Vermögenswerte entspricht der
 durchschnittlichen Rendite von Bundesobligationen mit einer Laufzeit von
-10 Jahren während der letzten 60 Monate in Prozent, zuzüglich einer risikogerechten Entschädigung. Diese beträgt ab dem Jahr 2009 1.93 und ab dem
-Jahr 2011 1.73 Prozentpunkte. Nach Konsultation der ElCom passt sie das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bei einer Änderung der Marktrisikoprämie jährlich entsprechend an.
+10 Jahren während der letzten 60 Monate in Prozent, zuzüglich einer risikogerechten Entschädigung. Diese beträgt ab dem Jahr 2009 1,93, ab dem Jahr
+2011 1,73 und ab dem Jahr 2012 1,71 Prozentpunkte.7 Nach Konsultation
+der ElCom passt sie das Eidgenössische Departement für Umwelt, Verkehr,
+Energie und Kommunikation (UVEK) bei einer Änderung der Marktrisikoprämie jährlich entsprechend an.
+
 4 Können
 
 die ursprünglichen Anschaffungs- bzw. Herstellkosten für bestehende
@@ -457,8 +461,9 @@ Wert sind 20 Prozent in Abzug zu bringen.8
 
 8
 
-Fassung gemäss Art. 1 der V des UVEK vom 9. März 2010 über die risikogerechte Entschädigung für die betriebsnotwendigen Vermögenswerte, in Kraft seit 16. März 2010
-(AS 2010 883).
+Fassung des zweiten Satzes gemäss Art. 1 der V des UVEK vom 1. März 2011 über die
+risikogerechte Entschädigung für die betriebsnotwendigen Vermögenswerte, in Kraft seit
+15. März 2011 (AS 2011 839).
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6467).
 
@@ -587,18 +592,17 @@ der Höchstleistung
 Die Netzbetreiber legen transparente und diskriminierungsfreie Richtlinien für die
 Anlastung von Kosten zwischen direkt miteinander verbundenen Netzen der gleichen Netzebene und für die einheitliche Ermittlung des jährlichen Mittelwertes der
 tatsächlichen monatlichen Höchstleistung fest.
-Art. 18
-
-Netznutzungstarife
-
-1 Die Netzbetreiber sind verantwortlich für die Festlegung der Netznutzungstarife.
 
 9
 
 734.71
+Art. 18
 
 Energie
 
+Netznutzungstarife
+
+1 Die Netzbetreiber sind verantwortlich für die Festlegung der Netznutzungstarife.
 2 Der Netznutzungstarif muss bei Spannungsebenen unter 1 kV für Endverbraucher
 
 in ganzjährig genutzten Liegenschaften ohne Leistungsmessung zu mindestens
@@ -776,11 +780,11 @@ SR 730.0
 SR 730.01
 SR 730.0
 
-734.71
-
 Stromversorgungsverordnung
 
 Art. 26
+
+734.71
 
 Regel- und Ausgleichsenergie
 
@@ -814,8 +818,7 @@ einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen
 Ausführungsbestimmungen erlassen.
 5 Für den Beizug von privaten Organisationen gelten die Artikel 23–25 der Energie-
 
-verordnung vom 7. Dezember 1998 17 sinngemäss.
-3F
+verordnung vom 7. Dezember 199817 sinngemäss.
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 28

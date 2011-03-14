@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2010-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20100316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20100316-fr-pdf-a.pdf"
+version: "2011-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20110315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20110315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 16 mars 2010)
+du 14 mars 2008 (Etat le 15 mars 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -466,6 +466,8 @@ concernées.
 3 Le calcul des intérêts annuels des valeurs patrimoniales nécessaires à l’exploitation
 des réseaux obéit aux règles qui suivent.
 
+7
+
 a.
 
 Peuvent compter comme valeurs patrimoniales nécessaires à l’exploitation
@@ -474,18 +476,19 @@ des réseaux, au maximum:
 l’exercice; et
 2. le capital de roulement net nécessaire à l’exploitation.
 
-b.7 Le taux d’intérêt des valeurs patrimoniales nécessaires à l’exploitation correspond au rendement moyen, en pourcent, des obligations de la Confédération d’une durée de 10 ans au cours des 60 mois écoulés, plus une indemnité
-de risque. Cette indemnité s’élèvera à 1,93 points à partir de 2009 et à
-1,73 points à partir de 2011. En cas de modification de la prime de marché,
-le Département fédéral de l’environnement, des transports, de l’énergie et de
-la communication (DETEC) adapte annuellement l’indemnité de risque
-après consultation de l’ElCom.
+b.
 
-7
+Le taux d’intérêt des valeurs patrimoniales nécessaires à l’exploitation correspond au rendement moyen, en pourcent, des obligations de la Confédération d’une durée de 10 ans au cours des 60 mois écoulés, plus une indemnité
+de risque. Cette indemnité s’élèvera à 1,93 points à partir de 2009, à
+1,73 points à partir de 2011 et à 1,71 points à partir de 2012.7 En cas de
+modification de la prime de risque de marché, le Département fédéral de
+l’environnement, des transports, de l’énergie et de la communication
+(DETEC) adapte annuellement l’indemnité de risque après consultation de
+l’ElCom.
 
-Nouvelle teneur selon l’art. 1 de l’O du DETEC du 9 mars 2010 concernant l’indemnité
-de risque pour les valeurs patrimoniales nécessaires à l’exploitation des réseaux,
-en vigueur depuis le 16 mars 2010 (RO 2010 883).
+Nouvelle teneur de la phrase selon l’art. 1 de l’O du DETEC du 1er mars 2011 concernant
+l’indemnité de risque pour les valeurs patrimoniales nécessaires à l’exploitation des
+réseaux, en vigueur depuis le 15 mars 2011 (RO 2011 839).
 
 7
 
