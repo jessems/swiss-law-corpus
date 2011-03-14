@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2010-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20100316/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20100316-it-pdf-a.pdf"
+version: "2011-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20110315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20110315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.71
 
 (OAEl)
-del 14 marzo 2008 (Stato 16 marzo 2010)
+del 14 marzo 2008 (Stato 15 marzo 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 capoverso 2 della legge del 23 marzo 20071
@@ -187,7 +187,7 @@ Co-ordination of Transmission of Electricity (UCTE)».
 
 2
 
-Nuovo testo giusta il n. I dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6467).
 
 3
@@ -348,7 +348,7 @@ dati. Essi sostengono i relativi costi di acquisto e i costi ricorrenti.
 5
 6
 
-Introdotto dal n. I dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
 RS 730.0
 RS 730.01
 
@@ -440,12 +440,15 @@ massimo:
 ai sensi del capoverso 2, e
 2. il capitale netto d’esercizio necessario all’esercizio della rete;
 
-b.7 il tasso d’interesse per i beni patrimoniali necessari all’esercizio della rete
+b.
+
+il tasso d’interesse per i beni patrimoniali necessari all’esercizio della rete
 corrisponde al rendimento medio percentuale delle obbligazioni della Confederazione con scadenza a dieci anni durante gli ultimi 60 mesi più un
-indennizzo per i rischi. A partire dal 2009 questo ammonta a 1,93 punti percentuali e a partire dal 2011 a 1,73 punti percentuali. In caso di variazioni
-del premio per il rischio di mercato, il Dipartimento federale dell’ambiente,
-dei trasporti, dell’energia e delle comunicazioni (DATEC) adegua ogni anno
-l’indennizzo, previa consultazione della ElCom;
+indennizzo per i rischi. A partire dal 2009 questo ammonta a 1,93 punti percentuali, a partire dal 2011 a 1,73 punti percentuali e a partire dal 2012 a
+1,71 punti percentuali.7 In caso di variazioni del premio per il rischio di
+mercato, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
+delle comunicazioni (DATEC) adegua ogni anno l’indennizzo, previa consultazione della ElCom.
+
 4 Nel caso in cui eccezionalmente non fosse più possibile determinare i costi iniziali
 
 di acquisto e di costruzione degli impianti esistenti, occorre calcolarli nel modo
@@ -460,10 +463,10 @@ il valore di un impianto paragonabile. Dal valore così ottenuto deve essere det
 
 8
 
-Nuovo testo giusta l'art. 1 dell'O del DATEC del 9 mar. 2010 concernente l’indennizzo
-per i rischi dei beni patrimoniali necessari all’esercizio delle reti, in vigore dal
-16 mar. 2010 (RU 2010 883).
-Nuovo testo giusta il n. I dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo del per. giusta l’art. 1 dell’O del DATEC del 1° mar. 2011 concernente
+l’indennizzo per i rischi dei beni patrimoniali necessari all’esercizio delle reti, in vigore
+dal 15 mar. 2011 (RU 2011 839).
+Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6467).
 
 7
@@ -538,7 +541,7 @@ c.
 
 i supplementi ai costi di trasporto delle reti ad alta tensione.
 
-Nuovo testo giusta il n. I dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009
+Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6467).
 RS 730.0
 
@@ -899,7 +902,7 @@ di un punto percentuale al tasso d’interesse di cui all’articolo 13 capovers
 14
 
 RS 730.0
-Introdotta dal n. I dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
 
 Approvvigionamento elettrico. O
 
@@ -994,8 +997,8 @@ c.
 
 le altre disposizioni del numero 2 dell’allegato entrano in vigore il 1° gennaio 2009.
 
-Introdotta dal n. I dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-Abrogata dal n. I dell'O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
+Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+Abrogata dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6467).
 
 Approvvigionamento elettrico. O
 
