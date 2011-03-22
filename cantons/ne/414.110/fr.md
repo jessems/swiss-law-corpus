@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53619/fr"
+version: "2011-03-23"
+source: "https://www.lexfind.ch/tolv/53621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-er
-1 janvier 2011
+23 mars 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -324,19 +323,19 @@ répéter l’entier de l'examen.
 b) admission à la
 procédure
 
+4
+
 Art. 15 Les candidats doivent avoir accompli la durée légale de la formation
 professionnelle initiale pour se présenter à la procédure finale de qualification,
 sous réserve de l'octroi d'une réduction de la durée de formation par le service.
 
+414.110
 c) exclusion
 
-Art. 16 En cas d'absence injustifiée, d'indiscipline ou de manquement grave
+Art. 165) En cas d'absence injustifiée, d'indiscipline ou de manquement grave
 durant l'examen, le service peut exclure un-e candidat-e aux épreuves de la
 procédure de qualification.
 
-4
-
-414.110
 d) handicap
 
 Art. 17 1Les candidats souffrant d'un handicap informent le service et l'école
@@ -411,13 +410,17 @@ des frais de matériel, s’ils sont sans contrat d’apprentissage (candidats l
 Les frais d’organisation et d’experts générés par l’organisation d’une
 procédure de qualification en dehors des sessions ordinaires sont à la charge
 du-de la candidat-e.
-4
+5)
 
-Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
+Teneur selon A du 23 mars 2011 (FO 2011 N° 12)
 
 5
 
 414.110
+4
+
+Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
+
 5. Résultats et
 titres
 a) généralités
@@ -498,7 +501,6 @@ la procédure d'examen sur les formulaires établis par le service.
 
 Les indemnités octroyées aux experts et membres des commissions de
 procédures de qualification sont fixées par le Conseil d'Etat.
-
 6
 
 414.110
@@ -911,7 +913,7 @@ par l'Institut suisse de pédagogie pour la formation professionnelle ou d'un ti
 
 Cette formation peut être suivie en cours d'emploi, selon les modalités
 prévues dans l'arrêté concernant les conditions de fréquentation de l'Institut
-suisse de pédagogie pour la formation professionnelle5)6).
+suisse de pédagogie pour la formation professionnelle6)7).
 2. Conséquences
 salariales
 
@@ -982,8 +984,8 @@ L'entreprise ou l'institution formatrice se porte garante de la qualité de la
 formation et demeure l'interlocutrice vis-à-vis des partenaires de la formation
 professionnelle.
 
-5)
 6)
+7)
 
 12
 
@@ -1519,7 +1521,7 @@ intercantonales de coordination, ainsi que du préavis du Conseil cantonal
 de la formation professionnelle;
 b) déterminer les structures des établissements scolaires conformément au
 décret portant sur les établissements scolaires de la formation
-professionnelle (ci-après: les établissements), du 22 février 20057);
+professionnelle (ci-après: les établissements), du 22 février 20058);
 c) fixer les conditions-cadres permettant aux autres organes d'assurer le
 contrôle et le développement de la formation professionnelle et de la
 formation continue;
@@ -1554,7 +1556,7 @@ du travail et les départements ou services de l'Etat concernés;
 f) encourager par des mesures idoines la formation professionnelle et la
 formation continue;
 
-7)
+8)
 
 RSN 414.11
 
@@ -1952,12 +1954,12 @@ TITRE VIII
 Dispositions transitoires et finales
 Voies de droit
 
-Art. 1048) 1Les décisions prises en application du présent règlement peuvent
+Art. 1049) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au département, puis auprès du Tribunal cantonal.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19799), s'applique pour le surplus.
+197910), s'applique pour le surplus.
 Dispositions
 transitoires
 
@@ -1970,46 +1972,46 @@ Abrogation
 
 Art. 106 Sont abrogés:
 – le règlement d'application de la loi sur la formation professionnelle, du 14
-juin 198210);
+juin 198211);
 – le règlement organique temporaire d'application de la loi sur la formation
-professionnelle, du 21 septembre 200511).
+professionnelle, du 21 septembre 200512).
 
 Modifications
 
 Art. 107 1L'arrêté instituant l'obligation de fournir une attestation médicale
 avant l'entrée en apprentissage dans les professions de boulanger et de
-boulanger–pâtissier, du 11 avril 198412), est modifié comme suit:
-Art. 3, al. 213)
-Art. 414)
+boulanger–pâtissier, du 11 avril 198413), est modifié comme suit:
+Art. 3, al. 214)
+Art. 415)
 2
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans les professions de cuisinier, cuisinière ou de
-sommelier, sommelière, du 11 avril 198415), est modifié comme suit:
-Art. 3, al. 216)
-Art. 417)
-8)
+sommelier, sommelière, du 11 avril 198416), est modifié comme suit:
+Art. 3, al. 217)
+Art. 418)
+9)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
 er
 N°45) avec effet au 1 janvier 2011
-9)
-RSN 152.130
 10)
-RLN VIII 299
+RSN 152.130
 11)
-FO 2005 N° 74
+RLN VIII 299
 12)
-RSN 414.301.1
+FO 2005 N° 74
 13)
-Texte inséré dans ledit A
+RSN 414.301.1
 14)
 Texte inséré dans ledit A
 15)
-RSN 414.301.2
-16)
 Texte inséré dans ledit A
+16)
+RSN 414.301.2
 17)
+Texte inséré dans ledit A
+18)
 Texte inséré dans ledit A
 
 25
@@ -2019,16 +2021,16 @@ Texte inséré dans ledit A
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en automobiles, du 28 août
-198418), est modifié comme suit:
-Art. 3, al. 219)
-Art. 420)
+198419), est modifié comme suit:
+Art. 3, al. 220)
+Art. 421)
 4
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en bâtiment, du 28 août
-198421), est modifié comme suit:
-Art. 3, al. 222)
-Art. 423)
+198422), est modifié comme suit:
+Art. 3, al. 223)
+Art. 424)
 Entrée en vigueur
 
 Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
@@ -2037,18 +2039,18 @@ Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-18)
+19)
 
 RSN 414.301.3
 Texte inséré dans ledit A
-20)
-Texte inséré dans ledit A
 21)
-RSN 414.310.4
-22)
 Texte inséré dans ledit A
+22)
+RSN 414.310.4
 23)
 Texte inséré dans ledit A
-19)
+24)
+Texte inséré dans ledit A
+20)
 
 26
