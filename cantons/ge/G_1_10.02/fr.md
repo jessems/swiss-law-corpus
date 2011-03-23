@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173365/fr"
+version: "2011-03-24"
+source: "https://www.lexfind.ch/tolv/173367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 63, 125 et 133 de la loi fédérale sur l'armée et l'administration militaire, du 3 février 1995;
 vu l'ordonnance du Conseil fédéral sur le tir hors du service, du 5 décembre 2003;
 vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports sur le tir hors du service, du 11 décembre 2003;
-vu l'ordonnance sur les installations servant au tir hors du service, du 15 novembre 2004;
+vu l'ordonnance fédérale sur les installations servant au tir hors du service, du 15 novembre 2004;
 vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports sur les cours de tir, du 11 décembre 2003;
 vu l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports sur l'organisation et les tâches des commissions de tir, du 11 décembre 2003, (6)
 arrête :
@@ -134,7 +134,7 @@ b) la conclusion des contrats de servitude nécessaires et leur inscription au r
 c) la construction et l’entretien des installations proprement dites, qui comprennent :
 1° le stand de tir avec l’espace réservé au tir, la possibilité de nettoyer les armes, le bureau, les installations sanitaires et le magasin de munitions,
 2° les installations électriques, le cas échéant les liaisons avec la ciblerie (sonnerie ou signaux lumineux),
-3° les mesures nécessaires de protection contre le bruit en vertu de l’ordonnance sur la protection contre le bruit, du 15 décembre 1986,
+3° les mesures nécessaires de protection contre le bruit en vertu de l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986,
 4° la ciblerie pour cibles mobiles ou électroniques avec toutes les installations annexes,
 5° les jeux de cadres et de cibles ou les cibles électroniques avec les installations de récupération des balles, (8)
 6° la butte et le parapet devant les cibles avec la plaque blindée réglementaire,
@@ -164,8 +164,8 @@ Art. 17 Financement
 part qui leur incombe en vertu de la législation fédérale – mis à la charge de l'ensemble des communes du canton.(6)
 2 Les fonds ainsi recueillis sont affectés :
 a) au versement aux propriétaires de stands de la campagne genevoise, à l'exception de celui de Bernex, d'une indemnité pour l'entretien courant de leurs installations à 300, 50
-et 25 m, calculée au prorata du nombre des tireurs astreints les ayant effectivement mises à contribution pour l'accomplissement de leurs tirs obligatoires de l'année précédente.
-Cette indemnité est fixée à 8 F par tireur (0,40 F par coup pour 20 coups);(8)
+et 25 m, calculée au prorata du nombre de tireurs astreints les ayant effectivement mises à contribution pour l'accomplissement de leurs tirs obligatoires de l'année précédente.
+Cette indemnité est fixée à 13 F par tireur (0,65 F par coup pour 20 coups); (11)
 b) à la constitution d'une provision permettant de subventionner les réalisations des propriétaires de stands (hormis celui de Bernex) contraints d'adapter leurs installations à 300,
 50 et 25 m aux impératifs de l'évolution technologique ou de la protection de l'environnement;(8)
 c) à la couverture de la part incombant aux communes des travaux d’amélioration et d’entretien du stand cantonal de Bernex. (6)
@@ -250,9 +250,11 @@ Entrée en vigueur
 
 18.05.2010
 01.01.2011
+16.03.2011
 
 18.05.2010
 01.01.2011
+24.03.2011
 
 Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
@@ -268,3 +270,4 @@ n.t. : 14/2c 5°, 17/2a, 17/2b, 18/2b 2°, 19;
 a. : 1/3
 9. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 11/2, 22/2)
 10. n.t. : rectification selon 7C/1, B 2 05 (8/3)
+11. n.t. :17/2a
