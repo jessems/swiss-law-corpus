@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2011-03-10"
-source: "https://www.lexfind.ch/tolv/171019/fr"
+version: "2011-03-24"
+source: "https://www.lexfind.ch/tolv/171020/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -132,6 +132,11 @@ Art. 11C(22) Rémunération complémentaire
 En application de l'article 9, alinéa 2, de la loi, le chef du département, agissant d'entente avec l'office du personnel, ou le conseil d'administration de l'établissement, peut allouer à des
 membres du personnel chargés, pour une période déterminée, de tâches supplémentaires ou exceptionnelles clairement identifiées une indemnité spéciale destinée à compenser le
 surcroît de temps et d'efforts consacrés à ces activités. Cette indemnité exclut la prise en considération d'heures supplémentaires ou toute autre forme de compensation.
+Art. 11D(32)Indemnités pour service de nuit, le samedi, le dimanche
+et les jours fériés
+1 Le travail accompli le samedi, le dimanche, les jours fériés ou la nuit, c'est‑à-dire entre 19 h et 6 h, en référence à l'article 7, alinéa 4, du règlement d'application de la loi générale
+relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999, donne droit à des indemnités.
+2 Le montant de ces indemnités est fixé à 7,55 F (valeur 2011) par heure.
 Art. 12(11) Remplacement dans une fonction supérieure
 1 Le titulaire qui est occupé dans une fonction supérieure à la sienne a droit à une indemnité lorsque le remplacement est d’une durée supérieure à 30 jours de travail par année civile.
 L’indemnité n’est pas due si l’activité exercée dans la fonction supérieure rentre dans le cadre des obligations de service du titulaire. Ne sont prises en considération que les périodes
@@ -172,12 +177,12 @@ b) au père ou à la mère lorsque :
 soit âgé de moins de 10 ans. Le versement de l’allocation d’accueil est soumis aux mêmes conditions que le versement de l’allocation à la naissance.(25)
 Art. 13F(23) Prestations aux survivants
 L’allocation globale visée à l’article 22 de la loi, qui correspond à 3/13 du montant du salaire annuel, n’est pas soumise à la retenue AVS.
+
 Art. 13G(24) Indemnité prévue à l’article 23A de la loi
 La liste des fonctions concernées est énoncée à l’annexe du présent règlement.
 Art. 14 Clause abrogatoire
 1 Le règlement concernant la classification des fonctions exercées dans l’administration cantonale, du 23 octobre 1964, est abrogé.
 2 Le règlement d’exécution de la loi accordant diverses prestations aux magistrats, au personnel de l’Etat ainsi qu’au personnel des établissements hospitaliers, du 6 juin 1977, est
-
 abrogé.(1)
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1980.
@@ -318,11 +323,7 @@ Département des finances
 4.5
 4.6
 4.7
-
 4.8
-4.9
-4.10
-4.11
 
 32
 
@@ -358,11 +359,33 @@ Administration fiscale cantonale
 
 Directeur général adjoint – AFC
 
+30(31)
+
 DGFE – Direction du budget
 
 Directeur du budget de l'Etat – DGFE
 
 27(31)
+
+27
+27
+28
+
+4.9
+4.10
+4.11
+4.12
+4.13
+4.14
+4.15
+4.16
+4.17
+4.18
+4.19
+4.20
+4.21
+4.22
+5.
 
 Office cantonal de la statistique
 
@@ -381,25 +404,6 @@ Administration fiscale cantonale
 Directeur général – AFC
 
 32(31)
-
-27
-27
-28
-
-30(31)
-
-4.12
-4.13
-4.14
-4.15
-4.16
-4.17
-4.18
-4.19
-4.20
-4.21
-4.22
-5.
 
 DGFE – Trésorerie générale
 
@@ -484,12 +488,6 @@ Département de l'instruction publique, de la culture et du sport (28)
 5.13
 5.14
 5.15
-5.16
-5.17
-5.18
-
-5.19
-6.
 
 Secrétariat général – DIP
 
@@ -552,7 +550,11 @@ Secrétariat général du DIP
 
 Directeur logistique
 
-Direction générale de l'enseignement primaire
+5.16 Direction générale de l'enseignement primaire
+5.17
+5.18
+5.19
+6.
 
 Directrice générale ordre d’enseignement
 
@@ -586,7 +588,6 @@ Secrétaire adjoint 3
 30(26)
 27
 27
-
 27(29)
 
 Département de la sécurité, de la police et de l’environnement (28)
@@ -598,10 +599,6 @@ Département de la sécurité, de la police et de l’environnement (28)
 6.6
 6.7
 6.8
-6.9
-
-6.10
-6.11
 
 32
 
@@ -647,6 +644,25 @@ Directeur des systèmes d'information – DSPE
 
 27(28)
 
+33
+27
+
+6.9
+6.10
+6.11
+6.12
+6.13
+6.14
+6.15
+6.16
+6.17
+6.18
+6.19
+6.20
+6.21
+6.22
+7.
+
 Corps de police
 
 Chef de la police de sécurité internationale – PSI
@@ -664,22 +680,6 @@ Gendarmerie
 Commandant remplaçant
 
 27(28)
-
-33
-27
-
-6.12
-6.13
-6.14
-6.15
-6.16
-6.17
-6.18
-6.19
-6.20
-6.21
-6.22
-7.
 
 Police judiciaire
 
@@ -920,11 +920,6 @@ Directeur
 Département de l’intérieur et de la mobilité (28)
 8.1
 8.2
-8.3
-8.4
-8.5
-
-32
 
 Secrétariat général – DIM
 
@@ -934,7 +929,21 @@ Mobilité
 
 Directeur général de la mobilité
 
+32
 30(28)
+
+8.3
+8.4
+8.5
+8.6
+8.7
+8.8
+8.9
+8.10
+8.11
+8.12
+8.13
+9.
 
 Mobilité
 
@@ -953,16 +962,6 @@ Intérieur
 Directeur général de l’intérieur
 
 29(28)
-
-8.6
-8.7
-8.8
-8.9
-8.10
-8.11
-8.12
-8.13
-9.
 
 SG – Service des finances
 
@@ -1014,7 +1013,6 @@ Directeur de la sécurité civile
 
 Département de la solidarité et de l’emploi
 9.1
-
 9.2
 9.3
 9.4
@@ -1023,6 +1021,7 @@ Département de la solidarité et de l’emploi
 9.7
 9.8
 9.9
+
 9.10
 9.11
 10.
@@ -1045,10 +1044,6 @@ Département de la solidarité et de l’emploi
 11.2
 11.3
 11.4
-11.5
-11.6
-11.7
-12.
 
 Secrétariat général – DSE
 
@@ -1095,7 +1090,6 @@ Secrétariat général
 Directeur des systèmes d'information
 
 32
-
 27
 28(26)
 27
@@ -1205,24 +1199,6 @@ Directeur financier Université
 
 28(27)
 
-Université
-
-Directeur de la promotion et de la communication de l'université
-
-27(27)
-
-Université
-
-Directeur des affaires juridiques université
-
-27(29)
-
-Université
-
-Directeur de la division des étudiants et de la formation
-
-28(31)
-
 31
 29
 28
@@ -1231,10 +1207,14 @@ Directeur de la division des étudiants et de la formation
 
 Université
 
-HES
-
 27
 
+11.5
+
+11.6
+
+11.7
+12.
 12.1
 12.2
 12.3
@@ -1278,12 +1258,25 @@ HES
 17.16
 17.17
 17.18
-17.19
-17.20
-17.21
-17.22
-17.23
 
+Université
+
+Directeur de la promotion et de la communication de l'université
+
+Université
+
+Directeur des affaires juridiques université
+
+Université
+
+Directeur de la division des étudiants et de la formation
+
+27(27)
+27(29)
+
+28(31)
+
+HES
 Haute école spécialisée
 
 Directeur général ordre enseignement
@@ -1469,26 +1462,6 @@ DRH – Médecine d'entreprise
 
 Chef de service santé du personnel
 
-DRH – gestion centre de formation
-
-Directeur centre de formation
-
-DIG – Direction DIG
-
-Directeur adjoint DIG
-
-DLS – Administration service pharmacie
-
-Pharmacien chef
-
-ME – Service d'angiologie et d'hémostase non-conso
-
-Médecin chef de service
-
-CH – Clinique d'orthopédie n-c
-
-Médecin chef de service
-
 32
 28
 27
@@ -1507,12 +1480,12 @@ Médecin chef de service
 27
 27
 28
-30
-27
-28
-28
-28
 
+17.19
+17.20
+17.21
+17.22
+17.23
 17.24
 17.25
 17.26
@@ -1546,6 +1519,34 @@ Médecin chef de service
 17.54
 17.55
 17.56
+17.57
+17.58
+17.59
+17.60
+17.61
+17.62
+17.63
+17.64
+
+DRH – gestion centre de formation
+
+Directeur centre de formation
+
+DIG – Direction DIG
+
+Directeur adjoint DIG
+
+DLS – Administration service pharmacie
+
+Pharmacien chef
+
+ME – Service d'angiologie et d'hémostase non-conso
+
+Médecin chef de service
+
+CH – Clinique d'orthopédie n-c
+
+Médecin chef de service
 
 AP – Service d'anesthésiologie « AR »
 
@@ -1711,83 +1712,57 @@ CH – Unité de transplantation n-c
 
 Médecin adjoint agrégé
 
-CH – Gestion service de chirurgie maxillo-faciale
+30
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+28
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
 
-Médecin adjoint agrégé
-
-MGL – Laboratoire central de bactériologie
-
-Médecin adjoint agrégé resp. d’unité
-
-MGL – Dermatologie – « INV »
-
-Médecin chef de service
-
-MGL – Spc-unité de pathologie gastro-entérologie
-
-Médecin chef de service
-
-17.57
-
-17.58
-17.59
-17.60
-17.61
-17.62
-17.63
-17.64
 17.65
 17.66
 17.67
 17.68
-
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-28
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-
 17.69
 17.70
 17.71
@@ -1830,10 +1805,22 @@ Médecin chef de service
 17.108
 17.109
 17.110
-17.111
-17.112
-17.113
-17.114
+
+CH – Gestion service de chirurgie maxillo-faciale
+
+Médecin adjoint agrégé
+
+MGL – Laboratoire central de bactériologie
+
+Médecin adjoint agrégé resp. d’unité
+
+MGL – Dermatologie – « INV »
+
+Médecin chef de service
+
+MGL – Spc-unité de pathologie gastro-entérologie
+
+Médecin chef de service
 
 MGL – Laboratoire d'hématologie spéciale
 
@@ -2003,6 +1990,55 @@ GO – Service d'obstétrique NC
 
 Médecin chef de service
 
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+
+17.111
+
 GO – Service de gynécologie NC
 
 Médecin adjoint agrégé resp. d’unité
@@ -2018,100 +2054,6 @@ Médecin adjoint agrégé resp. d’unité
 GO – Service d'obstétrique NC
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-
-17.115
-17.116
-17.117
-17.118
-17.119
-17.120
-17.121
-17.122
-17.123
-17.124
-17.125
-17.126
-17.127
-17.128
-17.129
-17.130
-17.131
-17.132
-17.133
-17.134
-17.135
-17.136
-17.137
-17.138
-17.139
-17.140
-17.141
-17.142
-17.143
-17.144
-17.145
-17.146
-17.147
-17.148
-17.149
-17.150
-17.151
-17.152
-17.153
-17.154
-17.155
-17.156
-17.157
-17.158
-17.159
-17.160
 
 GO – Service d'obstétrique NC
 
@@ -2145,9 +2087,55 @@ RA – Radiologie générale et oncologique
 
 Médecin adjoint agrégé resp. d’unité
 
-RA – Radiologie générale et oncologique
+17.123 RA – Radiologie générale et oncologique
 
 Médecin adjoint agrégé resp. d’unité
+
+17.112
+17.113
+17.114
+17.115
+17.116
+17.117
+17.118
+17.119
+17.120
+17.121
+17.122
+
+17.124
+17.125
+17.126
+17.127
+17.128
+17.129
+17.130
+17.131
+17.132
+17.133
+17.134
+17.135
+17.136
+17.137
+17.138
+17.139
+17.140
+17.141
+17.142
+17.143
+17.144
+17.145
+17.146
+17.147
+17.148
+17.149
+17.150
+17.151
+17.152
+17.153
+17.154
+17.155
+17.156
 
 RA – Radio-pédiatrie
 
@@ -2281,22 +2269,10 @@ ME – Service d'oncologie
 
 Médecin adjoint agrégé
 
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
-ME – Service de rhumatologie
-
-Médecin adjoint agrégé
-
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
-ME – Service de gastro-entérologie et d'hépatologie
-
-Médecin adjoint agrégé
-
+28
+28
+28
+27
 27
 27
 28
@@ -2335,15 +2311,15 @@ Médecin adjoint agrégé
 28
 28
 28
-27
-27
-27
-27
 27
 27
 27
 27
 
+17.157
+17.158
+17.159
+17.160
 17.161
 17.162
 17.163
@@ -2386,12 +2362,22 @@ Médecin adjoint agrégé
 17.200
 17.201
 17.202
-17.203
-17.204
-17.205
-17.206
 
-27
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
+
+ME – Service de rhumatologie
+
+Médecin adjoint agrégé
+
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
+
+ME – Service de gastro-entérologie et d'hépatologie
+
+Médecin adjoint agrégé
 
 ME – Service de rhumatologie
 
@@ -2561,26 +2547,11 @@ PS – Gestion secteur Servette
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
 
-PS – Programme bipolaire
-
-Médecin adjoint agrégé
-
-PS – Unité de psychopathologie morphologique
-
-Médecin adjoint agrégé
-
-APSI – Service des soins intensifs
-
-Médecin adjoint agrégé
-
-27(27)
-
-NEUCLI – ORL
-
-Médecin adjoint agrégé
-
-27(27)
-
+27
+27
+27
+27
+27
 27
 27
 27
@@ -2618,13 +2589,15 @@ Médecin adjoint agrégé
 28
 28
 28
-27
-27
 27
 27
 27
 27
 
+17.203
+17.204
+17.205
+17.206
 17.207
 17.208
 17.209
@@ -2645,6 +2618,28 @@ Médecin adjoint agrégé
 22.
 22.1
 
+27
+
+PS – Programme bipolaire
+
+Médecin adjoint agrégé
+
+PS – Unité de psychopathologie morphologique
+
+Médecin adjoint agrégé
+
+APSI – Service des soins intensifs
+
+Médecin adjoint agrégé
+
+27(27)
+
+NEUCLI – ORL
+
+Médecin adjoint agrégé
+
+27(27)
+
 DRG – Service de médecine palliative
 
 Médecin adjoint agrégé
@@ -2662,6 +2657,8 @@ RA – Radiologie générale et oncologique
 Médecin adjoint responsable d'unité
 
 27(27)
+
+27
 
 Clinique de Joli-Mont
 Médical
@@ -2826,6 +2823,10 @@ vigueur
 31.08.2010
 10.03.2011
 
+16.03.2011
+
+24.03.2011
+
 Modifications et commentaire :
 1. n. : 13A-13F, 14/2;
 n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
@@ -2874,3 +2875,4 @@ n.t. : annexe (3.1, 3.4, 4.16, 5.3, 5.6, 5.10, 6.6, 6.19, 6.20, 6.21, 6.22, 8.13
 a. : annexe (3.8, 4.5 ( d. : 4.6-4.13 >>
 4.5-4.12), 4.14 (d. : 4.15-4.23 >>
 4.13-4.21), 10.5-10.6 (d. : 10.7-10.16 >> 10.5-10.14), 14.2)
+32. n. : 11D
