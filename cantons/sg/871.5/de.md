@@ -3,17 +3,15 @@ jurisdiction: "SG"
 number: "871.5"
 title: "Vollzugsverordnung zum eidgenössischen Elektrizitätsgesetz"
 lang: "de"
-version: "2001-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/871.5/versions/509/show_as_json"
+version: "2011-03-27"
+source: "https://www.lexfind.ch/tolv/75593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15059"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-871.5
+Vollzugsverordnungzum eidgenössischen Elektrizitätsgesetz
 
-Vollzugsverordnung<br>zum eidgenössischen Elektrizitätsgesetz
-
-vom 06.09.1966 (Stand 27.03.2001)
+vom 6. September 1966 (Stand 27. März 2001)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -27,31 +25,29 @@ als Verordnung:[^3]
 
 <sup>1</sup> Zuständige Stelle im Sinne von Art. 32 Abs. 1 des eidgenössischen Elektrizitätsgesetzes[^4], der erhebliche Personenschäden und erhebliche Beschädigungen von Sachen Dritter zu melden sind, ist die Staatsanwaltschaft.
 
-###### Art. 2\* …
+###### Art. 2\*…
 
-###### Art. 3 [^5]
+###### Art. 3[^5]
 
 ###### Art. 4
 
 <sup>1</sup> Diese Verordnung wird ab 1. Januar 1967 angewendet.
 
-nGS 36–59
-
-# \* Änderungstabelle - Nach Bestimmung
+\* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 36–59 | 06.09.1966 | 01.01.1967 |
-| Art. 1 | geändert | 36–58 | 27.03.2001 | *keine Angabe* |
-| Art. 2 | aufgehoben | 36–23 | 05.12.2000 | *keine Angabe* |
+| Art. 1 | geändert | 36–58 | 27.03.2001 | keine Angabe |
+| Art. 2 | aufgehoben | 36–23 | 05.12.2000 | keine Angabe |
 
-# \* Änderungstabelle - Nach Erlassdatum
+\* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 06.09.1966 | 01.01.1967 | Erlass | Grunderlass | 36–59 |
-| 05.12.2000 | *keine Angabe* | Art. 2 | aufgehoben | 36–23 |
-| 27.03.2001 | *keine Angabe* | Art. 1 | geändert | 36–58 |
+| 05.12.2000 | keine Angabe | Art. 2 | aufgehoben | 36–23 |
+| 27.03.2001 | keine Angabe | Art. 1 | geändert | 36–58 |
 
 [^1]: SR 734.0.
 [^2]: sGS 961.1(aufgehoben).
