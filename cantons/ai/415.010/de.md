@@ -3,16 +3,16 @@ jurisdiction: "AI"
 number: "415.010"
 title: "Sportverordnung"
 lang: "de"
-version: "2006-10-23"
-source: "https://www.lexfind.ch/tolv/187634/de"
+version: "2011-03-28"
+source: "https://www.lexfind.ch/tolv/5190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1398"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – März 2011
 1
 
-492
+415.010
 
 Sportverordnung
 (SportV)
@@ -24,74 +24,79 @@ beschliesst:
 
 A. Sportförderung
 
-Art. 1
-Der freiwillige Sportunterricht soll möglichst viele Menschen zu sportlicher Betätigung anregen, Freude am Sporttreiben wecken, in selbstgewählten Sportarten anleiten, ausbilden, erziehen und langfristig motivieren.
+Art. 13
+Art. 24
+Der Kanton kann die sportliche Betätigung der Jugendlichen ab dem 5. bis zum 20.
+Altersjahr fördern und unterstützen, soweit diese Aufgabe nicht durch die Sportförderung des Bundes wahrgenommen wird.
 
-Grundsatz
-
-Art. 2
-Der Kanton fördert und unterstützt die sportliche Betätigung der Jugend ab dem
-7. bis zum 20. Altersjahr, soweit diese Aufgabe nicht durch die Sportförderung des
-Bundes wahrgenommen wird. Alle vom Bund im Rahmen von Jugend + Sport (J+S)
-ausgeschlossenen Sportarten werden vom Kanton weder gefördert noch unterstützt.
-
-Kantonaler
 Jugendsport
 
-Art. 33
+Art. 35
+1
+
 Das Erziehungsdepartement (nachfolgend Departement genannt) sorgt für die
-Durchführung von Anlässen und Veranstaltungen im Rahmen von J + S; es organisiert und unterstützt die Aus- und Fortbildung der Leiter* in Zusammenarbeit mit den
-zuständigen Bundesstellen, Verbänden und Vereinen.
+Durchführung von Anlässen und Veranstaltungen im Rahmen von J + S.
 
-Aufgaben des
-Erziehungsdepartements
+Jugend- und
+Sport-Anlässe
 
+2
+
+Es organisiert und unterstützt die Aus- und Fortbildung der Leiter* in Zusammenarbeit mit der zuständigen Bundesstelle.
 Art. 4
 1
 
 Der Kanton fördert im Erwachsenen- und Seniorensport vor allem die Aus- und
 Fortbildung der Leiter. Eine Zusammenarbeit mit Verbänden, Vereinen und speziellen Organisationen soll angestrebt werden.
+2
 
-1 Mit Revision vom 23. Oktober 2006.
+Mit Aufbau- und Schulungsprogrammen sowie Aktionen soll ein gezielter, dem Alter entsprechender Sportunterricht angeboten werden.
+3
+
+Trägerorganisationen sind Verbände, Vereine oder spezielle Gruppen.
+
+1 Mit Revision vom 23. Oktober 2006 und 28. März 2011.
 2 Ingress abgeändert durch GrRB vom 23. Oktober 2006.
-3 Marginalie abgeändert, bisheriger Abs. 1 und Absatzzahl 2 aufgehoben und bisheriger Abs. 2 abgeändert durch GrRB vom 23. Oktober 2006.
+3 Aufgehoben durch GrRB vom 28. März 2011.
+4 Abgeändert durch GrRB vom 28. März 2011.
+5 Abgeändert durch GrRB vom 23. Oktober 2006 und 28. März 2011.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Sport für
 Erwachsene und
 Senioren
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – März 2011
 
-492
-
-2
+415.010
 
 2
 
-Mit Aufbau- und Schulungsprogrammen sowie Aktionen soll ein gezielter, dem Alter
-entsprechender Sportunterricht angeboten werden.
-3
-
-Trägerorganisationen sind Verbände, Vereine oder spezielle Gruppen.
-Art. 5
-
+Art. 51
 Sporttätigkeiten
 
-Der freiwillige Sportunterricht erfolgt in Form von aufgeteilten Sportkursen, Sportlagern, kantonalen Anlässen sowie Anlässen mit innovativem Charakter zur Einführung und zum Kennenlernen neuer Sportformen und Sportarten.
+1
+
+Der Kanton kann Sporttätigkeiten in Form von Sportkursen, Sportlagern, kantonalen Einzelanlässen sowie Anlässen mit innovativem Charakter fördern.
+2
+
+Einzelanlässe sind jährlich einmalig stattfindende Veranstaltungen von Verbänden,
+Vereinen und Organisationen, welche für Jugendliche zugänglich sind.
+3
+
+Anlässe mit innovativem Charakter sind Veranstaltungen von Verbänden, Vereinen
+und Organisationen, welche zum Kennenlernen einer Sportart dienen und für Jugendliche zugänglich sind.
 B. Anerkennung, Betreuung und Aufsicht
 
-Art. 6
+Art. 62
 Leiteranerkennung
 
-Sporttätigkeit und Sportangebote stehen unter der Leitung von kantonal anerkannten Leitern. Die Standeskommission legt die Voraussetzungen für die kantonale
-Anerkennung fest.
+Sporttätigkeiten und Sportangebote stehen unter der Führung von Leitern, die über
+eine Anerkennung von J+S, J+S-Kids, Erwachsenensport Schweiz oder einem nationalen Sportverband verfügen.
 Art. 7
 
-Betreuung
+Betreuung und
 Aufsicht
-
-und
 
 1
 
@@ -126,11 +131,13 @@ Der Kanton stellt dieses Material den genannten Organisationen zur Verfügung.
 
 Materialbeschaffungen von Verbänden, Vereinen und Organisationen können vom
 Kanton unterstützt werden.
+1 Abgeändert durch GrRB vom 28. März 2011.
+2 Abgeändert durch GrRB vom 28. März 2011.
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – März 2011
 3
 
-492
+415.010
 
 Art. 91
 1
@@ -146,78 +153,64 @@ Sportanlagen
 An Sportanlagen bzw. Teile von Sportanlagen, die nicht schulischen Zwecken dienen, kann der Kanton Beiträge leisten, wenn diese Anlagen oder Anlagenteile ein
 wesentliches öffentliches Bedürfnis abdecken und der Öffentlichkeit zugänglich
 sind.
-Art. 10
-Der Kanton unterstützt in Zusammenarbeit mit den zuständigen Bundesstellen die
+Art. 102
+Der Kanton unterstützt in Zusammenarbeit mit der zuständigen Bundesstelle die
 Aus- und Fortbildung der Leiter.
 
 Beiträge an die
 Ausbildung
 
-Art. 11
+Art. 113
+Der Kanton kann Sporttätigkeiten nach Art. 5 mit Beiträgen fördern, administrative
+Unterstützung leisten oder Sporttätigkeiten selber organisieren.
+Art. 124
 1
 
-Der Kanton unterstützt Einzelanlässe und Anlässe mit innovativem Charakter.
+Die Standeskommission legt die Regeln für die finanzielle Unterstützung fest.
 
 2
 
-Einzelanlässe sind jährlich einmalig stattfindende Veranstaltungen von Verbänden,
-Vereinen und Organisationen, welche für die Schüler zugänglich sind.
+An Sportvereine, Sportverbände und Leiter im Erwachsenen- und Seniorensport
+werden keine finanziellen Unterstützungen ausgerichtet
 
 Unterstützung
-von Veranstaltungen
+von Sporttätigkeiten
+Finanzielle Unterstützung
 
-3
-
-Anlässe mit innovativem Charakter sind Veranstaltungen von Verbänden und Vereinen, welche zum Kennenlernen einer Sportart dienen und für Schüler zugänglich
-sind.
-4
-
-Die Entschädigungsansätze legt die Standeskommission fest.
-Art. 122
-
-1
-
-Die Entschädigung an Betreuer sowie Leiter richtet sich
-a) für J + S nach den von den zuständigen Bundesinstitutionen festgelegten Entschädigungsansätzen;
-b) für den kantonalen Jugendsport nach den von der Standeskommission festgesetzten Entschädigungsansätzen.
-
-Entschädigungen
-
-2
-
-An Leiter im Erwachsenen- und Seniorensport werden keine Entschädigungen
-ausgerichtet.
 D. Organisation
 
-Art. 13
+Art. 135
 1
 
-Die Standeskommission legt die Organisation der kantonalen Sportförderung fest.
-
+Die Standeskommission bestimmt die Organisation der kantonalen Sportförderung.
+Sie wählt insbesondere eine das Departement beratende Kommission, in welcher
+namentlich Vertreter appenzellischer Sportvereine und des Schulsportes vertreten
+sein sollen.
 2
 
-Sie wählt insbesondere eine das Departement beratende Kommission, in welcher
-namentlich Vertreter der Dachorganisation appenzellischer Sportvereine und des
-Schulsportes vertreten sein sollen.
+Sie erlässt zur Verordnung die erforderlichen Ausführungsbestimmungen.
 
-1 Abs. 1 abgeändert durch GrRB vom 23. Oktober 2006.
-2 Abs. 1 lit. a abgeändert durch GrRB vom 23. Oktober 2006.
+1 Abgeändert (Abs. 1) durch GrRB vom 23. Oktober 2006.
+2 Abgeändert durch GrRB vom 28. März 2011.
+3 Abgeändert durch GrRB vom 28. März 2011.
+4 Abgeändert durch GrRB vom 23. Oktober 2006 und 28. März 2011.
+5 Geändert durch GrRB vom 28. März 2011.
 
-Festlegung
+Aufgaben der
+Standeskommission
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+Gesetzessammlung Appenzell I. Rh. – März 2011
 
-492
+415.010
 
 4
 
-E. Schlussbestimmung1
+E. Schlussbestimmung
 
-Art. 142
+Art. 141
 Art. 15
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat in Kraft.
 
-1 Titel abgeändert durch GrRB vom 23. Oktober 2006.
-2 Aufgehoben durch GrRB vom 23. Oktober 2006.
+1 Aufgehoben durch GrRB vom 23. Oktober 2006.
