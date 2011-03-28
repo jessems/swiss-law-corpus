@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/169861/fr"
+version: "2011-03-29"
+source: "https://www.lexfind.ch/tolv/169863/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -20,9 +20,9 @@ du 15 octobre 1982 (a)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi fédérale sur les droits politiques, du 17 décembre 1976;
-vu l’ordonnance sur les droits politiques, du 24 mai 1978;
+vu l’ordonnance fédérale sur les droits politiques, du 24 mai 1978;
 vu la loi fédérale sur les droits politiques des Suisses de l’étranger, du 19 décembre 1975;
-vu l'ordonnance sur les droits politiques des Suisses de l'étranger, du 16 octobre 1991; (29)
+vu l'ordonnance fédérale sur les droits politiques des Suisses de l'étranger, du 16 octobre 1991; (29)
 vu la constitution de la République et canton de Genève, du 24 mai 1847,
 décrète ce qui suit :
 
@@ -177,14 +177,28 @@ Art. 28(9) Publicité des signatures
 Les listes des signatures peuvent être consultées au service des votations et élections jusqu’à la clôture du scrutin.
 Art. 29(9) Vérification
 La chancellerie d'Etat vérifie si les prises de position et les listes de candidats remplissent les conditions légales.
-Art. 29A(19) Transparence
-1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections fédérales, cantonales ou municipales soumet chaque année ses comptes
-annuels à l’inspection cantonale des finances, avec la liste de ses donateurs.
-2 Les dons anonymes ou sous pseudonyme sont interdits.
-3 De même, tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou municipale dépose dans les 60 jours les comptes relatifs à l’opération de vote
-concernée, y compris la liste des donateurs, à l’inspection cantonale des finances.
-4 A défaut, la participation de l’Etat aux frais électoraux du parti politique, association ou groupement n’est pas versée.
-5 Les comptes déposés et les listes de donateurs sont consultables par toute personne exerçant ses droits politiques dans le canton.
+Art. 29A(45) Transparence
+Obligations en cas de dépôt de listes de candidats
+
+1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections cantonales ou municipales, dans les communes dépassant 10 000 habitants,
+soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10.
+2 A défaut, la prise en charge par l'Etat, au sens des articles 30 et 82, n’est pas versée.
+3 L’autorité compétente transmet un modèle de comptes qui est adressé, au début de chaque année, aux partis politiques, associations ou groupements concernés en leur rappelant
+leurs obligations et les délais à respecter.
+4 Les dons anonymes ou sous pseudonymes sont interdits. Ils doivent être remboursés ou versés par le parti politique, l’association ou le groupement concerné à une association ou
+une fondation d’utilité publique poursuivant un but caritatif.
+Obligations en cas de prise de position pour les votations
+
+5 Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l'autorité compétente les comptes relatifs à
+l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10.
+6 A défaut, la prise en charge par l'Etat des frais du parti politique, association ou groupement, relatifs à la votation, au sens de l’article 30, n’est pas versée.
+7 L’autorité compétente transmet un modèle de comptes qui est adressé aux groupements concernés en leur rappelant leurs obligations et les délais à respecter.
+Vérification et consultation publique
+
+8 Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute personne domiciliée ou exerçant ses droits politiques dans le canton.
+9 Ils sont vérifiés systématiquement par un organe de contrôle indépendant choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente.
+L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire des comptes du parti, de l’association ou du groupement.
+10 Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
 
 Chapitre VI Affichage et propagande
 Art. 30 Emplacements d’affichage en votation
@@ -244,6 +258,7 @@ Art. 38 Inscription volontaire
 Tout électeur de l’arrondissement électoral, sous réserve de l’article 39 de la loi, peut demander à la présidence son inscription comme juré avant l’ouverture du scrutin. Les inscriptions
 sont toutefois limitées à la moitié du nombre des jurés convoqués régulièrement chaque jour.
 Art. 39(38) Incompatibilité
+
 Les citoyens candidats à une élection et les membres de la commission électorale centrale ne peuvent exercer la fonction de président, vice-président, secrétaire ou juré électoral.
 Art. 40(9) Présidence
 1 La présidence est composée du président et du vice-président. Elle peut s’adjoindre un ou deux secrétaires selon l’importance du local de vote et, en cas de besoin, un ou deux jurés.
@@ -252,7 +267,6 @@ Art. 41(9) Compétences de la présidence
 1 La présidence est responsable de la régularité des opérations électorales. A cette fin, elle assume les tâches suivantes :
 a) veiller à ce que tous les bulletins prévus pour la votation ou l’élection se trouvent à disposition dans le local de vote et placés dans chaque isoloir;
 b) assurer la police du local de vote;
-
 c) enregistrer les réclamations des électeurs et, sauf dispositions contraires, se prononcer sur la validité des bulletins;
 d) organiser le dépouillement des bulletins et la récapitulation des votes.
 2 Les décisions de la présidence sont prises à la majorité des membres présents. En cas d’égalité de voix, celle du président est prépondérante.
@@ -324,6 +338,7 @@ Art. 54(20) Elections
 et une notice explicative.
 3 Les électeurs reçoivent de leur commune, au plus tôt quinze jours avant le jour des élections communales (Conseil municipal, Conseil administratif, maires et adjoints) mais au plus
 tard dix jours avant cette date, les bulletins électoraux et une notice explicative.
+
 4 Pour l’élection au Grand Conseil, au Conseil d’Etat et aux Conseils administratifs des communes de plus de 10 000 habitants, les liens d’intérêts décrits à l’article 24, alinéa 4, sont
 publiés à 2 reprises dans la Feuille d’avis officielle, la dernière fois au plus tard 2 semaines avant les élections.(23)
 
@@ -414,7 +429,6 @@ Art. 66(38) Opérations de dépouillement dans les locaux de vote
 3 Le service des votations et élections peut nommer un délégué pour assister la présidence.
 4 La procédure du dépouillement est fixée dans le règlement.
 Art. 67 Dépouillement centralisé
-
 1 Le dépouillement peut se faire de manière centralisée.
 2 La chancellerie d’Etat convoque les jurés chargés de ce dépouillement.
 Dépouillement des votes par correspondance et électroniques
@@ -485,6 +499,7 @@ a) à l'expiration d'un délai de 50 jours à compter de la validation d'une op�
 b) le cas échéant :
 1° après le prononcé des autorités de recours,
 2° après l'achèvement des travaux de statistique qui peuvent être ordonnés. (38)
+
 2 Cette destruction fait l’objet d’un procès-verbal.
 
 Chapitre XIV Frais électoraux
@@ -492,7 +507,6 @@ Art. 80(9) Frais relatifs aux locaux de vote
 1 Les frais d’aménagement des locaux et l’entretien du matériel de vote sont à la charge des communes.
 2 La fourniture des urnes et des isoloirs est assurée par le service des votations et élections; le paiement en incombe à l’Etat et aux communes par moitié chacun.
 Art. 81 Frais d’impression des bulletins
-
 1 Pour les votations fédérales et cantonales, les frais d’impression des bulletins sont à la charge de l’Etat.
 Votations
 
@@ -511,6 +525,13 @@ avant l’élection, le parti politique, l’association ou le groupement auquel
 Art. 83(9) Propagande communale
 1 Les communes ne sont pas autorisées à faire de la propagande électorale, ni à supporter les frais de celle des partis politiques, autres associations ou groupements.
 2 Elles peuvent en revanche organiser des débats contradictoires ou y participer.
+
+Chapitre XV(45) Partis politiques
+Art. 83A(45) Principes
+Les partis politiques sont reconnus d’utilité publique.
+Art. 83B(45) Obligations
+1 Les partis politiques représentés au Grand Conseil sont tenus de se conformer aux exigences de transparence de l’article 29A.
+2 A défaut, les montants prévus à l’alinéa 5 de l’article 47 de la loi portant règlement du Grand Conseil ne sont pas versés ou doivent être remboursés.
 
 Titre II Votations et élections
 Chapitre I Votations
@@ -563,6 +584,7 @@ des votations et élections, avant la fermeture des bureaux :(16)
 a) pour un référendum cantonal, dans les 40 jours à dater de la publication officielle de la loi;
 b) pour un référendum municipal, dans les délais fixés par la constitution;
 c) pour une initiative cantonale, dans les 4 mois à dater de la publication de son texte dans la Feuille d’avis officielle;
+
 d) pour une initiative municipale, dans les 2 mois à dater de l’approbation donnée conformément à l’article 86, alinéa 1, lettre c.
 2 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable.
 Art. 90 Nullité
@@ -579,7 +601,6 @@ c) dont la signature a été obtenue en contravention de l’article 183, lettre
 récolte des signatures du référendum ou de l’initiative.(39)
 Art. 92 Fin du contrôle
 1 Le contrôle est arrêté lorsque le nombre de signatures reconnues valables atteint le chiffre exigé par la constitution pour le dépôt d’un référendum ou d’une initiative.
-
 2 Le Conseil d’Etat constate par arrêté le résultat du contrôle prévu en cas de référendum ou d’initiative. Cet arrêté est publié dans la Feuille d’avis officielle. (9)
 Art. 93 Clause de retrait
 1 L’initiative peut être retirée en tout temps, mais au plus tard 30 jours après la publication ou l’affichage de la décision définitive du Grand Conseil ou du conseil municipal sur sa prise
@@ -646,6 +667,7 @@ Art. 105 Non-acceptation
 1 Les citoyens élus aux fonctions de conseiller administratif, de maire ou d’adjoint doivent faire connaître, dans les 8 jours qui suivent la date de la publication des résultats de l’élection,
 s’ils n’acceptent pas leur mandat.
 2 En cas de non-acceptation, il est procédé à une élection complémentaire.
+
 Art. 106 Incompatibilité pour cause de parenté
 1 Ne peuvent être élus simultanément dans une même commune aux fonctions de conseiller administratif, de maire et d’adjoint : des conjoints, des partenaires enregistrés, des parents
 en ligne directe, des frères et des sœurs, ainsi que des alliés au premier degré.(37)
@@ -662,7 +684,6 @@ Art. 108 Choix des candidats
 1 Les conseillers municipaux doivent être choisis parmi les électeurs laïques de la commune.
 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles.
 3 Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils sont élus.
-
 Art. 109 Listes
 Les listes de candidats doivent porter les noms de 3 candidats au moins.
 Art. 110 Non-acceptation
@@ -724,6 +745,7 @@ employeurs et salariés étrangers ayant exercé pendant 10 ans au moins leur ac
 2 Sont également éligibles, les citoyens suisses liés par des rapports de droit public dans le canton, ou l’ayant été au cours des 12 mois précédant l’élection, âgés de 18 ans révolus,
 ainsi que les ressortissants étrangers ayant exercé pendant 10 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton en étant liés par
 des rapports de travail de droit public.
+
 3 Ne sont pas éligibles, les employeurs ou salariés qui ont subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, sont tombés en
 faillite ou ont fait l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur.
 Art. 122 (17) Mode d’élection
@@ -741,7 +763,6 @@ Art. 123 (17) Liste de candidats
 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins
 avant le jour du scrutin.
 3 Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.
-
 4 Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats
 (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
@@ -801,6 +822,7 @@ Art. 135 (17) Nouveau matériel de vote
 1 Les électeurs qui n’ont pas reçu leur matériel de vote ou qui n’étaient pas inscrits au rôle avant l’expédition du matériel et qui ont obtenu leur inscription conformément à l’article 132
 peuvent obtenir un nouveau matériel auprès de l’office jusqu’à la clôture du scrutin.
 2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office ou voter par correspondance.
+
 Art. 136 (17) Clôture du scrutin
 Les enveloppes de vote doivent parvenir au service des votations et élections avant 17 h le jour officiel du scrutin.
 Art. 137 (17) Dépouillement
@@ -817,7 +839,6 @@ Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant
 président ou le vice-président du groupe concerné en informe le Conseil d’Etat, lequel peut décider, après consultation des organisations professionnelles, de procéder à un scrutin
 complémentaire.
 Art. 140 (17) Fin de la fonction de prud’hommes
-
 1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire, du 26 septembre 2010 (44) :
 a) lorsque le titulaire employeur ou salarié :
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur,
@@ -878,6 +899,7 @@ Art. 159 Nombre électoral
 2 On appelle nombre électoral le nombre entier immédiatement supérieur au nombre ainsi obtenu.
 Art. 160 Première répartition
 Chaque liste admise à la répartition reçoit autant de sièges que le nombre électoral est contenu de fois dans le nombre de suffrages qu’elle a recueillis.
+
 Art. 161 Deuxième répartition
 1 Lorsque la répartition des suffrages ne permet pas d’attribuer tous les sièges à pourvoir, on divise le nombre de suffrages de chaque liste par le nombre de sièges qu’elle a déjà
 obtenus, augmenté d’une unité; le siège est attribué à la liste qui a ainsi obtenu le quotient le plus élevé. On procède de même tant qu’il reste des sièges disponibles.
@@ -953,6 +975,7 @@ Chapitre I Voies de recours
 Art. 179 Recours en matière fédérale
 Les recours contre les votations fédérales et l’élection au Conseil national sont régis par les dispositions de la loi fédérale sur les droits politiques.
 Art. 180 (43) Recours en matière cantonale et communale
+
 Le recours à la chambre administrative de la Cour de justice est ouvert contre les violations de la procédure des opérations électorales indépendamment de l'existence d'une décision.
 Art. 181 (38) Ouverture des urnes
 Si l'examen du recours nécessite l'ouverture des urnes, ou de l'urne électronique, il y est procédé, conformément à l'article 74, en présence des présidents et des vice-présidents
@@ -971,7 +994,6 @@ connaît la fausseté,
 4° valide sans droit un bulletin électronique, (38)
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
-
 b) (9)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
@@ -1179,6 +1201,8 @@ a. : 73/3
 42. n.t. : rectification selon 7C/1, B 2 05 (60/8, 72)
 43. n. : 119A; n.t. : 180
 44. n.t. : rectification selon 7C/1, B 2 05 (116/1, 117/1, 140/1 phr. 1)
+45. n. : chap. XV du titre I, 83A, 83B;
+n.t. : 29A
 
 17.11.2006
 
@@ -1204,6 +1228,7 @@ a. : 73/3
 31.08.2010
 26.09.2010
 01.01.2011
+27.01.2011
 
 26.01.2010
 18.05.2010
@@ -1211,6 +1236,7 @@ a. : 73/3
 31.08.2010
 01.01.2011
 01.01.2011
+29.03.2011
 
 a. approuvée par le Conseil fédéral
 le 17.03.1993
