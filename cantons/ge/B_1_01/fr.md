@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2011-01-18"
-source: "https://www.lexfind.ch/tolv/174668/fr"
+version: "2011-03-29"
+source: "https://www.lexfind.ch/tolv/174669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -382,9 +382,10 @@ d) une réunion des groupes par session du Grand Conseil. (19)
 2 En cas de suspension de séance plénière, le bureau décide si une indemnité est due pour chaque partie de la séance. (19)
 3 Il n’est pas attribué d’indemnité pour les séances de commission qui ont lieu entièrement pendant les séances du Grand Conseil.
 4 Chaque groupe, après en avoir fixé les modalités, peut demander au secrétariat général du Grand Conseil d'opérer une retenue sur les jetons de présence de ses députés. (76)
-5 En outre, chaque groupe reçoit, une fois par année, une somme comprenant :
-a) un montant égal pour tous les groupes;
-b) un montant fixe au prorata du nombre de députés du groupe.
+5 Une somme de 100 000 F est allouée chaque année aux partis politiques représentés au Grand Conseil; de même, ils reçoivent pour chaque député élu sur leur liste la somme
+annuelle de 7 000 F.(95)
+6 Les montants prévus à l’alinéa 5 sont indexés à chaque début de législature selon l’indice genevois des prix à la consommation, l’indice de base étant celui de l’année de l’entrée en
+vigueur de la présente loi.(95)
 Art. 48 Majoration
 1 Le jeton de présence est majoré de 50% pour :
 a) le député qui préside le Grand Conseil, une commission ou une sous-commission;
@@ -430,6 +431,7 @@ Art. 61 Renvoi devant les autorités judiciaires
 1 Le président peut ordonner, en outre, que les auteurs du trouble ou du tumulte soient mis en état d’arrestation pour être renvoyés devant les autorités judiciaires.
 2 Cette disposition s’applique aussi aux désordres commis aux abords de la salle des séances.
 Art. 62 Affichage
+
 Le présent chapitre doit être affiché à l’entrée des tribunes.
 
 Titre II Conseil d’Etat
@@ -509,8 +511,8 @@ En débat accéléré, seuls ont droit à la parole les rapporteurs, un représe
 Art. 72E (65) Procédure sans débat
 1 En procédure sans débat, il n'y a pas de droit à la parole
 2 Cette procédure ne peut être appliquée aux initiatives populaires, ni aux projets de loi.
-[Art. 73, 74] (65)
 
+[Art. 73, 74] (65)
 Art. 75(19)
 Art. 76(47)
 Art. 77(65)
@@ -583,8 +585,8 @@ séance.
 3 Si elle ne le fait pas, la séance est suspendue pour permettre l’exécution de cette décision.
 4 A cet effet, le président peut requérir la force publique.
 Art. 92 Exclusion durable
-L’exclusion peut en outre être prononcée par le bureau pour une ou plusieurs séances ultérieures.
 
+L’exclusion peut en outre être prononcée par le bureau pour une ou plusieurs séances ultérieures.
 Art. 93 Levée ou suspension de la séance
 1 Le président peut, de son propre chef, lever ou suspendre la séance, notamment en cas de troubles graves apportés aux délibérations du Grand Conseil. Dans ce cas, il indique à
 l’assemblée la date et l’heure auxquelles il se propose de convoquer la prochaine séance.
@@ -677,9 +679,9 @@ Art. 98 Regroupement
 
 Chapitre III Procès-verbal
 Art. 99 Rédaction et contenu
+
 1 Le procès-verbal des séances du Grand Conseil est rédigé par le sautier.
 2 Il contient :
-
 a) l’énoncé des décisions;
 b) le nombre des voix pour et contre la proposition si elles ont été dénombrées;
 c) les résultats des scrutins auxquels le Grand Conseil a procédé;
@@ -754,9 +756,9 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 Art. 114 Décompte des suffrages
 1 Pour être valables, les bulletins doivent comporter au moins un suffrage exprimé.
 2 Si un bulletin contient plus de noms que le nombre des sièges à pourvoir, les noms sont radiés, en procédant conformément à l’article 27 du règlement d’application de la loi sur
+
 l’exercice des droits politiques, du 12 décembre 1994.(39)
 3 Tout suffrage attribué à une personne inéligible ou qui n’est pas candidate est nul.
-
 4 Si plusieurs suffrages sont donnés à la même personne, le premier est seul valable.
 Art. 115 Elus
 1 Est élu celui qui, au premier tour, obtient la majorité absolue des suffrages valables. Le deuxième tour a lieu à la majorité relative.
@@ -835,8 +837,8 @@ Art. 124 Annonce
 2 Il en va de même pour le Conseil d’Etat.
 Art. 125 (19) Dépôt
 Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit être remis au sautier qui l’enregistre, le numérote et le transmet au bureau.
-Art. 126 (47) Dépôt du projet de loi (54)
 
+Art. 126 (47) Dépôt du projet de loi (54)
 1 Le projet de loi est inscrit à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
 2 Le projet de loi est renvoyé en commission sans débat. (54)
 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle le projet de loi est envoyé. (54)
@@ -922,8 +924,8 @@ Art. 140 Délibération
 Lorsque le Grand Conseil fait préparer un projet de loi par une commission, sans l’intermédiaire du Conseil d’Etat, ce projet est délibéré suivant les formes ordinaires et, s’il est adopté
 par l’assemblée, il est transmis au Conseil d’Etat pour être promulgué comme loi.
 Art. 141 Nouvel examen
-1 Dans le cas prévu par l’article 140, le Conseil d’Etat peut, avant de promulguer le projet de loi, le représenter au Grand Conseil avec ses observations, dans le délai de 6 mois.
 
+1 Dans le cas prévu par l’article 140, le Conseil d’Etat peut, avant de promulguer le projet de loi, le représenter au Grand Conseil avec ses observations, dans le délai de 6 mois.
 2 Si, après en avoir délibéré de nouveau, le Grand Conseil adopte le projet élaboré précédemment, le Conseil d’Etat promulgue la loi ainsi votée et la rend exécutoire sans nouveau
 délai.
 
@@ -1003,8 +1005,8 @@ Art. 161 Procédure
 2 Le Conseil d’Etat doit répondre :
 a) autant que possible sur-le-champ;
 b) à une séance ultérieure, oralement ou exceptionnellement par écrit, mais au plus tard à la première session qui suit l’expiration d’un délai d’un mois. (47)
-3 L’interpellateur peut répliquer sur-le-champ ou annoncer qu’il le fera lors d’une session ultérieure. (47)
 
+3 L’interpellateur peut répliquer sur-le-champ ou annoncer qu’il le fera lors d’une session ultérieure. (47)
 4 Le Conseil d’Etat a la faculté de dupliquer, mais immédiatement après la réplique de l’interpellateur.
 5 Le président peut exceptionnellement accorder encore une fois la parole à l’interpellateur.
 Art. 162 (19) Prise à partie
@@ -1083,8 +1085,8 @@ e) la gestion de la Fondation pour les terrains industriels de Genève;
 f) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
 g) la gestion de la Fondation de droit public pour la construction et l’exploitation de parcs de stationnement;
 h) l’activité de la commission des monuments, de la nature et des sites;
-i) (20)
 
+i) (20)
 j) l’application de la loi sur les prestations en faveur des personnes âgées, des veuves, des orphelins et des invalides;
 k) l’activité des commissions cantonales de la faune.
 Art. 173A(26) Programme de législature
@@ -1159,8 +1161,8 @@ projet n’appartient à aucun groupe, il fait partie de la commission en surnom
 Art. 182 Remplacement
 1 Chaque député a le droit de se faire remplacer occasionnellement par un député de son groupe au sein d’une commission ou d’une sous-commission, sauf en ce qui concerne :
 a) (83)
-b) la commission de grâce;
 
+b) la commission de grâce;
 c) une commission d’enquête parlementaire. (37)
 2 Si un député meurt, démissionne ou est empêché de façon durable de participer aux travaux de la commission, le bureau procède à son remplacement sur proposition du groupe
 intéressé.
@@ -1242,8 +1244,8 @@ Art. 190 Compétences
 1 La commission peut adopter, rejeter ou amender le projet ou la proposition qui lui est soumis.
 2 Elle peut aussi transformer :
 a) un projet de loi en une proposition de motion ou de résolution;
-b) une proposition de motion en un projet de loi ou une proposition de résolution;
 
+b) une proposition de motion en un projet de loi ou une proposition de résolution;
 c) une proposition de résolution en un projet de loi ou une proposition de motion.
 3 Au cours de ses travaux, la commission suit régulièrement l’évolution des affaires relatives à son domaine d’activité et, lorsqu’elle l’estime utile, peut faire rapport au Grand Conseil
 sur ses constations et ses conclusions notamment quant au suivi des mandats donnés par le Grand Conseil au Conseil d’Etat (art. 92 de la constitution).(28)
@@ -1320,8 +1322,8 @@ d) aux activités et au financement des établissements publics et des instituti
 
 Section 4 Commission des finances
 Art. 201 (31) Composition et attributions
-1 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres chargée d’examiner :
 
+1 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres chargée d’examiner :
 a) les comptes;
 b) le budget;
 c) les demandes de crédits supplémentaires et extraordinaires.
@@ -1403,8 +1405,8 @@ Art. 205 Séances
 2 En cas d’absence de son président, la commission est présidée par un autre membre du bureau. (19)
 3 Les autres membres empêchés de participer à une séance, ou qui estiment devoir se récuser pour un cas déterminé, doivent aviser les suppléants de leur groupe d’avoir à les
 remplacer, pour tout ou partie de la séance. Ils peuvent le faire soit directement, soit par l'intermédiaire du secrétariat général du Grand Conseil.(76)
-4 Un représentant du secrétariat général du Grand Conseil assiste à la séance en qualité de secrétaire et se tient à la disposition de la commission. (76)
 
+4 Un représentant du secrétariat général du Grand Conseil assiste à la séance en qualité de secrétaire et se tient à la disposition de la commission. (76)
 5 La présence de 8 membres au moins est nécessaire pour que la commission puisse délibérer valablement. La majorité absolue des membres présents est requise pour que la
 commission puisse prendre une décision ou donner un préavis au Grand Conseil.
 6 En cas d’égalité de voix, la proposition soumise au vote est adoptée.
@@ -1486,7 +1488,6 @@ Section 11(83)
 [Art. 218, 219] (83)
 
 Section 12 Commission des pétitions
-
 Art. 220 Composition et attributions
 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres, chargée d’examiner les pétitions et de faire rapport sur chacune d’elles.
 
@@ -1566,8 +1567,8 @@ a) pour la prison, le directeur ou le membre du conseil de direction consigné;
 b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que
 pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le
 directeur ou le directeur adjoint du service de l'application des peines et mesures; (71)
-c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
 
+c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent.
 Auditions
 
@@ -1652,8 +1653,8 @@ Chapitre III(37) Commissions d’enquête parlementaire
 Art. 230E(37) Principe
 1 Si des faits d’une gravité particulière survenus au sein des autorités cantonales, d’un établissement ou d’une corporation de droit public cantonal ou de leurs administrations le
 justifient, le Grand Conseil peut nommer une commission d’enquête parlementaire, composée de 15 membres, dotée de larges pouvoirs d’investigation, aux fins de clarifier la situation
-et de formuler des propositions.
 
+et de formuler des propositions.
 2 Dans le même temps qu’il désigne les membres de la commission d’enquête parlementaire, le Grand Conseil désigne un membre suppléant par groupe.
 3 La commission d’enquête parlementaire est instituée par une motion, qui en précise la mission.
 Art. 230F (37) Fonctionnement
@@ -1914,6 +1915,7 @@ n.t. : 95/3, 97/3
 93. n. : 177G;
 n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 94. n.t. : section 3 du chap. II du titre IV, 200
+95. n. : 47/6; n.t. : 47/5
 
 14.06.2007 28.08.2007
 
@@ -1944,3 +1946,4 @@ n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 15.10.2010 14.12.2010
 19.11.2010 18.01.2011
 19.11.2010 18.01.2011
+27.01.2011 29.03.2011
