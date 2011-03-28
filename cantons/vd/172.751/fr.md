@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.751"
 title: "DÉCRET créant un fonds de roulement \"Véhicules à moteur de l'administration cantonale\""
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/96511/fr"
+version: "2011-03-29"
+source: "https://www.lexfind.ch/tolv/96515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19028"
 format: "pdf"
 ---
 
-Adopté le 24.05.1954, entrée en vigueur le 16.07.1954 - Etat au 01.01.2009 (en vigueur)
+Adopté le 24.05.1954, entrée en vigueur le 16.07.1954 - Etat au 29.03.2011 (en vigueur)
 
 DÉCRET
 172.751
@@ -27,10 +27,7 @@ Art. 1
 
 Un compte spécial est ouvert dans la comptabilité de l'Etat pour l'achat de tous les véhicules à moteur.
 
-Art. 2
-
-5
-
+Art. 2 5
 1
 
 Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes pour l'ensemble des
@@ -39,15 +36,12 @@ achats des véhicules à moteur mis à la disposition des départements.
 
 Le produit de la vente des véhicules usagés sera porté au crédit de ce compte.
 
-Art. 3
-
-1, 2, 3, 4, 5
-
+Art. 3 1, 2, 3, 4, 5, 6
 1
 
 Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures, les
 acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une
-somme excédant 2'750'000 francs sans une nouvelle décision du Grand Conseil.
+somme excédent 4'250'000 francs sans une nouvelle décision du Grand Conseil.
 Art. 4
 1
 
@@ -60,7 +54,7 @@ Tableau des modifications ( DF-VMA )
 172.751
 
 en vigueur
-Etat au 01.01.2009
+Etat au 29.03.2011
 
 Décret créant un fonds de roulement "Véhicules à moteur de
 l'administration cantonale" (DF-VMA)
@@ -231,13 +225,37 @@ Art.
 Alinéa(s)
 1
 
+172.751-06
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Modification
 
+(RA/FAO 29.03.2011)
+
 historique
+historique
+
+ev le 29.03.2011
+
+(RA/FAO 29.03.2011)
+
+bloc le 15.03.2011
+Actes liés
+Art.
+3
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 172.751
