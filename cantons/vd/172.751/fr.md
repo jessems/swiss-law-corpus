@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.751"
 title: "DÉCRET créant un fonds de roulement \"Véhicules à moteur de l'administration cantonale\""
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/297a420d-5b96-4061-b443-d47ee2f2984a/html"
+version: "2011-03-29"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1355a6fc-9709-4dd8-b399-771dcea1a555/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19028"
 format: "portal-html"
 ---
@@ -35,7 +35,7 @@ décrète
 
 ###### Art. 3[^2]
 
-<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures, les acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédant 2'750'000 francs sans une nouvelle décision du Grand Conseil.
+<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures, les acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédent 4'250'000 francs sans une nouvelle décision du Grand Conseil.
 
 ###### Art. 4
 
