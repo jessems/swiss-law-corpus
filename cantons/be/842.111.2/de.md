@@ -1,65 +1,51 @@
 ---
 jurisdiction: "BE"
 number: "842.111.2"
-title: "Einführungsverordnung zur Änderung vom 18. März 2005 des Bundesgesetzes über die Krankenversicherung"
+title: "Einführungsverordnung 1 zur Änderung vom 21. Dezember 2007 des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130480/de"
+version: "2011-03-30"
+source: "https://www.lexfind.ch/tolv/130482/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23188"
 format: "pdf"
 ---
 
 842.111.2
-30. August 2006
+23. März 2011
 
-Einführungsverordnung
-zur Änderung vom 18. März 2005 des Bundesgesetzes über die
-Krankenversicherung (EV KVG)
+Einführungsverordnung 1
+zur Änderung vom 21. Dezember 2007 des Bundesgesetzes über die
+Krankenversicherung
+(EV1 KVG)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung [BSG 101.1] und Artikel 97 des Bundesgesetzes
-vom 18. März 1994 über die Krankenversicherung (KVG [SR 832.10]),
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+gestützt auf Artikel 88 Absatz 3 der Kantonsverfassung [BSG 101.1] sowie Artikel 39 und 49a des
+Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) [SR 832.10],
+auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
+
 Art. 1
-Gegenstand
-Diese Verordnung enthält die notwendigen Einführungsbestimmungen zur Änderung vom 18. März 2005
-des Bundesgesetzes über die Krankenversicherung (KVG [SR 832.10]).
+Geburtshausliste
+Der Regierungsrat beschliesst die Liste der Geburtshäuser durch Verfügung.
 Art. 2
-Persönliche und familiäre Verhältnisse
-Die Familie wird als Einheit betrachtet. Zur Familien zählen
-a
-
-die Ehegatten beziehungsweise die eingetragenen Partnerinnen oder Partner,
-
-b
-
-der allein stehende Elternteil,
-
-c
-
-die Kinder,
-
-d
-
-die jungen Erwachsenen, wenn sie ledig sind und ihren Lebensunterhalt noch nicht dauernd aus
-eigenem Einkommen nach Artikel 5 der Kantonalen Krankenversicherungsverordnung vom 25.
-Oktober 2006 (KKW [BSG 842.111.1]) bestreiten.
-
+Kantonaler Anteil an stationären Leistungen
+Der kantonale Anteil gemäss Artikel 49a Absatz 2 KVG beträgt 55 Prozent.
 Art. 3
-Höhe der Prämienverbilligung
-Für anspruchsberechtigte Kinder und junge Erwachsene in Ausbildung beträgt die Verbilligung
-mindestens 50 Prozent der Prämie.
+Modalitäten für die Entrichtung des Anteils
+1 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion entrichtet den kantonalen Anteil direkt
+
+den Leistungserbringern.
+2 Sie vereinbart die Modalitäten mit den Leistungserbringern und kann insbesondere periodische
+
+Vorschüsse ausrichten.
 Art. 4
-Nicht mehr anwendbares Recht
-Die Artikel 19 Absatz 2, 28 Absatz 1 sowie 28 Absatz 2 Buchstabe b EG KUMV sind nicht mehr
-anwendbar.
-Art. 5
-Inkrafttreten, Befristung
-Diese Verordnung tritt am 1. Januar 2007 in Kraft und gilt bis am 31. Dezember 2011.
-Bern, 30. August 2006
+Inkrafttreten, Befristung, ausserordentliche Veröffentlichung
+1 Diese Verordnung tritt am 30. März 2011 in Kraft und gilt längstens bis am 30. März 2016.
+2 Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes [BSG 103.1] vom 18.
+
+Januar 1993 amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Bern, 23. März 2011
 Im Namen des Regierungsrates
-Der Präsident: Luginbühl
+Der Präsident: Perrenoud
 Der Staatsschreiber: Nuspliger
 Anhang
-30.8.2006 EV
-BAG 06–93, in Kraft am 1. 1. 2007
+23.3.2011 EV
+BAG 11–35, in Kraft am 30. 3. 2011
