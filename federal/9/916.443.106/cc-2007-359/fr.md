@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110326/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110326-fr-pdf-a.pdf"
+version: "2011-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 26 mars 2011)
+du 16 mai 2007 (Etat le 31 mars 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -244,8 +244,9 @@ Nouvelle teneur selon le ch. I al. 1 de l'O de l'OVF du 9 nov. 2010 (RO 2010 509
 à jour selon le ch. I des O de l'OVF du 25 nov. 2010 (RO 2010 5541), du 6 déc. 2010
 (RO 2010 6289), du 15 déc. 2010 (RO 2010 6397), du 23 déc. 2010 (RO 2011 47), du
 10 déc. 2010 (RO 2010 6291, 2011 345), le ch. I al. 1 de l'O de l'OVF du 2 mars 2011
-(RO 2011 947), le ch. I des O de l'OVF du 4 mars 2011 (RO 2011 955) et du
-24 mars 2011, en vigueur depuis le 26 mars 2011 (RO 2011 1267).
+(RO 2011 947), le ch. I des O de l'OVF du 4 mars 2011 (RO 2011 955), du
+24 mars 2011 (RO 2011 1267) et du 30 mars 2011, en vigueur depuis le 31 mars 2011
+(RO 2011 1301).
 
 Ordonnance sur les contrôles OITE
 
@@ -1498,6 +1499,12 @@ modifiée en dernier lieu par la décision 2010/611/UE de la
 Commission du 8 octobre 2010 modifiant la décision
 2006/241/CE concernant les importations de guano originaires
 de Madagascar, JO L 266 du 9.10.2010, p. 62.
+Règlement d’exécution (UE) no 297/2011 de la Commission
+du 25 mars 2011 imposant des conditions particulières à
+l’importation de denrées alimentaires et d’aliments pour
+animaux originaires ou en provenance du Japon à la suite de
+l’accident survenu à la centrale nucléaire de Fukushima,
+version du JO L 80 du 26.3.2011, p. 5.
 2. viandes fraîches de
 volaille, de ratites et de
 gibier à plumes d’élevage et
@@ -1548,15 +1555,6 @@ Décision 2007/642/CE de la Commission du 4 octobre 2007
 relative à des mesures d’urgence applicables aux produits de
 la pêche importés d’Albanie et destinés à la consommation
 humaine, version du JO L 260 du 5.10.2007, p. 21.
-Règlement (CE) no 601/2008 de la Commission du 25 juin
-2008 relatif à des mesures de protection vis-à-vis de certains
-produits de la pêche importés du Gabon et destinés à la
-consommation humaine, version du JO L 165 du 26.6.2008,
-p. 3.
-Décision 2008/630/CE de la Commission du 24 juillet 2008
-relative à des mesures d’urgence applicables aux crustacés
-importés du Bangladesh et destinés à la consommation
-humaine, version du JO L 205 du 1.8.2008, p. 49.
 
 22
 
@@ -1568,6 +1566,15 @@ Catégorie
 
 Texte législatif de l’UE
 
+Règlement (CE) no 601/2008 de la Commission du 25 juin
+2008 relatif à des mesures de protection vis-à-vis de certains
+produits de la pêche importés du Gabon et destinés à la
+consommation humaine, version du JO L 165 du 26.6.2008,
+p. 3.
+Décision 2008/630/CE de la Commission du 24 juillet 2008
+relative à des mesures d’urgence applicables aux crustacés
+importés du Bangladesh et destinés à la consommation
+humaine, version du JO L 205 du 1.8.2008, p. 49.
 Décision 2010/387/UE de la Commission du 12 juillet 2010
 modifiant la décision 2008/630/CE relative à des mesures
 d’urgence applicables aux crustacés importés du Bangladesh et
