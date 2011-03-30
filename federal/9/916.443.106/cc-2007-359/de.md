@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2011-03-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110326/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110326-de-pdf-a.pdf"
+version: "2011-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110331/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 26. März 2011)
+vom 16. Mai 2007 (Stand am 31. März 2011)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -241,11 +241,11 @@ Drittländern sowie zur Aufhebung der Entscheidung
 4
 
 Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097).
-Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom
-6. Dez 2010 (AS 2010 6289), vom 10. Dez. 2010 (AS 2010 6291, 2011 345), vom
-15. Dez. 2010 (AS 2010 6397), vom 23. Dez 2010 (AS 2011 47), Ziff. I Abs. 1 der V
-des BVET vom 2. März 2011 (AS 2011 947), Ziff. I der V des BVET vom 4. März 2011
-(AS 2011 955) und vom 24. März 2011, in Kraft seit 26. März 2011 (AS 2011 1267).
+Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom 10.
+Dez. 2010 (AS 2010 6291, 2011 345), vom 15. Dez. 2010 (AS 2010 6397), vom 23. Dez
+2010 (AS 2011 47), Ziff. I Abs. 1 der V des BVET vom 2. März 2011 (AS 2011 947),
+Ziff. I der V des BVET vom 4. März 2011 (AS 2011 955), vom 24. März 2011 (AS 2011
+1267) und vom 30. März 2011, in Kraft seit 31. März 2011 (AS 2011 1301).
 
 916.443.106
 
@@ -1331,13 +1331,18 @@ Erzeugnissen tierischen Ursprungs, ausgenommen Fischereierzeugnisse, mit Ursprun
 zuletzt geändert durch Beschluss 2010/611/EU der Kommission vom 8. Oktober 2010 zur Änderung der Entscheidung
 2006/241/EG im Hinblick auf Einfuhren von Guano aus
 Madagaskar, ABl. L 266 vom 9.10.2010, S. 62.
+Durchführungsverordnung (EU) Nr. 297/2011 der Kommission
+vom 25. März 2011 zum Erlass von Sondervorschriften für
+die Einfuhr von Lebens- und Futtermitteln, deren Ursprung
+oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk
+Fukushima, Fassung gemäss ABl. L 80 vom 26.3.2011, S. 5.
 
-2. Frisches Fleisch von
-Geflügel, Laufvögeln,
-Zuchtwildvögeln und
-Wildvögeln; Fleischzubereitungen und Fleischerzeugnisse daraus; rohes
-Heimtierfutter und Futtermittelausgangserzeugnisse
-daraus; Konsumeier; Jagdtrophäen von Vögeln
+2. Frisches Fleisch von Geflügel, Laufvögeln, Zuchtwildvögeln und Wildvögeln;
+Fleischzubereitungen und
+Fleischerzeugnisse daraus;
+rohes Heimtierfutter und
+Futtermittelausgangserzeugnisse daraus; Konsumeier;
+Jagdtrophäen von Vögeln
 
 Entscheidung 2005/692/EG der Kommission vom
 6. Oktober 2005 über Massnahmen zum Schutz gegen die
@@ -1364,13 +1369,6 @@ Entscheidung 2002/249/EG der Kommission vom
 für den menschlichen Verzehr bestimmte Fischerei- und
 Aquakulturerzeugnisse aus Myanmar, Fassung gemäss
 ABl. L 84 vom 28.3.2002, S. 73.
-Entscheidung 2007/642/EG der Kommission vom
-4. Oktober 2007 über Sofortmassnahmen für die Einfuhr von
-zum Verzehr bestimmten Fischereierzeugnissen aus Albanien,
-Fassung gemäss ABl. L 260 vom 5.10.2007, S. 21.
-Verordnung (EG) Nr. 601/2008 der Kommission vom
-25. Juni 2008 über Schutzmassnahmen, die für bestimmte, aus
-Gabun eingeführte und für den menschlichen Verzehr be-
 
 21
 
@@ -1382,7 +1380,13 @@ Landwirtschaft
 
 EU-Erlass
 
-stimmte Fischereierzeugnisse gelten, Fassung gemäss
+Entscheidung 2007/642/EG der Kommission vom
+4. Oktober 2007 über Sofortmassnahmen für die Einfuhr von
+zum Verzehr bestimmten Fischereierzeugnissen aus Albanien,
+Fassung gemäss ABl. L 260 vom 5.10.2007, S. 21.
+Verordnung (EG) Nr. 601/2008 der Kommission vom
+25. Juni 2008 über Schutzmassnahmen, die für bestimmte, aus
+Gabun eingeführte und für den menschlichen Verzehr bestimmte Fischereierzeugnisse gelten, Fassung gemäss
 ABl. L 165 vom 26.6.2008, S. 3.
 Entscheidung 2008/630/EG der Kommission vom 24. Juli 2008
 über Sofortmassnahmen für die Einfuhr von zum Verzehr
