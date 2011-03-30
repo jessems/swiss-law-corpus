@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convention du 4 janvier 1960 instituant l'Association Européenne de Libre-Échange (AELE) (avec annexes, acte final et déclarations)"
 lang: "fr"
-version: "2010-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20100920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20100920-fr-pdf-a.pdf"
+version: "2011-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20110331/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20110331-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 20012
 Instrument de ratification déposé par la suisse le 12 avril 2002
 Entrée en vigueur le 1er juin 2002
 
-(Etat le 20 septembre 2010)
+(Etat le 31 mars 2011)
 
 La République d’Islande,
 la Principauté de Liechtenstein,
@@ -5144,8 +5144,9 @@ savoir la République d’Islande, la Principauté de Liechtenstein et le Royaum
 «évaluation de la conformité», l’examen systématique de la mesure dans
 laquelle un produit, un procédé ou un service satisfait aux exigences spécifiées;
 
-Nouvelle teneur selon le ch. 2 de la D no 2/2009 du Conseil du 16 juin 2009, en vigueur
-depuis le 1er sept. 2010 (RO 2010 4063).
+Nouvelle teneur selon le ch. 2 de la D no 2/2009 du Conseil du 16 juin 2009
+(RO 2010 4063). Mise à jour selon le ch. 1 de la D no 01/2011 du Comité du
+31 mars 2011, en vigueur pour la Suisse depuis le 31 mars 2011 (RO 2011 2983).
 
 AELE – Convention
 
@@ -5170,11 +5171,11 @@ Art. 3
 Champ d’application et objet
 
 1. Le champ d’application de la présente annexe est identique à celui de l’Accord
-entre la Communauté européenne et la Confédération suisse relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité30 modifié en dernier lieu
-par la décision no 2/2008 du comité mixte du 16 mai 200831.
+entre la Communauté européenne et la Confédération suisse relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité 30 modifié en dernier lieu
+par la décision 1/2009 du comité mixte du 21 décembre 200931.
 2. Si l’objet de l’Accord entre la Communauté européenne et la Confédération
 suisse relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité
-fait l’objet d’amendements, les parties à la présente convention évaluent l’opportunité de modifier la présente annexe en conséquence.
+fait l’objet d’amendements, les parties à la présente Convention évaluent l’opportunité de modifier la présente annexe en conséquence.
 Art. 4
 
 Bases légales
@@ -5194,8 +5195,8 @@ conclusion que leur législation respective était équivalente, la législation
 31
 32
 
-JO L 114, 30.4.2002, p. 369.
-JO L 158, 19.6.2009. p. 1.
+RS 0.946.526.81, JO L 114, 30.4.2002, p. 369
+RO 2010 4003, JO L 147, 12.6.2010, p. 11
 S’agissant de la législation considérée comme équivalente, veuillez vous référer au par. 2
 de l’art. 1 de l’ARM CE-Suisse.
 
@@ -5405,6 +5406,7 @@ Matériel électrique et compatibilité électromagnétique
 14. Bonnes pratiques de laboratoire (BPL)
 15. Inspection BPF des médicaments et certification des lots
 16. Produits de construction
+17. Ascenseurs
 
 35
 
@@ -5743,6 +5745,21 @@ construction
 Suisse:
 
 Office fédéral des constructions et de la logistique (OFCL)».
+
+17. Ascenseurs
+Etats AELE parties à l’EEE
+Islande:
+Liechtenstein:
+Norvège:
+
+Ministère des Affaires sociales
+Office du commerce et des transports
+Office national de la technologie et de l’administration de la
+construction
+
+Suisse:
+
+Secrétariat d’Etat à l’économie (SECO)
 
 89
 
