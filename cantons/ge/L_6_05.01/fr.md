@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173388/fr"
+version: "2011-03-31"
+source: "https://www.lexfind.ch/tolv/173389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -162,9 +162,16 @@ sauf dans la procédure de gré à gré.
 Art. 19 Récusation
 Les personnes appelées à préparer ou à rendre une décision en matière de marchés publics doivent se récuser aux conditions de l'article 15 de la loi sur la procédure administrative, du
 12 septembre 1985.
-Art. 20 Respect des conditions de travail locales
-Pour le personnel appelé à travailler sur le territoire genevois, les soumissionnaires doivent respecter les dispositions relatives à la protection sociale des travailleurs et aux conditions
-de travail applicables au lieu d'exécution de la prestation.
+Art. 20(5) Respect des conditions de travail locales
+1 Pour le personnel appelé à travailler sur le territoire genevois, les soumissionnaires et leurs sous-traitants doivent respecter les dispositions relatives à la protection sociale des
+travailleurs et aux conditions de travail applicables à Genève dans leur secteur d'activité.
+2 L'office cantonal de l'inspection et des relations du travail (ci-après : l’office cantonal) est l'autorité compétente chargée du contrôle des prestataires concernés conformément à l'article
+5, alinéa 3, de la loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997.
+3 Les autorités adjudicatrices visées à l'article 7, alinéa 1, du présent règlement sont tenues de mettre à la disposition de l'office cantonal, à sa demande et par tout moyen approprié,
+les données utiles concernant les prestataires au bénéfice de marchés publics dans une période déterminée.
+4 Par données utiles, il faut entendre la raison sociale du prestataire ainsi que le montant des marchés obtenus.
+5 S'agissant d'un marché ou d'un prestataire en particulier, les autorités adjudicatrices peuvent être amenées à fournir à l'office cantonal des renseignements complémentaires
+concernant notamment la nature des marchés ainsi que la sous-traitance.
 Art. 21 Egalité entre femmes et hommes
 Les soumissionnaires doivent respecter le principe de l'égalité entre femmes et hommes.
 Art. 22 Confidentialité et droits d'auteur
@@ -175,6 +182,7 @@ Art. 22 Confidentialité et droits d'auteur
 5 Dès l'adjudication, les documents élaborés par l’adjudicataire deviennent propriété de l’autorité adjudicatrice, qui peut les utiliser pour le marché considéré.
 Art. 23 Conservation des documents
 Les documents concernant les procédures de passation des marchés publics sont conservés au minimum 3 ans, à partir de la date de l'adjudication.
+
 Art. 24 Choix des critères
 L'autorité adjudicatrice choisit des critères objectifs, vérifiables et pertinents par rapport au marché. Elle doit les énoncer clairement et par ordre d'importance au moment de l'appel
 d'offres.
@@ -182,7 +190,6 @@ d'offres.
 Chapitre II Appel d'offres
 Art. 25 Publication
 L'avis d'appel d'offres est publié dans la Feuille d'avis officielle pour les procédures ouvertes et sélectives. L'article 51 s'applique au surplus pour la publication de l'avis d'appel d'offres
-
 des marchés soumis aux traités internationaux.
 Art. 26 Contenu de l'avis d'appel d'offres
 L'avis d'appel d'offres indique, notamment :
@@ -243,9 +250,8 @@ a) attestations justifiant que la couverture du personnel en matière d'assuranc
 que ce dernier est à jour avec le paiement de ses cotisations;
 b) attestation certifiant pour le personnel appelé à travailler sur territoire genevois :
 1° soit que le soumissionnaire est lié par la convention collective de travail de sa branche, applicable à Genève,
-2° soit qu’il a signé, auprès de l’office cantonal de l’inspection et des relations du travail (ci-après : l’office cantonal), un engagement à respecter les usages de sa profession
-en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance-accident et
-d’allocations familiales;
+2° soit qu’il a signé, auprès de l’office cantonal, un engagement à respecter les usages de sa profession en vigueur à Genève, notamment en ce qui concerne la couverture
+du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance-accident et d’allocations familiales;
 c) attestation de l’autorité fiscale compétente justifiant que le soumissionnaire s’est acquitté de ses obligations en matière d’impôt à la source retenu sur les salaires de son
 personnel ou qu'il n'a pas de personnel soumis à cet impôt;
 d) déclaration du soumissionnaire s’engageant à respecter le principe de l’égalité entre femmes et hommes.
@@ -268,13 +274,13 @@ d) pièces comptables;
 e) certificat de qualité.
 
 Chapitre IV Offres
+
 Art. 34 Offre commune
 1 Plusieurs soumissionnaires peuvent adresser une offre commune, à moins que l'autorité adjudicatrice ne l'ait exclu dans l'avis d'appel d'offres et/ou dans les documents d'appel
 d'offres.
 2 Ne sont prises en considération que les offres communes pour lesquelles chaque membre du groupe satisfait à l'ensemble des dispositions du présent règlement, notamment aux
 articles 31 à 33; à défaut, l'offre commune est écartée.
 Art. 35 Sous-traitance
-
 1 Les soumissionnaires doivent indiquer, lors de la remise de leur offre, le type et la part des prestations qui seront sous-traitées, ainsi que le nom et le domicile ou le siège de leurs
 sous-traitants.
 2 Tout sous-traitant doit satisfaire à l'ensemble des dispositions du présent règlement, notamment aux articles 31 à 33.
@@ -354,12 +360,12 @@ d) toutes les offres dépassent le montant du budget prévu ou octroyé pour le 
 décision indique, le cas échéant, s'il est prévu de renouveler la procédure.
 Art. 48 Révocation de l'adjudication
 L'adjudication peut être révoquée, sans indemnisation, pour l'un des motifs énoncés à l'article 42. L'autorité adjudicatrice rend une décision de révocation motivée, notifiée par courrier à
+
 l'intéressé, avec mention des voies de recours.
 
 Titre IV Dispositions spécifiques aux marchés soumis aux traités internationaux
 Art. 49 Délais
 1 Dans le cadre d'une procédure sélective, le délai de remise des dossiers de candidature est fixé au minimum à 25 jours.
-
 2 Dans le cadre d'une procédure sélective ou ouverte, le délai de remise des offres est fixé au minimum à 40 jours.
 3 Les délais des alinéas 1 et 2 peuvent être réduits pour de justes motifs, mais en aucun cas être inférieurs à 10 jours.
 Art. 50 Prestataires admis à soumissionner
@@ -441,24 +447,13 @@ Art. 61 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2008.
 Art. 62 Dispositions transitoires
 Le présent règlement ne s'applique pas aux procédures en cours au moment de son entrée en vigueur. Les procédures sont en cours dès la publication de l'avis d'appel d'offres ou dès
+
 l'envoi de l'invitation à soumissionner.
 
 ANNEXE 1a(3)
 Seuils en F (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
-
 Marchés de
 Autorités adjudicatrices
-
-construction
-(valeur totale de l'ouvrage)
-8 700 000 F
-
-Cantons
-
-(5 000 000 DTS)
-8 700 000 F
-
-Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
 
 Marchés de
 
@@ -471,6 +466,17 @@ services
 350 000 F
 
 350 000 F
+
+construction
+(valeur totale de l'ouvrage)
+8 700 000 F
+
+Cantons
+
+(5 000 000 DTS)
+8 700 000 F
+
+Autorités et entreprises publiques dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications
 
 (200 000 DTS) (200 000 DTS)
 700 000 F
@@ -516,23 +522,41 @@ Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs d
 
 700 000 F
 
+700 000 F
+
+(6 000 000 €) (480 000 €) (480 000 €)
 8 000 000 F
+
+640 000 F
+
+640 000 F
+
 Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
 énergétique (approvisionnement en gaz et en chaleur)
 
-640 000 F
+(5 000 000 €) (400 000 €) (400 000 €)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications Ce secteur est exempté
+(ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
+
+(5 000 000 €) (600 000 €) (600 000 €)
 
 8 000 000 F
 
 960 000 F
 
+ANNEXE 2
 Seuils en F pour des procédures applicables aux marchés non soumis aux traités internationaux
 Marchés de construction
+Types de
+
 Marchés de Marchés de
 
 Second
 
 Gros œuvre
+
+procédure
 
 fournitures
 
@@ -541,10 +565,6 @@ services
 œuvre
 
 et génie civil
-
-Procédure de gré à gré
-
-Procédure sur invitation
 
 jusqu’à
 
@@ -559,6 +579,10 @@ jusqu’à
 150 000 F 150 000 F
 
 300 000 F
+
+Procédure de gré à gré
+
+Procédure sur invitation
 
 jusqu’à
 
@@ -625,29 +649,9 @@ n° de référence
 
 518
 
-ANNEXE 4
-
 960 000 F
 
-(5 000 000 €) (600 000 €) (600 000 €)
-
-ANNEXE 2
-
-Types de
-
-640 000 F
-
-(5 000 000 €) (400 000 €) (400 000 €)
-
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications Ce secteur est exempté
-(ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
-
-procédure
-
-700 000 F
-
-(6 000 000 €) (480 000 €) (480 000 €)
-
+ANNEXE 4
 Liste des marchés de services soumis aux traités internationaux
 Classification centrale
 des produits (CPC)
@@ -746,14 +750,17 @@ Entrée en vigueur
 03.03.2010
 11.06.2010
 01.01.2011
+23.03.2011
 
 10.04.2008
 11.03.2010
 01.07.2010
 01.01.2011
+31.03.2011
 
 Modifications :
 1. n. : 42/1f
 2. n.t. : 42/1f
 3. n.t. : annexe 1a, annexe 1b
 4. n.t. : rectification selon 7C/1, B 2 05 (46, 56/1, 56/2, 58/2)
+5. n.t. : 20
