@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni)"
 lang: "it"
-version: "2010-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20100920/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20100920-it-pdf-a.pdf"
+version: "2011-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20110331/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20110331-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 dicembre 20013
 Istrumenti di ratificazione depositati dalla Svizzera il 12 aprile 2002
 Entrata in vigore 1° giugno 2002
 
-(Stato 20 settembre 2010)
+(Stato 31 marzo 2011)
 
 La Repubblica d’Islanda,
 il Principato del Liechtenstein,
@@ -1263,7 +1263,7 @@ strumenti di ratifica.
 22
 
 Nuovo testo giusta il n. 1 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009, in vigore
-dal 1° set. 2010 (RU 2010 4063).
+per la Svizzera dal 1° set. 2010 (RU 2010 4063).
 
 0.632.31
 
@@ -5148,12 +5148,9 @@ per «valutazione della conformità» si intende un esame sistematico volto a
 determinare in che misura un prodotto, un processo o un servizio soddisfa i
 requisiti specificati;
 
-–
-
-per «organismo di valutazione della conformità» si intende un’entità di
-diritto pubblico o privato le cui attività consistono nell’esecuzione
 Nuovo testo giusta il n. 2 della Dec. n. 2/2009 del Consiglio del 16 giu. 2009,
-in vigore dal 1° set. 2010 (RU 2010 4063).
+(RU 2010 4063). Aggiornato dal n. 1 della Dec. n. 1/2011 del Consiglio del 31 mar. 2011,
+in vigore per la Svizzera dal 31 mar. 2011 (RU 2011 2983).
 
 77
 
@@ -5161,8 +5158,13 @@ in vigore dal 1° set. 2010 (RU 2010 4063).
 
 Ordinamento tariffale AELS
 
+–
+
+per «organismo di valutazione della conformità» si intende un’entità di
+diritto pubblico o privato le cui attività consistono nell’esecuzione
 dell’intero processo di valutazione della conformità o di qualsiasi parte di
 esso;
+
 –
 
 per «autorità designatrice» si intende un’autorità investita del potere giuridico di designare, sospendere, revocare la designazione o annullare la
@@ -5177,7 +5179,7 @@ Campo d’applicazione e oggetto
 
 1. Il campo d’applicazione del presente allegato è identico a quello dell’Accordo tra
 la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in
-materia di valutazione della conformità32 nella versione da ultimo emendata mediante decisione del Comitato misto n. 2/2008 del 16 maggio 200833.
+materia di valutazione della conformità32 nella versione da ultimo emendata mediante decisione del Comitato misto n. 1/2009 del 21 dicembre 200933.
 2. Qualora l’oggetto dell’Accordo tra la Confederazione Svizzera e la Comunità
 europea sul reciproco riconoscimento in materia di valutazione della conformità
 dovesse essere emendato, le Parti alla presente Convenzione provvedono a emendare
@@ -5199,7 +5201,6 @@ Origine
 
 Le disposizioni dell’allegato si applicano ai prodotti coperti dal presente allegato,
 indipendentemente dalla loro origine.
-
 32
 33
 34
@@ -5207,8 +5208,8 @@ indipendentemente dalla loro origine.
 
 78
 
-GU L 114 del 30.4.2002, pag. 369.
-GU L 158 del 19.6.2009, pag. 1.
+RS 0.946.526.81; GU L 114 del 30.4.2002, pag. 369.
+RU 2010 4003; GU L 147 del 12.6.2010, pag. 11.
 A tale proposito si rimanda al par. 2 dell’art. 1 del MRA Svizzera-CE.
 Emendato mediante la dec. n. 1/2007, del 23.4.2007, del Comitato nominato ai sensi
 dell’allegato I.
@@ -5403,6 +5404,7 @@ Materiale elettrico e compatibilità elettromagnetica
 15. Ispezione della buona pratica di fabbricazione e certificazione delle partite
 dei medicinali
 16. Prodotti per costruzioni
+17. Ascensori
 
 37
 
@@ -5739,6 +5741,20 @@ Svizzera:
 
 Ufficio federale delle costruzioni e della logistica (UFCL)
 
+17. Ascensori
+Stati AELS parti allo SEE
+Islanda:
+Liechtenstein:
+Norvegia:
+
+Ministry of Welfare
+Amt für Handel und Transport
+National Office of Building Technology and Administration
+
+Svizzera:
+
+Segreteria di Stato dell’economia (SECO)
+
 88
 
 0.632.31
@@ -5945,23 +5961,25 @@ Diritto di soggiorno e di accesso a un’attività economica
 
 Il diritto di soggiorno e di accesso a un’attività economica è garantito fatte salve le
 disposizioni dell’articolo 10 e conformemente alle disposizioni dell’appendice 1.
+
+44
+
+92
+
+Aggiornato dalle modifiche adottate il 13 lug. 2004 (RU 2005 1525), il 19 apr. 2007
+(RU 2007 4553) ed il 27 nov. 2007, in vigore per la Svizzera dal 1° gen. 2008
+(RU 2009 605).
+
+0.632.31
+
+AELS. Conv.
+
 Art. 5
 
 Prestazione di servizi
 
 1. Fatti salvi altri accordi specifici tra gli Stati membri relativi alla prestazione di
 servizi (compreso l’Accordo su alcuni aspetti relativi agli appalti pubblici, purché
-44
-
-92
-
-Aggiornato dalle modifiche adottate il 13 lug. 2004 (RU 2005 1525), il 19 apr. 2007
-(RU 2007 4553) ed il 27 nov. 2007, in vigore dal 1° gen. 2008 (RU 2009 605).
-
-0.632.31
-
-AELS. Conv.
-
 copra la prestazione di servizi), un prestatore di servizi, comprese le società conformemente alle disposizioni dell’appendice 1, gode del diritto di fornire, sul territorio
 di uno Stato membro, un servizio per una prestazione di durata non superiore a
 90 giorni di lavoro effettivo per anno civile.
@@ -6015,6 +6033,12 @@ d)
 
 il diritto di soggiorno dei membri della famiglia, qualunque sia la loro nazionalità;
 
+93
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 e)
 
 il diritto dei membri della famiglia di esercitare un’attività economica, qualunque sia la loro nazionalità;
@@ -6023,18 +6047,14 @@ f)
 
 il diritto di acquistare immobili nella misura in cui ciò sia collegato all’esercizio dei diritti conferiti dal presente allegato;
 
-93
-
-0.632.31
 g)
-
-Art. 8
-
-Ordinamento tariffale AELS
 
 durante il periodo transitorio, il diritto, al termine di un’attività economica o
 di un soggiorno sul territorio di uno Stato membro, di ritornarvi per esercitare un’attività economica, nonché il diritto alla trasformazione di un titolo
 temporaneo di soggiorno in titolo permanente.
+
+Art. 8
+
 Coordinamento dei sistemi di sicurezza sociale
 
 Conformemente all’appendice 2, gli Stati membri disciplinano il coordinamento dei
@@ -6077,23 +6097,21 @@ Art. 10
 Disposizioni transitorie ed evoluzione dell’allegato
 
 1. Durante i cinque45 anni successivi all’entrata in vigore dell’Accordo tra la Comunità europea e i suoi Stati membri, da una parte, e la Confederazione Svizzera,
-dall’altra, sulla libera circolazione delle persone46 (qui di seguito Accordo SvizzeraCE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti
-per quanto riguarda l’accesso a un’attività economica per le seguenti due categorie
-di soggiorno: di durata superiore a quattro mesi e inferiore a un anno e di durata
 
 45
-46
 
 94
 
 Il periodo transitorio dovrebbe spirare contemporaneamente al periodo corrispondente
 nell’Acc. tra la Svizzera e la CE.
-RS 0.142.112.681
 
 AELS. Conv.
 
 0.632.31
 
+dall’altra, sulla libera circolazione delle persone46 (qui di seguito Accordo SvizzeraCE sulla libera circolazione delle persone) la Svizzera può mantenere contingenti
+per quanto riguarda l’accesso a un’attività economica per le seguenti due categorie
+di soggiorno: di durata superiore a quattro mesi e inferiore a un anno e di durata
 uguale o superiore a un anno. I soggiorni di durata inferiore a quattro mesi non sono
 soggetti a limitazioni quantitative.
 A decorrere dall’inizio del sesto anno, cessa l’applicazione di tutti i contingenti nei
@@ -6122,10 +6140,9 @@ senza che possa essere contestato loro l’esaurimento dei contingenti. I titola
 carta di soggiorno di durata uguale o superiore a un anno hanno automaticamente
 diritto alla proroga della propria carta di soggiorno. Di conseguenza, a decorrere
 dall’entrata in vigore dell’allegato questi lavoratori, dipendenti e autonomi, godranno dei diritti connessi alla libera circolazione delle persone specificati nelle disposizioni di base del presente allegato, in particolare all’articolo 7.
-6. La Svizzera comunica regolarmente e tempestivamente al Consiglio le statistiche
-e le informazioni utili, comprese le misure d’applicazione delle disposizioni del
-paragrafo 2. Ciascuno Stato membro può chiedere che la situazione venga esaminata.
-7. Ai lavoratori frontalieri non è applicabile alcun limite quantitativo.
+46
+
+RS 0.142.112.681
 
 95
 
@@ -6133,6 +6150,10 @@ paragrafo 2. Ciascuno Stato membro può chiedere che la situazione venga esamina
 
 Ordinamento tariffale AELS
 
+6. La Svizzera comunica regolarmente e tempestivamente al Consiglio le statistiche
+e le informazioni utili, comprese le misure d’applicazione delle disposizioni del
+paragrafo 2. Ciascuno Stato membro può chiedere che la situazione venga esaminata.
+7. Ai lavoratori frontalieri non è applicabile alcun limite quantitativo.
 8. Le disposizioni transitorie in materia di sicurezza sociale e di trasferimento dei
 contributi ai fondi per la disoccupazione sono disciplinate dai protocolli l, 2 e 3
 all’appendice 2.
@@ -6178,15 +6199,14 @@ In caso di gravi difficoltà di ordine economico o sociale, il Comitato si riuni
 richiesta di uno Stato membro, al fine di esaminare le misure adeguate per porre
 rimedio alla situazione. Il Consiglio può decidere le misure da adottare entro
 60 giorni dalla data della richiesta. Tale termine può essere prorogato dal Consiglio.
-La portata e la durata delle misure si limitano a quanto strettamente indispensabile
-per porre rimedio alla situazione. Le misure scelte devono perturbare il meno possibile il funzionamento del presente allegato.
-
 96
 
 0.632.31
 
 AELS. Conv.
 
+La portata e la durata delle misure si limitano a quanto strettamente indispensabile
+per porre rimedio alla situazione. Le misure scelte devono perturbare il meno possibile il funzionamento del presente allegato.
 Art. 16
 
 Riferimento al diritto comunitario
@@ -6230,15 +6250,15 @@ luogo di residenza.
 3. Nessun elemento del presente allegato vieta agli Stati membri di adottare o di
 applicare misure volte a garantire l’imposizione, il pagamento o il recupero effettivo
 delle imposte o a prevenire l’evasione fiscale conformemente alle disposizioni della
-normativa tributaria nazionale o agli accordi volti a evitare la doppia imposizione tra
-gli Stati membri, oppure altre intese fiscali.
-
 97
 
 0.632.31
-Art. 20
 
 Ordinamento tariffale AELS
+
+normativa tributaria nazionale o agli accordi volti a evitare la doppia imposizione tra
+gli Stati membri, oppure altre intese fiscali.
+Art. 20
 
 Relazione con gli accordi bilaterali in settori diversi dalla sicurezza
 sociale e dalla doppia imposizione
@@ -12282,8 +12302,8 @@ anteriore della carta del conducente è modificato come segue:
 
 87
 
-Aggiornato dal n. 1 della Dec. n. 3/2010 del Consiglio del 20 set. 2010, in vigore dal 20
-set. 2010 (RU 2011 1551)
+Aggiornato dal n. 1 della Dec. n. 3/2010 del Consiglio del 20 set. 2010, in vigore per la
+Svizzera dal 20 set. 2010 (RU 2011 1551)
 
 215
 
@@ -14979,7 +14999,7 @@ Fatto a Vaduz, il 21 giugno 2001, in un solo esemplare in inglese, facente fede,
 sarà depositato presso il Governo di Norvegia.
 (Seguono le firme)
 
-Campo di applicazione di emendamento il 1° giugno 2002
+Campo d'applicazione dell'emendamento il 1° giugno 2002
 Stati partecipanti
 
 Ratifica

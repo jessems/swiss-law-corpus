@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (mit Anhängen, Schlussakte und Erkl.)"
 lang: "de"
-version: "2010-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20100920/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20100920-de-pdf-a.pdf"
+version: "2011-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20110331/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20110331-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20013
 Schweizerische Ratifikationsurkunde hinterlegt am 12. April 2002
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 20. September 2010)
+(Stand am 31. März 2011)
 
 Die Republik Island,
 das Fürstentum Liechtenstein,
@@ -4485,10 +4485,9 @@ Richtlinie 75/502/EWG der Kommission vom 25. Juli 1975 zur Beschränkung des Ver
 
 –
 
-Entscheidung 81/675/EWG der Kommission vom 28. Juli 1981 zur Feststellung, dass bestimmte Verschlusssysteme nichtwiederverwendbare Verschlusssysteme im Sinne der Richtlinien 66/400/EWG, 66/401/EWG,
-66/402/EWG, 69/208/EWG und 70/458/EWG des Rates sind (ABl. L 246
-vom 29.8.1981, S. 26), zuletzt geändert durch die Entscheidung
-86/563/EWG der Kommission (ABl. L 327 vom 22.11.1986, S. 50).
+Entscheidung 81/675/EWG der Kommission vom 28. Juli 1981 zur Feststellung, dass bestimmte Verschlusssysteme nichtwiederverwendbare Verschlusssysteme im Sinne der Richtlinien 66/400/EWG, 66/401/EWG, 66/402/EWG,
+69/208/EWG und 70/458/EWG des Rates sind (ABl. L 246 vom 29.8.1981,
+S. 26), zuletzt geändert durch die Entscheidung 86/563/EWG der Kommission (ABl. L 327 vom 22.11.1986, S. 50).
 Unter Ausschluss von Saatgut von Landsorten, das zum freien Verkehr in der Schweiz
 zugelassen ist.
 Gegebenenfalls nur für Getreidesaatgut.
@@ -5146,26 +5145,27 @@ Art. 2
 Begriffsbestimmungen
 
 1. Für die Zwecke dieses Anhangs bedeuten:
+–
 
 31
 
 78
 
-–
-
 «EWR-EFTA-Staaten» jene Mitglieder der Europäischen Freihandelsassoziation, welche sich am Europäischen Wirtschaftsraum beteiligen, d.h. die
 Republik Island, das Fürstentum Liechtenstein und das Königreich Norwegen;
+
+Fassung gemäss Ziff. 2 des Beschlusses Nr. 2/2009 des Rates vom 16. Juni 2009
+(AS 2010 4063). Bereinigt gemäss Ziff. 1 des Beschlusses Nr. 1/2011 des Rates vom
+31. März 2011, in Kraft getreten für die Schweiz am 31. März 2011 (AS 2011 2983).
+
+0.632.31
+
+EFTA-Übereink.
 
 –
 
 «Konformitätsbewertung» die systematische Prüfung zwecks Festlegung,
 inwieweit ein Produkt, ein Verfahren oder eine Dienstleistung den festgelegten Anforderungen genügt;
-Fassung gemäss Ziff. 2 des Beschlusses Nr. 2/2009 des Rates vom 16. Juni 2009, in Kraft
-getreten für die Schweiz am 1. Sept. 2010 (AS 2010 4063).
-
-0.632.31
-
-EFTA-Übereink.
 
 –
 
@@ -5185,8 +5185,8 @@ Geltungsbereich und Inhalt
 
 1. Der Geltungsbereich dieses Anhangs ist mit demjenigen des Abkommens zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft
 über die gegenseitige Anerkennung von Konformitätsbewertungen32 identisch, wie
-zuletzt geändert durch den Beschluss des Gemischten Ausschusses Nr. 2/2008 vom
-16. Mai 2008.33
+zuletzt geändert durch den Beschluss des Gemischten Ausschusses Nr. 1/2009 vom
+21. Dezember 200933.
 2. Wird der Inhalt des Abkommens zwischen der Europäischen Gemeinschaft und
 der Schweizerischen Eidgenossenschaft über die gegenseitige Anerkennung von
 Konformitätsbewertungen angepasst, erwägen die Parteien dieses Abkommens eine
@@ -5206,10 +5206,10 @@ Gesetzgebung auch als gleichwertig mit der EWR-Gesetzgebung beurteilt.34
 33
 34
 
-ABl L 114, 30.4.2002, S. 369.
-ABl L 158, 19.6.2009, S. 1.
+SR 0.946.526.81; ABl L 114, 30.4.2002, S. 369.
+AS 2010 4003; ABl L 147, 12.6.2010, S. 11.
 Betreffend die als gleichwertig beurteilte Gesetzgebung, siehe Abs. 2 von Art. 1 des MRA
-EG-Schweiz.
+EG–Schweiz.
 
 79
 
@@ -5406,6 +5406,7 @@ Elektrische Betriebsmittel und elektromagnetische Verträglichkeit
 15. Inspektion der guten Herstellungspraxis für Arzneimittel und Zertifizierung
 der Chargen
 16. Bauprodukte
+17. Aufzüge
 
 37
 
@@ -5739,6 +5740,20 @@ National Office of Building Technology and Administration
 Schweiz:
 
 Bundesamt für Bauten und Logistik (BBL)
+
+17. Aufzüge
+EWR-EFTA-Staaten
+Island:
+Liechtenstein:
+Norwegen:
+
+Ministry of Welfare
+Amt für Handel und Transport
+National Office of Building Technology and Administration
+
+Schweiz:
+
+Staatssekretariat für Wirtschaft (SECO)
 
 89
 
