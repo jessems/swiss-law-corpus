@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/43585/it"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/43587/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -60,7 +60,7 @@ gen. 2008
 7) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
-1.1.2011
+1.7.2011
 
 1
 
@@ -136,7 +136,7 @@ franchi per unità sono addebitate al conto di gestione corrente.
 
 2
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -168,11 +168,11 @@ importante devono essere creati accantonamenti.
 Gli accantonamenti sono rischi di perdita o impegni nei confronti di
 terzi, già esistenti alla data di chiusura del bilancio, ma indeterminati
 quanto all'ammontare e al momento del loro verificarsi. Devono essere dichiarati in modo chiaro, essere utilizzati conformemente alla loro destinazione e sciolti non appena vengono meno i presupposti.
-3
+3 1)
 Per la costituzione e l'utilizzo di riserve conformemente alla loro
-destinazione è necessaria una base legale e l'approvazione del Gran
-Consiglio.
-Art. 12 1)
+destinazione sono necessarie una base legale e l'approvazione del Gran
+Consiglio. Le decisioni necessarie possono essere richieste con il messaggio sul preventivo o sul consuntivo.
+Art. 12 2)
 1
 I beni finanziari si compongono degli attivi liquidi, degli averi, degli Beni finanziari e
 investimenti di capitale, degli acquisti provvisionali di terreno e delle gia- fondi di terzi
@@ -180,18 +180,18 @@ cenze.
 2
 Il Dipartimento delle finanze e dei comuni provvede a un'efficiente gestione del tesoro. Esso decide illimitatamente sulle transazioni sul
 mercato monetario. Esso decide inoltre sugli investimenti nel mercato dei
-capitali e sull'alienazione di immobilizzazioni finanziarie, nonché sulla
-
-1) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
+1) Testo giusta DG dell'8 marzo 2011; entrato in vigore il 1° aprile 2011
+2) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
-1.1.2011
+1.7.2011
 
 3
 
 710.110
 
 Ordinanza sulla gestione finanziaria
+capitali e sull'alienazione di immobilizzazioni finanziarie, nonché sulla
 nuova assunzione di capitale di terzi a lungo termine fino a dieci milioni
 di franchi.
 3
@@ -236,10 +236,7 @@ beni amministrativi 2)
 
 delle uscite per investimenti e dall'iscrizione al passivo delle entrate per
 investimenti, nonché dagli ammortamenti in base all'articolo 15.
-2
-Per la determinazione degli ammortamenti fa stato il valore contabile al
-1° gennaio, al quale si aggiungono gli investimenti netti del relativo anno
-contabile.
+
 1) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
@@ -252,15 +249,19 @@ contabile.
 
 4
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
 710.110
 
+Per la determinazione degli ammortamenti fa stato il valore contabile al
+1° gennaio, al quale si aggiungono gli investimenti netti del relativo anno
+contabile.
+3
 Modifiche nei beni amministrativi devono essere registrate nel conto
 amministrativo.
-3
+2
 
 Art. 15
 1
@@ -301,29 +302,24 @@ complementare da fondi pubblici generali previsti a norma di legge.
 Qualora sussista un obbligo di interessi, sugli impegni e sugli anticipi
 dei finanziamenti speciali devono essere pagati i tassi d'interesse stabiliti
 dal Dipartimento delle finanze e dei comuni.
-3
-Il Governo annulla i finanziamenti speciali, il cui scopo di utilizzo è venuto meno o non può più essere perseguito in modo adeguato.
-
 1) Testo giusta DG del 18 apr. 2006; posto in vigore retroattivamente al 31 dic.
 
 2005
 2) Abrogazione giusta DG del 16 apr. 2007; entrata in vigore il 1° mag. 2007
 3) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
-1.1.2011
+1.7.2011
 
 5
 
 710.110
 
 Ordinanza sulla gestione finanziaria
+Il Governo annulla i finanziamenti speciali, il cui scopo di utilizzo è venuto meno o non può più essere perseguito in modo adeguato.
+3
 
 Fondi, lasciti e
 fondazioni
-
-Art. 19
-Il Governo stabilisce in regolamenti le competenze decisionali e amministrative e le ulteriori prescrizioni necessarie relative ai singoli fondi,
-lasciti e fondazioni.
 
 Compensazioni
 interne
@@ -331,6 +327,9 @@ interne
 Ripartizione dei
 ricavi TTPCP
 
+Art. 19
+Il Governo stabilisce in regolamenti le competenze decisionali e amministrative e le ulteriori prescrizioni necessarie relative ai singoli fondi,
+lasciti e fondazioni.
 Art. 20
 1
 Le compensazioni interne sono accrediti e addebiti tra servizi per prestazioni fornite.
@@ -355,9 +354,8 @@ III.
 
 Piano finanziario
 
-Piano finanziario, piano dei compiti e finanziario
+2)Piano finanziario, piano dei compiti e finanziario
 integrato, preventivo, crediti e consuntivo
-2)
 
 Art. 22
 Il piano finanziario da redigere annualmente contiene segnatamente:
@@ -365,19 +363,21 @@ a) una visione d'insieme delle spese e dei ricavi futuri del conto di gestione c
 b) una visione d'insieme degli investimenti prevedibili;
 c) una stima del fabbisogno finanziario e della sua copertura;
 d) una panoramica dello sviluppo del patrimonio e dei debiti;
-e) un quadro delle conseguenze finanziarie ed eventualmente dei
-provvedimenti precauzionali da adottare.
 
 1) Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
 2) Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
 
 6
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
+e)
 
 710.110
+
+un quadro delle conseguenze finanziarie ed eventualmente dei
+provvedimenti precauzionali da adottare.
 
 Art. 22a 1)
 1
@@ -421,7 +421,7 @@ particolare dai seguenti dati:
 2008
 4) Testo giusta DG del 16 apr. 2007; entrato in vigore il 1° mag. 2007
 
-1.1.2011
+1.7.2011
 
 7
 
@@ -484,7 +484,7 @@ AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 
 8
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -527,7 +527,6 @@ commentate nel rapporto di gestione.
 4 7)
 I Dipartimenti decidono in merito a sorpassi di credito ai sensi
 dell'articolo 23 capoverso 2 lettera e della legge sulla gestione e sulla
-
 1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 2) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
@@ -545,7 +544,7 @@ AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 6) CSC 710.100
 7) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
-1.1.2011
+1.7.2011
 
 9
 
@@ -586,7 +585,8 @@ crediti
 
 Art. 29 5)
 Ai sensi dell'articolo 23 capoverso 2 lettera i della legge della legge sulla
-
+gestione e sulla vigilanza finanziaria 6) i servizi possono procedere a
+trasferimenti di crediti tra i loro preventivi globali. Trasferimenti importanti devono essere commentati nel rapporto di gestione. Hanno la prece
 1) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
@@ -600,25 +600,24 @@ AGS 2007, FUC 1053; entrato in vigore il 1° apr. 2007
 4) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 5) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
+6) CSC 710.100
 
 10
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
 710.110
 
-gestione e sulla vigilanza finanziaria 1) i servizi possono procedere a
-trasferimenti di crediti tra i loro preventivi globali. Trasferimenti importanti devono essere commentati nel rapporto di gestione. Hanno la prece
 denza limitazioni relative a trasferimenti di crediti per il personale conformemente all'articolo 28.
-Art. 29a 2)
+Art. 29a 1)
 I ricavi supplementari possono essere utilizzati soltanto nella misura in Utilizzo di entrate
 supplementari
 cui sono necessari per il raggiungimento degli effetti e obiettivi fissati.
-Art. 30 3)
+Art. 30 2)
 Ai sensi dell'articolo 23 capoverso 2 lettera i della legge della legge sulla Trasferimenti di
-per costrugestione e sulla vigilanza finanziaria 4) i trasferimenti all'interno dei crediti
+per costrugestione e sulla vigilanza finanziaria 3) i trasferimenti all'interno dei crediti
 zione di strade
 crediti d'investimento per lo sviluppo di strade nazionali, cantonali e
 strade di collegamento (gruppo di conto 501) possono venire autorizzati,
@@ -646,31 +645,29 @@ massimo il 10 percento della somma di credito.
 3
 Se un progetto contiene dal punto di vista del diritto finanziario sia spese
 nuove che vincolate, esse devono essere determinate e dichiarate.
-
-1) CSC 710.100
-2) Introduzione giusta DG del 16 apr. 2007; entrata in vigore il 1° mag. 2007
-3) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
-
-ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
-4) CSC 710.100
-
-1.1.2011
-
-11
-
-710.110
-
-Ordinanza sulla gestione finanziaria
+4
 I costi devono venire calcolati secondo lo stato dei prezzi più attuale.
 Qualora si debba tenere conto di un futuro rincaro, il credito d'impegno
 deve essere provvisto di una clausola sul prezzo.
 5
 Il presunto momento del verificarsi dei costi deve essere indicato nella
 richiesta.
+1) Introduzione giusta DG del 16 apr. 2007; entrata in vigore il 1° mag. 2007
+2) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
+
+ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
+3) CSC 710.100
+
+1.7.2011
+
+11
+
+710.110
+
+Ordinanza sulla gestione finanziaria
 6
 Nel conto amministrativo deve essere tenuto per quanto possibile un
 conto separato per ogni credito d'impegno.
-4
 
 3. Procedura
 
@@ -709,30 +706,34 @@ Art. 35
 1
 Per spese supplementari dovute al rincaro e alla legislazione non è
 necessario un credito aggiuntivo.
+2 3)
+I Dipartimenti sottopongono al Governo le domande di credito aggiuntivo. Il Governo trasmette per approvazione al Gran Consiglio, su riserva
 1) Testo giusta DG del 18 apr. 2006; posto in vigore retroattivamente al 31 dic.
 
 2005
 2) Introduzione giusta DG del 18 apr. 2006; posta in vigore retroattivamente al 31
 
 dic. 2005
+giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
+ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
+AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
+
+3) Testo
 
 12
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
 710.110
 
-1)I Dipartimenti sottopongono al Governo le domande di credito aggiuntivo. Il Governo trasmette per approvazione al Gran Consiglio, su riserva
 di un'eventuale votazione popolare, le richieste di credito aggiuntivo
 decretate.
-3 2)
+3 1)
 I crediti aggiuntivi devono essere richiesti al Gran Consiglio con un
 messaggio speciale, nella misura in cui sia anche stato richiesto con un
 messaggio speciale il relativo credito d'impegno.
-2
-
 Art. 36
 Un credito d'impegno deve essere conteggiato, non appena il progetto è 6. Conteggio
 stato realizzato e sono stati definitivamente garantiti e stabiliti eventuali
@@ -744,7 +745,7 @@ l'accantonamento devono essere compensate tramite il conto amministrativo. Gli a
 3
 Per il corretto allestimento del conteggio è responsabile il servizio che
 ha sviluppato il progetto.
-4 3)
+4 2)
 Il Dipartimento competente approva i conteggi d'intesa con il Dipartimento delle finanze e dei comuni. Fanno eccezione i conteggi che sono
 stati approvati dalla Confederazione. Questi devono essere approvati dal
 Dipartimento delle finanze e dei comuni.
@@ -754,10 +755,12 @@ Art. 37
 Il rapporto sul consuntivo si compone del conto amministrativo, del Consuntivo
 conto delle giacenze, del conto di finanziamento e del conto del flusso di
 fondi.
-2 4)
+2 3)
 Esso deve essere completato da un allegato che fornisca informazioni
 più dettagliate sulla situazione patrimoniale, finanziaria e di reddito del
 Cantone. Dal punto di vista contenutistico esso si basa sulle norme
+generalmente riconosciute sulla stesura del rendiconto delle gestioni
+finanziarie pubbliche. Esso deve contenere in particolare i seguenti dati:
 1
 
 1) Testo
@@ -765,23 +768,18 @@ Cantone. Dal punto di vista contenutistico esso si basa sulle norme
 giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
 ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
 AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
-2) Testo giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
-ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
-AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
-3) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
+2) Testo giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del Governo
 ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
-4) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
+3) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
-1.1.2011
+1.7.2011
 
 13
 
 710.110
 
 Ordinanza sulla gestione finanziaria
-generalmente riconosciute sulla stesura del rendiconto delle gestioni
-finanziarie pubbliche. Esso deve contenere in particolare i seguenti dati:
-a) 1)un rapporto esplicativo con le proposte di decisione del Governo
+1)un rapporto esplicativo con le proposte di decisione del Governo
 rispettivamente del Tribunale cantonale e del Tribunale amministrativo a destinazione del Gran Consiglio;
 b) 2)il confronto con il preventivo e il conto dell'anno precedente, nonché la motivazione per divergenze sostanziali rispetto al preventivo;
 c) la strutturazione funzionale delle spese;
@@ -799,6 +797,8 @@ sull'esistenza di finanziamenti speciali.
 3
 L'Amministrazione delle finanze coordina dal profilo temporale e materiale i lavori per la chiusura del consuntivo ed emana le istruzioni
 necessarie.
+
+a)
 
 IV.
 Principi per il
@@ -819,6 +819,7 @@ interesse per l'operazione.
 3
 Vengono di regola riscosse tasse forfettarie. Possono venire anche
 fatturate prestazioni e spese particolari.
+
 1) Testo
 
 giusta ordinanza governativa sull'adeguamento e sull'abrogazione di
@@ -831,7 +832,7 @@ AGS 2007, FUC 1054; entrato in vigore il 1° apr. 2007
 
 14
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -886,7 +887,7 @@ amministrative del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 3) CSC 710.100
 4) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 2008
-1.1.2011
+1.7.2011
 
 15
 
@@ -973,7 +974,7 @@ ai dipartimenti e ai servizi, CSC 170.340, entrato in vigore il 1° gennaio 2009
 
 16
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -1024,7 +1025,7 @@ Governo ai dipartimenti e ai servizi, CSC 170.340, entrata in vigore il
 4) Introduzione giusta ordinanza governativa sull'adeguamento e sull'abrogazione
 di ordinanze governative alla legge sull'organizzazione giudiziaria art. 1, n. 9;
 AGS 2007, FUC 1054; entrata in vigore il 1° apr. 2007
-1.1.2011
+1.7.2011
 
 17
 
@@ -1085,7 +1086,7 @@ gen. 2008
 
 18
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -1145,7 +1146,7 @@ Governo ai dipartimenti e ai servizi, CSC 170.340, entrata in vigore il
 4) Abrogazione giusta art. 1 n. 14 dell'ordinanza sulla delega di competenze del
 Governo ai dipartimenti e ai servizi, CSC 170.340, entrata in vigore il
 1° gennaio 2009
-1.1.2011
+1.7.2011
 
 19
 
@@ -1231,7 +1232,7 @@ servizi più grandi questa competenza può essere concessa, previa
 
 20
 
-1.1.2011
+1.7.2011
 
 Ordinanza sulla gestione finanziaria
 
@@ -1283,7 +1284,7 @@ complessive prevedibili del Cantone.
 1) Testo giusta DG del 22 gen. 2008; posto in vigore retroattivamente al 1° gen.
 
 2008
-1.1.2011
+1.7.2011
 
 21
 
@@ -1325,4 +1326,4 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 22
 
-1.1.2011
+1.7.2011
