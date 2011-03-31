@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/699"
 title: "Ordonnance du 15 octobre 2008 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20100101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -77,6 +77,7 @@ le traitement des données.
 
 données qui relèvent de leur domaine. Elles sont en particulier responsables de
 l’exactitude des données qu’elles annoncent ou introduisent.
+
 RO 2008 5013
 1
 RS 361
@@ -170,9 +171,9 @@ l’art. 15, al. 1, let. a, LSIP;
 
 RS 0.211.230.02
 
-Ordonnance RIPOL
-
 361.0
+
+O RIPOL
 
 c.
 
@@ -213,9 +214,7 @@ consulter des données directement (en ligne):
 a.
 
 fedpol, le Ministère public de la Confédération, l’Administration fédérale
-des douanes, de même que les autorités cantonales de police, en ce qui
-concerne les signalements de personnes, de véhicules et les infractions non
-élucidées, y compris la recherche d’objets;
+des douanes, de même que les autorités cantonales de police, en ce qui concerne les signalements de personnes, de véhicules et les infractions non élucidées, y compris la recherche d’objets;
 
 b.
 
@@ -276,8 +275,7 @@ sûreté intérieure;
 
 k.
 
-les autorités chargées de l’exécution des peines et mesures, en ce qui
-concerne les signalements de personnes;
+les autorités chargées de l’exécution des peines et mesures, en ce qui concerne les signalements de personnes;
 
 l.
 
@@ -340,7 +338,9 @@ renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121
 Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
 renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 
-Ordonnance RIPOL
+361.0
+
+O RIPOL
 
 c.
 
@@ -353,8 +353,6 @@ les autorités assumant des tâches relevant du droit des étrangers;
 e.
 
 les bureaux nationaux d’Interpol.
-
-361.0
 
 3 Fedpol, la Direction générale des douanes et les autorités cantonales de police
 
@@ -566,7 +564,9 @@ d.
 
 ordre de recherche;
 
-Ordonnance RIPOL
+361.0
+
+O RIPOL
 
 e.
 
@@ -600,8 +600,6 @@ l.
 
 date d’évasion;
 
-361.0
-
 m. date de révocation;
 n.
 
@@ -611,9 +609,9 @@ o.
 
 indices de révocation.
 
-4 La diffusion active des recherches «autres messages» contient les données suivan-
+4 La diffusion active des recherches «autres messages» contient les données sui-
 
-tes:
+vantes:
 a.
 
 no de référence;
@@ -829,7 +827,7 @@ k.
 
 alarme;
 
-Ordonnance RIPOL
+O RIPOL
 
 l.
 
@@ -1077,9 +1075,9 @@ m. date et motif de la révocation.
 
 10
 
-Ordonnance RIPOL
-
 361.0
+
+O RIPOL
 
 6 L’entité principale «Données concernant le véhicule relatives à l’auteur et à la
 
@@ -1264,10 +1262,10 @@ requiert la diffusion nationale.
 2 Les signalements se rapportant aux buts énoncés à l’art. 15, al. 1, let. d à f et i,
 
 LSIP, sont diffusés dans l’ensemble de la Suisse (recherches nationales).
-3 Les signalements nationaux sont introduits dans le RIPOL par l’autorité requéran-
+3 Les signalements nationaux sont introduits dans le RIPOL par l’autorité requé-
 
-te. Les signalements nationaux de personnes connues nominalement ne sont diffusés
-qu’après avoir été contrôlés par fedpol.
+rante. Les signalements nationaux de personnes connues nominalement ne sont
+diffusés qu’après avoir été contrôlés par fedpol.
 4 Les signalements nationaux se rapportant à des infractions non élucidées et à la
 
 recherche d’objets, ainsi que les signalements régionaux sont diffusés dans le
@@ -1302,9 +1300,9 @@ leur saisie par les autorités cantonales de police. L’autorité requérante p
 un signalement pendant un mois. Un avis de recherche de véhicule est radié après
 12
 
-Ordonnance RIPOL
-
 361.0
+
+O RIPOL
 
 deux mois si l’autorité requérante ne le maintient pas expressément. Lorsque le
 signalement est maintenu, fedpol le contrôle et confirme le caractère définitif de la
@@ -1383,9 +1381,10 @@ Coordination et prestation de service de la police
 
 par les directives du CI du 27 septembre 2004 concernant la sécurité informatique
 dans l’administration fédérale.
-3 Les autorités concernées adoptent, dans leur domaine, les mesures organisationnel-
+3 Les autorités concernées adoptent, dans leur domaine, les mesures organisation-
 
-les et techniques qui s’imposent conformément aux dispositions légales sur la protection des données.
+nelles et techniques qui s’imposent conformément aux dispositions légales sur la
+protection des données.
 4 Le fournisseur de prestations informatiques mandaté par le DFJP veille à ce que les
 
 données et les programmes du RIPOL puissent être reconstitués en cas de panne, de
@@ -1438,9 +1437,9 @@ dix ans au plus.
 3 Les données relatives à la recherche de véhicules sont conservées pendant dix ans
 
 au plus.
-4 Les dispositions suivantes s’appliquent aux infractions non élucidées et à la recher-
+4 Les dispositions suivantes s’appliquent aux infractions non élucidées et à la re-
 
-che d’objets:
+cherche d’objets:
 a.
 
 14
@@ -1450,17 +1449,17 @@ les signalements peuvent être consultés au plus tard jusqu’à ce que:
 2. l’objet concerné ait été trouvé sans qu’aucun auteur d’infraction ne soit
 recherché,
 
-Ordonnance RIPOL
-
-3.
-4.
+O RIPOL
 
 361.0
+
+3.
 
 l’auteur de l’infraction ait été identifié et que l’objet concerné ait été
 trouvé,
 l’infraction soit frappée de prescription absolue;
 
+4.
 b.
 
 lorsque l’une des conditions énoncées à la let. a, ch. 1 à 3, est remplie, les
@@ -1480,9 +1479,8 @@ les contraventions sont radiées après une année, lorsque les conditions menti
 témoins, à des représentants légaux et à des titulaires de documents
 d’identité doivent être radiées dans le même délai.
 
-5
+5 Les données relatives aux enfants présentant des risques élevés d’enlèvement ou à
 
-Les données relatives aux enfants présentant des risques élevés d’enlèvement ou à
 des personnes susceptibles de commettre un tel enlèvement sont conservées tout au
 plus un an après qu’elles ont été introduites.
 
@@ -1554,51 +1552,18 @@ La présente ordonnance entre en vigueur le 5 décembre 2008.
 [RO 1995 3641, 1996 2685 appendice 3 ch. 3, 2000 2951, 2002 3151 art. 60 ch. 3,
 2004 4813 annexe ch. 8, 2006 937]
 
-17
+361.0
 
-12
-
-B
-
-B
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
-
-autorités cantonales de police
-autorités assumant des tâches relevant du droit des étrangers
-offices de la circulation routière
-offices cantonaux de l’industrie, des arts et métiers et du travail
-polices municipales
-polices communales
-autorités chargées de l’exécution des peines et mesures
-représentations suisses à l’étranger
-Service d’Interpol et Secrétariat général
+O RIPOL
 
 Annexe12
 (art. 6, al. 1)
 
-361.0
-
-Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010
-(RS 121.1).
-
-1. Banque de données concernant
-des personnes
-B = RIPOL
-Contrôle si enregistré ou pas
-
-POCA
-POLET
-OCR
-OCIAMT
-POMU
-POCO
-PM
-RE
-IP
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
+Autorisation de traiter ou de visualiser les données enregistrées dans le RIPOL
+A = visualisation
+B = contrôle si enregistré ou pas
+C = visualisation uniquement des étrangers enregistrés
+M = mutation
 Abréviations:
 OFP
 fedpol
@@ -1625,290 +1590,440 @@ autorités de la justice militaire
 SRC
 Service de renseignement de la Confédération
 
-A = visualisation
-B = contrôle si enregistré ou pas
-C = visualisation uniquement des étrangers enregistrés
-M = mutation
+POCA
+POLET
+OCR
+OCIAMT
+POMU
+POCO
+PM
+RE
+IP
 
-Autorisation de traiter ou de visualiser les données enregistrées dans le RIPOL
+autorités cantonales de police
+autorités assumant des tâches relevant du droit des étrangers
+offices de la circulation routière
+offices cantonaux de l’industrie, des arts et métiers et du travail
+polices municipales
+polices communales
+autorités chargées de l’exécution des peines et mesures
+représentations suisses à l’étranger
+Service d’Interpol et Secrétariat général
 
-Ordonnance RIPOL
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
-M
+1. Banque de données concernant
+des personnes
+B = RIPOL
+Contrôle si enregistré ou pas
+12
 
-M
+17
 
-M
+B
 
-M
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
-M
+B
 
-M
+Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010
+(RS 121.1).
 
-M
+361.0
 
-M
+Coordination et prestation de service de la police
 
-M
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
-A
-
-M
-
-M
-
-A
-
-M
-
-Date, lieu, pays de naissance:
-
-Sexe:
-
-Nationalité, lieu d’origine:
-
-Etat civil:
-
-Parents:
-
-Conjoint:
-
-Genre de nom:
-
-Données de:
-
-Dossiers:
-
-Date de saisie:
-
-Statut:
-
-Révocation de la personne (seulement
-identité complémentaire):
-
-Détenteur des données:
-
-Alarme:
-
-18
-
-M
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 a. Schéma de données de personnes
 Nom, prénom:
 
 M
 
-A
-
-–
-
-A
-
-A
-
 M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-–
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
 
 M A
 
-M A
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Date, lieu, pays de naissance:
+
+M
+
+M
 
 M A
 
-M A
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Sexe:
+
+M
+
+M
 
 M A
 
-M A
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Nationalité, lieu d’origine:
+
+M
+
+M
 
 M A
 
-M A
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Etat civil:
+
+M
+
+M
 
 M A
 
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Parents:
+
+M
+
+M
+
 M A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Conjoint:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Genre de nom:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Données de:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Dossiers:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+Date de saisie:
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+A A
+
+A
+
+C
+
+A
+
+A
+
+A A
+
+Statut:
+
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Révocation de la personne (seulement
+identité complémentaire):
+
+M
+
+–
+
+–
+
+–
+
+–
+
+–
+
+M
+
+–
 
 –
 
 A
 
-A A
+M
 
 –
 
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-M
-
-A
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
+–
 
 –
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
 –
 
-A A
+Détenteur des données:
 
-A A
+A
 
-A A
+A
 
-A A
+A
 
-A A
-
-A A
-
-A A
+A
 
 A A
 
+A
+
+A
+
 A A
 
+A
+
+C
+
+A
+
+A
+
 A A
 
-A A
-
-A A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Coordination et prestation de service de la police
-
-M
-
-A
+Alarme:
 
 M
 
@@ -1918,51 +2033,11 @@ A
 
 M
 
-M
+A
+
+A
 
 M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
 
 C
 
@@ -1970,55 +2045,9 @@ M
 
 A
 
-–
-
 A
 
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+18
 
 A
 
@@ -2027,119 +2056,42 @@ A
 A
 
 –
-
-A
-
-A A
-
-–
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 361.0
 
-A
+O RIPOL
 
-A
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
-M
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
-M
-
-M
+Indices d’identification:
 
 M
 
 M
 
-M
+M A
+
+A A
 
 M
-
-M
-
-M
-
-Ordre de recherche, motif de la recherche et de la publication:
-
-M
-Date de contrôle, d’expiration
-d’impression, d’échéance et de décision
-et de saisie de la recherche:
-
-M
-
-Date d’évasion:
-
-Publication:
-
-Autorité, no de dossier:
-
-Plaque d’immatriculation et catégorie:
-
-Code d’erreur:
-
-Statut de la recherche:
-
-Indices de révocation et de recherche
-
-Peine:
-
-Indices de révocation et de recherche:
-
-19
-
-A
-
-M
-
-Diffusion:
 
 A
 
 A
 
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
+A A
 
 M
+
+C
+
+M
+
+A
+
+A A
 
 b. Schéma de données de la recherche
 et de la publication
@@ -2147,162 +2099,6 @@ Indice:
 
 M
 
-M
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-–
-
-–
-
-A A
-
-A A
-
-–
-
-A A
-
-–
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
@@ -2311,91 +2107,45 @@ A
 
 A A
 
-A A
+M
 
-–
+A
 
-A A
-
-–
+A
 
 A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Indices d’identification:
-
-Ordonnance RIPOL
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
 
 M
 
 C
 
-C
+A
 
-–
+A
 
-C
+A A
 
-–
+Diffusion:
 
-C
+M
 
-C
+A
 
-C
+A
 
-C
+A
 
-C
+A A
 
-C
+M
 
-C
+A
 
-C
+A
+
+A A
+
+M
 
 C
 
@@ -2403,27 +2153,9 @@ A
 
 A
 
-–
+A A
 
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+Date d’évasion:
 
 M
 
@@ -2431,90 +2163,517 @@ A
 
 A
 
+A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Ordre de recherche, motif de la recherche et de la publication:
+
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+M
+Date de contrôle, d’expiration
+d’impression, d’échéance et de décision
+et de saisie de la recherche:
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Publication:
+
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Autorité, no de dossier:
+
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Plaque d’immatriculation et catégorie:
+
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Code d’erreur:
+
+M
+
+–
+
+–
+
+–
+
+–
+
+–
+
+M
+
 –
 
 A
 
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+M
 
 –
 
 –
 
-A A
-
-A A
+–
 
 –
 
+Statut de la recherche:
+
+M
+
+A
+
+A
+
+A
+
 A A
+
+M
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Indices de révocation et de recherche
+
+M
 
 –
 
-A A
+–
+
+–
+
+–
+
+–
+
+M
+
+–
+
+A
+
+M
+
+–
+
+–
+
+–
+
+–
+
+Peine:
+
+M
+
+A
+
+A
+
+A
 
 A A
 
-A A
+M
+
+A
+
+A
 
 A A
 
-A A
+M
+
+C
+
+A
+
+A
 
 A A
 
-A A
+Indices de révocation et de recherche:
+
+M
+
+A
+
+A
+
+A
 
 A A
 
+M
+
+A
+
+A
+
 A A
 
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
+M
+
+C
+
+A
+
+A
+
+A A
+
+19
+
+A
+
+A
+
+–
+
+–
 
 361.0
 
-M
-M
+Coordination et prestation de service de la police
+
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
+Adresse:
 
 M
 
-M
+A
+
+A
+
+A
+
+A A
 
 M
 
-M
+A
+
+–
+
+A A
 
 M
 
-M
+C
+
+A
+
+A
+
+A A
+
+Profession:
 
 M
 
-M
+A
+
+A
+
+A
+
+A A
 
 M
+
+A
+
+–
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Autorité requérante, référence, mandat
+d’arrêt/décision:
+
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+–
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+Lieu et date du délit:
+
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+–
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
 
 Tribunal, date du jugement:
 
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+–
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
 Indices liés à l’ordre de publication:
+
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+–
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
 
 c. Diffusion active des recherches selon
 personnes connues nominalement:
@@ -2523,610 +2682,555 @@ M
 
 M
 
-Lieu et date du délit:
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
 
 Diffusion:
 
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
 Priorité:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
 
 Ordre de recherche:
 
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
 Indice:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
 
 Référence interne:
 
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
 Statut:
 
+M
+
+M
+
+M –
+
+–
+
+–
+
+M
+
+–
+
+–
+
+A
+
+M
+
+–
+
+M
+
+–
+
+–
+
 Signalement:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
 
 20
 
 A
 
-M
-
-Autorité requérante, référence, mandat
-d’arrêt/décision:
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-Profession:
-
-A
-
-M
-
-Adresse:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M A
-
-M –
-
-M A
-
-M A
-
-M A
-
-M A
-
-M A
-
-M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 –
-
-A A
-
-–
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-A A
-
-–
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Coordination et prestation de service de la police
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-A A
-
-–
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 361.0
 
-M
+O RIPOL
+
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
+Motif de la recherche:
 
 M
 
 M
 
-M
+M A
+
+A A
 
 M
 
-M
+A
+
+A
+
+A A
 
 M
 
-M
+C
 
 M
 
-M
+A
 
-M
-
-M
-
-M
+A A
 
 Indications liées à la recherche:
 
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
 Genre de recherche:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+–
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
 
 Date d’évasion:
 
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+–
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
 Date de révocation:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+–
+
+M
+
+A
+
+A A
 
 Lieux de référence:
 
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+–
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
 Indices de révocation:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
 
 d. Diffusion active des recherches,
 autres messages:
 No de référence:
 
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+M
+
+A
+
+A A
+
 Diffusion:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+M
+
+A
+
+A A
 
 Priorité:
 
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+M
+
+A
+
+A A
+
 Référence interne:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+M
+
+A
+
+A A
 
 Statut:
 
-Date de révocation:
-
-Message:
-
-21
-
 M
 
 M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M A
-
-M A
 
 M –
 
-M A
-
-M A
-
-M A
-
-M A
-
-M A
-
-M A
-
-M A
-
-M A
-
-M A
-
-M A
-
-M A
+–
 
 –
 
-A A
-
-A A
+M
 
 –
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
 
 –
 
@@ -3134,573 +3238,473 @@ A
 
 A
 
-A
+M
 
-A
-
-A A
-
-A A
+M
 
 –
 
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Motif de la recherche:
-
-Ordonnance RIPOL
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-C
-
-C
-
 –
-
-C
-
-C
-
-C
-
-C
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A A
-
-A A
-
-–
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
-
-361.0
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-Marque, type:
-
-No de châssis (préfixe, no d’ordre,
-
-No de matricule:
-
-Couleur:
-
-Motif de la recherche:
-
-Lieu et date du délit:
-
-Autorité:
-
-No de dossier:
-
-Date d’échéance:
 
 Date de révocation:
 
-Auteurs (seulement le nombre):
-
-Date de saisie:
-
-22
-
-chiffre terminal):
+M
 
 M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+M
+
+A
+
+A A
+
+Message:
+
+M
+
+M
+
+M A
+
+A A
+
+M
+
+A
+
+A
+
+A A
+
+M
+
+M
+
+A
+
+A A
+
+21
+
+–
+
+361.0
+
+Coordination et prestation de service de la police
+
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 a. Schéma de données de véhicules:
 Genre, groupe de véhicule:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Marque, type:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+No de châssis (préfixe, no d’ordre,
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+No de matricule:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Couleur:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Motif de la recherche:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Lieu et date du délit:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Autorité:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+No de dossier:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Date d’échéance:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Date de révocation:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Auteurs (seulement le nombre):
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+Date de saisie:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
 2. Banque de données concernant
 les véhicules
 
-A
+chiffre terminal):
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Coordination et prestation de service de la police
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
+22
 
 361.0
 
-M
+O RIPOL
+
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
+Statut:
 
 M
 
-M
+A
+
+A
 
 M
 
-M
+A
 
-M
+A
 
-M
-
-M
-
-M
+A
 
 M
 
@@ -3708,711 +3712,778 @@ A
 
 M
 
-M
+A
+
+A
+
+A
 
 Indices de recherche:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
 Propriétaire:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
 Assurance:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
 
 Lieu, rue et date de la découverte,
 autorité:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
 Alarme:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A
+
 Indices cantonaux:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
 
 b. Schéma de données de la plaque
 de contrôle
 Genre, catégorie (texte), groupe:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
 No et nationalité:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
 
 Date d’échéance:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
 Motif de la recherche:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
 
 Autorité:
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 No de dossier:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
 
 Date de saisie:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
 23
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Statut:
-
-Ordonnance RIPOL
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 361.0
 
-M
+Coordination et prestation de service de la police
+
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
+Statut:
 
 M
 
+A
+
+A
+
 M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
 
 Date de révocation:
 
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
 Alarme:
+
+M
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A
 
 Indices de recherche:
 
+M
+
 A
 
 A
 
 M
 
-M
+A
+
+A
+
+A
 
 M
 
 M
+
+A
+
+A
+
+A
+
+3. Banque de données concernant
+les infractions non élucidées
+et la recherche d’objets
+a. Entité principale événement
+No de l’événement:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+Date, heure et auteur de la saisie:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+Détenteur original et détenteur actif
+des données:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Date, heure et responsable de
 la mutation:
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
 Date de la plainte:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Diffusion (nationale ou régionale),
 traitement, publication:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Responsable et date du rapport:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Service, documents fédéraux,
 documents cantonaux et no:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 24
 
 A
 
-M
+361.0
 
-Détenteur original et détenteur actif
-des données:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Date, heure et auteur de la saisie:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-a. Entité principale événement
-No de l’événement:
-
-3. Banque de données concernant
-les infractions non élucidées
-et la recherche d’objets
-
-M
-
-Statut:
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+O RIPOL
 
 OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
-Coordination et prestation de service de la police
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
-361.0
+Autorité requérante:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
 
 M
 
 M
 
+A
+
+A A
+
+Lieu et date du délit, rue, endroit:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
 M
 
 M
+
+A
+
+A A
+
+Alarme:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Article de loi, prescription, mode
+opératoire, moyen auxiliaire utilisé:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Butin et montant du délit, dégâts,
 remarque:
 
-Date et motif de la révocation:
-
-Date et indice d’élucidation, remarque:
-
-Liaison et motif de liaison (liens avec
-d’autres événements):
+M
 
 A
 
-A
-
-Détenteur original et détenteur actif
-des données:
-
-Date, heure et responsable de la
-mutation:
-
-25
+M
 
 A
-
-Date, heure et auteur de la saisie:
 
 A
 
@@ -4420,8 +4491,166 @@ A
 
 M
 
-Article de loi, prescription, mode
-opératoire, moyen auxiliaire utilisé:
+M
+
+A
+
+A A
+
+Date et motif de la révocation:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Date et indice d’élucidation, remarque:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Liaison et motif de liaison (liens avec
+d’autres événements):
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+Date, heure et auteur de la saisie:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+Détenteur original et détenteur actif
+des données:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+Date, heure et responsable de la
+mutation:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
 
 b. Entité principale lésés témoins,
 représentants légaux, détenteurs,
@@ -4429,249 +4658,21 @@ auteurs de la découverte
 No du lésé (attribué automatiquement
 par le système):
 
-A
-
-M
-
-Alarme:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-Lieu et date du délit, rue, endroit:
-
-A
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Autorité requérante:
-
-Ordonnance RIPOL
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
+25
 
 361.0
 
-M
+Coordination et prestation de service de la police
+
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
+Genre d’identité:
 
 M
 
-M
-
-M
-
-M
+A
 
 M
 
@@ -4681,315 +4682,493 @@ A
 
 A
 
+M
+
+M
+
 A
 
-M
-
-M
+A A
 
 Noms, prénoms, raisons sociales:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Date naissance, nationalité, lieu
 d’origine:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Sexe:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Adresse (en Suisse et à l’étranger):
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Téléphone, assurance:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Date et motif de la révocation:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 c. Entité principale signalement
 No de la personne et du signalement
 (attribué automatiquement par le
 système):
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
 Date, heure et auteur de la saisie:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
 
 Détenteur original et détenteur actif
 des données:
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
 Date, heure et responsable de la
 mutation:
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
 Traitement:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Genre de signalement:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 26
-
-M
-
-Genre d’identité:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Coordination et prestation de service de la police
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 361.0
 
+O RIPOL
+
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
+Taille, corpulence, âge, sexe, type,
+couleur de peau:
+
+M
+
 A
+
+M
 
 A
 
 A
+
 A
 
 M
 
 M
 
+A
+
+A A
+
+Photo, visage, barbe:
+
 M
+
+A
 
 M
 
 A
 
 A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Couleur, ton et longueur des cheveux:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Couleur yeux, lunettes:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Langue, mots prononcés:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Autres détails:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Caractéristique corporelle particulière,
 partie du corps, position et description:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Date et motif de la révocation:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Date et lieu de découverte:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 d. Entité principale objet
 No de l’objet (attribué automatiquement A
@@ -4997,272 +5176,111 @@ par le système):
 
 A
 
-Autres détails:
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A A
 
 Date, heure et auteur de la saisie:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A A
 
 Détenteur original et détenteur actif
 des données:
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A A
+
 Date, heure et responsable de la
 mutation:
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A A
+
 27
-
-A
-
-M
-
-Langue, mots prononcés:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-Couleur yeux, lunettes:
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-Couleur, ton et longueur des cheveux:
-
-A
-
-A
-
-M
-
-A
-
-Photo, visage, barbe:
-
-A
-
-M
-
-M
-
-M
-
-Taille, corpulence, âge, sexe, type,
-couleur de peau:
-
-A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 361.0
 
+Coordination et prestation de service de la police
+
 OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
-Ordonnance RIPOL
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
+Traitement:
+
+M
+
+A
+
+M
+
+A
+
+A
 
 A
 
@@ -5270,15 +5288,23 @@ M
 
 M
 
-M
+A
+
+A A A
+
+Code des objets, date d’échéance:
 
 M
 
-M
+A
 
 M
 
-M
+A
+
+A
+
+A
 
 M
 
@@ -5286,304 +5312,338 @@ M
 
 A
 
+A A A
+
+Indication d’objet, nombre:
+
+M
+
 A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
 
 Provenance (nation, canton):
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
+
 Marque, type, no, genre de no:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
+
 Gravure/inscription:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
 
 Grandeur, calibre, matière, couleur
 de l’objet:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
+
 Numéraire (monnaie et montant):
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
 
 Description, auteur de l’œuvre, valeur,
 photo:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
+
 Nombre, genre et couleur des pierres:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
 
 Date et motif de la révocation:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
+
 Date et lieu de découverte:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A A
 
 e. Entité principale trace
 No de la trace (attribué automatiquement par le système):
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
 Date, heure et auteur de la saisie:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
 
 28
 
-A
+361.0
 
-M
-
-Indication d’objet, nombre:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-Code des objets, date d’échéance:
-
-A
-
-M
-
-Traitement:
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+O RIPOL
 
 OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
-Coordination et prestation de service de la police
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
-A A A
-
 POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
-361.0
+Détenteur original et détenteur actif
+des données:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+Date, heure et responsable de la
+mutation:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+Traitement:
+
+M
+
+A
+
+M
 
 A
 
@@ -5595,319 +5655,221 @@ M
 
 M
 
-M
+A
 
-M
-
-M
-
-M
-
-M
-
-M
+A A
 
 Code de la trace:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Genre de trace, nombre:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Genre de préservation et lieu de prélèvement:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Archivage, résultat, référence de la
 semelle, système automatique d’identification des empreintes digitales AFIS
 (à disposition dans AFIS: oui ou non):
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Grandeur, calibre:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Couleur, dessin, photo:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
 Autre description:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
 
 Date et motif de la révocation:
 
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+A
+
+A
+
+A
+
+A A
+
 f. Entité principale données du véhicule
 relatives à l’auteur/ à la victime
-A
-No du véhicule (attribué automatiquement par le système):
+No du véhicule (attribué automatiqueA
+ment par le système):
 
 29
 
 A
-
-M
-
-Traitement:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Date, heure et responsable de la
-mutation:
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Détenteur original et détenteur actif
-des données:
-
-Ordonnance RIPOL
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
 A
 
 A
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
 
 A
-
-A
-
-A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-A A
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 361.0
 
-A
+Coordination et prestation de service de la police
 
-A
+OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-Détenteur original et détenteur actif
-des données:
-
-Date, heure et responsable de la
-mutation:
-
-Traitement:
-
-Code du véhicule:
-
-Genre de véhicule, marque, type,
-couleur:
-
-Plaque d’immatriculation:
-
-Remarque:
-
-Date et motif de la révocation:
-
-Date et lieu de découverte:
-
-30
-
-A
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Date, heure et auteur de la saisie:
 
@@ -5929,133 +5891,10 @@ A
 
 A
 
-A
+A A
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-Coordination et prestation de service de la police
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
+Détenteur original et détenteur actif
+des données:
 
 A
 
@@ -6077,24 +5916,182 @@ A
 
 A A
 
-A A
+Date, heure et responsable de la
+mutation:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A A
 
-A A
+Traitement:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
 
 A A
 
-A A
+Code du véhicule:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
 
 A A
 
-A A
+Genre de véhicule, marque, type,
+couleur:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
 
 A A
 
+Plaque d’immatriculation:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
 A A
 
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
+Remarque:
 
-361.0
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Date et motif de la révocation:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+Date et lieu de découverte:
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A A
+
+30
