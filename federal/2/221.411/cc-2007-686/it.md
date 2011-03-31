@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/686"
 title: "Ordinanza del 17 ottobre 2007 sul registro di commercio (ORC)"
 short: "ORC"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-686-20080101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-686-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul registro di commercio
 221.411
 
 (ORC)
-del 17 ottobre 2007 (Stato 1° gennaio 2008)
+del 17 ottobre 2007 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 929, 929a, 931 capoverso 2bis, 936, 936a e 938a del Codice
@@ -232,9 +232,9 @@ Art. 9
 
 Registro principale
 
-1 Le iscrizioni nel registro giornaliero sono riportate nel registro principale il giorno
+1 Le iscrizioni nel registro giornaliero sono riportate nel registro principale dopo
 
-della loro pubblicazione nel Foglio ufficiale svizzero di commercio.
+l’approvazione da parte dell’UFRC. Sono riportate al più tardi il giorno della pubblicazione nel Foglio ufficiale svizzero di commercio.5
 2 Il registro principale contiene per ogni ente giuridico le indicazioni seguenti:
 
 a.
@@ -281,19 +281,25 @@ Pubblicità del registro principale
 Le iscrizioni nel registro principale, le notificazioni e i documenti giustificativi sono
 pubblici. Le iscrizioni nel registro giornaliero sono pubbliche non appena sono state
 approvate dall’UFRC. La corrispondenza in relazione all’iscrizione non è pubblica.
+
+5
+
+4
+
+Nuovo testo giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
+delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+
+Registro di commercio
+
 Art. 11
+
+221.411
 
 Consultazione ed estratti
 
 1 Su domanda, gli uffici del registro di commercio autorizzano la consultazione del
 
 registro principale, della notificazione e dei documenti giustificativi e rilasciano:
-4
-
-Registro di commercio
-
-221.411
-
 a.
 
 estratti autenticati delle iscrizioni concernenti un ente giuridico che figura
@@ -312,7 +318,7 @@ Foglio ufficiale svizzero di commercio soltanto se tale iscrizione è già stata
 
 copie delle notificazioni e dei documenti giustificativi, le autenticazioni devono
 essere munite di un certificato qualificato conformemente alla legge federale del
-19 dicembre 20035 sulla firma elettronica (FiEle).
+19 dicembre 20036 sulla firma elettronica (FiEle).
 4 La consultazione e il rilascio di estratti, di copie delle notificazioni e dei documenti
 
 giustificativi e di attestazioni sono soggetti a emolumento. Sono invece gratuiti se gli
@@ -352,8 +358,7 @@ giuridici registrati.
 2 Su domanda, l’UFRC svolge ricerche scritte su ditte e nomi nel registro centrale.
 
 Le informazioni a privati sono soggette a emolumento.
-
-5
+6
 
 RS 943.03
 
@@ -531,7 +536,7 @@ firma, l’ufficio del registro di commercio può chiedere una nuova autenticazi
 del registro di commercio, devono attestare la loro identità mediante passaporto o
 carta d’identità validi.
 4 Le notificazioni elettroniche devono essere munite di un certificato qualificato
-conformemente alla FiEle6.
+conformemente alla FiEle7.
 5 Se per motivi cogenti non è possibile firmare una notificazione in modo conforme
 
 alla legge e se non sono adempiute le condizioni per la procedura d’ufficio di cui
@@ -545,7 +550,7 @@ Iscrizione fondata su una sentenza o una decisione
 
 trasmette all’ufficio del registro di commercio la pertinente sentenza o decisione. La
 sentenza o la decisione può essere trasmessa soltanto dopo che è diventata esecutiva.
-È fatto salvo l’articolo 176 capoverso 1 della legge federale dell’11 aprile 18897
+È fatto salvo l’articolo 176 capoverso 1 della legge federale dell’11 aprile 18898
 sulla esecuzione e sul fallimento (LEF).
 2 L’ufficio del registro di commercio procede senza indugio all’iscrizione.
 3 Se il dispositivo della sentenza o della decisione contiene disposizioni poco chiare
@@ -554,8 +559,8 @@ o incomplete riguardanti i fatti da iscrivere, l’ufficio del registro di comme
 chiede all’autorità competente di fornire chiarimenti scritti.
 4 È fatta salva l’approvazione dell’iscrizione da parte dell’UFRC.
 
-6
 7
+8
 
 8
 
@@ -578,7 +583,7 @@ forma elettronica.
 2 I documenti giustificativi sono firmati in modo conforme alla legge. Le copie
 
 elettroniche dei documenti giustificativi sono munite di un certificato qualificato
-conformemente alla FiEle8.
+conformemente alla FiEle9.
 3 Se i documenti giustificativi sono prodotti in una lingua che non è la lingua ufficia-
 
 le del Cantone, l’ufficio del registro di commercio può esigere una traduzione purché sia necessario per l’esame o la consultazione da parte di terzi. Se necessario può
@@ -633,7 +638,7 @@ l’atto di fondazione è stato modificato da un tribunale o un’autorità.
 
 produrre all’ufficio del registro di commercio una nuova versione completa dello
 statuto o dell’atto di fondazione.
-8
+9
 
 RS 943.03
 
@@ -862,7 +867,7 @@ L’iscrizione nel registro di commercio delle ditte individuali contiene le ind
 seguenti:
 a.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese10;
 
 b.
 
@@ -892,10 +897,12 @@ Cancellazione
 
 giuridico, il titolare di una ditta individuale deve notificare la cancellazione della
 ditta individuale.
-2 Se il titolare di una ditta individuale è deceduto, uno degli eredi deve notificare,
 
-per l’iscrizione, la cancellazione. Se l’attività aziendale prosegue e sono soddisfatte
-le condizioni di cui all’articolo 36 capoverso 1, il nuovo titolare è obbligato a notifi-
+10
+
+Nuova espr. giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
+delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533). Di detta mod. é tenuto conto
+in tutto il presente testo.
 
 13
 
@@ -903,10 +910,16 @@ le condizioni di cui all’articolo 36 capoverso 1, il nuovo titolare è obbliga
 
 Disposizioni di complemento e d’applicazione del CO
 
-care l’impresa. Alla ditta individuale è assegnato un nuovo numero di identificazione.
+2 Se il titolare di una ditta individuale è deceduto, uno degli eredi deve notificare,
+
+per l’iscrizione, la cancellazione.11
 3 Oltre alla cancellazione, nel registro di commercio deve essere iscritto anche il
 
 motivo della cancellazione.
+4 Se nei casi di cui ai capoversi 1 e 2 l’attività aziendale prosegue e sono soddisfatte
+
+le condizioni di cui all’articolo 36 capoverso 1, il nuovo titolare è obbligato a notificare l’impresa. A quest’ultima è assegnato un nuovo numero di identificazione delle
+imprese.12
 
 Capitolo 2: Società in nome collettivo o in accomandita
 Art. 40
@@ -931,7 +944,7 @@ Contenuto dell’iscrizione
 indicazioni seguenti:
 a.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese;
 
 b.
 
@@ -961,11 +974,14 @@ le persone autorizzate a rappresentare.
 
 indicazioni seguenti:
 
+11
+12
+
 14
 
 a.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese;
 
 b.
 
@@ -978,6 +994,15 @@ la forma giuridica;
 d.
 
 la data d’inizio della società;
+
+Nuovo testo giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
+delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+Introdotto dal n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+
+Registro di commercio
+
+221.411
 
 e.
 
@@ -1000,10 +1025,6 @@ oggetto e valore;
 i.
 
 le persone autorizzate a rappresentare.
-
-Registro di commercio
-
-221.411
 
 3 Per le società in nome collettivo o in accomandita che non gestiscono un’attività in
 
@@ -1063,6 +1084,12 @@ c.
 una prova che i membri del consiglio d’amministrazione hanno accettato la
 loro elezione;
 
+15
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 d.
 
 se del caso, una prova che l’ufficio di revisione previsto dalla legge ha accettato la sua elezione;
@@ -1076,12 +1103,6 @@ f.
 
 in caso di conferimenti in denaro, un’attestazione in cui figuri presso quale
 banca sono stati depositati i conferimenti, sempreché la banca non sia menzionata nell’atto pubblico;
-
-15
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 g.
 
@@ -1156,8 +1177,16 @@ g.
 
 la constatazione dei promotori che:
 1. tutte le azioni sono state validamente sottoscritte,
-2. i conferimenti promessi corrispondono al prezzo totale di emissione,
-3. la prestazione dei conferimenti è conforme alle esigenze legali e statutarie;
+
+Registro di commercio
+
+2.
+3.
+
+221.411
+
+i conferimenti promessi corrispondono al prezzo totale di emissione,
+la prestazione dei conferimenti è conforme alle esigenze legali e statutarie;
 
 h.
 
@@ -1168,11 +1197,7 @@ i.
 
 le firme dei promotori.
 
-Registro di commercio
-
 Art. 45
-
-221.411
 
 Contenuto dell’iscrizione
 
@@ -1185,7 +1210,7 @@ il fatto che si tratta della costituzione di una nuova società anonima;
 
 b.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese;
 
 c.
 
@@ -1253,7 +1278,12 @@ r.
 
 l’organo di pubblicazione legale e, se del caso, gli altri organi di pubblicazione;
 
+17
+
+221.411
 s.
+
+Disposizioni di complemento e d’applicazione del CO
 
 la forma delle comunicazioni del consiglio d’amministrazione agli azionisti
 prevista dallo statuto.
@@ -1270,11 +1300,6 @@ b.
 
 l’assunzione di beni fissa o prevista con l’indicazione della data, dell’oggetto
 del contratto e della controprestazione della società;
-17
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 c.
 
@@ -1305,6 +1330,9 @@ Le notificazioni presentate dopo questo termine sono respinte.
 2 Con la notificazione occorre fornire all’ufficio del registro di commercio i docu-
 
 menti giustificativi seguenti:
+
+18
+
 a.
 
 l’atto pubblico sulla deliberazione dell’assemblea generale;
@@ -1337,13 +1365,14 @@ una dichiarazione della persona che notifica l’iscrizione secondo la quale
 non vi sono altri conferimenti in natura, assunzioni di beni, compensazioni
 di crediti o vantaggi speciali oltre a quelli menzionati nei documenti giustificativi.
 
+Registro di commercio
+
+221.411
+
 3 Se vi sono conferimenti in natura, assunzioni di beni, compensazioni di crediti o
 
 vantaggi speciali o se l’aumento di capitale è effettuato mediante capitale proprio,
 occorre fornire anche i documenti giustificativi seguenti:
-
-18
-
 a.
 
 i contratti dei conferimenti in natura con gli allegati necessari;
@@ -1352,10 +1381,6 @@ b.
 
 per quanto già disponibili, i contratti di assunzione di beni con gli allegati
 necessari;
-
-Registro di commercio
-
-221.411
 
 c.
 
@@ -1432,6 +1457,12 @@ l.
 l’utilizzazione di diritti d’opzione non esercitati o soppressi e se del caso, la
 limitazione o la soppressione del diritto d’opzione.
 
+19
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 2 L’atto pubblico sulle constatazioni del consiglio d’amministrazione e sulla modifi-
 
 ca dello statuto accerta che:
@@ -1446,17 +1477,14 @@ i conferimenti promessi corrispondono al prezzo totale di emissione;
 c.
 
 la prestazione dei conferimenti è stata effettuata conformemente alle esigenze legali, statutarie e alla deliberazione dell’assemblea generale;
-19
 
-221.411
 d.
-
-Art. 48
-
-Disposizioni di complemento e d’applicazione del CO
 
 i documenti giustificativi sono stati esibiti al pubblico ufficiale e al consiglio
 d’amministrazione. Tali documenti devono essere menzionati singolarmente.
+
+Art. 48
+
 Contenuto dell’iscrizione
 
 1 L’iscrizione nel registro di commercio di un aumento ordinario del capitale contie-
@@ -1522,11 +1550,15 @@ lo statuto modificato.
 
 2 Lo statuto contiene le indicazioni seguenti (art. 650 cpv. 2, 651 cpv. 2 e 3 CO):
 
-20
-
 a.
 
+20
+
 l’ammontare nominale del capitale autorizzato e l’ammontare dei conferimenti da effettuare;
+
+Registro di commercio
+
+221.411
 
 b.
 
@@ -1549,11 +1581,7 @@ f.
 nel caso di vantaggi speciali, il loro contenuto e valore nonché il nome dei
 beneficiari;
 
-Registro di commercio
-
 g.
-
-221.411
 
 l’utilizzazione dei diritti d’opzione non esercitati o soppressi e, se del caso,
 la limitazione o la soppressione del diritto d’opzione.
@@ -1621,6 +1649,13 @@ l’adeguamento dell’ammontare nominale del capitale autorizzato o lo stralcio
 3 L’atto pubblico concernente le modifiche statutarie e le constatazioni del consiglio
 
 d’amministrazione contiene le indicazioni di cui all’articolo 47 capoverso 2.
+
+21
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 4 Se l’aumento del capitale è notificato all’ufficio del registro di commercio dopo lo
 
 scadere dell’autorizzazione del consiglio d’amministrazione, non è più possibile
@@ -1630,11 +1665,6 @@ iscrivere l’aumento di capitale.
 
 capitale azionario non subisce alcun aumento pari all’ammontare nominale, la società notifica per l’iscrizione all’ufficio del registro di commercio lo stralcio della
 disposizione statutaria relativa all’aumento del capitale autorizzato.
-21
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 Sezione 4: Aumento condizionale del capitale
 Art. 51
@@ -1707,6 +1737,12 @@ Constatazioni e modifica statutaria del consiglio d’amministrazione
 1 Con la notificazione per l’iscrizione delle deliberazioni del consiglio d’amministra-
 
 zione concernenti le constatazioni sull’esercizio dei diritti di conversione e
+22
+
+Registro di commercio
+
+221.411
+
 d’opzione nonché la modifica dello statuto, occorre fornire all’ufficio del registro di
 commercio i documenti giustificativi seguenti:
 a.
@@ -1727,13 +1763,6 @@ statale, di un perito revisore abilitato o di un revisore abilitato.
 pubblico concernente le deliberazioni del consiglio d’amministrazione
 corrisponde alla deliberazione dell’assemblea generale e contiene le indicazioni
 seguenti:
-
-22
-
-Registro di commercio
-
-221.411
-
 a.
 
 le constatazioni del consiglio d’amministrazione concernenti:
@@ -1790,7 +1819,12 @@ a.
 la deliberazione del consiglio d’amministrazione concernente l’abrogazione
 della disposizione statutaria sull’aumento condizionale di capitale;
 
+23
+
+221.411
 b.
+
+Disposizioni di complemento e d’applicazione del CO
 
 la constatazione del pubblico ufficiale che la relazione di revisione contiene
 le indicazioni richieste.
@@ -1806,17 +1840,13 @@ b.
 un’indicazione che la disposizione sull’aumento condizionale di capitale è
 stata abrogata a seguito dell’esercizio o dell’estinzione dei diritti di conversione o d’opzione.
 
-23
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
 Sezione 5: Conferimenti ulteriori
 Art. 54
 1 Con la notificazione per l’iscrizione di conferimenti ulteriori di capitale azionario
 occorre fornire all’ufficio del registro di commercio i documenti giustificativi
 seguenti:
+
+24
 
 a.
 
@@ -1853,6 +1883,10 @@ dello stesso,
 di un revisore abilitato,
 3. se del caso, i contratti dei conferimenti in natura con gli allegati richiesti e i contratti di assunzione di beni con gli allegati richiesti;
 
+Registro di commercio
+
+221.411
+
 f.
 
 la dichiarazione della persona che notifica l’iscrizione che non vi sono altri
@@ -1865,14 +1899,8 @@ pubblico concernente i conferimenti ulteriori contiene le indicazioni
 seguenti:
 a.
 
-24
-
 la constatazione che i conferimenti ulteriori sono stati effettuati conformemente alle esigenze legali e statutarie o alla deliberazione del consiglio
 d’amministrazione;
-
-Registro di commercio
-
-221.411
 
 b.
 
@@ -1928,6 +1956,12 @@ l’atto pubblico concernente il rispetto delle norme legali circa (art. 734 CO)
 2. il termine di produzione dei crediti,
 3. il soddisfacimento o la garanzia dei crediti;
 
+25
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 c.
 
 la relazione di revisione di un’impresa di revisione sottoposta a sorveglianza
@@ -1949,12 +1983,6 @@ la qualifica di riduzione del capitale azionario;
 b.
 
 la data della modifica dello statuto;
-
-25
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 c.
 
@@ -2016,18 +2044,22 @@ statale, di un perito revisore abilitato o di un revisore abilitato.
 
 a.
 
+26
+
 i crediti dei creditori rimangono interamente coperti nonostante la riduzione
 del capitale azionario;
 
+Registro di commercio
+
 b.
+
+221.411
 
 l’ammontare della riduzione del capitale azionario non supera quello
 dell’eccedenza passiva accertata nel bilancio e risultante da perdite (art. 735
 CO).
 
 3 L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
-
-26
 
 a.
 
@@ -2043,10 +2075,6 @@ c.
 la menzione se la riduzione del capitale azionario è effettuata mediante una
 riduzione del valore nominale delle azioni o mediante un annullamento delle
 azioni;
-
-Registro di commercio
-
-221.411
 
 d.
 
@@ -2116,6 +2144,11 @@ capitale azionario;
 f.
 
 il nuovo ammontare dei conferimenti effettuati;
+27
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
 
 g.
 
@@ -2140,13 +2173,7 @@ precedentemente.
 4 Se, al momento dell’aumento del capitale, vi sono conferimenti in natura, assun-
 
 zioni di beni, compensazioni di crediti o vantaggi speciali, si applicano per analogia
-gli articoli 43 capoverso 3 e 45 capoversi 2 e 3. Se l’aumento del capitale è effet27
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
-tuato mediante la conversione di capitale proprio liberamente disponibile, si applicano gli articoli 46 capoverso 3 lettera d e 48 capoverso 1 lettera i.
+gli articoli 43 capoverso 3 e 45 capoversi 2 e 3. Se l’aumento del capitale è effettuato mediante la conversione di capitale proprio liberamente disponibile, si applicano gli articoli 46 capoverso 3 lettera d e 48 capoverso 1 lettera i.
 Art. 58
 
 Riduzione e aumento simultanei del capitale a un ammontare
@@ -2177,6 +2204,13 @@ Iscrizione dell’ufficio di revisione
 1 Un ufficio di revisione è iscritto nel registro di commercio soltanto se effettua una
 
 revisione ordinaria o una revisione limitata.
+
+28
+
+Registro di commercio
+
+221.411
+
 2 L’ufficio del registro di commercio verifica consultando il registro dell’Autorità
 
 federale di sorveglianza dei revisori se l’ufficio di revisione è abilitato.
@@ -2193,11 +2227,7 @@ all’ufficio del registro di commercio, insieme alla notificazione per l’iscr
 rinuncia, una dichiarazione dalla quale risulta che:
 a.
 
-28
-
 la società non adempie le condizioni per essere soggetta alla revisione ordinaria;
-
-Registro di commercio
 
 b.
 
@@ -2206,8 +2236,6 @@ la società non vanta più di 10 posti a tempo pieno in media all’anno;
 c.
 
 tutti gli azionisti hanno rinunciato a una revisione limitata.
-
-221.411
 
 2 Tale dichiarazione è firmata da almeno un membro del consiglio d’amministra-
 
@@ -2251,6 +2279,11 @@ il fatto che la società viene sciolta;
 b.
 
 la data della deliberazione dell’assemblea generale;
+29
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
 
 c.
 
@@ -2276,12 +2309,7 @@ nel registro di commercio è cancellata.
 
 4 Sono fatte salve le disposizioni concernenti le iscrizioni d’ufficio.
 
-29
-
-221.411
 Art. 64
-
-Disposizioni di complemento e d’applicazione del CO
 
 Revoca dello scioglimento
 
@@ -2335,6 +2363,8 @@ l’ufficio del registro di commercio la comunica alle autorità fiscali federal
 hanno dato il loro consenso.
 3 L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
+30
+
 a.
 
 il fatto che la società viene cancellata;
@@ -2342,6 +2372,10 @@ il fatto che la società viene cancellata;
 b.
 
 il motivo della cancellazione.
+
+Registro di commercio
+
+221.411
 
 Capitolo 4: Società in accomandita per azioni
 Art. 66
@@ -2352,9 +2386,6 @@ Notificazione e documenti giustificativi
 
 occorre fornire all’ufficio del registro di commercio i documenti giustificativi
 seguenti:
-
-30
-
 a.
 
 l’atto costitutivo autentico;
@@ -2367,10 +2398,6 @@ c.
 
 il verbale della seduta costitutiva dell’amministrazione con l’elezione del
 presidente e, se del caso, l’attribuzione del diritto di firma a terzi;
-
-Registro di commercio
-
-221.411
 
 d.
 
@@ -2427,8 +2454,16 @@ e.
 
 la constatazione dei promotori che:
 1. tutte le azioni sono state validamente sottoscritte,
-2. i conferimenti promessi corrispondono al prezzo totale di emissione,
-3. i conferimenti sono conformi alle esigenze legali e statutarie;
+31
+
+221.411
+2.
+3.
+
+Disposizioni di complemento e d’applicazione del CO
+
+i conferimenti promessi corrispondono al prezzo totale di emissione,
+i conferimenti sono conformi alle esigenze legali e statutarie;
 
 f.
 
@@ -2450,19 +2485,13 @@ Contenuto dell’iscrizione
 1 L’iscrizione nel registro di commercio di una società in accomandita per azioni
 
 contiene le indicazioni seguenti:
-31
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
 a.
 
 il fatto che si tratta della costituzione di una nuova società in accomandita;
 
 b.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese;
 
 c.
 
@@ -2508,6 +2537,9 @@ l.
 in caso di una limitazione della trasmissibilità delle azioni o dei buoni di partecipazione, un rinvio allo statuto per i dettagli;
 
 m. se sono stati emessi buoni di godimento, il loro numero e i diritti ad essi inerenti;
+
+32
+
 n.
 
 i membri dell’amministrazione indicando la loro qualità di soci illimitatamente responsabili;
@@ -2531,6 +2563,10 @@ r.
 se la società effettua una revisione ordinaria o una revisione limitata,
 l’ufficio di revisione;
 
+Registro di commercio
+
+221.411
+
 s.
 
 l’organo di pubblicazione legale e, se del caso, gli altri organi di pubblicazione;
@@ -2549,13 +2585,6 @@ Modifiche nella composizione dell’amministrazione
 1 Se dovessero esserci modifiche nella composizione dell’amministrazione, con la
 
 notificazione occorre fornire i documenti giustificativi seguenti:
-
-32
-
-Registro di commercio
-
-221.411
-
 a.
 
 un atto pubblico sulla deliberazione dell’assemblea generale che modifica lo
@@ -2621,6 +2650,12 @@ c.
 se la funzione dei gerenti si fonda su un’elezione, la prova che le persone
 interessate hanno accettato la loro elezione;
 
+33
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 d.
 
 se del caso, una prova che l’ufficio di revisione prescritto dalla legge ha
@@ -2639,12 +2674,6 @@ g.
 
 in caso di conferimenti in denaro, un’attestazione in cui figuri presso quale
 banca sono stati depositati i conferimenti, a meno che la banca non sia menzionata nell’atto pubblico;
-
-33
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 h.
 
@@ -2668,6 +2697,9 @@ Art. 72
 Atto costitutivo
 
 L’atto costitutivo autentico contiene le indicazioni seguenti:
+
+34
+
 a.
 
 i dati personali dei promotori e, se del caso, dei loro rappresentanti;
@@ -2704,6 +2736,10 @@ g.
 il fatto che l’ufficio di revisione è stato eletto o che la società rinuncia a una
 revisione;
 
+Registro di commercio
+
+221.411
+
 h.
 
 la menzione di tutti i documenti giustificativi nonché l’attestazione del pubblico ufficiale che tali documenti sono stati esibiti a lui stesso e ai promotori;
@@ -2719,18 +2755,13 @@ Contenuto dell’iscrizione
 1 L’iscrizione nel registro di commercio di una società a garanzia limitata contiene le
 
 indicazioni seguenti:
-
-34
-
 a.
 
 il fatto che si tratta della costituzione di una nuova società a garanzia limitata;
 
 b.
 
-la ditta e il numero di identificazione;
-
-Registro di commercio
+la ditta e il numero d’identificazione delle imprese;
 
 c.
 
@@ -2739,8 +2770,6 @@ la sede e il domicilio legale;
 d.
 
 la forma giuridica;
-
-221.411
 
 e.
 
@@ -2812,6 +2841,12 @@ u.
 
 la forma delle comunicazioni dei gerenti ai soci prevista dallo statuto.
 
+35
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 2 Se vi sono conferimenti in natura, assunzioni di beni, compensazioni di crediti o
 
 vantaggi speciali, si applica per analogia l’articolo 45 capoversi 2 e 3.
@@ -2824,13 +2859,6 @@ Notificazione e documenti giustificativi
 1 L’aumento del capitale sociale è notificato per l’iscrizione all’ufficio del registro di
 
 commercio entro tre mesi dalla deliberazione dell’assemblea dei soci. Le notificazioni presentate dopo questo termine sono respinte.
-
-35
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
 2 Con la notificazione occorre fornire all’ufficio del registro di commercio i docu-
 
 menti giustificativi seguenti:
@@ -2898,6 +2926,10 @@ e.
 
 la specie dei conferimenti;
 
+Registro di commercio
+
+221.411
+
 f.
 
 nel caso di conferimenti in natura, il loro oggetto e la stima, il nome del conferente nonché le quote sociali che gli spettano;
@@ -2919,10 +2951,6 @@ se del caso, le quote sociali con diritto di voto;
 j.
 
 nel caso di quote sociali privilegiate, i diritti di preferenza ad esse inerenti;
-
-Registro di commercio
-
-221.411
 
 k.
 
@@ -2993,6 +3021,12 @@ f.
 
 nel caso di quote sociali privilegiate, i diritti di preferenza ad esse inerenti;
 
+37
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 g.
 
 in caso di obblighi di effettuare versamenti suppletivi, un rinvio allo statuto
@@ -3009,12 +3043,7 @@ i.
 in caso di una regolamentazione delle esigenze in materia di approvazione
 per il trasferimento di quote sociali derogante dalla legge, un rinvio allo statuto per i dettagli;
 
-37
-
-221.411
 j.
-
-Disposizioni di complemento e d’applicazione del CO
 
 se l’aumento è stato effettuato mediante conversione di capitale proprio liberamente disponibile, un rinvio a tale fatto.
 
@@ -3055,6 +3084,8 @@ statale, di un perito revisore abilitato o di un revisore abilitato.
 
 2 La relazione di revisione attesta che:
 
+38
+
 a.
 
 i crediti dei creditori rimangono interamente coperti nonostante la riduzione
@@ -3068,9 +3099,11 @@ c.
 
 i soci hanno effettuato tutti i versamenti suppletivi previsti dallo statuto.
 
-3 L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
+Registro di commercio
 
-38
+221.411
+
+3 L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
 a.
 
@@ -3094,10 +3127,6 @@ l’ammontare della riduzione del capitale sociale;
 e.
 
 l’ammontare del capitale sociale dopo la riduzione del capitale;
-
-Registro di commercio
-
-221.411
 
 f.
 
@@ -3171,6 +3200,12 @@ i.
 in caso di obblighi di effettuare versamenti suppletivi, un rinvio allo statuto
 per i dettagli;
 
+39
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 j.
 
 in caso di obblighi statutari di fornire prestazioni accessorie compresi i diritti
@@ -3191,13 +3226,6 @@ in caso di modifica, la nuova data dello statuto.
 
 namento, nel registro di commercio sono iscritti l’annullamento delle quote sociali
 emesse precedentemente ed eventuali modifiche nella composizione dei soci.
-
-39
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
 5 Se al momento dell’aumento del capitale vi sono conferimenti in natura, assunzioni
 
 di beni, compensazioni di crediti o vantaggi speciali, si applica per analogia
@@ -3226,6 +3254,8 @@ Art. 82
 trasferimenti di quote sociali, indipendentemente dal fatto che i trasferimenti avvengano su base contrattuale o siano previsti dalla legge.
 2 All’ufficio del registro di commercio occorre fornire:
 
+40
+
 a.
 
 un documento giustificativo concernente la cessione della quota sociale al
@@ -3237,6 +3267,10 @@ se lo statuto non rinuncia all’approvazione da parte dell’assemblea dei soci
 un documento giustificativo concernente il consenso per la cessione della
 quota sociale.
 
+Registro di commercio
+
+221.411
+
 3 L’acquirente può essere iscritto nel registro di commercio soltanto se il trasferi-
 
 mento all’acquirente della quota sociale del socio iscritto è documentato senza
@@ -3247,12 +3281,6 @@ Art. 83
 Le disposizioni relative alla società anonima si applicano per analogia alla revisione,
 all’ufficio di revisione, allo scioglimento, alla revoca dello scioglimento e alla
 cancellazione della società a garanzia limitata.
-
-40
-
-Registro di commercio
-
-221.411
 
 Capitolo 6: Società cooperativa
 Art. 84
@@ -3316,7 +3344,12 @@ c.
 
 la relazione sulla costituzione firmata da tutti i promotori.
 
+41
+
+221.411
 Art. 85
+
+Disposizioni di complemento e d’applicazione del CO
 
 Verbale dell’assemblea costitutiva
 
@@ -3341,12 +3374,6 @@ dell’assemblea e da questa deliberata;
 e.
 
 l’elezione degli amministratori nonché i loro dati personali;
-
-41
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 f.
 
@@ -3382,13 +3409,16 @@ Contenuto dell’iscrizione
 1 L’iscrizione nel registro di commercio di società cooperative contiene le indicazio-
 
 ni seguenti:
+
+42
+
 a.
 
 il fatto che si tratta della costituzione di una nuova società cooperativa;
 
 b.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese;
 
 c.
 
@@ -3419,6 +3449,10 @@ i.
 nel caso di obblighi di fornire contributi o prestazioni dei soci, un rinvio allo
 statuto per i dettagli;
 
+Registro di commercio
+
+221.411
+
 j.
 
 nel caso di una responsabilità personale o di un obbligo di effettuare versamenti suppletivi dei soci, un rinvio allo statuto per i dettagli;
@@ -3436,14 +3470,8 @@ rinvio a tale fatto nonché l’indicazione della data della dichiarazione di
 rinuncia dell’amministrazione conformemente all’articolo 62 capoverso 2;
 n.
 
-42
-
 se la società effettua una revisione ordinaria o una revisione limitata,
 l’ufficio di revisione;
-
-Registro di commercio
-
-221.411
 
 o.
 
@@ -3490,7 +3518,15 @@ a.
 un verbale dell’assemblea sociale circa:
 1. l’approvazione dello statuto,
 2. l’elezione dei membri della direzione,
-3. l’elezione dell’ufficio di revisione in quanto l’associazione sottostia
+
+43
+
+221.411
+3.
+
+Disposizioni di complemento e d’applicazione del CO
+
+l’elezione dell’ufficio di revisione in quanto l’associazione sottostia
 all’obbligo di revisione;
 
 b.
@@ -3512,12 +3548,7 @@ e.
 nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede all’associazione un domicilio legale nel
 luogo di sede di quest’ultima;
 
-43
-
-221.411
 f.
-
-Disposizioni di complemento e d’applicazione del CO
 
 se lo statuto prevede una responsabilità personale o un obbligo di effettuare
 versamenti suppletivi dei soci, l’elenco di questi ultimi.
@@ -3537,9 +3568,12 @@ Contenuto dell’iscrizione
 
 L’iscrizione nel registro di commercio delle associazioni contiene le indicazioni
 seguenti:
+
+44
+
 a.
 
-il nome e il numero di identificazione;
+il nome e il numero d’identificazione delle imprese;
 
 b.
 
@@ -3583,7 +3617,11 @@ k.
 
 i membri della direzione;
 
+Registro di commercio
+
 l.
+
+221.411
 
 le persone autorizzate a rappresentare;
 
@@ -3594,12 +3632,6 @@ Art. 93
 Scioglimento e cancellazione
 
 Le disposizioni relative alla società anonima si applicano per analogia allo scioglimento, alla revoca dello scioglimento e alla cancellazione dell’associazione.
-
-44
-
-Registro di commercio
-
-221.411
 
 Capitolo 8: Fondazione
 Art. 94
@@ -3651,7 +3683,7 @@ il fatto che si tratta della costituzione di una fondazione;
 
 b.
 
-il nome e il numero di identificazione;
+il nome e il numero d’identificazione delle imprese;
 
 c.
 
@@ -3668,6 +3700,12 @@ da data dell’atto di fondazione o della disposizione a causa di morte;
 f.
 
 lo scopo;
+
+45
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
 
 g.
 
@@ -3693,12 +3731,6 @@ l.
 
 se la fondazione non effettua una revisione ordinaria o una revisione limitata, un rinvio a tale fatto nonché la data della decisione di esonero
 dell’autorità di vigilanza;
-
-45
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 m. se la fondazione effettua una revisione ordinaria o una revisione limitata,
 l’ufficio di revisione.
@@ -3756,6 +3788,12 @@ la constatazione della conclusione della liquidazione.
 ma si applicano per analogia alla soppressione e alla cancellazione della fondazione
 per quanto l’autorità competente abbia ordinato una liquidazione.
 
+46
+
+Registro di commercio
+
+221.411
+
 Capitolo 9:
 Società in accomandita per investimenti collettivi di capitale
 Art. 98
@@ -3765,13 +3803,6 @@ Notificazione e documenti giustificativi
 Con la notificazione per l’iscrizione di una società in accomandita per investimenti
 collettivi di capitale occorre fornire all’ufficio del registro di commercio i documenti
 giustificativi seguenti:
-
-46
-
-Registro di commercio
-
-221.411
-
 a.
 
 il contratto di società;
@@ -3793,7 +3824,7 @@ per investimenti collettivi di capitale;
 
 b.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese;
 
 c.
 
@@ -3826,8 +3857,7 @@ sotto forma di un conferimento in natura, il suo oggetto e valore;
 
 j.
 
-la ditta, la sede e il numero di identificazione dei soci illimitatamente
-responsabili e le persone fisiche che agiscono in loro nome;
+la ditta, la sede e il numero d’identificazione delle imprese dei soci illimitatamente responsabili e le persone fisiche che agiscono in loro nome;
 
 k.
 
@@ -3836,7 +3866,7 @@ le persone autorizzate a rappresentare;
 l.
 
 il fatto che la revisione è effettuata conformemente alle disposizioni della
-LICol9 sugli investimenti collettivi;
+LICol13 sugli investimenti collettivi;
 
 m. l’ufficio di revisione.
 Art. 100
@@ -3845,17 +3875,7 @@ Scioglimento e cancellazione
 
 Allo scioglimento e alla cancellazione si applica per analogia l’articolo 42.
 
-Capitolo 10: Società di investimento a capitale fisso (SICAF)
-Art. 101
-1 L’iscrizione nel registro di commercio delle società di investimento a capitale fisso
-
-contiene le indicazioni seguenti:
-a.
-
-9
-
-il fatto che si tratta della costituzione di una nuova società di investimento a
-capitale fisso;
+13
 
 RS 951.31
 
@@ -3865,9 +3885,19 @@ RS 951.31
 
 Disposizioni di complemento e d’applicazione del CO
 
+Capitolo 10: Società di investimento a capitale fisso (SICAF)
+Art. 101
+1 L’iscrizione nel registro di commercio delle società di investimento a capitale fisso
+
+contiene le indicazioni seguenti:
+a.
+
+il fatto che si tratta della costituzione di una nuova società di investimento a
+capitale fisso;
+
 b.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese;
 
 c.
 
@@ -3912,7 +3942,7 @@ l.
 le persone autorizzate a rappresentare;
 
 m. il fatto che la revisione è effettuata conformemente alle disposizioni della
-LICol10 sugli investimenti collettivi;
+LICol14 sugli investimenti collettivi;
 n.
 
 l’ufficio di revisione;
@@ -3940,9 +3970,15 @@ Notificazione e documenti giustificativi
 mento a capitale variabile occorre fornire all’ufficio del registro di commercio i
 documenti giustificativi seguenti:
 
-10
+14
 
 48
+
+RS 951.31
+
+Registro di commercio
+
+221.411
 
 a.
 
@@ -3961,12 +3997,6 @@ d.
 
 una prova che l’ufficio di revisione previsto dalla legge ha accettato la sua
 elezione;
-
-RS 951.31
-
-Registro di commercio
-
-221.411
 
 e.
 
@@ -4029,7 +4059,7 @@ capitale variabile;
 
 b.
 
-la ditta e il numero di identificazione;
+la ditta e il numero d’identificazione delle imprese;
 
 c.
 
@@ -4050,6 +4080,11 @@ se limitata, la durata della società;
 g.
 
 lo scopo;
+49
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
 
 h.
 
@@ -4065,11 +4100,6 @@ j.
 
 nel caso di diverse categorie di azioni, i diritti ad esse inerenti con un rinvio
 allo statuto per i dettagli;
-49
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 k.
 
@@ -4080,7 +4110,7 @@ l.
 le persone autorizzate a rappresentare;
 
 m. il fatto che la revisione è effettuata conformemente alle disposizioni della
-LICol11 sugli investimenti collettivi;
+LICol15 sugli investimenti collettivi;
 n.
 
 l’ufficio di revisione;
@@ -4108,6 +4138,11 @@ Notificazione e documenti giustificativi
 1 Con la notificazione per l’iscrizione di un istituto di diritto pubblico occorre fornire
 
 all’ufficio del registro di commercio i documenti giustificativi seguenti:
+
+15
+
+50
+
 a.
 
 il rinvio alle basi legali determinanti e alle decisioni di diritto pubblico
@@ -4132,6 +4167,12 @@ e.
 nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede all’istituto di diritto pubblico un domicilio
 legale nel luogo di sede di quest’ultimo.
 
+RS 951.31
+
+Registro di commercio
+
+221.411
+
 2 Le indicazioni che già figurano in altri documenti non necessitano di ulteriori
 
 documenti giustificativi.
@@ -4141,24 +4182,13 @@ Contenuto dell’iscrizione
 
 L’iscrizione nel registro di commercio degli istituti di diritto pubblico contiene le
 indicazioni seguenti:
-
-11
-
-50
-
-RS 951.31
-
-Registro di commercio
-
 a.
 
-la denominazione e il numero di identificazione;
+la denominazione e il numero d’identificazione delle imprese;
 
 b.
 
 la sede e il domicilio legale;
-
-221.411
 
 c.
 
@@ -4219,7 +4249,12 @@ a.
 il verbale o l’estratto del verbale relativo alla designazione delle persone
 autorizzate a rappresentare soltanto la succursale;
 
+51
+
+221.411
 b.
+
+Disposizioni di complemento e d’applicazione del CO
 
 nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede alla succursale un domicilio legale nel
 luogo di sede di quest’ultima.
@@ -4231,22 +4266,13 @@ Contenuto dell’iscrizione
 1 L’iscrizione nel registro di commercio della succursale contiene le indicazioni
 
 seguenti:
-
-51
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
 a.
 
-la ditta o il nome, il numero di identificazione, la forma giuridica e la sede
-dello stabilimento principale;
+la ditta o il nome, il numero d’identificazione delle imprese, la forma giuridica e la sede dello stabilimento principale;
 
 b.
 
-la ditta o il nome, il numero di identificazione, la sede e il domicilio legale
-della succursale;
+la ditta o il nome, il numero d’identificazione delle imprese, la sede e il domicilio legale della succursale;
 
 c.
 
@@ -4267,7 +4293,7 @@ di firma non risulti dall’iscrizione dello stabilimento principale.
 indicazioni seguenti:
 a.
 
-il numero di identificazione della succursale;
+il numero d’identificazione delle imprese della succursale;
 
 b.
 
@@ -4300,14 +4326,14 @@ iscrizioni di succursali sono mantenute fintantoché non sia notificata la loro 
 2 Se una fusione, una scissione, una trasformazione o un trasferimento di patrimonio
 
 comporta modifiche di cui occorre tenere conto nell’iscrizione delle succursali, tali
-fatti devono essere notificati all’ufficio del registro di commercio. In caso di fusione
-o di scissione la notificazione compete all’ente giuridico assuntore.
-
 52
 
 Registro di commercio
 
 221.411
+
+fatti devono essere notificati all’ufficio del registro di commercio. In caso di fusione
+o di scissione la notificazione compete all’ente giuridico assuntore.
 
 Sezione 2: Succursale di un ente giuridico con sede all’estero
 Art. 113
@@ -4356,7 +4382,8 @@ all’estero contiene le indicazioni seguenti:
 a.
 
 la ditta o il nome, la forma giuridica e la sede dello stabilimento principale
-nonché, se del caso, un rinvio alla sua registrazione e al numero di identificazione di quest’ultimo;
+nonché, se del caso, un rinvio alla sua registrazione e al numero
+d’identificazione delle imprese di quest’ultimo;
 
 b.
 
@@ -4365,8 +4392,7 @@ nonché informazioni sui conferimenti effettuati;
 
 c.
 
-la ditta o il nome, il numero di identificazione, la sede e il domicilio legale
-della succursale;
+la ditta o il nome, il numero d’identificazione delle imprese, la sede e il domicilio legale della succursale;
 
 d.
 
@@ -4380,14 +4406,15 @@ f.
 
 le persone autorizzate a rappresentare la succursale.
 
-2 Alla formulazione dello scopo della succursale si applica l’articolo 118 capoverso 1.
-
 53
 
 221.411
-Art. 115
 
 Disposizioni di complemento e d’applicazione del CO
+
+2 Alla formulazione dello scopo della succursale si applica l’articolo 118 capoverso 1.
+
+Art. 115
 
 Cancellazione
 
@@ -4406,46 +4433,50 @@ Titolo 4:
 Disposizioni concernenti l’iscrizione applicabili a tutte
 le forme giuridiche
 Capitolo 1:
-Numero d’identificazione, sede, scopo, dati personali e riferimento
-alle iscrizioni precedenti
+Numero d’identificazione delle imprese, sede, scopo, dati personali e
+riferimento alle iscrizioni precedenti
 Art. 116
 
-Numero d’identificazione
+Nmero d’identificazione delle imprese
 
-1 A ogni ente giuridico iscritto nel registro di commercio è assegnato un numero di
+1 Se l’ente giuridico non ne dispone ancora, il numero d’identificazione delle impre-
 
-identificazione al più tardi al momento dell’iscrizione nel registro giornaliero.
-2 Il numero di identificazione permette di identificare un ente giuridico in modo
+se gli è assegnato al più tardi al momento dell’iscrizione nel registro giornaliero.16
+2 Il numero d’identificazione delle imprese permette di identificare un ente giuridico
 
-permanente. Tale numero è immutabile.
-3 Il numero di identificazione di un ente giuridico cancellato non può essere riasse-
+in modo permanente. Tale numero è immutabile.
+3 Il numero d’identificazione delle imprese di un ente giuridico cancellato non può
 
-gnato. Se un ente giuridico cancellato è nuovamente iscritto nel registro di commercio, gli è assegnato il suo numero di identificazione antecedente.
+essere riassegnato. Se un ente giuridico cancellato è nuovamente iscritto nel registro
+di commercio, gli è assegnato il suo numero d’identificazione delle imprese antecedente.
 4 In caso di fusione mediante incorporazione, l’ente giuridico assuntore conserva il
 
-proprio numero di identificazione. In caso di fusione mediante combinazione,
-all’ente giuridico sorto dalla fusione è assegnato un nuovo numero di identificazione.
+proprio numero d’identificazione delle imprese. In caso di fusione mediante combinazione, all’ente giuridico sorto dalla fusione è assegnato un nuovo numero
+d’identificazione delle imprese.
 5 Se da una scissione nasce un nuovo ente giuridico, gli è assegnato un nuovo nume-
 
-ro di identificazione. Gli altri enti giuridici che partecipano alla scissione conservano
-i rispettivi numeri di identificazione.
+ro d’identificazione delle imprese. Gli altri enti giuridici che partecipano alla scissione conservano i rispettivi numeri di identificazione.
 6 Se una società in nome collettivo o in accomandita continua l’attività come ditta
 
-individuale conformemente all’articolo 579 CO, il numero di identificazione rimane
-invariato.
+individuale conformemente all’articolo 579 CO, il numero d’identificazione delle
+imprese rimane invariato.
+16
+
+54
+
+Nuovo testo giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
+delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+
+Registro di commercio
+
 Art. 117
+
+221.411
 
 Sede, domicilio legale nonché altri indirizzi
 
 1 Come sede è iscritto il nome del Comune politico.
 2 È inoltre iscritto il domicilio legale conformemente all’articolo 2 lettera c.
-
-54
-
-Registro di commercio
-
-221.411
-
 3 Se un ente giuridico non dispone di un domicilio legale nel luogo della sua sede,
 nell’iscrizione deve figurare presso chi si trova il domicilio legale (indirizzo c/o).
 Con la notificazione per l’iscrizione occorre fornire una dichiarazione del domiciliatario secondo la quale egli concede all’ente giuridico un domicilio legale nel luogo
@@ -4520,10 +4551,15 @@ una funzione, tale iscrizione deve contenere le indicazioni seguenti:
 a.
 
 la ditta, il nome o la designazione nella versione iscritta nel registro di commercio;
+55
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
 
 b.
 
-il numero di identificazione;
+il numero d’identificazione delle imprese;
 
 c.
 
@@ -4532,17 +4568,13 @@ la sede;
 d.
 
 la funzione.
-55
 
-221.411
 Art. 120
-
-Disposizioni di complemento e d’applicazione del CO
 
 Organi superiori di direzione o di amministrazione
 
 Le ditte individuali, le società commerciali, le persone giuridiche, nonché gli istituti
-di diritto pubblico non possono essere iscritti nel registro di commercio come membri dell’organo superiore di direzione o di amministrazione o come persone autorizzate a firmare. Sono fatti salvi l’articolo 98 LICol12 nonché l’iscrizione di liquidatori, revisori, amministratori di fallimenti o commissari.
+di diritto pubblico non possono essere iscritti nel registro di commercio come membri dell’organo superiore di direzione o di amministrazione o come persone autorizzate a firmare. Sono fatti salvi l’articolo 98 LICol17 nonché l’iscrizione di liquidatori, revisori, amministratori di fallimenti o commissari.
 Art. 121
 
 Ufficio di revisione
@@ -4582,6 +4614,11 @@ nuova sede.
 2 Con la notificazione per l’iscrizione del trasferimento della sede occorre fornire
 
 all’ufficio del registro di commercio i documenti giustificativi seguenti:
+
+17
+
+56
+
 a.
 
 lo statuto autenticato valido presso la sede precedente;
@@ -4593,21 +4630,15 @@ se è necessario modificare lo statuto, la deliberazione concernente la modifica
 c.
 
 le firme autenticate delle persone che notificano l’iscrizione.
-
-3 L’ufficio del registro di commercio presso la nuova sede è competente di verificare
-
-il trasferimento della sede e dei documenti giustificativi. Informa il registro di commercio presso la sede precedente in merito all’iscrizione da operare.
-
-12
-
-56
-
 RS 951.31
 
 Registro di commercio
 
 221.411
 
+3 L’ufficio del registro di commercio presso la nuova sede è competente di verificare
+
+il trasferimento della sede e dei documenti giustificativi. Informa il registro di commercio presso la sede precedente in merito all’iscrizione da operare.
 4 L’ufficio del registro di commercio presso la sede precedente trasmette all’ufficio
 
 del registro di commercio presso la nuova sede tutti i dati elettronici disponibili nel
@@ -4618,7 +4649,7 @@ sono ripresi nel registro principale senza essere tuttavia iscritti nel registro
 seguenti:
 a.
 
-la ditta o il nome e il numero di identificazione;
+la ditta o il nome e il numero d’identificazione delle imprese;
 
 b.
 
@@ -4683,7 +4714,7 @@ Trasferimento in Svizzera della sede di un ente giuridico estero
 Art. 126
 1 Se un ente giuridico estero si sottopone al diritto svizzero conformemente alle
 
-prescrizioni della legge federale del 18 dicembre 198713 sul diritto internazionale
+prescrizioni della legge federale del 18 dicembre 198718 sul diritto internazionale
 privato (LDIP) mediante un trasferimento della sede, per l’iscrizione nel registro di
 commercio si applicano le disposizioni sull’iscrizione di un nuovo ente giuridico.
 2 Oltre ai documenti giustificativi necessari per l’iscrizione di un nuovo ente giuridi-
@@ -4736,7 +4767,7 @@ trasferisse la sua sede in Svizzera.
 memente all’articolo 161 capoverso 2 LDIP, la pertinente decisione deve essere
 inoltrata all’ufficio del registro di commercio come documento giustificativo.
 
-13
+18
 
 58
 
@@ -4751,7 +4782,7 @@ Trasferimento all’estero della sede di un ente giuridico svizzero
 Art. 127
 1 Se un ente giuridico svizzero trasferisce la sua sede all’estero conformemente alle
 
-prescrizioni della LDIP14, oltre ai documenti giustificativi necessari per la cancellazione dell’ente giuridico, le persone che notificano l’iscrizione devono fornire
+prescrizioni della LDIP19, oltre ai documenti giustificativi necessari per la cancellazione dell’ente giuridico, le persone che notificano l’iscrizione devono fornire
 all’ufficio del registro di commercio i documenti giustificativi seguenti:
 a.
 
@@ -4800,11 +4831,11 @@ Momento della notificazione
 Gli enti giuridici possono notificare fusioni, scissioni e trasferimenti di patrimonio
 per l’iscrizione nel registro di commercio soltanto dopo aver ottenuto le approvazioni delle altre autorità previste dalla legge. Questo si applica in particolare nel caso di
 ristrutturazioni che adempiono i requisiti di una concentrazione il cui annuncio è
-obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 199515 sui cartelli o che
+obbligatorio ai sensi dell’articolo 9 della legge del 6 ottobre 199520 sui cartelli o che
 necessitano di un’autorizzazione da parte dell’autorità di vigilanza conformemente
 
-14
-15
+19
+20
 
 RS 291
 RS 251
@@ -4815,7 +4846,7 @@ RS 251
 
 Disposizioni di complemento e d’applicazione del CO
 
-agli articoli 3 e 5 della legge federale del 17 dicembre 200416 sulla sorveglianza
+agli articoli 3 e 5 della legge federale del 17 dicembre 200421 sulla sorveglianza
 delle imprese di assicurazione.
 Art. 129
 
@@ -4860,7 +4891,7 @@ Documenti giustificativi
 
 devono fornire i documenti giustificativi seguenti:
 
-16
+21
 
 60
 
@@ -4931,8 +4962,8 @@ Contenuto dell’iscrizione
 indicazioni seguenti:
 a.
 
-la ditta o il nome, la sede e il numero di identificazione degli enti giuridici
-partecipanti alla fusione;
+la ditta o il nome, la sede e il numero d’identificazione delle imprese degli
+enti giuridici partecipanti alla fusione;
 
 b.
 
@@ -4975,8 +5006,8 @@ Disposizioni di complemento e d’applicazione del CO
 indicazioni seguenti:
 a.
 
-la ditta o il nome, la sede e il numero di identificazione degli enti giuridici
-partecipanti alla fusione;
+la ditta o il nome, la sede e il numero d’identificazione delle imprese degli
+enti giuridici partecipanti alla fusione;
 
 b.
 
@@ -5063,8 +5094,7 @@ Contenuto dell’iscrizione
 zioni seguenti:
 a.
 
-la ditta, la sede nonché il numero di identificazione delle società partecipanti
-alla scissione;
+la ditta, la sede nonché il numero d’identificazione delle imprese delle società partecipanti alla scissione;
 
 b.
 
@@ -5091,8 +5121,8 @@ se del caso, i dati necessari all’iscrizione della nuova società.
 trasferente contiene le indicazioni seguenti:
 a.
 
-la ditta, la sede e il numero di identificazione di tutte le società partecipanti
-alla scissione;
+la ditta, la sede e il numero d’identificazione delle imprese di tutte le società
+partecipanti alla scissione;
 
 b.
 
@@ -5103,7 +5133,8 @@ il fatto che la società è cancellata a seguito di divisione (art. 51 cpv. 3 LF
 trasferente contiene le indicazioni seguenti:
 a.
 
-la ditta, la sede nonché il numero di identificazione di tutte le società partecipanti alla separazione;
+la ditta, la sede nonché il numero d’identificazione delle imprese di tutte le
+società partecipanti alla separazione;
 
 b.
 
@@ -5213,7 +5244,8 @@ Registro di commercio
 
 a.
 
-la ditta o il nome, la sede nonché il numero di identificazione degli enti giuridici partecipanti al trasferimento di patrimonio;
+la ditta o il nome, la sede nonché il numero d’identificazione delle imprese
+degli enti giuridici partecipanti al trasferimento di patrimonio;
 
 b.
 
@@ -5409,7 +5441,7 @@ Fusione
 1 Con
 
 la notificazione per l’iscrizione di una fusione con una società svizzera
-(art. 163a LDIP17), oltre ai documenti giustificativi di cui all’articolo 131, occorre
+(art. 163a LDIP22), oltre ai documenti giustificativi di cui all’articolo 131, occorre
 fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 a.
 
@@ -5429,7 +5461,7 @@ la prova che le entità giuridiche partecipanti alla fusione sono compatibili.
 rente in caso di una fusione con una società estera (art. 163b LDIP), oltre ai documenti giustificativi di cui all’articolo 131, occorre fornire all’ufficio del registro di
 commercio i documenti giustificativi seguenti:
 
-17
+22
 
 RS 291
 
@@ -5492,17 +5524,27 @@ i dati personali del procuratore;
 
 c.
 
-il tipo di autorizzazione a firmare.
+il tipo di autorizzazione a firmare;
+
+d.23
+
+il numero d’identificazione delle imprese attribuito alla procura non commerciale.
 
 3 Il mandante deve notificare per l’iscrizione nel registro di commercio anche le
 
 modifiche e le cancellazioni. L’iscrizione della procura non commerciale è cancellata d’ufficio quando:
+a.
+23
 
 68
 
-a.
-
 il mandante è dichiarato in fallimento;
+Introdotta dal n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+
+Registro di commercio
+
+221.411
 
 b.
 
@@ -5513,10 +5555,6 @@ c.
 
 il procuratore è deceduto e il mandante non può essere diffidato a chiedere la
 cancellazione.
-
-Registro di commercio
-
-221.411
 
 4 In caso di fallimento del mandante la cancellazione è fatta appena l’ufficio del
 
@@ -5559,8 +5597,9 @@ l’indirizzo dell’indivisione;
 
 d.
 
-i dati personali del capo dell’indivisione.
+i dati personali del capo dell’indivisione;
 
+e.24 il numero d’identificazione delle imprese attribuito all’indivisione.
 4 La notificazione della cancellazione spetta al capo dell’indivisione.
 
 Art. 151
@@ -5573,6 +5612,17 @@ obbligazioni
 prestiti in obbligazioni sono forniti all’ufficio del registro di commercio per la
 conservazione.
 2 Il deposito di tali documenti è iscritto nel registro di commercio sotto i debitori.
+
+24
+
+Introdotta dal n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
+imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+
+69
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
 
 Titolo 5: Iscrizioni d’ufficio
 Capitolo 1: Iscrizione lacunosa o inesatta
@@ -5590,12 +5640,6 @@ b.
 
 un’iscrizione non corrisponde o non corrisponde più alle circostanze di fatto
 o di diritto e le persone obbligate alla notificazione non richiedono la modifica o la cancellazione dell’iscrizione.
-
-69
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 2 L’ufficio del registro di commercio intima alle persone obbligate alla notificazione
 
@@ -5647,6 +5691,12 @@ pubblica la diffida nel Foglio ufficiale svizzero di commercio.
 3 Se nessuna notificazione è presentata entro il termine fissato, l’ufficio del registro
 di commercio emana una decisione circa:
 
+70
+
+Registro di commercio
+
+221.411
+
 a.
 
 lo scioglimento della persona giuridica e della società di persone o la cancellazione della ditta individuale;
@@ -5668,13 +5718,6 @@ e.
 se del caso, l’ammenda conformemente all’articolo 943 CO.
 
 4 La decisione dell’ufficio del registro di commercio è notificata ai liquidatori.
-
-70
-
-Registro di commercio
-
-221.411
-
 5 Se, nei tre mesi successivi all’iscrizione dello scioglimento, le condizioni legali
 
 sono ripristinate, lo scioglimento può essere revocato.
@@ -5716,6 +5759,13 @@ motivi per mantenere l’iscrizione, l’ufficio del registro di commercio può 
 a tre pubblicazioni successive nel Foglio ufficiale svizzero di commercio nelle quali
 si intima ai soci e ai creditori di comunicare per scritto entro 30 giorni un interesse
 motivato al mantenimento dell’iscrizione dell’ente giuridico.
+
+71
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 3 Se entro 30 giorni dall’ultima pubblicazione della grida non è fatto valere alcun
 
 interesse al mantenimento dell’iscrizione, l’ufficio del registro di commercio cancella l’ente giuridico dal registro di commercio (art. 938a cpv. 1 CO).
@@ -5726,12 +5776,7 @@ richieste d’anticipo delle spese e le spese procedurali non sono addossate all
 del registro di commercio.
 5 Se il tribunale ordina la cancellazione, si applica l’articolo 19.
 
-71
-
-221.411
 Art. 156
-
-Disposizioni di complemento e d’applicazione del CO
 
 Momento dell’iscrizione d’ufficio
 
@@ -5778,12 +5823,13 @@ Comunicazione e iscrizione del fallimento
 
 relazione alla procedura fallimentare il tribunale o l’autorità comunica
 all’ufficio del registro di commercio:
+a.
 
 72
 
-a.
-
 la dichiarazione del fallimento;
+
+Registro di commercio
 
 b.
 
@@ -5808,8 +5854,6 @@ la chiusura della procedura fallimentare;
 g.
 
 le misure provvisionali.
-
-Registro di commercio
 
 221.411
 
@@ -5888,6 +5932,12 @@ l’aggiunta della menzione «in liquidazione».
 
 5 Un ente giuridico è cancellato d’ufficio se:
 
+73
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 a.
 
 in caso di sospensione della procedura fallimentare per mancanza di attivo,
@@ -5896,12 +5946,6 @@ non è stata fatta alcuna opposizione motivata entro tre mesi dalla pubblicazion
 b.
 
 la procedura fallimentare è stata chiusa da una decisione emanata dal tribunale.
-
-73
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 6 L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
@@ -5941,14 +5985,14 @@ rinvio a tale fatto.
 
 4 In caso di rigetto del concordato o di revoca della moratoria (art. 295 cpv. 5 e 298
 
-cpv. 3 LEF18), è necessario iscrivere tale fatto nel registro di commercio.
+cpv. 3 LEF25), è necessario iscrivere tale fatto nel registro di commercio.
 Art. 161
 
 Concordato con abbandono dell’attivo
 
 1 Il tribunale comunica all’ufficio del registro di commercio l’omologazione di un
 
-concordato con abbandono dell’attivo (art. 308 LEF19) e trasmette i documenti
+concordato con abbandono dell’attivo (art. 308 LEF26) e trasmette i documenti
 giustificativi seguenti:
 a.
 
@@ -5963,16 +6007,23 @@ il dispositivo della sentenza.
 mercio procede senza indugio all’iscrizione.
 3 L’iscrizione nel registro di commercio contiene le indicazioni seguenti:
 
-18
-19
+a.
+
+25
+26
 
 74
 
-a.
-
 la data dell’omologazione del concordato;
 
+RS 281.1
+RS 281.1
+
+Registro di commercio
+
 b.
+
+221.411
 
 la ditta o il nome con l’aggiunta della menzione «in liquidazione concordataria»;
 
@@ -5984,13 +6035,6 @@ d.
 
 la cancellazione dei diritti di firma delle persone iscritte nel registro di
 commercio e autorizzate a rappresentare l’ente giuridico.
-
-RS 281.1
-RS 281.1
-
-Registro di commercio
-
-221.411
 
 4 Terminata la liquidazione, il liquidatore notifica la cancellazione dell’ente giuridico.
 5 L’iscrizione nel registro di commercio menziona la cancellazione e il motivo della
@@ -6040,7 +6084,8 @@ Termine e documenti giustificativi per il blocco del registro
 
 a.
 
-dal momento in cui l’opposizione è depositata all’ufficio del registro di commercio; o
+dal momento in cui l’opposizione è depositata all’ufficio del registro di
+commercio; o
 
 b.
 
@@ -6049,6 +6094,13 @@ dalla data del timbro postale, se l’opposizione è inviata per posta.
 2 Il termine è reputato osservato se la prova giunge all’ufficio del registro di com-
 
 mercio entro le 17.00 dell’ultimo giorno del termine.
+
+75
+
+221.411
+
+Disposizioni di complemento e d’applicazione del CO
+
 3 La prova è reputata fornita se l’opponente presenta all’ufficio del registro di com-
 
 mercio i documenti giustificativi seguenti:
@@ -6067,12 +6119,6 @@ Reiscrizione
 1 Su domanda il tribunale può ordinare la reiscrizione nel registro di commercio di
 
 un ente giuridico cancellato per quanto sia reso verosimile che:
-75
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
 a.
 
 al termine della liquidazione dell’ente giuridico cancellato rimangono attivi
@@ -6132,6 +6178,12 @@ essere interposti entro 30 giorni dalla notifica delle decisioni.
 autorità giudiziarie cantonali comunicano senza indugio le loro decisioni
 all’ufficio cantonale del registro di commercio nonché all’UFRC.
 
+76
+
+Registro di commercio
+
+221.411
+
 Titolo 7: Conservazione e consegna di atti e sicurezza dei dati
 Art. 166
 
@@ -6142,13 +6194,6 @@ e della corrispondenza
 
 30 anni dopo l’iscrizione nel registro giornaliero. Lo statuto degli enti giuridici e gli
 atti di fondazione devono sempre corrispondere alla situazione attuale.
-
-76
-
-Registro di commercio
-
-221.411
-
 2 Se un ente giuridico è cancellato dal registro di commercio, le notificazioni, i
 
 documenti giustificativi e gli eventuali elenchi dei soci possono essere distrutti
@@ -6158,7 +6203,8 @@ documenti giustificativi e gli eventuali elenchi dei soci possono essere distrut
 zione nel registro giornaliero.
 4 La corrispondenza in relazione con le iscrizioni è conservata per 10 anni.
 5 Se la legge o l’ordinanza prescrive il deposito presso l’ufficio del registro di commercio di documenti che non sono considerati documenti giustificativi, occorre
-munirli del numero di identificazione del relativo ente giuridico e conservarli insieme con i documenti giustificativi di quest’ultimo.
+munirli del numero d’identificazione delle imprese del relativo ente giuridico e
+conservarli insieme con i documenti giustificativi di quest’ultimo.
 
 Art. 167
 
@@ -6207,7 +6253,13 @@ Art. 168
 Consegna di atti in forma elettronica
 
 Gli atti in forma elettronica sono forniti soltanto come copie autenticate.
+
+77
+
+221.411
 Art. 169
+
+Disposizioni di complemento e d’applicazione del CO
 
 Sicurezza dei dati
 
@@ -6223,12 +6275,6 @@ b.
 
 il formato dei dati è indipendente da un produttore di determinati sistemi
 elettronici;
-
-77
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
 
 c.
 
@@ -6275,6 +6321,9 @@ Capitolo 1: Ufficio di revisione
 Art. 170
 Allo scopo di attuare le nuove disposizioni in materia di ufficio di revisione, l’UFRC
 può:
+
+78
+
 a.
 
 richiedere i dati degli uffici cantonali del registro di commercio;
@@ -6290,22 +6339,15 @@ emanare direttive e prevedere segnatamente per gli uffici del registro di
 commercio l’obbligo di notificare determinati fatti all’Autorità federale di
 sorveglianza dei revisori.
 
-Capitolo 2: Direttive, circolari e comunicazioni
-Art. 171
-Tutte le direttive, circolari e comunicazioni del Dipartimento federale di giustizia e
-polizia e dell’UFRC emanate in base all’ordinanza del 7 giugno 193720 sul registro
-di commercio sono abrogate, eccettuate:
-
-20
-
-78
-
-[RU 53 577]
-
 Registro di commercio
 
 221.411
 
+Capitolo 2: Direttive, circolari e comunicazioni
+Art. 171
+Tutte le direttive, circolari e comunicazioni del Dipartimento federale di giustizia e
+polizia e dell’UFRC emanate in base all’ordinanza del 7 giugno 193727 sul registro
+di commercio sono abrogate, eccettuate:
 a.
 
 la direttiva dell’UFRC dell’agosto 1995 sulla trasmissione elettronica del
@@ -6329,8 +6371,8 @@ assunzioni di beni;
 
 e.
 
-la direttiva dell’UFRC all’indirizzo degli uffici cantonali del registro di commercio concernente l’iscrizione dei servizi pubblici di controllo delle finanze
-del 12 ottobre 2007.
+la direttiva dell’UFRC all’indirizzo degli uffici cantonali del registro di
+commercio concernente l’iscrizione dei servizi pubblici di controllo delle finanze del 12 ottobre 2007.
 
 Capitolo 3: Abrogazione e modifica del diritto vigente
 Art. 172
@@ -6353,24 +6395,24 @@ dell’entrata in vigore della presente ordinanza soggiacciono al diritto previg
 
 ne del nuovo diritto prima dell’entrata in vigore della presente ordinanza, sono
 iscritti nel registro di commercio soltanto dopo l’entrata in vigore del nuovo diritto.
+
+27
+
+[RU 53 577]
+
+79
+
+221.411
 Art. 174
+
+Disposizioni di complemento e d’applicazione del CO
 
 Rinuncia a una revisione limitata
 
 La rinuncia a una revisione limitata conformemente all’articolo 62 della presente
 ordinanza può essere iscritta nel registro di commercio soltanto se un membro del
 consiglio d’amministrazione conferma per scritto che l’ufficio di revisione ha controllato il conto annuale dell’ultimo esercizio prima dell’entrata in vigore del nuovo
-diritto (art. 7 delle disp. trans. della mod. del 16 dic. 200521 del Codice delle obbli21
-
-RU 2007 4791
-
-79
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
-gazioni, diritto della società a garanzia limitata e adeguamento del diritto della
+diritto (art. 7 delle disp. trans. della mod. del 16 dic. 200528 del Codice delle obbligazioni, diritto della società a garanzia limitata e adeguamento del diritto della
 società anonima, della società cooperativa, del registro di commercio e delle ditte
 commerciali).
 Art. 175
@@ -6383,7 +6425,7 @@ Art. 176
 
 Diritto delle ditte commerciali
 
-Se, fondandosi sull’articolo 2 capoverso 4 delle disposizioni transitorie della modifica del Codice delle obbligazioni del 16 dicembre 200522 (diritto della società a
+Se, fondandosi sull’articolo 2 capoverso 4 delle disposizioni transitorie della modifica del Codice delle obbligazioni del 16 dicembre 200529 (diritto della società a
 garanzia limitata nonché adeguamento del diritto della società anonima, della società
 cooperativa, del registro di commercio e delle ditte commerciali), l’ufficio cantonale
 del registro di commercio completa d’ufficio la ditta di una società anonima o di una
@@ -6405,32 +6447,33 @@ Indice alfabetico delle ditte secondo il diritto previgente
 
 È concesso il diritto di consultare l’indice alfabetico delle ditte conformemente
 all’articolo 14 dell’ordinanza sul registro di commercio nel testo del 6 maggio
-197023.
+197030.
+
+28
+29
+30
+
+80
+
+RU 2007 4791
+RU 2007 4791
+RU 1970 733
+
+Registro di commercio
+
 Art. 179
+
+221.411
 
 Documenti concernenti i revisori particolarmente qualificati
 
 La menzione, iscritta nel registro di commercio, dei documenti che attestano i requisiti professionali dei revisori particolarmente qualificati ai sensi dell’articolo 86a
 capoverso 2 dell’ordinanza sul registro di commercio nella versione del 9 giugno
-199224, è cancellata d’ufficio dal registro principale un anno dopo l’entrata in vigore
+199231, è cancellata d’ufficio dal registro principale un anno dopo l’entrata in vigore
 della presente ordinanza. L’approvazione dell’UFRC e la pubblicazione nel Foglio
 ufficiale svizzero di commercio non sono necessarie. I documenti sono conservati
 fino al 1° gennaio 2018.
-22
-23
-24
-
-80
-
-RU 2007 4791
-RU 1970 733
-RU 1992 1213
-
-Registro di commercio
-
 Art. 180
-
-221.411
 
 Procedure relative alle iscrizioni d’ufficio
 
@@ -6448,6 +6491,10 @@ Capitolo 5: Entrata in vigore
 Art. 182
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
+31
+
+RU 1992 1213
+
 81
 
 221.411
@@ -6458,91 +6505,17 @@ Allegato
 (art. 172)
 
 Abrogazione e modifica del diritto vigente
-I. L’ordinanza del 7 giugno 193725 sul registro di commercio è abrogata.
+I. L’ordinanza del 7 giugno 193732 sul registro di commercio è abrogata.
 II. Le ordinanze qui di seguito sono modificate come segue:
+…33
 
-1. Ordinanza del 24 agosto 200526 concernente l’ufficio di revisione
-delle fondazioni
-Art. 1 cpv. 4
-...
+32
 
-2. Ordinanza del 3 dicembre 195427 sulle tasse in materia di registro di
-commercio
-Titolo prima dell’articolo 1
-...
-Art. 1, marginale, cpv. 1–3 e 5
-...
-5 Abrogato
-
-Art . 5 frase introduttiva, lett. a frase introduttiva, n. 4 e 5 e lett. d
-n. 5
-...
-
-25
-
-26
-27
+33
 
 82
-
-a.
-
-...
-4. e 5. abrogati
-
-d.
-
-...
-5. ...
 
 [RU 53 593, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 n. I 36,
 1997 2230, 2004 433 all. n. 4 2669 4937 all. n. II 1, 2005 4557, 2006 4705 n. II 22 5787
 all. 3 n. II 1]
-RS 211.121.3. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 221.411.1 La modifica qui appresso é inserita nell’O menzionata.
-
-Registro di commercio
-
-221.411
-
-Art. 8
-...
-Titolo prima dell’art. 9
-...
-Art. 9
-...
-Art. 10
-...
-Art. 12
-...
-Titolo prima dell’art. 13
-...
-Art. 13
-...
-Art. 14
-...
-Titolo prima dell’art. 15
-...
-Art. 15
-...
-Art. 16
-...
-Art. 17
-...
-
-83
-
-221.411
-
-Disposizioni di complemento e d’applicazione del CO
-
-Art. 18
-...
-Art. 19
-...
-Art. 20
-...
-Art. 23
-...
-
-84
+Le modifiche possono essere consultate alla RU 2007 4851.
