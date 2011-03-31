@@ -4,8 +4,8 @@ sr: "748.131.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/136"
 title: "Ordonnance du DETEC du 13 février 2008 sur les chefs d'aérodrome (Ordonnance sur les chefs d'aérodrome)"
 lang: "fr"
-version: "2008-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/136/20080315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-136-20080315-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/136/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-136-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les chefs d’aérodrome
 748.131.121.8
 
 (Ordonnance sur les chefs d’aérodrome)
-du 13 février 2008 (Etat le 15 mars 2008)
+du 13 février 2008 (Etat le 1er avril 2011)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -232,6 +232,12 @@ drome déposera un journal.
 
 données utiles à l’établissement de statistiques.
 
+Section 3a5 Disposition pénale
+Art. 14a
+Quiconque, en tant que chef d’aérodrome, enfreint l’une des obligations prévues aux
+art. 5, al. 2, et 13 est puni conformément à l’art. 91, al. 1, let. i, de la loi fédérale du
+21 décembre 1948 sur l’aviation6.
+
 Section 4
 
 Entrée en vigueur
@@ -239,4 +245,11 @@ Entrée en vigueur
 Art. 15
 La présente ordonnance entre en vigueur le 15 mars 2008.
 
+5
+6
+
 4
+
+Introduite par le ch. I 3 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1155).
+RS 748.0

@@ -4,8 +4,8 @@ sr: "748.131.121.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/136"
 title: "Verordnung des UVEK vom 13. Februar 2008 über die Flugplatzleiterin oder den Flugplatzleiter (Flugplatzleiterverordnung)"
 lang: "de"
-version: "2008-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/136/20080315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-136-20080315-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/136/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-136-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des UVEK
 über die Flugplatzleiterin oder den Flugplatzleiter
 (Flugplatzleiterverordnung)
-vom 13. Februar 2008 (Stand am 15. März 2008)
+vom 13. Februar 2008 (Stand am 1. April 2011)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -142,7 +142,7 @@ Flugunfälle und schwere Vorfälle
 
 1 Die Flugplatzleiterin oder der Flugplatzleiter meldet Flugunfälle sowie schwere
 
-Vorfälle im Sinne der Artikel 1−3 der Verordnung vom 23. November 19942 über
+Vorfälle im Sinne der Artikel 13 der Verordnung vom 23. November 19942 über
 die Untersuchung von Flugunfällen und schweren Vorfällen unverzüglich dem Büro
 für Flugunfalluntersuchungen nach den im AIP veröffentlichten Anordnungen.
 2 Sie oder er meldet den zuständigen Stellen, wenn ein Luftfahrzeug überfällig ist
@@ -217,13 +217,23 @@ oder der Flugplatzleiter ein Journal auf.
 
 von Luftfahrzeugen die zur Erhebung der statistischen Daten erforderlichen Angaben im Journal eintragen.
 
+3a. Abschnitt:5 Strafbestimmung
+Art. 14a
+Wer als Flugplatzleiterin oder Flugplatzleiter eine Pflicht nach den Artikeln 5
+Absatz 2 und 13 verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i des Luftfahrtgesetzes vom 21. Dezember 19486 bestraft.
+
 4. Abschnitt: Inkrafttreten
 Art. 15
 Diese Verordnung tritt am 15. März 2008 in Kraft.
 
 4
+5
+6
 
 4
 
 Dieses Dokument kann beim BAZL in französischer und englischer Sprache eingesehen
 werden. Es kann auch im Buchhandel oder bei der ICAO bestellt oder abonniert werden.
+Eingefügt durch Ziff. I 3 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
+SR 748.0
