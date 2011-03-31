@@ -1,44 +1,56 @@
 ---
 jurisdiction: "ZG"
 number: "153.743"
-title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion im Bereich des Erwerbs und der Veräusserung von Grundstücken an die Stelle für Landerwerb/Immobiliengeschäfte"
+title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion betreffend Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte an die Fachstelle für Landerwerb/Immobiliengeschäfte"
 lang: "de"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/104282/de"
+version: "2011-04-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.743/versions/379/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20028"
-format: "pdf"
+format: "lexwork"
 ---
 
 153.743
 
-Verfügung über die Delegation von Zuständigkeiten
-der Baudirektion im Bereich des Erwerbs
-und der Veräusserung von Grundstücken an die Stelle
-für Landerwerb/Immobiliengeschäfte
-vom 6. Februar 20061)
-Die Baudirektion des Kantons Zug,
-gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19982),
-verfügt:
-1. Die der Baudirektion mit § 7 Bst. c und d der Delegationsverordnung vom
-23. November 19993) übertragene Zuständigkeit für den Erwerb und die
-Veräusserung von Grundstücken sowie für entsprechende Dienstbarkeitsgeschäfte bis zu einem Betrag von Fr. 200 000.– wird bis zu einem Betrag
-von Fr. 20 000.– der Stelle für Landerwerb/Immobiliengeschäfte übertragen.
-2. Die Stelle für Landerwerb/Immobiliengeschäfte ist zuständig, interne
-Mutationen zwischen Grundstücken des Kantons abzuwickeln, andere
-Mutationen vorzubereiten, Löschungsbewilligungen zuhanden des
-Grundbuchamtes bei obsolet gewordenen Eintragungen zu erteilen und
-Urkunden über dingliche Geschäfte zu unterzeichnen, über Fr. 20 000.–
-unter Vorbehalt der Genehmigung durch die zuständige Behörde.
-3. Die Stelle für Landerwerb/Immobiliengeschäfte kann nach Rücksprache
-mit dem Direktionssekretär/der Direktionssekretärin für die Vorbereitung
-bestimmter Geschäftsfälle Dritte beiziehen, soweit jeweils die Auftragssumme Fr. 20 000.– nicht übersteigt.
-4. Diese Verfügung tritt am 1. März 2006 in Kraft.
-GS 28, 6533
-BGS 153.1
-3)
-BGS 153.3
-1)
-2)
+Verfügung über die Delegation von Zuständigkeiten der Baudirektion betreffend Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte an die Fachstelle für Landerwerb/Immobiliengeschäfte
 
-1
-2. A. – 1. 1. 2007 – 0
+Vom 16. März 2011 (Stand 1. April 2011)
+
+Die Baudirektion des Kantons Zug,
+
+gestützt auf §§ 5 und 6 Abs. 2 des Organisationsgesetzes vom 29. Oktober 1998[^1],
+
+verfügt:
+
+###### Ziff. 1
+
+<sup>1</sup> Die der Baudirektion mit § 7 Bstn. e und f der Delegationsverordnung vom 23. November 1999[^2] gemäss Änderung vom 22. Februar 2011 jeweils bis zum Betrag von Fr. 500’000.– gewährte Kompetenz für Erwerb und Veräusserung von Grundstücken sowie entsprechende Dienstbarkeitsgeschäfte sowohl bezüglich des Finanzvermögens als auch des Verwaltungsvermögens wird bis zum Betrag von Fr. 50’000.– an die Fachstelle Landerwerb/Immobiliengeschäfte delegiert.
+
+###### Ziff. 2
+
+<sup>1</sup> Die Fachstelle Landerwerb/Immobiliengeschäfte wird angewiesen, bei Ausübung der Kompetenz gemäss Ziffer 1 den Baudirektor/die Baudirektorin und den Generalsekretär/die Generalsekretärin zu orientieren.
+
+###### Ziff. 3
+
+<sup>1</sup> Diese Verfügung tritt am 1. April 2011 in Kraft.
+
+###### Ziff. 4
+
+<sup>1</sup> Die Verfügung über die Delegation von Zuständigkeiten der Baudirektion im Bereich des Erwerbs und der Veräusserung von Grundstücken an die Stelle für Landerwerb/Immobiliengeschäfte vom 6. Februar 2006[^3] wird aufgehoben.
+
+GS 31, 145
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 16.03.2011 | 01.04.2011 | Erlass | Erstfassung | GS 31, 145 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.03.2011 | 01.04.2011 | Erstfassung | GS 31, 145 |
+
+[^1]: BGS 153.1
+[^2]: BGS 153.3
+[^3]: GS 28, 633
