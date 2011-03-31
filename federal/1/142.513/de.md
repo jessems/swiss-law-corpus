@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)"
 lang: "de"
-version: "2011-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20110124/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20110124-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 142.513
 
 (ZEMIS-Verordnung)
-vom 12. April 2006 (Stand am 24. Januar 2011)
+vom 12. April 2006 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 20. Juni 20031 über das Informationssystem
@@ -220,9 +220,6 @@ b.
 
 die Umwandlungen von Kurzaufenthaltsbewilligungen;
 
-c.
-
-die Stellenantritte sowie die Stellen- und Berufswechsel im Kanton;
 Fassung gemäss Ziff. I 6 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
 (AS 2008 4943).
 Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
@@ -236,6 +233,10 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 142.513
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+c.
+
+die Stellenantritte sowie die Stellen- und Berufswechsel im Kanton;
 
 d.
 
@@ -325,8 +326,9 @@ Meldungen weiterer Behörden18
 a.21 das Staatssekretariat des Eidgenössischen Departements für auswärtige
 Angelegenheiten (EDA), die schweizerischen Auslandvertretungen sowie
 die Missionen: die Personendaten nach den Weisungen des Bundesamtes für
-Migration (BFM) im Zusammenhang mit der Erteilung von Visa, soweit diese Personendaten für die Erfüllung der Aufgaben nach dem AuG22 und nach
-den Schengen-Assoziierungsabkommen23 benötigt werden;
+Migration (BFM) im Zusammenhang mit der Erteilung von Visa, soweit
+diese Personendaten für die Erfüllung der Aufgaben nach dem AuG22 und
+nach den Schengen-Assoziierungsabkommen23 benötigt werden;
 b.
 
 die Grenzposten: die Personendaten über Rückweisungen und die Erteilung
@@ -531,14 +533,12 @@ j.
 Bürgerrecht. Niederlassung. Aufenthalt
 
 den in Artikel 7 Absatz 1 Buchstabe b des Bundesgesetzes vom 8. Oktober
-199937 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für
-deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 200338 über
-die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
+199937 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer als Kontrollorgane vorgesehenen tripartiten Kommissionen: für deren Aufgaben nach Artikel 11 der Verordnung vom 21. Mai 200338 über die
+in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer;
 
 k.39 den Zivilstandsämtern, den kantonalen Aufsichtsbehörden im Zivilstandsdienst und dem Eidgenössischen Amt für das Zivilstandswesen zur Personenidentifikation im Zusammenhang mit Zivilstandsereignissen, für die
 Vorbereitung einer Eheschliessung oder Eintragung der Partnerschaft und
-zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97a
-Absatz 1 des Zivilgesetzbuches40 und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 200441;
+zur Verhinderung der Umgehung des Ausländerrechts nach Artikel 97a Absatz 1 des Zivilgesetzbuches40 und Artikel 6 Absatz 2 des Partnerschaftsgesetzes vom 18. Juni 200441;
 l.
 
 den kantonalen Asyl- und Flüchtlingskoordinationsstellen: ausschliesslich
@@ -775,28 +775,33 @@ sonendaten in Anhang 2 bekannt gegeben werden.
 
 Durchführung von statistischen Erhebungen des Bundes und der Registerharmonisierungsverordnung vom 21. November 200761 erfolgen über Sedex oder mittels
 elektronischen Datenträgers.62
-Art. 14
+4 Die Daten nach Artikel 5 Absatz 2 Buchstabe a werden dem UID-Register des
 
-Für planerische, wissenschaftliche und statistische Zwecke
-
-1 Das BFM kann anonymisierte Personendaten bekannt geben:
-
+Bundesamtes für Statistik laufend in Form von elektronischen Datensätzen bekannt
+gegeben.63
 59
 60
 61
 62
+63
 
 SR 142.31
 SR 431.012.1
 SR 431.021
 Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom
 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+Eingefügt durch Anhang Ziff. 1 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 
 11
 
 142.513
+Art. 14
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+Für planerische, wissenschaftliche und statistische Zwecke
+
+1 Das BFM kann anonymisierte Personendaten bekannt geben:
 
 a.
 
@@ -851,7 +856,7 @@ anfragende Behörde, Person oder Organisation glaubhaft macht, dass die betroffe
 Person die Auskunft verweigert hat, um die Durchsetzung von Rechtsansprüchen
 oder die Wahrnehmung anderer schutzwürdiger Interessen zu verwehren. Das Bundesamt gibt der betroffenen Person vorher Gelegenheit zur Stellungnahme, sofern
 dies möglich und zumutbar ist.
-Art. 15a63
+Art. 15a64
 
 Bekanntgabe biometrischer Daten
 
@@ -859,11 +864,8 @@ Bekanntgabe biometrischer Daten
 
 Gewalttaten sowie von vermissten Personen um Bekanntgabe biometrischer ZEMISDaten ersucht, so kann es anhand von Namen und Vornamen der betreffenden
 Person, anhand der BFM-Referenznummer oder anhand der Nummer des Ausländerausweises nach Daten in ZEMIS suchen.
-2 Die biometrischen Daten werden den mit der Identifikation der Personen betrauten
 
-Behörden bekanntgegeben.
-
-63
+64
 
 12
 
@@ -874,6 +876,9 @@ ZEMIS-Verordnung
 
 142.513
 
+2 Die biometrischen Daten werden den mit der Identifikation der Personen betrauten
+
+Behörden bekanntgegeben.
 3 Nach Abschluss des Abgleichs werden die Daten von den Behörden nach Absatz 2
 
 vernichtet.
@@ -898,13 +903,13 @@ Informatiksicherheit
 
 1 Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom
 
-14. Juni 199364 zum Bundesgesetz über den Datenschutz und den Abschnitt über die
-Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 200365
+14. Juni 199365 zum Bundesgesetz über den Datenschutz und den Abschnitt über die
+Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 200366
 sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
 2 Das BFM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik,
 
 die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach
-dem AsylG66 beauftragten Dritten, die Schweizerische Ausgleichskasse und die
+dem AsylG67 beauftragten Dritten, die Schweizerische Ausgleichskasse und die
 kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 Art. 18
 
@@ -921,12 +926,9 @@ werden gelöscht.
 bürgerung ausschliesslich den zuständigen Sachbearbeiterinnen und Sachbearbeitern
 des BFM (Bereich Bürgerrecht) zugänglich. Alle Daten des Bereichs Bürgerrecht
 sind 50 Jahre nach der Einbürgerung oder der letzten Gesuchsstellung um Einbürgerung dem Bundesarchiv zur Archivierung anzubieten.
-4 Das BFM löscht die nicht archivwürdigen Personendaten in ZEMIS nach folgen-
-
-den Regeln:
-64
 65
 66
+67
 
 SR 235.11
 SR 172.010.58
@@ -938,6 +940,9 @@ SR 142.31
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+4 Das BFM löscht die nicht archivwürdigen Personendaten in ZEMIS nach folgen-
+
+den Regeln:
 a.
 
 Bei einer Adoption werden die Namen der Pflegeeltern durch die Namen des
@@ -959,11 +964,11 @@ d.
 Im Falle der Beendigung der Anwesenheit in der Schweiz werden die Daten
 15 Jahre nach der Beendigung gelöscht.
 
-e.67 Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34
-der Verordnung vom 24. Oktober 200768 über Zulassung, Aufenthalt und
+e.68 Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34
+der Verordnung vom 24. Oktober 200769 über Zulassung, Aufenthalt und
 Erwerbstätigkeit werden nach zehn Jahren gelöscht.
-f.69 Verpflichtungserklärungen werden nach fünf Jahren gelöscht;
-g.70 Die biometrischen Daten zum Ausländerausweis werden bei jeder neuen
+f.70 Verpflichtungserklärungen werden nach fünf Jahren gelöscht;
+g.71 Die biometrischen Daten zum Ausländerausweis werden bei jeder neuen
 Erfassung oder spätestens fünf Jahre nach der Erfassung gelöscht.
 5 Bestand in einem Fall nach Absatz 4 Buchstabe d eine Entfernungs- oder Fernhal-
 
@@ -977,12 +982,9 @@ Rechte der Betroffenen
 1 Die Rechte der Betroffenen, insbesondere das Auskunfts-, das Berichtigungs- und
 
 das Löschungsrecht sowie das Recht auf Information über die Beschaffung besonders schützenswerter Personendaten, richten sich nach den Bestimmungen des
-Bundesgesetzes vom 19. Juni 199271 über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 196872 über das Verwaltungsverfahren sowie nach den
-Artikeln 111e–111g AuG73.74
-2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim BFM einzureichen.
-3 Unrichtige Daten sind von Amtes wegen zu berichtigen.
+Bundesgesetzes vom 19. Juni 199272 über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 196873 über das Verwaltungsverfahren sowie nach den
+Artikeln 111e–111g AuG74.75
 
-67
 68
 69
 70
@@ -990,6 +992,7 @@ Artikeln 111e–111g AuG73.74
 72
 73
 74
+75
 
 14
 
@@ -1010,6 +1013,9 @@ ZEMIS-Verordnung
 
 142.513
 
+2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim BFM einzureichen.
+3 Unrichtige Daten sind von Amtes wegen zu berichtigen.
+
 7. Abschnitt: Statistiken und Kontrollen
 Art. 20
 
@@ -1021,8 +1027,8 @@ lich ist, in Zusammenarbeit mit dem Bundesamt für Statistik periodisch Statisti
 aufgrund der in ZEMIS erfassten Daten. Diese Statistiken dürfen keine Rückschlüsse auf die betroffenen Personen zulassen.
 2 Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken
 
-ab, die sie für die Erfüllung ihrer Aufgaben nach dem AuG75, AsylG76, BüG77,
-Freizügigkeitsabkommen78 und EFTA-Übereinkommen79 sowie nach den SchengenAssoziierungsabkommen80 und den Dublin-Assoziierungsabkommen81 benötigen.82
+ab, die sie für die Erfüllung ihrer Aufgaben nach dem AuG76, AsylG77, BüG78,
+Freizügigkeitsabkommen79 und EFTA-Übereinkommen80 sowie nach den SchengenAssoziierungsabkommen81 und den Dublin-Assoziierungsabkommen82 benötigen.83
 3 Es veröffentlicht die wichtigsten Statistiken.
 4 Es kann Behörden sowie privaten Personen und Organisationen auf Anfrage für
 
@@ -1031,7 +1037,7 @@ besondere statistische Auswertungen vornehmen.
 5 Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei
 
 der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Verordnung vom
-30. Juni 199383 über die Durchführung von statistischen Erhebungen des Bundes
+30. Juni 199384 über die Durchführung von statistischen Erhebungen des Bundes
 regelmässig Einzeldaten über Bestand und Bewegungen der in ZEMIS aufgeführten
 Ausländerinnen und Ausländer.
 6 Es kann den auf ZEMIS zugriffsberechtigten Stellen bewilligen, aufgrund ihrer
@@ -1044,12 +1050,7 @@ Kontrollen
 1 Das BFM führt mit Hilfe von ZEMIS periodisch Kontrollen über die erteilten
 
 Bewilligungen und über den Bestand der Ausländerinnen und Ausländer durch.
-2 Die Ausländerbehörden der Kantone und die Amtsstellen, die für die Gemeinde die
 
-Kontrolle der Ausländerinnen und Ausländer führen, wirken bei den Kontrollen mit.
-Das BFM liefert ihnen zum Zweck der Kontrolle Bestandeslisten über die Ausländerinnen und Ausländer sowie Listen mit den Verfalldaten ihrer Bewilligungen.
-
-75
 76
 77
 78
@@ -1058,6 +1059,7 @@ Das BFM liefert ihnen zum Zweck der Kontrolle Bestandeslisten über die Ausländ
 81
 82
 83
+84
 
 SR 142.20
 SR 142.31
@@ -1075,6 +1077,11 @@ SR 431.012.1
 142.513
 
 Bürgerrecht. Niederlassung. Aufenthalt
+
+2 Die Ausländerbehörden der Kantone und die Amtsstellen, die für die Gemeinde die
+
+Kontrolle der Ausländerinnen und Ausländer führen, wirken bei den Kontrollen mit.
+Das BFM liefert ihnen zum Zweck der Kontrolle Bestandeslisten über die Ausländerinnen und Ausländer sowie Listen mit den Verfalldaten ihrer Bewilligungen.
 
 8. Abschnitt: Gebühren
 Art. 22
@@ -1099,35 +1106,24 @@ vornimmt und dies mit erheblichen Kosten oder besonders grossem Arbeitsaufwand v
 können ihr die Kosten für die Berichtigung in Rechnung gestellt werden.
 4 Im Übrigen sind die allgemeinen Bestimmungen der Gebührenverordnung AuG
 
-vom 24. Oktober 200784 anwendbar.85
+vom 24. Oktober 200785 anwendbar.86
 
 9. Abschnitt: Schlussbestimmungen
 Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. November 199486 über das Zentrale Ausländerregister
+Die Verordnung vom 23. November 199487 über das Zentrale Ausländerregister
 wird aufgehoben.
 Art. 24
 
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang 3 geregelt.
-Art. 25
 
-Übergangsordnung für Fälle schwerwiegender Störungen
-in der Einführungsphase
-
-1 Falls nach Inkrafttreten dieser Verordnung zur Überbrückung schwerwiegender
-
-technischer oder organisatorischer Störungen die bisherigen Informationssysteme
-Zentrales Ausländerregister (ZAR) und Automatisiertes Personenregistratursystem
-(AUPER) weiter betrieben werden müssen, bleiben folgende Verordnungen in ihrer
-bisher geltenden Fassung anwendbar:
-
-84
 85
 86
+87
 
 16
 
@@ -1139,30 +1135,41 @@ Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
 
 ZEMIS-Verordnung
 
+Art. 25
+
 142.513
 
+Übergangsordnung für Fälle schwerwiegender Störungen
+in der Einführungsphase
+
+1 Falls nach Inkrafttreten dieser Verordnung zur Überbrückung schwerwiegender
+
+technischer oder organisatorischer Störungen die bisherigen Informationssysteme
+Zentrales Ausländerregister (ZAR) und Automatisiertes Personenregistratursystem
+(AUPER) weiter betrieben werden müssen, bleiben folgende Verordnungen in ihrer
+bisher geltenden Fassung anwendbar:
 a.
 
-Verordnung vom 23. November 199487 über das Zentrale Ausländerregister;
+Verordnung vom 23. November 199488 über das Zentrale Ausländerregister;
 
 b.
 
-Asylverordnung 3 vom 11. August 199988 über die Bearbeitung von Personendaten;
+Asylverordnung 3 vom 11. August 199989 über die Bearbeitung von Personendaten;
 
 c.
 
-Verordnung vom 18. November 199289 über das automatisierte Personenregistratursystem AUPER.
+Verordnung vom 18. November 199290 über das automatisierte Personenregistratursystem AUPER.
 
 2 Die Informationssysteme ZAR und AUPER sind spätestens sechs Monate nach der
 
-Inbetriebnahme von ZEMIS ausser Betrieb zu setzen. Sämtliche Daten dieser Systeme sind zu löschen oder dem Bundesarchiv abzuliefern (Art. 21 DSG90).91
-Art. 25a92
+Inbetriebnahme von ZEMIS ausser Betrieb zu setzen. Sämtliche Daten dieser Systeme sind zu löschen oder dem Bundesarchiv abzuliefern (Art. 21 DSG91).92
+Art. 25a93
 
 Übergangsbestimmungen zur Änderung vom 21. November 2007
 
 1 Die Änderung vom 21. November 2007 tritt gleichzeitig mit den Artikeln 6 Buch-
 
-stabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 200693 in Kraft.
+stabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 200694 in Kraft.
 2 Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekannt-
 
 gabe der AHV-Versichertennummer bereits in ZEMIS verzeichneten Personen wird
@@ -1179,15 +1186,8 @@ der Schweiz noch nicht abgeschlossen ist.
 3 Das
 
 Verfahren zur erstmaligen und umfassenden Bekanntgabe der AHV-Versichertennummer an ZEMIS richtet sich nach den Artikeln 133bis und 134quater der
-Verordnung vom 31. Oktober 194794 über die Alters- und Hinterlassenenversicherung.
-Art. 26
+Verordnung vom 31. Oktober 194795 über die Alters- und Hinterlassenenversicherung.
 
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 29. Mai 2006 in Kraft.
-2 Folgende Datenfelder von Anhang 1 treten am 1. Januar 2007 in Kraft:
-
-87
 88
 89
 90
@@ -1195,18 +1195,8 @@ Inkrafttreten
 92
 93
 94
+95
 
-–
-
-«Staatsangehörigkeit eingetragene/r Partner/in» (unter Ziff. IV., 2., a.);
-
-–
-
-«Eingetragene/r Partner/in Schweizer/in» (unter Ziff. IV., 2., a.);
-
-–
-
-«Ausländerkategorie eingetragene/r Partner/in» (unter Ziff. IV., 2., d.);
 [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380
 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
 AS 1999 2351, 2001 1752, 2004 4813 Anhang Ziff. 5
@@ -1223,10 +1213,28 @@ SR 831.101
 17
 
 142.513
+Art. 26
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Inkrafttreten
+
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 29. Mai 2006 in Kraft.
+2 Folgende Datenfelder von Anhang 1 treten am 1. Januar 2007 in Kraft:
 
 18
 
-Bürgerrecht. Niederlassung. Aufenthalt
+–
+
+«Staatsangehörigkeit eingetragene/r Partner/in» (unter Ziff. IV., 2., a.);
+
+–
+
+«Eingetragene/r Partner/in Schweizer/in» (unter Ziff. IV., 2., a.);
+
+–
+
+«Ausländerkategorie eingetragene/r Partner/in» (unter Ziff. IV., 2., d.);
 
 –
 
@@ -1239,7 +1247,7 @@ Bürgerrecht. Niederlassung. Aufenthalt
 ZEMIS-Verordnung
 
 142.513
-Anhang 195
+Anhang 196
 (Art. 4 Abs. 3)
 
 Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
@@ -1283,7 +1291,7 @@ KAPO:
 KOM:
 KSt:
 
-95
+96
 
 Auslandvertretungen und Missionen
 Bundesamt für Migration
@@ -5741,7 +5749,7 @@ EFK SOZ KSt
 
 ZEMIS-Verordnung
 
-Anhang 296
+Anhang 297
 (Art. 13 Abs. 2)
 
 Daten, die nach Artikel 13 an Behörden und Organisationen
@@ -5808,7 +5816,7 @@ Stand des Verfahrens
 Zugewiesener Kanton
 Datum Geschäftseröffnung
 
-96
+97
 
 Bk
 Bk
@@ -5831,9 +5839,9 @@ Anhang 3
 (Art. 24)
 
 Änderung bisherigen Rechts
-…97
+…98
 
-97
+98
 
 40
 
@@ -5842,47 +5850,46 @@ Die Änderungen können unter AS 2006 1945 konsultiert werden.
 ZEMIS-Verordnung
 
 142.513
-Anhang 498
+Anhang 499
 (Art. 2 Bst. a Ziff. 5)
 
 Schengen- und Dublin-Assoziierungsabkommen
 1. Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-98
 99
 100
 101
 102
 103
+104
 
 a.
 
-Abkommen vom 26. Oktober 200499 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 2004100 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 2004100 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004101 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 2004101 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004102 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 2005102 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
-und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
-Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
+Abkommen vom 28. April 2005103 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
 Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 2008103 zwischen der Europäischen Union, der
+Protokoll vom 28. Februar 2008104 zwischen der Europäischen Union, der
 Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
 Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
@@ -5904,35 +5911,35 @@ Bürgerrecht. Niederlassung. Aufenthalt
 2. Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-104
 105
 106
 107
+108
 
 42
 
 a.
 
-Abkommen vom 26. Oktober 2004104 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004105 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004105 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004106 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008106 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+Protokoll vom 28. Februar 2008107 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
 Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008107 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+Protokoll vom 28. Februar 2008108 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
