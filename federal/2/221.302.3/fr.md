@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordonnance du 22 août 2007 sur l'agrément et la surveillance des réviseurs (Ordonnance sur la surveillance de la révision, OSRev)"
 short: "OSRev"
 lang: "fr"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20101201-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agrément et la surveillance des réviseurs
 221.302.3
 
 (Ordonnance sur la surveillance de la révision, OSRev)
-du 22 août 2007 (Etat le 1er décembre 2010)
+du 22 août 2007 (Etat le 1er avril 2011)
 
 Le Conseil fédéral,
 vu les art. 10, al. 2, 15, al. 2, 21, al. 3, 33, al. 2, 39, al. 1, let. d, et 41 de la loi
@@ -140,7 +140,7 @@ individuelle.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
 (RO 2010 5171).
 
 Ordonnance sur la surveillance de la révision
@@ -213,7 +213,7 @@ c.
 
 1 million de francs dans tous les autres cas.
 
-Nouvelle teneur selon le ch. I de l'O du 19 août 2009, en vigueur depuis le 1er sept. 2009
+Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
 (RO 2009 3965).
 
 3
@@ -350,12 +350,6 @@ f.
 
 le cas échéant, la mention du caractère provisoire de l’agrément;
 
-g.
-
-le cas échéant, la raison de commerce ou le nom inscrit au registre du commerce, l’adresse et le numéro d’identification de l’entreprise de révision dont
-la personne est le chef, à laquelle elle participe, par laquelle elle est
-employée ou à laquelle elle est liée de manière similaire;
-
 Abrogé par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 
@@ -365,6 +359,9 @@ financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 
 Dispositions complémentaires et d’exécution du CO
 
+g.7 le cas échéant, la raison de commerce ou le nom inscrit au registre du commerce, l’adresse et le numéro d’identification des entreprises de l’entreprise
+de révision, dont la personne est le chef, à laquelle elle participe, par laquelle
+elle est employée ou à laquelle elle est liée de manière similaire;
 h.
 
 le cas échéant, la mention de l’appartenance à une association professionnelle;
@@ -379,10 +376,7 @@ Art. 20
 Entreprises de révision
 
 L’inscription d’une entreprise de révision comprend les indications suivantes:
-a.
-
-son numéro d’identification;
-
+a. 8 son numéro d’identification des entreprises;
 b.
 
 sa raison de commerce ou son nom et sa forme juridique tels qu’ils sont inscrits au registre du commerce;
@@ -431,6 +425,21 @@ Agrément découlant de lois spéciales
 agréments de l’autorité de surveillance pour déterminer et évaluer les conditions
 d’agrément découlant de lois spéciales. Elles retirent leur agrément si l’autorité de
 surveillance retire le sien.
+
+7
+8
+
+6
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 janv. 2011 sur le numéro
+d’identification des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 janv. 2011 sur le numéro
+d’identification des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
+
+Ordonnance sur la surveillance de la révision
+
+221.302.3
+
 2 Les autorités de surveillance instituées en vertu de lois spéciales communiquent à
 
 l’autorité de surveillance les agréments découlant de lois spéciales accordés à des
@@ -439,19 +448,13 @@ personnes ou à des entreprises.
 
 a.
 
-6
-
 pour une personne physique, le nom et le prénom et, pour une entreprise, la
 raison de commerce ou le nom, tels qu’ils sont inscrits au registre du commerce;
 
-Ordonnance sur la surveillance de la révision
-
-221.302.3
-
-b.7 le numéro d’enregistrement personnel de la personne ou le numéro
-d’identification de l’entreprise;
-c.8 la nature et la base juridique de l’agrément; et
-d.9 la date de l’agrément.
+b. 9 le numéro d’enregistrement personnel de la personne ou le numéro
+d’identification des entreprises de l’entreprise;
+c.10 la nature et la base juridique de l’agrément; et
+d.11 la date de l’agrément.
 4 Les autorités de surveillance instituées en vertu de lois spéciales et l’autorité de
 
 surveillance se communiquent mutuellement tout retrait d’agrément pour une durée
@@ -492,7 +495,23 @@ laquelle ils se rapportent. Cette règle ne s’applique pas aux radiations d’
 la suite d’une fusion, scission ou autre restructuration.
 3 L’autorité de surveillance conserve toutes les autres pièces pendant dix ans.
 
+9
+10
+11
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 26 janv. 2011 sur le numéro
+d’identification des entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Introduite par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+
+7
+
+221.302.3
 Art. 24
+
+Dispositions complémentaires et d’exécution du CO
 
 Conservation sous forme électronique
 
@@ -502,24 +521,7 @@ que.
 2 Une fois les pièces saisies et conservées sous forme électronique, leur support
 
 papier peut être détruit. Les documents originaux sont renvoyés à leur expéditeur.
-
-7
-8
-9
-
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Introduite par le ch. 5 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-
-7
-
-221.302.3
 Art. 25
-
-Dispositions complémentaires et d’exécution du CO
 
 Exigences en matière de conservation électronique et sécurité
 des données
@@ -576,6 +578,8 @@ spéciales peuvent s’accorder mutuellement un accès électronique aux demande
 d’agrément, aux documents joints et aux autres pièces.
 2 L’autorité de surveillance peut refuser la remise de pièces si:
 
+8
+
 a.
 
 elle en a besoin pour se forger une opinion;
@@ -589,19 +593,17 @@ c.
 
 leur remise est incompatible avec les buts de la surveillance de la révision.
 
+Ordonnance sur la surveillance de la révision
+
 Art. 27
+
+221.302.3
 
 Coordination avec les autorités du registre du commerce
 
 L’autorité de surveillance peut collaborer et échanger des données avec les autorités
 du registre du commerce en vue de l’application des dispositions du CO et de la LSR
 et de leurs dispositions d’exécution.
-
-8
-
-Ordonnance sur la surveillance de la révision
-
-221.302.3
 
 Section 3
 Contrôle des entreprises de révision soumises à la surveillance de l’Etat
@@ -652,7 +654,13 @@ Actualisation des documents joints à la demande d’agrément
 L’entreprise de révision soumise à la surveillance de l’Etat remet à l’autorité de
 surveillance les documents actualisés joints à sa demande d’agrément en même
 temps que le rapport visé à l’art. 30.
+
+9
+
+221.302.3
 Art. 32
+
+Dispositions complémentaires et d’exécution du CO
 
 Procédure de contrôle
 
@@ -660,13 +668,6 @@ Procédure de contrôle
 
 matière le contrôle des entreprises de révision soumises à la surveillance de l’Etat.
 2 Elle fixe la forme et l’objet du contrôle et détermine la manière de procéder.
-
-9
-
-221.302.3
-
-Dispositions complémentaires et d’exécution du CO
-
 3 Elle peut mener le contrôle conjointement avec les autorités de surveillance insti-
 
 tuées en vertu de lois spéciales.
@@ -683,7 +684,7 @@ Section 4
 
 Autorité de surveillance
 
-Art. 3410
+Art. 3412
 
 Reconnaissance d’un règlement d’examen
 
@@ -720,7 +721,19 @@ du secteur de la révision.
 conseil d’administration prend les mesures nécessaires pour prévenir les
 conflits d’intérêts. Il édicte notamment un code de conduite pour les organes et le
 personnel de l’autorité de surveillance.
+
+12
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5171).
+
+Ordonnance sur la surveillance de la révision
+
 Art. 36
+
+221.302.3
 
 Organe paritaire de la caisse de prévoyance
 
@@ -728,18 +741,6 @@ Organe paritaire de la caisse de prévoyance
 
 l’organisation de l’organe paritaire de la caisse de prévoyance de l’autorité de surveillance. En cas de caisse de prévoyance commune, les employeurs fixent ensemble
 les dispositions réglementaires.
-
-10
-
-10
-
-Nouvelle teneur selon le ch. I de l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5171).
-
-Ordonnance sur la surveillance de la révision
-
-221.302.3
-
 2 Seules peuvent être élues membres de l’organe paritaire des personnes compéten-
 
 tes et qualifiées pour l’exercice de leur tâche de gestion. Les sexes et les langues
@@ -759,7 +760,7 @@ Principe
 1 L’autorité de surveillance perçoit des émoluments pour ses décisions, ses contrôles
 
 et ses prestations.
-2 L’ordonnance générale du 8 septembre 2004 sur les émoluments11 est applicable
+2 L’ordonnance générale du 8 septembre 2004 sur les émoluments13 est applicable
 
 sauf disposition particulière de la présente ordonnance.
 Art. 38
@@ -791,7 +792,17 @@ l’Etat. Le tarif horaire est de 250 francs. L’émolument est de 5000 francs 
 
 de l’agrément d’entreprises de révision. Toutefois, aucun émolument n’est perçu
 pour les entreprises individuelles au sens de l’al. 2.
+
+13
+
+RS 172.041.1
+
+11
+
+221.302.3
 Art. 39
+
+Dispositions complémentaires et d’exécution du CO
 
 Contrôle des entreprises de révision soumises à la surveillance
 de l’Etat
@@ -799,17 +810,6 @@ de l’Etat
 1 Un émolument calculé en fonction du temps consacré est perçu pour le contrôle
 
 d’une entreprise de révision soumise à la surveillance de l’Etat.
-
-11
-
-RS 172.041.1
-
-11
-
-221.302.3
-
-Dispositions complémentaires et d’exécution du CO
-
 2 Il est de 1000 à 2500 francs par jour et par personne pour le personnel de l’autorité
 
 de surveillance, selon le degré de spécialisation requis. Pour les tiers, il se détermine
@@ -864,17 +864,18 @@ tenue de payer la redevance un acompte déterminé sur la base de son propre bud
 de ses comptes annuels. La différence entre l’acompte versé et le décompte final est
 imputée sur l’acompte de l’année suivante.
 3 Le délai de paiement est de 30 jours.
-4 En cas de litige, l’entreprise de révision peut exiger une décision susceptible de
-
-recours.
 
 12
 
 Ordonnance sur la surveillance de la révision
 
-Section 6
-
 221.302.3
+
+4 En cas de litige, l’entreprise de révision peut exiger une décision susceptible de
+
+recours.
+
+Section 6
 
 Contraventions
 
@@ -928,11 +929,6 @@ d’entreprises de révision soumises à la surveillance de l’Etat.
 même temps, elle leur signale que l’agrément provisoire sera retiré si les documents
 requis ne lui sont pas transmis dans ce délai. Sur demande écrite, elle peut prolonger
 le délai de manière appropriée pour de justes motifs.
-6 Si le délai prévu à l’al. 5 n’est pas respecté, elle retire l’agrément provisoire. Elle
-
-en informe par écrit les autorités de surveillance concernées instituées en vertu de
-lois spéciales et, le cas échéant, la bourse et adapte le registre. Dans ce cas, la
-demande d’agrément peut être renouvelée selon la procédure ordinaire.
 
 13
 
@@ -940,6 +936,11 @@ demande d’agrément peut être renouvelée selon la procédure ordinaire.
 
 Dispositions complémentaires et d’exécution du CO
 
+6 Si le délai prévu à l’al. 5 n’est pas respecté, elle retire l’agrément provisoire. Elle
+
+en informe par écrit les autorités de surveillance concernées instituées en vertu de
+lois spéciales et, le cas échéant, la bourse et adapte le registre. Dans ce cas, la
+demande d’agrément peut être renouvelée selon la procédure ordinaire.
 7 Les prestations en matière de révision fournies en vertu d’un agrément provisoire
 
 restent valables même si la personne physique ou l’entreprise n’est pas agréée définitivement par la suite.
@@ -962,7 +963,7 @@ si, durant les trois années précédant la demande d’agrément, elles ont tra
 majoritairement pour une entreprise de révision ayant son siège en Suisse et si elles
 ont fourni essentiellement des services en matière de révision en vertu du droit
 suisse.
-Art. 4912
+Art. 4914
 
 Système d’assurance-qualité
 
@@ -976,10 +977,16 @@ Agrément de personnes physique selon l’ancien droit
 1 Les personnes physiques peuvent être agréées conformément à l’art. 43, al. 6, LSR
 
 en tant qu’experts-réviseurs ou en tant que réviseurs si elles prouvent:
+
+14
+15
+
+14
+
 a.
 
 qu’elles avaient accompli, au 1er juillet 1992, l’une des formations requises
-par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés13 et qu’elles avaient
+par l’art. 1, al. 1, de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés15 et qu’elles avaient
 l’expérience pratique requise par cette disposition;
 
 b.
@@ -987,30 +994,24 @@ b.
 qu’elles ont, depuis le 1er juillet 1992, travaillé majoritairement et sans interruption significative dans les domaines de la comptabilité et de la révision
 comptable.
 
-2 Il n’est pas nécessaire qu’elles attestent d’une pratique professionnelle acquise
-
-sous supervision.
-
-12
-13
-
-14
-
 Nouvelle teneur selon le ch. I de l’O du 19 août 2009, en vigueur depuis le 1er sept. 2009
 (RO 2009 3965).
 [RO 1992 1210]
 
 Ordonnance sur la surveillance de la révision
 
-Art. 51
-
 221.302.3
+
+2 Il n’est pas nécessaire qu’elles attestent d’une pratique professionnelle acquise
+
+sous supervision.
+Art. 51
 
 Devoir de rotation
 
 Le délai de sept ans fixé pour la rotation des personnes qui dirigent la révision
 (art. 730a, al. 2, CO) commence à courir dès l’entrée en vigueur de la modification
-du code des obligations du 16 décembre 200514. Une fois cette dernière entrée en
+du code des obligations du 16 décembre 200516. Une fois cette dernière entrée en
 vigueur, la personne qui dirige la révision ne peut réviser plus que sept exercices
 comptables.
 Art. 52
@@ -1025,7 +1026,7 @@ l’art. 8, LSR.
 3 L’art. 21 entre en vigueur le 1er septembre 2009.
 4 Les ch. II/7, II/8 et II/9 de l’annexe entrent en vigueur le 1er janvier 2008.
 
-14
+16
 
 RO 2007 4791
 
@@ -1041,13 +1042,13 @@ Annexe
 Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs
-particulièrement qualifiés15 est abrogée.
+particulièrement qualifiés17 est abrogée.
 II
 Sont modifiés comme suit:
-...16
+…18
 
-15
-16
+17
+18
 
 16
 

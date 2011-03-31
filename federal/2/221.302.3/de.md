@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20101201-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Revisorinnen und Revisoren
 221.302.3
 
 (Revisionsaufsichtsverordnung, RAV)
-vom 22. August 2007 (Stand am 1. Dezember 2010)
+vom 22. August 2007 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 2, 15 Absatz 2, 21 Absatz 3, 33 Absatz 2,
@@ -344,11 +344,9 @@ mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-g.
-
-gegebenenfalls Firma oder Name gemäss Eintrag im Handelsregister, Adresse und Handelsregisternummer des Revisionsunternehmens, dessen Inhaberin oder Teilhaberin die Person ist, bei dem sie angestellt ist oder mit dem
-sie in ähnlicher Form verbunden ist;
-
+g.7 gegebenenfalls Firma oder Name gemäss Eintrag im Handelsregister, Adresse und Unternehmens-Identifikationsnummer des Revisionsunternehmens,
+dessen Inhaberin oder Teilhaberin die Person ist, bei der sie angestellt ist
+oder mit der sie in ähnlicher Form verbunden ist;
 h.
 
 gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
@@ -363,10 +361,7 @@ Art. 20
 Revisionsunternehmen
 
 Der Eintrag von Revisionsunternehmen enthält folgende Angaben:
-a.
-
-Handelsregisternummer;
-
+a.8 Unternehmens-Identifikationsnummer;
 b.
 
 Firma oder Name und Rechtsform gemäss Eintrag im Handelsregister;
@@ -416,22 +411,29 @@ ebenfalls.
 2 Die spezialgesetzlichen Aufsichtsbehörden melden der Aufsichtsbehörde spezial-
 
 gesetzliche Zulassungen von Personen und Unternehmen.
-3 Die Mitteilung enthält:
 
-a.
+7
+8
 
 6
 
-den Namen und Vornamen der Person oder die Firma oder den Namen des
-Unternehmens gemäss Eintrag im Handelsregister;
+Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 
 Revisionsaufsichtsverordnung
 
 221.302.3
 
-b.7 die Registernummer der Person oder die Handelsregisternummer des Unternehmens;
-c.8 die Art und die Rechtsgrundlage der Zulassung; und
-d.9 das Datum der Zulassung.
+3 Die Mitteilung enthält:
+
+a.
+
+den Namen und Vornamen der Person oder die Firma oder den Namen des
+Unternehmens gemäss Eintrag im Handelsregister;
+
+b.9 die Registernummer der Person oder die Unternehmens-Identifikationsnummer des Unternehmens;
+c.10 die Art und die Rechtsgrundlage der Zulassung; und
+d.11 das Datum der Zulassung.
 4 Die spezialgesetzlichen Aufsichtsbehörden und die Aufsichtsbehörde teilen einan-
 
 der den befristeten oder unbefristeten Entzug und jede andere Änderung einer Zulassung mit.
@@ -439,7 +441,8 @@ Art. 22
 
 Löschung des Eintrags
 
-Der Eintrag einer Zulassung wird von der Aufsichtsbehörde aus dem Register gelöscht, wenn:
+Der Eintrag einer Zulassung wird von der Aufsichtsbehörde aus dem Register
+gelöscht, wenn:
 a.
 
 die zugelassene Person verstorben ist;
@@ -475,17 +478,12 @@ Art. 24
 Elektronische Aufbewahrung
 
 1 Die Aufsichtsbehörde kann die Akten elektronisch erfassen und aufbewahren.
-2 Werden Akten elektronisch erfasst und aufbewahrt, so kann ihre Papierform ver-
 
-nichtet werden. Originalunterlagen werden an die Absenderin oder den Absender
-zurückgeschickt.
-
-7
-8
 9
+10
+11
 
-Fassung gemäss Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 Fassung gemäss Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 Eingefügt durch Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
@@ -494,9 +492,14 @@ in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 7
 
 221.302.3
-Art. 25
 
 Ergänzungs- und Ausführungserlasse zum OR
+
+2 Werden Akten elektronisch erfasst und aufbewahrt, so kann ihre Papierform ver-
+
+nichtet werden. Originalunterlagen werden an die Absenderin oder den Absender
+zurückgeschickt.
+Art. 25
 
 Anforderungen an die elektronische Aufbewahrung
 und die Datensicherheit
@@ -560,7 +563,8 @@ die Akten ihrer internen Meinungsbildung dienen;
 
 b.
 
-deren Herausgabe ein laufendes Verfahren gefährden oder die Erfüllung ihrer Aufsichtstätigkeit beeinträchtigen würde;
+deren Herausgabe ein laufendes Verfahren gefährden oder die Erfüllung
+ihrer Aufsichtstätigkeit beeinträchtigen würde;
 
 c.
 
@@ -656,7 +660,7 @@ Bei Revisionsunternehmen, die sich freiwillig der Aufsicht unterstellt haben, ü
 Publikumsgesellschaften sind.
 
 4. Abschnitt: Aufsichtsbehörde
-Art. 3410
+Art. 3412
 
 Anerkennung von Lehrgängen
 
@@ -665,7 +669,8 @@ Anerkennung von Lehrgängen
 a.
 
 die Kenntnisse der schweizerischen Rechts- und Verwaltungsvorschriften
-geprüft werden, die für die Erbringung von gesetzlich vorgeschriebenen Revisionsdienstleistungen notwendig sind; und
+geprüft werden, die für die Erbringung von gesetzlich vorgeschriebenen
+Revisionsdienstleistungen notwendig sind; und
 
 b.
 
@@ -698,7 +703,7 @@ Organisation des paritätischen Organs für das Vorsorgewerk der Aufsichtsbehör
 Bei gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen
 gemeinsam fest.
 
-10
+12
 
 10
 
@@ -727,7 +732,7 @@ Grundsatz
 gen Gebühren.
 2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200411.
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200413.
 Art. 38
 
 Zulassung
@@ -769,7 +774,7 @@ werden nach Zeitaufwand festgelegt.
 licher Sachkenntnis zwischen 1000 und 2500 Franken pro Person. Der Tagessatz für
 beigezogene Drittpersonen richtet sich nach den marktüblichen Ansätzen.
 
-11
+13
 
 SR 172.041.1
 
@@ -915,7 +920,7 @@ Prüfung nicht bis zum 31. August 2008 erfolgreich abgeschlossen wurden.
 mehrheitlich für ein Revisionsunternehmen mit Sitz in der Schweiz tätig und haben
 sie vorwiegend Revisionsdienstleistungen nach schweizerischem Recht erbracht, so
 müssen sie weder einen Lehrgang noch eine Prüfung zum Nachweis der notwendigen Kenntnisse des schweizerischen Rechts absolvieren.
-Art. 4912
+Art. 4914
 
 Qualitätssicherungssystem
 
@@ -934,7 +939,7 @@ Revisionsexpertinnen oder Revisionsexperten oder als Revisorinnen oder Revisoren
 zugelassen werden, wenn sie nachweisen, dass sie:
 a.
 
-am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199213 über die
+am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199215 über die
 fachlichen Anforderungen an besonders befähigte Revisoren verfügt haben;
 
 b.
@@ -949,11 +954,11 @@ Art. 51
 Rotationspflicht
 
 Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730a Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des
-Obligationenrechts vom 16. Dezember 200514 zu laufen. Die leitende Revisorin oder
+Obligationenrechts vom 16. Dezember 200516 zu laufen. Die leitende Revisorin oder
 der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
-12
-13
 14
+15
+16
 
 14
 
@@ -990,13 +995,13 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 15. Juni 199215 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
+Die Verordnung vom 15. Juni 199217 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
 II
 Die nachfolgenden Verordnungen werden wie folgt geändert:
-…16
+…18
 
-15
-16
+17
+18
 
 16
 
