@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20100101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 331
 
 (VOSTRA-Verordnung)
-vom 29. September 2006 (Stand am 1. Januar 2010)
+vom 29. September 2006 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 367 Absätze 3 und 6 des Strafgesetzbuches1 (StGB)
@@ -137,7 +137,8 @@ VOSTRA-Verordnung
 331
 
 die urteilende Behörde im entsprechenden Bundesgesetz ausdrücklich
-ermächtigt oder verpflichtet wird, bei einer erneuten Widerhandlung eine Busse mit einer bestimmten Mindestgrenze oder neben einer Busse
+ermächtigt oder verpflichtet wird, bei einer erneuten Widerhandlung
+eine Busse mit einer bestimmten Mindestgrenze oder neben einer Busse
 eine Geldstrafe oder eine Freiheitsstrafe auszusprechen;
 
 d.
@@ -149,7 +150,9 @@ e.
 die Urteile, die gegen Schweizerinnen und Schweizer im Ausland ergangen
 sind und die dem BJ gemäss dem Europäischen Übereinkommen vom
 20. April 19594 über die Rechtshilfe in Strafsachen und den bestehenden
-Staatsverträgen gemeldet werden, sofern die Eintragungsvoraussetzungen erfüllt sind, die nach dem StGB (Art. 366 Abs. 1 und 2 Bst. c) und dieser Verordnung für vergleichbare schweizerische Urteile gelten.
+Staatsverträgen gemeldet werden, sofern die Eintragungsvoraussetzungen
+erfüllt sind, die nach dem StGB (Art. 366 Abs. 1 und 2 Bst. c) und dieser
+Verordnung für vergleichbare schweizerische Urteile gelten.
 
 2 Die
 
@@ -231,14 +234,16 @@ In VOSTRA werden folgende nachträglichen Entscheide eingetragen, die eine
 a.
 
 der Widerruf oder Nichtwiderruf des bedingten oder teilbedingten Strafvollzugs; einzutragen sind auch die Folgen eines Widerrufs oder Nichtwiderrufs:
-die Gesamtstrafe, die Verwarnung, die Verlängerung der Probezeit, die Anordnung von Bewährungshilfe und die Erteilung von Weisungen (Art. 46
+die Gesamtstrafe, die Verwarnung, die Verlängerung der Probezeit, die
+Anordnung von Bewährungshilfe und die Erteilung von Weisungen (Art. 46
 und 95 StGB, Art. 40 MStG7 und Art. 35 Abs. 2 JStG8 in Verbindung mit
 Art. 31 JStG);
 
 b.
 
 der durch ein Gericht angeordnete Ersatz einer Sanktion durch eine andere
-Sanktion im Sinne der Artikel 62c Absätze 3, 4 und 6, 63b Absatz 5, 65 Absätze 1 und 2 StGB sowie Artikel 32 Absatz 4 JStG;
+Sanktion im Sinne der Artikel 62c Absätze 3, 4 und 6, 63b Absatz 5, 65
+Absätze 1 und 2 StGB sowie Artikel 32 Absatz 4 JStG;
 
 c.
 
@@ -383,9 +388,10 @@ in VOSTRA eingetragen.
 3 Bei hängigen Strafverfahren sind die Daten innert zwei Wochen seit Eröffnung des
 
 Strafverfahrens beziehungsweise seit Eintritt der Änderung in VOSTRA einzutragen.
-4 Die Eintragung eines hängigen Strafverfahrens kann zurückgestellt werden, so-
+4 Die
 
-lange die Eintragung den Zweck des Strafverfahrens in Frage stellt.
+Eintragung eines hängigen Strafverfahrens kann zurückgestellt werden,
+solange die Eintragung den Zweck des Strafverfahrens in Frage stellt.
 
 4. Abschnitt: Entfernung von Daten
 Art. 12
@@ -410,7 +416,8 @@ wurden;
 
 e.
 
-Ersuchen um Auszug aus einem ausländischen Strafregister, sobald die Anfrage vom Ausland beantwortet worden ist.
+Ersuchen um Auszug aus einem ausländischen Strafregister, sobald die
+Anfrage vom Ausland beantwortet worden ist.
 
 2 Die Entfernung von Eintragungen über teilbedingte Freiheitsstrafen richtet sich
 
@@ -480,7 +487,8 @@ VOSTRA.
 c.
 
 Sie sind für das BJ die kantonalen Ansprechstellen bezüglich der Einhaltung
-der Strafregisterbestimmungen des StGB, dieser Verordnung und der gestützt darauf erlassenen Weisungen.
+der Strafregisterbestimmungen des StGB, dieser Verordnung und der
+gestützt darauf erlassenen Weisungen.
 
 d.
 
@@ -628,7 +636,9 @@ Nichtbewährung der Vollzugsbehörde.
 
 Entlassung aus dem Straf- oder Massnahmenvollzug widerrufen wurde, ohne dass
 eine Gesamtstrafe im Sinne von Artikel 62a Absatz 2 oder 89 Absatz 6 StGB oder
-von Artikel 31 Absatz 2 JStG gebildet wurde, so meldet sie den Widerruf der Behörde, die für den Vollzug der durch den Widerruf vollziehbar gewordenen Reststrafe zuständig ist.
+von Artikel 31 Absatz 2 JStG gebildet wurde, so meldet sie den Widerruf der
+Behörde, die für den Vollzug der durch den Widerruf vollziehbar gewordenen
+Reststrafe zuständig ist.
 4 Wurde eine Person bedingt begnadigt, so meldet die eintragende Behörde der
 
 zuständigen Begnadigungsbehörde, wenn diese Person wegen einer während der
@@ -658,7 +668,8 @@ ze 2 und 4 StGB.
 
 men in Daten über Urteile und hängige Strafverfahren, sofern dies zur Erfüllung
 folgender Aufgaben nötig ist (Art. 367 Abs. 3 StGB):
-a.14 Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 des Bundesgesetzes vom 21. März 199715 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS), soweit sie in seinen Zuständigkeitsbereich fällt;
+a.14 Verhütung von Straftaten nach Artikel 2 Absätze 1 und 2 des Bundesgesetzes vom 21. März 199715 über Massnahmen zur Wahrung der inneren
+Sicherheit (BWIS), soweit sie in seinen Zuständigkeitsbereich fällt;
 
 14
 15
@@ -675,7 +686,8 @@ und 337 StGB;
 
 c.
 
-Durchführung von Strafverfahren (gerichtspolizeiliche Ermittlungen) im Zusammenhang mit Straftaten im Sinne der Artikel 336 und 337 StGB;
+Durchführung von Strafverfahren (gerichtspolizeiliche Ermittlungen) im
+Zusammenhang mit Straftaten im Sinne der Artikel 336 und 337 StGB;
 
 d.
 
@@ -783,7 +795,7 @@ Aufgehoben durch Anhang Ziff. 13 der V vom 12. Dez. 2008, mit Wirkung seit
 1. Jan. 2009 (AS 2008 6305).
 Eingefügt durch Ziff. I der V vom 14. Dez. 2007, in Kraft seit 15. Febr. 2008
 (AS 2008 51).
-Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Eingefügt durch Anhang Ziff. 13 der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6305).
 
@@ -841,9 +853,10 @@ Auszüge für ausländische Behörden
 
 sofern ein internationales Übereinkommen, ein Staatsvertrag oder ein formelles
 Gesetz dies vorsieht oder der ersuchende Staat Gegenrecht hält.
-2 Das EJPD kann Weisungen über die Abgabe von Auszügen an ausländische Be-
+2 Das
 
-hörden erlassen.
+EJPD kann Weisungen über die Abgabe von Auszügen an ausländische
+Behörden erlassen.
 Art. 24
 
 Auszüge für Privatpersonen
@@ -1049,8 +1062,8 @@ Auszug eine Gebühr von 20 Franken erhoben.
 3 Entrichtete Gebühren werden nicht zurückerstattet.
 4 In der Gebühr sind die Auslagen eingeschlossen, namentlich die Kosten für bei-
 
-gezogene Dritte, die Leistungen im Zahlungsverkehr, beim Inkasso sowie im Bereich der Übermittlung, der Kommunikation und der Abwicklung des Bestellwesens
-erbringen.
+gezogene Dritte, die Leistungen im Zahlungsverkehr, beim Inkasso sowie im
+Bereich der Übermittlung, der Kommunikation und der Abwicklung des Bestellwesens erbringen.
 5 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
 8. September 200427.
@@ -1458,15 +1471,14 @@ A
 
 Personel- Für
 Nachrichles der
-Personensi- tendienst
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 A
 
@@ -1496,7 +1508,7 @@ AsylbeBürgerreich
 Auslän- recht
 derbereich
 
-auf schriftlichem Weg
+A
 
 A
 
@@ -1526,9 +1538,7 @@ RechtsStrafenthilfe
 scheide
 fällen
 
-A
-
-331
+auf schriftlichem Weg
 
 A
 
@@ -1557,7 +1567,10 @@ hörde
 Anhang 230
 (Art. 8 Abs. 3 und 10 Abs. 2)
 
-Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+331
+
+Fassung gemäss Anhang 4 Ziff. II 13 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 3 der
+V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
 
 A
 
@@ -1648,8 +1661,8 @@ Heimatort,
 Staatsangehörigkeit
 Eltern
 E
-E
 Zivilstand,
+E
 Ehepartner oder
 Ehepartnerin
 Adresse,
@@ -1718,17 +1731,16 @@ A
 
 A
 
-Personel- Für
-Nachrichles der
-Personensi- tendienst
+NachrichPersonel- Für
+les der
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 A
 
@@ -1819,8 +1831,8 @@ tungsbehör- amt
 für den
 den des
 für
-Zivildienst Bundes,
 Justiz
+Zivildienst Bundes,
 die
 RechtsStrafenthilfe
 scheide
@@ -1988,15 +2000,14 @@ A
 
 Personel- Für
 Nachrichles der
-Personensi- tendienst
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 E
 
@@ -2251,17 +2262,16 @@ A
 
 A
 
-Personel- Für
-Nachrichles der
-Personensi- tendienst
+NachrichPersonel- Für
+les der
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 A
 
@@ -2340,8 +2350,8 @@ tungsbehör- amt
 für den
 den des
 für
-Zivildienst Bundes,
 Justiz
+Zivildienst Bundes,
 die
 RechtsStrafenthilfe
 scheide
@@ -2488,15 +2498,14 @@ A
 
 Personel- Für
 Nachrichles der
-Personensi- tendienst
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 A
 
@@ -2734,17 +2743,16 @@ A
 
 A
 
-Personel- Für
-Nachrichles der
-Personensi- tendienst
+NachrichPersonel- Für
+les der
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 A
 
@@ -2835,8 +2843,8 @@ tungsbehör- amt
 für den
 den des
 für
-Zivildienst Bundes,
 Justiz
+Zivildienst Bundes,
 die
 RechtsStrafenthilfe
 scheide
@@ -2989,15 +2997,14 @@ A
 
 Personel- Für
 Nachrichles der
-Personensi- tendienst
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 A
 
@@ -3224,17 +3231,16 @@ A
 
 A
 
-Personel- Für
-Nachrichles der
-Personensi- tendienst
+NachrichPersonel- Für
+les der
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 A
 A
@@ -3307,8 +3313,8 @@ tungsbehör- amt
 für den
 den des
 für
-Zivildienst Bundes,
 Justiz
+Zivildienst Bundes,
 die
 RechtsStrafenthilfe
 scheide
@@ -3364,15 +3370,14 @@ Militärjustiz
 
 Personel- Für
 Nachrichles der
-Personensi- tendienst
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 28
 
@@ -3723,17 +3728,16 @@ A
 
 A
 
-Personel- Für
-Nachrichles der
-Personensi- tendienst
+NachrichPersonel- Für
+les der
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 A
 
@@ -3836,8 +3840,8 @@ tungsbehör- amt
 für den
 den des
 für
-Zivildienst Bundes,
 Justiz
+Zivildienst Bundes,
 die
 RechtsStrafenthilfe
 scheide
@@ -3908,15 +3912,14 @@ Militärjustiz
 
 Personel- Für
 Nachrichles der
-Personensi- tendienst
+Personen- tendienst
 Armee
-cherheitspr des
+sicherheits- des
 (J1)
-üfungen
-Bundes
+prüfungen Bundes
 zuständige
-Stelle des
-VBS (IOS)
+Prüfbehörden des
+Bundes
 
 30
 
