@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066"
 title: "Verordnung des UVEK vom 4. Mai 1981 über die Verkehrsregeln für Luftfahrzeuge (VVR)"
 short: "VVR"
 lang: "de"
-version: "2008-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20080313/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20080313-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Verordnung des UVEK
 748.121.11
 
 (VVR)1
-vom 4. Mai 1981 (Stand am 13. März 2008)
+vom 4. Mai 1981 (Stand am 1. April 2011)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation2,
-gestützt auf Artikel 77 der Verordnung vom 14. November 19733 über die Luftfahrt,
-verordnet:
+Kommunikation (UVEK),
+gestützt auf Artikel 75 der Luftfahrtverordnung vom 14. November 19732,
+verordnet:3
 
 Erstes Kapitel: Begriffe
 Art. 14
@@ -41,7 +41,8 @@ Ein während des Fluges aufgegebener Flugplan.
 
 AIP
 
-Kurzzeichen für Luftfahrthandbuch.
+Luftfahrthandbuch (Aeronautical Information
+Publication)5
 
 Alarmdienst
 (alerting service)
@@ -62,16 +63,19 @@ AS 1981 1066
 Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
 (AS 2006 4279).
 2
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-3
 SR 748.01
+3
+Fassung des Ingr. gemäss Ziff. I der V des UVEK vom 14. März 2011, in Kraft seit
+1. April 2011 (AS 2011 1153).
 4
 Bereinigt gemäss Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560) und
 3. Febr. 1992 (AS 1992 548), Art. 22 Ziff. 1 der V des UVEK vom 24. Nov. 1994 über
-Luftfahrzeuge besonderer Kategorien (SR 748.941), Ziff. I der V des UVEK vom
-11. März 1997 (AS 1997 905) und 25. Okt. 2006, in Kraft seit 1. Dez. 2006
-(AS 2006 4279).
+Luftfahrzeuge besonderer Kategorien (AS 1994 3076), Ziff. I der V des UVEK vom
+11. März 1997 (AS 1997 905), 25. Okt. 2006 (AS 2006 4279) und 14. März 2011, in
+Kraft seit 1. April 2011 (AS 2011 1153).
+5
+Das AIP kann gegen Bezahlung bezogen werden bei Skyguide:
+www.skyguide.ch/de/AIMServices/Shop
 
 1
 
@@ -408,8 +412,8 @@ Flug, bei dem das Luftfahrzeug nur nach Instrumenten
 und ohne äussere Bezugspunkte gesteuert wird.
 
 Instrumenten-WetterWetterverhältnisse, ausgedrückt in Werten für Sicht,
-bedingungen
 Abstand von den Wolken und Hauptwolkenuntergrenze,
+bedingungen
 (instrument meteorological die unter den für Sichtwetterbedingungen festgelegten
 conditions)
 Mindestwerten liegen.
@@ -512,8 +516,8 @@ Standort eines Luftfahrzeuges gemeldet werden kann.
 
 Meldestelle der Verkehrs- Dienststelle, die Meldungen für die Verkehrsdienste der
 dienste der Flugsicherung Flugsicherung und vor dem Start eingereichte Flugpläne
-entgegennimmt.
 (air traffic services
+entgegennimmt.
 reporting office)
 Nachlaufturbulenz
 (wake turbulence)
@@ -775,7 +779,7 @@ sind.
 3 Für die Militärluftfahrt erlässt das Kommando der Luftwaffe im Einvernehmen mit
 
 dem Bundesamt und im Rahmen von Artikel 107 des Luftfahrtgesetzes vom
-21. Dezember 19485 Sondervorschriften.6
+21. Dezember 19486 Sondervorschriften.7
 Art. 3
 
 Sonderfälle
@@ -788,8 +792,8 @@ solche mit abgestelltem Motor diejenigen für Segelflugzeuge.
 Fallschirmabsprünge, abgesehen von Notfällen, gelten die Verkehrsregeln
 sinngemäss.
 
-5
 6
+7
 
 SR 748.0
 Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
@@ -803,10 +807,10 @@ Luftfahrt
 
 3 Für Hängegleiter gelten sinngemäss die Bestimmungen für Segelflugzeuge, soweit
 
-die Verordnung vom 24. November 19947 über Luftfahrzeuge besonderer Kategorien keine Abweichungen enthält.8
+die Verordnung vom 24. November 19948 über Luftfahrzeuge besonderer Kategorien keine Abweichungen enthält.9
 4 Für Drachen, Drachenfallschirme, Fesselballone und unbemannte Luftfahrzeuge
 
-gilt die Verordnung vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien.9
+gilt die Verordnung vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien.10
 Art. 4
 
 Anwendbare Verkehrsregeln
@@ -826,7 +830,7 @@ die Instrumentenflugregeln (IFR; Kap. 5).
 
 auch wenn Sicht-Wetterbedingungen (VMC) herrschen. Dies kann das Bundesamt
 für bestimmte Flüge auch vorschreiben.
-Art. 4a10
+Art. 4a11
 
 Luftraumklassierung
 
@@ -840,26 +844,26 @@ Verantwortung des Kommandanten
 antwortlich, dass sein Luftfahrzeug in Übereinstimmung mit den Verkehrsregeln
 betrieben wird; er darf davon nur abweichen, wenn er es aus Gründen der Sicherheit
 als notwendig erachtet.
-2 Im Übrigen gilt die Verordnung vom 22. Januar 196011 über die Rechte und Pflich-
+2 Im Übrigen gilt die Verordnung vom 22. Januar 196012 über die Rechte und Pflich-
 
 ten des Kommandanten eines Luftfahrzeuges.
 
-7
 8
 9
-
 10
 
 11
+
+12
 
 10
 
 SR 748.941
 Fassung gemäss Art. 22 Ziff. 1 der V des UVEK vom 24. Nov. 1994, in Kraft seit
-1. Jan. 1995 (SR 748.941).
+1. Jan. 1995 (AS 1994 3076).
 Eingefügt durch Art. 13 Ziff. 2 der Hängegleiterverordnung vom 14. März 1988
-[AS 1988 549]. Fassung gemäss Art. 22 Ziff. 1 der V des UVEK vom 24. Nov. 1994,
-in Kraft seit 1. Jan. 1995 (SR 748.941).
+(AS 1988 549). Fassung gemäss Art. 22 Ziff. 1 der V des UVEK vom 24. Nov. 1994,
+in Kraft seit 1. Jan. 1995 (AS 1994 3076).
 Eingefügt durch Ziff. I der V des UVEK vom 3. Febr. 1992 (AS 1992 548). Fassung
 gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
 (AS 2006 4279).
@@ -901,7 +905,7 @@ Höchstgeschwindigkeit
 
 1 Ohne Bewilligung des Bundesamtes oder der zuständigen Verkehrsdienststelle der
 
-Flugsicherung darf bei Flügen unter Flugfläche 100 die angezeigte Fluggeschwindigkeit 460 km/h (250 kt IAS) nicht übersteigen.12
+Flugsicherung darf bei Flügen unter Flugfläche 100 die angezeigte Fluggeschwindigkeit 460 km/h (250 kt IAS) nicht übersteigen.13
 2 Luftfahrzeuge, die auf Grund ihrer Leistungsdaten mit einer höheren Geschwindig-
 
 keit fliegen müssen, haben die für den jeweiligen Flugzustand geringstmögliche
@@ -913,7 +917,7 @@ Lärmbekämpfung
 
 Mit einem Luftfahrzeug darf nur soviel Lärm verursacht werden, wie es bei rücksichtsvollem Verhalten und sachgemässer Bedienung unvermeidbar ist.
 
-12
+13
 
 Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
 (AS 1992 548).
@@ -930,7 +934,7 @@ Kunstflüge
 1 In den Luftraumklassen B, C und D sowie über Flugplätzen dürfen Kunstflüge nur
 
 mit Bewilligung der zuständigen Flugverkehrsleitstelle oder, wenn eine solche fehlt,
-mit Bewilligung des Flugplatzleiters ausgeführt werden.13
+mit Bewilligung des Flugplatzleiters ausgeführt werden.14
 2 Die Mindestflughöhe bei Kunstflügen mit Flugzeugen oder Helikoptern beträgt
 
 500 m über Grund, bei Kunstflügen mit Segelflugzeugen 300 m über Grund.
@@ -940,7 +944,7 @@ untersagt.
 4 Das Bundesamt kann Ausnahmen bewilligen, wobei es die im Interesse der Sicher-
 
 heit gebotenen Auflagen festlegt.
-Art. 1214
+Art. 1215
 
 Fallschirmabsprünge
 
@@ -967,8 +971,8 @@ Abwerfen oder Sprühen
 des Bundesamtes abgeworfen oder versprüht werden.
 2 Ohne Bewilligung dürfen abgeworfen werden:
 
-13
 14
+15
 
 12
 
@@ -1009,7 +1013,7 @@ Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April
 
 Verkehrsregeln
 
-Art. 13a15
+Art. 13a16
 
 Flugbeschränkungs- und Gefahrengebiete
 
@@ -1038,30 +1042,30 @@ befreit, alle Vorkehren zu treffen, die einen Zusammenstoss vermeiden helfen.
 2 Muss einem anderen Luftfahrzeug der Vortritt gewährt werden, so ist das Über-
 
 oder Unterfliegen oder das Kreuzen vor dem anderen Luftfahrzeug nur bei ausreichendem Abstand und unter Berücksichtigung der möglichen Auswirkungen von
-Nachlaufturbulenzen zulässig.16
+Nachlaufturbulenzen zulässig.17
 3 Bemerkt ein Pilot, dass ein anderes Luftfahrzeug gezwungen ist zu landen, gewährt
 
 er diesem den Vortritt.
 Art. 16
 
-Entgegenkommende Luftfahrzeuge17
+Entgegenkommende Luftfahrzeuge18
 
 1 Nähern sich zwei Luftfahrzeuge auf der Bewegungsfläche in entgegengesetzter
 
 oder annähernd entgegengesetzter Richtung und besteht die Gefahr eines Zusammenstosses, so halten beide an oder ändern falls möglich ihre Rollrichtung nach
-rechts.18
+rechts.19
 1bis Nähern sich zwei Luftfahrzeuge in entgegengesetzter oder annähernd entgegengesetzter Flugrichtung und besteht die Gefahr eines Zusammenstosses, so müssen
-beide Piloten nach rechts ausweichen.19
+beide Piloten nach rechts ausweichen.20
 2 Begegnen sich zwei Luftfahrzeuge am Hang in entgegengesetzter oder nahezu ent-
 
 gegengesetzter Flugrichtung und ungefähr auf gleicher Höhe, so weicht der Pilot des
 Luftfahrzeuges, das den Hang zu seiner Linken hat, nach rechts aus. Er darf das
 andere Luftfahrzeug nicht unter- oder überfliegen.
-15
 16
 17
 18
 19
+20
 
 Eingefügt durch Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
 (AS 2006 4279).
@@ -1083,7 +1087,7 @@ Sich schneidende Kurse
 1 Schneiden sich die Kurse zweier Luftfahrzeuge beim Rollen auf der Bewegungs-
 
 fläche oder im Flug auf annähernd gleicher Höhe, so hat das von rechts kommende
-den Vortritt.20
+den Vortritt.21
 2 Es gelten jedoch folgende Ausnahmen:
 
 a.
@@ -1117,7 +1121,7 @@ nach Anhang 4 sind in diesem Fall für den überholenden Piloten nicht erkennbar
 2 Das überholte Luftfahrzeug hat den Vortritt. Das überholende hat vom Roll- oder
 
 Flugweg des anderen genügend Abstand zu halten; im Fluge weicht es nach rechts
-aus.21
+aus.22
 3 Der Pilot eines am Hang fliegenden Segelflugzeuges darf ein in ungefähr gleicher
 Höhe fliegendes anderes Segelflugzeug nicht überholen.
 
@@ -1136,16 +1140,16 @@ kreist, hat es die Drehrichtung des ersten einzuhalten.
 Kurven gegen den Hang untersagt.
 Art. 20
 
-Vortritt bei Start und Landung22
+Vortritt bei Start und Landung23
 
 1 Ein auf der Bewegungsfläche rollendes Luftfahrzeug hat einem startenden oder
 
-sich am Wartepunkt zum Start bereit machenden den Vortritt zu gewähren.23
+sich am Wartepunkt zum Start bereit machenden den Vortritt zu gewähren.24
 
-20
 21
 22
 23
+24
 
 14
 
@@ -1159,7 +1163,7 @@ Eingefügt durch Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560).
 Verkehrsregeln
 
 1bis Der Pilot eines Luftfahrzeuges im Fluge oder eines in Betrieb stehenden Luftfahrzeuges am Boden hat demjenigen den Vortritt zu überlassen, das landet oder
-sich im Endanflug befindet.24
+sich im Endanflug befindet.25
 2 Nähern sich einem Flugplatz mehrere Luftfahrzeuge zur Landung, so hat der Pilot
 
 des höher fliegenden dem tiefer fliegenden den Vortritt zu gewähren. Der tiefer fliegende Pilot darf sein Vortrittsrecht jedoch nicht dazu missbrauchen, um vor einem
@@ -1167,7 +1171,7 @@ sich im Endanflug befindlichen Luftfahrzeug einzudrehen oder um dieses zu überh
 3 Segelflugzeuge haben in jedem Fall den Vortritt vor Flugzeugen, Helikoptern und
 
 Luftschiffen.
-Art. 2125
+Art. 2126
 
 Fluginformationszone (FIZ)
 
@@ -1176,7 +1180,7 @@ Fluginformationszone (FIZ)
 obligatorisch.
 2 Im Übrigen gelten die Regeln der Luftraumklasse, in der sich die FIZ befindet.
 
-Art. 2226
+Art. 2227
 
 Betrieb auf einem Flugplatz oder in seiner Nähe
 
@@ -1202,9 +1206,9 @@ den Flugplatz in angemessenem Abstand zu um- oder zu überfliegen.
 fahrzeug ohne anderweitige Anweisung der Platzverkehrsleitstelle an allen Rollhaltebalken anzuhalten; an beleuchteten Rollhaltebalken darf es erst weiterrollen,
 wenn die Lichter gelöscht sind.
 
-24
 25
 26
+27
 
 Ursprünglich Abs. 1.
 Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
@@ -1232,7 +1236,7 @@ ausgerüsteten Luftfahrzeugen einzuschalten. Ungeachtet der Sichtbedingungen sol
 Ausfällen bleiben vorbehalten.
 4 Der Pilot ist berechtigt, die Zusammenstosswarnlichter zu reduzieren oder auszu-
 
-schalten, wenn er in seiner Tätigkeit behindert wird oder Dritte am Boden stört.27
+schalten, wenn er in seiner Tätigkeit behindert wird oder Dritte am Boden stört.28
 Art. 24
 
 Simulierter Instrumentenflug
@@ -1249,26 +1253,26 @@ Doppelsteuer mitfliegt; dieser muss hinreichende Sicht nach vorne und nach
 beiden Seiten haben oder mit einem geeigneten Beobachter in Verbindung
 stehen, dessen Gesichtsfeld sein eigenes hinreichend ergänzt.
 
-Art. 2528
+Art. 2529
 
 Signale
 
 Beobachtet oder empfängt der Pilot eines der im Anhang 2 zum Übereinkommen
-vom 7. Dezember 194429 über die internationale Zivilluftfahrt (Anhang 2 ICAO)
+vom 7. Dezember 194430 über die internationale Zivilluftfahrt (Anhang 2 ICAO)
 festgelegten Signale, so hat er sich entsprechend zu verhalten. Durch Funk übermittelte ATC-Freigaben oder Anweisungen der Flugverkehrsleitstellen haben jedoch
 Vorrang.
-Art. 2630
+Art. 2631
 
 Betrieb von Luftfahrzeugen auf dem Wasser
 
 Für den Betrieb von Luftfahrzeugen auf dem Wasser gelten die im Anhang 2
-ICAO31 festgelegten zusätzlichen Regelungen zur Verhütung von Kollisionen.
+ICAO32 festgelegten zusätzlichen Regelungen zur Verhütung von Kollisionen.
 
-27
 28
 29
 30
 31
+32
 
 16
 
@@ -1308,16 +1312,16 @@ d.
 
 Funk-, Radionavigationsausrüstung und Transponderart;
 
-e.32 Startflugplatz und voraussichtliche Wegrollzeit;
+e.33 Startflugplatz und voraussichtliche Wegrollzeit;
 f.
 
-...33
+…34
 
 g.
 
 Reisegeschwindigkeit, beantragte Reiseflughöhen und geplante Flugstrecke;
 
-h.34 Zielflugplatz und voraussichtliche Gesamtflugdauer;
+h.35 Zielflugplatz und voraussichtliche Gesamtflugdauer;
 i.
 
 Ausweichflugplätze;
@@ -1341,7 +1345,7 @@ ständigen Angaben über die ganze Flugstrecke als auch für die Bezeichnung ein
 beschränkten Anzahl von Angaben, wenn es sich darum handelt, eine ATC-Freigabe
 für einen kurzen Teil eines Fluges zu erhalten.
 3 Für die Zeitangabe ist die koordinierte Weltzeit (UTC), ausgedrückt in vier Zahlen
-mit Beginn um Mitternacht, zu benützen.35 Vor Beginn des Fluges und soweit erforderlich auch während des Fluges soll zur Überprüfung eine genaue Zeitangabe eingeholt werden.
+mit Beginn um Mitternacht, zu benützen.36 Vor Beginn des Fluges und soweit erforderlich auch während des Fluges soll zur Überprüfung eine genaue Zeitangabe eingeholt werden.
 4 Die Streckenführung für kontrollierte Flüge hat soweit möglich entlang einer ver-
 
 öffentlichten ATS-Strecke oder, wo keine solche besteht, auf dem kürzesten Weg
@@ -1349,13 +1353,13 @@ zwischen Navigationshilfen zu erfolgen; andere ATC-Freigaben oder Weisungen der
 zuständigen Flugverkehrsleitstelle bleiben vorbehalten.
 5 Der im Flugplan verwendete Begriff Flugplatz kann auch andere Orte als Flug-
 
-plätze bezeichnen, welche von bestimmten Luftfahrzeugkategorien (z. B. Hubschraubern oder Ballonen) benützt werden können.36
+plätze bezeichnen, welche von bestimmten Luftfahrzeugkategorien (z. B. Hubschraubern oder Ballonen) benützt werden können.37
 
-32
 33
 34
 35
 36
+37
 
 Fassung gemäss Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560).
 Aufgehoben durch Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560).
@@ -1386,8 +1390,7 @@ VFR-Flüge, die Flugverkehrsleitdienst in Anspruch nehmen müssen
 
 c.
 
-VFR-Flüge bei Nacht, mit Ausnahme von Flügen in der Umgebung eines
-Flugplatzes;
+…38
 
 d.
 
@@ -1397,12 +1400,12 @@ grenznahen ausländischen Flugplätzen kann das Bundesamt, sofern die zuständig
 Flugplanpflicht bewilligen.
 
 1bis Zur Erleichterung des Such- und Rettungsdienstes können Flugpläne auch für
-andere VFR-Flüge eingereicht werden.37
+andere VFR-Flüge eingereicht werden.39
 2 Für
 
 IFR-Flüge und für VFR-Flüge bei Nacht ist der Flugplan mindestens
 60 Minuten vor dem Abflug einzureichen oder im Fluge mindestens 10 Minuten vor
-Beginn des flugplanpflichtigen Abschnittes des Fluges zu übermitteln.38 Dauerflugpläne sind der zuständigen Verkehrsdienststelle der Flugsicherung mindestens zwei
+Beginn des flugplanpflichtigen Abschnittes des Fluges zu übermitteln.40 Dauerflugpläne sind der zuständigen Verkehrsdienststelle der Flugsicherung mindestens zwei
 Wochen zum voraus einzureichen. Das Bundesamt kann für Flüge nach bestimmten
 Gebieten längere Zeitspannen festlegen.
 3 Ein abgekürzter Flugplan, der sich nur auf denjenigen Teil des Fluges bezieht, für
@@ -1419,8 +1422,9 @@ eine neue ATC-Freigabe einzuholen.
 2 Bei flugplanpflichtigen Flügen nach Artikel 28 Absatz 1 Buchstaben a und b ist bei
 unbeabsichtigtem Abweichen wie folgt vorzugehen:
 
-37
 38
+39
+40
 
 18
 
@@ -1435,6 +1439,8 @@ weicht die durchschnittliche wahre Eigengeschwindigkeit auf der Reiseflughöhe z
 Flugplan angegebenen ab oder ist eine solche Abweichung zu erwarten, so
 muss dies der zuständigen Flugverkehrsleitstelle mitgeteilt werden;
 
+Aufgehoben durch Ziff. I der V des UVEK vom 14. März 2011, mit Wirkung seit
+1. April 2011 (AS 2011 1153).
 Eingefügt durch Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
 (AS 1992 548).
 Fassung gemäss Ziff. I der V des UVEK vom 11. März 1997 (AS 1997 905).
@@ -1447,7 +1453,7 @@ c.
 
 wird festgestellt, dass die gemeldete Überflugzeit des nächsten Meldepunktes oder die gemeldete Ankunftszeit am Zielflugplatz um mehr als drei Minuten abweicht, so ist der berichtigte Wert der zuständigen Flugverkehrsleitstelle so bald wie möglich zu melden.
 
-Art. 3039
+Art. 3041
 
 Abschluss des Flugplanes
 
@@ -1468,14 +1474,14 @@ geplante Abflüge schriftlich angezeigt werden.
 grenze muss der vom Bundesamt herausgegebene Streckenflugausweis mitgeführt
 werden.
 
-5. Abschnitt: Dienste der Flugsicherung40
-Art. 3241
+5. Abschnitt: Dienste der Flugsicherung42
+Art. 3243
 
 Allgemeines
 
 Die in den Luftraumklassen zu leistenden Dienste der Flugsicherung sind in Anhang
 1 für VFR- und IFR-Flüge festgelegt.
-Art. 32a42
+Art. 32a44
 
 Flugverkehrsleitdienst
 
@@ -1484,10 +1490,10 @@ Flugverkehrsleitdienst
 der zuständigen Verkehrsdienststelle der Flugsicherung
 muss in Anspruch genommen werden für:
 
-39
-40
 41
 42
+43
+44
 
 Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
 (AS 1992 548).
@@ -1507,7 +1513,7 @@ Luftfahrt
 
 IFR-Flüge;
 
-b.43 VFR-Flüge in den Luftraumklassen B, C und D.
+b.45 VFR-Flüge in den Luftraumklassen B, C und D.
 2 Das Bundesamt kann Ausnahmen bewilligen; es kann die Teilnahme am Flugver-
 
 kehrsleitdienst von der Ausrüstung des Luftfahrzeuges abhängig machen.
@@ -1557,7 +1563,7 @@ die Ankunft wird durch das rascheste Mittel der zuständigen Flugverkehrsleitste
 
 2 Wird bei einem Flug in IMC die Funkverbindung unterbrochen, gilt:
 
-43
+45
 
 20
 
@@ -1591,7 +1597,7 @@ aus dem geltenden Flugplan ergibt.
 
 die zuletzt zugewiesenen und bestätigten Flughöhen bis zu den in der Freigabe
 genannten Punkten beibehalten und anschliessend die Reiseflughöhen des eingereichten Flugplanes eingehalten werden.
-4 Der Sekundärradar-Code A 7600 ist einzuschalten.44
+4 Der Sekundärradar-Code A 7600 ist einzuschalten.46
 5 Vorbehalten bleiben die in den Luftfahrthandbüchern veröffentlichten besonderen
 
 örtlichen Verfahren.
@@ -1615,12 +1621,12 @@ Art. 37
 1 Der Kommandant eines Luftfahrzeuges, welches durch ein anderes Luftfahrzeug
 
 abgefangen wird, soll unverzüglich:
-a.45 die Anweisungen des Abfangluftfahrzeuges befolgen, entsprechend den in
-Anhang 2 ICAO46 festgelegten Signalen und Verfahren;
+a.47 die Anweisungen des Abfangluftfahrzeuges befolgen, entsprechend den in
+Anhang 2 ICAO48 festgelegten Signalen und Verfahren;
 
-44
-45
 46
+47
+48
 
 b.
 
@@ -1653,7 +1659,7 @@ Abfangluftfahrzeuges jedoch befolgen.
 
 Viertes Kapitel: Sichtflugregeln (VFR)
 1. Abschnitt: Mindestwerte
-Art. 3847
+Art. 3849
 
 Allgemeines
 
@@ -1697,7 +1703,7 @@ ständiger Sicht
 auf den Boden
 oder das Wasser
 5 km**
-.48
+.50
 
 waagrecht: 1,5 km
 senkrecht: 300 m
@@ -1719,8 +1725,8 @@ Hindernisse rechtzeitig zu erkennen und Zusammenstösse zu vermeiden.
 die kleiner sind als die in Absatz 1 genannten.
 3 Die Tag- und Nachtgrenzen sind im AIP festgelegt.
 
-47
-48
+49
+50
 
 22
 
@@ -1733,7 +1739,7 @@ Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 
 
 Verkehrsregeln
 
-Art. 3949
+Art. 3951
 
 VFR-Flüge in Kontrollzonen
 
@@ -1748,7 +1754,7 @@ Bodensicht mindestens 1,5 km beträgt; für Such-, Rettungs- und dringende Trans
 weniger als 1,5 km beträgt.
 3 Die für die Luftraumklasse G geltenden Mindestwerte für Flugsicht und Abstand
 
-von den Wolken (Art. 38) sind in jedem Fall einzuhalten.50
+von den Wolken (Art. 38) sind in jedem Fall einzuhalten.52
 Art. 40
 
 Abflüge von Helikoptern und Ballonen bei Boden- oder Hochnebel
@@ -1772,47 +1778,59 @@ Art. 41
 
 Instrumentenflüge (Wolkenflüge) mit Segelflugzeugen
 
-1 Instrumentenflüge mit Segelflugzeugen sind in den im AIP festgelegten Wolken-
+1 Instrumentenflüge mit Segelflugzeugen sind zulässig:
 
-flugzonen und während der darin angegebenen Zeiten ohne Bewilligung zulässig.
-Ausserhalb dieser Zeiten darf ein Instrumentenflug erst begonnen werden, wenn die
-zuständige Flugverkehrsleitstelle den entsprechenden Raum freigegeben hat.51
+a.
+
+entsprechend den im AIP festgelegten Verfahren; und
+
+b.
+
+in den im AIP festgelegten Lufträumen.53
+
+1bis Ein Instrumentenflug darf erst begonnen werden, wenn die zuständige Flugverkehrsleitstelle den entsprechenden Flug freigegeben hat.54
 2 Instrumentenflüge sind nur in Kumulus- oder Kumulonimbuswolken, jedoch nie in
 
 geschlossenen Wolkendecken erlaubt; die Wolken dürfen keine umliegenden Hindernisse berühren und der senkrechte Abstand zwischen der Wolkenuntergrenze und
 dem höchsten Hindernis am Boden muss mindestens 300 m betragen.
-3 ...52
-4 Der Pilot hat sich durch zweimaligen Funkaufruf auf der dafür vorgesehenen Fre-
-
-quenz zu vergewissern, dass in seiner Nähe keine anderen Instrumentenflüge durchgeführt werden oder dass zu solchen Flügen ein senkrechter Abstand von mindestens
-500 m gewährleistet ist. Während des Fluges ist eine ständige Hörbereitschaft aufrechtzuerhalten; das Verlassen der Wolke ist durch zweimaligen Funkaufruf bekannt
-zu geben.
-49
-50
+3 …55
+4 …56
 51
 52
+53
+54
+55
+56
 
 Fassung gemäss Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560).
 Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
 (AS 1992 548).
-Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
-(AS 1992 548).
+Fassung gemäss Ziff. I der V des UVEK vom 14. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1153).
+Eingefügt durch Ziff. I der V des UVEK vom 14. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1153).
 Aufgehoben durch Ziff. I der V des UVEK vom 3. Febr. 1992 (AS 1992 548).
+Aufgehoben durch Ziff. I der V des UVEK vom 14. März 2011, mit Wirkung seit
+1. April 2011 (AS 2011 1153).
 
 23
 
 748.121.11
-Art. 4253
+Art. 4257
 
 Luftfahrt
 
 Segelflugzonen
 
-1 Die Segelflugzonen sind im AIP festgelegt.
+1 Die Segelflugzonen sind im AIP festgelegt und werden als Flugbeschränkungs-
+
+gebiete publiziert.58
 2 In den Segelflugzonen gilt im Luftraum der Klasse E, in Abweichung von Arti-
 
 kel 38, für Segelflugzeuge ein Abstand von mindestens 50 m unter den Wolken und
 von mindestens 100 m seitwärts zu den Wolken.
+3 IFR-Flüge sind innerhalb von Segelflugzonen nicht zulässig.59
+
 Art. 43
 
 VFR-Flüge bei Nacht
@@ -1820,7 +1838,7 @@ VFR-Flüge bei Nacht
 1 VFR-Flüge bei Nacht dürfen nur von und nach Flugplätzen durchgeführt werden,
 
 die hierfür eingerichtet und zugelassen sind. Das Bundesamt kann in besonderen
-Fällen und unter den Bedingungen von Absatz 2 Ausnahmen von dieser Einschränkung gestatten. Die Einschränkung gilt nicht für Such-, Rettungs-, Polizei-, Ausbildungs- und dringende Transportflüge mit Helikoptern sowie für Ballonfahrten.54
+Fällen und unter den Bedingungen von Absatz 2 Ausnahmen von dieser Einschränkung gestatten. Die Einschränkung gilt nicht für Such-, Rettungs-, Polizei-, Ausbildungs- und dringende Transportflüge mit Helikoptern sowie für Ballonfahrten.60
 2 Für Nachtflüge sind eine Flugsicht von mindestens 8 km, ein waagrechter Wolken-
 
 abstand von mindestens 1,5 km und ein senkrechter Wolkenabstand von mindestens
@@ -1836,29 +1854,25 @@ Absatz 2 ebenfalls abgewichen werden.
 Art. 44
 1 Bei VFR-Flügen sind folgende Mindestflughöhen einzuhalten:
 
-a.55 über dicht besiedelten Zonen von Ortschaften und über Schauplätzen grösserer Veranstaltungen mindestens 300 m über Grund;
+a.61 über dicht besiedelten Zonen von Ortschaften und über Schauplätzen grösserer Veranstaltungen mindestens 300 m über Grund;
 b.
 
-anderswo mindestens 150 m über Grund oder Wasser.
-
-2 Die Mindestflughöhen dürfen, soweit erforderlich, nur unterschritten werden:
-
-53
-54
-55
+57
+58
+59
+60
+61
 
 24
 
-a.
-
-bei Such-, Rettungs- und Polizeiflügen;
-
-b.
-
-für die Bedürfnisse von Abflug und Landung;
+anderswo mindestens 150 m über Grund oder Wasser.
 
 Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
 (AS 2006 4279).
+Fassung gemäss Ziff. I der V des UVEK vom 14. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1153).
+Eingefügt durch Ziff. I der V des UVEK vom 14. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1153).
 Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
 (AS 2006 4279).
 Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
@@ -1867,6 +1881,16 @@ Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 
 748.121.11
 
 Verkehrsregeln
+
+2 Die Mindestflughöhen dürfen, soweit erforderlich, nur unterschritten werden:
+
+a.
+
+bei Such-, Rettungs- und Polizeiflügen;
+
+b.
+
+für die Bedürfnisse von Abflug und Landung;
 
 c.
 
@@ -1900,7 +1924,7 @@ Höhenmessereinstellung
 Flughöhe ausgedrückt:
 a.
 
-in Flugflächen (Standard-Höhenmessereinstellung: 1013.2 hPa56), wenn sich
+in Flugflächen (Standard-Höhenmessereinstellung: 1013.2 hPa62), wenn sich
 das Luftfahrzeug auf der Übergangsfläche oder darüber befindet oder die
 Übergangsschicht im Steigflug durchfliegt;
 
@@ -1922,33 +1946,29 @@ b.
 in Höhen über Meer bei Flügen bis 900 m über Grund.
 
 3 Bei Flügen mit Segelflugzeugen und Fahrten mit Freiballonen wird die Flughöhe
+ausschliesslich in Höhen über Meer ausgedrückt.63
 
-ausschliesslich in Höhen über Meer ausgedrückt.57
+62
+63
+
+Abkürzung gemäss Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560).
+Fassung gemäss Ziff. I der V des UVEK vom 30. März 1993 (AS 1993 1377).
+
+25
+
+748.121.11
 Art. 46
+
+Luftfahrt
 
 Reiseflughöhen
 
 1 VFR-Flüge im horizontalen Reiseflug in Höhen von mehr als 900 m über Grund
 
-oder Wasser sind auf einer in Anhang 5 aufgeführten Flugfläche auszuführen.58
+oder Wasser sind auf einer in Anhang 5 aufgeführten Flugfläche auszuführen.64
 2 Anderslautende ATC-Freigaben oder abweichende, vom Bundesamt festgelegte
 
 Verfahren bleiben vorbehalten.
-
-56
-57
-58
-
-Abkürzung gemäss Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560).
-Fassung gemäss Ziff. I der V des UVEK vom 30. März 1993 (AS 1993 1377).
-Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
-(AS 1992 548).
-
-25
-
-748.121.11
-
-Luftfahrt
 
 4. Abschnitt: Einschränkung von VFR-Flügen
 Art. 47
@@ -1962,7 +1982,7 @@ amtes oder der zuständigen Flugverkehrsleitstelle gestattet.
 
 Fünftes Kapitel: Instrumentenflugregeln (IFR)
 1. Abschnitt: Ausrüstung
-Art. 4859
+Art. 4865
 Bei IFR-Flügen müssen die Luftfahrzeuge mit den gemäss Anhang 4 vorgeschriebenen Lichtern sowie mit geeigneten Instrumenten und Navigationsanlagen, die der zu
 befliegenden Strecke angepasst sind, ausgerüstet sein.
 
@@ -1973,22 +1993,20 @@ Art. 49
 Bundesamtes gelten für IFR-Flüge folgende Mindestflughöhen:
 a.
 
-über gebirgigem Gelände von mehr als 3050 m über Meer: Mindestens
+über gebirgigem Gelände von mehr als 3050 m über Meer: mindestens
 600 m über dem höchsten Hindernis, das in einem Umkreis von 8 km um
 den geschätzten Standort des Luftfahrzeuges liegt;
 
-b.60 anderswo: Mindestens 300 m über dem höchsten Hindernis, das in einem
+b.66 anderswo: mindestens 300 m über dem höchsten Hindernis, das in einem
 Umkreis von 9,3 km um den geschätzten Standort des Luftfahrzeuges liegt.
-2 Bei der Bestimmung des geschätzten Standortes des Luftfahrzeuges ist die Genau-
-
-igkeit zu berücksichtigen, die auf dem massgebenden Streckenabschnitt mit den am
-Boden und an Bord des Luftfahrzeuges benützten Navigationsmitteln erreicht werden kann.
-
-59
-60
+64
+65
+66
 
 26
 
+Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
+(AS 1992 548).
 Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
 (AS 1992 548).
 Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 2006
@@ -1997,6 +2015,11 @@ Fassung gemäss Ziff. I der V des UVEK vom 25. Okt. 2006, in Kraft seit 1. Dez. 
 748.121.11
 
 Verkehrsregeln
+
+2 Bei der Bestimmung des geschätzten Standortes des Luftfahrzeuges ist die Genau-
+
+igkeit zu berücksichtigen, die auf dem massgebenden Streckenabschnitt mit den am
+Boden und an Bord des Luftfahrzeuges benützten Navigationsmitteln erreicht werden kann.
 
 3. Abschnitt: Höhenmessereinstellung und Reiseflughöhen
 Art. 50
@@ -2008,7 +2031,7 @@ Höhenmessereinstellung
 höhe ausgedrückt:
 a.
 
-in Flugflächen (Standard-Höhenmessereinstellung: 1013.2 hPa61), wenn sich
+in Flugflächen (Standard-Höhenmessereinstellung: 1013.2 hPa67), wenn sich
 das Luftfahrzeug auf der Übergangsfläche oder darüber befindet oder die
 Übergangsschicht im Steigflug durchfliegt;
 
@@ -2027,7 +2050,7 @@ Reiseflughöhen
 
 1 IFR-Flüge im horizontalen Reiseflug sind auf einer in Anhang 5 aufgeführten
 
-Flugfläche auszuführen.62
+Flugfläche auszuführen.68
 2 Anderslautende ATC-Freigaben oder Angaben in den Luftfahrthandbüchern blei-
 
 ben vorbehalten.
@@ -2041,8 +2064,8 @@ zuständigen Flugverkehrsleitstelle ausdrücklich anzuzeigen, dass der IFR-Flug 
 
 längerer Zeit nach Sichtflugregeln fortgesetzt werden kann.
 
-61
-62
+67
+68
 
 Abkürzung gemäss Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560).
 Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992
@@ -2054,9 +2077,9 @@ Fassung gemäss Ziff. I der V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April
 
 Luftfahrt
 
-4a. Abschnitt:63 Veröffentlichungen
+4a. Abschnitt:69 Veröffentlichungen
 Art. 52a
-1 Die in dieser Verordnung erwähnten Regelungen des Anhangs 2 ICAO64 sind im
+1 Die in dieser Verordnung erwähnten Regelungen des Anhangs 2 ICAO70 sind im
 
 AIP veröffentlicht.
 2 Das AIP kann beim Bundesamt eingesehen oder bezogen werden.
@@ -2066,16 +2089,16 @@ Art. 53
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des Eidgenössischen Verkehrs- und Energiewirtschaftsdepartementes vom 3. Dezember 197165 über die Verkehrsregeln für Luftfahrzeuge wird aufgehoben.
+Die Verordnung des Eidgenössischen Verkehrs- und Energiewirtschaftsdepartementes vom 3. Dezember 197171 über die Verkehrsregeln für Luftfahrzeuge wird aufgehoben.
 Art. 54
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 1981 in Kraft.
 
-63
-64
-65
+69
+70
+71
 
 28
 
@@ -2086,9 +2109,9 @@ SR 0.748.0
 
 29
 
-67
+73
 
-66
+72
 
 E
 
@@ -2120,23 +2143,21 @@ Flugverkehrsleitdienst
 
 Verkehrsdienste der Flugsicherung
 
-MAX IAS 250 kt unterhalb
-3050 m AMSL
+ja
 
+ja
+ja
+ja
 nein
 
-ja
-
-ja
-
 MAX IAS 250 kt unterhalb
 3050 m AMSL
 MAX IAS 250 kt unterhalb
 3050 m AMSL
-
-ja
-
-ja
+MAX IAS 250 kt unterhalb
+3050 m AMSL
+MAX IAS 250 kt unterhalb
+3050 m AMSL
 
 ja
 ja
@@ -2144,9 +2165,6 @@ ja
 ja
 
 Funk
-
-MAX IAS 250 kt unterhalb
-3050 m AMSL
 
 MAX IAS 250 kt unterhalb
 3050 m AMSL (Schweiz)
@@ -2172,7 +2190,7 @@ ja
 
 ATCFreigabe
 
-Anhang 166
+Anhang 172
 
 748.121.11
 
@@ -2217,7 +2235,7 @@ Flugregel
 
 LR-Klasse
 
-ATS Luftraum-Klassierung nach ICAO67
+ATS Luftraum-Klassierung nach ICAO73
 
 Verkehrsregeln
 
@@ -2261,43 +2279,42 @@ Fluginformationsdienst
 
 Verkehrsdienste der Flugsicherung
 
-MAX IAS 250 kt unterhalb
-3050 m AMSL
-MAX IAS 250 kt unterhalb
-3050 m AMSL
-MAX IAS 250 kt unterhalb
-3050 m AMSL
-MAX IAS 250 kt unterhalb
-3050 m AMSL
+nein
 
-Geschwindigkeitsbeschränkung
+nein
 
 nein
 
 ja
 
 nein
+nein
 
 ja
+
+MAX IAS 250 kt unterhalb
+3050 m AMSL
+MAX IAS 250 kt unterhalb
+3050 m AMSL
+MAX IAS 250 kt unterhalb
+3050 m AMSL
+MAX IAS 250 kt unterhalb
+3050 m AMSL
+
+ATCFreigabe
+
+nein
 
 Funk
 
-nein
-
-nein
-
-nein
-
-nein
-
-ATCFreigabe
+Geschwindigkeitsbeschränkung
 
 748.121.11
 
 31
 
-68
-69
+74
+75
 
 F
 G
@@ -2306,11 +2323,39 @@ E
 
 gemäss Luftfahrtkarte 1:500 000 und AIP
 
-gemäss Luftfahrtkarte 1:500 000 und AIP
+nein
+
+VFR ja: oberhalb
+VFR
+7000 ft AMSL
+nein
+Code 7000 einschalten
 
 gemäss Luftfahrtkarte 1:500 000 und AIP
 
-gemäss Luftfahrtkarte 1:500 000 und AIP69
+nein
+
+ja
+
+ja, ausser CTR
+
+gemäss Luftfahrtkarte 1:500 000 und AIP
+
+ja
+
+VHFRadio
+
+ja
+
+Transponder für motorgetriebene Luftfahrzeuge
+
+Ausrüstung
+
+Anhang 274
+
+748.121.11
+
+gemäss Luftfahrtkarte 1:500 000 und AIP75
 
 Anwendung
 
@@ -2322,15 +2367,15 @@ In der Schweiz nicht verwendet
 – Luftraum oberhalb FL195
 – Nahkontrollbezirke mit starkem IFR-Verkehr
 – Jura-Mittelland FL100 bis FL195
-− Luftstrasse in Alpen
+ Luftstrasse in Alpen
 – Alpen:
 – während mil. Flugbetriebszeiten FL130 bis FL195,
 ausserhalb mil. Flugbetriebszeiten FL150 bis FL195
 – Nahkontrollbezirke mit IFR-Verkehr
-− Kontrollzonen
+ Kontrollzonen
 – 600 mAGL bis C
 – Nahkontrollbezirke mit wenig IFR-Verkehr
-− Jura-Mittelland über FL 100
+ Jura-Mittelland über FL 100
 In der Schweiz nicht verwendet
 – Grund bis 600 mAGL
 
@@ -2348,41 +2393,13 @@ Anwendung der Luftraumklassen in der Schweiz
 
 Verkehrsregeln
 
-ja
-
-ja
-
-VHFRadio
-
-nein
-
-nein
-
-VFR ja: oberhalb
-VFR
-7000 ft AMSL
-nein
-Code 7000 einschalten
-
-ja, ausser CTR
-
-ja
-
-Transponder für motorgetriebene Luftfahrzeuge
-
-Ausrüstung
-
-Anhang 268
-
-748.121.11
-
 748.121.11
 
 Luftfahrt
 
-Anhang 2a70
+Anhang 2a76
 
-70
+76
 
 32
 
@@ -2393,7 +2410,7 @@ Aufgehoben durch Ziff. III der V des UVEK vom 21. Febr. 2001 (AS 2001 511).
 
 Verkehrsregeln
 
-Anhang 371
+Anhang 377
 (Art. 12)
 
 Fallschirmabsprünge ausserhalb von Flugplätzen
@@ -2440,7 +2457,7 @@ Die Absprünge dürfen erst erfolgen, nachdem ein Beobachter vom Boden
 aus mittels Funk oder Signalen bestätigt hat, dass der benötigte Luftraum
 frei von Luftfahrzeugen ist.
 
-71
+77
 
 Bereinigt gemäss Ziff. II Abs. 1 der V vom 11. Nov. 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 1908).
@@ -2451,7 +2468,7 @@ Bereinigt gemäss Ziff. II Abs. 1 der V vom 11. Nov. 1985, in Kraft seit 1. Jan.
 
 Luftfahrt
 
-Anhang 472
+Anhang 478
 (Art. 18 und 23)
 
 Lichterführung von Luftfahrzeugen
@@ -2471,7 +2488,7 @@ Die Positionslichter müssen dem technischen Handbuch der ICAO, Dok
 
 112
 
-...
+…
 
 12
 
@@ -2499,7 +2516,7 @@ Lichterführung von Flugzeugen auf dem Wasser
 
 Für Flugzeuge auf dem Wasser legt das Bundesamt im Einzelfall fest, welche Lichter sie zusätzlich führen müssen.
 
-72
+78
 
 Bereinigt gemäss Ziff. I der V des UVEK vom 10. April 1989 (AS 1989 560) und II 1 der
 V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992 (AS 1992 548).
@@ -2510,7 +2527,7 @@ V des UVEK vom 3. Febr. 1992, in Kraft seit 2. April 1992 (AS 1992 548).
 
 Verkehrsregeln
 
-Anhang 573
+Anhang 579
 (Art. 46 und 51)
 
 Reiseflughöhen
@@ -2538,24 +2555,6 @@ fläche
 
 Flug- Flughöhe
 fläche
-
-Meter
-ü. Meer
-
-Fuss
-ü.Meer
-
-Meter
-ü. Meer
-
-Fuss
-ü.Meer
-
-Meter
-ü. Meer
-
-Fuss
-ü.Meer
 
 Meter
 ü. Meer
@@ -2612,8 +2611,19 @@ usw.
 
 –
 –
+
+Meter
+ü. Meer
+
+Fuss
+ü.Meer
+
 –
 –
+
+–
+–
+
 35 1 050
 55 1 700
 75 2 300
@@ -2635,8 +2645,6 @@ usw.
 500 15 250
 usw. usw.
 
-–
-–
 3 500
 5 500
 7 500
@@ -2657,6 +2665,12 @@ usw. usw.
 46 000
 50 000
 usw.
+
+Meter
+ü. Meer
+
+Fuss
+ü.Meer
 
 0
 20
@@ -2706,8 +2720,19 @@ usw.
 
 –
 –
+
+Meter
+ü. Meer
+
+Fuss
+ü.Meer
+
 –
 –
+
+–
+–
+
 45 1 350
 65 2 000
 85 2 600
@@ -2729,8 +2754,6 @@ usw.
 520 15 850
 usw. usw.
 
-–
-–
 4 500
 6 500
 8 500
@@ -2760,7 +2783,7 @@ Linien bestimmt, die parallel zum Meridian von Greenwich verlaufen und die einer
 polaren stereographischen Karte überlagert sind, in welcher die Richtung des Meridians
 von Greenwich gegen den Nordpol als Gitter Nord verwendet wird.
 
-73
+79
 
 Ursprünglich Anhang 7. Die ursprünglichen Anhänge 5 und 6 wurden aufgehoben durch
 Ziff. II 1 der V des UVEK vom 3. Febr. 1992 (AS 1992 548).

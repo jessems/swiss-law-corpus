@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066"
 title: "Ordonnance du DETEC du 4 mai 1981 concernant les règles de l'air applicables aux aéronefs (ORA)"
 short: "ORA"
 lang: "fr"
-version: "2008-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20080313/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20080313-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ aux aéronefs
 748.121.11
 
 (ORA)1
-du 4 mai 1981 (Etat le 13 mars 2008)
+du 4 mai 1981 (Etat le 1er avril 2011)
 
-Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication2,
-vu l’art. 77 de l’ordonnance du 14 novembre 1973 sur la navigation aérienne3,
-arrête:
+Le Département fédéral de l’environnement, des transports, de l’énergie
+et de la communication (DETEC),
+vu l’art. 75 de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)2,
+arrête: 3
 
 Chapitre 1
 
@@ -47,10 +47,8 @@ bâtiments, installations et matériel) destinée à être
 utilisée, en totalité ou en partie, pour l’arrivée, le départ
 et les manoeuvres des aéronefs.
 
-Aérodrome contrôlé
-(controlled aerodrome)
-
-Aérodrome où le service du contrôle de la circulation
+Aérodrome contrôlé (con- Aérodrome où le service du contrôle de la circulation
+trolled aerodrome)
 aérienne est assuré au bénéfice de la circulation d’aérodrome; cette expression indique que le service du
 contrôle de la circulation aérienne est assuré au bénéfice
 de la circulation d’aérodrome, mais n’implique pas
@@ -61,15 +59,16 @@ RO 1981 1066
 Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
 1er déc. 2006 (RO 2006 4279).
 2
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-3
 RS 748.01
+3
+Nouvelle teneur du préamb. selon le ch. I de l'O du DETEC du 14 mars 2011, en vigueur
+depuis le 1er avril 2011 (RO 2011 1153).
 4
 Mis à jour selon le ch. I des O du DETEC du 10 avril 1989 (RO 1989 560),
 du 3 fév. 1992 (RO 1992 548), l’art. 22 ch. 1 de l’O du DETEC du 24 nov. 1994 sur les
-aéronefs de catégories spéciales (RS 748.941), le ch. I des O du DETEC du
-11 mars 1997 (RO 1997 905) et du 25 oct. 2006, en vigueur depuis le
-1er déc. 2006 (RO 2006 4279).
+aéronefs de catégories spéciales (RO 1994 3076), le ch. I des O du DETEC du
+11 mars 1997 (RO 1997 905), du 25 oct. 2006 (RO 2006 4279) et du 14 mars 2011, en
+vigueur depuis le 1er avril 2011 (RO 2011 1153).
 
 1
 
@@ -92,8 +91,8 @@ Plan de vol communiqué pendant le vol.
 
 AIP
 
-Abréviation utilisée pour désigner la Publication
-d’information aéronautique.
+Publication d’information aéronautique (Aeronautical
+Information Publication)5
 
 Aire à signaux
 (signal area)
@@ -162,6 +161,17 @@ Autorisation accordée à un aéronef de manoeuvrer dans
 des conditions spécifiées par un organe du contrôle de la
 circulation aérienne.
 
+5
+
+2
+
+L’AIP peut être obtenu contre paiement auprès de Skyguide
+(www.skyguide.ch/de/AIMServices/Shop).
+
+Règles de l’air applicables aux aéronefs
+
+748.121.11
+
 Avion
 (aeroplane)
 
@@ -169,12 +179,6 @@ Aérodyne muni d’un organe moteur et dont la
 sustentation en vol est assurée principalement par des
 réactions aérodynamiques sur des surfaces qui restent
 fixes dans des conditions données de vol.
-
-2
-
-Règles de l’air applicables aux aéronefs
-
-748.121.11
 
 Bureau de contrôle
 d’approche
@@ -242,12 +246,19 @@ mais comprenant aussi, dans le cas d’un hélicoptère,
 le vol stationnaire à proximité du sol (déplacement au ras
 de la surface en utilisant l’effet de sol).
 
-Conditions météoConditions météorologiques, exprimées en fonction de la
+Conditions météorologiques, exprimées en fonction de la
+Conditions météovisibilité, de la distance par rapport aux nuages et du
 rologiques de vol aux
-visibilité, de la distance par rapport aux nuages et du
 instruments (instrument
 plafond, inférieures aux minimums spécifiés pour les
 meteorological conditions) conditions météorologiques de vol à vue.
+
+3
+
+748.121.11
+
+Aviation
+
 Conditions météorologiques de vol à vue
 (visual meteorological
 conditions)
@@ -262,12 +273,6 @@ service)
 
 Service du contrôle de la circulation aérienne pour la
 circulation d’aérodrome.
-
-3
-
-748.121.11
-
-Aviation
 
 Contrôle d’approche
 (approach control
@@ -335,14 +340,13 @@ des types précis de vol sont autorisés et pour lesquels
 sont spécifiés des services de la circulation aérienne et
 des règles d’exploitation (appendice 1).
 
-Hauteur (HGT; height)
-
-Heure d’approche
-prévue
-(EAT; expected
-approach time)
-
 4
+
+748.121.11
+
+Règles de l’air applicables aux aéronefs
+
+Hauteur (HGT; height)
 
 1.
 
@@ -354,15 +358,16 @@ référence;
 
 Dimension verticale d’un objet.
 
+Heure d’approche
+prévue
+(EAT; expected
+approach time)
+
 Heure à laquelle un organe du contrôle de la circulation
 aérienne prévoit qu’un aéronef, à la suite d’un retard,
 quittera le point d’attente pour continuer son approche en
 vue d’un atterrissage. L’heure effective à laquelle
 l’aéronef quitte le point d’attente dépend de l’autorisation d’approche.
-
-Règles de l’air applicables aux aéronefs
-
-748.121.11
 
 Heure d’arrivée prévue
 (ETA; estimated time
@@ -433,6 +438,12 @@ Terme générique employé pour indiquer la position
 verticale d’un aéronef en vol et désignant, selon le cas,
 une hauteur, une altitude ou un niveau de vol.
 
+5
+
+748.121.11
+
+Aviation
+
 Niveau de croisière
 (cruising level)
 
@@ -457,11 +468,6 @@ Nuit (night)
 
 Temps qui s’écoule de la fin du crépuscule civil au début
 de l’aube civile.
-5
-
-748.121.11
-
-Aviation
 
 NVFR
 
@@ -527,10 +533,16 @@ Plan de vol répétitif
 (RPL;
 repetitive flight plan)
 
+6
+
 Plan de vol concernant une série de vols individuels
 assurés régulièrement, souvent répétés et présentant les
 mêmes caractéristiques de base, déposé par une entreprise de transport aérien pour être conservé et utilisé de
 manière répétitive, par les organes ATS.
+
+Règles de l’air applicables aux aéronefs
+
+748.121.11
 
 Planeur (glider)
 
@@ -545,16 +557,10 @@ Point de compte rendu
 Emplacement géographique déterminé, par rapport
 auquel la position d’un aéronef peut être signalée.
 
-6
-
-Règles de l’air applicables aux aéronefs
-
 Procédure d’approche
 aux instruments
 (instrument approach
 procedure)
-
-748.121.11
 
 Série de manoeuvres déterminées d’avance permettant à
 un aéronef, dans les conditions de vol aux instruments,
@@ -563,8 +569,8 @@ initiale jusqu’à l’atterrissage, ou jusqu’à un point à partir
 duquel il pourra atterrir à vue.
 
 Publication d’information Publication d’un Etat, ou édictée par décision d’un Etat,
-renfermant des informations aéronautiques de caractère
 aéronautique
+renfermant des informations aéronautiques de caractère
 (AIP; aeronautical infor- durable et essentielles à la navigation aérienne.
 mation publication)
 Région de contrôle
@@ -657,9 +663,7 @@ aérienne
 
 Terme générique désignant, selon le cas, le service
 d’information de vol, le service d’alerte, le service
-consultatif de la circulation aérienne, le service du
-contrôle de la circulation aérienne (contrôle régional,
-contrôle d’approche ou contrôle d’aérodrome).
+consultatif de la circulation aérienne, le service du contrôle de la circulation aérienne (contrôle régional, contrôle d’approche ou contrôle d’aérodrome).
 
 Suggestion de
 manoeuvre d’évitement
@@ -818,8 +822,9 @@ Espace aérien, de dimensions définies, au-dessus du
 territoire ou des eaux territoriales d’un Etat, dans les
 limites duquel le vol des aéronefs est interdit.
 
-Zone réglementée (restric- Espace aérien, de dimensions définies, au-dessus du
-ted area)
+Zone réglementée (restricted area)
+
+Espace aérien, de dimensions définies, au-dessus du
 territoire ou des eaux territoriales d’un Etat, dans les
 limites duquel le vol des aéronefs est subordonné
 à certaines conditions spécifiées.
@@ -848,7 +853,7 @@ applicables.
 3 Le commandement des Forces aériennes édicte des prescriptions spéciales pour
 
 l’aviation militaire, en accord avec l’Office fédéral de l’aviation civile (office) et
-dans les limites de l’art. 107 de la loi fédérale du 21 décembre 1948 sur l’aviation5.6
+dans les limites de l’art. 107 de la loi fédérale du 21 décembre 1948 sur l’aviation6.7
 Art. 3
 
 Cas particuliers
@@ -862,11 +867,11 @@ parachute.
 3 Les dispositions concernant les planeurs s’appliquent par analogie aux planeurs de
 
 pente, sous réserve des dérogations prévues dans l’ordonnance du 24 novembre
-1994 sur les aéronefs de catégories spéciales7.8
+1994 sur les aéronefs de catégories spéciales8.9
 4 L’ordonnance du 24 novembre 1994 sur les aéronefs de catégories spéciales s’ap-
 
 plique aux cerfs-volants, aux parachutes ascensionnels, aux ballons captifs et aux
-aéronefs sans occupants.9
+aéronefs sans occupants.10
 Art. 4
 
 Règles applicables
@@ -886,11 +891,11 @@ les règles de vol aux instruments (IFR; chap. 5).
 
 de vol aux instruments dans les conditions météorologiques de vol à vue (VMC).
 Cela peut de même être prescrit par l’office pour des vols déterminés.
-5
 6
 7
 8
 9
+10
 
 10
 
@@ -899,14 +904,15 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur dep
 1er déc. 2006 (RO 2006 4279).
 RS 748.941
 Nouvelle teneur selon l’art. 22 ch. 1 de l’O du DETEC du 24 nov. 1994 sur les aéronefs
-de catégories spéciales, en vigueur depuis le 1er janv. 1995 (RS 748.941).
+de catégories spéciales, en vigueur depuis le 1er janv. 1995 (RO 1994 3076).
 Introduit par l’art. 13 ch. 2 de l’O du DETEC du 14 mars 1988 sur les planeurs de pente
-[RO 1988 549].Nouvelle teneur selon l’art. 22 ch. 1 de l’O du DETEC du 24 nov. 1994
-sur les aéronefs de catégories spéciales, en vigueur depuis le 1er janv. 1995 (RS 748.941).
+(RO 1988 549).Nouvelle teneur selon l’art. 22 ch. 1 de l’O du DETEC du 24 nov. 1994
+sur les aéronefs de catégories spéciales, en vigueur depuis le 1er janv. 1995
+(RO 1994 3076).
 
 Règles de l’air applicables aux aéronefs
 
-Art. 4a10
+Art. 4a11
 
 748.121.11
 
@@ -924,7 +930,7 @@ de l’application des règles de l’air à la conduite de son aéronef; il ne 
 règles que s’il le juge nécessaire pour des motifs de sécurité.
 2 Au demeurant, l’ordonnance du 22 janvier 1960 sur les droits et devoirs du com-
 
-mandant d’aéronef11 lui est applicable.
+mandant d’aéronef12 lui est applicable.
 
 Chapitre 3
 Section 1
@@ -957,9 +963,9 @@ sance de tous les renseignements disponibles qui lui seront utiles.
 attentivement les informations météorologiques disponibles les plus récentes; il prévoira un plan de diversion et une réserve de carburant suffisante pour le cas où le vol
 ne pourrait pas s’achever comme il l’avait prévu.
 
-10
-
 11
+
+12
 
 Introduit par le ch. I de l’O du DETEC du 3 fév. 1992 (RO 1992 548). Nouvelle teneur
 selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le 1er déc. 2006
@@ -978,7 +984,7 @@ Vitesse maximale
 1 Sauf autorisation de l’office ou de l’organe compétent des services de la circulation
 
 aérienne, la vitesse indiquée pour les vols effectués au-dessous du niveau de vol 100
-ne dépassera pas 460 km /h (250 kt IAS).12
+ne dépassera pas 460 km /h (250 kt IAS).13
 2 Les aéronefs qui doivent voler à une vitesse plus élevée en raison de leurs perfor-
 
 mances maintiendront la vitesse la plus basse possible pour chacune des configurations de vol; le pilote commandant de bord en informera l’organe compétent des services de la circulation aérienne.
@@ -994,7 +1000,7 @@ Acrobatie aérienne
 
 1 Dans les espaces aériens des classes B, C et D ou au-dessus des aérodromes, les
 
-vols d’acrobatie ne peuvent être effectués qu’avec l’autorisation de l’organe compétent du contrôle de la circulation aérienne ou, si celle-ci fait défaut, avec l’autorisation du chef d’aérodrome.13
+vols d’acrobatie ne peuvent être effectués qu’avec l’autorisation de l’organe compétent du contrôle de la circulation aérienne ou, si celle-ci fait défaut, avec l’autorisation du chef d’aérodrome.14
 2 Les vols d’acrobatie en avion ou en hélicoptère ne seront pas effectués à moins de
 
 500 m au-dessus du sol et, en ce qui concerne les planeurs, à moins de 300 m audessus du sol.
@@ -1004,7 +1010,7 @@ mérations, ainsi que de nuit.
 4 L’office peut autoriser des exceptions, tout en fixant les conditions requises dans
 
 l’intérêt de la sécurité.
-Art. 1214
+Art. 1215
 
 Sauts en parachute
 
@@ -1012,9 +1018,9 @@ Sauf en cas d’urgence, les sauts en parachute ne seront effectués qu’aux co
 suivantes:
 a.
 
-12
 13
 14
+15
 
 12
 
@@ -1081,7 +1087,7 @@ g.
 
 les dépêches lors de concours aériens.
 
-Art. 13a15
+Art. 13a16
 
 Zones restreintes et zones dangereuses
 
@@ -1103,7 +1109,7 @@ d’abordage.
 
 formation, décollage et atterrissage y compris.
 
-15
+16
 
 Introduit par le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le 1er déc. 2006
 (RO 2006 4279).
@@ -1123,7 +1129,7 @@ Il n’est cependant pas dispensé de l’obligation de prendre toutes les dispo
 permettant d’éviter un abordage.
 2 Lorsqu’un aéronef doit céder le passage à un autre, son pilote ne doit passer au-
 
-dessus ou au-dessous de ce dernier, ou devant lui, qu’en respectant une distance suffisante et en tenant compte des effets d’éventuelles turbulences de sillage.16
+dessus ou au-dessous de ce dernier, ou devant lui, qu’en respectant une distance suffisante et en tenant compte des effets d’éventuelles turbulences de sillage.17
 3 Lorsqu’un pilote constate qu’un autre aéronef est contraint d’atterrir, il doit lui
 
 céder le passage.
@@ -1133,9 +1139,9 @@ Aéronefs se rapprochant de face
 
 1 Lorsque deux aéronefs circulant sur l’aire de mouvement se rapprochent de face,
 
-ou presque de face, et qu’il en résulte un risque d’abordage, les deux pilotes s’arrêteront ou, dans la mesure du possible, obliqueront vers la droite.17
+ou presque de face, et qu’il en résulte un risque d’abordage, les deux pilotes s’arrêteront ou, dans la mesure du possible, obliqueront vers la droite.18
 1bis Lorsque deux aéronefs en vol se rapprochent de face, ou presque de face, et qu’il
-en résulte un risque d’abordage, les deux pilotes obliqueront vers leur droite.18
+en résulte un risque d’abordage, les deux pilotes obliqueront vers leur droite.19
 2 Lorsque deux aéronefs évoluent le long d’une pente et qu’ils se rapprochent de
 
 face, ou presque de face, approximativement à la même hauteur, le pilote de l’aéronef qui a la pente à sa gauche doit s’écarter vers la droite. Il lui est interdit de passer
@@ -1146,13 +1152,13 @@ Routes convergentes
 
 1 Lorsque deux aéronefs suivent des routes convergentes, sur l’aire de mouvement
 
-ou en vol, à peu près au même niveau, celui qui vient de droite a la priorité.19
+ou en vol, à peu près au même niveau, celui qui vient de droite a la priorité.20
 2 Sont cependant valables les exceptions suivantes:
 
-16
 17
 18
 19
+20
 
 14
 
@@ -1199,7 +1205,7 @@ l’aéronef dépassé.
 2 L’aéronef dépassé a la priorité. L’aéronef dépassant se tiendra à bonne distance de
 
 la voie de circulation ou de la trajectoire de vol de l’aéronef dépassé. En vol, il
-s’écartera de cette trajectoire en obliquant vers la droite.20
+s’écartera de cette trajectoire en obliquant vers la droite.21
 3 Le pilote d’un planeur évoluant le long d’une pente ne doit pas dépasser un autre
 planeur volant approximativement à la même hauteur.
 
@@ -1218,12 +1224,12 @@ neur doit exécuter ses voltes dans le même sens que le premier.
 aux pilotes d’effectuer des voltes ou des virages contre la pente.
 Art. 20
 
-Priorité au décollage et à l’atterrissage21
+Priorité au décollage et à l’atterrissage22
 
 1 Le pilote d’un aéronef circulant sur l’aire de mouvement cédera le passage aux
 
-aéronefs qui décollent ou sont sur le point de décoller.22
-1bis Le pilote d’un aéronef en vol ou manoeuvrant au sol cédera le passage aux aéronefs en train d’atterrir ou d’effectuer l’approche finale.23
+aéronefs qui décollent ou sont sur le point de décoller.23
+1bis Le pilote d’un aéronef en vol ou manoeuvrant au sol cédera le passage aux aéronefs en train d’atterrir ou d’effectuer l’approche finale.24
 2 Lorsque plusieurs aéronefs s’approchent d’un aérodrome afin d’y atterrir, le pilote
 
 de l’aéronef volant au niveau le plus élevé doit céder le passage à celui qui se trouve
@@ -1233,18 +1239,18 @@ le dépasser.
 3 Les planeurs ont dans tous les cas la priorité sur les avions, les hélicoptères et les
 
 dirigeables.
-Art. 2124
+Art. 2125
 
 Zones d’information de vol (FIZ)
 
 1 Un contact radio avec le service d’information de vol doit être assuré en perma-
 
 nence à l’intérieur d’une FIZ.
-20
 21
 22
 23
 24
+25
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
@@ -1262,7 +1268,7 @@ Aviation
 2 Pour le reste, les règles de la classe d’espace aérien dans lequel la FIZ est située
 
 sont applicables.
-Art. 2225
+Art. 2226
 
 Manoeuvres sur un aérodrome ou aux abords de celui-ci
 
@@ -1308,10 +1314,10 @@ possible à l’atterrissage et au décollage.
 technique sont réservées.
 4 Le pilote peut réduire l’intensité des feux anticollision ou les déclencher s’ils
 
-entravent son activité ou risquent de gêner des tiers au sol.26
+entravent son activité ou risquent de gêner des tiers au sol.27
 
-25
 26
+27
 
 16
 
@@ -1338,20 +1344,20 @@ b.
 si un pilote qualifié à cette fin occupe, pour assurer la sécurité, l’un des sièges disposant de la double commande; il devra avoir un champ de vision suffisant vers l’avant et de chaque côté, ou être en contact avec un observateur
 compétent dont le champ de vision puisse compléter le sien de manière suffisante.
 
-Art. 2527
+Art. 2528
 
 Signaux
 
 Le pilote d’un aéronef qui aperçoit ou reçoit l’un des signaux définis dans l’annexe 2
-de la Convention du 7 décembre 1944 relative à l’aviation civile internationale28
+de la Convention du 7 décembre 1944 relative à l’aviation civile internationale29
 (annexe 2 OACI), doit s’y conformer. Les autorisations ATC et les instructions des
 organes du contrôle de la circulation aérienne ont toutefois la priorité.
-Art. 2629
+Art. 2630
 
 Manœuvres sur l’eau
 
 Afin d’éviter des collisions, le pilote d’un aéronef qui évolue sur l’eau doit en outre
-se conformer aux prescriptions fixées dans l’annexe 2 OACI30.
+se conformer aux prescriptions fixées dans l’annexe 2 OACI31.
 
 Section 3
 
@@ -1361,7 +1367,7 @@ Art. 27
 
 Contenu du plan de vol
 
-1 En règle générale, un plan de vol doit contenir les données suivantes:31
+1 En règle générale, un plan de vol doit contenir les données suivantes:32
 
 a.
 
@@ -1380,19 +1386,19 @@ d.
 équipement de communication et de radionavigation, ainsi que genre de
 transporteur;
 
-e.32 aérodrome de départ et heure estimée de départ du poste de stationnement;
+e.33 aérodrome de départ et heure estimée de départ du poste de stationnement;
 
-27
 28
 29
 30
 31
 32
 33
+34
 
 f.
 
-...33
+...34
 
 g.
 
@@ -1414,7 +1420,7 @@ Abrogée par le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
 
 Aviation
 
-h.34 aérodrome de destination et durée totale de vol estimée;
+h.35 aérodrome de destination et durée totale de vol estimée;
 i.
 
 aérodromes de dégagement;
@@ -1438,7 +1444,7 @@ toute la route qu’à désigner un nombre limité de renseignements, lorsqu’i
 recevoir une autorisation ATC pour une courte partie d’un vol.
 3 Les indications horaires doivent être exprimées en Temps universel coordonné
 
-(UTC), au moyen de quatre chiffres, en partant de minuit.35 Avant un vol et, si
+(UTC), au moyen de quatre chiffres, en partant de minuit.36 Avant un vol et, si
 nécessaire, durant le vol également, le pilote doit s’enquérir de l’heure exacte.
 4 La route suivie lors de vols contrôlés doit correspondre dans la mesure du possible
 
@@ -1448,7 +1454,7 @@ contrôle de la circulation aérienne sont réservées.
 5 Lorsqu’il est utilisé dans le plan de vol, le terme aérodrome est censé désigner
 
 également les emplacements, autres que les aérodromes, susceptibles d’être utilisés
-par certains types d’aéronefs comme les hélicoptères ou les ballons.36
+par certains types d’aéronefs comme les hélicoptères ou les ballons.37
 Art. 28
 
 Obligation de déposer un plan de vol
@@ -1466,7 +1472,7 @@ les vols VFR qui nécessitent le recours au service du contrôle de la circulati
 
 c.
 
-les vols VFR de nuit, à l’exception des vols aux abords d’un aérodrome;
+... 38
 
 d.
 
@@ -1477,18 +1483,21 @@ peut accorder des dérogations à l’obligation de déposer un plan de vol, en
 accord avec les autorités étrangères compétentes.
 
 1bis Un plan de vol peut être déposé pour d’autres vols VFR en vue de faciliter la
-tâche du service de recherches et de sauvetage.37
+tâche du service de recherches et de sauvetage.39
 
-34
 35
 36
 37
+38
+39
 
 18
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
 Introduit par le ch. (de l’O du DETEC du 10 avril 1989 (RO 1989 560).
+Abrogée par le ch. I de l'O du DETEC du 14 mars 2011, avec effet au 1er avril 2011
+(RO 2011 1153).
 Introduit par le ch. I.de l’O du DETEC du 3 fév. 1992, en vigueur depuis le 2 avril 1992
 (RO 1992 548).
 
@@ -1498,7 +1507,7 @@ Règles de l’air applicables aux aéronefs
 
 2 Pour les vols IFR et les vols VFR de nuit, le plan de vol doit être déposé au moins
 
-60 minutes avant le décollage;38 s’il est communiqué en cours de vol, il doit être
+60 minutes avant le décollage;40 s’il est communiqué en cours de vol, il doit être
 transmis au moins 10 minutes avant le début de la partie du vol pour laquelle il est
 obligatoire. Les plans de vol répétitifs doivent être déposés auprès de l’organe compétent des services de la circulation aérienne au moins deux semaines d’avance.
 Pour les vols à destination de certaines régions, l’office peut prescrire des délais plus
@@ -1536,7 +1545,7 @@ s’il est constaté que l’heure de survol du point de compte rendu suivant, o
 l’heure d’arrivée à l’aérodrome de destination, diffère de plus de trois minutes par rapport à l’heure prévue, la valeur corrigée sera communiquée le plus
 tôt possible à l’organe compétent du contrôle de la circulation aérienne.
 
-Art. 3039
+Art. 3041
 
 Clôture du plan de vol
 
@@ -1546,8 +1555,8 @@ pilote commandant de bord doit remettre un compte rendu d’arrivée, après l�
 de cette obligation si l’organe des services de la circulation aérienne ou le bureau de
 piste de l’aérodrome de destination est au courant de l’atterrissage.
 
-38
-39
+40
+41
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 11 mars 1997 (RO 1997 905).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 3 fév. 1992, en vigueur depuis
@@ -1574,15 +1583,15 @@ bord.
 
 Section 5
 
-Services de la sécurité aérienne40
+Services de la sécurité aérienne42
 
-Art. 3241
+Art. 3243
 
 Généralités
 
 Les services de la sécurité aérienne à assurer dans les classes d’espace aérien pour
 les vols VFR et IFR sont fixés dans l’appendice 1.
-Art. 32a42
+Art. 32a44
 
 Service du contrôle de la circulation aérienne
 
@@ -1593,7 +1602,7 @@ a.
 
 vols IFR;
 
-b.43 vols VFR dans les espaces aériens des classes B, C et D.
+b.45 vols VFR dans les espaces aériens des classes B, C et D.
 2 L’office peut autoriser des exceptions; il peut faire dépendre le recours au service
 
 du contrôle de la circulation aérienne de l’équipement de l’aéronef.
@@ -1612,10 +1621,10 @@ tions qu’elle contient. S’il estime que l’autorisation ATC n’est pas sat
 peut demander une autorisation modifiée, qui doit lui être accordée dans la mesure
 du possible.
 
-40
-41
 42
 43
+44
+45
 
 20
 
@@ -1694,12 +1703,12 @@ de vol en vigueur.
 nef sera maintenu aux derniers niveaux communiqués et confirmés jusqu’aux points
 spécifiés dans l’autorisation, puis aux niveaux de croisière spécifiés dans le plan de
 vol déposé.
-4 Le code A 7600 doit être enclenché sur le radar secondaire.44
+4 Le code A 7600 doit être enclenché sur le radar secondaire.46
 5 Les procédures locales particulières qui figurent dans les Publications d’informa-
 
 tion aéronautique sont réservées.
 
-44
+46
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 11 mars 1997 (RO 1997 905).
 
@@ -1731,8 +1740,8 @@ Art. 37
 1 Le pilote commandant de bord d’un aéronef qui est intercepté par un autre aéronef
 
 doit immédiatement:
-a.45 suivre les instructions de l’aéronef intercepteur, conformément aux signaux
-et procédures fixés dans l’annexe 2 OACI46.
+a.47 suivre les instructions de l’aéronef intercepteur, conformément aux signaux
+et procédures fixés dans l’annexe 2 OACI48.
 b.
 
 informer l’organe compétent des services de la circulation aérienne;
@@ -1756,16 +1765,16 @@ Section 1
 Règles de vol à vue (VFR)
 Minimums applicables
 
-Art. 3847
+Art. 3849
 
 Généralités
 
 1 De jour, les vols VFR seront effectués de telle manière que les minimums ci-après
 
 de visibilité et de distance par rapport aux nuages puissent être respectés:
-45
-46
 47
+48
+49
 
 22
 
@@ -1814,13 +1823,13 @@ verticalement: 300 m
 et en vue permanente du sol ou
 de l’eau
 à partir de 3050 m/10 000 ft AMSL: 8 km au-dessous
-5 km**.48
+5 km**.50
 de 3050 m/10 000 ft AMSL: 5 km
 
 En Suisse, l’espace aérien de la classe G va du sol à 600 m AGL; les valeurs minimums
 correspondantes concernant la visibilité y sont également applicables.
-– La visibilité peut porter jusqu’à 1,5 km si la vitesse de vol permet à tout instant de faire
-demi-tour dans les limites de la portée visuelle et que d’autres aéronefs ou des
+– La visibilité peut porter jusqu’à 1,5 km si la vitesse de vol permet à tout instant de
+faire demi-tour dans les limites de la portée visuelle et que d’autres aéronefs ou des
 obstacles puissent être aperçus à temps.
 – Les pilotes d’hélicoptère peuvent voler avec une visibilité en vol inférieure à 1,5 km
 à condition qu’ils évoluent à une vitesse leur permettant d’apercevoir à temps d’autres
@@ -1831,7 +1840,7 @@ aéronefs ou des obstacles pour éviter un abordage.
 inférieurs à ceux qui sont prescrits à l’al. 1.
 3 Les limites du jour et de la nuit sont fixées dans l’AIP.
 
-Art. 3949
+Art. 3951
 
 Vols VFR dans les zones de contrôle
 
@@ -1847,11 +1856,11 @@ sauvetage et de transport urgent, effectués par hélicoptère, peuvent égaleme
 autorisés lorsque la visibilité au sol est inférieure à 1,5 km.
 3 Les minimums qui sont applicables dans les espaces aériens de la classe G (art. 38)
 
-en ce qui concerne la visibilité et les distances par rapport aux nuages seront respectés en toute circonstance.50
+en ce qui concerne la visibilité et les distances par rapport aux nuages seront respectés en toute circonstance.52
 
-48
-49
 50
+51
+52
 
 Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
 1er déc. 2006 (RO 2006 4279).
@@ -1888,32 +1897,63 @@ Art. 41
 
 Vols aux instruments en planeur (vols dans les nuages)
 
-1 Les vols aux instruments en planeur sont admis sans autorisation à l’intérieur des
+1 Les vols aux instruments en planeur sont admis:
 
-zones de vol dans les nuages, fixées dans l’AIP, et pendant les heures qui y sont
-indiquées. En dehors de ces heures, un vol aux instruments ne peut débuter que si
-l’organe compétent du contrôle de la circulation aérienne a donné une autorisation
-relative à l’espace correspondant.51
+a.
+
+conformément aux procédures fixées dans l’AIP; et
+
+b.
+
+dans les espaces aériens définis par ce dernier. 53
+
+1bis Un vol aux instruments ne peut débuter que s’il a été autorisé par l’organe compétent du contrôle de la circulation aérienne. 54
 2 Les vols aux instruments ne sont autorisés que dans les cumulus et les cumulo-
 
 nimbus, mais jamais dans des bancs compacts de nuages; les nuages ne doivent toucher aucun obstacle avoisinant et la distance verticale entre la base du nuage et
 l’obstacle au sol le plus élevé doit être d’au moins 300 m.
-3 ...52
-4 Le pilote doit s’assurer, par deux appels radio consécutifs sur la fréquence prévue à
+3 …55
+4 …56
 
-cet effet, qu’aucun autre planeur n’effectue un vol aux instruments à proximité, ou
-qu’une distance verticale d’au moins 500 m le sépare de cet autre planeur. Une
-écoute permanente doit être maintenue durant le vol; le pilote doit annoncer, par
-deux appels radio consécutifs, qu’il quitte le nuage.
-Art. 4253
+Art. 4257
 
 Zones de vol à voile
 
-1 Les zones de vol à voile sont fixées dans l’AIP.
+1 Les zones de vol à voile sont fixées dans l’AIP et publiées en tant que zones ré-
+
+glementées. 58
 2 A l’intérieur de ces zones de vol à voile, dans l’espace aérien de la classe E, les
 
 planeurs doivent, en dérogation à l’art. 38, rester à au moins 50 m au-dessous des
 nuages et, latéralement, à au moins 100 m de ceux-ci.
+
+53
+54
+55
+56
+57
+58
+
+24
+
+Nouvelle teneur selon le ch. I de l'O du DETEC du 14 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1153).
+Introduit par le ch. I de l'O du DETEC du 14 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1153).
+Abrogé par le ch. I de l’O du DETEC du 3 fév. 1992 (RO 1992 548).
+Abrogé par le ch. I de l'O du DETEC du 14 mars 2011, avec effet au 1er avril 2011
+(RO 2011 1153).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
+1er déc. 2006 (RO 2006 4279).
+Nouvelle teneur selon le ch. I de l'O du DETEC du 14 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1153).
+
+Règles de l’air applicables aux aéronefs
+
+748.121.11
+
+3 Les vols IFR ne sont pas admis à l’intérieur des zones de vol à voile. 59
+
 Art. 43
 
 Vols VFR pendant la nuit
@@ -1922,24 +1962,8 @@ Vols VFR pendant la nuit
 
 d’aérodromes équipés et autorisés à cet effet. L’office peut dans des cas particuliers
 et aux conditions figurant à l’al. 2 accorder des exceptions à cette restriction. Cette
-51
-52
-53
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 3 fév. 1992, en vigueur depuis
-le 2 avril 1992 (RO 1992 548).
-Abrogé par le ch. I de l’O du DETEC du 3 fév. 1992 (RO 1992 548).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
-1er déc. 2006 (RO 2006 4279).
-
-Règles de l’air applicables aux aéronefs
-
-748.121.11
-
 dernière n’est pas applicable aux vols de recherches, de sauvetage, de police,
-d’instruction ou de transport urgent, effectués par hélicoptère, ainsi qu’aux ascensions en ballon.54
+d’instruction ou de transport urgent, effectués par hélicoptère, ainsi qu’aux ascensions en ballon.60
 2 Pour les vols de nuit, la visibilité en vol doit être d’au moins 8 km, la distance horizontale par rapport aux nuages d’au moins 1,5 km et la distance verticale par rapport
 aux nuages d’au moins 300 m. Les vols de recherches, de sauvetage ou de transport
 urgent, effectués par hélicoptère, peuvent déroger à ces conditions.
@@ -1954,7 +1978,7 @@ Hauteurs minimales de vol
 Art. 44
 1 En vol VFR, les hauteurs minimales suivantes doivent être respectées:
 
-a.55 au moins 300 m au-dessus des zones à forte densité des localités et au-dessus
+a.61 au moins 300 m au-dessus des zones à forte densité des localités et au-dessus
 des lieux où se déroulent de grandes manifestations;
 b.
 
@@ -1963,6 +1987,11 @@ ailleurs, au moins 150 m au-dessus du sol ou de l’eau.
 2 Dans la mesure où ils sont nécessaires, les vols au-dessous des hauteurs minimales
 
 ne sont autorisés que:
+
+59
+60
+61
+
 a.
 
 au cours de vols de recherches, de sauvetage ou de police;
@@ -1976,6 +2005,18 @@ c.
 en dehors des régions fortement peuplées, dans le cadre d’exercices
 d’atterrissage d’urgence en avion, à condition qu’un instructeur ou un pilote
 autorisé à diriger une initiation soit présent à bord;
+
+Introduit par le ch. I de l'O du DETEC du 14 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1153).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
+1er déc. 2006 (RO 2006 4279).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 28 fév. 2008 (RO 2008 639).
+
+25
+
+748.121.11
+
+Aviation
 
 d.
 
@@ -1996,18 +2037,6 @@ avec une autorisation spéciale de l’office.
 
 sol; un écartement latéral de sécurité suffisant doit être maintenu par rapport à la
 pente.
-54
-55
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
-1er déc. 2006 (RO 2006 4279).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 28 fév. 2008 (RO 2008 639).
-
-25
-
-748.121.11
-
-Aviation
 
 Section 3
 
@@ -2022,7 +2051,7 @@ Calage altimétrique
 d’une zone de contrôle, le niveau sera exprimé:
 a.
 
-en niveaux de vol (calage altimétrique standard: 1013,2 hPa56, si l’aéronef se
+en niveaux de vol (calage altimétrique standard: 1013,2 hPa62, si l’aéronef se
 trouve au niveau de transition ou au-dessus, ou s’il traverse la couche de
 transition en montant;
 
@@ -2044,20 +2073,35 @@ en altitude pour les vols effectués jusqu’à 900 m au-dessus du sol.
 
 3 Pour les vols en planeur et les ascensions en ballon libre, le niveau de vol sera
 
-exprimé exclusivement en altitude.57
+exprimé exclusivement en altitude.63
 Art. 46
 
 Niveaux de croisière
 
 1 La phase de croisière horizontale d’un vol VFR à une hauteur de plus de 900 m au-
 
-dessus du sol ou de l’eau sera effectuée à l’un des niveaux de vol indiqués dans l’appendice 5.58
+dessus du sol ou de l’eau sera effectuée à l’un des niveaux de vol indiqués dans l’appendice 5.64
 2 Des
 
 autorisations ATC différentes ou des procédures dérogatoires fixées par
 l’office sont réservées.
 
+62
+63
+64
+
+26
+
+Nouvelle abréviation selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 mars 1993 (RO 1993 1377).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 3 fév. 1992, en vigueur depuis le
+2 avril 1992 (RO 1992 548).
+
+Règles de l’air applicables aux aéronefs
+
 Section 4
+
+748.121.11
 
 Restriction des vols VFR
 
@@ -2069,28 +2113,13 @@ l’espace aérien contrôlé. Il publie ces zones de restriction dans l’AIP�
 l’autorisation de l’office ou de l’organe compétent du contrôle de la circulation
 aérienne.
 
-56
-57
-58
-
-26
-
-Nouvelle abréviation selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 mars 1993 (RO 1993 1377).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 3 fév. 1992, en vigueur depuis le
-2 avril 1992 (RO 1992 548).
-
-Règles de l’air applicables aux aéronefs
-
 Chapitre 5
 Section 1
-
-748.121.11
 
 Règles de vol aux instruments (IFR)
 Equipement
 
-Art. 4859
+Art. 4865
 Pour les vols IFR, les aéronefs doivent être équipés des feux réglementaires prescrits
 à l’appendice 4 ainsi que d’instruments et d’appareils de navigation appropriés et
 adaptés à la route à suivre.
@@ -2109,11 +2138,25 @@ au-dessus des régions montagneuses de plus de 3050 m/mer: au moins
 600 m au-dessus de l’obstacle le plus élevé situé dans un rayon de 8 km
 autour de la position estimée de l’aéronef;
 
-b.60 ailleurs: au moins 300 m au-dessus de l’obstacle le plus élevé situé dans un
+b.66 ailleurs: au moins 300 m au-dessus de l’obstacle le plus élevé situé dans un
 rayon de 9,3 km autour de la position estimée de l’aéronef.
 2 En déterminant la position estimée de l’aéronef, il y a lieu de tenir compte de la
 
 précision des moyens de navigation utilisés au sol et à bord de l’aéronef sur le tronçon considéré de la route suivie.
+
+65
+66
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 3 fév. 1992, en vigueur depuis
+le 2 avril 1992 (RO 1992 548).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
+1er déc. 2006 (RO 2006 4279).
+
+27
+
+748.121.11
+
+Aviation
 
 Section 3
 
@@ -2128,7 +2171,7 @@ Calage altimétrique
 d’une zone de contrôle, le niveau sera exprimé:
 a.
 
-en niveaux de vol (calage altimétrique standard: 1013,2 hPa61, si l’aéronef se
+en niveaux de vol (calage altimétrique standard: 1013,2 hPa67, si l’aéronef se
 trouve au niveau de transition ou au-dessus, ou s’il traverse la couche de
 transition en montant;
 
@@ -2140,28 +2183,13 @@ ou au-dessous, ou s’il traverse la couche de transition en descendant.
 2 En dehors d’une région de contrôle terminale ou d’une zone de contrôle, le niveau
 
 sera exprimé en niveaux de vol.
-59
-60
-61
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 3 fév. 1992, en vigueur depuis
-le 2 avril 1992 (RO 1992 548).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 25 oct. 2006, en vigueur depuis le
-1er déc. 2006 (RO 2006 4279).
-Nouvelle abréviation selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
-
-27
-
-748.121.11
 Art. 51
-
-Aviation
 
 Niveaux de croisière
 
 1 La phase de croisière horizontale d’un vol IFR sera effectuée à l’un des niveaux de
 
-vol indiqués dans l’appendice 5.62
+vol indiqués dans l’appendice 5.68
 2 Des autorisations ATC différentes ou d’autres indications figurant dans les Publi-
 
 cations d’information aéronautique sont réservées.
@@ -2179,10 +2207,29 @@ lui communiquer les modifications à apporter au plan de vol en vigueur.
 
 suivi selon les règles de vol à vue pendant un certain temps.
 
-Section 4a63 Publications
+Section 4a69 Publications
 Art. 52a
-1 Les prescriptions de l’annexe 2 OACI64 mentionnées dans la présente ordonnance
+1 Les prescriptions de l’annexe 2 OACI70 mentionnées dans la présente ordonnance
 sont publiées dans l’AIP.
+
+67
+68
+69
+70
+
+28
+
+Nouvelle abréviation selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 3 fév. 1992, en vigueur depuis
+le 2 avril 1992 (RO 1992 548).
+Introduite par le ch. I de 1 O du DETEC du 3 fév. 1992, en vigueur depuis le 2 avril 1992
+(RO 1992 548).
+RS 0.748.0
+
+Règles de l’air applicables aux aéronefs
+
+748.121.11
+
 2 L’AIP peut être consulté ou commandé à l’office.
 
 Chapitre 6
@@ -2194,38 +2241,70 @@ Art. 53
 Abrogation du droit en vigueur
 
 L’ordonnance du Département fédéral des transports et communications et de
-l’énergie du 3 décembre 197165 concernant les règles de l’air applicables aux aéronefs est abrogée.
+l’énergie du 3 décembre 197171 concernant les règles de l’air applicables aux aéronefs est abrogée.
 Art. 54
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 1981.
 
-62
-63
-64
-65
+71
 
-28
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 3 fév. 1992, en vigueur depuis
-le 2 avril 1992 (RO 1992 548).
-Introduite par le ch. I de 1 O du DETEC du 3 fév. 1992, en vigueur depuis le 2 avril 1992
-(RO 1992 548).
-RS 0.748.0
 [(RO 1972 528, 1973 1912, 1976 1927 art. 24, 1978 1664]
 
 29
 
-66
+748.121.11
 
-E
+Aviation
 
-D
+Appendice 172
+
+Classification des espaces aériens ATS
+Classe
+
+Type de vol
+
+Séparation assurée
+
+Services assurés
+
+A
+B
+
+IFR
+IFR
+VFR
+IFR
+
+A tous les aéronefs
+A tous les aéronefs
+
+ATC
+ATC
+ATC
+
+VFR
+
+IFR/IFR
+IFR/VFR
+VFR/IFR
+
+IFR
+
+IFR/IFR
+
+VFR
 
 Néant
 
+IFR
+
+IFR/IFR
+
 VFR
+
+Néant
 
 – ATC pour séparation VFR/IFR
 – Information de circulation VFR/VFR
@@ -2242,219 +2321,176 @@ circulation sur vols VFR
 Autant que possible, information
 de circulation
 
-ATC
+C
 
-ATC
-ATC
+D
 
-Services assurés
+E
 
-250 kt IAS MAX au-dessous
-de 3050 m (10 000 ft)
-250 kt IAS MAX au-dessous
-de 3050 m (10 000 ft)
+72
 
-250 kt IAS MAX au-dessous
-de 3050 m (10 000 ft)
-
-250 kt IAS MAX au-dessous
-de 3050 m (10 000 ft)
-
-250 kt IAS MAX au-dessous
-de 3050 m (10 000 ft)
-
-–
+30
 
 Limitation de vitesse
 
-non
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-oui
-
 Radiocommunications
 obligatoires
-
-non
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-
-oui
-oui
 
 Autorisation
 ATC
 requise
 
-Appendice 166
+oui
+oui
 
-748.121.11
+oui
+oui
+
+–
+
+oui
+
+oui
+
+250 kt IAS MAX au-dessous
+de 3050 m (10 000 ft)
+
+oui
+
+oui
+
+250 kt IAS MAX au-dessous
+de 3050 m (10 000 ft)
+
+oui
+
+oui
+
+250 kt IAS MAX au-dessous
+de 3050 m (10 000 ft)
+
+oui
+
+oui
+
+250 kt IAS MAX au-dessous
+de 3050 m (10 000 ft)
+250 kt IAS MAX au-dessous
+de 3050 m (10 000 ft)
+
+oui
+
+oui
+
+non
+
+non
 
 Nouvelle teneur selon le ch. II l de l’O du DETEC du 3 fév. 1992 (RO 1992 548). Mis à jour selon le ch. II de l’O du DETEC du 25 oct. 2006, en vigueur
 depuis le 1er déc. 2006 (RO 2006 4279).
 
-IFR/IFR
-
-Néant
-
-VFR
-
-IFR
-
-IFR/IFR
-
-IFR/IFR
-IFR/VFR
-VFR/IFR
-
-A tous les aéronefs
-A tous les aéronefs
-
-Séparation assurée
-
-IFR
-
-VFR
-
-IFR
-IFR
-VFR
-IFR
-
-A
-B
-
-C
-
-Type de vol
-
-Classe
-
-Classification des espaces aériens ATS
+748.121.11
 
 Règles de l’air applicables aux aéronefs
 
-30
+Classe
 
-Néant
+Type de vol
 
-Néant
+Séparation assurée
+
+Services assurés
+
+Limitation de vitesse
+
+Radiocommunications
+obligatoires
+
+Autorisation
+ATC
+requise
+
+F
 
 IFR
-
-VFR
-
-Néant
-
-VFR
-
-G
 
 IFR/IFR
 autant que possible
 
-IFR
+250 kt IAS MAX
 
-F
+oui
 
-Séparation assurée
+non
 
-Type de vol
+VFR
 
-Classe
-
-Aviation
-
-Service d’information de vol
-
-Service d’information de vol
+Néant
 
 – Service consultatif de la
 circulation aérienne
 – Service d’information de vol
 Service d’information de vol
 
-Services assurés
-
-250 kt IAS MAX au-dessous
-de 3050 m (10 000 ft)
-250 kt IAS MAX au-dessous
-de 3050 m (10 000 ft)
-250 kt IAS MAX au-dessous
-de 3050 m (10 000 ft)
-
-250 kt IAS MAX
-
-Limitation de vitesse
+non
 
 non
+
+IFR
+
+Néant
+
+Service d’information de vol
 
 oui
 
 non
 
-oui
+VFR
 
-Radiocommunications
-obligatoires
+Néant
+
+Service d’information de vol
+
+250 kt IAS MAX au-dessous
+de 3050 m (10 000 ft)
+250 kt IAS MAX au-dessous
+de 3050 m (10 000 ft)
+250 kt IAS MAX au-dessous
+de 3050 m (10 000 ft)
 
 non
 
 non
 
-non
-
-non
-
-Autorisation
-ATC
-requise
-
-748.121.11
+G
 
 31
 
-67
-68
+748.121.11
 
+Aviation
+
+Appendice 273
+
+Utilisation des classes d’espace aérien en Suisse
+Classes
+
+A
+B
+C
+
+D
+E
 F
 G
 
-E
+73
+74
 
-conformément à la carte aéronautique 1:500 000
-et à l’AIP
+32
 
-conformément à la carte aéronautique 1:500 000
-et à l’AIP
-conformément à la carte aéronautique 1:500 000
-et à l’AIP
-
-conformément à la carte aéronautique 1:500 000
-et à l’AIP68
-
-Utilisation complémentaire
-
-Nouvelle teneur selon le ch. II de l’O du DETEC du 28 fév. 2008 (RO 2008 639).
-Ces publications peuvent être consultées ou demandées à l’Office fédéral de l’aviation civile, 3003 Berne.
+Principaux domaines d’utilisation
 
 N’est pas utilisée en Suisse
 N’est pas utilisée en Suisse
@@ -2475,73 +2511,70 @@ MIL FL 150 jusqu’au FL 195
 N’est pas utilisée en Suisse
 – Sol jusqu’à 600 m AGL
 
-A
-B
-C
-
-D
-
-Principaux domaines d’utilisation
-
-Classes
-
-Utilisation des classes d’espace aérien en Suisse
-
-Règles de l’air applicables aux aéronefs
+Utilisation complémentaire
 
 Equipement
-
-oui
-
-oui
+Transpondeur A/C
+pour aéronefs à moteur
 
 RadioVHF
 
-non
+conformément à la carte aéronautique 1:500 000
+et à l’AIP74
 
-non
+oui
 
-VFR oui: au-dessus de VFR
-7000 ft AMSL code
-non
-7000 enclenché
+oui
+
+conformément à la carte aéronautique 1:500 000
+et à l’AIP
+conformément à la carte aéronautique 1:500 000
+et à l’AIP
 
 oui, hors CTR
 
 oui
 
-Transpondeur A/C
-pour aéronefs à moteur
+conformément à la carte aéronautique 1:500 000
+et à l’AIP
 
-Appendice 267
+non
+
+Nouvelle teneur selon le ch. II de l’O du DETEC du 28 fév. 2008 (RO 2008 639).
+Ces publications peuvent être consultées ou demandées à l’Office fédéral de l’aviation civile, 3003 Berne.
+
+VFR oui: au-dessus de VFR
+7000 ft AMSL code
+non
+7000 enclenché
+non
+
+Règles de l’air applicables aux aéronefs
 
 748.121.11
+Appendice 2a75
+
+75
+
+Introduit par le ch. I de II 1 de l’O du DETEC du 3 fév. 1992 (RO 1992 548). Abrogé par
+le ch. III de l’O du DETEC du 21 fév. 2001 (RO 2001 511).
+
+33
 
 748.121.11
 
 Aviation
 
-Appendice 2a69
-
-69
-
-32
-
-Introduit par le ch. I de II 1 de l’O du DETEC du 3 fév. 1992 (RO 1992 548). Abrogé par
-le ch. III de l’O du DETEC du 21 fév. 2001 (RO 2001 511).
-
-Règles de l’air applicables aux aéronefs
-
-748.121.11
-Appendice 370
+Appendice 376
 (art. 12)
 
 Sauts en parachute en dehors des aérodromes
 1
 
 Principe
-Les sauts en parachute ne doivent pas être effectués d’une façon imprudente
-ou négligente pouvant mettre en danger la vie ou les biens de tiers.
+
+Les sauts en parachute ne doivent pas être effectués d’une façon imprudente ou
+négligente pouvant mettre en danger la vie ou les biens de tiers.
 
 2
 
@@ -2576,18 +2609,18 @@ Les sauts doivent avoir lieu sous la surveillance directe d’un chef responsabl
 Les sauts ne peuvent commencer qu’après qu’un observateur au sol a confirmé par radio ou au moyen de signaux qu’aucun aéronef ne se trouve dans
 l’espace aérien utilisé.
 
-70
+76
+
+34
 
 Mis à jour selon le ch. II al. 1 de l’O du DETEC du 11 nov. 1985, en vigueur depuis le
 1er janv. 1986 (RO 1985 1908).
 
-33
-
 748.121.11
 
-Aviation
+Règles de l’air applicables aux aéronefs
 
-Appendice 471
+Appendice 477
 (art. 18 et 23)
 
 Feux réglementaires des aéronefs
@@ -2603,11 +2636,11 @@ Feux de position
 111
 
 Les feux de position doivent être conformes au manuel technique de
-l’OACI72, doc 9051, 3e partie, section 7, chapitre premier.
+l’OACI78, doc 9051, 3e partie, section 7, chapitre premier.
 
 112
 
-...
+…
 
 12
 
@@ -2638,23 +2671,23 @@ Feux réglementaires des hydravions à flot
 
 31
 
-71
-72
-
-34
-
 L’office détermine dans chaque cas particulier les feux supplémentaires dont
 les hydravions doivent être équipés lorsqu’ils se trouvent sur l’eau.
+
+77
+78
 
 Mis à jour selon le ch. I de l’O du DETEC du 10 avril 1989 (RO 1989 560) et le ch. II 1
 de l’O du DETEC du 3 fév. 1992, en vigueur depuis le 2 avril 1992 (RO 1992 548).
 RS 0.748.0
 
+35
+
 748.121.11
 
-Règles de l’air applicables aux aéronefs
+Aviation
 
-Appendice 573
+Appendice 579
 (art. 46 et 51)
 
 Niveaux de croisière
@@ -2734,12 +2767,19 @@ Pieds
 49 000
 usw.
 
+–
+–
+
 Mètres
+
+Pieds
 
 –
 –
+
 –
 –
+
 35 1 050
 55 1 700
 75 2 300
@@ -2761,10 +2801,6 @@ Mètres
 500 15 250
 usw. usw.
 
-Pieds
-
-–
-–
 3 500
 5 500
 7 500
@@ -2836,12 +2872,19 @@ Pieds
 51 000
 usw.
 
+–
+–
+
 Mètres
+
+Pieds
 
 –
 –
+
 –
 –
+
 45 1 350
 65 2 000
 85 2 600
@@ -2863,10 +2906,6 @@ Mètres
 520 15 850
 usw. usw.
 
-Pieds
-
-–
-–
 4 500
 6 500
 8 500
@@ -2896,15 +2935,9 @@ sont déterminées par un système de lignes parallèles au méridien de Greenwi
 en canevas à une carte en projection stéréographique polaire dans laquelle le méridien de
 Greenwich orienté vers le pôle nord est utilisé comme référence nord.
 
-73
+79
 
-Anciennement appendice 7. Les anciens appendices 5 et 6 ont été abrogés par le ch. II 1
-de l’O du DETEC du 3 fév. 1992 (RO 1992 548).
-
-35
-
-748.121.11
+Anciennement app. 7. Les anciens app. 5 et 6 ont été abrogés par le ch. II 1 de l’O du
+DETEC du 3 fév. 1992 (RO 1992 548).
 
 36
-
-Aviation

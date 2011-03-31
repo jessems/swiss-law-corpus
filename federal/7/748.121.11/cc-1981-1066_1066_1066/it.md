@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066"
 title: "Ordinanza del DATEC del 4 maggio 1981 concernente le norme di circolazione per aeromobili (ONCA)"
 short: "ONCA"
 lang: "it"
-version: "2008-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20080313/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20080313-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1066_1066_1066/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1066_1066_1066-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,13 @@ per aeromobili
 748.121.11
 
 (ONCA)1
-del 4 maggio 1981 (Stato 13 marzo 2008)
+del 4 maggio 1981 (Stato 1° aprile 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni2;
-visto l’articolo 77 dell’ordinanza del 14 novembre 19733 sulla navigazione aerea,
-ordina:
+delle comunicazioni (DATEC),
+visto l’articolo 75 dell’ordinanza del 14 novembre 19732 sulla navigazione aerea
+(ONA),
+ordina:3
 
 Capitolo 1: Definizioni
 Art. 14
@@ -54,21 +55,25 @@ controllo della circolazione aerea è garantito a beneficio
 della circolazione d’aerodromo, ma non implica
 necessariamente l’esistenza di una zona di controllo.
 
+Aerodromo
+
+Aerodromo indicato nel piano di volo verso il quale si
+
 RU 1981 1066
 1
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
 (RU 2006 4279).
 2
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
-3
 RS 748.01
+3
+Nuovo testo dell’ingr. giusta il n. I dell’O del DATEC del 14 mar. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1153).
 4
 Aggiornato giusta il n. I delle O del DATEC del 10 apr. 1989 (RU 1989 560),
-del 3 feb. 1992 (RU 1992 548), l’art. 22 n. 1 dell’O del DATEC del 24 nov. 1994 sulle
-categorie speciali di automobili (RS 748.941), il n. I dell’O del DATEC
-dell’11 mar. 1997 (RU 1997 905) ed del 25 ott. 2006, in vigore dal 1° dic. 2006
-(RU 2006 4279).
+del 3 feb. 1992 (RU 1992 548), l’art. 22 n. 1 dell’O del DATEC del 24 nov. 1994
+sulle categorie speciali di automobili (RU 1994 3076), il n. I delle O del DATEC
+dell’11 mar. 1997 (RU 1997 905), del 25 ott. 2006 (RU 2006 4279) e del 14 mar. 2011,
+in vigore dal 1° apr. 2011 (RU 2011 1153).
 
 1
 
@@ -76,11 +81,9 @@ dell’11 mar. 1997 (RU 1997 905) ed del 25 ott. 2006, in vigore dal 1° dic. 20
 
 Aviazione
 
-Aerodromo
 di dirottamento
 (alternate aerodrome)
 
-Aerodromo indicato nel piano di volo verso il quale si
 potrà procedere quando divenga sconsigliabile
 l’atterraggio sull’aerodromo di destinazione.
 
@@ -97,8 +100,8 @@ Piano di volo trasmesso durante il volo.
 
 AIP
 
-Abbreviazione che designa la Pubblicazione
-d’informazioni aeronautiche.
+Manuale d’informazione aeronautica (Aeronautical
+Information Publication)5
 
 Aliante
 (glider)
@@ -169,19 +172,26 @@ all’imbarco e allo sbarco dei viaggiatori, al carico e allo
 scarico delle merci, al rifornimento in carburante, allo
 stazionamento e alla manutenzione degli aeromobili.
 
-2
-
-Norme di circolazione per aeromobili
-
-748.121.11
-
 Arrivo stimato
 del volo
-(estimated time
-of arrival)
 
 Per voli IFR, ora per la quale è previsto l’arrivo
 dell’aeromobile, sulla verticale del punto designato,
+
+5
+
+2
+
+L’AIP può essere ottenuto contro pagamento presso Skyguide
+(www.skyguide.ch/de/AIMServices/Shop).
+
+Norme di circolazione per aeromobili. O del DATEC
+
+748.121.11
+
+(estimated time
+of arrival)
+
 definito in riferimento a aiuti alla navigazione, a partire
 dal quale è prevista l’applicazione di una procedura
 d’avvicinamento strumentale oppure, se l’aerodromo non
@@ -258,19 +268,18 @@ comprendente, nel caso di elicotteri, i voli stazionari in
 vicinanza del suolo (spostamenti rasoterra utilizzando
 l’effetto suolo).
 
+Comandante
+dell’aeromobile
+
+Pilota responsabile del pilotaggio e della sicurezza
+dell’aeromobile durante il tempo di volo.
 3
 
 748.121.11
 
-Comandante
-dell’aeromobile
-(PIC; pilot-in-command)
-
 Aviazione
 
-Pilota responsabile del pilotaggio e della sicurezza
-dell’aeromobile durante il tempo di volo.
-
+(PIC; pilot-in-command)
 Condizioni meteorologiche Condizioni meteorologiche espresse in funzione della
 di volo a vista (visual
 visibilità, della distanza rispetto alle nubi e della base
@@ -345,16 +354,16 @@ Imbarco
 
 Vedi: Area di traffico.
 
-4
-
-Norme di circolazione per aeromobili
-
-748.121.11
-
 IMC
 
 Abbreviazione per designare le condizioni
 meteorologiche di volo strumentale.
+
+4
+
+Norme di circolazione per aeromobili. O del DATEC
+
+748.121.11
 
 Informazione
 sul traffico
@@ -451,19 +460,19 @@ della circolazione aerea
 Termine generico che designa, secondo il caso, un centro
 di controllo regionale, un ufficio di controllo
 d’avvicinamento o una torre di controllo d’aerodromo.
-5
-
-748.121.11
-
-Aviazione
 
 Piano di volo
 (PLN; flight plan)
 
 Insieme di informazioni specifiche concernenti un volo
 previsto o una parte di esso, trasmesse agli organi dei
-servizi della circolazione area.
+5
 
+748.121.11
+
+Aviazione
+
+servizi della circolazione area.
 Piano di volo trasmesso
 (FPL; filed flight plan)
 
@@ -509,11 +518,11 @@ Direzione verso la quale è puntato l’asse longitudinale di
 un aeromobile, espressa generalmente in gradi riferiti al
 nord (vero, magnetico, bussola o reticolato).
 
-Pubblicazione di uno Stato o su incarico di quest’ultimo,
 Pubblicazione
+Pubblicazione di uno Stato o su incarico di quest’ultimo,
 d’informazioni aeronauti- contenente informazioni aeronautiche di carattere
-duraturo ed essenziali per la navigazione aerea.
 che (AIP; aeronautical
+duraturo ed essenziali per la navigazione aerea.
 information
 publication)
 Punto di riporto
@@ -547,19 +556,19 @@ Spazio aereo di determinate dimensioni all’interno del
 quale sono assicurati il servizio d’informazione di volo e
 il servizio d’allarme.
 
-6
-
-748.121.11
-
-Norme di circolazione per aeromobili
-
 Rotta (TR; track)
 
 Proiezione sulla superficie terrestre della traiettoria di un
 aeromobile il cui senso in un punto qualsiasi è
+
+6
+
+Norme di circolazione per aeromobili. O del DATEC
+
+748.121.11
+
 generalmente espresso in gradi rispetto al nord
 (vero, magnetico o reticolato).
-
 Rotta ATS
 (ATS route)
 
@@ -638,19 +647,20 @@ aerea per i voli IFR e VFR, secondo la classificazione
 degli spazi aerei. Termine generico che designa gli spazi
 aerei delle classi da A a E (allegato 1).
 
+Spazi aerei dei servizi
+della circolazione aerea
+
+Spazi aerei di dimensioni definite, designati da una
+lettera dell’alfabeto (classi A-G), all’interno dei quali
 7
 
 748.121.11
 
 Aviazione
 
-Spazi aerei dei servizi
-della circolazione aerea
 (air traffic services
 airspaces)
 
-Spazi aerei di dimensioni definite, designati da una
-lettera dell’alfabeto (classi A-G), all’interno dei quali
 sono autorizzati tipi precisi di volo, per i quali vengono
 forniti servizi della circolazione aerea e per i quali
 valgono determinate norme d’esercizio (allegato 1).
@@ -730,17 +740,17 @@ la quale si può vedere e identificare, di giorno, oggetti
 appariscenti non illuminati e, di notte, oggetti
 appariscenti illuminati.
 
-8
-
-Norme di circolazione per aeromobili
-
-748.121.11
-
 Visibilità al suolo
 (ground visibility)
 
 Visibilità su un aerodromo, segnalata da un osservatore
 qualificato.
+
+8
+
+Norme di circolazione per aeromobili. O del DATEC
+
+748.121.11
 
 Visibilità in volo
 (flight visibility)
@@ -852,8 +862,8 @@ imperativamente applicate le norme di uno Stato in cui si trovano o che sorvolan
 3 Il Comando delle Forze aeree emana prescrizioni speciali per l’aviazione militare,
 
 d’intesa con l’Ufficio federale dell’aviazione civile (qui di seguito Ufficio) e nei
-limiti dell’articolo 107 della legge federale del 21 dicembre 19485 sulla navigazione
-aerea.6
+limiti dell’articolo 107 della legge federale del 21 dicembre 19486 sulla navigazione
+aerea.7
 Art. 3
 
 Casi speciali
@@ -866,11 +876,11 @@ velivoli, quelli invece con motore fermo alle disposizioni applicabili agli alia
 in caso d’emergenza.
 3 Le disposizioni relative agli alianti si applicano per analogia agli alianti da pendio,
 
-su riserva delle deroghe stabilite dall’ordinanza del 24 novembre 19947 sulle categorie speciali di aeromobili.8
+su riserva delle deroghe stabilite dall’ordinanza del 24 novembre 19948 sulle categorie speciali di aeromobili.9
 4 L’ordinanza del 24 novembre 1994 sulle categorie speciali di aeromobili si applica
 
 ai cervi volanti, ai paracadute ascensionali, ai palloni frenati e agli aeromobili senza
-occupanti.9
+occupanti.10
 Art. 4
 
 Norme applicabili
@@ -891,27 +901,27 @@ le norme di volo strumentale (IFR; cap 5).
 se esistono condizioni meteorologiche di volo a vista (VMC). Questo può, per
 determinati voli, essere prescritto dall’Ufficio.
 
-5
 6
 7
 8
 9
+10
 
 10
 
 RS 748.0
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
 (RU 2006 4279).
 RS 748.941
 Nuovo testo giusta l’art. 22 n.1 dell’O del DATEC del 24 nov. 1994 sulle categorie
-speciali di aeromobili, in vigore dal 1° gen. 1995 (RS 748.941).
+speciali di aeromobili, in vigore dal 1° gen. 1995 (RU 1994 3076).
 Introdotto dall’art. 13 n. 3 dell’O del DATEC del 14 mar. 1988 sugli alianti da pendio
 (RU 1988 548). Nuovo testo giusta l’art. 22 n. 1 dell’O del DATEC del 24 nov. 1994
-sulle categorie speciali di aeromobili, in vigore dal 1° gen. 1995 (RS 748.941).
+sulle categorie speciali di aeromobili, in vigore dal 1° gen. 1995 (RU 1994 3076).
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
-Art. 4a10
+Art. 4a11
 
 748.121.11
 
@@ -926,7 +936,7 @@ Responsabilità del comandante
 1 Il comandante di un aeromobile, che sieda ai comandi o no, è responsabile che il
 
 suo aeromobile venga pilotato conformemente alle norme di circolazione; può derogarvi quando lo ritiene necessario per ragioni di sicurezza.
-2 Per il resto si applica l’ordinanza del 22 gennaio 196011 su i diritti e i doveri del
+2 Per il resto si applica l’ordinanza del 22 gennaio 196012 su i diritti e i doveri del
 comandante d’aeromobile.
 
 Capitolo 3: Norme generali
@@ -956,11 +966,11 @@ documentazione disponibile a tale scopo.
 deve studiare in particolar modo i più recenti bollettini e le previsioni meteorologiche disponibili. nonché prevedere un piano di dirottamento e una sufficiente riserva
 di carburante nel caso in cui il volo non possa essere portato a termine come previsto.
 
-10
 11
+12
 
-Introdotto dal n. I dell’O del DATEC del 3 feb. 1992 (RU 1992 548). Nuovo testo giuta il
-n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006 (RU 2006 4279).
+Introdotto dal n. I dell’O del DATEC del 3 feb. 1992 (RU 1992 548). Nuovo testo giusta
+il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006 (RU 2006 4279).
 RS 748.225.1
 
 11
@@ -975,7 +985,7 @@ Velocità massima
 1 Salvo autorizzazione dell’Ufficio o del competente organo dei servizi della circo-
 
 lazione aerea, la velocità indicata per i voli effettuati al di sotto del livello di volo
-100 non deve oltrepassare i 460 km/h (250 kt IAS).12
+100 non deve oltrepassare i 460 km/h (250 kt IAS).13
 2 Gli aeromobili che a causa delle loro prestazioni devono volare a una velocità maggiore, dovranno mantenere la velocità minima possibile per ogni configurazione di
 volo; il comandante dovrà informarne il competente organo dei servizi della circolazione aerea.
 
@@ -1002,14 +1012,14 @@ tati.
 
 può autorizzare eccezioni, ma stabilisce le necessarie condizioni,
 nell’interesse della sicurezza.
-Art. 1213
+Art. 1214
 
 Lanci in paracadute
 
 Salvo in caso d’emergenza, i lanci in paracadute potranno essere effettuati unicamente alle condizioni seguenti:
 
-12
 13
+14
 
 12
 
@@ -1033,7 +1043,7 @@ Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 a
 Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
 Art. 13
 
@@ -1075,7 +1085,7 @@ g.
 
 dispacci durante concorsi aerei.
 
-Art. 13a14
+Art. 13a15
 
 Zone regolamentate e zone pericolose
 
@@ -1102,12 +1112,12 @@ Precedenza in generale
 mantenendo immutate prua e velocità. Egli non è tuttavia liberato dalla responsabilità di aver fatto tutto il possibile per evitare una collisione.
 2 Qualora un aeromobile debba cedere la precedenza a un altro, il pilota può passare
 
-al di sopra o al di sotto di quest’ultimo o davanti a lui soltanto rispettando una distanza sufficiente e tenendo conto degli eventuali effetti della turbolenza di scia.15
+al di sopra o al di sotto di quest’ultimo o davanti a lui soltanto rispettando una distanza sufficiente e tenendo conto degli eventuali effetti della turbolenza di scia.16
 3 Se un pilota accerta che un aeromobile è costretto ad atterrare, gli cede la prece-
 
 denza.
-14
 15
+16
 
 Introdotto dal n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
 (RU 2006 4279).
@@ -1126,9 +1136,9 @@ Incontro di aeromobili
 1 Quando due aeromobili circolanti sull’area di movimento si avvicinano di fronte o
 
 quasi ed esiste pericolo di collisione, i due piloti devono fermarsi oppure, per quanto
-possibile deviare a destra.16
+possibile deviare a destra.17
 1bis Quando due aeromobili si avvicinano di fronte o quasi, ed esiste un pericolo di
-collisione, i due piloti devono deviare a destra.17
+collisione, i due piloti devono deviare a destra.18
 2 Quando due aeromobili volano lungo un pendio avvicinandosi di fronte o quasi e
 
 pressoché alla stessa quota, il pilota dell’aeromobile che ha il pendio sulla sinistra,
@@ -1139,7 +1149,7 @@ Incrocio
 
 1 Quando sull’area di movimento o in volo pressappoco alla medesima quota due
 
-aeromobili seguono rotte convergenti, quello che viene da destra ha la precedenza.18
+aeromobili seguono rotte convergenti, quello che viene da destra ha la precedenza.19
 2 Sono tuttavia applicabili le seguenti eccezioni:
 
 a.
@@ -1171,7 +1181,7 @@ aeromobile e il pilota non può vedere le luci di posizione laterali, specificat
 2 L’aeromobile sorpassato ha la precedenza. Quello sorpassante si terrà a debita
 
 distanza dalla via di circolazione o dalla traiettoria di volo dell’aeromobile superato.
-In volo si allontana dalla traiettoria dell’altro deviando verso destra.19
+In volo si allontana dalla traiettoria dell’altro deviando verso destra.20
 3 Il pilota di un aliante che vola lungo un pendio non deve sorpassare un altro aliante
 
 che vola pressappoco alla stessa quota.
@@ -1182,10 +1192,10 @@ Spirali con alianti
 1 Un aliante deve scostarsi a destra dell’altro aliante che sta effettuando delle spirali
 
 in una corrente ascensionale.
-16
 17
 18
 19
+20
 
 14
 
@@ -1195,7 +1205,7 @@ Originario cpv. 1. Nuovo testo giusta il n. I dell’O del DATEC del 10 apr. 198
 Nuovo testo giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
 Nuovo testo giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
 748.121.11
 
@@ -1207,20 +1217,20 @@ deve eseguire le spirali nel medesimo senso di quest’ultimo.
 rali o virate verso il pendio.
 Art. 20
 
-Precedenza al decollo e all’atterraggio20
+Precedenza al decollo e all’atterraggio21
 
 1 Il pilota di un aeromobile circolante sull’area di movimento cede la precedenza
 
-agli aeromobili che decollano o stanno per decollare.21
+agli aeromobili che decollano o stanno per decollare.22
 1bis Il pilota di un aeromobile in volo o che manovra al suolo cede la precedenza agli
 
-aeromobili in fase d’atterraggio o d’avvicinamento finale.22
+aeromobili in fase d’atterraggio o d’avvicinamento finale.23
 2 Se più aeromobili si avvicinano ad un aerodromo per atterrarvi, il pilota che vola
 
 più alto cede la precedenza a quello che vola più basso. Quest’ultimo non deve tuttavia abusare del diritto di precedenza per tagliare la rotta a un aeromobile in avvicinamento finale o per sorpassarlo.
 3 Gli alianti hanno in ogni caso la precedenza su velivoli, elicotteri e dirigibili.
 
-Art. 2123
+Art. 2124
 
 Zona d’informazione di volo (FIZ)
 
@@ -1229,7 +1239,7 @@ Zona d’informazione di volo (FIZ)
 informazioni di volo aeroportuale.
 2 Per il resto, sono valide le regole della classe di spazio aereo in cui si trova la FIZ.
 
-Art. 2224
+Art. 2225
 
 Manovre su un aerodromo o nelle sue vicinanze
 
@@ -1237,11 +1247,11 @@ Manovre su un aerodromo o nelle sue vicinanze
 
 vedendo di entrare nel circuito d’aerodromo deve:
 
-20
 21
 22
 23
 24
+25
 
 a.
 
@@ -1260,7 +1270,7 @@ rumore.
 Nuovo testo giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
 Introdotto dal n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
 Originario cpv. 1.
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
 (RU 2006 4279).
 Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
@@ -1295,7 +1305,7 @@ l’atterraggio e il decollo.
 caso di avarie tecniche.
 4 Il pilota può ridurre l’intensità dei fari anticollisione o spegnerli se impediscono la
 
-sua attività o possono causare disturbi a terzi a terra.25
+sua attività o possono causare disturbi a terzi a terra.26
 Art. 24
 
 Volo strumentale simulato
@@ -1313,36 +1323,36 @@ sull’orizzonte e sui lati, altrimenti quest’ultima deve essere completata co
 quella di un osservatore competente che sia in comunicazione con il pilota di
 sicurezza.
 
-Art. 2526
+Art. 2527
 
 Segnali
 
-Il pilota di un aeromobile che scorge o riceve segnali di cui all’allegato 2 della Convenzione del 7 dicembre 194427 relativa all’aviazione civile internazionale (all. 2
+Il pilota di un aeromobile che scorge o riceve segnali di cui all’allegato 2 della Convenzione del 7 dicembre 194428 relativa all’aviazione civile internazionale (all. 2
 OACI) deve adeguarvisi. Tuttavia le autorizzazioni ATC e le istruzioni degli organi
 del controllo della circolazione aerea hanno la precedenza.
 
-25
 26
 27
+28
 
 16
 
-Introdotto dal n. I dell’O del DATEC del 3 feb. 1992. in vigore dal 2 apr. 1992
+Introdotto dal n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
-Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992. in vigore dal 2 apr. 1992
+Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
 RS 0.748.0
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
-Art. 2628
+Art. 2629
 
 748.121.11
 
 Manovre sull’acqua
 
 Per evitare collisioni, il pilota di un aeromobile che vola sopra l’acqua deve inoltre
-conformarsi alle prescrizioni fissate nell’allegato 2 OACI29.
+conformarsi alle prescrizioni fissate nell’allegato 2 OACI30.
 
 Sezione 3: Piano di volo
 Art. 27
@@ -1368,16 +1378,13 @@ d.
 equipaggiamento di radionavigazione e di comunicazione, e tipo di ripetitore
 («transponder»);
 
-e.30 aerodromo di partenza e ora prevista della partenza;
-f.
-
-...31
-
+e.31 aerodromo di partenza e ora prevista della partenza;
+f.32 ...
 g.
 
 velocità di crociera, livelli di crociera richiesti e rotta prevista;
 
-h.32
+h.33
 
 aerodromo di destinazione e durata presumibile del volo;
 
@@ -1405,21 +1412,21 @@ di ottenere un’autorizzazione ATC per una esigua parte di un volo.
 3 Per
 
 le indicazioni orarie, dev’essere utilizzato il tempo universale coordinato
-(UTC) espresso in 4 cifre con inizio e alla mezzanotte.33 Prima del volo, e se necessario anche durante il medesimo, il pilota deve informarsi dell’ora esatta.
+(UTC) espresso in 4 cifre con inizio e alla mezzanotte.34 Prima del volo, e se necessario anche durante il medesimo, il pilota deve informarsi dell’ora esatta.
 
 4 La rotta seguita durante voli controllati deve corrispondere il più possibile a una
 
 rotta ATS pubblicata o, in mancanza di questa, al percorso più corto tra gli aiuti alla
 navigazione; restano riservate altre autorizzazioni ATC o istruzioni del competente
 organo del controllo della circolazione aerea.
-28
 29
 30
 31
 32
 33
+34
 
-Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992. in vigore dal 2 apr. 1992
+Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
 RS 0.748.0
 Nuovo testo giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
@@ -1436,7 +1443,7 @@ Aviazione
 5 Se impiegato nel piano di volo, il termine aerodromo può designare luoghi diversi
 
 dai medesimi suscettibili di essere agibili da parte di taluni tipi d’aeromobili come
-gli elicotteri e gli aerostati.34
+gli elicotteri e gli aerostati.35
 Art. 28
 
 Obbligo di consegna del piano di volo
@@ -1453,10 +1460,7 @@ b.
 i voli VFR che devono ricorrere al servizio del controllo della circolazione
 aerea (art. 32);
 
-c.
-
-i voli VFR notturni, salvo i voli effettuati nelle vicinanze di un aerodromo;
-
+c.36 ...
 d.
 
 i voli VFR con velivoli o elicotteri oltre il confine nazionale, se l’atterraggio
@@ -1464,10 +1468,10 @@ i voli VFR con velivoli o elicotteri oltre il confine nazionale, se l’atterrag
 estere, l’Ufficio può accordare deroghe all’obbligo di trasmettere un piano di
 volo per voli diretti verso aerodromi esteri vicini al confine.
 
-1bis Un piano di volo può essere consegnato per altri voli VFR per facilitare il compito del servizio di ricerca e salvataggio.35
+1bis Un piano di volo può essere consegnato per altri voli VFR per facilitare il compito del servizio di ricerca e salvataggio.37
 2 Per i voli IFR e i voli VFR notturni, il piano di volo deve essere consegnato almeno 60 minuti prima del decollo; se comunicato durante il volo, deve essere trasmesso
 almeno 10 minuti prima dell’inizio della parte del volo per cui il piano di volo è
-obbligatorio.36 I piani di volo ripetuti devono essere consegnati presso il competente
+obbligatorio.38 I piani di volo ripetuti devono essere consegnati presso il competente
 organo dei servizi della circolazione aerea almeno con due settimane d’anticipo. Per
 i voli verso determinate regioni, l’Ufficio può prescrivere termini più lunghi.
 3 Un piano di volo semplificato che considera soltanto la parte di un volo per cui è
@@ -1487,21 +1491,23 @@ piano di volo giusta l’articolo 28 capoverso 1 lettere a e b, si procede nel m
 seguente:
 a.
 
-34
 35
 36
+37
+38
 
 18
 
 se l’aeromobile si è scostato dalla sua rotta, il pilota ripristina al più presto
 possibile la rotta iniziale;
-
 Introdotto dal n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
+Abrogata dal n. I dell’O del DATEC del 14 mar. 2011, con effeto dal 1° apr. 2011
+(RU 2011 1153).
 Introdotto dal n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 mar. 1997 (RU 1997 905).
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
 748.121.11
 
@@ -1517,7 +1523,7 @@ se si constata che l’ora di sorvolo del prossimo punto di riporto, o l’ora
 d’arrivo all’aerodromo di destinazione differisce di più di tre minuti dall’ora
 prevista, il valore dovrà essere comunicato il più presto possibile al competente organo del controllo della circolazione aerea.
 
-Art. 3037
+Art. 3039
 
 Chiusura del piano di volo
 
@@ -1536,29 +1542,29 @@ decolli previsti vengano annunciati per iscritto.
 deve essere recato a bordo un lasciapassare per voli di distanza, rilasciato
 dall’Ufficio.
 
-Sezione 5: Servizi della sicurezza aerea38
-Art. 3239
+Sezione 5: Servizi della sicurezza aerea40
+Art. 3241
 
 In generale
 
 I servizi della sicurezza aerea che devono essere garantiti per gli spazi aerei destinati
 ai voli VFR e IFR sono fissati nell’allegato 1.
 
-37
-38
 39
+40
+41
 
-Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992. in vigore dal 2 apr. 1992
+Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
-Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992. in vigore dal 2 apr. 1992
+Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
-Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992. in vigore dal 2 apr. 1992
+Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
 
 19
 
 748.121.11
-Art. 32a40
+Art. 32a42
 
 Aviazione
 
@@ -1571,7 +1577,7 @@ a.
 
 voli IFR;
 
-b.41
+b.43
 
 voli VFR negli spazi aerei delle classi B, C e D.
 
@@ -1612,8 +1618,8 @@ Interruzione dei collegamenti radio
 
 bisogna:
 
-40
-41
+42
+43
 
 20
 
@@ -1631,10 +1637,10 @@ annunciare, con il mezzo più rapido, l’arrivo al competente organo del contro
 
 Introdotto dal n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
 (RU 2006 4279).
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
 748.121.11
 
@@ -1664,7 +1670,7 @@ in vigore.
 3 Se l’autorizzazione relativa ai livelli vale soltanto per una parte della rotta, il volo è
 
 mantenuto agli ultimi livelli comunicati e confermati fino ai punti specificati nell’autorizzazione, poi ai livelli di crociera specificati nel piano di volo consegnato.
-4 Il codice A 7600 deve essere inserito sul radar secondario.42
+4 Il codice A 7600 deve essere inserito sul radar secondario.44
 5 Restano riservate le procedure locali speciali recate nelle Pubblicazioni d’informa-
 
 zioni aeronautiche.
@@ -1684,11 +1690,11 @@ Art. 37
 1 Il comandante di un aeromobile intercettato da un altro aeromobile deve immedia-
 
 tamente:
-a.43 seguire le istruzioni dell’aeromobile intercettore conformemente ai segnali e
-procedure fissate nell’allegato 2 OACI44;
-42
-43
+a.45 seguire le istruzioni dell’aeromobile intercettore conformemente ai segnali e
+procedure fissate nell’allegato 2 OACI46;
 44
+45
+46
 
 Nuovo testo giusta il n. I dell’O del DATEC dell’11 mar. 1997 (RU 1997 905).
 Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
@@ -1721,7 +1727,7 @@ traddittorie con quelle date per segnali o per radio dall’intercettore, il pil
 
 Capitolo 4: Norme di volo a vista (VFR)
 Sezione 1: Minimi applicabili
-Art. 3845
+Art. 3847
 
 In generale
 
@@ -1736,8 +1742,8 @@ Visibilità
 *
 **
 
-45
-46
+47
+48
 
 22
 
@@ -1766,7 +1772,7 @@ quota più elevata. elevata.
 fuori delle nubi e
 in vista permanente del suolo e
 dell’acqua
-5 km** .46
+5 km** .48
 
 In Svizzera, lo spazio aereo della classe G si estende dal suolo fino a 600 m AGL; i valori
 minimi corrispondenti sono parimenti applicabili.
@@ -1779,10 +1785,10 @@ ostacoli per evitare collisioni.
 
 Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
 (RU 2006 4279).
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
 748.121.11
 
@@ -1791,7 +1797,7 @@ Norme di circolazione per aeromobili
 quelli prescritti al capoverso 1.
 3 I limiti diurni e notturni sono fissati nell’AIP.
 
-Art. 3947
+Art. 3949
 
 Voli VFR in zone di controllo
 
@@ -1807,7 +1813,7 @@ di trasporto urgente con elicotteri, questa autorizzazione può essere accordata
 se la visibilità al suolo è inferiore a 1,5 km.
 3 I minimi applicabili nello spazio aereo della classe G (art. 38) per quel che con-
 
-cerne la visibilità e le distanze dalle nubi devono essere rispettati in qualsiasi circostanza.48
+cerne la visibilità e le distanze dalle nubi devono essere rispettati in qualsiasi circostanza.50
 Art. 40
 
 Decolli di elicotteri e di palloni con nebbia alta o bassa
@@ -1831,26 +1837,31 @@ Art. 41
 
 Voli strumentali in aliante (voli nelle nubi)
 
-1 I voli strumentali con alianti sono ammessi all’interno delle zone di volo dentro le
+1 I voli strumentali con alianti sono ammessi:
 
-nubi, fissate nell’AIP, e durante le ore ivi indicate. Al di fuori di queste ore, può
-essere effettuato un volo strumentale unicamente se il competente organo del controllo della circolazione aerea ha rilasciato una autorizzazione per lo spazio corrispondente.49
-2 I voli strumentali in aliante sono autorizzati soltanto nei cumuli e nei cumulo-
+a.
 
-nembi, ma mai in coltri nuvolose; le nubi non devono toccare nessun ostacolo circostante e la distanza verticale tra la base della nube e l’ostacolo al suolo più alto
-deve essere di almeno 300 m.
-3 ...50
-47
-48
+conformemente alle procedure fissate nell’AIP; e
+
+b.
+
+all’interno degli spazi aerei fissati nell’AIP. 51
+
+1bis Un volo strumentale può essere effettuato unicamente se il competente organo
+del controllo della circolazione aerea lo ha autorizzato. 52
+
 49
 50
+51
+52
 
 Nuovo testo giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
 Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
 (RU 1992 548).
-Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
-(RU 1992 548).
-Abrogato dal n. I dell’O del DATEC del 3 feb. 1992 (RU 1992 548).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 mar. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1153).
+Introdotto dal n. I dell’O del DATEC del 14 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1153).
 
 23
 
@@ -1858,20 +1869,26 @@ Abrogato dal n. I dell’O del DATEC del 3 feb. 1992 (RU 1992 548).
 
 Aviazione
 
-4 Il pilota deve accertarsi mediante due chiamate radio consecutive sulla frequenza
+2 I voli strumentali in aliante sono autorizzati soltanto nei cumuli e nei cumulo-
 
-prevista a tale scopo che nelle vicinanze non venga effettuato nessun altro volo strumentale o che per questi voli sia garantita una distanza verticale di almeno 500 m.
-Durante il volo deve essere mantenuto l’ascolto permanente; il pilota deve avvertire
-con due chiamate radio consecutive che lascia la nube.
-Art. 4251
+nembi, ma mai in coltri nuvolose; le nubi non devono toccare nessun ostacolo circostante e la distanza verticale tra la base della nube e l’ostacolo al suolo più alto
+deve essere di almeno 300 m.
+3 ...53
+4 ...54
+
+Art. 4255
 
 Zone di volo a vela
 
-1 Le zone di volo a vela sono fissate nell’AIP.
+1 Le zone di volo a vela sono fissate nell’AIP e pubblicate come zone regolamenta-
+
+te.56
 2 All’interno delle zone di volo a vela della classe E, gli alianti devono, in deroga
 
 all’articolo 38, mantenersi almeno 50 m al di sotto delle nubi e lateralmente almeno
 a 100 m da esse.
+3 I voli IFR non sono ammessi all’interno delle zone di volo a vela. 57
+
 Art. 43
 
 Voli VFR notturni
@@ -1881,7 +1898,7 @@ Voli VFR notturni
 di aerodromi equipaggiati e autorizzati a tale scopo. In casi e a condizioni particolari
 secondo il capoverso 2, l’Ufficio può ammettere deroghe a tale restrizione. La
 restrizione non è applicabile ai voli di ricerca, salvataggio, polizia, istruzione e
-trasporto urgente con elicotteri, nonché alle ascensioni in pallone.52
+trasporto urgente con elicotteri, nonché alle ascensioni in pallone.58
 2 Durante i voli notturni la visibilità in volo deve essere di almeno 8 km, la distanza
 
 orizzontale rispetto alle nubi di almeno 1,5 km e quella verticale di almeno 300 m. È
@@ -1894,30 +1911,39 @@ dromo permangono in contatto visivo e se vi è l’autorizzazione del competente
 organo della circolazione aerea, oppure, in mancanza di essa, quella del capo
 dell’aerodromo.
 
+53
+54
+55
+56
+57
+58
+
+24
+
+Abrogato dal n. I dell’O del DATEC del 3 feb. 1992 (RU 1992 548).
+Abrogato dal n. I dell’O del DATEC del 14 mar. 2011, con effeto dal 1° apr. 2011
+(RU 2011 1153).
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+(RU 2006 4279).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1153).
+Introdotto dal n. I dell’O del DATEC del 14 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1153).
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+(RU 2006 4279).
+
+Norme di circolazione per aeromobili. O del DATEC
+
+748.121.11
+
 Sezione 2: Quote minime di volo
 Art. 44
 1 Durante i voli VFR si devono mantenere le seguenti quote minime di volo:
 
-a.53 sopra zone densamente popolate nelle località e sopra manifestazioni pubbliche importanti, almeno 300 m dal suolo;
+a.59 sopra zone densamente popolate nelle località e sopra manifestazioni pubbliche importanti, almeno 300 m dal suolo;
 b.
-51
-52
-53
-
-24
 
 altrove, almeno 150 m dal suolo o dall’acqua.
-
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
-(RU 2006 4279).
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
-(RU 2006 4279).
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
-(RU 2006 4279).
-
-Norme di circolazione per aeromobili
-
-748.121.11
 
 2 Per quanto necessario, è ammessa l’inosservanza delle quote minime di volo:
 
@@ -1961,14 +1987,28 @@ Taratura degli altimetri
 1 Durante i voli VFR all’interno di una regione di controllo terminale o di una zona
 
 di controllo, il livello viene espresso:
+
+59
+60
+
 a.
 
-in livelli di volo (taratura standard degli altimetri: 1013.2 hPa54 se l’aeromobile si trova al livello di transizione o al di sopra, o se in volo ascensionale attraversa lo strato di transizione;
+in livelli di volo (taratura standard degli altimetri: 1013.2 hPa60 se l’aeromobile si trova al livello di transizione o al di sopra, o se in volo ascensionale attraversa lo strato di transizione;
 
 b.
 
 in altitudini (taratura degli altimetri QNH) se l’aeromobile si trova all’altitudine di transizione o al di sotto, o se in volo discensivo attraversa lo strato
 di transizione.
+
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+(RU 2006 4279).
+Nuova abbreviazione giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
+
+25
+
+748.121.11
+
+Aviazione
 
 2 Fuori di una regione di controllo terminale o di una zona di controllo, il livello
 
@@ -1983,26 +2023,14 @@ in altitudini per i voli effettuati fino a 900 m dal suolo.
 
 3 Per i voli in aliante e le ascensioni con palloni liberi, il livello di volo sarà unica-
 
-mente espresso con l’altitudine.55
+mente espresso con l’altitudine.61
 Art. 46
 
 Livelli di crociera
 
 1 La fase di crociera orizzontale di un volo VFR a quote superiori a 900 m dal suolo
 
-o dall’acqua deve essere effettuata a uno dei livelli di volo indicati nell’allegato 5.56
-54
-55
-
-Nuova abbreviazione giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 mar. 1993 (RU 1993 1377).
-
-25
-
-748.121.11
-
-Aviazione
-
+o dall’acqua deve essere effettuata a uno dei livelli di volo indicati nell’allegato 5.62
 2 Restano
 
 riservate le altre autorizzazioni ATC o procedure derogatorie fissate
@@ -2019,9 +2047,25 @@ aerea.
 
 Capitolo 5: Norme di volo strumentale (IFR)
 Sezione 1: Equipaggiamento
-Art. 4857
+Art. 4863
 Per i voli IFR, gli aeromobili devono essere equipaggiati dei fari regolamentari prescritti dall’allegato 4, nonché degli strumenti e apparecchi di navigazione appropriati
 e adatti alla rotta da seguire.
+
+61
+62
+63
+
+26
+
+Nuovo testo giusta il n. I dell’O del DATEC del 30 mar. 1993 (RU 1993 1377).
+Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
+(RU 1992 548).
+Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 1992
+(RU 1992 548).
+
+Norme di circolazione per aeromobili. O del DATEC
+
+748.121.11
 
 Sezione 2: Quote minime di volo
 Art. 49
@@ -2034,26 +2078,8 @@ a.
 sopra regioni montagnose di più di 3050 m sul mare: almeno 600 m sopra
 l’ostacolo più elevato situato in un raggio di 8 km attorno alla posizione stimata dell’aeromobile;
 
-b.58 altrove: almeno 300 m sopra l’ostacolo più elevato situato in un raggio di
+b.64 altrove: almeno 300 m sopra l’ostacolo più elevato situato in un raggio di
 9,3 km attorno alla posizione stimata dell’aeromobile.
-
-56
-57
-58
-
-26
-
-Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992. in vigore dal 2 apr. 1992
-(RU 1992 548).
-Nuovo testo giusta il n. I dell’O del DATEC del 3 feb. 1992. in vigore dal 2 apr. 1992
-(RU 1992 548).
-Nuovo testo giuta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
-(RU 2006 4279).
-
-Norme di circolazione per aeromobili
-
-748.121.11
-
 2 Nella
 
 determinazione della posizione stimata dall’aeromobile, va tenuto conto
@@ -2070,7 +2096,7 @@ Taratura degli altimetri
 controllo, il livello viene espresso:
 a.
 
-in livelli di volo (taratura standard degli altimetri: 1013,2 hPa59 se l’aeromobile si trova al livello di transizione o al di sopra, o se in volo ascensionale attraversa lo strato di transizione;
+in livelli di volo (taratura standard degli altimetri: 1013,2 hPa65 se l’aeromobile si trova al livello di transizione o al di sopra, o se in volo ascensionale attraversa lo strato di transizione;
 
 b.
 
@@ -2085,10 +2111,26 @@ Livelli di crociera
 
 1 La fase di crociera orizzontale di un volo IFR deve essere effettuata a uno dei
 
-livelli di volo indicati nell’allegato 5.60
+livelli di volo indicati nell’allegato 5.66
 2 Restano riservate le altre autorizzazioni ATC o indicazioni recate nelle Pubblica-
 
 zioni d’informazioni aeronautiche.
+
+64
+65
+66
+
+Nuovo testo giusta il n. I dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
+(RU 2006 4279).
+Nuova abbreviazione giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
+Nuovo testo giusta il n. I dell’O del DATEC del 3 Feb. 1992, in vigore dal 2 apr. 1992
+(RU 1992 548).
+
+27
+
+748.121.11
+
+Aviazione
 
 Sezione 4: Passaggio dal volo IFR al volo VFR
 Art. 52
@@ -2100,22 +2142,9 @@ del volo IFR e comunicare le modificazioni da apportare al piano di volo in vigo
 
 continuato per un tempo assai lungo secondo le norme di volo a vista.
 
-59
-60
-
-Nuova abbreviazione giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560).
-Nuovo testo giusta il n. I dell’O del DATEC del 3 Feb. 1992, in vigore dal 2 apr. 1992
-(RU 1992 548).
-
-27
-
-748.121.11
-
-Aviazione
-
-Sezione 4a:61 Pubblicazioni
+Sezione 4a:67 Pubblicazioni
 Art. 52a
-1 Le prescrizioni dell’allegato 2 OACI62 menzionate nella presente ordinanza sono
+1 Le prescrizioni dell’allegato 2 OACI68 menzionate nella presente ordinanza sono
 
 pubblicate nell’AIP.
 2 L’AIP può essere consultato o ottenuto presso l’Ufficio.
@@ -2126,7 +2155,7 @@ Art. 53
 Abrogazione del diritto anteriore
 
 L’ordinanza del Dipartimento federale dei trasporti, delle comunicazioni e delle
-energie del 3 dicembre 197163 concernente le norme di circolazione per aeromobili è
+energie del 3 dicembre 197169 concernente le norme di circolazione per aeromobili è
 abrogata.
 Art. 54
 
@@ -2134,9 +2163,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 1981.
 
-61
-62
-63
+67
+68
+69
 
 28
 
@@ -2145,17 +2174,107 @@ Introdotta dal n. I dell’O del DATEC del 3 feb. 1992, in vigore dal 2 apr. 199
 RS 0.748.0
 [RU 1972 452, 1973 1912, 1976 1927 art. 24, 1978 1664]
 
-29
+748.121.11
 
-65
+Norme di circolazione per aeromobili. O del DATEC
 
-64
+Allegato 170
 
-E
+Classificazione ATS dello spazio aereo secondo OACI71
+Classe
 
-D
+Tipo di volo
+
+Scaglionamento garantito
+
+Servizi garantiti
+
+Limiti di velocità
+
+Radiocomunicazioni
+
+Autorizzazione ATC
+richiesta
+
+A
+B
+
+IFR
+IFR
+VFR
+IFR
+
+ATC
+ATC
+ATC
+ATC
+
+–
+–
+–
+
+sì
+sì
+sì
+sì
+
+sì
+sì
+sì
+sì
+
+VFR
+
+A tutti gli aeromobili
+A tutti gli aeromobili
+A tutti gli aeromobili
+IFR/IFR
+IFR/VFR
+VFR/IFR
+
+250 kt IAS MAX al di sotto
+di 3050 m (10 000 ft)
+
+sì
+
+sì
+
+IFR
+
+IFR/IFR
+
+250 kt MAX IAS al di sotto
+di 3050 m (10 000 ft)
+
+sì
+
+sì
+
+VFR
 
 Nulla
+
+250 kt MAX IAS al di sotto
+di 3050 m (10 000 ft)
+
+sì
+
+sì
+
+IFR
+
+IFR/IFR
+
+no
+
+Nulla
+
+250 kt IAS MAX al di sotto
+di 3050 m (10 000 ft)
+250 kt IAS MAX al di sotto
+di 3050 m (10 000 ft)
+
+no
 
 VFR
 
@@ -2172,294 +2291,200 @@ ATC e, fintanto che è possibile, informazione di circolazione sui voli VFR
 Fintanto che è possibile, informazione
 di circolazione
 
-ATC
-ATC
-ATC
-ATC
-
-Servizi garantiti
-
 no
 
 no
 
-sì
+C
 
-250 kt MAX IAS al di sotto
-di 3050 m (10 000 ft)
-250 kt IAS MAX al di sotto
-di 3050 m (10 000 ft)
-250 kt IAS MAX al di sotto
-di 3050 m (10 000 ft)
+D
 
-sì
+E
 
-sì
+70
+71
 
-sì
-sì
-sì
-sì
-
-Radiocomunicazioni
-
-250 kt MAX IAS al di sotto
-di 3050 m (10 000 ft)
-
-250 kt IAS MAX al di sotto
-di 3050 m (10 000 ft)
-
-–
-–
-–
-
-Limiti di velocità
-
-no
-
-no
-
-sì
-
-sì
-
-sì
-
-sì
-sì
-sì
-sì
-
-Autorizzazione ATC
-richiesta
-
-Allegato 164
-
-748.121.11
+29
 
 Nuovo testo giusta il n. I dell’O del DATEC del 3 Feb. 1992 (RU 1992 548). Aggiornato dal n. II dell’O del DATEC del 25 ott. 2006, in vigore dal 1° dic. 2006
 (RU 2006 4279).
 RS 0.748.0
 
-IFR/IFR
+748.121.11
 
-Nulla
-
-VFR
-
-IFR
-
-IFR/IFR
-
-A tutti gli aeromobili
-A tutti gli aeromobili
-A tutti gli aeromobili
-IFR/IFR
-IFR/VFR
-VFR/IFR
-
-Scaglionamento garantito
-
-IFR
-
-VFR
-
-IFR
-IFR
-VFR
-IFR
-
-A
-B
-
-C
-
-Tipo di volo
+Aviazione
 
 Classe
 
-Classificazione ATS dello spazio aereo secondo OACI65
+Tipo di volo
 
-Norme di circolazione per aeromobili
+Scaglionamento garantito
 
-30
+Servizi garantiti
 
-G
+Limiti di velocità
 
-Nulla
+Radiocomunicazioni
 
-VFR
+Autorizzazione ATC
+richiesta
 
-Nulla
-
-Nulla
+F
 
 IFR
 
+IFR/IFR
+fintanto che è possibile
+
+250 kt IAS MAX al di sotto
+di 3050 m (10 000 ft)
+
+sì
+
+no
+
 VFR
 
-Servizio d’informazione di volo
-
-Servizio d’informazione di volo
+Nulla
 
 Servizio consultivo della circolazione
 aerea
 Servizio d’informazione di volo
 Servizio d’informazione di volo
-250 kt IAS MAX al di sotto
-di 3050 m (10 000 ft)
-250 kt IAS MAX al di sotto
-di 3050 m (10 000 ft)
-250 kt IAS MAX al di sotto
-di 3050 m (10 000 ft)
-
-250 kt IAS MAX al di sotto
-di 3050 m (10 000 ft)
-
-no
-
-sì
-
-no
-
-sì
 
 no
 
 no
-
-no
-
-no
-
-IFR/IFR
-fintanto che è possibile
 
 IFR
 
-Radiocomunicazioni
+Nulla
 
-F
+Servizio d’informazione di volo
 
-Limiti di velocità
+sì
 
-Autorizzazione ATC
-richiesta
+no
 
-Servizi garantiti
+VFR
 
-Tipo di volo
+Nulla
 
-Classe
+Servizio d’informazione di volo
 
-Scaglionamento garantito
+250 kt IAS MAX al di sotto
+di 3050 m (10 000 ft)
+250 kt IAS MAX al di sotto
+di 3050 m (10 000 ft)
+250 kt IAS MAX al di sotto
+di 3050 m (10 000 ft)
+
+no
+
+no
+
+G
+
+30
 
 748.121.11
 
-Aviazione
+Norme di circolazione per aeromobili. O del DATEC
 
-31
+Allegato 272
 
-66
-67
-
-F
-G
-
-E
-
-secondo carta aeronautica 1:500 000 e AIP
-
-secondo carta aeronautica 1:500 000 e AIP
-
-secondo carta aeronautica 1:500 000 e AIP
-
-secondo carta aeronautica 1:500 000 e AIP67
-
-Utilizzazione complementare
-
-Nuovo testo giuta il n. II dell’O del DATEC del 28 feb. 2008 (RU 2008 639).
-Le pubblicazioni sono disponibili e ordinabili presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
-
-Non viene applicata in Svizzera
-Non viene applicata in Svizzera
-– Spazio aereo superiore a FL 195
-– Regioni di controllo terminale con forte traffico IFR
-– Giura-Altipiano FL 100 fino a FL 195
-− Aerovia attraverso le Alpi
-– Alpi: durante le ore di esercizio MIL
-FL 130 fino a FL 195
-fuori dalle ore di esercizio MIL FL150 fino a FL 195
-– Regioni di controllo terminale con traffico IFR
-− Zone di controllo
-– 600 m AGL fino a C
-– Regioni di controllo terminale con poco traffico IFR
-− Giura-Altipiano oltre FL 100
-Non viene applicata in Svizzera
-– Dal suolo fino a 600 m AGL
+Utilizzazione delle classi di spazio aereo in Svizzera
+Classi
 
 A
 B
 C
 
 D
+E
+F
+G
+
+72
+73
+
+31
 
 Principali campi di utilizzazione
 
-Classi
+Non viene applicata in Svizzera
+Non viene applicata in Svizzera
+– Spazio aereo superiore a FL 195
+– Regioni di controllo terminale con forte traffico IFR
+– Giura-Altipiano FL 100 fino a FL 195
+ Aerovia attraverso le Alpi
+– Alpi: durante le ore di esercizio MIL
+FL 130 fino a FL 195
+fuori dalle ore di esercizio MIL FL150 fino a FL 195
+– Regioni di controllo terminale con traffico IFR
+ Zone di controllo
+– 600 m AGL fino a C
+– Regioni di controllo terminale con poco traffico IFR
+ Giura-Altipiano oltre FL 100
+Non viene applicata in Svizzera
+– Dal suolo fino a 600 m AGL
 
-Utilizzazione delle classi di spazio aereo in Svizzera
-
-Norme di circolazione per aeromobili
+Utilizzazione complementare
 
 Equipaggiamento
+Transponder A/C per
+aeromobili a motore
 
-no
+Radio
+VHF
 
-VFR sì: sopra
-7000 ft AMSL
-codice 7000 inserito
+secondo carta aeronautica 1:500 000 e AIP73
+
+sì
+
+sì
+
+secondo carta aeronautica 1:500 000 e AIP
 
 sì, fuori dalla CTR
 
 sì
 
-Transponder A/C per
-aeromobili a motore
+secondo carta aeronautica 1:500 000 e AIP
 
-no
+VFR sì: sopra
+7000 ft AMSL
+codice 7000 inserito
 
 VFR
 no
 
-sì
+secondo carta aeronautica 1:500 000 e AIP
 
-sì
+no
 
-Radio
-VHF
+no
 
-Allegato 266
-
-748.121.11
+Nuovo testo giusta il n. II dell’O del DATEC del 28 feb. 2008 (RU 2008 639).
+Le pubblicazioni sono disponibili e ordinabili presso l’Ufficio federale dell’aviazione civile, 3003 Berna.
 
 748.121.11
 
 Aviazione
 
-Allegato 2a68
+Allegato 2a74
 
-68
+74
 
 32
 
 Introdotto dal n. II dell’O del DATEC del 3 feb. 1992 (RU 1992 548). Abrogato dal n. III
 dell’O del DATEC del 21 feb. 2001 (RU 2001 511).
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
 748.121.11
-Allegato 369
+Allegato 375
 (art. 12)
 
 Lanci con paracadute fuori dagli aerodromi
@@ -2507,7 +2532,7 @@ I lanci non possono avere inizio prima che un osservatore al suolo abbia
 confermato per radio o per mezzo di segnali che nessun aeromobile si trova
 nello spazio aereo utilizzato.
 
-69
+75
 
 Aggiornato giusta il n. II 1 cpv. 1 dell’O del DATEC dell’11 nov. 1985, in vigore dal
 1° gen. 1986 (RU 1985 1908).
@@ -2518,7 +2543,7 @@ Aggiornato giusta il n. II 1 cpv. 1 dell’O del DATEC dell’11 nov. 1985, in v
 
 Aviazione
 
-Allegato 470
+Allegato 476
 (art. 18 e 23)
 
 Luci regolamentari degli aeromobili
@@ -2566,7 +2591,7 @@ Luci regolamentari degli aeromobili sull’acqua
 
 31
 
-70
+76
 
 34
 
@@ -2576,13 +2601,13 @@ equipaggiati gli aeromobili sull’acqua.
 Aggiornato giusta il n. I dell’O del DATEC del 10 apr. 1989 (RU 1989 560), il n. II 1
 dell’O del DATEC del 3 feb. 1992 (RU 1992 548) e l’art. 22 n. 1 dell’O del DATEC del
 24 nov. 1994 sulle categorie speciali di aerromobili, in vigore dal 1° gen. 1995
-(RS 748.941).
+(RU 1994 3076).
 
 748.121.11
 
-Norme di circolazione per aeromobili
+Norme di circolazione per aeromobili. O del DATEC
 
-Allegato 571
+Allegato 577
 (art. 46 e 51)
 
 Livelli di crociera
@@ -2666,12 +2691,19 @@ Piedi
 49 000
 usw.
 
+–
+–
+
 Metri
+
+Piedi
 
 –
 –
+
 –
 –
+
 35 1 050
 55 1 700
 75 2 300
@@ -2693,10 +2725,6 @@ Metri
 500 15 250
 usw. usw.
 
-Piedi
-
-–
-–
 3 500
 5 500
 7 500
@@ -2768,12 +2796,19 @@ Piedi
 51 000
 usw.
 
+–
+–
+
 Metri
+
+Piedi
 
 –
 –
+
 –
 –
+
 45 1 350
 65 2 000
 85 2 600
@@ -2795,10 +2830,6 @@ Metri
 520 15 850
 usw. usw.
 
-Piedi
-
-–
-–
 4 500
 6 500
 8 500
@@ -2828,7 +2859,7 @@ da un sistema di linee parallele al meridiano di Greenwich sovrapposte a una car
 proiezione stereografica polare nella quale il meridiano di Greenwich orientato verso il
 polo nord è impiegato come nord reticolato.
 
-71
+77
 
 Originario all. 7. Gli all. 5 e 6 sono stati abrogati dal n. II 1 dell’O del DATEC del
 3 feb. 1992 (RU 1992 548).
