@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20110101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er janvier 2011)
+du 9 novembre 2001 (Etat le 1er avril 2011)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -33,7 +33,7 @@ Pharmacopée
 Sont reconnues au titre de pharmacopée les éditions suivantes:
 a.
 
-Pharmacopoea Europaea, 7e édition (Ph. Eur. 7), de décembre 20097;
+Pharmacopoea Europaea, 7e édition (Ph. Eur. 7), de décembre 20097 et supplément 7.1 à la Pharmacopoea Europaea de mars 20107;
 
 b.
 
@@ -56,8 +56,8 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 10 sept. 2010, en vigueur
-depuis le 1er janv. 2011 (RO 2010 4127).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 3 déc. 2010, en vigueur
+depuis le 1er avril 2011 (RO 2011 301).
 7
 Original publié par le Conseil de l’Europe. L’édition originale française peut être obtenue
 à l’OFCL, Vente des publications fédérales, 3003 Berne, aux conditions fixées
@@ -129,8 +129,7 @@ de Grande-Bretagne: British Homoeopathic Pharmacopoeia 1999
 (B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés
 de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1213.
 
-Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments
-complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
+Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 Cette pharmacopée peut être commandée auprès du Deutschen Apotheker Verlag
 Stuttgart à l’adresse http://www.dav-buchhandlung.de ou auprès de Govi-Verlag –
