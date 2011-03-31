@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/103708/fr"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/103728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.01.2011 (en vigueur)
+Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.04.2011 (en vigueur)
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -22,21 +22,19 @@ du 8 janvier 2001
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 18 décembre 1934, chargeant le Conseil d'Etat de fixer les émoluments à percevoir pour les actes ou décisions
-A
-émanant du Conseil d'Etat ou de ses départements
+émanant du Conseil d'Etat ou de ses départements A
 vu les préavis des départements
 arrête
 
 172.55.1
 Chapitre I
-Art. 1
-1
 
 R. émoluments en matière administrative
 
 Département de la sécurité et de l'environnement
 
-5, 8, 13, 16, 24
+Art. 1 5, 8, 13, 16, 24
+1
 
 Le Département de la sécurité et de l'environnement perçoit les émoluments suivants :
 1. Duplicata d'un livret de service
@@ -62,8 +60,7 @@ Fr. 100.- à Fr. 300.l'auto-risation d'exercer une activité de sécurité
 sécurité, excepté les cantons disposant d'une
 législation équivalente au concordat
 du 18 octobre 1996 sur les entreprises de
-A
-sécurité
+sécurité A
 8. Octroi, renouvellement ou refus d'une
 Fr. 100.- à Fr. 300.autorisation temporaire d'engager un agent de
 sécurité ou d'exercer une activité de sécurité
@@ -106,10 +103,11 @@ tapage nocturne, violence conjugale ou
 domestique, troubles à l'ordre public etc. en
 vertu du règlement du 23 mars 1995 fixant les
 frais dus pour certaines interventions de la
-B
-police cantonale
+police cantonale B
 14f. Rapports techniques de l'identité judiciaire
-Fr. 75.14g. Cahiers photographiques de l'identité judiciaireFr. 45.14h. Emolument pour l'établissement d'une
+Fr. 75.14g. Cahiers photographiques de l'identité
+Fr. 45.judiciaire
+14h. Emolument pour l'établissement d'une
 Fr. 40.autorisation de manifestation (selon
 l'importance)
 15. Frais d'intervention en cas d'accident
@@ -124,7 +122,42 @@ Fr. 20.2. Installations à bois et à charbon d'une
 Fr. 110.puissance supérieure à 70 kW, installations
 à mazout moyen ou lourd
 
-à Fr. 3000.à Fr. 2000.à Fr. 500.à Fr. 300.-
+à Fr. 3000.à Fr. 2000.à Fr. 500.-
+
+17. a) examen des plans d'enquête, contrôle des
+installations existantes et nouvelles
+b) octroi du permis pour la révision et
+l'adaptation des réservoirs et conduites
+18. Déplacements pour visions locales,
+inspections et contrôles
+19. Prélèvement et analyse d'échantillons
+atmosphériques
+a) prélèvement isocinétique de poussières
+b) prélèvement de composés gazeux
+c) analyse par laboratoire mobile
+d) prélèvement en continu de poussières
+respirables
+e) analyse en continu d'hydrocarbures
+f) mesure de paramètres météorologiques
+g) mesure avec radar acoustique
+h) comptage de trafic
+20. Mesures de niveaux sonores
+a) mesure d'un niveau sonore
+b) idem avec analyse de fréquence
+c) mesure en continu de niveaux sonores
+d) idem avec analyse statistique
+e) mesure de paramètres météorologiques
+f) comptage de trafic
+21. Déplacement du personnel (en relation avec
+les chiffres 15, 16 et 19)
+
+à maximum
+Fr. 1500.Fr. 2500.-
+
+minimum
+Fr. 150.-
+
+à Fr. 300.-
 
 à Fr. 2000.à Fr. 2000.à Fr. 2000.-
 
@@ -132,47 +165,35 @@ Fr. 110.puissance supérieure à 70 kW, installations
 
 à Fr. 50.à Fr. 60.à Fr. 70.à Fr. 40.à Fr. 70.à Fr. 550.-
 
-17. a) examen des plans d'enquête, contrôle des minimum à maximum
-installations existantes et nouvelles
-Fr. 150.Fr. 1500.b) octroi du permis pour la révision et
-Fr. 2500.l'adaptation des réservoirs et conduites
-18. Déplacements pour visions locales, inspections Fr. 120.- par heure et
-et contrôles
+Fr. 120.- par heure et
 fraction d'heure
-19. Prélèvement et analyse d'échantillons
-atmosphériques
-a) prélèvement isocinétique de poussières
-Fr. 220.- à Fr. 390.b) prélèvement de composés gazeux
-Fr. 170.- à Fr. 335.c) analyse par laboratoire mobile
+
+Fr. 220.Fr. 170.par jour
 par jour
-Fr. 170.d) prélèvement en continu de poussières
+
+à Fr. 390.à Fr. 335.Fr. 170.Fr. 15.-
+
 par jour
-Fr. 15.respirables
-e) analyse en continu d'hydrocarbures
 par jour
-Fr. 70.f) mesure de paramètres météorologiques
 par jour
-Fr. 30.g) mesure avec radar acoustique
 par jour
-Fr. 50.h) comptage de trafic
+
+Fr. 70.Fr. 30.Fr. 50.Fr. 15.-
+
+Fr. 15.Fr. 30.par jour
 par jour
-Fr. 15.20. Mesures de niveaux sonores
-a) mesure d'un niveau sonore
-Fr. 15.à Fr. 30.b) idem avec analyse de fréquence
-Fr. 30.à Fr. 40.c) mesure en continu de niveaux sonores
 par jour
-Fr. 40.d) idem avec analyse statistique
 par jour
-Fr. 45.e) mesure de paramètres météorologiques
-par jour
-Fr. 15.f) comptage de trafic
-par jour
-Fr. 15.21. Déplacement du personnel (en relation avec 1 journée
-Fr. 135.les chiffres 15, 16 et 19)
-1/2 journée Fr. 80.1/4 journée Fr. 45.-
+1 journée
+
+à Fr. 30.à Fr. 40.Fr. 40.Fr. 45.Fr. 15.Fr. 15.Fr. 135.-
+
+1/2 journée
+
+Fr. 80.-
 
 172.55.1
-22. Commerce des toxiques
+1/4 journée Fr. 45.22. Commerce des toxiques
 1. Délivrance d'un permis d'utilisation des
 Fr. 50.à Fr. 100.produits de conservation du bois
 2. Délivrance d'un permis d'utilisation de
@@ -241,7 +262,7 @@ Fr. 30 000.-)
 Selon tarif du laboratoire
 Service des eaux, sols et assainissement
 cantonal
-32. Autorisation de construire, d'aménager ou de Fr. 180.- à Fr. 1780.transformer des locaux (ateliers, théâtres,
+32. Autorisation de construire, d'aménager ou de Fr. 180.- à Fr. 1780.-
 
 R. émoluments en matière administrative
 
@@ -258,6 +279,7 @@ Administration : procédure et émoluments
 39.
 40.
 
+transformer des locaux (ateliers, théâtres,
 grandes salles, entrepôts, grands magasins,
 centres d'achats, dépôts de carburants, etc.)
 Autorisation d'installer des chaudières et des Fr. 90.récipients sous pression
@@ -275,14 +297,13 @@ d'animaux vivants
 
 172.55.1
 Chapitre II
-Art. 2
-1
 
 R. émoluments en matière administrative
 
 Département de la formation et de la jeunesse
 
-6, 9, 19, 23, 27
+Art. 2 6, 9, 19, 23, 27
+1
 
 Le Département de la formation, de la jeunesse et de la culture perçoit les émoluments suivants :
 1. Direction d'un établissement privé
@@ -306,7 +327,7 @@ Fr. 50.à Fr. 3500.lettre a) en cas de changement de la personne
 (selon le nombre de places
 chargée de la direction ou de l'exploitant
 autorisées)
-d) Modification de l'autorisation prévue sous lettre a)Fr. 50.à Fr. 1750.en cas de modification ou d'agrandissement des (selon le nombre de places
+d) Modification de l'autorisation prévue sous lettre Fr. 50.à Fr. 1750.a) en cas de modification ou d'agrandissement des (selon le nombre de places
 locaux
 autorisées)
 e) ...
@@ -315,14 +336,11 @@ listes, formules)
 7. Examen d'une demande d'équivalence de titre pour
 Fr. 200.l'enseignement dans les écoles publiques
 8. Mesures prises en application du mandat d'évaluation Fr. 100.à Fr. 1000.dans le cadre d'une procédure en divorce (art. 20,
-A
-B
-al. 3 LProMin et art. 23 RLProMin )
+al. 3 LProMin Aet art. 23 RLProMin B)
 9. Mesures prises en application du mandat de curatelle Fr. 500.à Fr. 1500.de surveillance des relations personnelles (art. 22,
 al. 3 LProMin et art. 26 RLProMin)
 9bis Autorisation d'accueillir un enfant en vue de son
-Fr. 80.à Fr. 1000.C
-adoption, suivi de l'enfant, enquête 268a CC
+Fr. 80.à Fr. 1000.adoption, suivi de l'enfant, enquête 268a CC C
 10. Fixation de l'âge d'admission à une repré-sentation
 Fr. 200.cinématographique (avec visionnage du film)
 11. Dérogation à l'âge d'admission à une représentation
@@ -343,12 +361,11 @@ cinématographique
 Administration : procédure et émoluments
 
 Chapitre III
-Art. 3
-1
 
 Département des institutions et des relations extérieures
 
-1, 2, 10, 20, 26
+Art. 3 1, 2, 10, 20, 26
+1
 
 Le Département des institutions et des relations extérieures perçoit les émoluments suivants :
 A. Décisions du Conseil d'Etat
@@ -364,17 +381,14 @@ Fr. 75.- à Fr. 750.6. Autorisation de changer de nom
 Fr. 150.- à Fr. 3000.7. Autorisation de changer de prénom
 Fr. 75.- à Fr. 1500.8. Rectification d'actes de l'état civil lorsque l'erreur n'est pas imputable à Fr. 40.- à Fr. 950.l'officier de l'état civil
 9. Décision en matière d'état civil, en cas de procédure ou sur recours
-Fr. 65.- à Fr. 450.A
-(art. 19 et 20 Ord. féd. du 1er juin 1953 )
+Fr. 65.- à Fr. 450.(art. 19 et 20 Ord. féd. du 1er juin 1953 A)
 10. Photocopie d'acte d'état civil
 Fr. 10.- à Fr. 35.11. Règlement de succession ou d'affaires particulières à l'étranger,
 Fr. 35.- à Fr. 150.plus 0,5 % du capital perçu par l'intermédiaire du département
-12. Autorisation d'acquérir des immeubles ou des droits réels immobiliers Fr. 65.- à Fr. 1500.B
-accordés à certaines personnes morales (art. 31, al. 1, LVCC )
+12. Autorisation d'acquérir des immeubles ou des droits réels immobiliers Fr. 65.- à Fr. 1500.accordés à certaines personnes morales (art. 31, al. 1, LVCC B)
 13. Recherches de personnes disparues (en sus des déboursés)
 Fr. 15.- à Fr. 65.14. Opérations de contrôle des habitants effectuées par la gendarmerie
-C
-(art. 23 LCH )
+(art. 23 LCH C)
 a)
 enregistrement d'une déclaration d'arrivée ou de départ
 - Suisse
@@ -401,8 +415,7 @@ Fr. 25.20. ...
 23. ...
 24. Presse :
 a)
-attestation pour inscription d'un journal ou périodique (loi Fr. 25.- à Fr. 65.D
-sur la presse )
+attestation pour inscription d'un journal ou périodique (loi Fr. 25.- à Fr. 65.sur la presse D)
 b)
 modification de l'inscription
 Fr. 20.25. Naturalisation ordinaire
@@ -411,8 +424,7 @@ Dossier individuel
 Fr. 350.b)
 Dossier de famille (couple avec ou sans enfant, un parent
 Fr. 450.avec un enfant ou plus)
-E
-26. Naturalisation facilitée cantonale (art. 22, 25 et 53 LDCV )
+26. Naturalisation facilitée cantonale (art. 22, 25 et 53 LDCV E)
 a)
 Dossier individuel
 Fr. 200.b)
@@ -511,14 +523,13 @@ fondations ou de copies de pièces
 
 172.55.1
 Chapitre IV
-Art. 4
-1
 
 R. émoluments en matière administrative
 
 Département de la santé et de l'action sociale
 
-18, 22, 29
+Art. 4 18, 22, 29
+1
 
 Le Département de la santé et de l'action sociale perçoit les émoluments suivants :
 1. Autorisation de pratiquer les professions ci-après :
@@ -611,7 +622,8 @@ renouvellement
 Fr. 50.e) autorisation de vente par correspondance de
 Fr. 200.médicaments (pour 5 ans)
 renouvellement
-Fr. 100.f) inspection des fabriques de produits pharmaceutiquesFr. 625.à Fr. 4400.et/ou commerces de gros (par jour)
+Fr. 100.f) inspection des fabriques de produits
+Fr. 625.à Fr. 4400.pharmaceutiques et/ou commerces de gros (par jour)
 g) inspection de commerces de détail de produits
 Fr. 250.à Fr. 1000.thérapeutiques
 5. Autorisation pour un médecin de dispenser des
@@ -619,8 +631,7 @@ Fr. 70.médicaments
 6. a) authentification de signature d'une personne
 Fr. 20.pratiquant une profession médicale
 b) déclaration concernant l'autorisation de pratiquer une
-Fr. 20.A
-profession relevant de la loi sur la santé publique
+Fr. 20.profession relevant de la loi sur la santé publique A
 c) déclaration concernant l'autorisation d'exploiter un
 Fr. 20.établissement sanitaire
 d) délivrance d'un "certificate of good standing" pour Fr. 20.-à Fr. 50.un médecin
@@ -650,16 +661,14 @@ R. émoluments en matière administrative
 Administration : procédure et émoluments
 
 Chapitre V
-Art. 5
-1
 
 Département de l'économie
 
-4, 14, 21
+Art. 5 4, 14, 21
+1
 
 Le Département de l'économie perçoit les émoluments suivants :
-1. Patentes, permis et autres autorisations prévus par la loi sur les auberges et Fr. 40.-à Fr. 1900.A
-les débits de boissons
+1. Patentes, permis et autres autorisations prévus par la loi sur les auberges et Fr. 40.-à Fr. 1900.les débits de boissons A
 2. Patentes et autorisations de prêteurs sur gages et de marchands d'occasions, Fr. 40.-à Fr. 250.de maîtres de ski
 3. Autorisation de loterie et tombola
 Fr. 25.-à Fr. 500.4. Approbation des plans de construction, de transformation ou
@@ -674,8 +683,7 @@ Fr. 240.8. ...
 9. Dispense de la tenue du registre de la durée du travail, de la conduite et du
 Fr. 40.repos, dispense de la tenue du livret de travail des chauffeurs (par
 chauffeur)
-B
-10. Pour toute autre décision ou autorisation d'exception (loi sur le travail ) Fr. 20.-à Fr. 200.11. Première autorisation annuelle de main-d'oeuvre étrangère
+10. Pour toute autre décision ou autorisation d'exception (loi sur le travail B) Fr. 20.-à Fr. 200.11. Première autorisation annuelle de main-d'oeuvre étrangère
 Fr. 400.12. Renouvellement d'une autorisation annuelle ou changement d'employeur
 Fr. 100.13. Première autorisation pour candidat à l'asile
 Fr. 100.14. Renouvellement ou changement d'employeur pour candidats à l'asile
@@ -728,19 +736,15 @@ Fr. 250.non-conformité
 38. Envoi particulier de documentation
 Fr. 20.-à Fr. 50.39. a) Autorisation d'expériences sur animaux vivants (durée maximum 3 ans) Fr. 150.à Fr. 500.b) Autorisation exceptionnelle (en cours d'autorisation selon lettre a)
 Fr. 50.-à Fr. 100.40. Décision sur recours jugé téméraire au sens de l'article 103, alinéa 4, de la
-Fr. 100.C
-loi fédérale sur l'assurance-chômage du 25 juin 1982
+Fr. 100.loi fédérale sur l'assurance-chômage du 25 juin 1982 C
 41. Requête fondée sur la loi concernant la démolition, la transformation et la
 rénovation de maisons d'habitation, ainsi que l'utilisation de logements à
-D
-d'autres fins que l'habitation (LDTR ), lorsque le Département de
+d'autres fins que l'habitation (LDTR D), lorsque le Département de
 l'économie est seul à se prononcer :
 a) autorisation
 Fr. 120.à Fr. 1800.b) dispense d'autorisation (art. 1, al. 2, du règlement d'application de la
-Fr. 25.-à Fr. 120.E
-LDTR )
-42. Autorisation fondée sur la loi concernant l'aliénation d'appartements loués Fr. 40.-à Fr. 240.F
-(LAAL )
+Fr. 25.-à Fr. 120.LDTR E)
+42. Autorisation fondée sur la loi concernant l'aliénation d'appartements loués Fr. 40.-à Fr. 240.(LAAL F)
 2
 
 Pour toute demande relative à l'octroi d'autorisations visant à l'engagement de main-d'oeuvre étrangère un émolument
@@ -750,12 +754,11 @@ compétent se heurte à des difficultés particulières.
 Administration : procédure et émoluments
 
 Chapitre VI
-Art. 6
-1
 
 Département des infrastructures
 
-12, 17, 20, 28
+Art. 6 12, 17, 20, 28, 30
+1
 
 Le Département des infrastructures perçoit les émoluments suivants :
 1. Autorisation d'utilisation à bien plaire du
@@ -833,14 +836,15 @@ la complexité du dossier)
 20. Mise à l'enquête publique des projets sur routes Fr. 500.- à Fr. 20 000.cantonales, hors traversée de localité, pour des (selon le temps consacré et
 bénéficiaires privés
 la complexité du dossier
+21. Procédure d'exécution par substitution de
+Fr. 250.- à Fr. 2000.l'établissement du plan d'immatriculation aux
+frais du propriétaire
 
 Chapitre VII
-Art. 7
 
 Département des finances
 
-3, 7, 11, 25
-
+Art. 7 3, 7, 11, 25
 1
 
 Le Département des finances perçoit les émoluments suivants :
@@ -850,8 +854,7 @@ Fr. 5.- à Fr. 145.3. Décisions préjudicielles, accords préalables
 Fr. 100.-à Fr. 10 000.4. Attestations fournies à la demande des contribuables et des
 Fr. 100.mandataires
 5. Frais occasionnés par le contrôle des comptes effectués par l'autorité Fr. 250.-à Fr. 5000.fiscale au sens de l'article 253 de la loi du 4 juillet 2000 sur les impôts
-A
-directs cantonaux (LI )
+directs cantonaux (LI A)
 6. Autres études faites pour les contribuables ou les mandataires et
 Fr. 200.conseils
 par heure
@@ -868,8 +871,7 @@ Art. 8
 Pour toute décision sur recours prise par une autorité Fr. 100.- à
 au sens de l'article 1er, alinéa 2 du règlement du 22
 octobre 1997 fixant la procédure de recours devant
-A
-les autorités administratives inférieures , il est mis à
+les autorités administratives inférieures A, il est mis à
 la charge du recourant débouté un émolument de
 2
 
@@ -880,22 +882,23 @@ L'article 13 ci-dessous est réservé.
 Art. 9
 1
 
-Pour toute décision sur recours prise par le Conseil d'Etat il est mis à la charge du recourant Fr. 100.-à Fr. 2750.débouté un émolument de
+Pour toute décision sur recours prise par le Conseil d'Etat il est mis à la charge du
+recourant débouté un émolument de
 2
 
 L'article 13 ci-dessous est réservé.
+
+Fr. 100.-à Fr. 2750.-
 
 172.55.1
 
 Administration : procédure et émoluments
 
 Chapitre IX
-Art. 10
 
 Dispositions communes à tous les départements
 
-15
-
+Art. 10 15
 1
 
 Examen de toute demande d'autori-sation spéciale ou de préavis en
@@ -926,19 +929,13 @@ Fr. 1860.-
 
 Sont en outre réservés les différents émoluments prévus dans les lois et arrêtés spéciaux.
 
-Art. 11a
-
-20
-
+Art. 11a 20
 1
 
 Décisions de suspension de travaux, de remise en état et toutes autres décisions, prestations,
 expertises liées à une construction illicite hors de la zone à bâtir ainsi que les frais de gestion
 du dossier
-Ces émoluments sont perçus par le Département des institutions et des relations extérieures Fr. 500.-à Fr. 10 000.Art. 11b
-
-20
-
+Ces émoluments sont perçus par le Département des institutions et des relations extérieures Fr. 500.-à Fr. 10 000.Art. 11b 20
 1
 
 Examen des plans d'aménagement du territoire et
@@ -964,17 +961,16 @@ Art. 14
 
 Les départements peuvent exiger le dépôt préalable, par les intéressés, d'une somme équivalente aux émoluments, frais
 spéciaux et débours, qui peuvent être perçus en application du présent règlement.
-
-172.55.1
-
-R. émoluments en matière administrative
-
 Art. 15
 1
 
 Pour chaque perception faite en application du présent règlement, il sera apposé l'estampille sur les documents soumis à
 l'émolument ou il sera délivré une quittance dont le double restera attaché à la souche pour le contrôle.
+
+172.55.1
 2
+
+R. émoluments en matière administrative
 
 Les estampilles et les carnets de quittances seront fournis par la Centrale d'achats de l'Etat de Vaud.
 
@@ -993,12 +989,12 @@ Art. 18
 
 Les départements sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2001.
 
+en vigueur
+Etat au 01.04.2011
+
 Tableau des modifications ( RE-Adm )
 
 172.55.1
-
-en vigueur
-Etat au 01.01.2011
 
 Règlement fixant les émoluments en matière administrative (REAdm)
 
@@ -1117,10 +1113,12 @@ ev le 01.03.2004
 bloc le 11.02.2004
 Art.
 1
-1
 
 Alinéa(s)
 1 ch.29
+
+1
+
 1 ch.30 a
 
 172.55.1-06
@@ -1131,12 +1129,14 @@ modif. en
 
 Etat
 Modification
+
+historique
+
 Abrogation
 
-(RA/FAO 2004 210)
+historique
 
-historique
-historique
+(RA/FAO 2004 210)
 
 ev le 15.03.2004
 
@@ -1178,20 +1178,12 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 07.07.2004
 
 Etat
 Introduction
 
 (RA/FAO 2004 527)
-
-bloc le 07.07.2004
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
 
 historique
 
@@ -1199,15 +1191,20 @@ ev le 01.07.2004
 
 (RA/FAO 2004 527)
 
+Art.
 1
 
+Alinéa(s)
 1 ch.4-14e
 
 172.55.1-09
 
-Modification
+En vigueur le
 
 modif. en
+
+Etat
+Modification
 
 (RA/FAO 18.02.2005)
 
@@ -1220,10 +1217,12 @@ ev le 01.02.2005
 bloc le 02.02.2005
 Art.
 2
-2
 
 Alinéa(s)
 1 ch. 6d
+
+2
+
 1 ch. 8-9
 
 172.55.1-10
@@ -1234,12 +1233,14 @@ modif. en
 
 Etat
 Modification
+
+historique
+
 Introduction
 
-(RA/FAO 12.04.2005)
+historique
 
-historique
-historique
+(RA/FAO 12.04.2005)
 
 ev le 01.05.2005
 
@@ -1248,25 +1249,30 @@ ev le 01.05.2005
 bloc le 06.04.2005
 Art.
 3
-3
 
 Alinéa(s)
-En vigueur le
 1 B ch.25-28
+
+3
+
 1 B ch. 29-33
 
 172.55.1-11
+
+En vigueur le
 
 modif. en
 
 Etat
 Modification
+
+historique
+
 Introduction
 
-(RA/FAO 08.07.2005)
+historique
 
-historique
-historique
+(RA/FAO 08.07.2005)
 
 ev le 01.07.2005
 
@@ -1347,25 +1353,30 @@ ev le 01.11.2005
 bloc le 28.09.2005
 Art.
 5
-5
 
 Alinéa(s)
-En vigueur le
 1 ch.11-23,2
+
+5
+
 1 ch.23a-23b
 
 172.55.1-15
+
+En vigueur le
 
 modif. en
 
 Etat
 Modification
+
+historique
+
 Introduction
 
-(RA/FAO 18.11.2005)
+historique
 
-historique
-historique
+(RA/FAO 18.11.2005)
 
 ev le 01.12.2005
 
@@ -1374,10 +1385,12 @@ ev le 01.12.2005
 bloc le 09.11.2005
 Art.
 10
-10
 
 Alinéa(s)
 1, 4
+
+10
+
 2, 3
 
 172.55.1-16
@@ -1388,12 +1401,14 @@ modif. en
 
 Etat
 Modification
+
+historique
+
 Abrogation
 
-(RA/FAO 09.12.2005)
+historique
 
-historique
-historique
+(RA/FAO 09.12.2005)
 
 ev le 01.01.2006
 
@@ -1402,23 +1417,30 @@ ev le 01.01.2006
 bloc le 23.11.2005
 Art.
 1
-1
-1
 
 Alinéa(s)
 1 ch.14f,14g
-1 ch.23
-1 ch.24
+
+1
+1
 
 En vigueur le
 
 Etat
 Introduction
-Abrogation
-Modification
 
 historique
+
+1 ch.23
+
+Abrogation
+
 historique
+
+1 ch.24
+
+Modification
+
 historique
 
 172.55.1-17
@@ -1434,26 +1456,28 @@ ev le 01.01.2006
 bloc le 30.11.2005
 Art.
 6
-6
 
 Alinéa(s)
 En vigueur le
 1
 ch.1,2,8,9,10
-1 ch.19,20
-
-172.55.1-18
-
-modif. en
 
 Etat
 Modification
 
 historique
 
+6
+
+1 ch.19,20
+
 Introduction
 
 historique
+
+172.55.1-18
+
+modif. en
 
 (RA/FAO 16.12.2005)
 
@@ -1512,13 +1536,34 @@ ev le 01.02.2006
 bloc le 21.12.2005
 Art.
 3
-6
-11a
-11b
 
 Alinéa(s)
 1 ch.34
+
+6
+
 1 ch.18
+
+Etat
+Introduction
+
+historique
+
+Modification
+
+historique
+
+11a
+
+Introduction
+
+historique
+
+11b
+
+Introduction
+
+historique
 
 172.55.1-21
 
@@ -1526,18 +1571,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Introduction
-Modification
-Introduction
-Introduction
-
 (RA/FAO 14.07.2006)
-
-historique
-historique
-historique
-historique
 
 ev le 01.07.2006
 
@@ -1546,25 +1580,29 @@ ev le 01.07.2006
 bloc le 05.07.2006
 Art.
 5
-5
 
 Alinéa(s)
 En vigueur le
 1 ch.5-7,ch.9
+
+Etat
+Modification
+
+historique
+
+5
+
 1 ch.8
+
+Abrogation
+
+historique
 
 172.55.1-22
 
 modif. en
 
-Etat
-Modification
-Abrogation
-
 (RA/FAO 17.10.2006)
-
-historique
-historique
 
 ev le 01.11.2006
 
@@ -1630,20 +1668,12 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 20.12.2006
 
 Etat
 Introduction
 
 (RA/FAO 12.01.2007)
-
-bloc le 20.12.2006
-Art.
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
 
 historique
 
@@ -1651,23 +1681,35 @@ ev le 01.03.2007
 
 (RA/FAO 12.01.2007)
 
-7
+Art.
+
+Alinéa(s)
+
 7
 
 1 a-h
+
+Modification
+
+historique
+
+7
+
 1i
+
+Introduction
+
+historique
 
 172.55.1-26
 
-Modification
-Introduction
+En vigueur le
 
 modif. en
 
-(RA/FAO 14.11.2008)
+Etat
 
-historique
-historique
+(RA/FAO 14.11.2008)
 
 ev le 01.01.2009
 
@@ -1677,10 +1719,12 @@ bloc le 05.11.2008
 Actes liés
 Art.
 3
-7
 
 Alinéa(s)
 1 ch.35
+
+7
+
 1 ch.8
 
 172.55.1-27
@@ -1691,12 +1735,14 @@ modif. en
 
 Etat
 Introduction
+
+historique
+
 Abrogation
 
-(RA/FAO 09.04.2010)
+historique
 
-historique
-historique
+(RA/FAO 09.04.2010)
 
 ev le 01.05.2010
 
@@ -1706,10 +1752,12 @@ bloc le 24.03.2010
 Actes liés
 Art.
 2
-2
 
 Alinéa(s)
 1 ch.5-6
+
+2
+
 1 ch.9bis
 
 172.55.1-28
@@ -1720,12 +1768,14 @@ modif. en
 
 Etat
 Modification
+
+historique
+
 Introduction
 
-(RA/FAO 25.06.2010)
+historique
 
-historique
-historique
+(RA/FAO 25.06.2010)
 
 ev le 25.06.2010
 
@@ -1789,10 +1839,35 @@ Art.
 Alinéa(s)
 1 ch.21
 
+172.55.1-31
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
+
+(RA/FAO 24.09.2013)
+
+historique
+
+ev le 01.10.2013
+
+(RA/FAO 24.09.2013)
+
+bloc le 18.09.2013
+Actes liés
+Art.
+1
+
+Alinéa(s)
+1 ch.1a
+
+En vigueur le
+
+Etat
+Abrogation
 
 historique
 
@@ -1806,24 +1881,25 @@ lien vers acte en vigueur
 
 Règlement fixant les émoluments en matière administrative (RE-Adm)
 du 08.01.2001
+
 Préambule
 Comm. A : Loi du 18.12.1934 chargeant le Conseil d’Etat de ﬁxer les émoluments à percevoir pour les
-actes ou les décisions émanant du Conseil d’Etat ou de ses départements ( RSV 172.55)
+actes ou les décisions émanant du Conseil d’Etat ou de ses départements (RSV 172.55)
 
 Art. 1
 
 lien vers article
 
-Comm. A : Concordat du 18.10.1996 sur les entreprises de sécurité ( RSV 935.91)
+Comm. A : Concordat du 18.10.1996 sur les entreprises de sécurité (RSV 935.91)
 Comm. B : Règlement du 23.03.1995 ﬁxant les frais dus pour certaines interventions de la police
-cantonale ( RSV 133.12.1)
+cantonale (RSV 133.12.1)
 
 Art. 2
 
 lien vers article
 
-Comm. A : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
-Comm. B : Règlement du 02.02. 2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
+Comm. A : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
+Comm. B : Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs (
 RSV 850.41.1)
 Comm. C : Code civil suisse du 10.12.1907 (RS 210)
 
@@ -1832,38 +1908,39 @@ Art. 3
 lien vers article
 
 Comm. A : Actuellement ordonnance fédérale du 28.04.2004 sur l’état civil (RS 211.112.2)
-Comm. B : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
-Comm. C : Loi du 09.05.1983 sur le contrôle des habitants ( RSV 142.01)
-Comm. D : Loi du 14.12.1937 sur la presse ( RSV 449.11)
-Comm. E : Loi du 28.09.2004 sur le droit de cité vaudois ( RSV 141.11)
+Comm. B : Actuellement Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
+Comm. C : Loi du 09.05.1983 sur le contrôle des habitants (RSV 142.01)
+Comm. D : Loi du 14.12.1937 sur la presse (RSV 449.11)
+Comm. E : Loi du 28.09.2004 sur le droit de cité vaudois (RSV 141.11)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 5
 
 lien vers article
 
 Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
-Comm. B : Actuellement loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+Comm. B : Actuellement loi du 05.07.2005 sur l'emploi (RSV 822.11)
 Comm. C : L’art. 103 de la loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité
 en cas d’insolvabilité (RS 837.0) a été abrogé par la loi fédérale du 06.10.2000 sur la partie
 générale du droit des assurances sociales (RS 830.1)
 Comm. D : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
-d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation ( RSV 840.15)
+d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
 Comm. E : Règlement du 06.05.1988 appliquant la loi du 04.03.1985 concernant la démolition, la
 transformation et la rénovation de maisons d'habitation ainsi que l'utilisation de logements à
-d'autres fins que l'habitation ( RSV 840.15.1)
-Comm. F : Loi du 11.12.1989 concernant l'aliénation d'appartements loués ( RSV 840.13)
+d'autres fins que l'habitation (RSV 840.15.1)
+
+Comm. F : Loi du 11.12.1989 concernant l'aliénation d'appartements loués (RSV 840.13)
 
 Art. 7
 
 lien vers article
 
-Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
+Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 8
 
