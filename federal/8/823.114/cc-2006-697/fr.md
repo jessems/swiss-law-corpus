@@ -4,8 +4,8 @@ sr: "823.114"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/697"
 title: "Ordonnance du 1<sup>er</sup> novembre 2006 sur le système d'information en matière de placement et de statistique du marché du travail (Ordonnance PLASTA)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20070101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le système d’information en matière de placement
 et de statistique du marché du travail
 (Ordonnance PLASTA)
-du 1er novembre 2006 (Etat le 21 novembre 2006)
+du 1er novembre 2006 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 96c, al. 3, et 109 de la loi du 25 juin 1982 sur l’assurance-chômage
@@ -134,11 +134,14 @@ les services de logistique des mesures relatives au marché du travail;
 
 f.
 
-les caisses de chômage.
+les caisses de chômage;
 
+g.3 les organes de l’aide sociale.
 2 Les organes ci-après peuvent être reliés au système d’information pour utiliser ses
 
 fonctionnalités et ses capacités de sauvegarde:
+
+3
 
 2
 
@@ -153,14 +156,17 @@ b.
 les organes de l’assurance-invalidité pour coordonner leurs activités de
 conseil et de placement des personnes handicapées avec les organes du service public de l’emploi;
 
-c.
-
-les services d’orientation professionnelle pour coordonner leurs activités de
-conseil et de placement des demandeurs d’emploi avec les organes du service public de l’emploi.
+Introduite par le ch. I (art. 131) de l’O du 11 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1179).
 
 Ordonnance PLASTA
 
+c.
+
 823.114
+
+les services d’orientation professionnelle pour coordonner leurs activités de
+conseil et de placement des demandeurs d’emploi avec les organes du service public de l’emploi.
 
 Section 3
 Contenu du système d’information et traitement des données
@@ -193,6 +199,11 @@ c.
 
 le système de la Centrale de Compensation (CdC).
 
+Art. 6a4
+
+Echange de données avec l’Office fédéral de la statistique
+
+Le système d’information peut annoncer à l’Office fédéral de la statistique de nouvelles entreprises et des modifications pour le registre IDE.
 Art. 7
 
 Conservation et destruction des données
@@ -209,7 +220,19 @@ Art. 8
 Archivage des données
 
 La communication des données du système d’information aux Archives fédérales est
-régie par la loi fédérale du 26 juin 1998 sur l’archivage3.
+régie par la loi fédérale du 26 juin 1998 sur l’archivage5.
+4
+5
+
+Introduit par le ch. 7 de l'annexe à l'O du 26 janv. 2011 sur le numéro d'identification des
+entreprises, en vigueur depuis le 1er avril 2011 (RO 2011 533).
+RS 152.1
+
+3
+
+823.114
+
+Marché du travail et possibilité de travail
 
 Section 4
 
@@ -227,16 +250,6 @@ traitent.
 
 d’accès au système d’information et les droits de traitement des données et veillent à
 ce que les dispositions relatives à la protection des données soient respectées.
-3
-
-RS 152.1
-
-3
-
-823.114
-
-Marché du travail et possibilité de travail
-
 3 L’accès au système d’information doit être sécurisé par un profil d’utilisateur
 
 personnel et un mot de passe.
@@ -263,7 +276,7 @@ Droits de la personne concernée
 1 Les droits de la personne concernée, notamment le droit d’accès, le droit à la
 
 rectification ou à la destruction des données sont régis par la loi fédérale du 19 juin
-1992 sur la protection des données4.
+1992 sur la protection des données6.
 2 Lorsque la personne concernée fait valoir ses droits, elle doit présenter une pièce
 
 d’identité et une demande écrite à l’organe qui a saisi les données. Elle peut également adresser sa demande à l’organe de compensation de l’assurance-chômage ou
@@ -275,6 +288,16 @@ recours.
 4 Les rectifications, compléments et destructions de données doivent être communi-
 
 qués aux organes qui ont accès à ces données ainsi qu’à d’autres organes si la personne concernée le souhaite.
+
+6
+
+4
+
+RS 235.1
+
+Ordonnance PLASTA
+
+823.114
 
 Section 5
 
@@ -290,17 +313,6 @@ ment et de l’exploitation du système d’information sur le plan organisation
 le plan du contenu.
 2 L’Office fédéral de l’informatique et de la télécommunication est responsable du
 développement et de l’exploitation du système d’information sur le plan technique.
-
-4
-
-4
-
-RS 235.1
-
-Ordonnance PLASTA
-
-823.114
-
 3 L’organe de compensation de l’assurance-chômage et l’Office fédéral de l’infor-
 
 matique et de la télécommunication coordonnent leurs tâches avec les organes qui
@@ -327,27 +339,22 @@ Art. 14
 Abrogation du droit en vigueur
 
 L’ordonnance du 14 décembre 1992 sur le système d’information en matière de
-placement et de statistique du marché du travail5 est abrogée.
+placement et de statistique du marché du travail7 est abrogée.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-5
+7
 
-[RO 1993 242, 2000 187 art. 22 al. 1 ch. 14 1227
-annexe ch. II 15]
+[RO 1993 242, 2000 187 art. 22 al. 1 ch. 14 1227 annexe ch. II 15]
 
 5
 
 6
 
-1
-2
-3
-T
-C
+8
 
 2, 3
 3
@@ -357,7 +364,7 @@ C
 2, 3
 2, 3
 
-Annexe
+Annexe8
 (art. 5 et 6)
 
 823.114
@@ -373,264 +380,326 @@ T
 T
 T
 T
-T
-T
-T
 
 SECO
 
 Accès
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
 
 ACt
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
 
 ORP
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
 
 LMMT
 
-C
-C
-C
-C
-C
-C
-C
+P
+P
+P
+P
+P
+P
+P
 
-C
+P
 
 CCh
 
-Registre des entreprises et des établissements (REE)
+P
+P
+P
+P
+P
+P
+
+P
+P
+P
+P
+
+AS
+
+Registre des entreprises (REE)
 Centrale de compensation (CdC)
 Système de paiement des caisses de chômage (SIPAC)
-Totalité
-Cas relevant de la compétence propre
+Tous
+Propres cas (compétence)
+
+Nouvelle teneur selon le ch. I (art. 131) de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1179).
+
+Données personnelles
+Nom, prénom, adresses
+Tél., télécopie, courriel
+Date de naissance
+Etat civil
+Nationalité
+No AVS/de sécurité sociale
+Sexe
+Statut et autorisation de séjour
+Statut professionnel et situation professionnelle
+Qualifications professionnelles, compétences et expériences
+Connaissances linguistiques
+
+1
+2
+3
+T
+P
 
 Echange de données
-avec d’autres systèmes
+avec les autres systèmes
 
 Secrétariat d’Etat à l’économie
 Autorités cantonales
 Offices régionaux de placement
 Services de logistique des mesures relatives au marché du travail
 Caisses de chômage
+Aide sociale
 
 Demandeurs d’emploi
-Données personnelles
-Nom, prénom et adresse
-No de téléphone, No de télécopie, adresse électronique
-Date de naissance
-Etat civil
-Nationalité
-No AVS/No de sécurité sociale
-Sexe
-Statut et autorisation de séjour
-Statut et situation professionnels
-Qualifications professionnelles, aptitudes et expériences
-Connaissances linguistiques
-Mobilité, permis de conduire
-Dernier employeur et secteur économique
-Curriculum vitae
 
 SECO
 ACt
 ORP
 LMMT
 CCh
+AS
 
 Abréviations:
 
 Travail
 
-Echange de données
-avec d’autres systèmes
-
 7
 
 Données d’assurance
-No personnel
-3
-Date et lieu de l’inscription
-3
-Date et motif de la désinscription
-Dates du contrôle et des entretiens de conseil
-Procès-verbaux des entretiens de conseil
-Genre et étendue de l’activité recherchée (disponibilité)
-3
+Numéro personnel
+Date et lieu d’inscription
+Date et motif de désinscription
+Dates des entretiens de contrôle et de conseil
+Procès-verbaux des entretiens
+Genre et volume de l’activité recherchée (disponibilité)
 Région de travail
-Autorités et personnes compétentes
+autorités compétentes et personnes compétentes
 Assignations
-Nouveau canton de travail, secteur économique et profession trouvée
+Nouveau canton de travail, activité économique et profession
+trouvée
 Date de la prise du nouvel emploi
-Informations sur le motif, le début et la durée des sanctions
-3
-Genre, durée, lieu de déroulement et coûts d’une mesure relative au
-marché du travail
-3
-Genre, durée et montant du gain intermédiaire; informations sur les
-3
-coordonnées de l’employeur
-Droit aux prestations de l’assurance (début, durée et montant des
-prestations)
-3
-Recherches d’emploi
+Indications concernant le motif, le début et la durée des sanctions
+Genre et durée, lieu d’exécution et coûts d’une mesure
+relative au marché du travail
+Genre, durée et montant d’un gain intermédiaire; personne
+de contact dans l’entreprise
+Début, durée et montant du droit aux prestations d’assurance
+Recherches de travail
 Arrêt des assignations
+
+Mobilité, permis de conduire
+Dernier employeur et branche de l’entreprise
+Curriculum vitae
 
 Ordonnance PLASTA
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
+Accès
 
 T
 T
 T
 T
 T
+
+3
+3
+3
+3
+
+P
+P
+P
+
+P
+
+P
+
+P
+P
+
+T
+T
+
+3
+
+P
+P
+P
 
 ACt
 
-T
-T
-T
-T
-T
-T
-T
-T
-T
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+
 T
 T
 T
 
 SECO
 
-Accès
+T
+T
+T
+T
+T
+T
+T
+T
+T
+T
 
-C
-C
-C
+3
+3
 
-C
+Echange de données
+avec les autres systèmes
 
-C
+P
+P
+P
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
+P
+
+P
+
+P
+P
+
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+
+P
+P
+P
 
 ORP
 
-C
-C
-C
+P
+P
+P
 
-C
+P
 
-C
+P
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
-C
+P
+P
+
+P
+P
+P
+P
+P
+P
+P
+P
+P
+P
+
+P
+P
+P
 
 LMMT
 
-C
+P
 
-C
+P
 
-C
+P
 
-C
+P
 
-C
+P
 
-C
+P
 
-C
-C
-C
-C
+P
+P
+P
+P
 
 CCh
 
+P
+P
+
+P
+
+P
+P
+P
+P
+
+P
+P
+P
+
+P
+
+P
+
+AS
+
 823.114
+
+1, 3
 
 Echange de données
 avec d’autres systèmes
@@ -638,47 +707,61 @@ avec d’autres systèmes
 8
 
 Données d’assurance
-Droit aux prestations de l’assurance (début, durée et montant des
-prestations)
+Droit aux prestations de l’assurance (début, durée et montant des prestations)
+3
 Autorités et personnes compétentes, nombre de personnes
 concernées, secteur d’exploitation
+3
 Nombre de travailleurs concernés
+3
 Coût des mesures relatives au marché du travail
-
-T
-T
-T
-
-3
-3
 3
 
+Données personnelles
+Nom et adresse
+No de téléphone, No de télécopie, adresse électronique
+Personnes de contact (fonction, position, langue, adresse,
+No de téléphone, No de télécopie, adresse électronique)
+Groupe de professions employées
+No REE
+Forme juridique
+Genre d’entreprise (siège principal, succursale, entreprise accessoire)
+Taille de l’entreprise
+Statut économique
+
+Entreprises
+
+Travail
+
 T
-C
-C
+T
+P
+P
+
+T
+T
+T
+
+P
+T
+T
+T
+T
+T
+T
+
+T
+T
+T
+T
+T
+T
+T
 
 T
 
-C
-T
-T
-T
-T
-T
-T
-
-T
-T
-T
-T
-T
-T
-T
-
-T
-
-C
-C
+P
+P
 
 ACt
 
@@ -689,31 +772,13 @@ SECO
 
 Accès
 
-3
-
-Entreprises
-Données personnelles
-Nom et adresse
-No de téléphone, No de télécopie, adresse électronique
-Personnes de contact (fonction, position, langue, adresse,
-No de téléphone, No de télécopie, adresse électronique)
-Groupe de professions employées
-No REE
-1, 3
-Forme juridique
-Genre d’entreprise (siège principal, succursale, entreprise accessoire)
-Taille de l’entreprise
-Statut économique
-
-Travail
-
 T
-C
-C
+P
+P
 
 T
 
-C
+P
 T
 T
 T
@@ -721,18 +786,18 @@ T
 T
 T
 
-C
-C
+P
+P
 
 ORP
 
 T
-C
-C
+P
+P
 
 T
 
-C
+P
 T
 T
 T
@@ -740,14 +805,14 @@ T
 T
 T
 
-C
-C
+P
+P
 
 LMMT
 
 T
-C
-C
+P
+P
 
 T
 
@@ -758,8 +823,8 @@ T
 T
 T
 
-C
-C
+P
+P
 
 CCh
 
