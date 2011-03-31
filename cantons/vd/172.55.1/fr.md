@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/dbfdf005-1be3-483b-a139-cbe33013cd1b/html"
+version: "2011-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1d36f244-0471-4721-9865-dc10e3c64106/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -441,6 +441,7 @@ arrête
 | 18. | ... |  |  |  |  |
 | 19. | Examen préalable de projet d'aménagements sur routes cantonales et sur routes communales pour des bénéficiaires privés |  | Fr. 160.- à Fr. 3000.- (selon le temps consacré et la complexité du dossier) |  |  |
 | 20. | Mise à l'enquête publique des projets sur routes cantonales, hors traversée de localité, pour des bénéficiaires privés |  | Fr. 500.- à Fr. 20 000.- (selon le temps consacré et la complexité du dossier |  |  |
+| 21. | Procédure d'exécution par substitution de l'établissement du plan d'immatriculation aux frais du propriétaire |  | Fr. 250.- à Fr. 2000.- |  |  |
 
 # Chapitre VII Département des finances[^23]
 
