@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110301-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° marzo 2011)
+del 27 gennaio 2005 (Stato 1° aprile 2011)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -148,13 +148,13 @@ MMP
 VMP
 BUT
 
-136.70
-245.60
-585.85
+93.50
+201.15
+562.95
 
-130.40
-246.20
-597.60
+89.80
+211.20
+578.00
 
 d 
 
@@ -175,13 +175,13 @@ la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-136.70
-245.60
-585.85
+93.50
+201.15
+562.95
 
-130.40
-246.20
-597.60
+89.80
+211.20
+578.00
 
 0.00
 0.00
@@ -210,11 +210,11 @@ aVMP  b MMP  a MMP  b VMP
 
 =
 
-565.80
-
-Aggiornato dai n. I delle O del DFF del 23 dic. 2010 (RU 2011 7) e dal 25 feb. 2011, in
-vigore dal 1° mar. 2011 (RU 2011 937).
+Aggiornato dal n. I dell'O del DFF del 2 apr. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1289).
 RS 632.10 all.
+
+515.90
 
 Contributi all’esportazione dei prodotti agricoli di base
 
@@ -235,7 +235,7 @@ b VMP  a MMP  b MMP  a VMP
 
 Altre esportazioni6
 
-393.90
+268.10
 Aliquota
 (fr./100 kg)
 
@@ -263,11 +263,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-586.10
+565.40
 
 =
 
-375.30
+256.80
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -296,11 +296,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-711.50
+685.40
 
 =
 
-242.40
+91.80
 Aliquota
 (fr./100 kg)
 
@@ -328,21 +328,23 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-726.00
+703.50
 
 =
 
-229.80
+113.20
 
 5. Dalle aliquote dei contributi all’esportazione calcolate vengono dedotti gli aiuti
-interni e il risultato viene ridotto del 30 %.
+interni e il risultato viene ridotto del 10 per cento.
 6. In deroga ai numeri 3–5 di cui sopra, per le seguenti materie prime del latte sono
 valide le aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un
+tenore, in peso, di acqua eccedente il 60 per cento e venga esportato in uno Stato
+membro dell’UE:
 6
 7
 
-Fatto salvo l’art. 2 n. 2.
-Fatto salvo l’art. 2 n. 2.
+Fatto salvo l’art. 2 cpv. 2.
+Fatto salvo l’art. 2 cpv. 2.
 
 3
 
@@ -350,8 +352,6 @@ Fatto salvo l’art. 2 n. 2.
 
 Tariffa doganale svizzera
 
-tenore, in peso, di acqua eccedente 60 % e venga esportato in uno Stato membro
-dell’UE:
 Voce della tariffa doganale
 
 Designazione dei prodotti di base
@@ -367,7 +367,7 @@ fabbricazione di gelati commestibili
 crema fresca, esclusa quella per la
 fabbricazione di gelati commestibili
 
-14.70 fr. per 100 kg prodotti
+18.90 fr. per 100 kg prodotti
 di base
 riduzione delle aliquote del
 15 % giusta i numeri 3–5
@@ -416,7 +416,10 @@ ex
 6028
 9019
 9022
-
+9023
+9028
+9031
+9032
 ex
 
 4
@@ -428,19 +431,23 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-150.60a
-58.06a
-109.70a
-30.25a
-29.60c
-29.60c
-29.60c
-29.60c
-29.60c
-29.60c
-29.60c
-29.60c
-20.15e
+193.65a
+74.65a
+141.05a
+38.90a
+34.20c
+34.20c
+34.20c
+34.20c
+34.20c
+34.20c
+34.20c
+34.20c
+25.90e
+0.00
+0.00
+0.00
+0.00
 0.00
 0.00
 0.00
@@ -460,19 +467,19 @@ verso altri Paesi
 0.00
 0.00
 
-150.60a
-58.06a, b
-109.70a
-30.25a
-27.50d
-27.50d
-27.50d
-27.50d
-27.50d
-27.50d
-27.50d
-27.50d
-20.15e
+193.65a
+74.65a, b
+141.05a
+38.90a
+32.60d
+32.60d
+32.60d
+32.60d
+32.60d
+32.60d
+32.60d
+32.60d
+25.90e
 0.00
 0.00
 14.65f, g
@@ -491,6 +498,10 @@ verso altri Paesi
 0.00
 0.00
 0.00
+0.00f
+18.89f
+53.55f
+0.00
 
 632.111.723.1
 
@@ -502,11 +513,7 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
-1702. 9023
-9028
-9031
-9032
-9033
+1702. 9033
 9034
 9038
 1703. 1010
@@ -521,18 +528,10 @@ gli Stati membri dell’UE
 0.00
 0.00
 0.00
-0.00
-0.00
-0.00
-0.00
 
 Per le esportazioni
 verso altri Paesi
 
-0.00f
-18.89f
-53.55f
-0.00
 0.00
 11.00f
 11.00f
@@ -556,19 +555,19 @@ g
 
 L’aliquota dei contributi all’esportazione si basa sul del dazio
 per le uova di trasformazione destinate all’industria alimentare.
-Essa è ridotta del 30 %.
+Essa è ridotta del 10 %.
 Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
 L’aliquota dei contributi all’esportazione è calcolata in base
 alla differenza di prezzi Svizzera – UE per farina di grano
 tenero giusta il Prot. n. 2 del 22 lug. 1972 riguardante taluni
 prodotti agricoli trasformati (RS 0.632.401.2). Essa è ridotta
-del 30 %.
+del 10 %.
 L’aliquota dei contributi all’esportazione è calcolata in base
 alla differenza di prezzi Svizzera – Mercato mondiale per
-farina di grano tenero. Essa è ridotta del 30 %.
+farina di grano tenero. Essa è ridotta del 10 %.
 L’aliquota dei contributi all’esportazione corrisponde
 al dazio per germi di frumento per la sgrossatura parziale
-per l’alimentazione umana. Essa è ridotta del 30 %.
+per l’alimentazione umana. Essa è ridotta del 10 %.
 Per le merci importate a un’aliquota di dazio ridotta fa stato
 tale aliquota.
 Allo stato di sciroppo
