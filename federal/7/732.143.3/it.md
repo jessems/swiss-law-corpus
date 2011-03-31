@@ -5,197 +5,95 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/379"
 title: "Ordinanza del 9 giugno 2006 sui controlli di sicurezza relativi alle persone nell'ambito degli impianti nucleari (OCSPN)"
 short: "OCSPN"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/379/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-379-20090101-it-pdf-a.pdf"
-format: "pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/379/20110401/it/xml/fedlex-data-admin-ch-eli-cc-2006-379-20110401-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-sui controlli di sicurezza relativi alle persone
-nell’ambito degli impianti nucleari
-
 732.143.3
+
+Ordinanza<br>sui controlli di sicurezza relativi alle persone<br>nell’ambito degli impianti nucleari
 
 (OCSPN)
-del 9 giugno 2006 (Stato 1° gennaio 2009)
+
+del 9 giugno 2006 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
-visto l’articolo 24 capoverso 4 della legge federale del 21 marzo 20031
-sull’energia nucleare,
+
+visto l’articolo 24 capoverso 4 della legge federale del 21 marzo 2003[^1]<br>sull’energia nucleare,
+
 ordina:
-Art. 1
 
-Requisito del controllo di sicurezza relativo alle persone
+###### Art. 1 Requisito del controllo di sicurezza relativo alle persone
 
-1 Per i seguenti gruppi di persone operanti negli impianti nucleari è necessario un
+<sup>1</sup>
 
-controllo di sicurezza relativo alle persone:
-a.
+Per i seguenti gruppi di persone operanti negli impianti nucleari è necessario un controllo di sicurezza relativo alle persone:
 
-impiegati in impianti nucleari che hanno accesso a informazioni classificate
-confidenziali in materia di impianti nucleari e di materiale nucleare;
+- a. impiegati in impianti nucleari che hanno accesso a informazioni classificate confidenziali in materia di impianti nucleari e di materiale nucleare;
+- b. impiegati in impianti nucleari che hanno accesso a informazioni classificate segrete in materia di impianti nucleari e di materiale nucleare;
+- c. persone che hanno accesso per un lungo periodo a informazioni classificate in materia di sistemi rilevanti per la sicurezza esterna o interna di impianti nucleari e di materiale nucleare;
+- d. persone che hanno accesso per un breve periodo a informazioni classificate in materia di sistemi rilevanti per la sicurezza esterna o interna di impianti nucleari o di materiale nucleare;
+- e. persone che operano nel settore della sicurezza esterna di impianti nucleari, segnatamente il personale di guardia.
 
-b.
+<sup>2</sup> Sono considerati impiegati in impianti nucleari le persone impiegate presso il titolare di un’autorizzazione di costruzione o d’esercizio per impianti nucleari (titolare dell’autorizzazione).
 
-impiegati in impianti nucleari che hanno accesso a informazioni classificate
-segrete in materia di impianti nucleari e di materiale nucleare;
+<sup>3</sup> Il titolare dell’autorizzazione redige una lista delle funzioni per le quali dev’essere eseguito un controllo di sicurezza relativo alle persone.
 
-c.
+###### Art. 2 Diritto applicabile
 
-persone che hanno accesso per un lungo periodo a informazioni classificate
-in materia di sistemi rilevanti per la sicurezza esterna o interna di impianti
-nucleari e di materiale nucleare;
+<sup>1</sup> Per le persone di cui all’articolo 1 capoverso 1 lettere a–c ed e, l’esecuzione e la conclusione del controllo di sicurezza relativo alle persone nonché il trattamento, l’utilizzazione e la conservazione dei dati rilevati sono retti dagli articoli 8–23 e 26–29 dell’ordinanza del 4 marzo 2011[^2] sui controlli di sicurezza relativi alle persone (OCSP).[^3]
 
-d.
+<sup>2</sup> Il titolare dell’autorizzazione è l’autorità richiedente ai sensi dell’articolo 14 OCSP.[^4]
 
-persone che hanno accesso per un breve periodo a informazioni classificate
-in materia di sistemi rilevanti per la sicurezza esterna o interna di impianti
-nucleari o di materiale nucleare;
+<sup>3</sup> Per le persone di cui all’articolo 1 capoverso 1 lettera d il controllo di sicurezza è retto dall’articolo 5.
 
-e.
+###### Art. 3 Livelli di controllo[^5]
 
-persone che operano nel settore della sicurezza esterna di impianti nucleari,
-segnatamente il personale di guardia.
+<sup>1</sup> Per le persone di cui all’articolo 1 capoverso 1 lettere a, c ed e il controllo di sicurezza di base è eseguito secondo l’articolo 10 OCSP[^6].
 
-2 Sono considerati impiegati in impianti nucleari le persone impiegate presso il
+<sup>2</sup> Per le persone di cui all’articolo 1 capoverso 1 lettera b è eseguito il controllo di sicurezza ampliato secondo l’articolo 11 OCSP.
 
-titolare di un’autorizzazione di costruzione o d’esercizio per impianti nucleari (titolare dell’autorizzazione).
-3 Il titolare dell’autorizzazione redige una lista delle funzioni per le quali dev’essere
+###### Art. 4[^7] Decisione concernente la sicurezza delle persone
 
-eseguito un controllo di sicurezza relativo alle persone.
-Art. 2
+<sup>1</sup> L’Ispettorato federale della sicurezza nucleare (IFSN) decide se, e eventualmente con quali oneri, può essere attribuita una funzione secondo l’articolo 1 capoverso 1.
 
-Diritto applicabile
+<sup>2</sup> Può avere preliminarmente un colloquio con la persona sottoposta al controllo per chiarire le questioni in sospeso e, in tale contesto, farsi assistere dall’autorità di controllo.
 
-1 Per le persone di cui all’articolo 1 capoverso 1 lettere a–c ed e, l’esecuzione e la
+<sup>3</sup> Informa la persona sottoposta al controllo in merito alla propria decisione.
 
-conclusione del controllo di sicurezza relativo alle persone nonché il trattamento,
-l’utilizzazione e la conservazione dei dati rilevati sono retti dagli articoli 8–22 e 25–
+<sup>4</sup> Se l’autorità di controllo ha emanato una decisione secondo l’articolo 22 capoverso 1 lettere b–d OCSP[^8], l’IFSN informa per scritto detta autorità qualora dovesse decidere che la funzione secondo l’articolo 1 capoverso 1 può essere attribuita.
 
-RU 2006 2481
-1
-RS 732.1
+###### Art. 5 Controllo di sicurezza relativo alle persone in casi speciali
 
-1
+<sup>1</sup> L’IFSN decide in merito alla sicurezza delle persone di cui all’articolo 1 capoverso 1 lettera d, senza che sia eseguito un controllo di sicurezza relativo alle persone secondo l’OCSP[^9].[^10]
 
-732.143.3
+<sup>2</sup>
 
-Energia
+In luogo di ciò, esso può fondarsi segnatamente sulle informazioni concernenti la sicurezza relativa alle persone fornite da:
 
-27 dell’ordinanza del 19 dicembre 20012 sui controlli di sicurezza relativi alle persone (OCSP).
-2 Il
+- a. un’impresa svizzera o estera per la quale la persona sottoposta al controllo ha lavorato o lavora;
+- b. una camera di commercio svizzera o estera;
+- c. un’autorità estera dello Stato di origine della persona sottoposta al controllo.
 
-titolare dell’autorizzazione è l’autorità richiedente ai sensi dell’articolo 13
-OCSP.
+<sup>3</sup> Se i risultati scaturiti dalle informazioni di cui al capoverso 2 sono insufficienti, l’IFSN può tuttavia sottoporre una persona domiciliata in Svizzera a un controllo di sicurezza relativo alle persone secondo gli articoli 2–4. Un diritto all’esecuzione di un tale controllo non è dato.[^11]
 
-3 Per le persone di cui all’articolo 1 capoverso 1 lettera d il controllo di sicurezza è
-retto dall’articolo 5.
+###### Art. 6 Disposizione transitoria
 
-Art. 3
+Le dichiarazioni di sicurezza già rilasciate rimangono valide fino a quando non sia stato effettuato un nuovo controllo di sicurezza conformemente alle prescrizioni della presente ordinanza.
 
-Scaglionamento dei controlli di sicurezza
-
-1 Per le persone di cui all’articolo 1 capoverso 1 lettere a, c ed e il controllo di sicu-
-
-rezza di base è eseguito secondo l’articolo 10 OCSP3.
-2 Per le persone di cui all’articolo 1 capoverso 1 lettera b è eseguito il controllo di
-
-sicurezza ampliato secondo l’articolo 11 OCSP.
-Art. 44
-
-Decisione concernente la sicurezza delle persone
-
-1 L’Ispettorato federale della sicurezza nucleare (IFSN) decide in merito alla sicu-
-
-rezza delle persone; nella sua decisione non è vincolato da quella del servizio specializzato di cui all’articolo 21 capoverso 1 OCSP5. L’IFSN stabilisce se la funzione
-può essere trasferita e, in caso affermativo, con quali oneri.
-2 L’IFSN può rinunciare a prendere una decisione qualora concordi con l’esito della
-
-decisione presa dal servizio specializzato ai sensi dell’articolo 21 capoverso 1 lettere a–c OCSP; esso ne informa la persona sottoposta al controllo e il titolare
-dell’autorizzazione senza una forma specifica. In tal caso, la funzione non può
-essere trasferita alla persona sottoposta al controllo se vi è una decisione sui rischi
-negativa; se vi è una decisione sui rischi vincolata, la funzione può essere trasferita
-soltanto se sono adempiuti gli oneri menzionati in siffatta decisione.
-3 Se la sua decisione si discosta da quella del servizio specializzato, l’IFSN informa
-per scritto tale servizio entro 30 giorni dal ricevimento della decisione di quest’ultimo. In caso contrario il servizio specializzato indica nel sistema informatizzato per
-i controlli di sicurezza relativi alle persone (SIBAD) di cui all’articolo 18 OCSP che
-la decisione dell’IFSN è conforme alla sua.
-4 L’IFSN e il titolare dell’autorizzazione possono, con il consenso scritto della
-persona sottoposta al controllo, consultarne il fascicolo. Possono avere un colloquio
-con lei per chiarire le questioni in sospeso e farsi assistere dal servizio specializzato.
-
-2
-3
-4
-5
-
-2
-
-RS 120.4
-RS 120.4
-Nuovo testo giusta il n. 16 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-RS 120.4
-
-Controlli di sicurezza relativi alle persone nell’ambito degli impianti nucleari
-
-Art. 5
-
-732.143.3
-
-Controllo di sicurezza relativo alle persone in casi speciali
-
-1 L’IFSN decide in merito alla sicurezza delle persone di cui all’articolo 1 capo-
-
-verso 1 lettera d, senza che sia eseguito un controllo di sicurezza relativo alle persone secondo l’OCSP6.7
-2 In luogo di ciò, esso può fondarsi segnatamente sulle informazioni concernenti la
-
-sicurezza relativa alle persone fornite da:
-a.
-
-un’impresa svizzera o estera per la quale la persona sottoposta al controllo
-ha lavorato o lavora;
-
-b.
-
-una camera di commercio svizzera o estera;
-
-c.
-
-un’autorità estera dello Stato di origine della persona sottoposta al controllo.
-
-3 Se i risultati scaturiti dalle informazioni di cui al capoverso 2 sono insufficienti,
-
-l’IFSN può tuttavia sottoporre una persona domiciliata in Svizzera a un controllo di
-sicurezza relativo alle persone secondo gli articoli 2–4. Un diritto all’esecuzione di
-un tale controllo non è dato.8
-Art. 6
-
-Disposizione transitoria
-
-Le dichiarazioni di sicurezza già rilasciate rimangono valide fino a quando non sia
-stato effettuato un nuovo controllo di sicurezza conformemente alle prescrizioni
-della presente ordinanza.
-Art. 7
-
-Entrata in vigore
+###### Art. 7 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2006.
 
-6
-7
-8
-
-RS 120.4
-Nuovo testo giusta il n. 16 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-Nuovo testo giusta il n. 16 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RS 732.21).
-
-3
-
-732.143.3
-
-4
-
-Energia
+[^1]: RS 732.1
+[^2]: RS 120.4
+[^3]: Nuovo testo giusta il n. 6 dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+[^4]: Nuovo testo giusta il n. 6 dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+[^5]: Nuovo testo giusta il n. 6 dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+[^6]: RS 120.4
+[^7]: Nuovo testo giusta il n. 6 dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+[^8]: RS 120.4
+[^9]: RS 120.4
+[^10]: Nuovo testo giusta il n. 16 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+[^11]: Nuovo testo giusta il n. 16 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
