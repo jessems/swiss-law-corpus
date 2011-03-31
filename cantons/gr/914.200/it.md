@@ -3,108 +3,107 @@ jurisdiction: "GR"
 number: "914.200"
 title: "Sömmerungsverordnung"
 lang: "it"
-version: "2008-12-01"
-source: "https://www.lexfind.ch/tolv/51689/it"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/263456/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9788"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-914.200
-
 Ordinanza sull'estivazione (OEst)
-visto l'art. 45 della Costituzione cantonale 1)
+
+del 11 novembre 2008 (stato 1 aprile 2011)
+
 emanata dal Governo l'11 novembre 2008
-Art. 1
-Per ogni azienda d'estivazione va designato un responsabile (responsabile Responsabile
-dell'alpe). Il responsabile dell'alpe è la persona di riferimento per le dell'alpe
-autorità ed è competente per l'informazione dei detentori di animali,
-nonché dei proprietari fondiari per quanto concerne le aziende
-d'estivazione.
-Art. 2
-Effettivi di animali nei quali vi sono animali destinati all'estivazione nel Quarantena
-Cantone dei Grigioni non possono essere modificati con l'arrivo di altri
-animali durante i 20 giorni precedenti il trasferimento all'alpe.
-Art. 3
-Prima del trasporto di animali alla zona di estivazione i veicoli per il Trasporto
-trasporto degli animali devono essere puliti e disinfettati.
-Art. 4
-Il detentore di animali o il responsabile dell'alpe deve annunciare con Conduzione di
-almeno cinque giorni di anticipo al Comando cantonale di polizia la bestiame
-conduzione di bestiame o di greggi di pecore per lunghi tratti su strade di
-transito.
-Art. 5
-Per l'ispezione e la cura di animali devono essere messi a disposizione Ispezione e cura
-dispositivi adeguati (palizzata, gabbia di contenimento, travaglio per il
-pareggio degli unghioni, ecc.).
-Art. 6
-Per ogni alpe i comuni stilano un elenco del bestiame extracantonale Comuni
-estivato secondo le istruzioni dell'Ufficio.
 
-1) CSC 110.100
+visto l'art. 45 della Costituzione cantonale[^1]
 
-1.1.2009
+###### Art. 1 Responsabile dell'alpe
 
-1
+<sup>1</sup> Per ogni azienda d'estivazione va designato un responsabile (responsabile dell'alpe). Il responsabile dell'alpe è la persona di riferimento per le autorità ed è competente per l'informazione dei detentori di animali, nonché dei proprietari fondiari per quanto concerne le aziende d'estivazione.
 
-914.200
+###### Art. 2 Quarantena
 
-Carbonchio
-sintomatico
+<sup>1</sup> Effettivi di animali nei quali vi sono animali destinati all'estivazione nel Cantone dei Grigioni non possono essere modificati con l'arrivo di altri animali durante i 20 giorni precedenti il trasferimento all'alpe.
 
-Aborto
+<sup>2</sup> Per modifiche degli effettivi di animali in seguito all'arrivo di pecore vige una quarantena di 28 giorni. \*
 
-Cheratocongiuntivite
+###### Art. 3 Trasporto
 
-Lotta alla zoppina
+<sup>1</sup> Prima del trasporto di animali alla zona di estivazione i veicoli per il trasporto degli animali devono essere puliti e disinfettati.
 
-Trasporto di
-animali vivi
+###### Art. 4 Conduzione di bestiame
 
-Entrata in vigore
+<sup>1</sup> Il detentore di animali o il responsabile dell'alpe deve annunciare con almeno cinque giorni di anticipo al Comando cantonale di polizia la conduzione di bestiame o di greggi di pecore per lunghi tratti su strade di transito.
 
-Ordinanza sull'estivazione (OEst)
+###### Art. 5 Ispezione e cura
 
-Art. 7
-1
-L'Ufficio indica gli alpi e i pascoli sui quali i giovani bovini devono
-essere vaccinati contro il carbonchio sintomatico.
-2
-Gli alpi così indicati vengono pubblicati nel Foglio ufficiale cantonale.
-3
-Il vaccino viene messo a disposizione dall'Ufficio.
-Art. 8
-Ungulati che mostrano sintomi di aborto o che hanno già abortito devono
-essere isolati dal branco. Essi vanno tenuti isolati dal branco finché non è
-conclusa la visita veterinaria, incluse le misure igieniche e terapeutiche.
-Art. 9
-1
-Non possono essere condotti sugli alpi e sui pascoli d'estivazione gli
-animali che mostrano sintomi clinici della cheratocongiuntivite infettiva
-(cecità dei camosci, ICC ), come, segnatamente, occhi molto arrossati,
-aderenze purulente od opacità oculare.
-2
-Le pecore che durante il controllo per il carico dell'alpe mostrano una
-secrezione lacrimale anormale molto marcata possono accedere
-all'estivazione solo dopo una cura con esito positivo.
-Art. 10
-Le pecore condotte sull'alpe e sui pascoli d'estivazione devono essere
-curate conformemente alle direttive tecniche sulla zoppina del Servizio
-consultivo e sanitario in materia di allevamento di piccoli ruminanti.
-2
-In casi motivati l'Ufficio può autorizzare delle eccezioni.
-1
+<sup>1</sup> Per l'ispezione e la cura di animali devono essere messi a disposizione dispositivi adeguati (palizzata, gabbia di contenimento, travaglio per il pareggio degli unghioni, ecc.).
 
-Art. 11
-Animali feriti o malati possono essere trasportati solo con un elicottero, se
-il veterinario competente o il suo rappresentante è stato informato in via
-preliminare. Il veterinario decide se e a quali condizioni entri in
-considerazione un trasporto di animali vivi, e sostiene, per quanto
-necessario, l'organizzazione dell'intervento di un elicottero.
-Art. 12
-La presente ordinanza entra in vigore con la legge sulla veterinaria 1).
+###### Art. 6 Comuni
 
-1) Posta in vigore il 1° dicembre 2008 con DG dell'11 novembre 2008
+<sup>1</sup> Per ogni alpe i comuni stilano un elenco del bestiame extracantonale estivato secondo le istruzioni dell'Ufficio.
 
-2
+###### Art. 7 Carbonchio sintomatico
 
-1.1.2009
+<sup>1</sup> L'Ufficio indica gli alpi e i pascoli a rischio di carbonchio sintomatico e li pubblica sul Foglio ufficiale cantonale. \*
+
+<sup>2</sup> Focolai di malattia vanno notificati all'Ufficio. \*
+
+<sup>3</sup> … \*
+
+###### Art. 8 Aborto
+
+<sup>1</sup> Ungulati che mostrano sintomi di aborto o che hanno già abortito devono essere isolati dal branco. Essi vanno tenuti isolati dal branco finché non è conclusa la visita veterinaria, incluse le misure igieniche e terapeutiche.
+
+###### Art. 9 Cheratocongiuntivite
+
+<sup>1</sup> Non possono essere condotti sugli alpi e sui pascoli d'estivazione gli animali che mostrano sintomi clinici della cheratocongiuntivite infettiva (cecità dei camosci, ICC), come, segnatamente, occhi molto arrossati, aderenze purulente od opacità oculare.
+
+<sup>2</sup> Le pecore che durante il controllo per il carico dell'alpe mostrano sintomi di malattia molto marcati possono accedere all'estivazione solo dopo una cura con esito positivo. \*
+
+<sup>3</sup> Focolai di malattia che si sviluppano durante l'estivazione vanno notificati all'Ufficio. Le misure di lotta devono avvenire in accordo con l'Ufficio. \*
+
+###### Art. 10 Zoppina \*
+
+<sup>1</sup> Le pecore estivate in aziende domestiche, su pascoli comunitari o alpi devono essere curate conformemente alle direttive tecniche sulla zoppina del Servizio consultivo e sanitario in materia di allevamento di piccoli ruminanti. \*
+
+<sup>2</sup> In casi motivati l'Ufficio può autorizzare delle eccezioni.
+
+###### Art. 11 Trasporto di animali vivi
+
+<sup>1</sup> Animali feriti o malati possono essere trasportati solo con un elicottero, se il veterinario competente o il suo rappresentante è stato informato in via preliminare. Il veterinario decide se e a quali condizioni entri in considerazione un trasporto di animali vivi, e sostiene, per quanto necessario, l'organizzazione dell'intervento di un elicottero.
+
+###### Art. 12 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore con la legge sulla veterinaria[^2].
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 11.11.2008 | 01.12.2008 | atto normativo | prima versione | - |
+| 22.02.2011 | 01.04.2011 | Art. 2 cpv. 2 | modifica | - |
+| 22.02.2011 | 01.04.2011 | Art. 7 cpv. 1 | modifica | - |
+| 22.02.2011 | 01.04.2011 | Art. 7 cpv. 2 | modifica | - |
+| 22.02.2011 | 01.04.2011 | Art. 7 cpv. 3 | abrogazione | - |
+| 22.02.2011 | 01.04.2011 | Art. 9 cpv. 2 | modifica | - |
+| 22.02.2011 | 01.04.2011 | Art. 9 cpv. 3 | modifica | - |
+| 22.02.2011 | 01.04.2011 | Art. 10 | modifica titolo | - |
+| 22.02.2011 | 01.04.2011 | Art. 10 cpv. 1 | modifica | - |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 11.11.2008 | 01.12.2008 | prima versione | - |
+| Art. 2 cpv. 2 | 22.02.2011 | 01.04.2011 | modifica | - |
+| Art. 7 cpv. 1 | 22.02.2011 | 01.04.2011 | modifica | - |
+| Art. 7 cpv. 2 | 22.02.2011 | 01.04.2011 | modifica | - |
+| Art. 7 cpv. 3 | 22.02.2011 | 01.04.2011 | abrogazione | - |
+| Art. 9 cpv. 2 | 22.02.2011 | 01.04.2011 | modifica | - |
+| Art. 9 cpv. 3 | 22.02.2011 | 01.04.2011 | modifica | - |
+| Art. 10 | 22.02.2011 | 01.04.2011 | modifica titolo | - |
+| Art. 10 cpv. 1 | 22.02.2011 | 01.04.2011 | modifica | - |
+
+[^1]: CSC 110.100
+[^2]: Posta in vigore il 1° dicembre 2008 con DG dell'11 novembre 2008
