@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "811.314"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Patienten und Patientinnen"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/88979/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/88982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17989"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Einrichtung
 3) SR 210
 4) SR 220
 
-2/2010
+2/2011
 
 1
 
@@ -110,7 +110,7 @@ die für die Untersuchung, Behandlung und Pflege notwendigen Angaben
 
 2
 
-2/2010
+2/2011
 
 Rechtsstellung der Patienten und Patientinnen - RRV
 
@@ -145,8 +145,7 @@ die Zustimmung verzichtet werden, wenn die Zustimmungsberechtigten
 nicht rechtzeitig erreichbar sind oder deren Entscheid nicht rechtzeitig
 eintrifft.
 2)4 Vorbehalten bleiben die Bestimmungen des Gesundheitsgesetzes 1)
-über die Patientenverfügung und über den Verzicht auf
-lebensverlängernde Massnahmen.
+über die Patientenverfügung und über den Verzicht auf lebensverlängernde Massnahmen.
 § 12
 1
 Sind die Patienten oder Patientinnen urteilsfähig, aber unmündig oder
@@ -170,7 +169,7 @@ und Patientinnen
 1) 810.1
 2) Fassung gemäss RRV vom 25. Mai 2010, in Kraft gesetzt auf den 1. Juni 2010.
 
-2/2010
+2/2011
 
 3
 
@@ -187,10 +186,13 @@ Behandlungsauftrag
 Ausdehnung
 von Operationen
 
+Nachbehandlung
+
 § 13
-1
-Der Behandlungsauftrag umfasst alle Vorkehren, die nach den Erkenntnissen der medizinischen Wissenschaft zur Besserung des Gesundheitszustandes nötig sind.
-1)2 Die Patienten und Patientinnen können jederzeit die Vornahme
+1)1 Der Behandlungsauftrag umfasst alle Vorkehren, die nach den Erkenntnissen der medizinischen Wissenschaft zur Besserung des Gesundheitszustandes nötig sind. Bei unheilbar kranken und sterbenden Menschen
+umfasst der Behandlungsauftrag auch die angemessene Behandlung
+mittels medizinischer, pflegerischer und begleitender Palliativmassnahmen.
+2)2 Die Patienten und Patientinnen können jederzeit die Vornahme
 einzelner medizinischer Vorkehren ablehnen oder den Behandlungsauftrag
 gänzlich widerrufen. Bestehen sie entgegen dem ärztlichen Rat auf
 Abbruch der Behandlung oder Entlassung aus der Einrichtung, haben sie
@@ -210,32 +212,26 @@ weiteren Massnahmen rechtzeitig zu unterrichten.
 2
 Die Patienten und Patientinnen und gegebenenfalls ihre nächsten
 Angehörigen sind über die Pflege und die Behandlung nach der Entlassung zu unterrichten. Nach Möglichkeit sollen sie zur Selbsthilfe angeleitet oder auf geeignete Hilfsdienste aufmerksam gemacht werden.
-
-Nachbehandlung
-
 1
 
-Krankengeschichte
+1) Fassung gemäss RRV vom 22. März 2011, in Kraft gesetzt auf den 1 . April
+
+2011.
+
+2) Fassung gemäss RRV vom 25. Mai 2010, in Kraft gesetzt auf den 1. Juni 2010.
+
+4
+
+2/2011
+
+Rechtsstellung der Patienten und Patientinnen - RRV
 
 § 16
 1)1 Über die Patienten und Patientinnen wird eine Krankengeschichte
 geführt. Diese bleibt Eigentum der Einrichtung und wird während mindestens zehn Jahren nach Abschluss der letzten Behandlung aufbewahrt.
-
-1) Fassung gemäss RRV vom 25. Mai 2010, in Kraft gesetzt auf den 1. Juni 2010.
-
-4
-
-2/2010
-
-Rechtsstellung der Patienten und Patientinnen - RRV
-
-811.314
-
+2
 Besteht für weitere Aufbewahrung kein Bedarf, wird die Krankengeschichte vernichtet. Auf schriftliches Gesuch des Patienten oder der
 Patientin kann die Krankengeschichte stattdessen herausgegeben werden.
-
-2
-
 § 17
 Der Patient und die Patientin kann namentlich Einsicht in folgende
 Unterlagen oder Kopien davon verlangen:
@@ -270,13 +266,19 @@ Recht auf Auskunft und Einsicht in die Krankengeschichte auch der
 gesetzlichen Vertretung zu, soweit der urteilsfähige Patient oder die
 Patientin nicht widersprechen.
 
-2/2010
+811.314
+
+Krankengeschichte
 
 Einsicht in
 die Krankengeschichte
 
 Einsicht durch
 Dritte
+
+1) Fassung gemäss RRV vom 25. Mai 2010, in Kraft gesetzt auf den 1. Juni 2010.
+
+2/2011
 
 5
 
@@ -332,7 +334,7 @@ grösstmöglicher Schonung der betroffenen Person zu erfolgen.
 
 6
 
-2/2010
+2/2011
 
 Rechtsstellung der Patienten und Patientinnen - RRV
 
@@ -381,7 +383,7 @@ Im Rahmen des Verwaltungsverfahrens und des verwaltungsinternen
 Rekursverfahrens hat die zuständige Behörde die Fachkommission vor
 ihrem Entscheid beizuziehen.
 
-2/2010
+2/2011
 
 Fachkommission
 Psychiatrie
@@ -421,4 +423,4 @@ gemäss RRV betreffend Heilmittel (Heilmittelverordnung) vom
 
 8
 
-2/2010
+2/2011
