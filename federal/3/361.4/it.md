@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20100101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul Registro nazionale di polizia
 
 361.4
 
-del 15 ottobre 2008 (Stato 1° gennaio 2010)
+del 15 ottobre 2008 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 17 capoverso 8 lettera a e 19 della legge federale del
@@ -164,7 +164,7 @@ e.
 l’Ufficio di comunicazione in materia di riciclaggio di denaro;
 
 Nuovo testo giusta il n. II 17 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 Registro nazionale di polizia
 
@@ -193,12 +193,9 @@ j.
 il Comando della sicurezza militare, per l’adempimento dei suoi compiti di
 polizia giudiziaria e di polizia di sicurezza in ambito militare;
 
-k.
-
-l’autorità incaricata di effettuare i controlli di sicurezza conformemente
-all’articolo 21 capoverso 1 della legge federale del 21 marzo 19975 sulle
+k.5 le autorità incaricate di effettuare i controlli di sicurezza conformemente
+all’articolo 21 capoverso 1 della legge federale del 21 marzo19976 sulle
 misure per la salvaguardia della sicurezza interna (LMSI);
-
 l.
 
 il consulente per la protezione dei dati di fedpol;
@@ -235,31 +232,30 @@ La durata di conservazione dei dati è retta:
 7
 8
 9
+10
 
 a.
 
-per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 20086;
+per i dati del sistema IPAS, dall’articolo 9 dell’ordinanza IPAS del 15 ottobre 20087;
 
 b.
 
 per i dati del sistema JANUS, dall’articolo 22 dell’ordinanza JANUS del
-15 ottobre 20087;
+15 ottobre 20088;
 
 c.
 
 per i dati del sistema RIPOL, dall’articolo 20 dell’ordinanza RIPOL del
-15 ottobre 20088;
+15 ottobre 20089;
 
 d.
 
 per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del
-7 maggio 20089;
+7 maggio 200810;
 
-e.
-
-per i dati dei sistemi d’informazione di polizia dei Cantoni partecipanti, dal
-diritto cantonale applicabile.
 RS 351.1
+Nuovo testo giusta il n. 5 dell'all. 3 dell'O del 4 mar. 2011 sui controlli di sicurezza
+relativi alle persone, in vigire dal 1° apr. 2011 (RU 2011 1031).
 RS 120
 RS 361.2
 RS 360.2
@@ -272,18 +268,23 @@ RS 362.0
 
 Coordinamento e prestazioni di servizio della polizia
 
+e.
+
+per i dati dei sistemi d’informazione di polizia dei Cantoni partecipanti, dal
+diritto cantonale applicabile.
+
 Art. 7
 
 Archiviazione
 
-1 In virtù dell’articolo 21 della legge federale del 19 giugno 199210 sulla protezione
+1 In virtù dell’articolo 21 della legge federale del 19 giugno 199211 sulla protezione
 
 dei dati, la consegna all’Archivio federale di dati provenienti dai sistemi
-d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dalla legge federale del 26 giugno 199811 sull’archiviazione.
+d’informazione di cui all’articolo 2 capoverso 2 lettere a–c è retta dalla legge federale del 26 giugno 199812 sull’archiviazione.
 2 La consegna all’Archivio federale di dati provenienti dai sistemi d’informazione di
 
 cui all’articolo 2 capoverso 2 lettera d è disciplinata dall’articolo 47 dell’ordinanza
-N-SIS del 7 maggio 200812.
+N-SIS del 7 maggio 200813.
 3
 
 La consegna per l’archiviazione di dati provenienti dai sistemi d’informazione di
@@ -300,22 +301,22 @@ zione dei dati è retto:
 a.
 
 per le registrazioni del sistema JANUS, dall’articolo 25 dell’ordinanza
-JANUS del 15 ottobre 200813;
+JANUS del 15 ottobre 200814;
 
 b.
 
 per le registrazioni del sistema IPAS, dall’articolo 11 dell’ordinanza IPAS
-del 15 ottobre 200814;
+del 15 ottobre 200815;
 
 c.
 
 per le registrazioni del sistema RIPOL, dall’articolo 17 dell’ordinanza
-RIPOL 15 ottobre 200815;
+RIPOL 15 ottobre 200816;
 
 d.
 
 per le registrazioni del sistema N-SIS, dagli articoli 49–50 dell’ordinanza
-N-SIS del 7 maggio 200816;
+N-SIS del 7 maggio 200817;
 
 e.
 
@@ -324,20 +325,14 @@ per le registrazioni dai sistemi d’informazione di polizia dei Cantoni parteci
 2 Le persone i cui dati non sono stati trattati nei sistemi ne sono informate da fedpol
 
 tre anni dopo la ricezione della loro richiesta.
-Art. 9
 
-Responsabilità della gestione
-
-Fedpol è responsabile della gestione del Registro. Adotta in particolare le misure
-necessarie per garantire la protezione e la sicurezza dei dati.
-
-10
 11
 12
 13
 14
 15
 16
+17
 
 4
 
@@ -351,9 +346,15 @@ RS 362.0
 
 Registro nazionale di polizia
 
-Art. 10
+Art. 9
 
 361.4
+
+Responsabilità della gestione
+
+Fedpol è responsabile della gestione del Registro. Adotta in particolare le misure
+necessarie per garantire la protezione e la sicurezza dei dati.
+Art. 10
 
 Obblighi di diligenza
 
@@ -388,7 +389,7 @@ Sicurezza dei dati
 
 1 Per la salvaguardia della sicurezza dei dati si applicano l’ordinanza del 14 giugno
 
-199317 relativa alla legge federale sulla protezione dei dati, l’ordinanza del 26 settembre 200318 concernente l’informatica e la telecomunicazione nell’Amministrazione federale nonché le istruzioni del CIC del 27 settembre 2004 sulla sicurezza
+199318 relativa alla legge federale sulla protezione dei dati, l’ordinanza del 26 settembre 200319 concernente l’informatica e la telecomunicazione nell’Amministrazione federale nonché le istruzioni del CIC del 27 settembre 2004 sulla sicurezza
 informatica nell’Amministrazione federale.
 2 I servizi collegati prendono i provvedimenti tecnici e organizzativi necessari conformemente alle disposizioni in materia di protezione dei dati, al fine di impedire
 l’accesso ai dati alle persone non autorizzate.
@@ -406,18 +407,8 @@ Art. 14
 Confederazione. La Confederazione finanzia l’allacciamento e la gestione delle linee
 di trasmissione dei dati fino a un raccordo centrale (distributore principale) situato
 nel capoluogo cantonale.
-2 I Cantoni assumono le spese:
-
-17
 18
-
-a.
-
-per l’acquisto e la manutenzione delle loro apparecchiature;
-
-b.
-
-per l’installazione e la gestione della distribuzione capillare sul loro territorio.
+19
 
 RS 235.11
 RS 172.010.58
@@ -428,12 +419,22 @@ RS 172.010.58
 
 Coordinamento e prestazioni di servizio della polizia
 
+2 I Cantoni assumono le spese:
+
+a.
+
+per l’acquisto e la manutenzione delle loro apparecchiature;
+
+b.
+
+per l’installazione e la gestione della distribuzione capillare sul loro territorio.
+
 Sezione 5: Disposizioni finali
 Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 novembre 200619 sulla fase pilota del Registro nazionale di
+L’ordinanza del 22 novembre 200620 sulla fase pilota del Registro nazionale di
 polizia è abrogata.
 Art. 16
 
@@ -441,7 +442,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 dicembre 2008.
 
-19
+20
 
 6
 
@@ -451,7 +452,7 @@ La presente ordinanza entra in vigore il 5 dicembre 2008.
 
 Registro nazionale di polizia
 
-Allegato20
+Allegato21
 (art. 5 cpv. 3)
 
 Diritti d’accesso al Registro nazionale di polizia
@@ -620,26 +621,16 @@ X
 
 X
 
-Berna, Criminalità economica
-
-X
-
-X
-
-X
-
-X
-
-X
-
 Polizia giudiziaria federale
 
 Ministero pubblico della Confederazione
 
-20
+21
 
 Nuovo testo giusta il n. II 17 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+informative della Confederazione (RU 2009 6937). Aggiornato dal n. 5 dell'all. 3 all'O
+del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011
+(RU 2011 1031).
 
 7
 
@@ -661,6 +652,18 @@ competente
 
 Fonte
 d’informazione
+
+Berna, Criminalità economica
+
+X
+
+X
+
+X
+
+X
+
+X
 
 CC AGCI
 
@@ -1250,6 +1253,15 @@ X
 
 X
 
+Sicurezza militare
+
+Stato maggiore dell’esercito/Cancelleria federale
+
+Autorità di controllo della Confederazione competenti per controlli di
+sicurezza relativi alle persone
+
+10
+
 Identificazione delle
 persone
 
@@ -1274,17 +1286,6 @@ X
 X
 
 X
-
-Sicurezza militare
-
-Stato maggiore del capo dell’esercito
-
-Protezione delle informazioni
-delle opere, Servizio
-per i controlli di sicurezza
-alle persone
-
-10
 
 361.4
 

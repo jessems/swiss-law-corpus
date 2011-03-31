@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordonnance du 15 octobre 2008 sur l'index national de police"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20100101-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’index national de police
 
 361.4
 
-du 15 octobre 2008 (Etat le 1er janvier 2010)
+du 15 octobre 2008 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 17, al. 8, let. a, et 19 de la loi fédérale du 13 juin 2008 sur les systèmes
@@ -140,9 +140,9 @@ Art. 5
 
 Autorisations d’accès
 
-1 Les unités organisationnelles suivantes de la Confédération disposent d’un accès
+1 Les unités administratives suivantes de la Confédération disposent d’un accès en
 
-en ligne aux données désignées à l’art. 4:
+ligne aux données désignées à l’art. 4: 3
 a.
 
 la Police judiciaire fédérale;
@@ -151,26 +151,27 @@ b.
 
 le Ministère public de la Confédération;
 
-c.3 le Service de renseignement de la Confédération;
-
+c.4 le Service de renseignement de la Confédération;
+d.
 3
+4
 
 2
 
-d.
-
 le Service fédéral de sécurité;
 
-e.
-
-le Bureau de communication en matière de blanchiment d’argent;
-
-Nouvelle teneur selon le ch. II 17 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de
+sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
+Nouvelle teneur selon le ch. II 17 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 
 Index national de police
 
 361.4
+
+e.
+
+le Bureau de communication en matière de blanchiment d’argent;
 
 f.
 
@@ -179,7 +180,7 @@ le service chargé de l’exploitation du RIPOL;
 g.
 
 l’Office fédéral de la justice, pour l’accomplissement des tâches prévues par
-la loi fédérale du 20 mars 1981 sur l’entraide pénale internationale4;
+la loi fédérale du 20 mars 1981 sur l’entraide pénale internationale5;
 
 h.
 
@@ -193,12 +194,7 @@ j.
 
 le commandement de la Sécurité militaire pour l’accomplissement de ses tâches de police judiciaire et de police de sécurité dans le domaine de l’armée;
 
-k.
-
-l’autorité chargée d’effectuer les contrôles de sécurité selon l’art. 21, al. 1,
-de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien
-de la sûreté intérieure5;
-
+k. 6 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes en vertu de l’art. 21, al. 1, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure7;
 l.
 
 le conseiller à la protection des données de fedpol;
@@ -225,39 +221,37 @@ Durée de conservation
 
 La durée de conservation des données découle:
 
-4
 5
 6
 7
 8
 9
+10
+11
 
 a.
 
 pour les données issues du système-source IPAS, de l’art. 9 de l’ordonnance
-IPAS du 15 octobre 20086;
+IPAS du 15 octobre 20088;
 
 b.
 
 pour les données issues du système-source JANUS, de l’art. 22 de
-l’ordonnance JANUS du 15 octobre 20087;
+l’ordonnance JANUS du 15 octobre 20089;
 
 c.
 
 pour les données issues du système-source RIPOL, de l’art. 20 de
-l’ordonnance RIPOL du 15 octobre 20088;
+l’ordonnance RIPOL du 15 octobre 200810;
 
 d.
 
 pour les données issues du système-source N-SIS, des art. 43 à 45 de
-l’ordonnance N-SIS du 7 mai 20089;
-
-e.
-
-pour les données issues des systèmes d’information de police des cantons
-participants, du droit cantonal applicable.
+l’ordonnance N-SIS du 7 mai 200811;
 
 RS 351.1
+Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de
+sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
 RS 120
 RS 361.2
 RS 360.2
@@ -270,19 +264,24 @@ RS 362.0
 
 Coordination et prestation de service de la police
 
+e.
+
+pour les données issues des systèmes d’information de police des cantons
+participants, du droit cantonal applicable.
+
 Art. 7
 
 Archivage
 
 1 Conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des
 
-données10, la remise de données du système d’information aux Archives fédérales
+données12, la remise de données du système d’information aux Archives fédérales
 selon l’art. 2, al. 2, let. a à c est régie par la loi fédérale du 26 juin 1998 sur
-l’archivage11.
+l’archivage13.
 2 La remise aux Archives fédérales de données issues du système d’information au
 
 sens de l’art 2, al. 2, let. d, est régie par l’art. 47 de l’ordonnance N-SIS du 7 mai
-200812.
+200814.
 3 La remise pour archivage de données issues des systèmes d’information de police
 
 des cantons participants est régie par le droit cantonal applicable.
@@ -301,22 +300,22 @@ données les concernant, à les faire rectifier ou à les faire supprimer décou
 a.
 
 pour les inscriptions issues du système-source JANUS, de l’art. 25 de
-l’ordonnance JANUS du 15 octobre 200813;
+l’ordonnance JANUS du 15 octobre 200815;
 
 b.
 
 pour les inscriptions issues du système-source IPAS, de l’art. 11 de
-l’ordonnance IPAS du 15 octobre 200814;
+l’ordonnance IPAS du 15 octobre 200816;
 
 c.
 
 pour les inscriptions issues du système-source RIPOL, de l’art. 17 de
-l’ordonnance RIPOL du 15 octobre 200815;
+l’ordonnance RIPOL du 15 octobre 200817;
 
 d.
 
 pour les inscriptions issues du système-source N-SIS, des art. 49 et 50 de
-l’ordonnance N-SIS du 7 mai 200816;
+l’ordonnance N-SIS du 7 mai 200818;
 
 e.
 
@@ -325,19 +324,14 @@ participants, du droit cantonal applicable.
 
 2 Les personnes dont les données n’ont pas été traitées dans les systèmes-sources
 sont informées en conséquence par fedpol trois ans après réception de leur demande.
-Art. 9
 
-Responsabilité de l’exploitation
-
-Fedpol est responsable de l’exploitation de l’index. Il adopte notamment des mesures propres à garantir la protection et la sécurité des données.
-
-10
-11
 12
 13
 14
 15
 16
+17
+18
 
 4
 
@@ -351,9 +345,14 @@ RS 362.0
 
 Index national de police
 
-Art. 10
+Art. 9
 
 361.4
+
+Responsabilité de l’exploitation
+
+Fedpol est responsable de l’exploitation de l’index. Il adopte notamment des mesures propres à garantir la protection et la sécurité des données.
+Art. 10
 
 Obligations de diligence
 
@@ -386,8 +385,8 @@ Sécurité des données
 
 1 La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la
 
-loi fédérale sur la protection des données17, l’ordonnance du 26 septembre 2003 sur
-l’informatique et la télécommunication dans l’administration fédérale18, ainsi que les
+loi fédérale sur la protection des données19, l’ordonnance du 26 septembre 2003 sur
+l’informatique et la télécommunication dans l’administration fédérale20, ainsi que les
 directives du CI du 27 septembre 2004 concernant la sécurité informatique dans
 l’administration fédérale.
 2 Les organes rattachés à l’index prennent les mesures nécessaires du point de vue
@@ -400,17 +399,8 @@ Règlement sur le traitement des données
 
 Fedpol édicte un règlement sur le traitement des données.
 
-Section 4
-
-Financement
-
-Art. 14
-1 Le développement et l’exploitation du système d’information sont financés par la
-Confédération. La Confédération finance le raccordement et l’exploitation des
-circuits de transmission jusqu’au dispositif central de connexion (distributeur principal) du chef-lieu du canton.
-
-17
-18
+19
+20
 
 RS 235.11
 RS 172.010.58
@@ -421,6 +411,14 @@ RS 172.010.58
 
 Coordination et prestation de service de la police
 
+Section 4
+
+Financement
+
+Art. 14
+1 Le développement et l’exploitation du système d’information sont financés par la
+Confédération. La Confédération finance le raccordement et l’exploitation des
+circuits de transmission jusqu’au dispositif central de connexion (distributeur principal) du chef-lieu du canton.
 2 Les cantons assument:
 
 a.
@@ -441,14 +439,14 @@ Art. 15
 Abrogation du droit en vigueur
 
 L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de
-police19 est abrogée.
+police21 est abrogée.
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 5 décembre 2008.
 
-19
+21
 
 6
 
@@ -458,7 +456,7 @@ La présente ordonnance entre en vigueur le 5 décembre 2008.
 
 Index national de police
 
-Annexe20
+Annexe22
 (art. 5, al. 3)
 
 Autorisations d’accès à l’index national de police
@@ -615,18 +613,6 @@ X
 
 X
 
-Berne, criminalité économique
-
-X
-
-X
-
-X
-
-X
-
-X
-
 Conseiller à la protection
 des données
 Service juridique
@@ -637,10 +623,11 @@ Police judiciaire fédérale
 
 Ministère public de la Confédération
 
-20
+22
 
-Nouvelle teneur selon le ch. II 17 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+Nouvelle teneur selon le ch. II 17 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération (RO 2009 6937). Mise à jour selon le ch. 5 de
+l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
 
 7
 
@@ -662,6 +649,18 @@ compétente
 
 Source des
 informations
+
+Berne, criminalité économique
+
+X
+
+X
+
+X
+
+X
+
+X
 
 CCECI
 
@@ -1270,11 +1269,11 @@ X
 
 Sécurité militaire
 
-Etat-major de conduite de l’armée
+Etat-major de l’armée/Chancellerie fédérale
 
-Protection des informations et des
-objets, Service spéc Contr de séc
-relatif aux personnes
+Autorités de la Confédération
+chargées des contrôles de sécurité
+relatifs aux personnes
 
 10
 
