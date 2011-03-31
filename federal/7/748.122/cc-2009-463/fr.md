@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/463"
 title: "Ordonnance du DETEC du 20 juillet 2009 sur les mesures de sûreté dans l'aviation (OMSA)"
 short: "OMSA"
 lang: "fr"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20090801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-463-20090801-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-463-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures de sûreté dans l’aviation
 748.122
 
 (OMSA)
-du 20 juillet 2009 (Etat le 1er août 2009)
+du 20 juillet 2009 (Etat le 1er avril 2011)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -310,6 +310,7 @@ des expéditeurs connus;
 c.
 
 proposer à l’OFAC la certification d'expéditeurs connus.
+
 RS 783.0
 
 Mesures de sûreté dans l’aviation
@@ -476,6 +477,23 @@ b.
 l’analyse des risques et des menaces montre qu’elle est exposée à un danger
 faible qui justifie la dérogation aux règles générales.
 
+Section 8a4 Disposition pénale
+Art. 13a
+Est puni conformément à l’art. 91, al. 1, let. i, de la loi fédérale du 21 décembre
+1948 sur l’aviation5 quiconque:
+a.
+
+enfreint l’une des obligations prévues par les dispositions suivantes: art. 4,
+al. 2, 5, al. 2, 8, al. 1, let. a, 12 et 13, al. 1;
+
+b.
+
+exerce sans certification une activité pour laquelle une certification est obligatoire en vertu de l’art. 6;
+
+c.
+
+enfreint l’une des obligations mentionnées expressément à l’art. 9.
+
 Section 9
 
 Dispositions finales
@@ -484,7 +502,7 @@ Art. 14
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DETEC du 31 mars 1993 sur les mesures de sûreté dans l’aviation4
+L’ordonnance du DETEC du 31 mars 1993 sur les mesures de sûreté dans l’aviation6
 est abrogée.
 Art. 15
 
@@ -493,7 +511,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er août 2009.
 
 4
+5
+6
 
+Introduite par le ch. I 1 de l’O du DETEC du 4 mars 2011, en vigueur depuis le
+1er avril 2011 (RO 2011 1155).
+RS 748.0
 [RO 1993 1382, 1999 2458, 2005 663 1021]
 
 7

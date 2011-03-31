@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/463"
 title: "Ordinanza del DATEC del 20 luglio 2009 sulle misure di sicurezza nell'aviazione (OMSA)"
 short: "OMSA"
 lang: "it"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20090801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-463-20090801-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-463-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle misure di sicurezza nell’aviazione
 748.122
 
 (OMSA)
-del 20 luglio 2009 (Stato 1° agosto 2009)
+del 20 luglio 2009 (Stato 1° aprile 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni (DATEC),
@@ -70,8 +70,8 @@ RU 2009 3699
 RS 748.01
 2
 RS 0.748.127.192.68. La versione vincolante per la Svizzera è menzionata nell’all.
-all’accordo aereo e può essere consultata o ordinata presso l’UFAC: Ufficio federale
-dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
+all’accordo aereo e può essere consultata o ordinata presso l’UFAC, 3003 Berna
+(www.bazl.admin.ch).
 
 1
 
@@ -294,22 +294,15 @@ Attribuzione dell’incarico
 
 L’UFAC può incaricare organismi di controllo indipendenti di verificare il mittente
 conosciuto di carico o di posta.
-
-3
-
-4
-
-RS 783.0
-
-Misure di sicurezza nell’aviazione
-
 Art. 8
-
-748.122
 
 Compiti e requisiti
 
 1 Gli organismi di controllo indipendenti adempiono i seguenti compiti:
+
+3
+
+4
 
 a.
 
@@ -320,7 +313,13 @@ b.
 esaminano e sottopongono a perizia, all’attenzione dell’UFAC, i programmi
 di sicurezza dei mittenti conosciuti.
 
+RS 783.0
+
+Misure di sicurezza nell’aviazione
+
 c.
+
+748.122
 
 presentano all’UFAC la richiesta di autorizzazione per mittenti conosciuti.
 
@@ -380,17 +379,17 @@ federale di polizia.
 consulta preventivamente la competente polizia aeroportuale e l’esercente dell’aeroporto o l’impresa di trasporto aereo interessati e convoca il comitato nazionale di
 sicurezza nell’aviazione.
 
+Sezione 7: Assunzione dei costi
+Art. 11
+1 Gli esercenti di aeroporto e le imprese di trasporto aereo sostengono i costi delle
+
+misure di sicurezza che devono adottare.
 5
 
 748.122
 
 Aviazione
 
-Sezione 7: Assunzione dei costi
-Art. 11
-1 Gli esercenti di aeroporto e le imprese di trasporto aereo sostengono i costi delle
-
-misure di sicurezza che devono adottare.
 2 Eccezionalmente, la Confederazione può assumere una parte degli oneri e delle
 
 spese straordinari che contribuiscono in modo rilevante e duraturo al miglioramento
@@ -429,9 +428,6 @@ Imprese di trasporto aereo
 1 Le imprese di trasporto aereo a cui l’UFAC accorda misure di sicurezza agevolate
 
 rispetto alle norme generali prevedono almeno:
-
-6
-
 a.
 
 un organigramma dell’organizzazione di sicurezza in cui siano definiti compiti e responsabilità;
@@ -452,13 +448,12 @@ i piani d’emergenza e le procedure da seguire in caso di azioni criminali, con
 particolare riferimento ai dirottamenti d’aeromobile, ai sabotaggi o alle
 minacce di attentato alla bomba.
 
-Misure di sicurezza nell’aviazione
-
-748.122
-
 2 L’UFAC accorda tali agevolazioni a un’impresa di trasporto aereo solo se vengono
 
 soddisfatte le seguenti condizioni:
+
+6
+
 a.
 
 l’impresa di trasporto aereo ha in esercizio solo aeromobili con un peso massimo al decollo inferiore alle 10 t o con meno di 20 posti;
@@ -469,12 +464,32 @@ sulla base delle analisi della minaccia e dei rischi, per l’impresa di traspor
 aereo sussiste un rischio ridotto tale da giustificare la deroga alle norme
 generali.
 
+Misure di sicurezza nell’aviazione
+
+748.122
+
+Sezione 8a:4 Disposizione penale
+Art. 13a
+In virtù dell’articolo 91 capoverso 1 lettera i della legge federale del 21 dicembre
+19485 sulla navigazione aerea, è punito chiunque:
+a.
+
+viola uno degli obblighi di cui alle seguenti disposizioni: articoli 4 capoverso 2, 5 capoverso 2, 8 capoverso 1 lettera a, 12 e 13 capoverso 1;
+
+b.
+
+esercita senza autorizzazione un’attività per la quale è necessaria un’autorizzazione conformemente all’articolo 6;
+
+c.
+
+viola uno degli obblighi espressamente menzionati nell’articolo 9.
+
 Sezione 9: Disposizioni finali
 Art. 14
 
 Abrogazione del diritto previgente
 
-L’ordinanza del DATEC del 31 marzo 19934 sulle misure di sicurezza nell’aviazione è abrogata.
+L’ordinanza del DATEC del 31 marzo 19936 sulle misure di sicurezza nell’aviazione è abrogata.
 Art. 15
 
 Entrata in vigore
@@ -482,7 +497,12 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° agosto 2009.
 
 4
+5
+6
 
+Introdotta dal n. I 1 dell’O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+RS 748.0
 [RU 1993 1382, 1999 2458, 2005 663 1021]
 
 7

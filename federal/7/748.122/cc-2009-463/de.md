@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/463"
 title: "Verordnung des UVEK vom 20. Juli 2009 über Sicherheitsmassnahmen im Luftverkehr (VSL)"
 short: "VSL"
 lang: "de"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20090801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-463-20090801-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-463-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK
 748.122
 
 (VSL)
-vom 20. Juli 2009 (Stand am 1. August 2009)
+vom 20. Juli 2009 (Stand am 1. April 2011)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -202,11 +202,9 @@ Art. 5
 
 Luftverkehrsunternehmen
 
-1 Die
+1 Die Massnahmen zur Wahrung der Sicherheit von Luftfahrzeugen nach dem An-
 
-Massnahmen zur Wahrung der Sicherheit von Luftfahrzeugen nach dem
-Anhang zur Verordnung (EG) Nr. 2320/2002 sind Sache des Luftverkehrsunternehmens.
-
+hang zur Verordnung (EG) Nr. 2320/2002 sind Sache des Luftverkehrsunternehmens.
 2 Das Luftverkehrsunternehmen muss in sein Sicherheitsprogramm nach Artikel 5
 
 Absatz 4 der Verordnung (EG) Nr. 2320/2002 und nach Artikel 122b LFV mindestens aufnehmen:
@@ -463,12 +461,30 @@ b.
 
 Für das Luftverkehrsunternehmen besteht aufgrund der Risiko- und Bedrohungsanalyse eine geringe Gefährdung, die das Abweichen von den allgemeinen Regeln rechtfertigt.
 
+8a. Abschnitt:4 Strafbestimmung
+Art. 13a
+Nach Artikel 91 Absatz 1 Buchstabe i des Luftfahrtgesetzes vom 21. Dezember
+19485 wird bestraft, wer:
+a.
+
+eine Pflicht nach den folgenden Bestimmungen verletzt: Artikel 4 Absatz 2,
+5 Absatz 2, 8 Absatz 1 Buchstabe a, 12 und 13 Absatz 1;
+
+b.
+
+ohne Zulassung eine Tätigkeit ausübt, für welche gemäss Artikel 6 eine
+Zulassung erforderlich ist;
+
+c.
+
+eine der in Artikel 9 ausdrücklich aufgeführten Pflichten verletzt.
+
 9. Abschnitt: Schlussbestimmungen
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des UVEK vom 31. März 19934 über Sicherheitsmassnahmen im
+Die Verordnung des UVEK vom 31. März 19936 über Sicherheitsmassnahmen im
 Luftverkehr wird aufgehoben.
 Art. 15
 
@@ -477,7 +493,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. August 2009 in Kraft.
 
 4
+5
+6
 
+Eingefügt durch Ziff. I 1 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
+SR 748.0
 [AS 1993 1382, 1999 2458, 2005 663 1021]
 
 7
