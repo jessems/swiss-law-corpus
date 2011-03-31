@@ -1,122 +1,295 @@
 ---
 jurisdiction: "SZ"
 number: "470.111"
-title: "Vollzugsverordnung zum Enteignungsrecht"
+title: "Verordnung zum Enteignungsgesetz"
 lang: "de"
-version: "1975-01-03"
-source: "https://www.lexfind.ch/tolv/83878/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/83879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16986"
 format: "pdf"
 ---
 
 470.111
-Vollzugsverordnung zum Enteignungsrecht
+Verordnung zum Enteignungsgesetz
 
 1
 
-(Vom 23. Dezember 1974)
+(Vom 30. November 2010)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 14 des Expropriationsgesetzes des Kantons Schwyz, vom 1. De2
-zember 1870, und auf Art. 15 Abs. 2 des Bundesgesetzes über die Enteignung,
-vom 20. Juni 1930,
+gestützt auf § 50 des Enteignungsgesetzes (EntG) vom 22. April 2009,2
 
 beschliesst:
-I. Kantonale Enteignungen
+
+I. Allgemeine Bestimmungen
 §1
 
-1. Allgemeine Bestimmungen
-a) Verfahren
+Gleichstellung
 
-1
-
-Entschädigungen aus formeller und materieller Enteignung werden erstinstanzlich von der zuständigen Schätzungskommission festgelegt.
-2
-Das Verfahren richtet sich nach den §§ 17 bis 33 der Verordnung über die
-Verwaltungsrechtspflege.
+Sämtliche Personenbezeichnungen beziehen sich auf Frauen und Männer.
 §2
 
-b) Vorzeitige Besitzeseinweisung
+Verfahrensgrundsätze
 
 1
-
-Über Begehren um vorzeitige Besitzesergreifung entscheidet die Schätzungskommission.
+Soweit nichts anderes bestimmt ist, richtet sich das Verfahren nach der Verordnung über die Verwaltungsrechtspflege.3
 2
-Sie trifft die notwendigen Massnahmen zur Beweissicherung.
+Insbesondere kommen die §§ 17 bis 33 der Verordnung über die Verwaltungsrechtspflege zur Anwendung.
+
 §3
 
-c) Weiterzug
+Vorbereitende Handlungen
 
 1
-
-Der Schätzungsentscheid kann innert 20 Tagen nach seiner Zustellung durch
-Klage beim Verwaltungsgericht angefochten werden.
+Eigentümer haben die vorbereitenden Handlungen wie Begehungen, Planaufnahmen, Bodenproben, Aussteckungen und Vermessungen nach vorgängiger
+Benachrichtigung zu dulden.
 2
-Der Entscheid über die vorzeitige Besitzeseinweisung kann innert 10 Tagen
-nach seiner Zustellung beim Verwaltungsgericht mit Beschwerde angefochten
-werden.
-3
-Die Partei, welche gegen den Schätzungsentscheid keine Klage erhoben hat,
-kann innert 20 Tagen nach Zustellung der Klage Widerklage erheben.
-4
-Für das Verfahren sind im übrigen die §§ 67 bis 70 der Verordnung über die
-Verwaltungsrechtspflege anwendbar.
+Für Schäden hat der Enteigner Ersatz zu leisten.
+
+II. Enteignungsverfahren
 §4
 
-2. Materielle Enteignungen
-a) Zuständigkeiten
+Zuständigkeiten
 
-1
+Über die Zulässigkeit der Enteignung nach § 6 Abs. 1 EntG4 entscheidet für die
+Gemeinde der Gemeinderat, für den Bezirk der Bezirksrat und für den Kanton
+der Regierungsrat.
+§5
 
-Kommt über den Bestand einer Forderung aus materieller Enteignung keine
-Einigung zustande, so entscheidet darüber das Verwaltungsgericht.
-2
-Hält das Verwaltungsgericht die Voraussetzungen einer materiellen Enteignung
-als gegeben, so überweist es die Akten der zuständigen Schätzungskommission
-zur Festlegung der Entschädigung.
-SRSZ 31.1.2000
+Verhältnis zu Bau- und Projektbewilligungsverfahren
+
+Im Rahmen des Bau- und Projektbewilligungsverfahrens ist in den Auflageakten
+darauf hinzuweisen, dass enteignungsrechtlich relevante Rügen, soweit diese die
+Pläne betreffen, bereits in diesem Verfahren anzubringen sind.
+SRSZ 1.2.2012
 
 1
 
 470.111
-§5
-
-b) Verfahren
-
-Für das Vorverfahren ist § 68 der Verordnung über die Verwaltungsrechtspflege,
-für das übrige Verfahren sind die §§ 1 bis 3 dieser Verordnung anzuwenden.
-II. Enteignungen nach Bundesrecht
 §6
-Über Streitigkeiten nach Art. 15 Abs. 2 des Bundesgesetzes über die Enteignung entscheidet der Präsident des Verwaltungsgerichtes.
-III. Schlussbestimmungen
-§7
 
-Inkrafttreten; Aufhebung bisherigen Rechts
+Einigungsverhandlung
 
 1
+Vor dem Entscheid über die Enteignung hat der Enteigner eine Einigungsverhandlung durchzuführen.
+2
+Zur Einigungsverhandlung ist mit eingeschriebenem Brief einzuladen.
+
+§7
+
+Entscheid
+
+Die zuständige Behörde entscheidet über die Zulässigkeit der Enteignung, falls
+in der Einigungsverhandlung keine Einigung erzielt werden kann.
+2
+Kommt es im Rahmen des Enteignungsverfahrens zu einer Einigung, ist die
+Einigung durch die zuständige Behörde zu genehmigen.
+1
+
+§8
+
+Zusammenlegung mit dem Enteignungsverfahren
+
+Der Beschluss zur Zusammenlegung des Bau- und Projektbewilligungsverfahrens
+mit dem Enteignungsverfahren ist nicht anfechtbar.
+§9
+
+Durchführung für Dritte
+
+Dritte haben ihren Antrag auf Durchführung der Enteignung mit Begründung
+und den für die Enteignung notwendigen Unterlagen der zuständigen Behörde
+nach § 6 Abs. 2 EntG einzureichen.
+2
+Die Behörde entscheidet über die Durchführung der Enteignung.
+1
+
+§ 10
+
+Ausdehnung der Enteignung
+
+Begehren nach §§ 12 und 13 EntG sind spätestens im Schätzungsverfahren zu
+stellen, indem eine doppelte Schätzung verlangt wird.
+2
+Bei der doppelten Schätzung hat die Schätzungskommission sowohl die bei
+Teilenteignung als auch die bei Enteignung des Ganzen zu bezahlende Entschädigung festzusetzen.
+3
+Der Enteigner bzw. der Enteignete kann innert 20 Tagen nach rechtskräftiger
+Festsetzung der Entschädigung dem Enteigneten bzw. dem Enteigner mit eingeschriebenem Brief mitteilen, ob er die Teilenteignung oder die Enteignung des
+Ganzen wählt.
+1
+
+III. Verfahren bei materieller Enteignung
+§ 11
+
+Einleitung
+
+Auf Begehren des Enteigneten oder des Enteigners entscheidet die Schätzungskommission:
+a) ob die Voraussetzungen einer materiellen Enteignung gegeben sind;
+b) über die Höhe der Entschädigung bei materieller Enteignung.
+
+1
+
+2
+
+470.111
+Das Begehren ist zu begründen und die Entschädigungsforderung womöglich zu
+substantiieren.
+
+2
+
+§ 12
+
+Einigungsverhandlung
+
+Die Schätzungskommission oder ihr Präsident führt zwischen Enteigner und
+Enteigneten eine Einigungsverhandlung durch.
+2
+Die Einigungsverhandlung wird in der Regel mit einem Augenschein verbunden.
+1
+
+§ 13
+
+Rückerstattung nach Art. 15 EntG
+
+Ist der Enteignete zur Rückerstattung der Entschädigung verpflichtet, ist bei
+der Festsetzung des Zeitpunktes auf die wirtschaftlichen Verhältnisse des Betroffenen Rücksicht zu nehmen.
+2
+Es können Ratenzahlungen vorgesehen werden.
+1
+
+IV. Schätzungsverfahren
+§ 14
+
+Einleitung
+
+Das Schätzungsverfahren wird durch ein schriftliches Begehren an den Präsidenten der Schätzungskommission eingeleitet.
+2
+Sowohl der Enteigner als auch der Enteignete sind berechtigt, das Begehren zu
+stellen.
+3
+Die Begehren sind zu begründen und womöglich zu substantiieren.
+1
+
+§ 15
+
+Einigungsverhandlung
+
+Die Schätzungskommission oder ihr Präsident führt zwischen Enteigner und
+Enteigneten eine Einigungsverhandlung durch.
+2
+Die Einigungsverhandlung wird in der Regel mit einem Augenschein verbunden.
+1
+
+V. Schätzungskommission
+§ 16
+
+Wahlvoraussetzungen
+
+Für die Wahl als Mitglieder der Schätzungskommission gelten die Unvereinbarkeitsbestimmungen nach Justizverordnung.5
+2
+Die Mitglieder der Kommission sollen über Kenntnisse und Erfahrungen verfügen, welche für die Aufgabenerfüllung der Schätzungskommission von Bedeutung sind.
+1
+
+SRSZ 1.2.2012
+
+3
+
+470.111
+Das zuständige Departement erstellt ein Anforderungsprofil mit den persönlichen und fachlichen Voraussetzungen, welche das neu zu wählende Mitglied
+erfüllen sollte. Dieses Anforderungsprofil wird den im Kantonsrat vertretenen
+politischen Parteien und auf Wunsch weiteren Interessierten abgegeben.
+
+3
+
+§ 17
+
+Ausschreibung
+
+Die neu zu besetzenden Schätzungskommissionssitze sind öffentlich auszuschreiben.
+§ 18
+1
+2
+
+Amtsdauer
+
+Die Amtsdauer beträgt vier Jahre.
+Frei gewordene Sitze werden für den Rest der Amtsdauer wieder besetzt.
+
+§ 19
+
+Entschädigung der Kommission und juristischen Sekretärs
+
+1
+Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und
+ausserparlamentarischen Kommissionsmitglieder.6
+2
+Die Anstellung und Entschädigung des juristischen Sekretärs richtet sich nach
+dem kantonalen Personal- und Besoldungsrecht.
+3
+Die nicht durch Kostenauflagen und Gebühren gedeckten Aufwendungen der
+Schätzungskommission werden durch die Staatskasse gedeckt. Das Baudepartement führt ein entsprechendes Aufwandkonto im Voranschlag.
+
+§ 20
+
+Verfahrenskosten
+
+Die Verfahrenskosten werden nach der Gebührenordnung für die Verwaltung und
+die Rechtspflege7 festgelegt.
+§ 21
+
+Kassen- und Rechnungsführung
+
+Das Baudepartement ordnet zusammen mit der Finanzverwaltung des Finanzdepartements die Kassen- und Rechnungsführung der Schätzungskommission.
+VI. Enteignungsbann
+§ 22
+
+Wirkung und Eintrag im Grundbuch
+
+Die Wirkung des Enteignungsbannes tritt mit der Zustellung der Einladung zur
+Einigungsverhandlung nach § 6 ein.
+2
+Das Gesuch um Eintragung erfolgt mit Beschluss der zuständigen Behörde
+nach § 3.
+1
+
+4
+
+470.111
+VII. Schlussbestimmungen
+§ 23
+
+Aufhebung bisherigen Rechts
+
+Die Vollzugsverordnung zum Enteignungsrecht vom 23. Dezember 19748 wird
+aufgehoben.
+§ 24
+
+Inkrafttreten
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-3
-Sie tritt mit der Veröffentlichung im Amtsblatt in Kraft.
-3
-Mit ihrem Inkrafttreten wird die Vollziehungsverordnung zum Gesetz über die
-4
-Expropriation, vom 22. März 1871, und der Vollziehungsbeschluss des Regierungsrates zu Art. 15 Abs. 2 des Bundesgesetzes über die Enteignung, vom
-5
-2. Juli 1931, aufgehoben.
+Sie tritt am 1. April 2011 in Kraft.
+1
 
 1
 
-GS 16-628.
-RGS II 376.
+GS 22-127.
+SRSZ 470.100.
 3
-3. Januar 1975.
+SRSZ 234.110.
 4
-RGS II 380.
+SRSZ 470.100.
 5
-GS 11-57.
+SRSZ 231.110.
+6
+SRSZ 140.520.
+7
+SRSZ 173.111.
+8
+GS 16-628.
 2
 
-2
+SRSZ 1.2.2012
+
+5
