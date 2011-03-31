@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01.1"
 title: "RÈGLEMENT d'application de la loi sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1b0a525a-ac56-4719-86b4-c23c273f362e/html"
+version: "2011-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a69d97dc-3a2c-420e-9b5f-43cf6112ec13/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19853"
 format: "portal-html"
 ---
@@ -29,7 +29,7 @@ arrête
 
 ###### Art. 1 Nomination (Art. 5 LOF)
 
-<sup>1</sup> Le Conseil d'Etat désigne les représentants de l'Etat dans le Conseil de politique sociale (ci-après : le Conseil) sur proposition du département chargé des affaires sociales (ci-après : le département).
+<sup>1</sup> Le Conseil d'Etat désigne les représentants de l'Etat dans le Conseil de politique sociale (ci-après : le Conseil) sur proposition du département chargé des affaires sociales (ci-après : le département)[^2].
 
 ###### Art. 2 Bureau (Art. 9 LOF)
 
@@ -53,9 +53,9 @@ arrête
 
 <sup>3</sup> Le Conseil adopte des directives qui précisent la nature des décisions importantes au sens de l'article 10, alinéa 1, lettre c LOF.
 
-###### Art. 4 …[^2]
+###### Art. 4 …[^3]
 
-###### Art. 4a Aide aux études et à la formation professionnelle (Art. 10, al. 1, lit. b et c LOF)[^3]
+###### Art. 4a Aide aux études et à la formation professionnelle (Art. 10, al. 1, lit. b et c LOF)[^4]
 
 <sup>1</sup> En matière d'aide aux études et à la formation professionnelle, le Conseil participe à titre consultatif à l'élaboration des règlements d'application, de même qu'il est informé et consulté lors de décisions importantes, uniquement si ces règlements et décisions comportent des options ayant des incidences financières pour les communes.
 
@@ -75,13 +75,13 @@ arrête
 
 # Chapitre II Nature des dépenses, des revenus et des remboursements
 
-###### Art. 7 Type de dépenses (Art. 15, al. 1 LOF)[^4]
+###### Art. 7 Type de dépenses (Art. 15, al. 1 LOF)[^5]
 
 <sup>1</sup> Les dépenses faisant partie de la répartition financière entre l'Etat et les communes en vertu des articles 2 et 15, alinéa 1 LOF[^1] , y compris celles portant sur des périodes antérieures à l'exercice en cours, mais comptabilisées sur ce dernier en vertu de dérogations dûment acceptées au principe d'échéance, concernent :
 
 Lettre a :
 
-les aides individuelles octroyées dans le canton aux personnes qui y séjournent légalement, à l'exception des subsides à l'assurance-maladie pour les bénéficiaires de prestations complémentaires AVS/AI et des aides allouées en vertu de la loi sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^5] , sous réserve du 3ème tiret ci-dessous ;
+les aides individuelles octroyées dans le canton aux personnes qui y séjournent légalement, à l'exception des subsides à l'assurance-maladie pour les bénéficiaires de prestations complémentaires AVS/AI et des aides allouées en vertu de la loi sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^6] , sous réserve du 3ème tiret ci-dessous ;
 
 les aides individuelles octroyées hors du canton à des personnes dont le domicile d'assistance est situé dans le canton de Vaud, conformément à la législation fédérale ou en vertu de conventions intercantonales et internationales ;
 
@@ -89,7 +89,7 @@ l'aide d'urgence pour les frais d'hospitalisation, accordée en vertu de la LARA
 
 Lettre b :
 
-les mesures d'insertion sociale et professionnelle, que la dépense soit engagée pour rétribuer les organisateurs de telles mesures, y compris les organes chargés de l'application de la loi sur l'action sociale vaudoise (ci-après : LASV[^6] ) ou de celle sur l'emploi et l'aide aux chômeurs (ci-après : LEACh ), ou versée directement aux personnes qui en bénéficient.
+les mesures d'insertion sociale et professionnelle, que la dépense soit engagée pour rétribuer les organisateurs de telles mesures, y compris les organes chargés de l'application de la loi sur l'action sociale vaudoise (ci-après : LASV[^7] ) ou de celle sur l'emploi et l'aide aux chômeurs (ci-après : LEACh[^8] ), ou versée directement aux personnes qui en bénéficient.
 
 Lettre c :
 
@@ -101,7 +101,7 @@ les subventions aux institutions qui offrent une capacité d'hébergement noctur
 
 les subventions aux lieux de formation et d'accueil de jour spécialisé réservés aux adultes, cas échéant hors du canton, notamment les ateliers protégés pour personnes handicapées ou en grandes difficultés ;
 
-les subventions pour les prestations d'accueil temporaire et de court séjour au sens de la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^7] .
+les subventions pour les prestations d'accueil temporaire et de court séjour au sens de la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)[^9] .
 
 Lettre e :
 
@@ -131,13 +131,13 @@ les charges de fonctionnement de l'Etat, lorsque les prestations correspondantes
 
 Lettre l :
 
-la participation cantonale aux coûts engendrés par l'augmentation temporaire du nombre d'indemnités journalières versées au titre de la loi sur l'assurance-chômage (ci-après : LACI[^8] ) dans tout ou partie du canton, en cas de fort taux de chômage, en vertu de l'article 27, alinéa 5 LACI ;
+...
 
-la participation cantonale aux coûts des mesures de formation ou d'emploi destinées aux personnes qui ne remplissent pas les conditions de la LACI relatives à la période de cotisation ni n'en sont libérées ou qui n'ont pas épuisé leurs droits aux prestations, en vertu de l'article 59d LACI ;
+la participation cantonale aux coûts des mesures de formation ou d'emploi destinées aux personnes qui ne remplissent pas les conditions de la LACI[^10] relatives à la période de cotisation ni n'en sont libérées ou qui n'ont pas épuisé leurs droits aux prestations, en vertu de l'article 59d LACI ;
 
 la participation cantonale aux coûts du service de l'emploi et des mesures relatives au marché du travail, en vertu de l'article 92, alinéa 7bis LACI.
 
-###### Art. 8 Nature des revenus et remboursements (Art. 16 LOF)[^9]
+###### Art. 8 Nature des revenus et remboursements (Art. 16 LOF)[^11]
 
 <sup>1</sup> Les revenus et remboursements à déduire des dépenses mentionnées à l'article 15 de la LOF[^1] , y compris ceux portant sur des périodes antérieures à l'exercice en cours, mais comptabilisés sur ce dernier en vertu de dérogations dûment acceptées au principe d'échéance, sont les suivants :
 
@@ -146,15 +146,15 @@ la participation cantonale aux coûts du service de l'emploi et des mesures rela
 - les remboursements, quels qu'en soient le motif et la provenance ;
 - ...
 
-# Chapitre III Facturation aux communes[^10]
+# Chapitre III Facturation aux communes[^12]
 
-###### Art. 9 Compétences (Art. 17 LOF)[^11]
+###### Art. 9 Compétences (Art. 17 LOF)[^13]
 
 <sup>1</sup> La facturation aux communes des dépenses liées à la répartition financière est gérée par le Secrétariat général du département.
 
 <sup>2</sup> Les communes reçoivent au plus tard le 30 septembre les chiffres provisoires concernant la participation communale aux charges cantonales nettes de l'année suivante, sur la base de la version budgétaire la plus récente adoptée par le Conseil d'Etat.
 
-###### Art. 10 Modalités (Art. 17 LOF)[^12]
+###### Art. 10 Modalités (Art. 17 LOF)[^14]
 
 <sup>1</sup> Les dépenses engagées en vertu de l'article 15 de la LOF[^1] portent sur le solde net.
 
@@ -177,16 +177,16 @@ la participation cantonale aux coûts du service de l'emploi et des mesures rela
 <sup>1</sup> Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2005.
 
 [^1]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^2]: Historique: Modif. 2 du 19.01.2011 (Abrogation Art. 4; entrée en vigueur au 01.01.2011)
-[^3]: Historique: Modif. 2 du 19.01.2011 (Introduction Art. 4a; entrée en vigueur au 01.01.2011)
-[^4]: Historique: Modif. 1 du 10.01.2007 (Modification Al. 1 a,j; entrée en vigueur au 01.09.2006) / Modif. 2 du 19.01.2011 (Modification Al. 1 a,d,k; entrée en vigueur au 01.01.2011; Abrogation Al. 1 i,j; entrée en vigueur au 01.01.2011) / Modif. 2 du 19.01.2011 (Abrogation Al. 1 l Tiret 1; entrée en vigueur au 01.04.2011)
-[^5]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
-[^6]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^7]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
-[^8]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
-[^9]: Historique: Modif. 2 du 19.01.2011 (Abrogation Al. 1 Tiret 4; entrée en vigueur au 01.01.2011)
-[^10]: Historique: Modif. 3 du 15.01.2025 (Modification ; entrée en vigueur au 01.01.2025)
-[^11]: Historique: Modif. 3 du 15.01.2025 (Abrogation tArt; entrée en vigueur au 01.01.2025; Abrogation Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Art. 10a; entrée en vigueur au 01.01.2025)
-[^12]: Historique: Modif. 3 du 15.01.2025 (Abrogation Al. 3-6; entrée en vigueur au 01.01.2025; Modification Al. 7; entrée en vigueur au 01.01.2025; Introduction Art. 10a; entrée en vigueur au 01.01.2025)
-[^13]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-[^14]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 2 du 19.01.2011 (Abrogation Art. 4; entrée en vigueur au 01.01.2011)
+[^4]: Historique: Modif. 2 du 19.01.2011 (Introduction Art. 4a; entrée en vigueur au 01.01.2011)
+[^5]: Historique: Modif. 1 du 10.01.2007 (Modification Al. 1 a,j; entrée en vigueur au 01.09.2006) / Modif. 2 du 19.01.2011 (Modification Al. 1 a,d,k; entrée en vigueur au 01.01.2011; Abrogation Al. 1 i,j; entrée en vigueur au 01.01.2011; Abrogation Al. 1 l Tiret 1; entrée en vigueur au 01.04.2011)
+[^6]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
+[^7]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^8]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[^9]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
+[^10]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
+[^11]: Historique: Modif. 2 du 19.01.2011 (Abrogation Al. 1 Tiret 4; entrée en vigueur au 01.01.2011)
+[^12]: Historique: Modif. 3 du 15.01.2025 (Modification ; entrée en vigueur au 01.01.2025)
+[^13]: Historique: Modif. 3 du 15.01.2025 (Abrogation tArt; entrée en vigueur au 01.01.2025; Abrogation Al. 1-2; entrée en vigueur au 01.01.2025; Introduction Art. 10a; entrée en vigueur au 01.01.2025)
+[^14]: Historique: Modif. 3 du 15.01.2025 (Abrogation Al. 3-6; entrée en vigueur au 01.01.2025; Modification Al. 7; entrée en vigueur au 01.01.2025; Introduction Art. 10a; entrée en vigueur au 01.01.2025)
