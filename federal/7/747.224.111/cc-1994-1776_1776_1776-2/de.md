@@ -4,8 +4,8 @@ sr: "747.224.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2"
 title: "Rheinschifffahrtspolizeiverordnung vom 1. Dezember 1993"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1776_1776_1776-2-20110101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1776_1776_1776-2/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1776_1776_1776-2-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Rheinschifffahrtspolizeiverordnung1
 
 747.224.111
 
-vom 1. Dezember 1993 (Stand am 1. Januar 2011)
+vom 1. Dezember 1993 (Stand am 1. April 2011)
 
 In Kraft getreten am 1. Januar 1995
 
@@ -23,7 +23,7 @@ Dieser Erlass und seine Änd. werden in der AS nicht veröffentlicht und sind da
 der vorliegenden Sammlung nicht enthalten. Separatdrucke sind beim BBL, Verkauf
 Bundespublikationen, 3003 Bern erhältlich (siehe AS 1994 1776 Art. 1, 1998 1236,
 2002 3071, 2003 468, 2005 4731, 2006 3037, 2007 281 913 3453, 2008 699 701 703
-4079 4081, 2009 1269 3559, 2010 587 1603).
+4079 4081, 2009 1269 3559, 2010 587 1603, 2011 1111).
 
 1
 
