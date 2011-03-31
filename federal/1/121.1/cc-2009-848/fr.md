@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/848"
 title: "Ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération (OSRC)"
 short: "OSRC"
 lang: "fr"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20101001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20101001-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/848/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-848-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Service de renseignement de la Confédération
 121.1
 
 (OSRC)
-du 4 décembre 2009 (Etat le 1er octobre 2010)
+du 4 décembre 2009 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 2, 11, al. 1, 17, al. 1, 26, al. 3 et 30 de la loi fédérale du 21 mars
@@ -213,9 +213,10 @@ Collaboration du SRC avec d’autres services et personnes
 1 Dans le cadre de la législation et de la mission de base qui lui a été confiée, le SRC
 
 peut collaborer :
-a.
 
 4
+
+a.
 
 avec d’autres services de la Confédération;
 
@@ -236,8 +237,8 @@ RS 311.0
 Sécurité de la Confédération
 
 2 La collaboration du SRC avec les services et les personnes mentionnés à l’al. 1
-peut notamment prendre les formes suivantes:
 
+peut notamment prendre les formes suivantes:
 a.
 
 conseil;
@@ -295,18 +296,19 @@ e.
 
 l’utilisation des systèmes de conduite de l’armée en matière de renseignement.
 
-3 En tout temps, ils peuvent se présenter mutuellement des demandes de renseignement. Le service requis décide de la manière dont le besoin en information de l’autre
+3 En tout temps, ils peuvent se présenter mutuellement des demandes de renseigne-
+
+ment. Le service requis décide de la manière dont le besoin en information de l’autre
 service sera satisfait.
 4 Le SRC et le SRA exploitent un centre commun destiné à la présentation et à
-
 l’évaluation de la situation sur le plan de la sécurité. Le SRC dirige ce centre quant à
 l’organisation. En principe le SRC et le SRA travaillent dans des locaux séparés. On
 peut y renoncer pour l’exécution d’une tâche relevant de la compétence des deux
 services.
 5 Dans les services d’appui de l’armée en Suisse ayant une corrélation avec les
+
 tâches LMSI, le SRC assume la responsabilité en matière de renseignement à l’égard
 de la direction de l’engagement. Les dispositions de la LMSI s’appliquent.
-
 5
 
 4
@@ -324,13 +326,12 @@ Collaboration du SRC avec les organes de la sécurité militaire
 1 Le SRC et les organes de la sécurité militaire se prêtent mutuellement assistance
 
 dans l’accomplissement de leurs tâches. L’art. 67 LAAM6 demeure réservé.
-
 2 Dans la perspective d’un service actif de l’armée, le DDPS peut ordonner une
+
 collaboration en vue de l’application de mesures de protection préventives. Dans ce
 cas, le SRC seconde le commandement de la sécurité militaire, notamment dans le
 domaine de la protection préventive de l’armée contre l’espionnage, le sabotage et
 d’autres activités illégales.
-
 Art. 9
 
 Collaboration du SRC avec fedpol
@@ -338,7 +339,6 @@ Collaboration du SRC avec fedpol
 1 Le SRC et fedpol se prêtent mutuellement assistance dans l’accomplissement de
 
 leurs tâches légales.
-
 2 Le SRC et fedpol se transmettent systématiquement toutes les informations dont ils
 
 ont besoin l’un et l’autre pour accomplir les tâches qui leur sont dévolues par la loi,
@@ -449,19 +449,14 @@ Echange international d’informations
 
 où la loi ou un traité international le permet ou si ces informations sont utiles à la
 sécurité de la Confédération.
-
 2 Il peut échanger directement des données personnelles avec des autorités étrangè-
 
 res, y compris au moyen d’installations communes de transmission.
-
 3 Dans ses rapports avec les autorités de poursuite pénale, il respecte les principes de
 
 la loi du 20 mars 1981 sur l’entraide internationale8.
-
 4 En cas de communication de données personnelles, il renseigne le destinataire sur
-
 la fiabilité et l’actualité des données.
-
 5 Il avise le destinataire:
 
 a.
@@ -509,8 +504,8 @@ Acquisition des informations importantes en matière de politique
 de sécurité
 
 1 A l’étranger, le SRC peut utiliser des méthodes, des objets et des instruments en
-vue de collecter des informations de manière secrète, tels que:
 
+vue de collecter des informations de manière secrète, tels que:
 a.
 
 personnes de confiance et sources;
@@ -534,8 +529,8 @@ papiers d’identité fictifs et assertions trompeuses.
 2 L’annexe 2 règle les moyens et les méthodes ainsi que les mesures de protection
 
 particulières visant à protéger le personnel du SRC.
-
 3 En Suisse s’appliquent les dispositions de l’art. 14 LMSI. D’éventuelles identités
+
 fictives du personnel du SRC demeurent également protégées sur le territoire national.
 4 L’usage de la violence contre les personnes est prohibé.
 
@@ -548,20 +543,16 @@ Recherche active d’informations pour les tâches relevant de la LMSI
 ceux du Corps des gardes-frontière, peuvent interpeller des personnes en vue
 d’établir leur identité lorsque des indices concrets tendent à démontrer que ces
 personnes ont un lien avec des activités visées à l’art. 4, al. 1.
-
 2 Le lieu de séjour de telles personnes peut également faire l’objet de recherches
 
 pour les raisons précitées à l’al. 1.
-
 3 Le SRC peut charger les organes de sûreté cantonaux de surveiller des lieux
 
 publics et librement accessibles, ainsi que d’enregistrer la surveillance sur des supports d’images et de sons.
-
 4 D’autres enregistrements d’images et de sons effectués par les organes cantonaux
 
 de police et de sûreté peuvent être remis au SRC s’ils peuvent être utiles à
 l’accomplissement des tâches définies à la section 3 de la LMSI.
-
 7
 
 121.1
@@ -582,7 +573,6 @@ Exploration radio
 
 et analyser des rayonnements électromagnétiques émanant d’installations techniques
 ou de systèmes de télécommunication à l’étranger.
-
 2 Les rayonnements électromagnétiques émanant du territoire suisse ne peuvent être
 
 répertoriés et analysés que s’ils ne sont pas soumis au secret des télécommunications.
@@ -590,7 +580,6 @@ répertoriés et analysés que s’ils ne sont pas soumis au secret des téléco
 
 les mandater à cet effet. A ce sujet, il peut appliquer des moyens et des méthodes de
 renseignements définies à l’art. 16, al. 1, de la présente ordonnance.
-
 4 Les dispositions de l’ordonnance du 15 octobre 2003 sur la conduite de la guerre
 
 électronique9 s’appliquent aux activités et aux mandats ayant trait à l’exploration
@@ -644,9 +633,7 @@ Service de renseignement de la Confédération
 121.1
 
 4 Le SRC édicte une liste de critères visant à préciser le lien topique avec la Suisse
-
 en vertu de l’al. 3 ci-dessus.
-
 5 Les dispositions de l’ordonnance du 4 décembre 2009 sur les systèmes d’informa-
 
 tion du Service de renseignement de la Confédération10 règlent la saisie et le traitement des informations dans les systèmes ISAS et ISIS.
@@ -672,11 +659,9 @@ pour les tâches dévolues par la LMSI
 
 cadre de poursuites et de sanctions administratives ou pénales, pour autant que cela
 soit nécessaire à l’accomplissement de leurs tâches.
-
 2 Ils peuvent établir et traiter des profils de la personnalité de personnes en cas de
 
 soupçon de comportement représentant une menace pour la sécurité de la Suisse.
-
 3 Ils peuvent, dans les limites de l’art. 3 LMSI, traiter d’autres données sensibles s’il
 
 ressort d’informations existantes que ces données ont un lien avec la préparation ou
@@ -697,15 +682,13 @@ Art. 22
 
 Communication de données personnelles
 
-1 Des
+1 Des données personnelles peuvent être communiquées aux autorités et offices
 
-données personnelles peuvent être communiquées aux autorités et offices
 mentionnés à l’annexe 3 pour autant que les buts fixés dans ladite annexe l’exigent
 et que les conditions citées soient remplies.
 2 Lors de chaque communication, le destinataire est renseigné sur la fiabilité et
 
 l’actualité des données.
-
 3 La communication, son destinataire, son objet et son motif sont enregistrés.
 
 10
@@ -766,12 +749,12 @@ pour traiter un cas particulier ou un ensemble déterminé de cas qui dépasse l
 normal d’une investigation de service de renseignements par son importance, son
 étendue, les moyens requis ou le maintien du secret.
 2 Pour détecter des faits intéressant la sécurité dans un domaine délimité, le SRC
+
 peut organiser des opérations de police de longue haleine, au titre de programmes de
 recherche préventifs.
 3 Il peut exécuter des opérations et des programmes de recherche préventifs avec le
 
 soutien des organes de police, de sécurité et de poursuites pénales de la Confédération et des cantons.
-
 4 Dans sa décision de mise en œuvre d’opérations et de programmes de recherche
 
 préventifs, il fixe par écrit le but, la durée et les moyens à engager, ainsi que la
@@ -784,10 +767,10 @@ Service de renseignement de la Confédération
 121.1
 
 5 Il évalue périodiquement, mais au moins une fois par année, dans quelle mesure la
+
 poursuite des opérations et de programmes de recherche préventifs s’impose. Il
 consigne cette évaluation dans un rapport écrit qu’il adresse au chef du DDPS et aux
 organes de surveillance du SRC.
-
 Art. 25
 
 Procédure d’examen
@@ -872,7 +855,9 @@ b.
 lorsqu’une procédure d’examen fait apparaître des activités menaçant la
 sûreté.
 
-2 Le SRC acquiert et traite toutes les informations sur ces organisations et groupements, ainsi que sur leurs protagonistes. Le cas échéant, l’étendue du traitement et
+2 Le SRC acquiert et traite toutes les informations sur ces organisations et groupe-
+
+ments, ainsi que sur leurs protagonistes. Le cas échéant, l’étendue du traitement et
 les moyens d’acquisition d’informations peuvent être circonscrits.
 3 Le
 
@@ -1009,6 +994,7 @@ Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 1er
 Sécurité de la Confédération
 
 2 Dans ses domaines d’activités, il peut prendre des mesures de protection et de
+
 sécurité pour garantir la protection des personnes, des informations, des sources et
 des emplacements.
 
@@ -1024,7 +1010,6 @@ Principes
 2 Il contrôle l’exécution des missions des services cantonaux auxquels sont dévolus
 
 des tâches selon la LMSI.
-
 3 Le contrôle administratif selon l’art. 8 LFRC se fait par la Surveillance des servi-
 
 ces de renseignement.
@@ -1035,7 +1020,6 @@ Surveillance des services de renseignement
 1 La Surveillance des services de renseignement est un organe de contrôle interne au
 
 sein du DDPS.
-
 2 Cet organe de contrôle vérifie la légalité, l’adéquation et l’efficacité des activités
 
 du SRC. Ce faisant, il tient compte des priorités fixées par le besoin de collecte de
@@ -1056,7 +1040,6 @@ gnement peut demander à d’autres services de la Confédération et des canton
 fournir des informations et de le laisser prendre connaissance de dossiers, dans la
 mesure où ces informations ont un lien avec la collaboration entre ces services et le
 SRC.
-
 3 Le personnel de la Confédération et des cantons qui s’exprime en disant toute la
 
 vérité à la Surveillance des services de renseignement ne doit pas être lésé de ce fait.
@@ -1067,7 +1050,6 @@ Plan de contrôle et établissement de rapports
 1 La Surveillance des services de renseignement établit chaque année un plan de
 
 contrôle. Le chef du DDPS doit l’approuver.
-
 2 Le plan de contrôle est harmonisé avec la surveillance parlementaire.
 3 Le chef du DDPS peut autoriser des contrôles en dehors du plan de contrôle.
 
@@ -1080,7 +1062,6 @@ Service de renseignement de la Confédération
 4 Chaque année, la Surveillance des services de renseignement rédige un rapport au
 
 sujet des contrôles effectués et l’adresse au chef du DDPS.
-
 5 Le chef du DDPS renseigne une fois par an le Conseil fédéral et la surveillance
 
 parlementaire.
@@ -1092,11 +1073,9 @@ Contrôle dans les cantons
 
 les supérieurs hiérarchiques de chacun des organes d’exécution cantonaux. Pour
 renforcer leur surveillance, ces organismes peuvent engager, sous leur responsabilité, un organe de contrôle séparé de l’organe d’exécution cantonal.
-
 2 Les cantons indiquent à la Confédération les organismes et les organes de contrôle
 
 mis en place.
-
 3 L’autorité cantonale de surveillance vérifie:
 
 a.
@@ -1118,9 +1097,7 @@ informations,
 3. si l’organe d’exécution cantonal respecte les exigences posées en matière de droit de la protection des données (sécurité des données, protection de la personnalité).
 
 4 Le SRC et la Surveillance des services de renseignement du DDPS peuvent assister
-
 l’autorité cantonale de surveillance dans l’accomplissement de ses tâches.
-
 5 La Surveillance des services de renseignement du DDPS peut contrôler que les
 
 organismes cantonaux et le SRC collaborent pour l’exécution de la LMSI.
@@ -1132,8 +1109,8 @@ Consultation des données
 
 sur ordre de la Confédération. Le SRC doit expressément donner son aval à toute
 consultation.
-
 2 La consultation est autorisée sur présentation d’une demande motivée indiquant le
+
 sujet, l’événement, l’organisation ou la personne visés.
 3 En cas de contestation, le DDPS tranche.
 
@@ -1319,10 +1296,6 @@ champ d’application de la LMSI et la LFRC;
 
 l’importation, l’exportation et le transit illégaux de biens soumis à la législation sur le matériel de guerre, l’énergie atomique et le contrôle des biens;
 
-4.4
-
-Fedpol:
-
 15
 16
 17
@@ -1341,6 +1314,10 @@ RS 142.31
 Service de renseignement de la Confédération
 
 121.1
+
+4.4
+
+Fedpol:
 
 4.4.1
 
@@ -1418,15 +1395,15 @@ d’engagement de l’armée à l’étranger;
 les informations, les renseignements et les rapports relatifs à la politique de
 la maîtrise des armements et du désarmement;
 
-5.1.3
-
-les mesures prises dans le domaine de la sécurité ABC;
-
 19
 
 121.1
 
 Sécurité de la Confédération
+
+5.1.3
+
+les mesures prises dans le domaine de la sécurité ABC;
 
 5.1.4
 
@@ -1513,7 +1490,7 @@ provenance de certains Etats désignés par le SRC;
 
 20
 
-[RO 1999 655. RO 2002 377 art. 28]. Voir actuellement l'O du 19 déc. 2001 (RS 120.4).
+[RO 1999 655. RO 2002 377 art. 28]. Voir actuellement l'O du 4 mars 2011 (RS 120.4).
 
 Service de renseignement de la Confédération
 
@@ -1680,7 +1657,7 @@ La présente annexe et ses modifications ne sont pas publiés dans le RO.
 
 Sécurité de la Confédération
 
-Annexe 3
+Annexe 324
 (art. 22, al. 1)
 
 Autorités et offices auxquels des données personnelles peuvent
@@ -1709,6 +1686,15 @@ autorités cantonales accomplissant des tâches LMSI;
 
 autorités de poursuite pénale suisses, afin de prévenir et de poursuivre les
 actes punissables;
+
+5bis.
+
+Chancellerie fédérale:
+
+5bis.1
+
+Service spécialisé chargé des contrôles de sécurité relatifs aux personnes:
+pour l’exécution des contrôles;
 
 6.
 
@@ -1747,16 +1733,21 @@ sécurité de la Suisse,
 pour l’analyse de la situation en vue de projet de développement et
 d’encouragement ainsi que d’initiative de politique extérieure;
 
-7.
-
-Département fédéral de l’intérieur: Office fédéral de la santé publique en
-corrélation avec l’exécution de la législation sur la radioprotection, les toxiques, les épidémies et les stupéfiants;
+24
 
 24
+
+Mise à jour selon le ch. 1 de l'annexe 3 de l'O du 4 mars 2011 sur les contrôles de sécurité
+relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
 
 Service de renseignement de la Confédération
 
 121.1
+
+7.
+
+Département fédéral de l’intérieur: Office fédéral de la santé publique en
+corrélation avec l’exécution de la législation sur la radioprotection, les toxiques, les épidémies et les stupéfiants;
 
 8.
 
@@ -1799,7 +1790,7 @@ pour la préparation ou l’exécution de procédures d’enquête de police jud
 8.3.2
 
 pour l’accomplissement de tâches en vertu de la loi fédérale du 7 octobre
-1994 sur les Offices centraux de police criminelle de la Confédération 24;
+1994 sur les Offices centraux de police criminelle de la Confédération 25;
 
 8.3.3
 
@@ -1835,6 +1826,17 @@ valeurs en Suisse et à l’étranger;
 8.3.10 Office central des armes et Office central pour les explosifs et la pyrotechnie: pour l’accomplissement de leurs tâches légales,
 8.3.11 pour ordonner des mesures d’éloignement et d’expulsion,
 8.3.12 pour le séquestre de matériel de propagande;
+
+25
+
+RS 360
+
+25
+
+121.1
+
+Sécurité de la Confédération
+
 9.
 
 Département fédéral de la défense, de la protection de la population et des
@@ -1853,16 +1855,6 @@ qu’en corrélation avec les zones d’engagement de l’armée à l’étrange
 9.1.2
 
 en corrélation avec les services d’appui en Suisse comme à l’étranger,
-
-24
-
-RS 360
-
-25
-
-121.1
-
-Sécurité de la Confédération
 
 9.1.3
 
@@ -1912,7 +1904,7 @@ Office fédéral de la protection de la population:
 
 Centrale nationale d’alarme: dans la perspective de l’obtention, de l’analyse
 et de la communication d’informations conformément à l’ordonnance du
-17 octobre 2007 sur la Centrale nationale d’alarme25;
+17 octobre 2007 sur la Centrale nationale d’alarme26;
 
 9.4.2
 
@@ -1920,8 +1912,16 @@ Laboratoire de Spiez: en corrélation avec des informations, des renseignements 
 
 9.5
 
-Division de la protection des informations et des objets: pour l’exécution de
-contrôles de sécurité relatifs aux personnes;
+Service spécialisé chargé des contrôles de sécurité relatifs aux personnes:
+pour l’exécution des contrôles;
+
+26
+
+26
+
+RS 520.18
+
+Service de renseignement de la Confédération
 
 10.
 
@@ -1930,6 +1930,8 @@ Département fédéral des finances:
 10.1
 
 Adminstration fédéral des finances:
+
+121.1
 
 10.1.1 dans le cadre de l’appréciation de questions financières et économiques ainsi
 que de criminalité financière,
@@ -1941,17 +1943,6 @@ Corps des gardes-frontière et douanes:
 10.2.1 pour la localisation de personnes,
 10.2.2 pour l’exécution de contrôles des services douaniers et de la police des
 frontières, ainsi que d’enquêtes pénales administratives;
-
-25
-
-26
-
-RS 520.18
-
-Service de renseignement de la Confédération
-
-121.1
-
 10.3
 
 Office fédéral de l’informatique et de la télécommunication: pour l’appréciation des atteintes à la sécurité de systèmes et de banques de données informatiques de la Confédération par des actes dont les auteurs pourraient être
@@ -1966,7 +1957,7 @@ Département fédéral de l’économie:
 Secrétariat d’Etat à l’économie (SECO):
 
 11.1.1 pour l’exécution de la loi fédérale du 13 décembre 1996 sur le matériel de
-guerre26 et de la loi du 13 décembre 1996 sur le contrôle des biens27,
+guerre27 et de la loi du 13 décembre 1996 sur le contrôle des biens28,
 11.1.2 pour la prise de mesures dans le domaine du droit du commerce extérieur,
 11.1.3 pour la préparation ou l’exécution de procédures d’enquête de police judiciaire,
 11.1.4 pour l’appréciation de la situation économique et de politique d’économie
@@ -1981,6 +1972,18 @@ l’octroi de permis d’emploi de substances explosibles;
 Office fédéral de l’agriculture et Office vétérinaire fédéral: dans le cadre de
 l’exécution de la législation sur la radioprotection et la protection de
 l’environnement;
+
+27
+28
+
+RS 514.51
+RS 946.202
+
+27
+
+121.1
+
+Sécurité de la Confédération
 
 12.
 
@@ -2003,7 +2006,7 @@ extérieur;
 12.3
 
 Inspection fédérale de la sécurité nucléaire: dans le cadre de l’exécution de
-ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire28;
+ses tâches selon l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’Inspection fédérale de la sécurité nucléaire29;
 
 12.4
 
@@ -2013,20 +2016,15 @@ Office fédéral de l’environnement: dans le cadre de l’exécution de la lé
 
 autorité compétente concernée: lorsqu’il y a une nécessité pour sa sécurité.
 
-26
-27
+29
+
 28
 
-RS 514.51
-RS 946.202
 RS 732.2
 
-27
+Service de renseignement de la Confédération
 
 121.1
-
-Sécurité de la Confédération
-
 Annexe 4
 (art. 36)
 
@@ -2036,25 +2034,31 @@ Les ordonnances suivantes sont abrogées:
 a.
 
 ordonnance du 27 juin 2001 sur les mesures visant au maintien de la sûreté
-intérieure (OMSI)29;
+intérieure (OMSI)30;
 
 b.
 
 ordonnance du 26 septembre 2003 sur l’organisation des services de renseignements au sein du Département fédéral de la défense, de la protection de
 la population et des sports (Ordonnance sur les services de renseignements
-au DDPS, Orens)30.
+au DDPS, Orens)31.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...31
+...32
 
-29
 30
 31
-
-28
+32
 
 [RO 2001 1829, 2003 3971 art. 20, 2004 4813 annexe ch. I, 2005 5601, 2006 919 3711,
 2008 4943 ch. I 1 5441 art. 56 5747 annexe ch. 1 6305 annexe ch. 2, 2009 5093]
 [RO 2003 4001; 2007 4307]
 Les modifications peuvent être consultées au RO 2009 6937.
+
+29
+
+121.1
+
+30
+
+Sécurité de la Confédération
