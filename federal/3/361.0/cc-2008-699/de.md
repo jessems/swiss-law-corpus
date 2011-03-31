@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/699"
 title: "Verordnung vom 15. Oktober 2008 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20100101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 361.0
 
 (RIPOL-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. Januar 2010)
+vom 15. Oktober 2008 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 des Bundesgesetzes vom 13. Juni 20081 über die
@@ -71,9 +71,10 @@ koordiniert seine Tätigkeiten mit den am RIPOL beteiligten Behörden. Es erteil
 dem Benutzer die notwendigen Bewilligungen für den Gebrauch des Systems und
 überwacht die Einhaltung dieser Verordnung und die gestützt darauf erlassenen
 Weisungen und erlässt ein Bearbeitungsreglement.
-2 Die beteiligten Behörden tragen in ihrem Bereich die Verantwortung für die Da-
+2 Die
 
-tenverarbeitung im RIPOL. Sie sind insbesondere verantwortlich dafür, dass die
+beteiligten Behörden tragen in ihrem Bereich die Verantwortung für die
+Datenverarbeitung im RIPOL. Sie sind insbesondere verantwortlich dafür, dass die
 Daten, die sie melden oder eingeben, richtig sind.
 
 AS 2008 5013
@@ -131,7 +132,8 @@ Absatz 1 Buchstaben a und g BPI;
 h.
 
 die Zentralbehörde zur Behandlung internationaler Kindesentführungen nach
-dem Übereinkommen vom 25. Oktober 19802 über die zivilrechtlichen Aspekte internationaler Kindesentführung im Bundesamt für Justiz, zur Erfüllung der Aufgaben nach Artikel 15 Absatz 1 Buchstaben c und h BPI;
+dem Übereinkommen vom 25. Oktober 19802 über die zivilrechtlichen
+Aspekte internationaler Kindesentführung im Bundesamt für Justiz, zur Erfüllung der Aufgaben nach Artikel 15 Absatz 1 Buchstaben c und h BPI;
 
 i.
 
@@ -139,7 +141,8 @@ die Strassenverkehrsämter für Zwecke nach Artikel 15 Absatz 1 Buchstaben e und
 
 j.
 
-die Straf- und Massnahmevollzugsbehörden für Zwecke nach Artikel 15 Absatz 1 Buchstaben b, c und k BPI.
+die Straf- und Massnahmevollzugsbehörden für Zwecke nach Artikel 15
+Absatz 1 Buchstaben b, c und k BPI.
 
 2 Folgende am RIPOL beteiligte Behörden können Ausschreibungen im Rahmen der
 
@@ -158,7 +161,8 @@ für Zwecke nach Artikel 15 Absatz 1 BPI;
 b.
 
 die Bundesanwaltschaft im Rahmen ihrer Zuständigkeiten für die Bekämpfung internationaler Verbrechen und Vergehen sowie für die Verfolgung
-von Delikten, die der Bundesgerichtsbarkeit unterstehen nach Artikel 15 Absatz 1 Buchstabe a BPI;
+von Delikten, die der Bundesgerichtsbarkeit unterstehen nach Artikel 15
+Absatz 1 Buchstabe a BPI;
 
 SR 0.211.230.02
 
@@ -316,9 +320,9 @@ c.
 schweizerischen Vertretungen im Ausland mit konsularischen Aufgaben;
 SR 143.1
 Fassung gemäss Anhang 4 Ziff. II 15 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Fassung gemäss Anhang 4 Ziff. II 15 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 
 RIPOL-Verordnung
 
@@ -339,7 +343,8 @@ Artikel 5 bekanntgeben, soweit sie diese zur Erfüllung ihrer gesetzlichen Aufga
 benötigen.
 4 Fedpol kann auf Anfrage Daten aus dem RIPOL schriftlich oder mündlich dem
 
-Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach
+Europäischen Polizeiamt (Europol) im Rahmen der Zusammenarbeit bei der
+Bekämpfung der internationalen Kriminalität in den Kriminalitätsbereichen nach
 Artikel 3 des Abkommens vom 24. September 20047 zwischen der Schweizerischen
 Eidgenossenschaft und dem Europäischen Polizeiamt bekanntgeben.
 5 Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Aus-
@@ -1511,19 +1516,15 @@ Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
 12
 
-BA BJ
-
-B
-
-KAPO FREPO SVA
-
-361.0
-Anhang12
-(Art. 6 Abs. 1)
-
-B
-
-KIGA STAPO GEPO StraMA VA IP
+KAPO
+FREPO
+SVA
+KIGA
+STAPO
+GEPO
+StraMa
+VA
+IP
 
 Polizeibehörden der Kantone
 Behörden, die ausländerrechtliche Aufgaben wahrnehmen
@@ -1535,51 +1536,41 @@ Straf- und Massnahmenvollzugsbehörden
 Schweizerische Vertretungen im Ausland
 Interpolstellen und Generalsekretariat
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
+Anhang12
+(Art. 6 Abs. 1)
 
-KAPO
-FREPO
-SVA
-KIGA
-STAPO
-GEPO
-StraMa
-VA
-IP
+361.0
 
-Fassung gemäss Anhang 4 Ziff. II 15 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
-
-1. Personen-Datenbank
-B = RIPOL Abgleich ob
-verzeichnet oder nicht
-
-BAP
+Fassung gemäss Anhang 4 Ziff. II 15 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang 3 Ziff. 4 der
+V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
 
 Abkürzungen:
-fedpol
 BAP
-Bundesanwaltschaft
+fedpol
 BA
-Bundesamt für Justiz
+Bundesanwaltschaft
 BJ
-Bundesamt für Migration
+Bundesamt für Justiz
 BFM
-Beschwerdedienst des EJPD
+Bundesamt für Migration
 BD
-Eidgenössische Zollverwaltung
+Beschwerdedienst des EJPD
 EZV
-Projektleiter und Systemadministratoren
+Eidgenössische Zollverwaltung
 PL, SA
-Zentrale Inkassostelle der Finanzverwaltung
+Projektleiter und Systemadministratoren
 ZISt
-Staatssekretariat für Wirtschaft
+Zentrale Inkassostelle der Finanzverwaltung
 SECO
-Eidgenössische Spielbankenkommission
+Staatssekretariat für Wirtschaft
 ESBK
-Militärjustizbehörden
+Eidgenössische Spielbankenkommission
 MJ
+Militärjustizbehörden
 NDB
 Nachrichtendienst des Bundes
+PPSP
+für Personensicherheitsprüfungen zuständige Prüfbehörden des Bundes
 
 A = Ansicht
 B = Abgleich ob verzeichnet oder nicht
@@ -1612,10 +1603,6 @@ A
 
 M
 
-M
-
-A
-
 Geburtsort, -land, -datum:
 
 Geschlecht:
@@ -1638,11 +1625,6 @@ Eingabedatum Person:
 
 Status Person:
 
-Revokation Person
-(nur Zusatzpersonalien):
-
-Datenbesitzer:
-
 18
 
 M
@@ -1650,56 +1632,43 @@ M
 a. Personendatensatz
 Name, Vorname:
 
-BAP
+1. Personen-Datenbank
+B = RIPOL Abgleich ob
+verzeichnet oder nicht
+
+A
+
+A
+A A
+
+A A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+BAP BA BJ BFM
 
 Polizeikoordination und Dienstleistungen
 
 A
 
-–
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-A
-
-–
-
 A
 
 A
@@ -1719,14 +1688,6 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-–
 
 A
 
@@ -1756,8 +1717,6 @@ A
 
 M
 
-M
-
 A
 
 M
@@ -1782,8 +1741,6 @@ M
 
 A
 
-–
-
 A
 
 A
@@ -1806,7 +1763,7 @@ A
 
 A
 
-A
+B
 
 A
 
@@ -1820,71 +1777,29 @@ A
 
 A
 
-A
+A A
 
-–
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
-
-M M A
-
-BA BJ
-
-A
-
-M
+A A
 
 M
 
@@ -1912,8 +1827,6 @@ M
 
 C
 
-–
-
 C
 
 C
@@ -1936,13 +1849,9 @@ C
 
 C
 
-C
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
 
-KAPO FREPO SVA
-
-A
-
-–
+B
 
 A
 
@@ -1970,8 +1879,6 @@ M
 
 A
 
-–
-
 A
 
 A
@@ -1981,24 +1888,6 @@ A
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
 
 A
 
@@ -2026,7 +1915,15 @@ A
 
 A
 
-–
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2076,7 +1973,7 @@ M
 
 M
 
-M
+Verbreitung:
 
 Entweichungsdatum:
 
@@ -2088,7 +1985,9 @@ der Fahndung:
 
 M
 
-Verbreitung:
+b. Fahndungs- und
+Ausschreibungsdatensatz
+Hinweis:
 
 Ausschreibung:
 
@@ -2098,38 +1997,19 @@ Kontrollschild + Kategorie:
 
 Fehlercode:
 
-Status Fahndung:
-
-Revokationsdatum Fahndung,
-Erledigungsgrund
-
 19
 
 A
 
 M
 
-b. Fahndungs- und
-Ausschreibungsdatensatz
-Hinweis:
-
-–
+Identifikationshinweise:
 
 A
 
-–
+Warnung:
 
-A
-
-A
-
-A
-
-A
-
-–
-
-A
+A A
 
 –
 
@@ -2141,282 +2021,253 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
+–
 
 –
 
-A
+A A
 
-–
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
+A A
 
 M M A
 
 M
 
-Identifikationshinweise:
+A
 
 M
 
-BA BJ
+Datenbesitzer:
+
+–
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
 
 M
 
-BAP
+M
 
-Warnung:
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A
+
+A A
+
+–
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+–
+
+–
+
+M
+
+Revokation Person
+(nur Zusatzpersonalien):
+
+–
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
+
+BAP BA BJ BFM
 
 RIPOL-Verordnung
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-–
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-KAPO FREPO SVA
-
-–
-
-A
-
 –
 
 A
@@ -2439,9 +2290,61 @@ M
 
 M
 
+A
+
+–
+
 –
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
 
 –
 
@@ -2466,54 +2369,6 @@ A
 A
 
 –
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 KIGA STAPO GEPO StraMA VA IP
 
@@ -2521,7 +2376,14 @@ KIGA STAPO GEPO StraMA VA IP
 
 M
 
-Hinweis:
+M
+
+Tatort, Tatzeit:
+
+Gericht, Urteilsdatum:
+
+Hinweise im Zusammenhang mit M
+dem Ausschreibungsauftrag:
 
 20
 
@@ -2529,56 +2391,96 @@ M
 
 M
 
-Hinweise im Zusammenhang mit
-dem Ausschreibungsauftrag:
-
-Fahndungsauftrag:
-
-M
-
-Gericht, Urteilsdatum:
-
-M
-
-M
-
-Tatort, Tatzeit:
-
-Priorität:
-
-M
-
 Auftragsbehörde, Referenz,
 Haftbefehl/Verfügung:
 
-M
+Priorität:
+
+A
 
 M
 
 Beruf:
 
-Verbreitung:
+M
+
+A
 
 M
 
 Adresse:
 
-M
+Verbreitung:
+
+A
 
 M
 
 Fahndungs- und Revokationshinweise:
+
+M
+
+A
+
+M
+
+Strafe:
 
 c. Aktive Fahndungsverbreitung
 nach namentlich bekannten
 Personen:
 Referenz-Nummer:
 
+–
+
 M
 
-Strafe:
+Revokationsdatum Fahndung,
+Erledigungsgrund
 
-BAP
+–
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+–
+
+A A
+
+M M A
+
+M M A
+
+M M A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+Status Fahndung:
+
+BAP BA BJ BFM
 
 Polizeikoordination und Dienstleistungen
 
@@ -2604,49 +2506,13 @@ A
 
 A
 
-A
+–
 
 A
 
-A
+M
 
-A
-
-A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+M
 
 M
 
@@ -2659,14 +2525,6 @@ A
 A
 
 A
-
-A
-
-A
-
-M
-
-M
 
 M
 
@@ -2690,17 +2548,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+–
 
 A
 
@@ -2728,6 +2576,14 @@ A
 
 –
 
+A
+
+A
+
+A
+
+A
+
 –
 
 –
@@ -2738,7 +2594,7 @@ A
 
 –
 
-A
+–
 
 A
 
@@ -2746,75 +2602,31 @@ A
 
 A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+A A
 
-A
+–
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
-
-M M A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BA BJ
+A A
 
 M
 
@@ -2864,11 +2676,11 @@ C
 
 C
 
-C
+–
 
 C
 
-KAPO FREPO SVA
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
 
 M
 
@@ -2876,9 +2688,23 @@ M
 
 M
 
-M
+A
 
-M
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
 
 A
 
@@ -2904,7 +2730,7 @@ A
 
 A
 
-A
+–
 
 A
 
@@ -2930,7 +2756,7 @@ A
 
 A
 
-A
+–
 
 A
 
@@ -2956,21 +2782,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+–
 
 A
 
@@ -3005,6 +2817,10 @@ M
 M
 
 M
+
+Hinweis:
+
+Aktenzeichen:
 
 Status:
 
@@ -3032,202 +2848,46 @@ Verbreitung:
 
 Priorität:
 
-Aktenzeichen:
-
-Status:
-
 21
 
 M
 
-BAP
+M M A
 
-Aktenzeichen:
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M A
+
+M M –
+
+M M A
+
+M M A
+
+M M A
+
+BAP BA BJ BFM
+
+Fahndungsauftrag:
 
 RIPOL-Verordnung
 
-M M –
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M A
-
-M M –
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-–
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
 A
 
 A
@@ -3280,15 +2940,135 @@ A
 
 A
 
+–
+
+A
+
 A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
+M
 
-M M A
+M
 
-BA BJ
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+–
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+A A
+
+–
+
+A A
+
+A A
+
+A A
 
 M
 
@@ -3340,7 +3120,11 @@ C
 
 C
 
-KAPO FREPO SVA
+C
+
+C
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
 
 M
 
@@ -3372,8 +3156,6 @@ M
 
 M
 
-–
-
 A
 
 A
@@ -3393,42 +3175,6 @@ A
 A
 
 A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
 
 A
 
@@ -3458,7 +3204,45 @@ A
 
 A
 
+A
+
+A
+
 –
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
 
 A
 
@@ -3467,6 +3251,14 @@ KIGA STAPO GEPO StraMA VA IP
 361.0
 
 M
+
+M
+
+M
+
+Status:
+
+Revokationsdatum:
 
 Meldung:
 
@@ -3480,19 +3272,11 @@ M
 
 M
 
-M
-
 A
 
 M
 
 M
-
-M
-
-M
-
-Marke, Typ:
 
 Fahrgestell-Nummer (Vorzahl,
 Laufnummer, Schlussziffer):
@@ -3511,13 +3295,41 @@ Aktenzeichen:
 
 Verfalldatum:
 
-Revokationsdatum:
-
-Täter (nur Anzahl):
-
 22
 
+A
+
 M
+
+Marke, Typ:
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+A
+
+M M A
+
+M M A
+
+M M –
+
+M M A
 
 a. Fahrzeugdatensatz:
 Art, Fahrzeuggruppe:
@@ -3526,9 +3338,9 @@ Art, Fahrzeuggruppe:
 
 M
 
-Revokationsdatum:
+Aktenzeichen:
 
-BAP
+BAP BA BJ BFM
 
 Polizeikoordination und Dienstleistungen
 
@@ -3536,27 +3348,7 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M M A
+–
 
 A
 
@@ -3584,9 +3376,7 @@ A
 
 A
 
-A
-
-A
+–
 
 A
 
@@ -3594,11 +3384,11 @@ M
 
 M
 
-M
-
-M
-
 A
+
+M
+
+M
 
 M
 
@@ -3642,7 +3432,7 @@ A
 
 A
 
-A
+–
 
 A
 
@@ -3670,7 +3460,7 @@ A
 
 A
 
-A
+–
 
 A
 A
@@ -3695,31 +3485,23 @@ A
 
 A
 
-A
+A A
 
-A
+A A
 
-A
+–
 
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
-
-M M A
-
-BA BJ
-
-M
-
-M
+A A
 
 M
 
 M
 
 A
+
+M
+
+M
 
 M
 
@@ -3759,21 +3541,17 @@ A
 
 A
 
-A
-
-A
-
-KAPO FREPO SVA
-
-M
-
-M
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
 
 M
 
 M
 
 A
+
+M
+
+M
 
 M
 
@@ -3817,7 +3595,7 @@ A
 
 A
 
-A
+–
 
 A
 
@@ -3845,7 +3623,7 @@ A
 
 A
 
-A
+–
 
 A
 
@@ -3853,7 +3631,7 @@ A
 
 A
 
-A
+–
 
 A
 
@@ -3903,11 +3681,15 @@ M
 
 M
 
+M
+
+M
+
 A
 
-M
+Täter (nur Anzahl):
 
-M
+Eingabedatum:
 
 Status:
 
@@ -3934,17 +3716,43 @@ Fahndungsgrund:
 
 Amtsstelle:
 
-Aktenzeichen:
-
-Eingabedatum:
-
 23
 
 M
 
-BAP
+A
 
-Eingabedatum:
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+BAP BA BJ BFM
+
+Revokationsdatum:
 
 RIPOL-Verordnung
 
@@ -3978,43 +3786,11 @@ A
 
 A
 
-BA BJ
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 M
 
 M
-
-A
 
 M
 
@@ -4130,12 +3906,6 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
-
-M
-
-M
-
 A
 
 M
@@ -4162,7 +3932,9 @@ M
 
 M
 
-A
+M
+
+M
 
 A
 
@@ -4190,13 +3962,15 @@ A
 
 A
 
-KAPO FREPO SVA
+A
 
-M
-
-M
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
 
 A
+
+M
+
+M
 
 M
 
@@ -4312,6 +4086,14 @@ M
 
 M
 
+M
+
+M
+
+Eingabedatum:
+
+Status:
+
 Revokationsdatum:
 
 Warnung:
@@ -4320,13 +4102,19 @@ Fahndungshinweise:
 
 A
 
+M
+
 A
 
 M
 
 M
 
-M
+Erfasser, Eingabedatum
+und -zeit:
+
+Original- und Aktiver
+Datenbesitzer:
 
 Mutierender, Mutationsdatum
 und -zeit:
@@ -4337,141 +4125,9 @@ Verbreitung (national oder
 regional), Verarbeitung,
 Ausschreibung:
 
-Rapportersteller und -datum:
-
 24
 
 A
-
-M
-
-Original- und Aktiver
-Datenbesitzer:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Erfasser, Eingabedatum
-und -zeit:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-A
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BA BJ
 
 a. Hauptentität Fall
 Fall-Nummer:
@@ -4481,13 +4137,47 @@ und Sachfahndung
 
 M
 
-Status:
+Aktenzeichen:
 
-BAP
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+BAP BA BJ BFM
 
 Polizeikoordination und Dienstleistungen
 
-M
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M
 
@@ -4509,21 +4199,7 @@ M
 
 M
 
-A
-
-A
-
-A
-
-KAPO FREPO SVA
-
 M
-
-M
-
-M
-
-A
 
 M
 
@@ -4531,11 +4207,137 @@ A
 
 A
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+M
+
+A
+
+A
+
+M
+
 M
 
 M
 
 M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
+
+M
+
+M
+
+A
+
+M
+
+A
+
+A
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+A
+
+A
 
 A
 
@@ -4608,40 +4410,30 @@ KIGA STAPO GEPO StraMA VA IP
 361.0
 
 A
-A
-A
-A
-A
 
 M
 
 M
 
 M
-
-M
-
-Gesetzesartikel, Verjährung,
-Tatvorgehen, Tathilfsmittel:
-
-Deliktsgut und -betrag, Sachscha- M
-den, Bemerkung:
 
 M
 
 Warnung:
 
+Gesetzesartikel, Verjährung,
+Tatvorgehen, Tathilfsmittel:
+
+Deliktsgut und -betrag, Sachschaden, Bemerkung:
+
 Erledigungsdatum und -grund:
 
-Aufklärungsdatum und -hinweis,
+Aufklärungsdatum und -hinweis, M
 Bemerkung:
 
-Verbindung und Verbindungsgrund (Verbindungen zu anderen
+Verbindung und VerbindungsM
+grund (Verbindungen zu anderen
 Fällen):
-
-A
-
-Erfasser, Eingabedatum und -zeit: A
 
 25
 
@@ -4649,7 +4441,10 @@ A
 
 A
 
-A
+M
+
+Handlungsort und -datum,
+Strasse, Örtlichkeit:
 
 b. Hauptentität Geschädigter,
 Zeugen, gesetzlicher Vertreter,
@@ -4661,145 +4456,152 @@ A
 
 M
 
-Handlungsort und -datum,
-Strasse, Örtlichkeit:
-
-A
-
-M
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
-
 Auftragsbehörde:
 
-BA BJ
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 M
-
-BAP
 
 Dienststelle, Bundesakten,
 Kantonsakten und -nummer:
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
+
+M
+
+BAP BA BJ BFM
+
+Rapportersteller und -datum:
 
 RIPOL-Verordnung
 
 A
 
-A
-
 M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-KAPO FREPO SVA
-
-A
-
-A
 
 M
 
@@ -4890,14 +4692,8 @@ KIGA STAPO GEPO StraMA VA IP
 361.0
 
 A
-A
 
-A
-
-A
-A
-
-Namen, Vornamen, Firmennamen: M
+M
 
 M
 
@@ -4910,6 +4706,11 @@ M
 M
 
 A
+
+Namen, Vornamen, Firmennamen:
+
+Geburtsdatum, Nationalität,
+Heimatort:
 
 Geschlecht:
 
@@ -4924,26 +4725,15 @@ Personen- und SignalementNummer (fortlaufende Systemnummer):
 
 Erfasser, Eingabedatum und -zeit: A
 
-A
-
-Geburtsdatum, Nationalität,
-Heimatort:
+Original- und Aktiver Datenbesitzer:
 
 26
-
-Original- und Aktiver Datenbesitzer:
 
 A
 
 M
 
 Personalienart:
-
-A
-
-A
-
-A
 
 A
 
@@ -4962,20 +4752,6 @@ A
 
 A
 
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
 A
 
 A
@@ -4985,82 +4761,147 @@ A
 A
 
 A
-
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
-
-A
-
-BA BJ
 
 Original- und Aktiver Datenbesitzer:
 
-BAP
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
+
+Erfasser, Eingabedatum und -zeit: A
+
+BAP BA BJ BFM
 
 Polizeikoordination und Dienstleistungen
 
@@ -5088,27 +4929,9 @@ A
 
 A
 
-KAPO FREPO SVA
-
 A
 
 A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
 
 A
 
@@ -5191,8 +5014,10 @@ KIGA STAPO GEPO StraMA VA IP
 361.0
 
 A
+A
 
-M
+Grösse, Statur, Alter, Geschlecht, M
+Typ, Hautfarbe:
 
 M
 
@@ -5211,9 +5036,6 @@ M
 M
 
 A
-
-Grösse, Statur, Alter, Geschlecht,
-Typ, Hautfarbe:
 
 Foto, Gesicht, Bart:
 
@@ -5262,158 +5084,152 @@ A
 
 A
 
-A
-
 M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
 
 Verarbeitung:
 
-BA BJ
+A
 
 A
 
-BAP
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
+
+A
+
+BAP BA BJ BFM
 
 Mutierender, Mutationsdatum
 und -zeit:
 
 RIPOL-Verordnung
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-KAPO FREPO SVA
 
 A
 
@@ -5525,7 +5341,7 @@ KIGA STAPO GEPO StraMA VA IP
 
 361.0
 
-M
+A
 
 M
 
@@ -5544,6 +5360,11 @@ M
 M
 
 M
+
+M
+
+Mutierender, Mutationsdatum
+und -zeit:
 
 Verarbeitung:
 
@@ -5571,38 +5392,35 @@ Steinanzahl, -art und -farbe:
 
 A
 
-Mutierender, Mutationsdatum
-und -zeit:
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 Original- und Aktiver
 Datenbesitzer:
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 M
 
 M
@@ -5707,45 +5525,39 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
 
 A
 
-BA BJ
+A
+
+A
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
 
 Erfasser, Eingabedatum und -zeit: A
 
-BAP
+BAP BA BJ BFM
 
 Polizeikoordination und Dienstleistungen
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-KAPO FREPO SVA
 
 M
 
@@ -5954,153 +5766,149 @@ A
 
 M
 
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
-
 Ermittlungsort und -datum:
 
-BA BJ
+A
 
 M
 
-BAP
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
+
+M
+
+BAP BA BJ BFM
 
 Erledigungsdatum und -grund:
 
 RIPOL-Verordnung
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-KAPO FREPO SVA
 
 M
 
@@ -6216,12 +6024,10 @@ KIGA STAPO GEPO StraMA VA IP
 
 A
 A
-A
 
 Erfasser, Eingabedatum und -zeit: A
 
-Original- und Aktiver Datenbesit- A
-zer:
+A
 
 A
 
@@ -6238,6 +6044,8 @@ M
 M
 
 M
+
+Original- und Aktiver Datenbesitzer:
 
 Mutierender, Mutationsdatum
 und -zeit:
@@ -6260,12 +6068,13 @@ Ermittlungsort und -datum:
 
 A
 
-A
-
 f. Hauptentität Täter- und
 opferbezogene Fahrzeugangaben
 Fahrzeug-Nummer
+A
 (fortlaufende Systemnummer):
+
+A
 
 A
 
@@ -6303,6 +6112,8 @@ M
 
 M
 
+M
+
 A
 
 A
@@ -6393,45 +6204,39 @@ A
 
 A
 
-BFM BD EZV PL,SA ZISt SECO ESBK MJ NDB
+M
 
 M
 
-BA BJ
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+M
+
+BD EZV PL,SA ZISt SECO ESBK MJ NDB, PPSP KAPO FREPO SVA
 
 Weitere Beschreibung:
 
-BAP
+BAP BA BJ BFM
 
 Polizeikoordination und Dienstleistungen
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-M
-
-KAPO FREPO SVA
 
 M
 
