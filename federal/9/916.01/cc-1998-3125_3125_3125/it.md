@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110301-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 1° marzo 2011)
+del 7 dicembre 1998 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoverso 2, 24 capoverso 1, 177 e 185
@@ -1180,9 +1180,9 @@ Importazione di prodotti agricoli
 Allegato 161
 (art. 5, 5a e 5b)
 
-Elenco delle aliquote di dazio applicabili all’importazione di
-prodotti agricoli e delle eccezioni all’obbligo di ottenere un
-permesso
+Elenco delle aliquote di dazio applicabili all’importazione
+di prodotti agricoli e delle eccezioni all’obbligo di ottenere
+un permesso
 1. Disciplinamento del mercato: animali vivi della specie equina
 Voce di tariffa
 
@@ -1248,9 +1248,9 @@ del 9 giu. 2006 (RU 2006 2507), dal n. II 11 dell’all. 4 all’O del 28 giu. 2
 2995), dal n. II cpv. 1 dell’O del 16 mag. 2007 (RU 2007 2327), dal n. III cpv. 1 dell’O
 del 14 nov. 2007 (RU 2007 6225), dal n. IV cpv. 1 dell’O del 25 giu. 2008 (RU 2008
 3559), dal n. I dell’O del 6 mag. 2009 (RU 2009 2585), dai n. I delle O del DFE del 18
-giu. 2009 (RU 2009 3141), del 21 giu. 2010 (RU 2010 2851), dal n. I delle O del DFE
-del 23 nov. 2010 (RU 2010 5539), del 21 dic. 2010 (RU 2010 6393) e dal n. I dell'O
-dell'UFAG del 18 feb. 2011, in vigore dal 1° mar. 2011 (RU 2011 841).
+giu. 2009 (RU 2009 3141), del 23 nov. 2010 (RU 2010 5539), dal n. I dell'O dell'UFAG
+del 22 mar. 2011 (RU 2011 1263) e dal n. I dell'O del DFE del 23 mar. 2011, in vigore dal
+1° apr. 2011 (RU 2011 1209).
 
 19
 
@@ -2576,8 +2576,8 @@ di dazio
 0.15
 0.95
 28.35
-0.00
-9.00 *
+3.00 *
+9.00
 3.00
 38.00
 38.00
@@ -2590,7 +2590,7 @@ di dazio
 10.35
 10.35
 10.35
-0.00 *
+0.00
 3.00
 5.00
 0.00
@@ -2671,35 +2671,35 @@ di dazio
 0.00
 0.00
 5.00
-0.00
-0.00
-4.00 *
-0.00
-0.00
+3.00 *
+3.00 *
+4.00
+1.50 *
+3.00 *
 0.00
 43.00
-0.00 *
+3.00 *
 0.95
 3.35
 0.00
 0.95
 8.00
-5.00 *
-0.00
-7.00 *
 3.00 *
-3.00 *
-10.00 *
-1.00
-3.00 *
-5.00 *
-3.00 *
-9.00 *
-5.00 *
-2.00
+0.10 *
+7.00
 8.00 *
+8.00 *
+10.00
+1.00
+8.00 *
+10.00 *
+8.00 *
+14.00 *
+8.00 *
+2.00
+13.00 *
 0.00
-1.00 *
+1.00
 0.00
 0.00
 10.35
@@ -2763,7 +2763,7 @@ di dazio
 [1]
 
 0.00
-0.00 *
+3.00 *
 1.25
 0.00
 0.00
@@ -2780,22 +2780,22 @@ di dazio
 2.00
 5.00
 0.00
-0.00
-0.00
-0.40 *
-0.00
-0.00
+0.30 *
+0.30 *
+0.40
+0.10 *
+0.45 *
 45.90
 0.85
-0.00 *
+0.30 *
 0.00
 0.00
 0.95
 0.00
 0.25
-0.50 *
-3.00 *
-2.00 *
+0.30 *
+8.00 *
+5.00 *
 4.85
 4.85
 10.35
@@ -2872,7 +2872,7 @@ di dazio
 [1]
 
 5.00
-0.00 *
+3.00 *
 0.00
 0.35
 0.00
@@ -2892,10 +2892,10 @@ di dazio
 40.00
 55.00
 51.50
-0.00
+0.70 *
 42.00
 0.00
-0.00 *
+0.75 *
 0.95
 3.35
 0.95
@@ -2903,18 +2903,18 @@ di dazio
 0.00
 57.00
 0.95
-0.00 *
+5.00 *
+6.00 *
 8.00 *
-3.00 *
-5.00 *
+8.00 *
 9.00
-5.00 *
 10.00 *
+10.00
 12.00
-6.00 *
+11.00 *
 12.00
-2.00 *
-6.00 *
+7.00 *
+11.00 *
 4.00
 12.00
 0.00
@@ -2925,13 +2925,6 @@ di dazio
 916.01
 
 Importazione di prodotti agricoli
-
-Voce di
-tariffa
-
-Aliquota
-di dazio
-[1]
 
 Voce di
 tariffa
@@ -3235,6 +3228,10 @@ tariffa
 2102.1091
 2301.1011
 
+Aliquota
+di dazio
+[1]
+
 3.00
 5.00
 0.10
@@ -3270,7 +3267,7 @@ tariffa
 0.00
 0.80
 4.00
-10.00
+0.00 *
 0.00
 0.00
 0.00
@@ -3291,6 +3288,13 @@ tariffa
 0.00
 0.00
 17.00
+
+Voce di
+tariffa
+
+Aliquota
+di dazio
+[1]
 
 1108.1911
 1108.2010
@@ -3349,10 +3353,6 @@ tariffa
 2102.2011
 2301.1019
 
-Aliquota
-di dazio
-[1]
-
 6.35
 10.35
 24.35
@@ -3389,7 +3389,7 @@ di dazio
 15.00
 7.00
 0.00
-1.00 *
+1.00
 0.00
 0.00
 0.00
@@ -3470,7 +3470,7 @@ di dazio
 0.00
 2.00
 2.00
-162.55 *
+162.85 *
 13.00
 0.00
 
@@ -3498,7 +3498,7 @@ di dazio
 0.00
 4.00
 0.00
-0.00 *
+2.30 *
 19.00
 
 Voce di
@@ -3518,17 +3518,17 @@ Aliquota
 di dazio
 [1]
 
-3.00
-11.00 *
+4.00 *
+11.00
 0.00
-0.00
-1.00
 0.00
 0.00 *
-0.00 *
+0.00
+2.30 *
+2.30 *
 0.00
 
-[1] Le nuove aliquote di dazio sono contrassegnate con «*»
+[1] Le nuove aliquote di dazio sono contrassegnate con «*».
 
 13.2 Per le seguenti voci di tariffa non è richiesto alcun PGI
 0713.1012
@@ -3654,6 +3654,11 @@ Voce di tariffa
 
 1107.
 
+1201.
+1202.
+1202.
+1203.
+
 9032
 0032
 0021
@@ -3700,6 +3705,10 @@ Voce di tariffa
 2092
 2093
 2099
+0099
+1099
+2099
+0090
 
 Aliquota di
 dazio per
@@ -3708,52 +3717,56 @@ lordi
 [1]
 (Fr.)
 
-14.60
-14.60
-14.60
-14.60
-14.60
-14.60
-14.60
-54.90
-44.40
-44.40
+10.30
+10.30
+10.30
+10.30
+10.30
+10.30
+10.30
+46.70
+38.70
+38.70
 23.60
-44.40
+38.70
 25.60
-44.40
+38.70
 23.40
-44.40
+38.70
 25.00
-44.40
+38.70
 21.80
 26.10
-44.40
-44.40
-44.40
-44.40
-44.40
+38.70
+38.70
+38.70
+38.70
+38.70
 21.80
-44.40
+38.70
 25.90
-44.40
-44.40
+38.70
+38.70
 21.70
 26.90
-46.10
-44.40
-44.40
+40.00
+38.70
+38.70
 25.90
-44.40
-44.40
-44.40
-44.40
-44.40
-44.40
-44.40
-44.40
-44.40
-44.40
+38.70
+38.70
+38.70
+38.70
+38.70
+38.70
+38.70
+38.70
+38.70
+38.70
+–.10
+–.10
+–.10
+–.10
 
 Testo complementare
 
@@ -3794,6 +3807,10 @@ PGI non necessario
 PGI non necessario
 PGI non necessario
 PGI non necessario
+PGI necessario solo per sementi
+PGI non necessario
+PGI non necessario
+PGI non necessario
 
 33
 
@@ -3801,19 +3818,8 @@ PGI non necessario
 
 Voce di tariffa
 
-1201.
-1202.
-1202.
-1203.
-1204.
-1205.
-
-0099
-1099
-2099
-0090
-0099
-1031,
+1204. 0099
+1205. 1031,
 9031
 1039,
 9039
@@ -3859,15 +3865,7 @@ Testo complementare
 
 –.10
 –.10
-–.10
-–.10
-–.10
-–.10
 
-PGI necessario solo per sementi
-PGI non necessario
-PGI non necessario
-PGI non necessario
 PGI non necessario
 PGI non necessario
 
