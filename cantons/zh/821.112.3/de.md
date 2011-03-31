@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.3"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2003 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich und zur Zusatzvereinbarung vom 1. April 2001/ 1. April 2002"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/130151/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/130155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23139"
 format: "pdf"
 ---
@@ -22,14 +22,15 @@ und zur Zusatzvereinbarung vom 1. April 2001/
 1. April 2002
 (vom 17. Dezember 2003)1
 Der Regierungsrat,
-gestützt auf das Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 19565 sowie auf
-Antrag der Volkswirtschaftsdirektion,
+gestützt auf das Bundesgesetz über die Allgemeinverbindlicherklärung
+von Gesamtarbeitsverträgen vom 28. September 19565 sowie auf Antrag
+der Volkswirtschaftsdirektion,
 beschliesst:
 I. Die im Anhang9 wiedergegebenen Bestimmungen der Zusatzvereinbarung vom 1. April 2003 zum Gesamtarbeitsvertrag für das
 Gipsergewerbe der Stadt Zürich vom 31. März 19992, zur Zusatzvereinbarung vom 1. April 20013 und zur Zusatzvereinbarung vom 1. April
 20024 werden allgemein verbindlich erklärt.
-II. Die Allgemeinverbindlicherklärung gilt für das Gebiet der
-Stadt Zürich.
+II. Die Allgemeinverbindlicherklärung gilt für das Gebiet der Stadt
+Zürich.
 III. Die allgemein verbindlich erklärten Bestimmungen gelten für
 alle Betriebe und Betriebsteile (einschliesslich Immobilienfirmen mit
 entsprechenden Abteilungen), Subunternehmer und selbstständigen
@@ -42,7 +43,7 @@ Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innenund Aussenputze 
 von Bauteilen sowie Werkstücken gegen physikalische und chemische
 Einflüsse und gefährliche Werkstoffe.
 
-1. 4. 09 - 64
+1. 7. 11 - 73
 
 1
 
@@ -55,8 +56,7 @@ für alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
 und Arbeitnehmer (einschliesslich Lehrlinge) der in Ziffern III und IV
 aufgeführten Betriebe und Betriebsteile. Ausgenommen sind:
 a. das kaufmännische Personal,
-b. Berufsangehörige in höherer leitender Stellung (zum Beispiel
-Geschäftsführer und Laufpoliere),
+b. Berufsangehörige in höherer leitender Stellung (zum Beispiel Geschäftsführer und Laufpoliere),
 c. Berufschauffeure.
 2 Akkordanten nehmen die Stellung eines Arbeitnehmers ein und
 unterstehen ebenfalls den allgemein verbindlichen Bestimmungen.
@@ -72,7 +72,7 @@ und der anschliessenden Publikation im Amtsblatt7 auf den Ersten des
 darauf folgenden Monats in Kraft8 und gilt, unter Vorbehalt der Artikel
 17 und 18 des Bundesgesetzes über die Allgemeinverbindlicherklärung
 von Gesamtarbeitsverträgen vom 28. September 19565, analog zum
-Gesamtarbeitsvertrag vom 31. März 19992 bis 31. März 200510, 11, 12.
+Gesamtarbeitsvertrag vom 31. März 19992 bis 31. März 200510, 11, 12, 13.
 
 1
 
@@ -91,6 +91,7 @@ Kantonalen Drucksachen- und Materialzentrale (KDMZ), Räffelstrasse 32,
 10 Verlängert bis 31. März 2008 (OS 62, 107).
 11 Verlängert bis 31. März 2009 (OS 63, 96).
 12 Verlängert bis 31. März 2011 (OS 64, 66).
+13 Verlängert bis 31. März 2012 (OS 66, 319).
 2
 
 2
