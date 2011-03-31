@@ -3,15 +3,45 @@ jurisdiction: "BL"
 number: "350.12"
 title: "Regierungsratsverordnung über den Informationsaustausch der Gemeinden und Bezirksschreibereien mit der Basellandschaftlichen Gebäudeversicherung"
 lang: "de"
-version: "1984-07-01"
-source: "https://www.lexfind.ch/tolv/9643/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/9644/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2698"
 format: "pdf"
 ---
 
+Erlasstitel
+
+Regierungsratsverordnung
+über den Informationsaustausch der Gemeinden und
+Bezirksschreibereien mit der Basellandschaftlichen
+Gebäudeversicherung
+
+SGS-Nr.
+
 350.12
 
+GS-Nr.
+
+28.805
+
+Erlass-Datum
+
+18. Dezember 1984
+
+In Kraft seit
+
+1. Juli 1984
+
+Inkrafttreten der
+letzten Änderung
+
+1. April 2011
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
 1
+
+350.12
 
 Regierungsratsverordnung
 über den Informationsaustausch der Gemeinden und
@@ -42,13 +72,30 @@ Handänderungsanzeigen die Liegenschaften (Grundstücke und Gebäude) und
 deren Lage zu beschreiben. Nebst der Parzellennummer sind Strasse, Gebäudenummer und allfällige Unterbezeichnungen (z.B. Nr. 24a) anzugeben. Ferner sind
 die Personalien bisheriger und neuer Eigentümer vollständig aufzuführen.
 2
-Strassenbezeichnungen und Gebäudenumerierungen sind durch die Gemeinden gemäss den Weisungen der BGV für die Gebäudeeinschätzung vorzunehmen.
+Strassenbezeichnungen und Gebäudenummerierungen sind durch die Gemeinden gemäss der Verordnung über geografische Namen und Gebäudeadressen (GeoNAV) vorzunehmen.2
+
+1
+
+§3
+Mutationsmeldungen
+Alle Handänderungen oder sonstigen Mutationen am Grundeigentum sind durch
+die zuständige Bezirksschreiberei und in Nichtgrundbuchgemeinden durch die
+Gemeinde innert 30 Tagen der BGV zu melden.
+
+1
+
+1
+2
+
+GS 27.690, SGS 350
+Fassung vom 1. Märrz 2011 (GS 37.412), in Kraft seit 1. April 2011.
+
+87 - 1.9.2011
+
+2
+2
 
 350.12
-
-2
-Gemeinde innert 30 Tagen der BGV zu melden.
-2
 Das Meldeverfahren ist kostenlos.
 
 §4
@@ -68,25 +115,12 @@ einer Liegenschaft der BGV solidarisch für noch ausstehende Prämien haften
 und für diese das gesetzliche Grundpfandrecht besteht.
 §7
 Aufhebung bisherigen Rechts
-Der Regierungsratsbeschluss vom 2. Juni 1950 2 betreffend die Meldepflicht und
+Der Regierungsratsbeschluss vom 2. Juni 19502 betreffend die Meldepflicht und
 den Verkehr der Gebäudeversicherungsanstalt mit den Gemeinden und den
 Bezirksschreibereien wird aufgehoben.
 §8
 Inkrafttreten
 Dieser Beschluss tritt am 1. Juli 1984 in Kraft.
-
-1
-
-§3
-Mutationsmeldungen
-1
-Alle Handänderungen oder sonstigen Mutationen am Grundeigentum sind durch
-die zuständige Bezirksschreiberei und in Nichtgrundbuchgemeinden durch die
-1
-
-GS 27.690, SGS 350
-
-28 - 1.1.1985
 
 1
 2
