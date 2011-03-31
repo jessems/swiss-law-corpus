@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.1"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2001 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/125542/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/125545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22490"
 format: "pdf"
 ---
@@ -20,13 +20,14 @@ zum Gesamtarbeitsvertrag vom 31. März 1999
 für das Gipsergewerbe der Stadt Zürich
 (vom 22. August 2001)1
 Der Regierungsrat,
-gestützt auf das Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 19563,
+gestützt auf das Bundesgesetz über die Allgemeinverbindlicherklärung
+von Gesamtarbeitsverträgen vom 28. September 19563,
 beschliesst:
 I. Die im Anhang7 wiedergegebenen Bestimmungen der Zusatzvereinbarung vom 1. April 2001 zum Gesamtarbeitsvertrag für das
 Gipsergewerbe der Stadt Zürich vom 31. März 19992 werden allgemein
 verbindlich erklärt.
-II. Die Allgemeinverbindlicherklärung gilt für das Gebiet der
-Stadt Zürich.
+II. Die Allgemeinverbindlicherklärung gilt für das Gebiet der Stadt
+Zürich.
 III. Die allgemein verbindlich erklärten Bestimmungen gelten für
 alle Betriebe und Betriebsteile (einschliesslich Immobilienfirmen mit
 entsprechenden Abteilungen), Subunternehmer und selbstständigen
@@ -43,7 +44,7 @@ für alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
 und Arbeitnehmer der in Ziffern III und IV aufgeführten Betriebe und
 Betriebsteile. Ausgenommen sind:
 
-1. 4. 09 - 64
+1. 7. 11 - 73
 
 1
 
@@ -52,8 +53,7 @@ Betriebsteile. Ausgenommen sind:
 Zusatzvereinbarung GAV Gipsergewerbe
 
 a. das kaufmännische Personal,
-b. Berufsangehörige in höherer leitender Stellung (zum Beispiel
-Geschäftsführer und Laufpoliere),
+b. Berufsangehörige in höherer leitender Stellung (zum Beispiel Geschäftsführer und Laufpoliere),
 c. Lehrlinge,
 d. Berufschauffeure.
 2 Akkordanten nehmen die Stellung eines Arbeitnehmers ein und
@@ -71,7 +71,7 @@ und der anschliessenden Publikation im Amtsblatt5 auf den Ersten des
 darauf folgenden Monats in Kraft6 und gilt, unter Vorbehalt der Artikel
 17 und 18 des Bundesgesetzes über die Allgemeinverbindlicherklärung
 von Gesamtarbeitsverträgen vom 28. September 19563, analog zum
-Gesamtarbeitsvertrag vom 31. März 19992 bis 31. März 20058, 9, 10.
+Gesamtarbeitsvertrag vom 31. März 19992 bis 31. März 20058, 9, 10, 11.
 
 1
 
@@ -86,6 +86,7 @@ Materialzentrale (KDMZ), Räffelstrasse 32, 8090 Zürich, bezogen werden.
 8 Verlängert bis 31. März 2008 (OS 62, 107).
 9 Verlängert bis 31. März 2009 (OS 63, 96).
 10 Verlängert bis 31. März 2011 (OS 64, 66).
+11 Verlängert bis 31. März 2012 (OS 66, 319).
 2
 
 2
