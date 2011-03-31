@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS)"
 short: "OAVS"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20110101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione per la vecchiaia e per i superstiti
 831.101
 
 (OAVS)1
-del 31 ottobre 1947 (Stato 1° gennaio 2011)
+del 31 ottobre 1947 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale
@@ -122,7 +122,7 @@ Nuovo testo giusta il n. 14 dell’all. dell’O del 7 dic. 2007 sullo Stato osp
 Nuovo testo giusta il n. 14 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite
 (RU 2007 6657).
 Nuovo testo giusta il n. I dell’O del 13 giu. 2000 (RU 2000 1765).
-Organizzazione Internazionale dell'Aviazione Civile.
+Organizzazione Internazionale dell’Aviazione Civile.
 Société internationale de télécommunication aéronautique.
 
 831.101
@@ -184,7 +184,7 @@ della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’a
 sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti,
 con effetto dal 1° gen. 2007 (RU 2006 4739).
 Abrogato dal n. I del DCF del 30 dic. 1953 (RU 1954 110).
-Abrogato dal n. I dell'O del 30 set. 2009, con effetto dal 1° gen. 2010. (RU 2009 5183).
+Abrogato dal n. I dell’O del 30 set. 2009, con effetto dal 1° gen. 2010. (RU 2009 5183).
 
 3
 
@@ -1223,8 +1223,9 @@ meno di
 
 106
 
-2 Se la persona che non esercita un'attività lucrativa dispone contemporaneamente di
-sostanza e di una rendita, l'importo annuo della rendita moltiplicato per 20 va addizionato alla sostanza.
+2 Se la persona che non esercita un’attività lucrativa dispone contemporaneamente
+di sostanza e di una rendita, l’importo annuo della rendita moltiplicato per 20 va
+addizionato alla sostanza.
 3 Per il calcolo del contributo, la sostanza e l’importo del reddito annuo conseguito
 
 in forma di rendita moltiplicato per 20 devono essere arrotondati ai 50 000 franchi
@@ -1702,7 +1703,7 @@ vengono restituiti o compensati dalla cassa di compensazione.
 152
 153
 
-Nuovo testo giusta il n. I dell'O del 30 set. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5183).
 Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001
 (RU 2000 1441).
@@ -4469,7 +4470,7 @@ Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3710).
 Nuovo testo giusta il n. I dell’O del 7 dic. 1981 (RU 1981 2042).
 Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2338).
-368 Nuovo testo giusta il n. I dell'O del 30 set. 2009, in vigore dal 1° gen. 2010
+368 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5183).
 369 Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966
 (RU 1965 1019).
@@ -4523,7 +4524,7 @@ lavori che implicano delle spese, si può percepire un emolumento, applicando pe
 
 370
 
-Nuovo testo giusta il n. I dell'O del 30 set. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5183).
 371 Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
 372 Introdotto dal n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1279).
@@ -4979,8 +4980,8 @@ a.
 
 il numero dell’assicurato;
 
-b.415 il numero del conteggio della persona tenuta a pagare i contributi che ha
-regolato il conto dei contributi con la cassa di compensazione o il numero
+b.415 il numero d’identificazione delle imprese, il numero amministrativo o il
+numero di conteggio della persona tenuta a pagare i contributi che ha regolato il conto dei contributi con la cassa di compensazione o il numero
 d’assicurato del coniuge il cui reddito è stato ripartito;
 c.416 un numero chiave indicante il genere di registrazione sul conto individuale;
 d.417 l’anno di contribuzione e la durata contributiva in mesi;
@@ -5014,7 +5015,7 @@ mediante decisione.422
 3 Se non è domandato nessun estratto del conto o nessuna rettificazione, o se la
 
 richiesta di rettificazione è stata respinta, la rettificazione delle registrazioni fatte nel
-conto individuale può essere richiesta, al momento in cui si verifica l’evento assicu414
+414
 415
 416
 417
@@ -5025,8 +5026,8 @@ conto individuale può essere richiesta, al momento in cui si verifica l’event
 422
 
 Nuovo testo giusta il n. I del DCF del 10 gen. 1969 (RU 1969 135).
-Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
-(RU 1996 668).
+Nuovo testo giusta il n. 8 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
+delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997
 (RU 1996 668).
 Nuovo testo giusta il n. I dell’O del 5 lug. 1978, in vigore dal 1° gen. 1979
@@ -5047,7 +5048,7 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 
 Assicurazione per la vecchiaia e i superstiti
 
-rato, soltanto quando gli errori di registrazione siano evidenti o debitamente provati.423
+conto individuale può essere richiesta, al momento in cui si verifica l’evento assicurato, soltanto quando gli errori di registrazione siano evidenti o debitamente provati.423
 
 J. Regolamento dei conti e dei pagamenti
 I. Regolamento dei conti e dei pagamenti con le casse di compensazione
@@ -5062,9 +5063,7 @@ si estende anche ai contributi alle spese di amministrazione. I contributi devon
 regola, essere compensati con le rendite alle quali la persona tenuta a pagare i contributi aveva diritto durante il periodo di conteggio o con quelle che essa ha pagato
 ai suoi salariati nel corso di tale periodo.
 …424
-2 Se alla cassa di compensazione sono stati affidati altri compiti, nel senso dell’arti-
-
-colo 63 capoverso 4 LAVS, i contributi necessari per tale scopo e le prestazioni fatte
+2 Se alla cassa di compensazione sono stati affidati altri compiti, nel senso dell’articolo 63 capoverso 4 LAVS, i contributi necessari per tale scopo e le prestazioni fatte
 possono, con il consenso dell’Ufficio federale, essere comprese nel conteggio, a
 condizione che ciò non complichi il regolamento dei conti.
 3 … 425
@@ -5113,8 +5112,9 @@ Art. 144430
 
 Controllo dei conti e dei pagamenti
 
-La cassa di compensazione assegna un numero di conteggio a ogni persona tenuta a
-pagare i contributi e a regolare i conti con essa. Essa tiene un registro di queste persone.
+La cassa di compensazione comunica a ogni persona tenuta a pagare i contributi e a
+regolare i conti con essa il relativo numero d’identificazione delle imprese o numero
+amministrativo, oppure le attribuisce un numero di conteggio. La cassa di compensazione tiene un registro di queste persone.
 
 II. …431
 Art. 145 a 146
@@ -5147,19 +5147,22 @@ Fabbisogno in denaro
 1 L’UCC mette a disposizione delle casse di compensazione, in tempo utile, median-
 
 te un importo arrotondato, le somme necessarie al pagamento principale delle rendite.
-
 430
 431
 432
+433
+434
+435
 
-Nuovo testo giusta il n. I del DCF del 10 gen. 1969 (RU 1969 135).
+Nuovo testo giusta il n. 8 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
+delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Abrogato dal n. I dell’O del 16 set. 1998 (RU 1998 2579).
 Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
-433 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5631).
-434 Introdotto dal n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
-435 Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977
+Introdotto dal n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
+Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977
 (RU 1976 1720).
 
 75
@@ -5265,7 +5268,7 @@ le modalità di calcolo dei medesimi.
 Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996
 (RU 1995 4376).
 442 Nuovo testo giusta il n. I del DCF del 10 gen. 1969 (RU 1969 135).
-443 Nuovo testo giusta il n. I dell'O del 30 set. 2009, in vigore dal 1° gen. 2010
+443 Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5183).
 
 77
@@ -5337,7 +5340,7 @@ adempiono soltanto i compiti enumerati nell’articolo 116 capoverso 1, devono e
 
 78
 
-Introdotto dal n. I dell'O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
 RS 281.1
 
 831.101
@@ -6094,7 +6097,7 @@ l’invalidità giusta l’articolo 111 LAVS deve figurare nel bilancio dello St
 509
 510
 
-Introdotto dal n. I dell'O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
 RS 281.1
 Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964
 (RU 1964 324).
