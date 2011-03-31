@@ -4,201 +4,142 @@ sr: "748.131.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/570"
 title: "Ordonnance du 17 août 2005 sur la facilitation d'horaires et sur la coordination des créneaux horaires sur les aéroports"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-570-20100101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20110401/fr/xml/fedlex-data-admin-ch-eli-cc-2005-570-20110401-fr-xml-8.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la coordination des créneaux horaires
-dans les aéroports
-
 748.131.2
 
-(Ordonnance sur la coordination des créneaux horaires)
-du 17 août 2005 (Etat le 1er janvier 2010)
+Ordonnance<br>sur la facilitation d’horaires et sur la coordination des créneaux horaires sur les aéroports[^1]
+
+du 17 août 2005 (État le 1<sup>er</sup> avril 2011)
 
 Le Conseil fédéral suisse,
-vu l’art. 36, al. 1 en relation avec les art. 3, al. 3, ainsi que les art. 92 et 109 de la loi
-fédérale du 21 décembre 1948 sur l’aviation (LA)1,
-vu les art. 1 et 2 de l’Accord du 21 juin 1999 entre la Confédération suisse et la
-Communauté européenne sur le transport aérien2,
-vu l’art. 4 du règlement (CEE) 95/93 du Conseil du 18 janvier 1993 fixant des règles
-communes en ce qui concerne l’attribution des créneaux horaires dans les aéroports
-de la Communauté (règlement CEE No 95/93)3,
+
+vu l’art. 39*a*, al. 1, de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)[^2],<br>vu les art. 1 et 2 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^3],<br>vu le règlement (CEE) n<sup>o</sup> 95/93[^4],[^5]
+
 arrête:
-Art. 1
 
-Objet
+###### Art. 1[^6] Objet
 
-La présente ordonnance règle la coordination des créneaux horaires dans les aéroports situés en Suisse.
-Art. 2
+La présente ordonnance règle la facilitation d’horaires ainsi que l’attribution et la coordination des créneaux horaires sur les aéroports situés en Suisse.
 
-Coordonnateur
+###### Art. 2[^7] Facilitateur d’horaires et coordonnateur
 
-1 La société Slot Coordination Switzerland (SCS) est le coordonnateur des créneaux
+<sup>1</sup> Tout facilitateur d’horaires d’un aéroport situé en Suisse est nommé par l’Office fédéral de l’aviation civile (OFAC).
 
-horaires dans les aéroports situés en Suisse.
-2 Les
+<sup>2</sup>
 
-droits et obligations du coordonnateur sont régis par le règlement CEE
-No 95/93.
+Il a les tâches suivantes:
 
-3 Le coordonnateur coordonne les créneaux horaires sur les aéroports coordonnés et
+- a. conseiller les transporteurs aériens et recommander des solutions de rechange en cas de saturation de l’aéroport;
+- b. veiller à ce que les activités des transporteurs aériens soient conformes aux horaires qui leur sont recommandés.
 
-les aéroports entièrement coordonnés situés en Suisse.
-Art. 3
+<sup>3</sup> L’association Slot Coordination Switzerland ( SCS ) est le coordonnateur des créneaux horaires dans les aéroports situés en Suisse.
 
-Aéroports coordonnés et aéroports entièrement coordonnés
+<sup>4</sup> Le coordonnateur est compétent pour l’attribution et la coordination des créneaux horaires sur les aéroports coordonnés situés en Suisse.
 
-L’Office fédéral de l’aviation civile (OFAC) désigne les aéroports situés en Suisse
-qui sont coordonnés ou entièrement coordonnés4 au sens de l’art. 2, let. f et g, du
-règlement CEE No 95/93. Il applique à cet effet l’art. 3 du règlement CEE No 95/93.
+<sup>5</sup> Les droits et obligations du facilitateur d’horaires et du coordonnateur sont régis par le règlement (CEE) n<sup>o</sup> 95/93.
 
-RO 2005 4425
-1
-RS 748.0
-2
-RS 0.748.127.192.68
-3
-JO no L 14 du 22.1.1993; p. 1; dernièrement modifié par le règlement (CEE) 1554/2003
-du Parlement européen et du Conseil du 22 juillet 2003 (JO no L 221 du 4.9.2003, p. 1).
-4
-La liste des aéroports coordonnés et des aéroports entièrement coordonnés peut être
-consultée à l’OFAC (www.aviation.admin.ch).
+###### Art. 3[^8] Aéroports à facilitation d’horaires et aéroports coordonnés
 
-1
+<sup>1</sup>
 
-748.131.2
-Art. 4
+L’OFAC désigne les aéroports situés en Suisse qui, au sens de l’art. 2, let. g et i, du règlement (CEE) n° 95/93, sont:
 
-Aviation
+- a. à facilitation d’horaires, ou
+- b. coordonnés[^9].
 
-Comité de coordination
+<sup>2</sup> Il se fonde à cet effet sur l’art. 3 du règlement (CEE) n<sup>o</sup> 95/93.
 
-1 L’OFAC veille à ce que, dans les aéroports entièrement coordonnés situés en
+###### Art. 4 Comité de coordination
 
-Suisse, un comité de coordination soit créé conformément à l’art. 5 du règlement
-CEE No 95/93.
-2 Le comité de coordination se dote d’un règlement interne. Ce dernier est soumis
+<sup>1</sup> L’OFAC veille à ce qu’un comité de coordination tel que celui qui est visé à l’art. 5 du règlement (CEE) n<sup>o</sup> 95/93 soit créé dans les aéroports coordonnés situés en Suisse.[^10]
 
-pour information à l’OFAC.
-3 Le comité de coordination conseille le coordonnateur et l’OFAC et fait office de
+Le comité de coordination se dote d’un règlement interne. Ce dernier est soumis pour information à l’OFAC.
 
-médiateur entre les parties en cas de différend concernant l’attribution des créneaux
-horaires. Il remplit par ailleurs les tâches décrites à l’art. 5 du règlement CEE
-No 95/93.
-4 Le coordonnateur de même que les représentants de l’OFAC peuvent assister en
+<sup>3</sup> Le comité de coordination conseille le coordonnateur et l’OFAC et fait office de médiateur entre les parties en cas de différend concernant l’attribution des créneaux horaires. Il remplit par ailleurs les tâches visées à l’art. 5 du règlement (CEE) n° 95/93.[^11]
 
-qualité d’observateurs aux séances du comité de coordination.
-5 Un représentant de l’OFAC prend part à la séance constitutive du comité. Il préside
+<sup>4</sup> Le coordonnateur de même que les représentants de l’OFAC peuvent assister en qualité d’observateurs aux séances du comité de coordination.
 
-le comité jusqu’à l’élection du président.
-Art. 5
+<sup>5</sup> Un représentant de l’OFAC prend part à la séance constitutive du comité. Il préside le comité jusqu’à l’élection du président.
 
-Obligations de coordination
+###### Art. 5 Droits et obligations rattachés à la coordination[^12]
 
-1 Les obligations de coordination suivantes doivent être remplies sur les aéroports
+<sup>1</sup>
 
-entièrement coordonnés situés en Suisse:
-a.
+La coordination sur les aéroports coordonnés situés en Suisse est assortie des obligations suivantes:[^13]
 
-les transporteurs aériens sont tenus de soumettre à l’approbation du coordonnateur tous les décollages et atterrissages envisagés pour les vols du trafic de lignes et du trafic hors des lignes.
+- a. les transporteurs aériens sont tenus de soumettre à l’approbation du coordonnateur tous les décollages et atterrissages envisagés pour les vols du trafic de lignes et du trafic hors des lignes.
+- b. aucun vol du trafic de lignes ni du trafic hors des lignes ne peut atterrir ou décoller sans qu’un créneau horaire lui ait été attribué.
+- c. les transporteurs aériens restituent immédiatement au coordonnateur les créneaux horaires de vols du trafic de ligne et du trafic hors des lignes qu’ils n’entendent pas utiliser;
+- d.[^14] les transporteurs aériens n’ont pas le droit d’assurer des vols en dehors des créneaux horaires attribués ou d’utiliser des créneaux horaires d’une manière différente de celle indiquée au moment de l’attribution.
 
-b.
+<sup>2</sup> L’attribution d’un créneau horaire confère au transporteur aérien bénéficiaire le droit d’accéder aux installations d’un aéroport coordonné et de les utiliser pour l’atterrissage et le décollage à des dates et heures précises au cours de la période pour laquelle l’autorisation est accordée.[^15]
 
-aucun vol du trafic de lignes ni du trafic hors des lignes ne peut atterrir ou
-décoller sans qu’un créneau horaire lui ait été attribué.
+###### Art. 6 Rémunération
 
-c.
+<sup>1</sup> Le coordonnateur peut percevoir, auprès des aéroports situés en Suisse et des transporteurs aériens suisses qui recourent à ses prestations, une rémunération couvrant les coûts des services fournis.
 
-les transporteurs aériens restituent immédiatement au coordonnateur les créneaux horaires de vols du trafic de ligne et du trafic hors des lignes qu’ils
-n’entendent pas utiliser.
+<sup>2</sup> L’OFAC peut, à la demande du coordonnateur et compte tenu de la pratique internationale, autoriser ce dernier à percevoir également une rémunération auprès des transporteurs aériens étrangers qui recourent à ses prestations. Le coordonnateur garantit à cet effet l’égalité de droit et ne peut exiger une rémunération excédant les coûts encourus.
 
-2 L’attribution d’un créneau horaire sur un aéroport entièrement coordonné donne au
+###### Art. 7 Conciliation et décision de l’OFAC
 
-transporteur aux dates et heures déterminées pour la durée de l’autorisation le droit
-d’utiliser les infrastructures aéroportuaires aux fins de l’atterrissage et du décollage.
-Art. 6
+<sup>1</sup> L’OFAC mène une procédure de conciliation lorsque la médiation du comité de coordination n’aboutit à aucune solution acceptable par les parties.
 
-Rémunération
+<sup>2</sup> Faute d’accord, la décision incombe à l’OFAC.
 
-1 Le coordonnateur peut percevoir, auprès des aéroports situés en Suisse et des
+###### Art. 7a[^16] Devoir d’information incombant au coordonnateur
 
-transporteurs aériens suisses qui recourent à ses prestations, une rémunération couvrant les coûts des services fournis.
-2 L’OFAC peut, à la demande du coordonnateur et compte tenu de la pratique inter-
+Le coordonnateur informe l’OFAC de toute infraction aux obligations de coordination visées à l’art. 5, al. 1. Au préalable, il entend le transporteur aérien concerné.
 
-nationale, autoriser ce dernier à percevoir également une rémunération auprès des
-transporteurs aériens étrangers qui recourent à ses prestations. Le coordonnateur
-garantit à cet effet l’égalité de droit et ne peut exiger une rémunération excédant les
-coûts encourus.
+###### Art. 8[^17] Retrait de créneaux horaires
 
-2
+Sur proposition du coordonnateur, l’OFAC peut retirer à titre provisoire ou permanent des créneaux horaires au transporteur aérien qui:
 
-Coordination des créneaux horaires
+- a. enfreint intentionnellement ou par négligence réitérée les obligations de coordination visées à l’art. 5, al. 1;
+- b. n’acquitte pas la rémunération qu’il doit verser;
+- c. n’acquitte pas l’amende qui lui est infligée.
 
-Art. 7
+###### Art. 8a[^18] Disposition pénale
 
-748.131.2
+Quiconque enfreint intentionnellement ou par négligence réitérée une des obligations de coordination visées à l’art. 5, al. 1, est puni conformément à l’art. 91, al. 1, let. i, LA.
 
-Conciliation et décision de l’OFAC
+###### Art. 9 Responsabilité de la Confédération
 
-1 L’OFAC mène une procédure de conciliation lorsque la médiation du comité de
+La Confédération répond de l’activité du coordonnateur aux termes de la loi du 14 mars 1958 sur la responsabilité[^19].
 
-coordination n’aboutit à aucune solution acceptable par les parties.
-2 Faute d’accord, la décision incombe à l’OFAC.
+###### Art. 10 Modification du droit en vigueur
 
-Art. 8
+…[^20]
 
-Retrait de créneaux horaires
+###### Art. 11 Entrée en vigueur et durée de validité
 
-Sur proposition du coordonnateur, l’OFAC peut à titre provisoire ou permanent
-retirer des créneaux horaires à un transporteur aérien, lorsque ce dernier:
-a.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2005.
 
-enfreint intentionnellement ou par négligence réitérée les règles d’attribution
-des créneaux horaires;
+<sup>2</sup> Elle s’appliquera jusqu’à l’entrée en vigueur d’une réglementation légale correspondante dans la législation aérienne, mais au plus tard jusqu’au 31 décembre 2009.
 
-b.
+<sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2011.[^21]
 
-n’acquitte pas la rémunération qu’il doit verser.
-
-Art. 9
-
-Responsabilité de la Confédération
-
-La Confédération répond de l’activité du coordonnateur aux termes de la loi du
-14 mars 1958 sur la responsabilité5.
-Art. 10
-
-Modification du droit en vigueur
-
-L’ordonnance du 14 novembre 1973 sur l’aviation 6 est modifiée comme suit:
-Art. 113
-Abrogé
-Art. 11
-
-Entrée en vigueur et durée de validité
-
-1 La présente ordonnance entre en vigueur le 1er octobre 2005.
-2 Elle s’appliquera jusqu’à l’entrée en vigueur d’une réglementation légale correspondante dans la législation aérienne, mais au plus tard jusqu’au 31 décembre 2009.
-3 La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre
-
-2011.7
-
-5
-6
-7
-
-RS 170.32
-RS 748.01
-Introduit par le ch. I de l'O du 16 déc. 2009, en vigueur depuis le 1er janv. 2010
-(RO 2009 7089).
-
-3
-
-748.131.2
-
-4
-
-Aviation
+[^1]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^2]: RS 748.0
+[^3]: RS 0.748.127.192.68; la version la plus récente applicable en Suisse fait foi.
+[^4]: Fait foi la version contraignante pour la Suisse du R (CEE) 95/93 du Conseil du 18 janvier 1993 fixant des règles communes en ce qui concerne l’attribution des créneaux horaires; selon le ch. 1 de l’annexe de l’Ac. entre la Suisse et la CE sur le transport aérien.
+[^5]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^6]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^7]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^8]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^9]: Les listes des aéroports à facilitation d’horaires et des aéroports coordonnés peuvent être consultées sur le site Internet de l’OFAC ( www.bazl.admin.ch ).
+[^10]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^11]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^12]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^13]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^14]: Introduite par le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^15]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^16]: Introduit par le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^17]: Nouvelle teneur selon le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^18]: Introduit par le ch. I 3 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1139).
+[^19]: RS 170.32
+[^20]: La mod. peut être consultée au RO 2005 4425.
+[^21]: Introduit par le ch. I de l’O du 16 décembre 2009, en vigueur depuis le 1er janvier 2010 (RO 2009 7089). Cet al. est devenu sans objet à la suite de l’entrée en vigueur de la nouvelle teneur de l’art. 39a, al. 1 de la LF du 1er avril 2011 sur l’aviation (RS 748.0). L’O est maintenue en vigueur selon la communication du 5 juin 2012 (RO 2012 3137).
