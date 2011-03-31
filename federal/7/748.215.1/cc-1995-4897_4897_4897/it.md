@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897"
 title: "Ordinanza del DATEC del 18 settembre 1995 concernente la navigabilità degli aeromobili (ODNA)"
 short: "ODNA"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20080801-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4897_4897_4897/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4897_4897_4897-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ concernente la navigabilità degli aeromobili
 748.215.1
 
 (ODNA)1
-del 18 settembre 1995 (Stato 1° agosto 2008)
+del 18 settembre 1995 (Stato 1° aprile 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni2,
+delle comunicazioni2 (DATEC),
 visti gli articoli 57 capoversi 1 e 2 e 58 capoverso 2 della legge federale del
 21 dicembre 19483 sulla navigazione aerea (LNA);
 visti gli articoli 13, 21 e 138a capoversi 1 e 2 dell’ordinanza del 14 novembre 19734
@@ -50,6 +50,7 @@ per l’esportazione o un’altra conferma o autorizzazione ufficiale.
 2 Essa si applica nella misura in cui non sia applicabile, conformemente al numero 3
 
 dell’allegato all’Accordo del 21 giugno 19997 tra la Confederazione Svizzera e la
+
 RU 1995 4897
 1
 Nuovo testo giusta il n. I dell’O del DATEC del 20 set. 2004 (RU 2004 4271).
@@ -66,9 +67,8 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1�
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
 7
-RS 0.748.127.192.68. La versione vincolante per la Svizzera è riportata nell’allegato
-all’Accordo e può essere consultata o richiesta all’UFAC. Indirizzo: Ufficio federale
-dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
+RS 0.748.127.192.68. La versione vincolante per la Svizzera è riportata nell’all. all’Acc. e
+può essere consultata o richiesta all’UFAC, 3003 Berna (www.bazl.admin.ch).
 
 1
 
@@ -143,10 +143,8 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1�
 (RU 2008 3629).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
 
 Navigabilità degli aeromobili
 
@@ -198,7 +196,7 @@ RS 748.127.5
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
 Nuova espressione giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago.
-2008 (RU 2008 3629). Di detta modifica è tenuto conto in tutto il presente testo.
+2008 (RU 2008 3629). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
 Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
@@ -251,6 +249,11 @@ dell’EASA25: CS26-22, CS-VLA, CS-23, CS-25, CS-27, CS-29, CS-E e CS-P.27
 
 motori ed eliche, l’UFAC definisce le esigenze di navigabilità applicabili nelle
 comunicazioni tecniche (art. 50).28
+3 L’UFAC
+
+può riconoscere esigenze di navigabilità estere e le può integrare
+con esigenze supplementari. Esigenze di navigabilità estere sono, in particolare:
+FAR29 23, FAR 25, FAR 27 e FAR 29.30
 
 20
 21
@@ -261,35 +264,32 @@ comunicazioni tecniche (art. 50).28
 26
 27
 28
+29
+30
 
 4
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
 Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
 EASA = European Aviation Safety Agency (www.easa.europa.eu).
 CS = Certification Specification: esigenze di navigabilità dell’EASA.
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
+FAR = Federal Aviation Regulation: esigenze della FAA (Federal Aviation
+Administration degli Stati Uniti; www.faa.gov).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3629).
 
 Navigabilità degli aeromobili
 
 748.215.1
-
-3 L’UFAC
-
-può riconoscere esigenze di navigabilità estere e le può integrare
-con esigenze supplementari. Esigenze di navigabilità estere sono, in particolare:
-FAR29 23, FAR 25, FAR 27 e FAR 29.30
 
 4 Il richiedente deve provare per mezzo di rapporti e collaudi che le esigenze di
 
@@ -326,14 +326,6 @@ Art. 1134
 Campo d’utilizzazione e condizioni d’esercizio
 
 L’UFAC definisce:
-
-29
-30
-31
-32
-33
-34
-
 a.
 
 il campo d’utilizzazione in un allegato al certificato di navigabilità o
@@ -343,25 +335,7 @@ b.
 
 se necessario, le condizioni d’esercizio nel manuale di volo.
 
-FAR = Federal Aviation Regulation: esigenze della FAA (Federal Aviation
-Administration degli Stati Uniti; www.faa.gov).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3629).
-Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU
-2008 3629).
-Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU
-2008 3629).
-Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008 (RU
-2008 3629).
-Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3629).
-
-5
-
-748.215.1
 Art. 12
-
-Aviazione
 
 Riconoscimento di certificati stranieri di navigabilità
 per l’esportazione
@@ -370,6 +344,27 @@ per l’esportazione
 
 di un certificato svizzero di navigabilità o di un’autorizzazione svizzera di volo,
 riconoscere un certificato di navigabilità per l’esportazione rilasciato dallo Stato
+
+31
+32
+33
+34
+
+Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3629).
+Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3629).
+Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3629).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3629).
+
+5
+
+748.215.1
+
+Aviazione
+
 esportatore o documenti equivalenti. Nel certificato devono figurare le differenze
 rispetto al tipo.35
 2 La durata di validità di un certificato straniero di navigabilità per l’esportazione è
@@ -396,12 +391,18 @@ Procedura d’ammissione38
 1 La procedura d’ammissione per le parti d’aeromobile e gli equipaggiamenti equi-
 
 vale in sostanza alla procedura d’ammissione per gli aeromobili (cap. 3, sez. 2).39
-1bis Le parti d’aeromobile e gli equipaggiamenti devono essere conformi agli standard riconosciuti nell’industria aeronautica. Per standard riconosciuti si intendono in
+1bis Le parti d’aeromobile e gli equipaggiamenti devono essere conformi agli stan-
+
+dard riconosciuti nell’industria aeronautica. Per standard riconosciuti si intendono in
 particolare le norme DIN, TSO, JTSO, ETSO, MIL Spec, AN, MS e NAS.40
 2 Le parti d’aeromobile che costituiscono parte integrante di un aeromobile sono di
 
 norma ammesse con il relativo tipo di aeromobile. Se queste parti d’aeromobile sono
 utilizzate per un altro tipo, devono essere sottoposte a un esame speciale di tipo.
+3 L’UFAC stabilisce nel singolo caso quali parti d’aeromobile vanno sottoposte a un
+
+esame speciale di tipo.
+
 35
 36
 37
@@ -426,12 +427,9 @@ Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 
 
 Navigabilità degli aeromobili
 
-748.215.1
-
-3 L’UFAC stabilisce nel singolo caso quali parti d’aeromobile vanno sottoposte a un
-
-esame speciale di tipo.
 Art. 16
+
+748.215.1
 
 Esigenze di navigabilità
 
@@ -477,6 +475,7 @@ se è stato rilasciato un certificato di manutenzione.
 
 all’impiego se adempiono le esigenze di navigabilità applicabili e:45
 a.46 se sono nuovi e sono stati immagazzinati in modo appropriato; o
+b.47 se sono stati mantenuti e immagazzinati in modo appropriato.
 
 41
 42
@@ -484,7 +483,10 @@ a.46 se sono nuovi e sono stati immagazzinati in modo appropriato; o
 44
 45
 46
+47
 
+Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3629).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
@@ -503,8 +505,6 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1�
 748.215.1
 
 Aviazione
-
-b.47 se sono stati mantenuti e immagazzinati in modo appropriato.
 
 Capitolo 5: Incarto tecnico e altri documenti
 Art. 19
@@ -560,7 +560,12 @@ della giornata e confermarle con la firma. ...51
 libretto di ascensione.
 4 Tutte le indicazioni devono essere complete ed esatte.
 
-47
+Art. 21
+
+Direttive complementari
+
+L’UFAC può pubblicare direttive complementari relative alla forma, la tenuta e la
+conservazione dell’incarto tecnico, del libro di rotta e dei documenti analoghi (Comunicazione tecnica, art. 50).
 48
 49
 50
@@ -568,8 +573,6 @@ libretto di ascensione.
 
 8
 
-Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3629).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
 Introdotta dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
@@ -581,15 +584,9 @@ Per. abrogato dal n. I dell’O del DATEC del 14 lug. 2008, con effetto dal 1° 
 
 Navigabilità degli aeromobili
 
-Art. 21
+Art. 22
 
 748.215.1
-
-Direttive complementari
-
-L’UFAC può pubblicare direttive complementari relative alla forma, la tenuta e la
-conservazione dell’incarto tecnico, del libro di rotta e dei documenti analoghi (Comunicazione tecnica, art. 50).
-Art. 22
 
 Documenti di bordo
 
@@ -600,17 +597,23 @@ a.
 
 il certificato d’immatricolazione;
 
-b.53 il certificato di navigabilità o l’autorizzazione di volo con l’allegato «campo
+b.53
+
+il certificato di navigabilità o l’autorizzazione di volo con l’allegato «campo
 d’utilizzazione» e, per i velivoli rimorchiatori, il certificato d’idoneità al
 rimorchio;
+
 bbis.54 il certificato di revisione della navigabilità valido (Airworthiness Review
 Certificate) o la conferma valida dell’avvenuto controllo della navigabilità;
 c.
 
 il certificato di rumore se è prescritto;
 
-d.55 la polizza dell’assicurazione di responsabilità civile verso terzi a terra e, se
+d.55
+
+la polizza dell’assicurazione di responsabilità civile verso terzi a terra e, se
 prescritto, la polizza dell’assicurazione di responsabilità civile verso i passeggeri;
+
 e.
 
 la «concessione per stazione d’aeromobile» per gli aeromobili equipaggiati
@@ -620,13 +623,18 @@ f.
 
 il manuale di volo;
 
-g.56 il libro di rotta o documenti equivalenti, compresi i certificati di riammissione in servizio;
-h.57 la lista di controllo (check list) pubblicata dal costruttore o allestita dall’esercente.
+g.56
+
+il libro di rotta o documenti equivalenti, compresi i certificati di riammissione in servizio;
+
+h.57 la lista di controllo (check list) pubblicata dal costruttore o allestita
+dall’esercente.
 2 ...58
 3 In casi speciali, in particolare se la procedura d’ammissione di un aeromobile è in
 
 corso, l’UFAC stabilisce caso per caso quali documenti di bordo e incarti devono
 trovarsi negli aeromobili.59
+
 52
 53
 54
@@ -701,7 +709,6 @@ deve fare in modo che gli equipaggi ne siano informati.
 3 Si può utilizzare un motore, un’elica, una parte d’aeromobile o un equipaggiamen-
 
 to unicamente se:65
-a.
 
 60
 61
@@ -709,10 +716,17 @@ a.
 63
 64
 65
+66
 
 10
 
+a.
+
 sono stati eseguiti in modo regolare i necessari lavori di manutenzione;
+
+b.66
+
+dall’esame del motore, dell’elica, della parte d’aeromobile o dell’equipaggiamento che una persona abilitata ha effettuato a causa di disturbi tecnici,
 
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
@@ -726,12 +740,13 @@ Nuova espressione giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore 
 2008 (RU 2008 3629).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
+Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
+(RU 2008 3629).
 
 Navigabilità degli aeromobili
 
 748.215.1
 
-b.66 dall’esame del motore, dell’elica, della parte d’aeromobile o dell’equipaggiamento che una persona abilitata ha effettuato a causa di disturbi tecnici,
 difetti o sollecitazioni che hanno messo in dubbio la navigabilità dell’aeromobile risulta che la stessa non è stata compromessa;
 c.
 
@@ -786,13 +801,11 @@ complementari. Se non fossero disponibili, si applicheranno per analogia gli art
 5 L’esercente dell’aeromobile deve mettere a disposizione dell’impresa o del perso-
 
 nale di manutenzione e, all’occorrenza, dell’impresa di volo i documenti di manutenzione nonché le istruzioni e direttive che gli sono state trasmesse dall’UFAC.69
-66
+
 67
 68
 69
 
-Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3629).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
@@ -839,7 +852,8 @@ Montaggio di motori, eliche, parti d’aeromobile ed equipaggiamenti
 1 Durante
 
 i lavori di manutenzione, possono essere montati unicamente motori,
-eliche, parti d’aeromobile ed equipaggiamenti ammessi per il pertinente tipo d’aeromobile e considerati idonei all’impiego (art. 15 e 18).
+eliche, parti d’aeromobile ed equipaggiamenti ammessi per il pertinente tipo
+d’aeromobile e considerati idonei all’impiego (art. 15 e 18).
 
 2 La sostituzione di un motore o di un’elica va annunciata per scritto all’UFAC entro
 dieci giorni lavorativi allegando la documentazione necessaria.
@@ -927,8 +941,7 @@ lug. 2008, in vigore dal 1° ago. 2008 (RU 2008 3629).
 Originaria Sezione 3. Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in
 vigore dal 1° ago. 2008 (RU 2008 3629).
 RS 748.127.4
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
 RS 748.127.2
 
 13
@@ -996,7 +1009,9 @@ Casi speciali
 1 L’UFAC può autorizzare un’impresa di manutenzione, abilitata ai sensi del rego-
 
 lamento (CE) n. 2042/200386, a eseguire e certificare conformemente a tale regolamento lavori di manutenzione su aeromobili che non rientrano nel campo
-
+d’applicazione del regolamento (CE) n. 1592/200287, sempreché detti lavori siano
+eseguiti e certificati nel rispetto di un allegato nazionale al manuale dell’impresa di
+manutenzione (MOE/MOM) approvato dall’UFAC secondo il regolamento (CE)
 79
 80
 81
@@ -1005,29 +1020,24 @@ lamento (CE) n. 2042/200386, a eseguire e certificare conformemente a tale regol
 84
 85
 86
+87
 
 14
 
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
 RS 748.127.5
 RS 748.127.4
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
 RS 748.127.5
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
 RS 748.127.2
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
+Conformemente al n. 3 dell’all. all’Acc. sul trasporto aereo (RS 0.748.127.192.68).
 
 Navigabilità degli aeromobili
 
 748.215.1
 
-d’applicazione del regolamento (CE) n. 1592/200287, sempreché detti lavori siano
-eseguiti e certificati nel rispetto di un allegato nazionale al manuale dell’impresa di
-manutenzione (MOE/MOM) approvato dall’UFAC secondo il regolamento (CE)
 n. 2042/2003. L’UFAC può emanare direttive nell’ambito delle comunicazioni
 tecniche di cui all’articolo 50.
 2 L’UFAC può autorizzare l’esercente di un velivolo monomotore a pistoni o di un
@@ -1058,13 +1068,16 @@ Art. 36
 1 Le esigenze applicabili all’esecuzione di lavori di manutenzione all’estero sugli
 
 aeromobili che effettuano voli commerciali sono sancite nelle disposizioni concernenti l’esercizio di aeromobili nel trasporto aereo commerciale.
+2 I lavori di manutenzione su aeromobili che effettuano voli non commerciali o su
 
-87
+motori, eliche, parti d’aeromobile ed equipaggiamenti destinati a essere montati su
+aeromobili che effettuano voli non commerciali possono essere eseguiti e certificati
+all’estero unicamente da imprese di costruzione o di manutenzione riconosciute per
+siffatti lavori dalle competenti autorità aeronautiche.
+
 88
 89
 
-Conformemente al n. 3 dell’allegato all’Accordo sul trasporto aereo
-(RS 0.748.127.192.68).
 Originaria Sezione 5. Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in
 vigore dal 1° ago. 2008 (RU 2008 3629).
 Originaria Sezione 6. Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in
@@ -1076,12 +1089,6 @@ vigore dal 1° ago. 2008 (RU 2008 3629).
 
 Aviazione
 
-2 I lavori di manutenzione su aeromobili che effettuano voli non commerciali o su
-
-motori, eliche, parti d’aeromobile ed equipaggiamenti destinati a essere montati su
-aeromobili che effettuano voli non commerciali possono essere eseguiti e certificati
-all’estero unicamente da imprese di costruzione o di manutenzione riconosciute per
-siffatti lavori dalle competenti autorità aeronautiche.
 3 Qualora vengano affidati lavori di manutenzione a imprese di costruzione o manu-
 
 tenzione estere, l’esercente deve esigere che:
@@ -1137,12 +1144,19 @@ ed equipaggiamenti non destinati all’immediato montaggio su un aeromobile, una
 persona abilitata deve allestire un certificato di riammissione in servizio.
 3 Il certificato di riammissione in servizio è rilasciato unicamente se i lavori di
 
-manutenzione sono stati effettuati e terminati conformemente ai pertinenti documen-
+manutenzione sono stati effettuati e terminati conformemente ai pertinenti documenti di manutenzione (art. 25) e se sono stati montati soltanto motori, eliche, parti
+d’aeromobile ed equipaggiamenti utilizzabili (art. 18 e 28).
+4 La validità del certificato di riammissione in servizio scade:
+
+a.
 
 90
 91
 
 16
+
+se subentra un disturbo tecnico, un difetto o una sollecitazione anormale che
+pregiudica la navigabilità dell’aeromobile;
 
 Originaria Sezione 7.
 Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
@@ -1151,15 +1165,6 @@ Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1�
 Navigabilità degli aeromobili
 
 748.215.1
-
-ti di manutenzione (art. 25) e se sono stati montati soltanto motori, eliche, parti
-d’aeromobile ed equipaggiamenti utilizzabili (art. 18 e 28).
-4 La validità del certificato di riammissione in servizio scade:
-
-a.
-
-se subentra un disturbo tecnico, un difetto o una sollecitazione anormale che
-pregiudica la navigabilità dell’aeromobile;
 
 b.
 
@@ -1210,6 +1215,7 @@ con mezzi di controllo al suolo, bisogna procedere a un volo di controllo.
 2 Sono fatte salve le istruzioni particolari dell’UFAC o del titolare del certificato di
 
 tipo.
+
 92
 93
 94
@@ -1272,6 +1278,7 @@ b.
 gli articoli 9 capoverso 2 e 10 capoverso 2, nel caso di aeromobili della categoria speciale nonché dei loro motori, eliche, parti d’aeromobile ed equipaggiamenti.
 
 2 L’UFAC è in ogni caso l’autorità competente in materia di approvazione.
+
 95
 96
 97
@@ -1341,7 +1348,8 @@ l’elica corrisponde al certificato di tipo e ai documenti di tipo; e
 
 b.
 
-i lavori di manutenzione necessari al mantenimento della navigabilità o dell’idoneità all’impiego sono stati eseguiti.
+i lavori di manutenzione necessari al mantenimento della navigabilità o
+dell’idoneità all’impiego sono stati eseguiti.
 
 99
 
@@ -1392,58 +1400,51 @@ In applicazione dell’articolo 92 LNA, l’UFAC può ritirare certificati, auto
 licenze o limitarne la portata se le condizioni richieste per il loro conseguimento non sono
 più adempite.
 
-Capitolo 11: Disposizioni finali106
+Capitolo 10a:106 Disposizione penale
+Art. 52a
+Chiunque viola uno degli obblighi di cui agli articoli 19, 20, 22 e 29 capoverso 1 è
+punito in virtù dell’articolo 91 capoverso 1 lettera i LNA.
+
+103
+
+Originario Capitolo 10. Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in
+vigore dal 1° ago. 2008 (RU 2008 3629).
+104 Ottenibili presso l’UFAC, 3003 Berna (www.bazl.admin.ch).
+105 Originario Capitolo 11.
+106 Introdotto dal n. I 4 dell'O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+
+20
+
+Navigabilità degli aeromobili
+
+748.215.1
+
+Capitolo 11: Disposizioni finali107
 Art. 53
 
 Abrogazione del diritto vigente
 
-L’ordinanza dell’8 luglio 1985107 concernente l’ammissione e la manutenzione degli
+L’ordinanza dell’8 luglio 1985108 concernente l’ammissione e la manutenzione degli
 aeromobili è abrogata.
-
-103
-104
-105
-106
-107
-
-20
-
-Originario Capitolo 10. Nuovo testo giusta il n. I dell’O del DATEC del 14 lug. 2008, in
-vigore dal 1° ago. 2008 (RU 2008 3629).
-Ottenibili presso l’Ufficio federale dell’aviazione civile, 3003 Berna
-(www.bazl.admin.ch).
-Originario Capitolo 11.
-Originario Capitolo 12.
-[RU 1985 1567 2230, 1993 2322, 1994 3076 art. 22 n. 2, 1995 125]
-
-Navigabilità degli aeromobili
-
 Art. 54
-
-748.215.1
 
 Modificazione del diritto vigente
 
-L’ordinanza del 5 febbraio 1988108 concernente le imprese di costruzione di aeromobili è modificata come segue:
-Art. 1 cpv. 2
-Abrogato
-Art. 2 cpv. 1
-...
-Art. 4 cpv. 1
-...
-Art. 54a109
+...109
+Art. 54a110
 
 Disposizione transitoria relativa alla modifica dell’8 agosto 2005.
 
 Le polizze d’assicurazione citate all’articolo 22 capoverso 1 lettera d devono essere
 adattate alle nuove prescrizioni entro il 30 giugno 2006.
-Art. 54b110
+Art. 54b111
 
 Disposizioni transitorie della modifica del 14 luglio 2008
 
 1 Gli aeromobili classificati nella categoria standard ai sensi dell’articolo 8 capover-
 
-so 1 lettera a della versione del 18 settembre 1995111 della presente ordinanza,
+so 1 lettera a della versione del 18 settembre 1995112 della presente ordinanza,
 restano classificati nella categoria standard.
 2 Le
 
@@ -1457,15 +1458,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
+107
 108
 109
 110
+111
 
-RS 748.127.5. Le modificazioni qui apresso sono inserite nell’O menzionta.
+Originario Capitolo 12.
+[RU 1985 1567 2230, 1993 2322, 1994 3076 art. 22 n. 2, 1995 125]
+La mod. può essere consultata alla RU 1995 4897.
 Introdotto dal n. I dell’O del DATEC del 8 ago. 2005 (RU 2005 4197).
 Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3629).
-111 RU 1995 4897
+112 RU 1995 4897
 
 21
 
@@ -1473,9 +1478,9 @@ Introdotto dal n. I dell’O del DATEC del 14 lug. 2008, in vigore dal 1° ago. 
 
 Aviazione
 
-Allegato 112
+Allegato 113
 
-112
+113
 
 22
 
