@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20110101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Januar 2011)
+vom 9. November 2001 (Stand am 1. April 2011)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -31,7 +31,8 @@ Pharmakopöe
 Als Pharmakopöe gelten folgende Ausgaben:
 a.
 
-Pharmacopoea Europaea, 7. Ausgabe (Ph. Eur. 7), vom Dezember 20097;
+Pharmacopoea Europaea, 7. Ausgabe (Ph. Eur. 7), vom Dezember 20097
+und Nachtrag 7.1 zur Pharmacopoea Europaea vom März 20107;
 
 b.
 
@@ -54,18 +55,16 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 10. Sept. 2010, in Kraft seit
-1. Jan. 2011 (AS 2010 4127).
+Fassung gemäss Ziff. I der V des Institutsrats vom 3. Dez. 2010, in Kraft seit
+1. April. 2011 (AS 2011 301).
 7
 Sie werden im Original vom Europarat herausgegeben. Die französische Originalausgabe
-kann beim BBL, Verkauf Bundespublikationen, 3003 Bern zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen
-bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in
-deutscher Sprache als Druckfahnen bei der Abteilung Pharmakopöe der Swissmedic, dem
-Schweizerischen Heilmittelinstitut, bezogen werden.
+kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte
+in deutscher Sprache als Druckfahnen bei der Abteilung Pharmakopöe der Swissmedic,
+dem Schweizerischen Heilmittelinstitut, bezogen werden.
 8
 Sie wird von der Swissmedic, dem Schweizerischen Heilmittelinstitut, herausgegeben und
-kann beim BBL, Verkauf Bundespublikationen, 3003 Bern zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen
-bezogen werden.
+kann beim BBL, Verkauf Bundespublikationen, 3003 Bern, zu den in der Gebührenverordnung Publikationen vom 23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen bezogen werden.
 
 1
 
@@ -108,7 +107,8 @@ Als Arzneibücher oder speziell gekennzeichnete Teile davon sind anerkannt:
 
 a.
 
-Aus Deutschland: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche Ausgabe, bekannt gemacht vom deutschen Bundesministerium für Gesundheit und Soziale Sicherheit11;
+Aus Deutschland: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche Ausgabe, bekannt gemacht vom deutschen Bundesministerium für
+Gesundheit und Soziale Sicherheit11;
 
 b.
 
