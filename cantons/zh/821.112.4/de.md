@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.4"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärungen des Gesamtarbeitsvertrages vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich (Wiederinkraftsetzung, Verlängerung, Änderung und Allgemeinverbindlicherklärung)"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/121747/de"
+version: "2011-04-01"
+source: "https://www.lexfind.ch/tolv/121748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21994"
 format: "pdf"
 ---
@@ -20,8 +20,9 @@ für das Gipsergewerbe der Stadt Zürich
 (Wiederinkraftsetzung, Verlängerung, Änderung und Allgemeinverbindlicherklärung)
 (vom 25. Mai 2005)1
 Der Regierungsrat,
-gestützt auf das Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 19566 sowie auf
-Antrag der Volkswirtschaftsdirektion,
+gestützt auf das Bundesgesetz über die Allgemeinverbindlicherklärung
+von Gesamtarbeitsverträgen vom 28. September 19566 sowie auf Antrag
+der Volkswirtschaftsdirektion,
 beschliesst:
 A. Der Regierungsratsbeschlusses vom 25. Oktober 2000 über die
 Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages für das
@@ -31,8 +32,7 @@ vom 22. August 20013, 11. September 20024 und vom 17. Dezember 20035
 (1. April 2001/2002/2003) zum allgemein verbindlich erklärten Gesamtarbeitsvertrag für das Gipsergewerbe der Stadt Zürich werden wieder
 in Kraft gesetzt und deren Geltungsdauer wird bis zum 31. März 2007
 verlängert.
-B. Die unter Buchstabe A erwähnten Regierungsratsbeschlüsse
-werden wie folgt geändert (Änderung des Geltungsbereichs):
+B. Die unter Buchstabe A erwähnten Regierungsratsbeschlüsse werden wie folgt geändert (Änderung des Geltungsbereichs):
 VI. Die allgemein verbindlich erklärten Bestimmungen des Gesamtarbeitsvertrages für das Gipsergewerbe der Stadt Zürich und der
 Zusatzvereinbarungen (1. April 2001/2002/2003) über die Arbeits- und
 Lohnbedingungen im Sinne von Art. 2 des Bundesgesetzes vom 8. Oktober 1999 über die minimalen Arbeits- und Lohnbedingungen für in
@@ -43,7 +43,7 @@ Sitz in der Schweiz, aber ausserhalb des unter Ziffer II umschriebenen
 räumlichen Geltungsbereichs, sowie ihre Arbeitnehmerinnen und Arbeitnehmer, sofern sie die Voraussetzungen der Ziffern III–V erfüllen
 und im Geltungsbereich des GAV nach Ziffer II Arbeiten ausführen.
 
-1. 4. 09 - 64
+1. 7. 11 - 73
 
 1
 
@@ -51,12 +51,11 @@ und im Geltungsbereich des GAV nach Ziffer II Arbeiten ausführen.
 
 Zusatzvereinbarung GAV Gipsergewerbe
 
-C. I. Die im Anhang12 wiedergegebenen Bestimmungen der
-Zusatzvereinbarung vom 22. Juni 2004 zum Gesamtarbeitsvertrag für
-das Gipsergewerbe der Stadt Zürich vom 31. März 19992, zur Zusatzvereinbarung vom 1. April 20013, zur Zusatzvereinbarung vom 1. April
-20024 und zur Zusatzvereinbarung vom 1. April 20035 werden allgemein verbindlich erklärt.
-II. Die Allgemeinverbindlicherklärung gilt für das Gebiet der
-Stadt Zürich.
+C. I. Die im Anhang12 wiedergegebenen Bestimmungen der Zusatzvereinbarung vom 22. Juni 2004 zum Gesamtarbeitsvertrag für das
+Gipsergewerbe der Stadt Zürich vom 31. März 19992, zur Zusatzvereinbarung vom 1. April 20013, zur Zusatzvereinbarung vom 1. April 20024
+und zur Zusatzvereinbarung vom 1. April 20035 werden allgemein verbindlich erklärt.
+II. Die Allgemeinverbindlicherklärung gilt für das Gebiet der Stadt
+Zürich.
 III. Die allgemein verbindlich erklärten Bestimmungen gelten für
 alle Betriebe und Betriebsteile (einschliesslich Immobilienfirmen mit
 entsprechenden Abteilungen), Subunternehmer und selbstständigen
@@ -73,8 +72,7 @@ für alle Arbeitgeberinnen und Arbeitgeber sowie Arbeitnehmerinnen
 und Arbeitnehmer (einschliesslich Lehrlinge) der in Ziffern III und IV
 aufgeführten Betriebe und Betriebsteile. Ausgenommen sind:
 a. das kaufmännische Personal,
-b. Berufsangehörige in höherer leitender Stellung (zum Beispiel
-Geschäftsführer und Laufpoliere),
+b. Berufsangehörige in höherer leitender Stellung (zum Beispiel Geschäftsführer und Laufpoliere),
 c. Berufschauffeure.
 2 Akkordanten nehmen die Stellung eines Arbeitnehmers ein und
 unterstehen ebenfalls den allgemein verbindlichen Bestimmungen.
@@ -96,8 +94,8 @@ D. Dieser Beschluss tritt nach der Genehmigung durch den Bund9
 und der anschliessenden Publikation im Amtsblatt10 auf den Ersten
 des darauf folgenden Monats in Kraft11 und gilt, unter Vorbehalt der
 Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über
-die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen6 bis
-zum 31. März 200713, 14, 15.
+die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen6, bis
+zum 31. März 200713, 14, 15, 16.
 
 1
 
@@ -119,8 +117,9 @@ Kantonalen Drucksachen- und Materialzentrale (KDMZ), Räffelstrasse 32,
 13 Verlängert bis 31. März 2008 (OS 62, 107).
 14 Verlängert bis 31. März 2009 (OS 63, 96).
 15 Verlängert bis 31. März 2011 (OS 64, 66).
+16 Verlängert bis 31. März 2012 (OS 66, 319).
 2
 
-1. 4. 09 - 64
+1. 7. 11 - 73
 
 3
