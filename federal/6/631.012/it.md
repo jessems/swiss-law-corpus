@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110301-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° marzo 2011)
+del 4 aprile 2007 (Stato 1° aprile 2011)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -769,8 +769,8 @@ dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I delle O del DGD del 30
 2010 (RU 2010 3979), del 28 set. 2010 (RU 2010 4479), dell’O del DFF del 14 ott. 2010
 (RU 2010 4607), delle O della DGD del 28 ott. 2010 (RU 2010 5015), del 26 nov. 2010
 (RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010 6389), della DGD del 29
-dic. 2010 (RU 2011 111), del 31 gen. 2011 (RU 2011 489) e del 24 feb. 2011, in vigore
-dal 1° mar. 2011 (RU 2011 837).
+dic. 2010 (RU 2011 111), del 31 gen. 2011 (RU 2011 489), 24 feb. 2011 (RU 2011 837)
+e dal 29 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1243).
 RS 632.10 all.
 
 11
@@ -1262,9 +1262,9 @@ esenti
 
 4.––
 
-2.50
+1.50
 
-esente
+1.50
 
 20.—
 
@@ -1606,7 +1606,7 @@ Fr. / 100 kg
 peso lordo
 
 10.—
-3.60
+6.60
 
 10.—
 10.—
