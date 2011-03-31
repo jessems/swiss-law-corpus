@@ -1,153 +1,118 @@
 ---
 jurisdiction: "TG"
 number: "746.1"
-title: "Verordnung des Regierungsrates zum eidgenössischen Rohrleitungsgesetz"
+title: "Verordnung des Regierungsrates zur eidgenössischen Rohrleitungsgesetzgebung"
 lang: "de"
-version: "1981-04-28"
-source: "https://www.lexfind.ch/tolv/91216/de"
+version: "2011-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/746.1/versions/2230/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18354"
-format: "pdf"
+format: "lexwork"
 ---
 
 746.1
 
-Verordnung des Regierungsrates zum
-eidgenössischen Rohrleitungsgesetz
-vom 28. April 1981
+Verordnung des Regierungsrates zur eidgenössischen Rohrleitungsgesetzgebung
 
-I. Allgemeine Bestimmungen
-§ 1
-1 Der Regierungsrat ist zuständig für Einwendungen nach Artikel 6
-Absatz 3 des Bundesgesetzes 1) und Regelungen nach § 3.
-2 Das Baudepartement ist zuständig für Bewilligungen gemäss Artikel 42
-Absatz 1 des Bundesgesetzes 1) für Bau und Betrieb.
-3 Im übrigen ist der Vollzug dem Amt für Umweltschutz und Wasserwirtschaft (Amt) übertragen.
-§ 2
-Alarmstellen im Sinne von Artikel 32 Absatz 2 des Bundesgesetzes 1)
-sind die Kantonspolizeiposten und die Einsatzzentrale des Polizeikommandos.
-§ 3
-Für Rohrleitungsanlagen mit einem Betriebsdruck bis und mit 1 bar
-können mit den Inhabern besondere Regelungen getroffen werden.
+vom 08.03.2011 (Stand 01.04.2011)
 
-Zuständigkeit
+# 1. Allgemeine Bestimmungen
 
-Alarmstellen
+###### § 1 Zuständigkeit
 
-Besondere
-Regelungen
+<sup>1</sup> Der Regierungsrat ist zuständig für besondere Regelungen nach § 10 dieser Verordnung.
 
-II. Bewilligung für Bau und Betrieb
-§ 4
-1 Das Gesuch um Bewilligung für Bau und Betrieb hat sinngemäss über
-die Fragen gemäss Artikel 14 Ziffern 1 bis 3, 6 bis 10 und 13 bis 15 der
-Rohrleitungsverordnung 2) zum Bundesgesetz Aufschluss zu geben.
+<sup>2</sup> Das Departement für Bau und Umwelt vertritt bei Rohrleitungsanlagen, die dem Bundesrecht unterstehen, die kantonalen Interessen gegenüber den Bundesbehörden. Es ist zuständig für die Erteilung der Bewilligung für Bau und Betrieb von Rohrleitungsanlagen gemäss Art. 42 Abs. 1 des Bundesgesetzes über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe[^1].
 
-Gesuch
+<sup>3</sup> Im Übrigen wird der Vollzug dem Amt für Umwelt übertragen.
 
-1)
-SR 746.1
-2)
+###### § 2 Beizug Dritter
 
-SR 746.11
+<sup>1</sup> Die zuständige Behörde kann Dritte, die über die erforderliche Fachkompetenz verfügen, beiziehen.
 
-1/1999
+###### § 3 Alarmstellen
 
-1
+<sup>1</sup> Alarmstellen im Sinne von Art. 32 Abs. 2 des Bundesgesetzes sind die Kantonspolizeiposten und die kantonale Notrufzentrale.
 
-746.1
+# 2. Bewilligung für Bau und Betrieb
 
-RRV zum Rohrleitungsgesetz
+###### § 4 Gesuch
 
-2 Dem Gesuch sind die in Artikeln 26 bis 30 der Rohrleitungsverordnung 1) erwähnten Unterlagen beizulegen. Das Amt setzt deren Anzahl
-fest.
+<sup>1</sup> Das Gesuch um Bewilligung für Bau und Betrieb hat sinngemäss die Angaben nach Art. 6 der Rohrleitungsverordnung[^2] zu enthalten.
 
-Vernehmlassung
+<sup>2</sup> Dem Gesuch sind die in Art. 8 der Rohrleitungsverordnung aufgeführten Unterlagen beizulegen. Das Amt setzt deren Anzahl fest.
 
-Auflage,
-Einsprache
+###### § 5 Vernehmlassung
 
-Erleichterungen
+<sup>1</sup> Das Amt stellt das Gesuch und die Unterlagen unter Ansetzung einer angemessenen Frist allen betroffenen Gemeinden und Amtsstellen zur Vernehmlassung zu.
 
-Bewilligungsdauer
+###### § 6 Auflage, Einsprache
 
-§ 5
-Die in § 4 erwähnten Unterlagen werden unter Ansetzung einer angemessenen Frist allen interessierten Gemeinden und Amtsstellen zur Vernehmlassung zugestellt.
-§ 6
-1 Die Gemeinden haben die Pläne nach Anweisung des Amtes in ortsüblicher Weise während 14 Tagen öffentlich aufzulegen.
-2 Während der Auflagefrist kann jedermann, der ein rechtliches Interesse
-nachweist, Einsprache gegen das Projekt beim Amt erheben. Einsprachen
-haben Antrag und Begründung zu enthalten.
-§ 7
-Das Amt kann Erleichterungen bezüglich der gemäss § 4 einzureichenden Unterlagen gewähren, wenn die Verhältnisse es erlauben. Bei Rohrleitungsanlagen, die nur wenige Grundstücke berühren, oder bei Ersatz
-von bestehenden Anlagen kann es von den Verfahren nach §§ 5 und 6
-absehen.
-§ 8
-1 Die Dauer der Bewilligung ist den Investitionskosten anzupassen. Sie
-darf 50 Jahre nicht übersteigen. Die Bewilligung kann erneuert werden.
-2 Auf Gesuch des Inhabers und des Erwerbers kann das Baudepartement
-die Bewilligung ganz oder teilweise übertragen.
-3 Auf Beendigung der Bewilligung finden die Bestimmungen von Artikel
-9 des Bundesgesetzes 2) sinngemäss Anwendung.
+<sup>1</sup> Die Gemeindebehörde legt das Gesuch und die Unterlagen nach Anweisung des Amtes während 20 Tagen öffentlich auf und macht die Auflage in ortsüblicher Weise bekannt. Sie teilt die Auflage den betroffenen Grundeigentümerinnen und Grundeigentümer schriftlich mit.
 
-III. Aufsicht
+<sup>2</sup> Wer vom Vorhaben berührt ist und ein schutzwürdiges Interesse hat, kann während der Auflagefrist beim Amt schriftlich und begründet Einsprache erheben.
 
-Amt
+###### § 7 Erleichterungen
 
-§ 9
-Das Amt übt die Aufsicht aus. Es kann Fachstellen oder -vereine beiziehen.
-1)
-SR 746.11
-2)
+<sup>1</sup> Bei einfachen Vorhaben kann das Amt die Anforderungen an die gemäss § 4 einzureichenden Unterlagen reduzieren.
 
-SR 746.1
+<sup>2</sup> Das Amt kann vom Vernehmlassungsverfahren nach § 5 und von der öffentlichen Auflage und Bekanntmachung nach § 6 absehen:
 
-2
+- 1. bei örtlich begrenzten Vorhaben mit wenigen, eindeutig bestimmbaren Betroffenen;
+- 2. bei Ersatz, Änderung oder Umnutzung von Rohrleitungsanlagen, sofern sich das äussere Erscheinungsbild nicht wesentlich verändert, keine schutzwürdigen Interessen Dritter berührt sind und nur unerhebliche Auswirkungen auf Raum und Umwelt entstehen.
 
-1/1999
+<sup>3</sup> Das Amt unterbreitet das Gesuch den Betroffenen, soweit sie nicht vorher schriftlich ihre Einwilligung gegeben haben. Wer ein schutzwürdiges Interesse hat, kann innert 20 Tagen ab der Eröffnung des Gesuches schriftlich und begründet Einsprache beim Amt erheben.
 
-RRV zum Rohrleitungsgesetz
+###### § 8 Bewilligungsdauer
 
-§ 10
-1 Der Betrieb darf nur mit Zustimmung des Amtes aufgenommen werden.
-2 Über die Zustimmung wird entschieden, wenn die in Artikel 45 der
-Rohrleitungsverordnung 1) erwähnten Unterlagen eingereicht und eine
-Abnahmeprüfung gemäss Artikel 46 der Rohrleitungsverordnung 1)
-durchgeführt worden ist.
-§ 11
-Die Betriebsaufsicht wird im Rahmen der Artikel 49 bis 52 der Rohrleitungsverordnung 1) ausgeübt.
+<sup>1</sup> Bei der Festsetzung der Bewilligungsdauer sind die Investitionskosten angemessen zu berücksichtigen. Die Bewilligung kann erneuert werden.
 
-746.1
+<sup>2</sup> Die Übertragung der Bewilligung für Bau und Betrieb auf Dritte bedarf zu ihrer Gültigkeit der Zustimmung der Bewilligungsbehörde.
 
-Betriebsaufnahme
+<sup>3</sup> Art. 32a und Art. 32b des Bundesgesetzes[^3] finden sinngemäss Anwendung.
 
-Betriebsaufsicht
+###### § 9 Koordination
 
-IV. Übergangs- und Schlussbestimmungen
-§ 12
-1 Das Amt ermittelt die bestehenden Anlagen. Bei Anlagen, die der
-Bewilligungspflicht unterstehen, sorgt es dafür, dass das Verfahren
-gemäss Artikel 50 Absatz 1 des Bundesgesetzes 2) durchgeführt wird.
-2 Dem Gesuch gemäss Artikel 50 Absatz 1 des Bundesgesetzes 2) ist nach
-Weisung des Amtes ein Übersichtsplan im Massstab 1:10000 beizulegen.
-3 Die Auflage der Pläne nach § 6 entfällt.
-§ 13
-Diese Verordnung ersetzt die Verordnung des Regierungsrates zum
-Rohrleitungsgesetz vom 4. Oktober 1963 und zur Rohrleitungsverordnung vom 11. September 1968. Sie tritt mit ihrer Publikation im Amtsblatt in Kraft.
+<sup>1</sup> Bedarf das Vorhaben neben der Bewilligung für Bau und Betrieb weiterer Bewilligungen oder Zustimmungen kantonaler oder kommunaler Behörden, sind die Verfahren zur inhaltlichen und zeitlichen Abstimmung der Entscheide zu koordinieren.
 
-Bestehende
-Anlagen
+<sup>2</sup> Das Departement entscheidet über das Gesuch nach Vorliegen der weiteren erforderlichen Bewilligungen oder Zustimmungen.
 
-Aufhebung
-bestehenden
-Rechtes,
-Inkrafttreten
+<sup>3</sup> Gegen sämtliche koordinierten Entscheide ist nur Beschwerde an das Verwaltungsgericht zulässig.
 
-1)
-SR 746.11
-2)
+###### § 10 Besondere Regelungen
 
-SR 746.1
+<sup>1</sup> Für Rohrleitungsanlagen mit einem Betriebsdruck bis und mit 1 bar können mit den Inhaberinnen oder Inhabern besondere Regelungen getroffen werden.
 
-1/1999
+# 3. Aufsicht
 
-3
+###### § 11 Betriebsaufnahme
+
+<sup>1</sup> Der Betrieb darf nur mit Zustimmung des Amtes aufgenommen werden.
+
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller hat nachzuweisen, dass die Rohrleitungsanlage nach den Regeln der Technik erstellt und geprüft worden ist.
+
+###### § 12 Betriebsaufsicht
+
+<sup>1</sup> Die Betriebsaufsicht richtet sich sinngemäss nach Art. 24 und Art. 25 der Rohrleitungsverordnung[^4].
+
+# 4. Übergangs- und Schlussbestimmungen
+
+###### § 13 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Regierungsrates zum eidgenössischen Rohrleitungsgesetz vom 28. April 1981 wird aufgehoben.
+
+###### § 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. April 2011 in Kraft.
+
+10/2011
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 08.03.2011 | 01.04.2011 | Erstfassung | 10/2011 |
+
+[^1]: SR 746.1
+[^2]: SR 746.11
+[^3]: SR 746.1
+[^4]: SR 746.11
