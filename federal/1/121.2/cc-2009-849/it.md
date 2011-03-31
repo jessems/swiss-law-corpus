@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/849"
 title: "Ordinanza del 4 dicembre 2009 sui sistemi d'informazione del Servizio delle attività informative della Confederazione (OSI-SIC)"
 short: "OSI-SIC"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20100101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ informative della Confederazione
 121.2
 
 (OSI-SIC)
-del 4 dicembre 2009 (Stato 1° gennaio 2010)
+del 4 dicembre 2009 (Stato 1° aprile 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 capoversi 1 e 4 della legge federale del 3 ottobre 20081
@@ -199,9 +199,8 @@ Art. 9
 
 Documentazione generale
 
-1
+1 Nei suoi sistemi d’informazione il SIC gestisce una documentazione proveniente
 
-Nei suoi sistemi d’informazione il SIC gestisce una documentazione proveniente
 da fonti pubblicamente accessibili, con:
 a.
 
@@ -223,14 +222,13 @@ d.
 informazioni scientifiche e tecniche nel campo d’attività delle autorità di
 sicurezza.
 
-2
+2 Il
 
-Il SIC gestisce un portale personalizzato per l’utilizzo di fonti pubblicamente
+SIC gestisce un portale personalizzato per l’utilizzo di fonti pubblicamente
 accessibili (Portale interattivo per fonti pubbliche, IPOS).
 
-3
+3 Esso gestisce un servizio di documentazione su materiale che propugna razzismo o
 
-Esso gestisce un servizio di documentazione su materiale che propugna razzismo o
 atti di violenza. Questo servizio coadiuva procedimenti penali o procedure amministrative relativi a siffatto materiale di propaganda.
 Art. 10
 
@@ -240,7 +238,6 @@ Comunicazione di dati personali
 
 autorità e agli uffici di cui all’allegato 3 dell’ordinanza del 4 dicembre 20094 sul
 Servizio delle attività informative della Confederazione (O-SIC), per gli scopi menzionati e alle condizioni stabilite in detto allegato.
-2 Per quanto concerne la comunicazione dei dati all’estero sono applicabili:
 
 4
 
@@ -251,6 +248,8 @@ RS 121.1
 121.2
 
 Sicurezza della Confederazione
+
+2 Per quanto concerne la comunicazione dei dati all’estero sono applicabili:
 
 a.
 
@@ -318,15 +317,16 @@ Archiviazione
 1 Il SIC propone all’Archivio federale per l’archiviazione i dati e i documenti non
 
 più necessari o destinati alla distruzione.
-2 Il SIC non propone per l’archiviazione dati e documenti classificati derivanti da
 
-relazioni dirette con servizi di sicurezza esteri o provenienti dalla ricerca di informa4
+4
 
 Sistemi d’informazione del SIC
 
 121.2
 
-zioni operativa. Esso conserva internamente tali dati e documenti d’intesa con
+2 Il SIC non propone per l’archiviazione dati e documenti classificati derivanti da
+
+relazioni dirette con servizi di sicurezza esteri o provenienti dalla ricerca di informazioni operativa. Esso conserva internamente tali dati e documenti d’intesa con
 l’Archivio federale e li distrugge dopo 45 anni.
 3 Il SIC distrugge, unitamente ai corrispondenti documenti, i dati del modulo di
 
@@ -525,16 +525,17 @@ Art. 19
 
 Dati trattati
 
-1 Le banche dati ISAS EX, TE, NP, ND, MI, WR, IPS e DO sono strutturate secon-
+1 Le banche dati ISAS EX, TE, NP, ND, MI, WR, IPS e DO sono strutturate
 
-do le comunicazioni, gli oggetti e le relazioni.
+secondo le comunicazioni, gli oggetti e le relazioni.
 2 Il DDPS disciplina i singoli campi di dati.
 
 Art. 20
 
 Autorizzazioni di consultazione
 
-I collaboratori del SIC competenti per l’esercizio pilota possono consultare il sistema ISAS per quanto necessario per l’adempimento dei loro compiti legali.
+I collaboratori del SIC competenti per l’esercizio pilota possono consultare il
+sistema ISAS per quanto necessario per l’adempimento dei loro compiti legali.
 Art. 21
 
 Immissione dei dati e controllo della qualità
@@ -682,7 +683,8 @@ interna;
 
 h.
 
-«IPIS»: comunicati di agenzie di stampa rilevanti ai fini della protezione dello Stato;
+«IPIS»: comunicati di agenzie di stampa rilevanti ai fini della protezione
+dello Stato;
 
 i.
 
@@ -732,8 +734,6 @@ ISIS può essere consultato dalle autorità e dai servizi seguenti:
 a.
 b.
 
-c.
-
 collaboratori del SIC e degli organi cantonali incaricati di salvaguardare la
 sicurezza interna; essi sono collegati al sistema per mezzo di una procedura
 di richiamo;
@@ -742,10 +742,10 @@ operativa e del servizio di fedpol competente per l’emanazione di decisioni
 in merito a misure di respingimento ai sensi degli articoli 67 capoverso 2 e
 68 della legge federale del 16 dicembre 200510 sugli stranieri; essi possono
 effettuare consultazioni brevi mediante una procedura di richiamo;
-collaboratori del servizio competente per i controlli di sicurezza relativi alle
+
+c.11 collaboratori dei servizi competenti per i controlli di sicurezza relativi alle
 persone presso la Confederazione; essi possono effettuare consultazioni
 brevi mediante una procedura di richiamo.
-
 2 Gli organi cantonali incaricati di salvaguardare la sicurezza interna non hanno
 
 accesso ai dati classificati provenienti da relazioni dirette con autorità di sicurezza
@@ -775,6 +775,7 @@ categoria delle comunicazioni.
 categoria delle comunicazioni, le persone seguenti:
 
 10
+11
 
 10
 
@@ -792,6 +793,8 @@ i collaboratori del settore Controlli di sicurezza relativi alle persone: dati
 della banca dati PSP.
 
 RS 142.20
+Nuovo testo giusta il n. 2 dell’all. 3 dell’O del 4 mar. 2011 sui controlli di sicurezza
+relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
 
 Sistemi d’informazione del SIC
 
@@ -845,8 +848,9 @@ ciascun insieme di dati al più tardi cinque anni dopo la registrazione della pr
 comunicazione o tre anni dopo l’ultima valutazione globale.
 2 Esso valuta, tenendo conto dei pericoli e rischi attuali, se, per quanto concerne il
 
-rischio per la sicurezza interna, le comunicazioni e gli oggetti registrati in un insieme di dati presentano un elevato grado di plausibilità e se i dati sono necessari per le
-ulteriori attività di protezione dello Stato.
+rischio per la sicurezza interna, le comunicazioni e gli oggetti registrati in un
+insieme di dati presentano un elevato grado di plausibilità e se i dati sono necessari
+per le ulteriori attività di protezione dello Stato.
 3 Le comunicazioni e le relazioni memorizzate come poco attendibili da più di tre
 
 anni (codice «u») possono continuare a essere trattate come tali fino alla successiva
@@ -949,7 +953,7 @@ Art. 36
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 30 novembre 200111 sul sistema per il trattamento dei dati relativi
+L’ordinanza del 30 novembre 200112 sul sistema per il trattamento dei dati relativi
 alla protezione dello Stato è abrogata.
 Art. 37
 
@@ -958,7 +962,7 @@ Entrata in vigore e validità
 1 La presente ordinanza entra in vigore il 1° gennaio 2010.
 2 Le disposizioni della sezione 3 (art. 17–24) si applicano sino al 31 dicembre 2014.
 
-11
+12
 
 [RU 2001 3173, 2004 3495 4813 all. n. 2, 2006 921, 2008 4943 I 2 5525 all. 4 n. II 1
 6305 all. n. 3]

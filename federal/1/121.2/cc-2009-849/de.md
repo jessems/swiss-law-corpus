@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/849"
 title: "Verordnung vom 4. Dezember 2009 über die Informationssysteme des Nachrichtendienstes des Bundes (ISV-NDB)"
 short: "ISV-NDB"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20100101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/849/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-849-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Informationssysteme des Nachrichtendienstes
 des Bundes
 (ISV-NDB)
-vom 4. Dezember 2009 (Stand am 1. Januar 2010)
+vom 4. Dezember 2009 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 5 Absätze 1 und 4 des Bundesgesetzes vom 3. Oktober 20081
@@ -402,7 +402,7 @@ zerinnen und Benutzer genügen müssen.
 Bearbeitungsreglemente für die jeweiligen Informationssysteme legen die
 Einzelheiten fest.
 
-3. Abschnitt: 7 Informationssystem Äussere Sicherheit (ISAS)
+3. Abschnitt:7 Informationssystem Äussere Sicherheit (ISAS)
 Art. 17
 
 Pilotbetrieb ISAS
@@ -520,8 +520,7 @@ aus dem Bereich internationale Politik und Strategie;
 i.
 
 DO: personen- und ereignisbezogene dokumentarische Informationen aus
-der präventiven Staatsschutztätigkeit sowie Informationen aus öffentlich
-zugänglichen Quellen gemäss Artikel 9.
+der präventiven Staatsschutztätigkeit sowie Informationen aus öffentlich zugänglichen Quellen gemäss Artikel 9.
 
 Art. 19
 
@@ -713,12 +712,6 @@ steuerung sinnvoll, nach Sachgebieten in Kategorien eingeteilt.
 2 Die ISIS-Datenbanken sind nach Meldungen, Objekten und Relationen strukturiert.
 3 Das VBS regelt die einzelnen Datenfelder.
 
-9
-
-121.2
-
-Sicherheit der Eidgenossenschaft
-
 Art. 27
 
 Abfrageberechtigungen
@@ -726,6 +719,13 @@ Abfrageberechtigungen
 1 ISIS kann von den folgenden Behörden und Amtsstellen abgefragt werden, soweit
 
 dies zur Erfüllung ihrer gesetzlichen Aufgaben notwendig ist:
+
+9
+
+121.2
+
+Sicherheit der Eidgenossenschaft
+
 a.
 
 von den Mitarbeiterinnen und Mitarbeitern des NDB und der kantonalen
@@ -738,11 +738,8 @@ von den Mitarbeiterinnen und Mitarbeitern des Bundessicherheitsdienstes
 vom 16. Dezember 200510 über die Ausländerinnen und Ausländer zuständigen Stelle von fedpol; sie können mittels Abrufverfahren Kurzabfragen
 vornehmen;
 
-c.
-
-von den Mitarbeiterinnen und Mitarbeitern der für die Personensicherheitsprüfung beim Bund zuständigen Stelle; sie können mittels Abrufverfahren
+c.11 von den Mitarbeiterinnen und Mitarbeitern der für die Personensicherheitsprüfung beim Bund zuständigen Stellen; sie können mittels Abrufverfahren
 Kurzabfragen vornehmen.
-
 2 Den kantonalen Organen zur Wahrung der inneren Sicherheit werden die klassifi-
 
 zierten Daten aus dem direkten Verkehr mit ausländischen Sicherheitsbehörden
@@ -772,6 +769,7 @@ gorie fest.
 die Meldungskategorien festlegen:
 
 10
+11
 
 10
 
@@ -787,7 +785,9 @@ die Mitarbeiterinnen und Mitarbeiter der Auswertung des NDB: Faktenblätter;
 c.
 
 die Mitarbeiterinnen und Mitarbeiter des Bereichs Personensicherheitsprüfungen: Daten der Datenbank PSP.
+
 SR 142.20
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 4. März 2011 über die Personensicherheitsprüfungen, in Kraft seit 1. April 2011 (AS 2011 1031).
 
 Informationssysteme des NDB
 
@@ -949,7 +949,7 @@ Art. 36
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. November 200111 über das Staatsschutz-InformationsSystem wird aufgehoben.
+Die Verordnung vom 30. November 200112 über das Staatsschutz-InformationsSystem wird aufgehoben.
 Art. 37
 
 Inkrafttreten und Geltungsdauer
@@ -959,10 +959,10 @@ Inkrafttreten und Geltungsdauer
 
 2014.
 
-11
+12
 
-[AS 2001 3173, 2004 3495 4813 Anhang Ziff. 2, 2006 921, 2008 4943 Ziff. I 2 5525
-Anhang 4 Ziff. II 1 6305 Anhang Ziff. 3]
+[AS 2001 3173, 2004 3495 4813 Anhang Ziff. 2, 2006 921, 2008 4943 Ziff. I 2
+5525 Anhang 4 Ziff. II 1 6305 Anhang Ziff. 3]
 
 13
 
