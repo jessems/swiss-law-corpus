@@ -4,214 +4,144 @@ sr: "748.131.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/570"
 title: "Verordnung vom 17. August 2005 über die Flugplanvermittlung und die Koordination von Zeitnischen (Slots) auf Flughäfen"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-570-20100101-de-pdf-a.pdf"
-format: "pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/570/20110401/de/xml/fedlex-data-admin-ch-eli-cc-2005-570-20110401-de-xml-8.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Koordination von Zeitnischen (Slots)
-auf Flughäfen
-
 748.131.2
 
-(Slotkoordinationsverordnung)
-vom 17. August 2005 (Stand am 1. Januar 2010)
+Verordnung<br>über die Flugplanvermittlung und die Koordination <br>von Zeitnischen (Slots) auf Flughäfen[^1]
+
+vom 17. August 2005 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 36 Absatz 1 in Verbindung mit Artikel 3 Absatz 3 sowie auf
-die Artikel 92 und 109 des Luftfahrtgesetzes vom 21. Dezember 19481 (LFG),
-in Ausführung der Artikel 1 und 2 des Abkommens vom 21. Juni 19992 zwischen
-der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über
-den Luftverkehr
-und des Artikels 4 der Verordnung (EWG) Nr. 95/93 des Rates vom
-18. Januar 19933 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf
-den Flughäfen in der Gemeinschaft (EWG-Verordnung 95/93),
+
+gestützt auf Artikel 39*a* Absatz 1 des Luftfahrtgesetzes vom 21. Dezember 1948[^2] (LFG), <br>in Ausführung der Artikel 1 und 2 des Abkommens vom 21. Juni 1999[^3] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (Luftverkehrsabkommen Schweiz‑EU) <br>und der Verordnung (EWG) Nr. 95/93[^4],[^5]
+
 verordnet:
-Art. 1
 
-Gegenstand
+###### Art. 1[^6] Gegenstand
 
-Diese Verordnung regelt die Koordination von Zeitnischen (Slots) auf den Flughäfen in der Schweiz.
-Art. 2
+Diese Verordnung regelt die Flugplanvermittlung sowie die Zuweisung und Koordination von Zeitnischen (Slots) auf den Flughäfen der Schweiz.
 
-Koordinator
+###### Art. 2[^7] Flugplanvermittler und Koordinator
 
-1 Koordinator von Slots auf den Flughäfen in der Schweiz ist der Verein Slot Coor-
+<sup>1</sup> Der Flugplanvermittler eines Flughafens in der Schweiz wird durch das Bundesamt für Zivilluftfahrt (BAZL) ernannt.
 
-dination Switzerland (SCS).
-2 Die
+<sup>2</sup>
 
-Rechte und die Pflichten des Koordinators richten sich nach der EWGVerordnung 95/93.
+Er hat die folgenden Aufgaben:
 
-3 Der Koordinator koordiniert die Slots auf den koordinierten und auf den vollstän-
+- a. Er berät Luftfahrtunternehmen und empfiehlt bei einer Überlastung des Flughafens Alternativen.
+- b. Er überwacht die Übereinstimmung des Flugbetriebs der Luftfahrtunternehmen mit den ihnen empfohlenen Flugplänen.
 
-dig koordinierten Flughäfen in der Schweiz.
+<sup>3</sup> Koordinator von Slots auf den Flughäfen in der Schweiz ist der Verein Slot Coordination Switzerland (SCS).
 
-AS 2005 4425
-1
-SR 748.0
-2
-SR 0.748.127.192.68
-3
-ABl. L 14 vom 22.1.1993; S.1; zuletzt geändert durch die Verordnung (EG)
-Nr. 1554/2003 des Europäischen Parlaments und des Rates vom 22. Juli 2003
-(ABl. L 221 vom 4.9.2003, S. 1).
+<sup>4</sup> Der Koordinator ist für die Zuweisung und Koordination von Slots auf den koordinierten Flughäfen in der Schweiz zuständig.
 
-1
+<sup>5</sup> Die Rechte und die Pflichten des Flugplanvermittlers und des Koordinators richten sich nach der Verordnung (EWG) Nr. 95/93.
 
-748.131.2
-Art. 3
+###### Art. 3[^8] Flugplanvermittelte und koordinierte Flughäfen
 
-Luftfahrt
+<sup>1</sup>
 
-Koordinierte und vollständig koordinierte Flughäfen
+Das BAZL bezeichnet jene Flughäfen in der Schweiz, die im Sinne von Artikel 2 Buchstaben g und i der Verordnung (EWG) Nr. 95/93:
 
-Das Bundesamt für Zivilluftfahrt (BAZL) bezeichnet jene Flughäfen in der Schweiz,
-die im Sinne von Artikel 2 Buchstaben f und g der EWG-Verordnung 95/93 koordiniert oder vollständig koordiniert sind4. Es richtet sich dabei nach Artikel 3 der
-EWG-Verordnung 95/93.
-Art. 4
+- a. flugplanvermittelt sind; oder
+- b. koordiniert sind[^9].
 
-Koordinierungsausschuss
+<sup>2</sup> Es richtet sich dabei nach Artikel 3 der Verordnung (EWG) Nr. 95/93.
 
-1 Das BAZL stellt sicher, dass für die vollständig koordinierten Flughäfen in der
+###### Art. 4 Koordinierungsausschuss
 
-Schweiz ein Koordinierungsausschuss nach Artikel 5 der EWG-Verordnung 95/93
-eingesetzt wird.
-2 Der
+<sup>1</sup> Das BAZL stellt sicher, dass für die koordinierten Flughäfen in der Schweiz ein Koordinierungsausschuss nach Artikel 5 der Verordnung (EWG) Nr. 95/93 eingesetzt wird.[^10]
 
-Koordinierungsausschuss gibt sich eine Geschäftsordnung. Diese ist dem
-BAZL zur Kenntnisnahme vorzulegen.
+Der Koordinierungsausschuss gibt sich eine Geschäftsordnung. Diese ist dem BAZL zur Kenntnisnahme vorzulegen.
 
-3 Der Koordinierungsausschuss berät den Koordinator und das BAZL und vermittelt
-zwischen den Parteien bei Beschwerden über die Zuweisung der Slots. Er hat im
-Übrigen die Aufgaben nach Artikel 5 der EWG-Verordnung 95/93.
-4 Der
+Der Koordinierungsausschuss berät den Koordinator und das BAZL und vermittelt zwischen den Parteien bei Beschwerden über die Zuweisung der Slots. Er hat im Übrigen die Aufgaben nach Artikel 5 der Verordnung (EWG) Nr. 95/93.[^11]
 
-Koordinator sowie Vertreterinnen und Vertreter des BAZL können als
-Beobachter an den Sitzungen des Koordinierungsausschusses teilnehmen.
+<sup>4</sup> Der Koordinator sowie Vertreterinnen und Vertreter des BAZL können als Beobachter an den Sitzungen des Koordinierungsausschusses teilnehmen.
 
-5 An der konstituierenden Sitzung des Ausschusses nimmt eine Vertreterin oder ein
+<sup>5</sup> An der konstituierenden Sitzung des Ausschusses nimmt eine Vertreterin oder ein Vertreter des BAZL teil. Diese oder dieser leitet den Ausschuss bis zur Wahl der oder des Vorsitzenden.
 
-Vertreter des BAZL teil. Diese oder dieser leitet den Ausschuss bis zur Wahl der
-oder des Vorsitzenden.
-Art. 5
+###### Art. 5 Koordinationspflichten und -rechte[^12]
 
-Koordinationspflichten
+<sup>1</sup>
 
-1 Auf den vollständig koordinierten Flughäfen in der Schweiz bestehen folgende
+Auf den koordinierten Flughäfen in der Schweiz bestehen folgende Koordinationspflichten:[^13]
 
-Koordinationspflichten:
+- a. Die Luftfahrtunternehmen müssen alle beabsichtigten Starts und Landungen von Flügen im Linien- und Nichtlinienverkehr dem Koordinator beantragen.
+- b. Es dürfen keine Starts oder Landungen von Flügen im Linien- und Nichtlinienverkehr ohne zugewiesene Slots durchgeführt werden.
+- c. Die Luftfahrtunternehmen müssen dem Koordinator diejenigen Slots, die sie nicht für Flüge im Linien- und Nichtlinienverkehr benützen wollen, unverzüglich zurückgeben.
+- d.[^14] Ein Luftfahrtunternehmen darf nicht Flüge durchführen, die von den zugewiesenen Slots abweichen, oder Slots in einer anderen Weise nutzen, als zum Zeitpunkt der Zuweisung angegeben.
 
-4
+<sup>2</sup> Die Zuweisung von Slots verleiht einem Luftfahrtunternehmen auf einem koordinierten Flughafen zu bestimmten Daten und Uhrzeiten für die Dauer der Erlaubnis das Recht auf Zugang und Nutzung der Flughafeneinrichtungen zum Landen und Starten.[^15]
 
-2
+###### Art. 6 Entgelt
 
-a.
+<sup>1</sup> Der Koordinator kann für seine Dienste von den Flughäfen in der Schweiz und den schweizerischen Luftfahrtunternehmen, die seine Leistungen beanspruchen, ein kostendeckendes Entgelt erheben.[^16]
 
-Die Luftfahrtunternehmen müssen alle beabsichtigten Starts und Landungen
-von Flügen im Linien- und Nichtlinienverkehr dem Koordinator beantragen.
+<sup>2</sup> Das BAZL kann dem Koordinator auf dessen Gesuch hin, unter Berücksichtigung der internationalen Praxis, gestatten, auch von ausländischen Unternehmen, die seine Leistungen beanspruchen, ein Entgelt zu erheben. Dabei hat der Koordinator die Rechtsgleichheit zu wahren und darf kein höheres Entgelt verlangen, als dies zur Deckung seiner Kosten nötig ist.
 
-b.
+###### Art. 7 Schlichtung und Entscheid des BAZL
 
-Es dürfen keine Starts oder Landungen von Flügen im Linien- und Nichtlinienverkehr ohne zugewiesene Slots durchgeführt werden.
+<sup>1</sup> Das BAZL führt ein Schlichtungsverfahren durch, wenn die Vermittlung des Koordinierungsausschusses zu keiner von den Parteien akzeptierten Lösung führt.
 
-c.
+<sup>2</sup> Kommt dabei keine Einigung zustande, so entscheidet das BAZL.
 
-Die Luftfahrtunternehmen müssen dem Koordinator diejenigen Slots, die sie
-nicht für Flüge im Linien- und Nichtlinienverkehr benützen wollen, unverzüglich zurückgeben.
+###### Art. 7a[^17] Meldepflicht des Koordinators
 
-Die Liste der koordinierten und der vollständig koordinierten Flughäfen kann beim BAZL
-eingesehen werden (www.aviation.admin.ch).
+Der Koordinator meldet dem BAZL Verstösse gegen Koordinationspflichten nach Artikel 5 Absatz 1. Vorgängig hört er das betroffene Luftfahrtunternehmen an.
 
-Slotkoordinationsverordnung
+###### Art. 8[^18] Entzug von Slots
 
-748.131.2
+Das BAZL kann auf Antrag des Koordinators einem Luftfahrtunternehmen Slots vorläufig oder dauernd entziehen, wenn das Luftfahrtunternehmen:
 
-2 Die Zuweisung von Slots verleiht einem Luftfahrtunternehmen auf einem vollstän-
+- a. vorsätzlich oder wiederholt fahrlässig gegen die Koordinationspflichten nach Artikel 5 Absatz 1 verstösst;
+- b. das von ihm verlangte Entgelt nicht bezahlt;
+- c. die ihm auferlegte Busse nicht bezahlt.
 
-dig koordinierten Flughafen zu bestimmten Daten und Uhrzeiten für die Dauer der
-Erlaubnis das Recht auf Zugang und Nutzung der Flughafeneinrichtungen zum
-Landen und Starten.
-Art. 6
+###### Art. 8a[^19] Strafbestimmung
 
-Entgelt
+Wer eine Koordinationspflicht nach Artikel 5 Absatz 1 vorsätzlich oder wiederholt fahrlässig verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i LFG bestraft.
 
-1 Der Koordinator kann für seine Dienste von den Flughäfen in der Schweiz und den
+###### Art. 9 Haftung des Bundes
 
-schweizerischen Luftverkehrsunternehmen, die seine Leistungen beanspruchen, ein
-kostendeckendes Entgelt erheben.
-2 Das BAZL kann dem Koordinator auf dessen Gesuch hin, unter Berücksichtigung
+Der Bund haftet für die Tätigkeit des Koordinators nach Massgabe des Verantwortlichkeitsgesetzes vom 14. März 1958[^20].
 
-der internationalen Praxis, gestatten, auch von ausländischen Unternehmen, die
-seine Leistungen beanspruchen, ein Entgelt zu erheben. Dabei hat der Koordinator
-die Rechtsgleichheit zu wahren und darf kein höheres Entgelt verlangen, als dies zur
-Deckung seiner Kosten nötig ist.
-Art. 7
+###### Art. 10 Änderung bisherigen Rechts
 
-Schlichtung und Entscheid des BAZL
+…[^21]
 
-1 Das
+###### Art. 11 Inkrafttreten und Geltungsdauer
 
-BAZL führt ein Schlichtungsverfahren durch, wenn die Vermittlung des
-Koordinierungsausschusses zu keiner von den Parteien akzeptierten Lösung führt.
+<sup>1</sup> Diese Verordnung tritt am 1. Oktober 2005 in Kraft.
 
-2 Kommt dabei keine Einigung zustande, so entscheidet das BAZL.
+<sup>2</sup> Sie gilt bis zum Inkrafttreten einer entsprechenden gesetzlichen Regelung in der Luftfahrtgesetzgebung, längstens aber bis zum 31. Dezember 2009.
 
-Art. 8
-
-Entzug von Slots
-
-Das BAZL kann auf Antrag des Koordinators einem Luftfahrtunternehmen Slots
-vorläufig oder dauernd entziehen, wenn das Luftfahrtunternehmen:
-a.
-
-vorsätzlich oder wiederholt fahrlässig gegen die Regeln der Zuweisung von
-Slots verstösst;
-
-b.
-
-das ihm auferlegte Entgelt nicht bezahlt.
-
-Art. 9
-
-Haftung des Bundes
-
-Der Bund haftet für die Tätigkeit des Koordinators nach Massgabe des Verantwortlichkeitsgesetzes vom 14. März 19585.
-
-5
-
-SR 170.32
-
-3
-
-748.131.2
-Art. 10
-
-Luftfahrt
-
-Änderung bisherigen Rechts
-
-Die Luftfahrtverordnung vom 14. November 19736 wird wie folgt geändert:
-Art. 113
-Aufgehoben
-Art. 11
-
-Inkrafttreten und Geltungsdauer
-
-1 Diese Verordnung tritt am 1. Oktober 2005 in Kraft.
-2 Sie gilt bis zum Inkrafttreten einer entsprechenden gesetzlichen Regelung in der
-
-Luftfahrtgesetzgebung, längstens aber bis zum 31. Dezember 2009.
-3 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlän-
-
-gert.7
-
-6
-7
-
-4
-
-SR 748.01
-Eingefügt durch Ziff. I der V vom 16. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 7089).
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2011 verlängert.[^22]<sup>,</sup> [^23]
+
+[^1]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^2]: SR 748.0
+[^3]: SR 0.748.127.192.68; dabei gilt die jeweils aktuellste für die Schweiz anwendbare Fassung.
+[^4]: Verordnung (EWG) Nr. 95/93 des Rates vom 18. Januar 1993 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf den Flughäfen in der Gemeinschaft; in der für die Schweiz gemäss Anhang Ziffer 1 des Luftverkehrsabkommens Schweiz-EU jeweils verbindlichen Fassung.
+[^5]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^6]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^7]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^8]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^9]: Die Listen der flugplanvermittelten und der koordinierten Flughäfen können auf der Website des BAZL eingesehen werden ( www.bazl.admin.ch ).
+[^10]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^11]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^12]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^13]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^14]: Eingefügt durch Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^15]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^16]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^17]: Eingefügt durch Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^18]: Fassung gemäss Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^19]: Eingefügt durch Ziff. I 3 der V vom 4. März 2011, in Kraft seit 1. April 2011 (AS 2011 1139).
+[^20]: SR 170.32
+[^21]: Die Änderung kann unter AS 2005 4425 konsultiert werden.
+[^22]: Eingefügt durch Ziff. I der V vom 16. Dezember 2009, in Kraft seit 1. Januar 2010 (AS 2009 7089).
+[^23]: Die beschränkte Geltungsdauer ist durch das Inkrafttreten von Art. 39a Abs. 1 des Luftfahrtgesetzes vom 21. Dezember 1948 (SR 748.0) am 1. April 2011 weggefallen (AS 2012 3137).
