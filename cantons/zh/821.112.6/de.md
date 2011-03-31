@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.112.6"
 title: "Beschluss des Regierungsrates über die Allgemeinverbindlicherklärung der Zusatzvereinbarung vom 1. April 2006 zum Gesamtarbeitsvertrag vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich und die Verlängerung der Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages vom 31. März 1999 für das Gipsergewerbe der Stadt Zürich sowie der Zusatzvereinbarungen vom 1. April 2001 / 1. April 2002 / 1. April 2003 und vom 22. Juni 2004"
 lang: "de"
-version: "2009-02-01"
-source: "https://zh.odat.ch/cc/821.112.6-064.html"
+version: "2011-04-01"
+source: "https://zh.odat.ch/cc/821.112.6-073.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23431"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,7 +37,7 @@ beschliesst:
 <sup>2</sup> Akkordanten nehmen die Stellung eines Arbeitnehmers ein und unterstehen ebenfalls den allgemein verbindlichen Bestimmungen.
 
 - VI. Die allgemein verbindlich erklärten Bestimmungen der Zusatzvereinbarung über die Arbeits- und Lohnbedingungen im Sinne von Artikel 2 des Bundesgesetzes über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen[^9] sowie Artikel 1 und 2 der dazugehörenden Verordnung[^10] gelten auch für Arbeitgeberinnen und Arbeitgeber mit Sitz in der Schweiz, aber ausserhalb des unter Ziffer II umschriebenen räumlichen Geltungsbereichs, sowie ihre Arbeitnehmerinnen und Arbeitnehmer, sofern sie die Voraussetzungen der Ziffern III–V erfüllen und im Geltungsbereich des GAV nach Ziffer II Arbeiten ausführen.
-- C. Dieser Beschluss tritt nach Genehmigung durch den Bund[^11] und der anschliessenden Publikation im Amtsblatt[^12] auf den Ersten des darauf folgenden Monats in Kraft[^13] und gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^2] bis zum 31. März 2008<sup>14,</sup>[^14].
+- C. Dieser Beschluss tritt nach Genehmigung durch den Bund[^11] und der anschliessenden Publikation im Amtsblatt[^12] auf den Ersten des darauf folgenden Monats in Kraft[^13] und gilt, unter Vorbehalt der Artikel 17 und 18 des Bundesgesetzes vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen[^2], bis zum 31. März 2008<sup>14,</sup>[^14][^15].
 
 [^1]: OS 62, 107.
 [^2]: SR 221.215.311.
@@ -53,4 +53,5 @@ beschliesst:
 [^12]: Publiziert im Amtsblatt Nr. 14 vom 5. April 2007, Seite 392.
 [^13]: In Kraft seit 1. Mai 2007.
 [^14]: Verlängert bis 31. März 2011 (OS 64, 66).
-[^15]: Verlängert bis 31. März 2009 (OS 63, 96).
+[^15]: Verlängert bis 31. März 2012 (OS 66, 319).
+[^16]: Verlängert bis 31. März 2009 (OS 63, 96).
