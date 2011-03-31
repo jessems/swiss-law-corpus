@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Legge federale del 6 ottobre 1989 sul collocamento e il personale a prestito (Legge sul collocamento, LC)"
 short: "LC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20110101-it-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20110401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sul collocamento e il personale a prestito
 823.11
 
 (Legge sul collocamento, LC)
-del 6 ottobre 1989 (Stato 1° gennaio 2011)
+del 6 ottobre 1989 (Stato 1° aprile 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 34ter capoverso 1 lettere a ed e, 64 capoverso 2 e
-64bis della Costituzione federale1;2
+64bis della Costituzione federale1 (Cost.);2
 visto il messaggio del Consiglio federale del 27 novembre 19853,
 decreta:
 
@@ -58,8 +58,8 @@ sone per rappresentazioni artistiche o manifestazioni analoghe.
 
 RU 1991 392
 1
-[CS 1 3; 1976 2001]. Queste disposizioni corrispondono agli art. 95, 110 cpv. 1
-lett. a e c, 122 cpv. 1 e 123 cpv. 1 della Cost. federale del 18 apr. 1999 (RS 101).
+[CS 1 3; 1976 2001]. Queste disp. corrispondono agli art. 95, 110 cpv. 1 lett. a e c,
+122 cpv. 1 e 123 cpv. 1 della Cost. del 18 apr. 1999 (RS 101).
 2
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2744; FF 2000 205).
@@ -94,7 +94,7 @@ a.
 
 b.
 
-dispone di un locale d’affari adeguato; w
+dispone di un locale d’affari adeguato;
 
 c.
 
@@ -136,16 +136,16 @@ limitata a determinati Paesi.
 
 zazione.
 4 Il Consiglio federale stabilisce gli emolumenti per il rilascio dell’autorizzazione.
+
 4
 5
 
 2
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Nuova espressione giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2744; FF 2000 205). Di detta modifica è stato tenuto conto in tutto
-il presente testo.
+(RU 2000 2744; FF 2000 205). Di detta mod. è tenuto conto in tutto il presente testo.
 
 Collocamento e personale a prestito. LF
 
@@ -275,7 +275,7 @@ d’esercizio computabili e designa le istituzioni che hanno diritto ai contribu
 
 4
 
-Abrogata dal n. II 28 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal
+Abrogata dal n. II 28 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto dal
 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 Collocamento e personale a prestito. LF
@@ -652,8 +652,8 @@ del lavoro.
 12
 
 RS 220
-Abrogato dal n. II 28 dell'all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal
-1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Abrogato dal n. II 28 dell'all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 9
 
@@ -726,8 +726,8 @@ per provvedere all’occupazione temporanea di disoccupati.
 10
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 RS 837.0
 
 Collocamento e personale a prestito. LF
@@ -1015,14 +1015,13 @@ osservare il mercato del lavoro;
 d.
 
 agevolare la collaborazione fra gli organi del servizio pubblico di collocamento, dell’assicurazione contro la disoccupazione, dell’assicurazione per
-l’invalidità e dell’orientamento professionale.
+l’invalidità e dell’orientamento professionale;
 
+e.24 agevolare la collaborazione fra gli organi dell’assicurazione contro la disoccupazione, il servizio pubblico di collocamento, i collocatori privati e i datori
+di lavoro.
 2 Il sistema d’informazione può trattare dati personali, compresi quelli degni di par-
 
 ticolare protezione conformemente all’articolo 33a capoverso 2, e profili della personalità.
-3 I seguenti uffici possono accedere al sistema d’informazione mediante procedura di
-
-richiamo al fine di adempiere i loro compiti legali:
 
 21
 22
@@ -1031,23 +1030,28 @@ richiamo al fine di adempiere i loro compiti legali:
 
 14
 
+Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
+FF 2000 205).
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2744; FF 2000 205).
+RS 837.0
+Introdotta dal n. II 1 della LF del 19 mar. 2010 sull'assicurazione contro la disoccupazione,
+in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+
+Collocamento e personale a prestito. LF
+
+823.11
+
+3 I seguenti uffici possono accedere al sistema d’informazione mediante procedura di
+
+richiamo al fine di adempiere i loro compiti legali:
 a.
 
 la SECO;
 
 b.
 
-UFM24;
-
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
-FF 2000 205).
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2744; FF 2000 205).
-RS 837.0
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-Collocamento e personale a prestito. LF
+UFM25;
 
 c.
 
@@ -1077,12 +1081,19 @@ i.
 
 l’Ufficio svizzero del lavoro a domicilio.
 
-823.11
+3bis Se necessario all’esecuzione della presente legge e della legge federale del 25
 
+giugno 198226 sull’assicurazione contro la disoccupazione, lo scambio di dati personali, compresi quelli degni di particolare protezione e profili della personalità, tra i
+sistemi d’informazione del servizio pubblico di collocamento e dell’assicurazione
+contro la disoccupazione (art. 83 cpv. 1 lett. i della LF del 25 giu. 1982 sull’assicurazione contro la disoccupazione) è autorizzato.27
 4 La Confederazione partecipa alle spese, nella misura in cui siano dovute all’adem-
 
 pimento di compiti federali.
 5 Il Consiglio federale disciplina:
+
+25
+26
+27
 
 a.
 
@@ -1113,13 +1124,25 @@ g.
 
 la sicurezza dei dati.
 
-Art. 35a25
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+RS 837.0
+Introdotto dal n. II 1 della LF del 19 mar. 2010 sull'assicurazione contro la disoccupazione,
+in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
+
+15
+
+823.11
+
+Mercato del lavoro e occasioni di lavoro
+
+Art. 35a28
 
 Collaborazione interistituzionale e collaborazione
-con collocatori privati26
+con collocatori privati29
 
 1 Ai fini della collaborazione interistituzionale prevista nell’articolo 85f della legge
-del 25 giugno 198227 sull’assicurazione contro la disoccupazione, gli uffici di orientamento professionale, i servizi sociali dei Cantoni e dei Comuni, gli organi di
+del 25 giugno 198230 sull’assicurazione contro la disoccupazione, gli uffici di orientamento professionale, i servizi sociali dei Cantoni e dei Comuni, gli organi di
 esecuzione delle leggi cantonali di aiuto ai disoccupati, dell’assicurazione invalidità,
 dell’assicurazione contro le malattie e della legislazione sull’asilo, le autorità cantonali incaricate della formazione professionale, l’Istituto nazionale svizzero di assicurazione contro gli infortuni, nonché altre istituzioni private o pubbliche importanti
 per la reintegrazione degli assicurati possono essere autorizzati nel caso specifico a
@@ -1127,28 +1150,13 @@ consultare i dati utili del sistema d’informazione se:
 
 a.
 
-25
-26
-27
-
 la persona interessata riceve prestazioni da uno di questi organi e dà il suo
 consenso; e
 
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
-FF 2000 205).
-Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 254).
-RS 837.0
-
-15
-
-823.11
 b.
 
-Mercato del lavoro e occasioni di lavoro
-
 gli organi menzionati accordano la reciprocità agli organi di esecuzione
-dell’assicurazione contro la disoccupazione.28
+dell’assicurazione contro la disoccupazione.31
 
 1bis Gli organi di esecuzione dell’assicurazione contro la disoccupazione e gli uffici
 dell’assicurazione invalidità sono reciprocamente esonerati dall’obbligo del segreto
@@ -1164,18 +1172,44 @@ le informazioni e i documenti sono utilizzati nei casi in cui non è ancora stab
 1. per decidere qual è il provvedimento di reintegrazione adeguato per
 l’interessato, e
 2. per stabilire le pretese dell’interessato nei confronti dell’assicurazione
-contro la disoccupazione e dell’assicurazione invalidità.29
+contro la disoccupazione e dell’assicurazione invalidità.32
 
 1ter Lo scambio di dati ai sensi del capoverso 1bis può aver luogo anche senza il
 
 consenso dell’interessato e, in casi specifici, anche oralmente. Occorre in seguito
-informare l’interessato sullo scambio di dati e sul suo contenuto.30
+informare l’interessato sullo scambio di dati e sul suo contenuto.33
 2 I collocatori privati che dispongono di un’autorizzazione di collocamento possono
 
 accedere ai dati del sistema d’informazione mediante un’adeguata procedura di
 richiamo. A tal fine i dati devono essere resi anonimi. L’obbligo d’anonimato viene
 meno soltanto se la persona in cerca di lavoro dà il proprio consenso scritto.
-Art. 35b31
+
+28
+29
+30
+31
+32
+33
+
+16
+
+Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
+FF 2000 205).
+Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 254).
+RS 837.0
+Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
+(RU 2003 1728; FF 2001 254).
+Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 254).
+Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
+FF 2001 254).
+
+Collocamento e personale a prestito. LF
+
+Art. 35b34
+
+823.11
 
 Elenco delle imprese private di collocamento e di fornitura
 di personale a prestito autorizzate
@@ -1193,42 +1227,19 @@ Osservazione del mercato del lavoro
 
 1 Il Consiglio federale ordina le rilevazioni necessarie per l’osservazione del mercato
 
-del lavoro.32
+del lavoro.35
 2 Gli uffici del lavoro osservano la situazione e l’evoluzione del mercato del lavoro
 
 nel loro Cantone. Presentano rapporto alla SECO sulla situazione del mercato del
-28
-29
-30
-31
-32
-
-16
-
-Nuovo testo giusta il n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003
-(RU 2003 1728; FF 2001 254).
-Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 254).
-Introdotto dal n. II della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728;
-FF 2001 254).
-Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
-FF 2000 205).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 9 ott. 1992 sulla statistica federale,
-in vigore dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
-
-Collocamento e personale a prestito. LF
-
-823.11
-
 lavoro, come anche sul collocamento pubblico e privato e sulla fornitura di personale
 a prestito.
-3 I risultati sono pubblicati in modo tale da escludere qualsiasi riferimento alle persone interessate.33
+3 I risultati sono pubblicati in modo tale da escludere qualsiasi riferimento alle persone interessate.36
 4 I dati raccolti per l’osservazione del mercato del lavoro possono essere utilizzati
 
 soltanto a scopi statistici.
 Art. 37
 
-Commissione per la politica economica34
+Commissione per la politica economica37
 
 Il Consiglio federale istituisce una Commissione per la politica economica. Nella
 commissione sono rappresentati la Confederazione, i Cantoni, le cerchie scientifiche,
@@ -1241,54 +1252,42 @@ Art. 38
 
 a.
 
-almeno un’autorità cantonale, per le decisioni degli uffici del lavoro;
-
-b.35
-
-il Tribunale amministrativo federale per le decisioni di prima istanza delle
-autorità federali;
-
-c.36 il Tribunale federale conformemente alla legge del 17 giugno 2005 37 sul
-Tribunale federale.
-d.
-
-…38
-
-3 Il procedimento dinanzi alle autorità cantonali è retto dal diritto procedurale canto-
-
-nale, sempreché il diritto federale non disponga altrimenti. La procedura davanti alle
-autorità federali è retta dalle disposizioni generali sull’amministrazione della giustizia
-federale.39
-
-33
 34
-
 35
 36
 37
-38
-39
 
+almeno un’autorità cantonale, per le decisioni degli uffici del lavoro;
+
+Introdotto dal n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2744;
+FF 2000 205).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 9 ott. 1992 sulla statistica federale,
+in vigore dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
 Nuovo testo giusta il n. 14 dell’all. alla LF del 9 ott. 1992 sulla statistica federale,
 in vigore dal 1° ago. 1993 (RU 1993 2080; FF 1992 I 321).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 219; FF 2001 3764).
-Nuovo testo giusta il n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-RS 173.110
-Abrogata dal n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Nuovo testo del per. giusta il n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 
 17
 
 823.11
 
 Mercato del lavoro e occasioni di lavoro
+
+b.38 il Tribunale amministrativo federale per le decisioni di prima istanza delle
+autorità federali;
+c.39 il Tribunale federale conformemente alla legge del 17 giugno 2005 40 sul
+Tribunale federale.
+d.
+
+…41
+
+3 Il procedimento dinanzi alle autorità cantonali è retto dal diritto procedurale canto-
+
+nale, sempreché il diritto federale non disponga altrimenti. La procedura davanti alle
+autorità federali è retta dalle disposizioni generali sull’amministrazione della giustizia
+federale.42
 
 Capitolo 8: Disposizioni penali
 Art. 39
@@ -1301,9 +1300,18 @@ procura lavoro o fornisce personale a prestito senza possedere l’autorizzazion
 b.
 
 in qualità di collocatore o prestatore, colloca stranieri o li assume come lavoratori in violazione delle prescrizioni legali in materia di manodopera straniera. Rimane salva una pena suppletiva secondo l’articolo 23 della legge
-federale del 26 marzo 193140 sulla dimora e il domicilio degli stranieri.
+federale del 26 marzo 193143 sulla dimora e il domicilio degli stranieri.
 
 2 È punito con la multa sino a 40000 franchi chiunque, intenzionalmente:
+
+38
+39
+40
+41
+42
+43
+
+18
 
 a.
 
@@ -1318,6 +1326,25 @@ c.
 
 in qualità di prestatore, non comunica per scritto o non comunica integralmente il tenore essenziale del contratto, oppure conclude accordi illeciti
 (art. 19 e 22);
+
+Nuovo testo giusta il n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 219; FF 2001 3764).
+Nuovo testo giusta il n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+RS 173.110
+Abrogata dal n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+Nuovo testo del per. giusta il n. 101 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
+1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701
+n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2,
+2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all.
+n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS 142.20).
+
+Collocamento e personale a prestito. LF
+
+823.11
 
 d.
 
@@ -1339,31 +1366,11 @@ da ogni pena.
 4 Chiunque ottiene un’autorizzazione fornendo indicazioni inesatte o fallaci o dissi-
 
 mulando fatti essenziali è punito con una pena detentiva sino a tre anni o con una pena
-pecuniaria.41
+pecuniaria.44
 5 Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge
 
-del 22 marzo 197442 sul diritto penale amministrativo.
+del 22 marzo 197445 sul diritto penale amministrativo.
 6 Il perseguimento penale incombe ai Cantoni.
-
-40
-
-41
-42
-
-18
-
-[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
-1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1 701
-n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all. n. 2,
-2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007 359 all.
-n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS 142.20).
-Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
-in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-RS 313.0
-
-Collocamento e personale a prestito. LF
-
-823.11
 
 Capitolo 9: Disposizioni finali
 Art. 40
@@ -1385,18 +1392,38 @@ Art. 42
 
 Modificazioni e abrogazioni
 
-1 …43
+1 …46
 2 Sono abrogate:
+
+44
+45
+46
+47
+48
 
 a.
 
-la legge federale del 22 giugno 195144 sul servizio di collocamento;
+la legge federale del 22 giugno 195147 sul servizio di collocamento;
 
 b.
 
-la legge federale del 22 marzo 188845 sulle operazioni delle agenzie di emigrazione.
+la legge federale del 22 marzo 188848 sulle operazioni delle agenzie di emigrazione.
 
-Art. 4346
+Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+RS 313.0
+Abrogato dal n. II 36 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[RU 1951 1249]
+[CS 10 228]
+
+19
+
+823.11
+
+Mercato del lavoro e occasioni di lavoro
+
+Art. 4349
 Art. 44
 
 Referendum ed entrata in vigore
@@ -1404,29 +1431,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199147
-Art. 42 capoverso 1: 1° gennaio 199248
+Data dell’entrata in vigore: 1° luglio 199150
+Art. 42 capoverso 1: 1° gennaio 199251
 
-43
-44
-45
-46
-47
-48
+49
+50
+51
 
-Abrogato dal n. II 36 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[RU 1951 1249]
-[CS 10 228]
+20
+
 Abrogato dal n. II 36 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 DCF del l6 gen. 1991.
 O del 30 ott. 1991 (RU 1991 2373).
-
-19
-
-823.11
-
-20
-
-Mercato del lavoro e occasioni di lavoro
