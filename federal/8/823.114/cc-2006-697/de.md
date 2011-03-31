@@ -4,8 +4,8 @@ sr: "823.114"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/697"
 title: "Verordnung vom 1. November 2006 über das Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik (AVAM-Verordnung)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20070101-de-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/697/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-697-20110401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über das Informationssystem für die Arbeitsvermittlung
 und die Arbeitsmarktstatistik
 (AVAM-Verordnung)
-vom 1. November 2006 (Stand am 21. November 2006)
+vom 1. November 2006 (Stand am 1. April 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 96c Absatz 3 und 109 des Arbeitslosenversicherungsgesetzes
@@ -83,15 +83,12 @@ der öffentlichen Arbeitsvermittlung und der Berufsberatung;
 
 c.
 
-der Zusammenarbeit der Organe der Arbeitslosenversicherung und der
-öffentlichen Arbeitsvermittlung mit den privaten Arbeitsvermittlern und den
+der Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit den privaten Arbeitsvermittlern und den
 Arbeitgebern;
 
 d.
 
-der Zusammenarbeit der Organe der Arbeitslosenversicherung und der
-öffentlichen Arbeitsvermittlung mit dem Bundesamt für Migration für die
-Erfüllung der in Artikel 25 Absätze 2 und 3 AVG vorgesehenen Aufgaben;
+der Zusammenarbeit der Organe der Arbeitslosenversicherung und der öffentlichen Arbeitsvermittlung mit dem Bundesamt für Migration für die Erfüllung der in Artikel 25 Absätze 2 und 3 AVG vorgesehenen Aufgaben;
 
 e.
 
@@ -129,18 +126,27 @@ die Logistikstellen für arbeitsmarktliche Massnahmen;
 
 f.
 
-die Arbeitslosenkassen.
+die Arbeitslosenkassen;
 
+g.3 die Organe der Sozialhilfe.
 2 Folgende Stellen können zwecks Nutzung von Funktionalitäten und Speicherkapa-
 
 zitäten an das Informationssystem angeschlossen werden:
+a.
+
+3
 
 2
 
-a.
-
 das Bundesamt für Migration für die Koordination seiner Aktivitäten mit der
 öffentlichen Arbeitsvermittlung bei der Beratung und Vermittlung schweizerischer Rückwanderer sowie von schweizerischen und ausländischen Stagiaires;
+
+Eingefügt durch Ziff. I (Art. 131) der V vom 11. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1179).
+
+AVAM-Verordnung
+
+823.114
 
 b.
 
@@ -150,12 +156,7 @@ behinderter Personen;
 
 c.
 
-die Berufsberatungsstellen für die Koordination ihrer Aktivitäten mit der
-öffentlichen Arbeitsvermittlung bei der Beratung von Stellensuchenden.
-
-AVAM-Verordnung
-
-823.114
+die Berufsberatungsstellen für die Koordination ihrer Aktivitäten mit der öffentlichen Arbeitsvermittlung bei der Beratung von Stellensuchenden.
 
 3. Abschnitt: Inhalt des Informationssystems und Datenbearbeitung
 Art. 5
@@ -186,6 +187,12 @@ c.
 
 System der Zentralen Ausgleichsstelle (ZAS).
 
+Art. 6a4
+
+Meldung von Daten an das Bundesamt für Statistik
+
+Das Informationssystem kann dem Bundesamt für Statistik neue Unternehmen und
+Mutationen für das UID-Register melden.
 Art. 7
 
 Aufbewahrung und Vernichtung
@@ -201,7 +208,20 @@ Art. 8
 
 Archivierung der Daten
 
-Die Ablieferung von Daten aus den Informationssystemen an das Bundesarchiv richtet sich nach dem Archivierungsgesetz vom 26. Juni 19983.
+Die Ablieferung von Daten aus den Informationssystemen an das Bundesarchiv
+richtet sich nach dem Archivierungsgesetz vom 26. Juni 19985.
+
+4
+5
+
+Eingefügt durch Anhang Ziff. 7 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
+SR 152.1
+
+3
+
+823.114
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 4. Abschnitt: Datenschutz und Datensicherheit
 Art. 9
@@ -218,29 +238,18 @@ der datenschutzrechtlichen Bestimmungen.
 3 Der Zugriff auf das Informationssystem muss mit individuellen Benutzerprofilen
 
 und Passwörtern gesichert werden.
-3
-
-SR 152.1
-
-3
-
-823.114
 Art. 10
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Datensicherheit
 
 1 Die angeschlossenen Stellen treffen die notwendigen Massnahmen, um den Zugriff
 
 unbefugter Personen auf die Daten zu verhindern.
-2 Die
+2 Die Ausgleichsstelle der Arbeitslosenversicherung und das SECO treffen in Zu-
 
-Ausgleichsstelle der Arbeitslosenversicherung und das SECO treffen in
-Zusammenarbeit mit dem Bundesamt für Informatik und Telekommunikation die
+sammenarbeit mit dem Bundesamt für Informatik und Telekommunikation die
 notwendigen Massnahmen, damit die Daten und Programme des Informationssystems nach Entwendung, Verlust oder unbeabsichtigter Zerstörung wiederhergestellt
 werden können.
-
 3 Das SECO legt in einem Bearbeitungsreglement seine interne Organisation, das
 
 Datenbearbeitungs- und Kontrollverfahren sowie die einzelnen Sicherheitsmassnahmen fest.
@@ -251,7 +260,7 @@ Rechte der betroffenen Person
 1 Die Rechte der betroffenen Person, insbesondere das Auskunftsrecht und das Recht
 
 auf Berichtigung oder Vernichtung von Daten, richten sich nach dem Bundesgesetz
-über den Datenschutz vom 19. Juni 19924.
+über den Datenschutz vom 19. Juni 19926.
 2 Macht eine betroffene Person ihr Recht geltend, so hat sie sich über ihre Identität
 
 auszuweisen und ein schriftliches Gesuch bei der Stelle einzureichen, die die Daten
@@ -262,6 +271,16 @@ nur teilweise, so teilt sie dies der betroffenen Person in einer anfechtbaren Ve
 
 mitzuteilen, die Zugriff auf diese Daten haben, sowie weiteren Stellen, wenn es die
 betroffene Person wünscht.
+
+6
+
+4
+
+SR 235.1
+
+AVAM-Verordnung
+
+823.114
 
 5. Abschnitt: Organisation und Finanzierung
 Art. 12
@@ -277,24 +296,13 @@ Entwicklung und den Betrieb des Informationssystems in technischer Hinsicht.
 3 Die Ausgleichsstelle der Arbeitslosenversicherung und das Bundesamt für Infor-
 
 matik und Telekommunikation koordinieren ihre Tätigkeit mit den am Informationssystem beteiligten Stellen.
-
-4
-
-4
-
-SR 235.1
-
-AVAM-Verordnung
-
 Art. 13
-
-823.114
 
 Finanzierung des Informationssystems
 
-1 Die Kosten für Entwicklung und Betrieb des Informationssystems werden aus Mit-
+1 Die Kosten für Entwicklung und Betrieb des Informationssystems werden aus
 
-teln des Bundes und des Ausgleichsfonds der Arbeitslosenversicherung gedeckt.
+Mitteln des Bundes und des Ausgleichsfonds der Arbeitslosenversicherung gedeckt.
 2 Die Kosten der zur Durchführung der Arbeitslosenversicherung und der öffent-
 
 lichen Arbeitsvermittlung benötigten Datenverarbeitungsanlagen und -leitungen der
@@ -306,14 +314,15 @@ Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 19925 über das Informationssystem für die Arbeitsvermittlung und Arbeitsmarktstatistik wird aufgehoben.
+Die Verordnung vom 14. Dezember 19927 über das Informationssystem für die
+Arbeitsvermittlung und Arbeitsmarktstatistik wird aufgehoben.
 Art. 15
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-5
+7
 
 [AS 1993 242, 2000 187 Art. 22 Abs. 1 Ziff. 14 1227 Anhang Ziff. II 15]
 
@@ -324,10 +333,120 @@ Kantonale Amtsstellen
 Regionale Arbeitsvermittlungszentren
 Logistikstellen für arbeitsmarktliche Massnahmen
 Arbeitslosenkassen
+Sozialhilfe
 
 6
 
-Stellensuchende
+8
+
+2, 3
+3
+2, 3
+2, 3
+2, 3
+2, 3
+2, 3
+
+Datenaustausch mit
+anderen Systemen
+
+1
+2
+3
+A
+E
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+SECO
+
+Zugriff
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+
+KAST
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+
+RAV
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+
+LAM
+
+E
+E
+E
+E
+E
+E
+E
+
+E
+
+ALK
+
+823.114
+
+E
+E
+E
+E
+E
+
+E
+E
+E
+E
+
+SH
+
+Anhang8
+(Art. 5 und 6)
+Betriebsunternehmerregister (BUR)
+Zentrale Ausgleichstelle (ZAS)
+Auszahlungssysteme der Arbeitslosenkassen (ASAL)
+Alles
+Eigene Fälle (Zuständigkeit)
+
+Fassung gemäss Ziff. I (Art. 131) der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1179).
+
 Personendaten
 Name, Vorname, Adressen
 Tel. Nr., Fax, E-Mail
@@ -339,169 +458,71 @@ Geschlecht
 Aufenthaltsstatus und -berechtigung
 Erwerbsstatus und Erwerbssituation
 Berufliche Qualifikationen, Fähigkeiten und Erfahrungen
-Sprachkenntnisse
-Mobilität, Führerausweis
-Letzter Arbeitgeber und dessen Wirtschaftszweig
-Lebenslauf
+
+Stellensuchende
 
 SECO
 KAST
 RAV
 LAM
 ALK
+SH
 
 Abkürzungen:
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-2, 3
-3
-2, 3
-2, 3
-2, 3
-2, 3
-2, 3
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-SECO
-
-Zugriff
-
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
-KAST
-
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
-RAV
-
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
-LAM
-
-Betriebsunternehmerregister (BUR)
-Zentrale Ausgleichstelle (ZAS)
-Auszahlungssysteme der Arbeitslosenkassen (ASAL)
-Alles
-Eigene Fälle (Zuständigkeit)
-
-Datenaustausch mit
-anderen Systemen
-
-1
-2
-3
-A
-E
-
-E
-E
-E
-E
-E
-E
-E
-
-E
-
-ALK
-
-Anhang
-(Art. 5 und 6)
-
-823.114
-
-Datenaustausch mit
-anderen Systemen
-
 7
 
 Versicherungsdaten
 Personennummer
-3
 Anmeldedatum und Anmeldeort
-3
 Abmeldedatum und Abmeldegrund
 Kontroll- und Beratungstermine
 Beratungsprotokolle
 Art und Ausmass der gesuchten Tätigkeit (Verfügbarkeit)
-3
 Arbeitsregion
 Zuständige Amtsstellen und -personen
 Zuweisungen
 Neuer Arbeitskanton, Wirtschaftszweig und gefundener Beruf
 Datum des Arbeitsbeginns an neuer Stelle
 Angaben zu Grund, Beginn und Dauer von Sanktionen
-3
-Art, Dauer, Durchführungsort und Kosten einer arbeitsmarktlichen
-Massnahme
-3
-Art, Dauer und Höhe eines Zwischenverdienstes; Kontaktangaben
-3
-zum Arbeitgeber
-Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen 3
+Art, Dauer, Durchführungsort und Kosten einer arbeitsmarktlichen Massnahme
+Art, Dauer und Höhe eines Zwischenverdienstes; Kontaktangaben zum Arbeitgeber
+Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen
 Arbeitsbemühungen
 Zuweisungsstopp
 
+Sprachkenntnisse
+Mobilität, Führerausweis
+Letzter Arbeitgeber und dessen Wirtschaftszweig
+Lebenslauf
+
 AVAM-Verordnung
 
+Zugriff
+
 E
 E
 E
+
+A
+A
+A
+
+3
+
 E
+
+A
+
+3
+3
+
+3
+
+3
+
 E
 E
 E
@@ -516,11 +537,10 @@ E
 E
 E
 
-A
-A
-A
-A
-A
+E
+E
+E
+E
 
 KAST
 
@@ -536,26 +556,42 @@ A
 A
 A
 A
+A
+
+A
+A
+A
+A
 
 SECO
 
-Zugriff
+3
+3
+
+Datenaustausch mit
+anderen Systemen
+
+E
+E
+
+E
+
+E
 
 E
 E
 E
 E
-
+E
+E
+E
+E
+E
+E
+E
+E
 E
 
-E
-E
-E
-E
-E
-E
-E
-E
 E
 E
 E
@@ -565,12 +601,11 @@ RAV
 
 E
 E
-E
-E
 
 E
 
 E
+
 E
 E
 E
@@ -578,6 +613,13 @@ E
 E
 E
 E
+E
+E
+E
+E
+E
+E
+
 E
 E
 E
@@ -586,10 +628,10 @@ E
 LAM
 
 E
-E
 
 E
 
+E
 E
 
 E
@@ -603,26 +645,38 @@ E
 
 ALK
 
+E
+E
+
+E
+
+E
+E
+E
+E
+
+E
+E
+E
+
+E
+
+E
+E
+
+SH
+
 823.114
-
-1, 3
-
-Datenaustausch mit
-anderen Systemen
 
 8
 
 Versicherungsdaten
-Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen 3
+Beginn, Dauer und Höhe des Anspruchs auf Versicherungsleistungen
 Zuständige Amtsstellen und -personen, Anzahl Betroffene,
 Betriebsabteilung
-3
 Anzahl der betroffenen Arbeitnehmerinnen und Arbeitnehmer
-3
 Kosten arbeitsmarktlicher Massnahmen
-3
 
-Unternehmen
 Personendaten
 Name, Adresse
 Tel. Nr., Fax, E-Mail
@@ -635,15 +689,22 @@ Betriebsart (Hauptbetrieb, Filiale, Nebenbetrieb)
 Betriebsgrösse
 Wirtschaftsstatus
 
+Unternehmen
+
 Arbeitsmarkt und Arbeitsbeschaffung
 
 A
 A
+A
+
+3
+3
+3
+
+A
 E
 E
 
-A
-A
 A
 
 E
@@ -674,6 +735,13 @@ A
 SECO
 
 Zugriff
+
+3
+
+1, 3
+
+Datenaustausch mit
+anderen Systemen
 
 A
 E
