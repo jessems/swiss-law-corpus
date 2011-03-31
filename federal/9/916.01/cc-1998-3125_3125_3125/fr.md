@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110301-fr-pdf-a.pdf"
+version: "2011-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er mars 2011)
+du 7 décembre 1998 (Etat le 1er avril 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -741,8 +741,8 @@ Paiement ultérieur de droits de douane
 
 étant destinées à l’alimentation des animaux lors de l’importation, peuvent être
 utilisées pour l’affouragement de ces derniers, en moyenne d’une année civile, à raison
-
-35
+de 10 kg au maximum par tranche entière de 100 kg brut de marchandise; sont
+exclus les produits transformés pour lesquels le DFE a fixé des valeurs de rende35
 36
 37
 38
@@ -760,8 +760,7 @@ depuis le 1er janv. 2008 (RO 2007 6225).
 
 Agriculture
 
-de 10 kg au maximum par tranche entière de 100 kg brut de marchandise; sont
-exclus les produits transformés pour lesquels le DFE a fixé des valeurs de rendement. Si la quantité maximale est dépassée, les droits de douane prévus doivent être
+ment. Si la quantité maximale est dépassée, les droits de douane prévus doivent être
 payés sur la différence.
 2 L’entreprise qui ne respecte pas les rendements prévus à l’art. 22c, al. 2, let. f et à
 l’art. 22d, al. 3, est tenue de s’acquitter des droits de douane sur le rendement minimal au taux hors contingent applicable au moment de la naissance de l’obligation de
@@ -1288,9 +1287,9 @@ l’accord du 26 oct. 2004 entre la Suisse et la CE sur les produits agricoles t
 2995), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de l’O du
 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de l’O du 25 juin 2008 (RO 2008 3559),
 le ch. I de l’O du 6 mai 2009 (RO 2009 2585), le ch. I des O du DFE du 18 juin 2009
-(RO 2009 3141), du 21 juin 2010 (RO 2010 2851), du 23 nov. 2010 (RO 2010 5539), du
-21 déc. 2010 (RO 2010 6393) et le ch. I de l’O de l’OFAG du 18 fév. 2011, en vigueur
-depuis le 1er mars 2011 (RO 2011 841).
+(RO 2009 3141), du 23 nov. 2010 (RO 2010 5539), du 23 mars 2011 (RO 2011 1209) et
+le ch. I de l’O de l’OFAG du 22 mars 2011, en vigueur depuis le 1er avril 2011
+(RO 2011 1263).
 
 19
 
@@ -2555,13 +2554,6 @@ aliments pour animaux et oléagineux
 Numéro
 du tarif
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
 0505.9011
 0511.9919
 0713.1011
@@ -2596,6 +2588,12 @@ du tarif
 1008.9014
 1008.9061
 
+30
+
+Droit de
+douane
+[1]
+
 6.00
 5.00
 0.00
@@ -2628,7 +2626,10 @@ du tarif
 0.15
 0.95
 28.35
-0.00
+3.00 *
+
+Numéro
+du tarif
 
 0508.0091
 0708.9010
@@ -2664,8 +2665,6 @@ du tarif
 1008.9033
 1008.9071
 
-30
-
 Droit de
 douane
 [1]
@@ -2688,21 +2687,21 @@ douane
 0.00
 0.00
 5.00
-0.00
-0.00
-4.00 *
-0.00
-0.00
+3.00 *
+3.00 *
+4.00
+1.50 *
+3.00 *
 0.00
 43.00
-0.00 *
+3.00 *
 0.95
 3.35
 0.00
 0.95
 8.00
-5.00 *
-0.00
+3.00 *
+0.10 *
 
 Numéro
 du tarif
@@ -2746,7 +2745,7 @@ douane
 [1]
 
 0.00
-0.00 *
+3.00 *
 1.25
 0.00
 0.00
@@ -2763,21 +2762,21 @@ douane
 2.00
 5.00
 0.00
-0.00
-0.00
-0.40 *
-0.00
-0.00
+0.30 *
+0.30 *
+0.40
+0.10 *
+0.45 *
 45.90
 0.85
-0.00 *
+0.30 *
 0.00
 0.00
 0.95
 0.00
 0.25
-0.50 *
-3.00 *
+0.30 *
+8.00 *
 
 Numéro
 du tarif
@@ -2821,7 +2820,7 @@ douane
 [1]
 
 5.00
-0.00 *
+3.00 *
 0.00
 0.35
 0.00
@@ -2841,10 +2840,10 @@ douane
 40.00
 55.00
 51.50
-0.00
+0.70 *
 42.00
 0.00
-0.00 *
+0.75 *
 0.95
 3.35
 0.95
@@ -2852,11 +2851,18 @@ douane
 0.00
 57.00
 0.95
-0.00 *
+5.00 *
 
 916.01
 
 Importations agricoles
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 Numéro
 du tarif
@@ -2917,11 +2923,7 @@ du tarif
 1213.0099
 1404.9010
 
-Droit de
-douane
-[1]
-
-9.00 *
+9.00
 3.00
 38.00
 38.00
@@ -2934,7 +2936,7 @@ douane
 10.35
 10.35
 10.35
-0.00 *
+0.00
 3.00
 5.00
 0.00
@@ -2976,9 +2978,6 @@ douane
 11.00
 1.00
 0.00
-
-Numéro
-du tarif
 
 1102.1059
 1102.9062
@@ -3040,20 +3039,20 @@ Droit de
 douane
 [1]
 
-7.00 *
-3.00 *
-3.00 *
-10.00 *
-1.00
-3.00 *
-5.00 *
-3.00 *
-9.00 *
-5.00 *
-2.00
+7.00
 8.00 *
+8.00 *
+10.00
+1.00
+8.00 *
+10.00 *
+8.00 *
+14.00 *
+8.00 *
+2.00
+13.00 *
 0.00
-1.00 *
+1.00
 0.00
 0.00
 10.35
@@ -3159,7 +3158,7 @@ Droit de
 douane
 [1]
 
-2.00 *
+5.00 *
 4.85
 4.85
 10.35
@@ -3211,7 +3210,7 @@ douane
 0.00
 0.80
 4.00
-10.00
+0.00 *
 0.00
 0.00
 
@@ -3278,17 +3277,17 @@ Droit de
 douane
 [1]
 
+6.00 *
 8.00 *
-3.00 *
-5.00 *
+8.00 *
 9.00
-5.00 *
 10.00 *
+10.00
 12.00
-6.00 *
+11.00 *
 12.00
-2.00 *
-6.00 *
+7.00 *
+11.00 *
 4.00
 12.00
 0.00
@@ -3331,7 +3330,7 @@ douane
 15.00
 7.00
 0.00
-1.00 *
+1.00
 0.00
 
 31
@@ -3466,7 +3465,7 @@ douane
 0.00
 2.00
 2.00
-162.55 *
+162.85 *
 13.00
 0.00
 
@@ -3530,7 +3529,7 @@ douane
 0.00
 4.00
 0.00
-0.00 *
+2.30 *
 19.00
 
 Numéro
@@ -3586,14 +3585,14 @@ douane
 3.00
 0.00
 19.00
-3.00
-11.00 *
+4.00 *
+11.00
 0.00
-0.00
-1.00
 0.00
 0.00 *
-0.00 *
+0.00
+2.30 *
+2.30 *
 0.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -3722,7 +3721,6 @@ Texte complémentaire
 
 (Fr.)
 
-1001. 1032
 1001. 9032
 1002. 0032
 1007. 0021
@@ -3766,52 +3764,54 @@ Texte complémentaire
 1092
 1093
 2012
+2092
 
-1.00
-14.60
-14.60
-14.60
-14.60
-14.60
-14.60
-14.60
-54.90
-44.40
-44.40
+10.30
+10.30
+10.30
+10.30
+10.30
+10.30
+10.30
+46.70
+38.70
+38.70
 23.60
-44.40
+38.70
 25.60
-44.40
+38.70
 23.40
-44.40
+38.70
 25.00
-44.40
+38.70
 21.80
 26.10
-44.40
-44.40
-44.40
-44.40
-44.40
+38.70
+38.70
+38.70
+38.70
+38.70
 21.80
-44.40
+38.70
 25.90
-44.40
-44.40
+38.70
+38.70
 21.70
 26.90
-46.10
-44.40
-44.40
+40.00
+38.70
+38.70
 25.90
-44.40
-44.40
-44.40
-44.40
-44.40
-44.40
-44.40
+38.70
+38.70
+38.70
+38.70
+38.70
+38.70
+38.70
+38.70
 
+Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
@@ -3865,8 +3865,7 @@ Texte complémentaire
 
 (Fr.)
 
-2092
-2093
+1107 2093
 2099
 1201. 0099
 1202. 1099
@@ -3906,9 +3905,8 @@ Texte complémentaire
 1212. 9190
 9919
 
-44.40
-44.40
-44.40
+38.70
+38.70
 –.10
 –.10
 –.10
@@ -3916,7 +3914,6 @@ Texte complémentaire
 –.10
 –.10
 
-Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
 PGI exigé pour les semences
